@@ -249,7 +249,7 @@ ICA.md = function(s){
   out = out.split(/(<[^>]*>)/).map(function(seg){   // mark Japanese text so devices pick Japanese glyphs
     return seg.charAt(0) === "<" ? seg : seg.replace(ICA.JA, '<span lang="ja">$&</span>');
   }).join("");
-  out = out.replace(/\u0000(\d+)\u0000/g, function(m, i){ return "<code>"+codes[+i].replace(/([_\/.,=&])(?=[^\s])/g, "$1<wbr>")+"</code>"; });   // let long code words break at sensible points
+  out = out.replace(/\u0000(\d+)\u0000/g, function(m, i){ return "<code>"+codes[+i].replace(/(&(?:[a-z]+|#\d+);)|([_\/.,=])(?=[^\s])/g, function(m, ent, ch){ return ent ? ent : ch+"<wbr>"; })+"</code>"; });   // let long code words break at sensible points
   return out;
 };
 
@@ -769,7 +769,7 @@ RENDER.order = function(el, ex, api){
 /* --- match each left item with a right item (drop-downs) --- */
 RENDER.match = function(el, ex, api){
   var rights = ICA.shuffle(ex.pairs.map(function(p, i){ return i; }));
-  el.innerHTML = head(ex)+'<div class="stack">'+ex.pairs.map(function(p, i){ return '<div class="card" style="padding:10px 12px"><label class="lb" for="m'+i+'_'+(ex.id||"")+'">'+ICA.md(p[0])+'</label><select id="m'+i+'_'+(ex.id||"")+'" data-left="'+i+'" style="width:100%;margin-top:6px;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg)"><option value="">Choose…</option>'+rights.map(function(r){ return '<option value="'+r+'">'+ICA.esc(ex.pairs[r][1])+'</option>'; }).join("")+'</select></div>'; }).join("")+'</div><div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
+  el.innerHTML = head(ex)+'<div class="stack">'+ex.pairs.map(function(p, i){ return '<div class="card" style="padding:10px 12px"><label class="lb" for="m'+i+'_'+(ex.id||"")+'">'+ICA.md(p[0])+'</label><select id="m'+i+'_'+(ex.id||"")+'" data-left="'+i+'" style="width:100%;margin-top:6px;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg)"><option value="">Choose…</option>'+rights.map(function(r){ return '<option value="'+r+'">'+ICA.esc(String(ex.pairs[r][1]).replace(/`([^`]*)`/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1"))+'</option>'; }).join("")+'</select></div>'; }).join("")+'</div><div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
   var fbw = el.querySelector(".fbw");
   el.querySelector("[data-check]").addEventListener("click", function(){
     var sels = ICA.$$("select", el), wrong = [], empty = 0;

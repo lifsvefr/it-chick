@@ -40,7 +40,7 @@ p{margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--lupine);outline-offset:2px;border-radius:6px}
-code{font-family:var(--mono);font-size:.86em;background:var(--lupTint);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+code{font-family:var(--mono);font-size:.86em;background:var(--lupTint);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere;white-space:pre-wrap}
 kbd{font-family:var(--mono);font-size:.82em;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:0 6px;background:var(--panel)}
 .wrap{max-width:780px;margin:0 auto;padding-inline:16px;padding-block:14px 90px}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--rose)}
