@@ -114,7 +114,7 @@ function build(style){
       put(s0 + 4, {k:"hat", v:0.6});
     }
   }
-  return {ev:ev, steps:steps, bpm: style === "soft" ? 80 : 138, swing: style === "soft" ? 0.16 : 0};
+  return {ev:ev, steps:steps, bpm: style === "soft" ? 112 : 138, swing: style === "soft" ? 0.16 : 0};
 }
 
 var song = null, timer = null, step = 0, next = 0, style = null;
