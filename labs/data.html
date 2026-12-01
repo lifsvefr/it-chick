@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=131">
-<script src="../shared/engine.js?v=131"></script>
+<link rel="stylesheet" href="../shared/style.css?v=132">
+<script src="../shared/engine.js?v=132"></script>
 <script src="../shared/catalog.js"></script>
 <script src="../shared/datalab.js"></script>
-<script src="../data/lab-data.js"></script>
+<script src="../data/lab-data.js?v=2"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -63,6 +63,7 @@ ICA.base = "../"; DataLab.init(ICA.base);
 var bar = ICA.topbar("Data Lab"), app = document.getElementById("app"), esc = ICA.esc, md = ICA.md;
 var LIST = window.DLAB || [], GROUPS = window.DLAB_GROUPS || [], BY = {};
 LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
+BY.scratch = {id:"scratch", kind:"r", scratch:true, title:"R scratchpad", i:-1, start:"# Type R here and press ▶ Run.\n", task:"A blank page for trying R. Type any code and press **▶ Run** to see what it prints. Nothing is checked here, and your code is saved on this device."};
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.data = s.labs.data || {}; return s.labs.data; }
 function setTitle(t){ document.title = t + " · Data Lab"; bar.querySelector(".title").textContent = t; }
 var state = {sql:"idle", r:"idle"};
@@ -81,6 +82,7 @@ function home(){
     '<p class="lead">Ask a database questions in SQL, and analyse data in R, right in your browser. Nothing to install, and nothing leaves your device.</p></div>'+
     ICA.mugi("tip", '<p><b>How checking works:</b> for SQL I run your query and the model answer on the same database and compare the results, then do it again on a second version of the database with different numbers. For R I run your code and test the objects it makes, again on a second data file. Any correct way of writing it passes.</p><p class="small">R here is “base R”: the packages that come with R. Packages such as dplyr and ggplot2 need R on a computer or Posit Cloud.</p>', {small:true})+
     '<p class="small muted">'+n+' of '+LIST.length+' solved. The SQL engine is small; R downloads up to 46 MB the first time you open an R challenge. All the data is invented.</p>'+
+    '<a class="callout" href="#scratch" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ R scratchpad</b><span>A blank page for trying R code. Nothing is checked or graded here.</span></a>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
@@ -98,16 +100,16 @@ function challenge(id){
   cur = ch; hintN = 0;
   var st = store()[id] || {}, g = GROUPS.filter(function(x){ return x.id === ch.group; })[0] || {};
   setTitle(ch.title);
-  var keys = ch.kind === "sql" ? ["*", ",", "'", "(", ")", "=", ">", "<", ";", ".", "%", "_"] : ["<-", "$", "\"", "(", ")", ",", "[", "]", "~", "|>", "==", "#"];
+  var keys = ch.kind === "sql" ? ["*", ",", "'", "(", ")", "=", ">", "<", ";", ".", "%", "_"] : ["<-", "$", "\"", "(", ")", ",", "[", "]", ":", "^", "==", "#", "~", "|>", "+", "-", "*", "/"];
   var dataPanel = ch.kind === "sql"
     ? '<div class="datap"><p class="small muted" style="margin:0 0 4px">The database’s tables (tap to look inside):</p>'+(ch.tables || []).map(function(t){ return '<details data-table="'+esc(t[0])+'"><summary>🗄️ '+esc(t[0])+'</summary><p class="cols">Columns: '+esc(t[1])+'</p><div class="tv"></div></details>'; }).join("")+'</div>'
     : (ch.files ? '<div class="datap"><p class="small muted" style="margin:0 0 4px">Files in R’s folder (tap to look inside):</p>'+Object.keys(ch.files).map(function(f){ return '<details><summary>📄 '+esc(f)+'</summary><div class="tbox"><pre style="margin:0;padding:6px 8px;font-size:12.5px">'+esc(ch.files[f])+'</pre></div></details>'; }).join("")+'</div>' : '');
   app.innerHTML = '<div class="stack"><a class="small" href="#">← All challenges</a>'+
-    '<div><div class="eyebrow">'+esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : '')+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
+    '<div><div class="eyebrow">'+(ch.scratch ? 'Data Lab' : esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : ''))+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
     '<div class="prose"><p>'+md(ch.task)+'</p></div>'+dataPanel+
     '<label class="sr-only" for="ed">'+(ch.kind === "sql" ? "SQL editor" : "R editor")+'</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>'+
     '<div class="keys" role="group" aria-label="Code symbols">'+keys.map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="Type '+esc(k)+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
-    '<div class="row wrapbtns"><button class="btn" id="run">▶ Run</button><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>'+
+    (ch.scratch ? '<div class="row wrapbtns"><button class="btn primary" id="run">▶ Run</button></div>' : '<div class="row wrapbtns"><button class="btn" id="run">▶ Run</button><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>')+
     '<p class="status" id="dlstatus" aria-live="polite"></p>'+
     '<div><p class="small muted" style="margin:0 0 4px">'+(ch.kind === "sql" ? "Result" : "Output")+'</p><div id="out">'+(ch.kind === "sql" ? '<p class="small muted">Press ▶ Run to see your query’s result.</p>' : '<div class="console"><span class="dim">Press ▶ Run to see what your code prints.</span></div>')+'</div><div class="plots" id="plots"></div></div>'+
     '<div id="fb" aria-live="polite"></div>'+
@@ -187,6 +189,7 @@ async function check(){
   fb.scrollIntoView({block:"nearest", behavior:"smooth"});
 }
 function nav(){
+  if (cur && cur.scratch){ document.getElementById("nav").innerHTML = ""; return; }
   var ch = cur, next = LIST[ch.i + 1], el = document.getElementById("nav"), done = (store()[ch.id] || {}).done;
   el.innerHTML = (LIST[ch.i - 1] ? '<a class="btn" href="#'+LIST[ch.i-1].id+'">← Back</a>' : '<span></span>') + (next ? '<a class="btn'+(done ? ' primary' : '')+'" href="#'+next.id+'">'+(done ? "Next challenge →" : "Skip →")+'</a>' : '<a class="btn primary" href="#">All challenges</a>');
 }

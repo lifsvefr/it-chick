@@ -16,9 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=129">
 <script src="../shared/engine.js?v=129"></script>
-<script src="../shared/formula.js?v=2"></script>
+<script src="../shared/formula.js?v=3"></script>
 <script src="../shared/formulalab.js?v=2"></script>
-<script src="../data/lab-formula.js?v=2"></script>
+<script src="../data/lab-formula.js?v=3"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -124,7 +124,7 @@ function challenge(id){
     '<div class="keys" role="group" aria-label="Formula symbols">'+["=","(",")",":",",","$","\"","&","+","-","*","/",">","<"].map(function(k){ return '<button type="button" data-k="'+esc(k)+'">'+esc(k)+'</button>'; }).join("")+'<button type="button" class="wide" data-k="⌫" aria-label="Delete one character">⌫</button></div>'+
     '<div class="row wrapbtns"><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button>'+(ch.start ? '<button class="btn" id="reset">Start again</button>' : '')+'</div>'+
     '<div id="fb" aria-live="polite"></div>'+
-    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Unit 9</a>.</p>' : '')+
+    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">the lesson in Quests</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
   drawSheet(null); highlight();
@@ -259,7 +259,7 @@ function practice(){
     '<div class="pbar"><span class="pname" id="pname">A1</span><input id="pfx" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a value or =formula" aria-label="Contents of the selected cell"><button class="btn primary" id="penter" type="button">Enter</button></div>'+
     '<p class="pinfo" id="pinfo" aria-live="polite"></p>'+
     '<div class="keys" role="group" aria-label="Formula symbols">'+["=","(",")",":",",","$","\"","&","+","-","*","/",">","<"].map(function(k){ return '<button type="button" data-pk="'+esc(k)+'">'+esc(k)+'</button>'; }).join("")+'<button type="button" class="wide" data-pk="⌫" aria-label="Delete one character">⌫</button></div>'+
-    '<div class="ptools"><button class="btn" type="button" id="pdown">Copy down ↓</button><button class="btn" type="button" id="pdel">Empty this cell</button>'+
+    '<div class="ptools"><button class="btn" type="button" id="pdown">Copy down ↓</button><label class="small">rows <input id="pdn" type="number" min="1" max="59" value="1" inputmode="numeric" style="width:4.2em;font:inherit;padding:6px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></label><button class="btn" type="button" id="pdel">Empty this cell</button>'+
     '<label class="small">Show as <select id="pfmt"><option value="">Number</option><option value="money">Money (0.00)</option><option value="pct">Percent</option><option value="date">Date</option></select></label></div>'+
     '<div class="ptools"><button class="btn" type="button" id="prow">+ Row</button><button class="btn" type="button" id="pcol">+ Column</button><button class="btn" type="button" id="pex">Load example data</button><button class="btn" type="button" id="pclear">Clear the sheet</button><button class="btn" type="button" id="pundo" hidden>↩ Bring it back</button></div>'+
     '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER and UNIQUE, don’t run here yet; use a real spreadsheet app for those.</p></div>';
@@ -336,12 +336,17 @@ document.addEventListener("click", function(e){
   if (id === "pdown"){
     var p = FX.parseAddr(P.sel), raw = ps.cells[P.sel];
     if (!raw){ document.getElementById("pinfo").textContent = "This cell is empty, so there’s nothing to copy."; return; }
-    if (p.r >= ps.rows) ps.rows++;
-    var to = FX.addr(p.c, p.r + 1), val = String(raw);
-    if (val.trim()[0] === "="){ try { val = FX.print(FX.shift(FX.parse(val).ast, 1, 0)); } catch (er){} }
-    ps.cells[to] = val; if (ps.fmt[P.sel]) ps.fmt[to] = ps.fmt[P.sel]; else delete ps.fmt[to];
+    var cnt = Math.max(1, Math.min(59, parseInt(document.getElementById("pdn").value, 10) || 1)), isF = String(raw).trim()[0] === "=", to, val;
+    if (p.r + cnt > 60) cnt = 60 - p.r;
+    if (cnt < 1){ document.getElementById("pinfo").textContent = "The sheet stops at row 60."; return; }
+    for (var i = 1; i <= cnt; i++){
+      to = FX.addr(p.c, p.r + i); val = String(raw);
+      if (isF){ try { val = FX.print(FX.shift(FX.parse(val).ast, i, 0)); } catch (er){} }
+      ps.cells[to] = val; if (ps.fmt[P.sel]) ps.fmt[to] = ps.fmt[P.sel]; else delete ps.fmt[to];
+    }
+    if (p.r + cnt > ps.rows) ps.rows = p.r + cnt;
     psave(); pdraw(); pselect(to);
-    document.getElementById("pinfo").innerHTML = 'Copied to '+to+(val[0] === "=" ? ' as <code>'+esc(val)+'</code>. The cell addresses moved down one row; a <code>$</code> stops that.' : '.');
+    document.getElementById("pinfo").innerHTML = (cnt > 1 ? 'Copied to the '+cnt+' cells below, down to '+to : 'Copied to '+to)+(isF ? '. The last one is <code>'+esc(val)+'</code>: the cell addresses moved down with each row; a <code>$</code> stops that.' : '.');
     return;
   }
   if (id === "prow"){ if (ps.rows < 60){ ps.rows++; psave(); pdraw(); pselect(P.sel); } return; }
