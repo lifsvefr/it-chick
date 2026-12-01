@@ -234,7 +234,7 @@ CC.explain = function(r, level, mapIndex){
   if (lq && (r.res === "short" || r.res === "bonk") && !r.past) pre += "The last question was on line " + (lq.ln + 1) + ", and the answer there was " + (lq.v ? "yes" : "no") + ". ";
   if (r.past && (r.res === "bonk" || r.res === "short")) return {bubble:"?", text: pre + "The chick reached the sparkle, but the program kept going" + (r.res === "bonk" ? " and " + n.toLowerCase() + " sent it into " + r.what : " and it walked on") + ". The program has to finish with the chick on the sparkle. Which steps are extra?", tip:"A program does everything you wrote, even after the job is done. Count how many times each step needs to happen."};
   if (r.res === "bonk") return {bubble:"BUG!", text: pre + "Bonk! " + n + " sent the chick into " + r.what + ". That’s a bug. The problem can be this line, a line before it, or a line that’s missing. Compare what the program does with what the road needs.", tip:"Debugging means finding the line that went wrong and fixing it. Every programmer does it, every day."};
-  if (r.res === "short") return {bubble:"?", text: pre + "The program ended, but the chick isn’t on the sparkle yet. Which step is wrong or missing?", tip:"When a program stops early, follow it line by line with your finger and see where the chick is at the end."};
+  if (r.res === "short") return {bubble:"?", text: pre + "The program ended, but the chick isn’t on the sparkle yet. Which line is wrong or missing?", tip:"When a program stops early, follow it line by line with your finger and see where the chick is at the end."};
   if (r.res === "loop") return {bubble:"@_@", text: pre + "The chick is getting dizzy. " + n + " keeps repeating and never finishes. Check what the loop is waiting for.", tip:"A loop that never ends is called an infinite loop. Something inside the loop has to change what its question is asking about."};
   if (r.res === "error") return {bubble:"?", text: pre + n + ": " + r.msg, tip:"Python reads one line at a time, from the top. It can only use names it has already seen."};
   if (r.why === "left") return {bubble:"?", text: pre + "The chick reached the sparkle, but " + (r.n === 1 ? "one grain is" : r.n + " grains are") + " still on the path. Pick up every grain on the way.", tip:"chick.pick() only works while the chick is standing on a grain."};
@@ -628,7 +628,11 @@ CC.mount = function(app){
       }
       if (e.t === "def") return n + "def " + e.name + "() teaches the chick a new word. Nothing moves yet: Python just remembers the lines inside.";
       if (e.t === "call") return n + e.name + "() runs the lines inside def " + e.name + "(), then comes back here.";
-      if (e.t === "set") return n + e.v + " is now " + e.val + ".";
+      if (e.t === "set"){
+        var nv = typeof e.val === "string" ? "“" + e.val + "”" : e.val, ex = l && l.e;
+        if (ex && typeof ex === "object" && !("str" in ex)) return n + "Python works out " + exprText(ex) + " first: " + [ex.a, ex.b].map(function(x){ return typeof x === "number" ? x : (x in vals ? vals[x] : x); }).join(" " + ex.op + " ") + " is " + e.val + ". So " + e.v + " is now " + nv + ".";
+        return n + e.v + " is now " + nv + ".";
+      }
       if (e.t === "pick") return n + (e.ok ? "picked up a grain." : "there is nothing to pick up here.");
       var shown = typeof e.val === "string" ? "“" + e.val + "”" : String(e.val);
       if (e.t === "say") return n + "the chick says " + shown + (/[.!?]$/.test(String(e.val)) ? "" : ".");
