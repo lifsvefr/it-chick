@@ -392,9 +392,9 @@ ICA.addUnit({
     {id:"e5u6-l3-x8", type:"explain", q:"Hana, a Japanese learner you tutor, asks: “In Japanese I can say *Samui desu ne* with no word for “it”. So why must I say *It’s cold, isn’t it?* What is that *it*?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what it is, why English needs it, and what Japanese does instead.", model:"The *it* is a dummy subject. It has no meaning, and it does not point to the weather or to anything else. English has a strong rule that a finite clause needs a subject, so when nothing real can be the subject, English puts *it* in the place. Japanese does have subjects, but it can leave one out when the situation makes it clear, so *Samui desu ne* needs no extra word. I would tell her that the English speaker is not adding meaning: the word only meets the grammar rule.", points:["Says that *it* is a dummy subject with no meaning", "Says that English requires a subject in a finite clause", "Says that Japanese can leave out what the context makes clear (not that it has no subjects)", "Keeps the tone kind and gives a contrast with English"]}
    ],
    apply:{
-    intro:"These tasks use the Corpus of Contemporary American English (COCA, english-corpora.org, free with a registered account; daily search limits apply), a free dictionary, and your own writing.",
+    intro:"These tasks use the Corpus of Contemporary American English (COCA, a free online collection of real American English at english-corpora.org, free with a registered account; daily search limits apply), a free dictionary, and your own writing.",
     tasks:[
-     {t:"Corpus check: there’s two or there are two?", how:[
+     {t:"Check real usage: there’s two or there are two?", how:[
        "Open COCA at english-corpora.org and sign in. Type the phrase *there are two* in the search box. Note how many results you find.",
        "Do the same for *there is two*, and then for *there’s two*.",
        "Look at the example lines for each search. Each line shows what kind of text it comes from, such as spoken, fiction or academic. In which kinds of text do you find the *is/’s* form?",
@@ -411,7 +411,7 @@ ICA.addUnit({
        "Rewrite the clauses that have no subject, and write one sentence on when you leave the subject out."
      ], write:"Sentences… clauses with no subject… my rewrites… when I leave the subject out…"}
     ],
-    proof:"A table of corpus counts for three forms with notes on speech and writing. Dictionary examples for dummy *it* and *there*. Ten audited sentences with rewrites."
+    proof:"A table of COCA counts for three forms with notes on speech and writing. Dictionary examples for dummy *it* and *there*. Ten audited sentences with rewrites."
    },
    read:[
     {book:"eling", where:"The Syntax chapter, section “Syntactic knowledge and grammaticality judgements”", note:"Look for how the book decides whether a sentence is grammatical, which is the idea behind the subject rule."}
@@ -524,7 +524,7 @@ ICA.addUnit({
        "For each verb, try Negation, Inversion, Code and Emphasis. Write a sentence for each test, or write that it does not work.",
        "Look up *have* in the Cambridge Dictionary. Which patterns does the dictionary label as British English?"
      ], write:"Verb… N… I… C… E… result: auxiliary or main verb…"},
-     {t:"Corpus check: Do you have, Have you got or Have you", how:[
+     {t:"Check real usage: Do you have, Have you got or Have you", how:[
        "Open COCA at english-corpora.org and sign in. Search for *do you have a* and note the number of results.",
        "Search for *have you got a* and then *have you a*. Compare the numbers.",
        "Write two sentences on what the numbers say about American English. If you have access, repeat the search in the British National Corpus (BNC) at english-corpora.org and compare."
@@ -535,7 +535,7 @@ ICA.addUnit({
        "Check each one against the rules: same auxiliary, reversed polarity, pronoun subject."
      ], write:"Statement… tag… rising or falling… did it follow the rules?"}
     ],
-    proof:"A table of five verbs with the NICE results. Corpus counts for three question forms with notes. Five tag questions with notes on the tune."
+    proof:"A table of five verbs with the NICE results. COCA counts for three question forms with notes. Five tag questions with notes on the tune."
    },
    read:[
     {book:"eling", where:"The Syntax chapter, sections “Main clause Yes-No questions” and “Main clause content questions”", note:"Look for how the book describes the movement of the auxiliary. It uses tree diagrams for the same facts."}
@@ -649,10 +649,10 @@ ICA.addUnit({
        "Underline every verb. Bracket each clause and write M (main) or S (subordinate).",
        "For each subordinate clause, write its job (subject, object, adverbial, modifier of a noun) and whether it is finite or non-finite."
      ], write:"Sentence… clauses… main or subordinate… finite or non-finite…"},
-     {t:"Corpus check: enjoy and want", how:[
+     {t:"Check real usage: enjoy and want", how:[
        "Open COCA at english-corpora.org and sign in. Search for *enjoy to*, and then for *enjoy swimming* and *enjoy reading*. Compare how many results you get.",
        "Search for *want to*, and then for *want swimming* and *want reading*. What do you find?",
-       "Look up *enjoy* and *want* in a learner dictionary. Does the pattern in the entry match your corpus results?"
+       "Look up *enjoy* and *want* in a learner dictionary. Does the pattern in the entry match your COCA results?"
      ], write:"enjoy to… enjoy -ing… want to… want -ing… what the dictionary says…"},
      {t:"Choose the pattern", how:[
        "Choose ten verbs that take a clause after them, for example *decide, avoid, remember, suggest, stop, try, hope, finish, like, plan*.",
@@ -660,7 +660,7 @@ ICA.addUnit({
        "Write a sentence for each. For *stop* and *remember*, write two sentences that show the change in meaning."
      ], write:"Verb… pattern… my sentence…"}
     ],
-    proof:"A labeled paragraph with clauses sorted by type and job. Corpus counts for four patterns with a dictionary check. A table of ten verbs with patterns and example sentences."
+    proof:"A labeled paragraph with clauses sorted by type and job. COCA counts for four patterns with a dictionary check. A table of ten verbs with patterns and example sentences."
    },
    read:[
     {book:"eling", where:"The Syntax chapter, section “Clausal embedding”", note:"Look for how the book shows a clause inside another clause."}
@@ -806,7 +806,7 @@ ICA.addUnit({
       "Languages that allow subjects to be omitted are called **null-subject** or **pro-drop** languages. Japanese, Italian and Spanish are standard examples, but the details differ. Japanese has no verb agreement with the subject, so the listener recovers the missing subject from context and not from the verb ending. This is why “pro-drop” is a poor label for Japanese in some analyses, which prefer to say that Japanese allows many kinds of argument ellipsis.",
       "English is not a null-subject language, but it has limited subject omission in some registers. Diary style (*Went to the store. Got some fruit.*) and informal messages (*Can’t wait*) drop an initial subject, typically *I* or *it*. The omission is constrained: it is mostly the first position in the clause and mostly a pronoun that is recoverable from context.",
       "Existential sentences have a long literature. Descriptive grammars (Huddleston and Pullum) treat *there* as the subject and the post-verbal noun phrase as the **displaced subject**, while some others treat the noun phrase as the subject and *there* as an expletive. Agreement shows the tension: the verb usually agrees with the noun phrase (*There are two buses*), but singular *There’s* with plurals is frequent in speech and also appears in informal writing. The **definiteness restriction** (*There is a bus*, not *?There is the bus*) has exceptions in lists and reminders.",
-      "Corpus work can settle questions of usage. A search for *there’s* and *there are* followed by a plural noun, split by spoken and written text, shows how common each form is in each register. This is an example of how a corpus can help a teacher decide whether to call a pattern an error or a register choice.",
+      "Searching real English can settle questions of usage. A search for *there’s* and *there are* followed by a plural noun, split by spoken and written text, shows how common each form is in each register. This is an example of how real examples can help a teacher decide whether to call a pattern an error or a register choice.",
       "Weak and strong forms matter for *there*. The existential use is usually weak (GA /ðɚ/, SSBE /ðə/) and the locative use is strong (GA /ðɛr/, SSBE /ðeə/). This is an example of how grammar and phonology interact. Learners who read *there* as the place word have trouble hearing the existential use in fast speech."
      ]},
     related:["clause-elements-patterns-english","clauses-finite-nonfinite-english"], read:[{book:"eling", where:"The Syntax chapter, section “Syntactic knowledge and grammaticality judgements”"}],
@@ -834,7 +834,7 @@ ICA.addUnit({
       "Descriptive grammars treat the NICE properties as a definition of the auxiliary class. The properties are not equal in strength. Modals pass all four. Auxiliary *do* appears in the negative, the question, code and the emphatic positive only when no other auxiliary is present. It is used even when the main verb is also *do*: *Did she do the dishes? She did the dishes, and so did he.* *Dare* and *need* behave as auxiliaries in some patterns and main verbs in others (*I daren’t / I don’t dare*, *You needn’t / You don’t need to*). *Ought* is an auxiliary with *to*, and *used* behaves as a marginal one in British English (*Used she to…?* is dated).",
       "Inversion in questions is one of the syntactic operations in generative accounts. Essentials of Linguistics treats yes/no questions as movement of an auxiliary from a position after the subject to a position before it, and wh-questions as movement of the wh-phrase as well. The facts match the teaching rules: only one auxiliary moves, the first one (*Has she been waiting?*).",
       "Tag questions have functions beyond a real question. A falling tag asks for confirmation (*It’s cold, isn’t it?*), and a rising tag signals real doubt. A same-polarity tag (*So you’re leaving, are you?*) often expresses suspicion or sarcasm. Invariant tags (*right?*, *innit?*, *eh?*) are widespread in speech and vary across dialects. They are a topic for the World Englishes elective.",
-      "Corpus searches let you compare *Do you have*, *Have you got* and *Have you a* in American and British data (see the apply task). Usage notes in learner dictionaries report that *have got* is more typical of British English. Treat these as tendencies of the two varieties, not rules."
+      "Searches of real English let you compare *Do you have*, *Have you got* and *Have you a* in American and British data (see the apply task). Usage notes in learner dictionaries report that *have got* is more typical of British English. Treat these as tendencies of the two varieties, not rules."
      ]},
     related:["clause-elements-patterns-english","clauses-finite-nonfinite-english"], read:[{book:"eling", where:"The Syntax chapter, sections “Main clause Yes-No questions” and “Main clause content questions”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Corpus of Contemporary American English", url:"https://www.english-corpora.org/coca/"}], checked:"2026-11"},
@@ -861,7 +861,7 @@ ICA.addUnit({
       "The infinitival *to* is analyzed as a marker, a particle or a kind of auxiliary, depending on the grammar. Descriptive grammars treat it as an **infinitival marker** that is not part of the verb. The base form without *to* occurs after modals (*can go*), after verbs such as *make* and *let* (*She made him go*), and in imperatives (*Go!*).",
       "Some non-finite clauses have their own subject: *For her to leave early would be rude.* *Having finished the report, she went home* is a non-finite clause with a perfect auxiliary. With *-ing* clauses, analysts also separate the **gerund** from the **participle** in some contexts, because only the first can take a possessive subject (*I dislike his leaving early*). Descriptive grammars treat both as the same form with different uses.",
       "Japanese contrasts are useful. Japanese modifier clauses come before the noun and have no relative word (*kinō katta hon*), the verb is at the end of each clause, and the plain verb form in a modifier shows tense (past *katta*, non-past *kau*). The finite/non-finite contrast therefore works differently in Japanese, and *-te* clauses (Unit 10) have a different role.",
-      "Complement selection has a corpus side. *Enjoy*, *finish* and *avoid* select *-ing* complements, and *want*, *hope* and *decide* select *to*-infinitives. Corpus data show that some verbs, such as *begin* and *like*, take both with little difference, and that the choice can depend on dialect, formality and meaning. A teacher can check verbs in a learner dictionary or in COCA."
+      "Complement selection can be checked in real English. *Enjoy*, *finish* and *avoid* select *-ing* complements, and *want*, *hope* and *decide* select *to*-infinitives. Real examples show that some verbs, such as *begin* and *like*, take both with little difference, and that the choice can depend on dialect, formality and meaning. A teacher can check verbs in a learner dictionary or in COCA."
      ]},
     related:["phrases-and-heads-english","subjects-dummy-it-there-english"], read:[{book:"eling", where:"The Syntax chapter, section “Clausal embedding”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Corpus of Contemporary American English", url:"https://www.english-corpora.org/coca/"}], checked:"2026-11"}

@@ -243,14 +243,14 @@ ICA.addUnit({
     {id:"e5u10-l2-x8", type:"explain", q:"Toby taught English in the Japanese countryside for two years. A former student of his writes: “Why is *The book that I read it* wrong? In Japanese I say 私が読んだ本 (*watashi ga yonda hon*), and I thought *it* helped.” Write the explanation Toby could give.", size:"3–5 sentences", prompt:"Toby could say: …", hint:"Say what *that* already does, and say what the Japanese pattern shows about the gap.", model:"Your idea is natural, because the Japanese phrase has no word to mark the end of the clause, and an extra word can feel helpful. In English the pronoun *that* already stands for the book. It is the object of *read*, so the clause has a gap after *read*: *the book that I read*. Adding *it* fills the gap twice. You can also drop *that* and say *the book I read*, which is close to your Japanese pattern. The main difference is the order: in English the clause follows the noun.", points:["Accepts that the learner’s guess is natural","Explains that the relative pronoun stands for the noun, so *it* is a copy","Shows the gap: *the book that I read*, or *the book I read*","Mentions that English puts the clause after the noun, and Japanese before it"]}
    ],
    apply:{
-    intro:"These tasks use a text that you like and a free corpus or dictionary. COCA at english-corpora.org is free with a registered account and has a daily search limit.",
+    intro:"These tasks use a text that you like and a free dictionary or COCA, a free online collection of real American English. COCA at english-corpora.org is free with a registered account and has a daily search limit.",
     tasks:[
      {t:"Collect twelve relative clauses", how:[
        "Open a news story or a chapter of a book. Find twelve relative clauses.",
        "For each one, write the noun it describes, the pronoun, and whether it is defining or non-defining.",
        "Check each one against the comma rule. Which pronoun did the writer choose when they dropped it, and when did they keep it?"
      ], write:"Noun… clause… pronoun or none… defining or not… commas yes or no…"},
-     {t:"Corpus check: that or which", how:[
+     {t:"Check real usage: that or which", how:[
        "Open COCA at english-corpora.org and sign in. Search for *the book that* and then *the book which*.",
        "Compare the number of hits. Then use the chart or genre view, and note whether academic writing and spoken English differ.",
        "Look up *which* in Merriam-Webster and read any usage note about *that* and *which*. Write two sentences on what the evidence says."
@@ -261,7 +261,7 @@ ICA.addUnit({
        "Write one of them in Japanese order (clause before the noun) and in English order. Say what changes."
      ], write:"Sentence… pronoun dropped? Yes or no… Why…"}
     ],
-    proof:"A list of twelve relative clauses with class and punctuation. Corpus counts for *the book that* and *the book which*. Six sentences with the pronoun dropped or kept, with reasons."
+    proof:"A list of twelve relative clauses with class and punctuation. COCA counts for *the book that* and *the book which*. Six sentences with the pronoun dropped or kept, with reasons."
    },
    read:[
     {book:"eling", where:"The Syntax chapter, section “Embedded content questions and relative clauses”", note:"Look for how the book describes the gap inside a relative clause, and its note on *that* and *which*."}
@@ -373,14 +373,14 @@ ICA.addUnit({
     {id:"e5u10-l3-x8", type:"explain", q:"Amara is learning English. Her teacher wrote *suggest him to go* in red. She asks: “Why is it wrong? *Tell him to go* is correct, and *suggest* means almost the same.” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that each verb has its own pattern, give the two patterns for *suggest*, and give a way to remember them.", model:"Your logic is sensible, because *tell* and *suggest* are close in meaning. But each reporting verb has its own pattern, and you must learn it with the verb. *Tell* takes a person and a *to*-infinitive. *Suggest* does not. After *suggest* you use a *that*-clause (*suggested that he go*) or an *-ing* form (*suggested going*). So you can say *I suggested that he go* or *I suggested going*, but not *I suggested him to go*. A dictionary entry shows the patterns for each verb, so check it when you learn a new one.", points:["Accepts that the two verbs are close in meaning","Says that each reporting verb has its own pattern","Gives the two patterns for *suggest*: a *that*-clause or *-ing*","Suggests checking the dictionary entry for the patterns"]}
    ],
    apply:{
-    intro:"These tasks use short recordings or texts that you choose, and a free dictionary or corpus. COCA at english-corpora.org is free with a registered account and has a daily search limit.",
+    intro:"These tasks use short recordings or texts that you choose, and a free dictionary or a search of real English. COCA at english-corpora.org is free with a registered account and has a daily search limit.",
     tasks:[
      {t:"Report a short interview", how:[
        "Find a two-minute interview or news clip with a person speaking. Write down five things they say, word for word.",
        "Report each one in writing in two ways: with backshift and without it. Say which one is better for you, and why.",
        "Change the pronouns and time words, and note which ones you changed."
      ], write:"Original words… report with backshift… without… which is better and why…"},
-     {t:"Corpus check: the suggest patterns", how:[
+     {t:"Check real usage: the suggest patterns", how:[
        "Open COCA and sign in. Search for *suggested that he go*, *suggested that he goes* and *suggested that he should go*.",
        "Compare the hits, and use the genre view to see whether newspapers, academic writing and fiction differ.",
        "Search for *suggested him to*. Write one sentence on what you find."
@@ -391,7 +391,7 @@ ICA.addUnit({
        "Write six reported sentences of your own using those verbs."
      ], write:"Verb… pattern… my sentence…"}
     ],
-    proof:"Five reported sentences, each with and without backshift, with reasons. Corpus counts for the three *suggest that* forms. A table of six verbs with patterns and sentences."
+    proof:"Five reported sentences, each with and without backshift, with reasons. COCA counts for the three *suggest that* forms. A table of six verbs with patterns and sentences."
    },
    read:[
     {book:"eling", where:"The Syntax chapter, section “Embedded content questions and relative clauses”", note:"Look for how the book describes questions inside another clause."}
@@ -756,7 +756,7 @@ ICA.addUnit({
       "Relative clauses are analyzed as a modifier with a gap, where the gap corresponds to the function the pronoun has inside the clause. In *the book that I read ___*, the gap is the object. The relative pronoun in many analyses has moved to the front of the clause, and in the reduced form (*the book I read*) no pronoun is pronounced. This is why only some functions can be left out. A subject gap needs the pronoun to mark the clause, because *the woman lives next door* would be a complete sentence.",
       "Non-defining clauses are called appositive or supplementary in some grammars. Semantically they add a separate comment to the main statement, which is often discussed as not-at-issue content (the Pragmatics chapter, “At-issue vs. non-at-issue meaning”, explains this idea with other examples). They cannot take *that* and cannot drop the pronoun. Proper names usually take them, because a name already picks out one referent.",
       "A *which* clause can also modify a whole clause: *The train was late, which surprised nobody.* Prescriptive guides sometimes warn that the antecedent of *which* may be unclear in such cases. The unclear case is a style issue, not a grammar error.",
-      "Teachers should note that *that* for people (*the man that called*) is established usage. Advice that it is wrong is a style choice, not a fact about English. Corpus searches in COCA show how each choice varies by genre."
+      "Teachers should note that *that* for people (*the man that called*) is established usage. Advice that it is wrong is a style choice, not a fact about English. Searches in COCA show how each choice varies by genre."
      ]},
     related:["coordination-subordination-english","clauses-finite-nonfinite-english"], read:[{book:"eling", where:"The Syntax chapter, section “Embedded content questions and relative clauses”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},
@@ -807,7 +807,7 @@ ICA.addUnit({
       "Terms vary between traditions. Some grammars use *theme* and *rheme*, or *topic* and *comment*, or *given* and *new*. They overlap, but they are not the same. *Given* can mean mentioned before, or only known to the hearer. A cleft focuses a part of the sentence and also takes for granted the rest, and in many accounts the content of the *who/that* clause is a presupposition. Because of that, an it-cleft is odd when the presupposition is false: *It was Mei who found the error* is a misleading answer if nobody found it.",
       "Existential *there* sentences show a restriction. The noun after the verb is usually indefinite, and definite nouns are acceptable in some contexts (lists, reminders), so *There is the leftover pasta* is possible as a list item. Because of this, the restriction is better described as a strong tendency about new information than as a hard rule.",
       "End weight is often explained as a processing effect. Readers may parse a long phrase more easily at the end of a clause, because the parser has already identified the verb and its arguments. Extraposition and heavy-phrase shift are common ways to follow it. Writers who break it often produce an awkward center-embedded sentence.",
-      "Corpus studies generally find that subjects are usually short and given, and that new information is more often found after the verb. The pattern is a statistical one, so teach it as a tendency."
+      "Studies of large collections of real English generally find that subjects are usually short and given, and that new information is more often found after the verb. The pattern is a statistical one, so teach it as a tendency."
      ]},
     related:["passive-voice-english","cohesion-linking-english"], read:[{book:"eling", where:"The Pragmatics chapter, section “At-issue vs. non-at-issue meaning”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},

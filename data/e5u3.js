@@ -477,15 +477,15 @@ ICA.addUnit({
     {id:"e5u3-l4-x8", type:"explain", q:"Tomás, who studies English, writes: “My teacher said never to say *gonna*. My friends say it all the time, and so do people in films. Who is right?” Explain what you would tell him.", size:"3–5 sentences", prompt:"I would say: …", hint:"Think about speech and writing, and about register.", model:"Both are right, because they are talking about different situations. *Gonna* is a normal, common way to say *going to* before a verb in relaxed speech, and it is used by educated speakers too. In careful writing, such as an essay or a formal email, the full form *going to* is the usual choice. So the teacher’s rule is really about register, not about correctness. Tomás can use *gonna* with friends, and *going to* when he wants to sound careful. He also needs to remember that *gonna* only replaces *going to* before a verb, not in *I’m going to the market*.", points:["Says that *gonna* is normal in relaxed speech", "Explains that formal writing prefers the full form (register)", "Avoids saying that either speaker is simply wrong", "Mentions the limit: only *going to* + verb, not the movement verb"]}
    ],
    apply:{
-    intro:"These tasks use short recordings and the corpus tools from Unit 1. Everything is free. Keep your own recordings private unless you choose to share them.",
+    intro:"These tasks use short recordings and the search tools for real English from Unit 1. Everything is free. Keep your own recordings private unless you choose to share them.",
     tasks:[
      {t:"Catch connected speech", how:[
        "Choose a short clip, one or two minutes, with a transcript. A news report, a talk or an interview is fine.",
        "Read one sentence in the transcript, then play it three times. Note one place where words are linked, one where a sound drops and one where a sound changes. If you can’t find all three, one is enough.",
        "For each place, write the careful form and the fast form."
      ], write:"The sentence… Linking… Elision… Assimilation or flapping…"},
-     {t:"Check gonna in a corpus", how:[
-       "Open the Corpus of Contemporary American English (english-corpora.org, free with registration).",
+     {t:"Check gonna in real English", how:[
+       "Open the Corpus of Contemporary American English (COCA), a free online collection of real American English at english-corpora.org (free with registration).",
        "Search for *gonna*, then for *going to*. Look at the sections (spoken, fiction, academic) for each.",
        "Write which sections have the most *gonna* and the most *going to*. What does this suggest about register?"
      ], write:"Where gonna is common… Where going to is common… What this suggests…"},
@@ -495,7 +495,7 @@ ICA.addUnit({
        "Listen to both and note which patterns you could hear in your own voice."
      ], write:"The five sentences… The patterns I could hear…"}
     ],
-    proof:"Three examples of connected speech from a real clip, with careful and fast forms. Notes on where *gonna* and *going to* are common in a corpus. A recording of five sentences said both ways."
+    proof:"Three examples of connected speech from a real clip, with careful and fast forms. Notes on where *gonna* and *going to* are common in COCA. A recording of five sentences said both ways."
    },
    read:[
     {book:"eling", where:"The phonology chapter, sections “Phonological rules” and “Types of phonological rules”", note:"Look for assimilation, deletion (including /r/ in non-rhotic English) and epenthesis, the added vowels you met in katakana words."}

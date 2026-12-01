@@ -10,7 +10,7 @@ ICA.addUnit({
     "Tell a slip from an error, and name likely causes: first-language transfer, overgeneralization and developmental sequence",
     "Give a short explanation made of a rule of thumb, an example and a contrast, and avoid false rules",
     "Write concept-checking questions and use simple timelines to check meaning",
-    "Answer why-questions honestly as a reason, a piece of history, a matter of usage or a difference between varieties, and check a dictionary or corpus in front of the learner",
+    "Answer why-questions honestly as a reason, a piece of history, a matter of usage or a difference between varieties, and check a dictionary or real examples in front of the learner",
     "Use what you learned in the whole course to answer realistic learner questions"
   ],
   read:[
@@ -179,7 +179,7 @@ ICA.addUnit({
         "Look first for a pattern. If there is a tendency, say it, and say that it is a tendency.",
         "If there is none, say so plainly: “I don’t know a rule that predicts this.”",
         "Give the usable chunk and one example: *make a decision, make a mistake, do homework.*",
-        "Say how to check: a learner dictionary, or a corpus (Unit 1, Lesson 2)."
+        "Say how to check: a learner dictionary, or a search of real English (Unit 1, Lesson 2)."
       ]},
       {ex:"Toby, a master’s student in Japanese linguistics who taught English in the Japanese countryside for two years, is asked: “Why *on the bus* but *in the car*? I want a rule.” Toby says: “Usually we say *on* for large public vehicles that you can walk around in, such as a bus, a train or a plane, and *in* for small ones such as a car or a taxi. There are exceptions, so treat it as a tendency and learn the phrases. A quick check in a dictionary gives examples.” That is a rule of thumb, an example (*on the bus*), a contrast (*in a car*) and an honest note about limits.", label:"Worked example"},
       "A kind “it’s usage” also says that the question is a good one. The learner is looking for a pattern, and that is how language learning works."
@@ -218,7 +218,7 @@ ICA.addUnit({
     {id:"e5u12-l2-x4", type:"match", q:"Match each learner question with the kind of answer that is most honest.", pairs:[
       ["Why do we say *on Monday* but *in July*?","A rule of thumb with exceptions","There is a clear tendency to give."],
       ["Why is *knight* spelled with a *k*?","History","The *k* was pronounced long ago and the spelling stayed."],
-      ["Why do we say *make a decision* and not *do a decision*?","Usage: learn the chunk","No rule predicts it. A dictionary or corpus shows the pattern."],
+      ["Why do we say *make a decision* and not *do a decision*?","Usage: learn the chunk","No rule predicts it. A dictionary or real examples show the pattern."],
       ["Why is *-ed* in *walked* pronounced /t/?","A sound rule","*-ed* follows the voicing of the last consonant (Unit 2)."]
     ]},
     {id:"e5u12-l2-x5", type:"spot", q:"A new tutor wrote this explanation sheet. Tap each statement that is **false or overclaimed**.", ask:"false or overclaimed", parts:[
@@ -373,7 +373,7 @@ ICA.addUnit({
      "Explain *a university / an hour* by sound, with examples and an IPA check",
      "Explain *I’m loving it* as a marked use of a stative verb",
      "Explain *Do you have / Have you got* as a difference of variety and register",
-     "Check a dictionary or a corpus in front of the learner, and say “I’ll check” without embarrassment"
+     "Check a dictionary or real examples in front of the learner, and say “I’ll check” without embarrassment"
    ],
    learn:[
     {h:"Four kinds of why", body:[
@@ -408,12 +408,12 @@ ICA.addUnit({
       {ol:[
         "Say what you do know, and what you are not sure about.",
         "Open a learner dictionary: the Cambridge Dictionary, the Oxford Learner’s Dictionaries or Merriam-Webster. Look at the labels (*informal*, *US*, *UK*), the example sentences and the usage notes.",
-        "Open a corpus: the Corpus of Contemporary American English (COCA) at english-corpora.org is free with registration, and the same site has corpora of British English. Search the phrase, and read ten lines.",
+        "Search real English: the Corpus of Contemporary American English (COCA), a free online collection of real American English at english-corpora.org, is free with registration, and the same site has collections of British English. Search the phrase, and read ten lines.",
         "Look at who uses it: spoken or academic, fiction or news. Do not trust the count alone.",
         "Report back in short form: rule of thumb, example, note on register."
       ]},
       {ex:"A learner asks if *a historic* or *an historic* is right. You say: “I think *a historic* is the usual form today, but I’m not sure about *an*. Let me check.” You search COCA for *a historic* and *an historic* and read the lines. Suppose that *a historic* is much more common, and *an historic* appears mostly in formal writing. Then you report exactly that. The answer is honest, and it shows the learner the method.", label:"Worked example"},
-      {tip:"Useful phrases: “I’m not sure, so let’s check.” “My guess is…, but let me confirm.” “Dictionaries say…” “In this corpus, the usual form is…”"}
+      {tip:"Useful phrases: “I’m not sure, so let’s check.” “My guess is…, but let me confirm.” “Dictionaries say…” “In real examples, the usual form is…”"}
     ]}
    ],
    try:[
@@ -450,7 +450,7 @@ ICA.addUnit({
       {t:"Say what you are sure about.", why:"This keeps the learner’s trust."},
       {t:"Say that you are not sure and will check.", why:"Honesty is better than an invented reason."},
       {t:"Look in a learner dictionary for labels, examples and notes.", why:"A dictionary is quick and shows the label."},
-      {t:"Search a corpus and read about ten lines.", why:"The corpus shows real use and register."},
+      {t:"Search real English and read about ten lines.", why:"The search shows real use and register."},
       {t:"Report back with a rule of thumb, an example and a note on register.", why:"The answer is short and checked."}
     ]},
     {id:"e5u12-l4-x7", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “In practice I said *a hour*, and my partner smiled. My textbook says *a* before consonants, and *h* is a consonant. What did I do wrong?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that sound decides, not letters, and be kind to her.", model:"Your textbook is right about consonants, but it means consonant sounds, not letters. In *hour*, the *h* is silent, so the word starts with a vowel sound, and we say *an hour*. A quick check is to say the word and listen to the first sound. Many learners do the same, because textbooks often say *letters*, so you can feel good that you noticed it.", points:["Says that sound decides, not letters", "Explains that the h in hour is silent", "Gives a quick method such as listening to the first sound", "Is kind and reassures her"]},
@@ -459,7 +459,7 @@ ICA.addUnit({
    apply:{
     intro:"These tasks use free tools. The Cambridge Dictionary and the Oxford Learner’s Dictionaries need no account. COCA at english-corpora.org is free with a registered account, and daily search limits apply.",
     tasks:[
-     {t:"Corpus check: do you have or have you got", how:[
+     {t:"Check real usage: do you have or have you got", how:[
        "Open COCA and search *do you have a*. Read ten lines from different genres (spoken, fiction, academic).",
        "Search *have you got a* and read ten lines. Where does it appear? Does the speaker sound informal?",
        "Write two sentences: what you found about the two forms, and how sure you can be from ten lines."
@@ -475,7 +475,7 @@ ICA.addUnit({
        "Add one sentence that says how you would check, in case you are unsure."
      ], write:"Question 1… kind… answer… how to check… (three times)"}
     ],
-    proof:"A short report of a corpus check with two sentences about what you found, a dictionary table for five words, and three honest answers."
+    proof:"A short report of a COCA check with two sentences about what you found, a dictionary table for five words, and three honest answers."
    },
    read:[
     {book:"eling", where:"The Language Variation and Change chapter, section “Language varies”", note:"Use it for the idea that variation is normal. It helps with variety questions such as US and UK differences."}
@@ -517,7 +517,7 @@ ICA.addUnit({
       "A course ends, but explaining improves with practice. These habits take little time.",
       {list:[
         "**Keep a question notebook.** Write each why-question you could not answer well, with a short answer after you check.",
-        "**Use evidence.** Check a learner dictionary and a corpus before you say “always” or “never”.",
+        "**Use evidence.** Check a learner dictionary and real examples before you say “always” or “never”.",
         "**Explain aloud.** Say a three-sentence explanation to a friend. If you stumble, shorten it.",
         "**Listen to more kinds of English.** The English of other regions teaches you about variety.",
         "**Stay kind.** Errors show learning, and your tone teaches as much as your words."
@@ -584,7 +584,7 @@ ICA.addUnit({
      ], write:"Question 1… kind… explanation… CCQ… unit… (six times)"},
      {t:"Start your question notebook", how:[
        "Open a note app or a notebook. Write the date and three why-questions that you could not answer well in the past.",
-       "For each, check a dictionary or corpus and write a short answer and the source.",
+       "For each, check a dictionary or COCA and write a short answer and the source.",
        "Write which kind of why each one is: reason, history, usage or variety."
      ], write:"Question… what I found… source… kind of why… (three times)"},
      {t:"Explain to a person", how:[
@@ -644,14 +644,14 @@ ICA.addUnit({
      ["“*Love* is not a stative verb.”","*Love* is usually stative. The point is that the pattern has marked exceptions."]]),
    Q("e5u12-cp09","e5u12-l4",2,"Which source shows how often a phrase appears in real texts and speech?",1,[
      ["A thesaurus.","A thesaurus lists related words. It does not give frequency."],
-     ["A corpus such as COCA.","Right. A corpus lets you search and read real examples."],
+     ["A collection of real English, such as COCA.","Right. It lets you search and read real examples."],
      ["A spelling checker.","It checks spelling, not usage."],
      ["An encyclopedia.","It gives facts about topics, not about how phrases are used."]]),
    Q("e5u12-cp10","e5u12-l5",1,"What is the first step in the explainer’s routine?",0,[
      ["Listen, and understand what the learner meant.","Right. You need the meaning before you can find the cause."],
      ["Give the rule of thumb.","This comes after you know the cause."],
      ["Ask a concept-checking question.","This comes after your explanation."],
-     ["Look up the answer in a corpus.","This is for when you are not sure, later in the routine."]]),
+     ["Look up the answer in real examples.","This is for when you are not sure, later in the routine."]]),
    Q("e5u12-cp11","e5u12-l5",2,"Which kind of why-answer fits *Why is the *k* in *knight* there?*",2,[
      ["A usage answer: learn the chunk.","Spelling has a history, and it is not a chunk to learn."],
      ["A variety answer: US and UK differ.","Both varieties spell it the same way."],
@@ -836,13 +836,13 @@ ICA.addUnit({
    Q("e5u12-q34","e5u12-l4",2,"Which resource lets you read real examples of a phrase in different kinds of text?",2,[
      ["A thesaurus","It lists words with similar meanings."],
      ["A spell checker","It checks spelling."],
-     ["A corpus such as COCA","Right. You can search the phrase and read the lines."],
+     ["A collection of real English, such as COCA","Right. You can search the phrase and read the lines."],
      ["A pronunciation guide","It shows sounds, not use in text."]]),
    Q("e5u12-q35","e5u12-l4",3,"A learner asks whether *an historic* is right. You are not sure. What is the best reply?",3,[
      ["“Yes, always.”","You are not sure, so a firm claim is not honest."],
      ["“No, never.”","You are not sure, so this is also not honest."],
      ["“Ask someone else.”","This avoids the question."],
-     ["“I’m not sure. *A historic* is the usual form today, I think, but let me check a dictionary and a corpus.”","Right. It is honest and models how to check."]]),
+     ["“I’m not sure. *A historic* is the usual form today, I think, but let me check a dictionary and some real examples.”","Right. It is honest and models how to check."]]),
    Q("e5u12-q36","e5u12-l4",1,"Where do *a* and *an* come from?",2,[
      ["From the word *and*.","They are not related to *and*."],
      ["From the word *the*.","They are not related to *the*."],
@@ -932,13 +932,13 @@ ICA.addUnit({
      ],
      builder:[
       "Start from the learner’s own sentence, and use words that are simpler than the topic. Add a grammar term only if the learner will meet it in a book.",
-      "A good **usage** answer has four parts: look for a pattern; say plainly if there is none; give the chunk and an example; say how to check a learner dictionary or a corpus.",
+      "A good **usage** answer has four parts: look for a pattern; say plainly if there is none; give the chunk and an example; say how to check a learner dictionary or real examples.",
       "A comparison with the learner’s first language helps only if you know it well. Otherwise, ask how the learner says the idea. Never say that the first language is the problem.",
       {table:[["Too long","Works"],["*Article choice depends on definiteness.*","*Use the when we both know which one.*"],["*That is irregular.*","*Go has a special past form: went. Learn them as a pair.*"]]}
      ],
      pro:[
       "A rule of thumb is a **heuristic**: it is chosen for usefulness, not for completeness. A good heuristic fails in predictable places, and a good explainer names one of them. This keeps trust and prepares the learner for exceptions.",
-      "False rules persist because they are short and they cover many easy cases. Corpus work often shows that a rule that sounds right fails in speech: *some* in questions, *much* in positive sentences, *an* before *historic*. Use a corpus before you say “always” or “never”.",
+      "False rules persist because they are short and they cover many easy cases. Real examples often show that a rule that sounds right fails in speech: *some* in questions, *much* in positive sentences, *an* before *historic*. Check real examples before you say “always” or “never”.",
       "Not every *why* has the same status. Some answers are principled (sound and grammar), some are historical (spelling and irregular plurals), some are conventional (collocation and fixed prepositions) and some reflect differences between varieties. Name the kind. The same learner’s question may mix two kinds.",
       "A short explanation is not a simplified lie. It is a true statement about a part of the pattern, and it is meant to be followed by more if the learner asks."
      ]},
@@ -982,7 +982,7 @@ ICA.addUnit({
       "*A* and *an* come from the Old English word that became *one*. Some words vary: Americans often say *an herb* (silent *h*), while British speakers say *a herb*.",
       "Stative verbs are a tendency. A **marked** use is a less usual choice that carries extra meaning, which is why an advertising slogan can use *I’m lovin’ it*. Note *I’m having lunch* (an action) and *I’m having a car* (not possible).",
       "*Have got* is used for possession and similar states, not for actions: *I’m having a shower*. In formal writing, *have* is more usual.",
-      "To check, use a learner dictionary for labels and examples, and a corpus such as COCA to read real lines."
+      "To check, use a learner dictionary for labels and examples, and a collection such as COCA to read real lines."
      ],
      pro:[
       "The article rule is phonological, not orthographic. Old English *ān* meant “one”. In Middle English the unstressed article lost its *n* before consonant sounds and kept it before vowel sounds, so the split into *a* and *an* is conditioned by sound. Some variation remains where stress and an initial /h/ interact (*a historic*, *an historic*) and in abbreviations that can be read two ways (*an SQL query* if you say the letters, *a SQL query* if you say “sequel”).",

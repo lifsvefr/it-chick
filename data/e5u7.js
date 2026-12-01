@@ -378,12 +378,12 @@ ICA.addUnit({
     {id:"e5u7-l3-x8", type:"explain", q:"Aoi says: “In Japanese I can say *kyonen Nara ni itta* (去年奈良に行った), so why is *I have visited Nara last year* wrong in English?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what English forces the speaker to choose, and give a rule of thumb with an example.", model:"Japanese *-ta* covers both a finished past event and a result that matters now, so one form is enough. English splits them. The present perfect connects a situation with now, and it cannot be used with a finished time such as *last year*. A simple rule: if you say *when*, use the simple past (*I visited Nara last year*). If you do not name a time, but the experience matters now, use the perfect (*I’ve visited Nara twice*). The English rule is a choice that Japanese does not ask you to make, so the mistake is a normal transfer from her first language.", points:["Says that Japanese *-ta* covers both meanings and English separates them", "Says that the present perfect links with now and does not go with a finished time", "Gives a simple rule and an example for each form", "Is kind, and says the error is a normal result of her first language"]}
    ],
    apply:{
-    intro:"These tasks use free corpora and a free dictionary. The Corpus of Contemporary American English (COCA) and GloWbE are at english-corpora.org, and are free after you register.",
+    intro:"These tasks use free collections of real English and a free dictionary. The Corpus of Contemporary American English (COCA) and GloWbE, which has web English from many countries, are at english-corpora.org, and are free after you register.",
     tasks:[
-     {t:"Corpus check: *Did you eat yet?* and *Have you eaten yet?*", how:[
+     {t:"Check real usage: *Did you eat yet?* and *Have you eaten yet?*", how:[
        "Go to english-corpora.org and open COCA (American English). Search for *did you eat yet* and then for *have you eaten yet*. Note how many results each gives, and the genres they appear in (spoken, fiction, and so on).",
        "Open GloWbE (web text from many countries) at the same site. Search for the same two phrases, and compare the US and GB results. Note that web text is not the same as speech.",
-       "Write two or three sentences about what you found. Do not claim more than the numbers show, and say which comparison is fair (same corpus, same size) and which is not."
+       "Write two or three sentences about what you found. Do not claim more than the numbers show, and say which comparison is fair (same collection, same size) and which is not."
      ], write:"COCA: did you eat yet … have you eaten yet … GloWbE: US … GB … My conclusion in two sentences: …"},
      {t:"Check the perfect in a learner grammar", how:[
        "Open the Cambridge Dictionary grammar section (dictionary.cambridge.org) and find the pages on the present perfect and the past simple.",
@@ -396,7 +396,7 @@ ICA.addUnit({
        "Read your explanations. Which one is the clearest? Why?"
      ], write:"Error… correction… my explanation…"}
     ],
-    proof:"A short table of corpus results with two or three sentences of careful conclusion. Notes comparing a learner grammar with this lesson. Five short explanations of errors."
+    proof:"A short table of COCA results with two or three sentences of careful conclusion. Notes comparing a learner grammar with this lesson. Five short explanations of errors."
    }
   },
   /* ===================== LESSON 4 ===================== */
@@ -498,14 +498,14 @@ ICA.addUnit({
     {id:"e5u7-l4-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, says: “I told my friend *I will go to the festival*, and she asked *Is that a promise?* I only wanted to say that I plan to go. What should I say?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what *will* often sounds like, and give her two other ways to say it.", model:"Your sentence is correct. But *will* often sounds like a decision or a promise, especially when you say it with feeling, so your friend heard a promise. To say it more lightly, you can say *I’m going to the festival* or *I’m planning to go*. These suggest a plan. In speech, *I’ll be there* sounds friendly and light, and a natural voice makes a big difference. This is a tendency and not a rule, so there is no need to worry about it.", points:["Says that her sentence is correct and kindly reassures her", "Says that *will* can sound like a promise or a firm decision", "Gives at least two other forms for a plan, such as *be going to* or the present progressive", "Says that this is a tendency, not a strict rule"]}
    ],
    apply:{
-    intro:"These tasks use real examples and a free corpus. The Corpus of Contemporary American English (COCA) at english-corpora.org is free after you register.",
+    intro:"These tasks use real examples from the Corpus of Contemporary American English (COCA), a free online collection of real American English. It is at english-corpora.org and is free after you register.",
     tasks:[
      {t:"Collect ten real sentences about the future", how:[
        "Find ten sentences about the future in real texts: a weather forecast, a train or event schedule, a message about plans, a news article.",
        "For each one, write the form (*will, going to*, present progressive, present simple, or other).",
        "Sort them into schedules, arrangements, plans, predictions and offers. Which form was the most common for each meaning? Did anything surprise you?"
      ], write:"Sentence… form… meaning… My pattern: …"},
-     {t:"Corpus check: *will*, *’ll* and *going to* by type of text", how:[
+     {t:"Check real usage: *will*, *’ll* and *going to* by type of text", how:[
        "Open COCA at english-corpora.org. Search for *going to*, and look at the chart that shows the results in each type of text (spoken, fiction, news, academic and so on).",
        "Search for *will*, and look at the same chart. Which kinds of text have more of each? Notice that the sizes of the sets differ, so use the per-million figures and not the raw counts.",
        "Write two sentences about what you found. Say what you cannot tell from the chart."
@@ -611,14 +611,14 @@ ICA.addUnit({
     {id:"e5u7-l5-x8", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a former student: “Is Japanese *-ta* the same as the English past tense?” Explain what Toby could say.", size:"4–6 sentences", prompt:"Toby could say: …", hint:"Give two or three uses of *-ta* with their English forms, and say why they differ.", model:"Not exactly. *-ta* often matches the English past simple: *kinō tabeta* is “I ate yesterday”. But it is also used for completion with a link to now, like *mō tabeta*, which is “I’ve already eaten” (or “I already ate” in American English). It is used for experience, as in *Nara ni itta koto ga aru*, “I’ve been to Nara”. It can even show finding something, as in *A, atta!*, “Oh, here it is!”, with no past meaning. English separates these meanings with the past simple and the present perfect, so a Japanese speaker has to choose a form that Japanese does not ask for. It is a good idea to show a few real pairs and let the student find the rule.", points:["Says that *-ta* matches the English past simple in some uses, but not in all", "Gives at least one use that matches the present perfect (completion or experience)", "Mentions that English forces a choice that Japanese does not", "Gives examples with Japanese and English, or suggests showing pairs"]}
    ],
    apply:{
-    intro:"These tasks use real examples, a free dictionary and a corpus. The Corpus of Contemporary American English (COCA) at english-corpora.org is free after you register.",
+    intro:"These tasks use real examples, a free dictionary and a large collection of real English. The Corpus of Contemporary American English (COCA) at english-corpora.org is free after you register.",
     tasks:[
      {t:"Translate and compare six sentences", how:[
        "Write six Japanese sentences with *-ta* and *-te iru* (or take them from the table in this lesson). Include one with *kekkon shite iru* and one with *shitte iru*.",
        "For each one, write a natural English sentence. Do not translate word for word.",
        "Write which English form you used and why. Mark any sentence where the tense or aspect was different from the Japanese."
      ], write:"Japanese… natural English… form used… different from Japanese because…"},
-     {t:"Corpus check: *be married* and *marrying*", how:[
+     {t:"Check real usage: *be married* and *marrying*", how:[
        "Open COCA at english-corpora.org. Search for *is married* and then *is marrying*.",
        "Look at the results for *is marrying*. Is it about a present state? Look at the contexts, and note which ones are about a wedding that is happening or planned.",
        "Write two sentences about what you found, and one example you would show a learner."
@@ -629,7 +629,7 @@ ICA.addUnit({
        "Add one example sentence under the drawing, and one warning about what the drawing does not show."
      ], write:"My drawing and its example sentence. The warning: …"}
     ],
-    proof:"Six sentences with natural English and notes on differences. A short note on corpus results and one example for a learner. A tested timeline with a sentence and a warning."
+    proof:"Six sentences with natural English and notes on differences. A short note on COCA results and one example for a learner. A tested timeline with a sentence and a warning."
    }
   }
   ],
@@ -744,7 +744,7 @@ ICA.addUnit({
       "Grammarians separate **situation type** (also called *Aktionsart* or lexical aspect: states, activities, accomplishments, achievements) from **viewpoint aspect** (simple versus progressive). Situation types come from the verb together with its arguments: *run* is an activity, *run a mile* is an accomplishment, *know* is a state, *reach the top* is an achievement. The progressive combines most naturally with activities and accomplishments. With achievements it often gives a pre-stage (*She’s reaching the top* means she is close), and with states it forces a reinterpretation (a temporary or changing state, or an activity).",
       "The imperfective paradox is a well-known point. *She was crossing the street* is true even if she was interrupted, so it does not entail *She crossed the street*. But *She was walking* does entail *She walked* (an activity). The difference depends on whether the situation has a built-in endpoint.",
       "Stative predicates are sometimes classified as **individual-level** (lasting properties, as in *be tall*) or **stage-level** (temporary, as in *be available*), a distinction that shows up in the semantics chapter of the *Essentials of Linguistics*. It overlaps with, but does not equal, the stative/dynamic distinction.",
-      "Corpus studies show the progressive used with many verbs that textbooks list as stative, especially in spoken and informal registers. This supports a view of stativity as a tendency that depends on sense, register and pragmatic effect, and it explains why rules of the “never use *-ing* with *love*” type break down in real data."
+      "Studies of large collections of real English show the progressive used with many verbs that textbooks list as stative, especially in spoken and informal registers. This supports a view of stativity as a tendency that depends on sense, register and pragmatic effect, and it explains why rules of the “never use *-ing* with *love*” type break down in real data."
      ]},
     related:["tense-and-time-english","perfect-present-perfect-english"], read:[{book:"eling", where:"The Semantics chapter, section “Individual- vs. stage-level predicates”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Merriam-Webster", url:"https://www.merriam-webster.com/"}], checked:"2026-11"},
@@ -769,7 +769,7 @@ ICA.addUnit({
      ],
      pro:[
       "A classic analysis treats the present perfect as expressing a state that holds at the time of speaking and results from an earlier situation, or a period that extends up to the speaker’s now (the “extended now”). This explains why it is incompatible with adverbs that locate the situation entirely at a past time (*yesterday, two days ago, at six*), and compatible with adverbs of the extended period (*so far, since 2019, for years*), with *ever* and *never*, and with *just* and *already*. It also explains why *When did you…?* takes the past simple: *When* asks for a past time.",
-      "The ban on finished-time adverbs is not universal. The present perfect with a definite past-time adverbial (*I have seen him yesterday*) is reported in Indian English, and the German and Dutch perfects are used for past events much more freely than the English one. Within British and American English, the balance between the two forms may also be shifting. Some corpus studies suggest that the simple past has become more common in some contexts where the perfect was usual. Such results depend on the corpus and the register, so cite the data you use.",
+      "The ban on finished-time adverbs is not universal. The present perfect with a definite past-time adverbial (*I have seen him yesterday*) is reported in Indian English, and the German and Dutch perfects are used for past events much more freely than the English one. Within British and American English, the balance between the two forms may also be shifting. Some studies of real texts suggest that the simple past has become more common in some contexts where the perfect was usual. Such results depend on the texts collected and the register, so cite the data you use.",
       "The Japanese *-ta* form is better described as past or perfective depending on context, and the distinction that English draws between “finished time” and “linked to now” is not marked. A Japanese learner’s *I have seen him yesterday* is therefore a predictable transfer. Meanwhile, *-te iru* with verbs of change expresses a state that follows an event, which resembles the English resultative perfect, but the two are not equivalent: *kekkon shite iru* is English *be married*, not *has married*.",
       "The perfect also appears in non-finite forms and with modals (*may have left, should have called, having finished*), where the same ‘earlier than the reference time’ meaning is combined with modality. These are covered in Unit 8."
      ]},

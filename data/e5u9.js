@@ -181,7 +181,7 @@ ICA.addUnit({
         "**“Use the when I know it.”** The listener must know it too, or be able to work it out.",
         "**“A means one.”** Often, but *a* does not stress the number. If you stress it, say *one*: *I have one brother, not two.*",
         "**“A or an depends on the letter.”** It depends on the sound: *a university, an hour*.",
-        "**“Native speakers always agree.”** Fixed phrases and personal style vary. A dictionary and a corpus settle most doubts."
+        "**“Native speakers always agree.”** Fixed phrases and personal style vary. A dictionary and a check of real examples settle most doubts."
       ]},
       "Most article mistakes do not stop a listener from understanding. They do show in careful writing, so learn the main patterns. Do not try to memorize every exception. Build the habit of asking: *Does my listener know which one?*"
     ]}
@@ -338,10 +338,10 @@ ICA.addUnit({
     {id:"e5u9-l3-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “Why do we say *go to school* but *go to the store*? And my British teacher says *in hospital*. Which is right?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what the missing article means, and give the US and UK facts.", model:"Both are right, and there is a reason. With *school*, *church* and *bed*, no article means the purpose of the place: you go there to study, worship or sleep. *Store* is just a building, so it takes *the*. For hospitals, American English says *in the hospital* and British English says *in hospital* for a patient. Both are understood everywhere, so choose the one that matches the English you are learning, and don’t worry.", points:["Explains no article as the purpose of an institution", "Explains that store is only a building so it takes the", "Gives the US and UK pattern for hospital", "Is kind and reassures her that both are understood"]}
    ],
    apply:{
-    intro:"These tasks use free corpus tools and a dictionary. COCA at english-corpora.org is free with a registered account, and daily search limits apply. The Google Books Ngram Viewer needs no account.",
+    intro:"These tasks use free tools for searching real English, and a dictionary. COCA, a free online collection of real American English at english-corpora.org, is free with a registered account, and daily search limits apply. The Google Books Ngram Viewer needs no account.",
     tasks:[
-     {t:"Corpus check: in the hospital or in hospital", how:[
-       "Open the Google Books Ngram Viewer. Enter *in the hospital,in hospital*. Choose the corpus *American English* and then *British English* in the corpus menu, and compare the two lines.",
+     {t:"Check real usage: in the hospital or in hospital", how:[
+       "Open the Google Books Ngram Viewer. Enter *in the hospital,in hospital*. Choose *American English* and then *British English* in the menu of book collections, and compare the two lines.",
        "Optionally search COCA for *in hospital* and read ten lines. Do they have a UK writer, or a different meaning?",
        "Write two sentences about what you found and how sure you can be."
      ], write:"The American chart… The British chart… What I found…"},
@@ -455,9 +455,9 @@ ICA.addUnit({
     {id:"e5u9-l4-x8", type:"explain", q:"A student says: “My book says *some* is for positive sentences and *any* is for negatives. But a waiter asked me *Would you like some coffee?* That is a question!” Explain what you would tell the student.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what the real contexts are for *some* and *any*, and give an example of each.", model:"The book gives a first rule that is not complete. *Any* is common in negatives, neutral questions and *if* sentences, such as *Do you have any questions?* But *some* is normal in offers and requests when the speaker expects or hopes for “yes”: *Would you like some coffee?* *Any* can also be positive when it means free choice: *Any day is fine.* So the rule depends on the meaning of the sentence, and positive or negative form is only a rough guide.", points:["Says that the positive/negative rule is only a rough guide", "Explains that offers and requests take some", "Explains that neutral questions, negatives and if-clauses take any", "Mentions free-choice any, or gives a correct example"]}
    ],
    apply:{
-    intro:"These tasks use real texts and a free corpus. COCA at english-corpora.org is free with a registered account, and daily search limits apply.",
+    intro:"These tasks use real texts and COCA, a free collection of real American English. COCA at english-corpora.org is free with a registered account, and daily search limits apply.",
     tasks:[
-     {t:"Corpus check: few or a few", how:[
+     {t:"Check real usage: few or a few", how:[
        "Open COCA and sign in. Search *few friends* and then *a few friends*. Look at ten lines for each. The results for *few friends* also include *a few friends* and *quite a few friends*, so look at the word before *few* and skip those lines.",
        "Write down how the writer feels in each line: pleased, disappointed or neutral.",
        "Do the same with *little time* and *a little time*, again skipping the *a little time* lines in the first search."
@@ -468,7 +468,7 @@ ICA.addUnit({
        "Find one that does not fit the “positive and negative” rule, and copy it."
      ], write:"My underlined words… their contexts… The one that breaks the rule…"}
     ],
-    proof:"A list of corpus lines for *few / a few* with notes on attitude, and a table of *some* and *any* contexts from your text."
+    proof:"A list of COCA lines for *few / a few* with notes on attitude, and a table of *some* and *any* contexts from your text."
    },
    read:[
     {book:"eling", where:"Background reading: the Syntax chapter, section “Functional categories”", note:"Look for how the book describes determiners as a closed category of small words that stand before nouns."},
@@ -526,7 +526,7 @@ ICA.addUnit({
         "**Always:** use real texts. Show how articles behave in a news story the learner has already read."
       ]},
       "When you give feedback in writing, mark the noun and write the question that fits, such as *Count or noncount?* or *Does the reader know which one?*. The learner then does the thinking and corrects it. This builds the habit that the learner needs when nobody is there to ask. In speaking, keep corrections short and warm, and let a mistake pass when the talk is going well.",
-      "For self-study, make a checklist and apply it when you proofread: for each noun, ask the three questions. Keep a notebook of chunks (*a lot of, go to school, a piece of advice, in the morning*). Use a corpus, such as COCA, to check a doubtful phrase and read ten lines."
+      "For self-study, make a checklist and apply it when you proofread: for each noun, ask the three questions. Keep a notebook of chunks (*a lot of, go to school, a piece of advice, in the morning*). Use a collection of real English, such as COCA, to check a doubtful phrase and read ten lines."
     ]},
     {h:"Habits and misconceptions", body:[
       {list:[
@@ -580,7 +580,7 @@ ICA.addUnit({
     {id:"e5u9-l5-x8", type:"explain", q:"A new teacher asks: “Should I give my students a list of all the article rules?” Explain what you would suggest.", size:"3–5 sentences", prompt:"I would suggest: …", hint:"Think about memory, exceptions, and what to teach first.", model:"I would not give the whole list at first, because the rules have many exceptions and students forget them. I would start with three questions: is the noun count or noncount, is it general, and can the listener identify it? Then I would add short models, such as *a/an means one and not known yet* and *the means we both know which*. I would teach fixed phrases such as *go to school* as chunks, and give students real texts to notice articles in. I would correct the errors that change meaning first.", points:["Advises against a long list of rules at the start", "Offers a short method or three questions", "Mentions chunks and noticing in real texts", "Suggests priorities in correction"]}
    ],
    apply:{
-    intro:"These tasks use short writing and a free dictionary or corpus. Nothing needs an account, except COCA, which is free with registration and has daily search limits.",
+    intro:"These tasks use short writing and a free dictionary or a search of real English. Nothing needs an account, except COCA, which is free with registration and has daily search limits.",
     tasks:[
      {t:"Write three explanations", how:[
        "Choose three of the errors in the table: for example *I like dog*, *He is teacher* and *The life is hard*.",
@@ -916,7 +916,7 @@ ICA.addUnit({
      pro:[
       "Countability is a property of **senses** of lexical items, and it is partly arbitrary. Collective noncount nouns such as *furniture* and *luggage* are sometimes called **fake mass** or **superordinate** nouns, because they group a set of different count items. The arbitrariness shows across languages: *furniture* is noncount in English but a count noun in many others, and Japanese nouns are not marked for number and are counted with classifiers.",
       "Many analyses treat the noun *coffee* in *two coffees* as a derived count sense, sometimes called the **packaging** or **universal packager** use: a mass noun is turned into a count noun meaning a portion. The reverse, the **universal grinder** use, turns a count noun into a mass noun meaning the stuff: *There is dog all over the road.* These processes are productive but have limits and varied acceptability.",
-      "Determiners test countability and their distribution is not completely clean: *a lot of* and *some* go with both, *much* is restricted to certain contexts (see the quantifiers entry), and *less* with count nouns is common in speech. Corpus evidence from a large reference corpus shows how often a noun appears with a plural or with *a/an*, which helps to decide borderline cases such as *research* (*researches* is rare) and *accommodation*.",
+      "Determiners test countability and their distribution is not completely clean: *a lot of* and *some* go with both, *much* is restricted to certain contexts (see the quantifiers entry), and *less* with count nouns is common in speech. Evidence from a large, balanced collection of real English shows how often a noun appears with a plural or with *a/an*, which helps to decide borderline cases such as *research* (*researches* is rare) and *accommodation*.",
       "The Semantics chapter of *Essentials of Linguistics* discusses countability in terms of boundedness: count nouns name bounded units, and mass nouns name unbounded stuff. It also says that each noun’s status is stored in the lexicon and that speakers can shift it. Boundedness does not predict every case: *furniture* names bounded items but is noncount."
      ]},
     related:["articles-english","quantifiers-english","word-classes-english"], read:[{book:"eling", where:"The Semantics chapter, section “Countability”"}],
@@ -964,8 +964,8 @@ ICA.addUnit({
      ],
      pro:[
       "Many formal analyses treat generic sentences as containing a silent generic operator. Generic sentences tolerate exceptions in a way that universal quantification does not: *Mosquitoes carry malaria* is true, although most mosquitoes do not. Bare plurals and bare mass nouns are the unmarked generic forms in English, while *the* + singular is restricted to **kind-denoting** nouns, which is why *The cat is on the sofa* is not generic and *The dodo is extinct* is generic.",
-      "Institutional nouns form a closed set of mostly lexicalized patterns. The no-article form foregrounds the institution’s function, and the *the* form foregrounds the place. The set differs by variety: *hospital* and *university* are usually handled with the article in American English and without it in British English for the patient and student senses. Large corpora show variation within each variety, and the differences are tendencies.",
-      "The bare plural also has an existential reading (*Dogs are barking outside*) that is not generic. Context and the predicate (individual-level or stage-level) decide the reading, a point discussed in the semantics literature. For teaching, give the generic and particular contrast with clear contrast pairs and use corpus lines to check idioms."
+      "Institutional nouns form a closed set of mostly lexicalized patterns. The no-article form foregrounds the institution’s function, and the *the* form foregrounds the place. The set differs by variety: *hospital* and *university* are usually handled with the article in American English and without it in British English for the patient and student senses. Large collections of real English show variation within each variety, and the differences are tendencies.",
+      "The bare plural also has an existential reading (*Dogs are barking outside*) that is not generic. Context and the predicate (individual-level or stage-level) decide the reading, a point discussed in the semantics literature. For teaching, give the generic and particular contrast with clear contrast pairs and use real example lines to check idioms."
      ]},
     related:["articles-english","countability-english"], read:[{book:"eling", where:"The Syntax chapter, section “Structure within the sentence: Phrases, heads, and selection”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Merriam-Webster", url:"https://www.merriam-webster.com/"}], checked:"2026-11"},

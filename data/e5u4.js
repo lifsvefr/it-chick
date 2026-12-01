@@ -152,7 +152,7 @@ ICA.addUnit({
      "Describe nouns, verbs, adjectives and adverbs by form and function",
      "Separate count nouns from mass nouns, and gradable adjectives from non-gradable ones",
      "Handle tricky words: fast, hard and hardly, late and lately, well, and adjectives that end in -ly",
-     "Explain why the adverb class has been called a catch-all, and use a corpus to check a usage"
+     "Explain why the adverb class has been called a catch-all, and check a usage in real examples"
    ],
    learn:[
     {h:"Nouns and verbs", body:[
@@ -197,8 +197,8 @@ ICA.addUnit({
       {h:"Adjectives that end in -ly"},
       "*Friendly, lovely, lonely, lively, silly, ugly, elderly* and *costly* are adjectives. A few large dictionaries list the adverb *friendlily*, but it is very rare, and most speakers avoid it. To express the idea, use a phrase: *She spoke in a friendly way* or *She spoke in a friendly manner*. Some words, such as *daily, weekly* and *early*, are both adjectives and adverbs: *a daily visit, They meet daily.*",
       {warn:"Do not add *-ly* to every adjective and do not remove it from every adverb. *Hard* and *fast* are adverbs without it. *Hardly* and *lately* are adverbs with a new meaning."},
-      {h:"A corpus check"},
-      "A **corpus** is a large collection of real texts that you can search. The Corpus of Contemporary American English (COCA) at english-corpora.org is free after you register. It can search by class. A search for *hard* in the adverb class shows phrases such as *work hard* and *try hard*. A search for *hard* in the adjective class shows *hard work* and *hard time*. You will use this in the Apply tasks.",
+      {h:"Checking real examples"},
+      "A large collection of real English lets you check how words are used. The Corpus of Contemporary American English (COCA) at english-corpora.org is one: millions of real American sentences, free after you register. It can search by class. A search for *hard* in the adverb class shows phrases such as *work hard* and *try hard*. A search for *hard* in the adjective class shows *hard work* and *hard time*. You will use this in the Apply tasks.",
       {h:"Habits and misconceptions"},
       {list:[
         "**“-ly makes an adverb.”** Often, but not always. *Friendly* and *lovely* are adjectives. *Fast* and *hard* are adverbs with no *-ly*.",
@@ -257,7 +257,7 @@ ICA.addUnit({
    apply:{
     intro:"These tasks use the Corpus of Contemporary American English (COCA, english-corpora.org, free with a registered account; daily search limits apply) and a free dictionary.",
     tasks:[
-     {t:"Corpus check: hard as adjective and adverb", how:[
+     {t:"Check real usage: hard as adjective and adverb", how:[
        "Go to english-corpora.org and open COCA. Sign in or register with the free account.",
        "Search for *hard*, and use the part-of-speech (POS) list on the search page to choose adjective. In the example lines, note three words that often come right after it. Then search again with adverb chosen, and note three words that often come right before it. (The search syntax changes between versions of the site, so use the POS list or the site’s help page.)",
        "Do the same for *hardly*. Write what you see: which meaning does each word have?",
@@ -274,7 +274,7 @@ ICA.addUnit({
        "Count how many end in *-ly* and how many do not. Write one sentence on what you found."
      ], write:"Adverbs I found… With -ly: … Without: …"}
     ],
-    proof:"A short table of the corpus results for *hard* and *hardly* with your own sentences. Six sentences with word classes checked in a dictionary. One paragraph with its adverbs circled and counted."
+    proof:"A short table of the COCA results for *hard* and *hardly* with your own sentences. Six sentences with word classes checked in a dictionary. One paragraph with its adverbs circled and counted."
    },
    read:[
     {book:"eling", where:"The Morphology chapter, section “Lexical categories”", note:"Look for how the book describes nouns, verbs, adjectives and adverbs by form and position."}
@@ -282,7 +282,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e5u4-l3", title:"The small words", minutes:55,
-   hook:{q:"Which kind of word is the **most frequent** in a large collection of English text?", options:["Nouns, such as *time* and *people*","Main verbs, such as *go* and *make*","Small grammar words, such as *the*, *of*, *and* and *to*","Adjectives, such as *good* and *new*"], answer:2, reveal:"**Small grammar words.** In large English corpora, the most frequent words are function words: *the, of, and, to, a, in*. They carry little meaning alone, and they are weak in speech (Unit 3). But nobody can build an English sentence without them. This lesson sorts these words into their classes and shows what each class does."},
+   hook:{q:"Which kind of word is the **most frequent** in a large collection of English text?", options:["Nouns, such as *time* and *people*","Main verbs, such as *go* and *make*","Small grammar words, such as *the*, *of*, *and* and *to*","Adjectives, such as *good* and *new*"], answer:2, reveal:"**Small grammar words.** In large collections of real English, the most frequent words are function words: *the, of, and, to, a, in*. They carry little meaning alone, and they are weak in speech (Unit 3). But nobody can build an English sentence without them. This lesson sorts these words into their classes and shows what each class does."},
    goals:[
      "Identify determiners, pronouns, prepositions, conjunctions and auxiliary verbs, and say what each does",
      "Tell a determiner (*my*) from a pronoun (*mine*)",
@@ -578,11 +578,11 @@ ICA.addUnit({
       "People often ask whether a new word is “real”. A dictionary does not make a word real. It records the words that people already use. Editors watch large collections of text, such as news, books, blogs and speech, and look for evidence.",
       "They look for use that is **widespread** (by many writers and speakers, not one person), **sustained** (it lasts for years, not a few weeks) and **clear** (it has a meaning that readers can understand). When a word meets these tests, the editors write a definition and add examples. New editions or online updates add the entries. Dictionaries also use labels such as *informal* or *slang* to mark where the word is used.",
       {list:[
-        "**A word that is not in a dictionary is not necessarily wrong.** It may be new, or rare, or too informal. A search in a corpus can show how common it is.",
+        "**A word that is not in a dictionary is not necessarily wrong.** It may be new, or rare, or too informal. A search of real English can show how common it is.",
         "**A word that is in a dictionary is not necessarily formal.** Many entries have labels such as *informal*.",
         "**Different dictionaries make different choices.** One may add a word years before another."
       ]},
-      "This connects to Unit 1, Lesson 2. The same evidence drives the entries: a corpus, a lexicographer who reads the examples, and a decision. If you have a question about a new word, check one of the corpora, such as COCA, and a current dictionary.",
+      "This connects to Unit 1, Lesson 2. The same evidence drives the entries: a large collection of real text, a dictionary maker who reads the examples, and a decision. If you have a question about a new word, check a free collection of real English, such as COCA, and a current dictionary.",
       {h:"Habits and misconceptions"},
       {list:[
         "**“Clipped words are lazy or wrong.”** Many standard words began as clips (*bus, plane, flu, pub*). Clipping is a normal process.",
@@ -633,7 +633,7 @@ ICA.addUnit({
     M("e5u4-l5-x7","Hana hears the word *hangry* (hungry + angry) and cannot find it in her small dictionary. What is the best conclusion?",2,[
       ["It is not a real word, because the dictionary does not have it.","A dictionary records use. A small one may leave out informal or new words."],
       ["It is a compound, so it must be written as two words.","It is a blend, not a compound. The parts are cut, and it is written as one word."],
-      ["It is probably a blend that is new or informal. She can check a larger dictionary or a corpus to see how common it is.","Right. The evidence for a new word is its use, so a corpus or a current dictionary is the next check."],
+      ["It is probably a blend that is new or informal. She can check a larger dictionary or search real English to see how common it is.","Right. The evidence for a new word is its use, so real examples or a current dictionary are the next check."],
       ["She should not use it in any situation.","Informal blends are fine in informal speech, with a label such as *informal*."]
     ]),
     {id:"e5u4-l5-x8", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a former student: “My teacher said never to use a brand name as a verb. Is *to google* really English?” Explain what Toby could say.", size:"3–5 sentences", prompt:"Toby could say: …", hint:"Name the process, give a test, and say what a dictionary does.", model:"Yes, it is English. It is an example of conversion: a word that was a name (and a noun) is used as a verb, with no change in form. You can tell it is a real verb because it takes verb endings (*googled, googling*). Dictionaries record words that many people use over time, and several now list *google* as a verb, though the company name stays a trademark. Her teacher may mean that it can sound informal in formal writing, and in careful writing *search* is an alternative. English has done this for a long time with words like *to host* and *to text*.", points:["Names the process as conversion (a name or noun used as a verb)", "Gives evidence that it behaves like a verb (googled, googling)", "Says that dictionaries record use over time, not permission", "Notes that register matters, such as informal vs formal writing"]}
@@ -641,7 +641,7 @@ ICA.addUnit({
    apply:{
     intro:"These tasks use the Corpus of Contemporary American English (COCA, english-corpora.org, free with a registered account; daily search limits apply), a free dictionary, and your own reading.",
     tasks:[
-     {t:"Corpus check: google, text and download", how:[
+     {t:"Check real usage: google, text and download", how:[
        "Open COCA at english-corpora.org and sign in. Search for *google*, and use the part-of-speech (POS) list on the search page to choose verb. Note the verb forms you find (*googled, googling, googles*).",
        "Search for *text* twice: once with verb chosen in the POS list, and once with noun chosen. Compare the first ten example lines for each.",
        "Look up the same three words in the Cambridge Dictionary or Merriam-Webster. Does the dictionary list each class?",
@@ -658,7 +658,7 @@ ICA.addUnit({
        "Count the morae in each Japanese clipping. Write one sentence on what you notice."
      ], write:"Katakana word… full phrase… English short form… morae… What I notice…"}
     ],
-    proof:"A short table of corpus results for three words, with notes on conversion. Ten words sorted by process with dictionary labels. Eight Japanese clippings with their full forms."
+    proof:"A short table of COCA results for three words, with notes on conversion. Ten words sorted by process with dictionary labels. Eight Japanese clippings with their full forms."
    },
    read:[
     {book:"eling", where:"The Morphology chapter, section “Compounding”; and the Historical Linguistics chapter, section “Lexical change”", note:"Look for how the book describes compounds and heads, and how new words enter a language."}
@@ -750,7 +750,7 @@ ICA.addUnit({
       "Classes are best seen as groups with a clear center and fuzzy edges. A typical noun names a thing, takes a plural and follows a determiner. Less typical nouns lose some of these properties: mass nouns lack plurals (*information*), proper names often lack determiners (*Tuesday, Maria*). Words at the edges can share properties with two classes. *Near* behaves like an adjective in *the near side* and like a preposition in *near the door*.",
       "Words ending in *-ing* are a good example of why tests must be applied in context. In *Walking is healthy* the word behaves like a noun. In *She is walking* it is part of a verb. In *a walking stick* it modifies a noun like an adjective. Dictionaries and grammars handle this in different ways, and the choice affects how many classes a word seems to have.",
       "In generative grammar, the open classes are the **lexical categories** (N, V, A, P in some accounts) and the closed classes are **functional categories** (determiner, tense, complementizer). The distinction fits the open/closed difference. Details differ between theories, and the Essentials of Linguistics chapters on morphology (“Lexical categories”) and syntax (“Functional categories”) give an introduction.",
-      "Corpus work uses part-of-speech tagging, which labels each word in a text with a tag. Tagsets differ in size, from a few dozen tags to over a hundred, because analysts disagree on how finely to split the classes. Tag counts in a corpus can depend on the tagger, so a search by class is a good guide but not a perfect one."
+      "Searching large text collections uses part-of-speech tagging, which labels each word in a text with a tag. Tagsets differ in size, from a few dozen tags to over a hundred, because analysts disagree on how finely to split the classes. Tag counts in a collection can depend on the tagger, so a search by class is a good guide but not a perfect one."
      ]},
     related:["adjectives-adverbs-english","small-words-english"], read:[{book:"eling", where:"The Morphology chapter, section “Lexical categories”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},
@@ -776,7 +776,7 @@ ICA.addUnit({
       "Most adjectives can be **attributive** (before a noun) and **predicative** (after a linking verb). Some are restricted. *Main, mere* and *utter* are normally attributive only (*the main reason*, not *The reason is main*). *Asleep, afraid* and *alive* are normally predicative (*The child is asleep*, not *the asleep child*). A few postpose after the noun: *something strange, the people involved*.",
       "**Flat adverbs** have the same form as the adjective: *fast, hard, early, late, slow* (*drive slow*). Historically the *-ly* of adjectives like *friendly* and of adverbs like *quickly* comes from related Old English endings. Flat adverbs without *-ly* are common in many varieties. Standard written English usually keeps *slowly* in formal writing, while road signs and speech often use *slow*.",
       "Some adverbs of degree work with limited classes. *Very* goes with gradable adjectives (*very tall*) but not with non-gradable ones (*very dead* is not normal), while *completely* goes with non-gradable ones (*completely dead*). Gradability is a property of a particular sense, and it can change with context: *a very wooden performance* is figurative and gradable.",
-      "Huddleston and Pullum treat many words that traditional grammars call adverbs differently, but the main point is stable: the adverb class is defined mostly by what the word modifies, and it is not defined by *-ly*. Corpus searches by class (for example *hard* tagged as an adjective or as an adverb) are a quick way to see the difference in real use."
+      "Huddleston and Pullum treat many words that traditional grammars call adverbs differently, but the main point is stable: the adverb class is defined mostly by what the word modifies, and it is not defined by *-ly*. Searches of real English by class (for example *hard* tagged as an adjective or as an adverb) are a quick way to see the difference in real use."
      ]},
     related:["word-classes-english","small-words-english"], read:[{book:"eling", where:"The Morphology chapter, section “Lexical categories”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Corpus of Contemporary American English (COCA)", url:"https://www.english-corpora.org/coca/"}], checked:"2026-11"},
@@ -854,7 +854,7 @@ ICA.addUnit({
       "Most English compounds follow the Right-hand Head Rule: the head, which gives the class and the basic category, is the last element. Exceptions include compounds from phrases (*mother-in-law*) and exocentric compounds (*redhead, pickpocket*), whose meaning refers to something outside the compound. Synthetic compounds such as *truck driver* contain a derived word (*driver*) as the head. The stress rule for compounds also has exceptions: *apple ˈpie* is a compound with stress on the second part.",
       "Conversion is also called zero derivation, because it works like derivation with a zero affix. Researchers disagree about whether to call it derivation or a different process. The direction of change can often be tested by meaning: *a text* (a written thing) comes first, and *to text* (to send a text) is derived from it.",
       "Clipping, blending and abbreviation work on the form of words and often show patterns. A blend usually keeps the start of the first word and the end of the second. Japanese clippings are often short, and linguists have noted a preference for forms of about three or four morae. This is a tendency, and different words follow different patterns.",
-      "Inclusion in a dictionary is a matter of editorial judgment based on evidence. Lexicographers use large corpora and monitor how often a word appears, in how many sources and over what period. A word may appear first in a specialized glossary or an informal label. Different dictionaries have different policies, and a word’s absence from one dictionary is weak evidence on its own."
+      "Inclusion in a dictionary is a matter of editorial judgment based on evidence. Dictionary makers (lexicographers) search large collections of real text and track how often a word appears, in how many sources and over what period. A word may appear first in a specialized glossary or an informal label. Different dictionaries have different policies, and a word’s absence from one dictionary is weak evidence on its own."
      ]},
     related:["word-building-morphology","word-classes-english"], read:[{book:"eling", where:"The Morphology chapter, section “Compounding”; the Historical Linguistics chapter, section “Lexical change”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Merriam-Webster", url:"https://www.merriam-webster.com/"}], checked:"2026-11"}
@@ -929,7 +929,7 @@ ICA.addUnit({
      ["He is right, and the dictionary should have only one class.","Many words belong to several classes, and a good dictionary lists each."],
      ["The dictionary is correct: *round* is used in three ways (*a round table, a round of drinks, to round a corner*), and class depends on the sentence.","Right. Check the use in the sentence you have."],
      ["Only the first entry is correct.","All three uses are real."],
-     ["The dictionary has made an error that a corpus would remove.","A corpus would confirm that all three uses are common."]]),
+     ["The dictionary has made an error that real examples would remove.","Real examples would confirm that all three uses are common."]]),
    Q("e5u4-q09","e5u4-l1",3,"Two grammar books give different lists of word classes. One treats pronouns as a kind of noun, and the other lists them separately. What explains this?",3,[
      ["One book has made an error.","Both can be correct, because they make different choices."],
      ["Pronouns behave differently in different books.","Pronouns behave in the same way. The books group them differently."],
@@ -1115,7 +1115,7 @@ ICA.addUnit({
      ["It is a blend of *trash* and *crash*.","Nothing is blended. There is only the one word."]]),
    Q("e5u4-q44","e5u4-l5",3,"A friend says: “*Hangry* is not a real word, because it is not in my dictionary.” Which reply is best?",1,[
      ["She is right. If a dictionary does not list a word, nobody uses it.","A dictionary records use. It may not list new or informal words."],
-     ["A word is real when many people use it, and a dictionary follows that use. A newer or bigger dictionary, or a corpus, can show whether *hangry* is common.","Right. The evidence is use over time."],
+     ["A word is real when many people use it, and a dictionary follows that use. A newer or bigger dictionary, or a search of real English, can show whether *hangry* is common.","Right. The evidence is use over time."],
      ["She is wrong, because every blend is automatically a word.","A new blend becomes a word only through use."],
      ["She is right, because blends are never words.","Many blends, such as *brunch* and *smog*, are ordinary words."]]),
    Q("e5u4-q45","e5u4-l5",3,"Which pair shows the stress difference between a **compound** and a **phrase**?",0,[

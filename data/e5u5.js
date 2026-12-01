@@ -3,7 +3,7 @@ ICA.addUnit({
   id:"e5u5", track:"e5", n:5, title:"Vocabulary in use", icon:"🧩",
   blurb:"Knowing a word is more than knowing its meaning. You will learn which words go together (collocation), how phrasal verbs work, why idioms and ready-made phrases are worth learning in chunks, and how register and connotation change what a word says. You will end with loanwords and false friends, including katakana English such as マンション and クレーム, and with English words that come from Japanese.",
   goals:[
-    "Explain what a collocation is, show why it cannot be worked out by logic, and check a doubtful one with a learner’s dictionary and a corpus",
+    "Explain what a collocation is, show why it cannot be worked out by logic, and check a doubtful one with a learner’s dictionary and real examples",
     "Use phrasal and other multi-word verbs correctly: particles, separable and inseparable patterns, literal and idiomatic meanings, and formality",
     "Tell idioms from fixed phrases and chunks, choose safe idioms, and decide when an idiom will confuse an international listener",
     "Choose words for register and connotation, and use softeners to make requests and disagreement polite",
@@ -20,7 +20,7 @@ ICA.addUnit({
      "Explain what a collocation is and name its main patterns",
      "Use make, do, take and have with the usual nouns, and note US and UK differences",
      "Explain why collocations cannot be worked out from meaning or from translation",
-     "Check a doubtful collocation with a learner’s dictionary and a free corpus, and describe what the evidence shows"
+     "Check a doubtful collocation with a learner’s dictionary and a free search of real English, and describe what the evidence shows"
    ],
    learn:[
     {h:"Words have favorite partners", body:[
@@ -61,12 +61,12 @@ ICA.addUnit({
     ]},
     {h:"How to learn and check collocations", body:[
       "Here are habits that work.",
-      {ol:["**Write whole phrases.** In your notebook, write *make a mistake*, not *mistake*. Add a short example sentence.","**Learn the noun with its verbs.** When you meet *decision*, find out its partners: *make a decision*, *reach a decision*, *a difficult decision*.","**Read learner dictionaries closely.** Many entries in the Cambridge Dictionary and the Oxford Learner’s Dictionaries show typical partners in examples, and some entries have a box of collocations.","**Check a doubt with a corpus.** A [[hew-corpus|corpus]] is a large collection of real text. It lets you compare two candidates and see which one people use more."]},
+      {ol:["**Write whole phrases.** In your notebook, write *make a mistake*, not *mistake*. Add a short example sentence.","**Learn the noun with its verbs.** When you meet *decision*, find out its partners: *make a decision*, *reach a decision*, *a difficult decision*.","**Read learner dictionaries closely.** Many entries in the Cambridge Dictionary and the Oxford Learner’s Dictionaries show typical partners in examples, and some entries have a box of collocations.","**Check a doubt in real English.** A [[hew-corpus|large collection of real text]], such as COCA, lets you compare two candidates and see which one people use more."]},
       {tip:"If a phrase you wrote feels odd, try changing only one word and compare. For example, search both *heavy rain* and *strong rain*. Changing one word at a time shows you where the habit is."},
-      "In the Corpus of Contemporary American English (COCA) at english-corpora.org (free registration needed), you can search for a phrase and see how many examples it has, or ask for the collocates of a word and look at the partners the corpus finds most often. The menus change from time to time, so look for an option named *Collocates* or *List*, and read the instructions on the site. For *rain*, you should expect *heavy* to be among the most common adjectives before it. For *strong rain*, you should expect far fewer results. Use these results as general evidence, and read the example lines yourself."
+      "In the Corpus of Contemporary American English (COCA), a free online collection of real American English at english-corpora.org (registration needed), you can search for a phrase and see how many examples it has, or ask for the collocates of a word and look at the partners COCA finds most often. The menus change from time to time, so look for an option named *Collocates* or *List*, and read the instructions on the site. For *rain*, you should expect *heavy* to be among the most common adjectives before it. For *strong rain*, you should expect far fewer results. Use these results as general evidence, and read the example lines yourself."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["There is a logical reason for each collocation.","Some have a history, but most are habits. You cannot work them out."],["A wrong collocation makes the sentence wrong.","The meaning is usually clear. The sentence sounds less natural, and it may lose marks in an exam or sound odd in a job application."],["Collocations are only verb + noun.","They also include adjectives, adverbs and nouns, and every pattern in the table."],["Synonyms always replace each other.","Synonyms share some partners, not all."],["Native speakers always agree.","Collocations vary between regions, and some phrases are changing. Check a dictionary or a corpus."]]},
+      {table:[["Misconception","Closer to the truth"],["There is a logical reason for each collocation.","Some have a history, but most are habits. You cannot work them out."],["A wrong collocation makes the sentence wrong.","The meaning is usually clear. The sentence sounds less natural, and it may lose marks in an exam or sound odd in a job application."],["Collocations are only verb + noun.","They also include adjectives, adverbs and nouns, and every pattern in the table."],["Synonyms always replace each other.","Synonyms share some partners, not all."],["Native speakers always agree.","Collocations vary between regions, and some phrases are changing. Check a dictionary or real examples."]]},
       {terms:["hew-collocation","hew-light-verb","hew-corpus"]}
     ]},
     {h:"Why this matters to you", body:[
@@ -119,7 +119,7 @@ ICA.addUnit({
       {t:"I’m going to make a bath before dinner.", why:"*Make a bath* is not used. To prepare the water, we say *run a bath*."},
       {t:"I’m going to give a bath before dinner.", why:"*Give a bath* means to wash someone else, for example a baby or a dog."}
     ]},
-    {id:"e5u5-l1-x6", type:"number", q:"This is an invented example for practice. In a practice corpus of 2,000,000 words, *heavy rain* appears 46 times and *strong rain* appears 2 times. How many times more often does *heavy rain* appear than *strong rain*?", answer:23, tol:0, unit:"times", why:"Divide 46 by 2 to get 23. Both phrases come from the same corpus, so you can compare the raw counts directly. In a real search, read the example lines too, because some hits may use the words in other ways.", wrongs:[
+    {id:"e5u5-l1-x6", type:"number", q:"This is an invented example for practice. In a practice collection of 2,000,000 words, *heavy rain* appears 46 times and *strong rain* appears 2 times. How many times more often does *heavy rain* appear than *strong rain*?", answer:23, tol:0, unit:"times", why:"Divide 46 by 2 to get 23. Both phrases come from the same collection, so you can compare the raw counts directly. In a real search, read the example lines too, because some hits may use the words in other ways.", wrongs:[
       {v:44, tol:0, why:"You subtracted (46 − 2). The question asks how many times more often, which is a division."},
       {v:48, tol:0, why:"You added the two counts. Divide instead to find how many times larger one is."},
       {v:0.04, tol:0.01, why:"You divided 2 by 46. That tells you how large *strong rain* is compared with *heavy rain*. Turn it around."}
@@ -127,11 +127,11 @@ ICA.addUnit({
     {id:"e5u5-l1-x7", type:"order", q:"Put these steps in a good order for checking a doubtful collocation.", items:[
       {t:"Notice that a phrase feels odd, and write down the two or three alternatives", why:"Start by naming the candidates. You cannot compare what you have not written down."},
       {t:"Look up the noun in a learner’s dictionary and read its examples", why:"It is quick, and it shows the usual partners and any US or UK label."},
-      {t:"Search the candidates in a corpus and compare how many examples each has", why:"A corpus gives evidence from real writing and speech."},
+      {t:"Search the candidates in real English and compare how many examples each has", why:"A search gives evidence from real writing and speech."},
       {t:"Read some of the example lines and note the text types", why:"The numbers alone can mislead. The lines show how people use the phrase."},
       {t:"Write the whole phrase, with an example sentence, in your notebook", why:"The last step makes the result stay in your memory."}
     ]},
-    {id:"e5u5-l1-x8", type:"explain", q:"Toby taught English in the Japanese countryside for two years and is now a master’s student in Japanese linguistics. One of his old students writes: “Why can’t I say *strong rain*? In Japanese we say 強い雨 (*tsuyoi ame*), and 強い means *strong*.” Write the explanation Toby could give.", size:"3–5 sentences", hint:"Is it a grammar rule or a habit? Does Japanese use the same partners as English? What would you tell the student to do?", model:"Your guess makes sense, because 強い雨 is a normal phrase in Japanese and *strong* is a usual translation of 強い. But collocations are habits of each language, not logic. English speakers say *heavy rain* and keep *strong* for things like *wind* and *coffee*. People will understand *strong rain*, so it is not a grammar error, but it sounds a little foreign. The best advice is to learn *heavy rain* as one phrase and to note other partners of *heavy*, such as *heavy traffic* and *heavy snow*. A dictionary or a corpus can confirm a phrase when you are unsure.", points:["Accepts that the guess is sensible, because the Japanese phrase exists","Says that a collocation is a habit of each language and not a grammar rule","Gives the English partners: *heavy rain*, with *strong* used for *wind* and *coffee*","Gives practical advice: learn the whole phrase, and check with a dictionary or corpus"]}
+    {id:"e5u5-l1-x8", type:"explain", q:"Toby taught English in the Japanese countryside for two years and is now a master’s student in Japanese linguistics. One of his old students writes: “Why can’t I say *strong rain*? In Japanese we say 強い雨 (*tsuyoi ame*), and 強い means *strong*.” Write the explanation Toby could give.", size:"3–5 sentences", hint:"Is it a grammar rule or a habit? Does Japanese use the same partners as English? What would you tell the student to do?", model:"Your guess makes sense, because 強い雨 is a normal phrase in Japanese and *strong* is a usual translation of 強い. But collocations are habits of each language, not logic. English speakers say *heavy rain* and keep *strong* for things like *wind* and *coffee*. People will understand *strong rain*, so it is not a grammar error, but it sounds a little foreign. The best advice is to learn *heavy rain* as one phrase and to note other partners of *heavy*, such as *heavy traffic* and *heavy snow*. A dictionary or a search of real English can confirm a phrase when you are unsure.", points:["Accepts that the guess is sensible, because the Japanese phrase exists","Says that a collocation is a habit of each language and not a grammar rule","Gives the English partners: *heavy rain*, with *strong* used for *wind* and *coffee*","Gives practical advice: learn the whole phrase, and check with a dictionary or real examples"]}
    ],
    apply:{
     intro:"Test collocations with real evidence. Everything here is free. COCA at english-corpora.org needs a free account, and free accounts may have daily search limits, so check the site’s current terms.",
@@ -141,7 +141,7 @@ ICA.addUnit({
        "Look up *rain*, *traffic* and *decision*. Write down the adjectives and verbs that the examples or the collocation boxes show.",
        "Choose three phrases and write one short sentence for each."
      ], write:"rain: … traffic: … decision: … my three sentences…"},
-     {t:"Run a corpus check", how:[
+     {t:"Check real usage", how:[
        "Register for free at english-corpora.org and open COCA.",
        "Search for *heavy rain* and then *strong rain*. Compare how many examples each phrase has. Read ten example lines for each.",
        "Then look for the collocates of *rain*, for example with the Collocates or List option. Write down the five adjectives that appear most often before it.",
@@ -153,7 +153,7 @@ ICA.addUnit({
        "At the end of the week, sort your phrases by verb and check any doubtful one in a dictionary."
      ], write:"make: … do: … take: … have: … phrases I was unsure about…"}
     ],
-    proof:"A set of dictionary notes on three nouns and their partners. A short corpus comparison of *heavy rain* and *strong rain* that you can explain in general terms. A one-week page of make, do, take and have phrases."
+    proof:"A set of dictionary notes on three nouns and their partners. A short COCA comparison of *heavy rain* and *strong rain* that you can explain in general terms. A one-week page of make, do, take and have phrases."
    },
    read:[
     {book:"eling", where:"Background reading: the Semantics chapter, sections “The mental lexicon” and “The nature of lexical meaning”", note:"These sections explain how words are stored and what a word’s meaning includes."}
@@ -205,7 +205,7 @@ ICA.addUnit({
     {h:"Formal and informal", body:[
       "Phrasal verbs are very common in speech and in informal writing. Many of them have a single-verb partner of similar meaning, often of Latin or French origin, that sounds more formal.",
       {table:[["Phrasal verb","Single verb","Note"],["find out","discover","*Discover* often suggests something new or unknown. *Find out* is also used for a simple fact: *find out the time*."],["put off","postpone","*Postpone* is more formal and always means to move to a later time."],["call off","cancel","*Call off* is less formal and fits an event: *call off the match*."],["look into","investigate","*Look into* is neutral. *Investigate* is formal and more serious."],["turn down","reject","*Turn down an offer* is polite and common. *Reject* is stronger."],["put up with","tolerate","*Tolerate* is formal. *Put up with* often suggests that you are annoyed."]]},
-      "Do not conclude that the single verb is always better. Many phrasal verbs are normal in careful writing too: *carry out a study*, *point out*, *set up*, *rule out*. A corpus search can show whether a phrase appears in academic or news writing. If a reader’s style guide or your teacher asks for a formal tone, choose the single verb where the meaning is the same, but check the meaning first. *Find out* and *discover* are not always interchangeable.",
+      "Do not conclude that the single verb is always better. Many phrasal verbs are normal in careful writing too: *carry out a study*, *point out*, *set up*, *rule out*. A search of real English can show whether a phrase appears in academic or news writing. If a reader’s style guide or your teacher asks for a formal tone, choose the single verb where the meaning is the same, but check the meaning first. *Find out* and *discover* are not always interchangeable.",
       {h:"US and UK differences"},
       "A few multi-word verbs differ between varieties. Dictionaries label them.",
       {table:[["Idea","More usual in US English","More usual in UK English"],["complete a form","fill out a form","fill in a form (fill out is also used)"],["telephone someone","call someone up","ring someone up, ring someone back"],["have a good relationship","get along with","get on with (get along with is also used)"]]}
@@ -289,7 +289,7 @@ ICA.addUnit({
        "Mark each one as phrasal, prepositional or phrasal-prepositional. Use the pronoun test where there is an object.",
        "Look up three of them in the Cambridge Dictionary or the Oxford Learner’s Dictionaries and write down the pattern, such as *turn sth off*."
      ], write:"Sentence 1… type… pattern… (ten sentences)"},
-     {t:"Run a corpus check on formality", how:[
+     {t:"Check formality in real usage", how:[
        "Register for free at english-corpora.org and open COCA.",
        "Search for a pair such as *find out* and *discover*, or *put off* and *postpone*. Look at the frequency of each and at the text types (spoken, fiction, news, academic).",
        "Read at least ten example lines for each. Write what you found in general terms: which one is more usual in speech, and which one appears more in academic writing."
@@ -300,7 +300,7 @@ ICA.addUnit({
        "Rewrite one sentence for a formal email, using a single verb."
      ], write:"My message… my formal version of one sentence…"}
     ],
-    proof:"A list of ten multi-word verbs with type and pattern. A short corpus comparison of one pair. A message with five multi-word verbs, all with correct word order."
+    proof:"A list of ten multi-word verbs with type and pattern. A short COCA comparison of one pair. A message with five multi-word verbs, all with correct word order."
    },
    read:[
     {book:"eling", where:"Background reading: the Syntax chapter, section “Word order”", note:"It does not cover phrasal verbs by name. It explains why word order carries meaning in English."}
@@ -433,7 +433,7 @@ ICA.addUnit({
        "Look up *a storm in a teacup*, *a tempest in a teapot*, *a skeleton in the cupboard* and *a skeleton in the closet* in the Cambridge Dictionary.",
        "Write down which ones the dictionary labels as UK or US.",
        "Search for one of them in COCA at english-corpora.org (free account needed) and read ten lines. Note the kinds of text in which you find it."
-     ], write:"Phrase… label… what I found in the corpus…"}
+     ], write:"Phrase… label… what I found in COCA…"}
     ],
     proof:"A page of five idioms and five chunks with meanings and labels. A plain-English rewrite of a short message. Notes on one US and UK pair."
    },
@@ -449,7 +449,7 @@ ICA.addUnit({
      "Place words on a scale from informal to formal, and explain why many formal words come from French and Latin",
      "Choose words that suit a reader and a setting",
      "Make a request, a refusal or a disagreement polite with softeners, without sounding unclear",
-     "Check register and connotation with dictionary labels and a corpus"
+     "Check register and connotation with dictionary labels and real examples"
    ],
    learn:[
     {h:"Meaning and feeling", body:[
@@ -481,7 +481,7 @@ ICA.addUnit({
       "A [[hew-euphemism|euphemism]] is a gentler word used in place of a direct one: *pass away* for *die*, *let go* for *fire*, *between jobs* for *unemployed*. They are polite and sometimes useful. But overuse can hide the truth, and in news or legal writing a plain word is often better. Dictionaries often label them."
     ]},
     {h:"How to check register and connotation", body:[
-      {ol:["**Read the dictionary labels.** Learner dictionaries mark words as *formal*, *informal*, *slang*, *old-fashioned*, *offensive*, *approving* or *disapproving*. The Cambridge Dictionary, the Oxford Learner’s Dictionaries and Merriam-Webster all do this in their own ways.","**Read the examples.** The sentences show who says it and where.","**Use a corpus.** In COCA you can compare a formal word with an everyday one, and look at the text types: spoken, fiction, news and academic. Expect a formal word such as *commence* to be rare in spoken text, and check it.","**Listen.** Notice how people speak in a workplace, in a shop and with friends. Copy what suits you."]},
+      {ol:["**Read the dictionary labels.** Learner dictionaries mark words as *formal*, *informal*, *slang*, *old-fashioned*, *offensive*, *approving* or *disapproving*. The Cambridge Dictionary, the Oxford Learner’s Dictionaries and Merriam-Webster all do this in their own ways.","**Read the examples.** The sentences show who says it and where.","**Search real English.** In COCA you can compare a formal word with an everyday one, and look at the text types: spoken, fiction, news and academic. Expect a formal word such as *commence* to be rare in spoken text, and check it.","**Listen.** Notice how people speak in a workplace, in a shop and with friends. Copy what suits you."]},
       "Be careful with slang and offensive words. A word that is friendly between friends in one community may be rude in another. If a dictionary labels a word *offensive* or *taboo*, do not use it unless you are sure of the setting. When you cannot tell, choose a neutral word."
     ]},
     {h:"Common misconceptions", body:[
@@ -542,7 +542,7 @@ ICA.addUnit({
       {t:"Could you open the window, please?", why:"A question with *could* is an indirect request. It is more polite."},
       {t:"I was wondering if you could open the window.", why:"The past tense and a longer frame put more distance, so it is very polite."}
     ]},
-    {id:"e5u5-l4-x7", type:"number", q:"This is an invented example for practice. In a practice corpus, *commence* appears 12 times per million words and *start* appears 600 times per million words. How many times more often does *start* appear than *commence*?", answer:50, tol:0, unit:"times", why:"Both numbers are rates per million words, so you can compare them directly. 600 ÷ 12 = 50. In a real corpus, the text types would also show where each word is used.", wrongs:[
+    {id:"e5u5-l4-x7", type:"number", q:"This is an invented example for practice. In a practice collection of text, *commence* appears 12 times per million words and *start* appears 600 times per million words. How many times more often does *start* appear than *commence*?", answer:50, tol:0, unit:"times", why:"Both numbers are rates per million words, so you can compare them directly. 600 ÷ 12 = 50. In a real collection, the text types would also show where each word is used.", wrongs:[
       {v:588, tol:0, why:"You subtracted (600 − 12). The question asks how many times more often, which is a division."},
       {v:7200, tol:0, why:"You multiplied 600 by 12. Divide to compare the two rates."},
       {v:0.02, tol:0.005, why:"You divided 12 by 600. That compares *commence* with *start*. Turn it around."}
@@ -557,7 +557,7 @@ ICA.addUnit({
        "Copy the label and a short example for each. Write one sentence about the feeling each word gives.",
        "Say which word you would choose in a compliment and which you would avoid."
      ], write:"slim: … skinny: … thin: … my choice and reason…"},
-     {t:"Run a corpus check on register", how:[
+     {t:"Check register in real usage", how:[
        "Register for free at english-corpora.org and open COCA.",
        "Search for a pair such as *commence* and *start*, or *purchase* and *buy*. Look at how often each appears and in which text types (spoken, fiction, news, academic).",
        "Read ten example lines for each word. Write down who uses each one and what kind of text it is.",
@@ -569,7 +569,7 @@ ICA.addUnit({
        "Read your versions aloud. Mark any that sound too nervous, and trim them."
      ], write:"Blunt… softer… softest… (three messages)"}
     ],
-    proof:"Notes on three words with their labels and feelings. A short corpus comparison of one formal and one everyday word. Three messages written at two levels of politeness."
+    proof:"Notes on three words with their labels and feelings. A short COCA comparison of one formal and one everyday word. Three messages written at two levels of politeness."
    },
    read:[
     {book:"eling", where:"Background reading: the Language Variation and Change chapter, section “Language conveys more than semantic meaning”", note:"It explains how a word can carry social meaning as well as its dictionary meaning."}
@@ -695,13 +695,13 @@ ICA.addUnit({
        "Write the Japanese word, its parts and the English meaning.",
        "Look up the pronunciation in a dictionary that shows both US and UK forms, and write down one difference between how English and Japanese speakers say it."
      ], write:"English word… Japanese source… parts… English meaning… pronunciation notes…"},
-     {t:"Run a corpus check", how:[
+     {t:"Check real usage", how:[
        "Register for free at english-corpora.org and open COCA.",
        "Search for *tsunami*. Look at the words that appear before and after it, and the text types where it is found. Read ten lines.",
        "Write down whether the word is used for real waves or for other things, such as *a tsunami of …*, and give one example of each."
      ], write:"What I searched… literal uses… figurative uses… one example of each…"}
     ],
-    proof:"A list of five katakana words with Japanese and English meanings and a kind explanation for each. Notes on the origin of one English word from Japanese. A short corpus check of *tsunami*."
+    proof:"A list of five katakana words with Japanese and English meanings and a kind explanation for each. Notes on the origin of one English word from Japanese. A short COCA check of *tsunami*."
    },
    read:[
     {book:"eling", where:"The Historical Linguistics chapter, sections “Lexical change” and “Semantic change”", note:"They explain how words are borrowed and how their meanings shift over time."}
@@ -730,7 +730,7 @@ ICA.addUnit({
    {"id": "e5u5-q04", "lesson": "e5u5-l1", "level": 2, "q": "Hana writes, “I did a big decision yesterday.” What is the best correction?", "options": [{"t": "I took a big decision yesterday, because *take* is the only correct verb in all English.", "why": "*Take a decision* is typical of UK English. US English more often says *make a decision*."}, {"t": "I made a big decision yesterday.", "ok": true, "why": "Right. We *make* a decision. UK English also uses *take a decision*."}, {"t": "I had a big decision yesterday.", "why": "*Have* does not form a collocation with *decision* in this sense."}, {"t": "I did a big decision yesterday, because *did* is correct in speech.", "why": "*Do* does not go with *decision*."}]},
    {"id": "e5u5-q05", "lesson": "e5u5-l1", "level": 2, "q": "A British manager writes, “We need to take a decision by Friday.” Which statement is accurate?", "options": [{"t": "*Take a decision* is typical of UK English. US English more often says *make a decision*.", "ok": true, "why": "Right. Dictionaries label this difference between varieties."}, {"t": "It is a grammar error in every variety of English.", "why": "It is a normal collocation in UK English."}, {"t": "It means that the manager wants to steal a decision from someone.", "why": "*Take* here is a light verb, not the sense of stealing."}, {"t": "It is an American phrase and a British speaker would never say it.", "why": "It is the other way round. It is more typical of UK English."}]},
    {"id": "e5u5-q06", "lesson": "e5u5-l1", "level": 2, "q": "Both *tall* and *high* describe vertical size. Which phrase is natural?", "options": [{"t": "a high man", "why": "*High* does not describe a person’s height."}, {"t": "a tall price", "why": "*Tall* is not used for prices. The usual collocation is *a high price*."}, {"t": "a big-tall man", "why": "This is not a natural English phrase."}, {"t": "a tall man", "ok": true, "why": "Right. We use *tall* for people. We use *high* for things such as prices and mountains."}]},
-   {"id": "e5u5-q07", "lesson": "e5u5-l1", "level": 3, "q": "Mei searches a corpus. *Heavy rain* has very many examples, and *strong rain* has very few. What is the best conclusion?", "options": [{"t": "*Strong rain* is a grammar error, and the corpus proves it.", "why": "It is not a grammar error. It is an unusual choice."}, {"t": "A corpus cannot say anything about word partners.", "why": "A corpus is one of the best tools for finding collocations."}, {"t": "*Heavy rain* is the usual collocation, and *strong rain* is rare, so I should read the few lines for *strong rain* to see how they are used.", "ok": true, "why": "Right. The corpus gives evidence about usage. The few examples also need to be read, because they may be about something else."}, {"t": "Both phrases are equally usual, because both appear.", "why": "Appearing is not enough. How often each one appears is the evidence."}]},
+   {"id": "e5u5-q07", "lesson": "e5u5-l1", "level": 3, "q": "Mei searches a large collection of real English. *Heavy rain* has very many examples, and *strong rain* has very few. What is the best conclusion?", "options": [{"t": "*Strong rain* is a grammar error, and the search proves it.", "why": "It is not a grammar error. It is an unusual choice."}, {"t": "A search of real English cannot say anything about word partners.", "why": "Real examples are one of the best tools for finding collocations."}, {"t": "*Heavy rain* is the usual collocation, and *strong rain* is rare, so I should read the few lines for *strong rain* to see how they are used.", "ok": true, "why": "Right. The search gives evidence about usage. The few examples also need to be read, because they may be about something else."}, {"t": "Both phrases are equally usual, because both appear.", "why": "Appearing is not enough. How often each one appears is the evidence."}]},
    {"id": "e5u5-q08", "lesson": "e5u5-l1", "level": 3, "q": "Tomás learns vocabulary from lists of single words. He writes, “I made a research on the topic.” What is the best advice?", "options": [{"t": "Learn more single words, because he has a small vocabulary.", "why": "The problem is not the number of words. It is the partner of the word."}, {"t": "Learn each noun with its usual verb, as a whole phrase: *do research*.", "ok": true, "why": "Right. Phrases carry the partner information that single words do not."}, {"t": "Always use *make*, because it is the most common verb.", "why": "*Make* is only one of several light verbs, and it is not right for *research*."}, {"t": "Avoid the word *research* in writing.", "why": "The word is fine. The verb is the problem."}]},
    {"id": "e5u5-q09", "lesson": "e5u5-l2", "level": 1, "q": "Which of these is a **prepositional verb**, which never splits?", "options": [{"t": "turn off", "why": "*Turn off* is a phrasal verb. *Turn it off* is possible."}, {"t": "look after", "ok": true, "why": "Right. *Look after her* keeps the preposition with the object."}, {"t": "pick up", "why": "*Pick up* is a phrasal verb. *Pick it up* is possible."}, {"t": "write down", "why": "*Write down* is a phrasal verb. *Write it down* is possible."}]},
    {"id": "e5u5-q10", "lesson": "e5u5-l2", "level": 1, "q": "Where does a pronoun object (*it*, *them*, *her*) go with a separable phrasal verb?", "options": [{"t": "Between the verb and the particle, as in *turn it off*.", "ok": true, "why": "Right. A pronoun object goes in the middle."}, {"t": "After the particle, as in *turn off it*.", "why": "This is not used. It is a common error."}, {"t": "At the start of the sentence only.", "why": "The pronoun stays near the verb and does not move to the start."}, {"t": "It can go anywhere in the sentence.", "why": "Word order here is fixed."}]},
@@ -782,14 +782,14 @@ ICA.addUnit({
       {h:"US and UK"},
       "Varieties differ. US English often says *take a shower* and *fill out a form*. UK English often says *have a shower* and *fill in a form*, and it also uses *take a decision*. Dictionaries label such differences.",
       {h:"How to check"},
-      {list:["Read the examples and any collocation box in a learner’s dictionary such as the Cambridge Dictionary or the Oxford Learner’s Dictionaries.","Search a corpus such as COCA for two candidates and compare how often each appears.","Read the example lines, not only the numbers."]},
+      {list:["Read the examples and any collocation box in a learner’s dictionary such as the Cambridge Dictionary or the Oxford Learner’s Dictionaries.","Search a collection of real English such as COCA for two candidates and compare how often each appears.","Read the example lines, not only the numbers."]},
       {tip:"Change one word at a time when you compare. That shows exactly where the habit is."}
      ],
      pro:[
-      "Corpus linguists define a collocation statistically: two words that occur together more often than their separate frequencies would predict. Measures such as mutual information and the t-score are used to rank collocates, and each one favors a different kind of partner. A tool may show *heavy* high in a list of collocates of *rain* by one measure and lower by another, so a list is always a view of the data and not a final answer.",
+      "Linguists who study large text collections define a collocation statistically: two words that occur together more often than their separate frequencies would predict. Measures such as mutual information and the t-score are used to rank collocates, and each one favors a different kind of partner. A tool may show *heavy* high in a list of collocates of *rain* by one measure and lower by another, so a list is always a view of the data and not a final answer.",
       "Phraseologists describe a scale from free combinations (*a red car*), through restricted collocations (*heavy rain*), to idioms (*kick the bucket*). The boundaries are not sharp. A useful practical test is substitution: if a near synonym sounds odd in the same frame, the combination is probably a collocation.",
-      "Collocations are also a mark of register and genre. Academic writing has its own set (*conduct a study*, *draw a conclusion*, *raise an issue*), and news writing another. Studies of learner corpora often report collocation errors even in advanced writing. Readers notice them, although they rarely block understanding.",
-      "In teaching, avoid giving a rule for *make* and *do*. Instead give a set of the most common phrases for each, and use a corpus to extend it. Encourage learners to record phrases by noun, with the verb and adjective partners beside it, and to review them in sentences."
+      "Collocations are also a mark of register and genre. Academic writing has its own set (*conduct a study*, *draw a conclusion*, *raise an issue*), and news writing another. Studies of learners’ real writing often report collocation errors even in advanced writing. Readers notice them, although they rarely block understanding.",
+      "In teaching, avoid giving a rule for *make* and *do*. Instead give a set of the most common phrases for each, and use real examples to extend it. Encourage learners to record phrases by noun, with the verb and adjective partners beside it, and to review them in sentences."
      ]},
     related:["phrasal-verbs-english","idioms-and-chunks-english","register-and-connotation"],
     read:[{book:"eling", where:"The Semantics chapter, sections “The mental lexicon” and “The nature of lexical meaning”"}],
@@ -818,7 +818,7 @@ ICA.addUnit({
       "Grammarians do not agree on the terms. Some reserve “phrasal verb” for verb + adverb combinations and use “multi-word verb” as the umbrella; others use “phrasal verb” for all three types. The syntactic tests are more useful than the names. A true particle can follow its object (*turn the light off*), it can be stressed (*turn it OFF*), and it does not form a unit with the noun phrase. A preposition forms a phrase with its noun phrase and cannot be separated from it.",
       "Particle placement is influenced by several factors that work together: pronouns must go in the middle, long or complex objects tend to come after the particle, and new information tends to come late. Stress follows the same pattern, with the particle stressed in phrasal verbs and the verb stressed in prepositional verbs (*LOOK after her*).",
       "Meaning ranges from literal (*take the lid off*), through aspectual (*eat up*, where *up* shows completion), to fully idiomatic (*give up*). The same particle forms different patterns in different verbs, which is why lists organized by particle help less than lists organized by frequency and by verb.",
-      "There are regional differences in preference (*fill in* and *fill out*, *ring up* and *call up*), and new phrasal verbs enter the language continually. Many also give nouns (*to hand out* gives *a handout*). Learners meet some phrasal verbs far more often than others, so it makes sense to study the most frequent ones first and to check frequency in a corpus."
+      "There are regional differences in preference (*fill in* and *fill out*, *ring up* and *call up*), and new phrasal verbs enter the language continually. Many also give nouns (*to hand out* gives *a handout*). Learners meet some phrasal verbs far more often than others, so it makes sense to study the most frequent ones first and to check how often they appear in real English."
      ]},
     related:["collocation-english","idioms-and-chunks-english"],
     read:[{book:"eling", where:"Background reading: the Syntax chapter, section “Word order”"}],
@@ -843,7 +843,7 @@ ICA.addUnit({
      ],
      pro:[
       "Idioms are not compositional: their meaning cannot be built from the meanings of the words and their grammar. They also vary in how fixed they are. *Spill the beans* allows tense (*spilled the beans*) and some passives (*the beans were spilled*) but not replacement of *beans*. Some idioms have a literal reading too (*kick the bucket*), which may be a source of jokes.",
-      "Research on formulaic language suggests that a large part of fluent speech and writing is made of recurring sequences, which are sometimes called lexical bundles when identified statistically in a corpus (*I don’t know if*, *on the other hand*). They differ by register: conversation has bundles of one kind, academic prose another. Knowing them helps both production, because speakers do not need to plan every word, and comprehension, because listeners can predict what comes next.",
+      "Research on formulaic language suggests that a large part of fluent speech and writing is made of recurring sequences, which are sometimes called lexical bundles when they are found by counting in large collections of real text (*I don’t know if*, *on the other hand*). They differ by register: conversation has bundles of one kind, academic prose another. Knowing them helps both production, because speakers do not need to plan every word, and comprehension, because listeners can predict what comes next.",
       "For learners, there is often a gap between recognizing an idiom and using it well. Misuse is more noticeable than avoidance. In communication between speakers who do not share a first language, idioms are a common source of misunderstanding, because they depend on cultural knowledge. Many successful speakers in these settings use plain phrases, check understanding and explain figurative language when they use it. This is a point that the World Englishes elective develops further.",
       "In teaching, choose a small set of high-frequency idioms and chunks, teach them in situations, recycle them over weeks, and teach learners to look them up. Treat idioms as part of reading and listening skills before speaking and writing skills."
      ]},
@@ -868,7 +868,7 @@ ICA.addUnit({
       "After the Norman Conquest of 1066, French was the language of the court and of law in England for a long time. French words entered English, and Latin words followed through writing and scholarship. This is one reason for pairs such as *cow* and *beef*. The origin is a hint, not a rule, because many French and Latin words are completely ordinary (*use*, *people*, *table*).",
       {h:"Politeness"},
       "Japanese has a grammar of politeness (*keigo*). English has no special verb forms, so it uses modal verbs (*could*, *would*), the past tense (*I was wondering*), questions and hedges. Too many softeners hide the message, so the level should fit the person and the setting.",
-      {tip:"A corpus shows register: compare a formal word with an everyday one and look at the text types."}
+      {tip:"A search of real English shows register: compare a formal word with an everyday one and look at the text types."}
      ],
      pro:[
       "Register is a feature of language use that varies with field (what is going on), tenor (the relationship between the speakers) and mode (spoken or written). It is not a property of single words alone: a word has a typical register, and register is realized through a whole set of choices in vocabulary, grammar and organization. Connotation is the evaluative or emotional meaning of a word beyond its denotation. It may be positive, negative or neutral, and it can change over time and across communities.",
@@ -936,7 +936,7 @@ ICA.addUnit({
   terms:[
    {id:"hew-collocation", term:"Collocation", def:"A combination of words that often appear together, such as *heavy rain* or *make a decision*. The usual partners are a habit of the language, not a logical rule.", codex:"collocation-english"},
    {id:"hew-light-verb", term:"Light verb", def:"A very common verb such as *make*, *do*, *take*, *have* or *give* that carries little meaning of its own in a phrase. The noun carries the meaning, as in *take a shower*.", codex:"collocation-english"},
-   {id:"hew-corpus", term:"Corpus", def:"A large collection of real spoken or written text, kept on a computer, that you can search to see how words are used. The plural is *corpora*.", codex:"collocation-english"},
+   {id:"hew-corpus", term:"Collection of real English", def:"A large collection of real spoken or written text, kept on a computer, that you can search to see how words are used. COCA is one example.", codex:"collocation-english"},
    {id:"hew-multi-word-verb", term:"Multi-word verb", def:"A verb that works together with a small word to make one meaning, such as *give up*, *look after* or *put up with*. The three types are phrasal, prepositional and phrasal-prepositional verbs.", codex:"phrasal-verbs-english"},
    {id:"hew-phrasal-verb", term:"Phrasal verb", def:"A verb plus an adverb particle, such as *turn off* or *pick up*. With an object, it can often be split, and a pronoun object goes in the middle: *turn it off*.", codex:"phrasal-verbs-english"},
    {id:"hew-particle", term:"Particle", def:"A short word such as *up*, *off* or *out* that works with a verb to give a new meaning. In speech, it is usually stressed in a phrasal verb.", codex:"phrasal-verbs-english"},
