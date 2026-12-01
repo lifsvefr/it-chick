@@ -53,7 +53,9 @@ ICA.loadAll = function(base, done, opt){
   function one(){ n++; upd(); if (n >= total && !finished){ finished = true; clearTimeout(showT);
     ICA.units.sort(function(a,b){ var ta = ICA.tracks[a.track] ? ICA.tracks[a.track].n : 99, tb = ICA.tracks[b.track] ? ICA.tracks[b.track].n : 99; return ta - tb || a.n - b.n; });
     done(failed);
-    if (ICA.syncOn()) ICA.syncNow({onChange:function(){ try { if (sessionStorage.getItem("itchick-synced-reload")) return; sessionStorage.setItem("itchick-synced-reload", "1"); } catch(e){} location.reload(); }}).then(function(){ try { sessionStorage.removeItem("itchick-synced-reload"); } catch(e){} }).catch(function(){});
+    /* reload once if the sync brought in other data; the flag stays set through that reload so it can't loop */
+    var reloading = false;
+    if (ICA.syncOn()) ICA.syncNow({onChange:function(){ try { if (sessionStorage.getItem("itchick-synced-reload")) return; sessionStorage.setItem("itchick-synced-reload", "1"); } catch(e){} reloading = true; location.reload(); }}).then(function(){ if (!reloading) try { sessionStorage.removeItem("itchick-synced-reload"); } catch(e){} }).catch(function(){});
     if (ui){ ui.classList.add("out"); setTimeout(function(){ if (ui.parentNode) ui.parentNode.removeChild(ui); }, 260); } } }
   /* all files download at once; async=false keeps them running in list order */
   files.forEach(function(f){
@@ -176,6 +178,7 @@ ICA.mergeStores = function(L, R){
   return m;
 };
 /* ---- the sync itself ---- */
+function stable(o){ return JSON.stringify(o, function(k, v){ if (k === "savedAt") return undefined; if (v && typeof v === "object" && !Array.isArray(v)){ var r = {}; Object.keys(v).sort().forEach(function(x){ r[x] = v[x]; }); return r; } return v; }); }
 ICA.syncNow = function(o){
   o = o || {};
   if (syncing) return Promise.resolve();
@@ -184,9 +187,11 @@ ICA.syncNow = function(o){
   syncing = true; clearTimeout(syncT);
   var p = tok ? Promise.resolve(tok) : signIn(!smeta().on);
   return p.then(function(t){ tok = t; return driveGet(tok); }).then(function(rem){
-    var before = JSON.stringify(ICA.load()), merged = ICA.mergeStores(ICA.load(), rem.data);
+    var local = ICA.load(), merged = ICA.mergeStores(local, rem.data);
+    /* "changed" means the learner's data really changed: ignore the save time and key order (both always differ),
+       or every sync looks like a change and the page reloads itself over and over (fixed 2 Dec 2026) */
+    var changed = stable(merged) !== stable(ICA.mergeStores(local, JSON.parse(JSON.stringify(local))));   /* local, put through the same merge, so empty fields the merge adds don't count */
     merged.savedAt = Date.now();
-    var changed = JSON.stringify(merged) !== before;
     ICA.replaceStore(merged, true);
     return drivePut(tok, rem.id, merged).then(function(){ var m = smeta(); m.on = true; m.last = Date.now(); ssave(m); syncing = false; if (changed && o.onChange) o.onChange(); return "ok"; });
   }).catch(function(e){ syncing = false; if (e.message === "signin" && !o.interactive) return "needs-signin"; throw e; });
