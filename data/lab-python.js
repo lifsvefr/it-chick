@@ -29,7 +29,7 @@ window.PLAB = [
  hints:["Each print( ) shows one line. Put the text in straight quotes: print(\"Hello\").", "Copy the punctuation exactly: an exclamation mark at the end of the first line, a period at the end of the second."],
  explain:"`print()` shows whatever is inside its brackets. Text (a **string**) goes in quotes, either \"double\" or 'single', as long as both ends match. Each `print()` ends with a new line."},
 
-{id:"pl-variables", group:"basics", title:"Variables and f-strings", lesson:"t2u8-l2",
+{id:"pl-variables", group:"basics", title:"Variables and f-strings", lesson:"t2u8-l6",
  task:"Make a variable `name` holding the text `Mei`, and a variable `plants` holding the **number** 12. Then use an **f-string** to print:\n\n`Mei is growing 12 plants.`\n\nUse the variables inside the f-string (in `{ }`), so the sentence would change if the variables did.",
  start:"# 1. Make the two variables\n\n# 2. Print the sentence with an f-string\n",
  solution:"name = \"Mei\"\nplants = 12\nprint(f\"{name} is growing {plants} plants.\")",
@@ -65,7 +65,7 @@ window.PLAB = [
  hints:["Division is /. So total / people gives the share (with lots of decimals).", "round(number, 2) rounds to 2 decimal places: round(3.14159, 2) is 3.14."],
  explain:"`/` always gives a decimal number (a **float**). `//` divides and throws away the remainder, which is wrong for money. `round(x, 2)` keeps 2 decimal places. One small surprise: computers store decimals in binary, so sums like 0.1 + 0.2 give 0.30000000000000004. That’s why rounding before you show money matters."},
 
-{id:"pl-input", group:"basics", title:"Ask a question", lesson:"t2u8-l2",
+{id:"pl-input", group:"basics", title:"Ask a question", lesson:"t2u8-l6",
  task:"Ask for the person’s name, then their age, using `input()` twice. Then print:\n\n`Hi Amara! Next year you will be 30.`\n\n(for someone who typed Amara and 29). It must work for any name and age.",
  start:"name = input(\"What's your name? \")\n# Ask for the age, then print the message\n",
  runInputs:["Amara", "29"],
@@ -103,7 +103,7 @@ window.PLAB = [
  hints:["Python checks if, then each elif, top to bottom, and runs only the first one that’s true. else catches everything left.", "“Below 10” is temp < 10. Once that’s ruled out, “up to 24” is temp < 25 (or temp <= 24)."],
  explain:"`if` / `elif` / `else` picks **one** branch: the first condition that’s true. Because the coat case is checked first, the `elif` only sees temperatures of 10 or more, so `temp < 25` is enough. Testing the exact edges (10 and 25) is how you catch “off by one” mistakes with `<` and `<=`."},
 
-{id:"pl-strings", group:"basics", title:"Tidy a name", lesson:"t2u8-l3",
+{id:"pl-strings", group:"basics", title:"Tidy a name", lesson:"t2u8-l7",
  task:"People type names messily. Ask for a full name (first and last, with one space between), then print two lines:\n\n1. the name with extra spaces at the ends removed and each word capitalized: `Mei Tanaka`\n2. a username in lowercase with a dot instead of the space: `Username: mei.tanaka`\n\nFor `  mei TANAKA ` that’s exactly the two lines above.",
  start:"full = input(\"Full name? \")\n",
  runInputs:["  mei TANAKA "],
@@ -154,7 +154,7 @@ window.PLAB = [
  hints:["for item in shopping: runs the indented lines once for each item, with item holding the current one.", "The count line isn’t indented, so it runs once, after the loop. len(shopping) gives the number of items."],
  explain:"`for item in shopping:` repeats the **indented** block once per item. Indentation is how Python knows what’s inside the loop: the last `print` isn’t indented, so it runs once, after the loop finishes."},
 
-{id:"pl-range", group:"loops", title:"Times table", lesson:"t2u8-l4",
+{id:"pl-range", group:"loops", title:"Times table", lesson:"t2u8-l9",
  task:"Ask for a number, then use `range()` to print its times table from 1 to 10. For 7:\n\n`7 x 1 = 7`\n`7 x 2 = 14`\n…\n`7 x 10 = 70`",
  start:"n = int(input(\"Which times table? \"))\n\n",
  runInputs:["7"],
@@ -169,7 +169,7 @@ window.PLAB = [
  hints:["range(1, 11) gives 1, 2, … 10: it stops just before the second number.", "Inside the loop: print(f\"{n} x {i} = {n * i}\")."],
  explain:"`range(start, stop)` counts from `start` up to, but **not including**, `stop`. So `range(1, 11)` is 1 to 10, and `range(10)` is 0 to 9. That “stop is excluded” rule is the source of many off-by-one bugs."},
 
-{id:"pl-while", group:"loops", title:"Savings goal", lesson:"t2u8-l4",
+{id:"pl-while", group:"loops", title:"Savings goal", lesson:"t2u8-l9",
  task:"You save 15 every week. Ask for a goal, then use a `while` loop to print the running total each week until it reaches the goal, and finish with how many weeks it took. For a goal of 100:\n\n`Week 1: 15`\n`Week 2: 30`\n…\n`Week 7: 105`\n`Goal reached in 7 weeks.`",
  start:"goal = int(input(\"Savings goal? \"))\nsaved = 0\nweek = 0\n\n",
  runInputs:["100"],
@@ -204,7 +204,7 @@ window.PLAB = [
  hints:["percent / 100 turns 15 into 0.15. Multiply that by the bill.", "Finish with return round(…, 2). return hands the value back to whoever called the function."],
  explain:"`def` makes a reusable block with a name and **parameters** (`bill`, `percent`). `return` sends a value back, so you can write `total = 40 + tip(40, 15)`. A function that only prints gives back `None`, which is why “print instead of return” is such a common bug."},
 
-{id:"pl-dict", group:"loops", title:"Count words", lesson:"t2u8-l4",
+{id:"pl-dict", group:"loops", title:"Count words", lesson:"t2u8-l8",
  task:"Ask for a sentence. Count how many times each word appears (ignoring capitals) in a dictionary called `counts`, then print each word and its count in the order the words first appear. For `The cat and the hat`:\n\n`the: 2`\n`cat: 1`\n`and: 1`\n`hat: 1`",
  start:"text = input(\"Sentence? \")\ncounts = {}\n\n",
  runInputs:["The cat and the hat"],
@@ -276,7 +276,7 @@ window.PLAB = [
  hints:["Inside the i loop, loop j over range(i + 1, n). Whenever items[j] < items[smallest], set smallest = j.", "After that inner loop (not inside it), swap with items[i], items[smallest] = items[smallest], items[i], then print(items)."],
  explain:"**Selection sort** picks the smallest remaining item and swaps it to the front, one pass at a time. It always makes about n²/2 comparisons, even when the list is already sorted, so it’s **O(n²)**: fine for 5 items, slow for 50,000. Python’s `sorted()` uses a much faster O(n log n) method, so real code uses that."},
 
-{id:"pl-sortkey", group:"algo", title:"Sort books by pages", lesson:"t2u11-l3",
+{id:"pl-sortkey", group:"algo", title:"Sort books by pages", lesson:"t2u11-l6",
  task:"Print the books **longest first**, as pages then title. Books with the same number of pages must stay in their **original order** (Maps of Home was listed before River Songs, so it stays first):\n\n`320 Maps of Home`\n`320 River Songs`\n`210 Night Garden`\n`96 Quick Soups`\n`96 Small Repairs`\n\nUse `sorted()` with a **key function**.",
  start:"books = [\n    {\"title\": \"Maps of Home\", \"pages\": 320},\n    {\"title\": \"Quick Soups\", \"pages\": 96},\n    {\"title\": \"Night Garden\", \"pages\": 210},\n    {\"title\": \"River Songs\", \"pages\": 320},\n    {\"title\": \"Small Repairs\", \"pages\": 96},\n]\n\n# Sort with sorted(…, key=…), then print pages and title for each book\n",
  solution:"books = [\n    {\"title\": \"Maps of Home\", \"pages\": 320},\n    {\"title\": \"Quick Soups\", \"pages\": 96},\n    {\"title\": \"Night Garden\", \"pages\": 210},\n    {\"title\": \"River Songs\", \"pages\": 320},\n    {\"title\": \"Small Repairs\", \"pages\": 96},\n]\n\ndef by_pages(book):\n    return book[\"pages\"]\n\n\nfor book in sorted(books, key=by_pages, reverse=True):\n    print(book[\"pages\"], book[\"title\"])",
@@ -399,7 +399,7 @@ window.PLAB = [
  hints:["The line after for …: belongs inside the loop, so it needs 4 spaces in front.", "“All done!” should happen once, after the loop, so it starts at the left edge."],
  explain:"In Python, indentation **is** the structure: lines indented under `for …:` repeat; the first line back at the left edge runs after the loop. Use 4 spaces per level (most editors insert them when you press Tab)."},
 
-{id:"pl-fix-type", group:"fix", title:"Fix: text and numbers", lesson:"t2u8-l5",
+{id:"pl-fix-type", group:"fix", title:"Fix: text and numbers", lesson:"t2u8-l10",
  task:"This ticket calculator crashes. Press ▶ Run, read the error, and fix it so that for a price of 12 and 3 tickets it prints:\n\n`Total: 36`",
  start:"price = input(\"Price of one ticket? \")\ncount = input(\"How many tickets? \")\ntotal = price * count\nprint(\"Total: \" + total)\n",
  runInputs:["12", "3"],
@@ -415,12 +415,12 @@ window.PLAB = [
  hints:["input() always gives text. \"12\" * \"3\" doesn’t make sense, so convert both with int(…).", "Then \"Total: \" + 36 fails too: you can’t + text and a number. Use str(total), or an f-string."],
  explain:"This is the most common beginner bug: `input()` gives **text**, even when someone types digits. Convert with `int()` (whole numbers) or `float()` (decimals) before math, and convert back with `str()` (or use an f-string) when building a sentence. Fun fact: `\"12\" * 3` is allowed, and gives `\"121212\"`."},
 
-{id:"pl-fix-name", group:"fix", title:"Fix: NameError", lesson:"t2u8-l5",
+{id:"pl-fix-name", group:"fix", title:"Fix: NameError", lesson:"t2u8-l10",
  task:"Two small typos stop this program. Press ▶ Run, read each error (Python stops at the first one), and fix them so it prints:\n\n`My favorite fruit is mango`\n`Thanks for asking!`",
- start:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorite)\nPrint(\"Thanks for asking!\")\n",
+ start:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorit)\nPrint(\"Thanks for asking!\")\n",
  solution:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorite)\nprint(\"Thanks for asking!\")",
  also:["favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorite)\nprint(\"Thanks for asking!\")"],
- traps:[{code:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorite)\nPrint(\"Thanks for asking!\")\n", expect:"Did you mean “favorite”"},
+ traps:[{code:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorit)\nPrint(\"Thanks for asking!\")\n", expect:"Did you mean “favorite”"},
         {code:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + favorite)\nPrint(\"Thanks for asking!\")", expect:"“Print” hasn’t been created"},
         {code:"favorite = \"mango\"\nprint(\"My favorite fruit is \" + \"favorite\")\nprint(\"Thanks for asking!\")", expect:"Expected"},
         {code:"favorite = \"mango\"\nprint(\"My favorite fruit is mango\")\nprint(\"Thanks for asking!\")", expect:"kiwi"}],
@@ -429,7 +429,7 @@ window.PLAB = [
  hints:["A NameError means Python doesn’t know that name. Compare the spelling where the variable is made and where it’s used (letter by letter).", "Python is case-sensitive: print and Print are different names."],
  explain:"`NameError: name '…' is not defined` means a name is used before it exists, usually a typo, a different capital letter, or a missing assignment. Recent versions of Python even suggest the name you probably meant (“Did you mean…?”)."},
 
-{id:"pl-fix-offbyone", group:"fix", title:"Fix: off by one", lesson:"t2u9-l4",
+{id:"pl-fix-offbyone", group:"fix", title:"Fix: off by one", lesson:"t2u9-l12",
  task:"This should number the weekdays from 1 to 5:\n\n`1 Mon`\n`2 Tue`\n`3 Wed`\n`4 Thu`\n`5 Fri`\n\nIt skips Monday and then crashes. Fix it.",
  start:"days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"]\nfor i in range(1, len(days) + 1):\n    print(i, days[i])\n",
  solution:"days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"]\nfor i in range(len(days)):\n    print(i + 1, days[i])",

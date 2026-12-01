@@ -76,18 +76,18 @@ ICA.addUnit({
         "Write big numbers **without commas**: `3000000`, not `3,000,000`. Python reads a comma as a separator between two values.",
         "Division always gives a number with a decimal point, so you see `2000.0`. It means 2,000."
       ]},
-      {h:"How to use the Lab as a scratch page"},
+      {h:"How to use the Python Lab"},
       {ol:[
-        "Tap **Try in Python Lab** above the code. The Lab opens its first challenge, **Say hello**. Here you use it as a **scratch page**, a place to try any code.",
-        "Delete what is in the editor. Type the line. The parentheses `( )` are on the Lab’s key row above your keyboard. The `/` and `*` signs are on your phone keyboard’s symbol page (tap **123** or **?123**).",
-        "Press **▶ Run** (not Check). The result appears under **Output**. On a phone, scroll down to see it.",
-        "To come back to this card, use your browser’s **Back** button (or swipe back)."
+        "Tap **Try in Python Lab** above the code. It opens the Lab’s **Scratchpad**, a blank page for trying any code, with this line already in the editor. Nothing there is checked or marked.",
+        "Press **▶ Run**. The result appears under **Output**, and the page scrolls down to it.",
+        "To type your own code, press **Clear** first. The key row above your keyboard has symbols such as `( ) \" = * /`.",
+        "Tap **‹ Back to the lesson** at the top to come back to this card."
       ]},
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
       "Kenji sends a **6 MB** video clip. Each packet carries **1,200 bytes** of it. How many packets are needed?",
       {list:[
         "Write 6 MB in bytes first (no commas).",
-        "Type one `print( )` line in the Python Lab that divides the bytes by 1,200, and press **▶ Run**.",
+        "In the Scratchpad, press **Clear** and type one `print( )` line that divides the bytes by 1,200. Press **▶ Run**.",
         "Write down the result before you go on. The answer is on the next card."
       ]}
     ]},
@@ -224,7 +224,7 @@ ICA.addUnit({
       "Open TeleGeography’s free map at **submarinecablemap.com**. Move to the coast nearest you and tap one cable. Write down its name and the places it connects. Then zoom in on the coastal city nearest you and count the cables that land there.",
       "**What you should see:** colored lines across the seas. Tapping one shows its name, its length and its landing points (where it comes ashore). Big coastal countries have dozens of cables; small islands may have only one or two.",
       {h:"Your turn 3 · works on a phone · about 5 minutes"},
-      "Light in glass fiber travels at about **200,000 km per second**. An undersea cable is **6,000 km** long. How many **milliseconds** does light take to go one way? Type this in the Python Lab, then predict the round trip (there and back).",
+      "Light in glass fiber travels at about **200,000 km per second**. An undersea cable is **6,000 km** long. How many **milliseconds** does light take to go one way? Run this in the Python Lab, then predict the round trip (there and back).",
       {code:"print(6000 * 1000 / 200000)", lang:"py", label:"Time in milliseconds", pylab:"pl-hello"},
       "The `* 1000` turns seconds into milliseconds. Python does the multiplying and dividing from left to right. Write your two answers down; they are on the next card."
     ]},
@@ -311,7 +311,7 @@ ICA.addUnit({
       "The most familiar kind is an [[ipv4|IPv4]] address: four numbers separated by dots, such as `192.168.1.23`. Each of the four numbers is stored in one [[byte]], which is 8 [[bit|bits]] (8 ones or zeros). 8 bits can make 2⁸ = 256 different patterns. Counting starts at 0, so each number goes from **0 to 255**. An address such as `192.168.1.256` is impossible.",
       "The whole address is 4 bytes, which is 32 bits. That allows 2³² different addresses: about 4.3 billion. 2³² means 2 multiplied by itself 32 times.",
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "Check both numbers in the Python Lab. In Python, `**` means “to the power of”, so `2 ** 8` is 2⁸. Type the two lines, pressing **Enter** at the end of line 1 to start line 2. Then press **▶ Run**.",
+      "Check both numbers in the Python Lab. In Python, `**` means “to the power of”, so `2 ** 8` is 2⁸. Tap **Try in Python Lab**: the two lines are already there. Press **▶ Run**.",
       {code:"print(2 ** 8)\nprint(2 ** 32)", lang:"py", label:"Powers of two", pylab:"pl-hello"},
       "Before you run it, predict the first line. Then write down both results. The answers are on the next card."
     ]},
@@ -730,7 +730,7 @@ ICA.addUnit({
       "If your router offers nothing better than the “replace” rows, ask your ISP for a newer router, or replace it.",
       "The Wi-Fi password matters as much as the setting. Long beats complicated. A **passphrase** of several unrelated words is long and still easy to type. CISA suggests at least 16 characters; the NSA suggests at least 20.",
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
-      "Count the characters in a passphrase with Python. `len( )` counts the characters in a piece of text, and text goes inside quotes. Type this in the Python Lab and press **▶ Run**:",
+      "Count the characters in a passphrase with Python. `len( )` counts the characters in a piece of text, and text goes inside quotes. Run this in the Python Lab:",
       {code:"print(len(\"maple-river-cloud-ticket\"))", lang:"py", label:"Count the characters", pylab:"pl-hello"},
       "Use the Lab’s own `\"` key above the keyboard. Some phone keyboards turn `\"` into curly quotes (“ ”), which Python can’t read.",
       {list:[
@@ -1276,7 +1276,7 @@ ICA.addUnit({
         "Turn on “Wi-Fi only” for photo backups and app updates."
       ]},
       {h:"Your turn 2 · works on a phone · about 5 minutes"},
-      "Tomás has **5 GB** of mobile data left this month. HD video uses up to **3 GB an hour**. How long can he watch? In the Python Lab, type these two lines and press **▶ Run**:",
+      "Tomás has **5 GB** of mobile data left this month. HD video uses up to **3 GB an hour**. How long can he watch? Run these two lines in the Python Lab:",
       {code:"print(5 / 3)\nprint(5 / 3 * 60)", lang:"py", label:"Hours, then minutes", pylab:"pl-hello"},
       "Predict both results first. Then write them down, and say the answer in hours and minutes. It is on the next card."
     ]},

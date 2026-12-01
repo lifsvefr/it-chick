@@ -46,7 +46,7 @@ ICA.addUnit({
           {list:["The loop takes each name in `members` in turn.", "`not in` is True when the name is missing from `paid`. Kenji and Priya are in `paid`, so they are skipped.", "Only the missing names reach `print()`."]},
           {tip:"If you can’t see how to write a step in code, it isn’t small enough yet. Break it down again."},
           {h:"Your turn 1 · works on a phone · about 5 minutes"},
-          "Open the scratch page (the **Try in Python Lab** link on the code above opens the Lab’s first challenge, **Say hello**). Delete what is in the editor. The Lab indents for you after a colon, so **don’t type the spaces at the start of a line**. Type it key by key:",
+          "Use the Lab’s **Scratchpad**, as in Units 8 and 9. **Try in Python Lab** on the code above opens it with that code already in it. Here, press **Clear** and type it yourself. The Lab indents for you after a colon, so **don’t type the spaces at the start of a line**. Inside an indent, **⌫** removes four spaces at a time. Type it key by key, then press **▶ Run**. Tap **‹ Back to the lesson** at the top to return.",
           {ol:["Type `members = [\"Amara\", \"Kenji\", \"Lucía\", \"Priya\", \"Tomás\"]` and press [[kbd:Enter]].", "Type `paid = [\"Kenji\", \"Tomás\"]` and press [[kbd:Enter]] twice.", "Type `for name in members:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `if name not in paid:` and press [[kbd:Enter]]. The Lab adds four more spaces.", "Type `print(name, \"has not paid\")`."]},
           "Press **▶ Run**. Tomás has joined the list and paid, so you should see:",
           {ex:"Amara has not paid\nLucía has not paid\nPriya has not paid", label:"Expected output", mono:true},
@@ -62,10 +62,10 @@ ICA.addUnit({
           {ol:["`biggest = numbers[0]` starts with the first number. `numbers[0]` is the item at position 0.", "The loop looks at every number in turn.", "If a number is bigger than the biggest so far, it becomes the new `biggest`.", "After the loop, `return biggest` hands back the answer. It is not indented under the `for`, so it runs once, after every number has been checked."]},
           "Common pseudocode habits: capital keywords such as SET, IF, FOR EACH, REPEAT and RETURN; indentation to show which steps belong inside a loop or a decision; one action per line. Courses and books use slightly different words. That is normal. Each line just needs to mean one exact thing.",
           {h:"Your turn 2 · works on a phone · about 6 minutes"},
-          "Type `largest.py` on the scratch page. Watch the spaces: after a colon the Lab adds four, and [[kbd:Enter]] keeps the spaces of the line above.",
-          {ol:["Type `def largest(numbers):` and press [[kbd:Enter]].", "Type `biggest = numbers[0]` and press [[kbd:Enter]].", "Type `for n in numbers:` and press [[kbd:Enter]].", "Type `if n > biggest:` and press [[kbd:Enter]].", "Type `biggest = n` and press [[kbd:Enter]].", "Tap **⌫** 8 times, so the cursor is four spaces in. Type `return biggest` and press [[kbd:Enter]].", "Tap **⌫** 4 times, so the cursor is at the left edge. Type `print(largest([4, 9, 2, 9, 7]))`, press [[kbd:Enter]], and type `print(largest([-5, -2, -8]))`."]},
+          "Type `largest.py` in the Scratchpad. Watch the spaces: after a colon the Lab adds four, and [[kbd:Enter]] keeps the spaces of the line above.",
+          {ol:["Type `def largest(numbers):` and press [[kbd:Enter]].", "Type `biggest = numbers[0]` and press [[kbd:Enter]].", "Type `for n in numbers:` and press [[kbd:Enter]].", "Type `if n > biggest:` and press [[kbd:Enter]].", "Type `biggest = n` and press [[kbd:Enter]].", "Tap **⌫** twice, so the cursor is four spaces in. Type `return biggest` and press [[kbd:Enter]].", "Tap **⌫** once, so the cursor is at the left edge. Type `print(largest([4, 9, 2, 9, 7]))`, press [[kbd:Enter]], and type `print(largest([-5, -2, -8]))`."]},
           "Press **▶ Run**. You should see `9` and then `-2`. Now add a third line, `print(largest([6]))`. A list with one number should give `6`.",
-          {tip:"`>` and `<` are on your phone keyboard’s symbol page (tap **123** or **?123**), not on the Lab’s key row."}
+          {tip:"`>` and `<` are on the Lab’s key row above your keyboard."}
         ]},
       {h:"Flowcharts: the plan as a picture", body:[
           "A [[alg-flowchart|flowchart]] draws the same plan as shapes joined by arrows. It shows decisions and loops at a glance. The shapes have standard meanings:",
@@ -96,7 +96,7 @@ ICA.addUnit({
           "Tracing is how you answer “what does this code print?” questions, and it is how you find bugs in your head before you run anything. Go slowly: bugs hide in the steps you skip. Many people trace with a pencil and a sheet of paper next to the screen.",
           {h:"Your turn 3 · works on a phone · about 8 minutes"},
           "First, on paper, draw a trace table with the columns **n** and **biggest**, and trace `largest([3, 8, 5])`. Write one row for each number.",
-          "Then let Python show you its own trace. On the scratch page, add one line to your `largest` function: put the cursor at the end of the line `biggest = n`, press [[kbd:Enter]], tap **⌫** 4 times, and type `print(n, biggest)`. The new line must line up with `if`, so it runs once for every number. Change the `print` lines at the bottom to just `print(largest([3, 8, 5]))`, and press **▶ Run**.",
+          "Then let Python show you its own trace. In the Scratchpad, add one line to your `largest` function: put the cursor at the end of the line `biggest = n`, press [[kbd:Enter]], tap **⌫** once, and type `print(n, biggest)`. The new line must line up with `if`, so it runs once for every number. Change the `print` lines at the bottom to just `print(largest([3, 8, 5]))`, and press **▶ Run**.",
           {ex:"3 3\n8 8\n5 8\n8", label:"Expected output", mono:true},
           "Each of the first three lines is one row of your trace table: the number, then `biggest` after that step. The last line is the answer. Does your paper table match? Printing the values inside a loop like this is the quickest way to trace real code."
         ]},
@@ -109,8 +109,8 @@ ICA.addUnit({
           "The second answer is **0**, a number that isn’t even in the list. The bug is in the plan, not in the Python. Starting at 0 assumes that at least one number is bigger than 0. Starting with the first item assumes nothing. {{debugging-strategies|Unit 10}} shows how to hunt bugs like this, and {{testing-basics|Unit 11}} how to write tests that try edge cases automatically.",
           {warn:"Two tests that pass prove only that those two inputs work. Always add an empty input, a single item and the extremes (very large, negative, ties) before you trust an algorithm."},
           {h:"Your turn 4 · works on a phone · about 8 minutes"},
-          "Make `largest` safe for an empty list: it should return `None` (Python’s “no value” from Unit 8) instead of crashing. Delete everything on the scratch page and type this version:",
-          {ol:["Type `def largest(numbers):` and press [[kbd:Enter]].", "Type `if len(numbers) == 0:` and press [[kbd:Enter]].", "Type `return None` and press [[kbd:Enter]].", "Tap **⌫** 4 times. Type `biggest = numbers[0]` and press [[kbd:Enter]].", "Type the rest of the function as in Your turn 2: `for n in numbers:`, `if n > biggest:`, `biggest = n`, then tap **⌫** 8 times, type `return biggest` and press [[kbd:Enter]].", "Tap **⌫** 4 times, then type `print(largest([6]))` and `print(largest([]))` on two lines."]},
+          "Make `largest` safe for an empty list: it should return `None` (Python’s “no value” from Unit 8) instead of crashing. In the Scratchpad, press **Clear** and type this version:",
+          {ol:["Type `def largest(numbers):` and press [[kbd:Enter]].", "Type `if len(numbers) == 0:` and press [[kbd:Enter]].", "Type `return None` and press [[kbd:Enter]].", "Tap **⌫** once. Type `biggest = numbers[0]` and press [[kbd:Enter]].", "Type the rest of the function as in Your turn 2: `for n in numbers:`, `if n > biggest:`, `biggest = n`, then tap **⌫** twice, type `return biggest` and press [[kbd:Enter]].", "Tap **⌫** once, then type `print(largest([6]))` and `print(largest([]))` on two lines."]},
           {code:['def largest(numbers):','    if len(numbers) == 0:','        return None','    biggest = numbers[0]','    for n in numbers:','        if n > biggest:','            biggest = n','    return biggest','','print(largest([6]))','print(largest([]))'].join("\n"), lang:"py", label:"What your code should look like", pylab:"pl-hello"},
           "Press **▶ Run**. You should see `6` and then `None`. The new `if` is checked first, so an empty list never reaches `numbers[0]`. To see the crash for yourself, delete the two lines of the `if` and run it again: you get `IndexError` on line 2."
         ]},
@@ -172,7 +172,7 @@ ICA.addUnit({
     ],
    apply:{intro:"Plan before you code. You need paper and a pencil (or any notes app) and the Python Lab. Both tasks **work on a phone**.", tasks:[
         {t:"Decompose a task from your own life (works on a phone, about 10 minutes)", how:["Pick a small repetitive task you do: splitting a bill, checking which library books are due, planning a weekly shopping list.", "Write the big task at the top of a page. Split it into 3 to 5 steps. Split any step you can’t picture as code again.", "Stop when each step is something Python can do: a list, a loop, an `if`, a sum, a `print()`."], write:"Paste your decomposition as an indented outline."},
-        {t:"Smallest: pseudocode, Python and a trace (works on a phone, about 15 minutes)", how:["Write pseudocode for **find the smallest number in a list**, starting from the first number (not 0).", "On the scratch page, write a function `smallest(numbers)`. Type it like `largest` in Your turn 2, with `least` instead of `biggest` and `<` instead of `>`.", "Before you run it, trace `smallest([8, 5, 9, 2, 6])` on paper with the columns n and least.", "Add `print(smallest([7, 3, 9, 3]))` and `print(smallest([-1, -6, -2]))` and run. Expected: `3` and `-6`. Then check `smallest([8, 5, 9, 2, 6])` against your trace: it should give `2`."], write:"Paste your pseudocode, your trace table and your Python, with the outputs."}
+        {t:"Smallest: pseudocode, Python and a trace (works on a phone, about 15 minutes)", how:["Write pseudocode for **find the smallest number in a list**, starting from the first number (not 0).", "In the Scratchpad, write a function `smallest(numbers)`. Type it like `largest` in Your turn 2, with `least` instead of `biggest` and `<` instead of `>`.", "Before you run it, trace `smallest([8, 5, 9, 2, 6])` on paper with the columns n and least.", "Add `print(smallest([7, 3, 9, 3]))` and `print(smallest([-1, -6, -2]))` and run. Expected: `3` and `-6`. Then check `smallest([8, 5, 9, 2, 6])` against your trace: it should give `2`."], write:"Paste your pseudocode, your trace table and your Python, with the outputs."}
       ], proof:"A decomposed task of your own. A “smallest number” algorithm as pseudocode and Python, with a trace table that matches Python’s output."},
    read:[
       {book:"ics", where:"Chapter 2, Section 2.1 “Computational Thinking”: the parts “Decomposition” and “Algorithm” (pseudocode and flowcharts)", note:"Written for computer science students, so it moves faster; the figures comparing pseudocode and a flowchart are worth a look."},
@@ -195,7 +195,7 @@ ICA.addUnit({
           {ex:"True\n3\nValueError on line 4\nPython says: list.index(x): x not in list", label:"What the Lab shows", mono:true},
           "“history” is at position 3, because positions start at 0. If the item isn’t there, `.index()` stops the program with a `ValueError`. (The Lab runs Python 3.14. Python 3.13 and older word the message differently: `'science' is not in list`.)",
           {h:"Your turn 1 · works on a phone · about 3 minutes"},
-          "Type the four lines on the scratch page and press **▶ Run**. You should see `True`, `3` and the `ValueError`. Then change line 4 to `print(shelf.index(\"maps\"))` and run again. You should see `0` instead of the error.",
+          "Type the four lines in the Scratchpad and press **▶ Run**. You should see `True`, `3` and the `ValueError`. Then change line 4 to `print(shelf.index(\"maps\"))` and run again. You should see `0` instead of the error.",
           "But **how** do `in` and `.index()` find the item? There are two classic methods. For a big collection, one can be thousands of times faster than the other."
         ]},
       {h:"Linear search: one at a time", body:[
@@ -204,7 +204,7 @@ ICA.addUnit({
           {code:['shelf = ["maps", "poetry", "cooking"]','print(len(shelf))','for i in range(len(shelf)):','    print(i, shelf[i])'].join("\n"), lang:"py", label:"Positions and items", pylab:"pl-hello"},
           {ex:"3\n0 maps\n1 poetry\n2 cooking", label:"What it prints", mono:true},
           {h:"Your turn 2 · works on a phone · about 4 minutes"},
-          "Type the four lines above on the scratch page: after `for i in range(len(shelf)):` press [[kbd:Enter]] and the Lab adds the four spaces. Run it and compare with the output above. Then add `\"music\"` to the end of the list and run again: a fourth line, `3 music`, should appear. The loop adjusts by itself, because `len(shelf)` is now 4.",
+          "Type the four lines above in the Scratchpad: after `for i in range(len(shelf)):` press [[kbd:Enter]] and the Lab adds the four spaces. Run it and compare with the output above. Then add `\"music\"` to the end of the list and run again: a fourth line, `3 music`, should appear. The loop adjusts by itself, because `len(shelf)` is now 4.",
           {h:"The search function"},
           "Now the search itself:",
           {code:['def linear_search(items, target):','    for i in range(len(items)):','        if items[i] == target:','            return i','    return None','','shelf = ["maps", "poetry", "cooking", "history", "music"]','print(linear_search(shelf, "history"))','print(linear_search(shelf, "science"))'].join("\n"), lang:"py", label:"linear_search.py", pylab:"pl-hello"},
@@ -239,7 +239,7 @@ ICA.addUnit({
           "The search for 70 takes exactly the four checks in the diagram and returns 12, the position of 70. The search for 4 also takes four checks: 4 is smaller than every middle item, so `high` keeps moving left until nothing is left.",
           "Those `+ 1` and `- 1` matter. Write `low = mid` instead and, when two items are left, `mid` can land on the same position again and again: the loop never ends. Write `while low < high` and the very last candidate is never checked. Binary search is short but easy to get slightly wrong, so trace it on a tiny list before you trust it.",
           {h:"Your turn 3 · works on a phone · about 6 minutes"},
-          "This code is long to type on a phone, so tap **Copy** on `binary_search.py` and paste it into the scratch page. Run it and compare with the output above.",
+          "This code is long to type on a phone, so open `binary_search.py` with **Try in Python Lab**. Run it and compare with the output above.",
           "Then **predict** before you run: how many `low=… high=… mid=…` lines will `binary_search(ages, 91)` print? 91 is the last item. Change the last line to `print(binary_search(ages, 91))` and run it. You should see **5** lines, then `15`. That is the most binary search ever needs for 16 items."
         ]},
       {h:"Returning two values", body:[
@@ -248,7 +248,7 @@ ICA.addUnit({
           {ex:"2 9", label:"What it prints", mono:true},
           "`return min(numbers), max(numbers)` sends back both values together. `low, high = …` unpacks them: the first value goes into `low`, the second into `high`. The number of names on the left must match the number of values.",
           {h:"Your turn 4 · works on a phone · about 3 minutes"},
-          "Type the five lines on the scratch page (after `def lowest_and_highest(numbers):` and [[kbd:Enter]], the Lab adds four spaces; after the `return` line, tap **⌫** 4 times). Run it: you should see `2 9`. Then change the list to `[15, -3, 8]` and run again: `-3 15`.",
+          "Type the five lines in the Scratchpad (after `def lowest_and_highest(numbers):` and [[kbd:Enter]], the Lab adds four spaces; after the `return` line, tap **⌫** once). Run it: you should see `2 9`. Then change the list to `[15, -3, 8]` and run again: `-3 15`.",
           {lab:"pl-binary", t:"Challenge 14, Binary search, count the checks: return the position and the number of checks (works on a phone)"}
         ]},
       {h:"Counting the checks", body:[
@@ -259,7 +259,7 @@ ICA.addUnit({
           {code:['n = 1000','halvings = 0','while n > 1:','    n = n // 2','    halvings += 1','print(halvings, "halvings, so", halvings + 1, "checks at most")'].join("\n"), lang:"py", label:"Count the halvings", pylab:"pl-hello"},
           {ex:"9 halvings, so 10 checks at most", label:"What it prints", mono:true},
           {h:"Your turn 5 · works on a phone · about 5 minutes"},
-          "Type the program on the scratch page. After `n = n // 2` press [[kbd:Enter]]: the new line keeps four spaces, which is right for `halvings += 1`. Press [[kbd:Enter]] again, tap **⌫** 4 times, then type the `print` line. Run it and check that you get the line above.",
+          "Type the program in the Scratchpad. After `n = n // 2` press [[kbd:Enter]]: the new line keeps four spaces, which is right for `halvings += 1`. Press [[kbd:Enter]] again, tap **⌫** once, then type the `print` line. Run it and check that you get the line above.",
           "Now change the first line to each number in the table below and run again. Check that you get the same answers:",
           {table:[
               ["Items (n)", "Linear search, worst", "Binary search, worst"],
@@ -350,7 +350,7 @@ ICA.addUnit({
       {id:"t2u11-l2-x8", type:"explain", after:6, q:"Explain why binary search can find a name in a sorted list of a million names in about 20 checks. Linear search might need a million. Also explain why the list must be sorted.", hint:"How much does one look at the middle rule out? How many times can you halve a million?", model:"Linear search checks items one at a time, so in the worst case it looks at every one of the million names. Binary search looks at the middle item first. Because the list is sorted, that one comparison tells it which half the name must be in, so the other half is thrown away. Each check halves what is left, and a million can only be halved about 20 times before one item remains, so doubling the list adds just one check. On unsorted data, ruling out half is no longer safe, so binary search gives wrong answers.", points:["Says linear search may check every item (n checks)", "Says binary search checks the middle and rules out half", "Says each check halves what is left (about 20 halvings for a million)", "Says it relies on sorted data and gives wrong answers otherwise"]}
     ],
    apply:{intro:"Count the checks yourself, and play the halving game. Both tasks **work on a phone**.", tasks:[
-        {t:"Count the checks of a linear search (works on a phone, about 15 minutes)", how:["On the scratch page, paste `linear_search` from the lesson (tap **Copy** on the code). Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in round brackets. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to Lab challenge 14 on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
+        {t:"Count the checks of a linear search (works on a phone, about 15 minutes)", how:["Open `linear_search` from the lesson with **Try in Python Lab**. Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in round brackets. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to Lab challenge 14 on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
         {t:"Play the guessing game by hand (works anywhere, about 5 minutes)", how:["Ask someone to think of a number from 1 to 100 (or write one down and hide it).", "Always guess the middle of what is still possible, and write down each guess and each “higher” or “lower”.", "Repeat three times. Did you ever need more than 7 guesses?"], write:"Write down your guesses for one round, and how many it took."}
       ], proof:"A table of linear and binary search checks for four targets. A record of a guessing game that took 7 guesses or fewer."},
    read:[
@@ -381,8 +381,8 @@ ICA.addUnit({
           {ol:["The **outer** loop takes `row = 1`.", "For that one row, the **inner** loop runs completely: `col` is `\"a\"`, then `\"b\"`. That prints `1 a` and `1 b`.", "Only then does the outer loop move on to `row = 2`, and the inner loop runs completely again. The same happens for `row = 3`.", "`print(\"done\")` is at the left edge, outside both loops, so it runs once at the end."]},
           "So the inner `print` runs **3 × 2 = 6** times: once for every pair of a row and a column. Keep that multiplication in mind. It is why nested loops get slow when both lists are long (Lesson 5).",
           {h:"Your turn 1 · works on a phone · about 4 minutes"},
-          "Type the program on the scratch page, key by key:",
-          {ol:["Type `for row in [1, 2, 3]:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `for col in [\"a\", \"b\"]:` and press [[kbd:Enter]]. The Lab adds four more (eight in all).", "Type `print(row, col)` and press [[kbd:Enter]].", "Tap **⌫** 8 times to reach the left edge, and type `print(\"done\")`."]},
+          "Type the program in the Scratchpad, key by key:",
+          {ol:["Type `for row in [1, 2, 3]:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `for col in [\"a\", \"b\"]:` and press [[kbd:Enter]]. The Lab adds four more (eight in all).", "Type `print(row, col)` and press [[kbd:Enter]].", "Tap **⌫** twice to reach the left edge, and type `print(\"done\")`."]},
           "Run it and compare with the output above. Then **predict**: if the inner list is `[\"a\", \"b\", \"c\"]`, how many lines appear before `done`? Change it and run. You should see 9 lines (3 × 3), from `1 a` to `3 c`."
         ]},
       {h:"Swapping two items", body:[
@@ -392,7 +392,7 @@ ICA.addUnit({
           "`a, b = b, a` works like the two-value `return` in Lesson 2. Python first reads both values on the right (9 and 5), then puts them into the names on the left, in that order. So `a` gets 9 and `b` gets 5. The second example swaps the items at positions 0 and 1 of a list in the same way.",
           "Why not just write `a = b` and then `b = a`? Try it in your head: after `a = b`, both are 9, and the 5 is lost. The one-line swap avoids that.",
           {h:"Your turn 2 · works on a phone · about 3 minutes"},
-          "Type the second part on the scratch page: `items = [29, 10, 14]`, then `items[0], items[1] = items[1], items[0]`, then `print(items)`. Run it: `[10, 29, 14]`. Now change the middle line so it swaps positions **0 and 2** instead. You should see `[14, 10, 29]`."
+          "Type the second part in the Scratchpad: `items = [29, 10, 14]`, then `items[0], items[1] = items[1], items[0]`, then `print(items)`. Run it: `[10, 29, 14]`. Now change the middle line so it swaps positions **0 and 2** instead. You should see `[14, 10, 29]`."
         ]},
       {h:"Selection sort: pick the smallest", body:[
           "[[alg-selection-sort|Selection sort]] works like this: find the smallest item and swap it to the front. Then find the smallest of the rest and swap it into second place. Keep going until everything is in place.",
@@ -429,7 +429,7 @@ ICA.addUnit({
             ]},
           "For a moment an item appears twice. That is the gap: the old copy is overwritten when 13 drops in.",
           {h:"Your turn 3 · works on a phone · about 6 minutes"},
-          "Tap **Copy** on `insertion_sort.py` and paste it into the scratch page. Now make it print the list after each step. Tap at the end of the line `items[j + 1] = current` and press [[kbd:Enter]]. The new line keeps eight spaces, which puts it inside the `for` loop but after the `while`. Type `print(items)`. Delete the last line, `print(scores)`, and run:",
+          "Open `insertion_sort.py` with **Try in Python Lab**. Now make it print the list after each step. Tap at the end of the line `items[j + 1] = current` and press [[kbd:Enter]]. The new line keeps eight spaces, which puts it inside the `for` loop but after the `while`. Type `print(items)`. Delete the last line, `print(scores)`, and run:",
           {ex:"[10, 29, 14, 37, 13]\n[10, 14, 29, 37, 13]\n[10, 14, 29, 37, 13]\n[10, 13, 14, 29, 37]", label:"Expected output", mono:true},
           "Compare with the diagram: one line per step. The third line equals the second because 37 stayed where it was."
         ]},
@@ -440,7 +440,7 @@ ICA.addUnit({
           {ex:"10\n8\n190\n19\n190", label:"What it prints", mono:true},
           "`list(range(20))` is the numbers 0 to 19, already sorted. `list(range(20, 0, -1))` counts down from 20 to 1 (the third number, -1, is the step), so it is sorted backward.",
           {h:"Your turn 4 · works on a phone · about 5 minutes"},
-          "Tap **Copy** on `count_comparisons.py`, paste it into the scratch page and run it. Check that you get the five numbers above. Then add one more line at the bottom: `print(insertion_count([1, 2, 3, 5, 4]))`. **Predict** first: 2, 3 and 5 are each checked once against the item to their left, and 4 needs two comparisons (with 5, then with 3). You should see `5`.",
+          "Open `count_comparisons.py` with **Try in Python Lab** and run it. Check that you get the five numbers above. Then add one more line at the bottom: `print(insertion_count([1, 2, 3, 5, 4]))`. **Predict** first: 2, 3 and 5 are each checked once against the item to their left, and 4 needs two comparisons (with 5, then with 3). You should see `5`.",
           "Here are real counts for bigger lists. The shuffled lists were made with Python’s `random.shuffle()`, so another shuffle gives slightly different numbers in that column:",
           {table:[
               ["Items", "Selection (any order)", "Insertion, shuffled", "Insertion, already sorted"],
@@ -502,7 +502,7 @@ ICA.addUnit({
     ],
    apply:{intro:"Sort by hand, then count what the code does. Both tasks **work on a phone**.", tasks:[
         {t:"Sort cards by hand (works anywhere, about 10 minutes)", how:["Take 6 playing cards (or write 6 numbers on scraps of paper) and shuffle them.", "Sort them with **selection sort**: write down the row after each pass, and count your comparisons. You should count 15.", "Shuffle again and sort with **insertion sort**, writing the row after each step and counting comparisons. Your count depends on the shuffle: anywhere from 5 to 15."], write:"Paste both sequences of rows and your two comparison counts."},
-        {t:"Count comparisons on a shuffled list (works on a phone, about 10 minutes)", how:["Paste `count_comparisons.py` from the lesson into the scratch page and delete its five `print` lines.", "At the bottom, type `import random`, then `nums = list(range(20))`, then `random.shuffle(nums)`. `random.shuffle()` mixes a list into a random order (Unit 8 used the same `random` module for dice).", "Type `print(nums)`, then `print(selection_count(nums[:]), insertion_count(nums[:]))`. `nums[:]` is a slice of the whole list, which makes a copy, so each sort starts from the same shuffled list.", "Run it three times. Selection sort should show 190 every time; insertion sort less, usually somewhere around 110 (the most it can ever be is 190, on a list sorted backward)."], write:"Paste your three shuffled lists and counts. Which method likes sorted data?"}
+        {t:"Count comparisons on a shuffled list (works on a phone, about 10 minutes)", how:["Open `count_comparisons.py` from the lesson with **Try in Python Lab** and delete its five `print` lines.", "At the bottom, type `import random`, then `nums = list(range(20))`, then `random.shuffle(nums)`. `random.shuffle()` mixes a list into a random order (Unit 8 used the same `random` module for dice).", "Type `print(nums)`, then `print(selection_count(nums[:]), insertion_count(nums[:]))`. `nums[:]` is a slice of the whole list, which makes a copy, so each sort starts from the same shuffled list.", "Run it three times. Selection sort should show 190 every time; insertion sort less, usually somewhere around 110 (the most it can ever be is 190, on a list sorted backward)."], write:"Paste your three shuffled lists and counts. Which method likes sorted data?"}
       ], proof:"Hand-sorted cards with every pass written down. Comparison counts for both methods on three shuffled lists."},
    read:[
       {book:"ics", where:"Chapter 3, Section 3.5 “Sample Algorithms by Problem”: “Sorting”", note:"Goes on to merge sort, quicksort and heapsort, the faster methods this lesson doesn’t cover."},
@@ -530,7 +530,7 @@ ICA.addUnit({
           {ex:"[60, 72, 95]\n[72, 95, 60]\n[60, 72, 95]\n[95, 72, 60]", label:"What it prints", mono:true},
           "Line 2 makes a new list and leaves `scores` alone, so line 4 still shows the old order. Line 5 sorts `scores` itself. `reverse=True` turns the order around.",
           {h:"Your turn 1 · works on a phone · about 3 minutes"},
-          "On the scratch page, type these three lines and **predict** what they print before you run them:",
+          "In the Scratchpad, type these three lines and **predict** what they print before you run them:",
           {code:['scores = [72, 95, 60]','scores = scores.sort()','print(scores)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
           "You should see `None`. `.sort()` sorted the list and then returned `None`, and line 2 stored that `None` in `scores`. The sorted list is lost. Fix line 2 so the program prints `[60, 72, 95]`: either write `scores.sort()` on its own, or `scores = sorted(scores)`."
         ]},
@@ -558,8 +558,8 @@ ICA.addUnit({
           {ex:"['cake', 'jam', 'tea']\n['cake', 'tea', 'jam']", label:"What it prints", mono:true},
           "Sorting a dictionary gives its keys. Without a key function they are in A to Z order; with `key=counts.get` they are in order of their values: 9, 4, 2.",
           {h:"Your turn 3 · works on a phone · about 5 minutes"},
-          "Write a key function that sorts words by their **last letter**. `word[-1]` is the last character of a string (Unit 8). Type it on the scratch page:",
-          {ol:["Type `def last_letter(word):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `return word[-1]` and press [[kbd:Enter]] twice.", "Tap **⌫** 4 times. Type `words = [\"kiwi\", \"plum\", \"fig\", \"lime\"]` and press [[kbd:Enter]].", "Type `print(sorted(words, key=last_letter))`."]},
+          "Write a key function that sorts words by their **last letter**. `word[-1]` is the last character of a string (Unit 8). Type it in the Scratchpad:",
+          {ol:["Type `def last_letter(word):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `return word[-1]` and press [[kbd:Enter]] twice.", "Tap **⌫** once. Type `words = [\"kiwi\", \"plum\", \"fig\", \"lime\"]` and press [[kbd:Enter]].", "Type `print(sorted(words, key=last_letter))`."]},
           "Run it. The last letters are i, m, g and e, so you should see `['lime', 'fig', 'kiwi', 'plum']`. If you see a `TypeError`, check that you wrote `key=last_letter` with no brackets after the name."
         ]},
       {h:"Tuples and stable sorting", body:[
@@ -573,7 +573,7 @@ ICA.addUnit({
           "Stability lets you sort by two things. Sort by the less important thing first (say, name), then by the more important one (say, time). Runners with the same time stay in name order.",
           {tip:"You may see `key=lambda runner: runner[1]`. A `lambda` is a tiny function written in one line, with no name. It does exactly what `by_time` does; a named function is often easier to read."},
           {h:"Your turn 4 · works on a phone · about 4 minutes"},
-          "Tap **Copy** on the runners code and paste it into the scratch page. Run it and check the output. Then change the last line to `print(sorted(runners, key=by_time, reverse=True))` and **predict** the order before you run it. You should see `[('Hana', 31), ('Sione', 31), ('Tomás', 28), ('Mei', 28)]`: slowest first, and the ties still in their original order.",
+          "Open the runners code with **Try in Python Lab**. Run it and check the output. Then change the last line to `print(sorted(runners, key=by_time, reverse=True))` and **predict** the order before you run it. You should see `[('Hana', 31), ('Sione', 31), ('Tomás', 28), ('Mei', 28)]`: slowest first, and the ties still in their original order.",
           {lab:"pl-sortkey", t:"Challenge 16, Sort books by pages: longest first, ties in their original order (works on a phone)"}
         ]},
       {h:"Common misconceptions", body:[
@@ -617,7 +617,7 @@ ICA.addUnit({
         ]}
     ],
    apply:{intro:"Sort real data the Python way. Both tasks **work on a phone**.", tasks:[
-        {t:"Sort your own records (works on a phone, about 15 minutes)", how:["On the scratch page, make a list of at least five dictionaries about something you know, such as books, recipes or plants. Give each one a `\"name\"` and a number, such as `{\"name\": \"Basil\", \"days\": 4}`.", "Write a key function that returns the number, and print the records sorted by it, smallest first.", "Print them sorted by name ignoring capitals. Your key function can return `item[\"name\"].lower()`.", "Print them by the number, largest first, with `reverse=True`.", "Add two records with the same number and check that they stay in their original order."], write:"Paste your code and the three outputs."},
+        {t:"Sort your own records (works on a phone, about 15 minutes)", how:["In the Scratchpad, make a list of at least five dictionaries about something you know, such as books, recipes or plants. Give each one a `\"name\"` and a number, such as `{\"name\": \"Basil\", \"days\": 4}`.", "Write a key function that returns the number, and print the records sorted by it, smallest first.", "Print them sorted by name ignoring capitals. Your key function can return `item[\"name\"].lower()`.", "Print them by the number, largest first, with `reverse=True`.", "Add two records with the same number and check that they stay in their original order."], write:"Paste your code and the three outputs."},
         {t:"Two-step sort (works on a phone, about 10 minutes)", how:["Make a list of tuples of a name and a score, with at least two ties, such as `[(\"Sione\", 7), (\"Ana\", 9), (\"Mei\", 7), (\"Dmitri\", 9)]`.", "Sort it by name first: `by_name = sorted(results)` (tuples are compared item by item, so the names decide).", "Then sort that result by score, highest first, with a key function that returns position 1 and `reverse=True`.", "For the example you should get `[('Ana', 9), ('Dmitri', 9), ('Mei', 7), ('Sione', 7)]`: highest score first, and names in A to Z order inside each score."], write:"Paste your code and output, and say which step kept the names in order."}
       ], proof:"Your own records sorted three ways with key functions. A two-step sort where ties stay in name order."},
    read:[
@@ -645,8 +645,8 @@ ICA.addUnit({
           {ex:"10 10\n20 20\n40 40", label:"What it prints", mono:true},
           "One loop over `n` items takes `n` steps. Double `n`, and the steps double.",
           {h:"Your turn 1 · works on a phone · about 4 minutes"},
-          "Type `one_loop.py` on the scratch page, key by key:",
-          {ol:["Type `for n in [10, 20, 40]:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `steps = 0` and press [[kbd:Enter]].", "Type `for i in range(n):` and press [[kbd:Enter]]. Now there are eight spaces.", "Type `steps += 1` and press [[kbd:Enter]].", "Tap **⌫** 4 times (back to four spaces) and type `print(n, steps)`."]},
+          "Type `one_loop.py` in the Scratchpad, key by key:",
+          {ol:["Type `for n in [10, 20, 40]:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `steps = 0` and press [[kbd:Enter]].", "Type `for i in range(n):` and press [[kbd:Enter]]. Now there are eight spaces.", "Type `steps += 1` and press [[kbd:Enter]].", "Tap **⌫** once (back to four spaces) and type `print(n, steps)`."]},
           "Run it and check you get the three lines above. The `print` must line up with the inner `for`, so it runs once per size, after the inner loop has finished.",
           {h:"2. A loop inside a loop"},
           {code:['for n in [10, 20, 40]:','    steps = 0','    for i in range(n):','        for j in range(n):','            steps += 1','    print(n, steps)'].join("\n"), lang:"py", label:"nested_loop.py", pylab:"pl-hello"},
@@ -659,7 +659,7 @@ ICA.addUnit({
           {ex:"16 4\n32 5\n64 6", label:"What it prints", mono:true},
           "This is the halving you met in binary search. The steps are the number of times you can halve n before you reach 1: that is **log₂ n**. Worked example: 16 → 8 → 4 → 2 → 1 is 4 halvings. Double n to 32, and you need just **one** more halving to get back to 16.",
           {h:"Your turn 3 · works on a phone · about 5 minutes"},
-          "Tap **Copy** on `halving_loop.py`, paste it into the scratch page and run it. Then change the list in the first line to `[1000, 2000, 1000000]`. **Predict** before you run: 1,000 needs 9 halvings (Lesson 2’s worked example). You should see `1000 9`, `2000 10` and `1000000 19`.",
+          "Open `halving_loop.py` with **Try in Python Lab** and run it. Then change the list in the first line to `[1000, 2000, 1000000]`. **Predict** before you run: 1,000 needs 9 halvings (Lesson 2’s worked example). You should see `1000 9`, `2000 10` and `1000000 19`.",
           "Put the three results side by side:",
           {table:[
               ["n", "One loop", "Nested loop", "Halving loop"],
@@ -692,7 +692,7 @@ ICA.addUnit({
           {list:["`1_000_000` is a million. Python lets you put underscores in long numbers to make them easier to read; they don’t change the value.", "Take a reading, run the code you are interested in, take another reading, and subtract.", "Time **only** the part you care about. Here the list is built before the first reading, so building it isn’t counted.", "`f\"{elapsed:.5f}\"` shows the number with 5 decimal places (Unit 8)."]},
           "999,999 is the last item in that list, so `in` has to check all million items: linear search’s worst case.",
           {h:"Your turn 4 · works on a phone · about 4 minutes"},
-          "Tap **Copy**, paste the program into the scratch page and run it three times. Write down the three times: they will not be the same. Then change `999_999 in numbers` to `0 in numbers` and run again. 0 is the first item, so the search stops at once and the time should be far smaller.",
+          "Open the program with **Try in Python Lab** and run it three times. Write down the three times: they will not be the same. Then change `999_999 in numbers` to `0 in numbers` and run again. 0 is the first item, so the search stops at once and the time should be far smaller.",
           "Because timings vary, run code several times and compare typical values, not one lucky or unlucky run. Python also has a `timeit` module that repeats code for you. The Python Lab runs Python inside your browser, which is usually slower than Python installed on a computer, so only compare timings made in the same place."
         ]},
       {h:"The doubling test", body:[
@@ -701,7 +701,7 @@ ICA.addUnit({
           {ex:"1000 0.019 seconds\n2000 0.071 seconds\n4000 0.279 seconds", label:"One run (your times will differ)", mono:true},
           "Work out the ratio of each time to the one before it: 0.071 ÷ 0.019 is about 3.7, and 0.279 ÷ 0.071 is about 3.9. Each time the list doubles, the time goes up about **four** times, just as the n² step count predicts. Real timings wobble, so the ratios are close to 4 rather than exactly 4.",
           {h:"Your turn 5 · works on a phone · about 5 minutes"},
-          "Tap **Copy**, paste `doubling_test.py` into the scratch page and run it twice. Work out your ratios with a calculator. Are they near 4? On a slow phone, if the Lab stops the program after 4 seconds, change the sizes to `[500, 1000, 2000]`."
+          "Open `doubling_test.py` with **Try in Python Lab** and run it twice. Work out your ratios with a calculator. Are they near 4? On a slow phone, if the Lab stops the program after 4 seconds, change the sizes to `[500, 1000, 2000]`."
         ]},
       {h:"Hidden loops and sets", body:[
           "You can often see the growth just by looking at the loops:",
@@ -712,7 +712,7 @@ ICA.addUnit({
           {ex:"2\nTrue\nFalse", label:"What it prints", mono:true},
           {list:["`set()` makes an empty set. (Empty `{}` would make a dictionary, not a set.)", "`.add()` puts an item in. Adding “tea” a second time changes nothing, because a set never holds duplicates. That is why `len(seen)` is 2.", "`in` asks whether an item is there, as with lists, but much faster on big data.", "A set with items can also be written with curly brackets: `{\"tea\", \"jam\"}`. If you print a set, the order of its items can differ from run to run."]},
           {h:"Your turn 6 · works on a phone · about 3 minutes"},
-          "Type the seven lines on the scratch page and run them. Then add `seen.add(\"cake\")` before the last line and run again: the last two lines should now be `True` and `True`, and the first `3`.",
+          "Type the seven lines in the Scratchpad and run them. Then add `seen.add(\"cake\")` before the last line and run again: the last two lines should now be `True` and `True`, and the first `3`.",
           {h:"Two ways to find a duplicate"},
           {code:['def has_duplicate_slow(items):','    for i in range(len(items)):','        for j in range(i + 1, len(items)):','            if items[i] == items[j]:','                return True','    return False','','def has_duplicate_fast(items):','    seen = set()','    for item in items:','        if item in seen:','            return True','        seen.add(item)','    return False'].join("\n"), lang:"py", label:"Two duplicate checkers"},
           "Both give the same answers. The first compares every pair: a nested loop, O(n²). The second remembers what it has seen in a set, and each `in` check is O(1), so the whole function is O(n). One run on a laptop, with the same Python the Lab uses and lists that had no duplicates (the worst case), gave these times. Yours will differ:",
@@ -785,7 +785,7 @@ ICA.addUnit({
         ]}
     ],
    apply:{intro:"Measure real code and watch growth happen. Both tasks **work on a phone**; on a computer you can try bigger sizes.", tasks:[
-        {t:"List or set? (works on a phone, about 10 minutes)", how:["Paste the `perf_counter` example into the scratch page. Run it three times and write down the times.", "Change the third line to `numbers = set(range(1_000_000))`, which makes a set of the same million numbers. Also change `.5f` to `.7f` in the last line: the set is so fast that 5 decimal places show only `0.00000`. Run it three times again.", "Compare. The set should be hundreds or thousands of times faster for `999_999 in numbers`."], write:"Paste your six times and say why the set is faster."},
+        {t:"List or set? (works on a phone, about 10 minutes)", how:["Open the `perf_counter` example with **Try in Python Lab**. Run it three times and write down the times.", "Change the third line to `numbers = set(range(1_000_000))`, which makes a set of the same million numbers. Also change `.5f` to `.7f` in the last line: the set is so fast that 5 decimal places show only `0.00000`. Run it three times again.", "Compare. The set should be hundreds or thousands of times faster for `999_999 in numbers`."], write:"Paste your six times and say why the set is faster."},
         {t:"Fix a hidden nested loop (works on a phone, about 15 minutes)", how:["Write a function `in_both(list_a, list_b)` that returns a list of the items that appear in both lists. Use a `for` loop over `list_a` with `if item in list_b:` inside.", "Time it with `list_a = list(range(5000))` and `list_b = list(range(2500, 7500))`. It should find 2,500 items.", "Now write `in_both_fast`, which first makes `seen = set(list_b)` and then checks `if item in seen:`. Time it on the same lists.", "On a computer, try 20,000 items too. The slow version takes about 16 times as long as for 5,000 (4 × 4); the fast one about 4 times."], write:"Paste your two functions, their times, and the line that made the slow version slow."}
       ], proof:"Timings that show a set lookup beating a list lookup. A hidden nested loop made fast with a set, with times for both versions."},
    read:[
@@ -809,8 +809,8 @@ ICA.addUnit({
           {ex:"3\n2\n1\nLift-off!", label:"What it prints", mono:true},
           "`countdown(3)` prints 3 and calls `countdown(2)`, which prints 2 and calls `countdown(1)`, and so on. When `n` reaches 0, the function prints “Lift-off!” and makes **no** further call. That is what was missing from the version in the warm-up.",
           {h:"Your turn 1 · works on a phone · about 5 minutes"},
-          "Type `countdown.py` on the scratch page, key by key:",
-          {ol:["Type `def countdown(n):` and press [[kbd:Enter]].", "Type `if n == 0:` and press [[kbd:Enter]].", "Type `print(\"Lift-off!\")` and press [[kbd:Enter]].", "Tap **⌫** 4 times. Type `else:` and press [[kbd:Enter]].", "Type `print(n)` and press [[kbd:Enter]], then `countdown(n - 1)` and press [[kbd:Enter]].", "Tap **⌫** 8 times to reach the left edge, and type `countdown(3)`."]},
+          "Type `countdown.py` in the Scratchpad, key by key:",
+          {ol:["Type `def countdown(n):` and press [[kbd:Enter]].", "Type `if n == 0:` and press [[kbd:Enter]].", "Type `print(\"Lift-off!\")` and press [[kbd:Enter]].", "Tap **⌫** once. Type `else:` and press [[kbd:Enter]].", "Type `print(n)` and press [[kbd:Enter]], then `countdown(n - 1)` and press [[kbd:Enter]].", "Tap **⌫** twice to reach the left edge, and type `countdown(3)`."]},
           "Run it and compare with the output above. Then change the last line to `countdown(5)`: you should see 5, 4, 3, 2, 1 and `Lift-off!`."
         ]},
       {h:"Base case and recursive case", body:[
@@ -829,7 +829,7 @@ ICA.addUnit({
           {ex:"start 3\nstart 2\nstart 1\nbase case, return 1\nfinish 2 return 2\nfinish 3 return 6\n6", label:"What it prints", mono:true},
           "All three calls **start** before any of them **finishes**. The last call to start, `factorial(1)`, is the first to finish.",
           {h:"Your turn 2 · works on a phone · about 4 minutes"},
-          "Tap **Copy** on `factorial_trace.py`, paste it into the scratch page and run it. Then change the last line to `print(factorial(4))`. **Predict** the first line and the last two lines before you run it. You should see `start 4` first, then `finish 4 return 24` and `24` at the end.",
+          "Open `factorial_trace.py` with **Try in Python Lab** and run it. Then change the last line to `print(factorial(4))`. **Predict** the first line and the last two lines before you run it. You should see `start 4` first, then `finish 4 return 24` and `24` at the end.",
           {key:"Two questions for any recursive function: where does it stop (base case)? And does every call get closer to stopping?"}
         ]},
       {h:"The call stack", body:[
@@ -838,7 +838,7 @@ ICA.addUnit({
           "You have already seen the stack: a {{py-errors-tracebacks|traceback}} (Unit 8) lists the calls that were on the stack when the error happened, with the newest call last.",
           "The stack can’t grow forever. Python stops runaway recursion with a `RecursionError` before it can crash. Standard Python allows about 1,000 calls; after `import sys`, `print(sys.getrecursionlimit())` shows the limit (1000 in the Lab).",
           {h:"Your turn 3 · works on a phone · about 3 minutes"},
-          "See the error for yourself. Delete everything on the scratch page and type the warm-up’s countdown, which has no base case: `def countdown(n):`, [[kbd:Enter]], `print(n)`, [[kbd:Enter]], `countdown(n - 1)`, [[kbd:Enter]], tap **⌫** 4 times, then `countdown(3)`. Run it.",
+          "See the error for yourself. In the Scratchpad, press **Clear** and type the warm-up’s countdown, which has no base case: `def countdown(n):`, [[kbd:Enter]], `print(n)`, [[kbd:Enter]], `countdown(n - 1)`, [[kbd:Enter]], tap **⌫** once, then `countdown(3)`. Run it.",
           "You should see a long column of numbers going down past 0, to about -990. Then a `RecursionError`, and Python says `maximum recursion depth exceeded`. Nothing is harmed; Python stopped the program on purpose.",
           "A `RecursionError` almost always means a missing base case, or a recursive case that doesn’t get smaller. Fix the function. Python can raise the limit, but that only hides the bug, and Python’s documentation warns that a limit set too high can crash Python itself."
         ]},
@@ -851,8 +851,8 @@ ICA.addUnit({
           {ex:"16\n0", label:"What it prints", mono:true},
           {list:["Base case: the total of an empty list is 0.", "Recursive case: the first number plus the total of the rest. `sum_list([5, 2, 9])` is 5 + `sum_list([2, 9])`, which is 5 + 2 + `sum_list([9])`, which is 5 + 2 + 9 + `sum_list([])`, which is 5 + 2 + 9 + 0 = 16.", "Every call passes a list one item shorter, so it is sure to reach the empty list."]},
           {h:"Your turn 4 · works on a phone · about 5 minutes"},
-          "Type `sum_list.py` on the scratch page:",
-          {ol:["Type `def sum_list(numbers):` and press [[kbd:Enter]].", "Type `if len(numbers) == 0:` and press [[kbd:Enter]].", "Type `return 0` and press [[kbd:Enter]].", "Tap **⌫** 4 times. Type `return numbers[0] + sum_list(numbers[1:])` and press [[kbd:Enter]].", "Tap **⌫** 4 times. Type `print(sum_list([5, 2, 9]))`, press [[kbd:Enter]], and type `print(sum_list([]))`."]},
+          "Type `sum_list.py` in the Scratchpad:",
+          {ol:["Type `def sum_list(numbers):` and press [[kbd:Enter]].", "Type `if len(numbers) == 0:` and press [[kbd:Enter]].", "Type `return 0` and press [[kbd:Enter]].", "Tap **⌫** once. Type `return numbers[0] + sum_list(numbers[1:])` and press [[kbd:Enter]].", "Tap **⌫** once. Type `print(sum_list([5, 2, 9]))`, press [[kbd:Enter]], and type `print(sum_list([]))`."]},
           "Run it: `16` and `0`. Now make a copy that **counts** the items instead of adding them: change every `sum_list` to `count_list` (four places), and change `numbers[0] +` to `1 +`. Run it: you should see `3` and `0`."
         ]},
       {h:"When recursion fits, and when a loop is better", body:[
@@ -873,7 +873,7 @@ ICA.addUnit({
           "Binary search (Lesson 2) can also be written recursively: each call searches one half, which is a smaller binary search. On a million items that is only about 20 calls deep, far below the limit, because each call halves the problem. Fast sorting methods such as merge sort work in the same way. In everyday Python, though, loops are more common.",
           {lab:"pl-recursion", t:"Challenge 18, Total a list of lists: fix `total` with recursion (works on a phone)"},
           {h:"Your turn 5 · works on a phone · about 6 minutes"},
-          "After the Lab challenge, try a variation on the scratch page. Paste `total` from above and change it to `count_numbers`, which **counts** the numbers instead of adding them: rename the function in its `def` line and in the line where it calls itself, and change `result += item` to `result += 1`. Then print `count_numbers([1, [2, 3], [4, [5, 6]]])` and `count_numbers([[], [7, []], 1])`. You should see `6` and `2`."
+          "After the Lab challenge, try a variation in the Scratchpad. Open `total` from above with **Try in Python Lab** and change it to `count_numbers`, which **counts** the numbers instead of adding them: rename the function in its `def` line and in the line where it calls itself, and change `result += item` to `result += 1`. Then print `count_numbers([1, [2, 3], [4, [5, 6]]])` and `count_numbers([[], [7, []], 1])`. You should see `6` and `2`."
         ]},
       {h:"Common misconceptions", body:[
           {list:["**“A function can’t call itself.”** It can; it just needs a base case.", "**“Recursion is faster than a loop.”** Usually it isn’t, in Python. Choose it when it makes the code clearer.", "**“Fix a RecursionError by raising the limit.”** Fix the base case or make each call smaller.", "**“`items[1:]` removes the first item from the list.”** It makes a new, shorter list. The original list is unchanged.", "**“The first call finishes first.”** The newest call, at the top of the stack, finishes first."]}
@@ -947,7 +947,7 @@ ICA.addUnit({
           {ex:"3 2 4\n3 2 4", label:"What it prints (Python 3.13 and 3.14)", mono:true},
           "Setting the seed to 7 again restarts the same sequence, so the second line repeats the first. That is useful for testing and for sharing results: anyone who runs your program gets your numbers. Without a seed, Python picks a different starting point each run.",
           {h:"Your turn 1 · works on a phone · about 3 minutes"},
-          "Type the program on the scratch page and run it twice. Both runs should show `3 2 4` twice. Then delete **both** `random.seed(7)` lines and run it a few more times: now the numbers change every run.",
+          "Type the program in the Scratchpad and run it twice. Both runs should show `3 2 4` twice. Then delete **both** `random.seed(7)` lines and run it a few more times: now the numbers change every run.",
           {tip:"Python’s documentation says its `random` module can change its formulas between versions, so a seed gives the same numbers on the same Python version. The Lab runs Python 3.14."},
           {warn:"Python’s documentation also warns that the `random` module must not be used for security, such as passwords or secret links. Use the `secrets` module for that."}
         ]},
@@ -957,8 +957,8 @@ ICA.addUnit({
           {ex:"1 1038\n2 1020\n3 1000\n4 969\n5 953\n6 1020", label:"What it prints (Python 3.13 and 3.14)", mono:true},
           "Each face comes up close to 1,000 times, as you would expect from a fair die, but not exactly: that is chance at work.",
           {h:"Your turn 2 · works on a phone · about 6 minutes"},
-          "Type `dice.py` on the scratch page:",
-          {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(7)` and press [[kbd:Enter]].", "Type `counts = {}` and press [[kbd:Enter]].", "Type `for roll in range(6000):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `face = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `counts[face] = counts.get(face, 0) + 1` and press [[kbd:Enter]] twice.", "Tap **⌫** 4 times. Type `for face in range(1, 7):` and press [[kbd:Enter]].", "Type `print(face, counts[face])`."]},
+          "Type `dice.py` in the Scratchpad:",
+          {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(7)` and press [[kbd:Enter]].", "Type `counts = {}` and press [[kbd:Enter]].", "Type `for roll in range(6000):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `face = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `counts[face] = counts.get(face, 0) + 1` and press [[kbd:Enter]] twice.", "Tap **⌫** once. Type `for face in range(1, 7):` and press [[kbd:Enter]].", "Type `print(face, counts[face])`."]},
           "Run it and compare with the output above. Then change `6000` to `60` and run again. With only 60 rolls, the counts are much further from even. Fewer rolls, more chance."
         ]},
       {h:"Monte Carlo: estimate by trying many times", body:[
@@ -970,14 +970,14 @@ ICA.addUnit({
           {ex:"Chance one roll is NOT a six: 5 in 6, or 5/6.\nChance four rolls are ALL not six: 5/6 × 5/6 × 5/6 × 5/6\n  = 625/1296 ≈ 0.482\nSo the chance of AT LEAST ONE six = 1 − 0.482 ≈ 0.518", label:"Worked example: the exact answer", mono:true},
           "With 100 trials the estimate (0.5) was rough. With 10,000 and 100,000 it was within about 0.003 of the exact answer. **More trials usually means a closer estimate**, though never a guaranteed exact one. Monte Carlo is most useful when there is **no** easy exact answer, such as how long a line at a ticket office gets.",
           {h:"Your turn 3 · works on a phone · about 4 minutes"},
-          "Tap **Copy** on `six.py`, paste it into the scratch page and run it. Check the three lines. Then change `at_least_one_six(4)` to `at_least_one_six(1)`, one roll. **Predict**: the estimate should come close to 1/6, about 0.167. Run it and see.",
+          "Open `six.py` with **Try in Python Lab** and run it. Check the three lines. Then change `at_least_one_six(4)` to `at_least_one_six(1)`, one roll. **Predict**: the estimate should come close to 1/6, about 0.167. Run it and see.",
           {tip:"The Lab stops any program after 4 seconds. 100,000 trials take about a second on a laptop, but can take longer on an older phone. If the Lab stops it, remove `100_000` from the list."}
         ]},
       {h:"Your own simulation: two dice", body:[
           "What is the chance that two dice show the same number? Exact reasoning first: whatever the first die shows, the second has 1 chance in 6 to match it. So the answer is 1/6, about 0.167. Now check it with a simulation that you write yourself.",
           {h:"Your turn 4 · works on a phone · about 8 minutes"},
-          "Delete everything on the scratch page and type:",
-          {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(1)` and press [[kbd:Enter]].", "Type `trials = 10_000` and press [[kbd:Enter]], then `matches = 0` and press [[kbd:Enter]].", "Type `for _ in range(trials):` and press [[kbd:Enter]].", "Type `a = random.randint(1, 6)` and press [[kbd:Enter]], then `b = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `if a == b:` and press [[kbd:Enter]], then `matches += 1` and press [[kbd:Enter]].", "Tap **⌫** 8 times to reach the left edge, and type `print(matches / trials)`."]},
+          "In the Scratchpad, press **Clear** and type:",
+          {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(1)` and press [[kbd:Enter]].", "Type `trials = 10_000` and press [[kbd:Enter]], then `matches = 0` and press [[kbd:Enter]].", "Type `for _ in range(trials):` and press [[kbd:Enter]].", "Type `a = random.randint(1, 6)` and press [[kbd:Enter]], then `b = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `if a == b:` and press [[kbd:Enter]], then `matches += 1` and press [[kbd:Enter]].", "Tap **⌫** twice to reach the left edge, and type `print(matches / trials)`."]},
           {code:['import random','','random.seed(1)','trials = 10_000','matches = 0','for _ in range(trials):','    a = random.randint(1, 6)','    b = random.randint(1, 6)','    if a == b:','        matches += 1','print(matches / trials)'].join("\n"), lang:"py", label:"What your code should look like", pylab:"pl-hello"},
           "Run it. You should see `0.1641` (on Python 3.13 and 3.14), close to the exact 0.167. Then remove the `random.seed(1)` line and run it three times. Each run gives a slightly different estimate, all near 0.167."
         ]},

@@ -279,7 +279,7 @@ ICA.blocks = function(list){
     if (b.beyond) return '<div class="callout beyond"><b class="h">Beyond the book</b>'+ICA.md(b.beyond)+'</div>';
     if (b.fix) return '<div class="callout fix"><b class="h">Textbook check</b>'+ICA.md(b.fix)+'</div>';
     if (b.code !== undefined){ var cid = "cb" + Math.random().toString(36).slice(2, 8); ICA.codes = ICA.codes || {}; ICA.codes[cid] = b.code;
-      return '<figure class="codeblk"><figcaption><span>'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'">Try in Web Lab</a>' : '')+(b.pylab ? '<a href="'+ICA.base+'labs/python.html#'+ICA.esc(b.pylab)+'">Try in Python Lab</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
+      return '<figure class="codeblk"><figcaption><span>'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'">Try in Web Lab</a>' : '')+(b.pylab ? '<a href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
@@ -545,10 +545,13 @@ ICA.topbar = function(title){
   document.body.insertBefore(bar, document.body.firstChild);
   return bar;
 };
-/* remember the lesson a lab link was opened from */
+/* remember the lesson a lab link was opened from; "Try in Python Lab" also carries its code sample to the Scratchpad */
 document.addEventListener("click", function(e){
-  var a = e.target.closest && e.target.closest('a[href*="labs/"]'); if (!a || !/\/quests\//.test(location.pathname)) return;
-  try { sessionStorage.setItem("itchick-lab-from", location.href); } catch(x){}
+  var a = e.target.closest && e.target.closest('a[href*="labs/"]'); if (!a) return;
+  try {
+    var pc = a.getAttribute("data-pyload"); if (pc && ICA.codes && ICA.codes[pc] != null) sessionStorage.setItem("itchick-py-load", ICA.codes[pc]);
+    if (/\/quests\//.test(location.pathname)) sessionStorage.setItem("itchick-lab-from", location.href);
+  } catch(x){}
 }, true);
 
 /* =====================================================================

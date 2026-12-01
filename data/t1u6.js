@@ -958,17 +958,17 @@ ICA.addUnit({
       ]},
       "Both are correct, but “rates up 25%” sounds dramatic and “rates up 1 point” sounds small. Good reporting says which one it means.",
       {h:"How to use the Python Lab"},
-      "The **Python Lab** runs real Python code inside this app, even on a phone. Python is a programming language, and you will use it here as a calculator that shows its working. Every **Try in Python Lab** link opens a practice challenge page in the Lab, called **Say hello**. Ignore the task written there and the orange **Check** button. Use the page as a **scratch page**, a place to try any code:",
+      "The **Python Lab** runs real Python code inside this app, even on a phone. Python is a programming language, and you will use it here as a calculator that shows its working. Every **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked:",
       {ol:[
-        "Tap **Try in Python Lab**. Delete what is in the editor.",
-        "Type the code. Above your keyboard, the Lab shows keys for symbols such as `( )`. The signs `-`, `*` (multiply) and `/` (divide) are on your keyboard’s symbol page (tap **123** or **?123**). On an iPhone, `*` is one page further: tap **#+=**.",
-        "Press **▶ Run** (not Check). The result appears under **Output**. Your ✓ for that challenge stays even after you type other code there.",
-        "To come back to this lesson, use your browser’s **Back** button. The Lab page has no link back to the lesson."
+        "Tap **Try in Python Lab** above a code sample. You can change the code or add lines.",
+        "Above your keyboard, the Lab shows keys for symbols such as `( ) - * /`. `*` means multiply and `/` means divide. **Clear** empties the editor.",
+        "Press **▶ Run**. The result appears under **Output**, and the page scrolls down to it.",
+        "Tap **‹ Back to the lesson** at the top to come back here."
       ]},
       "`print( )` shows the result of whatever is inside its parentheses, the round marks `( )`. Python works out the inner parentheses first, just like a calculator.",
       {h:"Your turn 1 · works on a phone · about 8 minutes"},
-      "Type these two lines and run them. Predict each answer first.",
-      {code:['print(5 - 4)','print((5 - 4) / 4 * 100)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
+      "Predict each answer first. Then tap **Try in Python Lab** and press **▶ Run**.",
+      {code:['print(5 - 4)','print((5 - 4) / 4 * 100)'].join("\n"), lang:"py", label:"Predict, then run this", pylab:"pl-hello"},
       "The expected output is on the next card."
     ]},
     {h:"Relative and absolute risk", body:[
@@ -980,7 +980,7 @@ ICA.addUnit({
       {key:"When you see a percentage or “times the risk”, ask for the starting number. Big relative changes in small numbers are still small numbers."},
       {h:"Your turn 2 · works on a phone · about 8 minutes"},
       "Check the worked example with code. Then calculate a new one: a bus ticket price goes from 2 to 3 (dollars or any money). What is the percent change?",
-      {code:['print(2 / 1)','print(2 - 1)','print((3 - 2) / 2 * 100)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
+      {code:['print(2 / 1)','print(2 - 1)','print((3 - 2) / 2 * 100)'].join("\n"), lang:"py", label:"Run this", pylab:"pl-hello"},
       "The expected output comes after the practice questions that follow."
     ]},
     {h:"Charts that distort", body:[
@@ -994,7 +994,7 @@ ICA.addUnit({
       {tip:"Before reading a chart’s message, read its labels: title, axes, units, start values, time period and source. It takes ten seconds."},
       {h:"Your turn 3 · works on a phone · about 10 minutes"},
       "Measure the trick in the top chart on the previous card: Library A has 520 visitors and Library B has 500, but the bars start at 490, so each bar’s visible height is its value minus 490. Run this to compare how tall the bars **look** with how big the numbers **really** are. Then add a third line that works out the real percent difference between 520 and 500.",
-      {code:['print((520 - 490) / (500 - 490))','print(520 / 500)'].join("\n"), lang:"py", label:"Type this, then add a third line", pylab:"pl-hello"},
+      {code:['print((520 - 490) / (500 - 490))','print(520 / 500)'].join("\n"), lang:"py", label:"Run this, then add a third line", pylab:"pl-hello"},
       "The expected output comes right after the next question."
     ]},
     {h:"Correlation is not causation", body:[
@@ -1041,7 +1041,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice on real numbers and charts you meet this week.", tasks:[
-     {t:"Question one statistic (works on a phone, about 15 minutes)", how:["Find a headline or post with a percentage, “times the risk” or a big number.","Ask: compared with what? out of how many? over what period? percent or percentage points? relative or absolute?","If the post gives the old and new numbers, calculate the percent change in the Python Lab scratch page with `print((new - old) / old * 100)`, putting in the real numbers.","Write an honest one-line version."], write:"The claim… My calculation… My honest version…"},
+     {t:"Question one statistic (works on a phone, about 15 minutes)", how:["Find a headline or post with a percentage, “times the risk” or a big number.","Ask: compared with what? out of how many? over what period? percent or percentage points? relative or absolute?","If the post gives the old and new numbers, calculate the percent change in the Python Lab’s **Scratchpad** with `print((new - old) / old * 100)`, putting in the real numbers.","Write an honest one-line version."], write:"The claim… My calculation… My honest version…"},
      {t:"Read one chart’s labels first (works on a phone, about 10 minutes)", how:["Find a chart in the news, a report or social media.","Before reading its message, note the title, the axis labels, the units, where each axis starts, the time period and the source.","If it’s a bar chart that doesn’t start at zero, work out how much taller the biggest bar looks than the smallest, as in Your turn 3."], write:"The chart… What the labels show… Fair or misleading?"}
    ], proof:"Three Python calculations with the expected output, one statistic rewritten honestly, and one chart checked label-first."},
    read:[

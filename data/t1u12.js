@@ -47,14 +47,15 @@ ICA.addUnit({
         "`print(\"Total:\", total)` shows the text `Total:` and then the value of `total`. Python drops the extra zero, so 7.50 is shown as `7.5`."
       ]},
       {h:"How to use the Python Lab"},
-      "The **Python Lab** runs real Python inside this app, so you need nothing else, even on a phone. Every **Try in Python Lab** link above a code sample opens the Lab’s first challenge, **Say hello**. In these lessons you use it as a **scratch page**, a place to try any code:",
+      "The **Python Lab** runs real Python inside this app, so you need nothing else, even on a phone. Every **Try in Python Lab** button above a code sample opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked:",
       {ol:[
-        "Tap **Try in Python Lab**. Delete what is in the editor.",
-        "Type the code. Above your keyboard, the Lab shows keys for symbols such as `( ) \" = #`. Use the Lab’s own `\"` key: some phone keyboards change `\"` into curly quotes (“ ”), which Python can’t read. The `*` sign is on your keyboard’s symbol page (tap **123** or **?123**).",
-        "Press **▶ Run** (not Check). The result appears under **Output**. Your ✓ for that challenge stays even after you type other code there."
+        "Tap **Try in Python Lab**. You can change the code or add lines. To write your own program, press **Clear** first, or open the Python Lab and choose **Scratchpad**.",
+        "Above your keyboard, the Lab shows keys for symbols such as `( ) \" = # * /`. Use the Lab’s own `\"` key: some phone keyboards change `\"` into curly quotes (“ ”), which Python can’t read.",
+        "Press **▶ Run**. The result appears under **Output**, and the page scrolls down to it.",
+        "Tap **‹ Back to the lesson** at the top to come back here."
       ]},
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "Open the scratch page and type the five lines of `bus.py` above. Before you press **▶ Run**, say what you expect to see. Then run it. You should see `Total: 7.5`.",
+      "Tap **Try in Python Lab** above `bus.py`. Before you press **▶ Run**, say what you expect to see. Then run it. You should see `Total: 7.5`.",
       "Now change line 2 to `tickets = 4`. Predict the new output first, then run it again. You should see:",
       {ex:"Total: 10.0", label:"Expected output", mono:true},
       "4 × 2.50 is 10. Python shows `10.0` and not `10` because `price` has a decimal point, so the answer is a decimal number too. Lesson 2 of these four explains why.",
@@ -86,7 +87,7 @@ ICA.addUnit({
       "Python checks the grammar of the **whole file** before it runs anything. If a quote or bracket is missing, you get a [[sw-syntax-error|syntax error]], and **no line runs at all**, not even the first one. Other mistakes, such as a misspelled name, are found only when Python reaches that line. Everything above it has already run.",
       "When something goes wrong, the Lab shows the error type (such as `SyntaxError` or `NameError`), the line number, **Python says:** with Python’s own message, and a short explanation in plain words.",
       {h:"Your turn 3 · works on a phone · about 8 minutes"},
-      "Type this into the scratch page and press **▶ Run**. You should see `Bus tickets`, then `Total: 7.5`.",
+      "Tap **Try in Python Lab** above this code and press **▶ Run**. You should see `Bus tickets`, then `Total: 7.5`.",
       {code:['print("Bus tickets")','tickets = 3','price = 2.50','total = tickets * price','print("Total:", total)'].join("\n"), lang:"py", label:"Start with this", pylab:"pl-hello"},
       "Now break line 5 on purpose, one change at a time. After each change, predict what you will see, press **▶ Run**, compare with the table, then undo the change.",
       {table:[
@@ -167,7 +168,7 @@ ICA.addUnit({
        chromeos:["Open a page in Chrome and press [[kbd:Ctrl]] + [[kbd:U]].","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. On a school or work Chromebook, an administrator may have blocked viewing source; if so, use the phone steps."],
        phone:["**Android (Chrome):** tap the address bar, move to the very start of the address, type `view-source:` in front of it (as in `view-source:https://example.org`) and go. Find the `<title>` and look for `<script`. Expected for example.org: the title is `Example Domain`, with no script.","**iPhone:** Safari can’t show a page’s source. Use the small web page in the section “Families of languages” instead: write down what its `<title>` says (`Garden club`) and copy the one line of JavaScript."]
      }, write:"The title you found, and whether the page had any JavaScript"},
-     {t:"A program for a calculation you really do (works on a phone, about 10 minutes)", how:["Choose something you calculate often: the cost of several bus fares, the price of 6 notebooks, minutes of practice in a week.","In the scratch page, write a comment on line 1 and store two values in two names, like `bus.py`.","Work out the answer with `*` and store it in a third name. Show it with `print()`.","Check the answer with a calculator. Then change one value and predict the new answer before you run it again."], write:"Your program, and its output before and after your change"}
+     {t:"A program for a calculation you really do (works on a phone, about 10 minutes)", how:["Choose something you calculate often: the cost of several bus fares, the price of 6 notebooks, minutes of practice in a week.","Open the Python Lab’s **Scratchpad**. Write a comment on line 1 and store two values in two names, like `bus.py`.","Work out the answer with `*` and store it in a third name. Show it with `print()`.","Check the answer with a calculator. Then change one value and predict the new answer before you run it again."], write:"Your program, and its output before and after your change"}
    ], proof:"You’ve run, changed and broken a short Python program, and you know which error stops everything and which stops at its line. You’ve found markup and JavaScript in a web page’s source."},
    read:[
      {book:"ics", where:"Section 7.1 “Programming Language Foundations”: “The Implementation of HLLs” (compilation and interpretation)", note:"Written for computer science students. Read for the ideas; skip the details of particular languages."}
@@ -198,8 +199,8 @@ ICA.addUnit({
       "Python calls these types `str`, `int`, `float` and `bool`. It has no separate character type: one letter is simply a string of length 1.",
       "The same symbols behave differently with different types. With integers, `5 + 1` gives `6`. With strings, `\"5\" + \"1\"` joins them and gives `\"51\"`.",
       {h:"Your turn 1 · works on a phone · about 4 minutes"},
-      "In Python, `type()` tells you a value’s type. Predict each line, then type all four into the scratch page and run them.",
-      {code:['print(5 + 1)','print("5" + "1")','print(type(2.5))','print(type(True))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
+      "In Python, `type()` tells you a value’s type. Predict each line, then run all four in the Lab.",
+      {code:['print(5 + 1)','print("5" + "1")','print(type(2.5))','print(type(True))'].join("\n"), lang:"py", label:"Predict, then run this", pylab:"pl-hello"},
       {ex:"6\n51\n<class 'float'>\n<class 'bool'>", label:"Expected output", mono:true},
       "Now add a fifth line, `print(type(\"2.5\"))`, and predict it first. Expected: `<class 'str'>`. The quotes make it text, even though it looks like a number."
     ]},
@@ -213,7 +214,7 @@ ICA.addUnit({
       ]},
       "Floats have one surprise. Computers store them in binary, and binary can’t hold 0.1 exactly, so tiny errors appear. That’s why code that handles money often counts in whole cents, as integers.",
       {h:"Your turn 2 · works on a phone · about 3 minutes"},
-      {code:['print(0.1 + 0.2)','print(10 + 20)','print(30 / 100)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
+      {code:['print(0.1 + 0.2)','print(10 + 20)','print(30 / 100)'].join("\n"), lang:"py", label:"Predict, then run this", pylab:"pl-hello"},
       {ex:"0.30000000000000004\n30\n0.3", label:"Expected output", mono:true},
       "Line 1 shows the float error. Line 2 does the same sum in whole cents, which is exact. Line 3 turns 30 cents back into 0.3 only to show it. (`/` means divide.)",
       {key:"Count it: integer. Measure it: float. Read it: string. Ask yes or no: Boolean."}
@@ -238,7 +239,7 @@ ICA.addUnit({
       ]},
       "Line 5 shows `4 7.5`. Many people expect `4 10.0`. But line 3 worked out `total` **once**, when `tickets` was 3. Changing `tickets` on line 4 doesn’t go back and change `total`. A variable keeps its value until a line stores a new one.",
       {h:"Your turn 3 · works on a phone · about 6 minutes"},
-      "Type the program above into the scratch page and run it. Expected: `4 7.5`.",
+      "Tap **Try in Python Lab** above the program and run it. Expected: `4 7.5`.",
       "Now add a new line, `total = tickets * price`, between line 4 and the `print()` line. Trace it on paper first: what are `tickets` and `total` now? Then run it.",
       {ex:"4 10.0", label:"Expected output", mono:true},
       {key:"A variable holds one value at a time. `=` stores a new value; nothing changes until a line says so."}
@@ -289,7 +290,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use types and tracing on real things around you.", tasks:[
      {t:"Name the data types in a real form (works on a phone, about 10 minutes)", how:["Open any sign-up, booking or settings form: an online shop’s address form, a library account page, your phone’s alarm settings. Don’t submit anything.","List each field and write the data type it should be stored as: string, integer, float, Boolean, a date, or a choice from a fixed list.","Find at least one field made of digits that should be a string (a phone number, postal code, card or ID number) and explain why in one sentence."], write:"Each field and its data type"},
-     {t:"Trace your own program, then check it (works on a phone, about 10 minutes)", how:["Write a program of four or five lines that stores two or three values and changes at least one of them, for example `steps = 4000`, `steps = steps + 2500`, `goal = 8000`, `left = goal - steps`, `print(left)`.","On paper, draw a trace table with one column per variable and one row per line. Fill it in.","Write down what you expect the program to show. Then run it in the scratch page. For the example, expect `1500`.","If the result differs, find the line where your table went wrong."], write:"Your program, your trace table and the output"}
+     {t:"Trace your own program, then check it (works on a phone, about 10 minutes)", how:["Write a program of four or five lines that stores two or three values and changes at least one of them, for example `steps = 4000`, `steps = steps + 2500`, `goal = 8000`, `left = goal - steps`, `print(left)`.","On paper, draw a trace table with one column per variable and one row per line. Fill it in.","Write down what you expect the program to show. Then run it in the Scratchpad. For the example, expect `1500`.","If the result differs, find the line where your table went wrong."], write:"Your program, your trace table and the output"}
    ], proof:"You’ve checked types with `type()`, seen why floats are approximate, and traced a program on paper before running it."},
    read:[
      {book:"ics", where:"Section 7.2 “Programming Language Constructs”: “HLL Data Types”, “Variables” and “Named Constants”", note:"University level. Read the opening parts for the ideas."}
@@ -329,9 +330,9 @@ ICA.addUnit({
         "`else:` starts the other path. Its indented line runs only when the answer is no.",
         "`print(\"Done\")` is not indented, so it runs either way."
       ]},
-      {tip:"**Indenting in the Lab.** When a line ends with a colon `:`, pressing Enter indents the next line by 4 spaces for you, so you don’t need to add any. On other lines, Enter keeps the same indentation as the line above. To come back out (for `else:` or the last line), delete those spaces with Backspace until the line starts at the left edge. The **⇥** key above your keyboard adds 4 more spaces if you ever need them."},
+      {tip:"**Indenting in the Lab.** When a line ends with a colon `:`, pressing Enter indents the next line by 4 spaces for you, so you don’t need to add any. On other lines, Enter keeps the same indentation as the line above. To come back out (for `else:` or the last line), press Backspace once: inside an indent it removes 4 spaces at a time. The **⇤** key above your keyboard also removes one indent, and **⇥** adds one."},
       {h:"Your turn 1 · works on a phone · about 6 minutes"},
-      "Type the program above into the scratch page and run it. Expected: `Hot: water twice`, then `Done`.",
+      "Tap **Try in Python Lab** above the program and run it. Expected: `Hot: water twice`, then `Done`.",
       "Now change the first line to `temp = 25`. Predict, then run. Expected: `Water once`, then `Done`.",
       "Last, try `temp = 30`. Is 30 greater than 30? No, so you should see `Water once` again. Edge cases like this one are where bugs hide."
     ]},
@@ -354,12 +355,12 @@ ICA.addUnit({
       ]},
       "Then the loop ends, because there are no more items, and the last line shows `Total: 8.0`. The `print()` line is not indented, so it runs once, after the loop. If it were indented, it would show a running total three times.",
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
-      "Type the program into the scratch page and run it. Expected: `Total: 8.0`.",
+      "Tap **Try in Python Lab** above the program and run it. Expected: `Total: 8.0`.",
       "Add a fourth price, `2.0`, to the list (put a comma before it). Trace it in your head, then run. Expected: `Total: 10.0`.",
       {h:"Your turn 3 · works on a phone · about 10 minutes"},
       "This is the garden pseudocode as Python. The list says whether each of 5 plants has dry or wet soil. First, **trace it on paper**: write down `watered` after each time round the loop. What will it show?",
-      {code:['soil = ["wet", "dry", "wet", "wet", "dry"]','watered = 0','for s in soil:','    if s == "dry":','        watered = watered + 1','print(watered, "plants watered")'].join("\n"), lang:"py", label:"Trace, then type this", pylab:"pl-hello"},
-      "Then type it and run it. Line 5 has **8 spaces**, because it is inside the `if`, which is inside the loop. The Lab adds them for you after each colon. Before the last line, delete all the spaces so `print` starts at the left edge. Expected:",
+      {code:['soil = ["wet", "dry", "wet", "wet", "dry"]','watered = 0','for s in soil:','    if s == "dry":','        watered = watered + 1','print(watered, "plants watered")'].join("\n"), lang:"py", label:"Trace, then run this", pylab:"pl-hello"},
+      "Then tap **Try in Python Lab** and run it. Line 5 has **8 spaces**, because it is inside the `if`, which is inside the loop. The last line has none, so `print` runs once, after the loop. Expected:",
       {ex:"2 plants watered", label:"Expected output", mono:true},
       "Change the third item from `\"wet\"` to `\"dry\"`. Predict, then run. Expected: `3 plants watered`."
     ]},
@@ -451,7 +452,7 @@ ICA.addUnit({
         "Line 5 calls the same function again with different arguments. The steps are written once and used twice."
       ]},
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "Type the program into the scratch page and run it. Expected: `7.5`, then `10.0`. Line 3 is empty. After the `return` line, the Lab keeps 4 spaces on each new line, so delete them with Backspace: the two `print` lines must start at the left edge. If they stay indented, they become part of the function, and the program prints nothing.",
+      "Tap **Try in Python Lab** above the program and run it. Expected: `7.5`, then `10.0`. Line 3 is empty. The two `print` lines start at the left edge. If they were indented, they would be part of the function, and the program would print nothing.",
       "Add a new last line, `print(ticket_cost(2, 1.25))`. Predict, then run. Expected third line: `2.5`."
     ]},
     {h:"Why functions help, and where they come from", body:[
@@ -460,7 +461,7 @@ ICA.addUnit({
       {code:['import math','print(math.sqrt(49))'].join("\n"), lang:"py", label:"Borrowing a function", pylab:"pl-hello"},
       "This shows `7.0`, the square root of 49. `math.sqrt` means “the `sqrt` function from the `math` library”.",
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
-      "Write a function of your own, `area`, that takes a `width` and a `length` and returns width × length. Then call it. Remember to delete the spaces before the `print` lines. Try first; a model answer follows.",
+      "Write a function of your own, `area`, that takes a `width` and a `length` and returns width × length. Then call it. In the Scratchpad, press **Clear** and write it yourself. After the `return` line, press Backspace once (or **⇤**) so the `print` lines start at the left edge. Try first; a model answer follows.",
       {code:['def area(width, length):','    return width * length','','print(area(4, 5))','print(area(2.5, 4))'].join("\n"), lang:"py", label:"Model answer", pylab:"pl-hello"},
       {ex:"20\n10.0", label:"Expected output", mono:true},
       {warn:"If you forget the word `return`, the function works out the answer and then throws it away. Calling it gives `None`, Python’s word for “no value”. This is one of the most common first bugs."}
@@ -475,7 +476,7 @@ ICA.addUnit({
       "Building programs out of objects like this is called **object-oriented programming**. In Python, even a string is an object, with methods you can call:",
       {code:['title = "rice and rain"','print(title.upper())','print(title.title())','print(len(title))'].join("\n"), lang:"py", label:"Methods of a string", pylab:"pl-hello"},
       {h:"Your turn 3 · works on a phone · about 5 minutes"},
-      "Predict, then type and run the program above. Expected:",
+      "Predict, then run the program above. Expected:",
       {ex:"RICE AND RAIN\nRice And Rain\n13", label:"Expected output", mono:true},
       "`.upper()` gives a capital-letter copy, and `.title()` gives a copy with a capital at the start of each word. `len()` counts 13 characters, because spaces count too. Now add `print(title)` as a last line and predict it. Expected: `rice and rain`. The methods made **new** strings; the original didn’t change."
     ]},

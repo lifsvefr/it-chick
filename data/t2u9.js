@@ -63,7 +63,7 @@ ICA.addUnit({
       "In Unit 8 your programs kept values in memory: strings, lists, dictionaries. That memory is wiped the moment the program ends. To keep a shopping list, a log of what happened or the result of a long calculation, a program has to **save it to a file**. To use data that someone else made, it has to **read a file**.",
       "This unit works with **text files**: files that hold readable characters, such as `.txt`, `.csv`, `.json`, `.py` and `.html` files. You can open them in Notepad, TextEdit or any code editor and read them. A photo, a song or a Word document is a **binary file** instead: its bytes only make sense to the right app. Python can handle those too, but they need other tools.",
       {h:"Files in the Python Lab"},
-      "As in Unit 8, use the first Lab challenge, **Say hello**, as your **scratch page**: delete what is in the editor, type the code from the lesson, and press **▶ Run** (not Check). The **Try in Python Lab** link above each code sample opens it.",
+      "As in Unit 8, use the Lab’s **Scratchpad**. **Try in Python Lab** above each code sample opens it with that code already in it; to type your own, press **Clear** first. Tap **‹ Back to the lesson** at the top to return.",
       "The Lab gives every program a small pretend folder inside your browser. A program can create files there, read them and change them. When a program creates a file, the Lab says so under the output, for example `Files created: shopping.txt`. Two things are different from a computer:",
       {
        list:[
@@ -96,12 +96,12 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 1 · works on a phone · about 6 minutes"},
-      "Open the scratch page and type `write_list.py`. The Lab adds the spaces at the start of lines for you, so **don’t type them yourself**:",
+      "In the Scratchpad, press **Clear** and type `write_list.py`. The Lab adds the spaces at the start of lines for you, so **don’t type them yourself**:",
       {
        ol:[
         "Type the first line, ending with the colon, and press [[kbd:Enter]]. The Lab adds 4 spaces.",
         "Type the three `f.write(…)` lines, pressing [[kbd:Enter]] after each one. The 4 spaces stay.",
-        "After the third one, press [[kbd:Enter]] and then [[kbd:Backspace]] 4 times, so the cursor is back at the left edge. Type `print(\"Saved\")`."
+        "After the third one, press [[kbd:Enter]] and then [[kbd:Backspace]] once (inside an indent, it removes all four spaces), so the cursor is back at the left edge. Type `print(\"Saved\")`."
        ]
       },
       "The backslash `\\` is on the second page of symbols on most phone keyboards. For é, press and hold the e key. Press **▶ Run**. Expected: `Saved`, and under it `Files created: shopping.txt`."
@@ -133,7 +133,7 @@ ICA.addUnit({
     {
      h:"What \"w\" does to a file that already exists",
      body:[
-      "Mode `\"w\"` is “write from scratch”. Before you read on, look at this program and decide what it prints. Then type it on the scratch page and run it.",
+      "Mode `\"w\"` is “write from scratch”. Before you read on, look at this program and decide what it prints. Then type it in the Scratchpad and run it.",
       {
        code:"with open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"Monday: call Ana\\n\")\n    f.write(\"Tuesday: buy stamps\\n\")\n\nwith open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"Wednesday: pay rent\\n\")\n\nwith open(\"notes.txt\", encoding=\"utf-8\") as f:\n    print(f.read())",
        lang:"py",
@@ -141,7 +141,7 @@ ICA.addUnit({
        pylab:"pl-hello"
       },
       {h:"Your turn 3 · works on a phone · about 6 minutes"},
-      "Type `notes.py` and press **▶ Run**. Write down what you see before you go to the next card. The [[kbd:Enter]] and [[kbd:Backspace]] steps are the same as in Your turn 1: after the last indented line of each block, press [[kbd:Enter]], then [[kbd:Backspace]] 4 times."
+      "Type `notes.py` and press **▶ Run**. Write down what you see before you go to the next card. The [[kbd:Enter]] and [[kbd:Backspace]] steps are the same as in Your turn 1: after the last indented line of each block, press [[kbd:Enter]], then [[kbd:Backspace]] once."
      ]
     },
     {
@@ -259,7 +259,7 @@ ICA.addUnit({
      {
       t:"A list of your own (works on a phone, about 10 minutes)",
       how:[
-       "On the scratch page, write a program that saves at least four lines of your own list (shopping, books to read, things to fix) to `mylist.txt` with `\"w\"` and `encoding=\"utf-8\"`. Include one word with an accent or an emoji.",
+       "In the Scratchpad, write a program that saves at least four lines of your own list (shopping, books to read, things to fix) to `mylist.txt` with `\"w\"` and `encoding=\"utf-8\"`. Include one word with an accent or an emoji.",
        "In the same program, read the file back with `f.read()` and print it.",
        "Run it and check that every line is on its own line, with the accent or emoji shown correctly.",
        "Then add a second block that opens `mylist.txt` with `\"w\"` again and writes one line. Run it and see what is left."
@@ -349,7 +349,7 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 1 · works on a phone · about 3 minutes"},
-      "Type `where.py` on the scratch page and press **▶ Run**. Expected in the Lab: `/home/pyodide/lab`. That is the Lab’s pretend folder inside your browser, the one that is emptied before every run. (“Pyodide” is the name of the tool that runs Python in a browser.)",
+      "Type `where.py` in the Scratchpad and press **▶ Run**. Expected in the Lab: `/home/pyodide/lab`. That is the Lab’s pretend folder inside your browser, the one that is emptied before every run. (“Pyodide” is the name of the tool that runs Python in a browser.)",
       "On a computer the answer depends on **how** you start the program:",
       {
        list:[
@@ -503,7 +503,7 @@ ICA.addUnit({
      {
       t:"Paths in the Lab (works on a phone, about 8 minutes)",
       how:[
-       "On the scratch page, make a Path for `photos/2026/beach.JPG` with `/`.",
+       "In the Scratchpad, make a Path for `photos/2026/beach.JPG` with `/`.",
        "Print its `.name`, `.stem`, `.suffix`, `.suffix.lower()` and `.parent`, and its `.resolve()`.",
        "Then print `Path.cwd() / \"photos\"` and compare it with the `.parent` of the resolved path."
       ],
@@ -581,11 +581,11 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 1 · works on a phone · about 7 minutes"},
-      "Type `log.py` on the scratch page. This one has a block inside a block, so the Lab’s spaces go up to 8:",
+      "Type `log.py` in the Scratchpad. This one has a block inside a block, so the Lab’s spaces go up to 8:",
       {
        ol:[
         "Type the `for` line and press [[kbd:Enter]] (4 spaces). Type the `with` line and press [[kbd:Enter]] (8 spaces). Type the `f.write` line.",
-        "Press [[kbd:Enter]], then [[kbd:Backspace]] 8 times to get back to the left edge. Press [[kbd:Enter]] again for an empty line.",
+        "Press [[kbd:Enter]], then [[kbd:Backspace]] twice to get back to the left edge. Press [[kbd:Enter]] again for an empty line.",
         "Type the second `with` line, press [[kbd:Enter]] (4 spaces) and type the `print` line."
        ]
       },
@@ -620,7 +620,7 @@ ICA.addUnit({
        cap:"Prints `rice appears 0 times`."
       },
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
-      "Type `count.py`. The `if` inside the `for` inside the `with` takes the Lab’s spaces up to 12. After `count += 1`, press [[kbd:Enter]] and then [[kbd:Backspace]] 12 times, so `print` starts at the left edge. (If it stays indented, it only runs inside the `if`, and the program prints nothing at all.) Run it. You get `rice appears 0 times`, because `\"rice\\n\"` is not equal to `\"rice\"`. Fix it: change `if line == \"rice\":` to `if line.strip() == \"rice\":`. Expected: `rice appears 2 times`."
+      "Type `count.py`. The `if` inside the `for` inside the `with` takes the Lab’s spaces up to 12. After `count += 1`, press [[kbd:Enter]] and then [[kbd:Backspace]] 3 times, so `print` starts at the left edge. (If it stays indented, it only runs inside the `if`, and the program prints nothing at all.) Run it. You get `rice appears 0 times`, because `\"rice\\n\"` is not equal to `\"rice\"`. Fix it: change `if line == \"rice\":` to `if line.strip() == \"rice\":`. Expected: `rice appears 2 times`."
      ]
     },
     {
@@ -869,7 +869,7 @@ ICA.addUnit({
     {
      h:"Make the practice file",
      body:[
-      "The Lab’s folder is empty at the start of every run, so each program in this lesson begins by **writing** `sales.csv`. You know this part from Lesson 1. Tap **Copy** above the code and paste it into the scratch page; there is no need to type it.",
+      "The Lab’s folder is empty at the start of every run, so each program in this lesson begins by **writing** `sales.csv`. You know this part from Lesson 1. Tap **Try in Python Lab** above the code to open it in the Scratchpad; there is no need to type it.",
       {
        code:"with open(\"sales.csv\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"date,item,qty,price\\n\")\n    f.write(\"2026-11-01,banana bread,3,4.50\\n\")\n    f.write('2026-11-01,\"cookies, oat\",12,1.25\\n')\n    f.write(\"2026-11-02,banana bread,2,4.50\\n\")\n    f.write(\"2026-11-02,samosa,10,1.50\\n\")",
        lang:"py",
@@ -878,7 +878,7 @@ ICA.addUnit({
        cap:"Prints nothing. In the Lab you see `Files created: sales.csv`."
       },
       "Line 4 uses single quotes around the text, because the text itself contains double quotes. Python accepts either kind, as long as both ends match (Unit 8).",
-      "Keep these lines at the top of the scratch page for the whole lesson. Each new part goes **underneath** them."
+      "Keep these lines at the top of the Scratchpad for the whole lesson. Each new part goes **underneath** them."
      ]
     },
     {
@@ -1094,7 +1094,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `banana bread: 22.50`, `cookies, oat: 15.00` and `samosa: 15.00`."
       },
-      "The first lines are the setup from Lesson 4 (tap **Copy**). The new part starts at `per_item = {}`. Follow the dictionary as the loop reads the four rows:",
+      "The first lines are the setup from Lesson 4 (**Try in Python Lab** brings in the whole program). The new part starts at `per_item = {}`. Follow the dictionary as the loop reads the four rows:",
       {
        table:[
         ["Row", "name, money", "per_item afterwards"],
@@ -1112,7 +1112,7 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 1 · works on a phone · about 8 minutes"},
-      "Paste the setup, then type the new part underneath. The `for` line inside the `with` block takes you to 8 spaces. After the `per_item[name] = …` line, press [[kbd:Enter]] and then [[kbd:Backspace]] 8 times. Run it and compare with the caption. Then change `float(row[\"price\"])` to `1` and run again: now each total is the number of items sold (banana bread: 5.00).",
+      "Paste the setup, then type the new part underneath. The `for` line inside the `with` block takes you to 8 spaces. After the `per_item[name] = …` line, press [[kbd:Enter]] and then [[kbd:Backspace]] twice. Run it and compare with the caption. Then change `float(row[\"price\"])` to `1` and run again: now each total is the number of items sold (banana bread: 5.00).",
       "That one pattern (loop over the rows, convert, add into a dictionary) does the same job as a spreadsheet’s SUMIF or a pivot table. It works the same on four rows or four million."
      ]
     },
@@ -1150,7 +1150,7 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 3 · works on a phone · about 8 minutes"},
-      "Under the setup, type the rest of `filter_bread.py`. The second `writer.writerow(…)` line has 12 spaces in front. After it, press [[kbd:Enter]], [[kbd:Backspace]] 12 times and [[kbd:Enter]] again before the last `with` block. Run it. Expected:",
+      "Under the setup, type the rest of `filter_bread.py`. The second `writer.writerow(…)` line has 12 spaces in front. After it, press [[kbd:Enter]], [[kbd:Backspace]] 3 times and [[kbd:Enter]] again before the last `with` block. Run it. Expected:",
       {code:"date,qty\n2026-11-01,3\n2026-11-02,2", lang:"txt", label:"Output"},
       "In the Lab you also see `Files created: bread.csv, sales.csv`. Now change it to write the samosa rows with three columns, `date`, `qty` and `price`. Expected: `date,qty,price`, then `2026-11-02,10,1.50`.",
       {
@@ -1326,7 +1326,7 @@ ICA.addUnit({
        pylab:"pl-hello"
       },
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "Type `codes.py` on the scratch page and run it. Expected: `Sione 00731` and `Lucía 1-2`, exactly as written. That makes a short Python program a safe way to look inside, clean or combine CSVs without opening them in a spreadsheet app first.",
+      "Type `codes.py` in the Scratchpad and run it. Expected: `Sione 00731` and `Lucía 1-2`, exactly as written. That makes a short Python program a safe way to look inside, clean or combine CSVs without opening them in a spreadsheet app first.",
       {
        tip:"Keep the original export untouched. Read it with Python and write your results to a new file. [[tidy-data|Tidy data]] ({{tidy-data}}), with one row per record and one value per cell, is also the easiest kind for a program to read."
       }
@@ -1619,7 +1619,7 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 1 · works on a phone · about 7 minutes"},
-      "Type `make_photos.py` on the scratch page and run it. Expected: `IMG_0412.jpg`, `IMG_0413.JPG` and `IMG_0415.jpg`, but not `notes.txt`. Then change the pattern to `\"*.txt\"` and run again. Expected: only `notes.txt`. Change it back to `\"IMG_*\"`."
+      "Type `make_photos.py` in the Scratchpad and run it. Expected: `IMG_0412.jpg`, `IMG_0413.JPG` and `IMG_0415.jpg`, but not `notes.txt`. Then change the pattern to `\"*.txt\"` and run again. Expected: only `notes.txt`. Change it back to `\"IMG_*\"`."
      ]
     },
     {
@@ -1643,7 +1643,7 @@ ICA.addUnit({
        ]
       },
       {h:"Your turn 2 · works on a phone · about 10 minutes"},
-      "Type the renamer under your practice-file lines. It has `if`, `elif` and `else` inside a `for` loop, so watch the spaces: after `if new.exists():` press [[kbd:Enter]] (8 spaces) and type the `print`. Then press [[kbd:Enter]] and [[kbd:Backspace]] 4 times (back to 4 spaces) before typing `elif DRY_RUN:`. Do the same before `else:`. After the last `print`, press [[kbd:Enter]] and [[kbd:Backspace]] 4 times for `number += 1`, then [[kbd:Enter]] and [[kbd:Backspace]] 4 times again for the last line, at the left edge. Run it and compare with the caption."
+      "Type the renamer under your practice-file lines. It has `if`, `elif` and `else` inside a `for` loop, so watch the spaces: after `if new.exists():` press [[kbd:Enter]] (8 spaces) and type the `print`. Then press [[kbd:Enter]] and [[kbd:Backspace]] once (back to 4 spaces) before typing `elif DRY_RUN:`. Do the same before `else:`. After the last `print`, press [[kbd:Enter]] and [[kbd:Backspace]] once for `number += 1`, then [[kbd:Enter]] and [[kbd:Backspace]] once again for the last line, at the left edge. Run it and compare with the caption."
      ]
     },
     {
@@ -1888,7 +1888,7 @@ ICA.addUnit({
     {
      h:"A script that is not safe to run twice",
      body:[
-      "Here is a riskier rule: “number **every** `.jpg` in the folder”. Run twice in a row, it does no harm: `beach-001.jpg` is renamed to `beach-001.jpg`. But this folder already has three renamed photos, and two new ones have arrived. Tap **Copy**, paste it into the scratch page and run it:",
+      "Here is a riskier rule: “number **every** `.jpg` in the folder”. Run twice in a row, it does no harm: `beach-001.jpg` is renamed to `beach-001.jpg`. But this folder already has three renamed photos, and two new ones have arrived. Open it with **Try in Python Lab** and run it:",
       {
        code:"from pathlib import Path\n\nfolder = Path(\"photos\")\nfolder.mkdir(exist_ok=True)\nnames = [\"beach-001.jpg\", \"beach-002.jpg\", \"beach-003.jpg\",\n         \"IMG_0420.jpg\", \"IMG_0421.jpg\"]\nfor name in names:\n    with open(folder / name, \"w\", encoding=\"utf-8\") as f:\n        f.write(\"photo \" + name)\n\nnumber = 1\nfor old in sorted(folder.glob(\"*.jpg\")):\n    old.rename(old.with_name(f\"beach-{number:03}.jpg\"))\n    number += 1\n\nfor p in sorted(folder.iterdir()):\n    with open(p, encoding=\"utf-8\") as f:\n        print(p.name, \"holds\", f.read())",
        lang:"py",
@@ -2056,7 +2056,7 @@ ICA.addUnit({
      body:[
       {lead:"Mei’s Downloads folder is a jumble. This script sorts files into subfolders by their extension."},
       "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 20 minutes). Your turns 1 to 3 **work on a phone**. Running a script from a terminal **needs a computer**, or the Termux app on Android (Unit 6).",
-      "The first lines make five empty practice files in a folder called `practice-downloads`, as in Lesson 7. Tap **Copy** and paste them:",
+      "The first lines make five empty practice files in a folder called `practice-downloads`, as in Lesson 7. Open them with **Try in Python Lab**:",
       {
        code:"import sys\nfrom pathlib import Path\n\ndownloads = Path(\"practice-downloads\")\ndownloads.mkdir(exist_ok=True)\nfor name in [\"tickets.pdf\", \"resume.docx\", \"cat.PNG\", \"photos.zip\", \"song.mp3\"]:\n    (downloads / name).touch()",
        lang:"py",
@@ -2098,7 +2098,7 @@ ICA.addUnit({
      h:"Run it in the Lab",
      body:[
       {h:"Your turn 1 · works on a phone · about 10 minutes"},
-      "Paste the setup lines, then type the rest of `tidy.py` underneath. For the `kinds` lines, type the spaces at the start of the second and third lines yourself, or leave them out: inside `{ }` they don’t matter. Whenever the next line starts further to the left (after each `continue`, and before `elif` and `else`), press [[kbd:Enter]] and then [[kbd:Backspace]] 4 times. After the last line of the loop (8 spaces), press [[kbd:Enter]], [[kbd:Backspace]] 8 times and [[kbd:Enter]] again before `if DRY_RUN:`. Run it. Expected:",
+      "Paste the setup lines, then type the rest of `tidy.py` underneath. For the `kinds` lines, type the spaces at the start of the second and third lines yourself, or leave them out: inside `{ }` they don’t matter. Whenever the next line starts further to the left (after each `continue`, and before `elif` and `else`), press [[kbd:Enter]] and then [[kbd:Backspace]] once. After the last line of the loop (8 spaces), press [[kbd:Enter]], [[kbd:Backspace]] twice and [[kbd:Enter]] again before `if DRY_RUN:`. Run it. Expected:",
       {
        code:"Would move cat.PNG to Pictures\nWould move photos.zip to Archives\nWould move resume.docx to Documents\nWould move tickets.pdf to Documents\nDry run only. Add --go to move files.",
        lang:"txt",
@@ -2359,7 +2359,7 @@ ICA.addUnit({
       },
       "The crash is in `average`, but the **cause** is further up: line 8 passed an empty list. That is common. The line that fails is often innocent, so ask “where did this bad value come from?” and walk up the frames. The Lab names only the deepest line, so on a phone the walking up is your job.",
       {h:"Your turn 1 · works on a phone · about 7 minutes"},
-      "Type `scores.py` on the scratch page and run it. Expected: `Kenji averages 82.33333333333333`, then the `ZeroDivisionError` on line 2. Fix it where the empty list arrives: replace the `report` function with this one.",
+      "Type `scores.py` in the Scratchpad and run it. Expected: `Kenji averages 82.33333333333333`, then the `ZeroDivisionError` on line 2. Fix it where the empty list arrives: replace the `report` function with this one.",
       {
        code:"def report(name, scores):\n    if scores:\n        print(name, \"averages\", average(scores))\n    else:\n        print(name, \"has no scores yet\")",
        lang:"py",
@@ -2661,7 +2661,7 @@ ICA.addUnit({
         ["Spaces, accents, capital letters", "Comparisons such as `name == \"ana\"` fail"]
        ]
       },
-      "Here is the blank-line case. Tap **Copy**, paste it into the scratch page and run it:",
+      "Here is the blank-line case. Open it with **Try in Python Lab** and run it:",
       {
        code:"with open(\"qty.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"3\\n\")\n    f.write(\"12\\n\")\n    f.write(\"\\n\")\n\ntotal = 0\nwith open(\"qty.txt\", encoding=\"utf-8\") as f:\n    for line in f:\n        total += int(line)\nprint(\"Total:\", total)",
        lang:"py",
@@ -2849,7 +2849,7 @@ ICA.addUnit({
       },
       "This is the “total that is too small” bug from Lesson 10. The `print()` is where a debugger would pause: just above `total = price`.",
       {h:"Your turn 1 · works on a phone · about 7 minutes"},
-      "Type `debug_total.py` on the scratch page. After the `total = price` line, press [[kbd:Enter]] and [[kbd:Backspace]] 4 times before the last line. Run it. Expected:",
+      "Type `debug_total.py` in the Scratchpad. After the `total = price` line, press [[kbd:Enter]] and [[kbd:Backspace]] once before the last line. Run it. Expected:",
       {
        code:"paused: price=4.5 total=0\npaused: price=1.25 total=4.5\npaused: price=1.5 total=1.25\nTotal: 1.5",
        lang:"txt",
@@ -2875,7 +2875,7 @@ ICA.addUnit({
        pylab:"pl-hello"
       },
       {h:"Your turn 2 · works on a phone · about 7 minutes"},
-      "Type `tip.py`. After `return bill + tip`, press [[kbd:Enter]], [[kbd:Backspace]] 4 times and [[kbd:Enter]] again for the empty line. Run it. Expected:",
+      "Type `tip.py`. After `return bill + tip`, press [[kbd:Enter]], [[kbd:Backspace]] once and [[kbd:Enter]] again for the empty line. Run it. Expected:",
       {
        code:"in: bill=40 percent=15\nout: tip=600\nTo pay: 640",
        lang:"txt",
@@ -3152,7 +3152,7 @@ ICA.addUnit({
       },
       {tip:"`dir(\"text\")` lists everything a string can do (`upper`, `split`, `strip`…). It’s a quick way to remember a method’s exact name."},
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "`help()` also works in the Python Lab, where it simply prints the text. Type these two lines on the scratch page and run them:",
+      "`help()` also works in the Python Lab, where it simply prints the text. Type these two lines in the Scratchpad and run them:",
       {code:"help(str.strip)\nprint(dir(\"text\"))", lang:"py", label:"help and dir", pylab:"pl-hello"},
       "Expected first, the help text:",
       {
@@ -3191,7 +3191,7 @@ ICA.addUnit({
        warn:"Before posting anything publicly, remove passwords, API keys, access tokens, personal data (real names, emails, addresses from your CSV) and anything your school or workplace treats as confidential. Replace them with made-up values. Anything posted publicly can be copied and kept, even if you delete it later."
       },
       {h:"Your turn 3 · works on a phone · about 10 minutes"},
-      "Shrink a real bug. Tap **Copy**, paste this program into the scratch page and run it:",
+      "Shrink a real bug. Open this program with **Try in Python Lab** and run it:",
       {
        code:"import csv\n\nwith open(\"orders.csv\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"name,qty,price\\n\")\n    f.write(\"Ana,2,3.00\\n\")\n    f.write(\"Tomás,1,4.50\\n\")\n\ndef money(row):\n    return int(row[\"qty\"]) * float(row[\"price\"])\n\ntotal = 0\ncount = 0\nwith open(\"orders.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for row in csv.DictReader(f):\n        count += row[\"qty\"]\n        total += money(row)\nprint(f\"{count} items, total {total:.2f}\")",
        lang:"py",

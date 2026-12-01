@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=128">
-<script src="../shared/engine.js?v=128"></script>
+<link rel="stylesheet" href="../shared/style.css?v=129">
+<script src="../shared/engine.js?v=129"></script>
 <script src="../shared/pylab.js"></script>
 <script src="../data/lab-python.js"></script>
 <style>
@@ -86,6 +86,7 @@ function home(){
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Python Lab</h1>'+
     '<p class="lead">Write real Python, run it, and press Check. Everything runs inside your browser: nothing is installed and nothing is sent anywhere.</p></div>'+
     ICA.mugi("tip", '<p><b>How checking works:</b> I run your program with real Python, sometimes several times with different answers typed in, and look at what it prints, returns or saves. Any correct way of writing it passes.</p><p class="small">If Python stops with an error, I’ll show the line and explain the message in plain words.</p>', {small:true})+
+    '<a class="callout labcall" href="#scratch"><b class="h">📝 Scratchpad</b><span>A blank page to try any Python: type, press ▶ Run, see what happens. No task, no checking.</span></a>'+
     '<p class="small muted">'+n+' of '+LIST.length+' solved. The first challenge you open starts Python (a one-time download of up to 13 MB).</p>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
@@ -95,38 +96,53 @@ function home(){
 }
 
 var cur = null, hintN = 0, busy = false, USES_INPUT = /\binput\s*\(/;
+/* the symbol row under the editor: what a phone keyboard hides (Dec 2026: added - * / < > and ⇤ to take an indent away) */
+var KEYS = ["(",")",":","\"","'","=","+","-","*","/","<",">","[","]","{","}","#","_",",",".","⇥","⇤"];
+var SCRATCH = {id:"scratch", title:"Scratchpad", i:-1, scratch:true, task:"", start:""};
 function filesHtml(files, title){
   var ks = Object.keys(files || {}); if (!ks.length) return "";
   return '<div class="files"><p class="small muted" style="margin:0 0 4px">'+esc(title)+'</p>'+ks.map(function(k){ return '<details><summary>📄 '+esc(k)+'</summary><pre>'+esc(files[k])+'</pre></details>'; }).join("")+'</div>';
 }
 function challenge(id){
-  var ch = BY[id]; if (!ch){ home(); return; }
+  var ch = id === "scratch" ? SCRATCH : BY[id]; if (!ch){ home(); return; }
   cur = ch; hintN = 0;
-  var st = store()[id] || {};
+  var st = store()[id] || {}, sc = !!ch.scratch, prev = null;
   setTitle(ch.title);
   var g = GROUPS.filter(function(x){ return x.id === ch.group; })[0] || {};
-  var st0 = st.code != null ? st.code : (ch.start || ""), asks = ch.runInputs != null || USES_INPUT.test(st0);
+  var st0 = st.code != null ? st.code : (ch.start || "");
+  /* a code sample sent from a lesson ("Try in Python Lab") replaces the scratchpad; what was there can be brought back */
+  if (sc){ try { var ld = sessionStorage.getItem("itchick-py-load"); if (ld != null){ sessionStorage.removeItem("itchick-py-load"); if (st0.trim() && st0 !== ld) prev = st0; st0 = ld; var s0 = store(); s0.scratch = s0.scratch || {}; s0.scratch.code = ld; if (prev != null) s0.scratch.prev = prev; ICA.save(); } else if (st.prev != null) prev = null; } catch(e){} }
+  var asks = ch.runInputs != null || USES_INPUT.test(st0);
   app.innerHTML = '<div class="stack"><a class="small" href="#">← All challenges</a>'+
-    '<div><div class="eyebrow">'+esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : '')+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
-    '<div class="prose"><p>'+md(ch.task)+'</p></div>'+
+    (sc ? '<div><div class="eyebrow">Python Lab</div><h1 style="margin-top:4px">Scratchpad</h1></div><div class="prose"><p>A place to try any Python. Type or change the code, press <b>▶ Run</b>, and see what it prints below. Nothing is checked or marked here, and what you type is kept on this device.</p></div>'+
+      (prev != null ? '<p class="small"><button class="btn small" id="bringback">↩ Bring back what was here before</button> <span class="muted">(the lesson’s code replaced it)</span></p>' : '')
+    : '<div><div class="eyebrow">'+esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : '')+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
+    '<div class="prose"><p>'+md(ch.task)+'</p></div>')+
     filesHtml(ch.files, "Files in the program’s folder (tap to look inside):")+
     '<label class="sr-only" for="ed">Python editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python editor"></textarea>'+
-    '<div class="keys" role="group" aria-label="Code symbols">'+["(",")",":","\"","'","=","[","]","{","}","#","+","_",",",".","⇥"].map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent 4 spaces" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
+    '<div class="keys" role="group" aria-label="Code symbols">'+KEYS.map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent 4 spaces" : k === "⇤" ? "Remove one indent (4 spaces) from this line" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
     '<div class="inbox" id="inbox"'+(asks ? '' : ' hidden')+'><label for="ins">What to type when the program asks for <code>input()</code> (one answer per line):</label><textarea id="ins" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea></div>'+
-    '<div class="row wrapbtns"><button class="btn" id="run">▶ Run</button><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>'+
+    (sc ? '<div class="row wrapbtns"><button class="btn primary" id="run">▶ Run</button><button class="btn" id="reset">Clear</button></div>'
+      : '<div class="row wrapbtns"><button class="btn" id="run">▶ Run</button><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>')+
     '<p class="status" id="pystatus" aria-live="polite"></p>'+
     '<div><p class="small muted" style="margin:0 0 4px">Output</p><div class="console" id="out" aria-live="polite"><span class="dim">Press ▶ Run to see what your program prints.</span></div></div>'+
     '<div id="fb" aria-live="polite"></div>'+
-    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Making with Code</a>.</p>' : '')+
+    (!sc && ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Making with Code</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   window.scrollTo(0, 0);
   var ed = document.getElementById("ed");
   ed.value = st0;
   document.getElementById("ins").value = (ch.runInputs || []).join("\n");
-  size(); nav(); status(); startEngine();
+  size(); if (!sc) nav(); status(); startEngine();
   ed.addEventListener("input", function(){ var s = store(); s[cur.id] = s[cur.id] || {}; s[cur.id].code = ed.value; ICA.save(); size(); if (USES_INPUT.test(ed.value)) document.getElementById("inbox").hidden = false; });
   ed.addEventListener("keydown", function(e){
     if (e.key === "Tab" && !e.shiftKey){ e.preventDefault(); insert("    "); }
+    else if (e.key === "Tab" && e.shiftKey){ e.preventDefault(); insert("⇤"); }
+    else if (e.key === "Backspace" && ed.selectionStart === ed.selectionEnd){
+      /* in the indent at the start of a line, Backspace takes away a whole step (4 spaces), not one space */
+      var p0 = ed.selectionStart, ls = ed.value.lastIndexOf("\n", p0 - 1) + 1, lead = ed.value.slice(ls, p0);
+      if (lead.length >= 2 && /^ +$/.test(lead)){ e.preventDefault(); var cut = lead.length % 4 || 4; ed.value = ed.value.slice(0, p0 - cut) + ed.value.slice(p0); ed.setSelectionRange(p0 - cut, p0 - cut); ed.dispatchEvent(new Event("input")); }
+    }
     else if (e.key === "Enter" && !e.shiftKey && !e.ctrlKey && !e.metaKey){
       /* keep the indentation of the line above, and indent after a colon */
       var s = ed.selectionStart, before = ed.value.slice(0, s), line = before.slice(before.lastIndexOf("\n") + 1), ind = /^[ \t]*/.exec(line)[0];
@@ -140,6 +156,11 @@ function size(){ var ed = document.getElementById("ed"); ed.style.height = "auto
 function insert(t){
   var ed = document.getElementById("ed"), s = ed.selectionStart, e = ed.selectionEnd;
   if (t === "⇥") t = "    ";
+  if (t === "⇤"){   /* take up to 4 spaces off the start of the line the cursor is on */
+    var ls = ed.value.lastIndexOf("\n", s - 1) + 1, lead = /^ */.exec(ed.value.slice(ls))[0].length, cut = Math.min(4, lead);
+    if (cut){ ed.value = ed.value.slice(0, ls) + ed.value.slice(ls + cut); var ns = Math.max(ls, s - cut); ed.setSelectionRange(ns, ns); ed.dispatchEvent(new Event("input")); }
+    return;
+  }
   ed.value = ed.value.slice(0, s) + t + ed.value.slice(e); ed.setSelectionRange(s + t.length, s + t.length);
   ed.dispatchEvent(new Event("input"));
 }
@@ -183,6 +204,8 @@ async function run(){
     }
   } catch (e){ out.innerHTML = '<span class="err">'+esc(e.message)+'</span>'; }
   btn.disabled = false; btn.textContent = "▶ Run"; busy = false;
+  /* on a phone the Output is often below the screen (more so with the keyboard open): bring it into view */
+  var ob = out.getBoundingClientRect(); if (ob.top > innerHeight - 60 || ob.bottom < 0){ try { document.activeElement && document.activeElement.blur(); } catch(e){} out.scrollIntoView({block:"center", behavior:"smooth"}); }
 }
 async function check(){
   if (busy) return; busy = true;
@@ -221,13 +244,14 @@ document.addEventListener("click", function(e){
   if ((t = e.target.closest("[data-goto]"))){ gotoLine(+t.getAttribute("data-goto")); return; }
   if (e.target.id === "run"){ run(); return; }
   if (e.target.id === "check"){ check(); return; }
+  if (e.target.id === "bringback"){ var s1 = store(), pv = (s1.scratch || {}).prev; if (pv != null){ var e1 = document.getElementById("ed"); e1.value = pv; delete s1.scratch.prev; e1.dispatchEvent(new Event("input")); e.target.parentNode.remove(); } return; }
   if (e.target.id === "reset"){ var ed = document.getElementById("ed"); ed.value = cur.start || ""; ed.dispatchEvent(new Event("input")); document.getElementById("fb").innerHTML = ""; document.getElementById("out").innerHTML = '<span class="dim">Press ▶ Run to see what your program prints.</span>'; return; }
   if (e.target.id === "hint"){ var hs = cur.hints || [], i = Math.min(hintN, hs.length - 1); hintN++; document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">Hint '+(i+1)+' of '+hs.length+'</b><p>'+md(hs[i] || "")+'</p></div>'; return; }
   if (e.target.id === "show"){
     document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">One answer</b><figure class="codeblk"><figcaption><span>Python</span></figcaption><pre><code>'+esc(cur.solution || "")+'</code></pre></figure><p>'+md(cur.explain || "")+'</p><p class="small muted">Try typing it in yourself and pressing Check: typing it once helps it stick.</p></div>';
   }
 });
-function route(){ var id = location.hash.slice(1); if (id && BY[id]) challenge(id); else { cur = null; home(); } }
+function route(){ var id = location.hash.slice(1); if (id === "scratch" || (id && BY[id])) challenge(id); else { cur = null; home(); } }
 window.addEventListener("hashchange", route);
 route();
 })();

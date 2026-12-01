@@ -2607,7 +2607,7 @@ ICA.addUnit({
        "ex": "Ana embeds a 2-minute video that plays at 8 megabits per second (Mbps).\n\n2 minutes = 120 seconds.\n120 s × 8 megabits per second = 960 megabits.\n960 megabits ÷ 8 bits per byte = 120 megabytes (MB).\n\nThat one video makes the deck about 120 MB: far too big for most email attachments. She uploads the video to the cloud and links to it, or trims and compresses it.",
        "label": "Worked example: seconds × Mbps ÷ 8 = MB"
       },
-      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app, and it works on a phone. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** link opens a practice challenge called **Say hello**, which this unit uses as a scratch page: ignore its task and its **Check** button.",
+      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app, and it works on a phone. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked.",
       {
        "code": "print(120 * 8 / 8)\nprint(45 * 16 / 8)",
        "lang": "py",
@@ -2617,7 +2617,7 @@ ICA.addUnit({
       {
        "h": "Your turn 1 · works on a phone · about 6 minutes"
       },
-      "Tap **Try in Python Lab** above the code. Delete what is in the editor and type the two lines. The `*` and `/` signs are on your keyboard’s symbol page (tap **?123** or **123**). Press **▶ Run** (not Check) and scroll down to **Output**. Then use your browser’s **Back** button to return here.",
+      "Tap **Try in Python Lab** above the code. The two lines are already in the editor. Press **▶ Run**; the result appears below, under **Output**. Then tap **‹ Back to the lesson** at the top to return here.",
       {
        "ex": "120.0\n90.0",
        "label": "Expected output",

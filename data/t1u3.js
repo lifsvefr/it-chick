@@ -310,18 +310,19 @@ ICA.addUnit({
       {ex:"A generator picks each word from a list of 7,776 words.\nOne word: 7,776 possibilities.\nTwo words: 7,776 × 7,776 = 60,466,176.\nThree words: × 7,776 again = 470,184,984,576 (about 470 billion).\nFour words: × 7,776 again = 3,656,158,440,062,976 (about 3.7 million billion).\nEvery extra word multiplies the attacker’s work by 7,776.", label:"Worked example: why each word helps"},
       "These numbers only hold if the words are chosen at random. If you pick “my dog loves walks”, a program that tries common phrases will find it far sooner.",
       {h:"How to use the Python Lab"},
-      "Long numbers like these are easy to get wrong by hand. You can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app, so it works on a phone. Every **Try in Python Lab** link opens a challenge called **Say hello**. In this unit you use it as a **scratch page**, a place to try any code. The Lab opens on a practice challenge page with its own task and a **Check** button: ignore both, type in the code box and press **▶ Run**. Your browser’s **Back** button brings you back to this lesson:",
+      "Long numbers like these are easy to get wrong by hand. You can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app, so it works on a phone. **Try in Python Lab** above a code sample opens the Lab’s **Scratchpad**, a blank page for trying any code, with that code already in it. Nothing there is checked or marked:",
       {ol:[
-        "Tap **Try in Python Lab** above a code sample. Delete what is in the editor.",
-        "Type the code. Above your keyboard, the Lab shows keys for symbols such as `( ) \" =`. The `*` and `/` signs are on your keyboard’s symbol page (tap **?123** or **123**).",
-        "Press **▶ Run** (not Check). The result appears under **Output**."
+        "Tap **Try in Python Lab** above a code sample. The code is already in the editor. You can change it or add lines.",
+        "To type, use your keyboard. Above it, the Lab shows keys for symbols such as `( ) \" = * /`. **Clear** empties the editor.",
+        "Press **▶ Run**. The result appears under **Output**, and the page scrolls down to it.",
+        "Tap **‹ Back to the lesson** at the top to come back here."
       ]}
     ]},
     {h:"Count the guesses with code", body:[
       "In Python, `*` means multiply and `**` means “to the power of”: `7776 ** 3` is 7,776 × 7,776 × 7,776. `print( )` shows the result.",
       {code:['print(7776 ** 3)','print(7776 ** 4)'].join("\n"), lang:"py", label:"words.py", pylab:"pl-hello"},
       {h:"Your turn 1 · works on a phone · about 6 minutes"},
-      "Open the scratch page and type the two lines above. Type `**` as two `*` signs with no space. Press **▶ Run**. You should see:",
+      "Tap **Try in Python Lab** above the code. The two lines are already in the Scratchpad. Press **▶ Run**. You should see:",
       {ex:"470184984576\n3656158440062976", label:"Expected output", mono:true},
       "Python doesn’t add commas. Read the first number from the right in groups of three: 470,184,984,576, about 470 billion. The second is about 3.7 million billion. If you see an error, check that each line has both parentheses `( )`.",
       {h:"Your turn 2 · works on a phone · about 8 minutes"},
@@ -380,7 +381,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Practice with made-up passphrases only. Your real one comes in Lesson 4.", tasks:[
      {t:"Find your pattern passwords (works on a phone, about 10 minutes)", how:["Open your account list from Lesson 1. For each account, think about (don’t write down) whether its password is a pattern from this lesson’s table (a name plus a year, a word with symbols swapped in, a keyboard row).","Mark those accounts. Lesson 4 replaces them first, starting with email."], write:"How many of your passwords follow a common pattern"},
-     {t:"Try one more word in code (works on a phone, about 5 minutes)", how:["In the scratch page, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. Expected: `901.5185194675831`, about 900 years."]}
+     {t:"Try one more word in code (works on a phone, about 5 minutes)", how:["In the Scratchpad, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. Expected: `901.5185194675831`, about 900 years."]}
    ], proof:"You can explain why length and randomness beat symbols, you made a practice passphrase, and you used code to count how many guesses each extra word adds."},
    read:[
      {book:"ncsc", where:"“Three random words”"},
@@ -535,7 +536,7 @@ ICA.addUnit({
       {ex:"10000", label:"Output", mono:true},
       "So a 4-digit code has 10,000 possibilities: 10 × 10 × 10 × 10, from 0000 to 9999. Codes also expire quickly, and services allow only a few wrong tries. That is why attackers try to trick you into sharing a code instead of guessing it.",
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
-      "Open the Python Lab scratch page (as in Lesson 3) and type `print(10 ** 4)`. Run it and check you see `10000`. Then change the 4 to 3 and run again. Expected: `1000`. Each extra digit multiplies the possibilities by 10."
+      "Open the Python Lab and choose **Scratchpad** (or tap any **Try in Python Lab** button and press **Clear**). Type `print(10 ** 4)`. Run it and check you see `10000`. Then change the 4 to 3 and run again. Expected: `1000`. Each extra digit multiplies the possibilities by 10."
     ]},
     {h:"The attacks on second steps, and how to beat them", body:[
       "Because two-step verification works, attackers try to get around it. Two tricks are common, and both depend on you.",
@@ -771,7 +772,7 @@ ICA.addUnit({
       "A computer finds the parts the same way: it cuts the text at certain characters. In Python, `.split(\"/\")` cuts a piece of text at every `/` and shows the pieces as a list in square brackets. `.split(\".\")` cuts at every dot.",
       {code:['print("https://northwindbank.com.account-check.net/login".split("/"))','print("northwindbank.com.account-check.net".split("."))'].join("\n"), lang:"py", label:"split.py", pylab:"pl-hello"},
       {h:"Your turn 2 · works on a phone · about 10 minutes"},
-      "Open the Python Lab scratch page and type the two lines above. Watch the quotes: use the Lab’s own `\"` key, and put the dot straight after the closing quote. Run it. You should see:",
+      "Tap **Try in Python Lab** above the code and run it. Then try typing the two lines yourself: press **Clear** first. Watch the quotes: use the Lab’s own `\"` key, and put the dot straight after the closing quote. You should see:",
       {ex:"['https:', '', 'northwindbank.com.account-check.net', 'login']\n['northwindbank', 'com', 'account-check', 'net']", label:"Expected output", mono:true},
       "The first line cut at every `/`. The third piece is the host name. (The empty piece `''` is the gap between the two slashes.) The second line cut the host name at every dot. Now read it from the right: `net`, then `account-check`. The real domain is **account-check.net**, not the bank.",
       "Change the text in both lines to `https://help.northwindbank.com/cards` and `help.northwindbank.com`, then run again. Expected: the last list is `['help', 'northwindbank', 'com']`. From the right: `com`, then `northwindbank`. This one is the bank."
@@ -1117,7 +1118,7 @@ ICA.addUnit({
       "How much stronger is 6 digits than 4? Count, as in Lesson 5. In code, `/` divides:",
       {code:['print(10 ** 4)','print(10 ** 6 / 10 ** 4)'].join("\n"), lang:"py", label:"pins.py", pylab:"pl-hello"},
       {h:"Your turn 1 · works on a phone · about 4 minutes"},
-      "Type the two lines into the Python Lab scratch page and run them. Before you run, guess the second number. You should see:",
+      "Tap **Try in Python Lab** above the code. Before you run, guess the second number, then press **▶ Run**. You should see:",
       {ex:"10000\n100.0", label:"Expected output", mono:true},
       "A 4-digit PIN has 10,000 possibilities. A 6-digit PIN has 100 times as many. (Python writes `100.0` because dividing with `/` always gives a decimal number.) Phones also slow down or wipe after many wrong tries, so the extra digits buy a lot of time."
     ]},
