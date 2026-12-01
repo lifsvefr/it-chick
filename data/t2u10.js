@@ -736,7 +736,7 @@ ICA.addUnit({
       ]},
       {h:"Here in the app"},
       "You don’t have to leave to keep going. The **Web Lab** and **Python Lab** stay open for practice, and every challenge can be done again from the start. The **Codex** keeps every reference entry from this track, at three levels, for when you need a reminder. Flashcards help the key terms stick.",
-      "Two more tracks are on their way in later updates. **Data Literacy** covers reading charts critically, tidy data, statistics without fear, R and SQL. **Research Skills** covers finding and reading research, methods, ethics and academic writing. Both will build on the habits you’ve practiced here: careful checking, clear records and honest credit.",
+      "Two more tracks are ready when you are. **Data Literacy** covers reading charts critically, tidy data, statistics without fear, R and SQL. **Research Skills** covers finding and reading research, methods, ethics and academic writing. Both build on the habits you’ve practiced here: careful checking, clear records and honest credit.",
       {tip:"Thank you for working through Making with Code. Whatever you build next, start small, keep it in Git, and be kind to the person (often you) who reads it later."},
       {key:"Tools will keep changing. The habits from this unit won’t: write code people can read, test it, keep it tidy and safe, and understand every line you keep."},
       {h:"Common misconceptions"},

@@ -126,7 +126,7 @@ ICA.addUnit({
       {t:"Look at the distinct values and counts in each column", why:"Looking first shows what needs fixing and gives “before” numbers to compare with."},
       {t:"Make a working copy and keep the raw file untouched", why:"Before any change, protect the original."},
       {t:"Trim spaces and standardize case", why:"Easy rule-based fixes first; they make many “different” values identical."},
-      {t:"Standardize spellings, reviewing each change", why:"Now the remaining variants are real spelling differences, which need judgement."},
+      {t:"Standardize spellings, reviewing each change", why:"Now the remaining variants are real spelling differences, which need judgment."},
       {t:"Find and resolve duplicate records", why:"Duplicates are easiest to see once values are written the same way."},
       {t:"Check counts against the “before” numbers and finish the log", why:"Checking last confirms nothing was lost by accident."}]},
     {id:"t3u3-l1-x7", type:"mcq", q:"A list of names shows `NgÃ´ Thá»‹` and `MÃ¼ller`. What’s the best fix?", options:[
@@ -995,7 +995,7 @@ ICA.addUnit({
      {t:"`value.replace(/[^0-9]/, \"\")`", ok:true, why:"Right. The regular expression matches any non-digit, and each match is replaced with nothing."},
      {t:"`value.replace(\"0-9\", \"\")`", why:"Without slashes it’s plain text: it would remove only the exact text “0-9”."},
      {t:"`value.trim()`", why:"trim removes whitespace at the ends only."},
-     {t:"`value.toNumber()`", why:"Brackets, spaces and dashes make it fail, and a number would also lose a leading zero."}]},
+     {t:"`value.toNumber()`", why:"Parentheses, spaces and dashes make it fail, and a number would also lose a leading zero."}]},
    {id:"t3u3-q35", lesson:"t3u3-l4", level:1, q:"In a GREL transform, what does `value` stand for?", options:[
      {t:"The current cell’s value, for each row in turn", ok:true, why:"Right. The expression runs once per selected cell, with value set to that cell’s contents."},
      {t:"The column’s name", why:"The column name is available another way; value is the cell’s contents."},

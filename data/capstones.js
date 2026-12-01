@@ -40,7 +40,7 @@ ICA.addCapstone({
       "Count the copies of the most precious files against the {{rule-321|3-2-1 rule}} (Unit 2, Lesson 5). Remember that sync is not a backup: a deletion syncs too.",
       "Do a {{restore-test|restore test}}: bring back one file from a backup, open it, and write down the date and how long it took.",
       "Review who can open two shared files or folders, and narrow any “anyone with the link” share that doesn’t need it (Unit 2, Lesson 4).",
-      "Check how full the device and the cloud account are (Unit 1, Lesson 5), and run the factory-reset readiness check from Unit 7, Lesson 5 (don’t reset)."
+      "Check how full the device and the cloud account are (Unit 1, Lesson 10), and run the factory-reset readiness check from Unit 7, Lesson 5 (don’t reset)."
      ],
      write:"Copies of the precious files (where, how many), your restore-test date and result, and any share you narrowed."},
     {t:"Audit accessibility and AI use", units:["t1u8", "t1u10", "t1u12", "t1u6"],

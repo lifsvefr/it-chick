@@ -174,7 +174,7 @@ ICA.addUnit({
    ],
    apply:{intro:"You can do all of this on a phone, in the Web Lab (tap **Labs** on the desk, then **Web Lab**). If you set up a code editor in Unit 1, you can use that too.", tasks:[
      {t:"Fix the nesting challenge", how:["Open the Web Lab challenge “Fix it: tangled tags” (use the practice button in this lesson).","Read each line and find where tags overlap or are never closed. Remember: last opened, first closed.","Fix them and press the check button until every line passes."]},
-     {t:"Watch the browser’s rules in action", how:["In an empty Web Lab page (or a new file in your editor), type `<p>Open      Monday` then two blank lines, then `to Friday</p>`. Look at the preview: one line, single spaces.","Add `<br>` after “Monday” and look again.","Type `<p>Start with <p> then text</p>` and look at the preview. Then replace the inner `<p>` with `&lt;p&gt;` and compare.","Add a comment, `<!-- note to self -->`, and confirm it doesn’t appear.","Type `<p>Doors open at <strong>7 pm.</p><p>Bring a cushion.</p>` and see the bold spread. Fix it."], write:"Which result surprised you most?"},
+     {t:"Watch the browser’s rules in action", how:["In the Web Lab challenge **Your first page** (or a new file in your editor), type `<p>Open      Monday` then two blank lines, then `to Friday</p>`. Look at the preview: one line, single spaces.","Add `<br>` after “Monday” and look again.","Type `<p>Start with <p> then text</p>` and look at the preview. Then replace the inner `<p>` with `&lt;p&gt;` and compare.","Add a comment, `<!-- note to self -->`, and confirm it doesn’t appear.","Type `<p>Doors open at <strong>7 pm.</p><p>Bring a cushion.</p>` and see the bold spread. Fix it."], write:"Which result surprised you most?"},
      {t:"Optional, on a computer: see the repaired code", how:{
        win:["Save the snippets from the last task in a file called `test.html` (in Notepad, choose **Save as type: All files** so it doesn’t become test.html.txt). Double-click it to open it in your browser.","Press [[kbd:F12]] (or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]) to open the developer tools and choose the **Elements** tab (Chrome, Edge) or **Inspector** (Firefox).","Find the paragraph with the bold mistake. The tools show the code the browser **built**, with its repairs, not the code you typed."],
        mac:["Save the snippets in `test.html`. In TextEdit, first choose **Format → Make Plain Text**; a code editor such as VS Code avoids this step. Double-click the file to open it in your browser.","In Chrome, Edge or Firefox press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]]. In Safari, first turn on **Settings → Advanced → Show features for web developers**, then press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]].","Find the paragraph with the bold mistake and compare the repaired code with what you typed."],
@@ -371,7 +371,7 @@ ICA.addUnit({
         "**Don’t skip levels going down.** After an `<h2>`, the next level down is `<h3>`, not `<h4>`. A skipped level makes a screen reader user wonder whether they missed a section. (Going back **up** any number of levels is fine: an `<h4>` can be followed by an `<h2>`.)",
         "**Pick the level by position in the outline, never by size.** If an `<h2>` looks too big, change its size with CSS; don’t swap it for an `<h4>`."
       ]},
-      "A validator won’t report a skipped level as an error, and WCAG doesn’t count one as a failure on its own. These two rules are best-practice guidance from the W3C’s accessibility tutorials and MDN, and they are what makes an outline usable.",
+      "WCAG doesn’t count a skipped level as a failure on its own. Validators differ: recent versions of the W3C validator report a skipped level going down as an error, so you may see one there. These two rules are best-practice guidance from the W3C’s accessibility tutorials and MDN, and they are what makes an outline usable.",
       {lab:"wl-headings", t:"Practice: build a page with heading levels in order"}
     ]},
     {h:"Paragraphs, line breaks and breaks between topics", body:[
@@ -784,7 +784,7 @@ ICA.addUnit({
       "Some messages are labeled **Warning** or **Info** rather than **Error**. Read them, but they don’t mean the page is broken."
     ]},
     {h:"Quick accessibility checks", body:[
-      "A validator checks grammar, not sense. It can tell that an image has an `alt`; it can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that headings skip levels. So after validating, spend five minutes on these checks:",
+      "A validator checks grammar, not sense. It can tell that an image has an `alt`; it can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that your headings work as a table of contents. So after validating, spend five minutes on these checks:",
       {ol:[
         "**Title and language:** a specific `<title>` and the right `lang`.",
         "**Headings:** one `<h1>`, levels in order, and the headings alone work as a table of contents.",
@@ -971,7 +971,7 @@ ICA.addUnit({
      ],
      pro:[
       "Screen readers expose headings as a navigable list and usually offer a single key to move to the next heading (H in the common Windows screen readers). That makes heading structure one of the most important accessibility features of a long page.",
-      "WCAG 2.2 links: 1.3.1 Info and Relationships (structure shown visually must exist in the markup), 2.4.6 Headings and Labels (headings describe their topic), and the AAA criterion 2.4.10 Section Headings. Skipped levels aren’t a WCAG failure in themselves or a validator error; they’re strong guidance from the W3C’s accessibility tutorials and MDN.",
+      "WCAG 2.2 links: 1.3.1 Info and Relationships (structure shown visually must exist in the markup), 2.4.6 Headings and Labels (headings describe their topic), and the AAA criterion 2.4.10 Section Headings. Skipped levels aren’t a WCAG failure in themselves. Recent versions of the W3C validator report a skipped level going down as an error. Either way, the rules are strong guidance from the W3C’s accessibility tutorials and MDN.",
       "The HTML standard once described an “outline algorithm” based on nested `<section>` elements that would re-level headings automatically. Browsers and screen readers never implemented it and it was removed from the standard, so a `<h1>` inside a `<section>` is still a level-1 heading. Use explicit levels.",
       "MDN notes that `<em>` and `<strong>` can be configured to be spoken differently by screen readers; in practice many users don’t have that switched on, so emphasis must never be the only signal for critical information. `<mark>` highlights text relevant in the current context, such as search matches.",
       "Default styles (`<h1>` size, `<blockquote>` indent, `<cite>` italics) come from the browser’s built-in stylesheet and can all be changed with CSS."
@@ -1220,7 +1220,7 @@ ICA.addUnit({
      ],
      builder:[
       "Three ways in: **Validate by URI** (a published page), **File Upload**, **Direct Input** (paste the full document, not just the body).",
-      "Typical errors: stray or missing end tags, misnested elements, a missing `<title>`, an `<img>` without `alt`, duplicate `id`s, a list inside a list without an `<li>`, unknown attributes, bad `lang` values.",
+      "Typical errors: stray or missing end tags, misnested elements, a missing `<title>`, an `<img>` without `alt`, duplicate `id`s, a list inside a list without an `<li>`, unknown attributes, bad `lang` values. Recent versions also report a skipped heading level going down (an `<h2>` followed by an `<h4>`).",
       {tip:"Fix the first error, then re-check. One unclosed element can produce many later messages that vanish once it’s fixed."},
       "Messages come as **Error**, **Warning** or **Info**. Errors break the rules; warnings and info notes are advice. Each message gives the line and column, and a snippet of your code.",
       "Each message says what’s wrong in words, gives the line number and highlights your code. For a published page, Validate by URI checks exactly what the server sends, which can differ from your local file.",

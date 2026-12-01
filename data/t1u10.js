@@ -29,7 +29,7 @@ ICA.addUnit({
       {lead:"Most weak presentations go wrong before the first slide exists. The speaker opened the app, picked a theme and started typing. They never decided what the talk was for."},
       "A [[presentation]] is a person speaking to an audience for a set time, usually with a set of [[slide|slides]] behind them. The slides are a **visual aid**, like the map a tour guide holds up. They show what is easier to see than to hear (a photo, a chart, a short list), while the guide does the explaining. If the slides could replace the speaker, the audience might as well read them at home.",
       "The OpenStax textbook for this unit makes the same point: a digital presentation should support the presenter, not do the presenting. That has a practical consequence. You plan the **talk** first, and the slides last.",
-      "Sometimes nobody will present at all: a deck is emailed round to be read alone. That is really a document, and it works differently.",
+      "Sometimes nobody will present at all: a deck is emailed around to be read alone. That is really a document, and it works differently.",
       {table:[
         ["","Slides for a talk","A deck people read alone"],
         ["Who explains?","You do, out loud","The page has to"],
@@ -89,7 +89,7 @@ ICA.addUnit({
     {h:"Storyboard on paper first", body:[
       "A [[storyboard]] is a sketch of the talk, with one box per slide, made before you build anything. Film makers use storyboards to plan scenes. The textbook describes a storyboard as dividing a story into “impactful moments”. For slides, each box holds three things. The first is a **headline**, ideally a short sentence that makes the slide’s point. The second is a **rough sketch** of the visual. The third is **what you will say**.",
       "Paper or sticky notes work better than the app at this stage. You can rearrange them in seconds, throw one away without regret, and you aren’t tempted to spend an hour on fonts before the story works. When the order feels right, the boxes become your slides and the “what you’ll say” lines become your speaker notes (Lesson 4).",
-      {fig:'<svg viewBox="0 0 340 430"><text x="170" y="20" text-anchor="middle">One sticky note per slide</text><rect class="d-gold" x="8" y="34" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="56" text-anchor="middle">Saturdays at risk</text><rect class="d-panel" x="22" y="68" width="128" height="46" rx="4"/><text class="s" x="86" y="95" text-anchor="middle">photo: empty beds</text><text class="s" x="86" y="144" text-anchor="middle">1 · Say: last Saturday</text><rect class="d-gold" x="176" y="34" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="56" text-anchor="middle">We need 6 people</text><rect class="d-panel" x="190" y="68" width="128" height="46" rx="4"/><text class="s" x="254" y="95" text-anchor="middle">big number: 6</text><text class="s" x="254" y="144" text-anchor="middle">2 · Say: who helps now</text><rect class="d-gold" x="8" y="170" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="192" text-anchor="middle">2 hours a month</text><rect class="d-panel" x="22" y="204" width="128" height="46" rx="4"/><text class="s" x="86" y="231" text-anchor="middle">calendar sketch</text><text class="s" x="86" y="280" text-anchor="middle">3 · Say: the rota</text><rect class="d-gold" x="176" y="170" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="192" text-anchor="middle">No experience needed</text><rect class="d-panel" x="190" y="204" width="128" height="46" rx="4"/><text class="s" x="254" y="231" text-anchor="middle">photo: tools</text><text class="s" x="254" y="280" text-anchor="middle">4 · Say: we train you</text><rect class="d-gold" x="8" y="306" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="328" text-anchor="middle">What you get back</text><rect class="d-panel" x="22" y="340" width="128" height="46" rx="4"/><text class="s" x="86" y="367" text-anchor="middle">basket of food</text><text class="s" x="86" y="416" text-anchor="middle">5 · Say: food, friends</text><rect class="d-gold" x="176" y="306" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="328" text-anchor="middle">Sign up today</text><rect class="d-panel" x="190" y="340" width="128" height="46" rx="4"/><text class="s" x="254" y="367" text-anchor="middle">link + QR code</text><text class="s" x="254" y="416" text-anchor="middle">6 · Say: pass the sheet</text></svg>', alt:"Six sticky notes in two columns, one per planned slide. Each has a headline, a rough sketch and what to say. 1: Saturdays at risk, photo of empty beds, say: last Saturday. 2: We need 6 people, a big number 6, say: who helps now. 3: 2 hours a month, a calendar sketch, say: the rota. 4: No experience needed, photo of tools, say: we train you. 5: What you get back, a basket of food, say: food, friends. 6: Sign up today, a link and QR code, say: pass the sheet.", cap:"Priya’s storyboard: a headline, a sketch and a speaking note per slide. The order can change before any slide is built."},
+      {fig:'<svg viewBox="0 0 340 430"><text x="170" y="20" text-anchor="middle">One sticky note per slide</text><rect class="d-gold" x="8" y="34" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="56" text-anchor="middle">Saturdays at risk</text><rect class="d-panel" x="22" y="68" width="128" height="46" rx="4"/><text class="s" x="86" y="95" text-anchor="middle">photo: empty beds</text><text class="s" x="86" y="144" text-anchor="middle">1 · Say: last Saturday</text><rect class="d-gold" x="176" y="34" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="56" text-anchor="middle">We need 6 people</text><rect class="d-panel" x="190" y="68" width="128" height="46" rx="4"/><text class="s" x="254" y="95" text-anchor="middle">big number: 6</text><text class="s" x="254" y="144" text-anchor="middle">2 · Say: who helps now</text><rect class="d-gold" x="8" y="170" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="192" text-anchor="middle">2 hours a month</text><rect class="d-panel" x="22" y="204" width="128" height="46" rx="4"/><text class="s" x="86" y="231" text-anchor="middle">calendar sketch</text><text class="s" x="86" y="280" text-anchor="middle">3 · Say: the schedule</text><rect class="d-gold" x="176" y="170" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="192" text-anchor="middle">No experience needed</text><rect class="d-panel" x="190" y="204" width="128" height="46" rx="4"/><text class="s" x="254" y="231" text-anchor="middle">photo: tools</text><text class="s" x="254" y="280" text-anchor="middle">4 · Say: we train you</text><rect class="d-gold" x="8" y="306" width="156" height="92" rx="6" stroke-width="2"/><text x="86" y="328" text-anchor="middle">What you get back</text><rect class="d-panel" x="22" y="340" width="128" height="46" rx="4"/><text class="s" x="86" y="367" text-anchor="middle">basket of food</text><text class="s" x="86" y="416" text-anchor="middle">5 · Say: food, friends</text><rect class="d-gold" x="176" y="306" width="156" height="92" rx="6" stroke-width="2"/><text x="254" y="328" text-anchor="middle">Sign up today</text><rect class="d-panel" x="190" y="340" width="128" height="46" rx="4"/><text class="s" x="254" y="367" text-anchor="middle">link + QR code</text><text class="s" x="254" y="416" text-anchor="middle">6 · Say: pass the sheet</text></svg>', alt:"Six sticky notes in two columns, one per planned slide. Each has a headline, a rough sketch and what to say. 1: Saturdays at risk, photo of empty beds, say: last Saturday. 2: We need 6 people, a big number 6, say: who helps now. 3: 2 hours a month, a calendar sketch, say: the schedule. 4: No experience needed, photo of tools, say: we train you. 5: What you get back, a basket of food, say: food, friends. 6: Sign up today, a link and QR code, say: pass the sheet.", cap:"Priya’s storyboard: a headline, a sketch and a speaking note per slide. The order can change before any slide is built."},
       "Read the headlines alone, top to bottom: “Saturdays at risk. We need 6 people. 2 hours a month. No experience needed. What you get back. Sign up today.” They tell the whole story. That is a good sign: if the headlines make sense on their own, the structure works."
     ]},
     {h:"Fit the talk to the time", body:[
@@ -113,7 +113,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u10-l1-x1", type:"sort", q:"Sort each line: is it a clear main message, or only a topic?", buckets:["Main message","Only a topic"], items:[
-      {t:"“Moving the bake sale to Saturday mornings doubled our takings last year, so let’s do it again.”", b:0, why:"It makes a claim (Saturday mornings work better) and implies an action. Someone could repeat it in one breath."},
+      {t:"“Moving the bake sale to Saturday mornings doubled our sales last year, so let’s do it again.”", b:0, why:"It makes a claim (Saturday mornings work better) and implies an action. Someone could repeat it in one breath."},
       {t:"“The bake sale”", b:1, why:"This names what the talk is about but says nothing about it. What should the audience think or do?"},
       {t:"“New patient handover sheet”", b:1, why:"A topic. A message would say what changes, for example: “From Monday, use the new sheet for every handover.”"},
       {t:"“From Monday, every shift handover uses the new one-page sheet.”", b:0, why:"Clear, specific and actionable: the audience knows exactly what changes and when."},
@@ -299,7 +299,7 @@ ICA.addUnit({
       {t:"Themes can only change colors, never fonts", why:"Themes include fonts as well as colors. The text that changed shows the fonts were applied where placeholders were used."},
       {t:"She needs a faster computer to apply themes fully", why:"Applying a theme isn’t limited by speed. The text boxes simply aren’t linked to the theme."}
     ]},
-    {id:"t1u10-l2-x4", type:"order", q:"Put these set-up steps for a new deck in the order that saves the most rework.", items:[
+    {id:"t1u10-l2-x4", type:"order", q:"Put these setup steps for a new deck in the order that saves the most rework.", items:[
       {t:"Choose the slide size (usually 16:9) to match the screen", why:"Changing size later rescales or crops content, so decide first."},
       {t:"Choose a theme, now that you can see how it looks at that slide size", why:"The theme sets colors, fonts and layouts, so it comes before any content, and after the size so you judge it in the real shape."},
       {t:"Adjust the slide master: fonts, colors, logo, slide numbers", why:"Deck-wide changes are made once, before slides multiply."},
@@ -393,7 +393,7 @@ ICA.addUnit({
         "**The stock library built into your app**, used within its terms. Google, for example, says its stock media can be used for personal, educational or commercial purposes inside its apps, but not resold or used in a logo."
       ]},
       {warn:"An image search inside a slides app is not a license. Google’s help for Slides says it “has no way of knowing whether your use is permitted” for web images and leaves checking the license to you. Open the image’s source page and read its license before using it."},
-      "A credit can be one line of small text beside the picture or on a final “Image credits” slide. Unit 5’s TASL method covers what to include: **T**itle, **A**uthor, **S**ource (a link) and **L**icence ({{attribution-tasl}}).",
+      "A credit can be one line of small text beside the picture or on a final “Image credits” slide. Unit 5’s TASL method covers what to include: **T**itle, **A**uthor, **S**ource (a link) and **L**icense ({{attribution-tasl}}).",
       {ex:"Photo: “Allotment in spring” by K. Osei, Wikimedia Commons, CC BY 4.0", label:"Worked example: a one-line image credit", mono:true},
       {tip:"If you use an AI-generated image, say so in the credit. Never use one to stand in for real evidence, such as a “photo” of an event that didn’t happen. Unit 6 explains why: {{ai-generated-content}}."}
     ]},
@@ -425,7 +425,7 @@ ICA.addUnit({
         ["Kind","How it works","Main risk"],
         ["[[embedded-media|Embedded]] file","The video is stored inside the deck file","Large files that are slow to share"],
         ["[[linked-media|Linked]] file","The deck points to a video stored elsewhere on your computer","Breaks if the deck moves to another computer without the video"],
-        ["Online video (for example from YouTube)","The deck plays it from the internet","No internet, no video; adverts or a removed video"]
+        ["Online video (for example from YouTube)","The deck plays it from the internet","No internet, no video; ads or a removed video"]
       ]},
       {list:[
         "**Test on the presenting computer**, in the room, with the sound on. Check the volume before the audience arrives.",
@@ -485,7 +485,7 @@ ICA.addUnit({
       ". Chart: ",
       {t:"a 3D pie chart with nine slices", flag:true, why:"3D distorts slice sizes, and nine slices are hard to compare. A simple bar chart would show the comparison clearly."},
       ", ",
-      {t:"the vertical axis starts at zero", flag:false, why:"Good practice for bar charts: lengths stay proportional to the values."},
+      {t:"each slice labeled with its percentage", flag:false, why:"Good practice: people can read the values directly instead of guessing from the angles."},
       ", with ",
       {t:"a legend in a separate box at the bottom", flag:true, why:"People must match colors back and forth. Labeling parts directly is quicker to read."},
       " and ",
@@ -626,7 +626,7 @@ ICA.addUnit({
         "**It’s fine not to know.** “I don’t know, but I’ll find out and email you by Friday” is a professional answer, as long as you follow up. Guessing is not.",
         "**Online, ask someone to watch the chat** and read questions out, so you can keep presenting."
       ]},
-      {key:"Confidence comes mostly from preparation: notes you can glance at, a talk you’ve said aloud, a tested set-up and a plan for questions."}
+      {key:"Confidence comes mostly from preparation: notes you can glance at, a talk you’ve said aloud, a tested setup and a plan for questions."}
     ]}
    ],
    try:[
@@ -742,7 +742,7 @@ ICA.addUnit({
         "Is any meaning carried **by color alone**?",
         "Is all text readable: **contrast** at least 4.5:1 (3:1 for large text), and big enough?",
         "Do **videos have captions**, and are they accurate?",
-        "Does **link text** say where it goes (“the volunteer rota”) rather than “click here”?",
+        "Does **link text** say where it goes (“the volunteer schedule”) rather than “click here”?",
         "Are **tables** simple, with a header row? Microsoft’s guidance is to avoid tables where you can, and to avoid merged or split cells when you can’t."
       ]}
     ]},
@@ -757,7 +757,7 @@ ICA.addUnit({
       {list:[
         "**Add a second signal**: a label (“behind”), a symbol (✓ ✗), a pattern, a position or bold text.",
         "**Label chart lines and bars directly**, rather than relying on a color legend.",
-        "**Test in greyscale.** Microsoft suggests turning on a color filter: on Windows, **Settings → Accessibility → Color filters**, choose **Grayscale**, and look through the slides. If something stops making sense, color was doing all the work."
+        "**Test in grayscale.** Microsoft suggests turning on a color filter: on Windows, **Settings → Accessibility → Color filters**, choose **Grayscale**, and look through the slides. If something stops making sense, color was doing all the work."
       ]},
       {tip:"Underline links in body text, or make them otherwise obvious. Link text in a different color alone is a color-only signal."}
     ]},
@@ -809,7 +809,7 @@ ICA.addUnit({
       {t:"A slide with no title", b:0, why:"Checkers flag slides without a title, because screen reader users navigate by them."},
       {t:"A table with merged cells", b:0, why:"Microsoft says the checker can flag split, merged or nested cells."},
       {t:"Alt text that describes the wrong part of the picture", b:1, why:"The checker sees that alt text exists, but can’t judge whether it’s accurate or useful."},
-      {t:"A chart where red and green are the only difference between two lines", b:1, why:"Whether meaning depends on color alone needs human judgment; try a greyscale view."},
+      {t:"A chart where red and green are the only difference between two lines", b:1, why:"Whether meaning depends on color alone needs human judgment; try a grayscale view."},
       {t:"Automatic captions that misspell people’s names", b:1, why:"Only a person can check captions are accurate."}
     ]},
     {id:"t1u10-l5-x2", type:"number", q:"Dmitri embeds a 3-minute video that plays at 6 megabits per second. Roughly how many megabytes (MB) does it add to his deck?", answer:135, tol:2, unit:"MB", why:"3 minutes = 180 seconds. 180 × 6 megabits per second = 1,080 megabits. Divide by 8 bits per byte: 1,080 ÷ 8 = 135 MB.", wrongs:[
@@ -849,7 +849,7 @@ ICA.addUnit({
       {t:"Delete the caption", why:"That loses information and leaves the title still read after the photo."}
     ]},
     {id:"t1u10-l5-x7", type:"mcq", q:"Kenji’s chart shows “on track” projects in green and “late” projects in red, and nothing else. What is the best fix?", options:[
-      {t:"Add a second signal, such as words or ✓ and ✗", ok:true, why:"Put the words “on track” and “late”, or a ✓ and ✗, next to each bar. Then the meaning survives for people with color vision deficiency, on washed-out projectors and in greyscale printouts."},
+      {t:"Add a second signal, such as words or ✓ and ✗", ok:true, why:"Put the words “on track” and “late”, or a ✓ and ✗, next to each bar. Then the meaning survives for people with color vision deficiency, on washed-out projectors and in grayscale printouts."},
       {t:"Use brighter red and green", why:"Brightness doesn’t help people who can’t tell red from green; the meaning still depends on color alone."},
       {t:"Add a color legend in the corner of the chart", why:"A legend still relies on matching colors, which is the problem."},
       {t:"Swap red and green", why:"The two colors are just as hard to tell apart either way round."}
@@ -1109,7 +1109,7 @@ ICA.addUnit({
      ],
      pro:[
       {list:["**Cutting well.** Remove whole points, not words from every sentence. A talk that fits at normal pace survives the slowdown nerves cause.","**Backup slides.** Put detailed tables or maps after the closing slide; jump to them by number during questions.","**Hard questions.** Restate neutrally, answer the part you can, separate facts from opinions, and offer to follow up. A hostile question is still a question about your message.","**Hybrid talks.** Repeat every room question for the remote audience and the recording; ask a colleague to monitor the chat.","**When to get help.** Fear of public speaking is common. If it is severe or comes with panic attacks, a doctor or counselor can help; cognitive behavioral approaches are widely used and effective for many people."]},
-      "Be careful with the evidence. Single studies, such as the reappraisal research, are promising but not guarantees; the firmest advice is the least glamorous: prepare, rehearse aloud, and test the set-up.",
+      "Be careful with the evidence. Single studies, such as the reappraisal research, are promising but not guarantees; the firmest advice is the least glamorous: prepare, rehearse aloud, and test the setup.",
       "**Voice and body.** The textbook lists open body language, eye contact around the room, varied pace and volume, and avoiding filler words. Online, eye contact means looking at the camera when you make a key point. It also suggests arriving well before the start (it says at least thirty minutes) to test the equipment; treat the exact figure as a rule of thumb."
      ]
     },
@@ -1298,9 +1298,9 @@ ICA.addUnit({
      {t:"Placeholders make the file smaller", why:"File size isn’t the reason; behavior is."},
      {t:"Text boxes you draw yourself can’t be printed or exported to PDF", why:"They print fine. The problems are structure and consistency."}
    ]},
-   {id:"t1u10-q14", lesson:"t1u10-l2", level:2, q:"A checker reports white text on a pale yellow band at 4.47:1, for 16 pt regular text. Does it meet WCAG AA?", options:[
-     {t:"No: normal text needs 4.5:1, with no rounding up", ok:true, why:"WCAG says computed values shouldn’t be rounded, and 4.47 is below 4.5. Darken the band or the text, or make it large text if the design allows."},
-     {t:"Yes: 4.47 rounds to 4.5", why:"WCAG explicitly says computed values shouldn’t be rounded."},
+   {id:"t1u10-q14", lesson:"t1u10-l2", level:2, q:"A checker reports white text on a medium-gray band (#777777) at 4.48:1, for 16 pt regular text. Does it meet WCAG AA?", options:[
+     {t:"No: normal text needs 4.5:1, with no rounding up", ok:true, why:"WCAG says computed values shouldn’t be rounded, and 4.48 is below 4.5. Darken the band, or make it large text if the design allows."},
+     {t:"Yes: 4.48 rounds to 4.5", why:"WCAG explicitly says computed values shouldn’t be rounded."},
      {t:"Yes: 16 pt counts as large text", why:"Large text starts at 18 pt (or 14 pt bold)."},
      {t:"Contrast rules don’t apply to slides, only to websites", why:"They are the accepted reference for readable digital content, including slides."}
    ]},
@@ -1377,8 +1377,8 @@ ICA.addUnit({
      {t:"When text flashes rapidly to grab attention", why:"Flashing more than three times a second is a seizure risk under WCAG."},
      {t:"When it delays each word by a few seconds", why:"That slows the talk without adding meaning."}
    ]},
-   {id:"t1u10-q27", lesson:"t1u10-l3", level:3, q:"Fatima’s slide shows a stock photo of a smiling team in suits beside her point about volunteer rotas. What is the best advice?", options:[
-     {t:"Replace it with a visual that shows the point, or leave space", ok:true, why:"Something such as a simple rota diagram shows the point. Decorative pictures can pull attention away from the message; a relevant visual or white space works better."},
+   {id:"t1u10-q27", lesson:"t1u10-l3", level:3, q:"Fatima’s slide shows a stock photo of a smiling team in suits beside her point about volunteer schedules. What is the best advice?", options:[
+     {t:"Replace it with a visual that shows the point, or leave space", ok:true, why:"Something such as a simple schedule diagram shows the point. Decorative pictures can pull attention away from the message; a relevant visual or white space works better."},
      {t:"Keep it, because any photo makes slides more memorable for people", why:"Irrelevant pictures don’t aid memory of the point and can distract."},
      {t:"Add three more stock photos for balance", why:"More decoration makes the distraction worse."},
      {t:"Animate the photo to spin in", why:"Motion draws even more attention to the irrelevant picture."}
@@ -1476,7 +1476,7 @@ ICA.addUnit({
      {t:"The deck refuses to play", why:"Mismatched ratios still play."}
    ]},
    {id:"t1u10-q43", lesson:"t1u10-l5", level:3, q:"Kenji’s chart uses only red for “late” and green for “on time”. A colleague with color vision deficiency can’t tell them apart. What’s the best fix?", options:[
-     {t:"Add labels or symbols, so color isn’t the only signal", ok:true, why:"For example “late” ✗ and “on time” ✓. A second signal works for everyone, including on washed-out projectors and greyscale printouts."},
+     {t:"Add labels or symbols, so color isn’t the only signal", ok:true, why:"For example “late” ✗ and “on time” ✓. A second signal works for everyone, including on washed-out projectors and grayscale printouts."},
      {t:"Make the red brighter", why:"Brightness doesn’t fix color-only meaning for someone who can’t distinguish the hues."},
      {t:"Add a color legend that explains what red and green mean", why:"A legend still depends on matching colors."},
      {t:"Use two shades of green", why:"Two similar colors are even harder to tell apart."}

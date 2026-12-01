@@ -155,7 +155,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"t3u8-l2", title:"New columns and the pipe", minutes:55,
-   hook:{q:"In R, `x <- c(4, 9, 16)`. What does `sqrt(x) |> sum()` give?", options:["29","9","An error","3"], answer:1, reveal:"**9.** The pipe `|>` takes what’s on its left and passes it as the first argument of the function on its right, so `sqrt(x) |> sum()` is `sum(sqrt(x))`: 2 + 3 + 4 = 9. (29 would be `sum(x)`.) This lesson adds new columns with `mutate()`, then shows how the pipe turns a pile of nested brackets into a readable recipe."},
+   hook:{q:"In R, `x <- c(4, 9, 16)`. What does `sqrt(x) |> sum()` give?", options:["29","9","An error","3"], answer:1, reveal:"**9.** The pipe `|>` takes what’s on its left and passes it as the first argument of the function on its right, so `sqrt(x) |> sum()` is `sum(sqrt(x))`: 2 + 3 + 4 = 9. (29 would be `sum(x)`.) This lesson adds new columns with `mutate()`, then shows how the pipe turns a pile of nested parentheses into a readable recipe."},
    goals:[
      "Add and change columns with mutate(), including if_else() and case_when()",
      "Do the same in base R with $, transform(), ifelse() and cut()",
@@ -208,7 +208,7 @@ ICA.addUnit({
       "Because it’s base R, the pipe works in the Data Lab with base functions:",
       {code:"d |>\n  subset(group == \"B\", select = c(id, hours, score)) |>\n  nrow()", lang:"r", label:"R · base R, runs in the Data Lab"},
       {code:"[1] 6", lang:"txt", label:"What R prints"},
-      "One rule trips people up: the right side must be a function **call**, with brackets, even when there’s nothing inside them.",
+      "One rule trips people up: the right side must be a function **call**, with parentheses, even when there’s nothing inside them.",
       {code:"x <- c(4, 9, 16)\nx |> sum", lang:"r", label:"R · base R, runs in the Data Lab"},
       {code:"Error: The pipe operator requires a function call as RHS", lang:"txt", label:"What R prints"},
       "(RHS means “right-hand side”.) Write `x |> sum()`.",
@@ -216,7 +216,7 @@ ICA.addUnit({
     ]},
     {h:"The magrittr pipe %>%, and how they differ", body:[
       "Before R had its own pipe, the magrittr package (2014) introduced `%>%`. It’s loaded with the tidyverse, and you’ll meet it in older books, course notes and answers online. For everyday chains the two behave identically. The differences, in outline:",
-      {table:[["","|> (native)","%>% (magrittr)"],["Needs a package?","No, R 4.1.0 or later","Yes: magrittr (comes with the tidyverse)"],["Brackets on the right","Required: `x |> sum()`","Optional: `x %>% sum` also works"],["Placeholder for a different argument","`_`, only as a named argument (R 4.2.0+), or to start an extraction such as `_$coef` (R 4.3.0+)","`.`, can go almost anywhere"],["Design","Simpler and slightly faster","More features, most rarely needed"]]},
+      {table:[["","|> (native)","%>% (magrittr)"],["Needs a package?","No, R 4.1.0 or later","Yes: magrittr (comes with the tidyverse)"],["Parentheses on the right","Required: `x |> sum()`","Optional: `x %>% sum` also works"],["Placeholder for a different argument","`_`, only as a named argument (R 4.2.0+), or to start an extraction such as `_$coef` (R 4.3.0+)","`.`, can go almost anywhere"],["Design","Simpler and slightly faster","More features, most rarely needed"]]},
       "The placeholder matters when the data isn’t the first argument. `lm()` (Unit 8 and Unit 7) expects a formula first and the data later:",
       {code:"survey %>% lm(score ~ hours, data = .)\nsurvey |> lm(score ~ hours, data = _)", lang:"r", label:"R · computer or Posit Cloud"},
       "Both fit the same straight line (slope 5.646 points per hour). With `|>`, the `_` must be given to a named argument such as `data = _`; plain `nrow(_)` is an error.",
@@ -250,7 +250,7 @@ ICA.addUnit({
     ]},
     {id:"t3u8-l2-x4", type:"sort", q:"Which pipe does each statement describe? (Some are true of both.)", buckets:["Only |>","Only %>%","Both"], items:[
       {t:"Works in R 4.1+ without loading any package", b:0, why:"`|>` is part of base R; `%>%` needs magrittr (loaded with the tidyverse)."},
-      {t:"`x ... sum` without brackets is allowed", b:1, why:"magrittr accepts a bare function name. The native pipe requires a call: `x |> sum()`."},
+      {t:"`x ... sum` without parentheses is allowed", b:1, why:"magrittr accepts a bare function name. The native pipe requires a call: `x |> sum()`."},
       {t:"Uses `.` as the placeholder", b:1, why:"magrittr’s placeholder is a dot; the native pipe’s is `_`."},
       {t:"Uses `_`, which must be a named argument", b:0, why:"Since R 4.2.0, `|>` accepts `_` as in `data = _`."},
       {t:"Passes the left side as the first argument", b:2, why:"That’s the core job of both pipes."},
@@ -1101,7 +1101,7 @@ ICA.addUnit({
        "magrittr (tidyverse)"
       ],
       [
-       "`x ... f` without brackets",
+       "`x ... f` without parentheses",
        "Error: needs `f()`",
        "Allowed"
       ],
@@ -1981,7 +1981,7 @@ ICA.addUnit({
    },
    {
     "t": "An error",
-    "why": "Both functions have brackets, so the native pipe is happy."
+    "why": "Both functions have parentheses, so the native pipe is happy."
    }
   ]
  },
@@ -2497,7 +2497,7 @@ ICA.addUnit({
     "why": "R ran the first line as complete. A line ending with + tells R more is coming. A line starting with + is a new command."
    },
    {
-    "t": "geom_point() needs its own aes() inside the brackets",
+    "t": "geom_point() needs its own aes() inside the parentheses",
     "why": "It inherits the mappings from ggplot(); the problem is the line break."
    },
    {

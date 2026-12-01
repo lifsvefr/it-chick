@@ -76,7 +76,7 @@ ICA.addUnit({
         ["**Files / Plots / Packages / Help**","Bottom right","Your folder, your charts, add-ons and help pages"]
       ]},
       "The Source pane only appears once you open a script (**File → New File → R Script**). Until then the Console fills the left side.",
-      "**The console and its prompts.** The **[[r-console|console]]** shows a `>` sign, called the **prompt**: R is ready. Type `2 + 3`, press [[kbd:Enter]], and R answers `[1] 5`, then shows `>` again. If you see `+` instead, R thinks your command isn’t finished, usually because a bracket or a quote hasn’t been closed. Finish the line, or press [[kbd:Esc]] to cancel it and start again.",
+      "**The console and its prompts.** The **[[r-console|console]]** shows a `>` sign, called the **prompt**: R is ready. Type `2 + 3`, press [[kbd:Enter]], and R answers `[1] 5`, then shows `>` again. If you see `+` instead, R thinks your command isn’t finished, usually because a parenthesis, bracket or quote hasn’t been closed. Finish the line, or press [[kbd:Esc]] to cancel it and start again.",
       "**Scripts.** Lines typed in the console are gone when you close RStudio. For anything you want to keep, type in a script and save it with a name ending in `.R`, such as `walks.R`. To run the line your cursor is on (or the lines you’ve selected), press [[kbd:Ctrl]] + [[kbd:Enter]] (on a Mac, [[kbd:Cmd]] + [[kbd:Return]]). The line is sent to the console and runs there.",
       {tip:"RStudio has a shortcut for R’s arrow `<-`, which you’ll use constantly from the next lesson: [[kbd:Alt]] + [[kbd:-]] (Option + minus on a Mac). It even adds the spaces around it."},
       "Later in the unit you will meet **RStudio projects**, which keep a piece of work’s data, scripts and charts together in one folder."
@@ -130,7 +130,7 @@ ICA.addUnit({
       ["Plots","Shows the charts your code draws","Charts appear in the bottom-right pane’s Plots tab, where you can also export them."]
     ]},
     {id:"t3u7-l1-x4", type:"mcq", q:"Kaito, a first-year information engineering student, types `mean(c(4, 8, 6)` into the console and presses Enter. Instead of an answer, the console shows `+`. What’s going on?", options:[
-      {t:"R is waiting for the rest of the command", ok:true, why:"A bracket isn’t closed: there are two `(` but only one `)`. The `+` prompt means “carry on”. Type `)` and press Enter, or press Esc to cancel and retype."},
+      {t:"R is waiting for the rest of the command", ok:true, why:"A parenthesis isn’t closed: there are two `(` but only one `)`. The `+` prompt means “carry on”. Type `)` and press Enter, or press Esc to cancel and retype."},
       {t:"R is adding the numbers together", why:"`+` here is a prompt, not the plus operator. R hasn’t run anything yet."},
       {t:"R has crashed and needs restarting before it can continue", why:"Nothing has gone wrong with R; it just needs a complete command."},
       {t:"The answer is positive", why:"R shows results after `[1]`. A `+` at the start of the line is a prompt."}
@@ -198,7 +198,7 @@ ICA.addUnit({
         ["`%/%`","Whole-number division","`17 %/% 5` → 3"],
         ["`%%`","Remainder","`17 %% 5` → 2"]
       ]},
-      "R follows the usual order of operations: brackets first, then powers, then `*` and `/`, then `+` and `-`. So `2 + 3 * 4` is 14, and `(2 + 3) * 4` is 20. When in doubt, add brackets: they never hurt.",
+      "R follows the usual order of operations: parentheses first, then powers, then `*` and `/`, then `+` and `-`. So `2 + 3 * 4` is 14, and `(2 + 3) * 4` is 20. When in doubt, add parentheses: they never hurt.",
       "Two habits to know. R always uses a **period** for decimals (`12.5`), whatever your computer’s language settings; a comma separates things, so `12,5` is an error. And R *shows* about 7 significant digits (`44.66667`) but *keeps* many more, so later sums stay accurate."
     ]},
     {h:"Objects: giving a value a name", body:[
@@ -243,8 +243,8 @@ ICA.addUnit({
       "`steps[-1]` means “everything **except** position 1”. And because TRUE counts as 1 and FALSE as 0, `sum(steps > 7000)` counts how many days were over 7,000. You’ll use that trick all the time.",
       "A vector holds **one type**. Mix types and R converts everything to the most flexible one: `c(1, \"two\", 3)` becomes the text `\"1\" \"two\" \"3\"`. That’s why a single stray word in a column of numbers can turn the whole column into text."
     ]},
-    {h:"Functions: name, brackets, arguments", body:[
-      "You’ve already used several **[[r-function|functions]]**: `c()`, `mean()`, `length()`, `class()`. Every call has the same shape: the function’s name, round brackets, and inside them the **arguments**, separated by commas.",
+    {h:"Functions: name, parentheses, arguments", body:[
+      "You’ve already used several **[[r-function|functions]]**: `c()`, `mean()`, `length()`, `class()`. Every call has the same shape: the function’s name, parentheses, and inside them the **arguments**, separated by commas.",
       {code:['round(7425.714)','round(7425.714, 1)','round(x = 3.14159, digits = 2)','round(digits = 2, x = 3.14159)'].join("\n"), lang:"r"},
       {ex:"[1] 7426\n[1] 7425.7\n[1] 3.14\n[1] 3.14", label:"R prints", mono:true},
       "`round()` has two arguments: `x` (the number) and `digits`, which has a **default** of 0. You can give arguments by **position** (first, second…) or by **name** with `=`. Named arguments can come in any order, and they make code easier to read, so name anything beyond the first one or two.",
@@ -269,15 +269,15 @@ ICA.addUnit({
       "Everyone who writes R sees error messages every day. They look stern, but most mean one of four things, and R usually says which line it was reading.",
       {table:[
         ["R says","What it usually means","Fix"],
-        ["`object 'Total' not found`","A name is misspelt, has the wrong capitals, or was never created","Check spelling and case; run the line that creates it"],
-        ["`could not find function \"Mean\"`","A function name is misspelt (or its package isn’t loaded)","`mean`, not `Mean`"],
+        ["`object 'Total' not found`","A name is misspelled, has the wrong capitals, or was never created","Check spelling and case; run the line that creates it"],
+        ["`could not find function \"Mean\"`","A function name is misspelled (or its package isn’t loaded)","`mean`, not `Mean`"],
         ["`non-numeric argument to binary operator`","Math on text, often a number in quotes","Remove the quotes, or use `as.numeric()`"],
         ["`unexpected symbol` / `unexpected ','`","Something is missing between two pieces, or a comma is out of place","Look just before the spot R names"]
       ]},
       "`price <- 12,5` gives `unexpected ','`, because R reads the comma as a separator, not a decimal mark. `price <- 12.5 qty <- 4` on one line gives `unexpected symbol`: R expected the line to end after `12.5`. Put each command on its own line (or separate them with `;`).",
-      "If a bracket or quote isn’t closed, the console shows the `+` prompt and waits. In a script or the Data Lab you get `unexpected end of input`: count your brackets.",
+      "If a parenthesis, bracket or quote isn’t closed, the console shows the `+` prompt and waits. In a script or the Data Lab you get `unexpected end of input`: count your parentheses and brackets.",
       "**Errors and warnings are different.** An **error** stops R. A **warning** lets the code finish but tells you something looks wrong. `as.numeric(c(\"3\", \"four\"))` gives `3` and `NA` with the warning `NAs introduced by coercion`: R couldn’t turn “four” into a number. Read warnings; they often point at messy data.",
-      {key:"Read the message, look at the line it names, and check spelling, capitals, quotes, commas and brackets, in that order."},
+      {key:"Read the message, look at the line it names, and check spelling, capitals, quotes, commas, parentheses and brackets, in that order."},
       "The fix-the-errors challenge below reads a data file and picks rows with a line you’ll meet properly in Lesson 4. You only need to read the two error messages and fix the code they point to; come back to it after Lesson 4 if you prefer.",
       {lab:"dl-r-fix", t:"Practice: read two error messages and fix the code"}
     ]}
@@ -344,7 +344,7 @@ ICA.addUnit({
     {t:"Make three errors on purpose", how:[
       "Type a name with the wrong capitals (for example `Cups` instead of `cups`) and run it. Note the message.",
       "Put a number in quotes and multiply it: `\"3\" * 2`. Note the message.",
-      "Leave a bracket open: `mean(c(1, 2, 3)`. Note what happens (a `+` prompt in the console, or `unexpected end of input` in a script or the lab).",
+      "Leave a parenthesis open: `mean(c(1, 2, 3)`. Note what happens (a `+` prompt in the console, or `unexpected end of input` in a script or the lab).",
       "Fix each one. Write down each message in your own words."
     ], write:"Message 1 means… Message 2 means… Message 3 means…"},
     {t:"Do the Data Lab challenges", how:["In **Labs → Data Lab**, do **Store and calculate** and **A vector of scores**. Use **Hint** if you’re stuck, and press **Check** to test your answer.","Optional: do **Fix the errors** now, or after Lesson 4."]}
@@ -375,7 +375,7 @@ ICA.addUnit({
       "Most data frames come from files (next lesson), but building a small one by hand shows how they work. `data.frame()` takes one argument per column, `name = vector`:",
       {code:['bakery <- data.frame(','  item = c("Bread", "Scone", "Muffin", "Roll", "Bun"),','  price = c(3.2, 1.8, 2.5, 0.9, 1.5),','  sold = c(40, 25, 32, 60, 18),','  vegan = c(TRUE, FALSE, FALSE, TRUE, TRUE)',')','bakery'].join("\n"), lang:"r"},
       {ex:"    item price sold vegan\n1  Bread   3.2   40  TRUE\n2  Scone   1.8   25 FALSE\n3 Muffin   2.5   32 FALSE\n4   Roll   0.9   60  TRUE\n5    Bun   1.5   18  TRUE", label:"R prints", mono:true},
-      "A command can run over several lines: R keeps reading until the brackets close. The numbers on the left are **row names**; here they’re just 1 to 5.",
+      "A command can run over several lines: R keeps reading until the parentheses close. The numbers on the left are **row names**; here they’re just 1 to 5.",
       "Every column must have the same length. Give one column four values and the others five, and R stops:",
       {code:'data.frame(item = c("Bread", "Scone"), price = c(3.2, 1.8, 2.5))', lang:"r"},
       {ex:"Error: arguments imply differing number of rows: 2, 3", label:"R prints", mono:true}
@@ -404,7 +404,7 @@ ICA.addUnit({
       {ex:"[1] 3.2 1.8 2.5 0.9 1.5\n[1] 1.98\n[1] 175\n[1] \"Bread\" \"Roll\"  \"Bun\"  ", label:"R prints", mono:true},
       "The last line uses one column (`vegan`, which is TRUE/FALSE) to pick from another (`item`): the names of the vegan items.",
       "`bakery[[\"price\"]]` does the same as `bakery$price`, and is handy when the column name is stored in an object. Single brackets, `bakery[\"price\"]`, are different: they give back a **data frame** with one column, not a vector.",
-      {warn:"A misspelt column after `$` doesn’t cause an error. `bakery$prices` (with an extra s) gives `NULL`, meaning “nothing”, and `mean(bakery$prices)` then gives `NA` with the warning `argument is not numeric or logical: returning NA`. If a result is unexpectedly `NULL` or `NA`, check the column name with `names()`."},
+      {warn:"A misspelled column after `$` doesn’t cause an error. `bakery$prices` (with an extra s) gives `NULL`, meaning “nothing”, and `mean(bakery$prices)` then gives `NA` with the warning `argument is not numeric or logical: returning NA`. If a result is unexpectedly `NULL` or `NA`, check the column name with `names()`."},
       {lab:"dl-r-df", t:"Practice: make a data frame and take the mean of a column"}
     ]},
     {h:"Rows and columns with [rows, columns]", body:[
@@ -522,7 +522,7 @@ ICA.addUnit({
       "`read.csv()` took the first line as column names, split each line at the commas, and guessed each column’s type: whole numbers became `int`, decimals `num`, words `chr`. The empty `minutes` value became `NA`.",
       "**No file handy, or on a phone?** `read.csv()` can also read text you give it with `text =`. Copy this block into any Data Lab editor (or RStudio) and press ▶ Run, and you have the same `walks` data frame without a file:",
       {code:['walks <- read.csv(text = "id,route,km,minutes,weather','1,River,4.2,52,Sunny','2,Hill,3.5,61,Cloudy','3,Park,2.0,27,Sunny','4,River,5.1,66,Rain','5,Hill,4.8,83,Sunny','6,Park,2.5,31,Cloudy','7,River,3.8,47,Cloudy','8,Hill,2.9,49,Rain','9,Park,1.8,25,Rain','10,River,6.0,74,Sunny','11,Hill,4.1,70,Cloudy','12,Park,3.0,38,Sunny','13,River,4.5,,Rain")','nrow(walks)'].join("\n"), lang:"r", label:"R (no file needed)", cap:"Prints `[1] 13`. Everything between the quotes is read exactly like the file, line by line."},
-      "Not every “CSV” uses commas. In countries that write decimals with a comma, files often use **semicolons** between values: read those with `read.csv2()`, which expects `;` and decimal commas. Tab-separated files ([[tsv|TSV]]) use `read.delim()`. If you see one column with everything squashed into it, the separator is wrong.",
+      "Not every “CSV” uses commas. In countries that write decimals with a comma, files often use **semicolons** between values: read those with `read.csv2()`, which expects `;` and decimal commas. Tab-separated files ([[tsv|TSV]]) use `read.delim()`. If you see one column with everything squashed into it, or strange row names and the wrong number of columns, the separator is probably wrong.",
       "If R can’t find the file, it stops with `cannot open the connection` and warns `cannot open file 'Walks.csv': No such file or directory`. Check the spelling and the working directory. On Linux, in Posit Cloud and in the Data Lab, capitals count (`Walks.csv` isn’t `walks.csv`). Windows and macOS usually ignore them. But matching the name exactly keeps your script working everywhere.",
       {lab:"dl-r-csv", t:"Practice: read survey.csv, count its rows and take a mean"}
     ]},
@@ -742,7 +742,7 @@ ICA.addUnit({
     {id:"t3u7-l5-x2", type:"order", q:"Put the arguments of `tapply()` in the right order to get the mean score for each group of a data frame `d`.", items:[
       {t:"`d$score`: the values to summarize", why:"tapply() takes the values first."},
       {t:"`d$group`: what to split them by", why:"Second come the groups."},
-      {t:"`mean`: the function to apply to each group", why:"Third, the function, written without brackets: tapply() calls it for you."},
+      {t:"`mean`: the function to apply to each group", why:"Third, the function, written without parentheses: tapply() calls it for you."},
       {t:"`na.rm = TRUE`: passed on to mean()", why:"Any extra arguments come last and are handed to the function."}
     ]},
     {id:"t3u7-l5-x3", type:"mcq", q:"Two cafés: Café A served 900 customers in 30 days, Café B 600 in 15 days. `tapply(d$customers, d$cafe, sum)` gives A 900, B 600. What’s the fairer comparison?", options:[
@@ -764,7 +764,7 @@ ICA.addUnit({
       {t:"title = \"Ages\"", flag:true, why:"The title argument is `main`, not `title`. Write `main = \"Ages\"`."},
       ", ",
       {t:"xlab = \"Age (years)\"", flag:false, why:"xlab sets the x-axis label, with units: right."},
-      {t:")", flag:false, why:"The bracket closes the call: fine."}
+      {t:")", flag:false, why:"The closing parenthesis ends the call: fine."}
     ]},
     {id:"t3u7-l5-x6", type:"number", q:"A model `lm(price ~ size, data = apartments)` has intercept 20 and slope 3, with price in thousands and size in square meters. What price does the line give for a 50 m² apartment (in thousands)?", answer:170, tol:0, unit:"thousand", why:"The line is price = 20 + 3 × size. For 50 m²: 20 + 3 × 50 = 20 + 150 = 170 thousand.", wrongs:[
       {v:150, tol:0, why:"That’s just slope × size. Add the intercept, 20."},
@@ -917,7 +917,7 @@ ICA.addUnit({
      ],
      builder:[
       "**RStudio’s four panes** (default layout): **Source** (scripts, top left), **Console** (where R runs, bottom left), **Environment/History** (your objects, top right) and **Files/Plots/Packages/Help** (bottom right). Rearrange them in **Tools → Global Options → Pane Layout**.",
-      "**Console prompts.** `>` means R is ready. `+` means R is waiting for the rest of a command, usually an unclosed bracket or quote: finish it or press [[kbd:Esc]].",
+      "**Console prompts.** `>` means R is ready. `+` means R is waiting for the rest of a command, usually an unclosed parenthesis, bracket or quote: finish it or press [[kbd:Esc]].",
       "**Scripts.** **File → New File → R Script** opens an editor; save as `something.R`. [[kbd:Ctrl]] + [[kbd:Enter]] ([[kbd:Cmd]] + [[kbd:Return]] on a Mac) runs the current line or selection. [[kbd:Alt]] + [[kbd:-]] types `<-` with spaces.",
       "**Projects.** **File → New Project** makes a folder with an `.Rproj` file. Opening the project sets the working directory to that folder, so relative paths such as `\"data/walks.csv\"` work on any computer.",
       "**Posit Cloud.** Sign up at posit.cloud, open **Your Workspace**, choose **New Project → New RStudio Project**. Upload files in the Files pane. Usage is counted in **compute hours**: (GB of memory + processors) ÷ 2 × hours; a default project (1 GB, 1 processor) uses about one compute hour per hour. Idle projects are suspended after 15 minutes, and that idle time counts. The free plan has a monthly compute-hour allowance and a project cap: see posit.cloud/plans for current figures.",
@@ -959,7 +959,7 @@ ICA.addUnit({
       "**Numeric means double.** `typeof(5)` is `\"double\"`: R stores most numbers as 64-bit floating point, like spreadsheets do, so `0.1 + 0.2 == 0.3` is FALSE. Compare decimals with `isTRUE(all.equal(a, b))` or round first. Integers (`5L`) are exact but rarely needed in analysis.",
       "**Rounding.** `round()` follows the IEC 60559 standard’s “round half to even” for exactly representable halves, so `round(2.5)` is 2 and `round(0.5)` is 0. And many decimals aren’t stored exactly: 0.15 is really a little less than 0.15, so `round(0.15, 1)` gives 0.1 (R’s help page for `round` gives this example). Don’t round until you present results.",
       "**Recycling.** When two vectors differ in length, R repeats the shorter one: `c(1, 2, 3, 4) + c(10, 20)` gives 11 22 13 24. If the longer length isn’t a multiple, you get the warning `longer object length is not a multiple of shorter object length`. Recycling a single value (`x * 2`) is the everyday case; anything else is usually a mistake.",
-      "**NA, NULL, NaN and Inf.** `NA` is a missing value of some type (it has a place in the vector). `NULL` is “no object at all”: `length(NULL)` is 0, and a misspelt column after `$` gives NULL. `NaN` (“not a number”) comes from undefined math like `0 / 0`; `Inf` from `1 / 0`. `is.na()` is TRUE for both NA and NaN.",
+      "**NA, NULL, NaN and Inf.** `NA` is a missing value of some type (it has a place in the vector). `NULL` is “no object at all”: `length(NULL)` is 0, and a misspelled column after `$` gives NULL. `NaN` (“not a number”) comes from undefined math like `0 / 0`; `Inf` from `1 / 0`. `is.na()` is TRUE for both NA and NaN.",
       "**Assignment forms.** `<-` is standard; `=` also assigns at the top level; `->` assigns rightwards. Inside a function call, `=` names an argument (`round(x, digits = 2)`), which is why style guides keep `=` for arguments and `<-` for assignment.",
       "**Lists.** A vector has one type; a **list**, made with `list()`, can hold anything, including other lists. Data frames are lists of equal-length vectors, and model results from `lm()` are lists too, which is why `fit$coefficients` works."
      ]},
@@ -991,7 +991,7 @@ ICA.addUnit({
       "**Sorting.** `d[order(d$total, decreasing = TRUE), ]` sorts rows; `order(d$a, d$b)` breaks ties by a second column. `head(d[order(d$total, decreasing = TRUE), ], 3)` gives the top three, a pattern you’ll use often.",
       "**Inspecting.** `str(d)` for types, `head(d)` for a few rows, `summary(d)` for ranges and missing values, `nrow(d)` and `ncol(d)` for size, `names(d)` for exact column names. Run them every time you read or change data.",
       "**Factors.** A factor stores categories with a fixed set of levels in a chosen order, which tables, charts and models follow: `factor(size, levels = c(\"small\", \"medium\", \"large\"))`. Since R 4.0, `data.frame()` and `read.csv()` keep text as character unless you ask (`stringsAsFactors = TRUE`).",
-      "**Common slips.** Columns of different lengths give `arguments imply differing number of rows`. A misspelt name after `$` gives `NULL` (no error). Forgetting the comma, `d[d$price > 2]`, makes R pick columns and fail with `undefined columns selected`."
+      "**Common slips.** Columns of different lengths give `arguments imply differing number of rows`. A misspelled name after `$` gives `NULL` (no error). Forgetting the comma, `d[d$price > 2]`, makes R pick columns and fail with `undefined columns selected`."
      ],
      pro:[
       "**What a data frame really is.** A list of equal-length vectors with a `names` attribute (column names), `row.names`, and class `\"data.frame\"`. That’s why `length(d)` is the number of columns and why `lapply(d, class)` (or `sapply`) applies a function to each column.",
@@ -1136,13 +1136,13 @@ ICA.addUnit({
       "An **error** stops your code; a **warning** lets it finish but says something looks wrong. Both are R being precise, not R being cross.",
       {table:[
         ["Message","Usually means"],
-        ["`object 'x' not found`","A misspelt name, wrong capitals, or a line not run yet"],
-        ["`could not find function \"f\"`","A misspelt function, or a package not loaded"],
+        ["`object 'x' not found`","A misspelled name, wrong capitals, or a line not run yet"],
+        ["`could not find function \"f\"`","A misspelled function, or a package not loaded"],
         ["`non-numeric argument to binary operator`","Math on text"],
         ["`unexpected symbol` / `','` / `')'`","A missing operator or comma, or a stray one"],
-        ["`unexpected end of input`","An unclosed bracket or quote"]
+        ["`unexpected end of input`","An unclosed parenthesis, bracket or quote"]
       ]},
-      "Read the message, look at the line it names, then check spelling, capitals, quotes, commas and brackets. Most errors are one of those.",
+      "Read the message, look at the line it names, then check spelling, capitals, quotes, commas, parentheses and brackets. Most errors are one of those.",
       {key:"Capitals count in R: `mean`, not `Mean`; `walks`, not `Walks`."}
      ],
      builder:[
@@ -1150,11 +1150,11 @@ ICA.addUnit({
       "**Warnings worth reading.**",
       {list:[
         "`NAs introduced by coercion`: `as.numeric()` met text it couldn’t convert. Find it with `x[is.na(as.numeric(x))]`.",
-        "`argument is not numeric or logical: returning NA`: `mean()` got text or `NULL`, often a misspelt column after `$`.",
+        "`argument is not numeric or logical: returning NA`: `mean()` got text or `NULL`, often a misspelled column after `$`.",
         "`longer object length is not a multiple of shorter object length`: two vectors of mismatched lengths were combined.",
         "`cannot open file '…': No such file or directory` (with the error `cannot open the connection`): wrong file name or working directory."
       ]},
-      "**Silent problems** are worse than errors: a misspelt column gives `NULL`; `walks[walks$minutes > 70, ]` adds a row of NAs when a value is missing; a column of numbers read as text. Check results against what you expect (`str()`, `nrow()`, a quick plot).",
+      "**Silent problems** are worse than errors: a misspelled column gives `NULL`; `walks[walks$minutes > 70, ]` adds a row of NAs when a value is missing; a column of numbers read as text. Check results against what you expect (`str()`, `nrow()`, a quick plot).",
       "**Work in small steps.** Run one line at a time and look at each result. When something breaks, you know which line did it.",
       "**Search well.** Copy the message’s fixed part (leave out your own object names) into a search engine, and look for answers that explain *why*, as well as giving code to paste. Help pages (`?read.csv`) list every argument and end with examples you can run."
      ],
@@ -1163,7 +1163,7 @@ ICA.addUnit({
       "**Error messages from packages** follow the same pattern but often add hints (tidyverse functions explain which argument was wrong and why). Read the whole message, including lines starting with `ℹ` or `✖`.",
       "**Asking for help well.** Make a **minimal reproducible example** (a “reprex”): the smallest code and data that still show the problem, with `library()` calls and a small data frame built in the code (`dput(head(d))` prints code that recreates your data). Include the exact message and `sessionInfo()`. Often, making the example reveals the bug. Track 2, Unit 10’s {{asking-for-help}} applies to R as well.",
       "**AI assistants** can explain an error message well, but check what they suggest: they may invent functions or arguments that don’t exist, or packages that aren’t on CRAN. Run the suggestion, read the help page (`?function`), and test the result on data where you know the answer.",
-      "**The Data Lab’s help.** The lab adds plain-language explanations to common errors (including “did you mean” suggestions for misspelt names) and, when you press Check, says which test failed and why. On a computer you get R’s own message only, so learning to read it pays off."
+      "**The Data Lab’s help.** The lab adds plain-language explanations to common errors (including “did you mean” suggestions for misspelled names) and, when you press Check, says which test failed and why. On a computer you get R’s own message only, so learning to read it pays off."
      ]},
     related:["r-objects-vectors","data-frames-r","reading-tracebacks","asking-for-help","py-errors-tracebacks"],
     read:[{book:"r4ds", where:"Chapter 2, “Workflow: basics”, section “What’s in a name?”, and Chapter 8, “Workflow: getting help”"}],
@@ -1184,7 +1184,7 @@ ICA.addUnit({
    {id:"r-object", term:"Object (R)", def:"A value stored under a name, such as `price <- 12.5`. Objects hold values, not formulas: they don’t update when other objects change.", codex:"r-objects-vectors"},
    {id:"assignment-r", term:"Assignment (<-)", def:"Storing a value under a name with the arrow `<-`, read as “gets”: `total <- price * qty`. `=` also works at the start of a line.", codex:"r-objects-vectors"},
    {id:"r-vector", term:"Vector (R)", def:"An ordered set of values of one type, made with `c()`, such as `c(4, 8, 6)`. Arithmetic and comparisons work on every element at once.", codex:"r-objects-vectors"},
-   {id:"r-function", term:"Function (R)", def:"A named action you call with brackets, like `mean(x)` or `round(x, digits = 2)`. The values inside the brackets are its arguments.", codex:"r-objects-vectors"},
+   {id:"r-function", term:"Function (R)", def:"A named action you call with parentheses, like `mean(x)` or `round(x, digits = 2)`. The values inside the parentheses are its arguments.", codex:"r-objects-vectors"},
    {id:"data-frame", term:"Data frame", def:"R’s table: equal-length column vectors side by side, one row per observation and one column per variable. Each column has one type.", codex:"data-frames-r"},
    {id:"r-factor", term:"Factor", def:"A column or vector of categories with a fixed set of allowed values (levels) in a chosen order, which tables, charts and models follow.", codex:"data-frames-r"},
    {id:"working-directory-r", term:"Working directory (R)", def:"The folder where R looks for files and saves them. `getwd()` shows it; an RStudio project sets it to the project’s folder.", codex:"reading-csv-r"},
@@ -1208,7 +1208,7 @@ ICA.addUnit({
      {t:"R installs RStudio’s fonts", why:"There’s no such dependency; RStudio needs the R program."},
      {t:"It doesn’t matter: RStudio Desktop includes its own copy of R", why:"RStudio Desktop doesn’t include R; you install R from CRAN separately."}]},
    {id:"t3u7-q04", lesson:"t3u7-l1", level:2, q:"Kenji types `sum(c(2, 4)` and the console shows `+`. What should he do?", options:[
-     {t:"Type the missing `)` and press Enter, or press Esc and retype", ok:true, why:"`+` means R is waiting for the rest of the command; the bracket of `sum(` isn’t closed."},
+     {t:"Type the missing `)` and press Enter, or press Esc and retype", ok:true, why:"`+` means R is waiting for the rest of the command; the parenthesis of `sum(` isn’t closed."},
      {t:"Restart RStudio", why:"Nothing is broken; R only needs the end of the command."},
      {t:"Type `+ 6` to add a number", why:"`+` here is a prompt, not addition. Adding more text keeps the command unfinished."},
      {t:"Wait: R is still calculating", why:"R hasn’t started; it’s waiting for a complete command."}]},
@@ -1340,8 +1340,8 @@ ICA.addUnit({
      {t:"Whether the CSV has a header row", why:"R didn’t get as far as reading the contents."},
      {t:"Whether R needs updating to a newer version", why:"read.csv() works in every R version; the file wasn’t found."},
      {t:"Whether the numbers use periods", why:"That matters once the file is read; here it wasn’t opened at all."}]},
-   {id:"t3u7-q30", lesson:"t3u7-l4", level:3, q:"Ana reads a CSV from a colleague in Germany. `str()` shows one column called `name.age.score` with values like `\"Jo;31;4,5\"`. What happened, and what’s the fix?", options:[
-     {t:"Semicolons and decimal commas; use `read.csv2()`", ok:true, why:"The file uses semicolons and decimal commas. read.csv() split at commas that weren’t there. read.csv2() expects `;` between values and `,` for decimals."},
+   {id:"t3u7-q30", lesson:"t3u7-l4", level:3, q:"Ana reads a CSV from a colleague in Germany. `str()` shows one column called `name.age.score` with values like `\"Jo;31;45\"`. What happened, and what’s the fix?", options:[
+     {t:"Semicolons between values; use `read.csv2()`", ok:true, why:"The file uses semicolons between values, as is common where decimals are written with a comma. read.csv() looked for commas, found none, and kept each whole line as one value. read.csv2() expects `;` between values and `,` for decimals."},
      {t:"The file is damaged; ask the colleague to send it again", why:"It’s a common, valid format; only the separator differs."},
      {t:"Add `header = FALSE`", why:"The header isn’t the problem; the separator is."},
      {t:"Use `as.numeric()` on the column", why:"The values are still glued together; read the file with the right separator first."}]},

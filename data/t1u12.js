@@ -216,7 +216,7 @@ ICA.addUnit({
         "**Analytics and big data:** data analytics means examining data to find answers. [[big-data|Big data]] means data that is so large, fast-arriving or varied that ordinary tools can’t cope with it.",
         "**Monetization:** earning money from data. This can mean selling insights, targeting ads or selling the data itself (Unit 5 covers data brokers)."
       ]},
-      {ex:"Oluwaseun’s bakery till records every sale (data). Her monthly export shows cinnamon buns sell out by 11:00 on Saturdays but are left over on Mondays (information). She adjusts her baking, and waste falls. The records are critical: they’re also her tax records.", label:"Worked example: from data to a decision"}
+      {ex:"The cash register at Oluwaseun’s bakery records every sale (data). Her monthly export shows cinnamon buns sell out by 11:00 on Saturdays but are left over on Mondays (information). She adjusts her baking, and waste falls. The records are critical: they’re also her tax records.", label:"Worked example: from data to a decision"}
     ]},
     {h:"Structured, semi-structured and unstructured data", body:[
       "How data is organized decides what you can easily do with it. There are three broad categories:",
@@ -290,7 +290,7 @@ ICA.addUnit({
       "A spreadsheet is still right for a budget or a 30-row sign-up sheet. A database earns its keep when many people share the data, when it grows large, or when several kinds of thing link together.",
       "Not every database is relational. [[non-relational-database|Non-relational databases]] are often called NoSQL databases. They store data in other shapes:",
       {list:[
-        "A [[key-value-store|key-value store]] works like a cloakroom: hand over the key (your ticket) and get back the value (your coat). It’s very fast for simple lookups, such as a shopping basket.",
+        "A [[key-value-store|key-value store]] works like a coat check: hand over the key (your ticket) and get back the value (your coat). It’s very fast for simple lookups, such as a shopping basket.",
         "A [[document-database|document database]] stores each record as a semi-structured document, often JSON. So a shoe and a fridge in a catalog can have different fields."
       ]},
       "Big services often use several kinds side by side."
@@ -344,7 +344,7 @@ ICA.addUnit({
       "\n", {t:"date_out: 2026-11-20", flag:false, why:"A date describing the loan itself. It doesn’t point anywhere."},
       "\n", {t:"returned: false", flag:false, why:"A Boolean about this loan (has it come back yet?), not a link."}
     ], why:"A foreign key is a column whose values are another table’s primary keys."},
-    {id:"t1u12-l2-x4", type:"mcq", q:"A charity’s volunteer rota is one big spreadsheet. Each shift row repeats the volunteer’s name, phone and email. Hana changed her email address, and now the rota shows two different emails for her. What’s the root cause?", options:[
+    {id:"t1u12-l2-x4", type:"mcq", q:"A charity’s volunteer schedule is one big spreadsheet. Each shift row repeats the volunteer’s name, phone and email. Hana changed her email address, and now the schedule shows two different emails for her. What’s the root cause?", options:[
       {t:"Her email was stored in many rows, and some copies weren’t updated", ok:true, why:"Right. Repeated data means every copy must change together. A relational design stores her email once, in a volunteers table, and each shift links to her by ID."},
       {t:"Spreadsheets can’t store email addresses correctly", why:"They store email addresses perfectly well. The problem is storing the same one many times."},
       {t:"Someone typed the new address wrongly", why:"Even a perfectly typed change leaves old copies behind when the address is spread across many rows."},
@@ -373,14 +373,14 @@ ICA.addUnit({
    ],
    apply:{intro:"You query data every day without writing SQL. Try it on purpose, then design a tiny database of your own.", tasks:[
      {t:"Ask your files a question with filters", how:{
-       win:["Open **File Explorer** and go to your **Pictures** or **Documents** folder.","Click the search box (top right), type `kind:pics modified:last week` (or `kind:docs` instead of `kind:pics`) and press [[kbd:Enter]].","You’ve just run a query: “in this folder, give me pictures changed last week”. Once you’ve searched, Windows 11 also shows a **Search options** menu in the toolbar, where you can pick **Kind**, **Date modified** and **Size** without typing. Choosing one adds the matching words to the search box."],
+       win:["These steps are for Windows 11. Open **File Explorer** and go to your **Pictures** or **Documents** folder.","Click the search box (top right), type `kind:pics modified:last week` (or `kind:docs` instead of `kind:pics`) and press [[kbd:Enter]].","You’ve just run a query: “in this folder, give me pictures changed last week”. Once you’ve searched, Windows 11 also shows a **Search options** menu in the toolbar, where you can pick **Kind**, **Date modified** and **Size** without typing. Choosing one adds the matching words to the search box."],
        mac:["Open a **Finder** window, type a word in the search field (for example `invoice`) and press [[kbd:Return]].","Click the **Add** button (**+**) below the search field. In the first menu choose **Kind**, then pick **Image** or **Document**.","Click **+** again and choose **Last modified date**, then **within last**, and enter 7 days. Each row is one condition in your query, and an item must match them all."],
        chromeos:["Open the **Files** app and select **Search** (the magnifying glass, top right). Type a word and press [[kbd:Enter]].","On recent ChromeOS versions, filter buttons appear below the search box. They filter by where to look (such as **This Chromebook**), when (such as **Last week**) and what type (such as **Images**). Pick one of each.","If you don’t see them, open **Images** or **Recent** in the left panel and sort by date: a simpler query."],
        phone:["**iPhone:** open **Photos**, tap **Search** and type a thing and a time or place, such as `dog 2025`.","**Android:** open **Google Photos**, tap **Search** and try the same. On Samsung phones, the **Gallery** app’s search works in a similar way.","You’re querying the photos’ metadata (dates and places) and labels the app has added by recognizing what’s in each picture."]
      }, write:"The query you ran, and how many results it found"},
      {t:"Turn a flat list into two linked tables", how:["On paper or in any spreadsheet, write a small flat table of who borrowed what from you or a group, with columns **Person**, **Person’s phone**, **Item** and **Date**. Add at least six rows, with at least one person appearing twice.","Now make a **People** table with columns **person_id**, **name** and **phone**. Give each person one row and an ID (P1, P2…).","Make a **Loans** table with **loan_id**, **person_id**, **item** and **date**. Use the ID instead of the name and phone.","Mark the primary key in each table and draw an arrow from the foreign key to the primary key it points to. Then imagine one person changes their phone: how many cells change in the flat version, and how many now?"], write:"Your two tables, and how many cells a phone change needs before and after"},
      {t:"Find the structured data inside an unstructured file", how:{
-       win:["In **File Explorer**, right-click a photo you took and choose **Properties**, then the **Details** tab.","List the fields you see, such as **Date taken**, **Camera maker**, **Dimensions**, and sometimes a GPS location.","The picture itself is unstructured; these labeled fields are structured metadata."],
+       win:["These steps are for Windows 11. In **File Explorer**, right-click a photo you took and choose **Properties**, then the **Details** tab.","List the fields you see, such as **Date taken**, **Camera maker**, **Dimensions**, and sometimes a GPS location.","The picture itself is unstructured; these labeled fields are structured metadata."],
        mac:["In **Finder**, select a photo you took and choose **File → Get Info** ([[kbd:Cmd]] + [[kbd:I]]), then open **More Info**.","Or open it in **Preview** and choose **Tools → Show Inspector**, then the **ⓘ** tab (many photos also have an **EXIF** tab).","List the labeled fields you find."],
        chromeos:["In the **Files** app, right-click (or Alt + click) a photo and choose **Get info**.","Note the fields shown, such as size, date and image dimensions. Wording varies between ChromeOS versions."],
        phone:["**iPhone:** open the photo in **Photos** and swipe up (or tap **ⓘ**) to see the date, camera and, if it was saved, the location.","**Android:** in **Google Photos**, open the photo and swipe up (or tap **⋮**) for its details. In Samsung **Gallery**, swipe up or tap **⋮ → Details**. Names vary by phone maker."]
@@ -400,7 +400,7 @@ ICA.addUnit({
      "Describe what a container is and how it differs from a virtual machine",
      "Tell IaaS, PaaS and SaaS apart, with everyday examples",
      "Explain the shared responsibility model: what the provider looks after and what always stays with you",
-     "Tell on-premises, public cloud, private cloud and hybrid set-ups apart"
+     "Tell on-premises, public cloud, private cloud and hybrid setups apart"
    ],
    learn:[
     {h:"One computer acting as many", body:[
@@ -474,7 +474,7 @@ ICA.addUnit({
         ["Private cloud","Cloud-style self-service, for one organization only","A bank running its own internal cloud"],
         ["[[hybrid-cloud|Hybrid]]","A mix, linked so data and apps can move between them","A hospital keeps patient records on its own servers and uses a public cloud for email and extra capacity"]
       ]},
-      "NIST also describes a **community cloud**, shared by organizations with common needs, such as a group of universities. Organizations choose by weighing cost, control, legal rules about where data must be kept (Unit 5), how fast they need to grow and the skills they have. There’s no single right answer, which is why hybrid set-ups are so common."
+      "NIST also describes a **community cloud**, shared by organizations with common needs, such as a group of universities. Organizations choose by weighing cost, control, legal rules about where data must be kept (Unit 5), how fast they need to grow and the skills they have. There’s no single right answer, which is why hybrid setups are so common."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -519,7 +519,7 @@ ICA.addUnit({
       {t:"Replacing failed drives and keeping the data center powered and cool", b:1, why:"The physical layer is the provider’s in every cloud model."}
     ]},
     {id:"t1u12-l3-x5", type:"mcq", q:"A hospital keeps its patient-records system on servers in its own building, and uses a public cloud service for staff email and video calls. The two are linked, so staff sign in to both with one account. Which deployment model is this?", options:[
-      {t:"Hybrid", ok:true, why:"Right. Its own servers (on-premises) are linked with a public cloud service: that mix is a hybrid set-up."},
+      {t:"Hybrid", ok:true, why:"Right. Its own servers (on-premises) are linked with a public cloud service: that mix is a hybrid setup."},
       {t:"On-premises only", why:"Email and video calls run in a public cloud, so it isn’t only on-premises."},
       {t:"Public cloud only", why:"The patient records stay on the hospital’s own servers, so it isn’t only public cloud."},
       {t:"Private cloud", why:"A private cloud is cloud-style infrastructure for one organization. This is a mix of the hospital’s own servers and a public service."}
@@ -540,7 +540,7 @@ ICA.addUnit({
    ],
    apply:{intro:"See virtualization on your own device, then do your share of the cloud’s shared responsibility. Nothing here needs new software.", tasks:[
      {t:"Check whether your device can run virtual machines", how:{
-       win:["Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open **Task Manager**, choose **Performance**, then **CPU**.","Look for **Virtualization: Enabled** (or **Disabled**) in the details below the graph. Enabled means the processor’s virtualization features are switched on in the firmware.","Windows 11 Pro, Enterprise and Education include **Hyper-V** and **Windows Sandbox**; Windows 11 Home doesn’t, though free apps such as VirtualBox can run VMs on it. You don’t need to install anything for this task."],
+       win:["These steps are for Windows 11. Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open **Task Manager**, choose **Performance**, then **CPU**.","Look for **Virtualization: Enabled** (or **Disabled**) in the details below the graph. Enabled means the processor’s virtualization features are switched on in the firmware.","Windows 11 Pro, Enterprise and Education include **Hyper-V** and **Windows Sandbox**; Windows 11 Home doesn’t, though free apps such as VirtualBox can run VMs on it. You don’t need to install anything for this task."],
        mac:["Choose **Apple menu → About This Mac** and note the **Chip** (Apple M-series) or **Processor** (Intel).","Macs can run virtual machines in apps such as UTM, Parallels Desktop or VMware Fusion. Apple silicon Macs run guest systems built for Arm processors, such as Arm versions of Linux or Windows.","Just note which kind of Mac you have and what a VM on it could run; you don’t need to install anything."],
        chromeos:["Open **Settings → About ChromeOS → Developers** and look for **Linux development environment**.","If it’s there, your Chromebook can run Linux, which ChromeOS runs inside a virtual machine, with a container inside that. You don’t need to turn it on for this task.","On a school or work Chromebook, the administrator may have blocked it."],
        phone:["iPhones and most Android phones don’t let you create your own virtual machines. (Some use virtualization internally, for security.)","Your school or work may give you a remote or “virtual” desktop. If so, open it on your phone. You’re seeing a desktop that runs on a server, with only the screen sent to you. Otherwise, do this task on a computer, or go on to the next one."]
@@ -588,7 +588,7 @@ ICA.addUnit({
         ["Turning messy notes into a table or a list","Anything about real people, especially private individuals"]
       ]},
       "Built-in assistants can often see your open document, email, calendar or files. That makes them more useful, and it raises the stakes. A summary can be confidently wrong about a document you haven’t read. An assistant that reads an email or web page can be tricked by instructions hidden in it. This is called [[prompt-injection|prompt injection]]. Review anything an assistant does on its own, such as sending, deleting or booking.",
-      "Assistants can also repeat the [[algorithmic-bias|bias]] in the data they learned from. A job advert they draft may lean on stereotypes, or a summary may give more weight to some voices than to others. Reading critically is part of checking."
+      "Assistants can also repeat the [[algorithmic-bias|bias]] in the data they learned from. A job ad they draft may lean on stereotypes, or a summary may give more weight to some voices than to others. Reading critically is part of checking."
     ]},
     {h:"Asking well: the parts of a good prompt", body:[
       "What you type into an AI tool is called a [[ai-prompt|prompt]]. Vague prompts get generic answers. Good prompts give the same information you’d give a new colleague:",
@@ -623,7 +623,7 @@ ICA.addUnit({
       "When you paste into a cloud AI tool, your text and any attached file go to the provider’s servers. It’s SaaS (Lesson 3), so ask who can see it, how long it’s kept and what it’s used for. The honest answer: **it depends on the product and on the kind of account**. For example, as checked in November 2026:",
       {list:[
         "Google’s privacy hub for its consumer Gemini apps says that human reviewers read some conversations. It asks people not to enter confidential information that they wouldn’t want a reviewer to see.",
-        "Microsoft says that it doesn’t use prompts, responses and file contents in Copilot in its Microsoft 365 apps to train its foundation models. This is true for home and for organizations. Its separate consumer Copilot app has its own privacy settings. These have included switches about training on your conversations. Microsoft released a redesigned app in August 2026, so check its current privacy page.",
+        "Microsoft says that prompts, responses and files used with Copilot inside Word, Excel and its other Microsoft 365 apps aren’t used to train its AI models. This is true for home and for organizations. The Copilot chat app has its own privacy settings. Microsoft released an updated version of that app on August 18, 2026, and its help page for the old privacy switches now covers only the older version. So read the current privacy page for the version you have.",
         "Work and school accounts often come with an agreement between the organization and the provider about how data is protected. A free personal account usually doesn’t."
       ]},
       "Some features run [[on-device-ai|on the device]], so the text never leaves it; Samsung phones, for example, have a switch to process AI data only on the device. Check the product’s privacy page and your organization’s AI policy. The UK National Cyber Security Centre’s advice since 2023 is simple: don’t include sensitive information in queries to public AI tools.",
@@ -715,7 +715,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Find the AI on your own devices, then practice asking and checking. You don’t need to sign up for anything new. If you prefer not to use AI tools, write the prompts and do the checking task with a summary that someone else made.", tasks:[
      {t:"Find the AI features on your device, and their privacy settings", how:{
-       win:["Open **Start** and type **Copilot**. If the Copilot app is installed, open it, select your profile picture or the menu, and look for **Settings** or **Privacy**. Earlier versions held switches about training on your conversations there; Microsoft released a redesigned app in August 2026, so names and places may differ.","Open Word, Outlook or another app you use and look for a **Copilot** or AI button. Note what it offers: drafting, summarizing, rewriting.","Write down which features you’d use, and which you’d rather turn off."],
+       win:["These steps are for Windows 11. Open **Start** and type **Copilot**. If the Copilot app is installed, open it, select your profile picture or the menu, and look for **Settings** or **Privacy**. Earlier versions held switches about training on your conversations there; Microsoft released an updated version of the app on August 18, 2026, so names and places may differ.","Open Word, Outlook or another app you use and look for a **Copilot** or AI button. Note what it offers: drafting, summarizing, rewriting.","Write down which features you’d use, and which you’d rather turn off."],
        mac:["Choose **Apple menu → System Settings** and type **Apple Intelligence** in the search field.","If your Mac supports it (as of November 2026, a Mac with Apple silicon: M1 or later), you’ll see its switch and options. If nothing appears, your Mac, language or region isn’t supported; look at the AI features in the apps you use instead.","Note which features you’d use, and which you’d rather turn off."],
        chromeos:["Look for a **Gemini** icon on the shelf or in the Launcher.","On Chromebook Plus models, right-click in a text box on a web page: if you see **Help me write**, AI writing help is available.","Open **Settings** and search for “Gemini” or “Help me write” to find the switches. Names vary between ChromeOS versions and models."],
        phone:["**iPhone:** open **Settings** and search for **Apple Intelligence** (only recent models support it).","**Android:** look for the **Gemini** app. Where Gemini is the phone’s assistant, you can usually open it by holding the power button, touching and holding Home, or swiping up from a bottom corner. This differs by phone. Tap your profile picture to find its history and privacy settings.","**Samsung:** open **Settings → Galaxy AI** to see Samsung’s features and the **Process data only on device** switch. Older software versions keep these under **Advanced features**."]
@@ -874,7 +874,7 @@ ICA.addUnit({
        win:["In Chrome or Edge, open a site with a search box (a library catalog, an online shop, a map). Press [[kbd:F12]] (or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]) and choose the **Network** tab.","Click the **Fetch/XHR** filter so that only data requests are listed. (In Firefox the filter is called **XHR**.)","Type a search and watch new rows appear: each is the front end asking the back end, through its API, for data. Click one and look at **Response** or **Preview**: you’ll often see JSON."],
        mac:["In Chrome, open a site with a search box and press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]], then choose **Network**. In Safari, first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Web Inspector** and its **Network** tab.","Filter the list to data requests: **Fetch/XHR** in Chrome, **XHR** in Firefox; Safari has a similar filter.","Type a search, watch new requests appear, and click one to see its response, often JSON."],
        chromeos:["Open a site with a search box in Chrome, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]] and choose **Network**.","Click **Fetch/XHR**, then type a search and watch requests appear. Click one and look at **Response** or **Preview**.","On a school or work Chromebook, the administrator may have turned developer tools off; if so, try the phone steps instead."],
-       phone:["Phones can’t show this panel, so try an experiment instead. Open an app you use and let it load fully.","Turn on **Airplane mode** (iPhone: Control Centre; Android: Quick Settings) and use the app again. Note what still works (it was cached on the front end) and what fails (it needed the back end).","Turn Airplane mode off and watch the app catch up."]
+       phone:["Phones can’t show this panel, so try an experiment instead. Open an app you use and let it load fully.","Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings) and use the app again. Note what still works (it was cached on the front end) and what fails (it needed the back end).","Turn Airplane mode off and watch the app catch up."]
      }, write:"One request you saw, or what kept working offline, and what that tells you"},
      {t:"Map an app you use every day", how:["Choose an app: banking, messaging, buses or trains, food ordering, a school platform.","Draw its layers as boxes: the front end on your device, the internet, the back end, the database, and any AI feature. Add arrows for one action you do often.","For each box, note one thing that could go wrong there and how you’d recognize it, using the table in section 5.","Find the service’s status page, if it has one, and what its privacy information says about AI features."], write:"Your map, in words or as a photo of your drawing"},
      {t:"Take stock of the track and choose your next step", how:["Look at the Tech+ table in section 6. For each domain, rate yourself: confident, fairly sure, or need to revisit.","Go back to one lesson you rated “need to revisit” and redo its Check.","Choose your next track (Making with Code, Data Literacy or Research Skills) and its first unit, and put a time in your calendar to start."], write:"Your ratings, and your next step"}
@@ -1047,7 +1047,7 @@ ICA.addUnit({
      {t:"A constraint", why:"A constraint is a rule. A column that points to another table is a foreign key (and a constraint can require it to be valid)."},
      {t:"The schema", why:"The schema is the design of the whole database, not one column."}
    ]},
-   {id:"t1u12-q15", lesson:"t1u12-l2", level:2, q:"A bakery loses all its till records in a fire, and with them the records it needs for its taxes. How should this data have been classed?", options:[
+   {id:"t1u12-q15", lesson:"t1u12-l2", level:2, q:"A bakery loses all its cash register records in a fire, and with them the records it needs for its taxes. How should this data have been classed?", options:[
      {t:"Critical data, needing the strongest protection and regular backups", ok:true, why:"The business can’t work without it, and losing it causes real harm. A copy kept somewhere else would have saved it."},
      {t:"Non-critical data, because it can easily be recreated", why:"Past sales can’t be recreated from nothing, and tax records are often required by law."},
      {t:"Unstructured data", why:"Till records are structured: the same fields for every sale. The category describes layout, not importance."},
@@ -1109,7 +1109,7 @@ ICA.addUnit({
      {t:"On-premises", why:"On-premises means the organization’s own hardware."}
    ]},
    {id:"t1u12-q25", lesson:"t1u12-l3", level:2, q:"A company keeps its payroll system on its own servers and runs its website in a public cloud. Which deployment model is this?", options:[
-     {t:"Hybrid", ok:true, why:"Its own servers plus a public cloud, used together, make a hybrid set-up."},
+     {t:"Hybrid", ok:true, why:"Its own servers plus a public cloud, used together, make a hybrid setup."},
      {t:"Public cloud only", why:"The payroll stays on the company’s own servers."},
      {t:"On-premises only", why:"The website runs in a public cloud."},
      {t:"Community cloud", why:"A community cloud is shared by several organizations with common needs."}
@@ -1120,7 +1120,7 @@ ICA.addUnit({
      {t:"Nobody’s, because links can’t be controlled", why:"Sharing links can be limited, set to expire or turned off. That’s the customer’s choice."},
      {t:"The internet service provider’s", why:"The ISP only carries traffic; it has no say in file-sharing settings."}
    ]},
-   {id:"t1u12-q27", lesson:"t1u12-l3", level:3, q:"A ticket website suddenly gets 50 times its normal traffic when a big concert goes on sale, then quietens down an hour later. Which cloud characteristic helps most?", options:[
+   {id:"t1u12-q27", lesson:"t1u12-l3", level:3, q:"A ticket website suddenly gets 50 times its normal traffic when a big concert goes on sale, then quiets down an hour later. Which cloud characteristic helps most?", options:[
      {t:"Rapid elasticity", ok:true, why:"Capacity can grow for the rush and shrink afterwards, often automatically."},
      {t:"Broad network access", why:"That means reaching the service from many kinds of device. It doesn’t add capacity."},
      {t:"Measured service", why:"Metering affects what they pay, not how fast they can grow."},
@@ -1228,7 +1228,7 @@ ICA.addUnit({
      {t:"The prediction is wrong, but the rest of the app is fine", ok:true, why:"She can ignore it or give feedback. AI features are usually separate parts that make guesses from patterns. One bad guess doesn’t mean the app is broken."},
      {t:"The whole database is corrupted", why:"Bookings work normally, so the core data is fine."},
      {t:"Her home network is faulty", why:"Network faults stop things working; they don’t produce odd suggestions."},
-     {t:"She must reinstall the app straight away to fix the problem", why:"Nothing points to a fault on her device. The suggestion comes from a prediction."}
+     {t:"She must reinstall the app right away to fix the problem", why:"Nothing points to a fault on her device. The suggestion comes from a prediction."}
    ]},
    {id:"t1u12-q45", lesson:"t1u12-l5", level:3, q:"An app’s back end stores prices as floats, and some totals come out as 19.999999 instead of 20. What’s a common fix?", options:[
      {t:"Store money as whole cents or in a decimal type", ok:true, why:"Floats approximate fractions in binary. Storing whole cents (integers) or using a decimal type, and calculating with those, avoids the rounding errors."},
@@ -1259,7 +1259,7 @@ ICA.addUnit({
       ]},
       "A compiled program is shared as an executable file and runs fast, but only on the processor and operating system it was compiled for: a Windows `.exe` won’t open on a Mac. Interpreted code runs on any device with the right interpreter installed, and is quick to change, which is why many scripting languages are interpreted.",
       "HTML isn’t a programming language, because it can’t make decisions or repeat steps. On the web, HTML (structure) is paired with CSS (appearance) and JavaScript (behavior).",
-      "Every language has strict **syntax**: the rules for how instructions must be written. A missing bracket or quotation mark is a syntax error, and the program won’t run at all until it’s fixed. Compiled languages also catch many other mistakes, such as using the wrong type, before the program runs; in interpreted languages such as Python and JavaScript, mistakes like a misspelt variable name often show up only when that line runs.",
+      "Every language has strict **syntax**: the rules for how instructions must be written. A missing bracket or quotation mark is a syntax error, and the program won’t run at all until it’s fixed. Compiled languages also catch many other mistakes, such as using the wrong type, before the program runs; in interpreted languages such as Python and JavaScript, mistakes like a misspelled variable name often show up only when that line runs.",
       "Making with Code Units 4 and 8 let you write and run JavaScript and Python yourself, in labs that work in your browser."
      ],
      pro:[
@@ -1361,14 +1361,14 @@ ICA.addUnit({
      builder:[
       "The CompTIA Tech+ objectives describe a chain from data to decisions:",
       {list:[
-        "**Capture and collection:** recording data deliberately, such as till sales, sign-ups, sensor readings or survey answers.",
+        "**Capture and collection:** recording data deliberately, such as cash register sales, sign-ups, sensor readings or survey answers.",
         "**Correlation:** finding patterns, such as items bought together. Patterns suggest; they don’t prove cause.",
         "**Meaningful reporting:** a clear summary, table or chart that answers the decision-maker’s question.",
         "**Data analytics:** examining data systematically to find answers, from a spreadsheet pivot table to large-scale statistics.",
         "**[[big-data|Big data]]:** data so large, fast-arriving or varied that ordinary tools can’t cope.",
-        "**Monetization:** earning money from data, by selling insights, targeting adverts or selling the data itself."
+        "**Monetization:** earning money from data, by selling insights, targeting ads or selling the data itself."
       ]},
-      {ex:"A bakery’s till data shows buns sell out by 11:00 on Saturdays and are left over on Mondays. The baker shifts production, and waste falls. The same records are critical: they’re also the business’s tax records.", label:"Example"},
+      {ex:"A bakery’s cash register data shows buns sell out by 11:00 on Saturdays and are left over on Mondays. The baker shifts production, and waste falls. The same records are critical: they’re also the business’s tax records.", label:"Example"},
       "Data has costs as well as value: storing, securing and backing it up takes money and effort, and personal data brings legal duties. Many organizations keep a simple register of the data they hold: who is responsible for each set, how critical it is, and how long it must be kept (a retention schedule). Then they delete what they no longer need.",
       {list:["**Critical** for a small shop: orders, invoices, payroll, customer accounts.","**Important:** product photos, supplier contacts, marketing lists.","**Non-critical:** drafts, cached files, copies that can be downloaded again."]}
      ],
@@ -1465,7 +1465,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Not every database is made of linked tables. [[non-relational-database|Non-relational databases]], often called NoSQL databases, store data in other shapes.",
-      "A [[key-value-store|key-value store]] works like a cloakroom: hand over the ticket (the key) and you get the coat (the value). It’s very fast for simple lookups.",
+      "A [[key-value-store|key-value store]] works like a coat check: hand over the ticket (the key) and you get the coat (the value). It’s very fast for simple lookups.",
       "A [[document-database|document database]] stores each record as a self-contained document, often JSON. Different records can have different fields, which suits things like product catalogs.",
       {key:"Relational tables suit tidy, linked data; key-value and document stores suit simple lookups and flexible records."},
       "You don’t need to choose between these kinds for everyday work, but it helps to know they exist when you hear “NoSQL” or see JSON data. Many big apps use several kinds of database at once, each for the job it does best."
@@ -1558,7 +1558,7 @@ ICA.addUnit({
      pro:[
       "NIST’s precise wording: with SaaS, the consumer doesn’t manage or control the underlying infrastructure, apart from limited user-specific settings; with PaaS, the consumer controls the deployed applications and possibly some hosting settings; with IaaS, the consumer controls operating systems, storage and deployed applications, and may have limited control of some network components such as host firewalls.",
       "Industry adds further “as a service” terms: functions as a service (FaaS, or serverless, where you upload single functions that run on demand), containers as a service (CaaS) and database as a service (DBaaS, usually counted as PaaS). The boundaries are fuzzy, and vendors label products to suit their marketing.",
-      "Cost depends on the shape of the workload. Elastic, pay-per-use pricing suits demand that rises and falls; steady round-the-clock workloads can cost more in the cloud than on owned hardware. Leaving a provider can also be costly (data-transfer charges and lock-in to proprietary services), which is one reason hybrid and multi-cloud set-ups are common.",
+      "Cost depends on the shape of the workload. Elastic, pay-per-use pricing suits demand that rises and falls; steady round-the-clock workloads can cost more in the cloud than on owned hardware. Leaving a provider can also be costly (data-transfer charges and lock-in to proprietary services), which is one reason hybrid and multi-cloud setups are common.",
       "CompTIA Tech+ objective 2.6 covers PaaS, IaaS and SaaS, and the deployment models on-premises, cloud and hybrid.",
       "Region choice matters: data stored in a provider’s region in another country may bring that country’s laws into play, which is why some organizations must keep certain data in particular countries (data residency)."
      ]
@@ -1706,7 +1706,7 @@ ICA.addUnit({
       "Examples, as checked in November 2026:",
       {list:[
         "Google’s privacy hub for its consumer Gemini apps says some chats are reviewed by human reviewers, and asks users not to enter confidential information they wouldn’t want a reviewer to see. A setting controls whether future chats train its models.",
-        "Microsoft says prompts, responses and file contents in Copilot in Microsoft 365 apps (for home and for organizations) aren’t used to train its foundation models. Its consumer Copilot app has had separate switches for training on text and voice conversations; a redesigned app arrived in August 2026, so check its current settings.",
+        "Microsoft says prompts, responses and file contents in Copilot in Microsoft 365 apps (for home and for organizations) aren’t used to train its foundation models. Its consumer Copilot app has had separate switches for training on text and voice conversations. An updated version of the app arrived on August 18, 2026, and Microsoft’s page on the old switches now applies only to the older version, so check the current settings and privacy page.",
         "Organizational accounts usually come with contractual data-protection terms; free personal accounts usually don’t."
       ]},
       "Some features run [[on-device-ai|on the device]], so data never leaves it; Samsung phones, for example, offer a switch to process AI data only on the device. Meeting assistants that record or transcribe need everyone’s agreement ({{video-meetings}}).",
@@ -1806,7 +1806,7 @@ ICA.addUnit({
    {id:"saas", term:"SaaS (Software as a Service)", def:"A cloud model that gives you a finished app, such as webmail or an online office suite; you manage only your data, account and settings.", codex:"cloud-service-models"},
    {id:"shared-responsibility-model", term:"Shared responsibility model", def:"The split of jobs between a cloud provider and its customer. The provider always runs the physical layer; the customer always keeps its data, accounts and settings.", codex:"shared-responsibility"},
    {id:"on-premises", term:"On-premises", def:"Computing that runs on an organization’s own hardware, in its own building, rather than in a provider’s cloud.", codex:"cloud-service-models"},
-   {id:"hybrid-cloud", term:"Hybrid cloud", def:"A set-up that links an organization’s own systems (or private cloud) with a public cloud, so data and apps can move between them.", codex:"cloud-service-models"},
+   {id:"hybrid-cloud", term:"Hybrid cloud", def:"A setup that links an organization’s own systems (or private cloud) with a public cloud, so data and apps can move between them.", codex:"cloud-service-models"},
    {id:"ai-assistant", term:"AI assistant", def:"Software, often built into apps and devices, that answers questions and carries out requests in conversation, usually using a large language model.", codex:"ai-in-everyday-apps"},
    {id:"ai-prompt", term:"Prompt (AI)", def:"The instruction or question you give an AI tool, including any context, audience, format and constraints.", codex:"prompting-well"},
    {id:"ai-prediction", term:"AI predictions and suggestions", def:"AI that guesses what’s likely or relevant from patterns in data, such as predictive text, spam filters and recommendations, without creating new content.", codex:"ai-in-everyday-apps"},

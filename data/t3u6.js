@@ -52,7 +52,7 @@ ICA.addUnit({
     {h:"The square-root rule", body:[
       "How fast does the spread shrink? For the mean of n independent values from a population with SD σ (sigma), the SD of the sampling distribution is:",
       {ex:"SD of the sample mean = σ ÷ √n\n\nDie, n = 10:  1.708 ÷ √10 = 1.708 ÷ 3.162 = 0.540\nSimulation gave 0.54.", label:"Worked example", mono:true},
-      "This SD of a statistic has its own name: the [[standard-error|standard error]] (SE). You met it in the research-papers unit ({{reading-results}}); now you can see where it comes from. It measures how far a sample mean typically lands from the population mean.",
+      "This SD of a statistic has its own name: the [[standard-error|standard error]] (SE). Here you can see where it comes from (Research Skills Unit 3 shows how papers report it: {{reading-results}}). It measures how far a sample mean typically lands from the population mean.",
       {list:[
         "**Square root, not n.** Four times the sample size halves the standard error (√4 = 2). For the die, 40 rolls per sample gives 1.708 ÷ √40 ≈ 0.27. Precision is expensive.",
         "**Why the square root?** In a bigger sample, high and low values partly cancel out, but only partly. The canceling grows with √n, not with n.",
@@ -193,7 +193,7 @@ ICA.addUnit({
         "**It’s not about individual loaves.** Most single loaves weigh outside the interval for the mean; the interval is about the average.",
         "**It’s not about the next sample’s mean.** OpenIntro stresses this: a CI gives plausible values for the parameter, not a prediction for future estimates."
       ]},
-      "The research-papers unit covers how to word this in practice ({{reading-results}}). Values inside the interval are reasonably compatible with the data, given the assumptions."
+      "Research Skills Unit 3 returns to how to word this in practice ({{reading-results}}). Values inside the interval are reasonably compatible with the data, given the assumptions."
     ]},
     {h:"Wider or narrower?", body:[
       "Three things set the width of an interval for a mean:",
@@ -280,7 +280,7 @@ ICA.addUnit({
    learn:[
     {h:"The logic of a test", body:[
       {lead:"A hypothesis test asks one narrow question: are these data surprising if nothing interesting is going on?"},
-      "You met the p-value and its pitfalls in the research-papers unit ({{statistical-significance-basics}}). Here you’ll build tests yourself. Unit 6, Lesson 4 gave a first taste with a seed packet: if 90% of seeds really sprout, 14 or fewer out of 20 would happen only about 1 time in 90. Every test has the same parts:",
+      "A [[p-value]] answers one question: if there were really no effect, how often would chance alone give a result at least as extreme as the one you saw? A small p-value means the data would be surprising if there were no effect. It is not the chance that the result is a fluke. Research Skills Unit 3 returns to its pitfalls ({{statistical-significance-basics}}). Here you’ll build tests yourself. Unit 6, Lesson 4 gave a first taste with a seed packet: if 90% of seeds really sprout, 14 or fewer out of 20 would happen only about 1 time in 90. Every test has the same parts:",
       {ol:[
         "**Hypotheses.** The [[null-hypothesis|null hypothesis]] (H₀) is the “nothing going on” claim: no difference, no relationship. The [[alternative-hypothesis|alternative hypothesis]] (H₁) is what you would conclude instead: a difference exists (in either direction, or in one stated direction).",
         "**A [[test-statistic|test statistic]]:** one number measuring how far the data are from what H₀ predicts. It can be a difference in means, or that difference divided by its standard error.",
@@ -570,7 +570,7 @@ ICA.addUnit({
     {h:"Low power exaggerates", body:[
       "Underpowered studies don’t only miss effects. When they *do* reach significance, they tend to overstate the effect, because in a small, noisy study only unusually large estimates cross the line.",
       {ex:"True effect in every simulated study: d = 0.5\n\n20 per group: 33.5% significant;\n  average estimated difference among those:\n  0.83 SD (66% too big)\n64 per group: 80.3% significant;\n  average estimated difference among those:\n  0.56 SD (12% too big)", label:"Simulation (10,000 studies each)", mono:true},
-      "This is sometimes called the **winner’s curse**. Journals prefer significant results ([[publication-bias]]). Combine that with the winner’s curse, and the published record can contain many inflated effects. They shrink when someone repeats the study ([[replication]]). The research-papers unit noted this pattern ({{reading-results}}). Now you have seen why it happens."
+      "This is sometimes called the **winner’s curse**. Journals prefer significant results ([[publication-bias]]). Combine that with the winner’s curse, and the published record can contain many inflated effects. They shrink when someone repeats the study ([[replication]]). Now you have seen why it happens. (Research Skills Unit 3 looks at this pattern in published papers: {{reading-results}}.)"
     ]},
     {h:"Many tests, many false alarms", body:[
       "Each test at α = 0.05 has a 5% false-alarm rate when H₀ is true. Run many and the chances add up. If m independent tests all have true null hypotheses, the probability of **at least one** false alarm is 1 − 0.95ᵐ:",
@@ -589,7 +589,7 @@ ICA.addUnit({
         "**Benjamini–Hochberg (BH):** find the largest rank k with p ≤ k × 0.05 ÷ m, and call ranks 1 to k significant. Here k = 4, so 4 survive. BH controls the [[false-discovery-rate|false discovery rate]] instead: the expected share of false alarms among the results you call significant. It is proved to work for independent tests and for some kinds of positively related tests (Benjamini and Yekutieli, 2001)."
       ]},
       "Which to use? When a few pre-planned tests each matter on their own (for example, a trial’s main outcomes), control the FWER with Holm or Bonferroni. When screening many possibilities to follow up later (for example, thousands of genes), controlling the FDR with BH keeps more power. Either way, corrections cost power, so the best defense is to test fewer, better questions: name a primary outcome in advance ([[preregistration]]) and report every test you ran.",
-      {code:"p <- c(0.001, 0.004, 0.012, 0.019, 0.031,\n       0.044, 0.09, 0.21, 0.47, 0.78)\np.adjust(p, method = \"bonferroni\")\np.adjust(p, method = \"holm\")\np.adjust(p, method = \"BH\")\n# adjusted values below 0.05: 2, 2 and 4", lang:"txt", label:"R"}
+      {code:"p <- c(0.001, 0.004, 0.012, 0.019, 0.031,\n       0.044, 0.09, 0.21, 0.47, 0.78)\np.adjust(p, method = \"bonferroni\")\np.adjust(p, method = \"holm\")\np.adjust(p, method = \"BH\")\n# adjusted values at or below 0.05: 2, 2 and 4", lang:"txt", label:"R"}
     ]}
    ],
    try:[
@@ -618,7 +618,7 @@ ICA.addUnit({
       {v:59.9, tol:0.2, why:"59.9% is the chance of *no* false alarms (0.95¹⁰). Subtract it from 100%."},
       {v:5, tol:0.1, why:"5% is the false-alarm rate for one test. With ten tests the chances accumulate."}
     ], hint2:"Work out the chance that none of the 10 is significant, then take that away from 1."},
-    {id:"t3u6-l5-x5", type:"number", q:"A study reports five pre-planned tests with p = 0.003, 0.008, 0.02, 0.04 and 0.30. Using a Bonferroni correction at an overall α of 0.05, how many results remain significant?", answer:2, tol:0, unit:"results", why:"Bonferroni threshold: 0.05 ÷ 5 = 0.01. Only 0.003 and 0.008 are below it, so 2 remain. (Benjamini–Hochberg would keep 4: 0.04 ≤ 4 × 0.01.)", wrongs:[
+    {id:"t3u6-l5-x5", type:"number", q:"A study reports five pre-planned tests with p = 0.003, 0.008, 0.02, 0.035 and 0.30. Using a Bonferroni correction at an overall α of 0.05, how many results remain significant?", answer:2, tol:0, unit:"results", why:"Bonferroni threshold: 0.05 ÷ 5 = 0.01. Only 0.003 and 0.008 are below it, so 2 remain. (Benjamini–Hochberg would keep 4: 0.035 ≤ 4 × 0.01.)", wrongs:[
       {v:4, tol:0, why:"4 is the number below 0.05 with no correction (or the Benjamini–Hochberg count). Bonferroni compares each p with 0.05 ÷ 5 = 0.01."},
       {v:0, tol:0, why:"The Bonferroni threshold is 0.01, not 0.0025 or smaller: two p-values are below it."},
       {v:1, tol:0, why:"0.008 is also below 0.01, so two results remain, not one."}
@@ -680,7 +680,7 @@ ICA.addUnit({
      {t:"0.008", ok:true, why:"p ≈ 40 ÷ 5,000 = 0.008: if the labels didn’t matter, a gap this big would appear in under 1% of shuffles."},
      {t:"40%, the number of extreme shuffles as a percentage", why:"40 is a count, not a percentage. Divide by the 5,000 shuffles."}]},
    {id:"t3u6-cp08", lesson:"t3u6-l3", level:3, q:"A study with 50,000 people per group finds that an app raised a 100-point wellbeing score by 0.3 points. The 95% CI is 0.2 to 0.4, and p < 0.001. What is the fairest summary?", options:[
-     {t:"The app has a large effect, because p is so small", why:"A tiny p shows the difference is unlikely to be chance, not that it is big. The interval shows the size."},
+     {t:"The app has a large effect, because p is so small", why:"A tiny p shows the data fit poorly with “no difference”, not that the difference is big. The interval shows the size."},
      {t:"The result is probably a false alarm, because the effect is small", why:"With huge samples, power is high and small effects are detected reliably. Small isn’t the same as false."},
      {t:"Nothing can be concluded without a one-sided test", why:"A two-sided test is the usual default, and it already gives clear evidence here."},
      {t:"A real effect is likely, but it is tiny: 0.2 to 0.4 points", ok:true, why:"Report the size and interval with the p-value. Huge samples give high power, so even very small effects reach significance."}]},
@@ -1163,7 +1163,7 @@ ICA.addUnit({
      {t:"R² must have been low", why:"R² could be very high over ages 2 to 10; a good fit inside the range doesn’t justify extrapolation."},
      {t:"She should have used the intercept", why:"The intercept is part of the same line and doesn’t solve the problem."}]},
    {id:"t3u6-q36", lesson:"t3u6-l4", level:3, q:"An observational study of 2,000 adults finds that more hours of sleep go with higher reported wellbeing: slope 0.4 points per hour, p = 0.001. A headline says “Sleeping more makes you happier”. What is the best response?", options:[
-     {t:"The slope is clearly not zero, but the design can’t show cause", ok:true, why:"Health, stress or work might affect both sleep and wellbeing. A small p-value says the association is unlikely to be chance; it says nothing about which way, or whether a confounder explains it."},
+     {t:"The slope is clearly not zero, but the design can’t show cause", ok:true, why:"Health, stress or work might affect both sleep and wellbeing. A small p-value says an association this strong would be surprising if there were none; it says nothing about which way, or whether a confounder explains it."},
      {t:"The headline is justified because p is so small", why:"p measures surprise under H₀, not cause."},
      {t:"The result is meaningless because R² wasn’t given in the report", why:"R² would help describe the fit, but the main problem is the causal leap."},
      {t:"The slope must be wrong because 0.4 is small", why:"A small slope can be real; size and cause are separate questions."}]},
@@ -1198,10 +1198,10 @@ ICA.addUnit({
      {t:"The group with p = 0.03 is proven to respond", why:"One hit among 12 tests is weak evidence on its own."},
      {t:"The other 11 groups definitely don’t respond", why:"Non-significant results don’t show absence of an effect, especially in small subgroups."},
      {t:"They should combine the 12 p-values by averaging them together", why:"Averaging p-values isn’t a valid way to combine tests."}]},
-   {id:"t3u6-q43", lesson:"t3u6-l5", level:2, q:"Five pre-planned tests give p = 0.003, 0.008, 0.02, 0.04 and 0.30. Using the Benjamini–Hochberg method with a false discovery rate of 0.05, how many results are declared significant?", options:[
-     {t:"4", ok:true, why:"Limits are k × 0.01: 0.01, 0.02, 0.03, 0.04, 0.05. The largest rank with p ≤ its limit is 4 (0.04 ≤ 0.04), so ranks 1 to 4 count."},
+   {id:"t3u6-q43", lesson:"t3u6-l5", level:2, q:"Five pre-planned tests give p = 0.003, 0.008, 0.02, 0.035 and 0.30. Using the Benjamini–Hochberg method with a false discovery rate of 0.05, how many results are declared significant?", options:[
+     {t:"4", ok:true, why:"Limits are k × 0.01: 0.01, 0.02, 0.03, 0.04, 0.05. The largest rank with p ≤ its limit is 4 (0.035 ≤ 0.04), so ranks 1 to 4 count."},
      {t:"2", why:"2 is the Bonferroni (and Holm) count. BH compares each sorted p with a rising limit."},
-     {t:"3", why:"0.04 equals its limit of 4 × 0.01 = 0.04, so rank 4 counts too."},
+     {t:"3", why:"0.035 is below its limit of 4 × 0.01 = 0.04, so rank 4 counts too."},
      {t:"5", why:"0.30 is far above its limit of 0.05."}]},
    {id:"t3u6-q44", lesson:"t3u6-l5", level:3, q:"Across many well-run studies of a treatment with no effect, which pattern of p-values would you expect?", options:[
      {t:"Spread evenly between 0 and 1, with about 5% below 0.05", ok:true, why:"Under a true null hypothesis (and a valid continuous test), p-values are uniformly distributed."},

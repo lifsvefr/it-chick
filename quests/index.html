@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=107">
+<link rel="stylesheet" href="../shared/style.css?v=108">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=107"></script>
+<script src="../shared/engine.js?v=108"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="props.js?v=107"></script>
-<script src="../data/story.js?v=107"></script>
-<script src="../data/story-audio.js?v=107"></script>
+<script src="props.js?v=108"></script>
+<script src="../data/story.js?v=108"></script>
+<script src="../data/story-audio.js?v=108"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -52,6 +52,8 @@
 var $ = ICA.$, esc = ICA.esc, md = ICA.md;
 var app = document.getElementById("app"), bar;
 var OS = [["win","Windows"],["mac","Mac"],["chromeos","Chromebook"],["phone","Phone or tablet"]];
+/* First visit: show steps for the device in hand (the learner's own choice is remembered after that). */
+function guessOS(){ var u = navigator.userAgent || ""; if (/Android|iPhone|iPad|iPod|Mobile/i.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) return "phone"; if (/CrOS/.test(u)) return "chromeos"; if (/Macintosh|Mac OS X/.test(u)) return "mac"; return "win"; }
 var APPS = [["ms","Microsoft 365"],["google","Google"],["libre","LibreOffice"],["apple","Apple"]];
 var PART = [["learn","Learn"],["try","Try"],["apply","Apply"],["check","Check"],["read","Read"]];
 var curPart = "learn";
@@ -368,7 +370,7 @@ function renderPart(l){
     });
     if (done === n) document.getElementById("trynav").innerHTML = nextPartBtn(l,"try");
   } else if (curPart === "apply"){
-    var a = l.apply || {tasks:[]}, os = ICA.load().settings.os || "win";
+    var a = l.apply || {tasks:[]}, os = ICA.load().settings.os || guessOS();
     h = '<div class="prose"><p>'+md(a.intro||"Now do it for real on your own device.")+'</p></div>';
     var needsOS = a.tasks.some(function(tk){ return tk.how && !Array.isArray(tk.how); });
     if (needsOS) h += '<div><span class="small muted">Show steps for:</span><div class="ostab" role="group" aria-label="Device">'+OS.map(function(o){ return '<button aria-pressed="'+(o[0]===os)+'" data-os="'+o[0]+'">'+o[1]+'</button>'; }).join("")+'</div></div>';
@@ -420,13 +422,17 @@ function buildDeck(l){
     var first = []; Object.keys(asks).forEach(function(t){ for (var i = 0; i < S; i++) if (secText[i][t]){ first.push(i); break; } });
     first.sort(function(a, b){ return a - b; });
     if (first.length){ var need = first[Math.max(0, Math.ceil(first.length * 0.75) - 1)]; if (need > at) at = need; }   // where 3/4 of its terms have been taught
+    if (typeof ex.after === "number") at = Math.min(S - 1, Math.max(0, ex.after));   // writer pinned it: after learn section number `after` (0-based)
     (place[at] = place[at] || []).push(ex);
   });
   secs.forEach(function(sec, si){
     var cur = {k:"content", h:sec.h, first:true, blocks:[]}, n = 0;
     (sec.body || []).forEach(function(b){
       var w = words(b), big = b && (b.fig || b.table);
-      if (cur.blocks.length && ((n >= 110 && n + w > 190) || (big && n > 70))){ cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks:[]}; n = 0; }
+      if (cur.blocks.length && ((n >= 110 && n + w > 190) || (big && n > 70))){ var carry = [], L = cur.blocks.length, isHead = function(x){ return x && x.h && Object.keys(x).length === 1; };
+        if (L > 1 && isHead(cur.blocks[L - 1])) carry = cur.blocks.splice(L - 1);
+        else if (L > 2 && isHead(cur.blocks[L - 2]) && words(cur.blocks[L - 1]) <= 45) carry = cur.blocks.splice(L - 2);
+        cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks: carry}; n = carry.reduce(function(s, x){ return s + words(x); }, 0); }   // a sub-heading (and its short intro line) never ends a card: they move to the next card with the steps
       cur.blocks.push(b); n += w;
     });
     if (cur.blocks.length) cards.push(cur);
@@ -444,7 +450,7 @@ function deck(l, el){
     i = Math.max(0, Math.min(cards.length - 1, k)); s.card = i; ICA.save();
     var c = cards[i], h = "";
     if (c.k === "intro"){
-      h = ICA.mugi("hello", '<p><b>Let’s learn: '+esc(l.title)+'</b></p><p class="small">About '+l.minutes+' minutes, in '+(cards.length - 2)+' short cards. Tap <b>Next</b> or swipe. You can stop any time. I’ll remember where you were.</p>', {cls:"mpop", say:["Tap Next or swipe. You can stop any time. I’ll remember where you were."]}) +
+      h = ICA.mugi("hello", '<p><b>Let’s learn: '+esc(l.title)+'</b></p><p class="small">About '+l.minutes+' minutes, in '+cards.length+' short cards. Tap <b>Next</b> or swipe. You can stop any time. I’ll remember where you were.</p>', {cls:"mpop", say:["Tap Next or swipe. You can stop any time. I’ll remember where you were."]}) +
         (l.goals ? '<div><span class="eyebrow">By the end, you’ll be able to</span><ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '');
     } else if (c.k === "hook"){
       var hk = l.hook, picked = s.hook;

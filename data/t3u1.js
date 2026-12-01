@@ -178,8 +178,8 @@ ICA.addUnit({
       {table:[["Measure","How to work it out","Result"],["Absolute risk difference","20 − 15 per 1,000","5 per 1,000 (0.5 percentage points)"],["Risk ratio","15 ÷ 20","0.75"],["Relative risk reduction","5 ÷ 20","25%"],["Number needed to treat","1,000 ÷ 5","200"]]},
       "The **[[risk-ratio|risk ratio]]** compares the two risks as a fraction: 0.75 means the treated group’s risk was three-quarters of the untreated group’s. One minus it gives the **relative risk reduction**, 25%. The **absolute risk difference** is the plain gap, here 5 people per 1,000 (Research Skills covers absolute and relative risk in papers: see [[absolute-risk]]).",
       "The **[[number-needed-to-treat|number needed to treat]]** (NNT) turns the absolute difference around: how many people need to take the medicine for one of them to avoid a stroke? If 5 in 1,000 benefit, 1,000 ÷ 5 = **200** people take it for five years for one stroke to be prevented. The other 199 took it without that benefit (some of them would never have had a stroke anyway, and some had one despite it).",
-      {ex:"Relative change in a spreadsheet, with the old value in B2 and the new in C2:\n=(C2-B2)/B2\nThe brackets matter: without them, the app divides C2 by B2 first.", label:"Relative change formula", mono:true},
-      {lab:"fl-order", t:"Practice: use brackets so the subtraction happens before the division"}
+      {ex:"Relative change in a spreadsheet, with the old value in B2 and the new in C2:\n=(C2-B2)/B2\nThe parentheses matter. Without them, =C2-B2/B2 divides first: B2/B2 is 1, so you get C2 − 1. With 20 in B2 and 25 in C2 that gives 24, not 0.25.", label:"Relative change formula", mono:true},
+      {lab:"fl-order", t:"Practice: use parentheses so the subtraction happens before the division"}
     ]},
     {h:"Same relative effect, different benefit", body:[
       "A relative effect often stays roughly similar across groups, while the absolute benefit depends on how high the risk was to begin with. Suppose (invented again) the same medicine is given to people at much higher risk: 200 in 1,000 would have a stroke without it.",
@@ -279,7 +279,7 @@ ICA.addUnit({
         "The **[[median-stat|median]]**: the middle value when they are sorted.",
         "The **[[mode-stat|mode]]**: the most common value."
       ]},
-      "Research Skills explains how to calculate these from survey data (see {{descriptive-statistics}}). This lesson is about how they **mislead**. When a headline says “the average family” or “the average price”, it often doesn’t say which average it used. Official statistics usually do say, and they often publish more than one, because the choice changes the answer."
+      "For example, take seven values: 3, 5, 5, 8, 10, 12, 20. The mean is 63 ÷ 7 = 9. The median is the 4th value, 8. The mode is 5. With an even number of values there are two middle values, so the median is halfway between them: for 3, 5, 5, 8, 10, 12, 20, 25 it is (8 + 10) ÷ 2 = 9 (more in {{descriptive-statistics}}). This lesson is about how averages **mislead**. When a headline says “the average family” or “the average price”, it often doesn’t say which average it used. Official statistics usually do say, and they often publish more than one, because the choice changes the answer."
     ]},
     {h:"Skew pulls the mean", body:[
       "When most values are modest and a few are very large, the data are **[[skewness|skewed]]** (Unit 5 covers this fully: see {{distributions}}). Incomes, house prices, wealth, city sizes and social media followers are all like this. The few large values drag the mean toward them; the median barely moves.",
@@ -319,8 +319,8 @@ ICA.addUnit({
     ]},
     {h:"When the group changes, not the people", body:[
       "An average can move because **who is in the group** changed, even if nothing happened to anyone in it. Statisticians call this a **composition effect**.",
-      {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000. Mean pay: 35,000.\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (75,000 + 200,000) ÷ 7 ≈ 39,286, up about 12%.\n\nNobody got a pay rise. The average went up because lower-paid people left.", label:"Worked example: a rise with no raises (invented figures)"},
-      "Composition effects appear in school results (which students sat the exam?), hospital outcomes (which patients were admitted?) and average earnings in a recession (who lost their jobs?). When an average changes, ask: **did the values change, or did the group change?**"
+      {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000. Mean pay: 35,000.\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (75,000 + 200,000) ÷ 7 ≈ 39,286, up about 12%.\n\nNobody got a pay raise. The average went up because lower-paid people left.", label:"Worked example: a rise with no raises (invented figures)"},
+      "Composition effects appear in school results (which students took the exam?), hospital outcomes (which patients were admitted?) and average earnings in a recession (who lost their jobs?). When an average changes, ask: **did the values change, or did the group change?**"
     ]}
    ],
    try:[
@@ -451,16 +451,16 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u1-l4-x1", type:"mcq", q:"A news story says: “70% of people in hospital with the illness were unvaccinated.” Which conclusion follows from this figure alone?", options:[
-      {t:"None yet: you also need the share of everyone who is unvaccinated", ok:true, why:"Right. The 70% is “unvaccinated, given in hospital”. To judge the vaccine, compare the chance of hospital among vaccinated and unvaccinated people. If only 10% of people were unvaccinated, 70% of patients being unvaccinated points to a big effect; if 90% were, it would mean the vaccinated were more at risk. The base rate decides."},
-      {t:"An unvaccinated person has a 70% chance of going to hospital with the illness", why:"That swaps the conditional probability. 70% describes people who are already in hospital. It is not the chance that an unvaccinated person ends up there, which is far smaller."},
+    {id:"t3u1-l4-x1", type:"mcq", q:"A news story says: “70% of people in the hospital with the illness were unvaccinated.” Which conclusion follows from this figure alone?", options:[
+      {t:"None yet: you also need the share of everyone who is unvaccinated", ok:true, why:"Right. The 70% is “unvaccinated, given in the hospital”. To judge the vaccine, compare the chance of a hospital stay among vaccinated and unvaccinated people. If only 10% of people were unvaccinated, 70% of patients being unvaccinated points to a big effect; if 90% were, it would mean the vaccinated were more at risk. The base rate decides."},
+      {t:"An unvaccinated person has a 70% chance of going to the hospital with the illness", why:"That swaps the conditional probability. 70% describes people who are already in the hospital. It is not the chance that an unvaccinated person ends up there, which is far smaller."},
       {t:"The vaccine prevents 70% of hospital stays", why:"A share of patients isn’t an effectiveness figure. You would need hospital rates in both vaccinated and unvaccinated groups."},
       {t:"Vaccinated people make up 30% of the population", why:"The 30% describes patients, not the population. The population share could be quite different."}
     ]},
     {id:"t3u1-l4-x2", type:"sort", q:"A smoke alarm is either right or wrong. Sort each event into the right outcome.", buckets:["True positive","False positive","False negative","True negative"], items:[
       {t:"The alarm sounds while toast burns and the kitchen fills with smoke", b:0, why:"There really is smoke and the alarm sounded: a true positive (even if annoying)."},
       {t:"The alarm sounds because steam from a shower drifted under it", b:1, why:"No smoke, but the alarm went off: a false alarm, which is a false positive."},
-      {t:"A fire starts in the room and the alarm stays silent because its battery is flat", b:2, why:"There was smoke but the alarm missed it: a false negative, the dangerous kind of error here."},
+      {t:"A fire starts in the room and the alarm stays silent because its battery is dead", b:2, why:"There was smoke but the alarm missed it: a false negative, the dangerous kind of error here."},
       {t:"A quiet night, no smoke, no alarm", b:3, why:"Nothing happened and the alarm correctly stayed silent: a true negative."},
       {t:"A spam filter puts a real message from your doctor into the spam folder", b:1, why:"The filter said “spam” about a real email: a false positive for the spam test."},
       {t:"A spam filter lets a scam email into your inbox", b:2, why:"It was spam, but the filter said “not spam”: a false negative."}
@@ -538,7 +538,7 @@ ICA.addUnit({
       "Statistics offices measure inflation with a **[[price-index|price index]]**, such as a consumer price index (CPI). A price index tracks the cost of a typical basket of goods and services. For example, the US Bureau of Labor Statistics describes the CPI as used to find the purchasing power of the consumer’s dollar.",
       {ex:"An invented price index is 100 in 2015 and 135 in 2025: prices rose 35%.\n\nDana earned 30,000 in 2015 and 40,000 in 2025.\nNominal rise: (40,000 − 30,000) ÷ 30,000 ≈ 33.3%.\nIn 2015 money, 2025 pay is 40,000 × 100 ÷ 135 ≈ 29,630.\n\nIn real terms Dana’s pay buys about 1.2% less than in 2015, despite the 10,000 rise. Equivalently, 30,000 in 2015 is worth 30,000 × 135 ÷ 100 = 40,500 in 2025 money.", label:"Worked example: a real pay cut (invented index)"},
       {ex:"Amount in B2 from the year with index C2; index for the target year in C3:\n=B2*C3/C2", label:"Convert money between years", mono:true},
-      "This is why “record” figures often aren’t records in real terms. Examples are the highest-earning film, the biggest budget and the most expensive house. With inflation, nominal records are broken almost automatically.",
+      "This is why “record” figures often aren’t records in real terms. Examples are the highest-earning movie, the biggest budget and the most expensive house. With inflation, nominal records are broken almost automatically.",
       {tip:"Official indexes describe an average basket. Your own costs may rise faster or slower, depending on what you spend money on and where you live."}
     ]},
     {h:"Estimates come with uncertainty", body:[
@@ -549,7 +549,7 @@ ICA.addUnit({
         "Its own example: if jobs rise by 50,000, the interval runs from **−72,000 to +172,000**. Because that includes values below zero, “we could not say with confidence that nonfarm employment had, in fact, increased that month.” A rise of 250,000 would be clearly above zero.",
         "The two previous months are routinely revised, and the figures are adjusted once a year to fuller counts."
       ]},
-      "Polls work the same way. If a party goes from 41% to 43% in two polls, each with a [[margin-of-error|margin of error]] of about 3 points, the change may be nothing but sampling noise. The uncertainty of a *change* between two separate polls is larger than the margin of either poll alone. Research Skills explains what a [[confidence-interval|confidence interval]] does and doesn’t mean.",
+      "Polls work the same way. If a party goes from 41% to 43% in two polls, each with a [[margin-of-error|margin of error]] of about 3 points, the change may be nothing but sampling noise. The uncertainty of a *change* between two separate polls is larger than the margin of either poll alone. A 90% [[confidence-interval|confidence interval]] is a range of values that fit the data reasonably well. It comes from a method that catches the true value about 9 times out of 10.",
       {key:"A good estimate comes with a range. If a news story gives only the central figure, and the change is small, ask whether it is bigger than the uncertainty, and whether the figure might be revised."}
     ]},
     {h:"Survivorship bias: who isn’t in the data?", body:[
@@ -611,7 +611,7 @@ ICA.addUnit({
       {t:"A health study that randomly samples residents from the population register", b:1, why:"A random sample from a full list includes people whatever their outcome. Nobody is filtered out by success or failure. (Non-response is still worth checking.)"}
     ]},
     {id:"t3u1-l5-x6", type:"match", q:"Match each claim to the most useful first question.", pairs:[
-      ["“Record box-office takings for this year’s top film”","Is that adjusted for inflation?","Box-office totals are usually nominal. With rising prices, nominal records are broken easily."],
+      ["“Record box-office takings for this year’s top movie”","Is that adjusted for inflation?","Box-office totals are usually nominal. With rising prices, nominal records are broken easily."],
       ["“Jobs up 40,000 last month”","Is that bigger than the uncertainty, and will it be revised?","Monthly survey estimates have wide intervals and are revised as more data arrive."],
       ["“Every graduate we surveyed says the course changed their life”","Who dropped out or wasn’t asked?","Only satisfied survivors may have been surveyed."],
       ["“The scheme will cost 300 million”","How much is that per person, and out of what total?","A big number needs a denominator: per person, per year, or as a share of the budget."]
@@ -641,9 +641,9 @@ ICA.addUnit({
      {t:"It fell by 10 percentage points, which is a 25% relative fall", ok:true, why:"The gap is 40 − 30 = 10 points. Relative to the start it is 10 ÷ 40 = 25%. Saying both removes the doubt."},
      {t:"It fell by 25 percentage points", why:"25 is the relative change in percent, not a gap in points. The gap between 40% and 30% is 10 points."},
      {t:"It fell by about 33%, because 10 ÷ 30 is one third", why:"Percent change divides by the starting value (40), not the new value (30): 10 ÷ 40 = 25%."}]},
-   {id:"t3u1-cp02", lesson:"t3u1-l1", level:2, q:"Over one season, a youth football league had 18 injuries among its 120 players, and an adult league had 45 injuries among its 500 players. Which league was riskier for a player?", options:[
+   {id:"t3u1-cp02", lesson:"t3u1-l1", level:2, q:"Over one season, a youth soccer league had 18 injuries among its 120 players, and an adult league had 45 injuries among its 500 players. Which league was riskier for a player?", options:[
      {t:"The adult league, because it had more than twice as many injuries", why:"A raw count ignores group size. The adult league had more players, so more injuries are expected even at the same risk."},
-     {t:"They are equally risky, because both are football leagues", why:"The same sport can still have different injury rates. Divide each count by its number of players to compare."},
+     {t:"They are equally risky, because both are soccer leagues", why:"The same sport can still have different injury rates. Divide each count by its number of players to compare."},
      {t:"You can’t compare them, because the leagues are different sizes", why:"Different sizes are exactly what a rate fixes. Count ÷ group size puts both on the same scale."},
      {t:"The youth league: 15 injuries per 100 players, against 9 per 100", ok:true, why:"18 ÷ 120 × 100 = 15 and 45 ÷ 500 × 100 = 9. Per player, the youth league had the higher injury rate."}]},
    {id:"t3u1-cp03", lesson:"t3u1-l1", level:2, q:"A cycling club’s membership grows 20% in its first year and 25% in its second year. By how much has it grown over the two years?", options:[
@@ -861,7 +861,7 @@ ICA.addUnit({
       "**A real example.** The US Bureau of Labor Statistics’ technical note to *The Employment Situation* (checked November 2026) explains that its establishment survey covers about 119,000 businesses and government agencies (about 622,000 worksites), and that the 90% confidence interval for the monthly change in total nonfarm employment is **on the order of ±122,000**. A reported rise of 50,000 has an interval of −72,000 to +172,000, so BLS says one could not say with confidence that employment increased. A rise of 250,000 would be clearly positive.",
       "The same note says the previous two months are routinely revised, and the estimates are adjusted once a year to fuller payroll counts (a benchmark revision). For the household survey it gives, at an unemployment rate of about 6%, an interval of about ±0.3 percentage points for the monthly change in the unemployment rate.",
       "**Polls.** The margin of error covers only chance in who was sampled. It doesn’t cover people who refused, questions that were poorly worded, or groups that weren’t on the list. The uncertainty of a change between two polls is larger than either poll’s margin.",
-      "**Language.** “Up to 3,000” gives only the top of a range. “At least” gives the bottom. Look for the full range and the central estimate. Research Skills explains [[confidence-interval|confidence intervals]] in detail."
+      "**Language.** “Up to 3,000” gives only the top of a range. “At least” gives the bottom. Look for the full range and the central estimate. A 90% [[confidence-interval|confidence interval]] comes from a method that catches the true value about 9 times out of 10."
      ],
      pro:[
       "**Sampling and non-sampling error.** Confidence intervals and margins of error quantify sampling error under a model. Non-sampling errors (coverage, non-response, measurement, processing) are often larger and are not included. Statistics offices describe them in quality or methodology notes.",
@@ -1042,8 +1042,8 @@ ICA.addUnit({
      {t:"Keyhole surgery was better for every type of stone", why:"Within each stone size, open surgery had the higher success rate."},
      {t:"The two groups had different numbers of patients", why:"Both groups had 350 patients. The issue is how each group’s patients were split between small and large stones."}
    ]},
-   {id:"t3u1-q24", lesson:"t3u1-l3", level:3, q:"A school’s average exam score rose this year. Ana learns that the school encouraged students expected to do badly not to sit the exam. What is the best conclusion?", options:[
-     {t:"The rise may be a composition effect: a different group sat the exam", ok:true, why:"The average can rise without anyone doing better: removing lower scorers raises the mean on its own. To judge teaching, you’d compare students like-for-like, or include everyone who would normally have sat it."},
+   {id:"t3u1-q24", lesson:"t3u1-l3", level:3, q:"A school’s average exam score rose this year. Ana learns that the school encouraged students expected to do badly not to take the exam. What is the best conclusion?", options:[
+     {t:"The rise may be a composition effect: a different group took the exam", ok:true, why:"The average can rise without anyone doing better: removing lower scorers raises the mean on its own. To judge teaching, you’d compare students like-for-like, or include everyone who would normally have taken it."},
      {t:"The teaching must have improved, because the school’s average score rose", why:"The average rose, but the group being averaged changed. That alone can explain the rise."},
      {t:"The average must have been calculated wrongly", why:"The arithmetic may be fine. The problem is which students were included."},
      {t:"Averages are meaningless and should never be used for schools", why:"Averages are useful when the groups compared are similar. Here, they aren’t."}

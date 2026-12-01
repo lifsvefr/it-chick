@@ -147,7 +147,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Take stock of your own situation. You don’t need to fix anything yet; later lessons cover the fixes. Just see where you stand.", tasks:[
      {t:"List your most important accounts", how:["Write down (on paper or in a private note) your **main email account(s)** first: they can reset most other accounts.","Add accounts that hold money or could cost money: banking, payment apps, online shops with a saved card.","Add accounts people would trust messages from: messaging apps and social media.","Add accounts with irreplaceable things: cloud photo storage, work or study accounts.","Do **not** write passwords on this list. It’s a list of names only."]},
-     {t:"Run your main account’s security checkup", how:["Most big account providers have a security review page. Search their help pages for “security checkup” or open the account’s security settings.","Google accounts: open **myaccount.google.com** and choose **Security** (there is a **Security Checkup**).","Microsoft accounts: open **account.microsoft.com** and choose **Security**.","Apple Account on iPhone: **Settings → [your name] → Sign-In & Security**. On a Mac: **System Settings → [your name] → Sign-In & Security**.","Other providers: look for **Security**, **Login & security** or **Privacy & security** in the account settings.","Note anything that looks unfamiliar, such as devices you don’t recognize or a recovery phone number that isn’t yours."]},
+     {t:"Run your main account’s security checkup", how:["Most big account providers have a security review page. Search their help pages for “security checkup” or open the account’s security settings.","Google accounts: open **myaccount.google.com** and choose **Security & sign-in** (older screens say **Security**). There is a **Security Checkup**.","Microsoft accounts: open **account.microsoft.com** and choose **Security**.","Apple Account on iPhone: **Settings → [your name] → Sign-In & Security**. On a Mac: **System Settings → [your name] → Sign-In & Security**.","Other providers: look for **Security**, **Login & security** or **Privacy & security** in the account settings.","Note anything that looks unfamiliar, such as devices you don’t recognize or a recovery phone number that isn’t yours."]},
      {t:"Mark which of the five habits you already have", how:["For each account on your list, note: Is the password used anywhere else? Is two-step verification on?","For each device, note: Are updates automatic? Is there a screen lock?","Note whether your important files have a backup."]}
    ], proof:"A private list of your key accounts (no passwords) with a note beside each of what’s already protected and what isn’t. You’ll fix the gaps in Lessons 2–5."},
    read:[
@@ -454,12 +454,12 @@ ICA.addUnit({
       {id:"t1u3-l3-x8", type:"explain", q:"Explain why a passkey can’t be phished, while a sign-in code sent by text can.", hint:"Is there anything you could be tricked into typing or reading out? Who checks the website’s address?", model:"A text code is a secret you can see. So a fake website, or a caller pretending to be your bank, can trick you into typing it in or reading it out. A passkey uses a pair of matched keys. The private key stays on your device or in your password manager. The website only holds a public key, which can check a signature but not make one. Each passkey is tied to the exact website it was made for, and your device checks the address. So a look-alike site has no passkey to ask for. There is nothing to give away.", points:["Says a code is a secret you can be tricked into handing over", "Says the private key stays on your device and the site only has a public key", "Says the passkey is tied to the exact site and the device checks the address", "Concludes there is nothing to type or read out"]}
    ],
    apply:{intro:"Turn on stronger sign-in for your most important account, and make sure you can still get in if you lose your phone.", tasks:[
-     {t:"Turn on two-step verification for your main email", how:["Sign in to your email provider’s website or app by typing its address yourself.","Google: **myaccount.google.com → Security** (or **Security & sign-in**) **→ 2-Step Verification**.","Microsoft: go to **account.microsoft.com → Security → Advanced security options**. Under **Additional security**, choose **Two-step verification → Turn on** (wording varies).","Apple Account: two-factor authentication is on by default for most accounts. Check under **Settings → [your name] → Sign-In & Security** on iPhone, or **System Settings → [your name] → Sign-In & Security** on a Mac.","Other providers: search their help pages for “2-step verification” or “two-factor”.","Choose the strongest method offered. The order is: passkey or security key, then an authenticator app, then text message."]},
+     {t:"Turn on two-step verification for your main email", how:["Sign in to your email provider’s website or app by typing its address yourself.","Google: **myaccount.google.com → Security & sign-in** (older screens say **Security**). Under **How you sign in to Google**, choose **2-Step Verification**.","Microsoft: go to **account.microsoft.com → Security → Manage how I sign in**. Under **Additional security**, find **Two-step verification** and choose **Turn on** (wording varies).","Apple Account: two-factor authentication is on by default for most accounts. Check under **Settings → [your name] → Sign-In & Security** on iPhone, or **System Settings → [your name] → Sign-In & Security** on a Mac.","Other providers: search their help pages for “2-step verification” or “two-factor”.","Choose the strongest method offered. The order is: passkey or security key, then an authenticator app, then text message."]},
      {t:"Create a passkey where your account offers one", how:{
-       win:["In the account’s security settings, choose **Create a passkey** (or **Add a passkey**).","Windows usually offers to save it with **Windows Hello** (face, fingerprint or PIN). Your browser or a separate password manager may offer to save it instead; any of these is fine.","Test it: sign out, then sign in choosing the passkey option."],
+       win:["These steps are for Windows 11. In the account’s security settings, choose **Create a passkey** (or **Add a passkey**).","Windows usually offers to save it with **Windows Hello** (face, fingerprint or PIN). Your browser or a separate password manager may offer to save it instead; any of these is fine.","Test it: sign out, then sign in choosing the passkey option."],
        mac:["In the account’s security settings, choose **Create a passkey**.","Approve with Touch ID or your Mac password. It’s saved in Apple Passwords (iCloud Keychain) and syncs to your other Apple devices if iCloud Keychain is on.","Test it by signing out and back in."],
        chromeos:["In the account’s security settings, choose **Create a passkey**.","Chrome saves it in Google Password Manager (or offers to use a phone or security key).","Test it by signing out and back in."],
-       phone:["iPhone: in the account’s settings choose **Create a passkey** and approve with Face ID or Touch ID. It’s saved in the **Passwords** app.","Android: choose **Create a passkey** and approve with your screen lock. It’s usually saved in Google Password Manager; some phones offer the maker’s own manager instead.","For a Google account: open **myaccount.google.com**, choose **Security**, and look for **Passkeys** (wording varies)."]
+       phone:["iPhone: in the account’s settings choose **Create a passkey** and approve with Face ID or Touch ID. It’s saved in the **Passwords** app.","Android: choose **Create a passkey** and approve with your screen lock. It’s usually saved in Google Password Manager; some phones offer the maker’s own manager instead.","For a Google account: open **myaccount.google.com**, choose **Security & sign-in** (older screens say **Security**), and look for **Passkeys** (wording varies)."]
      }},
      {t:"Save your recovery codes and a backup method", how:["In the same security settings, look for **Backup codes**, **Recovery codes** or **Recovery options**.","Generate the codes and print them, or save them in your password manager.","Check that the recovery phone number and recovery email are current and belong to you.","If you use a security key, register a second one as a backup."]}
    ], proof:"Your main email has two-step verification (or a passkey) turned on. You have tested signing in with it. Your recovery codes are stored somewhere you can reach without your phone."},
@@ -573,8 +573,8 @@ ICA.addUnit({
       "Everyone can be caught. What matters is acting quickly and without embarrassment. Do what applies to you:",
       {table:[
         ["What happened","Do this now"],
-        ["You typed a password into a fake page","Change it on the real site (type the address yourself). Change it anywhere you reused it. Turn on two-step verification. Check for unfamiliar sign-ins and, for email, forwarding rules."],
-        ["You gave card or bank details, or paid","Contact your bank or card provider straight away, using the number on your card or in its app. Fast action gives the best chance of stopping or recovering payments."],
+        ["You typed a password into a fake page","In this order: 1. Change it on the real site (type the address yourself). 2. Sign out of all other sessions and turn on two-step verification. 3. Check for unfamiliar sign-ins and, for email, forwarding rules. 4. Change it anywhere you reused it. If someone has already taken over the account, follow the first-hour plan in Lesson 5 instead."],
+        ["You gave card or bank details, or paid","Contact your bank or card provider right away, using the number on your card or in its app. Fast action gives the best chance of stopping or recovering payments."],
         ["You opened an attachment or installed something","Disconnect from the internet. Run a full scan with your security software. Install updates. Remove any app you installed at the scammer’s request."],
         ["You shared a code or let someone control your device","Change the affected account’s password, sign out other sessions, and tell your bank if money accounts could be involved."]
       ]},
@@ -627,9 +627,9 @@ ICA.addUnit({
       " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"An excuse to stop you checking by voice, which would reveal the scam."},
       " ", {t:"Love you x", flag:false, why:"Affection is normal and also used by scammers, so on its own it proves nothing."}
     ], why:"The check: call the child on their **old, known** number, or ask a question only they could answer."},
-    {id:"t1u3-l4-x6", type:"order", q:"Kenji realizes he typed his email password into a fake sign-in page five minutes ago. Put his next steps in the best order.", items:[
+    {id:"t1u3-l4-x6", type:"order", q:"Kenji realizes he typed his email password into a fake sign-in page five minutes ago. He can still sign in. Put his next steps in the order this lesson’s table gives.", items:[
       {t:"Go to his email provider’s real site (typing the address himself) and change the password.", why:"First, make the stolen password useless, as fast as possible."},
-      {t:"Turn on two-step verification, and sign out of all other sessions.", why:"This locks out anyone who may already have signed in with the old password."},
+      {t:"Sign out of all other sessions, and turn on two-step verification.", why:"This locks out anyone who may already have signed in with the old password."},
       {t:"Check for unfamiliar forwarding rules, filters and recovery details, and remove them.", why:"Attackers often add hidden forwarding or change recovery details to keep access."},
       {t:"Change the password on any other account that used the same one.", why:"Credential stuffing will try that password elsewhere next."},
       {t:"Report the phishing message using his mail app’s report option.", why:"Reporting helps block the page for others. It comes after securing his own accounts."}
@@ -686,6 +686,7 @@ ICA.addUnit({
         "**Update everything:** phones, computers, tablets, browsers, apps, and your home Wi-Fi router. The router’s built-in software is called **firmware**.",
         "**Watch for end of support.** Every device eventually stops receiving security updates. After that, new flaws are never fixed. Check your manufacturer’s support dates when choosing whether to keep using an old device for banking or email."
       ]},
+      {tip:"**Still on Windows 10?** Microsoft ended support on October 14, 2025. To check your version, open **Settings → System → About** and look at **Edition**. A Windows 10 computer now gets security fixes only if it is enrolled in Microsoft’s Extended Security Updates (ESU) program, which for home users runs until October 12, 2027. Look for the option in **Settings → Update & Security → Windows Update**. If you can’t enroll, do your banking and email on a device that still gets updates."},
       {warn:"Real updates come from your device’s own settings or official app store. A web page, pop-up, email or text telling you to download an “update” is a common way to deliver malware. Close it and check for updates in Settings yourself."}
     ]},
     {h:"Built-in protection you already have", body:[
@@ -828,25 +829,25 @@ ICA.addUnit({
    ],
    apply:{intro:"Spend fifteen minutes checking the protection you already have. Do your main computer and your phone.", tasks:[
      {t:"Check that updates are automatic", how:{
-       win:["Open **Start → Settings → Windows Update**.","Select **Check for updates** and install anything waiting. Restart if asked.","Under **Advanced options**, you can choose to get updates for other Microsoft products too."],
+       win:["These steps are for Windows 11. Open **Start → Settings → Windows Update**.","Select **Check for updates** and install anything waiting. Restart if asked. (Windows 10: **Settings → Update & Security → Windows Update**. See the Windows 10 note in this lesson.)","Under **Advanced options**, you can choose to get updates for other Microsoft products too."],
        mac:["Open **Apple menu → System Settings → General → Software Update**.","Install any update shown.","Select the info button next to **Automatic Updates**. Make sure security responses and system files are set to install automatically."],
        chromeos:["Open **Settings → About ChromeOS → Check for updates**.","ChromeOS updates automatically; restart when the update arrow appears.","This page also shows if your Chromebook has stopped getting updates."],
        phone:["iPhone: **Settings → General → Software Update**. Turn on **Automatic Updates**.","Android: usually **Settings → System → Software update** (Samsung: **Settings → Software update**; names vary). Also check Google Play system updates if your phone lists them.","Apps: in the App Store or Google Play, turn on automatic app updates."]
      }},
      {t:"Check your built-in protection", how:{
-       win:["Search the Start menu for **Windows Security** and open it.","Look for green check marks. Open **Virus & threat protection** and run a **Quick scan**."],
+       win:["These steps are for Windows 11. Search the Start menu for **Windows Security** and open it.","Look for green check marks. Open **Virus & threat protection** and run a **Quick scan**."],
        mac:["Gatekeeper and XProtect run automatically. Keep automatic security updates on, as in the previous task.","In **System Settings → Privacy & Security**, look under **Security**. Keep **Allow applications from** set to the App Store, or to the App Store and known developers. The wording varies by macOS version."],
        chromeos:["Protection is built in. Keep updates on, and install apps only from Google Play or the Chrome Web Store."],
        phone:["Android: open **Google Play**, tap your profile picture, then **Play Protect → Settings**, and check **Scan apps with Play Protect** is on.","iPhone: keep iOS updated and install apps only from the App Store or another marketplace you trust."]
      }},
      {t:"Review app permissions", how:{
-       win:["Open **Settings → Privacy & security**. Under **App permissions**, check **Location**, **Camera** and **Microphone**."],
+       win:["These steps are for Windows 11. Open **Settings → Privacy & security**. Under **App permissions**, check **Location**, **Camera** and **Microphone**. (Windows 10: **Settings → Privacy**, then each item on the left.)"],
        mac:["Open **System Settings → Privacy & Security**. Check **Location Services**, **Camera**, **Microphone** and others."],
        chromeos:["Open **Settings → Privacy and security → Privacy controls** to manage camera, microphone and location. The wording varies with the version."],
        phone:["iPhone: **Settings → Privacy & Security**, then tap **Location Services**, **Camera**, **Photos** and so on.","Android: **Settings → Security & privacy → Privacy → Permission manager** (names vary by phone maker). Switch anything that doesn’t need “all the time” to “while using the app”."]
      }},
      {t:"Lock and encrypt", how:{
-       win:["**Settings → Accounts → Sign-in options**: set up a PIN or Windows Hello.","**Settings → Privacy & security → Device encryption**: check it’s on. If you only see BitLocker, search Start for **Manage BitLocker**. If neither appears, your device or edition may not support it."],
+       win:["These steps are for Windows 11. **Settings → Accounts → Sign-in options**: set up a PIN or Windows Hello.","**Settings → Privacy & security → Device encryption** (Windows 10: **Settings → Update & Security → Device encryption**): check it’s on. If you only see BitLocker, search Start for **Manage BitLocker**. If neither appears, your device or edition may not support it."],
        mac:["**System Settings → Lock Screen**: require a password soon after sleep or the screen saver.","Go to **System Settings → Privacy & Security → FileVault**. Turn it on if it’s off, and store the recovery key safely."],
        chromeos:["**Settings → Privacy and security → Lock screen and sign-in**: require a password or PIN when waking from sleep. Your data is encrypted automatically."],
        phone:["iPhone: **Settings → Face ID & Passcode** (or **Touch ID & Passcode**): use a 6-digit or longer passcode. **Settings → Display & Brightness → Auto-Lock**: pick a short time.","Android: **Settings → Security** (or **Security & privacy**) **→ Screen lock**: choose a PIN or password. Set a short **Screen timeout** under **Display**."]
@@ -1348,7 +1349,7 @@ ICA.addUnit({
         ["Separate password managers","Many now store and sync passkeys across systems"],
         ["Security key","Stays on the physical key; register a spare"]
       ]},
-      "Creating one: in an account’s security settings choose **Create a passkey**, then confirm with your screen lock. For a Google account, open myaccount.google.com, choose **Security** and look for **Passkeys**.",
+      "Creating one: in an account’s security settings choose **Create a passkey**, then confirm with your screen lock. For a Google account, open myaccount.google.com, choose **Security & sign-in** (older screens say **Security**) and look for **Passkeys**.",
       "Signing in on someone else’s computer: choose the option to use a phone. The computer shows a QR code, you scan it with your phone, which must be nearby, and approve there.",
       "Keep a backup route: passkeys on a second device, recovery codes, or a recovery method with the account.",
       "Common worries answered: a passkey is not your fingerprint (that stays on your device); it doesn’t reveal anything useful if the website is breached (the site only holds the public key); and losing one device doesn’t lose a synced passkey. Where a site supports both passwords and passkeys, the password usually remains, so keep it unique too.",
@@ -1378,7 +1379,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Device","Where to check"],
-        ["Windows 11","Start → Settings → Windows Update"],
+        ["Windows 11","Start → Settings → Windows Update (Windows 10: Settings → Update & Security → Windows Update)"],
         ["macOS","System Settings → General → Software Update"],
         ["ChromeOS","Settings → About ChromeOS"],
         ["iPhone / iPad","Settings → General → Software Update"],
@@ -1801,7 +1802,7 @@ ICA.addUnit({
    ]},
    {id:"t1u3-q34", lesson:"t1u3-l4", level:2, q:"Lucía typed her card details into a fake parcel-fee page. What should she do first?", options:[
      {t:"Call her bank or card provider immediately", ok:true, why:"She should use the number on her card. Speed gives the best chance of blocking the card and stopping payments."},
-     {t:"Wait to see if any strange payments appear", why:"Waiting gives the scammers time to spend. Act straight away."},
+     {t:"Wait to see if any strange payments appear", why:"Waiting gives the scammers time to spend. Act right away."},
      {t:"Reply to the scam text asking for a refund", why:"Replying only confirms her number is active and invites more scams."},
      {t:"Call the phone number shown on the fake page", why:"That number belongs to the scammers."}
    ]},

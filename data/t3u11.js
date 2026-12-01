@@ -343,7 +343,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u11-l3-x1", type:"number", q:"Over a long season, a football team’s goals per match have this distribution (invented): 0 goals 0.25, 1 goal 0.35, 2 goals 0.25, 3 goals 0.15. What is the expected number of goals per match?", answer:1.3, tol:0.001, unit:"goals", why:"E(X) = 0 × 0.25 + 1 × 0.35 + 2 × 0.25 + 3 × 0.15 = 0 + 0.35 + 0.50 + 0.45 = 1.30 goals per match.", wrongs:[
+    {id:"t3u11-l3-x1", type:"number", q:"Over a long season, a soccer team’s goals per match have this distribution (invented): 0 goals 0.25, 1 goal 0.35, 2 goals 0.25, 3 goals 0.15. What is the expected number of goals per match?", answer:1.3, tol:0.001, unit:"goals", why:"E(X) = 0 × 0.25 + 1 × 0.35 + 2 × 0.25 + 3 × 0.15 = 0 + 0.35 + 0.50 + 0.45 = 1.30 goals per match.", wrongs:[
       {v:1.5, tol:0.001, why:"1.5 is the plain average of the values 0, 1, 2 and 3. They aren’t equally likely, so weight each by its probability."},
       {v:1, tol:0.001, why:"1 is the most likely number of goals (0.35). The expected value is the long-run average, which here is a little higher."},
       {v:0.25, tol:0.001, why:"0.25 is the average of the four probabilities. Multiply each value by its probability, then add."}
@@ -719,7 +719,7 @@ ICA.addUnit({
      {t:"=NORM.DIST(50,42,4,FALSE)", why:"FALSE gives the height of the curve at 50, not an area."},
      {t:"=NORM.INV(0.5,42,4)", why:"NORM.INV returns a value, not a share: here the median, 42 minutes."},
      {t:"=1-NORM.DIST(50,42,4,TRUE)", ok:true, why:"The right-hand area is 1 minus the left: 1 − 0.977 = 0.023, about 2 trips in 100 (50 is 2 SDs above the mean)."}]},
-   {id:"t3u11-cp11", lesson:"t3u11-l5", level:3, q:"Adults’ weights have SD 15 kg (invented). For 12 people chosen independently, what is the SD of their **total** weight, the number a lift engineer cares about?", options:[
+   {id:"t3u11-cp11", lesson:"t3u11-l5", level:3, q:"Adults’ weights have SD 15 kg (invented). For 12 people chosen independently, what is the SD of their **total** weight, the number an elevator engineer cares about?", options:[
      {t:"About 4.3 kg", why:"That is 15 ÷ √12, the SD of their **average** weight. For a total, the SD grows with √n."},
      {t:"180 kg", why:"That is 15 × 12. Spreads don’t simply add: high and low weights partly cancel."},
      {t:"About 52 kg", ok:true, why:"For a sum of n independent values, the SD is σ × √n = 15 × √12 ≈ 52 kg, as with totals of many bets."},

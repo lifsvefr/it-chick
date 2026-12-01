@@ -58,7 +58,7 @@ ICA.addUnit({
         ["You give away the parcel","The sender keeps the original. Packets are copies made of electrical, radio or light signals."],
         ["Delivery takes days","Each hop takes a tiny fraction of a second; a packet can cross the world in well under a second."],
         ["You notice a lost parcel and complain","Software notices automatically. For a file or a web page, the missing packet is resent automatically (this is the job of a protocol called **TCP**)."],
-        ["Every parcel matters","For live calls and video, a late packet is useless, so it’s often just skipped. That’s the glitch or frozen frame you sometimes see."]
+        ["Every parcel matters","For live calls and live video, a late packet is useless, so it’s often just skipped. That’s the glitch or frozen frame you sometimes see."]
       ]},
       {key:"Everything you send online, from a text to a film, travels as many small, addressed, numbered packets that are reassembled at the other end."}
     ]},
@@ -322,7 +322,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Find your own addresses and watch DNS work. These steps only show information; they don’t change anything.", tasks:[
      {t:"Find your private address and your router’s address", how:{
-       win:["Open **Settings → Network & internet → Wi-Fi** and select your connected network’s properties (or **Ethernet** if you use a cable). On some versions the details are under **Hardware properties**.","Look for **IPv4 address**. It will usually start with 192.168., 10. or 172.","To see your router’s address too, open **Command Prompt**, type `ipconfig` and press [[kbd:Enter]]. The **Default Gateway** is your router."],
+       win:["These steps are for Windows 11. Open **Settings → Network & internet → Wi-Fi** and select your connected network’s properties (or **Ethernet** if you use a cable). On some versions the details are under **Hardware properties**.","Look for **IPv4 address**. It will usually start with 192.168., 10. or 172.","To see your router’s address too, open **Command Prompt**, type `ipconfig` and press [[kbd:Enter]]. The **Default Gateway** is your router."],
        mac:["Open **Apple menu → System Settings → Wi-Fi**.","Click **Details** next to your connected network, then **TCP/IP**.","Note the **IP address** and the **Router** address."],
        chromeos:["Open **Settings → Network → Wi-Fi** and select your connected network.","Open the network details (on some versions, a **Network** section you expand) to see the **IP address** and **Gateway**. Wording varies between ChromeOS versions."],
        phone:["iPhone: **Settings → Wi-Fi**, tap the ⓘ next to your network. Note **IP Address** and **Router**.","Android: **Settings → Network & internet → Internet**, tap the settings icon next to your Wi-Fi network, then look for **IP address** (sometimes under **Advanced** or **Network details**). On Samsung phones: **Settings → Connections → Wi-Fi**, then the settings icon. Names vary by phone maker."]
@@ -420,7 +420,7 @@ ICA.addUnit({
         "**Use a strong Wi-Fi passphrase.** CISA suggests several unrelated words, at least 16 characters; the NSA suggests at least 20.",
         "**Turn on automatic firmware updates**, or check for updates regularly. The NSA advises replacing routers that no longer get updates (end of life).",
         "**Turn off features you don’t need.** These are remote management (changing settings over the internet), WPS (push-button joining), and UPnP (letting devices open the router automatically).",
-        "**Rename the network** away from the default, without personal details like your surname or flat number.",
+        "**Rename the network** away from the default, without personal details like your surname or apartment number.",
         "**Use a guest network** for visitors and for smart-home gadgets, so they can’t reach your laptops and phones."
       ]},
       {warn:"Hiding your network name (SSID) is not real protection. Both Apple and the NSA say it doesn’t stop anyone finding the network; the password and WPA3 or WPA2 security are what protect it."},
@@ -494,14 +494,14 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at your own connection and router. If you rent the router from your ISP or live with others, check with whoever manages it before changing settings.", tasks:[
      {t:"See which band, Wi-Fi generation and security you’re using", how:{
-       win:["Open **Settings → Network & internet → Wi-Fi** and select your connected network’s properties.","Look for **Protocol** (for example Wi-Fi 5 or Wi-Fi 6), **Security type** (for example WPA2-Personal or WPA3-Personal) and **Network band** (2.4, 5 or 6 GHz). On some versions these are under **Hardware properties**. The exact wording may vary with Windows updates."],
+       win:["These steps are for Windows 11. Open **Settings → Network & internet → Wi-Fi** and select your connected network’s properties.","Look for **Protocol** (for example Wi-Fi 5 or Wi-Fi 6), **Security type** (for example WPA2-Personal or WPA3-Personal) and **Network band** (2.4, 5 or 6 GHz). On some versions these are under **Hardware properties**. The exact wording may vary with Windows updates."],
        mac:["Hold [[kbd:Option]] and click the Wi-Fi icon in the menu bar.","Under your network, read **PHY Mode** (the Wi-Fi standard), **Channel** (which shows 2.4, 5 or 6 GHz) and **Security**."],
        chromeos:["Open **Settings → Network → Wi-Fi** and select your network.","Some ChromeOS versions show the security type and frequency in the network details; others don’t. If yours doesn’t, check the router’s app instead."],
        phone:["iPhone: **Settings → Wi-Fi**, then tap the ⓘ next to your network. iPhone doesn’t normally show the band. But it warns **Weak Security** if the network uses an old method such as WEP or WPA.","Android: **Settings → Network & internet → Internet**, tap the settings icon next to your network. Many phones show **Frequency** and **Security** there (sometimes under **Advanced**). Names vary by phone maker."]
      }},
      {t:"Check your router against the security list", how:["Find the router’s app or admin address. The address is often printed on a label on the router. It is commonly something like `192.168.0.1` or `192.168.1.1`. It is the **Router** or **Default Gateway** address you found in Lesson 2.","Sign in. If it still uses the default admin password, change it to a long, unique one and save it in your password manager.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase.","Turn on automatic firmware updates (or check for an update now).","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them, and turn on a **guest network** for visitors and smart gadgets.","Look at the list of connected devices and investigate any you don’t recognize."]},
      {t:"Set up a hotspot safely", how:{
-       win:["Connect to your phone’s hotspot like any Wi-Fi network.","Then open **Settings → Network & internet → Wi-Fi**. Select that network and turn on **Metered connection**, so Windows holds back large downloads."],
+       win:["These steps are for Windows 11. Connect to your phone’s hotspot like any Wi-Fi network.","Then open **Settings → Network & internet → Wi-Fi**. Select that network and turn on **Metered connection**, so Windows holds back large downloads."],
        mac:["Connect to the hotspot from the Wi-Fi menu. (iPhone hotspots may also appear under **Personal Hotspots**.)","Open **System Settings → Wi-Fi**, click **Details** next to the hotspot and turn on **Low Data Mode**."],
        chromeos:["Connect to the phone’s hotspot from the network menu. With an Android phone linked to your Chromebook, you may also see an option to use the phone’s mobile data directly (Instant Tethering), depending on phone and carrier.","Avoid large downloads and updates while on the hotspot."],
        phone:["iPhone: **Settings → Personal Hotspot** (or **Settings → Cellular/Mobile Data → Personal Hotspot**). Set a strong **Wi-Fi Password**, then turn on **Allow Others to Join**.","Android: swipe down, press and hold the **Hotspot** tile, or go to **Settings → Network & internet → Hotspot & tethering → Wi-Fi hotspot**. Set a name and strong password, then switch it on. Names vary by phone maker (Samsung: **Settings → Connections → Mobile Hotspot and Tethering**).","Turn the hotspot off when you finish."]
@@ -563,12 +563,12 @@ ICA.addUnit({
       "Today, almost all websites use HTTPS, and browsers warn with “Not secure” when one doesn’t. Remember the key point from Unit 3: the padlock means the connection is private, **not** that the site is honest. A scam site can have a padlock too."
     ]},
     {h:"Cookies, in plain terms", body:[
-      "HTTP has no memory. Each request arrives at the server on its own, as if from a stranger. So how does a shop remember what’s in your basket, or a site remember that you’re signed in?",
-      "A [[cookie]] is a small piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a cloakroom ticket. The site hands you a numbered ticket. Each time you come back, you show it. Then the site can find your coat (your basket, your sign-in, your settings).",
+      "HTTP has no memory. Each request arrives at the server on its own, as if from a stranger. So how does a shop remember what’s in your cart, or a site remember that you’re signed in?",
+      "A [[cookie]] is a small piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a coat-check ticket. The site hands you a numbered ticket. Each time you come back, you show it. Then the site can find your coat (your cart, your sign-in, your settings).",
       {table:[
         ["What cookies do","Example"],
         ["Keep you signed in","You don’t have to type your password on every page"],
-        ["Remember a basket","Items stay in your basket while you browse"],
+        ["Remember a cart","Items stay in your cart while you browse"],
         ["Remember preferences","Language, dark mode, region"],
         ["Measure and track","Counting visits; some cookies follow you across sites for advertising"]
       ]},
@@ -631,7 +631,7 @@ ICA.addUnit({
       {t:"A copy of a site’s style sheet", b:0, why:"Style sheets are files that rarely change, so they’re cached."},
       {t:"Proof that Priya is signed in", b:1, why:"Sign-in is remembered by a session cookie the browser sends with each request."},
       {t:"Tomás’s choice of Spanish as the site language", b:1, why:"Preferences are typically stored in a cookie so the server can tailor the response."},
-      {t:"The items in a shopping basket on a site where Ana hasn’t signed in", b:1, why:"Without an account, a cookie (or similar site storage) links the basket to her browser."},
+      {t:"The items in a shopping cart on a site where Ana hasn’t signed in", b:1, why:"Without an account, a cookie (or similar site storage) links the cart to her browser."},
       {t:"A copy of a script that makes a menu open", b:0, why:"Scripts are files, cached like images and styles."}
     ]},
     {id:"t1u4-l4-x4", type:"mcq", q:"After a shop updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
@@ -659,7 +659,7 @@ ICA.addUnit({
       {t:"Only the next person who uses the computer", why:"The opposite: the next user is the one person private mode protects her from (as long as she closed the window)."},
       {t:"Only her email provider, because she signed in", why:"Her email provider knows, but so do other sites she visited and the network she used."}
     ]},
-      {id:"t1u4-l4-x8", type:"explain", q:"Explain why clearing your browser’s cookies signs you out of websites.", size:"2–3 sentences", hint:"Does HTTP remember you between requests? Think of a cloakroom ticket.", model:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. To recognize you, a site asks your browser to store a cookie. A cookie is a small piece of text, like a cloakroom ticket. Your browser sends it back with every later request to that site. So the server knows it is you and that you are signed in. If you delete the cookies, the browser has no ticket to show. The site then treats you as a stranger: you are signed out and your preferences are reset.", points:["Says HTTP has no memory between requests", "Says a cookie is small text the site stores in your browser", "Says the browser sends it back with each request so the site recognizes you", "Says deleting it means the site no longer knows you"]}
+      {id:"t1u4-l4-x8", type:"explain", q:"Explain why clearing your browser’s cookies signs you out of websites.", size:"2–3 sentences", hint:"Does HTTP remember you between requests? Think of a coat-check ticket.", model:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. To recognize you, a site asks your browser to store a cookie. A cookie is a small piece of text, like a coat-check ticket. Your browser sends it back with every later request to that site. So the server knows it is you and that you are signed in. If you delete the cookies, the browser has no ticket to show. The site then treats you as a stranger: you are signed out and your preferences are reset.", points:["Says HTTP has no memory between requests", "Says a cookie is small text the site stores in your browser", "Says the browser sends it back with each request so the site recognizes you", "Says deleting it means the site no longer knows you"]}
    ],
    apply:{intro:"Get to know your browser’s cookie, cache and extension settings. You won’t need to delete anything important.", tasks:[
      {t:"Look at one site’s cookies and data", how:{
@@ -866,13 +866,13 @@ ICA.addUnit({
    apply:{intro:"Measure your connection fairly, turn on data saving where it helps, and prepare one thing for offline use.", tasks:[
      {t:"Run a fair speed test", how:["Pause big downloads, backups and streaming on other devices.","Open a speed test site or your ISP’s app. If you can, run it on a computer connected **by cable** to the router.","Run it again on Wi-Fi next to the router, and then in the room where things feel slow.","Write down download, upload and ping (latency) each time, and compare with the “up to” speeds in your plan.","If the cabled result is fine but the far room is slow, improve Wi-Fi (Lesson 3). If even the cabled result is poor, contact your ISP with your notes."]},
      {t:"Turn on data saving where you pay for data", how:{
-       win:["For a hotspot or a capped connection, go to **Settings → Network & internet → Wi-Fi**. Select the network and turn on **Metered connection**.","Optional: on the same page, **Set a data limit** to get a warning before you use too much."],
+       win:["These steps are for Windows 11. For a hotspot or a capped connection, go to **Settings → Network & internet → Wi-Fi**. Select the network and turn on **Metered connection**.","Optional: on the same page, **Set a data limit** to get a warning before you use too much."],
        mac:["**System Settings → Wi-Fi**, click **Details** next to the hotspot or capped network, and turn on **Low Data Mode**."],
        chromeos:["ChromeOS has no single low-data switch for every network. On mobile data or a hotspot, avoid large downloads, and set streaming apps to lower quality."],
        phone:["iPhone: **Settings → Cellular** (or **Mobile Data**) **→ Cellular Data Options**, then turn on **Low Data Mode** (on some 5G iPhones: **Data Mode → Low Data Mode**). Scroll down the Cellular page to see which apps use the most data.","Android: **Settings → Network & internet → Data Saver** and turn it on. Use **Unrestricted data** to exempt apps you trust. On Samsung phones: **Settings → Connections → Data usage → Data saver**. Names vary by phone maker."]
      }},
      {t:"Prepare something for offline use", how:{
-       win:["OneDrive: in **File Explorer**, right-click a folder you’ll need and choose **Always keep on this device**.","Google Drive for desktop or other cloud apps: look for a similar **Available offline** option."],
+       win:["These steps are for Windows 11. OneDrive: in **File Explorer**, right-click a folder you’ll need and choose **Always keep on this device**.","Google Drive for desktop or other cloud apps: look for a similar **Available offline** option."],
        mac:["iCloud Drive: in **Finder**, Control-click a folder and choose **Keep Downloaded** (wording varies by macOS version).","Other cloud apps: look for **Available offline** or **Make available offline**."],
        chromeos:["Open the **Files** app, go to **Google Drive**, select a file or folder and turn on **Available offline**. (You may first need to turn on offline access in Google Drive’s settings.)"],
        phone:["Maps: in Google Maps, tap your profile picture → **Offline maps → Select your own map → Download**. In Apple Maps (iOS 17 or later), tap your picture or initials → **Offline Maps**, tap the add button, choose an area and tap **Download**.","Music and podcasts: tap the download button in your app while on Wi-Fi."]
@@ -921,11 +921,11 @@ ICA.addUnit({
       {t:"Move the router out of the cabinet, to a central, higher spot", ok:true, why:"Metal blocks signals, and corners waste coverage. Better placement is free and often fixes weak rooms."},
       {t:"Switch every device to the 6 GHz band", why:"Higher bands carry more data but reach less far through walls. That would likely make the bedroom worse."}
     ]},
-    {id:"t1u4-cp07", lesson:"t1u4-l4", level:2, q:"Yuki adds shoes to a basket on a shop website without signing in. She closes the tab. The next day the shoes are still in her basket. What made this possible?", options:[
-      {t:"A cookie her browser stored and then sent back on her next visit", ok:true, why:"A cookie works like a cloakroom ticket. The browser shows it on each visit, so the site can find her basket."},
+    {id:"t1u4-cp07", lesson:"t1u4-l4", level:2, q:"Yuki adds shoes to a cart on a shop website without signing in. She closes the tab. The next day the shoes are still in her cart. What made this possible?", options:[
+      {t:"A cookie her browser stored and then sent back on her next visit", ok:true, why:"A cookie works like a coat-check ticket. The browser shows it on each visit, so the site can find her cart."},
       {t:"The browser cache saved a copy of the shop’s logo and pages", why:"The cache stores copies of files such as images and style sheets to load pages faster. It doesn’t tell the site who she is."},
       {t:"The site recognized her IP address", why:"IP addresses change and are often shared, so they are a poor way to recognize one person. Cookies do this job."},
-      {t:"DNS remembered what she put in the basket for the next visit", why:"DNS only turns names into IP addresses. It knows nothing about baskets."}
+      {t:"DNS remembered what she put in the cart for the next visit", why:"DNS only turns names into IP addresses. It knows nothing about carts."}
     ]},
     {id:"t1u4-cp08", lesson:"t1u4-l5", level:2, q:"Kalani edits videos at home. Her plan is 500 Mbps down and 20 Mbps up. Films stream perfectly, but sending large files to clients is slow. Which change would help most?", options:[
       {t:"A plan with an even faster download speed", why:"Download speed is already high and isn’t her problem. Sending files uses upload."},
@@ -1010,7 +1010,7 @@ ICA.addUnit({
         "The sender keeps the original; packets are copies made of signals.",
         "Each hop takes a tiny fraction of a second, not days.",
         "Lost packets are noticed and resent automatically for files and web pages (by **TCP**).",
-        "For live calls and video, late packets are often skipped rather than resent, which causes glitches."
+        "For live calls and live video, late packets are often skipped rather than resent, which causes glitches."
       ]},
       "You can see routing in action. On Windows, `tracert example.com` in Command Prompt lists each router (hop) on the way and how long each took to reply; on a Mac, `traceroute example.com` in Terminal does the same. Lines of `*` simply mean a router chose not to reply.",
       "Routers read the header to forward a packet; they don’t need the payload. With HTTPS, the payload of web traffic is encrypted, so routers along the route can’t read the page content, passwords or messages (see {{public-wifi-https}}).",
@@ -1230,7 +1230,7 @@ ICA.addUnit({
         "Restart: unplug the router and modem, wait at least 30 seconds, plug the modem back in, wait for its lights to settle, then plug in the router. Allow a few minutes.",
         "Still nothing? Check your ISP’s status page on mobile data, or call them."
       ]},
-      "Devices that never move, such as a desktop, a TV or a games console, benefit most from a cable, which leaves Wi-Fi capacity for phones and laptops. The router’s app often shows which devices are connected and how strong each one’s signal is, which helps you decide where a mesh unit would help most."
+      "Devices that never move, such as a desktop, a TV or a game console, benefit most from a cable, which leaves Wi-Fi capacity for phones and laptops. The router’s app often shows which devices are connected and how strong each one’s signal is, which helps you decide where a mesh unit would help most."
      ],
      pro:[
       "A home router combines several functions: routing between the LAN and the WAN, NAT, a **DHCP server** that leases private addresses to devices, a DNS forwarder, a firewall that blocks unsolicited incoming connections, a switch for wired ports and one or more access points. Router pages label the internet side **WAN** and the home side **LAN**.",
@@ -1335,7 +1335,7 @@ ICA.addUnit({
     summary:"What cookies and the cache store, what clearing each one does, and how to fix a misbehaving page.",
     levels:{
      starter:[
-      "A [[cookie]] is a small piece of text a website asks your browser to keep and send back on later visits, like a cloakroom ticket. It keeps you signed in, remembers your basket and your settings, and is sometimes used for tracking.",
+      "A [[cookie]] is a small piece of text a website asks your browser to keep and send back on later visits, like a coat-check ticket. It keeps you signed in, remembers your cart and your settings, and is sometimes used for tracking.",
       "The [[cache]] is your browser’s store of copies of files from sites you’ve visited, such as logos and style sheets, so pages load faster and use less data.",
       "If a page looks broken or old but works for others, the cache may hold out-of-date files. A **hard refresh** or clearing **cached images and files** usually fixes it, without signing you out. Clearing **cookies** signs you out.",
       {key:"Cookies remember you; the cache remembers files. Clear the cache to fix pages; clear cookies to be forgotten."}
@@ -1562,10 +1562,10 @@ ICA.addUnit({
      {t:"By long-range Wi-Fi", why:"Wi-Fi covers only short distances."},
      {t:"Over the old telephone network’s copper wires", why:"Long-distance links are fiber today, mostly in undersea cables between continents."}
    ]},
-   {id:"t1u4-q06", lesson:"t1u4-l1", level:3, q:"Amara’s streaming video glitches for a second, then carries on. Her file download, running at the same time, finishes perfectly. Why the difference?", options:[
-     {t:"Live video skips late packets; downloads resend missing ones", ok:true, why:"Live media prefers timeliness, so a lost packet causes a glitch. File transfers use TCP, which resends missing packets until the file is complete."},
-     {t:"Downloads travel over a different, more reliable internet than video", why:"Both use the same internet. They handle lost packets differently."},
-     {t:"Her router gave the download priority and switched off the video", why:"The video carried on, so it wasn’t switched off. The glitch was lost or late packets being skipped."},
+   {id:"t1u4-q06", lesson:"t1u4-l1", level:3, q:"Amara’s video call glitches for a second, then carries on. Her file download, running at the same time, finishes perfectly. Why the difference?", options:[
+     {t:"Live calls skip late packets; downloads resend missing ones", ok:true, why:"Live calls prefer timeliness, so a lost packet causes a glitch. File transfers use TCP, which resends missing packets until the file is complete."},
+     {t:"Downloads travel over a different, more reliable internet than video calls", why:"Both use the same internet. They handle lost packets differently."},
+     {t:"Her router gave the download priority and switched off the call’s video", why:"The video carried on, so it wasn’t switched off. The glitch was lost or late packets being skipped."},
      {t:"Video is never split into packets", why:"Video travels in packets like everything else."}
    ]},
    {id:"t1u4-q07", lesson:"t1u4-l1", level:2, q:"What is “the cloud”, physically?", options:[

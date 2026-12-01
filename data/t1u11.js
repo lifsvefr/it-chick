@@ -36,7 +36,7 @@ ICA.addUnit({
       "A [[subject-line]] is a label for the whole email. It helps the reader decide whether to open it now, and helps both of you find it again months later. A good subject names the topic and, where it helps, the action and the date.",
       {table:[
         ["Weak subject","Better subject"],
-        ["Hi","Garden rota for November: can you take 14 Nov?"],
+        ["Hi","Garden schedule for November: can you take 14 Nov?"],
         ["Question","Invoice 0147: is the delivery charge correct?"],
         ["Meeting","Choose a time for the budget call (reply by Fri 13 Nov)"],
         ["URGENT!!!","Shift swap needed for Tue 17 Nov night shift"]
@@ -46,15 +46,15 @@ ICA.addUnit({
       {tip:"Write dates so nobody can misread them. 11/12 means 11 December in many countries and November 12 in others. “Thursday 12 November” or 2026-11-12 is clear everywhere. For times, add the time zone when people are in different places (Lesson 3)."}
     ]},
     {h:"A structure that works", body:[
-      "Most good emails follow the same shape. It works for a job enquiry, a note to a teacher, a supplier complaint or a message to a volunteer team:",
+      "Most good emails follow the same shape. It works for a job inquiry, a note to a teacher, a supplier complaint or a message to a volunteer team:",
       {ol:[
         "**Greeting** that fits the reader (more on tone below).",
-        "**One line saying why you’re writing**, ideally with the ask: “I’m writing to ask whether you can cover the 14 November rota.”",
+        "**One line saying why you’re writing**, ideally with the ask: “I’m writing to ask whether you can cover the 14 November shift.”",
         "**Only the context the reader needs** to answer. Short paragraphs; a list if there are several items.",
         "**The ask again, with a deadline**, if the email is longer than a few lines.",
         "**A close and your name**, plus a [[signature]] with how to reach you."
       ]},
-      {ex:"Subject: Garden rota for November: can you take 14 Nov?\n\nHi Sione,\n\nCould you take the watering shift on Saturday 14 November, 9:00–11:00? Fatima is away that weekend.\n\nThe key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday 11 November.\n\nThanks,\nAna\nOakfield Community Garden · rota coordinator · 07700 900123", label:"Worked example: one ask, easy to answer"},
+      {ex:"Subject: Garden schedule for November: can you take 14 Nov?\n\nHi Sione,\n\nCould you take the watering shift on Saturday 14 November, 9:00–11:00? Fatima is away that weekend.\n\nThe key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday 11 November.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 07700 900123", label:"Worked example: one ask, easy to answer"},
       "Notice what makes it easy. The ask is in the subject and the first line. The context is two sentences. Saying no is easy, and there is a deadline.",
       "Keep your signature short: name, role or group, one or two ways to reach you. Leave out big images and details you wouldn’t want forwarded to strangers, such as a home address."
     ]},
@@ -142,12 +142,12 @@ ICA.addUnit({
    try:[
     {id:"t1u11-l1-x1", type:"spot", q:"Tomás is about to send this email to the 42 members of a hiking club. Tap the parts that need fixing before it goes.", ask:"needs fixing", parts:[
       "To: ",{t:"all 42 members’ addresses", flag:true, why:"Everyone would see everyone else’s address, and anyone could Reply All to 42 people. Put the members in Bcc (with his own address in To) or use a mailing tool."},
-      "\nSubject: ",{t:"Hi", flag:true, why:"“Hi” says nothing about the topic or the action. Something like “Saturday hike moved to 10:00, reply if you need a lift” works far better."},
+      "\nSubject: ",{t:"Hi", flag:true, why:"“Hi” says nothing about the topic or the action. Something like “Saturday hike moved to 10:00, reply if you need a ride” works far better."},
       "\n\n",{t:"Hello everyone,", flag:false, why:"A friendly greeting for a club is fine."},
       "\n\n",{t:"Saturday’s hike now starts at 10:00, not 9:00, because the parking lot opens later.", flag:false, why:"Clear and specific: the change, the new time and the reason, in one sentence."},
-      " ",{t:"Also, can someone bring a first-aid kit, who wants to organize December, and has anyone seen my blue flask?", flag:true, why:"Three unrelated asks in one sentence. People will answer the easiest one. The December question deserves its own email."},
+      " ",{t:"Also, can someone bring a first-aid kit, who wants to organize December, and has anyone seen my blue water bottle?", flag:true, why:"Three unrelated asks in one sentence. People will answer the easiest one. The December question deserves its own email."},
       "\n\nPlease reply ",{t:"by 11/12", flag:true, why:"11/12 means 11 December in many countries and November 12 in others. “by Thursday 12 November” can’t be misread."},
-      " if you need a lift.\n\n",{t:"See you there,\nTomás", flag:false, why:"A normal, friendly close with his name."}
+      " if you need a ride.\n\n",{t:"See you there,\nTomás", flag:false, why:"A normal, friendly close with his name."}
     ]},
     {id:"t1u11-l1-x2", type:"sort", q:"Where should each person go: To, Cc or Bcc?", buckets:["To","Cc","Bcc"], items:[
       {t:"The supplier you’re asking to fix a wrong delivery", b:0, why:"They must act, so they go in To."},
@@ -157,7 +157,7 @@ ICA.addUnit({
       {t:"A colleague who covers your desk next week and should see the background", b:1, why:"Openly informed, no action needed yet: Cc."},
       {t:"Parents of a school class receiving a trip reminder", b:2, why:"Many families who may not want their addresses shared. Bcc, or better, the school’s messaging system."}
     ]},
-    {id:"t1u11-l1-x3", type:"mcq", q:"Priya needs her landlord to fix a leaking tap. Which subject line is most likely to get a quick, useful reply?", options:[
+    {id:"t1u11-l1-x3", type:"mcq", q:"Priya needs her landlord to fix a leaking faucet. Which subject line is most likely to get a quick, useful reply?", options:[
       {t:"Leaking kitchen tap at Apt 4: can someone visit this week?", ok:true, why:"It names the problem, the place and the action needed, so the landlord knows what it is before opening it."},
       {t:"Problem", why:"Too vague. The landlord can’t tell what or how serious it is, so it’s easy to postpone."},
       {t:"URGENT!!! PLEASE READ!!!", why:"Capitals and exclamation marks read as shouting and still don’t say what the problem is."},
@@ -267,7 +267,7 @@ ICA.addUnit({
       "Good first filters:",
       {list:[
         "**Newsletters and shop offers** you want to keep but not see in the inbox: label them and skip the inbox.",
-        "**Messages from one important sender** (a school, a client, a care home): add a label or a star so they stand out.",
+        "**Messages from one important sender** (a school, a client, a nursing home): add a label or a star so they stand out.",
         "**Automatic notifications** from an app or website: send them to a “Notifications” folder."
       ]},
       "Rules have some limits. Gmail filters affect only **new** messages unless you check the option to apply them to existing ones; Thunderbird has a **Run Now** button for mail you already have. Apple Mail’s rules run only while Mail is open on that Mac. And a rule that deletes mail can hide something important, so start with label or move actions, not delete.",
@@ -298,7 +298,7 @@ ICA.addUnit({
       "An [[out-of-office]] reply answers incoming emails for you while you’re away. Gmail calls it a **vacation responder**, and Outlook calls it **automatic replies**. Gmail, for example, sends it to each sender the first time they write. It sends it again only if they write after four days or you edit the message.",
       "A good out-of-office message says:",
       {ol:["When you’re back.","Who to contact for urgent matters (with their permission).","That replies will be slower, without apologizing at length."]},
-      {ex:"Subject: Away until Monday 30 November\n\nThanks for your email. I’m away until Monday 30 November and will reply after that.\nFor urgent rota questions, please contact Mei Chen at rota@example.org.\n\nAna", label:"A short out-of-office reply"},
+      {ex:"Subject: Away until Monday 30 November\n\nThanks for your email. I’m away until Monday 30 November and will reply after that.\nFor urgent schedule questions, please contact Mei Chen at schedule@example.org.\n\nAna", label:"A short out-of-office reply"},
       "Leave out where you are and why. An automatic reply goes to anyone who writes, including strangers and scammers, and “I’m on vacation abroad for three weeks” tells them your home may be empty. Work accounts often let you send a fuller message inside your organization and a shorter one to outsiders.",
       "Not every app can do this on its own. Thunderbird’s help pages recommend setting it in your email provider’s website. A Thunderbird-based auto-reply works only while your computer is on and Thunderbird is running. Apple Mail on a Mac can auto-reply only through a rule while Mail is open. iCloud Mail users can set an **Auto-Reply** at icloud.com instead."
     ]},
@@ -471,7 +471,7 @@ ICA.addUnit({
         ["Get to know a new team","A meeting"]
       ]},
       "If it does need to be a meeting, write an [[agenda]]: the purpose, the topics with rough times, any decisions needed, and what to read beforehand. Put it in the invitation. It helps people decide whether they need to come, lets them prepare, and keeps the meeting on track.",
-      {ex:"Title: Food bank volunteers: December rota (30 min)\nPurpose: agree the December rota and who leads each Saturday.\n1. Changes since November (5 min), Hana\n2. Saturday leads: volunteers needed (15 min)\n3. Holiday opening hours: decision (10 min)\nBefore the call: add your availability to the shared rota sheet.", label:"An agenda in the invitation"},
+      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree the December schedule and who leads each Saturday.\n1. Changes since November (5 min), Hana\n2. Saturday leads: volunteers needed (15 min)\n3. Holiday opening hours: decision (10 min)\nBefore the call: add your availability to the shared schedule sheet.", label:"An agenda in the invitation"},
       "Invite only people who need to be there; others can read the notes. End by agreeing **decisions** and **actions**: who does what by when. Send short notes afterwards, or keep them in a shared document that everyone can find."
     ]},
     {h:"Video calls: the basics", body:[
@@ -619,7 +619,7 @@ ICA.addUnit({
         "**Comments** are notes attached to a piece of text: “Is this the right date?” In Google Docs and Word, you can type @ and a person’s name or email in a comment to mention them. This notifies them. (Google Docs can also assign the comment to that person.) When the point is dealt with, **resolve** the comment rather than deleting it, so the history stays.",
         "**Suggestions** are proposed edits that appear in color until the owner accepts or rejects them. Google Docs calls this **Suggesting** mode (anyone with comment or edit access can suggest). Word for the web calls it **Reviewing**. LibreOffice Writer and Pages call it **Track Changes**."
       ]},
-      "Use suggestions whenever you change someone else’s text, especially wording that matters (a policy, a letter, a job advert). The author can see exactly what you propose, accept it in one click, or reject it without having to work out what you changed.",
+      "Use suggestions whenever you change someone else’s text, especially wording that matters (a policy, a letter, a job ad). The author can see exactly what you propose, accept it in one click, or reject it without having to work out what you changed.",
       {ex:"Hana shares the draft newsletter with Dmitri as a Commenter. Dmitri switches to Suggesting, rewrites one sentence and adds a comment: “Shorter? @hana”.\nHana sees the change in color, accepts it, replies “Thanks!” and resolves the comment. Nothing was emailed, and the document history shows who did what.", label:"Worked example: suggest, accept, resolve"}
     ]},
     {h:"Version history: your safety net", body:[
@@ -688,12 +688,12 @@ ICA.addUnit({
       {t:"Sione emails everyone copies as attachments", why:"That creates separate copies with no single, up-to-date version, and the live files still depend on his account."},
       {t:"Sione changes the link to “anyone with the link can edit”", why:"That widens access to anyone the link reaches, and he is still the owner, so it doesn’t solve the handover."}
     ]},
-    {id:"t1u11-l4-x5", type:"order", q:"Someone accidentally deleted half of a shared rota. Put the safe recovery steps in order.", items:[
+    {id:"t1u11-l4-x5", type:"order", q:"Someone accidentally deleted half of a shared schedule. Put the safe recovery steps in order.", items:[
       {t:"Tell collaborators to pause editing for a moment", why:"Stops new changes piling up while you recover the old content."},
       {t:"Open the file’s version history", why:"Every saved version, with who changed what, is listed there."},
       {t:"Find the last version before the deletion and preview it", why:"Previewing lets you check it’s the right version before changing anything."},
       {t:"Restore that version (or copy back only the missing part)", why:"Restoring replaces the current version; copying the missing part keeps any good changes made since."},
-      {t:"Check the rota and let everyone know it’s fixed", why:"Verify the result, then tell people they can continue."}
+      {t:"Check the schedule and let everyone know it’s fixed", why:"Verify the result, then tell people they can continue."}
     ]},
     {id:"t1u11-l4-x6", type:"spot", q:"Amara is sharing a spreadsheet of volunteers’ names, phone numbers and addresses with two coordinators. Tap the settings that are wrong for this file.", ask:"wrong for this file", parts:[
       "Share with: ",{t:"Kenji (Editor), Lucía (Editor)", flag:false, why:"Both coordinators maintain the list, so Editor fits, and they’re named people."},
@@ -728,7 +728,7 @@ ICA.addUnit({
        libre:["Choose **File → Versions**, then **Save New Version** and type a comment such as “sent for review”.","These versions are stored inside the file itself (in LibreOffice’s own format), not in a cloud history."],
        apple:["In Pages on a Mac, choose **File → Revert To → Browse All Versions**.","Scroll through earlier versions on the right, then click **Done** to leave without changing anything."]
      }},
-     {t:"Find out who owns your group’s important files", write:"File · where it lives · owner (whose account) · what happens if they leave · next step", how:["List three to five files your household, team or group depends on (a rota, accounts, a member list).","For each file, check who owns it. In Google Drive, select the file and open its details (the ⓘ **View details** button, or right-click → **File information → Details**). Look for **Owner**. In OneDrive and iCloud, the file is in the owner’s account.","Write down what would happen if the owner left, and one step to make it safer (transfer ownership, move it to a shared space, add a second manager)."]}
+     {t:"Find out who owns your group’s important files", write:"File · where it lives · owner (whose account) · what happens if they leave · next step", how:["List three to five files your household, team or group depends on (a schedule, accounts, a member list).","For each file, check who owns it. In Google Drive, select the file and open its details (the ⓘ **View details** button, or right-click → **File information → Details**). Look for **Owner**. In OneDrive and iCloud, the file is in the owner’s account.","Write down what would happen if the owner left, and one step to make it safer (transfer ownership, move it to a shared space, add a second manager)."]}
    ], proof:"A test document shared for comments only (or a plan for sharing a LibreOffice file). One suggestion or tracked change, made and resolved. A version you can find again. A short list of who owns the files your group depends on."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.6 “Collaboration”: “Collaborative Work”, “File Sharing and Transferring”, “Collaborative Writing and Editing” and “Sharing a Document”", note:"The book’s sharing screenshots are from 2023. Google’s Share dialog now shows General access (Restricted or Anyone with the link) below the people list."}
@@ -752,7 +752,7 @@ ICA.addUnit({
         ["Email","Formal or external messages, records, people outside your team","Fast back-and-forth; long threads get messy"],
         ["Chat","Quick questions and updates inside a team","Big decisions, anything that must be found months later"],
         ["Meeting or call","Discussion, disagreement, sensitive topics, relationships","Simple information; it takes everyone’s time at once"],
-        ["Shared document","Things many people build or keep: plans, policies, rotas, notes","Urgent questions"]
+        ["Shared document","Things many people build or keep: plans, policies, schedules, notes","Urgent questions"]
       ]},
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="10" y="10" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="34" text-anchor="middle">Urgent, or needs live</text><text class="s" x="104" y="52" text-anchor="middle">back-and-forth?</text><path class="d-ink" d="M199,39 L240,39" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="31" text-anchor="middle">yes</text><rect class="d-rose" x="244" y="14" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="35" text-anchor="middle">Call or</text><text class="s" x="287" y="52" text-anchor="middle">meeting</text><path class="d-ink" d="M104,69 L104,92" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="85">no</text><rect class="d-gold" x="10" y="94" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="118" text-anchor="middle">Quick question or update</text><text class="s" x="104" y="136" text-anchor="middle">for your team?</text><path class="d-ink" d="M199,123 L240,123" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="115" text-anchor="middle">yes</text><rect class="d-lup" x="244" y="98" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="119" text-anchor="middle">Chat, in</text><text class="s" x="287" y="136" text-anchor="middle">a thread</text><path class="d-ink" d="M104,153 L104,176" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="169">no</text><rect class="d-gold" x="10" y="178" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="202" text-anchor="middle">Needs a record, or goes</text><text class="s" x="104" y="220" text-anchor="middle">outside your group?</text><path class="d-ink" d="M199,207 L240,207" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="199" text-anchor="middle">yes</text><rect class="d-panel" x="244" y="182" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="211" text-anchor="middle">Email</text><path class="d-ink" d="M104,237 L104,260" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="253">no</text><rect class="d-gold" x="10" y="262" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="286" text-anchor="middle">Will many people build</text><text class="s" x="104" y="304" text-anchor="middle">or keep it?</text><path class="d-ink" d="M199,291 L240,291" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="283" text-anchor="middle">yes</text><rect class="d-sage" x="244" y="266" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="287" text-anchor="middle">Shared</text><text class="s" x="287" y="304" text-anchor="middle">document</text><text class="s" x="170" y="344" text-anchor="middle">A rule of thumb, not a law: teams agree their own.</text></svg>', alt:"A decision ladder. Is it urgent, or does it need live back-and-forth? Yes: call or meeting. No: is it a quick question or update for your team? Yes: chat, in a thread. No: does it need a record, or go outside your group? Yes: email. No: will many people build or keep it? Yes: shared document. A note says this is a rule of thumb, not a law; teams agree their own.", cap:"Ask the questions in order. Many messages move between tools: a chat question can end in a decision recorded in a document."},
       "Often the answer is a combination. A chat discussion reaches a decision; someone records it in the shared plan; an email tells the funder. Moving information to the right place is part of the job."
@@ -766,15 +766,15 @@ ICA.addUnit({
         ["[[direct-message|Direct message]]","A private conversation with one person or a small group","DM (Slack), chat (Teams), direct message (Google Chat)"],
         ["[[thread|Thread]]","Replies attached to one message, kept together","Thread, reply in thread"]
       ]},
-      "Channels make information easy to find. A new volunteer can read the history of #rota and catch up. They can’t do that with a pile of private messages. As a rule, put work conversations in the relevant channel. Keep direct messages for personal or sensitive matters.",
-      "Small, informal groups (a family, a sports team, a few volunteers) often use messaging apps such as Signal or WhatsApp instead. These apps are simpler, but they have no channels to organize topics. In some of them, other group members can see your phone number. In WhatsApp groups this is usually the case at the time of writing, late 2026, though WhatsApp has been testing usernames. Signal hides your number by default from people who don’t already have it saved. It lets people contact you by username instead.",
+      "Channels make information easy to find. A new volunteer can read the history of #schedule and catch up. They can’t do that with a pile of private messages. As a rule, put work conversations in the relevant channel. Keep direct messages for personal or sensitive matters.",
+      "Small, informal groups (a family, a sports team, a few volunteers) often use messaging apps such as Signal or WhatsApp instead. These apps are simpler, but they have no channels to organize topics. In some of them, other group members can see your phone number. In WhatsApp groups this is usually the case at the time of writing, late 2026. WhatsApp let people reserve usernames from June 2026 and said it would roll them out gradually, country by country. Once usernames reach you and you turn yours on, people you message for the first time won’t see your number. Look in **Settings → Account → Username**. Signal hides your number by default from people who don’t already have it saved. It lets people contact you by username instead.",
       {tip:"Free plans have limits. OpenStax’s book (2023) says Slack’s free plan keeps the most recent 10,000 messages; Slack now shows only the last 90 days of messages and files on free workspaces. Don’t rely on a free chat tool as your only record of decisions."}
     ]},
     {h:"Threads and @mentions", body:[
       "In a busy channel, separate conversations get tangled. Someone asks about Saturday’s keys, someone else replies about the budget, and nobody can tell which answer belongs to which question. **Threads** fix this. Reply *in the thread* under the message you’re answering. Then the channel stays a list of topics rather than a pile of replies.",
       "An [[mention|@mention]] (type @ and a name) notifies that person even if they don’t follow the channel closely. Use it when you need **a specific person** to see or do something, and say what: “@Priya can you confirm the room by Thursday?”",
       "Most tools also have mentions that notify **everyone**: @channel or @here in Slack, @team or @channel in Teams, @all in Google Chat. These interrupt every member, often on their phones. Save them for things everyone needs to know soon: “The hall is closed tomorrow, don’t come in.”",
-      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the rota. ✅\n\nTomás: @Mei the van insurance renewal is due 1 Dec. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true}
+      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due 1 Dec. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true}
     ]},
     {h:"Messages that work across time zones", body:[
       "Chat feels instant, but much teamwork happens in [[async-communication|asynchronous communication]]. People read and reply when they can, not at the same moment. That’s normal when people work different hours, live in different time zones, have caring responsibilities, or are simply concentrating.",
@@ -788,7 +788,7 @@ ICA.addUnit({
       {table:[
         ["Hard to answer later","Easy to answer later"],
         ["Hi Mei, are you there?","Hi Mei, can you check the price in row 12 of the order sheet (link)? I need to place the order by 15:00 UTC Thursday. If it’s right, a 👍 is enough."],
-        ["Quick question about the thing","Question about the December rota: can volunteers swap shifts themselves, or must they ask you first?"]
+        ["Quick question about the thing","Question about the December schedule: can volunteers swap shifts themselves, or must they ask you first?"]
       ]},
       "Many tools can **schedule a message** to arrive at a better time for the reader, for example during their morning rather than at midnight. If you work late, scheduling is a kind way to avoid sending a notification into someone’s evening."
     ]},
@@ -814,7 +814,7 @@ ICA.addUnit({
     ]},
     {h:"Agree how your team communicates", body:[
       "Most chat frustration comes from unspoken expectations: one person expects replies within minutes, another checks twice a day. A short written agreement, made together and kept in a shared document, prevents a lot of it.",
-      {ex:"How our volunteer team communicates\n· Chat (#volunteers): quick questions and updates. Reply within a day.\n· Email: anything for funders, partners or the public.\n· Shared drive: rotas, minutes, policies. The latest version lives there, not in chat.\n· Monthly call: decisions and planning, with an agenda.\n· Urgent on the day (closures, safety): phone the coordinator.\n· Quiet hours: no reply expected 20:00–08:00 or on weekends unless it’s urgent.", label:"A team communication agreement", mono:true},
+      {ex:"How our volunteer team communicates\n· Chat (#volunteers): quick questions and updates. Reply within a day.\n· Email: anything for funders, partners or the public.\n· Shared drive: schedules, minutes, policies. The latest version lives there, not in chat.\n· Monthly call: decisions and planning, with an agenda.\n· Urgent on the day (closures, safety): phone the coordinator.\n· Quiet hours: no reply expected 20:00–08:00 or on weekends unless it’s urgent.", label:"A team communication agreement", mono:true},
       {h:"Common misconceptions"},
       {list:[
         "**“Chat is private.”** In work and school accounts, administrators can usually access and export messages, and anyone in a channel can screenshot them.",
@@ -829,7 +829,7 @@ ICA.addUnit({
       {t:"“Is the community hall unlocked yet?” to a teammate who’s already there", b:0, why:"A quick question inside the team that needs a quick answer: chat."},
       {t:"A formal complaint to the company that delivered the wrong furniture", b:1, why:"External, formal and you need a record: email."},
       {t:"Talking through a disagreement about how to spend a grant", b:2, why:"Disagreement and discussion go better live, where tone and questions can be handled."},
-      {t:"The volunteer rota that changes every month", b:3, why:"Something many people use and update: one shared document that is always current."},
+      {t:"The volunteer schedule that changes every month", b:3, why:"Something many people use and update: one shared document that is always current."},
       {t:"Telling the team you’re running five minutes late", b:0, why:"A short update with no reply needed: chat."},
       {t:"Meeting notes with decisions and actions", b:3, why:"Decisions should live where everyone can find them later, not in a scrolling chat."}
     ]},
@@ -872,7 +872,7 @@ ICA.addUnit({
       {t:"Leave the team channel", why:"She would miss important information. Notification settings solve the problem without cutting her off."},
       {t:"Ask everyone to stop using chat", why:"Chat is useful for quick questions; the issue is notifications and expectations, not the tool."}
     ]},
-      {id:"t1u11-l5-x8", type:"explain", q:"A volunteer team agrees a new Saturday rota in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried in the scroll, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared rota document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost in the scroll (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it lives"]}
+      {id:"t1u11-l5-x8", type:"explain", q:"A volunteer team agrees a new Saturday schedule in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried in the scroll, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared schedule document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost in the scroll (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it lives"]}
    ],
    apply:{intro:"Use the chat tool your team, class or group actually uses. If you don’t use one yet, try these in a free Slack workspace, Microsoft Teams (free), Google Chat (in Gmail), or the group settings of a messaging app.", tasks:[
      {t:"Set your status, and a time for it to clear", how:["**Microsoft Teams:** select your profile picture (top right), then your current status. Choose a status, or select **Duration** to set one that resets at a time you choose.","**Slack:** click your profile picture, then **Update your status**; choose an emoji, a message and when to clear it.","**Google Chat (in Gmail):** at the top right, open the menu next to your status and choose **Automatic**, **Do not disturb** or **Set as away**.","Add your time zone and working hours to your profile if the tool allows it."]},
@@ -887,10 +887,10 @@ ICA.addUnit({
   ],
   checkpoint:["t1u11-q02","t1u11-q05","t1u11-q08","t1u11-q12","t1u11-q15","t1u11-q20","t1u11-q22","t1u11-q25","t1u11-q30","t1u11-q33","t1u11-q39","t1u11-q43"],
   cpBank:[
-    {id:"t1u11-cp01", lesson:"t1u11-l1", level:1, q:"Gaby emails her landlord to ask for a broken heater to be fixed. She wants her flatmate to see the email, but the flatmate doesn’t need to do anything. Where should the flatmate go?", options:[
+    {id:"t1u11-cp01", lesson:"t1u11-l1", level:1, q:"Gaby emails her landlord to ask for a broken heater to be fixed. She wants her roommate to see the email, but the roommate doesn’t need to do anything. Where should the roommate go?", options:[
       {t:"Cc", ok:true, why:"Cc is for people who should be kept informed but don’t need to act. Everyone can see who was copied."},
       {t:"To", why:"To is for the people who must read and act, here the landlord."},
-      {t:"Bcc", why:"Bcc hides the address from others. There’s no reason to hide the flatmate from the landlord."},
+      {t:"Bcc", why:"Bcc hides the address from others. There’s no reason to hide the roommate from the landlord."},
       {t:"In a separate forwarded email later", why:"Forwarding later adds work and can split the conversation. Cc keeps her informed from the start."}
     ]},
     {id:"t1u11-cp02", lesson:"t1u11-l2", level:1, q:"Kemal gets an email confirming that his rent deposit was paid. Nothing more needs doing, but he may need it next year. What should he do with it?", options:[
@@ -930,7 +930,7 @@ ICA.addUnit({
       {t:"Send separate emails, each with one clear ask and a deadline", ok:true, why:"With several unrelated asks, people often answer the easiest one. One ask per email is easier to answer and file."}
     ]},
     {id:"t1u11-cp08", lesson:"t1u11-l5", level:2, q:"Volunteers keep sending the coordinator direct messages asking the same question: can they swap shifts themselves? What is the best way to answer?", options:[
-      {t:"Answer once in the channel and add the rule to the shared rota", ok:true, why:"Channels make answers findable for everyone, and the shared document is where rules that people need to keep belong."},
+      {t:"Answer once in the channel and add the rule to the shared schedule", ok:true, why:"Channels make answers findable for everyone, and the shared document is where rules that people need to keep belong."},
       {t:"Keep answering each direct message privately", why:"Private answers can’t be found by others, so the same question keeps coming."},
       {t:"Post the answer with @everyone every morning so nobody misses it", why:"Repeated @everyone pings make people mute the channel and miss important messages."},
       {t:"Ask volunteers to email instead of using chat", why:"Changing tools doesn’t make the answer findable. Put it where everyone can see it."}
@@ -966,7 +966,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Busy people skim. Most emails that go unanswered weren’t ignored on purpose: the reader couldn’t tell what was needed.",
-      {list:["**Subject line:** say the topic and the action. “Rota for 14 Nov: can you cover?” beats “Hi”.","**One ask per email**, with a deadline: “Could you confirm by Wednesday 11 November?”","**Short structure:** greeting, why you’re writing, the context they need, the ask, your name.","**Dates nobody can misread:** “Thursday 12 November”, not 11/12."]},
+      {list:["**Subject line:** say the topic and the action. “Schedule for 14 Nov: can you cover?” beats “Hi”.","**One ask per email**, with a deadline: “Could you confirm by Wednesday 11 November?”","**Short structure:** greeting, why you’re writing, the context they need, the ask, your name.","**Dates nobody can misread:** “Thursday 12 November”, not 11/12."]},
       "Before sending, check the recipients, the attachment and the tone. Many email apps have **Undo Send**, which holds an email for a few seconds so you can stop it.",
       {key:"Put what you need, and by when, where the reader will see it first: the subject and the first line."}
      ],
@@ -1119,7 +1119,7 @@ ICA.addUnit({
       "Thunderbird’s calendar (built in since Thunderbird 38): New Event → **Invite Attendees** → check **Notify attendees**. Apple Calendar: open the event → **Add Invitees**.",
       "**Recurring events:** responding or editing asks whether the change applies to this event or all events. **Free/busy** sharing lets colleagues see when you’re busy without seeing details; mark private events as private.",
       "End meetings with **decisions and actions** (who, what, by when) and share brief notes.",
-      {ex:"Title: Food bank volunteers: December rota (30 min)\nPurpose: agree the December rota and Saturday leads\n1. Changes since November (5 min)\n2. Saturday leads (15 min)\n3. Holiday hours: decision (10 min)\nBefore: add your availability to the rota sheet", label:"An agenda inside an invitation", mono:true}
+      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree the December schedule and Saturday leads\n1. Changes since November (5 min)\n2. Saturday leads (15 min)\n3. Holiday hours: decision (10 min)\nBefore: add your availability to the schedule sheet", label:"An agenda inside an invitation", mono:true}
      ],
      pro:[
       "Calendars store events with a time zone (internally in UTC) and display them in each viewer’s zone, so the organizer’s zone setting matters: an event created in the wrong zone shows at the wrong time for everyone. Google notes that events far in the past or future may not reflect daylight-saving rule changes. See {{time-zones}}.",
@@ -1225,7 +1225,7 @@ ICA.addUnit({
      starter:[
       "Team chat tools, such as Microsoft Teams, Slack, Google Chat and Zoom’s team chat, are for quick questions and updates inside a group.",
       {list:["**Channels** (Google Chat: spaces) are shared rooms for a topic or group, with a history new people can read.","**Direct messages** are for one person or a small private group.","**Threads** keep replies to one message together.","**@mentions** notify a specific person. @channel or @everyone notifies everybody: use it rarely.","**Status** (Available, Busy, Do not disturb…) hints whether you’ll reply soon."]},
-      "Small informal groups often use Signal or WhatsApp instead; they’re simpler but have no channels, and in some apps (WhatsApp groups, at the time of writing) other members can see your phone number.",
+      "Small informal groups often use Signal or WhatsApp instead; they’re simpler but have no channels, and in some apps (WhatsApp groups, at the time of writing) other members can see your phone number. WhatsApp announced usernames in June 2026 and said it would roll them out gradually (**Settings → Account → Username**); once yours is turned on, people you message for the first time no longer see your number.",
       {key:"Put work talk in the right channel, reply in threads, and mention only the people who need to act."}
      ],
      builder:[
@@ -1237,7 +1237,7 @@ ICA.addUnit({
      ],
      pro:[
       "Chat in organizational accounts is a business record. Administrators can typically retain, search and export messages for legal or compliance reasons, and OpenStax reminds readers that communication on company equipment may be recorded and accessed by the organization. Treat channels as semi-public: no passwords, health information or performance issues.",
-      "Information architecture matters as teams grow: name channels consistently (`#proj-garden`, `#team-volunteers`, `#announce-…`), make announcement channels post-only for most members, archive dead channels, and pin key links (the team agreement, the rota). Default to public channels over private ones so knowledge stays discoverable, except where confidentiality requires otherwise.",
+      "Information architecture matters as teams grow: name channels consistently (`#proj-garden`, `#team-volunteers`, `#announce-…`), make announcement channels post-only for most members, archive dead channels, and pin key links (the team agreement, the schedule). Default to public channels over private ones so knowledge stays discoverable, except where confidentiality requires otherwise.",
       "Mentions are the main interrupt mechanism. Broadcast mentions in large channels cost many people’s attention; many organizations restrict who may use them. Encourage emoji reactions as lightweight acknowledgment instead of “thanks” replies.",
       "Consumer messengers for groups carry different privacy trade-offs: phone-number visibility, cloud backups of chats outside end-to-end encryption in some configurations, and admin powers. Signal hides your number by default from people who don’t already have it saved, and offers optional usernames for making contact. Before creating a group on a consumer messenger, ask whether members are comfortable sharing their numbers with each other.",
       {tip:"When a chat discussion reaches a decision, write it in the shared document or plan, and post a link back in the thread."}
@@ -1515,10 +1515,10 @@ ICA.addUnit({
      {t:"`Document (2).docx`", why:"The default name tells nobody what’s inside."},
      {t:"`minutes_Kenji-version.docx`", why:"A personal version creates the multiple-copies problem shared editing avoids."}
    ]},
-   {id:"t1u11-q33", lesson:"t1u11-l4", level:3, q:"Someone accidentally overwrote a shared rota an hour ago, and others have added good changes since. What should Mei do?", options:[
+   {id:"t1u11-q33", lesson:"t1u11-l4", level:3, q:"Someone accidentally overwrote a shared schedule an hour ago, and others have added good changes since. What should Mei do?", options:[
      {t:"Use version history to copy back only the lost part", ok:true, why:"Find the version from before the mistake and copy back only the lost part. That keeps the good changes made since; restoring the whole old version would undo them."},
      {t:"Restore the version from yesterday without telling anyone", why:"That throws away everyone’s good changes since then, and surprises collaborators."},
-     {t:"Retype the rota from memory", why:"Slow and error-prone when the old version is still in the history."},
+     {t:"Retype the schedule from memory", why:"Slow and error-prone when the old version is still in the history."},
      {t:"Delete the file and start again", why:"That loses everything, including the history that could fix it."}
    ]},
    {id:"t1u11-q34", lesson:"t1u11-l4", level:1, q:"Why isn’t version history a backup?", options:[
@@ -1584,7 +1584,7 @@ ICA.addUnit({
    ]},
    {id:"t1u11-q44", lesson:"t1u11-l5", level:2, q:"Why should work chat be written as if others might read it later?", options:[
      {t:"Work messages are records that can be searched or exported", ok:true, why:"In work and school accounts, organizations can usually access and export messages. Anyone in a channel can also screenshot them."},
-     {t:"Chat messages are often printed out and posted on noticeboards", why:"Not usually; the point is that they’re stored and shareable."},
+     {t:"Chat messages are often printed out and posted on bulletin boards", why:"Not usually; the point is that they’re stored and shareable."},
      {t:"Chat messages disappear after a minute", why:"Most work chat is stored, often for a long time."},
      {t:"Only managers can read chat", why:"Everyone in a channel can read it, and administrators may have access to more."}
    ]},

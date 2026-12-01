@@ -162,13 +162,13 @@ ICA.addUnit({
    ],
    apply:{intro:"Set yourself up to troubleshoot calmly: a log to write in, the device details helpers always ask for, and quick ways to capture evidence.", tasks:[
      {t:"Find your device’s exact model and system version", how:{
-       win:["Open **Start → Settings → System → About**.","Note the **Device name**, the **Edition** and **Version** under Windows specifications, and the processor and installed RAM.","Optional: open **Start**, type “reliability”, and open **View reliability history**. Look at the timeline of recent crashes and updates."],
+       win:["These steps are for Windows 11. On Windows 10 the menus in this unit have other names. Use the search box in Settings and type the word in bold (such as Recovery, Microphone or Startup). Windows 10 no longer gets free security updates. Open **Start → Settings → System → About**.","Note the **Device name**, the **Edition** and **Version** under Windows specifications, and the processor and installed RAM.","Optional: open **Start**, type “reliability”, and open **View reliability history**. Look at the timeline of recent crashes and updates."],
        mac:["Choose **Apple menu → About This Mac**.","Note the model name, the chip or processor, and the macOS version number.","Optional: for more detail, click **More Info**."],
        chromeos:["Open **Settings → About ChromeOS**.","Note the ChromeOS version. Select **Additional details** for the model and update channel.","Optional: search your apps for **Diagnostics**, which tests battery, CPU and memory."],
        phone:["iPhone: **Settings → General → About** shows the model name and iOS version.","Android: **Settings → About phone** shows the model and the Android version (sometimes under **Software information**). Menu names vary by maker."]
      }},
      {t:"Practice capturing evidence", how:{
-       win:["Screenshot: press [[kbd:Win]] + [[kbd:Shift]] + [[kbd:S]] and drag over the area.","Screen recording: open the **Snipping Tool** app and switch it to video recording mode."],
+       win:["These steps are for Windows 11. Screenshot: press [[kbd:Win]] + [[kbd:Shift]] + [[kbd:S]] and drag over the area.","Screen recording: open the **Snipping Tool** app and switch it to video recording mode."],
        mac:["Press [[kbd:Shift]] + [[kbd:Cmd]] + [[kbd:5]]. The toolbar lets you take a screenshot or record the screen."],
        chromeos:["Press [[kbd:Ctrl]] + Show windows key for a full screenshot.","For more options, including screen recording, press [[kbd:Shift]] + [[kbd:Ctrl]] + Show windows key."],
        phone:["iPhone: press the side button and volume up together for a screenshot (on iPhones with a Home button, press the side or top button and the Home button). For a screen recording, add **Screen Recording** to Control Center and tap it.","Android: press power and volume down together for a screenshot. Many phones have a **Screen record** tile in Quick Settings (Android 11 and later); names vary by maker."]
@@ -261,7 +261,7 @@ ICA.addUnit({
       {list:[
         "**Windows 11:** **Settings → Network & internet → Advanced network settings → Network reset → Reset now**. For a guided check first, Microsoft recommends the network troubleshooter in the **Get Help** app.",
         "**iPhone:** **Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings**.",
-        "**Android:** usually **Settings → System → Reset options → Reset Wi-Fi, mobile & Bluetooth** (names vary by maker).",
+        "**Android:** usually **Settings → System → Reset options**. Newer Pixel phones split this into **Reset Mobile Network Settings** and **Reset Bluetooth & Wi-Fi**; older phones show one item, **Reset Wi-Fi, mobile & Bluetooth**. On Samsung phones try **General management → Reset → Reset network settings**. Names vary by maker.",
         "**Mac and Chromebook:** remove the network from the list of known networks in Wi-Fi settings, then join it again."
       ]},
       {ex:"Sione’s whole household lost internet. Two phones and a laptop all show “connected, no internet” (so the devices and the Wi-Fi link are fine; scope: everything). He power-cycles the modem and router in Microsoft’s order. Still nothing. On mobile data he opens his provider’s status page: a fault is listed in his area, with an estimated fix time. He stops changing settings, notes the time, and uses his phone as a [[hotspot]] for an urgent email.", label:"Worked example: following the tree"}
@@ -320,19 +320,19 @@ ICA.addUnit({
       {t:"Check the power cable, adapter and outlet", ok:true, why:"He should swap in ones that work, then press and hold the power button for about 10 seconds. These are Apple’s first steps for a Mac that doesn’t turn on, and they test the cheapest, most likely causes. Unplugging accessories is the next step."},
       {t:"Start the Mac in safe mode", why:"Safe mode needs the Mac to start. With no power or response at all, he must check power first."},
       {t:"Erase the Mac and reinstall macOS from the start", why:"Drastic and impossible without power anyway. Nothing yet suggests a software problem."},
-      {t:"Buy a new Mac", why:"Most “won’t turn on” problems have cheap causes. Test those first, and get it checked by a repairer before replacing it."}
+      {t:"Buy a new Mac", why:"Most “won’t turn on” problems have cheap causes. Test those first, and get it checked by a repair shop before replacing it."}
     ]},
       {id:"t1u7-l2-x8", type:"explain", q:"Explain what safe mode does, and what it tells you if a problem disappears in safe mode compared with if it stays.", size:"2–3 sentences", hint:"Think of a restaurant opening with only the core kitchen staff.", model:"Safe mode starts the system with only its essential parts. It leaves out extras such as startup apps, extra drivers and extensions, like a restaurant opening with only the core kitchen staff. If the problem disappears in safe mode, something extra that loads at startup is the likely cause, so that is where to look next. If the problem stays even in safe mode, the extras are probably innocent. The cause is more likely the core system or the hardware.", points:["Says safe mode loads only the essential parts", "Says a problem that disappears points to something extra that loads at startup", "Says a problem that stays points to the core system or hardware"]}
    ],
    apply:{intro:"Get familiar with these tools while everything works, so you aren’t learning them in a panic. You don’t need to restart into safe mode unless you want to.", tasks:[
      {t:"Review your startup apps", how:{
-       win:["Open **Start → Settings → Apps → Startup** (or open Task Manager with [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] and choose **Startup apps**).","Look at each app set to **On**. Turn off any you don’t need the moment you sign in. This doesn’t uninstall them.","Leave security software and anything you don’t recognize alone. Look up unfamiliar names on official sites first."],
+       win:["These steps are for Windows 11. Open **Start → Settings → Apps → Startup** (or open Task Manager with [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] and choose **Startup apps**).","Look at each app set to **On**. Turn off any you don’t need the moment you sign in. This doesn’t uninstall them.","Leave security software and anything you don’t recognize alone. Look up unfamiliar names on official sites first."],
        mac:["Open **Apple menu → System Settings → General → Login Items & Extensions**.","Under the list of items that open at login, select any you don’t need and click the **Remove** button. This only stops them opening automatically."],
        chromeos:["Chromebooks start few apps automatically. Instead, open Chrome’s **⋮ menu → Extensions → Manage Extensions** and turn off any extensions you don’t use."],
        phone:["Phones manage startup themselves. Instead, check **Settings → Battery** (iPhone and Android) for apps using a lot of battery in the background, and consider removing ones you don’t use."]
      }},
      {t:"Find your way to safe mode or recovery (without using it)", how:{
-       win:["Open **Settings → System → Recovery** and find **Advanced startup**. Don’t press Restart now unless you’ve saved your work.","Find your BitLocker recovery key if your device is encrypted: Microsoft accounts usually store it online. Note where it is."],
+       win:["These steps are for Windows 11. Open **Settings → System → Recovery** (Windows 10: **Settings → Update & Security → Recovery**) and find **Advanced startup**. Don’t press Restart now unless you’ve saved your work.","Find your BitLocker recovery key if your device is encrypted: Microsoft accounts usually store it online. Note where it is."],
        mac:["Choose **Apple menu → About This Mac** and note whether it lists a **Chip** (Apple silicon) or a **Processor** (Intel). Write down the matching safe-mode steps from this lesson."],
        chromeos:["Write down the hard reset steps: turn off, hold Refresh, tap Power. Note that it can delete some Downloads files."],
        phone:["iPhone: practice the force-restart sequence only if your phone is backed up; otherwise just note the steps.","Android: search your phone maker’s support site for “safe mode” plus your model, and note the steps."]
@@ -346,7 +346,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"t1u7-l3", title:"Apps and files misbehaving", minutes:55,
-   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit straight away","Wait a minute: it may just be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow network drive, and it can come back with your work intact. Force quitting loses anything unsaved, so it comes next, not first. This lesson gives you a ladder of fixes, from gentlest to most drastic."},
+   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit right away","Wait a minute: it may just be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow network drive, and it can come back with your work intact. Force quitting loses anything unsaved, so it comes next, not first. This lesson gives you a ladder of fixes, from gentlest to most drastic."},
    goals:[
      "Tell a crash from a freeze, and force an app to quit on each kind of device",
      "Choose between repairing, resetting, offloading and reinstalling an app, knowing what each one deletes",
@@ -496,20 +496,20 @@ ICA.addUnit({
     {id:"t1u7-l3-x7", type:"mcq", q:"Hana edited a document on her laptop and on her tablet while both were offline. Now her cloud folder has `plan.docx` and `plan (Hana’s tablet).docx`. What happened, and what should she do?", options:[
       {t:"A sync conflict: she should merge the two copies into one", ok:true, why:"The service couldn’t know which edits to keep, so it saved both rather than lose either. Opening both, combining the changes into one file, then deleting the extra copy keeps all her work."},
       {t:"Malware has copied her files", why:"A second copy named after one of her devices is the classic sign of a sync conflict, not malware."},
-      {t:"Delete the tablet copy straight away, since it’s a duplicate", why:"That would throw away the edits she made on the tablet. Check both copies first."},
+      {t:"Delete the tablet copy right away, since it’s a duplicate", why:"That would throw away the edits she made on the tablet. Check both copies first."},
       {t:"Her cloud storage is full", why:"A full quota stops uploads; it doesn’t create a named duplicate. This is a conflict between two edited versions."}
     ]},
       {id:"t1u7-l3-x8", type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which rungs of the ladder of fixes delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app work like a ladder. The higher rungs (resetting, clearing storage, reinstalling) fix more problems, but they delete more of the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored locally, and try gentler rungs, such as updating the app or Repair, before climbing to a reinstall.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only locally may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
    ],
    apply:{intro:"Find the repair tools before you need them. Look, but don’t press reset or clear storage unless you’ve checked what you’d lose.", tasks:[
      {t:"Find the repair and reset options for one app", how:{
-       win:["Open **Start → Settings → Apps → Installed apps**.","Find an app from the Microsoft Store (such as Calculator or Photos), select **⋯ → Advanced options**.","Note the **Repair** and **Reset** buttons and what Windows says each one does. Close without pressing them."],
+       win:["These steps are for Windows 11. Open **Start → Settings → Apps → Installed apps** (Windows 10: **Settings → Apps → Apps & features**).","Find an app from the Microsoft Store (such as Calculator or Photos), select **⋯ → Advanced options**.","Note the **Repair** and **Reset** buttons and what Windows says each one does. Close without pressing them."],
        mac:["Open **Finder → Applications**. Note which apps came from the App Store (you can reinstall them from your App Store purchases) and which from a developer’s site.","For a stuck app, practice the Force Quit window: [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]], then close it without quitting anything."],
        chromeos:["Open **Settings → Apps → Manage your apps**, pick an app and see its options (some Android apps on Chromebooks show **More settings and permissions**, with storage controls)."],
        phone:["iPhone: open **Settings → General → iPhone Storage**, tap an app, and note **Offload App** (keeps data) and **Delete App** (removes data). Don’t tap either now.","Android: open **Settings → Apps**, pick an app, tap **Storage & cache** (names vary), and note **Clear cache** and **Clear storage**."]
      }},
      {t:"Set a default app for one file type", how:{
-       win:["Open **Settings → Apps → Default apps**.","Type `.pdf` in the search box and see which app opens PDFs. Change it if you prefer another."],
+       win:["These steps are for Windows 11. Open **Settings → Apps → Default apps**.","Type `.pdf` in the search box and see which app opens PDFs. Change it if you prefer another."],
        mac:["Select any PDF in Finder and choose **File → Get Info**.","Under **Open with**, note the app. Change it and click **Change All** if you want a different default."],
        chromeos:["In the Files app, right-click a PDF, choose **Open with → Change default**, and see the options."],
        phone:["iPhone: open **Settings → Apps → Default Apps** and look at the categories you can change.","Android: open **Settings → Apps → Default apps** (names vary) and see which browser and other defaults are set."]
@@ -556,7 +556,7 @@ ICA.addUnit({
         ["It shows as paired but won’t connect","The stored pairing record is broken","**Remove** or **forget** it, then pair again from scratch"]
       ]},
       "To remove a device: on Windows, **Settings → Bluetooth & devices → Devices**, then the device’s **More options → Remove device**. On a Mac, **System Settings → Bluetooth**, then the info button next to the device and **Forget This Device**. On an iPhone, **Settings → Bluetooth**, the info button, **Forget This Device**. On Android, **Settings → Connected devices** (names vary), the settings icon next to the device, then **Forget** or **Unpair**.",
-      {tip:"Apple notes that when you forget an accessory on one Apple device, it’s unpaired on all your devices signed in to the same Apple Account. Re-pair it on the one you want to use."},
+      {tip:"AirPods are different from most accessories. Apple notes that when you forget AirPods on an iPhone or iPad, they are removed from all your devices signed in to the same Apple Account. Pair them again on the one you want to use. Most other Bluetooth accessories are paired with each device separately."},
       "Also check the basics: Bluetooth switched on, airplane mode off, and on Windows laptops any physical wireless switch. If Bluetooth itself is missing or grayed out on Windows, the Bluetooth adapter’s [[driver]] may need updating (see the last section)."
     ]},
     {h:"Microphone and camera in video calls", body:[
@@ -672,13 +672,13 @@ ICA.addUnit({
    ],
    apply:{intro:"Check your call setup and your accessories while nothing is urgent.", tasks:[
      {t:"Check microphone and camera permissions, then test", how:{
-       win:["Open **Settings → Privacy & security → Microphone**. Check the three switches and which apps are allowed. Then do the same for **Camera**.","Open **Settings → System → Sound**. Under **Input**, choose your microphone, select it and run the microphone test."],
+       win:["These steps are for Windows 11. Open **Settings → Privacy & security → Microphone** (Windows 10: **Settings → Privacy → Microphone**). Check the three switches and which apps are allowed. Then do the same for **Camera**.","Open **Settings → System → Sound**. Under **Input**, choose your microphone, select it and run the microphone test."],
        mac:["Open **System Settings → Privacy & Security → Microphone** and check which apps are allowed. Then **Camera**.","Open **System Settings → Sound → Input**, pick your microphone and watch the input level as you speak."],
        chromeos:["Open Settings and search for “microphone” to check device access.","In Chrome, visit a site you use for calls, select the site information icon at the left of the address bar, and check **Microphone** and **Camera**."],
        phone:["iPhone: **Settings → Privacy & Security → Microphone**, then **Camera**: check the call apps you use.","Android: **Settings → Apps →** a call app **→ Permissions**. Swipe down twice to check the **Microphone access** and **Camera access** tiles (Android 12 and later; not on every phone)."]
      }},
      {t:"Tidy your Bluetooth device list", how:{
-       win:["Open **Settings → Bluetooth & devices → Devices**. Remove any device you no longer own or use (**More options → Remove device**)."],
+       win:["These steps are for Windows 11. Open **Settings → Bluetooth & devices → Devices** (Windows 10: **Settings → Devices → Bluetooth & other devices**). Remove any device you no longer own or use (**More options → Remove device**)."],
        mac:["Open **System Settings → Bluetooth**. For devices you no longer use, click the info button and **Forget This Device**."],
        chromeos:["Open **Settings → Bluetooth** and remove devices you no longer use."],
        phone:["iPhone: **Settings → Bluetooth**, info button, **Forget This Device**.","Android: **Settings → Connected devices** (names vary), settings icon next to a device, **Forget** or **Unpair**."]
@@ -695,7 +695,7 @@ ICA.addUnit({
    hook:{q:"An AI chatbot gives you confident, step-by-step instructions for fixing an error on your laptop. What’s the sensible next step?", options:["Follow them exactly: it sounds sure","Check them against the maker’s official help before acting","Ignore them: chatbots are never useful","Ask again until two answers match, then follow them"], answer:1, reveal:"**Check them against official help first.** Chatbots can be handy for explaining an error in plain words or suggesting theories to test. But they can be confidently wrong about menu names and steps, especially for new versions. This lesson shows how to search like a technician, judge the advice you find and ask for help well."},
    goals:[
      "Search error messages effectively and judge forum answers and help pages",
-     "Write a help request that someone can act on straight away",
+     "Write a help request that someone can act on right away",
      "Know what support staff will ask, and when remote access is safe",
      "Recognize tech-support scams using official warnings, and know what to do if you’ve been caught",
      "Back up before a repair, use warranties and legal rights, and treat a factory reset as the last resort"
@@ -775,13 +775,13 @@ ICA.addUnit({
       {table:[
         ["If you already…","Do this"],
         ["Let them connect to your device","Disconnect from the internet. Uninstall any remote-access app they had you install. Run a full security scan. Then change important passwords from another, trusted device"],
-        ["Gave a password","Change it straight away, and anywhere you reused it (FTC advice); turn on two-step verification"],
+        ["Gave a password","Change it right away, and anywhere you reused it (FTC advice); turn on two-step verification"],
         ["Paid, or gave card or bank details","Contact your bank or card company immediately, using the number on your card or in its app"],
         ["Any of these","Report it. In the US, use ReportFraud.ftc.gov. For Microsoft impersonation, use microsoft.com/reportascam. Elsewhere, use your country’s official fraud reporting service (Unit 3: {{incident-response}})."]
       ]}
     ]},
     {h:"Repairs, warranties and the last resort", body:[
-      "Before anyone repairs your device, including you, **back up** your files and check the backup opens ({{backup}}, {{restore-test}}). Repairs can end with a wiped or replaced drive. Also remove the device from accounts or security features only if the repairer asks you to, and follow their instructions.",
+      "Before anyone repairs your device, including you, **back up** your files and check the backup opens ({{backup}}, {{restore-test}}). Repairs can end with a wiped or replaced drive. Also remove the device from accounts or security features only if the repair shop asks you to, and follow their instructions.",
       "A [[warranty]] is a promise to fix faulty goods. Know which kinds you have:",
       {list:[
         "**The maker’s warranty:** check your coverage on the maker’s official support site, usually with the serial number.",
@@ -857,13 +857,13 @@ ICA.addUnit({
       {t:"A pop-up tells you to call a number, and the person who answers asks to connect", why:"Real security pop-ups never ask you to call a number, so whoever answered is part of the scam."},
       {t:"A “refund department” calls to return money you didn’t know you were owed and needs to connect to process it", why:"This is the refund scam pattern described by the FTC and nidirect: the goal is access to your bank account."}
     ]},
-      {id:"t1u7-l5-x9", type:"explain", q:"Explain why a help request that says only “My laptop is broken, please help!” gets a slow answer. What does a request that someone can act on straight away contain (and leave out)?", hint:"The helper can’t see your screen. What would they have to ask you first?", model:"The person reading can’t see your screen. A vague request forces them to ask question after question before they can even start, which slows everything down. A good request gives them what they need in an order they can scan. It has a one-line summary naming the device and problem. It gives the model, operating system and versions. It says what you did, expected and saw. It includes the exact error message, with a screenshot. It says when the problem started and what changed. It lists what you’ve already tried, and what you need. It never includes passwords or one-time codes.", points:["Says the helper can’t see your screen, so vague requests need many follow-up questions", "Includes the device and system version and the exact error message", "Includes what changed and what you’ve already tried", "Says never to include passwords or codes"]}
+      {id:"t1u7-l5-x9", type:"explain", q:"Explain why a help request that says only “My laptop is broken, please help!” gets a slow answer. What does a request that someone can act on right away contain (and leave out)?", hint:"The helper can’t see your screen. What would they have to ask you first?", model:"The person reading can’t see your screen. A vague request forces them to ask question after question before they can even start, which slows everything down. A good request gives them what they need in an order they can scan. It has a one-line summary naming the device and problem. It gives the model, operating system and versions. It says what you did, expected and saw. It includes the exact error message, with a screenshot. It says when the problem started and what changed. It lists what you’ve already tried, and what you need. It never includes passwords or one-time codes.", points:["Says the helper can’t see your screen, so vague requests need many follow-up questions", "Includes the device and system version and the exact error message", "Includes what changed and what you’ve already tried", "Says never to include passwords or codes"]}
    ],
    apply:{intro:"Prepare your help kit now: a request you could send, your warranty details, and a plan for the worst case.", tasks:[
-     {t:"Write a help request for a real or imagined problem", write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need", how:["Pick a problem from your troubleshooting log, or a recent annoyance.","Fill in the seven parts in the box. Remove personal details you wouldn’t want a stranger to see.","Read it as if you were the helper: could you start testing straight away?"]},
+     {t:"Write a help request for a real or imagined problem", write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need", how:["Pick a problem from your troubleshooting log, or a recent annoyance.","Fill in the seven parts in the box. Remove personal details you wouldn’t want a stranger to see.","Read it as if you were the helper: could you start testing right away?"]},
      {t:"Find your official support routes and warranty", how:["Find your device maker’s official support site and save it as a bookmark. Type the address yourself, or use the link in the device’s own settings or support app.","Find your device’s serial number. On Windows, it is often on a label or in the maker’s support app. On a Mac, use **Apple menu → About This Mac**. On phones, use **Settings → General → About** on iPhone, or **Settings → About phone** on Android.","Check the warranty status on the maker’s site and write the end date in your log.","Note your country’s official consumer rights or fraud reporting service."]},
      {t:"Make a factory-reset readiness check (don’t reset)", how:{
-       win:["Find **Settings → System → Recovery → Reset PC** but don’t press it.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is."],
+       win:["These steps are for Windows 11. Find **Settings → System → Recovery → Reset PC** (Windows 10: **Settings → Update & Security → Recovery → Reset this PC**) but don’t press it.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is."],
        mac:["Find **System Settings → General → Transfer or Reset** but don’t erase.","Check Time Machine or your cloud backup is recent, and that you know your Apple Account password."],
        chromeos:["Check your important files are in Google Drive, not only in Downloads.","Note the Powerwash steps from this lesson in your log."],
        phone:["iPhone: check **Settings → [your name] → iCloud → iCloud Backup** shows a recent backup, and that you know your Apple Account password.","Android: check your backup in **Settings → System → Backup** (or Google settings; names vary), and that you know your Google Account password."]
@@ -885,7 +885,7 @@ ICA.addUnit({
     ]},
     {id:"t1u7-cp02", lesson:"t1u7-l3", level:1, q:"Ama’s drawing app is still on screen, but a spinning wheel appears and clicks do nothing. What is this, and what should she do first?", options:[
       {t:"A freeze; wait a minute before forcing it to quit", ok:true, why:"The app stays on screen but stops responding, so it’s a freeze. It may be busy saving, and waiting can keep her work."},
-      {t:"A crash; uninstall and reinstall the app straight away", why:"A crash is when the app closes by itself. Hers is still open, and reinstalling is a drastic step."},
+      {t:"A crash; uninstall and reinstall the app right away", why:"A crash is when the app closes by itself. Hers is still open, and reinstalling is a drastic step."},
       {t:"A freeze; factory reset the device", why:"A factory reset erases everything and is the last resort. Waiting, then force quitting, comes first."},
       {t:"A crash; force quit immediately", why:"This isn’t a crash, because the app is still on screen. Waiting a minute first may save her drawing."}
     ]},
@@ -939,7 +939,7 @@ ICA.addUnit({
     ]},
     {id:"t1u7-cp11", lesson:"t1u7-l2", level:3, q:"Since last night’s update, Sven’s Windows laptop crashes a few minutes after every sign-in. The crashes also happen in Safe Mode. Which next step fits best?", options:[
       {t:"Turn off startup apps one by one", why:"Safe Mode already loads without them, and the crashes continue. So startup apps are unlikely to be the cause."},
-      {t:"Choose **Reset this PC → Remove everything** straight away", why:"A full reset is the last resort. A gentler option targets the likely cause first."},
+      {t:"Choose **Reset this PC → Remove everything** right away", why:"A full reset is the last resort. A gentler option targets the likely cause first."},
       {t:"Use the recovery environment’s **Uninstall updates**", ok:true, why:"The timing points to the update, and Safe Mode rules out startup extras. Uninstalling updates is the recovery option made for this."},
       {t:"Buy a new laptop, because the hardware must have failed overnight", why:"The problem began exactly when the update installed, so the update is a much more likely cause."}
     ]},
@@ -997,7 +997,7 @@ ICA.addUnit({
      pro:[
       "Think of startup as a sequence: power reaches the board; [[firmware]] runs its self-test; the firmware finds a startup disk; the operating system loads drivers and services; you sign in. The symptom tells you how far it got.",
       {list:["**No signs of life:** power path or battery. Try a known-good charger with enough wattage, a different outlet, and a long charge. Some laptops have a battery-reset pinhole or a documented button combination; check the maker’s support site.","**Fans spin, nothing else:** possibly display, memory or board faults; external display tests help separate the screen from the computer.","**Mac shows a question mark or a circle with a line through it:** the Mac is on but can’t find or use a startup disk. Apple has specific articles for each symbol.","**Intel Macs:** Apple documents an SMC reset for some older Intel models; Apple says Macs with Apple silicon don’t need it.","**Startup loops on Windows:** Windows should open its recovery environment after repeated failed starts; from there, Startup Repair or Uninstall updates often help."]},
-      "If a device has been dropped or got wet, don’t keep trying to power it on: that can turn a repairable fault into a dead board. Get it to a repairer, and say what happened.",
+      "If a device has been dropped or got wet, don’t keep trying to power it on: that can turn a repairable fault into a dead board. Get it to a repair shop, and say what happened.",
       {tip:"Write down exactly what you see and hear during startup (lights, sounds, logos, how far it gets). Repairers use this pattern to diagnose."}
      ]
     },
@@ -1189,7 +1189,7 @@ ICA.addUnit({
      builder:[
       "[[pairing|Pairing]] stores a record of each device on the other. When the record breaks, remove it and start again:",
       {table:[["System","Remove a Bluetooth device"],["Windows","**Settings → Bluetooth & devices → Devices** → **More options → Remove device**"],["Mac","**System Settings → Bluetooth** → info button → **Forget This Device**"],["iPhone","**Settings → Bluetooth** → info button → **Forget This Device**"],["Android","**Settings → Connected devices** (names vary) → settings icon → **Forget** or **Unpair**"]]},
-      "Microsoft’s Windows checks also include airplane mode off, any physical wireless switch on laptops, keeping the device close, and moving it away from USB 3.0 devices, which can interfere. Apple notes that forgetting an accessory on one Apple device unpairs it on all devices signed in to the same Apple Account.",
+      "Microsoft’s Windows checks also include airplane mode off, any physical wireless switch on laptops, keeping the device close, and moving it away from USB 3.0 devices, which can interfere. Apple notes that forgetting AirPods on an iPhone or iPad removes them from all devices signed in to the same Apple Account. Most other Bluetooth accessories are paired with each device separately.",
       "For displays, Apple’s checks include cables at both ends, adapters that support the resolution, connecting directly rather than through a dock, and in **System Settings → Displays**, holding [[kbd:Option]] to show **Detect Displays**. A display can stay dark if you exceed the number of external displays your Mac supports.",
       "On Windows, press [[kbd:Win]] + [[kbd:P]] to choose **Extend** or **Duplicate**, and use **Settings → System → Display → Multiple displays → Detect** if a connected monitor isn’t found. For wireless mice and keyboards, try fresh batteries and another USB port for the receiver, plugged in directly rather than through a hub."
      ],
@@ -1271,7 +1271,7 @@ ICA.addUnit({
       "Answer support staff’s questions directly, even the obvious ones (“have you restarted?”). They follow the same method you do, and each answer rules something out."
      ],
      pro:[
-      {list:["**Warranties:** the maker’s warranty is checked on its official site, usually with the serial number. Many countries also give legal rights: in the EU, buyers always have a minimum 2-year legal guarantee from the seller, which extra commercial guarantees can’t reduce, and if a fault appears in the first year the seller must prove it wasn’t there at delivery.","**Choosing a repairer:** the maker’s service, an authorized provider, or a reputable independent shop. Ask for a quote and an estimate of the time, and whether data is likely to survive.","**Before handing over a device:** back up and test the restore; note what you’ve tried; follow the repairer’s instructions about passcodes and tracking features rather than sharing account passwords.","**Escalating at work:** use the organization’s ticket system, include your notes, and give a business impact (“can’t take payments”) so it’s prioritized correctly.","**Remote support:** legitimate when you started the contact through a channel you found yourself, you can watch, and you can end the session ({{tech-support-scams}})."]},
+      {list:["**Warranties:** the maker’s warranty is checked on its official site, usually with the serial number. Many countries also give legal rights: in the EU, buyers always have a minimum 2-year legal guarantee from the seller, which extra commercial guarantees can’t reduce, and if a fault appears in the first year the seller must prove it wasn’t there at delivery.","**Choosing a repair shop:** the maker’s service, an authorized provider, or a reputable independent shop. Ask for a quote and an estimate of the time, and whether data is likely to survive.","**Before handing over a device:** back up and test the restore; note what you’ve tried; follow the repair shop’s instructions about passcodes and tracking features rather than sharing account passwords.","**Escalating at work:** use the organization’s ticket system, include your notes, and give a business impact (“can’t take payments”) so it’s prioritized correctly.","**Remote support:** legitimate when you started the contact through a channel you found yourself, you can watch, and you can end the session ({{tech-support-scams}})."]},
       {tip:"Keep a short list of official support links and phone numbers for your devices and accounts, saved before you need them. Then you never have to search for “support number” in a panic, which is exactly where fake support ads wait."}
      ]
     },
@@ -1557,11 +1557,11 @@ ICA.addUnit({
      {t:"Replace the laptop’s battery", why:"The laptop is running, so power isn’t the issue."},
      {t:"Turn off Bluetooth", why:"Bluetooth doesn’t affect a wired HDMI connection."}
    ]},
-   {id:"t1u7-q33", lesson:"t1u7-l4", level:3, q:"Sione forgot his Bluetooth headphones on his iPad so he could pair them with his laptop. Now they’re also missing from his iPhone. Why?", options:[
-     {t:"Forgetting them on one Apple device unpairs them on the others", ok:true, why:"Apple unpairs an accessory on all devices signed in to the same Apple Account when you forget it on one. Apple documents this. He can pair them again on the iPhone when he needs them there."},
-     {t:"The headphones are broken", why:"Disappearing from the list is explained by the shared Apple Account, not a fault."},
+   {id:"t1u7-q33", lesson:"t1u7-l4", level:3, q:"Sione forgot his AirPods on his iPad so he could pair them with his laptop. Now they’re also missing from his iPhone. Why?", options:[
+     {t:"Forgetting them on one Apple device unpairs them on the others", ok:true, why:"Apple documents this for AirPods: forgetting them on an iPhone or iPad removes them from all devices signed in to the same Apple Account. Most other Bluetooth headphones are paired with each device separately. He can pair them again on the iPhone when he needs them there."},
+     {t:"The AirPods are broken", why:"Disappearing from the list is explained by the shared Apple Account, not a fault."},
      {t:"The iPhone needs a factory reset", why:"Pairing again is all that’s needed."},
-     {t:"Bluetooth headphones can only be paired once in their lifetime", why:"They can be paired again and again."}
+     {t:"AirPods can only be paired once in their lifetime", why:"They can be paired again and again."}
    ]},
    {id:"t1u7-q34", lesson:"t1u7-l4", level:2, q:"On Windows, where does Microsoft say to look for extra driver updates?", options:[
      {t:"Settings → Windows Update → Advanced options → Optional updates", ok:true, why:"Optional driver updates are listed there. If none are offered, Microsoft suggests the device maker’s website."},

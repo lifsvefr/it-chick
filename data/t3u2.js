@@ -98,7 +98,7 @@ ICA.addUnit({
       "Every table needs a column that names each row uniquely: a [[primary-key-sheet|key column]] such as `hh_id`, `plot_id` or `sample_id`. It lets you restore the original order after sorting, link tables, find duplicates and talk about a record without describing it (“H07 has a typo”).",
       {list:[
         "**Unique** within its table, and never reused, even if a record is deleted.",
-        "**Stable:** don’t build it from things that change, such as a surname or a row number.",
+        "**Stable:** don’t build it from things that change, such as a last name or a row number.",
         "**Stored as text** when it has leading zeros or letters (`0071`, `H07`), so the app can’t change it.",
         "**Consistent:** Broman and Woo’s warning is about IDs written as `153`, `mouse153` and `mouse-153F` for the same subject."
       ]},
@@ -119,14 +119,14 @@ ICA.addUnit({
    try:[
     {id:"t3u2-l1-x1", type:"sort", q:"Kenji is designing a sheet for a community bike-repair café. For each item, does it deserve its own column, or should it be split into several columns?", buckets:["Fine as one column","Split it into several columns"], items:[
       {t:"Visit date", b:0, why:"One fact per row: the date of that repair visit."},
-      {t:"“Flat tyre, fixed in 20 min”", b:1, why:"Two facts: the problem (flat tire) and the time taken (20). Use a `problem` column and a `minutes` column."},
+      {t:"“Flat tire, fixed in 20 min”", b:1, why:"Two facts: the problem (flat tire) and the time taken (20). Use a `problem` column and a `minutes` column."},
       {t:"“45 kg”", b:1, why:"A number and a unit. Put `45` in the cell and the unit in the column name (`weight_kg`) or in the data dictionary."},
       {t:"Bike type, chosen from city, mountain, cargo or child", b:0, why:"One categorical value per row. A dropdown (Lesson 5) keeps the spelling consistent."},
       {t:"“Ana Souza, 0412 555 019”", b:1, why:"A name and a phone number are two facts. Separate columns, with the phone stored as text."},
       {t:"Number of volunteers on shift", b:0, why:"A single count per visit: a number you could average."}
     ]},
-    {id:"t3u2-l1-x2", type:"mcq", q:"A school club records each student’s name, year group and three test scores, plus every lunchtime session each student attended. What is the best structure?", options:[
-      {t:"Two tables, students and attendance, linked by a student ID", ok:true, why:"Right. Students has one row per student; attendance has one row per student per session. Student facts and attendance facts are different kinds of observation. Each table is a rectangle, and the student ID links them without repeating names and year groups on every attendance row."},
+    {id:"t3u2-l1-x2", type:"mcq", q:"A school club records each student’s name, grade level and three test scores, plus every lunchtime session each student attended. What is the best structure?", options:[
+      {t:"Two tables, students and attendance, linked by a student ID", ok:true, why:"Right. Students has one row per student; attendance has one row per student per session. Student facts and attendance facts are different kinds of observation. Each table is a rectangle, and the student ID links them without repeating names and grade levels on every attendance row."},
       {t:"One table with a column for every session date (session_1, session_2 …) added as the term goes on", why:"That table grows sideways without limit, and “session date” is a variable hidden in the column names. Attendance is easier to count and filter as rows."},
       {t:"A tab for each student, holding their scores and attendance", why:"Dozens of tabs drift apart, and you’d have to combine them all before answering any question about the club. Data Carpentry advises against a tab per unit."},
       {t:"One table with one row per session, listing all attending students’ names in one cell", why:"Many names in one cell breaks “one value per cell”: you can’t count a student’s attendance without splitting the text."}
@@ -209,7 +209,7 @@ ICA.addUnit({
         ["`wall_type`","`WallType`","`wall type` (space)"],
         ["`longitude`","`gps_longitude`","`gps:Longitude` (symbol)"],
         ["`informant_01`","`first_informant`","`1st Inf` (starts with a digit)"],
-        ["`weight_kg`","`weight` (unit in dictionary)","`Weight (kg)` (brackets, space)"],
+        ["`weight_kg`","`weight` (unit in dictionary)","`Weight (kg)` (parentheses, space)"],
         ["`sex`","`sex`","`M/F` (a slash, and it’s values, not a name)"]
       ]},
       "The table is adapted from Data Carpentry’s examples. The guidance behind it:",
@@ -673,6 +673,7 @@ ICA.addUnit({
     ]},
     {h:"Validation has gaps", body:[
       "Microsoft’s help is clear about what validation does: it shows messages and prevents invalid entries **only when data is typed** into a cell. It doesn’t stop values that arrive by **copying or filling**, values produced by **formulas**, or values a **macro** enters. And, as Data Carpentry notes, a rule added later doesn’t check data that is **already** in the cells.",
+      "An ordinary paste can do more damage: it copies everything from the source cell, including its lack of a rule, so it can **replace the rule itself** in the cells it lands on. Then the invalid-data marker has nothing to check. Paste values only, and keep a check column as the test that always works.",
       "So after setting rules on existing data, or after any paste, look for what slipped through:",
       {list:[
         "**Excel (desktop):** **Data → Data Validation** arrow → **Circle Invalid Data** draws red circles round every cell that breaks its rule. Microsoft notes it may not be available in Excel for the web.",
@@ -752,9 +753,9 @@ ICA.addUnit({
       ["`sample_id`: unique","Custom formula with COUNTIF(…)=1","COUNTIF counts how often the ID appears; exactly 1 means unique."]
     ]},
     {id:"t3u2-l5-x3", type:"mcq", q:"Tomás set a rule in Excel allowing whole numbers from 1 to 30 in the members column. A week later he finds 45 and 0 in the column. How could they have got in?", options:[
-      {t:"They were pasted, filled in, or there before the rule was set", ok:true, why:"Right. Validation only checks values as they are typed. Microsoft’s help says validation doesn’t stop data entered by copying or filling, and Data Carpentry notes rules don’t check existing data. Circle Invalid Data (desktop Excel) will show them."},
+      {t:"They were pasted, filled in, or there before the rule was set", ok:true, why:"Right. Validation only checks values as they are typed. Microsoft’s help says validation doesn’t stop data entered by copying or filling, and Data Carpentry notes rules don’t check existing data. Circle Invalid Data (desktop Excel) will show them, as long as the rule is still on those cells."},
       {t:"Excel’s validation only works on text, not on whole numbers like these", why:"Whole number and decimal rules are standard validation types. The rule works for typing; the values arrived another way."},
-      {t:"The rule must have been deleted", why:"Possible, but not needed to explain it: pasted values and earlier values bypass a rule that is still in place."},
+      {t:"The rule must have been deleted", why:"Not necessarily. An ordinary paste can replace the rule in the cells it lands on, but it doesn’t have to: values filled in, pasted as values, or there before the rule get past a rule that is still in place."},
       {t:"Someone chose “Yes” on a Stop alert", why:"A Stop alert has no option to accept the entry. (A Warning alert does, which is another possible route if he had chosen that style.)"}
     ]},
     {id:"t3u2-l5-x4", type:"sort", q:"Mei is about to export her cleaned sheet to CSV for a colleague using R. Which steps are worth doing first, and which make no difference to the CSV?", buckets:["Do it before exporting","Makes no difference to the CSV"], items:[
@@ -795,9 +796,9 @@ ICA.addUnit({
        apple:["Select the wall-type cells. In the **Format** sidebar → **Cell**, set **Data Format** to **Pop-Up Menu** and enter the five wall types.","Select the members cells and set **Data Format** to **Stepper**, with **Minimum** 1, **Maximum** 30 and **Increment** 1.","Numbers has no rule for unique IDs; add a COUNTIF check column instead (Lesson 1)."]
      }, write:"Which rules did you add, and which dictionary lines do they enforce?"},
      {t:"Find what validation missed", app:{
-       ms:["Type 45 somewhere else, copy it, and paste it into a members cell. No error appears.","Desktop Excel: choose **Data → Data Validation** (click the small arrow) → **Circle Invalid Data**. The pasted 45 gets a red circle.","Fix it, then choose **Clear Validation Circles**."],
-       google:["Copy a cell containing 45 and paste it into a members cell. Depending on your rule, Sheets may reject it or mark it as invalid.","For a rule set to **Show a warning**, look for the marker in the cell’s corner and hover over it.","As a check that works for any rule, add a column with `=AND(ISNUMBER(C2), C2>=1, C2<=30)` filled down, and filter for FALSE."],
-       libre:["Type 45 elsewhere, copy it, and paste it into a members cell.","Choose **Tools → Detective → Mark Invalid Data**. Invalid cells are circled.","Fix them, then choose **Tools → Detective → Remove All Traces**."],
+       ms:["Type 45 somewhere else, copy it, and paste it into a members cell **as values only** (**Home → Paste → Paste Values**, Lesson 2). No error appears. (An ordinary paste would replace the rule in that cell, and then nothing gets circled.)","Desktop Excel: choose **Data → Data Validation** (click the small arrow) → **Circle Invalid Data**. The pasted 45 gets a red circle.","Fix it, then choose **Clear Validation Circles**."],
+       google:["Copy a cell containing 45 and paste it into a members cell with **Edit → Paste special → Values only** (an ordinary paste can replace the rule in that cell). Depending on your rule, Sheets may reject it or mark it as invalid.","For a rule set to **Show a warning**, look for the marker in the cell’s corner and hover over it.","As a check that works for any rule, add a column with `=AND(ISNUMBER(C2), C2>=1, C2<=30)` filled down, and filter for FALSE."],
+       libre:["Type 45 elsewhere, copy it, and paste it into a members cell with **Edit → Paste Special → Paste Only Numbers**. (An ordinary paste would replace the rule in that cell, and then nothing gets marked.)","Choose **Tools → Detective → Mark Invalid Data**. Invalid cells are circled.","Fix them, then choose **Tools → Detective → Remove All Traces**."],
        apple:["Add a check column with a formula such as `=IF(AND(C2>=1, C2<=30), \"ok\", \"check\")`, filled down.","Use the **Organize** sidebar → **Filter** (or the column’s **Quick Filter**) to show only “check” rows."]
      }},
      {t:"Export a CSV that says what you mean", app:{
@@ -862,8 +863,8 @@ ICA.addUnit({
      {t:"All dates become text; she should split them into year, month and day after export", why:"Only days 13–31 stay as text; days 1–12 turn into real dates, which are wrong unless the day and month happen to match. And the fix belongs before export."},
      {t:"Days 1–12 become wrong dates (3 April); she should export dates as yyyy-mm-dd", ok:true, why:"The CSV holds the displayed text, and the other app reads it month first. ISO dates in the file can’t be read the wrong way round."}]},
    {id:"t3u2-cp10", lesson:"t3u2-l5", level:3, q:"Yusuf’s `village` column has a dropdown rule allowing only `Kibo` or `Mto`. After a volunteer pastes 200 rows from another file, the filter list shows `kibo ` and `MTO` too. Why, and what should Yusuf do?", options:[
-     {t:"The dropdown rule was deleted by the paste; he should add it again and trust it", why:"Re-adding the rule doesn’t check values already in the cells. He still needs to find and fix what slipped in."},
-     {t:"Validation checks only typing; he should mark the invalid data and fix it", ok:true, why:"Validation doesn’t stop pasted values. Circle Invalid Data, Mark Invalid Data or a check column finds them; then he harmonizes the spellings."},
+     {t:"The dropdown rule was deleted by the paste; he should add it again and trust it", why:"The paste may well have replaced the rule in those cells. But re-adding the rule doesn’t check values already in the cells, so he can’t just trust it. He still needs to find and fix what slipped in."},
+     {t:"Validation checks only typing; he should mark the invalid data and fix it", ok:true, why:"Validation doesn’t stop pasted values, and an ordinary paste can even replace the rule. He checks the rule is still there (and adds it again if not). Then Circle Invalid Data, Mark Invalid Data or a check column finds the bad values, and he harmonizes the spellings."},
      {t:"Nothing is wrong: COUNTIF ignores capitals, so `MTO` and `Mto` count the same", why:"Some spreadsheet functions ignore capitals, but R and Python don’t, and the trailing space breaks matching everywhere."},
      {t:"The other file used a different encoding; he should save the sheet as UTF-8", why:"Encoding affects letters from other scripts, not capitals or spaces. These are inconsistent entries that bypassed the rule."}]},
    {id:"t3u2-cp11", lesson:"t3u2-l5", level:2, q:"A cell holds 0.4567 and is formatted as a percentage with no decimals, so it shows `46%`. The sheet is exported to CSV with values written as shown. What will a colleague’s R script find in that cell?", options:[
@@ -1069,7 +1070,7 @@ ICA.addUnit({
       {list:["a **range** for numbers (1–30)","a **date window** for dates (during the fieldwork)","a **list** for categories (a dropdown)","a **length** for codes (exactly 3 characters)"]},
       "Each rule can show a short **input message** when someone clicks the cell, and an **error alert** when they type something outside the rule. Some apps let you choose whether a bad entry is refused or just warned about.",
       "A **dropdown list** also makes typing faster: people pick “burntbricks” instead of remembering how to spell it, which is one of Data Carpentry’s arguments for lists.",
-      {warn:"Validation only checks what is **typed**. Pasted values, filled values, formula results and data already in the cells get through. Check afterwards."}
+      {warn:"Validation only checks what is **typed**. Pasted values, filled values, formula results and data already in the cells get through. An ordinary paste can even replace the rule itself. Check afterwards."}
      ],
      builder:[
       {table:[["App","Where","Strictness"],["Excel","Data → Data Validation (Settings, Input Message, Error Alert)","Stop, Warning or Information"],["Google Sheets","Data → Data validation → Add rule","Reject the input, or Show a warning"],["LibreOffice Calc","Data → Validity (Criteria, Input Help, Error Alert)","Stop, Warning, Information or Macro"]]},
@@ -1155,7 +1156,7 @@ ICA.addUnit({
    {id:"t3u2-q08", lesson:"t3u2-l1", level:1, q:"What makes a good key (ID) column?", options:[
      {t:"Unique for every row, never reused, stable over time, and stored as text if it has leading zeros or letters", ok:true, why:"These properties let the ID identify records, link tables and survive sorting and export."},
      {t:"The row number, because it’s always unique", why:"Row numbers change whenever rows are sorted, inserted or deleted."},
-     {t:"The person’s surname, because it’s meaningful", why:"Surnames repeat and change; an ID should be unique and stable."},
+     {t:"The person’s last name, because it’s meaningful", why:"Last names repeat and change; an ID should be unique and stable."},
      {t:"Any column, as long as it’s the first one", why:"Position doesn’t matter; uniqueness and stability do."}
    ]},
    {id:"t3u2-q09", lesson:"t3u2-l1", level:3, q:"Kenji’s helper column `=COUNTIF($A$2:$A$800, A2)` shows 1 on every row except two, which show 2. Both rows have the ID S-114 but different dates and sites. What should he conclude?", options:[
@@ -1173,7 +1174,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q11", lesson:"t3u2-l2", level:1, q:"Which column name follows Data Carpentry’s and Broman and Woo’s advice best?", options:[
      {t:"`max_temp_c`", ok:true, why:"Short, meaningful, no spaces or symbols, and the unit is in the name."},
-     {t:"`Maximum Temp (°C)`", why:"Spaces, brackets and a symbol make it awkward in R, Python and SQL."},
+     {t:"`Maximum Temp (°C)`", why:"Spaces, parentheses and a symbol make it awkward in R, Python and SQL."},
      {t:"`1st_temp`", why:"Names starting with a digit cause problems in many programs."},
      {t:"`mt`", why:"Too short to understand later. Short, but not too short."}
    ]},

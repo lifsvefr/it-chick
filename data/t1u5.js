@@ -37,7 +37,7 @@ ICA.addUnit({
         ["Situation","Active footprint","Passive footprint"],
         ["Amara posts a photo of her new bakery on social media","The photo, caption and tags","The time, her phone model, and possibly the location saved inside the photo"],
         ["Kenji searches for knee-pain exercises","Nothing he chose to publish","The search, the pages he opened, and a guess that he has a knee problem"],
-        ["Lucía shops for a cot online but doesn’t buy","Nothing","Products viewed, time spent, and a likely guess that she is expecting a baby"],
+        ["Lucía shops for a crib online but doesn’t buy","Nothing","Products viewed, time spent, and a likely guess that she is expecting a baby"],
         ["Tomás joins a running club’s chat group","His name, number and messages","Who he talks to, how often, and from where"]
       ]},
       {key:"Your active footprint is what you say. Your passive footprint is what can be seen and guessed. For most people the passive part is far larger."}
@@ -58,7 +58,7 @@ ICA.addUnit({
     {h:"How tracking follows you from site to site", body:[
       "A [[tracker]] is anything that records what you do so it can be linked together later, often across many different websites and apps. Most trackers belong to advertising and analytics companies, not to the site you are visiting. Here are the main techniques in plain terms.",
       {h:"Cookies: first-party and third-party"},
-      "A [[cookie]] is a small piece of text. A website asks your [[web-browser|browser]] to store it and send it back next time, like a cloakroom ticket that lets the site recognize you (see {{cookies-cache}}). A [[first-party-cookie|first-party cookie]] comes from the site in your address bar and does useful jobs: keeping you signed in, remembering your basket. A [[third-party-cookie|third-party cookie]] is set by a *different* company whose code is embedded in the page, such as an ad network. If the same ad network’s code is on thousands of sites, its cookie lets it recognize your browser on all of them.",
+      "A [[cookie]] is a small piece of text. A website asks your [[web-browser|browser]] to store it and send it back next time, like a coat-check ticket that lets the site recognize you (see {{cookies-cache}}). A [[first-party-cookie|first-party cookie]] comes from the site in your address bar and does useful jobs: keeping you signed in, remembering your cart. A [[third-party-cookie|third-party cookie]] is set by a *different* company whose code is embedded in the page, such as an ad network. If the same ad network’s code is on thousands of sites, its cookie lets it recognize your browser on all of them.",
       {h:"Tracking pixels"},
       "A [[tracking-pixel|tracking pixel]] is a tiny, usually invisible image or snippet of code in a web page or email. When it loads, it tells its owner that this page or email was opened, by which device and when. Marketing emails often contain one, which is how a sender can know you opened their message.",
       {h:"Device fingerprinting"},
@@ -147,7 +147,7 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l1-x6", type:"spot", q:"This is part of a free flashlight app’s store listing, under “Data collected”. Tap the items a flashlight has no real need to collect.", ask:"not needed for a flashlight", parts:[
       "Data collected: ",
-      {t:"Precise location", flag:true, why:"A flashlight works the same anywhere. Precise location is valuable to advertisers and data brokers, not to the torch."},
+      {t:"Precise location", flag:true, why:"A flashlight works the same anywhere. Precise location is valuable to advertisers and data brokers, not to the flashlight."},
       " · ",
       {t:"Crash logs", flag:false, why:"Crash reports help the developer fix bugs. That’s a reasonable thing for almost any app to collect."},
       " · ",
@@ -155,7 +155,7 @@ ICA.addUnit({
       " · ",
       {t:"App version", flag:false, why:"Knowing which version you use helps with updates and bug fixes."},
       " · ",
-      {t:"Advertising ID", flag:true, why:"The torch doesn’t need it. It’s used to link your activity with other apps for ad targeting."},
+      {t:"Advertising ID", flag:true, why:"The flashlight doesn’t need it. It’s used to link your activity with other apps for ad targeting."},
       " · ",
       {t:"Device model", flag:false, why:"Useful for making the light work properly on different phones (and for crash reports)."}
     ]},
@@ -211,7 +211,7 @@ ICA.addUnit({
       {list:[
         "**Per-app choices.** Allow location **only while using the app** rather than “always” unless an app needs it in the background (a navigation or family-safety app might).",
         "**Precise or approximate.** iPhone and Android both let you give an app only your approximate area. A weather app needs your town, not your front door.",
-        "**System history.** Phones and accounts can keep their own location history. On iPhone, look under **Settings → Privacy & Security → Location Services → System Services**. If your Google Account saves a Timeline, you can review or delete it in Google Maps.",
+        "**System history.** Phones and accounts can keep their own location history. On iPhone, look under **Settings → Privacy & Security → Location Services → System Services**. If Google Maps Timeline is on, you can review or delete it in Google Maps.",
         "**Sharing with people.** Find-my and family location sharing are useful, but check who can see you. Apple’s Safety Check and the location-sharing lists in Google Maps show this."
       ]},
       {warn:"If you think someone may be secretly tracking your phone or accounts, for example a current or former partner, changing settings can alert them. Organizations that support people facing domestic abuse can help you plan safely. Apple’s Safety Check has an **Emergency Reset** option designed for this situation."}
@@ -289,7 +289,7 @@ ICA.addUnit({
       {t:"Deletes a file he downloads during the session", b:1, why:"Downloaded files stay on the device until he deletes them."},
       {t:"Starts without his saved sign-ins", b:0, why:"Incognito doesn’t automatically sign him in to his accounts."}
     ]},
-    {id:"t1u5-l2-x3", type:"mcq", q:"Lucía wants to send a photo of her new flat’s balcony to a group chat of acquaintances, but doesn’t want to reveal the address. Her iPhone camera saves location. What’s the most effective step?", options:[
+    {id:"t1u5-l2-x3", type:"mcq", q:"Lucía wants to send a photo of her new apartment’s balcony to a group chat of acquaintances, but doesn’t want to reveal the address. Her iPhone camera saves location. What’s the most effective step?", options:[
       {t:"Turn off Location in the Share sheet, and check the picture", ok:true, why:"In the Share sheet, tap Options and turn off Location. This removes the GPS coordinates from the shared copy, and checking that nothing in the picture shows the address deals with visual clues such as a street sign."},
       {t:"Send it as normal, because group chats never include location", why:"Some apps remove metadata, but many ways of sharing send the original file with its GPS data. She can’t rely on it."},
       {t:"Turn on private browsing first", why:"Private browsing is a browser feature. It has nothing to do with the metadata inside a photo file."},
@@ -332,13 +332,13 @@ ICA.addUnit({
    apply:{intro:"Spend about thirty minutes on the settings that matter most. Do your main account and the phone you carry.", tasks:[
      {t:"Run your main account’s privacy checkup", how:["**Google**: go to **myaccount.google.com → Data & privacy** and start **Privacy Checkup**. Review activity controls and consider an auto-delete period.","**Apple**: on iPhone, **Settings → Privacy & Security → Safety Check → Manage Sharing & Access**, and look at **App Privacy Report** in the same menu.","**Microsoft**: go to **account.microsoft.com/privacy**, review and clear anything you don’t want kept, and check ad settings.","**Meta**: in Facebook, open **Settings & privacy** and run **Privacy Checkup**. In **Accounts Center**, open **Ad preferences**.","Other providers: look for **Privacy**, **Data & privacy** or **Your data** in account settings."]},
      {t:"Review location access", how:{
-       win:["**Settings → Privacy & security → Location**: check whether **Location services** is on, then which apps can use it. Turn off any that don’t need it."],
+       win:["These steps are for Windows 11. **Settings → Privacy & security → Location**: check whether **Location services** is on, then which apps can use it. Turn off any that don’t need it. (Windows 10: **Settings → Privacy → Location**.)"],
        mac:["**System Settings → Privacy & Security → Location Services**: review the app list and turn off any that don’t need it."],
        chromeos:["**Settings → Privacy and security → Privacy controls**: review **Location access** (wording varies by ChromeOS version)."],
        phone:["iPhone: **Settings → Privacy & Security → Location Services**. Tap each app: choose **While Using the App** or **Never**, and turn off **Precise Location** where approximate is enough. Set **Camera** to **Never** if you don’t want location in photos.","Android: **Settings → Location → App location permissions** (names vary by maker). Choose **Allow only while using the app** or **Don’t allow**, and turn off **Use precise location** where possible. Check your Camera app’s own settings for a location option."]
      }},
      {t:"Turn off ad personalization where you want to", how:{
-       win:["Open **Settings → Privacy & security → Recommendations & offers** (older versions: **General**). Turn off **Let apps show me personalized ads by using my advertising ID**.","For your Microsoft account: **account.microsoft.com/privacy → Ad settings**."],
+       win:["These steps are for Windows 11. Open **Settings → Privacy & security → Recommendations & offers** (older versions: **General**). Turn off **Let apps show me personalized ads by using my advertising ID**.","For your Microsoft account: **account.microsoft.com/privacy → Ad settings**."],
        mac:["**System Settings → Privacy & Security → Apple Advertising**: turn off **Personalized Ads**.","Google account: **myadcenter.google.com**."],
        chromeos:["Your Chromebook uses your Google Account’s ad settings. Open **myadcenter.google.com** and choose whether ads are personalized."],
        phone:["iPhone: **Settings → Privacy & Security → Tracking**: turn off **Allow Apps to Request to Track**. Then go to **Apple Advertising → Personalized Ads**.","Android: **Settings → Security & privacy → More privacy settings → Ads** (on some phones **Settings → Google → Ads**): tap **Delete advertising ID**."]
@@ -575,7 +575,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Giving attribution correctly: TASL", body:[
-      "Every CC license requires [[attribution]]: credit in a reasonable form. Creative Commons recommends including four things, remembered as **TASL**: **T**itle, **A**uthor, **S**ource and **L**icence.",
+      "Every CC license requires [[attribution]]: credit in a reasonable form. Creative Commons recommends including four things, remembered as **TASL**: **T**itle, **A**uthor, **S**ource and **L**icense.",
       {fig:'<svg viewBox="0 0 340 300"><circle class="d-rose" cx="30" cy="40" r="20" stroke-width="2"/><text x="30" y="45" text-anchor="middle">T</text><text x="60" y="34">“Creative Commons 10th Birthday</text><text x="60" y="52">Celebration San Francisco”</text><text class="s" x="60" y="70">Title (optional in 4.0, but helpful)</text><circle class="d-lup" cx="30" cy="110" r="20" stroke-width="2"/><text x="30" y="115" text-anchor="middle">A</text><text x="60" y="108">by Timothy Vollmer</text><text class="s" x="60" y="126">Author, as they want to be named</text><circle class="d-gold" cx="30" cy="180" r="20" stroke-width="2"/><text x="30" y="185" text-anchor="middle">S</text><text x="60" y="178">title linked to the photo’s page</text><text class="s" x="60" y="196">Source: where the work lives</text><circle class="d-sage" cx="30" cy="250" r="20" stroke-width="2"/><text x="30" y="255" text-anchor="middle">L</text><text x="60" y="242">is licensed under CC BY 4.0</text><text x="60" y="260">(linked to the license)</text><text class="s" x="60" y="278">License: exact name and version</text></svg>', alt:"The four parts of an ideal attribution, using Creative Commons’ own example. T, title: “Creative Commons 10th Birthday Celebration San Francisco” (optional under version 4.0 but helpful). A, author: by Timothy Vollmer, named as they wish. S, source: the title is linked to the photo’s page. L, license: is licensed under CC BY 4.0, linked to the license.", cap:"TASL, using the example from Creative Commons’ recommended practices for attribution."},
       {table:[
         ["Attribution","Verdict"],
@@ -613,7 +613,7 @@ ICA.addUnit({
       ["CC0","No conditions at all, not even credit (though credit is still kind)","CC0 waives the creator’s rights as far as the law allows."]
     ]},
     {id:"t1u5-l4-x2", type:"mcq", q:"Tomás runs a small bicycle repair business. He finds a perfect photo for his paid advertising flyer, licensed CC BY-NC 4.0. Can he use it under that license?", options:[
-      {t:"No: an advert for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an advert is directed toward commercial advantage. He can ask the photographer for a separate permission, or find a CC BY or CC0 image."},
+      {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is directed toward commercial advantage. He can ask the photographer for a separate permission, or find a CC BY or CC0 image."},
       {t:"Yes, as long as he credits the photographer", why:"Credit is required by every CC license, but it doesn’t override the NC condition."},
       {t:"Yes, because small businesses don’t count as commercial", why:"The license is about the purpose of the use, not the size of the business."},
       {t:"Yes, if he changes the colors first", why:"Changing the photo doesn’t remove the NC condition. It makes an adaptation, which is still limited to non-commercial use."}
@@ -723,7 +723,7 @@ ICA.addUnit({
         "**Notifications for people, not apps.** Keep messages from people you care about; silence promotions, badges and “you might like” alerts.",
         "**Add stopping points.** Turn off autoplay where the app allows it; set an app timer as a gentle nudge rather than a punishment.",
         "**Move the most tempting apps** off your home screen, or into a folder, so opening them is a choice.",
-        "**Make the screen less shiny.** A greyscale (black and white) display, available in Android’s Bedtime mode and in iPhone accessibility settings, can make feeds less appealing for some people.",
+        "**Make the screen less shiny.** A grayscale (black and white) display, available in Android’s Bedtime mode and in iPhone accessibility settings, can make feeds less appealing for some people.",
         "**Protect sleep.** Charge your phone away from your bed if you can, and use bedtime or scheduled downtime features.",
         "**Decide before you open.** “I’m checking the bus time” is easier to stop after than “just a quick look”."
       ]},
@@ -782,7 +782,7 @@ ICA.addUnit({
     {id:"t1u5-l5-x3", type:"mcq", q:"After an online argument, someone posts Fatima’s home address and writes that people should “pay her a visit”. What should she do first?", options:[
       {t:"Treat it as a safety threat: contact police and save evidence", ok:true, why:"An address combined with a threat is a safety issue first. She should contact local police (the emergency number if she feels in immediate danger) and save screenshots with the date and link. Evidence helps police and the platform act."},
       {t:"Reply publicly to correct the record", why:"Replying can escalate things and draw more attention to the post. Safety and evidence come first."},
-      {t:"Block the account straight away, then delete her own profile too", why:"Blocking first can hide the evidence she needs, and the threat to her physical safety still needs addressing."},
+      {t:"Block the account right away, then delete her own profile too", why:"Blocking first can hide the evidence she needs, and the threat to her physical safety still needs addressing."},
       {t:"Ignore it; online threats are never serious", why:"Threats that include someone’s address must be taken seriously. Official guidance says to report threats of violence to police."}
     ]},
     {id:"t1u5-l5-x4", type:"order", q:"Kenji is receiving abusive messages from an account in a gaming community. He is not in physical danger. Put his steps in the order this lesson recommends.", items:[
@@ -819,7 +819,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at how your devices pull at your attention, and get ready in case you ever need to deal with harassment. Be kind to yourself: this is a check, not a judgment.", tasks:[
      {t:"Look at your screen-time report", how:{
-       win:["Windows doesn’t show a detailed personal screen-time report. Use **Settings → System → Focus** to try a focus session, and **Settings → System → Notifications** to review which apps can interrupt you.","For family members, Microsoft Family Safety (account.microsoft.com/family) shows activity and sets limits."],
+       win:["These steps are for Windows 11. Windows doesn’t show a detailed personal screen-time report. Use **Settings → System → Focus** to try a focus session, and **Settings → System → Notifications** to review which apps can interrupt you.","For family members, Microsoft Family Safety (account.microsoft.com/family) shows activity and sets limits."],
        mac:["**System Settings → Screen Time → App & Website Activity** (turn it on if needed) shows time per app.","Note one app you value and one you’d like to use less."],
        chromeos:["Select the time at the bottom right, then **Focus**, and try a 25-minute session.","Review notifications in **Settings → Apps → Notifications** (wording varies by version)."],
        phone:["iPhone: **Settings → Screen Time**. Look at the week’s total, most-used apps and notifications.","Android: **Settings → Digital Wellbeing** (often **Digital Wellbeing & parental controls**; names vary by phone maker). Look at screen time, times opened and notifications."]
@@ -834,7 +834,7 @@ ICA.addUnit({
   ],
   checkpoint:["t1u5-q03","t1u5-q07","t1u5-q11","t1u5-q15","t1u5-q18","t1u5-q21","t1u5-q25","t1u5-q29","t1u5-q33","t1u5-q36","t1u5-q40","t1u5-q44"],
   cpBank:[
-    {id:"t1u5-cp01", lesson:"t1u5-l1", level:1, q:"A grocery app notices that Wen buys nappies every week and labels her “likely a parent of a baby”. She never told the app this. What kind of data is that label?", options:[
+    {id:"t1u5-cp01", lesson:"t1u5-l1", level:1, q:"A grocery app notices that Wen buys diapers every week and labels her “likely a parent of a baby”. She never told the app this. What kind of data is that label?", options:[
       {t:"Provided data", why:"Provided data is what you type or upload yourself. Wen never told the app she has a baby."},
       {t:"Inferred data", ok:true, why:"Inferred data is calculated from what you provided and what was observed. The app guessed from her shopping pattern."},
       {t:"Observed data", why:"Her weekly purchases are observed data. The label is a guess worked out from them, which makes it inferred."},
@@ -897,7 +897,7 @@ ICA.addUnit({
     {id:"t1u5-cp11", lesson:"t1u5-l4", level:3, q:"An infographic is licensed **CC BY-NC-ND 4.0**. Which use does the license allow?", options:[
       {t:"Printing unchanged copies, with credit, for a free workshop", ok:true, why:"BY is met by the credit, NC by the free workshop, and ND by leaving it unchanged. All conditions are followed."},
       {t:"Translating it and sharing the translation free of charge online", why:"A translation is an adaptation. ND means adapted versions may not be shared."},
-      {t:"Using it unchanged in a paid advert for a business", why:"An advert is commercial use, which NC doesn’t allow without the creator’s permission."},
+      {t:"Using it unchanged in a paid ad for a business", why:"An ad is commercial use, which NC doesn’t allow without the creator’s permission."},
       {t:"Sharing it unchanged on a free website without any credit", why:"Every CC license includes BY, so credit is required. Use TASL: title, author, source and license."}
     ]},
     {id:"t1u5-cp12", lesson:"t1u5-l5", level:3, q:"After an online argument, someone posts Hiro’s home address. He is safe now, has saved evidence and reported the post. Where did his address probably come from, and what should he do next?", options:[
@@ -1292,7 +1292,7 @@ ICA.addUnit({
       "Ownership: employers often own works made by employees in the course of employment; commissioned work depends on contract and country. **Moral rights** (to be named and to object to derogatory treatment) exist in many countries and can survive a sale of the copyright.",
       "Related rights protect performances, sound recordings and broadcasts separately from the underlying work. A public-domain composition can still be in a protected recording.",
       "Public domain subtleties: US federal government works have no US copyright, but may be protected abroad; faithful photographs of public-domain 2D artworks are treated differently in different countries; and databases can have their own protection in the EU.",
-      {tip:"For anything with real stakes (a book, an advert, a product), get permission or professional advice. For everyday learning projects, prefer CC0, CC BY or public-domain material and credit it."},
+      {tip:"For anything with real stakes (a book, an ad, a product), get permission or professional advice. For everyday learning projects, prefer CC0, CC BY or public-domain material and credit it."},
       "Platforms run automated systems that match uploads against rights holders’ files and may block or monetize matches regardless of whether an exception applies; disputes go through each platform’s process."
      ]
     },
@@ -1316,7 +1316,7 @@ ICA.addUnit({
       "Every license includes BY, so crediting the creator is always required except under CC0."
      ],
      builder:[
-      "Creative Commons defines **non-commercial** as “not primarily intended for or directed toward commercial advantage or monetary compensation.” An advert for a business is commercial; a free community event usually isn’t; gray areas exist.",
+      "Creative Commons defines **non-commercial** as “not primarily intended for or directed toward commercial advantage or monetary compensation.” An ad for a business is commercial; a free community event usually isn’t; gray areas exist.",
       {table:[
         ["License","Commercial use?","Share adaptations?"],
         ["CC BY","Yes","Yes"],
@@ -1334,7 +1334,7 @@ ICA.addUnit({
       "Version 4.0 (2013) is international: no country “ports” are needed, it covers sui generis database rights, automatically restores your rights if you fix a violation within 30 days of discovering it, and makes title optional in attribution. Older 2.0, 2.5 and 3.0 licenses are still in use on many works; their attribution rules differ slightly.",
       "**ShareAlike compatibility:** CC BY-SA 4.0 adaptations can be licensed under later BY-SA versions and certain approved compatible licenses. Combining BY-SA and BY-NC-SA material in one adaptation is generally not possible, because their conditions conflict.",
       "**ND nuance:** under 4.0, you may make adaptations for private use, but may not share them. Format shifting (e.g., PDF to print) isn’t an adaptation.",
-      "Licenses apply to **copyright and similar rights**, not to privacy, publicity or trademark rights, so a CC BY photo of an identifiable person doesn’t automatically clear use in an advert.",
+      "Licenses apply to **copyright and similar rights**, not to privacy, publicity or trademark rights, so a CC BY photo of an identifiable person doesn’t automatically clear use in an ad.",
       {tip:"When choosing a license for your own work, consider what you want: CC BY maximizes reuse; SA keeps adaptations open; NC and ND restrict reuse and can block inclusion in projects such as Wikipedia, which needs free licenses."},
       "A licensor can offer the same work under several licenses, or sell separate permission for uses a CC license doesn’t cover (for example, commercial use of NC material)."
      ]
@@ -1403,7 +1403,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Device","Where","Highlights"],
-        ["Android","Settings → Digital Wellbeing (often “Digital Wellbeing & parental controls”)","Usage overview (screen time, times opened, notifications), App timers that reset at midnight, Bedtime mode (greyscale, silence), Focus mode with schedules and breaks"],
+        ["Android","Settings → Digital Wellbeing (often “Digital Wellbeing & parental controls”)","Usage overview (screen time, times opened, notifications), App timers that reset at midnight, Bedtime mode (grayscale, silence), Focus mode with schedules and breaks"],
         ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (iOS 27 introduced Time Allowances and Screen Time Schedules)"],
         ["Mac","System Settings → Screen Time","App & Website Activity, limits, schedules"],
         ["Windows 11","Settings → System → Focus; Notifications","Focus timer that silences notifications; Family Safety at account.microsoft.com/family"],
@@ -1451,9 +1451,9 @@ ICA.addUnit({
      ],
      pro:[
       "Attention design draws on behavioral research: variable rewards, loss aversion (streaks), social proof (counts of likes and viewers), defaults and friction. Defaults are powerful because many people never change them, which is why regulators focus on default privacy settings and the relative ease of “accept” versus “reject”.",
-      "Taxonomies of deceptive design include sneaking (hidden costs, sneak into basket), urgency, misdirection (visual interference, trick questions), social proof, scarcity, obstruction (roach motel, hard cancellation), forced action (forced registration, privacy zuckering) and nagging.",
+      "Taxonomies of deceptive design include sneaking (hidden costs, sneak into cart), urgency, misdirection (visual interference, trick questions), social proof, scarcity, obstruction (roach motel, hard cancellation), forced action (forced registration, privacy zuckering) and nagging.",
       "Regulation is spreading across consumer protection (unfair practices), data protection (consent must be freely given; withdrawing as easy as giving), platform regulation (DSA Article 25) and subscription rules in several jurisdictions.",
-      "For individuals, the most practical counters are changes to your setup: turn off autoplay and non-essential notifications, add timers or greyscale, and keep payment details out of apps where impulse purchases are designed in.",
+      "For individuals, the most practical counters are changes to your setup: turn off autoplay and non-essential notifications, add timers or grayscale, and keep payment details out of apps where impulse purchases are designed in.",
       {tip:"Designers can choose ethical alternatives: clear stopping points, equal-weight choices, honest scarcity, and cancellation as easy as sign-up."},
       "Measurement matters: A/B testing lets companies compare designs on millions of users and keep whichever increases engagement or revenue, which is how manipulative patterns can spread without anyone deciding to manipulate.",
       "For children, many regulators now treat engagement-maximizing features as a specific risk, and some laws set design codes for services likely to be used by children."
@@ -1506,7 +1506,7 @@ ICA.addUnit({
    {id:"passive-footprint", term:"Passive footprint", def:"The part of your digital footprint collected as a side effect, such as pages visited, location, device details and app usage.", codex:"digital-footprint"},
    {id:"personal-data", term:"Personal data", def:"Any information relating to an identifiable person: a name, an email address, location, device ID, photo or a pattern of behavior that points to you.", codex:"data-protection-laws"},
    {id:"tracker", term:"Tracker", def:"Code or a technique (cookie, pixel, fingerprinting, ID) that records what you do so it can be linked together, often across many sites and apps.", codex:"tracking-data-brokers"},
-   {id:"first-party-cookie", term:"First-party cookie", def:"A cookie set by the website shown in your address bar, used for things like keeping you signed in or remembering your basket.", codex:"tracking-data-brokers"},
+   {id:"first-party-cookie", term:"First-party cookie", def:"A cookie set by the website shown in your address bar, used for things like keeping you signed in or remembering your cart.", codex:"tracking-data-brokers"},
    {id:"third-party-cookie", term:"Third-party cookie", def:"A cookie set by a different company whose code is embedded in the page, such as an ad network. It can recognize your browser on every site that uses that company.", codex:"tracking-data-brokers"},
    {id:"tracking-pixel", term:"Tracking pixel", def:"A tiny, usually invisible image or snippet in a web page or email that reports to its owner when it is loaded, by which device and when.", codex:"tracking-data-brokers"},
    {id:"fingerprinting", term:"Device fingerprinting", def:"Recognizing a device from the combination of many small details it reveals, such as screen size, fonts, time zone and browser version. Nothing is stored, so clearing cookies doesn’t remove it.", codex:"tracking-data-brokers"},
@@ -1795,9 +1795,9 @@ ICA.addUnit({
      {t:"Chrome Incognito", why:"A private browsing mode, unrelated to app limits."},
      {t:"Advertising ID settings", why:"These affect ad personalization."}
    ]},
-   {id:"t1u5-q41", lesson:"t1u5-l5", level:3, q:"Dmitri’s weekly report shows 6 hours a day and he feels ashamed. Which response best fits a healthy, non-judgemental approach?", options:[
+   {id:"t1u5-q41", lesson:"t1u5-l5", level:3, q:"Dmitri’s weekly report shows 6 hours a day and he feels ashamed. Which response best fits a healthy, nonjudgmental approach?", options:[
      {t:"See which time he valued, and change one thing about the rest", ok:true, why:"Look at which time he valued and which left him feeling worse, then change one thing about the second. Not all screen time is equal; small targeted changes work better than guilt."},
-     {t:"Delete every app on his phone straight away so he can’t use it", why:"Drastic and likely to remove things he values, such as calls with family."},
+     {t:"Delete every app on his phone right away so he can’t use it", why:"Drastic and likely to remove things he values, such as calls with family."},
      {t:"Ignore the report forever", why:"The report is useful information when used without judgment."},
      {t:"Assume he has no self-control", why:"These designs work on everyone; blame doesn’t help."}
    ]},

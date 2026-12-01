@@ -16,7 +16,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"t1u6-l1", title:"What misinformation is and why it spreads", minutes:50,
-   hook:{q:"On 1 April 1957, a trusted BBC current-affairs program showed Swiss farmers “harvesting” spaghetti from trees. How did viewers react?", options:["Nearly everyone saw the joke straight away","Many phoned the BBC asking how to grow their own spaghetti tree","Most complained it was obviously fake","Almost nobody noticed it"], answer:1, reveal:"**Many phoned in asking how to grow their own spaghetti tree.** It was an April Fool’s joke, but it ran on a program people trusted, so it was taken as fact, much as satire gets mistaken for news online today. This lesson sorts misleading content into types. It also explains why false stories spread so fast."},
+   hook:{q:"On 1 April 1957, a trusted BBC current-affairs program showed Swiss farmers “harvesting” spaghetti from trees. How did viewers react?", options:["Nearly everyone saw the joke right away","Many phoned the BBC asking how to grow their own spaghetti tree","Most complained it was obviously fake","Almost nobody noticed it"], answer:1, reveal:"**Many phoned in asking how to grow their own spaghetti tree.** It was an April Fool’s joke, but it ran on a program people trusted, so it was taken as fact, much as satire gets mistaken for news online today. This lesson sorts misleading content into types. It also explains why false stories spread so fast."},
    goals:[
      "Tell misinformation, disinformation and malinformation apart using two questions: is it false, and is it meant to harm?",
      "Recognize seven common types, from satire to fabricated content",

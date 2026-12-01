@@ -4,4 +4,4 @@ window.ICA_CATALOG = { units: ["t1u1", "t1u2", "t1u3", "t1u4", "t1u5", "t1u6", "
   /* preview-only units: loaded only with ?preview=1 (hidden tracks under review) */
   preview: [],
   /* redone units the owner tries before they replace the live ones: with ?preview=1 these load from data/preview/<id>.js */
-  previewSwap: ["t2u8"] };
+  previewSwap: [] };

@@ -269,7 +269,7 @@ ICA.addUnit({
       {t:"Nothing: the ends of the bars are in the right places", why:"The ends are right, but readers judge length. Length here says “one fifth”, which is false."}
     ]},
     {id:"t3u4-l2-x2", type:"sort", q:"Does each chart need its value axis to start at zero, or is zero optional?", buckets:["Needs a zero baseline","Zero is optional"], items:[
-      {t:"Bar chart of tonnes recycled in six towns", b:0, why:"Bars show value by length, so they start at zero."},
+      {t:"Bar chart of metric tons recycled in six towns", b:0, why:"Bars show value by length, so they start at zero."},
       {t:"Area chart of a savings balance over time", b:0, why:"The filled area claims to be the value, so it must start at zero."},
       {t:"Stacked bars of each department’s share of a budget", b:0, why:"Each segment’s length is its share; a non-zero start would distort them."},
       {t:"Line chart of a child’s height from age 2 to 10", b:1, why:"A line shows value by position. Zero height is far from the data and not meaningful here."},
@@ -1206,7 +1206,7 @@ ICA.addUnit({
    ]},
    {id:"t3u4-q10", lesson:"t3u4-l2", level:2, q:"Which chart may honestly use a value axis that starts well above zero?", options:[
      {t:"A line chart of a city’s average temperature in °C over a year", ok:true, why:"Lines show value by position, and 0 °C has no special meaning for this question; label the range."},
-     {t:"A bar chart of tonnes of waste collected per district", why:"Bars show value by length, so they need a zero baseline."},
+     {t:"A bar chart of metric tons of waste collected per district", why:"Bars show value by length, so they need a zero baseline."},
      {t:"An area chart of total savings", why:"The filled area claims to be the value, so it must start at zero."},
      {t:"A stacked bar of budget shares", why:"Segment lengths are the shares; a non-zero start distorts them."}
    ]},

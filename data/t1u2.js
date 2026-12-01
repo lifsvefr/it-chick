@@ -165,13 +165,13 @@ ICA.addUnit({
    ],
    apply:{intro:"Make your device show you the truth about your files.", tasks:[
     {t:"Turn on file name extensions", how:{
-      win:["Open **File Explorer** (the folder icon on the taskbar, or [[kbd:Win]] + [[kbd:E]]).","Select **View** in the toolbar, point to **Show**, and select **File name extensions** so it has a check mark."],
+      win:["These steps are for Windows 11. Open **File Explorer** (the folder icon on the taskbar, or [[kbd:Win]] + [[kbd:E]]).","Select **View** in the toolbar, point to **Show**, and select **File name extensions** so it has a check mark. (Windows 10: open the **View** tab and tick **File name extensions**.)"],
       mac:["Click the **Finder** icon in the Dock.","In the menu bar choose **Finder → Settings** (called **Preferences** on macOS versions before Ventura).","Click **Advanced** and check **Show all filename extensions**."],
       chromeos:["Open the **Files** app from the Launcher.","Look at any file: ChromeOS already shows the full name with its extension. Nothing to change."],
       phone:["iPhone: open **Files**, touch and hold a file, choose **Get Info** to see its kind and size.","Android: open your file app (**Files by Google**, or **My Files** on Samsung phones), tap the three dots on a file and choose **File info** or **Details**. Names vary by maker."]}},
     {t:"Find three different file types on your device", how:["Open your Documents and Downloads folders.","Find one document, one image and one other type (PDF, zip, video…).","For each, note the extension and which app opens it when you double-click or tap it."]},
     {t:"Zip a folder and unzip it again", how:{
-      win:["Make a test folder with two or three small files.","Right-click the folder → **Compress to → ZIP File** (or **Compress to ZIP file**).","Right-click the new .zip → **Extract All** → **Extract**. Compare the extracted folder with the original."],
+      win:["These steps are for Windows 11. Make a test folder with two or three small files.","Right-click the folder → **Compress to → ZIP File** (or **Compress to ZIP file**). (Windows 10: right-click → **Send to → Compressed (zipped) folder**.)","Right-click the new .zip → **Extract All** → **Extract**. Compare the extracted folder with the original."],
       mac:["Make a test folder with two or three small files.","Control-click it → **Compress**. An “Archive” or folder-named .zip appears.","Move the original folder aside, then double-click the .zip to unzip it."],
       chromeos:["In **Files**, select your test files (hold [[kbd:Ctrl]] to pick several).","Right-click → **Zip**.","Right-click the .zip → **Extract all**."],
       phone:["iPhone: in **Files**, touch and hold a folder → **Compress**; tap the .zip to expand it.","Android: in **Files by Google**, tap a .zip → **Extract**. Creating zips may need another app depending on the phone."]}}
@@ -202,7 +202,7 @@ ICA.addUnit({
       {tip:"On Windows, if OneDrive “backup” is turned on, your Desktop, Documents and Pictures may physically be stored in a OneDrive folder. Lesson 4 explains what that means."}
     ]},
     {h:"Reading and writing a path", body:[
-      "A [[path]] is the full address of a file: every folder from the top down to the file, in order, with a separator between each. It’s like a postal address from country down to flat number.",
+      "A [[path]] is the full address of a file: every folder from the top down to the file, in order, with a separator between each. It’s like a postal address from country down to apartment number.",
       {table:[
         ["System","Example path","Separator"],
         ["Windows","`C:\\Users\\Amara\\Documents\\minutes.docx`","Backslash `\\`"],
@@ -214,7 +214,7 @@ ICA.addUnit({
       {ex:"Path: `/Users/kenji/Documents/Shop/2026/invoices/2026-03-04_invoice_0147.pdf`\nRead it as: start at the top → Users → kenji’s home → Documents → Shop → 2026 → invoices → the file.", label:"Worked example: reading a path"},
       "Why bother with paths? Sometimes you must tell another person, or a program, exactly where something is. “It’s in Documents” is vague if there are three Documents folders (one on the computer, one in OneDrive, one on a USB stick).",
       {list:[
-        "**Windows:** right-click a file → **Copy as path**. The address bar also shows the path when you click into it.",
+        "**Windows:** right-click a file → **Copy as path** (on Windows 10, hold [[kbd:Shift]] while you right-click). The address bar also shows the path when you click into it.",
         "**macOS:** in Finder choose **View → Show Path Bar** to see the route along the bottom. To copy it, Control-click the file, hold [[kbd:Option]], and choose **Copy … as Pathname**.",
         "**ChromeOS:** the breadcrumb at the top of the Files app shows where you are; click any part to jump up."
       ]}
@@ -326,13 +326,13 @@ ICA.addUnit({
    ],
    apply:{intro:"Find your way around your own folders.", tasks:[
     {t:"Find your home folder and copy one file’s path", how:{
-      win:["Open **File Explorer**. Click in the address bar and type `%USERPROFILE%`, then press [[kbd:Enter]] to open your home folder.","Open **Documents**, right-click any file and choose **Copy as path**.","Paste it into a note ([[kbd:Ctrl]] + [[kbd:V]]) and read it from left to right."],
+      win:["These steps are for Windows 11. Open **File Explorer**. Click in the address bar and type `%USERPROFILE%`, then press [[kbd:Enter]] to open your home folder.","Open **Documents**, right-click any file and choose **Copy as path**. (Windows 10: hold [[kbd:Shift]] while you right-click.)","Paste it into a note ([[kbd:Ctrl]] + [[kbd:V]]) and read it from left to right."],
       mac:["Open **Finder** and press [[kbd:Shift]] + [[kbd:Cmd]] + [[kbd:H]] to open your home folder.","Choose **View → Show Path Bar** to see the route at the bottom.","Control-click a file, hold [[kbd:Option]], choose **Copy … as Pathname**, and paste it into a note."],
       chromeos:["Open **Files**. Click **My files**, then **Downloads**.","Open any subfolder and look at the breadcrumb trail at the top.","Write the route down as a path, for example My files › Downloads › …"],
       phone:["iPhone: open **Files → Browse** and tap through **On My iPhone** or **iCloud Drive**; the folder names at the top show where you are.","Android: open **Files by Google** (or your maker’s file app, such as **My Files**) and browse **Internal storage**; the path appears at the top on most phones."]}},
     {t:"Clear out your Downloads folder", how:["Open Downloads and sort by **Date modified**, newest first.","For each file: move it to a proper folder, or delete it if you no longer need it.","Leave anything you’re unsure about in a new folder called `to-sort` and come back to it this week."]},
     {t:"Delete and restore a test file", how:{
-      win:["Make a test file, then delete it.","Open **Recycle Bin** on the desktop, right-click the file and choose **Restore**."],
+      win:["These steps are for Windows 11. Make a test file, then delete it.","Open **Recycle Bin** on the desktop, right-click the file and choose **Restore**."],
       mac:["Make a test file and drag it to the **Trash**.","Click **Trash** in the Dock, select the file and choose **File → Put Back**."],
       chromeos:["Make a test file in **My files** and delete it.","In **Files**, open **Trash**, select the file and choose **Restore from trash**."],
       phone:["iPhone: delete a test file in **Files**, then go to **Browse → Recently Deleted** and tap **Recover**.","Android: in **Files by Google**, deleted items go to **Trash** (open the menu to find it) on many phones; names vary by maker."]}}
@@ -473,14 +473,14 @@ ICA.addUnit({
    ],
    apply:{intro:"Put the naming rules to work on something real.", tasks:[
     {t:"Rename five of your own files using the recipe", how:{
-      win:["In **File Explorer**, select a file and press [[kbd:F2]].","Type a new name such as `2026-03-04_topic_description_v01`. Change only the part before the dot."],
+      win:["These steps are for Windows 11. In **File Explorer**, select a file and press [[kbd:F2]].","Type a new name such as `2026-03-04_topic_description_v01`. Change only the part before the dot."],
       mac:["In **Finder**, select a file and press [[kbd:Return]].","Type the new name, leaving the extension as it is."],
       chromeos:["In **Files**, select a file and press [[kbd:Ctrl]] + [[kbd:Enter]].","Type the new name and press [[kbd:Enter]]."],
       phone:["iPhone: in **Files**, touch and hold the file → **Rename**.","Android: in **Files by Google** (or **My Files**), tap the three dots on the file → **Rename**."]}},
     {t:"Set up one project or household folder structure", how:["Choose one real area: a project, a year of household papers, a club, or a client.","Create a top folder and three to five numbered subfolders (for example `01_admin`, `02_working`, `03_final`).","Add a `00_README.txt` with two or three sentences on what goes where.","Move the files that belong there into it."]},
     {t:"Try a tag (optional)", how:{
       mac:["In **Finder**, Control-click a file → choose a colored tag, or **Tags…** to type one.","Click the tag in the Finder sidebar to see everything with it."],
-      win:["Windows lets you add **Tags** to some file types (such as photos and Office files): right-click → **Properties** → **Details** → **Tags**.","Search for `tags:yourword` in File Explorer to find them."],
+      win:["These steps are for Windows 11. Windows lets you add **Tags** to some file types (such as photos and Office files): right-click → **Properties** → **Details** → **Tags**.","Search for `tags:yourword` in File Explorer to find them."],
       chromeos:["ChromeOS Files doesn’t have tags. Use albums in Google Photos, or labels in other apps, instead."],
       phone:["Use albums in your photo app to group pictures without copying them. Use Photos on iPhone, or Google Photos or your maker’s gallery on Android."]}}
    ], proof:"Five files follow the naming recipe, and one area of your life has a simple numbered folder structure with a README."},
@@ -531,7 +531,7 @@ ICA.addUnit({
       "Cloud storage makes sharing easy, so be deliberate. There are two basic methods.",
       {list:[
         "**Invite specific people.** You type their email addresses. Only they can open the file, usually after signing in, and you can see exactly who has access.",
-        "**Share a link.** You copy a [[sharing-link]] and send it. Who can use it depends on the link setting. Google Drive’s main choices are **Restricted** (only people already given access) or **Anyone with the link**. OneDrive offers **Anyone**, **People in your organization**, **People with existing access** or **Specific people** (organization options appear in work and school accounts)."
+        "**Share a link.** You copy a [[sharing-link]] and send it. Who can use it depends on the link setting. Google Drive’s main choices are **Restricted** (only people already given access) or **Anyone with the link**. OneDrive’s current help names **Anyone**, **People in your organization** or **Only people added** (organization options appear in work and school accounts; older screens may say **Specific people**)."
       ]},
       {key:"An “Anyone with the link” link works like a house key: whoever holds it can get in, without signing in and without you knowing who they are."}
     ]},
@@ -555,7 +555,7 @@ ICA.addUnit({
         "**Links last.** A link shared years ago may still work today unless you removed it.",
         "**Folder links include everything.** Sharing a folder shares every file you later add to it."
       ]},
-      {tip:"Some services let you add an **expiry date** or **password** to a link (on OneDrive, for Microsoft 365 subscribers). Use them when available. To stop sharing, open the file’s sharing settings or **Manage access**, and remove the link or the person."},
+      {tip:"Some services let you add an **expiry date** or **password** to a link (on OneDrive, for Microsoft 365 subscribers). Use them when available. To stop sharing, open the file’s sharing settings and remove the link or the person (on OneDrive, **Remove access** stops all sharing; older screens call this area **Manage access**)."},
       {warn:"Never share passport scans, medical records, tax files or anything with ID numbers through an “anyone” link. Invite specific people instead."}
     ]},
     {h:"Sync conflicts", body:[
@@ -565,7 +565,7 @@ ICA.addUnit({
       {tip:"Online editors such as Google Docs, Microsoft 365 on the web and iWork for iCloud let several people edit **one** copy at the same time, which avoids most conflicts. Working offline on shared files is where conflicts come from."}
     ]},
     {h:"Storage limits", body:[
-      "Every cloud account has a [[storage-quota]]. These are the free tiers at the time of writing. Google gives **15 GB** per account, **shared** across Gmail, Google Drive and Google Photos. Apple gives **5 GB** of iCloud storage, which also holds iPhone backups and iCloud Photos. Microsoft gives **5 GB** of OneDrive storage. Paid plans offer more. Check your provider’s current plans, because they change.",
+      "Every cloud account has a [[storage-quota]]. These are the free tiers at the time of writing. Google gives **up to 15 GB** per account, **shared** across Gmail, Google Drive and Google Photos. (Google’s help page says “up to”, so some new accounts may start with less.) Apple gives **5 GB** of iCloud storage, which also holds iPhone backups and iCloud Photos. Microsoft gives **5 GB** of OneDrive storage. Paid plans offer more. Check your provider’s current plans, because they change.",
       "When you reach the limit, new files stop uploading or syncing. With Google, your email can be affected too, because it shares the same space. You’ll see warnings first. You have four options. Delete large files you don’t need (videos are usually the biggest). Empty the cloud trash (deleted files often still count). Move old material to an external drive. Or pay for more.",
       {tip:"Look at what uses your space before paying: Google One storage, iPhone **Settings → [your name] → iCloud**, and OneDrive’s storage page each show a breakdown."}
     ]}
@@ -609,7 +609,7 @@ ICA.addUnit({
       {v:15, tol:0.05, why:"Drive doesn’t get its own 15 GB; the allowance is shared across three services."},
       {v:12.7, tol:0.05, why:"That’s how much is used (3.2 + 9.5). Subtract it from 15 to find what’s left."}
     ]},
-    {id:"t1u2-l4-x7", type:"mcq", q:"Hana edits `shopping-list.docx` on her laptop on a train with no signal, while her flatmate edits the same file at home. When the laptop reconnects, Hana sees two files, one with her laptop’s name added. What happened and what should she do?", options:[
+    {id:"t1u2-l4-x7", type:"mcq", q:"Hana edits `shopping-list.docx` on her laptop on a train with no signal, while her roommate edits the same file at home. When the laptop reconnects, Hana sees two files, one with her laptop’s name added. What happened and what should she do?", options:[
       {t:"A sync conflict; she should merge the two, then delete the extra", ok:true, why:"The app kept both versions rather than silently throwing one away. Comparing and merging by hand is the fix; editing online together avoids it."},
       {t:"A virus copied the file; she should delete both", why:"Duplicates with a device name added are the normal sign of a sync conflict, not malware. Deleting both would lose both people’s work."},
       {t:"The cloud is broken; she should stop using sync", why:"This is the expected, safe behavior when two edits happen apart."},
@@ -619,7 +619,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at how your own cloud storage behaves.", tasks:[
     {t:"Find your sync status and offline settings", how:{
-      win:["Click the **OneDrive** cloud icon in the taskbar’s notification area to see whether files are up to date. (If you use Google Drive for desktop or another app, open its icon instead.)","In File Explorer, open your OneDrive folder and look at the **Status** column: blue cloud, green check mark or green circle.","Right-click a folder you need on trips → **Always keep on this device**."],
+      win:["These steps are for Windows 11. Click the **OneDrive** cloud icon in the taskbar’s notification area to see whether files are up to date. (If you use Google Drive for desktop or another app, open its icon instead.)","In File Explorer, open your OneDrive folder and look at the **Status** column: blue cloud, green check mark or green circle.","Right-click a folder you need on trips → **Always keep on this device**."],
       mac:["In Finder, select **iCloud Drive** in the sidebar and look for status icons next to items.","Control-click a file → **Keep Downloaded** (macOS Sequoia and later) or **Download Now** for things you need offline.","Optional: open **System Settings → [your name] → iCloud** and look for **Optimize Mac Storage**. On some macOS versions it is inside the **iCloud Drive** or **Drive** settings."],
       chromeos:["Open **Files** → **Google Drive**.","Select a file or folder you need offline and turn on **Available offline** at the top.","If the option is missing, first check **Offline** in Google Drive’s settings on the web (drive.google.com, Settings)."],
       phone:["iPhone: open **Files → Browse → iCloud Drive**; a cloud-with-arrow icon means it isn’t downloaded yet.","Android: open **Google Drive**, tap the three dots on a file → **Make available offline**."]}},
@@ -773,7 +773,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Build a backup you’ve proved. This is the most valuable hour in the unit.", tasks:[
     {t:"Turn on a backup for your computer", how:{
-      win:["For a separate copy, connect an external drive. Open **Control Panel → System and Security → File History**, and select **Turn on**. Use **Select drive** if needed.","For an off-site copy: press Start, type `backup`, open **Windows Backup**, and choose which folders to back up to OneDrive (needs enough OneDrive space)."],
+      win:["These steps are for Windows 11. For a separate copy, connect an external drive. Open **Control Panel → System and Security → File History**, and select **Turn on**. Use **Select drive** if needed.","For an off-site copy: press Start, type `backup`, open **Windows Backup**, and choose which folders to back up to OneDrive (needs enough OneDrive space)."],
       mac:["Connect an external drive.","Open **Apple menu → System Settings → General → Time Machine** and click **Add Backup Disk** (or the **+** button).","Choose the drive, turn on encryption if offered, and let the first backup finish."],
       chromeos:["Make sure files you care about are in **Google Drive**, not in **My files** alone.","For a second copy, plug in an external drive and copy important folders to it in **Files**, then **Eject** it."]}},
     {t:"Turn on your phone’s backup", how:{phone:[
@@ -781,7 +781,7 @@ ICA.addUnit({
       "Android: **Settings → Google → All services → Backup**, make sure backup is on, then tap **Back up now**. Menu names vary by maker and Android version.",
       "Both: check your photo app (iCloud Photos, Google Photos or your maker’s gallery) is set to back up photos."]}},
     {t:"Do a restore test", how:{
-      win:["Open File Explorer, right-click a folder that File History backs up → **Restore previous versions**.","Pick a version, expand **Restore** → **Restore to…** and choose a new `restore-test` folder. Open the files."],
+      win:["These steps are for Windows 11. Open File Explorer, right-click a folder that File History backs up → **Show more options** → **Restore previous versions**. (Windows 10: **Restore previous versions** is in the first right-click menu.)","Pick a version, expand **Restore** → **Restore to…** and choose a new `restore-test` folder. Open the files."],
       mac:["Open the folder in Finder, then open **Time Machine** from the menu bar icon or the Applications folder.","Pick a backup, select a file, and click **Restore**; Time Machine asks before replacing anything. Open the restored file."],
       chromeos:["Open a file from your external drive or from Google Drive on another device (a phone or a different computer), and check it opens."],
       phone:["Open your photo backup on the web (icloud.com/photos or photos.google.com) and check recent photos are there.","Check the last backup date in your phone’s backup settings."]}}
@@ -901,7 +901,7 @@ ICA.addUnit({
       "A [[file-extension]] is the short code at the end of a file name, after the last dot: `.docx`, `.jpg`, `.pdf`. It’s like the label on a jar: it tells your computer what’s inside, so it can pick the right app and icon.",
       "Windows and Mac **hide** most extensions unless you switch them on. That looks tidy, but it hides useful clues. Criminals use this: a file called `invoice.pdf.exe` shows up as `invoice.pdf` when extensions are hidden, but it is really a program.",
       {tip:"Turn extensions on. Windows 11: File Explorer → **View → Show → File name extensions**. Mac: Finder → **Settings → Advanced → Show all filename extensions**. ChromeOS already shows them."},
-      "Remember the one rule: the real extension is whatever comes after the **last** dot. Everything before it is just name. And changing an extension doesn’t change what’s inside. It’s like relabelling a jar of jam as honey. The jam is still jam."
+      "Remember the one rule: the real extension is whatever comes after the **last** dot. Everything before it is just name. And changing an extension doesn’t change what’s inside. It’s like relabeling a jar of jam as honey. The jam is still jam."
      ],
      builder:[
       "The operating system keeps a list linking each extension to a default app. That’s why double-clicking `notes.txt` opens a text editor while `notes.docx` opens a word processor. You can change the default: Windows **Settings → Apps → Default apps**, or right-click → **Open with → Choose another app**; Mac **Get Info → Open with → Change All**.",
@@ -1116,7 +1116,7 @@ ICA.addUnit({
       "Most people use cloud storage through a **sync app**, which keeps a local folder and the cloud copy identical (see {{sync}}). You can also use it just through a website or phone app.",
       {table:[
         ["Free tier (checked Oct 2026)","Shared with"],
-        ["Google: 15 GB","Gmail, Google Drive and Google Photos together"],
+        ["Google: up to 15 GB","Gmail, Google Drive and Google Photos together"],
         ["Apple iCloud: 5 GB","iPhone/iPad backups, iCloud Photos, iCloud Drive, other app data"],
         ["Microsoft OneDrive: 5 GB","OneDrive files; check Microsoft’s current terms for what else counts"]
       ]},
@@ -1127,7 +1127,7 @@ ICA.addUnit({
      pro:[
       "Providers achieve durability by replicating or erasure-coding data across disks, servers and often sites; that protects against hardware failure, not against user actions that the system is designed to faithfully replicate (deletion, overwrite, ransomware encryption).",
       "Consider: **jurisdiction and data residency** (where data is stored and which laws apply), **encryption** (most services encrypt in transit and at rest but hold the keys; options such as Apple’s Advanced Data Protection provide end-to-end encryption where the provider can’t read most data, at the cost of harder recovery), **account recovery** (recovery codes and trusted contacts), **organizational policies** (work accounts are controlled by administrators and may be removed when you leave), and **exit** (Google Takeout and similar tools export your data).",
-      "Shared storage pools (Google’s 15 GB across services) and family plans complicate quotas: one member’s videos can fill shared space. Business and education plans often have different retention, sharing restrictions and administrator recovery options than personal ones.",
+      "Shared storage pools (Google’s free storage of up to 15 GB across services) and family plans complicate quotas: one member’s videos can fill shared space. Business and education plans often have different retention, sharing restrictions and administrator recovery options than personal ones.",
       "Availability is not the same as durability: providers publish service-level targets for uptime, and outages, while rare, happen. If you must reach certain files during an outage or with no connectivity (travel, emergencies), keep them pinned offline or on local storage as well.",
       "Finally, read what a provider does with inactive accounts: some delete content from accounts unused for a long period, which matters for archives you rarely open."
      ]},
@@ -1206,10 +1206,10 @@ ICA.addUnit({
       {table:[
         ["Service","Link options","Roles"],
         ["Google Drive","**Restricted** (only people added) or **Anyone with the link**; some files can be **Public** on the web","Viewer, Commenter, Editor"],
-        ["OneDrive","**Anyone**, **People in your organization** (work/school), **People with existing access**, **Specific people**","Allow editing on/off; Word documents can open in review mode only"]
+        ["OneDrive","**Anyone**, **People in your organization** (work/school), **Only people added** (older screens: **Specific people**)","Can view, Can review, Can edit"]
       ]},
       "Things people don’t expect: Google Drive editors can reshare and change permissions by default (the owner can turn this off); viewers and commenters can download unless you turn that off; anyone who opens a link you shared can see your name and email as owner; and people who open an anyone-link without signing in appear anonymously.",
-      "On OneDrive, **expiry dates** and **passwords** on links are available to Microsoft 365 subscribers. To stop sharing: OneDrive → select the item → details pane → **Manage access** → remove the link or person. Google Drive → **Share** → change General access to **Restricted** or remove people.",
+      "On OneDrive, **expiry dates** and **passwords** on links are available to Microsoft 365 subscribers. To stop sharing: OneDrive → select the item → **Share** → remove the link or person, or choose **Remove access** to make it private again (older screens: details pane → **Manage access**). Google Drive → **Share** → change General access to **Restricted** or remove people.",
       {tip:"Review your **Shared** list a few times a year and remove links you no longer need."},
       "Teaching example: a parents’ group sharing a fundraising spreadsheet. The treasurer gets **Editor**; committee members get **Commenter**; everyone else gets a separate PDF summary, or **Viewer**. When the fundraiser ends, the owner removes access or changes the link to **Restricted**, so the list of families and payments doesn’t stay open indefinitely."
      ],
@@ -1237,7 +1237,7 @@ ICA.addUnit({
         ["OneDrive","Right-click the file (on the web or in File Explorer) → **Version history**","Kept for 30 days"],
         ["Google Docs, Sheets, Slides","**File → Version history**","Their own history; you can name versions"],
         ["Google Drive (uploaded files)","Right-click or **More** (⋮) → **Manage versions** (in some layouts under **File information**)","A version may be deleted after 30 days or once 100 newer ones exist, unless you choose **Keep forever**"],
-        ["Windows File History","Right-click a folder → **Restore previous versions**","As long as the external drive keeps them"],
+        ["Windows File History","Right-click a folder → **Show more options** → **Restore previous versions**","As long as the external drive keeps them"],
         ["Mac Time Machine; Mac apps","Time Machine, or **File → Revert To → Browse All Versions** in many apps","Until the backup drive is full"]
       ]},
       "Restoring an older version usually makes it the current version; the one you replaced becomes another entry in the history. To be safe, download or copy the old version instead of restoring over the current one when unsure.",
@@ -1266,7 +1266,7 @@ ICA.addUnit({
       {table:[
         ["Tool","Where to find it","Notes"],
         ["Time Machine (Mac)","System Settings → General → Time Machine","Hourly for 24 hours, daily for a month, weekly before that; deletes the oldest when full"],
-        ["File History (Windows)","Control Panel → System and Security → File History","External or network drive; restore via **Restore previous versions**"],
+        ["File History (Windows)","Control Panel → System and Security → File History","External or network drive; restore via right-click → **Show more options** → **Restore previous versions**"],
         ["Windows Backup","Start → type “backup”, or Settings → Accounts → Windows backup","Desktop, Documents, Pictures, Videos, Music to OneDrive, plus settings"],
         ["iCloud Backup (iPhone)","Settings → [your name] → iCloud → iCloud Backup","Runs when charging, on Wi-Fi and locked"],
         ["Google backup (Android)","Settings → Google → All services → Backup (varies)","Apps, contacts, call history, settings, SMS; photos via Google Photos"]
@@ -1334,7 +1334,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Tool","How to restore a file"],
-        ["File History (Windows)","Right-click the folder → **Restore previous versions** → pick a version → **Restore → Restore to…** a new location"],
+        ["File History (Windows)","Right-click the folder → **Show more options** → **Restore previous versions** → pick a version → **Restore → Restore to…** a new location"],
         ["Time Machine (Mac)","Open the folder, enter Time Machine, pick a date, select the file → **Restore**"],
         ["OneDrive","Website → **Recycle bin** for deleted items; right-click a file → **Version history** for older versions"],
         ["Google Drive","**Trash** → **Restore**; for uploaded files, **Manage versions**"],
@@ -1431,11 +1431,11 @@ ICA.addUnit({
      {t:"Zip files undo any changes made to the files inside them", why:"Zip doesn’t undo changes; the edited copy simply wasn’t saved back into the zip."},
      {t:"Her document turned into a PDF", why:"Nothing converts the format. The issue is where the saved copy went."},
      {t:"Windows can’t open documents inside zips at all", why:"It can open them for reading; saving is where the trouble starts."}]},
-   {id:"t1u2-q09", lesson:"t1u2-l1", level:3, q:"Tomás must send a volunteer rota that three coordinators will keep updating, and a finished poster for a printer. What should he send?", options:[
-     {t:"The rota as an editable or shared file; the poster as a PDF", ok:true, why:"Editable for things others will change; PDF for finished things that must look exact."},
-     {t:"Both as PDFs, so that nobody can change either of them by mistake", why:"The coordinators need to change the rota, which PDFs make awkward."},
+   {id:"t1u2-q09", lesson:"t1u2-l1", level:3, q:"Tomás must send a volunteer schedule that three coordinators will keep updating, and a finished poster for a printer. What should he send?", options:[
+     {t:"The schedule as an editable or shared file; the poster as a PDF", ok:true, why:"Editable for things others will change; PDF for finished things that must look exact."},
+     {t:"Both as PDFs, so that nobody can change either of them by mistake", why:"The coordinators need to change the schedule, which PDFs make awkward."},
      {t:"Both as editable files", why:"A printer needs fixed layout and fonts; an editable file may shift or lack fonts."},
-     {t:"Both as .txt files", why:"Plain text loses the poster’s design and the rota’s layout."}]},
+     {t:"Both as .txt files", why:"Plain text loses the poster’s design and the schedule’s layout."}]},
    /* Lesson 2 */
    {id:"t1u2-q10", lesson:"t1u2-l2", level:1, q:"What is a path?", options:[
      {t:"The full address of a file on the computer", ok:true, why:"For example `C:\\Users\\Amara\\Documents\\minutes.docx`."},
@@ -1560,8 +1560,8 @@ ICA.addUnit({
      {t:"The files will become PDFs", why:"Sharing doesn’t change formats."},
      {t:"Only the club leader will be able to open the folder", why:"An anyone-link is the opposite of restricted."}]},
    {id:"t1u2-q34", lesson:"t1u2-l4", level:2, q:"Tomás has a free Google Account. His Google Photos backups have filled it. What else may stop working?", options:[
-     {t:"Gmail and Google Drive, which share the same 15 GB", ok:true, why:"Google’s free storage is shared across Gmail, Drive and Photos."},
-     {t:"Nothing else, because each Google service has its own 15 GB", why:"It’s one shared allowance."},
+     {t:"Gmail and Google Drive, which share the same free storage", ok:true, why:"Google’s free storage is shared across Gmail, Drive and Photos."},
+     {t:"Nothing else, because each Google service has its own free storage", why:"It’s one shared allowance."},
      {t:"His phone’s camera", why:"The camera keeps working; only cloud uploads stop."},
      {t:"His Wi-Fi", why:"Cloud storage limits don’t affect your internet connection."}]},
    {id:"t1u2-q35", lesson:"t1u2-l4", level:3, q:"Mei edits a shared spreadsheet offline on a plane while a colleague edits it at the office. Afterwards there are two copies, one with her laptop’s name added. What should she do?", options:[

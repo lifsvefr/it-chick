@@ -532,7 +532,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 ===================== */
   {id:"t1u9-l4", title:"Organizing data", minutes:55,
-   hook:{q:"A spending sheet’s Category column holds “Food”, “Food ” (with a space at the end) and “Foods”. How many different categories will a filter show?", options:["One: they all mean food","Two: only “Foods” is different","Three: each one is different"], answer:2, reveal:"**Three.** To a spreadsheet, an invisible space at the end or one extra letter makes an entry different. So a filter lists them separately, and COUNTIF misses the odd ones out. This lesson shows how to lay data out tidily and keep entries consistent. It also shows how to sort and filter without scrambling anything."},
+   hook:{q:"A spending sheet’s Category column holds “Food”, “Food ” (with a space at the end) and “Foods”. How many different categories does the spreadsheet treat them as?", options:["One: they all mean food","Two: only “Foods” is different","Three: each one is different"], answer:2, reveal:"**Three.** To a spreadsheet, an invisible space at the end or one extra letter makes an entry different. COUNTIF, lookups and pivot tables treat them as three different things, so totals miss the odd ones out. A filter list may even show “Food” and “Food ” as one item, which makes the problem harder to spot. This lesson shows how to lay data out tidily and keep entries consistent. It also shows how to sort and filter without scrambling anything."},
    goals:[
      "Lay data out as a tidy table: one row per record, one column per variable, one value per cell",
      "Spot layouts that break sorting, filtering and formulas, such as merged cells and totals in the middle",
@@ -568,7 +568,7 @@ ICA.addUnit({
     ]},
     {h:"Headers, consistent entries, no merged cells", body:[
       "A tidy table has **one [[header-row|header row]]** with a short, unique name for each column. Above the data there is nothing else, except perhaps a title that is separated by a blank row.",
-      "**Consistent entries** matter more than people expect. To a spreadsheet, “Food”, “food ” (with a trailing space) and “Foods” are three different things in a filter, and COUNTIF won’t match the stray-space one. Lesson 1’s rule applies too: dates should be real dates, numbers real numbers, codes stored as text.",
+      "**Consistent entries** matter more than people expect. To a spreadsheet, “Food”, “food ” (with a trailing space) and “Foods” are three different things to COUNTIF, lookups and pivot tables, and COUNTIF won’t match the stray-space one. A filter list may even show “Food” and “food ” as one item, which hides the problem. Lesson 1’s rule applies too: dates should be real dates, numbers real numbers, codes stored as text.",
       "Stray spaces at the start or end of an entry are invisible, so they’re easy to miss. The `TRIM` function removes them (and squeezes runs of spaces in the middle down to one): `=TRIM(A2)` gives a cleaned copy of A2. It also works inside another formula, such as a lookup: `=XLOOKUP(TRIM(E2), A2:A5, B2:B5)`.",
       {lab:"fx-trim", t:"Practice: fix a lookup that fails because of hidden spaces"},
       "**Avoid merged cells inside data.** Merging joins several cells into one big one. It’s fine for a title on a printout, but in a data range it breaks sorting, filtering and copying. Apple’s Numbers help says plainly that you can’t sort rows with merged cells, and filtering may be unavailable until you unmerge them. Other apps refuse or behave unpredictably too.",
@@ -648,7 +648,7 @@ ICA.addUnit({
       {v:3, tol:0, why:"That’s the number of month columns. Each of the 5 plots has a row for each of the 3 months: 15."}
     ]},
     {id:"t1u9-l4-x3", type:"mcq", q:"Amara selects only column B (Hours) of her volunteer table and sorts it largest to smallest. Excel shows a warning, and she chooses “Continue with the current selection”. What has happened?", options:[
-      {t:"The hours moved but the names didn’t, so records are mixed up", ok:true, why:"Right. Only the selected column moved, so most names now have someone else’s hours. She should Undo straight away, then sort again with “Expand the selection” (or by clicking a single cell in the table first)."},
+      {t:"The hours moved but the names didn’t, so records are mixed up", ok:true, why:"Right. Only the selected column moved, so most names now have someone else’s hours. She should Undo right away, then sort again with “Expand the selection” (or by clicking a single cell in the table first)."},
       {t:"The whole table was sorted, because Excel always keeps rows together", why:"Excel warned her because it would not keep rows together if she continued with only column B selected."},
       {t:"Nothing changed, because you can’t sort numbers", why:"Numbers sort largest to smallest perfectly well; that part worked. The problem is what it did to the records."},
       {t:"The hours were deleted and replaced with ranks", why:"Sorting never deletes or replaces values; it only moves them. Here it moved them without their names."}
@@ -682,7 +682,7 @@ ICA.addUnit({
      {t:"Tidy, then sort safely", app:{
        ms:["Type a small table with a header row and 6–10 records, using one value per cell (for example Name, Date, Category, Amount).","Add an **ID** column: type 1 and 2 in the first two rows, select both and fill down.","Click a single cell in the table and choose **Data → Sort**. Check **My data has headers**, choose Amount, **Largest to Smallest**, and click **OK**.","Check two rows. Then sort by ID, **Smallest to Largest**, to restore the original order."],
        google:["Type a small table with a header row and 6–10 records, using one value per cell.","Add an **ID** column: type 1 and 2 in the first two rows, select both and drag the fill handle down.","Select the whole table, then **Data → Sort range → Advanced range sorting options**. Check **Data has header row**, choose Amount and **Z → A**, and click **Sort**.","Check two rows, then sort by ID A → Z to restore the order."],
-       libre:["Type a small table with a header row and 6–10 records, using one value per cell.","Add an **ID** column: type 1 and 2, select both and fill down.","Click a cell in the table and choose **Data → Sort**. On the **Options** tab check that **Range contains column labels** is checked. Sort by Amount, **Descending**, and click **OK**.","Check two rows, then sort by ID ascending to restore the order."],
+       libre:["Type a small table with a header row and 6–10 records, using one value per cell.","Add an **ID** column: type 1 and 2, select both and fill down.","Click a cell in the table and choose **Data → Sort**. On the **Sort Criteria** tab, under **Sort Options**, check that **Range contains column labels** is checked. Sort by Amount, **Descending**, and click **OK**.","Check two rows, then sort by ID ascending to restore the order."],
        apple:["Type a small table with one header row and 6–10 records, using one value per cell.","Add an **ID** column: type 1 and 2, select both and drag the yellow autofill dot down.","Click the table and open the **Organize** sidebar → **Sort**. Choose **Sort Entire Table**, click **Add a Column**, and choose Amount and **Descending**. Then choose **Sort Now** if it appears.","Check two rows, then sort by ID ascending to restore the order."]
      }},
      {t:"Filter and freeze", app:{
@@ -782,7 +782,7 @@ ICA.addUnit({
         "**Excel:** **Data → From Text/CSV**, choose the file, then **Transform Data**. Select each code column and set **Data Type → Text** (choose **Replace current**), then **Close & Load**. Desktop Excel’s **Automatic Data Conversion** options (Lesson 1) also apply when you open CSV files.",
         "**Google Sheets:** **File → Import → Upload**, choose the file, an import location and the separator, then **Import**. If the dialog offers to convert text to numbers, dates and formulas, uncheck it to keep codes exactly as written.",
         "**LibreOffice Calc:** open the CSV and the **Text Import** dialog appears. Choose the character set (UTF-8) and separator, click a code column in the preview and set **Column type** to **Text**. Untick **Detect special numbers** if dates are being guessed.",
-        "**Numbers:** open the CSV with **File → Open**, then check code columns straight away. If zeros are already gone, reformatting won’t bring them back; you’d need to fix the source or retype them."
+        "**Numbers:** open the CSV with **File → Open**, then check code columns right away. If zeros are already gone, reformatting won’t bring them back; you’d need to fix the source or retype them."
       ]},
       "Separators vary too. In countries that use a decimal comma, many programs write CSV files with semicolons between values. Import dialogs let you choose the separator, and Google Sheets can detect it automatically.",
       {warn:"Never “fix” a CSV by opening and saving it repeatedly in a spreadsheet app. Each round trip can apply the same guesses again. Keep the original file untouched, and work on a copy."},
@@ -948,7 +948,7 @@ ICA.addUnit({
     summary:"A spreadsheet is a grid of cells that hold values and formulas; files are workbooks, pages are sheets, and every cell has an address.",
     levels:{
      starter:[
-      "A spreadsheet is like squared paper where each square can hold a number, a word, a date, or a small calculation that keeps itself up to date. People use them for budgets, price lists, class scores, rotas and research data.",
+      "A spreadsheet is like squared paper where each square can hold a number, a word, a date, or a small calculation that keeps itself up to date. People use them for budgets, price lists, class scores, schedules and research data.",
       {list:["The whole file is a **workbook** (Google Sheets calls it a spreadsheet).","Each page is a **worksheet**, or sheet, with a tab of its own.","Each box is a **cell**. Its address is its column letter and row number: B2 is column B, row 2.","A **range** is a block of cells, written like `A2:A10` (from A2 to A10)."]},
       "The common apps are Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. Free options exist for all of them: Excel for the web with a free Microsoft account, Google Sheets with a Google account, LibreOffice (free and open source) and Numbers on Apple devices.",
       {key:"The cell shows a result; the formula bar shows what the cell really holds."}
@@ -1246,12 +1246,12 @@ ICA.addUnit({
       "**Filter** shows only the rows you choose and hides the rest. Nothing is deleted.",
       "**Freeze** keeps the header row on screen while you scroll.",
       "**Data validation** limits what can be typed, for example a dropdown of allowed choices.",
-      {warn:"Sorting a single selected column breaks every record: names stay put while their numbers move. Undo straight away if it happens."},
+      {warn:"Sorting a single selected column breaks every record: names stay put while their numbers move. Undo right away if it happens."},
       "Numbers sort smallest to largest, text A to Z, dates oldest to newest. A column that mixes numbers and text sorts in an odd order, another reason to keep one kind of value per column."
      ],
      builder:[
       {table:[["Task","Excel","Google Sheets"],["Sort","Data → Sort (My data has headers)","Data → Sort range → Advanced range sorting options (Data has header row)"],["Filter","Data → Filter","Data → Create a filter; Data → Create filter view"],["Freeze header","View → Freeze Panes → Freeze Top Row","View → Freeze → 1 row"],["Validation","Data → Data Validation","Insert → Dropdown, or Data → Data validation"],["Table","Insert → Table (Ctrl+T)","Format → Convert to table"]]},
-      {table:[["Task","LibreOffice Calc","Numbers"],["Sort","Data → Sort (Options: Range contains column labels)","Organize sidebar → Sort → Sort Entire Table"],["Filter","Data → AutoFilter","Column arrow → Quick Filter, or Organize → Filter"],["Freeze header","View → Freeze Cells → Freeze First Row","Format → Table → Headers & Footer → Freeze Header Rows"],["Validation","Data → Validity","Format → Cell → Data Format → Pop-Up Menu"]]},
+      {table:[["Task","LibreOffice Calc","Numbers"],["Sort","Data → Sort (Sort Criteria: Range contains column labels)","Organize sidebar → Sort → Sort Entire Table"],["Filter","Data → AutoFilter","Column arrow → Quick Filter, or Organize → Filter"],["Freeze header","View → Freeze Cells → Freeze First Row","Format → Table → Headers & Footer → Freeze Header Rows"],["Validation","Data → Validity","Format → Cell → Data Format → Pop-Up Menu"]]},
       "Before a big sort, add an ID column (1, 2, 3 …) so you can restore the original order. Desktop Excel’s **Sort Warning** offers to **Expand the selection** when you’ve selected one column of a larger table: accept it.",
       "Filters hide rows but SUM still includes them; use SUBTOTAL (for example `=SUBTOTAL(109, C2:C40)` in Excel and Google Sheets) for a total of visible rows only.",
       "**Ties.** Add a second sort rule for rows with the same value (Excel: **Add Level**; Google Sheets: **Add another sort column**; LibreOffice Calc: **Sort Key 2**; Numbers: **Add a Column** in the Sort rules)."
@@ -1610,7 +1610,7 @@ ICA.addUnit({
      {t:"Summarizing tidy data by categories, like sales per month", ok:true, why:"You choose rows, columns and values, and the app builds the summary in a few clicks."},
      {t:"Rotating a chart or table by 90 degrees so it fits on the page", why:"“Pivot” here means rearranging a summary, not rotating a picture."},
      {t:"Locking the header row", why:"That’s freezing panes."},
-     {t:"Checking spelling in a column", why:"Pivot tables summarise; data validation and filters help with spelling problems."}
+     {t:"Checking spelling in a column", why:"Pivot tables summarize; data validation and filters help with spelling problems."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t1u9-q37", lesson:"t1u9-l5", level:1, q:"Which chart best shows how a value changed month by month over two years?", options:[
