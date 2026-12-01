@@ -36,8 +36,8 @@ ICA.addCapstone({
      write:"Your findings table in short form: item, result, date. Count your Gaps."},
     {t:"Audit files, backups and recovery", units:["t1u2", "t1u7"],
      how:[
-      "Map where the important files live: on the device, synced to a cloud, or online-only (Unit 2, Lesson 4). Name the folders, not their contents.",
-      "Count the copies of the most precious files against the {{rule-321|3-2-1 rule}} (Unit 2, Lesson 5). Remember that sync is not a backup: a deletion syncs too.",
+      "Map where the important files live: on the device, synced to a cloud, or online-only (Unit 2, Lesson 7). Name the folders, not their contents.",
+      "Count the copies of the most precious files against the {{rule-321|3-2-1 rule}} (Unit 2, Lesson 9). Remember that sync is not a backup: a deletion syncs too.",
       "Do a {{restore-test|restore test}}: bring back one file from a backup, open it, and write down the date and how long it took.",
       "Review who can open two shared files or folders, and narrow any “anyone with the link” share that doesn’t need it (Unit 2, Lesson 4).",
       "Check how full the device and the cloud account are (Unit 1, Lesson 10), and run the factory-reset readiness check from Unit 7, Lesson 5 (don’t reset)."
