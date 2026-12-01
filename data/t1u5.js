@@ -1,477 +1,897 @@
 /* Track 1 · Unit 5 · Privacy, rights and digital wellbeing */
 ICA.addUnit({
   id:"t1u5", track:"t1", n:5, title:"Privacy, rights and digital wellbeing", icon:"🛡️",
-  blurb:"How your data is collected and traded. The settings and legal rights that give you control. How to use other people’s work fairly. How to look after your attention and your safety online.",
+  blurb:"How your data is collected and traded, and the settings and rights that give you control. You see a cookie and a browser fingerprint with your own eyes in the Web Lab, change real settings on your phone, and write a data request. Then you learn to reuse other people’s work fairly, and to look after your attention and your safety online.",
   goals:[
-    "Explain how apps, websites, trackers and data brokers build a picture of you, and what browsers do about it today",
-    "Use the privacy checkups, location, ad and permission settings in your main accounts and devices",
-    "Describe the rights data-protection laws give you, read a privacy policy quickly and make a data access request",
+    "Explain how apps, websites, trackers and data brokers build a picture of you",
+    "Use the privacy tools in your browser, your main accounts and your phone, including location and photo settings",
+    "Describe the rights data-protection laws give you, find out which law covers you, and make a data access request",
     "Use copyrighted and openly licensed work correctly, and credit Creative Commons work properly",
-    "Recognize attention-grabbing design, use screen-time tools without guilt, and respond safely to harassment"
+    "Recognize designs that pull at your attention, and use screen-time tools without guilt",
+    "Respond safely to harassment, doxxing and image-based abuse, and support someone else"
   ],
   read:[
     {book:"wss", where:"Chapter 1, “Technology in Everyday Life and Business”, Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”", note:"Read “Internet and Web Privacy”, “Cookies”, “Browsing History”, “Posting on Social Media” and “Ensuring Privacy”. The security parts repeat Unit 3."},
     {book:"ics", where:"Background reading: Chapter 14, Section 14.3 “Governing the Use of Cyber Resources”", note:"Written for computer science students, and mostly about responsible computing in organizations. Skim it for the parts on using data responsibly."}
   ],
   lessons:[
-  /* ===================== LESSON 1 ===================== */
-  {id:"t1u5-l1", title:"Your digital footprint", minutes:50,
-   hook:{q:"A shop sends you a marketing email. How can it know whether you opened it?", options:["It can’t know that","A tiny, invisible image in the email reports back when it loads","Your email provider sends the shop a list of readers","Only if you agree to send a read receipt"], answer:1, reveal:"Often through a **tracking pixel**: a tiny, usually invisible image that tells its owner when, and on which device, the email was opened. It’s one of many quiet ways your [[passive-footprint|passive footprint]] grows. This lesson shows what apps and websites collect, how tracking follows you from site to site, and why it matters."},
+  /* ===================== LESSON 1 · Your digital footprint ===================== */
+  {id:"t1u5-l1", title:"Your digital footprint", minutes:70,
+   hook:{q:"Kenji has never told a shopping app that he has knee pain. Could the app still have “knee problems” on record about him?", options:["No: an app only knows what you tell it","Yes: it can guess from what he searches for and looks at","Only if he paid with a credit card","Only if a doctor shares his medical records"], answer:1, reveal:"**Yes.** Apps and websites record what you look at, and software can turn that record into guesses about you. A week of searches for knee exercises and knee supports is enough. This lesson shows the three kinds of data that organizations hold about you: what you give them, what they record, and what they guess. It also covers the companies that buy and sell it."},
    goals:[
-     "Tell apart your active and passive digital footprint",
-     "Describe what apps and websites collect, including what they infer",
-     "Explain in plain words how third-party cookies, tracking pixels, device fingerprinting and advertising IDs follow you",
-     "Describe what each major browser does about third-party cookies today",
-     "Explain what data brokers and targeted advertising are, and why they matter"
+     "Tell apart your active and your passive digital footprint",
+     "Sort what apps collect into provided, observed and inferred data",
+     "Read an app’s privacy label on your phone",
+     "Explain what data brokers and people-search sites are, and why your footprint matters"
    ],
    learn:[
     {h:"Footprints you leave on purpose, and by accident", body:[
-      {lead:"Every time you go online you leave traces. Some you choose to leave. Many you never see."},
-      "Imagine walking across a beach. You might write your name in the sand on purpose. But you also leave footprints with every step, without thinking about it, and someone could follow them to see where you went, how fast and where you stopped. Your [[digital-footprint|digital footprint]] is the same idea: the record of what you do online, and what can be worked out from it.",
-      "It has two parts:",
+      {lead:"Every time you go online you leave traces. You choose to leave some of them. Many you never see."},
+      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. The practice times allow for typing on a phone, which is slower than most people expect.",
+      "Imagine walking across a beach. You might write your name in the sand on purpose. But you also leave a footprint with every step, without thinking about it. Someone could follow those footprints and see where you went and where you stopped.",
+      "Your [[digital-footprint|digital footprint]] is the same idea online: the record of what you do, and what can be worked out from it. It has two parts, an active one and a passive one.",
       {list:[
-        "Your [[active-footprint|active footprint]]: things you share deliberately. A post, a product review, a profile photo, a comment in a community group, a form you fill in.",
-        "Your [[passive-footprint|passive footprint]]: things collected about you as a side effect. Which pages you visited and for how long, where your phone was, which ads you tapped, what device you use, who you message and when."
+        "Your [[active-footprint|active footprint]]: things you share on purpose. A post, a product review, a profile photo, a comment in a community group, a form you fill in.",
+        "Your [[passive-footprint|passive footprint]]: things recorded about you as a side effect. Which pages you visited and for how long, where your phone was, which ads you tapped, what device you use, who you message and when."
       ]},
       {table:[
         ["Situation","Active footprint","Passive footprint"],
-        ["Amara posts a photo of her new bakery on social media","The photo, caption and tags","The time, her phone model, and possibly the location saved inside the photo"],
-        ["Kenji searches for knee-pain exercises","Nothing he chose to publish","The search, the pages he opened, and a guess that he has a knee problem"],
-        ["Lucía shops for a crib online but doesn’t buy","Nothing","Products viewed, time spent, and a likely guess that she is expecting a baby"],
+        ["Amara posts a photo of her new bakery","The photo, the caption and the tags","The time, her phone model, and maybe the location saved inside the photo"],
+        ["Kenji searches for knee exercises","Nothing he chose to publish","The searches, the pages he opened, and a guess that his knee hurts"],
+        ["Lucía looks at cribs in an online shop but doesn’t buy","Nothing","The products she viewed, how long she looked, and a guess that she is expecting a baby"],
         ["Tomás joins a running club’s chat group","His name, number and messages","Who he talks to, how often, and from where"]
       ]},
-      {key:"Your active footprint is what you say. Your passive footprint is what can be seen and guessed. For most people the passive part is far larger."}
+      {key:"Your active footprint is what you say. Your passive footprint is what can be seen and guessed. For most people, the passive part is much larger."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "Think of three things you did online today or yesterday, for example a message, a search and a video. In a notes app or on paper, write each one with two parts. First, what you **chose** to share (active). Second, what was **recorded** without you choosing (passive). A model answer to compare with comes after the next question."
     ]},
     {h:"What apps and websites collect", body:[
-      "[[personal-data|Personal data]] means any information that relates to an identifiable person. It includes your name, but also your email address, your phone’s location, device identifiers, photos of you and even a pattern of behavior that points to you. Organizations gather it in three ways:",
+      "**Check your answer to Your turn 1.** Here is a model answer for one activity. “I sent a message to my sister. Active: the words and the photo I sent. Passive: the time, who I sent it to, my phone model, and roughly where I was.” Your passive lists are probably longer than your active lists. For most people they are.",
+      "[[personal-data|Personal data]] is any information about a person who can be identified. It includes your name. It also includes your email address, your phone’s location, numbers that identify your device, photos of you, and even a pattern of behavior that points to you. Organizations get it in three ways:",
       {table:[
         ["Kind","Examples","Where it comes from"],
         ["Provided","Name, email, date of birth, posts, messages, uploaded photos","You type or upload it"],
-        ["Observed","Pages and products viewed, clicks, location, device type, [[ip-address|IP address]], app usage times","Recorded automatically as you use the service"],
-        ["Inferred","“Probably a parent”, “interested in running”, “likely to move house soon”","Calculated from the first two, often by software"]
+        ["Observed","Pages and products viewed, taps, location, device type, [[ip-address|IP address]], when you use an app","Recorded automatically while you use the service"],
+        ["Inferred","“Probably a parent”, “interested in running”, “likely to move soon”","Worked out from the first two kinds, usually by software"]
       ]},
-      "The inferred row surprises most people. You never told a shop you were expecting a baby, but a pattern of purchases can suggest it. Inferences can also be wrong, and you usually can’t see them. This is one reason the laws in Lesson 3 give you the right to ask what is held about you.",
-      {ex:"Priya installs a free fitness app. In one week it records these things. Her email and age (provided). Her step counts, her running routes and the times she opens the app (observed). That she runs early in the morning near a particular park, and is “likely interested in sports nutrition” (inferred). The running routes alone show roughly where she lives.", label:"Worked example: one free app, one week"},
-      "Phones add extra sources: precise location, contacts, photos and sensors. On phones, apps must ask before using many of these, through [[app-permissions|app permissions]] (see {{app-permissions}}). Lesson 2 shows how to review them.",
-      {tip:"Both app stores show a summary of what an app says it collects: **App Privacy** on Apple’s App Store and **Data safety** on Google Play. The developer writes these summaries themselves, so treat them as a guide, not a guarantee."}
-    ]},
-    {h:"How tracking follows you from site to site", body:[
-      "A [[tracker]] is anything that records what you do so it can be linked together later, often across many different websites and apps. Most trackers belong to advertising and analytics companies, not to the site you are visiting. Here are the main techniques in plain terms.",
-      {h:"Cookies: first-party and third-party"},
-      "A [[cookie]] is a small piece of text. A website asks your [[web-browser|browser]] to store it and send it back next time, like a coat-check ticket that lets the site recognize you (see {{cookies-cache}}). A [[first-party-cookie|first-party cookie]] comes from the site in your address bar and does useful jobs: keeping you signed in, remembering your cart. A [[third-party-cookie|third-party cookie]] is set by a *different* company whose code is embedded in the page, such as an ad network. If the same ad network’s code is on thousands of sites, its cookie lets it recognize your browser on all of them.",
-      {h:"Tracking pixels"},
-      "A [[tracking-pixel|tracking pixel]] is a tiny, usually invisible image or snippet of code in a web page or email. When it loads, it tells its owner that this page or email was opened, by which device and when. Marketing emails often contain one, which is how a sender can know you opened their message.",
-      {h:"Device fingerprinting"},
-      "[[fingerprinting|Device fingerprinting]] doesn’t store anything on your device. Instead, a script collects many small details that your browser reveals anyway: screen size, time zone, language, installed fonts, browser version, graphics hardware. Each detail is shared by millions of people. But the *combination* can be unusual enough to pick out one device, like recognizing someone by height, coat, walk and voice together. Clearing cookies doesn’t remove a fingerprint.",
-      {h:"Advertising IDs and sign-ins"},
-      "Phones give each device an [[advertising-id|advertising ID]] that apps can read to link your activity across different apps. And whenever you sign in, with an email address or a “Sign in with…” button, the company knows exactly who you are, on any device.",
-      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t1u5l1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="10" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="33" text-anchor="middle">News site</text><text class="s" x="78" y="51" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="84" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="107" text-anchor="middle">Online shop</text><text class="s" x="78" y="125" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="158" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="181" text-anchor="middle">Recipe blog</text><text class="s" x="78" y="199" text-anchor="middle">loads tracker code</text><rect class="d-gold" x="196" y="56" width="136" height="104" rx="10" stroke-width="2"/><text x="264" y="84" text-anchor="middle">Ad-tech</text><text x="264" y="102" text-anchor="middle">company</text><text class="s" x="264" y="126" text-anchor="middle">sees the same ID</text><text class="s" x="264" y="144" text-anchor="middle">on all three sites</text><path class="d-ink" d="M148 37 L192 82" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 111 L192 111" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 185 L192 140" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M264 160 L264 226" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-rose" x="8" y="232" width="324" height="92" rx="10" stroke-width="2"/><text x="170" y="256" text-anchor="middle">Profile linked to one ID</text><text class="s" x="170" y="278" text-anchor="middle">read health news · viewed running shoes</text><text class="s" x="170" y="296" text-anchor="middle">and saved vegetarian recipes</text><text class="s" x="170" y="314" text-anchor="middle">guess: “fitness fan, aged 25–34?”</text><path class="d-ink" d="M170 324 L170 350" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-sage" x="40" y="354" width="260" height="38" rx="10" stroke-width="2"/><text x="170" y="378" text-anchor="middle">Shoe ads follow you to new sites</text></svg>', alt:"Three websites (a news site, an online shop and a recipe blog) each load code from the same ad-tech company. The company sees the same identifier on all three. It links the visits into one profile, with a guess about the person’s interests and age. Then it shows shoe ads on other sites.", cap:"One company’s code on many sites can link your visits into a single profile."}
-    ]},
-    {h:"Where browsers stand on third-party cookies today", body:[
-      "For years people expected third-party cookies to disappear from every major browser. That hasn’t happened. As of late 2026, the picture differs by browser:",
-      {table:[
-        ["Browser","Third-party cookies by default","Notes"],
-        ["Safari (Apple)","**Blocked**","Safari has blocked all third-party cookies by default since 2020, as part of its Intelligent Tracking Prevention."],
-        ["Firefox (Mozilla)","**Isolated**, with known trackers blocked","Enhanced Tracking Protection (Standard mode) blocks cross-site tracking cookies from known trackers. **Total Cookie Protection** keeps every other site’s cookies in a separate “jar”, so they can’t follow you."],
-        ["Chrome (Google)","**Allowed** in normal windows; blocked in Incognito","You can block them yourself in Settings. Google dropped its plan to phase them out (2024), decided against a new pop-up asking users (April 2025) and retired most of its replacement “Privacy Sandbox” technologies (October 2025)."],
-        ["Edge (Microsoft)","Mostly allowed; some known trackers blocked","Tracking prevention is set to **Balanced** by default; **Strict** blocks more."]
+      "The word **inferred** means “worked out from other facts”. The inferred row surprises most people. You never told a shop you were expecting a baby, but a pattern of purchases can suggest it. Inferences can also be wrong, and you usually can’t see them. This is one reason the laws in Lesson 6 let you ask what an organization holds about you.",
+      {fig:'<svg viewBox="0 0 340 304"><defs><marker id="t1u5l1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="87" y="32" text-anchor="middle">Provided</text><text class="s" x="87" y="54" text-anchor="middle">you type or upload it</text><text class="s" x="87" y="74" text-anchor="middle">name, posts, photos</text><rect class="d-gold" x="174" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="253" y="32" text-anchor="middle">Observed</text><text class="s" x="253" y="54" text-anchor="middle">recorded as you use it</text><text class="s" x="253" y="74" text-anchor="middle">pages, taps, location</text><path class="d-ink" d="M87 94 L140 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><path class="d-ink" d="M253 94 L200 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-rose" x="40" y="140" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="164" text-anchor="middle">Inferred</text><text class="s" x="170" y="186" text-anchor="middle">guesses that software</text><text class="s" x="170" y="202" text-anchor="middle">works out from both</text><path class="d-ink" d="M170 210 L170 236" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-panel" x="8" y="240" width="324" height="56" rx="10" stroke-width="2"/><text class="s" x="170" y="262" text-anchor="middle">“probably a parent” · “likes running”</text><text class="s" x="170" y="282" text-anchor="middle">can be wrong, and you rarely see them</text></svg>', alt:"Two boxes at the top: Provided data, which you type or upload, such as your name, posts and photos; and Observed data, recorded as you use a service, such as pages, taps and location. Arrows from both lead to a third box: Inferred data, guesses that software works out from both. Below it, examples: “probably a parent”, “likes running”. They can be wrong, and you rarely see them.", cap:"Three kinds of personal data. The guesses at the bottom are made from the other two."},
+      {ex:"Priya installs a free fitness app. In one week it records these things.\nProvided: her email address and her age.\nObserved: her step counts, her running routes, and the times she opens the app.\nInferred: she runs early in the morning near one park, and is “likely interested in sports nutrition”.\nThe running routes alone show roughly where she lives, because they start and end at her home.", label:"Worked example: one free app, one week", mono:true},
+      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      "Both app stores show a short summary of what an app says it collects, called a **privacy label**. Read the label of one app you use every day.",
+      {ol:[
+        "**iPhone:** open the **App Store** and find the app. Scroll down to **App Privacy** and tap **See Details**. The data is sorted under up to three headings: **Data Used to Track You**, **Data Linked to You** and **Data Not Linked to You**.",
+        "**Android:** open **Google Play** and find the app. Scroll down to **Data safety** and tap **See details**. It lists the data the app **shares** with other companies and the data it **collects**.",
+        "Write down two kinds of data on the label that surprise you, given what the app does."
       ]},
-      "Because Chrome is the most widely used browser in the world, third-party cookies remain a working tracking tool for a large share of web users. In Chrome on a computer, you can change this at **Settings → Privacy and security → Third-party cookies**.",
-      {warn:"Blocking third-party cookies is worthwhile, but it doesn’t make you untrackable. Fingerprinting, tracking pixels, first-party data and signing in all still work. Think of cookie blocking as closing one door, not locking the house."}
+      "**Expected:** a list of data types such as Location, Contact info, Identifiers, Purchases or Usage data. **Identifiers** include your phone’s **advertising ID**: a number that lets apps link what you do in different apps, to choose ads for you. The app’s developer writes the label, so treat it as a guide, not a guarantee."
     ]},
-    {h:"Data brokers and targeted advertising", body:[
-      "A [[data-broker|data broker]] is a company that collects information about people from many sources, combines it, and sells or shares it. The US Federal Trade Commission (FTC) describes how brokers gather data from other brokers, public social media profiles and government records, such as property, voter and court records. **People-search sites** are one visible kind. Type a name, and they sell a report with addresses, phone numbers and relatives.",
-      "Most data brokers have no direct relationship with you. You’ve never heard of them, never signed up, and can’t easily see what they hold. That’s why some laws (Lesson 3) now give people the right to ask brokers to delete their data. It is also why opt-out requests need repeating: the FTC notes that your details can reappear when public records change.",
-      {h:"Targeted advertising"},
-      "[[targeted-advertising|Targeted advertising]] means choosing which ad to show you based on information about you. There are two broad kinds:",
-      {table:[
-        ["Kind","Based on","Example"],
-        ["Contextual","What’s on the page right now","An ad for tents on an article about camping"],
-        ["Behavioral (personalized)","Your profile: history, location, inferences","An ad for the exact tent you looked at last week, shown on a news site"]
+    {h:"Data brokers and people-search sites", body:[
+      "A [[data-broker|data broker]] is a company that collects information about people from many sources, combines it, and sells or shares it. The US Federal Trade Commission (FTC), a government agency that protects consumers, describes where brokers get data. They buy it from other brokers, copy public social media profiles, and use government records such as property, voter and court records.",
+      "**People-search sites** are the kind of data broker you can see. Type a name, and they sell a report with addresses, phone numbers and relatives. Most data brokers have no direct relationship with you. You’ve never heard of them, never signed up, and can’t easily see what they hold.",
+      "Most people-search sites let you ask them to remove your listing for free (Lesson 11 shows the steps). The FTC warns that listings can come back when public records change, so check again every few months.",
+      {h:"Old accounts are part of your footprint too"},
+      "A shop or forum you used years ago may still hold your name, email address, password and order history. If that company is hacked, your old details can leak. Closing accounts you no longer use makes your footprint smaller. Download anything you want to keep first.",
+      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      "Search for yourself, the way a stranger would. Use a **private window**: a browser window that doesn’t use your history or your sign-ins, so the results aren’t tailored to you. Lesson 3 explains private windows in detail.",
+      {ol:[
+        "Open a private window. **Chrome:** tap More (⋮ on Android, … on iPhone), then **New Incognito tab**. **Safari on iPhone:** tap More (…), or touch and hold the Tabs button (two squares), then **New Private Tab**.",
+        "Search for your full name in quotes, for example `\"Ana Pereira\"`. Then search your name with your town, then your email address.",
+        "Switch to **Images** and look at the pictures that come up for your name.",
+        "Close the private window when you finish."
       ]},
-      "Behavioral advertising is what tracking feeds. In many cases, when a page loads, ad space is sold in an automated auction that lasts a fraction of a second. Information about you (or your device) is shared with companies bidding for the slot.",
-      {h:"Why it matters"},
+      "**Expected:** most people find something they had forgotten: an old profile, a photo, a club list, or a listing on a people-search site. Write each one down. Don’t pay a site that offers to “reveal” more about you."
+    ]},
+    {h:"Why it matters", body:[
       {list:[
-        "**Sensitive guesses.** Inferences can touch health, money worries, religion or sexuality, whether or not they’re correct.",
-        "**Safety.** Addresses and routines from data brokers or location data can help a stalker or an abusive ex-partner find someone.",
+        "**Sensitive guesses.** Inferences can touch your health, money worries, religion or sexuality, whether or not they are right.",
+        "**Safety.** An address or a daily routine from a data broker can help a stalker or an abusive former partner find someone.",
         "**Scams.** Detailed profiles make scam messages more convincing (see {{phishing}}).",
-        "**Breaches.** The more data collected and kept, the more there is to leak (see {{data-breach}})."
-      ]}
-    ]},
-    {h:"Common misconceptions", body:[
-      {list:[
-        "**“I have nothing to hide.”** Privacy isn’t about hiding wrongdoing. It’s about choosing who knows what: your address, your health, your finances, where your children go to school.",
-        "**“Deleting a post deletes it.”** It may already have been copied, screenshotted, archived or shared. Treat anything public as potentially permanent.",
-        "**“If I block cookies, I can’t be tracked.”** Fingerprinting, pixels, sign-ins and advertising IDs still work.",
-        "**“Turning off personalized ads means no ads.”** You’ll see the same number of ads; they just won’t be chosen from your profile.",
-        "**“Only social media collects data.”** Shopping sites, apps, cars, smart TVs, loyalty cards and many other services do too.",
-        "**“It’s hopeless, so why bother?”** A few settings (Lesson 2) cut a lot of collection. You don’t need to be perfect to be much better protected."
+        "**Breaches.** The more data is collected and kept, the more there is to leak (see {{data-breach}})."
       ]},
-      {key:"You can’t erase your footprint, but you can make it smaller and choose more of what goes into it. The next lesson shows how."}
+      {h:"Common misconceptions"},
+      {list:[
+        "**“I have nothing to hide.”** Privacy isn’t about hiding wrongdoing. It is about choosing who knows your address, your health, your money and where your children go to school.",
+        "**“Deleting a post deletes it.”** It may already have been copied, screenshotted or shared. Treat anything public as possibly permanent.",
+        "**“Only social media collects data.”** Shops, apps, cars, smart TVs and loyalty cards do too.",
+        "**“It’s hopeless, so why bother?”** A few settings (Lessons 3 to 5) cut a lot of collection. You don’t need to be perfect to be much better protected."
+      ]},
+      {key:"You can’t erase your footprint, but you can make it smaller and choose more of what goes into it. The next lesson shows how tracking adds to it, with code you run yourself."}
     ]}
    ],
    try:[
-    {id:"t1u5-l1-x1", type:"sort", q:"Sort each item into Mei’s active or passive digital footprint.", buckets:["Active (she chose to share it)","Passive (collected as a side effect)"], items:[
-      {t:"A review she wrote of a local café", b:0, why:"She wrote and published it deliberately: active."},
+    {id:"t1u5-l1-x1", after:0, type:"sort", q:"Sort each item into Mei’s active or passive digital footprint.", buckets:["Active (she chose to share it)","Passive (recorded as a side effect)"], items:[
+      {t:"A review she wrote of a local café", b:0, why:"She wrote and published it on purpose: active."},
       {t:"The time of day she usually opens her banking app", b:1, why:"Recorded automatically as she uses the app: passive."},
       {t:"Her profile photo on a professional networking site", b:0, why:"She chose to upload it: active."},
       {t:"The location stored inside a photo she sent by email", b:1, why:"She chose to send the photo, but the hidden location data came along without her choosing it: passive."},
-      {t:"A list of products she looked at but didn’t buy", b:1, why:"Viewing isn’t publishing. The shop recorded it as a side effect: passive."},
-      {t:"A comment she posted in a parents’ group", b:0, why:"A deliberate post: active."}
+      {t:"A list of products she looked at but didn’t buy", b:1, why:"Looking isn’t publishing. The shop recorded it as a side effect: passive."},
+      {t:"A comment she posted in a parents’ group", b:0, why:"A post she chose to write: active."}
     ]},
-    {id:"t1u5-l1-x2", type:"match", q:"Match each tracking technique to how it works.", pairs:[
-      ["Third-party cookie","An ad company’s code on many sites stores an ID in your browser and reads it back on each site","The cookie belongs to the embedded company, not the site you’re on, so it can link visits across sites."],
-      ["Tracking pixel","A tiny hidden image in an email reports when you open it","Loading the image tells the sender’s server the email was opened, when and on what device."],
-      ["Device fingerprinting","Screen size, fonts, time zone and browser details are combined to recognize your device","Nothing is stored on your device, so clearing cookies doesn’t remove it."],
-      ["Advertising ID","A phone-wide identifier lets different apps link your activity","Apps can read the same ID, so activity in one app can be linked to another. You can reset or delete it."],
-      ["Signing in","You give your email address, so the company knows exactly who you are","Once you’re signed in, the company can link your activity on any device to your account."]
+    {id:"t1u5-l1-x9", after:1, type:"sort", q:"A cooking app holds these facts about Dmitri. Sort each one by where it came from.", buckets:["Provided (he typed or uploaded it)","Observed (recorded as he used the app)","Inferred (worked out by the app)"], items:[
+      {t:"His date of birth, from the sign-up form", b:0, why:"He typed it in himself: provided."},
+      {t:"A photo of his soup that he uploaded", b:0, why:"He chose to upload it: provided."},
+      {t:"He opens the app every evening around 6 pm", b:1, why:"Nobody asked him. The app recorded the times as he used it: observed."},
+      {t:"The 40 recipes he looked at last month", b:1, why:"Viewing is recorded automatically: observed."},
+      {t:"“Probably vegetarian”", b:2, why:"He never said this. The app guessed it from the recipes he viewed: inferred."},
+      {t:"“Likely cooking for a family of four”", b:2, why:"A guess worked out from the portion sizes he chose: inferred. It could be wrong."}
     ]},
-    {id:"t1u5-l1-x3", type:"mcq", q:"As of late 2026, which statement about third-party cookies is accurate?", options:[
-      {t:"Safari blocks them by default, but Chrome still allows them.", ok:true, why:"Right. Safari has blocked them by default since 2020. Google decided in 2024–2025 to keep them in Chrome’s normal windows, with a setting you can change and blocking in Incognito by default."},
-      {t:"All major browsers removed third-party cookies in 2024.", why:"That was Google’s earlier plan for Chrome, but it was dropped. Chrome still allows them by default."},
-      {t:"Chrome blocks them by default, but Safari still allows them.", why:"It’s the other way round: Safari blocks them; Chrome allows them unless you change the setting or use Incognito."},
-      {t:"Third-party cookies have never been used for tracking.", why:"Cross-site tracking for advertising is their best-known use, which is exactly why browsers restrict them."}
-    ]},
-    {id:"t1u5-l1-x4", type:"mcq", q:"Kenji clears all his cookies every evening. Next morning, an ad company still recognizes his laptop on a site he has never visited before. Which technique most likely explains this?", options:[
-      {t:"Device fingerprinting, which stores nothing on his laptop", ok:true, why:"It combines details his browser reveals. Fingerprinting doesn’t rely on stored data, so clearing cookies has no effect on it."},
-      {t:"A third-party cookie from yesterday", why:"He cleared his cookies, so yesterday’s cookies are gone."},
-      {t:"His laptop’s battery level", why:"Battery level alone isn’t used to recognize devices across sites in everyday tracking. The combination of many browser details is."},
-      {t:"The new site simply guessed at random that it was his laptop", why:"Recognition here isn’t a guess; it comes from a technique that links his device across sites."}
-    ]},
-    {id:"t1u5-l1-x5", type:"order", q:"Put the steps of behavioral ad targeting in order, from first visit to the ad.", items:[
-      {t:"Ana reads an article about hiking on a news site", why:"Everything starts with a visit to a site that carries an ad company’s code."},
-      {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The embedded tracker sees the visit and what it was about."},
-      {t:"She later looks at walking boots on a shop that uses the same ad company", why:"The same company sees the same ID on another site."},
-      {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"Visits are linked and an inference is made."},
-      {t:"A boot ad appears when she visits a third, unrelated site", why:"The profile is used to choose the ad: this is behavioral targeting."}
-    ]},
-    {id:"t1u5-l1-x6", type:"spot", q:"This is part of a free flashlight app’s store listing, under “Data collected”. Tap the items a flashlight has no real need to collect.", ask:"not needed for a flashlight", parts:[
+    {id:"t1u5-l1-x6", after:1, type:"spot", q:"This is part of a free flashlight app’s privacy label. Tap the items a flashlight has no real need to collect.", ask:"not needed for a flashlight", parts:[
       "Data collected: ",
       {t:"Precise location", flag:true, why:"A flashlight works the same anywhere. Precise location is valuable to advertisers and data brokers, not to the flashlight."},
       " · ",
       {t:"Crash logs", flag:false, why:"Crash reports help the developer fix bugs. That’s a reasonable thing for almost any app to collect."},
       " · ",
-      {t:"Contacts", flag:true, why:"A flashlight has nothing to do with your contacts. This is a classic over-collection warning sign."},
+      {t:"Contacts", flag:true, why:"A flashlight has nothing to do with your contacts. This is a classic sign that an app collects too much."},
       " · ",
       {t:"App version", flag:false, why:"Knowing which version you use helps with updates and bug fixes."},
       " · ",
-      {t:"Advertising ID", flag:true, why:"The flashlight doesn’t need it. It’s used to link your activity with other apps for ad targeting."},
+      {t:"Advertising ID", flag:true, why:"The flashlight doesn’t need it. Apps use it to link your activity in different apps, to choose ads for you."},
       " · ",
-      {t:"Device model", flag:false, why:"Useful for making the light work properly on different phones (and for crash reports)."}
+      {t:"Device model", flag:false, why:"Useful for making the light work properly on different phones, and for crash reports."}
     ]},
-    {id:"t1u5-l1-x7", type:"mcq", q:"Hana says: “I turned off personalized ads in my account, so I’m done with tracking.” What’s the most accurate reply?", options:[
-      {t:"That helps, but data is still collected, and ads still appear.", ok:true, why:"Ad personalization settings change how ads are chosen, so ads are no longer chosen from her profile. They don’t stop all collection, and they don’t remove ads."},
-      {t:"She’s right: that setting stops all tracking on every site and app.", why:"It applies to that company’s ad choices, not to every tracker on every site or app."},
-      {t:"It has no effect at all.", why:"It does have an effect: ads from that company are no longer chosen from her profile."},
-      {t:"She’ll now see no ads at all.", why:"The number of ads stays the same; they’re just less personalized."}
-    ]},
-      {id:"t1u5-l1-x8", type:"explain", q:"Rahul looks at running shoes on an online shop. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The shop, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
+    {id:"t1u5-l1-x10", after:2, type:"mcq", q:"Ana searches her name and finds her home address and phone number on a people-search site. She has never used that site. Where did it most likely get them?", options:[
+      {t:"From public records and other data brokers", ok:true, why:"Right. People-search sites are data brokers. They combine property, voter and court records, public profiles and data bought from other brokers."},
+      {t:"From her phone, which sent them to the site", why:"She never used the site, so her phone had no contact with it. Brokers collect from records and other companies."},
+      {t:"Ana must have signed up and forgotten", why:"Brokers don’t need you to sign up. Most have no direct relationship with the people they list."},
+      {t:"The site must have hacked her email", why:"There’s no need to hack anything. Addresses and phone numbers are often in public records and in data that brokers buy and sell."}
+    ]}
    ],
-   apply:{intro:"Take a look at your own footprint and your browser’s tracking settings. Nothing here needs special software.", tasks:[
-     {t:"Search for yourself", how:["Open a private or Incognito window, so results aren’t tailored to your account.","Search your full name in quotes, then your name plus your town, and your email address and phone number.","Also try an image search of your name.","Note anything you didn’t expect: an old profile, an address on a people-search site, a photo of your home.","You don’t need to pay a site that offers to “reveal” more. Most people-search sites offer a free opt-out (see {{tracking-data-brokers}}); if you consider a paid removal service, first check which sites it covers."]},
-     {t:"Check your browser’s third-party cookie and tracking setting", how:{
-       win:["**Chrome**: More (⋮) → **Settings → Privacy and security → Third-party cookies**. Choose **Block third-party cookies** if you want to (a few sites may need an exception).","**Edge**: Settings and more (…) → **Settings → Privacy, search, and services → Tracking prevention**. Balanced is the default; Strict blocks more.","**Firefox**: Menu (☰) → **Settings → Privacy & Security**: check **Enhanced Tracking Protection** is Standard or Strict."],
-       mac:["**Safari**: **Safari → Settings → Privacy**: check **Prevent cross-site tracking** is on.","**Chrome**, **Edge** or **Firefox**: same steps as on Windows."],
-       chromeos:["**Chrome**: More (⋮) → **Settings → Privacy and security → Third-party cookies**, and choose the option you want."],
-       phone:["**iPhone (Safari)**: **Settings → Apps → Safari** (on older iOS, **Settings → Safari**): check **Prevent Cross-Site Tracking** is on.","**Android (Chrome)**: tap More (⋮) → **Settings → Privacy and security → Third-party cookies** (on some versions, **Settings → Site settings → Third-party cookies**).","**iPhone (Chrome)**: Chrome on iPhone doesn’t offer a third-party cookie setting; you can still clear cookies in its **Privacy and security** settings.","Menu names can vary slightly between browser versions."]
-     }},
-     {t:"Read one app’s privacy label", how:["iPhone: in the **App Store**, open an app you use often and scroll to **App Privacy**.","Android: in **Google Play**, open the app and tap **Data safety**.","Note what it says it collects that’s **linked to you** or **used to track you**. Is any of it surprising for what the app does?"]}
-   ], proof:"A private note listing what turned up when you searched for yourself. Your browser’s current cross-site tracking setting. One app whose data collection surprised you."},
+   apply:{intro:"Make your footprint a little smaller. Both tasks use your own accounts and need nothing new.", tasks:[
+     {t:"Close one account you no longer use (works on a phone, about 15 minutes)", how:["In your email, search for words such as **welcome**, **verify your email** or **your new account**. Old sign-up emails show the services you joined.","Choose one service you no longer use. Sign in, and download anything you want to keep, such as photos, messages or receipts.","In the account settings, look for **Delete account** or **Close account**. It is often under **Account**, **Privacy** or **Your data**. If you can’t find it, search the service’s help pages for “delete account”.","**Expected:** a message or email confirming the request. Some services wait a few weeks before they delete everything, so you can change your mind."], write:"The account you closed, or the one you plan to close"},
+     {t:"Search for your email address and phone number (works on a phone, about 5 minutes)", how:["In a private window, search for your email address in quotes, then your phone number in quotes.","Note any site that shows them: an old forum, a club list, a people-search site.","If it is your own old profile, sign in and remove the detail. If it is someone else’s site, Lesson 11 shows how to ask them to remove it."], write:"What turned up for your email address and phone number"}
+   ], proof:"A private note of what a stranger can find about you online, two surprising items from one app’s privacy label, and one old account closed or planned for closing."},
    read:[
-     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Internet and Web Privacy”, “Cookies” and “Browsing History”"}
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Internet and Web Privacy” and “Posting on Social Media”"}
    ]
   },
-  /* ===================== LESSON 2 ===================== */
-  {id:"t1u5-l2", title:"Taking control: privacy settings", minutes:55,
-   hook:{q:"You switch off Location Services on your phone completely. Can anyone still tell roughly where the phone is?", options:["No: the phone is now untraceable","Yes: the mobile network still knows which cell towers it connects to","Only if Bluetooth is left on","Only the phone’s manufacturer can"], answer:1, reveal:"**Yes, roughly.** Your mobile network still knows which cell towers the phone connects to, and your IP address gives a rough area. Location settings still matter a great deal, though, because they decide which apps get your precise whereabouts. This lesson shows how to set them, along with photo locations, ad settings and what private browsing really does."},
+  /* ===================== LESSON 2 · How tracking follows you ===================== */
+  {id:"t1u5-l6", title:"How tracking follows you", minutes:85,
+   hook:{q:"A shop sends you a marketing email. How can it know whether you opened it?", options:["It can’t know that","A tiny, invisible image in the email reports back when it loads","Your email provider sends the shop a list of readers","Only if you agree to send a read receipt"], answer:1, reveal:"Often through a **tracking pixel**: a tiny, usually invisible image. When your email app downloads it, the shop’s computer learns that this email was opened, and when. It is one of several ways your [[passive-footprint|passive footprint]] grows. In this lesson you set and delete a cookie with two lines of code, and see what your own browser tells every website it visits."},
    goals:[
-     "Run the privacy checkup tools in Google, Apple, Microsoft and Meta accounts",
-     "Control location services, and share photos without their hidden location",
-     "Review app permissions and ad personalization settings on your devices",
-     "Explain exactly what private browsing does and doesn’t do"
+     "Explain what a tracker is, and how scripts from other companies get onto the pages you visit",
+     "Set, read and delete a cookie in the Web Lab, and explain first-party and third-party cookies",
+     "Explain tracking pixels, device fingerprinting and sign-ins in plain words",
+     "Tell contextual ads from behavioral ads, and follow how tracking leads to a targeted ad"
    ],
    learn:[
-    {h:"Start with the accounts that know the most", body:[
-      {lead:"A handful of big accounts hold most of your data. Each one has a guided privacy review. Twenty minutes with them does more than hours of worrying."},
-      "Think of these reviews like a home safety check. Walk through each room once, decide what should be locked, and then you only need to look again now and then. Most large providers offer a [[two-step-privacy-checkup|privacy checkup]]: a step-by-step tour of the settings that matter most.",
-      {table:[
-        ["Account","Tool and where to find it","What it helps you review"],
-        ["Google","**Privacy Checkup**, from **myaccount.google.com → Data & privacy**","Which activity is saved (such as Web & App Activity and YouTube history), automatic deletion, ad personalization, what others can see"],
-        ["Apple","**Safety Check** on iPhone (**Settings → Privacy & Security → Safety Check**), plus **App Privacy Report** in the same menu","Which people and apps you share information with; how often apps used your location, camera, microphone and contacts"],
-        ["Microsoft","**Privacy dashboard** at **account.microsoft.com/privacy**","Browsing, search, location and app activity linked to your Microsoft account; you can view and clear it; ad settings"],
-        ["Meta (Facebook, Instagram)","**Privacy Checkup** in Facebook’s **Settings & privacy**; **Accounts Center** for settings shared across Meta apps","Who sees your posts and profile, how people can find you, apps you logged into with Facebook, ad preferences"]
-      ]},
-      "Menu names change often. If a path doesn’t match exactly, search the provider’s help pages for “privacy checkup”, or open the account’s **Privacy** or **Data & privacy** section.",
-      {tip:"Do your main email account first. It usually holds the most, and it can reset everything else. Unit 3 covered its security checkup; this is the privacy side of the same account."},
-      {h:"Activity history and auto-delete"},
-      "Many accounts save a history of searches, videos watched, places visited and voice commands. This helps personalize services. You can usually pause each type of history, delete past history, or set it to delete automatically after a time you choose. Pausing makes some features less personal (for example, fewer tailored recommendations). Choose what is worth it to you."
+    {h:"Trackers, and the code that runs them", body:[
+      {lead:"A web page is more than words and pictures. It also contains code: instructions that your browser carries out."},
+      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice: three Your turn tasks in the **Web Lab**, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Typing code on a phone is slow at first, and the times allow for that.",
+      "A small program inside a web page is called a **script**. Most scripts are written in [[javascript|JavaScript]], the programming language that every browser can run. Scripts make pages do things: open a menu when you tap it, check a form, play a video.",
+      "Many pages also load scripts from **other companies**. Two kinds are very common. **Analytics** scripts count visitors and record what they do on the site. **Ad network** scripts belong to companies that place ads on thousands of different websites.",
+      "A [[tracker]] is anything that records what you do so it can be linked together later, often across many websites and apps. Most trackers are scripts, images or IDs that belong to analytics and advertising companies, not to the site you are visiting.",
+      {key:"When you open a page, you also run code from companies you didn’t choose to visit. That code can record what you do."}
     ]},
-    {h:"Location: the most revealing data", body:[
-      "A record of where your phone has been shows where you live, work, worship, get medical care and sleep. That’s why location deserves special care. Your device’s [[location-services|location services]] combine GPS satellites, nearby Wi-Fi networks and cell towers to work out where you are, then share it with apps you allow.",
-      {list:[
-        "**Per-app choices.** Allow location **only while using the app** rather than “always” unless an app needs it in the background (a navigation or family-safety app might).",
-        "**Precise or approximate.** iPhone and Android both let you give an app only your approximate area. A weather app needs your town, not your front door.",
-        "**System history.** Phones and accounts can keep their own location history. On iPhone, look under **Settings → Privacy & Security → Location Services → System Services**. If Google Maps Timeline is on, you can review or delete it in Google Maps.",
-        "**Sharing with people.** Find-my and family location sharing are useful, but check who can see you. Apple’s Safety Check and the location-sharing lists in Google Maps show this."
-      ]},
-      {warn:"If you think someone may be secretly tracking your phone or accounts, for example a current or former partner, changing settings can alert them. Organizations that support people facing domestic abuse can help you plan safely. Apple’s Safety Check has an **Emergency Reset** option designed for this situation."}
-    ]},
-    {h:"The hidden location inside your photos", body:[
-      "Photos carry [[metadata]]: data about the data. Most phone cameras store the date, time and camera model inside each photo, and if the camera has location permission, the exact GPS coordinates too. This [[metadata-privacy|location metadata]] travels with the file when you send the original.",
-      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="t1u5l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="20" y="8" width="300" height="194" rx="12" stroke-width="2"/><text class="s" x="170" y="24" text-anchor="middle">one photo file</text><rect class="d-lup" x="36" y="32" width="268" height="54" rx="8" stroke-width="2"/><text x="170" y="64" text-anchor="middle">The picture you see</text><rect class="d-gold" x="36" y="96" width="268" height="96" rx="8" stroke-width="2"/><text x="50" y="117">Hidden metadata (EXIF)</text><text class="s" x="50" y="137">taken: 2026-05-14 08:12</text><text class="s" x="50" y="155">camera: phone model</text><rect class="d-rose" x="44" y="163" width="252" height="22" rx="5" stroke-width="1.5"/><text x="50" y="179">GPS: 51.5007° N, 0.1246° W</text><path class="d-ink" d="M150 202 L96 240" stroke-width="2" marker-end="url(#t1u5l2a)"/><path class="d-ink" d="M190 202 L244 240" stroke-width="2" marker-end="url(#t1u5l2a)"/><rect class="d-rose" x="8" y="244" width="158" height="100" rx="10" stroke-width="2"/><text x="87" y="268" text-anchor="middle">Location ON</text><text class="s" x="87" y="290" text-anchor="middle">GPS goes with the</text><text class="s" x="87" y="307" text-anchor="middle">photo: anyone can</text><text class="s" x="87" y="324" text-anchor="middle">map where it was</text><rect class="d-sage" x="174" y="244" width="158" height="100" rx="10" stroke-width="2"/><text x="253" y="268" text-anchor="middle">Location OFF</text><text class="s" x="253" y="290" text-anchor="middle">GPS stripped from</text><text class="s" x="253" y="307" text-anchor="middle">the shared copy;</text><text class="s" x="253" y="324" text-anchor="middle">picture unchanged</text></svg>', alt:"A photo file has two parts: the visible picture and hidden metadata (EXIF) listing the date taken, camera model and GPS coordinates. Shared with location on, the GPS coordinates go with the photo and anyone can map where it was taken. Shared with location off, the GPS data is removed from the shared copy and the picture is unchanged.", cap:"The picture and its hidden metadata travel together unless you remove the location data."},
-      "Some large social networks remove this metadata from the public copies of photos you post, but don’t rely on that. Email, cloud-storage links, file transfers and some chat apps send the original file. The safest habits are:",
-      {list:[
-        "**Share without location.** On iPhone, in the Share sheet tap **Options** and turn off **Location**. Google Photos lets you turn off **Share photo locations** for shared albums and conversations.",
-        "**Stop saving location** for photos you’ll mostly share. On iPhone: **Settings → Privacy & Security → Location Services → Camera → Never**. On Android, turn off the location option in your Camera app’s settings (often called **Save location** or **Location tags**), or deny the Camera app location permission.",
-        "**Remove it from files on a computer.** Windows: right-click the photo → **Properties → Details → Remove Properties and Personal Information**. Mac **Photos** app: select photos, then **Image → Location → Hide Location**."
-      ]},
-      {tip:"Metadata isn’t the only clue. A house number, school uniform, street sign or view from a window can reveal a location just as clearly. Glance at the background before you post."}
-    ]},
-    {h:"Permissions and ads: two quick reviews", body:[
-      {h:"App permissions"},
-      "Unit 3 showed how to review [[app-permissions|app permissions]] for security (see {{app-permissions}}). For privacy, ask the same question about each app: *does it need this to do what I use it for?* Pay most attention to **location**, **contacts**, **photos**, **microphone**, **camera** and **nearby devices**. Android can automatically remove permissions from apps you haven’t used for a while, and iPhone’s **App Privacy Report** shows how often each app actually used them.",
-      {h:"Ad personalization"},
-      "Several settings decide whether ads are chosen using your profile. Turning them off doesn’t reduce the number of ads; it makes them less personal and limits some linking of your activity.",
-      {table:[
-        ["Where","Setting"],
-        ["Google Account","**My Ad Center** (myadcenter.google.com): personalized ads on or off, and topics you’d rather not see"],
-        ["iPhone and iPad","**Settings → Privacy & Security → Tracking**: turn off **Allow Apps to Request to Track**, so apps can’t ask to track you across other companies’ apps and sites. Also **Apple Advertising → Personalized Ads**"],
-        ["Android","**Settings → Security & privacy → More privacy settings → Ads** (on some phones **Settings → Google → Ads** or **Settings → Privacy → Ads**): **Delete advertising ID** or reset it"],
-        ["Windows 11","Open **Settings → Privacy & security → Recommendations & offers** (on older versions **General**). Turn off **Let apps show me personalized ads by using my advertising ID**."],
-        ["Mac","**System Settings → Privacy & Security → Apple Advertising**: turn off **Personalized Ads**"],
-        ["Facebook and Instagram","**Accounts Center → Ad preferences**"]
-      ]}
-    ]},
-    {h:"Private browsing: what it really does", body:[
-      "Every major browser has a [[private-browsing|private browsing]] mode: **Incognito** in Chrome, **InPrivate** in Edge, and **Private Window** in Firefox and Safari. The name suggests more than it delivers. Private browsing protects you from **people who use the same device**, not from the internet.",
-      {table:[
-        ["Private browsing does","Private browsing doesn’t"],
-        ["Forget the history, cookies and site data from that session when you close the window","Hide your activity from the websites you visit"],
-        ["Start without your saved sign-ins, so you aren’t signed in automatically","Hide it from your employer’s or school’s network, or your internet provider"],
-        ["Block third-party cookies by default in Chrome and other browsers","Stop fingerprinting, or tracking once you sign in"],
-        ["Help on a shared or borrowed computer","Delete files you downloaded or bookmarks you saved; Chrome keeps those"]
-      ]},
-      {ex:"Open a private window:\nChrome or Edge on Windows or ChromeOS: Ctrl + Shift + N.\nChrome on Mac: ⌘ + Shift + N.\nSafari on Mac: ⌘ + Shift + N.\nFirefox: Ctrl + Shift + P (Mac: ⌘ + Shift + P).\nOn phones: open the browser’s tab view or menu and choose the private or Incognito option.", label:"Keyboard shortcuts", mono:true},
-      "Good uses: checking your email on a library computer, buying a surprise present on a shared family laptop, or seeing what a search looks like without your personal history shaping it. To hide where you go from the local network, see the VPN discussion in {{public-wifi-https}}. To stop trackers, the browser settings in Lesson 1 matter more."
-    ]},
-    {h:"Putting it together, and what to skip", body:[
-      "You don’t need to switch everything off. Privacy is a set of trade-offs: location makes maps work, history makes recommendations useful. The goal is that each piece of sharing is **a choice you made**, not a default you never saw.",
+    {h:"A cookie: a note the site leaves in your browser", body:[
+      "Unit 4’s lesson “Cookies, the cache and private windows” introduced the [[cookie]]: a small piece of text that a website asks your [[web-browser|browser]] to store and send back later. It works like a coat-check ticket. The site gives you a ticket, and next time it sees the ticket, it knows you are the same visitor.",
+      "You can make a cookie yourself, with a short script of four lines. The **Web Lab** in this app runs real web pages, even on a phone. Your scratch page is the Lab challenge **Your first page**. Its task is a page for a community garden, with a heading and a paragraph. If you keep those two lines at the top, **Check** always shows a ✓, and you can ignore the ticks. The part you want is **Console output**, under the ticks.",
+      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Keep these two lines at the top", weblab:"wl-first-page"},
+      {code:'<script>\ndocument.cookie = "visits=1";\nconsole.log("Cookies: " + document.cookie);\n<\/script>', lang:"html", label:"Type these four lines under them"},
+      "Here is what each line does.",
       {ol:[
-        "Run the privacy checkup on your main email account.",
-        "Set each app’s location to “while using” or “never”, and approximate where possible.",
-        "Stop saving location in camera photos, or remember to share without it.",
-        "Turn off ad personalization where you don’t want it.",
-        "Repeat once or twice a year, and after installing a new phone."
+        "`<script>` starts a script. The words in angle brackets are **tags**: labels that tell the browser what each part of a page is. This one says “JavaScript starts here”.",
+        "`document.cookie = \"visits=1\";` asks the browser to store a cookie called `visits` with the value `1`, for this website. The semicolon `;` ends the instruction, like a period ends a sentence.",
+        "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. The Lab shows it under **Console output**. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read.",
+        "`<\/script>` ends the script."
       ]},
+      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {lab:"wl-first-page", t:"Open **Your first page**"},
+      "If your keyboard types curly quotes “ ”, switch them to straight quotes `\"` or the code won’t run.",
+      {ol:[
+        "Open **Your first page** (the **Practice in the Web Lab** link just above). If the editor doesn’t already have the garden heading and paragraph, tap **Start again**, then copy or type the two lines.",
+        "Under them, **type** the four lines of the script yourself. Use the Lab’s keys for `<`, `/`, `\"`, `=`, `(`, `)` and `;`. The `+` sign is on your keyboard’s symbol page (tap **123** or **?123**).",
+        "Press **Check**. Under **Console output** you should see: `Cookies: visits=1`",
+        "Now delete line 2 of the script, the one with `= \"visits=1\"`. Keep the other three lines. Before you press **Check** again, guess what you will see. The next card has the answer."
+      ]},
+      {tip:"Use the Lab’s own `\"` key. With curly quotes, nothing appears under **Console output**, and there is no error message."}
+    ]},
+    {h:"Why some cookies can follow you", body:[
+      "**Check your guess.** You still see `Cookies: visits=1`. Your code no longer makes a cookie, but the browser kept the one from before and gave it back to the page. This is how a site recognizes you on your next visit.",
+      "A cookie stays until it expires. A real site usually gives each cookie a lifetime with `max-age`, the number of seconds to keep it. One year is 365 × 24 × 60 × 60 = 31,536,000 seconds, a common choice. A `max-age` of 0 means “delete it now”.",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Type this new line just above the `console.log` line, then press **Check**.",
+      {code:'document.cookie = "visits=1; max-age=0";', lang:"js", label:"Type this line above console.log"},
+      "**Expected:** `Cookies: ` with nothing after it. The browser has deleted the cookie. Clearing cookies in your browser’s settings does the same thing for many sites at once.",
+      {h:"First-party and third-party cookies"},
+      "The cookie you made belongs to the site in the address bar. That is a [[first-party-cookie|first-party cookie]]. First-party cookies do useful jobs, such as keeping you signed in or remembering your cart.",
+      "A [[third-party-cookie|third-party cookie]] is set by a **different** company whose code is on the page, such as an ad network. Suppose the same ad network’s script is on a news site, a shop and a recipe blog. Its cookie goes back to the ad network from all three. So the ad network sees one browser visiting all three sites, and can link the visits into one profile.",
+      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t1u5l1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="10" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="33" text-anchor="middle">News site</text><text class="s" x="78" y="51" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="84" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="107" text-anchor="middle">Online shop</text><text class="s" x="78" y="125" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="158" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="181" text-anchor="middle">Recipe blog</text><text class="s" x="78" y="199" text-anchor="middle">loads tracker code</text><rect class="d-gold" x="196" y="56" width="136" height="104" rx="10" stroke-width="2"/><text x="264" y="84" text-anchor="middle">Ad network</text><text class="s" x="264" y="108" text-anchor="middle">reads the same</text><text class="s" x="264" y="126" text-anchor="middle">cookie on all</text><text class="s" x="264" y="144" text-anchor="middle">three sites</text><path class="d-ink" d="M148 37 L192 82" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 111 L192 111" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 185 L192 140" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M264 160 L264 226" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-rose" x="8" y="232" width="324" height="92" rx="10" stroke-width="2"/><text x="170" y="256" text-anchor="middle">One profile for one browser</text><text class="s" x="170" y="278" text-anchor="middle">read health news · viewed running shoes</text><text class="s" x="170" y="296" text-anchor="middle">and saved vegetarian recipes</text><text class="s" x="170" y="314" text-anchor="middle">guess: “fitness fan, aged 25–34?”</text><path class="d-ink" d="M170 324 L170 350" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-sage" x="40" y="354" width="260" height="38" rx="10" stroke-width="2"/><text x="170" y="378" text-anchor="middle">Shoe ads follow you to new sites</text></svg>', alt:"Three websites (a news site, an online shop and a recipe blog) each load code from the same ad network. The ad network reads the same cookie on all three sites. It links the visits into one profile for one browser, with a guess about the person’s interests and age. Then it shows shoe ads on other sites.", cap:"One company’s code on many sites can link your visits into a single profile."}
+    ]},
+    {h:"Pixels, fingerprints and sign-ins", body:[
+      "Cookies are only one way to track. Here are three more.",
+      {h:"Tracking pixels"},
+      "A [[tracking-pixel|tracking pixel]] is a tiny image, usually 1 pixel wide and invisible. Here is one, in the HTML of a marketing email. You don’t need to type it.",
+      {code:'<img src="https://shop.example/open.gif?id=8841" width="1" height="1" alt="">', lang:"html", label:"A tracking pixel inside an email"},
+      "`<img>` shows an image. `src` says where to download it from. The `?id=8841` part is a label that the shop gave to **this one email**, sent to you. When your email app downloads the image, the shop’s computer records: “email 8841 was opened, at this time, from this [[ip-address|IP address]]”. The width and height of 1 make it a single dot that you never notice.",
+      {h:"Device fingerprinting"},
+      "[[fingerprinting|Device fingerprinting]] stores nothing on your device. Instead, a script reads many small details that your browser shares with every site anyway: screen size, language, time zone, fonts, browser version. Each detail is shared by millions of people. The **combination** can be unusual enough to pick out one device, like recognizing a person by height, coat, walk and voice together. Clearing cookies doesn’t remove a fingerprint.",
+      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      "See part of your own fingerprint. In your scratch page, delete the old script (keep the garden heading and paragraph), and type this one instead. Then press **Check**.",
+      {code:'<script>\nconsole.log(screen.width);\nconsole.log(screen.height);\nconsole.log(navigator.language);\n<\/script>', lang:"html", label:"Type this script", weblab:"wl-first-page"},
+      "`screen.width` and `screen.height` are your screen’s size, measured the way the browser measures it. `navigator.language` is the language your browser asks for. **Expected:** three lines under **Console output**. On a phone that is 390 wide, set to US English, they are:",
+      {ex:"390\n844\nen-US", label:"Console output on one phone", mono:true},
+      "Your numbers will differ. A computer usually shows larger numbers than a phone. The language is a short code: `en-US` is English as used in the United States, `ja` is Japanese. You read three details with three lines of code. A fingerprinting script reads dozens, without asking.",
+      {h:"Signing in"},
+      "Whenever you sign in, with an email address or a “Sign in with…” button, the company knows exactly who you are. It can link what you do to your account on every device you use. No cookie trick is needed."
+    ]},
+    {h:"What tracking is used for: targeted ads", body:[
+      "[[targeted-advertising|Targeted advertising]] means choosing which ad to show you, based on information about you. There are two broad kinds:",
+      {table:[
+        ["Kind","Based on","Example"],
+        ["Contextual","What is on the page right now","An ad for tents next to an article about camping"],
+        ["Behavioral (personalized)","Your profile: history, location, guesses","An ad for the exact tent you looked at last week, shown on a news site"]
+      ]},
+      "Behavioral advertising is what tracking feeds. Your visits are linked into a profile, the profile gets guesses added, and the guesses choose the ad. Contextual ads need no profile at all.",
       {h:"Common misconceptions"},
       {list:[
-        "**“Incognito makes me anonymous.”** It only stops your own device keeping the session. Sites, networks and anyone you sign in to still see you.",
-        "**“Turning off location services makes my phone untraceable.”** Your mobile network still knows which cell towers your phone connects to, and your IP address gives a rough area.",
-        "**“Social media always strips photo locations.”** Some do for public copies; many other ways of sharing send the original file.",
-        "**“Privacy settings, once set, stay set.”** Apps add features and accounts redesign menus. A yearly check catches changes."
+        "**“If I block cookies, I can’t be tracked.”** Fingerprinting, pixels and sign-ins still work.",
+        "**“Cookies are viruses.”** A cookie is a short piece of text, like `visits=1`. It can’t run or harm your device. The privacy question is who reads it, and where.",
+        "**“Only the site I visit sees me.”** The scripts of every other company on that page can see the visit too."
       ]},
-      {key:"Check the big accounts, guard your location, think before sharing photos, and remember that private browsing only hides things from other people using your device."}
+      {key:"Cookies, pixels, fingerprints and sign-ins link your visits into a profile, and the profile chooses your ads. The next lesson shows the browser settings that block some of this."}
     ]}
    ],
    try:[
-    {id:"t1u5-l2-x1", type:"match", q:"Match each privacy tool to the account or service it belongs to.", pairs:[
-      ["Privacy Checkup under Data & privacy","Google Account","Google’s Privacy Checkup is reached from the Data & privacy section of myaccount.google.com."],
-      ["Safety Check with an Emergency Reset option","iPhone (Apple)","Safety Check (iOS 16 or later) reviews and can instantly stop sharing with people and apps."],
-      ["Privacy dashboard at account.microsoft.com/privacy","Microsoft account","The dashboard shows browsing, search, location and app activity linked to your Microsoft account."],
-      ["Ad preferences in Accounts Center","Facebook and Instagram (Meta)","Accounts Center holds settings shared across Meta’s apps, including ad preferences."],
-      ["Data safety section of a store listing","Google Play","Data safety is Google Play’s summary of what an app says it collects (Apple’s equivalent is App Privacy)."]
+    {id:"t1u5-l6-x1", after:2, type:"mcq", q:"On a recipe site, a script runs `document.cookie = \"lang=es\";`. The next day, Lucía opens another page on the same site. That page runs `console.log(\"Cookies: \" + document.cookie);`. What appears in the Console?", options:[
+      {t:"Cookies: lang=es", ok:true, why:"Right. The browser kept the cookie from yesterday and gives it back to every page on the same site, just like `visits=1` in Your turn 1."},
+      {t:"Cookies: (with nothing after it)", why:"That would happen only if the cookie had been deleted, for example with `max-age=0`. A cookie stays until it expires."},
+      {t:"Cookies: document.cookie", why:"`document.cookie` isn’t in quotes, so JavaScript reads the cookies instead of showing the words."},
+      {t:"An error, because the page didn’t set the cookie itself", why:"Any page on the same site can read that site’s cookies, whichever page set them."}
     ]},
-    {id:"t1u5-l2-x2", type:"sort", q:"Oluwaseun uses Chrome’s Incognito mode on his work laptop. Sort what it does and doesn’t do.", buckets:["Incognito does this","Incognito doesn’t do this"], items:[
+    {id:"t1u5-l1-x2", after:3, type:"match", q:"Match each tracking technique to how it works.", pairs:[
+      ["Third-party cookie","An ad company’s code on many sites stores an ID in your browser and reads it back on each site","The cookie belongs to the company whose code is on the page, not the site you’re on, so it can link visits across sites."],
+      ["Tracking pixel","A tiny hidden image in an email reports when you open it","Loading the image tells the sender’s server the email was opened, when and on what device."],
+      ["Device fingerprinting","Screen size, fonts, time zone and browser details are combined to recognize your device","Nothing is stored on your device, so clearing cookies doesn’t remove it."],
+      ["Signing in","You give your email address, so the company knows exactly who you are","Once you’re signed in, the company can link your activity on any device to your account."]
+    ]},
+    {id:"t1u5-l1-x4", after:3, type:"mcq", q:"Kenji clears all his cookies every evening. Next morning, an ad company still recognizes his laptop on a site he has never visited before. Which technique most likely explains this?", options:[
+      {t:"Device fingerprinting, which stores nothing on his laptop", ok:true, why:"It combines details his browser shares with every site. Fingerprinting doesn’t rely on stored data, so clearing cookies has no effect on it."},
+      {t:"A third-party cookie from yesterday", why:"He cleared his cookies, so yesterday’s cookies are gone."},
+      {t:"His laptop’s battery level", why:"Battery level alone isn’t used to recognize devices across sites in everyday tracking. The combination of many browser details is."},
+      {t:"The new site simply guessed at random that it was his laptop", why:"Recognition here isn’t a guess. It comes from a technique that links his device across sites."}
+    ]},
+    {id:"t1u5-l1-x5", after:4, type:"order", q:"Put the steps of behavioral ad targeting in order, from the first visit to the ad.", items:[
+      {t:"Ana reads an article about hiking on a news site", why:"Everything starts with a visit to a site that carries an ad company’s code."},
+      {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The tracker on the page sees the visit and what it was about."},
+      {t:"She later looks at walking boots on a shop that uses the same ad company", why:"The same company sees the same ID on another site."},
+      {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"Visits are linked and a guess is made."},
+      {t:"A boot ad appears when she visits a third, unrelated site", why:"The profile is used to choose the ad: this is behavioral targeting."}
+    ]},
+    {id:"t1u5-l1-x8", after:4, type:"explain", q:"Rahul looks at running shoes on an online shop. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The shop, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
+   ],
+   apply:{intro:"Use what you learned on your own devices: stop email pixels from reporting back, and look at the cookies one real site has stored.", tasks:[
+     {t:"Stop email images loading by themselves (works on a phone, about 10 minutes)", how:{
+       phone:["**Gmail app (Android or iPhone):** tap Menu (☰) → **Settings**, then tap your account. Tap **Images** (on Android it is under **Data usage**) and choose the option that asks first, such as **Ask before showing** or **Ask before displaying external images**.","**Mail app on iPhone:** open **Settings → Apps → Mail → Privacy Protection** (on older iOS, **Settings → Mail → Privacy Protection**). Turn on **Protect Mail Activity**. Mail then downloads images privately, so senders can’t see when you open an email.","**Expected (Gmail):** marketing emails now show a link such as **Show pictures** or **Display images** instead of the pictures. Tap it only for senders you trust."],
+       win:["**Gmail in a browser:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes** at the bottom.","**Expected:** marketing emails show a **Display images below** link instead of the pictures."],
+       mac:["**Mail app:** choose **Mail → Settings → Privacy** and turn on **Protect Mail Activity**.","**Gmail in a browser:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes**."],
+       chromeos:["**Gmail in Chrome:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes** at the bottom.","**Expected:** marketing emails show a **Display images below** link instead of the pictures."]
+     }, write:"Which email app you changed, and what a marketing email looks like now"},
+     {t:"Look at the cookies one site has stored (works on a phone, about 5 minutes)", how:{
+       phone:["**Chrome on Android:** open a news or shopping site. Tap the icon at the left of the address bar (**Page info**), then **Cookies and site data**.","**Safari on iPhone:** open **Settings → Apps → Safari → Advanced → Website Data** (on older iOS, **Settings → Safari → Advanced → Website Data**). It lists the sites that have stored data on your phone.","**Expected:** a number of cookies or sites, often more than you would guess. You can delete them there if you want."],
+       win:["**Chrome or Edge:** open a news or shopping site. Click the icon at the left of the address bar, then **Cookies and site data** (Edge: **Cookies**).","**Expected:** a count of cookies, often from several companies besides the site you opened."],
+       mac:["**Safari:** choose **Safari → Settings → Privacy → Manage Website Data** and search for the site.","**Chrome:** click the icon at the left of the address bar, then **Cookies and site data**."],
+       chromeos:["Open a news or shopping site in Chrome. Click the icon at the left of the address bar, then **Cookies and site data**.","**Expected:** a count of cookies, often from several companies."]
+     }, write:"The site you checked, and how many cookies or companies you saw"}
+   ], proof:"You set, read and deleted a cookie with your own code, and read three fingerprint details from your own browser. Your email no longer loads tracking images without asking."},
+   read:[
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Cookies” and “Browsing History”"}
+   ]
+  },
+  /* ===================== LESSON 3 · Your browser’s privacy tools ===================== */
+  {id:"t1u5-l7", title:"Your browser’s privacy tools", minutes:70,
+   hook:{q:"Adwoa opens a private window and signs in to her online bank. Who can still see what she does in that window?", options:["Nobody: that’s what private windows are for","The bank, and the network she is connected to","Only people who use the same computer later","Only the browser company"], answer:1, reveal:"**The bank, and the network.** A private window only stops **her device** keeping a record after she closes it. The bank knows exactly who she is, because she signed in. This lesson covers three tools that every browser has: tracking protection, cookie banners and private windows. You learn what each one does, and what it doesn’t."},
+   goals:[
+     "Describe what the main browsers do about third-party cookies, and change the setting in yours",
+     "Choose an option on a cookie banner, and know what each button means",
+     "Open a private window on your phone and computer, and explain what it does and doesn’t hide"
+   ],
+   learn:[
+    {h:"What your browser does by default", body:[
+      {lead:"Your browser decides which cookies and trackers it accepts before you change anything. The browsers don’t all decide the same way."},
+      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
+      "Most browsers now have **tracking protection**: settings that block or limit trackers from other companies. As of late 2026, the defaults differ:",
+      {table:[
+        ["Browser","Third-party cookies, by default"],
+        ["Safari (Apple)","**Blocked**. The setting is called **Prevent cross-site tracking**. “Cross-site” means from one website to another."],
+        ["Firefox (Mozilla)","**Limited**. Known trackers are blocked, and each website gets its own separate cookie “jar”, so a cookie can’t follow you to the next site."],
+        ["Chrome (Google)","**Allowed** in normal windows, and blocked in private (Incognito) windows. You can block them in **Settings**."],
+        ["Edge (Microsoft)","**Partly blocked**. The default, **Balanced**, blocks some known trackers. **Strict** blocks more."]
+      ]},
+      "Chrome is the most used browser in the world, so third-party cookies still work for a large share of people. If you use Chrome, the setting below is worth a minute.",
+      {warn:"Blocking third-party cookies helps, but it doesn’t make you invisible. Fingerprinting, pixels and signing in still work (Lesson 2). Think of it as closing one door, not locking the house."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "Find your browser’s setting, and write down what it says now.",
+      {ol:[
+        "**Chrome on Android:** tap More (⋮) → **Settings → Privacy and security → Third-party cookies**. On some versions it is under **Settings → Site settings → Third-party cookies**.",
+        "**Safari on iPhone:** open **Settings → Apps → Safari** (on older iOS, **Settings → Safari**) and look at **Prevent Cross-Site Tracking**.",
+        "**Chrome on a computer (Windows 10 or 11):** More (⋮) → **Settings → Privacy and security → Third-party cookies**.",
+        "Chrome on iPhone doesn’t have this setting. If you use it, look at Safari’s setting instead."
+      ]},
+      "**Expected:** Chrome shows options such as **Allow third-party cookies** and **Block third-party cookies**, with one selected. Safari shows a switch that is green (on). If you choose to block them in Chrome, a few sites may ask you to allow them again. Chrome lets you add an exception for one site."
+    ]},
+    {h:"Cookie banners: what to tap", body:[
+      "In many countries, the law says a website must ask before it stores cookies it doesn’t need in order to work. That is why so many sites open with a **cookie banner**: a box asking you to choose. Laws in the European Union and the United Kingdom are the best known, so you see these banners most on sites that serve people there.",
+      "**Strictly necessary** cookies are the ones a site needs to work at all: keeping your cart, keeping you signed in, remembering your cookie choice. All other cookies are optional, such as those for analytics and advertising. You can say no to them, and the site will normally still work.",
+      {table:[
+        ["Button","What it usually means"],
+        ["**Accept all**","Every cookie the site uses, including advertising and analytics from other companies"],
+        ["**Reject all** or **Necessary only**","Only the cookies the site needs to work"],
+        ["**Manage**, **Settings** or **Options**","A list of switches, often with some turned on already. Turn off what you don’t want, then tap **Save** or **Confirm choices**."]
+      ]},
+      "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. That design is on purpose. Lesson 10 shows other designs like it. You can take the small link.",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Most sites also let you change your choice later. Open a news or shopping site you use. Scroll to the very bottom of the page and look for a link such as **Cookie settings**, **Privacy choices** or **Manage cookies**.",
+      {ol:[
+        "Tap the link. A panel opens with your current choices.",
+        "Turn off every group except the necessary one, or tap **Reject all**.",
+        "Tap **Save** or **Confirm choices**, then use the site for a minute."
+      ]},
+      "**Expected:** the site still works: you can read, search and use your cart. If a site has no such link, try another; most large sites in Europe and the UK have one."
+    ]},
+    {h:"Private windows: what they do and don’t do", body:[
+      "Unit 4’s lesson “Cookies, the cache and private windows” introduced the [[private-browsing|private window]]: **Incognito** in Chrome, **InPrivate** in Edge, and **Private** windows or tabs in Firefox and Safari. Its job is to protect you from **people who use the same device**, not from the internet.",
+      {fig:'<svg viewBox="0 0 340 330"><rect class="d-sage" x="8" y="8" width="324" height="104" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Hidden after you close it</text><text class="s" x="170" y="56" text-anchor="middle">from the next person who uses</text><text class="s" x="170" y="74" text-anchor="middle">this phone or computer:</text><text class="s" x="170" y="96" text-anchor="middle">history, cookies, site data</text><rect class="d-rose" x="8" y="128" width="324" height="140" rx="10" stroke-width="2"/><text x="170" y="152" text-anchor="middle">Still see what you do</text><text class="s" x="170" y="178" text-anchor="middle">the websites you visit</text><text class="s" x="170" y="198" text-anchor="middle">any account you sign in to</text><text class="s" x="170" y="218" text-anchor="middle">the network: home, school, work</text><text class="s" x="170" y="238" text-anchor="middle">your internet provider</text><text class="s" x="170" y="258" text-anchor="middle">fingerprinting scripts</text><rect class="d-panel" x="8" y="284" width="324" height="38" rx="10" stroke-width="2"/><text class="s" x="170" y="308" text-anchor="middle">Downloads and bookmarks stay on the device</text></svg>', alt:"Two boxes. Green: hidden after you close a private window, from the next person who uses the same phone or computer: history, cookies and site data. Red: still see what you do: the websites you visit, any account you sign in to, the network at home, school or work, your internet provider, and fingerprinting scripts. A note at the bottom: downloads and bookmarks stay on the device.", cap:"A private window protects you from the next person at your device, not from the internet."},
+      {table:[
+        ["A private window does","A private window doesn’t"],
+        ["Forget the history, cookies and site data from that window when you close it","Hide your visit from the websites you open"],
+        ["Start signed out of your accounts","Hide it from the network you use, or your internet provider"],
+        ["Block third-party cookies by default in Chrome","Stop fingerprinting, or tracking once you sign in"],
+        ["Help on a shared or borrowed computer","Delete files you downloaded or bookmarks you saved"]
+      ]},
+      "Good uses: checking your email on a library computer, buying a surprise present on a shared family laptop, or seeing search results that aren’t shaped by your own history.",
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {ol:[
+        "Open a private tab. **Chrome:** More (⋮ or …) → **New Incognito tab**. **Safari on iPhone:** tap More (…), or touch and hold the Tabs button (two squares), then **New Private Tab**. In Safari the address bar turns dark.",
+        "In it, open a site you are normally signed in to, such as your email.",
+        "Close the private tab. Then open your normal history (Chrome: More → **History**; Safari on iPhone: tap the Bookmarks button, an open book, then the clock tab)."
+      ]},
+      "**Expected:** in the private tab, the site asks you to sign in, because the private tab starts without your cookies. Afterwards, the pages you opened in it are **not** in your history."
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Incognito makes me anonymous.”** It only stops your own device keeping that session. Sites, networks and any account you sign in to still see you.",
+        "**“Reject all will break the site.”** Necessary cookies stay, so the site normally works. At worst, a video or chat box from another company may not load.",
+        "**“Safari users can’t be tracked.”** Safari blocks third-party cookies, but fingerprinting, pixels and sign-ins still work.",
+        "**“A cookie banner choice lasts forever.”** It is itself stored in a cookie. If you clear cookies, the site asks again."
+      ]},
+      {key:"Block third-party cookies if your browser allows them, tap the plain choice on cookie banners, and use private windows to protect yourself from other people at your device."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l1-x3", after:0, type:"mcq", q:"As of late 2026, which statement about third-party cookies is accurate?", options:[
+      {t:"Safari blocks them by default, but Chrome still allows them.", ok:true, why:"Right. Safari blocks them by default. Chrome allows them in normal windows, blocks them in Incognito, and has a setting to block them everywhere."},
+      {t:"All major browsers removed third-party cookies in 2024.", why:"Chrome still allows them in normal windows by default."},
+      {t:"Chrome blocks them by default, but Safari still allows them.", why:"It’s the other way round: Safari blocks them; Chrome allows them unless you change the setting or use Incognito."},
+      {t:"Third-party cookies have never been used for tracking.", why:"Linking your visits across sites for advertising is their best-known use. That is exactly why browsers limit them."}
+    ]},
+    {id:"t1u5-l7-x1", after:1, type:"mcq", q:"A cookie banner on a news site has a big blue **Accept all** button and a small gray **Manage** link. Kenji wants to read the article without advertising cookies. What should he do?", options:[
+      {t:"Tap Manage, turn off everything except necessary cookies, and save", ok:true, why:"Right. Necessary cookies let the site work. Turning off the rest refuses analytics and advertising cookies, and he can still read the article."},
+      {t:"Tap Accept all, because the site won’t work otherwise", why:"Sites normally work with necessary cookies only. Accept all lets in advertising and analytics cookies too."},
+      {t:"Close the banner with the ✕ and assume nothing is stored", why:"What ✕ does depends on the site. Making a clear choice is the only way to know what he agreed to."},
+      {t:"Open the article in a private window instead, so the banner doesn’t matter", why:"A private window still accepts cookies while it is open. It only forgets them afterwards, so trackers can still record this visit."}
+    ]},
+    {id:"t1u5-l2-x2", after:2, type:"sort", q:"Oluwaseun uses Chrome’s Incognito mode on his work laptop. Sort what it does and doesn’t do.", buckets:["Incognito does this","Incognito doesn’t do this"], items:[
       {t:"Stops Chrome keeping a history of the pages he visits in that window", b:0, why:"When the Incognito session ends, Chrome doesn’t keep the history or site data from it."},
       {t:"Hides his browsing from his employer’s network", b:1, why:"Google says organizations that manage the network, such as an employer, can still see activity."},
       {t:"Blocks third-party cookies by default", b:0, why:"Chrome blocks third-party cookies in Incognito by default."},
       {t:"Stops the websites he visits from seeing his visit", b:1, why:"Websites still receive his requests and can record them."},
       {t:"Deletes a file he downloads during the session", b:1, why:"Downloaded files stay on the device until he deletes them."},
-      {t:"Starts without his saved sign-ins", b:0, why:"Incognito doesn’t automatically sign him in to his accounts."}
+      {t:"Starts signed out of his accounts", b:0, why:"Incognito starts without his cookies, so he isn’t signed in to his accounts automatically."}
     ]},
-    {id:"t1u5-l2-x3", type:"mcq", q:"Lucía wants to send a photo of her new apartment’s balcony to a group chat of acquaintances, but doesn’t want to reveal the address. Her iPhone camera saves location. What’s the most effective step?", options:[
-      {t:"Turn off Location in the Share sheet, and check the picture", ok:true, why:"In the Share sheet, tap Options and turn off Location. This removes the GPS coordinates from the shared copy, and checking that nothing in the picture shows the address deals with visual clues such as a street sign."},
-      {t:"Send it as normal, because group chats never include location", why:"Some apps remove metadata, but many ways of sharing send the original file with its GPS data. She can’t rely on it."},
-      {t:"Turn on private browsing first", why:"Private browsing is a browser feature. It has nothing to do with the metadata inside a photo file."},
-      {t:"Lower the photo’s brightness", why:"Editing the picture doesn’t change the hidden GPS coordinates stored in the file."}
+    {id:"t1u5-l2-x8", after:3, type:"explain", q:"Your cousin uses Incognito mode because he thinks it hides what he does online. Explain what private browsing actually protects him from, and what it doesn’t.", size:"2–3 sentences", hint:"Who else can see your browsing: people on your device, or others along the way?", model:"Private browsing protects you from other people who use the same device. When you close the window, it forgets that session’s history, cookies and site data, and it starts signed out of your accounts. It doesn’t hide your activity from the websites you visit, from your school’s or employer’s network, or from your internet provider. It doesn’t stop fingerprinting or tracking once you sign in. Files you download and bookmarks you save are kept too.", points:["Says it protects against other people using the same device", "Says it forgets history and cookies when the window closes", "Says websites, networks or the internet provider can still see the activity", "Mentions that sign-ins, fingerprinting or downloads still give you away"]}
+   ],
+   apply:{intro:"Do the same on the computer you use, so both your devices make the same choices.", tasks:[
+     {t:"Set tracking protection on your computer’s browser (needs a computer, about 10 minutes)", how:{
+       win:["These steps work on Windows 10 and Windows 11.","**Chrome:** More (⋮) → **Settings → Privacy and security → Third-party cookies**. Choose **Block third-party cookies** if you want to.","**Edge:** Settings and more (…) → **Settings → Privacy, search, and services → Tracking prevention**. **Balanced** is the default; **Strict** blocks more.","**Firefox:** Menu (☰) → **Settings → Privacy & Security**. Check that **Enhanced Tracking Protection** is **Standard** or **Strict**.","**Expected:** the option you chose stays selected when you open the page again."],
+       mac:["**Safari:** **Safari → Settings → Privacy**. Check that **Prevent cross-site tracking** is on.","**Chrome**, **Edge** or **Firefox:** the same steps as on Windows."],
+       chromeos:["**Chrome:** More (⋮) → **Settings → Privacy and security → Third-party cookies**, and choose the option you want."],
+       phone:["If you have no computer, you did this already in Your turn 1. If you use two browsers on your phone, check the other one too."]
+     }, write:"Each browser you use, and its setting now"},
+     {t:"Open a private window on your computer (needs a computer, about 5 minutes)", how:{
+       win:["**Chrome or Edge:** press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:N]]. **Firefox:** [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:P]].","Notice that you are signed out of your usual sites.","Close the window and check that its pages are not in your normal history ([[kbd:Ctrl]] + [[kbd:H]])."],
+       mac:["**Safari or Chrome:** press [[kbd:⌘]] + [[kbd:Shift]] + [[kbd:N]]. **Firefox:** [[kbd:⌘]] + [[kbd:Shift]] + [[kbd:P]].","Notice that you are signed out of your usual sites.","Close the window and check your normal history."],
+       chromeos:["Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:N]].","Notice that you are signed out of your usual sites.","Close the window and check that its pages are not in your normal history ([[kbd:Ctrl]] + [[kbd:H]])."],
+       phone:["You practiced this in Your turn 3. To close all private tabs at once in Chrome, open the tab view and close the Incognito tabs there."]
+     }}
+   ], proof:"You know your browser’s third-party cookie setting on each device, you have changed one cookie choice on a real site, and you can open a private window and say what it hides and what it doesn’t."},
+   read:[
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Cookies” and “Browsing History”"}
+   ]
+  },
+  /* ===================== LESSON 4 · Your accounts: privacy checkups and ads ===================== */
+  {id:"t1u5-l2", title:"Your accounts: privacy checkups and ads", minutes:80,
+   hook:{q:"Which of your accounts usually holds the most information about you?", options:["A shopping site you use once a month","Your main email account, such as a Google, Apple or Microsoft account","A game on your phone","A news site you read"], answer:1, reveal:"**Your main email account.** It is linked to your phone, your searches, your maps, your photos and the other accounts you open with it. It can also reset the passwords of almost everything else. Each big provider has a guided privacy review for it. This lesson walks through those reviews, your saved activity, your ad settings, and who can see your profile."},
+   goals:[
+     "Run the privacy checkup in your main account and read what it shows",
+     "Pause, delete or auto-delete saved activity, and choose what is worth keeping",
+     "Turn off ad personalization and remove the advertising ID on your phone",
+     "Choose who can see your profile, posts and status in social and messaging apps"
+   ],
+   learn:[
+    {h:"Start with the accounts that know the most", body:[
+      {lead:"A handful of big accounts hold most of your data. Each one has a guided privacy review. Twenty minutes in them does more than hours of worrying."},
+      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, except one Apply step for your computer.",
+      "Think of these reviews like a home safety check. Walk through each room once, decide what should be locked, and then look again only now and then. Most large providers offer a [[two-step-privacy-checkup|privacy checkup]]: a step-by-step tour of the settings that matter most.",
+      {table:[
+        ["Account","Where to find the review","What it helps you check"],
+        ["Google","**Privacy Checkup**, from **myaccount.google.com → Data & privacy**","Which activity is saved, automatic deletion, ad settings, what others can see"],
+        ["Microsoft","**Privacy dashboard** at **account.microsoft.com/privacy**","Browsing, search, location and app activity linked to your account"],
+        ["Apple","**Settings → Privacy & Security** on iPhone, with **App Privacy Report** at the bottom","Which apps used your location, camera, microphone and contacts, and how often"],
+        ["Meta (Facebook, Instagram)","**Privacy Checkup** in Facebook’s **Settings & privacy**, and **Accounts Center**","Who sees your posts and profile, how people find you, ad preferences"]
+      ]},
+      "Menu names change often. If a path doesn’t match exactly, search the provider’s help pages for “privacy checkup”, or open the account’s **Privacy** or **Data & privacy** section.",
+      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      "Run the review of your main account. Most people use a Google Account; if yours is Microsoft or Apple, use its row in the table instead.",
+      {ol:[
+        "Open **myaccount.google.com** in your browser (or, on Android, **Settings → Google → Manage your Google Account**).",
+        "Tap **Data & privacy**, then **Privacy Checkup** (it may say **Take Privacy Checkup**).",
+        "Go through the cards. For each kind of history (such as **Web & App Activity** and **YouTube History**), note whether it says **On** or **Off**."
+      ]},
+      "**Expected:** a list of activity types, each marked On or Off (or Paused), with buttons to change them. Don’t change anything yet. The next section helps you decide."
     ]},
-    {id:"t1u5-l2-x4", type:"spot", mono:true, q:"Lucía checks a photo’s details panel on her computer. Tap any detail that could reveal where she lives.", ask:"could reveal where she lives", parts:[
+    {h:"Saved activity: pause, delete or auto-delete", body:[
+      "Many accounts save a history of what you search, watch, say to a voice assistant and where you go. This makes some services more useful: better suggestions, a search box that remembers. It also builds up a long record. For each kind of history you usually have three choices:",
+      {table:[
+        ["Choice","What happens"],
+        ["**Pause** (or turn off)","New activity isn’t saved from now on. Old activity stays until you delete it."],
+        ["**Delete**","Old activity is removed. New activity is still saved if the history is on."],
+        ["**Auto-delete**","Activity older than a period you choose, such as 3 months, is removed automatically."]
+      ]},
+      {ex:"Fatima uses Google Maps every day and likes its suggestions, so she keeps Web & App Activity on, with auto-delete after 3 months. She never watches YouTube on her account, so she turns YouTube History off. She doesn’t want a record of where she goes, so she leaves Google Maps Timeline off (Lesson 5). Three histories, three different choices.", label:"Worked example: choosing what is worth keeping"},
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {ol:[
+        "Open the history you use most, for example **Web & App Activity** (from Privacy Checkup, or at **myactivity.google.com**).",
+        "Look for **Auto-delete** and choose a period, such as 3 months.",
+        "Confirm your choice."
+      ]},
+      "**Expected:** the page now says that activity older than the period you chose is deleted automatically. If auto-delete was already on, write down its period instead."
+    ]},
+    {h:"Ads chosen from your profile", body:[
+      "Lesson 2 showed how tracking builds a profile that chooses your ads. **Ad personalization** is the setting that lets a company use that profile. You can usually turn it off. Two things to expect:",
+      {list:[
+        "You see **about the same number of ads**. They just aren’t chosen from your profile any more.",
+        "It changes how that company chooses ads. It doesn’t stop other companies’ trackers."
+      ]},
+      "Phones add one more thing. An [[advertising-id|advertising ID]] is a code that your phone gives to every app. Different apps can read the same ID, so an ad company can link what you do in a game with what you do in a shopping app. You can delete it on Android, and refuse it on iPhone.",
+      {table:[
+        ["Where","Setting"],
+        ["Google Account","**myadcenter.google.com**: turn personalized ads off"],
+        ["iPhone","**Settings → Privacy & Security → Tracking**: turn off **Allow Apps to Request to Track**. Apps are then told no without asking you. Also **Apple Advertising → Personalized Ads**."],
+        ["Android","**Settings → Privacy → Ads** (on some phones **Settings → Google → Ads**, or **Security & privacy → More privacy settings → Ads**): **Delete advertising ID**"],
+        ["Windows 10","**Settings → Privacy → General**: turn off **Let apps use advertising ID**"],
+        ["Windows 11","**Settings → Privacy & security → Recommendations & offers**: turn off the advertising ID setting"],
+        ["Facebook and Instagram","**Accounts Center → Ad preferences**"]
+      ]},
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {ol:[
+        "**iPhone:** open **Settings → Privacy & Security → Tracking** and turn off **Allow Apps to Request to Track**.",
+        "**Android:** open **Settings** and search for **Ads**. Open it, tap **Delete advertising ID**, and confirm.",
+        "Then open **myadcenter.google.com** (any phone) and turn **Personalized ads** off, if you want to."
+      ]},
+      "**Expected:** on iPhone, the switch is gray (off). On Android, the Ads page no longer shows an ID to delete; it offers to get a new one instead. In My Ad Center, the personalized ads switch shows **Off**."
+    ]},
+    {h:"Who can see your profile and posts", body:[
+      "The other half of account privacy is your **audience**: who can see what you post and share. Most social and messaging apps let you choose between **Everyone**, **Friends** or **My contacts**, and **Only me** or **Nobody**.",
+      {list:[
+        "**Social apps:** look in privacy settings for **Audience**, **Who can see your posts** or **Private account**. A private account shows your posts only to followers you accept.",
+        "**Messaging apps:** look for who can see your **profile photo**, your **last seen** time and your **status**. In WhatsApp, for example, these are in **Settings → Privacy**.",
+        "**Your phone number and birth date** on a public profile help scammers and strangers. Hide them unless you need them there."
+      ]},
+      {h:"AI chat assistants"},
+      "AI chat assistants are accounts too. What you type into them is sent to the company that runs them. Most keep a history, and some use chats to improve their software. Don’t paste other people’s personal details or your own passwords and account numbers. In the assistant’s settings, look for words like **history**, **activity** or **data controls**. Unit 12’s lesson “Using AI tools well” covers AI assistants in more depth."
+    ]},
+    {h:"Putting it together", body:[
+      "You don’t need to switch everything off. Privacy is a set of trade-offs: history makes suggestions useful, and location makes maps work. The goal is that each kind of sharing is **a choice you made**, not a default you never saw.",
+      {ol:[
+        "Run the privacy checkup on your main email account first. It holds the most, and it can reset your other accounts.",
+        "Decide on each saved history: keep with auto-delete, or turn off.",
+        "Turn off ad personalization and the advertising ID where you don’t want them.",
+        "Set the audience in the two apps where you share most.",
+        "Look again once a year, and after you set up a new phone."
+      ]},
+      {h:"Common misconceptions"},
+      {list:[
+        "**“Turning off personalized ads means no ads.”** You see about the same number. They just aren’t chosen from your profile.",
+        "**“Pausing a history deletes it.”** Pausing stops new saving. Old activity stays until you delete it.",
+        "**“Privacy settings, once set, stay set.”** Apps add features and redesign menus. A yearly check catches changes."
+      ]},
+      {key:"Check the big accounts, decide what history is worth keeping, switch off the ad profile, and choose your audience."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l2-x1", after:0, type:"match", q:"Match each worry to the place this lesson says to fix it.", pairs:[
+      ["“Google keeps every place I search for in Maps.”","Privacy Checkup, in the Data & privacy section of a Google Account","Privacy Checkup shows which activity is saved, such as Web & App Activity, and lets you change it."],
+      ["“Which iPhone apps used my microphone this week?”","App Privacy Report, in Settings → Privacy & Security","App Privacy Report shows how often each app used your location, camera, microphone and contacts."],
+      ["“My Bing searches are linked to my Microsoft account.”","The privacy dashboard at account.microsoft.com/privacy","The dashboard shows browsing, search, location and app activity linked to your Microsoft account, and lets you clear it."],
+      ["“Facebook shows me ads based on my interests.”","Ad preferences in Accounts Center","Accounts Center holds settings shared across Meta’s apps, including ad preferences."]
+    ]},
+    {id:"t1u5-l1-x7", after:2, type:"mcq", q:"Hana says: “I turned off personalized ads in my account, so I’m done with tracking.” What’s the most accurate reply?", options:[
+      {t:"That helps, but data is still collected, and ads still appear.", ok:true, why:"Ad personalization settings change how that company chooses ads, so they’re no longer chosen from her profile. They don’t stop all collection, and they don’t remove ads."},
+      {t:"She’s right: that setting stops all tracking on every site and app.", why:"It applies to that company’s ad choices, not to every tracker on every site or app."},
+      {t:"It has no effect at all.", why:"It does have an effect: ads from that company are no longer chosen from her profile."},
+      {t:"She’ll now see no ads at all.", why:"The number of ads stays about the same; they’re just less personal."}
+    ]},
+    {id:"t1u5-l2-x7", after:2, type:"mcq", q:"Dmitri turns off the advertising ID setting on his Windows laptop. What changes?", options:[
+      {t:"Apps stop using that ID to personalize ads", ok:true, why:"Microsoft notes that turning it off won’t reduce the number of ads he sees; they just won’t be personalized using the ID."},
+      {t:"All ads disappear from Windows and every website", why:"It only affects apps’ use of the Windows advertising ID. Ads themselves remain."},
+      {t:"Websites can no longer use cookies", why:"Cookies are controlled in each browser (Lesson 3), not by this Windows setting."},
+      {t:"His Microsoft account history is deleted", why:"That’s done separately, in the Microsoft privacy dashboard."}
+    ]},
+    {id:"t1u5-l2-x9", after:3, type:"sort", q:"Sione wants strangers to see as little as possible, but his friends and family to keep in touch easily. Sort each setting choice.", buckets:["Fits his goal","Shares more than he wants"], items:[
+      {t:"WhatsApp profile photo: My contacts", b:0, why:"People who have his number can see it; strangers can’t."},
+      {t:"Instagram: Private account turned on", b:0, why:"Only followers he accepts can see his posts."},
+      {t:"Phone number shown on his public Facebook profile: Everyone", b:1, why:"Anyone, including scammers, can see and copy it."},
+      {t:"WhatsApp last seen: Everyone", b:1, why:"Strangers who get his number could see when he is online."},
+      {t:"Facebook posts: Friends", b:0, why:"Only friends see what he posts."},
+      {t:"Birth date on his public profile: Everyone", b:1, why:"A full birth date helps strangers guess security answers and pretend to be him."}
+    ]},
+    {id:"t1u5-l2-x6", after:4, type:"mcq", q:"Fatima has 20 minutes this evening for her privacy. Which job should she do first, and why?", options:[
+      {t:"The privacy checkup on her main email account, because it holds the most and can reset her other accounts", ok:true, why:"Right. The main account connects to her phone, searches, maps and photos, and it can reset other passwords. That makes it the biggest single gain."},
+      {t:"Turning off ad personalization, because ads are the most visible part of tracking", why:"Useful, but it changes how ads are chosen, not what is collected. It comes after the main account."},
+      {t:"Deleting every app she hasn’t opened this week", why:"That may remove apps she needs, and it doesn’t touch the account that holds the most data."},
+      {t:"Reading the privacy policy of every app she uses", why:"That would take far more than 20 minutes. The guided checkup in her main account does more in less time."}
+    ]}
+   ],
+   apply:{intro:"Repeat the most useful steps for your second account and your computer.", tasks:[
+     {t:"Review a second account (works on a phone, about 15 minutes)", how:["**Microsoft:** go to **account.microsoft.com/privacy** and look at each kind of activity. Clear anything you don’t want kept.","**Meta:** in Facebook, open **Settings & privacy** and run **Privacy Checkup**. In **Accounts Center**, open **Ad preferences**.","**Apple:** on iPhone, open **Settings → Privacy & Security → App Privacy Report**. If it is off, turn it on and look again in a week.","Other providers: look for **Privacy**, **Data & privacy** or **Your data** in the account settings."], write:"The account you reviewed, and one thing you changed"},
+     {t:"Turn off the advertising ID on your computer (needs a computer, about 5 minutes)", how:{
+       win:["**Windows 10:** open **Settings → Privacy → General**. Turn off **Let apps use advertising ID to make ads more interesting to you based on your app activity**.","**Windows 11:** open **Settings → Privacy & security → Recommendations & offers**. Turn off the advertising ID setting.","**Expected:** the switch shows **Off**. Microsoft says you will see the same number of ads."],
+       mac:["Open **System Settings → Privacy & Security → Apple Advertising** and turn off **Personalized Ads**."],
+       chromeos:["A Chromebook uses your Google Account’s ad settings. Open **myadcenter.google.com** and choose whether ads are personalized."],
+       phone:["If you have no computer, you did the phone version in Your turn 3."]
+     }}
+   ], proof:"Your main account’s privacy checkup is done, each saved history is set the way you chose, ad personalization is off where you want it, and your profile’s audience is set in the apps you use most."},
+   read:[
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy”"}
+   ]
+  },
+  /* ===================== LESSON 5 · Location: your phone, your apps and your photos ===================== */
+  {id:"t1u5-l8", title:"Location: your phone, your apps and your photos", minutes:75,
+   hook:{q:"You switch off Location Services on your phone completely. Can anyone still tell roughly where the phone is?", options:["No: the phone is now untraceable","Yes: the mobile network still knows which cell towers it connects to","Only if Bluetooth is left on","Only the phone’s maker can"], answer:1, reveal:"**Yes, roughly.** Your mobile network still knows which cell towers the phone connects to, and your IP address gives a rough area. Location settings still matter a great deal, though, because they decide which **apps** get your exact position, and which **people** can see it. This lesson shows how to set them, and how to share photos without the location hidden inside them."},
+   goals:[
+     "Give each app only the location access it needs: while using, approximate, or never",
+     "Check which people can see your location, and stop sharing safely",
+     "Explain the location metadata inside photos, and share a photo without it"
+   ],
+   learn:[
+    {h:"Location: the most revealing data", body:[
+      {lead:"A record of where your phone has been shows where you live, work, worship, get medical care and sleep."},
+      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, except one Apply step for your computer.",
+      "Your device’s [[location-services|location services]] work out where you are from GPS satellites, nearby Wi-Fi networks and cell towers. Then they share that position with the apps you allow. For each app you choose:",
+      {list:[
+        "**When.** **While using the app** shares your location only when the app is open on screen. **Always** shares it in the background too. **Never** shares nothing. Use “always” only for apps that really need it in the background, such as a family-safety app that shows relatives where you are. A navigation app needs only **while using**, because it is open on screen while it gives you directions.",
+        "**How exact.** **Precise** location is your exact spot. **Approximate** is a general area of a few kilometers, enough for a weather forecast. iPhone and Android both let you turn precise location off for one app."
+      ]},
+      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {ol:[
+        "**iPhone:** open **Settings → Privacy & Security → Location Services**. Each app shows **Never**, **Ask Next Time**, **While Using** or **Always**.",
+        "**Android:** open **Settings → Location → App location permissions** (on some phones, **Settings → Location → App permissions**). Apps are grouped under **Allowed all the time**, **Allowed only while in use** and **Not allowed**.",
+        "Count the apps allowed **all the time**. For each one, ask: does it need my location when I’m not using it? If not, change it to while using, or never.",
+        "For one app that only needs your area, such as weather, turn off **Precise Location** (iPhone) or **Use precise location** (Android)."
+      ]},
+      "**Expected:** after your changes, few apps (often none) are allowed all the time. The weather app still shows the forecast for your town."
+    ]},
+    {h:"Who can see where you are", body:[
+      "Two more places hold your location, apart from apps.",
+      {list:[
+        "**Location history.** Phones and accounts can keep a record of where you have been. On iPhone it is under **Settings → Privacy & Security → Location Services → System Services → Significant Locations**. If Google Maps **Timeline** is on, you can review or delete it in Google Maps.",
+        "**Sharing with people.** Apple’s **Find My**, **Google Maps location sharing** and family apps let chosen people see where you are. That is useful for safety, but people move out, break up or change jobs, and the sharing keeps going."
+      ]},
+      "On iPhone, **Safety Check** (in **Settings → Privacy & Security**) shows every person and app you share information with, and lets you stop sharing one at a time. Its **Emergency Reset** stops all sharing at once.",
+      {warn:"If you think someone may be secretly tracking your phone or accounts, for example a current or former partner, changing settings can alert them. Organizations that support people facing domestic abuse can help you plan safely first."},
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {ol:[
+        "**iPhone:** open the **Find My** app and tap **People**. (Also check **Settings → Privacy & Security → Safety Check → Manage Sharing & Access** if you want a full list.)",
+        "**Android:** open **Google Maps**, tap your profile picture, then **Location sharing**.",
+        "For each person listed, ask: should they still see where I am?"
+      ]},
+      "**Expected:** either a list of people who can see your location, or a message that you aren’t sharing with anyone. Write down how many people you share with."
+    ]},
+    {h:"The hidden location inside your photos", body:[
+      "Unit 2 introduced [[metadata]]: data about data. Most phone cameras store the date, time and camera model inside each photo file. If the camera app has location permission, they store the exact GPS position too. This [[metadata-privacy|location metadata]] travels with the file when you send the original. The common format for photo metadata is called **EXIF**.",
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="t1u5l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="20" y="8" width="300" height="194" rx="12" stroke-width="2"/><text class="s" x="170" y="24" text-anchor="middle">one photo file</text><rect class="d-lup" x="36" y="32" width="268" height="54" rx="8" stroke-width="2"/><text x="170" y="64" text-anchor="middle">The picture you see</text><rect class="d-gold" x="36" y="96" width="268" height="96" rx="8" stroke-width="2"/><text x="50" y="117">Hidden metadata (EXIF)</text><text class="s" x="50" y="137">taken: 2026-05-14 08:12</text><text class="s" x="50" y="155">camera: phone model</text><rect class="d-rose" x="44" y="163" width="252" height="22" rx="5" stroke-width="1.5"/><text x="50" y="179">GPS: 51.5007° N, 0.1246° W</text><path class="d-ink" d="M150 202 L96 240" stroke-width="2" marker-end="url(#t1u5l2a)"/><path class="d-ink" d="M190 202 L244 240" stroke-width="2" marker-end="url(#t1u5l2a)"/><rect class="d-rose" x="8" y="244" width="158" height="100" rx="10" stroke-width="2"/><text x="87" y="268" text-anchor="middle">Location ON</text><text class="s" x="87" y="290" text-anchor="middle">GPS goes with the</text><text class="s" x="87" y="307" text-anchor="middle">photo: anyone can</text><text class="s" x="87" y="324" text-anchor="middle">map where it was</text><rect class="d-sage" x="174" y="244" width="158" height="100" rx="10" stroke-width="2"/><text x="253" y="268" text-anchor="middle">Location OFF</text><text class="s" x="253" y="290" text-anchor="middle">GPS removed from</text><text class="s" x="253" y="307" text-anchor="middle">the shared copy;</text><text class="s" x="253" y="324" text-anchor="middle">picture unchanged</text></svg>', alt:"A photo file has two parts: the visible picture and hidden metadata (EXIF) listing the date taken, camera model and GPS position. Shared with location on, the GPS position goes with the photo and anyone can map where it was taken. Shared with location off, the GPS data is removed from the shared copy and the picture is unchanged.", cap:"The picture and its hidden metadata travel together unless you remove the location."},
+      "Some large social networks remove this metadata from the public copies of photos you post, but don’t rely on that. Email, cloud-storage links, file transfers and some chat apps send the original file. Three habits help:",
+      {list:[
+        "**Share without location.** On iPhone, the **Share sheet** is the panel that opens when you tap Share. At its top, tap **Options** and turn off **Location**. In Google Photos, you can turn off **Share photo locations** for shared albums and conversations.",
+        "**Stop saving location** in photos you will mostly share. On iPhone: **Settings → Privacy & Security → Location Services → Camera → Never**. On Android, turn off the location option in your Camera app’s settings (often called **Save location** or **Location tags**).",
+        "**Remove it on a computer.** Windows 10 and 11: right-click the photo → **Properties → Details → Remove Properties and Personal Information**. Mac **Photos**: select the photos, then **Image → Location → Hide Location**."
+      ]},
+      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {ol:[
+        "Take a test photo of something ordinary, like a cup.",
+        "Open it in your photo app and look at its details. **iPhone Photos:** swipe up on the photo. **Google Photos:** swipe up. **Samsung Gallery:** swipe up, or tap ⋮ → **Details**.",
+        "Look for a map or a place name.",
+        "Email the photo to yourself without its location. **iPhone:** tap **Share**, tap **Options** at the top, turn off **Location**, then choose **Mail**. **Android:** turn off your Camera app’s location option (see above), take a second test photo of the same cup, and email that one.",
+        "Open the email on your phone, save the attached photo to your photos, then open it and swipe up to see its details."
+      ]},
+      "**Expected:** if your camera saves location, the original shows a map or place name. The copy you emailed shows no map. If the original already shows no location, your camera isn’t saving it."
+    ]},
+    {h:"Clues you can see, and common misconceptions", body:[
+      {tip:"Metadata isn’t the only clue. A house number, a school uniform, a street sign or the view from a window can show a place just as clearly. Look at the background before you post."},
+      {list:[
+        "**“Turning off location services makes my phone untraceable.”** Your mobile network still knows which cell towers your phone uses, and your IP address gives a rough area.",
+        "**“Social media always removes photo locations.”** Some do for public copies. Many other ways of sharing send the original file.",
+        "**“Location sharing stops when we stop talking.”** It keeps going until someone turns it off. Check the list every few months."
+      ]},
+      {key:"Give apps location only while you use them, check who can see where you are, and share photos without their hidden location."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l2-x5", after:0, type:"mcq", q:"A weather app asks Sione for location access. Which choice gives the app what it needs with the least exposure?", options:[
+      {t:"Allow while using the app, with approximate location", ok:true, why:"Local weather needs your area, not your exact spot, and only when you open the app."},
+      {t:"Allow all the time, with precise location", why:"That lets the app record exactly where he is around the clock, which a forecast doesn’t need."},
+      {t:"Allow all the time, with approximate location", why:"Better than precise, but background access still lets the app build a history of his movements."},
+      {t:"Allow precise location only while using the app", why:"Reasonable for navigation, but more than a forecast needs. An approximate location is enough here."}
+    ]},
+    {id:"t1u5-l8-x1", after:1, type:"mcq", q:"Two years ago Ana and her roommate turned on location sharing in Google Maps. They moved apart last year and rarely talk now. What should Ana do?", options:[
+      {t:"Open Location sharing in Google Maps and stop sharing with the old roommate", ok:true, why:"Right. Sharing with people keeps going until someone turns it off. The list in Google Maps shows who can still see her."},
+      {t:"Nothing: location sharing stops by itself after a year", why:"It doesn’t expire unless a time limit was set when sharing started. Ongoing sharing continues."},
+      {t:"Turn off Location Services on her phone for good", why:"That would stop maps and other useful apps working. Stopping sharing with one person is enough."},
+      {t:"Turn on a private window in Chrome", why:"A private window only affects the browser. It has nothing to do with location sharing in Google Maps."}
+    ]},
+    {id:"t1u5-l2-x4", after:2, type:"spot", mono:true, q:"Lucía checks a photo’s details panel on her computer. Tap any detail that could reveal where she lives.", ask:"could reveal where she lives", parts:[
       {t:"IMG_2041.jpg", flag:false, why:"The file name is just a number given by the camera."},
       " · ",
       {t:"4032 × 3024 pixels", flag:false, why:"The image size says nothing about a place."},
       " · ",
       {t:"2.8 MB", flag:false, why:"File size reveals nothing about location."},
       " · ",
-      {t:"Taken 2026-05-14 08:12", flag:false, why:"This shows when, not where. (A pattern of times could reveal routines, but this single detail doesn’t reveal an address.)"},
+      {t:"Taken 2026-05-14 08:12", flag:false, why:"This shows when, not where. (A pattern of times could show a routine, but this one detail doesn’t reveal an address.)"},
       " · ",
       {t:"Camera: phone model", flag:false, why:"Thousands of people have the same phone model."},
       " · ",
-      {t:"GPS 51.5007, -0.1246", flag:true, why:"GPS coordinates pin the exact spot where the photo was taken. If that’s her home, anyone can put it on a map."}
+      {t:"GPS 51.5007, -0.1246", flag:true, why:"GPS coordinates mark the exact spot where the photo was taken. If that’s her home, anyone can put it on a map."}
     ]},
-    {id:"t1u5-l2-x5", type:"mcq", q:"A weather app asks Sione for location access. Which choice gives the app what it needs with the least exposure?", options:[
-      {t:"Allow while using the app, with approximate location", ok:true, why:"Local weather needs your area, not your exact spot, and only when you open the app."},
-      {t:"Allow all the time, with precise location", why:"That lets the app record exactly where he is around the clock, which a forecast doesn’t need."},
-      {t:"Allow all the time, with approximate location", why:"Better than precise, but background access still lets the app build a history of his movements."},
-      {t:"Allow precise location only while using the app", why:"Reasonable for navigation, but more than a forecast needs. An approximate location is enough here."}
-    ]},
-    {id:"t1u5-l2-x6", type:"order", q:"Put Fatima’s one-evening privacy tune-up in the order of this lesson’s checklist (biggest benefit first).", items:[
-      {t:"Run the privacy checkup on her main email account", why:"Her main account usually holds the most data and resets other accounts, so it comes first."},
-      {t:"Set app location access to “while using” or “never”, and approximate where possible", why:"Location is the most revealing data, and it’s collected continuously."},
-      {t:"Stop her camera saving location, or plan to share photos without it", why:"This stops future photos carrying her address."},
-      {t:"Turn off ad personalization and app tracking requests", why:"Useful, but it changes how ads are chosen rather than stopping the most sensitive collection."},
-      {t:"Put a reminder in her calendar to repeat the check in a year", why:"Settings and apps change over time; a regular check keeps them in line with her choices."}
-    ]},
-    {id:"t1u5-l2-x7", type:"mcq", q:"Dmitri turns off “Let apps show me personalized ads by using my advertising ID” in Windows. What changes?", options:[
-      {t:"Apps stop using that ID to personalize ads", ok:true, why:"Microsoft notes that turning it off won’t reduce the number of ads he sees; they just won’t be personalized using the ID."},
-      {t:"All ads disappear from Windows and every website", why:"It only affects apps’ use of the Windows advertising ID. Ads themselves remain."},
-      {t:"Websites can no longer use cookies", why:"Cookies are controlled in each browser, not by this Windows setting."},
-      {t:"His Microsoft account history is deleted", why:"That’s done separately, in the Microsoft privacy dashboard."}
-    ]},
-      {id:"t1u5-l2-x8", type:"explain", q:"Your cousin uses Incognito mode because he thinks it hides what he does online. Explain what private browsing actually protects him from, and what it doesn’t.", size:"2–3 sentences", hint:"Who else can see your browsing: people on your device, or others along the way?", model:"Private browsing protects you from other people who use the same device. When you close the window, it forgets that session’s history, cookies and site data, and it starts without your saved sign-ins. It doesn’t hide your activity from the websites you visit, from your school’s or employer’s network, or from your internet provider. It doesn’t stop fingerprinting or tracking once you sign in. Files you download and bookmarks you save are kept too.", points:["Says it protects against other people using the same device", "Says it forgets history and cookies when the window closes", "Says websites, networks or the internet provider can still see the activity", "Mentions that sign-ins, fingerprinting or downloads still give you away"]}
+    {id:"t1u5-l2-x3", after:2, type:"mcq", q:"Lucía wants to send a photo of her new apartment’s balcony to a group chat of people she doesn’t know well, but doesn’t want to reveal the address. Her iPhone camera saves location. What’s the most effective step?", options:[
+      {t:"Turn off Location in the Share sheet, and check the picture", ok:true, why:"In the Share sheet, tap Options and turn off Location. This removes the GPS position from the shared copy. Checking that nothing in the picture shows the address deals with visual clues such as a street sign."},
+      {t:"Send it as normal, because group chats never include location", why:"Some apps remove metadata, but many ways of sharing send the original file with its GPS data. She can’t rely on it."},
+      {t:"Turn on private browsing first", why:"Private browsing is a browser feature. It has nothing to do with the metadata inside a photo file."},
+      {t:"Lower the photo’s brightness", why:"Editing the picture doesn’t change the hidden GPS position stored in the file."}
+    ]}
    ],
-   apply:{intro:"Spend about thirty minutes on the settings that matter most. Do your main account and the phone you carry.", tasks:[
-     {t:"Run your main account’s privacy checkup", how:["**Google**: go to **myaccount.google.com → Data & privacy** and start **Privacy Checkup**. Review activity controls and consider an auto-delete period.","**Apple**: on iPhone, **Settings → Privacy & Security → Safety Check → Manage Sharing & Access**, and look at **App Privacy Report** in the same menu.","**Microsoft**: go to **account.microsoft.com/privacy**, review and clear anything you don’t want kept, and check ad settings.","**Meta**: in Facebook, open **Settings & privacy** and run **Privacy Checkup**. In **Accounts Center**, open **Ad preferences**.","Other providers: look for **Privacy**, **Data & privacy** or **Your data** in account settings."]},
-     {t:"Review location access", how:{
-       win:["These steps are for Windows 11. **Settings → Privacy & security → Location**: check whether **Location services** is on, then which apps can use it. Turn off any that don’t need it. (Windows 10: **Settings → Privacy → Location**.)"],
-       mac:["**System Settings → Privacy & Security → Location Services**: review the app list and turn off any that don’t need it."],
-       chromeos:["**Settings → Privacy and security → Privacy controls**: review **Location access** (wording varies by ChromeOS version)."],
-       phone:["iPhone: **Settings → Privacy & Security → Location Services**. Tap each app: choose **While Using the App** or **Never**, and turn off **Precise Location** where approximate is enough. Set **Camera** to **Never** if you don’t want location in photos.","Android: **Settings → Location → App location permissions** (names vary by maker). Choose **Allow only while using the app** or **Don’t allow**, and turn off **Use precise location** where possible. Check your Camera app’s own settings for a location option."]
+   apply:{intro:"Finish the location review on your computer, and make a lasting choice about your camera.", tasks:[
+     {t:"Review location access on your computer (needs a computer, about 5 minutes)", how:{
+       win:["**Windows 10:** open **Settings → Privacy → Location**. **Windows 11:** open **Settings → Privacy & security → Location**.","Check whether location is on, then which apps can use it. Turn off any that don’t need it.","**Expected:** only apps such as Maps or Weather keep access, if any."],
+       mac:["Open **System Settings → Privacy & Security → Location Services**. Review the app list and turn off any that don’t need it."],
+       chromeos:["Open **Settings → Privacy and security → Privacy controls** and review **Location access** (wording varies by ChromeOS version)."],
+       phone:["If you have no computer, check a tablet or second phone if you have one, using Your turn 1."]
      }},
-     {t:"Turn off ad personalization where you want to", how:{
-       win:["These steps are for Windows 11. Open **Settings → Privacy & security → Recommendations & offers** (older versions: **General**). Turn off **Let apps show me personalized ads by using my advertising ID**.","For your Microsoft account: **account.microsoft.com/privacy → Ad settings**."],
-       mac:["**System Settings → Privacy & Security → Apple Advertising**: turn off **Personalized Ads**.","Google account: **myadcenter.google.com**."],
-       chromeos:["Your Chromebook uses your Google Account’s ad settings. Open **myadcenter.google.com** and choose whether ads are personalized."],
-       phone:["iPhone: **Settings → Privacy & Security → Tracking**: turn off **Allow Apps to Request to Track**. Then go to **Apple Advertising → Personalized Ads**.","Android: **Settings → Security & privacy → More privacy settings → Ads** (on some phones **Settings → Google → Ads**): tap **Delete advertising ID**."]
-     }},
-     {t:"Practice a private window", how:["Open a private window with the shortcut for your browser: Ctrl + Shift + N in Chrome and Edge, Ctrl + Shift + P in Firefox, and ⌘ + Shift + N in Safari and Chrome on a Mac.","Notice that you’re signed out of your usual sites.","Close the window and check that the pages you visited don’t appear in your normal history."]}
-   ], proof:"Your main account’s privacy checkup is done. Location access matches what each app really needs. Your camera’s location setting is a deliberate choice. Ad personalization is set the way you want."},
+     {t:"Decide whether your camera saves location (works on a phone, about 5 minutes)", how:{
+       phone:["**iPhone:** **Settings → Privacy & Security → Location Services → Camera**. Choose **Never** if you share most photos, or **While Using** if you like seeing your photos on a map and will share without location.","**Android:** open the **Camera** app, tap its settings (often a gear icon), and find **Save location** or **Location tags**. Turn it on or off.","Take a new test photo and check its details, as in Your turn 3."],
+       all:["Do this on the phone you take photos with."]
+     }, write:"Your camera’s location setting now, and why you chose it"}
+   ], proof:"Few or no apps can see your location all the time, you know who can see where you are, and you can share a photo without its hidden location."},
    read:[
-     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Cookies”, “Browsing History” and “Ensuring Privacy”"}
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Posting on Social Media”"}
    ]
   },
-  /* ===================== LESSON 3 ===================== */
-  {id:"t1u5-l3", title:"Your rights online", minutes:50,
-   hook:{q:"Under Europe’s data-protection law, the GDPR, you can ask a company for a copy of the personal data it holds about you. What can it normally charge for that first copy?", options:["Nothing: it’s free","A small admin fee","A fee based on how much data it holds","You must pay a lawyer to ask for you"], answer:0, reveal:"**Nothing.** The first copy is free, the company normally has one month to reply, and you don’t need a lawyer, special wording or a reason. This lesson explains that right and the others the [[gdpr|GDPR]] gives you, what counts as real consent, and how to read a privacy policy in five minutes."},
+  /* ===================== LESSON 6 · Your rights under data-protection laws ===================== */
+  {id:"t1u5-l3", title:"Your rights under data-protection laws", minutes:75,
+   hook:{q:"A sign-up form has a box that is already checked: “Send me offers by email.” Lena doesn’t notice it and signs up. Under Europe’s data-protection law, has she agreed to the emails?", options:["Yes: she could have unchecked it","No: a box checked for you isn’t a clear choice by you","Yes, but only for one year","Only if the company is in Europe"], answer:1, reveal:"**No.** Under the EU’s data-protection law, the GDPR, agreement must be a clear action by the person, and a box that was already checked isn’t one. Rules like this are the subject of this lesson. You learn what data-protection laws do, the rights they give you, and how to find out which law covers you."},
    goals:[
-     "Explain what data-protection laws are for, using the EU GDPR as the main example",
-     "Describe the rights of access, erasure, objection and consent, and their limits",
-     "Name examples of data-protection laws in other countries and states",
-     "Read a privacy policy quickly for the parts that matter",
-     "Make a data access request and know what to do if it’s ignored"
+     "Explain what data-protection laws are for, using the EU’s GDPR as the main example",
+     "Say what makes consent valid, and withdraw consent to marketing",
+     "Describe the main rights (access, correction, erasure, objection) and their limits",
+     "Find out which law covers you and which public office enforces it"
    ],
    learn:[
     {h:"Why data-protection laws exist", body:[
-      {lead:"Lessons 1 and 2 showed how much is collected about you. Data-protection laws are the rules organizations must follow when they do it, and the rights you can use to check on them."},
-      "Think of a library that lends your diary to strangers. You’d want rules: what it may keep, who it may show, how long it may hold it, and a way for you to see what it has. Data-protection laws do that for [[personal-data|personal data]].",
-      "This lesson uses the European Union’s **General Data Protection Regulation** ([[gdpr|GDPR]]) as its worked example. It is detailed, widely copied and affects services used around the world. Other countries’ laws differ, sometimes a lot. Nothing here is legal advice. For a real dispute, use your country’s data-protection authority or a legal adviser.",
+      {lead:"Lessons 1 to 5 showed how much is collected about you. Data-protection laws are the rules organizations must follow when they do it, and the rights you can use to check on them."},
+      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
+      "Imagine a library that lends your diary to strangers. You’d want rules: what it may keep, who it may show, how long it may hold it, and a way for you to see what it has. Data-protection laws do that for [[personal-data|personal data]].",
+      "This lesson uses the European Union’s **General Data Protection Regulation** ([[gdpr|GDPR]]) as its main example. It is detailed, many countries copied parts of it, and it affects services used around the world. Other countries’ laws differ, sometimes a lot. This is general information, not legal advice.",
       {h:"Three words to know"},
       {list:[
-        "**Data subject**: you, the person the data is about.",
-        "[[data-controller|Data controller]]: the organization that decides why and how your data is used, such as the shop, app or employer. Your rights are used against the controller.",
-        "**Processing**: anything done with data: collecting, storing, using, sharing, deleting."
+        "**Data subject:** you, the person the data is about.",
+        "[[data-controller|Data controller]]: the organization that decides why and how your data is used, such as the shop, app or employer. You use your rights by contacting the controller.",
+        "**Processing:** anything done with data: collecting, storing, using, sharing, deleting."
       ]},
-      "The GDPR protects people in the EU. It also applies to organizations outside the EU that offer goods or services to people in the EU or monitor their behavior. That’s why websites far from Europe show cookie choices and offer data-download tools."
+      "The GDPR protects people in the EU. It also applies to organizations outside the EU that offer goods or services to people in the EU, or follow their behavior online. That is why websites far from Europe show cookie choices and offer tools to download your data."
     ]},
     {h:"Lawful reasons, and what real consent means", body:[
-      "Under the GDPR, an organization needs one of six legal reasons (its [[lawful-basis|lawful basis]]) for each use of your data. The six are: your **consent**; a **contract** with you (a shop needs your address to deliver); a **legal obligation** (keeping tax records); protecting someone’s **vital interests** (a medical emergency); a **public task**; or its **legitimate interests**. The last one is weighed against your interests.",
-      "So consent is only one route, and it’s often misunderstood. Valid [[consent]] under the GDPR must be:",
+      "Under the GDPR, an organization needs one of six legal reasons, called its [[lawful-basis|lawful basis]], for each use of your data:",
+      {list:[
+        "your **consent**;",
+        "a **contract** with you (a shop needs your address to deliver what you bought);",
+        "a **legal obligation** (keeping tax records);",
+        "protecting someone’s **vital interests**, meaning their life (a medical emergency);",
+        "a **public task** (a public office doing its job);",
+        "its **legitimate interests**, which must be weighed against your interests."
+      ]},
+      "So consent is only one of the six, and it is often misunderstood. Valid [[consent|consent]] under the GDPR must pass four tests, shown in the table.",
       {table:[
-        ["Consent must be…","Which means","Not valid if…"],
-        ["Freely given","A real choice, without penalty for saying no","You can’t use a service at all unless you agree to unrelated marketing"],
+        ["Consent must be…","Which means","It isn’t valid if…"],
+        ["Freely given","A real choice, with no penalty for saying no","You can’t use a service unless you agree to unrelated marketing"],
         ["Specific","Separate for separate purposes","One box covers newsletters, profiling and selling data"],
-        ["Informed","You know who and what for","The purpose is hidden in a long document"],
+        ["Informed","You know who wants it and what for","The purpose is hidden in a long document"],
         ["Unambiguous","A clear action from you","The box was already checked for you"]
       ]},
-      {key:"You can withdraw consent at any time, and the GDPR says withdrawing must be as easy as giving it."}
+      {key:"You can withdraw consent at any time, and the GDPR says withdrawing must be as easy as giving it."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "Withdraw one consent you no longer want. Find a marketing email you didn’t ask for, from a shop or service you know (not a suspicious one).",
+      {ol:[
+        "Scroll to the very bottom of the email and tap **Unsubscribe** (some say **Manage preferences** or **Email settings**).",
+        "If a page opens, confirm. Don’t enter a password: unsubscribing never needs one.",
+        "Some email apps show an **Unsubscribe** button at the top of marketing emails. You can use that instead."
+      ]},
+      "**Expected:** a page or message saying you are unsubscribed. It can take a few days for the emails to stop. If an email looks like a scam, delete it instead: Unit 3 explains why."
     ]},
     {h:"Your rights under the GDPR", body:[
-      "The GDPR gives people a set of [[data-subject-rights|data subject rights]]. The European Commission lists them as follows:",
+      "The GDPR gives people a set of [[data-subject-rights|data subject rights]]. The European Commission lists them like this:",
       {table:[
         ["Right","What it lets you do","Example"],
         ["To be informed","Know who is using your data, why, for how long and who gets it","A clear privacy notice when you sign up"],
-        ["Of access","Get confirmation and a copy of your data, plus how it’s used","Kenji asks a gym for everything it holds about him"],
+        ["Of access","Get a copy of your data, and how it is used","Kenji asks a gym for everything it holds about him"],
         ["To rectification","Have wrong or incomplete data corrected","A credit agency lists an old debt that Ana paid"],
-        ["[[right-to-erasure|To erasure]]","Have data deleted in certain cases (“right to be forgotten”)","Tomás closes an account he no longer uses"],
-        ["To restrict processing","Pause use while a dispute is checked","Data is frozen while its accuracy is checked"],
-        ["To data portability","Get data you provided in a reusable format, or sent to another provider","Moving a playlist history to a new service"],
-        ["To object","Object to some uses; for direct marketing the organization must stop","Mei objects to marketing profiling"],
-        ["About automated decisions","Not be subject to some decisions made only by software, and ask for a human","A loan refused by an automated system"]
+        ["[[right-to-erasure|To erasure]]","Have data deleted in some cases (“right to be forgotten”)","Tomás closes an account he no longer uses"],
+        ["To restrict processing","Pause the use of your data while a dispute is checked","Data is frozen while its accuracy is checked"],
+        ["To data portability","Get data you provided in a reusable format, or have it sent to another provider","Moving a playlist history to a new service"],
+        ["To object","Object to some uses. For direct marketing, the organization must stop.","Mei objects to marketing based on her profile"],
+        ["About automated decisions","Not be subject to some decisions made only by software, and ask for a person","A loan refused by an automated system"]
       ]},
+      "The table uses the word [[profiling]]: building a profile of a person to predict what they like or do. Choosing ads from your browsing history is profiling.",
       {h:"The limits"},
       {list:[
-        "**Erasure is not absolute.** An organization may keep data it needs for a legal obligation, legal claims, public health, research or freedom of expression and information. A bank must keep some records for years.",
+        "**Erasure is not absolute.** An organization may keep data it needs for a legal obligation, legal claims, public health, research, or freedom of expression. A bank must keep some records for years.",
         "**Objection** to most uses is weighed against the organization’s reasons. Objection to **direct marketing** must always be respected.",
-        "**Time limit.** Organizations must reply without undue delay and within **one month**. They can extend by **two further months** for complex or numerous requests, but must tell you, with reasons, within the first month.",
-        "**Cost.** Using your rights is normally free. A first copy of your data is free; a reasonable fee is allowed only for extra copies or for requests that are clearly unfounded or excessive."
+        "**Time limit.** Organizations must reply within **one month**. Lesson 7 shows the details.",
+        "**Cost.** Using your rights is normally free."
       ]}
     ]},
-    {h:"Around the world: many laws, similar ideas", body:[
-      "Many countries and some states have their own data-protection laws, and they change. These are examples only; check your own country’s data-protection authority for what applies to you.",
+    {h:"Which law covers me?", body:[
+      "Many countries have their own data-protection law. The United Nations trade body UNCTAD counts 137 of 194 countries with such a law. To find yours:",
+      {ol:[
+        "If you live in the EU, the GDPR covers you. In the UK, the **UK GDPR** does, which is closely based on it.",
+        "Anywhere else, search for **data protection authority** plus the name of your country.",
+        "Open the official site (often a government address). Its pages for the public explain your rights in your language, and many have template letters and a complaint form."
+      ]},
+      "A [[data-protection-authority|data-protection authority]] is the public office that enforces the law. It answers questions from the public and takes complaints when an organization ignores your rights. Inside organizations, the person who handles data-protection questions is often called the [[data-protection-officer|Data Protection Officer]] (DPO). The privacy policy usually gives their contact details.",
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="t1u5l3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="40" y="8" width="260" height="52" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Do you live in the</text><text x="170" y="49" text-anchor="middle">EU or the UK?</text><path class="d-ink" d="M110 60 L76 92" stroke-width="2" marker-end="url(#t1u5l3b)"/><path class="d-ink" d="M230 60 L264 92" stroke-width="2" marker-end="url(#t1u5l3b)"/><text class="s" x="76" y="78" text-anchor="middle">yes</text><text class="s" x="268" y="78" text-anchor="middle">no</text><rect class="d-sage" x="8" y="96" width="150" height="70" rx="10" stroke-width="2"/><text x="83" y="122" text-anchor="middle">GDPR or</text><text x="83" y="142" text-anchor="middle">UK GDPR</text><rect class="d-lup" x="174" y="96" width="158" height="92" rx="10" stroke-width="2"/><text class="s" x="253" y="118" text-anchor="middle">search:</text><text class="s" x="253" y="138" text-anchor="middle">“data protection</text><text class="s" x="253" y="156" text-anchor="middle">authority” + your</text><text class="s" x="253" y="174" text-anchor="middle">country</text><path class="d-ink" d="M83 166 L83 226" stroke-width="2" marker-end="url(#t1u5l3b)"/><path class="d-ink" d="M253 188 L253 226" stroke-width="2" marker-end="url(#t1u5l3b)"/><rect class="d-panel" x="8" y="230" width="324" height="114" rx="10" stroke-width="2"/><text x="170" y="254" text-anchor="middle">Your authority’s website</text><text class="s" x="170" y="278" text-anchor="middle">your rights in plain words</text><text class="s" x="170" y="298" text-anchor="middle">template letters</text><text class="s" x="170" y="318" text-anchor="middle">a complaint form</text><text class="s" x="170" y="336" text-anchor="middle">if an organization ignores you</text></svg>', alt:"A short decision chart. Do you live in the EU or the UK? If yes, the GDPR or UK GDPR covers you. If no, search for “data protection authority” plus your country. Both paths lead to your authority’s website, which explains your rights in plain words, has template letters, and has a complaint form for when an organization ignores you.", cap:"Finding the law and the authority that apply to you."},
       {table:[
         ["Place","Law (examples)","Notes"],
-        ["United Kingdom","UK GDPR and Data Protection Act 2018","Closely based on the EU GDPR, with later UK amendments, including the Data (Use and Access) Act 2025"],
-        ["United States","No single national privacy law; state laws such as California’s CCPA","Californians have rights to know, delete, correct, opt out of sale or sharing, limit sensitive data use, and equal treatment. Many other states have passed their own laws."],
-        ["Brazil","LGPD (Lei Geral de Proteção de Dados)","Rights similar to the GDPR’s"],
-        ["India","Digital Personal Data Protection Act 2023","Rules notified in November 2025; most obligations and people’s rights are due to apply from May 2027"],
-        ["Japan","Act on the Protection of Personal Information (APPI)","Includes rights to request disclosure and correction"],
-        ["South Africa","Protection of Personal Information Act (POPIA)","Has its own Information Regulator"],
-        ["Kenya","Data Protection Act 2019","Overseen by the Office of the Data Protection Commissioner"],
-        ["Canada","PIPEDA (federal private sector), plus provincial laws","Right to access and correct personal information"]
+        ["United States","No single national law; state laws such as California’s CCPA","Californians can ask to know, delete and correct data, and to opt out of its sale. Many other states have their own laws."],
+        ["Brazil","LGPD","Rights similar to the GDPR’s"],
+        ["India","Digital Personal Data Protection Act 2023","Rules published in November 2025; most duties and people’s rights apply from May 2027"],
+        ["Japan","Act on the Protection of Personal Information (APPI)","Rights to ask to see and correct your data"],
+        ["Canada","PIPEDA, plus provincial laws","Rights to see and correct your data"]
       ]},
-      {tip:"Even where no strong law covers you, large international services often offer the same download and deletion tools worldwide. Building one system is simpler than building many."}
+      {tip:"Even where no strong law covers you, large international services often offer the same download and deletion tools everywhere. Building one system is simpler than building many."},
+      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      "Find the data-protection authority for the country where you live, using the steps above. Open its website.",
+      "**Expected:** an official site (often with a government address) with pages for the public. Write down the authority’s name, and whether it has a complaint form or template letters. If your country has no authority, write down the name of its consumer-protection office instead.",
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      "A shop keeps sending Mei marketing texts. Write two or three sentences she could send to object to direct marketing. Don’t name a law, so the message works in any country. A model answer comes after the next two questions."
     ]},
-    {h:"Reading a privacy policy in five minutes", body:[
-      "A [[privacy-policy|privacy policy]] (or privacy notice) is the document where an organization says what it collects and why. They’re long, but you don’t need to read every word. Look for the answers to six questions:",
-      {ol:[
-        "**Who** is the controller, and how do I contact them (or their Data Protection Officer)?",
-        "**What** do they collect, and from where (from me, from my device, from other companies)?",
-        "**Why**: for which purposes, and on which lawful basis?",
-        "**Who else** gets it: “partners”, advertisers, data brokers? Do they **sell** or **share** it?",
-        "**How long** do they keep it?",
-        "**How** do I use my rights: download, delete, opt out?"
+    {h:"Common misconceptions", body:[
+      "**Check your answer to Your turn 3.** A model answer: “Please stop using my personal data for direct marketing, and stop sending me marketing messages. My phone number is (number). Please confirm when this is done.” Yours should say **what** to stop (marketing), give enough detail to **find** her (her number), and ask for **confirmation**.",
+      {list:[
+        "**“Data rights only apply in Europe.”** Many countries have similar laws, and big services often offer the same tools everywhere.",
+        "**“Companies can do anything if it’s in the terms.”** Under the GDPR, consent hidden in long terms isn’t informed, and simply using a service isn’t valid consent to marketing.",
+        "**“I need a lawyer to use my rights.”** You can write to the organization yourself, for free. The authority helps if it ignores you.",
+        "**“The right to erasure deletes everything.”** Data needed for a legal duty, such as tax records, can be kept."
       ]},
-      "On a computer, press [[kbd:Ctrl]] + [[kbd:F]] (Mac: [[kbd:⌘]] + [[kbd:F]]) and search for words like **sell**, **share**, **partners**, **advertising**, **retain** and **delete**. On a phone, use **Find in page** in the browser menu.",
-      {ex:"“We share information with our trusted partners for advertising and analytics.”\n→ Who are the partners? Look for a list or a link.\n“We retain your data for as long as necessary.”\n→ Vague. Look for a table of retention periods.\n“You can download or delete your data at Settings → Your data.”\n→ Useful: note where.\n“By using this app you consent to all processing described here.”\n→ Under the GDPR, simply using a service isn’t valid consent for things like marketing.", label:"Worked example: decoding four sentences"}
-    ]},
-    {h:"Making a data access request", body:[
-      "A [[subject-access-request|data access request]] (often called a subject access request, or SAR) asks an organization for a copy of your personal data and information about how it’s used. Under the GDPR, that’s your right of access.",
-      {h:"Try the self-service tools first"},
-      "Many large services let you download your data directly. Examples are **Google Takeout** (takeout.google.com), Apple’s **Data and Privacy** page (privacy.apple.com), **Download your information** (or **Export your information**) in Meta’s Accounts Center, and Microsoft’s **privacy dashboard**. These tools are quick, but they may not include everything, such as inferences or who your data was shared with.",
-      {h:"Writing your own request"},
-      {ol:[
-        "Find the contact in the privacy policy: a privacy email, web form or Data Protection Officer.",
-        "Write briefly. No special wording or reason is needed.",
-        "Ask for: a copy of your data; the purposes; who it was shared with; how long it will be kept; and where it came from if not from you.",
-        "Give enough detail to find you (name, email or account ID). Send ID only if they ask, through their official channel.",
-        "Note the date you sent it, and keep a copy."
-      ]},
-      {ex:"Subject: Data access request\n\nHello,\nI am making a request under Article 15 of the GDPR. Please send me a copy of the personal data you hold about me. Please also tell me the purposes of processing, who it has been shared with, how long it will be kept and its source.\nAccount email: priya@example.com\nPlease reply within one month.\nThank you,\nPriya", label:"Sample request (adapt to your country’s law)", mono:true},
-      {fig:'<svg viewBox="0 0 340 482"><defs><marker id="t1u5l3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1. You send a request</text><text class="s" x="170" y="52" text-anchor="middle">to the organization or its DPO</text><path class="d-ink" d="M170 66 L170 86" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-lup" x="20" y="90" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="114" text-anchor="middle">2. They confirm it’s you</text><text class="s" x="170" y="134" text-anchor="middle">they may ask for proof of identity</text><path class="d-ink" d="M170 148 L170 168" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-gold" x="20" y="172" width="300" height="74" rx="10" stroke-width="2"/><text x="170" y="196" text-anchor="middle">3. The clock runs: one month</text><text class="s" x="170" y="216" text-anchor="middle">+2 months if complex, but they must</text><text class="s" x="170" y="234" text-anchor="middle">tell you why within the first month</text><path class="d-ink" d="M130 246 L90 286" stroke-width="2" marker-end="url(#t1u5l3a)"/><path class="d-ink" d="M210 246 L250 286" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-sage" x="8" y="290" width="158" height="92" rx="10" stroke-width="2"/><text x="87" y="314" text-anchor="middle">Answer</text><text class="s" x="87" y="334" text-anchor="middle">a copy of your data</text><text class="s" x="87" y="351" text-anchor="middle">and how it’s used;</text><text class="s" x="87" y="368" text-anchor="middle">first copy free</text><rect class="d-rose" x="174" y="290" width="158" height="92" rx="10" stroke-width="2"/><text x="253" y="314" text-anchor="middle">Refusal</text><text class="s" x="253" y="334" text-anchor="middle">with reasons, and</text><text class="s" x="253" y="351" text-anchor="middle">your right to</text><text class="s" x="253" y="368" text-anchor="middle">complain</text><path class="d-ink" d="M253 382 L253 412" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-gold" x="20" y="416" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="440" text-anchor="middle">Ignored or unhappy?</text><text class="s" x="170" y="460" text-anchor="middle">complain to your data protection authority</text></svg>', alt:"A flow chart of a data access request under the GDPR. Step 1: you send a request to the organization or its Data Protection Officer. Step 2: they confirm your identity. Step 3: the clock runs for one month, extendable by two months if complex, with an explanation within the first month. The result is either an answer with a copy of your data, first copy free, or a refusal with reasons and your right to complain. If ignored or unhappy, complain to your data protection authority.", cap:"A data access request under the GDPR, step by step."},
-      {warn:"Scammers sometimes pose as “data removal” or “data recovery” services. You never need to pay a third party to use your own rights. Send requests yourself, through contact details found on the organization’s own website."}
+      {key:"Data-protection laws give you rights over your data. Find your law and your authority once, and you know where to turn."}
     ]}
    ],
    try:[
-    {id:"t1u5-l3-x1", type:"match", q:"Match each situation to the GDPR right that fits it best.", pairs:[
+    {id:"t1u5-l3-x2", after:1, type:"sort", q:"Under the GDPR, which of these sign-up designs collect valid consent for marketing emails?", buckets:["Valid consent","Not valid consent"], items:[
+      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"A clear action by her, for one specific purpose, with no pressure: valid."},
+      {t:"A box for marketing that is already checked when the page loads", b:1, why:"Pre-checked boxes aren’t a clear action by the person."},
+      {t:"“By using this site you agree to marketing emails”", b:1, why:"Simply using a service isn’t a clear, specific choice."},
+      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"Not freely given: there’s a penalty (no account) for saying no to something unrelated."},
+      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"Specific, informed and requiring action: valid."},
+      {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Putting different purposes into one box isn’t specific consent."}
+    ]},
+    {id:"t1u5-l3-x8", after:1, type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you, not a choice made for you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]},
+    {id:"t1u5-l3-x1", after:2, type:"match", q:"Match each situation to the GDPR right that fits it best.", pairs:[
       ["Kenji wants to see everything a gym holds about him","Right of access","Access gives him a copy of his data and how it’s used."],
-      ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification is for correcting inaccurate data."],
+      ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification is for correcting wrong data."],
       ["Tomás wants an old account’s data deleted","Right to erasure","Erasure applies when data is no longer needed, among other grounds."],
       ["Mei is tired of a shop using her data for marketing emails","Right to object","Objection to direct marketing must always be respected."],
       ["Hana wants her listening history moved to a new music service","Right to data portability","Portability covers the data she provided. She gets it in a reusable format, or it is sent to another provider."]
     ]},
-    {id:"t1u5-l3-x2", type:"sort", q:"Under the GDPR, which of these sign-up designs collect valid consent for marketing emails?", buckets:["Valid consent","Not valid consent"], items:[
-      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"A clear action by her, for one specific purpose, with no pressure: valid."},
-      {t:"A box for marketing that is already checked when the page loads", b:1, why:"Pre-checked boxes aren’t an unambiguous action by the person."},
-      {t:"“By using this site you agree to marketing emails”", b:1, why:"Simply using a service isn’t a clear, specific choice."},
-      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"Not freely given: there’s a penalty (no account) for saying no to something unrelated."},
-      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"Specific, informed and requiring action: valid."},
-      {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Bundling different purposes into one box isn’t specific consent."}
+    {id:"t1u5-l3-x5", after:2, type:"mcq", q:"Fatima asks a social network to erase all her data. It deletes her profile and posts but keeps her payment records for several years. Under the GDPR, is that allowed?", options:[
+      {t:"It can be: erasure has exceptions, such as legal obligations", ok:true, why:"Data needed to meet a legal obligation, such as tax records, can be kept. The GDPR lists exceptions to erasure, including legal obligations and legal claims. The company should explain this to her."},
+      {t:"No: the right to erasure means every piece of data must go immediately", why:"The right to erasure has exceptions. Records kept for a legal obligation are one."},
+      {t:"Yes, companies can keep anything they like after an erasure request", why:"They need a specific reason, such as a legal obligation. Otherwise data should be erased."},
+      {t:"No, because payment records aren’t personal data", why:"Payment records linked to her are personal data. The question is whether an exception applies."}
     ]},
-    {id:"t1u5-l3-x3", type:"number", q:"Amara sends a GDPR data access request. The company tells her within the first month that, because her request is complex, it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The basic deadline is one month. It can be extended by two further months for complex or numerous requests: 1 + 2 = 3 months in total.", wrongs:[
-      {v:1, tol:0, why:"One month is the normal deadline, but the GDPR allows an extension of two further months when the organization explains why within the first month."},
-      {v:2, tol:0, why:"Two months is the length of the extension itself. Add the original month: 1 + 2 = 3."},
-      {v:6, tol:0, why:"There’s no six-month period in the GDPR’s rules on access requests. The maximum is one month plus two."}
+    {id:"t1u5-l3-x7", after:3, type:"mcq", q:"Lucía lives in a country without a strong data-protection law. A large international app she uses has a “Download your data” button. What’s the best way to think about it?", options:[
+      {t:"She can use it: many services offer the same tools worldwide", ok:true, why:"Big services often build one set of tools for everyone, whatever local law requires. Using them costs nothing."},
+      {t:"It must be fake, because only people in the EU have data rights", why:"Many countries have data-protection laws. Many services also offer tools worldwide anyway."},
+      {t:"She must pay a lawyer before using it", why:"Built-in download tools are self-service and free."},
+      {t:"Downloading her data deletes it from the service", why:"Download and deletion are separate. Downloading gives her a copy."}
     ]},
-    {id:"t1u5-l3-x4", type:"spot", q:"Here are five sentences from a fictional app’s privacy policy. Tap the ones that deserve a closer look before you agree.", ask:"deserve a closer look", parts:[
+    {id:"t1u5-l3-x9", after:3, type:"mcq", q:"Kwame lives outside the EU and the UK. A shop has ignored his request to delete his account for three months. Where should he look first for help?", options:[
+      {t:"The website of his country’s data-protection authority", ok:true, why:"Right. The authority enforces the law where he lives. Its site explains his rights, and many have a complaint form for organizations that ignore requests."},
+      {t:"The European Commission, because the GDPR covers everyone", why:"The GDPR covers people in the EU. Outside it, his own country’s law and authority apply, if there is one."},
+      {t:"The shop’s Data Protection Officer, by paying a fee to speed things up", why:"Using rights is normally free. He has already asked the shop; now he needs the office that enforces the law."},
+      {t:"A website that offers to delete his data for him for a fee", why:"Paid services aren’t needed to use your own rights, and some are scams."}
+    ]}
+   ],
+   apply:{intro:"Keep what you found today where you can find it again.", tasks:[
+     {t:"Save your authority’s details (works on a phone, about 10 minutes)", how:["On your authority’s website, find the page for the public about your rights.","Save the link, the complaint form’s link, and any template letters.","Read the page about one right you might use: access, correction or erasure. Note one thing that is different from the GDPR, or say that it is similar."], write:"Your authority’s name, its website, and one right it explains"}
+   ], proof:"You withdrew one marketing consent, you know which data-protection law and authority apply to you, and you wrote an objection to direct marketing."},
+   read:[
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy” (including “Minimal Data Collection from Customers”)"},
+     {book:"ics", where:"Background reading: Section 14.3 “Governing the Use of Cyber Resources” (the parts on using data responsibly)"}
+   ]
+  },
+  /* ===================== LESSON 7 · Privacy policies and data requests ===================== */
+  {id:"t1u5-l9", title:"Privacy policies and data requests", minutes:80,
+   hook:{q:"Under Europe’s data-protection law, the GDPR, you can ask a company for a copy of the personal data it holds about you. What can it normally charge for that first copy?", options:["Nothing: it’s free","A small admin fee","A fee based on how much data it holds","You must pay a lawyer to ask for you"], answer:0, reveal:"**Nothing.** The first copy is free, the company normally has one month to reply, and you don’t need a lawyer, special wording or a reason. This lesson shows how to read a privacy policy in five minutes, how to download your data yourself, and how to write a request when there is no download button."},
+   goals:[
+     "Read a privacy policy quickly for the six things that matter",
+     "Download a copy of your data from a big account",
+     "Write a data access request, with or without naming a law",
+     "Say how long an organization has to reply, and what to do if it doesn’t"
+   ],
+   learn:[
+    {h:"Reading a privacy policy in five minutes", body:[
+      {lead:"Privacy policies are long, but you don’t need to read every word."},
+      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**. A data download can take a few hours or days to arrive.",
+      "A [[privacy-policy|privacy policy]] (or privacy notice) is the document where an organization says what personal data it collects and why. Look for the answers to six questions:",
+      {ol:[
+        "**Who** is responsible, and how do I contact them (or their Data Protection Officer)?",
+        "**What** do they collect, and from where (from me, from my device, from other companies)?",
+        "**Why** do they use it?",
+        "**Who else** gets it: “partners”, advertisers, data brokers? Do they **sell** or **share** it?",
+        "**How long** do they keep it? Policies call this **retention**.",
+        "**How** do I use my rights: download, delete, opt out?"
+      ]},
+      "Search the page instead of scrolling. On a phone, open the browser menu and choose **Find in page**. On a computer, press [[kbd:Ctrl]] + [[kbd:F]] (Mac: [[kbd:⌘]] + [[kbd:F]]). Search for **sell**, **share**, **partners**, **advertising**, **retain** and **delete**.",
+      {ex:"“We share information with our trusted partners for advertising and analytics.”\n→ Who are the partners? Look for a list or a link.\n“We retain your data for as long as necessary.”\n→ Vague. Look for a table of how long each kind is kept.\n“You can download or delete your data at Settings → Your data.”\n→ Useful: note where.\n“By using this app you consent to all processing described here.”\n→ Under the GDPR, simply using a service isn’t valid consent for things like marketing.", label:"Worked example: decoding four sentences", mono:true},
+      {h:"Your turn 1 · works on a phone · about 12 minutes"},
+      "Open the privacy policy of an app or site you use every day. It is usually linked at the bottom of the website, or in the app’s settings under **Privacy** or **About**. Use **Find in page** for the six search words, and write one line for each of the six questions.",
+      "**Expected:** most large services answer at least questions 1, 2, 4 and 6 clearly: a contact, a list of what they collect, who gets it, and a link to download or delete. Question 5 (how long) is the one most often left vague."
+    ]},
+    {h:"Download your data yourself", body:[
+      "A [[subject-access-request|data access request]] asks an organization for a copy of your personal data and how it is used. It is often called a subject access request, or **SAR**. Under the GDPR it is your **right of access** (Lesson 6).",
+      "Many large services have a download tool, so you can do it yourself in a few taps:",
+      {list:[
+        "**Google:** **Google Takeout**, at takeout.google.com",
+        "**Apple:** **Data and Privacy**, at privacy.apple.com",
+        "**Meta (Facebook, Instagram):** **Download your information** (or **Export your information**) in Accounts Center",
+        "**Microsoft:** the **privacy dashboard**, at account.microsoft.com/privacy"
+      ]},
+      "These tools are quick, but they may not include everything, such as the guesses made about you or the list of companies your data went to. A written request can ask for those.",
+      {h:"Your turn 2 · works on a phone · about 10 minutes, then a wait"},
+      {ol:[
+        "Open the download tool for one of your accounts. With Google Takeout, tap **Deselect all**, then choose one or two products, such as **Maps** or **YouTube**, so the file stays small.",
+        "Choose to receive a download link by email, and create the export.",
+        "When the email arrives, download the file and open one or two parts of it."
+      ]},
+      "**Expected:** a message that your export is being prepared, then an email with a link, usually within hours, sometimes days. The download is often a **.zip** file, a single file that holds many files packed together. Most phones open it when you tap it."
+    ]},
+    {h:"Writing a data access request", body:[
+      "When there is no download tool, or you want more than it gives, write a short request. No special form or reason is needed.",
+      {ol:[
+        "Find the contact in the privacy policy: a privacy email address, a web form, or the Data Protection Officer.",
+        "Ask for a copy of your data, and also: why they use it, who they shared it with, how long they will keep it, and where it came from if not from you.",
+        "Give enough detail to find you: your name and your account email or customer number. Send ID only if they ask, through their official channel.",
+        "Note the date you sent it, and keep a copy."
+      ]},
+      "Here are two versions. Use the first if the GDPR or the UK GDPR covers you. Use the second anywhere else: it names no law, so it works in any country.",
+      {ex:"Subject: Data access request\n\nHello,\nI am making a request under Article 15 of the GDPR. Please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 1: GDPR or UK GDPR", mono:true},
+      {ex:"Subject: Request for a copy of my personal data\n\nHello,\nUnder the data-protection law that applies to me, please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 2: any country", mono:true},
+      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      "Write a request of your own, in a notes app or as an email draft. Choose a smaller organization that has your data, such as a gym, a club, a school or a shop. Use version 2 if you aren’t sure which law applies. Change the details so they fit you. A checklist to compare with comes after the next question."
+    ]},
+    {h:"What happens next", body:[
+      "**Check your answer to Your turn 3.** Your request should have all five: a clear **subject line**; a request for a **copy** of your data; the four extras (**why**, **who** it was shared with, **how long**, **where from**); details to **find you**; and a **date** noted for your records. Send it only if you really want the data.",
+      {fig:'<svg viewBox="0 0 340 482"><defs><marker id="t1u5l3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1. You send a request</text><text class="s" x="170" y="52" text-anchor="middle">to the organization or its DPO</text><path class="d-ink" d="M170 66 L170 86" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-gold" x="20" y="90" width="300" height="74" rx="10" stroke-width="2"/><text x="170" y="114" text-anchor="middle">2. One month from receipt</text><text class="s" x="170" y="134" text-anchor="middle">the clock can pause while</text><text class="s" x="170" y="152" text-anchor="middle">they check who you are</text><path class="d-ink" d="M170 164 L170 184" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-gold" x="20" y="188" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="212" text-anchor="middle">3. Complex? Up to 2 more months</text><text class="s" x="170" y="232" text-anchor="middle">they must tell you why, in month one</text><path class="d-ink" d="M130 246 L90 286" stroke-width="2" marker-end="url(#t1u5l3a)"/><path class="d-ink" d="M210 246 L250 286" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-sage" x="8" y="290" width="158" height="92" rx="10" stroke-width="2"/><text x="87" y="314" text-anchor="middle">Answer</text><text class="s" x="87" y="334" text-anchor="middle">a copy of your data</text><text class="s" x="87" y="351" text-anchor="middle">and how it’s used;</text><text class="s" x="87" y="368" text-anchor="middle">first copy free</text><rect class="d-rose" x="174" y="290" width="158" height="92" rx="10" stroke-width="2"/><text x="253" y="314" text-anchor="middle">Refusal</text><text class="s" x="253" y="334" text-anchor="middle">with reasons, and</text><text class="s" x="253" y="351" text-anchor="middle">your right to</text><text class="s" x="253" y="368" text-anchor="middle">complain</text><path class="d-ink" d="M253 382 L253 412" stroke-width="2" marker-end="url(#t1u5l3a)"/><rect class="d-gold" x="20" y="416" width="300" height="58" rx="10" stroke-width="2"/><text x="170" y="440" text-anchor="middle">Ignored or unhappy?</text><text class="s" x="170" y="460" text-anchor="middle">complain to your data-protection authority</text></svg>', alt:"A flow chart of a data access request under the GDPR. Step 1: you send a request to the organization or its Data Protection Officer. Step 2: they have one month from when they receive it; the clock can pause while they check who you are. Step 3: if the request is complex, they can take up to two more months, but must tell you why within the first month. The result is either an answer with a copy of your data, first copy free, or a refusal with reasons and your right to complain. If you are ignored or unhappy, complain to your data-protection authority.", cap:"A data access request under the GDPR, step by step."},
+      {list:[
+        "**One month.** Under the GDPR, the organization must reply within one month of receiving your request.",
+        "**Two more months, at most.** For complex or many requests it can extend by two further months, but it must tell you, with reasons, within the first month. That makes three months in total at the very most.",
+        "**Free.** The first copy is free. A reasonable fee is allowed only for extra copies, or for requests that are clearly unfounded or excessive.",
+        "**Ignored?** Complain to your data-protection authority (Lesson 6). Other countries’ laws set their own deadlines; your authority’s website gives them."
+      ]},
+      {warn:"Scammers sometimes pose as “data removal” or “data recovery” services. You never need to pay someone else to use your own rights, or give anyone your password. Send requests yourself, to contact details found on the organization’s own website."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l3-x4", after:0, type:"spot", q:"Here are five sentences from a made-up app’s privacy policy. Tap the ones that deserve a closer look before you agree.", ask:"deserve a closer look", parts:[
       {t:"“You can download or delete your data in Settings → Your data.”", flag:false, why:"This tells you exactly how to use your rights. That’s good practice."},
       " ",
       {t:"“We may sell your information to partners.”", flag:true, why:"Selling data is a key thing to find. Check who the partners are and whether you can opt out."},
@@ -482,289 +902,350 @@ ICA.addUnit({
       " ",
       {t:"“By opening the app you consent to all processing in this policy.”", flag:true, why:"Using an app isn’t clear, specific consent. This is a sign the company may not take consent seriously."}
     ]},
-    {id:"t1u5-l3-x5", type:"mcq", q:"Fatima asks a social network to erase all her data. It deletes her profile and posts but keeps her payment records for several years. Under the GDPR, is that allowed?", options:[
-      {t:"It can be: erasure has exceptions, such as legal obligations", ok:true, why:"Data needed to meet a legal obligation, such as tax records, can be kept. The GDPR lists exceptions to erasure, including legal obligations and legal claims. The company should explain this to her."},
-      {t:"No: the right to erasure means every piece of data must go immediately", why:"The right to erasure has exceptions. Records kept for a legal obligation are one."},
-      {t:"Yes, companies can keep anything they like after an erasure request", why:"They need a specific reason, such as a legal obligation. Otherwise data should be erased."},
-      {t:"No, because payment records aren’t personal data", why:"Payment records linked to her are personal data. The question is whether an exception applies."}
+    {id:"t1u5-l9-x1", after:2, type:"mcq", q:"Hiro wants a copy of his data from a small gym. He doesn’t know which data-protection law applies where he lives. Which opening sentence is the best choice?", options:[
+      {t:"“Under the data-protection law that applies to me, please send me a copy of the personal data you hold about me.”", ok:true, why:"Right. It asks clearly for a copy, and it works in any country, because it doesn’t name a law that may not apply."},
+      {t:"“Under Article 15 of the GDPR, send me my data.”", why:"The GDPR covers people in the EU. If Hiro lives elsewhere, the gym may reply that the law doesn’t apply. It also doesn’t say what “my data” includes."},
+      {t:"“Could you tell me roughly what kind of information you might have?”", why:"Too vague. He should ask for a copy of the data itself, plus why it’s used, who got it, how long it’s kept and where it came from."},
+      {t:"“I will pay a fee if you send me my data quickly.”", why:"Using your rights is normally free. Offering money isn’t needed, and it doesn’t make the request clearer."}
     ]},
-    {id:"t1u5-l3-x6", type:"order", q:"Put Sione’s data access request in a sensible order.", items:[
+    {id:"t1u5-l3-x3", after:3, type:"number", q:"Amara sends a GDPR data access request. Within the first month, the company tells her that her request is complex and it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The basic deadline is one month. It can be extended by two further months for complex or numerous requests: 1 + 2 = 3 months in total.", wrongs:[
+      {v:1, tol:0, why:"One month is the normal deadline, but the GDPR allows an extension of two further months when the organization explains why within the first month."},
+      {v:2, tol:0, why:"Two months is the length of the extension itself. Add the original month: 1 + 2 = 3."},
+      {v:6, tol:0, why:"There’s no six-month period in the GDPR’s rules on access requests. The maximum is one month plus two."}
+    ]},
+    {id:"t1u5-l3-x6", after:3, type:"order", q:"Put Sione’s data access request in a sensible order.", items:[
       {t:"Find the privacy contact or Data Protection Officer in the company’s privacy policy", why:"He needs the official contact before anything else, to avoid fakes."},
-      {t:"Send a short request for a copy of his data, the purposes, recipients and retention", why:"No special form is needed; a clear email or web form is enough."},
+      {t:"Send a short request for a copy of his data, the purposes, who got it and how long it’s kept", why:"No special form is needed; a clear email or web form is enough."},
       {t:"Note the date and keep a copy of what he sent", why:"The one-month clock starts when they receive it, so he needs a record."},
-      {t:"Provide proof of identity if they ask, through their official channel", why:"Organizations may check it’s really him before handing over data."},
-      {t:"If there’s no reply after the deadline, complain to the data protection authority", why:"The regulator is the next step if the organization ignores the request."}
-    ]},
-    {id:"t1u5-l3-x7", type:"mcq", q:"Lucía lives in a country without a strong data-protection law. A large international app she uses has a “Download your data” button. What’s the best way to think about it?", options:[
-      {t:"She can use it: many services offer the same tools worldwide", ok:true, why:"Big services often build one set of tools for everyone, whatever local law requires. Using them costs nothing."},
-      {t:"It must be fake, because only people in the EU have data rights", why:"Many countries have data-protection laws. Many services also offer tools worldwide anyway."},
-      {t:"She must pay a lawyer before using it", why:"Built-in download tools are self-service and free."},
-      {t:"Downloading her data deletes it from the service", why:"Download and deletion are separate. Downloading gives her a copy."}
-    ]},
-      {id:"t1u5-l3-x8", type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you, not a choice made for you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]}
+      {t:"Provide proof of identity if they ask, through their official channel", why:"Organizations may check it’s really him before handing over data. The clock can pause while they check."},
+      {t:"If there’s no reply after the deadline, complain to the data-protection authority", why:"The authority is the next step if the organization ignores the request."}
+    ]}
    ],
-   apply:{intro:"Use your rights on one real service. Pick one you use often, so the result is interesting.", tasks:[
-     {t:"Read one privacy policy in five minutes", how:["Open the privacy policy of an app or site you use daily (usually linked at the bottom of the website or in the app’s settings).","Search the page for **sell**, **share**, **partners**, **advertising**, **retain** and **delete**. On a computer use Ctrl + F (Mac: ⌘ + F); on a phone use **Find in page** in the browser menu.","Write one line for each of the six questions: who, what, why, who else, how long, how to use your rights."]},
-     {t:"Download your data from one big account", how:["**Google**: go to **takeout.google.com**, choose a few products (for example, Maps or YouTube) and create an export.","**Apple**: go to **privacy.apple.com** and request a copy of your data.","**Meta**: in **Accounts Center → Your information and permissions**, choose **Download your information**. Some versions call it **Export your information**.","**Microsoft**: on **account.microsoft.com/privacy**, look for an option to download your data. For anything not shown, follow its link to contact Microsoft’s privacy team.","When it arrives, look at one or two files. Was anything surprising?"]},
-     {t:"Draft (or send) a data access request", how:["Choose a smaller organization that has your data: a gym, shop, school or club.","Adapt the sample request from this lesson to your country’s law (or simply ask for your data if no law applies).","Send it only if you actually want the data. Keep a note of the date."]}
-   ], proof:"Six one-line answers about a real privacy policy. A downloaded copy of some of your data from one account. A drafted (or sent) access request with its date noted."},
+   apply:{intro:"Use your right of access on one real service.", tasks:[
+     {t:"Look through your downloaded data (works on a phone, about 15 minutes)", how:["When your export from Your turn 2 arrives, open it.","Look at two or three files or folders. Many exports include an **index** or **archive_browser** page that you can open in a browser.","Note one thing you didn’t expect to find, and one thing you expected but didn’t find."], write:"One surprise in your data, and one thing that was missing"}
+   ], proof:"Six one-line answers about a real privacy policy, a downloaded copy of some of your data, and a written data access request that you could send."},
    read:[
-     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy” (including “Minimal Data Collection from Customers”)"},
-     {book:"ics", where:"Background reading: Section 14.3 “Governing the Use of Cyber Resources” (the parts on using data responsibly)"}
+     {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy”"}
    ]
   },
-  /* ===================== LESSON 4 ===================== */
-  {id:"t1u5-l4", title:"Copyright, Creative Commons and using others’ work", minutes:55,
-   hook:{q:"Beethoven’s symphonies are in the public domain, free for anyone to use. Can you freely post a recording of one made by a modern orchestra?", options:["Yes: the music belongs to everyone now","Not necessarily: the new recording can have its own copyright","Yes, as long as you credit Beethoven","Yes, if you use less than 30 seconds"], answer:1, reveal:"**Not necessarily.** The music itself is free, but a modern orchestra’s recording, like a new translation of an old novel, can have its own copyright. Copyright is full of surprises like this, and this lesson sorts out what’s protected, when you may reuse others’ work, and how [[creative-commons|Creative Commons]] licenses make reuse easy."},
+  /* ===================== LESSON 8 · Copyright and the public domain ===================== */
+  {id:"t1u5-l4", title:"Copyright and the public domain", minutes:70,
+   hook:{q:"Beethoven’s symphonies are in the public domain, free for anyone to use. Can you freely post a recording of one made by a modern orchestra?", options:["Yes: the music belongs to everyone now","Not necessarily: the new recording can have its own copyright","Yes, as long as you credit Beethoven","Yes, if you use less than 30 seconds"], answer:1, reveal:"**Not necessarily.** The music itself is free, but a modern orchestra’s recording, like a new translation of an old novel, can have its own copyright. This lesson explains what copyright protects, how long it lasts, when you may use other people’s work without asking, and where everyday images and music really come from."},
    goals:[
-     "Explain how copyright works: it is automatic, it protects expression, and it differs from country to country",
-     "Describe fair use and fair dealing as country-specific exceptions, without treating them as a free pass",
-     "Recognize public-domain work and the six Creative Commons licenses plus CC0",
-     "Write a correct attribution using title, author, source and license (TASL)",
-     "Use open textbooks and other openly licensed material confidently"
+     "Explain how copyright works: it is automatic, it protects expression, and it differs between countries",
+     "Work out the year a work enters the public domain, from the year its author died",
+     "Describe fair use and fair dealing as country-specific exceptions, not a free pass",
+     "Check the license of a stock photo, an AI image or a piece of music before you use it"
    ],
    learn:[
     {h:"Copyright in plain words", body:[
-      {lead:"Almost everything you find online, from photos and songs to articles and recipes’ written instructions, belongs to someone. Being able to download it doesn’t mean you may reuse it."},
-      "[[copyright|Copyright]] is a set of legal rights that the creator of an original work gets over it. The main rights are to copy it, share it, adapt it, and perform or show it in public. Others need permission to do those things, unless the law makes an exception.",
-      "Think of it like owning a house you built. You can live in it, rent it out, or let friends stay. Other people need your permission to move in, even if your door happens to be open.",
+      {lead:"Almost everything you find online, from photos and songs to articles and the written steps of a recipe, belongs to someone. Being able to download it doesn’t mean you may reuse it."},
+      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
+      "[[copyright|Copyright]] is a set of legal rights that the creator of an original work gets over it. The main rights are to copy it, share it, change it, and perform or show it in public. Other people need permission to do those things, unless the law makes an exception.",
+      "Think of it like a house you built. You can live in it, rent it out, or let friends stay. Other people need your permission to move in, even if your door happens to be open.",
       {h:"Three facts that surprise people"},
       {list:[
-        "**It’s automatic.** Under the Berne Convention, which most countries have joined, protection can’t depend on any formality. You don’t have to register, pay or add a © symbol. Your vacation photo is protected the moment you take it.",
-        "**It protects expression, not ideas.** A recipe’s list of ingredients or the idea of a story about a wizard school isn’t owned; a particular written description, photo or novel is.",
-        "**It varies by country.** The Berne Convention sets a minimum term of the author’s life plus 50 years for most works. Many countries, including EU members, the UK and the US for most works, use life plus 70 years. Exceptions, ownership rules and terms all differ."
+        "**It’s automatic.** Most countries have signed an international agreement, the **Berne Convention**. Under it, protection can’t depend on any formality. You don’t have to register, pay or add a © symbol. Your vacation photo is protected the moment you take it.",
+        "**It protects expression, not ideas.** The idea of a story about a wizard school isn’t owned, and neither is a list of ingredients. A particular written text, photo or novel is.",
+        "**It differs between countries.** How long it lasts, who owns work made at a job, and the exceptions all vary."
       ]},
-      {key:"Online and free to view does not mean free to reuse. Assume a work is protected unless you find a clear reason it isn’t."}
+      {key:"Online and free to view doesn’t mean free to reuse. Assume a work is protected unless you find a clear reason it isn’t."}
     ]},
-    {h:"Exceptions: fair use and fair dealing", body:[
-      "Every copyright system has exceptions that let people use parts of works without permission in certain situations. Their names and rules depend on the country, and this is an area where professional advice matters for anything important. This lesson gives a general picture, not legal advice.",
-      {table:[
-        ["Exception","Where (examples)","How it works"],
-        ["[[fair-use|Fair use]]","United States (and a few other countries)","A flexible test. Courts weigh four factors. These are the purpose and character of the use (including commercial or non-profit educational), the nature of the work, how much is used, and the effect on the market for the original."],
-        ["[[fair-dealing|Fair dealing]]","UK, Canada, Australia, India and others","Allowed only for listed purposes, such as research and private study, criticism and review, quotation, news reporting, or parody, and only if the dealing is fair. Usually needs acknowledgment of the source."],
-        ["Other listed exceptions","Many countries, including EU members","Exceptions written into law, for example for quotation, teaching, or people with disabilities."]
+    {h:"How long copyright lasts", body:[
+      "The Berne Convention sets a minimum of the author’s life plus 50 years for most works. Many countries go further. EU countries, the UK and Japan use **life plus 70 years** for most works, and so does the US for works made since 1978. Older US works follow different rules.",
+      "In countries that count from the author’s death, protection usually runs **to the end of the last year**. The work enters the public domain on **1 January** of the next year. So the method has two steps:",
+      {ol:[
+        "Add the term to the year the author died.",
+        "Add one more year. The work becomes free on 1 January of that year."
       ]},
-      "The US Copyright Office stresses that there is **no formula**: no set number of words, seconds or percentage that is automatically fair. Each case depends on its facts.",
-      {warn:"Two myths cause most trouble. **“I gave credit, so it’s fine”**: crediting the creator is polite and sometimes required, but it doesn’t on its own give you permission. **“It’s non-profit, so it’s fine”**: non-commercial use can help in a fair use analysis, but it isn’t an automatic exception."}
+      {ex:"An author died in 1955. The country uses life plus 70 years.\nStep 1: 1955 + 70 = 2025. The work is protected until the end of 2025.\nStep 2: 2025 + 1 = 2026. It enters the public domain on 1 January 2026.", label:"Worked example: one author, one country", mono:true},
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t1u5l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="40" y="8" width="260" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">The author dies</text><text class="s" x="170" y="50" text-anchor="middle">in 1955</text><path class="d-ink" d="M170 62 L170 88" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-rose" x="40" y="92" width="260" height="88" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Still protected</text><text class="s" x="170" y="138" text-anchor="middle">for 70 more years:</text><text class="s" x="170" y="158" text-anchor="middle">to the end of 2025</text><path class="d-ink" d="M170 180 L170 206" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-sage" x="40" y="210" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="234" text-anchor="middle">Public domain</text><text class="s" x="170" y="256" text-anchor="middle">from 1 January 2026</text></svg>', alt:"A timeline from top to bottom. The author dies in 1955. The work is still protected for 70 more years, to the end of 2025. It is in the public domain from 1 January 2026.", cap:"In a life-plus-70 country, a 1955 death means public domain on 1 January 2026."},
+      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      "A poet died in 1950. Her country uses life plus 70 years. In which year did her poems enter the public domain? Work it out with the two steps, on paper or with a calculator.",
+      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      "A novelist died in 1980. Work out the public-domain year twice: once for a country that uses life plus 50 years, and once for a country that uses life plus 70 years. The next card has both answers."
     ]},
     {h:"The public domain", body:[
+      "**Check your answers to Your turns 1 and 2.** Your turn 1: 1950 + 70 = 2020, so the poems were protected to the end of 2020 and entered the public domain on **1 January 2021**. Your turn 2: life plus 50 gives 1980 + 50 + 1 = **2031**; life plus 70 gives 1980 + 70 + 1 = **2051**. One book, two dates, depending on the country.",
       "Works in the [[public-domain|public domain]] are not protected by copyright, so anyone may use them for any purpose. Works get there in three main ways:",
       {list:[
-        "**Copyright has expired.** For example, books by authors who died centuries ago. Because terms differ, a work can be public domain in one country and not yet in another.",
-        "**The owner gave up their rights.** Creators can use a tool called **CC0** (below) to waive their rights as far as the law allows.",
+        "**Copyright has ended**, as in your calculations. Because terms differ, a work can be public domain in one country and not yet in another.",
+        "**The owner gave up their rights.** Creators can use a tool called **CC0** to do this as far as the law allows (Lesson 9).",
         "**It was never protected.** For example, works made by US federal government employees as part of their jobs aren’t protected by copyright in the United States."
       ]},
       {tip:"Be careful with new versions of old works. Beethoven’s symphonies are public domain, but a modern orchestra’s recording, a new translation of an old novel or a modern edition’s notes can have their own copyright."}
     ]},
-    {h:"Creative Commons licenses", body:[
-      "A license is permission given in advance. [[creative-commons|Creative Commons]] (CC) is a non-profit organization that publishes free, standard licenses creators can attach to their work, saying “you may already do these things, on these conditions”. It’s an [[open-license|open license]]: you don’t need to ask, as long as you follow the conditions. The current version is 4.0.",
-      "Every CC license is built from four elements:",
-      {table:[
-        ["Element","Meaning (from creativecommons.org)"],
-        ["**BY**","**Attribution:** credit must be given to the creator. Every CC license includes this."],
-        ["**SA**","**[[share-alike|ShareAlike]]:** adaptations must be shared under the same terms."],
-        ["**NC**","**[[non-commercial|NonCommercial]]:** only non-commercial use is allowed. The license defines this as use that is not primarily intended for or directed toward commercial advantage or monetary compensation."],
-        ["**ND**","**[[no-derivatives|NoDerivatives]]:** no derivatives or adaptations may be shared. You may share only unchanged copies."]
-      ]},
-      "Combined, they make six licenses, listed by Creative Commons from most to least permissive. A separate tool, **[[cc0|CC0]]**, lets creators waive their rights altogether.",
-      {fig:'<svg viewBox="0 0 340 388"><text class="s" x="170" y="18" text-anchor="middle">↑ more freedom for people reusing the work</text><rect class="d-sage" x="8" y="30" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="52">CC0</text><text class="s" x="132" y="52">waived, like public domain</text><rect class="d-lup" x="8" y="72" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="94">CC BY</text><text class="s" x="132" y="94">any use, with credit</text><rect class="d-lup" x="8" y="114" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="136">CC BY-SA</text><text class="s" x="132" y="136">credit; share changes alike</text><rect class="d-lup" x="8" y="156" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="178">CC BY-ND</text><text class="s" x="132" y="178">credit; no changed versions</text><rect class="d-gold" x="8" y="198" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="220">CC BY-NC</text><text class="s" x="132" y="220">credit; non-commercial only</text><rect class="d-gold" x="8" y="240" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="262">CC BY-NC-SA</text><text class="s" x="132" y="262">non-commercial; share alike</text><rect class="d-gold" x="8" y="282" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="304">CC BY-NC-ND</text><text class="s" x="132" y="304">non-commercial; no changes</text><rect class="d-rose" x="8" y="324" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="346">Copyright ©</text><text class="s" x="132" y="346">ask permission first</text><text class="s" x="170" y="380" text-anchor="middle">↓ more conditions on reuse</text></svg>', alt:"A ladder of eight rows, from most to least freedom for reusers. CC0: rights waived, like the public domain. CC BY: any use, with credit. CC BY-SA: credit, and share changes alike. CC BY-ND: credit, no changed versions. CC BY-NC: credit, non-commercial only. CC BY-NC-SA: non-commercial, share alike. CC BY-NC-ND: non-commercial, no changes. Normal copyright: all rights reserved, so ask permission first.", cap:"CC0 and the six Creative Commons licenses, from most to least permissive, compared with normal copyright."},
+    {h:"Exceptions: fair use and fair dealing", body:[
+      "Every copyright system has **exceptions**: situations where you may use part of a work without asking. Their names and rules depend on the country, so for anything important, get advice. This is a general picture, not legal advice.",
       {list:[
-        "**CC licenses can’t be taken back** for people who already received the work under them. A creator can stop offering the license, but copies already shared under it keep their permission.",
-        "**Exceptions still apply.** A CC license adds permissions; it doesn’t remove fair use, fair dealing or other exceptions you already had.",
-        "**Check the license on the actual work**, not on the website in general. One site can host works under many different licenses."
-      ]}
+        "**[[fair-use|Fair use]]** (the United States and a few other countries) is a flexible test. A court asks four questions. What is the use for, and does it add something new? What kind of work is it? How much was used? Does the use harm the market for the original?",
+        "**[[fair-dealing|Fair dealing]]** (the UK, Canada, Australia, India and others) allows use only for listed purposes, such as research, private study, criticism, review, quotation and news reporting, and only if the use is fair. It usually needs credit to the source.",
+        "**Other listed exceptions** (EU countries and many others) are written into the law, for example for quotation, teaching, or people with disabilities."
+      ]},
+      "The US Copyright Office stresses that there is **no formula**: no number of words, seconds or percent that is automatically fair. Each case depends on its facts.",
+      {warn:"Two myths cause most trouble. **“I gave credit, so it’s fine.”** Credit is polite and sometimes required, but on its own it isn’t permission. **“It’s non-profit, so it’s fine.”** Non-commercial use can help in a fair use decision, but it isn’t an automatic exception."}
     ]},
-    {h:"Giving attribution correctly: TASL", body:[
-      "Every CC license requires [[attribution]]: credit in a reasonable form. Creative Commons recommends including four things, remembered as **TASL**: **T**itle, **A**uthor, **S**ource and **L**icense.",
-      {fig:'<svg viewBox="0 0 340 300"><circle class="d-rose" cx="30" cy="40" r="20" stroke-width="2"/><text x="30" y="45" text-anchor="middle">T</text><text x="60" y="34">“Creative Commons 10th Birthday</text><text x="60" y="52">Celebration San Francisco”</text><text class="s" x="60" y="70">Title (optional in 4.0, but helpful)</text><circle class="d-lup" cx="30" cy="110" r="20" stroke-width="2"/><text x="30" y="115" text-anchor="middle">A</text><text x="60" y="108">by Timothy Vollmer</text><text class="s" x="60" y="126">Author, as they want to be named</text><circle class="d-gold" cx="30" cy="180" r="20" stroke-width="2"/><text x="30" y="185" text-anchor="middle">S</text><text x="60" y="178">title linked to the photo’s page</text><text class="s" x="60" y="196">Source: where the work lives</text><circle class="d-sage" cx="30" cy="250" r="20" stroke-width="2"/><text x="30" y="255" text-anchor="middle">L</text><text x="60" y="242">is licensed under CC BY 4.0</text><text x="60" y="260">(linked to the license)</text><text class="s" x="60" y="278">License: exact name and version</text></svg>', alt:"The four parts of an ideal attribution, using Creative Commons’ own example. T, title: “Creative Commons 10th Birthday Celebration San Francisco” (optional under version 4.0 but helpful). A, author: by Timothy Vollmer, named as they wish. S, source: the title is linked to the photo’s page. L, license: is licensed under CC BY 4.0, linked to the license.", cap:"TASL, using the example from Creative Commons’ recommended practices for attribution."},
-      {table:[
-        ["Attribution","Verdict"],
-        ["“Creative Commons 10th Birthday Celebration San Francisco” by Timothy Vollmer is licensed under CC BY 4.0 (with links)","Ideal: all four parts"],
-        ["Photo by Timothy Vollmer / CC BY","Pretty good: author and license, but no title, source link or version"],
-        ["Photo: Creative Commons","Incorrect: no title, author, source or license. Creative Commons is an organization, not a license."]
-      ]},
-      "**If you changed the work**, say so. For a simple crop, add “cropped from original”. A creative change, such as adding text or combining images, makes an adaptation. Credit the original with TASL and say what you did, for example “This poster, by Sione Taufa, is adapted from …”. If the original is ShareAlike, share your version under the same or a compatible license. If it’s NoDerivatives, you may not share an adapted version.",
-      {tip:"Attribution isn’t legally required under CC0 or for works marked as public domain. Still, crediting the creator and where you found it is good practice, and it helps others find the original."}
-    ]},
-    {h:"Open textbooks and finding openly licensed work", body:[
-      "An [[open-textbook|open textbook]] is a textbook published under an open license, so anyone can read it free and, depending on the license, copy, share or adapt it. The books suggested throughout this course are examples. OpenStax publishes its textbooks under Creative Commons licenses, and the exact license is printed in each book’s preface. Today *Workplace Software and Skills*, *Introduction to Computer Science* and *Introduction to Sociology 3e* all say **CC BY-NC-SA 4.0**. Some OpenStax books were released earlier under **[[cc-by|CC BY]] 4.0**, and copies shared under that license keep it, so always read the license on the copy you are using.",
-      {ex:"Workplace Software and Skills is licensed CC BY-NC-SA 4.0. So a community group could:\n✓ print copies of a chapter for a free study session, crediting OpenStax (BY, non-commercial).\n✓ adapt a chapter with local examples, if they share the result under CC BY-NC-SA too (SA).\n✗ sell printed copies for profit without permission (NC).", label:"Worked example: what an open license allows"},
-      {h:"Where to find reusable work"},
+    {h:"Where everyday images and music come from", body:[
+      "Most people don’t take images from museums. They take them from stock photo sites, design apps, AI tools and the music library of a video app. Each has its own rules.",
       {list:[
-        "**Search tools with license filters**, such as Openverse, Wikimedia Commons, or the usage-rights filter in some image search engines.",
-        "**Check the license on the work’s own page** before using it, and copy the TASL details at the same time.",
-        "**Keep a note** of where each image in a project came from. It saves a lot of searching later."
+        "**Stock photo sites** often have their **own license**, not a Creative Commons one. For example, the Unsplash license lets you use its photos for free, including in business, and doesn’t require credit. It doesn’t let you collect its photos to build a similar site. Other sites have different rules, and some photos on “free” sites are paid. Read the license page of the site you use.",
+        "**Design apps** with ready-made templates, images and fonts license them for use **inside** that app. Their terms say what you may do with the finished design.",
+        "**AI-generated images.** In January 2025 the US Copyright Office said that material made purely by AI isn’t protected by copyright, and that typing prompts alone doesn’t make you the author. Your own creative changes to it can be protected. The AI tool’s terms still apply, and an image that copies a real artist’s work or a brand can still cause problems.",
+        "**Music in videos.** Video and social apps offer a **sound library** of music licensed for use on that app. A song taken from elsewhere may be found by the app’s automatic matching system, and then muted, blocked, or its money given to the song’s owner."
       ]},
-      {h:"Common misconceptions"},
-      {list:[
-        "**“No © symbol means no copyright.”** Copyright is automatic.",
-        "**“I found it on a search engine, so the search engine is the source.”** The source is the page where the work lives, not the search engine.",
-        "**“I changed 10%, so it’s mine.”** Changing a work doesn’t remove the original creator’s rights; it usually makes an adaptation that needs permission.",
-        "**“Creative Commons means free for anything.”** Each license has conditions, and NC or ND may rule out your use."
-      ]}
+      {h:"Plagiarism is a different problem"},
+      "**Plagiarism** means presenting someone else’s work or ideas as your own. It is about honesty, and schools and employers set the rules. Copyright is about permission, and the law sets the rules. You can break one without the other. Copying a public-domain poem into your essay without credit is plagiarism, even though no copyright is broken. Crediting a photographer while using their photo without permission still breaks copyright.",
+      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      "Open the license page of one stock photo site you might use (for example, search for **Unsplash license**). Write down three things: may you use the photos in business, must you give credit, and one thing the license doesn’t allow.",
+      "**Expected for Unsplash:** business use is allowed; credit isn’t required, though it is appreciated; you may not collect the photos to build a similar or competing service. Another site’s answers may be different, which is the point of checking."
     ]}
    ],
    try:[
-    {id:"t1u5-l4-x1", type:"match", q:"Match each license to the summary of what it lets you do.", pairs:[
-      ["CC BY","Any use, including commercial use and changed versions, as long as you give credit","CC BY has only the attribution condition."],
-      ["CC BY-SA","Changes allowed, but your changed version must use the same or a compatible license","SA (ShareAlike) is the condition about how adaptations are shared."],
-      ["CC BY-ND","Commercial use allowed, but only unchanged copies may be shared","ND (NoDerivatives) forbids sharing adaptations; without NC, commercial use is fine."],
-      ["CC BY-NC","Changes allowed, but only for non-commercial purposes","NC limits the purpose; without ND or SA, adaptations are allowed with no license condition on them."],
-      ["CC0","No conditions at all, not even credit (though credit is still kind)","CC0 waives the creator’s rights as far as the law allows."]
+    {id:"t1u5-l4-x10", after:2, type:"number", q:"A songwriter died in 1960. Her country protects works for the author’s life plus 70 years. In which year do her songs enter the public domain (on 1 January)?", answer:2031, tol:0, unit:"", why:"1960 + 70 = 2030, so the songs are protected to the end of 2030. They enter the public domain on 1 January of the next year: 2031.", wrongs:[
+      {v:2030, tol:0, why:"2030 is the last year of protection. The work becomes free on 1 January of the year after: 2031."},
+      {v:2011, tol:0, why:"That is the answer for a life-plus-50 country. This country uses life plus 70."},
+      {v:2010, tol:0, why:"That uses 50 years instead of 70, and also forgets that the work becomes free on 1 January of the following year."}
     ]},
-    {id:"t1u5-l4-x2", type:"mcq", q:"Tomás runs a small bicycle repair business. He finds a perfect photo for his paid advertising flyer, licensed CC BY-NC 4.0. Can he use it under that license?", options:[
-      {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is directed toward commercial advantage. He can ask the photographer for a separate permission, or find a CC BY or CC0 image."},
-      {t:"Yes, as long as he credits the photographer", why:"Credit is required by every CC license, but it doesn’t override the NC condition."},
-      {t:"Yes, because small businesses don’t count as commercial", why:"The license is about the purpose of the use, not the size of the business."},
-      {t:"Yes, if he changes the colors first", why:"Changing the photo doesn’t remove the NC condition. It makes an adaptation, which is still limited to non-commercial use."}
-    ]},
-    {id:"t1u5-l4-x3", type:"spot", q:"Hana wrote this credit under a photo on her club’s website. Tap the parts that are wrong or missing information.", ask:"wrong or misleading", parts:[
-      {t:"“Morning market, Accra”", flag:false, why:"The title is a correct part of TASL."},
-      " ",
-      {t:"by A. Mensah", flag:false, why:"Naming the author is correct (ideally as the author asks to be named)."},
-      " · Source: ",
-      {t:"Google Images", flag:true, why:"A search engine isn’t the source. The source is the page where the photo actually lives, ideally linked."},
-      " · License: ",
-      {t:"Creative Commons", flag:true, why:"Creative Commons is an organization with several licenses. She must name the specific license and version, such as CC BY 4.0."},
-      " · ",
-      {t:"free to use", flag:true, why:"This isn’t a license and may mislead others: some CC licenses forbid commercial use or changes."}
-    ]},
-    {id:"t1u5-l4-x4", type:"sort", q:"Sort each work: free for anyone to reuse, or still needs permission (or a license or exception)?", buckets:["Free to reuse (public domain or CC0)","Needs permission, a license or an exception"], items:[
-      {t:"A novel whose author died in 1850", b:0, why:"Copyright terms are counted from the author’s death and have long expired for this work in practically every country."},
-      {t:"A photo marked CC0 by its photographer", b:0, why:"CC0 waives the creator’s rights as far as the law allows."},
+    {id:"t1u5-l4-x4", after:2, type:"sort", q:"Sort each work: free for anyone to reuse, or does it still need permission (or a license or an exception)?", buckets:["Free to reuse (public domain or CC0)","Needs permission, a license or an exception"], items:[
+      {t:"A novel whose author died in 1850", b:0, why:"Copyright terms are counted from the author’s death and have long ended for this work in practically every country."},
+      {t:"A photo marked CC0 by its photographer", b:0, why:"CC0 gives up the creator’s rights as far as the law allows."},
       {t:"A song released last year by a band", b:1, why:"It’s under copyright for many decades."},
       {t:"A recipe blog’s photos, with no © symbol shown", b:1, why:"Copyright is automatic; no symbol is needed."},
       {t:"A friend’s photo posted publicly on social media", b:1, why:"Public to view isn’t the same as free to reuse. Ask your friend."},
       {t:"A report written by a US federal government agency, used in the United States", b:0, why:"Works by US federal government employees as part of their jobs aren’t protected by copyright in the US. (Other countries’ governments often keep copyright.)"}
     ]},
-    {id:"t1u5-l4-x5", type:"mcq", q:"Kenji uses a 20-second clip from a film in his video and writes “all credit to the studio, no copyright infringement intended”. Is that enough to make the use lawful?", options:[
-      {t:"No. Credit and good intentions don’t give permission.", ok:true, why:"Whether it’s allowed depends on his country’s exceptions and the specific facts. Fair use, fair dealing and similar exceptions depend on purpose, amount, effect on the market and local law, not on a disclaimer."},
+    {id:"t1u5-l4-x5", after:3, type:"mcq", q:"Kenji uses a 20-second clip from a film in his video and writes “all credit to the studio, no copyright infringement intended”. Is that enough to make the use lawful?", options:[
+      {t:"No. Credit and good intentions don’t give permission.", ok:true, why:"Whether it’s allowed depends on his country’s exceptions and the facts. Fair use, fair dealing and similar exceptions depend on purpose, amount, effect on the market and local law, not on a note in the description."},
       {t:"Yes, crediting the owner always makes it fair use", why:"Credit is a separate matter. It doesn’t make a use fair or licensed."},
       {t:"Yes, anything under 30 seconds is automatically allowed", why:"There’s no fixed length that is automatically fair; the US Copyright Office says there is no formula."},
       {t:"No, using any part of a film is always illegal", why:"Exceptions such as fair use or fair dealing can allow limited use, for example for criticism or review, depending on the facts."}
     ]},
-    {id:"t1u5-l4-x6", type:"order", q:"Put the parts of a full attribution in the TASL order.", items:[
-      {t:"The work’s title", why:"T: Title comes first."},
-      {t:"The creator’s name", why:"A: Author, named as they ask."},
-      {t:"A link to where the work lives", why:"S: Source, so others can find the original."},
-      {t:"The license name and version, linked", why:"L: License, such as CC BY 4.0."}
-    ]},
-    {id:"t1u5-l4-x7", type:"mcq", q:"Ana adds her community garden’s name and dates to a CC BY-SA 4.0 photo to make a poster. What does the license require when she shares the poster?", options:[
-      {t:"Credit the original (TASL), say she adapted it, and share the poster under CC BY-SA or a compatible license", ok:true, why:"BY requires attribution, and adapting should be indicated. SA requires adaptations to be shared under the same or a compatible license."},
-      {t:"Nothing, because adding text makes it her own work", why:"Adding text creates an adaptation. The original photographer’s rights and the license conditions still apply."},
-      {t:"She may not change it at all", why:"That would be ND. BY-SA allows adaptations."},
-      {t:"She must make the poster non-commercial only", why:"BY-SA has no NC condition, so commercial use is allowed (with credit and share-alike)."}
-    ]},
-      {id:"t1u5-l4-x8", type:"explain", q:"Ana finds a photo through a search engine. It has no © symbol, so she plans to use it on her club’s poster and credit the photographer. Explain why that may still not be allowed, and how she could find an image she can use.", hint:"Is copyright automatic? Does giving credit give you permission?", model:"Copyright is automatic, so a photo is protected the moment it is made, with or without a © symbol. Being online doesn’t make it free to reuse. Giving credit is polite, but on its own it isn’t permission. Ana needs a license or a clear exception. A better route is to search a tool with license filters, such as Openverse or Wikimedia Commons, for public-domain or Creative Commons images. Check the license on the image’s own page, and credit it with TASL: title, author, source and license.", points:["Says copyright is automatic and doesn’t need a © symbol", "Says giving credit is not the same as permission", "Suggests finding public-domain or Creative Commons work and checking its license", "Mentions attributing with TASL (title, author, source, license)"]}
+    {id:"t1u5-l4-x9", after:4, type:"sort", q:"Sort each plan: fine as described, or not fine as described?", buckets:["Fine as described","Not fine as described"], items:[
+      {t:"A bakery uses an Unsplash photo on its menu, without a credit line", b:0, why:"The Unsplash license allows business use and doesn’t require credit."},
+      {t:"A shop adds a hit song from the radio to its video ad, with the singer credited", b:1, why:"Credit isn’t permission. Music in an ad needs a license from the owners."},
+      {t:"Mei adds a track from a video app’s own sound library to a video she posts on that app", b:0, why:"The library’s music is licensed for use on that app."},
+      {t:"Tomás copies a photo from a news website into his club’s newsletter", b:1, why:"The photo is protected. He needs permission, or an image with a license that allows it."},
+      {t:"Ana hands in her friend’s essay as her own, with her friend’s permission", b:1, why:"Permission doesn’t fix plagiarism. Presenting someone else’s work as your own is dishonest, whatever the copyright position."},
+      {t:"Hana quotes two lines of a novel in her book review, with the author and title", b:0, why:"Short quotation for review, with credit, is a typical exception (fair dealing, fair use, or a quotation exception)."}
+    ]}
    ],
-   apply:{intro:"Find, use and credit one openly licensed image correctly, and look at an open textbook’s license.", tasks:[
-     {t:"Find an openly licensed image", how:["Use a search tool with license filters, such as Openverse (openverse.org) or Wikimedia Commons (commons.wikimedia.org).","Search for something you need, such as “bicycle” or “harvest”.","Open the image’s own page and find its license. Note whether it is CC0, CC BY, or includes SA, NC or ND."]},
-     {t:"Write a TASL attribution for it", how:["Copy the **title**, the **author’s** name as shown, the **source** (the page address) and the **license** with its version.","Write it as: “Title” by Author is licensed under CC BY 4.0 (linking the title to the source and the license to its page, if you’re writing online).","If you crop or change it, add what you did."]},
-     {t:"Check an open textbook’s license", how:["Open one of the course’s textbooks (for example, OpenStax’s Workplace Software and Skills).","Find its license on the book’s details page or near the start of the book.","Write one thing the license lets you do, and one thing it doesn’t."]}
-   ], proof:"One image you could legally reuse, with a correct TASL attribution, plus one sentence each on what an open textbook’s license allows and forbids."},
+   apply:{intro:"Check the images you already use.", tasks:[
+     {t:"Check where three of your images came from (works on a phone, about 15 minutes)", how:["Pick three images you have used in a post, a flyer, a presentation or a profile, and that you didn’t take yourself.","For each, find where it came from: a stock site, a design app, an AI tool, a friend, or a web search.","Decide: do you know its license, or did you have permission? If not, plan a replacement: your own photo, or one with a clear license (Lesson 9 shows how to find them)."], write:"Your three images, where each came from, and whether you had permission"}
+   ], proof:"You can work out when a work enters the public domain, you know what one stock site’s license allows, and you know where three of your own images came from."},
    read:[
-     {book:"wss", where:"Background reading: Section 6.4 “Adding Visuals and Features to Microsoft PowerPoint Slides”: “Adding Images” (copyright and licensing of stock photos)", note:"A short practical mention only. Note that being a stock photo doesn’t make an image public domain; always check its license."}
+     {book:"wss", where:"Background reading: Section 6.4 “Adding Visuals and Features to Microsoft PowerPoint Slides”: “Adding Images” (copyright and licensing of stock photos)", note:"A short practical mention only. Being a stock photo doesn’t make an image public domain; always check its license."}
    ]
   },
-  /* ===================== LESSON 5 ===================== */
-  {id:"t1u5-l5", title:"Digital wellbeing and safety with others", minutes:50,
-   hook:{q:"You open an app to check one thing and look up forty minutes later. What’s a big part of the reason?", options:["Weak willpower","Designs built to hold your attention, like endless feeds and autoplay","A slow phone","Simple boredom"], answer:1, reveal:"**Design**, in large part, and it isn’t a personal failing. Many free apps earn more the longer you look, so features like infinite scroll, autoplay and notifications are tuned to keep you there, and they work on everyone. This lesson shows how to spot those designs and the tricks called dark patterns, add your own stopping points, and stay safe when other people online cause harm."},
+  /* ===================== LESSON 9 · Creative Commons and giving credit ===================== */
+  {id:"t1u5-l10", title:"Creative Commons and giving credit", minutes:75,
+   hook:{q:"A photo of fresh bread online is labeled “CC BY-NC 4.0”. Can a bakery use it on the menu it hands to paying customers?", options:["Yes, as long as the bakery credits the photographer","No: NC means non-commercial, and a business menu is commercial","Yes, because CC means free for everything","Only if the bakery changes the colors first"], answer:1, reveal:"**No.** NC stands for NonCommercial, so a business can’t use it to sell bread without the photographer’s separate permission. Creative Commons licenses are permissions given in advance, each with its own conditions. This lesson shows how to read the four parts of a license, find openly licensed work, and credit it correctly."},
    goals:[
-     "Recognize attention-grabbing design: infinite scroll, autoplay, notifications and dark patterns",
-     "Use the built-in screen-time and focus tools on your devices",
-     "Build healthier habits without guilt or shame",
-     "Respond to online harassment, cyberbullying and doxxing: stay safe, document, block, report and get support",
-     "Support someone else who is being harassed"
+     "Read the four Creative Commons elements (BY, SA, NC, ND) and say what a license allows",
+     "Find an openly licensed image and check its license on its own page",
+     "Write a correct credit using title, author, source and license (TASL)",
+     "Use open textbooks and other openly licensed material with confidence"
+   ],
+   learn:[
+    {h:"Creative Commons licenses", body:[
+      {lead:"A license is permission given in advance. Creative Commons licenses let you reuse work without asking, as long as you follow the conditions."},
+      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
+      "[[creative-commons|Creative Commons]] (CC) is a non-profit organization. It publishes free, standard licenses that creators attach to their work, saying “you may already do these things, on these conditions”. A CC license is an [[open-license|open license]]: you don’t need to ask, as long as you follow the conditions. The current version is 4.0.",
+      "Every CC license is built from four elements, each with a short code such as **BY**.",
+      {table:[
+        ["Element","Meaning"],
+        ["**BY**","**Attribution:** give credit to the creator. Every CC license includes this."],
+        ["**SA**","**[[share-alike|ShareAlike]]:** if you change the work, share your version under the same license."],
+        ["**NC**","**[[non-commercial|NonCommercial]]:** only uses that aren’t mainly for business or money."],
+        ["**ND**","**[[no-derivatives|NoDerivatives]]:** you may share only unchanged copies, not changed versions."]
+      ]},
+      "Put together, they make six licenses. Creative Commons lists them from the most free to the least free. A separate tool, **[[cc0|CC0]]**, lets creators give up their rights altogether.",
+      {fig:'<svg viewBox="0 0 340 388"><text class="s" x="170" y="18" text-anchor="middle">↑ more freedom for people reusing the work</text><rect class="d-sage" x="8" y="30" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="52">CC0</text><text class="s" x="132" y="52">rights given up</text><rect class="d-lup" x="8" y="72" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="94">CC BY</text><text class="s" x="132" y="94">any use, with credit</text><rect class="d-lup" x="8" y="114" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="136">CC BY-SA</text><text class="s" x="132" y="136">credit; share changes alike</text><rect class="d-lup" x="8" y="156" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="178">CC BY-ND</text><text class="s" x="132" y="178">credit; no changed versions</text><rect class="d-gold" x="8" y="198" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="220">CC BY-NC</text><text class="s" x="132" y="220">credit; non-commercial only</text><rect class="d-gold" x="8" y="240" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="262">CC BY-NC-SA</text><text class="s" x="132" y="262">non-commercial; share alike</text><rect class="d-gold" x="8" y="282" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="304">CC BY-NC-ND</text><text class="s" x="132" y="304">non-commercial; no changes</text><rect class="d-rose" x="8" y="324" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="346">Copyright ©</text><text class="s" x="132" y="346">ask permission first</text><text class="s" x="170" y="380" text-anchor="middle">↓ more conditions on reuse</text></svg>', alt:"A ladder of eight rows, from most to least freedom for people reusing the work. CC0: rights given up. CC BY: any use, with credit. CC BY-SA: credit, and share changes alike. CC BY-ND: credit, no changed versions. CC BY-NC: credit, non-commercial only. CC BY-NC-SA: non-commercial, share alike. CC BY-NC-ND: non-commercial, no changes. Normal copyright: all rights reserved, so ask permission first.", cap:"CC0 and the six Creative Commons licenses, from most to least free, compared with normal copyright."},
+      {list:[
+        "**CC licenses can’t be taken back** from people who already received the work under them. A creator can stop offering the license, but copies already shared under it keep their permission.",
+        "**Exceptions still apply.** A CC license adds permissions. It doesn’t remove fair use, fair dealing or other exceptions (Lesson 8).",
+        "**Check the license on the work itself**, not on the website in general. One site can hold works under many different licenses."
+      ]}
+    ]},
+    {h:"Reading a license: may I use it this way?", body:[
+      "Ask three questions about your plan, then check the letters:",
+      {ol:[
+        "**Will I change it?** (crop with new text, translate, combine with other images) If yes, it must not have **ND**. If it has **SA**, your changed version must use the same license.",
+        "**Is my use commercial?** (an ad, a product for sale, a business website) If yes, it must not have **NC**.",
+        "**Can I give credit?** Every license except CC0 needs it."
+      ]},
+      {ex:"Workplace Software and Skills, one of this course’s textbooks, is licensed CC BY-NC-SA 4.0. So a community group could:\n✓ print a chapter for a free study session, with credit to its publisher, OpenStax (BY, NC).\n✓ add local examples to a chapter, if they share the result under CC BY-NC-SA too (SA).\n✗ sell printed copies for profit without permission (NC).", label:"Worked example: what an open textbook’s license allows", mono:true},
+      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {ol:[
+        "Open a search tool for openly licensed work: **Openverse** (openverse.org) or **Wikimedia Commons** (commons.wikimedia.org).",
+        "Search for something you might need, such as “bicycle” or “harvest”.",
+        "Tap one result and open the image’s **own page**. Find its license, and write it down exactly, with its version."
+      ]},
+      "**Expected:** a license such as **CC BY 4.0**, **CC BY-SA 4.0** or **CC0**, shown near the image. Also write down its title, its author and the page’s address. You need them in the next section."
+    ]},
+    {h:"Giving credit: TASL", body:[
+      "Every CC license requires [[attribution]]: credit in a reasonable form. Creative Commons recommends four things, remembered as **TASL**: **T**itle, **A**uthor, **S**ource and **L**icense.",
+      {fig:'<svg viewBox="0 0 340 300"><circle class="d-rose" cx="30" cy="40" r="20" stroke-width="2"/><text x="30" y="45" text-anchor="middle">T</text><text x="60" y="34">“Creative Commons 10th Birthday</text><text x="60" y="52">Celebration San Francisco”</text><text class="s" x="60" y="70">Title (optional in 4.0, but helpful)</text><circle class="d-lup" cx="30" cy="110" r="20" stroke-width="2"/><text x="30" y="115" text-anchor="middle">A</text><text x="60" y="108">by Timothy Vollmer</text><text class="s" x="60" y="126">Author, as they want to be named</text><circle class="d-gold" cx="30" cy="180" r="20" stroke-width="2"/><text x="30" y="185" text-anchor="middle">S</text><text x="60" y="178">title linked to the photo’s page</text><text class="s" x="60" y="196">Source: the work’s own page</text><circle class="d-sage" cx="30" cy="250" r="20" stroke-width="2"/><text x="30" y="255" text-anchor="middle">L</text><text x="60" y="242">is licensed under CC BY 4.0</text><text x="60" y="260">(linked to the license)</text><text class="s" x="60" y="278">License: exact name and version</text></svg>', alt:"The four parts of an ideal credit, using Creative Commons’ own example. T, title: “Creative Commons 10th Birthday Celebration San Francisco” (optional under version 4.0 but helpful). A, author: by Timothy Vollmer, named as they wish. S, source: the title is linked to the photo’s own page. L, license: is licensed under CC BY 4.0, linked to the license.", cap:"TASL, using the example from Creative Commons’ recommended practices for attribution."},
+      {table:[
+        ["Credit","Verdict"],
+        ["“Creative Commons 10th Birthday Celebration San Francisco” by Timothy Vollmer is licensed under CC BY 4.0 (with links)","Ideal: all four parts"],
+        ["Photo by Timothy Vollmer / CC BY","Fair: author and license, but no title, no source link and no version"],
+        ["Photo: Creative Commons","Wrong: no title, author, source or license. Creative Commons is an organization, not a license."]
+      ]},
+      "**If you changed the work**, say so. For a crop, add “cropped from the original”. A bigger change, such as adding text or combining images, makes a new version. Credit the original with TASL and say what you did. Remember SA (share your version under the same license) and ND (don’t share a changed version at all).",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Write a TASL credit for the image you found in Your turn 1, in this pattern: **“Title” by Author is licensed under CC BY 4.0**. Use your image’s real license. If you write it online, link the title to the image’s page and the license to its page.",
+      "**Expected:** one sentence with all four parts. Check it against the “Ideal” row of the table above.",
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      "Lucía wrote “Photo: Google Images” under a picture on her club’s website. The image’s own page says: title **Bicycle by the canal**, author **Sana Iqbal**, license **CC BY 4.0**. Lucía changed the photo to black and white. Write the correct credit. A model answer comes after the next three questions."
+    ]},
+    {h:"Open textbooks, and common misconceptions", body:[
+      "**Check your answer to Your turn 3.** A model answer: **“Bicycle by the canal” by Sana Iqbal, changed to black and white, is licensed under CC BY 4.0.** Online, the title links to the image’s own page (the source) and “CC BY 4.0” links to the license. Google Images was only where she found it, not the source.",
+      "An [[open-textbook|open textbook]] is a textbook published under an open license, so anyone can read it free and, depending on the license, copy, share or change it. OpenStax, which publishes several of this course’s books, prints each book’s license in its preface. Its current edition of *Workplace Software and Skills* says **CC BY-NC-SA 4.0**. Other OpenStax books use other licenses, such as **[[cc-by|CC BY]] 4.0**. Always read the license on the copy you are using.",
+      {list:[
+        "**“No © symbol means no copyright.”** Copyright is automatic (Lesson 8).",
+        "**“The search engine is the source.”** The source is the work’s own page, not the place where you found it.",
+        "**“I changed 10%, so it’s mine.”** Changing a work doesn’t remove the creator’s rights. It makes a changed version, which the license may or may not allow.",
+        "**“Creative Commons means free for anything.”** Each license has conditions, and NC or ND may rule out your plan."
+      ]},
+      {key:"Check the license on the work’s own page, match it to your plan, and credit it with TASL."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l4-x1", after:0, type:"match", q:"Match each license to what it lets you do.", pairs:[
+      ["CC BY","Any use, including business use and changed versions, as long as you give credit","CC BY has only the attribution condition."],
+      ["CC BY-SA","Changes allowed, but your changed version must use the same or a compatible license","SA (ShareAlike) is the condition about how changed versions are shared."],
+      ["CC BY-ND","Business use allowed, but only unchanged copies may be shared","ND (NoDerivatives) forbids sharing changed versions; without NC, commercial use is fine."],
+      ["CC BY-NC","Changes allowed, but only for non-commercial purposes","NC limits the purpose; without ND or SA, changed versions are allowed with no license condition on them."],
+      ["CC0","No conditions at all, not even credit (though credit is still kind)","CC0 gives up the creator’s rights as far as the law allows."]
+    ]},
+    {id:"t1u5-l4-x2", after:1, type:"mcq", q:"Tomás runs a small bicycle repair business. He finds a perfect photo for his paid advertising flyer, licensed CC BY-NC 4.0. Can he use it under that license?", options:[
+      {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is aimed at making money. He can ask the photographer for separate permission, or find a CC BY or CC0 image."},
+      {t:"Yes, as long as he credits the photographer", why:"Every CC license requires credit, but credit doesn’t override the NC condition."},
+      {t:"Yes, because small businesses don’t count as commercial", why:"The license is about the purpose of the use, not the size of the business."},
+      {t:"Yes, if he changes the colors first", why:"Changing the photo doesn’t remove the NC condition. It makes a changed version, which is still limited to non-commercial use."}
+    ]},
+    {id:"t1u5-l4-x7", after:2, type:"mcq", q:"Ana adds her community garden’s name and dates to a CC BY-SA 4.0 photo to make a poster. What does the license require when she shares the poster?", options:[
+      {t:"Credit the original (TASL), say she changed it, and share the poster under CC BY-SA or a compatible license", ok:true, why:"BY requires credit, and a change should be noted. SA requires changed versions to be shared under the same or a compatible license."},
+      {t:"Nothing, because adding text makes it her own work", why:"Adding text makes a changed version. The photographer’s rights and the license conditions still apply."},
+      {t:"She may not change it at all", why:"That would be ND. BY-SA allows changes."},
+      {t:"She must make the poster non-commercial only", why:"BY-SA has no NC condition, so commercial use is allowed (with credit and ShareAlike)."}
+    ]},
+    {id:"t1u5-l4-x3", after:2, type:"spot", q:"Hana wrote this credit under a photo on her club’s website. Tap the parts that are wrong or missing information.", ask:"wrong or misleading", parts:[
+      {t:"“Morning market, Accra”", flag:false, why:"The title is a correct part of TASL."},
+      " ",
+      {t:"by A. Mensah", flag:false, why:"Naming the author is correct (ideally as the author asks to be named)."},
+      " · Source: ",
+      {t:"Google Images", flag:true, why:"A search engine isn’t the source. The source is the photo’s own page, ideally linked."},
+      " · License: ",
+      {t:"Creative Commons", flag:true, why:"Creative Commons is an organization with several licenses. She must name the license and version, such as CC BY 4.0."},
+      " · ",
+      {t:"free to use", flag:true, why:"This isn’t a license and may mislead others: some CC licenses forbid commercial use or changes."}
+    ]},
+    {id:"t1u5-l4-x6", after:2, type:"order", q:"Mei crops a photo for her club’s website. The photo’s page says: title “Harbor at dawn”, by Mei Lin, license CC BY 4.0. Put the pieces of her credit in order, to make one correct sentence.", items:[
+      {t:"“Harbor at dawn” (linked to the photo’s page)", why:"T and S: the title comes first, and linking it to the photo’s own page gives the source."},
+      {t:"by Mei Lin,", why:"A: the author, named as on the page."},
+      {t:"cropped from the original,", why:"She changed the photo, so the credit says how, straight after the author."},
+      {t:"is licensed under CC BY 4.0 (linked to the license).", why:"L: the exact license and version end the sentence."}
+    ]},
+    {id:"t1u5-l4-x8", after:3, type:"explain", q:"Ana finds a photo through a search engine. It has no © symbol, so she plans to use it on her club’s poster and credit the photographer. Explain why that may still not be allowed, and how she could find an image she can use.", hint:"Is copyright automatic? Does giving credit give you permission?", model:"Copyright is automatic, so a photo is protected the moment it is made, with or without a © symbol. Being online doesn’t make it free to reuse. Giving credit is polite, but on its own it isn’t permission. Ana needs a license or a clear exception. A better route is to search a tool with license filters, such as Openverse or Wikimedia Commons, for public-domain or Creative Commons images. She should check the license on the image’s own page, and credit it with TASL: title, author, source and license.", points:["Says copyright is automatic and doesn’t need a © symbol", "Says giving credit is not the same as permission", "Suggests finding public-domain or Creative Commons work and checking its license", "Mentions crediting with TASL (title, author, source, license)"]}
+   ],
+   apply:{intro:"Use what you learned on something you are making.", tasks:[
+     {t:"Replace or credit one image you use (works on a phone, about 15 minutes)", how:["Take one image from the Apply task in Lesson 8 that had no clear permission, or one you plan to use soon.","Find a replacement on Openverse or Wikimedia Commons whose license fits your plan, using the three questions.","Write its TASL credit and put it next to the image, or in a credits list at the end of your slides or document."], write:"The image, its license, and your TASL credit"},
+     {t:"Check an open textbook’s license (works on a phone, about 5 minutes)", how:["Open one of this course’s textbooks (for example, OpenStax’s Workplace Software and Skills).","Find its license on the book’s details page or in the preface.","Write one thing the license lets you do, and one thing it doesn’t."], write:"The license, one thing it allows and one it doesn’t"}
+   ], proof:"An image you could legally reuse, with a correct TASL credit, and one sentence each on what an open textbook’s license allows and forbids."},
+   read:[
+     {book:"wss", where:"Background reading: Section 6.4 “Adding Visuals and Features to Microsoft PowerPoint Slides”: “Adding Images” (copyright and licensing of stock photos)", note:"A short practical mention only."}
+   ]
+  },
+  /* ===================== LESSON 10 · Attention by design ===================== */
+  {id:"t1u5-l5", title:"Attention by design", minutes:70,
+   hook:{q:"You open an app to check one thing and look up forty minutes later. What’s a big part of the reason?", options:["Weak willpower","Designs built to hold your attention, like endless feeds and autoplay","A slow phone","Simple boredom"], answer:1, reveal:"**Design**, in large part, and it isn’t a personal failing. Many free apps earn more the longer you look, so features like endless feeds, autoplay and notifications are tested and tuned to keep you there. They work on everyone. This lesson shows how to spot those designs, and the tricks called dark patterns, and how to add your own stopping points with tools your phone already has."},
+   goals:[
+     "Recognize designs that hold attention: infinite scroll, autoplay, notifications and badges",
+     "Name common dark patterns and respond to them calmly",
+     "Use the screen-time, notification and focus tools on your devices",
+     "Build healthier habits without guilt"
    ],
    learn:[
     {h:"Your attention is the product", body:[
       {lead:"If you’ve ever opened an app to check one thing and looked up forty minutes later, that isn’t a personal failing. Many apps are carefully designed to keep you there."},
-      "Many free apps earn money from advertising, and advertising earns more when people spend more time looking. So teams test and refine designs that hold attention. None of this is secret, and some of it is convenient. But knowing the techniques makes them easier to notice and to choose about.",
+      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
+      "Many free apps earn money from advertising, and advertising earns more when people look for longer. So teams test designs on millions of users and keep the ones that hold attention. None of this is secret, and some of it is convenient. Knowing the techniques makes them easier to notice, and easier to choose about.",
       {table:[
         ["Design","What it does","Why it holds you"],
-        ["[[infinite-scroll|Infinite scroll]]","New posts load as you reach the bottom","There’s no end of the page, so no natural moment to stop"],
+        ["[[infinite-scroll|Infinite scroll]]","New posts load as you reach the bottom","The page never ends, so there is no natural moment to stop"],
         ["[[autoplay|Autoplay]]","The next video starts by itself","Stopping takes an action; carrying on takes none"],
-        ["[[notification|Notifications]] and badges","Buzzes, banners and red dots","They interrupt whatever you’re doing and pull you back in"],
-        ["Pull to refresh, likes and streaks","Something new might be waiting; don’t break the streak","Unpredictable rewards are hard to walk away from, a bit like a slot machine"]
+        ["[[notification|Notifications]] and badges","Buzzes, banners and red dots with numbers","They interrupt what you are doing and pull you back in"],
+        ["Pull to refresh, likes and streaks","Something new might be waiting; don’t break the streak","Rewards that come at random are hard to walk away from, a bit like a slot machine"]
       ]},
-      {fig:'<svg viewBox="0 0 340 348"><defs><marker id="t1u5l5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="44" y="10" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="33" text-anchor="middle">1. A notification arrives</text><text class="s" x="188" y="52" text-anchor="middle">a buzz, a banner or a red dot</text><path class="d-ink" d="M188 64 L188 84" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-gold" x="44" y="88" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="111" text-anchor="middle">2. You open the app</text><text class="s" x="188" y="130" text-anchor="middle">maybe something new is there</text><path class="d-ink" d="M188 142 L188 162" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-lup" x="44" y="166" width="288" height="72" rx="10" stroke-width="2"/><text x="188" y="189" text-anchor="middle">3. The feed never ends</text><text class="s" x="188" y="208" text-anchor="middle">infinite scroll and autoplay:</text><text class="s" x="188" y="226" text-anchor="middle">no natural place to stop</text><path class="d-ink" d="M188 238 L188 258" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-panel" x="44" y="262" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="285" text-anchor="middle">4. You finally put it down</text><text class="s" x="188" y="304" text-anchor="middle">likes and badges build up again</text><path class="d-ink" d="M44 289 L18 289 L18 37 L40 37" stroke-width="2" marker-end="url(#t1u5l5a)"/><text class="s" x="188" y="338" text-anchor="middle">…and the loop starts again</text></svg>', alt:"A loop of four steps. A notification arrives (a buzz, banner or red dot). You open the app, hoping something new is there. The feed never ends because of infinite scroll and autoplay, so there is no natural place to stop. You finally put it down while likes and badges build up again. An arrow leads back to the first step.", cap:"The attention loop. Each step is designed; each is also a place where you can add a stopping point."},
-      "One result many people recognize is [[doomscrolling]]: scrolling on and on through bad or upsetting news, feeling worse but finding it hard to stop.",
-      {key:"These designs work on everyone. Noticing them isn’t about blaming yourself; it’s about putting a few stopping points back in."}
+      {fig:'<svg viewBox="0 0 340 348"><defs><marker id="t1u5l5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="44" y="10" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="33" text-anchor="middle">1. A notification arrives</text><text class="s" x="188" y="52" text-anchor="middle">a buzz, a banner or a red dot</text><path class="d-ink" d="M188 64 L188 84" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-gold" x="44" y="88" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="111" text-anchor="middle">2. You open the app</text><text class="s" x="188" y="130" text-anchor="middle">maybe something new is there</text><path class="d-ink" d="M188 142 L188 162" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-lup" x="44" y="166" width="288" height="72" rx="10" stroke-width="2"/><text x="188" y="189" text-anchor="middle">3. The feed never ends</text><text class="s" x="188" y="208" text-anchor="middle">infinite scroll and autoplay:</text><text class="s" x="188" y="226" text-anchor="middle">no natural place to stop</text><path class="d-ink" d="M188 238 L188 258" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-panel" x="44" y="262" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="285" text-anchor="middle">4. You finally put it down</text><text class="s" x="188" y="304" text-anchor="middle">likes and badges build up again</text><path class="d-ink" d="M44 289 L18 289 L18 37 L40 37" stroke-width="2" marker-end="url(#t1u5l5a)"/><text class="s" x="188" y="338" text-anchor="middle">…and the loop starts again</text></svg>', alt:"A loop of four steps. A notification arrives (a buzz, banner or red dot). You open the app, hoping something new is there. The feed never ends because of infinite scroll and autoplay, so there is no natural place to stop. You finally put it down while likes and badges build up again. An arrow leads back to the first step.", cap:"The attention loop. Each step is designed, and each is also a place where you can add a stopping point."},
+      "One result many people know is [[doomscrolling]]: scrolling on and on through bad or upsetting news, feeling worse but finding it hard to stop.",
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {ol:[
+        "**iPhone:** open **Settings → Screen Time** and tap **See All App & Website Activity** (some versions name it differently; open the report of your app use).",
+        "**Android:** open **Settings → Digital Wellbeing & parental controls** (on some phones just **Digital Wellbeing**). The circle shows today’s screen time.",
+        "Write down your daily average (or today’s total), your three most-used apps, and how many notifications you got."
+      ]},
+      "**Expected:** a total in hours and minutes, and a list of apps with the time spent in each. If the report is off, turn it on and come back tomorrow. There is no right or wrong number here."
     ]},
     {h:"Dark patterns: designs that trick", body:[
-      "Some designs go further than holding attention. A [[dark-pattern|dark pattern]] (also called a deceptive design pattern) is a design that tricks or pressures you into choices you wouldn’t otherwise make. The US FTC’s 2022 staff report describes them as design practices that trick or manipulate users. It groups them into designs that create false beliefs, hide important information, lead to unwanted charges, and obscure or undermine privacy choices.",
+      "Some designs go further than holding attention. A [[dark-pattern|dark pattern]] (also called a deceptive design) is a design that tricks or pressures you into choices you wouldn’t otherwise make. A 2022 report by the US Federal Trade Commission grouped them into designs that create false beliefs, hide important information, lead to unwanted charges, and make privacy choices confusing.",
       {table:[
         ["Pattern","Example"],
         ["Hard to cancel","Signing up takes one tap; canceling needs a phone call during office hours"],
-        ["Confirmshaming","“No thanks, I don’t like saving money”"],
+        ["Confirmshaming","The “no” button says “No thanks, I don’t like saving money”"],
         ["Nagging","Asking again and again, with “Not now” instead of a real “No”"],
-        ["Pre-checked boxes","Marketing or add-ons already selected for you"],
+        ["Pre-checked boxes","Marketing or extras already selected for you"],
         ["Hidden costs","Fees appear only at the last step of checkout"],
-        ["False urgency","A countdown timer that resets, or “Only 1 left!” that is never true"],
+        ["False urgency","A countdown that restarts, or “Only 1 left!” that is never true"],
         ["Unequal choices","A big bright “Accept all” and a small gray “Manage settings”"]
       ]},
-      "Laws are catching up. In the EU, the **Digital Services Act** (Article 25) says online platforms must not design their interfaces to deceive or manipulate users. It names examples, such as making canceling harder than subscribing and repeatedly asking for a choice already made. Regulators elsewhere, including the FTC, have taken action against such designs too.",
-      {tip:"When a screen makes you feel rushed, guilty or confused, slow down. That feeling is often the design working. Look for the plain option, and take a screenshot if a company makes canceling unreasonably hard: it helps if you need to complain."}
+      "Laws are catching up. In the EU, a law called the **Digital Services Act** (Article 25) says online platforms must not design their screens to deceive or manipulate users. It names examples, such as making canceling harder than signing up, and asking again and again for a choice you already made. Regulators elsewhere, including the FTC, have also acted against such designs.",
+      {tip:"When a screen makes you feel rushed, guilty or confused, slow down. That feeling is often the design working. Look for the plain option. If a company makes canceling unreasonably hard, take a screenshot: it helps if you need to complain."}
     ]},
     {h:"Screen-time tools you already have", body:[
-      "Every major system has built-in tools to see how you use your device and to add limits. The names change from version to version, so if a menu doesn’t match exactly, search the Settings app for “screen time”, “wellbeing” or “focus”.",
+      "Every major system has built-in tools to see how you use your device and to add limits. The names change between versions, so if a menu doesn’t match, search the Settings app for “screen time”, “wellbeing” or “focus”.",
       {table:[
         ["Device","Tool","What it offers"],
-        ["Android","**Digital Wellbeing** (in Settings; often listed as **Digital Wellbeing & parental controls**)","Screen time, times opened and notifications per app; **App timers**; **Bedtime mode** (can turn the screen gray and silence the phone); **Focus mode** to pause chosen apps. Steps vary by phone maker."],
-        ["iPhone, iPad and Mac","**Screen Time** (iPhone: **Settings → Screen Time**; Mac: **System Settings → Screen Time**)","Weekly reports. Daily limits for apps or categories. Scheduled time away from the screen. Apps that are always allowed. Feature names vary by version (for example Downtime and App Limits; iOS 27 introduced Screen Time Schedules and Time Allowances)."],
-        ["Windows 11","**Focus** and **Do not disturb** (**Settings → System**); **Microsoft Family Safety** for families","Timed focus sessions that silence notifications. Family Safety (set up at account.microsoft.com/family) sets screen-time limits and app and website rules for family members."],
-        ["ChromeOS","**Focus** (select the time at the bottom right → **Focus**); **Google Family Link** for children","A focus timer with Do Not Disturb. Family Link manages children’s accounts."]
+        ["Android","**Digital Wellbeing** (often listed as **Digital Wellbeing & parental controls**)","Screen time, times opened and notifications per app; **App timers**; **Bedtime mode** (can turn the screen gray and silence the phone); **Focus mode** to pause chosen apps. Steps vary by phone maker."],
+        ["iPhone, iPad and Mac","**Screen Time** (iPhone: **Settings → Screen Time**; Mac: **System Settings → Screen Time**)","Weekly reports, limits for apps, scheduled time away from the screen, and apps that are always allowed. Names vary by version: many versions call the limits **App Limits** and the quiet time **Downtime**. iOS 27 added **Screen Time Schedules** and **Time Allowances** for children’s accounts."],
+        ["Windows 10 and 11","**Focus** or **Focus assist**, and **Do not disturb**; **Microsoft Family Safety** for families","Quiet times that silence notifications. Family Safety (at account.microsoft.com/family) sets screen-time limits for family members."],
+        ["ChromeOS","**Focus** (select the time at the bottom right, then **Focus**); **Google Family Link** for children","A focus timer with Do Not Disturb. Family Link manages children’s accounts."]
       ]},
-      "The single most useful tool is often the plainest: the per-app **notification settings** on every device. Allow notifications from people and things that need you; switch off the rest, or let them arrive silently."
+      "Often the most useful tool is the plainest: the **notification settings** for each app. Allow notifications from people and things that need you. Switch off the rest, or let them arrive silently.",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Pick one app whose notifications you don’t need, such as a shopping app or a game. Turn its notifications off.",
+      {ol:[
+        "**iPhone:** **Settings → Notifications**, tap the app, and turn off **Allow Notifications**.",
+        "**Android:** **Settings → Notifications → App notifications** (on some phones **Settings → Apps**, then the app, then **Notifications**), and turn the app off."
+      ]},
+      "**Expected:** the app’s switch is off. Over the next day, no banners or sounds come from it, and its red badge stops growing."
     ]},
     {h:"Healthy habits, without the guilt", body:[
-      "There is no single “right” number of hours. A video call with a grandparent, an online course, and an hour of upsetting news aren’t the same, even though they all count as [[screen-time|screen time]]. A more useful question than “how long?” is: **“Did that time leave me better or worse off?”**",
+      "There is no single “right” number of hours. A video call with a grandparent, an online course and an hour of upsetting news all count as [[screen-time|screen time]], but they aren’t the same. A more useful question than “how long?” is: **“Did that time leave me better or worse off?”**",
       {list:[
-        "**Notifications for people, not apps.** Keep messages from people you care about; silence promotions, badges and “you might like” alerts.",
-        "**Add stopping points.** Turn off autoplay where the app allows it; set an app timer as a gentle nudge rather than a punishment.",
-        "**Move the most tempting apps** off your home screen, or into a folder, so opening them is a choice.",
-        "**Make the screen less shiny.** A grayscale (black and white) display, available in Android’s Bedtime mode and in iPhone accessibility settings, can make feeds less appealing for some people.",
-        "**Protect sleep.** Charge your phone away from your bed if you can, and use bedtime or scheduled downtime features.",
+        "**Notifications for people, not apps.** Keep messages from people you care about. Silence promotions, badges and “you might like” alerts.",
+        "**Add stopping points.** Turn off autoplay where the app allows it. Set an app timer as a gentle reminder, not a punishment.",
+        "**Move the most tempting apps** off your home screen or into a folder, so opening them is a choice.",
+        "**Make the screen less bright and shiny.** A **grayscale** (black and white) display, in Android’s Bedtime mode and in iPhone’s accessibility settings, makes feeds less appealing for some people.",
+        "**Protect sleep.** Charge your phone away from your bed if you can, and use bedtime or quiet-time features.",
         "**Decide before you open.** “I’m checking the bus time” is easier to stop after than “just a quick look”."
       ]},
-      {ex:"Oluwaseun’s weekly report shows 5 hours a day, and he feels bad about it. Looking closer: 2 hours were video calls with family abroad and study videos, which he values. 2 hours were short videos late at night, after which he slept badly. He keeps the first, sets a 20-minute app timer and Bedtime mode for the second, and turns off autoplay. No guilt, one change at a time.", label:"Worked example: looking at what, as well as how long"},
-      {tip:"If screen use is tangled up with feeling low, anxious or isolated, that deserves care in its own right. Talking to someone you trust or a health professional is a strong step, not a weak one."}
-    ]},
-    {h:"Harassment, cyberbullying and doxxing", body:[
-      "Online spaces also bring other people, and sometimes people cause harm. Knowing the words helps you name what’s happening and get the right help.",
-      {table:[
-        ["Term","What it is","Example"],
-        ["Online harassment","Repeated or severe unwanted contact meant to intimidate, threaten or upset","Abusive messages from new accounts after each block"],
-        ["[[cyberbullying|Cyberbullying]]","Bullying using phones, messages, games or social media; often among people who know each other","A group chat that mocks one classmate, or an embarrassing edited photo shared at work"],
-        ["[[doxxing|Doxxing]]","Gathering someone’s personal information and publishing it to harm them","Posting a person’s home address and workplace after an online argument"],
-        ["Impersonation","Pretending to be someone online","A fake profile using Mei’s photos, messaging her friends"]
+      {ex:"Oluwaseun’s weekly report shows 5 hours a day, and he feels bad about it. Looking closer: 2 hours are video calls with family abroad and study videos, which he values. 2 hours are short videos late at night, after which he sleeps badly. He keeps the first, sets a 20-minute app timer and Bedtime mode for the second, and turns off autoplay. No guilt, one change at a time.", label:"Worked example: looking at what, as well as how long"},
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      "Choose the one app that most often leaves you feeling worse. Give it one stopping point:",
+      {ol:[
+        "**Android:** **Settings → Digital Wellbeing**, tap the app in the list, then **App timer**, and choose a time such as 20 minutes.",
+        "**iPhone:** **Settings → Screen Time**, then the limits for apps (**App Limits** in many versions). Add a limit for that app. If you can’t find it, search Settings for **limit**.",
+        "Or, inside a video app, open its settings and turn **Autoplay** off."
       ]},
-      "None of this is the target’s fault. It isn’t caused by “posting too much” or “being too sensitive”, and you don’t have to handle it alone.",
-      {fig:'<svg viewBox="0 0 340 422"><defs><marker id="t1u5l5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="8" y="8" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1. In danger? Get help now</text><text class="s" x="170" y="49" text-anchor="middle">call your local emergency number</text><path class="d-ink" d="M170 60 L170 78" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-gold" x="8" y="82" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="104" text-anchor="middle">2. Don’t reply or retaliate</text><text class="s" x="170" y="123" text-anchor="middle">and don’t forward the messages</text><path class="d-ink" d="M170 134 L170 152" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="156" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="178" text-anchor="middle">3. Document it</text><text class="s" x="170" y="197" text-anchor="middle">screenshots, links, usernames, dates</text><path class="d-ink" d="M170 208 L170 226" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="230" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="252" text-anchor="middle">4. Block, mute or restrict</text><text class="s" x="170" y="271" text-anchor="middle">after you’ve saved the evidence</text><path class="d-ink" d="M170 282 L170 300" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="304" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="326" text-anchor="middle">5. Report it</text><text class="s" x="170" y="345" text-anchor="middle">platform; police if threats or stalking</text><path class="d-ink" d="M170 356 L170 374" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-sage" x="8" y="378" width="324" height="36" rx="10" stroke-width="2"/><text x="170" y="401" text-anchor="middle">6. Get support from people you trust</text></svg>', alt:"Six steps for responding to online harassment. First, if you are in danger, call your local emergency number. Second, don’t reply, retaliate or forward the messages. Third, document it with screenshots, links, usernames and dates. Fourth, block, mute or restrict after saving the evidence. Fifth, report it to the platform, and to police if there are threats or stalking. Sixth, get support from people you trust.", cap:"Responding to harassment. Safety comes first; evidence comes before blocking."}
-    ]},
-    {h:"What to do: stay safe, document, block, report, get support", body:[
-      "Official guidance from several countries agrees on the same core steps. The US government’s StopBullying.gov advises you not to respond to or forward cyberbullying messages. It also says to keep evidence, block the person and report to the platform. Contact police when there are threats of violence, stalking, hate crimes or sexual content involving children. Australia’s eSafety Commissioner and Police Scotland give similar advice.",
-      {list:[
-        "**Safety first.** If you’re in immediate danger, or someone has posted your address with threats, contact your local emergency number.",
-        "**Document.** Take screenshots that show the content, the account name and the date; copy the web addresses; note when and where you found each item. Act quickly, because content may be deleted, but only collect evidence when it’s safe for you.",
-        "**Block, mute or restrict.** [[blocking|Blocking]] stops the account contacting you. Muting or restricting hides it without the other person being told, which can feel safer. Do it after saving evidence, as some platforms hide content once you block. You can report before or after blocking; official guides differ on the order.",
-        "**Report.** [[reporting-content|Reporting]] tells the platform the content breaks its rules. Use the report option on the post, message or profile. Workplaces, schools and community groups have their own procedures too.",
-        "**Get support.** Tell someone you trust. Many countries have official online-safety services and helplines; search your government’s website for online abuse support."
-      ]},
-      {h:"If you’ve been doxxed"},
-      "The US Department of Homeland Security’s guidance suggests these steps. Ask the platform to take the content down. Keep evidence. Report threats to police. Reduce what’s exposed: remove your address, birth date and phone number from profiles, and ask people-search sites to remove your data (Lesson 1). Also turn off location sharing and secure your accounts with two-step verification (see {{mfa}}).",
-      {h:"Supporting someone else"},
-      {list:[
-        "Believe them, and ask what would help. Don’t take over.",
-        "Don’t share, like or reply to the harmful content, even to defend them; it spreads it further.",
-        "Offer practical help: collecting screenshots, finding the report button, going with them to talk to a manager, teacher or police.",
-        "Check in again a few days later."
-      ]},
-      {key:"Safety, evidence, block, report, support. And remember: the person causing harm is responsible for it, not the person receiving it."}
+      "**Expected:** the app now shows the limit you chose (Android shows a small timer next to it), or the next video no longer starts by itself.",
+      {tip:"If screen use is tangled up with feeling low, anxious or alone, that deserves care in its own right. Talking to someone you trust, or to a health professional, is a strong step."},
+      {key:"These designs work on everyone. Noticing them isn’t about blaming yourself. It is about putting a few stopping points back in."}
     ]}
    ],
    try:[
-    {id:"t1u5-l5-x1", type:"sort", q:"Sort each feature: does it mainly help you stop and choose, or is it mainly designed to keep you going?", buckets:["Helps you stop and choose","Designed to keep you going"], items:[
+    {id:"t1u5-l5-x1", after:0, type:"sort", q:"Sort each feature: does it mainly help you stop and choose, or is it mainly designed to keep you going?", buckets:["Helps you stop and choose","Designed to keep you going"], items:[
       {t:"The next episode starts automatically after a 5-second countdown", b:1, why:"Autoplay makes carrying on the default; stopping requires action."},
       {t:"An app timer that grays out an app after 30 minutes", b:0, why:"A timer adds a stopping point you chose."},
       {t:"A feed that loads more posts every time you reach the bottom", b:1, why:"Infinite scroll removes the natural end of the page."},
@@ -772,30 +1253,18 @@ ICA.addUnit({
       {t:"A red badge showing 47 unread items", b:1, why:"Badges create a feeling of unfinished business that pulls you back."},
       {t:"A weekly screen-time report", b:0, why:"It gives you information to make your own choices."}
     ]},
-    {id:"t1u5-l5-x2", type:"match", q:"Match each dark pattern to an example.", pairs:[
+    {id:"t1u5-l5-x2", after:1, type:"match", q:"Match each dark pattern to an example.", pairs:[
       ["Confirmshaming","The decline button says “No thanks, I prefer paying full price”","It uses guilt or shame to push you toward the option the company wants."],
-      ["Hard to cancel","Joining takes one click, but leaving needs a phone call in office hours","Making canceling harder than subscribing is named in the EU’s Digital Services Act."],
-      ["Hidden costs","A booking fee appears only on the final payment screen","Important information is delayed until you’ve already invested effort."],
+      ["Hard to cancel","Joining takes one click, but leaving needs a phone call in office hours","Making canceling harder than signing up is named in the EU’s Digital Services Act."],
+      ["Hidden costs","A booking fee appears only on the final payment screen","Important information is held back until you’ve already put in effort."],
       ["Nagging","An app asks for your contacts every day, offering only “Not now”","Repeated requests wear you down; there’s no way to say a final no."],
       ["False urgency","A “sale ends in 10:00” timer that restarts every time you reload","Fake deadlines push you to decide before you’ve thought it through."]
     ]},
-    {id:"t1u5-l5-x3", type:"mcq", q:"After an online argument, someone posts Fatima’s home address and writes that people should “pay her a visit”. What should she do first?", options:[
-      {t:"Treat it as a safety threat: contact police and save evidence", ok:true, why:"An address combined with a threat is a safety issue first. She should contact local police (the emergency number if she feels in immediate danger) and save screenshots with the date and link. Evidence helps police and the platform act."},
-      {t:"Reply publicly to correct the record", why:"Replying can escalate things and draw more attention to the post. Safety and evidence come first."},
-      {t:"Block the account right away, then delete her own profile too", why:"Blocking first can hide the evidence she needs, and the threat to her physical safety still needs addressing."},
-      {t:"Ignore it; online threats are never serious", why:"Threats that include someone’s address must be taken seriously. Official guidance says to report threats of violence to police."}
-    ]},
-    {id:"t1u5-l5-x4", type:"order", q:"Kenji is receiving abusive messages from an account in a gaming community. He is not in physical danger. Put his steps in the order this lesson recommends.", items:[
-      {t:"Don’t reply or forward the messages", why:"Not engaging avoids escalation and keeps the situation calmer."},
-      {t:"Take screenshots showing the messages, the account name and the dates", why:"Save evidence before you block, report or delete anything, because content can disappear."},
-      {t:"Report the account with the platform’s report tool, and block or mute it", why:"With evidence safe, he can report and cut off contact. Official guides differ on which of these comes first, and either works; his screenshots support the report."},
-      {t:"Tell a friend or someone he trusts how it’s affecting him", why:"Support matters, and he doesn’t have to deal with it alone. (He can reach out earlier too; this lesson lists it as the last step of the routine.)"}
-    ]},
-    {id:"t1u5-l5-x5", type:"spot", q:"Ana tries to cancel a streaming subscription. Tap the parts of this screen that are dark patterns.", ask:"dark patterns", parts:[
+    {id:"t1u5-l5-x5", after:1, type:"spot", q:"Ana tries to cancel a streaming subscription. Tap the parts of this screen that are dark patterns.", ask:"dark patterns", parts:[
       "Cancel your plan? ",
       {t:"Your price is locked in until 30 June.", flag:false, why:"Plain, useful information about her current price."},
       " ",
-      {t:"[ Keep my plan ] (large, bright button)", flag:true, why:"Making the option the company wants big and bright, while the other is hard to see, is an unequal-choice pattern."},
+      {t:"[ Keep my plan ] (large, bright button)", flag:true, why:"Making the company’s preferred option big and bright, while the other is hard to see, is an unequal-choice pattern."},
       " ",
       {t:"(small gray link) I don’t care about my favorite shows, cancel anyway", flag:true, why:"Confirmshaming: guilt-laden wording on the option she actually wants."},
       " ",
@@ -803,36 +1272,138 @@ ICA.addUnit({
       " ",
       {t:"To finish canceling, call us Monday–Friday, 9–5.", flag:true, why:"Making canceling harder than signing up online is a classic dark pattern, named in the EU’s Digital Services Act."}
     ]},
-    {id:"t1u5-l5-x6", type:"mcq", q:"Priya wants her Android phone to turn gray and go quiet at 11 pm so she stops scrolling in bed. Which built-in feature fits best?", options:[
+    {id:"t1u5-l5-x6", after:2, type:"mcq", q:"Priya wants her Android phone to turn gray and go quiet at 11 pm so she stops scrolling in bed. Which built-in feature fits best?", options:[
       {t:"Bedtime mode in Digital Wellbeing", ok:true, why:"Bedtime mode runs on a schedule and can turn the screen gray and silence the phone."},
       {t:"Incognito mode in Chrome", why:"Incognito only stops the browser keeping history from a session; it doesn’t change the screen or silence anything."},
       {t:"Google Play Protect", why:"Play Protect scans for harmful apps; it’s a security tool, not a wellbeing one."},
       {t:"Deleting her advertising ID", why:"That affects ad personalization, not her screen or notifications at night."}
     ]},
-    {id:"t1u5-l5-x7", type:"mcq", q:"Sione’s friend says she’s being mocked in a group chat. What’s the most helpful first response?", options:[
-      {t:"Listen, believe her, and ask what would help", ok:true, why:"Support starts with believing her and letting her lead. Offering practical help to save evidence and use the report tools comes next."},
-      {t:"Post in the chat defending her loudly", why:"Well meant, but replying can escalate things and spread the content further. Ask her first."},
-      {t:"Tell her to leave the internet for good", why:"That punishes the person being harmed. She can choose to step back, but it shouldn’t be the price of safety."},
-      {t:"Forward the messages to everyone so people see what’s happening", why:"Sharing the content spreads the harm further. Evidence should be saved, not circulated."}
-    ]},
-      {id:"t1u5-l5-x8", type:"explain", q:"Explain to a friend why it is so hard to stop scrolling some apps, why that isn’t a personal failing, and one change that helps.", hint:"How do many free apps make money? What do infinite scroll and autoplay take away?", model:"Many free apps earn money from advertising, and advertising earns more the longer people look, so teams test designs that hold attention. Infinite scroll means the page never ends, so there is no natural place to stop. Autoplay starts the next video, so carrying on takes no action. Notifications and red dots pull you back in, and likes work like a slot machine’s unpredictable rewards. These designs work on everyone, so it isn’t about willpower: the fix is to put stopping points back, such as turning off autoplay or most notifications.", points:["Links the design to advertising and time spent", "Explains at least one design, such as infinite scroll or autoplay", "Says the designs work on everyone, so it isn’t a personal failing", "Suggests adding a stopping point, such as turning off autoplay or notifications"]}
+    {id:"t1u5-l5-x8", after:3, type:"explain", q:"Explain to a friend why it is so hard to stop scrolling some apps, why that isn’t a personal failing, and one change that helps.", hint:"How do many free apps make money? What do infinite scroll and autoplay take away?", model:"Many free apps earn money from advertising, and advertising earns more the longer people look, so teams test designs that hold attention. Infinite scroll means the page never ends, so there is no natural place to stop. Autoplay starts the next video, so carrying on takes no action. Notifications and red dots pull you back in, and likes work like a slot machine’s random rewards. These designs work on everyone, so it isn’t about willpower. The fix is to put stopping points back, such as turning off autoplay or most notifications.", points:["Links the design to advertising and time spent", "Explains at least one design, such as infinite scroll or autoplay", "Says the designs work on everyone, so it isn’t a personal failing", "Suggests adding a stopping point, such as turning off autoplay or notifications"]}
    ],
-   apply:{intro:"Look at how your devices pull at your attention, and get ready in case you ever need to deal with harassment. Be kind to yourself: this is a check, not a judgment.", tasks:[
-     {t:"Look at your screen-time report", how:{
-       win:["These steps are for Windows 11. Windows doesn’t show a detailed personal screen-time report. Use **Settings → System → Focus** to try a focus session, and **Settings → System → Notifications** to review which apps can interrupt you.","For family members, Microsoft Family Safety (account.microsoft.com/family) shows activity and sets limits."],
-       mac:["**System Settings → Screen Time → App & Website Activity** (turn it on if needed) shows time per app.","Note one app you value and one you’d like to use less."],
-       chromeos:["Select the time at the bottom right, then **Focus**, and try a 25-minute session.","Review notifications in **Settings → Apps → Notifications** (wording varies by version)."],
-       phone:["iPhone: **Settings → Screen Time**. Look at the week’s total, most-used apps and notifications.","Android: **Settings → Digital Wellbeing** (often **Digital Wellbeing & parental controls**; names vary by phone maker). Look at screen time, times opened and notifications."]
-     }},
-     {t:"Make one small change", how:["Pick the single app that most often leaves you feeling worse.","Do one thing: turn off its notifications, set an app timer, turn off autoplay in its settings, or move it off your home screen.","Check in after a week: did it help?"]},
-     {t:"Find your platforms’ safety tools", how:["In two apps you use most for messaging or social media, find how to **block**, **mute** (or restrict) and **report** an account. Usually it’s in the menu (⋮ or …) on a profile or message.","Search your government’s website for its official online safety or online abuse service, and note its name.","Practice taking a screenshot on your phone and your computer, so you could save evidence quickly if ever needed."]}
-   ], proof:"You know your weekly screen-time pattern, and you don’t judge it. You have made one small change. You know where the block, mute and report tools are in your two most-used apps, and where to get official help."},
+   apply:{intro:"Give your changes a week, then look again. Be kind to yourself: this is a check, not a judgment.", tasks:[
+     {t:"Compare two weeks (works on a phone, about 10 minutes, one week later)", how:{
+       phone:["One week after Your turn 1, open your screen-time report again (**Settings → Screen Time** on iPhone, **Digital Wellbeing** on Android).","Compare the time in the app you limited, and the number of notifications, with what you wrote down before.","Decide: keep the change, adjust it, or try a different one."],
+       win:["These steps are for Windows 10 and 11. Windows doesn’t show a detailed personal screen-time report. Open **Settings → System → Notifications** and turn off notifications for apps that don’t need them.","Windows 11: try a session in **Settings → System → Focus**. Windows 10: set quiet hours in **Settings → System → Focus assist**."],
+       mac:["Open **System Settings → Screen Time → App & Website Activity** (turn it on if needed) to see time per app.","Note one app you value and one you’d like to use less, and add a limit if you want."],
+       chromeos:["Select the time at the bottom right, then **Focus**, and try a 25-minute session.","Review notifications in **Settings → Apps → Notifications** (wording varies by version)."]
+     }, write:"Before and after: time in the app you limited, and how you feel about the change"}
+   ], proof:"You know your screen-time pattern without judging it, one app no longer sends notifications, and one app has a stopping point you chose."},
    read:[
-     {book:"wss", where:"Background reading: Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Posting on Social Media”", note:"Suggests questions to ask yourself before posting. Neither course textbook covers digital wellbeing or harassment in depth; use the official guidance linked in the Codex entries."}
+     {book:"wss", where:"Background reading: Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Posting on Social Media”"}
+   ]
+  },
+  /* ===================== LESSON 11 · Safety with other people ===================== */
+  {id:"t1u5-l11", title:"Safety with other people", minutes:70,
+   hook:{q:"Someone keeps sending you abusive messages. What should you do before you block them?", options:["Reply once to tell them to stop","Save evidence: screenshots that show the messages, the account name and the date","Delete the messages so you don’t have to see them","Forward them to friends so they know what’s happening"], answer:1, reveal:"**Save evidence first.** On some apps, blocking hides the messages, and reports to a platform or the police are much stronger with screenshots, links and dates. This lesson covers the steps that official guidance agrees on, what to do if someone posts your personal details or threatens to share intimate images, and how to support someone else."},
+   goals:[
+     "Name online harassment, cyberbullying, doxxing and impersonation",
+     "Respond in a safe order: safety, evidence, block, report, support",
+     "Reduce what strangers can find about you, including people-search listings",
+     "Respond to image-based abuse and sextortion, and support someone else"
+   ],
+   learn:[
+    {h:"When other people cause harm", body:[
+      {lead:"Online spaces bring other people, and sometimes people cause harm. Knowing the words helps you name what is happening and get the right help."},
+      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
+      {table:[
+        ["Term","What it is","Example"],
+        ["Online harassment","Repeated or serious unwanted contact meant to frighten, threaten or upset","Abusive messages from new accounts after each block"],
+        ["[[cyberbullying|Cyberbullying]]","Bullying through phones, messages, games or social media, often among people who know each other","A group chat that mocks one classmate, or an embarrassing edited photo shared at work"],
+        ["[[doxxing|Doxxing]]","Finding someone’s personal details and publishing them to harm them","Posting a person’s home address and workplace after an online argument"],
+        ["Impersonation","Pretending to be someone else online","A fake profile using Mei’s photos, sending messages to her friends"]
+      ]},
+      "None of this is the target’s fault. It isn’t caused by “posting too much” or “being too sensitive”, and you don’t have to deal with it alone.",
+      {key:"The person causing harm is responsible for it, not the person receiving it."}
+    ]},
+    {h:"What to do: safety, evidence, block, report, support", body:[
+      "Official guidance from several countries agrees on the same core steps. The US government’s StopBullying.gov says not to reply to or forward cyberbullying messages, to keep evidence, to block the person, and to report to the platform. It says to contact the police when there are threats of violence, stalking or hate crimes. Australia’s eSafety Commissioner gives similar advice.",
+      {fig:'<svg viewBox="0 0 340 422"><defs><marker id="t1u5l5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="8" y="8" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1. In danger? Get help now</text><text class="s" x="170" y="49" text-anchor="middle">call your local emergency number</text><path class="d-ink" d="M170 60 L170 78" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-gold" x="8" y="82" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="104" text-anchor="middle">2. Don’t reply or retaliate</text><text class="s" x="170" y="123" text-anchor="middle">and don’t forward the messages</text><path class="d-ink" d="M170 134 L170 152" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="156" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="178" text-anchor="middle">3. Save evidence</text><text class="s" x="170" y="197" text-anchor="middle">screenshots, links, usernames, dates</text><path class="d-ink" d="M170 208 L170 226" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="230" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="252" text-anchor="middle">4. Block, mute or restrict</text><text class="s" x="170" y="271" text-anchor="middle">after you’ve saved the evidence</text><path class="d-ink" d="M170 282 L170 300" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-lup" x="8" y="304" width="324" height="52" rx="10" stroke-width="2"/><text x="170" y="326" text-anchor="middle">5. Report it</text><text class="s" x="170" y="345" text-anchor="middle">platform; police if threats or stalking</text><path class="d-ink" d="M170 356 L170 374" stroke-width="2" marker-end="url(#t1u5l5b)"/><rect class="d-sage" x="8" y="378" width="324" height="36" rx="10" stroke-width="2"/><text x="170" y="401" text-anchor="middle">6. Get support from people you trust</text></svg>', alt:"Six steps for responding to online harassment. First, if you are in danger, call your local emergency number. Second, don’t reply, retaliate or forward the messages. Third, save evidence: screenshots, links, usernames and dates. Fourth, block, mute or restrict after saving the evidence. Fifth, report it to the platform, and to police if there are threats or stalking. Sixth, get support from people you trust.", cap:"Responding to harassment. Safety comes first; evidence comes before blocking."},
+      {list:[
+        "**Safety first.** If you are in immediate danger, or someone has posted your address with threats, contact your local emergency number.",
+        "**Save evidence.** Take screenshots that show the content, the account name and the date. Copy the web addresses. Note when and where you found each item. Act quickly, because content may be deleted, but only collect evidence when it is safe for you.",
+        "**Block, mute or restrict.** [[blocking|Blocking]] stops the account contacting you. **Muting** or **restricting** hides it without the other person being told, which can feel safer. Do it after saving evidence, because some apps hide content once you block.",
+        "**Report.** [[reporting-content|Reporting]] tells the platform that content breaks its rules. Use the report option on the post, message or profile. Workplaces, schools and clubs have their own procedures too.",
+        "**Get support.** Tell someone you trust. Many countries have official online-safety services and helplines; search your government’s website for online abuse support."
+      ]},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "In the app you use most for messages or social media, find the safety tools without using them. Open any profile or chat (a friend’s is fine) and tap its menu (⋮ or …).",
+      "**Expected:** options such as **Block**, **Report**, and often **Mute** or **Restrict**. Write down where they are, so you can find them quickly when you are upset.",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Practice a screenshot that would work as evidence. Open one ordinary chat message and take a screenshot (most Android phones: **Power + Volume down**; iPhone with Face ID: **side button + Volume up**; iPhone with a Home button: **side button + Home button**). Then open the screenshot.",
+      "**Expected:** the picture shows three things: the **words**, the sender’s **name**, and the **date or time**. If the date isn’t visible, scroll so that it is, and take the screenshot again."
+    ]},
+    {h:"If someone posts your details", body:[
+      "The US Department of Homeland Security’s guidance on doxxing suggests these steps. Ask the platform to take the content down. Keep evidence. Report threats to the police. Then reduce what is exposed: remove your address, birth date and phone number from your profiles, turn off location sharing you don’t need (Lesson 5), and secure your accounts with two-step verification (see {{mfa}}).",
+      {h:"Asking a people-search site to remove you"},
+      "Lesson 1 showed that people-search sites list addresses taken from public records. Most let you ask for removal for free:",
+      {ol:[
+        "Find your listing on the site and copy its web address.",
+        "Look at the bottom of the site for a link such as **Opt out**, **Remove my information** or **Do not sell my info**.",
+        "Fill in the form with the listing’s address. Use an email address you check, and confirm the email the site sends.",
+        "Check again in a few months, because listings can come back when records change."
+      ]},
+      {warn:"Don’t pay a site to remove a listing that it published itself, and don’t send more ID than the listing already shows. Some “removal services” are useful, but check what they cover and what they cost first."},
+      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      "See your public profile the way a stranger does. Open a **private window** (Lesson 3), go to your profile on one social site, and look at it while signed out.",
+      "**Expected:** you see only what you made public. If your phone number, birth date, workplace or town is visible, sign in normally and hide it, then check again in the private window. If the site shows only a sign-in page, look for a preview option in its privacy settings (for example **View as** on Facebook), or ask someone who doesn’t follow you to look."
+    ]},
+    {h:"Image-based abuse and sextortion", body:[
+      "**Image-based abuse** means sharing intimate images of someone without their consent, or threatening to. **Sextortion** is blackmail with such images: “pay me, or I’ll send this to your friends”. Sometimes the images are fake or edited. These are crimes in many countries, and the person targeted is never to blame.",
+      "Official advice agrees on the steps. The US Federal Trade Commission and Australia’s eSafety Commissioner both say:",
+      {list:[
+        "**Don’t pay**, and don’t send more images. Paying usually leads to more demands.",
+        "**Stop contact.** Block the person. Don’t delete your own accounts, because you may lose evidence.",
+        "**Keep evidence** of every message, demand and threat, and anything you know about the person.",
+        "**Report** to the platform and to the police. Tell someone you trust."
+      ]},
+      "Help exists. In the US, a 2025 law (the Take It Down Act) requires online platforms to remove intimate images within 48 hours of the person’s request, and the FTC says to report a platform that doesn’t. Young people under 18 in the US can get help from the National Center for Missing & Exploited Children. In Australia, eSafety takes reports directly. Elsewhere, search your government’s website for online abuse help.",
+      {warn:"Be careful with companies that offer to remove images for a fee. The FTC warns that some use pressure and false promises. Check them out first, and use the free official routes."}
+    ]},
+    {h:"Supporting someone else", body:[
+      {list:[
+        "Believe them, and ask what would help. Don’t take over.",
+        "Don’t share, like or reply to the harmful content, even to defend them. That spreads it further.",
+        "Offer practical help: taking screenshots, finding the report button, going with them to talk to a manager, a teacher or the police.",
+        "Check in again a few days later."
+      ]},
+      {key:"Safety, evidence, block, report, support. And remember: the person causing harm is responsible for it, not the person receiving it."}
+    ]}
+   ],
+   try:[
+    {id:"t1u5-l5-x3", after:1, type:"mcq", q:"After an online argument, someone posts Fatima’s home address and writes that people should “pay her a visit”. What should she do first?", options:[
+      {t:"Treat it as a safety threat: contact police and save evidence", ok:true, why:"An address together with a threat is a safety issue first. She should contact local police (the emergency number if she feels in immediate danger) and save screenshots with the date and link. Evidence helps police and the platform act."},
+      {t:"Reply publicly to correct the record", why:"Replying can make things worse and draw more attention to the post. Safety and evidence come first."},
+      {t:"Block the account right away, then delete her own profile too", why:"Blocking first can hide the evidence she needs, and the threat to her physical safety still needs dealing with."},
+      {t:"Ignore it; online threats are never serious", why:"Threats that include someone’s address must be taken seriously. Official guidance says to report threats of violence to police."}
+    ]},
+    {id:"t1u5-l5-x4", after:1, type:"order", q:"Kenji is receiving abusive messages from an account in a gaming community. He is not in physical danger. Put his steps in the order this lesson recommends.", items:[
+      {t:"Don’t reply or forward the messages", why:"Not replying avoids making things worse and keeps the situation calmer."},
+      {t:"Take screenshots showing the messages, the account name and the dates", why:"Save evidence before you block, report or delete anything, because content can disappear."},
+      {t:"Report the account with the platform’s report tool, and block or mute it", why:"With evidence safe, he can report and cut off contact. Official guides differ on which of these comes first, and either works; his screenshots support the report."},
+      {t:"Tell a friend or someone he trusts how it’s affecting him", why:"Support matters, and he doesn’t have to deal with it alone. (He can reach out earlier too; this lesson lists it as the last step of the routine.)"}
+    ]},
+    {id:"t1u5-l11-x1", after:3, type:"mcq", q:"Someone Dmitri met online says they will send an intimate photo of him to his family unless he pays $500 today. What should he do?", options:[
+      {t:"Not pay, stop contact, keep the messages, and report to the platform and the police", ok:true, why:"Right. Official advice says paying usually leads to more demands. Blocking stops contact, the saved messages are evidence, and reports start the removal and the investigation."},
+      {t:"Pay quickly, because then the photo will be deleted", why:"There is no way to make sure it is deleted, and paying usually leads to more demands."},
+      {t:"Delete all his social media accounts at once", why:"That may lose evidence. eSafety suggests pausing (deactivating) accounts if needed, not deleting them."},
+      {t:"Reply and argue, so the person knows he isn’t scared", why:"Replying keeps contact open and gives the person more chances to pressure him."}
+    ]},
+    {id:"t1u5-l5-x7", after:4, type:"mcq", q:"Sione’s friend says she’s being mocked in a group chat. What’s the most helpful first response?", options:[
+      {t:"Listen, believe her, and ask what would help", ok:true, why:"Support starts with believing her and letting her lead. Offering practical help to save evidence and use the report tools comes next."},
+      {t:"Post in the chat defending her loudly", why:"Well meant, but replying can make things worse and spread the content further. Ask her first."},
+      {t:"Tell her to leave the internet for good", why:"That punishes the person being harmed. She can choose to step back, but it shouldn’t be the price of safety."},
+      {t:"Forward the messages to everyone so people see what’s happening", why:"Sharing the content spreads the harm further. Evidence should be saved, not passed around."}
+    ]}
+   ],
+   apply:{intro:"Prepare now, while things are calm, so you know where to go if you or a friend ever need help.", tasks:[
+     {t:"Make a short safety note (works on a phone, about 15 minutes)", how:["Search your government’s website for its official online safety or online abuse service. Note its name and how to contact it.","Note your local emergency number and, if there is one, a domestic abuse helpline.","Add where the block, mute and report tools are in your two most-used apps (from Your turn 1).","Name one person you would ask for help, and tell them you’d do the same for them."], write:"Your safety note: the official service, emergency number, where the tools are, and your trusted person"}
+   ], proof:"You know where the block, mute and report tools are, you can take a screenshot that works as evidence, your public profile shows only what you chose, and you have a short safety note."},
+   read:[
+     {book:"wss", where:"Background reading: Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Posting on Social Media”"}
    ]
   }
   ],
-  checkpoint:["t1u5-q03","t1u5-q07","t1u5-q11","t1u5-q15","t1u5-q18","t1u5-q21","t1u5-q25","t1u5-q29","t1u5-q33","t1u5-q36","t1u5-q40","t1u5-q44"],
+  checkpoint:["t1u5-q07","t1u5-q05","t1u5-q03","t1u5-q11","t1u5-q17","t1u5-q15","t1u5-q21","t1u5-q25","t1u5-q29","t1u5-q33","t1u5-q40","t1u5-q44"],
   cpBank:[
     {id:"t1u5-cp01", lesson:"t1u5-l1", level:1, q:"A grocery app notices that Wen buys diapers every week and labels her “likely a parent of a baby”. She never told the app this. What kind of data is that label?", options:[
       {t:"Provided data", why:"Provided data is what you type or upload yourself. Wen never told the app she has a baby."},
@@ -840,7 +1411,7 @@ ICA.addUnit({
       {t:"Observed data", why:"Her weekly purchases are observed data. The label is a guess worked out from them, which makes it inferred."},
       {t:"Public-domain data", why:"Public domain is a copyright idea about works anyone may reuse. It has nothing to do with this label."}
     ]},
-    {id:"t1u5-cp02", lesson:"t1u5-l4", level:1, q:"A photo is licensed **CC BY-ND 4.0**. Kai wants to crop it, add text and share the result as a poster. Which part of the license stops him?", options:[
+    {id:"t1u5-cp02", lesson:"t1u5-l10", level:1, q:"A photo is licensed **CC BY-ND 4.0**. Kai wants to crop it, add text and share the result as a poster. Which part of the license stops him?", options:[
       {t:"BY", why:"BY means he must credit the creator. It doesn’t stop adaptations on its own."},
       {t:"SA", why:"This license has no SA. ShareAlike would allow adaptations under the same terms."},
       {t:"NC", why:"This license has no NC. NonCommercial limits commercial use, not changes."},
@@ -852,7 +1423,7 @@ ICA.addUnit({
       {t:"False urgency", ok:true, why:"A countdown that simply starts again shows the time limit was never real. It is there to rush you into paying."},
       {t:"Confirmshaming", why:"Confirmshaming words the “no” option to make you feel guilty. Here the pressure comes from a fake time limit."}
     ]},
-    {id:"t1u5-cp04", lesson:"t1u5-l2", level:2, q:"Lerato plans a surprise trip on the family’s shared laptop, in a private window. She downloads the booking PDF, then closes the window. What will her husband be able to find?", options:[
+    {id:"t1u5-cp04", lesson:"t1u5-l7", level:2, q:"Lerato plans a surprise trip on the family’s shared laptop, in a private window. She downloads the booking PDF, then closes the window. What will her husband be able to find?", options:[
       {t:"Nothing at all; private windows remove every trace", why:"Private browsing forgets history, cookies and site data from the session. Files you download stay on the device."},
       {t:"Her full browsing history, because private windows still save it", why:"A private window doesn’t keep the history of that session after you close it."},
       {t:"The booking PDF, but not the history from that window", ok:true, why:"Private browsing protects against other people using the same device, but downloaded files are kept. She should move or delete the PDF."},
@@ -864,7 +1435,7 @@ ICA.addUnit({
       {t:"The right to object", why:"Objecting asks the site to stop some uses. First she wants to find out what it holds."},
       {t:"The right to erasure", why:"Erasure asks for deletion in certain cases. Kerstin first wants to see what the site holds."}
     ]},
-    {id:"t1u5-cp06", lesson:"t1u5-l1", level:2, q:"Esi opens a marketing email from a clothing shop but doesn’t click anything. An hour later the shop emails again: “Still thinking about it?” How did the shop most likely know she opened the first email?", options:[
+    {id:"t1u5-cp06", lesson:"t1u5-l6", level:2, q:"Esi opens a marketing email from a clothing shop but doesn’t click anything. An hour later the shop emails again: “Still thinking about it?” How did the shop most likely know she opened the first email?", options:[
       {t:"Her email provider sold the shop a list of opened emails", why:"The shop doesn’t need anyone’s help. Its own email can report back when it is opened."},
       {t:"A hidden tracking pixel in the email loaded when she opened it", ok:true, why:"A tracking pixel is a tiny, usually invisible image. When it loads, it tells its owner the email was opened, on which device and when."},
       {t:"Device fingerprinting read her inbox", why:"Fingerprinting combines details a browser reveals to recognize a device. It can’t read your inbox."},
@@ -882,7 +1453,7 @@ ICA.addUnit({
       {t:"Delete his phone’s advertising ID", why:"That changes how ads are personalized. It doesn’t stop apps sending notifications."},
       {t:"Use private browsing for all of his online shopping", why:"Private browsing affects what the device keeps after a session. It doesn’t stop app notifications."}
     ]},
-    {id:"t1u5-cp09", lesson:"t1u5-l2", level:3, q:"Adwoa blocks third-party cookies and opens a private window. Then she signs in to her account on a shopping site and browses for an hour. Can the shop link what she viewed to her?", options:[
+    {id:"t1u5-cp09", lesson:"t1u5-l7", level:3, q:"Adwoa blocks third-party cookies and opens a private window. Then she signs in to her account on a shopping site and browses for an hour. Can the shop link what she viewed to her?", options:[
       {t:"No, because private browsing hides her from websites", why:"Private browsing only stops her device keeping the session. Websites still see what she does."},
       {t:"No, because blocking third-party cookies stops all tracking", why:"Blocking third-party cookies closes one door. Signing in still tells the site exactly who she is."},
       {t:"Only if she buys something", why:"Once she is signed in, the shop can record what she views on its own site, whether she buys or not."},
@@ -894,13 +1465,13 @@ ICA.addUnit({
       {t:"It’s fine, because the pharmacy needs her address to deliver anyway", why:"Delivery can rely on the contract with her. Marketing is a separate purpose and needs its own freely given consent."},
       {t:"It’s fine if the rule is written in the privacy policy", why:"Hiding a condition in a policy doesn’t make consent informed or freely given. Simply using a service isn’t valid consent to marketing."}
     ]},
-    {id:"t1u5-cp11", lesson:"t1u5-l4", level:3, q:"An infographic is licensed **CC BY-NC-ND 4.0**. Which use does the license allow?", options:[
+    {id:"t1u5-cp11", lesson:"t1u5-l10", level:3, q:"An infographic is licensed **CC BY-NC-ND 4.0**. Which use does the license allow?", options:[
       {t:"Printing unchanged copies, with credit, for a free workshop", ok:true, why:"BY is met by the credit, NC by the free workshop, and ND by leaving it unchanged. All conditions are followed."},
       {t:"Translating it and sharing the translation free of charge online", why:"A translation is an adaptation. ND means adapted versions may not be shared."},
       {t:"Using it unchanged in a paid ad for a business", why:"An ad is commercial use, which NC doesn’t allow without the creator’s permission."},
       {t:"Sharing it unchanged on a free website without any credit", why:"Every CC license includes BY, so credit is required. Use TASL: title, author, source and license."}
     ]},
-    {id:"t1u5-cp12", lesson:"t1u5-l5", level:3, q:"After an online argument, someone posts Hiro’s home address. He is safe now, has saved evidence and reported the post. Where did his address probably come from, and what should he do next?", options:[
+    {id:"t1u5-cp12", lesson:"t1u5-l11", level:3, q:"After an online argument, someone posts Hiro’s home address. He is safe now, has saved evidence and reported the post. Where did his address probably come from, and what should he do next?", options:[
       {t:"From his browser cookies; he should clear them every day", why:"Cookies don’t publish home addresses. Addresses are often found on people-search sites built from public records."},
       {t:"From his phone’s Wi-Fi; he should change his router password", why:"Nothing suggests his network was involved. Data brokers and public profiles are the likely sources."},
       {t:"From a people-search site; he should ask it to remove his data", ok:true, why:"Data brokers sell addresses gathered from public records. Removal requests (and taking his address off his own profiles) reduce what’s exposed, and may need repeating."},
@@ -1119,7 +1690,7 @@ ICA.addUnit({
       {table:[
         ["Does","Doesn’t"],
         ["Forget history, cookies and site data from the session","Hide you from websites, including sign-ins"],
-        ["Start without saved sign-ins","Hide you from the network owner or internet provider"],
+        ["Start signed out of your accounts","Hide you from the network owner or internet provider"],
         ["Block third-party cookies by default (Chrome Incognito)","Stop fingerprinting"],
         ["Keep a borrowed or shared computer clean","Delete downloads or bookmarks, which are kept"]
       ]},
@@ -1350,7 +1921,7 @@ ICA.addUnit({
       {list:[
         "**Title** of the work",
         "**Author**, named the way they ask",
-        "**Source**: a link to where the work lives",
+        "**Source**: a link to the work’s own page",
         "**License**: its exact name and version, linked"
       ]},
       {ex:"“Creative Commons 10th Birthday Celebration San Francisco” by Timothy Vollmer is licensed under CC BY 4.0", label:"Ideal (with links on the title and license)"},
@@ -1368,7 +1939,7 @@ ICA.addUnit({
         ["CC0 or public domain","Not legally required, but credit the creator and source if you can"]
       ]},
       "Place the credit near the work or in a clear credits section. For videos, use the description or end credits. Keep a working list of TASL details as you collect images; it’s far easier than reconstructing them later.",
-      "The source is the page where the work lives, not the search engine where you found it.",
+      "The source is the work’s own page, not the search engine where you found it.",
       "Example for a slide deck: on the final slide, list each image as “Slide 3: ‘Harbor at dawn’ by Mei Lin, from the photo’s page address, CC BY 4.0.”",
       "Example for a cropped image: “‘Harbor at dawn’ by Mei Lin, cropped from original, is licensed under CC BY 4.0.”",
       "For printed work, a short web address or the words “licensed under CC BY 4.0” with the license’s web address is enough to let readers find both."
@@ -1404,7 +1975,7 @@ ICA.addUnit({
       {table:[
         ["Device","Where","Highlights"],
         ["Android","Settings → Digital Wellbeing (often “Digital Wellbeing & parental controls”)","Usage overview (screen time, times opened, notifications), App timers that reset at midnight, Bedtime mode (grayscale, silence), Focus mode with schedules and breaks"],
-        ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (iOS 27 introduced Time Allowances and Screen Time Schedules)"],
+        ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (many versions call them App Limits and Downtime; iOS 27 added Screen Time Schedules and Time Allowances for children’s accounts)"],
         ["Mac","System Settings → Screen Time","App & Website Activity, limits, schedules"],
         ["Windows 11","Settings → System → Focus; Notifications","Focus timer that silences notifications; Family Safety at account.microsoft.com/family"],
         ["ChromeOS","Select the time → Focus","Timer plus Do Not Disturb; Family Link for child accounts"]
@@ -1418,8 +1989,8 @@ ICA.addUnit({
       "App timers and limits are deliberately soft: you can usually ignore or extend them. That’s a feature for adults, since the goal is a pause for a decision, not a lock. For children, parent-managed versions (Family Link, Apple Family Sharing and Screen Time, Microsoft Family Safety) add PINs and approvals.",
       "Data from screen-time reports stays on the device or within the platform account, but think about shared family accounts: reports can reveal what someone used and when.",
       "Notification channels on Android and notification summaries on iPhone let you keep important alerts while batching others. Focus or Do Not Disturb modes can allow named people through.",
-      {tip:"Greyscale display is available in Android Bedtime mode and in iPhone accessibility settings (color filters). Many people find it reduces the pull of feeds."},
-      "Version differences are large: Apple reorganized Screen Time in iOS 27, and Android makers (Samsung, Xiaomi and others) ship their own variants. Describe the goal (limit an app, schedule quiet time), then find that version’s menu.",
+      {tip:"Grayscale display is available in Android Bedtime mode and in iPhone accessibility settings (color filters). Many people find it reduces the pull of feeds."},
+      "Version differences are large: Apple added new Screen Time features for children’s accounts in iOS 27, and Android makers (Samsung, Xiaomi and others) ship their own variants. Describe the goal (limit an app, schedule quiet time), then find that version’s menu.",
       "Focus modes on Apple devices and Android can automatically switch on by time, place or app, and can filter which notifications break through.",
       "Wellbeing data is personal too: think about who else uses a shared device or family account before turning on detailed reporting."
      ]
@@ -1547,6 +2118,9 @@ ICA.addUnit({
    {id:"cyberbullying", term:"Cyberbullying", def:"Bullying using phones, messages, games or social media, such as repeated mocking, threats or sharing embarrassing content.", codex:"online-harassment"},
    {id:"doxxing", term:"Doxxing", def:"Gathering someone’s personal information, such as their address or workplace, and publishing it to harm or intimidate them. Also spelled doxing.", codex:"online-harassment"},
    {id:"blocking", term:"Blocking", def:"A platform feature that stops an account contacting you or seeing your content. Save evidence first, as blocking can hide messages.", codex:"online-harassment"},
+   {id:"profiling", term:"Profiling", def:"Building a profile of a person from their data to predict what they like or do, for example choosing ads from someone’s browsing history.", codex:"data-protection-laws"},
+   {id:"data-protection-authority", term:"Data-protection authority", def:"The public office that enforces a country’s data-protection law. It explains your rights and takes complaints when an organization ignores them.", codex:"data-protection-laws"},
+   {id:"data-protection-officer", term:"Data Protection Officer (DPO)", def:"The person in an organization who handles data-protection questions and requests. The privacy policy usually gives their contact details.", codex:"data-access-request"},
    {id:"reporting-content", term:"Reporting", def:"Telling a platform that a post, message or account breaks its rules, using its report option, so it can review and remove it.", codex:"online-harassment"}
   ],
   bank:[
@@ -1557,17 +2131,17 @@ ICA.addUnit({
      {t:"Your profile photo on a social network", why:"You uploaded it on purpose: active footprint."},
      {t:"A comment you posted on a video", why:"A deliberate post is active footprint."}
    ]},
-   {id:"t1u5-q02", lesson:"t1u5-l1", level:1, q:"What makes a cookie “third-party”?", options:[
+   {id:"t1u5-q02", lesson:"t1u5-l6", level:1, q:"What makes a cookie “third-party”?", options:[
      {t:"It’s set by a company other than the site you’re visiting", ok:true, why:"Its code is embedded in the page, but it isn’t the site in the address bar. That’s why one company can recognize you across many sites."},
      {t:"It’s the third cookie a site sets", why:"The name refers to who sets it, not how many there are."},
      {t:"It’s stored on a third device", why:"Cookies are stored in the browser on your device; “third-party” refers to the company setting it."},
      {t:"It’s always a piece of malicious software hidden in a web page", why:"Third-party cookies are mostly used for advertising and analytics. They are a privacy concern, not malware."}
    ]},
-   {id:"t1u5-q03", lesson:"t1u5-l1", level:2, q:"As of late 2026, what does Chrome do with third-party cookies by default in a normal (non-Incognito) window?", options:[
-     {t:"Allows them, unless you choose to block them in Settings", ok:true, why:"Google decided to keep them in Chrome, with a user setting; Incognito blocks them by default."},
+   {id:"t1u5-q03", lesson:"t1u5-l7", level:2, q:"As of late 2026, what does Chrome do with third-party cookies by default in a normal (non-Incognito) window?", options:[
+     {t:"Allows them, unless you block them in Settings", ok:true, why:"Chrome allows them in normal windows, with a setting to block them. Incognito windows block them by default."},
      {t:"Blocks them, like Safari", why:"Safari blocks them by default; Chrome doesn’t in normal windows."},
-     {t:"Deletes them every hour", why:"There’s no such default behavior."},
-     {t:"Replaced them with Privacy Sandbox, which was then made compulsory", why:"Google retired most Privacy Sandbox technologies in October 2025."}
+     {t:"Asks you on every site whether to allow them", why:"Chrome doesn’t ask site by site. The choice is one setting, in Privacy and security."},
+     {t:"Deletes them every time you close a tab", why:"Cookies stay until they expire or you clear them, whichever tab set them."}
    ]},
    {id:"t1u5-q04", lesson:"t1u5-l1", level:1, q:"What is a data broker?", options:[
      {t:"A company that collects data about people and sells it", ok:true, why:"It gathers information from many sources and sells or shares it. The FTC describes brokers compiling data from other brokers, social media and public records."},
@@ -1575,13 +2149,13 @@ ICA.addUnit({
      {t:"A government office that protects your data", why:"That would be a data-protection authority, not a broker."},
      {t:"A cable or device that connects your router to the internet", why:"That’s hardware; a data broker is a business."}
    ]},
-   {id:"t1u5-q05", lesson:"t1u5-l1", level:3, q:"Tomás clears his cookies daily and uses a browser that blocks third-party cookies, yet an ad company still seems to recognize his laptop. Which explanation fits best?", options:[
-     {t:"Device fingerprinting, which needs no stored cookies", ok:true, why:"It identifies the device from details the browser reveals, without storing anything. So it survives cookie clearing and cookie blocking."},
-     {t:"His cookies weren’t really cleared", why:"Possible in theory, but the scenario says he clears them and blocks third-party cookies. Fingerprinting explains it without assuming a mistake."},
-     {t:"His screen brightness gives him away", why:"Brightness isn’t a practical tracking signal; the combination of browser and device details is."},
-     {t:"Tracking only works with cookies, so it must be coincidence", why:"Tracking has several techniques besides cookies."}
+   {id:"t1u5-q05", lesson:"t1u5-l6", level:3, q:"Tomás blocks third-party cookies and clears his cookies every evening. Yet a shopping site greets him with “Recommended for you, Tomás”, based on what he viewed last week. What explains it best?", options:[
+     {t:"He signs in to the site, so it links his visits to his account", ok:true, why:"Signing in tells the site exactly who he is, on any device, whatever happens to his cookies."},
+     {t:"A third-party cookie from last week", why:"He blocks third-party cookies and clears all cookies every evening, so last week’s cookies are gone."},
+     {t:"Device fingerprinting by an ad network", why:"Fingerprinting can recognize a device, but it can’t tell the site his name. His account can."},
+     {t:"The site worked out his name from his IP address", why:"An IP address gives a rough area, not a person’s name."}
    ]},
-   {id:"t1u5-q06", lesson:"t1u5-l1", level:2, q:"Which example is contextual rather than behavioral advertising?", options:[
+   {id:"t1u5-q06", lesson:"t1u5-l6", level:2, q:"Which example is contextual rather than behavioral advertising?", options:[
      {t:"An ad for hiking boots on an article about mountain trails", ok:true, why:"The ad matches the page content, not a profile of the reader."},
      {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"That uses your history: behavioral."},
      {t:"An ad based on a guess that you’re a new parent", why:"An inference from your profile: behavioral."},
@@ -1593,11 +2167,11 @@ ICA.addUnit({
      {t:"It’s random; ads are never targeted", why:"Behavioral targeting uses exactly this kind of pattern."},
      {t:"Her phone’s camera recognized her", why:"The more ordinary explanation is inference from her browsing and shopping."}
    ]},
-   {id:"t1u5-q08", lesson:"t1u5-l1", level:2, q:"According to the FTC, why might you need to repeat opt-out requests to people-search sites?", options:[
-     {t:"Your details can reappear, for example when public records change", ok:true, why:"The FTC advises checking from time to time and opting out again when new information appears."},
-     {t:"Opt-outs only last 24 hours by law", why:"There’s no such rule; the issue is new data being added."},
-     {t:"Opting out deletes government records", why:"The FTC notes opting out doesn’t remove records from government websites."},
-     {t:"Sites must charge a fee each time", why:"Most offer free opt-outs."}
+   {id:"t1u5-q08", lesson:"t1u5-l1", level:2, q:"Ana asked a people-search site to remove her listing last year. Now her listing is back. What is the most likely reason?", options:[
+     {t:"New or updated public records added her details again", ok:true, why:"Brokers keep collecting from public records and other brokers, so listings can come back. That is why you should check again every few months."},
+     {t:"Opt-outs legally expire after one year in every country", why:"There’s no such general rule. The listing came back because new data arrived."},
+     {t:"Her request only removed the listing from search engines", why:"She asked the site itself, and the site removed it. The new listing was built from new records."},
+     {t:"Data brokers can’t remove listings, so it was never really gone", why:"Most people-search sites do remove listings on request. Hers was rebuilt from new data."}
    ]},
    {id:"t1u5-q09", lesson:"t1u5-l1", level:3, q:"Priya’s free running app publicly shares her route maps. Why is this a particular privacy risk?", options:[
      {t:"Her routes reveal roughly where she lives and when she’s out", ok:true, why:"Routes that start and end at the same place point to her home. Location patterns reveal home, routine and times away: useful to stalkers and burglars."},
@@ -1607,22 +2181,22 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t1u5-q10", lesson:"t1u5-l2", level:1, q:"Where do you start Google’s Privacy Checkup?", options:[
-     {t:"myaccount.google.com, in the Data & privacy section", ok:true, why:"Privacy Checkup is reached from your Google Account’s Data & privacy section."},
-     {t:"In the Windows Control Panel", why:"Windows settings don’t control your Google Account."},
-     {t:"In your home router’s admin settings page, under Privacy", why:"Routers have nothing to do with Google Account privacy."},
-     {t:"Only by phoning Google", why:"It’s a self-service tool in your account."}
+     {t:"myaccount.google.com, in the Data & privacy section", ok:true, why:"Privacy Checkup is part of your Google Account, under Data & privacy."},
+     {t:"In Chrome’s Settings, under Privacy and security", why:"Those are settings for the browser on one device. Privacy Checkup reviews your Google Account itself."},
+     {t:"In the Play Store app’s settings", why:"The Play Store’s settings are about apps and downloads, not your account’s saved activity."},
+     {t:"At myadcenter.google.com", why:"My Ad Center covers ads only. Privacy Checkup covers saved activity, ads and what others can see."}
    ]},
-   {id:"t1u5-q11", lesson:"t1u5-l2", level:2, q:"What does private browsing (such as Chrome’s Incognito) actually protect against?", options:[
+   {id:"t1u5-q11", lesson:"t1u5-l7", level:2, q:"What does private browsing (such as Chrome’s Incognito) actually protect against?", options:[
      {t:"Others on the same device seeing that session’s history", ok:true, why:"It forgets your history and cookies from that session on the device. It doesn’t hide you from sites or networks."},
      {t:"Websites recording your visit", why:"Websites still see your requests in private mode."},
      {t:"Your employer’s or school’s network seeing your activity", why:"Google says organizations that manage the network can still see activity."},
      {t:"Malware on the computer", why:"Private browsing has no effect on malware or keyloggers."}
    ]},
-   {id:"t1u5-q12", lesson:"t1u5-l2", level:2, q:"On an iPhone, how can you send a photo without its GPS location?", options:[
-     {t:"In the Share sheet, tap Options and turn off Location", ok:true, why:"The shared copy then shows “Location Not Included”."},
-     {t:"Turn on Airplane Mode before sharing so GPS is switched off", why:"Airplane mode doesn’t change the location stored in the photo file."},
+   {id:"t1u5-q12", lesson:"t1u5-l8", level:2, q:"On an iPhone, how can you send a photo without its GPS location?", options:[
+     {t:"In the Share sheet, tap Options and turn off Location", ok:true, why:"This removes the GPS position from the copy you send. The picture itself is unchanged."},
+     {t:"Turn on Airplane Mode before sharing so GPS is switched off", why:"Airplane Mode doesn’t change the location already stored in the photo file."},
      {t:"Crop the photo", why:"Cropping changes the picture, not the hidden GPS metadata."},
-     {t:"Lower the screen brightness", why:"Brightness has nothing to do with photo metadata."}
+     {t:"Send it by email instead of a chat app", why:"Email sends the original file, with its location, unless you turn location off."}
    ]},
    {id:"t1u5-q13", lesson:"t1u5-l2", level:1, q:"What does turning off “Allow Apps to Request to Track” on an iPhone do?", options:[
      {t:"Apps that ask to track you across other apps are told no", ok:true, why:"App Tracking Transparency makes apps ask permission before they track you across other companies’ apps and websites. With this setting off, those requests are refused automatically."},
@@ -1630,19 +2204,19 @@ ICA.addUnit({
      {t:"It deletes all the data your apps have collected about you", why:"It doesn’t delete data; it controls cross-app tracking permission."},
      {t:"It blocks all ads", why:"Ads still appear; they just can’t use cross-app tracking."}
    ]},
-   {id:"t1u5-q14", lesson:"t1u5-l2", level:2, q:"Which location setting suits a weather app best?", options:[
-     {t:"While using the app, with approximate location", ok:true, why:"A forecast needs your area, only when you open the app."},
-     {t:"Always, with precise location", why:"That allows constant, exact tracking the app doesn’t need."},
-     {t:"Always, with approximate location", why:"Background access isn’t needed for a forecast."},
-     {t:"Share location with all contacts", why:"That’s a people-sharing feature, unrelated to the app’s needs."}
+   {id:"t1u5-q14", lesson:"t1u5-l8", level:2, q:"Lucía uses a navigation app for turn-by-turn directions when she drives. Which location setting fits it best?", options:[
+     {t:"While using the app, with precise location", ok:true, why:"Directions need her exact position, and only while she is using the app to navigate."},
+     {t:"Never", why:"The app couldn’t give directions without knowing where she is."},
+     {t:"While using the app, with approximate location", why:"A general area of a few kilometers can’t tell which turn she is at."},
+     {t:"Always, with precise location", why:"She needs it only while she is navigating. “Always” lets the app record her movements all day."}
    ]},
-   {id:"t1u5-q15", lesson:"t1u5-l2", level:3, q:"Ana posts a photo of her child’s first school day, with location turned off when sharing. The photo shows the school’s name on the gate. What’s the remaining risk?", options:[
+   {id:"t1u5-q15", lesson:"t1u5-l8", level:3, q:"Ana posts a photo of her child’s first school day, with location turned off when sharing. The photo shows the school’s name on the gate. What’s the remaining risk?", options:[
      {t:"The school’s name still shows where her child goes", ok:true, why:"The background reveals the location, so strangers could still find the school. Visual clues can reveal as much as GPS. Check backgrounds before posting."},
      {t:"None: removing GPS removes all location information", why:"GPS is only one clue; signs, uniforms and landmarks are others."},
      {t:"The photo’s file size reveals the school", why:"File size reveals nothing about place."},
      {t:"Turning off location also hides the picture", why:"The picture itself is unchanged; only GPS metadata is removed."}
    ]},
-   {id:"t1u5-q16", lesson:"t1u5-l2", level:1, q:"Which Apple feature can immediately stop sharing your information with all people and apps?", options:[
+   {id:"t1u5-q16", lesson:"t1u5-l8", level:1, q:"Which Apple feature can immediately stop sharing your information with all people and apps?", options:[
      {t:"Safety Check’s Emergency Reset", ok:true, why:"Emergency Reset is an immediate, universal reset of sharing and access."},
      {t:"App Store Data safety", why:"Data safety is Google Play’s label, and it doesn’t change any sharing."},
      {t:"Private Browsing in Safari", why:"Private browsing only affects one browser session."},
@@ -1654,7 +2228,7 @@ ICA.addUnit({
      {t:"All her Google search and activity history is deleted", why:"Deleting data is done separately, in activity controls."},
      {t:"Her account is closed", why:"Ad settings don’t close accounts."}
    ]},
-   {id:"t1u5-q18", lesson:"t1u5-l2", level:3, q:"Hana suspects her ex-partner, who once knew her passwords, can still see her location. What’s the most careful approach?", options:[
+   {id:"t1u5-q18", lesson:"t1u5-l8", level:3, q:"Hana suspects her ex-partner, who once knew her passwords, can still see her location. What’s the most careful approach?", options:[
      {t:"Check who she shares with, and plan with a support service", ok:true, why:"Checking sharing, for example with Safety Check on an iPhone, is the right step. But the other person may notice changes, so safety planning with a support service matters."},
      {t:"Do nothing; location sharing always stops when a relationship ends", why:"Shared accounts and family-sharing features can continue indefinitely."},
      {t:"Post publicly that she’s changing all her settings", why:"That could alert the person and increase risk."},
@@ -1667,23 +2241,23 @@ ICA.addUnit({
      {t:"The right to restrict processing", why:"Restriction pauses use; it doesn’t give you a copy."},
      {t:"The right to object", why:"Objection asks them to stop some uses."}
    ]},
-   {id:"t1u5-q20", lesson:"t1u5-l3", level:1, q:"How long does an organization normally have to answer a GDPR access request?", options:[
-     {t:"One month, with a possible extension", ok:true, why:"Article 12(3) sets one month, extendable by two further months for complex requests, with the extension explained within the first month."},
-     {t:"One year", why:"Far longer than the GDPR allows."},
-     {t:"24 hours", why:"The law requires no undue delay and at most one month, not 24 hours."},
-     {t:"There’s no deadline, as long as it replies eventually", why:"There is: one month as a rule."}
+   {id:"t1u5-q20", lesson:"t1u5-l9", level:1, q:"How long does an organization normally have to answer a GDPR access request?", options:[
+     {t:"One month, with a possible extension of two more months", ok:true, why:"Article 12(3) sets one month, extendable by two further months for complex requests, with the extension explained within the first month."},
+     {t:"Two weeks, with no extension", why:"The GDPR gives one month, and allows an extension for complex requests."},
+     {t:"Three months in every case", why:"Three months is the longest possible time, only for complex requests. The normal deadline is one month."},
+     {t:"As long as it needs, if it replies eventually", why:"There is a deadline: one month as a rule."}
    ]},
    {id:"t1u5-q21", lesson:"t1u5-l3", level:2, q:"A sign-up form has a marketing box that is already checked. Under the GDPR, is that valid consent?", options:[
-     {t:"No: a pre-checked box isn’t a clear action", ok:true, why:"Valid consent must be unambiguous, given by a clear affirmative action by the person."},
-     {t:"Yes, as long as the user doesn’t uncheck it", why:"Silence or inactivity isn’t valid consent."},
-     {t:"Yes, as long as the box is green", why:"Color has nothing to do with validity."},
-     {t:"Only if the company is based inside the EU", why:"The GDPR can apply to non-EU companies too, and a pre-checked box isn’t valid either way."}
+     {t:"No: a pre-checked box isn’t a clear action", ok:true, why:"Valid consent must be unambiguous: a clear action by the person."},
+     {t:"Yes, as long as the user doesn’t uncheck it", why:"Doing nothing isn’t valid consent."},
+     {t:"Yes, if the privacy policy explains the marketing", why:"Explaining it doesn’t turn a box someone else checked into a clear action by the person."},
+     {t:"Only if the company is based inside the EU", why:"The GDPR can apply to companies outside the EU too, and a pre-checked box isn’t valid either way."}
    ]},
-   {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"Which is NOT one of the GDPR’s six lawful bases for using personal data?", options:[
-     {t:"The company’s wish to keep data forever “just in case”", ok:true, why:"That isn’t a lawful basis, and it conflicts with the storage-limitation principle."},
-     {t:"Consent", why:"Consent is one of the six."},
-     {t:"Legal obligation", why:"Legal obligation is one of the six (for example, tax records)."},
-     {t:"Legitimate interests", why:"Legitimate interests is one of the six, balanced against your interests."}
+   {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"A furniture shop keeps Kenji’s address so it can deliver the sofa he bought. Which lawful basis is that?", options:[
+     {t:"Contract", ok:true, why:"The shop needs his address to do what it agreed with him: deliver the sofa."},
+     {t:"Consent", why:"He didn’t need to tick a box for this. Delivering what he bought is part of the contract."},
+     {t:"Vital interests", why:"Vital interests means protecting someone’s life, as in a medical emergency."},
+     {t:"Public task", why:"Public task is for public offices doing their official work, not a shop’s delivery."}
    ]},
    {id:"t1u5-q23", lesson:"t1u5-l3", level:3, q:"Kenji objects to a shop using his data for direct marketing. The shop says it has a “legitimate interest” in marketing and will continue. Under the GDPR, who is right?", options:[
      {t:"Kenji: objections to direct marketing must always be respected", ok:true, why:"Article 21(3) says once you object to direct marketing, the data must no longer be used for it."},
@@ -1691,13 +2265,13 @@ ICA.addUnit({
      {t:"Neither; objections only apply to government bodies", why:"The right to object applies to companies too."},
      {t:"The shop, if it sends fewer emails", why:"Reducing marketing isn’t enough; it must stop for that purpose."}
    ]},
-   {id:"t1u5-q24", lesson:"t1u5-l3", level:2, q:"When skimming a privacy policy, which search word is most useful for finding out whether your data is sold?", options:[
+   {id:"t1u5-q24", lesson:"t1u5-l9", level:2, q:"When skimming a privacy policy, which search word is most useful for finding out whether your data is sold?", options:[
      {t:"sell", ok:true, why:"Searching for “sell” (and “share”) finds the sections on selling or sharing data."},
-     {t:"welcome", why:"Unlikely to lead to anything about data sales."},
-     {t:"font", why:"Unrelated to data practices."},
-     {t:"login", why:"Login sections cover account access, not data sales."}
+     {t:"consent", why:"Consent sections explain what you agree to, but selling is usually described under selling or sharing."},
+     {t:"cookies", why:"Cookie sections describe trackers on the site, not whether the company sells your data."},
+     {t:"security", why:"Security sections say how data is protected, not who it is sold to."}
    ]},
-   {id:"t1u5-q25", lesson:"t1u5-l3", level:3, q:"Fatima receives an email offering to “recover all your data from Facebook” for a fee, asking for her password and ID. What should she do?", options:[
+   {id:"t1u5-q25", lesson:"t1u5-l9", level:3, q:"Fatima receives an email offering to “recover all your data from Facebook” for a fee, asking for her password and ID. What should she do?", options:[
      {t:"Ignore it and use Meta’s own free download tool", ok:true, why:"Meta’s Download your information tool is free. You never need to pay a third party or give your password to use your own rights."},
      {t:"Pay the fee, since data requests always cost money", why:"Using your rights is normally free, and self-service downloads are free."},
      {t:"Send her password but not her ID", why:"Sharing her password gives control of her account to a likely scammer."},
@@ -1709,7 +2283,7 @@ ICA.addUnit({
      {t:"A shop sends a copy of a customer’s data", why:"That’s the right of access, not erasure."},
      {t:"A company corrects a wrong address", why:"That’s rectification."}
    ]},
-   {id:"t1u5-q27", lesson:"t1u5-l3", level:3, q:"Oluwaseun’s access request is ignored for two months with no extension notice. What’s the appropriate next step under the GDPR?", options:[
+   {id:"t1u5-q27", lesson:"t1u5-l9", level:3, q:"Oluwaseun’s access request is ignored for two months with no extension notice. What’s the appropriate next step under the GDPR?", options:[
      {t:"Complain to his national data protection authority", ok:true, why:"The one-month deadline passed without an extension; the regulator is the route for complaints."},
      {t:"Send the same request again every day until it answers", why:"That isn’t necessary and may be treated as excessive; escalation to the regulator is the proper route."},
      {t:"Assume he has no rights", why:"He does; the organization failed to meet its deadline."},
@@ -1728,29 +2302,29 @@ ICA.addUnit({
      {t:"Giving credit makes any use fair", why:"Credit doesn’t by itself make a use fair."},
      {t:"Fair use applies identically in every country", why:"It’s a US doctrine; other countries have fair dealing or listed exceptions."}
    ]},
-   {id:"t1u5-q30", lesson:"t1u5-l4", level:1, q:"What does the “NC” element in a Creative Commons license mean?", options:[
+   {id:"t1u5-q30", lesson:"t1u5-l10", level:1, q:"What does the “NC” element in a Creative Commons license mean?", options:[
      {t:"Non-commercial use only", ok:true, why:"NC limits use to purposes not primarily intended for commercial advantage or money."},
      {t:"No credit needed", why:"Every CC license requires credit (BY)."},
      {t:"No changes allowed", why:"That’s ND (NoDerivatives)."},
      {t:"New copies must use the same license", why:"That’s SA (ShareAlike)."}
    ]},
-   {id:"t1u5-q31", lesson:"t1u5-l4", level:1, q:"What does TASL stand for in attribution?", options:[
+   {id:"t1u5-q31", lesson:"t1u5-l10", level:1, q:"What does TASL stand for in attribution?", options:[
      {t:"Title, Author, Source, License", ok:true, why:"Creative Commons’ recommended parts of an attribution."},
      {t:"Text, Audio, Software, Link", why:"These aren’t the parts of an attribution."},
      {t:"Title, Address, Signature, Logo", why:"An attribution doesn’t need an address, signature or logo."},
      {t:"Time, Author, Size, Location", why:"Size and time aren’t attribution elements."}
    ]},
-   {id:"t1u5-q32", lesson:"t1u5-l4", level:2, q:"Which attribution is the most complete?", options:[
+   {id:"t1u5-q32", lesson:"t1u5-l10", level:2, q:"Which attribution is the most complete?", options:[
      {t:"“Harbor at dawn” by Mei Lin is licensed under CC BY 4.0 (title linked to the photo’s page, license linked)", ok:true, why:"It includes title, author, source link and license with version."},
      {t:"Photo: Creative Commons", why:"Creative Commons is an organization, not a license, and nothing else is given."},
      {t:"Image from Google", why:"A search engine isn’t the source, and author and license are missing."},
      {t:"Photo by Mei Lin", why:"Author only; no source or license."}
    ]},
-   {id:"t1u5-q33", lesson:"t1u5-l4", level:3, q:"Sione wants to print and sell posters using a CC BY-NC-SA photo. What does the license allow?", options:[
-     {t:"Not selling: NC rules out commercial use", ok:true, why:"Selling posters is commercial, which NC doesn’t allow, so he’d need the photographer’s separate permission."},
-     {t:"Selling, as long as he credits the photographer", why:"Credit doesn’t override NC."},
-     {t:"Selling, if he shares his poster design under the same license", why:"SA is about adaptations; it doesn’t remove the NC condition."},
-     {t:"Selling, if he prints fewer than 100", why:"The license has no quantity exception."}
+   {id:"t1u5-q33", lesson:"t1u5-l10", level:3, q:"A charity wants to use a CC BY-NC photo on posters for its paid-ticket fundraising dinner. What is the safest plan?", options:[
+     {t:"Ask the photographer for permission, or choose a CC BY or CC0 photo", ok:true, why:"Selling tickets to raise money may count as commercial, which NC doesn’t allow. Asking, or picking a license without NC, removes the doubt."},
+     {t:"Use it: charities are always non-commercial", why:"NC is about the purpose of the use, not the kind of organization. A paid event can be commercial."},
+     {t:"Use it, as long as the poster credits the photographer", why:"Credit is required, but it doesn’t override the NC condition."},
+     {t:"Use it, if they change the photo slightly", why:"Changing it makes a new version, which is still limited by NC."}
    ]},
    {id:"t1u5-q34", lesson:"t1u5-l4", level:2, q:"Which work is in the public domain in practically every country?", options:[
      {t:"A play by an author who died more than 300 years ago", ok:true, why:"Copyright terms based on the author’s life have long expired for such works."},
@@ -1758,13 +2332,13 @@ ICA.addUnit({
      {t:"A friend’s blog post from last week", why:"Protected automatically."},
      {t:"A song by a living musician", why:"Protected during the musician’s life and long after."}
    ]},
-   {id:"t1u5-q35", lesson:"t1u5-l4", level:2, q:"What does CC0 do?", options:[
+   {id:"t1u5-q35", lesson:"t1u5-l10", level:2, q:"What does CC0 do?", options:[
      {t:"Lets a creator give up their rights as far as the law allows", ok:true, why:"The work becomes as close to the public domain as the law allows. CC0 is a waiver, with a fallback license where a waiver isn’t effective."},
      {t:"Means the work costs zero but can’t be changed", why:"CC0 imposes no conditions, including on changes."},
      {t:"Means “credit zero times”, but for non-commercial use only", why:"CC0 has no NC condition."},
      {t:"Is the strictest CC license", why:"It’s the most permissive option."}
    ]},
-   {id:"t1u5-q36", lesson:"t1u5-l4", level:3, q:"Lucía translates a CC BY-SA 4.0 article into Spanish for a community website. What must she do?", options:[
+   {id:"t1u5-q36", lesson:"t1u5-l10", level:3, q:"Lucía translates a CC BY-SA 4.0 article into Spanish for a community website. What must she do?", options:[
      {t:"Credit it, say it’s a translation, and share it under BY-SA", ok:true, why:"Credit the original (TASL) and note that it’s a translation. A translation is an adaptation, so SA requires CC BY-SA or a compatible license."},
      {t:"Nothing; translations are new works with no conditions attached", why:"Translations are adaptations of the original and inherit its conditions."},
      {t:"She can’t translate it, because SA forbids changes", why:"SA allows changes; ND is the condition that forbids sharing adaptations."},
@@ -1772,22 +2346,22 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 5 ---- */
    {id:"t1u5-q37", lesson:"t1u5-l5", level:1, q:"Why does infinite scroll make it hard to stop?", options:[
-     {t:"It removes the natural end of the page", ok:true, why:"There’s no stopping point: new content keeps loading, so stopping always needs a deliberate decision."},
-     {t:"It makes the phone heavier", why:"It’s a design feature, not hardware."},
-     {t:"It only works at night", why:"It works at any time."},
-     {t:"It turns off notifications so nothing interrupts you", why:"Unrelated: notifications are a different design technique."}
+     {t:"It removes the natural end of the page", ok:true, why:"New content keeps loading, so there is no stopping point. Stopping always needs a decision."},
+     {t:"The posts are chosen to match your interests", why:"That makes posts appealing, but the reason it is hard to stop is that the page never ends."},
+     {t:"It hides the phone’s clock while you scroll", why:"Infinite scroll doesn’t hide the clock. It removes the end of the page."},
+     {t:"It turns off notifications so nothing interrupts you", why:"Notifications are a different design. Infinite scroll is about the page never ending."}
    ]},
-   {id:"t1u5-q38", lesson:"t1u5-l5", level:1, q:"Which is an example of a dark pattern?", options:[
+   {id:"t1u5-q38", lesson:"t1u5-l5", level:2, q:"Which of these is a dark pattern?", options:[
      {t:"A decline button saying “No, I don’t care about my health”", ok:true, why:"That’s confirmshaming: using guilt to push a choice."},
-     {t:"Two equally sized buttons, one saying “Accept” and one “Reject”", why:"Equal, clear choices are the opposite of a dark pattern."},
-     {t:"A clear price shown at the start of checkout", why:"Showing full prices early is honest design."},
-     {t:"A cancel button in account settings", why:"Easy cancellation is good practice."}
+     {t:"A reminder email three days before a free trial ends", why:"An honest reminder helps you decide. It doesn’t trick you."},
+     {t:"A “Sale ends Sunday” banner for a sale that really ends on Sunday", why:"A real deadline isn’t false urgency. False urgency is a deadline that isn’t true."},
+     {t:"An app asking once for notifications, with Allow and Don’t Allow", why:"One clear question with a real “no” isn’t nagging."}
    ]},
-   {id:"t1u5-q39", lesson:"t1u5-l5", level:2, q:"What does Article 25 of the EU’s Digital Services Act say about online platforms’ interfaces?", options:[
-     {t:"They must not be designed to deceive or manipulate users", ok:true, why:"It names examples such as making canceling harder than subscribing."},
-     {t:"They must show at least ten ads per page", why:"No such rule exists."},
-     {t:"They must use infinite scroll", why:"Nothing requires that."},
-     {t:"They must be available only in English", why:"Unrelated to Article 25."}
+   {id:"t1u5-q39", lesson:"t1u5-l5", level:2, q:"In the EU, what does the Digital Services Act say about how online platforms design their screens?", options:[
+     {t:"They must not be designed to deceive or manipulate users", ok:true, why:"Article 25 names examples such as making canceling harder than subscribing."},
+     {t:"They may use any design, as long as the price is shown", why:"The law forbids deceptive designs even when prices are shown."},
+     {t:"They must let users turn off all ads for free", why:"That isn’t what this rule says. It is about deceptive and manipulative designs."},
+     {t:"The rules apply only to shopping sites, not social media", why:"The rule covers online platforms, which include social media."}
    ]},
    {id:"t1u5-q40", lesson:"t1u5-l5", level:2, q:"On an Android phone, which built-in tool sets a daily limit for one app?", options:[
      {t:"App timers in Digital Wellbeing", ok:true, why:"App timers set a daily limit per app, resetting at midnight."},
@@ -1801,29 +2375,155 @@ ICA.addUnit({
      {t:"Ignore the report forever", why:"The report is useful information when used without judgment."},
      {t:"Assume he has no self-control", why:"These designs work on everyone; blame doesn’t help."}
    ]},
-   {id:"t1u5-q42", lesson:"t1u5-l5", level:1, q:"What is doxxing?", options:[
+   {id:"t1u5-q42", lesson:"t1u5-l11", level:1, q:"What is doxxing?", options:[
      {t:"Publishing someone’s personal information to harm them", ok:true, why:"Collecting someone’s personal information and publishing it to harm them fits the US DHS definition."},
      {t:"Sending someone a large folder of documents by email at once", why:"The word sounds like “docs”, but it means exposing personal information maliciously."},
      {t:"Blocking an account", why:"Blocking is a protective tool."},
      {t:"Backing up your files", why:"Backing up is a protective habit, not a form of harassment."}
    ]},
-   {id:"t1u5-q43", lesson:"t1u5-l5", level:2, q:"Why should you save evidence before blocking someone who is harassing you?", options:[
+   {id:"t1u5-q43", lesson:"t1u5-l11", level:2, q:"Why should you save evidence before blocking someone who is harassing you?", options:[
      {t:"Blocking can hide the messages you need for a report", ok:true, why:"Evidence is needed for reports to platforms or police. Official guidance stresses keeping screenshots, links and dates."},
      {t:"Blocking is illegal without evidence", why:"You can block anyone at any time; the point is preserving evidence."},
      {t:"The platform deletes your own account if you block someone first", why:"Blocking doesn’t delete your account."},
      {t:"Evidence isn’t needed at all", why:"Evidence makes reports far more effective."}
    ]},
-   {id:"t1u5-q44", lesson:"t1u5-l5", level:3, q:"A post shares Kenji’s home address with a message encouraging people to “visit”. According to official guidance, when should he involve the police?", options:[
-     {t:"Now: report it to the police as well as the platform", ok:true, why:"Threats to physical safety should go to the police, alongside reporting to the platform. StopBullying.gov and DHS guidance say threats of violence should go to law enforcement."},
-     {t:"Only after the post gets 1,000 likes", why:"There’s no popularity threshold for a threat."},
-     {t:"Never, because online posts aren’t matters for the police", why:"Threats and stalking online can be crimes."},
-     {t:"Only if he replies first", why:"Replying isn’t a requirement, and it may escalate things."}
+   {id:"t1u5-q44", lesson:"t1u5-l11", level:2, q:"Which of these does official guidance say to report to the police, as well as to the platform?", options:[
+     {t:"A message saying “I know where you live and I’m coming tonight”", ok:true, why:"A threat of violence is a matter for the police. StopBullying.gov and DHS guidance both say so."},
+     {t:"Strangers leaving rude comments on a public post", why:"Report and block them on the platform. Rude comments alone usually aren’t a police matter."},
+     {t:"A friend posting an unflattering photo of you", why:"Ask your friend to remove it, or report it to the platform if needed."},
+     {t:"Spam messages selling sunglasses", why:"Report them as spam and block the account."}
    ]},
-   {id:"t1u5-q45", lesson:"t1u5-l5", level:2, q:"A friend is being mocked in a group chat. Which action helps without making things worse?", options:[
-     {t:"Ask what would help, and offer help with evidence", ok:true, why:"Letting them lead, plus practical help saving screenshots and reporting, is supportive."},
-     {t:"Share the messages widely to show how bad they are", why:"That spreads the harmful content further."},
-     {t:"Reply angrily in the chat", why:"Retaliation can escalate the situation."},
-     {t:"Tell them it’s their fault for being online", why:"The person causing harm is responsible, not the target."}
+   {id:"t1u5-q45", lesson:"t1u5-l11", level:2, q:"Ana’s friend is being harassed and asks Ana to help with evidence. Which is the best help?", options:[
+     {t:"Help her take screenshots that show the messages, the account name and the dates, and keep them safe", ok:true, why:"Good evidence shows what was said, by whom and when. Keeping it safe lets her report it."},
+     {t:"Reply to the harasser from Ana’s own account to warn them", why:"Replying can make things worse. Saving evidence and reporting work better."},
+     {t:"Share the messages in a group so more people can report them", why:"Sharing spreads the harm further. Evidence should be saved, not passed around."},
+     {t:"Delete the messages so her friend doesn’t have to see them again", why:"Deleting loses the evidence she needs for a report."}
+   ]},
+   {id:"t1u5-q46", lesson:"t1u5-l1", level:2, q:"Hiro still has an account on a forum he last used in 2015. Why does closing it help his privacy?", options:[
+     {t:"The forum still holds his details, which could leak if it is hacked", ok:true, why:"Old accounts keep his name, email and password. Closing them makes his footprint smaller."},
+     {t:"Closing it removes his name from search engines at once", why:"Search results can take time to update, and copies may exist elsewhere."},
+     {t:"Closing it deletes every copy of what he posted, everywhere", why:"Posts may already have been copied or archived elsewhere."},
+     {t:"Forums sell old accounts after five years by law", why:"There’s no such law. The risk is that the details are still stored."}
+   ]},
+   {id:"t1u5-q47", lesson:"t1u5-l6", level:2, q:"Esi wants shops to stop learning when she opens their marketing emails. Which setting helps most?", options:[
+     {t:"Make her email app ask before showing images from outside the email", ok:true, why:"Tracking pixels report back only when the image loads. If images don’t load, the pixel can’t report."},
+     {t:"Block third-party cookies in her browser", why:"The pixel loads in her email app, so a browser cookie setting doesn’t stop it."},
+     {t:"Delete her phone’s advertising ID", why:"That stops apps linking ad activity. It doesn’t stop an image in an email loading."},
+     {t:"Read her email in a private window", why:"The image still loads in a private window, and the shop still learns that the email was opened."}
+   ]},
+   {id:"t1u5-q48", lesson:"t1u5-l6", level:1, q:"A script sets a cookie with `max-age=0`. What happens to that cookie?", options:[
+     {t:"The browser deletes it straight away", ok:true, why:"`max-age` is how many seconds to keep the cookie. Zero means remove it now."},
+     {t:"The browser keeps it forever", why:"Zero seconds means the opposite: the browser removes it now."},
+     {t:"It is kept until the phone restarts", why:"The browser removes it at once, without waiting for a restart."},
+     {t:"It is sent to every website you visit", why:"Cookies go back only to the site that set them. And this one is deleted at once."}
+   ]},
+   {id:"t1u5-q49", lesson:"t1u5-l6", level:1, q:"Which job is a typical use of a first-party cookie?", options:[
+     {t:"Keeping you signed in on the site you are using", ok:true, why:"First-party cookies belong to the site in the address bar and do jobs like sign-ins and carts."},
+     {t:"Letting an ad network recognize you on thousands of sites", why:"That is what a third-party cookie does."},
+     {t:"Reading your screen size and language", why:"That is fingerprinting, done by a script. It stores nothing."},
+     {t:"Reporting that you opened a marketing email", why:"That is a tracking pixel."}
+   ]},
+   {id:"t1u5-q50", lesson:"t1u5-l7", level:2, q:"Kenji taps **Reject all** on a cookie banner. What happens to the cookies the site needs to work, such as his cart?", options:[
+     {t:"They are still used, so the site keeps working", ok:true, why:"Reject all refuses the optional cookies. Strictly necessary cookies stay."},
+     {t:"They are all deleted, so his cart stops working", why:"Necessary cookies aren’t part of the choice. The cart keeps working."},
+     {t:"The site closes his account", why:"Refusing optional cookies doesn’t affect his account."},
+     {t:"Nothing changes, because Reject all only hides the banner", why:"It records his choice, and the site should then not set optional cookies."}
+   ]},
+   {id:"t1u5-q51", lesson:"t1u5-l7", level:1, q:"Which browser blocks third-party cookies by default, with a setting called Prevent cross-site tracking?", options:[
+     {t:"Safari", ok:true, why:"Safari blocks third-party cookies by default. The switch is Prevent cross-site tracking."},
+     {t:"Chrome", why:"Chrome allows them in normal windows unless you change the setting."},
+     {t:"Edge", why:"Edge’s default, Balanced, blocks some known trackers, not all third-party cookies."},
+     {t:"Firefox", why:"Firefox limits them with separate cookie “jars”. The Safari setting has this name."}
+   ]},
+   {id:"t1u5-q52", lesson:"t1u5-l7", level:2, q:"In a private tab, Lucía opens a site she is normally signed in to. Why does it ask her to sign in?", options:[
+     {t:"The private tab starts without her cookies, so the site doesn’t recognize her", ok:true, why:"Her sign-in is kept in a cookie in her normal browser. The private tab starts with none."},
+     {t:"Private tabs block every cookie, even while open", why:"They accept cookies while open and forget them when closed."},
+     {t:"The site has deleted her account", why:"Her account is fine. Only her browser’s note (the cookie) is missing."},
+     {t:"Private tabs hide her visit from the site", why:"The site still sees the visit. It just has no cookie to tell it who she is."}
+   ]},
+   {id:"t1u5-q53", lesson:"t1u5-l7", level:3, q:"Sione blocks third-party cookies in Chrome. Which tracking can still work on him?", options:[
+     {t:"Fingerprinting, and anything he does while signed in", ok:true, why:"Blocking third-party cookies closes one door. Fingerprinting needs no cookies, and signing in identifies him."},
+     {t:"None: blocking them stops all tracking", why:"Pixels, fingerprinting and sign-ins still work."},
+     {t:"Only third-party cookies in Incognito windows", why:"Incognito blocks third-party cookies too."},
+     {t:"Only tracking by the sites he has never visited", why:"Sites he visits and signs in to can track him most easily."}
+   ]},
+   {id:"t1u5-q54", lesson:"t1u5-l2", level:2, q:"Amara pauses YouTube History in her Google Account. What happens to the videos she watched last year?", options:[
+     {t:"They stay in her history until she deletes them or auto-delete removes them", ok:true, why:"Pausing stops new saving. Old activity stays until it is deleted."},
+     {t:"They are deleted at once", why:"Deleting is a separate choice from pausing."},
+     {t:"They are moved to her phone", why:"Pausing doesn’t move anything. The history stays in her account."},
+     {t:"They become visible to other people", why:"Pausing doesn’t change who can see her history."}
+   ]},
+   {id:"t1u5-q55", lesson:"t1u5-l2", level:2, q:"Kenji wants only people who have his number to see his WhatsApp profile photo. Which choice fits?", options:[
+     {t:"My contacts", ok:true, why:"Only people in his contacts can see it. Strangers can’t."},
+     {t:"Everyone", why:"Anyone who gets his number, including strangers, could see it."},
+     {t:"Nobody", why:"Then his contacts couldn’t see it either."},
+     {t:"Turn on a private window", why:"A private window is a browser feature. It has nothing to do with WhatsApp’s audience settings."}
+   ]},
+   {id:"t1u5-q56", lesson:"t1u5-l2", level:2, q:"Before pasting text into an AI chat assistant, what should Priya remove?", options:[
+     {t:"Her bank account number and her friend’s home address", ok:true, why:"What you type is sent to the company that runs the assistant. Account numbers and other people’s details don’t belong there."},
+     {t:"The question she wants answered", why:"The assistant needs the question to help."},
+     {t:"The tone she wants, such as friendly and short", why:"Instructions about tone are useful and not personal."},
+     {t:"The general topic, such as “a birthday message”", why:"The topic isn’t personal data, and the assistant needs it."}
+   ]},
+   {id:"t1u5-q57", lesson:"t1u5-l8", level:2, q:"Hana’s camera app has location permission. She uploads the original photo file of her garden to a forum that keeps files unchanged. What can other people find?", options:[
+     {t:"The GPS position in the file, which points to her home", ok:true, why:"The original file keeps its location metadata, and anyone who downloads it can map it."},
+     {t:"Nothing, because forums always remove metadata", why:"Some sites remove it, but this forum keeps files unchanged."},
+     {t:"Only the date, not the place", why:"The camera had location permission, so the GPS position is stored too."},
+     {t:"Her phone number", why:"Photo metadata doesn’t include your phone number."}
+   ]},
+   {id:"t1u5-q58", lesson:"t1u5-l3", level:1, q:"What is a data-protection authority?", options:[
+     {t:"The public office that enforces the data-protection law and takes complaints", ok:true, why:"It answers the public’s questions and acts when organizations ignore people’s rights."},
+     {t:"The person inside a company who answers data questions", why:"That is a Data Protection Officer (DPO)."},
+     {t:"A company that sells reports about people", why:"That is a data broker."},
+     {t:"A court that hears only criminal cases", why:"The authority isn’t a criminal court. It enforces the data-protection law."}
+   ]},
+   {id:"t1u5-q59", lesson:"t1u5-l9", level:2, q:"Ana downloaded her data with a download tool. Why might she still write a data access request?", options:[
+     {t:"Download tools may leave out the guesses made about her and the companies her data went to", ok:true, why:"A written request can ask for those too: why the data is used, who got it and where it came from."},
+     {t:"Download tools are illegal in some countries", why:"They aren’t illegal. They just may not include everything."},
+     {t:"A written request is the only way to get a free copy", why:"Download tools are free too."},
+     {t:"Download tools delete the data after it is downloaded", why:"Downloading gives a copy and deletes nothing."}
+   ]},
+   {id:"t1u5-q60", lesson:"t1u5-l9", level:2, q:"Tomás writes a data access request. Which detail must he include so the organization can find his data?", options:[
+     {t:"His name and his account email or customer number", ok:true, why:"Enough detail to find him is all that’s needed."},
+     {t:"His reason for wanting the data", why:"No reason is needed, and the organization shouldn’t ask for one."},
+     {t:"A copy of his passport, sent before they ask", why:"Send ID only if they ask, through their official channel, and only as much as needed."},
+     {t:"The name of his lawyer", why:"No lawyer is needed to use your own rights."}
+   ]},
+   {id:"t1u5-q61", lesson:"t1u5-l4", level:2, q:"Kenji downloads a photo from a free stock photo site for his shop’s website. What should he check?", options:[
+     {t:"That site’s own license page, because stock sites set their own rules", ok:true, why:"Many stock sites use their own license, not Creative Commons. It says what business use and credit it needs."},
+     {t:"Nothing: free stock photos are in the public domain", why:"Free to download isn’t public domain. The photos are licensed under the site’s rules."},
+     {t:"Only whether it shows a © symbol", why:"Copyright is automatic. A missing symbol tells him nothing."},
+     {t:"Whether it has a Creative Commons badge, because all stock sites use CC", why:"Many stock sites use their own licenses instead."}
+   ]},
+   {id:"t1u5-q62", lesson:"t1u5-l4", level:2, q:"Lucía makes an image by typing one short prompt into an AI tool. What did the US Copyright Office say in January 2025 about material like this?", options:[
+     {t:"Material made purely by AI isn’t protected, and prompts alone don’t make her the author", ok:true, why:"Only enough human creative input can be protected. Her own creative changes could be."},
+     {t:"Whoever types the prompt owns full copyright in the image", why:"The Office said prompts alone aren’t enough for authorship."},
+     {t:"It is protected once she adds a © symbol", why:"A symbol never creates copyright. Protection depends on human authorship."},
+     {t:"It is protected only if she uses it commercially", why:"How she uses it doesn’t decide whether it is protected."}
+   ]},
+   {id:"t1u5-q63", lesson:"t1u5-l4", level:2, q:"Amir copies a poem by a poet who died in 1850 into his essay, as if he wrote it himself. Which is true?", options:[
+     {t:"It is plagiarism, even though no copyright is broken", ok:true, why:"The poem is public domain, so copyright isn’t the problem. Presenting it as his own is dishonest."},
+     {t:"It breaks copyright, because all poems are protected", why:"Copyright on this poem ended long ago."},
+     {t:"It is fine, because the poem is in the public domain", why:"Public domain means no permission is needed, but he must still say who wrote it."},
+     {t:"It breaks copyright only if he publishes the essay online", why:"Copyright isn’t the issue here. Plagiarism is, wherever he hands it in."}
+   ]},
+   {id:"t1u5-q64", lesson:"t1u5-l5", level:2, q:"Dmitri’s app timer for a video app runs out, and his phone offers to ignore the limit for today. What is the timer for?", options:[
+     {t:"A pause, so he can decide on purpose whether to keep watching", ok:true, why:"Timers for adults are gentle reminders, not locks. The point is a moment to choose."},
+     {t:"A lock that only a parent can open", why:"That is how parent-managed controls work, not an adult’s own app timer."},
+     {t:"A punishment for using the app too much", why:"The lesson treats timers as reminders you chose, not punishments."},
+     {t:"A way to make the app show fewer ads", why:"Timers limit time in the app. They don’t change the ads."}
+   ]},
+   {id:"t1u5-q65", lesson:"t1u5-l11", level:2, q:"Someone makes a fake profile with Mei’s name and photos, and messages her friends asking for money. What should she do?", options:[
+     {t:"Save screenshots, report the profile as impersonation, and warn her friends not to send money", ok:true, why:"Evidence supports the report, the platform can remove the fake profile, and warning friends protects them."},
+     {t:"Message the fake profile and ask them to stop", why:"Contacting the person rarely helps and gives them attention. Report instead."},
+     {t:"Delete her own real account", why:"That doesn’t remove the fake profile, and she may lose evidence."},
+     {t:"Pay a small amount so they go away", why:"Paying doesn’t stop impersonation and may lead to more demands."}
+   ]},
+   {id:"t1u5-q66", lesson:"t1u5-l11", level:1, q:"Which of these is sextortion?", options:[
+     {t:"Someone threatens to send intimate images to your family unless you pay", ok:true, why:"Sextortion is blackmail with intimate images, real or fake."},
+     {t:"A shop pressures you with a countdown that keeps restarting", why:"That is false urgency, a dark pattern."},
+     {t:"Someone posts your home address after an argument", why:"That is doxxing."},
+     {t:"A fake profile uses your photos and name", why:"That is impersonation."}
    ]}
   ]
 });
