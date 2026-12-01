@@ -835,13 +835,14 @@ RENDER.spot = function(el, ex, api){
 /* --- calculate a number (with explanations for common wrong answers) --- */
 RENDER.number = function(el, ex, api){
   var id = "n_"+(ex.id||Math.random().toString(36).slice(2));
-  el.innerHTML = head(ex)+'<div class="numrow"><label class="lb" for="'+id+'">Your answer</label><input type="text" inputmode="decimal" id="'+id+'" autocomplete="off"><span>'+ICA.esc(ex.unit||"")+'</span><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
+  el.innerHTML = head(ex)+'<div class="numrow"><label class="lb" for="'+id+'">Your answer</label><input type="text" inputmode="decimal" id="'+id+'" autocomplete="off"><button type="button" class="btn neg" data-neg aria-label="Add or remove a minus sign" title="Minus sign: some phone keypads don’t have one">±</button><span>'+ICA.esc(ex.unit||"")+'</span><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
   var inp = el.querySelector("input"), fbw = el.querySelector(".fbw");
+  el.querySelector("[data-neg]").addEventListener("click", function(){ if (inp.disabled) return; var t = inp.value.replace(/^\s+/, ""); inp.value = /^[-−–]/.test(t) ? t.replace(/^[-−–]\s*/, "") : "-" + t; inp.focus(); });
   function near(v, target, tol){ return Math.abs(v - target) <= (tol || 0); }
   function go(){
     /* accept numbers the way people type them (Dec 2026): spaces as thousands separators ("1 000 000"), a comma as the
        decimal mark ("4,5" — but "1,000" is still one thousand), a time typed as "19:30" (read as 1930), and $ % € ¥ £ signs */
-    var raw = inp.value.trim().replace(/[\s\u00a0\u202f]/g, "").replace(/^[$€¥£]|[%$€¥£]$/g, "").replace(/(\d)[A-Za-z]+\.?$/, "$1");   /* "45 min", "3 GB" */
+    var raw = inp.value.trim().replace(/^[−–]/, "-").replace(/[\s\u00a0\u202f]/g, "").replace(/^[$€¥£]|[%$€¥£]$/g, "").replace(/(\d)[A-Za-z]+\.?$/, "$1");   /* "45 min", "3 GB" */
     if (/^-?\d+,\d{1,2}$/.test(raw)) raw = raw.replace(",", ".");
     else if (/^\d{1,2}:\d{2}$/.test(raw)) raw = raw.replace(":", "");
     raw = raw.replace(/,/g, "");
