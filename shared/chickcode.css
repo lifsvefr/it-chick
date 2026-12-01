@@ -123,3 +123,8 @@
 .cc .cc-pad .cc-stepb{grid-column:span 1;line-height:1.05}
 .cc.typed .cc-pad .cc-stepb,.cc.look .cc-pad .cc-stepb{grid-column:span 2}
 .cc .cc-pad [data-c=inc]{grid-column:1/-1}
+/* the map stays centered, and when it is pinned to the top it sits on a solid band, so the page doesn't show around it */
+.cc .pi-stage{display:flex;flex-direction:column;align-items:center;align-self:stretch;width:auto;margin:0 -12px;padding:6px 12px 8px;background:#2b1a12;box-shadow:0 6px 8px -6px rgba(0,0,0,.6)}
+.cc .cc-cv{position:relative;line-height:0}
+.cc .cc-cap{max-width:100%}
+.cc .cc-cap{margin-top:11px;border-top:2px solid #3b2419;border-radius:6px}

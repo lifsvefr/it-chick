@@ -22,9 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=117">
+<link rel="stylesheet" href="../shared/style.css?v=118">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=117"></script>
+<script src="../shared/engine.js?v=118"></script>
+<script src="../shared/readaloud.js?v=1"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
 .rd{max-width:40em;margin:0 auto;font-size:calc(1.08rem * var(--rz,1));line-height:1.7}
@@ -146,6 +147,22 @@ html[data-eink="on"] #einkpager button:active{background:#000;color:#fff}
   .credit{color:#333}
   .rd pre{white-space:pre-wrap;break-inside:avoid;background:#f3f3f3!important;font-size:9pt}
 }
+/* Listen: the device reads the page aloud (shared/readaloud.js) */
+::highlight(ra-now){background-color:#ffe08a;color:#3b2419}
+.rd .ra-on{box-shadow:-10px 0 0 -6px var(--rose,#c9764f)}
+@supports not selector(::highlight(x)){ .rd .ra-on{background:color-mix(in srgb,#ffe08a 45%,transparent)} }
+.ra-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;flex-wrap:nowrap;gap:6px;align-items:center;justify-content:center;
+  padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:var(--panel,#fff6e6);border-top:2px solid var(--line,#d9c6ad);box-shadow:0 -4px 12px rgba(0,0,0,.12)}
+.ra-bar button{flex:none;min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--line,#d9c6ad);background:var(--bg,#fff);color:var(--ink,#3b2419);font:inherit;font-size:18px;padding:4px 10px;cursor:pointer}
+.ra-bar .ra-main{min-width:92px;background:#ffd65c;color:#3b2419;border-color:#3b2419;font-weight:700}
+.ra-bar .ra-v{flex:1 1 0;min-width:0;max-width:200px}
+.ra-bar .ra-v select{width:100%;min-height:44px;border-radius:10px;border:1.5px solid var(--line,#d9c6ad);background:var(--bg,#fff);color:var(--ink,#3b2419);font:inherit;font-size:15px}
+.ra-bar .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+html.ra-open body{padding-bottom:120px}
+html[data-eink="on"] ::highlight(ra-now){background-color:#fff;color:#000;text-decoration:underline 3px}
+html[data-eink="on"] .ra-bar{background:#fff;border-top:2px solid #000}
+html[data-eink="on"] .ra-bar button,html[data-eink="on"] .ra-bar select{background:#fff;color:#000;border:2px solid #000}
+@media print{ .ra-bar{display:none} }
 </style>
 </head>
 <body>
@@ -214,13 +231,14 @@ function page(id, num){
       (prev ? '<a href="#'+id+'/'+prev.n+'"><span>← Previous</span>'+esc(prev.n.indexOf(".")>0 ? (c.label === "" ? "" : prev.n+" ")+prev.title : "Introduction")+'</a>' : prevC ? '<a href="#'+id+'/'+prevC.n+'"><span>← Previous chapter</span>'+esc(prevC.title)+'</a>' : '<span></span>')+
       (next ? '<a class="nx" href="#'+id+'/'+next.n+'"><span>Next →</span>'+esc((c.label === "" ? "" : next.n+" ")+next.title)+'</a>' : nextC ? '<a class="nx" href="#'+id+'/'+nextC.n+'"><span>Next chapter →</span>'+esc(nextC.title)+'</a>' : '<span></span>')+'</nav>';
     app.innerHTML = '<article class="rd">'+
-      '<div class="rtools">'+backLink()+'<div class="rbtns">'+einkBtn()+'<div class="sz" role="group" aria-label="Text size"><button class="btn small ghost" data-sz="-1" aria-label="Smaller text">A−</button><button class="btn small ghost" data-sz="1" aria-label="Larger text">A+</button></div></div></div>'+
+      '<div class="rtools">'+backLink()+'<div class="rbtns">'+(window.ICAListen && ICAListen.supported ? '<button class="btn small" type="button" data-readaloud aria-pressed="false">🔊 Listen</button>' : '')+einkBtn()+'<div class="sz" role="group" aria-label="Text size"><button class="btn small ghost" data-sz="-1" aria-label="Smaller text">A−</button><button class="btn small ghost" data-sz="1" aria-label="Larger text">A+</button></div></div></div>'+
       '<div class="eyebrow"><a href="#'+esc(id)+'">'+esc(b.title)+'</a>'+(s.n.indexOf(".") > 0 ? ' · '+chLabel(c) : c.label === "" ? '' : ' · Chapter '+c.n)+'</div>'+
       '<h1>'+(s.n.indexOf(".")>0 && c.label !== "" ? esc(s.n)+' ' : '')+esc(s.title)+'</h1>'+
       (s.goals ? (s.goals.indexOf('<p class="by">') === 0 ? s.goals : '<div class="goals">'+s.goals+'</div>') : '')+s.html+
       '<div class="printrow"><button class="btn small" data-print>🖨️ Print this section</button>'+(secs.length > 1 ? '<a class="btn small" href="#'+id+'/print/'+cn+'">🖨️ Print the whole chapter</a>' : '')+'</div>'+nav+credit(b, s)+'</article>';
     var at = anchor && document.getElementById(anchor);
     if (at) setTimeout(function(){ at.scrollIntoView(); }, 50); else window.scrollTo(0, 0);
+    if (window.ICAListen) ICAListen.attach(app.querySelector("article.rd"), {button: app.querySelector("[data-readaloud]"), next: function(){ return app.querySelector(".rnav a.nx"); }});
   }).catch(function(){ app.innerHTML = '<p>That page isn’t available here.</p><p><a href="#">← All books</a></p>'; });
 }
 /* ---------- e-ink mode ---------- */

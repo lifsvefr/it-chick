@@ -374,8 +374,16 @@ var CONDQ = {path_up:["Is there a path up?", "Is there NO path up?"], path_down:
   on_grain:["Is the chick on a grain?", "Is the chick NOT on a grain?"], at_goal:["Is the chick on the sparkle?", "Is the chick NOT on the sparkle yet?"], "true":["True? (The answer is always yes.)", ""]};
 function speedF(){ try { return (ICA.load().labs || {}).chickSlow ? 2 : 1; } catch(e){ return 1; } }
 
+/* the intro's volume control (voices, music and effects together) and the intro's theme tune, from the first tap */
+function soundControl(){ try { ICA.startVolDefaults(); return ICA.volControl("pi-vol"); } catch(e){ return fxControl(); } }
+var tuneOn = false;
+function tune(){ if (tuneOn || !root.ICATheme) return; tuneOn = true; try { if (ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} }
+document.addEventListener("ica:settings", function(){ try { if (tuneOn && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} });
+document.addEventListener("visibilitychange", function(){ try { if (tuneOn && document.visibilityState === "visible" && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} });
+
 CC.mount = function(app){
   P.sprites();
+  app.addEventListener("pointerdown", tune, true); document.addEventListener("keydown", tune, true);
   var host = document.createElement("div"); host.className = "pintro cc"; app.innerHTML = ""; app.appendChild(host);
   var raf = 0, alive = 0, keyFn = null;
   function clear(){ alive++; cancelAnimationFrame(raf); if (keyFn){ document.removeEventListener("keydown", keyFn); keyFn = null; } }
@@ -397,7 +405,7 @@ CC.mount = function(app){
     if (/[?&]from=arcade/.test(location.search)) h += '<p class="cc-foot"><a href="' + ICA.base + 'arcade/index.html">‹ Back to the Arcade</a></p>';
     h += '<p class="cc-foot">' + doneN + ' / ' + LAB.levels.length + ' levels done · Your progress is saved on this device.</p>';
     host.innerHTML = h;
-    host.querySelector(".pi-top").appendChild(fxControl());
+    host.querySelector(".pi-top").appendChild(soundControl());
     var hc = host.querySelector(".cc-hero canvas"), x = hc.getContext("2d"); x.imageSmoothingEnabled = false; x.drawImage(P.SP.happy, 2, 2); x.drawImage(P.SP.mugi, 0, 0, 20, 22, 36, 2, 20, 22);
   }
 
@@ -409,7 +417,7 @@ CC.mount = function(app){
     host.innerHTML =
       '<div class="pi-top"><a class="pi-skip cc-back" href="#">‹ Levels</a><span class="pi-title">LEVEL ' + lvl.n + ' · ' + esc(KIND[kind].toUpperCase()) + ' · ' + esc(lvl.title.toUpperCase()) + '</span></div>' +
       '<div class="cc-task"><b>YOUR TASK</b><p>' + esc(lvl.ask) + '</p></div>' +
-      '<div class="pi-stage"><canvas width="' + W + '" height="' + H + '" aria-hidden="true"></canvas><div class="cc-marks" aria-hidden="true"></div><div class="pi-bubble" hidden></div><p class="cc-cap" aria-hidden="true"></p></div>' +
+      '<div class="pi-stage"><div class="cc-cv"><canvas width="' + W + '" height="' + H + '" aria-hidden="true"></canvas><div class="cc-marks" aria-hidden="true"></div><div class="pi-bubble" hidden></div></div><p class="cc-cap" aria-hidden="true"></p></div>' +
       (lvl.maps.length > 1 ? '<div class="cc-maps" role="group" aria-label="Which path to look at">' + lvl.maps.map(function(m, i){ return '<button type="button" data-map="' + i + '" aria-pressed="' + (i === 0) + '">Path ' + "ABC"[i] + '</button>'; }).join("") + '<span>One program must work on every path.</span></div>' : '') +
       '<div class="pi-box" aria-live="polite"><div class="pi-who"></div><img class="pi-face" alt="" hidden><p class="pi-text"></p><button class="pi-next" type="button" aria-label="Next">▼</button></div>' +
       '<div class="pi-code">' +
@@ -423,7 +431,7 @@ CC.mount = function(app){
         '<div class="cc-row"><button type="button" data-c="what">? What is this?</button><button type="button" data-c="slow" aria-pressed="false">🐢 Slow</button>' + (look ? '' : '<button type="button" data-c="hint">💡 Hint</button><button type="button" data-c="reset">↺ Start again</button>') + '</div>' +
         '<p class="pi-tip"></p></div>' +
       '<p class="cc-sr" aria-live="polite"></p><p class="cc-sr cc-desc"></p>';
-    host.querySelector(".pi-top").appendChild(fxControl());
+    host.querySelector(".pi-top").appendChild(soundControl());
     var cv = host.querySelector("canvas"), g = cv.getContext("2d"); g.imageSmoothingEnabled = false;
     var box = host.querySelector(".pi-box"), who = box.querySelector(".pi-who"), face = box.querySelector(".pi-face"), text = box.querySelector(".pi-text"), nextB = box.querySelector(".pi-next");
     var code = host.querySelector(".pi-code"), src = host.querySelector(".cc-src"), pad = host.querySelector(".cc-pad"), tip = host.querySelector(".pi-tip"), bub = host.querySelector(".pi-bubble"), count = host.querySelector(".cc-count"), sr = host.querySelector(".cc-sr"), ta = host.querySelector(".cc-edit");
@@ -431,7 +439,7 @@ CC.mount = function(app){
     var stage = host.querySelector(".pi-stage"), cap = host.querySelector(".cc-cap"), scale = 2;
     if (look) code.parentNode.insertBefore(box, code.nextSibling);   /* watch and guess: the question comes after the program */
     function capt(t){ cap.textContent = t || ""; }
-    function fit(){ scale = Math.max(1, Math.min(3, Math.floor(Math.min(host.clientWidth - 6, 560) / W))); cv.style.width = W * scale + "px"; cv.style.height = H * scale + "px"; drawMarks(); }
+    function fit(){ scale = Math.max(1, Math.min(3, Math.floor(Math.min(host.clientWidth - 6, 560) / W))); cv.style.width = W * scale + "px"; cv.style.height = H * scale + "px"; if (cap) cap.style.width = (W * scale + 6) + "px"; drawMarks(); }
     window.addEventListener("resize", function rs(){ if (me !== alive) return window.removeEventListener("resize", rs); fit(); });
 
     var mapI = 0, world, pos, pose = "chick", hopT = 0, running = false, bonks = 0, hintN = 0, dots = null, t0 = performance.now(), gone = {}, mugiOn = false, won = false;
@@ -710,7 +718,10 @@ CC.mount = function(app){
       wait(1100).then(function(){
         if (me !== alive) return; bub.hidden = true; var bad = r.ln; done(); if (!typed && !look && bad != null){ sel(bad); paint(); }
         pos = {x:world.start.x, y:world.start.y, dx:0, dy:0}; pose = "chick"; gone = {};
-        note(ex.tip + (bonks >= 2 && !hintN ? " The 💡 Hint button is there if you want it." : ""), "mugi", "think"); capt(ex.text); tip.textContent = ex.tip; sr.textContent = ex.text;
+        /* the short part goes under the map (it stays on screen); the rest goes in Mugi's box */
+        var parts = ex.text.match(/[^.!?]+[.!?]+(\s|$)/g) || [ex.text], head = "", k = 0;
+        while (k < parts.length && head.length < 25) head += parts[k++];
+        capt(head.trim()); note((parts.slice(k).join("").trim() + " " + ex.tip).trim() + (bonks >= 2 && !hintN ? " The 💡 Hint button is there if you want it." : ""), "mugi", "think"); tip.textContent = ex.tip; sr.textContent = ex.text;
       });
     }
     /* a finished, winning run: build levels are done; watch and guess levels go on to their question */

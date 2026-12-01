@@ -22,9 +22,9 @@
   function svg(w, h, d){
     var p = phase(d), s = SKY[p], dk = dark();
     var wall = dk ? "#3a2d24" : "#efe2cc", floor = dk ? "#2c2119" : "#cdb08a", wood = dk ? "#5e4130" : "#8a5d3d", wood2 = dk ? "#4a3326" : "#6e4a31";
-    var paper = dk ? "#d9cdb8" : "#fffaf2", fy = h - 44;
+    var paper = dk ? "#d9cdb8" : "#fffaf2", fy = h - 40;   /* the floor starts exactly at the desk's top, so no edge shows above it */
     var out = '<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'">';
-    out += '<rect width="'+w+'" height="'+h+'" fill="'+wall+'"/><rect y="'+fy+'" width="'+w+'" height="44" fill="'+floor+'"/><rect y="'+(fy - 3)+'" width="'+w+'" height="4" fill="'+wood2+'" opacity=".5"/>';
+    out += '<rect width="'+w+'" height="'+h+'" fill="'+wall+'"/><rect y="'+fy+'" width="'+w+'" height="40" fill="'+floor+'"/>';
     /* window (behind Mugi's shoulder; its top shows above her head) */
     var wx = 14, wy = 10;
     out += '<g transform="translate('+wx+' '+wy+')"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+s[0]+'"/><stop offset="1" stop-color="'+s[1]+'"/></linearGradient>'+
@@ -67,9 +67,12 @@
     box.setAttribute("data-phase", phase(new Date()));
   }
 
+  var ro = null;
   window.ICARoom = {
     paint: function(box){
       paint(box);
+      /* repaint whenever the box changes size (fonts loading, the bubble's text), so the room always fills it */
+      try { if (ro) ro.disconnect(); var lw = 0, lh = 0; ro = new ResizeObserver(function(){ var w = Math.round(box.clientWidth), h = Math.round(box.clientHeight); if (w !== lw || h !== lh){ lw = w; lh = h; paint(box); } }); ro.observe(box); } catch(e){}
       if (timer) clearInterval(timer);
       timer = setInterval(function(){ if (document.visibilityState !== "hidden") paint(box); }, 30000);
     },
