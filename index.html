@@ -17,19 +17,19 @@
 <meta property="og:title" content="IT CHICK Academy">
 <meta property="og:description" content="A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.">
 <meta property="og:url" content="https://lifsvefr.com/it-chick/">
-<meta property="og:image" content="https://lifsvefr.com/it-chick/shared/brand/og-2.png">
+<meta property="og:image" content="https://lifsvefr.com/it-chick/shared/brand/og-3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The IT CHICK Academy logo on a study desk, with a sticky note listing computers, code and data, Japanese and English, labs, games and textbooks, and Mugi smiling.">
+<meta property="og:image:alt" content="The IT CHICK Academy logo on a study desk. A sticky note lists subjects to explore: computers, code and data; society and world affairs; Japanese and English; study skills. A pinned card lists ways to learn: hands-on labs, arcade games and free textbooks. Mugi smiles beside them.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared/style.css?v=118">
+<link rel="stylesheet" href="shared/style.css?v=119">
 <script src="shared/catalog.js"></script>
-<script src="shared/engine.js?v=118"></script>
-<script src="shared/studyroom.js?v=118"></script>
-<script src="shared/theme.js?v=2"></script>
+<script src="shared/engine.js?v=119"></script>
+<script src="shared/studyroom.js?v=119"></script>
+<script src="shared/theme.js?v=3"></script>
 <style>
 /* The hub: a top-down study desk. Every object is a link to an app. */
 .hubhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding-top:10px}
@@ -263,8 +263,9 @@ function today(st, due){
 }
 
 /* ---------- Setup: meet Mugi, pick courses, choose where to start (first visit, or from Settings) ---------- */
-/* suggested paths in setup (curriculum review, Nov 2026): a tap ticks these tracks; the learner can change them */
-var PATHS = [["University prep", ["t1","t4","e1","e2"]], ["Data and research", ["t1","t3","t4","t2"]], ["Japan", ["e3","e1","e4"]]];
+/* tracks grouped by subject (owner, 1 Dec 2026; replaces "Core skills / Electives" and the suggested paths) */
+var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]]];
+function groupOf(id){ for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][1].indexOf(id) > -1) return GROUPS[i][0]; return ""; }
 var LEVELS = {e3:[["e3u1","From the first kana"],["e3u2","N5 (I know kana)"],["e3u5","N4"],["e3u9","N3"]]};
 var TCOL = {t1:"var(--rose)", t2:"var(--lupine)", t3:"var(--gold)", t4:"var(--sage)"};
 function trackStats(tid){
@@ -293,10 +294,10 @@ function setup(){
     } else if (step === 2){
       var row = function(id){ var t = ICA.tracks[id], s = trackStats(id), on = picks.indexOf(id) > -1;
         return '<button class="str" data-t="'+id+'" aria-pressed="'+on+'" style="--c:'+(TCOL[id] || "var(--plum, #7a2d3a)")+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><b>'+esc(t.name)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><span class="d">'+esc(t.blurb)+' <span class="m">'+s.units+' units · about '+s.hours+' h</span>'+(t.tip ? '<span class="m tip">'+esc(t.tip)+'</span>' : '')+'</span></button>'; };
-      var ids = trackIds().filter(hasUnits), core = ids.filter(function(i){ return i.charAt(0) === "t"; }), el = ids.filter(function(i){ return i.charAt(0) !== "t"; });
+      var ids = trackIds().filter(hasUnits), rest = ids.filter(function(i){ return !groupOf(i); });
       body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>This is everything I teach here. Choose whatever catches your eye. Nothing is set in stone, so you can always add more later.</p></div>'+
-        '<div class="spaths"><span class="small muted">Not sure? Start from a path:</span>'+PATHS.map(function(p, i){ return '<button class="schip" data-path="'+i+'">'+esc(p[0])+'</button>'; }).join("")+'</div>'+
-        '<div class="sgrp">Core skills</div>'+core.map(row).join("")+'<div class="sgrp">Electives</div>'+el.map(row).join("");
+        GROUPS.map(function(g){ var gs = g[1].filter(function(i){ return ids.indexOf(i) > -1; }); return gs.length ? '<div class="sgrp">'+esc(g[0])+'</div>'+gs.map(row).join("") : ""; }).join("")+
+        (rest.length ? '<div class="sgrp">More</div>'+rest.map(row).join("") : "");
       if (!picks.length) next = '<button class="btn primary" data-s="next" disabled>Pick at least one</button>';
     } else if (step === 3){
       if (!first || picks.indexOf(first) < 0) first = picks[0];
@@ -323,7 +324,6 @@ function setup(){
   ov.addEventListener("click", function(e){
     var la = e.target.closest(".logoanim"); if (la){ la.classList.remove("hop"); void la.offsetWidth; la.classList.add("hop"); return; }   // tap the chick: it hops
     var b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.path){ picks = PATHS[+b.dataset.path][1].filter(function(id){ return ICA.tracks[id] && hasUnits(id); }); render(); return; }
     if (b.dataset.t){ var i = picks.indexOf(b.dataset.t); if (i > -1) picks.splice(i, 1); else picks.push(b.dataset.t); render(); return; }
     if (b.dataset.f){ first = b.dataset.f; render(); return; }
     if (b.dataset.lv){ var p = b.dataset.lv.split("|"); lv[p[0]] = p[1]; render(); return; }
@@ -365,7 +365,7 @@ function setupWithIntro(){
 }
 function trackPicker(){
   var st = ICA.load();
-  return '<div class="trackpick">'+trackIds().map(function(id){ var t = ICA.tracks[id], ready = hasUnits(id); return '<label><input type="checkbox" data-track="'+id+'"'+(st.tracks.indexOf(id) > -1 ? " checked" : "")+(ready ? "" : " disabled")+'><span><b>'+t.icon+' '+esc(t.name)+'</b>'+(t.elective ? ' <span class="chip">Elective</span>' : '')+'<br><span class="small muted">'+esc(ready ? t.blurb : t.soon)+'</span></span></label>'; }).join("")+'</div>';
+  return '<div class="trackpick">'+trackIds().map(function(id){ var t = ICA.tracks[id], ready = hasUnits(id); return '<label><input type="checkbox" data-track="'+id+'"'+(st.tracks.indexOf(id) > -1 ? " checked" : "")+(ready ? "" : " disabled")+'><span><b>'+t.icon+' '+esc(t.name)+'</b>'+(groupOf(id) ? ' <span class="chip">'+esc(groupOf(id))+'</span>' : '')+'<br><span class="small muted">'+esc(ready ? t.blurb : t.soon)+'</span></span></label>'; }).join("")+'</div>';
 }
 function saveTracks(sh){
   var st = ICA.load(); st.tracks = ICA.$$("[data-track]", sh).filter(function(i){ return i.checked; }).map(function(i){ return i.getAttribute("data-track"); }); ICA.save();

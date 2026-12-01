@@ -6,6 +6,7 @@
      ICATheme.loop("chip", {hush:true}) then ICATheme.full()
                              the intro's first screen: the same tune, quiet and muffled (melody on bells, soft bass,
                              no drums or arpeggio); full() kicks the 8-bit version in from the top, with the chick's cheep
+     ICATheme.loop("chip", {hush:true, fade:3})  Chick Code: the quiet version only, faded in (owner asked 1 Dec 2026)
      ICATheme.loop("soft")   optional desk music, lo-fi, OFF by default (Settings → Music on the desk)
      ICATheme.flourish()     lesson complete, about 1 s           (Sound effects volume)
      ICATheme.stop()
@@ -146,6 +147,7 @@ T.loop = function(st, opt){
   TONE.frequency.cancelScheduledValues(AC.currentTime);
   TONE.frequency.setValueAtTime(st === "soft" ? 2600 : hush ? 1500 : 18000, AC.currentTime);
   MUS.gain.cancelScheduledValues(AC.currentTime); levels();
+  if (opt && opt.fade){ var g = MUS.gain.value, t0 = AC.currentTime; MUS.gain.setValueAtTime(0.0001, t0); MUS.gain.linearRampToValueAtTime(g, t0 + opt.fade); }   /* fade in over opt.fade seconds */
   timer = setInterval(tick, 25); return true;
 };
 T.stop = function(now){

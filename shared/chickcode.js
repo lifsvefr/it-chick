@@ -347,7 +347,7 @@ function cheep(t){
   var n = /Cheep.*Cheep/.test(t) ? "cheep-cheep" : /\?/.test(t) ? "cheep-a" : "cheep-b", v = 1;
   try { v = ICA.vol("fx"); if ((ICA.load().settings || {}).sound === "off") v = 0; } catch(e){}
   if (!v) return;
-  try { var a = CHEEP[n] || (CHEEP[n] = new Audio(ICA.base + "shared/fx/" + n + ".mp3")); a.pause(); a.currentTime = 0; a.volume = Math.max(0, Math.min(1, v)); var p = a.play(); if (p && p.catch) p.catch(function(){}); } catch(e){}
+  try { var a = CHEEP[n] || (CHEEP[n] = new Audio(ICA.base + "shared/fx/" + n + ".mp3")); a.pause(); a.currentTime = 0; a.volume = Math.max(0, Math.min(1, v * 0.6));   /* the cheeps sit under the music, not on top of it */ var p = a.play(); if (p && p.catch) p.catch(function(){}); } catch(e){}
 }
 /* the lab's own volume slider: the same control as the intro's, but it only moves the EFFECTS volume (Settings → Sound has the rest) */
 function fxControl(){
@@ -377,9 +377,9 @@ function speedF(){ try { return (ICA.load().labs || {}).chickSlow ? 2 : 1; } cat
 /* the intro's volume control (voices, music and effects together) and the intro's theme tune, from the first tap */
 function soundControl(){ try { ICA.startVolDefaults(); return ICA.volControl("pi-vol"); } catch(e){ return fxControl(); } }
 var tuneOn = false;
-function tune(){ if (tuneOn || !root.ICATheme) return; tuneOn = true; try { if (ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} }
-document.addEventListener("ica:settings", function(){ try { if (tuneOn && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} });
-document.addEventListener("visibilitychange", function(){ try { if (tuneOn && document.visibilityState === "visible" && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip"); } catch(e){} });
+function tune(){ if (tuneOn || !root.ICATheme) return; tuneOn = true; try { if (ICA.vol("music")) ICATheme.loop("chip", {hush:true, fade:3}); } catch(e){} }
+document.addEventListener("ica:settings", function(){ try { if (tuneOn && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip", {hush:true, fade:2}); } catch(e){} });
+document.addEventListener("visibilitychange", function(){ try { if (tuneOn && document.visibilityState === "visible" && root.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip", {hush:true, fade:2}); } catch(e){} });
 
 CC.mount = function(app){
   P.sprites();
