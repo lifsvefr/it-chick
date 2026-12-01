@@ -1,883 +1,1413 @@
 /* Track 1 · Unit 7 · Troubleshooting and getting help */
 ICA.addUnit({
   id:"t1u7", track:"t1", n:7, title:"Troubleshooting and getting help", icon:"🛠️",
-  blurb:"A calm, step-by-step method for fixing problems yourself. It covers devices that won’t start, run slowly or won’t connect, misbehaving apps and files, and stubborn accessories. It also shows how to ask for help well without falling for fake support.",
+  blurb:"A calm, step-by-step method for fixing problems yourself, in eleven lessons. You practice it on devices that won’t start, run slowly or won’t connect, on apps and files that misbehave, and on accessories, cables and printers. Then you learn to ask for help well, spot fake support, and prepare for repairs.",
   goals:[
-    "Use the six-step troubleshooting method that IT professionals learn, adapted for everyday problems",
-    "Diagnose devices that won’t start, run slowly or can’t reach the internet, and use safe mode and recovery tools",
-    "Fix crashing apps, files that won’t open, sync errors, full storage and basic printing problems",
-    "Work through accessory problems: Bluetooth, external displays, microphones in video calls, cables and drivers",
-    "Search errors, write a clear help request, spot tech-support scams, and know when a repair or factory reset is the right call"
+    "Use the six-step method that IT staff learn, in everyday words",
+    "Find the cause when a device won’t start, runs slowly, drains its battery or can’t reach the internet",
+    "Fix crashing apps, files that won’t open, sync errors and full storage",
+    "Work through accessory problems: Bluetooth, sound and microphones, monitors, cables and printers",
+    "Search errors, write a clear help request, spot tech-support scams, and prepare for a repair or factory reset"
   ],
   read:[
     {book:"wss", where:"Chapter 2, “Essentials of Software Applications for Business”, Section 2.1 “Software Basics”: “Installing and Maintaining Software”", note:"Short. It covers updates, troubleshooting, Help menus and contacting a software company for support."},
-    {book:"wss", where:"Chapter 1, “Technology in Everyday Life and Business”, Section 1.2 “Computer Hardware and Networks”", note:"Background for Lessons 2 and 4: how the parts of a computer and a network fit together."},
+    {book:"wss", where:"Chapter 1, “Technology in Everyday Life and Business”, Section 1.2 “Computer Hardware and Networks”", note:"Background for Lessons 3 to 5, 8 and 9: how the parts of a computer and a network fit together."},
     {book:"ics", where:"Background reading: Chapter 2, “Computational Thinking and Design Reusability”, Section 2.1 “Computational Thinking”", note:"Written for computer science students. The parts on decomposition, pattern recognition and “Testing and Debugging” are the thinking behind a troubleshooting method."}
   ],
   lessons:[
-  /* ===================== LESSON 1 ===================== */
-  {id:"t1u7-l1", title:"A troubleshooting method", minutes:50,
-   hook:{q:"IT support staff learn a six-step method for fixing problems. In which step does most of the work usually happen?", options:["Working out exactly what the problem is","Applying the fix","Swapping in new parts","Writing notes at the end"], answer:0, reveal:"**Working out exactly what the problem is.** What happens, where, since when, and what changed just before: a clear picture like that often points straight at the cause. This lesson walks through all six steps, so you can stop trying things at random and run a short, orderly search instead."},
+  /* ===================== LESSON 1 · Symptoms, causes and the six steps ===================== */
+  {id:"t1u7-l1", title:"Symptoms, causes and the six steps", minutes:95,
+   hook:{q:"IT support staff learn a six-step method for fixing problems. In which step does most of the work usually happen?", options:["Working out exactly what the problem is","Applying the fix","Swapping in new parts","Writing notes at the end"], answer:0, reveal:"**Working out exactly what the problem is.** What happens, where, since when, and what changed just before: a clear picture like that often points straight at the cause. This lesson shows the six steps and practices the first one, so you can stop trying things at random."},
    goals:[
      "Tell a symptom apart from its root cause",
-     "Use the six steps of the CompTIA troubleshooting methodology on everyday problems",
-     "Find out what changed, reproduce a problem and narrow down where it lives",
-     "Test one change at a time, verify the fix and keep useful notes"
+     "Name the six steps of the troubleshooting method in everyday words",
+     "Describe a problem clearly: what, where, when, what changed, and the exact message"
    ],
    learn:[
-    {h:"From first aid to a method", body:[
-      {lead:"Unit 1 gave you first aid: restart, update, free some storage, look at what’s running. That fixes a lot. This lesson is for the problems that survive it."},
-      "When first aid fails, people often try things at random. Sometimes it works; often it makes things worse, and nobody knows which change helped. (Unit 1’s {{device-first-aid}} and {{task-manager}} entries refresh the basics.)",
-      "[[troubleshooting|Troubleshooting]] is a better way: a methodical search for the cause of a problem and a fix that lasts. Think of how a good doctor works. They don’t prescribe the first medicine that comes to mind. They ask about your symptoms and recent history, form an idea of what’s wrong, run a test to check it, treat it, and then check that you’ve actually recovered.",
-      "The doctor’s first job is to separate the [[symptom]] (what you notice) from the [[root-cause|root cause]] (what is actually wrong). A cough is a symptom. It can come from a cold, an allergy or something more serious, and each needs a different treatment. Tech problems are the same:",
+    {h:"Symptom and cause", body:[
+      {lead:"Unit 1 gave you first aid: [[reboot|restart]], update, free some storage. That fixes a lot. This unit is for the problems that survive it."},
+      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Typing answers on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
+      "When first aid fails, people often try things at random. Sometimes it works. Often nobody knows which change helped, and sometimes things get worse.",
+      "[[troubleshooting|Troubleshooting]] is a better way: a step-by-step search for the cause of a problem, and a fix that lasts. A good doctor works like this. They don’t give you the first medicine they think of. They ask about your symptoms and what happened recently, form an idea, test it, treat you, and then check that you got better.",
+      "The doctor’s first job is to separate the [[symptom]] from the [[root-cause|root cause]]. The symptom is what you notice. The root cause is what is really wrong. A cough is a symptom. It can come from a cold, an allergy or something more serious, and each needs a different treatment. Tech problems work the same way:",
       {table:[
         ["Symptom you notice","Possible root causes"],
-        ["“The internet is slow”","A busy or weak Wi-Fi signal, a provider problem, one app downloading a huge update, a nearly full device, too many browser tabs"],
-        ["“My laptop won’t charge”","A damaged cable, a charger that’s too weak, a dirty or damaged port, a worn-out battery, a power strip that’s switched off"],
-        ["“Nobody can hear me on calls”","Muted in the app, the wrong microphone selected, a blocked permission, a headset mute switch, a dead headset battery"]
+        ["“The internet is slow”","A weak Wi-Fi signal, a problem at the provider, one app downloading a huge update, too many browser tabs"],
+        ["“My laptop won’t charge”","A damaged cable, a charger that’s too weak, a dirty port, a worn-out battery, a power strip that’s switched off"],
+        ["“Nobody can hear me on calls”","Muted in the app, the wrong microphone chosen, a blocked permission, a headset mute switch, a dead headset battery"]
       ]},
-      {key:"Fixing the symptom without finding the cause is guessing. A method turns guessing into a short, orderly search."}
-    ]},
-    {h:"The six steps professionals use", body:[
-      "IT support staff around the world learn a standard method. CompTIA is an organization that writes widely used IT certifications. It includes this method in its exam objectives. The current **CompTIA Tech+ (FC0-U71)** objectives list it as objective 1.4, “Explain the troubleshooting methodology”, in six steps. CompTIA’s A+ objectives use almost the same six steps:",
-      {ol:[
-        "**Identify the problem.**",
-        "**Establish a theory of probable cause** (question the obvious). If applicable, research a knowledge base or the internet.",
-        "**Test the theory** to determine the cause.",
-        "**Establish a plan of action** to resolve the problem and implement the solution.",
-        "**Verify full system functionality** and, if applicable, implement preventive measures.",
-        "**Document** findings, lessons learned, actions and outcomes."
-      ]},
-      {fig:'<svg viewBox="0 0 340 412"><defs><marker id="m71" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="29" text-anchor="middle">1 · Identify the problem</text><text class="s" x="123" y="46" text-anchor="middle">symptoms, what changed, reproduce</text><path class="d-ink" d="M123,57 L123,76" stroke-width="2" marker-end="url(#m71)"/><rect class="d-rose" x="10" y="78" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="97" text-anchor="middle">2 · Theory of probable cause</text><text class="s" x="123" y="114" text-anchor="middle">question the obvious, research</text><path class="d-ink" d="M123,125 L123,144" stroke-width="2" marker-end="url(#m71)"/><rect class="d-gold" x="10" y="146" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="165" text-anchor="middle">3 · Test the theory</text><text class="s" x="123" y="182" text-anchor="middle">one change at a time</text><path class="d-ink" d="M123,193 L123,212" stroke-width="2" marker-end="url(#m71)"/><rect class="d-sage" x="10" y="214" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="233" text-anchor="middle">4 · Plan and fix</text><text class="s" x="123" y="250" text-anchor="middle">check side effects, or escalate</text><path class="d-ink" d="M123,261 L123,280" stroke-width="2" marker-end="url(#m71)"/><rect class="d-lup" x="10" y="282" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="301" text-anchor="middle">5 · Verify, then prevent</text><text class="s" x="123" y="318" text-anchor="middle">does everything work now?</text><path class="d-ink" d="M123,329 L123,348" stroke-width="2" marker-end="url(#m71)"/><rect class="d-panel" x="10" y="350" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="369" text-anchor="middle">6 · Document</text><text class="s" x="123" y="386" text-anchor="middle">what you found, did, learned</text><path class="d-ink" d="M237,171 L316,171 L316,103 L240,103" stroke-width="2" fill="none" marker-end="url(#m71)"/><text class="s" x="276" y="124" text-anchor="middle">not</text><text class="s" x="276" y="139" text-anchor="middle">confirmed?</text><text class="s" x="276" y="154" text-anchor="middle">new theory</text></svg>', alt:"Six boxes stacked from top to bottom, with arrows. First, identify the problem (symptoms, what changed, reproduce). Second, theory of probable cause (question the obvious, research). Third, test the theory (one change at a time). Fourth, plan and fix (check side effects, or escalate). Fifth, verify, then prevent. Sixth, document. An arrow loops from step 3 back to step 2, labeled: not confirmed? new theory.", cap:"The six-step method. If a test doesn’t confirm your theory, go back to step 2 with a new one."},
-      "In everyday words:",
+      {key:"Fixing a symptom without finding its cause is guessing. A method turns guessing into a short, orderly search."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "Write two possible root causes for each of these symptoms. Use a notes app or paper. Then read on.",
+      {ol:["“My phone’s battery is empty by lunchtime.”","“The printer says it’s offline.”","“My photos don’t appear on my other phone.”"]},
+      {h:"Answer to Your turn 1"},
       {table:[
-        ["Step","In everyday words"],
-        ["1 Identify","What exactly is happening, since when, and what changed just before?"],
-        ["2 Theory","What’s the most likely cause? Start with the obvious and the cheap to check."],
-        ["3 Test","Check that one idea with one small change, and watch the result."],
-        ["4 Plan and fix","Decide on the fix, think about what it might break, then do it (or hand it to someone who can)."],
-        ["5 Verify","Does everything work now, or only the thing that was broken? Can you stop it happening again?"],
-        ["6 Document","Write down what you found and did, so next time takes five minutes."]
+        ["Symptom","Possible root causes (any two)"],
+        ["Battery empty by lunchtime","An app running all the time in the background; an old, worn battery; weak mobile signal, so the phone searches for a network; very bright screen"],
+        ["Printer says offline","The printer is switched off; it joined a different Wi-Fi network; a stuck print job; a loose USB cable"],
+        ["Photos missing on the other phone","Syncing is turned off or paused; the cloud storage is full; one phone is signed in to a different account; no internet connection"]
       ]},
-      "The loop matters. If a test shows the theory was wrong, you’ve ruled something out: go back to step 2 with the next idea. If you run out of theories, or the fix needs skills or permissions you don’t have, hand it on ([[escalation]])."
+      "If your causes are different but could really produce the symptom, they count. One symptom almost always has several possible causes. That is why you need a method."
     ]},
-    {h:"Step 1 up close: what exactly, and what changed?", body:[
-      "Most of the work happens in step 1. A clear picture of the problem often points straight at the cause. Ask yourself these questions, and write down the answers:",
+    {h:"The six steps", body:[
+      "IT support staff around the world learn the same method. CompTIA, an organization that writes widely used IT exams, lists it in six steps. Its wording is formal, so here it is in everyday words:",
+      {fig:'<svg viewBox="0 0 340 412"><defs><marker id="m71" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="29" text-anchor="middle">1 · Identify the problem</text><text class="s" x="123" y="46" text-anchor="middle">symptoms, what changed, reproduce</text><path class="d-ink" d="M123,57 L123,76" stroke-width="2" marker-end="url(#m71)"/><rect class="d-rose" x="10" y="78" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="97" text-anchor="middle">2 · Theory of probable cause</text><text class="s" x="123" y="114" text-anchor="middle">question the obvious, research</text><path class="d-ink" d="M123,125 L123,144" stroke-width="2" marker-end="url(#m71)"/><rect class="d-gold" x="10" y="146" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="165" text-anchor="middle">3 · Test the theory</text><text class="s" x="123" y="182" text-anchor="middle">one change at a time</text><path class="d-ink" d="M123,193 L123,212" stroke-width="2" marker-end="url(#m71)"/><rect class="d-sage" x="10" y="214" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="233" text-anchor="middle">4 · Plan and fix</text><text class="s" x="123" y="250" text-anchor="middle">check side effects, or escalate</text><path class="d-ink" d="M123,261 L123,280" stroke-width="2" marker-end="url(#m71)"/><rect class="d-lup" x="10" y="282" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="301" text-anchor="middle">5 · Verify, then prevent</text><text class="s" x="123" y="318" text-anchor="middle">does everything work now?</text><path class="d-ink" d="M123,329 L123,348" stroke-width="2" marker-end="url(#m71)"/><rect class="d-panel" x="10" y="350" width="226" height="46" rx="9" stroke-width="2"/><text x="123" y="369" text-anchor="middle">6 · Document</text><text class="s" x="123" y="386" text-anchor="middle">what you found, did, learned</text><path class="d-ink" d="M237,171 L316,171 L316,103 L240,103" stroke-width="2" fill="none" marker-end="url(#m71)"/><text class="s" x="276" y="124" text-anchor="middle">not</text><text class="s" x="276" y="139" text-anchor="middle">confirmed?</text><text class="s" x="276" y="154" text-anchor="middle">new theory</text></svg>', alt:"Six boxes stacked from top to bottom, with arrows. First, identify the problem (symptoms, what changed, reproduce). Second, theory of probable cause (question the obvious, research). Third, test the theory (one change at a time). Fourth, plan and fix (check side effects, or escalate). Fifth, verify, then prevent. Sixth, document. An arrow loops from step 3 back to step 2, labeled: not confirmed? new theory.", cap:"The six steps. If a test doesn’t confirm your idea, go back to step 2 with a new one."},
+      {table:[
+        ["Step (CompTIA’s name)","In everyday words"],
+        ["1 Identify the problem","What exactly is happening, where, since when, and what changed just before?"],
+        ["2 Establish a theory of probable cause","What is the most likely cause? Start with the obvious and the cheap to check."],
+        ["3 Test the theory","Check that one idea with one small change, and watch the result."],
+        ["4 Plan and implement the fix","Decide on the fix, think about what it might break, then do it."],
+        ["5 Verify, and prevent","Does everything work now? Can you stop it happening again?"],
+        ["6 Document","Write down what you found and did, so next time is faster."]
+      ]},
+      "A **theory** here just means your best guess at the cause, one you can test. If a test shows the guess was wrong, you haven’t failed: you have ruled something out. Go back to step 2 with the next guess.",
+      "This lesson practices step 1. The next lesson covers steps 2 to 6."
+    ]},
+    {h:"Step 1 up close: describe it exactly", body:[
+      "Most of the work happens in step 1. A clear picture of the problem often points straight at the cause. Ask yourself five questions, and write down the answers:",
       {list:[
         "**What exactly happens?** Not “it’s broken” but “the photo app closes as soon as I open an album”.",
-        "**Where does it happen?** One app or all of them? One website or every site? One device or every device in the house? This is called the **scope**.",
-        "**When did it start?** Today, after a trip, after a storm, gradually over months?",
-        "**What changed just before?** An update, a new app, a new cable or charger, a moved router, a dropped phone, a changed password. Problems very often follow changes.",
-        "**Is there an exact message?** Copy the [[error-message|error message]] word for word, including any [[error-code|error code]], or take a [[screenshot]]."
+        "**Where does it happen?** One app or all apps? One website or every site? One device or every device at home? This is the problem’s **scope**: how far it reaches.",
+        "**When did it start?** Today, after a trip, slowly over months?",
+        "**What changed just before?** An update, a new app, a new charger, a moved router, a dropped phone. Problems very often follow changes.",
+        "**Is there an exact message?** Copy the [[error-message|error message]] word for word, including any [[error-code|error code]] (a short number or code such as `0x80070070`), or take a [[screenshot]]."
       ]},
-      "Next, try to [[reproduce]] the problem: can you make it happen again on purpose? A problem you can reproduce can be tested, because you can check whether a change makes it go away. Problems that come and go (“sometimes the call drops”) are harder. For those, note the time and what you were doing each time it happens. Look for a pattern: only on battery, only in one room, only when a certain app is open.",
-      {ex:"Kenji’s video freezes during online meetings.\n\nWhat exactly? The picture freezes for a few seconds; the sound keeps going.\nWhere? Only in meetings, and only on his laptop. His phone is fine on the same Wi-Fi.\nWhen? For about a week.\nWhat changed? He moved his desk to the spare room last week.\nReproduce? Yes: it happens in every meeting held in that room, never in the kitchen.\n\nThe scope (only the laptop, only in one room) and the change (the move) point to a weak Wi-Fi signal in the new room, not a broken laptop or meeting app.", label:"Worked example: identifying the problem"},
-      {tip:"Start your notes before you change anything. Once you start fixing, it’s easy to forget what the problem looked like at the start."}
-    ]},
-    {h:"Theories and tests: one change at a time", body:[
-      "A [[hypothesis-tech|theory of probable cause]] is your best guess at the root cause, one you can test. Order your theories by two things: how **likely** each one is, and how **cheap** it is to check. A loose cable is both likely and quick to check, so it comes before “the motherboard has failed”.",
-      "CompTIA’s step 2 says **question the obvious**. Professionals check the obvious first because it is so often the answer: Is it plugged in and switched on? Is the volume up? Is airplane mode on? Is the monitor set to the right input? Is the app actually muted? Nobody is too experienced to check these.",
-      "The most powerful test is a **swap**: change one part of the setup for one you know works, and see whether the problem follows it.",
+      "Then try to [[reproduce]] the problem: can you make it happen again on purpose? If you can, you can test fixes, because you can check whether the problem goes away. Problems that come and go are harder. For those, note the time and what you were doing each time. Look for a pattern: only on battery, only in one room, only when one app is open.",
+      {ex:"Kenji’s video freezes during online meetings.\n\nWhat exactly? The picture freezes for a few seconds; the sound keeps going.\nWhere? Only in meetings, and only on his laptop. His phone is fine on the same Wi-Fi.\nWhen? For about a week.\nWhat changed? He moved his desk to the spare room last week.\nReproduce? Yes: it happens in every meeting in that room, never in the kitchen.\n\nThe scope (only the laptop, only one room) and the change (the move) point to a weak Wi-Fi signal in the new room, not a broken laptop or meeting app.", label:"Worked example: describing a problem"},
+      {tip:"Start your notes before you change anything. Once you start fixing, it’s easy to forget what the problem looked like at the start."},
+      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      "Mei says: “My tablet is broken.” When you ask questions, you learn these facts, in no particular order: the tablet is fine on Wi-Fi at home; she installed a new keyboard app on Saturday; since Sunday, typing in every app is slow and letters appear late; her phone types normally; there is no error message.",
+      "Write Mei’s step 1 description under the five headings: What exactly, Where, When, What changed, Exact message. Then write one sentence: which cause does it point to?",
+      {h:"Answer to Your turn 2"},
       {table:[
-        ["Swap test","If the problem goes away","If the problem stays"],
-        ["Try a different cable or charger","The original cable or charger is likely faulty","The cable wasn’t the cause; look elsewhere"],
-        ["Try the accessory on another device","Your first device or its settings are likely the cause","The accessory itself is likely the cause"],
-        ["Try another Wi-Fi network or mobile data","The home network or provider is likely the cause","The device is likely the cause"],
-        ["Try another app or browser","That app, or its settings, is likely the cause","The cause is shared: the system, account or network"],
-        ["Start in safe mode (Lesson 2)","Something that loads at startup is likely the cause","A core part of the system or hardware is more likely"]
+        ["Heading","Mei’s answer"],
+        ["What exactly","Typing is slow and letters appear late"],
+        ["Where","In every app on the tablet; her phone is fine"],
+        ["When","Since Sunday"],
+        ["What changed","A new keyboard app on Saturday"],
+        ["Exact message","None"]
       ]},
-      "Make **one change at a time**, then test. If you change three settings at once and the problem disappears, you don’t know which one fixed it. If a change makes no difference, undo it before trying the next, so you don’t leave a trail of unexplained changes.",
-      {warn:"Before any change that could lose data (resetting an app, reinstalling, factory resetting, repairing a drive), make sure your important files are backed up. Unit 2 shows how: {{backup}}."}
+      "It points to the new keyboard app. The problem appears in every app (so it isn’t one app), only on the tablet, and it started the day after the change. “Fine on Wi-Fi at home” is not a clue here: typing doesn’t need the internet. Leaving out facts that don’t matter is part of the skill."
     ]},
-    {h:"Plan, fix, verify, prevent", body:[
-      "Once a test confirms the cause, **plan** the fix before doing it. Ask: what could this fix break or delete? Do I need a password, a recovery key or an administrator account? Is this a work or school device, where IT staff should make the change? If the answer is beyond you, [[escalation|escalate]]: hand the problem, with your notes, to someone with more access or skill.",
-      "After the fix, **verify full system functionality**. That means more than “the error is gone”. Do the original task again. Check that related things still work: if you reinstalled a printer, print from two different apps; if you changed Wi-Fi settings, check that other devices still connect.",
-      "Then think about **prevention**. If a full drive caused the problem, turn on automatic cleanup. If a cheap cable caused it, label it or throw it out. If an update fixed it, make sure updates are automatic.",
-      {ex:"Amara’s printer stopped printing from her laptop (step 1: other family laptops print fine, so the scope is her laptop; she changed nothing she can think of).\nTheory: a stuck job in the print queue. Test: she opens the queue and sees one job marked “Error”. Theory confirmed.\nPlan and fix: cancel that job (nothing else is lost). She cancels it.\nVerify: she prints a test page, then a document from another app. Both work.\nPrevent: she notes that the error happened when the printer ran out of paper mid-job.\nDocument: one line in her notes file, with the date.", label:"Worked example: the whole method in five minutes"}
-    ]},
-    {h:"Document as you go", body:[
-      "Step 6 feels optional, but it turns one lucky fix into lasting skill. A short note helps when the problem returns, helps anyone you ask (Lesson 5), and can support a warranty claim.",
-      {ex:"Date: 2026-11-05.\nDevice: laptop, Windows 11 (version from Settings → System → About).\nSymptom: video freezes in meetings; sound continues.\nError message: none.\nWhat changed: desk moved to spare room.\nTests: phone fine on same Wi-Fi (laptop or location). Laptop fine in kitchen (location).\nCause: weak Wi-Fi signal in spare room.\nFix: moved the router to the hallway.\nVerified: two meetings without freezing.", label:"A troubleshooting note", mono:true},
-      "Capture evidence while the problem is visible. Take a [[screenshot]] of the error, or a photo of the screen if the device won’t let you take a screenshot, or a short screen recording of the problem happening. Devices also keep their own records, called [[log-file|log files]]. Support staff may ask for them. Windows’ **Reliability Monitor** (search for “reliability history”) shows a timeline of crashes and updates."
+    {h:"Your own problem, described", body:[
+      "A good description is short. Five lines are enough. It is also the start of the help request you will learn to write in Lesson 10, so the effort is not wasted.",
+      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      "Pick a small problem you have had with any device in the last few months. It can be solved already. Write the five step 1 lines for it, as you did for Mei. Then check your lines:",
+      {list:[
+        "**What exactly** describes something you could see or hear, not a feeling such as “it’s weird”.",
+        "**Where** says one app or all, one device or several.",
+        "**When** gives a day or a time, even a rough one.",
+        "**What changed** names one thing, or says “nothing I know of”.",
+        "**Exact message** is copied word for word, or says “none”."
+      ]},
+      "If a line fails its check, rewrite it. Keep this note: you will use it again in the next lesson and in Lesson 10."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“Troubleshooting is for technical people.”** The method is mostly careful observation and one-change-at-a-time testing.",
-        "**“If it’s fixed, it doesn’t matter what fixed it.”** If you don’t know the cause, you can’t prevent it, and the same problem may return at a worse time.",
-        "**“Checking the obvious is insulting.”** Professionals do it first because loose cables, mute buttons and airplane mode cause so many problems.",
-        "**“Reinstalling everything is the thorough option.”** It’s the drastic option: it can lose data, and it can’t fix a bad cable or a weak signal.",
+        "**“Troubleshooting is for technical people.”** The method is mostly careful looking and changing one thing at a time.",
+        "**“If it’s fixed, it doesn’t matter what fixed it.”** If you don’t know the cause, you can’t prevent it, and the problem may return at a worse time.",
+        "**“The error message is just noise.”** Its exact words are often the fastest route to the answer.",
+        "**“It happens randomly, so there’s nothing to find.”** Problems that come and go usually have a pattern. Notes reveal it."
       ]}
     ]}
    ],
    try:[
-    {id:"t1u7-l1-x1", type:"order", q:"Put the six steps of the CompTIA troubleshooting methodology in order.", items:[
-      {t:"Identify the problem", why:"First, find out exactly what is happening, its scope and what changed. Everything else depends on this."},
-      {t:"Establish a theory of probable cause (question the obvious)", why:"Second, form a testable idea of the cause, starting with the obvious and cheap to check."},
-      {t:"Test the theory to determine the cause", why:"Third, check the theory. If it isn’t confirmed, go back and form a new one."},
-      {t:"Establish a plan of action and implement the solution", why:"Fourth, once the cause is confirmed, plan the fix (and its side effects), then apply it."},
-      {t:"Verify full system functionality and, if applicable, implement preventive measures", why:"Fifth, check that everything works, not just the original symptom, and stop it recurring."},
-      {t:"Document findings, lessons learned, actions and outcomes", why:"Last, record what you found and did, so the next fix is faster."}
-    ]},
-    {id:"t1u7-l1-x2", type:"sort", q:"Sort each statement: is it a symptom (what someone notices) or a root cause (what is actually wrong)?", buckets:["Symptom","Root cause"], items:[
-      {t:"“My phone dies by lunchtime.”", b:0, why:"This is what the person notices. The cause could be an old battery, an app running constantly, or poor signal making the phone search for a network."},
-      {t:"A video app is stuck running in the background and using the processor constantly.", b:1, why:"This explains why the battery drains and the phone feels warm. It’s a cause you can fix."},
-      {t:"“The printer says it’s offline.”", b:0, why:"A message the user sees. Causes include the printer being on a different Wi-Fi network, being switched off, or a stuck queue."},
+    {id:"t1u7-l1-x2", after:0, type:"sort", q:"Sort each statement: is it a symptom (what someone notices) or a root cause (what is really wrong)?", buckets:["Symptom","Root cause"], items:[
+      {t:"“My phone dies by lunchtime.”", b:0, why:"This is what the person notices. The cause could be an old battery, an app running all the time, or a weak signal."},
+      {t:"A video app is stuck running in the background and using the processor all the time.", b:1, why:"This explains why the battery drains and the phone feels warm. It’s a cause you can fix."},
+      {t:"“The printer says it’s offline.”", b:0, why:"A message the user sees. Causes include the printer being on a different Wi-Fi network, being switched off, or a stuck print job."},
       {t:"The printer joined the neighbor’s guest Wi-Fi instead of the home network.", b:1, why:"This explains the “offline” message: the laptop and printer are on different networks."},
       {t:"“Everything is really slow today.”", b:0, why:"A symptom with many possible causes, from a big update downloading to a nearly full drive."},
-      {t:"The USB-C cable only supports slow charging, so the laptop drains faster than it charges.", b:1, why:"A specific, testable cause: swapping the cable would confirm it."}
+      {t:"The USB-C cable only supports slow charging, so the laptop uses power faster than it charges.", b:1, why:"A specific cause you can test: swapping the cable would confirm it."}
     ]},
-    {id:"t1u7-l1-x3", type:"mcq", q:"Tomás’s desktop computer shows a black screen this morning. The power light is on and he can hear the fan. Applying “question the obvious”, what should he check first?", options:[
-      {t:"That the monitor is on, plugged in and on the right input", ok:true, why:"The computer seems to be running, so the obvious, cheap checks are on the display side: the monitor’s power, its cable and its input setting. These take a minute and are common causes."},
-      {t:"Reinstall the operating system", why:"That’s drastic, slow and risky for his data, and nothing yet suggests the system is the problem. Obvious checks come first."},
-      {t:"Order a new graphics card", why:"Possible in theory, but expensive and far less likely than a loose cable or the wrong input. Test cheap theories before expensive ones."},
-      {t:"Search online for “black screen” and follow the first fix he finds", why:"Without identifying the problem first, a random fix may not match his situation and could make it worse."}
+    {id:"t1u7-l1-x1", after:1, type:"order", q:"Put the six steps of the troubleshooting method in order.", items:[
+      {t:"Identify the problem", why:"First, find out exactly what is happening, where, and what changed. Everything else depends on this."},
+      {t:"Form a theory of the likely cause (question the obvious)", why:"Second, form a guess you can test, starting with the obvious and cheap to check."},
+      {t:"Test the theory", why:"Third, check the guess. If it isn’t confirmed, go back and form a new one."},
+      {t:"Plan the fix and carry it out", why:"Fourth, once the cause is confirmed, plan the fix (and what it might break), then do it."},
+      {t:"Verify that everything works, and prevent a repeat", why:"Fifth, check that everything works, not only the original symptom."},
+      {t:"Document what you found and did", why:"Last, record what you found and did, so the next fix is faster."}
     ]},
-    {id:"t1u7-l1-x4", type:"mcq", q:"Hana’s laptop wouldn’t connect to Wi-Fi. She updated the Wi-Fi driver, turned off her VPN app, changed a DNS setting and restarted the router, all at once. Now it works. What’s the main problem with her approach?", options:[
-      {t:"She can’t tell which change fixed it", ok:true, why:"Right. Changing one thing at a time tells you the real cause. Now she doesn’t know whether the VPN, the driver, the DNS setting or the router was to blame, so she can’t prevent a repeat, and she may have left unnecessary changes behind."},
-      {t:"Nothing: the problem is fixed, so the method worked", why:"It’s fixed for now, but without knowing the cause she can’t prevent it, and the next time she’ll have to guess again."},
-      {t:"She should have reinstalled Windows instead", why:"That’s far more drastic and would also hide the cause. The issue is changing several things at once."},
-      {t:"Restarting a router can never fix Wi-Fi problems", why:"Restarting the router fixes many connection problems. It may well have been the fix, but she can’t know."}
+    {id:"t1u7-l1-x9", after:2, type:"mcq", q:"Sione’s laptop speakers crackle. Which of these facts tells him the most about the problem’s scope?", options:[
+      {t:"The crackle happens in every app, but not through his headphones", ok:true, why:"Scope means how far the problem reaches. “Every app” rules out one app; “not through headphones” points at the speakers or their settings. Two clues in one fact."},
+      {t:"The laptop is three years old", why:"Age can matter, but it says nothing about where the problem reaches."},
+      {t:"He thinks it started some time last month", why:"That is the “when” question, not the scope. It is useful, but less specific."},
+      {t:"He has already restarted the laptop once", why:"That is something he tried. It belongs in his notes, but it doesn’t describe the scope."}
     ]},
-    {id:"t1u7-l1-x5", type:"match", q:"Match each swap test with what it tells you when the problem goes away.", pairs:[
-      ["Headphones work fine when plugged into a different phone.","The first phone or its settings are the likely cause","The headphones worked elsewhere, so they aren’t the problem. Look at the original phone’s settings, port or permissions."],
-      ["The laptop charges normally with a friend’s charger and cable.","The original charger or cable is the likely cause","Swapping the power parts fixed it, so the original charger or cable is suspect."],
-      ["A website loads on mobile data but not on home Wi-Fi.","The home network or provider is the likely cause","The device and the website both work; the home network path is where the break is."],
-      ["The problem disappears in safe mode.","Something that loads at startup is the likely cause","Safe mode loads only essentials, so an extra app, driver or extension is likely to blame."],
-      ["A document opens in a different app but not in the usual one.","The usual app or its settings are the likely cause","The file is readable, so the original app (or its version or settings) is the suspect."]
-    ]},
-    {id:"t1u7-l1-x6", type:"order", q:"Lucía’s laptop has no sound from its speakers. Put her troubleshooting in a sensible order.", items:[
-      {t:"Note exactly what happens: no sound from any app, since this morning, after an update installed overnight.", why:"Identify the problem first: the scope (all apps) and the change (an overnight update) are valuable clues."},
-      {t:"Check the obvious: volume level, mute key, and which output device is selected.", why:"Question the obvious before deeper theories. A changed output device or mute is common and quick to check."},
-      {t:"Test one theory: plug in headphones to see whether sound works through them.", why:"A swap test. If headphones work, the speakers or their settings are suspect; if not, the problem is shared, such as a driver."},
-      {t:"Apply the fix she planned (for example, rolling back the audio driver), after checking it won’t delete files.", why:"Only after a test points to a cause does she plan and apply a fix, checking its side effects."},
-      {t:"Play sound in two different apps and restart to check it stays fixed, then write a short note.", why:"Verify full functionality and document. Testing more than one app confirms the fix is complete."}
-    ]},
-    {id:"t1u7-l1-x7", type:"mcq", q:"Which note would help a helper (or Lucía herself next month) the most?", options:[
-      {t:"“Phone, Android 15. Since Tuesday the camera app closes when I switch to video. Photos work. Started after installing a new filter app. Restarted twice; no change.”", ok:true, why:"It has the device and system, the exact symptom and its scope (video only), when it started, what changed, and what was already tried. A helper can go straight to testing the new filter app theory."},
-      {t:"“My phone is broken again, please help ASAP.”", why:"It gives no device details, no symptom, no timing and nothing tried. Anyone helping must start from zero."},
-      {t:"“Camera not working. Tried everything.”", why:"“Not working” and “tried everything” hide the useful details: what exactly fails and which steps were actually taken."},
-      {t:"“I think it’s a virus. Can you reinstall Android?”", why:"It jumps to a theory and a drastic fix without the facts that would let anyone test it."}
-    ]},
-      {id:"t1u7-l1-x8", type:"explain", q:"Your laptop’s sound has stopped working. Explain why you should change one thing at a time and test after each change, rather than trying several fixes at once.", hint:"If the sound comes back after three changes, which one fixed it?", model:"Each change is a test of one theory about the root cause. Suppose I turn up the volume, swap the headphones and reinstall a driver all at once, and the sound comes back. I don’t know which change fixed it, so I can’t prevent it or fix it quickly next time. I may also have changed things that didn’t need changing. Changing one thing and testing tells me clearly whether that theory was right. If a change makes no difference, I undo it before the next one, so I don’t leave a trail of unexplained changes.", points:["Says each change tests one theory about the cause", "Says several changes at once hide which one worked", "Mentions undoing a change that made no difference", "Uses an example such as the sound problem"]}
+    {id:"t1u7-l1-x7", after:3, type:"mcq", q:"Which note about a phone problem would help a helper the most?", options:[
+      {t:"“Phone, Android 15. Since Tuesday the camera app closes when I switch to video. Photos work. Started after installing a new filter app. Restarted twice; no change.”", ok:true, why:"It has the device and system, the exact symptom and its scope (video only), when it started, what changed, and what was already tried. A helper can go straight to testing the new filter app."},
+      {t:"“My phone is broken again, please help as soon as possible.”", why:"It gives no device details, no symptom, no timing and nothing tried. Anyone helping must start from zero."},
+      {t:"“Camera not working. Tried everything.”", why:"“Not working” and “tried everything” hide the useful details: what exactly fails and which steps were taken."},
+      {t:"“I think it’s a virus. Can you reinstall Android?”", why:"It jumps to a guess and a drastic fix without the facts that would let anyone test it."}
+    ]}
    ],
-   apply:{intro:"Set yourself up to troubleshoot calmly: a log to write in, the device details helpers always ask for, and quick ways to capture evidence.", tasks:[
-     {t:"Find your device’s exact model and system version", how:{
-       win:["These steps are for Windows 11. On Windows 10 the menus in this unit have other names. Use the search box in Settings and type the word in bold (such as Recovery, Microphone or Startup). Windows 10 no longer gets free security updates. Open **Start → Settings → System → About**.","Note the **Device name**, the **Edition** and **Version** under Windows specifications, and the processor and installed RAM.","Optional: open **Start**, type “reliability”, and open **View reliability history**. Look at the timeline of recent crashes and updates."],
-       mac:["Choose **Apple menu → About This Mac**.","Note the model name, the chip or processor, and the macOS version number.","Optional: for more detail, click **More Info**."],
-       chromeos:["Open **Settings → About ChromeOS**.","Note the ChromeOS version. Select **Additional details** for the model and update channel.","Optional: search your apps for **Diagnostics**, which tests battery, CPU and memory."],
-       phone:["iPhone: **Settings → General → About** shows the model name and iOS version.","Android: **Settings → About phone** shows the model and the Android version (sometimes under **Software information**). Menu names vary by maker."]
+   apply:{intro:"Get the facts that every helper asks for, and start a place to keep your notes.", tasks:[
+     {t:"Find your device’s exact model and system version (works on a phone; the Windows steps need a computer; about 10 minutes)", how:{
+       win:["Windows 10 and 11: open **Settings → System → About**. (Windows 10 no longer gets security updates. Free updates ended in October 2025, and the extra year of updates for home users (called Extended Security Updates) ended in October 2026. If your PC still runs Windows 10, plan to move to Windows 11 or another supported system. Menus in this unit can have other names on Windows 10. If a path doesn’t match, type the word in bold into the search box in Settings.)","Write down the **Edition** and **Version** under Windows specifications, and the processor and installed RAM.","Expected: something like “Windows 11 Home, version 24H2” (on an older PC, “Windows 10 Home, version 22H2”)."],
+       mac:["Choose **Apple menu → About This Mac**.","Write down the model name, the chip or processor, and the macOS version."],
+       chromeos:["Open **Settings → About ChromeOS**.","Write down the ChromeOS version. The model is usually printed on the bottom of the Chromebook or its box."],
+       phone:["iPhone: **Settings → General → About** shows the model name and iOS version.","Android: **Settings → About phone** shows the model and the Android version (sometimes under **Software information**). Names vary by maker; if you can’t find it, search Settings for “Android version”.","Expected: something like “Pixel 8, Android 16” or “Galaxy A54, Android 15”."]
      }},
-     {t:"Practice capturing evidence", how:{
-       win:["These steps are for Windows 11. Screenshot: press [[kbd:Win]] + [[kbd:Shift]] + [[kbd:S]] and drag over the area.","Screen recording: open the **Snipping Tool** app and switch it to video recording mode."],
-       mac:["Press [[kbd:Shift]] + [[kbd:Cmd]] + [[kbd:5]]. The toolbar lets you take a screenshot or record the screen."],
-       chromeos:["Press [[kbd:Ctrl]] + Show windows key for a full screenshot.","For more options, including screen recording, press [[kbd:Shift]] + [[kbd:Ctrl]] + Show windows key."],
-       phone:["iPhone: press the side button and volume up together for a screenshot (on iPhones with a Home button, press the side or top button and the Home button). For a screen recording, add **Screen Recording** to Control Center and tap it.","Android: press power and volume down together for a screenshot. Many phones have a **Screen record** tile in Quick Settings (Android 11 and later); names vary by maker."]
-     }},
-     {t:"Start a troubleshooting log", write:"Date · Device and system · Symptom · Exact message · When it started · What changed · Tests and results · Fix · Verified?", how:["Use the headings in the box below, or copy them into a note on your device.","Fill it in for any small problem you’ve had recently, even a solved one.","Keep this log somewhere you can reach from another device, in case the broken device is the one holding it."]}
-   ], proof:"Your device’s model and system version written down, a test screenshot and screen recording, and a log entry with the six headings filled in."},
+     {t:"Start a troubleshooting log (works on a phone, about 10 minutes)", write:"Date · Device and system · What exactly · Where · When it started · What changed · Exact message", how:["Make a note called “Troubleshooting log” in a notes app that syncs to your account, so you can reach it from another device if this one breaks.","Type seven headings into it, one per line. First **Date** and **Device and system** (from task 1). Then the five step 1 headings from this lesson:**What exactly**, **Where**, **When it started**, **What changed**, **Exact message**.","Add the problem from Your turn 3 as the first entry. The next lesson adds the rest of the headings: tests, fix and result."]}
+   ], proof:"Your device’s model and system version written down, and a log with one entry under the seven headings (date, device and system, and the five step 1 headings)."},
    read:[
      {book:"ics", where:"Background reading: Chapter 2, Section 2.1 “Computational Thinking”: “Decomposition”, “Logical Thinking and Pattern Recognition” and “Testing and Debugging”"},
      {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software” (troubleshooting as part of being a software user)"}
    ]
   },
-  /* ===================== LESSON 2 ===================== */
-  {id:"t1u7-l2", title:"When it won’t start, is slow, or won’t connect", minutes:55,
-   hook:{q:"Your laptop has become really slow, and an ad offers a free “speed booster” app that promises to make it like new. What’s the best move?", options:["Install it: it’s free, so there’s nothing to lose","Buy the paid version, since paid tools are safer","Skip it, and use the built-in tools to find out why it’s slow","Install it, then restart the laptop"], answer:2, reveal:"**Skip it.** Some of these apps are scams or bundle unwanted software, and the built-in tools already do the useful parts. “Slow” has many possible causes, from too many startup apps to a hot, dusty laptop, and this lesson shows how to read the clues before you fix anything."},
+  /* ===================== LESSON 2 · Test one change at a time ===================== */
+  {id:"t1u7-l6", title:"Test one change at a time, then write it down", minutes:95,
+   hook:{q:"Hana’s laptop wouldn’t connect to Wi-Fi. She changed four settings at once, and now it works. What did she lose?", options:["Nothing: it works","The chance to know which change fixed it","Her Wi-Fi password","Her files"], answer:1, reveal:"**She can’t tell which change fixed it.** So she can’t prevent it next time, and she may have left changes behind that weren’t needed. This lesson covers steps 2 to 6: guessing well, testing one change at a time, fixing safely, and writing it down."},
    goals:[
-     "Tell apart no power, no picture and a failed startup, and check each one",
-     "Use safe mode and recovery tools to find startup problems",
-     "Diagnose slowness before trying to fix it",
-     "Work out whether an internet problem is in the device, the Wi-Fi, the router or the provider"
+     "Order your guesses by how likely and how cheap to check they are",
+     "Use a swap test, and change one thing at a time",
+     "Verify a fix, prevent a repeat, and know when to hand the problem on",
+     "Write a complete troubleshooting note"
    ],
    learn:[
-    {h:"“It won’t turn on”: three different problems", body:[
-      {lead:"“It won’t turn on” can mean three quite different things. Working out which one you have saves a lot of time."},
+    {h:"Guess well: likely and cheap first", body:[
+      {lead:"In step 2 you choose what to test first. A good order saves a lot of time."},
+      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Allow extra time if you type on a phone.",
+      "A [[hypothesis-tech|theory of probable cause]] is your best guess at the root cause, one you can test. Order your guesses by two things: how **likely** each one is, and how **cheap** it is to check. A loose cable is both likely and quick to check. So it comes before “the laptop’s main circuit board has failed”.",
+      "CompTIA’s step 2 says **question the obvious**. Professionals check the obvious first because it is so often the answer. Is it plugged in and switched on? Is the volume up? Is airplane mode on? Is the monitor set to the right input? Is the app muted? Nobody is too experienced to check these.",
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Tomás’s laptop won’t charge. Write three guesses about the cause, in the order you would test them. Next to each, write the quickest test. Then read on.",
+      {h:"Answer to Your turn 1"},
       {table:[
-        ["What you see","What it suggests","First checks"],
-        ["Nothing at all: no lights, no fan, no sound, no vibration","No power is reaching the device, or the battery is completely empty","Outlet, cable, charger, power strip switch; charge for a while; hold the power button"],
-        ["Lights, fan or sounds, but a black screen","The device runs but you can’t see it","Brightness, external monitor power, cable and input, sleep mode"],
-        ["It starts, then stops, freezes or restarts in a loop","Something goes wrong while the system loads","Unplug accessories, safe mode, recovery tools (next section)"]
+        ["Guess, in order","Quickest test"],
+        ["1. The outlet or power strip is off","Plug a lamp or phone charger into the same outlet"],
+        ["2. The cable or charger is faulty","Try another charger and cable that work"],
+        ["3. The laptop’s charging port is dirty or damaged","Look inside the port with a light; try another port if it has two"],
+        ["Later: the battery is worn out","Check the battery health in the system’s settings, or ask a repair shop"]
       ]},
-      "For **no power**, check the power chain one link at a time: the outlet (try a lamp in it), the power strip’s switch, the cable, the charger, the port. Swap in ones you know work. A completely dead battery may need time: Apple advises charging an iPhone that won’t turn on for an hour before trying again, or for 30 minutes if a low-battery symbol appears.",
-      "Next, try a **forced restart**. Holding the power button for about 10 seconds turns off most stuck computers. Apple gives this step for Macs that won’t turn on. Apple also suggests disconnecting accessories, because a faulty one can stop a computer starting. Phones and Chromebooks have their own combinations:",
-      {table:[
-        ["Device","Forced restart"],
-        ["iPhone with Face ID, iPhone 8 or later, iPhone SE (2nd generation or later)","Press and quickly release volume up. Press and quickly release volume down. Then press and hold the side button until the Apple logo appears (it can take more than 10 seconds). iPhone 7 and earlier use different buttons: see Apple’s support site."],
-        ["Android","Varies by maker. Usually hold the power button, or power and a volume button together, until the phone restarts. This can take from a few seconds to a minute (Google says up to 60 seconds on Pixel phones). Check your maker’s support site"],
-        ["Chromebook","A **hard reset**: turn it off, then hold Refresh and tap Power, releasing Refresh when it starts. Google says this can delete some files in Downloads, so try it only after other fixes"]
-      ]},
-      "For a **black screen**, question the obvious: is the brightness turned all the way down? Is an external monitor switched on, firmly cabled and set to the right input (Lesson 4)? On Windows, Microsoft notes that pressing [[kbd:Win]] + [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:B]] resets the graphics driver and can bring a picture back.",
-      {warn:"Stop and get help if there is a burning smell, smoke, a swollen battery, liquid damage or a device too hot to hold. Unit 1’s {{device-first-aid}} entry explains what to do."}
+      "Your exact order may differ a little. What matters is that the cheap checks (outlet, cable, charger) come before the expensive ones (battery, repair)."
     ]},
-    {h:"Startup trouble: safe mode and recovery tools", body:[
-      "When a device starts but misbehaves, the cause may be something that loads with it: a startup app, a [[driver]] or an extension. [[safe-mode|Safe mode]] starts the system with only its essential parts. It is like a restaurant opening with only the core kitchen staff, to see whether the problem is the kitchen or one of the extra helpers.",
-      {key:"If a problem **disappears** in safe mode, something extra that loads at startup is the likely cause. If it **stays**, look at the core system or the hardware."},
+    {h:"Swap tests: one change at a time", body:[
+      "The most useful test is a [[swap-test|swap test]]. Change one part for one you know works, and see whether the problem follows it.",
       {table:[
-        ["Device","How to start in safe mode (as documented by the maker)"],
-        ["Windows 11","Open the [[recovery-environment|Windows Recovery Environment]]: **Settings → System → Recovery**, then next to **Advanced startup** choose **Restart now** (or hold [[kbd:Shift]] while you choose **Restart**). Then **Troubleshoot → Advanced options → Startup Settings → Restart**, and press **4** (or F4) for Safe Mode, **5** (or F5) for Safe Mode with Networking"],
-        ["Mac with Apple silicon","Shut down. Press and hold the power button until “Loading startup options” appears. Select your disk, hold [[kbd:Shift]] and click **Continue in Safe Mode**"],
-        ["Mac with Intel processor","Turn on or restart and immediately hold [[kbd:Shift]] until the login window appears"],
-        ["Android","Varies by maker. On Google Pixel 6 and later: hold power and volume up, then touch and hold **Power off** or **Restart** and tap OK. “Safe mode” appears at the bottom of the screen"],
-        ["iPhone and Chromebook","No user safe mode. On a Chromebook, turn off extensions one at a time; on an iPhone, update iOS and remove recently added apps"]
+        ["Swap test","If the problem goes away","If the problem stays"],
+        ["A different cable or charger","The first cable or charger is likely faulty","The cable wasn’t the cause; look elsewhere"],
+        ["The accessory on another device","Your first device or its settings are likely the cause","The accessory itself is likely the cause"],
+        ["Mobile data instead of Wi-Fi","The home network or provider is likely the cause","The device is likely the cause"],
+        ["Another app or browser","That app, or its settings, is likely the cause","The cause is shared: the system, the account or the network"]
       ]},
-      "To leave safe mode, restart normally. On a Mac, **Safe Boot** appears in the menu bar while you’re in safe mode. On Android, Google notes that safe mode removes some Home screen widgets, so take a screenshot of your Home screen first.",
-      "On Windows, the recovery environment offers more than safe mode. It has **Startup Repair**, **Uninstall updates** (useful when problems began straight after an update), **System Restore** and **Reset this PC** (Lesson 5). Microsoft says that if Windows fails to start properly several times in a row, it opens the recovery environment by itself. If your drive is encrypted with BitLocker, some tools ask for the BitLocker recovery key. So know where yours is saved (often in your Microsoft account)."
-    ]},
-    {h:"Why is it slow? Diagnose before you fix", body:[
-      "“Slow” is a symptom with many causes. Buying a new device without diagnosing first is like buying new tires when the handbrake is on. Look for clues:",
+      "Make **one change at a time**, then test. If you change three settings at once and the problem disappears, you don’t know which one fixed it. If a change makes no difference, undo it before you try the next one. That way you don’t leave behind changes nobody can explain.",
+      {warn:"Before any change that could lose data (resetting an app, reinstalling, a factory reset), make sure your important files are backed up. Unit 2 shows how: {{backup}}."},
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "Do a real swap test. On your phone, open any website on Wi-Fi. Then turn Wi-Fi off, so the phone uses mobile data, and open the same site. Turn Wi-Fi back on afterward. (No mobile data? Use two different websites instead.) Write one line: what changed, and what the result tells you.",
+      ]},
+    {h:"Answer to Your turn 2", body:[
       {table:[
-        ["Clue","Likely cause","How to check"],
-        ["Slow for the first few minutes after turning on","Too many [[startup-apps|startup apps]]","Windows: **Settings → Apps → Startup**. Mac: **System Settings → General → Login Items & Extensions**"],
-        ["Slow all the time; one app near the top of the list","An app using lots of processor or memory","{{task-manager}} (Task Manager or Activity Monitor), sorted by CPU and Memory"],
-        ["Slow, and storage almost full","No room for temporary files and updates","Storage settings (Lesson 3 and {{storage-full}})"],
-        ["Fan loud, device hot, slows during long tasks","Heat: the device slows itself down to cool off","Vents blocked by a bed or lap? Dust? Charge and use it on a hard surface"],
-        ["Slow for hours after a big update","Normal background work, such as indexing files","Leave it on and plugged in for a while, then check again"],
-        ["Only websites are slow, other apps are fine","The network, not the device","Next section; Unit 4’s {{bandwidth-latency}}"],
-        ["Browser slow with many tabs or extensions","Each tab and extension uses memory","Close tabs, remove extensions you don’t use"]
+        ["What you saw","What it tells you"],
+        ["The site opened both ways","Both paths work. If a problem appears later on only one path, you know where to look"],
+        ["It opened on mobile data, not on Wi-Fi","The phone is fine. The home network or the provider is the suspect"],
+        ["It failed both ways","The phone or the website is the suspect, not the home network"]
       ]},
-      {ex:"Priya’s three-year-old laptop takes ten minutes to become usable after she signs in. Task Manager’s **Startup apps** tab lists 14 apps set to start automatically, including two game launchers, a printer tool, a music app and a chat app she never uses on this laptop. She turns off the ones she doesn’t need at sign-in (she doesn’t uninstall them). After a restart, the laptop is usable in about a minute. Verify: her antivirus and cloud storage app still start, because she left those on.", label:"Worked example: diagnosing a slow start"},
-      {warn:"Avoid “PC cleaner”, “speed booster” and “driver updater” apps from ads or pop-ups. The built-in tools do the useful parts, and some of these apps are scams or bundle unwanted software."}
+      "You changed one thing (the network) and kept everything else the same. That is what makes the result mean something."
     ]},
-    {h:"No internet: find where the break is", body:[
-      "To reach a website, your request travels through a chain: your **device**, its **Wi-Fi** connection, the [[router]], the [[modem]] (sometimes in the same box) and your [[isp|internet service provider]] (Unit 4: {{home-network}}). A break anywhere looks the same: “no internet”. Ask questions that rule out whole sections at once.",
-      {fig:'<svg viewBox="0 0 340 392"><defs><marker id="m72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="41" text-anchor="middle">Just one site or app?</text><rect class="d-sage" x="236" y="10" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="32" text-anchor="middle">That site may</text><text class="s" x="284" y="48" text-anchor="middle">be down: wait</text><path class="d-ink" d="M197,36 L233,36" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="28" text-anchor="middle">yes</text><path class="d-ink" d="M103,63 L103,90" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="81">no</text><rect class="d-lup" x="10" y="92" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="114" text-anchor="middle">Other devices on this</text><text x="103" y="132" text-anchor="middle">Wi-Fi working?</text><rect class="d-sage" x="236" y="92" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="114" text-anchor="middle">Fix this</text><text class="s" x="284" y="130" text-anchor="middle">device first</text><path class="d-ink" d="M197,118 L233,118" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="110" text-anchor="middle">yes</text><path class="d-ink" d="M103,145 L103,172" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="163">no</text><rect class="d-lup" x="10" y="174" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="196" text-anchor="middle">Works after restarting</text><text x="103" y="214" text-anchor="middle">router and modem?</text><rect class="d-sage" x="236" y="174" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="196" text-anchor="middle">Fixed: note</text><text class="s" x="284" y="212" text-anchor="middle">what worked</text><path class="d-ink" d="M197,200 L233,200" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="192" text-anchor="middle">yes</text><path class="d-ink" d="M103,227 L103,254" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="245">no</text><rect class="d-lup" x="10" y="256" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="278" text-anchor="middle">Provider reports</text><text x="103" y="296" text-anchor="middle">an outage?</text><rect class="d-sage" x="236" y="256" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="278" text-anchor="middle">Wait for the</text><text class="s" x="284" y="294" text-anchor="middle">provider’s fix</text><path class="d-ink" d="M197,282 L233,282" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="274" text-anchor="middle">yes</text><path class="d-ink" d="M103,309 L103,336" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="327">no</text><rect class="d-rose" x="10" y="338" width="322" height="46" rx="9" stroke-width="2"/><text x="171" y="357" text-anchor="middle">Contact the provider</text><text class="s" x="171" y="374" text-anchor="middle">with your notes and test results</text></svg>', alt:"A vertical decision tree. Question 1: Just one site or app? Yes: that site may be down, wait. No: question 2: Other devices on this Wi-Fi working? Yes: fix this device first. No: question 3: Works after restarting router and modem? Yes: fixed, note what worked. No: question 4: Provider reports an outage? Yes: wait for the provider’s fix. No: contact the provider with your notes and test results.", cap:"A no-internet decision tree. Each “no” rules out part of the chain and moves you one step further from your device."},
-      {list:[
-        "**Just one site or app?** If everything else works, the problem is probably that service. It may be down for everyone, or its address may not be resolving. Try again later, or check its official status page.",
-        "**Other devices on the same Wi-Fi working?** If your phone works but your laptop doesn’t, the network is fine and the problem is the laptop. Go to the device fixes below.",
-        "**Works after restarting the router and modem?** If no device can connect, restart the network equipment the way Microsoft describes (next section).",
-        "**Provider reports an outage?** Use mobile data to check your provider’s status page or app. If there’s an outage, waiting is the fix. If not, contact the provider with your notes."
-      ]},
-      {tip:"“Connected, no internet” is a valuable clue. It means your device reached the router over Wi-Fi, but the router isn’t reaching the internet (or isn’t handing out working settings). Look past the Wi-Fi link: router, modem, provider."}
+    {h:"Plan, fix, verify, prevent", body:[
+      "Once a test confirms the cause, **plan** the fix before you do it. Ask: what could this fix break or delete? Do I need a password or an administrator account? Is this a work or school device, where IT staff should make the change?",
+      "If the answer is beyond you, [[escalation|escalate]]. That means handing the problem, with your notes, to someone with more skill or access: a help desk, a repair shop, or a friend who knows more. Escalating is part of the method, not a failure.",
+      "After the fix, **verify**. That means more than “the error is gone”. Do the original task again. Check that related things still work: if you reinstalled a printer, print from two apps; if you changed Wi-Fi settings, check that other devices still connect.",
+      "Then think about **prevention**. If a full drive caused the problem, turn on automatic cleanup. If a cheap cable caused it, label it or throw it out. If an update fixed it, make sure updates are automatic.",
+      {ex:"Amara’s printer stopped printing from her laptop. Other laptops at home print fine, so the scope is her laptop.\nGuess: a stuck job in the print queue (the list of documents waiting to print). Test: she opens the queue and sees one job marked “Error”. Guess confirmed.\nPlan and fix: canceling that job loses nothing. She cancels it.\nVerify: she prints a test page, then a document from another app. Both work.\nPrevent: the error happened when the printer ran out of paper in the middle of a job, so she now checks the paper before long print jobs.\nDocument: one entry in her log, with the date.", label:"Worked example: all six steps in five minutes"}
     ]},
-    {h:"Fixes for each part of the chain", body:[
-      {table:[
-        ["Where the break is","What to try"],
-        ["This device","Turn airplane mode off and Wi-Fi on. **Forget** the network and join it again (you’ll need the Wi-Fi password). Restart. Install updates. Check the date and time are correct. As a last step, reset network settings (below)"],
-        ["Wi-Fi signal","Move closer to the router to test. Thick walls, floors and some appliances weaken the signal. Unit 4’s {{wifi-mobile-data}} explains why"],
-        ["Router and modem","[[power-cycle|Power-cycle]] them. Unplug the router, then the modem. Wait at least 30 seconds. Plug in the modem first and wait for its lights to settle. Then plug in the router and wait a few minutes (Microsoft’s order)."],
-        ["Provider","Check for an outage using mobile data; check cables into the modem; contact the provider"]
-      ]},
-      "Resetting network settings is a **last resort**. It removes saved Wi-Fi networks and passwords. On Windows, it also removes and reinstalls network adapters, so you may need to reinstall VPN software afterwards.",
-      {list:[
-        "**Windows 11:** **Settings → Network & internet → Advanced network settings → Network reset → Reset now**. For a guided check first, Microsoft recommends the network troubleshooter in the **Get Help** app.",
-        "**iPhone:** **Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings**.",
-        "**Android:** usually **Settings → System → Reset options**. Newer Pixel phones split this into **Reset Mobile Network Settings** and **Reset Bluetooth & Wi-Fi**; older phones show one item, **Reset Wi-Fi, mobile & Bluetooth**. On Samsung phones try **General management → Reset → Reset network settings**. Names vary by maker.",
-        "**Mac and Chromebook:** remove the network from the list of known networks in Wi-Fi settings, then join it again."
-      ]},
-      {ex:"Sione’s whole household lost internet. Two phones and a laptop all show “connected, no internet” (so the devices and the Wi-Fi link are fine; scope: everything). He power-cycles the modem and router in Microsoft’s order. Still nothing. On mobile data he opens his provider’s status page: a fault is listed in his area, with an estimated fix time. He stops changing settings, notes the time, and uses his phone as a [[hotspot]] for an urgent email.", label:"Worked example: following the tree"}
+    {h:"Write it down", body:[
+      "Step 6 feels optional, but it turns one lucky fix into a skill. A short note helps when the problem returns, helps anyone you ask, and can support a warranty claim.",
+      {ex:"Date: 2026-11-05\nDevice: laptop, Windows 11 Home 24H2\nWhat exactly: video freezes in meetings; sound continues\nWhere: laptop only, spare room only\nWhen: since last week\nWhat changed: desk moved to spare room\nExact message: none\nTests: phone fine on same Wi-Fi; laptop fine in kitchen\nCause: weak Wi-Fi signal in spare room\nFix: moved the router to the hallway\nVerified: two meetings without freezing", label:"A troubleshooting note", mono:true},
+      "Capture evidence while the problem is visible: a screenshot of the error, a photo of the screen if you can’t take a screenshot, or a short screen recording. Devices also keep their own records of events and errors, called [[log-file|log files]]. Support staff may ask for them. On Windows 10 and 11, **Reliability Monitor** (search Start for “reliability history”) shows a timeline of crashes and updates.",
+      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      "Go back to the log entry you started in the last lesson. Add four headings: **Tests**, **Cause**, **Fix**, **Verified**. Fill them in for your problem. If you never solved it, write what you would test first, and “not yet” under the others.",
+      "Check: every test changed only one thing; **Verified** says how you checked, not only “yes”. Compare the shape with the note above: eleven short lines."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“Full Wi-Fi bars means the internet works.”** Bars only show the signal between you and the router. The router’s link to the provider can still be down.",
-        "**“A slow computer needs more RAM.”** Sometimes. But startup apps, full storage, heat or a slow network are just as common, and cost nothing to fix.",
-        "**“Safe mode deletes things.”** It loads less, but it doesn’t remove your files. (Android may remove some Home screen widgets, which you can add back.)"
+        "**“Checking the obvious is insulting.”** Professionals do it first, because loose cables, mute buttons and airplane mode cause so many problems.",
+        "**“Changing several things at once is faster.”** It feels faster, but you end up not knowing the cause.",
+        "**“Reinstalling everything is the thorough option.”** It’s the drastic option. It can lose data, and it can’t fix a bad cable or a weak signal.",
+        "**“Asking for help means I failed.”** Escalating with good notes is step 4 of the method."
       ]}
     ]}
    ],
    try:[
-    {id:"t1u7-l2-x1", type:"order", q:"Mei’s laptop says “No internet”. Put the questions of the decision tree in the order that rules things out most efficiently.", items:[
-      {t:"Is it just one website or app?", why:"First check the scope. If only one service fails, the problem is that service, not the network."},
-      {t:"Do other devices on the same Wi-Fi work?", why:"Next, separate the device from the network. If others work, focus on Mei’s laptop."},
-      {t:"Does it work after restarting the router and modem?", why:"If no device works, restart the network equipment, which fixes many home network faults."},
-      {t:"Does the provider report an outage?", why:"If restarting doesn’t help, check (on mobile data) whether the provider has a fault."},
-      {t:"Contact the provider with notes on what was tested", why:"Last, hand it on with evidence. Your notes save time on the support call."}
+    {id:"t1u7-l1-x3", after:0, type:"mcq", q:"Tomás’s desktop computer shows a black screen this morning. The power light is on and he can hear the fan. Using “question the obvious”, what should he check first?", options:[
+      {t:"That the monitor is on, plugged in and set to the right input", ok:true, why:"The computer seems to be running, so the obvious, cheap checks are on the display side: the monitor’s power, its cable and its input setting. These take a minute and are common causes."},
+      {t:"Reinstall the operating system", why:"That’s drastic, slow and risky for his data, and nothing yet suggests the system is the problem. Obvious checks come first."},
+      {t:"Order a new graphics card (the part that draws the picture)", why:"Possible, but expensive and far less likely than a loose cable or the wrong input. Test cheap guesses before expensive ones."},
+      {t:"Search online for “black screen” and follow the first fix he finds", why:"Without describing the problem first, a random fix may not match his situation and could make it worse."}
     ]},
-    {id:"t1u7-l2-x2", type:"sort", q:"Where in the chain is each problem most likely to be?", buckets:["This device","Home network (Wi-Fi, router, modem)","Provider or the website"], items:[
-      {t:"Ana’s phone can’t load anything at home, but her partner’s phone on the same Wi-Fi works fine.", b:0, why:"Another device works on the same network, so the network is fine. Ana’s phone (or its Wi-Fi settings) is the suspect."},
-      {t:"Every device in the house shows “connected, no internet”, and restarting the router and modem fixes it.", b:1, why:"All devices failed and restarting the network equipment fixed it, so the home network equipment was the cause."},
-      {t:"One shopping site won’t load on any device, on Wi-Fi or mobile data. Other sites work.", b:2, why:"Only one site fails, everywhere. The site itself is the likely problem."},
-      {t:"No device works; restarting the router doesn’t help; the provider’s app shows a fault in the area.", b:2, why:"The provider has reported an outage. Waiting for their fix is the answer."},
-      {t:"Dmitri’s laptop works in the living room but loses Wi-Fi in the back bedroom; his phone does too.", b:1, why:"Both devices drop in the same room, so the Wi-Fi signal (router placement or range) is the issue, not either device."},
-      {t:"A laptop is in airplane mode after a flight.", b:0, why:"A setting on this one device. Turning airplane mode off fixes it."}
+    {id:"t1u7-l1-x5", after:2, type:"match", q:"Match each swap test with what it tells you when the problem goes away.", pairs:[
+      ["Headphones work fine when plugged into a different phone.","The first phone or its settings are the likely cause","The headphones worked elsewhere, so they aren’t the problem. Look at the first phone’s settings, port or permissions."],
+      ["The laptop charges normally with a friend’s charger and cable.","The original charger or cable is the likely cause","Swapping the power parts fixed it, so the original charger or cable is suspect."],
+      ["A website loads on mobile data but not on home Wi-Fi.","The home network or provider is the likely cause","The device and the website both work; the break is in the home network path."],
+      ["A document opens in a different app but not in the usual one.","The usual app or its settings are the likely cause","The file is readable, so the original app (or its version or settings) is the suspect."]
     ]},
-    {id:"t1u7-l2-x3", type:"mcq", q:"Oluwaseun’s Windows laptop keeps showing error pop-ups a minute after every sign-in. In Safe Mode, the pop-ups don’t appear. What does that suggest?", options:[
-      {t:"Something that loads at startup is the likely cause", ok:true, why:"It could be an app or a driver. Safe mode loads only the essentials. The problem disappearing there points to an extra app, service or driver that normally starts with Windows. Next step: check startup apps and recently installed software."},
-      {t:"The hardware is failing", why:"Hardware faults usually persist in safe mode, because the same hardware is used. The problem vanishing in safe mode points away from hardware."},
-      {t:"He should stay in safe mode permanently", why:"Safe mode is a diagnostic tool. Many features and drivers are missing there. Use it to find the cause, then fix the cause and start normally."},
-      {t:"Windows itself is damaged and must be reinstalled from scratch", why:"If core Windows were damaged, problems would usually appear in safe mode too. The test points to an add-on, which is a much smaller fix."}
+    {id:"t1u7-l1-x4", after:2, type:"mcq", q:"Hana’s laptop wouldn’t connect to Wi-Fi. She updated the Wi-Fi software, turned off a security app, changed a network setting and restarted the router, all at once. Now it works. What’s the main problem with her approach?", options:[
+      {t:"She can’t tell which change fixed it", ok:true, why:"Right. Changing one thing at a time tells you the real cause. Now she doesn’t know which of the four changes mattered, so she can’t prevent a repeat, and she may have left changes behind that weren’t needed."},
+      {t:"Nothing: the problem is fixed, so the method worked", why:"It’s fixed for now, but without knowing the cause she can’t prevent it, and next time she’ll have to guess again."},
+      {t:"She should have reinstalled Windows instead", why:"That’s far more drastic and would also hide the cause. The issue is changing several things at once."},
+      {t:"Restarting a router can never fix Wi-Fi problems", why:"Restarting the router fixes many connection problems. It may well have been the fix, but she can’t know."}
     ]},
-    {id:"t1u7-l2-x4", type:"match", q:"Match each clue to the most likely cause of slowness.", pairs:[
-      ["Slow for several minutes after signing in, then fine","Too many apps set to start automatically","A slow start that settles down points to startup apps. Check the Startup list."],
-      ["Fan roaring, bottom of the laptop hot, slows during long video exports","Heat: the device is slowing itself down to cool off","Devices reduce speed when they get too hot. Check the vents and use a hard surface."],
-      ["Only web pages are slow; offline apps are quick","The network, not the computer","If the device is fast offline, the bottleneck is the connection."],
-      ["Storage shows 1 GB free; updates keep failing","Storage almost full","With no free space, temporary files and updates have nowhere to go."],
-      ["Slow for an afternoon right after a major update","Normal background work, such as file indexing","Systems often re-index and optimize after a big update. Waiting is usually the fix."]
+    {id:"t1u7-l1-x6", after:3, type:"order", q:"Lucía’s laptop has no sound from its speakers. Put her troubleshooting in a sensible order.", items:[
+      {t:"Note exactly what happens: no sound from any app, since this morning, after an update installed overnight.", why:"Identify the problem first: the scope (all apps) and the change (an overnight update) are useful clues."},
+      {t:"Check the obvious: volume level, mute key, and which output device is chosen.", why:"Question the obvious before deeper guesses. A changed output device or mute is common and quick to check."},
+      {t:"Test one guess: plug in headphones to see whether sound works through them.", why:"A swap test. If headphones work, the speakers or their settings are suspect; if not, the problem is shared, such as the sound software."},
+      {t:"Apply the fix she planned (for example, removing the overnight update), after checking it won’t delete files.", why:"Only after a test points to a cause does she plan and apply a fix, checking what it might break."},
+      {t:"Play sound in two different apps and restart to check it stays fixed, then write a short note.", why:"Verify and document. Testing more than one app confirms the fix is complete."}
     ]},
-    {id:"t1u7-l2-x5", type:"mcq", q:"Every device in Fatima’s flat shows “connected, no internet”. What does “connected” tell her?", options:[
-      {t:"The devices reached the router; the problem is further along", ok:true, why:"Right. “Connected” describes the Wi-Fi link to the router. “No internet” means the router isn’t getting through, so the problem is the router, modem or provider. She should power-cycle the router and modem, then check for an outage."},
-      {t:"All the devices have broken Wi-Fi hardware", why:"Several devices failing in the same way at once points to something they share: the router, modem or provider."},
-      {t:"She should reset the network settings on every one of her devices", why:"That’s a last resort for one misbehaving device, and it wipes saved Wi-Fi passwords. Here the devices are fine; the break is past the Wi-Fi link."},
-      {t:"The Wi-Fi password has been changed", why:"With a wrong password the devices wouldn’t show “connected” at all."}
+    {id:"t1u7-l1-x8", after:4, type:"explain", q:"Your laptop’s sound has stopped working. Explain why you should change one thing at a time and test after each change, rather than trying several fixes at once.", hint:"If the sound comes back after three changes, which one fixed it?", model:"Each change is a test of one guess about the root cause. Suppose I turn up the volume, swap the headphones and reinstall the sound software all at once, and the sound comes back. I don’t know which change fixed it, so I can’t prevent it or fix it quickly next time. I may also have changed things that didn’t need changing. Changing one thing and testing tells me clearly whether that guess was right. If a change makes no difference, I undo it before the next one.", points:["Says each change tests one guess about the cause", "Says several changes at once hide which one worked", "Mentions undoing a change that made no difference", "Uses an example such as the sound problem"]}
+   ],
+   apply:{intro:"Practice the steps on something real, and set up quick ways to capture evidence.", tasks:[
+     {t:"Capture evidence (works on a phone, about 10 minutes)", how:{
+       win:["Windows 10 and 11: press [[kbd:Win]] + [[kbd:Shift]] + [[kbd:S]] to take a screenshot of part of the screen. Windows 11’s Snipping Tool can also record the screen; on Windows 10, the Xbox Game Bar ([[kbd:Win]] + [[kbd:G]]) can record one app window.","Take a screenshot of **Settings → System → About** and save it in your log."],
+       mac:["Press [[kbd:Shift]] + [[kbd:Cmd]] + [[kbd:5]]. The toolbar lets you take a screenshot or record the screen.","Take a screenshot of **About This Mac** and save it in your log."],
+       chromeos:["Press [[kbd:Shift]] + [[kbd:Ctrl]] + the Show windows key (top row, a rectangle with two lines beside it). The toolbar lets you take a screenshot or record the screen.","Take a screenshot of **Settings → About ChromeOS**."],
+       phone:["Take a screenshot of your phone’s **About** page (from the last lesson) and add it to your log.","Find screen recording too: on iPhone it is a control in Control Center (you may need to add it in Control Center’s edit view); on most Android phones it is a **Screen record** tile in Quick Settings. Record five seconds, then delete it."]
+     }},
+     {t:"Run a full case (works on a phone, about 15 minutes)", how:["Choose a small, safe problem you have now: a slow app, a Bluetooth speaker that connects late, a website that loads badly.","Write step 1 (the five lines), then three guesses in order of likely and cheap.","Test the first guess with one change. Write the result. Undo the change if it made no difference.","Keep going until something works or you run out of guesses. Then fill in Cause, Fix and Verified, or write “escalate” and who you would ask."], write:"Your full log entry for the case"}
+   ], proof:"A complete log entry with all eleven headings, and a screenshot saved with it."},
+   read:[
+     {book:"ics", where:"Background reading: Chapter 2, Section 2.1 “Computational Thinking”: “Testing and Debugging”"}
+   ]
+  },
+  /* ===================== LESSON 3 · Won’t turn on or start ===================== */
+  {id:"t1u7-l2", title:"When it won’t turn on or start", minutes:85,
+   hook:{q:"Your laptop’s fan spins and a light comes on, but the screen stays black. Which kind of “won’t turn on” is this?", options:["No power at all","Power, but no picture","A failed startup","A dead battery"], answer:1, reveal:"**Power, but no picture.** Lights and a fan mean power is reaching the laptop. So you check the display side first, not the charger. “It won’t turn on” can mean three different problems, and each has its own first checks."},
+   goals:[
+     "Tell apart no power, no picture and a failed startup, and check each one",
+     "Force a stuck device to restart",
+     "Explain what safe mode tells you, and what recovery tools are for",
+     "Know when to stop and get help to avoid losing data"
+   ],
+   learn:[
+    {h:"Three kinds of “won’t turn on”", body:[
+      {lead:"“It won’t turn on” can mean three quite different things. Working out which one you have saves a lot of time."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 2 **work on a phone**; Your turn 3 **needs a computer** (Windows, Mac or Chromebook). Allow extra time if you type on a phone.",
+      {table:[
+        ["What you see","What it suggests","First checks"],
+        ["Nothing at all: no lights, no fan, no sound, no vibration","No power is reaching the device, or the battery is completely empty","Outlet, cable, charger, power strip switch; charge for a while; hold the power button"],
+        ["Lights, fan or sounds, but a black screen","The device runs but you can’t see it","Brightness, external monitor power, cable and input"],
+        ["It starts, then stops, freezes or restarts again and again","Something goes wrong while the system loads","Unplug accessories, then safe mode or recovery tools (below)"]
+      ]},
+      "For **no power**, check the power chain one link at a time: the outlet (try a lamp in it), the power strip’s switch, the cable, the charger, the port. Swap in ones you know work. A completely empty battery may need time. Apple advises charging an iPhone that won’t turn on for an hour before trying again.",
+      "Next, try a [[forced-restart|forced restart]]. This turns a stuck device off without the usual shutdown. Holding the power button for about 10 seconds turns off most stuck computers. Phones have their own button combinations, and they differ by model: an iPhone with Face ID uses volume up, volume down, then a long press of the side button. On Android it varies by maker; often you hold the power button, or power and a volume button, for up to a minute. Your maker’s support site has the exact steps for your model.",
+      "For a **black screen**, question the obvious: is the brightness all the way down? Is an external monitor switched on, firmly cabled and set to the right input? On Windows, pressing [[kbd:Win]] + [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:B]] restarts the graphics software and can bring a picture back.",
+      {warn:"Stop and get help if there is a burning smell, smoke, a swollen battery, liquid damage, or a device too hot to hold. Unplug it only if that is safe. Unit 1’s {{device-first-aid}} entry explains what to do."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "For each case, write which kind of “won’t turn on” it is, and the first thing you would check.",
+      {ol:["Priya’s phone shows nothing and doesn’t vibrate. It was at 3% last night and she forgot to charge it.","Dmitri’s desktop shows the maker’s logo, then restarts, again and again.","Ana’s laptop light is on and the keyboard lights up, but the screen is black."]},
+      {h:"Answer to Your turn 1"},
+      {table:[
+        ["Case","Kind","First check"],
+        ["Priya","No power (empty battery)","Charge it for up to an hour with a charger and cable that work, then try again"],
+        ["Dmitri","A failed startup","Unplug accessories (USB drives, printers), then try again; next, safe mode or recovery tools"],
+        ["Ana","Power, but no picture","Turn up the brightness; if a monitor is attached, check its power, cable and input"]
+      ]}
     ]},
-    {id:"t1u7-l2-x6", type:"order", q:"Put Microsoft’s steps for restarting a modem and router in order.", items:[
-      {t:"Unplug the router’s power cable, then the modem’s.", why:"Both boxes need to be fully off so they start fresh."},
-      {t:"Wait at least 30 seconds.", why:"This gives the equipment time to clear its state completely."},
-      {t:"Plug the modem back in first and wait for its lights to stop blinking.", why:"The modem connects to the provider. It needs to be ready before the router asks it for a connection."},
-      {t:"Plug the router back in and wait a few minutes.", why:"The router then connects through the ready modem and starts handing out connections to your devices."},
-      {t:"Test the connection on one device and note the result.", why:"Verify, and document. If it still fails, the next step is checking for a provider outage."}
+    {h:"Safe mode: start with only the essentials", body:[
+      "When a device starts but misbehaves, the cause may be something extra that loads with it: an app that starts automatically, a [[driver]] (the small program that lets the system use a piece of hardware), or a browser extension. [[safe-mode|Safe mode]] starts the system with only its essential parts. It is like a restaurant opening with only the core kitchen staff, to see whether the problem is the kitchen or one of the extra helpers.",
+      {key:"If a problem **disappears** in safe mode, something extra that loads at startup is the likely cause. If it **stays**, look at the core system or the hardware."},
+      "Safe mode doesn’t delete your files. To leave it, restart normally. How you get there depends on the device:",
+      {table:[
+        ["Device","How to start in safe mode"],
+        ["Windows 10 and 11","From the recovery tools (next section): **Troubleshoot → Advanced options → Startup Settings → Restart**, then press **4** for Safe Mode"],
+        ["Mac","Apple silicon: shut down, hold the power button until startup options appear, select your disk, hold [[kbd:Shift]] and click **Continue in Safe Mode**. Intel: start up and hold [[kbd:Shift]] until the login window appears. On both kinds of Mac, **Safe Boot** then shows in the menu bar of the login window (not after you sign in)"],
+        ["Android","Varies by maker. First open the power-off menu: on some phones, hold the power button; on Pixel and newer Samsung phones, press the power button and a volume button together, or tap the power icon in Quick Settings. Then touch and hold **Power off** (or **Restart**) until a safe mode message appears. “Safe mode” then shows at the bottom of the screen"],
+        ["iPhone and Chromebook","No safe mode you can choose. On a Chromebook, turn off browser extensions one at a time; on an iPhone, update iOS and remove recently added apps"]
+      ]},
+      {tip:"On Android, safe mode can remove some Home screen widgets. Take a screenshot of your Home screen first, so you can put them back."},
+      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      "Oluwaseun’s laptop shows error pop-ups a minute after every sign-in. He starts it in safe mode, and the pop-ups don’t appear. Write two sentences: what this result tells him, and what he should test next.",
     ]},
-    {id:"t1u7-l2-x7", type:"mcq", q:"Kenji’s Mac won’t turn on at all: no sound, no light, nothing on screen. What should he try first?", options:[
-      {t:"Check the power cable, adapter and outlet", ok:true, why:"He should swap in ones that work, then press and hold the power button for about 10 seconds. These are Apple’s first steps for a Mac that doesn’t turn on, and they test the cheapest, most likely causes. Unplugging accessories is the next step."},
+    {h:"Answer to Your turn 2", body:[
+      {table:[
+        ["Question","Model answer"],
+        ["What it tells him","Something extra that loads at startup causes the pop-ups, such as an app that starts automatically. The hardware and the core system are probably fine"],
+        ["What to test next","Restart normally, then turn off startup apps one at a time (and remove recently installed software), testing after each, until the pop-ups stop"]
+      ]}
+    ]},
+    {h:"Recovery tools, and when to stop", body:[
+      "A [[recovery-environment|recovery environment]] is a separate set of repair tools that can run even when the main system won’t start. On Windows, if startup fails several times in a row, Windows opens it by itself. You can also open it from Windows: **Settings → Update & Security → Recovery** on Windows 10 (**Settings → System → Recovery** on Windows 11), then **Advanced startup → Restart now**.",
+      "Its most useful tools are **Startup Repair**, **Uninstall Updates** (for problems that began straight after an update), **System Restore**, safe mode, and **Reset this PC** (Lesson 11).",
+      "Some of these tools may ask for a [[bitlocker-key|BitLocker recovery key]]. BitLocker (on some PCs called **device encryption**) scrambles everything on the drive, so a thief can’t read it. The recovery key is a long number that unlocks the drive if Windows can’t. If you sign in with a Microsoft account, the key is usually saved in that account online. Find out where yours is **before** you need it: Apply task 2 shows how.",
+      {warn:"Stop and ask a repair shop before you try more fixes if: the computer makes clicking or grinding sounds, it keeps asking to repair the disk, it was dropped or got wet, or files you need have no backup. Each extra attempt can make lost data harder to recover."},
+      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      "Find the recovery tools on your computer, but **don’t press any restart or reset button**. Windows 10: **Settings → Update & Security → Recovery**. Windows 11: **Settings → System → Recovery**. Mac: choose **Apple menu → About This Mac** and write whether it lists a **Chip** (Apple silicon) or a **Processor** (Intel). Chromebook: open **Settings → About ChromeOS**. Write down every option or fact you see.",
+      {h:"Answer to Your turn 3"},
+      {table:[
+        ["Device","Expected"],
+        ["Windows 10","**Reset this PC** and **Advanced startup**, and sometimes **Go back to the previous version**"],
+        ["Windows 11","**Reset this PC** and **Advanced startup**, and sometimes **Go back** or a fix-problems option"],
+        ["Mac","Either “Chip” (for example Apple M2) or “Processor” (Intel). That tells you which safe mode steps above are yours"],
+        ["Chromebook","The ChromeOS version, and a **Check for updates** button"]
+      ]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Safe mode deletes things.”** It loads less, but it doesn’t remove your files. (Android may remove some Home screen widgets, which you can add back.)",
+        "**“A black screen means it won’t turn on.”** If lights or a fan come on, it has power; check the display side.",
+        "**“If it won’t start, reinstall everything.”** Gentler recovery tools, such as Startup Repair or removing a recent update, come first.",
+        "**“Trying again and again can’t hurt.”** With a clicking drive or a wet device, it can. Stop and get help."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l2-x7", after:0, type:"mcq", q:"Kenji’s Mac won’t turn on at all: no sound, no light, nothing on screen. What should he try first?", options:[
+      {t:"Check the power cable, adapter and outlet", ok:true, why:"He should swap in ones that work, then press and hold the power button for about 10 seconds. These are Apple’s first steps for a Mac that doesn’t turn on, and they test the cheapest, most likely causes. Unplugging accessories is next."},
       {t:"Start the Mac in safe mode", why:"Safe mode needs the Mac to start. With no power or response at all, he must check power first."},
-      {t:"Erase the Mac and reinstall macOS from the start", why:"Drastic and impossible without power anyway. Nothing yet suggests a software problem."},
+      {t:"Erase the Mac and reinstall macOS from the start", why:"Drastic, and impossible without power anyway. Nothing yet suggests a software problem."},
       {t:"Buy a new Mac", why:"Most “won’t turn on” problems have cheap causes. Test those first, and get it checked by a repair shop before replacing it."}
     ]},
-      {id:"t1u7-l2-x8", type:"explain", q:"Explain what safe mode does, and what it tells you if a problem disappears in safe mode compared with if it stays.", size:"2–3 sentences", hint:"Think of a restaurant opening with only the core kitchen staff.", model:"Safe mode starts the system with only its essential parts. It leaves out extras such as startup apps, extra drivers and extensions, like a restaurant opening with only the core kitchen staff. If the problem disappears in safe mode, something extra that loads at startup is the likely cause, so that is where to look next. If the problem stays even in safe mode, the extras are probably innocent. The cause is more likely the core system or the hardware.", points:["Says safe mode loads only the essential parts", "Says a problem that disappears points to something extra that loads at startup", "Says a problem that stays points to the core system or hardware"]}
+    {id:"t1u7-l2-x9", after:0, type:"sort", q:"Sort each description into the kind of “won’t turn on” it shows.", buckets:["No power","Power, but no picture","A failed startup"], items:[
+      {t:"The phone doesn’t vibrate or show anything, even when plugged in for a minute.", b:0, why:"No sign of life at all: start with the power chain and a longer charge."},
+      {t:"The laptop’s keyboard lights up, but the screen stays black.", b:1, why:"The keyboard light shows power is reaching it. Check brightness and the display."},
+      {t:"The desktop’s fan spins, but the monitor says “No signal”.", b:1, why:"The computer runs; the picture isn’t reaching the monitor. Check its cable and input."},
+      {t:"The logo appears, then the laptop restarts and shows the logo again.", b:2, why:"It gets partway through loading, then fails: a startup problem."},
+      {t:"A tablet freezes on a spinning circle every time it starts.", b:2, why:"It has power and a picture, but loading never finishes."}
+    ]},
+    {id:"t1u7-l2-x3", after:1, type:"mcq", q:"Oluwaseun’s Windows laptop keeps showing error pop-ups a minute after every sign-in. In safe mode, the pop-ups don’t appear. What does that suggest?", options:[
+      {t:"Something that loads at startup is the likely cause", ok:true, why:"Safe mode loads only the essentials. The problem disappearing there points to an extra app, service or driver that normally starts with Windows. Next: check startup apps and recently installed software."},
+      {t:"The hardware is failing", why:"Hardware faults usually stay in safe mode, because the same hardware is used. The problem vanishing in safe mode points away from hardware."},
+      {t:"He should stay in safe mode from now on", why:"Safe mode is a tool for finding causes. Many features are missing there. Use it to find the cause, then fix the cause and start normally."},
+      {t:"Windows itself is damaged and must be reinstalled from scratch", why:"If core Windows were damaged, problems would usually appear in safe mode too. The test points to an extra, which is a much smaller fix."}
+    ]},
+    {id:"t1u7-l2-x8", after:3, type:"explain", q:"Explain what safe mode does, and what it tells you if a problem disappears in safe mode compared with if it stays.", size:"2–3 sentences", hint:"Think of a restaurant opening with only the core kitchen staff.", model:"Safe mode starts the system with only its essential parts. It leaves out extras such as startup apps, extra drivers and extensions, like a restaurant opening with only the core kitchen staff. If the problem disappears in safe mode, something extra that loads at startup is the likely cause, so that is where to look next. If the problem stays even in safe mode, the extras are probably innocent, and the cause is more likely the core system or the hardware.", points:["Says safe mode loads only the essential parts", "Says a problem that disappears points to something extra that loads at startup", "Says a problem that stays points to the core system or hardware"]}
    ],
-   apply:{intro:"Get familiar with these tools while everything works, so you aren’t learning them in a panic. You don’t need to restart into safe mode unless you want to.", tasks:[
-     {t:"Review your startup apps", how:{
-       win:["These steps are for Windows 11. Open **Start → Settings → Apps → Startup** (or open Task Manager with [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] and choose **Startup apps**).","Look at each app set to **On**. Turn off any you don’t need the moment you sign in. This doesn’t uninstall them.","Leave security software and anything you don’t recognize alone. Look up unfamiliar names on official sites first."],
-       mac:["Open **Apple menu → System Settings → General → Login Items & Extensions**.","Under the list of items that open at login, select any you don’t need and click the **Remove** button. This only stops them opening automatically."],
-       chromeos:["Chromebooks start few apps automatically. Instead, open Chrome’s **⋮ menu → Extensions → Manage Extensions** and turn off any extensions you don’t use."],
-       phone:["Phones manage startup themselves. Instead, check **Settings → Battery** (iPhone and Android) for apps using a lot of battery in the background, and consider removing ones you don’t use."]
-     }},
-     {t:"Find your way to safe mode or recovery (without using it)", how:{
-       win:["These steps are for Windows 11. Open **Settings → System → Recovery** (Windows 10: **Settings → Update & Security → Recovery**) and find **Advanced startup**. Don’t press Restart now unless you’ve saved your work.","Find your BitLocker recovery key if your device is encrypted: Microsoft accounts usually store it online. Note where it is."],
-       mac:["Choose **Apple menu → About This Mac** and note whether it lists a **Chip** (Apple silicon) or a **Processor** (Intel). Write down the matching safe-mode steps from this lesson."],
-       chromeos:["Write down the hard reset steps: turn off, hold Refresh, tap Power. Note that it can delete some Downloads files."],
-       phone:["iPhone: practice the force-restart sequence only if your phone is backed up; otherwise just note the steps.","Android: search your phone maker’s support site for “safe mode” plus your model, and note the steps."]
-     }},
-     {t:"Prepare for an internet outage", how:["Find your router and modem (they may be one box). Note which cables go where; a photo helps.","Find your provider’s outage or status page and app, and bookmark it on your phone so you can check it on mobile data.","Write the power-cycle order in your troubleshooting log: router off, modem off, wait 30 seconds, modem on, wait, router on."]}
-   ], proof:"A shorter list of startup apps. Your device’s safe-mode or recovery route, written in your log. Your provider’s status page, saved on your phone."},
+   apply:{intro:"Get to know these tools while everything works, so you aren’t learning them in a panic. You don’t need to restart into safe mode.", tasks:[
+     {t:"Write down your phone’s forced restart (works on a phone, about 10 minutes)", how:["Search your phone maker’s official support site for “force restart” and your model.","Write the exact button steps in your log.","Don’t try it now unless your phone is backed up. Expected for an iPhone with Face ID: volume up, volume down, then hold the side button until the Apple logo appears."]},
+     {t:"Find out whether your drive is encrypted, and where the key is (needs a computer, about 10 minutes)", how:{
+       win:["In Settings, search for “encryption”. Windows 10 shows **Device encryption** under **Update & Security** on PCs that have it; Windows 11 shows it under **Privacy & security**. Some PCs show **BitLocker drive encryption** in Control Panel instead.","If encryption is on, sign in at `account.microsoft.com/devices/recoverykey` on any device and check that a key is listed for this PC.","Write in your log: encryption on or off, and where the key is. If nothing is listed and encryption is on, ask someone who knows more before you change anything."],
+       mac:["Open **System Settings → Privacy & Security** and scroll to **FileVault** (Apple’s drive encryption). Note whether it is on. (Older macOS: **System Preferences → Security & Privacy → FileVault**.)","If it is on, note how you would unlock it: your Apple Account or a recovery key you saved."],
+       chromeos:["Chromebooks encrypt your data automatically and unlock it with your Google Account. Write in your log that your Google Account password is what you need."],
+       phone:["This task needs a computer. On a phone, check instead that you know your Apple Account or Google Account password, because a reset or a new phone asks for it."]
+     }}
+   ], proof:"Your phone’s forced restart steps in your log, and a note on whether your computer’s drive is encrypted and where its key is."},
    read:[
-     {book:"wss", where:"Background reading: Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Operating Systems” and “Networks” (including “Network Hardware”)"},
      {book:"ics", where:"Background reading: Chapter 6, Section 6.1 “What Is an Operating System?”"}
    ]
   },
-  /* ===================== LESSON 3 ===================== */
-  {id:"t1u7-l3", title:"Apps and files misbehaving", minutes:55,
-   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit right away","Wait a minute: it may just be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow network drive, and it can come back with your work intact. Force quitting loses anything unsaved, so it comes next, not first. This lesson gives you a ladder of fixes, from gentlest to most drastic."},
+  /* ===================== LESSON 4 · Slow device, draining battery ===================== */
+  {id:"t1u7-l7", title:"A slow device or a draining battery", minutes:85,
+   hook:{q:"Your laptop has become really slow, and an ad offers a free “speed booster” app. What’s the best move?", options:["Install it: it’s free, so there’s nothing to lose","Buy the paid version, since paid tools are safer","Skip it, and use the built-in tools to find out why it’s slow","Install it, then restart the laptop"], answer:2, reveal:"**Skip it.** Some of these apps are scams or come with unwanted software, and the built-in tools already do the useful parts. “Slow” has many possible causes, and this lesson shows how to read the clues before you fix anything. It also covers phones that drain fast, get hot or won’t charge."},
    goals:[
-     "Tell a crash from a freeze, and force an app to quit on each kind of device",
-     "Choose between repairing, resetting, offloading and reinstalling an app, knowing what each one deletes",
-     "Work out why a file won’t open and fix it",
-     "Untangle sync errors, full storage and basic printing problems"
+     "Read the clues that point to each cause of slowness",
+     "Find and turn off unneeded startup apps",
+     "Find what is using a phone’s battery, and check a phone that won’t charge",
+     "Know what to do when problems start after an update"
+   ],
+   learn:[
+    {h:"Why is it slow? Read the clues", body:[
+      {lead:"“Slow” is a symptom with many causes. Buying a new device without checking is like buying new tires when the parking brake is on."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 3 **work on a phone**; Your turn 2 **needs a computer**. Allow extra time if you type on a phone.",
+      {table:[
+        ["Clue","Likely cause","How to check"],
+        ["Slow for the first few minutes after you sign in","Too many [[startup-apps|startup apps]] (apps that open by themselves when you sign in)","The startup list (Your turn 2)"],
+        ["Slow all the time; one app near the top of the list","One app using lots of processor or memory","Windows: **Task Manager** (press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]]). Mac: **Activity Monitor** (in **Applications → Utilities**). Select the **CPU** column heading (Mac: the **CPU** tab) to put the busiest apps at the top, then do the same for **Memory**. Codex page: {{task-manager}}"],
+        ["Slow, and storage almost full","No room for temporary files and updates","Storage settings. Codex page: {{storage-full}}"],
+        ["Fan loud, device hot, slows during long tasks","Heat: the device slows itself down to cool off","Vents blocked by a bed or lap? Dust? Use it on a hard surface"],
+        ["Slow for hours after a big update","Normal background work, such as indexing (making a list of your files so search is fast)","Leave it on and plugged in for a while, then check again"],
+        ["Only websites are slow; other apps are fine","The network, not the device","Lesson 5"]
+      ]},
+      {ex:"Priya’s three-year-old laptop takes ten minutes to become usable after she signs in. The startup list shows 14 apps set to start by themselves, including two game launchers, a printer tool and a chat app she never uses on this laptop. She turns off the ones she doesn’t need at sign-in. This doesn’t uninstall them. After a restart, the laptop is usable in about a minute. Verify: her security app and cloud storage app still start, because she left those on.", label:"Worked example: a slow start"},
+      {warn:"Avoid “PC cleaner”, “speed booster” and “driver updater” apps from ads or pop-ups. The built-in tools do the useful parts, and some of these apps are scams or bring unwanted software."},
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Write the most likely cause and your first check for each case.",
+      {ol:["Fatima’s laptop is fine in the morning but slows down during a two-hour video call. The bottom gets very hot. She uses it on her bed.","Kenji’s laptop is slow only on the day after a big system update.","Ana’s phone is slow and the camera says there isn’t enough space for new photos."]},
+      {h:"Answer to Your turn 1"},
+      {table:[
+        ["Case","Likely cause","First check"],
+        ["Fatima","Heat: the bed blocks the vents","Use it on a table and see whether it stays fast"],
+        ["Kenji","Normal background work after the update","Leave it on and plugged in for a few hours, then check again"],
+        ["Ana","Storage almost full","Open storage settings and see what uses the most space"]
+      ]}
+    ]},
+    {h:"Startup apps", body:[
+      "Many apps ask to start automatically when you sign in. Each one is small, but fifteen of them loading together make the first minutes slow. Turning one off doesn’t uninstall it: you can still open it when you need it.",
+      "Leave security software and anything you don’t recognize alone. Look up unfamiliar names on official sites first.",
+      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {list:[
+        "**Windows 10 and 11:** press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open Task Manager. If you see a small window, select **More details**. Open the **Startup** tab (Windows 11: **Startup apps**).",
+        "**Mac:** open **Apple menu → System Settings → General → Login Items** (newer versions: **Login Items & Extensions**).",
+        "**Chromebook:** Chromebooks start few apps by themselves. Instead, open Chrome’s **⋮** menu → **Extensions → Manage Extensions** and count the extensions."
+      ]},
+      "Write down how many items are set to start (or are switched on), and the names of any marked **High** in the **Startup impact** column on Windows. Turn off one you are sure you don’t need at sign-in, restart, and note whether sign-in feels faster.",
+      {h:"Answer to Your turn 2"},
+      {table:[
+        ["What you might see","What it means"],
+        ["3 to 8 items","Normal for most computers"],
+        ["10 or more, several marked High","A likely cause of a slow start. Turn off the ones you don’t need at sign-in, one at a time"],
+        ["Names you don’t recognize","Leave them on until you’ve looked them up on an official site"]
+      ]}
+    ]},
+    {h:"Phones: battery, heat and charging", body:[
+      "Phones have the same kinds of problems, with phone-sized clues:",
+      {table:[
+        ["Symptom","Likely causes","What to check"],
+        ["Battery drains fast","One app running in the background; weak signal; very bright screen; an old battery","**Settings → Battery**: which apps used the most? On iPhone, **Battery Health** shows how worn the battery is"],
+        ["Phone gets hot","Charging while gaming or filming; sun; a heavy case; an app stuck running","Stop the heavy task, take off the case, let it cool in the shade"],
+        ["Won’t charge, or charges only at an angle","Lint in the charging port; a damaged cable; a weak charger","Look into the port with a light; try another cable and charger"],
+        ["Slow or freezing","Storage almost full; many apps open; out-of-date system","Storage settings; restart; install updates"]
+      ]},
+      {warn:"Never push metal into a charging port. To clean lint, turn the phone off and use a wooden toothpick gently, or ask a repair shop. If the phone’s back is bulging or the battery smells, stop using it."},
+      "**When problems start after an update:** first wait a day, because phones and computers often do background work after updates. Then restart, and check for a second update that fixes the first. On Windows, you can remove a recent update: in Settings, search for “update history”, then choose **Uninstall updates**. Note the update’s name in your log in case you need help.",
+      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      "Open **Settings → Battery** on your phone (on some Android phones: **Battery and device care → Battery**). Write the three apps that used the most battery in the last day, with their percentages. Circle any app you hardly opened.",
+      "Expected: a list such as “Screen or display 25%, a video app 18%, Messages 9%”. An app with a high percentage that you hardly opened is working in the background. Check its settings, or remove it if you don’t need it. On iPhone, also write the **Maximum Capacity** under **Battery Health**: below about 80% means the battery is worn."
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“A slow computer needs more memory.”** Sometimes. But startup apps, full storage, heat or a slow network are just as common, and cost nothing to fix.",
+        "**“Closing every app on my phone saves battery.”** Phones manage background apps themselves. One badly behaved app matters more.",
+        "**“A cleaner app will speed it up.”** The built-in tools do the useful parts, and some cleaner apps are harmful.",
+        "**“An update made it worse, so I’ll stop updating.”** Updates also fix security problems. Remove one bad update if needed, but keep updating."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l2-x4", after:0, type:"match", q:"Match each clue to the most likely cause of slowness.", pairs:[
+      ["Slow for several minutes after signing in, then fine","Too many apps set to start automatically","A slow start that settles down points to startup apps. Check the startup list."],
+      ["Fan roaring, bottom of the laptop hot, slows during long video exports","Heat: the device is slowing itself down to cool off","Devices reduce speed when they get too hot. Check the vents and use a hard surface."],
+      ["Only web pages are slow; apps that don’t use the internet are quick","The network, not the computer","If the device is fast offline, the problem is the connection."],
+      ["Storage shows 1 GB free; updates keep failing","Storage almost full","With no free space, temporary files and updates have nowhere to go."],
+      ["Slow for an afternoon right after a major update","Normal background work, such as indexing files","Systems often do background work after a big update. Waiting is usually the fix."]
+    ]},
+    {id:"t1u7-l7-x1", after:1, type:"mcq", q:"Priya turns off a game launcher in her startup list. What happens to the game launcher?", options:[
+      {t:"It stays installed, but no longer opens by itself at sign-in", ok:true, why:"Turning off a startup item only stops it opening automatically. She can still open it herself."},
+      {t:"It is uninstalled", why:"Uninstalling is a separate action. The startup list only controls what opens at sign-in."},
+      {t:"Her saved games are deleted", why:"Nothing is deleted. The app simply waits until she opens it."},
+      {t:"It can never be opened again", why:"She can open it any time from the Start menu or app list."}
+    ]},
+    {id:"t1u7-l7-x2", after:2, type:"sort", q:"Sort each phone problem into its most likely cause.", buckets:["Battery or charging","Background app","Storage"], items:[
+      {t:"The phone charges only when the cable is held at an angle.", b:0, why:"A port full of lint or a damaged cable is the usual cause. Look into the port with a light."},
+      {t:"Battery settings show a weather app used 30% of the battery, but she opened it once.", b:1, why:"The app works in the background. Check its settings or remove it."},
+      {t:"The camera says “not enough storage” and apps open slowly.", b:2, why:"Almost no free space slows the phone and blocks new photos."},
+      {t:"Battery Health on an iPhone shows Maximum Capacity of 71%.", b:0, why:"The battery is worn; a battery replacement is the fix."},
+      {t:"The phone gets warm in a pocket while the screen is off, and a music app shows high battery use.", b:1, why:"An app running in the background explains both the heat and the drain."}
+    ]},
+    {id:"t1u7-l7-x3", after:2, type:"mcq", q:"Since yesterday’s update, Mei’s laptop has been slow. Nothing else changed. What should she try first?", options:[
+      {t:"Leave it on and plugged in for a few hours, then restart and check for another update", ok:true, why:"Systems often do background work after an update, and makers sometimes release a quick second update to fix the first. If it’s still slow after a day, she can uninstall the update."},
+      {t:"Turn off automatic updates for good", why:"Updates also fix security problems. Removing one bad update is fine; stopping all updates is risky."},
+      {t:"Install a speed booster app", why:"Built-in tools do the useful parts; these apps can be scams."},
+      {t:"Factory reset the laptop", why:"Far too drastic. Waiting, then removing the update, come long before a reset."}
+    ]}
+   ],
+   apply:{intro:"Fix the slowness and battery drain you already have, using the built-in tools.", tasks:[
+     {t:"Shorten your startup list (needs a computer, about 10 minutes)", how:{
+       win:["Windows 10 and 11: open Task Manager ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]]; select **More details** if the window is small) → **Startup** (Windows 11: **Startup apps**).","Turn off (select it, then **Disable**) any app you don’t need the moment you sign in. Leave security software and names you don’t recognize alone.","Restart and compare: how long until the computer is usable?"],
+       mac:["Open **Apple menu → System Settings → General → Login Items** (newer versions: **Login Items & Extensions**).","Select any item you don’t need and click the **−** (Remove) button. This only stops it opening automatically."],
+       chromeos:["Open Chrome’s **⋮** menu → **Extensions → Manage Extensions** and turn off extensions you don’t use."],
+       phone:["Phones manage startup themselves. Do the battery check in Your turn 3 instead, and remove one app you don’t use."]
+     }},
+     {t:"Check your phone’s charging port and cable (works on a phone, about 5 minutes)", how:["Turn the phone off. Look into the charging port with a flashlight. Lint looks like gray fluff pressed flat at the back.","If you see some, remove it gently with a wooden toothpick, or ask a repair shop.","Write in your log which cable and charger came with your phone, and label them."]}
+   ], proof:"A shorter startup list or fewer extensions (phone only: the battery check from Your turn 3), and a checked charging port."},
+   read:[
+     {book:"wss", where:"Background reading: Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Operating Systems”"}
+   ]
+  },
+  /* ===================== LESSON 5 · No internet ===================== */
+  {id:"t1u7-l8", title:"No internet: find the break", minutes:85,
+   hook:{q:"Your phone shows full Wi-Fi bars, but no website loads. What do the full bars tell you?", options:["The internet works, so the websites must be down","The phone has a strong link to the router, and nothing more","The phone’s Wi-Fi is broken","The provider has a fault"], answer:1, reveal:"**Only the link to the router is strong.** Bars measure the signal between your device and the router. The router’s own link to the internet can still be down. This lesson shows how to find where the break is, one part at a time."},
+   goals:[
+     "Name the parts of the chain from your device to a website",
+     "Use four questions to find which part is broken",
+     "Restart a router and modem in the right order",
+     "Know which fixes belong to the device, the network and the provider"
+   ],
+   learn:[
+    {h:"A chain with five links", body:[
+      {lead:"To reach a website, your request travels through a chain. A break anywhere looks the same: “no internet”."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
+      "The chain is: your **device**, its **Wi-Fi** link, the [[router]] (the box that makes your home Wi-Fi), the [[modem]] (the box that connects your home to the provider; often in the same box as the router) and your [[isp|internet service provider]], the company you pay for internet. (Codex page from Unit 4: {{home-network}}.) Good questions rule out whole parts of the chain at once.",
+      {fig:'<svg viewBox="0 0 340 392"><defs><marker id="m72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="41" text-anchor="middle">Just one site or app?</text><rect class="d-sage" x="236" y="10" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="32" text-anchor="middle">That site may</text><text class="s" x="284" y="48" text-anchor="middle">be down: wait</text><path class="d-ink" d="M197,36 L233,36" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="28" text-anchor="middle">yes</text><path class="d-ink" d="M103,63 L103,90" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="81">no</text><rect class="d-lup" x="10" y="92" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="114" text-anchor="middle">Other devices on this</text><text x="103" y="132" text-anchor="middle">Wi-Fi working?</text><rect class="d-sage" x="236" y="92" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="114" text-anchor="middle">Fix this</text><text class="s" x="284" y="130" text-anchor="middle">device first</text><path class="d-ink" d="M197,118 L233,118" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="110" text-anchor="middle">yes</text><path class="d-ink" d="M103,145 L103,172" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="163">no</text><rect class="d-lup" x="10" y="174" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="196" text-anchor="middle">Works after restarting</text><text x="103" y="214" text-anchor="middle">router and modem?</text><rect class="d-sage" x="236" y="174" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="196" text-anchor="middle">Fixed: note</text><text class="s" x="284" y="212" text-anchor="middle">what worked</text><path class="d-ink" d="M197,200 L233,200" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="192" text-anchor="middle">yes</text><path class="d-ink" d="M103,227 L103,254" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="245">no</text><rect class="d-lup" x="10" y="256" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="278" text-anchor="middle">Provider reports</text><text x="103" y="296" text-anchor="middle">an outage?</text><rect class="d-sage" x="236" y="256" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="278" text-anchor="middle">Wait for the</text><text class="s" x="284" y="294" text-anchor="middle">provider’s fix</text><path class="d-ink" d="M197,282 L233,282" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="274" text-anchor="middle">yes</text><path class="d-ink" d="M103,309 L103,336" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="327">no</text><rect class="d-rose" x="10" y="338" width="322" height="46" rx="9" stroke-width="2"/><text x="171" y="357" text-anchor="middle">Contact the provider</text><text class="s" x="171" y="374" text-anchor="middle">with your notes and test results</text></svg>', alt:"A vertical decision tree. Question 1: Just one site or app? Yes: that site may be down, wait. No: question 2: Other devices on this Wi-Fi working? Yes: fix this device first. No: question 3: Works after restarting router and modem? Yes: fixed, note what worked. No: question 4: Provider reports an outage? Yes: wait for the provider’s fix. No: contact the provider with your notes and test results.", cap:"A no-internet decision tree. Each answer rules out part of the chain."},
+      {list:[
+        "**Just one site or app?** If everything else works, the problem is probably that service, or your device can’t look up its address. Try again later, or check the service’s official status page.",
+        "**Other devices on the same Wi-Fi working?** If your phone works but your laptop doesn’t, the network is fine and the problem is the laptop.",
+        "**Works after restarting the router and modem?** If no device can connect, restart the network boxes in the right order (next section).",
+        "**Provider reports an outage?** Use mobile data to check your provider’s status page or app. If there’s an outage, waiting is the fix. If not, contact the provider with your notes."
+      ]},
+      {tip:"“Connected, no internet” is a useful clue. Your device reached the router over Wi-Fi, but the router isn’t reaching the internet. Look past the Wi-Fi link: the router, the modem, the provider."},
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Follow the tree for this case and write each question with its answer, then where the break is. Sione’s laptop can’t open any website. His phone, on the same Wi-Fi, opens them fine.",
+      ]},
+    {h:"Answer to Your turn 1", body:[
+      {table:[
+        ["Question","Answer"],
+        ["Just one site or app?","No: every site fails on the laptop"],
+        ["Other devices on this Wi-Fi working?","Yes: the phone works"],
+        ["Where is the break?","The laptop itself. The router, modem and provider are fine, because the phone uses them"]
+      ]}
+    ]},
+    {h:"Fixes for each part of the chain", body:[
+      {table:[
+        ["Where the break is","What to try"],
+        ["This device","Turn airplane mode off and Wi-Fi on. **Forget** the network and join it again (you’ll need the Wi-Fi password). Restart. Install updates. Check the date and time are correct"],
+        ["Wi-Fi signal","Move closer to the router to test. Thick walls, floors and some appliances weaken the signal. Unit 4’s {{wifi-mobile-data}} explains why"],
+        ["Router and modem","[[power-cycle|Power-cycle]] them: turn them fully off, wait, and turn them on in order (below)"],
+        ["Provider","Check for an outage using mobile data; check the cables into the modem; contact the provider"]
+      ]},
+      "Microsoft gives this order for restarting the boxes. The modem goes first because the router needs a working modem behind it:",
+      {ol:[
+        "Unplug the router’s power cable, then the modem’s.",
+        "Wait at least 30 seconds.",
+        "Plug the modem back in and wait until its lights stop blinking.",
+        "Plug the router back in and wait a few minutes.",
+        "Test on one device, and write the result in your log."
+      ]},
+      {ex:"Sione’s whole home lost internet. Two phones and a laptop all show “connected, no internet”, so the devices and the Wi-Fi link are fine. He power-cycles the modem and router in Microsoft’s order. Still nothing. On mobile data he opens his provider’s status page: a fault is listed in his area, with an estimated fix time. He stops changing settings, notes the time, and uses his phone as a [[hotspot]] (a phone sharing its mobile data over Wi-Fi) for an urgent email.", label:"Worked example: following the tree"},
+      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      "Get ready for an outage before you have one. Turn Wi-Fi off on your phone, so it uses mobile data. Find your internet provider’s official status or outage page, or its app. Bookmark it. Write its address in your log. Turn Wi-Fi back on.",
+      "Expected: an address on your provider’s own website, or the provider’s app installed from the app store. If your provider has no status page, write its support phone number from your bill or contract instead. Don’t use a number from a search ad: Lesson 11 explains why."
+    ]},
+    {h:"Last resort, and mobile data", body:[
+      "**Resetting network settings** on one device is a last resort. It removes saved Wi-Fi networks and passwords, so you have to join them again. Use it only when one device fails and the others work, after the easier device fixes. Paths change between versions, so the easiest way is to search Settings for “reset network”:",
+      {list:[
+        "**Windows 10:** **Settings → Network & Internet → Status → Network reset**. Windows 11: **Settings → Network & internet → Advanced network settings → Network reset**.",
+        "**iPhone:** **Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings**.",
+        "**Android:** usually under **Settings → System → Reset options**. Newer phones show **Reset Bluetooth & Wi-Fi** and a separate item for mobile networks; older phones show one item for both. Samsung: **General management → Reset**."
+      ]},
+      "**When mobile data doesn’t work** but Wi-Fi does, check: airplane mode off; **mobile data** switched on; data not used up for the month (your provider’s app shows this); and, when abroad, **roaming** (using another country’s networks). If the phone says “No SIM” or shows no signal anywhere, restart it. Then turn it off, take out the SIM card (the small chip from your provider) and put it back. Phones with an eSIM have no card to remove; contact the provider.",
+      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      "From memory, write the five steps for restarting a router and modem, in order. Then compare with the answer on the next card. Fix any step you had in the wrong place, and copy the correct order into your log, next to your provider’s status page."
+    ]},
+    {h:"Answer to Your turn 3", body:[
+      {ol:[
+        "Unplug the router’s power cable, then the modem’s.",
+        "Wait at least 30 seconds.",
+        "Plug the modem back in and wait until its lights stop blinking.",
+        "Plug the router back in and wait a few minutes.",
+        "Test on one device, and write the result in your log."
+      ]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Full Wi-Fi bars means the internet works.”** Bars only show the signal between you and the router.",
+        "**“Resetting network settings is a quick fix.”** It wipes saved Wi-Fi passwords. It is a last step for one device, not a first step.",
+        "**“If my phone works, the router is broken.”** If your phone works on the same Wi-Fi, the router is fine. Look at the other device.",
+        "**“I should keep changing settings during an outage.”** If the provider has a fault, nothing at home fixes it. Wait, and note the time."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l2-x1", after:1, type:"order", q:"Mei’s laptop says “No internet”. Put the questions of the decision tree in the order that rules things out most quickly.", items:[
+      {t:"Is it just one website or app?", why:"First check the scope. If only one service fails, the problem is that service, not the network."},
+      {t:"Do other devices on the same Wi-Fi work?", why:"Next, separate the device from the network. If others work, focus on Mei’s laptop."},
+      {t:"Does it work after restarting the router and modem?", why:"If no device works, restart the network boxes, which fixes many home network faults."},
+      {t:"Does the provider report an outage?", why:"If restarting doesn’t help, check (on mobile data) whether the provider has a fault."},
+      {t:"Contact the provider with notes on what was tested", why:"Last, hand it on with evidence. Your notes save time on the support call."}
+    ]},
+    {id:"t1u7-l2-x2", after:1, type:"sort", q:"Where in the chain is each problem most likely to be?", buckets:["This device","Home network (Wi-Fi, router, modem)","Provider or the website"], items:[
+      {t:"Ana’s phone can’t load anything at home, but her partner’s phone on the same Wi-Fi works fine.", b:0, why:"Another device works on the same network, so the network is fine. Ana’s phone (or its Wi-Fi settings) is the suspect."},
+      {t:"Every device at home shows “connected, no internet”, and restarting the router and modem fixes it.", b:1, why:"All devices failed and restarting the network boxes fixed it, so the home network equipment was the cause."},
+      {t:"One shopping site won’t load on any device, on Wi-Fi or mobile data. Other sites work.", b:2, why:"Only one site fails, everywhere. The site itself is the likely problem."},
+      {t:"No device works; restarting the router doesn’t help; the provider’s app shows a fault in the area.", b:2, why:"The provider has reported an outage. Waiting for their fix is the answer."},
+      {t:"Dmitri’s laptop works in the living room but loses Wi-Fi in the back bedroom; his phone does too.", b:1, why:"Both devices drop in the same room, so the Wi-Fi signal (router placement or range) is the issue."},
+      {t:"A laptop is in airplane mode after a flight.", b:0, why:"A setting on this one device. Turning airplane mode off fixes it."}
+    ]},
+    {id:"t1u7-l2-x5", after:1, type:"mcq", q:"Every device in Fatima’s apartment shows “connected, no internet”. What does “connected” tell her?", options:[
+      {t:"The devices reached the router; the problem is further along", ok:true, why:"Right. “Connected” describes the Wi-Fi link to the router. “No internet” means the router isn’t getting through, so the problem is the router, modem or provider. She should power-cycle them, then check for an outage."},
+      {t:"All the devices have broken Wi-Fi hardware", why:"Several devices failing in the same way at once points to something they share: the router, modem or provider."},
+      {t:"She should reset the network settings on every one of her devices", why:"That’s a last resort for one device that fails while others work, and it wipes saved Wi-Fi passwords. Here the break is past the Wi-Fi link."},
+      {t:"The Wi-Fi password has been changed", why:"With a wrong password the devices wouldn’t show “connected” at all."}
+    ]},
+    {id:"t1u7-l2-x6", after:2, type:"order", q:"Put Microsoft’s steps for restarting a modem and router in order.", items:[
+      {t:"Unplug the router’s power cable, then the modem’s.", why:"Both boxes need to be fully off so they start fresh."},
+      {t:"Wait at least 30 seconds.", why:"This gives the equipment time to clear completely."},
+      {t:"Plug the modem back in first and wait for its lights to stop blinking.", why:"The modem connects to the provider. It needs to be ready before the router asks it for a connection."},
+      {t:"Plug the router back in and wait a few minutes.", why:"The router then connects through the ready modem and starts serving your devices."},
+      {t:"Test the connection on one device and note the result.", why:"Verify, and document. If it still fails, check for a provider outage next."}
+    ]},
+    {id:"t1u7-l8-x1", after:3, type:"mcq", q:"Hana’s phone works on Wi-Fi at home but loads nothing on mobile data in town. Airplane mode is off. What should she check next?", options:[
+      {t:"That mobile data is switched on and her monthly data isn’t used up", ok:true, why:"Wi-Fi working shows the phone itself is fine. The mobile-data path has its own switch and its own limit, so those are the cheap checks."},
+      {t:"Reset her home router", why:"The home router works. The problem is on the mobile path, away from home."},
+      {t:"Factory reset the phone", why:"Far too drastic. Simple settings come first."},
+      {t:"Reset network settings straight away", why:"That wipes saved Wi-Fi networks. Check the mobile data switch and data balance first."}
+    ]}
+   ],
+   apply:{intro:"Prepare for the next outage while your internet works.", tasks:[
+     {t:"Map your home network (works on a phone, about 10 minutes)", how:["Find your router and modem (they may be one box). Take a photo of the cables at the back, so you know what goes where.","Write in your log: the provider’s name, the status page or app from Your turn 2, and the restart order.","Look at the lights on the front while everything works, and take a photo. Next time, you can compare."]},
+     {t:"Check your phone’s mobile data settings (works on a phone, about 5 minutes)", how:["iPhone: **Settings → Cellular** (called **Mobile Service** in some countries). Android: search Settings for “mobile data”.","Write down: mobile data on or off, how much data you used this month, and whether roaming is on.","If you travel, note your provider’s roaming prices from its official site or app."]}
+   ], proof:"Your provider’s status page bookmarked, the restart order and a photo of your router in your log, and your mobile data settings checked."},
+   read:[
+     {book:"wss", where:"Background reading: Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Networks” (including “Network Hardware”)"}
+   ]
+  },
+  /* ===================== LESSON 6 · Apps that crash or freeze ===================== */
+  {id:"t1u7-l3", title:"Apps that crash or freeze", minutes:85,
+   hook:{q:"You’re halfway through a long document when the app freezes: a spinning wheel, and clicks do nothing. What should you do first?", options:["Force it to quit right away","Wait a minute: it may be busy, and recover with your work","Restart the whole device","Uninstall and reinstall the app"], answer:1, reveal:"**Wait a minute first.** A frozen app may be busy saving a large file or waiting for a slow connection, and it can come back with your work. Force quitting loses anything unsaved, so it comes next, not first. This lesson gives you a numbered list of fixes, from gentlest to most drastic."},
+   goals:[
+     "Tell a crash from a freeze, and force an app to quit",
+     "Work through seven fixes for a misbehaving app, gentlest first",
+     "Choose between repair, clear cache, reset or clear storage, offload and reinstall, knowing what each deletes"
    ],
    learn:[
     {h:"Crashes, freezes and force quitting", body:[
       {lead:"Apps go wrong in two main ways. Telling them apart tells you what to try."},
-      "A [[crash]] is when an app closes suddenly by itself, often with a message such as “the app quit unexpectedly”. A [[freeze]] (also called a hang) is when the app stays on screen but stops responding: clicks do nothing, or a spinning wheel or “Not responding” appears. A third case, **slow response**, is often an app waiting for the network or a busy device rather than a broken app.",
-      "With a freeze, **wait a minute** first. The app may be busy saving a large file or waiting for a slow network drive, and it may recover with your work intact. If it doesn’t, [[force-quit|force it to quit]]:",
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 2 **work on a phone**; Your turn 3 **needs a computer** (Windows). Allow extra time if you type on a phone.",
+      "A [[crash]] is when an app closes suddenly by itself, often with a message such as “the app quit unexpectedly”. A [[freeze]] (also called a hang) is when the app stays on screen but stops responding: taps or clicks do nothing, or a spinning wheel or “Not responding” appears.",
+      "With a freeze, **wait a minute** first. The app may be busy and may recover with your work. If it doesn’t, [[force-quit|force it to quit]]:",
       {table:[
         ["Device","How to force an app to quit"],
-        ["Windows","Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open Task Manager, select the app, choose **End task**"],
-        ["Mac","Press [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]] (or **Apple menu → Force Quit**), select the app, click **Force Quit**. If Finder is stuck, select it and click **Relaunch**"],
-        ["Chromebook","Open Task Manager (see {{task-manager}}), select the app or tab, choose **End process**"],
-        ["iPhone","Swipe up from the bottom of the screen and pause to see open apps, then swipe the app up and off the screen. On models with a Home button, double-click the Home button first"],
+        ["Windows 10 and 11","Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open Task Manager, select the app, choose **End task**"],
+        ["Mac","Press [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]], select the app, click **Force Quit**"],
+        ["Chromebook","Press [[kbd:Search]] + [[kbd:Esc]] to open Task Manager, select the app or tab, and end it"],
+        ["iPhone","Swipe up from the bottom of the screen and pause (on an iPhone with a Home button, double-click it), then swipe the app up and off the screen"],
         ["Android","Open the recent-apps view and swipe the app away. If it keeps misbehaving: **Settings → Apps →** the app **→ Force stop**"]
       ]},
-      {warn:"Force quitting loses anything you hadn’t saved in that app. Apple recommends quitting normally first, because the app can then save changes. Many apps offer to recover an unsaved document the next time you open them, so look for that before starting again."},
-      "If one app crashes now and then, that’s normal life with software. If it crashes repeatedly, or at the same point every time, it’s time for the method from Lesson 1. What exactly triggers it? What changed (often an update to the app or the system)? Can you reproduce it?"
+      {warn:"Force quitting loses anything you hadn’t saved in that app. Many apps offer to recover an unsaved document the next time you open them, so look for that before you start again."},
+      "If one app crashes now and then, that’s normal life with software. If it crashes again and again, or at the same point every time, use the method from Lessons 1 and 2. What exactly triggers it? What changed (often an update)? Can you reproduce it?"
     ]},
-    {h:"A ladder of fixes for a misbehaving app", body:[
-      "Work up from the gentlest fix to the most drastic. Each rung fixes more problems but risks more of your data and settings, so only climb when the rung below hasn’t worked.",
-      {fig:'<svg viewBox="0 0 340 394"><defs><marker id="m73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-sage" x="10" y="22" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="41" text-anchor="middle">Close and reopen the app</text><text class="s" x="136" y="58" text-anchor="middle">nothing lost if your work is saved</text><rect class="d-sage" x="10" y="72" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="91" text-anchor="middle">Restart the device</text><text class="s" x="136" y="108" text-anchor="middle">clears stuck memory and drivers</text><rect class="d-sage" x="10" y="122" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="141" text-anchor="middle">Update the app and system</text><text class="s" x="136" y="158" text-anchor="middle">many bugs are already fixed</text><rect class="d-sage" x="10" y="172" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="191" text-anchor="middle">Repair, or clear the cache</text><text class="s" x="136" y="208" text-anchor="middle">keeps your data and settings</text><rect class="d-gold" x="10" y="222" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="241" text-anchor="middle">Reset, or clear storage</text><text class="s" x="136" y="258" text-anchor="middle">deletes the app’s data on this device</text><rect class="d-gold" x="10" y="272" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="291" text-anchor="middle">Uninstall and reinstall</text><text class="s" x="136" y="308" text-anchor="middle">back up local data first</text><rect class="d-lup" x="10" y="322" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="341" text-anchor="middle">Contact the developer</text><text class="s" x="136" y="358" text-anchor="middle">with your notes and error message</text><text class="s" x="302" y="17" text-anchor="middle">gentle</text><path class="d-ink" d="M302,24 L302,364" stroke-width="2" marker-end="url(#m73)"/><text class="s" x="302" y="384" text-anchor="middle">drastic</text></svg>', alt:"A ladder of seven fixes, from gentle at the top to drastic at the bottom. First, close and reopen the app. Second, restart the device. Third, update the app and system. Fourth, repair or clear the cache (this keeps data). Fifth, reset or clear storage (this deletes the app’s data on this device). Sixth, uninstall and reinstall (back up local data first). Seventh, contact the developer.", cap:"Climb from gentle to drastic. The lower rungs can delete data stored only inside the app."},
-      "The middle rungs have names that sound similar but do very different things. Knowing the difference is what stops people losing data by accident:",
+    {h:"Seven fixes, gentlest first", body:[
+      "Work through these fixes in order, starting at 1. Each later step fixes more problems but risks more of your data and settings. So only go on to the next step when the one before hasn’t worked.",
+      {fig:'<svg viewBox="0 0 340 394"><defs><marker id="m73" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-sage" x="10" y="22" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="41" text-anchor="middle">1 · Close and reopen the app</text><text class="s" x="136" y="58" text-anchor="middle">nothing lost if your work is saved</text><rect class="d-sage" x="10" y="72" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="91" text-anchor="middle">2 · Restart the device</text><text class="s" x="136" y="108" text-anchor="middle">clears stuck memory and drivers</text><rect class="d-sage" x="10" y="122" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="141" text-anchor="middle">3 · Update the app and system</text><text class="s" x="136" y="158" text-anchor="middle">many bugs are already fixed</text><rect class="d-sage" x="10" y="172" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="191" text-anchor="middle">4 · Repair, or clear the cache</text><text class="s" x="136" y="208" text-anchor="middle">keeps your data and settings</text><rect class="d-gold" x="10" y="222" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="241" text-anchor="middle">5 · Reset, or clear storage</text><text class="s" x="136" y="258" text-anchor="middle">deletes the app’s data on this device</text><rect class="d-gold" x="10" y="272" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="291" text-anchor="middle">6 · Uninstall and reinstall</text><text class="s" x="136" y="308" text-anchor="middle">back up local data first</text><rect class="d-lup" x="10" y="322" width="252" height="42" rx="9" stroke-width="2"/><text x="136" y="341" text-anchor="middle">7 · Contact the app’s maker</text><text class="s" x="136" y="358" text-anchor="middle">with your notes and error message</text><text class="s" x="302" y="17" text-anchor="middle">gentle</text><path class="d-ink" d="M302,24 L302,364" stroke-width="2" marker-end="url(#m73)"/><text class="s" x="302" y="384" text-anchor="middle">drastic</text></svg>', alt:"Seven numbered fixes in a column, from gentle at the top to drastic at the bottom. 1, close and reopen the app. 2, restart the device. 3, update the app and system. 4, repair or clear the cache (this keeps data). 5, reset or clear storage (this deletes the app’s data on this device). 6, uninstall and reinstall (back up local data first). 7, contact the app’s maker.", cap:"Start at step 1. Steps 5 and 6 can delete data that is stored only inside the app."},
+      "Steps 4 to 6 have names that sound alike but do very different things:",
       {table:[
         ["Option","What it does","What you lose"],
-        ["**Repair** (Windows: **Settings → Apps → Installed apps →** ⋯ **→ Advanced options → Repair**)","Checks and fixes the app’s files","Nothing: data is kept"],
-        ["**Clear cache** (Android: **Settings → Apps →** the app **→ Storage & cache**)","Deletes temporary files the app can rebuild","Nothing important; the app may be slower once while it rebuilds"],
+        ["**Repair** (Windows)","Checks and fixes the app’s files","Nothing: data is kept"],
+        ["**Clear cache** (Android)","Deletes temporary files the app can rebuild","Nothing important; the app may be slower once"],
         ["**Reset** (Windows) or **Clear storage** (Android)","Returns the app to how it was when first installed","The app’s data and settings on this device, including sign-ins"],
-        ["**Offload app** (iPhone: **Settings → General → iPhone Storage →** the app)","Removes the app but keeps its documents and data","Nothing: reinstalling it restores your data"],
+        ["**Offload App** (iPhone)","Removes the app but keeps its documents and data","Nothing: reinstalling it brings your data back"],
         ["**Uninstall and reinstall**","A completely fresh copy","Anything stored only inside the app on this device"]
       ]},
-      {key:"Before you reset, clear storage or reinstall, ask: “Is this app’s data stored only on this device?” Data synced to an account (most email, notes and cloud photo apps) comes back when you sign in again. Data stored only locally may not."},
-      "Always reinstall from an official source: the app store, or the maker’s own website (see Unit 1’s {{installing-apps}}). Microsoft’s own advice for Windows is to try **Repair** first and only use **Reset** if Repair isn’t offered or doesn’t help."
+      {key:"Before step 5 or 6, ask: “Is this app’s data stored only on this device?” Data synced to an account (most email, notes and cloud photo apps) comes back when you sign in again. Data stored only on the device may not."},
+      "Always reinstall from an official source: the app store, or the maker’s own website (Codex page from Unit 1: {{installing-apps}}). Microsoft advises trying **Repair** first and using **Reset** only if Repair isn’t offered or doesn’t help.",
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Open your phone’s settings for one app you use. **Android:** **Settings → Apps →** the app **→ Storage** (or **Storage & cache**). **iPhone:** **Settings → General → iPhone Storage →** the app. **Don’t tap any button.** Write the names of the two buttons you see, and what each one would delete.",
+      ]},
+    {h:"Answer to Your turn 1", body:[
+      {table:[
+        ["Phone","Buttons","What each deletes"],
+        ["Android","**Clear cache** and **Clear storage** (or **Clear data**)","Clear cache: only temporary files. Clear storage: the app’s data and sign-ins on this phone"],
+        ["iPhone","**Offload App** and **Delete App**","Offload: the app only; your data stays. Delete: the app and its data on this phone"]
+      ]}
     ]},
+    {h:"Using the steps on real cases", body:[
+      {ex:"Mei’s notes app on Android crashes when she opens it.\n1. Close and reopen: still crashes.\n2. Restart the phone: still crashes.\n3. Update the app and Android: no update for the app; Android is up to date.\n4. Clear cache: still crashes.\nBefore step 5 she checks: her notes sync to her account (she can see them on the app’s website). So clearing storage is safe.\n5. Clear storage, then sign in again: the app opens, and her notes download again.\nVerify: she creates a test note and sees it on the website. Document: one entry in her log.", label:"Worked example: working through the steps"},
+      "**When an app won’t install or update from the store:** check free storage first, because the download needs room. Then check the connection, restart the phone, and make sure the system is up to date: some apps need a newer system version. If the store says your device isn’t supported, the app’s maker has stopped supporting it on your device, and no setting will change that.",
+      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      "For each case, write the number of the next step to try.",
+      {ol:["A banking app shows a blank screen. Chen has closed it, restarted the phone and updated everything.","A drawing app on a tablet crashed once yesterday, for the first time.","After clearing its cache, Ana’s music app still crashes. All her songs are downloaded only to this phone, not from an account."]},
+      {h:"Answer to Your turn 2"},
+      {table:[
+        ["Case","Next step"],
+        ["Chen","Step 4: repair or clear cache. It keeps his sign-in"],
+        ["Drawing app","Step 1: close and reopen. One crash is normal; only go further if it happens again"],
+        ["Ana","Not step 5 yet. Her songs are stored only on this phone, so first back them up or make sure she can download them again. Then step 5"]
+      ]}
+    ]},
+    {h:"Repair and Reset on Windows", body:[
+      "On Windows, apps from the Microsoft Store have **Repair** and **Reset** buttons. They are a good example of step 4 and step 5 side by side.",
+      {h:"Your turn 3 · needs a computer · about 6 minutes"},
+      "Windows 10: open **Settings → Apps → Apps & features**. Windows 11: **Settings → Apps → Installed apps**. Find **Calculator**, select it (Windows 11: the **⋯** button), then **Advanced options**. Scroll to the **Reset** section. **Don’t press any button.** Write what Windows says each button does.",
+      "Expected: **Repair** (not every app has it) says the app’s data won’t be affected. **Reset** says the app’s data will be deleted. That matches steps 4 and 5. On a Mac or Chromebook, open the force-quit tool from the table above instead, look at the list of open apps, and close it without quitting anything."
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Clear cache and clear storage are the same thing.”** Clearing the cache removes temporary files; clearing storage wipes the app’s data and sign-ins on that device.",
+        "**“Reinstalling an app always deletes my stuff.”** Not if your data syncs to an account. It can, if the data is stored only in the app on that device.",
+        "**“Force quit straight away.”** Wait a minute first; the app may recover with your work.",
+        "**“A cache-cleaner app will help.”** Phones and computers have the tools built in; cleaner apps from ads can be harmful."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l3-x1", after:2, type:"order", q:"A note-taking app on Mei’s Android phone keeps crashing. Put these fixes in order, from gentlest to most drastic.", items:[
+      {t:"Close the app and reopen it", why:"The gentlest fix: nothing to lose, and it clears a one-off glitch."},
+      {t:"Restart the phone", why:"Clears stuck memory and background tasks for everything, still without touching data."},
+      {t:"Update the app and Android", why:"The crash may already be fixed in a newer version."},
+      {t:"Clear the app’s cache", why:"Removes temporary files the app can rebuild. Notes and sign-in stay."},
+      {t:"Clear the app’s storage, after checking her notes sync to her account", why:"Resets the app completely and deletes its data on the phone, so she checks her notes are safe elsewhere first."},
+      {t:"Uninstall and reinstall from the app store", why:"A fresh copy of the app. Go this far only when the steps above haven’t worked."}
+    ]},
+    {id:"t1u7-l3-x2", after:2, type:"mcq", q:"Priya’s banking app on Android won’t load past the opening screen. She has already restarted the phone and updated the app and Android. Which should she try next, and why?", options:[
+      {t:"Clear the app’s cache, because it keeps her data and sign-in", ok:true, why:"Clearing the cache removes temporary files without deleting her data or sign-in, so it’s the next gentle step. Temporary files can become damaged, and the app rebuilds them. Clearing storage would also remove her sign-in and settings, so it comes later."},
+      {t:"Clear the app’s storage first, because it’s the same as clearing the cache", why:"They’re different. Clearing storage resets the app and deletes its data on the phone, including sign-ins. Try the cache first."},
+      {t:"Factory reset the phone", why:"Far too drastic for one misbehaving app. It erases everything on the phone."},
+      {t:"Install a cache-cleaning app from an ad", why:"Android has this built in. Cleaner apps from ads are unnecessary and some are harmful."}
+    ]},
+    {id:"t1u7-l3-x9", after:3, type:"mcq", q:"Ana’s phone says an app “can’t be installed”. Which check comes first?", options:[
+      {t:"Whether the phone has enough free storage for the download", ok:true, why:"An install needs room. It’s quick to check and a very common cause."},
+      {t:"Whether the app’s maker has gone out of business", why:"Possible but unlikely. Check the cheap, common causes first."},
+      {t:"Whether a factory reset would help", why:"Far too drastic for a failed install."},
+      {t:"Whether a different store from a website would let her install it", why:"Apps from unofficial sources are a common malware route. Stay with the official store."}
+    ]},
+    {id:"t1u7-l3-x8", after:4, type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which of the seven steps delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app go from gentle to drastic. The later steps (resetting, clearing storage, reinstalling) fix more problems, but they delete the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored only on the device, and try the gentler steps, such as updating or Repair, before reinstalling.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only on the device may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
+   ],
+   apply:{intro:"Practice the gentle steps on a real app, and check where your app data is kept.", tasks:[
+     {t:"Check which apps keep data only on your phone (works on a phone, about 10 minutes)", how:["List five apps you use every week: notes, photos, messages, a game, a fitness app.","For each, write whether its data is saved to an account (you could sign in on another device and see it) or only on this phone.","For any app that keeps data only on this phone, write how you would back it up before step 5 or 6 (an export option in the app, or the phone’s own backup)."], write:"Five apps, where each one’s data is kept, and how to back up the ones kept only on this phone"},
+     {t:"Clear one app’s cache (works on a phone, about 5 minutes)", how:["Android: pick an app that has felt slow. **Settings → Apps →** the app **→ Storage → Clear cache**. Note the cache size before and after.","iPhone: there’s no clear-cache button for most apps. Look at **Settings → General → iPhone Storage** and note which app uses the most **Documents & Data**. Some apps, such as browsers, let you clear their data in their own settings."]}
+   ], proof:"A list of where five apps keep their data, and one app’s cache cleared or checked."},
+   read:[
+     {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software”"}
+   ]
+  },
+  /* ===================== LESSON 7 · Files ===================== */
+  {id:"t1u7-l9", title:"Files that won’t open, sync or fit", minutes:95,
+   hook:{q:"A friend sends you `photo.heic`, and your laptop can’t open it. You rename it to `photo.jpg`. What happens?", options:["It opens: the file is now a JPEG","It still won’t open properly, because only the label changed","The photo is deleted","The laptop converts it automatically"], answer:1, reveal:"**Only the label changed.** The data inside is still in the HEIC format. To change a format you export or save it as the new one. This lesson covers files that won’t open, copies that won’t sync, and messages that say storage is full."},
+   goals:[
+     "Work out why a file won’t open, and fix it",
+     "Change which app opens a type of file",
+     "Fix common sync errors, including a sync conflict",
+     "Tell device storage, cloud storage and a mailbox apart when one is full"
+   ],
+   learn:[
     {h:"When a file won’t open", body:[
-      "A file that won’t open is a symptom with a handful of common causes. Check them in roughly this order:",
+      {lead:"A file that won’t open is a symptom with a few common causes. Check them in roughly this order."},
+      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
+      "Every file name ends in a [[file-extension|file extension]], the letters after the last dot, such as `.pdf` or `.jpg`. It tells the system the file’s [[file-format|format]]: how the data inside is arranged.",
       {table:[
         ["Cause","Clue","Fix"],
-        ["No app for it, or the wrong [[default-app|default app]]","The file opens in an odd app, or the system asks which app to use","Open it from inside the right app, or change the default (below)"],
-        ["Unfamiliar or newer [[file-format|format]]","An unusual [[file-extension|extension]], such as `.pages`, `.heic` or `.odt`, or “this file was made with a newer version”","Install a compatible app, ask the sender for a common format (such as PDF), or export it (Unit 2: {{file-formats}})"],
-        ["Not fully downloaded or synced","A cloud icon on the file, or a size of 0 KB; a download ending in `.crdownload` or `.part`","Download it again; make sure the cloud copy has finished downloading ({{files-on-demand}})"],
-        ["Corrupted","An error such as “file is damaged” in every app; garbled content","Download or copy it again from the source; restore an earlier version ({{version-history}}) or a backup"],
-        ["No access","“You need permission” or “access denied”; a password prompt","Ask the owner for access, or the password, through a channel you trust"]
+        ["No app for it, or the wrong [[default-app|default app]] (the app your system opens it with)","The file opens in an odd app, or the system asks which app to use","Open it from inside the right app, or change the default (below)"],
+        ["An unfamiliar or newer format","An extension such as `.pages`, `.heic` or `.odt`, or “made with a newer version”","Install a [[compatibility|compatible]] app (one that can read it), or ask the sender for a common format such as PDF"],
+        ["Not fully downloaded","A size of 0 KB, a cloud icon, or a name ending in `.crdownload` or `.part`","Download it again; wait for the cloud copy to finish. Codex page: {{files-on-demand|Online-only files}}"],
+        ["Damaged (corrupted)","“File is damaged” in every app; garbled content","Get a fresh copy from the source; restore an earlier version or a backup. Codex page: {{version-history}}"],
+        ["No access","“You need permission”, “access denied” or a password prompt","Ask the owner for access, through a channel you trust"]
       ]},
-      "Changing the default app tells your system which app should open a type of file when you double-click or tap it:",
-      {list:[
-        "**Windows:** **Settings → Apps → Default apps**, then type the extension (such as `.pdf`) in the search box and choose an app. Or right-click the file and choose **Open with**.",
-        "**Mac:** select the file in Finder, choose **File → Get Info**, pick an app under **Open with**, then click **Change All** for every file of that type.",
-        "**Chromebook:** in the Files app, right-click the file, choose **Open with**, then **Change default**.",
-        "**iPhone:** **Settings → Apps → Default Apps** sets defaults for categories such as browser and email. For other files, use the share button and choose the app.",
-        "**Android:** **Settings → Apps → Default apps** (names vary). For a single file, open it from the app you want to use."
-      ]},
-      {warn:"Never “force” open a file you weren’t expecting. A name like `invoice.pdf.exe` or `photo.jpg.scr` is a program in disguise. Unit 3’s {{malware}} entry explains why."}
+      {warn:"Never “force” open a file you weren’t expecting. A name like `invoice.pdf.exe` is a program pretending to be a PDF: the real extension is the last one. An unexpected `.html` or `.htm` attachment, such as a “delivery label”, is also a common trick: it opens as a web page, often a fake sign-in page. Unit 3’s {{malware}} entry explains why."},
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Open your phone’s files app (**Files** on iPhone; **Files** or **My Files** on Android). Open **Downloads** and pick three files. Write each full name, including its extension, and which app would open it. If the app hides extensions, open the file’s details to see them. iPhone: touch and hold the file, then tap **Get Info**. Android: tap **⋮** next to the file, then **File info** or **Details**.",
+      "Expected: names such as `ticket.pdf` (a PDF reader or browser), `IMG_2041.jpg` (a photo app) or `notes.docx` (a word processor). If you see an extension you don’t know, that is a file your phone may not have an app for."
     ]},
-    {h:"Sync errors: when copies disagree", body:[
-      "Cloud storage apps keep copies of your files in step across devices ({{sync}} in Unit 2). When they can’t, you usually see one of these signs. There may be a warning icon on the app or on the file. Changes may not appear on your other devices. You may see duplicate files with names like “conflicted copy” or with the device’s name added (a [[sync-conflict|sync conflict]]).",
+    {h:"Changing the default app", body:[
+      "Changing the default app tells your system which app should open a type of file:",
+      {list:[
+        "**Windows 10 and 11:** **Settings → Apps → Default apps**, then choose by file type (Windows 10: **Choose default apps by file type**; Windows 11: type `.pdf` in the search box). Or right-click the file and choose **Open with**.",
+        "**Mac:** select the file in Finder, choose **File → Get Info**, pick an app under **Open with**, then click **Change All**.",
+        "**Chromebook:** in the Files app, right-click the file, choose **Open with**, then **Change default**.",
+        "**iPhone and Android:** defaults are set for kinds of apps, such as browser and email, in Settings (search for “default”). For other files, use the share button and choose the app."
+      ]},
+      {h:"Sync errors"},
+      "Cloud storage apps keep copies of your files the same on every device (Codex page from Unit 2: {{sync}}). When they can’t, you may see a warning icon, changes that don’t appear on other devices, or two files with nearly the same name. That last one is a [[sync-conflict|sync conflict]]: the file was changed in two places before the copies could match, so the service kept both.",
       {table:[
         ["Common cause","What to do"],
-        ["You’re offline, or the app is paused or signed out","Reconnect, resume syncing, or sign in again"],
-        ["Your cloud [[storage-quota|storage quota]] is full","Free space in the cloud account, or upgrade; until then, new changes can’t upload"],
-        ["The file is open or locked on another device","Close it everywhere, then let sync finish"],
-        ["The same file was edited on two devices before syncing","Open both copies, combine the changes into one, delete the other"],
-        ["A file or folder name the service doesn’t accept, or a path that’s too long","Rename it with simple characters, or move it to a shorter path"]
+        ["You’re offline, or syncing is paused or signed out","Reconnect, resume syncing, or sign in again"],
+        ["Your cloud [[storage-quota|storage quota]] (the space your account allows) is full","Free space in the cloud account, or buy more; until then, changes can’t upload"],
+        ["The file is open on another device","Close it everywhere, then let sync finish"],
+        ["The same file was edited on two devices before syncing","Open both copies, copy the changes into one, delete the other"],
+        ["A name, or a chain of folder names, that is too long or uses unusual characters","Rename it with simple letters and numbers, or move it into a folder nearer the top"]
       ]},
-      {tip:"Click or tap the sync app’s icon. It usually lists exactly which files have a problem and why, which is far quicker than guessing."}
+      {tip:"Tap or click the sync app’s icon. It usually lists exactly which files have a problem and why."}
     ]},
     {h:"Storage full: which “full”?", body:[
-      "Unit 1 showed where to see storage and what is safe to remove. Going deeper, the first question is **which storage is full**, because there are three different kinds and each message means something different:",
+      "There are three different kinds of “full”, and each message means something different:",
       {table:[
         ["What’s full","Typical message","Where to look"],
         ["The device’s own storage","“iPhone storage full”, “Low disk space”, “Not enough space to install this update”","The device’s storage settings"],
         ["Your cloud account’s quota","“Your iCloud storage is full”, “Your Google storage is full”, “OneDrive is full”","The cloud provider’s storage page"],
         ["One mailbox","“Mailbox full”, emails bouncing back","Your email account’s storage"]
       ]},
-      "Deleting photos from your phone won’t fix a full cloud account if those photos are already in the cloud, and buying more cloud storage won’t fix a full phone. Read the message carefully: it says which one it means. A Google account’s storage, for example, is shared between Gmail, Google Drive and Google Photos, so a full Drive can stop email arriving.",
-      "Common hidden space users are: videos, media saved by messaging apps, offline downloads in streaming and podcast apps, old phone backups on a computer, installers in the Downloads folder, and a Recycle Bin or Trash that hasn’t been emptied ({{recycle-bin}}). The {{storage-full}} entry goes through each one.",
-      {warn:"Before you delete photos or videos to make room, check that they’re backed up somewhere else. Also check that the backup actually opens ({{restore-test}})."}
-    ]},
-    {h:"Printing problems: follow the print job", body:[
-      "A print job travels through a chain, just like an internet request. The **app** sends it to the [[print-queue|print queue]] on your device. The queue passes it through the printer’s [[driver]]. It travels over a **connection** (USB cable or the network), and the **printer** prints it. Microsoft’s Windows printing advice follows that chain:",
-      {ol:[
-        "**The printer itself:** turn it off, unplug it, wait 30 seconds, plug it back in and turn it on. Check paper, ink or toner, jams and open covers. “Printer in error state” often means one of these.",
-        "**The connection:** for a USB printer, check the cable. For a wireless printer, make sure it’s on the **same network** as your device. Printers sometimes join a guest network or an extender’s separate network.",
-        "**The queue:** open it and cancel any job marked with an error; one stuck job can block all the others. On Windows: **Settings → Bluetooth & devices → Printers & scanners →** your printer **→ Open print queue**. On a Mac: **System Settings → Printers & Scanners**, select the printer, then open the print queue.",
-        "**Remove and add the printer again**, which also refreshes the driver connection.",
-        "**The driver:** get the current one from the printer maker’s site if Windows Update doesn’t provide it. Windows 11 also has a printer troubleshooter in the **Get Help** app."
+      "Deleting apps from your phone won’t fix a full cloud account, and buying cloud storage won’t fix a full phone. Read the message: it says which one it means. A Google account’s storage is shared between Gmail, Google Drive and Google Photos, so a full Drive can stop email arriving.",
+      "Common hidden space users: videos, photos and videos saved by messaging apps, offline downloads in streaming apps, installers in the Downloads folder, and a Recycle Bin or Trash that hasn’t been emptied. (Codex page: {{recycle-bin}}.)",
+      {warn:"Before you delete photos or videos to make room, check that they’re backed up somewhere else, and that the backup opens (Codex page: {{restore-test}})."},
+      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      "Open your phone’s storage page (iPhone: **Settings → General → iPhone Storage**; Android: search Settings for “storage”). Write the space used and the total. Work out the percentage used: used ÷ total × 100. Then do the same for your main cloud account (in its app or on its website).",
       ]},
-      "Phones and Chromebooks usually print over Wi-Fi to compatible printers without a separate driver. If the printer doesn’t appear, the same-network check is the first one to make."
+    {h:"Answer to Your turn 2", body:[
+      {table:[
+        ["Example","Working","Result"],
+        ["Phone: 108 GB used of 128 GB","108 ÷ 128 × 100","about 84% used; 20 GB free"],
+        ["Cloud: 13.2 GB used of 15 GB","13.2 ÷ 15 × 100","88% used; 1.8 GB free"]
+      ]},
+      "Your numbers will differ. Whichever percentage is higher is the one to tidy first. In this example the cloud account is closer to full, so deleting things from the phone wouldn’t help it."
+    ]},
+    {h:"Read the message, find the cause", body:[
+      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      "For each message, write the cause (from this lesson’s tables) and the fix.",
+      {ol:["`budget.numbers` won’t open on a Windows laptop.","“You need permission to access this item.”","“Your Google storage is full. You may not be able to send or receive email.”","A file in Downloads is called `report.pdf.part`."]},
+      ]},
+    {h:"Answer to Your turn 3", body:[
+      {table:[
+        ["Message","Cause","Fix"],
+        ["`budget.numbers`","An Apple format (from the Numbers app) with no app on Windows","Ask for an `.xlsx` or PDF copy"],
+        ["“You need permission”","No access","Ask the owner to share it with your account"],
+        ["Google storage full","The cloud quota, shared with Gmail","Free space in Drive, Photos or Gmail, or buy more"],
+        ["`report.pdf.part`","The download didn’t finish","Download it again"]
+      ]}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“Clear cache and clear storage are the same thing.”** Clearing the cache removes temporary files; clearing storage wipes the app’s data and sign-ins on that device.",
-        "**“Reinstalling an app always deletes my stuff.”** Not if your data syncs to an account. It can, if the data lives only in the app on that device.",
-        "**“If a file won’t open, it’s corrupted.”** Wrong default app, an unfamiliar format and an unfinished download are all more common.",
+        "**“If a file won’t open, it’s corrupted.”** The wrong default app, an unfamiliar format and an unfinished download are all more common.",
         "**“Renaming the extension converts a file.”** Changing `.heic` to `.jpg` only changes the label. To convert, export or save as the new format.",
-        "**“The printer is broken.”** Most printing problems are a stuck queue, a different network or a missing driver."
+        "**“Two copies of a file mean a virus.”** A copy with a device name added is the usual sign of a sync conflict.",
+        "**“Deleting photos from my phone frees cloud space.”** Only if the photos are deleted from the cloud too; check which storage the message means."
       ]}
     ]}
    ],
    try:[
-    {id:"t1u7-l3-x1", type:"order", q:"A note-taking app on Mei’s Android phone keeps crashing. Put these fixes in order, from gentlest to most drastic.", items:[
-      {t:"Close the app and reopen it", why:"The gentlest fix: nothing to lose, and it clears a one-off glitch."},
-      {t:"Restart the phone", why:"Clears stuck memory and background processes for everything, still without touching data."},
-      {t:"Update the app and Android", why:"The crash may already be fixed in a newer version."},
-      {t:"Clear the app’s cache", why:"Removes temporary files the app can rebuild. Notes and sign-in stay."},
-      {t:"Clear the app’s storage, after checking her notes sync to her account", why:"Resets the app completely and deletes its data on the phone, so she checks her notes are safe elsewhere first."},
-      {t:"Uninstall and reinstall from the app store", why:"A fresh copy of the app. Climb to this only when the steps above haven’t worked."}
-    ]},
-    {id:"t1u7-l3-x2", type:"mcq", q:"Priya’s banking app on Android won’t load past the opening screen. She’s already restarted the phone and updated the app and Android. Which should she try next, and why?", options:[
-      {t:"Clear the app’s cache, because it keeps her data and sign-in", ok:true, why:"Clearing the cache removes temporary files without deleting her data or sign-in, so it’s the next gentle rung. Temporary files can become corrupted, and the app rebuilds them. Clearing storage would also remove her sign-in and settings, so it comes later."},
-      {t:"Clear the app’s storage first, because it’s the same as clearing the cache", why:"They’re different. Clearing storage resets the app and deletes its data on the phone, including sign-ins. Try the cache first."},
-      {t:"Factory reset the phone", why:"Far too drastic for one misbehaving app. It erases everything on the phone."},
-      {t:"Install a cache-cleaning app from an ad", why:"Android has this built in. Cleaner apps from ads are unnecessary and some are harmful."}
-    ]},
-    {id:"t1u7-l3-x3", type:"match", q:"Match each situation to the most likely reason the file won’t open.", pairs:[
-      ["Tomás on Windows receives `budget.numbers` from a colleague who uses a Mac.","An app-specific format his computer has no app for","`.numbers` is the Mac spreadsheet app’s own format. He can ask for an `.xlsx` or PDF copy, or open it in a web app that supports it."],
-      ["A downloaded file is called `report.pdf.crdownload`.","The download didn’t finish","The extra `.crdownload` ending marks an incomplete browser download. Download it again."],
+    {id:"t1u7-l3-x3", after:0, type:"match", q:"Match each situation to the most likely reason the file won’t open.", pairs:[
+      ["Tomás on Windows receives `budget.numbers` from a colleague who uses a Mac.","An app-specific format his computer has no app for","`.numbers` is the Mac spreadsheet app’s own format. He can ask for an `.xlsx` or PDF copy."],
+      ["A downloaded file is called `report.pdf.crdownload`.","The download didn’t finish","The extra `.crdownload` ending marks an unfinished browser download. Download it again."],
       ["Every PDF opens in a photo app, which shows an error.","The wrong default app for PDFs","The file is fine; the system is sending it to the wrong app. Change the default for `.pdf`."],
       ["A shared file shows “You need permission” when Ana opens the link.","She doesn’t have access to it","The owner hasn’t shared it with her account. She asks the owner for access."],
-      ["A file shows “damaged” in every app, and a fresh download opens fine.","The first copy was corrupted","Another copy works, so the original copy was damaged in transfer or storage."]
+      ["A file shows “damaged” in every app, and a fresh download opens fine.","The first copy was corrupted","Another copy works, so the first copy was damaged in transfer or storage."]
     ]},
-    {id:"t1u7-l3-x4", type:"sort", q:"Which storage is full? Sort each message.", buckets:["The device’s own storage","A cloud account’s quota"], items:[
-      {t:"“Not enough space to download this update. Free up space on your phone.”", b:0, why:"The update needs room on the phone itself, so device storage is full."},
-      {t:"“Your Google storage is full. You may not be able to send or receive email.”", b:1, why:"A Google account’s storage is shared between Gmail, Drive and Photos; this is the cloud quota."},
-      {t:"“Low disk space on Local Disk (C:)”", b:0, why:"C: is the computer’s own drive."},
-      {t:"“iCloud storage is full. Photos and files aren’t uploading.”", b:1, why:"The iCloud account is out of space; deleting local apps won’t fix it."},
-      {t:"“Cannot take photo: there is not enough available storage.”", b:0, why:"New photos are saved on the device first, so the device is full."},
-      {t:"“OneDrive is full. Files can’t sync.”", b:1, why:"The OneDrive account’s quota is used up, so changes can’t upload."}
-    ]},
-    {id:"t1u7-l3-x5", type:"spot", q:"Lucía’s Downloads folder has these files. She isn’t expecting any parcel deliveries. Tap the ones she shouldn’t double-click (risky, suspicious or unfinished).", ask:"shouldn’t be double-clicked", mono:true, parts:[
-      {t:"vacation-photos.zip", flag:false, why:"A normal compressed folder. Extract it to see the photos (Unit 2)."},
+    {id:"t1u7-l3-x5", after:0, type:"spot", q:"Lucía’s Downloads folder has these files. She isn’t expecting any parcel deliveries. Tap the ones she shouldn’t open (risky, suspicious or unfinished).", ask:"shouldn’t be opened", mono:true, parts:[
+      {t:"vacation-photos.zip (from her sister, as promised)", flag:false, why:"A normal compressed folder she was expecting. Extract it to see the photos (Unit 2)."},
       "\n", {t:"invoice_0423.pdf.exe", flag:true, why:"The real extension is `.exe`: a Windows program pretending to be a PDF. Delete it; opening it could install malware."},
       "\n", {t:"schedule.pdf", flag:false, why:"An ordinary PDF. Nothing suspicious in the name."},
       "\n", {t:"recipe-book.epub.part", flag:true, why:"`.part` marks an unfinished download. It won’t open properly; download it again."},
       "\n", {t:"scan_2026-11-02.jpg", flag:false, why:"A normal image file with a sensible date in the name."},
-      "\n", {t:"delivery_label.html", flag:true, why:"She isn’t expecting a parcel, and an unexpected `.html` “label” is a common phishing trick: it opens as a web page, often a fake sign-in page. Delete it."}
+      "\n", {t:"delivery_label.html", flag:true, why:"She isn’t expecting a parcel, and an unexpected `.html` “label” is a common trick: it opens as a web page, often a fake sign-in page. Delete it."}
     ], why:"Check the real extension at the very end of the name, and turn on file extensions if your system hides them (Unit 2)."},
-    {id:"t1u7-l3-x6", type:"mcq", q:"Dmitri’s Windows laptop says it sent a document to the printer, but nothing prints. Other laptops in the house print fine. What is the best first check?", options:[
-      {t:"Open the print queue and cancel any job showing an error", ok:true, why:"Other laptops print, so the printer and network are working. The problem is on his laptop, and a stuck job in the queue is the most common cause. It’s quick to check and loses nothing."},
-      {t:"Buy a new printer", why:"The printer works for everyone else, so it isn’t the cause."},
-      {t:"Reset Windows", why:"Far too drastic. The scope (one laptop) points first to his print queue, printer settings or driver."},
-      {t:"Replace the ink cartridges", why:"Other laptops print fine through the same printer, so the ink isn’t the problem."}
-    ]},
-    {id:"t1u7-l3-x7", type:"mcq", q:"Hana edited a document on her laptop and on her tablet while both were offline. Now her cloud folder has `plan.docx` and `plan (Hana’s tablet).docx`. What happened, and what should she do?", options:[
-      {t:"A sync conflict: she should merge the two copies into one", ok:true, why:"The service couldn’t know which edits to keep, so it saved both rather than lose either. Opening both, combining the changes into one file, then deleting the extra copy keeps all her work."},
-      {t:"Malware has copied her files", why:"A second copy named after one of her devices is the classic sign of a sync conflict, not malware."},
+    {id:"t1u7-l3-x7", after:1, type:"mcq", q:"Hana edited a document on her laptop and on her tablet while both were offline. Now her cloud folder has `plan.docx` and `plan (Hana’s tablet).docx`. What happened, and what should she do?", options:[
+      {t:"A sync conflict: she should combine the two copies into one", ok:true, why:"The service couldn’t know which edits to keep, so it saved both rather than lose either. Opening both, copying the changes into one file, then deleting the extra copy keeps all her work."},
+      {t:"Malware has copied her files", why:"A second copy named after one of her devices is the usual sign of a sync conflict, not malware."},
       {t:"Delete the tablet copy right away, since it’s a duplicate", why:"That would throw away the edits she made on the tablet. Check both copies first."},
-      {t:"Her cloud storage is full", why:"A full quota stops uploads; it doesn’t create a named duplicate. This is a conflict between two edited versions."}
+      {t:"Her cloud storage is full", why:"A full quota stops uploads; it doesn’t create a named duplicate."}
     ]},
-      {id:"t1u7-l3-x8", type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which rungs of the ladder of fixes delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app work like a ladder. The higher rungs (resetting, clearing storage, reinstalling) fix more problems, but they delete more of the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored locally, and try gentler rungs, such as updating the app or Repair, before climbing to a reinstall.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only locally may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
+    {id:"t1u7-l3-x4", after:3, type:"sort", q:"Which storage is full? Sort each message.", buckets:["The device’s own storage","A cloud account’s quota"], items:[
+      {t:"“Not enough space to download this update. Free up space on your phone.”", b:0, why:"The update needs room on the phone itself, so device storage is full."},
+      {t:"“Your Google storage is full. You may not be able to send or receive email.”", b:1, why:"A Google account’s storage is shared between Gmail, Drive and Photos; this is the cloud quota."},
+      {t:"“Low disk space on Local Disk (C:)”", b:0, why:"C: is the computer’s own drive."},
+      {t:"“iCloud storage is full. Photos and files aren’t uploading.”", b:1, why:"The iCloud account is out of space; deleting apps from the phone won’t fix it."},
+      {t:"“Cannot take photo: there is not enough available storage.”", b:0, why:"New photos are saved on the device first, so the device is full."},
+      {t:"“OneDrive is full. Files can’t sync.”", b:1, why:"The OneDrive account’s quota is used up, so changes can’t upload."}
+    ]}
    ],
-   apply:{intro:"Find the repair tools before you need them. Look, but don’t press reset or clear storage unless you’ve checked what you’d lose.", tasks:[
-     {t:"Find the repair and reset options for one app", how:{
-       win:["These steps are for Windows 11. Open **Start → Settings → Apps → Installed apps** (Windows 10: **Settings → Apps → Apps & features**).","Find an app from the Microsoft Store (such as Calculator or Photos), select **⋯ → Advanced options**.","Note the **Repair** and **Reset** buttons and what Windows says each one does. Close without pressing them."],
-       mac:["Open **Finder → Applications**. Note which apps came from the App Store (you can reinstall them from your App Store purchases) and which from a developer’s site.","For a stuck app, practice the Force Quit window: [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]], then close it without quitting anything."],
-       chromeos:["Open **Settings → Apps → Manage your apps**, pick an app and see its options (some Android apps on Chromebooks show **More settings and permissions**, with storage controls)."],
-       phone:["iPhone: open **Settings → General → iPhone Storage**, tap an app, and note **Offload App** (keeps data) and **Delete App** (removes data). Don’t tap either now.","Android: open **Settings → Apps**, pick an app, tap **Storage & cache** (names vary), and note **Clear cache** and **Clear storage**."]
+   apply:{intro:"Set up your files so the common problems are easy to spot.", tasks:[
+     {t:"Show file extensions (needs a computer, about 5 minutes)", how:{
+       win:["Windows 10: open File Explorer, choose the **View** tab and tick **File name extensions**. Windows 11: **View → Show → File name extensions**.","Open Downloads and check one file name: you should now see `.pdf`, `.jpg` and so on."],
+       mac:["In Finder, choose **Finder → Settings** (older: **Preferences**) **→ Advanced** and tick **Show all filename extensions**."],
+       chromeos:["The Files app shows extensions already. Open Downloads and check one file name."],
+       phone:["Phones show extensions in the file’s info. You did this in Your turn 1."]
      }},
-     {t:"Set a default app for one file type", how:{
-       win:["These steps are for Windows 11. Open **Settings → Apps → Default apps**.","Type `.pdf` in the search box and see which app opens PDFs. Change it if you prefer another."],
-       mac:["Select any PDF in Finder and choose **File → Get Info**.","Under **Open with**, note the app. Change it and click **Change All** if you want a different default."],
-       chromeos:["In the Files app, right-click a PDF, choose **Open with → Change default**, and see the options."],
-       phone:["iPhone: open **Settings → Apps → Default Apps** and look at the categories you can change.","Android: open **Settings → Apps → Default apps** (names vary) and see which browser and other defaults are set."]
-     }},
-     {t:"Check which storage is filling up", how:["Open your device’s storage settings (Unit 1 Lesson 5 lists where) and note the three biggest categories.","Open your main cloud account’s storage page and note how much of the quota is used, and by which service.","Note in your log which one is closer to full. That’s the one to tidy first."]}
-   ], proof:"You know where your device keeps the repair, reset or offload options, and what each deletes. You’ve checked one default app. You’ve noted how full both your device and your cloud account are."},
+     {t:"Tidy the fuller storage (works on a phone, about 15 minutes)", how:["Take the storage you found closer to full in Your turn 2.","Find its three biggest space users (the storage page lists them).","Delete or move one thing you don’t need, after checking it is backed up. Note the new percentage in your log."]}
+   ], proof:"File extensions visible on your computer, and your fuller storage a little emptier, with the before and after percentages in your log."},
    read:[
-     {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software”"},
-     {book:"ics", where:"Background reading: Chapter 6, Section 6.6 “Reliability and Security”: “Recovery” (why a crash in the middle of writing to disk can lose data, and how journaling file systems limit the damage)"}
+     {book:"wss", where:"Background reading: Chapter 2, Section 2.1 “Software Basics”"}
    ]
   },
-  /* ===================== LESSON 4 ===================== */
-  {id:"t1u7-l4", title:"Accessories and peripherals", minutes:50,
+  /* ===================== LESSON 8 · Bluetooth, sound and calls ===================== */
+  {id:"t1u7-l4", title:"Bluetooth, sound and video calls", minutes:85,
    hook:{q:"On a video call, nobody can hear you. How many different switches and settings could be causing the silence?", options:["Just one: the call’s mute button","Two: the mute button and your volume","Three or four at most","About six, in a chain from the microphone to the app"], answer:3, reveal:"**About six.** Your voice passes through the microphone itself, its cable or Bluetooth link, the system’s choice of microphone, the system’s privacy permission, the app or browser permission, and finally the mute button in the call. A break in any link means silence. This lesson shows how to check each link in turn."},
    goals:[
-     "Trace an accessory problem along its chain, from the device itself to the app",
+     "Trace an accessory problem along its chain, from the device to the app",
      "Fix Bluetooth pairing problems by understanding what pairing stores",
-     "Get a microphone and camera working in video calls, including permissions",
-     "Troubleshoot external displays, keyboards and mice, and know when a driver is involved",
-     "Explain why two USB-C cables can behave completely differently"
+     "Get a microphone, camera and speakers working in calls, including permissions"
    ],
    learn:[
     {h:"Think in a chain", body:[
-      {lead:"Every accessory, from a mouse to a monitor, works through a chain of links. A break in any one of them gives the same symptom: “it doesn’t work”."},
-      "Take a microphone in a video call. Your voice has to pass through the microphone itself. Then it passes through a cable or wireless link, and then the operating system’s choice of input device. Next comes its privacy permission for the app. After that come the app’s or website’s own permission and microphone choice. Finally, it reaches the app’s mute button. Each link is a different setting in a different place.",
+      {lead:"Every accessory works through a chain of links. A break in any one gives the same symptom: “it doesn’t work”."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
+      "A [[peripheral]] is any device you connect to a computer or phone: headphones, a mouse, a printer, a monitor. Take a microphone in a video call. Your voice passes through the microphone itself, then a cable or wireless link, then the system’s choice of input device, then the system’s privacy permission for the app. Next come the app’s or website’s own permission and microphone choice. Finally, it reaches the call’s mute button. Each link is a different setting in a different place.",
       {fig:'<svg viewBox="0 0 340 436"><defs><marker id="m74" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="26" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="45" text-anchor="middle">1 · Microphone itself</text><text class="s" x="136" y="62" text-anchor="middle">mute switch, plugged in, charged</text><path class="d-ink" d="M136,73 L136,86" stroke-width="2" marker-end="url(#m74)"/><rect class="d-lup" x="10" y="88" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="107" text-anchor="middle">2 · Connection</text><text class="s" x="136" y="124" text-anchor="middle">cable, adapter or Bluetooth link</text><path class="d-ink" d="M136,135 L136,148" stroke-width="2" marker-end="url(#m74)"/><rect class="d-rose" x="10" y="150" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="169" text-anchor="middle">3 · System input setting</text><text class="s" x="136" y="186" text-anchor="middle">right mic chosen, level up</text><path class="d-ink" d="M136,197 L136,210" stroke-width="2" marker-end="url(#m74)"/><rect class="d-rose" x="10" y="212" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="231" text-anchor="middle">4 · System privacy setting</text><text class="s" x="136" y="248" text-anchor="middle">the app may use the mic</text><path class="d-ink" d="M136,259 L136,272" stroke-width="2" marker-end="url(#m74)"/><rect class="d-gold" x="10" y="274" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="293" text-anchor="middle">5 · Browser or app permission</text><text class="s" x="136" y="310" text-anchor="middle">site allowed, right mic picked</text><path class="d-ink" d="M136,321 L136,334" stroke-width="2" marker-end="url(#m74)"/><rect class="d-gold" x="10" y="336" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="355" text-anchor="middle">6 · Mute button in the call</text><text class="s" x="136" y="372" text-anchor="middle">you are unmuted</text><text class="s" x="300" y="16" text-anchor="middle">your voice</text><path class="d-ink" d="M300,24 L300,388" stroke-width="2" marker-end="url(#m74)"/><rect class="d-sage" x="10" y="394" width="322" height="30" rx="9" stroke-width="2"/><text x="171" y="414" text-anchor="middle">Heard by everyone in the call</text></svg>', alt:"A vertical chain of six boxes that your voice passes through, from top to bottom. First, the microphone itself (mute switch, plugged in, charged). Second, the connection (cable, adapter or Bluetooth link). Third, the system input setting (right mic chosen, level up). Fourth, the system privacy setting (the app may use the mic). Fifth, the browser or app permission (site allowed, right mic picked). Sixth, the mute button in the call. At the bottom: heard by everyone in the call.", cap:"The path from your voice to a video call. Check each link in turn; a break anywhere means silence."},
-      "This is the Lesson 1 method applied to [[peripheral|peripherals]]. Identify the scope (every app or one? every device or this one?). Then use swap tests to find the broken link.",
+      "This is the method from Lessons 1 and 2. Find the scope (every app or one? every device or this one?). Then use swap tests to find the broken link:",
       {table:[
         ["If it works…","…then the problem is probably"],
-        ["on another device","this device’s settings, port, driver or permissions"],
+        ["on another device","this device’s settings, port or permissions"],
         ["in another app","the first app’s own settings or permissions"],
         ["with another cable or adapter","the original cable or adapter"],
         ["in another port","the first port (dirt, damage, or a port that doesn’t support that use)"]
       ]}
     ]},
     {h:"Bluetooth pairing problems", body:[
-      "[[bluetooth|Bluetooth]] devices must be [[pairing|paired]] before they connect. Pairing is like two people being introduced and exchanging phone numbers. Each device stores a record of the other, with a shared secret, so that later connections happen automatically. Most Bluetooth problems come from that introduction going wrong, or from a device that’s busy talking to someone else.",
+      "[[bluetooth|Bluetooth]] devices must be [[pairing|paired]] before they connect. Pairing is like two people being introduced and swapping phone numbers. Each device stores a record of the other, so that later connections happen automatically. Most Bluetooth problems come from that introduction going wrong, or from a device that’s busy with someone else.",
       {table:[
         ["Problem","Why it happens","Fix"],
-        ["The accessory doesn’t appear in the list","It isn’t in **pairing mode** (discoverable)","Follow its manual: often holding a button until a light flashes"],
-        ["It pairs, but connects to your phone instead","It reconnects to the last device it knew","Turn Bluetooth off on the other device, or disconnect it there"],
+        ["The accessory doesn’t appear in the list","It isn’t in **pairing mode** (ready to be found)","Follow its manual: often hold a button until a light flashes"],
+        ["It connects to your phone instead","It reconnects to the last device it knew","Turn Bluetooth off on the other device, or disconnect it there"],
         ["It connected yesterday, not today","A low battery, or out of range","Charge it; move closer; turn it off and on"],
-        ["It drops out or crackles","Distance, walls or interference","Move closer. Microsoft notes that unshielded USB 3.0 devices and ports can interfere with Bluetooth"],
-        ["It shows as paired but won’t connect","The stored pairing record is broken","**Remove** or **forget** it, then pair again from scratch"]
+        ["It drops out or crackles","Distance, walls or interference","Move closer; move away from other wireless devices"],
+        ["It shows as paired but won’t connect","The stored pairing record is broken","**Remove** or **forget** it, then pair again from the start"]
       ]},
-      "To remove a device: on Windows, **Settings → Bluetooth & devices → Devices**, then the device’s **More options → Remove device**. On a Mac, **System Settings → Bluetooth**, then the info button next to the device and **Forget This Device**. On an iPhone, **Settings → Bluetooth**, the info button, **Forget This Device**. On Android, **Settings → Connected devices** (names vary), the settings icon next to the device, then **Forget** or **Unpair**.",
-      {tip:"AirPods are different from most accessories. Apple notes that when you forget AirPods on an iPhone or iPad, they are removed from all your devices signed in to the same Apple Account. Pair them again on the one you want to use. Most other Bluetooth accessories are paired with each device separately."},
-      "Also check the basics: Bluetooth switched on, airplane mode off, and on Windows laptops any physical wireless switch. If Bluetooth itself is missing or grayed out on Windows, the Bluetooth adapter’s [[driver]] may need updating (see the last section)."
+      "To remove a device: on Windows 10, **Settings → Devices → Bluetooth & other devices**, select the device, **Remove device** (Windows 11: **Settings → Bluetooth & devices → Devices**, then **⋯ → Remove device**). On a Mac or iPhone, open Bluetooth settings, tap the info button next to the device, then **Forget This Device**. On Android, open Bluetooth settings (often under **Connected devices**), tap the settings icon next to the device, then **Forget** or **Unpair**.",
+      {tip:"AirPods are different from most accessories. Apple notes that when you forget AirPods on an iPhone or iPad, they are removed from all your devices signed in to the same Apple Account. Most other Bluetooth accessories are paired with each device separately."},
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Open your phone’s Bluetooth settings. Count the devices in the paired list and write the number. Then remove one you no longer own or use, following the steps above. If every device is still in use, write which one you would remove first and why.",
+      "Expected: most phones list between 2 and 15 devices: old cars, rental speakers, headphones you gave away. A shorter list means fewer accessories trying to connect to the wrong device."
     ]},
-    {h:"Microphone and camera in video calls", body:[
-      "When people can’t hear or see you, work down the chain in the diagram. The most common causes, roughly in order of how often they catch people out:",
+    {h:"Microphone and camera in calls", body:[
+      "When people can’t hear or see you, work down the chain. The most common causes, roughly in order of how often they catch people out:",
       {ol:[
-        "**Muted somewhere.** The app’s mute button, a mute switch or button on the headset, or a microphone key on the keyboard. A camera may have a physical privacy cover or shutter.",
-        "**The wrong device chosen.** The app is using the laptop’s built-in microphone while you speak into a headset, or the other way round. Every call app has its own audio and video settings where you choose the microphone, speaker and camera.",
-        "**A permission blocked at system level.** Modern systems let you block apps from the microphone and camera completely ([[app-permissions]] in Unit 3). An app without permission hears only silence.",
-        "**A permission blocked in the browser.** If the call runs in a web browser, the website also needs permission. Look for a camera or microphone icon in or next to the address bar, or select the site information icon at the left of the address. Then set the microphone and camera to **Allow**.",
-        "**The hardware or its connection.** A flat headset battery, a loose plug, a headset paired to another device."
+        "**Muted somewhere.** The call’s mute button, a mute switch on the headset, or a microphone key on the keyboard. A camera may have a physical cover.",
+        "**The wrong device chosen.** The app uses the laptop’s built-in microphone while you speak into a headset, or the other way round. Every call app has audio and video settings where you choose the microphone, speaker and camera.",
+        "**A permission blocked for the whole device.** Phones and computers let you block apps from the microphone and camera completely ([[app-permissions]] in Unit 3). An app without permission hears only silence.",
+        "**A permission blocked in the browser.** If the call runs in a web browser, the website also needs permission. Look for a camera or microphone icon in or next to the address bar, or tap the icon at the left of the address, and set both to **Allow**.",
+        "**The hardware or its connection.** An empty headset battery, a loose plug, a headset paired to another device."
       ]},
       {table:[
-        ["Device","Where the microphone permission lives"],
-        ["Windows 11","**Settings → Privacy & security → Microphone**: turn on **Microphone access**, **Let apps access your microphone**, and (for desktop apps) **Let desktop apps access your microphone**. Choose and test the microphone in **Settings → System → Sound → Input**"],
-        ["Mac","**System Settings → Privacy & Security → Microphone**: turn on the app. Choose the microphone in **System Settings → Sound → Input**"],
-        ["iPhone","**Settings → Privacy & Security → Microphone**: turn on the app"],
-        ["Android","**Settings → Apps →** the app **→ Permissions → Microphone**. On Android 12 and later, also check the **Microphone access** tile in Quick Settings, which blocks the mic for every app"],
-        ["Chromebook","Search Settings for “microphone” to check access; in Chrome, check the site’s permission"]
+        ["Device","Where the microphone permission is"],
+        ["Windows 10","**Settings → Privacy → Microphone**: turn on access for the device, for apps, and for desktop apps. Test it in **Settings → System → Sound → Input**"],
+        ["Windows 11","**Settings → Privacy & security → Microphone**; test it in **Settings → System → Sound → Input**"],
+        ["Mac","**System Settings → Privacy & Security → Microphone**"],
+        ["iPhone","**Settings → Privacy & Security → Microphone**"],
+        ["Android","**Settings → Apps →** the app **→ Permissions → Microphone**. Many phones also have a **Microphone access** tile in Quick Settings that blocks the mic for every app"]
       ]},
       "The camera has a matching setting in the same places, called **Camera**.",
-      {ex:"Amara joins a call in her browser. Others see her but can’t hear her.\nApp mute? Off. Headset mute switch? Off.\nWrong device? In the call’s audio settings the microphone is “Headset”, which is right.\nSystem test: in Settings → System → Sound → Input, the level bar moves when she speaks, so the system hears her.\nBrowser permission: the address bar shows a crossed-out microphone. She selects it and chooses **Allow** for this site, then reloads.\nVerify: the call’s mic test shows her voice. Document: “Site had mic blocked; allowed it.”", label:"Worked example: working down the chain"},
-      {tip:"Most call apps have a preview or test call. Use it a few minutes before an important meeting, not as the meeting starts."}
+      {ex:"Amara joins a call in her browser. Others see her but can’t hear her.\nCall mute? Off. Headset mute switch? Off.\nWrong device? In the call’s audio settings the microphone is “Headset”, which is right.\nSystem test: in the sound input settings, the level bar moves when she speaks, so the system hears her.\nBrowser permission: the address bar shows a crossed-out microphone. She taps it and chooses **Allow** for this site, then reloads.\nVerify: the call’s mic test shows her voice. Document: “Site had mic blocked; allowed it.”", label:"Worked example: working down the chain"},
+      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      "Pick one call or video app on your phone. Check its microphone and camera permission (iPhone: **Settings → Privacy & Security → Microphone**, then **Camera**; Android: **Settings → Apps →** the app **→ Permissions**). Write: allowed or not allowed, for each. Don’t change anything you don’t want to change.",
+      "Expected: for an app you use for calls, both should be allowed (on Android, often “Allow only while using the app”). If one is blocked, that app hears or sees nothing, whatever else you fix."
     ]},
-    {h:"External displays", body:[
-      "When a monitor or TV shows nothing, or the wrong thing, check the chain from the screen backwards:",
-      {list:[
-        "**The display:** switched on, brightness up, and set to the **right input** (HDMI 1, HDMI 2, USB-C, DisplayPort). Use the monitor’s own buttons; this is one of the most common causes.",
-        "**The cable and adapter:** firmly connected at both ends. Try another cable. For USB-C, the port, the cable and any adapter must all support video; Apple notes a USB-C or Thunderbolt adapter must support **DisplayPort Alt Mode**, Thunderbolt 3 or Thunderbolt 4.",
-        "**The computer’s settings:** on Windows, press [[kbd:Win]] + [[kbd:P]] and choose **Extend** or **Duplicate**, or open **Settings → System → Display → Multiple displays** and select **Detect**. On a Mac, open **System Settings → Displays**; Apple says to hold [[kbd:Option]] to show a **Detect Displays** button.",
-        "**The limits:** Apple warns that a display stays dark if you connect more external displays than your Mac supports at once. Too high a resolution or refresh rate for the Mac, display or cable can also cause problems. Check your model’s technical specifications.",
-        "**Hubs and docks:** Microsoft and Apple both suggest connecting the display directly to test, because docks and adapters can cause conflicts."
-      ]},
-      "On Windows, if the picture flickers, Microsoft offers a neat isolation test: open Task Manager. If Task Manager flickers along with everything else, the display [[driver]] is the likely cause. If everything except Task Manager flickers, an app is the likely cause."
-    ]},
-    {h:"Cables, adapters and the USB-C puzzle", body:[
-      "[[usb-c|USB-C]] is the name of a **connector shape**, not a promise of what the cable can do. Two USB-C cables that look identical can behave completely differently, because the same plug can carry very different things:",
+    {h:"No sound coming out", body:[
+      "Sound going **out** has its own chain, in the other direction: the app’s volume, the system volume and mute, the chosen **output device** (speakers, headphones, a Bluetooth speaker, a TV), the connection, and the speaker or headphones themselves.",
+      "The most common surprise is the output device. Sound goes to a Bluetooth speaker in another room, or to headphones you aren’t wearing, because the device connected to them by itself. On a phone, the output appears in Control Center (iPhone) or the media controls in Quick Settings (Android). On Windows 10 and 11, select the speaker icon near the clock to choose the output.",
+      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      "Abebe’s phone plays no sound from a video. The volume is up. His Bluetooth speaker in the kitchen is switched on. Write the link you would check first, and how.",
+      {h:"Answer to Your turn 3"},
       {table:[
-        ["What it can carry","What varies"],
-        ["Data","Some USB-C cables carry only USB 2.0 speeds (480 Mbit/s); others carry 5, 10, 20, 40 or 80 Gbit/s"],
-        ["Power","USB-C cables are rated for **60 W** or **240 W**; the charger has its own wattage too"],
-        ["Video","Only if the port, cable and any adapter support DisplayPort Alt Mode or Thunderbolt"],
-        ["Thunderbolt","Uses the same connector, with its own cables and ports for the highest speeds"]
-      ]},
-      "The USB Implementers Forum (USB-IF) manages the USB standards. It requires every certified USB-C to USB-C cable to be labeled with its power rating, 60 W or 240 W. It also requires every cable faster than USB 2.0 to show its data rate. Cheap or unbranded cables may not be certified at all.",
-      {table:[
-        ["Symptom","Likely cable or charger cause"],
-        ["Laptop charges slowly or says “slow charger”","A charger with too few watts, or a cable not rated for the power"],
-        ["External drive copies very slowly","A cable (or port) limited to USB 2.0 speed"],
-        ["Monitor shows “no signal” over USB-C","The cable, adapter or port doesn’t support video"],
-        ["Phone charges but the computer doesn’t see it","A charge-only cable, or the phone hasn’t allowed file transfer (Android: choose **File transfer** in the USB notification; iPhone: tap **Trust** on the phone)"]
-      ]},
-      {key:"When a USB-C accessory misbehaves, swap the cable first. Use the cable that came with the device, or one whose label or packaging lists the speed and wattage you need."}
+        ["Link","Why first","How"],
+        ["Output device","The kitchen speaker is on and may have connected by itself, so the sound is going there","Open Control Center (iPhone) or the media controls (Android) and choose the phone’s own speaker, or turn Bluetooth off for a moment as a test"]
+      ]}
     ]},
-    {h:"Keyboards, mice and drivers", body:[
-      "For wireless keyboards and mice, check batteries first, then the connection. The connection may be a Bluetooth link (previous section) or a small USB receiver (try another port, and plug it in directly rather than through a hub). For a mouse that skips, try another surface. For a keyboard that types the wrong symbols (such as `@` where you expect `\"`), the **keyboard layout or language** setting has usually changed. On Windows, look for the language abbreviation near the clock. On a Mac, look for the input source menu in the menu bar. Also check keys that change behavior, such as Num Lock and Fn Lock.",
-      "A [[driver]] is the small piece of software that lets the operating system talk to a particular piece of hardware. A [[driver-update|driver update]] can fix a problem, and occasionally cause one:",
+    {h:"Common misconceptions", body:[
       {list:[
-        "**Windows:** Windows Update installs most drivers automatically. Extra driver updates appear in **Settings → Windows Update → Advanced options → Optional updates**. If Windows Update has none, Microsoft says to check the device maker’s website. If a problem began right after a driver update, **Device Manager** can roll it back (Microsoft gives this step for display problems).",
-        "**Mac, Chromebook, iPhone and Android:** drivers come with system updates. Some accessories (printers, drawing tablets, headsets) have a companion app from their maker, which may also update the accessory’s [[firmware]].",
-        "**Never** install drivers from pop-ups, ads or “driver updater” tools. Use Windows Update or the maker’s official site."
-      ]},
-      {warn:"On a work or school device, driver changes usually need IT staff. Ask them rather than working around the restriction."}
+        "**“If others can’t hear me, my microphone is broken.”** A mute button, a blocked permission or the wrong device chosen are far more common.",
+        "**“Forgetting a Bluetooth device breaks it.”** It only deletes the stored pairing record; pair again to make a new one.",
+        "**“Allowing the microphone for the browser allows it for every site.”** Each website needs its own permission too.",
+        "**“No sound means the speakers are broken.”** Check which output device is chosen first."
+      ]}
     ]}
    ],
    try:[
-    {id:"t1u7-l4-x1", type:"order", q:"In a browser-based call, nobody can hear Kenji. Put these checks in a sensible order, starting with the quickest and most common.", items:[
-      {t:"Check he isn’t muted in the call or on his headset", why:"Mute is the most common cause and takes seconds to check: question the obvious."},
-      {t:"Check the call’s audio settings use the right microphone", why:"Choosing the wrong input is very common, especially with a headset and a built-in mic."},
-      {t:"Check the system settings: the input level moves when he speaks, and the browser is allowed to use the microphone", why:"Next, the whole-device settings. If the level doesn’t move, the problem is the hardware or connection; if the browser is blocked at system level, it receives only silence."},
-      {t:"Check the website’s microphone permission in the browser", why:"Even with system permission, the site itself must be allowed."},
-      {t:"Swap in another headset, or try his on another device", why:"If settings all look right, a swap test checks the hardware."}
-    ]},
-    {id:"t1u7-l4-x2", type:"mcq", q:"Sione’s wireless earbuds won’t show up when he tries to add them to his laptop. They work with his phone, which is in his pocket with Bluetooth on. What’s the most likely problem?", options:[
-      {t:"The earbuds are still connected to his phone", ok:true, why:"That means they aren’t available for a new pairing. Many accessories connect automatically to the last device they knew. He should turn off Bluetooth on the phone (or disconnect the earbuds there), put the earbuds in pairing mode, then add them on the laptop."},
-      {t:"The laptop needs a new Bluetooth adapter fitted", why:"Possible but unlikely. The earbuds being busy with the phone explains the symptom without any faulty part."},
+    {id:"t1u7-l4-x2", after:1, type:"mcq", q:"Sione’s wireless earbuds won’t show up when he tries to add them to his laptop. They work with his phone, which is in his pocket with Bluetooth on. What’s the most likely problem?", options:[
+      {t:"The earbuds are still connected to his phone", ok:true, why:"So they aren’t available for a new pairing. Many accessories connect automatically to the last device they knew. He should turn off Bluetooth on the phone, put the earbuds in pairing mode, then add them on the laptop."},
+      {t:"The laptop needs a new Bluetooth part fitted", why:"Possible but unlikely. The earbuds being busy with the phone explains the symptom without any faulty part."},
       {t:"Earbuds can only ever pair with one device", why:"Most can be paired with several devices; they usually connect to one at a time."},
       {t:"He needs to reset his laptop", why:"Much too drastic. Freeing the earbuds from the phone is the obvious first test."}
     ]},
-    {id:"t1u7-l4-x3", type:"match", q:"Match each USB-C problem to the most likely reason.", pairs:[
-      ["A 4K monitor shows “no signal” through a cheap USB-C cable, but works with the cable that came with it.","The cheap cable doesn’t support video","Video over USB-C needs DisplayPort Alt Mode (or Thunderbolt) support along the whole path, cable included."],
-      ["Copying photos to an external SSD takes far longer than its box promises.","The cable or port is limited to USB 2.0 speed","USB 2.0 is 480 Mbit/s, far slower than a modern SSD. A faster cable and port fix it."],
-      ["A laptop warns “slow charger connected” with a small phone charger.","The charger doesn’t supply enough watts","Laptops need much more power than phones. The charger’s wattage is too low."],
-      ["An Android phone charges from the computer, but no files appear.","File transfer hasn’t been allowed on the phone","Android starts in charging mode; choose File transfer in the USB notification."]
+    {id:"t1u7-l4-x7", after:1, type:"order", q:"Ana’s Bluetooth speaker shows as “paired” on her laptop but never connects. Put the fix in order.", items:[
+      {t:"Remove the speaker from the laptop’s Bluetooth device list", why:"“Paired but won’t connect” points to a broken stored pairing record, so delete it first."},
+      {t:"Put the speaker into pairing mode, following its manual", why:"It must be ready to be found before the laptop can see it again. Pairing mode usually switches off after a short time, so turn it on just before adding it."},
+      {t:"Add it again on the laptop and connect", why:"A fresh pairing creates a new, working record on both devices."},
+      {t:"Play sound to verify, then note what fixed it", why:"Verify and document, as in Lesson 2."}
     ]},
-    {id:"t1u7-l4-x4", type:"sort", q:"Lucía’s microphone problem could be in a setting for the whole device or in a setting inside one app or website. Sort each setting.", buckets:["Whole-device (system) setting","Inside one app or website"], items:[
-      {t:"Windows: Settings → Privacy & security → Microphone → Microphone access", b:0, why:"This system switch affects every app on the computer."},
+    {id:"t1u7-l4-x1", after:2, type:"order", q:"In a browser-based call, nobody can hear Kenji. Put these checks in a sensible order, starting with the quickest and most common.", items:[
+      {t:"Check he isn’t muted in the call or on his headset", why:"Mute is the most common cause and takes seconds to check: question the obvious."},
+      {t:"Check the call’s audio settings use the right microphone", why:"Choosing the wrong input is very common, especially with a headset and a built-in mic."},
+      {t:"Check permissions: the address bar’s microphone icon for the site, then the system’s microphone settings for the browser", why:"Next, permissions. The crossed-out icon in the address bar is the quickest to see; the system setting comes after it."},
+      {t:"Swap in another headset, or try his on another device", why:"If settings all look right, a swap test checks the hardware."}
+    ]},
+    {id:"t1u7-l4-x4", after:2, type:"sort", q:"Lucía’s microphone problem could be in a setting for the whole device or in a setting inside one app or website. Sort each setting.", buckets:["Whole-device (system) setting","Inside one app or website"], items:[
+      {t:"Windows: Settings → Privacy → Microphone → microphone access for this device", b:0, why:"This system switch affects every app on the computer."},
       {t:"The microphone chosen in a video app’s audio settings", b:1, why:"Each app keeps its own choice of microphone."},
       {t:"Android’s Microphone access tile in Quick Settings", b:0, why:"It blocks the microphone for every app on the phone."},
       {t:"A website’s microphone permission in the browser", b:1, why:"This applies only to that website."},
       {t:"The mute button inside the call", b:1, why:"It mutes you in that call only."},
-      {t:"Mac: System Settings → Sound → Input", b:0, why:"It sets the system’s default input device for the whole Mac."}
+      {t:"Mac: System Settings → Sound → Input", b:0, why:"It sets the default input device for the whole Mac."}
     ]},
-    {id:"t1u7-l4-x5", type:"mcq", q:"Fatima connects her laptop to a monitor through a USB-C hub. The monitor says “no signal”. Which test isolates the problem fastest?", options:[
-      {t:"Connect the monitor directly to the laptop, without the hub", ok:true, why:"Use a cable known to carry video, then try the hub again. This swap test removes the hub: if the direct cable works, the hub (or its cable) is the weak link. Both Microsoft and Apple suggest connecting directly to test."},
-      {t:"Update every driver on the laptop, then restart it and test again", why:"A broad change that doesn’t test a specific theory. The hub is the most likely suspect; test it first."},
-      {t:"Buy a bigger monitor", why:"The monitor’s size has nothing to do with “no signal”."},
-      {t:"Turn off Bluetooth", why:"Bluetooth has nothing to do with a wired monitor connection."}
-    ]},
-    {id:"t1u7-l4-x6", type:"mcq", q:"Since this morning, Tomás’s keyboard types `@` when he presses the key that usually gives `\"`, and some other symbols have moved too. Letters are fine. What’s most likely?", options:[
-      {t:"The keyboard layout or input language has changed", ok:true, why:"Swapped symbols with correct letters are the classic sign of a different layout (for example, a US layout instead of a UK one). A keyboard shortcut can switch layouts by accident. He can check the language indicator near the clock on Windows, or the input menu on a Mac."},
-      {t:"The keyboard is broken", why:"A broken key would fail or type nothing; consistent swapped symbols point to a setting."},
-      {t:"He needs a new keyboard driver from a download site", why:"Layouts are an operating system setting. Drivers from download sites are also a malware risk."},
-      {t:"Num Lock is on", why:"Num Lock affects the number pad, not which symbols the main keys produce."}
-    ]},
-    {id:"t1u7-l4-x7", type:"order", q:"Ana’s Bluetooth speaker shows as “paired” on her laptop but never connects. Put the fix in order.", items:[
-      {t:"Charge the speaker and turn it off and on", why:"Rule out the obvious first: a low battery causes many connection failures."},
-      {t:"Remove the speaker from the laptop’s Bluetooth device list", why:"The stored pairing record may be broken, so delete it."},
-      {t:"Put the speaker into pairing mode, following its manual", why:"It must be discoverable before the laptop can find it again. Pairing mode usually switches off after a short time, so turn it on just before adding it, once the old record is gone."},
-      {t:"Add it again on the laptop and connect", why:"A fresh pairing creates a new, working record on both devices."},
-      {t:"Play sound to verify, then note what fixed it", why:"Verify and document, as in Lesson 1."}
-    ]},
-      {id:"t1u7-l4-x8", type:"explain", q:"Abebe’s headset microphone works in a voice-recorder app but nobody can hear him in a browser video call. Explain how thinking in a chain helps him find the problem.", hint:"List the links your voice passes through. Which links has the recorder app already proved are working?", model:"His voice passes through a chain: the microphone, the cable or Bluetooth link, the system’s choice of input device, the system’s privacy permission, the browser’s or website’s permission and microphone choice, and the call’s mute button. A break anywhere gives the same symptom: silence. The mic works in another app. So the microphone, the connection and the system’s input choice are probably fine. The break is in the links that belong to the browser and the call. He should check four things. Does the system let the browser use the microphone? Is the site allowed to use it? Does the call have the headset chosen? Is he muted?", points:["Describes the chain of links from microphone to call", "Says a break in any link gives the same symptom", "Uses the working recorder app to rule out the earlier links", "Points to the browser or call’s own permission, device choice or mute"]}
+    {id:"t1u7-l4-x8", after:3, type:"explain", q:"Abebe’s headset microphone works in a voice-recorder app but nobody can hear him in a browser video call. Explain how thinking in a chain helps him find the problem.", hint:"List the links your voice passes through. Which links has the recorder app already proved are working?", model:"His voice passes through a chain: the microphone, the cable or Bluetooth link, the system’s choice of input device, the system’s privacy permission, the browser’s or website’s permission and microphone choice, and the call’s mute button. A break anywhere gives the same symptom: silence. The mic works in another app, so the microphone, the connection and the system’s input choice are probably fine. The break is in the links that belong to the browser and the call. He should check whether the system lets the browser use the microphone, whether the site is allowed, whether the call has the headset chosen, and whether he is muted.", points:["Describes the chain of links from microphone to call", "Says a break in any link gives the same symptom", "Uses the working recorder app to rule out the earlier links", "Points to the browser or call’s own permission, device choice or mute"]}
    ],
    apply:{intro:"Check your call setup and your accessories while nothing is urgent.", tasks:[
-     {t:"Check microphone and camera permissions, then test", how:{
-       win:["These steps are for Windows 11. Open **Settings → Privacy & security → Microphone** (Windows 10: **Settings → Privacy → Microphone**). Check the three switches and which apps are allowed. Then do the same for **Camera**.","Open **Settings → System → Sound**. Under **Input**, choose your microphone, select it and run the microphone test."],
-       mac:["Open **System Settings → Privacy & Security → Microphone** and check which apps are allowed. Then **Camera**.","Open **System Settings → Sound → Input**, pick your microphone and watch the input level as you speak."],
-       chromeos:["Open Settings and search for “microphone” to check device access.","In Chrome, visit a site you use for calls, select the site information icon at the left of the address bar, and check **Microphone** and **Camera**."],
-       phone:["iPhone: **Settings → Privacy & Security → Microphone**, then **Camera**: check the call apps you use.","Android: **Settings → Apps →** a call app **→ Permissions**. Swipe down twice to check the **Microphone access** and **Camera access** tiles (Android 12 and later; not on every phone)."]
+     {t:"Test your microphone before a call (works on a phone; the computer steps need a computer; about 10 minutes)", how:{
+       win:["Windows 10: **Settings → Privacy → Microphone** (Windows 11: **Settings → Privacy & security → Microphone**). Check that access is on, and which apps are allowed. Then do the same for **Camera**.","Open **Settings → System → Sound**. Under **Input**, choose your microphone and speak: the level bar should move."],
+       mac:["Open **System Settings → Privacy & Security → Microphone**, then **Camera**, and check which apps are allowed.","Open **System Settings → Sound → Input**, pick your microphone and watch the input level as you speak."],
+       chromeos:["In Chrome, visit a site you use for calls, select the icon at the left of the address bar, and check **Microphone** and **Camera**."],
+       phone:["Open your call app and find its test or preview option (most have one in settings). Use it and check that your voice is heard and your picture appears.","Expected: a moving level bar or a recording you can play back."]
      }},
-     {t:"Tidy your Bluetooth device list", how:{
-       win:["These steps are for Windows 11. Open **Settings → Bluetooth & devices → Devices** (Windows 10: **Settings → Devices → Bluetooth & other devices**). Remove any device you no longer own or use (**More options → Remove device**)."],
-       mac:["Open **System Settings → Bluetooth**. For devices you no longer use, click the info button and **Forget This Device**."],
-       chromeos:["Open **Settings → Bluetooth** and remove devices you no longer use."],
-       phone:["iPhone: **Settings → Bluetooth**, info button, **Forget This Device**.","Android: **Settings → Connected devices** (names vary), settings icon next to a device, **Forget** or **Unpair**."]
-     }},
-     {t:"Sort your cables", how:["Gather your USB-C cables and chargers. Look for printed ratings (such as 60W or 240W, or a speed such as 10Gbps or 40Gbps) on the cable, plug or packaging.","Note each charger’s wattage, printed in small text on it.","Label the cable that came with each device, and set aside any that only charge slowly or don’t carry data."]}
-   ], proof:"You’ve checked microphone and camera permissions and tested your microphone. You’ve removed old Bluetooth devices. You’ve labeled your cables by what they can do."},
+     {t:"Tidy your Bluetooth list on a second device (works on a phone or computer, about 5 minutes)", how:["Do Your turn 1 again on another device you own: a tablet, laptop or computer.","Remove devices you no longer use. Write in your log which accessories are paired with which devices."]}
+   ], proof:"A microphone test that worked, and shorter Bluetooth lists with a note of what is paired where."},
    read:[
-     {book:"wss", where:"Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Personal Computers and Devices” (peripherals)"},
-     {book:"ics", where:"Background reading: Chapter 6, Section 6.1 “What Is an Operating System?” (how the operating system manages hardware such as accessories)"}
+     {book:"wss", where:"Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Personal Computers and Devices” (peripherals)"}
    ]
   },
-  /* ===================== LESSON 5 ===================== */
-  {id:"t1u7-l5", title:"Getting help well", minutes:55,
-   hook:{q:"An AI chatbot gives you confident, step-by-step instructions for fixing an error on your laptop. What’s the sensible next step?", options:["Follow them exactly: it sounds sure","Check them against the maker’s official help before acting","Ignore them: chatbots are never useful","Ask again until two answers match, then follow them"], answer:1, reveal:"**Check them against official help first.** Chatbots can be handy for explaining an error in plain words or suggesting theories to test. But they can be confidently wrong about menu names and steps, especially for new versions. This lesson shows how to search like a technician, judge the advice you find and ask for help well."},
+  /* ===================== LESSON 9 · Screens, cables and printers ===================== */
+  {id:"t1u7-l10", title:"Screens, cables, keyboards and printers", minutes:85,
+   hook:{q:"Two USB-C cables look identical. One charges your laptop fast and shows a picture on your monitor; the other only charges slowly. How?", options:["One of them must be fake","USB-C is only the plug shape; what a cable can carry differs","The slow one is plugged in upside down","Laptops accept only one cable each"], answer:1, reveal:"**USB-C is only the shape of the plug.** Cables with the same plug can carry different amounts of power and data, and only some carry video. This lesson covers monitors, cables, keyboards, drivers and printers: the accessories that usually need a computer."},
    goals:[
-     "Search error messages effectively and judge forum answers and help pages",
+     "Check an external display from the screen back to the computer",
+     "Explain why two USB-C cables can behave differently, and read a charger’s label",
+     "Fix a keyboard that types the wrong symbols, and get drivers safely",
+     "Follow a print job from the app to the printer"
+   ],
+   learn:[
+    {h:"External displays", body:[
+      {lead:"When a monitor or TV shows nothing, or the wrong thing, check the chain from the screen back to the computer."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 3 **work on a phone**; Your turn 2 **needs a computer**. Allow extra time if you type on a phone.",
+      {list:[
+        "**The display:** switched on, brightness up, and set to the **right input** (the socket the cable is in, such as HDMI 1, HDMI 2 or USB-C). Use the monitor’s own buttons. This is one of the most common causes.",
+        "**The cable and adapter:** firmly connected at both ends. Try another cable. With USB-C, the port, the cable and any adapter must **all** be able to carry video. Look next to the port for a small screen symbol (video) or the **Thunderbolt** symbol: a lightning bolt with an arrowhead at the bottom. Thunderbolt is a fast kind of USB-C port that always carries video. A plain lightning bolt or a battery symbol usually means the port charges, which says nothing about video. If there is no symbol, check the computer’s manual. (Apple’s **Lightning** cable for older iPhones is something else, and is not used for monitors.)",
+        "**The computer’s settings:** on Windows 10 and 11, press [[kbd:Win]] + [[kbd:P]] and choose **Extend** or **Duplicate**, or open **Settings → System → Display** and select **Detect**. On a Mac, open **System Settings → Displays**.",
+        "**Hubs and docks** (boxes that add extra ports): connect the display directly to test, because hubs often cause problems."
+      ]},
+      "On Windows, if the picture flickers, Microsoft suggests a quick test: open Task Manager. If Task Manager flickers along with everything else, the display [[driver]] is the likely cause. If everything except Task Manager flickers, an app is the likely cause."
+    ]},
+    {h:"Cables and chargers", body:[
+      "[[usb-c|USB-C]] is the name of a **plug shape**, not a promise of what the cable can do. Two cables that look the same can differ in three ways:",
+      {table:[
+        ["What it carries","What varies"],
+        ["Power","Measured in watts (W). Certified USB-C cables are labeled 60 W or 240 W; older cables may say 100 W. The charger has its own wattage too"],
+        ["Data","How fast files copy. Some cables copy slowly (the old USB 2.0 speed); faster cables show a speed such as 10 or 40 Gbps"],
+        ["Video","Only some ports and cables carry a picture to a monitor"]
+      ]},
+      {table:[
+        ["Symptom","Likely cable or charger cause"],
+        ["Laptop charges slowly or says “slow charger”","A charger with too few watts, or a cable not rated for the power"],
+        ["External drive copies very slowly","A cable or port limited to the slow USB 2.0 speed"],
+        ["Monitor says “no signal” over USB-C","The cable, adapter or port can’t carry video"],
+        ["Phone charges, but the computer doesn’t see it","A charge-only cable, or the phone hasn’t allowed file transfer (Android: choose **File transfer** in the USB notification; iPhone: tap **Trust**)"]
+      ]},
+      {key:"When a USB-C accessory misbehaves, swap the cable first. Use the cable that came with the device, or one whose label lists the power and speed you need."},
+      "A charger’s label gives its output as volts (V) and amps (A). Watts = volts × amps. For example, “5V⎓3A” means 5 volts at 3 amps, which gives 5 × 3 = 15 W. (The ⎓ symbol, a line over a dashed line, just means direct current, the kind of power chargers give. It is not a minus sign.) Many chargers list several outputs; the biggest watt figure is what it can give a device that asks for it.",
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Find the small print on two chargers you own (a phone charger and any other). For each, write the output lines and work out the watts. Some chargers print the watts directly, such as “20W”.",
+      {h:"Answer to Your turn 1"},
+      {table:[
+        ["Label","Working","Watts"],
+        ["5V⎓2A","5 × 2","10 W: a basic phone charger"],
+        ["5V⎓3A, 9V⎓2.22A","5 × 3 = 15; 9 × 2.22 = about 20","about 20 W: a fast phone charger"],
+        ["20V⎓3.25A","20 × 3.25","65 W: a typical laptop charger"]
+      ]},
+      "A 10 W phone charger can charge a laptop that expects 65 W very slowly, or not at all. That is the “slow charger” message."
+    ]},
+    {h:"Keyboards, mice and drivers", body:[
+      "For wireless keyboards and mice, check batteries first, then the connection: a Bluetooth link (Lesson 8) or a small USB receiver (try another port, plugged in directly). For a mouse that skips, try another surface.",
+      "For a keyboard that types the wrong symbols, such as `@` where you expect `\"`, the **keyboard layout** (which symbol each key types) has usually changed. A shortcut can switch layouts by accident: on Windows, [[kbd:Win]] + [[kbd:Space]] switches between installed layouts, shown by a short language name near the clock. On a Mac, look for the input menu in the menu bar.",
+      "A [[driver]] is the small program that lets the system use one piece of hardware. A [[driver-update|driver update]] can fix a problem, and now and then cause one:",
+      {list:[
+        "**Windows 10 and 11:** Windows Update installs most drivers automatically. Extra ones appear under **optional updates** (in Settings, search for “optional updates”). If there are none, use the device maker’s official website. If a problem began right after a driver update, Device Manager can go back to the old version (**Roll Back Driver**).",
+        "**Mac, Chromebook, iPhone and Android:** drivers come with system updates.",
+        "**Never** install drivers from pop-ups, ads or “driver updater” tools."
+      ]},
+      {h:"Your turn 2 · needs a computer · about 6 minutes"},
+      "Look at the sides and back of your laptop or computer. Write every port you see and any symbol next to it. Then decide which ones could carry video to a monitor. Check against the manual or the maker’s specification page for your model (Lesson 1’s Apply task gave you the model).",
+      "Expected: for example “2 × USB-A (rectangular), 1 × USB-C with a Thunderbolt symbol, 1 × HDMI, headphone socket”. HDMI always carries video. A USB-C port carries video only if the maker says so; a Thunderbolt symbol (a bolt with an arrowhead) or a screen symbol means it does. A plain bolt or battery symbol on its own only tells you it charges. USB-A ports don’t carry video."
+    ]},
+    {h:"Printing: follow the print job", body:[
+      "A print job travels through a chain, like an internet request. The **app** sends it to the [[print-queue|print queue]], the list of documents waiting on your device. The queue passes it through the printer’s driver, over a **connection** (a USB cable or the network), to the **printer**. Check the chain in this order:",
+      {ol:[
+        "**The printer itself:** turn it off, unplug it, wait 30 seconds, plug it in and turn it on. Check paper, ink or toner, jams and open covers.",
+        "**The connection:** for a USB printer, check the cable. For a wireless printer, make sure it is on the **same Wi-Fi network** as your device. After a new router, a printer often needs to join the new network from its own screen or app.",
+        "**The queue:** open it and cancel any job marked with an error; one stuck job can block all the others. Windows 10: **Settings → Devices → Printers & scanners →** your printer **→ Open queue**. Windows 11: **Settings → Bluetooth & devices → Printers & scanners →** your printer **→ Open print queue**.",
+        "**Remove and add the printer again**, which also refreshes the driver.",
+        "**The driver:** get it through Windows Update or the printer maker’s official site."
+      ]},
+      "Phones and Chromebooks usually print over Wi-Fi without a separate driver. If the printer doesn’t appear, the same-network check is the first one.",
+      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      "Fatima got a new router yesterday. Today her wireless printer shows “offline” on every laptop at home. Write the link in the print chain that is most likely broken, and the fix.",
+      ]},
+    {h:"Answer to Your turn 3", body:[
+      {table:[
+        ["Link","Why","Fix"],
+        ["The connection","Every laptop fails in the same way, and the change was the router. The printer is still trying to join the old Wi-Fi network","Join the printer to the new Wi-Fi from its own screen or app, then print a test page"]
+      ]}
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“All USB-C cables are the same.”** They share a plug shape, not power, speed or video support.",
+        "**“A bigger charger can damage my phone.”** A device takes only the power it asks for; a good charger with more watts is fine.",
+        "**“The printer is broken.”** Most printing problems are a stuck queue, a different network or a missing driver.",
+        "**“Driver updater apps keep my computer healthy.”** Windows Update and the maker’s site are the safe sources."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l4-x5", after:0, type:"mcq", q:"Fatima connects her laptop to a monitor through a USB-C hub. The monitor says “no signal”. Which test finds the problem fastest?", options:[
+      {t:"Connect the monitor directly to the laptop, without the hub", ok:true, why:"Use a cable known to carry video. This swap test removes the hub: if the direct cable works, the hub (or its cable) is the weak link. Both Microsoft and Apple suggest connecting directly to test."},
+      {t:"Update every driver on the laptop, then restart it and test again", why:"A broad change that doesn’t test a specific guess. The hub is the most likely suspect; test it first."},
+      {t:"Replace the monitor’s power cable", why:"The monitor shows a “no signal” message, so it has power. The picture isn’t arriving; test the hub first."},
+      {t:"Turn off Bluetooth", why:"Bluetooth has nothing to do with a wired monitor connection."}
+    ]},
+    {id:"t1u7-l4-x3", after:1, type:"match", q:"Match each USB-C problem to the most likely reason.", pairs:[
+      ["A monitor shows “no signal” through a cheap USB-C cable, but works with the cable that came with it.","The cheap cable can’t carry video","Video over USB-C needs every part of the path, cable included, to carry video."],
+      ["Copying photos to an external drive takes far longer than its box promises.","The cable or port is limited to the slow USB 2.0 speed","A faster cable and port fix it."],
+      ["A laptop warns “slow charger connected” with a small phone charger.","The charger doesn’t supply enough watts","Laptops need much more power than phones. The charger’s wattage is too low."],
+      ["An Android phone charges from the computer, but no files appear.","File transfer hasn’t been allowed on the phone","Android starts in charging mode; choose File transfer in the USB notification."]
+    ]},
+    {id:"t1u7-l4-x6", after:2, type:"mcq", q:"Since this morning, Tomás’s keyboard types `@` when he presses the key that usually gives `\"`, and some other symbols have moved too. Letters are fine. What’s most likely?", options:[
+      {t:"The keyboard layout or input language has changed", ok:true, why:"Swapped symbols with correct letters are the usual sign of a different layout (for example, a US layout instead of a UK one). A keyboard shortcut can switch layouts by accident. He can check the language name near the clock on Windows, or the input menu on a Mac."},
+      {t:"The keyboard is broken", why:"A broken key would fail or type nothing; consistent swapped symbols point to a setting."},
+      {t:"He needs a new keyboard driver from a download site", why:"Layouts are a system setting. Drivers from download sites are also a malware risk."},
+      {t:"Num Lock is on", why:"Num Lock affects the number pad, not which symbols the main keys produce."}
+    ]},
+    {id:"t1u7-l3-x6", after:4, type:"mcq", q:"Dmitri’s Windows laptop says it sent a document to the printer, but nothing prints. Other laptops in the house print fine. What is the best first check?", options:[
+      {t:"Open the print queue and cancel any job showing an error", ok:true, why:"Other laptops print, so the printer and network are working. The problem is on his laptop, and a stuck job in the queue is the most common cause. It’s quick to check and loses nothing."},
+      {t:"Buy a new printer", why:"The printer works for everyone else, so it isn’t the cause."},
+      {t:"Reset Windows", why:"Far too drastic. The scope (one laptop) points first to his print queue, printer settings or driver."},
+      {t:"Replace the ink cartridges", why:"Other laptops print fine through the same printer, so the ink isn’t the problem."}
+    ]}
+   ],
+   apply:{intro:"Sort out the cables and printers you have now.", tasks:[
+     {t:"Sort your cables (works anywhere, about 15 minutes)", how:["Gather your USB-C cables and chargers. Look for printed ratings (such as 60W, 100W or 240W, or a speed such as 10Gbps) on the cable, plug or packaging.","Write each charger’s watts, using Your turn 1.","Label the cable that came with each device, and put aside any that only charge slowly or don’t copy files."]},
+     {t:"Print a test page and find the queue (needs a computer and a printer; about 10 minutes)", how:{
+       win:["Windows 10: **Settings → Devices → Printers & scanners →** your printer **→ Manage → Print a test page**, then **Open queue**. Windows 11: **Settings → Bluetooth & devices → Printers & scanners →** your printer **→ Print test page**, then **Open print queue**.","Note in your log where the queue is, for next time."],
+       mac:["Open **System Settings → Printers & Scanners**, select the printer, and open the print queue. Note where it is."],
+       chromeos:["Print any page from Chrome, then open the **Print jobs** app from the launcher to see the queue."],
+       phone:["No printer? Write the five-link print chain from this lesson in your log instead, so it is ready when you need it."]
+     }}
+   ], proof:"Your chargers’ watts written down, your cables labeled, and the print queue’s location in your log."},
+   read:[
+     {book:"wss", where:"Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Personal Computers and Devices” (peripherals)"}
+   ]
+  },
+  /* ===================== LESSON 10 · Getting help well ===================== */
+  {id:"t1u7-l5", title:"Getting help well", minutes:95,
+   hook:{q:"An AI chatbot gives you confident, step-by-step instructions for fixing an error on your laptop. What’s the sensible next step?", options:["Follow them exactly: it sounds sure","Check them against the maker’s official help before acting","Ignore them: chatbots are never useful","Ask again until two answers match, then follow them"], answer:1, reveal:"**Check them against official help first.** Chatbots can help explain an error in plain words or suggest guesses to test. But they can be confidently wrong about menu names and steps, especially for new versions. This lesson shows how to search well, judge the advice you find, and ask for help in a way people can act on."},
+   goals:[
+     "Search for an error message so the right pages come up",
+     "Judge forum answers and help pages",
      "Write a help request that someone can act on right away",
-     "Know what support staff will ask, and when remote access is safe",
-     "Recognize tech-support scams using official warnings, and know what to do if you’ve been caught",
-     "Back up before a repair, use warranties and legal rights, and treat a factory reset as the last resort"
+     "Know what support staff will ask, and when remote access is safe"
    ],
    learn:[
     {h:"Search like a technician", body:[
-      {lead:"Almost every problem you’ll meet has happened to someone before. The skill is finding their answer quickly and judging whether it fits your situation."},
-      "Start from the [[error-message|error message]] and [[error-code|error code]], copied exactly. The exact wording is what other people searched for and what official help pages contain. Then build your search in layers:",
+      {lead:"Almost every problem you meet has happened to someone before. The skill is finding their answer quickly and judging whether it fits your situation."},
+      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone: Your turn 2 is a lot of typing.",
+      "Start from the error message, copied exactly. The exact wording is what other people searched for and what official help pages contain. Then build your search in layers:",
       {table:[
         ["Layer","Example"],
         ["The exact message or code, in quotation marks","`\"0x80070070\"`"],
         ["The product and its version","`Windows 11 update`"],
-        ["The action that triggers it, if no code","`\"Cannot take photo\" iPhone 15 storage`"],
-        ["A site you trust, if results are noisy","adding the maker’s name, such as `Microsoft support`"]
+        ["What you were doing, if there is no code","`camera closes when switching to video Android 15`"],
+        ["The maker’s name, if results are noisy","add the words `Microsoft support` to your search"]
       ]},
       "Remove anything personal before searching: your name, email address, file names and account numbers. They don’t help the search and can end up in places you didn’t intend.",
-      {ex:"Too vague: printer not working.\nBetter: printer offline Windows 11.\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer.\n\nThe best search uses the exact status text, the system, and the detail that matters (a Wi-Fi printer, not a USB one).", label:"Worked example: building a search", mono:true},
-      "Prefer the **official help pages** of whoever makes the device, system or app. Many keep a [[knowledge-base|knowledge base]] of articles for known problems, and many apps have a **Help** menu or a [[kbd:F1]] key that opens their own help. These are written for current versions and won’t suggest something unsafe.",
-      {tip:"AI chatbots can be useful for explaining an error in plain words or suggesting theories to test. They can also be confidently wrong about menu names and steps, especially for new versions. Check what they suggest against official help before you act on it (Unit 6 covers why)."}
+      {ex:"Too vague: printer not working\nBetter: printer offline Windows 11\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer\n\nThe best search uses the exact status text, the system, and the detail that matters (a Wi-Fi printer, not a USB one).", label:"Worked example: building a search", mono:true},
+      "Prefer the **official help pages** of whoever makes the device, system or app. Many keep a [[knowledge-base|knowledge base]], a searchable collection of articles about known problems. These are written for current versions and won’t suggest something unsafe.",
+      {tip:"AI chatbots can be useful for explaining an error in plain words or suggesting guesses to test. Check what they suggest against official help before you act on it (Unit 6 covers why)."},
+      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      "Kenji’s iPhone 15 shows: Cannot take photo. There is not enough available storage. Write the best search for this, using the layers above. Then read on.",
+      {h:"Answer to Your turn 1"},
+      {table:[
+        ["Part","In the search"],
+        ["Exact message, in quotes","`\"Cannot take photo\"` (and possibly `\"not enough available storage\"`)"],
+        ["Product and version","`iPhone 15`"],
+        ["Full search","`\"Cannot take photo\" \"not enough available storage\" iPhone 15`"]
+      ]}
     ]},
-    {h:"Reading forums and help pages critically", body:[
-      "A [[forum]] is an online discussion board where people ask and answer questions. Forums, including the official community sites many companies run, are full of solutions, and also of outdated, wrong or risky advice. Read them like a careful detective:",
+    {h:"Reading forums and help pages carefully", body:[
+      "A [[forum]] is an online discussion board where people ask and answer questions. Forums, including the official community sites many companies run, are full of solutions, and also of outdated, wrong or risky advice. Ask five questions:",
       {list:[
-        "**Does it match your situation?** Same device, same system version, same error? An answer about Windows 10 may not apply to Windows 11.",
+        "**Does it match your situation?** Same device, same system version, same error? An answer about Windows 11 may not apply to Windows 10.",
         "**How recent is it?** Menus and features change. Prefer answers from the last year or two.",
-        "**Who answered?** Many official forums mark staff, moderators or answers the original poster confirmed worked.",
-        "**Do you understand what it does?** If a step involves commands, registry edits or system files you don’t understand, stop and look for an official page that explains it.",
-        "**Does it ask you to weaken security?** “Turn off your antivirus”, “disable updates” or “install this tool from my link” are red flags."
+        "**Who answered?** Many official forums mark staff and answers that the person who asked says worked.",
+        "**Do you understand what it does?** If a step involves typed commands or system files you don’t understand, stop and look for an official page that explains it.",
+        "**Does it ask you to weaken security?** “Turn off your antivirus”, “stop updates” or “install this tool from my link” are warning signs."
       ]},
       {table:[
         ["Advice you might find","Verdict"],
         ["“Restart, check for updates, then try again.”","Safe and often right"],
-        ["“Microsoft’s support article for this error says to free up 10 GB. Here’s the link.”","Good: it points to an official source you can check"],
+        ["“Microsoft’s article for this error says to free up 10 GB. Here’s the link.”","Good: it points to an official source you can check"],
         ["“Download FixAllErrors.exe from my site.”","Unsafe: unknown software from a stranger"],
         ["“Just turn off your antivirus permanently.”","Unsafe: it removes your protection"],
-        ["“Reinstall Windows, it’s quicker.”","Drastic: try the gentler rungs first and back up"]
+        ["“Reinstall Windows, it’s quicker.”","Drastic: try the gentler steps first, and back up"]
       ]}
     ]},
     {h:"Write a help request people can act on", body:[
-      "Whether you’re posting in a forum, emailing a help desk or opening a [[support-ticket|support ticket]] (a numbered request in a support system), the person reading can’t see your screen. A good request gives them everything from your Lesson 1 notes, in an order they can scan:",
+      "Whether you post in a forum, email a help desk or open a [[support-ticket|support ticket]] (a numbered request in a company’s support system), the reader can’t see your screen. A good request gives them your log notes, in an order they can scan:",
       {ol:[
         "**A one-line summary** naming the device and the problem.",
-        "**Device and versions:** model, operating system and version, app and version.",
+        "**Device and versions:** model, system and version, app and version.",
         "**What you were doing, what you expected and what happened.**",
-        "**The exact error message or code**, with a [[screenshot]] if you can.",
+        "**The exact error message**, with a screenshot if you can.",
         "**When it started and what changed** just before.",
         "**What you’ve already tried**, and what happened each time.",
         "**What you need:** a fix, advice, or a decision such as whether it’s worth repairing."
       ]},
-      {ex:"Subject: Laptop won’t print after Wi-Fi change (Windows 11)\n\nDevice: [laptop model], Windows 11 (from Settings → System → About)\nPrinter: [printer model], connected by Wi-Fi\nProblem: Since Monday, printing shows “Printer offline”. The other two laptops in the house print fine.\nWhat changed: we got a new router on Monday.\nTried: restarted laptop and printer (no change); cleared the print queue (no change); the printer’s own network report says it’s on the old network name.\nQuestion: how do I move the printer onto the new Wi-Fi network?", label:"Worked example: a clear help request", mono:true},
-      {warn:"Never include passwords, full card numbers or one-time codes in a help request. Real support staff don’t need them in writing, and anyone who asks for a code you’ve been sent should be treated as a scammer (Unit 3: {{social-engineering}})."}
-    ]},
-    {h:"What support staff will ask, and why", body:[
-      "Support staff follow the same method you learned in Lesson 1, so their questions are predictable. Having the answers ready makes the conversation shorter.",
-      {table:[
-        ["They ask","Why"],
-        ["“Have you restarted it?”","It clears a huge share of problems. Say yes, and how (Restart, not Shut down, on Windows)"],
-        ["“What model and version?”","Fixes differ between versions"],
-        ["“Can you make it happen again?”","They need to reproduce it to test a fix"],
-        ["“Does it happen in safe mode, another account or another network?”","Swap tests narrow down where the problem lives"],
-        ["“What’s the serial number?”","To check the warranty and the exact hardware"],
-        ["“May I connect to your device?”","[[remote-access|Remote access]] lets them see and control your screen"]
-      ]},
-      "**Remote access can be legitimate**, for example when your workplace IT team or a company you contacted through its official website helps you. It’s reasonable when **you** started the contact through a channel you found yourself, you can watch everything they do, and you can end the session. It is never reasonable when someone contacted **you** first."
-    ]},
-    {h:"Tech-support scams", body:[
-      "A [[tech-support-scam|tech-support scam]] is a fraud where criminals pretend to be technical support. They contact you, or trick you into contacting them, and claim your device has a problem. Then they ask for remote access, payment for a fake fix, or both. Common openings are: a full-screen browser pop-up with alarms and a phone number, a cold call “from Microsoft” or your internet provider, fake support numbers in search ads, and “refund” calls claiming you were overcharged.",
-      "Official warnings are clear and consistent:",
+      {ex:"Subject: Laptop won’t print after router change (Windows 11)\n\nDevice: [laptop model], Windows 11 Home 24H2\nPrinter: [printer model], connected by Wi-Fi\nProblem: Since Monday, printing shows “Printer offline”. The other two laptops at home print fine.\nWhat changed: we got a new router on Monday.\nTried: restarted laptop and printer (no change); cleared the print queue (no change); the printer’s own network report shows the old network name.\nQuestion: how do I move the printer onto the new Wi-Fi network?", label:"Worked example: a clear help request", mono:true},
+      {warn:"Never include passwords, full card numbers or one-time codes in a help request. Real support staff don’t need them in writing, and anyone who asks for a code you’ve been sent should be treated as a scammer (Codex page from Unit 3: {{social-engineering}})."},
+      {h:"Your turn 2 · works on a phone · about 15 minutes"},
+      "Take the log entry you wrote in Lessons 1 and 2. Turn it into a help request with the seven parts above. Remove personal details you wouldn’t show a stranger. Then read it as the helper: could you start testing right away? Check it against this list:",
       {list:[
-        "The US Federal Trade Commission (FTC) says **legitimate tech companies won’t contact you by phone, email or text message to tell you there’s a problem with your computer**. It also says **real security pop-up warnings will never ask you to call a phone number**.",
-        "The FTC also notes that these scammers often insist on payment by **gift cards, wire or bank transfer, cryptocurrency or a payment app**. The money is hard to get back.",
-        "Microsoft says it **never proactively reaches out with unsolicited PC or technical support**. It also says **genuine Microsoft error messages never include a phone number to call**.",
-        "Northern Ireland’s official nidirect site describes “refund” versions. In these, a caller claims to overpay a refund and asks you to send the difference back."
-      ]},
-      {fig:'<svg viewBox="0 0 340 428"><defs><marker id="m75" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="6" y="6" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="28" text-anchor="middle">Safe: you start the contact</text><rect class="d-sage" x="18" y="40" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="59" text-anchor="middle">You notice a problem</text><text class="s" x="170" y="76" text-anchor="middle">you decide to get help</text><path class="d-ink" d="M170,85 L170,94" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="96" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="115" text-anchor="middle">You find official support yourself</text><text class="s" x="170" y="132" text-anchor="middle">maker’s site or app, or a shop you chose</text><path class="d-ink" d="M170,141 L170,150" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="152" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="171" text-anchor="middle">Help through that channel</text><text class="s" x="170" y="188" text-anchor="middle">you can watch and end any remote session</text><rect class="d-panel" x="6" y="220" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="242" text-anchor="middle">Scam: they start the contact</text><rect class="d-rose" x="18" y="254" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="273" text-anchor="middle">A pop-up, call or message finds you</text><text class="s" x="170" y="290" text-anchor="middle">“Your device is infected!”</text><path class="d-ink" d="M170,299 L170,308" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="310" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="329" text-anchor="middle">Pressure to act right now</text><text class="s" x="170" y="346" text-anchor="middle">“Call this number. Don’t restart.”</text><path class="d-ink" d="M170,355 L170,364" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="366" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="385" text-anchor="middle">Remote access, then payment</text><text class="s" x="170" y="402" text-anchor="middle">gift cards, crypto, transfers: stop</text></svg>', alt:"Two panels. Safe: you start the contact. You notice a problem. You find official support yourself (maker’s site or app, or a shop you chose). You get help through that channel, where you can watch and end any remote session. Scam: they start the contact. A pop-up, call or message finds you and says your device is infected. They pressure you to act right now (call this number, don’t restart). Then they ask for remote access, and payment by gift cards, crypto or transfers. Stop.", cap:"The key difference is who started the contact. Real support doesn’t find you; you find it."},
-      "**If a scary pop-up appears**, don’t call the number. Close the browser tab or the browser. If it won’t close, force the browser to quit (Lesson 3), and when you reopen it, don’t restore the previous session. If you’re worried, run your built-in security scan yourself.",
-      {table:[
-        ["If you already…","Do this"],
-        ["Let them connect to your device","Disconnect from the internet. Uninstall any remote-access app they had you install. Run a full security scan. Then change important passwords from another, trusted device"],
-        ["Gave a password","Change it right away, and anywhere you reused it (FTC advice); turn on two-step verification"],
-        ["Paid, or gave card or bank details","Contact your bank or card company immediately, using the number on your card or in its app"],
-        ["Any of these","Report it. In the US, use ReportFraud.ftc.gov. For Microsoft impersonation, use microsoft.com/reportascam. Elsewhere, use your country’s official fraud reporting service (Unit 3: {{incident-response}})."]
+        "The summary names the device **and** the problem.",
+        "There is a system version, not only a model.",
+        "The error is copied exactly, or the request says there is none.",
+        "“Tried” lists each step and its result, not “everything”.",
+        "No password, code or card number appears anywhere."
       ]}
     ]},
-    {h:"Repairs, warranties and the last resort", body:[
-      "Before anyone repairs your device, including you, **back up** your files and check the backup opens ({{backup}}, {{restore-test}}). Repairs can end with a wiped or replaced drive. Also remove the device from accounts or security features only if the repair shop asks you to, and follow their instructions.",
-      "A [[warranty]] is a promise to fix faulty goods. Know which kinds you have:",
-      {list:[
-        "**The maker’s warranty:** check your coverage on the maker’s official support site, usually with the serial number.",
-        "**Your legal rights:** many countries give buyers rights over faulty goods regardless of any warranty. In the EU, for example, you always have a minimum **2-year legal guarantee** from the seller, and a shop’s or maker’s extra guarantee can’t reduce it. Check your own country’s consumer rights agency.",
-        "**Extended warranties and insurance:** read what they cover (accidental damage? batteries?) before paying."
-      ]},
-      "Go to a repair shop for physical damage, a swollen battery, liquid, or a failing drive. Also go when the method has run out of theories. The shop can be the maker’s, an authorized one, or an independent one with good reviews.",
-      "A [[factory-reset|factory reset]] erases your data, settings and apps and returns the device to how it left the factory. It fixes stubborn software problems and is essential before selling a device, but it’s the **last resort**:",
+    {h:"What support staff will ask, and why", body:[
+      "Support staff follow the same method you learned in Lessons 1 and 2, so their questions are predictable. Having the answers ready makes the conversation shorter.",
       {table:[
-        ["Device","Where it is"],
-        ["Windows 11","**Settings → System → Recovery → Reset PC**. **Keep my files** removes apps and settings. **Remove everything** also removes files."],
-        ["Mac (Apple silicon or T2 chip, macOS Monterey or later)","**System Settings → General → Transfer or Reset → Erase All Content and Settings**"],
-        ["Chromebook (Powerwash)","Sign out, press and hold [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Shift]] + [[kbd:R]], then select **Restart** and **Powerwash**"],
-        ["iPhone","**Settings → General → Transfer or Reset iPhone → Erase All Content and Settings**"],
-        ["Android","Usually **Settings → System → Reset options → Erase all data (factory reset)**; names vary by maker"]
+        ["They ask","Why"],
+        ["“Have you restarted it?”","It clears many problems. On Windows, say you used **Restart**, not Shut down: Shut down can keep some stuck state (Unit 1)"],
+        ["“What model and version?”","Fixes differ between versions"],
+        ["“Can you make it happen again?”","They need to reproduce it to test a fix"],
+        ["“Does it happen in safe mode, another account or another network?”","Swap tests narrow down where the problem is"],
+        ["“What’s the serial number?”","A unique number for your device, used to check the warranty and the exact hardware"],
+        ["“May I connect to your device?”","[[remote-access|Remote access]] lets them see and control your screen over the internet"]
       ]},
-      {warn:"Before a reset: back up and test the backup. Make sure you know the passwords for the accounts on the device. Google says an Android phone asks for its Google Account after a reset, and suggests waiting 24 hours after changing that password. Have your BitLocker recovery key for an encrypted Windows PC, and charge the device. Work or school devices: ask IT first."}
+      "**Remote access can be safe**, for example when your workplace IT team or a company you contacted through its official website helps you. It’s reasonable when **you** started the contact through a channel you found yourself, you can watch everything they do, and you can end the session. It is not reasonable when a stranger contacted **you** first. If a caller says they are from your workplace IT, hang up and call the IT desk on the number you already have.",
+      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      "Find your device’s serial number, and its maker’s official support page. iPhone: **Settings → General → About**. Android: **Settings → About phone** (sometimes under **Status**). Windows: often on a label underneath, or in the maker’s support app. Then type the maker’s support address yourself (don’t use an ad), and bookmark it. Write both in your log.",
+      "Expected: a serial number of letters and digits, usually 10 to 15 characters long, and a support page on the maker’s own website, such as support.apple.com or the support section of your Android maker’s site."
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“The first search result is the answer.”** Check that it matches your device, version and error, and that it’s recent.",
+        "**“More detail in a help request is annoying.”** The right details, in order, make it faster to answer.",
+        "**“Remote access is always a scam.”** It’s safe when you started the contact through an official channel and stay in control.",
+        "**“A chatbot’s steps are official.”** Check them against the maker’s help pages."
+      ]}
     ]}
    ],
    try:[
-    {id:"t1u7-l5-x1", type:"spot", q:"While browsing, Mei’s screen fills with this warning and a loud alarm. Tap the warning signs that it’s a scam.", ask:"is a scam sign", parts:[
+    {id:"t1u7-l5-x4", after:0, type:"mcq", q:"Kenji’s iPhone 15 says “Cannot take photo: there is not enough available storage”. Which search is most likely to find a useful answer quickly?", options:[
+      {t:"`\"Cannot take photo\" \"not enough available storage\" iPhone 15`", ok:true, why:"It uses the exact message in quotation marks plus his device model, so the results are pages about this message on this device."},
+      {t:"`my phone camera is broken help`", why:"Vague words match millions of unrelated pages, and “broken” isn’t even the problem."},
+      {t:"`Kenji photo error kenji.t@example.com`", why:"Personal details don’t help the search and shouldn’t be pasted into search boxes or forums."},
+      {t:"`best new phone 2026`", why:"It jumps to replacing the phone. The message says storage is full, which is usually fixable."}
+    ]},
+    {id:"t1u7-l5-x5", after:1, type:"sort", q:"Hana finds these answers in a forum thread about her error. Sort each one.", buckets:["Reasonable to try","Risky: don’t follow"], items:[
+      {t:"“Restart, run Windows Update, then try again.”", b:0, why:"Safe, simple and often works."},
+      {t:"“Here’s the official support article for this error code, with the steps.”", b:0, why:"It points to a source she can check, written by the maker."},
+      {t:"“Download my free FixPro tool from this link.”", b:1, why:"Unknown software from a stranger’s link is a common malware route."},
+      {t:"“Turn off your antivirus permanently, it causes this.”", b:1, why:"Even if security software is involved, turning protection off for good creates a bigger problem."},
+      {t:"“Check whether it happens in a new user account.”", b:0, why:"A swap test that changes nothing permanent and narrows the cause."},
+      {t:"“Paste this long command into an admin prompt” (with no explanation)", b:1, why:"Unexplained commands with administrator rights can change or delete system settings. Find an official explanation first."}
+    ]},
+    {id:"t1u7-l5-x9", after:2, type:"explain", q:"Explain why a help request that says only “My laptop is broken, please help!” gets a slow answer. What does a request that someone can act on right away contain (and leave out)?", hint:"The helper can’t see your screen. What would they have to ask you first?", model:"The person reading can’t see your screen. A vague request forces them to ask question after question before they can start, which slows everything down. A good request has a one-line summary naming the device and problem. It gives the model, system and versions. It says what you did, expected and saw, and includes the exact error message, with a screenshot. It says when the problem started and what changed, lists what you’ve already tried, and says what you need. It never includes passwords or one-time codes.", points:["Says the helper can’t see your screen, so vague requests need many follow-up questions", "Includes the device and system version and the exact error message", "Includes what changed and what you’ve already tried", "Says never to include passwords or codes"]},
+    {id:"t1u7-l5-x7", after:3, type:"match", q:"Match each question a support person asks with the reason they ask it.", pairs:[
+      ["“What model and system version is it?”","Fixes and menus differ between versions","The right answer for one version can be wrong for another."],
+      ["“Can you make it happen while I watch?”","To reproduce it, so a fix can be tested","A problem you can reproduce can be tested before and after a change."],
+      ["“Does it happen in safe mode?”","To see whether something that loads at startup is involved","Safe mode is a swap test that removes extras."],
+      ["“What’s the serial number?”","To check the warranty and exact hardware","Serial numbers identify the specific device and its cover."],
+      ["“What did you already try?”","To avoid repeating steps and to learn from the results","Your earlier tests are evidence that narrows the cause."]
+    ]},
+    {id:"t1u7-l5-x8", after:3, type:"mcq", q:"In which situation is letting someone have remote access to your computer reasonable?", options:[
+      {t:"You opened a support request on your workplace’s IT website, a technician asks to connect, and you can watch and end the session", ok:true, why:"You started the contact through a channel you know is official, and you stay in control. That’s how safe remote support works."},
+      {t:"A caller says your computer is sending out viruses and offers to fix it remotely for free", why:"An unexpected call claiming a problem is the usual tech-support scam opening (Lesson 11)."},
+      {t:"A pop-up tells you to call a number, and the person who answers asks to connect", why:"Real security pop-ups never ask you to call a number, so whoever answered is part of the scam."},
+      {t:"A “refund department” calls to return money you didn’t know you were owed and needs to connect to process it", why:"The contact came from them, about money you didn’t expect: a known scam pattern."}
+    ]}
+   ],
+   apply:{intro:"Prepare your help kit now, so it’s ready when something breaks.", tasks:[
+     {t:"Send or save your help request (works on a phone, about 5 minutes)", how:["Take the help request from Your turn 2.","If the problem is still real, send it to the right place: the maker’s official support, your workplace or school IT desk, or a friend who helps you.","If not, save it in your log as a template for next time."], write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need"},
+     {t:"Check your warranty (works on a phone, about 10 minutes)", how:["On the maker’s support page you bookmarked, find the warranty or coverage check. Many need the serial number.","Write the warranty end date in your log, or “ended” with the date.","Find your country’s official consumer rights organization and bookmark it: Lesson 11 explains why."]}
+   ], proof:"A complete help request, your serial number and maker’s support page in your log, and your warranty date checked."},
+   read:[
+     {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software” (Help menus and contacting the software company for support)"}
+   ]
+  },
+  /* ===================== LESSON 11 · Scams, repairs, last resort ===================== */
+  {id:"t1u7-l11", title:"Scams, repairs and the last resort", minutes:85,
+   hook:{q:"While you browse, a full-screen warning with a loud alarm says your computer is infected and gives a phone number for “Microsoft Support”. What is it?", options:["A real warning from Windows","A scam: real warnings never ask you to call a number","A warning from your internet provider","A test from your antivirus"], answer:1, reveal:"**A scam.** Real security warnings never ask you to call a phone number. This lesson shows how fake support works, what to do if you have already been caught, and how repairs, warranties and a factory reset fit at the end of the troubleshooting method."},
+   goals:[
+     "Recognize tech-support scams, using official warnings",
+     "Know what to do if you’ve already let a scammer in, paid, or shared a password",
+     "Back up before a repair, and know your warranty and legal rights",
+     "Treat a factory reset as the last resort, and prepare for one"
+   ],
+   learn:[
+    {h:"Tech-support scams", body:[
+      {lead:"Real support doesn’t find you. You find it."},
+      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
+      "A [[tech-support-scam|tech-support scam]] is a fraud where criminals pretend to be technical support. They contact you, or trick you into contacting them, and claim your device has a problem. Then they ask for remote access, payment for a fake fix, or both. Common openings: a full-screen browser warning with alarms and a phone number; a call “from Microsoft” or your internet provider; fake support numbers in search ads; and “refund” calls claiming you were overcharged.",
+      "Official warnings are clear:",
+      {list:[
+        "The US Federal Trade Commission (FTC) says **real tech companies won’t contact you by phone, email or text to tell you there’s a problem with your computer**, and **real security pop-up warnings will never ask you to call a phone number**.",
+        "The FTC also warns that these scammers often ask for payment by **gift cards, bank transfer, cryptocurrency or a payment app**. That money is hard to get back.",
+        "Microsoft says **its genuine error messages never include a phone number to call**.",
+        "In “refund” versions, the caller claims to have paid you too much and asks you to send the difference back."
+      ]},
+      "Fake warnings also copy real things to look convincing: a real product name in the title (“Windows Security Alert”), a real logo, an error code like the ones in Lesson 10. Anyone can type those, so on their own they prove nothing either way. Judge a warning by the signs above: a phone number to call, a locked screen, threats, a deadline, a request for payment.",
+      {fig:'<svg viewBox="0 0 340 428"><defs><marker id="m75" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="6" y="6" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="28" text-anchor="middle">Safe: you start the contact</text><rect class="d-sage" x="18" y="40" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="59" text-anchor="middle">You notice a problem</text><text class="s" x="170" y="76" text-anchor="middle">you decide to get help</text><path class="d-ink" d="M170,85 L170,94" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="96" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="115" text-anchor="middle">You find official support yourself</text><text class="s" x="170" y="132" text-anchor="middle">maker’s site or app, or a shop you chose</text><path class="d-ink" d="M170,141 L170,150" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="152" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="171" text-anchor="middle">Help through that channel</text><text class="s" x="170" y="188" text-anchor="middle">you can watch and end any remote session</text><rect class="d-panel" x="6" y="220" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="242" text-anchor="middle">Scam: they start the contact</text><rect class="d-rose" x="18" y="254" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="273" text-anchor="middle">A pop-up, call or message finds you</text><text class="s" x="170" y="290" text-anchor="middle">“Your device is infected!”</text><path class="d-ink" d="M170,299 L170,308" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="310" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="329" text-anchor="middle">Pressure to act right now</text><text class="s" x="170" y="346" text-anchor="middle">“Call this number. Don’t restart.”</text><path class="d-ink" d="M170,355 L170,364" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="366" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="385" text-anchor="middle">Remote access, then payment</text><text class="s" x="170" y="402" text-anchor="middle">gift cards, crypto, transfers: stop</text></svg>', alt:"Two panels. Safe: you start the contact. You notice a problem. You find official support yourself (maker’s site or app, or a shop you chose). You get help through that channel, where you can watch and end any remote session. Scam: they start the contact. A pop-up, call or message finds you and says your device is infected. They pressure you to act right now (call this number, don’t restart). Then they ask for remote access, and payment by gift cards, crypto or transfers. Stop.", cap:"The main difference is who started the contact."},
+      "**If a scary pop-up appears**, don’t call the number. Close the browser tab or the browser. If it won’t close, force the browser to quit (Lesson 6), and when you reopen it, don’t restore the previous pages. If you’re worried, run your built-in security scan yourself.",
+      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      "Read this email. Write every warning sign you can find, and one sentence on what Oluwaseun should do.",
+      {ex:"From: Account Security <alerts@secure-device-help.net>\nSubject: Your device license expires today: renew for $249\n\nHello, we hope you are well. To stop the payment, call our support team on 1-877-555-0172 today. Your order number is DS-48817.", label:"The email", mono:true},
+      {h:"Answer to Your turn 1"},
+      {table:[
+        ["Warning sign","Why"],
+        ["An unknown company and address","He has never used this service"],
+        ["A large surprise charge","Made to alarm him into acting fast"],
+        ["A phone number to call","Calling leads to requests for remote access or payment"],
+        ["A same-day deadline","Pressure, so he doesn’t stop to check"]
+      ]},
+      "What to do: don’t call. Check his real bank or card statement himself, in the bank’s app. No matching payment means it is a scam. Delete the email."
+    ]},
+    {h:"If you’ve already been caught", body:[
+      "Scams work on careful, clever people too. If it happened, act quickly, and don’t blame yourself.",
+      {table:[
+        ["If you already…","Do this"],
+        ["Let them connect to your device","Disconnect from the internet. Uninstall any remote-access app they had you install, and run a full security scan. From another, trusted device, change important passwords"],
+        ["Gave a password","Change it right away, and anywhere you reused it; turn on two-step verification"],
+        ["Paid, or gave card or bank details","Contact your bank or card company immediately, using the number on your card or in its app"],
+        ["Any of these","Report it. In the US, use ReportFraud.ftc.gov. Elsewhere, use your country’s official fraud reporting service (Codex page from Unit 3: {{incident-response}})"]
+      ]},
+      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      "Twenty minutes ago, Ana let a caller “from her internet provider” connect to her laptop. Now she is suspicious. Write her first three actions, in order, from memory. Then compare with the answer below.",
+      {h:"Answer to Your turn 2"},
+      {table:[
+        ["Order","Action"],
+        ["1","Hang up and disconnect the laptop from the internet, so the caller loses access"],
+        ["2","On the laptop: uninstall the remote-access app they had her install, and run a full security scan"],
+        ["3","From another, trusted device: change important passwords and check her bank accounts. Then report it"]
+      ]},
+      "If your steps 2 and 3 were in the other order, that is fine: both matter, and step 3 happens on a different device. Disconnecting must come first."
+    ]},
+    {h:"Repairs, warranties and your rights", body:[
+      "Before anyone repairs your device, including you, **back up** your files and check that the backup opens (Codex pages: {{backup}} and {{restore-test}}). Repairs can end with a wiped or replaced drive. The repair shop may ask you to turn off **Find My** (Apple) or remove your Google Account. Do that only when they ask, following their written instructions.",
+      "A [[warranty]] is a promise to repair or replace faulty goods for a set time. Know which kinds you have:",
+      {list:[
+        "**The maker’s warranty:** check it on the maker’s official support site, usually with the serial number (Lesson 10).",
+        "**Your legal rights:** many countries give buyers rights over faulty goods for longer than the maker’s warranty, whatever the warranty says. In the European Union, for example, the seller must give at least two years. Your country’s official consumer rights organization explains yours.",
+        "**Extended warranties and insurance:** read what they cover (accidental damage? batteries?) before paying."
+      ]},
+      "Go to a repair shop for physical damage, a swollen battery, liquid, or a failing drive, or when the method has run out of guesses. The shop can be the maker’s, one the maker approves, or an independent one with good reviews."
+    ]},
+    {h:"Factory reset: the last resort", body:[
+      "A [[factory-reset|factory reset]] erases your data, settings and apps and returns the device to how it left the factory. It fixes stubborn software problems and is essential before you sell or give away a device. But it is the **last resort**, after every gentler step.",
+      "Before you sell or give a device away, also sign out of your accounts on it, following the maker’s instructions: your Apple Account (this also turns off **Find My**) or your Google Account. If you skip this, the new owner can be locked out by your account after the reset.",
+      {table:[
+        ["Device","Where it is"],
+        ["Windows 10","**Settings → Update & Security → Recovery → Reset this PC**. **Keep my files** removes apps and settings; **Remove everything** also removes files"],
+        ["Windows 11","**Settings → System → Recovery → Reset PC**, with the same two choices"],
+        ["Mac (from about 2018, macOS Ventura or later)","**System Settings → General → Transfer or Reset → Erase All Content and Settings**"],
+        ["iPhone","**Settings → General → Transfer or Reset iPhone → Erase All Content and Settings**"],
+        ["Android","Usually **Settings → System → Reset options → Erase all data (factory reset)**; names vary by maker"],
+        ["Chromebook","**Powerwash**: sign out, press and hold [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Shift]] + [[kbd:R]], then **Restart** and **Powerwash**"]
+      ]},
+      {warn:"Before a reset: back up and test the backup. Know the passwords for the accounts on the device. Google says an Android phone asks for its Google Account after a reset, and suggests waiting 24 hours after changing that password. Have your BitLocker recovery key for an encrypted Windows PC (Lesson 3), and charge the device. Work or school devices: ask IT first."},
+      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      "Do a readiness check for your phone, without resetting it. Write the answers in your log:",
+      {list:[
+        "When was the last backup? (iPhone: **Settings →** your name **→ iCloud → iCloud Backup**. Android: search Settings for “backup”.)",
+        "Do you know your Apple Account or Google Account password without looking it up? (Yes or no.)",
+        "Are your photos stored somewhere other than this phone?",
+        "Which apps keep data only on this phone (from Lesson 6’s Apply task)?"
+      ]},
+      "Expected: a backup date within the last week, “yes” to the password, and a plan for any app whose data is only on the phone. Any “no” is something to fix before you ever need a reset."
+    ]}
+   ],
+   try:[
+    {id:"t1u7-l5-x1", after:0, type:"spot", q:"While browsing, Mei’s screen fills with this warning and a loud alarm. Tap the warning signs that it’s a scam.", ask:"is a scam sign", parts:[
       {t:"Windows Security Alert", flag:false, why:"A title naming a real product isn’t proof either way: anyone can type it. The other signs give it away."},
       "\n", {t:"Your computer has been BLOCKED due to a virus.", flag:true, why:"Real security software doesn’t lock your whole screen inside a web page. This is a browser page pretending to be a system message."},
       "\n", {t:"Call Microsoft Support now: +1-800-555-0199", flag:true, why:"Microsoft says its genuine error messages never include a phone number. The FTC says real security pop-ups never ask you to call."},
-      "\n", {t:"Do not restart or close this window, or your files will be deleted.", flag:true, why:"A threat designed to stop her doing exactly the right thing: closing the browser."},
+      "\n", {t:"Do not restart or close this window, or your files will be deleted.", flag:true, why:"A threat made to stop her doing the right thing: closing the browser."},
       "\n", {t:"Error code: 0x80070005", flag:false, why:"Real error codes look like this, and scammers copy them to seem convincing. A code alone isn’t a sign either way."},
       "\n", {t:"A technician will guide you through the payment of the unlock fee.", flag:true, why:"Payment to “unlock” a device is the scammer’s goal."}
-    ], why:"Close the browser (force quit it if needed), don’t restore the session, and run a scan with her built-in security app if she’s worried."},
-    {id:"t1u7-l5-x2", type:"spot", q:"Oluwaseun receives this email. He doesn’t recognize the company and doesn’t remember buying any protection plan. Tap the warning signs.", ask:"is a warning sign", parts:[
+    ], why:"Close the browser (force quit it if needed), don’t restore the pages, and run a scan with her built-in security app if she’s worried."},
+    {id:"t1u7-l5-x2", after:0, type:"spot", q:"Oluwaseun receives this email. He doesn’t recognize the company and doesn’t remember buying any protection plan. Tap the warning signs.", ask:"is a warning sign", parts:[
       "From: ", {t:"Tech Support Billing <billing@pc-careplus-renew.com>", flag:true, why:"A company he’s never heard of, on a domain unrelated to any service he uses."},
       "\nSubject: ", {t:"Your 3-year protection plan has renewed: $399.99", flag:true, why:"A large, surprise charge is designed to alarm him into calling. If he never bought it, it’s bait."},
       "\n\nDear customer, ", {t:"thank you for being a valued member.", flag:false, why:"Polite filler appears in real and fake emails alike. It isn’t a sign by itself."},
       " ", {t:"To cancel and get a refund, call 1-888-555-0143 within 24 hours.", flag:true, why:"The phone number in the message plus a deadline: the refund scam pattern. Calling leads to a request for remote access."},
       " ", {t:"The charge will appear on your statement.", flag:false, why:"A real receipt might say this too. The safe move is to check his actual bank or card statement himself."}
     ], why:"The FTC advises: don’t call the number in the message; check your bank or card account yourself. No matching transaction means it’s a scam."},
-    {id:"t1u7-l5-x3", type:"order", q:"Twenty minutes ago, Ana let a caller “from her internet provider” connect to her laptop. She’s now suspicious. Put her next steps in the best order.", items:[
-      {t:"Hang up and disconnect the laptop from the internet", why:"First, cut off the caller’s access so nothing more can be done remotely."},
-      {t:"Uninstall the remote-access app she was told to install", why:"Remove their way back in before reconnecting."},
-      {t:"Run a full scan with her built-in security software", why:"Check for anything else they may have installed."},
-      {t:"From another trusted device, change her important passwords and check bank accounts", why:"The caller may have seen passwords or saved logins. Use a device they didn’t touch."},
-      {t:"Report the scam through her country’s official fraud reporting service", why:"Reporting comes after securing herself, and helps protect others."}
+    {id:"t1u7-l5-x3", after:1, type:"sort", q:"Twenty minutes ago, Tomás let a caller “from his internet provider” connect to his laptop. Sort each step by where he should do it.", buckets:["On the laptop, after disconnecting it","From another, trusted device"], items:[
+      {t:"Uninstall the remote-access app he was told to install", b:0, why:"Remove their way back in, on the laptop itself, while it is offline."},
+      {t:"Run a full scan with his built-in security software", b:0, why:"Check the laptop for anything else they may have installed."},
+      {t:"Change his important passwords", b:1, why:"The caller may still see what he types on the laptop. Use a device they didn’t touch."},
+      {t:"Check his bank accounts for payments he didn’t make", b:1, why:"Use a trusted device and the bank’s own app or website."},
+      {t:"Report the scam to his country’s official fraud reporting service", b:1, why:"Reporting helps protect others; do it from a trusted device."}
     ]},
-    {id:"t1u7-l5-x4", type:"mcq", q:"Kenji’s phone says “Cannot take photo: there is not enough available storage”. Which search is most likely to find a useful answer quickly?", options:[
-      {t:"`\"Cannot take photo\" \"not enough available storage\" iPhone 15`", ok:true, why:"It uses the exact message in quotation marks plus his device model. So the results are pages about exactly this message on this device."},
-      {t:"`my phone camera is broken help`", why:"Vague words match millions of unrelated pages, and “broken” isn’t even the problem."},
-      {t:"`Kenji photo error kenji.t@example.com`", why:"Personal details don’t help the search and shouldn’t be pasted into search boxes or forums."},
-      {t:"`best new phone 2026`", why:"It jumps to replacing the phone. The message says storage is full, which is usually fixable."}
-    ]},
-    {id:"t1u7-l5-x5", type:"sort", q:"Hana finds these answers in a forum thread about her error. Sort each one.", buckets:["Reasonable to try","Risky: don’t follow"], items:[
-      {t:"“Restart, run Windows Update, then try again.”", b:0, why:"Safe, simple and often effective."},
-      {t:"“Here’s the official support article for this error code, with the steps.”", b:0, why:"It points to a source she can check, written by the maker."},
-      {t:"“Download my free FixPro tool from this link.”", b:1, why:"Unknown software from a stranger’s link is a classic malware route."},
-      {t:"“Turn off your antivirus permanently, it causes this.”", b:1, why:"Even if security software is involved, turning protection off permanently creates a bigger problem."},
-      {t:"“Check whether it happens in a new user account.”", b:0, why:"A swap test that changes nothing permanent and narrows the cause."},
-      {t:"“Paste this long command into an admin prompt” (with no explanation)", b:1, why:"Unexplained admin commands can change or delete system settings. Find an official explanation first."}
-    ]},
-    {id:"t1u7-l5-x6", type:"mcq", q:"Priya is about to factory reset her Android phone. She has backed it up. What else must she check first?", options:[
-      {t:"That she knows her Google Account password", ok:true, why:"The phone will ask for it after the reset. Google says that after a reset you must sign in to your Google Account, and suggests confirming you know the username and password (and waiting 24 hours after a password change). Without it, she can be locked out of her own phone."},
-      {t:"That she has turned off the screen lock", why:"Not needed. Google asks you to know your screen lock PIN, pattern or password, not to turn it off. The Google Account password is what the phone asks for after the reset."},
+    {id:"t1u7-l5-x6", after:3, type:"mcq", q:"Priya is about to factory reset her Android phone. She has backed it up. What else must she check first?", options:[
+      {t:"That she knows her Google Account password", ok:true, why:"The phone will ask for it after the reset. Google says that after a reset you must sign in to your Google Account, and suggests waiting 24 hours after a password change. Without it, she can be locked out of her own phone."},
+      {t:"That she has turned off the screen lock", why:"Not needed. Google asks you to know your screen lock, not to turn it off. The Google Account password is what the phone asks for after the reset."},
       {t:"That she has deleted all her photos by hand", why:"The reset erases them anyway. What matters is that they’re backed up first."},
       {t:"Nothing else: a backup is all she needs", why:"A backup is essential, but without the Google Account password she may not be able to set up the phone again. Charging it is also wise."}
-    ]},
-    {id:"t1u7-l5-x7", type:"match", q:"Match each question a support person asks with the reason they ask it.", pairs:[
-      ["“What model and system version is it?”","Fixes and menus differ between versions","The right answer for one version can be wrong for another."],
-      ["“Can you make it happen while I watch?”","To reproduce it, so a fix can be tested","A problem you can reproduce can be tested before and after a change."],
-      ["“Does it happen in safe mode?”","To see whether something that loads at startup is involved","Safe mode is a swap test that removes extras."],
-      ["“What’s the serial number?”","To check the warranty and exact hardware","Serial numbers identify the specific device and its coverage."],
-      ["“What did you already try?”","To avoid repeating steps and to learn from the results","Your earlier tests are evidence that narrows the cause."]
-    ]},
-    {id:"t1u7-l5-x8", type:"mcq", q:"In which situation is letting someone have remote access to your computer reasonable?", options:[
-      {t:"You opened a support request on your workplace’s IT portal, a technician asks to connect, and you can watch and end the session", ok:true, why:"You started the contact through a channel you know is official, and you stay in control. That’s how legitimate remote support works."},
-      {t:"A caller says your computer is sending out viruses and offers to fix it remotely for free", why:"An unsolicited call claiming a problem is the classic tech-support scam opening. Microsoft and the FTC both say real companies don’t do this."},
-      {t:"A pop-up tells you to call a number, and the person who answers asks to connect", why:"Real security pop-ups never ask you to call a number, so whoever answered is part of the scam."},
-      {t:"A “refund department” calls to return money you didn’t know you were owed and needs to connect to process it", why:"This is the refund scam pattern described by the FTC and nidirect: the goal is access to your bank account."}
-    ]},
-      {id:"t1u7-l5-x9", type:"explain", q:"Explain why a help request that says only “My laptop is broken, please help!” gets a slow answer. What does a request that someone can act on right away contain (and leave out)?", hint:"The helper can’t see your screen. What would they have to ask you first?", model:"The person reading can’t see your screen. A vague request forces them to ask question after question before they can even start, which slows everything down. A good request gives them what they need in an order they can scan. It has a one-line summary naming the device and problem. It gives the model, operating system and versions. It says what you did, expected and saw. It includes the exact error message, with a screenshot. It says when the problem started and what changed. It lists what you’ve already tried, and what you need. It never includes passwords or one-time codes.", points:["Says the helper can’t see your screen, so vague requests need many follow-up questions", "Includes the device and system version and the exact error message", "Includes what changed and what you’ve already tried", "Says never to include passwords or codes"]}
+    ]}
    ],
-   apply:{intro:"Prepare your help kit now: a request you could send, your warranty details, and a plan for the worst case.", tasks:[
-     {t:"Write a help request for a real or imagined problem", write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need", how:["Pick a problem from your troubleshooting log, or a recent annoyance.","Fill in the seven parts in the box. Remove personal details you wouldn’t want a stranger to see.","Read it as if you were the helper: could you start testing right away?"]},
-     {t:"Find your official support routes and warranty", how:["Find your device maker’s official support site and save it as a bookmark. Type the address yourself, or use the link in the device’s own settings or support app.","Find your device’s serial number. On Windows, it is often on a label or in the maker’s support app. On a Mac, use **Apple menu → About This Mac**. On phones, use **Settings → General → About** on iPhone, or **Settings → About phone** on Android.","Check the warranty status on the maker’s site and write the end date in your log.","Note your country’s official consumer rights or fraud reporting service."]},
-     {t:"Make a factory-reset readiness check (don’t reset)", how:{
-       win:["These steps are for Windows 11. Find **Settings → System → Recovery → Reset PC** (Windows 10: **Settings → Update & Security → Recovery → Reset this PC**) but don’t press it.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is."],
+   apply:{intro:"Make sure a scam or a broken device would cost you as little as possible.", tasks:[
+     {t:"Write your scam plan (works on a phone, about 10 minutes)", how:["In your log, write your bank’s phone number from your card or its app.","Write your country’s official fraud reporting address.","Write one sentence you will say to any caller who offers tech support: for example, “I don’t accept support calls; I’ll contact the company myself.”"]},
+     {t:"Make a factory-reset readiness check for your computer (needs a computer; don’t reset; about 10 minutes)", how:{
+       win:["Windows 10: find **Settings → Update & Security → Recovery → Reset this PC** but don’t press it. Windows 11: **Settings → System → Recovery → Reset PC**.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is (Lesson 3)."],
        mac:["Find **System Settings → General → Transfer or Reset** but don’t erase.","Check Time Machine or your cloud backup is recent, and that you know your Apple Account password."],
-       chromeos:["Check your important files are in Google Drive, not only in Downloads.","Note the Powerwash steps from this lesson in your log."],
-       phone:["iPhone: check **Settings → [your name] → iCloud → iCloud Backup** shows a recent backup, and that you know your Apple Account password.","Android: check your backup in **Settings → System → Backup** (or Google settings; names vary), and that you know your Google Account password."]
+       chromeos:["Check your important files are in Google Drive, not only in Downloads.","Write the Powerwash steps from this lesson in your log."],
+       phone:["Do Your turn 3 again for any tablet you own."]
      }}
-   ], proof:"A complete help request in your notes. Your maker’s support site bookmarked with your warranty end date. A written check that you could reset your device without losing anything."},
+   ], proof:"A scam plan in your log, and a written check that you could reset your phone and computer without losing anything."},
    read:[
-     {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software” (Help menus and contacting the software company for support)"},
      {book:"ncsc", where:"Background reading: the “Top tips for staying secure online” collection, for securing accounts after a scam (strong separate email password and 2-step verification)"}
    ]
   }
+
   ],
-  checkpoint:["t1u7-q02","t1u7-q06","t1u7-q11","t1u7-q14","t1u7-q17","t1u7-q20","t1u7-q24","t1u7-q29","t1u7-q33","t1u7-q38","t1u7-q41","t1u7-q44"],
+  checkpoint:["t1u7-q02","t1u7-q06","t1u7-q17","t1u7-q52","t1u7-q14","t1u7-q21","t1u7-q24","t1u7-q29","t1u7-q35","t1u7-q37","t1u7-q41","t1u7-q44"],
   cpBank:[
-    {id:"t1u7-cp01", lesson:"t1u7-l1", level:1, q:"Nikolai fixed a printing problem by reinstalling the printer. Now he prints a page from two different apps and checks his scanner still works. Which troubleshooting step is he doing?", options:[
+    {id:"t1u7-cp01", lesson:"t1u7-l6", level:1, q:"Nikolai fixed a printing problem by reinstalling the printer. Now he prints a page from two different apps and checks his scanner still works. Which troubleshooting step is he doing?", options:[
       {t:"Identify the problem", why:"Identifying comes first: what happens, since when and what changed. Nikolai has already fixed the problem."},
       {t:"Test the theory to determine the cause", why:"Testing checks an idea about the cause before the fix. He is checking after the fix."},
       {t:"Verify full system functionality", ok:true, why:"Verifying means checking that everything works now, not just the thing that was broken, such as printing from more than one app."},
@@ -893,15 +1423,15 @@ ICA.addUnit({
       {t:"The laptop needs a new USB-C cable", why:"Bluetooth is a wireless link, so a cable isn’t involved in pairing."},
       {t:"The keyboard layout is set to the wrong language", why:"The layout affects which symbols appear when you type. It doesn’t stop the keyboard appearing in the list."},
       {t:"The keyboard isn’t in pairing mode yet", ok:true, why:"A Bluetooth device must be discoverable before it appears. Its manual usually says to hold a button until a light flashes."},
-      {t:"The laptop’s print queue is blocked", why:"The print queue only affects printing. It has nothing to do with Bluetooth."}
+      {t:"The laptop’s Wi-Fi is switched off", why:"Bluetooth works separately from Wi-Fi, so Wi-Fi being off doesn’t hide a Bluetooth keyboard."}
     ]},
-    {id:"t1u7-cp04", lesson:"t1u7-l1", level:2, q:"Jonas’s USB mouse stops working on his laptop. He plugs the same mouse into a different USB port on the same laptop, and it works. What does this swap test suggest?", options:[
+    {id:"t1u7-cp04", lesson:"t1u7-l6", level:2, q:"Jonas’s USB mouse stops working on his laptop. He plugs the same mouse into a different USB port on the same laptop, and it works. What does this swap test suggest?", options:[
       {t:"The mouse is broken and needs replacing", why:"The mouse works in the other port, so the mouse itself is fine."},
       {t:"The laptop’s operating system needs reinstalling", why:"The mouse works in another port on the same system, so the system is coping. Reinstalling would be drastic."},
       {t:"The laptop needs more RAM", why:"RAM has nothing to do with whether one port works. The swap points to that port."},
       {t:"The first port is the likely problem", ok:true, why:"Changing only the port fixed it, so the problem follows the port (dirt or damage, for example). That is what a one-change swap test tells you."}
     ]},
-    {id:"t1u7-cp05", lesson:"t1u7-l2", level:2, q:"Right after a big system update, Leila’s laptop feels slow for a few hours. Nothing else has changed. What is the best first response?", options:[
+    {id:"t1u7-cp05", lesson:"t1u7-l7", level:2, q:"Right after a big system update, Leila’s laptop feels slow for a few hours. Nothing else has changed. What is the best first response?", options:[
       {t:"Leave it on and plugged in for a while, then check", ok:true, why:"After a big update, the system often does normal background work, such as indexing files. This usually settles on its own."},
       {t:"Install a “speed booster” app that an ad recommends", why:"Guidance says to avoid these apps. Some are scams, and the built-in tools do the useful parts."},
       {t:"Buy more RAM immediately", why:"Slowness that follows an update for a few hours is usually background work, not a lack of memory. Diagnose before you spend."},
@@ -911,7 +1441,7 @@ ICA.addUnit({
       {t:"Reset first, because it fixes more problems than Repair", why:"Reset returns the app to how it was when first installed and removes its data and settings on this device. It comes after Repair."},
       {t:"Uninstall Windows and reinstall it", why:"That is far more drastic than needed. The app’s own Repair option comes first."},
       {t:"Try Repair first, because it keeps the app’s data", ok:true, why:"Repair checks and fixes the app’s files without losing data. Use Reset only if Repair isn’t offered or doesn’t help."},
-      {t:"Neither; the only fix is to buy a different app", why:"Repair and Reset exist exactly for this. Climb the ladder of fixes before giving up."}
+      {t:"Neither; the only fix is to buy a different app", why:"Repair and Reset exist exactly for this. Work through the gentler fixes before giving up."}
     ]},
     {id:"t1u7-cp07", lesson:"t1u7-l5", level:2, q:"Bea writes to her help desk: “Laptop problem. Spreadsheet app crashes when I open a big file. I restarted.” What would help the helper most if she added it?", options:[
       {t:"Her account password, so they can sign in and look for themselves", why:"Never put passwords in a help request. Real support staff don’t need them in writing."},
@@ -922,16 +1452,16 @@ ICA.addUnit({
     {id:"t1u7-cp08", lesson:"t1u7-l4", level:2, q:"In a video-call app, Selam’s camera shows only a black box. Her system’s own Camera app shows her picture clearly. Where should she look next?", options:[
       {t:"Buy a new webcam, because the camera is broken", why:"The camera works in the Camera app, so the hardware is fine."},
       {t:"Run a network reset on her laptop", why:"A camera picture doesn’t depend on network settings. This also removes saved Wi-Fi networks."},
-      {t:"Update the printer driver", why:"The printer driver has nothing to do with the camera."},
+      {t:"Reinstall the operating system", why:"Far too drastic. The camera works in another app, so the call app’s settings are the place to look."},
       {t:"The call app’s camera setting and its permission", ok:true, why:"Working in another app means the hardware is fine. The likely cause is the call app’s settings, such as the camera it uses or its permission."}
     ]},
-    {id:"t1u7-cp09", lesson:"t1u7-l5", level:3, q:"A caller says Bilal’s internet provider refunded him too much by mistake. He asks to connect to Bilal’s laptop “to fix it”, then wants the difference sent back in gift cards. What should Bilal do?", options:[
+    {id:"t1u7-cp09", lesson:"t1u7-l11", level:3, q:"A caller says Bilal’s internet provider refunded him too much by mistake. He asks to connect to Bilal’s laptop “to fix it”, then wants the difference sent back in gift cards. What should Bilal do?", options:[
       {t:"Let him connect but watch carefully, then pay only the difference", why:"This is a refund scam. Never give remote access to someone who contacted you first, and gift-card payment is a strong scam signal."},
       {t:"Ask for the caller’s staff number, then do what he asks", why:"Scammers can invent staff numbers and fake caller ID. The contact came from them, so it can’t be trusted."},
       {t:"Pay with a bank transfer instead of gift cards", why:"Any payment to the caller goes to the scammer. The safe step is to hang up."},
       {t:"Hang up, and contact the provider on a number he already knows", ok:true, why:"Calls about an overpaid refund that ask for remote access and money back are a known scam. Don’t allow access; check through a channel he trusts."}
     ]},
-    {id:"t1u7-cp10", lesson:"t1u7-l3", level:3, q:"A colleague sends Zainab `budget.numbers`, made in Apple’s Numbers app. It won’t open on her Windows laptop. She renames it to `budget.xlsx`, and Excel says the file is damaged. What is the best fix?", options:[
+    {id:"t1u7-cp10", lesson:"t1u7-l9", level:3, q:"A colleague sends Zainab `budget.numbers`, made in Apple’s Numbers app. It won’t open on her Windows laptop. She renames it to `budget.xlsx`, and Excel says the file is damaged. What is the best fix?", options:[
       {t:"Keep the new name; the error means the file was corrupt all along", why:"The file is probably fine. Renaming changed only the label, so Excel was given data it doesn’t understand."},
       {t:"Rename it back and ask for an `.xlsx` or PDF export", ok:true, why:"`.numbers` is an unfamiliar format on Windows. Converting means exporting from an app that can read it (here, the colleague’s Numbers), not renaming."},
       {t:"Change her default app for `.xlsx` files to a web browser", why:"The default app isn’t the issue. The data inside is still in Numbers format."},
@@ -943,7 +1473,7 @@ ICA.addUnit({
       {t:"Use the recovery environment’s **Uninstall updates**", ok:true, why:"The timing points to the update, and Safe Mode rules out startup extras. Uninstalling updates is the recovery option made for this."},
       {t:"Buy a new laptop, because the hardware must have failed overnight", why:"The problem began exactly when the update installed, so the update is a much more likely cause."}
     ]},
-    {id:"t1u7-cp12", lesson:"t1u7-l1", level:3, q:"Ebru’s laptop Wi-Fi drops “sometimes”. Her notes show it happens at different times of day, but always while the microwave next to the router is running. Which theory and test fit best?", options:[
+    {id:"t1u7-cp12", lesson:"t1u7-l6", level:3, q:"Ebru’s laptop Wi-Fi drops “sometimes”. Her notes show it happens at different times of day, but always while the microwave next to the router is running. Which theory and test fit best?", options:[
       {t:"Her laptop is failing, so she should replace it before it gets worse", why:"The drops follow the microwave, not the laptop. Replacing hardware before testing is guessing."},
       {t:"Her provider has outages in the evenings, so she should call them", why:"The drops happen at different times of day, always with the microwave on. That pattern points inside the home."},
       {t:"The drops are random, so there is nothing she can usefully test", why:"Her notes already show a clear pattern. That makes a testable theory possible."},
@@ -1015,7 +1545,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Device","Getting there"],["Windows 11","**Settings → System → Recovery → Advanced startup → Restart now** (or [[kbd:Shift]] + Restart). Then **Troubleshoot → Advanced options → Startup Settings → Restart**; press 4/F4 (Safe Mode) or 5/F5 (with Networking)"],["Mac, Apple silicon","Shut down; hold power until “Loading startup options”; select the disk; hold [[kbd:Shift]] and click **Continue in Safe Mode**"],["Mac, Intel","Start up and immediately hold [[kbd:Shift]] until the login window"],["Android","Varies. Pixel 6 and later: hold power and volume up, touch and hold **Power off** or **Restart**, tap OK"],["iPhone, Chromebook","No user safe mode; remove recent apps or extensions one at a time"]]},
-      "On a Mac, “Safe Boot” appears in the menu bar; Apple also shows **Boot Mode: Safe** in System Information. On Android, “Safe mode” appears at the bottom of the screen, and Pixel phones turn on airplane mode automatically.",
+      "On a Mac, “Safe Boot” appears in the menu bar of the login window; after signing in, hold Option and choose Apple menu → System Information → Software, which shows **Boot Mode: Safe**. On Android, “Safe mode” appears at the bottom of the screen, and Pixel phones turn on airplane mode automatically.",
       "To find a problem app on Android, Google suggests removing recently downloaded apps one at a time, restarting normally after each, until the problem goes away.",
       "Windows’ recovery environment offers **Startup Repair**, **Uninstall updates**, **System Restore**, **Startup Settings**, **Command Prompt** and **Reset this PC**. Some tools ask for your BitLocker recovery key if the drive is encrypted.",
       "Use safe mode for testing, not for everyday work: some drivers, display settings and network features are missing there, so things may look or behave oddly. Once you’ve found the culprit, restart normally and fix it."
@@ -1039,7 +1569,7 @@ ICA.addUnit({
       {warn:"Avoid “speed booster” and “cleaner” apps from ads or pop-ups. Built-in tools do the useful parts."}
      ],
      builder:[
-      {table:[["Cause","Where to check"],["Startup apps","Windows: **Settings → Apps → Startup** or Task Manager’s **Startup apps** tab. Mac: **System Settings → General → Login Items & Extensions**"],["A busy app","Task Manager or Activity Monitor, sorted by CPU and Memory"],["Full storage","Storage settings ({{storage-full}})"],["Heat","Feel the vents; avoid soft surfaces; clean dust carefully"],["Background work after updates","Leave the device on and plugged in for a while"],["Browser overload","Close tabs; remove unused extensions"],["Network","Test speed on another device; Unit 4’s {{bandwidth-latency}}"]]},
+      {table:[["Cause","Where to check"],["Startup apps","Windows: **Settings → Apps → Startup** or Task Manager’s **Startup apps** tab. Mac: **System Settings → General → Login Items & Extensions**"],["A busy app","Task Manager or Activity Monitor: select the CPU or Memory column heading (on a Mac, the tab) to put the busiest apps at the top"],["Full storage","Storage settings ({{storage-full}})"],["Heat","Feel the vents; avoid soft surfaces; clean dust carefully"],["Background work after updates","Leave the device on and plugged in for a while"],["Browser overload","Close tabs; remove unused extensions"],["Network","Test speed on another device; Unit 4’s {{bandwidth-latency}}"]]},
       "Turning a startup app off doesn’t uninstall it; it just stops it opening when you sign in. Leave security software alone, and look up unfamiliar names on official sites before switching them off. On a Mac, Apple notes you can hold [[kbd:Shift]] while logging in to skip login items once, which is a quick test.",
       "Phones manage background apps themselves. On phones, the **Battery** screen is the best clue: an app using lots of battery in the background is also using processor time.",
       {ex:"Clue: the laptop is fine for ten minutes, then crawls while exporting a video, and the fan roars.\nTheory: heat. Test: use it on a desk, not a duvet, with the vents clear.\nResult: the export runs at full speed. Prevention: keep it on hard surfaces and clean the vents.", label:"Worked example"}
@@ -1096,7 +1626,7 @@ ICA.addUnit({
       "Before the drastic rungs, check where the app keeps its data. Mail, cloud notes, cloud photos and most messaging apps sync to an account, so the data returns after you sign in again. Offline games, some note apps and apps that store files locally may not, so export or back them up first."
      ],
      pro:[
-      {list:["**Reproduce and isolate:** does it crash with one file, one account, one setting? A crash on one document suggests that document is damaged; a crash for every user suggests the installation.","**Crash reports:** macOS shows a report you can send to Apple and view in the Console app; Windows records application errors in Reliability Monitor and Event Viewer. The faulting module name in a report can point to a plug-in or driver rather than the app.","**Plug-ins and extensions:** many apps (browsers, office suites, photo editors) have a safe or no-add-ons start option. Use it the same way as system safe mode.","**Corrupt settings:** resetting preferences often fixes crashes without touching documents. Many apps let you reset settings inside the app.","**Version rollbacks:** if an update introduced the crash, check the developer’s known issues page; rolling back may not be possible from official stores, so report it and wait for a fix.","**Report well:** developers need the app version, system version, steps to reproduce and any crash report. Lesson 5’s help request template fits."]},
+      {list:["**Reproduce and isolate:** does it crash with one file, one account, one setting? A crash on one document suggests that document is damaged; a crash for every user suggests the installation.","**Crash reports:** macOS shows a report you can send to Apple and view in the Console app; Windows records application errors in Reliability Monitor and Event Viewer. The faulting module name in a report can point to a plug-in or driver rather than the app.","**Plug-ins and extensions:** many apps (browsers, office suites, photo editors) have a safe or no-add-ons start option. Use it the same way as system safe mode.","**Corrupt settings:** resetting preferences often fixes crashes without touching documents. Many apps let you reset settings inside the app.","**Version rollbacks:** if an update introduced the crash, check the developer’s known issues page; rolling back may not be possible from official stores, so report it and wait for a fix.","**Report well:** developers need the app version, system version, steps to reproduce and any crash report. Lesson 10’s help request template fits."]},
       "If every app crashes, the problem isn’t the apps. Look at the system: storage, updates, memory, or hardware faults (a memory test is a reasonable next step on a computer)."
      ]
     },
@@ -1114,7 +1644,7 @@ ICA.addUnit({
      builder:[
       {table:[["System","Change the default app"],["Windows","**Settings → Apps → Default apps**; search for the extension (such as `.pdf`) and choose an app. Or right-click the file → **Open with**"],["Mac","Select the file → **File → Get Info** → **Open with** → choose an app → **Change All**"],["Chromebook","Files app: right-click → **Open with** → **Change default**"],["iPhone","**Settings → Apps → Default Apps** for categories such as browser, email and messaging; otherwise use the share button"],["Android","**Settings → Apps → Default apps** (names vary)"]]},
       "Renaming the extension doesn’t convert a file: it only changes the label, and can make the file harder to open. To convert, open the file in an app that understands it and use **Save as** or **Export** (Unit 2: {{file-formats}}).",
-      "For files in cloud storage, an online-only placeholder needs an internet connection to download when opened ({{files-on-demand}}). For shared links, permission is set by the owner ({{sharing-permissions}}).",
+      "For files in cloud storage, an online-only placeholder needs an internet connection to download when opened ({{files-on-demand|Online-only files}}). For shared links, permission is set by the owner ({{sharing-permissions}}).",
       {ex:"Problem: a `.docx` from a colleague opens as gibberish in a text editor.\nTheory: wrong default app. Test: right-click → Open with → a word processor. It opens correctly.\nFix: set the word processor as the default for `.docx`. Verify: double-click opens it properly.", label:"Worked example"},
       "If no app on your device can open a format, a web app from the same maker often can, or the sender can export a copy in a common format."
      ],
@@ -1145,7 +1675,7 @@ ICA.addUnit({
       "Clean up in order of size and safety: empty the trash, remove big videos you’ve backed up, clear offline downloads you’ve finished with, then uninstall apps you don’t use. Check the storage screen after each step so you can see what made the difference."
      ],
      pro:[
-      {list:["**System data / Other:** caches, logs, temporary files and app data appear under labels like “System Data”. Some of it shrinks on its own when space runs low; a restart can also release temporary files.","**Free-space headroom:** systems need working space for updates, virtual memory and temporary files. Updates can need several gigabytes free, so keep a comfortable margin rather than running to zero.","**Files-on-demand:** cloud apps can keep files online-only to save space ({{files-on-demand}}). Freeing up space this way doesn’t delete the cloud copy.","**Large-file hunts:** sort a folder by size in File Explorer or Finder to find the biggest files fast.","**Phone photo optimization:** settings such as storing full-resolution originals only in the cloud save device space but depend on the cloud copy, so the cloud quota and backups matter more."]},
+      {list:["**System data / Other:** caches, logs, temporary files and app data appear under labels like “System Data”. Some of it shrinks on its own when space runs low; a restart can also release temporary files.","**Free-space headroom:** systems need working space for updates, virtual memory and temporary files. Updates can need several gigabytes free, so keep a comfortable margin rather than running to zero.","**Files-on-demand:** cloud apps can keep files online-only to save space ({{files-on-demand|Online-only files}}). Freeing up space this way doesn’t delete the cloud copy.","**Large-file hunts:** sort a folder by size in File Explorer or Finder to find the biggest files fast.","**Phone photo optimization:** settings such as storing full-resolution originals only in the cloud save device space but depend on the cloud copy, so the cloud quota and backups matter more."]},
       "**Mailboxes:** large attachments in old email are a common cause of a full mailbox or account. Search for messages with big attachments and delete or save them elsewhere.",
       "Shared family or team plans pool one quota between several people, so one person’s large backup can fill everyone’s space; the plan’s storage page usually shows who uses what.",
       {tip:"If a device fills up again quickly after cleaning, look for a cause: a messaging app saving every video, an app writing logs, or a backup that keeps growing."}
@@ -1237,10 +1767,10 @@ ICA.addUnit({
       {tip:"Label your cables. A strip of tape saying “fast data” or “charge only” saves a lot of guessing."}
      ],
      builder:[
-      {table:[["Capability","What to look for"],["Data speed","USB 2.0 is 480 Mbit/s. Faster cables are labeled 5, 10, 20, 40 or 80 Gbps"],["Power","Certified USB-C to USB-C cables are labeled **60W** or **240W**. The charger must also supply enough watts"],["Video","DisplayPort Alt Mode or Thunderbolt support in the port, cable and adapter"],["Thunderbolt","Thunderbolt 3, 4 and 5 use the USB-C shape; look for the lightning symbol on ports and cables"]]},
+      {table:[["Capability","What to look for"],["Data speed","USB 2.0 is 480 Mbit/s. Faster cables are labeled 5, 10, 20, 40 or 80 Gbps"],["Power","Certified USB-C to USB-C cables are labeled **60W** or **240W** (older cables may say 100W). The charger must also supply enough watts"],["Video","DisplayPort Alt Mode or Thunderbolt support in the port, cable and adapter"],["Thunderbolt","Thunderbolt 3, 4 and 5 use the USB-C shape; look for the lightning symbol on ports and cables"]]},
       "The USB Implementers Forum (USB-IF) certifies cables. Its rules require every certified USB-C to USB-C cable to carry a power label (60 W or 240 W), and every cable faster than USB 2.0 to show its data rate. Uncertified cables may have no reliable labels at all.",
       "Apple notes that a USB-C or Thunderbolt adapter for a display must be compliant with DisplayPort Alt Mode, Thunderbolt 3 or Thunderbolt 4, and must support the display’s resolution and refresh rate.",
-      "Ports can be marked too: a lightning symbol for Thunderbolt, a battery or plug symbol for charging, a display symbol for video. Not every maker marks them, so the specification sheet is the reliable check.",
+      "Ports can be marked too: a lightning bolt with an arrowhead for Thunderbolt, a plain bolt, battery or plug symbol for charging, a display symbol for video. Not every maker marks them, so the specification sheet is the reliable check.",
       "Practical rule: when something works with the original cable but not another, the other cable is missing a capability. Keep the original cables with their devices, and buy replacements whose packaging lists the speed and wattage you need."
      ],
      pro:[
@@ -1313,7 +1843,7 @@ ICA.addUnit({
       {warn:"On a work or school device, don’t reset it yourself. Ask IT."}
      ],
      builder:[
-      {table:[["Device","Where"],["Windows 11","**Settings → System → Recovery → Reset PC** (or from the recovery environment: **Troubleshoot → Reset this PC**)"],["Mac (Apple silicon or T2, macOS Monterey or later)","**System Settings → General → Transfer or Reset → Erase All Content and Settings**"],["iPhone","**Settings → General → Transfer or Reset iPhone → Erase All Content and Settings**"],["Android","Usually **Settings → System → Reset options → Erase all data (factory reset)**; varies by maker"],["Chromebook","Powerwash: sign out, hold [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Shift]] + [[kbd:R]], **Restart**, then **Powerwash**"]]},
+      {table:[["Device","Where"],["Windows 11","**Settings → System → Recovery → Reset PC** (or from the recovery environment: **Troubleshoot → Reset this PC**)"],["Mac (from about 2018, macOS Ventura or later; on Monterey the same option is in the System Preferences menu)","**System Settings → General → Transfer or Reset → Erase All Content and Settings**"],["iPhone","**Settings → General → Transfer or Reset iPhone → Erase All Content and Settings**"],["Android","Usually **Settings → System → Reset options → Erase all data (factory reset)**; varies by maker"],["Chromebook","Powerwash: sign out, hold [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Shift]] + [[kbd:R]], **Restart**, then **Powerwash**"]]},
       "Windows offers **Keep my files** (reinstalls Windows and removes apps and settings, keeping personal files) or **Remove everything**, and **Cloud download** (a fresh copy with the latest updates) or **Local reinstall** (faster on a slow connection). Microsoft warns the screen may stay black for over 15 minutes and that restarting it yourself during the reset could make it fail.",
       "Google says a Chromebook Powerwash erases everything on the device, including the Downloads folder, while files in Google Drive or on external storage are kept. Work or school Chromebooks can’t be reset this way.",
       "Apple says erasing a Mac removes your data, settings and apps but keeps the installed macOS, and asks for your Mac login password and Apple Account password during the process."
@@ -1358,10 +1888,140 @@ ICA.addUnit({
    {id:"warranty", term:"Warranty", def:"A promise to repair or replace faulty goods for a set time. Many countries also give buyers legal rights that apply regardless of any warranty.", codex:"getting-help"},
    {id:"tech-support-scam", term:"Tech-support scam", def:"A fraud where criminals pose as technical support, claim your device has a problem, and ask for remote access or payment.", codex:"tech-support-scams"},
    {id:"remote-access", term:"Remote access", def:"Software that lets someone else see and control your device over the internet. Legitimate when you contacted official support yourself; dangerous when they contacted you.", codex:"tech-support-scams"},
+   {id:"bitlocker-key", term:"BitLocker recovery key", def:"A long number that unlocks a Windows drive scrambled by BitLocker (device encryption) when Windows can’t unlock it itself. It is often saved in your Microsoft account online.", codex:"safe-mode-recovery"},
+   {id:"swap-test", term:"Swap test", def:"A test where you change one part (a cable, a charger, a network, an app) for one you know works, and see whether the problem follows it.", codex:"troubleshooting-method"},
+   {id:"forced-restart", term:"Forced restart", def:"Turning a stuck device off and on with a button press or button combination, without the usual shutdown. Unsaved work may be lost.", codex:"wont-turn-on"},
    {id:"factory-reset", term:"Factory reset", def:"Erasing a device’s data, settings and apps to return it to how it was when new. A last resort, done only after a tested backup.", codex:"factory-reset"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
+   /* ---- New questions for the split lessons (Dec 2026) ---- */
+   {id:"t1u7-q46", lesson:"t1u7-l1", level:2, q:"Amara says: “My laptop is acting weird.” Which follow-up question gives the most useful step 1 information?", options:[
+     {t:"“What exactly happens, and in which apps?”", ok:true, why:"It asks for the exact symptom and its scope, the first two step 1 questions. “Weird” could mean anything."},
+     {t:"“How much did the laptop cost?”", why:"The price doesn’t describe the problem or point to a cause."},
+     {t:"“Have you thought about buying a new one?”", why:"That jumps to a drastic fix before anyone knows what is wrong."},
+     {t:"“Which shop did you buy it from?”", why:"The shop doesn’t describe the problem. Step 1 asks what happens, where, when and what changed."}
+   ]},
+   {id:"t1u7-q47", lesson:"t1u7-l1", level:3, q:"Dmitri’s tablet shows an error when he opens a shared photo album. Which note captures the error best?", options:[
+     {t:"The message copied word for word, with any code, or a screenshot of it", ok:true, why:"The exact wording and code are what official help pages and other people’s reports contain, so they make searching and asking for help much faster."},
+     {t:"“Some error about photos”", why:"A vague summary loses the exact words that would find the answer."},
+     {t:"Nothing: error messages are too technical to be useful", why:"Even technical messages are useful clues, especially when searched exactly."},
+     {t:"A description of how he felt when it appeared", why:"Understandable, but it doesn’t help anyone find the cause."}
+   ]},
+   {id:"t1u7-q48", lesson:"t1u7-l6", level:3, q:"Chen’s phone won’t connect to his car’s Bluetooth. Which first guess fits “likely and cheap to check” best?", options:[
+     {t:"Bluetooth is switched off on the phone, or the phone is connected to his earbuds", ok:true, why:"Both are common and take seconds to check. Question the obvious first."},
+     {t:"The car’s computer needs replacing", why:"Possible, but expensive and unlikely. It comes much later in the list."},
+     {t:"The phone needs a factory reset", why:"Drastic, and it tests nothing specific. Cheap checks come first."},
+     {t:"The phone’s operating system has a rare fault that only a technician can find", why:"Rare causes come after the common ones have been ruled out."}
+   ]},
+   {id:"t1u7-q49", lesson:"t1u7-l2", level:2, q:"Tomás’s laptop shows lights and the fan spins, but the screen is black. Which check comes first?", options:[
+     {t:"The brightness, and any external monitor’s power, cable and input", ok:true, why:"Lights and a fan mean it has power. The problem is the picture, so check the display side first."},
+     {t:"A different outlet and charger", why:"Power checks are for a device with no sign of life. This one has lights and a fan."},
+     {t:"Start it in safe mode", why:"He can’t use safe mode without seeing the screen. Check the display first."},
+     {t:"Reset the laptop", why:"Far too drastic before the cheap display checks."}
+   ]},
+   {id:"t1u7-q50", lesson:"t1u7-l2", level:3, q:"Fatima’s old laptop makes a clicking sound, then shows “repairing disk” every time it starts. Her photos have no backup. What should she do?", options:[
+     {t:"Stop trying and take it to a repair shop, saying the photos matter most", ok:true, why:"Clicking and repeated disk repairs are signs the drive may be failing. Each new attempt can make data harder to recover, so stop and get help."},
+     {t:"Restart it ten more times until it works", why:"With a failing drive, repeated attempts can make lost data harder to recover."},
+     {t:"Run a factory reset to fix the disk", why:"A reset erases the photos she wants to keep."},
+     {t:"Install a free disk-repair app from an ad", why:"Apps from ads can be harmful, and running them on a failing drive adds risk."}
+   ]},
+   {id:"t1u7-q51", lesson:"t1u7-l7", level:2, q:"Ana’s phone gets warm in her pocket with the screen off, and the battery drains fast. Where should she look first?", options:[
+     {t:"The battery settings, to see which app used the most battery", ok:true, why:"Heat and drain with the screen off point to an app working in the background. The battery page names it."},
+     {t:"The phone’s wallpaper settings", why:"The wallpaper doesn’t use the phone while the screen is off."},
+     {t:"A new charger", why:"The problem happens while the phone is in her pocket, not charging."},
+     {t:"Factory reset the phone", why:"Far too drastic before checking which app is using the battery."}
+   ]},
+   {id:"t1u7-q52", lesson:"t1u7-l7", level:3, q:"Kenji’s laptop is fast at a desk but slows down after twenty minutes on the sofa, and the fan gets loud. What is the most likely cause and test?", options:[
+     {t:"Heat: the sofa blocks the vents; use it on a hard surface and compare", ok:true, why:"Devices slow themselves down when they get hot. The clue is that it depends on where he uses it. Moving it to a hard surface changes one thing and tests the guess."},
+     {t:"Too many startup apps; turn them off", why:"Startup apps slow the first minutes after sign-in, not after twenty minutes on the sofa."},
+     {t:"The Wi-Fi on the sofa is weak; move the router", why:"Weak Wi-Fi would slow websites, not the whole laptop, and wouldn’t make the fan loud."},
+     {t:"The laptop needs more memory", why:"Memory doesn’t depend on where he sits. The pattern points to heat."}
+   ]},
+   {id:"t1u7-q53", lesson:"t1u7-l7", level:2, q:"Mei’s phone charges only when she holds the cable at an angle. What should she check first?", options:[
+     {t:"The charging port for lint, with a light, and then another cable", ok:true, why:"Lint pressed into the port and a worn cable are the common causes. Both are cheap to check."},
+     {t:"Whether the phone needs a factory reset", why:"Charging problems at an angle are physical, not a software fault."},
+     {t:"Whether an app is using too much battery", why:"That would drain the battery, but wouldn’t stop charging at certain angles."},
+     {t:"Push a metal pin into the port to clean it", why:"Metal can damage the port or cause a short circuit. Use a wooden toothpick with the phone off, or a repair shop."}
+   ]},
+   {id:"t1u7-q54", lesson:"t1u7-l7", level:2, q:"Priya turns off a chat app in her laptop’s startup list. What changes?", options:[
+     {t:"The app no longer opens by itself at sign-in, but stays installed", ok:true, why:"The startup list only controls what opens automatically. She can still open the app when she wants."},
+     {t:"The app and its messages are deleted", why:"Turning off a startup item deletes nothing."},
+     {t:"She can never open the app again", why:"She can open it any time from the app list."},
+     {t:"The laptop stops receiving updates", why:"Updates aren’t controlled by the startup list."}
+   ]},
+   {id:"t1u7-q55", lesson:"t1u7-l7", level:3, q:"A day after a big update, Dmitri’s Windows laptop is still slow, and nothing else changed. He has restarted and there is no newer update. What is a sensible next step?", options:[
+     {t:"Uninstall that update from Windows Update’s update history, then check again", ok:true, why:"The timing points to the update, and waiting and restarting haven’t helped. Removing the one update tests that guess without touching his files."},
+     {t:"Turn off all updates permanently", why:"Updates also fix security problems. Remove one bad update if needed, but keep updating."},
+     {t:"Reset the PC with Remove everything", why:"Far too drastic when one update is the likely cause."},
+     {t:"Install a speed booster from a pop-up", why:"These apps can be scams; the built-in tools are enough."}
+   ]},
+   {id:"t1u7-q56", lesson:"t1u7-l8", level:2, q:"Ana’s phone works on Wi-Fi but shows “No SIM” and no signal for mobile data. What should she try first?", options:[
+     {t:"Restart the phone; then turn it off and take out and put back the SIM card", ok:true, why:"These are the cheap first steps for “No SIM”. If the phone uses an eSIM, or the problem stays, she contacts her provider."},
+     {t:"Restart her home router", why:"Wi-Fi works. The problem is the mobile network side."},
+     {t:"Reset network settings straight away", why:"A last resort that wipes saved Wi-Fi networks. Try the simple steps first."},
+     {t:"Buy a new phone", why:"Far too drastic before the simple checks."}
+   ]},
+   {id:"t1u7-q57", lesson:"t1u7-l8", level:3, q:"No device at Sione’s home can load anything. He restarted the router and modem in the right order, and nothing changed. What is his next step?", options:[
+     {t:"Check the provider’s status page or app using mobile data", ok:true, why:"The next question in the tree: is there an outage? Mobile data lets him check while the home connection is down."},
+     {t:"Reset the network settings on every device", why:"All devices fail together, so the devices aren’t the problem. Resetting them only wipes saved passwords."},
+     {t:"Restart the router and modem again, many times", why:"He already tested that guess. Repeating it doesn’t test anything new."},
+     {t:"Buy a new router", why:"He hasn’t yet ruled out a provider outage, which is common and costs nothing to check."}
+   ]},
+   {id:"t1u7-q58", lesson:"t1u7-l3", level:2, q:"Tomás’s photo-editing app on Windows won’t open. Restarting and updating didn’t help. Which step comes next?", options:[
+     {t:"Repair in the app’s Advanced options, because it keeps data", ok:true, why:"Repair is step 4: it fixes the app’s files and keeps data. Reset, which deletes the app’s data, comes after."},
+     {t:"Reset the whole PC", why:"Far too drastic for one app."},
+     {t:"Reset the app first, because it fixes more", why:"Reset deletes the app’s data and settings, so it comes after Repair."},
+     {t:"Uninstall the app and reinstall it from a download site found in an ad", why:"Reinstalling comes later, and only from an official source."}
+   ]},
+   {id:"t1u7-q59", lesson:"t1u7-l3", level:3, q:"Ana’s game app keeps crashing. Her game progress is saved only on this phone. Before clearing the app’s storage, what should she do?", options:[
+     {t:"Find a way to back up or save her progress, such as linking the game to an account", ok:true, why:"Clearing storage deletes the app’s data on the phone. Progress stored only on the phone would be lost unless she backs it up first."},
+     {t:"Nothing: clearing storage never deletes data", why:"Clearing storage deletes the app’s data and sign-ins on that phone."},
+     {t:"Factory reset the phone instead, since it is safer", why:"A factory reset deletes far more, including the game data."},
+     {t:"Clear storage twice, to make sure", why:"Doing it twice doesn’t protect anything. The data question comes first."}
+   ]},
+   {id:"t1u7-q60", lesson:"t1u7-l9", level:2, q:"Every PDF on Lucía’s laptop opens in a photo app, which shows an error. What is the fix?", options:[
+     {t:"Change the default app for `.pdf` files to a PDF reader or browser", ok:true, why:"The files are fine; the system sends them to the wrong app. Changing the default fixes every PDF at once."},
+     {t:"Rename each file to `.jpg`", why:"Renaming changes only the label. The photo app still can’t read PDF data."},
+     {t:"Delete the PDFs and ask for them again", why:"The files aren’t damaged; the default app is wrong."},
+     {t:"Clear the photo app’s storage", why:"The photo app isn’t broken. It just isn’t the right app for PDFs."}
+   ]},
+   {id:"t1u7-q61", lesson:"t1u7-l9", level:3, q:"Hana gets an unexpected email with `parcel_label.htm` attached, saying a delivery failed. What should she do?", options:[
+     {t:"Not open it; check any real delivery on the carrier’s own website or app", ok:true, why:"An unexpected `.htm` or `.html` attachment opens as a web page, often a fake sign-in page. Checking through the carrier’s own site is safe."},
+     {t:"Open it, since web pages can’t harm anything", why:"A web page can ask for passwords or card details. That is how these tricks work."},
+     {t:"Rename it to `.pdf` so it opens safely", why:"Renaming doesn’t change what the file contains."},
+     {t:"Forward it to friends to ask whether it’s real", why:"That spreads the risk. Check through the carrier’s own site instead."}
+   ]},
+   {id:"t1u7-q62", lesson:"t1u7-l4", level:2, q:"Diego’s phone plays no sound from videos, but the volume is up and nothing is muted. His Bluetooth speaker in another room is on. What is the most likely cause?", options:[
+     {t:"The sound is going to the Bluetooth speaker", ok:true, why:"Speakers often connect by themselves to the last device they knew. Check the output device in the phone’s media controls."},
+     {t:"The phone’s speaker is broken", why:"Possible, but the speaker that is switched on nearby is a much more likely explanation. Check it first."},
+     {t:"The videos are damaged", why:"Every video is silent, so the cause is shared: the output device."},
+     {t:"The phone needs a factory reset", why:"Far too drastic before checking the output device."}
+   ]},
+   {id:"t1u7-q63", lesson:"t1u7-l4", level:3, q:"Selam can be heard in her call app but not in a browser call. In the browser, the address bar shows a crossed-out microphone. What should she do?", options:[
+     {t:"Tap the icon and allow the microphone for that site, then reload", ok:true, why:"The crossed-out icon means this website is blocked from the microphone. The call app working shows the hardware and system are fine."},
+     {t:"Buy a new microphone", why:"The microphone works in the call app, so the hardware is fine."},
+     {t:"Turn off the microphone permission for the call app too", why:"That would break the app that works and doesn’t fix the browser."},
+     {t:"Restart the router", why:"The network isn’t the problem; the site’s permission is."}
+   ]},
+   {id:"t1u7-q64", lesson:"t1u7-l5", level:2, q:"Which forum answer should Kenji trust most for his Windows 10 error?", options:[
+     {t:"A recent answer marked as solved, which links to the maker’s official article for his exact error", ok:true, why:"It is recent, it matches his error, and it points to an official source he can check."},
+     {t:"An answer from eight years ago about a different version of Windows", why:"Menus and fixes change. Old answers for another version may not apply."},
+     {t:"An answer saying “download my tool from this link”", why:"Unknown software from a stranger is a common malware route."},
+     {t:"The longest answer in the thread", why:"Length says nothing about whether the advice is right, recent or for his version."}
+   ]},
+   {id:"t1u7-q65", lesson:"t1u7-l5", level:2, q:"Ana writes a help request: “Phone camera broken. Tried everything.” Which change would help the helper most?", options:[
+     {t:"Add the model and system version, the exact symptom, when it started, and each step she tried with its result", ok:true, why:"These are the parts of a request someone can act on. “Tried everything” hides which steps were taken."},
+     {t:"Add “URGENT” to the subject line", why:"Urgency doesn’t help anyone find the cause. Details do."},
+     {t:"Add her account password so they can check", why:"Never put passwords in a help request."},
+     {t:"Make it shorter", why:"It is already too short to act on."}
+   ]},
+   {id:"t1u7-q66", lesson:"t1u7-l11", level:2, q:"Bilal wants to sell his old phone. What should he do before the factory reset?", options:[
+     {t:"Back up, check the backup opens, and sign out of his accounts as the maker describes", ok:true, why:"The reset erases everything, so the backup comes first. Signing out stops the buyer being locked out by his account."},
+     {t:"Nothing: the reset takes care of everything", why:"The reset erases his data, so without a backup it is gone. Account locks can also block the buyer."},
+     {t:"Delete his photos one by one, then sell it without a reset", why:"Other data would remain on the phone. A factory reset is the right step before selling."},
+     {t:"Give the buyer his account password", why:"Never share account passwords. Sign out instead."}
+   ]},
    {id:"t1u7-q01", lesson:"t1u7-l1", level:1, q:"What is the first step of the CompTIA troubleshooting methodology?", options:[
      {t:"Identify the problem", ok:true, why:"Everything else depends on knowing exactly what is happening, its scope and what changed."},
      {t:"Establish a theory of probable cause", why:"That’s step 2. You need a clear picture of the problem before you can form a good theory."},
@@ -1374,29 +2034,29 @@ ICA.addUnit({
      {t:"A symptom is a hardware fault; a root cause is a software fault", why:"Either can be hardware or software. The difference is between what you observe and why it happens."},
      {t:"A root cause is always the most recent update", why:"Recent changes are a strong clue, but the cause could be anything: a cable, a setting, heat."}
    ]},
-   {id:"t1u7-q03", lesson:"t1u7-l1", level:1, q:"What does “question the obvious” mean in troubleshooting?", options:[
+   {id:"t1u7-q03", lesson:"t1u7-l6", level:1, q:"What does “question the obvious” mean in troubleshooting?", options:[
      {t:"Check simple, common causes first, like power and cables", ok:true, why:"Simple causes such as power, cables, mute and airplane mode are common and cheap to check, so professionals rule them out first."},
      {t:"Assume the obvious cause is wrong and look for an unusual one", why:"The opposite: obvious causes are checked first because they’re so often right."},
      {t:"Ask the user to prove they’re telling the truth", why:"It’s about checking basic conditions, not doubting people."},
      {t:"Search online before touching anything", why:"Research is useful, but checking the obvious usually takes seconds and comes first."}
    ]},
-   {id:"t1u7-q04", lesson:"t1u7-l1", level:2, q:"Why should you change only one thing at a time when testing a fix?", options:[
+   {id:"t1u7-q04", lesson:"t1u7-l6", level:2, q:"Why should you change only one thing at a time when testing a fix?", options:[
      {t:"So you know which change fixed the problem", ok:true, why:"With one change per test, the result tells you exactly what worked, so you can prevent a repeat and undo changes that didn’t help."},
      {t:"Because devices can only accept one setting change per restart", why:"Devices accept many changes. The reason is about learning from each test."},
      {t:"Because it’s faster than changing several things at once", why:"It can feel slower, but it’s more reliable: you end up knowing the cause."},
      {t:"Because the CompTIA method forbids restarting", why:"Restarting is a common and valid test. The point is to test one idea at a time."}
    ]},
-   {id:"t1u7-q05", lesson:"t1u7-l1", level:2, q:"In step 5, “verify full system functionality” means:", options:[
+   {id:"t1u7-q05", lesson:"t1u7-l6", level:2, q:"In step 5 (“Verify, and prevent”), checking that everything works means:", options:[
      {t:"Checking that the original task and related features work", ok:true, why:"It means more than checking that the error is gone: a fix can solve one symptom while breaking something else. Verifying means doing the real task again and checking related things."},
      {t:"Restarting the device once", why:"A restart might be part of it, but verifying means testing that everything works."},
      {t:"Asking the device maker to approve the fix", why:"Verification is your own check that the system works."},
      {t:"Deleting your notes, since the problem is now solved for good", why:"Notes are kept for step 6 and for next time."}
    ]},
-   {id:"t1u7-q06", lesson:"t1u7-l1", level:3, q:"Amara’s headphones crackle on her laptop. On her phone they sound perfect. What does this swap test suggest?", options:[
-     {t:"The laptop or its settings are the likely cause", ok:true, why:"The headphones work on another device, so they’re probably fine. The problem follows the laptop: its port, Bluetooth, driver or settings."},
-     {t:"The headphones are definitely broken and need replacing", why:"If they were broken, they’d likely crackle on the phone too."},
-     {t:"The phone is the cause", why:"The phone works correctly; it’s the laptop where the problem appears."},
-     {t:"The test tells her nothing", why:"It rules out the headphones, which is very useful: half the chain is cleared."}
+   {id:"t1u7-q06", lesson:"t1u7-l6", level:3, q:"Amara’s headphones crackle on her laptop. She tries them on her phone, and they crackle there too. What does this swap test suggest?", options:[
+     {t:"The headphones themselves are the likely cause", ok:true, why:"The problem follows the headphones to a second device, so the laptop is probably fine. Next she can test the headphones’ cable, battery or charge."},
+     {t:"The laptop’s settings are the likely cause", why:"If the laptop were the cause, the headphones would sound fine on the phone."},
+     {t:"Both the laptop and the phone are broken", why:"Two devices failing in the same way at once is unlikely. The shared part, the headphones, is the simpler explanation."},
+     {t:"The test tells her nothing", why:"It points at the headphones, which is very useful: the devices are cleared."}
    ]},
    {id:"t1u7-q07", lesson:"t1u7-l1", level:3, q:"Dmitri’s video calls drop “sometimes”. He can’t make it happen on purpose. What’s the most useful next step?", options:[
      {t:"Note when and where it happens, to find a pattern", ok:true, why:"He should note the time, place and what else is running each time. Intermittent problems usually have a pattern (a room, a time of day, another app). Notes reveal it and turn it into something he can test."},
@@ -1404,7 +2064,7 @@ ICA.addUnit({
      {t:"Ignore it, because intermittent problems can’t be fixed", why:"They can, once a pattern is found."},
      {t:"Change several network settings at once and see if it stops", why:"With an intermittent problem, several changes at once make it even harder to know what helped."}
    ]},
-   {id:"t1u7-q08", lesson:"t1u7-l1", level:2, q:"When should you escalate a problem?", options:[
+   {id:"t1u7-q08", lesson:"t1u7-l6", level:2, q:"When should you escalate a problem?", options:[
      {t:"When you’re out of theories or lack the skills or access", ok:true, why:"Escalate when you’ve run out of good theories, or the fix needs skills, tools or permissions you don’t have. Escalating with your notes is part of the method, not a failure."},
      {t:"Before checking anything yourself", why:"Checking the obvious first usually solves it, and gives a helper useful information if not."},
      {t:"Only after a factory reset has failed", why:"A reset is drastic and may lose data. Escalate long before that if you’re stuck."},
@@ -1412,9 +2072,9 @@ ICA.addUnit({
    ]},
    {id:"t1u7-q09", lesson:"t1u7-l1", level:3, q:"Priya’s printing stopped working on Tuesday. Which piece of information is the most valuable clue to note first?", options:[
      {t:"That a new router was installed on Monday", ok:true, why:"Problems very often follow changes. A new router can put the printer on a different network, which explains “offline”."},
-     {t:"That the printer is gray", why:"Its color has nothing to do with the problem."},
-     {t:"That she prefers printing in color", why:"Personal preferences don’t help identify the cause."},
-     {t:"That printers are generally unreliable", why:"A general opinion doesn’t point to a cause you can test."}
+     {t:"That the printer is three years old", why:"Age alone doesn’t explain a sudden stop on Tuesday. A change just before it is a much stronger clue."},
+     {t:"That she printed a long document last week", why:"Printing worked after that, so it doesn’t explain Tuesday’s failure."},
+     {t:"That printers in general often go wrong", why:"A general opinion doesn’t point to a cause you can test."}
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t1u7-q10", lesson:"t1u7-l2", level:1, q:"What is safe mode?", options:[
@@ -1423,49 +2083,49 @@ ICA.addUnit({
      {t:"An antivirus program", why:"It’s a startup mode, not security software."},
      {t:"A mode that makes the device run faster permanently", why:"It’s a diagnostic tool; many features are missing while in it."}
    ]},
-   {id:"t1u7-q11", lesson:"t1u7-l2", level:2, q:"On Windows 11, which route leads to Safe Mode?", options:[
-     {t:"Recovery → Advanced startup, then Startup Settings → 4", ok:true, why:"The full route is Settings → System → Recovery → Advanced startup → Restart now. Then choose Troubleshoot → Advanced options → Startup Settings → Restart, and press 4. This is Microsoft’s documented route through the Windows Recovery Environment. 4 (or F4) is Safe Mode. 5 (or F5) adds networking."},
-     {t:"Settings → Apps → Safe Mode → On", why:"There’s no such switch. Safe Mode is chosen from Startup Settings in the recovery environment."},
-     {t:"Hold Shift while you sign in to the desktop with your password", why:"Holding Shift while choosing Restart opens the recovery environment, but holding it at sign-in doesn’t start Safe Mode."},
-     {t:"Press Ctrl + Shift + Esc", why:"That opens Task Manager."}
+   {id:"t1u7-q11", lesson:"t1u7-l2", level:2, q:"A helper tells Mei: “Open the recovery tools, then Troubleshoot → Advanced options → Startup Settings → Restart, and press 4.” Where does this lead, and when would she use it?", options:[
+     {t:"Safe Mode: to test whether something that loads at startup causes a problem", ok:true, why:"Pressing 4 in Startup Settings starts Windows in Safe Mode. If the problem disappears there, an extra that loads at startup is the likely cause."},
+     {t:"A factory reset: to erase the PC before selling it", why:"Reset this PC is a different option in the recovery tools. Startup Settings and 4 lead to Safe Mode, which deletes nothing."},
+     {t:"Task Manager: to close a frozen app", why:"Task Manager opens with Ctrl + Shift + Esc from the desktop. This route leads to Safe Mode."},
+     {t:"Network settings: to reset Wi-Fi passwords", why:"Network reset is in Settings, not in Startup Settings. This route leads to Safe Mode."}
    ]},
-   {id:"t1u7-q12", lesson:"t1u7-l2", level:1, q:"How do you start a Mac with Apple silicon in safe mode?", options:[
-     {t:"Hold the power button for startup options, then hold Shift", ok:true, why:"Shut down, hold the power button until startup options appear, select the disk, then hold Shift and click Continue in Safe Mode. This is Apple’s documented method for Apple silicon Macs. “Safe Boot” then appears in the menu bar."},
-     {t:"Turn it on and then immediately press and hold the Shift key", why:"That’s the method for Intel-based Macs."},
-     {t:"Press Option + Cmd + Esc", why:"That opens the Force Quit window."},
-     {t:"Choose Apple menu → Safe Mode", why:"There’s no such menu item."}
+   {id:"t1u7-q12", lesson:"t1u7-l2", level:1, q:"Hana starts her Mac in safe mode. After she signs in, she can’t see the words “Safe Boot” anywhere. What does that mean?", options:[
+     {t:"Nothing is wrong: “Safe Boot” shows in the menu bar of the login window, before signing in", ok:true, why:"Apple shows “Safe Boot” on the login window. After signing in it isn’t shown, so its absence on the desktop doesn’t mean safe mode failed."},
+     {t:"Safe mode failed, so her Mac is broken", why:"Not seeing it after sign-in is normal. It appears on the login window."},
+     {t:"Safe mode deleted her files", why:"Safe mode doesn’t delete files; it only loads fewer extras."},
+     {t:"She must erase the Mac to use safe mode", why:"Safe mode needs no erasing. It is a way of starting up."}
    ]},
-   {id:"t1u7-q13", lesson:"t1u7-l2", level:2, q:"Which of these is the most likely cause of a laptop that’s very slow for several minutes after sign-in, then fine?", options:[
+   {id:"t1u7-q13", lesson:"t1u7-l7", level:2, q:"Which of these is the most likely cause of a laptop that’s very slow for several minutes after sign-in, then fine?", options:[
      {t:"Too many apps set to start automatically", ok:true, why:"Many startup apps loading at once make the first minutes slow. Turning off unneeded ones in the Startup settings helps."},
-     {t:"A broken screen", why:"A screen fault doesn’t cause slowness that settles down."},
+     {t:"A full cloud storage account", why:"A full cloud account stops files uploading; it doesn’t slow the first minutes after sign-in."},
      {t:"A weak Wi-Fi signal", why:"That would make websites slow at any time, not just after sign-in."},
-     {t:"An old keyboard", why:"The keyboard doesn’t affect how quickly the system becomes usable."}
+     {t:"A website that is down", why:"A website being down affects that site, not how quickly the laptop becomes usable."}
    ]},
-   {id:"t1u7-q14", lesson:"t1u7-l2", level:3, q:"Lucía’s laptop can’t load websites at home. Her phone on the same Wi-Fi works fine. Where should she focus?", options:[
+   {id:"t1u7-q14", lesson:"t1u7-l8", level:3, q:"Lucía’s laptop can’t load websites at home. Her phone on the same Wi-Fi works fine. Where should she focus?", options:[
      {t:"On the laptop: Wi-Fi settings, airplane mode, restarting", ok:true, why:"Another device works on the same network, which clears the router, modem and provider. The problem is the laptop: try its Wi-Fi settings, airplane mode, forgetting and rejoining the network, and restarting."},
      {t:"On the provider: call them and report an outage in her area", why:"If there were an outage, her phone wouldn’t work on the same Wi-Fi either."},
      {t:"On the router: replace it", why:"The router is working for her phone, so it isn’t the likely cause."},
      {t:"On the websites: they’re all down", why:"Her phone loads them, so they’re up."}
    ]},
-   {id:"t1u7-q15", lesson:"t1u7-l2", level:2, q:"What does “connected, no internet” on every device in a home usually mean?", options:[
-     {t:"The router isn’t getting through to the internet", ok:true, why:"“Connected” refers to the Wi-Fi link: the devices reach the router. The break is further along: router, modem or provider."},
-     {t:"Every one of the devices has developed a faulty Wi-Fi chip", why:"All failing in the same way points to something they share, not separate faults."},
+   {id:"t1u7-q15", lesson:"t1u7-l8", level:2, q:"Kenji’s laptop says “Connected, no internet”. His phone on the same Wi-Fi can’t load anything either, but works fine on mobile data. Where is the break most likely?", options:[
+     {t:"Past the Wi-Fi link: the router, modem or provider", ok:true, why:"Both devices reach the router (“connected”), and the phone works on another path. So the devices are fine; the home connection to the internet is not."},
+     {t:"In both devices’ Wi-Fi parts", why:"Two devices failing in the same way points to something they share, not separate faults."},
      {t:"The Wi-Fi password is wrong", why:"With a wrong password, devices wouldn’t show “connected”."},
-     {t:"The devices need factory resetting", why:"Far too drastic. The devices are fine."}
+     {t:"The devices need factory resetting", why:"Far too drastic. The phone works on mobile data, so the devices are fine."}
    ]},
-   {id:"t1u7-q16", lesson:"t1u7-l2", level:2, q:"In Microsoft’s instructions for restarting a modem and router, which is plugged back in first?", options:[
+   {id:"t1u7-q16", lesson:"t1u7-l8", level:2, q:"In Microsoft’s instructions for restarting a modem and router, which is plugged back in first?", options:[
      {t:"The modem, waiting for its lights to settle before plugging in the router", ok:true, why:"The modem connects to the provider, so it must be ready before the router tries to use it."},
      {t:"The router, then the modem", why:"Microsoft says modem first, then router."},
      {t:"Both at exactly the same time", why:"The order matters: modem first, then router after it settles."},
      {t:"It doesn’t matter, and there’s no need to wait", why:"Microsoft says to wait at least 30 seconds unplugged and to plug the modem in first."}
    ]},
-   {id:"t1u7-q17", lesson:"t1u7-l2", level:3, q:"Tomás’s Windows PC shows error pop-ups after every sign-in. They don’t appear in Safe Mode. Which next step fits the method best?", options:[
-     {t:"Turn startup apps off one at a time to find the culprit", ok:true, why:"Safe mode pointed to something that loads at startup. Reviewing startup apps and recently installed software, one item at a time, finds which one."},
+   {id:"t1u7-q17", lesson:"t1u7-l2", level:3, q:"Since he installed several new apps last week, Tomás’s Windows PC freezes for a minute after every sign-in. In Safe Mode it doesn’t freeze. Which next step fits the method best?", options:[
+     {t:"Turn startup apps off one at a time, testing after each", ok:true, why:"Safe mode pointed to something that loads at startup, and the new apps are the change. Turning them off one at a time finds which one."},
      {t:"Replace the hard drive", why:"A hardware fault would usually still appear in safe mode."},
      {t:"Stay in Safe Mode from now on", why:"Safe mode is for diagnosis; many features don’t work there."},
      {t:"Reset the PC with Remove everything, then set it up again", why:"Drastic and unnecessary when the cause can be narrowed to a startup item."}
    ]},
-   {id:"t1u7-q18", lesson:"t1u7-l2", level:2, q:"Why is a network reset described as a last resort?", options:[
+   {id:"t1u7-q18", lesson:"t1u7-l8", level:2, q:"Why is a network reset described as a last resort?", options:[
      {t:"It removes saved Wi-Fi networks and passwords", ok:true, why:"On Windows it also reinstalls network adapters, so VPN software may need reinstalling. It’s effective but disruptive. Microsoft calls it the last step to try."},
      {t:"It erases all your personal files and photos", why:"It affects network settings, not personal files."},
      {t:"It permanently disables Wi-Fi", why:"Wi-Fi works again after you rejoin networks."},
@@ -1478,11 +2138,11 @@ ICA.addUnit({
      {t:"They are the same thing", why:"They look different and suggest different first steps."},
      {t:"A freeze always deletes your files", why:"A freeze can lose unsaved work if you force quit, but it doesn’t delete saved files."}
    ]},
-   {id:"t1u7-q20", lesson:"t1u7-l3", level:1, q:"Which keys open the Force Quit window on a Mac?", options:[
-     {t:"Option + Cmd + Esc", ok:true, why:"Apple’s shortcut for Force Quit. You can also choose Apple menu → Force Quit."},
-     {t:"Ctrl + Alt + Delete", why:"That’s a Windows shortcut."},
-     {t:"Shift + Cmd + 5", why:"That opens the screenshot and screen recording toolbar on a Mac."},
-     {t:"Cmd + Space", why:"That opens Spotlight search."}
+   {id:"t1u7-q20", lesson:"t1u7-l3", level:1, q:"An app on Ana’s laptop has shown a spinning wheel for five minutes, and clicks do nothing. She has already waited. What comes next, and what is the cost?", options:[
+     {t:"Force quit the app; anything unsaved in it may be lost", ok:true, why:"She has waited, so force quitting is the next step. It loses unsaved work, but many apps offer to recover it when reopened."},
+     {t:"Factory reset the laptop; nothing is lost", why:"A factory reset erases everything and is the last resort, not a fix for one frozen app."},
+     {t:"Uninstall the app while it is frozen; nothing is lost", why:"Uninstalling is a later step, and can delete data stored only in the app."},
+     {t:"Wait another full day; nothing is lost", why:"After a few minutes, more waiting rarely helps. Force quitting is the next step."}
    ]},
    {id:"t1u7-q21", lesson:"t1u7-l3", level:2, q:"On Android, what does Clear storage do that Clear cache doesn’t?", options:[
      {t:"It deletes the app’s data on the phone, including sign-ins", ok:true, why:"Clear cache removes temporary files the app rebuilds. Clear storage resets the app completely on that phone, including its settings."},
@@ -1496,31 +2156,31 @@ ICA.addUnit({
      {t:"Moves the app to iCloud so that it runs from there", why:"Apps don’t run from iCloud. Offloading removes the app itself but keeps its data on the phone."},
      {t:"Resets the iPhone", why:"It affects one app only."}
    ]},
-   {id:"t1u7-q23", lesson:"t1u7-l3", level:3, q:"Mei can’t open `photo.heic` on an older Windows laptop. Her friend can open it on an iPhone. What’s the most likely reason?", options:[
+   {id:"t1u7-q23", lesson:"t1u7-l9", level:3, q:"Mei can’t open `photo.heic` on an older Windows laptop. Her friend can open it on an iPhone. What’s the most likely reason?", options:[
      {t:"It’s a format the laptop doesn’t have an app or support for", ok:true, why:"HEIC is a photo format used by Apple devices. Older systems may need an extension, a different app, or a converted copy such as JPEG."},
      {t:"The file is definitely corrupted", why:"It opens on the iPhone, so the file is fine."},
      {t:"She needs to rename it to photo.jpg", why:"Renaming only changes the label. To convert, export or save as JPEG."},
      {t:"Her laptop has malware", why:"An unsupported format is a much simpler explanation."}
    ]},
-   {id:"t1u7-q24", lesson:"t1u7-l3", level:3, q:"Kenji’s phone shows “iCloud storage is full”. He deletes several apps from the phone. Why doesn’t the message go away?", options:[
+   {id:"t1u7-q24", lesson:"t1u7-l9", level:3, q:"Kenji’s phone shows “iCloud storage is full”. He deletes several apps from the phone. Why doesn’t the message go away?", options:[
      {t:"The message is about iCloud, not the phone’s own storage", ok:true, why:"Deleting apps frees space on the phone, but the iCloud account is separate. He needs to reduce what’s stored in iCloud or upgrade it."},
      {t:"He needs to restart the phone for apps to be deleted", why:"Deleting apps takes effect immediately. The issue is which storage is full."},
      {t:"Apps are stored in iCloud, so deleting them adds space there", why:"Apps themselves don’t count against iCloud storage in this way; backups, photos and files do."},
      {t:"The phone’s storage is broken", why:"Nothing suggests a fault; it’s a different kind of storage."}
    ]},
-   {id:"t1u7-q25", lesson:"t1u7-l3", level:2, q:"A file in Downloads is named `report.pdf.crdownload`. What does that tell you?", options:[
+   {id:"t1u7-q25", lesson:"t1u7-l9", level:2, q:"A file in Downloads is named `report.pdf.crdownload`. What does that tell you?", options:[
      {t:"The download didn’t finish, so the file won’t open properly", ok:true, why:"Browsers add an ending like `.crdownload` or `.part` while downloading. Download it again."},
      {t:"It’s a special kind of PDF", why:"It’s an incomplete download, not a PDF variant."},
      {t:"It’s definitely malware", why:"It’s a normal temporary name for an unfinished download."},
      {t:"It’s a compressed folder", why:"Compressed folders usually end in `.zip`."}
    ]},
-   {id:"t1u7-q26", lesson:"t1u7-l3", level:2, q:"Two copies of a file appear in your cloud folder, one with a device name added. What most likely happened?", options:[
-     {t:"A sync conflict: it was changed in two places", ok:true, why:"The file was changed in two places before syncing, so the service kept both versions rather than lose one. Open both and merge the changes."},
-     {t:"The cloud storage is full", why:"A full quota stops uploads; it doesn’t create named duplicates."},
-     {t:"A virus copied the file", why:"Named duplicates are the classic sign of a sync conflict."},
-     {t:"The file was shared, which made a copy for each person", why:"Sharing gives others access to the same file; it doesn’t create a second copy with a device name."}
+   {id:"t1u7-q26", lesson:"t1u7-l9", level:2, q:"After a train trip with no signal, Mei finds `budget.xlsx` and `budget (Mei’s phone).xlsx` in her cloud folder. Which action keeps all of her work?", options:[
+     {t:"Open both, copy the changes into one file, then delete the other", ok:true, why:"This is a sync conflict: both copies hold edits. Combining them into one keeps everything; deleting either one first would lose work."},
+     {t:"Delete the phone copy, since it is only a duplicate", why:"The phone copy holds the edits she made on the train. Deleting it loses them."},
+     {t:"Buy more cloud storage", why:"A full quota stops uploads; it doesn’t create a named copy. This is a sync conflict."},
+     {t:"Run a virus scan, then delete both", why:"Named copies are the usual sign of a sync conflict, not a virus, and deleting both loses all her work."}
    ]},
-   {id:"t1u7-q27", lesson:"t1u7-l3", level:3, q:"Fatima’s new router went in yesterday. Today her wireless printer shows “offline” on every laptop. What’s the most likely cause?", options:[
+   {id:"t1u7-q27", lesson:"t1u7-l10", level:3, q:"Fatima’s new router went in yesterday. Today her wireless printer shows “offline” on every laptop. What’s the most likely cause?", options:[
      {t:"The printer is still trying to join the old network", ok:true, why:"Printers remember the network name they joined. After a router change they often need reconnecting to the new Wi-Fi from their own screen or app."},
      {t:"Every laptop’s print queue is stuck at the same time", why:"A stuck queue affects one device. All laptops failing points to the printer’s connection."},
      {t:"The ink has run out", why:"Low ink gives an error or poor prints, not “offline” on every device."},
@@ -1539,19 +2199,19 @@ ICA.addUnit({
      {t:"Update the router’s firmware so the call’s audio gets through", why:"Others can see her video, so the network is working."},
      {t:"Restart the router", why:"The connection is fine; the problem is the audio permission or settings."}
    ]},
-   {id:"t1u7-q30", lesson:"t1u7-l4", level:1, q:"In Windows 11, where do you allow apps to use the microphone?", options:[
-     {t:"Settings → Privacy & security → Microphone", ok:true, why:"Here you’ll find Microphone access, Let apps access your microphone, and Let desktop apps access your microphone."},
-     {t:"Settings → Personalization → Microphone", why:"Personalization covers appearance, not permissions."},
-     {t:"Control Panel → Fonts", why:"Fonts have nothing to do with microphone access."},
-     {t:"Task Manager → Startup apps", why:"That controls which apps open at sign-in."}
+   {id:"t1u7-q30", lesson:"t1u7-l4", level:1, q:"On Diego’s Windows laptop, the microphone privacy setting that lets apps use the microphone is turned off. He picks the right headset in his call app. What happens?", options:[
+     {t:"The call app still hears only silence", ok:true, why:"The system permission blocks every app from the microphone, whatever device the app chooses. He must turn the permission on."},
+     {t:"The call works, because he chose the right headset", why:"Choosing the device happens after the permission. A blocked permission means silence."},
+     {t:"Only the camera stops working", why:"The camera has its own permission. This one blocks the microphone."},
+     {t:"The headset is unpaired", why:"Privacy settings don’t change Bluetooth pairing."}
    ]},
-   {id:"t1u7-q31", lesson:"t1u7-l4", level:2, q:"Why can two USB-C cables behave differently with the same laptop?", options:[
+   {id:"t1u7-q31", lesson:"t1u7-l10", level:2, q:"Why can two USB-C cables behave differently with the same laptop?", options:[
      {t:"USB-C is a shape; cables differ in speed, power and video", ok:true, why:"Cables differ in data speed, power rating and video support. The same plug can carry USB 2.0 data or much faster data, 60 W or 240 W, with or without video. That’s why swapping cables is a key test."},
      {t:"One of them must be fake", why:"Both can be genuine and still support different features."},
      {t:"USB-C cables only work properly when plugged in one way round", why:"USB-C plugs are reversible."},
      {t:"Laptops only accept one cable each", why:"Any compatible cable works; the capabilities depend on the cable."}
    ]},
-   {id:"t1u7-q32", lesson:"t1u7-l4", level:2, q:"A monitor connected by HDMI shows “No signal”, but the laptop is running. What should you check first?", options:[
+   {id:"t1u7-q32", lesson:"t1u7-l10", level:2, q:"A monitor connected by HDMI shows “No signal”, but the laptop is running. What should you check first?", options:[
      {t:"The monitor’s input setting and the cable at both ends", ok:true, why:"Check that the monitor is set to the input the cable is plugged into, and that the cable is firmly in at both ends. The wrong input and a loose cable are very common and quick to check."},
      {t:"Reinstall the laptop’s operating system to reset the display", why:"Far too drastic for an unconfirmed display connection problem."},
      {t:"Replace the laptop’s battery", why:"The laptop is running, so power isn’t the issue."},
@@ -1563,19 +2223,19 @@ ICA.addUnit({
      {t:"The iPhone needs a factory reset", why:"Pairing again is all that’s needed."},
      {t:"AirPods can only be paired once in their lifetime", why:"They can be paired again and again."}
    ]},
-   {id:"t1u7-q34", lesson:"t1u7-l4", level:2, q:"On Windows, where does Microsoft say to look for extra driver updates?", options:[
-     {t:"Settings → Windows Update → Advanced options → Optional updates", ok:true, why:"Optional driver updates are listed there. If none are offered, Microsoft suggests the device maker’s website."},
+   {id:"t1u7-q34", lesson:"t1u7-l10", level:2, q:"Oluwaseun needs a newer driver for his printer on Windows. Where should he get it?", options:[
+     {t:"Windows Update’s optional updates, or the printer maker’s official website", ok:true, why:"These are the safe sources Microsoft names. If Windows Update has nothing, the maker’s site is next."},
      {t:"A “driver updater” app advertised in a pop-up", why:"These are unnecessary and sometimes harmful. Use Windows Update or the maker’s site."},
-     {t:"Settings → Accounts", why:"Accounts settings don’t manage drivers."},
-     {t:"The Recycle Bin", why:"The Recycle Bin holds deleted files."}
+     {t:"A forum post with a download link from a stranger", why:"Unknown downloads are a common malware route."},
+     {t:"Any site that appears first in a search ad", why:"Ads can lead to fake download sites. Type the maker’s address yourself."}
    ]},
-   {id:"t1u7-q35", lesson:"t1u7-l4", level:3, q:"Since a driver update yesterday, Oluwaseun’s whole Windows screen flickers, including Task Manager. What does Microsoft’s test suggest?", options:[
+   {id:"t1u7-q35", lesson:"t1u7-l10", level:3, q:"Since a driver update yesterday, Oluwaseun’s whole Windows screen flickers, including Task Manager. What does Microsoft’s test suggest?", options:[
      {t:"The display driver; rolling it back is a sensible step", ok:true, why:"If Task Manager flickers too, Microsoft points to the display driver. The timing after an update supports rolling it back in Device Manager."},
      {t:"One app is the cause", why:"If an app were the cause, Task Manager itself wouldn’t flicker."},
      {t:"The monitor is failing and must be replaced with a new one", why:"The change (a driver update) and the test both point to software first."},
      {t:"The Wi-Fi is too slow", why:"Network speed doesn’t make the screen flicker."}
    ]},
-   {id:"t1u7-q36", lesson:"t1u7-l4", level:2, q:"Hana’s Android phone charges from her computer, but no files appear on the computer. What’s a likely fix?", options:[
+   {id:"t1u7-q36", lesson:"t1u7-l10", level:2, q:"Hana’s Android phone charges from her computer, but no files appear on the computer. What’s a likely fix?", options:[
      {t:"Choose File transfer on the phone, or try a data cable", ok:true, why:"Choose File transfer in the phone’s USB notification. Android usually starts in charging mode, and some cables are made for charging only."},
      {t:"Factory reset the phone", why:"Much too drastic for a USB mode setting."},
      {t:"Turn on airplane mode", why:"Airplane mode affects wireless connections, not USB file transfer."},
@@ -1588,13 +2248,13 @@ ICA.addUnit({
      {t:"Your name and email address with the error", why:"Personal details don’t help and shouldn’t be shared in searches or posts."},
      {t:"Only the word “error”", why:"Far too general to be useful."}
    ]},
-   {id:"t1u7-q38", lesson:"t1u7-l5", level:2, q:"According to the FTC, what’s true of real security pop-up warnings?", options:[
+   {id:"t1u7-q38", lesson:"t1u7-l11", level:2, q:"According to the FTC, what’s true of real security pop-up warnings?", options:[
      {t:"They never ask you to call a phone number", ok:true, why:"The FTC says real security pop-ups and messages will never ask you to call a number. A pop-up that does is a scam."},
      {t:"They always include a support phone number", why:"The opposite is true."},
      {t:"They ask you to pay by gift card", why:"Payment by gift card is a classic scam sign."},
      {t:"They lock your whole screen until you call", why:"That’s how scam browser pages behave."}
    ]},
-   {id:"t1u7-q39", lesson:"t1u7-l5", level:3, q:"Lucía gets a call: “We’re from Microsoft. Your computer is sending viruses. Let us connect and fix it for free.” What should she do?", options:[
+   {id:"t1u7-q39", lesson:"t1u7-l11", level:3, q:"Lucía gets a call: “We’re from Microsoft. Your computer is sending viruses. Let us connect and fix it for free.” What should she do?", options:[
      {t:"Hang up; Microsoft says it never makes unsolicited support contact", ok:true, why:"Unsolicited support calls are the classic tech-support scam opening. If she’s worried about her computer, she can run her own security scan or contact official support herself."},
      {t:"Let them connect, since it’s free", why:"Remote access lets them install malware, steal data or set up a payment scam."},
      {t:"Give them her email password so they can check her account", why:"Never share passwords. Real support doesn’t ask for them."},
@@ -1606,25 +2266,25 @@ ICA.addUnit({
      {t:"The exact error message", why:"This is one of the most useful things to include."},
      {t:"What you’ve already tried", why:"This saves time and helps narrow the cause."}
    ]},
-   {id:"t1u7-q41", lesson:"t1u7-l5", level:3, q:"Tomás let a scammer connect to his laptop ten minutes ago. What should he do first?", options:[
+   {id:"t1u7-q41", lesson:"t1u7-l11", level:3, q:"Tomás let a scammer connect to his laptop ten minutes ago. What should he do first?", options:[
      {t:"Disconnect the laptop from the internet", ok:true, why:"Cutting the connection stops the scammer doing anything more. Next: uninstall the remote-access app, scan, and change passwords from another device."},
      {t:"Wait to see whether anything bad happens", why:"Waiting gives the scammer more time."},
      {t:"Call the scammer back to ask them to undo it", why:"That gives them another chance to manipulate him."},
      {t:"Change his passwords on the same laptop while it’s still connected", why:"If they still have access, they may see the new passwords. Disconnect first, and use another device for passwords."}
    ]},
-   {id:"t1u7-q42", lesson:"t1u7-l5", level:2, q:"When is remote access by a support person reasonable?", options:[
-     {t:"When you contacted official support yourself and stay in control", ok:true, why:"You reached them through a channel you found yourself, and you can watch and end the session. That’s how legitimate remote support works."},
-     {t:"When a caller tells you your computer has a virus and offers to help", why:"Unsolicited calls claiming a problem are the scam pattern."},
-     {t:"When a pop-up gives you a number to call", why:"Real pop-ups never ask you to call, so whoever answers is part of the scam."},
-     {t:"Whenever the person sounds professional", why:"Scammers often sound very professional. What matters is who started the contact and through which channel."}
+   {id:"t1u7-q42", lesson:"t1u7-l5", level:2, q:"Dmitri called his laptop maker using the number on its official website. The agent asks to connect remotely and says Dmitri can watch and end the session. Is this reasonable?", options:[
+     {t:"Yes: he started the contact through an official channel and stays in control", ok:true, why:"That is how safe remote support works. He can still end the session if anything seems wrong."},
+     {t:"No: remote access is always a scam", why:"Remote access is a normal support tool. Who started the contact, and through which channel, is what matters."},
+     {t:"Yes, and he should also tell the agent his account password", why:"Real support staff don’t need his password. He keeps it to himself."},
+     {t:"Only if the agent first asks for payment by gift card", why:"Gift-card payment is a scam sign, not a sign of real support."}
    ]},
-   {id:"t1u7-q43", lesson:"t1u7-l5", level:1, q:"In the EU, what minimum legal guarantee do buyers have on goods from a seller?", options:[
-     {t:"At least 2 years", ok:true, why:"The EU’s Your Europe site says you always have a minimum 2-year guarantee, which a shop’s or maker’s extra guarantee can’t reduce."},
-     {t:"30 days", why:"That may be a shop’s return policy, but the legal guarantee is at least 2 years."},
-     {t:"None: only the maker’s warranty applies", why:"EU law gives the legal guarantee regardless of any warranty."},
-     {t:"10 years", why:"The minimum is 2 years."}
+   {id:"t1u7-q43", lesson:"t1u7-l11", level:1, q:"Ana’s laptop stopped working 14 months after she bought it. The shop says the maker’s one-year warranty has ended. What should she check?", options:[
+     {t:"Her country’s legal rights for faulty goods, through its official consumer organization", ok:true, why:"Many countries give buyers rights that last longer than the maker’s warranty, whatever the warranty says. In the EU, for example, the seller must give at least two years."},
+     {t:"Nothing: once the warranty ends, she has no rights", why:"Legal rights often continue after the maker’s warranty ends."},
+     {t:"The shop’s 30-day return policy", why:"Fourteen months is far past a return period. Her legal rights for faulty goods are a separate thing."},
+     {t:"Whether she can buy an extended warranty now to cover this fault", why:"Extended warranties don’t cover faults that already happened."}
    ]},
-   {id:"t1u7-q44", lesson:"t1u7-l5", level:3, q:"Mei wants to factory reset her Windows laptop to fix stubborn problems. Which preparation matters most?", options:[
+   {id:"t1u7-q44", lesson:"t1u7-l11", level:3, q:"Mei wants to factory reset her Windows laptop to fix stubborn problems. Which preparation matters most?", options:[
      {t:"A tested backup, and her BitLocker recovery key if needed", ok:true, why:"She should back up her files and check the backup opens, and have her BitLocker recovery key if the drive is encrypted. A reset can remove files, apps and settings. A tested backup and the recovery key prevent losing data or getting locked out."},
      {t:"Delete her browser history", why:"Not necessary; the important step is protecting her data."},
      {t:"Unplug the laptop so it runs on battery", why:"The opposite: keep it plugged in so the reset isn’t interrupted."},
