@@ -119,7 +119,8 @@ LAB.check = function(ch, text){
   res.results = got[0];
   var ts = targets(ch), refs = FX.refsIn(ast), fns = FX.funcsIn(ast);
 
-  // 3a. self-reference
+  // 3a. self-reference (also through a range, which COUNT and COUNTIF would otherwise quietly skip)
+  if (ts[0]) refs.forEach(function(rf){ if (ts[0].c >= rf.c1 && ts[0].c <= rf.c2 && ts[0].r >= rf.r1 && ts[0].r <= rf.r2){ var k0 = FX.addr(ts[0].c, ts[0].r); got[0][k0] = new FX.Err("#CIRC", "Circular reference"); } });
   for (var k in got[0]) if (FX.isErr(got[0][k]) && got[0][k].code === "#CIRC") return fin(res, "circ", "Circular reference", "Your formula refers to the cell it’s in (`"+k+"`), so it would have to know its own answer before it could work it out. Point only to the data cells.");
 
   // 4. correct?
@@ -227,7 +228,7 @@ function specific(ch, ast, ansAst, refs, fns, V, got, want, skipNames){
   // order of operations
   if (ch.order){
     var noParen = true; FX.walk(ast, function(n){ if (n.k === "paren") noParen = false; });
-    if (noParen) msgs.push("Spreadsheets do `^` first, then `*` and `/`, then `+` and `-` (left to right within each level). If something must happen first, put it in brackets ( ).");
+    if (noParen) msgs.push("Spreadsheets do `^` first, then `*` and `/`, then `+` and `-` (left to right within each level). If something must happen first, put it in parentheses ( ).");
   }
   // IF with text outputs missing quotes
   if (!skipNames) FX.walk(ast, function(n){ if (n.k === "name" && !/^(\$?[A-Za-z]{1,3}\$?\d+|\d+)[xX]/.test(n.v)) msgs.push("`"+n.v+"` has no quotes, so the spreadsheet looks for a cell or function with that name. Text in a formula always goes in straight double quotes: `\""+n.v+"\"`."); });

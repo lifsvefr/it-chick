@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=129">
-<script src="../shared/engine.js?v=129"></script>
-<script src="../shared/formula.js"></script>
-<script src="../shared/formulalab.js"></script>
-<script src="../data/lab-formula.js"></script>
+<link rel="stylesheet" href="../shared/style.css?v=130">
+<script src="../shared/engine.js?v=130"></script>
+<script src="../shared/formula.js?v=2"></script>
+<script src="../shared/formulalab.js?v=2"></script>
+<script src="../data/lab-formula.js?v=2"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -60,6 +60,20 @@ table.grid td.hl2{box-shadow:inset 0 0 0 2px var(--sage)} table.grid td.hl3{box-
 .row.wrapbtns{flex-wrap:wrap}
 .legend{font-size:.85em;color:var(--soft)}
 .legend span{display:inline-block;width:10px;height:10px;border-radius:3px;margin:0 3px -1px 8px}
+/* practice sheet */
+.psheet{overflow-x:auto;border:1.5px solid var(--line);border-radius:12px;background:var(--panel)}
+.psheet table.grid{width:auto;min-width:100%;table-layout:auto}
+.psheet table.grid td{min-width:64px;max-width:150px;height:30px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.psheet table.grid td.sel{outline:2.5px solid var(--lupine);outline-offset:-2px;background:var(--lupineTint, var(--panel2))}
+.psheet table.grid td.fx::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--sage);margin-left:3px;vertical-align:top}
+.pname{font-family:var(--mono);font-weight:700;font-size:14px;min-width:3.2em;text-align:center;background:var(--panel2);border-radius:8px;padding:9px 4px;color:var(--ink)}
+.pbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;margin-top:10px}
+.pbar input{width:100%;font-family:var(--mono);font-size:16px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.pbar input:focus{border-color:var(--lupine);outline:none}
+.pinfo{font-size:.92em;min-height:1.4em;margin:6px 0 0;color:var(--soft)}
+.pinfo.err{color:var(--bad)}
+.ptools{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ptools select{font:inherit;padding:7px 8px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -84,6 +98,7 @@ function home(){
     '<li>Any formula that gives the right results everywhere counts as correct, not just one “official” answer.</li>'+
     '<li>When it’s not right yet, you’ll get the reason: which cell, what it gave, and what usually causes that.</li></ul></div>'+
     '<p class="small muted">Formulas work the same way in Excel, Google Sheets and LibreOffice Calc for nearly everything here (where they differ, the feedback says so), and almost the same in Apple Numbers. If your app uses semicolons ( ; ) between the parts of a function, the lab accepts those too. '+n+' of '+LIST.length+' solved.</p>'+
+    '<a class="callout" href="#practice" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ Practice sheet</b><span>A blank spreadsheet for trying things out. Type numbers, text and formulas, and everything recalculates, like in a real app. Nothing is checked or graded here.</span></a>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
@@ -210,7 +225,143 @@ document.addEventListener("click", function(e){
     return;
   }
 });
-function route(){ var id = location.hash.slice(1); if (id && BY[id]) challenge(id); else { cur = null; home(); } }
+
+/* ---------- the practice sheet: a blank grid that recalculates ---------- */
+var P = null; // {sel, editing}
+var EXAMPLE = {cols:5, rows:12, cells:{A1:"Name",B1:"Team",C1:"Score",D1:"Date",A2:"Amara",B2:"Red",C2:"78",D2:"2026-03-02",A3:"Kenji",B3:"Blue",C3:"85",D3:"2026-03-02",A4:"Sione",B4:"Red",C4:"62",D4:"2026-03-03",A5:"Lea",B5:"Blue",C5:"91",D5:"2026-03-04",A6:"Ravi",B6:"Red",C6:"70",D6:"2026-03-05",A7:"Mei",B7:"Blue",C7:"88",D7:"2026-03-05",A9:"Average",C9:"=AVERAGE(C2:C7)"}, fmt:{}};
+function pstore(){ var st = store(); if (!st.practice || !st.practice.cells) st.practice = {cols:6, rows:12, cells:{}, fmt:{}}; st.practice.fmt = st.practice.fmt || {}; return st.practice; }
+function readRaw(raw){
+  var t = String(raw == null ? "" : raw).trim();
+  if (t === "") return null;
+  if (t[0] === "=" && t.length > 1) return {f:t};
+  var u = t.toUpperCase(); if (u === "TRUE" || u === "FALSE") return {v:u === "TRUE"};
+  var n = t.replace(/[\s  ]/g, "").replace(/^[$€£¥]/, ""), pct = /%$/.test(n); if (pct) n = n.slice(0, -1);
+  if (/^[-+]?(\d{1,3}(,\d{3})+|\d+)?(\.\d+)?$/.test(n) && /\d/.test(n)) { var x = Number(n.replace(/,/g, "")); return {v:pct ? x/100 : x, auto:pct ? "pct" : null}; }
+  var d = FX.isoToSerial(t); if (d !== null) return {v:d, auto:"date"};
+  return {v:t};
+}
+function pcompute(ps){
+  var cells = {}, autos = {};
+  Object.keys(ps.cells).forEach(function(a){ var c = readRaw(ps.cells[a]); if (!c) return; if (c.auto) autos[a] = c.auto; delete c.auto; cells[a] = c; });
+  var sh = new FX.Sheet(cells), out = {};
+  Object.keys(cells).forEach(function(a){ var p = FX.parseAddr(a); var v = sh.get(p.c, p.r);
+    if (cells[a].f){ try { FX.parse(cells[a].f); } catch (e){ if (e.fx) v = new FX.Err("#SYNTAX", e.message); } }
+    out[a] = v; });
+  return {vals:out, autos:autos, cells:cells};
+}
+function practice(){
+  cur = null; setTitle("Practice sheet");
+  P = {sel:"A1", editing:false};
+  var h = '<div class="stack"><a class="small" href="#">← All challenges</a>'+
+    '<div><div class="eyebrow">Formula Lab</div><h1 style="margin-top:4px">Practice sheet</h1>'+
+    '<p class="small muted" style="margin:4px 0 0">Tap a cell, type in the bar below it, then tap <b>Enter</b>. Start with <code>=</code> to write a formula. While you write a formula, tapping another cell adds its address. Your sheet is saved on this device.</p></div>'+
+    '<div class="psheet" id="psheet"></div>'+
+    '<div class="pbar"><span class="pname" id="pname">A1</span><input id="pfx" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a value or =formula" aria-label="Contents of the selected cell"><button class="btn primary" id="penter" type="button">Enter</button></div>'+
+    '<p class="pinfo" id="pinfo" aria-live="polite"></p>'+
+    '<div class="keys" role="group" aria-label="Formula symbols">'+["=","(",")",":",",","$","\"","&","+","-","*","/",">","<"].map(function(k){ return '<button type="button" data-pk="'+esc(k)+'">'+esc(k)+'</button>'; }).join("")+'<button type="button" class="wide" data-pk="⌫" aria-label="Delete one character">⌫</button></div>'+
+    '<div class="ptools"><button class="btn" type="button" id="pdown">Copy down ↓</button><button class="btn" type="button" id="pdel">Empty this cell</button>'+
+    '<label class="small">Show as <select id="pfmt"><option value="">Number</option><option value="money">Money (0.00)</option><option value="pct">Percent</option><option value="date">Date</option></select></label></div>'+
+    '<div class="ptools"><button class="btn" type="button" id="prow">+ Row</button><button class="btn" type="button" id="pcol">+ Column</button><button class="btn" type="button" id="pex">Load example data</button><button class="btn" type="button" id="pclear">Clear the sheet</button><button class="btn" type="button" id="pundo" hidden>↩ Bring it back</button></div>'+
+    '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER and UNIQUE, don’t run here yet; use a real spreadsheet app for those.</p></div>';
+  app.innerHTML = h; window.scrollTo(0, 0);
+  pdraw(); pselect("A1");
+  var fx = document.getElementById("pfx");
+  fx.addEventListener("input", function(){ P.editing = true; });
+  fx.addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); pcommit(1); } else if (e.key === "Escape"){ pselect(P.sel); } });
+}
+function pdraw(){
+  var ps = pstore(), R = pcompute(ps), h = '<table class="grid" aria-label="Practice spreadsheet"><thead><tr><th class="rn"></th>';
+  P.R = R;
+  for (var c = 1; c <= ps.cols; c++) h += '<th scope="col">'+FX.numToCol(c)+'</th>';
+  h += '</tr></thead><tbody>';
+  for (var r = 1; r <= ps.rows; r++){
+    h += '<tr><th class="rn" scope="row">'+r+'</th>';
+    for (c = 1; c <= ps.cols; c++){
+      var a = FX.addr(c, r), v = R.vals[a], cls = [], txt = "";
+      if (v !== undefined){ var fm = ps.fmt[a] || R.autos[a]; txt = FX.display(v, fm); if (FX.isErr(v)) cls.push("err"); else if (typeof v === "number" || typeof v === "boolean") cls.push("num"); if (R.cells[a] && R.cells[a].f) cls.push("fx"); }
+      if (a === P.sel) cls.push("sel");
+      h += '<td data-p="'+a+'" class="'+cls.join(" ")+'" title="'+a+'">'+esc(txt)+'</td>';
+    }
+    h += '</tr>';
+  }
+  document.getElementById("psheet").innerHTML = h + '</tbody></table>';
+}
+function pinfo(){
+  var a = P.sel, v = P.R.vals[a], el = document.getElementById("pinfo"), raw = pstore().cells[a];
+  el.className = "pinfo";
+  if (v !== undefined && FX.isErr(v)){ el.className = "pinfo err"; el.innerHTML = '<b>'+esc(({"#SYNTAX":"The formula can’t be read yet","#CIRC":"Circular reference","#LAB":"Not in this lab","#ARGS":"Wrong number of parts","#ERROR":"Problem"})[v.code] || v.code)+':</b> '+md(String(v.why || "Something in this formula doesn’t work.").replace(/^Circular reference: /, "")); }
+  else if (raw && String(raw).trim()[0] === "=") el.innerHTML = 'Result: <b>'+esc(FX.display(v, pstore().fmt[a] || P.R.autos[a]))+'</b>'+(typeof v === "number" && FX.display(v) !== FX.display(v, pstore().fmt[a] || P.R.autos[a]) ? ' <span class="muted">(stored value '+esc(FX.display(v))+')</span>' : '');
+  else if (typeof v === "string" && /^\s|\s$/.test(v)) el.innerHTML = 'Text with a space at the '+(/^\s/.test(v) ? 'start' : 'end')+'.';
+  else el.innerHTML = v === undefined ? "&nbsp;" : (typeof v === "number" ? "Number" : typeof v === "boolean" ? "TRUE/FALSE value" : "Text") + (P.R.autos[a] === "date" ? " (a date, stored as the number "+esc(FX.display(v))+")" : "") + ".";
+}
+function pselect(a){
+  P.sel = a; P.editing = false;
+  var ps = pstore(), fx = document.getElementById("pfx");
+  fx.value = ps.cells[a] == null ? "" : String(ps.cells[a]);
+  document.getElementById("pname").textContent = a;
+  document.getElementById("pfmt").value = ps.fmt[a] || "";
+  ICA.$$("#psheet td.sel").forEach(function(td){ td.classList.remove("sel"); });
+  var td = document.querySelector('#psheet td[data-p="'+a+'"]'); if (td) td.classList.add("sel");
+  pinfo();
+}
+function psave(){ ICA.save(); }
+function pcommit(move){
+  var ps = pstore(), fx = document.getElementById("pfx"), t = fx.value;
+  if (t.trim() === "") delete ps.cells[P.sel]; else ps.cells[P.sel] = t.replace(/[“”]/g, '"');
+  psave(); pdraw();
+  var p = FX.parseAddr(P.sel), next = P.sel;
+  if (move && p.r < ps.rows) next = FX.addr(p.c, p.r + 1);
+  pselect(next);
+}
+function pinsert(text){
+  var fx = document.getElementById("pfx"), s = fx.selectionStart != null ? fx.selectionStart : fx.value.length, e = fx.selectionEnd != null ? fx.selectionEnd : s;
+  if (text === "⌫"){ if (s === e && s > 0) s--; fx.value = fx.value.slice(0, s) + fx.value.slice(e); fx.setSelectionRange(s, s); }
+  else { fx.value = fx.value.slice(0, s) + text + fx.value.slice(e); var q = s + text.length; fx.setSelectionRange(q, q); }
+  P.editing = true;
+}
+var clearArm = 0;
+document.addEventListener("click", function(e){
+  if (!P || !document.getElementById("psheet")) return;
+  var t, ps = pstore(), fx = document.getElementById("pfx");
+  if ((t = e.target.closest("td[data-p]"))){
+    var a = t.getAttribute("data-p");
+    if (P.editing && fx.value.trim()[0] === "=" && a !== P.sel){ pinsert(a); fx.focus({preventScroll:true}); return; }
+    if (P.editing) pcommit(0);
+    pselect(a); return;
+  }
+  if ((t = e.target.closest("[data-pk]"))){ var k = t.getAttribute("data-pk"); if (k !== "⌫" && k !== "=" && !fx.value) pinsert("="); pinsert(k); return; }
+  var id = e.target.id;
+  if (id === "penter"){ pcommit(1); return; }
+  if (id === "pdel"){ fx.value = ""; pcommit(0); return; }
+  if (id === "pdown"){
+    var p = FX.parseAddr(P.sel), raw = ps.cells[P.sel];
+    if (!raw){ document.getElementById("pinfo").textContent = "This cell is empty, so there’s nothing to copy."; return; }
+    if (p.r >= ps.rows) ps.rows++;
+    var to = FX.addr(p.c, p.r + 1), val = String(raw);
+    if (val.trim()[0] === "="){ try { val = FX.print(FX.shift(FX.parse(val).ast, 1, 0)); } catch (er){} }
+    ps.cells[to] = val; if (ps.fmt[P.sel]) ps.fmt[to] = ps.fmt[P.sel]; else delete ps.fmt[to];
+    psave(); pdraw(); pselect(to);
+    document.getElementById("pinfo").innerHTML = 'Copied to '+to+(val[0] === "=" ? ' as <code>'+esc(val)+'</code>. The cell addresses moved down one row; a <code>$</code> stops that.' : '.');
+    return;
+  }
+  if (id === "prow"){ if (ps.rows < 60){ ps.rows++; psave(); pdraw(); pselect(P.sel); } return; }
+  if (id === "pcol"){ if (ps.cols < 26){ ps.cols++; psave(); pdraw(); pselect(P.sel); } return; }
+  if (id === "pex" || id === "pclear"){
+    var hasData = Object.keys(ps.cells).length > 0;
+    if (hasData && clearArm !== id){ clearArm = id; e.target.textContent = id === "pex" ? "Tap again: this replaces your sheet" : "Tap again to clear"; return; }
+    clearArm = 0;
+    var st = store(); st.practicePrev = JSON.parse(JSON.stringify(ps));
+    st.practice = id === "pex" ? JSON.parse(JSON.stringify(EXAMPLE)) : {cols:6, rows:12, cells:{}, fmt:{}};
+    psave(); practice(); if (hasData) document.getElementById("pundo").hidden = false; return;
+  }
+  if (id === "pundo"){ var s2 = store(); if (s2.practicePrev){ s2.practice = s2.practicePrev; delete s2.practicePrev; psave(); practice(); } return; }
+});
+document.addEventListener("change", function(e){
+  if (!P || e.target.id !== "pfmt") return;
+  var ps = pstore(); if (e.target.value) ps.fmt[P.sel] = e.target.value; else delete ps.fmt[P.sel];
+  psave(); pdraw(); pselect(P.sel);
+});
+function route(){ var id = location.hash.slice(1); P = null; if (id === "practice") practice(); else if (id && BY[id]) challenge(id); else { cur = null; home(); } }
 window.addEventListener("hashchange", route);
 route();
 })();

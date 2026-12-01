@@ -69,7 +69,7 @@ function tokenize(src, opts){
     if (m){
       i += m[0].length;
       var w = m[0], up = w.toUpperCase();
-      if (up === "TRUE" || up === "FALSE"){ if (s[i] === "("){ i++; var j = i; while (s[j] === " ") j++; if (s[j] === ")"){ i = j+1; } else throw syntax(up+"() takes nothing inside its brackets.", st); } push("bool", up === "TRUE", st); continue; }
+      if (up === "TRUE" || up === "FALSE"){ if (s[i] === "("){ i++; var j = i; while (s[j] === " ") j++; if (s[j] === ")"){ i = j+1; } else throw syntax(up+"() takes nothing inside its parentheses.", st); } push("bool", up === "TRUE", st); continue; }
       var k = i; while (s[k] === " ") k++;
       if (s[k] === "("){ i = k+1; push("fn", up, st); continue; }
       push("name", w, st); continue;
@@ -96,7 +96,7 @@ function tokenize(src, opts){
     if (ch === "≥" || ch === "≤" || ch === "≠") throw syntax("Spreadsheets don’t understand "+ch+". Type it as two characters: "+(ch === "≥" ? ">=" : ch === "≤" ? "<=" : "<>")+".", st);
     if (ch === "÷") throw syntax("To divide, use / (a slash), not ÷.", st);
     if (ch === "−" || ch === "–" || ch === "—") throw syntax("This minus sign is a dash character (– or −). Type the plain hyphen-minus key (-).", st);
-    if (ch === "[" || ch === "]" || ch === "{" || ch === "}") throw syntax("Formulas group things with round brackets ( ), not [ ] or { }.", st);
+    if (ch === "[" || ch === "]" || ch === "{" || ch === "}") throw syntax("Formulas group things with parentheses ( ), not square brackets [ ] or curly braces { }.", st);
     if (ch === "!") throw syntax("This lab works on one sheet, so you don’t need sheet names with ! here.", st);
     throw syntax("The character “"+ch+"” doesn’t belong in a formula.", st);
   }
@@ -126,7 +126,7 @@ function parse(src, opts){
   function un(){ if (isOp(peek(), ["-","+"])){ var o = next().v; return {k:"un", op:o, x:un()}; } return prim(); }
   function prim(){
     var t = next();
-    if (!t) throw syntax("The formula ends too soon. Something is missing at the end (a value, a cell, or a closing bracket).", body.length);
+    if (!t) throw syntax("The formula ends too soon. Something is missing at the end (a value, a cell, or a closing parenthesis ).", body.length);
     if (t.type === "num") return {k:"num", v:t.v};
     if (t.type === "str") return {k:"str", v:t.v};
     if (t.type === "bool") return {k:"bool", v:t.v};
@@ -134,7 +134,7 @@ function parse(src, opts){
     if (t.type === "ref"){ var r = t.v[0]; return {k:"ref", c:r.c, r:r.r, ac:r.ac, ar:r.ar, pos:t.pos, end:t.end}; }
     if (t.type === "range"){ return {k:"range", a:t.v[0], b:t.v[1], pos:t.pos, end:t.end}; }
     if (t.type === "name") return {k:"name", v:t.v, pos:t.pos};
-    if (t.type === "("){ var x = cmp(); var c = next(); if (!c || c.type !== ")") throw syntax(c ? "Something unexpected after a bracketed part: check for a missing operator like + or *." : "A bracket ( is opened but never closed. Add ).", c ? c.pos : body.length); return {k:"paren", x:x}; }
+    if (t.type === "("){ var x = cmp(); var c = next(); if (!c || c.type !== ")") throw syntax(c ? "Something unexpected after a part in parentheses: check for a missing operator like + or *." : "A parenthesis ( is opened but never closed. Add ).", c ? c.pos : body.length); return {k:"paren", x:x}; }
     if (t.type === "fn"){
       var args = [];
       if (peek() && peek().type === ")"){ next(); return {k:"fn", name:t.v, args:args, pos:t.pos}; }
@@ -154,8 +154,8 @@ function parse(src, opts){
       }
       return {k:"fn", name:t.v, args:args, pos:t.pos};
     }
-    if (t.type === ")") throw syntax("There’s a closing bracket ) with no matching opening (. Remove it, or add the ( where it belongs.", t.pos);
-    if (t.type === "sep") throw syntax("A "+sep+" is out of place. Separators only go between the parts inside a function’s brackets.", t.pos);
+    if (t.type === ")") throw syntax("There’s a closing parenthesis ) with no matching opening (. Remove it, or add the ( where it belongs.", t.pos);
+    if (t.type === "sep") throw syntax("A "+sep+" is out of place. Separators only go between the parts inside a function’s parentheses.", t.pos);
     if (t.type === "op" && /^[<>]=?$|^<>$/.test(t.v) && p > 1 && toks[p-2] && toks[p-2].type === "sep") throw syntax("A condition like "+t.v+"100 must be written as text in quotes inside the function: \""+t.v+"100\". To compare with a cell, join it with &: \""+t.v+"\"&E2.", t.pos);
     if (t.type === "op" && t.v === "=" && toks[p-2] && toks[p-2].type === "op" && /[<>]/.test(toks[p-2].v)) throw syntax("Write “greater than or equal to” as >= and “less than or equal to” as <= (the = goes second).", t.pos);
     if (t.type === "op" && t.v === ">" && toks[p-2] && toks[p-2].type === "op" && toks[p-2].v === "=") throw syntax("Write “greater than or equal to” as >= (the = goes second, not =>).", t.pos);
@@ -165,8 +165,8 @@ function parse(src, opts){
   var ast = cmp();
   if (p < toks.length){
     var t = toks[p];
-    if (t.type === ")") throw syntax("There’s an extra closing bracket ). Count your brackets: every ( needs one ).", t.pos);
-    if (t.type === "sep") throw syntax("A "+sep+" is outside any function’s brackets. Is a bracket closed too early?", t.pos);
+    if (t.type === ")") throw syntax("There’s an extra closing parenthesis ). Count them: every ( needs one ).", t.pos);
+    if (t.type === "sep") throw syntax("A "+sep+" is outside any function’s parentheses. Is a ) closed too early?", t.pos);
     throw syntax("Two values are next to each other with nothing joining them. Is an operator (+ - * / &) missing?", t.pos);
   }
   return {ast:ast, hasEq:hasEq, sep:sep};
@@ -348,8 +348,8 @@ function evaluate(n, sh){
     case "fn": {
       var f = FUNCS[n.name];
       if (!f) return E("#NAME?", unknownFnWhy(n.name));
-      if (n.args.length < f.min) return E("#ARGS", (f.argsWhy || n.name+" needs at least "+f.min+" part"+(f.min>1?"s":"")+" inside its brackets") + " ("+f.sig+").");
-      if (f.max !== undefined && n.args.length > f.max) return E("#ARGS", n.name+" takes at most "+f.max+" part"+(f.max>1?"s":"")+" ("+f.sig+"). Check your separators and brackets.");
+      if (n.args.length < f.min) return E("#ARGS", (f.argsWhy || n.name+" needs at least "+f.min+" part"+(f.min>1?"s":"")+" inside its parentheses") + " ("+f.sig+").");
+      if (f.max !== undefined && n.args.length > f.max) return E("#ARGS", n.name+" takes at most "+f.max+" part"+(f.max>1?"s":"")+" ("+f.sig+"). Check your separators and parentheses.");
       if (f.lazy) return f.fn(n.args, sh);
       var args = n.args.map(function(a){ return evalR(a, sh); });
       return f.fn(args, sh, n);
@@ -386,11 +386,11 @@ function binop(op, a, b){
 }
 function nameWhy(w){
   var known = Object.keys(FUNCS), up = w.toUpperCase(), near = nearest(up, known);
-  if (FUNCS[up]) return "“"+w+"” is a function name, but there are no brackets after it. Functions always need brackets: "+up+"( ).";
+  if (FUNCS[up]) return "“"+w+"” is a function name, but there are no parentheses after it. Functions always need parentheses: "+up+"( ).";
   if (/^(\$?[A-Za-z]{1,3}\$?\d+|\d+)[xX](\$?[A-Za-z]{1,3}\$?\d+|\d+)$/.test(w)) return "To multiply, use * (an asterisk), not the letter x. For example: B2*C2.";
   if (/^[A-Za-z]{1,3}\d+[A-Za-z]/.test(w) || /^[A-Za-z]{4,}\d+$/.test(w)) return "“"+w+"” isn’t a cell address. Cell addresses are a column letter (up to 3 letters) then a row number, like B7.";
   if (/^[A-Za-z]{1,2}$/.test(w)) return "“"+w+"” looks like a column letter, but on its own it isn’t a cell: a cell address needs a row number too, like "+up+"2. (If you’re telling VLOOKUP which column to bring back, give a number counted from the table’s first column: 1, 2, 3…)";
-  return "“"+w+"” isn’t a cell, a function or a number. If you meant it as text, put it in straight double quotes: \""+w+"\"."+(near ? " If you meant the function "+near+", add brackets: "+near+"( )." : "");
+  return "“"+w+"” isn’t a cell, a function or a number. If you meant it as text, put it in straight double quotes: \""+w+"\"."+(near ? " If you meant the function "+near+", add parentheses: "+near+"( )." : "");
 }
 function unknownFnWhy(name){
   var near = nearest(name, Object.keys(FUNCS));
@@ -619,9 +619,140 @@ def("DATEDIF", "DATEDIF(start_date, end_date, unit)", 3, 3, function(a){
   return E("#NUM!", "DATEDIF’s unit must be one of \"D\", \"M\", \"Y\", \"MD\", \"YM\" or \"YD\".");
 });
 
+/* ---------- more functions (Dec 2026): text, dates, simple maths and the statistics the Data Literacy units use ---------- */
+function numArg(v){ var x = toNum(oneVal(v)); return x; }
+function txtArg(v){ return toText(oneVal(v)); }
+function num1(name, sig, f){ def(name, sig, 1, 1, function(a){ var x = numArg(a[0]); return isErr(x) ? x : f(x); }); }
+function pairNums(a, b, name){ // two ranges of the same size; keep rows where both are numbers
+  if (!(a instanceof Range) || !(b instanceof Range)) return E("#VALUE!", name+" needs two ranges of cells.");
+  var x = a.values(), y = b.values(); if (x.length !== y.length) return E("#N/A", name+"’s two ranges must be the same size ("+a.text()+" and "+b.text()+" aren’t).");
+  var X = [], Y = []; for (var i = 0; i < x.length; i++){ if (isErr(x[i])) return x[i]; if (isErr(y[i])) return y[i]; if (typeof x[i] === "number" && typeof y[i] === "number"){ X.push(x[i]); Y.push(y[i]); } }
+  return {x:X, y:Y};
+}
+function mean(xs){ return xs.reduce(function(s, v){ return s + v; }, 0) / xs.length; }
+function sq(xs){ var m = mean(xs); return xs.reduce(function(s, v){ return s + (v - m)*(v - m); }, 0); }
+function sorted(f){ return f.nums.slice().sort(function(p, q){ return p - q; }); }
+function pctInc(s, p){ var h = (s.length - 1) * p, lo = Math.floor(h); return lo + 1 < s.length ? s[lo] + (h - lo) * (s[lo+1] - s[lo]) : s[lo]; }
+function pctExc(s, p){ var h = (s.length + 1) * p; if (h < 1 || h > s.length) return E("#NUM!", "With "+s.length+" numbers, this exclusive percentile is outside the data. Use the .INC version, or more data."); var lo = Math.floor(h); return lo >= s.length ? s[s.length-1] : s[lo-1] + (h - lo) * (s[lo] - s[lo-1]); }
+function dateParts(n){ var d = new Date(Date.UTC(1899, 11, 30) + Math.floor(n)*86400000); return {y:d.getUTCFullYear(), m:d.getUTCMonth()+1, d:d.getUTCDate(), w:d.getUTCDay()}; }
+function erf(x){ var t = 1/(1 + 0.5*Math.abs(x)), y = 1 - t*Math.exp(-x*x - 1.26551223 + t*(1.00002368 + t*(0.37409196 + t*(0.09678418 + t*(-0.18628806 + t*(0.27886807 + t*(-1.13520398 + t*(1.48851587 + t*(-0.82215223 + t*0.17087277))))))))); return x >= 0 ? y : -y; }
+function phi(z){ return 0.5 * (1 + erf(z / Math.SQRT2)); }
+function phiInv(p){ // Acklam's rational approximation, then one Newton step
+  var a = [-39.69683028665376,220.9460984245205,-275.9285104469687,138.357751867269,-30.66479806614716,2.506628277459239], b = [-54.47609879822406,161.5858368580409,-155.6989798598866,66.80131188771972,-13.28068155288572], c = [-0.007784894002430293,-0.3223964580411365,-2.400758277161838,-2.549732539343734,4.374664141464968,2.938163982698783], d = [0.007784695709041462,0.3224671290700398,2.445134137142996,3.754408661907416];
+  var q, r, x; if (p < 0.02425){ q = Math.sqrt(-2*Math.log(p)); x = (((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+  else if (p > 1 - 0.02425){ q = Math.sqrt(-2*Math.log(1-p)); x = -(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) / ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1); }
+  else { q = p - 0.5; r = q*q; x = (((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q / (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1); }
+  var e = phi(x) - p, u = e * Math.sqrt(2*Math.PI) * Math.exp(x*x/2); return x - u/(1 + x*u/2);
+}
+function lgamma(x){ var g = [76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,0.1208650973866179e-2,-0.5395239384953e-5], y = x, t = x + 5.5; t -= (x + 0.5)*Math.log(t); var s = 1.000000000190015; for (var j = 0; j < 6; j++) s += g[j] / ++y; return -t + Math.log(2.5066282746310005*s/x); }
+function betacf(a, b, x){ var qab = a+b, qap = a+1, qam = a-1, c = 1, d = 1 - qab*x/qap; if (Math.abs(d) < 1e-30) d = 1e-30; d = 1/d; var h = d; for (var m = 1; m <= 300; m++){ var m2 = 2*m, aa = m*(b-m)*x/((qam+m2)*(a+m2)); d = 1 + aa*d; if (Math.abs(d) < 1e-30) d = 1e-30; c = 1 + aa/c; if (Math.abs(c) < 1e-30) c = 1e-30; d = 1/d; h *= d*c; aa = -(a+m)*(qab+m)*x/((a+m2)*(qap+m2)); d = 1 + aa*d; if (Math.abs(d) < 1e-30) d = 1e-30; c = 1 + aa/c; if (Math.abs(c) < 1e-30) c = 1e-30; d = 1/d; var del = d*c; h *= del; if (Math.abs(del - 1) < 3e-14) break; } return h; }
+function ibeta(x, a, b){ if (x <= 0) return 0; if (x >= 1) return 1; var bt = Math.exp(lgamma(a+b) - lgamma(a) - lgamma(b) + a*Math.log(x) + b*Math.log(1-x)); return x < (a+1)/(a+b+2) ? bt*betacf(a, b, x)/a : 1 - bt*betacf(b, a, 1-x)/b; }
+function tcdf(t, df){ var x = df/(df + t*t), p = 0.5*ibeta(x, df/2, 0.5); return t >= 0 ? 1 - p : p; }
+function tinv(p, df){ var lo = -1e3, hi = 1e3; for (var i = 0; i < 200; i++){ var mid = (lo + hi)/2; if (tcdf(mid, df) < p) lo = mid; else hi = mid; } return (lo + hi)/2; }
+function gammp(a, x){ if (x <= 0) return 0; var gln = lgamma(a); if (x < a + 1){ var ap = a, sum = 1/a, del = sum; for (var n = 0; n < 500; n++){ ap++; del *= x/ap; sum += del; if (Math.abs(del) < Math.abs(sum)*3e-15) break; } return sum*Math.exp(-x + a*Math.log(x) - gln); } var b = x + 1 - a, c = 1/1e-30, d = 1/b, h = d; for (var i = 1; i < 500; i++){ var an = -i*(i - a); b += 2; d = an*d + b; if (Math.abs(d) < 1e-30) d = 1e-30; c = b + an/c; if (Math.abs(c) < 1e-30) c = 1e-30; d = 1/d; var dl = d*c; h *= dl; if (Math.abs(dl - 1) < 3e-15) break; } return 1 - Math.exp(-x + a*Math.log(x) - gln)*h; }
+function chiRight(x, df){ return 1 - gammp(df/2, x/2); }
+function combin(n, k){ if (k < 0 || k > n) return 0; k = Math.min(k, n - k); var r = 1; for (var i = 1; i <= k; i++) r = r*(n - k + i)/i; return Math.round(r); }
+function boolArg(v){ var b = toBool(oneVal(v)); return b; }
+function need(cond, why){ return cond ? null : E("#NUM!", why); }
+
+num1("SQRT", "SQRT(number)", function(x){ return x < 0 ? E("#NUM!", "SQRT can’t take the square root of a negative number.") : Math.sqrt(x); });
+def("POWER", "POWER(number, power)", 2, 2, function(a){ var x = numArg(a[0]), y = numArg(a[1]); if (isErr(x)) return x; if (isErr(y)) return y; return Math.pow(x, y); });
+num1("INT", "INT(number)", Math.floor);
+num1("TRUNC", "TRUNC(number)", function(x){ return x < 0 ? Math.ceil(x) : Math.floor(x); });
+num1("EXP", "EXP(number)", Math.exp);
+num1("LN", "LN(number)", function(x){ return x <= 0 ? E("#NUM!", "LN needs a number above 0.") : Math.log(x); });
+def("MOD", "MOD(number, divisor)", 2, 2, function(a){ var x = numArg(a[0]), y = numArg(a[1]); if (isErr(x)) return x; if (isErr(y)) return y; if (y === 0) return E("#DIV/0!", "MOD can’t divide by 0."); return x - y*Math.floor(x/y); });
+def("PI", "PI()", 0, 0, function(){ return Math.PI; });
+def("RAND", "RAND()", 0, 0, function(){ return Math.random(); });
+def("RANDBETWEEN", "RANDBETWEEN(bottom, top)", 2, 2, function(a){ var lo = numArg(a[0]), hi = numArg(a[1]); if (isErr(lo)) return lo; if (isErr(hi)) return hi; lo = Math.ceil(lo); hi = Math.floor(hi); if (lo > hi) return E("#NUM!", "RANDBETWEEN needs the smaller number first."); return lo + Math.floor(Math.random()*(hi - lo + 1)); });
+def("COMBIN", "COMBIN(number, number_chosen)", 2, 2, function(a){ var n = numArg(a[0]), k = numArg(a[1]); if (isErr(n)) return n; if (isErr(k)) return k; n = Math.floor(n); k = Math.floor(k); return need(n >= 0 && k >= 0 && k <= n, "COMBIN needs 0 ≤ number_chosen ≤ number.") || combin(n, k); });
+
+def("CHAR", "CHAR(number)", 1, 1, function(a){ var n = numArg(a[0]); if (isErr(n)) return n; n = Math.floor(n); return need(n >= 1 && n <= 255, "CHAR takes a number from 1 to 255.") || String.fromCharCode(n === 160 ? 160 : n); });
+def("UNICHAR", "UNICHAR(number)", 1, 1, function(a){ var n = numArg(a[0]); if (isErr(n)) return n; n = Math.floor(n); return need(n >= 1 && n <= 0x10FFFF, "UNICHAR takes a character number from 1 up.") || String.fromCodePoint(n); });
+def("CODE", "CODE(text)", 1, 1, function(a){ var t = txtArg(a[0]); if (isErr(t)) return t; return t ? t.charCodeAt(0) : E("#VALUE!", "CODE needs at least one character."); });
+def("UNICODE", "UNICODE(text)", 1, 1, function(a){ var t = txtArg(a[0]); if (isErr(t)) return t; return t ? t.codePointAt(0) : E("#VALUE!", "UNICODE needs at least one character."); });
+def("EXACT", "EXACT(text1, text2)", 2, 2, function(a){ var x = txtArg(a[0]), y = txtArg(a[1]); if (isErr(x)) return x; if (isErr(y)) return y; return x === y; });
+def("CLEAN", "CLEAN(text)", 1, 1, function(a){ var t = txtArg(a[0]); return isErr(t) ? t : t.replace(/[\x00-\x1f]/g, ""); });
+def("PROPER", "PROPER(text)", 1, 1, function(a){ var t = txtArg(a[0]); return isErr(t) ? t : t.toLowerCase().replace(/(^|[^A-Za-zÀ-ÿ])([a-zà-ÿ])/g, function(m, p, c){ return p + c.toUpperCase(); }); });
+def("SUBSTITUTE", "SUBSTITUTE(text, old_text, new_text, [instance_num])", 3, 4, function(a){ var t = txtArg(a[0]), o = txtArg(a[1]), n = txtArg(a[2]); if (isErr(t)) return t; if (isErr(o)) return o; if (isErr(n)) return n; if (!o) return t; if (a.length < 4) return t.split(o).join(n); var k = numArg(a[3]); if (isErr(k)) return k; var i = -1; for (var j = 0; j < k; j++){ i = t.indexOf(o, i + 1); if (i < 0) return t; } return t.slice(0, i) + n + t.slice(i + o.length); });
+def("MID", "MID(text, start_num, num_chars)", 3, 3, function(a){ var t = txtArg(a[0]), s = numArg(a[1]), n = numArg(a[2]); if (isErr(t)) return t; if (isErr(s)) return s; if (isErr(n)) return n; if (s < 1 || n < 0) return E("#VALUE!", "MID starts at character 1 or later, and takes 0 or more characters."); return t.substr(Math.floor(s) - 1, Math.floor(n)); });
+function findFn(name, ci){ def(name, name+"(find_text, within_text, [start_num])", 2, 3, function(a){ var f = txtArg(a[0]), t = txtArg(a[1]), s = a.length > 2 ? numArg(a[2]) : 1; if (isErr(f)) return f; if (isErr(t)) return t; if (isErr(s)) return s; var i = ci ? t.toLowerCase().indexOf(f.toLowerCase(), s - 1) : t.indexOf(f, s - 1); return i < 0 ? E("#VALUE!", name+" didn’t find “"+f+"” in “"+t+"”.") : i + 1; }); }
+findFn("FIND", false); findFn("SEARCH", true);
+def("VALUE", "VALUE(text)", 1, 1, function(a){ var v = oneVal(a[0]); if (typeof v === "number") return v; var t = toText(v); if (isErr(t)) return t; var s = t.trim().replace(/,/g, ""), m = /^([-+]?\d*\.?\d+(?:e[-+]?\d+)?)(%?)$/i.exec(s); if (m) return Number(m[1]) / (m[2] ? 100 : 1); var d = FX.isoToSerial(s); if (d !== null) return d; return E("#VALUE!", "VALUE couldn’t read “"+t+"” as a number."); });
+
+def("ISNUMBER", "ISNUMBER(value)", 1, 1, function(a){ return typeof oneVal(a[0]) === "number"; });
+def("ISTEXT", "ISTEXT(value)", 1, 1, function(a){ return typeof oneVal(a[0]) === "string"; });
+def("ISBLANK", "ISBLANK(value)", 1, 1, function(a){ return isBlank(oneVal(a[0])); });
+def("ISERROR", "ISERROR(value)", 1, 1, function(a){ return isErr(oneVal(a[0])); });
+
+num1("YEAR", "YEAR(date)", function(n){ return dateParts(n).y; });
+num1("MONTH", "MONTH(date)", function(n){ return dateParts(n).m; });
+num1("DAY", "DAY(date)", function(n){ return dateParts(n).d; });
+num1("WEEKDAY", "WEEKDAY(date)", function(n){ return dateParts(n).w + 1; });
+def("DATE", "DATE(year, month, day)", 3, 3, function(a){ var y = numArg(a[0]), m = numArg(a[1]), d = numArg(a[2]); if (isErr(y)) return y; if (isErr(m)) return m; if (isErr(d)) return d; if (y < 1900) return E("#NUM!", "This lab’s DATE works from the year 1900 on."); return Math.round((Date.UTC(Math.floor(y), Math.floor(m) - 1, Math.floor(d)) - Date.UTC(1899, 11, 30))/86400000); });
+def("TODAY", "TODAY()", 0, 0, function(){ var n = new Date(); return Math.round((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.UTC(1899, 11, 30))/86400000); });
+
+def("SUMPRODUCT", "SUMPRODUCT(array1, [array2], …)", 1, 30, function(a){ var n = null, out = 0; for (var i = 0; i < a.length; i++){ if (!(a[i] instanceof Range)) return E("#VALUE!", "SUMPRODUCT takes ranges of cells."); var v = a[i].values(); if (n === null) n = v.length; else if (v.length !== n) return E("#VALUE!", "SUMPRODUCT’s ranges must be the same size."); }
+  for (var k = 0; k < n; k++){ var p = 1; for (i = 0; i < a.length; i++){ var x = a[i].values()[k]; if (isErr(x)) return x; p *= typeof x === "number" ? x : 0; } out += p; } return out; });
+def("MODE", "MODE(number1, [number2], …)", 1, 255, function(a){ var f = flat(a); if (f.err) return f.err; var cnt = {}, best = null, bc = 1; f.nums.forEach(function(x){ cnt[x] = (cnt[x] || 0) + 1; if (cnt[x] > bc){ bc = cnt[x]; best = x; } }); return best === null ? E("#N/A", "MODE found no number that appears more than once.") : best; });
+FUNCS["MODE.SNGL"] = FUNCS.MODE;
+function varFn(name, pop, root){ def(name, name+"(number1, [number2], …)", 1, 255, function(a){ var f = flat(a); if (f.err) return f.err; var n = f.nums.length; if (n < (pop ? 1 : 2)) return E("#DIV/0!", name+" needs at least "+(pop ? "one number" : "two numbers")+"."); var v = sq(f.nums)/(pop ? n : n - 1); return root ? Math.sqrt(v) : v; }); }
+varFn("STDEV", false, true); varFn("STDEV.S", false, true); varFn("STDEV.P", true, true); varFn("STDEVP", true, true);
+varFn("VAR", false, false); varFn("VAR.S", false, false); varFn("VAR.P", true, false); varFn("VARP", true, false);
+function pctFn(name, exc, quart){ def(name, name+"(array, "+(quart ? "quart" : "k")+")", 2, 2, function(a){ var f = flat([a[0]]); if (f.err) return f.err; if (!f.nums.length) return E("#NUM!", name+" found no numbers."); var k = numArg(a[1]); if (isErr(k)) return k; if (quart){ k = Math.floor(k); if (k < (exc ? 1 : 0) || k > (exc ? 3 : 4)) return E("#NUM!", name+"’s quart must be "+(exc ? "1, 2 or 3" : "0 to 4")+"."); k = k/4; } else if (k < 0 || k > 1) return E("#NUM!", name+"’s k must be between 0 and 1."); var s = sorted(f); return exc ? pctExc(s, k) : pctInc(s, k); }); }
+pctFn("PERCENTILE", false, false); pctFn("PERCENTILE.INC", false, false); pctFn("PERCENTILE.EXC", true, false);
+pctFn("QUARTILE", false, true); pctFn("QUARTILE.INC", false, true); pctFn("QUARTILE.EXC", true, true);
+function corr(p){ var mx = mean(p.x), my = mean(p.y), sxy = 0, sxx = 0, syy = 0; for (var i = 0; i < p.x.length; i++){ sxy += (p.x[i]-mx)*(p.y[i]-my); sxx += (p.x[i]-mx)*(p.x[i]-mx); syy += (p.y[i]-my)*(p.y[i]-my); } return {mx:mx, my:my, sxy:sxy, sxx:sxx, syy:syy}; }
+function pairFn(name, sig, f){ def(name, sig, 2, 2, function(a){ var p = pairNums(a[0], a[1], name); if (isErr(p)) return p; if (p.x.length < 2) return E("#DIV/0!", name+" needs at least two pairs of numbers."); var s = corr(p); if (s.sxx === 0) return E("#DIV/0!", name+" can’t work when every x value is the same."); return f(s); }); }
+pairFn("CORREL", "CORREL(array1, array2)", function(s){ return s.syy === 0 ? E("#DIV/0!", "CORREL can’t work when every y value is the same.") : s.sxy/Math.sqrt(s.sxx*s.syy); });
+FUNCS.PEARSON = FUNCS.CORREL;
+pairFn("RSQ", "RSQ(known_ys, known_xs)", function(s){ return s.sxy*s.sxy/(s.sxx*s.syy); });
+// SLOPE, INTERCEPT, RSQ take the y values first
+function swapFn(name, sig, f){ def(name, sig, 2, 2, function(a){ var p = pairNums(a[1], a[0], name); if (isErr(p)) return p; if (p.x.length < 2) return E("#DIV/0!", name+" needs at least two pairs of numbers."); var s = corr(p); if (s.sxx === 0) return E("#DIV/0!", name+" can’t work when every x value is the same."); return f(s); }); }
+swapFn("SLOPE", "SLOPE(known_ys, known_xs)", function(s){ return s.sxy/s.sxx; });
+swapFn("INTERCEPT", "INTERCEPT(known_ys, known_xs)", function(s){ return s.my - s.sxy/s.sxx*s.mx; });
+swapFn("RSQ", "RSQ(known_ys, known_xs)", function(s){ return s.syy === 0 ? E("#DIV/0!", "RSQ can’t work when every y value is the same.") : s.sxy*s.sxy/(s.sxx*s.syy); });
+def("FORECAST", "FORECAST(x, known_ys, known_xs)", 3, 3, function(a){ var x = numArg(a[0]); if (isErr(x)) return x; var p = pairNums(a[2], a[1], "FORECAST"); if (isErr(p)) return p; var s = corr(p); if (s.sxx === 0) return E("#DIV/0!", "FORECAST can’t work when every x value is the same."); var b = s.sxy/s.sxx; return s.my - b*s.mx + b*x; });
+FUNCS["FORECAST.LINEAR"] = FUNCS.FORECAST;
+def("STANDARDIZE", "STANDARDIZE(x, mean, standard_dev)", 3, 3, function(a){ var x = numArg(a[0]), m = numArg(a[1]), s = numArg(a[2]); if (isErr(x)) return x; if (isErr(m)) return m; if (isErr(s)) return s; return s <= 0 ? E("#NUM!", "The standard deviation must be above 0.") : (x - m)/s; });
+function normDist(name, n){ def(name, name+"(x, mean, standard_dev, cumulative)", n, n, function(a){ var x = numArg(a[0]), m = numArg(a[1]), s = numArg(a[2]), c = boolArg(a[3]); if (isErr(x)) return x; if (isErr(m)) return m; if (isErr(s)) return s; if (isErr(c)) return c; if (s <= 0) return E("#NUM!", "The standard deviation must be above 0."); var z = (x - m)/s; return c ? phi(z) : Math.exp(-z*z/2)/(s*Math.sqrt(2*Math.PI)); }); }
+normDist("NORM.DIST", 4); normDist("NORMDIST", 4);
+function normInv(name){ def(name, name+"(probability, mean, standard_dev)", 3, 3, function(a){ var p = numArg(a[0]), m = numArg(a[1]), s = numArg(a[2]); if (isErr(p)) return p; if (isErr(m)) return m; if (isErr(s)) return s; if (p <= 0 || p >= 1) return E("#NUM!", "The probability must be between 0 and 1."); if (s <= 0) return E("#NUM!", "The standard deviation must be above 0."); return m + s*phiInv(p); }); }
+normInv("NORM.INV"); normInv("NORMINV");
+def("NORM.S.DIST", "NORM.S.DIST(z, cumulative)", 2, 2, function(a){ var z = numArg(a[0]), c = boolArg(a[1]); if (isErr(z)) return z; if (isErr(c)) return c; return c ? phi(z) : Math.exp(-z*z/2)/Math.sqrt(2*Math.PI); });
+def("NORM.S.INV", "NORM.S.INV(probability)", 1, 1, function(a){ var p = numArg(a[0]); if (isErr(p)) return p; return p <= 0 || p >= 1 ? E("#NUM!", "The probability must be between 0 and 1.") : phiInv(p); });
+function binom(name){ def(name, name+"(number_s, trials, probability_s, cumulative)", 4, 4, function(a){ var k = numArg(a[0]), n = numArg(a[1]), p = numArg(a[2]), c = boolArg(a[3]); if (isErr(k)) return k; if (isErr(n)) return n; if (isErr(p)) return p; if (isErr(c)) return c; k = Math.floor(k); n = Math.floor(n); if (k < 0 || k > n || p < 0 || p > 1) return E("#NUM!", "Check the parts: 0 ≤ successes ≤ trials, and a probability from 0 to 1."); var f = function(i){ return combin(n, i)*Math.pow(p, i)*Math.pow(1 - p, n - i); }; if (!c) return f(k); var s = 0; for (var i = 0; i <= k; i++) s += f(i); return Math.min(1, s); }); }
+binom("BINOM.DIST"); binom("BINOMDIST");
+def("T.DIST", "T.DIST(x, deg_freedom, cumulative)", 3, 3, function(a){ var x = numArg(a[0]), df = numArg(a[1]), c = boolArg(a[2]); if (isErr(x)) return x; if (isErr(df)) return df; if (isErr(c)) return c; if (df < 1) return E("#NUM!", "Degrees of freedom must be 1 or more."); if (c) return tcdf(x, df); return Math.exp(lgamma((df+1)/2) - lgamma(df/2))/Math.sqrt(df*Math.PI)*Math.pow(1 + x*x/df, -(df+1)/2); });
+def("T.DIST.2T", "T.DIST.2T(x, deg_freedom)", 2, 2, function(a){ var x = numArg(a[0]), df = numArg(a[1]); if (isErr(x)) return x; if (isErr(df)) return df; if (x < 0 || df < 1) return E("#NUM!", "T.DIST.2T needs x ≥ 0 and degrees of freedom of 1 or more."); return 2*(1 - tcdf(x, df)); });
+def("T.INV", "T.INV(probability, deg_freedom)", 2, 2, function(a){ var p = numArg(a[0]), df = numArg(a[1]); if (isErr(p)) return p; if (isErr(df)) return df; if (p <= 0 || p >= 1 || df < 1) return E("#NUM!", "The probability must be between 0 and 1, and degrees of freedom 1 or more."); return tinv(p, df); });
+function tinv2(name){ def(name, name+"(probability, deg_freedom)", 2, 2, function(a){ var p = numArg(a[0]), df = numArg(a[1]); if (isErr(p)) return p; if (isErr(df)) return df; if (p <= 0 || p > 1 || df < 1) return E("#NUM!", "The probability must be between 0 and 1, and degrees of freedom 1 or more."); return tinv(1 - p/2, df); }); }
+tinv2("T.INV.2T"); tinv2("TINV");
+function ttest(name){ def(name, name+"(array1, array2, tails, type)", 4, 4, function(a){ if (!(a[0] instanceof Range) || !(a[1] instanceof Range)) return E("#VALUE!", name+" needs two ranges."); var tails = numArg(a[2]), type = numArg(a[3]); if (isErr(tails)) return tails; if (isErr(type)) return type; tails = Math.floor(tails); type = Math.floor(type); if ((tails !== 1 && tails !== 2) || type < 1 || type > 3) return E("#NUM!", "tails must be 1 or 2, and type 1, 2 or 3.");
+  var t, df;
+  if (type === 1){ var p = pairNums(a[0], a[1], name); if (isErr(p)) return p; var d = p.x.map(function(x, i){ return x - p.y[i]; }); if (d.length < 2) return E("#DIV/0!", name+" needs at least two pairs."); var sd = Math.sqrt(sq(d)/(d.length - 1)); t = mean(d)/(sd/Math.sqrt(d.length)); df = d.length - 1; }
+  else { var A = flat([a[0]]), B = flat([a[1]]); if (A.err) return A.err; if (B.err) return B.err; var x = A.nums, y = B.nums, n1 = x.length, n2 = y.length; if (n1 < 2 || n2 < 2) return E("#DIV/0!", name+" needs at least two numbers in each range."); var v1 = sq(x)/(n1 - 1), v2 = sq(y)/(n2 - 1);
+    if (type === 2){ var sp = ((n1 - 1)*v1 + (n2 - 1)*v2)/(n1 + n2 - 2); t = (mean(x) - mean(y))/Math.sqrt(sp*(1/n1 + 1/n2)); df = n1 + n2 - 2; }
+    else { var q1 = v1/n1, q2 = v2/n2; t = (mean(x) - mean(y))/Math.sqrt(q1 + q2); df = (q1 + q2)*(q1 + q2)/(q1*q1/(n1 - 1) + q2*q2/(n2 - 1)); } }
+  var one = 1 - tcdf(Math.abs(t), df); return tails * one; }); }
+ttest("T.TEST"); ttest("TTEST");
+function chitest(name){ def(name, name+"(actual_range, expected_range)", 2, 2, function(a){ if (!(a[0] instanceof Range) || !(a[1] instanceof Range)) return E("#VALUE!", name+" needs two ranges."); if (a[0].rows() !== a[1].rows() || a[0].cols() !== a[1].cols()) return E("#N/A", name+"’s two ranges must be the same shape."); var o = a[0].values(), e = a[1].values(), x = 0; for (var i = 0; i < o.length; i++){ if (typeof o[i] !== "number" || typeof e[i] !== "number") return E("#VALUE!", name+" needs numbers in every cell."); if (e[i] <= 0) return E("#DIV/0!", "Expected counts must be above 0."); x += (o[i] - e[i])*(o[i] - e[i])/e[i]; } var r = a[0].rows(), c = a[0].cols(), df = r > 1 && c > 1 ? (r - 1)*(c - 1) : Math.max(r, c) - 1; return df < 1 ? E("#N/A", name+" needs more than one cell.") : chiRight(x, df); }); }
+chitest("CHISQ.TEST"); chitest("CHITEST");
+def("CHISQ.DIST.RT", "CHISQ.DIST.RT(x, deg_freedom)", 2, 2, function(a){ var x = numArg(a[0]), df = numArg(a[1]); if (isErr(x)) return x; if (isErr(df)) return df; return x < 0 || df < 1 ? E("#NUM!", "x must be 0 or more, and degrees of freedom 1 or more.") : chiRight(x, Math.floor(df)); });
+function chiinv(name){ def(name, name+"(probability, deg_freedom)", 2, 2, function(a){ var p = numArg(a[0]), df = numArg(a[1]); if (isErr(p)) return p; if (isErr(df)) return df; if (p <= 0 || p > 1 || df < 1) return E("#NUM!", "The probability must be between 0 and 1, and degrees of freedom 1 or more."); df = Math.floor(df); var lo = 0, hi = 1e4; for (var i = 0; i < 200; i++){ var mid = (lo + hi)/2; if (chiRight(mid, df) > p) lo = mid; else hi = mid; } return (lo + hi)/2; }); }
+chiinv("CHISQ.INV.RT"); chiinv("CHIINV");
+function conf(name, useT){ def(name, name+"(alpha, standard_dev, size)", 3, 3, function(a){ var al = numArg(a[0]), s = numArg(a[1]), n = numArg(a[2]); if (isErr(al)) return al; if (isErr(s)) return s; if (isErr(n)) return n; n = Math.floor(n); if (al <= 0 || al >= 1 || s <= 0 || n < (useT ? 2 : 1)) return E("#NUM!", "alpha must be between 0 and 1, the standard deviation above 0, and the size "+(useT ? "2" : "1")+" or more."); return (useT ? tinv(1 - al/2, n - 1) : phiInv(1 - al/2))*s/Math.sqrt(n); }); }
+conf("CONFIDENCE.T", true); conf("CONFIDENCE.NORM", false); conf("CONFIDENCE", false);
+def("MAXIFS", "MAXIFS(max_range, criteria_range1, criteria1, …)", 3, 255, function(a){ return extIfs(a, Math.max, "MAXIFS"); });
+def("MINIFS", "MINIFS(min_range, criteria_range1, criteria1, …)", 3, 255, function(a){ return extIfs(a, Math.min, "MINIFS"); });
+function extIfs(a, f, name){ if (!(a[0] instanceof Range)) return E("#VALUE!", name+" starts with the range to look at."); if ((a.length - 1) % 2) return E("#ARGS", "After the first range, "+name+" takes pairs: a range, then its criteria."); var vals = a[0].values(), ok = vals.map(function(){ return true; });
+  for (var i = 1; i < a.length; i += 2){ if (!(a[i] instanceof Range)) return E("#VALUE!", name+"’s criteria ranges must be ranges of cells."); var cv = scalar(a[i+1]); if (isErr(cv)) return cv; var t = criteria(cv), rv = a[i].values(); if (rv.length !== vals.length) return E("#VALUE!", name+"’s ranges must all be the same size."); rv.forEach(function(v, k){ if (isErr(v) || !t(v)) ok[k] = false; }); }
+  var nums = vals.filter(function(v, k){ return ok[k] && typeof v === "number"; }); return nums.length ? nums.reduce(function(m, v){ return f(m, v); }) : 0; }
+
 /* functions this lab knows exist but doesn't run: give a clear message instead of #NAME? */
 ["FILTER","UNIQUE","SORT","SEQUENCE","LET","LAMBDA","HLOOKUP","XMATCH","MAXIFS","MINIFS","COUNTUNIQUE","AVERAGEA","ISBLANK","ISNUMBER","ISTEXT","ISERROR","INT","MOD","TRUNC","YEAR","MONTH","DAY","WEEKDAY","NETWORKDAYS","EDATE","EOMONTH","PROPER","CHOOSE","SUBTOTAL","SPLIT","JOIN","TEXTBEFORE","TEXTAFTER","TODAY","NOW","RAND","RANDBETWEEN","INDIRECT","OFFSET","SUMPRODUCT","TEXT","VALUE","DATE","SWITCH","TEXTJOIN","SUBSTITUTE","FIND","SEARCH","MID","QUERY","ARRAYFORMULA","IMPORTRANGE","STDEV","STDEV.S","MODE"].forEach(function(n){
-  FUNCS[n] = {sig:n+"( … )", min:0, fn:function(){ return E("#LAB", n+" is a real function, but this lab doesn’t run it yet. This challenge can be solved with the functions it teaches."); }};
+  if (FUNCS[n]) return;
+  FUNCS[n] = {sig:n+"( … )", min:0, fn:function(){ return E("#LAB", n+" is a real function, but this lab doesn’t run it yet. (Each challenge can be solved with the functions it teaches; for this one, try a real spreadsheet app.)"); }};
 });
 
 /* ---------- one-shot helper for tests and the lab ---------- */
