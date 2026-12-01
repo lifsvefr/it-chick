@@ -646,3 +646,6 @@ ruby{ruby-position:over;ruby-align:center}rt{font-size:.62em;font-weight:400;let
 .today.room:before{content:"";position:absolute;left:108px;bottom:40px;width:50px;height:20px;z-index:2;pointer-events:none;
   background:linear-gradient(#3d5c3e,#3d5c3e) 0 10px/50px 10px no-repeat,linear-gradient(#c9764f,#c9764f) 4px 0/42px 10px no-repeat;
   filter:drop-shadow(0 1px 0 rgba(0,0,0,.25))}
+/* "‹ Back to the lesson" in a lab's top bar (only when the lab was opened from a lesson) */
+.topbar .labback{margin-left:auto;margin-right:8px;white-space:nowrap;font-size:15px;font-weight:700;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--panel)}
+@media (max-width:420px){ .topbar .in:has(.labback) .title{display:none} }

@@ -536,9 +536,20 @@ ICA.topbar = function(title){
   var bar = document.createElement("header"); bar.className = "topbar";
   bar.innerHTML = '<div class="in"><a class="home" href="'+ICA.base+'" aria-label="Home: back to your study desk"><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a><span class="title">'+ICA.esc(title)+'</span><button class="iconbtn setb" type="button" aria-label="Settings" title="Settings">⚙︎</button></div>';
   bar.querySelector(".setb").addEventListener("click", function(){ ICA.settingsSheet(); });
+  /* a lab opened from a lesson gets a way back to that lesson (the iPhone home-screen app has no Back button) */
+  try {
+    var inLabs = /\/labs\//.test(location.pathname), from = sessionStorage.getItem("itchick-lab-from");
+    if (inLabs && /\/labs\/(index\.html)?$/.test(location.pathname)) { sessionStorage.removeItem("itchick-lab-from"); from = null; }
+    if (inLabs && from){ var bk = document.createElement("a"); bk.className = "labback"; bk.href = from; bk.textContent = "‹ Back to the lesson"; var sb = bar.querySelector(".setb"); sb.parentNode.insertBefore(bk, sb); }
+  } catch(e){}
   document.body.insertBefore(bar, document.body.firstChild);
   return bar;
 };
+/* remember the lesson a lab link was opened from */
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[href*="labs/"]'); if (!a || !/\/quests\//.test(location.pathname)) return;
+  try { sessionStorage.setItem("itchick-lab-from", location.href); } catch(x){}
+}, true);
 
 /* =====================================================================
    EXERCISES

@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=125">
+<link rel="stylesheet" href="../shared/style.css?v=126">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=125"></script>
+<script src="../shared/engine.js?v=126"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="props.js?v=125"></script>
-<script src="../data/story.js?v=125"></script>
-<script src="../data/story-audio.js?v=125"></script>
+<script src="props.js?v=126"></script>
+<script src="../data/story.js?v=126"></script>
+<script src="../data/story-audio.js?v=126"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -375,7 +375,7 @@ function renderPart(l){
     h = '<div class="prose"><p>'+md(a.intro||"Now do it for real on your own device.")+'</p></div>';
     var needsOS = a.tasks.some(function(tk){ return tk.how && !Array.isArray(tk.how); });
     if (needsOS) h += '<div><span class="small muted">Show steps for:</span><div class="ostab" role="group" aria-label="Device">'+OS.map(function(o){ return '<button aria-pressed="'+(o[0]===os)+'" data-os="'+o[0]+'">'+o[1]+'</button>'; }).join("")+'</div></div>';
-    var app = ICA.load().settings.app || "ms", needsApp = a.tasks.some(function(tk){ return tk.app; }), un = ICA.unitById[l.unit] || {}, names = l.apps || un.apps;
+    var app = ICA.load().settings.app || (guessOS() === "phone" ? "google" : "ms"), needsApp = a.tasks.some(function(tk){ return tk.app; }), un = ICA.unitById[l.unit] || {}, names = l.apps || un.apps;
     if (needsApp) h += '<div><span class="small muted">Show steps for the app you use:</span><div class="ostab" role="group" aria-label="App">'+APPS.map(function(o){ return '<button aria-pressed="'+(o[0]===app)+'" data-app="'+o[0]+'">'+esc((names && names[o[0]]) || o[1])+'</button>'; }).join("")+'</div>'+(names ? '' : '<span class="small muted">Microsoft 365: Word, Excel, PowerPoint, Outlook · Google: Docs, Sheets, Slides, Gmail · LibreOffice: Writer, Calc, Impress (free) · Apple: Pages, Numbers, Keynote, Mail</span>')+'</div>';
     h += '<div class="stack">'+a.tasks.map(function(tk, i){
       var how = "";
