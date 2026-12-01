@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=115">
+<link rel="stylesheet" href="../shared/style.css?v=116">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=115"></script>
+<script src="../shared/engine.js?v=116"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="props.js?v=115"></script>
-<script src="../data/story.js?v=115"></script>
-<script src="../data/story-audio.js?v=115"></script>
+<script src="props.js?v=116"></script>
+<script src="../data/story.js?v=116"></script>
+<script src="../data/story-audio.js?v=116"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -88,6 +88,7 @@ function track(id){
   var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><span class="chip '+t.cls+'">'+tlabel(t)+'</span><h1 style="margin-top:6px">'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
   if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html"><span class="ic" aria-hidden="true">📝</span><span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
+  if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
   if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
   if (units.length) h += '<div class="stack">'+units.map(function(u){ var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return '<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';

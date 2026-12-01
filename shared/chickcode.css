@@ -1,0 +1,125 @@
+/* Chick Code (labs/chick.html, shared/chickcode.js). Builds on shared/intro.css: the same cocoa handheld-console look
+   (.pintro, .pi-*), here as a panel inside the page instead of a full-screen overlay. */
+.pintro.cc{position:relative;inset:auto;z-index:auto;overflow:visible;border-radius:18px;padding:14px 12px 18px;gap:12px;box-shadow:0 0 0 3px #4a2d22;margin:4px 0 20px;min-height:60vh}
+.pintro.cc>.pi-top{margin-top:0}
+.cc a{color:inherit}
+.cc .pi-top{flex-wrap:nowrap}
+.cc .pi-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;display:block}
+.cc .cc-back{text-decoration:none;font-size:20px;padding:3px 10px}
+.pintro.cc .volctl{margin-left:auto}
+.pintro.cc .volctl input[type=range]{width:72px}
+.cc .pi-stage{z-index:3}
+@media (min-height:620px){ .cc:not(.typed) .pi-stage{position:sticky;top:calc(env(safe-area-inset-top,0px) + 58px)} }
+.cc .pi-box{cursor:default}
+.cc .pi-box .pi-next{cursor:pointer}
+.cc .pi-who{font-size:11px}
+.cc .pi-learn{margin-top:0}
+.cc .pi-lt{display:flex;justify-content:space-between;gap:10px}
+.cc-count.full{color:#f6968c}
+/* the program: one button per line, with the caret (▸) where the next line will go */
+.cc .cc-src{display:grid;gap:2px;white-space:pre;overflow:auto;max-height:13.5em;min-height:1.6em;font-size:21px}
+.cc .cc-src[hidden]{display:none}
+.cc .cc-line{display:block;width:100%;min-width:max-content;text-align:left;font:inherit;color:#f3e6d2;background:none;border:0;border-radius:4px;padding:2px 6px 2px 0;margin:0;white-space:pre;cursor:pointer;line-height:1.15}
+.cc .cc-line .ic{display:inline-block;width:1.5em;text-align:center;color:#8c7a6a;font-family:ui-monospace,monospace;font-size:.72em;vertical-align:.08em}
+.cc .cc-src .cc-line span{display:inline-block;min-width:0;padding:0;margin:0;border-radius:0}
+.cc .cc-src .cc-line .lk{margin-left:8px}
+.cc .cc-line.ro{cursor:default;padding-left:6px}
+.cc .cc-line.sel{background:#3b2419;box-shadow:inset 3px 0 0 #ffd65c}
+.cc .cc-line.lock{color:#cbb8a2}
+.cc .cc-line.lock.open{color:#f3e6d2}
+.cc .cc-line .lk{font-size:.6em;margin-left:8px;opacity:.75}
+.cc .cc-line.now{background:#ffd65c;color:#3b2419}
+.cc .cc-line.now .ic{color:#3b2419}
+.cc .cc-line.bad{background:#f6968c;color:#3b2419}
+.cc .cc-line:focus-visible,.cc button:focus-visible,.cc a:focus-visible,.cc textarea:focus-visible{outline:3px solid #86b9e0;outline-offset:1px}
+.cc .cc-caret{display:block;white-space:pre;color:#ffd65c;padding-left:1.5em;line-height:1}
+.cc .cc-caret i{font-style:normal;animation:pi-blink 1s steps(2) infinite}
+.cc .pi-code.busy .cc-caret{visibility:hidden}
+/* the pad */
+.cc .cc-pad button.w2{grid-column:span 2;font-size:21px}
+.cc .cc-pad button.w4{grid-column:1/-1}
+.cc .cc-pad button.sm{font-size:19px}
+.cc .cc-pad button:disabled{opacity:.4;box-shadow:0 2px 0 #3b2419;cursor:default}
+.cc .cc-pad [data-c=del]{grid-column:1}
+.cc .cc-pad .pi-run{grid-column:2/-1}
+.cc .cc-pad .pi-run.w4{grid-column:1/-1}
+.cc-row{display:flex;gap:8px;justify-content:space-between}
+.cc-row button{background:none;border:2px solid #8c5c3e;color:#f3e6d2;border-radius:6px;padding:5px 12px;font-size:19px}
+.cc .pi-tip:empty{display:none}
+/* typing levels */
+.cc .cc-edit{display:block;width:100%;box-sizing:border-box;font-family:"VT323",ui-monospace,monospace;font-size:22px;line-height:1.15;color:#f3e6d2;background:#2b1a12;border:2px solid #8c5c3e;border-radius:6px;padding:8px 10px;tab-size:4;white-space:pre;overflow:auto;resize:vertical;min-height:7.6em}
+.cc .cc-edit[hidden]{display:none}
+.cc-keys{display:flex;flex-wrap:wrap;gap:6px}
+.cc-keys button{font-size:19px;line-height:1;background:#f3e6d2;color:#3b2419;border:2px solid #3b2419;border-radius:6px;padding:7px 9px;box-shadow:0 3px 0 #3b2419;white-space:pre}
+.cc-keys button:active{transform:translateY(2px);box-shadow:0 1px 0 #3b2419}
+.cc .pi-code.busy .cc-keys button,.cc .pi-code.busy .cc-row button{opacity:.45;pointer-events:none}
+/* several maps */
+.cc-maps{width:100%;max-width:560px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:18px;color:#cbb8a2}
+.cc-maps button{background:none;border:2px solid #8c5c3e;color:#f3e6d2;border-radius:6px;padding:3px 12px;font-size:19px}
+.cc-maps button[aria-pressed=true]{background:#ffd65c;color:#3b2419;border-color:#ffd65c}
+/* after a win */
+.cc-go{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:10px}
+.cc-go .pi-choice{margin:0;text-decoration:none;display:inline-block}
+.cc-again{background:none;border:0;color:#8c5c3e;text-decoration:underline;font-size:19px;padding:4px}
+/* the level list */
+.cc-hero{width:100%;max-width:560px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.cc-hero canvas{width:150px;height:60px;image-rendering:pixelated;image-rendering:crisp-edges}
+.cc-hero h1{font-family:"Silkscreen",ui-monospace,monospace;font-size:22px;letter-spacing:.04em;color:#ffd65c;margin:0 0 4px}
+.cc-hero p{margin:0;font-size:20px;line-height:1.1;color:#f3e6d2}
+.cc .cc-still{min-height:0;padding-bottom:12px}
+.cc-ch{width:100%;max-width:560px}
+.cc-ch h2{font-family:"Silkscreen",ui-monospace,monospace;font-size:14px;letter-spacing:.06em;color:#ffd65c;margin:6px 0 0;display:flex;gap:8px;align-items:center}
+.cc-ch h2 span{display:inline-grid;place-items:center;width:22px;height:22px;background:#ffd65c;color:#3b2419;border-radius:4px;font-size:12px}
+.cc-chs{margin:2px 0 8px;font-size:19px;line-height:1.1;color:#cbb8a2}
+.cc-lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.cc-lv a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;background:#f3e6d2;color:#3b2419;border:2px solid #3b2419;border-radius:8px;box-shadow:0 4px 0 #1c110b;padding:8px 10px;text-decoration:none;font-size:20px;line-height:1.05;min-height:46px}
+.cc-lv a b{font-family:"Silkscreen",ui-monospace,monospace;font-size:12px;color:#8c5c3e;font-weight:400}
+.cc-lv a i{font-style:normal;font-size:16px}
+.cc-lv a.done{background:#d8e8c4}
+.cc-lv a.done i{color:#3f7a46}
+.cc-lv a.next{background:#ffd65c}
+.cc-lv a:active{transform:translateY(3px);box-shadow:0 1px 0 #1c110b}
+.cc-foot{font-size:18px;color:#cbb8a2;margin:4px 0 0;text-align:center}
+.cc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@media (max-width:440px){ .cc .pi-top{flex-wrap:wrap;row-gap:6px} .cc .pi-title{display:block;font-size:12px;order:3;flex-basis:100%;white-space:normal} .pintro.cc .volctl{margin-left:auto} .cc-hero canvas{width:120px;height:48px} }
+@media (prefers-reduced-motion: reduce){ .cc .cc-caret i{animation:none} }
+/* ---- teach-first additions (Dec 2026): task line, Step, value picker, variables, printed output, guess letters ---- */
+.cc-task{width:100%;max-width:560px;box-sizing:border-box;background:#2b1a12;border:2px solid #8c5c3e;border-radius:6px;padding:6px 12px 8px;color:#f3e6d2}
+.cc-task b{display:block;font-family:"Silkscreen",ui-monospace,monospace;font-size:11px;letter-spacing:.06em;color:#ffd65c;font-weight:400}
+.cc-task p{margin:2px 0 0;font-size:20px;line-height:1.15}
+.cc .cc-line .ic{font-family:"Silkscreen",ui-monospace,monospace;font-size:.5em;vertical-align:.25em;color:#8c7a6a}
+.cc .pi-code.busy .cc-pad.stepping .cc-stepb,.cc .pi-code.busy .cc-pad.stepping .pi-run{opacity:1;pointer-events:auto}
+.cc .pi-code.busy .cc-row [data-c=slow]{opacity:1;pointer-events:auto}
+.cc .cc-pad .cc-stepb{font-size:19px;background:#d8e8c4}
+.cc .cc-pad[hidden]{display:none}
+.cc.look .cc-pad .cc-stepb{grid-column:span 2}
+.cc-row{flex-wrap:wrap}
+.cc-row [aria-pressed=true]{background:#ffd65c;color:#3b2419;border-color:#ffd65c}
+.cc-choose{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#2b1a12;border:2px dashed #ffd65c;border-radius:8px;padding:8px}
+.cc-choose[hidden]{display:none}
+.cc-choose span{flex-basis:100%;font-size:18px;color:#ffd65c}
+.cc-choose button{min-width:44px;min-height:44px;font-size:20px;background:#f3e6d2;color:#3b2419;border:2px solid #3b2419;border-radius:6px;box-shadow:0 3px 0 #1c110b;padding:4px 10px}
+.cc-choose button[aria-pressed=true]{background:#ffd65c}
+.cc .cc-vars{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0 0;font-size:20px;color:#f3e6d2}
+.cc .cc-vars[hidden]{display:none}
+.cc .cc-vars span{border:2px solid #86b9e0;border-radius:6px;padding:0 8px;background:#1f2a3a}
+.cc .cc-vars b{color:#ffd65c;font-weight:400}
+.cc .cc-vars.flash span{animation:cc-flash .5s}
+@keyframes cc-flash{from{background:#86b9e0;color:#1f2a3a}}
+.cc .cc-out{margin:6px 0 0;padding:6px 10px;background:#111;color:#c9f2c0;border-radius:6px;font-family:"VT323",ui-monospace,monospace;font-size:21px;white-space:pre-wrap;min-height:1.2em}
+.cc .cc-out[hidden]{display:none}
+.cc .cc-out:before{content:"PRINTED";display:block;font-family:"Silkscreen",ui-monospace,monospace;font-size:10px;color:#8c7a6a}
+.cc-marks{position:absolute;inset:0;pointer-events:none}
+.cc-marks span{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;display:grid;place-items:center;background:#fff6e6;color:#3b2419;border:2px solid #3b2419;border-radius:50%;font-family:"Silkscreen",ui-monospace,monospace;font-size:13px;box-shadow:0 2px 0 #3b2419}
+.cc .pi-stage{position:relative}
+.cc-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.cc-opts .pi-choice{margin:0;min-width:56px}
+.cc-lv a em{display:block;font-style:normal;font-size:15px;color:#8c5c3e}
+@media (prefers-reduced-motion: reduce){ .cc .cc-vars.flash span{animation:none} }
+/* the line-by-line caption sits under the map (inside the sticky stage), so it stays on screen while you press Step */
+.cc .cc-cap{margin:0;width:100%;box-sizing:border-box;line-height:1.2;font-size:19px;color:#3b2419;background:#fff6e6;border:2px solid #3b2419;border-top:0;border-radius:0 0 6px 6px;padding:5px 10px 6px}
+.cc .cc-cap:empty{display:none}
+.cc .cc-pad .pi-run{grid-column:span 2}
+.cc .cc-pad .cc-stepb{grid-column:span 1;line-height:1.05}
+.cc.typed .cc-pad .cc-stepb,.cc.look .cc-pad .cc-stepb{grid-column:span 2}
+.cc .cc-pad [data-c=inc]{grid-column:1/-1}
