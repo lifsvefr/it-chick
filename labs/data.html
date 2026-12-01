@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=132">
-<script src="../shared/engine.js?v=132"></script>
+<link rel="stylesheet" href="../shared/style.css?v=133">
+<script src="../shared/engine.js?v=133"></script>
 <script src="../shared/catalog.js"></script>
 <script src="../shared/datalab.js"></script>
 <script src="../data/lab-data.js?v=2"></script>
@@ -63,7 +63,7 @@ ICA.base = "../"; DataLab.init(ICA.base);
 var bar = ICA.topbar("Data Lab"), app = document.getElementById("app"), esc = ICA.esc, md = ICA.md;
 var LIST = window.DLAB || [], GROUPS = window.DLAB_GROUPS || [], BY = {};
 LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
-BY.scratch = {id:"scratch", kind:"r", scratch:true, title:"R scratchpad", i:-1, start:"# Type R here and press ▶ Run.\n", task:"A blank page for trying R. Type any code and press **▶ Run** to see what it prints. Nothing is checked here, and your code is saved on this device."};
+BY.scratch = BY["dl-scratch"] = {id:"scratch", kind:"r", scratch:true, title:"R scratchpad", i:-1, start:"# Type R here and press ▶ Run.\n", task:"A blank page for trying R. Type any code and press **▶ Run** to see what it prints. Nothing is checked here, and your code is saved on this device."};
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.data = s.labs.data || {}; return s.labs.data; }
 function setTitle(t){ document.title = t + " · Data Lab"; bar.querySelector(".title").textContent = t; }
 var state = {sql:"idle", r:"idle"};

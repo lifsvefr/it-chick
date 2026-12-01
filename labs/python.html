@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=132">
-<script src="../shared/engine.js?v=132"></script>
+<link rel="stylesheet" href="../shared/style.css?v=133">
+<script src="../shared/engine.js?v=133"></script>
 <script src="../shared/pylab.js"></script>
 <script src="../data/lab-python.js"></script>
 <style>
@@ -119,7 +119,7 @@ function challenge(id){
     : '<div><div class="eyebrow">'+esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : '')+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
     '<div class="prose"><p>'+md(ch.task)+'</p></div>')+
     filesHtml(ch.files, "Files in the program’s folder (tap to look inside):")+
-    '<label class="sr-only" for="ed">Python editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python editor"></textarea>'+
+    '<label class="sr-only" for="ed">Python editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python editor"></textarea><p class="small muted" id="lnum" style="margin:2px 0 0;text-align:right;font-family:var(--mono)" aria-live="off"></p>'+
     '<div class="keys" role="group" aria-label="Code symbols">'+KEYS.map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent 4 spaces" : k === "⇤" ? "Remove one indent (4 spaces) from this line" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
     '<div class="inbox" id="inbox"'+(asks ? '' : ' hidden')+'><label for="ins">What to type when the program asks for <code>input()</code> (one answer per line):</label><textarea id="ins" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea></div>'+
     (sc ? '<div class="row wrapbtns"><button class="btn primary" id="run">▶ Run</button><button class="btn" id="reset">Clear</button></div>'
@@ -134,6 +134,8 @@ function challenge(id){
   ed.value = st0;
   document.getElementById("ins").value = (ch.runInputs || []).join("\n");
   size(); if (!sc) nav(); status(); startEngine();
+  var lnum = function(){ var el = document.getElementById("lnum"); if (!el) return; var upto = ed.value.slice(0, ed.selectionStart || 0); el.textContent = "Line " + (upto.split("\n").length) + " of " + ed.value.split("\n").length; };
+  ["input","click","keyup","focus","select"].forEach(function(ev){ ed.addEventListener(ev, lnum); }); lnum();
   ed.addEventListener("input", function(){ var s = store(); s[cur.id] = s[cur.id] || {}; s[cur.id].code = ed.value; ICA.save(); size(); if (USES_INPUT.test(ed.value)) document.getElementById("inbox").hidden = false; });
   ed.addEventListener("keydown", function(e){
     if (e.key === "Tab" && !e.shiftKey){ e.preventDefault(); insert("    "); }
