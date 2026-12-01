@@ -836,7 +836,13 @@ RENDER.number = function(el, ex, api){
   var inp = el.querySelector("input"), fbw = el.querySelector(".fbw");
   function near(v, target, tol){ return Math.abs(v - target) <= (tol || 0); }
   function go(){
-    var raw = inp.value.replace(/,/g, "").trim(), v = parseFloat(raw);
+    /* accept numbers the way people type them (Dec 2026): spaces as thousands separators ("1 000 000"), a comma as the
+       decimal mark ("4,5" — but "1,000" is still one thousand), a time typed as "19:30" (read as 1930), and $ % € ¥ £ signs */
+    var raw = inp.value.trim().replace(/[\s\u00a0\u202f]/g, "").replace(/^[$€¥£]|[%$€¥£]$/g, "").replace(/(\d)[A-Za-z]+\.?$/, "$1");   /* "45 min", "3 GB" */
+    if (/^-?\d+,\d{1,2}$/.test(raw)) raw = raw.replace(",", ".");
+    else if (/^\d{1,2}:\d{2}$/.test(raw)) raw = raw.replace(":", "");
+    raw = raw.replace(/,/g, "");
+    var v = /^-?(\d+\.?\d*|\.\d+)$/.test(raw) ? parseFloat(raw) : NaN;
     if (!raw || isNaN(v)){ fbw.innerHTML = fbBox("part", "Type a number first.", ""); return; }
     if (near(v, ex.answer, ex.tol)){ fbw.innerHTML = fbBox("ok", "Correct.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.attempt(true); inp.disabled = true; el.querySelector("[data-check]").disabled = true; return; }
     api.attempt(false);
