@@ -27,9 +27,9 @@ ICA.addCapstone({
      write:"Whose setup, who agreed, the devices (model and version) and the accounts by role. No passwords or addresses."},
     {t:"Audit security and privacy", units:["t1u3", "t1u5", "t1u1"],
      how:[
-      "For each account on your list, check and record: password unique and kept in a password manager? Two-step verification or a passkey on? Recovery codes reachable without the phone? (Unit 3, Lessons 2 and 3.)",
+      "For each account on your list, check and record: password unique and kept in a password manager? Two-step verification or a passkey on? Recovery codes reachable without the phone? (Unit 3, Lessons 3 to 6.)",
       "Run each main account’s security checkup and privacy checkup (Unit 3, Lesson 1; Unit 5, Lesson 2). Note anything unfamiliar, such as an old device or a recovery number that isn’t yours.",
-      "For each device, check: automatic updates, built-in protection, screen lock and encryption (Unit 3, Lesson 5).",
+      "For each device, check: automatic updates, built-in protection, screen lock and encryption (Unit 3, Lessons 9 and 10).",
       "Review location access, app permissions and ad personalization on the main phone (Unit 1, Lesson 4; Unit 5, Lesson 2).",
       "Record each check in a table with a header row: the item, what you looked at, the result (OK, Gap or Not applicable) and the date. Use words, not just colors, so the result survives printing and screen readers."
      ],
