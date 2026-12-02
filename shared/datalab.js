@@ -349,7 +349,7 @@ DL.explainWarn = function(w, ctx){
   if (/NaNs produced/.test(w)) return "A calculation had no answer in ordinary numbers (like sqrt(-1) or log(-1)), so it gave NaN, “not a number”.";
   if (/the standard deviation is zero/.test(w)) return "One of the variables has the same value in every row, so a correlation can’t be calculated (it gives NA).";
   if ((x = /"(\w+)" is not a graphical parameter/.exec(w))) return "“" + x[1] + "” isn’t an argument of this function, so R ignored it. A chart’s title is main = \"…\", and the axis labels are xlab = and ylab =.";
-  if (/extra argument.*will be disregarded/.test(w)) return "R ignored an argument it doesn’t use. In a model formula, use ~ (tilde), not =: lm(score ~ hours, data = " + df + ").";
+  if (/extra argument.*will be disregarded/.test(w)) return "R ignored an argument it doesn’t use. Look for a single = where you meant something else: to compare, use == (like group == \"A\"); in a model formula, use ~ (like lm(score ~ hours, data = " + df + ")).";
   if (/no non-missing arguments to (max|min)/.test(w)) return "max() or min() was given nothing (an empty vector), so it returned -Inf or Inf. Check the condition you used to pick the values.";
   return "";
 };
