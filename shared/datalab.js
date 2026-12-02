@@ -79,6 +79,8 @@ function sqlWords(code){ return String(code || "").replace(/--[^\n]*/g, " ").rep
 DL.explainSql = function(msg, code){
   var m = String(msg || ""), x, c = sqlWords(code), cu = c.toUpperCase();
   var typo = (cu.match(/[A-Z_]+/g) || []).filter(function(w){ return SQL_TYPOS[w]; })[0];
+  if (/[—–]/.test(String(code || "")) && /syntax error|unrecognized token|near/.test(m)) return "There’s a long dash (— or –) in the query. Phones with Smart Punctuation turn two hyphens -- into a dash. A comment needs two plain hyphens: delete the dash and type - - with nothing between (on iPhone you can turn off Settings → General → Keyboard → Smart Punctuation).";
+  if (/[‘’“”]/.test(String(code || "")) && /syntax error|unrecognized token|near|no such column/.test(m)) return "There’s a curly quote (‘ ’ “ ”) in the query, often added by a phone. SQLite only understands straight quotes: 'beans', and two straight quotes inside text: 'Kofi''s plot'. Delete the quotes and type them again (on iPhone you can turn off Settings → General → Keyboard → Smart Punctuation).";
   if (typo && /syntax error|no such column/.test(m)) return "“" + typo + "” looks like a typo for " + SQL_TYPOS[typo] + ".";
   if ((x = /no such column: (.+)$/.exec(m))){
     var col = x[1].replace(/ - should this be a string literal.*$/, "");
@@ -90,7 +92,7 @@ DL.explainSql = function(msg, code){
   if (/wrong number of arguments to function/.test(m)) return "A function has the wrong number of values in its brackets. For example ROUND(x, 1) takes two, COUNT(*) and SUM(kg) take one.";
   if (/ORDER BY term out of range/.test(m)) return "ORDER BY with a number means “sort by that column of the result” (ORDER BY 2 is the second column), and there aren’t that many columns.";
   if (/do not have the same number of result columns/.test(m)) return "Both sides of UNION must select the same number of columns.";
-  if (/misuse of aggregate|aggregate functions are not allowed in the GROUP BY/.test(m)) return "COUNT, SUM, AVG, MIN and MAX can’t go in WHERE (or GROUP BY). WHERE works on single rows, before grouping. To filter on a total, use HAVING after GROUP BY: … GROUP BY bed HAVING COUNT(*) >= 2.";
+  if (/misuse of aggregate|aggregate functions are not allowed in the GROUP BY/.test(m)) return "COUNT, SUM, AVG, MIN and MAX can’t go in WHERE (or GROUP BY). WHERE works on single rows, before grouping. To filter on a total, use HAVING after GROUP BY, for example … GROUP BY crop HAVING AVG(kg) > 3.";
   if (/HAVING clause on a non-aggregate query|GROUP BY clause is required before HAVING/.test(m)) return "HAVING filters groups, so it needs a GROUP BY before it: … GROUP BY crop HAVING SUM(kg) > 10.";
   if ((x = /ambiguous column name: (\S+)/.exec(m))) return "Two tables both have a column called “" + x[1] + "”. Say which one you mean by putting the table name in front, like members." + x[1].replace(/^.*\./, "") + " or harvests." + x[1].replace(/^.*\./, "") + ".";
   if ((x = /unrecognized token: "(.*)"$/.exec(m))){
