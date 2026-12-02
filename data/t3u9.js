@@ -27,7 +27,6 @@ ICA.addUnit({
    learn:[
     {h:"The garden club’s problem", body:[
       {lead:"A community garden starts with one spreadsheet. It works well, until it doesn’t."},
-      "**Time for this lesson:** about 25 minutes of reading and about 55 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "Picture an invented community garden. Members rent plots in three beds (North, South and East) and log every harvest. At first one sheet holds everything: who picked it, the year they joined, their bed, the crop and the weight.",
       {ex:"member | joined | bed   | crop     | kg\nAma    | 2021   | North | beans    | 2.5\nAma    | 2021   | North | tomatoes | 4\nBilal  | 2024   | North | beans    | 1\nChen   | 2019   | South | kale     | 3.5", mono:true, label:"One big sheet (invented)"},
       "After a season, problems appear. Ama’s joining year and bed are typed again on every harvest she logs. One typo (“Amma”) creates a second Ama. If Ama moves to the South bed, every one of her rows must change. Missing one makes the sheet disagree with itself. And where do you record a new member who hasn’t harvested anything yet? There’s no row for them unless you invent a fake harvest.",
@@ -55,9 +54,9 @@ ICA.addUnit({
     {h:"Meet the garden database", body:[
       "Every example in this unit, and every SQL challenge in the app’s **Data Lab**, uses the same small, invented database. It has three tables: `members` (6 rows), `plots` (5 rows) and `harvests` (10 rows). You will look at them yourself now.",
       "The shortest useful query shows a whole table. `SELECT * FROM members;` means “show every column (`*`) of the table `members`”. The semicolon `;` ends the query. Lesson 2 explains each part. For now, type it exactly.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "The Data Lab has a blank page for SQL, the **SQL scratchpad**. It holds the garden database, and nothing you type there is checked or graded. Open it with the button below. To come back here, use your browser’s Back button.",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone)"},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad"},
       {ol:[
         "Tap in the box and delete anything in it.",
         "Type the query below. Spaces and line breaks don’t matter in SQL, and capitals for the keywords are a habit, not a rule. Use the **`*`** and **`;`** keys in the row under the box.",
@@ -66,14 +65,14 @@ ICA.addUnit({
       {code:"SELECT * FROM members;", lang:"sql", label:"Type this"},
       {code:"id  name   joined  plot_id\n1   Ama    2021    1\n2   Bilal  2024    2\n3   Chen   2019    3\n4   Dana   2023    4\n5   Eitan  2020    NULL\n6   Fatou  2025    5", lang:"txt", label:"Output (6 rows)"},
       "Under the table, the Lab prints the number of rows: “6 rows.”. Eitan’s `plot_id` shows **NULL**. NULL is SQL’s word for “no value here”: Eitan has no plot yet (perhaps he helps on a friend’s plot). That one missing value matters in Lessons 6 and 8.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Change the table name and run again, once for each table. Before each run, predict how many rows you will see.",
       {code:"SELECT * FROM plots;", lang:"sql", label:"Type this"},
       {code:"id  bed    size_m2\n1   North  6\n2   North  4\n3   South  8\n4   South  5\n5   East   10", lang:"txt", label:"Output (5 rows)"},
       {code:"SELECT * FROM harvests;", lang:"sql", label:"Then this"},
       {code:"id  member_id  crop      kg    month\n1   1          beans     2.5   2026-06\n2   1          tomatoes  4     2026-07\n3   2          beans     1     2026-06\n4   3          kale      3.5   2026-05\n5   3          tomatoes  8     2026-08\n6   4          beans     3     2026-07\n7   5          squash    10.5  2026-08\n8   2          kale      1.5   2026-06\n9   6          tomatoes  5.5   2026-07\n10  4          squash    6.5   2026-09", lang:"txt", label:"Output (10 rows)"},
       "Now follow the keys by hand. Harvest 9 has `member_id` 6. Find member 6 in your first result: it’s Fatou. Fatou’s `plot_id` is 5, and plot 5 is in the East bed, 10 m². Three tables, one fact each, linked by numbers.",
-      {h:"Your turn 3 · works on a phone · about 3 minutes"},
+      {h:"Your turn 3"},
       "Mistakes are part of writing SQL, so make one on purpose. Leave the **s** off the table name:",
       {code:"SELECT * FROM member;", lang:"sql", label:"Type this"},
       {code:"SQLite says: no such table: member", lang:"txt", label:"Output (an error)"},
@@ -136,9 +135,9 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l1-x7", after:5, type:"explain", q:"A garden club logs every harvest in one sheet that also repeats each member’s joining year and bed on every row. Explain the problems this causes, and how a database with separate tables and keys fixes them.", model:"Repeating a member’s details on every harvest invites contradictions. A typo like “Amma” creates a second person. If Ama moves bed, every row must change, so missing one makes the sheet disagree with itself. There’s also nowhere to record a member with no harvests yet. A database gives each kind of thing its own table (members, plots, harvests) and stores each fact once. Each harvest holds a `member_id`. This is a foreign key pointing to the member’s primary key. A query joins them when needed.", points:["Names a problem with repeated facts: typos or updates that miss rows", "Mentions that members with no harvests can’t be recorded", "Says each kind of thing gets its own table, storing each fact once", "Explains that primary and foreign keys link the tables"]}
    ],
-   apply:{intro:"Both tasks work on a phone. The Data Lab works in any current browser.", tasks:[
-     {t:"Map the garden’s keys (works on a phone, about 10 minutes)", how:["Open the **SQL scratchpad** in the Data Lab and run `SELECT * FROM members;`, `SELECT * FROM plots;` and `SELECT * FROM harvests;` one at a time.","For each table, write down its primary key, and any column that points at another table (a foreign key).","Follow two harvests by hand, like harvest 9 in Your turn 2: harvest 2 and harvest 7. Who picked each one, and on which bed?"], write:"My keys, and the two harvests I followed…"},
-     {t:"Design linked tables for something you know (works on a phone, about 15 minutes)", how:["Pick a real situation: a book club’s loans, a family’s recipes and their ingredients, a sports team’s matches, a small shop’s orders.","On paper or in a notes app, write each table’s name and its columns. Give every table an `id` column.","Draw an arrow from each foreign key to the primary key it points at.","Check: is any fact (a name, an address, a price) written in more than one place? If so, move it into a table of its own and point at it."], write:"My tables, their columns and their keys…"}
+   apply:{intro:" The Data Lab works in any current browser.", tasks:[
+     {t:"Map the garden’s keys", how:["Open the **SQL scratchpad** in the Data Lab and run `SELECT * FROM members;`, `SELECT * FROM plots;` and `SELECT * FROM harvests;` one at a time.","For each table, write down its primary key, and any column that points at another table (a foreign key).","Follow two harvests by hand, like harvest 9 in Your turn 2: harvest 2 and harvest 7. Who picked each one, and on which bed?"], write:"My keys, and the two harvests I followed…"},
+     {t:"Design linked tables for something you know", how:["Pick a real situation: a book club’s loans, a family’s recipes and their ingredients, a sports team’s matches, a small shop’s orders.","On paper or in a notes app, write each table’s name and its columns. Give every table an `id` column.","Draw an arrow from each foreign key to the primary key it points at.","Check: is any fact (a name, an address, a price) written in more than one place? If so, move it into a table of its own and point at it."], write:"My tables, their columns and their keys…"}
    ], proof:"Primary keys members.id, plots.id and harvests.id. Foreign keys members.plot_id → plots.id and harvests.member_id → members.id. Harvest 2 was Ama’s (member 1, plot 1, North bed). Harvest 7 was Eitan’s (member 5), who has no plot, so it has no bed. Also a sketch of your own linked tables with their keys."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “What is a relational database?”", note:"Tables, data types (including SQLite’s short list), primary and foreign keys, and NULL."}]
   },
@@ -153,7 +152,6 @@ ICA.addUnit({
    learn:[
     {h:"SELECT: choose the columns", body:[
       {lead:"A query names the columns you want and the table they are in. The answer comes back as a new table, called the result."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, two Lab challenges, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       {code:"SELECT crop, kg FROM harvests;", lang:"sql", label:"A first query"},
       {code:"crop      kg\nbeans     2.5\ntomatoes  4\nbeans     1\nkale      3.5\ntomatoes  8\nbeans     3\nsquash    10.5\nkale      1.5\ntomatoes  5.5\nsquash    6.5", lang:"txt", label:"Output (10 rows)"},
       "Read it word by word:",
@@ -169,15 +167,15 @@ ICA.addUnit({
         "Spaces and line breaks don’t matter, so long queries are often written one part per line. On a phone, one line is fine.",
         "Two hyphens start a **comment**: SQL ignores everything after `--` on that line. Comments are notes for people. On an iPhone, two hyphens can turn into one long dash (—), which SQL doesn’t understand. Turn off **Settings → General → Keyboard → Smart Punctuation**, or retype the two hyphens."
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the SQL scratchpad again, delete what’s in the box, and type this. Then press **▶ Run**:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT name, joined FROM members;", lang:"sql", label:"Type this"},
       {code:"name   joined\nAma    2021\nBilal  2024\nChen   2019\nDana   2023\nEitan  2020\nFatou  2025", lang:"txt", label:"Output (6 rows)"},
       "Now remove the comma between `name` and `joined` and run it again. You get **one** column, headed `joined`, full of names. SQL read `joined` as a new heading for `name`. Put the comma back. Then try a comma just before FROM: `SELECT name, joined, FROM members;`.",
       {code:"SQLite says: near \"FROM\": syntax error", lang:"txt", label:"Output (an error)"},
       "“Syntax error” means SQLite couldn’t read the query. The word in quotes shows where it got confused: the problem is usually just before it. Here it’s the extra comma.",
-      {lab:"dl-sql-select", t:"Lab challenge “SELECT two columns”: show the crop and kg of every harvest, then press Check (works on a phone)"}
+      {lab:"dl-sql-select", t:"Lab challenge “SELECT two columns”: show the crop and kg of every harvest, then press Check"}
     ]},
     {h:"WHERE: keep only some rows", body:[
       "Most questions are about some rows, not all of them. A [[where-clause|WHERE clause]] keeps only the rows for which a condition is true. It comes after FROM:",
@@ -186,7 +184,7 @@ ICA.addUnit({
       "SQLite checks each row: is `joined` at least 2023? Bilal (2024), Dana (2023) and Fatou (2025) pass. The other three rows are dropped. The condition uses a **comparison operator**:",
       {table:[["Operator","Means","Example"],["=","equal to","bed = 'East'"],["!= or <>","not equal to","crop <> 'beans'"],["<, >","less than, more than","kg > 3"],["<=, >=","at most, at least","joined >= 2023"]]},
       "`>=` and `<=` include the value itself; `>` and `<` don’t. Numbers are written as they are, with a period for decimals: `kg > 5.5`.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "In the SQL scratchpad, type this and run it. Predict first: which harvests weighed more than 5 kg?",
       {code:"SELECT crop, kg FROM harvests WHERE kg > 5;", lang:"sql", label:"Type this"},
       {code:"crop      kg\ntomatoes  8\nsquash    10.5\ntomatoes  5.5\nsquash    6.5", lang:"txt", label:"Output (4 rows)"},
@@ -200,12 +198,12 @@ ICA.addUnit({
       {code:"SQLite says: no such column: beans", lang:"txt", label:"Output (an error)"},
       "In SQLite, `=` compares text exactly, capitals included. `WHERE crop = 'Beans'` finds nothing, because the data says `beans`. The Lab then shows the column headings and “0 rows.”. Unit 2’s advice to spell categories the same way every time matters here.",
       {warn:"**Curly quotes on a phone.** Word processors and some phone keyboards turn `'` into ‘ or ’ (and `--` into —). SQL doesn’t recognize them. SQLite says “no such column: ‘beans’”: it read the curly-quoted word as a column name. The Lab adds a note when it sees a curly quote or a long dash. Retype the quote with the `'` key in the row under the Lab’s box. On an iPhone you can also turn off **Settings → General → Keyboard → Smart Punctuation**."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type this and run it:",
       {code:"SELECT crop, kg, month FROM harvests WHERE crop = 'kale';", lang:"sql", label:"Type this"},
       {code:"crop  kg   month\nkale  3.5  2026-05\nkale  1.5  2026-06", lang:"txt", label:"Output (2 rows)"},
       "Now break it on purpose in two ways, one at a time, and read what SQLite says. (1) Change `'kale'` to `'Kale'`. Expected: no rows. (2) Delete the closing quote after kale. Expected: an error that starts “unrecognized token”, which means a quote was opened but never closed. Fix it again.",
-      {lab:"dl-sql-where", t:"Lab challenge “WHERE: only the beans”: show every column of the beans harvests (works on a phone)"}
+      {lab:"dl-sql-where", t:"Lab challenge “WHERE: only the beans”: show every column of the beans harvests"}
     ]},
     {h:"How the database reads your query", body:[
       "You write SELECT first, but the database doesn’t start there. It first finds the table named in FROM. Then WHERE throws away the rows that fail the test. Only then does SELECT keep the columns you listed.",
@@ -252,8 +250,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"All of this works in the Data Lab on a phone or a computer. Press ▶ **Run** to see any query’s result before you press **Check**. The result shows the first 50 rows with a row count under it. A wide result scrolls sideways inside its box. Every Run starts from a fresh copy of the garden database.", tasks:[
-     {t:"Solve the first two SQL challenges (works on a phone, about 10 minutes)", how:["In **Labs → Data Lab**, do **SELECT two columns** and **WHERE: only the beans**.","Before pressing Check, predict the result, then press ▶ Run and compare.","Read the explanation that appears when you pass. If you’re stuck, the **Hint** button gives a small clue before the full answer."]},
-     {t:"Ask your own questions (works on a phone, about 15 minutes)", how:["In the SQL scratchpad, write a query for each question and run it. (a) The names and joining years of members who joined before 2022. (b) The crop and kg of every June harvest: `month = '2026-06'` (the month is text, so it needs quotes). (c) Every column of the plots in the South bed.","Compare your results with the answers below.","Then break one query on purpose: remove a quote, misspell a column, or add a comma before FROM. Read what “SQLite says”, and fix it."], write:"My three queries and their results…"}
+     {t:"Solve the first two SQL challenges", how:["In **Labs → Data Lab**, do **SELECT two columns** and **WHERE: only the beans**.","Before pressing Check, predict the result, then press ▶ Run and compare.","Read the explanation that appears when you pass. If you’re stuck, the **Hint** button gives a small clue before the full answer."]},
+     {t:"Ask your own questions", how:["In the SQL scratchpad, write a query for each question and run it. (a) The names and joining years of members who joined before 2022. (b) The crop and kg of every June harvest: `month = '2026-06'` (the month is text, so it needs quotes). (c) Every column of the plots in the South bed.","Compare your results with the answers below.","Then break one query on purpose: remove a quote, misspell a column, or add a comma before FROM. Read what “SQLite says”, and fix it."], write:"My three queries and their results…"}
    ], proof:"Two solved challenges, and your own results: (a) Ama 2021, Chen 2019, Eitan 2020; (b) beans 2.5, beans 1, kale 1.5; (c) plot 3 South 8 and plot 4 South 5."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (sections “Simple SQL queries using the Select statement” and “The WHERE clause”)"},{book:"swc", where:"Databases and SQL → “Selecting Data” and “Filtering”", note:"Software Carpentry’s SQL lesson, at swcarpentry.github.io/sql-novice-survey."}]
   },
@@ -268,7 +266,6 @@ ICA.addUnit({
    learn:[
     {h:"AND, OR and NOT", body:[
       {lead:"One condition is often not enough. SQL joins conditions with three words."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       {list:[
         "`AND` keeps a row only if **both** conditions are true.",
         "`OR` keeps a row if **at least one** condition is true.",
@@ -280,9 +277,9 @@ ICA.addUnit({
       {code:"SELECT crop, kg FROM harvests\nWHERE crop = 'kale' OR crop = 'squash';", lang:"sql", label:"At least one must be true"},
       {code:"crop    kg\nkale    3.5\nsquash  10.5\nkale    1.5\nsquash  6.5", lang:"txt", label:"Output (4 rows)"},
       "Notice that each side of OR is a full condition. `WHERE crop = 'kale' OR 'squash'` is a common slip: it runs, but SQLite reads the text `'squash'` on its own as false, so you get only the kale.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type this and run it. It asks for the members who joined between 2020 and 2023, counting both years:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT name, joined FROM members\nWHERE joined >= 2020 AND joined <= 2023;", lang:"sql", label:"Type this"},
       {code:"name   joined\nAma    2021\nDana   2023\nEitan  2020", lang:"txt", label:"Output (3 rows)"},
       "Now change `AND` to `OR` and run it again. Expected: all 6 members, because every year is either at least 2020 or at most 2023. With OR, a wide condition keeps almost everything."
@@ -296,7 +293,7 @@ ICA.addUnit({
       {code:"SELECT crop, kg FROM harvests\nWHERE (crop = 'beans' OR crop = 'kale') AND kg > 2;", lang:"sql", label:"With parentheses"},
       {code:"crop   kg\nbeans  2.5\nkale   3.5\nbeans  3", lang:"txt", label:"Output (3 rows)"},
       {tip:"Whenever a WHERE has both AND and OR, add parentheses, even if you think they aren’t needed. They cost nothing, and the next reader (often you) can see what you meant."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type Fatou’s first query (without parentheses) and run it: 4 rows. Then add the two parentheses with the `(` and `)` keys and run it again: 3 rows. The 1 kg beans should be gone."
     ]},
     {h:"Shortcuts: IN and BETWEEN", body:[
@@ -319,7 +316,7 @@ ICA.addUnit({
       {code:"SELECT name FROM members WHERE name LIKE '%a';", lang:"sql", label:"Names that end with a"},
       {code:"name\nAma\nDana", lang:"txt", label:"Output (2 rows)"},
       "In SQLite, `LIKE` ignores the difference between capital and small letters for the 26 English letters, so `LIKE 'b%'` finds Bilal. Plain `=` doesn’t ignore capitals. Other database systems differ here (Lesson 11).",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type this and run it. Predict first: which names have a lowercase **a** as their second letter?",
       {code:"SELECT name FROM members WHERE name LIKE '_a%';", lang:"sql", label:"Type this"},
       {code:"name\nDana\nFatou", lang:"txt", label:"Output (2 rows)"},
@@ -365,9 +362,9 @@ ICA.addUnit({
       {t:"`WHERE name = ‘Kofi’s Garden Group’`", why:"Curly quotes aren’t SQL quotes. SQLite would read them as part of a name and stop with an error."}
     ]}
    ],
-   apply:{intro:"The Data Lab has no challenge for IN, BETWEEN or LIKE yet, so these tasks use the SQL scratchpad. Press ▶ Run and compare with the expected results below. Everything **works on a phone**.", tasks:[
-     {t:"Three questions, three shortcuts (works on a phone, about 15 minutes)", how:["(a) Show the crop and kg of every harvest that isn’t beans or tomatoes. Use `NOT IN`.","(b) Show the names of members who joined from 2021 to 2024, counting both years. Use `BETWEEN`.","(c) Show the crop, kg and month of the kale and squash harvests from June 2026 or later. Use `IN` for the crops and `month >= '2026-06'`.","Check each result against the proof below."], write:"My three queries and their results…"},
-     {t:"Find the mistake (works on a phone, about 5 minutes)", how:["Type `SELECT crop, kg FROM harvests WHERE crop = 'kale' OR 'squash';` and run it. How many rows do you get, and which crop is missing?","Fix it in two different ways: once with OR and a full second condition, once with IN. Both should give 4 rows."]}
+   apply:{intro:"The Data Lab has no challenge for IN, BETWEEN or LIKE yet, so these tasks use the SQL scratchpad. Press ▶ Run and compare with the expected results below.", tasks:[
+     {t:"Three questions, three shortcuts", how:["(a) Show the crop and kg of every harvest that isn’t beans or tomatoes. Use `NOT IN`.","(b) Show the names of members who joined from 2021 to 2024, counting both years. Use `BETWEEN`.","(c) Show the crop, kg and month of the kale and squash harvests from June 2026 or later. Use `IN` for the crops and `month >= '2026-06'`.","Check each result against the proof below."], write:"My three queries and their results…"},
+     {t:"Find the mistake", how:["Type `SELECT crop, kg FROM harvests WHERE crop = 'kale' OR 'squash';` and run it. How many rows do you get, and which crop is missing?","Fix it in two different ways: once with OR and a full second condition, once with IN. Both should give 4 rows."]}
    ], proof:"(a) kale 3.5, squash 10.5, kale 1.5, squash 6.5. (b) Ama 2021, Bilal 2024, Dana 2023. (c) squash 10.5 2026-08, kale 1.5 2026-06, squash 6.5 2026-09. The broken OR query returns only the 2 kale rows; both fixes return 4 rows."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (section “Using more complex logical expressions in the WHERE clause”)"},{book:"swc", where:"Databases and SQL → “Filtering”"}]
   },
@@ -383,7 +380,6 @@ ICA.addUnit({
    learn:[
     {h:"ORDER BY: sort the result", body:[
       {lead:"Without ORDER BY, the rows of a result come in no promised order. ORDER BY sorts them."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, two Lab challenges, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       {code:"SELECT name, joined FROM members\nORDER BY joined DESC;", lang:"sql", label:"Newest members first"},
       {code:"name   joined\nFatou  2025\nBilal  2024\nDana   2023\nAma    2021\nEitan  2020\nChen   2019", lang:"txt", label:"Output (6 rows)"},
       {list:[
@@ -391,13 +387,13 @@ ICA.addUnit({
         "`ASC` (ascending: smallest first, A to Z, oldest date first) is the default, so you rarely type it.",
         "`DESC` (descending) reverses it: largest first, Z to A, newest first."
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type this and run it. Predict first: who comes first?",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT name, joined FROM members\nORDER BY joined;", lang:"sql", label:"Type this"},
       {code:"name   joined\nChen   2019\nEitan  2020\nAma    2021\nDana   2023\nBilal  2024\nFatou  2025", lang:"txt", label:"Output (6 rows)"},
       "Now sort by `name` instead: expected Ama, Bilal, Chen, Dana, Eitan, Fatou. Then try `ORDER BY name DESC`: Fatou comes first.",
-      {lab:"dl-sql-order", t:"Lab challenge “ORDER BY: newest members first” (works on a phone)"}
+      {lab:"dl-sql-order", t:"Lab challenge “ORDER BY: newest members first”"}
     ]},
     {h:"Sorting by two columns, and where NULL goes", body:[
       "You can sort by several columns. The second one only breaks ties in the first. `ORDER BY crop, kg DESC` puts the crops in A to Z order and, within each crop, the heaviest harvest first:",
@@ -416,12 +412,12 @@ ICA.addUnit({
       {code:"SELECT crop, kg FROM harvests\nORDER BY kg DESC\nLIMIT 3 OFFSET 3;", lang:"sql", label:"The 4th to 6th heaviest"},
       {code:"crop      kg\ntomatoes  5.5\ntomatoes  4\nkale      3.5", lang:"txt", label:"Output (3 rows)"},
       "If two rows tie at the cut-off, which one makes the list is undefined. When ties are possible, add a second sort column, such as `ORDER BY kg DESC, crop`.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Which were the two heaviest tomato harvests? Type this and run it:",
       {code:"SELECT kg FROM harvests\nWHERE crop = 'tomatoes'\nORDER BY kg DESC\nLIMIT 2;", lang:"sql", label:"Type this"},
       {code:"kg\n8\n5.5", lang:"txt", label:"Output (2 rows)"},
       "Now delete the `ORDER BY kg DESC` line and run it again. You get two tomato harvests, but not the two heaviest. Put the line back.",
-      {lab:"dl-sql-limit", t:"Lab challenge “The three biggest harvests” (works on a phone)"}
+      {lab:"dl-sql-limit", t:"Lab challenge “The three biggest harvests”"}
     ]},
     {h:"DISTINCT: each value once", body:[
       "Which crops does the garden grow? `SELECT crop FROM harvests` would show 10 rows with repeats. `DISTINCT` removes repeated rows:",
@@ -435,7 +431,7 @@ ICA.addUnit({
       {code:"SELECT crop, kg * 1000 AS grams\nFROM harvests\nWHERE crop = 'kale';", lang:"sql", label:"Kilograms to grams"},
       {code:"crop  grams\nkale  3500\nkale  1500", lang:"txt", label:"Output (2 rows)"},
       "Without `AS grams`, the heading would be `kg * 1000`. The calculation happens on each row, and the stored data doesn’t change. You can also sort by an alias: `ORDER BY grams`.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "How many years has each member been in the club, by the end of 2026? Type this and run it:",
       {code:"SELECT name, 2026 - joined AS years\nFROM members\nORDER BY years DESC;", lang:"sql", label:"Type this"},
       {code:"name   years\nChen   7\nEitan  6\nAma    5\nDana   3\nBilal  2\nFatou  1", lang:"txt", label:"Output (6 rows)"},
@@ -487,9 +483,9 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l2-x8", after:5, type:"explain", q:"Explain why `SELECT crop, kg FROM harvests ORDER BY kg DESC LIMIT 3;` returns the three heaviest harvests, and why `LIMIT` has to come after `ORDER BY`.", hint:"The order clauses are written in isn’t the order they run in.", model:"The database doesn’t run clauses in the order they’re written. It first finds the table (FROM), keeps rows that pass any WHERE, chooses the columns (SELECT), sorts them (ORDER BY) and only then cuts the result (LIMIT). So `LIMIT 3` keeps the top three of the sorted list: squash 10.5, tomatoes 8 and squash 6.5. Cutting before sorting would just keep three arbitrary rows, because without ORDER BY row order is undefined. That’s why SQL requires LIMIT after ORDER BY.", points:["Gives the running order: FROM, WHERE, SELECT, ORDER BY, LIMIT", "Says LIMIT cuts the already sorted result", "Explains that without sorting, row order is undefined", "Names the three heaviest harvests (or says the top three by weight)"]}
    ],
-   apply:{intro:"Both tasks work on a phone, in the Data Lab.", tasks:[
-     {t:"Solve the sorting challenges (works on a phone, about 10 minutes)", how:["In **Labs → Data Lab**, do **ORDER BY: newest members first** and **The three biggest harvests**.","Press ▶ Run before Check, and compare the order of the rows with what you expected."]},
-     {t:"Top lists of your own (works on a phone, about 15 minutes)", how:["In the SQL scratchpad, write and run three queries. (a) The two lightest harvests, showing crop and kg. (b) Each bed once, A to Z (use `DISTINCT`). (c) The crop of each harvest from July 2026, heaviest first, with the weight in grams as a second column called grams.","Compare with the proof below.","Then make one mistake on purpose: put `LIMIT` before `ORDER BY`, and read the error."], write:"My three queries and their results…"}
+   apply:{intro:"", tasks:[
+     {t:"Solve the sorting challenges", how:["In **Labs → Data Lab**, do **ORDER BY: newest members first** and **The three biggest harvests**.","Press ▶ Run before Check, and compare the order of the rows with what you expected."]},
+     {t:"Top lists of your own", how:["In the SQL scratchpad, write and run three queries. (a) The two lightest harvests, showing crop and kg. (b) Each bed once, A to Z (use `DISTINCT`). (c) The crop of each harvest from July 2026, heaviest first, with the weight in grams as a second column called grams.","Compare with the proof below.","Then make one mistake on purpose: put `LIMIT` before `ORDER BY`, and read the error."], write:"My three queries and their results…"}
    ], proof:"Two solved challenges. (a) beans 1, kale 1.5; (b) East, North, South; (c) tomatoes 5500, tomatoes 4000, beans 3000."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (section “Sorting results”)"},{book:"swc", where:"Databases and SQL → “Sorting and Removing Duplicates” and “Calculating New Values”"}]
   },
@@ -504,7 +500,6 @@ ICA.addUnit({
    learn:[
     {h:"Aggregates: many rows in, one row out", body:[
       {lead:"So far every query returned one result row per stored row. Aggregate functions do the opposite: they turn many rows into one answer."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, four Lab challenges, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       {code:"SELECT COUNT(*), SUM(kg), AVG(kg), MIN(kg), MAX(kg)\nFROM harvests;", lang:"sql", label:"Five summaries of the harvests"},
       {code:"COUNT(*)  SUM(kg)  AVG(kg)  MIN(kg)  MAX(kg)\n10        46       4.6      1        10.5", lang:"txt", label:"Output (1 row)"},
       "An [[aggregate-function]] takes a whole column and returns one value. `COUNT(*)` counts rows. `SUM` adds the values. `AVG` gives the mean (the sum divided by the count). `MIN` and `MAX` give the smallest and largest. Ten harvests weighed 46 kg in total, 4.6 kg on average.",
@@ -515,13 +510,13 @@ ICA.addUnit({
       {code:"SELECT COUNT(*) FROM harvests WHERE kg > 3;", lang:"sql", label:"Count after filtering"},
       {code:"COUNT(*)\n6", lang:"txt", label:"Output (1 row)"},
       "With `kg >= 3` it would be 7, because one harvest of beans weighed exactly 3 kg.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type this and run it. It counts the beans harvests and adds up their weight:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT COUNT(*), SUM(kg) FROM harvests\nWHERE crop = 'beans';", lang:"sql", label:"Type this"},
       {code:"COUNT(*)  SUM(kg)\n3         6.5", lang:"txt", label:"Output (1 row)"},
       "Now add `, ROUND(AVG(kg), 2) AS avg_kg` after `SUM(kg)`. Expected third column: avg_kg 2.17 (6.5 ÷ 3 = 2.1666…).",
-      {lab:"dl-sql-count", t:"Lab challenge “COUNT: how many big harvests?” (works on a phone)"}
+      {lab:"dl-sql-count", t:"Lab challenge “COUNT: how many big harvests?”"}
     ]},
     {h:"GROUP BY: one answer per group", body:[
       "Usually you want a summary **per something**: per crop, per bed, per month. [[group-by-sql|GROUP BY]] puts the rows into groups that share a value. Each aggregate then runs once per group.",
@@ -533,12 +528,12 @@ ICA.addUnit({
       {ex:"Question: how many plots, and how much area, does each bed have?\n\nSELECT bed, COUNT(*) AS plots, SUM(size_m2) AS area\nFROM plots\nGROUP BY bed;\n\nbed    plots  area\nEast   1      10\nNorth  2      10\nSouth  2      13", mono:true, label:"Worked example"},
       "Read it group by group. The North bed holds plots 1 and 2 (6 + 4 = 10 m²). The South bed holds plots 3 and 4 (8 + 5 = 13 m²). The East bed has only plot 5 (10 m²). North and East have the same area but different numbers of plots. One query gives two summaries, and each row of the result stands for a whole bed.",
       "You can group by more than one column. `GROUP BY crop, month` gives one row for each crop in each month: 8 rows on the garden data, such as beans 2026-06 with 3.5 kg.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "How many harvests were there in each month? Type this and run it:",
       {code:"SELECT month, COUNT(*) AS harvests\nFROM harvests\nGROUP BY month\nORDER BY month;", lang:"sql", label:"Type this"},
       {code:"month    harvests\n2026-05  1\n2026-06  3\n2026-07  3\n2026-08  2\n2026-09  1", lang:"txt", label:"Output (5 rows)"},
       "Now change `COUNT(*) AS harvests` to `SUM(kg) AS kg`. Expected: 3.5, 5, 12.5, 18.5 and 6.5. August (2026-08) was the heaviest month.",
-      {lab:"dl-sql-groupby", t:"Lab challenge “GROUP BY: total per crop” (works on a phone)"}
+      {lab:"dl-sql-groupby", t:"Lab challenge “GROUP BY: total per crop”"}
     ]},
     {h:"WHERE or HAVING?", body:[
       "Which crops totaled more than 10 kg? The obvious attempt fails:",
@@ -552,18 +547,18 @@ ICA.addUnit({
       {code:"crop      big\nsquash    2\ntomatoes  3", lang:"txt", label:"Output (2 rows)"},
       "WHERE first drops the light harvests. GROUP BY puts the rest into piles. HAVING keeps the piles of 2 or more.",
       {tip:"SQLite also lets HAVING use an alias made in SELECT: `SUM(kg) AS total … HAVING total > 10` works, and the Data Carpentry lesson uses this style. PostgreSQL rejected it in our test (“column \"total\" does not exist”). Repeating `SUM(kg)` works everywhere."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Go back to your query from Your turn 2 (harvests per month, with `COUNT(*) AS harvests`). Add one line before `ORDER BY month`:",
       {code:"SELECT month, COUNT(*) AS harvests\nFROM harvests\nGROUP BY month\nHAVING COUNT(*) > 2\nORDER BY month;", lang:"sql", label:"Type this"},
       {code:"month    harvests\n2026-06  3\n2026-07  3", lang:"txt", label:"Output (2 rows)"},
       "Now move the condition into WHERE (`WHERE COUNT(*) > 2`, before GROUP BY) and run it. Read the error: “misuse of aggregate: COUNT()”. Move it back.",
-      {lab:"dl-sql-having", t:"Lab challenge “HAVING: crops over 10 kg” (works on a phone)"}
+      {lab:"dl-sql-having", t:"Lab challenge “HAVING: crops over 10 kg”"}
     ]},
     {h:"Reading error messages", body:[
       "When a query fails, SQLite names the problem. The Data Lab shows the message after “SQLite says:”, with a plain-language note. The common ones:",
       {table:[["SQLite says","Usual cause"],["no such column: beans","Text without quotes, or a misspelled column name"],["no such table: harvest","A misspelled table name"],["near \"FROM\": syntax error","Something wrong just before FROM, often a stray comma"],["unrecognized token","A quote that was opened but never closed"],["misuse of aggregate: COUNT()","An aggregate in WHERE; use HAVING after GROUP BY"],["ambiguous column name: id","Two joined tables share a column name (Lesson 7)"]]},
       "Read the message, look just before the word it quotes, and change one thing at a time. The next challenge starts with a broken query. Run it first, read the error, then fix it.",
-      {lab:"dl-sql-fix", t:"Lab challenge “Fix the query” (works on a phone)"}
+      {lab:"dl-sql-fix", t:"Lab challenge “Fix the query”"}
     ]}
    ],
    try:[
@@ -605,8 +600,8 @@ ICA.addUnit({
     {id:"t3u9-l3-x8", after:3, type:"explain", q:"To find crops whose harvests totaled more than 10 kg, explain why `WHERE SUM(kg) > 10` fails but `HAVING SUM(kg) > 10` after `GROUP BY crop` works.", model:"WHERE runs before grouping. It checks single rows one at a time, when no group totals exist yet. So an aggregate like `SUM(kg)` has nothing to test, and SQLite reports “misuse of aggregate”. GROUP BY then splits the rows into crops, and the aggregates are worked out per group. HAVING runs after grouping, so it can filter whole groups by their totals. Here that gives squash (17 kg) and tomatoes (17.5 kg). A query can use both: WHERE to filter rows, HAVING to filter groups.", points:["Says WHERE filters single rows before groups exist", "Says GROUP BY works out the aggregates per group", "Says HAVING filters groups after grouping", "Mentions that both can be used in one query, or names the result"]}
    ],
    apply:{intro:"Use the Data Lab on any device. Try each challenge before opening a hint.", tasks:[
-     {t:"Solve the summary challenges (works on a phone, about 15 minutes)", how:["In **Labs → Data Lab**, do **COUNT: how many big harvests?**, **GROUP BY: total per crop**, **HAVING: crops over 10 kg** and **Fix the query**.","For **Fix the query**, press ▶ Run first and read the error before you change anything.","After each pass, read the explanation: some mention a rule that SQLite doesn’t check."]},
-     {t:"Two summaries of your own (works on a phone, about 10 minutes)", how:["In the SQL scratchpad, write a query that shows each crop’s average harvest, rounded to 2 decimal places, highest first. Use `ROUND(AVG(kg), 2) AS avg_kg` and `ORDER BY avg_kg DESC`.","Write a second query that shows each bed with its number of plots, only for beds with exactly one plot.","Compare with the proof below."], write:"My two queries and their results…"}
+     {t:"Solve the summary challenges", how:["In **Labs → Data Lab**, do **COUNT: how many big harvests?**, **GROUP BY: total per crop**, **HAVING: crops over 10 kg** and **Fix the query**.","For **Fix the query**, press ▶ Run first and read the error before you change anything.","After each pass, read the explanation: some mention a rule that SQLite doesn’t check."]},
+     {t:"Two summaries of your own", how:["In the SQL scratchpad, write a query that shows each crop’s average harvest, rounded to 2 decimal places, highest first. Use `ROUND(AVG(kg), 2) AS avg_kg` and `ORDER BY avg_kg DESC`.","Write a second query that shows each bed with its number of plots, only for beds with exactly one plot.","Compare with the proof below."], write:"My two queries and their results…"}
    ], proof:"Four solved challenges. Average per crop: squash 8.5, tomatoes 5.83, kale 2.5, beans 2.17. Beds with exactly one plot (`HAVING COUNT(*) = 1`): East, 1."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Aggregations” (sections “Using built-in statistical functions”, “The GROUP BY clause to summarise data” and “Using the HAVING clause”)", note:"Its HAVING example uses a column alias, which SQLite allows and some other databases don’t."},{book:"swc", where:"Databases and SQL → “Aggregation”"}]
   },
@@ -621,7 +616,6 @@ ICA.addUnit({
    learn:[
     {h:"What NULL means", body:[
       {lead:"NULL is SQL’s marker for a missing value: unknown, not recorded, or not applicable."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice includes three Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "Eitan’s `plot_id` is [[null-sql|NULL]] because he has no plot. NULL isn’t zero, isn’t empty text and isn’t the word “NULL”. It’s the absence of a value. (Unit 2 recommended NULL as the way to mark [[missing-value|missing values]] in data that will go into a database.)",
       "The main rule: **a comparison with NULL gives NULL**, which SQL reads as “unknown”. Is an unknown plot number equal to 3? Unknown. Is it different from 3? Also unknown. Even `NULL = NULL` is unknown: two missing values aren’t known to be the same.",
       {code:"SELECT NULL = NULL, NULL + 1, NULL IS NULL;", lang:"sql", label:"Three tests with NULL"},
@@ -630,9 +624,9 @@ ICA.addUnit({
     ]},
     {h:"NULL in a WHERE test", body:[
       "WHERE keeps a row only when its condition is **true**. Rows where the condition is false or unknown are dropped. So `WHERE plot_id = NULL` never finds anything:",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type this and run it:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT name FROM members WHERE plot_id = NULL;", lang:"sql", label:"Type this"},
       {code:"name", lang:"txt", label:"Output (0 rows)"},
       "No error, and no rows: the Lab shows the heading `name` and “0 rows.”. Now change `= NULL` to `IS NULL` and run it again. Expected: Eitan."
@@ -646,12 +640,12 @@ ICA.addUnit({
       {code:"name\nAma\nBilal\nDana\nFatou", lang:"txt", label:"Output (4 rows)"},
       {fig:'<svg viewBox="0 0 340 236"><text x="12" y="20">WHERE plot_id != 3, row by row</text><rect class="d-sage" x="12" y="34" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="54">TRUE: kept</text><text x="22" y="74" class="s">Ama (1), Bilal (2), Dana (4), Fatou (5)</text><rect class="d-rose" x="12" y="96" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="116">FALSE: dropped</text><text x="22" y="136" class="s">Chen (3)</text><rect class="d-gold" x="12" y="158" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="178">UNKNOWN: dropped too</text><text x="22" y="198" class="s">Eitan (NULL): is “no value” different from 3?</text><text x="12" y="230" class="s">WHERE keeps only the rows where the test is TRUE.</text></svg>', alt:"The condition plot_id != 3 sorts the six members into three boxes. TRUE, kept: Ama, Bilal, Dana and Fatou. FALSE, dropped: Chen. UNKNOWN, also dropped: Eitan, whose plot_id is NULL.", cap:"A condition can be true, false or unknown. WHERE keeps only the true rows, so NULLs fall out without any warning."},
       "Eitan’s NULL isn’t “not 3”; it’s unknown, so his row is dropped. If you mean “anyone not on plot 3, including people with no plot”, say so: `WHERE plot_id != 3 OR plot_id IS NULL`. `NOT IN (1, 2)` drops NULLs in the same way.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type this query, which adds the extra test, and run it:",
       {code:"SELECT name FROM members\nWHERE plot_id != 3 OR plot_id IS NULL;", lang:"sql", label:"Type this"},
       {code:"name\nAma\nBilal\nDana\nEitan\nFatou", lang:"txt", label:"Output (5 rows)"},
       "Five names, with Eitan back. Now try `WHERE plot_id NOT IN (1, 2)`. Expected: Chen, Dana and Fatou, without Eitan. How would you bring him back? (Add `OR plot_id IS NULL` again.)",
-      {lab:"dl-sql-null", t:"Lab challenge “NULL: members without a plot” (works on a phone)"}
+      {lab:"dl-sql-null", t:"Lab challenge “NULL: members without a plot”"}
     ]},
     {h:"NULL inside summaries", body:[
       {code:"SELECT COUNT(*), COUNT(plot_id), COUNT(DISTINCT plot_id)\nFROM members;", lang:"sql", label:"Three ways to count"},
@@ -670,7 +664,7 @@ ICA.addUnit({
       {code:"SELECT SUM(kg), TOTAL(kg), COUNT(*)\nFROM harvests WHERE crop = 'peas';", lang:"sql", label:"No peas at all"},
       {code:"SUM(kg)  TOTAL(kg)  COUNT(*)\nNULL     0          0", lang:"txt", label:"Output (1 row)"},
       "For display, `COALESCE(a, b)` gives the first value that isn’t NULL. `COALESCE(plot_id, 'none yet')` shows the plot number, or “none yet” when there is none. (SQLite lets you mix a number and text here. PostgreSQL refused it in our test, because both values must have the same type.)",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Type this and run it:",
       {code:"SELECT name, COALESCE(plot_id, 'none yet') AS plot\nFROM members;", lang:"sql", label:"Type this"},
       {code:"name   plot\nAma    1\nBilal  2\nChen   3\nDana   4\nEitan  none yet\nFatou  5", lang:"txt", label:"Output (6 rows)"},
@@ -712,9 +706,9 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l8-x3", after:4, type:"explain", q:"Ana runs `SELECT AVG(score) FROM survey;` on 50 answers. 10 people left the score blank, stored as NULL, and the result is 72. Write one or two sentences that report this result honestly, and explain why the number of rows matters.", model:"“The average score was 72, based on the 40 people who answered the question (10 of 50 left it blank).” AVG skips NULLs, so the average describes only the 40 answers that exist. If the 10 who skipped are different in some way, the average could be misleading, so a reader needs the denominator to judge it.", points:["Gives the average with its denominator (40 answers, or 40 of 50)", "Says AVG skips the NULLs", "Mentions that the missing answers could make the average misleading, or that readers need the count to judge it"]}
    ],
-   apply:{intro:"Both tasks work on a phone, in the Data Lab.", tasks:[
-     {t:"Solve the NULL challenge (works on a phone, about 5 minutes)", how:["In **Labs → Data Lab**, do **NULL: members without a plot**.","Before you press Check, try `= NULL` once and press ▶ Run, so you see the empty result for yourself."]},
-     {t:"Count with and without the missing value (works on a phone, about 15 minutes)", how:["In the SQL scratchpad, write a query that shows, in one row: the number of members, the number with a plot, and the number without one. Hint: `COUNT(*)`, `COUNT(plot_id)`, and `COUNT(*) - COUNT(plot_id)`.","Write a query that lists every member’s name with their plot number, showing 0 instead of NULL. Use `COALESCE`.","Write one sentence that reports the share of members with a plot, with its denominator."], write:"My queries, their results and my sentence…"}
+   apply:{intro:"", tasks:[
+     {t:"Solve the NULL challenge", how:["In **Labs → Data Lab**, do **NULL: members without a plot**.","Before you press Check, try `= NULL` once and press ▶ Run, so you see the empty result for yourself."]},
+     {t:"Count with and without the missing value", how:["In the SQL scratchpad, write a query that shows, in one row: the number of members, the number with a plot, and the number without one. Hint: `COUNT(*)`, `COUNT(plot_id)`, and `COUNT(*) - COUNT(plot_id)`.","Write a query that lists every member’s name with their plot number, showing 0 instead of NULL. Use `COALESCE`.","Write one sentence that reports the share of members with a plot, with its denominator."], write:"My queries, their results and my sentence…"}
    ], proof:"The challenge solved. One row: 6, 5, 1. The COALESCE query shows Eitan with 0. A sentence such as “5 of the 6 members (83%) have a plot.”"},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Missing Data”"},{book:"swc", where:"Databases and SQL → “Missing Data”"}]
   },
@@ -730,7 +724,6 @@ ICA.addUnit({
    learn:[
     {h:"Why join?", body:[
       {lead:"The garden database stores each fact once. The price is that answers are spread across tables."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "The harvests table knows that harvest 5 was 8 kg of tomatoes from member 3. It doesn’t know member 3’s name; that is in members. To answer “who grew what?”, you have to put matching rows from the two tables side by side. That’s a [[join]].",
       "In a spreadsheet you’d use a [[lookup]] (XLOOKUP or VLOOKUP) to bring each name across. A join does the same job for whole tables at the same time, and it’s written as part of the query, so nothing is copied into the data."
     ]},
@@ -744,19 +737,19 @@ ICA.addUnit({
         "`JOIN` on its own means `INNER JOIN`: only pairs that match are kept."
       ]},
       {fig:'<svg viewBox="0 0 340 300"><text x="72" y="20" text-anchor="middle" class="s">harvests (member_id)</text><text x="268" y="20" text-anchor="middle" class="s">members (id, name)</text><rect class="d-panel" x="12" y="32" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="49">h1 · beans · 1</text><rect class="d-panel" x="12" y="62" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="79">h3 · beans · 2</text><rect class="d-panel" x="12" y="92" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="109">h5 · tomat. · 3</text><rect class="d-panel" x="12" y="122" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="139">h7 · squash · 5</text><rect class="d-panel" x="12" y="152" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="169">h9 · tomat. · 6</text><rect class="d-lup" x="208" y="32" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="49">1 Ama</text><rect class="d-lup" x="208" y="62" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="79">2 Bilal</text><rect class="d-lup" x="208" y="92" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="109">3 Chen</text><rect class="d-lup" x="208" y="122" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="139">5 Eitan</text><rect class="d-lup" x="208" y="152" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="169">6 Fatou</text><path class="d-ink" d="M132,44 H208 M132,74 H208 M132,104 H208 M132,134 H208 M132,164 H208" stroke-width="2"/><text x="170" y="196" text-anchor="middle" class="s">ON harvests.member_id = members.id</text><rect class="d-sage" x="12" y="210" width="316" height="80" rx="8" stroke-width="1.5"/><text x="22" y="230">Result: one row per matched pair</text><text x="22" y="250" class="s">Ama beans · Bilal beans · Chen tomatoes</text><text x="22" y="268" class="s">Eitan squash · Fatou tomatoes</text><text x="22" y="284" class="s">(5 of the 10 harvests shown)</text></svg>', alt:"Five harvest rows on the left, each with its member_id: h1 beans 1, h3 beans 2, h5 tomatoes 3, h7 squash 5, h9 tomatoes 6. Five member rows on the right: 1 Ama, 2 Bilal, 3 Chen, 5 Eitan, 6 Fatou. Lines join each harvest to the member whose id equals its member_id. Below, the result has one row per matched pair.", cap:"The ON rule matches each harvest’s member_id with a member’s id. Each matched pair becomes one result row."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type the join from the previous card (here it is again) and run it. You can type it on one line. Use the `.` and `=` keys in the row under the box.",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT members.name, harvests.crop, harvests.kg\nFROM harvests\nJOIN members ON harvests.member_id = members.id;", lang:"sql", label:"Type this"},
       "Check: 10 rows, starting with Ama beans 2.5. Then add `WHERE members.name = 'Chen'` at the end, before the semicolon. Expected: Chen kale 3.5 and Chen tomatoes 8. Everything from Lessons 2 to 6 works on a joined result.",
-      {lab:"dl-sql-join", t:"Lab challenge “JOIN: who grew what” (works on a phone)"}
+      {lab:"dl-sql-join", t:"Lab challenge “JOIN: who grew what”"}
     ]},
     {h:"Short names for tables", body:[
       "Long table names get tiring, so joins usually give each table a short **alias** with `AS`, like the column aliases in Lesson 4. `FROM harvests AS h` means “in this query, h stands for harvests”. This version also sorts and keeps the top three:",
       {code:"SELECT m.name, h.crop, h.kg\nFROM harvests AS h\nJOIN members AS m ON h.member_id = m.id\nORDER BY h.kg DESC\nLIMIT 3;", lang:"sql", label:"The three heaviest harvests, with names"},
       {code:"name   crop      kg\nEitan  squash    10.5\nChen   tomatoes  8\nDana   squash    6.5", lang:"txt", label:"Output (3 rows)"},
       "Once a table has an alias, use the alias everywhere in that query: `m.name`, not `members.name`. Choose short letters that remind you of the table.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Members are also linked to plots: `members.plot_id` points at `plots.id`. Which bed is each member on, and how big is the plot? Type this and run it:",
       {code:"SELECT m.name, p.bed, p.size_m2\nFROM members AS m\nJOIN plots AS p ON m.plot_id = p.id;", lang:"sql", label:"Type this"},
       {code:"name   bed    size_m2\nAma    North  6\nBilal  North  4\nChen   South  8\nDana   South  5\nFatou  East   10", lang:"txt", label:"Output (5 rows)"},
@@ -773,7 +766,7 @@ ICA.addUnit({
       {code:"SQLite says: ambiguous column name: id", lang:"txt", label:"Output (an error)"},
       "Write `members.id` (or `m.id`), and it runs.",
       {key:"Check the size of every join result. Each harvest belongs to exactly one member, so harvests joined to members should have exactly as many rows as harvests: 10. A different number means the ON is wrong or the keys aren’t what you think."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Count the rows with and without a matching rule. Type these one at a time and run each:",
       {code:"SELECT COUNT(*) FROM members, harvests;", lang:"sql", label:"Type this first"},
       {code:"COUNT(*)\n60", lang:"txt", label:"Output (1 row)"},
@@ -813,8 +806,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use the Data Lab on any device. After each join, check the number of rows against what you expect. The Data Lab prints the count under each result. It shows the first 50 rows, then “…and 10 more rows.” for a 60-row result.", tasks:[
-     {t:"Solve the JOIN challenge (works on a phone, about 10 minutes)", how:["In **Labs → Data Lab**, do **JOIN: who grew what**.","Before you press Check, press ▶ Run and count the rows. You should see 10."]},
-     {t:"Questions that need two tables (works on a phone, about 15 minutes)", how:["In the SQL scratchpad, write a join for each question and run it. (a) The names of the members who grew tomatoes, with the kg. (b) Every harvest from the South bed: crop and kg. This needs two joins: harvests to members, then members to plots. Start from `FROM harvests AS h JOIN members AS m ON h.member_id = m.id JOIN plots AS p ON m.plot_id = p.id`.","Check each row count: does it make sense?","Then remove the ON part of one join on purpose, and see how many rows appear."], write:"My two queries, their row counts, and what happened without ON…"}
+     {t:"Solve the JOIN challenge", how:["In **Labs → Data Lab**, do **JOIN: who grew what**.","Before you press Check, press ▶ Run and count the rows. You should see 10."]},
+     {t:"Questions that need two tables", how:["In the SQL scratchpad, write a join for each question and run it. (a) The names of the members who grew tomatoes, with the kg. (b) Every harvest from the South bed: crop and kg. This needs two joins: harvests to members, then members to plots. Start from `FROM harvests AS h JOIN members AS m ON h.member_id = m.id JOIN plots AS p ON m.plot_id = p.id`.","Check each row count: does it make sense?","Then remove the ON part of one join on purpose, and see how many rows appear."], write:"My two queries, their row counts, and what happened without ON…"}
    ], proof:"The JOIN challenge solved. (a) Ama 4, Chen 8, Fatou 5.5 (3 rows). (b) kale 3.5, tomatoes 8, beans 3, squash 6.5 (4 rows: Chen’s and Dana’s harvests)."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Joins” (sections “About table joins” and “Different join types”)"},{book:"swc", where:"Databases and SQL → “Combining Data”"}]
   },
@@ -830,15 +823,14 @@ ICA.addUnit({
    learn:[
     {h:"LEFT JOIN: keep every row of the first table", body:[
       {lead:"An inner join keeps only rows that find a partner. Sometimes the rows without a partner are exactly the ones you need."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "In Lesson 7, the inner join of members and plots returned 5 rows: Eitan vanished. His plot_id is NULL, which matches no plot. Often that’s what you want. When it isn’t, use a [[left-join|LEFT JOIN]]. It keeps **every row of the first (left) table**, and fills the other table’s columns with NULL where nothing matches:",
       {code:"SELECT m.name, p.bed\nFROM members AS m\nLEFT JOIN plots AS p ON m.plot_id = p.id;", lang:"sql", label:"Every member, with a bed if they have one"},
       {code:"name   bed\nAma    North\nBilal  North\nChen   South\nDana   South\nEitan  NULL\nFatou  East", lang:"txt", label:"Output (6 rows)"},
       {fig:'<svg viewBox="0 0 340 350"><text x="72" y="26" text-anchor="middle" class="s">members (plot_id)</text><text x="268" y="26" text-anchor="middle" class="s">plots (id, bed)</text><rect class="d-panel" x="12" y="38" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="55">Ama · 1</text><rect class="d-panel" x="12" y="68" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="85">Bilal · 2</text><rect class="d-panel" x="12" y="98" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="115">Chen · 3</text><rect class="d-panel" x="12" y="128" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="145">Dana · 4</text><rect class="d-rose" x="12" y="158" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="175">Eitan · NULL</text><rect class="d-panel" x="12" y="188" width="120" height="24" rx="6" stroke-width="1.5"/><text x="22" y="205">Fatou · 5</text><rect class="d-panel" x="208" y="38" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="55">1 North</text><rect class="d-panel" x="208" y="68" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="85">2 North</text><rect class="d-panel" x="208" y="98" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="115">3 South</text><rect class="d-panel" x="208" y="128" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="145">4 South</text><rect class="d-panel" x="208" y="188" width="120" height="24" rx="6" stroke-width="1.5"/><text x="218" y="205">5 East</text><path class="d-ink" d="M132,50 H208 M132,80 H208 M132,110 H208 M132,140 H208 M132,200 H208" stroke-width="2"/><text x="170" y="175" text-anchor="middle" class="s">no match</text><rect class="d-sage" x="12" y="234" width="316" height="48" rx="8" stroke-width="1.5"/><text x="22" y="254">JOIN: 5 rows</text><text x="22" y="272" class="s">only matched pairs; Eitan is dropped</text><rect class="d-gold" x="12" y="292" width="316" height="48" rx="8" stroke-width="1.5"/><text x="22" y="312">LEFT JOIN: 6 rows</text><text x="22" y="330" class="s">every member kept; Eitan’s bed is NULL</text></svg>', alt:"Members on the left, plots on the right, with lines joining Ama to plot 1, Bilal to 2, Chen to 3, Dana to 4 and Fatou to 5. Eitan, with plot_id NULL, has no line. Below: JOIN gives 5 rows and drops Eitan; LEFT JOIN gives 6 rows and shows Eitan’s bed as NULL.", cap:"The same ON rule, two kinds of join. An inner join keeps matched pairs only; a left join also keeps unmatched rows from the left table."},
       "The order of the tables matters. The table written first (after FROM) is the left one, and it’s kept whole. `FROM plots LEFT JOIN members` would keep every plot instead, and Eitan wouldn’t appear.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type the LEFT JOIN from the previous card and run it:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT m.name, p.bed\nFROM members AS m\nLEFT JOIN plots AS p ON m.plot_id = p.id;", lang:"sql", label:"Type this"},
       "Check: 6 rows, Eitan with NULL. Then delete the word `LEFT` and run it again: 5 rows."
     ]},
@@ -856,7 +848,7 @@ ICA.addUnit({
       {code:"name   bed\nAma    North\nBilal  North\nChen   NULL\nDana   NULL\nEitan  NULL\nFatou  NULL", lang:"txt", label:"Output (6 rows)"},
       {key:"In a left join, ON decides what counts as a match; WHERE then filters the finished rows. Test the right-hand table in WHERE only when you want unmatched rows to go (or with IS NULL, when you want only them)."},
       "There are also `RIGHT JOIN` (keep every row of the right table) and `FULL OUTER JOIN` (keep unmatched rows from both). SQLite added both in version 3.39.0 (2022), so older SQLite tools may not have them. A right join is a left join with the tables swapped, so most people write left joins only.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type the “members without a plot” query from the previous card and run it. Expected: Eitan.",
       {code:"SELECT m.name\nFROM members AS m\nLEFT JOIN plots AS p ON m.plot_id = p.id\nWHERE p.id IS NULL;", lang:"sql", label:"Type this"},
       "Then change the last line to `WHERE p.id IS NOT NULL`. Expected: the other 5 members, the same as an inner join."
@@ -873,7 +865,7 @@ ICA.addUnit({
       {code:"SELECT m.name, COUNT(h.id) AS harvests, TOTAL(h.kg) AS kg\nFROM members AS m\nLEFT JOIN harvests AS h ON h.member_id = m.id\nGROUP BY m.id, m.name\nORDER BY kg DESC;", lang:"sql", label:"Harvests and kilograms per member"},
       {code:"name   harvests  kg\nChen   2         11.5\nEitan  1         10.5\nDana   2         9.5\nAma    2         6.5\nFatou  1         5.5\nBilal  2         2.5", lang:"txt", label:"Output (6 rows)"},
       "`COUNT(h.id)` counts real harvests, so a member with none would show 0. `COUNT(*)` would show 1 for the NULL-filled row. `TOTAL` (Lesson 6) gives 0 instead of NULL. Grouping by `m.id` as well as `m.name` keeps two members who share a name apart. On the garden data every member has at least one harvest. The Data Lab’s second test database includes one who doesn’t, which is why its JOIN challenge catches a left join from members.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type the bed query with two inner joins from the previous card, and run it. Expected: 3 rows.",
       {code:"SELECT p.bed, SUM(h.kg) AS kg\nFROM harvests AS h\nJOIN members AS m ON h.member_id = m.id\nJOIN plots AS p ON m.plot_id = p.id\nGROUP BY p.bed\nORDER BY kg DESC;", lang:"sql", label:"Type this"},
       "Change the second `JOIN` to `LEFT JOIN` and run it again: 4 rows, one with bed NULL. Then check the total yourself: `SELECT SUM(kg) FROM harvests;` gives 46."
@@ -919,9 +911,9 @@ ICA.addUnit({
       {t:"size_m2 is stored as text", why:"Text would cause odd sorting, not a larger sum. The values are numbers."}
     ]}
    ],
-   apply:{intro:"The Data Lab has no LEFT JOIN challenge yet, so both tasks use the SQL scratchpad. Everything **works on a phone**.", tasks:[
-     {t:"Who is missing? (works on a phone, about 10 minutes)", how:["Write a left join that lists every plot with the name of its member: start `FROM plots AS p LEFT JOIN members AS m ON m.plot_id = p.id`. How many rows, and is anyone missing a member?","Write a query that lists the members who have **no harvests**, using `LEFT JOIN harvests` and `IS NULL`. On the garden data, the answer is no rows: every member has harvested."], write:"My two queries and what they showed…"},
-     {t:"Kilograms per square meter (works on a phone, about 15 minutes)", how:["Which member gets the most from each square meter of their plot? Start from this skeleton, and add the SELECT line and the rest: `FROM members AS m JOIN plots AS p ON m.plot_id = p.id JOIN harvests AS h ON h.member_id = m.id`.","Show `m.name` and `ROUND(SUM(h.kg) / p.size_m2, 2) AS kg_per_m2`. Group by `m.id, m.name, p.size_m2`, and sort highest first.","Explain in one sentence why Eitan isn’t in your result, and whether that’s right for this question."], write:"My query, the top member, and my sentence about Eitan…"}
+   apply:{intro:"The Data Lab has no LEFT JOIN challenge yet, so both tasks use the SQL scratchpad.", tasks:[
+     {t:"Who is missing?", how:["Write a left join that lists every plot with the name of its member: start `FROM plots AS p LEFT JOIN members AS m ON m.plot_id = p.id`. How many rows, and is anyone missing a member?","Write a query that lists the members who have **no harvests**, using `LEFT JOIN harvests` and `IS NULL`. On the garden data, the answer is no rows: every member has harvested."], write:"My two queries and what they showed…"},
+     {t:"Kilograms per square meter", how:["Which member gets the most from each square meter of their plot? Start from this skeleton, and add the SELECT line and the rest: `FROM members AS m JOIN plots AS p ON m.plot_id = p.id JOIN harvests AS h ON h.member_id = m.id`.","Show `m.name` and `ROUND(SUM(h.kg) / p.size_m2, 2) AS kg_per_m2`. Group by `m.id, m.name, p.size_m2`, and sort highest first.","Explain in one sentence why Eitan isn’t in your result, and whether that’s right for this question."], write:"My query, the top member, and my sentence about Eitan…"}
    ], proof:"Every plot has a member (5 rows: 1 Ama, 2 Bilal, 3 Chen, 4 Dana, 5 Fatou). The no-harvest query returns no rows. Kilograms per square meter: Dana 1.9, Chen 1.44, Ama 1.08, Bilal 0.63, Fatou 0.55. Eitan has no plot, so there is no area to divide by, and leaving him out is right for this question."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Joins” (section “Using different join types in analysing your data”)"},{book:"swc", where:"Databases and SQL → “Combining Data”"}]
   },
@@ -937,7 +929,7 @@ ICA.addUnit({
    learn:[
     {h:"Building a table in the Data Lab", body:[
       {lead:"So far you have only read tables. Two statements make your own: CREATE TABLE builds an empty table, and INSERT adds rows to it."},
-      "**Time for this lesson:** about 25 minutes of reading and about 75 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks. The Your turn tasks **work on a phone**. The DB Browser tasks **need a computer** and are optional (about 35 minutes more).",
+      "The DB Browser tasks **need a computer** and are optional (about 35 minutes more).",
       "Suppose a member kept the garden’s monthly rainfall (invented numbers). This builds a table for it and fills it:",
       {code:"CREATE TABLE rainfall (month TEXT, rain_mm INTEGER);\nINSERT INTO rainfall VALUES\n  ('2026-05', 62), ('2026-06', 48), ('2026-07', 21),\n  ('2026-08', 35), ('2026-09', 70);\nSELECT * FROM rainfall;", lang:"sql", label:"Three statements"},
       {code:"month    rain_mm\n2026-05  62\n2026-06  48\n2026-07  21\n2026-08  35\n2026-09  70", lang:"txt", label:"Output (5 rows)"},
@@ -950,9 +942,9 @@ ICA.addUnit({
       {table:[["Type","Holds","Garden example"],["INTEGER","Whole numbers","joined: 2021"],["REAL","Decimal numbers","kg: 2.5"],["TEXT","Text","crop: 'beans'"],["BLOB","Raw bytes, such as an image","(not used here)"],["NULL","No value (Lesson 6)","Eitan’s plot_id"]]},
       "Lesson 1 called the description of a database’s tables its [[schema-db|schema]]. CREATE TABLE statements are how a schema is written. The Data Lab builds the garden tables with three of them, such as `CREATE TABLE members (id INTEGER PRIMARY KEY, name TEXT, joined INTEGER, plot_id INTEGER);`. `PRIMARY KEY` marks the primary key (Lesson 1).",
       {fig:'<svg viewBox="0 0 340 282"><defs><marker id="t3u9r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="12" y="20">What happens when you press ▶ Run</text><rect class="d-lup" x="12" y="32" width="316" height="44" rx="8" stroke-width="1.5"/><text x="22" y="52">1. A fresh garden database</text><text x="22" y="68" class="s">members, plots, harvests, as always</text><path class="d-ink" d="M170,80 V98" stroke-width="2" marker-end="url(#t3u9r)"/><rect class="d-gold" x="12" y="102" width="316" height="44" rx="8" stroke-width="1.5"/><text x="22" y="122">2. Your statements, in order</text><text x="22" y="138" class="s">CREATE TABLE, INSERT, then SELECT</text><path class="d-ink" d="M170,150 V168" stroke-width="2" marker-end="url(#t3u9r)"/><rect class="d-sage" x="12" y="172" width="316" height="44" rx="8" stroke-width="1.5"/><text x="22" y="192">3. The last result is shown</text><text x="22" y="208" class="s">under Result, with its row count</text><path class="d-ink" d="M170,220 V238" stroke-width="2" marker-end="url(#t3u9r)"/><rect class="d-panel" x="12" y="242" width="316" height="36" rx="8" stroke-width="1.5"/><text x="22" y="265">4. The database is thrown away</text></svg>', alt:"Four steps. 1: a fresh garden database with members, plots and harvests. 2: your statements run in order: CREATE TABLE, INSERT, then SELECT. 3: the last result is shown under Result with its row count. 4: the database is thrown away.", cap:"Every Run starts again from step 1. To use your table, keep its CREATE TABLE and INSERT lines at the top of the box."},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, delete what’s in the box and type the three statements from the start of this lesson (here they are again). You can type each one on a single line. Press **▶ Run**. Expected: the 5 months, from 2026-05 (62) to 2026-09 (70).",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"CREATE TABLE rainfall (month TEXT, rain_mm INTEGER);\nINSERT INTO rainfall VALUES\n  ('2026-05', 62), ('2026-06', 48), ('2026-07', 21),\n  ('2026-08', 35), ('2026-09', 70);\nSELECT * FROM rainfall;", lang:"sql", label:"Type this"},
       "Now add one more row for October at the end of the INSERT: `, ('2026-10', 9)` just before the semicolon. Run it again: 6 rows. If several statements return a table, the Lab shows only the last one."
     ]},
@@ -961,7 +953,7 @@ ICA.addUnit({
       {code:"SELECT h.month, SUM(h.kg) AS kg, r.rain_mm\nFROM harvests AS h\nJOIN rainfall AS r ON r.month = h.month\nGROUP BY h.month, r.rain_mm\nORDER BY h.month;", lang:"sql", label:"Harvest and rain per month"},
       {code:"month    kg    rain_mm\n2026-05  3.5   62\n2026-06  5     48\n2026-07  12.5  21\n2026-08  18.5  35\n2026-09  6.5   70", lang:"txt", label:"Output (5 rows)"},
       "This join matches text with text (`'2026-07'` with `'2026-07'`), not a foreign key with a primary key. Any columns with the same meaning can be joined. With only five months, nobody should draw a conclusion about rain and harvests from this table.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Keep your CREATE TABLE and INSERT lines (with the five months) at the top of the box. Under them, type the join above, and run it. Expected: the 5 rows above. If you get “no such table: rainfall”, the CREATE TABLE line is missing or misspelled: each Run starts from a fresh database."
     ]},
     {h:"Types matter", body:[
@@ -974,7 +966,7 @@ ICA.addUnit({
       {code:"SQLite says: cannot store TEXT value in INTEGER column rainfall.rain_mm", lang:"txt", label:"Output (an error)"},
       "Keys are checked too. A primary key must be unique, so a second member with id 3 is refused:",
       {code:"SQLite says: UNIQUE constraint failed: members.id", lang:"txt", label:"Output (an error)"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type the “Numbers in a TEXT column” statements from the previous card and run them. Expected: 9 first.",
       {code:"CREATE TABLE rainfall (month TEXT, rain_mm TEXT);\nINSERT INTO rainfall VALUES\n  ('2026-05', 62), ('2026-06', 48), ('2026-07', 21),\n  ('2026-08', 35), ('2026-09', 70), ('2026-10', 9);\nSELECT * FROM rainfall ORDER BY rain_mm DESC;", lang:"sql", label:"Type this"},
       "Change `TEXT` to `INTEGER` for rain_mm and run again: 70 first. Then try adding a member: `INSERT INTO members VALUES (7, 'Gia', 2026, NULL); SELECT * FROM members;`. Expected: 7 rows, with Gia at the end. Change her id to 3 and run again: the UNIQUE error above."
@@ -1037,14 +1029,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"The first task works on a phone. The second needs a computer and is optional.", tasks:[
-     {t:"A table of your own (works on a phone, about 15 minutes)", how:["In the SQL scratchpad, create a small table about the garden, such as `tools (id INTEGER PRIMARY KEY, name TEXT, bed TEXT)`, and insert at least four rows.","Write two queries on it: one with WHERE and one with GROUP BY bed and COUNT(*).","Keep the CREATE TABLE and INSERT lines at the top for every Run."], write:"My CREATE TABLE, INSERT and two queries, with results…"},
-     {t:"Install DB Browser for SQLite (optional, needs a computer, about 15 minutes)", how:{
+     {t:"A table of your own", how:["In the SQL scratchpad, create a small table about the garden, such as `tools (id INTEGER PRIMARY KEY, name TEXT, bed TEXT)`, and insert at least four rows.","Write two queries on it: one with WHERE and one with GROUP BY bed and COUNT(*).","Keep the CREATE TABLE and INSERT lines at the top for every Run."], write:"My CREATE TABLE, INSERT and two queries, with results…"},
+     {t:"Install DB Browser for SQLite (optional; needs a computer)", how:{
        win:["These steps are for Windows 10 and 11. Go to **sqlitebrowser.org/dl** and download the **Standard installer for 64-bit Windows** (an .msi file). Check the page for the current version.","Run it and follow the steps.","If there’s no desktop icon, open the Start menu and type **DB Browser** to find it."],
        mac:["Go to **sqlitebrowser.org/dl** and download the macOS version (a .dmg file).","Open the .dmg and drag **DB Browser for SQLite** into **Applications**.","Open it from Applications. The first time, macOS asks whether you’re sure you want to open an app downloaded from the internet: click **Open**. If macOS says it can’t be opened or checked, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**."],
        chromeos:["Turn on Linux: **Settings → About ChromeOS → Developers → Linux development environment → Set up**. If the option is missing, your administrator may have turned Linux off. Use the Data Lab instead.","Open the **Terminal** app and type `sudo apt update`, then `sudo apt install sqlitebrowser`. (`sudo` runs a command with administrator rights inside Linux; only use it for commands you understand.)","Open **DB Browser for SQLite** from the Launcher’s Linux apps folder. Its version may be older than the website’s; that’s fine for this unit."],
        phone:["iPhone and Android: DB Browser for SQLite has no phone version.","Use the Data Lab for every query in this unit, as in the first task.","Read the computer steps so you know what to expect later."]
      }},
-     {t:"Build the garden database and import a CSV (optional, needs a computer, about 20 minutes)", how:["In DB Browser, click **New Database** and save the file as `garden.sqlite`. If a window for defining a table opens, click **Cancel**.","Open the **Execute SQL** tab, paste the garden script from this lesson and press ▶ to run it. Click **Write Changes**.","Make `rainfall.csv`: type the six lines from this lesson into a plain-text editor (Notepad on Windows; TextEdit on a Mac after **Format → Make Plain Text**).","Choose **File → Import → Table from CSV file…** and pick the file. Check that **Column names in first line** is checked and the separator is a comma. Then click **OK**.","In **Database Structure**, expand the rainfall table and check the type of rain_mm. If it isn’t INTEGER, fix it with **Modify Table…**. Then click **Write Changes**.","In **Execute SQL**, run the month join from this lesson and compare your result with the one shown. (DB Browser may show whole numbers stored as REAL with a decimal point, such as 5.0.)"], write:"What I checked, and anything that surprised me…"}
+     {t:"Build the garden database and import a CSV (optional; needs a computer)", how:["In DB Browser, click **New Database** and save the file as `garden.sqlite`. If a window for defining a table opens, click **Cancel**.","Open the **Execute SQL** tab, paste the garden script from this lesson and press ▶ to run it. Click **Write Changes**.","Make `rainfall.csv`: type the six lines from this lesson into a plain-text editor (Notepad on Windows; TextEdit on a Mac after **Format → Make Plain Text**).","Choose **File → Import → Table from CSV file…** and pick the file. Check that **Column names in first line** is checked and the separator is a comma. Then click **OK**.","In **Database Structure**, expand the rainfall table and check the type of rain_mm. If it isn’t INTEGER, fix it with **Modify Table…**. Then click **Write Changes**.","In **Execute SQL**, run the month join from this lesson and compare your result with the one shown. (DB Browser may show whole numbers stored as REAL with a decimal point, such as 5.0.)"], write:"What I checked, and anything that surprised me…"}
    ], proof:"On a phone: your own table and two queries with results. On a computer: a garden.sqlite file with four tables (members, plots, harvests and rainfall), and the month join’s result: 2026-07 had 12.5 kg with 21 mm of rain, 2026-08 had 18.5 kg with 35 mm."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Using DB Browser for SQLite” and “Creating tables and views” (section “Using the DB Browser application to create tables”)"},{book:"swc", where:"Databases and SQL → “Creating and Modifying Data”"}]
   },
@@ -1060,7 +1052,6 @@ ICA.addUnit({
    learn:[
     {h:"Four rules for good tables", body:[
       {lead:"Designing tables so that each fact is stored once, in the one place it belongs, is called normalization."},
-      "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "[[normalisation|Normalization]] sounds technical, but Software Carpentry’s “Data Hygiene” episode sums it up in four rules:",
       {ol:[
         "**Every value is atomic**: one plain value per cell, not “beans, kale” or “Ama Sato, 2021”. Store parts you might use separately in separate columns.",
@@ -1078,12 +1069,12 @@ ICA.addUnit({
       "Each attendance row holds two foreign keys. Two joins turn the number pairs back into names and dates. Chen came on both days, so his id appears in two rows, each with a different day."
     ]},
     {h:"Build a linking table yourself", body:[
-      {h:"Your turn 1 · works on a phone · about 14 minutes"},
+      {h:"Your turn 1"},
       "In the SQL scratchpad, type these statements (the same as on the previous card) and run them. You can type each statement on one line:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"CREATE TABLE workdays (id INTEGER PRIMARY KEY, day TEXT);\nCREATE TABLE attendance (\n  member_id INTEGER,\n  workday_id INTEGER,\n  PRIMARY KEY (member_id, workday_id)\n);\nINSERT INTO workdays VALUES (1, '2026-06-06'), (2, '2026-06-20');\nINSERT INTO attendance VALUES (1, 1), (3, 1), (3, 2), (6, 2);\nSELECT m.name, w.day\nFROM attendance AS a\nJOIN members AS m ON a.member_id = m.id\nJOIN workdays AS w ON a.workday_id = w.id\nORDER BY w.day, m.name;", lang:"sql", label:"Type this"},
       "Expected: 4 rows: Ama and Chen on 2026-06-06, Chen and Fatou on 2026-06-20. Then add `(2, 2)` to the attendance INSERT, so Bilal came on the second day. Run it again: 5 rows.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Now record Chen at the first work day a second time. Add a new line after the attendance INSERT: `INSERT INTO attendance VALUES (3, 1);`. Run it:",
       {code:"SQLite says: UNIQUE constraint failed: attendance.member_id, attendance.workday_id", lang:"txt", label:"Output (an error)"},
       "Each column can repeat on its own (Chen’s 3 appears twice, day 1 appears twice), but the **pair** must be unique. Delete the extra line again."
@@ -1105,7 +1096,7 @@ ICA.addUnit({
       {code:"PRAGMA foreign_keys = ON;\nCREATE TABLE members2 (\n  id INTEGER PRIMARY KEY,\n  name TEXT,\n  joined INTEGER,\n  plot_id INTEGER REFERENCES plots(id)\n);\nINSERT INTO members2 VALUES (1, 'Ama', 2021, 99);\nSELECT * FROM members2;", lang:"sql", label:"Checking a foreign key"},
       {code:"SQLite says: FOREIGN KEY constraint failed", lang:"txt", label:"Output (an error)"},
       "There is no plot 99, so the row is refused. A NULL plot_id is still accepted: “no plot” isn’t a broken link. Add `NOT NULL` too if every member must have a plot.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type the “Checking a foreign key” statements and run them: the error above. Then try three changes, one at a time, and predict each result before you run it. (1) Change 99 to 3: 1 row, Ama with plot 3. (2) Change it to NULL: 1 row, with plot_id NULL. (3) Put 99 back and delete the PRAGMA line: 1 row with plot_id 99, because nothing is checked."
     ]},
     {h:"Views: a saved query", body:[
@@ -1147,8 +1138,8 @@ ICA.addUnit({
       {v:1, tol:0, why:"The view returns all joined rows, not only the new one."}
     ]}
    ],
-   apply:{intro:"This task works on a phone, in the SQL scratchpad.", tasks:[
-     {t:"Design and test a linking table (works on a phone, about 25 minutes)", how:["Pick a many-to-many situation you know: books and borrowers, recipes and ingredients, students and courses, players and matches.","Write CREATE TABLE statements for the two main tables (each with `id INTEGER PRIMARY KEY`) and for the linking table, with a two-column primary key. Use `NOT NULL` for any column that must have a value.","Insert at least three rows in each table, and write one query with two joins that shows the pairs as names.","Test the rules one at a time, because a Run stops at the first error. Add an INSERT with a pair that is already there, run it, read the error, and delete that line. Then do the same with a row that leaves a NOT NULL column empty."], write:"My CREATE TABLE statements, my join and the two error messages…"}
+   apply:{intro:"", tasks:[
+     {t:"Design and test a linking table", how:["Pick a many-to-many situation you know: books and borrowers, recipes and ingredients, students and courses, players and matches.","Write CREATE TABLE statements for the two main tables (each with `id INTEGER PRIMARY KEY`) and for the linking table, with a two-column primary key. Use `NOT NULL` for any column that must have a value.","Insert at least three rows in each table, and write one query with two joins that shows the pairs as names.","Test the rules one at a time, because a Run stops at the first error. Add an INSERT with a pair that is already there, run it, read the error, and delete that line. Then do the same with a row that leaves a NOT NULL column empty."], write:"My CREATE TABLE statements, my join and the two error messages…"}
    ], proof:"Three tables with keys, a join that shows readable pairs, and the two errors: “UNIQUE constraint failed: …” for the duplicate pair and “NOT NULL constraint failed: …” for the empty required column."},
    read:[{book:"swc", where:"Databases and SQL → “Data Hygiene”", note:"The four rules of good table design used in this lesson."},{book:"dcss", where:"Data Management with SQL for Social Scientists → “Creating tables and views”"}]
   },
@@ -1163,7 +1154,7 @@ ICA.addUnit({
    learn:[
     {h:"Same language, different dialects", body:[
       {lead:"Each database system adds to SQL and bends a few rules. This is its dialect."},
-      "**Time for this lesson:** about 25 minutes of reading and about 60 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** except the optional Python task, which **needs a computer**.",
+      "Everything **works on a phone** except the optional Python task, which **needs a computer**.",
       "The core you’ve learned (SELECT, WHERE, GROUP BY, JOIN) works everywhere. Each system’s version of the details is its [[sql-dialect|dialect]]. Lesson 1 named the common systems: PostgreSQL, MySQL, Microsoft SQL Server and SQLite. These are the differences that surprise people most. The SQLite and PostgreSQL columns were tested for this unit (SQLite 3.54 in the Data Lab, PostgreSQL 16). The last column describes MySQL and SQL Server with their usual settings; we couldn’t test those two.",
       {table:[["Task","SQLite","PostgreSQL","MySQL / SQL Server"],["First 3 rows","LIMIT 3","LIMIT 3, or FETCH FIRST 3 ROWS ONLY","MySQL: LIMIT 3. SQL Server: SELECT TOP 3"],["Is 'Beans' = 'beans'?","No","No","Usually yes (it depends on settings)"],["LIKE and capitals","Ignores case (English letters only)","Case-sensitive; ILIKE ignores case","Depends on settings"],["\"double quotes\"","Text, if no column has that name","Always a name","MySQL: text. SQL Server: a name"]]}
     ]},
@@ -1171,9 +1162,9 @@ ICA.addUnit({
       "Four more differences, about missing values, groups and types:",
       {table:[["Task","SQLite","PostgreSQL","MySQL / SQL Server"],["NULLs, sorting ascending","First","Last","First"],["Alias used in HAVING","Allowed","Error","MySQL allows it; SQL Server doesn’t"],["Column not in GROUP BY","Allowed (value from one row)","Error","Error"],["Wrong type, such as text in an INTEGER column","Stored anyway (unless STRICT)","Error","Usually an error"]]},
       "You met most of these rows already. Double quotes were in Lesson 3 and NULL sorting in Lesson 4. The GROUP BY rule and HAVING aliases were in Lesson 5, and STRICT in Lesson 9.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "A query copied from a SQL Server forum uses `TOP`. In the SQL scratchpad, type it and run it:",
-      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT TOP 3 crop, kg FROM harvests ORDER BY kg DESC;", lang:"sql", label:"Type this"},
       {code:"SQLite says: near \"3\": syntax error", lang:"txt", label:"Output (an error)"},
       "SQLite doesn’t know TOP, so it gets confused at the 3. Rewrite it for SQLite: delete `TOP 3` and add `LIMIT 3` at the end. Expected: squash 10.5, tomatoes 8, squash 6.5. Then try the standard form, `FETCH FIRST 3 ROWS ONLY`, instead of LIMIT. Expected: a syntax error near FETCH, because SQLite doesn’t accept it."
@@ -1183,7 +1174,7 @@ ICA.addUnit({
       {code:"SELECT name || ' (' || joined || ')' AS member\nFROM members;", lang:"sql", label:"Name and year in one column"},
       {code:"member\nAma (2021)\nBilal (2024)\nChen (2019)\nDana (2023)\nEitan (2020)\nFatou (2025)", lang:"txt", label:"Output (6 rows)"},
       "The query glues four pieces: the name, the text ` (`, the year and the text `)`. SQLite turns the year into text for you. In MySQL, `||` means OR unless a setting changes it, and SQL Server joins text with `+`. Most systems also have a `CONCAT()` function for this.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type the query from the previous card and run it. The `||` key in the row under the box types both bars at once.",
       {code:"SELECT name || ' (' || joined || ')' AS member\nFROM members;", lang:"sql", label:"Type this"},
       "Expected: 6 rows, from Ama (2021) to Fatou (2025). Then change it to show each plot as one piece of text, such as `North (6 m2)`: `SELECT bed || ' (' || size_m2 || ' m2)' AS plot FROM plots;`. Expected: 5 rows, from North (6.0 m2) to East (10.0 m2). size_m2 is a REAL column, and SQLite writes a REAL number as text with a decimal point."
@@ -1197,7 +1188,7 @@ ICA.addUnit({
       {code:"id  name   joined  plot_id\n1   Ama    2021    1\n2   Bilal  2024    2\n3   Chen   2019    3\n4   Dana   2023    4\n5   Eitan  2020    NULL\n6   Fatou  2025    5", lang:"txt", label:"Output (6 rows)"},
       {fig:'<svg viewBox="0 0 340 290"><text x="12" y="20">Glued into the SQL text</text><rect class="d-rose" x="12" y="30" width="316" height="96" rx="8" stroke-width="1.5"/><text x="22" y="50" class="s">the program writes:</text><text x="22" y="68" class="mono">WHERE name = \'_____\'</text><text x="22" y="88" class="s">typed: x\' OR \'1\'=\'1</text><text x="22" y="110" class="mono">WHERE name = \'x\' OR \'1\'=\'1\'</text><text x="12" y="146" class="s">The typed text changed the query: every row matches.</text><text x="12" y="180">Sent with a placeholder</text><rect class="d-sage" x="12" y="190" width="316" height="72" rx="8" stroke-width="1.5"/><text x="22" y="210" class="mono">WHERE name = ?</text><text x="22" y="230" class="s">value sent separately:</text><text x="22" y="250" class="mono">x\' OR \'1\'=\'1</text><text x="12" y="282" class="s">The value is only data: no member has that name.</text></svg>', alt:"Top, glued into the SQL text: the program writes WHERE name = quote blank quote, the typed text x' OR '1'='1 fills the blank, and the result is WHERE name = 'x' OR '1'='1', which matches every row. Bottom, sent with a placeholder: the SQL is WHERE name = ?, and the same typed text is sent separately as a value, so it matches no member.", cap:"Glued text can change what a query does. A placeholder keeps the typed text as a value."},
       "The quote the attacker typed closed the program’s text, and `OR '1'='1'` is always true. So every row matches, and the program shows all members. A real attack can do far worse. This is [[sql-injection|SQL injection]], a long-known and serious security flaw. OWASP, an open web-security foundation, says it can expose or change a database’s contents.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Type the “What the database receives” query and run it: all 6 members. Then type it the safe way, as a single piece of text, by doubling each apostrophe inside it (Lesson 3): `SELECT * FROM members WHERE name = 'x'' OR ''1''=''1';`. Expected: no rows, because no member has that strange name."
     ]},
     {h:"Placeholders keep data as data", body:[
@@ -1241,8 +1232,8 @@ ICA.addUnit({
     {id:"t3u9-l5-x8", after:4, type:"explain", q:"Explain what SQL injection is. Say why a parameterized query (one using a placeholder such as `?`) prevents it.", model:"If a program glues text that someone typed straight into an SQL string, that text becomes part of the query itself. A carefully crafted entry, or even a stray apostrophe, can then change what the query does and expose or alter the database. A parameterized query sends the SQL with a placeholder, such as `WHERE name = ?`, and sends the typed value separately. The database always treats that value as data, never as SQL, whatever characters it contains. OWASP lists this as the main defense; hand-made escaping is strongly discouraged.", points:["Says typed text pasted into SQL can change the query", "Mentions the risk: exposing or changing the database", "Explains that a placeholder sends the value separately from the SQL", "Says the value is then treated as data, never as code"]}
    ],
    apply:{intro:"The first task works on a phone. The second needs a computer with Python and is optional.", tasks:[
-     {t:"Translate three queries (works on a phone, about 15 minutes)", how:["Each query below was written for another system. Rewrite it for SQLite in the SQL scratchpad, run it, and check the result. (a) SQL Server: `SELECT TOP 2 name, joined FROM members ORDER BY joined;` (b) PostgreSQL: `SELECT crop FROM harvests WHERE crop ILIKE 'BEANS';` (c) PostgreSQL: `SELECT name, plot_id FROM members ORDER BY plot_id NULLS LAST;`","For (b), remember what SQLite’s LIKE does with capitals. For (c), SQLite 3.30 and later accept `NULLS LAST` too: try it, then also try it without."], write:"My three SQLite versions and their results…"},
-     {t:"Run the placeholder program (optional, needs a computer, about 15 minutes)", how:["Make garden.sqlite with DB Browser (Lesson 9’s Apply task), or skip this task.","Save find.py from this lesson in the same folder, open a terminal there, and run `python find.py` on Windows (or `python3 find.py` on a Mac or Linux).","Type `Chen`, then run it again and type `x' OR '1'='1`. Compare with the two runs shown in the lesson."], write:"What each run printed…"}
+     {t:"Translate three queries", how:["Each query below was written for another system. Rewrite it for SQLite in the SQL scratchpad, run it, and check the result. (a) SQL Server: `SELECT TOP 2 name, joined FROM members ORDER BY joined;` (b) PostgreSQL: `SELECT crop FROM harvests WHERE crop ILIKE 'BEANS';` (c) PostgreSQL: `SELECT name, plot_id FROM members ORDER BY plot_id NULLS LAST;`","For (b), remember what SQLite’s LIKE does with capitals. For (c), SQLite 3.30 and later accept `NULLS LAST` too: try it, then also try it without."], write:"My three SQLite versions and their results…"},
+     {t:"Run the placeholder program (optional; needs a computer)", how:["Make garden.sqlite with DB Browser (Lesson 9’s Apply task), or skip this task.","Save find.py from this lesson in the same folder, open a terminal there, and run `python find.py` on Windows (or `python3 find.py` on a Mac or Linux).","Type `Chen`, then run it again and type `x' OR '1'='1`. Compare with the two runs shown in the lesson."], write:"What each run printed…"}
    ], proof:"(a) `SELECT name, joined FROM members ORDER BY joined LIMIT 2;` gives Chen 2019, Eitan 2020. (b) `WHERE crop LIKE 'BEANS'` finds the 3 beans rows. (c) With NULLS LAST, Eitan comes last; without it, first. find.py prints [(3, 2019)] for Chen and [] for the attack text."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Creating tables and views”", note:"Background reading; the dialect table and SQL injection are covered in this lesson and its Codex page."}]
   }

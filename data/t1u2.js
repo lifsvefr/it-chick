@@ -22,7 +22,6 @@ ICA.addUnit({
    learn:[
     {h:"Three parts of every file", body:[
       {lead:"Everything you keep on a phone or computer, such as a photo, a letter, a song or a spreadsheet, is stored as a **file**."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Think of a file as a sealed envelope. Inside the envelope is the content. On the outside is a label with its name. The post office has also stamped a few notes on the outside: when it was sent, how heavy it is. You can read the outside without opening the envelope.",
       "The precise version: a [[file]] is a named collection of data kept on [[storage]], such as your phone’s storage, a laptop’s drive or a USB stick. It has three parts:",
       {list:["**The data:** the content itself, stored as bytes (Unit 1, Lesson 5). A 3 MB photo is about 3 million bytes of color information.","**The name:** what you see in a list of files, such as `garden-club-minutes.docx`. The last part, after the final dot, is the **extension**.","**The [[metadata]]:** data *about* the data. Size, the date it was made, the date it was last changed. A phone photo usually also records the camera model, and sometimes the place where it was taken."]},
@@ -33,7 +32,7 @@ ICA.addUnit({
       "Every system can show you a file’s metadata without opening the file. The menu is usually called **Info**, **Details** or **Properties**.",
       {ex:"Lucía opens a photo from last summer and looks at its details.\nName: `PXL_20250712_101544.jpg` (Pixel phones name photos with the date: 2025-07-12, at 10:15:44)\nSize: 3.1 MB\nDate taken: July 12, 2025\nCamera: the phone model\nLocation: a small map of the beach where she took it\nThe picture is the data. Everything in this list is metadata.", label:"Worked example"},
       {warn:"Photo metadata can include the GPS location where the photo was taken. Many social sites remove it when you post. But sending the original file by email or chat may keep it. For a photo taken at home, that is your home address."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open the details of one of your own photos.",
       {list:[
         "**Android (Google Photos):** open a photo and swipe up. The details show the date, the file name, the size and, if it was saved, a location. **Samsung Gallery:** open a photo and swipe up (or tap **ⓘ**).",
@@ -46,7 +45,7 @@ ICA.addUnit({
     ]},
     {h:"Share a photo without its location", body:[
       "You don’t have to stop your camera saving locations. Many people like them for finding photos later. You can leave the location out when you **share** a photo instead.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Prepare to share one photo without its location. You don’t have to send it.",
       {list:[
         "**iPhone:** in **Photos**, open the photo and tap the share button. Tap **Options** at the top, and turn off **Location**. The words **Location Not Included** appear. Now you could send it. Tap **×** to stop without sending.",
@@ -59,7 +58,7 @@ ICA.addUnit({
     {h:"The extension: a label that says what’s inside", body:[
       "The [[file-extension]] is the short code after the last dot: `.docx`, `.pdf`, `.jpg`. Your [[operating-system]] reads it to decide which app opens the file and which icon to show. Tap or double-click `budget.xlsx`, and the system sees “.xlsx” and starts a spreadsheet app.",
       "Many people are surprised by this: **Windows, Mac and iPhone hide most extensions** unless you switch them on. You see “budget” with a spreadsheet icon, not “budget.xlsx”. That looks tidy. But it hides useful information, and criminals use it (next section).",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Make your device show extensions, then find three different ones.",
       {list:[
         "**Android:** file apps such as **Files by Google** and Samsung **My Files** already show the full name with its extension. Open the app, tap **Downloads**, and look at the names.",
@@ -101,15 +100,15 @@ ICA.addUnit({
       {t:".scr", flag:true, why:"The real extension is always after the last dot. `.scr` is a Windows program type (a screen saver). A delivery note should never be a program."}]}
    ],
    apply:{
-    intro:"Use what you learned on a few of your own files. Everything works on a phone. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
+    intro:"Use what you learned on a few of your own files. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
     tasks:[
-     {t:"Read the full names of five files (works on a phone, about 10 minutes)", how:{
+     {t:"Read the full names of five files", how:{
        phone:["**Android:** open **Files by Google** (or **My Files** on Samsung) → **Downloads**.","**iPhone:** open **Files** → **Browse** → **On My iPhone** or **iCloud Drive**, with **Show All Extensions** turned on (Your turn 3).","Pick five files. For each, write the extension and what kind of file you think it is (photo, document, PDF, something else)."],
        win:["Open **File Explorer** ([[kbd:Win]] + [[kbd:E]]) → **Downloads**, with extensions shown (Your turn 3).","Pick five files. For each, write the extension and what kind of file you think it is."],
        mac:["Open **Finder** → **Downloads**, with extensions shown (Your turn 3).","Pick five files. For each, write the extension and what kind of file you think it is."],
        chromeos:["Open **Files** → **My files** → **Downloads**.","Pick five files. For each, write the extension and what kind of file you think it is."]
      }, write:"Five extensions, each with the kind of file."},
-     {t:"Check one file for a hidden surprise (works on a phone, about 5 minutes)", how:["Look at the five names again. Does any name contain **two** dots with letters after them, such as `photo.jpg.zip`?","If so, read the part after the **last** dot. That is what the file really is.","If a file ends in a program extension (such as `.exe` or `.apk`) and you don’t know where it came from, don’t open it."], write:"Any file whose real type surprised you, or “none found”."}
+     {t:"Check one file for a hidden surprise", how:["Look at the five names again. Does any name contain **two** dots with letters after them, such as `photo.jpg.zip`?","If so, read the part after the **last** dot. That is what the file really is.","If a file ends in a program extension (such as `.exe` or `.apk`) and you don’t know where it came from, don’t open it."], write:"Any file whose real type surprised you, or “none found”."}
     ],
     proof:"The details of one of your photos, including whether it has a location. A photo ready to share without its location (iPhone), or your camera’s location setting (Android). Three extensions you found on your device."
    },
@@ -125,7 +124,6 @@ ICA.addUnit({
    learn:[
     {h:"Formats you meet every day", body:[
       {lead:"A [[file-format]] is the agreed way the data inside a file is arranged. The extension is the label on the outside. The format is what is really inside."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. Everything **works on a phone**.",
       "Think of formats as languages. A spreadsheet app “speaks” the spreadsheet format. A photo app speaks photo formats. These are the ones you will meet most:",
       {table:[
         ["Extension","What it is","Opened by"],
@@ -140,7 +138,7 @@ ICA.addUnit({
         ["`.mp4`","A video","Every device"]
       ]},
       "Notice the right-hand column: **a format is not owned by one app**. A `.docx` opens in several programs. Older Microsoft files end without the x (`.doc`, `.xls`). They still open in modern apps.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find three files of different formats in your file app.",
       {list:[
         "**Android:** open **Files by Google** (or Samsung **My Files**). Tap **Downloads**, then **Images** or **Documents** at the bottom or on the main screen.",
@@ -152,7 +150,7 @@ ICA.addUnit({
     {h:"Which format is your camera using?", body:[
       "Phone cameras save photos as `.jpg` or `.heic`. **HEIC** (also called HEIF) stores the same quality in about half the space. iPhones use it by default, and some Android phones offer it. But some websites and older programs don’t accept it.",
       {ex:"Priya uploads an iPhone photo to a job website. The site says “Only JPG or PNG files”. Her photo is `IMG_2041.heic`.\nShe shares the photo by email instead, and the copy that arrives is a `.jpg`: iPhones often convert to JPEG automatically when the other side may not support HEIC.\nFor the future, she sets **Settings → Camera → Formats → Most Compatible**. New photos are then saved as JPEG.", label:"Worked example"},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Find out which format your camera uses.",
       {list:[
         "**iPhone:** open **Settings → Camera → Formats**. **High Efficiency** means HEIC. **Most Compatible** means JPEG. Don’t change it unless you want to.",
@@ -170,7 +168,7 @@ ICA.addUnit({
         ["Something to print at a shop","PDF","The printer sees exactly what you see"]
       ]},
       {warn:"A PDF is **not** secret just because it is hard to edit. Text can be copied, and many apps can edit PDFs. A black box drawn over a number may leave the number underneath, where anyone can copy it. Remove private details from the original **before** you make the PDF."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Test the warning yourself. Open any PDF you have (a ticket, a bill or a manual from **Downloads**). Touch and hold a word in it (on a computer, drag across a few words).",
       "**What you should see:** on most PDFs the word is highlighted, and **Copy** appears. So the text inside is real text that anyone can copy. If nothing is highlighted, your PDF is a scanned picture of a page. Picture-only PDFs exist too, so the result can differ."
     ]},
@@ -205,7 +203,7 @@ ICA.addUnit({
    apply:{
     intro:"Make one real decision about formats. This works on a phone.",
     tasks:[
-     {t:"Choose the right format for three of your own files (works on a phone, about 10 minutes)", how:["Think of three things you might send this month: for example a form, a photo and a list or budget.","For each, write: who gets it, whether they need to change it, and the format you would send (PDF, editable file, JPEG or PNG).","Check your choices against the table in the section “PDF or editable file?”. Change any that don’t match."], write:"Three files, each with the format you would send and why."}
+     {t:"Choose the right format for three of your own files", how:["Think of three things you might send this month: for example a form, a photo and a list or budget.","For each, write: who gets it, whether they need to change it, and the format you would send (PDF, editable file, JPEG or PNG).","Check your choices against the table in the section “PDF or editable file?”. Change any that don’t match."], write:"Three files, each with the format you would send and why."}
     ],
     proof:"Three files of different formats from your device. Your camera’s format (HEIC or JPEG). The result of trying to copy text from a PDF. Your three format choices."
    },
@@ -220,7 +218,6 @@ ICA.addUnit({
    learn:[
     {h:"Renaming is not converting", body:[
       {lead:"Changing a file’s extension changes the label. It does not change what is inside."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Most of it **works on a phone**.",
       "A very common belief: “The website only accepts JPG, so I’ll rename `photo.heic` to `photo.jpg`.” The name changes. The data does not. It is still HEIC data with a JPG label, like orange juice poured into a milk carton. Apps that trust the label may refuse the file or show an error.",
       "**Converting** means an app reads the data and writes it out again in the new arrangement. That makes a new file, usually next to the old one.",
       {ex:"Wrong: rename photo.heic → photo.jpg\n       (label changed, data unchanged)\nRight: open photo.heic in an app\n       → Export or Save As → JPEG\n       → a new file, photo.jpg", label:"Worked example", mono:true},
@@ -233,7 +230,7 @@ ICA.addUnit({
         "**Download as** in online apps. In Google Docs: **File → Download →** choose PDF or Word.",
         "**Print → Save as PDF.** Almost anything you can print can become a PDF this way, including a web page."
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Convert a web page into a PDF file, and find the new file.",
       {list:[
         "**Android (Chrome):** open any web page. Tap **⋮** → **Share** → **Print**. At the top, choose **Save as PDF** as the printer. Tap the round **PDF** button, choose **Downloads**, and tap **Save**. On some phones the menu names differ slightly.",
@@ -247,7 +244,7 @@ ICA.addUnit({
       "Zipping usually also makes the contents smaller. That squeezing is called [[compression]]. Zip uses **lossless** compression: it finds repetition in the data and writes it more briefly. When you unzip, it rebuilds every byte exactly. Nothing is lost.",
       "JPEG photos and MP4 videos use the other kind, **lossy** compression. They throw away detail you are unlikely to notice. That can’t be undone.",
       {key:"Zipping text, documents and spreadsheets often makes them much smaller. Zipping photos, videos and PDFs barely helps, because they are already compressed."},
-      {h:"Your turn 2 · works on a phone (iPhone, many Samsung phones) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       "Zip three screenshots, then unzip them. Take three screenshots first if you need to.",
       {list:[
         "**iPhone:** screenshots are in **Photos**. Select three, tap share → **Save to Files** → **On My iPhone** → **Save**. In **Files**, tap **⋯** → **Select**, choose the three, tap **⋯** (bottom right) → **Compress**. An `Archive.zip` appears. Tap it to unzip into a new folder.",
@@ -262,7 +259,7 @@ ICA.addUnit({
     {h:"When zipping helps, and when it doesn’t", body:[
       "Compare the sizes. Find the size of the zip and of each screenshot in the details (Lesson 1, Your turn 1).",
       {ex:"Three screenshots: 0.6 MB + 0.8 MB + 0.7 MB = 2.1 MB in total.\nThe zip: 2.0 MB.\nAlmost no saving, because PNG screenshots are already compressed.\nA folder of text documents of the same total size might zip to about half of it.", label:"Worked example"},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Add up the sizes of your three screenshots. Compare the total with the size of your zip. **What you should find:** the zip is about the same size as the total, perhaps a little smaller. If you couldn’t make a zip, use the worked example: 2.1 MB of screenshots became 2.0 MB.",
       {warn:"Unzip (extract) before you work on the files. If you open a document inside a zip and save it, the changes may go to a temporary copy and seem to vanish. Treat zips from strangers with care, too: a zip can hide a program inside."},
       "So when should you zip? To send many files as **one** attachment, or to keep a finished project as one archive file. To send big photo or video sets, a cloud sharing link (Lesson 8) works better than zipping."
@@ -284,7 +281,7 @@ ICA.addUnit({
    apply:{
     intro:"Practice converting on a real file of your own. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Turn one document into a PDF (works on a phone, about 10 minutes)", how:{
+     {t:"Turn one document into a PDF", how:{
        phone:["Open a document you have in **Google Docs** (Android or iPhone app). Tap **⋮** → **Share & export** → **Save as** → **PDF document** → **OK**. Names vary a little between app versions.","No document? Use Your turn 1: save a web page as PDF instead.","Open the new PDF and check it looks like the original."],
        win:["Open a document in Word, LibreOffice or Google Docs.","Word: **File → Save As**, choose **PDF** in the type list, then **Save**. Google Docs: **File → Download → PDF document**. LibreOffice: **File → Export as PDF**.","Open the new PDF from **Downloads** or the folder you chose."],
        mac:["Open a document in Pages, Word or Google Docs.","Pages: **File → Export To → PDF**. Word: **File → Save As**, format **PDF**. Google Docs: **File → Download → PDF document**.","Open the new PDF and check it."],
@@ -304,7 +301,7 @@ ICA.addUnit({
    learn:[
     {h:"The folder tree", body:[
       {lead:"If files are envelopes, a [[folder]] is a box you put envelopes in. Boxes can go inside other boxes."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. Your turns 1 and 2 **work on a phone**. Your turn 3 works on an iPhone or a computer.",
+      "Your turn 3 works on an iPhone or a computer.",
       "Storage starts with one top-level container. On Windows that is a drive letter such as `C:`. On a Mac, a Chromebook and Android it is a single top called the **root**, written `/`. Everything else branches out from there, like an upside-down tree. Files are the leaves.",
       "Folders are also called **directories**; the words mean the same thing. A folder inside another is a **subfolder**, and the folder that holds it is its **parent**.",
       {"fig":"<svg viewBox=\"0 0 340 380\"><defs><marker id=\"t1u2-l2-mk\" viewBox=\"0 0 8 8\" refX=\"7\" refY=\"4\" markerWidth=\"3.5\" markerHeight=\"3.5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0,0 L8,4 L0,8 z\"/></marker></defs><path class=\"d-ink\" d=\"M24.6,98 V326 H45.3 M24.6,60 H45.3\" stroke-width=\"2\" fill=\"none\"/><path class=\"d-ink\" d=\"M24.6,36 V98 H43.4\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#t1u2-l2-mk)\"/><path class=\"d-ink\" d=\"M62.3,112 V136 H81.2\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#t1u2-l2-mk)\"/><path class=\"d-ink\" d=\"M100.1,212 V288 H120.9 M100.1,174 H120.9\" stroke-width=\"2\" fill=\"none\"/><path class=\"d-ink\" d=\"M100.1,150 V212 H119\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#t1u2-l2-mk)\"/><path class=\"d-ink\" d=\"M137.9,226 V250 H156.8\" stroke-width=\"3\" fill=\"none\" marker-end=\"url(#t1u2-l2-mk)\"/><rect class=\"d-soft\" x=\"9.4\" y=\"8\" width=\"56.7\" height=\"28\" rx=\"8\" stroke-width=\"2\"/><text x=\"37.8\" y=\"27\" text-anchor=\"middle\">C:\\</text><rect class=\"d-soft\" x=\"47.2\" y=\"46\" width=\"117.1\" height=\"28\" rx=\"8\" stroke-width=\"2\"/><text x=\"105.8\" y=\"65\" text-anchor=\"middle\">Program Files</text><rect class=\"d-gold\" x=\"47.2\" y=\"84\" width=\"75.6\" height=\"28\" rx=\"8\" stroke-width=\"3\"/><text x=\"85\" y=\"103\" text-anchor=\"middle\">Users</text><rect class=\"d-gold\" x=\"85\" y=\"122\" width=\"79.3\" height=\"28\" rx=\"8\" stroke-width=\"3\"/><text x=\"124.7\" y=\"141\" text-anchor=\"middle\">Amara</text><rect class=\"d-soft\" x=\"122.8\" y=\"160\" width=\"94.4\" height=\"28\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"179\" text-anchor=\"middle\">Desktop</text><rect class=\"d-gold\" x=\"122.8\" y=\"198\" width=\"103.9\" height=\"28\" rx=\"8\" stroke-width=\"3\"/><text x=\"174.7\" y=\"217\" text-anchor=\"middle\">Documents</text><rect class=\"d-lup\" x=\"160.6\" y=\"236\" width=\"122.8\" height=\"28\" rx=\"8\" stroke-width=\"3\"/><text x=\"221.9\" y=\"255\" text-anchor=\"middle\">minutes.docx</text><rect class=\"d-soft\" x=\"122.8\" y=\"274\" width=\"103.9\" height=\"28\" rx=\"8\" stroke-width=\"2\"/><text x=\"174.7\" y=\"293\" text-anchor=\"middle\">Downloads</text><rect class=\"d-soft\" x=\"47.2\" y=\"312\" width=\"90.7\" height=\"28\" rx=\"8\" stroke-width=\"2\"/><text x=\"92.6\" y=\"331\" text-anchor=\"middle\">Windows</text><text class=\"s\" x=\"170\" y=\"366\" text-anchor=\"middle\">Path: C:\\Users\\Amara\\Documents\\minutes.docx</text></svg>","alt":"A folder tree drawn like a file explorer, each level indented under the one above. C: contains Program Files, Users and Windows. Users contains Amara, which contains Desktop, Documents and Downloads. A highlighted route runs C:, Users, Amara, Documents, to the file minutes.docx.","cap":"A path is the route from the top of the tree to one file. The highlighted route is the path written underneath."}
@@ -317,7 +314,7 @@ ICA.addUnit({
       ]},
       "Some Android phones also take a memory card (an **SD card**). It shows as a second top-level place next to **Internal storage**.",
       {ex:"Fatima’s Android phone, in Files by Google → Internal storage:\nDCIM / Camera → her photos\nDownload → files from the web and from chat apps\nPictures / Screenshots → her screenshots\nDocuments → files she saved there", label:"Worked example"},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Make a folder called `practice`. You will use it for the rest of this unit.",
       {tip:"**Quick refresher (skip it if you know this).** To make a folder, look for **New folder** (or **Create folder**) in the app’s **⋮** or **⋯** menu, or in a computer’s right-click menu. **Save** keeps a file where it already is. **Save As** (or **Save to Files**) lets you choose a new name and folder."},
       {list:[
@@ -356,7 +353,7 @@ ICA.addUnit({
       "Notice three things. Windows starts with a drive letter, and the others start at `/`. Windows uses backslashes `\\`; everything else, web addresses included, uses forward slashes `/`. Phones and Chromebooks show a **breadcrumb** at the top of the file app (Internal storage › Documents) instead of a typed path. It is the same route.",
       "Because slashes separate folders, avoid them in file names. Windows refuses `\\ / : * ? \" < > |` in names.",
       {ex:"Path: /Users/kenji/Documents/Shop/2026/invoices/2026-03-04_invoice_0147.pdf\nRead it as: start at the top → Users → kenji’s home folder → Documents → Shop → 2026 → invoices → the file.\nThe folder that directly holds the file is the last one before the file name: invoices.", label:"Worked example: reading a path", mono:true},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Write the path of the `practice` folder you made.",
       {list:[
         "**Android:** open the folder. The breadcrumb at the top shows the route, such as **Internal storage › practice**.",
@@ -371,7 +368,7 @@ ICA.addUnit({
       "Most lost files are not lost. They were saved somewhere the person didn’t choose. The fix is **Save As**: every time you save a new file, look at **where** it is going before you press Save.",
       "The Save As window has the same parts everywhere: a **name** box, a **location** (a list of folders, or a **Where** menu on a Mac), and a **Save** button. Choose the folder first, then the name, then save.",
       {ex:"Oluwaseun opens a form from an email, fills it in and presses Save. It goes to Downloads as `form (2).pdf`.\nNext time he uses Save As: he chooses Documents › Tax › 2026, types `2026-04-10_tax-form.pdf`, and presses Save. He can find it a year later.", label:"Worked example"},
-      {h:"Your turn 3 · works on an iPhone or a computer · about 6 minutes"},
+      {h:"Your turn 3 · for an iPhone or a computer"},
       "Save a new file into your `practice` folder, choosing the folder yourself.",
       {list:[
         "**iPhone:** in **Photos**, open a screenshot, tap share → **Save to Files**. Tap **On My iPhone** → **practice**, then **Save**.",
@@ -407,7 +404,7 @@ ICA.addUnit({
    apply:{
     intro:"Tidy one small corner of your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
     tasks:[
-     {t:"Sort your ten newest downloads (works on a phone, about 15 minutes)", how:{
+     {t:"Sort your ten newest downloads", how:{
        phone:["**Android:** open **Files by Google** (or **My Files**) → **Downloads**. Tap the sort button and choose newest first (**Date**, newest on top). Names vary by app.","**iPhone:** open **Files** → **Browse** → **Downloads** (in **On My iPhone** or **iCloud Drive**). Tap **⋯** and sort by **Date**.","Look at the ten newest files only. For each one, decide: keep it (it goes into a proper folder in Lesson 5), delete it, or leave it for later.","Write down how many you will keep and how many you will delete. Don’t move anything yet: Lesson 5 shows how."],
        win:["Open **File Explorer** → **Downloads**. Click the **Date modified** column heading so the newest file is at the top.","Look at the ten newest files only. Decide for each: keep, delete, or later.","Write down how many you will keep and how many you will delete. Lesson 5 shows how to move them."],
        mac:["Open **Finder** → **Downloads**. Choose **View → as List**, then click the **Date Added** column so the newest is at the top.","Look at the ten newest files only. Decide for each: keep, delete, or later.","Write down how many you will keep and how many you will delete. Lesson 5 shows how to move them."],
@@ -428,7 +425,7 @@ ICA.addUnit({
    learn:[
     {h:"Copy or move?", body:[
       {lead:"**Copying** makes a second, separate file; the original stays where it was. **Moving** changes a file’s place; afterwards there is still only one."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Your turns 1 and 3 **work on a phone**. Your turn 2 needs a computer.",
+      "Your turn 2 needs a computer.",
       "Both are useful. Mixing them up causes confusion. If you copy a file and then edit one copy, the other copy does not change.",
       {"fig":"<svg viewBox=\"0 0 340 268\"><defs><marker id=\"t1u2-l9-mk\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><text x=\"170\" y=\"20\" text-anchor=\"middle\">Copy</text><rect class=\"d-lup\" x=\"14\" y=\"32\" width=\"124\" height=\"72\" rx=\"10\" stroke-width=\"2\"/><text class=\"s\" x=\"76\" y=\"52\" text-anchor=\"middle\">Screenshots</text><rect class=\"d-gold\" x=\"54\" y=\"62\" width=\"44\" height=\"32\" rx=\"4\" stroke-width=\"2\"/><text x=\"76\" y=\"83\" text-anchor=\"middle\">A</text><path class=\"d-ink\" d=\"M142,68 L196,68\" stroke-width=\"2\" marker-end=\"url(#t1u2-l9-mk)\"/><rect class=\"d-sage\" x=\"202\" y=\"32\" width=\"124\" height=\"72\" rx=\"10\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"52\" text-anchor=\"middle\">practice</text><rect class=\"d-gold\" x=\"242\" y=\"62\" width=\"44\" height=\"32\" rx=\"4\" stroke-width=\"2\"/><text x=\"264\" y=\"83\" text-anchor=\"middle\">A</text><text class=\"s\" x=\"170\" y=\"124\" text-anchor=\"middle\">A stays. A second, separate A appears.</text><text x=\"170\" y=\"156\" text-anchor=\"middle\">Move</text><rect class=\"d-lup\" x=\"14\" y=\"168\" width=\"124\" height=\"72\" rx=\"10\" stroke-width=\"2\"/><text class=\"s\" x=\"76\" y=\"188\" text-anchor=\"middle\">Screenshots</text><text class=\"s\" x=\"76\" y=\"219\" text-anchor=\"middle\">(empty)</text><path class=\"d-ink\" d=\"M142,204 L196,204\" stroke-width=\"2\" marker-end=\"url(#t1u2-l9-mk)\"/><rect class=\"d-sage\" x=\"202\" y=\"168\" width=\"124\" height=\"72\" rx=\"10\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"188\" text-anchor=\"middle\">practice</text><rect class=\"d-gold\" x=\"242\" y=\"198\" width=\"44\" height=\"32\" rx=\"4\" stroke-width=\"2\"/><text x=\"264\" y=\"219\" text-anchor=\"middle\">B</text><text class=\"s\" x=\"170\" y=\"260\" text-anchor=\"middle\">B leaves its old place. Still only one B.</text></svg>","alt":"Diagram in two rows. Copy: file A is in the Screenshots folder; an arrow points to the practice folder, which now also holds A, while the original A stays in Screenshots. Move: file B has left the Screenshots folder, which is empty, and is now only in the practice folder.","cap":"Copying leaves the original and adds a second file. Moving changes the place, and there is still only one file."},
       {table:[
@@ -439,7 +436,7 @@ ICA.addUnit({
         ["Windows, Chromebook","[[kbd:Ctrl]] + [[kbd:C]], then [[kbd:Ctrl]] + [[kbd:V]]","[[kbd:Ctrl]] + [[kbd:X]] (cut), then [[kbd:Ctrl]] + [[kbd:V]]"],
         ["Mac","[[kbd:Cmd]] + [[kbd:C]], then [[kbd:Cmd]] + [[kbd:V]]","[[kbd:Cmd]] + [[kbd:C]], then [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:V]]"]
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Copy one screenshot into `practice`, then move a second one there. Count the results.",
       {list:[
         "**Android (Files by Google):** open **Images** → **Screenshots**. Touch and hold one, tap **⋮** → **Copy to** → **Internal storage** → **practice** → **Copy here**. Then touch and hold a different screenshot → **⋮** → **Move to** → the same folder → **Move here**.",
@@ -458,7 +455,7 @@ ICA.addUnit({
       "While you drag, a small label next to the pointer says “Move to Documents” or “Copy to USB drive”. On a Mac, a green plus sign means copy. It tells you what will happen before you let go.",
       "Made a mistake? Press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]) straight away in File Explorer or Finder. It undoes the last move, rename or delete. Phone file apps usually show an **Undo** button for a few seconds instead.",
       {warn:"Copying files to a USB stick and then deleting them from the computer leaves only one copy, on the stick, the easiest thing you own to lose. It is not a backup unless two copies remain (Lesson 9)."},
-      {h:"Your turn 2 · needs a computer · about 5 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Watch the label. In your `practice` folder on the computer (make one in **Documents** if you only made it on your phone), make a second folder called `test`. Drag `hello.txt` (or any file) onto `test`, but **don’t let go** yet. Read the label. Let go, then press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]).",
       "**What you should see:** the label says **Move to test** (Mac: no plus sign). After you let go, the file is only inside `test`. After undo, it is back where it was. Now try again holding [[kbd:Ctrl]] (Mac: [[kbd:Option]]): the label changes to **Copy**."
     ]},
@@ -478,7 +475,7 @@ ICA.addUnit({
         ["Mac","**Trash** in the Dock","Until emptied, or 30 days if you turned that on"],
         ["Chromebook","**Files** → **Trash**","30 days"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Delete the screenshot copy in `practice`, then get it back.",
       {list:[
         "**Android (Files by Google):** select the file, tap the bin icon → **Move 1 file to Trash**. Then tap **☰** → **Trash**, select the file and tap **Restore**.",
@@ -520,7 +517,7 @@ ICA.addUnit({
    apply:{
     intro:"Finish the clean-up you planned in Lesson 4. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Move your keepers out of Downloads (works on a phone, about 15 minutes)", how:{
+     {t:"Move your keepers out of Downloads", how:{
        phone:["Open **Downloads** in your file app, newest first.","Make one folder for the files you decided to keep, for example **Documents › 2026** (Lesson 4, Your turn 1).","**Move** (not copy) each keeper into it. **Delete** the files you don’t need.","Open the bin and check the deleted ones are there, in case you change your mind in the next 30 days."],
        win:["Open **Downloads**, sorted by **Date modified**.","Make a folder for your keepers inside **Documents**.","Drag each keeper into it (same drive, so it moves). Delete the others.","Open the **Recycle Bin** and check the deleted files are there."],
        mac:["Open **Downloads**, sorted by **Date Added**.","Make a folder for your keepers inside **Documents**.","Drag each keeper into it (same drive, so it moves). Move the others to the Trash.","Open the **Trash** and check the deleted files are there."],
@@ -540,7 +537,7 @@ ICA.addUnit({
    learn:[
     {h:"Why names matter", body:[
       {lead:"Picture a folder holding `report.docx`, `report final.docx`, `report final FINAL.docx` and `Copy of report final v2 USE THIS.docx`."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Everything **works on a phone**. You will use your `practice` folder from Lesson 4.",
+      "You will use your `practice` folder from Lesson 4.",
       "Which one went to the client? Nobody knows, including the person who made them. People call this mess the “final_FINAL problem”. It costs real time: you send the wrong version, redo work and lose track of what was agreed.",
       "Good names fix most of this, and they cost nothing. Research data managers at universities worked out a set of habits. The same habits work for a family’s tax papers or a café’s invoices. A good name has three qualities:",
       {list:["**People can read it.** It says what the file is, in words you’ll still understand next year: `garden-club_budget` beats `gcb` or `stuff`.","**Every system can handle it.** It avoids characters that some systems refuse or that break web links (the table later in this lesson lists them).","**It sorts in a useful order.** Sorted by name, the files line up in date or version order by themselves."]},
@@ -557,7 +554,7 @@ ICA.addUnit({
       ]},
       "On the left, sorting mixes up the years. On the right, the order is the timeline.",
       {tip:"Put the date at the **start** when time order matters most (meeting notes, invoices, photos of an event). Put the topic first when you mostly look for files by subject."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Rename the screenshot in your `practice` folder using today’s date. For example, on April 3, 2026: `2026-04-03_practice-screenshot`. Change only the part **before** the dot.",
       {list:[
         "**Android (Files by Google):** touch and hold the file → **⋮** → **Rename**. **Samsung (My Files):** touch and hold → **More** → **Rename**.",
@@ -571,7 +568,7 @@ ICA.addUnit({
       "Why the leading zero? Many programs sort names **character by character**, like a dictionary. They compare `v1` and `v10` one character at a time: `v`, then `1`, then `0` against nothing. So the list comes out as `v1, v10, v11, v2, v3`. With zero-padding (`v01, v02 … v10`), every program sorts correctly.",
       {ex:"Character by character:  plan_v1  plan_v10  plan_v11  plan_v2  plan_v3\nWith leading zeros:      plan_v01  plan_v02  plan_v03  plan_v10  plan_v11", label:"Worked example", mono:true},
       "Windows File Explorer and Mac Finder are clever: they sort numbers inside names by value, so `v2` comes before `v10` there. But websites, cloud upload lists, zip listings and many phone apps don’t. Pad with zeros, and the order is right everywhere. Use enough digits for the biggest number you expect: two digits reach 99, three reach 999.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "On paper or in a note, sort these five names **character by character**, the way a website would. Then write how you would rename them.",
       {ex:"photo_12.jpg\nphoto_3.jpg\nphoto_1.jpg\nphoto_20.jpg\nphoto_2.jpg", label:"Your five names", mono:true},
       "**Answer:** character by character the order is `photo_1, photo_12, photo_2, photo_20, photo_3`. Renamed with two digits (`photo_01, photo_02, photo_03, photo_12, photo_20`), they sort in number order everywhere. If you put `photo_2` before `photo_12`, you sorted by value, like Finder or File Explorer. Look again at the first character after the underscore."
@@ -594,7 +591,7 @@ ICA.addUnit({
       {ex:"2026_food-bank-survey/\n  00_README.txt   ← what this is, what codes mean\n  01_admin/       ← plans, budgets, agreements\n  02_raw-data/    ← originals, never edited\n  03_working/     ← drafts in progress\n  04_outputs/     ← finished reports\n  99_archive/     ← old versions", label:"Worked example: one project", mono:true},
       "The numbers at the front keep the folders in a sensible order instead of alphabetical order. The `README` file is a short plain-text note that explains the project and any short codes. It is the most useful thing you can leave for a colleague or your future self.",
       {ex:"Household/\n  2026_bills/\n  2026_tax/\n  insurance/\nPhotos/\n  2025/\n    2025-08-12_lake-trip/\n    2025-12-25_family-dinner/", label:"Worked example: at home", mono:true},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Inside `practice`, build a small structure for one real area of your life (a club, a year of bills, a trip). Make a top folder with an ISO year, and three numbered subfolders.",
       {ex:"2026_household/\n  01_bills/\n  02_tax/\n  03_receipts/", label:"Example", mono:true},
       "Use the folder steps from Lesson 4, Your turn 1. **Check:** open the top folder. The three subfolders are listed in your number order, 01, 02, 03, whatever their names are.",
@@ -658,13 +655,13 @@ ICA.addUnit({
    apply:{
     intro:"Put the naming rules to work on something real. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Rename five of your own files using the recipe (works on a phone, about 10 minutes)", how:{
+     {t:"Rename five of your own files using the recipe", how:{
        phone:["Pick five files you will keep, such as the ones you moved out of Downloads in Lesson 5.","**Android:** touch and hold a file → **⋮** (Samsung: **More**) → **Rename**. **iPhone:** touch and hold → **Rename**.","Type a name such as `2026-03-04_topic_description_v01`. Change only the part before the dot."],
        win:["In **File Explorer**, select a file and press [[kbd:F2]].","Type a name such as `2026-03-04_topic_description_v01`. Change only the part before the dot."],
        mac:["In **Finder**, select a file and press [[kbd:Return]].","Type the new name, leaving the extension as it is."],
        chromeos:["In **Files**, select a file and press [[kbd:Ctrl]] + [[kbd:Enter]].","Type the new name and press [[kbd:Enter]]."]
      }, write:"Your five new names."},
-     {t:"Group photos without copying them (optional, works on a phone, about 5 minutes)", how:["Open your photo app: **Photos** on iPhone, **Google Photos** or your maker’s **Gallery** on Android.","Make a new album (look for **Album** or **+ → Album**), and add three photos to it.","Check the photos are still in your main photo list too. An album groups photos without making copies."], write:"The name of your album."}
+     {t:"Group photos without copying them (optional)", how:["Open your photo app: **Photos** on iPhone, **Google Photos** or your maker’s **Gallery** on Android.","Make a new album (look for **Album** or **+ → Album**), and add three photos to it.","Check the photos are still in your main photo list too. An album groups photos without making copies."], write:"The name of your album."}
     ],
     proof:"A screenshot renamed with an ISO date. Your five names sorted character by character, and renamed with leading zeros. A numbered folder structure inside `practice`. Five of your own files renamed with the recipe."
    },
@@ -679,7 +676,6 @@ ICA.addUnit({
    learn:[
     {h:"Which cloud do you already have?", body:[
       {lead:"“The cloud” sounds weightless. It is buildings full of computers."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. Everything **works on a phone**.",
       "When you save a file to [[cloud-storage]], it travels over the internet to a company’s **data centers**: large buildings of servers with their own power, cooling and guards. The company keeps several copies on different machines, so one broken disk doesn’t lose your file. A fair short definition: the [[cloud]] is **someone else’s computers, which you use through the internet**.",
       "Most people already have a cloud account through their phone or computer:",
       {table:[
@@ -689,7 +685,7 @@ ICA.addUnit({
         ["Windows","Microsoft OneDrive","5 GB, shared by OneDrive files and photos and Outlook.com attachments"]
       ]},
       "Google’s help page says “up to” 15 GB. Since 2026, some new Google accounts start with 5 GB and get the full 15 GB only after a phone number is added. Paid plans give more. Plans and prices change, so check your own account.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find which cloud you use and how full it is.",
       {list:[
         "**Google (Android):** open **Google Photos** or **Google Drive**, tap your profile picture (top right). The storage line shows, for example, “3.2 GB of 15 GB used”. Or visit **one.google.com/storage** in a browser.",
@@ -718,7 +714,7 @@ ICA.addUnit({
       ]},
       {ex:"Wei’s Android phone says “Storage full”. Google Photos shows that his photos are backed up.\nHe taps his profile picture → **Free up space on this device**. It offers to remove 4.1 GB.\nThe photos are deleted **from the phone only**. They stay in Google Photos, where he can still see them in the app or at photos.google.com. Photos from the last 30 days may stay on the phone.", label:"Worked example"},
       {warn:"Deleting is not the same as freeing space. If Wei had deleted the photos in Google Photos, they would be deleted from the cloud too. Microsoft’s help says the same for OneDrive: deleting an online-only file deletes it from all your devices and online. To save space, always use the **Free up space** or **Optimize** option."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Look at your phone’s space-saving setting. You don’t have to change anything.",
       {list:[
         "**Android (Google Photos):** tap your profile picture → **Free up space on this device**. Read how much it would free. Tap back if you don’t want to do it now.",
@@ -731,7 +727,7 @@ ICA.addUnit({
       "Every cloud account has a [[storage-quota]]. When it is full, new files stop uploading or syncing. Phone backups stop too. With Google, Gmail can also stop receiving mail, because it shares the same space. You will see warnings first.",
       {ex:"Sione has a free Google account with 15 GB.\nGmail uses 2.1 GB and Google Photos 10.4 GB.\nUsed: 2.1 + 10.4 = 12.5 GB.\nLeft for everything else: 15 − 12.5 = 2.5 GB.", label:"Worked example"},
       "You have four choices. Delete large files you don’t need (videos are usually the biggest). Empty the cloud bin (deleted files often still count). Move old material to a computer or an external drive. Or pay for more space.",
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Use your numbers from Your turn 1. Work out how much free space is left: total minus used.",
       "**Check your method** with Sione first: 15 − 12.5 = 2.5 GB. Then do yours. If your answer is less than 1 GB, your account is nearly full. Lesson 10 explains what to do if a phone backup doesn’t fit."
     ]},
@@ -775,7 +771,7 @@ ICA.addUnit({
    apply:{
     intro:"Look at how your own cloud storage behaves. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Find your sync status and offline settings (works on a phone, about 10 minutes)", how:{
+     {t:"Find your sync status and offline settings", how:{
        phone:["**iPhone:** open **Files** → **Browse** → **iCloud Drive**. A small cloud icon next to an item means it isn’t downloaded yet. Tap one to download it.","**Android:** open **Google Drive**, tap **⋮** next to a file → **Make available offline**. Then turn on airplane mode and check it opens. Turn airplane mode off again."],
        win:["These steps are for Windows 11 and 10. Click the **OneDrive** cloud icon at the right end of the taskbar to see whether files are up to date. (If you use Google Drive for desktop, open its icon instead.)","In File Explorer, open your OneDrive folder and look at the **Status** column: blue cloud, green check mark or solid green circle.","Right-click a folder you need on trips → **Always keep on this device**."],
        mac:["In Finder, select **iCloud Drive** in the sidebar and look for status icons next to items.","Control-click a file → **Keep Downloaded** (macOS Sequoia and later) or **Download Now** for things you need offline."],
@@ -796,7 +792,7 @@ ICA.addUnit({
    learn:[
     {h:"Two ways to share", body:[
       {lead:"Cloud storage makes sharing easy, so be deliberate about **who** can open a file and **what** they can do with it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. Everything **works on a phone**. You need a second email address (your own, or a friend’s who agrees to help) for the Your turn tasks.",
+      "You need a second email address (your own, or a friend’s who agrees to help) for the Your turn tasks.",
       {list:[
         "**Invite named people.** You type their email addresses. Only they can open the file, usually after signing in, and you can see exactly who has access.",
         "**Share a link.** You copy a [[sharing-link]] and send it. Who can use it depends on the link setting. In Google Drive: **Restricted** (only people you added) or **Anyone with the link**. In OneDrive: **Only people added** or **Anyone** (work and school accounts also offer **People in** your organization)."
@@ -816,7 +812,7 @@ ICA.addUnit({
       ]},
       "Give the **lowest level that does the job**. In Google Drive, editors can also share the file with others and change its settings, unless the owner turns that off. So “edit” hands over more than people expect.",
       {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\n→ Invite the five by email as Commenters.\n→ Invite the treasurer as Editor.\n→ Don’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Worked example"},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Share one harmless file (for example, a screenshot from `practice`, uploaded to your cloud) with your second email address, as a **Viewer**.",
       {list:[
         "**Google Drive app (Android or iPhone):** tap **+** → **Upload** and choose the screenshot. Then tap **⋮** next to it → **Share**. Type the second email address, set the role to **Viewer**, and tap **Send**.",
@@ -835,7 +831,7 @@ ICA.addUnit({
         "**Folder links include everything.** Sharing a folder shares every file you later add to it."
       ]},
       {warn:"Never share passport scans, medical records, tax files or anything with ID numbers through an “anyone” link. Invite named people instead."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Open the shared file from your **second** email account (another phone, a browser, or a private browser window signed in to that account). Try to change it: look for an edit button or a pencil, or try to rename it.",
       "**What you should see:** the file opens, but there is no way to edit it. You may see **View only** or a **Request edit access** button. That is what Viewer means."
     ]},
@@ -847,7 +843,7 @@ ICA.addUnit({
         "**iCloud Drive (Files app):** touch and hold the file → **Manage Shared File** → **Stop Sharing**."
       ]},
       "Most services also have a **Shared** list. In Google Drive, **Shared** (at the bottom of the app) lists files other people shared **with you**; files **you** shared show a small people icon next to their names in **Files**. On the OneDrive website, **Shared** in the left menu shows both. In the iPhone **Files** app, **Shared** is a tab at the bottom.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Remove the second account’s access to your test file. Then open it again from the second account.",
       "**What you should see:** the second account gets a message such as “You need access” or “This item might not exist or is no longer available”. Your own copy is untouched."
     ]}
@@ -873,7 +869,7 @@ ICA.addUnit({
    apply:{
     intro:"Check what you have already shared. This works on a phone or in a browser.",
     tasks:[
-     {t:"Review your shared files (works on a phone, about 10 minutes)", how:["Open your cloud app or website: **Google Drive**, **OneDrive** or **iCloud Drive**.","Find what you shared: in Google Drive, look for the people icon next to names in **Files** (the **Shared** tab lists files shared **with** you); in OneDrive, open **Shared**; on iPhone, tap **Shared** at the bottom of the **Files** app.","Open the sharing settings of up to five items. For each, note: named people or an anyone-link, and the permission level.","Remove any anyone-link you no longer need. Lower any permission that is higher than necessary. If you have never shared anything, write “nothing shared yet”: that is a fine result."], write:"Each item you checked, and what you changed."}
+     {t:"Review your shared files", how:["Open your cloud app or website: **Google Drive**, **OneDrive** or **iCloud Drive**.","Find what you shared: in Google Drive, look for the people icon next to names in **Files** (the **Shared** tab lists files shared **with** you); in OneDrive, open **Shared**; on iPhone, tap **Shared** at the bottom of the **Files** app.","Open the sharing settings of up to five items. For each, note: named people or an anyone-link, and the permission level.","Remove any anyone-link you no longer need. Lower any permission that is higher than necessary. If you have never shared anything, write “nothing shared yet”: that is a fine result."], write:"Each item you checked, and what you changed."}
     ],
     proof:"A harmless file you shared as Viewer, opened from a second account, and then unshared. The result of your shared-files review."
    },
@@ -888,7 +884,7 @@ ICA.addUnit({
    learn:[
     {h:"What a backup is, and what it isn’t", body:[
       {lead:"The UK’s National Cyber Security Centre (NCSC) defines a [[backup]] as a copy of your important data that’s stored in a separate, safe location. It is a **copy**, kept **separate**, somewhere **safe**."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. Your turns 1 and 3 **work on a phone**. Your turn 2 needs a computer or a tablet.",
+      "Your turn 2 needs a computer or a tablet.",
       "Ask yourself: if this phone or laptop were stolen tonight, or dropped in water, what would I lose? Photos of the children growing up, a business’s invoices, the only copy of a parent’s recipes: whatever comes to mind needs a backup.",
       "Several things *feel* like backups but don’t meet the definition:",
       {table:[
@@ -912,7 +908,7 @@ ICA.addUnit({
       ]},
       "[[version-history]] is a list of earlier versions of a file, saved automatically, so you can go back to how it was yesterday. It is excellent for “I typed over the good paragraph this morning.” It is weak against things you notice late (“this album was deleted four months ago”), and against losing the account itself.",
       {ex:"Mei deleted a photo in Google Photos 17 days ago. The Google Photos trash keeps deleted photos for 30 days.\nDays left: 30 − 17 = 13 days.\nShe should restore it soon: open the **Trash**, touch and hold the photo and tap **Restore**.", label:"Worked example"},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open the bin of your photo app and find the item that will be deleted soonest.",
       {list:[
         "**Google Photos:** tap **Collections** → **Trash** (called **Bin** in some countries). Each item shows how many days are left.",
@@ -928,7 +924,7 @@ ICA.addUnit({
         "**Microsoft 365 apps (Word, Excel):** **File → Info → Version History**. On the OneDrive website: right-click a file → **Version history**.",
         "**Mac apps such as Pages and TextEdit:** **File → Revert To → Browse All Versions**."
       ]},
-      {h:"Your turn 2 · needs a computer or tablet browser · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer or tablet browser"},
       "Make a version history yourself, then go back in time.",
       {ol:[
         "Go to **docs.google.com** and start a blank document. Type the line `Version one`. Then choose **File → Version history → Name current version**, type `one` and select **Save**.",
@@ -947,7 +943,7 @@ ICA.addUnit({
       {ex:"Kenji’s photos:\n1. On his phone: the original. Count 1.\n2. Google Photos, synced: protects against a lost phone, but a deletion reaches it. Not an independent copy.\n3. A copy on an external drive, made each month: independent, at home. Count 2.\nResult: 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Worked example: counting"},
       "The rule fits any life:",
       {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a long essay on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Pick your most important group of files (often your photos). On paper or in a note, list every place a copy exists. Mark each place: **independent** or **linked** (synced), and **home** or **off-site**.",
       "**Check:** count only the independent copies. Many people find they have **1**: the phone, plus a synced cloud copy. That is a common result, and it is exactly what Lesson 10 fixes. If you have 3 independent copies with one off-site, you already meet 3-2-1."
     ]},
@@ -985,7 +981,7 @@ ICA.addUnit({
    apply:{
     intro:"Write a short backup plan for yourself. It works on a phone, with a note app or paper.",
     tasks:[
-     {t:"Your backup plan on one page (works on a phone, about 15 minutes)", how:["List three groups of files you would hate to lose (for example: photos, documents, a business’s invoices).","For each group, write where every copy is, and whether it is independent or linked (Your turn 3).","For each group, write the one copy you would add to reach 3-2-1. Keep it realistic: an external drive, a second cloud service, or a drive at a relative’s home.","Write when you will do it. Lesson 10 shows the steps."], write:"Your three groups, their copies, and the copy you will add for each."}
+     {t:"Your backup plan on one page", how:["List three groups of files you would hate to lose (for example: photos, documents, a business’s invoices).","For each group, write where every copy is, and whether it is independent or linked (Your turn 3).","For each group, write the one copy you would add to reach 3-2-1. Keep it realistic: an external drive, a second cloud service, or a drive at a relative’s home.","Write when you will do it. Lesson 10 shows the steps."], write:"Your three groups, their copies, and the copy you will add for each."}
     ],
     proof:"How many days are left for the oldest item in your photo bin. A document you restored from version history (or the menu path, written down). Your copies counted with the 3-2-1 rule, and your one-page plan."
    },
@@ -1001,7 +997,7 @@ ICA.addUnit({
    learn:[
     {h:"Turn on your phone’s backup", body:[
       {lead:"You don’t need to buy software to start. Every phone and computer has a built-in backup tool."},
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice, plus waiting time: a first backup can take hours, so you may finish it overnight. Your turns 1, 2 and 3 **work on a phone**. The computer steps are in the Apply section.",
+      "The computer steps are in the Apply section.",
       {table:[
         ["Device","Built-in tool","Where"],
         ["Android","Google backup: apps, contacts, call history, settings, texts","Settings → Google → All services → Backup"],
@@ -1009,7 +1005,7 @@ ICA.addUnit({
         ["Photos (both)","Google Photos backup, or iCloud Photos","In the photo app’s settings"]
       ]},
       "Phone backups need cloud space. Android’s backup is stored in your Google account; iCloud Backup uses your 5 GB of free iCloud storage, which often isn’t enough for a whole iPhone.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes, then wait"},
+      {h:"Your turn 1, then wait"},
       "Turn on your phone’s backup and run it once, on Wi-Fi.",
       {list:[
         "**Android (Pixel and most phones):** open **Settings → Google → All services → Backup** (on some versions **Settings → Google services → All services**). Make sure backup is on, then tap **Back up now**.",
@@ -1022,7 +1018,7 @@ ICA.addUnit({
     ]},
     {h:"Check your photos are really in the cloud", body:[
       "Photo backup is separate from phone backup. Google Photos and iCloud Photos copy your photos to the cloud by themselves, **if** they are turned on and there is space.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Take a new photo of anything. Wait a few minutes on Wi-Fi. Then look for it **outside** your phone:",
       {list:[
         "**Google Photos:** on a computer, or in a private browser tab, sign in at **photos.google.com**.",
@@ -1052,7 +1048,7 @@ ICA.addUnit({
       "A backup you have never restored from is a hope, not a plan. Drives fail without warning, settings switch off after updates, accounts fill up, and backups sometimes leave out the folder you care about. The only proof is to [[restore]] something: get a file back from the backup and open it.",
       {ol:["Pick one or two files you know well (a photo, a document).","Check the date of the last backup in the tool. Is it recent?","Restore the files to a **different** place, such as a new folder called `restore-test`, so nothing current is replaced. In Windows File History, use **Restore to…**: Microsoft warns that a plain **Restore** replaces the current file and can’t be undone.","Open each restored file. Does it open? Is it the right version?","Write down the date and what you checked, then delete the test folder.","Repeat every few months, and after any big change (new computer, new phone, new cloud plan)."]},
       {ex:"Mei’s calendar note, every three months:\n☐ Phone backup: last date ______\n☐ Today’s photo visible on photos.google.com\n☐ File History: restored 2 files to restore-test, both opened\n☐ External drive ejected and back in the drawer", label:"Worked example: a restore-test checklist"},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Do a restore test of your photo backup. On the website you used in Your turn 2, open a photo from **at least a month ago** and download it (look for **⋮** or the download arrow). Open the downloaded file.",
       "**What you should see:** the photo opens in full quality, with the right date in its details (Lesson 1). That proves the cloud copy is complete and readable. A message that says “done” can’t prove that.",
       {key:"Three copies, two kinds of storage, one off-site, and **one restore test** to prove it works."}
@@ -1080,13 +1076,13 @@ ICA.addUnit({
    apply:{
     intro:"Set up a backup for your computer, and test it. You need an external drive or a USB stick with enough space. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Turn on a computer backup (needs a computer and a drive, about 15 minutes, then a few hours of waiting)", how:{
+     {t:"Turn on a computer backup (needs a computer and a drive; then a few hours of waiting)", how:{
        win:["These steps are for Windows 11 and 10. Plug in the external drive.","Open **Control Panel** (press Start and type “control panel”) → **System and Security** → **File History**. Select **Turn on**. If the wrong drive is chosen, use **Select drive**.","Leave the computer on until the first backup finishes. Then eject the drive and unplug it.","Optional off-site copy: press Start, type `backup`, open **Windows Backup**, and choose folders to back up to OneDrive (if there is space)."],
        mac:["Plug in the external drive.","Open **Apple menu → System Settings → General → Time Machine**, click **Add Backup Disk** (or **+**), choose the drive and turn on encryption.","Let the first backup finish, then eject the drive in Finder and unplug it."],
        chromeos:["Make sure files you care about are in **Google Drive**, not only in **My files**.","Plug in a drive. In **Files**, copy your important folders from **My files** to it.","Select **Eject** next to the drive, then unplug it."],
        phone:["This task needs a computer. On a phone, make sure Your turns 1 and 2 are done: phone backup on, and photos visible on the web."]
      }, write:"Your backup tool, the drive you used, and the date of the first backup."},
-     {t:"Do a restore test on the computer (about 15 minutes)", how:{
+     {t:"Do a restore test on the computer ", how:{
        win:["Put a test file in a folder that File History backs up (for example **Documents › practice › restore-me.txt**). Plug in the drive and wait for the next backup (or select **Run now** in File History).","Delete the test file. Then right-click the **practice** folder → **Restore previous versions** (Windows 11: right-click → **Show more options** → **Restore previous versions**).","Choose the newest version, select the arrow next to **Restore** → **Restore to…**, and pick a new folder called `restore-test`.","Open `restore-test`: `restore-me.txt` is there and opens."],
        mac:["Put a test file called `restore-me.txt` in your **practice** folder. Plug in the drive and wait for a backup (Time Machine menu → **Back Up Now**).","Delete the test file and empty it from the Trash.","Open the **practice** folder. Open Time Machine with Spotlight ([[kbd:Cmd]] + [[kbd:Space]], type **Time Machine**).","Go back to a time before you deleted it, select `restore-me.txt` and click **Restore**. Restored items return to their original folder. Open it."],
        chromeos:["Open the drive in **Files** and copy one important file from it back to **My files › restore-test**.","Open it and check it is the right version."],

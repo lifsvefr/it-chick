@@ -28,7 +28,6 @@ ICA.addUnit({
    learn:[
     {h:"What you need for this unit", body:[
       {lead:"A document looks like a page of text. Underneath, it is a list of paragraphs, and each paragraph carries a label saying what kind of paragraph it is. This unit is about using those labels well."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "A [[word-processor]] is an app for writing and laying out documents. The best-known are Microsoft Word, Google Docs, LibreOffice Writer and Apple Pages. They look different, but they share the same ideas. Learn the ideas once and you can move between them.",
       {table:[
         ["You have","What works"],
@@ -54,7 +53,7 @@ ICA.addUnit({
       ]},
       {ex:"Priya writes a 40-page handbook for her community garden. She formats each section title by hand: 16 point, bold, dark green. The committee then asks for blue headings.\n\nBy hand: she scrolls through 40 pages to find 23 titles, and misses two.\nWith styles: she changes the Heading 2 style once. All 23 titles change in a second.", label:"Worked example: why styles save hours"},
       {tip:"A little direct formatting is fine, such as one bold word for emphasis. The trouble starts when headings and spacing are done by hand."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Start the practice document that you’ll use for the whole unit. Open the Google Docs app and tap **+** (bottom right), then **New document** (some versions say **Blank document**). Tap the title at the top and name it **Garden handbook practice**. (If tapping the title does nothing, go back to your list of documents, tap **⋮** next to this one and choose **Rename**.) Then copy the practice text below with its **Copy** button and paste it into the document.",
       {code:"Riverside Garden Handbook\nGetting a plot\nAnyone who lives in the town can apply for a plot. Plots are given out in March.\nWho can apply\nYou must be 16 or older. Each household can have one plot.\nFees\nA full plot costs $40 a year. A half plot costs $25 a year.\nLooking after your plot\nKeep the paths clear and pull up weeds every week.\nWatering\nUse the rain barrels first. You may use the hose before 9:00 and after 18:00.\nTools\nShared tools are kept in the green shed by the main gate. Please return them clean.", lang:"txt", label:"Practice text"},
       "**Expected result:** 13 lines of plain text, all the same size. Nothing looks like a heading yet. The document saves by itself, so you can close it and come back."
@@ -65,7 +64,7 @@ ICA.addUnit({
       "Two rules keep an outline healthy. First, **choose the level by its place in the outline, not by how big you want the text.** If Heading 3 looks too small, change the Heading 3 style; don’t use Heading 1 instead. Second, **don’t skip levels**: a Heading 3 belongs inside a Heading 2, not straight under a Heading 1.",
       "The second rule matters most for people who listen to documents. A [[screen-reader|screen reader]] is software that reads the screen aloud, for people who can’t see it well. Its users can jump from heading to heading, and they hear the level (“heading level 2”). The levels tell them how the sections fit together. A skipped level sounds like a missing section.",
       {fig:'<svg viewBox="0 0 340 344"><defs><marker id="m81" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="20" width="150" height="270" rx="8" stroke-width="2"/><text x="85" y="44" text-anchor="middle">Your document</text><text x="22" y="76">H1 Plots</text><rect class="d-softf" x="22" y="84" width="124" height="6" rx="3"/><text x="36" y="112">H2 Water</text><rect class="d-softf" x="36" y="120" width="110" height="6" rx="3"/><text x="36" y="148">H2 Tools</text><rect class="d-softf" x="36" y="156" width="110" height="6" rx="3"/><text x="22" y="190">H1 Rules</text><rect class="d-softf" x="22" y="198" width="124" height="6" rx="3"/><text x="36" y="226">H2 Fees</text><rect class="d-softf" x="36" y="234" width="110" height="6" rx="3"/><rect class="d-softf" x="36" y="248" width="90" height="6" rx="3"/><rect class="d-lup" x="196" y="20" width="134" height="54" rx="8" stroke-width="2"/><text x="263" y="43" text-anchor="middle">Outline</text><text class="s" x="263" y="61" text-anchor="middle">tap to jump</text><rect class="d-sage" x="196" y="92" width="134" height="54" rx="8" stroke-width="2"/><text x="263" y="115" text-anchor="middle">Table of contents</text><text class="s" x="263" y="133" text-anchor="middle">built for you</text><rect class="d-gold" x="196" y="164" width="134" height="54" rx="8" stroke-width="2"/><text x="263" y="187" text-anchor="middle">PDF bookmarks</text><text class="s" x="263" y="205" text-anchor="middle">made on export</text><rect class="d-rose" x="196" y="236" width="134" height="54" rx="8" stroke-width="2"/><text x="263" y="259" text-anchor="middle">Screen readers</text><text class="s" x="263" y="277" text-anchor="middle">jump by heading</text><path class="d-ink" d="M162,155 L192,49" stroke-width="2" fill="none" marker-end="url(#m81)"/><path class="d-ink" d="M162,155 L192,120" stroke-width="2" fill="none" marker-end="url(#m81)"/><path class="d-ink" d="M162,155 L192,190" stroke-width="2" fill="none" marker-end="url(#m81)"/><path class="d-ink" d="M162,155 L192,261" stroke-width="2" fill="none" marker-end="url(#m81)"/><text class="s" x="170" y="314" text-anchor="middle">Headings made with styles feed all four.</text><text class="s" x="170" y="332" text-anchor="middle">Text that only looks like a heading feeds none.</text></svg>', alt:"On the left, a document with headings marked H1 Plots, H2 Water, H2 Tools, H1 Rules and H2 Fees, with gray lines of text under each. Arrows lead from the document to four boxes on the right: Outline (tap to jump); Table of contents (built for you); PDF bookmarks (made on export); Screen readers (jump by heading). Below: headings made with styles feed all four. Text that only looks like a heading feeds none.", cap:"One set of styled headings does four jobs. This lesson covers the outline; later lessons cover the other three."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Give your practice document its structure. Tap the edit button (a pencil) if you see one. Tap anywhere in the line **Riverside Garden Handbook**. Tap **A** (Format), open the **Text** tab, tap the style name (it says **Normal text**) and choose **Title**. Then do the same for the other headings, following the worked outline: **Heading 1** for **Getting a plot** and **Looking after your plot**, and **Heading 2** for **Who can apply**, **Fees**, **Watering** and **Tools**.",
       "**Expected result:** the title is the largest line. “Getting a plot” and “Looking after your plot” look the same as each other. The four Heading 2 lines all match each other, and are smaller than the Heading 1 lines. The other six lines stay as Normal text. On a computer the style box is in the toolbar and usually shows **Normal text**."
     ]},
@@ -80,7 +79,7 @@ ICA.addUnit({
         ["Pages (Mac)","The **View** button in the toolbar → **Table of Contents**"]
       ]},
       "The map is also a quick test. If a heading you expected is missing, it was never given a heading style: it only looks like a heading. If a heading appears at the wrong level, its style is wrong. Fix the style, and the map corrects itself.",
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "In your practice document, tap **⋮** (More) and then **Document outline**. If your version of the app doesn’t show it, open the same document on a computer at docs.google.com and choose **View → Show outline**. Tap **Watering** in the outline.",
       "**Expected result:** the outline lists the title and six headings, with the four Heading 2 lines indented under their Heading 1. Tapping **Watering** jumps to that section. If a heading is missing, give it a heading style and look again. Some versions leave the title out of the outline; that is normal."
     ]},
@@ -94,7 +93,7 @@ ICA.addUnit({
         ["Pages (Mac)","Change one heading, then click **Update** next to the style’s name at the top of the Format sidebar"]
       ]},
       "The Google Docs phone app can apply styles but can’t change them, so this task needs a computer.",
-      {h:"Your turn 4 · needs a computer · about 8 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       "Open your practice document at docs.google.com. Select the word **Fees** (a Heading 2). Make it a different color and italic. Then choose **Format → Paragraph styles → Heading 2 → Update ‘Heading 2’ to match**.",
       "**Expected result:** all four Heading 2 lines (Who can apply, Fees, Watering, Tools) change to the new color and italic at the same moment. The Heading 1 lines don’t change. That is one change, applied everywhere.",
       "**Phone only?** Read the steps and the expected result now, and do the task next time you’re at a computer (a library computer is fine).",
@@ -133,13 +132,13 @@ ICA.addUnit({
     {id:"t1u8-l1-x8", after:4, type:"explain", q:"A colleague makes every heading in a report big and bold by hand. Explain why giving those lines the Heading 1 or Heading 2 style is better.", hint:"Think of labeling moving boxes the same way every time. What can the app do once it knows what a line is?", model:"Making a line big and bold only changes how it looks. To the app it is still an ordinary paragraph. A heading style says what the line is. Once the app knows that, it can do the work. Change the Heading 1 style once, and every Heading 1 updates to match. The headings appear in the outline or navigation pane, so you can jump around and check the structure. Screen-reader users can move from heading to heading and hear the levels. None of that works for hand-formatted headings.", points:["Says hand formatting changes only the look, not what the line is", "Says changing a style updates every heading at once", "Mentions the outline or navigation pane", "Mentions screen readers using headings"]}
    ],
    apply:{intro:"Finish the structure of your practice document (from Your turn 1), or use a real document of your own: a letter, notes or a report. Choose your app below.", tasks:[
-     {t:"Give a document a title and heading levels, then open its map (works on a phone, about 15 minutes)", app:{
+     {t:"Give a document a title and heading levels, then open its map", app:{
        google:["**Phone (Google Docs app):** open the document and tap the pencil to edit. Tap in the title line, tap **A** (Format) → **Text** → the style name → **Title**.","Tap in each main section title and choose **Heading 1**. Choose **Heading 2** for the sections inside them.","Tap **⋮** → **Document outline** and check every heading is there, at the right level.","**Computer:** the style box is in the toolbar (it usually says **Normal text**). The outline is under **View → Show outline**."],
        ms:["Click in the title and choose **Title** in the row of styles on the **Home** tab.","Click in each section title and choose **Heading 1** (Windows shortcut: [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:1]]). Use **Heading 2** for sections inside them ([[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:2]]).","Choose **View → Navigation Pane**. In Word for the web, look on the **View** tab for the navigation option.","In desktop Word, drag one heading in the pane to a new place and watch its whole section move. Undo with [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]])."],
        libre:["Click in the title and choose **Styles → Title** from the menu bar.","Click in each section title and press [[kbd:Ctrl]] + [[kbd:1]] for Heading 1 (Mac: [[kbd:Cmd]] + [[kbd:1]]). Use [[kbd:Ctrl]] + [[kbd:2]] for Heading 2.","Open **View → Navigator** ([[kbd:F5]]) and open **Headings**. Double-click one to jump to it."],
        apple:["Click in a section title. Click **Format** (the paintbrush) in the toolbar. If the sidebar shows tabs, choose **Text**. Choose a style from the paragraph style menu at the top of the sidebar.","Use **Heading** for main sections and **Heading 2** for the sections inside them.","Click the **View** button in the toolbar and choose **Table of Contents** to see the map."]
      }},
-     {t:"Change one heading style and watch every heading follow (needs a computer, about 10 minutes)", app:{
+     {t:"Change one heading style and watch every heading follow (needs a computer)", app:{
        google:["Open the document at docs.google.com on a computer.","Select one Heading 2 and change its color or font.","Choose **Format → Paragraph styles → Heading 2 → Update ‘Heading 2’ to match**.","Check that every Heading 2 changed, and nothing else did.","**Phone only?** The phone app can’t change a style. Read these steps now and do them next time you’re at a computer, such as a library computer."],
        ms:["On the **Home** tab, right-click **Heading 2** in the row of styles and choose **Modify**.","Change the color or font and click **OK**.","Check that every Heading 2 changed."],
        libre:["Open the Styles sidebar with **View → Styles** ([[kbd:F11]]).","Right-click **Heading 2** and choose **Edit Style**. Change the font or color on the **Font** or **Font Effects** tab and click **OK**.","Check that every Heading 2 changed."],
@@ -163,7 +162,7 @@ ICA.addUnit({
    learn:[
     {h:"A table of contents that builds itself", body:[
       {lead:"Your headings from Lesson 1 can do more than fill the outline. They can build a table of contents."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: four Your turn tasks, the Try questions, the check questions and the Apply tasks. Two of the Your turn tasks need a computer.",
+      "Two of the Your turn tasks need a computer.",
       "A [[table-of-contents|table of contents]] (TOC) lists the headings, usually with their page numbers. Typing one by hand is a trap: the moment you add a paragraph, the page numbers drift, and nothing warns you. An automatic TOC is built from your heading styles, and each entry is a link you can click.",
       {table:[
         ["App","Insert a TOC","Update it after changes"],
@@ -174,7 +173,7 @@ ICA.addUnit({
       ]},
       "Google Docs, Word and LibreOffice don’t update the TOC on their own. They wait for you, because updating can move pages around. So make it a habit: **update the TOC just before you print, export or send**. The Google Docs phone app can show a TOC and its links, but it can’t add one.",
       {ex:"Tomás finishes a 12-page report, inserts a TOC and sends it. Then he adds a two-page introduction.\nThe TOC still shows the old page numbers until he updates it. He updates it, checks that each entry matches the page it points to, and only then sends the new copy.", label:"Worked example: update before you send"},
-      {h:"Your turn 1 · needs a computer · about 8 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       "Open your practice document at docs.google.com. Click at the start of the line **Getting a plot** and press Enter, then click in the new empty line. Choose **Insert → Page elements → Table of contents** and pick the style with page numbers (or the one with links if your document is pageless). Then add a new line at the end, type **Contact us** and make it Heading 1. Click the table of contents and click **Refresh**.",
       "**Expected result:** before Refresh, “Contact us” is missing from the TOC. After Refresh, it appears at the bottom. Click an entry: the document jumps to that heading.",
       "**Phone only?** Read the steps now and do them next time you’re at a computer (a library computer is fine). On the phone, the document outline (**⋮** → **Document outline**) gives you the same clickable list of headings."
@@ -184,7 +183,7 @@ ICA.addUnit({
       "Pressing [[kbd:Shift]] + [[kbd:Enter]] on a computer keyboard inserts a [[line-break|line break]] instead. The text moves to the next line, but stays in the **same** paragraph, with the same style and no extra space. It’s useful for the lines of a postal address, a poem, or a second line inside one list item. Most phone keyboards have no way to type a line break, so practice it on a computer.",
       {fig:'<svg viewBox="0 0 340 236"><rect class="d-panel" x="10" y="10" width="320" height="100" rx="8" stroke-width="2"/><text x="24" y="34">Enter: a new paragraph</text><text x="24" y="64">Amara Okafor¶</text><text x="24" y="96">12 Hill Road¶</text><text class="s" x="318" y="64" text-anchor="end">2 paragraphs,</text><text class="s" x="318" y="80" text-anchor="end">space after each</text><rect class="d-lup" x="10" y="124" width="320" height="100" rx="8" stroke-width="2"/><text x="24" y="148">Shift+Enter: a line break</text><text x="24" y="178">Amara Okafor↵</text><text x="24" y="198">12 Hill Road¶</text><text class="s" x="318" y="178" text-anchor="end">1 paragraph,</text><text class="s" x="318" y="194" text-anchor="end">lines stay close</text></svg>', alt:"Two panels. Top: Enter makes a new paragraph. The lines Amara Okafor and 12 Hill Road each end with a ¶ mark and have extra space between them. This is two paragraphs, with space after each. Bottom: Shift+Enter makes a line break. Amara Okafor ends with a bent-arrow line-break mark, and 12 Hill Road follows closely, ending with a ¶ mark. This is one paragraph, and the lines stay close.", cap:"¶ ends a paragraph. ↵ only starts a new line inside the same paragraph."},
       "The ¶ sign in the picture is called a **pilcrow**. Word processors use it to show where a paragraph ends.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "At the end of your practice document, type these three lines, pressing Enter after the first two: **Riverside Garden**, **Mill Lane 4**, **Open every day from 7:00 to 19:00**. Tap in the middle line only. Tap **A** (Format) → **Paragraph** and choose center alignment. Then tap at the very start of the middle line and press the delete key (⌫) once.",
       "**Expected result:** after the first step, only the middle line is centered, because each Enter made a separate paragraph. After the delete key, “Mill Lane 4” joins the end of the first line. You deleted the hidden paragraph break, so the two lines became one paragraph. Undo, or retype the Enter, to split them again."
     ]},
@@ -206,7 +205,7 @@ ICA.addUnit({
         ["Pages (Mac)","**View → Show Invisibles** (in the menu bar at the top of the screen)"]
       ]},
       "With marks showing, you’ll often spot the same habits. There may be a row of empty ¶ marks used to push a heading down, spaces typed to indent a line, or tabs pressed again and again to line up columns. Each one breaks as soon as the text changes.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "This is what Mei sees with formatting marks on. On paper or in a notes app, answer two questions. **(a)** How many paragraphs are there, and how many of them are empty? **(b)** Which three habits will break when the text changes?",
       {code:"Opening hours¶\n········Monday to Friday¶\nBread→→→→3.50¶\n¶\n¶\n¶\nMill Lane Bakery↵\nMill Lane 4¶", lang:"txt", label:"Mei’s document with marks on"},
       {h:"Answer to Your turn 3"},
@@ -227,7 +226,7 @@ ICA.addUnit({
         ["Pages (Mac)","**Format** sidebar → **Style** → **Spacing**"]
       ]},
       {tip:"Text pasted from a web page often brings its own fonts and colors. Paste it without formatting, then apply your own styles. In Google Docs on a computer, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:V]] ([[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:V]] on a Mac). In Word, choose **Keep Text Only** from the paste options."},
-      {h:"Your turn 4 · needs a computer · about 10 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       "Open your practice document at docs.google.com. Click at the end of **Who can apply** and press Enter three times, so there are empty lines under it. Now choose **View → Show non-printing characters**. Find the empty ¶ marks and delete them. Then click in the line **Who can apply** and choose **Format → Line & paragraph spacing → Custom spacing**. Set **After** to **12** and click **Apply**.",
       "**Expected result:** with marks on, you see three empty ¶ marks, then none after you delete them. After the spacing change, there is a clear gap under “Who can apply”, but no ¶ marks in the gap. Choose **View → Show non-printing characters** again to hide the marks. To give every Heading 2 the same gap, you would then update the Heading 2 style to match, as in Lesson 1.",
       "**Phone only?** The phone app can’t show the marks or set exact spacing. Delete the three empty lines (tap at the start of the line after them and press ⌫ three times), and do the rest next time you’re at a computer."
@@ -276,13 +275,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your practice document, or a real document of your own. These tasks need a computer, because the phone apps can’t add a table of contents or show formatting marks. **Phone only?** Read the steps now and do them next time you’re at a computer, such as a library computer.", tasks:[
-     {t:"Insert an automatic table of contents and update it (needs a computer, about 10 minutes)", app:{
+     {t:"Insert an automatic table of contents and update it (needs a computer)", app:{
        google:["Click just below the title.","Choose **Insert → Page elements → Table of contents** (in older versions, **Insert → Table of contents**) and pick a look.","Add a new Heading 1 section at the end.","Click the table of contents and select **Refresh**. If the document is pageless, the TOC shows links but no page numbers; that’s expected."],
        ms:["Click just below the title.","Choose **References → Table of Contents** and pick an automatic style.","Add a new Heading 1 section at the end.","Choose **References → Update Table**, then **Update entire table**. Check the new heading appears."],
        libre:["Click just below the title.","Choose **Insert → Table of Contents and Index → Table of Contents, Index or Bibliography**, keep **Type: Table of Contents** and click **OK**.","Add a new Heading 1 section at the end.","Right-click the TOC and choose **Update Index**."],
        apple:["Click just below the title.","Choose **Insert → Table of Contents**.","Add a new heading at the end, using one of the styles checked in the Table of Contents sidebar.","Watch the table of contents update by itself."]
      }},
-     {t:"X-ray a document with formatting marks (needs a computer, about 15 minutes)", write:"What you found (empty paragraphs, typed spaces, tab chains) and how you fixed it", app:{
+     {t:"X-ray a document with formatting marks (needs a computer)", write:"What you found (empty paragraphs, typed spaces, tab chains) and how you fixed it", app:{
        google:["Choose **View → Show non-printing characters**.","Look for rows of empty ¶ marks, runs of spaces and tabs.","Delete empty paragraphs used for spacing. For space after paragraphs, use **Format → Line & paragraph spacing → Custom spacing**.","Choose the same menu item again to hide the marks."],
        ms:["Click **Home → ¶** (Show/Hide), or press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:8]] on Windows ([[kbd:Cmd]] + [[kbd:8]] on a Mac).","Look for rows of empty ¶ marks, runs of · spaces and → tabs.","Delete empty paragraphs used for spacing. For space after a heading, use **Layout → Spacing After**, then update the style if you want every heading to match.","Click ¶ again to hide the marks."],
        libre:["Choose **View → Formatting Marks** ([[kbd:Ctrl]] + [[kbd:F10]]).","Look for rows of empty ¶ marks, runs of spaces and tabs.","Delete empty paragraphs used for spacing. For space below a paragraph, use **Format → Paragraph → Indents & Spacing → Below paragraph**, or change the paragraph style.","Turn the marks off the same way."],
@@ -306,7 +305,6 @@ ICA.addUnit({
    learn:[
     {h:"The page is a frame", body:[
       {lead:"Before a single word is typed, every page-based document has a frame: the size of the paper, which way up it is, and how much empty border surrounds the text."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: four Your turn tasks (all work on a phone), the Try questions, the check questions and the Apply tasks.",
       "Three settings make the frame. **Paper size** is the sheet the document is designed for. [[orientation|Orientation]] is which way up it is: **portrait** (tall) or **landscape** (wide). The [[margin|margins]] are the empty borders between the edge of the paper and the text.",
       "There are two common paper sizes. Most of the world uses **A4**, an international standard size. The United States, Canada and some other countries mostly use **US Letter**. They are close, but not the same.",
       {table:[
@@ -321,7 +319,7 @@ ICA.addUnit({
       "The margins decide how wide your lines of text can be. Many apps start with margins of about 2.5 cm (1 inch) on every side. Take the left and right margins away from the paper width, and you get the width of the **text area**: the space where text and pictures go.",
       {ex:"A4 paper is 210 mm wide. With 25 mm margins on the left and right:\n210 − 25 − 25 = 160 mm of text width.\n\nUS Letter is 8.5 in wide. With 1 in margins:\n8.5 − 1 − 1 = 6.5 in of text width.", label:"Worked example: how wide is the text?", mono:true},
       "Why it matters: a picture or table wider than the text area sticks out into the margin, or the app shrinks it. Very narrow margins can also be cut off, because most printers can’t print right to the edge of the paper.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Work these out on paper or with your phone’s calculator. **(a)** US Letter (8.5 in wide) with margins of 0.75 in on the left and right. **(b)** A4 (210 mm wide) with a left margin of 25 mm and a right margin of 20 mm.",
       {h:"Pages or pageless"},
       "Google Docs offers a [[pageless|pageless]] format. It is one long page that fits the screen, with no paper size or margins to set. It’s comfortable for reading on screens. But Google says headers, footers, page numbers and some other page features aren’t available while a document is pageless. So choose the **Pages** format for anything that will be printed. On a computer it is under **File → Page setup**.",
@@ -332,7 +330,7 @@ ICA.addUnit({
         ["(b) A4","210 − 25 − 20","**165 mm**"]
       ]},
       "If you got 7.75 in, or 185 or 190 mm, you took off only one margin. Both side margins come off the width.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "In your practice document, tap **⋮** (More) → **Page setup**. Look at **Paper size** and **Orientation**, and choose the paper you would print on (A4 or Letter) and **Portrait**. If you see a **Pageless** option, make sure it is off. Then go back, tap **⋮** again and turn on **Print layout** if you see it.",
       "**Expected result:** with Print layout on, the document shows separate pages with gaps between them, like sheets of paper. Your text fits on one page so far. If your app shows no Page setup, open the document on a computer and use **File → Page setup**."
     ]},
@@ -348,7 +346,7 @@ ICA.addUnit({
         ["Pages (Mac)","**Insert → Page Break**"]
       ]},
       {tip:"For a long report, you can go one step further: set the Heading 1 style to start on a new page. Then every chapter starts a page by itself. Google Docs (computer): **Format → Line & paragraph spacing → Add page break before**. Word: **Home → Paragraph settings → Line and Page Breaks → Page break before**. LibreOffice: **Format → Paragraph → Text Flow → Breaks → Insert**, with type **Page** and position **Before**. Then update the Heading 1 style to match, as in Lesson 1."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "In your practice document, with Print layout on, tap at the very start of the heading **Looking after your plot**. Tap **+** (Insert) → **Page break**. Then go back to the top and add a new sentence under **Getting a plot**: “Ask at the shed for an application form.”",
       "**Expected result:** “Looking after your plot” starts at the top of page 2. After you add the sentence on page 1, it **still** starts at the top of page 2. With empty lines instead, it would have moved down."
     ]},
@@ -364,7 +362,7 @@ ICA.addUnit({
         ["Pages (Mac)","Turn on **Header** and **Footer** in the **Document** sidebar","Click in a header or footer and add the page number"]
       ]},
       "A common setting is **Different first page**, so a cover page has no number. In Google Docs on a computer, it is a checkbox that appears when you click in a header or footer.",
-      {h:"Your turn 4 · works on a phone in most versions · about 5 minutes"},
+      {h:"Your turn 4 in most versions"},
       "In your practice document (Print layout on), tap **+** (Insert) → **Page number** and choose a position at the bottom of the page. If your app doesn’t offer it, do this on a computer: **Insert → Page elements → Page number**.",
       "**Expected result:** page 1 shows **1** and page 2 shows **2** in the footer. You typed neither number: the field filled them in. If you remove the page break from Your turn 3, page 2 disappears and its number goes with it."
     ]},
@@ -405,19 +403,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up the pages of your practice document or a real document (a report, a newsletter, a form).", tasks:[
-     {t:"Set the paper size, orientation and margins (works on a phone for size and orientation, about 10 minutes)", app:{
+     {t:"Set the paper size, orientation and margins (works on a phone for size and orientation)", app:{
        google:["**Phone:** tap **⋮** → **Page setup**. Set **Paper size** and **Orientation**. Margins may only be available on a computer.","**Computer:** choose **File → Page setup**. At the top, make sure **Pages** is selected (not Pageless).","Set **Orientation**, **Paper size** and **Margins**, then click **OK**.","Optional: click **Set as default** first, so new documents use the same settings."],
        ms:["Go to **Layout → Size** and choose **A4** or **Letter** (whichever you’d print on).","Go to **Layout → Orientation** and choose **Portrait**.","Go to **Layout → Margins** and pick a preset, or **Custom Margins** to type exact values."],
        libre:["Choose **Format → Page Style** and open the **Page** tab.","Under **Paper format**, choose **A4** or **Letter** and an **Orientation**.","Set the **Margins** (left, right, top, bottom) and click **OK**."],
        apple:["Click the **Document** button in the toolbar, then the **Document** tab in the sidebar.","Choose a paper size from the pop-up menu and click an orientation under **Page Orientation**.","Under **Document Margins**, set Top, Bottom, Left and Right."]
      }},
-     {t:"Replace empty lines with a page break (works on a phone, about 10 minutes)", app:{
+     {t:"Replace empty lines with a page break", app:{
        google:["Find a place where empty lines push text onto a new page. On a computer, **View → Show non-printing characters** shows them.","Delete the empty lines.","Put the cursor at the start of the heading that should begin the new page. **Phone:** **+** → **Page break**. **Computer:** **Insert → Break → Page break**.","Add a sentence above it and check the heading still starts a new page."],
        ms:["Turn on **Home → ¶** to see the empty lines, and delete them.","Click at the start of the heading and choose **Insert → Page Break** ([[kbd:Ctrl]] + [[kbd:Enter]]).","Add a sentence above it and check the heading still starts a new page."],
        libre:["Turn on **View → Formatting Marks** and delete the empty lines.","Click at the start of the heading and choose **Insert → Page Break** ([[kbd:Ctrl]] + [[kbd:Enter]]).","Add a sentence above it and check the heading still starts a new page."],
        apple:["Choose **View → Show Invisibles** and delete the empty lines.","Click at the start of the heading and choose **Insert → Page Break**.","Add a sentence above it and check the heading still starts a new page."]
      }},
-     {t:"Add a footer with automatic page numbers (works on a phone in most versions, about 10 minutes)", app:{
+     {t:"Add a footer with automatic page numbers (works on a phone in most versions)", app:{
        google:["Make sure the document uses **Pages**, not Pageless.","**Phone:** turn on **Print layout**, then **+** → **Page number**. **Computer:** **Insert → Page elements → Page number** and pick a position.","Optional (computer): click in the header or footer and check **Different first page**."],
        ms:["Choose **Insert → Page Number** and pick a position at the bottom of the page.","In the desktop app, double-click the footer to edit it, and check **Different First Page** on the **Header & Footer** tab if your first page is a cover.","Double-click the main text to leave the footer."],
        libre:["Choose **Insert → Page Number**.","Set **Position** to **Bottom of page (Footer)**, choose an alignment, and check **Include page total** if you want “Page 3 of 8”.","Click **OK**."],
@@ -441,9 +439,9 @@ ICA.addUnit({
    learn:[
     {h:"Why spaces can’t line things up", body:[
       {lead:"Most of what goes wrong with layout comes from one fact: letters have different widths."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: four Your turn tasks, the Try questions, the check questions and the Apply tasks. Two of the Your turn tasks need a computer.",
+      "Two of the Your turn tasks need a computer.",
       "Most [[font|fonts]] are **proportional**: an “i” is narrower than an “m”, and the width of a space depends on the font and size. So when you line things up with spaces, they only line up for that exact font, size and screen. Change any of them, or open the file in a different app, and the columns drift.",
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "At the end of your practice document, type two lines. The first is ten small i’s and a bar: **iiiiiiiiii|**. The second is ten capital M’s and a bar: **MMMMMMMMMM|**. (The bar | is on the symbols page of most phone keyboards. If you can’t find it, use a period.) Each line has 11 characters. If your keyboard turns the first i into a capital I, change it back.",
       "**Expected result:** the second bar is far to the right of the first, although both lines have the same number of characters. That is why typed spaces never line up reliably. Delete the two lines when you’ve seen it."
     ]},
@@ -459,7 +457,7 @@ ICA.addUnit({
       ]},
       "The phone apps can’t set tab stops, and most phone keyboards have no Tab key. On a phone, use a table instead (Lesson 5).",
       {ex:"Mei’s bakery price list uses spaces between each item and its price. Her business partner opens it on a phone with a different font, and every price is in a different place.\n\nFix: select the list, set one right tab stop at the right margin, and put exactly one tab between each item and its price. Now every price lines up on any device.", label:"Worked example: a price list that stays lined up"},
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Open your practice document at docs.google.com and turn on **View → Show ruler**. Click at the end of the heading **Fees** and press Enter. Type **Full plot**, press Tab, type **40**, press Enter. Type **Half plot**, press Tab, type **25**. Select both lines. Click the ruler near its right end and choose **Add right tab-stop**.",
       "**Expected result:** **40** and **25** jump to the right and line up along their right edges, under each other. A small blue marker appears on the ruler. Drag the marker left and both numbers move together, because they share one stop.",
       "**Phone only?** The phone app can’t set tab stops. Read the steps now and try them next time you’re at a computer. On a phone, a two-column table lines prices up instead (Lesson 5 shows tables)."
@@ -477,7 +475,7 @@ ICA.addUnit({
       ]},
       {ex:"Lucía’s volunteer report is portrait, but one page holds a wide table of shift times.\n1. She clicks just before the table and inserts a next-page section break.\n2. She clicks just after the table and inserts another one.\n3. She clicks inside the middle section and sets its orientation to landscape, for this section only.\nOnly that page turns sideways.", label:"Worked example: one landscape page"},
       {warn:"In Word, a new section’s header and footer start out **linked to the previous section** (“Link to Previous”), so editing one edits both. Turn the link off in the new section first if you want it to be different."},
-      {h:"Your turn 3 · needs a computer · about 10 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Open your practice document at docs.google.com. Click at the start of **Watering** and choose **Insert → Break → Section break (next page)**. Click at the start of **Tools** and insert another one. Click inside **Watering** and choose **Format → Page orientation**. Set **Apply to** to **This section**, choose **Landscape** and click **OK**.",
       "**Expected result:** the Watering page turns sideways, and the pages before and after it stay portrait. If the menu has no **Page orientation**, use **File → Page setup**, which has the same **Apply to** choice. Undo afterwards if you prefer your document all portrait.",
       "**Phone only?** The phone app can only turn the whole document sideways, not one section. Read the steps and the expected result now, and do the task next time you’re at a computer (a library computer is fine)."
@@ -492,7 +490,7 @@ ICA.addUnit({
         ["The first line of each paragraph pushed in","A first-line indent (Lesson 2)"],
         ["One landscape page, or different footers in one part","A section break"]
       ]},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "Plan the breaks for Hana’s 8-page club report, on paper or in a notes app. Page 1 is a cover. Pages 2 to 5 are text. Page 6 holds one very wide table. Pages 7 and 8 are text again. Every page except the cover should show a page number. Where do section breaks go, and which kind?",
       {h:"Answer to Your turn 4"},
       {table:[
@@ -542,13 +540,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your practice document or a real one. Section breaks and tab stops need a computer. **Phone only?** Read the steps now and do them next time you’re at a computer, such as a library computer.", tasks:[
-     {t:"Line up a short price list with one right tab stop (needs a computer, about 10 minutes)", app:{
+     {t:"Line up a short price list with one right tab stop (needs a computer)", app:{
        google:["Turn on **View → Show ruler**.","Type each item, then one tab, then its price. Select all the lines.","Click the ruler near the right margin and choose **Add right tab-stop**.","Check that the prices line up. Google Docs can’t add dot leaders; if you need them, do this task in Word or LibreOffice."],
        ms:["Type each item, then one tab, then its price. Select all the lines.","Choose **Home → Paragraph settings → Tabs**. Type a position near the right margin, choose **Right**, pick leader **2** (dots) and click **Set**, then **OK**.","Check that the prices line up with dots before them."],
        libre:["Type each item, then one tab, then its price. Select all the lines.","Choose **Format → Paragraph → Tabs**. Type a position, choose **Right**, choose a **Fill character** (dots), click **New**, then **OK**.","Check that the prices line up."],
        apple:["Type each item, then one tab, then its price. Select all the lines.","In the **Format** sidebar, open **Layout**, then **Tabs**. Click **+** and change the new stop’s alignment to **Right**.","Drag the stop on the ruler if needed, and check the prices line up."]
      }},
-     {t:"Make one page landscape without changing the others (needs a computer, about 15 minutes)", appNote:"Apple’s Pages guide says a document can have only one page orientation, so Pages can’t mix portrait and landscape pages. Try this task in Google Docs or LibreOffice (both free), or make the wide table narrower instead.", app:{
+     {t:"Make one page landscape without changing the others (needs a computer)", appNote:"Apple’s Pages guide says a document can have only one page orientation, so Pages can’t mix portrait and landscape pages. Try this task in Google Docs or LibreOffice (both free), or make the wide table narrower instead.", app:{
        google:["Make sure the document uses **Pages**, not Pageless (**File → Page setup**).","Click before the page’s content and choose **Insert → Break → Section break (next page)**. Click after it and do the same.","Click inside the middle section and choose **Format → Page orientation** (or **File → Page setup**), set **Apply to** to **This section**, choose **Landscape** and click **OK**.","Optional: **View → Show section breaks** to see the breaks."],
        ms:["This needs **desktop** Word: Word for the web can’t insert section breaks.","Click before the page’s content and choose **Layout → Breaks → Next Page**. Click after it and do the same.","Click inside the middle section and choose **Layout → Orientation → Landscape**.","Check the pages before and after are still portrait."],
        libre:["Click at the start of the content that should be landscape.","Choose **Insert → More Breaks → Manual Break**, select **Page break**, set **Page style** to **Landscape**, and click **OK**.","Click at the start of the content after it, insert another manual page break, and set **Page style** back to **Default Page Style**.","Check that only the middle pages are landscape."]
@@ -571,7 +569,6 @@ ICA.addUnit({
    learn:[
     {h:"Real lists, not typed ones", body:[
       {lead:"A list typed with hyphens looks like a list. A list made with the list button **is** one, and the difference shows the moment the list changes."},
-      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: four Your turn tasks (three work on a phone), the Try questions, the check questions and the Apply tasks.",
       "Typing “- ” or “1. ” at the start of lines makes text that only looks like a list. The app’s **bulleted list** and **numbered list** buttons make paragraphs that the app knows are list items. That brings real advantages:",
       {list:[
         "**Numbers renumber themselves.** Insert a new step 3 and the old 3 becomes 4.",
@@ -581,10 +578,10 @@ ICA.addUnit({
       ]},
       "Use **numbers** when order or count matters: steps, rankings, instructions people will refer to (“see step 4”). Use **bullets** when it doesn’t: things to bring, features, reminders.",
       {tip:"Most word processors turn “1. ” or “* ” at the start of a line into a real list by themselves. If you didn’t want that, undo right away and it becomes plain text again."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In your practice document, tap at the end of the sentence under **Watering** and press Enter. Type three lines, pressing Enter after the first two: **Check the rain barrels**, **Fill a watering can**, **Water the roots, not the leaves**. Select all three. Tap **A** (Format) → **Paragraph** and tap the numbered list button (it shows 1, 2, 3). Then tap at the end of line 1, press Enter and type **Lift the barrel lid**.",
       "**Expected result:** the new line becomes step **2**, and the old steps 2 and 3 become **3** and **4** by themselves.",
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       "Tap at the end of step 3 (“Fill a watering can”), press Enter and type **Use rainwater when you can**. With the cursor in that new line, tap **A** → **Paragraph** and tap the increase-indent button (an arrow pointing right).",
       "**Expected result:** the line moves in under step 3 and gets its own marker, often **a.** instead of a number. Step 4 keeps its number. You made a sub-item."
     ]},
@@ -606,7 +603,7 @@ ICA.addUnit({
         ["Pages (Mac)","Select the table, then **Format → Table → Headers & Footer**"]
       ]},
       "Keep data tables **simple**: one header row, no merged or split cells, and no empty rows or columns used to add space. People who move through a table cell by cell get lost in them.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "In your practice document, tap at the end of the sentence under **Getting a plot** and press Enter. Tap **+** (Insert) → **Table**. Choose **3** columns and **4** rows and tap **Insert table** (or OK). Type the plot table from this lesson into it, one cell at a time, moving left to right:\n**Row 1:** Plot, Gardener, Size (m²)\n**Row 2:** A1, Kenji, 12\n**Row 3:** A2, Amara, 8\n**Row 4:** B1, Tomás, 12\n(To type ², use **m2** if your keyboard has no small 2.)",
       "**Expected result:** a grid of 12 cells, with a header row and three rows of data. Each column holds the same kind of detail all the way down."
     ]},
@@ -618,7 +615,7 @@ ICA.addUnit({
         "**Editing** a layout table is hard: add a line in one cell and the whole row grows."
       ]},
       "For layout, use columns (Lesson 4) or a picture placed with text wrapping (Lesson 6).",
-      {h:"Your turn 4 · needs a computer · about 5 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       "Open your practice document at docs.google.com. Right-click your plot table and choose **Table properties**. (If you don’t see it, click in the table and choose **Format → Table → Table options**. The name depends on the version.) Find **Pin header row** (or **Pin header row(s)**), pin **1** row, and close the panel or click **Okay**.",
       "**Expected result:** nothing seems to change on screen, because the table fits on one page. But the app now knows the first row names the columns. If the table ever grows across a page break, that row repeats at the top of the next page.",
       "**Phone only?** Your header row still names the columns. Pin it next time you’re at a computer; until then, nothing else in this unit depends on it."
@@ -660,13 +657,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Add a real list and a data table to your practice document or a real document, and make both work for everyone.", tasks:[
-     {t:"Make a real list with a sub-item (works on a phone, about 10 minutes)", app:{
+     {t:"Make a real list with a sub-item", app:{
        google:["**Phone:** select some lines, tap **A** → **Paragraph** and tap the bulleted or numbered list button. Use the indent buttons to make a sub-item.","**Computer:** select some lines and press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:8]] for bullets or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:7]] for numbers ([[kbd:Cmd]] instead of Ctrl on a Mac). Press [[kbd:Tab]] to make a sub-item.","Add an item in the middle and check the numbers update."],
        ms:["Type four or five items, select them, and click **Home → Bullets** (or **Numbering**).","Press [[kbd:Tab]] at the start of one item to make it a sub-item.","Add an item in the middle and check the numbers update."],
        libre:["Select some lines and choose **Format → Bullets and Numbering**, or click the bullet or numbering button on the toolbar.","Press [[kbd:Tab]] to make an item a sub-item.","Add an item in the middle and check the numbers update."],
        apple:["Select some lines, click **Format** in the toolbar, click **Text**, then choose from the **Bullets & Lists** menu.","Press [[kbd:Tab]] to make an item a sub-item.","Add an item in the middle and check the numbers update."]
      }},
-     {t:"Make a data table with a marked header row (phone for the table, computer for the header row; about 15 minutes)", app:{
+     {t:"Make a data table with a marked header row (phone for the table; computer for the header row)", app:{
        google:["**Phone:** tap **+** → **Table**, choose columns and rows, and type column names in the top row.","**Computer:** right-click the table → **Table properties**, or choose **Format → Table → Table options** (the name depends on the version), and pin 1 header row."],
        ms:["Choose **Insert → Table** and drag over the grid to make a small table (for example 3 columns × 4 rows). Type column names in the top row.","With the cursor in the table, open **Table Design** and make sure **Header Row** is checked.","Desktop only: select the top row, open the second **Layout** tab (next to Table Design) and choose **Repeat Header Rows**."],
        libre:["Choose **Table → Insert Table**, set columns and rows, check **Heading** and **Repeat heading rows on new pages**, and click **Insert**.","Type column names in the heading row."],
@@ -689,7 +686,6 @@ ICA.addUnit({
    learn:[
     {h:"Placing a picture", body:[
       {lead:"When you insert a picture, the app has to decide how it relates to the text around it."},
-      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: four Your turn tasks (three work on a phone), the Try questions, the check questions and the Apply tasks.",
       "How a picture and the text around it share the page is called [[text-wrapping|text wrapping]]. The names differ, but every app offers the same basic choices.",
       {table:[
         ["Choice","Google Docs name","Word name","What happens"],
@@ -702,7 +698,7 @@ ICA.addUnit({
       "**In line** is the most predictable: the picture behaves like part of the text, stays in reading order, and never ends up on top of a paragraph. That’s why it is usually the starting choice, and a good one for most photos and charts.",
       "A wrapped picture is attached to a paragraph by an invisible [[image-anchor|anchor]]. The anchor decides which page the picture is on: if its paragraph moves to the next page, the picture follows. In Word, you can see the anchor (a small anchor icon) when formatting marks are on. Pictures that are in line have no anchor at all.",
       {tip:"Picture jumps to another page, or hides behind text? Switch it to **In line** and put it in its own paragraph. That usually ends the trouble."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In your practice document, tap at the end of the sentence under **Tools** and press Enter. Tap **+** (Insert) → **Image** → **From photos** (or **Photos**) and choose any photo. Then tap at the end of the heading **Tools**, press Enter and type a new sentence: “The shed is open every day.”",
       "**Expected result:** the photo appears on its own line, in line with the text. When you add the sentence above, the photo moves down with the text. It never covers any words."
     ]},
@@ -715,7 +711,7 @@ ICA.addUnit({
         ["LibreOffice Writer","Select the picture, then **Insert → Caption**"],
         ["Pages","Select the picture; in the **Format** sidebar’s **Style** tab, check **Caption**, then type over the placeholder"]
       ]},
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       "Tap at the end of the line with your photo, press Enter, and type **Figure 1: The shared tool shed by the main gate.**",
       "**Expected result:** the caption is on the line directly under the photo. Because the photo is in line, the two will always move together. (If your photo isn’t of a shed, write a caption that fits it.)"
     ]},
@@ -736,7 +732,7 @@ ICA.addUnit({
         "**Decorative pictures** (borders, swirls, background shapes) carry no information. Word and LibreOffice have a **Decorative** checkbox. If your app has no such option, leave the description empty.",
         "**Check automatic alt text.** If an app suggests a description, treat it as a draft: it may be vague or wrong, and it can’t know why you included the picture."
       ]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Write alt text for these three pictures, in a notes app or on paper. **(a)** In a school newsletter, a photo of four students holding up a trophy they won in a science competition. **(b)** In a café menu, a thin line of small coffee beans between two sections. **(c)** In a club report, a pie chart: 60% of members joined online, 30% at events and 10% through friends.",
       {h:"Model answers to Your turn 3"},
       {table:[
@@ -753,7 +749,7 @@ ICA.addUnit({
         ["LibreOffice Writer","**Format → Alt Text** (in some versions **Format → Image → Properties → Options**)"],
         ["Pages","Select the picture, then in the **Format** sidebar’s **Image** tab type in the **Description** box"]
       ]},
-      {h:"Your turn 4 · needs a computer · about 5 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       "Open your practice document at docs.google.com. Click your photo and press [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Y]] (or right-click it → **Alt text**). Write one sentence that says what the photo shows and why it is in a garden handbook. Click **OK**.",
       "**Expected result:** nothing changes on the page, because alt text is hidden. Open the alt text box again: your sentence is saved there. When an app makes a tagged PDF (Lesson 10), the alt text goes into the PDF with the picture.",
       "**Phone only?** Write your sentence in a notes app now, and add it to the photo next time you’re at a computer (a library computer is fine).",
@@ -803,13 +799,13 @@ ICA.addUnit({
     {id:"t1u8-l3-x8", after:2, type:"explain", q:"In a report, the alt text for a bar chart says only “Image of a chart”. Explain why that isn’t enough, and what good alt text would do instead.", hint:"Who reads alt text, and what do they need to get from the chart?", model:"Alt text is what a screen reader reads out for people who can’t see the picture, so it has to do the picture’s job. “Image of a chart” tells them nothing. Also, “image of” is wasted words, because the screen reader already says that it is an image. Good alt text says what the chart means in this document, in a sentence or two. For example: “Water use peaked in July at about twice the January level.” For a detailed chart, the full numbers can go in a table or the text nearby.", points:["Says screen readers read alt text aloud for people who can’t see the picture", "Says it should give the picture’s meaning or message, not just name it", "Says not to start with “Image of”", "Suggests putting the full data in a table or the text"]}
    ],
    apply:{intro:"Add a picture to your practice document or a real document, and make it work for everyone.", tasks:[
-     {t:"Insert a picture, place it in line and caption it (works on a phone, about 10 minutes)", app:{
+     {t:"Insert a picture, place it in line and caption it", app:{
        google:["**Phone:** tap **+** → **Image** → **From photos**. The picture goes in line. Press Enter after it and type the caption.","**Computer:** choose **Insert → Image → Upload from computer**. Click the picture and choose **In line** in the small bar under it.","Computer: add the caption with **Insert → Page elements → Inline caption** if you have it; otherwise type it just below the picture."],
        ms:["Choose **Insert → Pictures → This Device** and pick a photo.","Click the **Layout Options** button beside the picture and choose **In Line with Text** (or **Top and Bottom**).","Desktop: right-click → **Insert Caption** and type the caption. Word for the web: type it below the picture."],
        libre:["Choose **Insert → Image** and pick a photo.","Right-click it and choose **Anchor → As Character** to keep it in line with the text.","With the picture selected, choose **Insert → Caption**, type the caption and click **Insert**."],
        apple:["Drag a photo into the document, or use the **Media** button in the toolbar.","Click **Format** → **Arrange** and choose a **Text Wrap** option such as **Inline with Text**.","Open the **Style** tab, check **Caption**, and type over the placeholder caption."]
      }},
-     {t:"Write and add alt text (needs a computer to add it, about 10 minutes)", write:"Your alt text, and why you chose those words", app:{
+     {t:"Write and add alt text (needs a computer to add it)", write:"Your alt text, and why you chose those words", app:{
        google:["Select the picture and press [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Y]], or right-click it → **Alt text** (or **Image options → Alt text**).","Write one or two sentences: what it shows and why it’s there.","If the picture is decorative and you see a decorative option, use it; otherwise leave the description empty.","**Phone only?** Write the alt text in a notes app now, and add it next time you’re at a computer."],
        ms:["Right-click the picture → **View Alt Text**.","Write one or two sentences about what it shows and why it’s there.","Check **Mark as decorative** only if it adds no information."],
        libre:["Choose **Format → Alt Text** (in some versions **Format → Image → Properties → Options**).","Type a short description in **Text**, or check **Decorative**."],
@@ -824,7 +820,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Comments and suggestions (id l4) ===================== */
   {id:"t1u8-l4", title:"Comments and suggestions", minutes:75,
-   hook:{q:"A colleague suggested a wording change to your document that you don’t want to keep. What’s the kindest way to handle it?", options:["Reject it without a word and move on","Accept it anyway, to avoid an argument","Reject it and add a short reply saying why","Delete their suggestion along with any comments"], answer:2, reveal:"**Reject it, with a short reply.** Something like “Keeping the original: the funder requires this wording” takes seconds and saves an argument later, because the reviewer isn’t left guessing. This lesson covers comments and suggested changes, and how to review kindly and clearly. Everything in it works on a phone."},
+   hook:{q:"A colleague suggested a wording change to your document that you don’t want to keep. What’s the kindest way to handle it?", options:["Reject it without a word and move on","Accept it anyway, to avoid an argument","Reject it and add a short reply saying why","Delete their suggestion along with any comments"], answer:2, reveal:"**Reject it, with a short reply.** Something like “Keeping the original: the funder requires this wording” takes seconds and saves an argument later, because the reviewer isn’t left guessing. This lesson covers comments and suggested changes, and how to review kindly and clearly."},
    goals:[
      "Choose between a comment and a tracked change or suggestion",
      "Turn on suggesting mode (or track changes), then accept or reject each change",
@@ -834,7 +830,7 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of feedback", body:[
       {lead:"When someone reviews your document, they want to do one of two things: talk about it, or change it. Word processors have a tool for each."},
-      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: four Your turn tasks (all work on a phone), the Try questions, the check questions and the Apply tasks. You can do every task alone, in your own practice document.",
+      "You can do every task alone, in your own practice document.",
       "A [[comment]] is a note attached to a piece of text, shown in the margin (on a phone, at the bottom or in a side list). It doesn’t change the document. Use it to ask a question, explain a concern, or suggest something too big to write yourself. People can **reply** to a comment, which makes a **thread** (a conversation). When the point is dealt with, someone **resolves** it: the comment is hidden but kept in the history.",
       "A **tracked change** (in Google Docs, a **suggestion**) is a real edit to the text. It is recorded with who made it and when, and shown in color: new words underlined, deleted words crossed out. The edit is only a proposal. It becomes final when the document’s owner **accepts** it, and it disappears if they **reject** it.",
       {table:[
@@ -851,7 +847,7 @@ ICA.addUnit({
         ["LibreOffice Writer","**Insert → Comment**"],
         ["Pages (Mac)","**Insert → Comment**"]
       ]},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "In your practice document, select the sentence **Plots are given out in March.** Add a comment: **Which day in March?** Post it.",
       "**Expected result:** the sentence is highlighted, and your comment appears with your name and the time. The text of the document hasn’t changed."
     ]},
@@ -867,7 +863,7 @@ ICA.addUnit({
       ]},
       "Word lets you choose how much **markup** (the colors, lines and comments) you see. **All Markup** shows everything. **Simple Markup** shows only a line in the margin where something changed. **No Markup** looks like the final text. Pages has a similar choice: **Markup** and **Final**.",
       {warn:"**No Markup** and **Final** only change your **view**. The changes and comments are still inside the file. Send it like that, and the reader can switch the view back and see deleted text, such as an earlier price or a colleague’s blunt comment. Before you share a final version, accept or reject every change, and resolve or delete every comment. Then check with all markup showing."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Tap **⋮** → turn on **Suggest changes**. Now, in the sentence “A full plot costs $40 a year”, change **40** to **45**. Then delete the word **Please** from “Please return them clean.” Then turn **Suggest changes** off again.",
       "**Expected result:** “40” is crossed out and “45” appears next to it in color. “Please” is crossed out, not gone. Two suggestions with your name appear. The document isn’t really changed until someone accepts them."
     ]},
@@ -876,7 +872,7 @@ ICA.addUnit({
       "Apps also offer **Accept all** (and Reject all). It’s handy when you trust every change, such as a proofreader’s typo fixes. But one accepted change can alter a number, delete a sentence you needed, or change a meaning without you noticing.",
       {ex:"Amara’s grant application comes back from three reviewers with 64 suggestions.\n• She deals with one reviewer at a time. Each suggestion shows the reviewer’s name.\n• She accepts the proofreader’s 40 spelling fixes in one pass, checking as she goes.\n• She goes through the treasurer’s budget changes one by one, because each one affects a number.\n• She rejects two wording changes and replies to explain why.", label:"Worked example: a review with many changes"},
       "In Google Docs, people with **commenter** access (Lesson 8) can make suggestions, but only editors can accept them.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In your practice document, tap the **45** suggestion and accept it (✓). Tap the **Please** suggestion and reject it (✗). Then open your comment on the March sentence, reply **The first Saturday**, and tap **Resolve** (a check mark ✓ on the comment).",
       "**Expected result:** the fee now reads **45** in normal black text. “Please” is back, uncolored. The comment disappears from view, but it is kept in the document’s comment history. Nothing colored is left."
     ]},
@@ -890,7 +886,7 @@ ICA.addUnit({
         "**Close the loop.** Authors reply to and resolve comments, so reviewers know they were read."
       ]},
       {tip:"In Google Docs and in Word files stored online, typing @ and a person’s name in a comment notifies that person. It’s the polite way to get one person’s attention."},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "Rewrite these two weak comments so they are specific and kind, in a notes app or on paper. **(a)** “This bit is wrong.” (The deadline says March 15, but the cover letter says March 12.) **(b)** “Too long.” (A paragraph about parking is 180 words; the newsletter has room for about 80.)",
       {h:"Model answers to Your turn 4"},
       {table:[
@@ -939,13 +935,13 @@ ICA.addUnit({
     {id:"t1u8-l4-x8", after:3, type:"explain", q:"Explain when a reviewer should leave a comment and when they should make a tracked change (a suggestion), and why both leave the author in control.", hint:"One talks about the document; the other changes it.", model:"A comment is a note in the margin that doesn’t change the text. It suits questions, concerns and bigger ideas the author should decide on, such as “Is this the 2025 figure?” A tracked change, or a suggestion in Google Docs, is a real edit, recorded with who made it and when and shown in color. It suits specific wording fixes, such as a typo or a clearer sentence. Either way, nothing is final until the author reads it: they reply to comments and accept or reject each change.", points:["Says a comment is a note that doesn’t change the text", "Says a tracked change is a real edit recorded with who made it", "Matches each to a suitable use (question versus wording fix)", "Says the author accepts or rejects changes and replies to comments"]}
    ],
    apply:{intro:"Practice a full review round on your own, in your practice document or a copy of a real one. If a friend or family member can review it, even better.", tasks:[
-     {t:"Comment, and make tracked edits or suggestions (works on a phone, about 10 minutes)", app:{
+     {t:"Comment, and make tracked edits or suggestions", app:{
        google:["**Phone:** select a phrase, tap **Comment**, type a question and post it. Then tap **⋮** → turn on **Suggest changes**.","**Computer:** select a phrase and choose **Insert → Comment**. Then switch the mode button at the top right from **Editing** to **Suggesting**.","Delete a word, add a sentence and change a date. Each edit appears as a suggestion.","Turn suggesting off when you’re done."],
        ms:["Select a phrase and choose **Review → New Comment**. Type a question and post it.","Choose **Review → Track Changes**.","Delete a word, add a sentence and change a date. Notice the colors and the lines in the margin.","Switch between **All Markup**, **Simple Markup** and **No Markup**, and notice the changes are still there."],
        libre:["Select a phrase and choose **Insert → Comment**. Type a question.","Choose **Edit → Track Changes → Record**.","Delete a word, add a sentence and change a date. Notice the colored markup."],
        apple:["Select a phrase and choose **Insert → Comment**. Type a question.","Choose **Edit → Track Changes**. A review bar appears above the document.","Delete a word, add a sentence and change a date.","Switch between **Markup** and **Final** in the review bar, and notice the changes are still there."]
      }},
-     {t:"Accept, reject and clean up (works on a phone, about 10 minutes)", app:{
+     {t:"Accept, reject and clean up", app:{
        google:["Tap or click a suggestion and choose ✓ (accept) or ✗ (reject). Do at least one of each.","Reply to the comment, then resolve it.","Computer: **Tools → Review suggested edits** steps through any that are left."],
        ms:["Go to the start of the document and click **Review → Next** to jump to the first change.","Accept one and reject one (**Review → Accept** / **Reject**).","Reply to the comment, then resolve it (or delete it).","With **All Markup** showing, check there’s nothing left."],
        libre:["Choose **Edit → Track Changes → Manage**.","Select each change in the list and click **Accept** or **Reject**.","Right-click the comment to reply, then resolve or delete it."],
@@ -969,7 +965,6 @@ ICA.addUnit({
    learn:[
     {h:"One shared file, not a pile of copies", body:[
       {lead:"The old way to work together was to email a document, wait for edited copies to come back, and combine them by hand."},
-      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: four Your turn tasks (two need a computer), the Try questions, the check questions and the Apply tasks.",
       "Emailed copies cause the same problems every time. Nobody knows which copy is current. Two people edit the same paragraph differently. Someone works for an hour on an old version.",
       {fig:'<svg viewBox="0 0 340 345"><defs><marker id="m85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="160" rx="9" stroke-width="2"/><text x="24" y="34">Emailed copies</text><text class="s" x="318" y="34" text-anchor="end">Which one is current?</text><rect class="d-lup" x="20" y="70" width="96" height="40" rx="6" stroke-width="2"/><text x="68" y="95" text-anchor="middle">plan.docx</text><rect class="d-rose" x="170" y="48" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="68" text-anchor="middle">plan-Ana.docx</text><rect class="d-rose" x="170" y="88" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="108" text-anchor="middle">plan v2 Kenji.docx</text><rect class="d-rose" x="170" y="128" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="148" text-anchor="middle">plan FINAL(2).docx</text><path class="d-ink" d="M117,86 L167,63" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,90 L167,103" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,94 L167,143" stroke-width="2" fill="none" marker-end="url(#m85)"/><rect class="d-panel" x="10" y="185" width="320" height="150" rx="9" stroke-width="2"/><text x="24" y="209">One shared file</text><text class="s" x="318" y="209" text-anchor="end">history and comments kept</text><rect class="d-sage" x="118" y="245" width="104" height="40" rx="6" stroke-width="2"/><text x="170" y="270" text-anchor="middle">plan (shared)</text><circle class="d-gold" cx="52" cy="265" r="22" stroke-width="2"/><text x="52" y="270" text-anchor="middle">Ana</text><circle class="d-gold" cx="288" cy="265" r="22" stroke-width="2"/><text x="288" y="270" text-anchor="middle">Kenji</text><circle class="d-gold" cx="170" cy="312" r="18" stroke-width="2"/><text x="170" y="317" text-anchor="middle">Mei</text><path class="d-ink" d="M75,265 L115,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M265,265 L225,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M170,293 L170,289" stroke-width="2" fill="none"/></svg>', alt:"Two panels. Top, Emailed copies: one file, plan.docx, has arrows to three different copies called plan-Ana.docx, plan v2 Kenji.docx and plan FINAL(2).docx, with the question: which one is current? Bottom, One shared file: Ana, Kenji and Mei all connect to a single file, plan (shared). History and comments are kept.", cap:"Copies multiply and drift apart. A shared file stays one file."},
       "Google Docs, Word files stored in OneDrive, and Pages documents shared through iCloud let several people edit **the same file** at the same time. Everyone sees the latest text, often with other people’s cursors moving. Comments stay attached to the right words, and the history records everything.",
@@ -989,7 +984,7 @@ ICA.addUnit({
         ["Word","**Share** at the top right (the file must be stored in OneDrive)"],
         ["Pages (Mac)","The **Collaborate** button in the toolbar (the file is stored in iCloud)"]
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open your practice document and open its Share screen. Type an email address of your own (or a friend’s, if they agree), but don’t send yet. Tap the role next to the name and look at the choices. Then look at **General access**, the setting for anyone who has the link.",
       "**Expected result:** the role list shows **Viewer**, **Commenter** and **Editor**. General access probably says **Restricted**: only people you add can open the file. You can send the invitation as **Commenter**, or simply go back without sending."
     ]},
@@ -1002,7 +997,7 @@ ICA.addUnit({
         ["Pages (Mac)","**File → Revert To → Browse All Versions**"],
         ["LibreOffice Writer","**File → Versions** saves versions inside the file; cloud storage may also keep older copies"]
       ]},
-      {h:"Your turn 2 · needs a computer · about 6 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Open your practice document at docs.google.com and choose **File → Version history → See version history**. Click an older version from earlier in this unit. Then go back to the newest version, open its **⋮** menu in the list and choose **Name this version**. Call it **After first review**.",
       "**Expected result:** the older version shows the document as it was, with colors marking what changed since. Your named version appears at the top of the list with its name. Click the back arrow to return to the document; nothing has changed.",
       "**Phone only?** The phone app has no version history. Read the steps and the expected result now, and do the task next time you’re at a computer (a library computer is fine)."
@@ -1022,7 +1017,7 @@ ICA.addUnit({
         ["Version history","“What did it look like on Tuesday?” (snapshots of the whole file)"],
         ["Compare documents","“What’s different between these two files?” (when nothing was tracked)"]
       ]},
-      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "At docs.google.com, open your practice document and choose **File → Make a copy**. In the copy, change two words, for example **March** to **April** and **green** to **blue**. Close it. In the original, choose **Tools → Compare documents**, choose the copy and click **Compare**, then **Open**.",
       "**Expected result:** a third document opens. “March” is crossed out with “April” next to it, and the same for “green” and “blue”, each as a suggestion with a name on it. Nothing else is marked.",
       "**Phone only?** The phone app can’t compare documents. Read the steps and the expected result now, and do the task next time you’re at a computer (a library computer is fine)."
@@ -1030,7 +1025,7 @@ ICA.addUnit({
     {h:"When an emailed copy is still right", body:[
       "Sometimes you do need to send a copy. The reader may be outside your organization and unable to open your shared files. You may need a fixed record of what was sent on a date. Or it may simply be a final document to read. Then send a **PDF** (Lesson 10), so the copy can’t be confused with the working file.",
       "If you must pass files around, name them clearly, with the date written year-month-day so they sort in order (Unit 2’s {{file-naming}}): `2026-11-05 garden plan v3.docx`, not `plan FINAL final(2).docx`.",
-      {h:"Your turn 4 · works on a phone · about 3 minutes"},
+      {h:"Your turn 4"},
       "Write a clear file name for this copy: the fourth draft of the garden handbook, sent on December 2, 2026, as a Word file.",
       {h:"Model answer to Your turn 4"},
       {table:[
@@ -1076,13 +1071,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Share your practice document (or a real one) with the right role, and use the two “what changed?” tools.", tasks:[
-     {t:"Share a document with a reviewer as a commenter (works on a phone, about 10 minutes)", app:{
+     {t:"Share a document with a reviewer as a commenter", app:{
        google:["Tap or click **Share**.","Add the person’s email address and set their role to **Commenter**.","Check **General access**: keep it **Restricted** unless anyone with the link should open it.","Send, or go back without sending if you’re only practicing."],
        ms:["Save the file in OneDrive, then click **Share** at the top right.","Add the person’s email address and choose **Can review** or **Can view** (names vary by version).","Send, or close without sending if you’re only practicing."],
        libre:["LibreOffice has no sharing button of its own. Save the file in a cloud folder (for example OneDrive or Google Drive) and share it from there.","Agree who edits when: only one person can edit a Writer file at a time."],
        apple:["Save the document in iCloud Drive, then click **Collaborate** in the toolbar.","Choose who can access it and whether they can make changes or only view.","Send, or close without sending if you’re only practicing."]
      }},
-     {t:"Compare two versions of a document (needs a computer, about 15 minutes)", appNote:"Pages has no compare tool. Use **File → Revert To → Browse All Versions** to look back through saved versions instead, or export both versions to Word format and compare them in LibreOffice or Google Docs.", app:{
+     {t:"Compare two versions of a document (needs a computer)", appNote:"Pages has no compare tool. Use **File → Revert To → Browse All Versions** to look back through saved versions instead, or export both versions to Word format and compare them in LibreOffice or Google Docs.", app:{
        google:["Make a copy of a Google Doc (**File → Make a copy**) and change a few words in it.","Open the original, choose **Tools → Compare documents**, and choose the copy.","Click **Compare**, then **Open**. The new document shows every difference as a suggestion.","**Phone only?** The phone app can’t compare documents. Read these steps now and do them next time you’re at a computer."],
        ms:["This needs **desktop** Word.","Save a copy of a document, then change a few words in the copy (without tracking).","Choose **Review → Compare → Compare**. Pick the original as **Original** and the copy as **Revised**.","Word opens a new document showing the differences as tracked changes."],
        libre:["Save a copy of a document under a new name and change a few words in it.","With the edited copy open, choose **File → Compare Document** (older versions: **Edit → Track Changes → Compare Document**).","Choose the original. The differences appear as tracked changes you can accept or reject."]
@@ -1105,7 +1100,6 @@ ICA.addUnit({
    learn:[
     {h:"Who reads your document, and how", body:[
       {lead:"You picture someone reading your document the way you do. But many readers meet it differently, and small choices decide whether it works for them."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: four Your turn tasks (three work on a phone), the Try questions, the check questions and the Apply tasks.",
       "Some readers are blind and use a screen reader, such as NVDA or Narrator on Windows, VoiceOver on Apple devices, or TalkBack on Android. Some readers have low vision and zoom in a long way, or use high-contrast colors. Some are color-blind. Some read on a phone, through a translation tool, or on a black-and-white printout. Some have dyslexia or are reading in a second language.",
       "An **accessible** document works for all of them. The good news: you’ve already learned most of it. Heading styles, real lists, simple tables with header rows, in-line pictures with alt text: every one of those is an accessibility skill. Accessible documents are also easier for **everyone** to skim, search and reuse.",
       {key:"Accessibility isn’t an extra layer added at the end. It’s what you get when the structure is real."}
@@ -1128,7 +1122,7 @@ ICA.addUnit({
     {h:"Link text that makes sense alone", body:[
       "**Link text** is the words you tap to follow a link. Google’s advice is to use the name of the page as the link text: for example, “my profile” rather than “click here”. Compare “To apply, [click here]” with “Read the [plot application guide]”. The second makes sense on its own, in a list of links.",
       "A raw web address is not good link text either. A screen reader reads it out letter by letter, and it’s long to listen to.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Rewrite the link text in these three sentences, in a notes app or on paper. The link text is in brackets. **(a)** “For the rules, [click here].” (It goes to the garden rules, a 2-page PDF.) **(b)** “Book a plot [here].” (It goes to the online booking form.) **(c)** “Our photos are at [https://example.org/gallery/2026].”",
       {h:"Model answers to Your turn 1"},
       {table:[
@@ -1151,7 +1145,7 @@ ICA.addUnit({
       ]},
       "The codes in the table are **hex color codes**: six characters that give the amount of red, green and blue. Contrast checkers and most apps’ color pickers accept them.",
       {ex:"Fatima marks overdue invoices in red in a payment table. A colleague with red–green color blindness can’t tell them apart, and the black-and-white printout loses the color entirely.\nFix: add a Status column that says “Overdue”. The red can stay as an extra signal.", label:"Worked example: color as the only signal"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "In your phone’s web browser, search for **WebAIM contrast checker** and open it. Type **777777** as the foreground (text) color and **FFFFFF** (white) as the background. Read the ratio and the result for normal text. Then change the foreground to **767676**.",
       "**Expected result:** 777777 gives **4.48:1** (some checkers round it down to 4.47:1), and normal text **fails** at level AA. 767676 gives **4.54:1** and **passes**. One shade makes the difference, which is why a checker beats guessing."
     ]},
@@ -1164,7 +1158,7 @@ ICA.addUnit({
         ["LibreOffice Writer","**File → Properties → Description → Title**","**Tools → Language → For All Text**"],
         ["Pages (Mac)","The file name","**File → Advanced → Language & Region**"]
       ]},
-      {h:"Your turn 3 · needs a computer · about 4 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Open your practice document at docs.google.com. Check that its name at the top left is **Garden handbook practice**. Then choose **File → Language** and check that the language with the check mark is the one the document is written in, such as **English (United States)**.",
       "**Expected result:** the name and the language are both right. If the language was wrong, choosing the right one also changes which words the spelling check marks.",
       "**Phone only?** Check the name now in the Google Docs app’s list of documents. Check the language next time you’re at a computer."
@@ -1179,7 +1173,7 @@ ICA.addUnit({
         ["Pages","No built-in checker. Check by hand: Apple’s advice covers heading styles, image descriptions, table header rows and a table of contents"]
       ]},
       {warn:"A checker can tell that alt text **exists**, not whether it makes sense. “photo” passes. It can’t tell whether your headings describe their sections or whether a chart’s message gets across. Always finish with a human read-through."},
-      {h:"Your turn 4 · works on a phone · about 10 minutes"},
+      {h:"Your turn 4"},
       "Check your practice document by hand against the checklist. Open the document outline: are all the headings there, in order? Is your table’s first row a header row (you set this in Lesson 5)? Does your photo have alt text (Lesson 6)? Is any text pale? Write down anything you’d still fix.",
       "**Expected result:** if you did the earlier Your turn tasks, the headings, list, table header and alt text pass. Things a phone can’t show, such as the alt text box and whether the header row is pinned, you can check later on a computer."
     ]},
@@ -1231,13 +1225,13 @@ ICA.addUnit({
     {id:"t1u8-l5-x8", after:5, type:"explain", q:"Explain what it means to say that accessibility “isn’t an extra layer added at the end”. Use examples from this unit.", hint:"What do screen readers and other tools rely on? Where did that come from?", model:"Readers who use screen readers and other tools rely on the structure inside the document, not on how it looks. If the structure is real, most of the accessibility is already there. Heading styles let a listener jump between sections. Real lists are announced with how many items they have. Table header rows let a screen reader name each column. Pictures carry alt text. If headings are just big bold text and lists are typed hyphens, the document looks fine but doesn’t work for these readers. That is hard to fix at the end.", points:["Says assistive tools rely on the document’s real structure", "Gives heading styles as an example", "Gives another example, such as lists, table header rows or alt text", "Says faked formatting looks right but doesn’t work for these readers"]}
    ],
    apply:{intro:"Make one real document ready for every reader: your practice document, or something you’ll actually share.", tasks:[
-     {t:"Check accessibility and fix at least three issues (checker on a computer; hand check works on a phone; about 20 minutes)", write:"The issues you found and how you fixed them", app:{
+     {t:"Check accessibility and fix at least three issues (a checker on a computer, or check by hand)", write:"The issues you found and how you fixed them", app:{
        google:["Docs has no built-in checker, so check by hand.","Open the outline (**⋮ → Document outline** on a phone, **View → Show outline** on a computer): are all headings there, in order, without skipped levels?","On a computer, click each picture → **Alt text**: is there a useful description?","Look at every link: does its text name the destination? Look at colored text: is it dark enough, and is color never the only signal?","Check the document’s name (title) and **File → Language**."],
        ms:["Choose **Review → Check Accessibility**.","Work through each issue in the pane and use the fix it suggests.","Then check by hand what the checker can’t judge: do the headings describe their sections? Is each alt text useful? Does every link name its destination?","Set **File → Info → Properties → Title** if it’s empty."],
        libre:["Choose **Tools → Accessibility Check**.","Work through the list in the panel: click an issue to jump to it, and use **Fix** where it’s offered.","Set the document title in **File → Properties → Description** if the check asks for it.","Then check by hand what it can’t judge: useful alt text, clear headings and link text."],
        apple:["Pages has no built-in checker, so check by hand.","Open the **Table of Contents** sidebar (**View** button → **Table of Contents**): are all headings there, using heading styles?","Select each picture: is there a **Description** in the **Format → Image** tab?","Check tables have header rows, link text names its destination, and color is never the only signal."]
      }},
-     {t:"Test two color pairs with a contrast checker (works on a phone, about 10 minutes)", how:["Open a free contrast checker in your browser (search for “contrast checker”).","Test the text color and background of one heading or colored text you actually use. If you don’t know its code, test 777777 on FFFFFF.","Write down the ratio, and whether it passes 4.5:1 for normal text or 3:1 for large text."], write:"The colors you tested and their ratios"}
+     {t:"Test two color pairs with a contrast checker", how:["Open a free contrast checker in your browser (search for “contrast checker”).","Test the text color and background of one heading or colored text you actually use. If you don’t know its code, test 777777 on FFFFFF.","Write down the ratio, and whether it passes 4.5:1 for normal text or 3:1 for large text."], write:"The colors you tested and their ratios"}
    ], proof:"A document that passes your own hand check (and a checker, where your app has one), with link text that names its destinations, enough contrast, and a title and language set."},
    read:[
      {book:"wss", where:"Background reading: Section 3.3 “Formatting Document Content in Microsoft Word”: “Headings”", note:"The book doesn’t have a section on accessibility; it does advise not using color alone to show heading levels."}
@@ -1254,7 +1248,6 @@ ICA.addUnit({
    learn:[
     {h:"Choosing a file format", body:[
       {lead:"When you send or store a document, its file format decides who can open it, whether they can edit it, and whether it looks the same."},
-      "**Time for this lesson:** about 12 minutes of reading and about 55 minutes of practice: three Your turn tasks (all work on a phone), the Try questions, the check questions and the Apply tasks.",
       "Unit 2’s {{file-formats}} entry explains [[file-format|file formats]] in general. For documents, these are the main ones.",
       {table:[
         ["Format","What it is","Use it when"],
@@ -1267,7 +1260,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 236"><defs><marker id="m86" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="32" text-anchor="middle">Will they need to</text><text x="103" y="50" text-anchor="middle">edit it?</text><rect class="d-sage" x="236" y="10" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="32" text-anchor="middle">.docx or .odt,</text><text class="s" x="284" y="48" text-anchor="middle">or a share link</text><path class="d-ink" d="M197,36 L233,36" stroke-width="2" marker-end="url(#m86)"/><text class="s" x="215" y="28" text-anchor="middle">yes</text><path class="d-ink" d="M103,63 L103,90" stroke-width="2" marker-end="url(#m86)"/><text class="s" x="112" y="81">no</text><rect class="d-lup" x="10" y="92" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="114" text-anchor="middle">Must it open the same</text><text x="103" y="132" text-anchor="middle">in many years?</text><rect class="d-gold" x="236" y="92" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="114" text-anchor="middle">PDF/A</text><text class="s" x="284" y="130" text-anchor="middle">archive copy</text><path class="d-ink" d="M197,118 L233,118" stroke-width="2" marker-end="url(#m86)"/><text class="s" x="215" y="110" text-anchor="middle">yes</text><path class="d-ink" d="M103,145 L103,172" stroke-width="2" marker-end="url(#m86)"/><text class="s" x="112" y="163">no</text><rect class="d-rose" x="10" y="174" width="322" height="52" rx="9" stroke-width="2"/><text x="171" y="196" text-anchor="middle">PDF</text><text class="s" x="171" y="214" text-anchor="middle">tagged, with bookmarks from your headings</text></svg>', alt:"A decision tree. Will they need to edit it? Yes: send .docx or .odt, or a share link. No: must it open the same in many years? Yes: PDF/A archive copy. No: PDF, tagged, with bookmarks from your headings.", cap:"A quick way to choose. Keep your editable original either way."},
       {key:"Keep the editable original. A PDF is for reading; when something changes, edit the original and make a new PDF."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Choose a format for each, on paper or in a notes app. **(a)** A job application form that the employer asked for “in Word format”. **(b)** The final program for a concert, for people to print. **(c)** Signed meeting minutes a club must keep for 20 years. **(d)** A draft that two friends will edit with you this week.",
       {h:"Answer to Your turn 1"},
       {table:[
@@ -1296,14 +1289,14 @@ ICA.addUnit({
         ["LibreOffice Writer","**File → Export As → Export as PDF**. Check **Universal Accessibility (PDF/UA)** for a tagged, checked PDF"],
         ["Pages (Mac)","**File → Export To → PDF**. Apple says picture descriptions are included"]
       ]},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Make a PDF of your practice document. In the Google Docs app, tap **⋮** → **Share & export** → **Send a copy**, choose **PDF** and tap **OK**. Save it to your phone or Drive (or send it to yourself). Open the PDF. Try to select a word, then use the viewer’s search to find **barrel**.",
       "**Expected result:** the PDF shows the same pages, page break and page numbers as Print layout. You can select words, and search finds “barrel”. That means it has real text. If your app shows **Save as** instead of **Send a copy**, use that. On a computer, use **File → Download → PDF document**."
     ]},
     {h:"PDFs on small screens", body:[
       "A PDF keeps its page size. That is its strength for printing, and its weakness on a phone. An A4 or Letter page shrunk to a phone screen is too small to read, so readers zoom in and then scroll left and right along every line. A Google Doc, a web page or an email **reflows**: the lines rewrap to fit the screen.",
       "So for something people will mostly read on phones, such as a short notice, a reflowing format is often kinder: a shared Google Doc set to Viewer, a web page, or the text in an email. Send a PDF as well when people also need to print it.",
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Open your PDF from Your turn 2 and zoom in until the text is comfortable to read. Then open the same document in the Google Docs app with **Print layout** off.",
       "**Expected result:** in the PDF, at a readable size, you have to scroll sideways to read each line. In the app with Print layout off, the lines rewrap to fit your screen, and you only scroll down."
     ]},
@@ -1349,13 +1342,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make a good PDF of your practice document or a real one, and check it.", tasks:[
-     {t:"Export a PDF and test it (works on a phone, about 15 minutes)", app:{
+     {t:"Export a PDF and test it", app:{
        google:["**Phone:** **⋮** → **Share & export** → **Send a copy** (or **Save as**) → **PDF**. **Computer:** **File → Download → PDF document (.pdf)**.","Open the PDF: check you can select and search the text, and that links work.","Look at the PDF viewer’s outline or bookmarks panel (if it has one) and note whether your headings appear."],
        ms:["Windows: **File → Save a Copy** (or **Save As**), choose **PDF**, then **More options → Options**. Keep **Document structure tags for accessibility** checked and choose **Create bookmarks using: Headings**. Check **ISO 19005-1 compliant (PDF/A)** only for an archive copy.","Mac: **File → Save As**, **File Format: PDF**, **Best for electronic distribution and accessibility**.","Word for the web: **File → Export → Download as PDF**.","Open the PDF: check the bookmarks panel shows your headings, and that you can search for a word."],
        libre:["Choose **File → Export As → Export as PDF**.","On the **General** tab, check **Universal Accessibility (PDF/UA)** (it runs the accessibility check first), or **Archive (PDF/A, ISO 19005)** for an archive copy. Click **Export**.","Open the PDF and check the bookmarks, search and links."],
        apple:["Choose **File → Export To → PDF**.","Choose an **Image Quality** (higher quality means a bigger file), click **Save**, name it and click **Export**.","Open the PDF: check the table of contents appears in the viewer’s sidebar and that you can search for a word."]
      }},
-     {t:"Download an editable copy in another format (works on a phone, about 5 minutes)", app:{
+     {t:"Download an editable copy in another format", app:{
        google:["**Phone:** **⋮** → **Share & export** → **Save as Word (.docx)** (names vary by version). **Computer:** **File → Download → Microsoft Word (.docx)** or **OpenDocument (.odt)**.","Remember: the download is a separate copy. Later edits online don’t change it."],
        ms:["Choose **File → Save As** (or **Save a Copy**) and choose **OpenDocument Text (.odt)** as the type.","Open the copy and check the headings and lists came through."],
        libre:["Choose **File → Save As** and choose **Word 2007–365 (.docx)** as the type.","Click **Use Word 2007–365!** if LibreOffice asks which format to keep."],
@@ -1378,7 +1371,6 @@ ICA.addUnit({
    learn:[
     {h:"Templates: start from a clean copy", body:[
       {lead:"Many documents are made again and again: meeting minutes every month, the same letter for different people, a newsletter every season."},
-      "**Time for this lesson:** about 12 minutes of reading and about 55 minutes of practice: four Your turn tasks (all work on a phone), the Try questions, the check questions and the Apply tasks.",
       "A [[template]] is a starting document that you open as a **fresh copy** each time. The styles, page setup, header and footer, logo and **placeholder text** (short notes like “[Date of meeting]” that tell people what to write) are already in place. Every document made from it looks the same, and nobody has to rebuild the styles. The template itself stays clean.",
       {table:[
         ["App","Use a template","Save your own"],
@@ -1389,7 +1381,7 @@ ICA.addUnit({
         ["Pages","The template chooser when you create a document","**File → Save as Template**"]
       ]},
       "Check a ready-made template before you rely on it. Some use tables to place things side by side, which hurts accessibility (Lesson 5).",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In the Google Docs app, tap **+** → **Choose template** and open a letter or report template. Tap in its biggest line and open **A** (Format) → **Text** to see the style name. Look for placeholder text such as a name or date in brackets.",
       "**Expected result:** in most templates, the main lines use real styles (Title or a Heading) rather than big text, and there are placeholders to replace. If your app has no **Choose template**, use a computer: the Template gallery is at the top of docs.google.com. You can delete the copy afterwards."
     ]},
@@ -1404,14 +1396,14 @@ ICA.addUnit({
         ["Pages (Mac)","The **View** button → **Show Word Count**"]
       ]},
       "Apps count slightly differently. Google Docs, for example, leaves out headers, footers and footnotes. If a limit is strict, check what the organization counts.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "In your practice document, tap **⋮** → **Word count** and note the total. Then select only the sentence **Keep the paths clear and pull up weeds every week.** and check the word count again.",
       "**Expected result:** the total depends on what you have added during the unit. The selected sentence counts **10 words**."
     ]},
     {h:"File size: pictures are the heavy part", body:[
       "Text takes up very little space, but pictures take a lot. A photo straight from a phone is often 2 to 5 [[megabyte|megabytes]] (MB). A document with a dozen of them can be tens of megabytes: too big for some email systems and slow to open on a phone. Unit 1’s {{file-size-units}} entry explains the units.",
       {ex:"Kenji’s newsletter has 12 photos, each about 4 MB straight from his phone:\n12 × 4 = 48 MB, before any text.\n\nCompressed for screen and print, each photo drops to about 0.3 MB:\n12 × 0.3 = 3.6 MB in total.\nThe newsletter looks the same on a screen and is easy to email.", label:"Worked example: why compress pictures", mono:true},
-      {h:"Your turn 3 · works on a phone · about 3 minutes"},
+      {h:"Your turn 3"},
       "Use your phone’s calculator. Sione’s report has 18 photos of about 3.5 MB each. **(a)** Roughly how many megabytes do the photos add? **(b)** After compressing, each is about 0.25 MB. How many megabytes now?",
       {h:"Answer to Your turn 3"},
       {table:[
@@ -1431,7 +1423,7 @@ ICA.addUnit({
       "The app makes one copy of the main document for each row, and fills each field from that row. Make the data source first: its header row gives the field names that you insert into the letter. Then write the main document and insert the fields. Before you print or send, preview a few copies, including one for a row with an empty cell (a **missing value**, such as a member with no plot number), to see how the letter reads with a gap.",
       {ex:"Main document:\nDear «First name», your plot «Plot» is renewed until «End date».\n\nData source:\nFirst name | Plot | End date\nAmara      | B4   | 2027-03-31\nKenji      | A1   | 2027-03-31\n\nResult: two letters.\nDear Amara, your plot B4 is renewed until 2027-03-31.\nDear Kenji, your plot A1 is renewed until 2027-03-31.", label:"Worked example: a two-letter merge", mono:true},
       "Where to find it: in desktop Word, the **Mailings** tab (not in Word for the web). In LibreOffice, **Tools → Mail Merge Wizard**. In Pages, the **Document** sidebar → **Mail Merge**. Google Docs has no built-in mail merge for documents, though add-ons exist; Gmail has a mail merge for emails on some paid Google Workspace plans. The {{mail-merge}} Codex entry walks through it.",
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       "Here is a main document and a data source. Write out, on paper or in a notes app, the letter that the merge makes for the **second** row.",
       {code:"Main document:\nHello «Name», your «Item» is ready. Please collect it from «Place» by «Day».\n\nData source:\nName  | Item         | Place      | Day\nMei   | seed order   | the shed   | Friday\nTomás | new key      | the office | Monday\nFatima| plot sign    | the shed   | Saturday", lang:"txt", label:"A small merge"},
       {h:"Answer to Your turn 4"},
@@ -1477,13 +1469,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up two time-savers you’ll use again.", tasks:[
-     {t:"Make a reusable starting copy and check a word count (works on a phone, about 15 minutes)", app:{
+     {t:"Make a reusable starting copy and check a word count", app:{
        google:["Set up a document with your styles, page setup and footer, and delete the content you don’t want to repeat. Add placeholders such as “[Date]”.","Name it clearly, for example **TEMPLATE meeting minutes**. Each time, make a copy (**⋮ → Share & export → Make a copy** on a phone, **File → Make a copy** on a computer) instead of editing the master.","Open the word count: **⋮ → Word count** on a phone, **Tools → Word count** on a computer. Select one paragraph and check again."],
        ms:["Set up a document with your styles, page setup and footer, and delete the content you don’t want to repeat.","In desktop Word, choose **File → Save As** and pick **Word Template (*.dotx)** as the type. (Word for the web doesn’t save .dotx files; keep a master document and make copies instead.)","Open a normal document and choose **Review → Word Count**. Select one paragraph and check again."],
        libre:["Set up a document with your styles, page setup and footer.","Choose **File → Templates → Save as Template**, give it a name and a category, and save.","Choose **Tools → Word Count**, or look at the count at the bottom of the window."],
        apple:["Set up a document with your styles, page setup and footer.","Choose **File → Save as Template** and add it to the template chooser.","Click the **View** button in the toolbar and choose **Show Word Count**."]
      }},
-     {t:"Shrink the pictures in a document (needs a computer for most apps, about 10 minutes)", appNote:"Google Docs has no compress command. Crop or resize large photos in a photo app before you insert them, then insert the smaller copies. Your phone’s photo app can crop, so this part works on a phone.", app:{
+     {t:"Shrink the pictures in a document (needs a computer for most apps)", appNote:"Google Docs has no compress command. Crop or resize large photos in a photo app before you insert them, then insert the smaller copies. Your phone’s photo app can crop, so this part works on a phone.", app:{
        ms:["Note the file size (in File Explorer on Windows 11, or **File → Info**).","Select a picture, then **Picture Format → Compress Pictures**. Clear **Apply only to this picture**, choose a resolution such as **Web (150 ppi)**, and click **OK**.","Save, and compare the file size."],
        libre:["Note the file size.","Right-click a picture and choose **Compress**. Lower the quality or resolution and click **OK**. Repeat for large pictures.","Save, and compare the file size."],
        apple:["Note the file size.","Choose **File → Reduce File Size**, choose the options and click **Reduce**.","Compare the file size."]

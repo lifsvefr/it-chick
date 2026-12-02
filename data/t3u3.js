@@ -31,7 +31,6 @@ ICA.addUnit({
    learn:[
     {h:"Same thing, many spellings", body:[
       {lead:"Data is typed by people, copied between systems and merged from different sources. Every step adds small differences that a person reads past and a computer doesn’t."},
-      "**Time for this lesson:** about 20 minutes of reading and about 57 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**. Typing formulas on a phone keyboard is slow, so allow extra time for that.",
       "The data in this unit is **invented** for teaching, but every problem in it is a real, common one.",
       {h:"A food bank’s Town column"},
       "Imagine a food bank that collected volunteer sign-ups on paper, on a web form and by phone. Here is part of the Town column. Next to each value is how many rows hold exactly that value, character by character:",
@@ -40,7 +39,7 @@ ICA.addUnit({
       "So a chart built from this column would show eight bars. A list that keeps only rows written exactly “Port Ellis” would miss people. Spreadsheet tools such as COUNTIF ignore capitals, so `port ellis` and `PORT ELLIS` would join `Port Ellis`. But the hidden spaces, the short form `Pt.` and the typo would still split the count.",
       "That is what **dirty data** means in practice. The values don’t say the same thing in the same way, so tools give wrong answers without any error message. [[data-cleaning-term|Data cleaning]] is the work of finding and fixing these problems. The goal is one spelling per town, one row per person, and numbers that are real numbers.",
       {key:"Computers compare characters, not meanings. Cleaning makes things that mean the same thing look the same."},
-      {h:"Your turn 1 · works anywhere · about 4 minutes"},
+      {h:"Your turn 1"},
       "Use the table above, with paper or your phone’s calculator. (a) How many volunteers live in Port Ellis, once every spelling is written the same way? (b) How many live in Kerrow? (c) An exact count found 41 for Port Ellis. How many people did it miss? The answers are at the start of the next part."
     ]},
     {h:"A field guide to dirt", body:[
@@ -68,7 +67,7 @@ ICA.addUnit({
         "**Duplicates inflate.** Fatima signed up on paper and online, so she is counted twice and gets two reminder calls."
       ]},
       "You can see the first three problems in a spreadsheet’s comparisons. In a formula, `=` at the start means “calculate”. A second `=` between two values asks “are these the same?” and gives TRUE or FALSE. Text inside a formula goes in double quotes.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. In A1:A4 type `Kerrow`, `kerrow`, `Kerrow` followed by one space, and `KERROW`. Tap **Enter** after each; the cell below is selected for you. For the formulas below, use the `=` and `\"` keys under the bar.",
       "Now tap C1 and type each formula below, tapping **Enter** after each, so they fill C1 to C4:",
       {ol:[
@@ -85,7 +84,7 @@ ICA.addUnit({
       "Many spreadsheet apps have a function for this. `UNIQUE(range)` lists each distinct value in a range once. A **range** is a block of cells, such as `A2:A7` (A2 to A7). You type the formula in one cell, and the results fill the cells below it. UNIQUE works in Google Sheets, in Excel for Microsoft 365 and the web, and in recent LibreOffice Calc. If your app shows `#NAME?`, it doesn’t know UNIQUE. Numbers doesn’t have it: sort the column instead, and read down the list.",
       "Apps don’t all agree about capitals. Excel’s UNIQUE treats `Paid` and `paid` as the same value. Google Sheets’ UNIQUE keeps them apart. In every app, a value with a hidden space gets its own line. That makes UNIQUE a good space detector.",
       {warn:"A filter list (the little arrow on a column heading) is less useful here. In Excel and LibreOffice it merges values that differ only in capitals, so it can hide problems. Use UNIQUE when you can."},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Open a new, empty spreadsheet in the Google Sheets or Excel app (both are free on Android and iPhone). Type this Fee status column, one value per cell:",
       {list:["A1: `Fee status`","A2: `Paid`","A3: `paid`","A4: `Paid` followed by one space","A5: `PAID`","A6: `Unpaid`","A7: `Paid`"]},
       "The space in A4 is easy to lose, because the keyboard’s word suggestions can replace it. To check it, type `=LEN(A4)` in an empty cell such as E1. LEN counts the characters in a cell (Lesson 2 shows more). Expected: **5**, the four letters and the space. If you see 4, type A4 again.",
@@ -159,8 +158,8 @@ ICA.addUnit({
       {t:"Check counts against the “before” numbers and finish the log", why:"Checking last confirms nothing was lost by accident."}]},
    ],
    apply:{intro:"Look at a real or invented dataset with fresh eyes. Any spreadsheet works: a club list, household spending, a class register, or the food bank list from this lesson typed into a sheet.", tasks:[
-     {t:"List the distinct values in one text column (works on a phone, about 10 minutes)", how:["Open the sheet and pick a column of words, such as Town, Category or Status.","In an empty cell to the right, type `=UNIQUE(` then the column’s range, such as `B2:B40`, then `)`. Press Enter.","Read the list. Note every pair of values that look like the same thing written differently, and any value with a hidden space (it looks like another value but has its own line).","Numbers app, or no UNIQUE in your app: sort the column from A to Z and read down it instead."], write:"Which values look like the same thing written differently?"},
-     {t:"Write a “fix, flag or leave” list (works anywhere, about 10 minutes)", how:["For each problem you found, write one line. Say what the problem is and how many rows it affects. Then say whether you would fix it with a rule, fix it with evidence, or flag it.","For each “fix with a rule”, write the rule in one sentence. For example: “Write every town with a capital first letter and no spaces at the ends.”"], write:"Your problem list and rules"}
+     {t:"List the distinct values in one text column", how:["Open the sheet and pick a column of words, such as Town, Category or Status.","In an empty cell to the right, type `=UNIQUE(` then the column’s range, such as `B2:B40`, then `)`. Press Enter.","Read the list. Note every pair of values that look like the same thing written differently, and any value with a hidden space (it looks like another value but has its own line).","Numbers app, or no UNIQUE in your app: sort the column from A to Z and read down it instead."], write:"Which values look like the same thing written differently?"},
+     {t:"Write a “fix, flag or leave” list", how:["For each problem you found, write one line. Say what the problem is and how many rows it affects. Then say whether you would fix it with a rule, fix it with evidence, or flag it.","For each “fix with a rule”, write the rule in one sentence. For example: “Write every town with a capital first letter and no spaces at the ends.”"], write:"Your problem list and rules"}
    ], proof:"A list of the distinct values in one column, and a short list of its problems, each marked fix with a rule, fix with evidence, or flag, with the rule written out."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Introduction” (why record every step, and working on a copy), then “Working with OpenRefine” → “Using Facets” → “Finding (potential) errors”", note:"The `49` village example is in “Filtering and Sorting with OpenRefine”, in the exercise “Finding village 49”."}]
   },
@@ -177,7 +176,6 @@ ICA.addUnit({
    learn:[
     {h:"Clean beside, not on top: helper columns", body:[
       {lead:"In a spreadsheet, the safest way to clean is to put a formula in a new column next to the messy one. The original stays, and the cleaned version appears beside it."},
-      "**Time for this lesson:** about 20 minutes of reading and about 66 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**, in the Formula Lab and the Google Sheets or Excel app. Typing formulas on a phone takes longer than you expect, so take your time.",
       "Say column A holds town names typed by volunteers. In B2 you type `=TRIM(A2)` and fill it down. **TRIM** removes spaces at the start and end of a text, and turns runs of spaces in the middle into one space. Column B now shows a cleaned town for every row, and column A is unchanged. This extra column is a [[helper-column]].",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="t3u3a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="90" y="22" text-anchor="middle">A: Town (raw)</text><text x="250" y="22" text-anchor="middle">B: Town (clean)</text><rect class="d-lup" x="20" y="32" width="140" height="30"/><text x="30" y="52">␣port ellis</text><rect class="d-lup" x="20" y="62" width="140" height="30"/><text x="30" y="82">PORT ELLIS␣</text><rect class="d-lup" x="20" y="92" width="140" height="30"/><text x="30" y="112">kerrow</text><rect class="d-sage" x="180" y="32" width="140" height="30"/><text x="190" y="52">Port Ellis</text><rect class="d-sage" x="180" y="62" width="140" height="30"/><text x="190" y="82">Port Ellis</text><rect class="d-sage" x="180" y="92" width="140" height="30"/><text x="190" y="112">Kerrow</text><text class="s" x="250" y="142" text-anchor="middle">B2: =PROPER(TRIM(A2))</text><path class="d-ink" d="M170 156V186" stroke-width="2" marker-end="url(#t3u3a2)"/><rect class="d-soft" x="20" y="190" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="214" text-anchor="middle">Check: compare A and B row by row</text><text class="s" x="170" y="234" text-anchor="middle">look at the distinct values in B</text><path class="d-ink" d="M170 246V276" stroke-width="2" marker-end="url(#t3u3a2)"/><rect class="d-gold" x="20" y="280" width="300" height="44" rx="8" stroke-width="2"/><text x="170" y="307" text-anchor="middle">Copy B, paste values only</text></svg>', alt:"Column A holds three raw town values with stray spaces and mixed case. Column B uses the formula =PROPER(TRIM(A2)) to show Port Ellis, Port Ellis and Kerrow. Arrows lead to checking the two columns, then copying column B and pasting values only.", cap:"Clean in a helper column, check, then paste values. The raw column (or a raw copy of the sheet) stays as evidence."},
       "A helper column lets you compare the raw value and the cleaned value row by row. If a formula gets something wrong, you see it at once, and nothing is lost. The picture shows two more steps you will learn in this unit: PROPER, which fixes capitals (Lesson 3), and paste values, at the end of this lesson."
@@ -188,19 +186,19 @@ ICA.addUnit({
       {ex:"A2: ␣␣Port␣␣Ellis␣        (14 characters)\n=TRIM(A2)                →  Port Ellis\n=LEN(TRIM(A2))           →  10\n=LEN(A2)-LEN(TRIM(A2))   →  4 extra spaces", label:"Worked example: counting hidden spaces", mono:true},
       "Read the last formula from the inside out. `TRIM(A2)` cleans the text. `LEN(TRIM(A2))` counts the cleaned text: 10. `LEN(A2)` counts the original: 14. The minus sign gives the difference: 4 spaces that TRIM removes (2 at the start, 1 extra in the middle, 1 at the end).",
       {warn:"Phone keyboards often turn two spaces in a row into a period and a space. For this lesson, switch that off. **Gboard (most Android phones):** tap ⚙ on the keyboard → **Text correction** → turn off **Double-space period**. **iPhone:** **Settings → General → Keyboard** → turn off **“.” Shortcut**. **Samsung Keyboard:** look in the keyboard’s settings for a similar switch; the name varies. Switch it back on later if you like it. **iPhone, one more setting:** formulas need straight quotes (`\"`). If a formula with quotes shows an error in the Sheets or Excel app, the keyboard may have typed curly ones (“ ”). Turn off **Settings → General → Keyboard → Smart Punctuation**."},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Type these four values, with the spaces exactly as described. Tap **Enter** after each cell; the cell below is selected for you.",
       {ol:["A1: `Kerrow`","A2: `Kerrow` followed by one space","A3: two spaces, then `Port`, two spaces, `Ellis`, and one space at the end","A4: `Port Ellis`"]},
       "Tap B1, type `=LEN(A1)` and tap **Enter**. Tap B1 again and tap **Copy down ↓** three times, so the formula fills B2:B4. Expected in B1:B4: **6, 7, 14, 10**. Then tap C1, type `=LEN(A1)-LEN(TRIM(A1))`, tap **Enter**, and copy it down to C4 the same way. Expected in C1:C4: **0, 1, 4, 0**, the extra spaces in each cell. Last, tap D3 and type `=TRIM(A3)`. Expected: **Port Ellis**.",
       {lab:"practice", t:"Your turn 1: count hidden spaces with LEN (practice sheet)"},
       "If B3 doesn’t show 14, look at A3: a period has probably appeared where you typed two spaces. Tap A3, fix it with ⌫, type the spaces again and tap **Enter**. Use your browser’s **Back** button to return here.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Open the “Fix: #N/A from hidden spaces” challenge (link below). Cell E2 looks like `Coffee`, but it was pasted from an email, so it has hidden spaces like A3 in Your turn 1. (The same challenge is also in Digital Foundations Unit 9.) The lookup in E3 gives `#N/A`, as the text above the grid says. (E3 shows **?** until you tap **Check**.) The **fx** box already holds the broken lookup, `=XLOOKUP(E2,A2:A5,B2:B5)`. Delete everything in the box first. Then type `=XLOOKUP(TRIM(E2),A2:A5,B2:B5)` and tap **Check**. (Or just add `TRIM(` before `E2` and `)` after it.) Expected: **2.80** and a green ✓. TRIM cleaned the value before the lookup used it.",
       {lab:"fx-trim", t:"Your turn 2: fix the lookup with TRIM"}
     ]},
     {h:"Your practice sheet", body:[
       "Now clean a small list in a real spreadsheet. You will keep adding to this sheet in the next two lessons, so give it a clear name, such as **Cleaning practice**.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       "In the Google Sheets or Excel app, make a new spreadsheet. Type these values in column A, one per cell. Type real spaces where you see ␣ (with the double-space shortcut switched off):",
       {list:["A1: `Town (raw)`","A2: `␣port ellis` (one space first)","A3: `PORT ELLIS␣` (one space at the end)","A4: `Kerrow`","A5: `kerrow␣␣` (two spaces at the end)","A6: `Pt. Ellis`","A7: `Port␣␣Ellis` (two spaces in the middle)"]},
       "In B1 type `Spaces`. In B2 type `=LEN(A2)-LEN(TRIM(A2))`. Then copy B2 down to B7: tap and hold B2 and choose **Copy**. Select B3 to B7: tap B3, then drag the blue dot at the corner of the cell down to B7 (in the Excel app, drag the round handle). Then tap and hold and choose **Paste**. The formula changes to match each row (B3 uses A3, and so on). In C1 type `Town (trimmed)`, and in C2 type `=TRIM(A2)`. Copy it down to C7 in the same way.",
@@ -218,7 +216,7 @@ ICA.addUnit({
       "Together they turn every non-breaking space into an ordinary space. Then TRIM can do its job:",
       {ex:"=TRIM(SUBSTITUTE(A2, UNICHAR(160), \" \"))", label:"Catch non-breaking spaces (Excel, Google Sheets, LibreOffice Calc)", mono:true},
       "Read it from the inside out: `SUBSTITUTE` swaps code 160 for `\" \"` (an ordinary space in quotes), then `TRIM` removes the spaces at the ends.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "In your practice sheet, use empty cells away from your columns, such as J1 to J3. `&` joins two texts into one, so `\"Kerrow\"&UNICHAR(160)` makes `Kerrow` followed by a non-breaking space. Type:",
       {ol:[
         "`=LEN(\"Kerrow\"&UNICHAR(160))`. Expected: **7**.",
@@ -230,7 +228,7 @@ ICA.addUnit({
       "A cell can also hold a **line break**, a hidden character that starts a new line inside the cell. People add one with a key combination while typing. It is [[kbd:Alt]] + [[kbd:Enter]] in Excel on Windows, [[kbd:Option]] + [[kbd:Return]] in Excel on a Mac (in some versions [[kbd:Control]] + [[kbd:Option]] + [[kbd:Return]]), and [[kbd:Ctrl]] + [[kbd:Enter]] in Google Sheets and LibreOffice Calc. Line breaks also arrive in data copied from forms and emails. A line break is character code 10, so `CHAR(10)` produces it in a formula.",
       "**CLEAN** removes non-printing characters, such as the line break. But it removes the line break without putting anything in its place. So `Port⏎Ellis` (⏎ marks the line break) becomes `PortEllis`, a new wrong spelling. To keep the words apart, swap the line break for a space instead:",
       {ex:"A2: Port⏎Ellis\n=CLEAN(A2)                            →  PortEllis   (glued)\n=TRIM(SUBSTITUTE(A2, CHAR(10), \" \"))  →  Port Ellis  (kept apart)", label:"Worked example: removing a line break", mono:true},
-      {h:"Your turn 5 · works on a phone · about 5 minutes"},
+      {h:"Your turn 5"},
       "In two more empty cells of your practice sheet, such as J4 and J5, type `=CLEAN(\"Port\"&CHAR(10)&\"Ellis\")` and `=SUBSTITUTE(\"Port\"&CHAR(10)&\"Ellis\", CHAR(10), \" \")`. Expected: **PortEllis** in the first cell and **Port Ellis** in the second."
     ]},
     {h:"Freeze the result: paste values", body:[
@@ -257,8 +255,8 @@ ICA.addUnit({
     {id:"t3u3-l2-x7", after:5, type:"explain", q:"Explain why it is safer to clean a messy Town column with `=PROPER(TRIM(A2))` in a new helper column. Compare this with a one-click tool that cleans the column in place.", model:"The helper column leaves the original values untouched in column A, with the cleaned version right beside them. You can compare the two row by row and catch anything the formula got wrong, such as a name PROPER capitalized badly. Only when you’re happy do you copy the results and paste them as values. A one-click tool overwrites the original, so mistakes are harder to spot and to undo; if you use one, run it on a copy of the sheet.", points:["Says the original column stays unchanged", "Says you can compare raw and cleaned values side by side", "Mentions pasting values only once the result is checked", "Notes that in-place tools overwrite the original, so use them on a copy"]},
    ],
    apply:{intro:"Use a real column of text, or the Town column in your Cleaning practice sheet.", tasks:[
-     {t:"Find the hidden spaces in a real column (works on a phone, about 10 minutes)", how:["Pick a text column that came from other people: a sign-up list, a contacts export or a downloaded table.","In a new column next to it, type `=LEN(A2)-LEN(TRIM(A2))` (change A to your column’s letter) and copy it down.","Count the rows that show a number above 0. Those cells have extra spaces.","In the next column, type `=TRIM(A2)` and copy it down. Compare the two columns row by row."], write:"How many cells had extra spaces? Did any cell still look wrong after TRIM?"},
-     {t:"Freeze the trimmed column (works on a phone in the Google Sheets app, about 5 minutes)", how:["**Phone (Google Sheets app):** select the column of TRIM formulas: tap the first cell, then drag the blue dot at its corner down to the last one. Tap the selection and choose **Copy**.","Tap the first cell of an empty column, tap it again, and choose **Paste special → Paste values only**.","Tap a pasted cell: the bar at the top now shows plain text, not a formula that starts with `=`.","**On a computer:** follow the next steps for your app (choose it with the app buttons above)."], app:{
+     {t:"Find the hidden spaces in a real column", how:["Pick a text column that came from other people: a sign-up list, a contacts export or a downloaded table.","In a new column next to it, type `=LEN(A2)-LEN(TRIM(A2))` (change A to your column’s letter) and copy it down.","Count the rows that show a number above 0. Those cells have extra spaces.","In the next column, type `=TRIM(A2)` and copy it down. Compare the two columns row by row."], write:"How many cells had extra spaces? Did any cell still look wrong after TRIM?"},
+     {t:"Freeze the trimmed column (works on a phone in the Google Sheets app)", how:["**Phone (Google Sheets app):** select the column of TRIM formulas: tap the first cell, then drag the blue dot at its corner down to the last one. Tap the selection and choose **Copy**.","Tap the first cell of an empty column, tap it again, and choose **Paste special → Paste values only**.","Tap a pasted cell: the bar at the top now shows plain text, not a formula that starts with `=`.","**On a computer:** follow the next steps for your app (choose it with the app buttons above)."], app:{
        ms:["Select the column of TRIM formulas and copy it ([[kbd:Ctrl]] + [[kbd:C]]).","Click the first cell of an empty column and choose **Home → Paste → Paste Values**.","Click a pasted cell: the formula bar now shows plain text, not a formula."],
        google:["Select the column of TRIM formulas and copy it.","Right-click the first cell of an empty column and choose **Paste special → Values only**.","Click a pasted cell: the formula bar now shows plain text."],
        libre:["Select the column of TRIM formulas and copy it.","Click the first cell of an empty column and choose **Edit → Paste Special → Paste Only Text**.","Click a pasted cell to check that it holds text, not a formula."],
@@ -282,11 +280,10 @@ ICA.addUnit({
       {lead:"Capitals are the easiest dirt to fix, because the rule is simple: choose one way of writing each value, and apply it to every row."},
       "Three functions change letter case. Each takes one text and gives back a new one:",
       {table:[["Formula","Result","What it does"],["`=UPPER(\"port ellis\")`","PORT ELLIS","Every letter a capital"],["`=LOWER(\"PORT ELLIS\")`","port ellis","Every letter small"],["`=PROPER(\"pORT eLLIS\")`","Port Ellis","A capital at the start of each word, the rest small"]]},
-      "**Time for this lesson:** about 15 minutes of reading and about 57 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and an Apply task. Everything **works on a phone**.",
       "They combine with TRIM from the last lesson. `=PROPER(TRIM(A2))` removes the extra spaces first, then fixes the capitals. Read it from the inside out, as before.",
       "LibreOffice Calc can also change case with a menu: select the cells and choose **Format → Text → UPPERCASE** (or lowercase). A menu command like this changes the selected cells themselves, as the one-tap trim tool in the last lesson does. The original text is gone, so use it only on a copy. A formula leaves the original where it is and puts the result in another cell.",
       "For **categories**, such as towns, teams or yes/no answers, choosing one case is a safe rule. COUNTIF already ignores capitals, but other tools, such as Google Sheets’ UNIQUE, don’t. So `Kerrow` and `KERROW` can still appear as two groups in a list or a chart.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. In A1:A4 type `port ellis`, then two spaces followed by `PORT ELLIS`, then `KERROW` and `Kerrow`. Tap **Enter** after each. (Keep the double-space shortcut switched off, as in the last lesson.)",
       "Tap B1, type `=PROPER(TRIM(A1))` and tap **Enter**. Tap B1 again and tap **Copy down ↓** three times. Expected in B1:B4: **Port Ellis**, **Port Ellis**, **Kerrow**, **Kerrow**. Four spellings are now two values. Then type these in C1, C2 and C3, and tap **Enter** after each:",
       {ol:["`=UPPER(A1)`. Expected: **PORT ELLIS**.","`=EXACT(A3,A4)`. Expected: **FALSE**. EXACT compares every character, so `KERROW` and `Kerrow` differ.","`=EXACT(B3,B4)`. Expected: **TRUE**. After PROPER they are the same text."]},
@@ -297,7 +294,7 @@ ICA.addUnit({
       "For **people’s names**, PROPER can make things worse. Microsoft documents its rule: a capital for the first letter, and for any letter that comes after a character that isn’t a letter. Every other letter becomes small. So:",
       {table:[["Typed","PROPER gives","Problem?"],["o'neill","O'Neill","Fine"],["ana-maría lópez","Ana-María López","Fine"],["women's shelter","Women'S Shelter","A capital after the apostrophe"],["mcdonald","Mcdonald","The family may write McDonald"],["van der berg","Van Der Berg","Many families write van der Berg"],["2nd street","2Nd Street","A capital after the digit"]]},
       "Names follow rules that a function can’t know. When names arrive in all capitals, PROPER gets most of them right, but check every result. Where possible, ask people how they write their own names. Never “correct” a name someone typed carefully.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "In your Cleaning practice sheet, add a new sheet (tap **+** at the bottom). In A1 to A4, type `mcdonald`, `o'neill`, `women's shelter` and `van der berg`. Use the straight apostrophe from your keyboard. In B1, type `=PROPER(A1)` and copy it down to B4.",
       "Expected in Excel: **Mcdonald**, **O'Neill**, **Women'S Shelter**, **Van Der Berg**. Other apps usually give the same. If your app gives something different for one of them, write down which: it shows why you check PROPER’s results by eye."
     ]},
@@ -315,7 +312,7 @@ ICA.addUnit({
     {h:"Safer: replace in a helper column", body:[
       "For anything more than a quick one-off, use SUBSTITUTE in a helper column instead. You met it in the last lesson: `SUBSTITUTE(text, old, new)`. The difference from find and replace is that you can see every result before you keep it.",
       "Write down your **agreed spellings** first: a short list of each wrong form and the form that replaces it, such as `Pt. Ellis` → `Port Ellis`. That list becomes part of your cleaning notes.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       "Go back to the first sheet of your Cleaning practice spreadsheet, where column C holds the trimmed towns from the last lesson. Then:",
       {ol:[
         "In D1 type `Town (case)`. In D2 type `=PROPER(C2)` and copy it down to D7.",
@@ -347,8 +344,8 @@ ICA.addUnit({
     {id:"t3u3-l6-x3", after:3, type:"number", q:"A Town column has 120 rows: 70 say `Port Ellis`, 30 say `port ellis`, 12 say `Pt. Ellis` and 8 say `Kerrow`. A helper column uses `=SUBSTITUTE(PROPER(TRIM(A2)), \"Pt. Ellis\", \"Port Ellis\")`. How many rows of the helper column say `Port Ellis`?", answer:112, tol:0, unit:"rows", why:"PROPER turns the 30 `port ellis` into `Port Ellis`, and SUBSTITUTE turns the 12 `Pt. Ellis` into `Port Ellis`: 70 + 30 + 12 = 112. The 8 Kerrow rows stay Kerrow, and 112 + 8 = 120, so no row was lost.", wrongs:[{v:70, tol:0, why:"That counts only the rows already written the agreed way. The formula also fixes the 30 small-letter rows and the 12 short forms."},{v:100, tol:0, why:"You added the `port ellis` rows but not the 12 `Pt. Ellis` rows, which SUBSTITUTE changes."},{v:120, tol:0, why:"That counts every row, including the 8 Kerrow rows, which stay Kerrow."}]}
    ],
    apply:{intro:"Use a real list of categories or names, or the towns in your Cleaning practice sheet.", tasks:[
-     {t:"Agree one form for each value (works on a phone, about 15 minutes)", how:["Pick a column of categories, such as Town, Team or Status. List its distinct values with `=UNIQUE(` and the column’s range `)`.","Write your agreed spellings: each wrong form, an arrow, and the form that replaces it.","In helper columns, apply them: `=PROPER(TRIM(A2))` for case and spaces, then one `=SUBSTITUTE(` for each short form or typo.","Run UNIQUE on the last helper column. Every value should now be one of your agreed forms."], write:"Your agreed spellings, and how many distinct values you had before and after"},
-     {t:"Try find and replace on a copy (a computer is easier, about 10 minutes)", app:{
+     {t:"Agree one form for each value", how:["Pick a column of categories, such as Town, Team or Status. List its distinct values with `=UNIQUE(` and the column’s range `)`.","Write your agreed spellings: each wrong form, an arrow, and the form that replaces it.","In helper columns, apply them: `=PROPER(TRIM(A2))` for case and spaces, then one `=SUBSTITUTE(` for each short form or typo.","Run UNIQUE on the last helper column. Every value should now be one of your agreed forms."], write:"Your agreed spellings, and how many distinct values you had before and after"},
+     {t:"Try find and replace on a copy (a computer is easier)", app:{
        ms:["Duplicate the sheet: right-click its tab → **Move or Copy…** → check **Create a copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Type the text to find and its replacement. Click **Options** and check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find All** first and read every match. Then click **Replace All** and read how many replacements were made."],
        google:["Duplicate the sheet: right-click its tab → **Duplicate**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]] (or **Edit → Find and replace**).","Set **Search** to **Specific range**. Check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find** a few times to see the matches, then **Replace all**, and read how many were changed."],
        libre:["Duplicate the sheet: right-click its tab → **Move or Copy Sheet…** → **Copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Check **Current selection only**, and **Match case** and **Entire cells** if they fit your data.","Click **Find All** to see the matches, then **Replace All**."],
@@ -372,10 +369,9 @@ ICA.addUnit({
       {lead:"When one cell holds two facts, such as `Kerrow, Mon` or `5 km, 31 min`, you can’t count or sort by either of them. Split it into two columns."},
       "Every split needs a [[delimiter]]: the character between the parts, such as the comma in `Kerrow, Mon`. You can split with a menu command or with a formula:",
       {table:[["App","Menu","Formula"],["Excel","**Data → Text to Columns**","`=TEXTSPLIT(A2, \", \")` in Microsoft 365 and Excel for the web"],["Google Sheets","**Data → Split text to columns**","`=SPLIT(A2, \",\")`"],["LibreOffice Calc","**Data → Text to Columns**","Use the menu"]]},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and an Apply task. Everything **works on a phone**, in the Google Sheets or Excel app.",
       "A split formula fills the cell you type it in and the cells to its right, so keep those cells empty. A menu command overwrites the columns to the right of the one you split, so insert empty columns first.",
       {warn:"Google Sheets’ `SPLIT` treats **each character** of the delimiter as a separate delimiter. `=SPLIT(A2, \", \")` splits at every comma **and** every space, so `Port Ellis, Mon` becomes three cells: Port, Ellis and Mon. Add `FALSE` as a third input to split only at the whole `\", \"`: `=SPLIT(A2, \", \", FALSE)`. Excel’s TEXTSPLIT always uses the whole delimiter."},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "In your Cleaning practice spreadsheet, add a new sheet. In A1 type `Port Ellis, Mon`. Then:",
       {list:[
         "**Google Sheets:** in A3 type `=SPLIT(A1, \", \")`. Expected: **three cells**, Port | Ellis | Mon. In A5 type `=SPLIT(A1, \", \", FALSE)`. Expected: **two cells**, Port Ellis | Mon.",
@@ -394,7 +390,7 @@ ICA.addUnit({
       "When the text has extra symbols, remove them first with SUBSTITUTE. A substitute with `\"\"` (two quotes with nothing between them) means “replace with nothing”, so it deletes the text:",
       {table:[["Typed","Why it’s text","Formula fix"],["`12␣`","A space at the end","`=VALUE(TRIM(A2))`"],["`€30`","A currency symbol","`=VALUE(SUBSTITUTE(A2, \"€\", \"\"))`"],["`4 hrs`","A unit","`=VALUE(SUBSTITUTE(A2, \" hrs\", \"\"))`"]]},
       "Watch the commas. In many countries the comma is the decimal mark, so `1,5` means one and a half. If you remove every comma before converting, `1,5` becomes 15. Your app’s [[locale]] (its regional settings) decides how typed numbers are read. Know which convention your data uses before you change separators.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "On the same new sheet, type this column, one value per cell: D1 `Hours`, D2 `3`, D3 `4`, D4 `2 hrs`, D5 `5`. Then:",
       {ol:[
         "In D6 type `=SUM(D2:D5)`. Expected: **12**. The `2 hrs` cell was skipped.",
@@ -407,7 +403,7 @@ ICA.addUnit({
       "Some datasets use a code instead of a blank when a value is unknown: `n/a`, `-`, `999` or `-1`. Text codes such as `n/a` are skipped by SUM and AVERAGE. Number codes are worse, because they are averaged as if they were real ({{missing-values}}).",
       {ex:"Ages: 34, 41, 999, 28, 37   (999 means “not asked”)\nAVERAGE with 999:   (34+41+999+28+37) ÷ 5 = 227.8\nAVERAGE with blank: (34+41+28+37) ÷ 4     = 35\nAVERAGE skips a blank cell, so it divides by 4.", label:"Worked example: one code, a wrong average", mono:true},
       "So decide what each code means, turn it into a true blank in your clean copy, and write the rule in your notes. Don’t turn it into 0: zero is a real value, and it would pull the average down instead.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "On the same sheet, type the five ages from the worked example in G2 to G6, with `999` in G4. In G7 type `=AVERAGE(G2:G6)`. Expected: **227.8**. Now delete the 999, so G4 is empty. Expected: G7 changes to **35**."
     ]},
     {h:"Check before and after", body:[
@@ -443,8 +439,8 @@ ICA.addUnit({
     {id:"t3u3-l7-x3", after:4, type:"number", q:"Before cleaning, the SUM of an Hours column was 212. Six cells were text: `4 hrs`, `2 hrs`, `3 hrs`, `1.5 hrs`, `2 hrs` and `5 hrs`. After converting them to numbers, what should the new SUM be?", answer:229.5, tol:0, unit:"hours", why:"The six text cells hide 4 + 2 + 3 + 1.5 + 2 + 5 = 17.5 hours. SUM skipped them before, so the new total is 212 + 17.5 = 229.5. If your new total is different, some cells didn’t convert.", wrongs:[{v:212, tol:0, why:"That is the total before cleaning, when SUM skipped the six text cells."},{v:218, tol:0, why:"That adds 6, the number of cells. Add the hours inside them instead: 17.5."},{v:229, tol:0, why:"Check the 1.5: the hidden hours add up to 17.5, so the total is 229.5."}]}
    ],
    apply:{intro:"Use a real column that has numbers mixed with text or codes, or the Hours column from Your turn 2.", tasks:[
-     {t:"Turn a text column into numbers, and prove it (works on a phone, about 15 minutes)", how:["Write down the column’s SUM and its number of cells before you start: `=SUM(D2:D40)` and `=COUNTA(D2:D40)` (change the range to yours).","In a helper column, remove units or symbols with SUBSTITUTE and convert with VALUE. Use TRIM for stray spaces.","Some cells may show `#VALUE!`. That means VALUE couldn’t read the text. Look at each one and decide by hand.","Write down the new SUM. The difference should match the values that were hidden in text."], write:"SUM before, SUM after, and which cells you fixed by hand"},
-     {t:"Split one column at a delimiter (a computer makes the menu easier, about 10 minutes)", app:{
+     {t:"Turn a text column into numbers, and prove it", how:["Write down the column’s SUM and its number of cells before you start: `=SUM(D2:D40)` and `=COUNTA(D2:D40)` (change the range to yours).","In a helper column, remove units or symbols with SUBSTITUTE and convert with VALUE. Use TRIM for stray spaces.","Some cells may show `#VALUE!`. That means VALUE couldn’t read the text. Look at each one and decide by hand.","Write down the new SUM. The difference should match the values that were hidden in text."], write:"SUM before, SUM after, and which cells you fixed by hand"},
+     {t:"Split one column at a delimiter (a computer makes the menu easier)", app:{
        ms:["Insert two empty columns to the right of the column you will split.","Select the column and choose **Data → Text to Columns** → **Delimited** → **Next**.","Check the delimiter (for example **Comma**) and look at the preview. Click **Next**.","Click any column of codes in the preview and choose **Text**, so leading zeros stay. Click **Finish**."],
        google:["Insert two empty columns to the right of the column you will split.","Select the column and choose **Data → Split text to columns**.","In the small **Separator** box that appears, choose the delimiter, such as **Comma**.","Check the new columns for a space at the start of each part, and use TRIM in a helper column if needed."],
        libre:["Insert two empty columns to the right of the column you will split.","Select the column and choose **Data → Text to Columns…**.","Check the separator (for example **Comma**) and look at the preview.","Click any column of codes in the preview and set **Column type** to **Text**. Click **OK**."]},
@@ -470,7 +466,7 @@ ICA.addUnit({
       "In a spreadsheet you build calculations in cells. OpenRefine has no cell formulas. Instead it gives you tools that work on a **whole column at once**. You can see every distinct value and its count. You can find values that are probably the same thing spelled differently. You can change thousands of cells with one short rule, and you can undo any step.",
       "Three features make it popular with researchers, librarians, journalists and anyone who cleans data more than once:",
       {list:["**It works on a copy.** Importing a file makes an OpenRefine **project**, its own copy of the data. Your original file is never changed.","**It records every step.** Each change goes into a history, which you can save and replay on another file (Lesson 10).","**It handles more than a screenful.** The Data Carpentry lesson describes it as working with “large-ish” datasets of around 100,000 rows, and more with extra memory."]},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Installing and using OpenRefine **needs a computer** (Windows, Mac, Linux or a Chromebook): it has no phone version. Every task here has a **Phone only?** line that says what to do instead, and you can answer every Try and check question on a phone. The later OpenRefine lessons work the same way.",
+      "Installing and using OpenRefine **needs a computer** (Windows, Mac, Linux or a Chromebook): it has no phone version. Every task here has a **Phone only?** line that says what to do instead, and you can answer every Try and check question on a phone. The later OpenRefine lessons work the same way.",
       "OpenRefine is **open source**: its program code is public, and volunteers can check and improve it. It began as Freebase Gridworks, became Google Refine in 2010, and has been a community project called OpenRefine since 2012. The current series is **3.10**; check the download page for the latest version."
     ]},
     {h:"A server on your own computer", body:[
@@ -482,7 +478,7 @@ ICA.addUnit({
     ]},
     {h:"Installing and starting it", body:[
       "Get OpenRefine only from its official site, `openrefine.org/download`. Here are the steps for a Windows 10 or Windows 11 laptop. Apply, at the end of this lesson, has steps for a Mac and a Chromebook.",
-      {h:"Your turn 1 · needs a computer · about 20 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "In a browser on the computer, go to **openrefine.org/download** and download the Windows version. Choose the installer (an .exe file) or the zip file that includes Java.",
         "Installer: open it and follow the steps. Zip file: right-click it → **Extract All…**, and extract it to a folder of its own, such as `C:\\OpenRefine`.",
@@ -498,7 +494,7 @@ ICA.addUnit({
       "The preview screen shows how OpenRefine has understood the data. Check it carefully; choices here save work later:",
       {table:[["Option","What to check"],["Character encoding","Accented letters look right (see the next part)"],["Columns are separated by","Comma, tab or another character, matching the data"],["Parse next … line(s) as column headers","Usually 1"],["Trim leading & trailing whitespace from strings","Checked by default for CSV and pasted text: it removes spaces at the ends of every cell as the data is read. Uncheck it if you want to see and count the spaces first"],["Attempt to parse cell text into numbers","Off: everything stays text, the safest start"]]},
       "Give the project a meaningful name, then click **Create project »**. The data appears in a grid. The numbers in the first column show the original row order, even after you sort.",
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Open this lesson on the computer, so you can copy from it there. Copy these seven lines exactly, including the space after `Kerrow` in the fourth line. (This sign-up list is invented.)",
       {ex:"name,town,hours\nMei Tanaka,Port Ellis,4\nSione Fifita,port ellis,3\nHana Kim,Kerrow ,2\nPriya Nair,Pt. Ellis,5\nTomás Reyes,Kerrow,1\nAna Silva,PORT ELLIS,n/a", label:"Practice data: sign-ups", mono:true},
       {ol:[
@@ -515,7 +511,7 @@ ICA.addUnit({
       {table:[["Should be","Shows as"],["café","cafÃ©"],["São Tomé","SÃ£o TomÃ©"],["Müller","MÃ¼ller"]]},
       "Don’t fix mojibake with find and replace, one letter at a time. Go back to the file and **import it again, telling the app it is UTF-8**. In OpenRefine, use the Character encoding box on the preview screen. In Excel on a computer, use **Data → From Text/CSV** and set **File Origin** to **65001: Unicode (UTF-8)**. In LibreOffice Calc, use the **Character set** list in the import window ({{csv-files}}). The bytes were never damaged. Only the reading was wrong.",
       "The opposite mistake shows a different sign: a diamond with a question mark, as in `caf�`. Then the file really is in another encoding, such as Windows-1252, and you choose that encoding on import instead.",
-      {h:"Your turn 3 · works anywhere · about 5 minutes"},
+      {h:"Your turn 3"},
       "A list arrives with these three names: `JosÃ©`, `FranÃ§ois` and `MÃ¼ller`. On paper or in your notes app, write what each name should be. Use the table above: `Ã©` is é, `Ã¼` is ü, and `Ã§` is ç. Then write one sentence: what should you do with the file? The answer is in the next part, after two Try questions."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -549,13 +545,13 @@ ICA.addUnit({
       {t:"Remove the accents so everything is plain A–Z", why:"That changes people’s names. Accents are part of the correct spelling, and UTF-8 can store them."}]},
    ],
    apply:{intro:"Installing OpenRefine needs a computer. If you can’t install it (on a phone, a locked work computer or a shared device), do the **Phone only?** steps in this lesson instead, and read these steps for later.", tasks:[
-     {t:"Install and start OpenRefine (needs a computer, about 20 minutes)", how:{
+     {t:"Install and start OpenRefine (needs a computer)", how:{
        win:["Follow Your turn 1 in this lesson. It is written for Windows 10 and Windows 11."],
        mac:["Go to **openrefine.org/download** and download the Mac version (a .dmg file; Java is included).","Open the .dmg and drag **OpenRefine** into **Applications**.","Open OpenRefine from Applications. The first time, macOS may ask whether you want to open an app downloaded from the internet. Click **Open**. If it says instead that the app can’t be opened or verified, go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.","Wait for the browser to open. If it doesn’t, go to `http://127.0.0.1:3333/`.","To quit, close the tab and quit OpenRefine from the Dock."],
        chromeos:["These steps are for a Chromebook. On another Linux computer, skip step 1 and use your own terminal.","Turn on Linux: **Settings → About ChromeOS → Developers → Linux development environment → Set up**. (On some versions it’s under **Settings → Advanced → Developers**.)","Open the **Terminal** app. Install Java: type `sudo apt update`, press Enter, then type `sudo apt install default-jre` and press Enter. (`sudo` runs a command with administrator rights inside Linux; only use it for commands you understand.)","Download the **Linux** version from **openrefine.org/download**. Use the Files app to move the .tar.gz file from Downloads into **Linux files**.","In Terminal, extract and start it, changing 3.10.0 to the version you downloaded: `tar xzf openrefine-linux-3.10.0.tar.gz`, then `cd openrefine-3.10.0`, then `./refine`.","In Chrome, go to `http://localhost:3333`. ChromeOS usually passes this address on to Linux by itself.","To quit, press [[kbd:Ctrl]] + [[kbd:C]] in the Terminal."],
        phone:["iPhone and Android: there is no OpenRefine app, and the desktop program won’t run on a phone or tablet.","Do the **Phone only?** steps in Your turn 1 and Your turn 2 of this lesson: they make the spreadsheet version of the practice data.","Some libraries and schools have computers you can use. Ask whether you can install a program there, or whether OpenRefine is already installed."]
      }},
-     {t:"Make a project from a real file (needs a computer, about 10 minutes)", how:["Pick a CSV or spreadsheet file you have, or download one from an open data site.","In OpenRefine, choose **Create project → This Computer**, choose the file, and click **Next »**.","On the preview screen, check that accented letters look right. If they don’t, change **Character encoding** and watch the preview change.","Create the project and note how many rows it has.","**Phone only?** Open the file in the Google Sheets or Excel app instead, and check its accented letters by eye."], write:"Which encoding did the file need, and how many rows does it have?"}
+     {t:"Make a project from a real file (needs a computer)", how:["Pick a CSV or spreadsheet file you have, or download one from an open data site.","In OpenRefine, choose **Create project → This Computer**, choose the file, and click **Next »**.","On the preview screen, check that accented letters look right. If they don’t, change **Character encoding** and watch the preview change.","Create the project and note how many rows it has.","**Phone only?** Open the file in the Google Sheets or Excel app instead, and check its accented letters by eye."], write:"Which encoding did the file need, and how many rows does it have?"}
    ], proof:"OpenRefine running on a computer with your Sign-ups practice project (or, on a phone, the Sign-ups sheet), and the three repaired names from Your turn 3."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Creating a new OpenRefine project”", note:"The lesson’s setup page has install notes for each system; it was written before the Windows installer existed."}]
   },
@@ -575,8 +571,8 @@ ICA.addUnit({
       "Click the small arrow at the top of a column and choose **Facet → Text facet**. A box appears in the left panel listing **every distinct value in the column with its count**. It is the same list you made with UNIQUE in Lesson 1, for any column, in seconds. Unlike Excel’s UNIQUE, it compares exactly: capitals and hidden spaces both count.",
       "Sort the facet **by name** to see spelling variants side by side, or **by count** to find rare values, which are often typos. Point at a value to:",
       {list:["**include** it: show only the rows with that value (click more values to include several);","**exclude** it: hide those rows;","**edit** it: retype the value, and OpenRefine changes every cell with that value at once."]},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The three Your turn tasks **need a computer** with OpenRefine, and each has a **Phone only?** version in your Sign-ups sheet.",
-      {h:"Your turn 1 · needs a computer · about 8 minutes"},
+      "The three Your turn tasks **need a computer** with OpenRefine, and each has a **Phone only?** version in your Sign-ups sheet.",
+      {h:"Your turn 1 · needs a computer"},
       "Open your **Sign-ups practice** project from the last lesson. On the **town** column, choose **Facet → Text facet**. Expected: **6 choices**, each with a count of **1**: Port Ellis, port ellis, Kerrow␣, Pt. Ellis, Kerrow and PORT ELLIS. (The facet shows `Kerrow` twice: one of them has the hidden space.) Click **Pt. Ellis** once. Expected: the grid shows **1 matching row**, Priya Nair’s. Click **reset** at the top of the facet box to see all 6 again.",
       "**Phone only?** In your Sign-ups sheet, type `=UNIQUE(B2:B7)` in E1. In F1 type `=COUNTIF($B$2:$B$7, E1)` and copy it down next to every value UNIQUE listed. The `$` signs keep the range fixed while the formula is copied. Expected in **Google Sheets**: 6 values. The three Port Ellis spellings each show **3**, because COUNTIF ignores capitals; the other three show **1**. In **Excel**: 4 values (Port Ellis 3, Kerrow␣ 1, Pt. Ellis 1, Kerrow 1). A spreadsheet can imitate a facet, but less exactly."
     ]},
@@ -590,14 +586,14 @@ ICA.addUnit({
       {list:["**Trim leading and trailing whitespace**, and **Collapse consecutive whitespace** (it turns runs of spaces into one). Together they do what TRIM does in a spreadsheet.","**To titlecase**, **To uppercase** and **To lowercase**. Title case is OpenRefine’s name for what PROPER does.","**To number**, **To date** and **To text**: they change the type of each value. Numbers turn green and line up on the right.","**To null**: makes the selected cells empty. **Null** means no value at all. It is useful with a facet that selects every `n/a`."]},
       "After each transform, a yellow message at the top says how many cells changed. Read it every time: it is your first check.",
       "OpenRefine’s trim also removes non-breaking spaces. In version 3.10 it uses a wider definition of whitespace than Excel’s TRIM, so the web-page spaces from Lesson 2 are caught.",
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "On **town**, choose **Edit cells → Common transforms → Trim leading and trailing whitespace**. Expected message: the transform changed **1** cell (the Kerrow with a space).",
         "On **town**, choose **Edit cells → Common transforms → To titlecase**. Expected: **2** cells changed (port ellis and PORT ELLIS).",
         "Look at the town facet. It updates by itself. Expected: **3 choices**: Port Ellis 3, Kerrow 2, Pt. Ellis 1."
       ]},
       "**Phone only?** In your Sign-ups sheet, type `=PROPER(TRIM(B2))` in D2 and copy it down to D7. In H1 type `=UNIQUE(D2:D7)`. Expected: **3 values**: Port Ellis, Kerrow and Pt. Ellis.",
-      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "On **hours**, choose **Edit cells → Common transforms → To number**. Expected: **5** cells changed, and the numbers turn green. Then choose **Facet → Numeric facet** on **hours**. Expected: the facet shows **Numeric 5** and **Non-numeric 1**. Check only **Non-numeric**: the one row left is Ana Silva, with `n/a`.",
       "**Phone only?** In your Sign-ups sheet, type `=COUNT(C2:C7)` in an empty cell. COUNT counts only cells that hold numbers. Expected: **5**. Then `=COUNTA(C2:C7)`, which counts every filled cell. Expected: **6**. The difference, 1, is the `n/a`."
     ]},
@@ -632,8 +628,8 @@ ICA.addUnit({
     {id:"t3u3-l3-x7", after:3, type:"explain", q:"Explain to a friend why forgetting an active facet in OpenRefine can leave rows out of an exported file, and how to avoid it.", model:"A facet doesn’t only change the view. Transforms and most exports apply only to the rows currently matching it. Say you selected the 67 rows from one town to fix them and then exported. The file would hold 67 rows instead of all 180, and OpenRefine gives no warning. Before you export or transform, check the “matching rows” count at the top of the grid. When you’ve finished with a facet, click **Remove all** in the Facet / Filter panel.", points:["Says facets and filters limit which rows operations and exports touch", "Gives an example of an export missing rows", "Notes that there is no warning", "Says to check the matching-rows count and remove facets before exporting"]},
    ],
    apply:{intro:"Explore a real dataset, or your Sign-ups practice project. On a phone, use the spreadsheet versions from the Your turn tasks.", tasks:[
-     {t:"Look at three columns with facets (needs a computer, about 15 minutes)", how:["Open a text facet on two text columns. For each, note how many choices it shows and any that look like the same thing written differently.","Open a numeric facet on a number column. Note how many cells are non-numeric or blank.","Remove all facets and check that the count above the grid shows every row again.","**Phone only?** Use `=UNIQUE(` and `=COUNTIF(` on two text columns, and `=COUNT(` and `=COUNTA(` on a number column, as in the Your turn tasks."], write:"What did each facet show? Which problems will you fix first?"},
-     {t:"Fix one problem with a Common transform (needs a computer, about 5 minutes)", how:["Choose one problem from the first task that a Common transform can fix, such as spaces or capitals.","Run the transform and write down the number of cells it changed.","Look at the facet again to check the result.","**Phone only?** Do the same fix in a helper column with TRIM, PROPER or LOWER, and check it with UNIQUE."], write:"Which transform, how many cells changed, and what the facet showed after"}
+     {t:"Look at three columns with facets (needs a computer)", how:["Open a text facet on two text columns. For each, note how many choices it shows and any that look like the same thing written differently.","Open a numeric facet on a number column. Note how many cells are non-numeric or blank.","Remove all facets and check that the count above the grid shows every row again.","**Phone only?** Use `=UNIQUE(` and `=COUNTIF(` on two text columns, and `=COUNT(` and `=COUNTA(` on a number column, as in the Your turn tasks."], write:"What did each facet show? Which problems will you fix first?"},
+     {t:"Fix one problem with a Common transform (needs a computer)", how:["Choose one problem from the first task that a Common transform can fix, such as spaces or capitals.","Run the transform and write down the number of cells it changed.","Look at the facet again to check the result.","**Phone only?** Do the same fix in a helper column with TRIM, PROPER or LOWER, and check it with UNIQUE."], write:"Which transform, how many cells changed, and what the facet showed after"}
    ], proof:"Notes on what the facets (or UNIQUE and COUNTIF) showed in three columns, and one fix with its “cells changed” count."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” (“Using Facets”, “Other types of Facets”), then “Filtering and Sorting with OpenRefine” and “Examining Numbers in OpenRefine”"}]
   },
@@ -651,7 +647,7 @@ ICA.addUnit({
    learn:[
     {h:"Clustering suggests; you decide", body:[
       {lead:"In OpenRefine, [[clustering-text|clustering]] means finding groups of different values that might be different ways of writing the same thing. It is the fastest way to tidy up hundreds of spelling variants."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. Your turn 1 and 2 **work anywhere**, on paper. Your turn 3 **needs a computer**, and has a **Phone only?** version.",
+      "Your turn 3 **needs a computer**, and has a **Phone only?** version.",
       {h:"The Cluster window"},
       "Start it with the **Cluster** button in a text facet, or from a column’s **Edit cells → Cluster and edit…**. A window opens. At the top you choose a **Method** and a **Keying function**. Below is a table of suggested groups, called clusters:",
       {table:[["Column","What it shows"],["Cluster size","How many different values are in the group"],["Values in cluster","Each variant, and how many rows have it"],["Merge?","A checkbox: you decide"],["New cell value","The value all the variants will become; you can retype it"]]},
@@ -663,7 +659,7 @@ ICA.addUnit({
       "The first method, **key collision** with the **fingerprint** keying function, turns each value into a simplified **key**. Values whose keys are the same (they “collide”) form a cluster. OpenRefine’s technical notes list the steps in this order:",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t3u3a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text class="s" x="90" y="18" text-anchor="middle">Value 1</text><text class="s" x="250" y="18" text-anchor="middle">Value 2</text><rect class="d-lup" x="10" y="26" width="160" height="32" rx="6" stroke-width="2"/><text x="90" y="47" text-anchor="middle">␣Okafor, Amara</text><rect class="d-lup" x="180" y="26" width="150" height="32" rx="6" stroke-width="2"/><text x="255" y="47" text-anchor="middle">AMARA  OKAFOR</text><text class="s" x="170" y="80" text-anchor="middle">1. trim spaces at the ends</text><text class="s" x="170" y="98" text-anchor="middle">2. lowercase</text><rect class="d-panel" x="10" y="106" width="160" height="30" rx="6"/><text x="90" y="126" text-anchor="middle">okafor, amara</text><rect class="d-panel" x="180" y="106" width="150" height="30" rx="6"/><text x="255" y="126" text-anchor="middle">amara  okafor</text><text class="s" x="170" y="158" text-anchor="middle">3. remove punctuation</text><text class="s" x="170" y="176" text-anchor="middle">4. accents to plain letters</text><rect class="d-panel" x="10" y="184" width="160" height="30" rx="6"/><text x="90" y="204" text-anchor="middle">okafor amara</text><rect class="d-panel" x="180" y="184" width="150" height="30" rx="6"/><text x="255" y="204" text-anchor="middle">amara  okafor</text><text class="s" x="170" y="236" text-anchor="middle">5. split into words</text><text class="s" x="170" y="254" text-anchor="middle">6. sort, drop repeats, join</text><rect class="d-sage" x="10" y="262" width="160" height="32" rx="6" stroke-width="2"/><text x="90" y="283" text-anchor="middle">amara okafor</text><rect class="d-sage" x="180" y="262" width="150" height="32" rx="6" stroke-width="2"/><text x="255" y="283" text-anchor="middle">amara okafor</text><path class="d-ink" d="M90 294V326" stroke-width="2" marker-end="url(#t3u3a4)"/><path class="d-ink" d="M255 294V326" stroke-width="2" marker-end="url(#t3u3a4)"/><rect class="d-gold" x="60" y="330" width="220" height="56" rx="8" stroke-width="2"/><text x="170" y="354" text-anchor="middle">Same key: one cluster</text><text class="s" x="170" y="374" text-anchor="middle">you choose the value to keep</text></svg>', alt:"Two values, space Okafor comma Amara, and AMARA OKAFOR with a double space, go through six steps. The steps are: trim, lowercase, remove punctuation, turn accents into plain letters, split into words, then sort and join. Both become the key amara okafor, so they form one cluster. The user chooses which value to keep.", cap:"Two values, one key. Because the words are sorted, word order and commas stop mattering."},
       "Step 6 also drops a word that appears twice, so `Kerrow Kerrow North` gets the key `kerrow north`. And because the words are sorted, `Okafor, Amara`, `amara okafor` and `AMARA  OKAFOR` all get the key `amara okafor`. `Müller` and `Muller` both become `muller`. The manual calls fingerprint the method “least likely to produce false positives”, which means least likely to group values that are really different. That is why it comes first.",
-      {h:"Your turn 1 · works anywhere · about 6 minutes"},
+      {h:"Your turn 1"},
       "On paper, follow the six steps and write the fingerprint key of each value: (a) `Ellis, Port` (b) `PORT ELLIS` (c) `Port-Ellis` (d) `Port Elis`. Which of them form a cluster? The answers are at the start of the next part."
     ]},
     {h:"What fingerprint misses, and looser keys", body:[
@@ -682,12 +678,12 @@ ICA.addUnit({
       "Look at the second line. Swapping two neighboring letters counts as **two** replacements in Levenshtein distance. And look at the third: `Ana Silva` and `Ana Silvia` are one edit apart, but they could easily be two different people. A small distance doesn’t mean the same meaning.",
       "OpenRefine starts with Radius 1.0 and **Block chars** 6. To save time, it only compares values that share a run of 6 characters. So a value shorter than that is never compared at all: `Kerow` (5 letters) is never compared with `Kerrow`. The manual suggests a block value of at least 3; smaller values make clustering much slower. A larger radius finds more clusters, and more wrong ones.",
       "One more distance, **PPM**, judges how alike two values are in a different way. The manual calls it very loose, best used as a “last resort”.",
-      {h:"Your turn 2 · works anywhere · about 5 minutes"},
+      {h:"Your turn 2"},
       "Work out the Levenshtein distance of each pair: (a) `hana kim` and `hana kin` (b) `mei` and `may` (c) `lucia` and `lucía`. The answers are at the start of the next part."
     ]},
     {h:"A cluster round in OpenRefine", body:[
       "**Answers to Your turn 2:** (a) **1**: replace m with n. (b) **2**: replace e with a, and i with y. (c) **1**: replace i with í. To the computer, an accented letter is a different letter.",
-      {h:"Your turn 3 · needs a computer · about 15 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Copy these ten lines. They are a header and nine towns from a messy form. (`Ellis Port` has no comma here: in pasted data, a comma would start a new column.)",
       {ex:"town\nPort Ellis\nport ellis\nEllis Port\nPort Elis\nPort-Ellis\nKerrow\nKerow\nKERROW\nKerrow North", label:"Practice data: towns to cluster", mono:true},
       {ol:[
@@ -732,7 +728,7 @@ ICA.addUnit({
     {id:"t3u3-l4-x8", after:5, type:"explain", q:"OpenRefine’s fingerprint method puts `Lin Mei` and `Mei Lin` in one cluster, and nearest-neighbor suggests merging `Ana Silva` with `Ana Silvia`. Explain why you shouldn’t simply check Merge on every suggestion.", model:"Clustering compares characters, not meanings. The fingerprint key ignores word order, so `Lin Mei` and `Mei Lin` collide: they might be one person written family-name-first and given-name-first, or two different people. `Ana Silva` and `Ana Silvia` are one edit apart but could easily be two people. Each cluster is only a suggestion. Before merging I’d check other evidence, such as email or date of birth, and keep values apart if I’m unsure.", points:["Says clustering works on characters, not meaning", "Explains why each example might be two different people", "Says every merge needs a human decision", "Suggests checking other evidence, or keeping values separate when unsure"]},
    ],
    apply:{intro:"Use a real column with many spelling variants, or the towns from Your turn 3.", tasks:[
-     {t:"Cluster a real column from strict to loose (needs a computer, about 20 minutes)", how:["Make a project from a file with a messy text column, such as cities, schools or job titles. Trim the column first with Common transforms.","Open a text facet and write down how many choices it shows.","Click **Cluster**. Work through fingerprint, then ngram-fingerprint with sizes 2 and 1, then nearest neighbor with levenshtein. Merge only what you are sure about.","Write down the number of choices in the text facet at the end, and one cluster you chose **not** to merge, with your reason.","**Phone only?** Do it with a helper column of `=LOWER(TRIM(A2))` and `=UNIQUE(`, then group the rest by hand with fingerprint keys on paper."], write:"Choices before and after, and one cluster you didn’t merge (and why)"}
+     {t:"Cluster a real column from strict to loose (needs a computer)", how:["Make a project from a file with a messy text column, such as cities, schools or job titles. Trim the column first with Common transforms.","Open a text facet and write down how many choices it shows.","Click **Cluster**. Work through fingerprint, then ngram-fingerprint with sizes 2 and 1, then nearest neighbor with levenshtein. Merge only what you are sure about.","Write down the number of choices in the text facet at the end, and one cluster you chose **not** to merge, with your reason.","**Phone only?** Do it with a helper column of `=LOWER(TRIM(A2))` and `=UNIQUE(`, then group the rest by hand with fingerprint keys on paper."], write:"Choices before and after, and one cluster you didn’t merge (and why)"}
    ], proof:"A column with fewer, cleaner values, a note of the methods you used, and at least one merge you refused with a reason."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Using clustering to detect possible typing errors”"}]
   },
@@ -749,11 +745,11 @@ ICA.addUnit({
    learn:[
     {h:"Transform: one rule for a whole column", body:[
       {lead:"When a fix isn’t a merge and isn’t in Common transforms, you write a short rule of your own. OpenRefine runs it on every cell of the column."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The four Your turn tasks **need a computer** with OpenRefine. Each has a **Phone only?** version with a spreadsheet formula that does the same job.",
+      "The four Your turn tasks **need a computer** with OpenRefine. Each has a **Phone only?** version with a spreadsheet formula that does the same job.",
       "Choose a column’s **Edit cells → Transform…**. A window opens with a box for an **expression**: a short piece of code that works out a value. Below the box, a **preview** shows each row’s current value and what your expression would turn it into. Nothing changes until you click **OK**.",
       "The language is [[grel|GREL]], the General Refine Expression Language. In an expression, the word `value` means “what’s in this cell now”. The expression runs once for each cell, with `value` set to that cell’s contents.",
       "Below the box, **On error** is set to **keep original**. If the expression fails on a cell, for example because the cell holds a number and the expression expects text, that cell stays as it was. Keep that setting while you learn.",
-      {h:"Your practice project · needs a computer · about 5 minutes"},
+      {h:"Your practice project · needs a computer"},
       "On the computer, copy these four lines from this lesson. The first town has a space before it:",
       {ex:"town,phone,hours\n port ellis,(04) 5550-1932,4\nPt. Ellis,04 5550 2210,n/a\nKERROW,0455503381,2", label:"Practice data: GREL", mono:true},
       "Make a new project from the clipboard, as before, with “Trim leading & trailing whitespace” **unchecked**. Leave “Attempt to parse cell text into numbers” **unchecked** too, or the phone numbers would become numbers and lose their first 0. Name it `GREL practice`. Expected: **3 rows** and three columns.",
@@ -764,7 +760,7 @@ ICA.addUnit({
       {code:['trim(value)','value.trim()','','toTitlecase(trim(value))','value.trim().toTitlecase()'].join("\n"), lang:"txt", label:"GREL: full form and dot form", cap:"The dot form reads from left to right: take the value, trim it, then put it in title case. For `␣␣PORT ELLIS`, both forms give `Port Ellis`."},
       "Most people use the **dot form**. Each `.function()` works on the result of everything before it, so you can **chain** several steps, one after another. Compare this with a spreadsheet, where you read from the inside out: `=PROPER(TRIM(A2))` does the same as `value.trim().toTitlecase()`.",
       "Two more rules: text you type goes in double quotes, such as `\"Port \"`. And GREL joins text with `+`, not with `&` as spreadsheets do: `value + \" (checked)\"` adds the words “ (checked)” to the end.",
-      {h:"Your turn 1 · needs a computer · about 8 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       "In **GREL practice**, on **town**, choose **Edit cells → Transform…**. Type `value.trim().toTitlecase()` and look at the preview before you click OK. Expected: `␣port ellis` → **Port Ellis**, `Pt. Ellis` → **Pt. Ellis** (no change), `KERROW` → **Kerrow**. Click **OK** and read the yellow message.",
       "**Phone only?** Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. In A1:A4 type `town`, then one space followed by `port ellis`, then `Pt. Ellis` and `KERROW`. Tap **Enter** after each; the cell below is selected for you.",
       "Tap B2, type `=PROPER(TRIM(A2))` and tap **Enter**. Tap B2 again and tap **Copy down ↓** twice. Expected in B2:B4: **Port Ellis**, **Pt. Ellis**, **Kerrow**, the same as the GREL preview. Then write the GREL version on paper: `value.trim().toTitlecase()`. Use your browser’s **Back** button to return here.",
@@ -774,7 +770,7 @@ ICA.addUnit({
       "`replace` changes one piece of text into another, wherever it appears in the cell. It takes two inputs in its parentheses: what to find, and what to put instead.",
       {code:['value.replace("Pt. ", "Port ")','  "Pt. Ellis"   →  "Port Ellis"','  "Kerrow"      →  "Kerrow"   (nothing to replace)'].join("\n"), lang:"txt", label:"Replacing a short form", cap:"The text to find includes the period and the space after it. That makes it more exact, so it won’t change a `Pt` inside another word."},
       "This is the GREL version of SUBSTITUTE. The same care applies as in Lesson 3: make the text you look for as exact as you can, and check the preview for values you didn’t mean to change.",
-      {h:"Your turn 2 · needs a computer · about 5 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "On **town**, choose **Transform…** and type `value.replace(\"Pt. \", \"Port \")`. Expected in the preview: only `Pt. Ellis` changes, to **Port Ellis**. Click **OK**. The town column now holds Port Ellis, Port Ellis and Kerrow.",
       "**Phone only?** In your Sign-ups sheet, type `=SUBSTITUTE(B5, \"Pt. \", \"Port \")` in an empty cell (B5 holds `Pt. Ellis`). Expected: **Port Ellis**."
     ]},
@@ -787,7 +783,7 @@ ICA.addUnit({
         "`null` means **no value at all**: an empty cell. It is different from `\"\"` (empty text) and from 0.",
         "So: if the cell holds exactly `n/a`, the result is null; otherwise the result is the value, unchanged."
       ]},
-      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "On **hours**, choose **Transform…** and type `if(value == \"n/a\", null, value)`. Expected in the preview: **4** stays 4, **n/a** becomes empty, **2** stays 2. Click **OK**. Then choose **Edit cells → Common transforms → To number**. Expected: **2** cells changed, and no cell is left as text.",
       "**Phone only?** In your Sign-ups sheet, type `=IF(C7=\"n/a\", \"\", C7)` in an empty cell (C7 holds Ana Silva’s `n/a`). Expected: an **empty-looking** cell. Change C7 to C2 in the formula. Expected: **4**."
     ]},
@@ -798,7 +794,7 @@ ICA.addUnit({
       "The second recipe uses a [[regular-expression|regular expression]]: a pattern that describes a kind of text, written between two slashes.",
       {code:['value.replace(/[^0-9]/, "")','  "(04) 5550-1932"   →  "0455501932"'].join("\n"), lang:"txt", label:"Keep only the digits"},
       {list:["`/…/`: the slashes mean “this is a pattern, not plain text”.","`[0-9]` means “any one digit”. Square brackets hold a set of characters, and `0-9` is the range 0 to 9.","`^` at the start of the set means **not**: `[^0-9]` is “any one character that is **not** a digit”.","`\"\"` replaces each of those characters with nothing. Only the digits remain."]},
-      {h:"Your turn 4 · needs a computer · about 5 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       "On **phone**, choose **Transform…** and type `value.replace(/[^0-9]/, \"\")`. Expected in the preview: **0455501932**, **0455502210** and **0455503381**. The third phone number had no other characters, so it doesn’t change. Click **OK**.",
       "**Phone only?** On paper, write what the expression gives for `+81 (90) 1234-5678`. Expected: **819012345678**."
     ]},
@@ -836,7 +832,7 @@ ICA.addUnit({
     {id:"t3u3-l9-x3", after:4, type:"number", q:"What does `value.replace(/[^0-9]/, \"\")` give for `Tel. 090 1234 5678`? Type the number of characters in the result.", answer:11, tol:0, unit:"characters", why:"Every character that isn’t a digit is removed: the letters, the period and the spaces. What remains is 09012345678: 3 + 4 + 4 = 11 digits.", wrongs:[{v:13, tol:0, why:"That keeps the two spaces between the groups. Spaces aren’t digits, so `[^0-9]` removes them too."},{v:18, tol:0, why:"That is the length of the whole text. The pattern removes every character that isn’t a digit."},{v:10, tol:0, why:"Count again: 090 has 3 digits, then 1234 and 5678 have 4 each. That makes 11."}]}
    ],
    apply:{intro:"Use your GREL practice project, or a real column that needs a rule.", tasks:[
-     {t:"Write one rule of your own (needs a computer, about 15 minutes)", how:["Pick one problem in a real column that Common transforms can’t fix: a short form to replace, a code to turn into a blank, or extra characters to remove.","Write the expression in **Transform…**, starting with `value` and adding one function at a time. Check the preview after each change.","Click **OK**, read the yellow message, and look at the column with a text facet.","**Phone only?** Write the matching spreadsheet formula (SUBSTITUTE, IF, TRIM, UPPER or LOWER) in a helper column instead, and check it with UNIQUE."], write:"Your expression (or formula), and what it changed"}
+     {t:"Write one rule of your own (needs a computer)", how:["Pick one problem in a real column that Common transforms can’t fix: a short form to replace, a code to turn into a blank, or extra characters to remove.","Write the expression in **Transform…**, starting with `value` and adding one function at a time. Check the preview after each change.","Click **OK**, read the yellow message, and look at the column with a text facet.","**Phone only?** Write the matching spreadsheet formula (SUBSTITUTE, IF, TRIM, UPPER or LOWER) in a helper column instead, and check it with UNIQUE."], write:"Your expression (or formula), and what it changed"}
    ], proof:"A GREL practice project where town, hours and phone are clean, or the same three fixes made with spreadsheet formulas on a phone."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Transforming data”"}]
   },
@@ -855,7 +851,7 @@ ICA.addUnit({
       {lead:"Before removing anything, write down one sentence: **one row = one what?** A person, a shift, a payment? The answer decides what a duplicate is."},
       "There are three situations, and only two of them are problems:",
       {table:[["Situation","Example","What to do"],["Exact duplicate rows","The same sign-up imported twice: every cell the same","Remove the extra copies"],["Duplicate records","Fatima signed up on paper and online: same person, slightly different details","Merge carefully, keeping the best details"],["Real repeats","Fatima volunteered on three different days: three real shifts","Keep them all"]]},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The three Your turn tasks **work on a phone**. One short part about OpenRefine needs a computer and is optional.",
+      "One short part about OpenRefine needs a computer and is optional.",
       "A [[duplicate-record]] is two or more rows that describe the same real thing. To find them, you need a **key**: the column or columns that should be different on every row. For a list of people, that might be an email address or a member number. For shifts, it is the person **plus** the date and the shift. If the table has an [[primary-key-sheet|ID column]] that is unique for every row, use it (Unit 2 of this track explains why every table should have one)."
     ]},
     {h:"Flag first: COUNTIF", body:[
@@ -867,7 +863,7 @@ ICA.addUnit({
         "`>1` asks “is that more than 1?”. The answer is TRUE for a value that appears more than once, and FALSE for a value that appears only once."
       ]},
       "COUNTIF ignores capitals but not spaces. So `ana@example.org` and `Ana@Example.org` count as the same, but `ana@example.org␣` with a hidden space doesn’t. Trim the key column first (Lesson 2).",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "In the Google Sheets or Excel app, make a new sheet. Type `email` in A1, then these eight addresses in A2 to A9:",
       {ex:"A2  ana@example.org\nA3  kenji@example.org\nA4  Ana@Example.org\nA5  mei@example.org\nA6  kenji@example.org\nA7  sione@example.org\nA8  mei@example.org\nA9  priya@example.org", label:"Practice data: emails", mono:true},
       "In B1 type `repeat?`. In B2 type `=COUNTIF($A$2:$A$9, A2)>1` and copy it down to B9. Expected: **TRUE** in rows 2 to 6 and row 8, and **FALSE** in rows 7 and 9 (sione and priya). Six rows are flagged, holding **3** different addresses."
@@ -878,7 +874,7 @@ ICA.addUnit({
       "These commands **keep the first row** of each group and delete the rest (Microsoft’s help says so for Excel). So sort first, to put the row you want to keep at the top of each group, such as the newest sign-up.",
       "Before you delete, copy the flagged rows to a separate sheet named **Removed**. If someone asks next month why a person disappeared, you can show them.",
       "Then check the count. Rows removed = flagged rows − different keys among them. With 6 flagged rows holding 3 addresses, 6 − 3 = 3 rows should go. Compare that with the number the app reports.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Remove the duplicates from your email sheet, keeping the first copy of each address. **On a phone:** delete the later copies by hand, working from the bottom up so the row numbers don’t shift: row 8 (mei), then row 6 (kenji), then row 4 (Ana@Example.org). To delete a row, tap its number at the left edge, then choose **Delete row** (or **Delete**). For a long list, sort by the key first so each repeat is next to its first copy. **On a computer:** select A1 to A9 and use the command from the table, telling it the data has a header row.",
       "Expected: **5 rows** of addresses remain (ana, kenji, mei, sione and priya), and **3** were removed. On a computer, the app’s message says the same numbers. Every TRUE in column B turns to FALSE, because no address repeats any more. If your app compares capitals exactly, it keeps `Ana@Example.org` and removes only 2. That is why you put the key in one case and trim it first."
     ]},
@@ -898,7 +894,7 @@ ICA.addUnit({
       {list:["**Too low**, and you get **false matches**: different things treated as one. If an official list has both `Ashby Vale` and `Ashby Dale`, a typed `Ashby Vail` scores 0.9 against the first and 0.8 against the second. With a threshold of 0.8, both pass.","**Too high**, and real matches are **missed**, so one person is still counted twice."]},
       "There is no perfect setting: only a setting plus a person who checks the borderline cases. For people, compare several fields as well as names. Two rows with similar names **and** the same email are very likely one person. Similar names with different birth years probably aren’t. Matching records about the same people across lists like this is called **record linkage**.",
       {key:"A similarity score finds candidates. Other evidence (email, date of birth, address) and a person decide."},
-      {h:"Your turn 3 · works anywhere · about 5 minutes"},
+      {h:"Your turn 3"},
       "On paper or with your phone’s calculator, work out the similarity of `hadad` and `haddad`. Count the letters that line up in order, then use the formula above. Round to two decimal places. Expected: **0.91**, because 5 letters line up (h, a, d, a, d) and 2 × 5 ÷ (5 + 6) = 10 ÷ 11. With a threshold of 0.8, this pair would be flagged for a person to check."
     ]}
    ],
@@ -923,7 +919,7 @@ ICA.addUnit({
     {id:"t3u3-l5-x10", after:4, type:"number", q:"Work out the similarity of `ellis` and `elis`, with the formula 2 × letters that line up ÷ total letters in both. Give the answer to two decimal places.", answer:0.89, tol:0.006, unit:"", why:"All 4 letters of `elis` line up in order with `ellis` (e, l, i, s). Total letters: 5 + 4 = 9. So 2 × 4 ÷ 9 = 8 ÷ 9 = 0.89.", wrongs:[{v:0.8, tol:0.006, why:"That is 4 ÷ 5: the letters that line up divided by the longer word only. The formula doubles the matching letters and divides by the letters of **both** words."},{v:0.44, tol:0.006, why:"That is 4 ÷ 9. Remember to multiply the letters that line up by 2."}]}
    ],
    apply:{intro:"Use a real list of people or records, or your email sheet from this lesson.", tasks:[
-     {t:"Find and remove duplicates safely (works on a phone, about 20 minutes)", app:{
+     {t:"Find and remove duplicates safely", app:{
        ms:["Write one sentence: one row = one what? Then choose the key column.","Trim the key in a helper column if needed. Next to it, type `=COUNTIF($A$2:$A$100, A2)>1` (change the range to yours) and copy it down.","Copy every row marked TRUE to a new sheet named **Removed**.","Sort so that the row you want to keep comes first in each group.","On a computer: select the data and choose **Data → Remove Duplicates**, check **My data has headers**, and choose only the key column. On a phone: delete the extra rows by hand.","Check: rows removed should equal flagged rows minus different keys."],
        google:["Write one sentence: one row = one what? Then choose the key column.","Trim the key in a helper column if needed. Next to it, type `=COUNTIF($A$2:$A$100, A2)>1` (change the range to yours) and copy it down.","Copy every row marked TRUE to a new sheet named **Removed**.","Sort so that the row you want to keep comes first in each group.","On a computer: select the data and choose **Data → Data cleanup → Remove duplicates**, check **Data has header row**, and choose only the key column. On a phone: delete the extra rows by hand.","Check: rows removed should equal flagged rows minus different keys."],
        libre:["Write one sentence: one row = one what? Then choose the key column.","Next to it, type `=COUNTIF($A$2:$A$100; A2)>1` (LibreOffice may show `;` between inputs) and copy it down.","Copy every row marked TRUE to a new sheet named **Removed**.","Sort so that the row you want to keep comes first in each group.","Choose **Data → Duplicates…**, compare by the key column, and choose to remove. If your version has no Duplicates… item, sort and delete the extra rows by hand.","Check: rows removed should equal flagged rows minus different keys."],
@@ -946,10 +942,10 @@ ICA.addUnit({
    learn:[
     {h:"Undo / Redo: every step is listed", body:[
       {lead:"Every change you make in OpenRefine is listed in the **Undo / Redo** tab, on the left of the screen, starting from step 0, “Create project”."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. Your turn 1 and 2 **need a computer**; Your turn 2 has a **Phone only?** version. Your turn 3 and 4 **work anywhere**, and they are the most important part.",
+      "Your turn 1 and 2 **need a computer**; Your turn 2 has a **Phone only?** version.",
       "Click any earlier step and the project goes back to how it was at that point. The later steps turn gray. Click a gray step and it comes back. Nothing is lost while you only look around.",
       {warn:"If you go back several steps and then make a **new** change, the gray steps are erased for good. OpenRefine asks you to confirm before it overwrites them."},
-      {h:"Your turn 1 · needs a computer · about 5 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       "Open your **Sign-ups practice** project and click the **Undo / Redo** tab. Expected: a numbered list that starts with **0. Create project** and includes your Trim, To titlecase and To number steps from Lesson 6. Click step **0**. Expected: the town column shows the original values again, with `port ellis` and `PORT ELLIS`. Now click the **last** step to bring everything back. Don’t make any change while you are on an earlier step.",
       "**Phone only?** Skip this task and read on. Your turn 3 and 4 work on any device."
     ]},
@@ -960,7 +956,7 @@ ICA.addUnit({
       "Here is one step as JSON, shortened. Each line is a label in quotes, a colon, then a value:",
       {code:['[','  {','    "op": "core/text-transform",','    "engineConfig": {"facets": [], "mode": "row-based"},','    "columnName": "town",','    "expression": "grel:value.trim()",','    "onError": "keep-original",','    "description": "Text transform on cells in column town using expression grel:value.trim()"','  }',']'].join("\n"), lang:"txt", label:"One extracted step (shortened)", cap:"`op` is the kind of operation, `columnName` the column, `expression` the exact GREL rule, `engineConfig` the facets that were active, and `onError` what to do when a cell fails. Real extracts include a few more lines."},
       "Two limits matter. The manual notes that **not every step can be extracted**: an edit to one single cell, for example, can’t be replayed. And a recipe repeats exactly what it was told: a merge from clustering replaces the specific values it saw, so next month’s new misspelling won’t be fixed. After you apply a recipe, look at the facets again.",
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "In **Sign-ups practice**, click **Undo / Redo → Extract…**. Check your Trim, To titlecase and To number steps, and copy the text on the right. Open a plain text editor (Notepad on Windows; on a Mac, TextEdit after choosing **Format → Make Plain Text**), paste, and save the file as `clean_steps.json`. Expected: the text starts with `[` and contains `\"op\": \"core/text-transform\"` once for each step you checked.",
       "**Phone only?** Write your spreadsheet recipe instead. In your notes app, write one line for each helper column of your Cleaning practice sheet, with its formula. Expected: three lines, for columns C, D and E: `=TRIM(A2)`, `=PROPER(C2)` and `=SUBSTITUTE(D2, \"Pt. Ellis\", \"Port Ellis\")`. Like the JSON, this list lets you repeat the cleaning on new data."
     ]},
@@ -975,7 +971,7 @@ ICA.addUnit({
       {ex:"File in:  volunteers_raw_2026-10.csv (180 rows)\nFile out: volunteers_clean_2026-10.csv (171 rows)\nTool:     OpenRefine 3.10.0; steps in clean_steps.json\n\n1. Trimmed spaces in all text columns (9 cells)\n2. Town: merged 6 spellings of Port Ellis\n   (fingerprint + 1-gram clusters, checked by hand)\n3. Kept Kerrow and Kerrow North separate:\n   different places (confirmed with the office)\n4. Hours: \"n/a\" (3 cells) set to blank = not recorded\n5. Age 214 (row 57) set to blank: impossible;\n   paper form not available\n6. Removed 9 duplicate rows, key = email,\n   kept most recent sign-up; removed rows\n   saved in volunteers_removed_2026-10.csv\nChecked: 3 towns (Port Ellis, Kerrow, Kerrow North);\nhours total 512 before and after step 4", label:"Example: a cleaning log (invented)", mono:true},
       "A good log has these parts: the file names and row counts in and out, and the tool and its version. It lists each step with the rule used and how many cells or rows it changed. It gives each judgment call with its reason, and it lists the checks you ran. Write it **as you go**. If you wait, you will forget the judgment calls, and they are the most important part.",
       "With the raw file, the log and (if you used OpenRefine) the JSON steps, anyone can check or repeat your cleaning, including you, months later. In a spreadsheet, version history ({{version-history}}) lets you go back to earlier states, but only a log says why the changes were made.",
-      {h:"Your turn 3 · works anywhere · about 12 minutes"},
+      {h:"Your turn 3"},
       "Write a cleaning log for the first sheet of your **Cleaning practice** spreadsheet (Lessons 2 and 3), in your notes app or in a new sheet. Include: what you started with, each step with its formula and how many cells it changed, and two checks. Use column B (spaces) and your UNIQUE results to get the numbers. A model log is at the start of the next part, after a Try question."
     ]},
     {h:"Check your work with numbers", body:[
@@ -985,7 +981,7 @@ ICA.addUnit({
       {h:"Before and after numbers"},
       "That last line is the most useful habit in this unit. Write down a few numbers **before** you clean, and compare them **after**:",
       {table:[["Check","What it should do"],["Row count","Stay the same, except for rows you removed on purpose (and logged)"],["Distinct values in a category column","Go down as spellings are merged, never to fewer than the real groups"],["SUM of a number column","Stay the same for spelling fixes; change only by the amounts you can explain"],["Blank cells","Go up only by the codes you turned into blanks"]]},
-      {h:"Your turn 4 · works anywhere · about 6 minutes"},
+      {h:"Your turn 4"},
       "A raw file has **180 rows** and an hours total of **512**. The cleaning removes **9 duplicate rows**, whose hours were 4, 3, 2, 5, 1, 2, 3, 4 and 2. Nothing else changes any hours. With your calculator: (a) how many rows should the clean file have? (b) what should its hours total be? The answers are in the next part."
     ]},
     {h:"Answers, and the whole unit in one line", body:[
@@ -1017,8 +1013,8 @@ ICA.addUnit({
     {id:"t3u3-l5-x8", after:5, type:"explain", q:"OpenRefine already records every step in its Undo / Redo history. Explain why you still need a cleaning log.", model:"The history records **what** was done, such as “removed 9 rows” or “mass edit of 16 cells”, but not **why**. The log records the reasons and judgment calls: why Kerrow North was kept separate, why age 214 became blank, which key defined a duplicate and which row was kept. It also lists files, row counts in and out, and the checks run. Some steps, like single-cell edits, can’t even be extracted from the history. Without the reasons, nobody can judge or properly repeat the work later.", points:["Says the history records what was done, not why", "Gives an example of a judgment call the log should explain", "Mentions other log contents: files, row counts or checks", "Explains that reasons let others (or you later) check and repeat the work"]},
    ],
    apply:{intro:"Make one real cleaning job repeatable and documented: your own data, or the Sign-ups list.", tasks:[
-     {t:"Save the recipe and the clean file (needs a computer, about 15 minutes)", how:["In OpenRefine: **Undo / Redo → Extract…**, check your cleaning steps, copy the JSON and save it in a plain text file named `clean_steps.json`.","Optional: create a second project from the original raw data, then **Apply…** that JSON and **Run operations**. Compare the result with your first project.","Remove all facets, check the row count, and choose **Export → Comma-separated value**.","**Phone only?** In your spreadsheet, keep the raw column, the helper columns and a final column of pasted values side by side. They are your recipe."]},
-     {t:"Write the cleaning log (works anywhere, about 20 minutes)", how:["Start with the file (or sheet) names and the row counts in and out.","List each step with its rule and how many cells or rows it changed.","Add each judgment call with its reason, such as what you kept separate and why.","Finish with your checks: rows, distinct values and at least one total, before and after."], write:"Your cleaning log"}
+     {t:"Save the recipe and the clean file (needs a computer)", how:["In OpenRefine: **Undo / Redo → Extract…**, check your cleaning steps, copy the JSON and save it in a plain text file named `clean_steps.json`.","Optional: create a second project from the original raw data, then **Apply…** that JSON and **Run operations**. Compare the result with your first project.","Remove all facets, check the row count, and choose **Export → Comma-separated value**.","**Phone only?** In your spreadsheet, keep the raw column, the helper columns and a final column of pasted values side by side. They are your recipe."]},
+     {t:"Write the cleaning log", how:["Start with the file (or sheet) names and the row counts in and out.","List each step with its rule and how many cells or rows it changed.","Add each judgment call with its reason, such as what you kept separate and why.","Finish with your checks: rows, distinct values and at least one total, before and after."], write:"Your cleaning log"}
    ], proof:"A clean file, and a cleaning log that someone else could follow, with numbers that check out (plus `clean_steps.json` if you used OpenRefine)."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Using undo and redo”, then “Using scripts” and “Exporting and Saving Data from OpenRefine”", note:"In OpenRefine 3.10 the Apply button is called “Run operations” rather than “Perform operations”."}]
   }

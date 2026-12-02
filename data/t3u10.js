@@ -35,8 +35,7 @@ ICA.addUnit({
       ]},
       "Everything else is a limit, and limits make data not open. That includes “personal use only”, “non-commercial use only”, “for schools only”, “no changes” and “ask us first”. Open means **anyone** may use the data for **any purpose**, including in a product they sell.",
       {key:"Open data: anyone may use, change and share it, for any purpose. The only conditions allowed are credit and keeping it open."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open your notes app. Here are four invented license lines. For each one, write **open** or **not open**, and one reason. The answers are at the start of the next part.",
       {ol:[
         "“Free to download. For personal use only.”",
@@ -62,9 +61,9 @@ ICA.addUnit({
       {ex:"Three versions of one invented bus schedule:\n\n1. A scanned PDF, “all rights reserved”. Free to view, but it fails the license test and the machine-readable test.\n2. A CSV file, “non-commercial use only”. It passes the technical tests, but the license limits the purpose: not open.\n3. A CSV file under CC BY 4.0, free to download. Open: anyone may use it, even in a paid app, if they credit the city.", label:"Worked example: three bus schedules"}
     ]},
     {h:"Machine readable, in practice", body:[
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "See what “machine readable” means in practice. Open the R scratchpad from Unit 8. Delete the note line in the box. Tap **Copy** on the first block below and paste it into the box. Then type the three lines under it yourself and tap **▶ Run**.",
-      {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
       {code:"bus <- read.csv(text = \"stop,minutes\nMarket,0\nLibrary,7\nHospital,15\nStation,26\")", lang:"r", label:"Copy this (a tiny CSV file of bus stops)"},
       {code:"nrow(bus)\nmax(bus$minutes)\nbus$stop[bus$minutes > 10]", lang:"r", label:"Type this"},
       {code:"[1] 4\n[1] 26\n[1] \"Hospital\" \"Station\" ", lang:"txt", label:"Output"},
@@ -79,7 +78,7 @@ ICA.addUnit({
         "**A fee for the data itself.** The Open Definition allows at most a reasonable cost of making a copy. A free download is the normal case today."
       ]},
       {ex:"Riverton bike counts (invented)\nLicense: CC BY 4.0                     fine\nFormat: CSV                            fine\nTerms: “do not share with others”      contradicts the license\nDownload: last 30 days only;\n  older data by paid request           fails the access test", label:"Worked example: reading a listing line by line", mono:true},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Here is an invented listing that is **not** open. In your notes app, find what is wrong, then rewrite the listing so that it passes all four tests. The answer is at the start of the next part, after a Try question.",
       {ex:"Lakeside library visits, 2020–2026\nFormat: photos of a printed table\nLicense: “free for non-commercial use”\nDownload: the whole file, free", label:"Your turn 3: fix this listing", mono:true}
     ]},
@@ -125,7 +124,7 @@ ICA.addUnit({
     {id:"t3u10-l1-x7", after:4, type:"explain", q:"One city posts its bus schedule as a scanned PDF marked “all rights reserved”. Another posts a CSV file for “non-commercial use only”. Explain why neither counts as open data, and what would make a schedule open.", model:"Under the Open Definition, data are open only if anyone may access, use, change and share them for any purpose. At most, there can be conditions such as credit or keeping it open. The scanned PDF fails twice. “All rights reserved” isn’t an open license, and a picture of a table isn’t machine readable. The CSV is machine readable, but “non-commercial only” limits the purpose, so it isn’t legally open. Publishing the whole schedule as a downloadable CSV under an open license such as CC BY 4.0 would make it open.", points:["States what the Open Definition requires (use, change and share for any purpose)", "Says the PDF is neither openly licensed nor machine readable", "Says the non-commercial condition stops the CSV being legally open", "Gives the fix: a machine-readable format under an open license"]}
    ],
    apply:{intro:"Check one real dataset against the four tests. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
-     {t:"Is this real dataset open? (works on a phone, about 20 minutes)", how:["Open World Bank Open Data (data.worldbank.org) and search for “population, total”. Open the indicator page.","Find the **license**. It is often near the bottom of the page or under “Details” or “License”. The World Bank says its data are under CC BY 4.0 unless the page says otherwise.","Find the **download** options. Note whether CSV is one of them.","Write your verdict: open or not open, with one reason for each of the four tests."], write:"License… Whole dataset?… Machine readable?… Open format?… Open or not, because…"}
+     {t:"Is this real dataset open?", how:["Open World Bank Open Data (data.worldbank.org) and search for “population, total”. Open the indicator page.","Find the **license**. It is often near the bottom of the page or under “Details” or “License”. The World Bank says its data are under CC BY 4.0 unless the page says otherwise.","Find the **download** options. Note whether CSV is one of them.","Write your verdict: open or not open, with one reason for each of the four tests."], write:"License… Whole dataset?… Machine readable?… Open format?… Open or not, because…"}
    ], proof:"A short note on one real dataset: its license, its formats and your verdict on each of the four tests."},
    read:[
     {book:"wlsf", where:"Background reading: Part III, Chapter 7 “Go Upstream to Find the Source”", note:"Written about news claims. The same habit of checking where something came from applies to datasets (Lesson 2)."}
@@ -156,8 +155,7 @@ ICA.addUnit({
     {h:"Official figures and modeled estimates", body:[
       "A **national statistics office** is the government body that makes a country’s official statistics. Examples are Statistics Canada, IBGE in Brazil and Statistics South Africa. The Codex entry {{open-data-sources|Finding open data}} lists more (in its Builder level), and the UN Statistics Division keeps links to the office of almost every country.",
       "International organizations mostly **collect** figures from countries and make them comparable. When a country’s own data are missing or don’t fit, some publish a **[[modeled-estimate|modeled estimate]]**: a figure worked out with a statistical model that combines several sources. The WHO says that many figures in its Global Health Observatory are its own estimates, which may differ from a country’s official numbers. That isn’t an error. It is a different method, and Lesson 3 shows how to choose between them.",
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In your notes app, write who would most likely have counted each of these. Use the five kinds of producer in the table. The answers are at the start of the next part.",
       {ol:[
         "The number of babies born in your country last year",
@@ -188,7 +186,7 @@ ICA.addUnit({
       ]},
       {warn:"A search tool only lists the descriptions that publishers give it. Google’s own team has written that these descriptions can be incomplete, wrong or missing. Being listed says nothing about quality or license."},
       {ex:"Amara, a public health student, wants under-five mortality for Ghana since 2000.\n\n• Ghana Statistical Service: national surveys and census reports, with the most local detail.\n• WHO Global Health Observatory and World Bank Open Data: both show estimates from the UN Inter-agency Group for Child Mortality Estimation (UN IGME). These can be compared across countries.\n\nShe notes that the survey figures and the modeled estimates may not match exactly. She will read both methods notes (Lesson 3).", label:"Worked example: one question, three sources"},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "In your notes app, rewrite each vague search so that it is likely to find a dataset. Use the official name of the measure, a place, a period and a word such as “dataset” or “CSV”. A model answer is at the start of the next part.",
       {ol:[
         "how many people have no job in Kenya",
@@ -207,7 +205,7 @@ ICA.addUnit({
         ["License","The copy’s label may be wrong; the original’s terms apply"]
       ]},
       {ex:"COPY (a blog post)\nTitle: Literacy rate, Country X\nYears: 2010–2020\nSource: “World Bank”\nLicense: not stated\n\nORIGINAL (World Bank Open Data)\nTitle: Literacy rate, adult total\n  (% of people ages 15 and above)\nYears: 2010–2024\nNote: some years are UNESCO estimates\nLicense: CC BY 4.0", label:"Your turn 3 · copy and original (invented example)", mono:true},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Look at the copy and the original above. In your notes app, list **three** things the copy lost or got wrong. The answer is at the start of the next part, after a Try question."
     ]},
     {h:"Kaggle and other community uploads", body:[
@@ -257,8 +255,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Trace a real chart back to its producer. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
-     {t:"Follow a chart upstream (works on a phone, about 20 minutes)", how:["Open Our World in Data (ourworldindata.org) and open any chart, for example on life expectancy or electricity.","Find the part of the page about sources. It may be a tab or section called “Sources”, “Sources & processing” or “Data”.","Write down the original producer it names, and follow the link to that producer’s site if there is one.","Write the license that each site shows. Our World in Data uses CC BY for its own work; the producer’s data keep the producer’s terms."], write:"Chart… Original producer… License on Our World in Data… License on the producer’s site…"},
-     {t:"Optional: find your national statistics office (works on a phone, about 20 minutes)", how:["Search for “UNSD national statistical offices websites” to find the UN Statistics Division’s list. Open your country, or a country you are curious about.","On that office’s site, look for “Data”, “Statistics” or “Tables”, and find one dataset on a topic you care about.","Note the publisher, the title, the date it was last updated, the formats and the license or terms. If the site isn’t in a language you read, your browser’s translate option can help."], write:"Office… Dataset title… Last updated… Formats… License or terms…"}
+     {t:"Follow a chart upstream", how:["Open Our World in Data (ourworldindata.org) and open any chart, for example on life expectancy or electricity.","Find the part of the page about sources. It may be a tab or section called “Sources”, “Sources & processing” or “Data”.","Write down the original producer it names, and follow the link to that producer’s site if there is one.","Write the license that each site shows. Our World in Data uses CC BY for its own work; the producer’s data keep the producer’s terms."], write:"Chart… Original producer… License on Our World in Data… License on the producer’s site…"},
+     {t:"Optional: find your national statistics office", how:["Search for “UNSD national statistical offices websites” to find the UN Statistics Division’s list. Open your country, or a country you are curious about.","On that office’s site, look for “Data”, “Statistics” or “Tables”, and find one dataset on a topic you care about.","Note the publisher, the title, the date it was last updated, the formats and the license or terms. If the site isn’t in a language you read, your browser’s translate option can help."], write:"Office… Dataset title… Last updated… Formats… License or terms…"}
    ], proof:"The original producer and the two licenses behind one Our World in Data chart."},
    read:[
     {book:"wlsf", where:"Background reading: Part III, Chapter 7 “Go Upstream to Find the Source”", note:"Written about news claims, but the same habit of tracing a copy to its source applies to datasets."}
@@ -277,7 +275,6 @@ ICA.addUnit({
       {lead:"Every number in a dataset is the end of a chain of human decisions. People decide what to count, how to count it, who to ask, and what to call the result."},
       "That doesn’t make data untrustworthy. It means trust has to be **earned by documentation**. A good dataset tells you how it was made, the way a good recipe tells you the oven temperature. A dataset with no story is like a dish with no recipe: it might be fine, but you can’t know.",
       "Unit 1, Reading numbers critically, gave you pieces of this: rates, per-person figures and nominal money. Lessons 1 and 2 of this unit added [[provenance]], the record of where something came from. This lesson puts them together into one habit you can use on any dataset, from a city’s tree list to a global health database.",
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"Six questions for any dataset", body:[
       {table:[
@@ -292,7 +289,7 @@ ICA.addUnit({
       "A **codebook** is a data dictionary for a large survey: it explains every column and every code. You rarely need perfect answers to all six questions. You need **enough** answers to know whether the dataset fits your question, and to describe its limits clearly.",
       {ex:"Kenji, writing about sugary drinks, finds two invented datasets.\n\nA: a national nutrition survey by the health ministry’s statistics unit, with a methods report, a codebook and a sample of 6,000 people.\nB: a summary table from a drinks industry group, with no methods note.\n\nB isn’t automatically wrong, and A isn’t automatically right. But A answers the six questions and B answers almost none. So A is the one he can check, explain and cite. If he mentions B, he says who published it and that its methods aren’t stated.", label:"Worked example: who made it, and why?"},
       "Purpose matters because it shapes choices. An organization that gains from a result has reasons to define, sample or present things in a certain way. That is a reason to look harder at the methods, not to throw the data away unread.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Read this invented description. In your notes app, answer the six questions in a few words each. Write “not stated” where the description gives no answer: that is a finding too. A model answer is at the start of the next part.",
       {ex:"City cycling counts, 2025\nPublished by: Riverton City transport team, to plan bike lanes\nMethod: automatic counters at 12 places on main roads\nUnits: bikes passing per day\nLicense: CC BY 4.0", label:"Your turn 1: a dataset description", mono:true}
     ]},
@@ -315,7 +312,7 @@ ICA.addUnit({
     ]},
     {h:"A survey and a model", body:[
       {ex:"Amara’s under-five mortality figures for Ghana (from Lesson 2):\n\n• A national household survey asks women about the births and deaths of their children. It gives rich detail, but it has sampling error and describes the years before the survey.\n• UN IGME estimates, shown by WHO and the World Bank, combine surveys, censuses and registers in a model. This gives a smooth series for every year that can be compared across countries.\n\nThe two can differ for the same year without either being wrong. Amara uses UN IGME for comparing countries and the survey for regional detail, and she says so in her methods.", label:"Worked example: a survey and a model"},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Recorded thefts in a district rose from 250 to 300 in the year an online reporting form started. Work out the rise. Open the Formula Lab practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `250` and tap **Enter**. In A2 type `300`. In A3 type `=(A2-A1)/A1`. Expected: **0.2**. With A3 selected, set **Show as** to **Percent** (on a phone, **Show as** is below the keys, so scroll down to find it). Expected: **20%**. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 2: work out a percentage rise (practice sheet)"},
       "A 20% rise in **recorded** thefts. Part or all of it may be people reporting more often, because reporting became easier. A crime survey, which asks people directly, could help check."
@@ -329,7 +326,7 @@ ICA.addUnit({
         "**Money.** Is it in the prices of the time, or adjusted for inflation ([[nominal-vs-real|nominal or real]], Unit 1)? In local money or dollars? Per person ([[per-capita]]) or in total?"
       ]},
       {ex:"Lucía compares two sources for the population of an invented city, Porto Lindo.\n\nSource A: 0.9 million (“municipality”)\nSource B: 3.2 million (“metropolitan area”)\n\nBoth can be right. The metropolitan area includes 11 towns around the city. Before comparing Porto Lindo with other cities, she must use the same kind of area for all of them.", label:"Worked example: one city, two populations"},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Porto Lindo’s buses carry 45,000 riders a day. Riders per 1,000 people depends on which population you use. In the practice sheet, tap A5 and type `=45000/900000*1000`. Expected: **50**. In A6 type `=45000/3200000*1000`. Expected: **14.0625**, about 14.",
       {lab:"practice", t:"Your turn 3: one rate, two definitions (practice sheet)"},
       "Same riders, same city. One definition gives 50 riders per 1,000 people, the other about 14. A report that compares cities must say which area it used.",
@@ -382,8 +379,8 @@ ICA.addUnit({
     {id:"t3u10-l2-x7", after:5, type:"explain", q:"Two respected sources give different unemployment rates for the same country and year. Explain how both could be honest, and what you would check before using either.", model:"Honest sources can disagree because they define, collect or date things differently. Under the ILO definition, unemployed people are without work, available and actively looking; someone who has given up looking isn’t counted. A source using another definition gives a different number. One figure might come from a sample survey, with sampling error, and another from administrative records, which miss people who don’t use that service. One might be early and later revised. So I’d compare their definitions, methods and dates before deciding which fits my question.", points:["Says the definition of unemployment can differ between sources", "Says collection methods differ (survey or records) and each misses something", "Mentions timing: early figures and revisions", "Says to check definitions, methods and dates before choosing"]}
    ],
    apply:{intro:"Use a real official dataset on a topic you care about, such as the one from Lesson 1’s Apply task. **Works on a phone**; reading long methods pages is easier on a computer.", tasks:[
-     {t:"Write a dataset report card (works on a phone, about 25 minutes)", how:["Open the dataset’s page and any linked “Methodology”, “Metadata” or “About this data” pages.","Answer the six questions from this lesson in one or two lines each.","Where you can’t find an answer, write “not stated”."], write:"1 Who and why… 2 How collected… 3 Definitions… 4 Coverage and gaps… 5 Updates and version… 6 License and citation…"},
-     {t:"Optional: compare two sources for one number (works on a phone, about 20 minutes)", how:["Pick one figure, such as a country’s population or life expectancy for one year.","Find it at the national statistics office and in an international database such as World Bank Open Data.","If they differ, read both definitions and methods notes, and write the most likely reason."], write:"Figure A (source, definition)… Figure B (source, definition)… Likely reason they differ…"}
+     {t:"Write a dataset report card", how:["Open the dataset’s page and any linked “Methodology”, “Metadata” or “About this data” pages.","Answer the six questions from this lesson in one or two lines each.","Where you can’t find an answer, write “not stated”."], write:"1 Who and why… 2 How collected… 3 Definitions… 4 Coverage and gaps… 5 Updates and version… 6 License and citation…"},
+     {t:"Optional: compare two sources for one number", how:["Pick one figure, such as a country’s population or life expectancy for one year.","Find it at the national statistics office and in an international database such as World Bank Open Data.","If they differ, read both definitions and methods notes, and write the most likely reason."], write:"Figure A (source, definition)… Figure B (source, definition)… Likely reason they differ…"}
    ], proof:"A six-question report card for one real dataset, with “not stated” where the producer gives no answer."},
    read:[
     {book:"ostat", where:"Chapter 1, Section 1.2 “Data, Sampling, and Variation in Data and Sampling”", note:"Especially its parts on sampling and on missing data and categories."}
@@ -410,21 +407,20 @@ ICA.addUnit({
         ["`hh_size`","People living in the household"]
       ]},
       "Without the codebook, you might think household H04 has a negative income, and that H02 refused to answer. With it, you know that H02 has no income (a real 0) and H04 refused (missing). Unit 2 showed why 0 and missing must never share a code.",
-      "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"What a missing code does to an average", body:[
       "Here are the three ways a program could treat the income column, step by step:",
       {ex:"Plain average, −99 included:\n(1200 + 0 + 850 − 99 + 1400) ÷ 5 = 3351 ÷ 5 = 670.2\n\nRefusal left out (the right way):\n(1200 + 0 + 850 + 1400) ÷ 4 = 3450 ÷ 4 = 862.5\n\nIf the file had coded the refusal as 0:\n(1200 + 0 + 850 + 0 + 1400) ÷ 5 = 3450 ÷ 5 = 690", label:"Worked example: one column, three averages", mono:true},
       "Both mistakes pull the average down, and neither gives an error message. This is why a dataset that records missing answers as 0 can’t be trusted for averages: you can’t tell “no income” from “didn’t answer”.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Type the five incomes into A1 to A5: `1200`, `0`, `850`, `-99`, `1400` (tap **Enter** after each one). Tap A7 and type `=AVERAGE(A1:A5)`. Expected: **670.2**. In A8 type `=COUNT(A1:A5)`. Expected: **5**.",
       "Now tap A4 and tap **Empty this cell**, because a refusal is unknown, not a number. Expected: A7 becomes **862.5** and A8 becomes **4**. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: see a missing code change an average (practice sheet)"}
     ]},
     {h:"The same fix in R", body:[
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Now do the same in R. Open the R scratchpad and delete what is in the box. Type these lines yourself and tap **▶ Run**. The second line replaces every −99 with `NA`, R’s code for missing (Unit 9 used the same pattern).",
-      {lab:"dl-scratch", t:"Open the R scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-scratch", t:"Open the R scratchpad. To come back, use your browser’s Back button."},
       {code:"income <- c(1200, 0, 850, -99, 1400)\nmean(income)\nincome[income == -99] <- NA\nmean(income)\nmean(income, na.rm = TRUE)\nsum(is.na(income))", lang:"r", label:"Type this"},
       {code:"[1] 670.2\n[1] NA\n[1] 862.5\n[1] 1", lang:"txt", label:"Output"},
       "The first mean includes −99. After the change, a plain `mean()` gives `NA`, because one value is unknown. `na.rm = TRUE` leaves it out and gives 862.5. `sum(is.na(income))` counts the missing values: 1. Report that number whenever you leave values out."
@@ -444,7 +440,7 @@ ICA.addUnit({
       "Unit 1 showed that money changes value. A **nominal** amount is money as it was at the time. A **real** amount is adjusted for inflation, so different years can be compared. A dataset must say which one it uses.",
       "The quick method from Unit 1: divide the money multiplier by the price multiplier, then subtract 1.",
       {ex:"Average income rose 12% (multiplier 1.12).\nPrices rose 15% (multiplier 1.15).\n\nReal change: 1.12 ÷ 1.15 − 1 = 0.9739 − 1 = −0.026\n\nIn real terms, income fell about 2.6%.", label:"Worked example: a nominal rise that is a real fall", mono:true},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In the practice sheet, type `1.12` in C1 and `1.15` in C2. In C3 type `=C1/C2-1`. Expected: about **−0.026** (the sheet shows more decimals). With C3 selected, set **Show as** to **Percent** (on a phone, **Show as** is below the keys, so scroll down to find it). Expected: **−2.61%**.",
       {lab:"practice", t:"Your turn 3: turn a nominal rise into a real change (practice sheet)"},
       "So a report that says “income rose 12%” and another that says “income fell about 2.6%” can both be correct about the same survey. One is nominal, the other real. Check which one each report uses.",
@@ -492,7 +488,7 @@ ICA.addUnit({
     ], hint2:"Price multiplier = 1.12 ÷ 0.97. Then subtract 1 and turn it into a percentage."}
    ],
    apply:{intro:"Read the small print of a real dataset. **Works on a phone**; long notes are easier to read on a computer.", tasks:[
-     {t:"Find the codes and the version (works on a phone, about 20 minutes)", how:["Use the dataset from Lesson 3’s report card, or any official table.","Find how missing values are shown (blank, NA, a dot, a number code such as −99 or −9, or a word). It may be in the codebook, the notes or the footnotes of the table.","Find the version or “last updated” date, and any note about revisions or a break in the series.","If the data are money, find whether they are nominal (current prices) or real (constant prices)."], write:"Missing values are shown as… Version or date… Revisions or breaks… Nominal or real…"}
+     {t:"Find the codes and the version", how:["Use the dataset from Lesson 3’s report card, or any official table.","Find how missing values are shown (blank, NA, a dot, a number code such as −99 or −9, or a word). It may be in the codebook, the notes or the footnotes of the table.","Find the version or “last updated” date, and any note about revisions or a break in the series.","If the data are money, find whether they are nominal (current prices) or real (constant prices)."], write:"Missing values are shown as… Version or date… Revisions or breaks… Nominal or real…"}
    ], proof:"For one real dataset: its missing-value code, its version or date, any break in the series, and whether its money figures are nominal or real."},
    read:[
     {book:"ostat", where:"Chapter 1, Section 1.2 “Data, Sampling, and Variation in Data and Sampling”", note:"Its parts on missing data and on how data are collected."}
@@ -514,7 +510,6 @@ ICA.addUnit({
       "The European Union and the UK have one more rule, the **[[database-right|database right]]**. In plain words: if someone spent a lot of money or work to collect, check or present a database, they can stop others copying large parts of it, even though the single facts inside are free. Other countries have their own rules. And some data, such as photos, maps or written descriptions, are creative works anyway.",
       "So a reuser often can’t tell what is allowed. A **[[data-licence|data license]]** removes the doubt: the publisher gives permission in advance, on stated conditions. Licenses such as CC BY 4.0 cover copyright **and** database rights, which is one reason they are popular for data. (Digital Foundations Unit 5 introduced Creative Commons; see {{creative-commons}}.)",
       {warn:"No license doesn’t mean no rules. If a dataset has no license or terms, don’t assume you may republish it. Look for the original publisher’s terms, and ask if you need to."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"Four kinds of open license", body:[
       "Open data licenses differ in what they ask in return. From fewest conditions to most:",
@@ -527,7 +522,7 @@ ICA.addUnit({
       ]},
       "All four allow any use, including business use, so data under them are open (Lesson 1). Many governments and international bodies use CC BY 4.0. Others have their own licenses; the Codex entry {{data-licences|Licenses for data}} lists some of them (in its Pro level).",
       {fig:'<svg viewBox="0 0 340 420"><rect class="d-sage" x="10" y="8" width="320" height="78" rx="12" stroke-width="1.5"/><text x="170" y="32" text-anchor="middle">No conditions</text><text class="s" x="170" y="54" text-anchor="middle">CC0</text><text class="s" x="170" y="72" text-anchor="middle">use freely; credit is still kind</text><rect class="d-lup" x="10" y="96" width="320" height="94" rx="12" stroke-width="1.5"/><text x="170" y="120" text-anchor="middle">Credit the source</text><text class="s" x="170" y="142" text-anchor="middle">CC BY 4.0 · UK OGL v3.0</text><text class="s" x="170" y="158" text-anchor="middle">and similar government licenses</text><text class="s" x="170" y="176" text-anchor="middle">any use, including business use</text><rect class="d-gold" x="10" y="200" width="320" height="78" rx="12" stroke-width="1.5"/><text x="170" y="224" text-anchor="middle">Credit + share alike</text><text class="s" x="170" y="246" text-anchor="middle">CC BY-SA 4.0 · ODbL</text><text class="s" x="170" y="264" text-anchor="middle">changed data stay under the same terms</text><rect class="d-rose" x="10" y="296" width="320" height="94" rx="12" stroke-width="1.5"/><text x="170" y="320" text-anchor="middle">Not open data</text><text class="s" x="170" y="342" text-anchor="middle">non-commercial (NC) or no-derivatives (ND)</text><text class="s" x="170" y="358" text-anchor="middle">custom terms that forbid sharing</text><text class="s" x="170" y="374" text-anchor="middle">no license at all: ask first</text><text class="s" x="170" y="412" text-anchor="middle">Top three bands: licenses that allow any use.</text></svg>', alt:"Four stacked bands. No conditions: CC0; use freely, though credit is still kind. Credit the source: CC BY 4.0, UK OGL v3.0 and similar government licenses; any use including business use. Credit plus share alike: CC BY-SA 4.0 and ODbL; changed data stay under the same terms. Not open data: non-commercial or no-derivatives conditions, custom terms that forbid sharing, or no license at all, in which case ask first. A note says the licenses in the top three bands allow any use.", cap:"Each step down asks more of you. The bottom band isn’t always unusable, but you need to read the terms or ask."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Kofi makes a chart for a newsletter that people pay for. He uses three invented datasets: (a) rainfall under CC0, (b) bus stops under CC BY 4.0, (c) footpaths under the ODbL. In your notes app, write what he must do for each one. He only publishes the chart, not changed data. The answer is at the start of the next part."
     ]},
     {h:"Writing the credit line", body:[
@@ -542,7 +537,7 @@ ICA.addUnit({
       ]},
       {ex:"Data: “Tree inventory 2025” by City of Riverton (riverton.example/data/trees), CC BY 4.0. Filtered to the North district.", label:"Worked example: a credit line for CC BY data", mono:true},
       "The last sentence says what was changed, which CC BY asks for. The UK Open Government Licence works the same way, but it asks for the provider’s own credit line. If there isn’t one, use: “Contains public sector information licensed under the Open Government Licence v3.0.”",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Write a credit line for a chart you made from this invented dataset: “Library visits 2020–2025”, published by Lakeside Council at lakeside.example/data/visits, under CC BY 4.0. You kept only the years 2023 to 2025. A model answer is at the start of the next part."
     ]},
     {h:"Share-alike: the ODbL in practice", body:[
@@ -564,7 +559,7 @@ ICA.addUnit({
       ]},
       "Data under NC or ND terms aren’t open. You may still use them inside the terms, or ask the owner for permission.",
       {key:"Read the license on the dataset itself, every time. One portal can hold datasets under several different licenses."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Kofi also builds a paid app. For each source, write **allowed** (and what he must do) or **ask first**. The answer is at the start of the next part, after the Try questions.",
       {ol:[
         "Trail data under CC BY-SA 4.0, which he improves and publishes again",
@@ -607,7 +602,7 @@ ICA.addUnit({
     {id:"t3u10-l3-x7", after:5, type:"explain", q:"Single facts, such as a town’s population, often can’t be protected by copyright. Explain why datasets still need licenses.", model:"Single facts usually aren’t protected by copyright, but an original selection or arrangement of facts can be. The EU and UK also have a database right that protects databases that took a large investment to build. The rules differ by country and by kind of data, so reusers often can’t tell what they may do. A license removes the doubt: the publisher gives permission in advance, on stated conditions. Licenses such as CC BY 4.0 cover both copyright and database rights. Without one, you shouldn’t assume you may republish.", points:["Says selections or arrangements of facts can be protected", "Mentions the database right in the EU and UK", "Says the law varies, so reusers can’t tell what’s allowed", "Explains that a license gives clear permission in advance"]}
    ],
    apply:{intro:"Use a real dataset, such as the one from Lesson 1 or 3. **Works on a phone.**", tasks:[
-     {t:"Read a real license and write the credit line (works on a phone, about 20 minutes)", how:["Find the license or terms for your dataset. If it names a standard license, open the license’s short summary page (for example on creativecommons.org).","Write what you must do if you reuse it (credit? share-alike? anything forbidden?).","Write the exact credit line you would put under a chart made from it, with title, publisher, link, license and any change."], write:"License… I must… I must not… My credit line…"}
+     {t:"Read a real license and write the credit line", how:["Find the license or terms for your dataset. If it names a standard license, open the license’s short summary page (for example on creativecommons.org).","Write what you must do if you reuse it (credit? share-alike? anything forbidden?).","Write the exact credit line you would put under a chart made from it, with title, publisher, link, license and any change."], write:"License… I must… I must not… My credit line…"}
    ], proof:"A credit line that meets a real dataset’s license, with title, publisher, link, license and changes."},
    read:[
     {book:"datafem", where:"Background reading: Chapter 7, “Show Your Work”", note:"On crediting the many people whose work makes data possible."}
@@ -628,7 +623,6 @@ ICA.addUnit({
       "Citing data does three jobs. It **credits** the people who made it. It lets readers **find the exact data** you used. And it makes your work **checkable**. In 2014, a group of research organizations agreed on the Joint Declaration of Data Citation Principles. It asks that data be cited as seriously as articles, with permanent links.",
       "Those permanent links are usually **DOIs**. A DOI (digital object identifier) is a permanent ID for a published work. Written as a link, it starts with `https://doi.org/`. If the website moves, the DOI is updated to point to the new place, so the link keeps working. A DOI is one kind of **[[persistent-identifier|persistent identifier]]**: an ID meant to keep working for a long time.",
       "**[[datacite|DataCite]]** is a non-profit organization that gives out DOIs for datasets and other research outputs. It suggests a citation format. Your school, journal or workplace may ask for another style, such as APA. The parts are almost the same.",
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"DataCite’s format, part by part", body:[
       "DataCite’s suggested format uses six required parts of its description, plus the version when there is one:",
@@ -646,7 +640,7 @@ ICA.addUnit({
       {ex:"Irino, T; Tada, R (2009): Chemical and mineral compositions of sediments from ODP Site 127-797. V. 2.1. Geological Institute, University of Tokyo. (dataset). https://doi.org/10.1594/PANGAEA.726855", label:"DataCite’s own example", mono:true}
     ]},
     {h:"Write a citation in DataCite’s format", body:[
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Put these details of an invented dataset into DataCite’s format in your notes app. The DOI is invented too. A model answer is at the start of the next part.",
       {ex:"Title: Weekly food prices in three Lagos markets\nCreator: Okafor, C.\nPublished: 2025\nVersion: 3\nPublisher: Zenodo\nType: dataset\nDOI: 10.5281/zenodo.example3", label:"Your turn 1: the details", mono:true}
     ]},
@@ -662,7 +656,7 @@ ICA.addUnit({
         "“[Data set]” in square brackets says what kind of work it is.",
         "The publisher comes next, then the DOI as a link."
       ]},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Rewrite your answer to Your turn 1 in APA style. A model answer is at the start of the next part. For more practice writing DOIs as links, try the Citation Lab challenge below (it uses an article, but the rule is the same for data).",
       {lab:"cl-doi", t:"Optional practice: write DOIs as links in the Citation Lab"}
     ]},
@@ -683,7 +677,7 @@ ICA.addUnit({
       {ex:"World Bank. (n.d.). Mortality rate, under-5 (per 1,000 live births) (Indicator SH.DYN.MORT) [Data set]. Retrieved March 3, 2026, from https://data.worldbank.org/indicator/SH.DYN.MORT", label:"One way to write Amara’s APA reference for a live indicator (title in italics in a real list)", mono:true},
       "The World Bank is both the author and the publisher, so APA doesn’t repeat its name. In her text, Amara also names the original source of the figures: the UN IGME estimates. When you use an aggregator such as Our World in Data, credit both the aggregator and the original producer.",
       {tip:"Many repositories and portals show a ready-made “Cite this” box. Use it as a start. Then check that it has the version and shows the DOI as a link."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Write an APA reference for this invented live table, which has no version number. The answer is at the start of the next part.",
       {ex:"Publisher and author: Statistics Riverland\nTitle: Monthly unemployment rate by region\nTable code: LAB-0042\nNo publication date\nYou downloaded it on May 4, 2026\nLink: https://stats.riverland.example/LAB-0042", label:"Your turn 3: the details", mono:true}
     ]},
@@ -733,8 +727,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Cite a real dataset. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
-     {t:"Cite a real dataset two ways (works on a phone, about 20 minutes)", how:["Use the dataset from an earlier lesson, or any dataset with a DOI (search zenodo.org for a topic you like).","Write its citation in DataCite’s format: Creator (Year): Title. Version. Publisher. (dataset). Identifier.","Write it again in APA style, or in the style you use for study or work.","If the data have no version, use the table name or code and add the date you retrieved them."], write:"DataCite format… APA (or my style)…"},
-     {t:"Optional: find a version DOI and a concept DOI (works on a phone, about 10 minutes)", how:["On zenodo.org, open a dataset that has more than one version (look for “Versions” on the record page).","Find the DOI for one version and the DOI that covers all versions.","Write which one you’d cite for an analysis, and why."], write:"Version DOI… Concept DOI… I’d cite… because…"}
+     {t:"Cite a real dataset two ways", how:["Use the dataset from an earlier lesson, or any dataset with a DOI (search zenodo.org for a topic you like).","Write its citation in DataCite’s format: Creator (Year): Title. Version. Publisher. (dataset). Identifier.","Write it again in APA style, or in the style you use for study or work.","If the data have no version, use the table name or code and add the date you retrieved them."], write:"DataCite format… APA (or my style)…"},
+     {t:"Optional: find a version DOI and a concept DOI", how:["On zenodo.org, open a dataset that has more than one version (look for “Versions” on the record page).","Find the DOI for one version and the DOI that covers all versions.","Write which one you’d cite for an analysis, and why."], write:"Version DOI… Concept DOI… I’d cite… because…"}
    ], proof:"One real dataset cited in DataCite’s format and in APA style, with its version or retrieval date."},
    read:[
     {book:"datafem", where:"Background reading: Chapter 7, “Show Your Work”", note:"On crediting the people whose work makes data possible."}
@@ -762,7 +756,6 @@ ICA.addUnit({
       ]},
       "**Interoperable** is the hardest word. It means other people’s programs can read your data and combine it with theirs. A CSV file with ISO dates can be combined easily. A spreadsheet with dates typed in five different ways can’t.",
       {key:"FAIR doesn’t mean open. Sensitive data can be FAIR with a public description and controlled access (Lesson 8)."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"A package a stranger can use", body:[
       "Picture someone opening your folder in ten years, with no way to ask you anything. Everything they need should be inside.",
@@ -772,7 +765,7 @@ ICA.addUnit({
         "**Version numbers in file names**, such as `race_times_2026_v1-1.csv`. “final_FINAL2.xlsx” helps no one.",
         "**A change log**: a few lines in the README saying what each version fixed."
       ]},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Score this invented dataset page against an eight-point FAIR checklist. Open the Formula Lab practice sheet and tap **Clear the sheet** twice if it isn’t empty. For each point, type `1` in column A if the page meets it, or `0` if it doesn’t: A1 for point 1, A2 for point 2, and so on to A8. Then type `=SUM(A1:A8)` in A10.",
       {lab:"practice", t:"Your turn 1: score a dataset against a FAIR checklist (practice sheet)"},
       {ex:"Page: “Bird counts.xlsx” on a club member’s cloud drive\nDescription: “Counts from our walks”\nAccess: anyone with the link can download it\nFile: one Excel file, dates typed as 3/4/25, 4 April, …\nLicense: none\nREADME: none\nColumn notes: a sheet explaining each column\nUpdated: 2025-05-01, version 2", label:"Your turn 1: the dataset page", mono:true},
@@ -792,7 +785,7 @@ ICA.addUnit({
       "A **README** is the front door of a dataset: a plain-text file that explains it to a person. Unit 2 showed a short one. For data you share publicly, add the license, how to cite it and a change log:",
       {code:"Title: Riverside Running Club race times, 2026\nVersion: 1.1 (2026-06-10)\nCreator: Riverside Running Club (data team)\nContact: the club’s general email address\nDescription: finishing times for the club’s 5 km\n  races, March to June 2026. Invented example.\nMethods: times from the race timing mats;\n  runners chose to be included\nFiles: data/race_times_2026_v1-1.csv\n       data-dictionary.csv\nMissing values: blank = did not finish\nLicense: CC BY 4.0\nCite as: Riverside Running Club (2026). Race times,\n  2026 (Version 1.1) [Data set]. Zenodo.\n  https://doi.org/[DOI added on publication]\nChanges: 1.1 fixed two times typed in the wrong row", lang:"txt", label:"README.txt (invented example)"},
       "When you upload, a repository also asks you to fill in a form: title, creator, dates and so on. The form follows a **[[metadata-standard|metadata standard]]**: an agreed list of details, written the same way every time, so computers can read them too. For datasets, the most common one is DataCite’s, from Lesson 6. Some subjects have their own. For example, biologists use one called Darwin Core for records of plants and animals.",
-      {h:"Your turn 2 · works on a phone · about 15 minutes"},
+      {h:"Your turn 2"},
       "In your notes app, write a README for this invented dataset. Use the example above as a pattern. A model answer is at the start of the next part.",
       {ex:"A community garden recorded the weight of vegetables picked from each bed, every Saturday in 2026, in kilograms. One file: harvest_2026_v1-0.csv. Missing weighings are left blank. The garden group wants anyone to reuse the data with credit. Contact: the garden’s email address.", label:"Your turn 2: the facts", mono:true}
     ]},
@@ -813,7 +806,7 @@ ICA.addUnit({
         ["Figshare · OSF","Free accounts with storage limits; DOIs; several license choices"]
       ]},
       "Limits and fees change, so check the repository’s current rules. Why not use a personal website, a cloud folder or a code site? Links break when people move, nobody promises to keep the files, and there is no DOI. (A code site can be linked to a repository: Zenodo can archive a [[github|GitHub]] release and give it a DOI.)",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In your notes app, choose a home for each dataset and give one reason. The answer is at the start of the next part, after the Try questions.",
       {ol:[
         "A student’s survey data. Her university has its own data repository",
@@ -860,8 +853,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Document a small dataset of your own. Use invented data, or your own data that contain nothing about other people. **Works on a phone**; typing is quicker on a computer.", tasks:[
-     {t:"Write a README for your own small dataset (works on a phone, about 25 minutes)", how:["Pick a small table: something you track (plant growth, running times, spending categories) or an invented one.","Write a README.txt using this lesson’s example. Include title, version, creator, contact, description, methods, files, missing values, license, how to cite and changes.","On a phone, a notes app works. On a computer, use Notepad on Windows 10 or 11, or TextEdit set to plain text on a Mac.","Score your own dataset with the eight-point FAIR checklist from Your turn 1. Which points could you fix today?"], write:"My README… My FAIR score… What I could fix…"},
-     {t:"Optional: practice uploading without publishing (works on a phone, easier on a computer, about 20 minutes)", how:["When this lesson was written, Zenodo ran a separate test site for practice, sandbox.zenodo.org. Create an account there (not on the main site). If the test site isn’t available, skip this task.","Start a new upload with your README and an invented CSV. Fill in the form and choose a license.","Notice which fields match the parts of a DataCite citation. Delete the draft when you’re done; it isn’t a real publication."], write:"Fields the form asked for… The license I chose and why…"}
+     {t:"Write a README for your own small dataset", how:["Pick a small table: something you track (plant growth, running times, spending categories) or an invented one.","Write a README.txt using this lesson’s example. Include title, version, creator, contact, description, methods, files, missing values, license, how to cite and changes.","On a phone, a notes app works. On a computer, use Notepad on Windows 10 or 11, or TextEdit set to plain text on a Mac.","Score your own dataset with the eight-point FAIR checklist from Your turn 1. Which points could you fix today?"], write:"My README… My FAIR score… What I could fix…"},
+     {t:"Optional: practice uploading without publishing (easier on a computer)", how:["When this lesson was written, Zenodo ran a separate test site for practice, sandbox.zenodo.org. Create an account there (not on the main site). If the test site isn’t available, skip this task.","Start a new upload with your README and an invented CSV. Fill in the form and choose a license.","Notice which fields match the parts of a DataCite citation. Delete the draft when you’re done; it isn’t a real publication."], write:"Fields the form asked for… The license I chose and why…"}
    ], proof:"A README for a small dataset, and its score on the eight-point FAIR checklist."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Metadata”"}
@@ -890,13 +883,12 @@ ICA.addUnit({
         "**Anonymized** data can no longer reasonably be linked to anyone, by anyone. This is much harder to reach than it sounds."
       ]},
       "In many places, data protection laws, such as the EU’s [[gdpr|GDPR]], apply to personal data. They can apply to clubs, small businesses and community groups as well as to researchers. The rules differ by country, so check the ones that apply to you (see {{data-protection-laws}}).",
-      "**Time for this lesson:** about 20 minutes of reading and about 85 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**."
     ]},
     {h:"Finding people who stand out", body:[
       "A simple check: for each person, count how many people in the file share the same combination of indirect identifiers. If the count is 1, that person is unique in the file. Anyone who knows those few facts about them can find their row, and read everything else in it.",
       {ex:"age  district  job       people with the same three details\n34   North     nurse     2\n36   North     teacher   1   ← unique\n34   North     nurse     2\n52   South     farmer    1   ← unique\n37   South     teacher   1   ← unique\n31   North     teacher   1   ← unique", label:"Worked example: six survey rows (invented)", mono:true},
       "Four of the six people are unique. In a small town, a 52-year-old farmer in the South district may be the only one, and a neighbor would know.",
-      {h:"Your turn 1 · works on a phone · about 15 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab practice sheet and tap **Clear the sheet** twice if it isn’t empty. Type the headers in row 1: `age` in A1, `district` in B1, `job` in C1, `same` in D1. Then type the six rows from the worked example into A2 to C7. **Enter** moves down, so it is quickest to fill one column at a time: tap A2 and type the six ages (`34`, `36`, `34`, `52`, `37`, `31`), tapping **Enter** after each. Then tap B2 and type the six districts, then tap C2 and type the six jobs.",
       "Tap D2 and type this formula, then tap **Enter**:",
       {code:"=COUNTIFS($A$2:$A$7,A2,$B$2:$B$7,B2,$C$2:$C$7,C2)", lang:"txt", label:"Type this in D2"},
@@ -912,16 +904,16 @@ ICA.addUnit({
         "**Remove or edit free text**, which can name people or places.",
         "**Suppress small counts** in published tables: show “fewer than 5” instead of 1 or 2. Statistics offices use rules like this, and the exact threshold differs."
       ]},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In the same sheet, make ten-year age bands. Type `band` in E1. In E2 type `=ROUNDDOWN(A2,-1)`. `ROUNDDOWN` with −1 rounds down to the tens, so 34 becomes 30. Copy it down 5 rows. Expected in E2 to E7: **30, 30, 30, 50, 30, 30**.",
       "Now count again using the band instead of the exact age. Tap D2, replace its formula with the one below, tap **Enter**, then **Copy down ↓** 5 rows again.",
       {code:"=COUNTIFS($E$2:$E$7,E2,$B$2:$B$7,B2,$C$2:$C$7,C2)", lang:"txt", label:"Type this in D2"},
       "Expected in D2 to D7: **2, 2, 2, 1, 1, 2**. The two teachers in the North are no longer unique. The farmer and the teacher in the South still are. Next steps could be to merge the districts, or to group the jobs more broadly."
     ]},
     {h:"The same check in R", body:[
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "R can show the same check as a two-way table. Open the R scratchpad and delete what is in the box. Copy the first block, then type the rest yourself and tap **▶ Run**. Unit 9 taught `cut()`. Here the fence posts are 35 and 50, so there are three bands.",
-      {lab:"dl-scratch", t:"Open the R scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-scratch", t:"Open the R scratchpad. To come back, use your browser’s Back button."},
       {code:"people <- read.csv(text = \"age,district,job\n34,North,nurse\n36,North,teacher\n34,North,nurse\n52,South,farmer\n37,South,teacher\n31,North,teacher\")", lang:"r", label:"Copy this (the six rows)"},
       {code:"people$band <- cut(people$age,\n  breaks = c(-Inf, 35, 50, Inf),\n  labels = c(\"under 35\", \"35 to 49\", \"50 and over\"),\n  right = FALSE)\ntable(people$band, people$district)", lang:"r", label:"Type this"},
       "The two spaces at the start of three lines only show that they belong to `cut()`. R ignores them, so you may leave them out. `right = FALSE` puts a fence post into the band above it, so someone aged exactly 35 goes into “35 to 49”, not “under 35”.",
@@ -980,7 +972,7 @@ ICA.addUnit({
     {id:"t3u10-l4-x7", after:5, type:"explain", q:"A researcher plans to share survey data openly after deleting the participants’ names. Explain why that may not be enough, and what else they should do.", model:"Removing direct identifiers such as names is only the first step. Indirect identifiers, like exact age, small areas, rare jobs, event dates and free-text answers, can combine to single people out. So the researcher should first check what participants agreed to and what the law allows, then reduce detail (age bands, larger areas, hiding small counts, editing free text) and count again for people who stand out. Finally they should choose an access level that matches the remaining risk, from an open deposit to controlled access or a public description only. FAIR doesn’t require open.", points:["Says indirect identifiers can still identify people", "Says to check consent and the law first", "Gives ways to reduce detail, and to check again", "Says to choose an access level to match the risk (controlled access is an option)"]}
    ],
    apply:{intro:"Work only with invented data, or with data that contain nothing about other people. Don’t use real participants’ data for practice. **Works on a phone.**", tasks:[
-     {t:"Reduce the risk in a small table (works on a phone, about 30 minutes)", how:["In the practice sheet, invent ten rows about people: age, town (two or three towns) and job (include one rare job).","Add the COUNTIFS check from Your turn 1. Note how many people are unique.","Make age bands with ROUNDDOWN, group the rare job into a broader group, and count again.","Write a one-sentence data availability statement for your table, as if you were sharing it."], write:"Unique people before… after… What I changed… My data availability statement…"}
+     {t:"Reduce the risk in a small table", how:["In the practice sheet, invent ten rows about people: age, town (two or three towns) and job (include one rare job).","Add the COUNTIFS check from Your turn 1. Note how many people are unique.","Make age bands with ROUNDDOWN, group the rare job into a broader group, and count again.","Write a one-sentence data availability statement for your table, as if you were sharing it."], write:"Unique people before… after… What I changed… My data availability statement…"}
    ], proof:"A ten-row invented table. It shows how many people were unique before and after you reduced detail. Add a one-sentence data availability statement."},
    read:[
     {book:"bhatt", where:"Chapter 16, “Research Ethics”", note:"On anonymity and confidentiality. It was written before current data protection laws, so use this lesson for the definitions."}
@@ -1001,7 +993,7 @@ ICA.addUnit({
       "**[[data-ethics-term|Data ethics]]** is the study of what is right and fair in how data are collected, analyzed, shared and used. Privacy and consent (Lesson 8) are part of it. So are fairness, who is represented, openness about methods, and who is responsible when things go wrong.",
       "A related idea, **[[data-justice|data justice]]**, looks at how data systems spread benefits and harms across groups, especially groups with less power. In the hook, the people who benefit from the new routes are mostly app users. The people who carry the cost are those the data missed.",
       {key:"A dataset can be accurate, legal and anonymized, and still be unfair in what it counts, how it is used, or who it serves."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**. The optional reading in Apply takes longer."
+      "The optional reading in Apply takes longer."
     ]},
     {h:"Data Feminism: seven principles", body:[
       "*Data Feminism* (2020) by Catherine D’Ignazio and Lauren F. Klein is one of the most readable guides to these questions. MIT Press published it, and when this lesson was written, an open-access edition could be read free online. Its idea of feminism is **intersectional**: it looks at how race, class, gender, disability and other kinds of power work together, rather than at women alone. The authors write for anyone who works with data.",
@@ -1017,7 +1009,7 @@ ICA.addUnit({
         ["Make labor visible","Credit the many people whose work makes data possible"]
       ]},
       "Chapter 1 opens with an example. The tennis player Serena Williams nearly died from problems after giving birth. She drew attention to US government data showing that Black women in the United States are over three times more likely than white women to die from causes related to pregnancy or childbirth. The authors use this case to show how data can reveal unequal treatment, and how much depends on who collects the data and acts on them.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Think about the bus-route plan from the hook. In your notes app, write one question it should ask for each of three principles: **Examine power**, **Consider context** and **Make labor visible**. Model answers are at the start of the next part."
     ]},
     {h:"Who is counted, and how", body:[
@@ -1029,7 +1021,7 @@ ICA.addUnit({
       ]},
       "**Categories matter too.** Every form puts people into boxes. A survey with only “male” and “female” can’t count non-binary people. A single “ethnicity” box can’t record mixed heritage. The 2021 Census in England and Wales was the first there with voluntary questions on sexual orientation and gender identity, for people aged 16 and over. But in 2024, the UK’s statistics watchdog raised concerns about the quality of the gender identity figures. It moved them to a lower status, called “official statistics in development”, which means they are still being tested. One reason was that some people may have misunderstood the question. So the wording of a question also decides who is counted correctly.",
       "**Being counted isn’t always safe.** Lists of people by ethnicity, religion or immigration status have been used to target people in the past. That is why good statistics offices keep each person’s record confidential, and why collecting only the data you need matters.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "The people left out are often not a random group. Here are invented numbers for an online-only city survey. The city has 50,000 adults, and 88% of them use the internet. Among the 6,000 adults aged 75 or over, only 45% do.",
       "Open the Formula Lab practice sheet and tap **Clear the sheet** twice if it isn’t empty. In A1 type `=50000*(1-0.88)`: the adults the survey can’t reach. Expected: **6000**. In A2 type `=6000*(1-0.45)`: the people aged 75 or over it can’t reach. (Here 6000 is the number of people aged 75 or over. It is the same number as A1 only by chance.) Expected: **3300**. In A3 type `=A2/A1`. Expected: **0.55**.",
       {lab:"practice", t:"Your turn 2: who does an online survey miss? (practice sheet)"},
@@ -1047,7 +1039,7 @@ ICA.addUnit({
         "**Would I be comfortable** explaining this use to the people it describes?"
       ]},
       {ex:"Cheska plans a city survey on access to parks.\n\nWho is missing if it’s online only, in one language? People without internet, people who don’t read the main language, many older residents.\n\nFixes: paper and phone options, translations, and working with community groups to reach people the city usually misses.", label:"Worked example: fixing a survey plan"},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "This invented plan has two ethical problems. In your notes app, name them and rewrite the plan to fix both. A model answer is at the start of the next part, after the Try questions.",
       {ex:"We will ask residents about flood damage with an online form in English only. We will publish every answer with the home address, so that insurers can use it.", label:"Your turn 3: a flood survey plan", mono:true}
     ]},
@@ -1090,8 +1082,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use a dataset from this unit, or an app or service that uses data about you. **Works on a phone.**", tasks:[
-     {t:"Run an ethics check (works on a phone, about 25 minutes)", how:["Pick one dataset, or a service that uses data about you, such as a transport app or a school or workplace system.","Answer the seven questions from the part “Questions to ask of any data project”. One short line for each question is enough.","Choose the one Data Feminism principle that would most improve it, and write one concrete change: something a person could actually do, not a general wish.","**Example** for an invented city bus app (yours can be this short):\n**Who decided:** the city and the app company. **Who is missing:** riders without smartphones, many of them older. **What is measured instead:** taps in the app, in place of real trips. **Who benefits:** app users and the city; the risk is riders’ location history. **Can people correct it:** no clear way. **Whose work:** drivers who report delays, not credited. **Principle and change:** Examine power. Twice a year, also count riders at stops with a short paper survey."], write:"Dataset… Who decided… Who is missing… What is measured instead… Who benefits… Can people correct it… Whose work… The principle and my change…"},
-     {t:"Optional reading: the start of Data Feminism (works on a phone, about 45 minutes)", how:["Open the free online edition of *Data Feminism* (search for “Data Feminism MIT Press open access”).","Read the Introduction, or the opening pages of Chapter 1, “The Power Chapter”.","Write down one example from the book that changed how you think about data, and why."], write:"Example… Why it matters…"}
+     {t:"Run an ethics check", how:["Pick one dataset, or a service that uses data about you, such as a transport app or a school or workplace system.","Answer the seven questions from the part “Questions to ask of any data project”. One short line for each question is enough.","Choose the one Data Feminism principle that would most improve it, and write one concrete change: something a person could actually do, not a general wish.","**Example** for an invented city bus app (yours can be this short):\n**Who decided:** the city and the app company. **Who is missing:** riders without smartphones, many of them older. **What is measured instead:** taps in the app, in place of real trips. **Who benefits:** app users and the city; the risk is riders’ location history. **Can people correct it:** no clear way. **Whose work:** drivers who report delays, not credited. **Principle and change:** Examine power. Twice a year, also count riders at stops with a short paper survey."], write:"Dataset… Who decided… Who is missing… What is measured instead… Who benefits… Can people correct it… Whose work… The principle and my change…"},
+     {t:"Optional reading: the start of Data Feminism", how:["Open the free online edition of *Data Feminism* (search for “Data Feminism MIT Press open access”).","Read the Introduction, or the opening pages of Chapter 1, “The Power Chapter”.","Write down one example from the book that changed how you think about data, and why."], write:"Example… Why it matters…"}
    ], proof:"An ethics check on one dataset or service, with one concrete improvement."},
    read:[
     {book:"datafem", where:"Introduction, “Why Data Science Needs Feminism”, and Chapter 1, “The Power Chapter”", note:"Optional. Long for a first reading: start with the Introduction."},
@@ -1113,8 +1105,7 @@ ICA.addUnit({
       "**[[algorithmic-bias|Algorithmic bias]]** means an automated system gives systematically worse or unfair results for some groups. The first way it hides is inside an average.",
       {ex:"A face system is tested on 1,000 photos:\n  900 from group A, 99% correct → 891 correct\n  100 from group B, 65% correct →  65 correct\n\nOverall: (891 + 65) ÷ 1,000 = 956 ÷ 1,000 = 95.6% correct\n\nThe system looks excellent overall. But group B gets\nan error about 1 time in 3, and group A 1 time in 100.", label:"Worked example: 95.6% that hides 65% (invented numbers)", mono:true},
       "This is what the study *Gender Shades* (2018), by Joy Buolamwini and Timnit Gebru, found in real systems. They tested three commercial systems that classify faces as male or female. Darker-skinned women were the most misclassified group, with error rates of up to 34.7%. The highest error rate for lighter-skinned men was 0.8%. The study also showed that common test photo sets were mostly of lighter-skinned faces, so overall scores looked good.",
-      "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab practice sheet and tap **Clear the sheet** twice if it isn’t empty. Type `900` in A1 and `0.99` in B1. Type `100` in A2 and `0.65` in B2. In C1 type `=A1*B1`, then **Copy down ↓** 1 row. In C3 type `=SUM(C1:C2)/SUM(A1:A2)`. Expected: **0.956**. Set **Show as** to **Percent** for C3 (on a phone, **Show as** is below the keys, so scroll down to find it): **95.6%**.",
       "Now change B2 to `0.35`, so group B is wrong almost 2 times in 3. Expected: C3 becomes **0.926** (92.6%). The overall figure still looks high.",
       {lab:"practice", t:"Your turn 1: an overall accuracy that hides a group (practice sheet)"}
@@ -1124,9 +1115,9 @@ ICA.addUnit({
       "R counts each TRUE as 1 and each FALSE as 0. So `mean()` of TRUE and FALSE values gives the share of TRUEs. For example, TRUE, TRUE, FALSE, TRUE gives (1 + 1 + 0 + 1) ÷ 4 = 0.75: right 75% of the time. `tapply()`, from Unit 8, does the same for each group separately."
     ]},
     {h:"Accuracy by group in R", body:[
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Open the R scratchpad and delete what is in the box. Copy the first block (12 invented test results: the group, and whether the system was correct), then type the two lines under it yourself and tap **▶ Run**.",
-      {lab:"dl-scratch", t:"Open the R scratchpad (works on a phone). To come back, use your browser’s Back button."},
+      {lab:"dl-scratch", t:"Open the R scratchpad. To come back, use your browser’s Back button."},
       {code:"faces <- read.csv(text = \"group,correct\nA,TRUE\nA,TRUE\nA,TRUE\nA,TRUE\nA,TRUE\nA,TRUE\nA,TRUE\nA,TRUE\nB,TRUE\nB,FALSE\nB,TRUE\nB,FALSE\")", lang:"r", label:"Copy this (12 test results)"},
       {code:"mean(faces$correct)\ntapply(faces$correct, faces$group, mean)", lang:"r", label:"Type this"},
       {code:"[1] 0.8333333\n  A   B \n1.0 0.5", lang:"txt", label:"Output"},
@@ -1151,7 +1142,7 @@ ICA.addUnit({
         ["Ethics","Indigenous peoples’ rights and wellbeing come first at every stage"]
       ]},
       "FAIR is about **data**: can people and computers find and reuse them? CARE is about **people and purpose**: who benefits, and who decides? The CARE authors want data stewards (the people who look after data) to follow FAIR and CARE together. In practice that can mean agreements with a community before collecting, shared decisions about access, and sharing the benefits.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "A university team recorded stories told by elders of an Indigenous community, in the community’s language. A funder asks for the recordings to be shared openly. In your notes app, write two decisions the team could make that follow the CARE principles and still meet FAIR. A model answer is at the start of the next part."
     ]},
     {h:"The end of the Data Literacy track", body:[
@@ -1195,7 +1186,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Close the track with a plan of your own. **Works on a phone.**", tasks:[
-     {t:"Plan your own small data project (works on a phone, about 25 minutes)", how:["Write one question you care about.","Name an open dataset that could help, its license, and how you’d cite it.","Name one limitation, and one group the data might leave out or count wrongly.","If the data feed any kind of ranking or decision, name what is measured and what it stands in for. If they don’t, write “no proxy”.","**Example** (yours can be this short):\n**My question:** Has life expectancy in my country risen faster than in its neighbors since 2000? **Dataset:** World Bank indicator “Life expectancy at birth, total (years)” (SP.DYN.LE00.IN). **License and citation:** CC BY 4.0; World Bank. (n.d.). Life expectancy at birth, total (years) (Indicator SP.DYN.LE00.IN) [Data set]. Retrieved [date], from [link]. **A limitation:** some years are estimates, not counts. **Who might be missing:** groups with poor birth and death records, such as people in remote areas. **Any proxy:** no proxy; I only compare countries."], write:"My question… Dataset… License and citation… A limitation… Who might be missing… Any proxy…"}
+     {t:"Plan your own small data project", how:["Write one question you care about.","Name an open dataset that could help, its license, and how you’d cite it.","Name one limitation, and one group the data might leave out or count wrongly.","If the data feed any kind of ranking or decision, name what is measured and what it stands in for. If they don’t, write “no proxy”.","**Example** (yours can be this short):\n**My question:** Has life expectancy in my country risen faster than in its neighbors since 2000? **Dataset:** World Bank indicator “Life expectancy at birth, total (years)” (SP.DYN.LE00.IN). **License and citation:** CC BY 4.0; World Bank. (n.d.). Life expectancy at birth, total (years) (Indicator SP.DYN.LE00.IN) [Data set]. Retrieved [date], from [link]. **A limitation:** some years are estimates, not counts. **Who might be missing:** groups with poor birth and death records, such as people in remote areas. **Any proxy:** no proxy; I only compare countries."], write:"My question… Dataset… License and citation… A limitation… Who might be missing… Any proxy…"}
    ], proof:"A one-paragraph plan for your own data project, with source, license, citation, limits and who might be missing."},
    read:[
     {book:"datafem", where:"Chapter 4, “What Gets Counted Counts”", note:"On categories and who is counted. Optional."}

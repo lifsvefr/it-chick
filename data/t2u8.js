@@ -29,7 +29,6 @@ ICA.addUnit({
    learn:[
     {h:"What Python is, and what it’s for", body:[
       {lead:"Python is a programming language designed to be easy to read. People use it for many different jobs."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the Apply project at the end (about 10 minutes). Every hands-on task **works on a phone**. Installing Python on a computer is optional and takes about 15 minutes more.",
       "A **programming language** is a precise way of writing instructions for a computer. Python’s instructions look a lot like short English sentences, with few symbols. That is one reason it is so often the first language people learn. It was created by Guido van Rossum and first released in 1991. The name comes from the comedy series *Monty Python’s Flying Circus*, not the snake (though the snake became the logo).",
       {table:[
         ["Kind of job","An everyday example"],
@@ -69,13 +68,13 @@ ICA.addUnit({
       ]},
       "Single quotes `'…'` and double quotes `\"…\"` mean the same thing in Python. Pick one style and keep to it. Python is also **case-sensitive**: it treats capital and small letters as different, so `print` works and `Print` doesn’t.",
       "In code, **`*` means multiply**, because a keyboard has no × sign. So `7 * 6` means 7 × 6, which is 42. You’ll meet the other math signs in the next lesson.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** below to open the Scratchpad, press **Clear**, and type these three lines:",
       {code:['print("Hello! I am learning Python.")','print("7 x 6 =", 7 * 6)','print("100 - 1 =", 100 - 1)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       "Press **▶ Run**. You should see:",
       {ex:"Hello! I am learning Python.\n7 x 6 = 42\n100 - 1 = 99", label:"Expected output", mono:true},
       "Now change `7 * 6` to `7 * 8` and the text `\"7 x 6 =\"` to `\"7 x 8 =\"`. Run it again. The second line should now say `7 x 8 = 56`. If you see an error instead, compare your line with the one above, symbol by symbol.",
-      {lab:"pl-hello", t:"Challenge 1, Say hello: print two lines exactly, then press Check (works on a phone)"}
+      {lab:"pl-hello", t:"Challenge 1, Say hello: print two lines exactly, then press Check"}
     ]},
     {h:"Two ways to talk to Python: the REPL and scripts", body:[
       "On a computer, there are two ways to run Python. Knowing both helps you understand what the Lab does.",
@@ -86,7 +85,7 @@ ICA.addUnit({
       "The big difference: in the REPL, every line’s result is shown automatically. In a script, **nothing is shown unless you ask** with `print()`. A script line that only says `2 + 3` is worked out, and then the result is thrown away.",
       {fig:'<svg viewBox="0 0 340 420"><defs><marker id="t2u8a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">1. The REPL: one line at a time</text><rect class="d-panel" x="10" y="28" width="320" height="106" rx="8" stroke-width="1.5"/><text class="mono" x="24" y="52">&gt;&gt;&gt; 2 + 3</text><text class="mono" x="24" y="72">5</text><text class="mono" x="24" y="98">&gt;&gt;&gt; "Hello"</text><text class="mono" x="24" y="118">\'Hello\'</text><text class="s" x="200" y="62">result shown</text><text class="s" x="200" y="78">automatically</text><text class="s" x="10" y="156">Good for trying ideas. Lost when you close it.</text><text x="10" y="196">2. A script: a whole file at once</text><rect class="d-lup" x="10" y="208" width="150" height="86" rx="8" stroke-width="1.5"/><text class="s" x="22" y="228">hello.py</text><text class="mono" x="22" y="254">2 + 3</text><text class="mono" x="22" y="278">print("Hi")</text><path class="d-ink" d="M164,251 L200,251" stroke-width="2" marker-end="url(#t2u8a1)"/><rect class="d-gold" x="204" y="230" width="126" height="42" rx="8" stroke-width="1.5"/><text x="267" y="249" text-anchor="middle">python3</text><text x="267" y="265" text-anchor="middle">hello.py</text><path class="d-ink" d="M267,272 L267,318" stroke-width="2" marker-end="url(#t2u8a1)"/><rect class="d-sage" x="204" y="322" width="126" height="40" rx="8" stroke-width="1.5"/><text class="mono" x="267" y="347" text-anchor="middle">Hi</text><text class="s" x="10" y="326">2 + 3 is worked out,</text><text class="s" x="10" y="342">then thrown away:</text><text class="s" x="10" y="358">only print() shows output.</text><text class="s" x="10" y="398">Saved in a file, so you can run it again.</text></svg>', alt:"Two panels. First, the REPL: after the >>> prompt the learner types 2 + 3 and Python shows 5. The learner types \"Hello\" and Python shows 'Hello'. Results are shown automatically. This is good for trying ideas, but the work is lost when the REPL is closed. Second, a script: a file hello.py containing 2 + 3 and print(\"Hi\") is run with python3 hello.py. The only output is Hi, because 2 + 3 is worked out and thrown away. Only print() shows output. The file is saved and can be run again.", cap:"The REPL shows every result. A script shows only what you `print()`."},
       "**The Python Lab works like a script.** It runs everything in the editor at once, and it shows only what you `print()`.",
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       "First, on paper or in your head: which of these four lines will show something? Then type them into the Scratchpad and press **▶ Run** to check.",
       {code:['10 + 5','print(10 + 5)','print("10 + 5")','"10 + 5"'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"15\n10 + 5", label:"Expected output", mono:true},
@@ -108,7 +107,7 @@ ICA.addUnit({
     {h:"Errors: break it on purpose", body:[
       "Everyone who writes code sees error messages every day. An error is Python telling you what it couldn’t understand. It is not a sign that you are bad at this. The fastest way to stop fearing errors is to cause a few on purpose.",
       "When Python can’t run a line, it stops and shows an error. The Lab shows the **error type** (such as `NameError`), the **line number**, the line itself, and then **Python says:** followed by Python’s own message. Under that, it explains the message in plain words.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type these two lines into the Scratchpad and press **▶ Run**. You should see `Hello` and then `Bye`.",
       {code:['print("Hello")','print("Bye")'].join("\n"), lang:"py", label:"Start with this", pylab:"pl-hello"},
       "Now make one change at a time. After each one, press **▶ Run**, compare what you see with the table, then undo the change.",
@@ -191,8 +190,8 @@ ICA.addUnit({
       {id:"t2u8-l1-x8", type:"explain", q:"At the `>>>` prompt, typing `2 + 3` shows 5. But a script file containing only the line `2 + 3` shows nothing when you run it. Explain why.", size:"2–3 sentences", hint:"Which of the two shows each line’s result automatically?", model:"The REPL (the `>>>` prompt) is for trying one idea at a time, and it shows the result of every line automatically. A script runs the whole file at once and shows nothing unless you ask with `print()`. Python still works out `2 + 3` in the script, but the result is thrown away. Writing `print(2 + 3)` makes the script display 5.", points:["Says the REPL shows each line’s result automatically", "Says a script shows only what you `print()`", "Says the calculation still happens but its result isn’t shown", "Gives the fix: `print(2 + 3)`"]}
    ],
    apply:{intro:"Write a first program of your own. If you have a computer, you can also install Python there (optional).", tasks:[
-     {t:"Your own first program (works on a phone, about 10 minutes)", how:["Open the Scratchpad in the Python Lab (or an editor on a computer).","Write a comment on line 1 that says what the program does.","Add three `print()` lines. Line 1: a greeting in your own words. Line 2: an empty `print()`. Line 3: the number of days in 3 weeks, worked out with `*` (`3 * 7`).","Press **▶ Run**. For a greeting “Hi, I am Ana.” you should see that line, an empty line, then `Days in 3 weeks: 21` if you wrote `print(\"Days in 3 weeks:\", 3 * 7)`."], write:"Paste your program and its output."},
-     {t:"Optional: install Python on a computer (needs a computer, about 15 minutes)", how:{
+     {t:"Your own first program", how:["Open the Scratchpad in the Python Lab (or an editor on a computer).","Write a comment on line 1 that says what the program does.","Add three `print()` lines. Line 1: a greeting in your own words. Line 2: an empty `print()`. Line 3: the number of days in 3 weeks, worked out with `*` (`3 * 7`).","Press **▶ Run**. For a greeting “Hi, I am Ana.” you should see that line, an empty line, then `Days in 3 weeks: 21` if you wrote `print(\"Days in 3 weeks:\", 3 * 7)`."], write:"Paste your program and its output."},
+     {t:"Optional: install Python on a computer (needs a computer)", how:{
        win:["These steps are for Windows 10 and Windows 11. Go to **python.org/downloads** and get the **Python install manager**, or install “Python Install Manager” from the Microsoft Store.","Open **Terminal** (or PowerShell) from the Start menu.","Type `py --version` and press [[kbd:Enter]]. The first time, it may download the latest Python, which can take a minute. You should see something like `Python 3.15.2`. Any 3.x number is fine.","Type `py` to open the REPL. Try `2 + 3`, then type `exit()` to leave."],
        mac:["Go to **python.org/downloads** and download the macOS installer. Open it and follow the steps.","Open **Terminal** (Applications → Utilities, or search with Spotlight, [[kbd:Cmd]] + [[kbd:Space]]).","Type `python3 --version` and press [[kbd:Return]]. You should see something like `Python 3.15.2`. Any 3.x number is fine.","Type `python3` to open the REPL. Try `2 + 3`, then `exit()` to leave."],
        chromeos:["Open **Settings → About ChromeOS → Developers** and turn on the **Linux development environment**. (On a school or work Chromebook this may be blocked; use the Python Lab instead.)","Open the **Terminal** app and choose **penguin** (the Linux container).","Type `python3 --version`. Python 3 is usually already there.","Type `python3` to open the REPL. Try `2 + 3`, then `exit()` to leave."],
@@ -217,7 +216,6 @@ ICA.addUnit({
    learn:[
     {h:"Every value has a type", body:[
       {lead:"Everything a program works with is a value, and each value has a type. The type decides what you can do with it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the two Apply projects at the end (about 20 minutes). Everything **works on a phone**.",
       "You can multiply two numbers, but what would it mean to multiply two names? So Python keeps track of what kind of thing each value is. These are the types you’ll use first:",
       {table:[
         ["Type","Examples","Used for"],
@@ -237,7 +235,7 @@ ICA.addUnit({
       {code:['print(2.5 * 2)','print(2,5 * 2)'].join("\n"), lang:"py", label:"Dot or comma?", pylab:"pl-hello"},
       {ex:"5.0\n2 10", label:"What it prints", mono:true},
       "The first line multiplies 2.5 by 2. The second line gives `print()` two separate values: 2, and 5 × 2. So always type decimals with a dot.",
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "In the Scratchpad, type these three lines and press **▶ Run**:",
       {code:['print(type(7))','print(type(7.0))','print(type("7"))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"<class 'int'>\n<class 'float'>\n<class 'str'>", label:"Expected output", mono:true},
@@ -263,7 +261,7 @@ ICA.addUnit({
       {code:'print(135 // 60, "h", 135 % 60, "min")', lang:"py", label:"135 minutes in hours and minutes", pylab:"pl-hello"},
       {ex:"2 h 15 min", label:"What it prints", mono:true},
       "`%` also tells you whether a number divides evenly. `n % 2` is 0 for an even number and 1 for an odd one.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "First work out on paper: 23 cookies go onto plates of 4. How many full plates, and how many cookies are left? Then type this in the Scratchpad and run it:",
       {code:['print(23 / 4)','print(23 // 4)','print(23 % 4)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"5.75\n5\n3", label:"Expected output", mono:true},
@@ -283,7 +281,7 @@ ICA.addUnit({
         "Then `+` and `-`, from left to right."
       ]},
       "So `2 + 3 * 4` is 14: Python multiplies 3 × 4 first, then adds 2. If you want the addition first, use brackets: `(2 + 3) * 4` is 20. When you are not sure, add brackets. They never hurt.",
-      {h:"Your turn 3 · works on a phone · about 3 minutes"},
+      {h:"Your turn 3"},
       "Work out each answer on paper first. Then type the lines in the Scratchpad and check:",
       {code:['print(1 + 2 * 5)','print((1 + 2) * 5)','print(2 ** 3 * 2)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"11\n15\n16", label:"Expected output", mono:true},
@@ -302,7 +300,7 @@ ICA.addUnit({
       ]},
       "Neither is a mistake on your part. For most jobs the difference is a cent at most.",
       {key:"`round(2.5)` is 2 and `round(3.5)` is 4: exact halves go to the even number. Use `round()` to tidy results for display."},
-      {h:"Your turn 4 · works on a phone · about 2 minutes"},
+      {h:"Your turn 4"},
       "Predict, then check in the Scratchpad:",
       {code:['print(round(7.5))','print(round(8.5))','print(round(9.876, 1))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"8\n8\n9.9", label:"Expected output", mono:true},
@@ -353,9 +351,9 @@ ICA.addUnit({
       {t:"2.5 3.5", why:"`round()` with one argument always rounds to a whole number."}
     ]}
    ],
-   apply:{intro:"Use the Lab as a calculator. Both tasks work on a phone.", tasks:[
-     {t:"Calculator warm-up (works on a phone, about 10 minutes)", how:["Open the Scratchpad. Wrap each of these in `print()` and run them: `17 / 5`, `17 // 5`, `17 % 5`, `2 ** 8`, `10 ** 3`, `0.1 + 0.2`.","Expected: `3.4`, `3`, `2`, `256`, `1000`, `0.30000000000000004`.","Try `round(0.5)`, `round(1.5)`, `round(2.5)` and `round(3.5)`. Expected: `0`, `2`, `2`, `4`. Can you see the even-number pattern?","Try `print(type(17 / 5))` and `print(type(17 // 5))`. Expected: `<class 'float'>` and `<class 'int'>`."], write:"Which result surprised you most, and why does it happen?"},
-     {t:"Time and money in one line each (works on a phone, about 10 minutes)", how:["Print 500 seconds as minutes and seconds with `//` and `%`, like the 135-minute example. Expected: `8 min 20 s`.","Three friends share a bill of 47.80. Print each share, rounded to 2 decimal places, with `round(47.80 / 3, 2)`. Expected: `15.93`.","Print your age in months with `*`. Check the answer on paper."], write:"Paste your three lines and their output."}
+   apply:{intro:"Use the Lab as a calculator.", tasks:[
+     {t:"Calculator warm-up", how:["Open the Scratchpad. Wrap each of these in `print()` and run them: `17 / 5`, `17 // 5`, `17 % 5`, `2 ** 8`, `10 ** 3`, `0.1 + 0.2`.","Expected: `3.4`, `3`, `2`, `256`, `1000`, `0.30000000000000004`.","Try `round(0.5)`, `round(1.5)`, `round(2.5)` and `round(3.5)`. Expected: `0`, `2`, `2`, `4`. Can you see the even-number pattern?","Try `print(type(17 / 5))` and `print(type(17 // 5))`. Expected: `<class 'float'>` and `<class 'int'>`."], write:"Which result surprised you most, and why does it happen?"},
+     {t:"Time and money in one line each", how:["Print 500 seconds as minutes and seconds with `//` and `%`, like the 135-minute example. Expected: `8 min 20 s`.","Three friends share a bill of 47.80. Print each share, rounded to 2 decimal places, with `round(47.80 / 3, 2)`. Expected: `15.93`.","Print your age in months with `*`. Check the answer on paper."], write:"Paste your three lines and their output."}
    ], proof:"Results of the calculator warm-up, with one surprise explained. Three one-line calculations that give the expected answers."},
    read:[
      {book:"atbs", where:"Chapter 1, “Python Basics”: “Entering Expressions into the Interactive Shell” and “The Integer, Floating-Point, and String Data Types”"},
@@ -374,7 +372,6 @@ ICA.addUnit({
    learn:[
     {h:"Variables: labels on values", body:[
       {lead:"A variable is a name that refers to a value, so you can use the value again later."},
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice includes the Your turn tasks, the Lab challenges, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "You create a **[[py-variable|variable]]** with `=`. Read this example line by line:",
       {code:['city = "Lagos"','price = 4.5','price = price * 2','print(city, price)'].join("\n"), lang:"py", label:"Creating and changing variables", pylab:"pl-hello"},
       {ex:"Lagos 9.0", label:"What it prints", mono:true},
@@ -393,7 +390,7 @@ ICA.addUnit({
       {code:['minutes = 135','hours = minutes // 60','left = minutes % 60','print(hours, "h", left, "min")'].join("\n"), lang:"py", label:"Minutes with variables", pylab:"pl-hello"},
       {ex:"2 h 15 min", label:"What it prints", mono:true},
       "To do the same for 200 minutes, you change only the first line.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Type this in the Scratchpad and run it:",
       {code:['apples = 5','print("Apples:", apples)','apples = apples + 3','print("Apples:", apples)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Apples: 5\nApples: 8", label:"Expected output", mono:true},
@@ -426,13 +423,13 @@ ICA.addUnit({
         "Forget the `f`, and the braces are printed as they are: `\"{name}\"` shows `{name}`."
       ]},
       "You can also join text with `+`, as in `\"Hi \" + name`. That works for text only. `\"Age: \" + 30` is a TypeError, because Python won’t join text and a number. An f-string turns the number into text for you.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Type this in the Scratchpad and run it:",
       {code:['name = "Sione"','cups = 4','price = 1.75','print(f"{name} buys {cups} cups for {cups * price:.2f}")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Sione buys 4 cups for 7.00", label:"Expected output", mono:true},
       "Now delete the `f` before the quote and run it again. You should see the braces printed as they are: `{name} buys {cups} cups for {cups * price:.2f}`. Put the `f` back.",
-      {lab:"pl-variables", t:"Challenge 2, Variables and f-strings: make two variables and print a sentence with them (works on a phone)"},
-      {lab:"pl-math", t:"Challenge 3, Split the bill: work out a share with `/` and `round()`, using variables (works on a phone)"},
+      {lab:"pl-variables", t:"Challenge 2, Variables and f-strings: make two variables and print a sentence with them"},
+      {lab:"pl-math", t:"Challenge 3, Split the bill: work out a share with `/` and `round()`, using variables"},
       {key:"**Halfway: a good place for a break.** So far: `=` ties a name to a value, names use snake_case, and an f-string puts values into text, with `:.2f` for money. Next: asking questions with `input()` and turning the answers into numbers. If you stop here, the app remembers this card."}
     ]},
     {h:"input(): asking the user", body:[
@@ -458,13 +455,13 @@ ICA.addUnit({
         "`int(\"3.5\")` stops with a **ValueError**, because \"3.5\" isn’t written as a whole number. A ValueError means the type is right (text) but Python can’t use this value. Use `float()` for answers that may have decimals. `int(\"thirty\")` is a ValueError too: Python can’t read words as numbers.",
         "`float(\"2,5\")` is also a ValueError. Python only reads a dot as the decimal point, so ask people to type `2.5`."
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Forgetting to convert is the classic beginner bug. See it for yourself. Type this in the Scratchpad:",
       {code:['a = input("First number: ")','b = input("Second number: ")','print(a + b)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       "In the input box, type `3` on the first line and `4` on the second. Press **▶ Run**. You should see:",
       {ex:"First number: 3\nSecond number: 4\n34", label:"Expected output", mono:true},
       "Both answers are text, and `+` joins text. Now fix the last line to `print(int(a) + int(b))` and run again. The last line should now say `7`.",
-      {lab:"pl-input", t:"Challenge 4, Ask a question: ask for a name and an age, then reply (works on a phone)"}
+      {lab:"pl-input", t:"Challenge 4, Ask a question: ask for a name and an age, then reply"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -500,8 +497,8 @@ ICA.addUnit({
       {id:"t2u8-l2-x8", type:"explain", q:"A program runs `price = 4`, then `old_price = price`, then `price = price + 1`. Explain why `old_price` is still 4, using the idea of a variable as a label.", hint:"Does `=` copy a box, or tie a name to a value? Which side does Python work out first?", model:"A variable is a label tied to a value, not a box that holds it, and `=` means “make this name refer to this value”. `price = 4` ties the label `price` to 4. `old_price = price` ties a second label to that same value, 4. In `price = price + 1`, Python first works out the right-hand side, 4 + 1 = 5, then moves the `price` label to 5. Only that label moves; `old_price` is still tied to 4.", points:["Describes a variable as a name (label) tied to a value", "Says `=` makes the name refer to a value", "Says the right-hand side is worked out first", "Says moving one label doesn’t move the other"]}
    ],
    apply:{intro:"Write two small programs with variables, f-strings and input. Both work in the Python Lab on a phone.", tasks:[
-     {t:"A receipt with f-strings (works on a phone, about 10 minutes)", how:["Make three variables: an item’s name, its price and how many were bought. For example `item = \"notebook\"`, `price = 3.20`, `qty = 4`.","Work out the total in a new variable: `total = price * qty`.","Print a line with an f-string and `:.2f`. For the example, `print(f\"{qty} x {item} = {total:.2f}\")` shows `4 x notebook = 12.80`.","Change the quantity to 5 and run again. Expected: `5 x notebook = 16.00`."], write:"Paste your program and its output."},
-     {t:"Ask, convert, answer (works on a phone, about 15 minutes)", how:["Write a program that asks for a name and a number of minutes with `input()`.","Convert the minutes with `int()`, then work out hours and minutes with `//` and `%`.","Print something like `Kenji, 135 minutes is 2 h 15 min.` With `Kenji` and `135` in the input box, check that you see exactly that.","Now put `two hours` on the second line of the input box instead of a number. Run it and read the error. Expected: `ValueError`, and Python says `invalid literal for int() with base 10: 'two hours'`."], write:"Paste your program, one run, and the error message from the last step."}
+     {t:"A receipt with f-strings", how:["Make three variables: an item’s name, its price and how many were bought. For example `item = \"notebook\"`, `price = 3.20`, `qty = 4`.","Work out the total in a new variable: `total = price * qty`.","Print a line with an f-string and `:.2f`. For the example, `print(f\"{qty} x {item} = {total:.2f}\")` shows `4 x notebook = 12.80`.","Change the quantity to 5 and run again. Expected: `5 x notebook = 16.00`."], write:"Paste your program and its output."},
+     {t:"Ask, convert, answer", how:["Write a program that asks for a name and a number of minutes with `input()`.","Convert the minutes with `int()`, then work out hours and minutes with `//` and `%`.","Print something like `Kenji, 135 minutes is 2 h 15 min.` With `Kenji` and `135` in the input box, check that you see exactly that.","Now put `two hours` on the second line of the input box instead of a number. Run it and read the error. Expected: `ValueError`, and Python says `invalid literal for int() with base 10: 'two hours'`."], write:"Paste your program, one run, and the error message from the last step."}
    ], proof:"A receipt program with a two-decimal total. A program that converts typed minutes, plus the ValueError it gives for words."},
    read:[
      {book:"atbs", where:"Chapter 1, “Python Basics”: “Storing Values in Variables” and “Dissecting the Program” (including “The input() Function” and “The str(), int(), and float() Functions”)"},
@@ -521,7 +518,6 @@ ICA.addUnit({
    learn:[
     {h:"Comparisons give True or False", body:[
       {lead:"A program makes decisions by asking yes-or-no questions. Python answers each one with True or False."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "These questions are **comparisons**. Each one gives a [[boolean]] value: `True` or `False`, with a capital letter and no quotes.",
       {table:[
         ["Operator","Asks","Example → result"],
@@ -538,7 +534,7 @@ ICA.addUnit({
         "Text comparisons are **case-sensitive**: `\"Yes\" == \"yes\"` is `False`. Capitals come before small letters. That is why `\"apple\" < \"Banana\"` is `False`, as in the **Guess first** question at the start of this lesson.",
         "You can chain comparisons the way math does: `18 <= age < 65` means “at least 18 and under 65”."
       ]},
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "Predict each answer, then type the lines in the Scratchpad and run them:",
       {code:['print(5 > 3)','print(5 == 5.0)','print("5" == 5)','print("Yes" == "yes")','print(10 != 10)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"True\nTrue\nFalse\nFalse\nFalse", label:"Expected output", mono:true}
@@ -560,7 +556,7 @@ ICA.addUnit({
       {ex:"Not too hot.\nHave a nice day.", label:"What it prints", mono:true},
       "`else:` lines up with `if`, at the left edge, and ends with a colon too. Exactly one of the two blocks runs, never both.",
       {tip:"**How the Lab indents for you.** When you press [[kbd:Enter]] after a line that ends with a colon, the Lab starts the next line with four spaces. When you press [[kbd:Enter]] after an indented line, the new line keeps the same spaces. So **don’t type the spaces you see in the lesson**: the Lab adds them. To end a block, press [[kbd:Backspace]] once (on a phone, tap **⌫** once): inside an indent, it removes all four spaces. The **⇤** key above the keyboard does the same, and **⇥** adds four spaces."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type the `if`/`else` program above in the Scratchpad, key by key:",
       {ol:[
         "Type `temp = 18` and press [[kbd:Enter]].",
@@ -582,7 +578,7 @@ ICA.addUnit({
         ["`IndentationError: unexpected indent`","A line is indented when nothing asked for a block"],
         ["`IndentationError: unindent does not match any outer indentation level`","A line steps back to a level that didn’t exist, such as 3 spaces instead of 4 or 0"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "This program is broken. Type it in the Scratchpad **exactly as shown**, with no spaces before line 3. (After `if score >= 50:` and [[kbd:Enter]], the Lab adds four spaces, so tap **⌫** once before you type `print(\"Pass\")`.) Then press **▶ Run**:",
       {code:['score = 72','if score >= 50:','print("Pass")','print("Done")'].join("\n"), lang:"py", label:"Type this (it is broken on purpose)", pylab:"pl-hello"},
       "You should see `IndentationError` on line 3, and Python says: `expected an indented block after 'if' statement on line 2`. Nothing is printed, because Python found the problem while reading the file. Now tap just before the `p` of `print(\"Pass\")`, tap **⇥** once to add four spaces, and run again:",
@@ -602,7 +598,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 384"><defs><marker id="t2u8a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">if / elif / else: the first True wins</text><rect class="d-lup" x="10" y="32" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="54" text-anchor="middle">age &lt; 12 ?</text><path class="d-ink" d="M160,49 L196,49" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="40">True</text><rect class="d-panel" x="200" y="32" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="54" text-anchor="middle">price = 3</text><path class="d-ink" d="M85,66 L85,94" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="86">False</text><rect class="d-sage" x="10" y="98" width="150" height="34" rx="6" stroke-width="2.5"/><text class="mono" x="85" y="120" text-anchor="middle">age &lt; 18 ?</text><path class="d-ink" d="M160,115 L196,115" stroke-width="2.5" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="106">True</text><rect class="d-sage" x="200" y="98" width="110" height="34" rx="6" stroke-width="2.5"/><text class="mono" x="255" y="120" text-anchor="middle">price = 5</text><path class="d-ink" d="M85,132 L85,160" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="152">False</text><rect class="d-lup" x="10" y="164" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="186" text-anchor="middle">age &gt;= 65 ?</text><path class="d-ink" d="M160,181 L196,181" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="172">True</text><rect class="d-panel" x="200" y="164" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="186" text-anchor="middle">price = 4</text><path class="d-ink" d="M85,198 L85,226" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="218">False</text><rect class="d-soft" x="10" y="230" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="252" text-anchor="middle">else</text><path class="d-ink" d="M160,247 L196,247" stroke-width="2" marker-end="url(#t2u8a3)"/><rect class="d-panel" x="200" y="230" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="252" text-anchor="middle">price = 8</text><path class="d-ink" d="M310,49 L326,49 M310,115 L326,115 M310,181 L326,181 M310,247 L326,247 M326,49 L326,315" stroke-width="1.5"/><path class="d-ink" d="M326,315 L314,315" stroke-width="1.5" marker-end="url(#t2u8a3)"/><rect class="d-gold" x="10" y="298" width="300" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="160" y="320" text-anchor="middle">print(f"Ticket: {price}")</text><text class="s" x="10" y="356">With age = 15 the 1st test is False and the</text><text class="s" x="10" y="372">2nd is True: price = 5, the rest is skipped.</text></svg>', alt:"A flowchart. The test age < 12 leads, if True, to price = 3; if False, down to age < 18, which leads to price = 5 if True; if False, down to age >= 65, leading to price = 4; otherwise else leads to price = 8. All four results join and continue to print(f\"Ticket: {price}\"). The path for age 15 is highlighted: the first test is False, the second True, so price = 5 and the remaining tests are skipped.", cap:"Python tries each test from the top and runs only the first block whose test is True."},
       "**Order matters.** If `age < 18` came before `age < 12`, an 8-year-old would match `age < 18` first and pay 5. Put the narrowest test first.",
       "Try it: in the Scratchpad, change `age` to 8, 40 and 70. You should get `Ticket: 3`, `Ticket: 8` and `Ticket: 4`.",
-      {lab:"pl-if", t:"Challenge 5, What should I wear?: three choices by temperature, with `if`, `elif` and `else` (works on a phone)"}
+      {lab:"pl-if", t:"Challenge 5, What should I wear?: three choices by temperature, with `if`, `elif` and `else`"}
     ]},
     {h:"and, or, not", body:[
       "Combine questions with three words:",
@@ -619,7 +615,7 @@ ICA.addUnit({
       {code:['name = ""','if name:','    print(f"Welcome, {name}!")','else:','    print("Please type your name.")'].join("\n"), lang:"py", label:"Checking for an empty answer", pylab:"pl-hello"},
       {ex:"Please type your name.", label:"What it prints", mono:true},
       "`name` is an empty string, so `if name:` counts as False and the `else` block runs. With `name = \"Ana\"` it would print `Welcome, Ana!`.",
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       "Predict what this prints, then type it in the Scratchpad and check. After each indented `print(…)` line, press [[kbd:Enter]] and tap **⌫** once before you type `elif` or `else`.",
       {code:['age = 16','has_ticket = True','if age >= 18 and has_ticket:','    print("Come in.")','elif has_ticket:','    print("Come in with an adult.")','else:','    print("Buy a ticket first.")'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"Come in with an adult.", label:"Expected output", mono:true},
@@ -659,8 +655,8 @@ ICA.addUnit({
       {id:"t2u8-l3-x8", type:"explain", q:"Explain why indentation matters in Python in a way it doesn’t in many other languages. Use an `if` block as your example.", hint:"What marks which lines belong to an `if` in Python?", model:"In many languages, indentation is only tidiness. In Python, the indentation itself is the grammar. The lines indented under a line ending in a colon form a block. The block ends when the indentation goes back. Take `if temp > 30:` followed by two indented `print` lines and one unindented one. The indented lines run only when the test is True. The last line runs every time. Moving a line in or out changes what the program does. Inconsistent indentation causes an IndentationError. The standard is four spaces.", points:["Says that in Python indentation decides which lines belong to a block", "Mentions the colon at the end of the `if` line", "Uses an example to show indented lines run only when the test is True", "Mentions IndentationError or the four-space standard"]}
    ],
    apply:{intro:"Write two decision programs and test them at their edges. Both work in the Python Lab on a phone.", tasks:[
-     {t:"A grade chooser (works on a phone, about 15 minutes)", how:["Start with `score = 72` on line 1.","Write one `if`, two `elif`s and an `else`: 80 or more prints `A`, 65 or more prints `B`, 50 or more prints `C`, anything else prints `Not yet`. Put the highest band first.","Test by changing line 1. Expected: 80 → `A`, 79 → `B`, 65 → `B`, 50 → `C`, 49 → `Not yet`.","Now swap the `>= 80` and `>= 50` lines and test 90 again. What does it print, and why?"], write:"Paste your program, your five tests, and what went wrong when the order changed."},
-     {t:"Free delivery (works on a phone, about 10 minutes)", how:["Make two variables: `total = 35` and `is_member = False`.","Print `Free delivery` when the total is at least 50 **or** the customer is a member. Otherwise print `Delivery costs 4.99`.","Test four cases: 35 and False → `Delivery costs 4.99`; 60 and False → `Free delivery`; 35 and True → `Free delivery`; 50 and False → `Free delivery`."], write:"Paste your program and the four results."}
+     {t:"A grade chooser", how:["Start with `score = 72` on line 1.","Write one `if`, two `elif`s and an `else`: 80 or more prints `A`, 65 or more prints `B`, 50 or more prints `C`, anything else prints `Not yet`. Put the highest band first.","Test by changing line 1. Expected: 80 → `A`, 79 → `B`, 65 → `B`, 50 → `C`, 49 → `Not yet`.","Now swap the `>= 80` and `>= 50` lines and test 90 again. What does it print, and why?"], write:"Paste your program, your five tests, and what went wrong when the order changed."},
+     {t:"Free delivery", how:["Make two variables: `total = 35` and `is_member = False`.","Print `Free delivery` when the total is at least 50 **or** the customer is a member. Otherwise print `Delivery costs 4.99`.","Test four cases: 35 and False → `Delivery costs 4.99`; 60 and False → `Free delivery`; 35 and True → `Free delivery`; 50 and False → `Free delivery`."], write:"Paste your program and the four results."}
    ], proof:"Two working decision programs, each tested on its edges, and a note on what changing the order of tests broke."},
    read:[
      {book:"atbs", where:"Chapter 2, “if-else and Flow Control” (Boolean values, comparison and Boolean operators, blocks of code, `if`, `else` and `elif`)"},
@@ -679,7 +675,6 @@ ICA.addUnit({
    learn:[
     {h:"Methods: actions that belong to text", body:[
       {lead:"Python text comes with ready-made tools for common jobs, such as removing extra spaces or changing capitals."},
-      "**Time for this lesson:** about 12 minutes of reading and about 55 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "These tools are called **[[py-method|methods]]**. A method is a function that belongs to a value. You call it by writing the value, a **dot**, the method’s name and round brackets: `\"Tea\".lower()`. The most useful ones for text:",
       {table:[
         ["Method","Does","Example → result"],
@@ -702,12 +697,12 @@ ICA.addUnit({
         "`answer == \"yes\"` is now True."
       ]},
       "This “strip, then lower” pattern is how programs accept `Yes`, `yes ` and `YES` as the same answer.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Predict each line, then type it in the Scratchpad and run it:",
       {code:['city = "  new york "','print(city.strip().title())','print(city.upper())','print(city.replace(" ", ""))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"New York\n  NEW YORK \nnewyork", label:"Expected output", mono:true},
       "Line 3 keeps the outer spaces, because it has no `strip()`. Line 4 replaces every space, including the one in the middle, with nothing (`\"\"`, an empty string).",
-      {lab:"pl-strings", t:"Challenge 6, Tidy a name: clean up a typed name and make a username (works on a phone)"}
+      {lab:"pl-strings", t:"Challenge 6, Tidy a name: clean up a typed name and make a username"}
     ]},
     {h:"split() and join(): text to pieces and back", body:[
       "`split()` cuts text into pieces. It gives back a **list**: several values in square brackets, separated by commas, such as `['red', 'green']`. Lesson 6 covers lists fully. For now, a list is an ordered group of values.",
@@ -737,14 +732,14 @@ ICA.addUnit({
         "`word[6]` stops the program with `IndexError: string index out of range`. An **IndexError** means you asked for a position that doesn’t exist: a 6-character string has indexes 0 to 5. Slices are more forgiving: `word[2:99]` gives `'thon'`."
       ]},
       {tip:"`len(word)` is 6, but the last index is 5. “Length minus one” trips everyone up at first. Drawing the boxes, as above, helps."},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Predict each line on paper. Then type the program in the Scratchpad and check:",
       {code:['word = "sunflower"','print(word[0])','print(word[-1])','print(word[0:3])','print(word[3:])','print(len(word))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"s\nr\nsun\nflower\n9", label:"Expected output", mono:true}
     ]},
     {h:"Putting it together: a forgiving yes-or-no question", body:[
       "Here the text tools meet an `if` from Lesson 4. The program in Your turn 3 accepts `YES`, ` yes ` or `Yes` as the same answer.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Type this in the Scratchpad. After each indented `print(…)` line, press [[kbd:Enter]] and tap **⌫** once before you type `elif` or `else`, as in Lesson 4.",
       {code:['answer = input("Do you want a receipt? ")','answer = answer.strip().lower()','if answer == "yes":','    print("Printing your receipt.")','elif answer == "no":','    print("No receipt.")','else:','    print("Please answer yes or no.")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       "Run it three times, with a different first line in the input box each time. Expected results:",
@@ -793,8 +788,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Investigate a piece of text of your choice. Both tasks work in the Python Lab on a phone.", tasks:[
-     {t:"Text detective (works on a phone, about 15 minutes)", how:["Store a sentence in a variable, such as a line from a song or a recipe: `line = \"Add two cups of rice\"`.","Print its length, its first and last characters, and its first five characters with a slice. For the example: `20`, `A`, `e`, `Add t`.","Use `in` to check whether a word appears, before and after `.lower()`. For the example, `\"add\" in line` is `False` and `\"add\" in line.lower()` is `True`.","Use `.split()` to make a list of its words, then `\"-\".join()` to glue them with hyphens. For the example: `Add-two-cups-of-rice`."], write:"Paste the results. Did anything surprise you?"},
-     {t:"A username maker (works on a phone, about 10 minutes)", how:["Ask for a first name and a last name with two `input()` lines.","Clean both with `.strip().lower()`.","Print a username: the first letter of the first name, then the whole last name. Use `first[0]`.","With ` Amara ` and `OKAFOR` in the input box, you should see `aokafor`."], write:"Paste your program and two test runs."}
+     {t:"Text detective", how:["Store a sentence in a variable, such as a line from a song or a recipe: `line = \"Add two cups of rice\"`.","Print its length, its first and last characters, and its first five characters with a slice. For the example: `20`, `A`, `e`, `Add t`.","Use `in` to check whether a word appears, before and after `.lower()`. For the example, `\"add\" in line` is `False` and `\"add\" in line.lower()` is `True`.","Use `.split()` to make a list of its words, then `\"-\".join()` to glue them with hyphens. For the example: `Add-two-cups-of-rice`."], write:"Paste the results. Did anything surprise you?"},
+     {t:"A username maker", how:["Ask for a first name and a last name with two `input()` lines.","Clean both with `.strip().lower()`.","Print a username: the first letter of the first name, then the whole last name. Use `first[0]`.","With ` Amara ` and `OKAFOR` in the input box, you should see `aokafor`."], write:"Paste your program and two test runs."}
    ], proof:"A string investigation with slices, `in`, `split()` and `join()`, and a username maker that cleans messy typing."},
    read:[
      {book:"atbs", where:"Chapter 8, “Strings and Text Editing”: “Working with Strings” (indexes, slices, `in`) and “Useful String Methods”"},
@@ -813,7 +808,6 @@ ICA.addUnit({
    learn:[
     {h:"Lists: many values under one name", body:[
       {lead:"A list keeps several values in order, under one name, like a numbered shopping list."},
-      "**Time for this lesson:** about 12 minutes of reading and about 75 minutes of practice. The practice includes the Your turn tasks, the Lab challenges, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "You met a list in Lesson 5, when `split()` gave one back. Write a **[[py-list|list]]** in square brackets, with commas between the items. Each item has an index, counting from **0**, just like the characters of a string:",
       {code:['basket = ["eggs", "rice", "tea"]','print(basket[0])','print(basket[-1])','print(len(basket))','basket.append("milk")','basket[1] = "brown rice"','print(basket)'].join("\n"), lang:"py", label:"A shopping list", pylab:"pl-hello"},
       {ex:"eggs\ntea\n3\n['eggs', 'brown rice', 'tea', 'milk']", label:"What it prints", mono:true},
@@ -829,7 +823,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 204"><text class="mono" x="10" y="18">basket = ["eggs", "rice",</text><text class="mono" x="104" y="36">"tea", "milk"]</text><text class="s" x="10" y="62">index:</text><text class="mono" x="62" y="84" text-anchor="middle">0</text><text class="mono" x="134" y="84" text-anchor="middle">1</text><text class="mono" x="206" y="84" text-anchor="middle">2</text><text class="mono" x="278" y="84" text-anchor="middle">3</text><rect class="d-lup" x="26" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="98" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="170" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="242" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><text class="mono" x="62" y="117" text-anchor="middle">"eggs"</text><text class="mono" x="134" y="117" text-anchor="middle">"rice"</text><text class="mono" x="206" y="117" text-anchor="middle">"tea"</text><text class="mono" x="278" y="117" text-anchor="middle">"milk"</text><text class="mono" x="62" y="152" text-anchor="middle">-4</text><text class="mono" x="134" y="152" text-anchor="middle">-3</text><text class="mono" x="206" y="152" text-anchor="middle">-2</text><text class="mono" x="278" y="152" text-anchor="middle">-1</text><text class="s" x="10" y="176">len(basket) is 4; the last index is 3.</text><text class="s" x="10" y="194">basket[4] is an IndexError.</text></svg>', alt:"A list named basket holding \"eggs\", \"rice\", \"tea\" and \"milk\" in four boxes. Above the boxes are their indexes 0, 1, 2 and 3; below them the negative indexes -4, -3, -2 and -1. The note says len(basket) is 4, the last index is 3, and basket[4] is an IndexError.", cap:"A list finds items by position, counted from 0."},
       "Asking for an index that doesn’t exist, such as `basket[4]` in a four-item list, stops the program with `IndexError: list index out of range`.",
       "`in` works on lists too: `\"tea\" in basket` is True if any item **equals** \"tea\". On a list, `in` compares whole items, so `\"tea\" in [\"green tea\"]` is False.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Type this in the Scratchpad and run it:",
       {code:['days = ["Mon", "Tue", "Wed"]','days.append("Thu")','print(days)','print(days[1], days[-1], len(days))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"['Mon', 'Tue', 'Wed', 'Thu']\nTue Thu 4", label:"Expected output", mono:true},
@@ -847,7 +841,7 @@ ICA.addUnit({
         "`prices.sort()` sorts the list itself **in place**, and gives back `None` (Python’s value for “nothing”). So `prices = prices.sort()` throws your list away and leaves `prices` as `None`.",
         "Add `reverse=True` inside the brackets for largest first: `sorted(prices, reverse=True)`."
       ]},
-      {lab:"pl-list", t:"Challenge 7, Total and average: work out a total, a count and an average from a list (works on a phone)"}
+      {lab:"pl-list", t:"Challenge 7, Total and average: work out a total, a count and an average from a list"}
     ]},
     {h:"for loops: once for each item", body:[
       "A **[[py-for-loop|for loop]]** runs some lines once for each item in a list. Read the example, then follow it round by round:",
@@ -866,13 +860,13 @@ ICA.addUnit({
         "After the last item, Python continues with the first line back at the left edge, so `Everyone is in.` prints once."
       ]},
       "Loops also work over text, one character at a time: `for letter in \"tea\":` runs three times.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Type this in the Scratchpad and run it:",
       {code:['colors = ["red", "green", "blue"]','for color in colors:','    print("I like", color)','print("That is", len(colors), "colors.")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"I like red\nI like green\nI like blue\nThat is 3 colors.", label:"Expected output", mono:true},
       "Now tap just before the `p` of the last line and tap **⇥** once, to add four spaces, so it is inside the loop. Run it again and count the lines: there are now six, because `That is 3 colors.` prints in every round.",
-      {lab:"pl-loop", t:"Challenge 8, Loop through a list: print each item with a dash in front (works on a phone)"},
-      {lab:"pl-fix-indent", t:"Challenge 22, Fix: indentation: decide which line belongs inside a loop (works on a phone)"}
+      {lab:"pl-loop", t:"Challenge 8, Loop through a list: print each item with a dash in front"},
+      {lab:"pl-fix-indent", t:"Challenge 22, Fix: indentation: decide which line belongs inside a loop"}
     ]},
     {h:"A running total, and a block inside a block", body:[
       "One of the most useful patterns is the **running total**: start at zero and add each item as you go. A variable used like this is called an **accumulator**.",
@@ -888,7 +882,7 @@ ICA.addUnit({
         "Line 5 (8 spaces) runs only in the rounds where `price > 2` is True: for 2.5 and 3.0.",
         "Line 6 (no spaces) runs once, after the loop."
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Predict the two numbers this prints, then type it in the Scratchpad and check. Pressing [[kbd:Enter]] after a colon adds four more spaces for you, so after `if score >= 50:` the Lab gives 8. After `points += score`, press [[kbd:Enter]] and tap **⌫** twice, to go back to the left edge for the last line.",
       {code:['scores = [45, 80, 62, 30, 95]','passed = 0','points = 0','for score in scores:','    if score >= 50:','        passed += 1','        points += score','print(passed, points)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"3 237", label:"Expected output", mono:true},
@@ -931,8 +925,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build two small list programs. Both work in the Python Lab on a phone.", tasks:[
-     {t:"Your own shopping total (works on a phone, about 15 minutes)", how:["Make a list of five prices from your own shopping, in your own currency, such as `prices = [3.20, 1.10, 4.50, 2.00, 0.80]`.","Use a `for` loop with `total += price` to add them up, and print the total with `:.2f`. For the example: `Total: 11.60`.","Check your loop against `sum(prices)`, also printed with `:.2f`: both should show the same total. (Printed without `:.2f`, the loop may show a tiny difference, such as `11.600000000000001` instead of `11.6`. That is the binary storage from Lesson 2.)","Add a count of the prices over 2, with an `if` inside the loop. For the example: `2`."], write:"Paste your program and its output."},
-     {t:"Sorted guest list (works on a phone, about 10 minutes)", how:["Make a list of five names, out of order.","Print them in alphabetical order with `sorted()`, one name per line, using a `for` loop.","Then add one more name with `append()` and print the list again, sorted. Is the new name in the right place?"], write:"Paste your program and its output."}
+     {t:"Your own shopping total", how:["Make a list of five prices from your own shopping, in your own currency, such as `prices = [3.20, 1.10, 4.50, 2.00, 0.80]`.","Use a `for` loop with `total += price` to add them up, and print the total with `:.2f`. For the example: `Total: 11.60`.","Check your loop against `sum(prices)`, also printed with `:.2f`: both should show the same total. (Printed without `:.2f`, the loop may show a tiny difference, such as `11.600000000000001` instead of `11.6`. That is the binary storage from Lesson 2.)","Add a count of the prices over 2, with an `if` inside the loop. For the example: `2`."], write:"Paste your program and its output."},
+     {t:"Sorted guest list", how:["Make a list of five names, out of order.","Print them in alphabetical order with `sorted()`, one name per line, using a `for` loop.","Then add one more name with `append()` and print the list again, sorted. Is the new name in the right place?"], write:"Paste your program and its output."}
    ], proof:"A shopping total worked out with a loop (and checked with `sum()`), plus a count made with an `if` inside the loop. A sorted guest list."},
    read:[
      {book:"atbs", where:"Chapter 6, “Lists”: “The List Data Type” and “Working with Lists”; Chapter 3, “Loops”: “for Loops and the range() Function” (the `for` part)"},
@@ -951,7 +945,6 @@ ICA.addUnit({
    learn:[
     {h:"Look things up by name", body:[
       {lead:"A list finds things by position. A dictionary finds things by name: the price of tea, or the phone number for Dmitri."},
-      "**Time for this lesson:** about 12 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the two Apply projects at the end (about 30 minutes). Everything **works on a phone**.",
       "A **[[py-dict|dictionary]]** (in Python, a `dict`) holds pairs. Each pair has a **key**, the name you look up, and a **value**, what you find. Write it in curly braces, with a colon between each key and its value, and commas between the pairs:",
       {code:['stock = {"eggs": 12, "rice": 3}','print(stock["eggs"])','stock["tea"] = 5','stock["rice"] = stock["rice"] - 1','print(stock)'].join("\n"), lang:"py", label:"A small stock list", pylab:"pl-hello"},
       {ex:"12\n{'eggs': 12, 'rice': 2, 'tea': 5}", label:"What it prints", mono:true},
@@ -971,7 +964,7 @@ ICA.addUnit({
         "`\"milk\" in stock` asks whether \"milk\" is one of the **keys**. `in` on a dictionary checks keys, not values.",
         "`stock.get(\"milk\", 0)` gives the value for \"milk\" if it exists, and otherwise the default you give, here 0. It never stops with a KeyError."
       ]},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Type this in the Scratchpad and run it:",
       {code:['phone = {"Dmitri": "555-0101", "Ana": "555-0144"}','phone["Mei"] = "555-0199"','print(phone["Ana"])','print(len(phone))','print(phone.get("Tomás", "unknown"))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"555-0144\n3\nunknown", label:"Expected output", mono:true},
@@ -983,7 +976,7 @@ ICA.addUnit({
       {ex:"eggs: 12\nrice: 2\ntea: 5", label:"What it prints", mono:true},
       "This loop has **two** loop variables, with a comma between them. In each round, `.items()` hands over one pair: the first name (`item`) gets the key and the second name (`qty`) gets the value. Round 1: `item` is \"eggs\" and `qty` is 12. You choose both names.",
       "A plain `for item in stock:` gives only the keys: `eggs`, `rice`, `tea`.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Type this in the Scratchpad and run it:",
       {code:['scores = {"Ana": 82, "Kenji": 91, "Mei": 77}','for name, score in scores.items():','    if score >= 80:','        print(name, "passed with", score)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Ana passed with 82\nKenji passed with 91", label:"Expected output", mono:true},
@@ -1005,7 +998,7 @@ ICA.addUnit({
         "Lines 9–10 handle the item with no price, so the program never asks for a missing key.",
         "Line 11 (no spaces) runs once, after the loop. The total is 2.5 + 3.0 + 1.2 + 2.5 = 9.2."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type `grocery.py` in the Scratchpad (or open it with **Try in Python Lab**) and run it. On a phone, the simplest way is:",
       {ol:[
         "Skip the 10 spaces on lines 2 and 4: start them at the left edge. Python accepts that, because the bracket is still open. The spaces only make it neater.",
@@ -1021,7 +1014,7 @@ ICA.addUnit({
       {ex:"{'the': 3, 'cat': 1, 'and': 2, 'hat': 1, 'bat': 1}", label:"What it prints", mono:true},
       "`text.split()` (from Lesson 5) cuts the sentence into a list of words. The first time a word appears, it isn’t a key yet, so the `else` adds it with a count of 1. After that, `counts[word] += 1` adds 1 to its count. Without the `if`, the first `counts[word] += 1` would stop with a KeyError, because there is no count yet to add to.",
       "To count “The” and “the” together, add `.lower()` before `.split()`: `text.lower().split()`. (Punctuation would still stick to words, so “day” and “day.” count separately. Unit 10 deals with messier text.)",
-      {lab:"pl-dict", t:"Challenge 12, Count words: count the words in a typed sentence (works on a phone)"}
+      {lab:"pl-dict", t:"Challenge 12, Count words: count the words in a typed sentence"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1055,8 +1048,8 @@ ICA.addUnit({
       {id:"t2u8-l4-x8", type:"explain", q:"A shop keeps its prices in Python. Explain why a dictionary suits looking up “the price of tea” better than a list, and how to avoid a KeyError when an item is missing.", hint:"A list finds things by position. What does a dictionary find things by?", model:"A list finds things by position, counting from 0, so to get the price of tea you would need to know or search for tea’s place in the list. A dictionary stores pairs of keys and values, such as `prices = {\"tea\": 2.5, \"rice\": 3}`, so `prices[\"tea\"]` looks the price up directly by name, and each key appears only once. Asking for a key that isn’t there, such as `prices[\"milk\"]`, stops the program with a KeyError. Check first with `\"milk\" in prices`, which checks the keys, or use `prices.get(\"milk\", 0)`, which gives a default instead of an error.", points:["Says a list finds items by position (index)", "Says a dictionary looks values up by key (name)", "Says a missing key causes a KeyError", "Gives a way to avoid it: `in` or `get()` with a default"]}
    ],
    apply:{intro:"Build two dictionary programs. Both work in the Python Lab on a phone.", tasks:[
-     {t:"Your own grocery total (works on a phone, about 15 minutes)", how:["Copy `grocery.py` from this lesson.","Change the prices dictionary to five things you buy, in your own currency. Spread it over two or three lines inside the braces.","Put six items in the basket, including one item twice and one item with no price.","Run it and check the total on paper. Then add a line that also prints how many items had a price (count them in the loop)."], write:"Paste your program and its output."},
-     {t:"Count the words in a paragraph (works on a phone, about 15 minutes)", how:["Copy `wordcount.py` and replace the text with a paragraph you like (a recipe, a news paragraph, song lyrics).","Add `.lower()` before `.split()`.","After the loop, print only the words that appear more than once: loop over `counts.items()` with an `if` inside.","Look for words that are counted separately because of punctuation, such as “day” and “day.”."], write:"Which word was most common? What problems did punctuation cause?"}
+     {t:"Your own grocery total", how:["Copy `grocery.py` from this lesson.","Change the prices dictionary to five things you buy, in your own currency. Spread it over two or three lines inside the braces.","Put six items in the basket, including one item twice and one item with no price.","Run it and check the total on paper. Then add a line that also prints how many items had a price (count them in the loop)."], write:"Paste your program and its output."},
+     {t:"Count the words in a paragraph", how:["Copy `wordcount.py` and replace the text with a paragraph you like (a recipe, a news paragraph, song lyrics).","Add `.lower()` before `.split()`.","After the loop, print only the words that appear more than once: loop over `counts.items()` with an `if` inside.","Look for words that are counted separately because of punctuation, such as “day” and “day.”."], write:"Which word was most common? What problems did punctuation cause?"}
    ], proof:"A grocery program with your own prices that handles a missing price. A word count of a real paragraph, with the repeated words listed."},
    read:[
      {book:"atbs", where:"Chapter 7, “Dictionaries and Structuring Data”"},
@@ -1075,7 +1068,6 @@ ICA.addUnit({
    learn:[
     {h:"range(): repeat a set number of times", body:[
       {lead:"To repeat something 10 times, or to count, loop over range()."},
-      "**Time for this lesson:** about 12 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenges, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "`range()` produces a series of whole numbers, one at a time, for a `for` loop. Like a slice, it stops **before** its end number:",
       {table:[
         ["You write","You get","Why"],
@@ -1088,11 +1080,11 @@ ICA.addUnit({
       {ex:"1 x 7 = 7\n2 x 7 = 14\n3 x 7 = 21\n4 x 7 = 28\n5 x 7 = 35", label:"What it prints", mono:true},
       "In round 1, `n` is 1; in round 2, `n` is 2; and so on up to 5. For a table up to 10, write `range(1, 11)`.",
       "`range()` doesn’t make a list; it hands out the numbers one at a time as the loop asks. To see them all at once, turn it into a list: `print(list(range(5)))` shows `[0, 1, 2, 3, 4]`.",
-      {lab:"pl-range", t:"Challenge 9, Times table: print a times table from 1 to 10 with `range()` (works on a phone)"}
+      {lab:"pl-range", t:"Challenge 9, Times table: print a times table from 1 to 10 with `range()`"}
     ]},
     {h:"Off-by-one errors", body:[
       "Getting the end number wrong by one is called an **off-by-one error**. When a loop does one round too few or too many, check the stop number first. Remember: the stop number itself is never included.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "This program should print the numbers 1 to 10, but it has an off-by-one error. Type it in the Scratchpad and run it:",
       {code:['for n in range(1, 10):','    print(n)'].join("\n"), lang:"py", label:"Type this (it has a bug)", pylab:"pl-hello"},
       "It prints 1 to 9 only. Fix the stop number so that 10 is printed too. Expected: ten lines, from `1` to `10`. (The answer: `range(1, 11)`.)",
@@ -1113,12 +1105,12 @@ ICA.addUnit({
       ]},
       "(Rounds 3 to 5 are left out of the table: savings goes 45, 60, 75.) When the condition is False, the loop ends and the program continues with the first line after it.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t2u8a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="70" y="10" width="200" height="44" rx="6" stroke-width="1.5"/><text class="mono" x="170" y="28" text-anchor="middle">savings = 0</text><text class="mono" x="170" y="46" text-anchor="middle">weeks = 0</text><path class="d-ink" d="M170,54 L170,76" stroke-width="2" marker-end="url(#t2u8a6)"/><rect class="d-gold" x="70" y="80" width="200" height="36" rx="6" stroke-width="2"/><text class="mono" x="170" y="103" text-anchor="middle">savings &lt; 100 ?</text><path class="d-ink" d="M170,116 L170,148" stroke-width="2" marker-end="url(#t2u8a6)"/><text class="s" x="178" y="138">True</text><rect class="d-sage" x="70" y="152" width="200" height="50" rx="6" stroke-width="1.5"/><text class="mono" x="170" y="172" text-anchor="middle">savings += 15</text><text class="mono" x="170" y="192" text-anchor="middle">weeks += 1</text><path class="d-ink" d="M70,177 L34,177 L34,98 L66,98" stroke-width="2" marker-end="url(#t2u8a6)"/><text class="s" x="8" y="144">again</text><path class="d-ink" d="M270,98 L318,98 L318,243 L276,243" stroke-width="2" marker-end="url(#t2u8a6)"/><text class="s" x="276" y="90">False</text><rect class="d-rose" x="70" y="226" width="200" height="34" rx="6" stroke-width="1.5"/><text x="170" y="248" text-anchor="middle">print the result</text><text class="s" x="10" y="286">The test runs again before every round.</text></svg>', alt:"A loop diagram. savings = 0 and weeks = 0 lead to the test savings < 100. If True, an arrow goes down to the body, savings += 15 and weeks += 1, and from there an arrow goes back up to the test again. If False, an arrow goes around to print the result. The note says the test runs again before every round.", cap:"A while loop goes back to its test after every round, and leaves when the test is False."},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Predict how many rounds this loop runs, and the last number it prints. Then type it in the Scratchpad and check:",
       {code:['n = 1','while n < 20:','    n = n * 2','    print(n)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"2\n4\n8\n16\n32", label:"Expected output", mono:true},
       "Five rounds. Before the fifth round `n` is 16, which is under 20, so the loop runs once more and prints 32. Then `32 < 20` is False, and the loop ends.",
-      {lab:"pl-while", t:"Challenge 10, Savings goal: a while loop that stops at the right time (works on a phone)"}
+      {lab:"pl-while", t:"Challenge 10, Savings goal: a while loop that stops at the right time"}
     ]},
     {h:"Infinite loops, and how to stop them", body:[
       "The danger with `while` is an **infinite loop**: a loop that never ends. It happens when nothing inside the loop changes the condition, so it stays True forever. Delete `savings += 15` from the savings program, and `savings` stays 0, so `savings < 100` is always True.",
@@ -1136,7 +1128,7 @@ ICA.addUnit({
       "Sometimes it is clearer to loop “forever” with `while True:` and leave with **`break`** when something happens. `break` ends the loop at once, and the program continues after it.",
       {code:['while True:','    word = input("A word, or stop: ")','    if word == "stop":','        break','    print(word.upper())','print("Bye!")'].join("\n"), lang:"py", label:"Leaving with break", pylab:"pl-hello"},
       "It shouts back each word in capitals until someone types `stop`, then prints `Bye!`. `while True:` is always True, so the only way out is the `break`.",
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Type the program above in the Scratchpad. In the input box, write three lines: `hi`, then `there`, then `stop`. Press **▶ Run**. You should see:",
       {ex:"A word, or stop: hi\nHI\nA word, or stop: there\nTHERE\nA word, or stop: stop\nBye!", label:"Expected output", mono:true},
       "Now delete the `stop` line from the input box and run again. The Lab stops and says the program asked for more input than you gave it: without `stop`, the loop asked a fourth time. In the Lab, a `while True` loop with `input()` needs a `stop` line in the box."
@@ -1176,8 +1168,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Two short loop programs. Both work in the Python Lab on a phone.", tasks:[
-     {t:"A study planner with while (works on a phone, about 15 minutes)", how:["Pick a goal, such as 40 hours of study, and a weekly amount, such as 6 hours.","Write a `while` loop that adds the weekly amount until the goal is reached, counting the weeks.","Print the result with an f-string. For 40 and 6: `7 weeks, 42 hours`.","Before running, point to the line that makes the loop end. Then delete it and run again: the Lab stops the program after 4 seconds. Put the line back."], write:"Paste your program, its output, and what happened without the update line."},
-     {t:"Countdown and step sizes (works on a phone, about 10 minutes)", how:["Use `for` and `range()` to print the even numbers from 2 to 20. Expected: ten lines, `2` to `20`.","Use `range()` with a negative step to count down from 10 to 1, then print `Lift off!`.","Check that each loop prints exactly the first and last numbers you wanted. If not, fix the stop number."], write:"Paste both programs and say which stop numbers you used."}
+     {t:"A study planner with while", how:["Pick a goal, such as 40 hours of study, and a weekly amount, such as 6 hours.","Write a `while` loop that adds the weekly amount until the goal is reached, counting the weeks.","Print the result with an f-string. For 40 and 6: `7 weeks, 42 hours`.","Before running, point to the line that makes the loop end. Then delete it and run again: the Lab stops the program after 4 seconds. Put the line back."], write:"Paste your program, its output, and what happened without the update line."},
+     {t:"Countdown and step sizes", how:["Use `for` and `range()` to print the even numbers from 2 to 20. Expected: ten lines, `2` to `20`.","Use `range()` with a negative step to count down from 10 to 1, then print `Lift off!`.","Check that each loop prints exactly the first and last numbers you wanted. If not, fix the stop number."], write:"Paste both programs and say which stop numbers you used."}
    ], proof:"A `while` loop with a clear ending (and what happened without it). Two `range()` loops with the right first and last numbers."},
    read:[
      {book:"atbs", where:"Chapter 3, “Loops”: “while Loop Statements” and “for Loops and the range() Function”"},
@@ -1196,7 +1188,6 @@ ICA.addUnit({
    learn:[
     {h:"Functions: name a job, then reuse it", body:[
       {lead:"A function is a named, reusable job: you write the steps once, then run them whenever you call the name."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the two Apply projects at the end (about 30 minutes). Everything **works on a phone**.",
       "You have been calling Python’s built-in functions all along: `print()`, `len()`, `round()`. Now you’ll write your own **[[py-function|functions]]** with `def` (short for “define”):",
       {code:['def greet(name):','    print(f"Hello, {name}!")','','greet("Mei")','greet("Dmitri")'].join("\n"), lang:"py", label:"Defining and calling", pylab:"pl-hello"},
       {ex:"Hello, Mei!\nHello, Dmitri!", label:"What it prints", mono:true},
@@ -1209,7 +1200,7 @@ ICA.addUnit({
       ]},
       "**Defining a function doesn’t run it.** Lines 1 and 2 only teach Python the steps. The body runs when the function is called, and again on every call. A function must be defined higher up in the file than the line that calls it, or you get a NameError.",
       "Why bother? A function gives a job a **name**, so code reads like a description of what it does. If the steps change, you fix them in one place. Function names follow the same rules as variables: lowercase snake_case, ideally a verb, such as `greet`, `add_tax` or `count_words`.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Type this in the Scratchpad and run it. The Lab indents the body for you after the colon. When the body is done, press [[kbd:Enter]] twice for the empty line, then tap **⌫** once before you type `cheer(\"Blue\")`.",
       {code:['def cheer(team):','    print(f"Go, {team}!")','    print("-----")','','cheer("Blue")','cheer("Gold")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Go, Blue!\n-----\nGo, Gold!\n-----", label:"Expected output", mono:true},
@@ -1234,7 +1225,7 @@ ICA.addUnit({
         "A function with no `return`, or one that reaches its end without meeting a `return`, gives back **[[py-none|None]]**. That is why the **Guess first** question at the start of this lesson showed `5`, then `None`: `add()` printed the sum but returned nothing.",
         "The value a function sends back is its **[[py-return|return value]]**."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type this in the Scratchpad and run it:",
       {code:['def to_hours(minutes):','    return minutes / 60','','print(to_hours(90))','print(to_hours(30) + to_hours(90))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"1.5\n2.0", label:"Expected output", mono:true},
@@ -1263,7 +1254,7 @@ ICA.addUnit({
       "This prints a dice roll from 1 to 6 and a random drink, different on each run. Unlike `range()`, `randint(1, 6)` **includes** both ends, so it can give 6. `random.choice()` picks one item from a list. Unit 9 uses `random` to run simulations ({{simulation-random}}).",
       "Without the `import` line, Python doesn’t know the name: `NameError: name 'math' is not defined. Did you forget to import 'math'?`.",
       {warn:"Don’t name your own file after a module you import, such as `random.py` or `math.py`. Python may import **your** file instead of the real module, giving confusing errors like `module 'random' has no attribute 'randint'`. Recent versions add a hint to rename your file."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Mei has 50 eggs and boxes that hold 6. How many boxes does she need? Plain division gives 8.33…, but she can’t buy a third of a box, so round **up**. Type this in the Scratchpad:",
       {code:['import math','','print(50 / 6)','print(math.ceil(50 / 6))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"8.333333333333334\n9", label:"Expected output", mono:true},
@@ -1312,8 +1303,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Write and test your own functions, then borrow from the standard library. Both tasks work in the Python Lab on a phone.", tasks:[
-     {t:"Three small functions (works on a phone, about 20 minutes)", how:["Write `def area(width, height):` that **returns** the area of a rectangle. `print(area(3, 4))` should show `12`.","Write `def greeting(name, time=\"morning\"):` that returns a string such as `Good morning, Kenji!`. `print(greeting(\"Kenji\"))` should show that, and `print(greeting(\"Kenji\", time=\"evening\"))` should show `Good evening, Kenji!`.","Write `def average(numbers):` that returns the average, and returns 0 for an empty list (check `if not numbers:` first). `print(average([2, 4, 9]))` should show `5.0`, and `print(average([]))` should show `0`.","Call each one at least twice and print the results."], write:"Paste your functions and their outputs."},
-     {t:"Borrow from the standard library (works on a phone, about 10 minutes)", how:["Use `random` to roll two dice 10 times in a `for` loop and print each total. Every total should be between 2 and 12.","Use `math.ceil()` to work out how many buses of 40 seats you need for 130 people. Expected: `4`.","Optional: find one more function for one of these modules on the official page, docs.python.org/3/library. Try it in the Lab."], write:"Paste your code and outputs."}
+     {t:"Three small functions", how:["Write `def area(width, height):` that **returns** the area of a rectangle. `print(area(3, 4))` should show `12`.","Write `def greeting(name, time=\"morning\"):` that returns a string such as `Good morning, Kenji!`. `print(greeting(\"Kenji\"))` should show that, and `print(greeting(\"Kenji\", time=\"evening\"))` should show `Good evening, Kenji!`.","Write `def average(numbers):` that returns the average, and returns 0 for an empty list (check `if not numbers:` first). `print(average([2, 4, 9]))` should show `5.0`, and `print(average([]))` should show `0`.","Call each one at least twice and print the results."], write:"Paste your functions and their outputs."},
+     {t:"Borrow from the standard library", how:["Use `random` to roll two dice 10 times in a `for` loop and print each total. Every total should be between 2 and 12.","Use `math.ceil()` to work out how many buses of 40 seats you need for 130 people. Expected: `4`.","Optional: find one more function for one of these modules on the official page, docs.python.org/3/library. Try it in the Lab."], write:"Paste your code and outputs."}
    ], proof:"Three tested functions that return values (one with a default), and a program that uses `random` and `math`."},
    read:[
      {book:"atbs", where:"Chapter 4, “Functions” (creating functions, arguments and parameters, return values, the None value, named parameters, local and global scopes)"},
@@ -1333,7 +1324,6 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of error", body:[
       {lead:"Error messages are Python’s way of telling you exactly what it couldn’t do. Read them, and they do half the work of fixing for you."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenges, the Try questions, the check questions and the two Apply projects at the end (about 25 minutes). Everything **works on a phone**.",
       "You caused your first errors in Lesson 1. There are two kinds:",
       {table:[
         ["","Found while reading","Found while running"],
@@ -1359,7 +1349,7 @@ ICA.addUnit({
       "Now think about **why**. The division is where it broke, but the cause is an empty list arriving from line 10. An empty list has length 0. A fix could go in either place: check `if not numbers:` in `average`, or don’t call `report` for someone with no scores. The traceback tells you where to look; you decide what the program should do.",
       {h:"What the Python Lab shows instead"},
       "The Lab shows a shorter report. It gives the error type and the line number in your program, that line of code, then **Python says:** with Python’s message, and an explanation in plain words. The line it names is the deepest one (here, line 3). So climbing upward is up to you: ask where the bad value came from.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Type `scores.py` in the Scratchpad (or open it with **Try in Python Lab**) and run it. You should see `Amara: 82.3`, and then a `ZeroDivisionError` on line 3.",
       "Now fix it. Add these two lines at the start of the `average` body, just under `def average(numbers):`:",
       {code:['    if not numbers:','        return 0'].join("\n"), lang:"py", label:"Add these two lines", pylab:"pl-hello"},
@@ -1380,7 +1370,7 @@ ICA.addUnit({
         ["`ZeroDivisionError`","Dividing by zero, often an empty list’s `len()`","Check for zero or empty before dividing"]
       ]},
       "Recent Python versions are kind about mistakes: `NameError: name 'mesage' is not defined. Did you mean: 'message'?`. For a misspelled keyword, such as `whille True:`, Python 3.14 and later (including the Python Lab) may add `Did you mean 'while'?`, but older versions say only `invalid syntax`. Either way, look at the line yourself and check each word’s spelling.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Cause three errors on purpose. Type each one-line program in the Scratchpad, run it, and compare the error with the table:",
       {table:[
         ["Type this","You should see"],
@@ -1389,8 +1379,8 @@ ICA.addUnit({
         ["`print([\"a\", \"b\"][2])`","`IndexError`. Python says: `list index out of range`"]
       ]},
       "Then fix each one: `print(\"Total: \" + str(5))`, `print(int(\"5\"))` and `print([\"a\", \"b\"][1])`. Expected: `Total: 5`, `5` and `b`.",
-      {lab:"pl-fix-name", t:"Challenge 24, Fix: NameError: two typos, one error at a time (works on a phone)"},
-      {lab:"pl-fix-type", t:"Challenge 23, Fix: text and numbers: two TypeErrors in a ticket calculator (works on a phone)"}
+      {lab:"pl-fix-name", t:"Challenge 24, Fix: NameError: two typos, one error at a time"},
+      {lab:"pl-fix-type", t:"Challenge 23, Fix: text and numbers: two TypeErrors in a ticket calculator"}
     ]},
     {h:"Catching an error you expect: try and except", body:[
       "Some errors are not bugs but things you **expect**, such as a person typing words where you asked for a number. You can catch them with `try` and `except` instead of letting the program stop:",
@@ -1400,7 +1390,7 @@ ICA.addUnit({
         "If a `ValueError` happens anywhere in the `try` block, Python jumps straight to the `except ValueError:` block instead of stopping.",
         "If no error happens, the `except` block is skipped."
       ]},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Type the program above in the Scratchpad. Run it twice, with a different line in the input box each time:",
       {table:[
         ["In the input box","Last line of output"],
@@ -1446,8 +1436,8 @@ ICA.addUnit({
       {id:"t2u8-l5-x8", type:"explain", q:"A program stops with a traceback whose last line is `KeyError: 'milk'`. Explain how to read the traceback to find the problem, and why the cause may not be on the line Python points to.", hint:"“Most recent call last”: which end do you start from?", model:"A traceback lists the steps Python was taking, “most recent call last”, so I read it from the bottom up. The last line names the error and the message. Here, a dictionary was asked for the key `'milk'`, which isn’t there. Just above is the line where it happened. Further up are the lines that called it, back to the main program. The line Python names is only where it noticed the problem. The cause may be in one of those earlier steps. For example, “milk” may arrive in a shopping list passed in from higher up. I fix the first error, then run again.", points:["Says to read the traceback from the bottom up", "Says the last line gives the error type and message", "Says the line above shows where it happened, and the lines higher up show who called it", "Says the cause can be higher up than where Python noticed it"]}
    ],
    apply:{intro:"Practice reading and fixing errors on purpose. Both tasks work in the Python Lab on a phone; on a computer you’ll also see the full traceback.", tasks:[
-     {t:"A traceback scavenger hunt (works on a phone, about 15 minutes)", how:["Start from your fixed `scores.py`. Change the fix so Kenji gets the message `Kenji: no scores yet` instead of `Kenji: 0.0`. (One way: in `report`, check `if not scores:` before calling `average`.)","Then cause, read and fix three different errors on purpose: a KeyError, a NameError and an IndentationError.","For each one, write down the error type, Python’s message and the line number it points to.","On a computer, run the broken `scores.py` in a terminal and find the four parts of the full traceback, from the bottom up."], write:"For each error: the type, the message, the line number, the cause and your fix."},
-     {t:"A program that asks again (works on a phone, about 10 minutes)", how:["Write a program that asks for an age with `int(input(\"Age? \"))` inside `try`, and prints `Next year you will be …` with the age plus 1.","In the `except ValueError:` block, print `Please type your age in digits, such as 30.`","Test it with `30` (expected: `Next year you will be 31`) and with `thirty` (expected: the friendly message)."], write:"Paste your program and both test runs."}
+     {t:"A traceback scavenger hunt", how:["Start from your fixed `scores.py`. Change the fix so Kenji gets the message `Kenji: no scores yet` instead of `Kenji: 0.0`. (One way: in `report`, check `if not scores:` before calling `average`.)","Then cause, read and fix three different errors on purpose: a KeyError, a NameError and an IndentationError.","For each one, write down the error type, Python’s message and the line number it points to.","On a computer, run the broken `scores.py` in a terminal and find the four parts of the full traceback, from the bottom up."], write:"For each error: the type, the message, the line number, the cause and your fix."},
+     {t:"A program that asks again", how:["Write a program that asks for an age with `int(input(\"Age? \"))` inside `try`, and prints `Next year you will be …` with the age plus 1.","In the `except ValueError:` block, print `Please type your age in digits, such as 30.`","Test it with `30` (expected: `Next year you will be 31`) and with `thirty` (expected: the friendly message)."], write:"Paste your program and both test runs."}
    ], proof:"Four errors read and fixed, each with its type, message, line and cause. A program that handles a typed word without crashing."},
    read:[
      {book:"atbs", where:"Chapter 4, “Functions”: “The Call Stack” and “Exception Handling”"},

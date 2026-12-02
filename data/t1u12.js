@@ -28,7 +28,6 @@ ICA.addUnit({
    learn:[
     {h:"A program is a very precise recipe", body:[
       {lead:"Every app on your device, from the clock to the web browser, is a list of instructions that someone wrote and a processor follows exactly."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks in the Python Lab, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** except one optional Apply step.",
       "This is the first of four lessons about code. They lead straight into the Making with Code track, so they give you short, real practice: you read a small program, guess what it does, run it and change it.",
       "A recipe for a cake is a set of steps in order: weigh the flour, mix, bake for 40 minutes, check that it’s done. A [[computer-program|program]] is the same idea, written for a computer.",
       "There is one big difference. A person fills the gaps in a recipe with common sense. A computer has none. It does exactly what it’s told, in exactly that order, so the instructions must be complete and clear.",
@@ -54,12 +53,12 @@ ICA.addUnit({
         "Press **▶ Run**. The result appears under **Output**, and the page scrolls down to it.",
         "Tap **‹ Back to the lesson** at the top to come back here."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `bus.py`. Before you press **▶ Run**, say what you expect to see. Then run it. You should see `Total: 7.5`.",
       "Now change line 2 to `tickets = 4`. Predict the new output first, then run it again. You should see:",
       {ex:"Total: 10.0", label:"Expected output", mono:true},
       "4 × 2.50 is 10. Python shows `10.0` and not `10` because `price` has a decimal point, so the answer is a decimal number too. Lesson 2 of these four explains why.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Write your own version for a different shop. Five coffees cost 3.20 each. Change the comment and use the names `cups` and `price`. Type it without copying, then run it.",
       {ex:"Total: 16.0", label:"Expected output", mono:true},
       "If your version shows something else, compare it with `bus.py` line by line. A model answer: `# Cost of coffees`, `cups = 5`, `price = 3.20`, `total = cups * price`, `print(\"Total:\", total)`."
@@ -86,7 +85,7 @@ ICA.addUnit({
       "Every programmer sees error messages every day. An error message is not a punishment. It is the interpreter telling you what it couldn’t understand, and usually on which line. Reading it calmly is the first skill of coding.",
       "Python checks the grammar of the **whole file** before it runs anything. If a quote or bracket is missing, you get a [[sw-syntax-error|syntax error]], and **no line runs at all**, not even the first one. Other mistakes, such as a misspelled name, are found only when Python reaches that line. Everything above it has already run.",
       "When something goes wrong, the Lab shows the error type (such as `SyntaxError` or `NameError`), the line number, **Python says:** with Python’s own message, and a short explanation in plain words.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Tap **Try in Python Lab** above this code and press **▶ Run**. You should see `Bus tickets`, then `Total: 7.5`.",
       {code:['print("Bus tickets")','tickets = 3','price = 2.50','total = tickets * price','print("Total:", total)'].join("\n"), lang:"py", label:"Start with this", pylab:"pl-hello"},
       "Now break line 5 on purpose, one change at a time. After each change, predict what you will see, press **▶ Run**, compare with the table, then undo the change.",
@@ -162,13 +161,13 @@ ICA.addUnit({
     ], why:"Tags label content. Code inside `<script>` gives instructions."}
    ],
    apply:{intro:"Look at real code, and write a small program of your own. Nothing here changes your device.", tasks:[
-     {t:"Look at the code behind a web page (works on a phone; easiest on a computer, about 10 minutes)", how:{
+     {t:"Look at the code behind a web page", how:{
        win:["Open any page in Chrome, Edge or Firefox, for example `https://example.org`, and press [[kbd:Ctrl]] + [[kbd:U]] to view its source.","Find some **markup**: tags in angle brackets such as `<title>`, `<h1>` or `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. Code inside a script element, or in a file it points to, is **JavaScript**. A very simple page like example.org has none, so try a site you use every day too. Expected for example.org: the title is `Example Domain`, and the search finds no `<script`."],
        mac:["In Chrome: **View → Developer → View Source**. In Firefox: [[kbd:Cmd]] + [[kbd:U]]. In Safari: first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Page Source**.","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Cmd]] + [[kbd:F]] and search for `<script` to find JavaScript. Expected for example.org: the title is `Example Domain`, and there is no script."],
        chromeos:["Open a page in Chrome and press [[kbd:Ctrl]] + [[kbd:U]].","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. On a school or work Chromebook, an administrator may have blocked viewing source; if so, use the phone steps."],
        phone:["**Android (Chrome):** tap the address bar, move to the very start of the address, type `view-source:` in front of it (as in `view-source:https://example.org`) and go. Find the `<title>` and look for `<script`. Expected for example.org: the title is `Example Domain`, with no script.","**iPhone:** Safari can’t show a page’s source. Use the small web page in the section “Families of languages” instead: write down what its `<title>` says (`Garden club`) and copy the one line of JavaScript."]
      }, write:"The title you found, and whether the page had any JavaScript"},
-     {t:"A program for a calculation you really do (works on a phone, about 10 minutes)", how:["Choose something you calculate often: the cost of several bus fares, the price of 6 notebooks, minutes of practice in a week.","Open the Python Lab’s **Scratchpad**. Write a comment on line 1 and store two values in two names, like `bus.py`.","Work out the answer with `*` and store it in a third name. Show it with `print()`.","Check the answer with a calculator. Then change one value and predict the new answer before you run it again."], write:"Your program, and its output before and after your change"}
+     {t:"A program for a calculation you really do", how:["Choose something you calculate often: the cost of several bus fares, the price of 6 notebooks, minutes of practice in a week.","Open the Python Lab’s **Scratchpad**. Write a comment on line 1 and store two values in two names, like `bus.py`.","Work out the answer with `*` and store it in a third name. Show it with `print()`.","Check the answer with a calculator. Then change one value and predict the new answer before you run it again."], write:"Your program, and its output before and after your change"}
    ], proof:"You’ve run, changed and broken a short Python program, and you know which error stops everything and which stops at its line. You’ve found markup and JavaScript in a web page’s source."},
    read:[
      {book:"ics", where:"Section 7.1 “Programming Language Foundations”: “The Implementation of HLLs” (compilation and interpretation)", note:"Written for computer science students. Read for the ideas; skip the details of particular languages."}
@@ -186,7 +185,6 @@ ICA.addUnit({
    learn:[
     {h:"What kind of value is this?", body:[
       {lead:"Is 7 a number? It depends. The 7 in “7 tickets” is something you can add up. The 7 in a house number or a phone number isn’t."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "Every value in a program has a [[data-type|data type]]. The type tells the computer what kind of value it is, how to store it and what can be done with it. These five core types appear in almost every language:",
       {table:[
         ["Type","Holds","Examples"],
@@ -198,7 +196,7 @@ ICA.addUnit({
       ]},
       "Python calls these types `str`, `int`, `float` and `bool`. It has no separate character type: one letter is simply a string of length 1.",
       "The same symbols behave differently with different types. With integers, `5 + 1` gives `6`. With strings, `\"5\" + \"1\"` joins them and gives `\"51\"`.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "In Python, `type()` tells you a value’s type. Predict each line, then run all four in the Lab.",
       {code:['print(5 + 1)','print("5" + "1")','print(type(2.5))','print(type(True))'].join("\n"), lang:"py", label:"Predict, then run this", pylab:"pl-hello"},
       {ex:"6\n51\n<class 'float'>\n<class 'bool'>", label:"Expected output", mono:true},
@@ -213,7 +211,7 @@ ICA.addUnit({
         "**Ask yes or no:** Boolean. Is the user signed in? Has the invoice been paid?"
       ]},
       "Floats have one surprise. Computers store them in binary, and binary can’t hold 0.1 exactly, so tiny errors appear. That’s why code that handles money often counts in whole cents, as integers.",
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       {code:['print(0.1 + 0.2)','print(10 + 20)','print(30 / 100)'].join("\n"), lang:"py", label:"Predict, then run this", pylab:"pl-hello"},
       {ex:"0.30000000000000004\n30\n0.3", label:"Expected output", mono:true},
       "Line 1 shows the float error. Line 2 does the same sum in whole cents, which is exact. Line 3 turns 30 cents back into 0.3 only to show it. (`/` means divide.)",
@@ -238,7 +236,7 @@ ICA.addUnit({
         ["4","4","2.5","7.5"]
       ]},
       "Line 5 shows `4 7.5`. Many people expect `4 10.0`. But line 3 worked out `total` **once**, when `tickets` was 3. Changing `tickets` on line 4 doesn’t go back and change `total`. A variable keeps its value until a line stores a new one.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Tap **Try in Python Lab** above the program and run it. Expected: `4 7.5`.",
       "Now add a new line, `total = tickets * price`, between line 4 and the `print()` line. Trace it on paper first: what are `tickets` and `total` now? Then run it.",
       {ex:"4 10.0", label:"Expected output", mono:true},
@@ -289,8 +287,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use types and tracing on real things around you.", tasks:[
-     {t:"Name the data types in a real form (works on a phone, about 10 minutes)", how:["Open any sign-up, booking or settings form: an online shop’s address form, a library account page, your phone’s alarm settings. Don’t submit anything.","List each field and write the data type it should be stored as: string, integer, float, Boolean, a date, or a choice from a fixed list.","Find at least one field made of digits that should be a string (a phone number, postal code, card or ID number) and explain why in one sentence."], write:"Each field and its data type"},
-     {t:"Trace your own program, then check it (works on a phone, about 10 minutes)", how:["Write a program of four or five lines that stores two or three values and changes at least one of them, for example `steps = 4000`, `steps = steps + 2500`, `goal = 8000`, `left = goal - steps`, `print(left)`.","On paper, draw a trace table with one column per variable and one row per line. Fill it in.","Write down what you expect the program to show. Then run it in the Scratchpad. For the example, expect `1500`.","If the result differs, find the line where your table went wrong."], write:"Your program, your trace table and the output"}
+     {t:"Name the data types in a real form", how:["Open any sign-up, booking or settings form: an online shop’s address form, a library account page, your phone’s alarm settings. Don’t submit anything.","List each field and write the data type it should be stored as: string, integer, float, Boolean, a date, or a choice from a fixed list.","Find at least one field made of digits that should be a string (a phone number, postal code, card or ID number) and explain why in one sentence."], write:"Each field and its data type"},
+     {t:"Trace your own program, then check it", how:["Write a program of four or five lines that stores two or three values and changes at least one of them, for example `steps = 4000`, `steps = steps + 2500`, `goal = 8000`, `left = goal - steps`, `print(left)`.","On paper, draw a trace table with one column per variable and one row per line. Fill it in.","Write down what you expect the program to show. Then run it in the Scratchpad. For the example, expect `1500`.","If the result differs, find the line where your table went wrong."], write:"Your program, your trace table and the output"}
    ], proof:"You’ve checked types with `type()`, seen why floats are approximate, and traced a program on paper before running it."},
    read:[
      {book:"ics", where:"Section 7.2 “Programming Language Constructs”: “HLL Data Types”, “Variables” and “Named Constants”", note:"University level. Read the opening parts for the ideas."}
@@ -309,7 +307,6 @@ ICA.addUnit({
    learn:[
     {h:"Three patterns are enough", body:[
       {lead:"Programmers usually plan the logic before they write code, in words that anyone can read."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "[[pseudocode-sw|Pseudocode]] writes the steps in plain, structured language, with no strict syntax. Just three patterns are enough to describe any [[sw-algorithm|algorithm]] (an exact, step-by-step method for a task):",
       {list:[
         "**Sequence:** do steps one after another, in order.",
@@ -331,7 +328,7 @@ ICA.addUnit({
         "`print(\"Done\")` is not indented, so it runs either way."
       ]},
       {tip:"**Indenting in the Lab.** When a line ends with a colon `:`, pressing Enter indents the next line by 4 spaces for you, so you don’t need to add any. On other lines, Enter keeps the same indentation as the line above. To come back out (for `else:` or the last line), press Backspace once: inside an indent it removes 4 spaces at a time. The **⇤** key above your keyboard also removes one indent, and **⇥** adds one."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above the program and run it. Expected: `Hot: water twice`, then `Done`.",
       "Now change the first line to `temp = 25`. Predict, then run. Expected: `Water once`, then `Done`.",
       "Last, try `temp = 30`. Is 30 greater than 30? No, so you should see `Water once` again. Edge cases like this one are where bugs hide."
@@ -354,10 +351,10 @@ ICA.addUnit({
         ["3rd","1.5","8.0"]
       ]},
       "Then the loop ends, because there are no more items, and the last line shows `Total: 8.0`. The `print()` line is not indented, so it runs once, after the loop. If it were indented, it would show a running total three times.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above the program and run it. Expected: `Total: 8.0`.",
       "Add a fourth price, `2.0`, to the list (put a comma before it). Trace it in your head, then run. Expected: `Total: 10.0`.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "This is the garden pseudocode as Python. The list says whether each of 5 plants has dry or wet soil. First, **trace it on paper**: write down `watered` after each time round the loop. What will it show?",
       {code:['soil = ["wet", "dry", "wet", "wet", "dry"]','watered = 0','for s in soil:','    if s == "dry":','        watered = watered + 1','print(watered, "plants watered")'].join("\n"), lang:"py", label:"Trace, then run this", pylab:"pl-hello"},
       "Then tap **Try in Python Lab** and run it. Line 5 has **8 spaces**, because it is inside the `if`, which is inside the loop. The last line has none, so `print` runs once, after the loop. Expected:",
@@ -420,8 +417,8 @@ ICA.addUnit({
     ], hint2:"How many checks happen on one day? How many days are there?"}
    ],
    apply:{intro:"Plan on paper, then turn a plan into a program that runs.", tasks:[
-     {t:"Plan a routine with pseudocode and a flowchart (works on a phone or on paper, about 20 minutes)", how:["Pick a small routine with at least one decision and one repeat: packing a school bag, locking up a shop, sorting the mail, a weekly medicine schedule.","Write it as pseudocode using SET, IF … THEN … ELSE, and FOR EACH or WHILE. Indent the lines that belong inside.","Draw the same steps as a flowchart on paper. Use ovals to start and end, rectangles for steps, a diamond for each question, a slanted box for any output, and an arrow back for the loop.","Give it to someone else to follow exactly as written. Wherever they have to guess, your steps aren’t precise enough yet, so fix them."], write:"Your pseudocode, and one place where your tester had to guess"},
-     {t:"Count the wet plants too (works on a phone, about 15 minutes)", how:["Start from the garden program in Your turn 3.","Add a second counter, `wet = 0`, next to `watered = 0`.","Add an `else:` under the `if` (indented 4 spaces, at the same level as `if`), and under it `wet = wet + 1` (indented 8 spaces).","Add a last line, `print(wet, \"plants were wet\")`, with no indentation.","With the list `[\"wet\", \"dry\", \"wet\", \"wet\", \"dry\", \"dry\"]`, expect `3 plants watered`, then `3 plants were wet`."], write:"Your program and its output"}
+     {t:"Plan a routine with pseudocode and a flowchart (on paper)", how:["Pick a small routine with at least one decision and one repeat: packing a school bag, locking up a shop, sorting the mail, a weekly medicine schedule.","Write it as pseudocode using SET, IF … THEN … ELSE, and FOR EACH or WHILE. Indent the lines that belong inside.","Draw the same steps as a flowchart on paper. Use ovals to start and end, rectangles for steps, a diamond for each question, a slanted box for any output, and an arrow back for the loop.","Give it to someone else to follow exactly as written. Wherever they have to guess, your steps aren’t precise enough yet, so fix them."], write:"Your pseudocode, and one place where your tester had to guess"},
+     {t:"Count the wet plants too", how:["Start from the garden program in Your turn 3.","Add a second counter, `wet = 0`, next to `watered = 0`.","Add an `else:` under the `if` (indented 4 spaces, at the same level as `if`), and under it `wet = wet + 1` (indented 8 spaces).","Add a last line, `print(wet, \"plants were wet\")`, with no indentation.","With the list `[\"wet\", \"dry\", \"wet\", \"wet\", \"dry\", \"dry\"]`, expect `3 plants watered`, then `3 plants were wet`."], write:"Your program and its output"}
    ], proof:"You’ve run a decision and two loops, traced a counter on paper, and planned a routine as pseudocode and a flowchart."},
    read:[
      {book:"ics", where:"Section 2.1 “Computational Thinking”: “Algorithm” (pseudocode, flowcharts and the flowchart symbols)"},
@@ -440,7 +437,6 @@ ICA.addUnit({
    learn:[
     {h:"Functions: steps with a name", body:[
       {lead:"When a job is done in several places, programmers write the steps once, give them a name, and use that name wherever they need it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "A [[program-function|function]] is a named, reusable set of steps. You give it inputs and it usually hands back a result. Running a function is called **calling** it: you write its name, then round brackets with the inputs inside.",
       {code:['def ticket_cost(tickets, price):','    return tickets * price','','print(ticket_cost(3, 2.5))','print(ticket_cost(4, 2.5))'].join("\n"), lang:"py", label:"A function of your own", pylab:"pl-hello"},
       {ex:"7.5\n10.0", label:"What it shows", mono:true},
@@ -451,7 +447,7 @@ ICA.addUnit({
         "Defining a function doesn’t run it. Nothing happens until line 4 **calls** it with the values 3 and 2.5. These values are called **arguments**. Inside the function, `tickets` becomes 3 and `price` becomes 2.5.",
         "Line 5 calls the same function again with different arguments. The steps are written once and used twice."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above the program and run it. Expected: `7.5`, then `10.0`. Line 3 is empty. The two `print` lines start at the left edge. If they were indented, they would be part of the function, and the program would print nothing.",
       "Add a new last line, `print(ticket_cost(2, 1.25))`. Predict, then run. Expected third line: `2.5`."
     ]},
@@ -460,7 +456,7 @@ ICA.addUnit({
       "You don’t have to write every function yourself. Python has built-in ones (`print()`, `len()`, `type()`), and many more in its **standard library**. A [[sw-library|library]] is a collection of ready-made code that programs can borrow. You bring in a part of Python’s library with `import`:",
       {code:['import math','print(math.sqrt(49))'].join("\n"), lang:"py", label:"Borrowing a function", pylab:"pl-hello"},
       "This shows `7.0`, the square root of 49. `math.sqrt` means “the `sqrt` function from the `math` library”.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Write a function of your own, `area`, that takes a `width` and a `length` and returns width × length. Then call it. In the Scratchpad, press **Clear** and write it yourself. After the `return` line, press Backspace once (or **⇤**) so the `print` lines start at the left edge. Try first; a model answer follows.",
       {code:['def area(width, length):','    return width * length','','print(area(4, 5))','print(area(2.5, 4))'].join("\n"), lang:"py", label:"Model answer", pylab:"pl-hello"},
       {ex:"20\n10.0", label:"Expected output", mono:true},
@@ -475,7 +471,7 @@ ICA.addUnit({
       ]},
       "Building programs out of objects like this is called **object-oriented programming**. In Python, even a string is an object, with methods you can call:",
       {code:['title = "rice and rain"','print(title.upper())','print(title.title())','print(len(title))'].join("\n"), lang:"py", label:"Methods of a string", pylab:"pl-hello"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Predict, then run the program above. Expected:",
       {ex:"RICE AND RAIN\nRice And Rain\n13", label:"Expected output", mono:true},
       "`.upper()` gives a capital-letter copy, and `.title()` gives a copy with a capital at the start of each word. `len()` counts 13 characters, because spaces count too. Now add `print(title)` as a last line and predict it. Expected: `rice and rain`. The methods made **new** strings; the original didn’t change."
@@ -530,8 +526,8 @@ ICA.addUnit({
     {id:"t1u12-l8-x5", after:4, type:"explain", q:"Explain the difference between `print()` and `return` inside a function.", size:"2–3 sentences", hint:"Who receives the value in each case?", model:"`print()` shows a value on the screen for a person to read, and the program can’t use what was shown. `return` hands a value back to the line of code that called the function, so that code can store it, print it or calculate with it. A function without `return` gives back `None`.", points:["Says `print()` shows a value on the screen","Says `return` hands the value back to the code that called the function","Says the returned value can be stored or used again (or that without return you get None)"]}
    ],
    apply:{intro:"Write and use functions of your own, then read code you didn’t write.", tasks:[
-     {t:"A function for something you calculate often (works on a phone, about 15 minutes)", how:["Choose a small calculation you do often: a price with tax, minutes into hours, splitting a bill.","Write it as a function with `def`, one or two parameters and `return`. For example, `def share(bill, people):` and `return bill / people`.","Call it three times with different arguments, inside `print()`. For the example, `print(share(60, 4))` should show `15.0`.","Check each answer with a calculator."], write:"Your function and the three results"},
-     {t:"Name the parts of a program (works on a phone, about 10 minutes)", how:["Look again at the garden program in the previous lesson and at `ticket_cost` in this one.","For each line, write what it is: a variable, a list, a decision, a loop, a function definition, a function call or a comment.","Check: the garden program has a list (`soil`), a counter variable (`watered`), a loop whose name `s` holds each item in turn, one decision and one call of `print()`."], write:"Each line and what it is"}
+     {t:"A function for something you calculate often", how:["Choose a small calculation you do often: a price with tax, minutes into hours, splitting a bill.","Write it as a function with `def`, one or two parameters and `return`. For example, `def share(bill, people):` and `return bill / people`.","Call it three times with different arguments, inside `print()`. For the example, `print(share(60, 4))` should show `15.0`.","Check each answer with a calculator."], write:"Your function and the three results"},
+     {t:"Name the parts of a program", how:["Look again at the garden program in the previous lesson and at `ticket_cost` in this one.","For each line, write what it is: a variable, a list, a decision, a loop, a function definition, a function call or a comment.","Check: the garden program has a list (`soil`), a counter variable (`watered`), a loop whose name `s` holds each item in turn, one decision and one call of `print()`."], write:"Each line and what it is"}
    ], proof:"You’ve written and called functions, used a library function and string methods, and named the building blocks of a real program."},
    read:[
      {book:"ics", where:"Section 7.2 “Programming Language Constructs”: “Functions” and “Documentation and Comments”", note:"University level. Read the opening parts for the ideas."}
@@ -549,11 +545,10 @@ ICA.addUnit({
    learn:[
     {h:"Why data has value", body:[
       {lead:"A supermarket’s checkout records, a clinic’s appointment list and your phone’s step counter have something in common. Someone decided that the data was worth keeping."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "**Data** is recorded facts: 3 tickets sold at 14:05, a temperature of 21 °C. **Information** is [[data-vs-information|data in context]], so it means something: “ticket sales double on rainy Saturdays”. Organizations collect data because, looked at carefully, it becomes information they can act on. They look for patterns, report what they find, and some sell what they learn (Unit 5 covers data brokers).",
       "That makes data an asset, like money or equipment. [[critical-data|Critical data]] is data an organization can’t work without, or whose loss or leak would cause serious harm: customer accounts, medical records, payroll. **Non-critical data** can be recreated or done without, such as a copy of a web page saved for speed. Which is which decides what gets the strongest protection and the most frequent backups.",
       "Some organizations collect so much data, so fast, that ordinary tools can’t store or analyze it. This is called [[big-data|big data]]: every card payment in a country, or every reading from thousands of sensors.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Oluwaseun’s bakery bakes 60 cinnamon buns every day. Here is the cash register data for two weeks:",
       {table:[
         ["Day","Buns baked","Buns sold"],
@@ -576,7 +571,7 @@ ICA.addUnit({
       ]},
       "Structured data is the easiest to search, sort and count. Unstructured data is the most common and often the richest, but it is harder to search. A question like “which of these 5,000 photos shows the old school?” needs extra work, such as tags or image recognition.",
       "Most files mix kinds. A photo is unstructured, but it carries structured [[metadata]] (Unit 2): date taken, camera, image size and sometimes location. An email has structured headers (From, To, Date) and an unstructured message body.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Open a photo you took on your phone. **iPhone:** in **Photos**, swipe up on the photo (or tap **ⓘ**). **Android:** in **Google Photos**, swipe up (or tap **⋮**); in Samsung **Gallery**, swipe up or tap **⋮ → Details**. Write down every labeled field you see.",
       "Expected: at least a **date and time**, and usually the **phone model**, the **image size** (such as 4032 × 3024) and the **file size**. If location was on, you also see a place. The picture itself is unstructured; these labeled fields are structured data stored inside it."
     ]},
@@ -591,7 +586,7 @@ ICA.addUnit({
         "[[sw-null|`null`]] means **no value**: the label is there, but nothing is stored for it. Nobody has recorded Priya’s birthday."
       ]},
       "The next contact might have one phone, no email and an extra `\"company\"` label. That flexibility is what makes JSON semi-structured, and popular for app data.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "On paper or in a notes app, write the JSON for a second contact: **Kenji Mori**, one phone number `+81 90 1234 5678`, and no email recorded. Keep the same labels as Priya’s record. Then compare with the model answer.",
       {code:['{','  "name": "Kenji Mori",','  "phones": ["+81 90 1234 5678"],','  "email": null','}'].join("\n"), lang:"txt", label:"Model answer"},
       "Check three things: the phone is still inside square brackets, because `phones` is a list (with one item); `null` has no quotes; and there is a comma after every line except the last one inside the brackets."
@@ -651,7 +646,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Find the data you already have, and decide what needs protecting.", tasks:[
-     {t:"List your critical data and its copies (works on a phone, about 15 minutes)", how:["Write down five kinds of data that matter to you or a group you help: photos, contacts, a club’s membership list, invoices, study notes.","Mark each one critical or non-critical: could it be recreated if it were lost?","For each critical one, write where its copies are: this phone, a computer, a cloud service, an external drive.","Check it against the 3-2-1 rule. Expected for most people: photos are in one cloud service and on one phone, which is two copies on one kind of storage. That is a gap to fix (Unit 2, Lesson 10)."], write:"Your list, with copies, and one gap you found"}
+     {t:"List your critical data and its copies", how:["Write down five kinds of data that matter to you or a group you help: photos, contacts, a club’s membership list, invoices, study notes.","Mark each one critical or non-critical: could it be recreated if it were lost?","For each critical one, write where its copies are: this phone, a computer, a cloud service, an external drive.","Check it against the 3-2-1 rule. Expected for most people: photos are in one cloud service and on one phone, which is two copies on one kind of storage. That is a gap to fix (Unit 2, Lesson 10)."], write:"Your list, with copies, and one gap you found"}
    ], proof:"You’ve turned data into information, read and written JSON, found the structured data inside a photo, and checked where your critical data is kept."},
    read:[
      {book:"wss", where:"Chapter 13 “Understanding and Using Databases”, Section 13.1 “What Is a Database?”: “The Role of Databases in an Organization” and “Data Collection and Storage in Organizations”"}
@@ -669,7 +664,6 @@ ICA.addUnit({
    learn:[
     {h:"Flat files: one big table", body:[
       {lead:"The simplest way to store records is one table. That works well, until the same facts start repeating."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone** or on paper.",
       "A [[flat-file|flat file]] is a single table in one file, such as a spreadsheet or a CSV file (Unit 9). For a reading list or a household budget it’s perfect: there’s nothing to set up.",
       "Problems start when several kinds of thing share one table, as in this library’s flat file of loans:",
       {table:[
@@ -687,10 +681,10 @@ ICA.addUnit({
         "**Adding is awkward.** A new member who hasn’t borrowed anything yet has nowhere to go except an odd, half-empty row."
       ]},
       "Flat files also struggle with **concurrent users**: people who change the data at the same moment. Three volunteers editing one spreadsheet file on a shared drive can overwrite each other’s changes.",
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "Ana gets a new phone number. In the table above, how many cells must change? And how many cells hold a copy of the title “Salt Roads”?",
       {ex:"Ana’s phone: 3 cells (she has 3 loans).\n“Salt Roads”: 2 cells (two loans of the same book).", label:"Expected answer", mono:true},
-      {h:"Your turn 2 · on paper or in a notes app · about 10 minutes"},
+      {h:"Your turn 2 · on paper or in a notes app"},
       "Split the table into two smaller ones. Make a **members** table with the columns member_id, name and phone, with one row per person and an ID for each (M07 for Ana, M08 for Kenji, M09 for Priya). Then make a **loans** table with the columns loan_id (L1, L2…), member_id, book and due. Use the member’s ID instead of their name and phone. Check your answer in the next section."
     ]},
     {h:"Relational databases: tables that point at each other", body:[
@@ -713,7 +707,7 @@ ICA.addUnit({
       ]},
       "The whole design (the tables, columns, data types and keys) is the [[sw-schema|schema]]. It can include [[db-constraint|constraints]]: rules the database checks on every change, such as “every loan must point to a member who exists” or “a loan ID can’t repeat”. A change that breaks a rule is refused, which keeps the data trustworthy.",
       {key:"A relational database stores each fact once and links tables with keys. A primary key identifies a row; a foreign key points to a row in another table."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "The loans table already has loans L1 to L5, and the members table has only M07, M08 and M09. The database has two constraints: loan IDs can’t repeat, and every loan’s member_id must exist in the members table. Someone tries to add these three loans. Which ones does the database refuse, and why?",
       {table:[
         ["loan_id","member_id","book_id"],
@@ -781,7 +775,7 @@ ICA.addUnit({
     {id:"t1u12-l2-x8", after:2, type:"explain", q:"A library keeps all its loans in one flat table, with each member’s name and phone number repeated on every loan. Explain the trouble this causes and how a relational database fixes it.", hint:"What happens when a member changes their phone number? What links a loan to a member in the database version?", model:"Because the same facts are repeated, they cause trouble. When a member changes her number, every copy must change, and if one is missed the data contradicts itself. If someone deletes a member’s only loan, the library loses that member’s details, and a new member who hasn’t borrowed anything has nowhere to go. A relational database stores each fact once, in the table where it belongs: members, books and loans. Each member has a primary key, such as a member ID, and each loan holds that ID as a foreign key, so one change fixes every loan.", points:["Explains the update problem (copies get out of step)", "Mentions losing facts when rows are deleted, or nowhere to add new members", "Says a relational database stores each fact once in separate tables", "Explains linking with a primary key and a foreign key"]}
    ],
    apply:{intro:"Design a tiny database of your own, on paper or in any spreadsheet.", tasks:[
-          {t:"Turn a flat list into two linked tables (works on paper or a phone, about 20 minutes)", how:["On paper or in any spreadsheet, write a small flat table of who borrowed what from you or a group, with columns **Person**, **Person’s phone**, **Item** and **Date**. Add at least six rows, with at least one person appearing twice.","Now make a **People** table with columns **person_id**, **name** and **phone**. Give each person one row and an ID (P1, P2…).","Make a **Loans** table with **loan_id**, **person_id**, **item** and **date**. Use the ID instead of the name and phone.","Mark the primary key in each table and draw an arrow from the foreign key to the primary key it points to. Then imagine one person changes their phone: how many cells change in the flat version, and how many now?"], write:"Your two tables, and how many cells a phone change needs before and after"}
+          {t:"Turn a flat list into two linked tables (on paper)", how:["On paper or in any spreadsheet, write a small flat table of who borrowed what from you or a group, with columns **Person**, **Person’s phone**, **Item** and **Date**. Add at least six rows, with at least one person appearing twice.","Now make a **People** table with columns **person_id**, **name** and **phone**. Give each person one row and an ID (P1, P2…).","Make a **Loans** table with **loan_id**, **person_id**, **item** and **date**. Use the ID instead of the name and phone.","Mark the primary key in each table and draw an arrow from the foreign key to the primary key it points to. Then imagine one person changes their phone: how many cells change in the flat version, and how many now?"], write:"Your two tables, and how many cells a phone change needs before and after"}
    ], proof:"You’ve counted the cost of repeated data, split a flat table into linked tables with keys, and decided which changes a constraint would refuse."},
    read:[
      {book:"wss", where:"Chapter 13 “Understanding and Using Databases”, Section 13.1 “What Is a Database?”: “Flat Files”, “Relational Database Management Systems” and “Tables”", note:"Uses Microsoft Access in its examples; the ideas apply to any database."},
@@ -800,7 +794,6 @@ ICA.addUnit({
    learn:[
     {h:"What a query does", body:[
       {lead:"Data is only useful if you can get the right part of it back."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** or on paper.",
       "A [[database-query|query]] is a precise question (or instruction) sent to a database. Most relational databases understand [[sql|SQL]], the query language from the first lesson of this unit.",
       "You run queries all the time without writing SQL: filtering a shop by size and price, or opening last month’s bank statement. The app builds the query from your taps.",
       "A database has four main jobs:",
@@ -837,7 +830,7 @@ ICA.addUnit({
         ["Priya Nair","0161 496 0333"]
       ]},
       "In English: “Show the name and phone of every member in Suva, sorted by name.” A SELECT query only reads data; it never changes it. The database finds the rows quickly, even among millions.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Work out the result of this query from the members table. `DESC` (short for descending) sorts in reverse order, Z to A.",
       {code:['SELECT name','FROM members','WHERE town = \'Suva\'','ORDER BY name DESC;'].join("\n"), lang:"sql", label:"Work this out"},
       {ex:"Priya Nair\nHana Ito\nAna Silva", label:"Expected result", mono:true}
@@ -847,13 +840,13 @@ ICA.addUnit({
       {code:['SELECT COUNT(*)','FROM members','WHERE town = \'Suva\';'].join("\n"), lang:"sql", label:"SQL"},
       "The result is a single number: **3**.",
       "WHERE can also compare numbers, with the same signs as Python: `year > 2020` keeps the years after 2020, and `year >= 2020` (greater than or equal to) keeps 2020 as well.",
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       "Change `'Suva'` to `'Osaka'`. What does the query give now? Then: what would it give with no WHERE line at all?",
       {ex:"Osaka: 1 (Kenji Mori).\nNo WHERE line: 5, because every row is counted.", label:"Expected answer", mono:true}
     ]},
     {h:"Writing your own query", body:[
       "To write a query, answer three questions in this order: **which table?** (FROM), **which rows?** (WHERE), and **which columns?** (SELECT). Add ORDER BY if the order matters.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Write a query that shows the **names** of members who live in **Lima**. Then work out its result from the table.",
       {code:['SELECT name','FROM members','WHERE town = \'Lima\';'].join("\n"), lang:"sql", label:"Model answer"},
       "Result: one row, `Tomás Reyes`. Small differences don’t matter: `SELECT name FROM members WHERE town = 'Lima';` on one line means the same. Writing keywords in capitals is a habit that makes queries easier to read.",
@@ -901,13 +894,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Ask real data some questions, with and without SQL.", tasks:[
-          {t:"Ask your files a question with filters (works on a phone, about 10 minutes)", how:{
+          {t:"Ask your files a question with filters", how:{
        win:["These steps are for Windows 11. Open **File Explorer** and go to your **Pictures** or **Documents** folder.","Click the search box (top right), type `kind:pics modified:last week` (or `kind:docs` instead of `kind:pics`) and press [[kbd:Enter]]. If your PC doesn’t understand these typed words, use the **Search options** menu in the next step instead.","You’ve just run a query: “in this folder, give me pictures changed last week”. Once you’ve searched, Windows 11 also shows a **Search options** menu in the toolbar, where you can pick **Kind**, **Date modified** and **Size** without typing. Choosing one adds the matching words to the search box."],
        mac:["Open a **Finder** window, type a word in the search field (for example `invoice`) and press [[kbd:Return]].","Click the **Add** button (**+**) below the search field. In the first menu choose **Kind**, then pick **Image** or **Document**.","Click **+** again and choose **Last modified date**, then **within last**, and enter 7 days. Each row is one condition in your query, and an item must match them all."],
        chromeos:["Open the **Files** app and select **Search** (the magnifying glass, top right). Type a word and press [[kbd:Enter]].","On recent ChromeOS versions, filter buttons appear below the search box. They filter by where to look (such as **This Chromebook**), when (such as **Last week**) and what type (such as **Images**). Pick one of each.","If you don’t see them, open **Images** or **Recent** in the left panel and sort by date: a simpler query."],
        phone:["**iPhone:** open **Photos**, tap **Search** and type a thing and a time or place, such as `dog 2025`.","**Android:** open **Google Photos**, tap **Search** and try the same. On Samsung phones, the **Gallery** app’s search works in a similar way.","You’re querying the photos’ metadata (dates and places) and labels the app has added by recognizing what’s in each picture."]
      }, write:"The query you ran, and how many results it found"},
-     {t:"Write three queries for your own table (works on paper or a phone, about 15 minutes)", how:["Use the People table you made in the previous lesson’s Apply task, or the members table in this lesson.","Write a query that shows only names, sorted A to Z.","Write a query that counts the rows matching one condition (one town, or one item).","Write a query for a real question you could ask, then work out each result by hand from the table."], write:"Your three queries and their results"}
+     {t:"Write three queries for your own table (on paper)", how:["Use the People table you made in the previous lesson’s Apply task, or the members table in this lesson.","Write a query that shows only names, sorted A to Z.","Write a query that counts the rows matching one condition (one town, or one item).","Write a query for a real question you could ask, then work out each result by hand from the table."], write:"Your three queries and their results"}
    ], proof:"You’ve read SELECT queries in plain English, worked out their results from a table, counted rows and written queries of your own."},
    read:[
      {book:"wss", where:"Section 13.3 “Querying a Database”: “Understanding Queries”"},
@@ -926,7 +919,7 @@ ICA.addUnit({
    learn:[
     {h:"One computer acting as many", body:[
       {lead:"A big server is like a large building. Instead of giving the whole building to one tenant, you can divide it into apartments, each with its own front door, kitchen and keys."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** except one Apply step, which needs a computer.",
+      "One Apply step **needs a computer**.",
       "[[virtualisation|Virtualization]] uses software to divide one physical computer into several [[virtual-machine|virtual machines]] (VMs). Each VM behaves like a complete, separate computer. It has its own share of processor time, memory and storage, its own operating system and its own apps. The software that creates the VMs and shares the real hardware between them is the [[hypervisor]].",
       {list:[
         "The **host** is the physical computer and its hardware.",
@@ -944,10 +937,10 @@ ICA.addUnit({
       "Many physical servers are idle most of the time. Running ten VMs on one machine saves hardware, power and space. VMs can also be copied, or moved to another server when hardware needs repair.",
       "A VM can be saved as a [[vm-snapshot|snapshot]]: a frozen copy of the whole machine at one moment. If an update goes wrong, you roll back to the snapshot, and everything returns to how it was at that moment.",
       "On a personal computer, people use VMs to run an app that needs another operating system, to try a new operating system safely, or to open something suspicious somewhere disposable. **Windows Sandbox** is one such throwaway VM, included in the Pro, Enterprise and Education editions of Windows (not Home). When you close it, everything inside is deleted.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Each VM needs its own share of memory (RAM). A server has **64 GB** of RAM. The hypervisor keeps **4 GB** for itself, and each VM is given **8 GB**. How many VMs fit? Then: how many fit if each VM is given 6 GB instead?",
       {ex:"Memory left for VMs: 64 − 4 = 60 GB.\n8 GB each: 60 ÷ 8 = 7.5, so 7 VMs (half a VM can’t run).\n6 GB each: 60 ÷ 6 = 10 VMs.", label:"Expected answer", mono:true},
-      {h:"Your turn 2 · works on a phone · about 3 minutes"},
+      {h:"Your turn 2"},
       "Hana uses a VM to test software. At **10:00** she takes a snapshot. At **10:20** she saves a file, `report.docx`, inside the VM. At **10:30** an update breaks the VM, so she rolls back to the snapshot. Is `report.docx` still there?",
       {ex:"No. Rolling back returns the whole VM to 10:00, before the file existed. She should have copied it out of the VM first. A snapshot is a way back, not a backup.", label:"Expected answer"}
     ]},
@@ -956,7 +949,7 @@ ICA.addUnit({
       "Containers on the same machine share the core of the host’s operating system, called the **kernel**. This makes them much smaller than VMs and quicker to start, often in a second or less, so one server can run hundreds. Developers like containers because an app in a container on a laptop behaves the same way in a container on a server. Docker is a well-known tool for building and running them.",
             {fig:'<svg viewBox="0 0 340 326"><text x="87" y="18" text-anchor="middle">Virtual machines</text><text x="253" y="18" text-anchor="middle">Containers</text><rect class="d-lup" x="8" y="28" width="76" height="118" rx="8" stroke-width="2"/><text class="s" x="46" y="44" text-anchor="middle">VM 1</text><rect class="d-panel" x="14" y="52" width="64" height="34" rx="5" stroke-width="1.5"/><text x="46" y="74" text-anchor="middle">App</text><rect class="d-gold" x="14" y="94" width="64" height="44" rx="5" stroke-width="1.5"/><text class="s" x="46" y="112" text-anchor="middle">Guest</text><text class="s" x="46" y="128" text-anchor="middle">OS</text><rect class="d-lup" x="90" y="28" width="76" height="118" rx="8" stroke-width="2"/><text class="s" x="128" y="44" text-anchor="middle">VM 2</text><rect class="d-panel" x="96" y="52" width="64" height="34" rx="5" stroke-width="1.5"/><text x="128" y="74" text-anchor="middle">App</text><rect class="d-gold" x="96" y="94" width="64" height="44" rx="5" stroke-width="1.5"/><text class="s" x="128" y="112" text-anchor="middle">Guest</text><text class="s" x="128" y="128" text-anchor="middle">OS</text><rect class="d-sage" x="8" y="154" width="158" height="40" rx="8" stroke-width="2"/><text x="87" y="179" text-anchor="middle">Hypervisor</text><rect class="d-panel" x="8" y="202" width="158" height="40" rx="8" stroke-width="2"/><text x="87" y="227" text-anchor="middle">Hardware</text><text class="s" x="87" y="266" text-anchor="middle">each VM brings</text><text class="s" x="87" y="282" text-anchor="middle">its own OS</text><rect class="d-lup" x="174" y="28" width="48" height="118" rx="8" stroke-width="2"/><text x="198" y="80" text-anchor="middle">App</text><text class="s" x="198" y="102" text-anchor="middle">+ libs</text><rect class="d-lup" x="229" y="28" width="48" height="118" rx="8" stroke-width="2"/><text x="253" y="80" text-anchor="middle">App</text><text class="s" x="253" y="102" text-anchor="middle">+ libs</text><rect class="d-lup" x="284" y="28" width="48" height="118" rx="8" stroke-width="2"/><text x="308" y="80" text-anchor="middle">App</text><text class="s" x="308" y="102" text-anchor="middle">+ libs</text><rect class="d-sage" x="174" y="154" width="158" height="40" rx="8" stroke-width="2"/><text x="253" y="179" text-anchor="middle">Container engine</text><rect class="d-gold" x="174" y="202" width="158" height="40" rx="8" stroke-width="2"/><text x="253" y="227" text-anchor="middle">Host OS (shared)</text><rect class="d-panel" x="174" y="250" width="158" height="40" rx="8" stroke-width="2"/><text x="253" y="275" text-anchor="middle">Hardware</text><text class="s" x="253" y="314" text-anchor="middle">they all share one OS</text></svg>', alt:"Two stacks side by side. Left, virtual machines: hardware at the bottom, a hypervisor above it, and on top two VMs. Each VM contains an app and its own guest operating system. Right, containers: hardware, then a host operating system shared by all, then a container engine. On top are three containers. Each holds an app and its libraries but no operating system of its own.", cap:"Each VM carries a whole operating system; containers share the host’s."},
       {key:"A virtual machine acts as a whole computer, with its own operating system. A container is a packaged app that shares the host’s operating system."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "A server has **16 GB** of memory free. As a VM, each copy of a small web app needs **2 GB** for its guest operating system plus **0.5 GB** for the app. As a container, each copy needs only the **0.5 GB** for the app. How many copies fit each way?",
       {ex:"As VMs: each needs 2 + 0.5 = 2.5 GB. 16 ÷ 2.5 = 6.4, so 6 copies.\nAs containers: 16 ÷ 0.5 = 32 copies.", label:"Expected answer", mono:true},
       "Real numbers vary, but the pattern is real: not repeating the operating system saves a lot of memory."
@@ -998,13 +991,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"See virtualization on your own device. Nothing here needs new software.", tasks:[
-          {t:"Check whether your device can run virtual machines (needs a computer; phone route included, about 10 minutes)", how:{
+          {t:"Check whether your device can run virtual machines (needs a computer; phone route included)", how:{
        win:["These steps are for Windows 11, and they work the same way on Windows 10. Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open **Task Manager**, choose **Performance**, then **CPU**. (If you see only a small window, select **More details** first.)","Look for **Virtualization: Enabled** (or **Disabled**) in the details below the graph. Enabled means the processor’s virtualization features are switched on in the firmware.","The Pro, Enterprise and Education editions of Windows 10 and 11 include **Hyper-V** and **Windows Sandbox**; the Home editions don’t, though free apps such as VirtualBox can run VMs on them. You don’t need to install anything for this task."],
        mac:["Choose **Apple menu → About This Mac** and note the **Chip** (Apple M-series) or **Processor** (Intel).","Macs can run virtual machines in apps such as UTM, Parallels Desktop or VMware Fusion. Apple silicon Macs run guest systems built for Arm processors, such as Arm versions of Linux or Windows.","Just note which kind of Mac you have and what a VM on it could run; you don’t need to install anything."],
        chromeos:["Open **Settings → About ChromeOS → Developers** and look for **Linux development environment**.","If it’s there, your Chromebook can run Linux, which ChromeOS runs inside a virtual machine, with a container inside that. You don’t need to turn it on for this task.","On a school or work Chromebook, the administrator may have blocked it."],
        phone:["iPhones and most Android phones don’t let you create your own virtual machines. (Some use virtualization internally, for security.)","Your school or work may give you a remote or “virtual” desktop. If so, open it on your phone. You’re seeing a desktop that runs on a server, with only the screen sent to you. Otherwise, do this task on a computer, or go on to the next one."]
      }, write:"Whether your device can run virtual machines, and what a VM on it could run"},
-     {t:"How many VMs could your device run? (works on a phone, about 10 minutes)", how:["Find how much RAM your phone or computer has. Unit 1, Lesson 2 shows where; on many phones it is in **Settings → About phone**, and on Samsung phones in **Settings → Device care → Memory**. iPhones don’t show RAM; use 8 GB as an example.","Keep 4 GB for the host’s own operating system. Work out how many 2 GB virtual machines would fit in the rest, rounding down.","Example: 8 GB − 4 GB = 4 GB left, so 4 ÷ 2 = 2 VMs."], write:"Your device’s RAM and your answer"}
+     {t:"How many VMs could your device run?", how:["Find how much RAM your phone or computer has. Unit 1, Lesson 2 shows where; on many phones it is in **Settings → About phone**, and on Samsung phones in **Settings → Device care → Memory**. iPhones don’t show RAM; use 8 GB as an example.","Keep 4 GB for the host’s own operating system. Work out how many 2 GB virtual machines would fit in the rest, rounding down.","Example: 8 GB − 4 GB = 4 GB left, so 4 ÷ 2 = 2 VMs."], write:"Your device’s RAM and your answer"}
    ], proof:"You’ve worked out how many VMs and containers fit in a machine, seen why a snapshot isn’t a backup, and checked whether your own device can run virtual machines."},
    read:[
      {book:"ics", where:"Section 12.2 “Cloud-Based and Cloud-Native Applications Deployment Technologies”: under “IaaS Deployment Options”, “Virtual Machines” and “Containers”", note:"University level. The opening parts are readable; the rest is detail for developers."}
@@ -1022,7 +1015,6 @@ ICA.addUnit({
    learn:[
     {h:"What makes something “the cloud”", body:[
       {lead:"The cloud is physically data centers full of servers (Unit 4). What makes it cloud computing is how you get those servers and how you pay for them."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "The US National Institute of Standards and Technology (NIST) set out five characteristics of [[cloud-computing|cloud computing]] in 2011, and they’re still the standard definition:",
       {list:[
         "**On-demand self-service:** you set up storage or a server yourself, in minutes, without phoning anyone.",
@@ -1032,7 +1024,7 @@ ICA.addUnit({
         "**Measured service:** use is metered, like electricity, so you can see and pay for what you use."
       ]},
       "Virtualization, from the previous lesson, is what makes this possible. A VM or a container is just software, so a provider can create one for you in seconds on any free server, and delete it when you’re done.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "A video studio rents virtual machines at **3** (in any currency) per VM per day. In a 30-day month, it needs **20** VMs for the 14 busy days and only **2** VMs for the other 16 days. What does a month cost? What would it cost to rent 20 VMs all month?",
       {ex:"Busy days: 20 × 14 × 3 = 840.\nQuiet days: 2 × 16 × 3 = 96.\nTotal: 840 + 96 = 936.\nTwenty VMs all month: 20 × 30 × 3 = 1,800.", label:"Expected answer", mono:true},
       "Elasticity and measured service save the studio 864 a month. A workload that is busy all the time gets no such saving, which is why the cloud isn’t always cheaper."
@@ -1052,7 +1044,7 @@ ICA.addUnit({
         "**SaaS** gives you a finished application. You manage only your data, your account and a few settings. Examples: webmail, online office suites, video-call services, cloud storage such as OneDrive, Google Drive, iCloud or Dropbox, and online accounting or booking systems."
       ]},
       {ex:"Priya runs a small dance school.\nParents book classes in an online booking system she pays for each month: SaaS. She never thinks about servers.\nHer nephew Tomás builds the school a custom schedule app and runs it on an app-hosting platform that looks after the servers: PaaS.\nThe city’s dance festival rents virtual machines to run its own ticketing software, which its IT team installs and keeps updated: IaaS.", label:"Worked example: one person, three models"},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "List six online services that you, your household, your school, work or a group use: email, file storage, video calls, a booking or payments app, a website builder, a learning platform. Label each one SaaS, PaaS or IaaS, using the quick test: **Do you just sign in and use it?** SaaS. **Do you upload your own code and never see a server?** PaaS. **Do you set up and update the operating system yourself?** IaaS.",
       "Expected: for most people, all six are SaaS. That’s normal. Every SaaS app runs on something, though: the provider’s own data centers, or PaaS and IaaS rented from a bigger cloud company."
     ]},
@@ -1067,7 +1059,7 @@ ICA.addUnit({
         "**Depends on the model:** the operating system and the application. In IaaS you keep the operating system updated; in PaaS and SaaS the provider does."
       ]},
       {ex:"Oluwaseun’s bakery uses an online accounting service (SaaS).\nOne morning the service is down for everyone. That’s the provider’s problem to fix; her part is having an offline copy of this month’s invoices so she can keep working.\nA month later, a folder of invoices that she shared with “anyone with the link” shows up in search results. That one is hers: sharing settings are always the customer’s job.", label:"Worked example: whose problem?"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Do one part of your share now. Open the account that holds your most important data (email or cloud storage) and check that two-step verification is on. Paths change, but as of November 2026: **Google:** open myaccount.google.com, then **Security & sign-in** (older screens: **Security**). **Microsoft:** open account.microsoft.com, then **Security**. **Apple (iPhone):** **Settings → [your name] → Sign-In & Security**. Unit 3, Lesson 5 shows how to turn it on.",
       "Expected: you see **2-Step Verification** or **Two-Factor Authentication** marked **On**. If it says Off, turn it on before you go on."
     ]},
@@ -1124,7 +1116,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Do your share of the cloud’s shared responsibility for one real account.", tasks:[
-     {t:"Do your half of the shared responsibility (works on a phone, about 25 minutes)", how:["Pick the cloud account that holds your most important data: email, cloud storage, or a school or work account.","Check that two-step verification is on (Your turn 3, and Unit 3, Lesson 5).","Look for anything shared with “anyone with the link” that no longer needs to be. Unit 2, Lesson 8, “Sharing files safely”, shows how to find and change sharing settings.","Check the list of devices signed in to the account, and sign out any you don’t recognize or no longer use. As of November 2026: **Google:** myaccount.google.com → **Security** → **Your devices**. **Microsoft:** account.microsoft.com → **Devices**. **Apple:** on an iPhone, **Settings → [your name]**, then scroll down to the list of devices. Names may differ slightly on your screen.","Make sure your most important files also exist in a backup outside that service (Unit 2, Lessons 9 and 10)."], write:"What you checked and what you changed"}
+     {t:"Do your half of the shared responsibility", how:["Pick the cloud account that holds your most important data: email, cloud storage, or a school or work account.","Check that two-step verification is on (Your turn 3, and Unit 3, Lesson 5).","Look for anything shared with “anyone with the link” that no longer needs to be. Unit 2, Lesson 8, “Sharing files safely”, shows how to find and change sharing settings.","Check the list of devices signed in to the account, and sign out any you don’t recognize or no longer use. As of November 2026: **Google:** myaccount.google.com → **Security** → **Your devices**. **Microsoft:** account.microsoft.com → **Devices**. **Apple:** on an iPhone, **Settings → [your name]**, then scroll down to the list of devices. Names may differ slightly on your screen.","Make sure your most important files also exist in a backup outside that service (Unit 2, Lessons 9 and 10)."], write:"What you checked and what you changed"}
    ], proof:"You’ve worked out what elastic pricing costs, labeled the services you use by cloud model, and checked the parts of one cloud account that are always your responsibility."},
    read:[
      {book:"ics", where:"Section 12.2 “Cloud-Based and Cloud-Native Applications Deployment Technologies”: “Cloud Service Models” and “Cloud Deployment Models”", note:"University level. The opening parts are readable; the rest is detail for developers."},
@@ -1144,7 +1136,6 @@ ICA.addUnit({
    learn:[
     {h:"AI is already in the apps you use", body:[
       {lead:"You’ve probably used AI today without opening a chatbot."},
-      "**Time for this lesson:** about 25 minutes of reading and about 100 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, and none of the Your turn tasks needs an AI tool.",
       "Artificial intelligence (AI) is a broad name for software that does tasks we’d normally think need human judgment. In everyday apps it shows up in three ways, which the CompTIA Tech+ objectives also list:",
       {table:[
         ["Kind","What it does","Everyday examples"],
@@ -1182,7 +1173,7 @@ ICA.addUnit({
       {ex:"Weak prompt:\nwrite something about the beach clean\n\nBetter prompt:\nWrite a reminder for volunteers about our beach clean-up on Saturday 5 December. We meet at 9:00 at the north parking lot and finish by 12:00. Bring gloves and water; we provide bags. Readers are 16 to 80, some new to the group. Under 80 words, friendly, with the date, time and place in the first line. Don’t mention refreshments.", label:"Worked example: from a weak prompt to a better one"},
       "Then **iterate**: treat the first answer as a draft and ask for changes (“shorter”, “less formal”, “two other versions”). Asking it to **ask you questions first** often works better than guessing what to include, and asking it to explain its answer makes mistakes easier to spot.",
       {tip:"Write prompts in the language you’re most comfortable in. Most major assistants work in many languages, though quality varies, and checking matters even more in a language you read less easily."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "A school’s parents’ group needs a notice. Here is a weak prompt: `write a notice about the bake sale`. These are the facts: Saturday 12 December, 10:00 to 14:00, in the school hall; the money buys new library books; people who bake should bring cakes by 9:30; readers are parents, some of whom read English as a second language. Write a better prompt, in a notes app or on paper. Then check it against the model answer.",
       {ex:"Write a notice for parents about our school bake sale on Saturday 12 December, 10:00 to 14:00, in the school hall. The money will buy new library books. Ask people who bake to bring their cakes by 9:30. Many readers speak English as a second language, so use short, plain sentences. Under 100 words, friendly, with the date, time and place in the first line. Don’t mention prices; we haven’t set them yet.", label:"Model answer"},
       "Check that yours has all five parts: a **goal** (a notice), **context** (date, time, place, purpose), an **audience** (parents, some reading a second language), a **format** (length, tone, what goes first) and a **constraint** (something to leave out). Your wording can be different."
@@ -1200,7 +1191,7 @@ ICA.addUnit({
         ["Image","It doesn’t mislead, and it’s labeled as AI-made where that matters (Unit 6, Lesson 3)."]
       ]},
       {warn:"Asking “are you sure?” isn’t a check. The tool may simply confirm its own mistake. Check against something outside it: the source document, a calculator, an expert or a trusted reference."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Here is a short source and an AI summary of it. For each point of the summary, find the sentence in the source that supports it. Count how many points the source **fully** supports.",
       {ex:"The council met on 3 November. It agreed to keep the Eastside library open, but to close it on Mondays from January to save money. Opening hours on other days stay the same. The council will ask residents for their views on a mobile library van in the spring. No decision was made on the swimming pool roof, which will be discussed again in February.", label:"The source"},
       {ol:[
@@ -1226,7 +1217,7 @@ ICA.addUnit({
         "**Meetings:** an assistant that records or transcribes a call is recording everyone on it. Get [[recording-consent|people’s agreement]] first, and follow the rules where you are (Unit 11, Lesson 3).",
         "**Settings:** most assistants keep a history, and some use it to improve their models. Look in the settings for words like history, activity, data controls or model training, and decide what you’re comfortable with."
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Rewrite this request so that you could safely paste it into a free AI chatbot. Keep everything the AI needs to write a good reply, and remove everything that identifies the customer.",
       {ex:"Write a polite reply to Mr Kenji Mori (kenji.mori@example.com, 0161 496 0874). His order #55821 arrived broken. Offer a replacement. Under 100 words.", label:"The request"},
       {ex:"Write a polite reply to a customer whose order arrived broken. Offer a replacement. Under 100 words.", label:"Model answer"},
@@ -1312,14 +1303,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Find the AI on your own devices, then practice asking and checking. You don’t need to sign up for anything new. If you prefer not to use AI tools, write the prompts and do the checking task with a summary that someone else made.", tasks:[
-     {t:"Find the AI features on your device, and their privacy settings (works on a phone, about 15 minutes)", how:{
+     {t:"Find the AI features on your device, and their privacy settings", how:{
        win:["These steps are for Windows 11. Open **Start** and type **Copilot**. If the Copilot app is installed, open it, select your profile picture or the menu, and look for **Settings** or **Privacy**. Microsoft released an updated Copilot app in August 2026, so names and places may differ from older guides.","Open Word, Outlook or another app you use and look for a **Copilot** or AI button. Note what it offers: drafting, summarizing, rewriting.","Write down which features you’d use, and which you’d rather turn off."],
        mac:["Choose **Apple menu → System Settings** and type **Apple Intelligence** in the search field.","If your Mac supports it (as of November 2026, a Mac with M1 or later, or a MacBook Neo), you’ll see its switch and options. If nothing appears, your Mac, language or region isn’t supported; look at the AI features in the apps you use instead.","Note which features you’d use, and which you’d rather turn off."],
        chromeos:["Look for a **Gemini** icon on the shelf or in the Launcher.","On Chromebook Plus models, right-click in a text box on a web page: if you see **Help me write**, AI writing help is available.","Open **Settings** and search for “Gemini” or “Help me write” to find the switches. Names vary between ChromeOS versions and models."],
        phone:["**iPhone:** open **Settings** and search for **Apple Intelligence** (only recent models support it).","**Android:** look for the **Gemini** app. Where Gemini is the phone’s assistant, you can usually open it by holding the power button, touching and holding Home, or swiping up from a bottom corner. This differs by phone. Tap your profile picture to find its history and privacy settings.","**Samsung:** open **Settings → Galaxy AI** to see Samsung’s features and the **Process data only on device** switch. Older software versions keep these under **Advanced features**."]
      }, write:"The AI features you found, and one setting you changed or decided to keep"},
-     {t:"Improve one prompt, three times (works on a phone, about 15 minutes)", how:["Choose a real, low-stakes writing job: a reminder for a group, a short bio, a thank-you note. Use an assistant you already have, or simply write the prompts.","Write a one-line prompt and look at the answer.","Rewrite the prompt with a goal, context, audience, format and one constraint, and compare the answers.","Ask for one change (shorter, warmer or plainer), then edit the result yourself until you’d happily send it."], write:"Your first prompt and your final one"},
-     {t:"Check an AI summary against its source (works on a phone, about 25 minutes)", how:["Find a public document of two or more pages: a council notice, a product manual, a news article, a policy.","Ask an assistant to summarize it in five points, or ask someone who uses one to do it for you.","For each point, find the sentence in the source that supports it. Mark any point that’s missing from the source, changed or invented, and anything important the summary left out.","Decide: would you have sent this summary on to someone as it was?"], write:"How many of the five points the source fully supported"}
+     {t:"Improve one prompt, three times", how:["Choose a real, low-stakes writing job: a reminder for a group, a short bio, a thank-you note. Use an assistant you already have, or simply write the prompts.","Write a one-line prompt and look at the answer.","Rewrite the prompt with a goal, context, audience, format and one constraint, and compare the answers.","Ask for one change (shorter, warmer or plainer), then edit the result yourself until you’d happily send it."], write:"Your first prompt and your final one"},
+     {t:"Check an AI summary against its source", how:["Find a public document of two or more pages: a council notice, a product manual, a news article, a policy.","Ask an assistant to summarize it in five points, or ask someone who uses one to do it for you.","For each point, find the sentence in the source that supports it. Mark any point that’s missing from the source, changed or invented, and anything important the summary left out.","Decide: would you have sent this summary on to someone as it was?"], write:"How many of the five points the source fully supported"}
    ], proof:"You know which AI features your devices and apps offer, and where their privacy settings are. You’ve turned a weak prompt into a clear one. You’ve checked a summary point by point against its source."},
    read:[
      {book:"ics", where:"Background reading: Section 1.3 “Computer Science and the Future of Society”: “Developing Foundational Technologies” and “Evaluating Negative Consequences of Technology”", note:"What AI is, what it can’t do, and its effects on society. The book predates today’s built-in assistants."}
@@ -1338,7 +1329,6 @@ ICA.addUnit({
    learn:[
     {h:"Follow one tap", body:[
       {lead:"Let’s follow Mei’s reservation, using ideas from every unit of this track."},
-      "**Time for this lesson:** about 20 minutes of reading and about 100 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks (about 55 minutes of that). Everything **works on a phone** except one Apply step, which has a phone route.",
       {fig:'<svg viewBox="0 0 340 466"><defs><marker id="t1u12a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="40" y="8" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Front end</text><text class="s" x="170" y="51" text-anchor="middle">the app on Mei’s phone</text><path class="d-ink" d="M170 68 L170 98" stroke-width="2" marker-start="url(#t1u12a5)" marker-end="url(#t1u12a5)"/><text class="s" x="182" y="88">request</text><text class="s" x="158" y="88" text-anchor="end">reply</text><rect class="d-panel" x="40" y="102" width="260" height="50" rx="10" stroke-width="2"/><text x="170" y="123" text-anchor="middle">Internet</text><text class="s" x="170" y="142" text-anchor="middle">DNS, HTTPS, packets (Unit 4)</text><rect class="d-ink" x="8" y="184" width="324" height="232" rx="14" stroke-width="1.5" stroke-dasharray="6 5"/><path class="d-ink" d="M170 156 L170 210" stroke-width="2" marker-start="url(#t1u12a5)" marker-end="url(#t1u12a5)"/><rect class="d-gold" x="40" y="214" width="260" height="64" rx="10" stroke-width="2"/><text x="170" y="236" text-anchor="middle">Back end</text><text class="s" x="170" y="255" text-anchor="middle">code on servers: checks sign-in</text><text class="s" x="170" y="270" text-anchor="middle">and rules, builds the reply</text><path class="d-ink" d="M110 282 L92 316" stroke-width="2" marker-start="url(#t1u12a5)" marker-end="url(#t1u12a5)"/><path class="d-ink" d="M230 282 L248 316" stroke-width="2" marker-start="url(#t1u12a5)" marker-end="url(#t1u12a5)"/><rect class="d-sage" x="20" y="320" width="140" height="66" rx="10" stroke-width="2"/><text x="90" y="342" text-anchor="middle">Database</text><text class="s" x="90" y="361" text-anchor="middle">members, books,</text><text class="s" x="90" y="377" text-anchor="middle">loans tables</text><rect class="d-rose" x="180" y="320" width="140" height="66" rx="10" stroke-width="2"/><text x="250" y="342" text-anchor="middle">AI feature</text><text class="s" x="250" y="361" text-anchor="middle">suggests books</text><text class="s" x="250" y="377" text-anchor="middle">you might like</text><text class="s" x="170" y="406" text-anchor="middle">in a cloud data center (Lesson 3)</text><text class="s" x="170" y="440" text-anchor="middle">Backups and copies are kept</text><text class="s" x="170" y="458" text-anchor="middle">in other places too (Unit 2).</text></svg>', alt:"Top to bottom: the front end, the app on Mei’s phone, sends a request and gets a reply across the internet (DNS, HTTPS and packets, Unit 4). Inside a dashed box labeled cloud data center, the back end, code on servers, checks sign-in and rules and builds the reply. It exchanges data with a database holding members, books and loans tables, and with an AI feature that suggests books. A note says backups and copies are kept in other places too.", cap:"One tap, many layers. Each arrow carries a request one way and a reply the other."},
       {ol:[
         "**The front end.** The app on Mei’s phone shows the catalog and the Reserve button. When she taps it, the app builds a request, “member M07 wants to reserve book B12”, with a sign-in token. That is a long code the service gave her app when she signed in, so the app doesn’t have to send her password each time.",
@@ -1349,7 +1339,7 @@ ICA.addUnit({
         "**The AI feature.** On the confirmation screen, “You might also like…” comes from a recommendation feature (Lesson 10): a prediction made from patterns in what other members borrowed."
       ]},
       "All of that usually takes well under a second. Banking, messaging, maps, shopping and school apps all follow the same broad pattern.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Now trace a different tap. Mei taps **Renew** on a book she has borrowed. On paper, write the five steps in order: what happens on the front end, across the internet, on the back end, in the database, and in the reply. Then compare with the model answer.",
       {ol:[
         "The app sends a request, “member M07 wants to renew loan L1”, with her sign-in token.",
@@ -1375,7 +1365,7 @@ ICA.addUnit({
         ["Settings for this device, such as dark mode","Reading and writing the shared database"],
         ["Showing the results it receives","Deciding what each user is allowed to see"]
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Back ends often reply in JSON (Lesson 5). Here is the library’s reply after Mei taps Reserve. (`queue` is the number of people ahead of her.) What should the app show her?",
       {code:['{','  "status": "reserved",','  "book_id": "B12",','  "queue": 2,','  "ready_date": null','}'].join("\n"), lang:"txt", label:"The reply"},
       {ex:"Reserved. Two people are ahead of you. There is no collection date yet (ready_date is null: no value).", label:"Expected answer"},
@@ -1391,7 +1381,7 @@ ICA.addUnit({
         ["Logs","Troubleshooting and security","A record that M07 reserved B12 at 14:05"]
       ]},
       "This explains everyday behavior. An app can show old information while you’re offline because it’s reading its cache. Changes you make offline wait until the app reconnects and syncs. If two devices changed the same thing, you can get a conflict (Unit 2, Lesson 7). Deleting an app removes its local copy. But your account’s data stays on the back end until you delete the account or ask the service to erase it (Unit 5, Lesson 3).",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Open an app you use often, such as a messaging, map or shopping app, and let it load fully. Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings). Use the app again and write down two things that still work and two that fail. Then turn Airplane mode off and watch the app catch up.",
       "Expected: things you looked at recently still show, because they are cached on your device (the front end). Sending a message, searching for something new or paying fails, because those need the back end."
     ]},
@@ -1486,14 +1476,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Watch an app talk to its back end, map one you use every day, then take stock of the whole track.", tasks:[
-     {t:"Watch the front end ask the back end for data (needs a computer; phone route included, about 15 minutes)", how:{
+     {t:"Watch the front end ask the back end for data (needs a computer; phone route included)", how:{
        win:["In Chrome or Edge, open a site with a search box (a library catalog, an online shop, a map). Press [[kbd:F12]] (or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]) and choose the **Network** tab.","Click the **Fetch/XHR** filter so that only data requests are listed. (In Firefox the filter is called **XHR**.)","Type a search and watch new rows appear: each is the front end asking the back end, through its API, for data. Click one and look at **Response** or **Preview**: you’ll often see JSON."],
        mac:["In Chrome, open a site with a search box and press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]], then choose **Network**. In Safari, first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Web Inspector** and its **Network** tab.","Filter the list to data requests: **Fetch/XHR** in Chrome, **XHR** in Firefox; Safari has a similar filter.","Type a search, watch new requests appear, and click one to see its response, often JSON."],
        chromeos:["Open a site with a search box in Chrome, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]] and choose **Network**.","Click **Fetch/XHR**, then type a search and watch requests appear. Click one and look at **Response** or **Preview**.","On a school or work Chromebook, the administrator may have turned developer tools off; if so, try the phone steps instead."],
        phone:["Phones can’t show this panel. If you did Your turn 3, repeat it with a different kind of app (for example a map if you used messaging). Otherwise, open an app you use and let it load fully.","Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings) and use the app again. Note what still works (it was cached on the front end) and what fails (it needed the back end).","Turn Airplane mode off and watch the app catch up."]
      }, write:"One request you saw, or what kept working offline, and what that tells you"},
-     {t:"Map an app you use every day (works on a phone or paper, about 20 minutes)", how:["Choose an app: banking, messaging, buses or trains, food ordering, a school platform.","Draw its layers as boxes: the front end on your device, the internet, the back end, the database, and any AI feature. Add arrows for one action you do often.","For each box, note one thing that could go wrong there and how you’d recognize it, using the table under “When something breaks”.","Find the service’s status page, if it has one, and what its privacy information says about AI features."], write:"Your map, in words or as a photo of your drawing"},
-     {t:"Take stock of the track and choose your next step (works on a phone, about 20 minutes)", how:["Look at the table under “The whole track at a glance”. For each domain, rate yourself: confident, fairly sure, or need to revisit.","Go back to one lesson you rated “need to revisit” and redo its Check.","Choose your next track (Making with Code, Data Literacy or Research Skills) and its first unit, and put a time in your calendar to start."], write:"Your ratings, and your next step"}
+     {t:"Map an app you use every day (works on a phone or paper)", how:["Choose an app: banking, messaging, buses or trains, food ordering, a school platform.","Draw its layers as boxes: the front end on your device, the internet, the back end, the database, and any AI feature. Add arrows for one action you do often.","For each box, note one thing that could go wrong there and how you’d recognize it, using the table under “When something breaks”.","Find the service’s status page, if it has one, and what its privacy information says about AI features."], write:"Your map, in words or as a photo of your drawing"},
+     {t:"Take stock of the track and choose your next step", how:["Look at the table under “The whole track at a glance”. For each domain, rate yourself: confident, fairly sure, or need to revisit.","Go back to one lesson you rated “need to revisit” and redo its Check.","Choose your next track (Making with Code, Data Literacy or Research Skills) and its first unit, and put a time in your calendar to start."], write:"Your ratings, and your next step"}
    ], proof:"You’ve seen (or tested) a front end depending on its back end. You’ve mapped the layers of one everyday app, with a possible failure for each. You’ve chosen what to learn next."},
    read:[
      {book:"ics", where:"Section 11.1 “Modern Web Applications Architectures”: “Server-Side Rendering and MVC Patterns” and “APIs Play a Large Role in Web Services”", note:"Written for computer science students; skim the framework names."},

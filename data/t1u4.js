@@ -26,7 +26,6 @@ ICA.addUnit({
    learn:[
     {h:"A network of networks", body:[
       {lead:"When you send a message, it doesn’t fly through the air to the other person. It passes through dozens of machines, most of them joined by cables."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Typing numbers and symbols on a phone takes longer than you expect, so the times allow for that.",
       "A [[network]] is two or more devices connected so they can exchange data. Your phone, laptop and printer, all joined to your home Wi-Fi, form a small network. A school or an office has a bigger one. A network in one place is called a [[lan|local area network (LAN)]].",
       "The [[internet]] is what you get when millions of these networks agree to connect and pass data along. That’s why it’s called a **network of networks**. No single company or government owns it. Thousands of organizations each run a piece. They all follow shared rules called [[protocol|protocols]]. A protocol is an agreed set of rules for how devices talk, like the rules of a card game. Because everyone follows the same rules, a phone made by one company can talk to a computer run by another company on the far side of the world.",
       "Your way in is an [[isp|internet service provider (ISP)]]: the company you pay for home internet or a mobile plan. Your ISP connects your home or your phone to its own network. That network connects to other networks, and so on, around the world. A network that spans cities or countries is called a [[wan|wide area network (WAN)]].",
@@ -45,7 +44,7 @@ ICA.addUnit({
       "People often use “the internet” and “the web” as if they meant the same. They don’t. The internet is the **delivery system**: the cables, radio links, machines and rules that move data. Examples are the undersea cables between continents, the cell towers that link phones to a mobile network, and **routers**, the machines that pass data from one network to the next. Lesson 2 shows them all. The World Wide Web is one **service** that uses it: the pages you open in a [[web-browser|web browser]] such as Chrome or Safari. Lesson 7 looks at the web in detail.",
       "Many other services use the same internet: email, video calls, messaging apps, online games, music streaming and app updates. If the internet is the road network, the web is one kind of traffic on it.",
       {tip:"So “the internet is down” and “a website is down” are different problems. If one site won’t load but your messaging app still works, your internet is fine. The problem is probably that site."},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "See the delivery system disappear. On your phone, turn on **airplane mode** (iPhone: swipe down from the top-right corner, or up from the bottom on iPhones with a Home button, and tap the airplane; Android: swipe down from the top and tap **Airplane mode**). Check that Wi-Fi is off too. Then try three things:",
       {ol:[
         "Open a photo that you took with your camera.",
@@ -83,7 +82,7 @@ ICA.addUnit({
         "To type your own code, press **Clear** first. The key row above your keyboard has symbols such as `( ) \" = * /`.",
         "Tap **‹ Back to the lesson** at the top to come back to this card."
       ]},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Kenji sends a **6 MB** video clip. Each packet carries **1,200 bytes** of it. How many packets are needed?",
       {list:[
         "Write 6 MB in bytes first (no commas).",
@@ -103,7 +102,7 @@ ICA.addUnit({
         ["Every envelope matters","In live video calls, a late packet is useless, so the app often skips it. That causes the short glitch or frozen picture you sometimes see."]
       ]},
       "Why split data at all? Small packets let many people share the same cables fairly. Your call’s packets go between someone else’s download packets, instead of waiting for the whole download to finish. And when something goes wrong, only one small piece needs to be sent again, not the whole file.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Priya uploads a **45 MB** video. Each packet carries **1,500 bytes**. On her busy network, about **1 packet in every 1,000** is lost and must be sent again. Use two `print( )` lines in the Python Lab:",
       {ol:[
         "How many packets does the video need?",
@@ -161,8 +160,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Look at the internet from your own phone. Nothing here changes any settings.", tasks:[
-     {t:"Which services did you use today? (works on a phone, about 5 minutes)", how:["Think back over today, or open your phone’s list of recent apps.","Write down five things you did that needed the internet, for example a web page, a message, a video, a map, a payment.","Next to each one, write **web** if you did it in a browser, or **other service** if you did it in an app such as a messaging or video app."], write:"Five things you did online, each marked web or other service"},
-     {t:"Count the packets in your own photo (works on a phone, about 8 minutes)", how:["Open a photo you took. Find its size: iPhone **Photos**, swipe up on the photo (or tap ⓘ); Android **Google Photos**, swipe up on the photo, or **Gallery → ⋮ → Details**. Sizes look like **2.4 MB**.","Change the size to bytes: multiply MB by 1,000,000. In the Python Lab: `print(2.4 * 1000000)` shows `2400000.0`.","Divide by 1,500 bytes per packet: `print(2400000 / 1500)`. Use your own numbers."], write:"Your photo’s size and how many packets it needs"}
+     {t:"Which services did you use today?", how:["Think back over today, or open your phone’s list of recent apps.","Write down five things you did that needed the internet, for example a web page, a message, a video, a map, a payment.","Next to each one, write **web** if you did it in a browser, or **other service** if you did it in an app such as a messaging or video app."], write:"Five things you did online, each marked web or other service"},
+     {t:"Count the packets in your own photo", how:["Open a photo you took. Find its size: iPhone **Photos**, swipe up on the photo (or tap ⓘ); Android **Google Photos**, swipe up on the photo, or **Gallery → ⋮ → Details**. Sizes look like **2.4 MB**.","Change the size to bytes: multiply MB by 1,000,000. In the Python Lab: `print(2.4 * 1000000)` shows `2400000.0`.","Divide by 1,500 bytes per packet: `print(2400000 / 1500)`. Use your own numbers."], write:"Your photo’s size and how many packets it needs"}
    ], proof:"You can say which of your daily activities are the web and which are other services. You have worked out how many packets one of your own photos needs."},
    read:[
      {book:"wss", where:"Section 1.2 “Computer Hardware and Networks”, subsection “Networks”"},
@@ -181,7 +180,7 @@ ICA.addUnit({
    learn:[
     {h:"Routers: passing packets along", body:[
       {lead:"Between your phone and a server far away, packets pass through a chain of machines called routers."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Your turn 1, 2 and 3 **work on a phone**. One Apply task **needs a computer**, and it has a phone route.",
+      "One Apply task **needs a computer**, and it has a phone route.",
       "A [[router]] is a device that passes packets between networks. When a packet arrives, the router reads the destination address in the header. It checks its **routing table**, a list of which direction leads where, and sends the packet one step closer. The next router does the same. Each of these steps is called a **hop**. Passing packets on, hop by hop, is called **routing**.",
       "No single router knows the whole route. Each one only knows the best **next step**, like a road sign at each junction. That makes the internet hard to break. If a cable is cut or a router fails, the routers learn about it and send traffic another way. Packets from the same photo can even take different paths and still arrive.",
       {fig:'<svg viewBox="0 0 340 470"><defs><marker id="u4a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="70" y="10" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Your phone</text><text class="s" x="170" y="52" text-anchor="middle">photo → packets 1, 2, 3</text><path class="d-ink" d="M170 64 L170 86" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-panel" x="70" y="90" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Home router</text><text class="s" x="170" y="132" text-anchor="middle">first hop: Wi-Fi to the line</text><path class="d-ink" d="M170 144 L170 166" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-gold" x="70" y="170" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="193" text-anchor="middle">Your ISP</text><text class="s" x="170" y="212" text-anchor="middle">your provider’s routers</text><path class="d-ink" d="M130 224 L92 256" stroke-width="2" marker-end="url(#u4a1)"/><path class="d-ink" d="M210 224 L248 256" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-panel" x="10" y="260" width="150" height="66" rx="10" stroke-width="2"/><text x="85" y="283" text-anchor="middle">Other networks</text><text class="s" x="85" y="301" text-anchor="middle">more routers</text><text class="s" x="85" y="317" text-anchor="middle">carry packets 1, 3</text><rect class="d-panel" x="180" y="260" width="150" height="66" rx="10" stroke-width="2"/><text x="255" y="283" text-anchor="middle">Undersea cable</text><text class="s" x="255" y="301" text-anchor="middle">light in glass fiber</text><text class="s" x="255" y="317" text-anchor="middle">carries packet 2</text><path class="d-ink" d="M85 326 L132 358" stroke-width="2" marker-end="url(#u4a1)"/><path class="d-ink" d="M255 326 L208 358" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-sage" x="70" y="362" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="385" text-anchor="middle">Server in a data center</text><text class="s" x="170" y="404" text-anchor="middle">puts 1, 2, 3 back in order</text><text class="s" x="170" y="442" text-anchor="middle">Each packet may take its own route.</text><text class="s" x="170" y="460" text-anchor="middle">Missing ones are sent again.</text></svg>', alt:"A phone splits a photo into packets 1, 2 and 3. They go to the home router, then to the ISP. Packets 1 and 3 travel through other networks’ routers; packet 2 travels through an undersea cable. All arrive at a server in a data center, which puts them back in order.", cap:"A photo’s journey. Routers pass each packet one step closer; the server puts them back together."},
@@ -197,7 +196,7 @@ ICA.addUnit({
         "A line of `*` means that router chose not to answer. That is normal. The packets still passed through it.",
         "The last line is the server itself."
       ]},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Read the sample trace and write down three answers:",
       {ol:[
         "How many hops does the trace show, from your router to the server?",
@@ -220,10 +219,10 @@ ICA.addUnit({
       "Even wireless connections are usually wireless only for the first short stretch. After the cell tower, the satellite ground station or your router, the data is almost always back on cables.",
       "Between countries and continents, data travels through [[undersea-cable|undersea cables]] on the sea floor. Inside, glass fibers as thin as a hair carry data as light. TeleGeography, a research company that maps these cables, counts more than 600 cables in service or planned. The ones in service add up to over 1.5 million kilometers. For most of their length, they are about as thick as a garden hose. Satellites carry only a small share of traffic between countries, because cables carry far more data at lower cost.",
       "Cables are damaged about 200 times a year worldwide, mostly by fishing gear and ships’ anchors. Routers send traffic around the break, so most people never notice. But places with only one or two cables can see serious slowdowns until a repair ship fixes the cable.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Open TeleGeography’s free map at **submarinecablemap.com**. Move to the coast nearest you and tap one cable. Write down its name and the places it connects. Then zoom in on the coastal city nearest you and count the cables that land there.",
       "**What you should see:** colored lines across the seas. Tapping one shows its name, its length and its landing points (where it comes ashore). Big coastal countries have dozens of cables; small islands may have only one or two.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Light in glass fiber travels at about **200,000 km per second**. An undersea cable is **6,000 km** long. How many **milliseconds** does light take to go one way? Run this in the Python Lab, then predict the round trip (there and back).",
       {code:"print(6000 * 1000 / 200000)", lang:"py", label:"Time in milliseconds", pylab:"pl-hello"},
       "The `* 1000` turns seconds into milliseconds. Python does the multiplying and dividing from left to right. Write your two answers down; they are on the next card."
@@ -281,13 +280,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"See the physical internet for yourself. None of this changes any settings.", tasks:[
-     {t:"Trace the route to a website (needs a computer; phone route included, about 10 minutes)", how:{
+     {t:"Trace the route to a website (needs a computer; phone route included)", how:{
        win:["These steps are for Windows 10 and 11. Select **Start**, type **cmd** and open **Command Prompt**.","Type `tracert example.org` and press [[kbd:Enter]]. It can take one or two minutes to finish. Wait for **Trace complete**.","Count the hops. Find the biggest jump in ms between one line and the next. Lines of `*` are normal."],
        mac:["Open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type **Terminal**).","Type `traceroute example.org` and press [[kbd:Return]]. It can take a minute or two.","Count the hops and find the biggest jump in ms. Lines of `*` are normal."],
        chromeos:["ChromeOS has no simple trace tool. Use the sample trace in the lesson: count its hops and find the biggest jump, or do this on another computer."],
        phone:["Phones don’t include a trace tool, and you don’t need to install one. Use the sample trace in Learn: write down its number of hops and the hops where the biggest jump happens. If you have a Windows computer, do the Windows steps later."]
      }, write:"Number of hops, and where the biggest jump in time happens"},
-     {t:"Work out how your home or phone connects (works on a phone, about 5 minutes)", how:["Look at where your internet line enters your home, if you have one: is it fiber, a cable-TV style cable, a phone line, or a 4G/5G box?","Check your ISP’s app or account page, or the label on the box, for the connection type.","On your phone, turn Wi-Fi off for a moment and note the symbol at the top of the screen (for example **4G**, **LTE** or **5G**). Lesson 10 explains these symbols. Turn Wi-Fi back on."], write:"Your home connection type and your phone’s mobile symbol"}
+     {t:"Work out how your home or phone connects", how:["Look at where your internet line enters your home, if you have one: is it fiber, a cable-TV style cable, a phone line, or a 4G/5G box?","Check your ISP’s app or account page, or the label on the box, for the connection type.","On your phone, turn Wi-Fi off for a moment and note the symbol at the top of the screen (for example **4G**, **LTE** or **5G**). Lesson 10 explains these symbols. Turn Wi-Fi back on."], write:"Your home connection type and your phone’s mobile symbol"}
    ], proof:"You can read a route trace: count its hops and find the slow step. You also know what kind of connection carries your data out of your home or phone."},
    read:[
      {book:"wss", where:"Section 1.2 “Computer Hardware and Networks”, subsection “Network Hardware”"},
@@ -306,11 +305,11 @@ ICA.addUnit({
    learn:[
     {h:"Every device needs an address", body:[
       {lead:"A packet can only be delivered if it has an address on it. On the internet, that address is a string of numbers."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Everything **works on a phone**. One extra Apply step needs a computer.",
+      "One extra Apply step needs a computer.",
       "An [[ip-address|IP address]] (Internet Protocol address) identifies a device’s connection on a network, so that packets can find it. Routers read it to decide where to send each packet next. It is **given to your device when it joins a network**, and it changes when you join a different network, just as your postal address changes when you move.",
       "The most familiar kind is an [[ipv4|IPv4]] address: four numbers separated by dots, such as `192.168.1.23`. Each of the four numbers is stored in one [[byte]], which is 8 [[bit|bits]] (8 ones or zeros). 8 bits can make 2⁸ = 256 different patterns. Counting starts at 0, so each number goes from **0 to 255**. An address such as `192.168.1.256` is impossible.",
       "The whole address is 4 bytes, which is 32 bits. That allows 2³² different addresses: about 4.3 billion. 2³² means 2 multiplied by itself 32 times.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Check both numbers in the Python Lab. In Python, `**` means “to the power of”, so `2 ** 8` is 2⁸. Tap **Try in Python Lab**: the two lines are already there. Press **▶ Run**.",
       {code:"print(2 ** 8)\nprint(2 ** 32)", lang:"py", label:"Powers of two", pylab:"pl-hello"},
       "Before you run it, predict the first line. Then write down both results. The answers are on the next card."
@@ -339,7 +338,7 @@ ICA.addUnit({
       "Your [[router]] stands between the two. It hands out private addresses to the devices in your home automatically. When your laptop sends a packet out, the router swaps the private sender address for its own public one. It notes which device the packet came from, and swaps the address back when the reply arrives. This is called **network address translation (NAT)**. It works like an office switchboard: callers outside know only the main number, and the receptionist puts them through to the right desk.",
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-panel" x="60" y="10" width="220" height="54" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">The internet</text><text class="s" x="170" y="52" text-anchor="middle">sees only 203.0.113.7</text><path class="d-ink" d="M170 64 L170 92" stroke-width="2"/><rect class="d-gold" x="60" y="92" width="220" height="74" rx="10" stroke-width="2"/><text x="170" y="115" text-anchor="middle">Home router (NAT)</text><text class="s" x="170" y="134" text-anchor="middle">outside: public 203.0.113.7</text><text class="s" x="170" y="152" text-anchor="middle">inside: private 192.168.1.1</text><path class="d-ink" d="M110 166 L57 214" stroke-width="2"/><path class="d-ink" d="M170 166 L170 214" stroke-width="2"/><path class="d-ink" d="M230 166 L283 214" stroke-width="2"/><rect class="d-lup" x="6" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="57" y="237" text-anchor="middle">Laptop</text><text class="s" x="57" y="256" text-anchor="middle">192.168.1.20</text><rect class="d-lup" x="119" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="170" y="237" text-anchor="middle">Phone</text><text class="s" x="170" y="256" text-anchor="middle">192.168.1.21</text><rect class="d-lup" x="232" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="283" y="237" text-anchor="middle">TV</text><text class="s" x="283" y="256" text-anchor="middle">192.168.1.22</text><text class="s" x="170" y="296" text-anchor="middle">Home network (LAN): private addresses,</text><text class="s" x="170" y="314" text-anchor="middle">only meaningful inside this home</text></svg>', alt:"Three home devices with private addresses 192.168.1.20, .21 and .22 connect to a home router whose inside address is 192.168.1.1 and whose public address is 203.0.113.7. The internet sees only the public address.", cap:"Inside your home, private addresses. Outside, one public address shared by everything."},
       {ex:"Fatima’s laptop shows `192.168.0.14` in its Wi-Fi details. A “what is my IP address” search shows `203.0.113.88`. Both are right. The first is her laptop’s private address inside her home. The second is her router’s public address, which every website sees.", label:"Worked example: two addresses at once"},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Find your device’s private address while you are on Wi-Fi.",
       {list:[
         "**iPhone:** **Settings → Wi-Fi**, then tap ⓘ next to your network. Scroll down to the **IPv4 Address** section and look at **IP Address** and **Router**. Ignore **Private Wi-Fi Address** and **Wi-Fi Address** higher up: they are a different kind of address.",
@@ -349,7 +348,7 @@ ICA.addUnit({
       "**What you should see:** an address that starts with `192.168.`, `10.` or `172.16.` to `172.31.`. That means it is private. The **Router** or **Gateway** address is your router’s inside address, often `192.168.0.1` or `192.168.1.1`. Write both down: Lesson 6 uses the router address. Some phones (many Samsung models, for example) don’t show the router address. If you can’t find it, read the label on the router, or try `192.168.0.1` and `192.168.1.1` in Lesson 6."
     ]},
     {h:"Your public address, and why addresses change", body:[
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Still on Wi-Fi, search for **what is my IP address** in your browser. Many search engines show the public address the internet sees. Write it down.",
         "Turn Wi-Fi off, so the phone uses mobile data. Search again and write down the new address. Then turn Wi-Fi back on."
@@ -406,8 +405,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Find your own addresses. These steps only show information; they don’t change anything.", tasks:[
-     {t:"Write down your three addresses (works on a phone, about 8 minutes)", how:["From Your turn 2: your device’s private address and your router’s address.","From Your turn 3: your public address on Wi-Fi.","Next to each one, write **private** or **public**, and one sentence about why they differ."], write:"Private address, router address, public address, and why they differ"},
-     {t:"See every address at once (needs a computer, about 5 minutes)", how:{
+     {t:"Write down your three addresses", how:["From Your turn 2: your device’s private address and your router’s address.","From Your turn 3: your public address on Wi-Fi.","Next to each one, write **private** or **public**, and one sentence about why they differ."], write:"Private address, router address, public address, and why they differ"},
+     {t:"See every address at once (needs a computer)", how:{
        win:["These steps are for Windows 10 and 11. Select **Start**, type **cmd** and open **Command Prompt**.","Type `ipconfig` and press [[kbd:Enter]].","Find your Wi-Fi or Ethernet section. **IPv4 Address** is your private address. **Default Gateway** is your router. You may also see one or more **IPv6 Address** lines."],
        mac:["Open **Apple menu → System Settings → Wi-Fi**.","Click **Details** next to your connected network, then **TCP/IP**.","Note the **IP address** and the **Router** address."],
        chromeos:["Open **Settings → Network → Wi-Fi** and select your connected network.","Open the network details to see the **IP address** and **Gateway**. Wording varies between ChromeOS versions."],
@@ -430,7 +429,7 @@ ICA.addUnit({
    learn:[
     {h:"DNS: the internet’s contacts list", body:[
       {lead:"Nobody wants to type `192.0.2.10` to visit a website. People remember names, so the internet has a system that turns names into numbers."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Everything **works on a phone**. One Apply task **needs a computer**, and it has a phone route.",
+      "One Apply task **needs a computer**, and it has a phone route.",
       "That system is the [[dns|Domain Name System (DNS)]]. **The simple version:** think of the contacts list on your phone. You tap “Ana” and the phone calls her number; you never need to remember the digits. DNS does the same for the internet. You type a [[domain-name|domain name]] such as `example.org`, and DNS finds its IP address, so your device knows where to send the packets.",
       "**The accurate version:** there is no single giant contacts list. DNS is spread across many servers around the world, and each one is responsible for one part of a name. Your device asks a helper called a [[dns-resolver|DNS resolver]] to do the looking up. The resolver is usually run by your ISP, or by another organization you choose.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="u4a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="28" text-anchor="middle">1. Your device asks its resolver</text><text class="s" x="170" y="46" text-anchor="middle">“Where is example.org?”</text><path class="d-ink" d="M170 54 L170 70" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-panel" x="10" y="72" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="92" text-anchor="middle">2. Resolver checks its cache</text><text class="s" x="170" y="110" text-anchor="middle">already known? answer at once (step 6)</text><path class="d-ink" d="M170 118 L170 134" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="136" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">3. Asks a root server</text><text class="s" x="170" y="174" text-anchor="middle">reply: “ask the .org servers”</text><path class="d-ink" d="M170 182 L170 198" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="200" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="220" text-anchor="middle">4. Asks the .org servers</text><text class="s" x="170" y="238" text-anchor="middle">reply: “ask example.org’s servers”</text><path class="d-ink" d="M170 246 L170 262" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="264" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="284" text-anchor="middle">5. Asks example.org’s own servers</text><text class="s" x="170" y="302" text-anchor="middle">reply: “192.0.2.10”</text><path class="d-ink" d="M170 310 L170 326" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-sage" x="10" y="328" width="320" height="62" rx="10" stroke-width="2"/><text x="170" y="348" text-anchor="middle">6. Resolver answers and remembers</text><text class="s" x="170" y="366" text-anchor="middle">your device connects to 192.0.2.10;</text><text class="s" x="170" y="382" text-anchor="middle">the answer is cached for a while</text></svg>', alt:"Six steps. The device asks its resolver where example.org is. The resolver checks its cache. If needed, it asks a root server, which points to the .org servers. These point to example.org’s own servers, which reply with the address 192.0.2.10. The resolver answers the device and caches the result.", cap:"A DNS lookup. Most of the time, a cached answer skips steps 3 to 5."},
@@ -440,7 +439,7 @@ ICA.addUnit({
     ]},
     {h:"See DNS fail, on purpose", body:[
       "Almost everything you do online starts with a DNS lookup. So what happens when a lookup fails? You can see it safely. The ending `.invalid` is kept by internet standards so that it never exists. Any name ending in `.invalid` always fails.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your browser and tap the address bar.",
         "Type `https://example.invalid` exactly, including `https://`. Without it, the browser may search for the words instead of opening them as an address.",
@@ -465,7 +464,7 @@ ICA.addUnit({
       ]},
       {ex:"Every site on Tomás’s laptop shows **This site can’t be reached** with a code containing **DNS**. A large download he started earlier is still running.\nStep 1: Try another device on the same Wi-Fi. Same problem, so it isn’t the laptop.\nStep 2: Restart the router: unplug it, wait 30 seconds, plug it back in. This clears its cache and reconnects it to the ISP.\nStep 3: If it still fails, check the ISP’s status page on mobile data. Their resolver may be having an outage.", label:"Worked example: a DNS outage"},
       "Several organizations run free public resolvers that you can choose instead of your ISP’s. Many devices can also encrypt DNS lookups; Android calls this **Private DNS**. Changing the resolver can help during an outage. It doesn’t make your connection faster in general, and most people never need to do it.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "A library moves its website to a new server at **10:00**. At **9:15**, Ravi’s resolver had looked up the old address and cached it. The library set the cache time to **7,200 seconds**.",
       {ol:[
         "How many hours is 7,200 seconds? In the Python Lab, type `print(7200 / 60 / 60)` and press **▶ Run**.",
@@ -488,7 +487,7 @@ ICA.addUnit({
       "Some countries add a second level, as in `.co.uk` or `.co.jp`. The TLD is still only the last part (`.uk`, `.jp`), but `.co.uk` counts as one ending. So the registered domain of `www.bbc.co.uk` is `bbc.co.uk`, not `co.uk`. Some country codes are popular worldwide because of how they look: `.tv` belongs to Tuvalu and `.io` to the British Indian Ocean Territory, yet businesses everywhere use them.",
       "Nobody buys a domain name forever. You pay a company called a **registrar** for the right to use it, usually a year at a time, and renew it to keep it. If an organization forgets to renew, someone else can register the name. That is one reason an old link can suddenly lead somewhere unexpected.",
       {warn:"A TLD tells you very little about trust. A `.com` site can be a scam and a `.xyz` site can be honest. What matters is the **whole** registered domain, and whether it is the one you expected (see {{url-anatomy}})."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Open your browser’s history (Chrome on Android: **⋮ → History**; Chrome on iPhone: **…** at the bottom right, then **History**; Safari on iPhone: the book icon, then the clock). Pick three different websites you visited. For each one, write down its TLD and its registered domain.",
       "**Check yourself:** for `mail.google.com`, the TLD is `.com` and the registered domain is `google.com`. For `www.bbc.co.uk`, the TLD is `.uk`, the ending is `.co.uk`, and the registered domain is `bbc.co.uk`."
     ]},
@@ -538,13 +537,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Watch DNS answer, and learn what to do when it doesn’t.", tasks:[
-     {t:"Ask DNS a question (needs a computer; phone route included, about 5 minutes)", how:{
+     {t:"Ask DNS a question (needs a computer; phone route included)", how:{
        win:["These steps are for Windows 10 and 11. Open **Command Prompt** (select **Start**, type **cmd**).","Type `nslookup example.org` and press [[kbd:Enter]].","Note which server answered (your resolver) and the **Addresses** lines. Your numbers will differ from the sample in the lesson."],
        mac:["Open **Terminal**. Type `nslookup example.org` and press [[kbd:Return]].","Note the server that answered and the addresses returned."],
        chromeos:["ChromeOS has no simple lookup tool. Read the sample nslookup result in the lesson, and name the resolver and the two addresses."],
        phone:["Phones don’t include a lookup tool. Your turn 1 showed you a failed lookup instead. In the sample nslookup result in the lesson, find the resolver’s address and the site’s IPv4 address, and write them down."]
      }, write:"The resolver that answered and the addresses it returned"},
-     {t:"Find your ISP’s status page now (works on a phone, about 5 minutes)", how:["Search for your ISP’s name plus **service status** or **outage**. Many ISPs also show this in their app.","Bookmark the page, or write down its address. During a DNS or connection outage, you can open it on mobile data."], write:"Your ISP’s status page address"}
+     {t:"Find your ISP’s status page now", how:["Search for your ISP’s name plus **service status** or **outage**. Many ISPs also show this in their app.","Bookmark the page, or write down its address. During a DNS or connection outage, you can open it on mobile data."], write:"Your ISP’s status page address"}
    ], proof:"You have seen a DNS error and can say what it means, you can read a domain name from the right, and you know where to check for an ISP outage."},
    read:[
      {book:"wss", where:"Section 1.3 “The Internet, Cloud Computing, and the Internet of Things”, subsection “The Internet: From Inception to Today” (domain name system)"}
@@ -562,7 +561,6 @@ ICA.addUnit({
    learn:[
     {h:"Modem, router, access point: who does what", body:[
       {lead:"Most homes have a box (or two) with blinking lights. It usually does three or four different jobs at once."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Everything **works on a phone**.",
       {table:[
         ["Device","Its job","Like…"],
         ["[[modem|Modem]]","Translates between your provider’s line (fiber, cable, phone line or 5G) and ordinary network data","An interpreter at a border"],
@@ -586,7 +584,7 @@ ICA.addUnit({
       ]},
       "Apple’s and Google’s advice is to give all the bands **one network name**, and let each device choose. Devices then switch to the best band as you move around the home. If a smart plug or camera can’t connect, check whether it only supports 2.4 GHz; its setup app usually says. More in {{wifi-mobile-data}}.",
       {key:"Lower frequency travels further; higher frequency carries more data over a shorter distance. The router and your devices usually choose for you."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find which band and security your device is using right now.",
       {list:[
         "**Android:** **Settings → Network & internet → Internet**, then tap the settings icon next to your Wi-Fi network. Many phones show **Frequency** (such as **5 GHz**) and **Security** (such as **WPA2/WPA3-Personal**), sometimes under **Advanced** or **Network details**. Samsung: **Settings → Connections → Wi-Fi**, then the settings icon.",
@@ -610,7 +608,7 @@ ICA.addUnit({
         ["Ethernet cable","A wired connection from the router to a device or to a second access point","Desktops, TVs, game consoles, video calls"]
       ]},
       {tip:"For the steadiest connection, especially for video calls or big uploads, use a cable if you can. Wi-Fi shares the airwaves; a cable doesn’t."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Map your Wi-Fi. Stand in three places: next to the router, in the room where you study, and in the place furthest from the router. In each place, look at the Wi-Fi symbol at the top of your screen and count its bars (most phones show 0 to 3 or 4). Write down the place and the number of bars. **What you should see:** full bars next to the router, and fewer further away, especially through walls and floors. If your study room has only one bar, the fixes above (move the router, mesh, or a cable) are the ones to look at."
     ]},
     {h:"Nothing loads? Five checks, in order", body:[
@@ -624,7 +622,7 @@ ICA.addUnit({
       ]},
       {ex:"Hana’s laptop and phone both show full bars, but nothing loads, and a video she was already watching stopped too. (1) Both devices fail, so it isn’t one device. (2) The router’s internet light is red. (3) She restarts the modem, then the router; after five minutes the light is still red. (4) On mobile data, the ISP’s status page shows an outage in her area. She waits, and two hours later it works again.", label:"Worked example: the five checks"},
       "Compare this with a DNS problem (Lesson 4). There, things that were already running carried on. Here, the running video stopped too, so the whole connection beyond the router was down.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Prepare your own five checks now, while everything works. Write down:",
       {ol:[
         "Where your modem and router are, and whether they are one box or two.",
@@ -675,13 +673,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Look at your own connection. If you rent the router or live with others, check with whoever manages it before you change anything.", tasks:[
-     {t:"See which band, Wi-Fi generation and security you’re using (works on a phone, about 5 minutes)", how:{
+     {t:"See which band, Wi-Fi generation and security you’re using", how:{
        win:["These steps are for Windows 10 and 11. Open **Settings → Network & internet** and select your Wi-Fi network’s properties (Windows 11: **Wi-Fi**, then your network’s properties).","Look for **Protocol** (for example Wi-Fi 5 or Wi-Fi 6), **Security type** (for example WPA2-Personal) and **Network band** (2.4, 5 or 6 GHz). The exact wording can change with Windows updates."],
        mac:["Hold [[kbd:Option]] and click the Wi-Fi icon in the menu bar.","Under your network, read **PHY Mode** (the Wi-Fi standard), **Channel** (which shows 2.4, 5 or 6 GHz) and **Security**."],
        chromeos:["Open **Settings → Network → Wi-Fi** and select your network.","Some ChromeOS versions show the security type and frequency in the network details; others don’t. If yours doesn’t, check the router’s app instead."],
        phone:["Android: **Settings → Network & internet → Internet**, tap the settings icon next to your network, and look for **Frequency** and **Security** (sometimes under **Advanced**). Names vary by phone maker.","iPhone: **Settings → Wi-Fi**, then tap ⓘ next to your network. iPhone doesn’t show the band, but it warns **Weak Security** if the network uses an old method such as WEP or WPA."]
      }, write:"Band, generation (if shown) and security name"},
-     {t:"Keep your five checks where you can find them (works on a phone, about 5 minutes)", how:["Put the note and router photo from Your turn 3 in one place, such as a note in your phone’s notes app titled **Internet down**.","Add the ISP’s status page link from Lesson 4’s Apply task.","If others live with you, share the note with them."], write:"Where you saved your “Internet down” note"}
+     {t:"Keep your five checks where you can find them", how:["Put the note and router photo from Your turn 3 in one place, such as a note in your phone’s notes app titled **Internet down**.","Add the ISP’s status page link from Lesson 4’s Apply task.","If others live with you, share the note with them."], write:"Where you saved your “Internet down” note"}
    ], proof:"You know which band and security your device uses, where your Wi-Fi is weak, and you have a written plan for the day nothing loads."},
    read:[
      {book:"wss", where:"Background reading: Section 1.2 “Computer Hardware and Networks”, subsection “Network Hardware” (routers and switches; the book doesn’t cover Wi-Fi bands)"}
@@ -699,7 +697,7 @@ ICA.addUnit({
    learn:[
     {h:"Getting into your router’s settings", body:[
       {lead:"Your router is the front door of your home network. It is a small computer with its own software, and it needs looking after like one."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Your turn 1, 2 and 3 **work on a phone**. Changing real settings needs access to your router, or the person who manages it.",
+      "Changing real settings needs access to your router, or the person who manages it.",
       "A router has **two** passwords. The **Wi-Fi password** (also called the passphrase or network key) lets devices join your network. The **admin password** lets someone sign in to the router’s settings and change anything, including where your device looks up names (Lesson 4). This lesson draws on CISA’s guide to securing home Wi-Fi, the US National Security Agency’s (NSA) advice for home networks, and Apple’s recommended router settings. CISA is the US government’s agency for computer security.",
       "There are two ways into the settings:",
       {list:[
@@ -708,7 +706,7 @@ ICA.addUnit({
       ]},
       "The first time, you sign in with the details printed on the router’s label (or in its manual or app). Before you change anything, know these three things:",
       {warn:"(1) A new Wi-Fi name, Wi-Fi password or security setting **disconnects every device** at once. You then rejoin each device with the new details, so do it when you have time. (2) **Write down a new admin password before you save it**, for example in your password manager. If you lose it, the only way back in is a factory reset, which wipes every setting. (3) If you rent the router from your ISP or someone else manages it, ask them before you change anything."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find how your router is managed. Look at the label on the router (or ask whoever manages it) and write down:",
       {ol:[
         "The router’s maker and model, or the ISP that supplied it.",
@@ -729,7 +727,7 @@ ICA.addUnit({
       ]},
       "If your router offers nothing better than the “replace” rows, ask your ISP for a newer router, or replace it.",
       "The Wi-Fi password matters as much as the setting. Long beats complicated. A **passphrase** of several unrelated words is long and still easy to type. CISA suggests at least 16 characters; the NSA suggests at least 20.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Count the characters in a passphrase with Python. `len( )` counts the characters in a piece of text, and text goes inside quotes. Run this in the Python Lab:",
       {code:"print(len(\"maple-river-cloud-ticket\"))", lang:"py", label:"Count the characters", pylab:"pl-hello"},
       "Use the Lab’s own `\"` key above the keyboard. Some phone keyboards turn `\"` into curly quotes (“ ”), which Python can’t read.",
@@ -759,7 +757,7 @@ ICA.addUnit({
       "**Use a guest network** with its own password. Devices on it can reach the internet, but not the devices on your main network. Use it for visitors, and for smart gadgets that only need the internet, such as smart bulbs, plugs and cameras. If one of those gadgets is attacked, it can’t reach your laptop or phone.",
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-gold" x="90" y="10" width="160" height="50" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Home router</text><text class="s" x="170" y="50" text-anchor="middle">one box, two networks</text><path class="d-ink" d="M130 60 L88 96" stroke-width="2"/><path class="d-ink" d="M210 60 L252 96" stroke-width="2"/><rect class="d-lup" x="8" y="96" width="150" height="176" rx="10" stroke-width="2"/><text x="83" y="118" text-anchor="middle">Main network</text><text class="s" x="83" y="146" text-anchor="middle">laptop</text><text class="s" x="83" y="168" text-anchor="middle">phones</text><text class="s" x="83" y="190" text-anchor="middle">printer</text><text class="s" x="83" y="212" text-anchor="middle">TV you cast to</text><text class="s" x="83" y="244" text-anchor="middle">can reach each other</text><rect class="d-sage" x="182" y="96" width="150" height="176" rx="10" stroke-width="2"/><text x="257" y="118" text-anchor="middle">Guest network</text><text class="s" x="257" y="146" text-anchor="middle">visitors’ phones</text><text class="s" x="257" y="168" text-anchor="middle">smart bulbs</text><text class="s" x="257" y="190" text-anchor="middle">smart plugs</text><text class="s" x="257" y="212" text-anchor="middle">cameras</text><text class="s" x="257" y="244" text-anchor="middle">internet only</text><path class="d-ink" d="M170 100 L170 270" stroke-width="3" stroke-dasharray="6 5"/><text class="s" x="170" y="296" text-anchor="middle">The dashed wall: guest devices</text><text class="s" x="170" y="314" text-anchor="middle">can’t reach the main network.</text></svg>', alt:"One home router makes two networks. The main network holds a laptop, phones, a printer and a TV you cast to; these can reach each other. The guest network holds visitors’ phones, smart bulbs, smart plugs and cameras; these get internet only. A dashed wall between them shows that guest devices can’t reach the main network.", cap:"A guest network keeps visitors and simple gadgets away from your own devices. More in {{router-security}}."},
       {tip:"Keep a printer, or a TV you send videos to from your phone, on the **main** network. Your phone and laptop need to reach them, and the guest network would block that."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "List five devices in your home that use Wi-Fi. Next to each one, write **main** or **guest**, and why.",
       "**Check yourself:** your own phones and laptops go on **main**. Anything your phone or laptop needs to reach, such as a printer or a TV you cast to, goes on **main** too. Gadgets that only talk to their maker’s app over the internet (bulbs, plugs, many cameras) and visitors go on **guest**. If your router has no guest network, write that down: it is a good question for whoever manages it."
     ]},
@@ -809,8 +807,8 @@ ICA.addUnit({
     ], why:"Five quick changes fix this router: name, Wi-Fi passphrase, admin password, updates and remote management."}
    ],
    apply:{intro:"Check your own router against the list. If you rent it or someone else manages it, ask them instead of changing anything yourself.", tasks:[
-     {t:"Check your router against the list (works on a phone with the router’s app or browser, about 25 minutes)", how:["On your home Wi-Fi, open the router’s app, or type its address (from Lesson 3, such as `192.168.1.1`) into your browser’s address bar. A **Not secure** warning is normal for your own router’s page.","Sign in with the details on the router’s label. If the admin password is still the default, write a new long one in your password manager **first**, then change it and save.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase. If you change either one, rejoin each device afterwards.","Turn on automatic firmware updates, or check for an update now.","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them. Turn on a **guest network** for visitors and simple gadgets.","Look at the list of connected devices (often called **Connected devices**, **Clients** or **Device list**). Match each name to your own devices: your phone’s name is in its settings (iPhone: **Settings → General → About → Name**; Android: **Settings → About phone**). Smart TVs, speakers and printers often show the maker’s name. If you are not sure, turn off one device’s Wi-Fi and see which entry disappears. If a device is still unknown, change the Wi-Fi password and rejoin your own devices."]},
-     {t:"If someone else manages the router (works on a phone, about 5 minutes)", how:["Send the person who manages it (your landlord, ISP or a family member) three questions: Has the admin password been changed from the default? Is the Wi-Fi security WPA3 or WPA2 with AES? Does the router get firmware updates automatically?","Write down their answers."], write:"The three answers, or what you changed"}
+     {t:"Check your router against the list (works on a phone with the router’s app or browser)", how:["On your home Wi-Fi, open the router’s app, or type its address (from Lesson 3, such as `192.168.1.1`) into your browser’s address bar. A **Not secure** warning is normal for your own router’s page.","Sign in with the details on the router’s label. If the admin password is still the default, write a new long one in your password manager **first**, then change it and save.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase. If you change either one, rejoin each device afterwards.","Turn on automatic firmware updates, or check for an update now.","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them. Turn on a **guest network** for visitors and simple gadgets.","Look at the list of connected devices (often called **Connected devices**, **Clients** or **Device list**). Match each name to your own devices: your phone’s name is in its settings (iPhone: **Settings → General → About → Name**; Android: **Settings → About phone**). Smart TVs, speakers and printers often show the maker’s name. If you are not sure, turn off one device’s Wi-Fi and see which entry disappears. If a device is still unknown, change the Wi-Fi password and rejoin your own devices."]},
+     {t:"If someone else manages the router", how:["Send the person who manages it (your landlord, ISP or a family member) three questions: Has the admin password been changed from the default? Is the Wi-Fi security WPA3 or WPA2 with AES? Does the router get firmware updates automatically?","Write down their answers."], write:"The three answers, or what you changed"}
    ], proof:"Your router has a non-default admin password that you have saved, current Wi-Fi security, and updates turned on. Or you have asked whoever manages it the three questions and written down the answers."},
    read:[
      {book:"wss", where:"Background reading: Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology” (the book doesn’t cover router settings; the Codex entry on securing a home router lists the official guides)"}
@@ -828,7 +826,7 @@ ICA.addUnit({
    learn:[
     {h:"Browsers, websites and servers", body:[
       {lead:"Every time you open a web page, two computers have a short, very fast conversation."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Your turn 1 and 2 **work on a phone**. Your turn 3 works on Android phones and computers, but not on iPhones; there is another route for iPhone.",
+      "Your turn 3 works on Android phones and computers, but not on iPhones; there is another route for iPhone.",
       "A [[web-browser|web browser]] is the app you use to open web pages, such as Chrome, Edge, Safari, Firefox or Samsung Internet. Its job is to ask for pages, and to turn what comes back into something you can read, tap and scroll.",
       "A [[website]] is a set of pages and files under one domain name, such as `example.org`. Those files are stored on a [[web-server|web server]]: a computer, usually in a data center (Lesson 2), running software that waits for requests and answers them. A big website may use thousands of servers, but to your browser it behaves like one.",
       "This arrangement is called **client and server**. Your browser is the **client**: it asks. The server serves: it answers. Most apps work the same way. When a weather app shows today’s forecast, it has asked a server for it.",
@@ -855,7 +853,7 @@ ICA.addUnit({
     {h:"What the server sends: HTML", body:[
       "**HTML** (HyperText Markup Language) is plain text with **tags** in angle brackets. Tags tell the browser what each part of the text is. `<h1>` starts a main heading and `</h1>` ends it; the slash means “end”. `<p>` starts a paragraph and `</p>` ends it. The browser reads the tags and draws the page. You can see this happen in the **Web Lab**, which shows a live preview of any HTML you type, even on a phone.",
       {code:"<h1>My first page</h1>\n<p>A server sent this text, and my browser drew it.</p>", lang:"html", label:"Two lines of HTML", weblab:"wl-first-page"},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Tap **Try in Web Lab** above the code. The Lab opens the challenge **Your first page**. You use it here as a **scratch page**, a place to try any HTML.",
         "Delete what is in the editor. Type the two lines. The `<`, `>` and `/` keys are on the Lab’s key row above your keyboard. Press **Enter** at the end of line 1.",
@@ -863,13 +861,13 @@ ICA.addUnit({
         "To come back to this card, use your browser’s **Back** button (or swipe back)."
       ]},
       "**What you should see:** “My first page” in large, bold letters, and under it the sentence in normal text. The tags don’t appear: the browser used them as instructions.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Stay in the Web Lab. Delete only `</h1>` from the end of line 1, so the heading is never closed. Before you look at the Preview, predict what will happen to the sentence on line 2. Then look, write down what you see, and put `</h1>` back.",
       "The answer is on the next card. (The Lab may also show a warning about a tag that was never closed. That warning is correct.)"
     ]},
     {h:"Status codes: the server’s short answer", body:[
       {ex:"Without </h1>, the browser thinks the heading is still going. So the sentence is drawn inside the heading: also large and bold. The browser follows the tags exactly, even when they are wrong. Putting </h1> back fixes it.", label:"Check your answer: Your turn 2", mono:true},
-      {h:"Your turn 3 · Android or computer · about 5 minutes"},
+      {h:"Your turn 3 · Android or computer"},
       "See the HTML a real server sends. In Chrome on **Android**, type `view-source:https://example.org` in the address bar. On a **computer**, open `example.org` and press [[kbd:Ctrl]] + [[kbd:U]] (Mac: [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:U]]). On an **iPhone**, this view isn’t available: look again at your Web Lab page instead.",
       "**What you should see:** the page’s HTML as text. Find `<h1>Example Domain</h1>`: the same kind of tag you typed.",
       "Every response starts with a **status code**: three digits that sum up the answer. You meet some of them as error pages:",
@@ -928,8 +926,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Watch the web’s requests and responses in your own browser.", tasks:[
-     {t:"Meet a 404 page (works on a phone, about 3 minutes)", how:["Open a website you use often.","In the address bar, type the site’s name followed by `/this-page-does-not-exist`, for example `example.org/this-page-does-not-exist`, and open it.","Most sites show a page with **404** or **Page not found**. Some show their own friendly message instead."], write:"The site you tried and what its 404 page said"},
-     {t:"Write a page about yourself in the Web Lab (works on a phone, about 8 minutes)", how:["Open the Web Lab’s **Your first page** challenge again, as a scratch page.","Write one `<h1>` heading with your first name, and two `<p>` paragraphs: one about what you are learning, one about why.","Check that every tag you open is closed with the same tag and a slash."], write:"Your three lines of HTML"}
+     {t:"Meet a 404 page", how:["Open a website you use often.","In the address bar, type the site’s name followed by `/this-page-does-not-exist`, for example `example.org/this-page-does-not-exist`, and open it.","Most sites show a page with **404** or **Page not found**. Some show their own friendly message instead."], write:"The site you tried and what its 404 page said"},
+     {t:"Write a page about yourself in the Web Lab", how:["Open the Web Lab’s **Your first page** challenge again, as a scratch page.","Write one `<h1>` heading with your first name, and two `<p>` paragraphs: one about what you are learning, one about why.","Check that every tag you open is closed with the same tag and a slash."], write:"Your three lines of HTML"}
    ], proof:"You can explain what happens between pressing Go and seeing a page, you have written HTML that a browser drew, and you can say whose problem a 404 or a 503 is."},
    read:[
      {book:"wss", where:"Section 1.3 “The Internet, Cloud Computing, and the Internet of Things”, subsection “Using the Internet” (browsers)"},
@@ -948,7 +946,6 @@ ICA.addUnit({
    learn:[
     {h:"Cookies: the site’s ticket", body:[
       {lead:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. So how does a shop remember your cart?"},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Everything **works on a phone**.",
       "A [[cookie]] is a small piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a coat-check ticket: the site gives you a numbered ticket, you show it each time you come back, and the site finds your coat. Here, the coat is your cart, your sign-in or your settings.",
       {table:[
         ["What cookies do","Example"],
@@ -959,7 +956,7 @@ ICA.addUnit({
       ]},
       "Some cookies last only until you close the browser (**session cookies**). Others are kept for days or years (**persistent cookies**). Cookies from the site you are visiting are **first-party**. Cookies from other companies whose content is on the page, often advertisers, are **third-party cookies**. Safari and Firefox limit third-party cookies by default; Chrome still allows them unless you change its settings. Unit 5 covers the privacy side.",
       {key:"A cookie is the site’s ticket, stored in your browser. Delete it, and the site forgets you: you are signed out and your choices are reset."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "See which sites have stored data in your browser.",
       {list:[
         "**Chrome on Android:** open a site you use, tap the icon at the left end of the address bar, then **Cookies and site data** (wording varies).",
@@ -987,7 +984,7 @@ ICA.addUnit({
         "**Chrome on Android:** **⋮ → Delete browsing data**, then tap **More options**. (Don’t tap **Delete data** on the first screen: it deletes more than the cache.) Choose a time range, tick **only Cached images and files**, then tap **Delete data**.",
         "**Safari on iPhone:** **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete**. This removes that one site’s cookies too, so you may need to sign in to it again. Use **Remove All Website Data** only if that doesn’t work."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Practice the gentle fix safely.",
       {list:[
         "**Android:** in Chrome, tap **⋮ → Delete browsing data → More options**. Set the time range to **Last hour** and tick only **Cached images and files**. Tap **Delete data**.",
@@ -1006,7 +1003,7 @@ ICA.addUnit({
       ]},
       "**Private windows** are called Incognito in Chrome, InPrivate in Edge and Private Browsing in Safari and Firefox. After you close them, they don’t keep your history, cookies or form entries **on that device**. They don’t hide what you do from the websites you visit, from the network you’re on, from your ISP, or from a school or employer that manages the device. And **files you download stay on the device** after you close the window.",
       {warn:"A private window is useful on a shared computer, so the next person doesn’t see your history or stay signed in to your accounts. It doesn’t make you invisible. Delete any files you downloaded before you leave."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Count your open tabs. In Chrome on a phone, the number is in the square next to the address bar; in Safari on iPhone, tap the tabs button (two squares) and scroll. Write the number down. Close every tab you don’t need, then write the new number.",
       "**What you should have:** two numbers, the second one smaller. People often find dozens of forgotten tabs."
     ]},
@@ -1057,19 +1054,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Get to know your browser’s cookie, cache and extension settings. You won’t need to delete anything important.", tasks:[
-     {t:"Look at one site’s cookies and data (works on a phone, about 5 minutes)", how:{
+     {t:"Look at one site’s cookies and data", how:{
        win:["In Chrome or Edge, open a site you use, then select the icon at the left end of the address bar.","Choose **Cookies and site data** (or **Cookies**). You’ll see which sites have stored data for this page, and you can delete them for this site only."],
        mac:["In Safari: **Safari → Settings → Privacy → Manage Website Data**. Search for a site to see that it stores data; you can remove one site’s data.","In Chrome, Edge or Firefox, select the icon at the left end of the address bar for the site’s cookies."],
        chromeos:["In Chrome, open a site, select the icon at the left end of the address bar, then **Cookies and site data**."],
        phone:["iPhone: **Settings → Apps → Safari → Advanced → Website Data** (on older iOS versions, **Settings → Safari → Advanced**). Each site storing data is listed.","Android Chrome: open the site, tap the icon at the left end of the address bar, then **Cookies and site data** (wording varies)."]
      }},
-     {t:"Fix a misbehaving page, gently (works on a phone, about 5 minutes; do it when a page misbehaves)", how:{
+     {t:"Fix a misbehaving page, gently (do it when a page misbehaves)", how:{
        win:["First, a hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (or [[kbd:Ctrl]] + [[kbd:F5]]).","Chrome: **⋮ → Delete browsing data**. Pick a time range. **Untick everything except Cached images and files**, then select **Delete data**.","Edge: **Settings and more (…) → Settings → Privacy, search, and services**, then under **Clear browsing data**, **Choose what to clear**. Pick a time range, tick **only Cached images and files**, and select **Clear now**."],
        mac:["Chrome, Edge or Firefox: hard refresh with [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:R]], or clear only cached files from the browser’s settings as on Windows.","Safari: **Safari → Settings → Privacy → Manage Website Data**, select the problem site and choose **Remove**. (This removes its cookies too, so you may need to sign in again.)"],
        chromeos:["Hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]].","Or **⋮ → Delete browsing data**, tick **only Cached images and files**, and select **Delete data**."],
        phone:["iPhone Safari: **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete** (you may need to sign in to that site again). Use **Remove All Website Data** only if that doesn’t fix it.","Android Chrome: **⋮ → Delete browsing data**, then tap **More options** (the first screen deletes more than the cache). Tick **only Cached images and files**, then tap **Delete data**."]
      }},
-     {t:"Review your extensions (needs a computer; iPhone route included, about 5 minutes)", how:{
+     {t:"Review your extensions (needs a computer; iPhone route included)", how:{
        win:["Chrome: type `chrome://extensions` in the address bar. Edge: `edge://extensions`. Firefox: `about:addons`.","For each extension, ask: Do I use it? Do I know who made it? Remove any you don’t need."],
        mac:["Safari: **Safari → Settings → Extensions**. Chrome, Edge and Firefox: as on Windows.","Remove anything you don’t use or don’t recognize."],
        chromeos:["Type `chrome://extensions` in the address bar, review each one and remove what you don’t need."],
@@ -1092,7 +1089,7 @@ ICA.addUnit({
    learn:[
     {h:"Two different kinds of “fast”", body:[
       {lead:"A connection can be fast in two quite different ways, and most frustration comes from mixing them up."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. Your turn 1, 2 and 3 **work on a phone**. A fair speed test is best with a computer and a cable, but a phone works too.",
+      "A fair speed test is best with a computer and a cable, but a phone works too.",
       "[[bandwidth|Bandwidth]] is how much data a connection can carry per second. Plans advertise it in megabits per second ([[mbps|Mbps]]), or gigabits per second (**Gbps**; 1 Gbps = 1,000 Mbps). Think of the **width of a road**: more lanes, more cars at once.",
       "[[latency|Latency]] is the delay: how long a small piece of data takes to reach the other end and for a reply to come back. It is measured in milliseconds (ms), and speed tests often call it **ping**. Think of the **length of the trip**. Even an empty, eight-lane road takes a while if it crosses a continent (remember the undersea cable in Lesson 2).",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="u4a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Bandwidth: how much per second</text><rect class="d-panel" x="20" y="32" width="300" height="64" rx="6" stroke-width="2"/><path class="d-ink" d="M24 48 L316 48 M24 64 L316 64 M24 80 L316 80" stroke-width="1" stroke-dasharray="6 6"/><rect class="d-lup" x="40" y="35" width="26" height="10" rx="2"/><rect class="d-lup" x="110" y="51" width="26" height="10" rx="2"/><rect class="d-lup" x="70" y="67" width="26" height="10" rx="2"/><rect class="d-lup" x="180" y="83" width="26" height="10" rx="2"/><rect class="d-lup" x="220" y="35" width="26" height="10" rx="2"/><rect class="d-lup" x="260" y="67" width="26" height="10" rx="2"/><text class="s" x="170" y="114" text-anchor="middle">wide: lots of data at once</text><rect class="d-panel" x="20" y="126" width="300" height="18" rx="6" stroke-width="2"/><rect class="d-lup" x="150" y="130" width="26" height="10" rx="2"/><text class="s" x="170" y="162" text-anchor="middle">narrow: big files take longer</text><text x="170" y="200" text-anchor="middle">Latency: how long each trip takes</text><circle class="d-gold" cx="30" cy="226" r="8" stroke-width="2"/><path class="d-ink" d="M40 226 L118 226" stroke-width="2" marker-end="url(#u4a5)"/><text class="s" x="200" y="230" text-anchor="middle">nearby server: quick reply</text><circle class="d-gold" cx="30" cy="262" r="8" stroke-width="2"/><path class="d-ink" d="M40 262 L318 262" stroke-width="2" marker-end="url(#u4a5)"/><text class="s" x="180" y="282" text-anchor="middle">far away or via satellite: slower reply</text><text class="s" x="170" y="314" text-anchor="middle">A wide road can still be a long trip.</text></svg>', alt:"Top: a wide road with many cars side by side, labeled lots of data at once, and a narrow road with one car, labeled big files take longer. Bottom: a short arrow to a nearby server gets a quick reply; a long arrow to a far-away server or via satellite gets a slower reply.", cap:"Bandwidth is the width of the road; latency is the length of the trip. You need both. More in {{bandwidth-latency}}."},
@@ -1111,7 +1108,7 @@ ICA.addUnit({
       "Here is the trap: connection speeds are in **bits** per second (small b: Mbps), but file sizes are in **bytes** (big B: MB, GB). One byte is 8 bits. So to get megabits, multiply megabytes by 8 (see {{file-size-units}}).",
       {ex:"Ana wants to download a 1.5 GB video on a 100 Mbps connection.\n1.5 GB = 1,500 MB.\n1,500 MB × 8 = 12,000 megabits.\n12,000 megabits ÷ 100 Mbps = 120 seconds = 2 minutes.\nIn Python: print(1500 * 8 / 100) shows 120.0", label:"Worked example: how long will it take?", mono:true},
       "In practice it takes a bit longer. Wi-Fi, other people using the connection and the server’s own speed all reduce the headline figure. Plans usually say “up to” a speed: the best case, on a device plugged into the router by cable, with nobody else using the line.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Mei downloads a **4 GB** game on a **200 Mbps** connection. In the best case, how many seconds does it take? Use 1 GB = 1,000 MB. Write one `print( )` line in the Python Lab, following the worked example, and press **▶ Run**. Then turn the seconds into minutes.",
       "Write your answer down. It is on the next card."
     ]},
@@ -1129,7 +1126,7 @@ ICA.addUnit({
       ]},
       "(kbps means kilobits per second: 1,000 kbps = 1 Mbps. So audio needs less than a tenth of 1 Mbps.)",
       {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Worked example: when upload is the bottleneck"},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Lucía joins a **30-minute** group call in 1080p HD, which uploads about **3.8 Mbps**. How many **megabytes** does she upload? Steps: Mbps × seconds = megabits; then ÷ 8 = megabytes. 30 minutes is 1,800 seconds. Type one `print( )` line in the Python Lab.",
       "Write your answer down. It is on the next card."
     ]},
@@ -1153,7 +1150,7 @@ ICA.addUnit({
         "Repeat at a different time of day. Evenings are often busier."
       ]},
       "If the cabled result is close to your plan but the far room is slow, the problem is Wi-Fi coverage (Lesson 5: move the router, add mesh or use a cable). If even the cabled result is far below the plan, contact your ISP with your results.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "First, work out how much data a test can use. A test downloads at **100 Mbps** for **10 seconds**. How many megabytes is that? Type `print(100 * 10 / 8)` in the Python Lab.",
       "Then run one real test **on Wi-Fi**: search for **speed test** in Google and tap **Run speed test**, or open **fast.com** (tap **Show more info** for upload and latency). Write down download, upload and ping.",
       "The answer to the first part is on the next card."
@@ -1223,8 +1220,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Measure your connection fairly, and know your numbers.", tasks:[
-     {t:"Run a fair speed test (works on a phone on Wi-Fi; a computer with a cable is better, about 15 minutes)", how:["Run tests on home Wi-Fi or a cable, not on capped mobile data: each test can use hundreds of megabytes.","Pause big downloads, backups and streaming on other devices.","Search for **speed test** in Google and tap **Run speed test**, or open **fast.com**. If you can, run it on a computer connected **by cable** to the router.","Run it again on Wi-Fi next to the router, and then in the room where things feel slow.","Write down download, upload and ping each time, and compare them with the “up to” speeds in your plan.","If the cabled (or next-to-router) result is fine but the far room is slow, improve Wi-Fi (Lesson 5). If even the cabled result is poor, contact your ISP with your notes."], write:"Download, upload and ping for each place you tested"},
-     {t:"How long would your biggest download take? (works on a phone, about 5 minutes)", how:["Take your download result in Mbps from the speed test.","Pick a real download size: for example a 4 GB game or a 1.5 GB film.","In the Python Lab, type `print(SIZE_IN_MB * 8 / YOUR_MBPS)` with your own numbers in place of the capital letters, for example `print(4000 * 8 / 85)`."], write:"Your numbers and the time in seconds"}
+     {t:"Run a fair speed test (works on a phone on Wi-Fi; a computer with a cable is better)", how:["Run tests on home Wi-Fi or a cable, not on capped mobile data: each test can use hundreds of megabytes.","Pause big downloads, backups and streaming on other devices.","Search for **speed test** in Google and tap **Run speed test**, or open **fast.com**. If you can, run it on a computer connected **by cable** to the router.","Run it again on Wi-Fi next to the router, and then in the room where things feel slow.","Write down download, upload and ping each time, and compare them with the “up to” speeds in your plan.","If the cabled (or next-to-router) result is fine but the far room is slow, improve Wi-Fi (Lesson 5). If even the cabled result is poor, contact your ISP with your notes."], write:"Download, upload and ping for each place you tested"},
+     {t:"How long would your biggest download take?", how:["Take your download result in Mbps from the speed test.","Pick a real download size: for example a 4 GB game or a 1.5 GB film.","In the Python Lab, type `print(SIZE_IN_MB * 8 / YOUR_MBPS)` with your own numbers in place of the capital letters, for example `print(4000 * 8 / 85)`."], write:"Your numbers and the time in seconds"}
    ], proof:"You have a fair speed-test record, and you can say whether a slow connection is a bandwidth, latency or Wi-Fi problem."},
    read:[
      {book:"wss", where:"Background reading: Section 1.2 “Computer Hardware and Networks”, subsection “Networks” (protocols: TCP/IP for packets and UDP for time-sensitive video playback). The book doesn’t cover speed tests."}
@@ -1242,7 +1239,7 @@ ICA.addUnit({
    learn:[
     {h:"Mobile data and its symbols", body:[
       {lead:"Away from Wi-Fi, your phone reaches the internet by radio, through your mobile provider’s cell towers."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Everything **works on a phone**. One Apply task uses a laptop with the phone.",
+      "One Apply task uses a laptop with the phone.",
       "[[mobile-data|Mobile data]] (called cellular data in some countries) connects your phone by radio to your mobile provider’s cell towers. Unlike home Wi-Fi, it works almost anywhere with coverage. Most plans include a monthly amount of data, called a [[data-cap|data cap]]. After it, the provider charges you more or slows you down.",
       "The symbol at the top of your screen shows which mobile standard you are using right now. Each new generation (“G”) is faster:",
       {table:[
@@ -1253,7 +1250,7 @@ ICA.addUnit({
         ["**E**","A very old, slow standard: fine for messages, painful for web pages"]
       ]},
       "**Roaming** means using a mobile network in another country, through your provider’s partner there. It can be very expensive. Phones have a **Data Roaming** switch, usually off by default. iPhone: **Settings → Cellular (or Mobile Data) → Cellular Data Options**. Android: **Settings → Network & internet → SIMs** (Samsung: **Settings → Connections → Mobile networks**). Check your provider’s roaming prices before you travel.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find out how much mobile data you used this month, and which app used the most.",
       {list:[
         "**iPhone:** **Settings → Cellular** (or **Mobile Data**). Scroll down to the list of apps. The number under each app is its data use for the current period.",
@@ -1275,7 +1272,7 @@ ICA.addUnit({
         "Download podcasts, music and films on Wi-Fi before you travel.",
         "Turn on “Wi-Fi only” for photo backups and app updates."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Tomás has **5 GB** of mobile data left this month. HD video uses up to **3 GB an hour**. How long can he watch? Run these two lines in the Python Lab:",
       {code:"print(5 / 3)\nprint(5 / 3 * 60)", lang:"py", label:"Hours, then minutes", pylab:"pl-hello"},
       "Predict both results first. Then write them down, and say the answer in hours and minutes. It is on the next card."
@@ -1313,7 +1310,7 @@ ICA.addUnit({
       ]},
       {ex:"Kaito is going home by train, then by a country bus with no signal. The evening before, on Wi-Fi, he downloads the town’s map, two podcast episodes and a playlist. He also marks his travel documents folder as available offline. On the bus, everything he needs opens without a connection.", label:"Worked example: preparing for a trip"},
       {warn:"Airplane mode turns off the radios; it doesn’t download anything. Offline content has to be saved before you lose the connection."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "On Wi-Fi, prepare one thing for offline use:",
       {list:[
         "**Google Maps:** tap your profile picture → **Offline maps → Select your own map**, move the blue box over your town, and tap **Download**.",
@@ -1366,13 +1363,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up data saving where you pay for data, and share your connection safely.", tasks:[
-     {t:"Turn on data saving where you pay for data (works on a phone, about 5 minutes)", how:{
+     {t:"Turn on data saving where you pay for data", how:{
        win:["These steps are for Windows 10 and 11. For a hotspot or a capped connection, open **Settings → Network & internet**, select the network’s properties, and turn on **Metered connection** (Windows 11: **Wi-Fi**, then the network).","Optional (Windows 11): on the same page, **Set a data limit** to get a warning before you use too much."],
        mac:["**System Settings → Wi-Fi**, click **Details** next to the hotspot or capped network, and turn on **Low Data Mode**."],
        chromeos:["ChromeOS has no single low-data switch for every network. On mobile data or a hotspot, avoid large downloads, and set streaming apps to lower quality."],
        phone:["iPhone: **Settings → Cellular** (or **Mobile Data**) **→ Cellular Data Options**, then turn on **Low Data Mode** (on some 5G iPhones: **Data Mode → Low Data Mode**).","Android: **Settings → Network & internet → Data Saver** and turn it on. Use **Unrestricted data** to let apps you trust carry on. On Samsung phones: **Settings → Connections → Data usage → Data saver**. Names vary by phone maker."]
      }},
-     {t:"Set up a hotspot safely (needs a computer and a phone, about 10 minutes)", how:{
+     {t:"Set up a hotspot safely (needs a computer and a phone)", how:{
        win:["On the phone, turn on the hotspot (see the Phone steps). These laptop steps are for Windows 10 and 11: connect to the phone’s hotspot like any Wi-Fi network.","Then open **Settings → Network & internet**, select that network’s properties and turn on **Metered connection**, so Windows holds back large downloads."],
        mac:["Connect to the hotspot from the Wi-Fi menu. (iPhone hotspots may also appear under **Personal Hotspots**.)","Open **System Settings → Wi-Fi**, click **Details** next to the hotspot and turn on **Low Data Mode**."],
        chromeos:["Connect to the phone’s hotspot from the network menu. With an Android phone linked to your Chromebook, you may also see an option to use the phone’s mobile data directly (Instant Tethering), depending on phone and carrier.","Avoid large downloads and updates while on the hotspot."],

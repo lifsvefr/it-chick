@@ -65,7 +65,7 @@ ICA.addUnit({
           h:"What the tidyverse is",
           body:[
             {lead:"The tidyverse is a family of R packages that were built to work together, like a set of kitchen tools from one maker."},
-            "**Time for this lesson:** about 30 minutes of reading and about 80 minutes of practice on a phone. The practice time covers the four Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply tasks 2 and 3 **need a computer** and are optional, so they are not in this time (they take about 45 minutes more).",
+            "Apply tasks 2 and 3 **need a computer** and are optional.",
             "In Unit 8 you used **[[base-r|base R]]**: R as it arrives when you install it. You picked rows with `subset()`, sorted with `order()` and counted with `table()`. A **[[r-package|package]]** adds more functions to R. The **[[tidyverse-term|tidyverse]]** is a well-known collection of packages for data work. Most of *R for Data Science*, this unit’s main book, is written with it.",
             "The packages share one design, so they feel like one toolkit:",
             {
@@ -85,9 +85,9 @@ ICA.addUnit({
               ]
             },
             "**How this unit works.** The Data Lab runs base R only, so it can’t load the tidyverse. Every tidyverse example is labeled **needs a computer**. Next to it you get the base R way, labeled **works on a phone**, and every Your turn uses that. The thinking is the same: which rows, which columns, which order. So you can learn the ideas on a phone and use the tidyverse later on a computer.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "Open the R scratchpad. Delete the note line in the box. Tap **Copy** on the block below, paste it into the box, then type the two lines under it yourself and press **▶ Run**. This makes the survey from the Data Lab’s challenges: 12 people with their `group`, `age`, weekly study `hours`, test `score` and an `answer` (Yes, No or Unsure).",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
               lang:"r",
@@ -173,7 +173,7 @@ ICA.addUnit({
             {
               code:"nrow(subset(survey, age >= 30))\nsubset(survey, group == \"A\" & hours >= 4)\nnrow(subset(survey, group == \"A\" | hours >= 7))\nnrow(subset(survey, answer %in% c(\"Yes\", \"Unsure\")))",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {
               code:"[1] 8\n  id group age hours score answer\n2  2     A  31     5    70    Yes\n5  5     A  38     4    66 Unsure\n7  7     A  27     7    83    Yes\n[1] 7\n[1] 8",
@@ -188,7 +188,7 @@ ICA.addUnit({
             },
             "Base R is less helpful. `subset(survey, group = \"A\")` runs, gives a warning (`extra argument ‘group’ will be disregarded`) and returns **all 12 rows**. Always check the number of rows you get back.",
             "**Missing values.** As in Unit 8, a row whose condition is NA (missing) can’t be TRUE. `filter()` and `subset()` both drop it. Square brackets, `d[d$age > 30, ]`, keep it as a row full of NAs instead.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write two `subset()` lines of your own and press **▶ Run**: (1) group B people who scored more than 70; (2) the **number** of people who are under 30 **or** scored more than 80. Use `nrow()` around the second one.",
             {
               code:"   id group age hours score answer\n4   4     B  29     6    78    Yes\n8   8     B  33     5    72 Unsure\n10 10     B  36     8    88    Yes\n12 12     B  30     6    75    Yes\n[1] 5",
@@ -215,11 +215,11 @@ ICA.addUnit({
             {
               code:"subset(survey, select = c(id, age, score))\nsubset(survey, select = -answer)\nsubset(survey, select = age:score)",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {ex:"   age hours score\n1   24     3    61\n2   31     5    70\n3   45     2    55\n…", label:"Output of the third line (first 3 of 12 rows)", mono:true},
             "`subset()` can pick rows and columns in one call: the condition first, then `select`. With dplyr you use two verbs, `filter()` then `select()`.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write **one** `subset()` line that keeps the people aged 30 or over and only their `id`, `age` and `score`. Store it as `older` with `<-`, and print `older`.",
             {
               ex:"   id age score\n2   2  31    70\n3   3  45    55\n5   5  38    66\n6   6  52    49\n8   8  33    72\n9   9  41    60\n10 10  36    88\n12 12  30    75",
@@ -236,7 +236,7 @@ ICA.addUnit({
             "`arrange()` sorts rows by one or more columns, smallest first. Wrap a column in `desc()` for largest first (“descending”). A second column breaks ties:",
             {code:"arrange(survey, score)\narrange(survey, desc(score))\narrange(survey, group, desc(score))", lang:"r", label:"R with the tidyverse · needs a computer"},
             "The last line sorts by group (A before B), and inside each group by score, highest first. In base R, `order()` gives the row positions in sorted order (Unit 8). Two things are new here: a minus sign reverses a number column, and `order()` accepts a second column for ties:",
-            {code:"survey[order(survey$group, -survey$score), ]", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"survey[order(survey$group, -survey$score), ]", lang:"r", label:"Base R"},
             {
               code:"   id group age hours score answer\n7   7     A  27     7    83    Yes\n2   2     A  31     5    70    Yes\n5   5     A  38     4    66 Unsure\n1   1     A  24     3    61    Yes\n9   9     A  41     3    60     No\n11 11     A  22     2    52     No\n10 10     B  36     8    88    Yes\n4   4     B  29     6    78    Yes\n12 12     B  30     6    75    Yes\n8   8     B  33     5    72 Unsure\n3   3     B  45     2    55     No\n6   6     B  52     1    49     No",
               lang:"txt",
@@ -251,7 +251,7 @@ ICA.addUnit({
             {
               key:"dplyr verbs never change your data in place. `arrange(survey, score)` shows a sorted copy, and `survey` stays as it was. To keep a result, store it with `<-`. The same is true of `subset()` and `order()`."
             },
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Write the lines for two jobs, run them, and compare. (1) Make `older` as in Your turn 3, then sort it by score, highest first. (2) Sort the whole survey by hours, most first, keep only `id`, `hours` and `score`, and show the first 3 rows with `head(…, 3)`. Hint for (2): the brackets can sort and pick columns in one step, `survey[rows, columns]`. Store the result under a name, then use `head()` on it.",
             {
               ex:"   id age score\n10 10  36    88\n12 12  30    75\n8   8  33    72\n2   2  31    70\n5   5  38    66\n9   9  41    60\n3   3  45    55\n6   6  52    49\n   id hours score\n10 10     8    88\n7   7     7    83\n4   4     6    78",
@@ -422,10 +422,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Tasks 2 and 3 **need a computer** and are optional: do them when you have your laptop.",
+        intro:" Tasks 2 and 3 **need a computer** and are optional: do them when you have your laptop.",
         tasks:[
           {
-            t:"Two questions of your own (works on a phone, about 15 minutes)",
+            t:"Two questions of your own",
             how:[
               "Write two questions about the survey in plain words. Example: “Which people in group A study 4 hours or more, and who scores highest?”",
               "In the R scratchpad, under the `survey` lines, answer each with `subset()` (with `select` if you only need some columns) and `order()`.",
@@ -435,7 +435,7 @@ ICA.addUnit({
             write:"My two questions… My code… How many rows each gave…"
           },
           {
-            t:"Install R and the tidyverse (needs a computer, about 30 minutes)",
+            t:"Install R and the tidyverse (needs a computer)",
             how:{
               win:[
                 "On Windows 10 or 11: install R and RStudio Desktop if you haven’t yet (Unit 8, Lesson 2 has the steps: R from **cran.r-project.org**, then RStudio Desktop from **posit.co**)",
@@ -461,7 +461,7 @@ ICA.addUnit({
             }
           },
           {
-            t:"The first three verbs on a computer (needs a computer, about 15 minutes)",
+            t:"The first three verbs on a computer (needs a computer)",
             how:[
               "In RStudio’s Console, paste the `survey <- read.csv(…)` lines from Your turn 1 and run them. Then run `library(tidyverse)` and `survey <- as_tibble(survey)`, which turns the data frame into a tibble.",
               "Run `survey` and read its size and column types. (`read.csv()` stores whole numbers as `<int>`, integers, so you see `<int>` where `read_csv()` would show `<dbl>`.)",
@@ -504,7 +504,7 @@ ICA.addUnit({
           h:"mutate(): add a column",
           body:[
             {lead:"Adding a column is like typing a formula in a spreadsheet and filling it down: one calculation, done for every row."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply task 2 **needs a computer** and is optional, so it is not in this time (it takes about 15 minutes more).",
+            "Apply task 2 **needs a computer** and is optional.",
             "dplyr’s **[[mutate-verb|mutate()]]** adds columns. Give each new column a name, then `=`, then a calculation that uses other columns:",
             {code:"mutate(survey,\n  hours_year = hours * 52,\n  hours_day = hours_year / 365\n)", lang:"r", label:"R with the tidyverse · needs a computer"},
             {
@@ -521,12 +521,12 @@ ICA.addUnit({
               ]
             },
             "In base R you already know the `$` way from Unit 8: `survey$hours_year <- survey$hours * 52`. It changes `survey` itself. Base R also has **`transform()`**, the closest twin of `mutate()`. It returns a new table, but it can’t use a column it is making in the same call. Here `a` is made and used in one call:",
-            {code:"transform(survey, a = hours * 52, b = a / 365)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"transform(survey, a = hours * 52, b = a / 365)", lang:"r", label:"Base R"},
             {ex:"Error: object 'a' not found", label:"What the Data Lab shows", mono:true},
             "Fix it by making `a` first, in its own step, or by writing the whole calculation: `transform(survey, b = hours * 52 / 365)`.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these three lines and press **▶ Run**. The last line shows only persons 7 and 10, and four columns.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -548,10 +548,10 @@ ICA.addUnit({
             "Often a new column is a label: pass or resit, under 40 or 40+. dplyr’s **`if_else(condition, yes, no)`** gives the `yes` value where the condition is TRUE and the `no` value where it is FALSE:",
             {code:"mutate(survey,\n  age_band = if_else(age >= 40, \"40+\", \"under 40\")\n)", lang:"r", label:"R with the tidyverse · needs a computer"},
             "Base R’s twin is **`ifelse()`**, without the underscore. It works the same way, one value per row, as the warm-up showed:",
-            {code:"survey$age_band <- ifelse(survey$age >= 40, \"40+\", \"under 40\")\ntable(survey$age_band)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"survey$age_band <- ifelse(survey$age >= 40, \"40+\", \"under 40\")\ntable(survey$age_band)", lang:"r", label:"Base R"},
             {ex:"\n     40+ under 40 \n       3        9 ", label:"Output", mono:true},
             "Three people are 40 or older (ages 45, 52 and 41). The difference between the two functions: `if_else()` is stricter. If the yes and no values are different types, such as a number and some text, it stops with an error. `ifelse()` turns both into text without a warning: `ifelse(c(TRUE, FALSE), 1, \"no\")` gives `\"1\" \"no\"`. The error is more helpful, because it catches the mistake early.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write two `ifelse()` lines and two `table()` lines. (1) A column `pass` that is \"pass\" when the score is 60 or more and \"resit\" otherwise; count it with `table()`. (2) A column `busy` that is \"5 or more\" when hours are at least 5 and \"under 5\" otherwise; count it **by group** with `table(survey$group, survey$busy)`.",
             {ex:"\n pass resit \n    9     3 \n   \n    5 or more under 5\n  A         2       4\n  B         4       2", label:"Expected output", mono:true},
             "Group B has more people who study 5 hours or more. The answer code is at the start of the next section."
@@ -587,7 +587,7 @@ ICA.addUnit({
             {
               code:"survey$band <- cut(survey$age,\n  breaks = c(-Inf, 30, 45, Inf),\n  labels = c(\"under 30\", \"30 to 44\", \"45 and over\"),\n  right = FALSE\n)\ntable(survey$band)\nsurvey[survey$age %in% c(30, 45), c(\"id\", \"age\", \"band\")]",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {code:"\n   under 30    30 to 44 45 and over \n          4           6           2 \n   id age        band\n3   3  45 45 and over\n12 12  30    30 to 44", lang:"txt", label:"Output"},
             {
@@ -604,7 +604,7 @@ ICA.addUnit({
               ]
             },
             "Without `right = FALSE`, R puts a value on a post into the band on its **left**. Then 30 counts as “under 30” and 45 as “30 to 44”. The counts become 5, 6 and 1, which is wrong for these labels. `cut()` also keeps the bands in the order of the labels, so `table()` lists them in age order, not alphabetical order. That is because `cut()` makes a [[r-factor|factor]] (Unit 8).",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then use `cut()` to make a column `level` from the scores: **low** below 60, **mid** from 60 up to 79, **high** from 80 up. Count it with `table()`.",
             {ex:"\n low  mid high \n   3    7    2 ", label:"Expected output", mono:true},
             "Check the post values: person 9 scored exactly 60 and should be “mid”. The answer code is at the start of the next section."
@@ -754,10 +754,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Bands for your own numbers (works on a phone, about 15 minutes)",
+            t:"Bands for your own numbers",
             how:[
               "In the R scratchpad, under the `survey` lines, make a small vector of numbers from your life, such as `steps <- c(4200, 8100, 10400, 6500, 12000, 3000, 7700)` (daily steps for a week).",
               "Make bands with `cut()`. Choose your own posts, for example `breaks = c(-Inf, 5000, 10000, Inf)` with `labels = c(\"low\", \"medium\", \"high\")` and `right = FALSE`.",
@@ -767,7 +767,7 @@ ICA.addUnit({
             write:"My numbers… My breaks and labels… The counts… Where the value on a post went…"
           },
           {
-            t:"mutate() on a computer (needs a computer, about 15 minutes)",
+            t:"mutate() on a computer (needs a computer)",
             how:[
               "In RStudio, load the tidyverse and make `survey` as in Lesson 1’s Apply task 3.",
               "Run `survey2 <- mutate(survey, hours_year = hours * 52, band = case_when(age < 30 ~ \"under 30\", age < 45 ~ \"30 to 44\", .default = \"45 and over\"))`.",
@@ -806,7 +806,7 @@ ICA.addUnit({
           h:"Three ways to write the same steps",
           body:[
             {lead:"Real questions need several steps in a row. The pipe lets you write them in the order they happen."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply task 2 **needs a computer** and is optional, so it is not in this time (it takes about 15 minutes more).",
+            "Apply task 2 **needs a computer** and is optional.",
             "Suppose you want group B, only `id`, `hours` and `score`, highest score first. With dplyr from Lesson 1 you can **nest** the calls, one inside another:",
             {
               code:"arrange(\n  select(\n    filter(survey, group == \"B\"),\n    id, hours, score\n  ),\n  desc(score)\n)",
@@ -826,9 +826,9 @@ ICA.addUnit({
             },
             "Read `|>` aloud as **“then”**: take survey, *then* keep group B, *then* keep three columns, *then* sort by score, highest first. All three versions give the same six rows.",
             "The pipe `|>` is part of base R itself (since R 4.1.0, in 2021), so it works in the Data Lab too. You can try it on a single column first.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Type these two lines and press **▶ Run**. The `|>` key is in the key row; it adds a space on each side for you.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -845,7 +845,7 @@ ICA.addUnit({
           body:[
             "**Answer to Your turn 1.** `survey$hours |> max()` and `survey$age |> mean() |> round(1)`. The mean age is exactly 34, so R prints no decimals.",
             "R rewrites a pipe before it runs anything. **`x |> f(y)` becomes `f(x, y)`**: the left side becomes the **first argument** of the function on the right. You can ask R to show the rewrite with `quote()`, which shows code without running it:",
-            {code:"quote(survey |> subset(group == \"B\") |> nrow())", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"quote(survey |> subset(group == \"B\") |> nrow())", lang:"r", label:"Base R"},
             {code:"nrow(subset(survey, group == \"B\"))", lang:"txt", label:"Output"},
             "So a pipeline is nested code, written in a friendlier order. That is also why the tidyverse works so well with it: every dplyr verb takes the data as its **first** argument.",
             {
@@ -854,10 +854,10 @@ ICA.addUnit({
               cap:"A pipeline: each step’s result becomes the first argument of the next step."
             },
             "**One rule trips people up.** The right side of `|>` must be a function **call**, with parentheses, even when nothing goes inside them:",
-            {code:"x <- c(4, 9, 16)\nx |> sum", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"x <- c(4, 9, 16)\nx |> sum", lang:"r", label:"Base R"},
             {ex:"Error (couldn’t read the code): The pipe operator requires a function call as RHS", label:"What the Data Lab shows", mono:true},
             "RHS means “right-hand side”. R can’t even read the code, so nothing runs. Write `x |> sum()`.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type this pipeline and run it. You may leave out the two spaces at the start of the second and third lines; R doesn’t need them.",
             {code:"survey |>\n  subset(answer == \"Yes\", select = c(id, hours, score)) |>\n  transform(hours_year = hours * 52)", lang:"r", label:"Type this"},
             {
@@ -876,7 +876,7 @@ ICA.addUnit({
             {
               code:"survey |> subset(group == \"B\") |> nrow()\nsurvey$answer |> table() |> sort(decreasing = TRUE)\nsurvey |> subset(group == \"B\", select = c(id, hours, score)) |> head(3)",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {ex:"[1] 6\n\n   Yes     No Unsure \n     6      4      2 \n  id hours score\n3  3     2    55\n4  4     6    78\n6  6     1    49", label:"Output", mono:true},
             "Notice `sort(decreasing = TRUE)`. The pipe fills in the first argument (the table), and you add the rest inside the parentheses as usual.",
@@ -884,7 +884,7 @@ ICA.addUnit({
             {
               code:"yes <- survey |>\n  subset(answer == \"Yes\", select = c(id, hours, score)) |>\n  transform(hours_year = hours * 52)\nyes[order(-yes$hours_year), ]",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {
               ex:"   id hours score hours_year\n10 10     8    88        416\n7   7     7    83        364\n4   4     6    78        312\n12 12     6    75        312\n2   2     5    70        260\n1   1     3    61        156",
@@ -892,7 +892,7 @@ ICA.addUnit({
               mono:true
             },
             "This is one reason people like dplyr: `arrange()` fits in a pipeline like every other step.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Write **one** pipeline that keeps group A with `id`, `hours` and `score`, then adds a column `per_hour`, the score divided by the hours, rounded to 1 decimal. Use `subset()`, then `transform()`.",
             {
               ex:"   id hours score per_hour\n1   1     3    61     20.3\n2   2     5    70     14.0\n5   5     4    66     16.5\n7   7     7    83     11.9\n9   9     3    60     20.0\n11 11     2    52     26.0",
@@ -907,7 +907,7 @@ ICA.addUnit({
           body:[
             "**Answer to Your turn 3.** `survey |> subset(group == \"A\", select = c(id, hours, score)) |> transform(per_hour = round(score / hours, 1))`.",
             "Some functions want the data somewhere else. `lm()` (Unit 8) takes a formula first and the data later, in `data =`. For these, the pipe has a **placeholder**, the underscore `_`. It marks where the left side should go:",
-            {code:"survey |> lm(score ~ hours, data = _) |> coef() |> round(3)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"survey |> lm(score ~ hours, data = _) |> coef() |> round(3)", lang:"r", label:"Base R"},
             {ex:"(Intercept)       hours \n     42.953       5.646 ", label:"Output", mono:true},
             "Take survey, then fit the straight line with survey as its data, then take the coefficients, then round them. The slope says the score goes up about 5.6 points for each extra hour of study (in these 12 people). The `_` has two rules: it needs R 4.2.0 or later, and it must be given to a **named** argument such as `data = _`. `survey |> nrow(_)` stops with `pipe placeholder can only be used as a named argument`. For `nrow()` you don’t need it anyway: `survey |> nrow()`."
           ]
@@ -1050,10 +1050,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"From nested code to pipelines (works on a phone, about 15 minutes)",
+            t:"From nested code to pipelines",
             how:[
               "In the R scratchpad, under the `survey` lines, type these three nested lines and run them: `round(sd(survey$score), 1)`, `nrow(subset(survey, hours >= 5))` and `head(subset(survey, answer == \"No\", select = c(id, score)), 2)`.",
               "Rewrite each one as a pipeline with `|>`, run it, and check that it gives the same answer: `[1] 12.4`, `[1] 6`, and the two rows for ids 3 and 6.",
@@ -1062,7 +1062,7 @@ ICA.addUnit({
             write:"My three pipelines… What each gave…"
           },
           {
-            t:"A tidyverse pipeline (needs a computer, about 15 minutes)",
+            t:"A tidyverse pipeline (needs a computer)",
             how:[
               "In RStudio, load the tidyverse and make `survey` as in Lesson 1’s Apply task 3.",
               "Write one pipeline: start from `survey`, keep the people who answered Yes, add `hours_year = hours * 52` with `mutate()`, keep `id`, `hours_year` and `score`, and sort by `hours_year`, largest first.",
@@ -1100,7 +1100,7 @@ ICA.addUnit({
           h:"summarize(): many rows into one",
           body:[
             {lead:"`summarize()` boils a whole column down to one number: a mean, a median, a count."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply task 2 **needs a computer** and is optional, so it is not in this time (it takes about 15 minutes more).",
+            "Apply task 2 **needs a computer** and is optional.",
             {code:"survey |>\n  summarize(n = n(), mean_score = mean(score))", lang:"r", label:"R with the tidyverse · needs a computer"},
             {code:"# A tibble: 1 × 2\n      n mean_score\n  <int>      <dbl>\n1    12       67.4", lang:"txt", label:"What R prints"},
             "Each argument names a result and gives a summary function. **`n()`** counts the rows; it only works inside dplyr verbs. You can also use `median()`, `sd()`, `min()`, `max()` and the other functions from Unit 8.",
@@ -1130,11 +1130,11 @@ ICA.addUnit({
             },
             "Group B’s mean is 4 points higher, but look at the spread: the standard deviations (10.6 and 14.7) are much bigger than the difference. With 6 people per group, that difference could easily be chance (Unit 7). Always report the size `n` and a spread with a grouped mean. A group mean of 80 from 2 people tells you much less than one from 200.",
             "In base R, `aggregate()` (Unit 8) gives the same table. To summarize **several columns at once**, put them inside `cbind()` (“column bind”) on the left of `~`:",
-            {code:"aggregate(cbind(score, hours) ~ group, data = survey, FUN = mean)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"aggregate(cbind(score, hours) ~ group, data = survey, FUN = mean)", lang:"r", label:"Base R"},
             {ex:"  group    score    hours\n1     A 65.33333 4.000000\n2     B 69.50000 4.666667", label:"Output", mono:true},
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write one `aggregate()` line that gives the mean **score, hours and age** for each **answer**. Add `table(survey$answer)` to see the group sizes.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -1174,11 +1174,11 @@ ICA.addUnit({
             {
               code:"survey$group_mean <- ave(survey$score, survey$group)\nsurvey$vs_group <- survey$score - survey$group_mean\nhead(survey[, c(\"id\", \"group\", \"score\", \"group_mean\", \"vs_group\")], 4)",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {code:"  id group score group_mean   vs_group\n1  1     A    61   65.33333  -4.333333\n2  2     A    70   65.33333   4.666667\n3  3     B    55   69.50000 -14.500000\n4  4     B    78   69.50000   8.500000", lang:"txt", label:"Output"},
             "Person 1 scored 4.3 points below group A’s mean; person 4 scored 8.5 above group B’s.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then add a column `vs_answer`: each score minus the mean score of people with the **same answer**, rounded to 1 decimal. Show only the people who answered No, with `id`, `answer`, `score` and `vs_answer`.",
             {
               ex:"   id answer score vs_answer\n3   3     No    55         1\n6   6     No    49        -5\n9   9     No    60         6\n11 11     No    52        -2",
@@ -1209,7 +1209,7 @@ ICA.addUnit({
             {
               code:"tab <- table(survey$group, survey$answer)\ntab\nprop.table(tab, margin = 1)\nrowSums(prop.table(tab, margin = 1))",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {
               ex:"   \n    No Unsure Yes\n  A  2      1   3\n  B  2      1   3\n   \n           No    Unsure       Yes\n  A 0.3333333 0.1666667 0.5000000\n  B 0.3333333 0.1666667 0.5000000\nA B \n1 1 ",
@@ -1224,7 +1224,7 @@ ICA.addUnit({
                 "`rowSums()` adds up each row. With `margin = 1`, every row must add up to 1: a quick check."
               ]
             },
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Make a two-way table with the **answers as rows** and the groups as columns. Then show, within each **group**, the share of each answer, rounded to 2 decimals. (Think: is a group a row or a column now?)",
             {
               ex:"        \n         A B\n  No     2 2\n  Unsure 1 1\n  Yes    3 3\n        \n            A    B\n  No     0.33 0.33\n  Unsure 0.17 0.17\n  Yes    0.50 0.50",
@@ -1239,7 +1239,7 @@ ICA.addUnit({
           body:[
             "**Answer to Your turn 3.** `tab <- table(survey$answer, survey$group)`, then `round(prop.table(tab, margin = 2), 2)`. The groups are now columns, so `margin = 2`.",
             "**Missing values** spread through summaries. If any score is `NA`, `mean(score)` is NA, because R won’t guess the missing number. `na.rm = TRUE` (Unit 8) uses the values you have:",
-            {code:"x <- c(61, NA, 70)\nmean(x)\nmean(x, na.rm = TRUE)\nsum(!is.na(x))", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"x <- c(61, NA, 70)\nmean(x)\nmean(x, na.rm = TRUE)\nsum(!is.na(x))", lang:"r", label:"Base R"},
             {ex:"[1] NA\n[1] 65.5\n[1] 2", label:"Output", mono:true},
             "`sum(!is.na(x))` counts the values that are **not** missing: 2 of 3. In dplyr, `n()` counts **rows**, including the row with a missing score. So in a grouped summary, add both: `n = n()` and `n_scored = sum(!is.na(score))`. Then readers can see what each mean rests on.",
             {
@@ -1364,10 +1364,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Compare groups fairly (works on a phone, about 15 minutes)",
+            t:"Compare groups fairly",
             how:[
               "In the R scratchpad, under the `survey` lines, run `aggregate(cbind(score, hours) ~ group, data = survey, FUN = mean)`, `aggregate(score ~ group, data = survey, FUN = sd)` and `table(survey$group)`.",
               "Run `round(prop.table(table(survey$group, survey$answer), margin = 1), 2)`.",
@@ -1376,7 +1376,7 @@ ICA.addUnit({
             write:"My comparison, with group sizes, means, spread and shares…"
           },
           {
-            t:"Do it with dplyr (needs a computer, about 15 minutes)",
+            t:"Do it with dplyr (needs a computer)",
             how:[
               "In RStudio, load the tidyverse and make `survey` as in Lesson 1’s Apply task 3.",
               "Run `survey |> group_by(group) |> summarize(n = n(), mean_score = mean(score), sd_score = sd(score), mean_hours = mean(hours))`.",
@@ -1413,7 +1413,7 @@ ICA.addUnit({
           h:"The same numbers, two shapes",
           body:[
             {lead:"Reshaping moves numbers to different places in a table. It never changes a number."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply task 2 **needs a computer** and is optional, so it is not in this time (it takes about 15 minutes more).",
+            "Apply task 2 **needs a computer** and is optional.",
             "Unit 2 showed that one table can come in two shapes ({{tidy-data-principles}}). A **[[wide-format|wide]]** table has one row per person and a column for each week. A **[[long-format|long]]** table has one row per person **per week**, with a `week` column and a `km` column.",
             {
               fig:"<svg viewBox=\"0 0 340 342\"><defs><marker id=\"u8a4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><text x=\"170\" y=\"16\" text-anchor=\"middle\">Wide: one row per person</text><rect class=\"d-panel\" x=\"30\" y=\"24\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"65\" y=\"39\" text-anchor=\"middle\">name</text><rect class=\"d-panel\" x=\"100\" y=\"24\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"135\" y=\"39\" text-anchor=\"middle\">week1</text><rect class=\"d-panel\" x=\"170\" y=\"24\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"205\" y=\"39\" text-anchor=\"middle\">week2</text><rect class=\"d-panel\" x=\"240\" y=\"24\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"275\" y=\"39\" text-anchor=\"middle\">week3</text><rect class=\"d-lup\" x=\"30\" y=\"44\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"65\" y=\"59\" text-anchor=\"middle\">Amara</text><rect class=\"d-lup\" x=\"100\" y=\"44\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"135\" y=\"59\" text-anchor=\"middle\">12</text><rect class=\"d-lup\" x=\"170\" y=\"44\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"205\" y=\"59\" text-anchor=\"middle\">10</text><rect class=\"d-lup\" x=\"240\" y=\"44\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"275\" y=\"59\" text-anchor=\"middle\">14</text><rect class=\"d-panel\" x=\"30\" y=\"64\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"65\" y=\"79\" text-anchor=\"middle\">Kenji</text><rect class=\"d-panel\" x=\"100\" y=\"64\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"135\" y=\"79\" text-anchor=\"middle\">8</text><rect class=\"d-panel\" x=\"170\" y=\"64\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"205\" y=\"79\" text-anchor=\"middle\">11</text><rect class=\"d-panel\" x=\"240\" y=\"64\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"275\" y=\"79\" text-anchor=\"middle\">9</text><rect class=\"d-panel\" x=\"30\" y=\"84\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"65\" y=\"99\" text-anchor=\"middle\">Lucía</text><rect class=\"d-panel\" x=\"100\" y=\"84\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"135\" y=\"99\" text-anchor=\"middle\">15</text><rect class=\"d-panel\" x=\"170\" y=\"84\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"205\" y=\"99\" text-anchor=\"middle\">14</text><rect class=\"d-panel\" x=\"240\" y=\"84\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"275\" y=\"99\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M24 108 L24 150\" stroke-width=\"2\" marker-end=\"url(#u8a4)\"/><path class=\"d-ink\" d=\"M316 150 L316 108\" stroke-width=\"2\" marker-end=\"url(#u8a4)\"/><text class=\"s\" x=\"170\" y=\"124\" text-anchor=\"middle\">pivot_longer(): wide to long ↓</text><text class=\"s\" x=\"170\" y=\"142\" text-anchor=\"middle\">↑ pivot_wider(): long to wide</text><text x=\"170\" y=\"166\" text-anchor=\"middle\">Long: one row per person per week</text><rect class=\"d-panel\" x=\"65\" y=\"174\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"189\" text-anchor=\"middle\">name</text><rect class=\"d-panel\" x=\"135\" y=\"174\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"189\" text-anchor=\"middle\">week</text><rect class=\"d-panel\" x=\"205\" y=\"174\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"189\" text-anchor=\"middle\">km</text><rect class=\"d-lup\" x=\"65\" y=\"194\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"209\" text-anchor=\"middle\">Amara</text><rect class=\"d-lup\" x=\"135\" y=\"194\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"209\" text-anchor=\"middle\">week1</text><rect class=\"d-lup\" x=\"205\" y=\"194\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"209\" text-anchor=\"middle\">12</text><rect class=\"d-lup\" x=\"65\" y=\"214\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"229\" text-anchor=\"middle\">Amara</text><rect class=\"d-lup\" x=\"135\" y=\"214\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"229\" text-anchor=\"middle\">week2</text><rect class=\"d-lup\" x=\"205\" y=\"214\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"229\" text-anchor=\"middle\">10</text><rect class=\"d-lup\" x=\"65\" y=\"234\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"249\" text-anchor=\"middle\">Amara</text><rect class=\"d-lup\" x=\"135\" y=\"234\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"249\" text-anchor=\"middle\">week3</text><rect class=\"d-lup\" x=\"205\" y=\"234\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"249\" text-anchor=\"middle\">14</text><rect class=\"d-panel\" x=\"65\" y=\"254\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"269\" text-anchor=\"middle\">Kenji</text><rect class=\"d-panel\" x=\"135\" y=\"254\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"269\" text-anchor=\"middle\">week1</text><rect class=\"d-panel\" x=\"205\" y=\"254\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"269\" text-anchor=\"middle\">8</text><rect class=\"d-panel\" x=\"65\" y=\"274\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"289\" text-anchor=\"middle\">…</text><rect class=\"d-panel\" x=\"135\" y=\"274\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"289\" text-anchor=\"middle\">…</text><rect class=\"d-panel\" x=\"205\" y=\"274\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"289\" text-anchor=\"middle\">…</text><rect class=\"d-panel\" x=\"65\" y=\"294\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"100\" y=\"309\" text-anchor=\"middle\">Lucía</text><rect class=\"d-panel\" x=\"135\" y=\"294\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"309\" text-anchor=\"middle\">week3</text><rect class=\"d-panel\" x=\"205\" y=\"294\" width=\"70\" height=\"20\" stroke-width=\"1\"/><text class=\"s\" x=\"240\" y=\"309\" text-anchor=\"middle\">16</text><text class=\"s\" x=\"170\" y=\"332\" text-anchor=\"middle\">3 people × 3 weeks = 9 rows (… = rows not shown)</text></svg>",
@@ -1422,9 +1422,9 @@ ICA.addUnit({
             },
             "Wide is easy for people to read. Long is what dplyr and ggplot2 want, because “week” is a variable and belongs in its own column. Once the data are long, you can group by week, filter by week and put week on a chart’s x-axis.",
             "**Count before you reshape.** Every value in the stacked columns becomes its own row. So the long table has (rows of the wide table) × (number of stacked columns) rows: 3 people × 3 weeks = 9 rows.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Under them, paste the `walks` block below (tap **Copy**), then type the three lines under it and run.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -1477,7 +1477,7 @@ ICA.addUnit({
             {
               code:"long <- reshape(walks,\n  direction = \"long\",\n  varying = c(\"week1\", \"week2\", \"week3\"),\n  v.names = \"km\",\n  timevar = \"week\",\n  idvar = \"name\"\n)\nlong\nnrow(long)",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {
               ex:"         name week km\nAmara.1 Amara    1 12\nKenji.1 Kenji    1  8\nLucía.1 Lucía    1 15\nAmara.2 Amara    2 10\nKenji.2 Kenji    2 11\nLucía.2 Lucía    2 14\nAmara.3 Amara    3 14\nKenji.3 Kenji    3  9\nLucía.3 Lucía    3 16\n[1] 9",
@@ -1502,7 +1502,7 @@ ICA.addUnit({
                 "The row names, such as `Amara.1`, join the person and the week. You can ignore them, or remove them with `rownames(long) <- NULL`."
               ]
             },
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines in the scratchpad, write the `reshape()` call yourself (from the table above, not by copying), store it as `long`, and check `nrow(long)`. Then find each person’s **total** km and the **mean** km for each **week** with `tapply()` (Unit 8).",
             {
               ex:"[1] 9\nAmara Kenji Lucía \n   36    28    45 \n       1        2        3 \n11.66667 11.66667 13.00000 ",
@@ -1530,10 +1530,10 @@ ICA.addUnit({
             },
             "If a combination never happened (say nobody in group A answered Unsure), its cell would be `NA`. `values_fill = 0` fills those gaps with 0. That is right for **counts**, where “none found” means zero. It is wrong for **measurements**: a missing blood-pressure reading is unknown, not 0.",
             "In base R, `reshape()` goes back with `direction = \"wide\"`. It needs only `idvar` (whose row) and `timevar` (which column says where each value goes):",
-            {code:"reshape(long, direction = \"wide\", idvar = \"name\", timevar = \"week\")", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"reshape(long, direction = \"wide\", idvar = \"name\", timevar = \"week\")", lang:"r", label:"Base R"},
             {ex:"         name km.1 km.2 km.3\nAmara.1 Amara   12   10   14\nKenji.1 Kenji    8   11    9\nLucía.1 Lucía   15   14   16", label:"Output", mono:true},
             "The new column names join the value name and the week: `km.1`, `km.2`, `km.3`. For counts you don’t need `reshape()` at all: `table(survey$group, survey$answer)` already gives the wide cross-table (Lesson 4).",
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "In the scratchpad, under your other lines, paste this small table of a shop chain’s monthly sales. Reshape it to long with `reshape()`, with a column `month` and a column `sales`. Use `times = c(\"jan\", \"feb\", \"mar\", \"apr\")` so the months keep their names. Predict the number of rows first. Then find the total sales of each shop and of each month with `tapply()`.",
             {
               code:"sales <- data.frame(\n  shop = c(\"North\", \"South\"),\n  jan = c(20, 35),\n  feb = c(25, 30),\n  mar = c(22, 41),\n  apr = c(30, 38)\n)",
@@ -1641,10 +1641,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Reshape a table from your life (works on a phone, about 15 minutes)",
+            t:"Reshape a table from your life",
             how:[
               "Write down a small wide table: 2 to 4 rows, with 3 or 4 columns of the same kind of measurement. Examples: weekly spending in three weeks, practice minutes on four days, bills for three months.",
               "Type it into the R scratchpad as a `data.frame()`, as in the `walks` and `sales` blocks.",
@@ -1654,7 +1654,7 @@ ICA.addUnit({
             write:"My wide table… My predicted and actual rows… The totals or means, and one check by hand…"
           },
           {
-            t:"pivot_longer() and pivot_wider() (needs a computer, about 15 minutes)",
+            t:"pivot_longer() and pivot_wider() (needs a computer)",
             how:[
               "In RStudio, run `library(tidyverse)` and paste the `walks` block from Your turn 1.",
               "Run `long <- walks |> pivot_longer(cols = week1:week3, names_to = \"week\", values_to = \"km\")` and print `long`. Check: 9 rows.",
@@ -1696,13 +1696,13 @@ ICA.addUnit({
           h:"Two tables, one question",
           body:[
             {lead:"Information about one thing is often stored in more than one table. A join puts the matching rows side by side."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Apply task 2 **needs a computer** and is optional, so it is not in this time (it takes about 15 minutes more).",
+            "Apply task 2 **needs a computer** and is optional.",
             "A library keeps one table of members and another of visits. Each member’s name and age are stored **once**, in `people`. Each visit is a row in `visits`, with the member’s `id` but not their name. That saves typing and avoids mistakes: if Amara’s age changes, you change one cell, not every visit.",
             "To answer “how long are Mei’s visits?”, you need both tables. A **[[join]]** combines them: it pairs each row of one table with the rows of the other that have the same value in a **key** column. Here `id` is the key. A key is a column that identifies whose row it is. In `people`, each id appears only once.",
             "You may know this idea from spreadsheets, where a lookup formula finds a value in another table. Unit 10 covers joins in SQL in full ({{sql-joins}}). This lesson does them in R.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Under them, paste the two blocks below (tap **Copy** on each). Then type the three lines under them and run.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -1723,7 +1723,7 @@ ICA.addUnit({
           h:"merge(): match rows by a key",
           body:[
             "Base R joins tables with **[[merge-r|merge()]]**. Give it the two tables and, in `by`, the name of the key column:",
-            {code:"m <- merge(people, visits, by = \"id\")\nm\nnrow(m)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"m <- merge(people, visits, by = \"id\")\nm\nnrow(m)", lang:"r", label:"Base R"},
             {
               ex:"  id  name age minutes\n1  1 Amara  24      20\n2  1 Amara  24      35\n3  2 Kenji  31      50\n4  3   Mei  45      15\n5  3   Mei  45      25\n6  3   Mei  45      40\n[1] 6",
               label:"Output",
@@ -1743,7 +1743,7 @@ ICA.addUnit({
               ]
             },
             "Keeping only the rows that match on both sides is called an **[[inner-join|inner join]]**. It is what `merge()` does unless you ask for something else. Notice that the result has 6 rows, neither 4 nor 7.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the scratchpad, under your other lines, paste this small table of staff and their work shifts. Join the two tables by `id`, store the result as `m`, print it, and print `nrow(m)`.",
             {
               code:"staff <- data.frame(\n  id = c(1, 2, 3),\n  name = c(\"Hana\", \"Sione\", \"Priya\")\n)\nshifts <- data.frame(\n  id = c(1, 1, 3, 3, 3),\n  hours = c(4, 6, 8, 5, 3)\n)",
@@ -1759,7 +1759,7 @@ ICA.addUnit({
           body:[
             "**Answer to Your turn 2.** `m <- merge(staff, shifts, by = \"id\")`, `m`, `nrow(m)`. Sione (id 2) has no shifts, so the inner join leaves him out.",
             "Often you want **everyone** from the first table, with or without a match. Add **`all.x = TRUE`**. The x means the first table you give:",
-            {code:"merge(people, visits, by = \"id\", all.x = TRUE)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"merge(people, visits, by = \"id\", all.x = TRUE)", lang:"r", label:"Base R"},
             {
               ex:"  id  name age minutes\n1  1 Amara  24      20\n2  1 Amara  24      35\n3  2 Kenji  31      50\n4  3   Mei  45      15\n5  3   Mei  45      25\n6  3   Mei  45      40\n7  4 Tomas  29      NA",
               label:"Output",
@@ -1776,7 +1776,7 @@ ICA.addUnit({
             },
             "In dplyr, `join_by(id)` names the key, and the table piped in is the left one: `people |> left_join(visits, by = join_by(id))`. The rows are the same as with `merge()`; only the order and the printing can differ.",
             "If the key has different names in the two tables, say so: `merge(people, clubs, by.x = \"id\", by.y = \"person\")` matches `id` in the first with `person` in the second.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the scratchpad, join `staff` and `shifts` again, keeping every member of staff. Then do something more useful: first add up each person’s hours with `aggregate()` (Lesson 4), store it as `tot`, and join **that** to `staff`, keeping everyone.",
             {
               ex:"  id  name hours\n1  1  Hana     4\n2  1  Hana     6\n3  2 Sione    NA\n4  3 Priya     8\n5  3 Priya     5\n6  3 Priya     3\n  id  name hours\n1  1  Hana    10\n2  2 Sione    NA\n3  3 Priya    16",
@@ -1791,7 +1791,7 @@ ICA.addUnit({
           body:[
             "**Answer to Your turn 3.** `merge(staff, shifts, by = \"id\", all.x = TRUE)`. Then `tot <- aggregate(hours ~ id, data = shifts, FUN = sum)` and `merge(staff, tot, by = \"id\", all.x = TRUE)`.",
             "A join gives one row **per match**. When a key appears several times on one side, the other side’s values are copied onto each of those rows. That is fine for listing visits. It is a trap for summaries:",
-            {code:"m <- merge(people, visits, by = \"id\")\nmean(m$age)\nmean(people$age)", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"m <- merge(people, visits, by = \"id\")\nmean(m$age)\nmean(people$age)", lang:"r", label:"Base R"},
             {ex:"[1] 35.66667\n[1] 32.25", label:"Output", mono:true},
             "The “mean age” from the joined table is wrong for people. It counts Amara’s age twice and Mei’s three times, and it leaves out Tomas. The true mean age of the four people is 32.25. No error, no warning: just a wrong number. Lesson 10 calls this a **silent failure**.",
             "Three habits protect you:",
@@ -1887,10 +1887,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Teachers for the survey groups (works on a phone, about 15 minutes)",
+            t:"Teachers for the survey groups",
             how:[
               "In the R scratchpad, under the `survey` lines, make a small table: `groups <- data.frame(group = c(\"A\", \"B\"), teacher = c(\"Ms. Okafor\", \"Mr. Sato\"))`.",
               "Predict how many rows `merge(survey, groups, by = \"group\")` will have. Then run it, store it as `m`, and check `nrow(m)`. (Expected: 12. Each person matches exactly one group.)",
@@ -1900,7 +1900,7 @@ ICA.addUnit({
             write:"My prediction… nrow(m)… What happened with group C, and why…"
           },
           {
-            t:"Joins in dplyr (needs a computer, about 15 minutes)",
+            t:"Joins in dplyr (needs a computer)",
             how:[
               "In RStudio, run `library(tidyverse)` and paste the `people` and `visits` blocks from Your turn 1.",
               "Run `people |> inner_join(visits, by = join_by(id))` and `people |> left_join(visits, by = join_by(id))`. Check: 6 rows and 7 rows.",
@@ -1938,7 +1938,7 @@ ICA.addUnit({
           h:"A grammar for charts",
           body:[
             {lead:"Most chart tools ask “which chart type?”. ggplot2 asks “which data, shown how?”, and builds the chart from parts."},
-            "**Time for this lesson:** about 25 minutes of reading and about 70 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1. The ggplot2 code **needs a computer**; every Your turn **works on a phone**, in base R. Apply task 2 needs a computer and is optional, so it is not in this time (it takes about 20 minutes more).",
+            "The ggplot2 code **needs a computer**; every Your turn **works on a phone**, in base R. Apply task 2 needs a computer and is optional.",
             "**[[ggplot2]]** is based on the **grammar of graphics**: the idea that every chart is made of the same parts, as every sentence is made of nouns and verbs. The parts you need first:",
             {
               list:[
@@ -1955,9 +1955,9 @@ ICA.addUnit({
               cap:"A ggplot2 chart is built from layers added with +."
             },
             "Base R charts (Unit 8) work differently. Each function draws at once, like a pen on paper, and you add details with arguments. Every Your turn in this lesson draws the base R twin in the Data Lab. Charts appear under the Output.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type this and press **▶ Run**:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -2013,14 +2013,14 @@ ICA.addUnit({
             "The first chart’s colors change with the group. In the second, every point is steel blue and size 3. Put `color = \"blue\"` inside `aes()` instead, and ggplot2 treats \"blue\" as a data value: one category, a default color and a pointless legend.",
             "Other properties work the same way: `fill` (the inside of bars and boxes), `shape`, `size`, `linewidth` (the thickness of lines) and `alpha` (see-through, from 0 to 1, useful when points overlap).",
             "**In base R you map by hand.** The chart in Your turn 1 **set** one color. To color by group, make a **named vector** of colors, then pick one color per row with the group column:",
-            {code:"cols <- c(A = \"darkorange\", B = \"steelblue\")\ndata.frame(group = survey$group, color = cols[survey$group])", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"cols <- c(A = \"darkorange\", B = \"steelblue\")\ndata.frame(group = survey$group, color = cols[survey$group])", lang:"r", label:"Base R"},
             {
               ex:"   group      color\n1      A darkorange\n2      A darkorange\n3      B  steelblue\n4      B  steelblue\n5      A darkorange\n6      B  steelblue\n…",
               label:"Output (first 6 of 12 rows)",
               mono:true
             },
             "`c(A = \"darkorange\", B = \"steelblue\")` gives each color a name. `cols[survey$group]` looks up the name of each person’s group, so you get 12 colors, one per row, in order. That **is** a mapping, done by hand. Here `data.frame()` puts each person’s group next to the color it picked, so you can see the lookup and the output fits a phone screen. (Typed on its own, `cols[survey$group]` prints the same 12 colors in long rows.) ggplot2 does this lookup, and the legend, for you.",
-            {h:"Your turn 2 · works on a phone · about 15 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these lines. The last line draws the legend in the top-left corner.",
             {
               code:"cols <- c(A = \"darkorange\", B = \"steelblue\")\nshapes <- c(A = 19, B = 17)\nplot(score ~ hours, data = survey,\n  col = cols[survey$group], pch = shapes[survey$group],\n  main = \"Score and study hours\",\n  xlab = \"Hours per week\", ylab = \"Test score\")\nlegend(\"topleft\", legend = c(\"A\", \"B\"),\n  col = cols, pch = shapes, title = \"Group\")",
@@ -2062,7 +2062,7 @@ ICA.addUnit({
             "`facet_wrap(~ group)` makes one panel for A and one for B. Read `~ group` as “by group”. All panels share the same scales, so you can compare them fairly. `scales = \"free_y\"` gives each panel its own y-axis. That helps when groups differ hugely, but it makes comparison harder, so say so in a note.",
             {warn:"Don’t confuse these with OpenRefine’s facets (Unit 3), which are filters for exploring a column. Here a facet is a panel of a chart."},
             "In base R, `par(mfrow = c(1, 2))` splits the drawing area into 1 row and 2 columns, and each new chart fills the next panel. To share the scales, you set the same axis limits yourself with `xlim` and `ylim`.",
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these lines. There are three commands: `par()` and two `plot()` calls. Each `plot()` is split over two lines here, after a comma, so it fits the screen. You can type each one on a single line, or break it after a comma: R doesn’t mind.",
             {
               code:"par(mfrow = c(1, 2))\nplot(score ~ hours, data = subset(survey, group == \"A\"), main = \"Group A\",\n  xlim = c(0, 8), ylim = c(40, 90), pch = 19)\nplot(score ~ hours, data = subset(survey, group == \"B\"), main = \"Group B\",\n  xlim = c(0, 8), ylim = c(40, 90), pch = 19)",
@@ -2196,10 +2196,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Base R charts that answer questions (works on a phone, about 15 minutes)",
+            t:"Base R charts that answer questions",
             how:[
               "In the R scratchpad, under the `survey` lines, draw `boxplot(score ~ group, data = survey)` and `barplot(table(survey$answer))`, each with `main`, `xlab` and `ylab`.",
               "Draw the scatterplot from Your turn 2, colored by answer instead of group: `cols <- c(No = \"gray50\", Unsure = \"darkorange\", Yes = \"steelblue\")`, then `col = cols[survey$answer]`, and a legend with all three answers.",
@@ -2208,7 +2208,7 @@ ICA.addUnit({
             write:"My three sentences…"
           },
           {
-            t:"ggplot2 charts (needs a computer, about 20 minutes)",
+            t:"ggplot2 charts (needs a computer)",
             how:[
               "In RStudio, load the tidyverse and make `survey` as in Lesson 1’s Apply task 3.",
               "Make the scatterplot of score against hours, colored and shaped by group. Add `geom_smooth(method = \"lm\")`. Then try `facet_wrap(~ group)` instead of color.",
@@ -2245,7 +2245,7 @@ ICA.addUnit({
           h:"Labels that say the point",
           body:[
             {lead:"A chart that is correct but unlabeled makes readers do the work. A few labels fix that."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice on a phone. The practice time covers the four Your turn tasks, the Try questions, the check questions and Apply task 1. The ggplot2 code **needs a computer**; every Your turn **works on a phone**. Apply task 2 needs a computer and is optional, so it is not in this time (it takes about 20 minutes more).",
+            "The ggplot2 code **needs a computer**; every Your turn **works on a phone**. Apply task 2 needs a computer and is optional.",
             "In ggplot2, **`labs()`** sets all the text labels in one place:",
             {
               code:"p <- ggplot(survey,\n  aes(x = hours, y = score, color = group, shape = group)) +\n  geom_point(size = 3) +\n  labs(\n    title = \"More study, higher scores\",\n    subtitle = \"12 people, invented survey data\",\n    x = \"Hours of study per week\",\n    y = \"Test score\",\n    color = \"Group\", shape = \"Group\",\n    caption = \"Data: survey.csv (invented)\",\n    alt = \"Scatterplot: test scores rise with weekly study hours in both groups.\"\n  )\np",
@@ -2268,9 +2268,9 @@ ICA.addUnit({
             },
             "Storing the chart as `p` means you can print it, change it (`p + theme_minimal()`) or save it later.",
             "Base R has the same labels as arguments: `main` (title), `sub` (a line under the chart, like a subtitle), `xlab` and `ylab` (Unit 8). For a bar chart, also set `ylim` so the y-axis starts at 0 and leaves room above the tallest bar.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type this and run:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -2298,10 +2298,10 @@ ICA.addUnit({
               ]
             },
             "Base R (version 4.0 and later) has safe palettes built in. `palette.colors()` gives the **Okabe-Ito** palette, designed for color vision deficiency, and `hcl.colors()` gives viridis and others. Each returns colors as **hex codes**: `#` and six characters that say how much red, green and blue to mix.",
-            {code:"palette.colors(3, \"Okabe-Ito\")\nhcl.colors(3, \"viridis\")", lang:"r", label:"Base R · works on a phone (Data Lab)"},
+            {code:"palette.colors(3, \"Okabe-Ito\")\nhcl.colors(3, \"viridis\")", lang:"r", label:"Base R"},
             {ex:"[1] \"#000000\" \"#E69F00\" \"#56B4E9\"\n[1] \"#4B0055\" \"#009B95\" \"#FDE333\"", label:"Output", mono:true},
             "The first Okabe-Ito color is black, so for groups you usually take the 2nd and 3rd: orange (`#E69F00`) and sky blue (`#56B4E9`).",
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these lines. They redraw your Lesson 7 scatterplot with Okabe-Ito colors, shapes and full labels.",
             {
               code:"cols <- palette.colors(3, \"Okabe-Ito\")[2:3]\nnames(cols) <- c(\"A\", \"B\")\nshapes <- c(A = 19, B = 17)\nplot(score ~ hours, data = survey,\n  col = cols[survey$group], pch = shapes[survey$group],\n  main = \"More study, higher scores\",\n  xlab = \"Hours of study per week\", ylab = \"Test score\")\nlegend(\"topleft\", legend = c(\"A\", \"B\"), col = cols,\n  pch = shapes, title = \"Group\")",
@@ -2331,7 +2331,7 @@ ICA.addUnit({
             },
             "`base_size = 14` makes all the text bigger, a quick win for slides and phone screens. `legend.position = \"bottom\"` moves the legend under the chart, which suits narrow screens. Add `theme()` **after** the complete theme: a complete theme added later resets everything, including your change.",
             "In base R, `par()` sets the look for the charts that follow. `par(cex = 1.3)` makes text and points 1.3 times bigger, and `las = 1` turns the numbers on the y-axis so they read across.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these two lines and run:",
             {code:"par(cex = 1.3)\nbarplot(table(survey$answer), main = \"Answers\", las = 1)", lang:"r", label:"Type this"},
             "**Expected:** a bar chart with bigger text than usual, and y-axis numbers (0 to 6) that read across instead of up. Run it again without `las = 1` and compare the y-axis."
@@ -2358,7 +2358,7 @@ ICA.addUnit({
             {
               warn:"Avoid saving charts by screenshot or copy and paste for anything you will update. `ggsave()` in a script makes the same file every time from the same data. That is a first step toward the reproducible reports of Lesson 9."
             },
-            {h:"Your turn 4 · works on a phone · about 4 minutes"},
+            {h:"Your turn 4"},
             "In the scratchpad, let R do the pixel arithmetic. Type these two lines: the width and the height in pixels of a chart saved 16 cm by 10 cm at 300 dpi.",
             {code:"16 / 2.54 * 300\n10 / 2.54 * 300", lang:"r", label:"Type this"},
             {ex:"[1] 1889.764\n[1] 1181.102", label:"Expected output", mono:true},
@@ -2463,10 +2463,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"A chart you would share (works on a phone, about 15 minutes)",
+            t:"A chart you would share",
             how:[
               "In the R scratchpad, under the `survey` lines, draw a boxplot of score by answer: `boxplot(score ~ answer, data = survey)`.",
               "Polish it. Add a title that states a point, such as “Yes answers went with higher scores”, and a `sub` line about the data. Add axis labels, colors from `palette.colors(4, \"Okabe-Ito\")[2:4]` in `col`, and `las = 1`.",
@@ -2476,7 +2476,7 @@ ICA.addUnit({
             write:"My title… My alt text… What I changed after checking the list…"
           },
           {
-            t:"Polish and save a ggplot2 chart (needs a computer, about 20 minutes)",
+            t:"Polish and save a ggplot2 chart (needs a computer)",
             how:[
               "In RStudio, make the scatterplot `p` from the first section, with `labs()`.",
               "Add `scale_color_viridis_d(end = 0.8)` and `theme_minimal(base_size = 14) + theme(legend.position = \"bottom\")`.",
@@ -2519,7 +2519,7 @@ ICA.addUnit({
           h:"What a reproducible report is",
           body:[
             {lead:"A report is reproducible when anyone with the same data and code gets exactly the same results."},
-            "**Time for this lesson:** about 25 minutes of reading and about 60 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and Apply task 1, which all **work on a phone**. Rendering a real report (Apply task 2) **needs a computer** and is optional, so it is not in this time (it takes about 30 minutes more).",
+            "Rendering a real report (Apply task 2) **needs a computer** and is optional.",
             "Here is how a report usually breaks. Numbers are copied by hand from R into a document, and charts are pasted in. Then one data value changes, and nobody is sure which numbers are current. An analysis is **[[reproducible-analysis|reproducible]]** when someone else, or you next year, can take the same data and code and get exactly the same results.",
             "**[[quarto|Quarto]]** solves this by keeping the text, the code and the results in one file. It is a free, open-source publishing system from Posit that works with R, Python and Julia. Recent versions of RStudio include it. It replaces R Markdown, which works the same way and which you will still see in older material.",
             "A Quarto document is a plain text file ending `.qmd`. It has three kinds of content:",
@@ -2531,9 +2531,9 @@ ICA.addUnit({
               ]
             },
             "And one more trick: **[[inline-code|inline code]]**, a little R inside a sentence, which is replaced by its result. That is how a number in the text stays in step with the data. You can try the idea in the Data Lab with `paste()`, which glues text and values into one sentence.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these two lines and run:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -2577,7 +2577,7 @@ ICA.addUnit({
             },
             "Because rendering starts from a fresh session, the report only works if the file itself loads its packages and reads its data. Something you loaded in the Console earlier doesn’t count. That is a good thing: if it renders, the code in the file really does produce the results.",
             "The Data Lab works the same way: each press of **▶ Run** starts fresh, and only the code in the box counts. So you can see the “render again” idea there. Add two late responses to the survey and rerun your sentences.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the scratchpad, keep your `survey` lines and your two `paste()` lines from Your turn 1. **Between** them, add these lines. `rbind()` (“row bind”) adds rows to a data frame; the new rows need the same columns.",
             {
               code:"new <- data.frame(id = c(13, 14), group = c(\"A\", \"B\"),\n  age = c(35, 28), hours = c(9, 3), score = c(90, 58),\n  answer = c(\"Yes\", \"No\"))\nsurvey <- rbind(survey, new)",
@@ -2601,7 +2601,7 @@ ICA.addUnit({
                 "**Track changes** with Git (Track 2) if the project matters."
               ]
             },
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In the scratchpad, delete everything and type these lines. Run them twice.",
             {code:"set.seed(42)\nsample(1:12, 3)\nsample(1:12, 3)\nR.version.string", lang:"r", label:"Type this"},
             {code:"[1]  1  5 12\n[1]  9 10  4\n[1] \"R version 4.6.0 (2026-04-24)\"", lang:"txt", label:"Expected output (the version line may differ if the Data Lab has been updated)"},
@@ -2693,10 +2693,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 **works on a phone**. Task 2 **needs a computer** and is optional.",
+        intro:" Task 2 **needs a computer** and is optional.",
         tasks:[
           {
-            t:"Plan a reproducible report (works on a phone, about 15 minutes)",
+            t:"Plan a reproducible report",
             how:[
               "Pick a question about data you care about: club attendance, household spending, a class survey.",
               "In a notes app, write the YAML lines (`title:`, `format: html`) between two `---` lines, then one `##` heading per section.",
@@ -2706,7 +2706,7 @@ ICA.addUnit({
             write:"My report plan… The inline code for one number, and what paste() printed…"
           },
           {
-            t:"Render a Quarto report (needs a computer, about 30 minutes)",
+            t:"Render a Quarto report (needs a computer)",
             how:{
               win:[
                 "On Windows 10 or 11, in RStudio: **File → New File → Quarto Document…**, give it a title, choose HTML, click **Create**",
@@ -2771,7 +2771,6 @@ ICA.addUnit({
           h:"What AI assistants do well, and badly, with data",
           body:[
             {lead:"AI assistants are fast, fluent helpers for data work. They’re also confident when they’re wrong, and they never see your data the way you do."},
-            "**Time for this lesson:** about 30 minutes of reading and about 90 minutes of practice on a phone. The practice time covers the three Your turn tasks, the Try questions, the check questions and all three Apply tasks (about 50 minutes of them). Everything **works on a phone** except the optional computer part of Apply task 2.",
             "Chatbots and coding assistants run on [[large-language-model|large language models]] (Track 1, Unit 6 explains how in {{ai-chatbot-accuracy}}). Some only write text. Others can also **run code** in a sandbox and show you the code and its output. Either way, what comes back is a draft to check, not a result to quote.",
             {
               table:[
@@ -2795,22 +2794,22 @@ ICA.addUnit({
           body:[
             {lead:"The fastest way to catch wrong code is to run it on data so small that you already know the answer."},
             "Amara asks an assistant for base R that shows, for each group, the share of people giving each answer. It replies:",
-            {code:"tab <- table(survey$group, survey$answer)\nprop.table(tab)", lang:"r", label:"Base R · AI-written · works on a phone"},
+            {code:"tab <- table(survey$group, survey$answer)\nprop.table(tab)", lang:"r", label:"Base R · AI-written"},
             {code:"   \n            No     Unsure        Yes\n  A 0.16666667 0.08333333 0.25000000\n  B 0.16666667 0.08333333 0.25000000", lang:"txt", label:"Output"},
             "It runs, and “a quarter of group A said Yes” sounds believable. Before trusting it, Amara makes a **[[known-case-test|known case]]**: four rows where she knows the answer. Group A has one Yes and one No (50% Yes); group B has two Yes (100%).",
             {
               code:"test <- data.frame(\n  group  = c(\"A\", \"A\", \"B\", \"B\"),\n  answer = c(\"Yes\", \"No\", \"Yes\", \"Yes\")\n)\nprop.table(table(test$group, test$answer))",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {ex:"   \n      No  Yes\n  A 0.25 0.25\n  B 0.00 0.50", label:"Output", mono:true},
             "The code says group B is 50% Yes; she knows it is 100%. `prop.table()` divided every count by the **whole table’s** total (4), not by each group’s total. You met the fix in Lesson 4: `margin = 1` divides each row by its own total. A [[sanity-check|sanity check]] catches it too: each group’s shares must add up to 1, and `rowSums(prop.table(tab))` shows that the AI’s rows add up to only 0.5.",
             {
               tip:"Build the known case to catch likely mistakes: unequal group sizes, a missing value, a value exactly on a boundary. The Data Lab works the same way: every challenge is checked again on a second, hidden file."
             },
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Type the four `test` lines from above, then run the AI’s line and the fixed line on them:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             "If your scratchpad is empty, copy the survey lines from Lesson 1 again. Here they are: tap **Copy** and paste them at the top of the box.",
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -2833,14 +2832,14 @@ ICA.addUnit({
             {
               code:"survey$score[survey$id == 5] <- NA\nnrow(survey)\ncolSums(is.na(survey))\nmean(survey$score)\nmean(survey$score, na.omit = TRUE)\nmean(survey$score, na.rm = TRUE)",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {code:"[1] 12\n    id  group    age  hours  score answer \n     0      0      0      0      1      0 \n[1] NA\n[1] NA\n[1] 67.54545", lang:"txt", label:"Output"},
             "`mean()` gives NA because one score is missing. But `na.omit = TRUE`, a believable argument an assistant might write, is **ignored without any message**: `mean()` accepts extra arguments it doesn’t use. Only `na.rm = TRUE` drops missing values, and then the mean is of 11 people, not 12. Say so in your report.",
             "**Joins** are the other big trap, as Lesson 6 showed: a key that repeats copies rows, and an inner join drops people. An assistant asked for “each person’s mean age, with their visits” may join first and average after. Then the people with many visits count many times. Count rows before and after every join.",
             "Then **read every line** and say what it does. Look up anything you can’t explain with `?` and the function name, such as `?prop.table`. Be suspicious of lines you didn’t ask for: an extra filter, a number typed in (`n <- 12`), `suppressWarnings()`, or `na.rm = TRUE` added without a word.",
             "**Translations.** Assistants often translate code between languages, and the defaults can differ. In Python’s pandas package, `df[\"score\"].mean()` **skips** missing values. R’s `mean(survey$score)` gives NA. With person 5’s blank score, the Python line gives 67.5454… while the R line gives NA. Neither shows an error, so a translation can change a result silently. (The Codex page {{known-case-testing}} has more pandas checks.)",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then add the `NA` line from above and these three lines, and run:",
             {
               code:"survey$score[survey$id == 5] <- NA\nsum(!is.na(survey$score))\ntapply(survey$score, survey$group, mean)\ntapply(survey$score, survey$group, mean, na.rm = TRUE)",
@@ -2860,7 +2859,7 @@ ICA.addUnit({
             {
               code:"before <- c(12, 15, 9, 20, 14, 11)\nafter  <- c(14, 16, 11, 23, 15, 13)\nt.test(after, before)$p.value\nt.test(after, before, paired = TRUE)$p.value",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {ex:"[1] 0.4441919\n[1] 0.001894247", label:"Output", mono:true},
             "Every person improved, by 1 to 3 points, yet the unpaired test gives p ≈ 0.44. Differences *between* people swamp the change. Another classic is `chisq.test()` on percentages. With 20 people per group, 6 versus 12 saying Yes gives p ≈ 0.11 from the counts. But 30% versus 60% typed in as if they were counts gives p ≈ 0.00004. Chi-square needs real counts ({{chi-square-tests}}).",
@@ -2877,7 +2876,7 @@ ICA.addUnit({
               ]
             },
             "**4. Invented citations.** In a 2023 study in *Scientific Reports*, 55% of the references GPT-3.5 gave in short literature reviews were fabricated, and 18% of GPT-4’s. Tools have changed since, but a real-looking reference, or even a real link, may not say what the answer claims ([[hallucinated-citation]]). Find each source outside the chatbot, open it and read the relevant part (Track 4, Unit 3 shows how: {{ai-reading-tools}}).",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In the scratchpad, under your other lines, type the `before` and `after` lines from above. Then compute each person’s change, and test the changes:",
             {code:"after - before\nt.test(after - before)$p.value", lang:"r", label:"Type these (after the before and after lines)"},
             {ex:"[1] 2 1 2 3 1 2\n[1] 0.001894247", label:"Expected output", mono:true},
@@ -2899,7 +2898,7 @@ ICA.addUnit({
             {
               code:"tapply(survey$score, survey$group, sum)    # what the stacked bars show\ntapply(survey$score, survey$group, mean)   # what was asked\nbarplot(tapply(survey$score, survey$group, mean), ylim = c(0, 100))",
               lang:"r",
-              label:"Base R · works on a phone (Data Lab)"
+              label:"Base R"
             },
             {ex:"  A   B \n392 417 \n       A        B \n65.33333 69.50000 ", label:"Output (and a bar chart of the means)", mono:true},
             {
@@ -3145,7 +3144,7 @@ ICA.addUnit({
         intro:"Task 1 and task 3 **work on a phone**. Task 2 has a phone version and a computer version. If you don’t use AI tools, use the AI-written code from this lesson instead.",
         tasks:[
           {
-            t:"Test AI-written base R in the Data Lab (works on a phone, about 20 minutes)",
+            t:"Test AI-written base R in the Data Lab",
             how:[
               "Open the Data Lab’s **Compare groups** challenge (mean score for each group) and copy its task text",
               "Paste the task into an AI assistant you’re allowed to use, adding: “base R only, the data frame is d with columns id, group, age, hours, score, answer”. Share no personal data",
@@ -3155,7 +3154,7 @@ ICA.addUnit({
             ]
           },
           {
-            t:"Check an AI-made chart and test (part needs a computer, about 20 minutes)",
+            t:"Check an AI-made chart and test (part needs a computer)",
             how:[
               "Ask an assistant for “a ggplot2 bar chart of mean score by group” and “a test of whether groups A and B differ in score” for survey.csv",
               "Run the chart code. Check what each bar shows (compare with `tapply(survey$score, survey$group, mean)`), where the axis starts, and whether the colors are color-blind-safe",
@@ -3164,7 +3163,7 @@ ICA.addUnit({
             ]
           },
           {
-            t:"Start an AI log and write a disclosure (works on a phone, about 10 minutes)",
+            t:"Start an AI log and write a disclosure",
             how:[
               "Make a note or text file called AI-log in your project folder or notes app",
               "For task 1 or 2, record the date, the tool and the model name it shows, your prompt, and what came back. Also record how you tested it, what you fixed, and the R version (`R.version.string` in the Data Lab)",

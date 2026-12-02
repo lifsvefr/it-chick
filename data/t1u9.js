@@ -49,7 +49,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               lead:"A spreadsheet is squared paper where every square can hold a value, or a small calculation that updates itself when the values change."
             },
-            "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. The times in this unit allow for typing on a phone, which is slower than on a keyboard.",
+            "The times in this unit allow for typing on a phone, which is slower than on a keyboard.",
             "This unit teaches spreadsheets from the first tap. Each lesson has short **Your turn** tasks. You do most of them in the **Formula Lab**, a practice spreadsheet inside this app that checks your work. You do the others in a real spreadsheet app on your phone or computer.",
             "A [[spreadsheet]] app (Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers are the common ones) stores information in a grid. People use spreadsheets for household budgets, class scores, a bakery’s price list, a sports club’s membership, research data and much more.",
             {h:"Words you will see"},
@@ -88,7 +88,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "Count both ends. From row 2 to row 4 is 3 rows (2, 3 and 4), not 4 − 2 = 2.",
-            {h:"Your turn 1 · works anywhere · about 3 minutes"},
+            {h:"Your turn 1"},
             "Work these out on paper or in your head. (a) How many cells are in `B2:B7`? (b) How many are in `A1:D2`? The answers are at the start of the next part, after two Try questions."
           ]
         },
@@ -116,7 +116,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               warn:"Typing into a selected cell **replaces** everything in it. To change only part, double-tap (or double-click) first. If you replace something by mistake, Undo right away."
             },
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             {
               ol:[
                 "Open Google Sheets (or Excel) and make a new, blank spreadsheet.",
@@ -156,7 +156,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "You can also use any challenge as a **practice sheet**: type anything, tap Check and see what it gives. A “Not quite yet” message only means that it isn’t that challenge’s answer. A ✓ you have earned stays, whatever you type there later.",
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "Open the challenge below. Its sheet has the same costs as yours: Seeds 12, Soil 30, Tools 18, in B2 to B4.",
             {lab:"fl-add", t:"Your turn 3: open “Your first formula” as a practice sheet"},
             {
@@ -228,9 +228,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Set up the spreadsheet app you will use for this unit, and practice the first moves until they feel easy. Everything here **works on a phone**. A computer helps later in the unit, for a few tasks with files.",
+        intro:"Set up the spreadsheet app you will use for this unit, and practice the first moves until they feel easy. A computer helps later in the unit, for a few tasks with files.",
         tasks:[
-          {t:"Make a practice sheet (works on a phone, about 10 minutes)",
+          {t:"Make a practice sheet",
             app:{
               google:[
                 "**Phone:** install the free **Google Sheets** app if you don’t have it. Open it, tap **+** and choose **New spreadsheet**.",
@@ -260,7 +260,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Practice the first moves (works on a phone, about 10 minutes)",
+          {t:"Practice the first moves",
             app:{
               all:[
                 "Type over one of your numbers, then **Undo**. The old number comes back.",
@@ -299,7 +299,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Every formula starts with =",
           body:[
             {lead:"A formula is an instruction you leave in a cell: “work this out, and keep it up to date.”"},
-            "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "A [[formula]] begins with an equals sign. Without it, the app stores what you typed as text or a number. With it, the app calculates and shows the **result** in the cell. The formula bar keeps showing the **instruction**.",
             {h:"The operators"},
             "Formulas use [[operator|operators]], the symbols for each kind of calculation:",
@@ -327,11 +326,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "To build a formula by pointing, type `=`, tap (or click) the first cell, type the operator, tap the next cell, and confirm. The app writes the [[cell-reference|references]] for you. Many apps also color each reference and outline its cell in the same color, so you can see what the formula uses.",
             {key:"Put each input in its own cell once. Formulas refer to it; they don’t repeat it."},
             "A number typed inside a formula is called **hard-coded**. A tax rate hard-coded into fifty formulas is a trap: when the rate changes, you have to find and fix all fifty. Put the rate in one labeled cell instead, and point the formulas at that cell. (Lesson 3 shows how to keep such a pointer fixed when you copy a formula.)",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "Open “Your first formula” again, and this time solve it. Tap `=`, tap **B2**, tap `+`, tap **B3**, tap `+`, tap **B4**, then **Check**. You should see **60.00** in B5 and a green message.",
             {lab:"fl-add", t:"Your turn 1: add the three costs in B5"},
             "Then type `=12+30+18` and tap Check. The answer is 60 again, but the lab doesn’t accept it. It tried your formula on a hidden copy with different costs, and a typed-in number didn’t follow. Read its message.",
-            {h:"Your turn 2 · works on a phone · about 3 minutes"},
+            {h:"Your turn 2"},
             "A bakery sold 18 rye loaves at 4.50 each. In D2, multiply the price by the number sold. Expected: **81.00**.",
             {lab:"fl-mult", t:"Your turn 2: multiply two cells"}
           ]
@@ -356,11 +355,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "The first formula divides only C2 by 3. Nothing warns you; 180 just looks like a big average. When you aren’t sure, add parentheses: they never hurt, and they make your intention clear to the next reader.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Open the practice sheet below (B2 = 12, B3 = 30). For each formula, write down what you expect **before** you tap Check. Then type it and check. (a) `=B2+B3*2` (b) `=(B2+B3)*2` (c) `=B3/B2+1`. The gold cell shows two decimal places (72 appears as 72.00), and the lab’s message gives the plain number.",
             {lab:"fl-add", t:"Your turn 3: predict, then check, on the practice sheet"},
             "The answers and the working are at the start of the next part, after two Try questions.",
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "Hana buys 4 concert tickets. Each costs the price **plus** a booking fee. Write one formula for the total. Expected: **54**. (The lab’s messages call parentheses “brackets”.)",
             {lab:"fl-order", t:"Your turn 4: use parentheses so the addition happens first"}
           ]
@@ -378,7 +377,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               tip:"Percent change follows the same rule: `=(B2-A2)/A2` gives the change from A2 to B2 as a fraction (format it as Percent). Without the parentheses, `=B2-A2/A2` is B2 minus 1."
             },
-            {h:"Your turn 5 · works on a phone · about 5 minutes"},
+            {h:"Your turn 5"},
             "A jacket costs 80, and the discount in B3 shows 15%. In B4, work out the sale price with the cells. Expected: **68.00**. If you also divide by 100, the lab explains why that is one step too many.",
             {lab:"fl-pct", t:"Your turn 5: take off a percentage"}
           ]
@@ -458,9 +457,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Turn your practice sheet from Lesson 1 into a small model that updates itself. This task **works on a phone**.",
+        intro:"Turn your practice sheet from Lesson 1 into a small model that updates itself.",
         tasks:[
-          {t:"Formulas that point at cells (works on a phone, about 15 minutes)",
+          {t:"Formulas that point at cells",
             app:{
               all:[
                 "Open your practice sheet (or type `Thing`/`Cost` with Seeds 12, Soil 30, Tools 18 in A1:B4).",
@@ -499,7 +498,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"One formula, a whole column",
           body:[
             {lead:"Type a formula once, copy it down, and every row gets its own correct version."},
-            "**Time for this lesson:** about 20 minutes of reading and about 85 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. This is a long lesson, so plan two sittings. A good place to stop is after Your turn 2, before the part about the $ sign.",
+            "This is a long lesson, so plan two sittings. A good place to stop is after Your turn 2, before the part about the $ sign.",
             {h:"Copy one formula down a column"},
             "Here is the idea that makes spreadsheets powerful. Amara keeps a budget for her community garden. She types one formula in D2 and copies it down:",
             {
@@ -524,10 +523,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "The Formula Lab copies for you. When a task says “it will be copied down to D6”, the lab puts your formula in the rows below, just as dragging the fill handle would.",
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             "Write one formula in D2 for the takings (price × sold). The lab copies it to D6. Expected: **81.00, 48.00, 62.00, 39.60, 54.00**. After you tap Check, read the lab’s list of what each copy became.",
             {lab:"fl-filldown", t:"Your turn 1: write one formula and fill it down a column"},
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Open your practice sheet from Lessons 1 and 2 (Seeds 12, Soil 30, Tools 18 in B2:B4). In C1 type `Double`. In C2 type `=B2*2`. Copy C2 and paste it into C3 and C4.",
             "Expected: C2 shows **24**, C3 **60** and C4 **36**. Tap C4 and read the formula bar: it says `=B4*2`."
           ]
@@ -542,10 +541,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             "A dollar sign in front of a column letter or row number **locks** that part. `$D$2` is an [[absolute-reference|absolute reference]]: copied anywhere, it still means D2. Check the numbers: 4.00 × 1.15 = 4.60, 2.00 × 1.15 = 2.30, 1.80 × 1.15 = 2.07.",
             "Forgetting the `$` is one of the most common spreadsheet mistakes, and it’s dangerous because it often gives **no error**. The copied formula points at an empty cell, which counts as 0, so the prices simply don’t rise.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "The tax rate is in E2. First, type `=C2*E2` in D2 and tap Check. Look at the rows below: the copies show **0.00**, because they point at E3, E4 and E5, which are empty. Then lock the rate: `=C2*$E$2`. Expected: **3.20, 9.60, 0.76, 6.00**.",
             {lab:"fl-abs", t:"Your turn 3: lock a rate cell with $ so every copy uses it"},
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "Each fund’s share is its amount divided by the total in B6. The total must stay fixed when the formula is copied down. Expected: **22.5%, 45%, 15%, 17.5%**.",
             {lab:"fl-share", t:"Your turn 4: share of the total, with a locked total"}
           ]
@@ -573,7 +572,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "**Numbers:** click the small arrow on a reference in the formula editor and choose **Preserve Row** and/or **Preserve Column**."
               ]
             },
-            {h:"Your turn 5 · works on a phone · about 8 minutes · a stretch"},
+            {h:"Your turn 5 · a stretch"},
             "Build a times table with one formula in B2. The numbers down column A must stay in column A, and the numbers across row 1 must stay in row 1. Expected first row: **10, 15, 20**; last row: **14, 21, 28**. Use Hint if you get stuck: that is what it is for. This task is a stretch: if you are tired, skip it and come back to it later.",
             {lab:"fl-mixed", t:"Your turn 5: fill a times table with one mixed-reference formula"}
           ]
@@ -681,10 +680,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Build a small budget that uses relative and absolute references, then break it on purpose to see what a missing $ does. Both tasks **work on a phone**: where a step says drag, copy and paste instead. The F4 key needs a keyboard; on a phone, type the $ signs yourself.",
+        intro:"Build a small budget that uses relative and absolute references, then break it on purpose to see what a missing $ does. Where a step says drag, copy and paste instead. The F4 key needs a keyboard; on a phone, type the $ signs yourself.",
         tasks:[
           {
-            t:"Build a budget and fill a formula down (works on a phone, about 15 minutes)",
+            t:"Build a budget and fill a formula down",
             app:{
               ms:[
                 "In a blank workbook, type the headings `Item`, `Qty`, `Price`, `Cost` in A1:D1. Then add three items with quantities and prices in rows 2 to 4 (for example Seeds 3 2.50, Compost 2 6.00, Gloves 4 3.25).",
@@ -715,7 +714,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             }
           },
           {
-            t:"Lock a rate with $, then break it on purpose (works on a phone, about 15 minutes)",
+            t:"Lock a rate with $, then break it on purpose",
             app:{
               ms:[
                 "In F1 type `Rise` and in F2 type `10%`.",
@@ -767,7 +766,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"What a function is",
           body:[
             {lead:"A function is a ready-made formula with a name. You hand it some inputs; it hands back an answer."},
-            "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "Instead of `=B2+B3+B4+B5+B6+B7`, you can write `=SUM(B2:B7)`. Every [[function]] has the same shape: the equals sign (when the function starts the formula), the function’s **name**, and then its inputs in parentheses. The inputs are called [[argument|arguments]].",
             {ex:"=SUM(B2:B7)", label:"The parts of a function", mono:true},
             {
@@ -780,7 +778,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             "Some functions take more than one argument. You separate them with commas. `=SUM(B2:B4, B7)` adds B2, B3, B4 and B7, but not B5 or B6.",
             "When you start typing a function name, every app shows a list of matching functions, and then a reminder of the arguments. Read that reminder: it prevents most mistakes. Function names aren’t case-sensitive (`=sum(b2:b7)` works), and spaces after commas are allowed.",
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             "In B8, add up the monthly costs with SUM. Type `=SUM(`, then tap B2, type `:`, tap B7 and type `)`. Expected: **386.00**. Then try `=SUM(B2:B6)` and read what the lab says about a range that stops one row short.",
             {lab:"fl-sum", t:"Your turn 1: SUM a column"}
           ]
@@ -806,10 +804,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             "Notice what AVERAGE did with Chen’s blank: it ignored it. If Chen really did zero hours and someone types `0`, the average changes to 18 ÷ 5 = **3.6**. So a blank and a zero mean different things to a spreadsheet, and you should choose deliberately.",
             {key:"COUNT counts numbers. COUNTA counts anything that isn’t empty. When they differ, some cells hold text."},
-            {h:"Your turn 2 · works on a phone · about 4 minutes"},
+            {h:"Your turn 2"},
             "Six people timed their walk to the station. In B8, find the average time. Expected: **14**. Then try `=SUM(B2:B7)/7` and read the lab’s message.",
             {lab:"fl-average", t:"Your turn 2: an average"},
-            {h:"Your turn 3 · works on a phone · about 4 minutes"},
+            {h:"Your turn 3"},
             "In B9, find how much the temperature varied in a week: the highest minus the lowest. One formula can use two functions. Expected: **8**.",
             {lab:"fl-minmax", t:"Your turn 3: highest minus lowest"}
           ]
@@ -820,11 +818,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               tip:'COUNTA also counts a cell that only *looks* empty because a formula returned empty text `""`, or because someone typed a space. If COUNTA seems one too high, look for those.'
             },
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Two short challenges. In the first, blank means “not paid yet”: count who has paid. Expected: **5** (the lab shows 5.00, because that column is set to show money). In the second, count the names, and skip the empty row. Expected: **7**.",
             {lab:"fl-count", t:"Your turn 4a: how many have paid? (COUNT)"},
             {lab:"fl-counta", t:"Your turn 4b: how many signed up? (COUNTA)"},
-            {h:"Your turn 5 · works on a phone · about 3 minutes"},
+            {h:"Your turn 5"},
             "Someone wrote `=SUM(B2-B6)` to add up five donations, and the total is −5. Fix it. Expected: **145.00**. The broken formula is already in the formula box. The gold cell shows **?** until you tap Check, so tap Check once first to see the wrong total.",
             {lab:"fx-range", t:"Your turn 5: fix a minus that should be a colon"}
           ]
@@ -915,10 +913,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Practice the six functions on a small table in your own app. This task **works on a phone**.",
+        intro:"Practice the six functions on a small table in your own app.",
         tasks:[
           {
-            t:"Summarize a small table with six functions (works on a phone, about 15 minutes)",
+            t:"Summarize a small table with six functions",
             app:{
               all:[
                 "Type the volunteer table from this lesson: `Name` and `Hours` in A1:B1, then Ana 4, Ben 6, Chen (leave blank), Dina 3, Eli `away`, Fern 5 in rows 2 to 7.",
@@ -950,7 +948,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"What a cell can hold",
           body:[
             {lead:"A 7 can be an amount you add up, or part of a house number. The spreadsheet has to decide which."},
-            "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
             "Each cell holds one thing. When you type, the app decides what kind of thing it is. The kind matters, because it decides what calculations work.",
             {
               table:[
@@ -969,7 +966,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           body:[
             "Unless someone changed the alignment by hand, every app lines **text up on the left** of its cell (in left-to-right languages) and **numbers and dates up on the right**. Suppose a column of prices has one value on the left. That value is probably text that only looks like a number, and calculations treat it differently. The part “Numbers stored as text” below shows what goes wrong.",
             "You can make a number into text on purpose: type an apostrophe first, as in `'15`. Excel, Google Sheets and LibreOffice Calc then store the text 15 and don’t show the apostrophe in the cell.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "In your practice sheet, in an empty column, type these four entries in four cells, one under another: `Ana`, `42`, `2026-03-02` and `'15` (with the apostrophe).",
             "Expected: **Ana** and **15** are on the left (text). **42** and the date are on the right (a number and a date). Tap each cell and compare what it shows with the formula bar."
           ]
@@ -988,11 +985,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               warn:"`03/04/2026` means 3 April in most of the world and March 4 in the United States. A spreadsheet reads typed dates using its locale (Lesson 4), so the same keystrokes can become different dates. Typing dates as year-month-day, such as `2026-04-03` (the ISO 8601 style from Unit 2), is unambiguous and recognized as a date by the major apps."
             },
-            {h:"Your turn 2 · works on a phone · about 4 minutes"},
+            {h:"Your turn 2"},
             "The lab has its own list of library loans, with dates in October, not the March dates of the example above. The method is the same. In D2, work out how many days the first loan lasted: returned date minus borrowed date. The lab repeats your formula in the rows below, as Lesson 3 showed. Expected: **21, 1, 28**.",
             {lab:"fl-days", t:"Your turn 2: subtract two dates to get the days between them"},
             "If you also want to count the first day, you would add 1 (`=C2-B2+1` gives 22). This task asks for the gap between the dates, so the lab expects 21.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In your own sheet, type `2026-03-02` in one cell and `2026-03-23` in the cell to its right. In a third cell, subtract the first from the second. Expected: **21**. Then change the second date to `2026-04-02`. Expected: **31**."
           ]
         },
@@ -1011,7 +1008,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               tip:"After pasting data, select the column and glance at the alignment, or at a quick SUM in the status bar at the bottom of the window. A total that’s too small is often a number stored as text."
             },
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "In your own sheet, type `12` in B2, `'15` in B3 (with the apostrophe) and `9` in B4. In B5 type `=SUM(B2:B4)`. Expected: **21**, because SUM skips the text 15.",
             "Now retype B3 as `15`, without the apostrophe. Expected: B5 shows **36**, and the 15 moves to the right of its cell."
           ]
@@ -1025,7 +1022,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             'Use the Formula Lab’s own `"` key. Some phone keyboards change `"` into curly quotes (“ ”), and spreadsheets don’t accept curly quotes in formulas.',
-            {h:"Your turn 5 · works on a phone · about 4 minutes"},
+            {h:"Your turn 5"},
             "In C2, join the first name and the family name with a space between them. The lab copies your formula down to C4. Expected: **Mei Lin, Tomás García, Amara Okafor**.",
             {lab:"fl-join", t:"Your turn 5: join text with &"}
           ]
@@ -1116,10 +1113,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Watch how your app reads what you type, and calculate with dates. Both tasks **work on a phone**.",
+        intro:"Watch how your app reads what you type, and calculate with dates.",
         tasks:[
           {
-            t:"See how the app reads what you type (works on a phone, about 10 minutes)",
+            t:"See how the app reads what you type",
             app:{
               google:[
                 "In an empty column, type `Ana`, `42`, `2026-03-02` and `'15` in four cells, one under another.",
@@ -1146,7 +1143,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             }
           },
           {
-            t:"Count the days of a trip or a loan (works on a phone, about 5 minutes)",
+            t:"Count the days of a trip or a loan",
             app:{
               all:[
                 "Type two real dates from your life as year-month-day, such as the start and end of a trip, in two cells next to each other.",
@@ -1178,7 +1175,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Formats change the look, not the value",
           body:[
             {lead:"Two cells can hold the same number and look completely different."},
-            "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply tasks. Most of it **works on a phone**; one task is easier on a computer.",
             "A [[number-format|number format]] controls how a value is **displayed**: decimal places, a currency symbol, a percent sign, a date style. It does not change the value the cell holds.",
             {
               table:[
@@ -1195,7 +1191,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "The 1.26 row can fool you. Suppose A1 and A2 both hold `1.26`, formatted to show one decimal place. They both display **1.3**. A3 holds `=A1+A2`, also showing one decimal. You might expect 2.6, but A3 shows **2.5**, because the real total is 2.52. Nothing is broken: the display is rounded, the values are not.",
             {key:"The cell shows the format. The formula bar shows the value. Calculations always use the value."},
             "Where the menus are: Excel uses the **Number Format** box on the Home tab ([[kbd:Ctrl]] + [[kbd:1]] opens all the options on a computer). Google Sheets uses **Format → Number** on a computer; in the phone app, tap the **Format** button (the letter A with short lines) and look for the number format. LibreOffice Calc uses **Format → Cells → Numbers**. Numbers uses the **Format** sidebar → **Cell** tab → **Data Format**.",
-            {h:"Your turn 1 · easiest on a computer · about 8 minutes"},
+            {h:"Your turn 1 · easiest on a computer"},
             "In your own sheet, type `1.26` in A1 and in A2, and `=A1+A2` in A3. Set all three cells to show **one** decimal place (the Apply task says where the decimal buttons are). Expected: they show **1.3, 1.3 and 2.5**. Tap each cell: the formula bar shows 1.26, 1.26 and the formula. The value in A3 is 2.52."
           ]
         },
@@ -1216,10 +1212,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: when the display hides a cent",
               mono:true
             },
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "Open the practice sheet (B3 holds 30). Type each formula and tap Check. (a) `=B3/7` (b) `=ROUND(B3/7,2)` (c) `=ROUND(B3/7,0)`. The gold cell shows **4.29**, **4.29** and **4.00**, because this column is set to show two decimal places. The lab’s message shows the real values: **4.285714286**, **4.29** and **4**. The first one only looks rounded; ROUND really changed the other two.",
             {lab:"fl-add", t:"Your turn 2: ROUND on the practice sheet"},
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "Give the average rating rounded to 1 decimal place. A function can go inside another one: `ROUND(AVERAGE(…), 1)`. Expected: **4.2**. If you try ROUNDUP, the lab’s message mentions 4.33. That number comes from one of its hidden test copies, not from the sheet you see.",
             {lab:"fl-round", t:"Your turn 3: round, don’t just hide"}
           ]
@@ -1243,7 +1239,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "**Type an apostrophe first**, as in `'02134`. Excel, Google Sheets and LibreOffice Calc store the entry as text and don’t show the apostrophe in the cell."
               ]
             },
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "In your own sheet, type `02134` in one cell. Expected: **2134**. In the next cell, type `'02134`. Expected: **02134**, on the left of the cell. Then set an empty cell to Text (Plain text) first and type `0412555019`. Expected: the zero stays."
           ]
         },
@@ -1397,9 +1393,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Keep codes safe and watch display rounding in your own app. The first task **works on a phone**. The second is easiest on a computer, where the decimal buttons are easy to find.",
+        intro:"Keep codes safe and watch display rounding in your own app. The second is easiest on a computer, where the decimal buttons are easy to find.",
         tasks:[
-          {t:"Keep a leading zero (works on a phone, about 10 minutes)",
+          {t:"Keep a leading zero",
             app:{
               ms:[
                 "In B1 type `02134` and press [[kbd:Enter]]. The zero disappears.",
@@ -1425,7 +1421,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Watch display rounding (easiest on a computer, about 10 minutes)",
+          {t:"Watch display rounding (easiest on a computer)",
             app:{
               all:[
                 "In two cells type `1.26`. In a third cell type `=` followed by the two cell references joined with `+`, for example `=D1+D2`.",
@@ -1462,7 +1458,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Comparisons give TRUE or FALSE",
           body:[
             {lead:"A spreadsheet can answer yes-or-no questions about your data."},
-            "**Time for this lesson:** about 10 minutes of reading and about 60 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             {h:"The comparison operators"},
             "A [[comparison-operator|comparison]] checks two values and gives one of the two logical values: `TRUE` or `FALSE`. These are the comparison operators, with B2 holding 50:",
             {
@@ -1477,7 +1472,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "Type `>=` as two characters, `>` and then `=`. The order matters: `=>` and `=<` are not operators, so a formula that uses them doesn’t work. Signs such as ≥ don’t work in formulas either. In `=B2=50`, the first `=` starts the formula and the second one compares.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "Open the practice sheet (B2 = 12, B3 = 30, B4 = 18). Type each comparison and tap Check. (a) `=B3>20` (b) `=B4>20` (c) `=B2=12` (d) `=B2<>12`. Expected: **TRUE, FALSE, TRUE, FALSE**. The lab adds a note that the challenge needs a value, not TRUE or FALSE. You can ignore it here.",
             {lab:"fl-add", t:"Your turn 1: comparisons on the practice sheet"}
           ]
@@ -1497,7 +1492,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 'Phone keyboards sometimes type curly quotes (“ ”). Formulas need straight ones ("). The Formula Lab’s `"` key always types a straight quote.'
               ]
             },
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "The passing score is 50. In C2, show **Pass** for a score of 50 or more, and otherwise **Try again**. The lab copies your formula down to C6. Expected: **Pass, Try again, Pass, Pass, Try again**. Priya’s score is exactly 50, so she must get Pass.",
             {lab:"fl-if", t:"Your turn 2: Pass or Try again, and check the boundary"}
           ]
@@ -1510,7 +1505,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: a calculation as the result",
               mono:true
             },
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "Shipping is free for orders of 40 or more; otherwise it costs 5. In C2, show the shipping cost for the order in B2. Expected for the five orders: **5.00, 0.00, 0.00, 5.00, 0.00**. The order of exactly 40 ships free.",
             {lab:"fl-ifcalc", t:"Your turn 3: IF with numbers"}
           ]
@@ -1524,7 +1519,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "The app checks the tests in order and stops at the first TRUE one. So start with the highest band. More than two or three levels become hard to read and check; Lesson 9 shows a lookup table that does the same job more simply.",
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "Open the Pass challenge again and use it as a practice sheet. Type the three-grade formula above in C2 and tap Check. The lab copies it down for the scores 72, 44, 50, 91 and 38. Expected: **B, C, C, A, C**. (The lab says “Not quite yet”, because that challenge wants Pass or Try again.)",
             {lab:"fl-if", t:"Your turn 4: a nested IF on the practice sheet"}
           ]
@@ -1591,9 +1586,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Use IF on a small stock list of your own. This task **works on a phone**.",
+        intro:"Use IF on a small stock list of your own.",
         tasks:[
-          {t:"Flag what to reorder (works on a phone, about 15 minutes)",
+          {t:"Flag what to reorder",
             app:{
               all:[
                 "Type a short list: `Item` in A1 and `In stock` in B1, then five items with the numbers 3, 12, 10, 0 and 25 in B2:B6.",
@@ -1632,7 +1627,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"COUNTIF: count what matches",
           body:[
             {lead:"Often you want a count or a total for just some rows: how many tasks are done, how much was spent on food."},
-            "**Time for this lesson:** about 10 minutes of reading and about 60 minutes of practice. The practice is five Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "`COUNTIF(range, criterion)` has two arguments: **where to look**, and **what to look for**. The thing to look for is called the [[criterion]] (the condition). COUNTIF counts the cells in the range that meet it.",
             "The Okafor family is sharing the costs of a reunion:",
             {
@@ -1648,7 +1642,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "Spaces do matter: an entry “Food ” with a space at the end doesn’t match. Lesson 11 shows how to keep entries consistent."
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             'In B9, count the tasks with the status **Done**. Expected: **3**. Then try `=COUNTIF(B2:B8,"Done ")`, with a space before the closing quote, and read the lab’s message.',
             {lab:"fl-countif", t:"Your turn 1: count the done tasks"}
           ]
@@ -1670,7 +1664,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: how many amounts are over 100?",
               mono:true
             },
-            {h:"Your turn 2 · works on a phone · about 4 minutes"},
+            {h:"Your turn 2"},
             "In B10, count the orders of **100 or more**. One order is exactly 100, and it must be counted. Expected: **4** (the lab shows 4.00, because that column is set to show money).",
             {lab:"fl-countifnum", t:"Your turn 2: COUNTIF with a comparison"}
           ]
@@ -1692,7 +1686,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: SUMIF row by row",
               mono:true
             },
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "In C10, add up the hours worked by **Amara**. Names are in column A and hours in column C. Expected: **11**.",
             {lab:"fl-sumif", t:"Your turn 3: add up one person’s hours with SUMIF"}
           ]
@@ -1707,10 +1701,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             'Don’t put quotes around E2. Quotes mean “this exact text”, so `"E2"` makes SUMIF look for someone whose name is the two characters E2. Nobody has that name, so the answer is 0.',
             'To combine a comparison with a cell, join them with `&` (Lesson 5): `">="&E2`. With 60 in E2, this becomes the criterion `">=60"`. Writing `">=E2"` doesn’t work: inside quotes, E2 is just two letters.',
-            {h:"Your turn 4 · works on a phone · about 4 minutes"},
+            {h:"Your turn 4"},
             "In E3, add up the hours for whoever’s name is in E2. Expected with Amara in E2: **5.5**.",
             {lab:"fl-sumifcell", t:"Your turn 4: SUMIF from a cell"},
-            {h:"Your turn 5 · works on a phone · about 5 minutes · a stretch"},
+            {h:"Your turn 5 · a stretch"},
             "The passing score is in E2. In E3, count the scores at or above it. Expected with 60 in E2: **4**.",
             {lab:"fl-countifcell", t:"Your turn 5: a criterion with an operator and a cell"}
           ]
@@ -1793,9 +1787,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Ask questions of a small table with conditions. This task **works on a phone**.",
+        intro:"Ask questions of a small table with conditions.",
         tasks:[
-          {t:"Count and add with conditions (works on a phone, about 15 minutes)",
+          {t:"Count and add with conditions",
             app:{
               all:[
                 "Type the reunion table: `Date`, `Category`, `Amount` in A1:C1, then the five rows from this lesson (Food 120, Venue 300, Food 80, Transport 45, Food 60).",
@@ -1838,7 +1832,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"What a lookup does",
           body:[
             {lead:"Type a product code, and the sheet finds its price for you."},
-            "**Time for this lesson:** about 10 minutes of reading and about 60 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "A [[lookup]] finds a value in one column. Then it returns the matching value from another column in the same row. It is like finding a name in a phone book and reading across to the number.",
             {
               fig:'<svg viewBox="0 0 340 292"><rect class="d-panel" x="10" y="10" width="320" height="32" rx="6" stroke-width="1.5"/><text x="170" y="31" text-anchor="middle">=XLOOKUP(F2, A2:A5, C2:C5)</text><text class="s" x="170" y="60" text-anchor="middle">F2 (the order form) holds the code to find: B03</text><rect class="d-panel" x="10" y="72" width="24" height="22" stroke-width="1"/><rect class="d-panel" x="34" y="72" width="70" height="22" stroke-width="1"/><rect class="d-panel" x="104" y="72" width="126" height="22" stroke-width="1"/><rect class="d-panel" x="230" y="72" width="100" height="22" stroke-width="1"/><text x="69" y="88" text-anchor="middle">A</text><text x="167" y="88" text-anchor="middle">B</text><text x="280" y="88" text-anchor="middle">C</text><rect class="d-panel" x="10" y="94" width="24" height="130" stroke-width="1"/><text x="22" y="111" text-anchor="middle">1</text><text x="22" y="137" text-anchor="middle">2</text><text x="22" y="163" text-anchor="middle">3</text><text x="22" y="189" text-anchor="middle">4</text><text x="22" y="215" text-anchor="middle">5</text><rect class="d-soft" x="34" y="94" width="296" height="130" stroke-width="1"/><path class="d-soft" d="M34,120 L330,120 M34,146 L330,146 M34,172 L330,172 M34,198 L330,198 M104,94 L104,224 M230,94 L230,224" stroke-width="1"/><rect class="d-lup" x="34" y="120" width="70" height="104" stroke-width="1.5"/><rect class="d-lup" x="34" y="172" width="70" height="26" stroke-width="3"/><rect class="d-sage" x="230" y="172" width="100" height="26" stroke-width="3"/><text x="40" y="111">Code</text><text x="110" y="111">Item</text><text x="236" y="111">Price</text><text x="40" y="137">B01</text><text x="110" y="137">Bread</text><text x="324" y="137" text-anchor="end">3.20</text><text x="40" y="163">B02</text><text x="110" y="163">Croissant</text><text x="324" y="163" text-anchor="end">1.80</text><text x="40" y="189">B03</text><text x="110" y="189">Muffin</text><text x="324" y="189" text-anchor="end">2.50</text><text x="40" y="215">B04</text><text x="110" y="215">Bagel</text><text x="324" y="215" text-anchor="end">1.50</text><rect class="d-lup" x="10" y="238" width="16" height="14" stroke-width="2"/><text x="34" y="250">1. Search A2:A5 for B03: found in row 4</text><rect class="d-sage" x="10" y="262" width="16" height="14" stroke-width="2"/><text x="34" y="274">2. Return C2:C5 from that row: 2.50</text></svg>',
@@ -1852,7 +1845,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "XLOOKUP looks for an **exact match** by default, and it doesn’t care whether capital letters match: `b03` finds B03.",
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             "In E3, find the price of the fruit named in E2. Look in A2:A7 and bring back from B2:B7. Expected with Mango in E2: **1.80**.",
             {lab:"fl-xlookup", t:"Your turn 1: XLOOKUP a price"}
           ]
@@ -1875,7 +1868,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "Microsoft’s help page states that XLOOKUP isn’t available in Excel 2016 and Excel 2019. LibreOffice’s help says the function has been included since version 24.8. When you share a workbook, find out which app and version the other person uses.",
-            {h:"Your turn 2 · works on a phone · about 4 minutes"},
+            {h:"Your turn 2"},
             "In E3, look up the price of the drink in E2. If it isn’t on the menu, show **Not on the menu**. Expected with Cocoa in E2: **Not on the menu**.",
             {lab:"fl-notfound", t:"Your turn 2: when it isn’t there"}
           ]
@@ -1895,7 +1888,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: counting the columns",
               mono:true
             },
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "In E3, use VLOOKUP to find the **room** of the person named in E2. The table is A2:C7, and Room is its third column. Expected with Lucía in E2: **3**. Then try it once without FALSE and read what the lab says.",
             {lab:"fl-vlookup", t:"Your turn 3: VLOOKUP with an exact match (FALSE)"}
           ]
@@ -1909,7 +1902,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "That is exactly what you want for bands, tax brackets and price breaks. With a list of names or codes, it is dangerous: on an unsorted list it can return the wrong row, with no error. So end VLOOKUP with FALSE, **unless** you want bands on purpose. (XLOOKUP can do bands too, with an extra argument; the Codex entry shows how.)",
-            {h:"Your turn 4 · works on a phone · about 8 minutes · a stretch"},
+            {h:"Your turn 4 · a stretch"},
             "Find the band for each score with VLOOKUP and TRUE. The band table is D2:E5, and your formula is copied down to B6, so lock the table with $ (Lesson 3). Expected: **Merit, Not yet, Merit, Distinction, Distinction**.",
             {lab:"fl-bands", t:"Your turn 4 (stretch): approximate match for grade bands"}
           ]
@@ -1993,9 +1986,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Build a small price list and look things up in it. This task **works on a phone**.",
+        intro:"Build a small price list and look things up in it.",
         tasks:[
-          {t:"Look up prices (works on a phone, about 15 minutes)",
+          {t:"Look up prices",
             app:{
               all:[
                 "Type the price list: `Code`, `Item`, `Price` in A1:C1, then B01 Bread 3.20, B02 Croissant 1.80, B03 Muffin 2.50 and B04 Bagel 1.50 below.",
@@ -2034,7 +2027,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"An error value is a clue",
           body:[
             {lead:"When a formula can’t produce an answer, the cell tells you why, in a short code."},
-            "**Time for this lesson:** about 10 minutes of reading and about 55 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             {h:"The error values"},
             "An [[error-value|error value]] is the app’s way of saying “I couldn’t calculate this”. It isn’t a judgment of you; it’s a clue. Each one points to a different cause:",
             {
@@ -2067,7 +2059,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           body:[
             "`#NAME?` means the app met a word it doesn’t know. The usual causes are a misspelled function, such as `=SUMM(B2:B4)`, text without quotes, such as `=IF(B2>=18, Adult, Child)`, or a function that your app or version doesn’t have.",
             "`#VALUE!` means the wrong kind of value: arithmetic on text. `=A2+B2` gives `#VALUE!` when A2 holds the word Seeds. (SUM behaves differently: it skips text.)",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "The lab puts the broken formula in the formula box for you. The gold cell shows **?** until you tap Check; tap Check once to see the error. This formula gives `#NAME?`. Fix it so C2 shows **Adult** for ages 18 and over, and otherwise **Child**. Expected: **Adult, Child, Adult, Child**. Hana is exactly 18, so she is an Adult.",
             {lab:"fx-name", t:"Your turn 1: fix #NAME?"}
           ]
@@ -2081,7 +2073,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"Worked example: test the divisor first",
               mono:true
             },
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "Some events have 0 people so far. Tap Check once to see the `#DIV/0!` (the gold cell shows **?** until you do). Change the formula so it shows **0** when there are no people. The lab copies it down to D5. Expected: **15.00, 0.00, 5.00, 0.00**.",
             {lab:"fx-div0", t:"Your turn 2: fix #DIV/0!"}
           ]
@@ -2089,7 +2081,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"#REF!",
           body:[
             "`#REF!` means a reference points at something that doesn’t exist. You deleted a row, a column or a sheet that the formula used. Or, in Excel and Google Sheets, VLOOKUP asks for a column beyond the table (LibreOffice Calc shows `Err:502` for that). Undo, or rewrite the reference.",
-            {h:"Your turn 3 · works on a phone · about 3 minutes"},
+            {h:"Your turn 3"},
             "This VLOOKUP gives `#REF!`. Tap Check once to see it (the gold cell shows **?** until you do). Fix it so E3 shows the price of the drink in E2. Expected with Juice in E2: **3.20**.",
             {lab:"fx-col", t:"Your turn 3: fix #REF! in a VLOOKUP"}
           ]
@@ -2098,7 +2090,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           body:[
             "`#N/A` means a lookup found nothing. Often the value **is** there, but it doesn’t match exactly: a typo, a code stored as text in one place and as a number in another, or an invisible space at the start or end.",
             "The `TRIM` function removes spaces at the start and the end of a text, and turns runs of spaces in the middle into one. `=TRIM(E2)` gives a cleaned copy of E2. It also works inside another formula: `=XLOOKUP(TRIM(E2), A2:A5, B2:B5)` cleans the value before looking it up.",
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "E2 was pasted from an email and has spaces around the word that you can’t see. Tap Check once to see the `#N/A` (the gold cell shows **?** until you do). Fix the lookup so it ignores them. Expected with Coffee in E2: **2.80**.",
             {lab:"fx-trim", t:"Your turn 4: fix #N/A caused by hidden spaces"}
           ]
@@ -2178,9 +2170,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Make each error value appear on purpose, so you recognize it later. This task **works on a phone**.",
+        intro:"Make each error value appear on purpose, so you recognize it later.",
         tasks:[
-          {t:"Meet the error values (works on a phone, about 15 minutes)",
+          {t:"Meet the error values",
             app:{
               all:[
                 'Make each error on purpose in empty cells: `=5/0` (#DIV/0!), `=SUMM(1,2)` (#NAME?), `="abc"+1` (#VALUE!). Also make a VLOOKUP that asks for column 4 of a 3-column table. It shows #REF! in Excel and Google Sheets. LibreOffice Calc shows Err:502, an invalid argument.',
@@ -2213,7 +2205,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               lead:"Many spreadsheets are made to look nice when printed. The same choices that make them pretty often make them impossible to sort, filter or count."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Most of it **works on a phone**. The optional pivot-table task takes about 15 minutes more and is easier on a computer.",
             "Look at this harvest record from a community garden. It’s easy for a person to read, but hard for a spreadsheet to work with:",
             {
               ex:"HARVEST 2026 (merged A1:C1)\n        June        July\nPlot 1  2kg tomato  3kg beans\nPlot 2  1.5kg\nTOTAL   3.5kg       3kg\nPlot 3  4kg beans   n/a\n\nPlot 2’s June cell has a yellow fill,\nwhich means “sold”.",
@@ -2250,10 +2241,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 ["“n/a”, “-”, “?”, 0 used interchangeably", "Decide on one rule: leave unknown values blank, and use 0 only for a real zero."]
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In your own app, type the tidy harvest table above: the headers `Plot`, `Month`, `Crop` and `Kg` in A1:D1, and the four rows below. Then type two formulas in empty cells:",
             {list:['`=SUMIF(C2:C5, "Beans", D2:D5)`. Expected: **7** (3 + 4).', '`=SUMIF(B2:B5, "June", D2:D5)`. Expected: **7.5** (2 + 1.5 + 4).']},
-            {h:"Your turn 2 · works anywhere · about 5 minutes"},
+            {h:"Your turn 2"},
             "A wide table has one row per plot and one column per month. Plot 1: June 2, July 3. Plot 2: June 1.5, July 2.5. Write it as a tidy table with the columns Plot, Month and Kg, on paper or in your app. How many data rows does it have? The answer is at the start of the next part, after two Try questions."
           ]
         },
@@ -2263,7 +2254,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "A tidy table has **one [[header-row|header row]]** with a short, unique name for each column. Above the data there is nothing else, except perhaps a title that is separated by a blank row.",
             "**Consistent entries** matter more than people expect. To COUNTIF, lookups and pivot tables, “Food”, “Food ” (with a space at the end) and “Foods” are three different things. A filter list may even show “Food” and “Food ” as one item, which hides the problem. Capital letters are different: COUNTIF and lookups ignore them, but a tidy table still uses one spelling.",
             "Stray spaces are invisible, so they are easy to miss. Lesson 10’s `TRIM` function removes them: `=TRIM(A2)` gives a cleaned copy of A2. The rules from Lessons 5 and 6 apply too: dates should be real dates, numbers real numbers, and codes stored as text.",
-            {h:"Your turn 3 · works on a phone · about 4 minutes"},
+            {h:"Your turn 3"},
             'Open the COUNTIF challenge as a practice sheet. Type each formula and tap Check: (a) `=COUNTIF(B2:B8,"Done")` (b) `=COUNTIF(B2:B8,"done")` (c) `=COUNTIF(B2:B8,"Done ")`, with a space before the closing quote. Expected: **3, 3 and 0**. Capital letters don’t matter; the space does.',
             {lab:"fl-countif", t:"Your turn 3: capitals and spaces in COUNTIF"}
           ]
@@ -2368,9 +2359,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Tidy a real messy list, then try a pivot table if you have a computer. The first task **works on a phone**.",
+        intro:"Tidy a real messy list, then try a pivot table if you have a computer.",
         tasks:[
-          {t:"Tidy a messy list (works on a phone, about 20 minutes)",
+          {t:"Tidy a messy list",
             app:{
               all:[
                 "Here is a messy club list, as someone might type it. A merged title, CLUB MEMBERS 2026, is above four rows: `Ana Souza | 2026-01-14 | 45 | Yes`, `Ben Ito | 14 Jan | 45 | yes ` (with a space at the end), `Chen Wu | 2026-02-03 | 45 EUR | Yes` and `Dina Haddad | 2026-02-10 | 45 | No`.",
@@ -2381,7 +2372,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             write:"Which messy habits did the original list have? What did you change, and why?"
           },
-          {t:"Make a pivot table (easiest on a computer, about 15 minutes)",
+          {t:"Make a pivot table (easiest on a computer)",
             app:{
               google:[
                 "Type the tidy harvest table from this lesson (Plot, Month, Crop, Kg, with four rows) and select it, including the header row.",
@@ -2436,7 +2427,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       learn:[
         {h:"Sorting without scrambling rows",
           body:[
-            "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, but the menus are easier to find on a computer.",
             "To [[sort]] is to reorder rows by the values in one or more columns: A to Z, smallest to largest, oldest to newest. The rule that keeps you safe: **a whole row moves together**.",
             {
               fig:'<svg viewBox="0 0 340 330"><defs><marker id="m94" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="20" text-anchor="middle">Before</text><rect class="d-panel" x="95" y="30" width="150" height="24" stroke-width="1"/><text x="103" y="47">Name</text><text x="237" y="47" text-anchor="end">Hours</text><rect class="d-soft" x="95" y="54" width="150" height="72" stroke-width="1"/><path class="d-soft" d="M95,78 L245,78 M95,102 L245,102 M185,30 L185,126" stroke-width="1"/><text x="103" y="71">Ana</text><text x="237" y="71" text-anchor="end">4</text><text x="103" y="95">Ben</text><text x="237" y="95" text-anchor="end">6</text><text x="103" y="119">Chen</text><text x="237" y="119" text-anchor="end">3</text><path class="d-ink" d="M140,132 L90,156" stroke-width="2" marker-end="url(#m94)"/><path class="d-ink" d="M200,132 L250,156" stroke-width="2" marker-end="url(#m94)"/><text x="85" y="176" text-anchor="middle">Only the Hours</text><text x="85" y="193" text-anchor="middle">column sorted</text><text x="255" y="176" text-anchor="middle">Whole rows</text><text x="255" y="193" text-anchor="middle">sorted together</text><rect class="d-panel" x="10" y="204" width="150" height="24" stroke-width="1"/><text x="18" y="221">Name</text><text x="152" y="221" text-anchor="end">Hours</text><rect class="d-rose" x="10" y="228" width="150" height="72" stroke-width="1.5"/><path class="d-rose" d="M10,252 L160,252 M10,276 L160,276 M100,204 L100,300" stroke-width="1"/><text x="18" y="245">Ana</text><text x="152" y="245" text-anchor="end">3</text><text x="18" y="269">Ben</text><text x="152" y="269" text-anchor="end">4</text><text x="18" y="293">Chen</text><text x="152" y="293" text-anchor="end">6</text><rect class="d-panel" x="180" y="204" width="150" height="24" stroke-width="1"/><text x="188" y="221">Name</text><text x="322" y="221" text-anchor="end">Hours</text><rect class="d-sage" x="180" y="228" width="150" height="72" stroke-width="1.5"/><path class="d-sage" d="M180,252 L330,252 M180,276 L330,276 M270,204 L270,300" stroke-width="1"/><text x="188" y="245">Chen</text><text x="322" y="245" text-anchor="end">3</text><text x="188" y="269">Ana</text><text x="322" y="269" text-anchor="end">4</text><text x="188" y="293">Ben</text><text x="322" y="293" text-anchor="end">6</text><text class="s" x="85" y="320" text-anchor="middle">names no longer match</text><text class="s" x="255" y="320" text-anchor="middle">every row still true</text></svg>',
@@ -2458,7 +2448,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               tip:"Before a big sort, add a column called ID with 1, 2, 3 … down the rows (type 1 and 2, then fill down). Sorting by ID puts the original order back. And if a sort goes wrong, Undo immediately, or restore an earlier version ({{version-history}} in Unit 2)."
             },
             "**On a phone:** freeze the header row first (see “Freeze the header” below). Then, in the Google Sheets app, tap a column’s letter and choose **Sort A–Z** or **Sort Z–A**. For numbers, A–Z means smallest first and Z–A means largest first. This sorts whole rows of the sheet and keeps frozen rows at the top. Menu names vary between versions, so check two rows afterwards.",
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "In a new sheet, type this table: `ID`, `Name`, `Category`, `Amount` in A1:D1, then 1 Ana Food 40, 2 Ben Bus 15, 3 Chen Food 70, 4 Dina Bus 25, 5 Eli Rent 55, 6 Fern Bus 10. Sort the whole table by Amount, largest first. On a phone, tap the letter D and choose **Sort Z–A**.",
             "Expected order of names: **Chen, Eli, Ana, Dina, Ben, Fern**. Check that Chen still has 70 and Food. Then sort by ID, smallest first: the original order comes back."
           ]
@@ -2476,7 +2466,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             "A hidden row is still part of the data. `SUM` and most other functions still include rows that a filter hides. For a total of the visible rows only, Excel and Google Sheets have `SUBTOTAL`: `=SUBTOTAL(109, D2:D7)` adds only the rows you can see (the code 109 means “sum, leaving out hidden rows”). SUMIF gives a condition’s total whether or not a filter is on.",
             {warn:"In a shared sheet, an ordinary filter changes the view for everyone. This is why Google Sheets offers filter views."},
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             'In the same sheet, leave row 8 empty. In D9 type `=SUM(D2:D7)`, in D10 `=SUBTOTAL(109, D2:D7)` and in D11 `=SUMIF(C2:C7, "Food", D2:D7)`. Without a filter, expected: **215, 215, 110**.',
             "Now select **A1:D7** (the header and the six rows, not the formulas below them) and create a filter. On a computer, use **Data → Create a filter**. In the Google Sheets phone app, tap **⋮** and then **Create a filter**. Tap the filter button in C1 and leave only Food checked. If you filter the whole column instead, the filter can hide rows 9 to 11 too, because their Category cell is empty.",
             "With the filter on, expected: SUM still shows **215**, SUBTOTAL shows **110** and SUMIF shows **110**. Clear the filter. (In LibreOffice Calc, use `=SUBTOTAL(9, D2:D7)`, which also leaves out filtered rows.)"
@@ -2508,7 +2498,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "Validation guards new typing. It doesn’t fix data that was already there. In some apps, pasting over a cell can bring in values that break the rule. So it’s a seatbelt, not a guarantee.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the Category column of your table (C2:C7), add a dropdown list with the items `Food`, `Bus`, `Rent` and `Other`. Then type `Fod` into one of those cells. Expected: the app refuses it or shows a warning, depending on the app and its settings. Choose Food from the list instead."
           ]
         },
@@ -2598,10 +2588,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Sort, filter, freeze and add a dropdown to a small table of your own (a reading log, household expenses, a team list). All three tasks **work on a phone**, though the menus are easier to find on a computer. Phone menus differ between app versions; look for the same words.",
+        intro:"Sort, filter, freeze and add a dropdown to a small table of your own (a reading log, household expenses, a team list). The menus are easier to find on a computer. Phone menus differ between app versions; look for the same words.",
         tasks:[
           {
-            t:"Sort safely, then restore the order (works on a phone, about 15 minutes)",
+            t:"Sort safely, then restore the order",
             app:{
               ms:[
                 "Type a small table with a header row and 6–10 records, using one value per cell (for example Name, Date, Category, Amount).",
@@ -2631,7 +2621,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Filter and freeze (works on a phone, about 10 minutes)",
+          {t:"Filter and freeze",
             app:{
               ms:[
                 "Click in the table and choose **Data → Filter**. Use the arrow on the Category header to show one category, then **Clear Filter**.",
@@ -2654,7 +2644,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Add a dropdown list (works on a phone, about 10 minutes)",
+          {t:"Add a dropdown list",
             app:{
               ms:[
                 "Select the Category cells below the header.",
@@ -2712,7 +2702,6 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Start with the question",
           body:[
             {lead:"A chart is an answer to a question. Pick the question first, and the chart type usually picks itself."},
-            "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, though charts are easier to adjust on a computer.",
             {h:"Which chart for which question"},
             "A [[chart]] turns numbers into shapes we can compare at a glance: lengths, heights, positions, angles. Different shapes suit different questions:",
             {
@@ -2753,7 +2742,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "**Numbers:** the **Chart** button in the toolbar."
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "In a new sheet, type `Cake` and `Sold` in A1:B1, then Lemon 52, Chocolate 48, Carrot 30, Apple 41 and Cheese 25. Select A1:B6 and insert a column chart.",
             "Expected: five columns, with Lemon the tallest and Cheese the shortest. Find the lowest number on the value axis (the axis with the numbers). For these values it should be **0**. If it isn’t, the next part explains why that matters."
           ]
@@ -2775,7 +2764,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             {key:"Before sharing a chart, read its axis: where does it start, and is the scale even?"},
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "Use the practice sheet as a calculator to measure the trick in the figure. Type each formula and tap Check. (a) `=(52-45)/(48-45)`: how many times taller bar A **looks** with the axis starting at 45. (b) `=52/48`: how many times bigger A really is. Expected in the lab’s message: **2.333333333** and **1.083333333** (the gold cell rounds them to 2.33 and 1.08). A looks more than twice as big; it is about 8% bigger.",
             {lab:"fl-add", t:"Your turn 2: measure a truncated axis on the practice sheet"}
           ]
@@ -2798,7 +2787,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Change over time: a line chart",
           body:[
             "For “how did this change over time?”, use a line chart. Time runs from left to right, and the line joins the values in order.",
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "Kenji wants to see whether his electricity use rises through the year. Type `Month` and `kWh` in A1:B1, then Jan 310, Feb 290, Mar 260, Apr 230, May 220 and Jun 240. Select the table and insert a line chart. Give it the title “Electricity use by month, 2026 (kWh)”.",
             "Expected: the line falls from January to May and rises again in June. Now read the lowest number on the value axis. Some apps start it above zero for values like these, such as at 200; others start at 0. For a line chart that is acceptable, as long as the axis labels show it clearly. (kWh, kilowatt-hours, is the unit on an electricity bill.)"
           ]
@@ -2883,10 +2872,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Make an honest column chart and a line chart from small tables. Both tasks **work on a phone**; checking and changing the axis is easier on a computer.",
+        intro:"Make an honest column chart and a line chart from small tables. Checking and changing the axis is easier on a computer.",
         tasks:[
           {
-            t:"Make a column chart and check its axis (works on a phone; easier on a computer, about 15 minutes)",
+            t:"Make a column chart and check its axis",
             app:{
               ms:[
                 "Type a small table: five categories in A2:A6 (for example cake types) and values in B2:B6, with headers in row 1.",
@@ -2916,7 +2905,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Make a line chart over time (works on a phone, about 10 minutes)",
+          {t:"Make a line chart over time",
             app:{
               all:[
                 "Type six months of something you track (steps, spending, minutes of practice), or use Kenji’s electricity table from this lesson.",
@@ -2949,7 +2938,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"CSV: the plain-text table",
           body:[
             {lead:"The simplest way to move a table from one app to another is a plain text file."},
-            "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply tasks. Two tasks **need a computer**, because they open files in a text editor; the others work on a phone.",
+            "Two tasks **need a computer**, because they open files in a text editor.",
             "When data moves between apps, websites and people, it very often travels as a [[csv|CSV]] file: comma-separated values. A CSV is a plain text file in which each line is one row and commas separate the cells:",
             {
               ex:'Name,Town,Amount\n"Okafor, Ada",Lagos,25.00\nKenji Sato,Osaka,40.50\nLin Mei,Taipei,12',
@@ -2957,7 +2946,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               mono:true
             },
             "Notice the quotes around “Okafor, Ada”: because the value contains a comma, it’s wrapped in double quotes so the comma isn’t read as a new column. Spreadsheet apps add these quotes for you when they save.",
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             'Build CSV rows yourself. In the “Join text” challenge, type `=A2&","&B2` and tap Check. The lab copies it down. Expected: **Mei,Lin**, **Tomás,García** and **Amara,Okafor**. Each result is exactly what one line of a CSV file looks like. (The lab says “Not quite yet”, because that challenge wants a space.)',
             {lab:"fl-join", t:"Your turn 1: build CSV rows with &"}
           ]
@@ -2976,7 +2965,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             "Excel’s help says each CSV format “saves only the active sheet”, and Excel for the web’s command is **Download this sheet as CSV**. Google Sheets downloads the current sheet. LibreOffice Calc saves the active sheet. Numbers asks whether to make one file per table or combine the tables.",
             {key:"Save your working copy in the app’s own format (.xlsx, .ods, .numbers or a Google Sheet). Export a CSV as a copy, for sharing."},
-            {h:"Your turn 2 · needs a computer · about 10 minutes"},
+            {h:"Your turn 2 · needs a computer"},
             "Open your practice sheet in a browser or desktop app and make sure one cell holds a formula, such as `=B2+B3+B4`. Download or save the sheet as CSV (Apply task 1 gives the steps for each app). Open the CSV in a text editor, such as Notepad on Windows 11.",
             "Expected: one line per row, commas between the values, and **60** where the formula was, not `=B2+B3+B4`. Any bold or colors are gone."
           ]
@@ -3010,7 +2999,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               warn:"Never “fix” a CSV by opening and saving it repeatedly in a spreadsheet app. Each round trip can apply the same guesses again. Keep the original file untouched, and work on a copy."
             },
-            {h:"Your turn 3 · needs a computer · about 10 minutes"},
+            {h:"Your turn 3 · needs a computer"},
             "Make a tiny CSV file with two lines, `Name,PostalCode` and `Ana,02134`, and import it with the PostalCode column set to Text (Apply task 2 gives the steps). Expected: the cell shows **02134**, with its zero."
           ]
         },
@@ -3029,7 +3018,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               warn:"Before you share, look for personal data: phone numbers, addresses, birthdays. Make a copy without the columns the other person doesn’t need. Hiding a column isn’t enough: anyone who can edit, or download a copy, can unhide it."
             },
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "Open your practice sheet and tap or click **Share**. Find who can open the link now. Expected for a new file: only you (in Google Sheets, General access is **Restricted**). Don’t share it yet unless you want to; just find where you would choose Viewer, Commenter or Editor."
           ]
         },
@@ -3146,9 +3135,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ],
       apply:{
-        intro:"Send data on a round trip through CSV and see exactly what survives, then check how to share a live sheet. The CSV tasks **need a computer**; the sharing task **works on a phone**.",
+        intro:"Send data on a round trip through CSV and see exactly what survives, then check how to share a live sheet. The CSV tasks **need a computer**.",
         tasks:[
-          {t:"Export a CSV and look inside it (needs a computer, about 15 minutes)",
+          {t:"Export a CSV and look inside it (needs a computer)",
             app:{
               ms:[
                 "Add a second sheet and a formula such as `=SUM(B2:B6)` in B7, and make the header bold.",
@@ -3174,7 +3163,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             }
           },
-          {t:"Import a CSV and keep its zeros (needs a computer, about 15 minutes)",
+          {t:"Import a CSV and keep its zeros (needs a computer)",
             app:{
               ms:[
                 "In a text editor, make a file with two lines: `Name,PostalCode` and `Ana,02134`. In Notepad on Windows 11, choose **File → Save as**, type the name `test.csv` and set **Save as type** to **All files**, so it isn’t saved as .txt.",
@@ -3196,7 +3185,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             appNote:"Numbers opens CSV files directly but doesn’t offer per-column import types like the other apps. Open test.csv in Numbers and see whether the zero survived, then try the same import in Google Sheets or LibreOffice Calc for comparison.",
             write:"What changed between your workbook and the CSV? Did the zero survive each way of opening?"
           },
-          {t:"Check how a sheet is shared (works on a phone, about 10 minutes)",
+          {t:"Check how a sheet is shared",
             app:{
               google:[
                 "Open your practice sheet and tap or click **Share** (on a phone, it may be in the **⋮** menu as **Share & export**).",

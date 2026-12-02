@@ -11,7 +11,7 @@ ICA.addUnit({
     libre: "LibreOffice Calc",
     apple: "Numbers"
   },
-  blurb: "Learn how a sample can tell you about a whole population, and how sure it lets you be. Simulate sampling distributions in R, build confidence intervals, find p-values by shuffling and with t-tests, test tables with chi-square, fit a regression line, and see how tests go wrong. Eleven lessons; everything works on a phone, in the Formula Lab and the Data Lab.",
+  blurb: "Learn how a sample can tell you about a whole population, and how sure it lets you be. Simulate sampling distributions in R, build confidence intervals, find p-values by shuffling and with t-tests, test tables with chi-square, fit a regression line, and see how tests go wrong. Eleven lessons, in the Formula Lab and the Data Lab.",
   goals: [
     "Simulate a sampling distribution, calculate a standard error, and state the central limit theorem with its conditions",
     "Build and interpret confidence intervals for a mean and a proportion",
@@ -70,7 +70,6 @@ ICA.addUnit({
             {
               lead: "Every sample is one draw from a huge number of possible samples, and each would give a slightly different answer."
             },
-            "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. Everything **works on a phone**: the Data Lab’s R scratchpad, the Formula Lab and a calculator.",
             "Suppose a city wants the average commute time of its workers. Asking everyone is impossible, so it asks a [[random-sample|random sample]] of 400. The true average for all workers is a [[population-parameter|parameter]]: a fixed number that nobody knows. The sample’s average is a [[sample-statistic|statistic]]: a number calculated from the data. We use the statistic as an **estimate** of the parameter, our best guess at it.",
             "If the city drew a second random sample of 400, its average would differ a little, because different people were picked. This chance wobble is **sampling variability**. It isn’t a mistake. It happens whenever chance chooses who is measured.",
             "Statisticians write the population mean as μ (the Greek letter “mu”) and the population SD as σ (“sigma”), as in Unit 6. The mean of a sample is written x̄ (“x-bar”).",
@@ -136,13 +135,13 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "Open the R scratchpad with the link below. Delete the first line (`# Type R here…`), type the five lines and press **▶ Run**. The histogram appears below the Output. To come back, tap **‹ Back to the lesson** at the top.",
             "The first time you press **▶ Run**, the page loads R into your phone (about 45 MB). Use Wi-Fi if you can, and allow a minute or two. Later runs are quick.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "[1] 3.5138\n[1] 0.5467252\n(and a histogram: a bell centered near 3.5)",
@@ -153,7 +152,7 @@ ICA.addUnit({
             "These five lines are also the answer to the Data Lab challenge “Simulate a sampling distribution”, which Unit 6, Lesson 13 offered as a preview. If you didn’t solve it then, you can do it now; it checks your code when you press **Check**.",
             {
               lab: "dl-r-sim",
-              t: "Optional challenge: Simulate a sampling distribution (works on a phone)"
+              t: "Optional challenge: Simulate a sampling distribution"
             }
           ]
         },
@@ -175,7 +174,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 2 · works on a phone · about 8 minutes"
+              h: "Your turn 2"
             },
             "In the R scratchpad, find `1:6, 10,` in the second line and change the `10` to `40` (40 rolls per sample). Leave `1000` as it is. Press **▶ Run** again.",
             {
@@ -189,7 +188,7 @@ ICA.addUnit({
               t: "Your turn 2: the square-root rule (Formula Lab practice sheet)"
             },
             {
-              h: "Your turn 3 · works on a phone · about 5 minutes"
+              h: "Your turn 3"
             },
             "Use the practice sheet (or a calculator) to find the standard error of the mean for a fair die (σ = 1.708) with:",
             {
@@ -233,7 +232,7 @@ ICA.addUnit({
             "Answer a) matches the middle panel of the dice figure (SD 1.21). Answer b) is a third of 0.54, because 90 rolls is nine times 10 and √9 = 3.",
             "The figure and your histogram showed that averages of 10 rolls form a bell. Unit 5 showed that about 95% of a normal curve lies within 2 SDs of its center. So about 95% of sample means should fall **within 2 standard errors** of the population mean. For averages of 10 rolls, that is 3.5 ± 2 × 0.54: from 2.42 to 4.58.",
             {
-              h: "Your turn 4 · works on a phone · about 5 minutes"
+              h: "Your turn 4"
             },
             "In the R scratchpad, change `1:6, 40,` back to `1:6, 10,`. Then add this line at the end and press **▶ Run**:",
             {
@@ -412,10 +411,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Watch a sampling distribution appear in two ways. Both tasks **work on a phone**.",
+        intro: "Watch a sampling distribution appear in two ways.",
         tasks: [
           {
-            t: "Means of 5 dice in the Formula Lab (works on a phone, about 20 minutes)",
+            t: "Means of 5 dice in the Formula Lab",
             how: [
               "In Unit 6, Lesson 13 you rolled real dice 20 times by hand. Here the sheet rolls 150 dice for you. Open the Formula Lab practice sheet. If it has old work, tap **Clear the sheet** twice.",
               "In A1, B1, C1, D1 and E1 type `=RANDBETWEEN(1,6)`, tapping **Enter** after each one. Each cell is one roll of a die.",
@@ -427,7 +426,7 @@ ICA.addUnit({
             write: "Average of my 30 means… SD of my means… What changed each time the dice rolled again…"
           },
           {
-            t: "Two new sample sizes in R (works on a phone, about 10 minutes)",
+            t: "Two new sample sizes in R",
             how: [
               "You already ran the dice simulation with 10 and 40 rolls per sample. Now try a small and a large one. In the R scratchpad, change `1:6, 10,` in the second line to `1:6, 5,` and press **▶ Run**. Then change it to `1:6, 160,` and run again.",
               "Write down `sd(means)` each time. Work out 1.708 ÷ √n for each one: 1.708 ÷ √5 = 0.76 and 1.708 ÷ √160 = 0.135. Your two SDs should be close to these.",
@@ -477,7 +476,6 @@ ICA.addUnit({
             {
               lead: "Dice are symmetric, which makes things easy. Most real data aren’t."
             },
-            "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. Everything **works on a phone**.",
             "Waiting times are a classic [[skewness|skewed]] case: most waits are short, a few are very long. This invented help desk has waiting times with a mean of 4 minutes and an SD of 4 minutes. Again, the figure shows 10,000 simulated samples per panel:",
             {
               fig: "<svg viewBox=\"0 0 340 416\"><text x=\"8\" y=\"22\">One waiting time</text><text class=\"s\" x=\"332\" y=\"22\" text-anchor=\"end\">SD 3.96</text><rect class=\"d-sage\" x=\"30\" y=\"36\" width=\"9.1\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"39.1\" y=\"49.1\" width=\"9.1\" height=\"64.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"48.1\" y=\"57.7\" width=\"9.1\" height=\"56.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"57.2\" y=\"60\" width=\"9.1\" height=\"54\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"68.1\" width=\"9.1\" height=\"45.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"72.5\" width=\"9.1\" height=\"41.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"78.1\" width=\"9.1\" height=\"35.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"83.1\" width=\"9.1\" height=\"30.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"85.1\" width=\"9.1\" height=\"28.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"90.9\" width=\"9.1\" height=\"23.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"92\" width=\"9.1\" height=\"22\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"94.2\" width=\"9.1\" height=\"19.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"96.5\" width=\"9.1\" height=\"17.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"100.3\" width=\"9.1\" height=\"13.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"99.6\" width=\"9.1\" height=\"14.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"103.9\" width=\"9.1\" height=\"10.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"175\" y=\"102.3\" width=\"9.1\" height=\"11.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"184.1\" y=\"105.1\" width=\"9.1\" height=\"8.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"193.1\" y=\"105\" width=\"9.1\" height=\"9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"202.2\" y=\"106\" width=\"9.1\" height=\"8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"211.2\" y=\"107.7\" width=\"9.1\" height=\"6.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"220.3\" y=\"107.5\" width=\"9.1\" height=\"6.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"229.4\" y=\"109.5\" width=\"9.1\" height=\"4.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"238.4\" y=\"109.8\" width=\"9.1\" height=\"4.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"247.5\" y=\"110.7\" width=\"9.1\" height=\"3.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"256.6\" y=\"110.3\" width=\"9.1\" height=\"3.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"265.6\" y=\"110.6\" width=\"9.1\" height=\"3.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"274.7\" y=\"111.2\" width=\"9.1\" height=\"2.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"283.8\" y=\"111.7\" width=\"9.1\" height=\"2.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"292.8\" y=\"112.1\" width=\"9.1\" height=\"1.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"301.9\" y=\"112.5\" width=\"9.1\" height=\"1.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"310.9\" y=\"112.4\" width=\"9.1\" height=\"1.6\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 114 L320 114\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 114 L30 118\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"131\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 114 L102.5 118\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"131\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 114 L175 118\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"131\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 114 L247.5 118\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"131\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 114 L320 118\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"131\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 30 L102.5 114\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"150\">Mean of 5 waits</text><text class=\"s\" x=\"332\" y=\"150\" text-anchor=\"end\">SD 1.78</text><rect class=\"d-sage\" x=\"30\" y=\"241.7\" width=\"9.1\" height=\"0.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"39.1\" y=\"235.9\" width=\"9.1\" height=\"6.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"48.1\" y=\"219.3\" width=\"9.1\" height=\"22.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"57.2\" y=\"195.3\" width=\"9.1\" height=\"46.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"182\" width=\"9.1\" height=\"60\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"169.2\" width=\"9.1\" height=\"72.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"164\" width=\"9.1\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"172.1\" width=\"9.1\" height=\"69.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"176.8\" width=\"9.1\" height=\"65.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"187.4\" width=\"9.1\" height=\"54.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"200.1\" width=\"9.1\" height=\"41.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"209.1\" width=\"9.1\" height=\"32.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"216.9\" width=\"9.1\" height=\"25.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"223.9\" width=\"9.1\" height=\"18.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"229.1\" width=\"9.1\" height=\"12.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"234.2\" width=\"9.1\" height=\"7.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"175\" y=\"236.8\" width=\"9.1\" height=\"5.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"184.1\" y=\"238.7\" width=\"9.1\" height=\"3.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"193.1\" y=\"239\" width=\"9.1\" height=\"3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"202.2\" y=\"240\" width=\"9.1\" height=\"2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"211.2\" y=\"241.1\" width=\"9.1\" height=\"0.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"220.3\" y=\"241.4\" width=\"9.1\" height=\"0.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"229.4\" y=\"241.5\" width=\"9.1\" height=\"0.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"238.4\" y=\"241.7\" width=\"9.1\" height=\"0.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"247.5\" y=\"241.8\" width=\"9.1\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"256.6\" y=\"241.8\" width=\"9.1\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"274.7\" y=\"241.9\" width=\"9.1\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"310.9\" y=\"241.9\" width=\"9.1\" height=\"0.1\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 242 L320 242\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 242 L30 246\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"259\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 242 L102.5 246\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"259\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 242 L175 246\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"259\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 242 L247.5 246\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"259\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 242 L320 246\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"259\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 158 L102.5 242\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"278\">Mean of 30 waits</text><text class=\"s\" x=\"332\" y=\"278\" text-anchor=\"end\">SD 0.73</text><rect class=\"d-sage\" x=\"57.2\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"368.9\" width=\"4.5\" height=\"1.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"70.8\" y=\"366\" width=\"4.5\" height=\"4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"358.7\" width=\"4.5\" height=\"11.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"79.8\" y=\"343.7\" width=\"4.5\" height=\"26.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"330.9\" width=\"4.5\" height=\"39.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"88.9\" y=\"311.9\" width=\"4.5\" height=\"58.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"299\" width=\"4.5\" height=\"71\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"98\" y=\"292\" width=\"4.5\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"300.4\" width=\"4.5\" height=\"69.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"107\" y=\"314.7\" width=\"4.5\" height=\"55.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"323.7\" width=\"4.5\" height=\"46.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"116.1\" y=\"337.2\" width=\"4.5\" height=\"32.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"350.1\" width=\"4.5\" height=\"19.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"125.2\" y=\"355.6\" width=\"4.5\" height=\"14.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"362.7\" width=\"4.5\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"134.2\" y=\"365.8\" width=\"4.5\" height=\"4.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"368.4\" width=\"4.5\" height=\"1.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"143.3\" y=\"368.9\" width=\"4.5\" height=\"1.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"369.5\" width=\"4.5\" height=\"0.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"152.3\" y=\"369.8\" width=\"4.5\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"170.5\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 370 L320 370\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 370 L30 374\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"387\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 370 L102.5 374\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"387\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 370 L175 374\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"387\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 370 L247.5 374\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"387\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 370 L320 374\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"387\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 286 L102.5 370\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text class=\"s\" x=\"175\" y=\"408\" text-anchor=\"middle\">minutes (dashed line: true mean, 4)</text></svg>",
@@ -498,12 +496,12 @@ ICA.addUnit({
               label: "1,000 averages of 5 waits"
             },
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "In the R scratchpad, delete what is there, type the five lines and press **▶ Run**. Look at the histogram: is it a symmetric bell? Then change `5` to `30` in the second line and run again.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "5 waits:   [1] 4.070749\n           [1] 1.754954\n30 waits:  [1] 4.020793\n           [1] 0.7452014",
@@ -551,7 +549,7 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 2 · works on a phone · about 8 minutes"
+              h: "Your turn 2"
             },
             "In the Formula Lab practice sheet (or with a calculator), work out each standard error and check the success–failure condition:",
             {
@@ -634,7 +632,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 3 · works on a phone · about 5 minutes"
+              h: "Your turn 3"
             },
             "See the first misreading for yourself. In the R scratchpad, delete everything and run:",
             {
@@ -805,10 +803,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Test the central limit theorem with a simulation, then check a claim about a sample. All tasks **work on a phone**. The third task is optional and isn’t counted in the lesson time.",
+        intro: "Test the central limit theorem with a simulation, then check a claim about a sample. The third task is optional and isn’t counted in the lesson time.",
         tasks: [
           {
-            t: "How big is big enough? (works on a phone, about 20 minutes)",
+            t: "How big is big enough?",
             how: [
               "In the R scratchpad, run the waiting-time simulation from Your turn 1 with 2, 5, 10, 30 and 100 waits per average (change the number after `rexp(` each time).",
               "For each run, write down `sd(means)` and compare it with 4 ÷ √n.",
@@ -817,7 +815,7 @@ ICA.addUnit({
             write: "n = 2… n = 5… n = 10… n = 30… n = 100… When it first looked like a bell…"
           },
           {
-            t: "Check a claim about a sample (works on a phone, about 10 minutes)",
+            t: "Check a claim about a sample",
             how: [
               "Read this invented news paragraph: “Sleep app users sleep better! Last month, 2,400 users of a sleep app answered a pop-up survey in the app, and 68% said they sleep better since they started using it.”",
               "Answer three questions in a sentence each: Is it a random sample, or did people choose to take part? Could the observations be clustered, or come from only one kind of person? Are there at least 10 “yes” and 10 “no” (n × p and n × (1 − p))?",
@@ -827,7 +825,7 @@ ICA.addUnit({
             write: "Random or self-selected… clustered or one kind of person?… success–failure… Does the CLT help?…"
           },
           {
-            t: "Optional: check a real claim (works on a phone, about 25 to 40 minutes, not part of the lesson time)",
+            t: "Optional: check a real claim (about 25 to 40 minutes; not part of the lesson time)",
             how: [
               "Find a real news story, app review page or report that draws a conclusion from a sample: a poll, a survey or a set of ratings. Opinion poll write-ups and official statistics releases are good places to look. Finding one that says how the sample was chosen can take a while.",
               "Ask the same three questions as in the task above, and write one sentence about whether the central limit theorem helps."
@@ -875,7 +873,6 @@ ICA.addUnit({
             {
               lead: "In real life you get one sample, and you don’t know σ. You estimate the standard error from the sample itself."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. Everything **works on a phone**.",
             "Lesson 1 used σ, the population SD, because we had built the population. In practice you replace it with **s**, the SD of your sample, and estimate the [[standard-error|standard error]] of the mean as **s ÷ √n**.",
             {
               ex: "Lucía checks a bakery’s 500 g loaves. She weighs 12 loaves picked at random from the day’s batch (invented data):\n497 489 502 494 486 499 505 492 496 488 501 497\n\nMean        x̄ = 495.5 g\nSample SD   s = 5.90 g\nSE          s ÷ √n = 5.90 ÷ √12 = 5.90 ÷ 3.464 = 1.70 g",
@@ -916,7 +913,7 @@ ICA.addUnit({
               warn: "Error bars on charts may show the SD, the SE or a confidence interval, and they look very different (see [[error-bar|error bars]]). SE bars are much shorter than SD bars, so a chart can look more certain than the data are. A good caption always says which one is drawn."
             },
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "Open the Formula Lab practice sheet and clear it (tap **Clear the sheet** twice). Type the 12 weights in A1 to A12, tapping **Enter** after each one: 497, 489, 502, 494, 486, 499, 505, 492, 496, 488, 501, 497. Then type these three formulas in B1, B2 and B3:",
             {
@@ -987,7 +984,7 @@ ICA.addUnit({
             "Does it matter? A simulation answers. We drew 100,000 samples of 12 from an invented normal population and built two intervals from each. With the t multiplier (2.201), 94.9% captured the true mean. With 1.96 and s, only 92.4% did: the intervals were too narrow, so “95%” would have been a false promise.",
             "You don’t need a printed table. `=T.INV.2T(0.05,11)` gives the 95% multiplier for 11 df in Excel, Google Sheets, LibreOffice Calc and the Formula Lab (“2T” means two tails: 0.05 is split between both ends). In R, `qt(0.975, 11)` gives the same number.",
             {
-              h: "Your turn 2 · works on a phone · about 5 minutes"
+              h: "Your turn 2"
             },
             "In your loaf sheet, type `=T.INV.2T(0.05,11)` in B4. Then, to see the table above appear, type `=T.INV.2T(0.05,29)` in C1 and `=T.INV.2T(0.05,100)` in C2.",
             {
@@ -1008,7 +1005,7 @@ ICA.addUnit({
             },
             "Reading it: the batch’s true mean weight is plausibly anywhere from about 491.8 g to 499.2 g. Every value in that range is below 500 g. That hints that the batch is running light. (Lesson 7 turns that hint into a test.)",
             {
-              h: "Your turn 3 · works on a phone · about 8 minutes"
+              h: "Your turn 3"
             },
             "In your loaf sheet, type these four formulas in B5 to B8:",
             {
@@ -1026,12 +1023,12 @@ ICA.addUnit({
               warn: "Watch out for the older `CONFIDENCE` function (CONFIDENCE.NORM in Excel). It uses 1.96 instead of t*, giving 3.34 here. That is too narrow for a small sample whose SD is estimated."
             },
             {
-              h: "Your turn 4 · works on a phone · about 8 minutes"
+              h: "Your turn 4"
             },
             "R does all of this in one step. `t.test()` runs a t-test, which Lesson 6 explains. For now, use only the confidence interval it reports: `$conf.int` picks that part out of the result. In the R scratchpad, delete what is there, then type and run:",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               code: "loaves <- c(497, 489, 502, 494, 486, 499, 505, 492, 496, 488, 501, 497)\nqt(0.975, 11)\nt.test(loaves)$conf.int",
@@ -1173,10 +1170,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Build an interval from your own measurements. Both tasks **work on a phone**.",
+        intro: "Build an interval from your own measurements.",
         tasks: [
           {
-            t: "An interval from your own data (works on a phone, about 20 minutes)",
+            t: "An interval from your own data",
             how: [
               "Measure something 10 to 15 times: how many seconds your phone takes to open an app, the weight of 12 apples, or the minutes of your last 15 phone calls (your phone’s call history shows them).",
               "Type the values in column A of the Formula Lab practice sheet (clear it first), or in a spreadsheet app.",
@@ -1186,7 +1183,7 @@ ICA.addUnit({
             write: "What I measured… n… mean… SD… SE… 95% interval… Is it a random sample?…"
           },
           {
-            t: "Check the interval in R (works on a phone, about 10 minutes)",
+            t: "Check the interval in R",
             how: [
               "In the R scratchpad, put your values in `c(…)` and store them, for example `x <- c(12, 15, 11, …)`.",
               "Run `mean(x)`, `sd(x)` and `t.test(x)$conf.int`.",
@@ -1236,7 +1233,6 @@ ICA.addUnit({
             {
               lead: "In a simulation we can do what real life never allows: know the true value, and check."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**.",
             "Below, an invented population of loaves has a true mean of 497 g and SD 6 g. We drew 20 samples of 12 loaves and built a 95% t-interval from each, as in Lesson 3.",
             {
               fig: "<svg viewBox=\"0 0 340 326\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">20 samples of 12 loaves</text><path class=\"d-ink\" d=\"M180 30 L180 274\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path class=\"d-ink\" d=\"M164 40 L245.4 40\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"204.7\" cy=\"40\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M136.1 52 L223.2 52\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"179.6\" cy=\"52\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M78.6 64 L267.6 64\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"173.1\" cy=\"64\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-rose\" d=\"M94.3 76 L173.2 76\" stroke-width=\"3\"/><circle class=\"d-rose\" cx=\"133.7\" cy=\"76\" r=\"3\" stroke-width=\"1.5\"/><text class=\"s\" x=\"89.3\" y=\"80\" text-anchor=\"end\">misses</text><path class=\"d-ink\" d=\"M129.5 88 L236.8 88\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"183.1\" cy=\"88\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M112.4 100 L221.4 100\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"166.9\" cy=\"100\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M93.7 112 L211.1 112\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"152.4\" cy=\"112\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M132.1 124 L252.7 124\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"192.4\" cy=\"124\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M111.1 136 L227.4 136\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"169.2\" cy=\"136\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M139.3 148 L241.6 148\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"190.4\" cy=\"148\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M68.1 160 L254.7 160\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"161.4\" cy=\"160\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M103.4 172 L199.3 172\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"151.3\" cy=\"172\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M114.6 184 L226.7 184\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"170.7\" cy=\"184\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M115.7 196 L255.8 196\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"185.7\" cy=\"196\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M114.2 208 L225.3 208\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"169.7\" cy=\"208\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M108.1 220 L269.8 220\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"189\" cy=\"220\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M90.3 232 L280.1 232\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"185.2\" cy=\"232\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M91.8 244 L205 244\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"148.4\" cy=\"244\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M120 256 L190 256\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"155\" cy=\"256\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M74.3 268 L192.3 268\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"133.3\" cy=\"268\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M40 282 L320 282\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M40 282 L40 286\" stroke-width=\"1\"/><text class=\"s\" x=\"40\" y=\"299\" text-anchor=\"middle\">489</text><path class=\"d-ink\" d=\"M110 282 L110 286\" stroke-width=\"1\"/><text class=\"s\" x=\"110\" y=\"299\" text-anchor=\"middle\">493</text><path class=\"d-ink\" d=\"M180 282 L180 286\" stroke-width=\"1\"/><text class=\"s\" x=\"180\" y=\"299\" text-anchor=\"middle\">497</text><path class=\"d-ink\" d=\"M250 282 L250 286\" stroke-width=\"1\"/><text class=\"s\" x=\"250\" y=\"299\" text-anchor=\"middle\">501</text><path class=\"d-ink\" d=\"M320 282 L320 286\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"299\" text-anchor=\"middle\">505</text><text class=\"s\" x=\"180\" y=\"318\" text-anchor=\"middle\">grams (dashed line: true mean, 497)</text></svg>",
@@ -1253,7 +1249,7 @@ ICA.addUnit({
             },
             "Values inside the interval are reasonably compatible with the data, given the assumptions. Research Skills Unit 3 returns to how to word this in reports ({{reading-results}}).",
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "Run the experiment yourself, with 1,000 samples instead of 20. `rnorm(12, mean = 497, sd = 6)` draws 12 random loaves from the invented population (Unit 6, Lesson 13). The curly brackets `{ }` hold several lines that `replicate()` runs together; it keeps the result of the last line. That line is TRUE when the interval contains 497.",
             {
@@ -1271,7 +1267,7 @@ ICA.addUnit({
             "In the R scratchpad, delete what is there, type the seven lines and press **▶ Run**.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "[1] 0.96",
@@ -1343,7 +1339,7 @@ ICA.addUnit({
               tip: "Report the confidence level with the interval (“95% CI 491.8 to 499.2 g”). Without it, readers can’t tell how much the range is worth."
             },
             {
-              h: "Your turn 2 · works on a phone · about 8 minutes"
+              h: "Your turn 2"
             },
             "Open your loaf sheet from Lesson 3. (If it’s gone, clear the practice sheet, type the weights in A1 to A12 again (497, 489, 502, 494, 486, 499, 505, 492, 496, 488, 501, 497) and type `=STDEV.S(A1:A12)/SQRT(12)` in B3.) In two empty cells, type:",
             {
@@ -1374,7 +1370,7 @@ ICA.addUnit({
             },
             "That ± 4.8 points is exactly the [[margin-of-error|margin of error]] that polls report ({{survey-sampling}}). It needs a random sample and the success–failure condition from Lesson 2: at least 10 “yes” and 10 “no” answers. For small samples, or percentages near 0% or 100%, better methods exist. The **Wilson** interval is a common one; here it gives 55.1% to 64.7%, almost the same.",
             {
-              h: "Your turn 3 · works on a phone · about 8 minutes"
+              h: "Your turn 3"
             },
             "A random sample of 300 library members: 132 used the library’s app last month. In the practice sheet, type these in three empty cells (or use a calculator):",
             {
@@ -1401,7 +1397,7 @@ ICA.addUnit({
               warn: "A confidence interval measures only **sampling error**: the chance wobble from who happened to be picked. It does nothing about a biased sample, people who refused to answer, a leading question or a broken scale. OpenIntro makes the same point: careful data collection, not formulas, protects against bias."
             },
             {
-              h: "Your turn 4 · works on a phone · about 4 minutes"
+              h: "Your turn 4"
             },
             "Check the “four times as many” rule. In the practice sheet, type `=1.96*SQRT(0.6*0.4/1600)`. You should see 0.024005…: a margin of 2.4 points, half of 4.8."
           ]
@@ -1544,10 +1540,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Read an interval in a news report, then plan a poll. All tasks **work on a phone**. The third task is optional and isn’t counted in the lesson time.",
+        intro: "Read an interval in a news report, then plan a poll. The third task is optional and isn’t counted in the lesson time.",
         tasks: [
           {
-            t: "Read an interval in the news (works on a phone, about 10 minutes)",
+            t: "Read an interval in the news",
             how: [
               "Read this invented news paragraph: “41% of adults in the city use a public library at least once a month, says a new survey of 1,050 randomly chosen adults. The margin of error is ±3 percentage points at 95% confidence. The survey was done online, in English only.”",
               "Write the result as “about X, plausibly from Y to Z”, and say what the confidence level is.",
@@ -1558,7 +1554,7 @@ ICA.addUnit({
             write: "The interval in my words… my margin from the sheet… What it doesn’t cover…"
           },
           {
-            t: "Plan a poll (works on a phone, about 15 minutes)",
+            t: "Plan a poll",
             how: [
               "Imagine a yes/no poll where you expect about 50% yes. In the practice sheet, find the 95% margin for n = 100, 400 and 1,600, with `=1.96*SQRT(0.5*0.5/100)` and so on.",
               "You should get about 9.8, 4.9 and 2.45 percentage points.",
@@ -1567,7 +1563,7 @@ ICA.addUnit({
             write: "Margins for 100, 400 and 1,600 people… my sentence…"
           },
           {
-            t: "Optional: read a real interval (works on a phone, about 25 to 40 minutes, not part of the lesson time)",
+            t: "Optional: read a real interval (about 25 to 40 minutes; not part of the lesson time)",
             how: [
               "Find a real report or news story that gives a confidence interval or a margin of error. Opinion poll write-ups and official statistics releases (for example on unemployment or health) often do. Look for words such as “margin of error”, “±” or “95% confidence interval”. Finding one can take a while.",
               "Do the same as in the first task: write it in your own words and name one problem the interval does not cover."
@@ -1615,7 +1611,6 @@ ICA.addUnit({
             {
               lead: "A hypothesis test asks one narrow question: would these data be surprising if nothing interesting were going on?"
             },
-            "**Time for this lesson:** about 20 minutes of reading and about 85 minutes of practice. Everything **works on a phone**.",
             "Amara’s team writes a new onboarding guide for a booking system. Does it help? 24 volunteers are randomly assigned, 12 to the old guide and 12 to the new one. Each is timed doing the same task (invented data):",
             {
               ex: "Old guide: 18 22 15 25 20 17 24 19 28 16 21 23\n           mean 20.67 min, SD 3.92\nNew guide: 17 14 19 15 18 22 13 16 19 21 15 17\n           mean 17.17 min, SD 2.76\n\nDifference in means (old − new): 3.50 minutes",
@@ -1632,7 +1627,7 @@ ICA.addUnit({
             },
             "Unit 6, Lesson 10 gave a first taste of this with a seed packet: if 90% of seeds really sprout, 14 or fewer out of 20 would happen only about 1 time in 90.",
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "Clear the practice sheet (tap **Clear the sheet** twice) and tap **+ Row** 12 times, so the sheet has 24 rows. Type the old-guide times in A1 to A12 (18, 22, 15, 25, 20, 17, 24, 19, 28, 16, 21, 23) and the new-guide times in A13 to A24 (17, 14, 19, 15, 18, 22, 13, 16, 19, 21, 15, 17). Then type these in D1, D2 and D3:",
             {
@@ -1657,7 +1652,7 @@ ICA.addUnit({
             "If H₀ is true, the guide made no difference: each person would have taken the same time with either guide. Then the labels “old” and “new” are arbitrary. Any other random split of the same 24 times was just as likely.",
             "So we can build the yardstick by **shuffling the labels**: deal the 24 times into two new random groups of 12, find the difference in means, and repeat many times. The shuffled differences show what chance alone produces. Then we see where the real 3.5 falls among them.",
             {
-              h: "Your turn 2 · works on a phone · about 15 minutes"
+              h: "Your turn 2"
             },
             "Shuffle in your guide sheet. Type these three formulas, then copy B1 and C1 down: tap B1, type `23` in the **rows** box and tap **Copy down ↓**; then do the same for C1.",
             {
@@ -1711,12 +1706,12 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 3 · works on a phone · about 10 minutes"
+              h: "Your turn 3"
             },
             "In the R scratchpad, delete what is there, type the ten lines and press **▶ Run**.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "[1] 0.0238\n(and a histogram centered on 0)",
@@ -1747,7 +1742,7 @@ ICA.addUnit({
               warn: "“Significant” is a technical word here. It means “unlikely under H₀”, not “large” or “important”. A tiny difference can be significant in a huge study, and a large one can miss significance in a small study."
             },
             {
-              h: "Your turn 4 · works on a phone · about 5 minutes"
+              h: "Your turn 4"
             },
             "In the R scratchpad, add one line at the end and run again: `mean(abs(diffs) >= 2)`. This asks how often chance alone gives a gap of 2 minutes or more. Before you run it, guess: bigger or smaller than 0.024? Write your guess down.",
             {
@@ -1858,7 +1853,7 @@ ICA.addUnit({
         intro: "Shuffle with your hands, then test a question of your own. The second task **works on a phone**; the first needs paper too.",
         tasks: [
           {
-            t: "Shuffle by hand (needs 24 small pieces of paper and your phone’s calculator, about 15 minutes)",
+            t: "Shuffle by hand (needs 24 small pieces of paper and your phone’s calculator)",
             how: [
               "Write the 24 task times on 24 small pieces of paper and mix them well.",
               "Deal them into two piles of 12. Work out each pile’s mean and the difference (your phone’s calculator is fine).",
@@ -1868,7 +1863,7 @@ ICA.addUnit({
             write: "My 3 differences… How many were at least 3.5 either way…"
           },
           {
-            t: "Test a small question of your own (works on a phone, about 15 minutes)",
+            t: "Test a small question of your own",
             how: [
               "Collect 8 to 12 numbers in each of two groups: for example the minutes of your phone calls on weekdays and at weekends, or the price of the same items in two shops.",
               "Write H₀ and H₁ in words before you look at the means.",
@@ -1921,7 +1916,6 @@ ICA.addUnit({
             {
               lead: "Divide the difference by its standard error. The result says how many standard errors apart the two means are."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**.",
             "Each group’s mean has its own standard error, s ÷ √n (Lesson 3). For a difference between two independent groups, the squared SEs add up. Then the [[t-test|t statistic]] divides the difference by the SE of the difference:",
             {
               ex: "SE of the difference = √(s₁²/n₁ + s₂²/n₂)\n                     = √(3.92²/12 + 2.76²/12)\n                     = √(1.278 + 0.634) = 1.383\n\nt = (3.50 − 0) ÷ 1.383 = 2.53",
@@ -1936,7 +1930,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 1 · works on a phone · about 8 minutes"
+              h: "Your turn 1"
             },
             "Open your guide sheet from Lesson 5. If it’s gone, clear the practice sheet (tap **Clear the sheet** twice) and tap **+ Row** 12 times, so the sheet has 24 rows. Type the old-guide times in A1 to A12 (18, 22, 15, 25, 20, 17, 24, 19, 28, 16, 21, 23) and the new-guide times in A13 to A24 (17, 14, 19, 15, 18, 22, 13, 16, 19, 21, 15, 17). In two empty cells in column E, type:",
             {
@@ -1970,7 +1964,7 @@ ICA.addUnit({
               tip: "A rough rule: with more than about 20 df, a t further than 2 from 0 gives p below 0.05, and a t of 1 or less gives a large p (above 0.3)."
             },
             {
-              h: "Your turn 2 · works on a phone · about 6 minutes"
+              h: "Your turn 2"
             },
             "In E3 type `=T.DIST.2T(E2,19.76)`. Then, to see how the tail area changes, type `=T.DIST.2T(1,19.76)` in E4 and `=T.DIST.2T(3,19.76)` in E5.",
             {
@@ -1993,7 +1987,7 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 3 · works on a phone · about 8 minutes"
+              h: "Your turn 3"
             },
             "In your guide sheet, type these in E6 to E8. (E6 uses the SE in E1; the shuffling columns B and C don’t matter here.)",
             {
@@ -2035,12 +2029,12 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 4 · works on a phone · about 6 minutes"
+              h: "Your turn 4"
             },
             "In the R scratchpad, delete what is there, type the three lines and run them. Check that your output matches. Then add `var.equal = TRUE` inside the brackets, `t.test(old, new, var.equal = TRUE)`, and run again: the title changes to “Two Sample t-test” (pooled), df becomes 22 and p becomes 0.01901.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             "A good report gives the size, the interval and the test: “The new guide cut the average task time by 3.5 minutes (95% CI 0.6 to 6.4 minutes; Welch t = 2.53, df = 19.8, p = 0.020).” That tells the reader how much, how sure, and how surprising under H₀."
           ]
@@ -2171,10 +2165,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Run a full two-sample test on data of your own. Both tasks **work on a phone**.",
+        intro: "Run a full two-sample test on data of your own.",
         tasks: [
           {
-            t: "Shuffle and t-test on the same data (works on a phone, about 20 minutes)",
+            t: "Shuffle and t-test on the same data",
             how: [
               "Use the two groups you collected in Lesson 5’s Apply task, or these invented ones: bus journeys on route A (22, 25, 19, 30, 27, 24, 26, 23) and route B (28, 31, 26, 33, 29, 35, 30, 27) in minutes.",
               "In the R scratchpad, run `t.test(a, b)` and your shuffle code from Lesson 5 on the same two groups.",
@@ -2183,7 +2177,7 @@ ICA.addUnit({
             write: "t… df… p from the t-test… p from shuffling… the 95% interval…"
           },
           {
-            t: "Write a report sentence (works on a phone, about 10 minutes)",
+            t: "Write a report sentence",
             how: [
               "Write one sentence in the style of the lesson: the size of the difference, its 95% interval, and the test with t, df and p.",
               "Add one sentence about the design: were the groups randomly assigned or randomly sampled? If not, what else could explain the difference?"
@@ -2232,7 +2226,6 @@ ICA.addUnit({
             {
               lead: "A one-sample t-test compares one mean with a fixed value, such as the weight printed on a label."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**.",
             "Lucía’s loaves (Lesson 3) should average 500 g. H₀: the batch’s true mean is 500 g. H₁: it isn’t. The t statistic has the same shape as before: (estimate − what H₀ says) ÷ standard error.",
             {
               ex: "t = (495.5 − 500) ÷ 1.703 = −2.64, df = 11, p = 0.023\n\nCompare Lesson 4: the 95% CI (491.8 to 499.2) excludes 500,\nbut the 99% CI (490.2 to 500.8) includes it.\nSo p must lie between 0.01 and 0.05. It does: 0.023.",
@@ -2243,7 +2236,7 @@ ICA.addUnit({
               key: "A two-sided test at α = 0.05 rejects H₀ exactly when the matching 95% confidence interval leaves out the H₀ value. The interval tells you more, because it also shows the size."
             },
             {
-              h: "Your turn 1 · works on a phone · about 8 minutes"
+              h: "Your turn 1"
             },
             "Clear the practice sheet and type the 12 loaf weights in A1 to A12 again: 497, 489, 502, 494, 486, 499, 505, 492, 496, 488, 501, 497. Then type:",
             {
@@ -2279,7 +2272,7 @@ ICA.addUnit({
             },
             "Why such a big difference? People differ from each other by more than 20 words per minute (38 to 60 before), but each person changed by only a few. Pairing removes the person-to-person differences and tests the changes directly: it is a one-sample t-test on the changes, with H₀ “the mean change is 0”. Ignoring the pairing buries a clear improvement in noise.",
             {
-              h: "Your turn 2 · works on a phone · about 12 minutes"
+              h: "Your turn 2"
             },
             "Clear the practice sheet. Type the before scores in A1 to A8 and the after scores in B1 to B8. In C1 type `=B1-A1`, then tap C1, type `7` in the **rows** box and tap **Copy down ↓**. Then type in E1 to E5:",
             {
@@ -2334,12 +2327,12 @@ ICA.addUnit({
             },
             "`$p.value` picks the p-value out of a test result, just as `$conf.int` picked the interval in Lesson 3.",
             {
-              h: "Your turn 3 · works on a phone · about 8 minutes"
+              h: "Your turn 3"
             },
             "In the R scratchpad, delete what is there, type these lines and press **▶ Run**:",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               code: "before <- c(38, 45, 52, 41, 60, 47, 55, 43)\nafter  <- c(41, 47, 55, 40, 64, 50, 57, 47)\nafter - before\nt.test(after, before, paired = TRUE)$p.value\nt.test(after, before)$p.value",
@@ -2366,7 +2359,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 4 · works on a phone · about 5 minutes"
+              h: "Your turn 4"
             },
             "Work this out with a calculator or the practice sheet. A paired study of 16 people finds a mean change of 3.0 points, with an SD of the changes of 4.0. What is the paired t statistic, and how many degrees of freedom does it have? Is t further than 2 from 0? The answer is on the next card."
           ]
@@ -2506,10 +2499,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Use the right test for the design. All tasks **work on a phone**. The third task is optional: it needs a week of measuring, so it isn’t counted in the lesson time.",
+        intro: "Use the right test for the design. The third task is optional: it needs a week of measuring, so it isn’t counted in the lesson time.",
         tasks: [
           {
-            t: "Morning and evening pulse (works on a phone, about 15 minutes)",
+            t: "Morning and evening pulse",
             how: [
               "Rafa counted his resting pulse (beats per minute) every morning and every evening for 8 days (invented). Mornings: 58, 66, 61, 70, 63, 59, 67, 64. Evenings on the same days: 64, 67, 66, 74, 64, 65, 69, 71.",
               "Write H₀ and H₁ before you look, and decide: two-sided or one-sided?",
@@ -2520,7 +2513,7 @@ ICA.addUnit({
             write: "H₀ and H₁… one- or two-sided… mean change… paired p… unpaired p… why they differ…"
           },
           {
-            t: "Check a label (works on a phone, about 15 minutes)",
+            t: "Check a label",
             how: [
               "Weigh 8 to 10 items that have the same printed weight (eggs from one box, tea bags, chocolates), on a kitchen scale. Or use these invented tea bags (label 2.0 g): 2.1, 1.9, 2.0, 1.8, 2.0, 1.9, 1.9, 2.0.",
               "Run a one-sample t-test against the label value: in R, `t.test(x, mu = 2)`; or in the sheet, compute t and use T.DIST.2T.",
@@ -2529,7 +2522,7 @@ ICA.addUnit({
             write: "Label value… my mean… t… p… my sentence…"
           },
           {
-            t: "Optional: your own before and after (works on a phone, measure over a week, then about 15 minutes, not part of the lesson time)",
+            t: "Optional: your own before and after (measure over a week; then; not part of the lesson time)",
             how: [
               "Measure something twice a day on 6 to 10 days: your resting pulse in the morning and the evening, or your phone’s battery percentage at 9 a.m. and 1 p.m.",
               "When you have your pairs, test them as in the first task: write H₀ and H₁ first, then find the paired and the unpaired p-values."
@@ -2577,7 +2570,6 @@ ICA.addUnit({
             {
               lead: "A chi-square test compares the table you observed with the table you would expect if two categorical variables were unrelated."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 85 minutes of practice. Everything **works on a phone**.",
             "A library asks a random sample of 300 members their age group and how they prefer to be contacted (invented data). The result is a two-way table, or [[crosstab]] ({{crosstabs}}):",
             {
               table: [
@@ -2621,7 +2613,7 @@ ICA.addUnit({
           h: "Expected counts in a sheet",
           body: [
             {
-              h: "Your turn 1 · works on a phone · about 15 minutes"
+              h: "Your turn 1"
             },
             "Clear the practice sheet. Type the observed counts in A1 to C2: 64, 22, 74 in row 1 and 46, 38, 56 in row 2. Then the totals:",
             {
@@ -2669,7 +2661,7 @@ ICA.addUnit({
           h: "χ² in your sheet",
           body: [
             {
-              h: "Your turn 2 · works on a phone · about 10 minutes"
+              h: "Your turn 2"
             },
             "In your sheet from Your turn 1, type these three formulas in row 8 and copy each one down 1 row:",
             {
@@ -2698,7 +2690,7 @@ ICA.addUnit({
             "Only large χ² values count against H₀, so the test is always **right-tailed**. Small χ² values mean the table fits independence well.",
             "Spreadsheets give the area in two ways. `=CHISQ.DIST.RT(x, df)` gives the right-tail area for a χ² you have calculated (“RT” means right tail). `=CHISQ.TEST(observed, expected)` does the whole test from the two tables. Both work in Excel, Google Sheets, LibreOffice Calc and the Formula Lab; Apple Numbers calls the second one `CHITEST`.",
             {
-              h: "Your turn 3 · works on a phone · about 5 minutes"
+              h: "Your turn 3"
             },
             "In your table sheet, type these in two empty cells:",
             {
@@ -2744,12 +2736,12 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 4 · works on a phone · about 6 minutes"
+              h: "Your turn 4"
             },
             "In the R scratchpad, delete what is there, type the six lines and run them. The first three lines are one command split over three lines; R waits for the closing bracket. Check that your output matches. `X-squared` is R’s way of writing χ².",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               warn: "For 2 × 2 tables, R’s `chisq.test()` and Python’s `scipy.stats.chi2_contingency` apply **Yates’ continuity correction** (a small adjustment for 2 × 2 tables) by default. It makes the p-value a little larger than the spreadsheet functions give. Neither answer is a bug; say which you used."
@@ -2924,10 +2916,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Run a chi-square test on a new table. Both tasks **work on a phone**.",
+        intro: "Run a chi-square test on a new table.",
         tasks: [
           {
-            t: "A café’s table (works on a phone, about 20 minutes)",
+            t: "A café’s table",
             how: [
               "A café records 200 orders (invented): before noon, 50 coffee, 30 tea, 20 juice; after noon, 35 coffee, 25 tea, 40 juice.",
               "In the practice sheet, build the observed table, the totals and the expected counts as in Your turn 1. Then the six contributions and χ², as in Your turn 2.",
@@ -2937,7 +2929,7 @@ ICA.addUnit({
             write: "Expected counts… χ²… p… biggest contributions… my sentence…"
           },
           {
-            t: "Check it in R (works on a phone, about 10 minutes)",
+            t: "Check it in R",
             how: [
               "In the R scratchpad, store the café counts as `tab <- matrix(c(…), nrow = 2, byrow = TRUE)`, as in Your turn 4.",
               "Run `res <- chisq.test(tab)`, then `res` and `res$expected`, and compare both with your sheet."
@@ -2986,7 +2978,6 @@ ICA.addUnit({
             {
               lead: "Correlation measures how tightly points follow a line. Regression finds the line itself, so you can describe and predict."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 85 minutes of practice. Everything **works on a phone**.",
             "Unit 5, Lesson 10 measured how tightly six learners’ practice hours and test scores follow a straight line: r = 0.946 ({{correlation-coefficient}}).",
             "A [[regression-line|regression line]] has the form **ŷ = a + b × x**. Here ŷ (“y-hat”) is the predicted value, b is the [[slope]] and a is the [[intercept]]. For each point, the [[residual]] is the gap between what happened and what the line predicts: **residual = y − ŷ**. The [[least-squares|least-squares]] line is the one that makes the sum of the squared residuals as small as possible.",
             {
@@ -3001,7 +2992,7 @@ ICA.addUnit({
             },
             "sx and sy are the SDs of hours and scores. The line always passes through the point of means (3.5, 62.17).",
             {
-              h: "Your turn 1 · works on a phone · about 10 minutes"
+              h: "Your turn 1"
             },
             "Clear the practice sheet. Type the hours 1, 2, 3, 4, 5, 6 in A1 to A6 and the scores 52, 58, 55, 66, 70, 72 in B1 to B6. Then type:",
             {
@@ -3035,7 +3026,7 @@ ICA.addUnit({
               warn: "**[[extrapolation|Extrapolation]]** means predicting outside the range of the data. For 20 hours the line gives 47.47 + 4.2 × 20 = 131, which is impossible on a test marked out of 100. Nothing in six data points says the pattern continues. OpenIntro calls extrapolation “treacherous”."
             },
             {
-              h: "Your turn 2 · works on a phone · about 8 minutes"
+              h: "Your turn 2"
             },
             "In your regression sheet, type this residual formula in C1, then copy it down 5 rows. Then type `=SUM(C1:C6)` in E1.",
             {
@@ -3050,7 +3041,7 @@ ICA.addUnit({
             },
             "The learner at 3 hours scored 5.07 points below the line. Least-squares residuals always add up to zero: the line goes through the middle of the points.",
             {
-              h: "Your turn 3 · works on a phone · about 4 minutes"
+              h: "Your turn 3"
             },
             "With ŷ = 47.47 + 4.2 × x, work out the predicted score for a) 4.5 hours and b) 10 hours. For each, say whether you would trust it. The answers are on the next card."
           ]
@@ -3095,7 +3086,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 4 · works on a phone · about 4 minutes"
+              h: "Your turn 4"
             },
             "In your regression sheet, type `=RSQ(B1:B6,A1:A6)` in E2 and `=D3^2` in E3. Both should show 0.895215…: for one predictor, R² is r squared."
           ]
@@ -3122,12 +3113,12 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 5 · works on a phone · about 8 minutes"
+              h: "Your turn 5"
             },
             "In the R scratchpad, delete what is there, type the five lines and run them. Find the slope (4.2), its standard error (0.7185), its p-value (0.00427) and R² (0.8952) in the output. The `~` key is in the key row.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               lab: "dl-r-lm",
@@ -3269,10 +3260,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Fit a line to data of your own. Both tasks **work on a phone**.",
+        intro: "Fit a line to data of your own.",
         tasks: [
           {
-            t: "A line for your own data (works on a phone, about 25 minutes)",
+            t: "A line for your own data",
             how: [
               "Collect 6 to 12 pairs of numbers where one might go with the other: the distance and time of your trips this week, a recipe’s servings and cost, or your phone’s screen time and battery use per day.",
               "In the practice sheet, put x in column A and y in column B. Find SLOPE, INTERCEPT and RSQ, and the residuals as in Your turn 2.",
@@ -3282,7 +3273,7 @@ ICA.addUnit({
             write: "My x and y… the line… what the slope means… R²… my largest residual…"
           },
           {
-            t: "Test the slope in R (works on a phone, about 10 minutes)",
+            t: "Test the slope in R",
             how: [
               "In the R scratchpad, put your data in `x <- c(…)` and `y <- c(…)`, run `fit <- lm(y ~ x)` and `summary(fit)`.",
               "Find the slope’s standard error and p-value. Write one careful sentence about the slope that avoids claiming a cause."
@@ -3331,7 +3322,6 @@ ICA.addUnit({
             {
               lead: "A test makes a yes-or-no decision from noisy data, so it can be wrong in two different ways."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**.",
             "Think of a smoke alarm. H₀ is “there is no fire”. A false alarm while you make toast is one kind of error; staying silent during a real fire is the other.",
             {
               table: [
@@ -3364,7 +3354,7 @@ ICA.addUnit({
               warn: "α is not “the chance that a significant result is a false alarm”. That chance also depends on how many of the tested ideas were true to begin with, and on power. It is the same base-rate logic as medical screening tests in Unit 1 ([[base-rate|base rates]], {{base-rates}})."
             },
             {
-              h: "Your turn 1 · works on a phone · about 8 minutes"
+              h: "Your turn 1"
             },
             "A research field tests 1,000 ideas. 900 of them are wrong (H₀ true) and 100 are right. Each test uses α = 0.05 and has 50% power. In the Formula Lab practice sheet (or with a calculator), work out:",
             {
@@ -3405,7 +3395,7 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 2 · works on a phone · about 10 minutes"
+              h: "Your turn 2"
             },
             "Run 1,000 such studies yourself. `rnorm(20)` draws 20 random values from a normal curve with mean 0 and SD 1 (one group). `t.test(…)$p.value` keeps only the p-value of Lesson 6’s test.",
             {
@@ -3416,7 +3406,7 @@ ICA.addUnit({
             "In the R scratchpad, delete what is there, type the four lines and run them. Then change the second group to `rnorm(20, mean = 0.5)`, a real effect of half an SD, and run again.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "No effect:      [1] 0.06\n                (a flat histogram)\nEffect d = 0.5: [1] 0.331",
@@ -3477,7 +3467,7 @@ ICA.addUnit({
             },
             "`delta` is the difference you want to detect and `sd` the SD of the measurements: 0.5 and 1 make d = 0.5. Round n up: 64 people in each group.",
             {
-              h: "Your turn 3 · works on a phone · about 6 minutes"
+              h: "Your turn 3"
             },
             "In the R scratchpad, run the line above. Then change `delta = 0.5` to `delta = 0.2`, and then to `delta = 0.8`. Write down n each time.",
             {
@@ -3501,7 +3491,7 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 4 · works on a phone · about 3 minutes"
+              h: "Your turn 4"
             },
             "How much too big are the significant estimates? In the practice sheet, type `=0.83/0.5-1` and `=0.56/0.5-1`. Show both cells as **Percent** (the **Show as** menu).",
             {
@@ -3668,10 +3658,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "See power at work, then plan a study. Both tasks **work on a phone**.",
+        intro: "See power at work, then plan a study.",
         tasks: [
           {
-            t: "Power by simulation (works on a phone, about 20 minutes)",
+            t: "Power by simulation",
             how: [
               "In the R scratchpad, run the p-value simulation from Your turn 2 with a real effect (`rnorm(20, mean = 0.5)`), but with 64 people per group: change both `20`s to `64`.",
               "`mean(p < 0.05)` should now be close to 0.80, the power the table gives for 64 per group. (With `set.seed(6)` you get 0.791.)",
@@ -3680,7 +3670,7 @@ ICA.addUnit({
             write: "Share significant with 10, 20 and 64 per group… my sentence…"
           },
           {
-            t: "Plan a sample size (works on a phone, about 15 minutes)",
+            t: "Plan a sample size",
             how: [
               "Imagine you want to test whether a new study app raises quiz scores. Scores have an SD of about 12 points, and a gain of 4 points would matter.",
               "In the R scratchpad, run `power.t.test(power = 0.8, delta = 4, sd = 12)`. Round n up. (You should get about 143 per group.)",
@@ -3729,7 +3719,6 @@ ICA.addUnit({
             {
               lead: "Each test at α = 0.05 has a 5% false-alarm rate when H₀ is true. Run many, and the chances add up."
             },
-            "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. Everything **works on a phone**.",
             "If m independent tests all have true null hypotheses, the chance that none is significant is 0.95 × 0.95 × … (m times) = 0.95ᵐ. So the probability of **at least one** false alarm is 1 − 0.95ᵐ:",
             {
               table: [
@@ -3761,7 +3750,7 @@ ICA.addUnit({
             },
             "This probability, across a set of tests, is the [[family-wise-error-rate|family-wise error rate]] (FWER). Multiple testing creeps in without notice. A study may have many outcomes, many subgroups (“it worked for women over 50”) or many time points. Or someone tries many ways of analyzing the same data until one gives p < 0.05. That last habit is [[p-hacking]] ({{questionable-research-practices}}).",
             {
-              h: "Your turn 1 · works on a phone · about 6 minutes"
+              h: "Your turn 1"
             },
             "In the Formula Lab practice sheet, type these in three cells. `^` means “to the power of”: `0.95^10` is 0.95 multiplied by itself 10 times.",
             {
@@ -3779,7 +3768,7 @@ ICA.addUnit({
               mono: true
             },
             {
-              h: "Your turn 2 · works on a phone · about 8 minutes"
+              h: "Your turn 2"
             },
             "When H₀ is true, a valid test’s p-value is equally likely to be anywhere from 0 to 1 (Lesson 10). So `runif(20)`, 20 random numbers between 0 and 1, can stand in for the p-values of 20 tests with no real effects. `any(…)` is TRUE if at least one of them is below 0.05.",
             {
@@ -3790,7 +3779,7 @@ ICA.addUnit({
             "In the R scratchpad, delete what is there, type the three lines and run them.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             },
             {
               ex: "[1] 0.6423",
@@ -3824,7 +3813,7 @@ ICA.addUnit({
           h: "Bonferroni and Holm in a sheet",
           body: [
             {
-              h: "Your turn 3 · works on a phone · about 12 minutes"
+              h: "Your turn 3"
             },
             "Clear the practice sheet. Type Hana’s ten p-values in A1 to A10: 0.001, 0.004, 0.006, 0.019, 0.031, 0.044, 0.09, 0.21, 0.47, 0.78. Type the ranks 1 to 10 in B1 to B10. Then type these two formulas and copy each one down 9 rows:",
             {
@@ -3861,7 +3850,7 @@ ICA.addUnit({
             },
             "BH is proved to work for independent tests and for some kinds of positively related tests (Benjamini and Yekutieli, 2001).",
             {
-              h: "Your turn 4 · works on a phone · about 6 minutes"
+              h: "Your turn 4"
             },
             "In your sheet from Your turn 3, type this in E1 and copy it down 9 rows:",
             {
@@ -3903,12 +3892,12 @@ ICA.addUnit({
               ]
             },
             {
-              h: "Your turn 5 · works on a phone · about 5 minutes"
+              h: "Your turn 5"
             },
             "In the R scratchpad, delete what is there, type the six lines and run them. Then add `sum(p.adjust(p, method = \"holm\") <= 0.05)` on a new line and run again. It counts the Holm results: `[1] 3`.",
             {
               lab: "dl-scratch",
-              t: "Open the R scratchpad: a blank page for your own R code (works on a phone)"
+              t: "Open the R scratchpad: a blank page for your own R code"
             }
           ]
         }
@@ -4037,10 +4026,10 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Correct an invented set of results. Both tasks **work on a phone**. The second task is optional and isn’t counted in the lesson time.",
+        intro: "Correct an invented set of results. The second task is optional and isn’t counted in the lesson time.",
         tasks: [
           {
-            t: "Correct a trial’s results (works on a phone, about 20 minutes)",
+            t: "Correct a trial’s results",
             how: [
               "A trial reports 6 pre-planned outcomes with p = 0.001, 0.009, 0.011, 0.025, 0.2 and 0.6 (invented).",
               "In the practice sheet, set up the p-values and ranks as in Your turn 3, with m = 6. Use `=A1<0.05/6`, `=A1<0.05/(7-B1)` and `=A1<=B1*0.05/6`.",
@@ -4050,7 +4039,7 @@ ICA.addUnit({
             write: "Bonferroni… Holm… BH… my report sentence…"
           },
           {
-            t: "Optional: spot multiple testing in the wild (works on a phone, about 25 to 40 minutes, not part of the lesson time)",
+            t: "Optional: spot multiple testing in the wild (about 25 to 40 minutes; not part of the lesson time)",
             how: [
               "Find a real news story or report that announces one striking result, such as “coffee linked to …” or “this works for people over 50”. Health news and university press releases about new studies are good places to look. Finding one with enough detail can take a while.",
               "Look for signs of many tests: many outcomes, many subgroups, or many time points. Does it say which result was planned in advance?",

@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"t3u4", track:"t3", n:4, title:"Charts that tell the truth", icon:"📈",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Twelve short lessons on making and reading honest charts. Choose a chart for the question, set axes and scales honestly, use color that everyone can see, spot and fix chart tricks, show uncertainty, and add the words that let a chart stand on its own. You build text charts in the Python Lab and palettes in the Web Lab, so nearly everything works on a phone.",
+  blurb:"Twelve short lessons on making and reading honest charts. Choose a chart for the question, set axes and scales honestly, use color that everyone can see, spot and fix chart tricks, show uncertainty, and add the words that let a chart stand on its own. You build text charts in the Python Lab and palettes in the Web Lab.",
   goals:[
     "Choose a chart for the question, knowing why positions on a shared scale are read more accurately than angles, areas or shades",
     "Decide when an axis must start at zero, read log scales, and compare growth with an index instead of two y axes",
@@ -26,7 +26,6 @@ ICA.addUnit({
    learn:[
     {h:"Numbers you can see", body:[
       {lead:"Every chart turns numbers into something you can see: a position, a length, an angle, an area or a shade. Choosing a chart means choosing which of these to use."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is four Your turn tasks (three in the Python Lab, one in a spreadsheet app), the Try questions, the check questions and a short Apply task. Everything **works on a phone**. Typing code on a phone takes longer than you expect, so the times include that.",
       "In Digital Foundations Unit 9, the lesson “Charts that tell the truth” gave you a table that matched questions to charts: bars to compare categories, a line for change over time, and so on. You also made a column chart of Priya’s cake sales. This unit explains **why** those matches work, so you can still choose well when the table runs out.",
       "This unit follows a free online textbook, *Fundamentals of Data Visualization* by Claus Wilke. A **visualization** is any picture made from data: a chart, a map or a diagram.",
       "Each way of turning a number into something visible is called an **encoding**. In a bar chart, the amount is encoded as the bar’s length, and the category as its place along the axis. In a pie chart, each share is encoded as an angle and an area. (Wilke calls these “aesthetic mappings”. This unit uses the shorter word, encoding.)",
@@ -71,7 +70,7 @@ ICA.addUnit({
         "**The Lab indents for you.** When you press [[kbd:Enter]] after a line that ends with a colon, the Lab starts the next line with four spaces. So don’t type the spaces you see in the lesson. To end an indented block, tap your phone keyboard’s delete key (⌫) once, or the Lab’s **⇤** key.",
         "Tap **‹ Back to the lesson** at the top to come back here."
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `bars.py` and press **▶ Run**. Check that you see the three uneven bars above.",
       "Now give every bar the same starting line. In the last line, change `print(cake,` to `print(cake.ljust(9),`. `.ljust(9)` adds spaces after a name until it is 9 characters long, the length of “Chocolate”. Run it again. Expected:",
       {ex:"Fig       ######################\nChocolate ####################\nLemon     ###############", label:"Expected output", mono:true},
@@ -91,7 +90,7 @@ ICA.addUnit({
         "`key=sold.get` says: sort each name by its number in `sold`.",
         "`reverse=True` puts the biggest first."
       ]},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "In the Scratchpad, change the first line (it starts `sold = {`) so that the bakery has four cakes, typed in this order: Lemon 30, Fig 44, Chocolate 40 and Apple 36. Then change the `for cake in sold:` line to the sorted version above. In the `print` line, keep `.ljust(9)`, and add `, sold[cake]` before the last `)` so that each bar shows its number. Run it. Expected:",
       {ex:"Fig       ###################### 44\nChocolate #################### 40\nApple     ################## 36\nLemon     ############### 30", label:"Expected output", mono:true},
       "If you see `SyntaxError`, check the parentheses, `(` and `)`, in the `print` line: it should end with `sold[cake])`. If the order is wrong, check that the `for` line says `reverse=True`."
@@ -103,7 +102,7 @@ ICA.addUnit({
         "**Stacked bars** put one year on top of the other in a single bar per region. The total height is easy to read. But only the bottom part starts from the baseline. The top part floats at a different height in each bar, so it is hard to compare."
       ]},
       "That is the shared-scale idea again. Use grouped bars when the parts matter, and stacked bars when the totals matter.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "You can see the floating problem in Python. Press **Clear** in the Scratchpad and type these three lines. They draw two stacked bars: the first part with `#`, the second with `=`.",
       {code:['print("North", "#" * 6 + "=" * 9)','print("South", "#" * 10 + "=" * 8)','print("East ", "#" * 4 + "=" * 9)'].join("\n"), lang:"py", label:"Type this: stacked.py"},
       {ex:"North ######=========\nSouth ##########========\nEast  ####=========", label:"Expected output", mono:true},
@@ -114,7 +113,7 @@ ICA.addUnit({
       "North and East both have 9 `=` signs, and South has 8. By eye this is hard to tell, because the `=` parts start in different places. The `#` parts all start at the baseline, so their order is easy to see: South (10), North (6), East (4).",
       "Bars must start at zero (Lesson 5 of this unit explains why). So when every value is large and the values are close together, the bars all look almost the same. Wilke’s example is life expectancy in countries of the Americas, all between 60 and 81 years.",
       "A [[dot-plot|dot plot]] puts one dot per category on a shared axis, and nothing else. Because there is no bar length, the axis can start close to the data, such as at 60 years, as long as it is clearly labeled. You will draw one in Python in Lesson 5.",
-      {h:"Your turn 4 · works on a phone · about 12 minutes"},
+      {h:"Your turn 4"},
       "Open the Google Sheets or Excel app. Type Priya’s cake sales from Digital Foundations Unit 9 again (or open that sheet if you kept it): `Cake` and `Sold` in A1:B1, then Lemon 52, Chocolate 48, Carrot 30, Apple 41 and Cheese 25.",
       "Sort the rows by **Sold**, biggest first. Keep the headings in row 1 out of the sort:",
       {list:[
@@ -160,9 +159,9 @@ ICA.addUnit({
       {v:19, tol:0, why:"`//` doesn’t round to the nearest whole number. It always drops the remainder, so 18.5 becomes 18."}
     ]}
    ],
-   apply:{intro:"Look at real charts with the ideas from this lesson. Both tasks **work on a phone**.", tasks:[
-     {t:"Name the encodings in two real charts (works on a phone, about 10 minutes)", how:["Find two charts in a news site, a report or an app you use (a fitness app, a bank app, a weather app).","For each chart, write what is encoded as a position, a length, an angle, an area or a shade.","Say whether the comparison that matters most uses a position on a shared scale. If it doesn’t, say what chart you would use instead."], write:"Two charts, their encodings, and one change you would make."},
-     {t:"Sort a bar chart of your own data (works on a phone, about 10 minutes)", how:["Make a small table of something you count, with five to eight categories: books read by family members, money spent in different shops, steps on different days of the week.","Decide: do the categories have a natural order? Days of the week do; shops don’t.","If they have no natural order, sort the rows by value. Then insert a bar chart and check that the ranking is easy to see."], write:"Your categories, whether you sorted them, and why."}
+   apply:{intro:"Look at real charts with the ideas from this lesson.", tasks:[
+     {t:"Name the encodings in two real charts", how:["Find two charts in a news site, a report or an app you use (a fitness app, a bank app, a weather app).","For each chart, write what is encoded as a position, a length, an angle, an area or a shade.","Say whether the comparison that matters most uses a position on a shared scale. If it doesn’t, say what chart you would use instead."], write:"Two charts, their encodings, and one change you would make."},
+     {t:"Sort a bar chart of your own data", how:["Make a small table of something you count, with five to eight categories: books read by family members, money spent in different shops, steps on different days of the week.","Decide: do the categories have a natural order? Days of the week do; shops don’t.","If they have no natural order, sort the rows by value. Then insert a bar chart and check that the ranking is easy to see."], write:"Your categories, whether you sorted them, and why."}
    ], proof:"Two real charts with their encodings named, and a bar chart of your own data, sorted or in its natural order."},
    read:[
      {book:"wilke", where:"Chapter 2, “Visualizing data: Mapping data onto aesthetics”, and Chapter 5, “Directory of visualizations”", note:"The idea of encodings (Wilke’s “aesthetic mappings”), then a one-page visual menu of chart types."},
@@ -181,7 +180,6 @@ ICA.addUnit({
    learn:[
     {h:"Parts of one whole", body:[
       {lead:"A pie chart shows how one whole is split into parts. It only makes sense when the parts really add up to that whole."},
-      "**Time for this lesson:** about 12 minutes of reading and about 65 minutes of practice. The practice is four Your turn tasks (in the Formula Lab, the Python Lab and a spreadsheet app), the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Many chart experts dismiss pies, because Lesson 1 showed that angles are read less accurately than positions. Wilke takes a more careful view. No one chart for parts of a whole is always best. He compares three designs like this:",
       {table:[
         ["Good at…","Pie","Stacked bars","Bars side by side"],
@@ -202,7 +200,7 @@ ICA.addUnit({
       ]},
       {ex:"A council has 30 seats. Party B has 12.\n\nShare: 12 ÷ 30 = 0.4 (that is 40%)\nAngle: 0.4 × 360° = 144°\n\nCheck: half the circle is 180°, and 12 seats is less than half of 30, so the angle should be less than 180°. It is.", label:"Worked example: one slice of a pie"},
       "The share is the same number you use for a percentage: 0.4 × 100 = 40%. For the angle, multiply by 360 instead of 100.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab challenge below. Four school funds share a total of 2,000 in `B6`. In `C2`, type a formula that divides the first fund’s amount by the total. The total must not move when the lab copies your formula down, so lock it with `$`: `=B2/$B$6`. Tap **Check**. Expected: **22.5%, 45%, 15% and 17.5%**, and a green ✓.",
       {lab:"fl-share", t:"Your turn 1: each part’s share of a whole, the numbers behind a pie"},
       "The lab shows each share as a percentage. Underneath, `C2` holds 0.225. If you came from Digital Foundations Unit 9, you have met `$` before. If not: `$B$6` means “always cell B6”, even after copying."
@@ -218,11 +216,11 @@ ICA.addUnit({
         "`round(angle)` rounds to a whole number, so 167.99999… would print as 168. Computers sometimes store decimals with a tiny error, and rounding hides it."
       ]},
       "Check the result: 168 + 144 + 48 = 360. The slices of a pie always add up to the whole circle.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above `angles.py` and run it. Then change the first line to a club vote: `votes = {\"Yes\": 45, \"No\": 15}`. Three more `seats` are left below it, one in each of the next three lines. Change every one of them to `votes`. Run it. Expected:",
       {ex:"Yes 270 degrees\nNo 90 degrees", label:"Expected output", mono:true},
       "If you see `NameError: name 'seats' is not defined`, a `seats` is still left. The message also says which line, for example “(line 3)”. To find that line, tap a line: the Lab shows its number under the editor.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Now make the program print the percentage as well. Press **Clear** and type this program. Don’t type the spaces at the start of the last two lines: the Lab adds four spaces after the colon at the end of the `for` line, and keeps them when you press [[kbd:Enter]] at the end of the `share =` line.",
       {code:['votes = {"Yes": 45, "No": 15}','total = sum(votes.values())','for answer in votes:','    share = votes[answer] / total','    print(answer, round(share * 100), "%", round(share * 360), "degrees")'].join("\n"), lang:"py", label:"Type this: shares.py"},
       "Run it. Expected:",
@@ -239,7 +237,7 @@ ICA.addUnit({
         "**Use bars instead** when there are many parts, when the parts are nearly equal (21%, 20%, 20%, 20%, 19%), when you compare two or more wholes, or when the data aren’t parts of one whole."
       ]},
       {warn:"Never use a 3D pie. Tilting the pie makes the slices nearest to you look bigger than they are (Wilke, Chapter 26)."},
-      {h:"Your turn 4 · works on a phone · about 10 minutes"},
+      {h:"Your turn 4"},
       "In the Google Sheets or Excel app, type `Party` and `Seats` in A1:B1, then A, B and C in A2:A4 with 14, 12 and 4 in B2:B4. Select A1:B4 and insert a chart. Change its type to **Pie**. Then insert a second chart from the same cells and make it a **Bar** chart.",
       "Compare the two. Expected: in the pie, the slices for B and C together cover more than half the circle. In the bars, A’s bar is only a little longer than B’s. On a phone, the chart type is in the chart’s edit options; names differ a little between apps and versions."
     ]},
@@ -273,8 +271,8 @@ ICA.addUnit({
     ]},
     {id:"t3u4-l1-x8", after:3, type:"explain", q:"A friend shows the sales of six products as a pie chart and asks whether product C or D sold more; the two are close. Explain why a sorted bar chart would answer the question better.", hint:"Which encodings do people judge most accurately?", model:"A chart turns numbers into things you can see. People judge positions along a shared scale most accurately. Angles and areas are harder. In the pie, C and D have nearly equal angles and areas, so the difference is hard to see. In a bar chart every bar starts from the same baseline. You compare where the ends fall on one scale, and sorting the bars shows the ranking at a glance. Pies suit a few parts of one whole, not close comparisons.", points:["Says positions on a shared scale are read more accurately than angles or areas", "Explains that the close slices are hard to compare in the pie", "Says bars share a baseline and scale", "Mentions that sorting shows the ranking"]}
    ],
-   apply:{intro:"Use a pie, or decide against one, for real data. The task **works on a phone**.", tasks:[
-     {t:"Pie or bars for your own whole? (works on a phone, about 15 minutes)", how:["Find a whole that splits into parts: how you spent a day (hours of sleep, work, travel, other), a monthly budget, or the answers to a single-choice question.","Check the parts add up to the whole. If they don’t, a pie is the wrong chart.","Work out each part’s share and angle, in Python or a spreadsheet. Check that the angles add up to 360°.","Make the chart your answers point to: a pie if there are five parts or fewer and the point is a simple fraction, otherwise sorted bars."], write:"Your parts, their angles, and which chart you chose and why."}
+   apply:{intro:"Use a pie, or decide against one, for real data.", tasks:[
+     {t:"Pie or bars for your own whole?", how:["Find a whole that splits into parts: how you spent a day (hours of sleep, work, travel, other), a monthly budget, or the answers to a single-choice question.","Check the parts add up to the whole. If they don’t, a pie is the wrong chart.","Work out each part’s share and angle, in Python or a spreadsheet. Check that the angles add up to 360°.","Make the chart your answers point to: a pie if there are five parts or fewer and the point is a simple fraction, otherwise sorted bars."], write:"Your parts, their angles, and which chart you chose and why."}
    ], proof:"A whole split into parts, with each share and angle worked out, and a chart you chose for a stated reason."},
    read:[
      {book:"wilke", where:"Chapter 10, “Visualizing proportions” (Section 10.1 “A case for pie charts”)"},
@@ -293,7 +291,6 @@ ICA.addUnit({
    learn:[
     {h:"How are the values spread out?", body:[
       {lead:"Some questions are not about single values but about all of them together: where most of them are, and how far they spread."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is four Your turn tasks (three in the Python Lab, one on the Formula Lab’s Practice sheet or in a spreadsheet app), the Try questions, the check questions and an Apply task. Everything **works on a phone**. The Apply task asks you to type 40 numbers, which takes about 10 minutes on a phone. A second, optional Apply task adds about 15 minutes.",
       "How values are spread out is called their [[distribution]]. Typical questions: Do most deliveries arrive quickly? Are there two groups of patients? How long is the tail of very slow cases?",
       "The table in Digital Foundations Unit 9 (“Charts that tell the truth”) gave the chart for this job: a [[histogram-chart|histogram]]. It splits the number line into equal ranges called **bins**. Then it draws one bar per bin, as tall as the number of values that fall into it.",
       "Two things make a histogram different from a bar chart. Its bins follow the number line in order, so you never sort them. And its bars touch, because the bins sit side by side with no gaps between them.",
@@ -320,12 +317,12 @@ ICA.addUnit({
         "The last line prints the bin start, a bar of `#` signs and the count. `str(start).rjust(2)` turns the number into text two characters wide, so 0 and 10 line up."
       ]},
       "The last line is indented four spaces, not eight. It belongs to the outer loop, so it runs once per bin, after the inner loop has counted.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `bins.py` and run it. Compare the counts with the worked example: they should match, with three extra empty bins at 45, 50 and 55.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Change `width = 5` to `width = 10` and run it again. Expected:",
       {ex:" 0 ################# 17\n10 ##### 5\n20 ###### 6\n30 ########## 10\n40 ## 2\n50  0", label:"Expected output", mono:true},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Change the width to `30` and run it once more. Write down the counts. Then answer: which of the three widths shows the two groups of patients best, and which one hides them? The answer is on the next card."
     ]},
     {h:"Choosing a bin width", body:[
@@ -347,7 +344,7 @@ ICA.addUnit({
         "The second pair, `A$2:A$11, \"<\"&C2+10`, is the second condition: “less than the bin start plus 10”. Together they make the boundary rule.",
         "If your app uses semicolons between the parts of a formula, type `;` instead of each `,`."
       ]},
-      {h:"Your turn 4 · works on a phone · about 12 minutes"},
+      {h:"Your turn 4"},
       {lab:"practice", t:"Your turn 4: count bins on the blank Practice sheet"},
       "Open the Formula Lab’s **Practice sheet** (the link above), a blank sheet with no task, or use the Google Sheets or Excel app. On the Practice sheet, tap a cell, type, then tap **Enter**. Type `Minutes` in A1 and these 10 values in A2:A11: 3, 4, 6, 8, 9, 12, 24, 27, 31, 33. Type `Bin start` in C1 and 0, 10, 20, 30 in C2:C5. In D2, type the COUNTIFS formula above. Then copy it down to D5: on the Practice sheet, tap D2, then tap **Copy down ↓** three times (each tap copies the formula one row further down); in an app, copy D2 and paste it into D3:D5. Expected:",
       {ex:"C (Bin start)   D (Count)\n0               5\n10              1\n20              2\n30              2", label:"Expected result", mono:true},
@@ -405,10 +402,10 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build the full histogram from this lesson in a spreadsheet. It **works on a phone**, but typing 40 values takes about 10 minutes there.", tasks:[
-     {t:"Build a histogram by hand and try three bin widths (works on a phone, about 30 minutes)", app:{
+     {t:"Build a histogram by hand and try three bin widths", app:{
        all:["Type the 40 waiting times from the worked example into A2:A41, with the heading `Minutes` in A1.","In C1 type `Bin start`, then 0, 5, 10 … up to 55 in C2:C13.","In D1 type `Count`. In D2 type `=COUNTIFS(A$2:A$41,\">=\"&C2,A$2:A$41,\"<\"&C2+5)` and copy it down to D13. (If your app uses semicolons between arguments, type semicolons instead of the commas.)","Check D2:D13 against the worked example: 3, 14, 5, 0, 1, 5, 7, 3, 2, then 0, 0, 0. They add up to 40.","Select C1:D13 and insert a column chart. If your app draws the bin starts as a second set of bars, set C2:C13 as the axis labels in the chart settings, or delete the heading in C1 and make the chart again. A column chart leaves small gaps between the bars; a true histogram has none, but the counts are the same.","Now try 10-minute bins (starts 0, 10 … 50 and `+10` in the formula) and 30-minute bins (starts 0 and 30, and `+30`). Which width shows the two groups best?"]
      }, write:"What did each bin width show or hide?"},
-     {t:"Optional: a histogram of your own numbers (works on a phone, about 15 minutes)", how:["Collect 20 or more numbers of one kind: the minutes of your phone calls this week, the prices in a shopping receipt, daily step counts.","Count them into bins in Python (change `waits` in `bins.py` to your own list) or with COUNTIFS.","Try at least two widths and describe the shape in one sentence."], write:"Your data, the widths you tried, and one sentence about the shape."}
+     {t:"Optional: a histogram of your own numbers", how:["Collect 20 or more numbers of one kind: the minutes of your phone calls this week, the prices in a shopping receipt, daily step counts.","Count them into bins in Python (change `waits` in `bins.py` to your own list) or with COUNTIFS.","Try at least two widths and describe the shape in one sentence."], write:"Your data, the widths you tried, and one sentence about the shape."}
    ], proof:"A hand-built histogram tried at three bin widths, with counts that add up to 40, and (optional) a histogram of your own numbers with a sentence about its shape."},
    read:[
      {book:"wilke", where:"Chapter 7, “Visualizing distributions: Histograms and density plots” (Section 7.1 “Visualizing a single distribution”)"}
@@ -426,12 +423,11 @@ ICA.addUnit({
    learn:[
     {h:"Two measures together: scatterplots", body:[
       {lead:"A scatterplot shows two quantities for the same records, one dot per record."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks (one in a spreadsheet app, two in the Python Lab), the Try questions, the check questions and an Apply task. Everything **works on a phone**.",
       "In a [[scatterplot]], one quantity is the position across, and the other is the position up. Each dot is one record: one tree (trunk width across, height up), or one student (hours studied across, test score up). Both encodings are positions on a shared scale, so scatterplots are read accurately.",
       "Look for three things: the **direction** (do the dots rise or fall from left to right?), **clusters** (separate clouds of dots), and [[outlier|outliers]] (dots far from the rest).",
       "When hundreds of dots pile on top of each other, the crowded areas look no darker than the empty ones. Wilke suggests making the dots partly see-through, so that crowded areas look darker. Another fix is to move each dot by a tiny random amount, so that dots on the same spot separate.",
       {warn:"Dots that rise together show that two things go together. They don’t show that one causes the other. Digital Foundations Unit 9 made the same point with ice cream and sunburn: hot weather drives both. Unit 5 of this track measures how strongly two quantities go together."},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "In the Google Sheets or Excel app, type `Hours` and `Score` in A1:B1, then six students: 1 and 52, 2 and 58, 3 and 61, 4 and 70, 5 and 72, 6 and 80. Select A1:B7 and insert a chart. Change its type to **Scatter**. Expected: six dots climbing from bottom left to top right, with hours across the bottom.",
       "If your app puts a line through the dots or shows two series, the type is not Scatter yet. Look in the chart’s edit options for the chart type again."
     ]},
@@ -458,10 +454,10 @@ ICA.addUnit({
         "`v / top * 20` turns each value into a bar length out of 20. `round()` makes it a whole number of signs.",
         "The last two lines run the function twice. `max(riverside)` is the biggest value in the list, 7.9."
       ]},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above `panels.py` and run it. Expected: both panels have a longest bar of 20 signs, so Old Mill looks as busy as Riverside.",
       {ex:"Riverside\n  ############# 5.2\n  ############## 5.6\n  ############### 6.1\n  ################# 6.8\n  ################### 7.4\n  #################### 7.9\nOld Mill\n  #################### 3.0\n  ################### 2.8\n  ################### 2.9\n  ################# 2.6\n  ################ 2.4\n  ############### 2.2", label:"Expected output", mono:true},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Now give both panels the same axis. In the last two lines, replace `max(riverside)` and `max(old_mill)` with `8`, so both are scaled to 8 thousand. Run it. Expected: Riverside’s bars stay about the same, and Old Mill’s bars shrink to 6 to 8 signs.",
       {ex:"Riverside\n  ############# 5.2\n  ############## 5.6\n  ############### 6.1\n  ################# 6.8\n  ################## 7.4\n  #################### 7.9\nOld Mill\n  ######## 3.0\n  ####### 2.8\n  ####### 2.9\n  ###### 2.6\n  ###### 2.4\n  ###### 2.2", label:"Expected output", mono:true},
       "One shared top value, one shared scale. Now the panels tell the truth: by August, Riverside has more than three times Old Mill’s visitors (7.9 against 2.2 thousand)."
@@ -527,9 +523,9 @@ ICA.addUnit({
       {t:"Fix the axes, color and labels", why:"Polish comes last, once the chart type is right."}
     ]}
    ],
-   apply:{intro:"Use the workflow on real charts and real data. Both tasks **work on a phone**.", tasks:[
-     {t:"Name the question behind five real charts (works on a phone, about 20 minutes)", how:["Find five charts in news articles, reports, apps or your workplace.","For each, write the question it answers in one sentence and the chart family it belongs to.","Note one chart where a different type would answer the question better, and which type you would use."], write:"Five questions, and one chart you would redesign."},
-     {t:"Small multiples of your own (works on a phone, about 15 minutes)", how:["Pick two or three groups you can count over five or six periods: steps per day for two people, spending per week in two shops, visitors on each weekday at two places.","Change the lists and names in `panels.py` and add a third `panel()` line if you have a third group.","Run it once with each panel’s own `max()`, then once with one shared top value. Write down which version tells the truth about the differences."], write:"Your groups, and what changed when the panels shared one scale."}
+   apply:{intro:"Use the workflow on real charts and real data.", tasks:[
+     {t:"Name the question behind five real charts", how:["Find five charts in news articles, reports, apps or your workplace.","For each, write the question it answers in one sentence and the chart family it belongs to.","Note one chart where a different type would answer the question better, and which type you would use."], write:"Five questions, and one chart you would redesign."},
+     {t:"Small multiples of your own", how:["Pick two or three groups you can count over five or six periods: steps per day for two people, spending per week in two shops, visitors on each weekday at two places.","Change the lists and names in `panels.py` and add a third `panel()` line if you have a third group.","Run it once with each panel’s own `max()`, then once with one shared top value. Write down which version tells the truth about the differences."], write:"Your groups, and what changed when the panels shared one scale."}
    ], proof:"Five real charts with the questions they answer, and your own small multiples printed with separate and shared scales."},
    read:[
      {book:"wilke", where:"Chapter 12, “Visualizing associations among two or more quantitative variables” (Section 12.1 “Scatterplots”), and Chapter 13, “Visualizing time series and other functions of an independent variable” (Section 13.1 “Individual time series”)"},
@@ -548,7 +544,6 @@ ICA.addUnit({
    learn:[
     {h:"Bars start at zero: the principle of proportional ink", body:[
       {lead:"In Digital Foundations Unit 9, the lesson “Charts that tell the truth” gave a rule: start a bar chart’s value axis at zero. Here is the principle behind it. It also tells you when the rule doesn’t apply."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks in the Python Lab, the Try questions, the check questions and an Apply task. Everything **works on a phone** except one Apply task, which has a phone alternative.",
       "In that lesson you measured a cut-off axis. Bars of 52 and 48 on an axis starting at 45 were 7 and 3 units tall, so A looked 2.33 times as big. Really, A was only about 8% bigger. An axis that doesn’t start at zero is called a [[truncated-axis|truncated axis]].",
       "Wilke explains why this misleads with a principle from Carl Bergstrom and Jevin West, the **[[proportional-ink|principle of proportional ink]]**: the size of each shaded area must be in proportion to the value it shows. In plain words, twice the value means twice the ink.",
       "A bar shows its value twice: by where it ends and by how long it is. If the bars start at 9,700 instead of 0, each end is still in the right place. But the length now shows only “how far above 9,700”, an arbitrary number. Our eyes read the length, so the chart says two different things at once.",
@@ -561,9 +556,9 @@ ICA.addUnit({
       {code:['feb = 9800','mar = 10150','start = 9700','print("Looks", round((mar - start) / (feb - start), 2), "times as big")','print("Really", round(mar / feb, 2), "times as big")'].join("\n"), lang:"py", label:"looks.py", pylab:"pl-hello"},
       {ex:"Looks 4.5 times as big\nReally 1.04 times as big", label:"What it prints", mono:true},
       "`mar - start` is the length of March’s bar when the axis starts at `start`. Dividing it by February’s bar length gives how many times as long it looks. `round(…, 2)` keeps two decimal places.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `looks.py` and run it. Then change `start = 9700` to `start = 0` and run it again. Expected: both lines say **1.04**. With a zero baseline, what the reader sees matches the data.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Try `start = 9000`. Before you run it, guess: will March look more or less than 4.5 times as big? Then run it. Expected: `Looks 1.44 times as big`. The closer the start is to the data, the bigger the exaggeration.",
       {h:"Show the change itself"},
       "Proportional ink doesn’t stop you showing a small change. If the change is the story, chart the change: one bar of +350, starting at zero. Wilke charts the change in median income between two years this way, with bars going down from zero for decreases. Every bar is honest, because what it measures is the change."
@@ -577,7 +572,7 @@ ICA.addUnit({
         "**Label the axis start clearly.** Readers should see at a glance that it starts at 80, not 0.",
         "**Don’t sneak the bars back.** A thick stick from the axis to each dot brings length back as a claim about the value. If you draw sticks, start them at zero."
       ]},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Press **Clear** in the Scratchpad and type this dot plot of the bus routes. The second line prints the axis labels: two spaces, then 80, 85, 90 and 95 with 8 spaces between each pair. Don’t type the four spaces at the start of the last two lines: the Lab adds them after the colon at the end of the `for` line.",
       {code:['on_time = {"A": 93, "B": 91, "C": 88, "D": 86, "E": 84, "F": 81}','print("  80        85        90        95")','for route in on_time:','    gap = (on_time[route] - 80) * 2','    print(route, " " * gap + "o", on_time[route])'].join("\n"), lang:"py", label:"Type this: dots.py"},
       "`gap` is how many spaces go before the dot: 2 spaces for each point above 80. So 80 is at the left edge, and every route’s dot is on the same scale. Run it. Expected:",
@@ -632,13 +627,13 @@ ICA.addUnit({
     {id:"t3u4-l2-x8", after:3, type:"explain", q:"Explain why a bar chart’s value axis must start at zero, but a line chart of a patient’s temperature over a day can start at 36 °C.", model:"Under the principle of proportional ink, shaded areas must be in proportion to the values they show. A bar shows its value by its length, so if the axis starts above zero, the lengths show only the part above the cut-off and differences look exaggerated. A line shows values by position and change by slope; no length or area claims to be the value. Since 0 °C means nothing for a human body, an axis from about 36 to 39 °C makes a fever visible. The axis start should still be labeled.", points:["States the principle of proportional ink", "Explains that a bar’s length is read as its value", "Explains that a line shows values by position and slope, not length", "Says zero is meaningless for body temperature, so zooming in is honest if labeled"]}
    ],
    apply:{intro:"Use the bus-route numbers from this lesson (routes A to F: 93, 91, 88, 86, 84, 81) or data of your own. The first task **needs a computer**: the phone apps have few axis settings. **Phone only?** Use `looks.py` from this lesson instead: set `feb` and `mar` to 81 and 93 (routes F and A) and try `start = 80` and `start = 0`. It measures the same exaggeration.", tasks:[
-     {t:"Set the axis start yourself, then put it back to zero (needs a computer, about 15 minutes)", app:{
+     {t:"Set the axis start yourself, then put it back to zero (needs a computer)", app:{
        ms:["Type the routes and percentages in A1:B7 (headings `Route` and `On time %`) and insert a **Clustered Bar** chart.","Right-click the value axis and choose **Format Axis**. Under **Axis Options**, find **Bounds** and type 80 in **Minimum**.","Notice how much bigger the differences look. Then set **Minimum** back to 0 (or click **Reset**).","For a version that may honestly start at 80, make a dot plot. Change the chart type to **Line with Markers**. Then in **Format Data Series → Fill & Line**, set the line to **No line**, so only the dots remain. Set the minimum to 80 and add an axis title that says where it starts. (These steps are for desktop Excel. Excel for the web has fewer axis options.)"],
        google:["Type the routes and percentages in A1:B7 and choose **Insert → Chart**, then **Bar chart**.","Double-click the chart. In the **Chart editor**, open **Customize** and find the value axis (for a bar chart it may be listed as the horizontal axis). Type 80 in **Min**.","Notice how much bigger the differences look. Then clear **Min** or set it back to 0.","For a version that may honestly start at 80, change the chart type to **Scatter chart** or a **Line chart** with points and no line. Set **Min** to 80 and add an axis title that says where it starts."],
        libre:["Type the routes and percentages in A1:B7 and insert a **Bar** chart.","Double-click the chart to edit it, right-click the value axis and choose **Format Axis**.","On the **Scale** tab, uncheck **Automatic** next to **Minimum** and type 80. Notice how the differences grow.","Set the minimum back to 0 (or check **Automatic** again). For a version that may honestly start at 80, change the chart type to **Line → Points Only** (a dot plot). Set the minimum to 80 and add an axis title that says so."],
        apple:["Type the routes and percentages in a table and add a **2D** bar chart.","With the chart selected, open the **Format** sidebar, click **Axis**, then the **Value** button.","In the **Axis Scale** section, type 80 as the minimum. Notice how the differences grow.","Set the minimum back to 0. Numbers has no simple dot-plot setting, so for the dot-plot version use `dots.py` from Your turn 3."]
      }, appNote:"Phone only? Use `looks.py` from this lesson instead: set `feb` and `mar` to 81 and 93 (routes F and A) and try `start = 80` and `start = 0`. It measures the same exaggeration.", write:"How many times longer did Route A’s bar look than Route F’s with the axis at 80? With it at 0?"},
-     {t:"Check the axis of three real charts (works on a phone, about 10 minutes)", how:["Find three charts with a value axis: in the news, a bank or fitness app, or a report.","For each, find the lowest number on the value axis and say whether the chart uses bars, a filled area, a line or dots.","If bars or a filled area start above zero, work out how many times bigger the biggest bar looks than the smallest, and how many times bigger it really is."], write:"Three charts, where each axis starts, and whether that is honest."}
+     {t:"Check the axis of three real charts", how:["Find three charts with a value axis: in the news, a bank or fitness app, or a report.","For each, find the lowest number on the value axis and say whether the chart uses bars, a filled area, a line or dots.","If bars or a filled area start above zero, work out how many times bigger the biggest bar looks than the smallest, and how many times bigger it really is."], write:"Three charts, where each axis starts, and whether that is honest."}
    ], proof:"A bar chart you cut off at 80 and then fixed (or the same measurement in Python), and three real charts with their axis starts checked."},
    read:[
      {book:"wilke", where:"Chapter 17, “The principle of proportional ink” (Section 17.1 “Visualizations along linear axes”)"},
@@ -657,7 +652,6 @@ ICA.addUnit({
    learn:[
     {h:"Adding steps and multiplying steps", body:[
       {lead:"On an ordinary axis, each step adds the same amount. On a log scale, each step multiplies by the same amount."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is four Your turn tasks (three in the Python Lab, one in a spreadsheet app), the Try questions, the check questions and an Apply task. Everything **works on a phone** except one Apply task, which has a phone alternative.",
       "An ordinary axis is called **linear**: 0, 1,000, 2,000, 3,000. Each step adds 1,000. On a [[log-scale|logarithmic (log) scale]], each step multiplies by the same number, called the **factor**: 1, 10, 100, 1,000 (a factor of 10), or 50, 100, 200, 400 (a factor of 2).",
       {fig:'<svg viewBox="0 0 340 458"><text x="170" y="18" text-anchor="middle">Members of an online group (invented):</text><text x="170" y="34" text-anchor="middle">doubling every month</text><text class="s" x="190" y="60" text-anchor="middle">Linear scale</text><path class="d-soft" d="M58,200 L322,200" stroke-width="1"/><text class="s" x="52" y="204" text-anchor="end">0</text><path class="d-soft" d="M58,160 L322,160" stroke-width="1"/><text class="s" x="52" y="164" text-anchor="end">1,000</text><path class="d-soft" d="M58,120 L322,120" stroke-width="1"/><text class="s" x="52" y="124" text-anchor="end">2,000</text><path class="d-soft" d="M58,80 L322,80" stroke-width="1"/><text class="s" x="52" y="84" text-anchor="end">3,000</text><path class="d-lup" d="M58,198 L102,196 L146,192 L190,184 L234,168 L278,136 L322,72" fill-opacity="0" stroke-width="2.5"/><circle class="d-lup" cx="58" cy="198" r="3.5" stroke-width="2"/><circle class="d-lup" cx="102" cy="196" r="3.5" stroke-width="2"/><circle class="d-lup" cx="146" cy="192" r="3.5" stroke-width="2"/><circle class="d-lup" cx="190" cy="184" r="3.5" stroke-width="2"/><circle class="d-lup" cx="234" cy="168" r="3.5" stroke-width="2"/><circle class="d-lup" cx="278" cy="136" r="3.5" stroke-width="2"/><circle class="d-lup" cx="322" cy="72" r="3.5" stroke-width="2"/><path class="d-ink" d="M58,68 L58,200 L322,200" fill="none" stroke-width="1.5"/><text class="s" x="58" y="219" text-anchor="middle">Jan</text><text class="s" x="102" y="219" text-anchor="middle">Feb</text><text class="s" x="146" y="219" text-anchor="middle">Mar</text><text class="s" x="190" y="219" text-anchor="middle">Apr</text><text class="s" x="234" y="219" text-anchor="middle">May</text><text class="s" x="278" y="219" text-anchor="middle">Jun</text><text class="s" x="322" y="219" text-anchor="middle">Jul</text><text class="s" x="190" y="248" text-anchor="middle">Log scale: each gridline is ×2</text><path class="d-soft" d="M58,408 L322,408" stroke-width="1"/><text class="s" x="52" y="412" text-anchor="end">50</text><path class="d-soft" d="M58,383.3 L322,383.3" stroke-width="1"/><text class="s" x="52" y="387.3" text-anchor="end">100</text><path class="d-soft" d="M58,358.7 L322,358.7" stroke-width="1"/><text class="s" x="52" y="362.7" text-anchor="end">200</text><path class="d-soft" d="M58,334 L322,334" stroke-width="1"/><text class="s" x="52" y="338" text-anchor="end">400</text><path class="d-soft" d="M58,309.3 L322,309.3" stroke-width="1"/><text class="s" x="52" y="313.3" text-anchor="end">800</text><path class="d-soft" d="M58,284.7 L322,284.7" stroke-width="1"/><text class="s" x="52" y="288.7" text-anchor="end">1,600</text><path class="d-soft" d="M58,260 L322,260" stroke-width="1"/><text class="s" x="52" y="264" text-anchor="end">3,200</text><path class="d-lup" d="M58,408 L102,383.3 L146,358.7 L190,334 L234,309.3 L278,284.7 L322,260" fill-opacity="0" stroke-width="2.5"/><circle class="d-lup" cx="58" cy="408" r="3.5" stroke-width="2"/><circle class="d-lup" cx="102" cy="383.3" r="3.5" stroke-width="2"/><circle class="d-lup" cx="146" cy="358.7" r="3.5" stroke-width="2"/><circle class="d-lup" cx="190" cy="334" r="3.5" stroke-width="2"/><circle class="d-lup" cx="234" cy="309.3" r="3.5" stroke-width="2"/><circle class="d-lup" cx="278" cy="284.7" r="3.5" stroke-width="2"/><circle class="d-lup" cx="322" cy="260" r="3.5" stroke-width="2"/><path class="d-ink" d="M58,256 L58,408 L322,408" fill="none" stroke-width="1.5"/><text class="s" x="58" y="427" text-anchor="middle">Jan</text><text class="s" x="102" y="427" text-anchor="middle">Feb</text><text class="s" x="146" y="427" text-anchor="middle">Mar</text><text class="s" x="190" y="427" text-anchor="middle">Apr</text><text class="s" x="234" y="427" text-anchor="middle">May</text><text class="s" x="278" y="427" text-anchor="middle">Jun</text><text class="s" x="322" y="427" text-anchor="middle">Jul</text><text class="s" x="170" y="448" text-anchor="middle">Steady doubling looks like a straight line.</text></svg>', alt:"Two line charts of invented online-group membership doubling every month: 50, 100, 200, 400, 800, 1,600 and 3,200 from January to July. On a linear axis from 0 to 3,000 the line hugs the bottom and then shoots up. On a log axis with gridlines at each doubling, the same values form a straight line.", cap:"Growth by the same percentage each month: a curve on a linear scale, a straight line on a log scale."},
       "Wilke gives two main reasons to use a log scale:",
@@ -673,7 +667,7 @@ ICA.addUnit({
       {code:['import math','print(math.log10(100))','print(math.log10(5000 / 50))'].join("\n"), lang:"py", label:"steps.py", pylab:"pl-hello"},
       {ex:"2.0\n2.0", label:"What it prints", mono:true},
       "Both answers are 2: 1 to 100 is two steps of ×10, and so is 50 to 5,000, because 5,000 ÷ 50 = 100. On a log axis, only the ratio counts, not where you start.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `steps.py`. Add a fourth line: `print(math.log10(30000 / 30))`. Before you run it, work out the answer: how many times do you multiply 30 by 10 to reach 30,000? Then run it. Expected: the last line shows **3.0**."
     ]},
     {h:"Doubling, drawn two ways", body:[
@@ -681,7 +675,7 @@ ICA.addUnit({
       {code:['members = [50, 100, 200, 400, 800, 1600, 3200]','for m in members:','    print(str(m).rjust(4), "#" * (m // 100))'].join("\n"), lang:"py", label:"linear.py", pylab:"pl-hello"},
       {ex:"  50 \n 100 #\n 200 ##\n 400 ####\n 800 ########\n1600 ################\n3200 ################################", label:"What it prints", mono:true},
       "The early months almost vanish, and the last bar shoots off. That is the curve in the figure, turned on its side.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above `linear.py`. Now make it a log scale. Add `import math` as a new first line. Then change the last line so that the bar uses the number of doublings instead of the number of members:",
       {code:'    print(str(m).rjust(4), "#" * round(math.log2(m / 50) * 4))', lang:"py", label:"The new last line"},
       "`math.log2(m / 50)` counts how many times 50 doubles to reach `m`: 0 for 50, 1 for 100, 2 for 200. Times 4, each doubling adds four signs. Run it. Expected:",
@@ -713,9 +707,9 @@ ICA.addUnit({
       {code:['loaves = [400, 405, 412, 418, 424, 430, 436, 440]','for x in loaves:','    print(round(x / loaves[0] * 100))'].join("\n"), lang:"py", label:"index.py", pylab:"pl-hello"},
       {ex:"100\n101\n103\n104\n106\n108\n109\n110", label:"What it prints", mono:true},
       "`loaves[0]` is the first item in the list (Python counts from 0), so every value is divided by week 1. The fourth line shows 104, not 105: 418 ÷ 400 × 100 = 104.5, and Python’s `round()` rounds an exact half to the nearest even number. A spreadsheet’s `ROUND` would give 105, and without rounding a spreadsheet shows 104.5 (as in Your turn 4). Any of these is fine for a chart.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Tap **Try in Python Lab** above `index.py`. Change the first line (it starts `loaves = [`) to the website visits: `loaves = [1000, 1250, 1500, 1800, 2100, 2400, 2700, 3000]`. (The name `loaves` is now wrong, but the program still works. If you like, rename it to `visits` everywhere: there are three `loaves` in the program.) Run it. Expected: **100, 125, 150, 180, 210, 240, 270, 300**.",
-      {h:"Your turn 4 · works on a phone · about 12 minutes"},
+      {h:"Your turn 4"},
       "In the Google Sheets or Excel app, type `Week`, `Loaves` and `Visits` in A1:C1. Type weeks 1 to 8 in A2:A9, the loaves in B2:B9 and the visits in C2:C9 (both lists are above). In D1 type `Loaves index` and in D2 type `=B2/B$2*100`. In E1 type `Visits index` and in E2 type `=C2/C$2*100`. Copy D2:E2 down to row 9: select D2:E2 (tap D2, then drag the handle at its corner to E2), copy, then select D3:E9 the same way and paste. On the Practice sheet, tap D2 and tap **Copy down ↓** seven times, then do the same from E2.",
       "Expected: D3 shows **101.25**, D9 shows **110** and E9 shows **300**. `B$2` keeps the row fixed when the formula is copied down, so every row divides by week 1. If every row shows 100, the `$` is missing: the copy in D3 has become `=B3/B3*100`, which divides each week by itself.",
       "Then select D1:E9 and insert a line chart. The app numbers the points 1 to 8, which are the weeks. One axis, two lines, both starting at 100: visits tripled while loaves rose 10%.",
@@ -763,13 +757,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Switch a real chart to a log scale and index two series. The first task **needs a computer**. **Phone only?** Instead of the first task, use the log version of `linear.py` from Your turn 2. Change the list to numbers that double, or grow by the same percentage, and check that the bars grow by equal steps.", tasks:[
-     {t:"Switch a chart to a log scale (needs a computer, about 10 minutes)", app:{
+     {t:"Switch a chart to a log scale (needs a computer)", app:{
        ms:["Type `Month` and `Members` in A1:B1, then Jan to Jul with 50, 100, 200, 400, 800, 1600, 3200, and insert a line chart.","Right-click the vertical axis, choose **Format Axis**, and check **Logarithmic scale** under **Axis Options**.","The curve becomes a straight line. Add “(log scale)” to the axis title."],
        google:["Type the months and member counts in A1:B8 and insert a **Line chart**.","In the **Chart editor**, open **Customize → Vertical axis** and check **Log scale**.","The curve becomes a straight line. Add “(log scale)” to the axis title under **Chart & axis titles**."],
        libre:["Type the months and member counts in A1:B8 and insert a **Line** chart.","Double-click the chart, right-click the y-axis and choose **Format Axis**.","On the **Scale** tab, check **Logarithmic scale** and click **OK**. Add “(log scale)” to the axis title."],
        apple:["Type the months and member counts and add a **2D** line chart.","Open the **Format** sidebar, click **Axis**, then **Value**.","In **Axis Scale**, choose **Logarithmic** from the scale menu (it shows **Linear** by default). Add “(log scale)” to the axis name."]
      }, appNote:"Phone only? Use the log version of `linear.py` from Your turn 2. Change the list to numbers that double, or grow by the same percentage, and check that the bars grow by equal steps."},
-     {t:"Index two series of your own (works on a phone, about 15 minutes)", how:["Pick two things measured over the same six to eight periods, in different units: your weekly steps and your weekly hours of sleep, or a club’s members and its donations.","Index both to 100 at the first period, in Python (`index.py`) or with `=B2/B$2*100` in a spreadsheet.","Chart the two indexes as one line chart on one axis.","Write one sentence comparing their growth, such as “Donations rose 50% while members rose 20%”."], write:"Your two series, their last index values, and your sentence."}
+     {t:"Index two series of your own", how:["Pick two things measured over the same six to eight periods, in different units: your weekly steps and your weekly hours of sleep, or a club’s members and its donations.","Index both to 100 at the first period, in Python (`index.py`) or with `=B2/B$2*100` in a spreadsheet.","Chart the two indexes as one line chart on one axis.","Write one sentence comparing their growth, such as “Donations rose 50% while members rose 20%”."], write:"Your two series, their last index values, and your sentence."}
    ], proof:"A log-scale chart with its scale labeled (or the Python version), and two series of your own indexed to 100 on one axis."},
    read:[
      {book:"wilke", where:"Chapter 3, “Coordinate systems and axes”, Section 3.2 “Nonlinear axes”"},
@@ -788,7 +782,6 @@ ICA.addUnit({
    learn:[
     {h:"Color has a job", body:[
       {lead:"Before you pick colors, decide what the color is for. Wilke names three jobs, and each needs a different kind of [[colour-palette|palette]], the set of colors a chart uses."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks in the Web Lab, the Try questions, the check questions and an Apply task. Everything **works on a phone**.",
       {list:[
         "**To tell groups apart** when they have no order (countries, species, teams): use a [[qualitative-palette|qualitative palette]] of clearly different colors. None of them should stand out or suggest an order.",
         "**To show values** (income, temperature, rent): use a [[sequential-palette|sequential palette]] that runs from light to dark. Or use a [[diverging-palette|diverging palette]] when values run in two directions from a meaningful middle.",
@@ -812,12 +805,12 @@ ICA.addUnit({
         "`<p>` … `</p>` makes a paragraph: here, one bar with the text 10 in it.",
         "`style=\"…\"` gives that one paragraph a style. `background:` sets the color behind its text."
       ]},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Open the Web Lab’s **Blank page** (the link below). In its **HTML** tab, delete what is there and type these three lines. Use the Lab’s own `\"` key: curly quotes (“ ”) from a phone keyboard don’t work in code.",
-      {lab:"wl-scratch", t:"Web Lab: Blank page (works on a phone)"},
+      {lab:"wl-scratch", t:"Web Lab: Blank page"},
       {code:['<p style="background:hsl(210,60%,85%)">10</p>','<p style="background:hsl(210,60%,65%)">20</p>','<p style="background:hsl(210,60%,45%)">30</p>'].join("\n"), lang:"html", label:"Type this: a sequential palette"},
       "Expected: the **Preview** updates as you type and shows three blue bars, from pale to strong. Only the lightness changes, so the eye reads them as low, middle and high. That is a sequential palette.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Now make the three bars three unordered groups. Change the hues to `30`, `120` and `270`, and give all three the same lightness, `65%`. Expected: an orange, a green and a purple bar of similar strength. None looks like “more” than the others. That is a qualitative palette."
     ]},
     {h:"Sequential and diverging scales", body:[
@@ -834,7 +827,7 @@ ICA.addUnit({
         "**Loud, saturated fills.** Large areas of strong color are tiring to look at and pull the eye away from the data. Save strong colors for small marks and highlights."
       ]},
       {tip:"A quick test for any sequential scale: look at it in grayscale (Lesson 8 shows how on a phone). If the grays don’t run steadily from light to dark, the scale will mislead."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Make a highlight palette. Change the first two bars to gray with `hsl(0,0%,80%)`: saturation 0% means no color at all. Make the third bar strong with `hsl(20,80%,50%)`. Then add a fourth gray bar with the text `40`. Expected: three pale gray bars and one strong orange bar. Your eye goes straight to the orange one, even though it isn’t the biggest number.",
       "That last point matters: a highlight tells readers where to look. Use it for the thing your title talks about, and nothing else."
     ]},
@@ -874,8 +867,8 @@ ICA.addUnit({
       {v:15, tol:0, why:"15 is the size of each step. The fourth lightness is 60 − 15 = 45."}
     ]}
    ],
-   apply:{intro:"Look at the colors in real charts. The task **works on a phone**.", tasks:[
-     {t:"What job does each color do? (works on a phone, about 15 minutes)", how:["Find three charts or maps that use color: a weather map, a news chart, an app’s report.","For each, say the job of the color: telling groups apart, showing values (sequential or diverging), or highlighting.","Check each against the pitfalls: too many colors, a rainbow scale, loud fills.","For one chart, write the palette you would use instead, as `hsl()` values, and try it in the Web Lab."], write:"Three charts, the job of their colors, and your better palette for one of them."}
+   apply:{intro:"Look at the colors in real charts.", tasks:[
+     {t:"What job does each color do?", how:["Find three charts or maps that use color: a weather map, a news chart, an app’s report.","For each, say the job of the color: telling groups apart, showing values (sequential or diverging), or highlighting.","Check each against the pitfalls: too many colors, a rainbow scale, loud fills.","For one chart, write the palette you would use instead, as `hsl()` values, and try it in the Web Lab."], write:"Three charts, the job of their colors, and your better palette for one of them."}
    ], proof:"Three real charts with the job of their colors named, and one palette of your own tried in the Web Lab."},
    read:[
      {book:"wilke", where:"Chapter 4, “Color scales” (Sections 4.1 “Color as a tool to distinguish”, 4.2 “Color to represent data values” and 4.3 “Color as a tool to highlight”)"},
@@ -894,7 +887,6 @@ ICA.addUnit({
    learn:[
     {h:"Color-vision deficiency", body:[
       {lead:"People with color-vision deficiency still see colors. They confuse particular pairs."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks (one on your phone’s settings, two in the Python Lab), the Try questions, the check questions and an Apply task. Everything **works on a phone**.",
       "The most common types make reds and greens hard to tell apart. A rarer type affects blues, so some blue and green pairs can look alike. Seeing no color at all is very rare. (The Codex entry {{colour-in-charts}} gives the medical names.)",
       "Wilke’s advice by palette type, from Lesson 7:",
       {list:[
@@ -907,7 +899,7 @@ ICA.addUnit({
     ]},
     {h:"The grayscale test", body:[
       "One test works everywhere: look at the chart in gray. If it still works, color isn’t carrying the meaning alone. Computers can also simulate color-vision deficiency: Chrome’s developer tools have a setting called **Emulate vision deficiencies** (the Apply task shows how).",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Turn on grayscale for your whole phone, look at the figures in this lesson and in Lesson 7, then turn it off again.",
       {list:[
         "**iPhone:** **Settings → Accessibility → Display & Text Size → Color Filters**. Turn on **Color Filters** and choose **Grayscale**.",
@@ -928,11 +920,11 @@ ICA.addUnit({
       {code:['def light(code):','    total = 0','    for i, weight in [(0, 0.2126), (2, 0.7152), (4, 0.0722)]:','        c = int(code[i:i + 2], 16) / 255','        if c <= 0.04045:','            c = c / 12.92','        else:','            c = ((c + 0.055) / 1.055) ** 2.4','        total += weight * c','    return total','','def contrast(a, b):','    la = light(a)','    lb = light(b)','    return round((max(la, lb) + 0.05) / (min(la, lb) + 0.05), 2)','','print(contrast("F0E442", "FFFFFF"))'].join("\n"), lang:"py", label:"contrast.py", pylab:"pl-hello"},
       {ex:"1.32", label:"What it prints", mono:true},
       "The last line compares Okabe–Ito yellow (`F0E442`) with white (`FFFFFF`). The answer, 1.32:1, is far below 3:1. Yellow is color-blind safe, but a thin yellow line on white is almost invisible.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above `contrast.py`. Add two lines at the end, at the left edge, and run it:",
       {code:['print(contrast("0072B2", "FFFFFF"))','print(contrast("595959", "FFFFFF"))'].join("\n"), lang:"py", label:"Type this at the end"},
       "Expected: **5.19** for Okabe–Ito blue on white (passes 3:1 and 4.5:1) and **7.0** for dark gray `595959` on white, a safe color for text.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Check five Okabe–Ito colors in one go. Add a loop at the end. Press [[kbd:Enter]] after the colon, and the Lab indents the second line for you:",
       {code:['for color in ["E69F00", "56B4E9", "009E73", "0072B2", "D55E00"]:','    print(color, contrast(color, "FFFFFF"))'].join("\n"), lang:"py", label:"Type this at the end"},
       "Run it. Which colors fail the 3:1 rule for lines on white? The answer is on the next card."
@@ -1012,8 +1004,8 @@ ICA.addUnit({
     {id:"t3u4-l3-x8", after:5, type:"explain", q:"A line chart uses a red line and a green line for two regions, with a legend in the corner. Explain why it may fail some readers, and how you would fix it.", model:"The most common color-vision deficiencies make reds and greens hard to tell apart, so some readers can’t match each line to the legend. Color is also the only clue, and accessibility guidance says it mustn’t be. I’d label each line directly at its end. I’d add a second clue, such as different marker shapes or line styles. I’d switch to a color-blind-safe pair such as blue and orange, with enough contrast against the background. Then I’d check the chart in grayscale.", points:["Says red and green are hard to tell apart for the most common color-vision deficiencies", "Says color shouldn’t be the only way information is shown", "Suggests direct labels or redundant coding (shapes, line styles)", "Suggests a safer palette and testing in grayscale or a simulator"]}
    ],
    apply:{intro:"Test a real chart for color-vision deficiency, grayscale and contrast. Use any chart from earlier lessons, or the three-park data: Riverside 5.2, 5.6, 6.1, 6.8, 7.4, 7.9; Hilltop 4.1, 4.3, 4.2, 4.6, 4.8, 5.1; Old Mill 3.0, 2.8, 2.9, 2.6, 2.4, 2.2 (March to August).", tasks:[
-     {t:"Check the contrast of your chart colors (works on a phone, about 15 minutes)", how:["Find the hex codes of your chart’s colors. In a spreadsheet’s color menu, choose the custom color option to see them. Or use the Okabe–Ito codes from the Codex entry {{colour-in-charts}}.","Check each color against your background with `contrast.py`, or with a free contrast checker such as [WebAIM’s Contrast Checker](https://webaim.org/resources/contrastchecker/), which works in a phone browser.","Lines and bars need at least 3:1; text at least 4.5:1. Note which colors fail.","For each failing color, choose a darker shade, check again, and change it in your chart."], write:"Your colors, their contrast ratios, and what you changed."},
-     {t:"Simulate color-vision deficiency (needs a computer, about 10 minutes)", how:{
+     {t:"Check the contrast of your chart colors", how:["Find the hex codes of your chart’s colors. In a spreadsheet’s color menu, choose the custom color option to see them. Or use the Okabe–Ito codes from the Codex entry {{colour-in-charts}}.","Check each color against your background with `contrast.py`, or with a free contrast checker such as [WebAIM’s Contrast Checker](https://webaim.org/resources/contrastchecker/), which works in a phone browser.","Lines and bars need at least 3:1; text at least 4.5:1. Note which colors fail.","For each failing color, choose a darker shade, check again, and change it in your chart."], write:"Your colors, their contrast ratios, and what you changed."},
+     {t:"Simulate color-vision deficiency (needs a computer)", how:{
        win:["These steps are for Chrome on Windows 10 or 11. Open the chart in Chrome: drag the image file into a Chrome tab, or open the online sheet.","Press [[kbd:F12]] to open developer tools, then [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:P]], type `rendering` and choose **Show Rendering**.","In **Emulate vision deficiencies**, try each option, including the red–green ones (protanopia, deuteranopia).","Note which series became hard to tell apart."],
        mac:["Open the chart image in Chrome (drag it into a tab).","Press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]] to open developer tools, then [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:P]], type `rendering` and choose **Show Rendering**.","In **Emulate vision deficiencies**, try each option.","Note which series became hard to tell apart."],
        chromeos:["Open the chart image in Chrome.","Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]] for developer tools, then [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:P]], type `rendering` and choose **Show Rendering**.","In **Emulate vision deficiencies**, try each option.","Note which series became hard to tell apart."],
@@ -1037,7 +1029,6 @@ ICA.addUnit({
    learn:[
     {h:"A field guide to chart tricks", body:[
       {lead:"Most misleading charts don’t get the numbers wrong. They make choices about how the numbers are drawn."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is four Your turn tasks (in the Python Lab, or with a calculator), the Try questions, the check questions and an Apply task. Everything **works on a phone**.",
       "Digital Foundations Unit 6 showed how true numbers can give false impressions ({{misleading-numbers}}), and Unit 1 of this track covered the number side: rates, and start dates picked to tell a story ([[cherry-picking]]). Here are the tricks that belong to the drawing, each with its fix:",
       {table:[
         ["Trick","What it does","Honest fix"],
@@ -1061,7 +1052,7 @@ ICA.addUnit({
         "**Python:** `25 ** 0.5` gives `5.0`. `**` means “to the power of”, and the power 0.5 is the square root.",
         "**Spreadsheet:** `=SQRT(25)` gives 5. It works in Excel, Google Sheets, LibreOffice Calc and the Formula Lab’s blank **Practice sheet** (the link below)."
       ]},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Work out √2 and √3 one of these three ways. Expected: about **1.414** and **1.732**. In the Python Lab’s Scratchpad, type `print(2 ** 0.5)` and `print(3 ** 0.5)` on two lines; it shows `1.4142135623730951` and `1.7320508075688772`. On the Practice sheet, tap A1, type `=SQRT(2)` and tap **Enter**, then type `=SQRT(3)` in A2.",
       {lab:"practice", t:"Your turn 1 (spreadsheet way): the blank Practice sheet"}
     ]},
@@ -1069,7 +1060,7 @@ ICA.addUnit({
       "Circles, squares and icons are read by their area, and area grows with the width times itself. Double a circle’s radius (the distance from its center to its edge), and its area is 2 × 2 = 4 times bigger. A value that doubled is then drawn twice as big as it should be.",
       {fig:'<svg viewBox="0 0 340 254"><text x="170" y="18" text-anchor="middle">Showing 10 and 20 with circles</text><circle class="d-sage" cx="52" cy="120" r="30" stroke-width="2"/><circle class="d-sage" cx="160" cy="120" r="42.4" stroke-width="2"/><circle class="d-rose" cx="270" cy="120" r="60" stroke-width="2"/><text x="52" y="124" text-anchor="middle">10</text><text x="160" y="124" text-anchor="middle">20</text><text x="270" y="124" text-anchor="middle">20?</text><text class="s" x="52" y="210" text-anchor="middle">r = 30</text><text class="s" x="160" y="210" text-anchor="middle">r = 42 (×1.41)</text><text class="s" x="270" y="210" text-anchor="middle">r = 60 (×2)</text><text class="s" x="160" y="228" text-anchor="middle">Area ×2: honest</text><text class="s" x="270" y="228" text-anchor="middle">Area ×4: drawn</text><text class="s" x="270" y="243" text-anchor="middle">four times as big</text></svg>', alt:"Three circles. A green circle of radius 30 labeled 10. A green circle of radius 42, 1.41 times wider, labeled 20 and marked area times 2, honest. A rose circle of radius 60, twice as wide, labeled 20 with a question mark and marked area times 4, drawn four times as big.", cap:"To double the area, multiply the radius by √2 ≈ 1.41, not by 2."},
       {ex:"To show 10 and 20 honestly, the area must double.\nSo the radius grows by √2 ≈ 1.41: from 30 to 30 × 1.41 ≈ 42.4.\n\nIn general:\nnew radius = old radius × √(new value ÷ old value)", label:"Worked example: sizing circles honestly", mono:true},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "A club with 25 members is drawn as a circle of radius 10 mm. How big should the circle for a club of 64 members be? In the Scratchpad, type `print(10 * (64 / 25) ** 0.5)` and run it. Expected: **16.0**. Check: 64 ÷ 25 = 2.56, and √2.56 = 1.6, so the radius grows by 1.6, not by 2.56.",
       "Many chart tools scale bubbles by area automatically. But a picture resized by hand is easy to get wrong. And even honest areas are harder to compare than lengths (Lesson 1). So for precise comparisons, use bars or dots."
     ]},
@@ -1086,12 +1077,12 @@ ICA.addUnit({
         "**Smoothing.** A smoothed trend line is a summary, not the data. Wilke warns that the same data can be smoothed in many different ways, so show the points too."
       ]},
       {ex:"New choir members per month: 40, 30, 20, 10\nRunning total:               40, 70, 90, 100\n\nThe running total climbs every month, while sign-ups have fallen by three quarters (from 40 to 10).", label:"Worked example: a running total hides a slowdown", mono:true},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Press **Clear** in the Scratchpad and type this program. It keeps a running total, like the worked example. The Lab indents the last two lines for you after the colon at the end of the `for` line.",
       {code:['new = [40, 30, 20, 10]','total = 0','for n in new:','    total += n','    print(n, total)'].join("\n"), lang:"py", label:"Type this: running.py"},
       "`total += n` adds each month to the total so far. Run it. Expected:",
       {ex:"40 40\n30 70\n20 90\n10 100", label:"Expected output", mono:true},
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "A fundraiser shows only a running total: 60, 110, 150, 175, 190. To find each month’s amount, subtract each total from the next one. Press **Clear** and type:",
       {code:['totals = [60, 110, 150, 175, 190]','print(totals[0])','for i in range(1, len(totals)):','    print(totals[i] - totals[i - 1])'].join("\n"), lang:"py", label:"Type this: months.py"},
       "`totals[0]` is the first total, which is also the first month’s amount. `range(1, len(totals))` counts 1, 2, 3, 4: one number for each later month. `totals[i] - totals[i - 1]` is this total minus the one before. Run it. Expected: **60, 50, 40, 25, 15**, one per line. The money raised fell every month, though the running total kept rising.",
@@ -1133,8 +1124,8 @@ ICA.addUnit({
       {v:15, tol:0, why:"15 is week 3 (60 − 45). Week 4 is 70 − 60."}
     ]}
    ],
-   apply:{intro:"Put the field guide to work on a real chart. The task **works on a phone**.", tasks:[
-     {t:"Audit a published chart with the field guide (works on a phone, about 20 minutes)", how:["Find a chart in the news, a report or social media that makes a strong claim.","Go through the field-guide table: axis start, areas or icons, 3D, time window, running totals, totals or rates, shared scales, two y axes.","For each problem you find, write the fix in one line.","If you can find the original data, make the fixed version, in a spreadsheet or as a Python text chart."], write:"The chart, the problems you found and your fixes."}
+   apply:{intro:"Put the field guide to work on a real chart.", tasks:[
+     {t:"Audit a published chart with the field guide", how:["Find a chart in the news, a report or social media that makes a strong claim.","Go through the field-guide table: axis start, areas or icons, 3D, time window, running totals, totals or rates, shared scales, two y axes.","For each problem you find, write the fix in one line.","If you can find the original data, make the fixed version, in a spreadsheet or as a Python text chart."], write:"The chart, the problems you found and your fixes."}
    ], proof:"An audited chart with each problem and its fix."},
    read:[
      {book:"wilke", where:"Chapter 17, “The principle of proportional ink”, Section 17.3 “Direct area visualizations”, and Chapter 26, “Don’t go 3D”"},
@@ -1153,7 +1144,6 @@ ICA.addUnit({
    learn:[
     {h:"Uncertainty: the missing ingredient", body:[
       {lead:"When we see a point drawn in one place, we read it as exact. Yet nearly every number from a sample, survey or measurement is uncertain."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks in the Python Lab, the Try questions, the check questions and an Apply task. Everything **works on a phone** except one Apply task, which has a phone alternative.",
       "Wilke opens his chapter on uncertainty with that warning. Unit 1 of this track, in the lesson “How sure? And who is missing?”, showed how to read uncertain numbers in the news: an estimate comes with a [[margin-of-error|margin of error]], and estimate ± margin gives a range. A [[confidence-interval|confidence interval]] is a range made by a method that catches the true value most of the time, such as 95 times in 100 ({{estimates-uncertainty-news}}).",
       "Leaving uncertainty out of a chart can mislead as much as a cut-off axis. Two poll results of 48% and 51% look like a clear lead, until you learn that each could be about 3 [[percentage-point|percentage points]] off.",
       {ex:"Plan A: 48% ± 3  →  45% to 51%\nPlan B: 51% ± 3  →  48% to 54%\n\nThe ranges overlap a lot. The poll can’t tell which plan is ahead.", label:"Worked example: two estimates as ranges", mono:true},
@@ -1171,7 +1161,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 324"><text x="170" y="18" text-anchor="middle">Hours of sleep, 25 people (invented)</text><circle class="d-softf" cx="58.8" cy="50" r="3.2"/><circle class="d-softf" cx="58.8" cy="43" r="3.2"/><circle class="d-softf" cx="64.6" cy="50" r="3.2"/><circle class="d-softf" cx="116.4" cy="50" r="3.2"/><circle class="d-softf" cx="116.4" cy="43" r="3.2"/><circle class="d-softf" cx="133.7" cy="50" r="3.2"/><circle class="d-softf" cx="145.2" cy="50" r="3.2"/><circle class="d-softf" cx="156.7" cy="50" r="3.2"/><circle class="d-softf" cx="162.5" cy="50" r="3.2"/><circle class="d-softf" cx="162.5" cy="43" r="3.2"/><circle class="d-softf" cx="162.5" cy="36" r="3.2"/><circle class="d-softf" cx="179.8" cy="50" r="3.2"/><circle class="d-softf" cx="191.3" cy="50" r="3.2"/><circle class="d-softf" cx="197" cy="50" r="3.2"/><circle class="d-softf" cx="202.8" cy="50" r="3.2"/><circle class="d-softf" cx="202.8" cy="43" r="3.2"/><circle class="d-softf" cx="208.6" cy="50" r="3.2"/><circle class="d-softf" cx="208.6" cy="43" r="3.2"/><circle class="d-softf" cx="214.3" cy="50" r="3.2"/><circle class="d-softf" cx="214.3" cy="43" r="3.2"/><circle class="d-softf" cx="214.3" cy="36" r="3.2"/><circle class="d-softf" cx="220.1" cy="50" r="3.2"/><circle class="d-softf" cx="243.1" cy="50" r="3.2"/><circle class="d-softf" cx="254.6" cy="50" r="3.2"/><circle class="d-softf" cx="260.4" cy="50" r="3.2"/><text class="s" x="170" y="70" text-anchor="middle">Each dot is one person</text><text class="s" x="30" y="100">Mean ± 1 SD (spread of people)</text><path class="d-rose" d="M116.6,116 L231.4,116 M116.6,110 L116.6,122 M231.4,110 L231.4,122" stroke-width="2.5" fill-opacity="0"/><circle class="d-inkf" cx="174" cy="116" r="4"/><text class="s" x="239.4" y="120">6.0–8.0</text><text class="s" x="30" y="150">Mean ± 1 SE (precision of the mean)</text><path class="d-lup" d="M162.5,166 L185.5,166 M162.5,160 L162.5,172 M185.5,160 L185.5,172" stroke-width="2.5" fill-opacity="0"/><circle class="d-inkf" cx="174" cy="166" r="4"/><text class="s" x="193.5" y="170">6.8–7.2</text><text class="s" x="30" y="200">95% confidence interval for the mean</text><path class="d-sage" d="M150.3,216 L197.7,216 M150.3,210 L150.3,222 M197.7,210 L197.7,222" stroke-width="2.5" fill-opacity="0"/><circle class="d-inkf" cx="174" cy="216" r="4"/><text class="s" x="205.7" y="220">6.6–7.4</text><path class="d-ink" d="M30,244 L318,244" stroke-width="1.5"/><path class="d-ink" d="M58.8,244 L58.8,249" stroke-width="1"/><text class="s" x="58.8" y="262" text-anchor="middle">5</text><path class="d-ink" d="M116.4,244 L116.4,249" stroke-width="1"/><text class="s" x="116.4" y="262" text-anchor="middle">6</text><path class="d-ink" d="M174,244 L174,249" stroke-width="1"/><text class="s" x="174" y="262" text-anchor="middle">7</text><path class="d-ink" d="M231.6,244 L231.6,249" stroke-width="1"/><text class="s" x="231.6" y="262" text-anchor="middle">8</text><path class="d-ink" d="M289.2,244 L289.2,249" stroke-width="1"/><text class="s" x="289.2" y="262" text-anchor="middle">9</text><text class="s" x="170" y="278" text-anchor="middle">Hours</text><text class="s" x="170" y="298" text-anchor="middle">Same data, three very different bars.</text><text class="s" x="170" y="313" text-anchor="middle">Always say which one you drew.</text></svg>', alt:"A strip of 25 dots showing invented hours of sleep from 5.0 to 8.5, mean 7.0. Below it are three error bars around the mean. Mean plus or minus one standard deviation runs from 6.0 to 8.0. Mean plus or minus one standard error runs from 6.8 to 7.2. The 95% confidence interval for the mean runs from 6.6 to 7.4.", cap:"Three error bars from the same data."},
       {ex:"25 people’s sleep: average 7.0 hours, SD 1.0 hour.\n\nAverage ± 1 SD:   6.0 to 8.0 hours. This describes people:\n                  most individuals sleep in this range.\nSE = 1.0 ÷ √25 = 1.0 ÷ 5 = 0.2\nAverage ± 1 SE:   6.8 to 7.2\n95% interval:     7.0 ± 2 × 0.2 = 6.6 to 7.4\n\nSame data: the SD bar is five times as long as the SE bar.", label:"Worked example: three error bars from one sample", mono:true},
       "Wilke’s rule: whenever you use error bars, say what they show, in the legend or caption. “Error bars show 95% confidence intervals” takes one line.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Three groups of people recorded their sleep. This program works out a 95% interval for each group’s average. Tap **Try in Python Lab** and run it.",
       {code:['groups = {"A": [7.0, 1.0, 25], "B": [6.4, 1.2, 36], "C": [7.5, 0.9, 16]}','for g in groups:','    mean, sd, n = groups[g]','    margin = 2 * sd / n ** 0.5','    print(g, round(margin, 2), round(mean - margin, 2), "to", round(mean + margin, 2))'].join("\n"), lang:"py", label:"intervals.py", pylab:"pl-hello"},
       "Each group is a list of three numbers: the average, the SD and n. `mean, sd, n = groups[g]` puts the three numbers into three names at once. `n ** 0.5` is √n, so the `margin =` line works out 2 × SD ÷ √n: twice the SE. Expected:",
@@ -1181,7 +1171,7 @@ ICA.addUnit({
     {h:"Overlap isn’t the test", body:[
       "A common rule of thumb says “if the error bars overlap, the difference isn’t real”. Wilke calls such rules unreliable. The careful check is a range for the **difference** itself.",
       "For two separate groups, the margin of the difference is bigger than either margin alone. When both margins are the same, it is about 1.4 times as big (√2 ≈ 1.41). Unit 1 of this track made the same point about changes between two polls.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Two independent groups have averages of 20 and 25, each with a 95% margin of ±3. Press **Clear** and type this program:",
       {code:['a = 20','b = 25','margin = 3','print("A:", a - margin, "to", a + margin)','print("B:", b - margin, "to", b + margin)','diff_margin = margin * 2 ** 0.5','print("Difference:", round(b - a - diff_margin, 2), "to", round(b - a + diff_margin, 2))'].join("\n"), lang:"py", label:"Type this: overlap.py"},
       "Run it. Do the two ranges overlap? Does the range for the difference include 0? The answer is on the next card."
@@ -1241,14 +1231,14 @@ ICA.addUnit({
       ["A dashboard describing how much individual customers spend","Bars or a histogram of the spread of individuals","The question is about individuals, not the precision of an average."]
     ]}
    ],
-   apply:{intro:"Show uncertainty in a chart of your own. The first task **needs a computer**; the second **works on a phone**. **Phone only?** Instead of the first task, draw the three intervals as text with `intervals.py` from Your turn 1 (its **Try in Python Lab** button). Add a new first line, `print(\"  6.0       6.5       7.0       7.5       8.0\")`, with 7 spaces between the numbers. In the last line, keep its four spaces at the start and replace the rest with `print(g, \" \" * round((mean - margin - 6) * 20) + \"-\" * round(margin * 20) + \"o\" + \"-\" * round(margin * 20))`. Each hour is 20 characters wide, the `-` signs run from the low end to the high end of the interval, and `o` is the average. Expected: A’s `o` is under 7.0, B’s line starts at the left edge, and C’s line is furthest right. Write your caption saying what the lines show.", tasks:[
-     {t:"Add error bars that show your own margins (needs a computer, about 15 minutes)", app:{
+   apply:{intro:"Show uncertainty in a chart of your own. The first task **needs a computer**. **Phone only?** Instead of the first task, draw the three intervals as text with `intervals.py` from Your turn 1 (its **Try in Python Lab** button). Add a new first line, `print(\"  6.0       6.5       7.0       7.5       8.0\")`, with 7 spaces between the numbers. In the last line, keep its four spaces at the start and replace the rest with `print(g, \" \" * round((mean - margin - 6) * 20) + \"-\" * round(margin * 20) + \"o\" + \"-\" * round(margin * 20))`. Each hour is 20 characters wide, the `-` signs run from the low end to the high end of the interval, and `o` is the average. Expected: A’s `o` is under 7.0, B’s line starts at the left edge, and C’s line is furthest right. Write your caption saying what the lines show.", tasks:[
+     {t:"Add error bars that show your own margins (needs a computer)", app:{
        ms:["Make a small table: groups A, B, C in A2:A4, averages 7.0, 6.4, 7.5 in B2:B4, SDs 1.0, 1.2, 0.9 in C2:C4 and sizes 25, 36, 16 in D2:D4, with headings in row 1. In E2 type `=2*C2/SQRT(D2)` and copy it to E4. Expected: 0.4, 0.4, 0.45.","Insert a column chart of A1:B4. Click the chart, click the **Chart Elements** button (+), point to **Error Bars** and choose **More Options**. (On a Mac: **Chart Design → Add Chart Element → Error Bars → More Error Bars Options**.)","In **Format Error Bars**, under **Error Amount**, choose **Custom**. Click **Specify Value** and select E2:E4 for both the positive and negative error values.","Add a caption or text box: “Error bars show approximate 95% confidence intervals (± 2 SE).”"],
        google:["Make the same table and margin column (`=2*C2/SQRT(D2)` in E2, copied to E4; expected 0.4, 0.4, 0.45). Insert a **Column chart** of the groups and averages.","In the **Chart editor**, open **Customize → Series** and check **Error bars**.","Google Sheets offers a constant or percentage amount, the same for every bar. Type 0.45 to see the idea, and say in the caption that it is the largest of the three margins. For margins that differ by bar, use desktop Excel or LibreOffice Calc, which can read them from cells.","Add a subtitle saying what the error bars show."],
        libre:["Make the same table and margin column (`=2*C2/SQRT(D2)` in E2, copied to E4; expected 0.4, 0.4, 0.45). Insert a **Column** chart of A1:B4.","Double-click the chart to edit it and choose **Insert → Y Error Bars**.","Choose **Cell Range**, click the shrink button next to **Positive (+)** and select E2:E4; check **Same value for both**. Click **OK**.","Add a subtitle (**Insert → Titles**) saying what the error bars show."],
        apple:["Make the same table and margin column (`=2*C2/SQRT(D2)` in E2, filled down; expected 0.4, 0.4, 0.45). Add a **2D** column chart of the groups and averages.","Select the chart, open the **Format** sidebar and click **Series**.","Open **Error Bars**, choose a type, then choose a **Fixed Value** and type the margin. Numbers may apply one value to the whole series; if so, say so in the caption.","Add a caption saying what the error bars show."]
      }, appNote:"Phone only? Draw the three intervals as text with `intervals.py` from Your turn 1 (its **Try in Python Lab** button). Add a new first line, `print(\"  6.0       6.5       7.0       7.5       8.0\")`, with 7 spaces between the numbers. In the last line, keep its four spaces at the start and replace the rest with `print(g, \" \" * round((mean - margin - 6) * 20) + \"-\" * round(margin * 20) + \"o\" + \"-\" * round(margin * 20))`. Each hour is 20 characters wide, the `-` signs run from the low end to the high end of the interval, and `o` is the average. Expected: A’s `o` is under 7.0, B’s line starts at the left edge, and C’s line is furthest right. Write your caption saying what the lines show.", write:"Your caption."},
-     {t:"Say one uncertain number three ways (works on a phone, about 15 minutes)", how:["Pick an estimate with a margin, from a poll, a weather forecast or your own data.","Write it as a range in words (“between … and …, most likely around …”).","Draw it as a frequency picture: shade the matching number of squares in a 10 × 10 grid, on paper or with `#` and `.` signs in Python.","Write the caption you would put under a chart with error bars."], write:"Your three versions."}
+     {t:"Say one uncertain number three ways", how:["Pick an estimate with a margin, from a poll, a weather forecast or your own data.","Write it as a range in words (“between … and …, most likely around …”).","Draw it as a frequency picture: shade the matching number of squares in a 10 × 10 grid, on paper or with `#` and `.` signs in Python.","Write the caption you would put under a chart with error bars."], write:"Your three versions."}
    ], proof:"A chart with your own error bars and a caption saying what they show (or the Python version), and one estimate shown in words, as a frequency picture and as a caption."},
    read:[
      {book:"wilke", where:"Chapter 16, “Visualizing uncertainty” (Sections 16.1 “Framing probabilities as frequencies”, 16.2 “Visualizing the uncertainty of point estimates” and 16.3 “Visualizing the uncertainty of curve fits”)", note:"The chapter’s comparison of two kinds of interval goes beyond this lesson; Unit 7 of this track covers confidence intervals properly."}
@@ -1266,7 +1256,6 @@ ICA.addUnit({
    learn:[
     {h:"Titles that say the point", body:[
       {lead:"Readers look at the title first. Make it tell them what to see."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks in the Python Lab, the Try questions, the check questions and an Apply task. Everything **works on a phone** except one Apply task, which has a phone alternative.",
       "The checklist in Digital Foundations Unit 9 (“Charts that tell the truth”) asked for a title that says what the chart shows, such as “Cake sales by type, October 2026”, rather than “Chart 1”. That is a good start. This lesson goes one step further.",
       "Wilke: every figure needs a title, and its job is to say what the figure is about **and the point it makes**. It doesn’t have to be a full sentence, but short sentences that make a clear claim work well. Don’t begin with “This figure shows…”.",
       "The UK Government Analysis Function recommends **two titles**. The main title states the point: a **statement title**. The **subtitle** says what the data are, where and when. It also advises putting titles in the text of the page, not only inside the chart image, so that screen readers and search tools can use them (Lesson 12).",
@@ -1301,13 +1290,13 @@ ICA.addUnit({
       {code:['def chart(title, subtitle, data, source):','    print(title)','    print(subtitle)','    for name in data:','        print(name.ljust(8), "#" * (data[name] // 50), data[name])','    print("Source:", source)','','repairs = {"Central": 950, "Harbor": 620, "Hill": 480, "Market": 300}','chart("Repairs", "", repairs, "invented data")'].join("\n"), lang:"py", label:"chart.py", pylab:"pl-hello"},
       {ex:"Repairs\n\nCentral  ################### 950\nHarbor   ############ 620\nHill     ######### 480\nMarket   ###### 300\nSource: invented data", label:"What it prints", mono:true},
       "The empty line under the title is the empty subtitle, `\"\"`. Each `#` stands for 50 repairs.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `chart.py` and run it. “Repairs” is a label, not a point, and the subtitle is empty. Change the last line so that it gives a statement title and a subtitle. For example:",
       {code:'chart("Central fixed more bikes than any other workshop", "Bike repairs in March 2026, four workshops", repairs, "invented data")', lang:"py", label:"A new last line"},
       "Run it. Expected: your two titles on the first two lines, then the same bars and source.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Write your own statement title for the same data, one that is true of the chart. Is Central’s number more than Market’s three times over? Check before you write it: 950 ÷ 300 ≈ 3.2. So “Central fixed more than three times as many bikes as Market” is true. Run your version and read it as a busy reader would.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Now add an annotation: a note next to the biggest bar. This version of `chart.py` builds each bar as a line of text first, so it can add a note to it. It also has the title from Your turn 1. Changing the indented lines yourself is fiddly on a phone, so tap **Try in Python Lab** above it instead of typing:",
       {code:['def chart(title, subtitle, data, source):','    print(title)','    print(subtitle)','    for name in data:','        line = name.ljust(8) + " " + "#" * (data[name] // 50) + " " + str(data[name])','        if data[name] == max(data.values()):','            line = line + " <- busiest"','        print(line)','    print("Source:", source)','','repairs = {"Central": 950, "Harbor": 620, "Hill": 480, "Market": 300}','chart("Central fixed more bikes than any other workshop", "Bike repairs in March 2026, four workshops", repairs, "invented data")'].join("\n"), lang:"py", label:"chart2.py", pylab:"pl-hello"},
       {ol:[
@@ -1358,7 +1347,7 @@ ICA.addUnit({
     {id:"t3u4-l5-x8", after:2, type:"explain", q:"A chart of the share of buses running on time each month in 2025 is titled “Bus punctuality”. Punctuality rose after a new schedule in April. Explain why the title is weak and what a better title and subtitle would do.", model:"“Bus punctuality” only names the topic, so readers, especially busy ones, must work out the point for themselves. A statement title says what to see, for example “More buses ran on time after the April schedule change”, and it must be true of the chart. A subtitle then gives the details: what was measured, where, when and in what units, such as “Share of buses within 5 minutes of schedule, by month, 2025”. Both belong in the page text too, not only inside the image.", points:["Says the title names the topic but not the point", "Gives a statement title that says what readers should see", "Says the subtitle gives what, where, when and units", "Notes that the title must be supported by the chart (or should be in the text, not only the image)"]}
    ],
    apply:{intro:"Finish one chart properly with titles and notes. Use a chart from earlier lessons, or the library data: January to December 2025 visits (thousands) 4.2, 4.4, 4.6, 4.5, 4.8, 2.9, 1.6, 4.9, 5.4, 5.6, 5.8, 6.1. The task **needs a computer** for full control of titles; the phone apps have fewer settings. **Phone only?** Use `chart2.py` from Your turn 3 (its **Try in Python Lab** button). Replace the `repairs = {…}` line with the library data as whole numbers of hundreds: `repairs = {\"Jan\": 42, \"Feb\": 44, \"Mar\": 46, \"Apr\": 45, \"May\": 48, \"Jun\": 29, \"Jul\": 16, \"Aug\": 49, \"Sep\": 54, \"Oct\": 56, \"Nov\": 58, \"Dec\": 61}`. Change `// 50` to `// 4` so the bars fit on a phone. To put the note on the summer closure, change `max` to `min` and `busiest` to `summer closure`. Then change the last line: a statement title, a subtitle with the units (“hundreds”) and a source. Expected: 12 bars, with `<- summer closure` after Jul’s bar of 16.", tasks:[
-     {t:"Give a chart a statement title, a subtitle and axis titles (needs a computer, about 15 minutes)", app:{
+     {t:"Give a chart a statement title, a subtitle and axis titles (needs a computer)", app:{
        ms:["Click the chart, click the **Chart Elements** button (+) and check **Chart Title** and **Axis Titles**. (On a Mac or in Excel for the web, use **Chart Design → Add Chart Element**, or the **Chart** tab.)","Click the title and type your statement title. Excel has no separate subtitle box, so put the subtitle on a second line or in the document text above the chart.","Click each axis title and type what it shows with units, such as “Visits (thousands)”.","Type the source note in the document under the chart, or in a text box."],
        google:["Double-click the chart and open **Customize → Chart & axis titles**.","Choose **Chart title** from the drop-down and type your statement title; then choose **Chart subtitle** and type the subtitle.","Choose **Vertical axis title** and type what it shows with units.","Type the source note in a cell under the chart, or in the document you paste it into."],
        libre:["Double-click the chart to edit it and choose **Insert → Titles**.","Type your statement title in **Title** and the subtitle in **Subtitle**.","Type the axis titles in **Y axis** (and **X axis** if needed), then click **OK**.","Type the source note in a cell under the chart."],
@@ -1382,7 +1371,6 @@ ICA.addUnit({
    learn:[
     {h:"Charts for people who can’t see them", body:[
       {lead:"Some readers can’t see your chart: they use a screen reader, or the image doesn’t load. They need the same message in text."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks in the Python Lab, the Try questions, the check questions and an Apply task. Everything **works on a phone** except one optional Apply task.",
       "Digital Foundations covered [[alt-text|alt text]] for images ({{alt-text}}): a short text description that a **screen reader** reads aloud. A screen reader is an app that reads the screen aloud for people who are blind or have low vision. Charts need a little more than a photo does:",
       {list:[
         "**Short alt text**: the chart type, what it shows, and the main message with key numbers, in one to three sentences.",
@@ -1403,9 +1391,9 @@ ICA.addUnit({
         "`f\"…\"` is an **f-string**: Python puts the value of each `{…}` into the text. `{len(visits)}` becomes 4.",
         "`{visits[top]:,}` adds a thousands separator, so 18200 prints as 18,200."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above `alt.py` and run it. Compare the output with the expected text above.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "The Science museum had a big exhibition. In the first line, change `\"Science\": 9100` to `\"Science\": 19500` and run it again. Expected:",
       {ex:"Bar chart of visitors to 4 museums in 2025.\nScience had the most, 19,500, about 1.1 times as many as Harbor (18,200).\nFull figures are in the table below.", label:"Expected output", mono:true},
       "The text rebuilt itself: a new leader, a new second place, a new ratio. But read it as a human would. “About 1.1 times as many” is correct but clumsy; “slightly more than Harbor” reads better. Code saves work, but always read what it wrote before you publish it."
@@ -1417,7 +1405,7 @@ ICA.addUnit({
         "Text is left-aligned. Numbers are **right-aligned**, with the same number of decimal places, so the ones, tens and hundreds line up.",
         "A table’s caption goes **above** it. (A figure’s caption goes below.)"
       ]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Print the museum data as a table. Press **Clear** and type this program. The Lab indents the last line for you after the colon at the end of the `for` line.",
       {code:['visits = {"Harbor": 18200, "Science": 9100, "Art": 7400, "Rail": 5300}','print("Museum".ljust(8), "Visitors".rjust(8))','for name in visits:','    print(name.ljust(8), f"{visits[name]:,}".rjust(8))'].join("\n"), lang:"py", label:"Type this: table.py"},
       "`.ljust(8)` pads text on the right, so the names line up on the left. `.rjust(8)` pads on the left, so the numbers line up on the right. Run it. Expected:",
@@ -1495,9 +1483,9 @@ ICA.addUnit({
       {t:"Once the chart is final, write the alt text and add the data table", why:"Written last, so they describe exactly what the finished chart shows and says."}
     ]}
    ],
-   apply:{intro:"Finish one chart for every reader. The first task **works on a phone**; the second is optional and easier on a computer.", tasks:[
-     {t:"Write alt text and a data table for one chart (works on a phone, about 20 minutes)", how:["Pick a chart you made in this unit, or the library data from Lesson 11.","Write alt text in one to three sentences: chart type, what it shows, the main message and key numbers. Use the worked example as a model.","Make a data table of the values, with numbers right-aligned. In Python, change the data in `table.py`; in a spreadsheet, set the number column to align right.","If your app has an alt-text field, attach the alt text there too: in Excel, right-click the chart and choose **View Alt Text** (some versions say **Edit Alt Text**); in Google Sheets on a computer, open the chart’s ⋮ menu and choose **Alt text**; in LibreOffice Calc, right-click the chart and choose **Description…** (newer versions may call it **Alt Text**). Otherwise, put it in the document next to the chart."], write:"Your alt text."},
-     {t:"Optional: try a free chart tool (easier on a computer, about 20 minutes)", how:["Open Datawrapper, Flourish or RAWGraphs in a browser. They work best on a larger screen; on a phone, read along instead.","Paste a small table of data that isn’t private and choose a chart type. Add a statement title, a subtitle, a source note and alt text where the tool has fields for them.","Look for the tool’s color-blind or accessibility checks, and its export or publish options. Before publishing, check what the free plan makes public.","Compare the result with your spreadsheet chart: what was easier, and what was missing?"], write:"Which tool would you use next time, and why?"}
+   apply:{intro:"Finish one chart for every reader. The second task is optional and easier on a computer.", tasks:[
+     {t:"Write alt text and a data table for one chart", how:["Pick a chart you made in this unit, or the library data from Lesson 11.","Write alt text in one to three sentences: chart type, what it shows, the main message and key numbers. Use the worked example as a model.","Make a data table of the values, with numbers right-aligned. In Python, change the data in `table.py`; in a spreadsheet, set the number column to align right.","If your app has an alt-text field, attach the alt text there too: in Excel, right-click the chart and choose **View Alt Text** (some versions say **Edit Alt Text**); in Google Sheets on a computer, open the chart’s ⋮ menu and choose **Alt text**; in LibreOffice Calc, right-click the chart and choose **Description…** (newer versions may call it **Alt Text**). Otherwise, put it in the document next to the chart."], write:"Your alt text."},
+     {t:"Optional: try a free chart tool (easier on a computer)", how:["Open Datawrapper, Flourish or RAWGraphs in a browser. They work best on a larger screen; on a phone, read along instead.","Paste a small table of data that isn’t private and choose a chart type. Add a statement title, a subtitle, a source note and alt text where the tool has fields for them.","Look for the tool’s color-blind or accessibility checks, and its export or publish options. Before publishing, check what the free plan makes public.","Compare the result with your spreadsheet chart: what was easier, and what was missing?"], write:"Which tool would you use next time, and why?"}
    ], proof:"Alt text and a data table for one of your charts, and optionally the same chart made in a free online tool."},
    read:[
      {book:"wilke", where:"Chapter 22, “Titles, captions, and tables” (Section 22.3 “Tables”), and Chapter 24, “Use larger axis labels”"},

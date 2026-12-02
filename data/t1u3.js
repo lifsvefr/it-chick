@@ -27,7 +27,6 @@ ICA.addUnit({
    learn:[
     {h:"Why would anyone target me?", body:[
       {lead:"Most people imagine a hacker choosing them personally. Usually nobody chose you at all. You were one address in a list of millions."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. If you type on a phone, allow extra time: typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**.",
       "Picture a burglar who walks down a street and tries every door handle. He doesn’t care whose house it is. He is looking for the one door that isn’t locked. Most online attacks work the same way. Computer programs send millions of scam messages, try millions of stolen passwords and check millions of devices for old software. The attacker only needs a small share of them to work.",
       "[[cybersecurity|Cybersecurity]] means protecting devices, accounts and information from that kind of harm. A [[threat]] is anything that could cause the harm: a scam text, a harmful program, a stolen list of passwords.",
       "What does an attacker get from an ordinary person? More than you might think:",
@@ -57,7 +56,7 @@ ICA.addUnit({
         "Contacts who **check by calling him** before they send money stop step 6."
       ]},
       {warn:"Your email account opens most of your other accounts, because “Forgot password?” links are sent there. The UK National Cyber Security Centre (NCSC) puts “use a strong and separate password for your email” first in its top tips for this reason."},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "On paper or in a private note, list your most important accounts. Write **names only, never passwords**. Use four groups, in this order:",
       {ol:[
         "**Email:** your main email account or accounts. They can reset most others.",
@@ -79,7 +78,7 @@ ICA.addUnit({
       ]},
       "None of these needs technical skill. They are closer to locking your door and checking who is ringing before you open it. The rest of this unit teaches each one, so that you know *why* it works and can adapt when something new appears.",
       {key:"Separate passwords, two-step verification, a pause before acting on messages, updates and backups. Do those five things and you have closed the doors most attacks try."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Go back to your account list. Beside each account, write two marks:",
       {list:[
         "**Same password as another account?** Yes, No or Not sure.",
@@ -89,7 +88,7 @@ ICA.addUnit({
     ]},
     {h:"Look at your main account’s security page", body:[
       "Big account providers have a **security page** that shows how you sign in, which devices are signed in, and the phone number and email used to get you back in. Looking at it is a quick health check.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Open the security page of your main email account. Use the provider’s own app or type its address yourself:",
       {list:[
         "**Google (Gmail):** open **myaccount.google.com** and tap **Security & sign-in** (older screens say **Security**).",
@@ -134,9 +133,9 @@ ICA.addUnit({
     {id:"t1u3-l1-x7", after:3, type:"explain", q:"A neighbor says: “Hackers won’t bother with me. I’m nobody important.” Explain why that is mistaken, and why the truth is partly good news.", hint:"Think of the burglar trying every door handle on the street.", model:"Most attacks aren’t aimed at anyone in particular. Programs send millions of scam messages, try millions of leaked passwords and check millions of devices. The attacker only needs a few to work, like a burglar trying every door handle. An ordinary person still has things worth taking: money, and accounts such as email, which can reset almost every other account. Attackers look for the unlocked doors. A few good habits put you out of reach of most attacks: separate passwords, two-step verification, pausing before you act on messages, updates and backups.", points:["Says attacks are automatic and sent to huge numbers of people", "Names something an ordinary person has that is worth stealing", "Says a few basic habits stop most attacks"]}
    ],
    apply:{intro:"Finish your picture of where you stand. You don’t need to fix anything yet; later lessons cover the fixes.", tasks:[
-     {t:"Complete your account list (works on a phone, about 10 minutes)", how:["Add any accounts you forgot in Your turn 1: an old shopping site, a streaming service, a school or work account.","Keep email at the top, then money, trust and things you can’t replace.","Do **not** write passwords on this list. It is a list of names only. Keep it somewhere private."], write:"Your account names in the four groups (no passwords)"},
-     {t:"Run your main account’s security checkup (works on a phone, about 10 minutes)", how:["Google accounts: on **myaccount.google.com → Security & sign-in** (older screens: **Security**), tap **Security Checkup** and follow it.","Microsoft accounts: on **account.microsoft.com → Security**, read each section.","Apple Account: **Settings → [your name] → Sign-In & Security** on iPhone; on a Mac, **System Settings → [your name] → Sign-In & Security**.","Note anything that looks wrong, such as a device you don’t know or a recovery phone number that isn’t yours."], write:"What the checkup found"},
-     {t:"Check your devices too (works on a phone, about 5 minutes)", how:["For your phone and any computer, note: Are updates automatic? Is there a screen lock? To look on a phone: iPhone, **Settings → General → Software Update**; Android, search Settings for **Software update**. If the phone asks for a PIN, pattern, face or fingerprint when you wake it, it has a screen lock. Not sure? Write “Not sure”: Lessons 9 and 10 show where to check.","Note whether your important photos and files have a backup (Unit 2)."]}
+     {t:"Complete your account list", how:["Add any accounts you forgot in Your turn 1: an old shopping site, a streaming service, a school or work account.","Keep email at the top, then money, trust and things you can’t replace.","Do **not** write passwords on this list. It is a list of names only. Keep it somewhere private."], write:"Your account names in the four groups (no passwords)"},
+     {t:"Run your main account’s security checkup", how:["Google accounts: on **myaccount.google.com → Security & sign-in** (older screens: **Security**), tap **Security Checkup** and follow it.","Microsoft accounts: on **account.microsoft.com → Security**, read each section.","Apple Account: **Settings → [your name] → Sign-In & Security** on iPhone; on a Mac, **System Settings → [your name] → Sign-In & Security**.","Note anything that looks wrong, such as a device you don’t know or a recovery phone number that isn’t yours."], write:"What the checkup found"},
+     {t:"Check your devices too", how:["For your phone and any computer, note: Are updates automatic? Is there a screen lock? To look on a phone: iPhone, **Settings → General → Software Update**; Android, search Settings for **Software update**. If the phone asks for a PIN, pattern, face or fingerprint when you wake it, it has a screen lock. Not sure? Write “Not sure”: Lessons 9 and 10 show where to check.","Note whether your important photos and files have a backup (Unit 2)."]}
    ], proof:"A private list of your key accounts (no passwords), with a note beside each of what is already protected and what isn’t. You will fix the gaps in Lessons 3 to 12."},
    read:[
      {book:"ncsc", where:"“Top tips for staying secure online” (collection overview)"},
@@ -155,7 +154,6 @@ ICA.addUnit({
    learn:[
     {h:"The main threats, in plain words", body:[
       {lead:"Security news uses many special words. Almost all of them fit into a short list."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice: three Your turn tasks, the Try questions and the check questions. Typing on a phone takes 15 to 35% longer than most people think, so allow for it. Everything **works on a phone**.",
       "Each word below has a pop-up definition. Tap it to see it again later.",
       {table:[
         ["Threat","Plain meaning","Everyday example"],
@@ -171,7 +169,7 @@ ICA.addUnit({
     ]},
     {h:"Find one in your own inbox", body:[
       "Email apps move most fake and unwanted messages to a separate folder automatically. In Gmail it is called **Spam**; in Outlook and Apple Mail it is **Junk**. It is a safe place to see real examples, as long as you only read.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your email app’s **Spam** or **Junk** folder. In the Gmail app, tap **☰** (the menu at the top left), then **Spam**. Open one message, but **don’t tap any link or attachment** in it. Write two things:",
       {list:[
         "Which threat from the table it is (most will be phishing or a scam).",
@@ -188,7 +186,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 386"><text x="170" y="20" text-anchor="middle">Confidentiality</text><text class="s" x="170" y="38" text-anchor="middle">only the right people can see it</text><text class="s" x="170" y="56" text-anchor="middle">broken by: someone reads your email</text><path class="d-ink" d="M170,98 L255,250 L85,250 Z" fill="none" stroke-width="2"/><circle class="d-rose" cx="170" cy="98" r="28" stroke-width="2"/><text x="170" y="103" text-anchor="middle">C</text><circle class="d-lup" cx="85" cy="250" r="28" stroke-width="2"/><text x="85" y="255" text-anchor="middle">I</text><circle class="d-sage" cx="255" cy="250" r="28" stroke-width="2"/><text x="255" y="255" text-anchor="middle">A</text><text x="170" y="196" text-anchor="middle">your</text><text x="170" y="214" text-anchor="middle">information</text><text x="85" y="300" text-anchor="middle">Integrity</text><text class="s" x="85" y="318" text-anchor="middle">it’s correct and</text><text class="s" x="85" y="334" text-anchor="middle">unchanged</text><text class="s" x="85" y="356" text-anchor="middle">broken by: invoice</text><text class="s" x="85" y="372" text-anchor="middle">details altered</text><text x="255" y="300" text-anchor="middle">Availability</text><text class="s" x="255" y="318" text-anchor="middle">you can use it</text><text class="s" x="255" y="334" text-anchor="middle">when needed</text><text class="s" x="255" y="356" text-anchor="middle">broken by:</text><text class="s" x="255" y="372" text-anchor="middle">ransomware</text></svg>', alt:"A triangle with Confidentiality at the top, Integrity at the bottom left and Availability at the bottom right. Each has an example of how it is broken.", cap:"The three things security protects. Most attacks damage at least one."},
       "Different defenses protect different corners. [[encryption|Encryption]], which scrambles information so only someone with the right key can read it, mostly protects confidentiality. Backups protect availability (see {{backup}}). Checking a change of bank details by phoning a number you already know protects integrity. Asking “which corner is at risk?” helps you pick the right defense.",
-      {h:"Your turn 2 · on paper or in a notes app · about 6 minutes"},
+      {h:"Your turn 2 · on paper or in a notes app"},
       "Write one example from your own life for each corner: something that would break confidentiality, something that would break integrity, and something that would break availability. Then compare with the examples in the next section."
     ]},
     {h:"Check your examples, then check your backup", body:[
@@ -199,7 +197,7 @@ ICA.addUnit({
         ["Availability","My phone is stolen with the only copy of my photos; ransomware locks my files; my account is taken over and I can’t sign in."]
       ]},
       "Your answers don’t have to match. Check that each one fits its meaning: **seen** by the wrong people, **changed** so it is wrong, or **can’t be used**.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Availability is the corner most people can protect today, with a backup. Check that your phone has one:",
       {list:[
         "**iPhone:** **Settings → [your name] → iCloud → iCloud Backup**.",
@@ -240,7 +238,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use the three words on your own accounts.", tasks:[
-     {t:"Find the corner at risk for your top three accounts (works on a phone, about 10 minutes)", how:["Take the first three accounts on your list from Lesson 1.","For each, write which corner would hurt most if it were attacked. For example: email, confidentiality and availability; online photos, availability.","Write one defense you already have for each, such as a backup or a separate password."], write:"Three accounts, the corner at risk and one defense each"}
+     {t:"Find the corner at risk for your top three accounts", how:["Take the first three accounts on your list from Lesson 1.","For each, write which corner would hurt most if it were attacked. For example: email, confidentiality and availability; online photos, availability.","Write one defense you already have for each, such as a backup or a separate password."], write:"Three accounts, the corner at risk and one defense each"}
    ], proof:"You can name the main threats in plain words, sort a problem into confidentiality, integrity or availability, and you know whether your phone is backed up."},
    read:[
      {book:"ics", where:"Section 14.2 “Cybersecurity Deep Dive”, subsection “Common Cyber Threats”"},
@@ -259,7 +257,6 @@ ICA.addUnit({
    learn:[
     {h:"How passwords get stolen", body:[
       {lead:"To choose a good password, it helps to know how attackers get them. It is rarely by sitting and guessing."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice: three Your turn tasks in the Python Lab, the Try questions and the check questions. Typing code on a phone takes 15 to 35% longer than most people think, so the times include that. Everything **works on a phone**.",
       "A [[password]] is a secret you share with a service so it can tell you apart from everyone else. Attackers get passwords in four main ways:",
       {table:[
         ["Method","What happens","What defends you"],
@@ -321,11 +318,11 @@ ICA.addUnit({
     {h:"Count the guesses with code", body:[
       "In Python, `*` means multiply and `**` means “to the power of”: `7776 ** 3` is 7,776 × 7,776 × 7,776. `print( )` shows the result.",
       {code:['print(7776 ** 3)','print(7776 ** 4)'].join("\n"), lang:"py", label:"words.py", pylab:"pl-hello"},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above the code. The two lines are already in the Scratchpad. Press **▶ Run**. You should see:",
       {ex:"470184984576\n3656158440062976", label:"Expected output", mono:true},
       "Python doesn’t add commas. Read the first number from the right in groups of three: 470,184,984,576, about 470 billion. The second is about 3.7 million billion. If you see an error, check that each line has both parentheses `( )`.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "How long would a stolen file take to test? Suppose an attacker’s computer can test one billion (1,000,000,000) guesses every second. In code, `/` means divide. Add these two lines under the others and run again:",
       {code:['print(7776 ** 3 / 1000000000 / 60)','print(7776 ** 4 / 1000000000 / 60 / 60 / 24)'].join("\n"), lang:"py", label:"time.py", pylab:"pl-hello"},
       "Before you run, guess: minutes or years? Then check the two new lines of output:",
@@ -337,7 +334,7 @@ ICA.addUnit({
       {code:'print(len("kettle orbit maple"))', lang:"py", label:"length.py", pylab:"pl-hello"},
       {ex:"18", label:"Output", mono:true},
       {warn:"Never type a real password into the Lab, a quiz, a “how strong is my password?” website you don’t know, or a form someone sent you. Practice only with made-up passphrases that you won’t use."},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Make a **practice** passphrase of four random words. Use a generator, real dice with the EFF list (search for “EFF large wordlist”), or a dice app. Keep the words in the order they came. Then type it into the Lab inside `len( )` and run it.",
       "Expected: four words with spaces between them are almost always over 15 characters, often 20 to 30. If yours is under 15, your words were short: that is fine for a practice run, and adding a fifth word fixes it. You will make your real passphrase in Lesson 4, inside your password manager."
     ]},
@@ -380,8 +377,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice with made-up passphrases only. Your real one comes in Lesson 4.", tasks:[
-     {t:"Find your pattern passwords (works on a phone, about 10 minutes)", how:["Open your account list from Lesson 1. For each account, think about (don’t write down) whether its password is a pattern from this lesson’s table (a name plus a year, a word with symbols swapped in, a keyboard row).","Mark those accounts. Lesson 4 replaces them first, starting with email."], write:"How many of your passwords follow a common pattern"},
-     {t:"Try one more word in code (works on a phone, about 5 minutes)", how:["In the Scratchpad, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. Expected: `901.5185194675831`, about 900 years."]}
+     {t:"Find your pattern passwords", how:["Open your account list from Lesson 1. For each account, think about (don’t write down) whether its password is a pattern from this lesson’s table (a name plus a year, a word with symbols swapped in, a keyboard row).","Mark those accounts. Lesson 4 replaces them first, starting with email."], write:"How many of your passwords follow a common pattern"},
+     {t:"Try one more word in code", how:["In the Scratchpad, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. Expected: `901.5185194675831`, about 900 years."]}
    ], proof:"You can explain why length and randomness beat symbols, you made a practice passphrase, and you used code to count how many guesses each extra word adds."},
    read:[
      {book:"ncsc", where:"“Three random words”"},
@@ -400,7 +397,6 @@ ICA.addUnit({
    learn:[
     {h:"Why reuse is the real danger", body:[
       {lead:"You can’t control whether a company you once used gets breached. You can control what a stolen password opens."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: three Your turn tasks on your phone, the Try questions, the check questions and the Apply tasks. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**.",
       "Data breaches happen to big and small organizations all the time. When one happens, lists of email addresses and passwords are sold. Attackers then run credential stuffing: programs that try each leaked pair on hundreds of other services.",
       {fig:'<svg viewBox="0 0 340 312"><defs><marker id="t1u3-l2-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="85" y="8" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Breached site</text><text class="s" x="170" y="50" text-anchor="middle">e.g. an old forum</text><path class="d-ink" d="M170,63 L170,87" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-panel" x="85" y="90" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Leaked list</text><text class="s" x="170" y="132" text-anchor="middle">email + password</text><path class="d-ink" d="M170,145 L170,166 M60.4,166 L279.6,166" stroke-width="2" fill="none"/><path class="d-ink" d="M60.4,166 L60.4,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M170,166 L170,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M279.6,166 L279.6,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-rose" x="9.4" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="60.4" y="214" text-anchor="middle">Email</text><text class="s" x="60.4" y="234" text-anchor="middle">same</text><text class="s" x="60.4" y="250" text-anchor="middle">password:</text><text class="s" x="60.4" y="266" text-anchor="middle">opened</text><rect class="d-sage" x="119" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="170" y="214" text-anchor="middle">Bank</text><text class="s" x="170" y="234" text-anchor="middle">different</text><text class="s" x="170" y="250" text-anchor="middle">password:</text><text class="s" x="170" y="266" text-anchor="middle">fails</text><rect class="d-rose" x="228.6" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="279.6" y="214" text-anchor="middle">Shop</text><text class="s" x="279.6" y="234" text-anchor="middle">same</text><text class="s" x="279.6" y="250" text-anchor="middle">password:</text><text class="s" x="279.6" y="266" text-anchor="middle">opened</text><text class="s" x="170" y="300" text-anchor="middle">Programs try each pair on many sites</text></svg>', alt:"A breached site leaks a list of emails and passwords. The list is tried on an email account and a shop. They open because the same password was reused. It is also tried on a bank, which stays closed because its password was different.", cap:"Credential stuffing: one leak opens every account that shares the password."},
       "Some companies store passwords badly, in a form that can be read directly. Then no cracking is needed at all: the breach hands over the password itself. You can’t know how each company stores yours. So a long, clever password used in five places is weaker in practice than five different ordinary ones. The weakest site you ever joined decides the safety of every account that shares its password.",
@@ -425,14 +421,14 @@ ICA.addUnit({
     ]},
     {h:"Find the manager you already have", body:[
       "Most phones already have a password manager. You don’t need to install anything to start.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the password manager on your phone:",
       {list:[
         "**Android:** open **Chrome**, tap **⋮** (the three dots), then **Settings**, and find **Google Password Manager** (on some versions it is under **Autofill and passwords**, or called **Password Manager**). You can also open **Settings** on the phone and search for “passwords”. Some phone makers add their own manager too, such as Samsung Pass.",
         "**iPhone with iOS 18 or later:** open the **Passwords** app. On older versions: **Settings → Passwords**."
       ]},
       "Your phone asks for your fingerprint, face or screen PIN. Expected: you see a list of websites and apps with saved passwords. Write down how many there are. If the list is empty, that is fine: it fills as you sign in.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Now find its security check:",
       {list:[
         "**Google Password Manager:** tap **Checkup** (or **Password Checkup**).",
@@ -442,7 +438,7 @@ ICA.addUnit({
     ]},
     {h:"Has my email been in a breach?", body:[
       "[Have I Been Pwned](https://haveibeenpwned.com/) is a free service that collects data from public breaches. You type your email address and it lists the known breaches that included it. (“Pwned” is internet slang for “taken over”.) The NCSC mentions it as one option, and many password managers offer a similar check.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type **haveibeenpwned.com** into your browser yourself. Enter your main email address (**never a password**) and read the results.",
       "Expected: many people see one or more breaches, often of sites they forgot they joined. Each one shows the company’s name, the date and what leaked (for example email addresses and passwords). If no breach is found, the page says so.",
       "If your address shows up, don’t panic: it is very common. It means some details you gave that site are out there. Then:",
@@ -486,8 +482,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make your main email password separate and strong. Never type a real password anywhere except the real sign-in page or your password manager.", tasks:[
-     {t:"Give your main email a new, separate password (works on a phone, about 20 minutes)", how:["Open your email provider’s **real** website or app yourself (type the address; don’t use a link from a message) and find the password setting. **Google:** **myaccount.google.com → Security & sign-in → Password**. **Others:** look in the security settings for **Password** or **Change password**.","**If this email account also holds your saved passwords** (a Google, Apple or Microsoft account): make a new passphrase of four or five random words, as in Lesson 3. Write it on paper and keep the paper safely at home. Type it into the new-password box.","**Otherwise:** tap the new-password box and accept the strong password your manager suggests. On Android, do this in Chrome (not inside the Gmail app) and tap **Suggest strong password**; on iPhone, tap **Use Strong Password**. The manager saves it for you.","Finish the change. On your next sign-in, check that it works.","If you used the old email password anywhere else, add those accounts to your list to fix next."], write:"Which accounts still share your old email password"},
-     {t:"Fix one more reused password (works on a phone, about 10 minutes)", how:["Pick the money or chat account highest on your list that shares a password with another account.","Change it the same way, letting the manager suggest the new password.","Repeat for one account a day until the reused list is empty."]}
+     {t:"Give your main email a new, separate password", how:["Open your email provider’s **real** website or app yourself (type the address; don’t use a link from a message) and find the password setting. **Google:** **myaccount.google.com → Security & sign-in → Password**. **Others:** look in the security settings for **Password** or **Change password**.","**If this email account also holds your saved passwords** (a Google, Apple or Microsoft account): make a new passphrase of four or five random words, as in Lesson 3. Write it on paper and keep the paper safely at home. Type it into the new-password box.","**Otherwise:** tap the new-password box and accept the strong password your manager suggests. On Android, do this in Chrome (not inside the Gmail app) and tap **Suggest strong password**; on iPhone, tap **Use Strong Password**. The manager saves it for you.","Finish the change. On your next sign-in, check that it works.","If you used the old email password anywhere else, add those accounts to your list to fix next."], write:"Which accounts still share your old email password"},
+     {t:"Fix one more reused password", how:["Pick the money or chat account highest on your list that shares a password with another account.","Change it the same way, letting the manager suggest the new password.","Repeat for one account a day until the reused list is empty."]}
    ], proof:"Your main email account has a password used nowhere else, you know where your password manager is, and you have a short list of reused passwords still to change."},
    read:[
      {book:"ncsc", where:"“Password managers: how they help you secure passwords” and “Protect your email by using a strong and separate password”"},
@@ -506,7 +502,6 @@ ICA.addUnit({
    learn:[
     {h:"A second lock on the door", body:[
       {lead:"A password is one key. If someone copies it, they are in. Two-step verification adds a second, different kind of key."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**.",
       "To take cash from a machine you need your bank card (something you **have**) and your PIN (something you **know**). Online, the same idea is called [[mfa|multi-factor authentication (MFA)]]. You will also see **two-factor authentication (2FA)** and **2-step verification (2SV)**. For everyday use they mean the same thing: proving it is you in more than one way. Each kind of proof is called a **factor**.",
       {table:[
         ["Kind of factor","Examples"],
@@ -535,7 +530,7 @@ ICA.addUnit({
       {code:'print(10 ** 4)', lang:"py", label:"codes.py", pylab:"pl-hello"},
       {ex:"10000", label:"Output", mono:true},
       "So a 4-digit code has 10,000 possibilities: 10 × 10 × 10 × 10, from 0000 to 9999. Codes also expire quickly, and services allow only a few wrong tries. That is why attackers try to trick you into sharing a code instead of guessing it.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open the Python Lab and choose **Scratchpad** (or tap any **Try in Python Lab** button and press **Clear**). Type `print(10 ** 4)`. Run it and check you see `10000`. Then change the 4 to 3 and run again. Expected: `1000`. Each extra digit multiplies the possibilities by 10."
     ]},
     {h:"The attacks on second steps, and how to beat them", body:[
@@ -546,7 +541,7 @@ ICA.addUnit({
       {h:"“Please read me the code”"},
       "A caller, text or chat says they are from your bank, your phone company or a delivery firm. They say a code is about to arrive and ask you to read it back “to check it’s you”. That code is the key to your account. Whoever asks for it is usually trying to sign in **as you** at that moment.",
       {warn:"A real organization will never ask you to read out or forward a sign-in code. If anyone asks, end the conversation. Then contact the organization using a number or website you already know."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Check how your main email account does its second step. Open its security page, as in Lesson 1:",
       {list:[
         "**Google:** **myaccount.google.com → Security & sign-in** (older screens: **Security**). Look under **How you sign in to Google**.",
@@ -564,7 +559,7 @@ ICA.addUnit({
         "Add a **second method**: a second phone number you control, a second device, or a second security key.",
         "Check your recovery phone number and email once a year. An old number you no longer own is a gift to an attacker."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "On the same security page, find your recovery options. Look for **Backup codes**, **Recovery code**, **Recovery phone**, **Recovery email**, **Account Recovery** or **Recovery Contacts**. Write down where you will keep your codes or who your recovery contact will be. Don’t create codes yet if you aren’t ready to store them: the Apply task does that.",
       "Expected: you find at least a recovery phone or email. Check that each one is yours and still in use."
     ]},
@@ -612,9 +607,9 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Turn on stronger sign-in for your most important account, and make sure you can still get in if you lose your phone.", tasks:[
-     {t:"Turn on two-step verification for your main email (works on a phone, about 15 minutes)", how:["Sign in to your email provider’s website or app by typing its address yourself.","Google: **myaccount.google.com → Security & sign-in** (older screens: **Security**). Under **How you sign in to Google**, choose **Turn on 2-Step Verification** and follow the steps.","Microsoft: **account.microsoft.com → Security → Manage how I sign in**. Under **Additional security**, find **Two-step verification** and turn it on.","Apple Account: two-factor authentication is on by default for most accounts. Check under **Settings → [your name] → Sign-In & Security**.","Other providers: search their help pages for “2-step verification” or “two-factor”.","Choose the strongest method offered: a passkey or security key, then an authenticator app, then text message."]},
-     {t:"Save recovery codes or add a recovery contact (works on a phone, about 10 minutes)", how:["Google: on the 2-Step Verification page, find **Backup codes**, create them, and print them or save them in your password manager.","Microsoft: under **Manage how I sign in**, find **Recovery code** and generate it. Write it on paper at home.","Apple Account: **Settings → [your name] → Sign-In & Security → Account Recovery** (or **Recovery Contacts**), then **Add Recovery Contact**. The person gets a message and accepts it.","Check that every recovery phone number and email listed is yours and still in use."]},
-     {t:"Protect your phone number (works on a phone, about 10 minutes)", how:["Open your mobile company’s app or website and search for “account PIN”, “port-out PIN” or “number lock”.","Set it if offered, and store it with your recovery codes.","If your company offers nothing, note it, and prefer an authenticator app or passkey over text codes for email and banking."]}
+     {t:"Turn on two-step verification for your main email", how:["Sign in to your email provider’s website or app by typing its address yourself.","Google: **myaccount.google.com → Security & sign-in** (older screens: **Security**). Under **How you sign in to Google**, choose **Turn on 2-Step Verification** and follow the steps.","Microsoft: **account.microsoft.com → Security → Manage how I sign in**. Under **Additional security**, find **Two-step verification** and turn it on.","Apple Account: two-factor authentication is on by default for most accounts. Check under **Settings → [your name] → Sign-In & Security**.","Other providers: search their help pages for “2-step verification” or “two-factor”.","Choose the strongest method offered: a passkey or security key, then an authenticator app, then text message."]},
+     {t:"Save recovery codes or add a recovery contact", how:["Google: on the 2-Step Verification page, find **Backup codes**, create them, and print them or save them in your password manager.","Microsoft: under **Manage how I sign in**, find **Recovery code** and generate it. Write it on paper at home.","Apple Account: **Settings → [your name] → Sign-In & Security → Account Recovery** (or **Recovery Contacts**), then **Add Recovery Contact**. The person gets a message and accepts it.","Check that every recovery phone number and email listed is yours and still in use."]},
+     {t:"Protect your phone number", how:["Open your mobile company’s app or website and search for “account PIN”, “port-out PIN” or “number lock”.","Set it if offered, and store it with your recovery codes.","If your company offers nothing, note it, and prefer an authenticator app or passkey over text codes for email and banking."]}
    ], proof:"Your main email has two-step verification turned on, and you have recovery codes or a recovery contact you can reach without your phone."},
    read:[
      {book:"ncsc", where:"“Turn on 2-step verification (2SV)”"},
@@ -633,7 +628,7 @@ ICA.addUnit({
    learn:[
     {h:"A sign-in with nothing to type", body:[
       {lead:"A passkey lets you sign in without a password. You unlock your phone with your face, fingerprint or screen PIN, and you are in."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**; one Apply step **needs a computer** and is optional.",
+      "One Apply step **needs a computer** and is optional.",
       "A [[passkey]] replaces a password with a pair of matched digital keys. You never see or type either of them.",
       {list:[
         "The [[private-key|private key]] stays with you, on your device or in your password manager. It can be used only after you unlock your device with your face, fingerprint or screen PIN.",
@@ -652,7 +647,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 428"><defs><marker id="t1u3-l3-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="47.2" y="8" width="245.6" height="84" rx="12" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Real website</text><text class="s" x="170" y="50" text-anchor="middle">northwindbank.com</text><text class="s" x="170" y="68" text-anchor="middle">public key (can only</text><text class="s" x="170" y="84" text-anchor="middle">check an answer)</text><path class="d-ink" d="M113.3,95 L113.3,175" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="103.9" y="130" text-anchor="end">1. fresh</text><text class="s" x="103.9" y="146" text-anchor="end">puzzle</text><path class="d-ink" d="M207.8,177 L207.8,97" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="217.2" y="118">2. answer</text><text class="s" x="217.2" y="142">3. site checks it:</text><text class="s" x="217.2" y="158">signed in</text><rect class="d-lup" x="47.2" y="180" width="245.6" height="104" rx="12" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Your device</text><text class="s" x="170" y="222" text-anchor="middle">private key (stays here)</text><text class="s" x="170" y="240" text-anchor="middle">used after your face,</text><text class="s" x="170" y="256" text-anchor="middle">fingerprint or PIN</text><text class="s" x="170" y="274" text-anchor="middle">checks the real web address</text><path class="d-ink" d="M170,287 L170,355" stroke-width="2" stroke-dasharray="6 5"/><text class="s" x="160.6" y="318" text-anchor="end">asks for</text><text class="s" x="160.6" y="334" text-anchor="end">a passkey…</text><text class="s" x="179.4" y="310">no passkey for this</text><text class="s" x="179.4" y="326">address: nothing</text><text class="s" x="179.4" y="342">is sent</text><rect class="d-rose" x="47.2" y="358" width="245.6" height="60" rx="12" stroke-width="2"/><text x="170" y="382" text-anchor="middle">Fake look-alike</text><text class="s" x="170" y="402" text-anchor="middle">n0rthwindbank.com</text></svg>', alt:"The real website, at the top, holds the public key; your device, below it, holds the private key. The website sends a puzzle, the device returns an answer and the site checks it. Below the device, a fake look-alike website asks for a passkey, but the device has none for that address, so nothing is sent.", cap:"A passkey answers puzzles only for the exact website it was made for. A fake site gets nothing."},
       "Security agencies call passkeys and security keys **phishing-resistant**, because there is nothing you could be tricked into typing or reading out.",
       {warn:"There is one gap. Most services keep your old password next to the passkey, and a fake page can simply show a password box. **If a page asks for your password when you normally use a passkey, stop.** That is the warning sign. Go to the site or app yourself instead."},
-      {h:"Your turn 1 · on paper or in a notes app · about 5 minutes"},
+      {h:"Your turn 1 · on paper or in a notes app"},
       "Without looking back, write the three steps of a passkey sign-in in your own words, and one sentence on why a fake site gets nothing. Then compare with the steps in the first section. Check that you said the private key **stays on your device** and that your **device checks the address**."
     ]},
     {h:"Where passkeys are kept", body:[
@@ -668,12 +663,12 @@ ICA.addUnit({
       "Passkeys that are **synced** move to a new phone with your account, so losing one phone doesn’t lose them. Keep a backup route anyway: recovery codes or a recovery contact (Lesson 5).",
       "Signing in on someone else’s computer? Choose the option to use a phone. The computer shows a QR code; you scan it with your phone, which must be nearby, and approve there.",
       "Not every site offers passkeys yet. Where they don’t, use a separate password and two-step verification.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "See whether your main account offers passkeys. **Google:** **myaccount.google.com → Security & sign-in → How you sign in to Google → Passkeys and security keys** (wording varies). **Microsoft:** **account.microsoft.com → Security → Manage how I sign in**. **Apple Account:** Apple uses your device sign-in already; look in the **Passwords** app for passkeys saved for other sites.",
       "Expected: a page with a **Create a passkey** or **Add a passkey** button, or a list of passkeys you already have, each with a device name and date."
     ]},
     {h:"Make and test your first passkey", body:[
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "On the page from Your turn 2, tap **Create a passkey**. Your phone asks for your face, fingerprint or screen PIN. (If your only account is an Apple Account, use a Google, Microsoft or shopping account for this task.) To test it, open a private tab (**Incognito** in Chrome, **Private** in Safari), go to the same site, and sign in, choosing the passkey option. Some sites, Google among them, ask for your email first and then show a password box. If that happens on a site you typed in yourself, tap **Try another way** and choose your passkey. That is normal here; the warning sign in this lesson is a password box on a page you reached from a link or message. Don’t sign the account out of your phone itself.",
       "Expected: when you create it, the passkey appears in the list with your phone’s name. When you sign in again, you are asked only to unlock your phone, not to type a password. If your phone offers to save the passkey in a different manager, either choice works; pick the one you use for passwords.",
       {h:"Common misconceptions"},
@@ -700,8 +695,8 @@ ICA.addUnit({
     {id:"t1u3-l3-x8", after:2, type:"explain", q:"Explain why a passkey can’t be tricked out of you, while a sign-in code sent by text can.", hint:"Is there anything you could be tricked into typing or reading out? Who checks the website’s address?", model:"A text code is a secret you can see, so a fake website, or a caller pretending to be your bank, can trick you into typing it in or reading it out. A passkey uses a pair of matched keys. The private key stays on your device or in your password manager. The website only holds a public key, which can check an answer but not make one. Each passkey is tied to the exact website it was made for, and your device checks the address. A look-alike site has no passkey to ask for, so there is nothing to give away.", points:["Says a code is a secret you can be tricked into handing over", "Says the private key stays on your device and the site only has a public key", "Says the passkey is tied to the exact site and the device checks the address", "Concludes there is nothing to type or read out"]}
    ],
    apply:{intro:"Add passkeys where you can, and keep a way back in.", tasks:[
-     {t:"Add a passkey to one more account (works on a phone, about 10 minutes)", how:["Pick a money or shopping account from your list. In its app or website, open the security settings and look for **Passkeys**.","Create one and test it by signing out and back in.","If it isn’t offered, skip it: a separate password and two-step verification are fine."]},
-     {t:"Add a passkey on your computer too (needs a computer, optional, about 10 minutes)", how:{
+     {t:"Add a passkey to one more account", how:["Pick a money or shopping account from your list. In its app or website, open the security settings and look for **Passkeys**.","Create one and test it by signing out and back in.","If it isn’t offered, skip it: a separate password and two-step verification are fine."]},
+     {t:"Add a passkey on your computer too (needs a computer, optional)", how:{
        win:["On Windows 10 or 11, open the account’s security settings in your browser and choose **Create a passkey**.","Windows usually offers to save it with **Windows Hello** (face, fingerprint or PIN). Your browser or a separate password manager may offer to save it instead; any of these is fine.","Test it: sign out, then sign in choosing the passkey option. If the site shows a password box first, select **Try another way** and choose your passkey."],
        mac:["In the account’s security settings, choose **Create a passkey** and approve with Touch ID or your Mac password. It is saved in Apple Passwords.","Test it by signing out and back in."],
        chromeos:["In the account’s security settings, choose **Create a passkey**. Chrome saves it in Google Password Manager, or offers to use your phone.","Test it by signing out and back in."],
@@ -724,7 +719,6 @@ ICA.addUnit({
    learn:[
     {h:"The parts of a web address", body:[
       {lead:"A web address looks like one long string, but it has parts. Only one part tells you who runs the site."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks (one in the Python Lab), the Try questions and the check questions. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**.",
       "A web address is also called a [[url|URL]]. Here are its parts, using `https://login.northwindbank.com/account/settings`:",
       {list:[
         "The **scheme** is `https://`. It says how your browser connects. It says nothing about who owns the site.",
@@ -752,7 +746,7 @@ ICA.addUnit({
         ["`https://northwind-bank-secure.com`","northwind-bank-secure.com","Not the bank. Extra words make a completely different domain."],
         ["`https://secure.example-pay.com/northwindbank.com`","example-pay.com","Not the bank. The bank’s name is only in the path."]
       ]},
-      {h:"Your turn 1 · on paper · about 6 minutes"},
+      {h:"Your turn 1 · on paper"},
       "Write the real domain of each address. Cover the next section until you finish.",
       {ol:[
         "`https://www.greenleaf-library.org/events`",
@@ -771,7 +765,7 @@ ICA.addUnit({
       ]},
       "A computer finds the parts the same way: it cuts the text at certain characters. In Python, `.split(\"/\")` cuts a piece of text at every `/` and shows the pieces as a list in square brackets. `.split(\".\")` cuts at every dot.",
       {code:['print("https://northwindbank.com.account-check.net/login".split("/"))','print("northwindbank.com.account-check.net".split("."))'].join("\n"), lang:"py", label:"split.py", pylab:"pl-hello"},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Tap **Try in Python Lab** above the code and run it. Then try typing the two lines yourself: press **Clear** first. Watch the quotes: use the Lab’s own `\"` key, and put the dot straight after the closing quote. You should see:",
       {ex:"['https:', '', 'northwindbank.com.account-check.net', 'login']\n['northwindbank', 'com', 'account-check', 'net']", label:"Expected output", mono:true},
       "The first line cut at every `/`. The third piece is the host name. (The empty piece `''` is the gap between the two slashes.) The second line cut the host name at every dot. Now read it from the right: `net`, then `account-check`. The real domain is **account-check.net**, not the bank.",
@@ -786,7 +780,7 @@ ICA.addUnit({
         "**The padlock.** A padlock or `https://` means the connection is scrambled ([[https|HTTPS]]). It does **not** mean the site is honest. Scam sites use HTTPS too."
       ]},
       {tip:"The safest habit doesn’t involve reading links at all: don’t use links in unexpected messages to sign in or pay. Open the app, use a bookmark, or type the address you already know."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "See where a real link goes **without opening it**. Use an email from an organization you know, such as a newsletter.",
       {list:[
         "**Android (Gmail or Chrome):** touch and hold the link. A menu opens with the full address at the top. Tap outside it to cancel.",
@@ -821,8 +815,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make reading addresses a habit before you tap.", tasks:[
-     {t:"Check three links from your inbox (works on a phone, about 10 minutes)", how:["Pick three emails from different companies.","For each, touch and hold one link to see the address (as in Your turn 3) and write its real domain.","Mark each one: the company’s own domain, a mailing service, or something you can’t explain."], write:"Three links and their real domains"},
-     {t:"Hover over links on a computer (needs a computer, optional, about 5 minutes)", how:{
+     {t:"Check three links from your inbox", how:["Pick three emails from different companies.","For each, touch and hold one link to see the address (as in Your turn 3) and write its real domain.","Mark each one: the company’s own domain, a mailing service, or something you can’t explain."], write:"Three links and their real domains"},
+     {t:"Hover over links on a computer (needs a computer, optional)", how:{
        win:["In your browser or mail app, rest the mouse pointer on a link **without clicking**. The real address appears at the bottom-left of the window.","Find its real domain."],
        mac:["Rest the pointer on a link without clicking. In Safari, turn on **View → Show Status Bar** if you don’t see the address at the bottom.","Find its real domain."],
        chromeos:["Rest the pointer on a link without clicking; the address appears at the bottom-left of Chrome.","Find its real domain."],
@@ -845,7 +839,6 @@ ICA.addUnit({
    learn:[
     {h:"Why phishing works", body:[
       {lead:"Phishing doesn’t attack your computer. It attacks your attention, at a busy or stressful moment."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone**.",
       "A phishing message pretends to come from someone you trust: a bank, a delivery company, a colleague or a relative. It tries to get you to do one thing quickly: click, sign in, open a file, pay, or share a code. The name comes from “fishing”: throw out a lot of bait and see who bites. It comes by many routes, and some have their own names:",
       {table:[
         ["Name","Channel","Typical bait"],
@@ -864,7 +857,7 @@ ICA.addUnit({
         "**Current events**: tax season, a big news story, a recent data breach, holidays."
       ]},
       {key:"The feeling of “I must act right now” is itself the warning sign. Real organizations can wait while you check."},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open your **Spam** or **Junk** folder again (Lesson 2). Pick two messages, open them without tapping anything inside, and write which of the five tricks each one uses. Expected: urgency and authority appear in almost every one."
     ]},
     {h:"Emails: names, addresses and attachments", body:[
@@ -879,7 +872,7 @@ ICA.addUnit({
       ]},
       {warn:"Be careful with attachments you didn’t expect: files that open web pages (`.html`, `.htm`), programs (`.exe`, `.msi`, `.apk`, `.dmg`), packed files that hide what is inside (`.zip`, `.iso`), and documents that ask you to “enable editing” or “enable content”. If it is unexpected, check with the sender another way before you open it."},
       "Scams at work often skip links and attachments. A message that seems to come from a manager or supplier asks for an urgent payment, gift cards, or a change of bank details. The defense is a rule: check any payment or bank-detail change by calling a number you already have, never one in the message.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "See a sender’s real address on your phone. Open any email. **Gmail app:** tap the sender’s name or picture. **iPhone Mail:** tap the sender’s name at the top. Expected: the full address appears, such as `news@shop.example.com`. Read its domain from the right."
     ]},
     {h:"Texts, calls, QR codes and cloned voices", body:[
@@ -916,7 +909,7 @@ ICA.addUnit({
         "**US:** forward scam texts to **7726** (SPAM), and report fraud at ReportFraud.ftc.gov.",
         "**Elsewhere:** search your government’s official website for its scam or cybercrime reporting service."
       ]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Find your report button and your country’s reporting service. In the **Gmail app** on a phone, open a message, tap **⋮** (at the top right) and find **Report spam**; that is the option to use on a phone. **Report phishing** is in Gmail on a computer: open the message, select **⋮** beside **Reply**, and choose **Report phishing**. If a message pretends to be your bank, you can also forward it to the bank’s official reporting address, which you find on the bank’s own website. In **iPhone Mail**, tap the reply arrow or the folder icon and choose **Move to Junk**. Then search your government’s website for its scam-reporting service and save its address as a bookmark or contact.",
       "Expected: you know which button to press, and you have one saved address or number for reporting."
     ]}
@@ -963,7 +956,7 @@ ICA.addUnit({
     {id:"t1u3-l4-x9", after:3, type:"explain", q:"Leila gets a text: “Your bank account will be suspended in 24 hours. Verify now:” followed by a link. Explain which pressure tricks it uses and how she should check it safely.", hint:"Name the tricks, then think about the pause-and-check routine.", model:"The text uses authority (it claims to be her bank) and urgency (24 hours, plus a threat of suspension). That feeling of “I must act now” is itself the warning sign. Leila should pause and not use anything in the message: not the link, number or reply. Instead she should check through a route she already trusts, such as opening the bank’s app or calling the number on her card. If there really is a problem, it will still be there in five minutes.", points:["Names authority or urgency as a trick being used", "Says the pressure to act fast is itself a warning sign", "Says not to use the message’s link, number or reply", "Says to check through a trusted route such as the bank’s app or the number on the card"]}
    ],
    apply:{intro:"Set up the people around you, too.", tasks:[
-     {t:"Agree a check with family or colleagues (works on a phone, about 15 minutes)", how:["Talk with family about cloned-voice and “new number” scams.","Agree that any urgent money request is always checked by calling a known number. Consider a private code word or question, never written in a message.","At work or in a group, agree that any change of bank details or urgent payment is confirmed by phone on a known number."], write:"Who you talked to and what you agreed"}
+     {t:"Agree a check with family or colleagues", how:["Talk with family about cloned-voice and “new number” scams.","Agree that any urgent money request is always checked by calling a known number. Consider a private code word or question, never written in a message.","At work or in a group, agree that any change of bank details or urgent payment is confirmed by phone on a known number."], write:"Who you talked to and what you agreed"}
    ], proof:"You can name the pressure tricks in a real message, find a sender’s real address, and you know where your report button is and who to report to."},
    read:[
      {book:"ncsc", where:"Background reading: NCSC “Phishing: Spot and report scam emails, texts, websites and calls” (linked from the Top tips collection)"},
@@ -982,7 +975,7 @@ ICA.addUnit({
    learn:[
     {h:"Updates: fixing the locks", body:[
       {lead:"Every app and operating system has mistakes in it. Some of those mistakes are security holes. Updates are how they get fixed."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes 15 to 35% longer than most people think. Your turn 1 and 3 **work on a phone**; Your turn 2 **needs a computer** (skip it if you don’t have one).",
+      "Your turn 2 **needs a computer** (skip it if you don’t have one).",
       "A [[vulnerability]] is a flaw in software that an attacker could use. A [[software-update|software update]] is a new version from the maker, and the part that fixes one flaw is called a [[patch]]. It is like the replacement part for the hairpin lock.",
       "Once a fix is published, attackers can study it to work out what the flaw was, then target everyone who hasn’t installed it. A flaw that attackers use before any fix exists is called a [[zero-day]]. Those are rare and usually aimed at important targets. The everyday risk is far more ordinary: devices running months-old software with flaws that were fixed long ago.",
       {fig:'<svg viewBox="0 0 340 236"><defs><marker id="t1u3-l5-mk2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><path class="d-ink" d="M20,40 L320,40" stroke-width="2" marker-end="url(#t1u3-l5-mk2)"/><circle class="d-gold" cx="50" cy="40" r="8" stroke-width="2"/><text class="s" x="50" y="70" text-anchor="middle">flaw found</text><circle class="d-sage" cx="150" cy="40" r="8" stroke-width="2"/><text class="s" x="150" y="70" text-anchor="middle">fix published</text><circle class="d-rose" cx="250" cy="40" r="8" stroke-width="2"/><text class="s" x="250" y="70" text-anchor="middle">attackers study it</text><rect class="d-sage" x="20" y="100" width="300" height="52" rx="10" stroke-width="2"/><text x="170" y="122" text-anchor="middle">Updated soon after the fix:</text><text class="s" x="170" y="142" text-anchor="middle">the hole is closed before most attacks start</text><rect class="d-rose" x="20" y="166" width="300" height="52" rx="10" stroke-width="2"/><text x="170" y="188" text-anchor="middle">“Remind me later” for months:</text><text class="s" x="170" y="208" text-anchor="middle">a known, published hole stays open</text></svg>', alt:"A timeline: a flaw is found, a fix is published, then attackers study the fix. Below: a device updated soon after the fix has the hole closed before most attacks start. A device left for months keeps a known, published hole open.", cap:"Once a fix is public, the flaw is public too. Updating soon closes the gap."},
@@ -995,7 +988,7 @@ ICA.addUnit({
     ]},
     {h:"When updates stop: end of support", body:[
       "Every device eventually stops receiving security updates. This is called [[end-of-support|end of support]]. After that, new flaws are never fixed, so the device collects known holes over time. It may still work perfectly, which is why people don’t notice.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find the date of your phone’s last security update:",
       {list:[
         "**Android:** **Settings → About phone → Android version**, then look for **Android security update** (on Samsung: **Settings → About phone → Software information**; names vary).",
@@ -1003,7 +996,7 @@ ICA.addUnit({
       ]},
       "Expected: Android shows a date such as “November 1, 2026”; iPhone shows a version number. If the Android date is more than about three months old and no update is waiting, your phone may be near or past end of support. Search for your phone’s model name with “security updates” on the maker’s website.",
       {tip:"**Still on Windows 10?** Microsoft ended normal support for Windows 10 on October 14, 2025. Home users can still get security fixes through Microsoft’s Extended Security Updates (ESU) program, but only if they **enroll**. At the time of writing (late 2026), Microsoft says the home ESU program runs until **October 12, 2027**, and one way to enroll is free (back up your PC settings to your Microsoft account). Open **Settings → Update & Security → Windows Update** on that computer. If it shows **Enroll now**, enroll. If it says the PC no longer gets security updates, treat it as **unprotected**: do your banking and email on a phone or computer that still gets updates. Either way, ESU is only a short extension, so plan to move to a newer computer or system."},
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "On a Windows laptop, open **Settings → System → About** and write the **Edition** (such as Windows 10 Home) and **Version** (such as 22H2). If it says Windows 10, open **Settings → Update & Security → Windows Update** and read the message at the top. Expected: for a home computer, a message that Windows 10 has reached end of support, plus either an **Enroll now** option, a note that the PC is enrolled in Extended Security Updates, or a note that it no longer gets security updates. Write down what it says. Unless it clearly says your PC still gets security updates, treat this laptop as unprotected: move banking and email to a device that still gets updates."
     ]},
     {h:"Built-in protection, and where apps come from", body:[
@@ -1034,7 +1027,7 @@ ICA.addUnit({
         "Prefer **approximate location** when an app only needs your town, not your exact address. Both iPhone and Android offer this choice.",
         "Review permissions every few months. Android can also remove permissions from apps you haven’t used for a while."
       ]},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Open your phone’s permission list for **Location**:",
       {list:[
         "**Android:** **Settings → Security & privacy → Privacy → Permission manager → Location** (names vary by phone maker; you can also search Settings for “permission”).",
@@ -1109,7 +1102,7 @@ ICA.addUnit({
    learn:[
     {h:"Screen locks", body:[
       {lead:"Devices get lost and stolen. Two settings decide whether that is an inconvenience or a disaster."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes 15 to 35% longer than most people think. Everything **works on a phone** except one Apply task that **needs a computer**.",
+      "One Apply task **needs a computer**.",
       "The first is a [[screen-lock|screen lock]]: the PIN, password, pattern, fingerprint or face that opens your device. Fingerprint and face are quick, but they always fall back to the PIN or password, so that is what really protects you. Two choices matter:",
       {list:[
         "**Length.** A 6-digit or longer PIN, or a password, is much stronger than a 4-digit PIN. A pattern can be watched from over your shoulder or read from finger marks on the screen.",
@@ -1117,7 +1110,7 @@ ICA.addUnit({
       ]},
       "How much stronger is 6 digits than 4? Count, as in Lesson 5. In code, `/` divides:",
       {code:['print(10 ** 4)','print(10 ** 6 / 10 ** 4)'].join("\n"), lang:"py", label:"pins.py", pylab:"pl-hello"},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Tap **Try in Python Lab** above the code. Before you run, guess the second number, then press **▶ Run**. You should see:",
       {ex:"10000\n100.0", label:"Expected output", mono:true},
       "A 4-digit PIN has 10,000 possibilities. A 6-digit PIN has 100 times as many. (Python writes `100.0` because dividing with `/` always gives a decimal number.) Phones also slow down or wipe after many wrong tries, so the extra digits buy a lot of time."
@@ -1134,7 +1127,7 @@ ICA.addUnit({
       ]},
       "Encryption on a computer comes with a [[recovery-key|recovery key]]: a long code that opens the drive if you forget your password or the computer asks for it after a repair.",
       {warn:"Encryption works both ways. If you lose your password **and** your recovery key, nobody, including the manufacturer, can open your data. Keep the recovery key somewhere other than the device, and keep backups (see {{rule-321}})."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Check your phone’s lock:",
       {list:[
         "**iPhone:** **Settings → Face ID & Passcode** (or **Touch ID & Passcode**). Near the bottom it says **Data protection is enabled**. Then **Settings → Display & Brightness → Auto-Lock**.",
@@ -1152,7 +1145,7 @@ ICA.addUnit({
         "**Tell your bank** if banking apps were on the phone."
       ]},
       "This only works if [[find-my-device|Find My or Find Hub]] was on **before** the phone went missing.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Check that finding is on:",
       {list:[
         "**iPhone:** **Settings → [your name] → Find My → Find My iPhone**.",
@@ -1196,7 +1189,7 @@ ICA.addUnit({
        chromeos:["**Settings → Privacy and security → Lock screen and sign-in**: require a password or PIN when waking from sleep."],
        phone:["You did this in Your turn 2. If you have a tablet, do the same there."]
      }},
-     {t:"Check computer encryption (needs a computer, about 10 minutes)", how:{
+     {t:"Check computer encryption (needs a computer)", how:{
        win:["**Windows 10:** **Settings → Update & Security → Device encryption**. **Windows 11:** **Settings → Privacy & security → Device encryption**.","If you only see BitLocker, search the Start menu for **Manage BitLocker**. If neither appears, your computer or edition may not offer it; then keep important files in an encrypted cloud account or on your phone.","Find your recovery key: with a Microsoft account, it is listed at `account.microsoft.com/devices/recoverykey`. Write it on paper and keep it at home."],
        mac:["Open **System Settings → Privacy & Security → FileVault**. Turn it on if it is off, and keep the recovery key away from the Mac."],
        chromeos:["Nothing to do: your data is encrypted automatically."],
@@ -1219,11 +1212,11 @@ ICA.addUnit({
    learn:[
     {h:"What HTTPS protects", body:[
       {lead:"Cafés, airports, libraries and hotels offer public Wi-Fi. It is usually fine to use, because of three letters: HTTPS."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice: three Your turn tasks, the Try questions and the check questions. Typing on a phone takes 15 to 35% longer than most people think. Your turn 1 and 2 **work on a phone**; Your turn 3 **needs a computer**.",
+      "Your turn 3 **needs a computer**.",
       "[[public-wifi|Public Wi-Fi]] is a wireless network shared by the public. [[https|HTTPS]] is the secure way a browser talks to a website. The padlock in the address bar means the connection is [[encryption|encrypted]]: scrambled so that only your device and the website can read it. Most websites and apps now use it.",
       "On public Wi-Fi, the network owner, or anyone spying on it, can generally see **which sites** you connect to and when. They can’t see the pages you read, what you type or your passwords. The US Federal Trade Commission’s consumer advice says public Wi-Fi is usually safe to use for this reason.",
       {fig:'<svg viewBox="0 0 340 398"><defs><marker id="t1u3-l5-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="18.9" y="8" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="33" text-anchor="middle">Your device</text><path class="d-ink" d="M103.9,49 L103.9,71" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-gold" x="18.9" y="74" width="170" height="52" rx="10" stroke-width="2"/><text x="103.9" y="96" text-anchor="middle">Café Wi-Fi</text><text class="s" x="103.9" y="115" text-anchor="middle">sees: site name, time</text><path class="d-ink" d="M103.9,127 L103.9,147" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-panel" x="18.9" y="150" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="175" text-anchor="middle">Internet</text><path class="d-ink" d="M103.9,191 L103.9,213" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-sage" x="18.9" y="216" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="241" text-anchor="middle">Website</text><path class="d-rose" d="M194.6,28 H209.7 M209.7,28 V236 M194.6,236 H209.7" stroke-width="3"/><text x="219.1" y="100">HTTPS: pages,</text><text x="219.1" y="118">typing and</text><text x="219.1" y="136">passwords are</text><text x="219.1" y="154">encrypted</text><text x="219.1" y="172">end to end</text><text x="13.2" y="286">With a VPN:</text><rect class="d-soft" x="13.2" y="298" width="188.9" height="46" rx="23" stroke-width="2"/><text class="s" x="107.7" y="317" text-anchor="middle">encrypted tunnel:</text><text class="s" x="107.7" y="334" text-anchor="middle">Wi-Fi sees only “VPN”</text><rect class="d-panel" x="213.4" y="300" width="113.3" height="42" rx="8" stroke-width="2"/><text class="s" x="270.1" y="325" text-anchor="middle">VPN company</text><text class="s" x="170" y="368" text-anchor="middle">The VPN company can now see which sites</text><text class="s" x="170" y="386" text-anchor="middle">you visit instead of the Wi-Fi owner.</text></svg>', alt:"Your device connects through café Wi-Fi and the internet to a website. HTTPS encrypts the content all the way from device to website. The Wi-Fi can see only the site name and time. With a VPN, an encrypted tunnel runs from the device to the VPN company. The Wi-Fi then sees only the VPN, but the VPN company can see which sites you visit.", cap:"HTTPS protects what you send. A VPN also hides where you are going from the local network, and moves that view to the VPN company."},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Open any website you use, such as your bank or a news site. Tap the icon at the left of the address bar (a padlock, or a small settings icon in newer Chrome). Expected: a message such as **Connection is secure**. On a page without HTTPS, browsers say **Not secure** instead. Don’t type anything private on such a page."
     ]},
     {h:"The risks that remain", body:[
@@ -1234,7 +1227,7 @@ ICA.addUnit({
         "**Phishing still works anywhere.** HTTPS protects the connection, not your judgment. A scam site has a padlock too (Lesson 7)."
       ]},
       "A simple alternative on public Wi-Fi is your phone’s own mobile data, or its **hotspot** (sharing your phone’s connection with your laptop).",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Look at the Wi-Fi networks your phone remembers. **iPhone:** **Settings → Wi-Fi**, then tap **Edit** (top right). **Android:** **Settings → Network & internet → Internet** (or **Connections → Wi-Fi**), then **Saved networks**. Remove (**Forget**) any public network you won’t use again. Expected: a list of networks, often with old cafés, hotels or airports. Fewer saved public networks means fewer automatic joins to a network with the same name."
     ]},
     {h:"What a VPN does and doesn’t do", body:[
@@ -1247,7 +1240,7 @@ ICA.addUnit({
         ["Move your trust to the VPN company","Protect you if the VPN company itself is careless or dishonest"]
       ]},
       "So a VPN is a tool for particular needs, not a must-have shield. If you use one, choose a well-known provider, and be careful with free VPNs when you can’t see how they make money.",
-      {h:"Your turn 3 · needs a computer · about 6 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "On a Windows laptop, connect to Wi-Fi, then check the network type. **Windows 10:** **Settings → Network & Internet → Wi-Fi**, select the network name, and look under **Network profile**. **Windows 11:** **Settings → Network & internet → Wi-Fi → [network] properties**. Expected: **Public** for any network outside your home. **Private** is only for your home network. Change it if it is wrong."
     ]}
    ],
@@ -1275,8 +1268,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up good habits for the next time you are out.", tasks:[
-     {t:"Decide your public Wi-Fi rule (works on a phone, about 5 minutes)", how:["Write one sentence for yourself, for example: “On public Wi-Fi I use HTTPS sites and my own apps; for banking I use mobile data.”","If your phone plan has little data, note which places you trust (home, work, a library whose network name you checked)."], write:"Your rule"},
-     {t:"Turn off automatic joining for open networks (works on a phone, about 5 minutes)", how:["iPhone: in **Settings → Wi-Fi**, set **Ask to Join Networks** to **Ask** or **Notify**.","Android: in Wi-Fi settings, look for **Connect to public networks** or **Turn on Wi-Fi automatically** and turn off what you don’t want (names vary)."]}
+     {t:"Decide your public Wi-Fi rule", how:["Write one sentence for yourself, for example: “On public Wi-Fi I use HTTPS sites and my own apps; for banking I use mobile data.”","If your phone plan has little data, note which places you trust (home, work, a library whose network name you checked)."], write:"Your rule"},
+     {t:"Turn off automatic joining for open networks", how:["iPhone: in **Settings → Wi-Fi**, set **Ask to Join Networks** to **Ask** or **Notify**.","Android: in Wi-Fi settings, look for **Connect to public networks** or **Turn on Wi-Fi automatically** and turn off what you don’t want (names vary)."]}
    ], proof:"You can explain what the Wi-Fi owner can and can’t see with HTTPS, you have removed old public networks, and you know what a VPN does and doesn’t do."},
    read:[
      {book:"ics", where:"Section 14.2 “Cybersecurity Deep Dive”, subsection “Securing Information and Communication”"}
@@ -1294,7 +1287,6 @@ ICA.addUnit({
    learn:[
     {h:"Signs of a hacked account", body:[
       {lead:"Everyone can be caught. What matters is noticing early and acting calmly, without embarrassment."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Typing on a phone takes 15 to 35% longer than most people think. Your turn 1 is easiest **on a computer**, and **works on a phone** in the browser’s desktop view.",
       "Signs that someone else is in your account include:",
       {list:[
         "You can’t sign in, or your password or security settings changed without you.",
@@ -1316,13 +1308,13 @@ ICA.addUnit({
         "**Outlook.com:** in a browser, open **outlook.com**, then **⚙ Settings → Mail**. Check **Forwarding**, then **Rules** (wording varies a little).",
         "**iCloud Mail:** in a browser, open **icloud.com/mail**, then the settings menu, and check **Rules** and forwarding."
       ]},
-      {h:"Your turn 1 · easiest on a computer; works on a phone · about 10 minutes"},
+      {h:"Your turn 1 · easiest on a computer"},
       "Check your main email for forwarding and filters. On a phone, open your browser, go to the address above, then turn on the desktop view: in **Chrome**, tap **⋮** and tick **Desktop site**; in **Safari**, tap the page menu in the address bar (the **ᴀA** icon, or **⋯** on newer versions) and choose **Request Desktop Website**.",
       "Expected: forwarding says **Disable forwarding** is selected (Gmail) or forwarding is off, and every filter or rule is one you made yourself. Most people have none. If you find forwarding to an address you don’t know, write the address down, then follow the plan in this lesson."
     ]},
     {h:"See who is signed in", body:[
       "Your account’s security page lists every device and browser that is signed in, usually with the place and time it was last used.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {list:[
         "**Google:** **myaccount.google.com → Security & sign-in → Your devices → Manage all devices**. Tap a device to see its details and **Sign out**.",
         "**Microsoft:** **account.microsoft.com → Security**. Open **Sign-in activity** to see recent sign-ins. Microsoft doesn’t list devices to sign out one by one; to sign out everywhere, open **Manage how I sign in** and look for **Sign out everywhere**.",
@@ -1355,7 +1347,7 @@ ICA.addUnit({
         ["You shared a code or let someone control your device","Follow the plan for that account, and tell your bank if money accounts could be involved."]
       ]},
       {warn:"Beware of “recovery” offers afterwards. Someone who contacts you promising to get your money back for a fee is very often the same scammers trying again."},
-      {h:"Your turn 3 · on paper · about 10 minutes"},
+      {h:"Your turn 3 · on paper"},
       "Write your own first-hour plan on one sheet of paper: the nine steps in short words, your bank’s phone number from your card, where your recovery codes are, the Find My or Find Hub address from Lesson 10, and your country’s reporting service from Lesson 8. Keep it with your important papers.",
       "Expected: one page you could follow without your phone. Check it against the list above: is “sign out other devices” after “change the password”?"
     ]}
@@ -1387,8 +1379,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Leave your accounts clean and your plan ready.", tasks:[
-     {t:"Clean up your main email account (works on a phone, about 15 minutes)", how:["Sign out every device you don’t recognize or no longer use (Your turn 2).","Remove any forwarding, filter or rule you didn’t make (Your turn 1).","Check that the recovery phone and email are yours (Lesson 5).","Do the same for your second most important account."], write:"What you removed or changed"},
-     {t:"Bookmark the help pages (works on a phone, about 5 minutes)", how:["Search your email provider’s help site for its “hacked account” or “account recovery” page and bookmark it.","Do the same for your bank’s fraud page or phone number."]}
+     {t:"Clean up your main email account", how:["Sign out every device you don’t recognize or no longer use (Your turn 2).","Remove any forwarding, filter or rule you didn’t make (Your turn 1).","Check that the recovery phone and email are yours (Lesson 5).","Do the same for your second most important account."], write:"What you removed or changed"},
+     {t:"Bookmark the help pages", how:["Search your email provider’s help site for its “hacked account” or “account recovery” page and bookmark it.","Do the same for your bank’s fraud page or phone number."]}
    ], proof:"You have checked your email for rules you didn’t make, signed out devices you don’t use, and you have a one-page first-hour plan on paper."},
    read:[
      {book:"ncsc", where:"Background reading: NCSC “Recovering a hacked account” (linked from the Top tips collection)"},

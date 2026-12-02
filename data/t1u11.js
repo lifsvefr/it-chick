@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"t1u11", track:"t1", n:11, title:"Email, calendars and working together", icon:"✉️",
   apps:{ms:"Outlook", google:"Gmail", libre:"Thunderbird (Mozilla)", apple:"Apple Mail"},
-  blurb:"Write emails people answer, and send them to the right people. Keep an inbox under control without guilt. Put events in a calendar, convert times between countries and run meetings worth having. Work on one shared copy of a file, and use chat without drowning in notifications. Eleven short lessons, and almost every practice task works on a phone.",
+  blurb:"Write emails people answer, and send them to the right people. Keep an inbox under control without guilt. Put events in a calendar, convert times between countries and run meetings worth having. Work on one shared copy of a file, and use chat without drowning in notifications. Eleven short lessons.",
   goals:[
     "Write clear emails with a useful subject line, one ask and a deadline, and follow up politely",
     "Choose To, Cc and Bcc, Reply, Reply All and Forward, and an attachment or a share link",
@@ -29,7 +29,6 @@ ICA.addUnit({
    learn:[
     {h:"Why some emails get answered", body:[
       {lead:"Most unanswered emails aren’t ignored on purpose. The reader opened them, couldn’t tell what was needed, and moved on."},
-      "**Time for this lesson:** about 80 minutes in all: about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try and check questions, and the Apply tasks. All three Your turns **work on a phone**. Writing on a phone keyboard is slower than it feels, so allow extra time.",
       "Email is closer to a letter than to a chat. The reader may open it hours later, on a phone, between other tasks. They may also forward it to people you never meant to write to.",
       "You read and write email in an [[email-client]]: an app or website such as Gmail, Outlook, Apple Mail or Thunderbird (a free email app from Mozilla). The client is only the window. Your address and your messages are kept by an [[email-provider]], the company that runs your email account. That is why you can see the same inbox on a laptop and on a phone.",
       "Think about what the reader sees first in the inbox: the sender’s name, the subject line and the first line or two. If those answer “What is this, and what do you need from me?”, the email usually gets a reply.",
@@ -47,7 +46,7 @@ ICA.addUnit({
       "Then keep to **one ask per email**. If you ask three unrelated things, people often answer the easiest one. Separate topics deserve separate emails: they are easier to answer, forward and find.",
       "Make the ask specific: what you need, from whom, and by when. “Any thoughts?” is easy to put off. “Could you confirm the hall booking for Saturday 21 November by Wednesday?” is easy to answer.",
       {tip:"Write dates so nobody can misread them. 11/12 means 11 December in many countries and November 12 in others. “Thursday 12 November” or 2026-11-12 is clear everywhere."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your phone’s notes app, or start an email draft to yourself. Write a better subject line for each of these three emails. Each one should name the topic and the action.",
       {ol:[
         "Lucía asks her neighbor to water her plants while she is away from 3 to 10 December. Her draft subject: **“Favor”**.",
@@ -77,7 +76,7 @@ ICA.addUnit({
       {ex:"Subject: Garden schedule for November: can you take 14 Nov?\n\nHi Sione,\n\nCould you take the watering shift on Saturday 14 November, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday 11 November.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Worked example: one ask, easy to answer"},
       "Notice what makes it easy. The ask is in the subject and the first line. The context is two sentences. Saying no is easy, and there is a deadline.",
       "Keep your signature short: name, role or group, and one or two ways to reach you. Leave out big images and details you wouldn’t want forwarded to strangers, such as a home address.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Write the whole email in a draft to yourself (don’t send it to anyone else). The situation: you are Priya. The heater in your apartment (Apartment 4) stopped working on Monday. You want the landlord, Mr. Okafor, to send someone to fix it, and you are home every weekday after 17:00. Use the five parts of the structure: a greeting, why you’re writing, the context, the ask with a deadline, and a close with your name."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -113,7 +112,7 @@ ICA.addUnit({
         "**After a second reminder, change the channel.** Phone, send a chat message, or ask someone else who can help."
       ]},
       {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday 11 December? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Worked example: a follow-up in the same thread"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In your notes or draft, write a follow-up to the heater email from Your turn 2. It is now the next Monday, and Mr. Okafor hasn’t replied. Keep it to three or four lines, and give a new deadline."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -176,18 +175,18 @@ ICA.addUnit({
       {id:"t1u11-l1-x8", after:8, type:"explain", q:"Kofi sends an email with the subject “Hi” that ends “Any thoughts?” after mentioning three unrelated topics. Nobody replies. Explain why, and how he could rewrite it so it gets answered.", hint:"What does a busy reader see first? How many asks should one email carry?", model:"Busy readers skim. They see the sender, the subject and the first line or two. If those don’t say what is needed, they move on. “Hi” and “Any thoughts?” give them nothing to act on. With three topics, people tend to answer the easiest one or none. Kofi should send one email per topic, with a subject that names the topic and what he needs. He should put a specific ask near the top: what, from whom and by when. An example is “Could you confirm the hall booking by Wednesday?”", points:["Says readers skim the subject and first lines", "Says one ask per email (separate topics get separate emails)", "Says the subject should name the topic and what is needed", "Says the ask should be specific, with a deadline"]}
    ],
    apply:{intro:"Set up your email app so that good habits happen by themselves. Choose your app with the buttons below. The Gmail and Outlook steps start with the phone app, then the computer. Outlook computer steps are for Outlook on the web (outlook.com, free with a Microsoft account) and the new Outlook for Windows 11.", tasks:[
-     {t:"Create a short signature (works on a phone, about 5 minutes)", app:{
+     {t:"Create a short signature", app:{
        ms:["**On a phone (Outlook app):** tap your profile picture (top left), then the **Settings** gear. Tap **Signature** (on some versions, choose your account first), type a short signature and go back to save.","**On a computer:** select **Settings** (the gear, top right) → **Account** (called **Accounts** in some versions) → **Signatures**. Type your signature and choose it as the default for new messages, then **Save**.","Keep it short: name, role or group, and one way to reach you."],
        google:["**On a phone (Gmail app):** tap the menu **☰** (top left) → **Settings** → your account → **Mobile signature** (on iPhone: **Signature settings**, then turn it on). Type your signature and save it. Names vary by version: if you can’t find it, look for “signature” in your account’s settings.","**On a computer:** select **Settings** (gear) → **See all settings**. On the **General** tab, under **Signature**, select **Create new**, name it and type it. Under **Signature defaults**, choose it for new emails, then **Save Changes** at the bottom.","The phone signature and the computer signature are separate, so set both if you use both."],
        libre:["These steps are for Thunderbird on a computer. Open the menu button (☰) → **Account Settings**.","Select your email account in the left panel.","Type your signature in the **Signature text** box. Each account needs its own."],
        apple:["**On an iPhone:** open **Settings → Apps → Mail → Signature** (on iOS 17 and earlier, **Settings → Mail → Signature**). Type your signature.","**On a Mac:** choose **Mail → Settings → Signatures**. Select your account, click **Add (+)**, name the signature and type it. Choose it in the **Signature** menu below."]
      }},
-     {t:"Turn on or lengthen Undo Send (iPhone: works on a phone; Gmail and Outlook: the setting needs a computer, about 5 minutes)", app:{
+     {t:"Turn on or lengthen Undo Send (Gmail and Outlook: the setting needs a computer)", app:{
        ms:["**On a computer:** select **Settings** (gear) → **Mail → Compose and reply**.","Under **Undo send**, choose the longest delay it offers (current versions go up to 30 seconds), then select **Save**.","After you send, an **Undo** notice appears briefly at the bottom of the window."],
        google:["**On a computer** (a library or borrowed computer is fine; the setting is stored in your account): select **Settings** (gear) → **See all settings**.","On the **General** tab, next to **Undo Send**, choose 5, 10, 20 or 30 seconds. Scroll down and select **Save Changes**.","**On a phone:** right after you tap Send, **Undo** appears for a moment at the bottom of the screen. Try it once with an email to yourself."],
        apple:["**On an iPhone:** open **Settings → Apps → Mail** (iOS 17 and earlier: **Settings → Mail**) and set **Undo Send Delay**. Right after sending, tap **Undo Send** at the bottom of the screen.","**On a Mac:** choose **Mail → Settings → Composing** and set **Undo send delay**."]
      }, appNote:"Thunderbird has no built-in Undo Send. To check an email later, choose **File → Send Later** in the message window. The email waits in the **Outbox** until you choose **File → Send Unsent Messages**."},
-     {t:"Rewrite one real email you need to send (works on a phone, about 10 minutes)", write:"Subject (topic + action + date): …\nFirst line (my ask): …\nContext the reader needs (2–3 lines): …\nThe ask again, with a deadline: …", how:["Pick an email you need to send this week, or rewrite one you sent recently.","Fill in the four lines below, then turn them into the email.","Do the five-point check from the lesson before you send it."]}
+     {t:"Rewrite one real email you need to send", write:"Subject (topic + action + date): …\nFirst line (my ask): …\nContext the reader needs (2–3 lines): …\nThe ask again, with a deadline: …", how:["Pick an email you need to send this week, or rewrite one you sent recently.","Fill in the four lines below, then turn them into the email.","Do the five-point check from the lesson before you send it."]}
    ], proof:"A signature that appears on new emails, Undo Send set up (or Send Later in Thunderbird), and one real email rewritten with a clear subject, one ask and a deadline."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Essentials of Business Communication” and “Email”"}
@@ -204,7 +203,6 @@ ICA.addUnit({
    learn:[
     {h:"To, Cc and Bcc", body:[
       {lead:"Every email has three address lines, and each one tells people something different."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. All three Your turns **work on a phone**. Allow extra time if you type on a phone.",
       {list:[
         "**To:** the people who must read it and act.",
         "**[[cc|Cc]]** (carbon copy): people who should be kept informed but don’t need to act. Everyone can see who was copied.",
@@ -220,7 +218,7 @@ ICA.addUnit({
       ]},
       "Bcc exists mainly to protect privacy. If everyone is in To or Cc, each recipient sees every address and can reply to all. The UK’s data protection regulator (the ICO) notes that forgetting Bcc often leads to addresses being shown to others by accident. For sensitive groups, Bcc alone isn’t enough, because one slip exposes the whole list. For large or sensitive groups, use a [[mailing-list]]: a service that sends each person their own copy.",
       {warn:"Copying people in is not neutral. Cc’ing someone’s manager into a small problem can feel like a threat. Add people only when they need to know."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Set up (but don’t send) a group announcement in your email app. Start a new email. Show the Bcc line: in the Gmail app, tap the small arrow at the right of **To**; in iPhone Mail, tap the **Cc/Bcc, From** line; in the Outlook app, tap **Cc/Bcc** or the small arrow next to **To** (it varies by version). Put **your own address** in To. Put these two made-up addresses in **Bcc**: `ana@example.com` and `sione@example.com`. Write the subject “Picnic moved to Sunday”. Then delete the draft without sending."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -245,7 +243,7 @@ ICA.addUnit({
         "Don’t forward something sent to you in confidence without asking first."
       ]},
       {tip:"Forwarding a suspicious email to friends to ask “is this real?” can spread a dangerous link. Use the **Report** option in your email app instead. Unit 3 shows how to recognize these emails: {{phishing}}."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Kenji wants to forward this thread to Hana, a new volunteer, so she can book the hall. Read it, then write (in your notes) what Kenji should delete and the one line he should add at the top.",
       {ex:"From: Mei: The hall is free on Saturday 12 December, 10:00–14:00. Booking code HALL-226.\nFrom: Kenji: Great. Note that Tomás can’t lift heavy tables since his back operation.\nFrom: Mei: OK. The booking must be made by Wednesday 9 December.", label:"The thread", mono:true}
     ]},
@@ -265,7 +263,7 @@ ICA.addUnit({
       ]},
       "Links have their own traps. A link set to “specific people” won’t open for someone you forgot to add. A link set to “anyone with the link” works for anyone it’s forwarded to. Check the setting before you paste it.",
       "Mention attachments in the text (“I’ve attached the signed form”). It reminds you to attach it, and many apps warn you if you write “attached” and forget the file. Name files so they make sense to the reader: `2026-12-04_garden-schedule.pdf`, not `scan0003.pdf`.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Ana needs four club members to add comments to a draft newsletter by Friday 11 December. The file is called `Document (3).docx`. Write two things in your notes: a better file name, and the two or three sentences of her email that go with the share link."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -311,14 +309,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose your email app with the buttons below. These tasks work on a phone unless a step says otherwise.", tasks:[
-     {t:"Send yourself a real Bcc test (works on a phone, about 8 minutes; needs a second email address)", app:{
+     {t:"Send yourself a real Bcc test (needs a second email address)", app:{
        ms:["You need a second address: another account of yours, or a friend who agrees to help. If you have neither, skip this task: Your turn 1 already showed the Bcc line.","**Outlook app or outlook.com:** start a new email and tap **Cc/Bcc** or the small arrow next to **To** (on a computer, select **Bcc** at the right of the To line).","Put your own address in To and the second address in Bcc. Send it, then open both copies. Does the second copy show its own address anywhere?"],
        google:["You need a second address: another account of yours, or a friend who agrees to help. If you have neither, skip this task: Your turn 1 already showed the Bcc line.","**Gmail app:** tap **Compose**, then the small arrow at the right of **To** to show Cc and Bcc. (On a computer, select **Bcc** at the right end of the To line.)","Put your own address in To and the second address in Bcc. Send it, then open both copies and compare what each shows."],
        libre:["These steps are for Thunderbird on a computer. Select **New Message** and click **Bcc** above the To field.","Put your own address in To and a second address of yours (or a friend who agrees) in Bcc. Send it and compare both copies."],
        apple:["**iPhone Mail:** tap the new-message button, then tap the **Cc/Bcc, From** line to show separate Cc and Bcc fields.","Put your own address in To and a second address of yours (or a friend who agrees) in Bcc. Send it and compare both copies."]
      }},
-     {t:"Find the Reply All button and the Forward button (works on a phone, about 3 minutes)", how:["Open any email in your phone’s email app.","Find **Reply**, **Reply All** and **Forward**. In the Gmail and Outlook apps, Reply is an arrow; Reply All and Forward are often under **⋮** or **⋯**, or at the bottom of the email. Names and places vary by app and version.","Note where each one is, so you never tap Reply All by mistake."]},
-     {t:"Send one real file the right way (works on a phone, about 10 minutes)", write:"File: … · Attach or link? … · Why: … · My one-line message: …", how:["Pick a file you need to send to someone this week.","Decide: attachment or share link, using the table in the lesson. Rename the file first if its name doesn’t say what it is.","Write one line in the email saying what the file is and what you need the reader to do."]}
+     {t:"Find the Reply All button and the Forward button", how:["Open any email in your phone’s email app.","Find **Reply**, **Reply All** and **Forward**. In the Gmail and Outlook apps, Reply is an arrow; Reply All and Forward are often under **⋮** or **⋯**, or at the bottom of the email. Names and places vary by app and version.","Note where each one is, so you never tap Reply All by mistake."]},
+     {t:"Send one real file the right way", write:"File: … · Attach or link? … · Why: … · My one-line message: …", how:["Pick a file you need to send to someone this week.","Decide: attachment or share link, using the table in the lesson. Rename the file first if its name doesn’t say what it is.","Write one line in the email saying what the file is and what you need the reader to do."]}
    ], proof:"You have seen the Bcc line (and, if you had a second address, a real Bcc copy). You know where Reply All and Forward are in your app. One real file was sent the right way with a clear message."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Email” (To, Cc, Bcc, Reply, Reply All, Forward)"}
@@ -336,7 +334,7 @@ ICA.addUnit({
    learn:[
     {h:"A big inbox isn’t a failing", body:[
       {lead:"If your inbox has 4,000 unread emails, you are not bad at email. You are receiving more than anyone can read."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. The three Your turns **work on a phone**. One Apply task needs a computer, and it is optional.",
+      "One Apply task needs a computer, and it is optional.",
       "An inbox is a to-do list that other people write for you. Newsletters, receipts, notifications from apps, group emails and real requests all arrive in the same place. The aim isn’t an empty inbox. It is simpler: **don’t miss the emails that matter, and don’t spend your day on the ones that don’t.**",
       "Some people clear their inbox to zero every day. Others leave thousands of messages and use search. Both can work. What matters is that you can answer three questions quickly: What needs my reply? Where is that email from March? What can I safely ignore?",
       {key:"An inbox is for things that still need you. Everything else can be archived and found again by search."}
@@ -352,7 +350,7 @@ ICA.addUnit({
         ["Thunderbird","An **Archives** folder (press [[kbd:A]] on a computer)","The steps in this unit are for Thunderbird on a computer"]
       ]},
       {tip:"In the Gmail and Outlook apps, the swipe action can be set to archive or to delete. Check yours in the app’s settings (in Gmail: **Settings → General settings → Swipe actions**; names vary by version)."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find one email you have finished with, such as a delivery notice. Archive it. Then find it again: in Gmail, open the menu **☰ → All mail**; in Outlook or Apple Mail, open the **Archive** folder. Write in your notes where it was."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -363,7 +361,7 @@ ICA.addUnit({
       "A **folder** is like a drawer: an email is in one folder at a time. A **label** is like a sticky note: one email can carry several, such as “Garden” and “Receipts”, and appear under both. Gmail uses labels. Outlook, Apple Mail and Thunderbird use folders, and offer categories or tags that work like labels. See [[label-folder]] for more.",
       "Keep the number small: a handful you use beats forty you never open. Many people find three are enough: **Action** (I need to do something), **Waiting** (someone else needs to reply) and **Reference** (keep, but nothing to do). Everything else gets archived and found by search.",
       "You can also mark one email that needs you. Gmail uses a [[star|star]]: tap the star next to the email, and it appears under **Starred**. Outlook and Apple Mail use a **flag**, which works the same way. A star or flag is a quick “come back to this”. Remove it when you are done.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Pick one email that still needs you to do something. Star it (Gmail: tap the ☆ next to it) or flag it (Outlook: open it, tap **⋯ → Flag**; iPhone Mail: swipe left on it and tap **Flag**). Then open your starred or flagged emails: in Gmail, **☰ → Starred**; in Outlook, the **Flagged** filter at the top of the inbox; in iPhone Mail, the **Flagged** mailbox (if it isn’t in your Mailboxes list, tap **Edit** there and turn it on). Write down how many starred or flagged emails you have."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -385,7 +383,7 @@ ICA.addUnit({
       "You can combine operators: `from:landlord has:attachment after:2026/01/01` finds every attachment your landlord sent this year.",
       "Other apps do the same job in other ways. **Outlook** has a **Filters** button next to the search box (From, Subject, dates, a **Has attachments** box). **Apple Mail** offers suggestions as you type, such as “From: Mei” or “Subject contains: invoice”. **Thunderbird** has a Quick Filter bar for the current folder. If you use one of these, try the same searches with its own buttons.",
       {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the shop, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. Total time: 20 seconds, no folders needed.", label:"Worked example: finding instead of filing"},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "In your email app’s search box, run two searches and write down how many results each one gives:",
       {ol:[
         "Emails from one person or company, with attachments. Gmail: `from:` plus a name, then `has:attachment` (for example `from:bank has:attachment`). Other apps: search for the name, then use the attachments filter.",
@@ -443,14 +441,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose your email app with the buttons below. Nothing here deletes mail.", tasks:[
-     {t:"Find an old email using two conditions (works on a phone, about 5 minutes)", app:{
+     {t:"Find an old email using two conditions", app:{
        ms:["**Outlook app:** tap the search icon and type a person’s name. Then use the filter options under the search box (such as **Attachments**) to narrow the results.","**On a computer:** click in the **Search** box, select **Filters** (the funnel icon), and fill in **From** plus a date range, or check **Has attachments**."],
        google:["**Gmail app or computer:** in the search box, type a search with two operators, for example `from:landlord has:attachment` or `subject:receipt after:2026/01/01`.","On a computer you can also select **Show search options** (the sliders icon) and fill in the form."],
        libre:["These steps are for Thunderbird on a computer. Select the folder, click **Quick Filter** above the message list, type a word and choose **Sender**, **Subject** or **Body**.","To search every folder, use the search box at the top of the window."],
        apple:["**iPhone Mail:** tap the search field (if you don’t see it, pull down on the list of emails), type a name, then pick a suggestion such as a person or **Subject**. Add a second word to narrow it.","**On a Mac:** type in the search field and choose suggestions such as **From:** and **Subject contains:**."]
      }},
-     {t:"Set up three labels or folders: Action, Waiting, Reference (works on a phone in some apps; easiest on a computer, about 5 minutes)", how:["**Gmail:** on a computer, scroll down the left list and select **Create new label** (on some screens: **+** next to **Labels**). In the Gmail app, open an email and tap **⋮ → Change labels** to add a label you already made.","**Outlook:** on a computer, right-click your account’s folder list and choose **Create new folder**. In the Outlook app, open an email and tap **⋯ → Move to folder** to use it.","**iPhone Mail:** go back to the **Mailboxes** list, tap **Edit**, then **New Mailbox**.","Move one email into each, so you can see how it works. Then stop: three is enough."]},
-     {t:"Optional: a fresh start for a huge inbox (needs a computer, about 5 minutes)", how:["Only if your inbox has hundreds of old emails you will never act on.","Gmail: follow the four steps in the lesson, including **Select all conversations that match this search**.","Outlook on the web: search or sort by date, use **Select all** at the top of the list, then **Archive**.","Check afterward that the emails are in **All Mail** (Gmail) or **Archive** (Outlook)."]}
+     {t:"Set up three labels or folders: Action, Waiting, Reference (easiest on a computer)", how:["**Gmail:** on a computer, scroll down the left list and select **Create new label** (on some screens: **+** next to **Labels**). In the Gmail app, open an email and tap **⋮ → Change labels** to add a label you already made.","**Outlook:** on a computer, right-click your account’s folder list and choose **Create new folder**. In the Outlook app, open an email and tap **⋯ → Move to folder** to use it.","**iPhone Mail:** go back to the **Mailboxes** list, tap **Edit**, then **New Mailbox**.","Move one email into each, so you can see how it works. Then stop: three is enough."]},
+     {t:"Optional: a fresh start for a huge inbox (needs a computer)", how:["Only if your inbox has hundreds of old emails you will never act on.","Gmail: follow the four steps in the lesson, including **Select all conversations that match this search**.","Outlook on the web: search or sort by date, use **Select all** at the top of the list, then **Archive**.","Check afterward that the emails are in **All Mail** (Gmail) or **Archive** (Outlook)."]}
    ], proof:"You archived an email and found it again, and you know where your starred or flagged emails are. You found an old email with a search that used two conditions. You have a small set of labels or folders (and, if you needed it, a fresh-start inbox)."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Microsoft Outlook” and “Gmail” (folders, junk mail and spam)", note:"The book shows classic Outlook’s ribbon. Outlook on the web and the new Outlook for Windows put these commands in a simpler toolbar."}
@@ -468,14 +466,14 @@ ICA.addUnit({
    learn:[
     {h:"Filters and rules: let the app sort", body:[
       {lead:"Some email is the same every week: newsletters, receipts, app notices. Your email app can sort it for you."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. The three Your turns **work on a phone**. Making a real filter **needs a computer** in Gmail and Outlook; it is an Apply task.",
+      "Making a real filter **needs a computer** in Gmail and Outlook; it is an Apply task.",
       "An [[email-filter|email filter]] is an instruction that your email app follows by itself for every new email. Outlook and Apple Mail call it a **rule**. It has two parts. The **condition** says which emails it matches. The **action** says what happens to them. **If** an email matches the condition, **then** the app does the action.",
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="56" rx="9" stroke-width="2"/><text x="170" y="33" text-anchor="middle">A new email arrives</text><text class="s" x="170" y="53" text-anchor="middle">From: news@bakery.example</text><path class="d-ink" d="M170,67 L170,88" stroke-width="2" marker-end="url(#m112)"/><rect class="d-gold" x="25" y="90" width="290" height="58" rx="9" stroke-width="2"/><text x="170" y="113" text-anchor="middle">The filter checks its condition</text><text class="s" x="170" y="134" text-anchor="middle">Is it from news@bakery.example?</text><path class="d-ink" d="M120,149 L90,182" stroke-width="2" marker-end="url(#m112)"/><path class="d-ink" d="M220,149 L250,182" stroke-width="2" marker-end="url(#m112)"/><text class="s" x="88" y="170" text-anchor="middle">yes</text><text class="s" x="254" y="170" text-anchor="middle">no</text><rect class="d-sage" x="10" y="184" width="152" height="82" rx="9" stroke-width="2"/><text x="86" y="206" text-anchor="middle">Actions run</text><text class="s" x="86" y="226" text-anchor="middle">label: Newsletters</text><text class="s" x="86" y="242" text-anchor="middle">skip the inbox</text><text class="s" x="86" y="258" text-anchor="middle">(kept, searchable)</text><rect class="d-lup" x="178" y="184" width="152" height="82" rx="9" stroke-width="2"/><text x="254" y="206" text-anchor="middle">No match</text><text class="s" x="254" y="226" text-anchor="middle">goes to the</text><text class="s" x="254" y="242" text-anchor="middle">inbox as usual</text><rect class="d-panel" x="10" y="282" width="320" height="60" rx="9" stroke-width="2"/><text x="170" y="305" text-anchor="middle">Nothing is deleted</text><text class="s" x="170" y="325" text-anchor="middle">Read the Newsletters label when you choose</text></svg>', alt:"A new email from news@bakery.example arrives. The filter checks its condition: is it from news@bakery.example? If yes, actions run: add the label Newsletters and skip the inbox; the email is kept and searchable. If no, it goes to the inbox as usual. A note at the bottom: nothing is deleted; read the Newsletters label when you choose.", cap:"A filter is an if-then instruction. Matching emails are sorted before you ever see them."},
       "In Gmail on a computer, you make a filter in five steps: open **Show search options** in the search box; type the sender in **From** (the condition); select **Create filter**; check the actions, such as **Skip the Inbox** and **Apply the label**; select **Create filter** again to save it. The Apply tasks give the steps for each app.",
       "Good first filters move **newsletters and shop offers**, or **automatic notifications** from an app, out of the inbox into a label or folder. Start with move or label actions, not delete, so nothing important disappears.",
       "Some limits: Gmail filters affect only **new** emails unless you check the option to apply them to existing ones. Apple Mail’s rules run only while Mail is open on that Mac.",
       {warn:"People who break into an email account sometimes add a rule that forwards copies of your mail to them, or hides replies. Look through your rules and forwarding settings now and then. Remove any you didn’t create. If you find one, change your password and turn on two-step verification ({{mfa}})."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Before you make a real filter, write three as plain sentences in your notes, in the form “If [condition], then [action]”. Use these three kinds of email: (1) a weekly newsletter from a bookshop, (2) delivery notices from a shop you use, (3) emails from your child’s school, which you must never miss."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -500,7 +498,7 @@ ICA.addUnit({
       "Don’t mark a newsletter you signed up for as spam because it’s quicker. Unsubscribing works better: it tells the sender to stop, instead of teaching the filter that ordinary mail is junk.",
       {h:"The Spam folder works both ways"},
       "Spam filters sometimes catch real mail too: a reply from a new contact, a booking confirmation, a password reset. Look in **Spam** (or **Junk**) now and then. If you find a real email, open it and choose **Not spam** (Gmail) or **Not junk** (Outlook). The email returns to your inbox, and the filter learns. Gmail deletes spam automatically after 30 days, so check before then.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Open your Spam or Junk folder. In the Gmail app: **☰ → Spam**. In the Outlook app: open the folder list and tap **Junk Email**. In iPhone Mail: **Mailboxes → Junk**. Look at the newest 20 messages. Write down how many are real mail you wanted. If you find one, mark it **Not spam** (or **Not junk**)."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -514,7 +512,7 @@ ICA.addUnit({
       {ex:"Subject: Away until Monday 30 November\n\nThanks for your email. I’m away until Monday 30 November and will reply after that.\nFor urgent schedule questions, please contact Mei Chen at schedule@example.org.\n\nAna", label:"A short out-of-office reply"},
       "Leave out where you are and why. An automatic reply goes to anyone who writes, including strangers and scammers. “I’m on vacation abroad for three weeks” tells them your home may be empty. Work accounts often let you send a fuller message inside your organization and a shorter one to outsiders.",
       "Set it in your provider’s app or website, so it works while your devices are off. The Gmail and Outlook phone apps can do it. Thunderbird and Apple Mail on a Mac can only reply while the computer is on and the app is open, so iCloud Mail users set an **Auto-Reply** at icloud.com instead.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Write an out-of-office message for yourself in your notes. You will be away from Monday 21 December to Monday 4 January, and back on Tuesday 5 January. Choose a real or made-up person for urgent questions. Use the three parts: when you’re back, who to contact for urgent matters, and that replies will be slower."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -583,19 +581,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Pick the tasks that would help you most. Nothing here deletes mail. Outlook computer steps are for Outlook on the web and the new Outlook for Windows 11.", tasks:[
-     {t:"Make one filter or rule for a newsletter or notification (needs a computer, about 10 minutes)", app:{
+     {t:"Make one filter or rule for a newsletter or notification (needs a computer)", app:{
        ms:["The Outlook phone app can’t make rules, so use a computer (a library or borrowed one works; the rule is saved in your account).","Right-click an email from the sender, choose **Rules**, then **Create rule** (in some versions: **Advanced actions → Create rule**).","Choose the folder these emails should go to (create a “Newsletters” folder first if you need one), then select **OK**. To review rules later: **Settings → Mail → Rules**."],
        google:["The Gmail phone app can’t make filters, so use a computer (a library or borrowed one works; the filter is saved in your account).","In the search box, select **Show search options** and type the sender’s address in **From**. Select **Create filter**.","Check **Skip the Inbox (Archive it)** and **Apply the label**, then choose or create “Newsletters”.","Check **Also apply filter to matching conversations** if you want existing emails sorted too, then select **Create filter**."],
        libre:["Open an email from the sender, right-click the sender’s address and choose **Create Filter From…**","Under the actions, choose **Move Message to** and pick a folder. Select **OK**.","In **Tools → Message Filters**, select the filter and click **Run Now** to sort mail you already have."],
        apple:["On a Mac: choose **Mail → Settings**, click **Rules**, then **Add Rule**.","Set the condition to **From** · **Contains** · the sender’s address, and the action to **Move Message** to a mailbox. Click **OK**.","Apple Mail rules run only while Mail is open on that Mac. iPhone Mail has no rules."]
      }},
-     {t:"Unsubscribe from one list you no longer read (works on a phone, about 3 minutes)", how:["Open a recent email from a mailing list you joined but don’t want.","Look for the app’s own **Unsubscribe** option at the top, near the sender’s name. If there isn’t one, use the unsubscribe link at the bottom of the email, but only for senders you recognize.","Don’t use unsubscribe links in suspicious emails; report those as spam or phishing instead."]},
-     {t:"Prepare (and switch off) an out-of-office reply (works on a phone, about 8 minutes)", app:{
+     {t:"Unsubscribe from one list you no longer read", how:["Open a recent email from a mailing list you joined but don’t want.","Look for the app’s own **Unsubscribe** option at the top, near the sender’s name. If there isn’t one, use the unsubscribe link at the bottom of the email, but only for senders you recognize.","Don’t use unsubscribe links in suspicious emails; report those as spam or phishing instead."]},
+     {t:"Prepare (and switch off) an out-of-office reply", app:{
        ms:["**Outlook app:** tap your profile picture → **Settings** gear → your account → **Automatic replies**. Turn it on, paste your message from Your turn 3, and set dates if offered.","**On a computer:** **Settings** (gear) → **Account** → **Automatic replies**.","If you’re only practicing, turn it off again and save."],
        google:["**Gmail app:** tap **☰ → Settings** → your account → **Vacation responder** (on some work accounts: **Out of Office AutoReply**). Turn it on, set the first and last day, and paste your message from Your turn 3.","**On a computer:** **Settings** (gear) → **See all settings** → **General** → **Vacation responder**.","If you’re only practicing, turn it off again and save."],
        apple:["For an iCloud Mail address: go to icloud.com/mail in a browser, open **Settings** (at the top of the mailbox list), then **Auto-Reply**. Turn it on and type your message.","For other accounts in iPhone Mail, set the auto-reply in your provider’s own app or website."]
      }, appNote:"Thunderbird’s help pages recommend setting an out-of-office reply on your email provider’s website (for example in Gmail’s or Outlook’s settings). A Thunderbird-based reply works only while your computer is on and Thunderbird is running."},
-     {t:"Quiet your email notifications (works on a phone, about 5 minutes)", how:["Open your phone’s **Settings → Notifications** and find your email app (on some Android phones: **Settings → Apps →** your email app **→ Notifications**).","Turn off sounds for new mail, or choose notifications only for important or VIP senders if your app offers it (iPhone Mail: **VIP**; Gmail app: **Settings →** your account **→ Notifications → High priority only**).","Choose two or three set times a day to check email, and write them down."]}
+     {t:"Quiet your email notifications", how:["Open your phone’s **Settings → Notifications** and find your email app (on some Android phones: **Settings → Apps →** your email app **→ Notifications**).","Turn off sounds for new mail, or choose notifications only for important or VIP senders if your app offers it (iPhone Mail: **VIP**; Gmail app: **Settings →** your account **→ Notifications → High priority only**).","Choose two or three set times a day to check email, and write them down."]}
    ], proof:"You have one filter or rule that keeps routine mail out of your inbox without deleting it (or written filters ready for when you’re at a computer). You checked your Spam folder, unsubscribed from at least one list, have an out-of-office message ready, and have quieter email notifications."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Microsoft Outlook” and “Gmail” (folders, junk mail and spam)"}
@@ -614,10 +612,9 @@ ICA.addUnit({
    learn:[
     {h:"Your own events and reminders", body:[
       {lead:"A calendar is most useful when it reminds you, so you don’t have to remember."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. The three Your turns **work on a phone**, in the calendar app that came with it or in Google Calendar or Outlook.",
       "An **event** is anything with a time: a dentist visit, a class, a call. When you add one, give it a clear title, a start and end time, and a place or a video link. Then add a [[calendar-reminder|reminder]]: an alert your phone or computer shows before the event, such as “30 minutes before” or “1 day before”. Many apps call it a **notification** or an **alert**.",
       "Choose reminders that give you time to act. A reminder 10 minutes before a dentist visit across town is too late. A reminder the day before, plus one an hour before, works better.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open your phone’s calendar app. Add an event for something real next week, or a practice one called “Test event”. Give it a time, and add **two** reminders: one the day before and one 1 hour before. (Google Calendar app: tap **+** → **Event**, then **Add notification**. iPhone Calendar: tap **+**, then **Alert** and **Second Alert**. Samsung Calendar: tap **+**, then the reminder or alert setting. Names vary by app.)"
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -640,7 +637,7 @@ ICA.addUnit({
         "**Windows 11:** **Settings → Time & language → Date & time**, and turn on **Set time zone automatically**.",
         "**Google Calendar app:** **Settings → General**, and check **Use device time zone** is on."
       ]},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Make a practice event that repeats every week, called “Weekly practice”. Then open next week’s copy only and move it one hour later. On a phone: tap the event, tap **Edit** (or the pencil icon), change the start and end times, and tap **Save** (iPhone: **Done**). When the app asks, choose **This event** (iPhone: **Save for This Event Only**). Finally, check that the week after that is still at the old time."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -672,7 +669,7 @@ ICA.addUnit({
         "**A [[scheduling-poll]]** for people outside one organization: offer three or four possible times and ask everyone to mark the ones that work. Many messaging apps, such as WhatsApp, have a **Poll** option in group chats. Free scheduling-poll websites and Outlook’s scheduling poll do the same by email."
       ]},
       "When most people can make one option, send the invitation for that time.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "In your notes, write the invitation for this event. Sione’s book club meets on Thursday 14 January 2027, 19:00–20:30, at the town library, room 2. They will choose the next three books, and members should bring one suggestion. Write the **title**, the **place** and a **description** of two or three lines."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -715,19 +712,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose your calendar app with the buttons below. Each step says whether it works on a phone.", tasks:[
-     {t:"Check your calendar’s time zone (works on a phone, about 3 minutes)", app:{
+     {t:"Check your calendar’s time zone", app:{
        ms:["**Outlook app:** the app uses your phone’s time zone. Check it in your phone’s settings (see the lesson).","**On a computer:** **Settings** (gear) → **Calendar → View**, and check **Display my calendar in time zone** is your own zone."],
        google:["**Google Calendar app:** tap **☰ → Settings → General** and check **Use device time zone** is on.","**On a computer:** **Settings** (gear) → **Settings → General → Time zone**, and check **Primary time zone**."],
        libre:["Thunderbird’s calendar is a computer app: open **Settings** → **Calendar** and check the **Time zone** setting."],
        apple:["**iPhone:** **Settings → General → Date & Time** and check **Set Automatically** is on.","**On a Mac:** **System Settings → General → Date & Time**."]
      }},
-     {t:"Invite someone to a test event and watch the answer arrive (works on a phone, about 8 minutes; needs a second address or a friend who agrees)", app:{
+     {t:"Invite someone to a test event and watch the answer arrive (needs a second address or a friend who agrees)", app:{
        ms:["**Outlook app:** tap **+** (new event), add a title and time, then add a person under **People**. Save.","Open the invitation in the other inbox and choose **Accept**, **Tentative** or **Decline**. Then open the event in your calendar and look at the guest’s answer."],
        google:["**Google Calendar app:** tap **+ → Event**, add a title and time, then tap **Add people** and type the other address. Save, and choose to send the invitation.","Answer from the other inbox (**Yes**, **No** or **Maybe**). Open your event and look at the guest list."],
        libre:["On a computer: open the calendar, select **New Event**, add a title and time, then **Invite Attendees**. Check **Notify attendees**, then **Save and Close**.","Answer from the other inbox and check the attendee’s status in the event."],
        apple:["**iPhone Calendar:** tap **+**, add a title and time, then tap **Invitees** and add the other address. Tap **Add**.","Answer from the other inbox and look at the invitee’s status in the event."]
      }},
-     {t:"Stop strangers adding events to your calendar (Google: needs a computer; about 3 minutes)", app:{
+     {t:"Stop strangers adding events to your calendar (Google: needs a computer)", app:{
        google:["On a computer: **Settings** (gear) → **Settings → Event settings**.","Under **Add invitations to my calendar**, choose an option such as **Only if the sender is known**. (Wording may vary by version.)"],
        apple:["**iPhone:** if spam invitations appear, open the event and tap **Report Junk** if it is shown, or **Delete Event**. (Options vary by account type.)"]
      }, appNote:"Outlook and Thunderbird add an invitation to your calendar only after you open or answer it, in most setups. If you see unexpected events, don’t tap their links; delete them."}
@@ -749,7 +746,7 @@ ICA.addUnit({
    learn:[
     {h:"Clocks around the world", body:[
       {lead:"When it is noon in Lagos, it is evening in Tokyo. To compare times, the world uses one reference clock."},
-      "**Time for this lesson:** about 80 minutes in all: about 15 minutes of reading and about 65 minutes of practice. The three Your turns are small calculations that **work on a phone** with a pen and paper or your notes app. Go slowly: this is the hardest skill in the unit, and every step is shown.",
+      "Go slowly: this is the hardest skill in the unit, and every step is shown.",
       "This lesson writes times on the [[24-hour-clock]]. The hours go from 00:00 (midnight) to 23:59. Morning hours look the same as on a 12-hour clock: 09:00 is 9 am. From 13:00 onward, take away 12 to get the afternoon or evening time: 14:00 is 2 pm, and 19:30 is 7:30 pm.",
       "A [[time-zone]] is a region that uses the same clock time. Because the Earth turns, places see the sun at different times. The reference clock is [[utc|UTC]] (Coordinated Universal Time). UTC doesn’t belong to any country, and it never changes for summer.",
       "Every local time has a [[utc-offset]]: how many hours it is ahead of UTC (written +) or behind UTC (written −). Tokyo is UTC+9: its clocks show 9 hours later than UTC. New York in winter is UTC−5: 5 hours earlier. Most offsets are whole hours, but not all: India is UTC+5:30 and Nepal is UTC+5:45.",
@@ -765,7 +762,7 @@ ICA.addUnit({
       "A memory aid: places ahead of UTC have later clocks, so going **to** UTC moves the clock back.",
       {ex:"Priya is in Mumbai (UTC+5:30). A webinar is at 09:00 in New York (UTC−5) on 17 November.\n\nStep 1, New York to UTC: New York is 5 hours behind UTC, so add 5 hours.\n09:00 + 5 hours = 14:00 UTC.\n\nStep 2, UTC to Mumbai: Mumbai is 5½ hours ahead, so add 5 hours 30 minutes.\n14:00 + 5:30 = 19:30.\n\nThe webinar starts at 19:30 (7:30 pm) Priya’s time, the same evening.", label:"Worked example: converting through UTC"},
       "If you like formulas, the same two steps are: **UTC = local time − offset**, then **other local time = UTC + other offset**. With a minus offset, “− (−5)” means adding 5. The words in the table do the same job.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Amara is in Lagos (UTC+1). She has a call at 15:00 her time. Her colleague Kenji is in Tokyo (UTC+9). Work out the time for Kenji, in two steps. Write both steps in your notes."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -779,7 +776,7 @@ ICA.addUnit({
         "**If your answer is below 00:00** (you had to take away more hours than you had), add 24. It is that time on the **day before**."
       ]},
       {ex:"Tomás is in Los Angeles (UTC−8 in November). He wants to call Hana in Tokyo (UTC+9) at 20:00 on Tuesday 17 November, his time.\n\nStep 1, Los Angeles to UTC: 8 hours behind, so add 8.\n20:00 + 8 hours = 28:00. That is 24:00 or more, so take away 24: 04:00 UTC on Wednesday 18 November.\n\nStep 2, UTC to Tokyo: 9 hours ahead, so add 9.\n04:00 + 9 hours = 13:00 on Wednesday 18 November.\n\nFor Hana, the call is at 13:00 (1 pm) on Wednesday, the day after Tomás’s Tuesday evening.", label:"Worked example: a call on the next day"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Sione is in Auckland (UTC+13 in December). He sends a message at 08:00 on Tuesday 8 December, his time. What time and day is it for Lucía in London (UTC+0)? Write both steps."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -796,7 +793,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 384"><text x="170" y="22" text-anchor="middle">How far is New York behind London?</text><text class="s" x="170" y="40" text-anchor="middle">2026 · segments not to scale</text><rect class="d-sage" x="10" y="54" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="87" text-anchor="middle">5 h</text><text x="84" y="76">1 Jan – 7 Mar</text><text class="s" x="84" y="96">both on winter time</text><rect class="d-rose" x="10" y="118" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="151" text-anchor="middle">4 h</text><text x="84" y="140">8 Mar – 28 Mar</text><text class="s" x="84" y="160">US clocks forward; UK not yet</text><rect class="d-sage" x="10" y="182" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="215" text-anchor="middle">5 h</text><text x="84" y="204">29 Mar – 24 Oct</text><text class="s" x="84" y="224">both on summer time</text><rect class="d-rose" x="10" y="246" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="279" text-anchor="middle">4 h</text><text x="84" y="268">25 Oct – 31 Oct</text><text class="s" x="84" y="288">UK clocks back; US not yet</text><rect class="d-sage" x="10" y="310" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="343" text-anchor="middle">5 h</text><text x="84" y="332">1 Nov – 31 Dec</text><text class="s" x="84" y="352">both on winter time</text></svg>', alt:"Five stacked segments for 2026 showing how many hours New York is behind London. Segment 1, 1 January to 7 March: 5 hours, both on winter time. Segment 2, 8 to 28 March: 4 hours, because US clocks have gone forward but UK clocks have not. Segment 3, 29 March to 24 October: 5 hours, both on summer time. Segment 4, 25 to 31 October: 4 hours, because UK clocks have gone back but US clocks have not. Segment 5, 1 November to 31 December: 5 hours, both on winter time.", cap:"Because the US and UK change clocks on different Sundays, the gap is 4 hours for about four weeks a year."},
       "So a weekly call fixed at 10:00 New York time is 15:00 in London most of the year, but 14:00 for those few weeks. People in places without daylight saving see their meetings move by an hour twice a year, because someone else’s clocks moved.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Mei runs a call at 16:00 London time. What time is it in New York on these two days? Use the offsets given, and write both steps for each.",
       {ol:[
         "Wednesday 15 July 2026: London UTC+1, New York UTC−4.",
@@ -867,9 +864,9 @@ ICA.addUnit({
       {id:"t1u11-l3-x8", after:7, type:"explain", q:"A weekly call is fixed at 10:00 New York time. Colleagues in London usually join at 15:00, but for a few weeks each year it is at 14:00. Explain why, and how to avoid confusion.", hint:"Do the US and the UK change their clocks on the same day?", model:"Each place’s clock is an offset from UTC, and daylight saving moves that offset by an hour twice a year. New York is UTC−5 in winter and UTC−4 in summer. London is UTC+0 and UTC+1. Most of the year the gap is five hours, so 10:00 in New York is 15:00 in London. But the US and the UK change their clocks on different Sundays. So for about four weeks a year, in March and at the end of October, the gap is only four hours and the call is at 14:00. A proper calendar invitation lets the calendar convert the time for everyone.", points:["Explains times as offsets from UTC", "Says daylight saving changes the offset", "Says the US and UK change on different dates, so the gap is briefly four hours", "Suggests letting the calendar invitation do the conversion"]}
    ],
    apply:{intro:"These tasks help you check time zones without doing sums every time.", tasks:[
-     {t:"Add a world clock for the places you deal with (works on a phone, about 3 minutes)", how:["**Android:** open the **Clock** app. On a Google Clock, open the **Clock** tab and tap the globe or **+** to add a city; on a Samsung phone, open **World clock** and tap **+**. Names vary by maker.","**iPhone:** open **Clock → World Clock** and tap **+**.","**Windows 11:** open the **Clock** app, select **World clock**, then **Add a new city** (+).","Add one city you have family, friends or colleagues in, and check its time against your answer to one Your turn."]},
-     {t:"Check one of your Your turn answers with a search (works on a phone, about 3 minutes)", how:["Search the web for “time in Tokyo” (or the city from a Your turn).","Compare it with your own clock. Is the difference the number of hours you used?","If not, the place may have changed its clocks for daylight saving. Look at its offset today."]},
-     {t:"Show a second time zone in your calendar (needs a computer for Google and Outlook, about 5 minutes)", app:{
+     {t:"Add a world clock for the places you deal with", how:["**Android:** open the **Clock** app. On a Google Clock, open the **Clock** tab and tap the globe or **+** to add a city; on a Samsung phone, open **World clock** and tap **+**. Names vary by maker.","**iPhone:** open **Clock → World Clock** and tap **+**.","**Windows 11:** open the **Clock** app, select **World clock**, then **Add a new city** (+).","Add one city you have family, friends or colleagues in, and check its time against your answer to one Your turn."]},
+     {t:"Check one of your Your turn answers with a search", how:["Search the web for “time in Tokyo” (or the city from a Your turn).","Compare it with your own clock. Is the difference the number of hours you used?","If not, the place may have changed its clocks for daylight saving. Look at its offset today."]},
+     {t:"Show a second time zone in your calendar (needs a computer for Google and Outlook)", app:{
        ms:["On a computer: **Settings** (gear) → **Calendar → View**. Under **Time zones**, select **Add time zone**, search for a city and save.","The second zone appears beside the hours in Day and Week view."],
        google:["On a computer: **Settings** (gear) → **Settings → General → Time zone**.","Check **Show additional time zones** and choose a second zone. Optional: under **World clock**, check **Show world clock**."],
        apple:["On a Mac: **Calendar → Settings → Advanced**, and turn on **Turn on time zone support**.","On an iPhone: **Settings → Apps → Calendar → Time Zone Override** lets you view events in one chosen zone (iOS 17 and earlier: **Settings → Calendar**)."]
@@ -891,7 +888,6 @@ ICA.addUnit({
    learn:[
     {h:"Does this need to be a meeting?", body:[
       {lead:"A meeting uses everyone’s time at once. A one-hour meeting with six people is six hours of work."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. All three Your turns **work on a phone**.",
       "Before you send an invitation, ask what the meeting is for:",
       {table:[
         ["Need","Usually best as"],
@@ -907,7 +903,7 @@ ICA.addUnit({
       "If it does need to be a meeting, write an [[agenda]]: the purpose, the topics with rough times, any decisions needed, and what to read beforehand. Put it in the invitation. It helps people decide whether they need to come, lets them prepare, and keeps the meeting on track.",
       {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree the December schedule and who leads each Saturday.\n1. Changes since November (5 min), Hana\n2. Saturday leads: volunteers needed (15 min)\n3. Holiday opening hours: decision (10 min)\nBefore the call: add your availability to the shared schedule sheet.", label:"An agenda in the invitation"},
       "Invite only people who need to be there. Others can read the notes.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Write an agenda in your notes for this meeting. A neighborhood group has 45 minutes on a video call to plan a street cleanup in January. They must choose a date, decide who brings bags and gloves, and agree how to tell the neighbors. Write a title with the length, a one-line purpose, the topics with times, and what to do before the call."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -921,7 +917,7 @@ ICA.addUnit({
         "**Actions:** who does what, by when. An [[action-item]] has three parts: a person, a task and a date. “Someone should print flyers” is not an action. “Kenji prints 50 flyers by Friday 8 January” is."
       ]},
       "Then send short notes: a few lines with the decisions and actions. Send them by email, or keep them in a shared document everyone can find (Lesson 10 helps you choose).",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Here is what happened in the cleanup meeting. Write the notes: the decisions, then the actions, each with a person, a task and a date.",
       {ex:"They chose Saturday 16 January, 10:00–12:00. Ana said she would ask the city office for 40 bags by 9 January. Sione offered to bring gloves. They agreed to use both a flyer and the group chat. Fatima will make the flyer by 6 January, and Kenji will post it in the chat.", label:"What happened"}
     ]},
@@ -946,7 +942,7 @@ ICA.addUnit({
         ["Camera on or off","Alt+V · Cmd+Shift+V","Ctrl+Shift+O","Ctrl+E · Cmd+E"],
         ["Captions","CC button","More → captions","C"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Open the video app you use most (Google Meet, Zoom, Microsoft Teams or another) and start a meeting with only yourself. Find four controls: mute, camera, captions and share. Turn captions on, say a sentence, and see whether it appears. Write in your notes where each control was. Then leave the meeting.",
       {list:[
         "**Google Meet app** (free with a Google account, the same account as Gmail): tap **New** → **Start an instant meeting**.",
@@ -1009,9 +1005,9 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice with your real tools before your next real meeting.", tasks:[
-     {t:"Turn on captions in a test call (works on a phone, about 5 minutes)", how:["If you didn’t finish Your turn 3, start a meeting with only yourself in your video app (the steps for Google Meet, Zoom and Teams are in Your turn 3). If you have no video app, do this task the next time you join a real call.","Find **Captions** or **CC** (on a phone often under **More**, **⋯**). Turn them on and check the caption language.","Say two sentences, including a name. Look at how well the captions handled the name: names and special words are where captions most often make mistakes."]},
-     {t:"Share a single window (needs a computer, about 5 minutes)", how:["In a meeting with only yourself, select **Share** (or **Present now** in Google Meet).","Choose one window or one browser tab, not the entire screen.","Notice what the app shows to others. Stop sharing when you’re done."]},
-     {t:"Write an agenda for your next real meeting (works on a phone, about 10 minutes)", write:"Title (topic + length): …\nPurpose (one sentence): …\nTopics with rough times and who leads: …\nDecisions needed: …\nRead before the meeting: …", how:["Pick a real meeting you’ll run or attend, or one you’d like to suggest.","Fill in the lines below.","If you’re the organizer, paste the agenda into the invitation."]}
+     {t:"Turn on captions in a test call", how:["If you didn’t finish Your turn 3, start a meeting with only yourself in your video app (the steps for Google Meet, Zoom and Teams are in Your turn 3). If you have no video app, do this task the next time you join a real call.","Find **Captions** or **CC** (on a phone often under **More**, **⋯**). Turn them on and check the caption language.","Say two sentences, including a name. Look at how well the captions handled the name: names and special words are where captions most often make mistakes."]},
+     {t:"Share a single window (needs a computer)", how:["In a meeting with only yourself, select **Share** (or **Present now** in Google Meet).","Choose one window or one browser tab, not the entire screen.","Notice what the app shows to others. Stop sharing when you’re done."]},
+     {t:"Write an agenda for your next real meeting", write:"Title (topic + length): …\nPurpose (one sentence): …\nTopics with rough times and who leads: …\nDecisions needed: …\nRead before the meeting: …", how:["Pick a real meeting you’ll run or attend, or one you’d like to suggest.","Fill in the lines below.","If you’re the organizer, paste the agenda into the invitation."]}
    ], proof:"You know where mute, camera, captions and share are in your video app, and you have tried captions. You have a written agenda with a purpose, timings and decisions."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.6 “Collaboration”: “Collaborative Meetings”, “Professional Meeting Etiquette” and “Ethical Considerations for Recording”"}
@@ -1030,7 +1026,6 @@ ICA.addUnit({
    learn:[
     {h:"One shared copy, not five attachments", body:[
       {lead:"Mei emails a draft plan to three people. By Friday she has four versions, with different changes, and an afternoon of combining them ahead."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. All three Your turns **work on a phone**, using the free Google Docs or Microsoft Word app.",
       "When a file is emailed as an attachment, each person gets their own copy. Their changes happen in separate copies that drift apart. Someone has to combine them by hand, hoping nothing is lost. Names like `plan_v3_Kenji-edits_FINAL2.docx` are the sign.",
       "A [[cloud-editor]] works differently. It is an app that edits a file stored online, such as Google Docs, Sheets and Slides; Word, Excel and PowerPoint with OneDrive; or Pages, Numbers and Keynote with iCloud. There is **one copy** of the file. Everyone opens the same copy, sees each other’s changes within seconds, and the app keeps a history of every version.",
       {fig:'<svg viewBox="0 0 340 402"><defs><marker id="m114" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="22" text-anchor="middle">Emailed attachments</text><rect class="d-panel" x="95" y="32" width="150" height="34" rx="8" stroke-width="2"/><text class="s" x="170" y="54" text-anchor="middle">Mei’s plan.docx</text><path class="d-ink" d="M140,67 L62,92" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M170,67 L170,92" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M200,67 L278,92" stroke-width="2" marker-end="url(#m114)"/><rect class="d-gold" x="10" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="60" y="118" text-anchor="middle">Kenji’s copy</text><rect class="d-gold" x="120" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="170" y="118" text-anchor="middle">Ana’s copy</text><rect class="d-gold" x="230" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="280" y="118" text-anchor="middle">Tomás’s copy</text><path class="d-ink" d="M62,135 L140,160" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M170,135 L170,160" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M278,135 L200,160" stroke-width="2" marker-end="url(#m114)"/><rect class="d-rose" x="45" y="162" width="250" height="40" rx="8" stroke-width="2"/><text class="s" x="170" y="186" text-anchor="middle">Mei combines 4 versions by hand</text><text x="170" y="240" text-anchor="middle">One shared copy</text><rect class="d-lup" x="10" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="60" y="275" text-anchor="middle">Kenji</text><rect class="d-lup" x="120" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="170" y="275" text-anchor="middle">Ana</text><rect class="d-lup" x="230" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="280" y="275" text-anchor="middle">Tomás</text><path class="d-ink" d="M60,289 L130,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><path class="d-ink" d="M170,289 L170,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><path class="d-ink" d="M280,289 L210,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><rect class="d-sage" x="45" y="320" width="250" height="72" rx="8" stroke-width="2"/><text x="170" y="343" text-anchor="middle">Plan (in the cloud)</text><text class="s" x="170" y="362" text-anchor="middle">one copy, everyone edits it</text><text class="s" x="170" y="380" text-anchor="middle">every version kept in history</text></svg>', alt:"Top: emailed attachments. Mei’s plan.docx is sent to Kenji, Ana and Tomás, making three separate copies; arrows bring them back to a box saying Mei combines 4 versions by hand. Bottom: one shared copy. Kenji, Ana and Tomás each have two-way arrows to a single Plan in the cloud: one copy, everyone edits it, every version kept in history.", cap:"Attachments multiply copies. A share link points everyone at the same one."},
@@ -1046,7 +1041,7 @@ ICA.addUnit({
       ]},
       "Choose the **lowest role that does the job**. A reviewer who should only comment doesn’t need Editor. Someone who only needs to read the final version needs Viewer. Sometimes the lowest role is **no access**: someone outside your group who only wants to see the finished result doesn’t need your working document. Send them a PDF of the final version instead.",
       "LibreOffice Writer has no sharing of its own. To work together on a Writer file, save it in a folder that a cloud service keeps in step with the internet (OneDrive, Google Drive or iCloud Drive) and share it from that service. Only one person should edit the file at a time. Or send a copy and ask reviewers to record their changes (Lesson 9).",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "In the Google Docs app (or the Word app), create a new document called “Test: sharing”. Type one sentence in it. Then open the share screen: in Google Docs, tap the **Share** icon (a person with a +) at the top, or **⋮ → Share & export → Share**; in Word, tap the **Share** icon. Find the list of roles, and write down the names your app uses. Don’t add anyone yet."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -1061,7 +1056,7 @@ ICA.addUnit({
       ]},
       "OneDrive and iCloud have the same idea with other names (“Specific people” or “Only invited people” versus “Anyone”). For anything private, use the Restricted (or “specific people”) setting.",
       "Two more things to know. In Google Drive, editors can reshare the file by default, so an Editor can add new people. And every editor can usually open the file’s version history, where deleted text, earlier figures and old comments may still be visible. Before you share a file outside your group, check what is in it. A fresh copy or a PDF may be safer.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Pick one real file you have shared with someone (or your test document). Open its access screen: in the Google Drive app, tap **⋮** next to the file → **Share** or **Manage access**; in the OneDrive app, tap **⋯ → Manage access** (names vary by version). Write down three things: who has access, each person’s role, and the link setting."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -1082,7 +1077,7 @@ ICA.addUnit({
         "**Agree where files go.** A short list of folders everyone uses (for example `01_admin`, `02_working`, `03_final`) and a one-page “read me” note save hours of searching."
       ]},
       {ex:"Before: Document (3).docx · minutes new.docx · Copy of schedule FINAL.xlsx\nAfter: 2026-11-04_committee-minutes.docx · 2026-12_volunteer-schedule.xlsx", label:"Renaming files in a shared folder", mono:true},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Write better names for these four files in a choir’s shared folder. Start each with a date (year first) where a date helps.",
       {ol:[
         "`scan0001.pdf`: the signed hall contract for 2027.",
@@ -1147,14 +1142,14 @@ ICA.addUnit({
       {id:"t1u11-l4-x8", after:7, type:"explain", q:"Explain why, for a plan that is still being worked on, sharing one cloud copy is better than emailing it as an attachment.", size:"2–3 sentences", hint:"Think of Mei, who emailed a draft to three people and ended up with four versions.", model:"An attachment gives every person their own copy. Their changes happen in separate copies that drift apart, and someone has to combine them by hand, hoping nothing is lost; names like `plan_v3_Kenji-edits_FINAL2.docx` are the sign. With a share link, everyone opens the same single copy in the cloud, sees each other’s changes within seconds, and the app keeps a history of every version. Attachments still suit finished things, such as a final PDF.", points:["Says attachments create separate copies that drift apart", "Says someone must combine the copies by hand", "Says a shared link means everyone works on one copy", "Mentions seeing changes quickly or version history"]}
    ],
    apply:{intro:"Use a test document with nothing private in it. Word is free with a Microsoft account, Google Docs with a Google account, and Pages on Apple devices. Choose your app with the buttons below.", tasks:[
-     {t:"Share a document with one person for comments only (works on a phone, about 8 minutes; needs a second address or a friend who agrees)", app:{
+     {t:"Share a document with one person for comments only (needs a second address or a friend who agrees)", app:{
        ms:["**Word app or Word for the web:** open the document and tap **Share**.","Type the person’s email address. Open the permission choice and choose **Can review** if it’s offered (Microsoft documents it for work or school accounts, so a personal account may not show it). Otherwise choose **Can view**, or **Can edit** and ask them to turn on track changes before they change anything.","Add a short message and send. To check or remove access later, use **Manage access**."],
        google:["**Google Docs app:** open the document and tap **Share** (the person with a +). On a computer, select **Share** at the top right.","First check the link setting. On a computer it is under **General access**; in the app, look under **Manage access** or **General access**. It should say **Restricted**.","Then type the person’s email, set their role to **Commenter**, add a message and tap **Send**."],
        libre:["LibreOffice Writer has no built-in sharing. Save the file in a folder synced by OneDrive, Google Drive or iCloud Drive, and share it from that service’s app or website.","Or send a copy and ask the reviewer to turn on **Edit → Track Changes → Record** before editing."],
        apple:["First make sure the document is stored in **iCloud Drive** and you are signed in with your Apple Account. Pages can only share files stored there.","**Pages on iPhone or Mac:** tap or click the **Collaborate** or **Share** button, choose **Collaborate**, then open the sharing options.","Under who can access, choose **Only invited people**. Under permission, choose **View only** or **Can make changes** (Pages has no comment-only role). Send the invitation by Mail or Messages."]
      }},
-     {t:"Check who has access to one real file (works on a phone, about 5 minutes)", how:["Pick a file that matters: a schedule, a member list, a budget.","Open its access screen in the Google Drive, OneDrive or Files app (see Your turn 2).","Remove anyone who no longer needs it, lower any role that is higher than needed, and change “Anyone with the link” to Restricted if the file is private."]},
-     {t:"Rename one messy file in a shared folder (works on a phone, about 3 minutes)", how:["In the Drive or OneDrive app, tap **⋮** or **⋯** next to a file and choose **Rename**.","Use the recipe from Your turn 3: year first where a date helps, then what it is, with no “final” or “copy”.","If other people use the folder, tell them about the new name in one line."]}
+     {t:"Check who has access to one real file", how:["Pick a file that matters: a schedule, a member list, a budget.","Open its access screen in the Google Drive, OneDrive or Files app (see Your turn 2).","Remove anyone who no longer needs it, lower any role that is higher than needed, and change “Anyone with the link” to Restricted if the file is private."]},
+     {t:"Rename one messy file in a shared folder", how:["In the Drive or OneDrive app, tap **⋮** or **⋯** next to a file and choose **Rename**.","Use the recipe from Your turn 3: year first where a date helps, then what it is, with no “final” or “copy”.","If other people use the folder, tell them about the new name in one line."]}
    ], proof:"A test document shared for comments only (or a plan for sharing a LibreOffice file), one real file whose access you checked, and one shared file with a clear name."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.6 “Collaboration”: “Collaborative Work”, “File Sharing and Transferring” and “Sharing a Document”", note:"The book’s sharing screenshots are from 2023. Google’s Share screen now shows General access (Restricted or Anyone with the link) below the people list."}
@@ -1172,7 +1167,7 @@ ICA.addUnit({
    learn:[
     {h:"Comments and @mentions", body:[
       {lead:"Editing together works best when people can see what others changed, and talk about it next to the text."},
-      "**Time for this lesson:** about 80 minutes in all: about 15 minutes of reading and about 65 minutes of practice. Your turns 1 and 3 **work on a phone**. Your turn 2 **needs a computer** (the phone apps show little or no version history). Unit 8 covers these tools in more depth: {{track-changes-comments}}.",
+      "Your turn 2 **needs a computer** (the phone apps show little or no version history). Unit 8 covers these tools in more depth: {{track-changes-comments}}.",
       "A [[comment]] is a note attached to a piece of text: “Is this the right date?” To add one on a phone, select the text and tap **Comment** (Google Docs: the **+ comment** icon or **⋮ → Add comment**).",
       "In Google Docs and Word, you can type **@** and a person’s name or email in a comment. This [[mention|@mention]] sends them a notification. Google Docs can also assign the comment to that person as a task.",
       "When the point is dealt with, [[resolve-comment|resolve]] the comment instead of deleting it. Resolving hides it from the page but keeps it in the comment history, so you can see later what was decided."
@@ -1181,7 +1176,7 @@ ICA.addUnit({
       "A **suggestion** is a proposed edit that appears in color, without replacing the text yet. Someone with edit access (often the author) then accepts it, so it becomes part of the text, or rejects it. Google Docs calls this [[suggesting-mode|Suggesting mode]]: anyone with comment or edit access can suggest. Word and LibreOffice Writer call it [[track-changes|Track Changes]], and so does Pages.",
       "Use suggestions whenever you change someone else’s text, especially wording that matters, such as a policy, a letter or a job ad. The author sees exactly what you propose and can accept it with one tap.",
       {ex:"Hana shares the draft newsletter with Dmitri as a Commenter. Dmitri switches to Suggesting, rewrites one sentence and adds a comment: “Shorter? @hana”.\nHana gets a notification. She sees the change in color, accepts it, replies “Thanks!” and resolves the comment. Nothing was emailed, and the document history shows who did what.", label:"Worked example: suggest, accept, resolve"},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open your “Test: sharing” document from Lesson 8 (or any document of your own). Turn on suggestions: in the Google Docs app, tap **⋮** and turn on **Suggest changes**; in the Word app, open the **Review** tab (on a phone, tap the **✎** or **A** icon first to show the tabs) and turn on **Track Changes**. Change one word. Add a comment on that word: “Is this better?”. Then turn suggestions off, and accept your own change (tap the suggestion and choose **✓** or **Accept**). Resolve the comment."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -1196,7 +1191,7 @@ ICA.addUnit({
         "**Which version did we send?** In Google Docs, Sheets and Slides you can **name** a version, for example “sent to funder 2026-11-30”. That is cleaner than saving a copy called “final”."
       ]},
       {warn:"Restoring an old version replaces the current one for everyone (the current one stays in the history). Before restoring, tell your collaborators. Or copy just the text you need from the old version, which keeps everyone’s good changes made since."},
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "If you are on a phone only today, skip to the next section and come back later. On a computer, open your test document in a browser. In Google Docs choose **File → Version history → See version history**; in Word for the web, **File → Info → Version history**. Find the version from before your Your turn 1 change. Then name the current version (Google Docs: **File → Version history → Name current version**) “practice done”."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -1215,7 +1210,7 @@ ICA.addUnit({
       "That last row is the safest home for group files. A [[shared-drive]] is storage that belongs to a team or organization, not one person.",
       {ex:"A neighborhood group keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Worked example: when the owner leaves"},
       "So for anything a group depends on, ask early: **whose account is this in, and what happens if they leave?** Work files belong in your organization’s shared spaces, not a personal account.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "List two or three files your household, team or group depends on. For each one, find the owner. In the Google Drive app, tap **⋮** next to the file → **Details** (on some versions **Details & activity**) and look for **Owner**. In OneDrive, a file is always stored in its owner’s account. If the file is in your own **Files** list, you own it. If someone shared it with you, tap **Shared** at the bottom of the OneDrive app. Each file there shows who shared it, and that is usually the owner. Names vary by version. If you can’t see a name, tap **⋯ → Details** or **Manage access** and look for the owner. Write a line for each: file, owner, what happens if they leave, and one safer step."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -1271,19 +1266,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your test document from Lesson 8. Choose your app with the buttons below.", tasks:[
-     {t:"Suggest a change, then accept it (works on a phone, about 8 minutes)", app:{
+     {t:"Suggest a change, then accept it", app:{
        ms:["**Word app:** open the **Review** tab (on a phone, tap the **✎** or **A** icon to show the tabs) and turn on **Track Changes**. **Word for the web:** open the mode menu at the top right and choose **Reviewing**.","Change one sentence. Your edit appears as a tracked change.","Turn tracking off, then accept or reject the change from the **Review** tab."],
        google:["**Google Docs app:** tap **⋮** and turn on **Suggest changes**. On a computer: select **Editing** at the top right and choose **Suggesting**.","Change one sentence and add a comment explaining why.","Turn suggestions off, then accept or reject the suggestion (tap it, then **✓** or **✕**)."],
        libre:["On a computer: choose **Edit → Track Changes → Record**.","Change one sentence. The change is marked in color.","Use **Edit → Track Changes → Manage** to accept or reject it."],
        apple:["**Pages on a Mac:** choose **Edit → Track Changes**. (**Pages on iPhone:** tap the **More** button (…), tap **Change Tracking**, and turn it on.)","Change one sentence; it appears as a tracked change with your name.","Use the review bar at the top of the document to accept or reject it."]
      }},
-     {t:"Open version history and name a version (needs a computer, about 8 minutes)", app:{
+     {t:"Open version history and name a version (needs a computer)", app:{
        ms:["In Word for the web, choose **File → Info → Version history** (or in OneDrive on the web, select the file’s **⋯ → Version history**).","Open an older version to see it. You can restore it or copy text from it."],
        google:["Choose **File → Version history → See version history**.","Pick an older version to see the changes highlighted by person.","Choose **File → Version history → Name current version** and give it a name such as “draft sent for review 2026-12-10”."],
        libre:["Choose **File → Versions**, then **Save New Version**, and type a comment such as “sent for review”.","These versions are stored inside the file itself (in LibreOffice’s own format), not in a cloud history."],
        apple:["In Pages on a Mac, choose **File → Revert To → Browse All Versions**.","Scroll through earlier versions, then click **Done** to leave without changing anything."]
      }},
-     {t:"Make your group’s important files safer (works on a phone, about 10 minutes)", write:"File · owner (whose account) · what happens if they leave · next step", how:["Start from your list in Your turn 3.","Do one safer step now: add a second person as Editor, start a transfer of ownership (in Google Drive, from **Share** or **Manage access** on a computer), or move the file to a shared space.","Write down what you did, and what is left to do."]}
+     {t:"Make your group’s important files safer", write:"File · owner (whose account) · what happens if they leave · next step", how:["Start from your list in Your turn 3.","Do one safer step now: add a second person as Editor, start a transfer of ownership (in Google Drive, from **Share** or **Manage access** on a computer), or move the file to a shared space.","Write down what you did, and what is left to do."]}
    ], proof:"One suggestion or tracked change made and accepted, with a resolved comment. A named version you can find again (or a note to do it at a computer). A list of who owns your group’s important files, with one safer step done."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.6 “Collaboration”: “Collaborative Writing and Editing” and “Sharing a Document”"}
@@ -1300,7 +1295,7 @@ ICA.addUnit({
    learn:[
     {h:"Email, chat, meeting or document?", body:[
       {lead:"Many communication problems aren’t about writing badly. They’re about using the wrong channel."},
-      "**Time for this lesson:** about 75 minutes in all: about 12 minutes of reading and about 60 minutes of practice. All three Your turns **work on a phone**. One of them uses a group chat in a messaging app such as WhatsApp or Signal, or your team’s chat tool.",
+      "One of them uses a group chat in a messaging app such as WhatsApp or Signal, or your team’s chat tool.",
       "Each kind of tool is good at something different:",
       {table:[
         ["Tool","Good for","Weak at"],
@@ -1311,7 +1306,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="10" y="10" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="34" text-anchor="middle">Disagreement, sensitive,</text><text class="s" x="104" y="52" text-anchor="middle">or needs live discussion?</text><path class="d-ink" d="M199,39 L240,39" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="31" text-anchor="middle">yes</text><rect class="d-rose" x="244" y="14" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="35" text-anchor="middle">Call or</text><text class="s" x="287" y="52" text-anchor="middle">meeting</text><path class="d-ink" d="M104,69 L104,92" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="85">no</text><rect class="d-gold" x="10" y="94" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="118" text-anchor="middle">Quick question or update</text><text class="s" x="104" y="136" text-anchor="middle">for your team?</text><path class="d-ink" d="M199,123 L240,123" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="115" text-anchor="middle">yes</text><rect class="d-lup" x="244" y="98" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="119" text-anchor="middle">Chat, in</text><text class="s" x="287" y="136" text-anchor="middle">a thread</text><path class="d-ink" d="M104,153 L104,176" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="169">no</text><rect class="d-gold" x="10" y="178" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="202" text-anchor="middle">Needs a record, or goes</text><text class="s" x="104" y="220" text-anchor="middle">outside your group?</text><path class="d-ink" d="M199,207 L240,207" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="199" text-anchor="middle">yes</text><rect class="d-panel" x="244" y="182" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="211" text-anchor="middle">Email</text><path class="d-ink" d="M104,237 L104,260" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="253">no</text><rect class="d-gold" x="10" y="262" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="286" text-anchor="middle">Will many people build</text><text class="s" x="104" y="304" text-anchor="middle">or keep it?</text><path class="d-ink" d="M199,291 L240,291" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="283" text-anchor="middle">yes</text><rect class="d-sage" x="244" y="266" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="287" text-anchor="middle">Shared</text><text class="s" x="287" y="304" text-anchor="middle">document</text><text class="s" x="170" y="344" text-anchor="middle">A rule of thumb, not a law: teams agree their own.</text></svg>', alt:"A decision ladder. Is it a disagreement or a sensitive topic, or does it need live discussion? Yes: call or meeting. No: is it a quick question or update for your team? Yes: chat, in a thread. No: does it need a record, or go outside your group? Yes: email. No: will many people build or keep it? Yes: shared document. A note says this is a rule of thumb, not a law; teams agree their own.", cap:"Ask the questions in order. Many messages move between tools: a chat question can end in a decision recorded in a document."},
       "Often the answer is a combination. A chat discussion reaches a decision; someone records it in the shared plan; an email tells the funder. Moving information to the right place is part of the job.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tomás posted this in his volunteer team’s chat channel: “To the furniture company: you delivered the wrong table on 3 December and nobody answers the phone. I want a refund.” The company isn’t in the chat. Decide which tool he should have used, and write its **subject line** and **first line** in your notes."
     ]},
     {h:"Answer to Your turn 1", body:[
@@ -1339,7 +1334,7 @@ ICA.addUnit({
       "Most team tools also have mentions that notify many people at once. In Slack, **@channel** notifies everyone in the channel, and **@here** notifies only the members who are active right now. Teams has **@team** and **@channel**, and Google Chat has **@all**. Some other apps, such as Discord, use **@everyone**. These interrupt people, often on their phones. Save them for things that people need to know soon: “The hall is closed tomorrow, don’t come in.”",
       {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due 1 Dec. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true},
       "Notice the ✅. An [[emoji-reaction]] is a small picture added to someone’s message, such as 👍 or ✅. It says “seen” or “agreed” without adding another message for everyone to read.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Use a real group: your team’s chat tool, or a family or friends group in WhatsApp, Signal or another messaging app. Find a recent message that needs an answer from one person. Reply to **that message** (thread or Reply), and @mention one person with a clear ask and a day. If the group wouldn’t welcome it, write the message in your notes instead."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -1356,7 +1351,7 @@ ICA.addUnit({
         "**Correct mistakes openly.** If you got a fact wrong, say so in a reply instead of deleting the message without a word."
       ]},
       "Decisions made in chat get buried under newer messages, and free plans may hide old ones. When a chat reaches a decision, write it where it lasts (a shared plan or a decisions list), then post a link back in the chat.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "After 40 messages in the #choir channel, the group agreed: rehearsals move from Tuesday to Wednesday, 19:00–21:00, starting 13 January 2027, because the hall is booked on Tuesdays. Write two things in your notes: (1) the line for the choir’s shared decisions list, (2) the short chat message that points people to it."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -1395,9 +1390,9 @@ ICA.addUnit({
       {id:"t1u11-l5-x8", after:6, type:"explain", q:"A volunteer team agrees a new Saturday schedule in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried under newer ones, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared schedule document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost under newer messages (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it is"]}
    ],
    apply:{intro:"Use the chat tool your team, class or group uses. If you don’t use a team tool, a family or friends group in a messaging app works for most tasks.", tasks:[
-     {t:"Reply in a thread and mention one person (works on a phone, about 5 minutes)", how:["If you didn’t do it in Your turn 2, do it now in a real group.","**Slack or Teams:** open the message and choose **Reply in thread** (Slack) or **Reply** (Teams). **WhatsApp or Signal:** touch and hold the message, then **Reply**.","Type @ and choose one person from the list. Write what you need and by when."]},
-     {t:"Check who can see your phone number in a messaging app (works on a phone, about 5 minutes)", how:["**WhatsApp:** open **Settings → Privacy** and look at who can see your profile photo, about and status, and look in **Settings** (under **Account** or your profile) for a **Username** option, if it has reached you.","**Signal:** open **Settings → Privacy → Phone number** and check **Who can see my number** and **Who can find me by number**.","Write down what you found, and change anything you aren’t comfortable with."]},
-     {t:"Move one decision out of a chat (works on a phone, about 10 minutes)", write:"Decision · date · where I recorded it · link posted in the chat? …", how:["Find a decision in one of your group chats that people may need later (a date, a rule, who does what).","Write it in a shared document or note your group can open, with the date and the reason.","Post a short message with the link in the chat."]}
+     {t:"Reply in a thread and mention one person", how:["If you didn’t do it in Your turn 2, do it now in a real group.","**Slack or Teams:** open the message and choose **Reply in thread** (Slack) or **Reply** (Teams). **WhatsApp or Signal:** touch and hold the message, then **Reply**.","Type @ and choose one person from the list. Write what you need and by when."]},
+     {t:"Check who can see your phone number in a messaging app", how:["**WhatsApp:** open **Settings → Privacy** and look at who can see your profile photo, about and status, and look in **Settings** (under **Account** or your profile) for a **Username** option, if it has reached you.","**Signal:** open **Settings → Privacy → Phone number** and check **Who can see my number** and **Who can find me by number**.","Write down what you found, and change anything you aren’t comfortable with."]},
+     {t:"Move one decision out of a chat", write:"Decision · date · where I recorded it · link posted in the chat? …", how:["Find a decision in one of your group chats that people may need later (a date, a rule, who does what).","Write it in a shared document or note your group can open, with the date and the reason.","Post a short message with the link in the chat."]}
    ], proof:"A real thread reply with an @mention, your phone-number privacy checked in one messaging app, and one decision moved from chat into a shared record."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Instant Chat/Messaging (IM) Applications”, “Microsoft Teams” and “Slack”", note:"Out of date on one point: Slack’s free plan now shows the last 90 days of messages and files rather than a 10,000-message limit."}
@@ -1415,7 +1410,6 @@ ICA.addUnit({
    learn:[
     {h:"Messages people can answer later", body:[
       {lead:"Chat feels instant, but much teamwork happens with people replying when they can."},
-      "**Time for this lesson:** about 70 minutes in all: about 10 minutes of reading and about 60 minutes of practice. All three Your turns **work on a phone**.",
       "In [[async-communication|asynchronous communication]], people read and reply when they can, not at the same moment. Email, chat threads and document comments all work this way. That is normal when people work different hours, live in different time zones, have caring duties, or are concentrating. A call or a meeting is the opposite: **synchronous**, everyone at the same time.",
       "Write each message so the reader can act on it **without having to ask you anything**, even if they read it eight hours later. These habits help.",
       {list:[
@@ -1429,7 +1423,7 @@ ICA.addUnit({
         ["Hi Mei, are you there?","Hi Mei, can you check the price in row 12 of the order sheet (link)? I need to place the order by 15:00 UTC Thursday. If it’s right, a 👍 is enough."],
         ["Quick question about the thing","Question about the December schedule: can volunteers swap shifts themselves, or must they ask you first?"]
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Rewrite these two messages in your notes so they can be answered later without a follow-up question.",
       {ol:[
         "Ana to Kenji, who is in another time zone: “Hey, got a sec?” (She needs him to approve the 2027 budget file, which is in the shared drive, before she sends it on Monday at 09:00 London time.)",
@@ -1453,7 +1447,7 @@ ICA.addUnit({
         "**Slack and Teams:** many versions have a schedule option next to the send button."
       ]},
       "Scheduling is a small kindness across time zones: the message arrives in the reader’s morning, and the conversation still moves.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Write an email to yourself (subject: “Scheduled test”) and schedule it for 08:00 tomorrow. Then open the folder of scheduled emails and check it is waiting there. Gmail: **☰ → Scheduled**. iPhone Mail: tap **Mailboxes** (top left) and open **Send Later** (it appears once you have scheduled an email). Outlook: look for a **Scheduled** folder in the folder list. Tomorrow, check that it arrived at 08:00."
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -1468,7 +1462,7 @@ ICA.addUnit({
         "**Agree what “urgent” means** and how to reach someone in a real emergency (often a phone call). Then everyone else can turn notifications off without worry.",
         "**Don’t treat a green dot as a promise.** Someone shown as Available may be busy. A message sent at 22:00 doesn’t need an answer at 22:00."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Set quiet hours on your phone for tonight and every night, for example 21:00–07:00. **Android:** **Settings → Notifications → Do Not Disturb** (newer versions: **Settings → Modes**), then **Schedules** or **Bedtime**; Samsung: **Settings → Notifications → Do not disturb → Add schedule**. **iPhone:** **Settings → Focus → Do Not Disturb → Add Schedule**. Then allow calls from a few people, so a real emergency gets through. **iPhone:** in the same Do Not Disturb screen, tap **People** → **Allow Calls From** → **Favorites**. To make someone a favorite, open them in **Contacts** and tap **Add to Favorites**. **Android:** in the Do Not Disturb (or Modes) screen, tap **People** → **Calls** → **Starred contacts**. To star someone, open them in **Contacts** and tap the star ☆. Menu names vary between phones: if you can’t find these, search Settings for “Do Not Disturb” or “Focus”. Write down the hours you chose and who can still reach you."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -1521,9 +1515,9 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use the tools you really use. If you don’t use a team chat tool, the phone tasks still apply.", tasks:[
-     {t:"Set your status, and a time for it to clear (team tools; works on a phone, about 3 minutes)", how:["**Microsoft Teams:** tap your profile picture, then your current status. Choose a status, or **Duration** to set one that resets at a time you choose.","**Slack:** tap **You** (or your profile picture), then **Update your status**; choose an emoji, a message and when to clear it.","**Google Chat:** open the menu next to your status and choose **Automatic**, **Do not disturb** or **Set as away**.","Add your time zone and working hours to your profile if the tool allows it."]},
-     {t:"Stop team-chat notifications outside your hours (works on a phone, about 5 minutes)", how:["**Slack app:** tap **You → Notifications → Notification schedule** and set your hours. To pause now: **You → Pause notifications**.","**Teams and Google Chat:** use **Do not disturb**, and check the app’s notification settings for quiet hours.","**Any app:** your phone’s Do Not Disturb or Focus schedule from Your turn 3 covers every app at once."]},
-     {t:"Draft a communication agreement for a group you’re in (works on a phone, about 10 minutes)", write:"Chat is for … · Email is for … · Files go in … · Meetings are for … · Reply times … · Quiet hours … · Urgent route …", how:["Pick a team, class, family group or volunteer group.","Draft the seven short lines below.","If it’s appropriate, share it with the group as a suggestion and ask for changes."]}
+     {t:"Set your status, and a time for it to clear (team tools)", how:["**Microsoft Teams:** tap your profile picture, then your current status. Choose a status, or **Duration** to set one that resets at a time you choose.","**Slack:** tap **You** (or your profile picture), then **Update your status**; choose an emoji, a message and when to clear it.","**Google Chat:** open the menu next to your status and choose **Automatic**, **Do not disturb** or **Set as away**.","Add your time zone and working hours to your profile if the tool allows it."]},
+     {t:"Stop team-chat notifications outside your hours", how:["**Slack app:** tap **You → Notifications → Notification schedule** and set your hours. To pause now: **You → Pause notifications**.","**Teams and Google Chat:** use **Do not disturb**, and check the app’s notification settings for quiet hours.","**Any app:** your phone’s Do Not Disturb or Focus schedule from Your turn 3 covers every app at once."]},
+     {t:"Draft a communication agreement for a group you’re in", write:"Chat is for … · Email is for … · Files go in … · Meetings are for … · Reply times … · Quiet hours … · Urgent route …", how:["Pick a team, class, family group or volunteer group.","Draft the seven short lines below.","If it’s appropriate, share it with the group as a suggestion and ask for changes."]}
    ], proof:"Two messages rewritten so they can be answered later, one scheduled email that arrived on time, quiet hours set on your phone, and a draft communication agreement for a group."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Communication in the Digitized Office” and “Challenges of Digitized Collaboration”"}

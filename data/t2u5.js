@@ -28,7 +28,6 @@ ICA.addUnit({
    learn:[
     {h:"From your device to everyone’s", body:[
       {lead:"A page on your own device is like a poster in your drawer. To let anyone see it, you need a wall in a public place that never closes."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. The practice is three short **Your turn** tasks in the Web Lab, the Try questions, the check questions and one Apply task. Everything **works on a phone**.",
       "So far your pages have been in the Web Lab or in files on your device. Only you can open them. For a page to have an address that works for anyone, anywhere, at any time, its files have to be on a [[web-server|web server]]. A web server is a computer that is always on, always connected to the internet, and ready to send files to any browser that asks.",
       "Very few people run their own server. Instead they use [[hosting]]. A hosting company keeps many servers in [[data-center|data centers]], which are buildings with backup power and fast connections. It stores your files on one of its servers and sends them to every visitor for you. You rent the space, or get it free.",
       "When someone opens your address, four things happen:",
@@ -53,7 +52,7 @@ ICA.addUnit({
         ["Hosting","Often free; little care","Usually paid; needs updates and security care"]
       ]},
       "**A static site can still respond to taps.** Unit 4 showed that a page’s JavaScript runs in the visitor’s browser, on their own device. The host only sends the script file. So menus that open, quizzes and dark-mode buttons all work on static hosting. Everything you have built in this track so far is a static site.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the Web Lab challenge **Your first page** (the **Try in Web Lab** link below). It is your scratch page for this unit. Keep its first three lines: the note that starts with `<!--`, the heading **Green Corner Garden** and the paragraph under it. If the page is empty, tap **Start again** and type the heading and paragraph from Unit 4 again: `<h1>Green Corner Garden</h1>` and `<p>We grow vegetables together every weekend.</p>`. Delete anything else that is left from Unit 4.",
       "Under the paragraph, type this button, a paragraph with an id, and a short script. The spaces at the start of the line inside the braces are optional.",
       {code:'<button id="hours-btn" type="button">Opening hours</button>\n<p id="hours"></p>\n<script>\nconst button = document.querySelector("#hours-btn");\nconst hours = document.querySelector("#hours");\nbutton.addEventListener("click", () => {\n  hours.textContent = "Saturdays, 9:00 to 13:00";\n});\n<\/script>', lang:"html", label:"Type this under the paragraph", weblab:"wl-first-page"},
@@ -67,7 +66,7 @@ ICA.addUnit({
     {h:"What a static site can’t keep", body:[
       "A static site can’t **keep** what visitors do or send, by itself. A count of likes, messages from a contact form, accounts and logins, comments, orders: all of these need to be stored somewhere, so that the next visitor can see them too. A static host only sends files. It never changes them.",
       "Two small pages show you why.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "In **Your first page**, delete your lines from Your turn 1 (keep the heading and paragraph). Type this counter instead:",
       {code:'<p>Likes: <span id="likes">0</span></p>\n<button id="like-btn" type="button">+1</button>\n<script>\nlet likes = 0;\nconst out = document.querySelector("#likes");\ndocument.querySelector("#like-btn").addEventListener("click", () => {\n  likes = likes + 1;\n  out.textContent = likes;\n});\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ol:[
@@ -76,7 +75,7 @@ ICA.addUnit({
         "Look at the Preview: **Likes: 0**. The three likes are gone."
       ]},
       "The number `3` was only in your browser’s memory, on your phone. It was never sent anywhere. A friend who opened the same page would see **Likes: 0** too.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Now try a guestbook. Replace the counter with these lines:",
       {code:'<label for="guest">Your name</label>\n<input id="guest">\n<button id="sign" type="button">Sign</button>\n<p id="signed">Signed by:</p>\n<script>\nconst box = document.querySelector("#guest");\nconst signed = document.querySelector("#signed");\ndocument.querySelector("#sign").addEventListener("click", () => {\n  signed.textContent = `${signed.textContent} ${box.value}`;\n});\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ol:[
@@ -140,7 +139,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Plan the site you will publish in Lessons 3 and 4. This works with a notes app or paper, on a phone or a computer.", tasks:[
-     {t:"Plan your site (works on a phone, about 15 minutes)", how:[
+     {t:"Plan your site", how:[
        "Pick a real, small project. It could be a portfolio, a page for a club or class, a recipe collection, a family history page, or the garden page from this unit.",
        "List the pages it needs, for example: home and about. Two or three pages are enough for a first site.",
        "List the features you want. For each one, decide: does it only show things or respond to taps (static), or must it **keep** what visitors send (needs a server or a service)? Use Your turns 2 and 3 as a guide.",
@@ -165,7 +164,6 @@ ICA.addUnit({
    learn:[
     {h:"Three free static hosts", body:[
       {lead:"Many companies host static sites for free. They differ in their limits and in their rules."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks and the account task **work on a phone**.",
       "Here are three common free hosts, with their limits as their own pages showed them in December 2026. Some words first:",
       {list:[
         "**Traffic** (also called **bandwidth**) is how much data the host sends to visitors. Every page view downloads the page’s files, so more visitors means more traffic.",
@@ -202,11 +200,11 @@ ICA.addUnit({
         "**Extras.** Email at your own domain, form services and visitor statistics often have free plans with paid upgrades."
       ]},
       {ex:"Rodrigo pays his own way while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Worked example", mono:true},
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, delete your lines from Lesson 1, but keep the heading and paragraph. Under them, type a script that works out Rodrigo’s cost both ways:",
       {code:'<script>\nconsole.log(3 + 16 + 16);\nconsole.log(3 * 3);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check** and scroll down to **Console output**. You should see `35`, then `9`. The first number is the real cost. The second is what you would expect if you only read the first-year price.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Adding the years by hand gets slow. Write a function that does it. Replace the two `console.log` lines (keep `<script>` and `<\/script>`) with these lines:",
       {code:'function totalCost(first, renewal, years) {\n  return first + renewal * (years - 1);\n}\nconsole.log(totalCost(3, 16, 3));\nconsole.log(totalCost(12, 12, 3));\nconsole.log(totalCost(5, 18, 5));', lang:"js", label:"Type this between the script tags", weblab:"wl-first-page"},
       {list:[
@@ -218,7 +216,7 @@ ICA.addUnit({
     ]},
     {h:"Comparing offers with a loop", body:[
       "When you compare sellers, you have a list of similar things, each with the same parts. Unit 4 kept lists like this as an array of objects, and walked through them with a `for...of` loop.",
-      {h:"Your turn 3 · works on a phone · about 7 minutes"},
+      {h:"Your turn 3"},
       "Keep your function from Your turn 2, and delete only its three `console.log` lines. Under the function, type the offers and a loop:",
       {code:'const offers = [\n  { seller: "Registrar A", first: 2, renewal: 18 },\n  { seller: "Registrar B", first: 10, renewal: 10 },\n  { seller: "Registrar C", first: 4, renewal: 14 }\n];\nfor (const offer of offers) {\n  const total = totalCost(offer.first, offer.renewal, 3);\n  console.log(`${offer.seller}: ${total} dollars for 3 years`);\n}', lang:"js", label:"Type this under the function", weblab:"wl-first-page"},
       {ex:"Registrar A: 38 dollars for 3 years\nRegistrar B: 30 dollars for 3 years\nRegistrar C: 32 dollars for 3 years", label:"Expected Console output", mono:true},
@@ -283,13 +281,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Check the hosts’ current limits for yourself, and get the account you’ll use in Lesson 3.", tasks:[
-     {t:"Check the free plans yourself (works on a phone, about 15 minutes)", how:[
+     {t:"Check the free plans yourself", how:[
        "Open GitHub Docs (docs.github.com) and search for “GitHub Pages limits”. Note the site size and traffic limits.",
        "Open netlify.com/pricing and find what the Free plan includes and what happens when its credits run out.",
        "Open Cloudflare’s developer docs (developers.cloudflare.com) and search for “Pages limits”. Note the deploy and file limits.",
        "Compare what you found with the table in this lesson. If anything has changed, trust the provider’s page."
      ], write:"One limit from each provider, and the date you checked."},
-     {t:"Create a GitHub account with two-factor authentication (about 20 minutes; skip the first steps if you have an account)", how:{
+     {t:"Create a GitHub account with two-factor authentication (skip the first steps if you have an account)", how:{
        win:["**Windows 10 or 11:** in any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
        mac:["In any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
        chromeos:["In Chrome, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (Google Password Manager can suggest one) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
@@ -314,7 +312,7 @@ ICA.addUnit({
    learn:[
     {h:"Repositories, commits and branches", body:[
       {lead:"GitHub is a website for storing projects with their full history. You need three words from it today."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice, including a few minutes of waiting for GitHub. All three **Your turn** tasks **work on a phone**, in the phone’s browser. You need the GitHub account from Lesson 2.",
+      "You need the GitHub account from Lesson 2.",
       {list:[
         "A [[repository]] (repo) is a project folder on GitHub. It holds your site’s files and remembers every earlier version of them.",
         "A [[commit]] is a saved version of the project, with a short message saying what changed (“Add opening hours”). Every time you upload or edit a file on the GitHub website, you make a commit.",
@@ -326,7 +324,7 @@ ICA.addUnit({
     ]},
     {h:"Write the page in the Lab first", body:[
       "Your first published page is the garden page you know, as a complete HTML file. Unit 2 showed the parts of a full page: the doctype, `<html lang=\"en\">`, a `<head>` with information about the page, and a `<body>` with the content.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open **Your first page** and tap **Start again**. Under the note, type the whole page below. On a phone, the Lab’s keys give you `<`, `>`, `/`, `=` and `\"`. You don’t need spaces at the start of lines: HTML ignores them.",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Green Corner Garden</title>\n</head>\n<body>\n<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p>Join us on Saturdays at 9:00.</p>\n</body>\n</html>', lang:"html", label:"index.html: type this", weblab:"wl-first-page"},
       "Press **Check**. You should see **✓ It works!**, and the Preview shows the heading and the two paragraphs.",
@@ -357,7 +355,7 @@ ICA.addUnit({
         "Select **Commit changes…**. A small window opens.",
         "Write a short message, such as `Add home page`. Leave the choice to commit directly to the `main` branch. Select **Commit changes**."
       ]},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Create the repository `garden-club` and its `index.html`, following the two lists above. Then check two things on the repository’s main page:",
       {ol:[
         "The file list shows `index.html` beside `README.md`, not inside a folder.",
@@ -392,7 +390,7 @@ ICA.addUnit({
         ["A green check mark ✓","It worked: the new version is live"],
         ["A red cross ✗","It failed: Lesson 5 shows what to do"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 10 minutes (including waiting)"},
+      {h:"Your turn 3 (including waiting)"},
       {ol:[
         "On your live site, check that the page shows your two paragraphs.",
         "On GitHub, open `index.html`, select the pencil, and change the last paragraph to `<p>Join us on Saturdays at 10:00.</p>`. Commit with the message `Change start time`.",
@@ -441,7 +439,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"If you did the three Your turn tasks, your first site is already live. This task makes it yours.", tasks:[
-     {t:"Make the first page your own (works on a phone, about 15 minutes)", how:[
+     {t:"Make the first page your own", how:[
        "On GitHub, open `index.html` and select the pencil.",
        "Change the heading and paragraphs to your own project from the Lesson 1 plan. Change the `<title>` too.",
        "Commit with a clear message, such as `Use my own project text`.",
@@ -467,7 +465,6 @@ ICA.addUnit({
    learn:[
     {h:"Name and arrange your files", body:[
       {lead:"A web server finds files by their exact names. A few habits save hours of puzzling."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice, including some waiting for deploys. Your turns 1 and 3 **work on a phone**. Your turn 2 works on a phone or a computer, with different steps for each.",
       {list:[
         "Use lower-case names with hyphens instead of spaces: `about.html`, `images/raised-beds.jpg`.",
         "Make every path match the file name exactly, including capitals and the ending. On a web server, `photo.JPG` and `photo.jpg` are different files, even if your own computer treats them as the same. This is called being **case-sensitive**.",
@@ -484,7 +481,7 @@ ICA.addUnit({
         "`background: #f4f9f1` is a very pale green."
       ]},
       {code:'<link rel="stylesheet" href="style.css">', lang:"html", label:"Add this line inside <head>, under <title>"},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your `garden-club` repository, select **Add file → Create new file**. Name it `style.css`.",
         "Type the seven lines of CSS above. (Try them in the Lab first if you like: put them between `<style>` and `</style>` in **Your first page**.)",
@@ -508,7 +505,7 @@ ICA.addUnit({
       ]},
       {warn:"**iPhone:** a photo picked from the **Files** app may be a `.heic` file, which most browsers can’t show. Pick it from **Photos** instead (Safari then usually sends a JPEG), and check the name ends in `.jpg` or `.jpeg`. **Any phone:** a camera photo is often 3 to 5 MB, which is slow on a web page. It will work for now; Lesson 7 shows how to make it much smaller."},
       "After the upload, look at the file’s exact name on GitHub. A phone may give it a name like `IMG_2041.JPG`, with capitals. Your path must match it exactly. You can rename the file on GitHub (open it, pencil, edit the name box at the top, commit) or write the name as it is.",
-      {h:"Your turn 2 · works on a phone or a computer · about 12 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Put one photo into `images/`, using the steps for your device.",
         "Open `index.html`, select the pencil, and add an image under the first paragraph. Use your photo’s exact name and a short description of what it shows:"
@@ -522,7 +519,7 @@ ICA.addUnit({
     {h:"Add a second page", body:[
       "A second page is where links between your own pages start to matter. The pages are in the same folder, so each link is just the other file’s name.",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>About · Green Corner Garden</title>\n<link rel="stylesheet" href="style.css">\n</head>\n<body>\n<h1>About the garden</h1>\n<p>Twelve neighbors share six raised beds.</p>\n<p><a href="index.html">Back to the home page</a></p>\n</body>\n</html>', lang:"html", label:"about.html"},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Select **Add file → Create new file**, name it `about.html`, and type the page above. Change the paragraph to something true about your project. Commit with the message `Add about page`.",
         "Open `index.html`, select the pencil, and add a link to the new page at the end of the body, just before `</body>`: `<p><a href=\"about.html\">About us</a></p>`. Commit.",
@@ -578,7 +575,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your own project from the Lesson 1 plan, in your `garden-club` repository or a new one.", tasks:[
-     {t:"Two styled pages with a photo (works on a phone or a computer, about 30 minutes)", how:{
+     {t:"Two styled pages with a photo", how:{
        win:["**Windows 10 or 11:** create `style.css` on GitHub (**Add file → Create new file**) with at least a font, a background color and a `max-width`. Link it from every page.","Rename one photo in File Explorer: lower case, hyphens, ending `.jpg`. Put it in a folder called `images`, and drag the folder onto **Add file → Upload files**. Commit.","Add the photo to your home page with a path that matches its name exactly, and good alt text.","Create a second page that links back to the home page, and link to it from the home page.","Open the live site in a private window and click every link. Then open it on your phone too."],
        mac:["Create `style.css` on GitHub (**Add file → Create new file**) with at least a font, a background color and a `max-width`. Link it from every page.","Rename one photo in Finder: lower case, hyphens, ending `.jpg`. Put it in a folder called `images`, and drag the folder onto **Add file → Upload files**. Commit.","Add the photo to your home page with a path that matches its name exactly, and good alt text.","Create a second page that links back to the home page, and link to it from the home page.","Open the live site in a private window and click every link. Then open it on your phone too."],
        chromeos:["Create `style.css` on GitHub (**Add file → Create new file**) with at least a font, a background color and a `max-width`. Link it from every page.","Rename one photo in the Files app: lower case, hyphens, ending `.jpg`. Put it in a folder called `images`, and drag the folder onto the **Add file → Upload files** page in Chrome. Commit.","Add the photo to your home page with a path that matches its name exactly, and good alt text.","Create a second page that links back to the home page, and link to it from the home page.","Open the live site in an incognito window and click every link. Then open it on your phone too."],
@@ -603,10 +600,9 @@ ICA.addUnit({
    learn:[
     {h:"Where does the browser look?", body:[
       {lead:"Most broken pages come down to one question: which address did the browser ask for? You can make JavaScript answer it."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. Your turns 1 and 3 start in the Web Lab and **work on a phone**. Your turn 2 and the end of Your turn 3 use your GitHub repository, which also **works on a phone**.",
       "A [[404-page|404]] is the answer a server gives when it has no file at the address the browser asked for. Its full name is **404 Not Found**. So when an image, a stylesheet or a page is missing, the first job is to know exactly which address the browser asked for.",
       "JavaScript has a built-in tool for this: `new URL(path, pageAddress)`. You give it a path and the address of the page the path is written in. It works out the full address in the same way the browser does. Its `.href` is that address as text.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, keep the heading and paragraph and delete everything under them. Type this script:",
       {code:'<script>\nconst page = "https://your-username.github.io/garden-club/about.html";\nconsole.log(new URL("style.css", page).href);\nconsole.log(new URL("images/beds.jpg", page).href);\nconsole.log(new URL("/style.css", page).href);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ex:"https://your-username.github.io/garden-club/style.css\nhttps://your-username.github.io/garden-club/images/beds.jpg\nhttps://your-username.github.io/style.css", label:"Expected Console output", mono:true},
@@ -631,7 +627,7 @@ ICA.addUnit({
     ]},
     {h:"Break it on purpose, then fix it", body:[
       "Breaking your own site on purpose, while you know what you changed, is the calmest way to learn what each mistake looks like.",
-      {h:"Your turn 2 · works on a phone · about 15 minutes (including waiting)"},
+      {h:"Your turn 2 (including waiting)"},
       {ol:[
         "On GitHub, open `index.html` in your `garden-club` repository and select the pencil.",
         "In the name box at the top, change `index.html` to `Index.html`, with a capital I. Commit with the message `Break the home page on purpose`.",
@@ -653,7 +649,7 @@ ICA.addUnit({
     {h:"A custom 404 page", body:[
       "GitHub Pages shows a plain 404 page of its own when an address doesn’t exist. You can make a friendlier one: create a file named `404.html` at the top level of your publishing source. Visitors who follow an old link or mistype an address then see your page, with a way home.",
       "There is one catch. Your 404 page is shown **at the wrong address the visitor asked for**, such as `/garden-club/old/menu`. Relative paths are worked out from that wrong address.",
-      {h:"Your turn 3 · works on a phone · about 15 minutes"},
+      {h:"Your turn 3"},
       "First, in **Your first page**, replace your script from Your turn 1 with this one. It pretends a visitor asked for an old address that doesn’t exist:",
       {code:'<script>\nconst wrong = "https://your-username.github.io/garden-club/old/menu";\nconsole.log(new URL("style.css", wrong).href);\nconsole.log(new URL("/garden-club/style.css", wrong).href);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ex:"https://your-username.github.io/garden-club/old/style.css\nhttps://your-username.github.io/garden-club/style.css", label:"Expected Console output", mono:true},
@@ -702,7 +698,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make your site sturdy against the mistakes from this lesson. Everything works through the GitHub website, on a phone or a computer.", tasks:[
-     {t:"A 404 page and a path check (works on a phone, about 20 minutes)", how:[
+     {t:"A 404 page and a path check", how:[
        "If you haven’t yet, add `404.html` to your site, with paths that start with `/` and your repository’s name.",
        "Visit three made-up addresses on your site, one of them two folders deep (such as `…/a/b/c`). Your 404 page should appear with its styles each time.",
        "In the Web Lab, use `new URL` to check one path from each of your pages: the stylesheet link and one image or link.",
@@ -728,7 +724,7 @@ ICA.addUnit({
    learn:[
     {h:"Read now, do it when you own a domain", body:[
       {lead:"Your github.io address works and costs nothing. A domain of your own is like having your own street address instead of “care of a friend”."},
-      "**Time for this lesson:** about 25 minutes of reading and about 40 minutes of practice. You **don’t need to buy a domain**. The three **Your turn** tasks are in the Web Lab and **work on a phone**, and so do the first two Apply tasks. Come back to the last Apply task on the day you own a domain.",
+      "You **don’t need to buy a domain**. Come back to the last Apply task on the day you own a domain.",
       "A [[domain-name|domain name]] such as `riverside-garden.org` is shorter and easier to say than `your-username.github.io/garden-club/`. It also **moves with you**: if you change host, you point the name at the new place, and every link, business card and bookmark keeps working. You can use it for email at the same name, too (with an email provider).",
       "It also costs money every year, and it brings a small responsibility. If you forget to renew it, or leave its settings pointing at a site you have deleted, things can go wrong. This lesson shows how to avoid both."
     ]},
@@ -756,7 +752,7 @@ ICA.addUnit({
       "Names are written in short form. `@` means the domain itself, `example.com`, called the [[apex-domain|apex]]. `www` means `www.example.com`. The apex can’t be a CNAME, because DNS doesn’t allow a CNAME next to the other records every domain has at its apex. So the apex gets **A** records with the host’s addresses, and `www` gets a **CNAME** that points to the host’s name.",
       "Every record also has a [[ttl|TTL]], short for “time to live”: how many seconds other computers may keep a copy of the answer before they ask again. That is why a change can take a while to reach everyone.",
       {fig:'<svg viewBox="0 0 340 432"><defs><marker id="u25a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="40" y="8" width="260" height="66" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Registrar</text><text class="s" x="170" y="50" text-anchor="middle">you register example.com</text><text class="s" x="170" y="66" text-anchor="middle">for 1–10 years, then renew</text><path class="d-ink" d="M170 76L170 104" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="94">uses a DNS provider</text><rect class="d-panel" x="8" y="108" width="324" height="132" rx="8" stroke-width="1.5"/><text x="170" y="130" text-anchor="middle">DNS records for example.com</text><text class="s" x="20" y="156">@</text><text class="s" x="76" y="156">A</text><text class="s" x="136" y="156">185.199.108.153 (+3)</text><text class="s" x="20" y="178">www</text><text class="s" x="76" y="178">CNAME</text><text class="s" x="136" y="178">your-username.github.io</text><text class="s" x="20" y="200">_github…</text><text class="s" x="76" y="200">TXT</text><text class="s" x="136" y="200">a code from GitHub</text><text class="s" x="20" y="226">The TXT record proves the name is yours.</text><path class="d-ink" d="M170 242L170 280" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="265">browsers look it up</text><rect class="d-sage" x="40" y="284" width="260" height="62" rx="8" stroke-width="2"/><text x="170" y="308" text-anchor="middle">GitHub Pages servers</text><text class="s" x="170" y="328" text-anchor="middle">find your site by its domain</text><path class="d-ink" d="M170 348L170 378" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="367">certificate: HTTPS</text><rect class="d-rose" x="40" y="382" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="409" text-anchor="middle">https://www.example.com</text></svg>', alt:"A top-to-bottom flow. A registrar, where you register example.com for one to ten years and renew, uses a DNS provider. The DNS records for example.com are: at @, A records to 185.199.108.153 and three more; at www, a CNAME to your-username.github.io; and a TXT record with a code from GitHub, which proves the name is yours. Browsers look the name up and reach GitHub Pages servers, which find your site by its domain. With a certificate, the site is served at https://www.example.com.", cap:"The registrar holds the name, DNS records point it at the host, and the host serves your site over HTTPS."},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "TTLs are written in seconds. In **Your first page**, keep the heading and paragraph, delete the rest, and turn three common TTLs into hours or minutes:",
       {code:'<script>\nconsole.log(3600 / 60 / 60);\nconsole.log(86400 / 60 / 60);\nconsole.log(300 / 60);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check**. Expected: `1`, `24` and `5`. So a TTL of 3600 means an old answer may be reused for up to 1 hour, 86400 for up to 24 hours, and 300 for up to 5 minutes. Dividing by 60 twice turns seconds into minutes, then minutes into hours."
@@ -782,7 +778,7 @@ ICA.addUnit({
         "Don’t create a **wildcard** record such as `*.example.com`. GitHub warns that it creates an immediate risk of takeovers, even with a verified domain."
       ]},
       {tip:"These addresses are copied from GitHub’s article “Managing a custom domain for your GitHub Pages site”, checked in December 2026. Copy them from that article when you do this for real, in case they ever change."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Lesson 10 asks you to keep a private note of your DNS records. Here you write one as JavaScript, then add a check that catches a common mistake. In **Your first page**, replace your script with this one:",
       {code:'<script>\nconst records = [\n  { name: "@", type: "A", value: "185.199.108.153" },\n  { name: "@", type: "A", value: "185.199.109.153" },\n  { name: "@", type: "A", value: "185.199.110.153" },\n  { name: "@", type: "A", value: "185.199.111.153" },\n  { name: "www", type: "CNAME", value: "your-username.github.io" }\n];\nfor (const r of records) {\n  console.log(`${r.name}  ${r.type}  ${r.value}`);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check**. You should see five lines, one per record, such as `@  A  185.199.108.153` and `www  CNAME  your-username.github.io`.",
@@ -799,7 +795,7 @@ ICA.addUnit({
       "[[https|HTTPS]] keeps the connection between a visitor and your site private, and shows the browser that it reached the real server for that name. A server needs a [[tls-certificate|TLS certificate]] for this: a digital ID card for the domain, signed by a trusted organization.",
       "Sites at `github.io` addresses use HTTPS already. For a domain of your own, GitHub does the work: once its DNS check passes, it gets a free certificate from **Let’s Encrypt** and renews it for you. Then you select **Enforce HTTPS** in **Settings → Pages**, which sends every `http://` visit to `https://`. GitHub says the option can take up to 24 hours to appear. If the certificate still hasn’t appeared some minutes after you saved the domain, select **Remove** next to the domain, type it again and select **Save**.",
       "**[[mixed-content|Mixed content]]** is an HTTPS page that loads an image, a stylesheet or a script from an `http://` address. Browsers block insecure scripts and stylesheets, and may block images or show a warning. The fix is to use `https://` addresses, or relative paths for your own files.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, replace your script with an image from an insecure address and a script that checks it:",
       {code:'<img src="http://example.com/band.jpg" alt="The band on stage">\n<script>\nconst photo = document.querySelector("img");\nconsole.log(photo.src);\nconsole.log(photo.src.includes("http://"));\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check**. You should see `http://example.com/band.jpg` and `true`: this image would be mixed content on an HTTPS page. (There is no real photo, so the Preview shows the alt text.) Now add an `s` to make the address start with `https://` and press **Check** again. Expected: `https://example.com/band.jpg` and `false`.",
@@ -866,19 +862,19 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"You don’t need to buy a domain for this lesson. The first two tasks work with any domain. The third is for the day you own one.", tasks:[
-     {t:"Look up real DNS records (works on a phone, about 10 minutes)", how:[
+     {t:"Look up real DNS records", how:[
        "In any browser, open an online DNS lookup tool, such as the one at dns.google.",
        "Look up your own `your-username.github.io` with type **A**. You should see GitHub Pages addresses that begin `185.199.`.",
        "Look up a site you use often with type **A**.",
        "Look up `www` in front of that site’s name with type **CNAME**. Is `www` another name for a different name, or does it have its own A records?"
      ], write:"What each lookup returned, and one thing that surprised you."},
-     {t:"Price a domain properly (works on a phone, about 15 minutes)", how:[
+     {t:"Price a domain properly", how:[
        "Choose a name you might want for your site and look it up at two different registrars.",
        "For each, note the first-year price, the **renewal** price, and whether hiding your contact details is included.",
        "Work out the total for three years at each, with your `totalCost` function from Lesson 2 in the Web Lab.",
        "Check that each registrar offers two-factor authentication for your account."
      ], write:"The two three-year totals, and which you would choose and why."},
-     {t:"When you own a domain: connect it to your site (works on a phone or a computer, about 30 minutes plus waiting)", how:[
+     {t:"When you own a domain: connect it to your site (about 30 minutes plus waiting)", how:[
        "Verify it: profile picture → **Settings → Pages → Add a domain**. Create the TXT record shown, wait, and select **Verify**.",
        "In your site’s repository: **Settings → Pages → Custom domain**. Type `www.` plus your domain and select **Save**.",
        "At your DNS provider, remove any default parking records. Create the four A records for `@` and a CNAME for `www` that points to `your-username.github.io`. Copy the values from GitHub’s article “Managing a custom domain for your GitHub Pages site”.",
@@ -904,7 +900,7 @@ ICA.addUnit({
    learn:[
     {h:"How fast is your site? Measure first", body:[
       {lead:"People leave slow pages, especially on phones and on slow or expensive mobile data. Before you change anything, measure."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks and PageSpeed Insights **work on a phone**. The Lighthouse panel in a browser’s developer tools **needs a computer**.",
+      "The Lighthouse panel in a browser’s developer tools **needs a computer**.",
       "**PageSpeed Insights** (`pagespeed.web.dev`) is a free tool from Google that works in any browser, including on a phone. Paste your page’s address and select **Analyze**. It tests the page as a phone and as a computer, and shows two kinds of results:",
       {list:[
         "**Lab data** comes from [[lighthouse|Lighthouse]], a test that loads your page in a pretend phone or computer. It gives scores out of 100, for example for Performance and Accessibility. Google calls **90 or above good**, 50 to 89 “needs improvement”, and below 50 poor.",
@@ -917,7 +913,7 @@ ICA.addUnit({
     {h:"Images: the usual cause", body:[
       "An image has two sizes. Its **dimensions** are its width and height in pixels. Its **file size** is how many bytes must be downloaded. A camera photo can be thousands of pixels wide and several megabytes (MB). A web page rarely shows a photo wider than about 1,000 to 1,600 pixels.",
       {fig:'<svg viewBox="0 0 340 310"><text x="170" y="20" text-anchor="middle">From the camera: 4000 × 3000</text><rect class="d-soft" x="20" y="30" width="300" height="225" stroke-width="2"/><path class="d-soft" d="M80 30L80 255M140 30L140 255M200 30L200 255M260 30L260 255M20 75L320 75M20 120L320 120M20 165L320 165M20 210L320 210" stroke-width="1"/><rect class="d-rose" x="20" y="30" width="60" height="45" stroke-width="3"/><rect class="d-panel" x="84" y="44" width="116" height="20" stroke-width="0"/><text class="s" x="88" y="58">shown: 800 × 600</text><rect class="d-panel" x="132" y="134" width="136" height="24" stroke-width="0"/><text x="200" y="151" text-anchor="middle">12 million pixels</text><text x="20" y="280">On screen it fills 1 of these 25 boxes:</text><text x="20" y="300">0.48 million pixels, 4% of the photo.</text></svg>', alt:"A large rectangle representing a 4000 by 3000 pixel camera photo, 12 million pixels, divided into a 5 by 5 grid. One small box in the top-left corner, outlined in rose, is labeled shown: 800 by 600. Text below: on screen it fills 1 of these 25 boxes, 0.48 million pixels, 4% of the photo.", cap:"A fifth of the width times a fifth of the height is a twenty-fifth of the pixels."},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Check the hook’s answer with JavaScript. In **Your first page**, keep the heading and paragraph, delete the rest, and type:",
       {code:'<script>\nconsole.log(4000 * 3000);\nconsole.log(800 * 600);\nconsole.log((800 * 600) / (4000 * 3000));\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check**. Expected: `12000000` (the photo’s pixels), `480000` (the pixels shown) and `0.04`, which is 4 in every 100. Now change `800 * 600` to `1600 * 1200` in the last line: a photo saved at twice the shown size. Expected: `0.16`. Even at twice the size, most of the original photo isn’t needed."
@@ -945,19 +941,19 @@ ICA.addUnit({
         "The CSS lets the image shrink to fit a narrow phone screen and keep its shape. Tested in Chrome: on a wide screen this image shows at 800 × 533 pixels; on a phone it shrinks to the width of the page and stays in the same proportions.",
         "`loading=\"lazy\"` tells the browser to wait until the visitor scrolls near the image. Use it for images further down the page, **not** for the main image at the top, which should load at once."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Open the Web Lab challenge **Add an image with alt text** (the Practice link below). If you did it in Unit 1 or 2, tap **Start again**.",
         "Under the heading, add the photo `tomatoes.jpg` with alt text that describes it (a basket of red tomatoes). This time also give it `width=\"800\"`, `height=\"600\"` and `loading=\"lazy\"`. Write all of them inside the one `<img>` tag, with a space between them.",
         "Press **Check**. You should see a ✓. The extra attributes don’t change what is checked, but they are now a habit."
       ]},
-      {lab:"wl-image", t:"Challenge: Add an image with alt text (works on a phone)"}
+      {lab:"wl-image", t:"Challenge: Add an image with alt text"}
     ]},
     {h:"A modern format with a fallback", body:[
       "A **fallback** is a second choice for browsers that can’t use the first. The `<picture>` element lists formats in order. Each `<source>` offers a file and names its format in `type`. The `<img>` inside is the fallback, and it carries the `alt`, `width` and `height` as usual.",
       {code:'<picture>\n<source srcset="market.avif" type="image/avif">\n<img src="market.jpg" alt="Fruit stalls at the Saturday market" width="800" height="533">\n</picture>', lang:"html", label:"AVIF with a JPEG fallback"},
       "The browser goes down the list and takes the first format it can show. A browser that can’t show AVIF skips the `<source>` and uses `market.jpg`.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, replace your script from Your turn 1 with the `<picture>` above. Under it, add a script that logs which file the browser chose. `currentSrc` is the full address of the file an image is using. The browser chooses the file a moment after it reads the tag, so the script waits for the page’s `\"load\"` event, which happens when everything on the page has loaded (or failed to load):",
       {code:'<script>\nwindow.addEventListener("load", () => {\n  console.log(document.querySelector("img").currentSrc);\n});\n<\/script>', lang:"html", label:"Add this under the picture", weblab:"wl-first-page"},
       "Press **Check**. In a current browser, the Console output is a full address that ends in `market.avif`. (Neither file exists here, so the Preview shows the alt text.) Now change `image/avif` to `image/xyz`, a format no browser knows, and press **Check** again. The address now ends in `market.jpg`: the fallback.",
@@ -991,18 +987,18 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your site from Lessons 3 and 4. Make each change on GitHub (pencil → edit → commit) and check the live site after each deploy.", tasks:[
-     {t:"Measure your site (works on a phone, about 10 minutes)", how:[
+     {t:"Measure your site", how:[
        "Open pagespeed.web.dev in any browser and paste your site’s address. Select **Analyze**.",
        "Note the **Mobile** Performance and Accessibility scores. Look at **Desktop** too.",
        "Read the first three suggestions under Performance. Which of them mention images?"
      ], write:"Your scores and the top suggestions, before you change anything."},
-     {t:"Shrink your photo and add it properly (about 20 minutes)", how:{
+     {t:"Shrink your photo and add it properly ", how:{
        win:["**Windows 10 or 11:** open squoosh.app in your browser and drop in your large photo.","Under **Resize**, set the width to about twice the size your page shows it (for example 1600). Choose **WebP** or **MozJPEG** and a quality around 75. Compare the two halves of the preview. Note the new height.","Download it, rename it in lower case with hyphens (such as `raised-beds-1600.webp`), and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at (half the file’s size). Add the CSS rule for `img` to `style.css`."],
        mac:["Open squoosh.app in your browser and drop in your large photo.","Under **Resize**, set the width to about twice the size your page shows it (for example 1600). Choose **WebP** or **MozJPEG** and a quality around 75. Compare the two halves of the preview. Note the new height.","Download it, rename it in lower case with hyphens, and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at (half the file’s size). Add the CSS rule for `img` to `style.css`."],
        chromeos:["Open squoosh.app in Chrome and drop in your large photo from the Files app.","Under **Resize**, set the width to about twice the size your page shows it. Choose **WebP** or **MozJPEG**, quality around 75. Note the new height.","Download it, rename it in lower case with hyphens, and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at. Add the CSS rule for `img` to `style.css`."],
        phone:["Open squoosh.app in Safari (iPhone) or Chrome (Android) and tap to choose your photo.","Under **Resize**, set the width (for example 1600) and note the new height. Choose **WebP** or **MozJPEG**, quality around 75. Download the result.","**iPhone:** the download goes to the Files app (Downloads). **Android:** to your Downloads folder (names vary by phone maker).","On GitHub, open your `images` folder, **Add file → Upload files**, pick the new file, and commit. Then edit the page’s `<img>`: the new file name exactly, and `width` and `height` for the size it is **shown** at (half the file’s size). Add the CSS rule for `img` to `style.css`."]
      }},
-     {t:"Measure again (works on a phone, about 5 minutes)", how:[
+     {t:"Measure again", how:[
        "When the deploy is green, run PageSpeed Insights again on the same address.",
        "Compare the Performance score and the suggestions with your first run."
      ], write:"Your before-and-after scores, and the file size of your photo before and after."}
@@ -1025,7 +1021,6 @@ ICA.addUnit({
    learn:[
     {h:"How a page introduces itself", body:[
       {lead:"Before anyone reads your page, they meet its introduction: a name in a tab or a search result, a short description, a preview card, a small icon."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks and the Apply tasks **work on a phone**.",
       "All of these come from elements in the page’s `<head>`. Visitors don’t see them on the page itself; browsers, search engines and chat apps read them.",
       {table:[
         ["Element","Where it shows"],
@@ -1038,14 +1033,14 @@ ICA.addUnit({
       "**The description.** The [[meta-description|meta description]] is a sentence or two that sums up the page. Google says it **may** use it for the text under your link when it describes the page better than text from the page itself.",
       {code:'<title>Opening times · Green Corner Garden</title>\n<meta name="description" content="A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.">', lang:"html", label:"In the head"},
       "A `<meta>` tag has no closing tag. Its `name` says what kind of information it holds, and its `content` holds the information.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, keep the heading and paragraph and delete the rest. Type the two lines above under them, then a script that reads the title back:",
       {code:'<script>\nconsole.log(document.title);\n<\/script>', lang:"html", label:"Then type this", weblab:"wl-first-page"},
       "Press **Check**. Expected Console output: `Opening times · Green Corner Garden`. (The `·` is a middle dot. If your keyboard doesn’t have it, use a hyphen `-` instead.) `document.title` is the page’s title as the browser read it. In the Lab, your lines go into the body, but the browser still finds the `<title>`. In a real file, keep these tags inside `<head>`."
     ]},
     {h:"Descriptions and search", body:[
       "To read the description back, JavaScript has to find the right `<meta>` tag, because a page usually has several. The square brackets in a selector pick an element by one of its attributes: `meta[name=\"description\"]` means “the `<meta>` tag whose `name` is `description`”. The quotes inside the selector differ from the quotes around it, so the code uses single quotes `'` outside and double quotes `\"` inside.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Under `console.log(document.title);` in your script, add two lines:",
       {code:'const desc = document.querySelector(\'meta[name="description"]\');\nconsole.log(desc.content);', lang:"js", label:"Add these lines", weblab:"wl-first-page"},
       "Press **Check**. The second line of Console output is your description: `A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.` Now change the description to one of your own and check again.",
@@ -1064,7 +1059,7 @@ ICA.addUnit({
         "`og:image` and `og:url` need **full addresses** that start with `https://`. The card is built by another company’s computer, which doesn’t know where your relative paths start.",
         "Apps keep copies of previews. If you change the tags, an old card may keep appearing for a while where the link was shared before."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, under your description line, type the four Open Graph tags above, with your own username. Then add two lines at the end of your script:",
       {code:'const image = document.querySelector(\'meta[property="og:image"]\');\nconsole.log(image.content);', lang:"js", label:"Add these lines to the script", weblab:"wl-first-page"},
       "Press **Check**. The third line of Console output is the full image address. Now change the image’s `content` to just `images/card.jpg` and check again: that is what a preview builder would get, and it can’t use it. Change it back to the full address."
@@ -1099,13 +1094,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Give the pages of your live site a proper introduction. Make each change on GitHub with the pencil, and check the live site after the deploy.", tasks:[
-     {t:"Titles, descriptions and preview tags (works on a phone, about 20 minutes)", how:[
+     {t:"Titles, descriptions and preview tags", how:[
        "Edit `index.html`: give it a specific `<title>` and a `<meta name=\"description\">`. Do the same for your second page, with a different title and description.",
        "Add the four Open Graph tags to `index.html`, with your own full addresses. For `og:image`, use the full address of a photo that is already on your site.",
        "After the deploy, send your site’s address to yourself in a chat app to see the preview card. If it shows an old version, the app has kept an old copy.",
        "Search for `site:` and your address. Don’t worry if nothing appears yet: new sites can take a while."
      ], write:"Your titles and descriptions, and what the preview card showed."},
-     {t:"A favicon (works on a phone or a computer, about 10 minutes)", how:[
+     {t:"A favicon", how:[
        "Make a small square picture: a crop of one of your photos works. Save it as a PNG called `favicon.png`. On a phone, Squoosh can resize it (for example to 192 × 192) and save it as PNG (choose **OxiPNG** or **Browser PNG**).",
        "Upload it next to `index.html` on GitHub and add the `<link rel=\"icon\">` line to the `<head>` of each page.",
        "After the deploy, open the site in a new private tab and look at the tab’s icon. Browsers keep favicons for a long time, so it may take a while to change in a normal tab."
@@ -1128,7 +1123,7 @@ ICA.addUnit({
    learn:[
     {h:"Who accessibility is for", body:[
       {lead:"An accessible site works for people however they use the web."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks, WAVE and the zoom test **work on a phone**. The keyboard test **needs a computer**.",
+      "The keyboard test **needs a computer**.",
       "Some people listen to pages with a [[screen-reader|screen reader]], an app that reads the screen aloud. Some use a keyboard instead of a mouse. Some zoom in, use voice control, or read in bright sunlight on a small screen. Some have a broken arm this month. Accessibility means your site works for all of them.",
       "Most of it comes from good HTML that you already know from Unit 2: alt text, headings in order, a page language and clear links. It helps search engines too, because they also read your HTML rather than look at the screen."
     ]},
@@ -1141,7 +1136,7 @@ ICA.addUnit({
         ["A logo that links home","Where the link goes: `alt=\"Green Corner Garden home\"`","The alt text is the link’s name"]
       ]},
       "Don’t leave `alt` out completely, and don’t write the file name or “image of…”: screen readers already say it is an image.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, keep the heading and paragraph and delete the rest. Type three images and a loop that lists their alt texts:",
       {code:'<a href="index.html"><img src="logo.png" alt="Green Corner Garden home"></a>\n<img src="leaf-line.png" alt="">\n<img src="beds.jpg" alt="Six raised beds of young lettuce">\n<script>\nfor (const img of document.querySelectorAll("img")) {\n  console.log(`alt: "${img.alt}"`);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ex:"alt: \"Green Corner Garden home\"\nalt: \"\"\nalt: \"Six raised beds of young lettuce\"", label:"Expected Console output", mono:true},
@@ -1153,10 +1148,10 @@ ICA.addUnit({
         "**Language.** `<html lang=\"en\">` (or your page’s language) tells screen readers how to pronounce the words.",
         "**Link text that makes sense alone.** Screen reader users often list all the links on a page. “Read the menu” makes sense in that list; “click here” doesn’t."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Open the Web Lab challenge **Heading levels** (the Practice link below). A recipe page uses bold text instead of headings. Make **Banana Bread** the `<h1>`, and **Ingredients** and **Method** `<h2>` headings. Press **Check**: you should see a ✓.",
-      {lab:"wl-headings", t:"Challenge: Heading levels (works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {lab:"wl-headings", t:"Challenge: Heading levels"},
+      {h:"Your turn 3"},
       "In **Your first page**, replace your images and script with this paragraph and a script that lists every link’s text:",
       {code:'<p>To see what we grow, <a href="crops.html">click here</a>.</p>\n<script>\nfor (const link of document.querySelectorAll("a")) {\n  console.log(link.textContent);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       "Press **Check**. The list says only `click here`: no idea where it goes. Rewrite the paragraph as `<p>See <a href=\"crops.html\">what we grow this year</a>.</p>` and check again. Expected: `what we grow this year`."
@@ -1206,15 +1201,15 @@ ICA.addUnit({
       {t:"A page title that doesn’t describe the page", b:1, why:"A tool can see a title exists; only a person can tell if it’s meaningful."}
     ]}
    ],
-   apply:{intro:"Check your live site. The first task works on a phone; the second needs a computer.", tasks:[
-     {t:"Fix what WAVE finds (works on a phone, about 20 minutes)", how:[
+   apply:{intro:"Check your live site. The second task needs a computer.", tasks:[
+     {t:"Fix what WAVE finds", how:[
        "Open wave.webaim.org, enter your site’s address, and look at the errors and contrast results.",
        "On GitHub, fix what you can: alt text, heading levels, link text, colors in `style.css`. Commit each fix with a clear message.",
        "Check that each page has `<html lang=\"en\">` (or its language) at the top.",
        "Zoom to 200% (pinch on a phone) and check that everything is still readable.",
        "Run WAVE again after the deploy."
      ], write:"What WAVE found, and what you fixed."},
-     {t:"Keyboard test (needs a computer, about 10 minutes)", how:{
+     {t:"Keyboard test (needs a computer)", how:{
        win:["**Windows 10 or 11:** open your live site in Chrome or Edge. Click in the address bar.","Press Tab again and again. Write down each link or button you reach, in order, and whether you could see where you were.","Press Enter on a link to check it opens. Press Shift + Tab to go back."],
        mac:["Open your live site in Chrome or Safari. Click in the address bar. (Firefox on a Mac also skips links with Tab unless Keyboard navigation is turned on in System Settings, so Chrome is the easiest choice.)","Press Tab again and again (in Safari: Option + Tab, or turn on **Settings → Advanced → Press Tab to highlight each item on a webpage**). Write down each link you reach, in order, and whether you could see where you were.","Press Return on a link to check it opens. Press Shift + Tab to go back."],
        chromeos:["Open your live site in Chrome. Click in the address bar.","Press Tab again and again. Write down each link or button you reach, in order, and whether you could see where you were.","Press Enter on a link to check it opens. Press Shift + Tab to go back."],
@@ -1239,7 +1234,6 @@ ICA.addUnit({
    learn:[
     {h:"A site is a garden, not a statue", body:[
       {lead:"Publishing is the start, not the end. A little care, regularly, keeps a site trustworthy."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks use your GitHub repository and **work on a phone**. The backup download is easier on a computer, but also works on a phone.",
       "Opening hours change, events pass, people leave the club, and other websites move. A page with an old price or a dead link loses visitors’ trust quickly. A static site needs much less care than a dynamic one: there is no server program of yours to update and no database to back up.",
       {table:[
         ["How often","What to do"],
@@ -1259,7 +1253,7 @@ ICA.addUnit({
       ]},
       "**Renaming your own page?** Other sites, search engines and people’s bookmarks may still use the old address. GitHub Pages doesn’t let you set up automatic forwarding on the server. So the kind solution is to leave a small page at the old name that links to the new one:",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>This page has moved · Green Corner Garden</title>\n<link rel="stylesheet" href="style.css">\n</head>\n<body>\n<h1>This page has moved</h1>\n<p>You can find it at <a href="about-us.html">About us</a>.</p>\n</body>\n</html>', lang:"html", label:"about.html, left at the old address"},
-      {h:"Your turn 1 · works on a phone · about 12 minutes"},
+      {h:"Your turn 1"},
       "Rename your about page and leave a forwarding page behind:",
       {ol:[
         "On GitHub, open `about.html`, select the pencil, and change the name at the top to `about-us.html`. Commit with the message `Rename about page`.",
@@ -1275,7 +1269,7 @@ ICA.addUnit({
         "**Outside code.** If your page loads scripts, fonts or widgets from other sites, each one can change or disappear. Use as few as you need, from sources you trust.",
         "**Test widely.** After bigger changes, look at your site in two browsers and on a phone."
       ]},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "On GitHub, open `index.html` and select the pencil. Just before `</body>`, add a line with this month and year:",
       {code:'<p>Last updated: December 2026</p>', lang:"html", label:"Type this, with the real month and year"},
       "Commit with the message `Add last-updated line`. After the deploy, check the live page in a private tab."
@@ -1290,7 +1284,7 @@ ICA.addUnit({
         "Go back to the repository’s main page, so you are on the `main` branch again (GitHub won’t let you edit an old version). Open the current file, select the pencil, select all the text and paste over it. Commit with a message such as `Restore home page from 3 May`."
       ]},
       "The mistake stays in the history too, and that is fine: history is a record, not a judgment.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "On GitHub, open `index.html`, select the pencil, and delete your **Last updated** line from Your turn 2, as if by mistake. Commit with the message `Oops: removed a line`.",
         "Now restore the version before it, with the four steps above.",
@@ -1344,17 +1338,17 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up the habits that keep your site healthy.", tasks:[
-     {t:"Check your links and make a calendar (works on a phone, about 15 minutes)", how:[
+     {t:"Check your links and make a calendar", how:[
        "Tap every link on your site, or paste a page’s address into the W3C Link Checker (validator.w3.org/checklink). Fix anything broken.",
        "Add repeating reminders to your calendar. Every month: links, dates and events. Every three months: PageSpeed Insights, WAVE and a backup. Every year: the domain renewal, account access and the privacy note."
      ], write:"Broken links you found and fixed, and the reminders you set."},
-     {t:"Make a backup copy (about 10 minutes)", how:{
+     {t:"Make a backup copy ", how:{
        win:["**Windows 10 or 11:** on your repository’s main page, select **Code → Download ZIP**.","Move the ZIP into a cloud storage folder (such as OneDrive) or onto a USB drive."],
        mac:["On your repository’s main page, select **Code → Download ZIP**.","Move the ZIP into a cloud storage folder (such as iCloud Drive) or onto an external drive."],
        chromeos:["On your repository’s main page, select **Code → Download ZIP**.","In the Files app, move the ZIP into Google Drive or onto an external drive."],
        phone:["On the repository’s main page in your phone’s browser, tap **Code → Download ZIP**. If you don’t see it, switch to the desktop version of the page: in Safari, tap **aA** (or the page menu) → **Request Desktop Website**; in Chrome, tap **⋮** → **Desktop site**.","**iPhone:** the ZIP goes to Files → Downloads; move it to iCloud Drive or another cloud service. **Android:** it goes to Downloads; move it to Google Drive or another cloud service (app names vary by phone maker)."]
      }},
-     {t:"A private setup note (works on a phone, about 10 minutes)", how:[
+     {t:"A private setup note", how:[
        "Open a private place to write in: a notes app or a password manager, not the repository.","Write down your site’s address, the repository’s name and the Pages settings (branch and folder).","If you have a domain, add its registrar, its renewal date and its DNS records.",
        "Add who else should be able to look after the site if you can’t, and how they would reach these details."
      ]}
@@ -1377,7 +1371,6 @@ ICA.addUnit({
    learn:[
     {h:"What your site collects", body:[
       {lead:"A plain site of your own files collects very little. What you add can collect much more."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks and the Apply tasks **work on a phone**.",
       "When someone visits a GitHub Pages site, GitHub logs and stores the visitor’s **IP address** for security purposes. An IP address is the number that identifies an internet connection. Other hosts keep similar logs. Their privacy statements say what they keep and for how long.",
       "Things you add to your pages can collect more. Each of these makes the visitor’s browser contact another company:",
       {table:[
@@ -1408,7 +1401,7 @@ ICA.addUnit({
       ]},
       "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, not as part of the address.",
       "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “tick the box”) and limits on how often one sender can submit. Turn them on.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, keep the heading and paragraph and delete the rest. Type this form. The `action` address is an invented example: a real form service gives you your own.",
       {code:'<form action="https://forms.example.com/f/garden" method="post">\n<label for="email">Your email</label>\n<input id="email" name="email" type="email" required>\n<label for="msg">Message</label>\n<textarea id="msg" name="message" required></textarea>\n<input class="hp" name="website" tabindex="-1" autocomplete="off">\n<button type="submit">Send</button>\n</form>\n<style>\n.hp { display: none; }\n</style>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {list:[
@@ -1422,7 +1415,7 @@ ICA.addUnit({
     {h:"Saying what you collect", body:[
       "A short [[privacy-policy|privacy notice]] in plain words is enough for a small site. Say who runs the site and how to contact them, what is collected, which outside services receive data (the host, the form service, any statistics), how long you keep messages, and how people can ask for their data to be deleted.",
       "Visitors’ names, email addresses and messages are [[personal-data|personal data]]. Never put your home address or private phone number on a public site unless you need to.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In **Your first page**, replace the form with a privacy notice for the garden site. Use headings in order (Lesson 9):",
       {code:'<h2>Privacy</h2>\n<p>This site is run by the Green Corner Garden group.</p>\n<h3>What we collect</h3>\n<ul>\n<li>Our host, GitHub, logs visitors’ IP addresses for security.</li>\n<li>Our contact form sends your email and message to our form service.</li>\n</ul>\n<h3>Your messages</h3>\n<p>We delete messages after one year. Ask us any time to delete yours sooner.</p>', lang:"html", label:"Type this, then change it", weblab:"wl-first-page"},
       "Press **Check** and look at the Preview: a heading, two smaller headings, a list and two paragraphs. Now change the notice so it is true for **your** site: remove the form line if you have no form, and add any service your pages load from."
@@ -1435,7 +1428,7 @@ ICA.addUnit({
         "**Secure your accounts.** Use a unique password and two-factor authentication on GitHub, your registrar and any form service (Lesson 2). Whoever controls those controls your site.",
         "**Be choosy about outside scripts.** A script you load from another site can do anything your own JavaScript can do on your page. Add only code you understand, from sources you trust."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Before you upload a batch of files, it helps to look at their names. Write a small checker. In **Your first page**, replace the notice with this script:",
       {code:'<script>\nconst files = ["index.html", "style.css", "volunteers.csv", "api-keys.txt", "images/beds.jpg", "draft-private.html"];\nfor (const f of files) {\n  if (f.includes(".csv") || f.includes("key") || f.includes("private")) {\n    console.log(`Check before uploading: ${f}`);\n  }\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
       {ex:"Check before uploading: volunteers.csv\nCheck before uploading: api-keys.txt\nCheck before uploading: draft-private.html", label:"Expected Console output", mono:true},
@@ -1460,7 +1453,7 @@ ICA.addUnit({
       {t:"index.html", flag:false, why:"The site’s home page: meant to be public."},"\n",
       {t:"style.css", flag:false, why:"Every visitor downloads it anyway."},"\n",
       {t:"config.js   (contains apiKey = \"sk_live_…\")", flag:true, why:"A live secret key. Remove it and revoke it at the service; keys must never be committed."},"\n",
-      {t:"members.csv   (names, emails, phone numbers)", flag:true, why:"Personal data. A public repository shows it to anyone, even if no page links to it."},"\n",
+      {t:"members.csv   (names; emails; phone numbers)", flag:true, why:"Personal data. A public repository shows it to anyone, even if no page links to it."},"\n",
       {t:"images/logo.svg", flag:false, why:"The club’s logo is part of the site."},"\n",
       {t:"404.html", flag:false, why:"The custom error page: meant to be public."},"\n",
       {t:"notes/committee-minutes-private.txt", flag:true, why:"Private notes don’t belong in a public repository."}
@@ -1474,7 +1467,7 @@ ICA.addUnit({
     {id:"t2u5-l5-x8", type:"explain", after:4, q:"Someone commits a file containing an API key to a public GitHub repository, notices, and deletes the file in the next commit. Explain why the key is still exposed and what they must do.", size:"2–3 sentences", hint:"What does a repository remember?", model:"A public repository shows every file and every past version. Deleting a file only adds a new commit. The old version, key included, stays in the history where anyone can find it. So the key must be treated as stolen. They should revoke or change it at the service straight away, so the leaked key stops working. From then on, they should keep secrets out of the repository.", points:["Says the repository keeps every past version in its history", "Says deleting the file doesn’t remove the old version", "Says to treat the key as stolen and revoke or change it at the service", "Says never to commit secrets"]}
    ],
    apply:{intro:"Check your own site for privacy and safety. All of this works in a browser on a phone or a computer.", tasks:[
-     {t:"A privacy and security check (works on a phone, about 25 minutes)", how:[
+     {t:"A privacy and security check", how:[
        "Open every file in your repository, and the README. Remove anything personal or secret. If you find a secret, turn it off at its service first, then remove the file.",
        "Make sure two-factor authentication is on for GitHub, and for your registrar and any form service you use.",
        "List everything your pages load from other servers: fonts, scripts, videos, maps, statistics. Remove what you don’t need.",

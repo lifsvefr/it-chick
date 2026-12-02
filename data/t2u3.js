@@ -27,7 +27,6 @@ ICA.addUnit({
    learn:[
     {h:"What CSS is for", body:[
       {lead:"HTML says what each part of a page is. CSS says how it should look."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice. The practice includes three short **Your turn** tasks, a Lab challenge, the Try questions, the check questions and a small Apply task. Every hands-on task **works on a phone**.",
       "In Unit 2 you wrote HTML: headings, paragraphs, lists, links. Even without any styling, the page has a look. Headings are big and bold. Links are blue and underlined. Everything runs down the left side in one font. That look comes from the browser’s own built-in styles, which every browser applies to every page.",
       "[[css|CSS]] (Cascading Style Sheets) is the language you use to change that look: colors, fonts, sizes, spacing, and where boxes appear on the screen. Think of a café’s menu. The HTML is the text of the menu: the title, the dishes, the prices. The CSS is the café’s house style: which font, which colors, how much space around each part. You can change the house style without rewriting a single dish.",
       "That separation is useful. One set of CSS can style a hundred pages, so a community garden group can change its whole site’s colors in one place. And the HTML stays clean and meaningful, which helps screen readers, search engines and anyone who edits it later.",
@@ -53,7 +52,7 @@ ICA.addUnit({
       {code:'<style>\nh1 {\n  color: teal;\n}\n</style>\n<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
       "On a finished website, the `<style>` element goes inside the page’s `<head>`. Lesson 3 shows that, and the better choice for real sites: a separate CSS file. The Web Lab puts everything you type into the page’s body, and browsers still apply a `<style>` element there. So for practice, you write the `<style>` element at the top of the HTML box.",
       {tip:"**Your scratch page.** The CSS challenges in the Web Lab only let you change their CSS, not their HTML. For free practice, this unit uses the HTML challenge **Your first page** as a scratch page, as Unit 1 did. Whatever you type there replaces what was there before. **Start again** brings back the challenge’s first line."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open the Web Lab challenge **Your first page** (the **Try in Web Lab** link above the code, or the Practice link below).",
         "Tap **Start again**. The editor now shows only one line, a note that starts with `<!--`. Leave it there.",
@@ -62,7 +61,7 @@ ICA.addUnit({
         "Change `teal` to `crimson`. The heading should turn deep red as you type. Then change it back to `teal`."
       ]},
       "If the heading stays black, look for a missing `}` or a typing mistake in `color`. If you see the CSS printed as text on the page, check that you typed `<style>` and `</style>` exactly.",
-      {lab:"wl-first-page", t:"Scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Scratch page: Your first page"}
     ]},
     {h:"Six properties to start with", body:[
       "There are hundreds of CSS properties, but a few do most of the everyday work. This unit uses these six from the start:",
@@ -79,7 +78,7 @@ ICA.addUnit({
       "A rule can hold as many declarations as you like, and a stylesheet can hold as many rules as you like:",
       {code:"h1 {\n  color: teal;\n  background-color: lightyellow;\n  text-align: center;\n}\n\np {\n  font-size: 20px;\n  font-style: italic;\n}", lang:"css", cap:"The heading is teal on a pale yellow band and centered. Every paragraph is 20px and italic."},
       "The heading’s yellow band reaches across the whole width of the page. That is normal: a heading’s box is as wide as the page, even if its words are short. Lesson 8 explains these boxes.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Stay in your scratch page. Inside the `h1` rule, after `color: teal;`, add two new lines: `background-color: lightyellow;` and `text-align: center;`.",
         "The Preview should show the heading centered, on a pale yellow band that runs across the page.",
@@ -91,7 +90,7 @@ ICA.addUnit({
     {h:"A first Lab challenge", body:[
       "Lab challenges check your work for you. The first CSS challenge asks for one rule. Its HTML is given and read-only, so you only write CSS in the **CSS** box.",
       "The challenge uses a **hex code**, `#8b3a3a`, instead of a color name. A hex code is a `#` followed by six digits and letters. It names one exact color, here a warm brick red. Lesson 6 explains how to read hex codes. For now, copy it exactly, with the `#` at the front.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open the challenge **Color a heading** (link below).",
         "Read the HTML box by tapping **HTML (given)**. It has an `h1` that says Café Lumen, a paragraph and a list.",
@@ -99,7 +98,7 @@ ICA.addUnit({
         "Write a rule for `h1` that sets `color` to `#8b3a3a`. Use the same shape as before: selector, `{`, the declaration, `}`.",
         "In the Preview, Café Lumen should turn brick red. Press **Check**. You should see a ✓ message and two green ticks."
       ]},
-      {lab:"wl-color", t:"Challenge: Color a heading (works on a phone)"}
+      {lab:"wl-color", t:"Challenge: Color a heading"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -156,12 +155,12 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make your scratch page look like your own. Both tasks work in the Web Lab’s scratch page, **Your first page**.", tasks:[
-     {t:"Style a small page (works on a phone, about 10 minutes)", how:[
+     {t:"Style a small page", how:[
        "Open **Your first page**. Keep your `<style>` element at the top. Under it, write a page about something you like: one `<h1>` and at least two `<p>` paragraphs.",
        "Write one rule for `h1` and one for `p`. Use at least four of the six properties from this lesson.",
        "Check each change in the Preview before you make the next one. If something doesn’t change, look for a missing `;` or `}`, or a spelling mistake in the property."
      ], write:"Paste your CSS rules."},
-     {t:"Find the browser’s own look (works on a phone, about 3 minutes)", how:[
+     {t:"Find the browser’s own look", how:[
        "Delete your two rules but keep the empty `<style>` and `</style>` lines. Look at the Preview: the heading is big and bold again. That is the browser’s built-in style.",
        "Undo the delete ([[kbd:Ctrl]] + [[kbd:Z]] on a computer; on a phone, type the rules again)."
      ], write:"Which parts of the look came from the browser, and which from your CSS?"}
@@ -182,13 +181,12 @@ ICA.addUnit({
    learn:[
     {h:"Pointing at some elements, not all", body:[
       {lead:"A type selector such as `p` styles every paragraph. Often you want only some of them."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice includes three **Your turn** tasks, a Lab challenge, the Try questions, the check questions and a small Apply task. Every hands-on task **works on a phone**.",
       "In Unit 2 you met [[attribute|attributes]]: extra information inside an opening tag, such as `href` on a link. The `class` attribute gives an element a name that CSS can use:",
       {code:'<p>We meet every Saturday.</p>\n<p class="note">Bring your own cup.</p>\n<p>Everyone is welcome.</p>', lang:"html", label:"HTML"},
       {code:".note {\n  background-color: lightyellow;\n}", lang:"css", cap:"Only the middle paragraph gets the yellow background. The other two have no class, so the rule doesn’t match them."},
       "A dot `.` in front of a name makes a **class selector**. `.note` means “every element whose class is `note`”. In the HTML you write the name **without** the dot: `class=\"note\"`. In the CSS you write it **with** the dot: `.note`.",
       "Classes are reusable. You can put `class=\"note\"` on ten paragraphs, a list item and a heading, and the one rule styles all of them.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, and tap **Start again**.",
         "Under the note line, type a `<style>` element with the `.note` rule above. Then type the three paragraphs from the HTML box.",
@@ -207,14 +205,14 @@ ICA.addUnit({
         "**No spaces inside a name.** `class=\"menu price\"` is two classes, not one class called “menu price”."
       ]},
       "The Web Lab challenge below asks for a class rule with two declarations: a background color and `font-style: italic` from Lesson 1. Its color is a hex code, `#fff6d5`, a pale yellow. Copy it exactly.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Open the challenge **Style one thing with a class** (link below).",
         "Tap **HTML (given)** and find the paragraph with `class=\"note\"`. Then tap **CSS**.",
         "Write one rule with the selector `.note` and two declarations: `background-color: #fff6d5;` and `font-style: italic;`.",
         "In the Preview, only **Open daily, 8 to 4.** should be italic on pale yellow. Press **Check**: you should see four green ticks."
       ]},
-      {lab:"wl-class", t:"Challenge: Style one thing with a class (works on a phone)"}
+      {lab:"wl-class", t:"Challenge: Style one thing with a class"}
     ]},
     {h:"Ids: a name for one element", body:[
       "The `id` attribute also names an element, but an [[id-attribute|id]] must be **unique**: only one element on the page may have it. CSS selects it with a hash `#`:",
@@ -239,7 +237,7 @@ ICA.addUnit({
         ["`li.special`","an `li` that itself has the class `special` (no space)"],
         ["`.menu, li`","the menu itself, and also every `li` on the page (a comma)"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 7 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again**. Type a `<style>` element with the two rules above, then the HTML from the box above. (On a long sample, the **Copy** button above the box can save typing. Typing it yourself is better practice.)",
         "Check the Preview: both headings teal; **Toast** and **Soup** bold; **Open daily from 7** normal.",
@@ -321,7 +319,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use classes on your own page.", tasks:[
-     {t:"Mark up a menu with classes (works on a phone, about 10 minutes)", how:[
+     {t:"Mark up a menu with classes", how:[
        "In your scratch page, write a short menu or price list: an `h1`, and a `ul` with `class=\"menu\"` holding at least four `li` items.",
        "Give one item a class of its own, such as `class=\"special\"`, and write a `.special` rule with a background color.",
        "Write a `.menu li` rule that changes the font size of every item.",
@@ -344,7 +342,7 @@ ICA.addUnit({
    learn:[
     {h:"Three places for CSS", body:[
       {lead:"So far you have written CSS in a `<style>` element. Real sites usually keep it in a file of its own."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice includes three **Your turn** tasks, a Lab challenge, the Try questions and the check questions. They all **work on a phone**. One Apply task **needs a computer** and is optional.",
+      "One Apply task **needs a computer** and is optional.",
       {h:"1. A separate file, linked from the page (preferred)"},
       "A [[stylesheet]] is a set of CSS rules. On a real site you save them in a plain-text file ending in `.css`, such as `styles.css`. Then you connect it with a `<link>` element inside the page’s `<head>`:",
       {code:'<head>\n  <meta charset="utf-8">\n  <title>Sunrise Café</title>\n  <link rel="stylesheet" href="styles.css">\n</head>', lang:"html", cap:"`rel=\"stylesheet\"` says what the file is. `href` says where it is: here, in the same folder as the page."},
@@ -368,7 +366,7 @@ ICA.addUnit({
       {code:'<style>\n/* Headings */\nh1 {\n  color: teal; /* matches the logo */\n  /* text-align: center; */\n}\n</style>\n<h1>Green Corner Garden</h1>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
       "This sample uses comments in three ways. `/* Headings */` labels a section, which helps in a long stylesheet. `/* matches the logo */` explains a choice. And `/* text-align: center; */` **switches a declaration off** without deleting it, which is useful while you test.",
       {warn:"`//` is **not** a comment in CSS (it is in JavaScript). The browser treats it as broken CSS, and it swallows what comes next. Inside a rule, it eats the next declaration. Before a rule, it breaks that whole rule. Only `/* … */` is safe."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the eight lines above. The `*` is on your phone’s symbol keyboard.",
         "The Preview should show **Green Corner Garden** in teal, on the left. None of the comment text appears on the page.",
@@ -388,7 +386,7 @@ ICA.addUnit({
         ["Missing closing brace `}`","The rules after it stop working as you meant"]
       ]},
       "A number and its unit must touch: `20px`, never `20 px`. (Zero is the one length that can go without a unit.)",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, tap **Start again**. Type a `<style>` element with the `.notice` rule above, then `<p class=\"notice\">The garden is closed on Monday.</p>`.",
         "Check the Preview: a pale yellow band, slightly larger text, and dark gray text (not navy), because `colr` was skipped.",
@@ -403,14 +401,14 @@ ICA.addUnit({
       "The semicolon after the **very last** declaration in a rule is optional, because the closing brace ends it. Writing it anyway saves trouble when you add a line later.",
       "A missing closing brace `}` is worse. The browser thinks the rule is still open, and it reads the rules that follow as if they were inside it. So they stop working the way you meant. If several rules in a row fail at once, look for a missing brace first.",
       {tip:"In the Web Lab’s CSS challenges, press **Check** and a **line checker** lists each problem with its line number, such as “line 6: no semicolon at the end”. Tap a message to jump to that line. (Your scratch page doesn’t check the CSS inside a `<style>` element, so there you look for mistakes yourself.)"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open the challenge **Fix it: three CSS typos** (link below). Its CSS has three mistakes: a British spelling, a missing semicolon and a missing closing brace.",
         "Before you change anything, press **Check** and read the line checker’s three messages.",
         "Fix each mistake. The Preview should show a dark green heading, a light gray border with space inside it around the note, and bold menu items.",
         "Press **Check** again. You should see a ✓ message and four green ticks."
       ]},
-      {lab:"wl-fix-css", t:"Challenge: Fix it: three CSS typos (works on a phone)"}
+      {lab:"wl-fix-css", t:"Challenge: Fix it: three CSS typos"}
     ]},
     {h:"A checklist when a style doesn’t show", body:[
       "When a style doesn’t appear, work through these questions in order:",
@@ -465,8 +463,8 @@ ICA.addUnit({
     {id:"t2u3-l1-x8", type:"explain", q:"A club’s website has 30 pages. Explain why keeping its CSS in one linked `.css` file is better than putting `style` attributes on the elements of each page.", after:0, hint:"What happens when the club wants to change its main color?", model:"A linked stylesheet keeps the look separate from the HTML, so one file can style every page. To change the club’s colors, you edit one rule in one file, and all 30 pages update. Inline `style` attributes affect one element each and are mixed into the HTML. So the same change means hunting through every page. They are also hard to override from a stylesheet. A linked file also loads faster on later pages, because the browser reuses its cached copy.", points:["Says one linked file can style every page", "Says a site-wide change means editing one file", "Says inline styles affect one element and must be changed page by page", "Mentions inline styles being hard to override or the cache benefit"]}
    ],
    apply:{intro:"The first task works on a phone. The second needs a computer and shows how real sites keep their CSS; it is optional.", tasks:[
-     {t:"Break it on purpose (works on a phone, about 8 minutes)", how:["In your scratch page, write a rule with four declarations for an `h1` or a `p`, and check that all four work.","Remove one semicolon in the middle. Which declarations stop working?","Put it back, then misspell a property (`colr`). What still works?","Finally, delete the closing `}` of the rule and add a second rule below it. What happens to the second rule?"], write:"Write down what each mistake broke. Did any result surprise you?"},
-     {t:"Make a page with a linked stylesheet (needs a computer, optional, about 15 minutes)", how:{
+     {t:"Break it on purpose", how:["In your scratch page, write a rule with four declarations for an `h1` or a `p`, and check that all four work.","Remove one semicolon in the middle. Which declarations stop working?","Put it back, then misspell a property (`colr`). What still works?","Finally, delete the closing `}` of the rule and add a second rule below it. What happens to the second rule?"], write:"Write down what each mistake broke. Did any result surprise you?"},
+     {t:"Make a page with a linked stylesheet (needs a computer, optional)", how:{
        win:["These steps are for Windows 10 and 11. Make a folder called `cafe`. In your code editor (from Unit 1), create `index.html` inside it with a basic page, and add `<link rel=\"stylesheet\" href=\"styles.css\">` inside `<head>`.","Create `styles.css` in the same folder with one rule, such as `h1 { color: teal; }`. If you use Notepad, choose **Save as type: All files** so it doesn’t become `styles.css.txt`.","Double-click `index.html` to open it in your browser. Edit the CSS, save, then press [[kbd:F5]] in the browser to reload."],
        mac:["Make a folder called `cafe`. In your code editor (from Unit 1), create `index.html` with a basic page, and add `<link rel=\"stylesheet\" href=\"styles.css\">` inside `<head>`.","Create `styles.css` in the same folder with one rule, such as `h1 { color: teal; }`. If you use TextEdit, first choose **Format → Make Plain Text**, otherwise it saves formatted text that browsers can’t read as CSS.","Double-click `index.html` to open it in your browser. Edit the CSS, save, then press [[kbd:Cmd]] + [[kbd:R]] in the browser to reload."],
        chromeos:["Open a browser-based code editor that can open local folders, such as vscode.dev in Chrome. Then open (or create) a folder called `cafe` in **My files**.","Create `index.html` with a basic page and `<link rel=\"stylesheet\" href=\"styles.css\">` inside `<head>`, and `styles.css` with `h1 { color: teal; }`.","Open **Files**, double-click `index.html` to view it in Chrome, and press [[kbd:Ctrl]] + [[kbd:R]] to reload after each change."],
@@ -489,7 +487,6 @@ ICA.addUnit({
    learn:[
     {h:"Conflicts are normal", body:[
       {lead:"On a real page, several rules often want to style the same element. The browser needs one answer for every property."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice includes three **Your turn** tasks, the Try questions, the check questions and a small Apply task. Every hands-on task **works on a phone**.",
       "Say your stylesheet makes all paragraphs gray, but one paragraph also has the class `note`, which makes text dark red. Both rules match that paragraph. Which color does it get?",
       "The process that settles this is called the [[cascade]]. It is the “cascading” in Cascading Style Sheets. It works **one property at a time**, not rule against rule:",
       {code:"p {\n  color: dimgray;\n  font-size: 18px;\n}\n\n.note {\n  color: darkred;\n}", lang:"css", cap:"For `<p class=\"note\">`, the color comes from `.note` (dark red). The font size still comes from `p` (18px), because nothing else sets it."},
@@ -508,7 +505,7 @@ ICA.addUnit({
       {code:".button {\n  background-color: steelblue;\n}\n\n.button {\n  background-color: seagreen;\n}", lang:"css", cap:"Buttons are sea green: the second rule comes later."},
       "“Later” covers the order of files too. If a page links `base.css` and then `theme.css`, the rules in `theme.css` count as coming after the ones in `base.css`. A `<style>` element placed after the `<link>` comes later again.",
       {code:'<style>\np {\n  color: purple;\n}\n\np {\n  color: green;\n}\n</style>\n<p class="note" id="first">Bring gloves</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again**. Under the note line, type the code from the box above.",
         "The text should be **green**: both selectors are `p`, so the later rule wins.",
@@ -539,7 +536,7 @@ ICA.addUnit({
       "To compare two selectors, look at the ID column first. If one has more, it wins. Only if they tie do you move to the Class column, and only if that ties too do you look at Type. It works like a medal table: one gold medal ranks above any number of silvers. So `#intro` (1-0-0) beats `.page .main .content .note` (0-4-0).",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="t2u3ar1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="d-ink" d="M16,252 L16,26" stroke-width="2" marker-end="url(#t2u3ar1)"/><text class="s" x="26" y="30">stronger</text><rect class="d-rose" x="106" y="20" width="224" height="32" rx="6" stroke-width="2"/><text x="116" y="41">!important</text><text class="s" x="320" y="41" text-anchor="end">beats all; avoid</text><rect class="d-rose" x="90" y="60" width="240" height="32" rx="6" stroke-width="1.5"/><text x="100" y="81">inline style</text><text class="s" x="320" y="81" text-anchor="end">attribute</text><rect class="d-gold" x="74" y="100" width="256" height="32" rx="6" stroke-width="2"/><text x="84" y="121">#top</text><text x="320" y="121" text-anchor="end">1-0-0</text><rect class="d-lup" x="58" y="140" width="272" height="32" rx="6" stroke-width="2"/><text x="68" y="161">.price   :hover</text><text x="320" y="161" text-anchor="end">0-1-0</text><rect class="d-sage" x="42" y="180" width="288" height="32" rx="6" stroke-width="2"/><text x="52" y="201">p   h1   li</text><text x="320" y="201" text-anchor="end">0-0-1</text><rect class="d-panel" x="26" y="220" width="304" height="32" rx="6" stroke-width="1.5"/><text x="36" y="241">*</text><text x="320" y="241" text-anchor="end">0-0-0</text><rect class="d-panel" x="10" y="260" width="320" height="32" rx="6" stroke-width="1.5" stroke-dasharray="5 4"/><text x="20" y="281">inherited from a parent</text><text class="s" x="320" y="281" text-anchor="end">weakest</text><text class="s" x="10" y="316">Compare ID, then class, then type.</text></svg>', alt:"A staircase of selector strengths, strongest at the top. From the top: !important, which beats all and is best avoided; inline style attributes; an id selector #top scoring 1-0-0; class and pseudo-class selectors such as .price and :hover scoring 0-1-0; type selectors such as p, h1 and li scoring 0-0-1; the universal selector * scoring 0-0-0. At the bottom is a value inherited from a parent, the weakest of all.", cap:"The specificity ladder. Scores are compared column by column, never added up. Lesson 5 explains the bottom step, inherited values."},
       {warn:"Don’t turn the scores into a single number such as “11 points”. Eleven classes (0-11-0) still lose to one id (1-0-0)."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In the same scratch page, change your two rules to `.note { color: green; }` first and `p { color: purple; }` second.",
         "The text should be **green**, even though the `p` rule comes later: `.note` (0-1-0) beats `p` (0-0-1).",
@@ -552,7 +549,7 @@ ICA.addUnit({
       "Add `!important` after a value, and that one declaration beats all normal declarations. This includes inline styles:",
       {code:".price {\n  color: firebrick !important;\n}", lang:"css", cap:"Every `.price` is now firebrick red, even ones with an inline color or a more specific rule."},
       "It’s tempting when a style “won’t work”, but it’s a trap. In your own stylesheets, there is only one way to beat an `!important` declaration: another `!important` one that is more specific, or equally specific and later. So each use invites the next. Soon nobody can tell why anything looks the way it does. MDN’s advice is to never use it unless you absolutely have to.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In the same scratch page, add `style=\"color: orange\"` to the paragraph’s opening tag: `<p class=\"note\" id=\"first\" style=\"color: orange\">`.",
         "The text should turn **orange**: the inline style beats even the `#first` rule.",
@@ -606,13 +603,13 @@ ICA.addUnit({
     {id:"t2u3-l2-x8", type:"explain", q:"A stylesheet has `#main p { color: gray; }` near the top and `.note { color: darkred; }` further down. A paragraph with `class=\"note\"` inside `#main` stays gray. Explain why, and how to fix it without `!important`.", after:4, hint:"Count each selector in three columns: ID, class, type. When does order matter?", model:"When rules conflict, the cascade compares specificity before order. Counting ID-class-type, `#main p` is 1-0-1 and `.note` is 0-1-0. The ID column is compared first. One id beats any number of classes, so the gray rule wins even though `.note` comes later. Order only decides between equally specific selectors. Don’t add `!important`. It hides the cause and makes later changes harder. Instead, make the selector specific enough, such as `#main .note`. Or better, style with classes instead of ids.", points:["Counts the specificity of both selectors (1-0-1 and 0-1-0)", "Says the ID column is compared first, so the id rule wins", "Says order only matters when specificity ties", "Gives a fix that adjusts the selector rather than using `!important`"]}
    ],
    apply:{intro:"Practice the cascade on a page of your own. Works on a phone.", tasks:[
-     {t:"Predict, then test (works on a phone, about 10 minutes)", how:[
+     {t:"Predict, then test", how:[
        "In your scratch page, write a heading and two paragraphs. Give the second paragraph `class=\"tip\"`.",
        "Write three rules that all set `color` on that paragraph: one with `p`, one with `.tip`, and one with `p.tip`. Put them in the order you think is most confusing.",
        "Before you look at the Preview, write down which color you expect and why. Then look.",
        "Move the rules around. Does the result ever change? It shouldn’t: `p.tip` (0-1-1) wins in any order."
      ], write:"Your three rules, their specificity scores and the winner."},
-     {t:"Work out three specificities (works on a phone, about 5 minutes)", how:["Pick three selectors from this unit, or from any stylesheet you find.","Write each one’s specificity as ID-CLASS-TYPE.","Predict which of the three would win if they all set the same property on the same element."], write:"Your three selectors, their scores and your prediction."}
+     {t:"Work out three specificities", how:["Pick three selectors from this unit, or from any stylesheet you find.","Write each one’s specificity as ID-CLASS-TYPE.","Predict which of the three would win if they all set the same property on the same element."], write:"Your three selectors, their scores and your prediction."}
    ], proof:"Three conflicting rules with their specificity scores, and a note on which one won and why."},
    read:[
      {book:"mdn", where:"CSS styling basics → “Handling conflicts” (cascade, specificity, inheritance and !important)"}
@@ -630,7 +627,7 @@ ICA.addUnit({
    learn:[
     {h:"What passes down", body:[
       {lead:"Some properties pass from a parent element to everything inside it. This is called inheritance."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The practice includes three **Your turn** tasks, the Try questions, the check questions and a small Apply task. They all **work on a phone**. The developer tools section and one Apply task **need a computer**.",
+      "The developer tools section and one Apply task **need a computer**.",
       "In HTML, elements are inside other elements: a link inside a paragraph, a paragraph inside the `body`. The outer element is the **parent**; the ones inside are its **children**. With [[inheritance]], some properties set on a parent reach every element inside it, unless something sets their own value:",
       {code:"body {\n  color: navy;\n  font-family: Georgia, serif;\n  border: 2px solid gray;\n}", lang:"css", cap:"Headings and paragraphs inside the body get the color and the font. They don’t each get a border: borders aren’t inherited, so only the body has one."},
       {table:[
@@ -642,7 +639,7 @@ ICA.addUnit({
       ]},
       "A rough guide: properties about **text** inherit; properties about **boxes** don’t. You will meet `line-height` in Lesson 7, and `margin`, `padding`, `border`, `width` and `display` in Lessons 8 and 9. Every property’s MDN page says whether it is inherited.",
       {fig:'<svg viewBox="0 0 340 262"><rect class="d-lup" x="90" y="10" width="160" height="48" rx="8" stroke-width="2"/><text x="170" y="31" text-anchor="middle">body</text><text class="s" x="170" y="48" text-anchor="middle">color: navy; border</text><path class="d-ink" d="M140,58 L85,96 M200,58 L255,96" stroke-width="2"/><rect class="d-sage" x="10" y="96" width="150" height="48" rx="8" stroke-width="2"/><text x="85" y="117" text-anchor="middle">h1: navy</text><text class="s" x="85" y="134" text-anchor="middle">inherited, no border</text><rect class="d-sage" x="180" y="96" width="150" height="48" rx="8" stroke-width="2"/><text x="255" y="117" text-anchor="middle">p: navy</text><text class="s" x="255" y="134" text-anchor="middle">inherited, no border</text><path class="d-ink" d="M255,144 L255,178" stroke-width="2"/><rect class="d-rose" x="180" y="178" width="150" height="48" rx="8" stroke-width="2"/><text x="255" y="199" text-anchor="middle">a: blue</text><text class="s" x="255" y="216" text-anchor="middle">browser’s a rule wins</text><text class="s" x="10" y="186">Text properties pass</text><text class="s" x="10" y="202">down; box properties</text><text class="s" x="10" y="218">such as border don’t.</text><text class="s" x="10" y="250">A rule aimed at an element beats what it inherits.</text></svg>', alt:"A tree. At the top, body with color navy and a border. Lines lead down to h1 and p, both navy by inheritance and with no border of their own. From p a line leads to a link, which stays blue because the browser’s own rule for links wins. Notes say text properties pass down, box properties such as border don’t, and a rule aimed at an element beats what it inherits.", cap:"Inheritance in a small page. The link breaks the pattern because a rule aims at it directly."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again**. Type a `<style>` element with the `body` rule above. Under it, type `<h1>Club news</h1>` and `<p>Read <a href=\"#\">the rules</a> first.</p>`.",
         "The Preview should show the heading and the paragraph in navy, in a serif font (letters with small feet). One gray border runs around the whole page, not around each element.",
@@ -654,7 +651,7 @@ ICA.addUnit({
       {code:'<style>\n#main {\n  color: navy;\n}\n\np {\n  color: dimgray;\n}\n</style>\n<div id="main">\n  <p>Opening hours</p>\n</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
       "The paragraph is dim gray. The `p` rule targets it directly. `#main`’s navy only reaches it by inheritance.",
       "Specificity, from Lesson 4, only compares rules that match the **same** element. The `#main` rule matches the `div`, not the paragraph. So its 1-0-0 doesn’t enter the contest for the paragraph at all.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above. (`div` is a plain box with no meaning of its own.)",
         "**Opening hours** should be dim gray, not navy.",
@@ -664,7 +661,7 @@ ICA.addUnit({
     {h:"Links, and inheriting on purpose", body:[
       "That’s why links stay blue when you change the body’s color. The browser’s own stylesheet has a rule aimed straight at `a` elements, and it beats inheritance. To make links follow their surroundings, ask for inheritance on purpose:",
       {code:"a {\n  color: inherit;\n}", lang:"css", cap:"`inherit` works with any property. It means “use my parent’s value”."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Go back to the page from Your turn 1, or type it again.",
         "Add the `a` rule above inside the `<style>` element. **the rules** should turn navy, like the text around it, and keep its underline.",
@@ -744,13 +741,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"The first task works on a phone. The second needs a computer.", tasks:[
-     {t:"Make the links follow the text (works on a phone, about 8 minutes)", how:[
+     {t:"Make the links follow the text", how:[
        "In your scratch page, write a short page with a heading, a paragraph and two links inside the paragraph.",
        "Set `color` and `font-family` on `body`, and check that the heading and paragraph follow them.",
        "Make the links follow the text color with `inherit`, and keep their underline.",
        "Then give one link a class and a color of its own, and check that it wins."
      ], write:"Paste your CSS. Which values were inherited, and which came from a direct rule?"},
-     {t:"Inspect a real page with developer tools (needs a computer, about 10 minutes)", how:{
+     {t:"Inspect a real page with developer tools (needs a computer)", how:{
        win:["On Windows 10 or 11, open any website in Chrome, Edge or Firefox. Right-click a heading and choose **Inspect** (or press [[kbd:F12]]).","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Check a declaration’s checkbox off, then on again, and watch the page.","Click a color value, type a new one such as `crimson`, and press [[kbd:Enter]].","Open the **Computed** tab, type `color` in its filter box and expand the result to see which rule set it. Reload the page to undo your changes."],
        mac:["Chrome, Edge or Firefox: right-click a heading and choose **Inspect** (or press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]]). Safari: first choose **Safari → Settings → Advanced** and turn on **Show features for web developers**, then right-click and choose **Inspect Element**.","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Check a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab and find `color`. Reload the page to undo your changes."],
        chromeos:["Open any website in Chrome. Right-click (two-finger tap) a heading and choose **Inspect**, or press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]].","In the **Styles** pane, find a declaration with a line through it. Which rule beat it?","Check a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab, filter for `color` and expand it. Reload the page to undo."],
@@ -774,7 +771,6 @@ ICA.addUnit({
    learn:[
     {h:"Four ways to write a color", body:[
       {lead:"CSS has several notations for color. They’re different ways of writing the same thing, like “twelve”, “12” and “XII”."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. The practice includes three **Your turn** tasks, the Try questions, the check questions and an Apply task with a contrast checker. Everything **works on a phone**.",
       "You have used `color` for text and `background-color` for the space behind it. Both take any color notation. Here is one purple, called `rebeccapurple`, written four ways:",
       {table:[
         ["Notation","Example","How it works"],
@@ -785,7 +781,7 @@ ICA.addUnit({
       ]},
       "Named colors are easy to read, but there are only about 140 of them. The other three notations can describe millions of colors. A short rule may be written on one line, as in the next sample: `.a { color: rebeccapurple; }`.",
       {code:'<style>\n.a { color: rebeccapurple; }\n.b { color: #663399; }\n.c { color: rgb(102 51 153); }\n.d { color: hsl(270 50% 40%); }\n</style>\n<p class="a">Named</p>\n<p class="b">Hex</p>\n<p class="c">rgb</p>\n<p class="d">hsl</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the code above. The `%` sign is on your phone’s symbol keyboard.",
         "All four words should be the **same** purple. If one stays dark gray, look at its rule for a typo: a missing `#`, a missing `)`, or a comma where a space should be.",
@@ -813,7 +809,7 @@ ICA.addUnit({
         "**Lightness**: 0% is black, 100% white, 50% the pure color."
       ]},
       "That makes HSL handy for a set of related colors: keep the hue and saturation, and change only the lightness. `hsl(270 50% 40%)` is the purple. `hsl(270 50% 90%)` is a pale lilac background to go with it. `hsl(270 50% 25%)` is a deep shade.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, tap **Start again**. Write three paragraphs with the classes `pale`, `mid` and `deep`.",
         "Write three rules that give them the background colors `hsl(270 50% 90%)`, `hsl(270 50% 40%)` and `hsl(270 50% 25%)`.",
@@ -829,7 +825,7 @@ ICA.addUnit({
         "The name starts with two hyphens: `--brand`. You choose the rest of the name.",
         "`var(--brand)` reads the value wherever you need it."
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again**. Type a `<style>` element with the three rules above, then `<h1>Garden Club</h1>` and `<p class=\"note\">New members welcome.</p>`.",
         "The heading should be purple, and the note white text on a purple band.",
@@ -900,8 +896,8 @@ ICA.addUnit({
       {t:"Ratio 21:1, black text on white", b:0, why:"The highest possible contrast."}
     ]}
    ],
-   apply:{intro:"Choose colors for a small page, such as a sports club or a café, and check them properly. Everything works on a phone, in your scratch page and a contrast checker website.", tasks:[
-     {t:"Pick a palette that passes contrast (works on a phone, about 15 minutes)", how:["Choose a text color, a background color and an accent color for headings.","Check each text/background pair in a contrast checker, such as the WebAIM Contrast Checker website. It works on phones: type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","In your scratch page, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
+   apply:{intro:"Choose colors for a small page, such as a sports club or a café, and check them properly.", tasks:[
+     {t:"Pick a palette that passes contrast", how:["Choose a text color, a background color and an accent color for headings.","Check each text/background pair in a contrast checker, such as the WebAIM Contrast Checker website. It works on phones: type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","In your scratch page, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
    ], proof:"A small page whose colors are stored as custom properties and pass the contrast minimums, with the ratios noted."},
    read:[
      {book:"mdn", where:"CSS styling basics → “CSS values and units” (the color section)"}
@@ -919,7 +915,6 @@ ICA.addUnit({
    learn:[
     {h:"Fonts and font stacks", body:[
       {lead:"You can ask for a font, but the reader’s device decides what it actually has."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. The practice includes three **Your turn** tasks, a Lab challenge, the Try questions, the check questions and a small Apply task. Everything **works on a phone**.",
       "`font-family` takes a list of fonts, called a [[font-stack|font stack]]. The browser uses the first one it has, so the list goes from the font you’d like best to a safe fallback:",
       {code:'body {\n  font-family: "Atkinson Hyperlegible",\n    Verdana, sans-serif;\n}', lang:"css", cap:"If the device has neither of the first two fonts, the browser uses its own sans-serif font."},
       "Always end with a [[generic-font-family|generic family]]. This is a keyword that means “whatever font of this kind you have”:",
@@ -932,7 +927,7 @@ ICA.addUnit({
       ]},
       "Write generic names **without** quotes: `\"sans-serif\"` in quotes would mean a font literally named sans-serif. Quote real font names that contain spaces, such as `\"Times New Roman\"`.",
       "A few fonts are installed on nearly every Windows and Mac computer: Arial, Verdana, Georgia, Times New Roman, Courier New. Phones have different sets, which is exactly why the generic fallback matters.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again**. Type a `<style>` element with `body { font-family: Georgia, serif; }`, then an `h1` and a `p` of your choice.",
         "Both should change to a font with small feet. On an iPhone it is Georgia. Many Android phones don’t have Georgia, so they use their own serif font instead.",
@@ -956,7 +951,7 @@ ICA.addUnit({
       "`rem` means “root em”. With the usual 16 px default, `1rem` is 16 px, `1.5rem` is 1.5 × 16 = 24 px and `0.875rem` is 0.875 × 16 = 14 px.",
       "Why prefer `rem` for text? Browsers let people choose a larger default text size in their settings, and many people do. A heading set to `1.25rem` grows with that choice. A heading set to `20px` ignores it. (Page zoom enlarges both.)",
       {code:'<style>\n.a {\n  font-size: 20px;\n}\n\n.b {\n  font-size: 1.25rem;\n}\n</style>\n<p class="a">Twenty pixels</p>\n<p class="b">One and a quarter rem</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above. The two lines should look the same size: 1.25 × 16 = 20 px.",
         "Phones handle text-size settings in different ways, so pretend to be a reader who chose bigger text. Add one more rule at the top of the `<style>` element: `html { font-size: 125%; }`. This makes the root size 125% of 16 px, which is 20 px.",
@@ -969,7 +964,7 @@ ICA.addUnit({
       {code:"li {\n  font-size: 0.8em;\n}", lang:"css", cap:"In a list inside a list, the outer items are 0.8 × 16 = 12.8 px. The inner items are 0.8 × 12.8 = 10.24 px. With `0.8rem`, both levels would be 12.8 px."},
       {fig:'<svg viewBox="0 0 340 280"><text x="87" y="20" text-anchor="middle">em compounds</text><text x="253" y="20" text-anchor="middle">rem stays put</text><rect class="d-panel" x="10" y="32" width="155" height="198" rx="8" stroke-width="1.5"/><text x="20" y="54">body: 16px</text><rect class="d-lup" x="20" y="66" width="135" height="154" rx="8" stroke-width="2"/><text x="30" y="88">li 0.8em</text><text class="s" x="30" y="104">= 0.8 × 16 = 12.8px</text><rect class="d-rose" x="30" y="120" width="115" height="90" rx="8" stroke-width="2"/><text x="40" y="142">li 0.8em</text><text class="s" x="40" y="160">= 0.8 × 12.8</text><text class="s" x="40" y="176">= 10.24px</text><rect class="d-panel" x="175" y="32" width="155" height="198" rx="8" stroke-width="1.5"/><text x="185" y="54">body: 16px</text><rect class="d-sage" x="185" y="66" width="135" height="154" rx="8" stroke-width="2"/><text x="195" y="88">li 0.8rem</text><text class="s" x="195" y="104">= 0.8 × 16 = 12.8px</text><rect class="d-sage" x="195" y="120" width="115" height="90" rx="8" stroke-width="2"/><text x="205" y="142">li 0.8rem</text><text class="s" x="205" y="160">= 0.8 × 16</text><text class="s" x="205" y="176">= 12.8px</text><text class="s" x="10" y="254">em: a share of the parent’s font size</text><text class="s" x="10" y="272">rem: a share of the root (html) font size</text></svg>', alt:"Two columns comparing nested list items. Left, em compounds: body text is 16 px; a list item at 0.8em is 12.8 px; a list item nested inside it at 0.8em is 0.8 times 12.8, which is 10.24 px. Right, rem stays put: the same nesting with 0.8rem gives 12.8 px at both levels, because rem always refers to the root font size.", cap:"Nested list items with `0.8em` shrink at every level; with `0.8rem` they stay the same size."},
       "For properties other than `font-size`, such as space around a button’s text, `em` means the element’s **own** font size. A button with `font-size: 24px` and space of `1em` gets 24 px of space, so bigger text gets more room.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again**. Type a `<style>` element with the `li` rule above.",
         "Under it, write a list inside a list: `<ul>`, then `<li>Fruit`, then a second `<ul>` with `<li>Apples</li>` and `<li>Pears</li>`, then `</ul></li>`, then `</ul>`.",
@@ -983,13 +978,13 @@ ICA.addUnit({
       "**Line length** is how many characters fit on one line. On a wide monitor, a paragraph can stretch to 150 characters or more, and the eye loses its place jumping back to the start of the next line. WCAG 1.4.8 suggests lines no wider than 80 characters. A `max-width` sets the largest width a box may have. Measured in `ch` (the width of the digit 0 in the current font), it keeps lines readable on big screens, and on a phone the text just uses the narrower width:",
       {code:"body {\n  font-family: Verdana, sans-serif;\n  line-height: 1.5;\n}\n\nmain {\n  max-width: 60ch;\n}\n\nh1 {\n  font-size: 2rem;\n  line-height: 1.2;\n}", lang:"css", weblab:"wl-font", cap:"A calm starting point for a club or café page. Most letters are narrower than a 0, so a `60ch` column holds a few more than 60 characters per line."},
       {tip:"The Web Lab’s preview starts with a few tidy defaults of its own, including a line height of 1.45 and a system font. So in the Lab, line height looks less cramped than on a bare page."},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Open the challenge **Fonts and sizes** (link below). Its CSS box already has an empty `body` rule and an empty `h1` rule.",
         "Inside `body`, write `font-family: Georgia, serif;`. Inside `h1`, write `font-size: 2.5rem;`.",
         "The whole page should change to a serif font, and Café Lumen should grow to 2.5 × 16 = 40 px. Press **Check**: you should see two green ticks."
       ]},
-      {lab:"wl-font", t:"Challenge: Fonts and sizes (works on a phone)"}
+      {lab:"wl-font", t:"Challenge: Fonts and sizes"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1025,9 +1020,9 @@ ICA.addUnit({
       {t:"Set `line-height: 3`", why:"More space between lines helps a little, but triple spacing looks broken and the lines are still far too long."}
     ]}
    ],
-   apply:{intro:"Set up readable type for a small page. Everything works on a phone, in your scratch page. A computer adds one optional step.", tasks:[
-     {t:"Set comfortable type (works on a phone, about 10 minutes)", how:["In your scratch page, write a heading and three paragraphs of text inside a `<main>` element.","Give `body` a font stack ending in a generic family and `line-height: 1.5`.","Give `main` a `max-width` in `ch`, and size the heading in `rem`.","Turn your phone sideways: the lines should stop growing once they reach your `max-width`."], write:"Paste your CSS. How many characters fit on one line when your phone is sideways?"},
-     {t:"See rem follow the browser setting (needs a computer, optional, about 5 minutes)", how:{
+   apply:{intro:"Set up readable type for a small page. A computer adds one optional step.", tasks:[
+     {t:"Set comfortable type", how:["In your scratch page, write a heading and three paragraphs of text inside a `<main>` element.","Give `body` a font stack ending in a generic family and `line-height: 1.5`.","Give `main` a `max-width` in `ch`, and size the heading in `rem`.","Turn your phone sideways: the lines should stop growing once they reach your `max-width`."], write:"Paste your CSS. How many characters fit on one line when your phone is sideways?"},
+     {t:"See rem follow the browser setting (needs a computer, optional)", how:{
        win:["On Windows 10 or 11, put the two lines from Your turn 2 in your scratch page (without the `html` rule).","Open Chrome’s **Settings → Appearance → Font size** and choose **Very large**. In Edge, use **Settings → Appearance → Fonts**. In Firefox, use **Settings**, then the **Fonts** section, under **General** or, in newer versions, **Accessibility**. Look at the Web Lab page again. The rem line grows; the px line doesn’t.","Set the font size back to **Medium** (the recommended default)."],
        mac:["Put the two lines from Your turn 2 in your scratch page (without the `html` rule).","In Chrome choose **Settings → Appearance → Font size → Very large** (Firefox: **Settings**, then the **Fonts** section, under **General** or, in newer versions, **Accessibility**). Look at the page again: only the rem line grows.","Set it back to **Medium** afterwards."],
        chromeos:["Put the two lines from Your turn 2 in your scratch page (without the `html` rule).","In Chrome choose **Settings → Appearance → Font size → Very large**. Look at the page again: only the rem line grows.","Set it back to **Medium** afterwards."],
@@ -1051,7 +1046,7 @@ ICA.addUnit({
    learn:[
     {h:"Every element is a box", body:[
       {lead:"To the browser, every element on the page is a rectangle. Even a single word in a link has a box around it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice includes three **Your turn** tasks, a Lab challenge, the Try questions, the check questions and a small Apply task. They all **work on a phone**. One Apply task **needs a computer** and is optional.",
+      "One Apply task **needs a computer** and is optional.",
       "The [[box-model|box model]] describes four layers, from the inside out. Think of a framed picture on a wall:",
       {list:[
         "**Content**: the picture itself. The text or image, sized by `width` and `height` (or by what’s inside it).",
@@ -1075,21 +1070,21 @@ ICA.addUnit({
       "A border needs a **style**, or there is nothing to see. The `border` shorthand takes a width, a style and a color, in any order:",
       {code:".card {\n  width: 200px;\n  padding: 20px;\n  border: 5px solid teal;\n  margin: 16px;\n}", lang:"css", cap:"Content 200 px wide, 20 px of padding inside a 5 px teal frame, and 16 px of space around the outside."},
       "Common styles are `solid`, `dashed`, `dotted` and `double`. The default style is `none`, so `border: 5px teal` (no style) draws nothing at all. `border-radius: 8px` rounds the corners; it works even without a border, on the background.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open the challenge **The box model** (link below). Its HTML is a `<div class=\"card\">` with a heading and a paragraph. The CSS box has an empty `.card` rule.",
         "Inside the rule, write three declarations: `padding: 16px;`, `border: 2px solid #c9a66b;` and `margin: 24px;`.",
         "In the Preview, the card should get a thin tan frame, with space between the frame and the text, and more space outside it. Press **Check**: three green ticks.",
         "Then try `padding: 16px 40px;`. The text should move further from the left and right edges only."
       ]},
-      {lab:"wl-box", t:"Challenge: The box model (works on a phone)"}
+      {lab:"wl-box", t:"Challenge: The box model"}
     ]},
     {h:"How wide is the box?", body:[
       "Here is the surprise from the warm-up. By default, `width` and `height` set the size of the **content** only. Padding and border are added on the outside:",
       {ex:"Visible width = width + padding (left + right)\n               + border (left + right)\n\n.card: 200 + 20 + 20 + 5 + 5 = 250 px\n\nMargin is outside the visible box: it adds\nspace around it, but isn’t part of its width.", label:"Worked example: the default (content-box)", mono:true},
       "You can see this on your phone. Use a **ruler**: a thin bar that is exactly 250 px wide, placed above the card, so you can compare.",
       {code:'<style>\n.ruler {\n  width: 250px;\n  height: 10px;\n  background-color: crimson;\n}\n\n.card {\n  width: 200px;\n  padding: 20px;\n  border: 5px solid teal;\n}\n</style>\n<div class="ruler"></div>\n<div class="card">Seed swap on Saturday</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the code above.",
         "Compare the red bar with the teal frame. They should end at exactly the same point on the right: the card is 250 px wide on screen, although its `width` says 200px.",
@@ -1102,7 +1097,7 @@ ICA.addUnit({
       {code:"*,\n*::before,\n*::after {\n  box-sizing: border-box;\n}", lang:"css", cap:"With `border-box`, `width` includes the padding and the border. The `.card` above becomes exactly 200 px wide, and its content shrinks to 150 px to make room."},
       "Read the selector piece by piece. `*` is the universal selector from Lesson 2: every element. `::before` and `::after` are **pseudo-elements**: extra pieces that CSS can add to an element, before or after its content. Including them in this rule is a habit, so that those pieces follow the same model if you ever use them. You don’t need them yet.",
       {fig:'<svg viewBox="0 0 340 236"><text x="10" y="20">content-box (the default)</text><text class="s" x="10" y="38">width: 200px → 250 px on screen</text><rect class="d-inkf" x="20" y="48" width="6" height="40"/><rect class="d-lup" x="26" y="48" width="24" height="40" stroke-width="1"/><rect class="d-sage" x="50" y="48" width="240" height="40" stroke-width="1.5"/><rect class="d-lup" x="290" y="48" width="24" height="40" stroke-width="1"/><rect class="d-inkf" x="314" y="48" width="6" height="40"/><text x="170" y="73" text-anchor="middle">content 200</text><text class="s" x="38" y="104" text-anchor="middle">20</text><text class="s" x="302" y="104" text-anchor="middle">20</text><text x="10" y="138">border-box</text><text class="s" x="10" y="156">width: 200px → 200 px on screen</text><rect class="d-inkf" x="20" y="166" width="6" height="40"/><rect class="d-lup" x="26" y="166" width="24" height="40" stroke-width="1"/><rect class="d-sage" x="50" y="166" width="180" height="40" stroke-width="1.5"/><rect class="d-lup" x="230" y="166" width="24" height="40" stroke-width="1"/><rect class="d-inkf" x="254" y="166" width="6" height="40"/><text x="140" y="191" text-anchor="middle">content 150</text><text class="s" x="38" y="222" text-anchor="middle">20</text><text class="s" x="242" y="222" text-anchor="middle">20</text></svg>', alt:"Two bars drawn to scale. Top, content-box, the default: 5 px border, 20 px padding, 200 px content, 20 px padding, 5 px border, so width 200px shows as 250 px on screen. Bottom, border-box: the same border and padding, but the content shrinks to 150 px so the whole box is exactly 200 px.", cap:"Same CSS, two box-sizing models: `width: 200px; padding: 20px; border: 5px solid`. Dark ends are the border."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In the page from Your turn 2, add the reset rule above at the top of the `<style>` element.",
         "The teal frame should shrink: it now ends 50 px before the end of the red bar, because the whole card is 200 px wide.",
@@ -1152,9 +1147,9 @@ ICA.addUnit({
     ]},
     {id:"t2u3-l4-x9", type:"explain", q:"A box has `width: 300px; padding: 16px; border: 2px solid`. Explain how wide it appears by default, and what `box-sizing: border-box` changes.", after:3, hint:"By default, which layer does `width` set?", model:"By default (`box-sizing: content-box`), `width` sets only the content. Padding and border are added outside it, so the visible width is 300 + 16 + 16 + 2 + 2 = 336 px. Margin isn’t part of that width; it is space outside the border. With `box-sizing: border-box`, `width` includes the padding and the border, so the box is exactly 300 px wide and the content shrinks to 264 px to make room. That makes sizes much easier to plan, which is why many developers set it for every element.", points:["Says by default `width` sets the content only", "Adds padding and border on both sides to get 336 px", "Says with border-box the whole box is 300 px", "Says the content shrinks (to 264 px) to make room"]}
    ],
-   apply:{intro:"Build and measure boxes until the sums feel natural. The first task works on a phone; the second needs a computer and is optional.", tasks:[
-     {t:"Predict a card’s size (works on a phone, about 10 minutes)", how:["In your scratch page, keep the red ruler from Your turn 2, but set its width to the size you predict.","Give `.card` your own width, padding and border. Before you look, work out how wide it will be on screen, and set the ruler to that number.","Look: do the ruler and the frame end at the same point? Then add `box-sizing: border-box` to the card, predict again, and change the ruler."], write:"Your two predictions and what you saw."},
-     {t:"See the box model in developer tools (needs a computer, optional, about 5 minutes)", how:{
+   apply:{intro:"Build and measure boxes until the sums feel natural. The second task needs a computer and is optional.", tasks:[
+     {t:"Predict a card’s size", how:["In your scratch page, keep the red ruler from Your turn 2, but set its width to the size you predict.","Give `.card` your own width, padding and border. Before you look, work out how wide it will be on screen, and set the ruler to that number.","Look: do the ruler and the frame end at the same point? Then add `box-sizing: border-box` to the card, predict again, and change the ruler."], write:"Your two predictions and what you saw."},
+     {t:"See the box model in developer tools (needs a computer, optional)", how:{
        win:["On Windows 10 or 11, open any page, right-click a paragraph and choose **Inspect**.","In Chrome or Edge, open the **Computed** tab: a diagram at the top shows the element’s margin, border, padding and content sizes. Firefox shows the same diagram in its **Layout** tab.","Hover over elements in the HTML panel: the page highlights content, padding and margin in different colors."],
        mac:["On any page, right-click a paragraph and choose **Inspect** (Safari: **Inspect Element**).","Chrome and Edge show a box-model diagram in the **Computed** tab; Firefox in its **Layout** tab; Safari in its **Computed** or **Layout** section.","Hover over elements in the HTML panel and watch the colored highlights for padding and margin."],
        chromeos:["On any page, right-click (two-finger tap) a paragraph and choose **Inspect**.","Open the **Computed** tab and look at the box-model diagram at the top.","Hover over elements in the HTML panel and watch the colored highlights for padding and margin."],
@@ -1177,7 +1172,6 @@ ICA.addUnit({
    learn:[
     {h:"Block boxes and inline boxes", body:[
       {lead:"Boxes don’t all behave the same way. The `display` property decides, and every HTML element comes with a default."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice includes four **Your turn** tasks with a Lab challenge, the Try questions, the check questions and a small Apply task. Everything **works on a phone**.",
       {table:[
         ["","Block","Inline"],
         ["Examples","`p`, `h1`–`h6`, `div`, `section`, `ul`, `li`","`a`, `span`, `strong`, `em`, `code`"],
@@ -1189,7 +1183,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 214"><text x="10" y="20">block: own line, full width</text><rect class="d-sage" x="10" y="30" width="320" height="30" rx="4" stroke-width="2"/><text x="20" y="50">p</text><rect class="d-sage" x="10" y="66" width="320" height="30" rx="4" stroke-width="2"/><text x="20" y="86">h2</text><text x="10" y="126">inline: inside a line of text</text><rect class="d-panel" x="10" y="136" width="320" height="36" rx="4" stroke-width="1.5"/><text x="18" y="159">Read</text><rect class="d-rose" x="56" y="143" width="72" height="24" rx="4" stroke-width="2"/><text x="92" y="159" text-anchor="middle">a link</text><text x="136" y="159">and</text><rect class="d-lup" x="168" y="143" width="52" height="24" rx="4" stroke-width="2"/><text x="194" y="159" text-anchor="middle">em</text><text x="228" y="159">text.</text><text class="s" x="10" y="196">Inline boxes are only as wide as their</text><text class="s" x="10" y="210">content; width and height don’t apply.</text></svg>', alt:"Top: two block boxes, p and h2, each on its own line and as wide as the container. Bottom: one line of text in a paragraph, containing two small inline boxes, a link and an em, each only as wide as its words. A note says inline boxes are only as wide as their content, and width and height don’t apply to them.", cap:"Block boxes stack and fill the width. Inline boxes stay inside a line of text."},
       "That is why a heading’s background color reaches across the page, as you saw in Lesson 1: a heading is a block box, so it fills its container.",
       {code:'<style>\n.tag {\n  width: 120px;\n  background-color: lightyellow;\n}\n</style>\n<p>Today: <span class="tag">Sale</span> on tomatoes.</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the code above.",
         "**Sale** should have a small yellow box only as wide as the word. The `width` is ignored, because a `span` is inline.",
@@ -1201,7 +1195,7 @@ ICA.addUnit({
       {code:".menu a {\n  display: inline-block;\n  padding: 8px 12px;\n}", lang:"css", cap:"The links stay side by side, and their padding now pushes neighboring lines away instead of overlapping them."},
       "Setting `display: none` removes an element from the page completely, as if it weren’t there. The space it used closes up. Screen readers skip it too.",
       {tip:"`display` changes only how an element is drawn, not what it means. A link styled as a block is still a link to screen readers and keyboards. Choose HTML elements for their meaning (Unit 2), then use CSS for the look."},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In the same scratch page, add a second paragraph under the first one: `<p class=\"old\">Last week’s offer has ended.</p>`.",
         "Add a rule `.old { display: none; }`. The second paragraph should disappear, and nothing is left where it was.",
@@ -1229,14 +1223,14 @@ ICA.addUnit({
         ["A block, horizontally","A `max-width` (or `width`) plus `margin: 0 auto`"],
         ["Anything, in both directions","Flexbox or grid on the parent (Lessons 10 and 11)"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open the challenge **Center a box** (link below). The `.box` rule already has a background and padding.",
         "Add `width: 300px;` and `margin: 0 auto;`. Upright on a phone, the box nearly fills the preview, so the centering is hard to see. Turn your phone sideways: the box should be in the middle.",
         "Press **Check**: two green ticks. Then try `text-align: center;` instead of the margin. The words move to the middle, but the box stays on the left, and the centering tick fails. Put the margin back."
       ]},
-      {lab:"wl-center", t:"Challenge: Center a box (works on a phone)"},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {lab:"wl-center", t:"Challenge: Center a box"},
+      {h:"Your turn 4"},
       {ol:[
         "In your scratch page, tap **Start again**. Type a `<style>` element with the `.page` rule above, plus `background-color: lightyellow;` so you can see the column.",
         "Under it, type `<main class=\"page\">`, two paragraphs of your own, and `</main>`.",
@@ -1289,7 +1283,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use display and centering on a page of your own. Works on a phone.", tasks:[
-     {t:"A centered page with tags (works on a phone, about 10 minutes)", how:[
+     {t:"A centered page with tags", how:[
        "In your scratch page, wrap a heading and two paragraphs in `<main class=\"page\">`, and center it with a `max-width` in `rem` and `margin: 0 auto`.",
        "In the first paragraph, mark two words with `<span class=\"tag\">`. Make the tags `inline-block` with a background color, padding and a fixed width.",
        "Turn your phone sideways and back. The column should stay centered, the tags should stay inside their line, and nothing should scroll sideways."
@@ -1312,7 +1306,6 @@ ICA.addUnit({
    learn:[
     {h:"From stacked boxes to layouts", body:[
       {lead:"Left alone, block boxes stack down the page and inline boxes flow along lines of text. That’s called normal flow."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice includes four **Your turn** tasks with a Lab challenge, the Try questions, the check questions and a small Apply task. Everything **works on a phone**.",
       "Normal flow is a good default, because it’s readable on any screen. But real pages also need things side by side. Think of a row of links, a header with a logo on the left and a menu on the right, or a gallery of photos in columns.",
       "Modern CSS has two layout systems built for this, and every current browser supports both:",
       {list:[
@@ -1328,14 +1321,14 @@ ICA.addUnit({
       "`display: flex` makes `.links` a **flex container** and each child a **flex item**. Items line up along the **main axis**, which is a row by default. The other direction, across the row, is the **cross axis**.",
       "`gap` sets the space **between** items. That is cleaner than putting margins on each item: there’s no extra space before the first item or after the last.",
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t2u3ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="40" y="30" width="290" height="116" rx="6" stroke-width="2"/><text class="s" x="48" y="24">.links { display: flex; }</text><rect class="d-lup" x="47" y="58" width="76" height="76" rx="6" stroke-width="2"/><text x="85" y="101" text-anchor="middle">item 1</text><rect class="d-lup" x="147" y="58" width="76" height="76" rx="6" stroke-width="2"/><text x="185" y="101" text-anchor="middle">item 2</text><rect class="d-lup" x="247" y="58" width="76" height="76" rx="6" stroke-width="2"/><text x="285" y="101" text-anchor="middle">item 3</text><path class="d-rose" d="M123,46 L147,46 M123,40 L123,52 M147,40 L147,52" stroke-width="2"/><text class="s" x="155" y="50">gap</text><path class="d-ink" d="M40,166 L328,166" stroke-width="2" marker-end="url(#t2u3ar2)"/><path class="d-ink" d="M20,30 L20,144" stroke-width="2" marker-end="url(#t2u3ar2)"/><text x="10" y="194">→ main axis (the row):</text><text class="s" x="26" y="210">justify-content spreads items along it</text><text x="10" y="232">↓ cross axis: align-items</text><text class="s" x="26" y="248">lines items up across the row</text></svg>', alt:"A flex container drawn as a wide panel holding three equal items side by side, with a small bracket marking the gap between items 1 and 2. A horizontal arrow under the container is the main axis, controlled by justify-content. A vertical arrow beside it is the cross axis, controlled by align-items.", cap:"A flex container and its two axes. `justify-content` works along the row; `align-items` works across it."},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open the challenge **A row with flexbox** (link below). Its CSS already makes each link a block, so they stack.",
         "Under the existing rule, add a new rule for `.links` with `display: flex;` and `gap: 16px;`.",
         "The three links should line up in a row, 16 px apart. Press **Check**: three green ticks.",
         "Try putting `display: flex;` in the `.links a` rule instead, and remove it from `.links`. The links stack again: flexbox goes on the parent. Put it back."
       ]},
-      {lab:"wl-flex-row", t:"Challenge: A row with flexbox (works on a phone)"}
+      {lab:"wl-flex-row", t:"Challenge: A row with flexbox"}
     ]},
     {h:"Placing items along the row: justify-content", body:[
       "When the row has spare space, `justify-content` on the container decides where the items go:",
@@ -1348,7 +1341,7 @@ ICA.addUnit({
         ["`space-evenly`","Equal space before, between and after every item"]
       ]},
       {code:'<style>\n.links {\n  display: flex;\n  gap: 1rem;\n  justify-content: space-between;\n}\n</style>\n<nav class="links">\n  <a href="#">Menu</a>\n  <a href="#">Hours</a>\n  <a href="#">Find us</a>\n</nav>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the code above.",
         "With `space-between`, **Menu** should touch the left edge, **Find us** the right edge, and **Hours** sit halfway between.",
@@ -1360,7 +1353,7 @@ ICA.addUnit({
       "`align-items` works across the row. Its default, `stretch`, makes every item as tall as the row. Other values are `center`, `flex-start` and `flex-end`.",
       "A common pattern is a header with a site name on the left and the opening hours on the right, their middles lined up:",
       {code:'<style>\n.header {\n  display: flex;\n  justify-content: space-between;\n  background-color: honeydew;\n}\n\n.header p {\n  background-color: white;\n}\n</style>\n<div class="header">\n  <h1>Sunrise Café</h1>\n  <p>Open 7 to 3</p>\n</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above. The white background shows the edges of the paragraph’s box.",
         "The white box should be much taller than the words **Open 7 to 3**, with the words at its top. That is `stretch`, the default.",
@@ -1371,7 +1364,7 @@ ICA.addUnit({
     {h:"Wrapping, sharing and stacking", body:[
       "When there isn’t enough room, flex items squeeze onto one line by default. If they can’t squeeze enough, they stick out and the page scrolls sideways. For a set of tags or buttons, let them wrap onto new lines instead:",
       {code:'<style>\n.tags {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.5rem;\n}\n\n.tags span {\n  background-color: lavender;\n  padding: 4px 8px;\n}\n</style>\n<div class="tags">\n  <span>tomatoes</span>\n  <span>beans</span>\n  <span>pumpkins</span>\n  <span>herbs</span>\n  <span>strawberries</span>\n  <span>sunflowers</span>\n</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above, but leave out the line `flex-wrap: wrap;` at first.",
         "With your phone upright, the six tags should try to fit on one line, and the preview should scroll sideways.",
@@ -1425,7 +1418,7 @@ ICA.addUnit({
     ], hint2:"Count the gaps between four items, subtract them, then share what’s left equally."}
    ],
    apply:{intro:"Build a page header with flexbox. Works on a phone.", tasks:[
-     {t:"A header with a menu (works on a phone, about 12 minutes)", how:[
+     {t:"A header with a menu", how:[
        "In your scratch page, make a `<header class=\"top\">` with a site name in a `<p>` and a `<nav>` holding four links.",
        "Make `.top` a flex row with `justify-content: space-between` and `align-items: center`.",
        "Make the `nav` a flex row too, with a `gap`, and add `flex-wrap: wrap` so the links can wrap on a narrow screen.",
@@ -1448,7 +1441,6 @@ ICA.addUnit({
    learn:[
     {h:"A grid of columns", body:[
       {lead:"Grid is for layouts where columns matter. You describe the columns on the container, and the children fill the cells in order."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice includes three **Your turn** tasks with a Lab challenge, the Try questions, the check questions and a small Apply task. Everything **works on a phone**.",
       {code:'<div class="gallery">\n  <div>Seeds</div>\n  <div>Tools</div>\n  <div>Soil</div>\n  <div>Pots</div>\n</div>', lang:"html", label:"HTML"},
       {code:".gallery {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}", lang:"css", weblab:"wl-grid", cap:"Three equal columns, 1rem apart. Seeds, Tools and Soil fill the first row. Pots starts the second row."},
       "Read it line by line:",
@@ -1459,20 +1451,20 @@ ICA.addUnit({
         "**`gap`** works just as in flexbox: space between rows and columns, never around the outside."
       ]},
       "The children fill the cells from left to right, then start a new row when one is full. You don’t need to say which item goes where.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open the challenge **A three-column grid** (link below). Its HTML has six `div`s inside `<div class=\"cards\">`.",
         "Under the existing rule, add a `.cards` rule with `display: grid;`, `grid-template-columns: repeat(3, 1fr);` and `gap: 12px;`.",
         "The six cards should form two rows of three equal columns. Press **Check**: three green ticks.",
         "Change `3` to `2`. You should see three rows of two. Change it back."
       ]},
-      {lab:"wl-grid", t:"Challenge: A three-column grid (works on a phone)"}
+      {lab:"wl-grid", t:"Challenge: A three-column grid"}
     ]},
     {h:"Sharing out the space: fr", body:[
       "Columns don’t have to be equal. `1fr 2fr` makes two columns, and the second gets twice the share of the first. To work out the widths, take the gaps out first, then share the rest:",
       {ex:"Container: 940 px wide\ngrid-template-columns: 1fr 2fr;\ngap: 40px;\n\nFree space: 940 − 40 = 900 px\n3 shares (1 + 2): 900 ÷ 3 = 300 px each\nColumns: 300 px and 600 px", label:"Worked example: sharing out fr", mono:true},
       {fig:'<svg viewBox="0 0 340 170"><text x="10" y="20">940 px wide, gap 40 px</text><rect class="d-sage" x="10" y="32" width="102" height="64" rx="6" stroke-width="2"/><text x="61" y="60" text-anchor="middle">1fr</text><text class="s" x="61" y="80" text-anchor="middle">300 px</text><path class="d-rose" d="M112,64 L126,64 M112,56 L112,72 M126,56 L126,72" stroke-width="2"/><rect class="d-lup" x="126" y="32" width="204" height="64" rx="6" stroke-width="2"/><text x="228" y="60" text-anchor="middle">2fr</text><text class="s" x="228" y="80" text-anchor="middle">600 px</text><text class="s" x="10" y="124">Take out the gap: 940 − 40 = 900.</text><text class="s" x="10" y="142">Share by fractions: 900 ÷ 3 = 300 per fr.</text><text class="s" x="10" y="160">The gap itself is never part of a column.</text></svg>', alt:"A grid 940 px wide with a 40 px gap. The first column, 1fr, is 300 px; a small bracket marks the gap; the second column, 2fr, is 600 px. Notes: take out the gap, 940 minus 40 is 900; share by fractions, 900 divided by 3 is 300 per fr; the gap is never part of a column.", cap:"`1fr 2fr` with a gap: the gap comes out first, then the fractions share the rest."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again**. Write a `<style>` element with a `.two` rule: `display: grid;`, `grid-template-columns: 1fr 2fr;` and `gap: 1rem;`. Add `.two div { background-color: lightyellow; }` so you can see the columns.",
         "Under it, write `<div class=\"two\">` with two `div`s inside, **Small** and **Big**, then `</div>`.",
@@ -1490,7 +1482,7 @@ ICA.addUnit({
         "So the browser asks: how many 12rem columns, plus gaps, fit? Then it stretches them with `1fr` to fill the row exactly."
       ]},
       {code:'<style>\n.cards {\n  display: grid;\n  grid-template-columns: repeat(\n    auto-fit, minmax(12rem, 1fr)\n  );\n  gap: 1rem;\n}\n\n.cards div {\n  background-color: lightyellow;\n  padding: 8px;\n}\n</style>\n<div class="cards">\n  <div>Seeds</div>\n  <div>Tools</div>\n  <div>Soil</div>\n  <div>Pots</div>\n  <div>Gloves</div>\n  <div>Labels</div>\n</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above. (The **Copy** button above the box can save typing.)",
         "With your phone upright, the six cards should stack in **one** column. The preview is about 330 px wide inside, and two columns would need 192 + 16 + 192 = 400 px.",
@@ -1550,7 +1542,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a gallery that fits any screen. Works on a phone.", tasks:[
-     {t:"A card grid (works on a phone, about 12 minutes)", how:[
+     {t:"A card grid", how:[
        "In your scratch page, make a `<div class=\"cards\">` with at least six cards. Each card is a `div` with a short heading and one line of text.",
        "Give `.cards` `display: grid`, a `gap` and `grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr))`.",
        "Give each card a background color and some padding.",
@@ -1573,7 +1565,7 @@ ICA.addUnit({
    learn:[
     {h:"One page, every screen", body:[
       {lead:"Responsive design means one page that adapts to any screen, from a small phone to a wide monitor."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. The practice includes four **Your turn** tasks with a Lab challenge, the Try questions, the check questions and an Apply task. They all **work on a phone**, and turning your phone sideways is the test. One optional Apply step **needs a computer**.",
+      "One optional Apply step **needs a computer**.",
       "[[responsive|Responsive design]] is one page for every screen, instead of a separate mobile site. It rests on a few habits. You already know some of them: `max-width`, `rem`, flexbox and grid all adapt to the space they have.",
       "**1. The viewport tag.** This line belongs in every page’s `<head>`:",
       {code:'<meta name="viewport"\n  content="width=device-width, initial-scale=1">', lang:"html", cap:"It tells phone browsers to use the device’s real width as the [[viewport]] width, instead of pretending to be about 980 px wide. `initial-scale=1` starts the page at normal zoom."},
@@ -1582,7 +1574,7 @@ ICA.addUnit({
     {h:"Flexible widths and images", body:[
       "**2. Flexible widths.** Use `max-width`, percentages, `fr` and `rem` instead of fixed pixel widths for big boxes. A box set to `width: 500px` makes a phone scroll sideways; `max-width: 500px` never does.",
       {code:'<style>\n.banner {\n  width: 500px;\n  background-color: gold;\n}\n</style>\n<div class="banner">Spring fair on Saturday</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "In your scratch page, **Your first page**, tap **Start again** and type the code above.",
         "With your phone upright, the gold banner should stick out past the right edge of the preview, and the preview scrolls sideways.",
@@ -1597,7 +1589,7 @@ ICA.addUnit({
       {code:'<style>\nbody {\n  background-color: white;\n}\n\n@media (min-width: 40rem) {\n  body {\n    background-color: lightyellow;\n  }\n}\n</style>\n<p>Turn your phone sideways.</p>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
       "Read `@media (min-width: 40rem)` as “when the viewport is **at least** 40rem wide”. The rules inside its own braces only apply while that is true. So the media query has two sets of braces: its own, and the rule’s.",
       "In media queries, `rem` means the browser’s default font size, normally 16 px. So 40rem is 40 × 16 = 640 px, and the condition includes exactly 640. Current browsers also accept a newer form, `@media (width >= 40rem)`, which means the same thing.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above. Count the braces: the `@media` line opens one, the `body` rule inside opens another, and both must be closed.",
         "Upright, most phones are narrower than 640 px, so the background should stay **white**.",
@@ -1609,7 +1601,7 @@ ICA.addUnit({
       "The usual approach is **[[mobile-first]]**: write the simple, one-column layout for narrow screens as your base CSS. Then add media queries that adjust it when there’s more room. Here a community garden page shows its plots in one column on phones and three on wider screens:",
       {code:'<style>\n/* Base: every screen */\n.plots {\n  display: grid;\n  gap: 1rem;\n}\n\n.plots div {\n  background-color: honeydew;\n  padding: 8px;\n}\n\n/* 40rem (640 px) and up */\n@media (min-width: 40rem) {\n  .plots {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n</style>\n<div class="plots">\n  <div>Plot A</div>\n  <div>Plot B</div>\n  <div>Plot C</div>\n</div>', lang:"html", label:"HTML with a style element", weblab:"wl-first-page"},
       {fig:'<svg viewBox="0 0 340 260"><defs><marker id="t2u3ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="16" width="90" height="196" rx="10" stroke-width="2"/><rect class="d-sage" x="20" y="30" width="70" height="50" rx="4" stroke-width="1.5"/><rect class="d-sage" x="20" y="90" width="70" height="50" rx="4" stroke-width="1.5"/><rect class="d-sage" x="20" y="150" width="70" height="50" rx="4" stroke-width="1.5"/><text x="10" y="234">base CSS:</text><text class="s" x="10" y="250">one column</text><path class="d-ink" d="M108,114 L136,114" stroke-width="2" marker-end="url(#t2u3ar3)"/><rect class="d-panel" x="144" y="16" width="186" height="120" rx="8" stroke-width="2"/><rect class="d-lup" x="154" y="30" width="50" height="92" rx="4" stroke-width="1.5"/><rect class="d-lup" x="212" y="30" width="50" height="92" rx="4" stroke-width="1.5"/><rect class="d-lup" x="270" y="30" width="50" height="92" rx="4" stroke-width="1.5"/><text x="144" y="160">@media (min-width: 40rem)</text><text class="s" x="144" y="178">adds three columns when the</text><text class="s" x="144" y="194">screen is 640 px or wider</text></svg>', alt:"On the left, a tall narrow phone screen with three boxes stacked in one column, labeled base CSS, one column. An arrow points right to a wide screen with the same three boxes side by side in three columns. It is labeled at-media min-width 40rem, which adds three columns when the screen is 640 px or wider.", cap:"Mobile-first: the base CSS is the phone layout; the media query adds columns when there’s room."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, tap **Start again** and type the code above.",
         "Upright, the three plots should be stacked in one column. A grid with no `grid-template-columns` has one column.",
@@ -1623,14 +1615,14 @@ ICA.addUnit({
       "You’ll also meet the opposite, `max-width`, which means “**at most**”. `@media (max-width: 600px)` applies at 600 px and narrower, including exactly 600. That is the **desktop-first** way: the base CSS is the wide layout, and the query fixes it for narrow screens.",
       {code:".cols {\n  display: flex;\n  gap: 16px;\n}\n\n@media (max-width: 600px) {\n  .cols {\n    flex-direction: column;\n  }\n}", lang:"css", weblab:"wl-responsive", cap:"Two columns side by side on wide screens. At 600 px or narrower, `flex-direction: column` from Lesson 10 stacks them."},
       "The Web Lab challenge below asks for exactly this. (The mobile-first version would start stacked and use `@media (min-width: 601px)` to go side by side.)",
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Open the challenge **Stack on small screens** (link below). Its CSS already makes `.cols` a flex row of two sections.",
         "At the end of the CSS, add the `@media (max-width: 600px)` block from the box above, with the `.cols` rule inside it.",
         "Upright, the preview is narrower than 600 px, so the two sections should stack. Sideways, on most phones they go back to side by side.",
         "Press **Check**: three green ticks. The Lab tests the page at 700, 400 and exactly 600 px wide."
       ]},
-      {lab:"wl-responsive", t:"Challenge: Stack on small screens (works on a phone)"},
+      {lab:"wl-responsive", t:"Challenge: Stack on small screens"},
       {tip:"On a computer, test by dragging the browser window narrower. Or use the device toolbar in developer tools ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]] in Chrome and Edge with the tools open; [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:M]] on a Mac). Firefox calls it Responsive Design Mode: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]], or [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:M]] on a Mac. Look for anything that makes the page scroll sideways."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1660,7 +1652,7 @@ ICA.addUnit({
       {t:"360 px (a phone held upright)", b:1, why:"360 is less than 640 (40 × 16), so the condition is false and the base styles are used."},
       {t:"639 px", b:1, why:"Just short: the viewport has to be at least 640 px."},
       {t:"640 px", b:0, why:"`min-width` means “at least”, so exactly 640 px counts."},
-      {t:"800 px (a phone held sideways, or a small tablet)", b:0, why:"800 is at least 640."},
+      {t:"800 px (a phone held sideways; or a small tablet)", b:0, why:"800 is at least 640."},
       {t:"1280 px (a laptop)", b:0, why:"Any width of 640 or more matches."},
       {t:"412 px", b:1, why:"Below 640, so the rules don’t apply."}
     ]},
@@ -1673,13 +1665,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a small responsive page, such as a club’s event page. Everything works on a phone; turning it sideways is your test. A computer adds one optional step.", tasks:[
-     {t:"A mobile-first event page (works on a phone, about 15 minutes)", how:[
+     {t:"A mobile-first event page", how:[
        "In your scratch page, make a page with a header, a flexbox navigation row from Lesson 10 and a grid of at least three event cards.",
        "Write the base CSS for a phone: the cards in one column, nothing wider than the screen.",
        "Add `@media (min-width: 40rem)` that puts the cards in three columns.",
        "Upright, check that nothing scrolls sideways. Sideways, check that the columns appear (or use `30rem` if your phone is narrow)."
      ], write:"At what width did your layout change, and did anything stick out?"},
-     {t:"Test with the device toolbar (needs a computer, optional, about 5 minutes)", how:{
+     {t:"Test with the device toolbar (needs a computer, optional)", how:{
        win:["On Windows 10 or 11, open your scratch page in Chrome or Edge and press [[kbd:F12]]. Then press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]] for the device toolbar. (In Firefox, use Responsive Design Mode, [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]].)","Drag the width slowly across 640 px and watch the layout change.","At 360 px wide, check that nothing makes the page scroll sideways."],
        mac:["Open your scratch page. In Chrome or Edge, open the developer tools ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]]), then press [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:M]] for the device toolbar. In Safari, choose **Develop → Enter Responsive Design Mode**.","Drag the width across 640 px.","At 360 px wide, check that nothing makes the page scroll sideways."],
        chromeos:["Open your scratch page. Open the developer tools ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]), then press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]] for the device toolbar.","Drag the width across 640 px.","At 360 px wide, check that nothing makes the page scroll sideways."],

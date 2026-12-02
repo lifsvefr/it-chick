@@ -27,7 +27,6 @@ ICA.addUnit({
    learn:[
     {h:"Labels around content", body:[
       {lead:"HTML doesn’t draw a page. It labels the parts of your content, and the browser decides how to show each kind of part."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. All four **Your turn** tasks **work on a phone**, in the Web Lab.",
       "Imagine printing a recipe and marking it up with a pen. You draw a line around the title and write “heading” beside it. You mark the shopping items and write “list”. You mark a warning and write “important”. HTML (HyperText Markup Language) does the same thing. The only difference is that the labels are typed into the text itself.",
       "Here is plain text, then the same text marked up:",
       {code:'Lemon drizzle cake\nA soft sponge with a sharp, sweet glaze.', lang:"txt", label:"Plain text"},
@@ -45,14 +44,14 @@ ICA.addUnit({
       ]},
       "People often say “tag” when they mean “element”. Keep the two apart: a [[tag]] is only the marker in angle brackets, while the element is the whole thing, from the opening tag to the closing tag, including the content. So a paragraph element has two tags.",
       "Element names are not case-sensitive, so `<P>` works too. But almost everyone writes them in lowercase, and so do MDN and this course.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your scratch page, **Your first page**, in the Web Lab (the Practice link below). In Unit 1 you used it to try out HTML. Delete everything except the first line, the note that starts with `<!--`. Then type these three lines under it. Use the Lab’s symbol keys for `<`, `>` and `/`:",
       {code:'<h1>Riverside Café</h1>\n<p>Fresh bread every morning.</p>\n<p>Open from 8 am.</p>', lang:"html", label:"Type this in your scratch page"},
       {ol:[
         "Look at the Preview. You should see **Riverside Café** as a large, bold heading, and two lines of normal text under it.",
         "Now count what you typed. How many **elements** are there, and how many **tags**? Write both numbers down before you look at the answer."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"},
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"},
       {h:"Answer to Your turn 1"},
       {table:[
         ["Count","Answer","Why"],
@@ -74,7 +73,7 @@ ICA.addUnit({
       {code:'<img src="cake.jpg" alt=Lemon drizzle cake>', lang:"html", label:"Broken on purpose", cap:"The browser reads this as `alt=\"Lemon\"` plus two extra attributes named `drizzle` and `cake`, which mean nothing. A screen reader would say only “Lemon”."},
       "The space ends a value that has no quotes. Single quotes (`'…'`) and double quotes (`\"…\"`) both work. Pick one style and keep it; most people use double quotes.",
       {warn:"Quotes in code must be **straight**, like `\"`. Phones and word processors often change them into curly quotes (“ ”), and HTML doesn’t accept those (Unit 1, Lesson 7). In the Web Lab, the `\"` key under the editor always types a straight quote."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Stay in your scratch page. Under your paragraphs, add this image. The Lab has no file called cake.jpg, so the browser shows the alt words in its place:",
       {code:'<img src="cake.jpg" alt="Lemon drizzle cake">', lang:"html", label:"Add this line"},
       {ol:[
@@ -89,7 +88,7 @@ ICA.addUnit({
       {code:'<p>We are open <strong>every day</strong> until 6 pm.</p>', lang:"html"},
       "`<strong>` marks words as important, and browsers show them in bold. Here the `<strong>` element is a **child** of the `<p>` element, and the `<p>` is its **parent**. The rule is simple: an element must close inside the element that contains it. Think of boxes inside boxes. A box can be inside another box, but two boxes can’t half-overlap. So you close tags in reverse order: **last opened, first closed**.",
       {fig:'<svg viewBox="0 0 340 266"><text x="8" y="18">Right: one box fully inside another</text><rect class="d-sage" x="8" y="28" width="324" height="64" rx="6" stroke-width="2"/><text x="16" y="48" font-family="monospace">&lt;p&gt;</text><rect class="d-lup" x="100" y="42" width="150" height="38" rx="5" stroke-width="2"/><text x="175" y="66" text-anchor="middle" font-family="monospace">&lt;strong&gt;</text><text x="8" y="114" font-family="monospace">&lt;p&gt;Open &lt;strong&gt;daily&lt;/strong&gt;.&lt;/p&gt;</text><text x="8" y="146">Wrong: the boxes overlap</text><rect class="d-sage" x="8" y="156" width="200" height="64" rx="6" stroke-width="2"/><text x="16" y="176" font-family="monospace">&lt;p&gt;</text><rect class="d-rose" x="120" y="170" width="212" height="38" rx="5" stroke-width="2"/><text x="270" y="194" text-anchor="middle" font-family="monospace">&lt;strong&gt;</text><text x="8" y="242" font-family="monospace">&lt;p&gt;Open &lt;strong&gt;daily.&lt;/p&gt;&lt;/strong&gt;</text><text class="s" x="8" y="262">Close in reverse order: last opened, first closed.</text></svg>', alt:"Two diagrams. Top, labeled right: a sage box marked p contains a lupine box marked strong entirely inside it, with the code <p>Open <strong>daily</strong>.</p>. Bottom, labeled wrong: a sage box marked p and a rose box marked strong overlap. The strong box sticks out past the end of p, with the code <p>Open <strong>daily.</p></strong>. A note says close in reverse order: last opened, first closed.", cap:"Correct nesting and overlapping tags."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "At the bottom of your scratch page, type the line from the box above: `<p>We are open <strong>every day</strong> until 6 pm.</p>`. In the Preview, **every day** should be bold.",
         "Now break the nesting on purpose. Move `</strong>` to the very end, after `</p>`, so the line reads `<p>We are open <strong>every day until 6 pm.</p></strong>`.",
@@ -106,7 +105,7 @@ ICA.addUnit({
         ["`<p>Visit <a href=\"https://example.org/>our site</a> today.</p>` (a quote is missing)","Everything after the missing quote becomes part of the attribute value. Here the link and all the text after it disappear."]
       ]},
       "So mistakes in HTML don’t produce error messages on the page. They produce strange formatting, missing text or broken structure. The Web Lab’s **Check** button finds many of them, and Lesson 11 shows a free tool that finds them on any page.",
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       "The Web Lab challenge **Fix it: tangled tags** has a short text with two mistakes.",
       {ol:[
         "Open **Fix it: tangled tags** (the Practice link below). Press **Check** before you change anything, and read the **HTML · line** messages.",
@@ -114,7 +113,7 @@ ICA.addUnit({
         "Add the missing `</p>` at the end of line 1.",
         "Press **Check** again until every check is ticked and you see “✓”."
       ]},
-      {lab:"wl-fix-nesting", t:"Challenge: Fix it: tangled tags (works on a phone)"}
+      {lab:"wl-fix-nesting", t:"Challenge: Fix it: tangled tags"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -147,7 +146,7 @@ ICA.addUnit({
       {id:"t2u2-l1-x9", type:"explain", q:"Explain what is wrong with `<p>This is <strong>very important</p></strong>`, and why the browser showing something doesn’t mean the HTML is fine.", after:4, hint:"Think of boxes inside boxes. What does a browser do with broken markup?", model:"Elements nest like boxes. An element must close inside the element that contains it, and two boxes can’t half-overlap. Here `<strong>` opens inside the `<p>`, so `</strong>` should come before `</p>`. Browsers never refuse to show a page. The HTML standard gives them repair rules, so they guess and carry on. But the guess may not be what you meant. There is no error message, only odd formatting or broken structure. This is why a checking tool is useful for finding mistakes like this.", points:["States the rule: an element must close inside the element that contains it", "Says `</strong>` should come before `</p>`", "Says browsers repair or guess without showing an error", "Says the guess may not be what was meant (odd formatting or broken structure)"]}
    ],
    apply:{intro:"Write a small page of your own and check that the browser builds what you meant.", tasks:[
-     {t:"A mini page for a place you know (works on a phone, about 10 minutes)", how:[
+     {t:"A mini page for a place you know", how:[
        "Open your scratch page, **Your first page**, in the Web Lab. Delete everything except the first line.",
        "Write a heading with `<h1>` and two paragraphs with `<p>` about a place you know: a café, a park, a shop.",
        "In one paragraph, mark two or three words as important with `<strong>`, nested correctly.",
@@ -177,13 +176,12 @@ ICA.addUnit({
    learn:[
     {h:"Spaces and line breaks in your file", body:[
       {lead:"The spaces and line breaks you type are for you. The browser shows text with single spaces."},
-      "**Time for this lesson:** about 15 minutes of reading and about 40 minutes of practice. All four **Your turn** tasks **work on a phone**, in your scratch page.",
       "When the browser shows text, it turns every run of spaces, tabs and line breaks into a single space. The warm-up showed this. It means you can spread your code over several lines and indent it, and the reader never sees it:",
       {code:'<p>\n  We are open\n  <strong>every day</strong>\n  until 6 pm.\n</p>', lang:"html", cap:"The page shows one line: We are open **every day** until 6 pm."},
       "Indenting, or starting a line with a few spaces, shows which element is inside which. The usual style is two spaces for each level of nesting. On a phone you can leave the spaces out, because the browser ignores them. If you want them, the **⇥** key under the Web Lab’s editor types two spaces. Pressing Enter in the Lab always starts the new line at the left edge.",
       "Two results surprise beginners. Pressing Enter in your file doesn’t start a new line on the page. And typing ten spaces doesn’t indent text on the page; that is a job for CSS (Unit 3). For a new paragraph, use a new `<p>`. For a line break inside a paragraph, as in an address or a poem, use `<br>`.",
       {tip:"One element is different: `<pre>` keeps spaces and line breaks exactly as typed. It is useful for showing code or text art."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, and delete everything except the first line.",
         "Type `<p>Open      Monday` with six spaces before Monday. Press Enter twice, then type `to Friday</p>`.",
@@ -191,7 +189,7 @@ ICA.addUnit({
         "Type `<br>` straight after **Monday**. Now **to Friday** should start on a new line.",
         "Add a second paragraph under it: `<p>Closed on Sundays.</p>`. It should appear with a small gap above it, because browsers put space between paragraphs."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Void elements", body:[
       "`<br>` has no closing tag, because it can’t hold any content: it only marks a point in the text. Elements like this are called [[void-element|void elements]]. You have now met three:",
@@ -204,7 +202,7 @@ ICA.addUnit({
       "Three more come later in this unit: `<meta>` and `<link>` in Lesson 3, and `<input>` in Lesson 10.",
       "You may see void elements written with a slash, like `<br />`. That style comes from XHTML, an older and stricter way of writing HTML. In HTML the slash is allowed on void elements, and the browser ignores it. So `<br>` and `<br />` do exactly the same thing. Choose one style and keep it.",
       {warn:"The slash doesn’t close other elements. `<strong />` doesn’t make an empty bold element: the browser reads it as an opening `<strong>`, so all the text after it turns bold."},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "At the bottom of your scratch page, type `<p>Bring a <strong />cushion.</p>` and, on the next line, `<p>Doors open at 7.</p>`.",
         "Look at the Preview: **cushion.** is bold, and so is the whole next paragraph. The slash didn’t close anything.",
@@ -217,7 +215,7 @@ ICA.addUnit({
       {code:'<!-- Opening hours change in winter -->\n<p>Open 8 am to 6 pm.</p>', lang:"html", cap:"The page shows only: Open 8 am to 6 pm."},
       "A comment starts with `<!--` and ends with `-->`. The first line of your scratch page is a comment: that is why you never see it in the Preview. Comments are useful for leaving notes, and for hiding a piece of HTML for a while without deleting it. Programmers call this “commenting out”.",
       {warn:"Comments are invisible on the page, but they are **not** private. Anyone can read them in the page’s source (Unit 1, Lesson 8). Never put passwords, keys or private notes in a comment."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "On a phone, `!` and `-` are on your keyboard’s symbol page, not on the Lab’s keys.",
       {ol:[
         "Above your first paragraph, add the comment `<!-- Check the hours in October -->`. The Preview shouldn’t change.",
@@ -238,7 +236,7 @@ ICA.addUnit({
       {code:'<p>Start each paragraph with &lt;p&gt;.</p>\n<p>Fish &amp; chips: 9.50</p>', lang:"html", cap:"The page shows: Start each paragraph with <p>. Fish & chips: 9.50"},
       "You don’t need references for accented letters, other alphabets or symbols such as é, ñ, ü, 日本, € or emoji. Type them directly, as long as the page declares the [[utf-8|UTF-8]] character encoding. Lesson 3 shows the line that does this, and the Web Lab always includes it.",
       {tip:"Some named references exist for convenience, such as `&copy;` (©) and `&nbsp;`, a “no-break space” that keeps two words on the same line, as in “10 kg”. On a phone, `&` is on your keyboard’s symbol page; `;` is on the Lab’s keys."},
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "In your scratch page, type `<p>Start each paragraph with <p>.</p>`.",
         "Look at the Preview: it shows **Start each paragraph with**, and then a lonely period on a new line. The browser read the second `<p>` as a new paragraph.",
@@ -289,7 +287,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use line breaks, a comment and references in one small piece of real text.", tasks:[
-     {t:"An address card (works on a phone, about 10 minutes)", how:[
+     {t:"An address card", how:[
        "In your scratch page, delete everything except the first line.",
        "Write a heading with the name of a place, such as a café or a library. Under it, write its address in **one** paragraph, with `<br>` between the lines.",
        "Add a comment above the address with a note for yourself, such as `<!-- check the postal code -->`. It must not appear in the Preview.",
@@ -313,18 +311,18 @@ ICA.addUnit({
    learn:[
     {h:"The smallest complete page", body:[
       {lead:"Every web page, from a one-line note to a huge shop, starts from the same skeleton of about ten lines."},
-      "**Time for this lesson:** about 25 minutes of reading and about 45 minutes of practice. All three **Your turn** tasks **work on a phone**; the third needs an internet connection.",
+      "The third needs an internet connection.",
       "In Unit 1, Lesson 4, you saw a page with a `<head>` and a `<body>`. Here is the full skeleton. Read it once; the sections below explain every line.",
       {code:'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8">\n    <meta name="viewport"\n      content="width=device-width, initial-scale=1">\n    <title>Opening hours · Riverside Café</title>\n  </head>\n  <body>\n    <h1>Opening hours</h1>\n    <p>Monday to Saturday, 8 am to 4 pm.</p>\n  </body>\n</html>', lang:"html", label:"HTML · index.html", weblab:"wl-first-page"},
       {fig:'<svg viewBox="0 0 340 352"><text x="8" y="18" font-family="monospace">&lt;!doctype html&gt;</text><text class="s" x="332" y="18" text-anchor="end">first line</text><rect class="d-panel" x="8" y="30" width="324" height="314" rx="8" stroke-width="2"/><text x="18" y="50" font-family="monospace">&lt;html lang="en"&gt;</text><text class="s" x="322" y="50" text-anchor="end">the root</text><rect class="d-lup" x="20" y="62" width="300" height="130" rx="6" stroke-width="2"/><text x="30" y="82" font-family="monospace">&lt;head&gt;</text><text class="s" x="310" y="82" text-anchor="end">about the page,</text><text class="s" x="310" y="96" text-anchor="end">not shown in it</text><text x="34" y="118" font-family="monospace">&lt;meta charset="utf-8"&gt;</text><text x="34" y="140" font-family="monospace">&lt;meta name="viewport" …&gt;</text><text x="34" y="162" font-family="monospace">&lt;title&gt;…&lt;/title&gt;</text><text x="34" y="184" font-family="monospace">&lt;link rel="stylesheet" …&gt;</text><rect class="d-sage" x="20" y="204" width="300" height="128" rx="6" stroke-width="2"/><text x="30" y="224" font-family="monospace">&lt;body&gt;</text><text class="s" x="310" y="224" text-anchor="end">everything people</text><text class="s" x="310" y="238" text-anchor="end">see and use</text><text x="34" y="262" font-family="monospace">&lt;h1&gt;Opening hours&lt;/h1&gt;</text><text x="34" y="286" font-family="monospace">&lt;p&gt;Monday to …&lt;/p&gt;</text><text x="34" y="310" font-family="monospace">&lt;img src="…" alt="…"&gt;</text></svg>', alt:"Nested boxes. The doctype line is on top, outside everything. A large box labeled <html lang=\"en\">, the root, contains two boxes. The first, in lupine, is <head>, about the page and not shown in it, holding meta charset, meta viewport, title and link stylesheet. The second, in sage, is <body>, everything people see and use, holding an h1, a p and an img.", cap:"The page as boxes: one root, containing the head (information about the page) and the body (the page itself)."},
       {tip:"Most code editors can write this skeleton for you. In VS Code, type `!` in an empty .html file and press [[kbd:Tab]] or [[kbd:Enter]]. Still, type it by hand a few times so you know what each line does."},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, and delete everything except the first line.",
         "Type the whole skeleton from the box above. You can leave out the spaces at the start of lines. Type it rather than copying it: typing it once helps you remember it.",
         "Look at the Preview. You should see **Opening hours** as a heading and the paragraph under it. Nothing from the head appears on the page."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"},
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"},
       "The Web Lab always wraps your code in a skeleton of its own, so the Preview looks the same whether your head is right or not. Your turn 3, at the end of this lesson, shows a tool that checks it."
     ]},
     {h:"The doctype", body:[
@@ -348,7 +346,7 @@ ICA.addUnit({
       {code:'<p>Our motto: <span lang="fr">joie de vivre</span>.</p>', lang:"html"},
       "`<span>` is an element with no meaning of its own. It only marks a few words, so that you can give them an attribute. Lesson 8 says more about it.",
       "Setting the page language is part of WCAG 2.2, the Web Content Accessibility Guidelines: the international rules for making web pages usable by disabled people. WCAG is a list of numbered rules called **success criteria**. This one is success criterion 3.1.1, “Language of Page”.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Turn your skeleton into a page for Lucía’s bakery, in Spanish. In your scratch page, change three things:",
       {ol:[
         "In the `<html>` tag, change `lang=\"en\"` to `lang=\"es\"`.",
@@ -409,7 +407,7 @@ ICA.addUnit({
     ]},
     {h:"Check your skeleton with a validator", body:[
       "The Web Lab’s Preview can’t show you whether your head is right. A [[validator]] can. It is a free tool that reads your HTML, compares it with the rules of the HTML standard, and lists every problem. The best known is run by the W3C, the group that writes many web standards. Lesson 11 shows it in full; here you use it for the skeleton.",
-      {h:"Your turn 3 · works on a phone, needs internet · about 10 minutes"},
+      {h:"Your turn 3, needs internet"},
       {ol:[
         "In your scratch page, delete the note on line 1 (the line that starts with `<!--`), so that your page starts with the doctype, as a real page does.",
         "Touch and hold inside the editor, choose **Select all**, then **Copy**. (On a computer: [[kbd:Ctrl]] + [[kbd:A]], then [[kbd:Ctrl]] + [[kbd:C]]; on a Mac, use [[kbd:Cmd]].)",
@@ -471,13 +469,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a page from memory, then find out what each line protects you from.", tasks:[
-     {t:"From memory: a page about a club (works on a phone, needs internet, about 15 minutes)", how:[
+     {t:"From memory: a page about a club (needs internet)", how:[
        "In your scratch page, delete everything except the first line.",
        "Without looking back, type the doctype, `<html lang=\"…\">` with the code of the page’s language, a head with charset, viewport and a specific title, and a body.",
        "In the body, add an `<h1>` and two paragraphs about a club or group you know.",
        "Copy the page into the validator’s **Validate by Direct Input** box and press **Check**. Fix any error and check again, until no errors are left."
      ], write:"Which line, if any, did you forget? What did the validator say?"},
-     {t:"Predict, then test: what does each line do? (phone or computer, about 10 minutes)", how:{
+     {t:"Predict, then test: what does each line do? (phone or computer)", how:{
        phone:["Cover the right-hand column of the table “What if a piece is missing?” with your hand, or scroll so you can’t see it. For each missing piece, write what you think happens.","Uncover the table and compare. Correct any prediction that was wrong.","Test the title with the validator, as in Your turn 3, and note what it reports. (The doctype, charset and viewport problems show only on a real page opened in a browser, so the Lab can’t show them. On a computer you can test the doctype too.)"],
        win:["Save your club page as `index.html` with an editor from Unit 1 and open it in Chrome or Edge.","Remove the title and reload: what does the tab show now? Put it back.","Press [[kbd:F12]], open the **Console**, type `document.compatMode` and press [[kbd:Enter]]. Then delete the doctype, save, reload and try again."],
        mac:["Save your club page as `index.html` with an editor from Unit 1 and open it in your browser.","Remove the title and reload: what does the tab show now? Put it back.","Press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome (in Safari, turn on the developer features first, then [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:C]]). Type `document.compatMode` and press [[kbd:Return]]. Delete the doctype, save, reload and try again."],
@@ -507,7 +505,6 @@ ICA.addUnit({
    learn:[
     {h:"Meaning first, looks later", body:[
       {lead:"HTML elements carry meaning. Browsers give them a default look, but the meaning is the point."},
-      "**Time for this lesson:** about 25 minutes of reading and about 45 minutes of practice. All four **Your turn** tasks **work on a phone**, in the Web Lab.",
       "An `<h2>` looks big and bold because that is the browser’s default style for headings. With CSS (Unit 3) you can make it look like anything. What CSS can’t do is turn a paragraph into a heading. Elements that describe what content **is** are called [[semantic-element|semantic elements]], from a Greek word for “meaning”.",
       "Other software works from the meaning. A screen reader announces “heading level 2, Ingredients” and lets people jump from heading to heading. Search engines treat heading text as a strong clue about the page’s topic. Reader modes and translation tools use the same structure, and so will your own CSS.",
       {key:"Choose the element that says what the content is. Never choose an element for how it looks by default."}
@@ -527,21 +524,21 @@ ICA.addUnit({
         "**Pick the level by its place in the outline, never by size.** If an `<h2>` looks too big, change its size with CSS later. Don’t swap it for an `<h4>`."
       ]},
       "The W3C validator (Lesson 11) reports a skipped level going down as an error. WCAG doesn’t count a skipped level as a failure on its own. Both rules are strong advice from the W3C’s accessibility tutorials and from MDN, and they are what make an outline easy to use.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "The Web Lab challenge **Heading levels** is a banana bread recipe that uses bold text instead of headings.",
       {ol:[
         "Open **Heading levels** (the Practice link below).",
         "Replace each whole `<p><b>…</b></p>` line with a real heading: **Banana Bread** becomes an `<h1>`, and **Ingredients** and **Method** become `<h2>` headings.",
         "Press **Check**. You should see “✓” and five green ticks."
       ]},
-      {lab:"wl-headings", t:"Challenge: Heading levels (works on a phone)"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {lab:"wl-headings", t:"Challenge: Heading levels"},
+      {h:"Your turn 2"},
       {ol:[
         "Open your scratch page, **Your first page**, and delete everything except the first line. Type the six heading lines of the lemon cake from the first code box in this section, before the drawing.",
         "Look at the Preview: each level is smaller than the one above it. Read only the headings, top to bottom. They should work as a table of contents.",
         "Change **Making the syrup** from `<h3>` to `<h4>` (both tags). It just looks a little smaller. Press **Check**: the Lab doesn’t complain, because the HTML is still readable. Only the outline is wrong now, and Lesson 11’s validator would report it. Change it back to `<h3>`."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Paragraphs, line breaks and breaks between topics", body:[
       "`<p>` is a paragraph: a block of text about one idea. Browsers add space between paragraphs by default.",
@@ -559,20 +556,20 @@ ICA.addUnit({
         ["`<li>`","Each item, inside either","One ingredient, one step"]
       ]},
       "`ul` stands for “unordered list”: the browser shows a bullet point before each item. `ol` is an “ordered list”, and the browser numbers the items for you. `li` is a “list item”.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Two short Web Lab challenges. In each, press **Check** when you think you’re done, and read any message.",
       {ol:[
         "Open **A bulleted list** (the first Practice link below). Turn the three packing notes into a `<ul>` with one `<li>` for each item, and delete the typed dashes and `<br>`s. Check: “✓” and four ticks.",
         "Open **Numbered steps** (the second Practice link). The steps are in a `<ul>`, but their order matters. Change the opening and the closing tag to `ol`. Check: “✓” and four ticks."
       ]},
-      {lab:"wl-list", t:"Challenge: A bulleted list (works on a phone)"},
-      {lab:"wl-ol", t:"Challenge: Numbered steps (works on a phone)"},
+      {lab:"wl-list", t:"Challenge: A bulleted list"},
+      {lab:"wl-ol", t:"Challenge: Numbered steps"},
       {h:"Lists inside lists"},
       "A list item can hold another list. Look at where the inner `<ul>` is: **inside** the third `<li>`, after its text, and before that item’s `</li>`. A list’s only children can be `<li>` elements, so a sub-list always goes inside the item it belongs to.",
       {code:'<ol>\n  <li>Heat the oven.</li>\n  <li>Mix the dry ingredients.</li>\n  <li>Add the eggs and milk.\n    <ul>\n      <li>For a dairy-free cake, use oat milk.</li>\n    </ul>\n  </li>\n</ol>', lang:"html", weblab:"wl-first-page"},
       "Ordered lists accept two useful attributes. `start=\"4\"` begins counting at 4. `reversed` counts down. `reversed` has no value at all: being there turns it on, like a switch. Lesson 10 explains attributes like this.",
       {tip:"There is a third kind of list, the description list, for terms and their descriptions, as in a glossary. `<dl>` wraps the list, `<dt>` holds each term and `<dd>` holds its description."},
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "In your scratch page, type the nested list from the box above. You can leave out the spaces at the start of lines.",
         "The Preview should show steps numbered 1 to 3, with an indented bullet point under step 3.",
@@ -639,7 +636,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Mark up a real text by its meaning. A recipe, a club newsletter, a set of house rules or instructions for a hobby all work well.", tasks:[
-     {t:"Mark up a real text by meaning (works on a phone, about 20 minutes)", how:[
+     {t:"Mark up a real text by meaning", how:[
        "Choose a text of about 200 words that you know well, such as a family recipe or the rules for a game.",
        "In your scratch page, delete everything except the first line. Mark up your text: one `<h1>`, `<h2>`s for sections, `<p>` for paragraphs, and `<ul>` or `<ol>` for lists.",
        "Check your outline: read **only** your headings, top to bottom. Do they work as a table of contents? Is any level skipped?",
@@ -668,20 +665,19 @@ ICA.addUnit({
    learn:[
     {h:"Stress and importance", body:[
       {lead:"Two elements change what a sentence means. The browser also shows them differently."},
-      "**Time for this lesson:** about 15 minutes of reading and about 40 minutes of practice. All four **Your turn** tasks **work on a phone**, in your scratch page.",
       {list:[
         "`<em>` is **stress emphasis**: the words you would stress when speaking, which can change the meaning. “I said *Tuesday*” (not another day) means something different from “*I* said Tuesday” (not someone else).",
         "`<strong>` is **strong importance**: seriousness or urgency, as in `<strong>Contains nuts.</strong>` or `<strong>Do not unplug during the update.</strong>`. You met it in Lesson 1."
       ]},
       "Browsers show `<em>` in italics and `<strong>` in bold. But MDN is clear: don’t use them just to get italics or bold. MDN also notes that screen readers can be set to speak them in a different tone. Many people’s screen readers don’t announce them at all, though. So never let emphasis be the **only** way a warning stands out. Put the important words first, where everyone can see them.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open your scratch page, **Your first page**, and delete everything except the first line. Type these two lines:",
       {code:'<p>I said <em>Tuesday</em>, not Wednesday.</p>\n<p><strong>Contains nuts.</strong> Ask us about allergies.</p>', lang:"html", label:"Type this in your scratch page"},
       {ol:[
         "In the Preview, **Tuesday** should be in italics, and **Contains nuts.** in bold.",
         "Change the first line to `<p><em>I</em> said Tuesday.</p>`. Read it aloud with the stress on “I”: now the sentence is about who said it, not which day."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"What about i, b and u?", body:[
       "`<i>` and `<b>` began as “italic” and “bold”. Today’s HTML gives them narrower meanings. Use them only when no better element fits:",
@@ -692,7 +688,7 @@ ICA.addUnit({
         ["`<u>`","A mark shown by underlining, such as a spelling mistake","Use rarely: readers may think underlined text is a link"]
       ]},
       "For a foreign phrase, add `lang` too, as in `<i lang=\"fr\">joie de vivre</i>`, so that a screen reader pronounces it correctly (Lesson 3). And if you only want italics for decoration, use CSS.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       {code:'<p>Our lemon tree (<i lang="la">Citrus limon</i>) flowers in spring.</p>\n<p>Try the <b>Lunch Box</b> menu, from 12.</p>', lang:"html", label:"Add these two lines"},
       {ol:[
         "Add the two lines to your scratch page. **Citrus limon** should be in italics, and **Lunch Box** in bold.",
@@ -708,7 +704,7 @@ ICA.addUnit({
         ["`<cite>`","The title of a work: a book, film, article or song"]
       ]},
       {code:'<blockquote>\n  <p>The best cake I have had all year.</p>\n</blockquote>\n<p>From <cite>Hilltown Weekly</cite>. As Mei put it,\n  <q>worth the walk</q>.</p>', lang:"html", weblab:"wl-first-page"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Type the code from the box above into your scratch page.",
         "In the Preview, the quotation should be indented on both sides. **Hilltown Weekly** should be in italics. **worth the walk** should appear with quotation marks around it, although you didn’t type any.",
@@ -720,7 +716,7 @@ ICA.addUnit({
       "`<time>` marks a date or a time. Its `datetime` attribute gives a version that software can read without guessing. Dates are written year, month, day:",
       {code:'<p>Seed swap: <time datetime="2026-04-11">Saturday 11 April</time>.</p>', lang:"html"},
       "Calendars and search engines can then read the date. They don’t have to guess whether “04/05” means April or May.",
-      {h:"Your turn 4 · works on a phone · about 3 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Add the seed swap line to your scratch page. The Preview shows ordinary text: `datetime` is for software, not for readers.",
         "Change it to a date of your own, such as your next birthday. Write `datetime` as year-month-day with two digits for the month and the day, like `2026-09-03`."
@@ -763,7 +759,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use the new elements in a short text of your own.", tasks:[
-     {t:"A short review (works on a phone, about 15 minutes)", how:[
+     {t:"A short review", how:[
        "In your scratch page, delete everything except the first line.",
        "Write a short review of a book, a film or a café, about 80 words, with an `<h1>` and two paragraphs.",
        "Use `<cite>` for the title of the book or film, or `<b>` for the café’s name. Use `<em>` for one word you would stress when speaking. Use `<strong>` for one important warning or tip.",
@@ -788,19 +784,18 @@ ICA.addUnit({
    learn:[
     {h:"Anatomy of a link", body:[
       {lead:"Links are what make the web a web. One element does it: `<a>`."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. All four **Your turn** tasks **work on a phone**, in your scratch page.",
       "The [[anchor]] element, `<a>`, turns its content into a link. The [[href]] attribute (“hypertext reference”) says where the link goes. You wrote one in Unit 1:",
       {code:'<p>See our <a href="menu.html">full menu</a>\n  before you visit.</p>', lang:"html"},
       "Only “full menu” is a link. The words inside `<a>` are the **link text**: the part people see, tap and hear read aloud. Without `href`, an `<a>` isn’t a link at all.",
       "You can also put an image inside a link, as a logo that leads to the home page often is. Then the image’s alt text becomes the link text (Lesson 7).",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, and delete everything except the first line.",
         "Type `<p>Read the <a href=\"https://developer.mozilla.org/\">MDN Web Docs</a> about HTML.</p>`.",
         "In the Preview, **MDN Web Docs** should be blue and underlined: the browser’s default look for a link.",
         "Tap the link. Nothing opens: the Web Lab keeps every link inside the Lab, so that you never lose your code. On a real page, it would open MDN."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Where a link can point", body:[
       "The value of `href` is an address. There are several kinds:",
@@ -821,7 +816,7 @@ ICA.addUnit({
       "Any element with an `id` can be a link target. `id` is an attribute that gives one element a name. This is how a “Skip to opening hours” link, or a table of contents at the top of a long page, works:",
       {code:'<a href="#hours">Opening hours</a>\n…\n<h2 id="hours">Opening hours</h2>', lang:"html"},
       "The part after `#` is a [[url-fragment|fragment]]. It must match the `id` exactly, including capital letters. A fragment works from other pages too: `about.html#hours` opens about.html at that heading. Each `id` must be used only once on its page.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {code:'<p><a href="#hours">Jump to opening hours</a></p>\n<h2>Our story</h2>\n<p>We opened in 2019.</p>\n<h2 id="hours">Opening hours</h2>\n<p>Monday to Friday, 8 to 4.</p>', lang:"html", label:"Type this in your scratch page"},
       {ol:[
         "Type the five lines under your MDN line. The Preview should show the link at the top and two headings under it.",
@@ -833,7 +828,7 @@ ICA.addUnit({
       "`mailto:` opens the visitor’s email app with the address filled in. `tel:` lets phones offer to call. Write phone numbers in international format, with `+`, the country code and no spaces, so they work from anywhere. Show a readable version as the link text:",
       {code:'<p>Call us: <a href="tel:+442079460123">+44 20 7946 0123</a></p>\n<p><a href="mailto:hello@example.org">Email the café</a></p>', lang:"html"},
       {warn:"An email address in a `mailto:` link is visible in the page’s code, and automated tools collect addresses from web pages to send spam. Many sites use a contact form or a shared address instead of a personal one."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Add the two lines from the box above to your scratch page. The Preview should show two links.",
         "Change the phone link to a number in your own country. For example, a Japanese number that starts 03 becomes `tel:+81` followed by the number without its first 0: `tel:+81312345678`. Keep the readable version as the link text."
@@ -854,7 +849,7 @@ ICA.addUnit({
         "Say when a link opens a file rather than a page, and give its type and size: “(PDF, 2 MB)”."
       ]},
       "WCAG 2.2 success criterion 2.4.4, “Link Purpose (In Context)”, asks that a link’s purpose is clear from its text or from what is around it. Clear link text on its own is the friendliest way to meet it.",
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Add this weak line to your scratch page: `<p>To see our menu, <a href=\"menu.html\">click here</a>.</p>`.",
         "Rewrite it so that the link text says where it goes, for example `<p>See our <a href=\"menu.html\">full menu</a>.</p>`. In the Preview, only **full menu** should be a link."
@@ -900,7 +895,7 @@ ICA.addUnit({
       {id:"t2u2-l4-x9", type:"explain", q:"A page says: “To see our menu, click here.” Explain why “click here” is weak link text, and how to fix it.", after:4, size:"2–3 sentences", hint:"How do people usually meet links: in the middle of a sentence, or on their own?", model:"People usually meet links out of context: sighted visitors scan the page for links, and screen reader users often call up a list of every link. A list full of “click here” tells them nothing about where each one goes. The fix is to put the meaning in the link words themselves, as in “See our full menu”, without adding “link”, which screen readers already announce. If the link opens a file, say its type and size, such as “(PDF, 2 MB)”.", points:["Says links are often met out of context (scanning or a list of links)", "Says “click here” doesn’t say where the link goes", "Puts the destination in the link text itself", "Mentions not writing “link”, or saying the file type and size"]}
    ],
    apply:{intro:"Use every kind of link in one small page. On a computer, you can also build two real pages that link to each other.", tasks:[
-     {t:"A links page (works on a phone, about 10 minutes)", how:[
+     {t:"A links page", how:[
        "In your scratch page, delete everything except the first line.",
        "Write a short page for a club or café. Add one link to another website (with `https://`) and one link to a page of the same site, such as `events.html`. Add one `tel:` link and one `mailto:` link.",
        "Add a “Jump to” link at the top that points to a heading lower down, which has a matching `id`.",
@@ -928,16 +923,15 @@ ICA.addUnit({
    learn:[
     {h:"The img element", body:[
       {lead:"An image is a separate file. The `<img>` element tells the browser which file to fetch and what it shows."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. All four **Your turn** tasks **work on a phone**.",
       {code:'<img src="images/lemon-cake.jpg"\n     alt="A slice of lemon cake with white icing"\n     width="1200" height="900">', lang:"html"},
       "`<img>` is a void element (Lesson 2): everything is in its attributes. [[src]] is the image file’s address, written exactly like an `href` (Lesson 6). The [[alt-attribute|alt]] attribute is the text alternative. A screen reader reads it aloud, search engines use it, and the browser shows it when the image can’t load. `width` and `height` come later in this lesson.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, and delete everything except the first line.",
         "Type `<img src=\"tomatoes.jpg\" alt=\"A basket of red tomatoes\">`. The Lab has no file called tomatoes.jpg, so the Preview shows the alt words instead: **A basket of red tomatoes**.",
         "Delete the whole alt attribute. Now the Preview shows only a small broken-picture icon. A screen reader user would get nothing useful, or the file name. Put the alt back."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Writing good alt text", body:[
       {list:[
@@ -951,20 +945,20 @@ ICA.addUnit({
       "Some images add nothing that the text doesn’t already say: a decorative swirl, a photo that only sets the mood, or an icon next to a word that says the same thing. Give these a [[decorative-image|decorative]] empty alt, `alt=\"\"`, with no space between the quotes. Screen readers then skip them.",
       {warn:"Never leave `alt` out completely. MDN notes that with no alt at all, some screen readers announce the file name instead, which might be “IMG_20260314_0932.jpg”. An empty alt and a missing alt mean different things."},
       "For alt text in documents and slides, see {{alt-text}}.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "You solved the challenge **Add an image with alt text** in Unit 1. Open it again: your answer is still there.",
       {ol:[
         "Imagine the tomato photo is now on a page about a cooking class for children. Rewrite the alt for that page, for example `alt=\"Tomatoes the children picked for Saturday’s class\"`.",
         "Press **Check**. It should still pass with “✓”: your alt describes the photo and still mentions tomatoes.",
         "Now try a weak alt, `alt=\"image\"`, and press **Check**. The Lab says that words like “image” or “photo” don’t help. Put your good alt back."
       ]},
-      {lab:"wl-image", t:"Challenge: Add an image with alt text (works on a phone)"}
+      {lab:"wl-image", t:"Challenge: Add an image with alt text"}
     ]},
     {h:"Size, captions and layout shift", body:[
       "Give every image its real `width` and `height` in pixels. The browser reads them before the image arrives and keeps a space of the right shape. So the text below doesn’t jump down when the picture appears. That jump is called **layout shift**, and on a phone it makes people tap the wrong thing.",
       "With CSS you’ll usually make images shrink to fit the screen (Unit 3), and the browser keeps the same proportions. A 1200 × 900 photo shown 400 pixels wide gets a space 300 pixels tall, because 900 ÷ 1200 × 400 = 300.",
       {warn:"Don’t use `width` and `height` to shrink a huge photo. A 6000-pixel camera image still downloads in full, however small it is shown. Make the file smaller first in a photo app; that can turn several megabytes into a few hundred kilobytes."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "You can see the kept space in the Lab. For this test only, use an empty alt, because Chrome shows the alt words instead of a space when an image is missing.",
       {ol:[
         "Under your tomato image, type `<img src=\"garden.jpg\" alt=\"\" width=\"300\" height=\"200\">` and then `<p>Text under the photo.</p>`.",
@@ -975,7 +969,7 @@ ICA.addUnit({
       "When an image has a caption, use `<figure>` and `<figcaption>`. They tie the image and its caption together in the code:",
       {code:'<figure>\n  <img src="images/garden.jpg"\n       alt="Raised vegetable beds with bean poles"\n       width="1200" height="800">\n  <figcaption>Volunteers built the beds in\n    April 2026.</figcaption>\n</figure>', lang:"html", weblab:"wl-first-page"},
       "The caption is visible to everyone; the alt is read instead of the image. They shouldn’t repeat each other: here the alt describes the picture, and the caption adds the story.",
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Type the figure from the box above into your scratch page. You can leave out the spaces at the start of lines.",
         "In the Preview, the alt words appear (there is no real photo) with the caption under them, and the whole figure is indented from the left."
@@ -1040,13 +1034,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Write alt text for real photos, and credit an image correctly.", tasks:[
-     {t:"Alt text for three photos (works on a phone, about 10 minutes)", how:[
+     {t:"Alt text for three photos", how:[
        "Pick three photos from your own camera roll.",
        "In your scratch page, add one `<img>` for each. Give it a lowercase file name without spaces (Unit 1, Lesson 5), its real `width` and `height`, and alt text for one specific page, such as a club’s events page. To see a photo’s size in pixels on Android, open it in the Gallery or Photos app and look at its details or information (the words differ between phones). On iPhone, swipe up on the photo.",
        "Put one of them in a `<figure>` with a `<figcaption>` that adds something the alt doesn’t say.",
        "Press **Check** until no **HTML · line** messages appear."
      ], write:"Your three alt texts."},
-     {t:"Credit a Creative Commons image (works on a phone, about 10 minutes)", how:[
+     {t:"Credit a Creative Commons image", how:[
        "Find one Creative Commons image on Wikimedia Commons or Openverse.",
        "In your scratch page, write a `<figure>` for it with good alt text. Add a `<figcaption>` that credits it with TASL: Title, Author, Source (as a link) and License (as a link)."
      ], write:"Your TASL credit."}
@@ -1066,7 +1060,6 @@ ICA.addUnit({
    learn:[
     {h:"Landmarks: the regions of a page", body:[
       {lead:"Most pages share the same big regions: a top bar, navigation, the main content, perhaps a sidebar, and a footer. HTML has an element for each."},
-      "**Time for this lesson:** about 15 minutes of reading and about 40 minutes of practice. All three **Your turn** tasks **work on a phone**, in the Web Lab.",
       {code:'<body>\n  <header>\n    <p>Hilltown Community Garden</p>\n    <nav>\n      <a href="index.html">Home</a>\n      <a href="plots.html">Plots</a>\n    </nav>\n  </header>\n  <main>\n    <h1>Volunteer days</h1>\n    <p>Every Saturday, 9 to 12.</p>\n  </main>\n  <footer>\n    <p>&copy; 2026 Hilltown Community Garden</p>\n  </footer>\n</body>', lang:"html", weblab:"wl-first-page"},
       {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="8" y="8" width="324" height="336" rx="8" stroke-width="2"/><rect class="d-gold" x="16" y="16" width="308" height="72" rx="6" stroke-width="2"/><text x="24" y="36" font-family="monospace">&lt;header&gt;</text><text class="s" x="316" y="36" text-anchor="end">banner</text><rect class="d-lup" x="24" y="46" width="292" height="34" rx="5" stroke-width="1.5"/><text x="32" y="68" font-family="monospace">&lt;nav&gt;</text><text class="s" x="308" y="68" text-anchor="end">navigation</text><rect class="d-sage" x="16" y="98" width="308" height="178" rx="6" stroke-width="2"/><text x="24" y="118" font-family="monospace">&lt;main&gt;</text><text class="s" x="316" y="118" text-anchor="end">main</text><rect class="d-panel" x="24" y="128" width="176" height="140" rx="5" stroke-width="1.5"/><text x="32" y="148" font-family="monospace">&lt;article&gt;</text><text class="s" x="32" y="172">makes sense alone:</text><text class="s" x="32" y="188">a post, an event,</text><text class="s" x="32" y="204">a recipe</text><rect class="d-rose" x="208" y="128" width="108" height="140" rx="5" stroke-width="1.5"/><text x="216" y="148" font-family="monospace">&lt;aside&gt;</text><text class="s" x="216" y="172">complementary:</text><text class="s" x="216" y="188">related links,</text><text class="s" x="216" y="204">a short bio</text><rect class="d-gold" x="16" y="286" width="308" height="50" rx="6" stroke-width="2"/><text x="24" y="316" font-family="monospace">&lt;footer&gt;</text><text class="s" x="316" y="316" text-anchor="end">contentinfo</text></svg>', alt:"A page wireframe. At the top, a gold header box labeled banner contains a lupine nav box labeled navigation. Below, a sage main box labeled main holds two boxes. One is an article box, for content that makes sense alone, such as a post, an event or a recipe. The other is a rose aside box, labeled complementary, for related links or a short bio. At the bottom is a gold footer box labeled contentinfo.", cap:"Each region element becomes a landmark that screen readers can list and jump to. The small labels are the landmark names that screen readers use."},
       {table:[
@@ -1078,14 +1071,14 @@ ICA.addUnit({
         ["`<footer>`","Copyright, contact details, small print","contentinfo (same condition as header)"]
       ]},
       "Screen readers can list a page’s [[landmark|landmarks]] and jump straight to one, much as they do with headings. So someone can go straight to `<main>` without hearing the logo and the menu that repeat on every page. Like headings, these elements change almost nothing in how the page looks.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "The Web Lab challenge **Page landmarks** is a book club page built from `<div>` elements: plain boxes with no meaning (more about them in the next section). Each `class=\"…\"` is a name for CSS (Unit 3); you can keep or delete them.",
       {ol:[
         "Open **Page landmarks** (the Practice link below).",
         "Change `<div class=\"top\">` to `<header>` and its closing `</div>` to `</header>`. Do the same for the links (`<nav>`), the middle part (`<main>`) and the bottom part (`<footer>`). Change both tags each time.",
         "Press **Check**. You should see “✓” and five green ticks. If a message says the order is wrong, check that each closing tag comes before the next opening tag."
       ]},
-      {lab:"wl-semantic", t:"Challenge: Page landmarks (works on a phone)"}
+      {lab:"wl-semantic", t:"Challenge: Page landmarks"}
     ]},
     {h:"article, section, div and span", body:[
       "Inside `<main>`, three elements group content. They are easy to confuse:",
@@ -1095,18 +1088,18 @@ ICA.addUnit({
         "`<div>`: no meaning at all. It is a box you use when you need to wrap something for styling or layout, and no meaningful element fits. `<span>` (Lesson 3) is the same idea inside a line of text."
       ]},
       "A quick test: if you would naturally give it a heading, it is probably a `<section>` or an `<article>`. If it could be printed alone and still make sense, it’s an `<article>`. If neither, a `<div>` is honest. A page built only from `<div>` elements works, but it gives software nothing to work with. Some people call that “div soup”.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {code:'<main>\n  <h1>Events</h1>\n  <article>\n    <h2>Seed swap</h2>\n    <p>Bring seeds, take seeds.</p>\n  </article>\n  <article>\n    <h2>Pizza night</h2>\n    <p>Bake in the garden oven.</p>\n  </article>\n</main>', lang:"html", label:"Type this in your scratch page"},
       {ol:[
         "Open your scratch page, **Your first page**, delete everything except the first line, and type the code above.",
         "The Preview should show a heading **Events** and two smaller headings, each with a paragraph. It looks exactly as it would without `<main>` and `<article>`: their value is in what they tell software.",
         "Add a third event of your own, as another `<article>` with an `<h2>` and a `<p>`, before `</main>`."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"A whole page with regions", body:[
       "Now put the regions together. Most pages have this shape: a `<header>` with the site name and a `<nav>`, then one `<main>`, then a `<footer>`. An `<aside>`, if there is one, usually goes inside `<main>` next to the content it relates to, or between `<main>` and `<footer>`.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, above `<main>`, add a `<header>`. Put a `<p>` with the site name in it, and a `<nav>` with two links, as in the box at the top of this lesson.",
         "Under `</main>`, add a `<footer>` with `<p>&copy; 2026</p>` and your club’s name.",
@@ -1145,7 +1138,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Give a page of your own its regions.", tasks:[
-     {t:"Regions for your own page (works on a phone, about 15 minutes)", how:[
+     {t:"Regions for your own page", how:[
        "In your scratch page, start from your text from Lesson 4 or Lesson 5 (paste it from your notes in the Apply tab), or write a new short page.",
        "Wrap the site name and a small menu of two or three links in `<header>` and `<nav>`, your content in `<main>`, and a copyright line in `<footer>`.",
        "Inside `<main>`, use `<section>` for parts with their own heading, or `<article>` for complete pieces such as events.",
@@ -1167,7 +1160,6 @@ ICA.addUnit({
    learn:[
     {h:"Tables are for data", body:[
       {lead:"A table is for information with rows and columns, where each cell is understood through its row and its column."},
-      "**Time for this lesson:** about 15 minutes of reading and about 40 minutes of practice. All three **Your turn** tasks **work on a phone**, in the Web Lab.",
       "A bus timetable, a price comparison and sports results are all tables. If the information would make sense in a spreadsheet, with headings across the top or down the side, it is probably a data table.",
       {h:"Not for layout"},
       "Before CSS layout was reliable, people built whole page designs out of invisible tables: a logo in one cell, a menu in another. Don’t. MDN gives three reasons. Screen readers announce layout tables as data, which is confusing. The code is hard to maintain. And tables don’t adapt to small screens. CSS layout (Unit 3) does the job properly."
@@ -1181,13 +1173,13 @@ ICA.addUnit({
         "`<td>` is a **t**able **d**ata cell. The cells in a row go inside its `<tr>`, from left to right."
       ]},
       "Browsers draw no lines around the cells by default. The columns line up, but the table looks like plain text in a grid. CSS can add lines and colors later (Unit 3).",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open your scratch page, **Your first page**, delete everything except the first line, and type the table from the box above. You can leave out the spaces at the start of lines.",
         "The Preview should show two rows: **Monday 8:00** and **Saturday 9:00**, with the times lined up in a column.",
         "Add a third row for **Sunday** and **Closed**: a new `<tr>` with two `<td>` cells, before `</table>`. It should appear under Saturday."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Header cells, scope and a caption", body:[
       "Your table has a problem: nothing says what the columns are. Add a row of **header cells** at the top with `<th>`, a **t**able **h**eader cell. Browsers show header cells in bold and centered. More importantly, screen readers know that they name the other cells.",
@@ -1199,7 +1191,7 @@ ICA.addUnit({
       ]},
       {tip:"Long tables often group their rows: `<thead>` wraps the header row and `<tbody>` wraps the rest. They help with styling, but you don’t need them for a small table."},
       "Keep tables small and simple, especially for phones. Use three or four columns and one value in each cell. Put the unit in the header, as in “Price (€)”, not in every cell. A specific caption, such as “Bus times from Mill Lane, weekdays”, tells people more than “Schedule”.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "The Web Lab challenge **A data table** is a small opening-hours table, like yours.",
       {ol:[
         "Open **A data table** (the Practice link below).",
@@ -1207,8 +1199,8 @@ ICA.addUnit({
         "Add a third row: `<tr><td>Sunday</td><td>Closed</td></tr>`, before `</table>`.",
         "Press **Check**. You should see “✓” and three green ticks."
       ]},
-      {lab:"wl-table", t:"Challenge: A data table (works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {lab:"wl-table", t:"Challenge: A data table"},
+      {h:"Your turn 3"},
       {ol:[
         "Go back to your scratch page. Above the Monday row, add a header row: `<tr><th scope=\"col\">Day</th><th scope=\"col\">Opens</th></tr>`.",
         "Make each day a row header: change `<td>Monday</td>` to `<th scope=\"row\">Monday</th>`, and the same for Saturday and Sunday.",
@@ -1244,7 +1236,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a table for information you really use.", tasks:[
-     {t:"A table of your own (works on a phone, about 15 minutes)", how:[
+     {t:"A table of your own", how:[
        "Choose real information with rows and columns: a weekly plan, prices you compare, a training schedule.",
        "In your scratch page, build it with a `<caption>`, a header row of `<th scope=\"col\">` cells, and a `<th scope=\"row\">` at the start of each row.",
        "Keep it small: three or four columns read best on a phone.",
@@ -1267,7 +1259,6 @@ ICA.addUnit({
    learn:[
     {h:"Forms: labels first", body:[
       {lead:"Forms collect information: a sign-up, a search, a booking request. Every field needs a label that says what to enter."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. All three **Your turn** tasks **work on a phone**, in the Web Lab.",
       "Each field in a form is a [[form-control|form control]]: a text box, a checkbox, a button. Every control needs a [[label-element|label]], the visible text that says what to enter:",
       {code:'<form>\n  <label for="email">Email address</label>\n  <input type="email" id="email" name="email">\n  <button>Sign up</button>\n</form>', lang:"html", weblab:"wl-form"},
       {list:[
@@ -1280,14 +1271,14 @@ ICA.addUnit({
       "The `for`–`id` connection does three things. Tapping the label puts the cursor in the field, or checks a checkbox (the warm-up). Screen readers read the label when the field is in use. And people who control their device by voice can say the label’s words to reach the field.",
       {warn:"A `placeholder` is the gray hint text inside an empty box. It is **not** a label. It disappears as soon as someone types, it often has low contrast, and screen readers don’t always read it. MDN: don’t use it instead of a `<label>`. If you use one at all, use it for an example, such as “e.g. 07700 900123”, next to a real label."},
       "Giving every control a label meets WCAG 2.2 success criterion 3.3.2, “Labels or Instructions”.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "The Web Lab never really sends a form: it blocks sending, so pressing a form’s button in the Preview does nothing there. Tapping labels works normally.",
       {ol:[
         "Open the challenge **A labeled form field** (the Practice link below). Inside `<form>`, type the label, the input and the button from the first box in this lesson, but make the label say **Email** and the button say **Join**.",
         "In the Preview, tap the word **Email**. The cursor should jump into the box: the label is connected.",
         "Press **Check**. You should see “✓” and four green ticks."
       ]},
-      {lab:"wl-form", t:"Challenge: A labeled form field (works on a phone)"}
+      {lab:"wl-form", t:"Challenge: A labeled form field"}
     ]},
     {h:"Checkboxes and switch attributes", body:[
       "A checkbox is an `<input>` with `type=\"checkbox\"`. Its label usually comes after it:",
@@ -1300,7 +1291,7 @@ ICA.addUnit({
         "`reversed`, from Lesson 4, makes a numbered list count down."
       ]},
       {warn:"`checked=\"false\"` does **not** uncheck a checkbox. The attribute is there, so it is on, whatever its value says. To turn it off, remove the whole attribute."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Open your scratch page, **Your first page**, delete everything except the first line, and type the two checkbox lines from the box above.",
         "Tap the words **Send me the newsletter**. The box should check. Tap again to uncheck it.",
@@ -1308,7 +1299,7 @@ ICA.addUnit({
         "Change it to `checked=\"false\"`. The box is **still** checked: the value doesn’t matter. Remove the whole attribute, and the box starts empty.",
         "Add `disabled` instead. The box turns gray, and tapping the box or its label does nothing. Remove `disabled`."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Input types", body:[
       "The `type` attribute changes what an `<input>` is. On many phones, it also changes which keyboard appears:",
@@ -1325,7 +1316,7 @@ ICA.addUnit({
       "Radio buttons work as a group. All the buttons in a group share the same `name`, so choosing one clears the others. Each button still has its own `id` and its own label:",
       {code:'<input type="radio" id="am" name="session">\n<label for="am">Morning</label>\n<input type="radio" id="pm" name="session">\n<label for="pm">Afternoon</label>', lang:"html"},
       "For longer text, such as a message, there is `<textarea>`; for a drop-down list there is `<select>`. Both get a label in the same way; the Codex entry {{html-forms}} shows them.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your scratch page, under the checkbox, add a labeled field for each type: `email`, `tel` and `date`. For example: `<label for=\"phone\">Phone</label>` then `<input type=\"tel\" id=\"phone\" name=\"phone\">`.",
         "On a phone, tap into each field in turn. The **email** field should bring a keyboard with an @ key, the **tel** field a number keypad, and the **date** field a date picker. (Keyboards differ a little between phones.)",
@@ -1364,7 +1355,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a small form for something real, and check every label.", tasks:[
-     {t:"A booking form (works on a phone, about 15 minutes)", how:[
+     {t:"A booking form", how:[
        "In your scratch page, delete everything except the first line, and start a `<form>`.",
        "Add a labeled name field (`text`) and a labeled email field (`email`) with `required`.",
        "Add a group of two or three radio buttons for a choice, such as a time or a size, all with the same `name`.",
@@ -1387,7 +1378,7 @@ ICA.addUnit({
    learn:[
     {h:"Validating your HTML", body:[
       {lead:"Browsers repair mistakes silently, so you need a tool that doesn’t."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. All three **Your turn** tasks **work on a phone** and need an internet connection. The keyboard check at the end needs a computer.",
+      "The keyboard check at the end needs a computer.",
       "In Lesson 3 you used a [[validator]] to check a page’s skeleton. Now you use it for the whole page. The best known is free: **the W3C Markup Validation Service** at [validator.w3.org](https://validator.w3.org/).",
       "It has three tabs. **Validate by URI** checks a page that is already online (URI is another word for a web address). **Validate by File Upload** checks a file from your device. **Validate by Direct Input** checks code that you paste. For Direct Input, paste the whole page, from the doctype to `</html>`.",
       "It catches the mistakes you can’t see:",
@@ -1411,7 +1402,7 @@ ICA.addUnit({
         "“Skipping 1 heading level” means level 3 is missing between them.",
         "The fix: make “Chocolate cake” an `<h3>`. The line number in the message tells you where it is."
       ]},
-      {h:"Your turn 1 · works on a phone, needs internet · about 10 minutes"},
+      {h:"Your turn 1, needs internet"},
       "This page has three mistakes on purpose. You will find them with the validator.",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Recipe book</title>\n</head>\n<body>\n<h1>Recipe book</h1>\n<h2>Desserts</h2>\n<h4>Chocolate cake</h4>\n<p>Our <strong>favorite cake.</p>\n<img src="cake.jpg">\n</body>\n</html>', lang:"html", label:"Broken on purpose", weblab:"wl-first-page"},
       {ol:[
@@ -1420,7 +1411,7 @@ ICA.addUnit({
         "Read the list of errors. One is the heading message above. Others are about `strong` (it is opened but never closed) and about the `img` (it has no `alt` attribute). There may be more than three messages, because one mistake can cause others.",
         "Write down the line number of each error before you look at the next card."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page (works on a phone)"}
+      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
     ]},
     {h:"Fix, then check again", body:[
       "Here is what was wrong, line by line:",
@@ -1430,7 +1421,7 @@ ICA.addUnit({
         ["12","`<strong>` is never closed, so the bold continues","`<p>Our <strong>favorite</strong> cake.</p>`"],
         ["13","`<img>` has no `alt` attribute","`<img src=\"cake.jpg\" alt=\"A slice of chocolate cake\">`"]
       ]},
-      {h:"Your turn 2 · works on a phone, needs internet · about 8 minutes"},
+      {h:"Your turn 2, needs internet"},
       {ol:[
         "In the Lab, fix the **first** error only. Copy the page again, paste it into the validator (the box still holds your old code: select it all and paste over it) and press **Check**.",
         "Notice that the list got shorter, perhaps by more than one message.",
@@ -1450,7 +1441,7 @@ ICA.addUnit({
         "**Zoom:** zoom to 200%. Can you still read and use everything?"
       ]},
       "Free automated checkers help too, such as WAVE (from WebAIM) and the Lighthouse panel in Chrome’s developer tools. They can’t judge meaning either, so they find only some of the problems. The checklist above, done by a person, finds what they miss.",
-      {h:"Your turn 3 · works on a phone, needs internet · about 8 minutes"},
+      {h:"Your turn 3, needs internet"},
       {ol:[
         "In your fixed recipe page, change the alt to `alt=\"photo\"`. Before `</body>`, add `<p><a href=\"cakes.html\">Click here</a> for more cakes.</p>`.",
         "Validate the page again. It should still report **no errors**: both changes break no rule.",
@@ -1490,7 +1481,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Check a page you built in this unit, with the validator and with your own eyes.", tasks:[
-     {t:"Validate a page of your own (works on a phone, needs internet, about 15 minutes)", how:[
+     {t:"Validate a page of your own (needs internet)", how:[
        "Take one page you made in this unit, for example your booking form or your page with regions. Make sure it has the full skeleton from Lesson 3.",
        "Paste it into **Validate by Direct Input** and press **Check**.",
        "Fix the first error, check again, and repeat until it reports no errors. Read any warnings."

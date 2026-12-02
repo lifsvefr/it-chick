@@ -29,7 +29,6 @@ ICA.addUnit({
     learn:[
       {h:"A machine that follows instructions", body:[
         {lead:"A computer is a machine that takes in information, follows a list of instructions to change it, keeps it, and gives you a result."},
-        "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
         "This is the first lesson of the unit, so it starts from zero. You only need the phone, tablet or computer you are reading on.",
         "Think of a cook working from a recipe. Ingredients come in. The cook follows the recipe step by step. Some things go into the fridge for later. A finished dish comes out. A [[computer]] does the same kind of work. Its ingredients are numbers, letters, pictures and sounds. Its recipe is a **program**: a precise list of instructions written by people.",
         "The precise version: a computer is an electronic device that takes in [[input]], **processes** it by following stored instructions, **stores** data, and produces [[output]]. Two things make it different from a toaster. First, it is **programmable**: load different instructions and the same machine becomes a word processor, a video player or a map. Second, it works on **data** of any kind. Inside it, everything (text, photos, music, maps) is turned into numbers. Lesson 5 shows how.",
@@ -47,7 +46,7 @@ ICA.addUnit({
         {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t1u1-l1-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="9.4" y="12" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="35" text-anchor="middle">Input</text><text class="s" x="94.4" y="54" text-anchor="middle">keyboard, mic, camera</text><path class="d-ink" d="M94.4,67 L94.4,94" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-rose" x="9.4" y="98" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="121" text-anchor="middle">Processing</text><text class="s" x="94.4" y="140" text-anchor="middle">CPU follows the program</text><path class="d-ink" d="M94.4,153 L94.4,180" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-sage" x="9.4" y="184" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="207" text-anchor="middle">Output</text><text class="s" x="94.4" y="226" text-anchor="middle">screen, speaker, printer</text><rect class="d-gold" x="222.9" y="80" width="107.7" height="90" rx="10" stroke-width="2"/><text x="276.7" y="106" text-anchor="middle">Storage</text><text class="s" x="276.7" y="128" text-anchor="middle">keeps files</text><text class="s" x="276.7" y="144" text-anchor="middle">with the</text><text class="s" x="276.7" y="160" text-anchor="middle">power off</text><path class="d-ink" d="M181.3,114 L219.1,114" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><path class="d-ink" d="M221,136 L183.2,136" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><text class="s" x="201.2" y="106" text-anchor="middle">save</text><text class="s" x="201.2" y="154" text-anchor="middle">open</text></svg>', alt:"Diagram: Input flows down into Processing, and Processing flows down to Output. Beside Processing sits Storage: Processing saves to Storage and opens from Storage, shown by two arrows in opposite directions.", cap:"The four jobs. Processing is in the middle: it takes input, saves to and opens from storage, and sends results to output."},
         {ex:"Amara takes a photo of a receipt for her small business.\n**Input:** the camera sensor captures light. Her tap on the shutter button is input too.\n**Processing:** the phone’s processor turns the sensor readings into a picture, sharpens it and makes the file smaller.\n**Storage:** the photo is saved to the phone’s storage, so it is still there tomorrow.\n**Output:** the photo appears on the screen. Later she sends it by email, which is output to another computer.", label:"Worked example"},
         "Some parts do two jobs. A **touchscreen** is both input (it senses your finger) and output (it shows the picture). A **network connection** is both: messages come in and go out. That is normal. The four jobs describe what is happening, not which box a part is in.",
-        {h:"Your turn 1 · works on a phone · about 5 minutes"},
+        {h:"Your turn 1"},
         "Watch the four jobs happen on your own device.",
         {ol:[
           "Open your camera app and take a photo of anything near you.",
@@ -74,7 +73,7 @@ ICA.addUnit({
           "A [[web-browser|web browser]] is the app you use to open websites, such as Chrome, Safari, Edge or Firefox. Each website you have open in it is in its own [[browser-tab|tab]]: one open page inside the browser. You can have many tabs open at once and switch between them."
         ]},
         {warn:"A common mix-up: “My laptop is slow, so the hardware is old.” Often the cause is software: too many apps or tabs open, a stuck update, or something running in the background. Lessons 9 and 10 show how to check before blaming (or replacing) the hardware."},
-        {h:"Your turn 2 · works on a phone · about 5 minutes"},
+        {h:"Your turn 2"},
         "Find out which operating system your device runs, and which version. You will need this in many later lessons.",
         {list:[
           "**iPhone:** open **Settings → General → About**. Note the **Model Name** and the **iOS Version**.",
@@ -84,7 +83,7 @@ ICA.addUnit({
           "**Chromebook:** select the time (bottom-right), then the **Settings** gear, then **About ChromeOS**. Note the version."
         ]},
         "**What you should have:** a model name and an OS name with a version number, for example “iPhone, iOS 27” or “Samsung Galaxy phone, Android 16”. Your numbers will differ. If it says **Windows 10**, note that too. Free security updates for Windows 10 ended on October 14, 2025. For now, open **Settings → Update & Security → Windows Update** and install anything waiting. Lesson 7 explains more.",
-        {h:"Your turn 3 · works on a phone · about 3 minutes"},
+        {h:"Your turn 3"},
         "Open your web browser and add one tab.",
         {list:[
           "**Safari on iPhone:** tap the tabs button (two overlapping squares) at the bottom, then tap **+**.",
@@ -177,10 +176,10 @@ ICA.addUnit({
       {id:"t1u1-l1-x7", type:"explain", q:"Explain to a friend why asking “which of the four jobs is failing?” is a good first step when a device misbehaves. Use one example.", prompt:"Every device does four jobs…", hint:"Name the four jobs, then think about what a black screen with a working start-up sound tells you.", model:"Every device does four jobs. Input brings information in. Processing follows instructions to work on it. Storage keeps it for later. Output gives you the result. If you work out which job is failing, you know where to look first instead of guessing. For example, a laptop’s screen stays black, but you hear the start-up sound. Processing is clearly working, so the problem is output: check the screen, its brightness or the display cable.", points:["Names the four jobs: input, processing, storage, output", "Says it tells you where to look first instead of guessing", "Gives an example and matches it to the right job"]}
     ],
     apply:{
-      intro:"Use the four-jobs model on the world around you. Both tasks work on a phone, with a note app or paper.",
+      intro:"Use the four-jobs model on the world around you.",
       tasks:[
-        {t:"Make a four-jobs map of your device (works on a phone, about 10 minutes)", how:["In a note, write four headings: Input, Processing, Storage, Output.","Under each heading, list every part of your device you can find. Include buttons, sensors and wireless connections.","Mark any part that does two jobs, such as a touchscreen.","Compare with this list for a typical phone. Input: touchscreen, microphone, cameras, buttons, fingerprint or face sensor. Processing: the processor. Storage: the built-in storage, a memory card if it has one. Output: screen, speaker, vibration, the headphone or charging port if it carries sound."], write:"Your four-jobs map."},
-        {t:"Count the computers in your day (works on a phone, a few minutes over one day)", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. Most people find at least six."], write:"Your list, with one input and one output for each."}
+        {t:"Make a four-jobs map of your device", how:["In a note, write four headings: Input, Processing, Storage, Output.","Under each heading, list every part of your device you can find. Include buttons, sensors and wireless connections.","Mark any part that does two jobs, such as a touchscreen.","Compare with this list for a typical phone. Input: touchscreen, microphone, cameras, buttons, fingerprint or face sensor. Processing: the processor. Storage: the built-in storage, a memory card if it has one. Output: screen, speaker, vibration, the headphone or charging port if it carries sound."], write:"Your four-jobs map."},
+        {t:"Count the computers in your day (a few minutes over one day)", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. Most people find at least six."], write:"Your list, with one input and one output for each."}
       ],
       proof:"Your device’s model and operating system version. A four-jobs map with at least two parts under each heading. Your list of the computers you used in one day."
     },
@@ -202,7 +201,6 @@ ICA.addUnit({
     learn:[
       {h:"The processor (CPU): the cook", body:[
         {lead:"The [[cpu|central processing unit (CPU)]], or processor, is the part that carries out the instructions."},
-        "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
         "Back to the kitchen from Lesson 1. The CPU is the cook. It reads one instruction at a time and does it, very fast. Examples of instructions are “add these two numbers”, “copy this from here to there” and “if this is bigger, go to that step”. Everything a computer does is built from billions of these tiny steps.",
         "Two numbers describe a processor on a spec sheet (the list of parts on a store page or box):",
         {list:[
@@ -232,7 +230,7 @@ ICA.addUnit({
         {ex:"Tomás says: “My phone has 256 GB of memory.” His phone box says **256 GB**. That number is **storage**. His phone’s RAM is a much smaller number that the box may not even mention.\n\nHana’s laptop is slow with thirty tabs open. Deleting vacation videos (storage) won’t help much. Closing tabs and apps (freeing RAM) will.", label:"Worked example"},
         {key:"RAM is the countertop; storage is the pantry. Not enough RAM makes a device slow; not enough storage stops it saving and updating."},
         "One more detail. When RAM is full, the operating system moves some of it into storage for a while. This is called **swap** (or paging). It keeps things working but slows them down. On a phone, the system may close apps you are not using instead. So when you go back to one, it starts again from the beginning.",
-        {h:"Your turn 1 · works on a phone · about 5 minutes"},
+        {h:"Your turn 1"},
         "Find how much RAM and storage your device has.",
         {list:[
           "**iPhone:** **Settings → General → About**. **Capacity** is the storage and **Available** is the free part. Apple doesn’t show RAM in Settings.",
@@ -244,7 +242,7 @@ ICA.addUnit({
           "**Chromebook:** open the **Diagnostics** app (press the Launcher key and type “Diagnostics”) to see memory. Storage is at **Settings → System preferences → Storage management**."
         ]},
         "**Check:** if you found both numbers, the storage number should be many times bigger than the RAM number, for example 8 GB of RAM and 256 GB of storage. If you have an iPhone, you will only find the storage. That is expected.",
-        {h:"Your turn 2 · works on a phone · about 3 minutes"},
+        {h:"Your turn 2"},
         "Use the numbers you found. Divide the storage by the RAM.",
         {ex:"A phone has 8 GB of RAM and 256 GB of storage.\n256 ÷ 8 = 32.\nThe storage is 32 times bigger than the RAM.", label:"Worked example"},
         "Now do it with your own numbers. **What you should get:** a number bigger than 1, usually between 8 and 100. If you got a number below 1, you divided the wrong way around. If you have an iPhone, or you couldn’t find your RAM, use the example phone above and check you also get 32."
@@ -258,7 +256,7 @@ ICA.addUnit({
           ["Slow even with almost nothing open, and storage is nearly full","Both: no room left for swap","Free up storage first, then restart"]
         ]},
         {ex:"Kenji’s laptop has **16 GB** of RAM. In this example, the operating system uses about **4 GB**, his video call about **2 GB**, and each browser tab about **0.5 GB**. (Real tabs vary a lot.)\nRoom left for tabs: 16 − 4 − 2 = 10 GB.\nNumber of tabs: 10 ÷ 0.5 = **20 tabs** before RAM is full.", label:"Worked example: a RAM budget"},
-        {h:"Your turn 3 · works on a phone · about 4 minutes"},
+        {h:"Your turn 3"},
         "Count the tabs open in your phone’s web browser, then close the ones you no longer need.",
         {list:[
           "**Safari on iPhone:** tap the tabs button (two squares). The screen shows all your tabs, and the number appears at the top or bottom. Close one with its **×**.",
@@ -299,7 +297,7 @@ ICA.addUnit({
     apply:{
       intro:"Write down the key numbers of the device you use most. You will use them again in later lessons. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
       tasks:[
-        {t:"Your device’s processor, RAM and storage (works on a phone, about 5 minutes)", how:{
+        {t:"Your device’s processor, RAM and storage", how:{
           win:["These steps are for Windows 11. Windows 10 is very similar. Open **Settings → System → About**. Under **Device specifications**, note **Processor** and **Installed RAM**.","Open **Settings → System → Storage** and note the total size and how much is used."],
           mac:["Click the **Apple menu → About This Mac**. Note the **Chip** (or **Processor**) and **Memory**.","Open **Apple menu → System Settings → General → Storage** and note the total and the space available."],
           chromeos:["Open the **Diagnostics** app (press the Launcher key and type “Diagnostics”). It shows the CPU, memory (RAM) and battery.","Open **Settings → System preferences → Storage management** and note how much is used and free. If you can’t find it, type “storage” in the search box at the top of Settings."],
@@ -326,7 +324,7 @@ ICA.addUnit({
     learn:[
       {h:"Two kinds of storage drive", body:[
         {lead:"Storage comes in two main kinds: drives with spinning disks, and drives made of memory chips."},
-        "**Time for this lesson:** about 10 minutes of reading and about 50 minutes of practice. Your turn 1 and 2 **work on a phone**. Your turn 3 is quicker with a laptop, but a phone works too.",
+        "Your turn 3 is quicker with a laptop, but a phone works too.",
         {list:[
           "A [[hdd|hard disk drive (HDD)]] stores data on spinning metal disks. A tiny arm moves across them to read and write, a little like a record player. The moving parts make it slower and easier to damage. But it gives a lot of space for the price.",
           "A [[ssd|solid-state drive (SSD)]] stores data in **flash memory** chips with no moving parts. USB sticks and phone storage use the same kind of chips. An SSD is much faster and silent, and it survives bumps better."
@@ -342,7 +340,7 @@ ICA.addUnit({
         {fig:'<svg viewBox="0 0 340 300"><rect class="d-panel" x="10" y="8" width="320" height="136" rx="10" stroke-width="1.5"/><text x="170" y="30" text-anchor="middle">Hard disk (HDD)</text><circle class="d-gold" cx="88" cy="88" r="42" stroke-width="2"/><circle class="d-panel" cx="88" cy="88" r="7" stroke-width="2"/><path class="d-ink" d="M158,52 L104,78" stroke-width="4"/><circle class="d-inkf" cx="158" cy="52" r="6"/><text class="s" x="188" y="70">spinning disk,</text><text class="s" x="188" y="88">moving arm</text><text class="s" x="188" y="110">slower; cheaper</text><text class="s" x="188" y="128">for lots of space</text><rect class="d-panel" x="10" y="156" width="320" height="136" rx="10" stroke-width="1.5"/><text x="170" y="178" text-anchor="middle">SSD (flash storage)</text><rect class="d-lup" x="28" y="198" width="30" height="40" rx="3" stroke-width="2"/><rect class="d-lup" x="66" y="198" width="30" height="40" rx="3" stroke-width="2"/><rect class="d-lup" x="104" y="198" width="30" height="40" rx="3" stroke-width="2"/><rect class="d-lup" x="142" y="198" width="30" height="40" rx="3" stroke-width="2"/><path class="d-ink" d="M24,250 L176,250" stroke-width="2"/><text class="s" x="188" y="212">memory chips,</text><text class="s" x="188" y="230">no moving parts</text><text class="s" x="188" y="252">much faster;</text><text class="s" x="188" y="270">in phones and</text><text class="s" x="188" y="286">most laptops</text></svg>', alt:"Diagram in two parts. Top: a hard disk, drawn as a spinning disk with a moving arm, labeled slower, moving parts, cheaper for lots of space. Bottom: an SSD, drawn as a row of chips, labeled faster, no moving parts, used in phones and most laptops.", cap:"A hard disk moves an arm over spinning disks. An SSD reads memory chips directly, which is why it is so much faster."},
         "Phones, tablets and many low-cost laptops use flash storage that is fixed onto the main board. Spec sheets may call it **eMMC** or **UFS**. It works like an SSD, but it usually can’t be upgraded later. So choose enough storage when you buy.",
         {tip:"For the drive the operating system runs from, an SSD makes the biggest difference to how fast a computer feels. Hard disks still make sense for large external backup drives."},
-        {h:"Your turn 1 · works on a phone · about 4 minutes"},
+        {h:"Your turn 1"},
         "Find out which kind of storage your device uses.",
         {list:[
           "**Phone or tablet (iPhone or Android):** you don’t need to look anything up. Every current phone and tablet uses flash storage, the same technology as an SSD.",
@@ -355,7 +353,7 @@ ICA.addUnit({
         "Storage that is nearly full causes trouble. Updates fail, the camera can’t save, and the device has no room for swap (Lesson 2). A simple rule of thumb: try to keep **at least a tenth** of your storage free. More is better.",
         "To compare devices of different sizes, work out the **percentage** that is free: what share of every 100 parts.",
         {ex:"Mei’s phone has **128 GB** of storage. **32 GB** is free.\nFree share: 32 ÷ 128 = 0.25.\nAs a percentage: 0.25 × 100 = **25% free**.\nThat is more than a tenth (10%), so she has room for now.", label:"Worked example: free space as a percentage"},
-        {h:"Your turn 2 · works on a phone · about 4 minutes"},
+        {h:"Your turn 2"},
         "Use the total storage and the free (or available) storage you noted in Lesson 2. If you didn’t note them, look again: **iPhone:** **Settings → General → About** (**Capacity** and **Available**). **Android:** **Settings → Storage** (Samsung: **Settings → Device care → Storage**). On a computer, use the storage settings from Lesson 2.",
         {ol:[
           "Divide the free space by the total.",
@@ -375,7 +373,7 @@ ICA.addUnit({
         "**Power** comes from a battery (in portable devices) or a power supply inside a desktop. **Cooling** matters because processors turn electricity into heat. Laptops use fans and thin metal pipes that carry heat away to **vents**: openings where air goes in and out. Phones and some thin laptops have no fan. They spread the heat through the case instead.",
         "When a chip gets too hot, it slows itself down to protect itself. You feel this as sudden slowness. A phone may also dim its screen or show a temperature warning.",
         {warn:"Keep vents clear. A laptop on a bed or cushion can’t breathe, so it slows down or overheats. A swollen battery, a burning smell or a device too hot to hold are reasons to stop using it and get help (Lesson 10)."},
-        {h:"Your turn 3 · works on a phone · about 4 minutes"},
+        {h:"Your turn 3"},
         "Find how your device gets rid of heat.",
         {list:[
           "**Laptop or desktop:** look at the bottom, the sides and the back for vents (rows of small slots or holes). Note where they are. With the computer on, hold your hand near one for a few seconds.",
@@ -416,7 +414,7 @@ ICA.addUnit({
     apply:{
       intro:"Put this lesson to work on the device you use most.",
       tasks:[
-        {t:"A storage and cooling check (works on a phone, about 5 minutes)", how:["Write the kind of storage your device uses (Your turn 1) and the percentage that is free (Your turn 2).","If less than 10% is free, write one thing you could remove. Don’t delete anything yet: Lesson 10 shows how to do it safely.","Write where your device’s vents are, or “no vents” for a phone or tablet.","Write one place where you often use the device that could block its cooling or make it hot (a bed, a sofa cushion, a sunny car dashboard). If there is none, write “none”."], write:"Storage type, % free, vents, and one risky place (or none)."}
+        {t:"A storage and cooling check", how:["Write the kind of storage your device uses (Your turn 1) and the percentage that is free (Your turn 2).","If less than 10% is free, write one thing you could remove. Don’t delete anything yet: Lesson 10 shows how to do it safely.","Write where your device’s vents are, or “no vents” for a phone or tablet.","Write one place where you often use the device that could block its cooling or make it hot (a bed, a sofa cushion, a sunny car dashboard). If there is none, write “none”."], write:"Storage type, % free, vents, and one risky place (or none)."}
       ],
       proof:"A note with your device’s storage type, the percentage of storage that is free, where its vents are, and one place where you will avoid using it."
     },
@@ -438,7 +436,6 @@ ICA.addUnit({
     learn:[
       {h:"Ports and peripherals", body:[
         {lead:"A port is a socket on a device where you plug in a cable."},
-        "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Everything **works on a phone**.",
         "A [[port]] is a socket where you plug something in. A [[peripheral]] is any extra device you connect: a mouse, keyboard, printer, monitor, external drive or headset. Here are the connections you meet most often:",
         {table:[
           ["Connection","What it looks like","Typical use"],
@@ -452,7 +449,7 @@ ICA.addUnit({
         {fig:'<svg viewBox="0 0 340 330"><rect class="d-rose" x="120" y="10" width="100" height="36" rx="18" stroke-width="2"/><text x="170" y="33" text-anchor="middle">USB-C</text><text class="s" x="170" y="66" text-anchor="middle">the same plug on every cable</text><rect class="d-panel" x="10" y="80" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="100">Cable 1</text><text class="s" x="24" y="116">charging only</text><rect class="d-panel" x="10" y="134" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="154">Cable 2</text><text class="s" x="24" y="170">charging + data</text><rect class="d-sage" x="10" y="188" width="320" height="44" rx="8" stroke-width="2"/><text x="24" y="208">Cable 3</text><text class="s" x="24" y="224">charging + data + video</text><rect class="d-gold" x="10" y="246" width="320" height="76" rx="8" stroke-width="2"/><text x="170" y="270" text-anchor="middle">Video works only if</text><text class="s" x="170" y="290" text-anchor="middle">the port, the cable and the screen</text><text class="s" x="170" y="308" text-anchor="middle">all support it</text></svg>', alt:"Diagram: one USB-C plug at the top, with three cables below it that look the same. The first carries charging only, the second charging and data, the third charging, data and video. A note says video works only if the port, the cable and the screen all support it.", cap:"USB-C is a shape, not a promise. The same plug can carry different things, depending on the cable and the port."},
         {warn:"The same oval plug can also carry slow or fast data, and small or large amounts of charging power. A small phone charger may charge a laptop very slowly, or not at all. To know what a port can do, look for small symbols next to it, or check the maker’s spec sheet."},
         "Some USB-C ports are also labeled **Thunderbolt** (with a lightning-bolt symbol). They have the same shape and add extra speed and features. A Thunderbolt port also works with ordinary USB-C devices.",
-        {h:"Your turn 1 · works on a phone · about 3 minutes"},
+        {h:"Your turn 1"},
         "Look around the edges of your phone (and your computer, if you have one). Name each socket using the table above.",
         "**What you should find:** most phones from the last few years have **one USB-C port** and no headphone jack. iPhones before the iPhone 15 have a **Lightning** port instead. A laptop usually has two to four ports: often USB-C, sometimes USB-A, HDMI and a headphone jack. On a laptop, check for small symbols next to the USB-C ports: a lightning bolt (Thunderbolt), a screen (video) or a plug (charging)."
       ]},
@@ -462,7 +459,7 @@ ICA.addUnit({
           "[[wifi|Wi-Fi]] connects your device to a nearby router, which joins it to the internet. Spec sheets show its version: **Wi-Fi 5**, **6**, **6E** or **7**. A higher number is newer and usually faster. Wi-Fi 7 is the newest. Wi-Fi 6 and 6E are still recent and fine.",
           "[[bluetooth|Bluetooth]] connects devices that are close together: wireless headphones, mice, keyboards, watches, car systems. Two devices must be **paired** once, which means introduced to each other. To pair new headphones, you usually put them in **pairing mode** first (often by holding a button, as their instructions say), then choose them in your Bluetooth settings. After that they connect by themselves when both are on. Spec sheets show its version too, such as **Bluetooth 5.3**."
         ]},
-        {h:"Your turn 2 · works on a phone · about 4 minutes"},
+        {h:"Your turn 2"},
         "Open your Bluetooth settings and count the devices paired with your phone or computer.",
         {list:[
           "**iPhone:** **Settings → Bluetooth**. Paired devices are under **My Devices**.",
@@ -472,7 +469,7 @@ ICA.addUnit({
           "**Chromebook:** select the time (bottom-right), then **Settings → Bluetooth**."
         ]},
         "**What you should have:** a number, which can be 0. Many people find old headphones or a car they no longer use.",
-        {h:"Your turn 2, part 2 · Wi-Fi · about 2 minutes"},
+        {h:"Your turn 2, part 2 · Wi-Fi"},
         {list:[
           "**iPhone:** **Settings → Wi-Fi**. The connected network has a blue check mark.",
           "**Android:** **Settings → Network & internet → Internet** (Samsung: **Settings → Connections → Wi-Fi**). The connected network is at the top and says **Connected**.",
@@ -501,7 +498,7 @@ ICA.addUnit({
         ]},
         {tip:"**A rule of thumb for late 2026** (this course’s advice, not an official standard). For a Windows laptop: 8 GB of RAM is workable and 16 GB is comfortable, with an SSD of 256 GB or more. Microsoft’s official **minimum** for Windows 11 is only 4 GB of RAM and 64 GB of storage: enough to start, not enough to be comfortable. Almost any current processor with 4 or more cores is fine for everyday work, and Wi-Fi 6 and Bluetooth 5 or newer are recent enough. For a Chromebook: 8 GB of RAM and 128 GB of storage. For a phone: 128 GB of storage, or 256 GB if you film a lot of video. Always check the **recommended** (not minimum) requirements of any app you must use."},
         {key:"For everyday work, the usual order is: the right operating system, enough RAM, an SSD with room to spare, and the ports you need. The processor’s GHz is rarely the deciding number."},
-        {h:"Your turn 3 · works on a phone · about 8 minutes"},
+        {h:"Your turn 3"},
         "First read how Amara judges a laptop. Then judge one yourself.",
         {ex:"OS: Windows 11 Home → her course software runs on Windows. ✓\nRAM: 16 GB → comfortable. ✓\nStorage: 512 GB SSD → SSD, plenty of room. ✓\nPorts: USB-C with display, HDMI → her monitor fits. ✓\nVerdict: suits her everyday work.", label:"Worked example: Amara checks the spec sheet above"},
         "Now check this tablet for Kenji. He needs to write essays, join weekly video calls and keep about 2,000 photos (about 8 GB).",
@@ -544,7 +541,7 @@ ICA.addUnit({
     apply:{
       intro:"Read one real spec sheet against your own needs. This works on a phone.",
       tasks:[
-        {t:"Judge a real spec sheet (works on a phone, about 15 minutes)", how:["Find the maker’s page or a store page for a device you own or might buy. Search for its model name plus “specifications”.","Write down the operating system, RAM, storage type and size, processor model and ports. Add how many years of updates the maker promises, if it says.","Mark each line ✓ or ✗ against your own needs and the rule of thumb in this lesson.","Write one sentence: does it suit your everyday work, and what is its weakest point?"], write:"Your spec lines with ✓ or ✗, and your one-sentence verdict."}
+        {t:"Judge a real spec sheet", how:["Find the maker’s page or a store page for a device you own or might buy. Search for its model name plus “specifications”.","Write down the operating system, RAM, storage type and size, processor model and ports. Add how many years of updates the maker promises, if it says.","Mark each line ✓ or ✗ against your own needs and the rule of thumb in this lesson.","Write one sentence: does it suit your everyday work, and what is its weakest point?"], write:"Your spec lines with ✓ or ✗, and your one-sentence verdict."}
       ],
       proof:"The ports on your devices. The number of paired Bluetooth devices. Your check of Kenji’s tablet. A one-sentence verdict on a real spec sheet."
     },
@@ -565,7 +562,7 @@ ICA.addUnit({
     learn:[
       {h:"Why computers count in twos", body:[
         {lead:"Inside a computer, every piece of information is stored as a long row of tiny switches that are either off or on."},
-        "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. Everything **works on a phone**. You need its calculator app for Your turn 3.",
+        "You need its calculator app for Your turn 3.",
         "Electronics are very good at telling two states apart: current or no current, charged or not charged. So computers use [[binary]]: a number system with only two digits, **0** and **1**. One binary digit is called a [[bit]] (short for “binary digit”).",
         "One bit can only say two things: yes or no, on or off. But bits combine quickly. Two bits give four patterns (00, 01, 10, 11). Every extra bit doubles the number of patterns:",
         {table:[
@@ -578,7 +575,7 @@ ICA.addUnit({
         ]},
         "In ordinary numbers, each place is worth ten times the place to its right: ones, tens, hundreds. In binary, each place is worth **two** times the place to its right: 1, 2, 4, 8, 16 and so on.",
         {ex:"Binary 0101. The places, from the right, are worth 1, 2, 4 and 8.\n(0 × 8) + (1 × 4) + (0 × 2) + (1 × 1) = **5**.\n\nBinary 1101 = 8 + 4 + 0 + 1 = **13**.", label:"Worked example: reading binary"},
-        {h:"Your turn 1 · works on a phone · about 4 minutes"},
+        {h:"Your turn 1"},
         "On paper or in a note, turn these three binary numbers into ordinary numbers. Write the place values 8, 4, 2, 1 above the digits first, then add the places that have a 1.",
         {ex:"0110\n1001\n1111", label:"Your three numbers", mono:true},
         "**Answers:** 0110 = 4 + 2 = **6**. 1001 = 8 + 1 = **9**. 1111 = 8 + 4 + 2 + 1 = **15**, the biggest number 4 bits can hold. If you got 15 for the last one, you have seen why 4 bits give 16 patterns: 0 to 15.",
@@ -601,7 +598,7 @@ ICA.addUnit({
         ]},
         "Each step up is ×1,000. So 1 TB = 1,000 GB, and 1 GB = 1,000 MB. Drive makers print these units on the box. Apple’s current systems and most Android phones use them on screen too. Windows counts a little differently, which Lesson 6 explains.",
         {tip:"Real file sizes vary a lot. A photo might be 2 MB or 12 MB, depending on the camera and its settings. A video’s size depends on its quality and length. When you calculate, use the real size of your own files if you can. Your turn 2 shows how to find it."},
-        {h:"Your turn 2 · works on a phone · about 5 minutes"},
+        {h:"Your turn 2"},
         "Find the size of one photo on your device.",
         {list:[
           "**iPhone:** in **Photos**, open a photo and swipe up (or tap **ⓘ**). Recent iOS versions show the file size there. If yours doesn’t, tap the share button, choose **Save to Files**, then touch and hold the copy in the **Files** app and choose **Get Info**.",
@@ -626,7 +623,7 @@ ICA.addUnit({
           "**Multiplying instead of dividing.** 32,000 × 8 = 256,000 is far too many. To find how many fit, divide.",
           "**Bringing in ×8.** Bits only matter for speeds. Here both sizes are already in bytes."
         ]},
-        {h:"Your turn 3 · works on a phone · about 5 minutes"},
+        {h:"Your turn 3"},
         "Open your phone’s calculator app. Use your free space from Lesson 2 (in GB) and your photo size from Your turn 2 (in MB).",
         {ol:[
           "Type your free space in GB, then **× 1000** and **=**. That is your free space in MB.",
@@ -666,7 +663,7 @@ ICA.addUnit({
     apply:{
       intro:"Measure real files on your own device. This works on a phone.",
       tasks:[
-        {t:"Size up three of your files (works on a phone, about 10 minutes)", how:["Using the steps in Your turn 2, find the size of three different things: a photo, a screenshot and a short video.","Write each size with its unit (kB, MB or GB).","Put them in order from smallest to biggest. You should usually find screenshot < photo < video.","Work out how many of your videos would fit in your free space, using the three steps from this lesson."], write:"Your three sizes, in order, and how many videos fit."}
+        {t:"Size up three of your files", how:["Using the steps in Your turn 2, find the size of three different things: a photo, a screenshot and a short video.","Write each size with its unit (kB, MB or GB).","Put them in order from smallest to biggest. You should usually find screenshot < photo < video.","Work out how many of your videos would fit in your free space, using the three steps from this lesson."], write:"Your three sizes, in order, and how many videos fit."}
       ],
       proof:"Your three binary answers, the size of one of your photos, how many such photos fit in your free space, and three of your files in size order."
     },
@@ -688,7 +685,7 @@ ICA.addUnit({
     learn:[
       {h:"Binary prefixes and the “missing” space", body:[
         {lead:"Two ways of counting the same bytes explain why a drive often shows less space than the box says."},
-        "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. Everything **works on a phone**. Do Your turn 2 on Wi-Fi.",
+        "Do Your turn 2 on Wi-Fi.",
         "Lesson 5 used steps of 1,000: 1 GB = 1,000 MB. But computers work in twos. So programmers long used “kilobyte” to mean **1,024** bytes. 1,024 is what you get when you multiply ten 2s together (2 × 2 × 2 and so on), and it is close to 1,000. The gap is small for a kilobyte, but it grows with each step. By a terabyte, it is nearly 10%.",
         "To end the confusion, an international standards body (the IEC) created separate names for the 1,024 steps. They are called **binary prefixes**, and each has an **i** in its symbol:",
         {table:[
@@ -711,7 +708,7 @@ ICA.addUnit({
         {key:"Box size in GB × 0.93 ≈ what Windows shows. (For TB, use × 0.91.) Nobody stole your space: the same bytes are counted with a different ruler."},
         "Then the system takes its own share. The operating system, its recovery tools and the apps that came with the device use part of the drive. That makes the **free** space smaller, but it doesn’t change the **total**. Your storage screen usually shows this share as a line called **System** (or **System data**).",
         "RAM sizes are counted in binary units, so “16 GB of RAM” means 16 GiB. You don’t need to do anything with that fact. Just don’t be surprised by it.",
-        {h:"Your turn 1 · works on a phone · about 4 minutes"},
+        {h:"Your turn 1"},
         "Use the shortcut. Open your calculator app.",
         {ol:[
           "Rosa buys a **1 TB** external drive. 1 TB = 1,000 GB. Type 1000 × 0.93. What will Windows show, roughly?",
@@ -731,7 +728,7 @@ ICA.addUnit({
         ]},
         "Real downloads are usually slower than the best case. A weak Wi-Fi signal, other people using the same connection and the server at the other end all take a share. “Up to” in an ad means exactly that.",
         "There are two directions. [[download|Download]] speed is for receiving: opening pages, streaming, getting files. [[upload|Upload]] speed is for sending: posting photos, backing up to the cloud, your camera in a video call. Many home plans have a much slower upload than download.",
-        {h:"Your turn 2 · works on a phone · about 6 minutes"},
+        {h:"Your turn 2"},
         "Test your own internet speed.",
         {warn:"Do this on Wi-Fi. A speed test on mobile data can use hundreds of MB of your monthly allowance (the amount of data your phone plan gives you each month). **Only mobile data, and you don’t know your allowance?** Skip the test. Your phone company’s app or website shows your allowance. For Your turn 3, use the example speed of 80 Mbps instead."},
         {ol:[
@@ -755,7 +752,7 @@ ICA.addUnit({
           "**Mixing 1,000 and 1,024.** For drive sizes, speeds and photo counts, use 1,000 unless a question says otherwise.",
           "**Answering in the wrong unit.** Seconds or minutes: say which one, and convert if asked."
         ]},
-        {h:"Your turn 3 · works on a phone · about 5 minutes"},
+        {h:"Your turn 3"},
         "With your calculator, work out how long a **2 GB** file would take at the download speed you measured in Your turn 2.",
         {ol:[
           "2 GB = 2,000 MB.",
@@ -806,8 +803,8 @@ ICA.addUnit({
     apply:{
       intro:"Put the numbers on your own device and your own connection.",
       tasks:[
-        {t:"Your storage, explained (works on a phone, about 5 minutes)", how:["Write the storage size your device was sold with, and the total your storage screen shows.","If you use Windows, multiply the box size by 0.93 and compare. On a Mac, iPhone, iPad or most Android phones, the two should already be close.","Find the line your storage screen calls **System** (or **System data**). Write its size: that is the operating system’s share of your storage."], write:"Box size, shown size, and the System share."},
-        {t:"Your speed, explained (works on a phone, on Wi-Fi, about 5 minutes)", how:["Write your measured download and upload speeds in Mbps and in MB/s (Your turn 2).","Write how long a 2 GB file would take at your download speed (Your turn 3).","Write how long the same file would take to **upload** at your upload speed. (Same steps, but divide by the upload speed.)"], write:"Your speeds in both units, and the download and upload times for 2 GB."}
+        {t:"Your storage, explained", how:["Write the storage size your device was sold with, and the total your storage screen shows.","If you use Windows, multiply the box size by 0.93 and compare. On a Mac, iPhone, iPad or most Android phones, the two should already be close.","Find the line your storage screen calls **System** (or **System data**). Write its size: that is the operating system’s share of your storage."], write:"Box size, shown size, and the System share."},
+        {t:"Your speed, explained (on Wi-Fi)", how:["Write your measured download and upload speeds in Mbps and in MB/s (Your turn 2).","Write how long a 2 GB file would take at your download speed (Your turn 3).","Write how long the same file would take to **upload** at your upload speed. (Same steps, but divide by the upload speed.)"], write:"Your speeds in both units, and the download and upload times for 2 GB."}
       ],
       proof:"Your advertised and shown storage, and why they differ. The System share. Your measured speeds in Mbps and MB/s. How long a 2 GB file takes to download and to upload."
     },
@@ -828,7 +825,7 @@ ICA.addUnit({
     learn:[
       {h:"What an operating system does", body:[
         {lead:"The [[operating-system|operating system (OS)]] is the main program that runs the whole device and lets every other program share it safely."},
-        "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. Your turn 1 and 3 **work on a phone**. Your turn 2 **needs a computer**; if you only have a phone, read it and its results.",
+        "Your turn 2 **needs a computer**; if you only have a phone, read it and its results.",
         "Picture a busy hotel. The guests are the apps. The rooms, elevators, kitchen and laundry are the hardware. The hotel manager is the operating system. The manager gives out rooms, decides who uses the elevator next, and keeps guests out of each other’s rooms. The manager also keeps the records and calls the right technician when something breaks. Guests never rewire the building themselves. They ask the manager.",
         "In precise terms, the OS:",
         {list:[
@@ -864,7 +861,7 @@ ICA.addUnit({
           "**iPhone and iPad:** Apple doesn’t publish an end date. If the newest iOS version doesn’t list your model, it will soon stop getting new features, and later security updates.",
           "**Chromebook:** each model has a fixed end date for updates. **About ChromeOS** shows it (on some versions, under **Additional details**, as the update schedule)."
         ]},
-        {h:"Your turn 1 · works on a phone · about 4 minutes"},
+        {h:"Your turn 1"},
         "Check your device’s update status.",
         {list:[
           "**Android:** **Settings → About phone → Android version**. Note the **Android security update** date. (Samsung: **Settings → About phone → Software information**, where it is called **Android security patch level**.)",
@@ -894,7 +891,7 @@ ICA.addUnit({
         "Microsoft and national security agencies give the same advice: **use a standard account for day-to-day work**. Use an [[admin-account|administrator account]] only when you need to make a system change. Microsoft says it is safer to have fewer administrators, and government cybersecurity agencies in the US and Australia say the same.",
         "Why it helps: anything that runs while you are signed in gets your account’s powers. That includes something harmful you clicked by accident. On a standard account, a system-wide change asks for an administrator password, which is a moment to stop and think. It is not a complete shield: harmful software can still reach your own files, which is why Unit 2 covers backups. But it limits the damage.",
         {warn:"Never change your **only** administrator account to standard: you could lock yourself out of system changes. First create a separate administrator account and check you can sign in to it. Then switch your daily account to standard. On a work or school device, your IT team manages this for you."},
-        {h:"Your turn 2 · needs a computer · about 4 minutes"},
+        {h:"Your turn 2 · needs a computer"},
         "Check your account type. (Only a phone? Read the results below, then go on to Your turn 3.)",
         {list:[
           "**Windows 11:** **Settings → Accounts**. (Windows 10: **Settings → Accounts → Your info**.)",
@@ -903,7 +900,7 @@ ICA.addUnit({
         ]},
         "**What you should see:** on Windows, if the word **Administrator** appears under your name, you are an administrator. If that word is missing, your account is a standard one. On a Mac, each account shows **Admin** or **Standard** under its name. On a Chromebook there are no administrator and standard accounts in the same way: the first account added is the **owner**, who controls some device settings. On a school or work Chromebook, an organization manages it.",
         "Phones work differently. There is usually one owner, and the OS keeps apps apart by design. So on a phone, the same protection comes from your screen lock and from app permissions (Lesson 8).",
-        {h:"Your turn 3 · works on a phone · about 3 minutes"},
+        {h:"Your turn 3"},
         "Check that your phone has a **screen lock**: the PIN, password, pattern, fingerprint or face check the OS asks for before anyone can use the phone.",
         {list:[
           "**iPhone:** **Settings → Face ID & Passcode** (or **Touch ID & Passcode**). If it asks for your passcode to open, and offers **Turn Passcode Off**, a passcode is set.",
@@ -941,7 +938,7 @@ ICA.addUnit({
     apply:{
       intro:"Write a short “system card” for the device you use most. You will need it whenever you ask for help.",
       tasks:[
-        {t:"Your system card (works on a phone, about 5 minutes)", how:["Write the device’s model and OS version (Lesson 1, Your turn 2).","Write its update status, and on Android the security update date (Your turn 1).","Write its account type (computer) or screen lock type (phone) (Your turns 2 and 3).","Search for your model name plus “end of updates” or “security updates” on the maker’s website. Write the year the maker promises, if it says. If you find nothing official, write “unknown”."], write:"Model, OS version, update status, account or lock type, and end of updates."}
+        {t:"Your system card", how:["Write the device’s model and OS version (Lesson 1, Your turn 2).","Write its update status, and on Android the security update date (Your turn 1).","Write its account type (computer) or screen lock type (phone) (Your turns 2 and 3).","Search for your model name plus “end of updates” or “security updates” on the maker’s website. Write the year the maker promises, if it says. If you find nothing official, write “unknown”."], write:"Model, OS version, update status, account or lock type, and end of updates."}
       ],
       proof:"A system card with your device’s model, OS version, update status, account type or screen lock type, and how long it will get updates (or “unknown”)."
     },
@@ -963,7 +960,7 @@ ICA.addUnit({
     learn:[
       {h:"Apps and web apps", body:[
         {lead:"An app is a program that does a task for you. Some are installed on your device; others run inside your web browser."},
-        "**Time for this lesson:** about 10 minutes of reading and about 60 minutes of practice. Everything **works on a phone**. The Apply task has extra steps for computers.",
+        "The Apply task has extra steps for computers.",
         "An [[app]] (also called an application or a program) is software that does a task for you: writing, editing photos, messaging, calculating. There are two main kinds:",
         {list:[
           "**Installed apps** are downloaded onto your device and run from its storage. They can work offline, use the device’s hardware fully, and usually feel fastest. They need installing, updating and space.",
@@ -992,7 +989,7 @@ ICA.addUnit({
         ]},
         "Your system helps too. On Android, installing from outside Google Play needs a special permission called “install unknown apps”, and **Google Play Protect** scans apps. On a Mac, **System Settings → Privacy & Security** controls whether apps can come only from the App Store, or also from developers Apple has identified. Windows uses **Microsoft Defender SmartScreen** to warn about unknown downloads. Take these warnings seriously.",
         {ex:"Two apps called “Wikipedia” appear in the store.\nApp 1: developer **Wikimedia Foundation**, millions of downloads, recent reviews mention the latest update.\nApp 2: developer **Wiki Tools Pro**, a few hundred downloads, reviews complain about ads.\nAmara chooses App 1. Wikipedia is run by the Wikimedia Foundation, so its name as the developer is the strongest clue.", label:"Worked example: checking the developer"},
-        {h:"Your turn 1 · works on a phone · about 6 minutes"},
+        {h:"Your turn 1"},
         "Install one free app from your official store, checking it first. This lesson uses the **Wikipedia** app, the free encyclopedia’s own app. If you’d rather not, choose any free app you will really use, such as a dictionary, and check it the same way.",
         {list:[
           "**iPhone:** open the **App Store**, tap **Search**, and type “Wikipedia”. Under the app’s name, check the developer. Tap **Get**, then confirm with Face ID, Touch ID or your password.",
@@ -1008,7 +1005,7 @@ ICA.addUnit({
           "A calculator does not need your contacts. A flashlight app does not need your location."
         ]},
         "You can usually choose **Only while using the app**, or allow access to **selected photos** only. You can also change your mind later in Settings. Unit 3 covers permissions in more depth.",
-        {h:"Your turn 2 · works on a phone · about 4 minutes"},
+        {h:"Your turn 2"},
         "See which permissions the app you just installed has.",
         {list:[
           "**iPhone:** open **Settings → Apps**, then tap the app’s name. (On older iOS versions, scroll down the main Settings screen to find it.) The screen lists what the app may use, such as Location or Notifications.",
@@ -1020,7 +1017,7 @@ ICA.addUnit({
         "Removing an app frees storage and leaves one less thing to update. You can always reinstall it from the store later, free of charge if it was free, or at no extra cost if you bought it with the same account.",
         "Before you remove an app, think about its data. Some apps keep your work online (a note app that syncs, an email app). Others keep it only on the device. If an app holds something you care about, make sure it is saved somewhere else first.",
         "Phones can also **offload** an app: this removes the app but keeps its documents and data, so it comes back as it was when you reinstall it. On iPhone the setting is called **Offload App**. On Android, some phones archive unused apps in a similar way.",
-        {h:"Your turn 3 · works on a phone · about 3 minutes"},
+        {h:"Your turn 3"},
         "Remove the app you installed in Your turn 1, or an app you haven’t used for months.",
         {list:[
           "**iPhone:** touch and hold the app’s icon, tap **Remove App**, then **Delete App** and confirm.",
@@ -1061,7 +1058,7 @@ ICA.addUnit({
     apply:{
       intro:"Tidy up the apps on your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
       tasks:[
-        {t:"Tidy up your apps (works on a phone, about 15 minutes)", how:{
+        {t:"Tidy up your apps", how:{
           phone:["List the apps you haven’t opened for a few months. **iPhone:** **Settings → General → iPhone Storage** lists apps with the date each was **Last Used**. **Android:** in **Google Play**, tap your profile picture, then **Manage apps & device**; some phones show unused apps there.","Remove at least one app you don’t need (Your turn 3). For an app whose data you want to keep, choose **Offload App** on iPhone instead.","Check that app updates are on. **iPhone:** **Settings → App Store → App Updates**. **Android:** in **Google Play**, tap your profile picture, then **Settings → Network preferences → Auto-update apps**."],
           win:["**Windows 11:** open **Settings → Apps → Installed apps**. Sort the list by size or date, and find apps you don’t use. For at least one, select **⋯** (More) next to it, then **Uninstall**.","**Windows 10:** open **Settings → Apps → Apps & features**. Sort the list by size or date. Select an app you don’t use, then select **Uninstall**, and confirm.","Some apps can’t be removed in Settings. Leave those for now.","Open the **Microsoft Store** and select **Library**, then **Get updates**. On an older Store app on Windows 10, you may instead need the **⋯** menu (top-right) → **Downloads and updates** → **Get updates**."],
           mac:["Open **Finder → Applications** and find apps you don’t use. Drag one to the Trash, then empty the Trash. (Some apps come with their own uninstaller; use it if there is one.)","Open the **App Store** and select **Updates**."],
@@ -1087,7 +1084,7 @@ ICA.addUnit({
     learn:[
       {h:"A calm first-aid mindset", body:[
         {lead:"Most device problems are small, temporary and fixable by you in a few minutes, if you go step by step."},
-        "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Everything **works on a phone**. Your turn 2 restarts your device, so read the note before it.",
+        "Your turn 2 restarts your device, so read the note before it.",
         "First aid for people follows a routine: stay calm, make things safe, try the simple things, and know when to call a professional. Device first aid is the same.",
         {ol:[
           "**Make it safe.** If there is smoke, a burning smell, liquid, a swollen battery or a hot, cracked device, stop now. Lesson 10 explains what to do.",
@@ -1110,7 +1107,7 @@ ICA.addUnit({
           ["Chromebook","Select the **×** on its window","Press [[kbd:Search]] + [[kbd:Esc]] (on some models [[kbd:Shift]] + [[kbd:Esc]]) to open Task Manager. Select the app, then **End process**."]
         ]},
         {warn:"Ending a frozen app loses any unsaved work in it. Wait a minute first, in case it recovers."},
-        {h:"Your turn 1 · works on a phone · about 3 minutes"},
+        {h:"Your turn 1"},
         "Close an app completely, then open it again.",
         {ol:[
           "Open any app, for example your calculator or a notes app.",
@@ -1140,7 +1137,7 @@ ICA.addUnit({
           ["iPhone","Press and hold the side button and either volume button until the slider appears. Drag the slider, wait about 30 seconds, then hold the side button until the Apple logo appears. (With a Home button: hold the side button.)"],
           ["Android","Press and hold the power button (on Pixel phones, power and volume up together), then tap **Restart**. Some phones also have a power icon in the quick settings you pull down from the top. On Samsung, holding the side key may open Bixby (the voice assistant) instead; use that power icon."]
         ]},
-        {h:"Your turn 2 · works on a phone · about 4 minutes"},
+        {h:"Your turn 2"},
         {tip:"**Read this first.** Restarting closes this page. Your place in the lesson is saved, so you can come back to Lesson 9, Your turn 2. If you are reading on the device you will restart, read the steps below first."},
         "Restart your phone (or your computer) using the table above.",
         "**Check:** the maker’s logo appears while it starts. After a restart, an iPhone or Android phone asks for your passcode, PIN or pattern, not only your face or fingerprint. That is one sign it was a full restart and not sleep. Write down today’s date as your last restart."
@@ -1156,7 +1153,7 @@ ICA.addUnit({
           ["Chromebook","Press and hold the **power key** until it turns off, then press it again. If it still misbehaves, Google’s **hard reset** is: turn it off, hold **Refresh**, and tap **Power**. Google warns this might delete some files in your Downloads folder."]
         ]},
         {warn:"A force restart is safe for the device, but anything you hadn’t saved is lost. That is why it comes after waiting and after trying to close the app."},
-        {h:"Your turn 3 · works on a phone · about 4 minutes"},
+        {h:"Your turn 3"},
         "Learn your device’s force restart before you need it.",
         {list:[
           "**iPhone:** practice it now. It is safe on a working phone. Volume up (press, release), volume down (press, release), then hold the side button.",
@@ -1198,7 +1195,7 @@ ICA.addUnit({
     apply:{
       intro:"Make a first-aid card, so the steps are ready when something goes wrong.",
       tasks:[
-        {t:"Your first-aid card (works on a phone, about 10 minutes)", how:["Make a note called “First aid”.","Write, for each device you use: how to close a frozen app, how to restart, and how to force a restart. Copy the steps from this lesson’s tables.","Add the date of your last restart (Your turn 2).","On a Windows PC, add one line: “Use Restart, not Shut down, to fix problems.”"], write:"Your first-aid card."}
+        {t:"Your first-aid card", how:["Make a note called “First aid”.","Write, for each device you use: how to close a frozen app, how to restart, and how to force a restart. Copy the steps from this lesson’s tables.","Add the date of your last restart (Your turn 2).","On a Windows PC, add one line: “Use Restart, not Shut down, to fix problems.”"], write:"Your first-aid card."}
       ],
       proof:"A first-aid card with the close, restart and force-restart steps for your devices, and the date you last restarted."
     },
@@ -1219,7 +1216,7 @@ ICA.addUnit({
     learn:[
       {h:"Check for updates", body:[
         {lead:"Updates fix bugs, close security holes and sometimes add features."},
-        "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. The Apply task installs updates, so leave it until last: installing them can add up to an hour.",
+        "The Apply task installs updates, so leave it until last: installing them can add up to an hour.",
         "Many “strange” problems are already fixed in an update you haven’t installed. Unit 3 explains why [[software-update|software updates]] are one of the most important security habits.",
         {table:[
           ["Device","Where to check"],
@@ -1243,7 +1240,7 @@ ICA.addUnit({
         ]},
         "Usually safe to remove: apps you don’t use (you can reinstall them), and old installers and files in your Downloads folder that you no longer need. Duplicate or failed photos and videos can go too. Also empty the **Recycle Bin** or **Trash**: until you do, the space isn’t freed. On a phone, the photos app keeps deleted photos for a while (often 30 days) in an album such as **Recently Deleted** or **Trash**, so empty that too. Phones can also offload unused apps (Lesson 8).",
         {warn:"Never delete files from system folders (such as `C:\\Windows`, or files you don’t recognize inside the system) to make room. Before deleting photos or videos, make sure they are saved somewhere else. A [[backup]] is a second copy, and Unit 2 shows how to make one."},
-        {h:"Your turn 1 · works on a phone · about 5 minutes"},
+        {h:"Your turn 1"},
         "Find what is using the most storage on your device.",
         {list:[
           "**iPhone:** **Settings → General → iPhone Storage**. Wait a few seconds for the list. Apps are listed from biggest to smallest.",
@@ -1264,7 +1261,7 @@ ICA.addUnit({
         ]},
         {ex:"Mei’s laptop fan is roaring. She opens Task Manager and selects the **CPU** column to sort it. A browser tab with a video ad is using most of the processor. She closes that tab, and the fan calms down within a minute.\n\nAnother day, the **Memory** column is near 100%, but nothing on its own is huge: she just has too much open. Closing a few apps fixes it.", label:"Worked example"},
         {warn:"Only end apps you recognize. Long lists of system processes are normal. Ending unknown system processes can make the device unstable; a restart is the safer fix."},
-        {h:"Your turn 2 · works on a phone · about 4 minutes"},
+        {h:"Your turn 2"},
         "Find the two apps that used the most battery (on a phone) or processor (on a computer).",
         {list:[
           "**iPhone:** **Settings → Battery**. Scroll down to the list of apps.",
@@ -1296,7 +1293,7 @@ ICA.addUnit({
           "Prefer **official support sites** (the maker of the device, OS or app) and recent answers that match your version.",
           "Remove personal details, such as names, email addresses and file names, before you paste a message in a public place."
         ]},
-        {h:"Your turn 3 · works on a phone · about 8 minutes"},
+        {h:"Your turn 3"},
         "Take a screenshot, then write a problem report.",
         {ol:[
           "Take a screenshot of any screen, using the buttons above.",
@@ -1360,7 +1357,7 @@ ICA.addUnit({
     apply:{
       intro:"Do this last, after the rest of the lesson. It installs updates, which can take up to an hour and will restart your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
       tasks:[
-        {t:"Check for updates and install them (works on a phone, 5 minutes to start, then up to an hour)", how:{
+        {t:"Check for updates and install them (5 minutes to start, then up to an hour)", how:{
           phone:["**Do this last.** Connect to Wi-Fi and plug in your charger. Your place in the lesson is saved, so you can come back when the phone is on again. If an update is large, you can let it run overnight.","**iPhone:** **Settings → General → Software Update**. If an update is offered, tap **Update Now** (or **Install Now**).","**Android:** **Settings → System → Software updates** (or search Settings for “update”). Follow the steps on screen.","Then update your apps. **iPhone:** **App Store → your profile picture → Update All**. **Android:** **Google Play → your profile picture → Manage apps & device → Update all**."],
           win:["**Do this last.** Save your work and plug in the charger. Your place in the lesson is saved.","These steps are for Windows 11. Open **Settings → Windows Update** and select **Check for updates**. (Windows 10: **Settings → Update & Security → Windows Update**.)","Install anything found. If Windows asks, choose **Restart now** (not Shut down)."],
           mac:["**Do this last.** Save your work and plug in the charger.","Open **Apple menu → System Settings → General → Software Update** and install anything waiting. Your Mac restarts by itself when needed."],

@@ -6,7 +6,7 @@ ICA.addUnit({
   title:"Chance and distributions",
   icon:"🎯",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Put numbers on uncertainty. Learn what a probability means, simulate chance in a spreadsheet and in R, combine chances with two-way tables and trees, and work out what to expect on average from a bet or a policy. Then use the binomial and normal distributions to judge claims and find areas. Thirteen lessons; almost everything works on a phone. This is the groundwork for confidence intervals and tests in Unit 7.",
+  blurb:"Put numbers on uncertainty. Learn what a probability means, simulate chance in a spreadsheet and in R, combine chances with two-way tables and trees, and work out what to expect on average from a bet or a policy. Then use the binomial and normal distributions to judge claims and find areas. Thirteen lessons;. This is the groundwork for confidence intervals and tests in Unit 7.",
   goals:[
     "Explain probability as a long-run share, count equally likely outcomes, and spot the gambler’s fallacy",
     "Simulate chance with RAND and RANDBETWEEN, and write short R programs with <-, c(), sample() and mean()",
@@ -53,7 +53,7 @@ ICA.addUnit({
           h:"Putting a number on chance",
           body:[
             {lead:"Chance is part of all data: who happened to be asked, how a measurement wobbled, whether a parcel arrived late. Probability is the language for it."},
-            "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and two short Apply tasks. Everything **works on a phone**. You need your phone’s calculator and the Formula Lab in this app.",
+            "You need your phone’s calculator and the Formula Lab in this app.",
             "A [[probability]] is a number from 0 to 1 that says how likely something is. 0 means it can’t happen. 1 means it is certain. 0.5 is an even chance, like a coin landing heads.",
             {
               fig:"<svg viewBox=\"0 0 340 284\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">The probability scale</text><path class=\"d-ink\" d=\"M70 236 L70 40\" stroke-width=\"2\"/><circle class=\"d-lup\" cx=\"70\" cy=\"40\" r=\"5\" stroke-width=\"2\"/><text x=\"56\" y=\"44\" text-anchor=\"end\">1</text><text x=\"88\" y=\"39\">A die shows a number</text><text class=\"s\" x=\"88\" y=\"54\">from 1 to 6: certain</text><circle class=\"d-lup\" cx=\"70\" cy=\"72.7\" r=\"5\" stroke-width=\"2\"/><text x=\"56\" y=\"76.7\" text-anchor=\"end\">0.83</text><text x=\"88\" y=\"71.7\">A die does not show 6</text><text class=\"s\" x=\"88\" y=\"86.7\">5 chances in 6</text><circle class=\"d-lup\" cx=\"70\" cy=\"138\" r=\"5\" stroke-width=\"2\"/><text x=\"56\" y=\"142\" text-anchor=\"end\">0.5</text><text x=\"88\" y=\"137\">A fair coin lands heads</text><text class=\"s\" x=\"88\" y=\"152\">1 chance in 2</text><circle class=\"d-lup\" cx=\"70\" cy=\"203.3\" r=\"5\" stroke-width=\"2\"/><text x=\"56\" y=\"207.3\" text-anchor=\"end\">0.17</text><text x=\"88\" y=\"202.3\">A die shows 6</text><text class=\"s\" x=\"88\" y=\"217.3\">1 chance in 6</text><circle class=\"d-lup\" cx=\"70\" cy=\"236\" r=\"5\" stroke-width=\"2\"/><text x=\"56\" y=\"240\" text-anchor=\"end\">0</text><text x=\"88\" y=\"235\">A die shows 7</text><text class=\"s\" x=\"88\" y=\"250\">impossible</text><text class=\"s\" x=\"170\" y=\"276\" text-anchor=\"middle\">Probabilities run from 0 to 1 (0% to 100%)</text></svg>",
@@ -70,7 +70,7 @@ ICA.addUnit({
                 ["1/20", "0.05", "5%", "1 in 20"]
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "Use your phone’s calculator. Write each answer down, then compare with the answers on the next card.",
             {
               ex:"a) Write 3/8 as a decimal and as a percentage.\nb) Write 0.04 as a percentage and as “1 in …”.\nc) Write 1 in 50 as a decimal.\nd) Which is more likely: 0.3 or 1 in 4?",
@@ -100,7 +100,7 @@ ICA.addUnit({
               mono:true
             },
             "“P(…)” is short for “the probability of …”. So P(even) means “the probability of an even number”. You will see this in every textbook.",
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "A box holds 12 raffle tickets numbered 1 to 12. One ticket is drawn at random, so all 12 are equally likely. Write each answer as a fraction and as a decimal, then compare with the answers on the next card.",
             {ex:"a) P(the number is even)\nb) P(the number is 10 or more)\nc) P(the number can be divided by 3)\nd) P(the number is 13)", label:"Your turn 2", mono:true}
           ]
@@ -128,7 +128,7 @@ ICA.addUnit({
             },
             "A total of 7 can happen six ways: 1+6, 2+5, 3+4, 4+3, 5+2 and 6+1. A total of 12 can happen only one way: 6+6. A list like this, with every possible value and its probability, is a [[probability-distribution|probability distribution]]. Its probabilities always add up to 1. Lesson 6 builds on it.",
             {key:"Before you count, make sure each outcome you count is equally likely. List outcomes one coin, one die or one person at a time."},
-            {h:"Your turn 3 · works on a phone · about 12 minutes"},
+            {h:"Your turn 3"},
             "This task uses the **Formula Lab practice sheet**. Read the steps first: the link to the sheet is under them. In the sheet, tap a cell, type in the bar under the grid, then tap **Enter**. In this task you build the two-dice table and let the sheet do the dividing. Use your browser’s Back button to return here.",
             {
               ol:[
@@ -164,7 +164,7 @@ ICA.addUnit({
             {
               tip:"When someone gives you a probability, ask where it came from: counting, past data, or judgment. Each can be good or bad, but they deserve different questions."
             },
-            {h:"Your turn 4 · works on a phone · about 10 minutes"},
+            {h:"Your turn 4"},
             "A weather app said “70% chance of rain” on ten days. Here is what happened. In the Formula Lab practice sheet, tap **Clear the sheet** (tap it twice to confirm), then type the results in column A.",
             {ex:"A1: Rain?\nA2 to A11: yes, no, yes, yes, no,\n           yes, no, yes, yes, no", label:"Type this", mono:true},
             "In B1 type `=COUNTIF(A2:A11,\"yes\")` (the quote key is in the key row under the grid). It counts the cells that say yes. In B2 type `=B1/10`: the share of those days with rain.",
@@ -282,10 +282,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Two short tasks with real chances. Both **work on a phone**.",
+        intro:"Two short tasks with real chances.",
         tasks:[
           {
-            t:"Roll a die 30 times and compare with 1/6 (works on a phone, about 15 minutes)",
+            t:"Roll a die 30 times and compare with 1/6",
             how:[
               "Roll a real die 30 times. No die? Search for “roll a die” in your phone’s browser: Google shows a die you can tap.",
               "Open the Formula Lab practice sheet and tap **Clear the sheet**. The sheet starts with 12 rows, so add rows first: type your first roll in A1, type 29 in the **rows** box, then tap **Copy down ↓**. The sheet now runs to row 30. Type your other 29 rolls over the copies in A2 to A30.",
@@ -295,7 +295,7 @@ ICA.addUnit({
             write:"Number of 6s in 30 rolls… Relative frequency… How far from 0.167…"
           },
           {
-            t:"Where did this probability come from? (works on a phone, about 10 minutes)",
+            t:"Where did this probability come from?",
             how:[
               "Open your weather app and find a “chance of rain” for tomorrow. Or find any probability in a news story or an app.",
               "Write down which of the three sources it most likely comes from: equally likely outcomes, past data, or judgment and models.",
@@ -332,7 +332,7 @@ ICA.addUnit({
           h:"Random numbers in a spreadsheet",
           body:[
             {lead:"A computer can flip a thousand coins in a blink. That lets you see what chance does over many repeats."},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. Everything **works on a phone**: the Your turn tasks and the Apply tasks use the Formula Lab practice sheet in this app. One Apply task also has a bigger version for a computer.",
+            "One Apply task also has a bigger version for a computer.",
             "A [[chance-simulation|simulation]] uses random numbers to imitate a chance process many times, then counts what happens. Three spreadsheet formulas do most of the work:",
             {
               table:[
@@ -344,7 +344,7 @@ ICA.addUnit({
             },
             "`=IF(RAND()<0.3,1,0)` gives 1 with probability 0.3 and 0 otherwise. It works because RAND() is below 0.3 on 30% of tries. Change 0.3 to any probability you need.",
             "These formulas **recalculate**: they give new numbers every time the sheet changes. That is the point. Each change is a new run of the experiment. The formulas work in Excel, Google Sheets, LibreOffice Calc, Numbers and the Formula Lab.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "Read the steps first, then open the Formula Lab practice sheet with the link under them. Tap **Clear the sheet** before you start (tap it twice if it asks). Use your browser’s Back button to return here.",
             {
               ol:[
@@ -368,7 +368,7 @@ ICA.addUnit({
               cap:"Early on, the share jumps around. As flips pile up, it settles near 50%. (The flips axis is a log scale, so the early wobble is visible.)"
             },
             "Early on, the share jumps around: 100% after 2 flips, 33% after 6. As flips pile up, it settles near 50%. A share like this is a relative frequency (Lesson 1), and it is your simulation’s estimate of the probability.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the practice sheet, tap **Clear the sheet**. You will flip 50 coins.",
             {
               ol:[
@@ -408,7 +408,7 @@ ICA.addUnit({
               key:"The law of large numbers works by **swamping**, not by **correcting**. Nothing pushes the coin to cancel an early run of heads. Later flips are as likely to add to it as to shrink it. The early run is simply diluted by thousands of later flips."
             },
             "The law is about the long run only. It says nothing about the next flip, and nothing comforting about small samples: 10 flips giving 3 or 7 heads is completely ordinary.",
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "In your 50-flip sheet, type `=SUM(A1:A50)` in C3: the number of heads. In C4 type `=C3-25`: how far the count is from exactly half. Recalculate a few times.",
             {ex:"C3: usually 18 to 32\nC4: usually −7 to +7", label:"Expected result", mono:true},
             "A count that is 5 away from half is a share that is 5 ÷ 50 = 0.1 away. With 1,000 flips, a count 5 away would be a share only 0.005 away. That is swamping."
@@ -549,10 +549,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Watch chance at a bigger scale. Both tasks **work on a phone**.",
+        intro:"Watch chance at a bigger scale.",
         tasks:[
           {
-            t:"Flip a real coin, and compare with your imagination (works on a phone, about 25 minutes)",
+            t:"Flip a real coin, and compare with your imagination",
             how:[
               "Before touching a coin, write down 50 made-up flips (H or T) that look random to you.",
               "Now flip a real coin 50 times and write down the results. (No coin? Search for “flip a coin” in your phone’s browser.)",
@@ -562,7 +562,7 @@ ICA.addUnit({
             write:"Made-up: longest run… share of heads… Real: longest run… share of heads…"
           },
           {
-            t:"Roll two dice many times in a spreadsheet (works on a phone in the Formula Lab, about 20 minutes)",
+            t:"Roll two dice many times in a spreadsheet (works on a phone in the Formula Lab)",
             how:[
               "Open the Formula Lab practice sheet and tap **Clear the sheet**. In A1 type `=RANDBETWEEN(1,6)+RANDBETWEEN(1,6)` and tap **Enter**: the total of two dice, in one cell.",
               "Tap A1 again, type 49 in the **rows** box and tap **Copy down ↓**. A1 to A50 now hold 50 rolls of two dice.",
@@ -605,7 +605,7 @@ ICA.addUnit({
           h:"Meet the Data Lab",
           body:[
             {lead:"R is a free programming language made for statistics. In this lesson you type your first R code and run it on your phone."},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. Typing code on a phone is slow at first, so the times allow for that. Everything **works on a phone**. The first time R starts, the Data Lab downloads up to 46 MB, so use Wi-Fi if you can.",
+            "The first time R starts, the Data Lab downloads up to 46 MB, so use Wi-Fi if you can.",
             "[[r-language|R]] is the language this track teaches fully in Unit 8. This unit uses only the small part you need for chance: about ten pieces, each explained here. You run R in the app’s **Data Lab**. It has a box for code, a **▶ Run** button and an **Output** area below.",
             "For trying code, the Data Lab has a blank page called the **R scratchpad**. Nothing there is checked or graded, and your code is saved on this device. Its link is under Your turn 1 below, and in every lesson that uses it. Delete the note line in the box before you type. To come back here, use your browser’s Back button. Every Your turn in this unit that uses R runs in the R scratchpad.",
             "Start with R as a calculator. Type these lines in the box, one per line, and press **▶ Run**:",
@@ -620,11 +620,11 @@ ICA.addUnit({
               ]
             },
             "Powers use `^`: `0.5^3` means 0.5 × 0.5 × 0.5. You need powers in Lesson 5.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, delete what is in the box. Type these three lines and press **▶ Run**. The `^` and `/` are in the key row under the box.",
             {code:"18 / 37\n(5 / 6)^4\n1 - (5 / 6)^4", lang:"r", label:"Type this"},
             {ex:"[1] 0.4864865\n[1] 0.4822531\n[1] 0.5177469", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "If you see an error, compare your line with the one above, symbol by symbol. The last two numbers come back in Lesson 5: they are the chances of no 6, and of at least one 6, in four rolls of a die."
           ]
         },
@@ -642,12 +642,12 @@ ICA.addUnit({
               ]
             },
             "Three details save a lot of trouble. Names are case-sensitive: `p` and `P` are different names. The Data Lab’s key row has a **<-** key that types the arrow with spaces around it. And each press of **▶ Run** starts fresh, so keep every line you need in the box: a name stored in an earlier run is gone.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Delete the box, then type and run:",
             {code:"price <- 12.5\nqty <- 4\ntotal <- price * qty\ntotal", lang:"r", label:"Type this"},
             {ex:"[1] 50", label:"Expected output", mono:true},
             "Only one line printed, because only the last line asks R to print something. Now delete the last line (`total`) and run again: the Output says the code ran but printed nothing. Put `total` back. This is exactly the first real Data Lab challenge, so try it there and press **Check**:",
-            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Store two values and their product, then print it (works on a phone)"}
+            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Store two values and their product, then print it"}
           ]
         },
         {
@@ -659,7 +659,7 @@ ICA.addUnit({
             {ex:"[1] 2 4 9\n[1] 20 40 90\n[1] 5\n[1] 15\n[1] 3", label:"Output", mono:true},
             "`* 10` multiplied every value. `mean()` gives the average, `sum()` the total and `length()` the number of values.",
             "Next, comparing. Two equals signs, `==`, ask “is this equal to?”. R answers TRUE or FALSE for every value. (One `=` is not a comparison, so always type two.) And here is a trick you will use all through this unit: **R counts TRUE as 1 and FALSE as 0.** So `sum()` of TRUE/FALSE values counts the TRUEs, and `mean()` gives the share that are TRUE.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "Five rolls of a die gave 6, 2, 6, 3 and 1. Type and run:",
             {code:"rolls <- c(6, 2, 6, 3, 1)\nrolls == 6\nsum(rolls == 6)\nmean(rolls == 6)", lang:"r", label:"Type this"},
             {ex:"[1]  TRUE FALSE  TRUE FALSE FALSE\n[1] 2\n[1] 0.4", label:"Expected output", mono:true},
@@ -697,7 +697,7 @@ ICA.addUnit({
                 "The last line uses all 1,000: 0.496. The law of large numbers from Lesson 2, in six lines of code."
               ]
             },
-            {h:"Your turn 4 · works on a phone · about 12 minutes"},
+            {h:"Your turn 4"},
             "Type the six lines above and run them. Check that your output matches. Then change `set.seed(2)` to `set.seed(5)` and run again:",
             {ex:"[1] 0.8\n[1] 0.48\n[1] 0.496", label:"Expected output with seed 5 (after the ten flips)", mono:true},
             "With seed 5, the first 10 flips gave 8 heads. That early lead was swamped: by 1,000 flips the share is close to 0.5. Try one more seed of your own and write down the three shares."
@@ -816,7 +816,7 @@ ICA.addUnit({
         intro:"Two more small programs. Both **work on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"Three seeds, three runs (works on a phone, about 10 minutes)",
+            t:"Three seeds, three runs",
             how:[
               "Type the six-line coin program from the section “Let R flip the coins”.",
               "Run it with three seeds of your own choice, such as 1, 10 and 42. For each, write down the shares of heads after 10, 100 and 1,000 flips.",
@@ -825,7 +825,7 @@ ICA.addUnit({
             write:"Seed… shares after 10, 100, 1,000 flips… Which changes most…"
           },
           {
-            t:"Roll a die 600 times (works on a phone, about 10 minutes)",
+            t:"Roll a die 600 times",
             how:[
               "Type and run these lines: `set.seed(1)` · `rolls <- sample(1:6, 600, replace = TRUE)` · `mean(rolls == 6)` · `table(rolls)`. (Type each one on its own line, without the dots. `1:6` means the numbers 1 to 6.)",
               "`table()` counts how often each value appears. With seed 1 you should see 0.1633333, then the counts 106, 95, 90, 102, 109 and 98 for the faces 1 to 6.",
@@ -865,11 +865,11 @@ ICA.addUnit({
           h:"Not: the complement rule",
           body:[
             {lead:"Three small words, “not”, “or” and “and”, each come with a rule. This lesson covers “not” and “or”. Lesson 5 covers “and”."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Everything **works on a phone**. You need your phone’s calculator and the Formula Lab practice sheet.",
+            "You need your phone’s calculator and the Formula Lab practice sheet.",
             "The [[complement-event|complement]] of an event is everything else in the sample space. The complement of “a die shows 6” is “a die doesn’t show 6”. One or the other must happen, so their probabilities add up to 1:",
             {ex:"P(not A) = 1 − P(A)\n\nP(not a 6) = 1 − 1/6 = 5/6 ≈ 0.833\nP(no rain) = 1 − 0.3 = 0.7", label:"The complement rule", mono:true},
             "Use the rule when “not” is easier to count than the event itself. It is also a quick check: an event and its complement always add up to exactly 1.",
-            {h:"Your turn 1 · works on a phone · about 4 minutes"},
+            {h:"Your turn 1"},
             "Write each answer down, then compare with the answers on the next card.",
             {
               ex:"a) A bus is late with probability 0.15. P(not late)?\nb) A fair die. P(not 1 or 2)?\nc) 8% of parcels are damaged. P(a parcel arrives undamaged)?",
@@ -917,7 +917,7 @@ ICA.addUnit({
               cap:"Each area is a share of all 1,000 appointments. The missed strip is visibly thicker for appointments without a reminder."
             },
             "This counts-first method is the same [[natural-frequency|natural-frequency]] method that Unit 1 of this track used for medical tests. Counts keep the denominators visible, and wrong denominators cause most probability mistakes.",
-            {h:"Your turn 2 · works on a phone · about 12 minutes"},
+            {h:"Your turn 2"},
             "Read the steps first, then open the Formula Lab practice sheet with the link under them and tap **Clear the sheet**. Type the inside of the clinic table, then let the sheet add the totals. Use your browser’s Back button to return here.",
             {
               ol:[
@@ -943,7 +943,7 @@ ICA.addUnit({
               mono:true
             },
             "Text conditions go in straight quotes. COUNTIFS works in Excel, Google Sheets, LibreOffice Calc (with `;` between parts in some countries), Numbers and the Formula Lab.",
-            {h:"Your turn 3 · works on a phone · about 12 minutes"},
+            {h:"Your turn 3"},
             "In a fresh practice sheet (tap **Clear the sheet**), type ten appointments. Column A says whether a reminder was sent; column B says what happened. Type the heading in row 1 and one appointment per row below it.",
             {
               ex:"A1: Reminder   B1: Result\nA2: yes        B2: attended\nA3: yes        B3: missed\nA4: no         B4: attended\nA5: yes        B5: attended\nA6: no         B6: missed\nA7: no         B7: missed\nA8: yes        B8: attended\nA9: no         B9: attended\nA10: yes       B10: attended\nA11: no        B11: attended",
@@ -974,7 +974,7 @@ ICA.addUnit({
             {
               warn:"Adding without subtracting the overlap is a common slip. A quick alarm: if an “or” probability comes out above 1, or larger than it could possibly be, you have counted an overlap twice."
             },
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Go back to your clinic sheet from Your turn 2. If you cleared it, type it again. Work out P(no reminder or missed) in two ways, then compare with the answers on the next card.",
             {
               ex:"a) With the rule, in B9:\n   P(no reminder) + P(missed) − P(no reminder and missed)\n   Hint: =D3/D4+C4/D4-C3/D4\nb) With counts, in B10: add the cells that are\n   “no reminder” or “missed” (each one once),\n   then divide by 1,000.",
@@ -1068,10 +1068,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Make a two-way table from something on your phone. Both tasks **work on a phone**.",
+        intro:"Make a two-way table from something on your phone.",
         tasks:[
           {
-            t:"A two-way table from your photos (works on a phone, about 20 minutes)",
+            t:"A two-way table from your photos",
             how:[
               "Open your photo gallery and look at your last 40 photos.",
               "Sort each one by two features: indoors or outdoors, and with people or without. Keep a tally of the four combinations.",
@@ -1081,7 +1081,7 @@ ICA.addUnit({
             write:"My four counts… Joint… Marginal… Outdoors or with people, by the rule and by counts…"
           },
           {
-            t:"COUNTIFS on a bigger list (works on a phone, about 15 minutes)",
+            t:"COUNTIFS on a bigger list",
             how:[
               "In the practice sheet, use **Load example data** (tap twice if it asks). It fills a small Name, Team, Score, Date table.",
               "The example sheet has only five columns, so tap **+ Column** once to add column F. In F1 type `=COUNTIFS(B2:B7,\"Red\",C2:C7,\">70\")`: people in the Red team with a score above 70. You should see 1. (`\">70\"` means “more than 70”.)",
@@ -1131,7 +1131,6 @@ ICA.addUnit({
             {
               lead:"Lesson 4 asked about all 1,000 clinic appointments. Often the question is about one group only: of the appointments that got a reminder, how many were missed?"
             },
-            "**Time for this lesson:** about 25 minutes of reading and about 75 minutes of practice. Everything **works on a phone**: the Formula Lab practice sheet, the Data Lab and a pen and paper for one tree.",
             "A **[[conditional-probability|conditional probability]]** is a chance inside one group. P(A | B) is read “the probability of A **given** B”. The upright line `|` means “given”. You divide by the group’s total, not by everyone. Unit 1 of this track used the same idea for medical tests.",
             {
               table:[
@@ -1147,7 +1146,7 @@ ICA.addUnit({
               mono:true
             },
             "Look at the first and last lines. Only 8% of reminded appointments were missed. Yet 44% of missed appointments had a reminder. Both are true. Swapping what you condition on changes the answer completely. In a courtroom, this swap is called the prosecutor’s fallacy.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "A garden club has 120 members (invented). 40 grow tomatoes, and 30 of those also grow beans. In all, 50 members grow beans. Work these out with your calculator, then compare with the answers on the next card.",
             {ex:"a) P(beans | tomatoes)\nb) P(tomatoes | beans)\nc) P(beans), for any member", label:"Your turn 1", mono:true}
           ]
@@ -1188,9 +1187,9 @@ ICA.addUnit({
               mono:true
             },
             "The first table holds the joint probabilities. The second holds P(result | reminder status): 0.08 missed with a reminder, 0.15 without. The third holds P(reminder status | result): 0.444 of missed appointments had a reminder.",
-            {h:"Your turn 2 · works on a phone · about 12 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad (link below), type the four lines of the clinic table, then the three `prop.table()` lines. Run them and check your output against the one above. Then find these three numbers in your output: P(missed | none) (0.15), P(reminder | missed) (0.4444444) and P(none and attended) (0.340).",
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"}
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"}
           ]
         },
         {
@@ -1211,7 +1210,7 @@ ICA.addUnit({
               mono:true
             },
             "Without replacement, the first draw changes the box, so the second chance changes too. With replacement, the box is the same each time.",
-            {h:"Your turn 3 · works on a phone (pen and paper) · about 10 minutes"},
+            {h:"Your turn 3"},
             "A bag holds 12 sweets, and 4 are lemon. You take two without putting the first back. Draw the tree on paper: first sweet lemon or not, then second sweet lemon or not, with a probability on each of the six branches. Then answer, and compare with the answers on the next card.",
             {ex:"a) P(both lemon)\nb) P(exactly one lemon)\nc) P(both lemon) if you DID put the first back", label:"Your turn 3", mono:true}
           ]
@@ -1239,7 +1238,7 @@ ICA.addUnit({
             {
               warn:"The chance of at least one 6 in four rolls is **not** 4 × 1/6 = 0.67. Adding counts the sets with two or more 6s more than once. Whenever you see “at least one”, try 1 − P(none)."
             },
-            {h:"Your turn 4 · works on a phone · about 5 minutes"},
+            {h:"Your turn 4"},
             "In the R scratchpad (or the Formula Lab practice sheet, with `=` in front of each line; the practice sheet’s key row has no `^`, so use the one on your phone’s symbol keyboard), type and run:",
             {code:"1 - (5/6)^4\n1 - 0.95^10\n4/12 * 3/11", lang:"r", label:"Type this"},
             {ex:"[1] 0.5177469\n[1] 0.4012631\n[1] 0.09090909", label:"Expected output", mono:true},
@@ -1403,10 +1402,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Use conditional chances on the clinic table and on your own life. Both tasks **work on a phone**.",
+        intro:"Use conditional chances on the clinic table and on your own life.",
         tasks:[
           {
-            t:"Make the clinic independent (works on a phone, about 15 minutes)",
+            t:"Make the clinic independent",
             how:[
               "In the Formula Lab practice sheet, type the clinic table with totals as in Lesson 4, Your turn 2 (B2 552, C2 48, B3 340, C3 60, with totals in row 4 and column D).",
               "In F2 type `=C2/D2` for P(missed | reminder) (0.08) and in F3 type `=C3/D3` for P(missed | none) (0.15). In F4 type `=C2/C4` for P(reminder | missed) (0.444).",
@@ -1416,7 +1415,7 @@ ICA.addUnit({
             write:"F2… F3… F4… Expected if independent… What changed when I edited the table…"
           },
           {
-            t:"Draw a tree from your own records (works on a phone or on paper, about 20 minutes)",
+            t:"Draw a tree from your own records (on paper)",
             how:[
               "Choose a two-step situation you can count. For example: did it rain on a commute day (yes/no), then were you late (yes/no)? Or did a plant get fertilizer, then did it flower?",
               "Use at least 20 past cases from a diary, your photos or memory. Count each of the four paths. If you can’t find 20, keep a short daily note and finish this task later, when you have them.",
@@ -1457,7 +1456,6 @@ ICA.addUnit({
           h:"Numbers that come from chance",
           body:[
             {lead:"Lessons 1 to 5 asked whether events happen. Often the question is “how many?” or “how much?”"},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Everything **works on a phone**: the Formula Lab practice sheet and the Data Lab.",
             "A [[random-variable|random variable]] is a number whose value depends on chance. Examples are the number of heads in 10 flips, the number of customers in the next hour, the minutes a delivery takes, and the money you win or lose on a bet. Textbooks name it with a capital letter, such as X. They write its possible values with small letters, such as x.",
             {
               list:[
@@ -1512,7 +1510,7 @@ ICA.addUnit({
         {
           h:"Your turn: expected value in the sheet",
           body:[
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "Read the steps first, then open the Formula Lab practice sheet with the link under them and tap **Clear the sheet**. In A1 type `Cakes` and in B1 type `P`. Type 0 to 4 in A2:A6 and 0.10, 0.25, 0.35, 0.20, 0.10 in B2:B6. Then:",
             {ex:"B7: =SUM(B2:B6)\nD1: =SUMPRODUCT(A2:A6,B2:B6)", label:"Type this", mono:true},
             {lab:"practice", t:"Your turn 1: expected cakes per day (practice sheet)"},
@@ -1523,9 +1521,9 @@ ICA.addUnit({
         {
           h:"Your turn: expected value in R",
           body:[
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, type the six lines of R above and run them. Check your output. Then change `p` to the festival-week probabilities and run again: the last line should be `[1] 2.45`.",
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"}
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"}
           ]
         },
         {
@@ -1539,7 +1537,7 @@ ICA.addUnit({
               mono:true
             },
             "Both bets lose about 2.7% of the stake on average. That built-in negative expected value is the [[house-edge|house edge]]. American-style wheels add a second green pocket (38 in all), which nearly doubles it to 2/38 ≈ 5.3%. In R, the bet on red is `x <- c(1, -1)`, `p <- c(18, 19) / 37` and `sum(x * p)`, which prints −0.02702703.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "At a fair, you pay 2 to spin a wheel. One spin in 5 wins a prize of 8 (you don’t get your 2 back). Work out your expected **gain** per game, after paying. Then compare with the answer on the next card.",
             {ex:"Hint: average prize per spin − price", label:"Your turn 3", mono:true}
           ]
@@ -1628,10 +1626,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Expected values for a real choice. Both tasks **work on a phone**.",
+        intro:"Expected values for a real choice.",
         tasks:[
           {
-            t:"Your own expected value table (works on a phone, about 15 minutes)",
+            t:"Your own expected value table",
             how:[
               "Pick something you can count per day or per week: messages from one friend, buses you catch, cups of coffee. Estimate how often each count happens, as probabilities that add up to 1. For example 0: 0.2, 1: 0.5, 2: 0.3.",
               "Put the values in column A and the probabilities in column B of the Formula Lab practice sheet. Check `=SUM(B2:B6)` (or however many rows you used) is 1.",
@@ -1641,7 +1639,7 @@ ICA.addUnit({
             write:"My values and probabilities… E(X)… What it means…"
           },
           {
-            t:"The expected value of something real (works on a phone, about 15 minutes)",
+            t:"The expected value of something real",
             how:[
               "Find a real raffle, prize draw or competition whose rules list the prizes and the number of tickets or entries. Charity raffles and community draws often publish them. Or use a warranty you have been offered.",
               "Calculate the expected value per ticket, or the expected repair cost against the price, using your best estimate of the chances.",
@@ -1683,7 +1681,6 @@ ICA.addUnit({
           h:"Same average, different spread",
           body:[
             {lead:"Expected value says where results balance. It says nothing about how far single results swing."},
-            "**Time for this lesson:** about 25 minutes of reading and about 60 minutes of practice. Everything **works on a phone**: the Data Lab, the Formula Lab practice sheet and your calculator.",
             "Unit 5 measured the spread of data with the [[standard-deviation|standard deviation]] (SD): the typical distance of values from their mean. A random variable has an SD too, written σ (the Greek letter sigma). It is worked out in the same way, with probabilities in place of counts:",
             {
               ol:[
@@ -1706,11 +1703,11 @@ ICA.addUnit({
             },
             {ex:"[1] 0.380250 0.225625 0.000875 0.220500 0.420250\n[1] 1.116915", label:"Output", mono:true},
             "For the two roulette bets, the same code gives SDs of about **1.00** (red) and **5.84** (single number): the same average loss, very different rides.",
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type and run the five lines above. Then work out the SD of the bet on a single number. Replace the first two lines with these and run again:",
             {code:"x <- c(35, -1)\np <- c(1, 36) / 37", lang:"r", label:"Type this"},
             {ex:"[1] 33.1592601  0.9210906\n[1] 5.837838", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "The first line of output is the two weighted squared gaps. Almost all the variance comes from the rare win of 35."
           ]
         },
@@ -1729,7 +1726,7 @@ ICA.addUnit({
             {
               key:"Expected value tells you what happens on average over many repeats. When you only get one try, and a bad outcome would really hurt, the spread matters too."
             },
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "Screen insurance for a tablet costs 40 a year. You estimate a 10% chance of a 250 screen repair in a year. Work out the expected repair cost without insurance, and how much more insurance costs on average. Then compare with the answer on the next card.",
             {ex:"a) Expected repair cost without insurance\nb) Extra average cost of insuring", label:"Your turn 2", mono:true}
           ]
@@ -1772,7 +1769,7 @@ ICA.addUnit({
         {
           h:"Your turn: 400 bets on one number",
           body:[
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "A player makes 400 bets of 1 on a single number (one bet: μ = −1/37, σ = 5.84). In R or the practice sheet, work out:",
             {code:"400 * -1/37\n5.84 * sqrt(400)", lang:"r", label:"Type this"},
             {ex:"[1] -10.81081\n[1] 116.8", label:"Expected output", mono:true},
@@ -1793,7 +1790,7 @@ ICA.addUnit({
                 "`sum(spins)` is the player’s total, close to the expected −270 (the SD of the total is about 100)."
               ]
             },
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Type the four lines in the R scratchpad and run them. Check you see −0.0276 and −276. Then change the seed to 8: the total should be −238. Try three seeds of your own. How many of your players ended ahead after 10,000 bets?",
             "The same square-root pattern runs the other way for **averages**: the average of n independent values has SD σ ÷ √n. Unit 7 calls that the [[standard-error|standard error]], and Lesson 13 of this unit gives you a first look.",
             {
@@ -1894,10 +1891,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Build an expected value and SD calculator, then watch totals settle. Both tasks **work on a phone**.",
+        intro:"Build an expected value and SD calculator, then watch totals settle.",
         tasks:[
           {
-            t:"An expected value and SD calculator (works on a phone, about 15 minutes)",
+            t:"An expected value and SD calculator",
             how:[
               "In the Formula Lab practice sheet, type `Cakes` in A1 and `P` in B1, then 0 to 4 in A2:A6 and 0.10, 0.25, 0.35, 0.20, 0.10 in B2:B6.",
               "In E1 type `=SUMPRODUCT(A2:A6,B2:B6)`. You should see 1.95.",
@@ -1908,7 +1905,7 @@ ICA.addUnit({
             write:"E(X) = … SD = … Festival week: E(X) = … SD = …"
           },
           {
-            t:"Ten players, 1,000 bets each (works on a phone, about 15 minutes)",
+            t:"Ten players, 1,000 bets each",
             how:[
               "In the R scratchpad, type: `spins <- sample(c(1, -1), 1000, replace = TRUE, prob = c(18, 19) / 37)` and, on the next line, `sum(spins)`. Leave out `set.seed()` so each run is new.",
               "Run it 10 times and write down each total. Each run is one player making 1,000 bets on red.",
@@ -1951,7 +1948,6 @@ ICA.addUnit({
             {
               lead:"Many questions count how often something happens in a fixed number of tries: right answers when guessing, seeds that sprout, customers who buy, parcels that arrive late."
             },
-            "**Time for this lesson:** about 25 minutes of reading and about 80 minutes of practice. Everything **works on a phone**: the Data Lab, the Formula Lab practice sheet and a calculator.",
             "Each single try with two possible outcomes is a [[bernoulli-trial|Bernoulli trial]]. Call the outcome you are counting a **success** and the other a **failure**, even when the “success” is something bad, like a faulty part. The number of successes X in n trials follows a [[binomial-distribution|binomial distribution]] when four conditions hold. A memory aid is **BINS**:",
             {
               ol:[
@@ -2018,10 +2014,10 @@ ICA.addUnit({
               ]
             },
             "The simulation is within about one percentage point of the exact values. More runs would bring it closer: the law of large numbers again. The exact column comes from the formula later in this lesson.",
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type the four lines of the 10,000-quiz simulation and run them. Check that your output matches. Then change `set.seed(1)` to `set.seed(2)` and replace the last two lines with `mean(right == 2)`: the share of quizzes with exactly 2 right.",
             {ex:"[1] 0.2793", label:"Expected output with seed 2", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"}
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"}
           ]
         },
         {
@@ -2035,7 +2031,7 @@ ICA.addUnit({
             },
             "Each path with exactly 2 right has probability 0.25 × 0.25 × 0.75 = 0.046875. The guesses are independent, so you multiply along the path (Lesson 5). There are 3 such paths, so P(X = 2) = 3 × 0.046875 = 0.140625.",
             {key:"Every path with the same number of successes has the same probability. So: count the paths, then multiply by the probability of one path."},
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Now four guesses, each right with probability 0.25. Use the same method, then compare with the answers on the next card.",
             {
               ex:"a) List the paths with exactly 1 right (such as RWWW).\nb) What is the probability of one such path?\nc) What is P(exactly 1 right)?",
@@ -2069,7 +2065,7 @@ ICA.addUnit({
               mono:true
             },
             "`^` means “to the power of”: 0.75^8 is eight 0.75s multiplied together, the 8 wrong answers. Type `=0.75^8` in a spreadsheet or `0.75^8` in R. (With 0.75^8 rounded to 0.1001, a calculator gives 0.2815 instead, so keep the extra digits until the end.)",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, type and run:",
             {code:"choose(10, 2)\n0.75^8\nchoose(10, 2) * 0.25^2 * 0.75^8\ndbinom(2, 10, 0.25)", lang:"r", label:"Type this"},
             {ex:"[1] 45\n[1] 0.1001129\n[1] 0.2815676\n[1] 0.2815676", label:"Expected output", mono:true},
@@ -2094,7 +2090,7 @@ ICA.addUnit({
               alt:"A bar chart of the number of right answers when guessing 10 questions with p = 0.25. Bar heights: 0 right 0.056, 1 right 0.188, 2 right 0.282, 3 right 0.250, 4 right 0.146, then small bars for 5 to 10. The bars for 5 or more are shaded differently and labeled 0.078 in total.",
               cap:"The whole binomial distribution B(10, 0.25). It is skewed right: most guessers get 1 to 4 right."
             },
-            {h:"Your turn 4 · works on a phone · about 12 minutes"},
+            {h:"Your turn 4"},
             "Build the whole distribution in the Formula Lab practice sheet (link below; tap **Clear the sheet** first).",
             {lab:"practice", t:"Your turn 4: the whole binomial table (practice sheet)"},
             {
@@ -2179,10 +2175,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Check the formula against a simulation, and see how the shape changes. Both tasks **work on a phone**.",
+        intro:"Check the formula against a simulation, and see how the shape changes.",
         tasks:[
           {
-            t:"A simulation in the Formula Lab (works on a phone, about 25 minutes)",
+            t:"A simulation in the Formula Lab",
             how:[
               "Open the Formula Lab practice sheet and tap **Clear the sheet**. Tap **+ Column** five times, so the columns run from A to K.",
               "In A1 type `=IF(RAND()<0.25,1,0)`: one guess, 1 if it is right. Tap A1 again, type 49 in the **rows** box and tap **Copy down ↓**. Do the same in B1, C1 and so on up to J1. Now each row holds ten guesses: one quiz. There are 50 rows, so 50 quizzes.",
@@ -2194,7 +2190,7 @@ ICA.addUnit({
             write:"My simulated shares… How close to 0.2816…"
           },
           {
-            t:"How the shape changes (works on a phone, about 15 minutes)",
+            t:"How the shape changes",
             how:[
               "In the R scratchpad, type `barplot(dbinom(0:10, 10, 0.25), names.arg = 0:10)` and run it. A bar chart appears below the Output. `0:10` gives all the k values at once, and `names.arg` labels the bars.",
               "Change 0.25 to 0.5 and run again. Then try 0.9. Describe each shape: is it lopsided to the right, symmetric, or lopsided to the left?",
@@ -2231,15 +2227,14 @@ ICA.addUnit({
           h:"Cumulative: this many or fewer",
           body:[
             {lead:"Lesson 8 found the chance of exactly k successes. Most real questions ask about a range: at most 4 late parcels, at least 15 seeds sprouting."},
-            "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. Everything **works on a phone**: the Data Lab and the Formula Lab practice sheet.",
             "A [[cumulative-probability|cumulative]] probability adds up everything **up to and including** k: P(X ≤ k), read “X is k or less”. In a spreadsheet, the last argument of BINOM.DIST becomes TRUE. In R, the function is `pbinom()`, with the same three arguments as `dbinom()`:",
             {ex:"At most 4 right of 10 (0, 1, 2, 3 or 4)\n  → 0.9219\n=BINOM.DIST(4,10,0.25,TRUE)\npbinom(4, 10, 0.25)", label:"Cumulative: at most k", mono:true},
             "`pbinom` simply adds the `dbinom` bars from 0 to k. You can see that in R. `0:4` makes the vector 0, 1, 2, 3, 4, so `dbinom(0:4, 10, 0.25)` gives five bars at once.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type and run:",
             {code:"pbinom(4, 10, 0.25)\nsum(dbinom(0:4, 10, 0.25))\n0:4", lang:"r", label:"Type this"},
             {ex:"[1] 0.9218731\n[1] 0.9218731\n[1] 0 1 2 3 4", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "The first two lines agree: “at most 4” is the sum of the bars for 0 to 4."
           ]
         },
@@ -2267,7 +2262,7 @@ ICA.addUnit({
               warn:"**The off-by-one trap.** “At least 5” is everything except 0 to 4, so it is 1 − P(X ≤ **4**). Writing 1 − P(X ≤ 5) gives P(6 or more) = 0.0197 instead of 0.0781. R also has `pbinom(4, 10, 0.25, lower.tail = FALSE)`, which gives P(X > 4), strictly more than 4: so “at least 5” uses 4 there too."
             },
             "Excel (2013 and later) and Google Sheets also have BINOM.DIST.RANGE for “between” questions. The subtraction above works in every app, including the Formula Lab.",
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             "Hana plants 15 seeds, and each sprouts with probability 0.8, independently. Use the table to write each formula, then work it out in the Data Lab or the Formula Lab. Compare with the answers on the next card.",
             {ex:"a) P(fewer than 12 sprout)\nb) P(more than 13 sprout)\nc) P(at least 12 sprout)", label:"Your turn 2", mono:true}
           ]
@@ -2303,7 +2298,7 @@ ICA.addUnit({
               label:"How your answer starts and ends",
               mono:true
             },
-            {lab:"dl-r-binom", t:"Challenge: Binomial chances. Store P(exactly 18), P(at most 14) and P(at least 19) for 20 seeds (works on a phone)"},
+            {lab:"dl-r-binom", t:"Challenge: Binomial chances. Store P(exactly 18), P(at most 14) and P(at least 19) for 20 seeds"},
             "If Check shows a box without a tick, read its message: the off-by-one in “at least 19” is the most common slip. Use your browser’s Back button to come back here."
           ]
         },
@@ -2328,7 +2323,7 @@ ICA.addUnit({
         {
           h:"Your turn: check the mean and SD",
           body:[
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Check the numbers in the box above. In the R scratchpad, type and run:",
             {code:"10 * 0.25\nsqrt(10 * 0.25 * 0.75)\n100 * 0.25\nsqrt(100 * 0.25 * 0.75)", lang:"r", label:"Type this"},
             {ex:"[1] 2.5\n[1] 1.369306\n[1] 25\n[1] 4.330127", label:"Expected output", mono:true},
@@ -2412,10 +2407,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"A full cumulative table, and a count from your own life. Both tasks **work on a phone**.",
+        intro:"A full cumulative table, and a count from your own life.",
         tasks:[
           {
-            t:"A cumulative column in the Formula Lab (works on a phone, about 15 minutes)",
+            t:"A cumulative column in the Formula Lab",
             how:[
               "Open your table from Lesson 8, Your turn 4 (k in A2:A12, P(X = k) in column B). If you cleared it, type it again.",
               "In C1 type `atmost`. In C2 type `=BINOM.DIST(A2,10,0.25,TRUE)`, then with 10 in the **rows** box tap **Copy down ↓**. C6 (k = 4) should show 0.9219, and C12 should show 1.",
@@ -2425,7 +2420,7 @@ ICA.addUnit({
             write:"P(X ≤ 4) with p = 0.25… Biggest bar with p = 0.5… P(at least 7)…"
           },
           {
-            t:"A binomial count from your own life (works on a phone, about 15 minutes)",
+            t:"A binomial count from your own life",
             how:[
               "Choose something with a yes/no result that repeats: a bus on time, a plant seed sprouting, a free throw going in. Estimate p from past experience, for example “my bus is on time 80% of the time”.",
               "Count the next (or last) 15 tries. That is your X. Counting the next 15 can take days: write down your p now and come back to finish this task later.",
@@ -2471,7 +2466,6 @@ ICA.addUnit({
           h:"Assume the claim, then ask how surprising",
           body:[
             {lead:"A seed packet claims that 90% of its seeds sprout. Ana plants 20, and only 14 sprout. Bad luck, or a false claim?"},
-            "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. Everything **works on a phone**: the Data Lab and the Formula Lab practice sheet.",
             "You can’t prove anything from one packet. But you can ask a sharp question: **if the claim were true**, how often would 14 or fewer sprout? If each seed sprouts independently with p = 0.9, then the count is X ~ B(20, 0.9), with mean 20 × 0.9 = 18 and SD √(20 × 0.9 × 0.1) = 1.34.",
             {
               ex:"P(X ≤ 14) = 0.0113\n=BINOM.DIST(14,20,0.9,TRUE)\npbinom(14, 20, 0.9)\n\nAbout 1 packet in 90 would do this badly\nif the claim were true.",
@@ -2484,11 +2478,11 @@ ICA.addUnit({
               cap:"Under the claim, 14 or fewer sprouting is far out in the left tail."
             },
             "Ask about **14 or fewer**, not exactly 14. Any single count is fairly unlikely, even the most likely one (18 has a chance of only 0.29). What makes 14 surprising is that it and everything worse together are rare.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type and run:",
             {code:"pbinom(14, 20, 0.9)\npbinom(17, 20, 0.9)", lang:"r", label:"Type this"},
             {ex:"[1] 0.01125313\n[1] 0.3230732", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "The second line is the chance of 17 or fewer. A packet with 17 sprouts is ordinary under the claim: about a third of packets would do that badly."
           ]
         },
@@ -2501,7 +2495,7 @@ ICA.addUnit({
             {
               key:"A small probability under the claim is evidence against the claim, not proof. A large one means the data fit the claim, not that the claim is proved true."
             },
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "A bakery claims that 80% of customers choose its new bread over the old one. In a random sample of 25 customers, 15 choose the new bread. If the claim were true, how often would 15 or fewer choose it? Work it out in R or the Formula Lab, decide what it suggests, then compare with the answer on the next card."
           ]
         },
@@ -2522,7 +2516,7 @@ ICA.addUnit({
               mono:true
             },
             "“6 or more” is everything except 0 to 5, so subtract P(X ≤ 5). That is the off-by-one rule from Lesson 9.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Check the supplier example. In the Data Lab, type and run `1 - pbinom(5, 100, 0.02)`. You should see `[1] 0.01548364`. Then try the wrong version, `1 - pbinom(6, 100, 0.02)`, and see how much smaller it is: it leaves out exactly 6."
           ]
         },
@@ -2623,10 +2617,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Test a claim from your own life, and check one by simulation. Both tasks **work on a phone**.",
+        intro:"Test a claim from your own life, and check one by simulation.",
         tasks:[
           {
-            t:"Test a claim you can count (works on a phone, about 20 minutes)",
+            t:"Test a claim you can count",
             how:[
               "Pick a claim with a percentage you can check: “80% of my buses are on time”, “a free throw goes in 70% of the time”, “90% of my plant cuttings root”.",
               "Count the next (or last) 15 to 20 tries. Write n and the number of successes. If you have no past results, start counting now and come back to finish this task later.",
@@ -2636,7 +2630,7 @@ ICA.addUnit({
             write:"The claim… n… successes… The probability… What it suggests… A condition to check…"
           },
           {
-            t:"Check a claim by simulation (works on a phone, about 10 minutes)",
+            t:"Check a claim by simulation",
             how:[
               "In the R scratchpad, type: `set.seed(1)`, then `packets <- replicate(10000, sum(sample(c(1, 0), 20, replace = TRUE, prob = c(0.9, 0.1))))`, then `mean(packets <= 14)`. Each goes on its own line.",
               "You should see 0.0093. Compare it with the exact 0.0113.",
@@ -2679,7 +2673,6 @@ ICA.addUnit({
             {
               lead:"Lessons 6 to 10 had separate values you could list, each with a bar. Weights, times and heights can take any value in a range, so they need a different picture."
             },
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Everything **works on a phone**: the Formula Lab practice sheet, the Data Lab and your calculator.",
             "For a [[continuous-variable|continuous]] variable, the chance of one exact value, such as a bag weighing exactly 1,000.000… g, is 0. What has a probability is a **range**: “under 1,000 g”, or “between 1,000 and 1,020 g”.",
             "Imagine a histogram of millions of bag weights. Make the bars narrower and narrower, and scale them so that their total area is 1. The outline becomes a smooth [[density-curve|density curve]]. OpenStax states the rule in three words: for continuous distributions, **probability = area**.",
             {
@@ -2722,7 +2715,7 @@ ICA.addUnit({
         {
           h:"Your turn: areas from the table",
           body:[
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "Exam scores are roughly normal with mean 65 and SD 10. For each score, work out z with your calculator, then read the area to the left from the table. Compare with the answers on the next card.",
             {ex:"a) What share score below 45?\nb) What share score below 75?\nc) What share score above 80?", label:"Your turn 1", mono:true}
           ]
@@ -2766,7 +2759,7 @@ ICA.addUnit({
         {
           h:"Your turn: rice-bag areas in the sheet",
           body:[
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             "Read the steps first, then open the Formula Lab practice sheet with the link under them and tap **Clear the sheet**. Put the mean and SD in cells, so you can change them later:",
             {
               ex:"A1: Mean   B1: 1010\nA2: SD     B2: 6\nB4: =NORM.DIST(1000,B1,B2,TRUE)\nB5: =1-NORM.DIST(1020,B1,B2,TRUE)\nB6: =NORM.DIST(1020,B1,B2,TRUE)-NORM.DIST(1000,B1,B2,TRUE)",
@@ -2797,11 +2790,11 @@ ICA.addUnit({
                 "`dnorm()` gives the **height** of the curve, like FALSE in NORM.DIST. You rarely need it, and it is not a probability."
               ]
             },
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, type and run these three lines. Remember: no commas inside numbers. In R a comma inside a number gives no error here, just a wrong answer: `pnorm(1,000, 1010, 6)` prints 0.500395.",
             {code:"pnorm(18, 20, 1.5)\npnorm(80, 65, 10) - pnorm(50, 65, 10)\npnorm(500, 505, 4)", lang:"r", label:"Type this"},
             {ex:"[1] 0.09121122\n[1] 0.8663856\n[1] 0.1056498", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "Line 1: phones whose battery lasts under 18 hours, if battery life is normal with mean 20 and SD 1.5. Line 2: exam scores between 50 and 80. Line 3: cereal boxes under 500 g, if the mean is 505 g and the SD 4 g.",
             {key:"Left area: NORM.DIST(…, TRUE) or pnorm. Right area: 1 minus the left area. Between: the larger left area minus the smaller one."}
           ]
@@ -2874,10 +2867,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Use normal areas on two real-looking questions. Both tasks **work on a phone**.",
+        intro:"Use normal areas on two real-looking questions.",
         tasks:[
           {
-            t:"Rice bags with a steadier machine (works on a phone, about 10 minutes)",
+            t:"Rice bags with a steadier machine",
             how:[
               "Open your rice sheet from Your turn 2 in the Formula Lab practice sheet.",
               "Fill in a small table for SD = 6, 5, 4 and 3 (change B2 each time): the share under 1,000 g (B4) and the share between 1,000 and 1,020 g (B6).",
@@ -2886,7 +2879,7 @@ ICA.addUnit({
             write:"SD 6: under… between… SD 5… SD 4… SD 3… What a steadier machine does…"
           },
           {
-            t:"Your own area questions (works on a phone, about 15 minutes)",
+            t:"Your own area questions",
             how:[
               "Pick something that is roughly normal and has a known mean and SD, or use these invented commute times: mean 34 minutes, SD 5.",
               "In the Data Lab, store them first: `m <- 34` and `s <- 5`. Then use `pnorm(…, m, s)` for three questions: a left area (under 30 minutes), a right area (over 45) and a between area (30 to 40).",
@@ -2923,7 +2916,7 @@ ICA.addUnit({
           h:"Working backward: NORM.INV and qnorm",
           body:[
             {lead:"Lesson 11 went from a value to an area. Often you need the reverse: which value has 90% of the area below it?"},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. Everything **works on a phone**: the Formula Lab practice sheet and the Data Lab. The second Apply task needs 30 real measurements.",
+            "The second Apply task needs 30 real measurements.",
             "A value with a given share of the distribution below it is a [[percentile|percentile]], as in Unit 5. R calls it a **quantile**. For a normal model, two functions find it:",
             {
               ex:"The weight with 99% of bags below it  → 1023.96\n=NORM.INV(0.99,1010,6)\nqnorm(0.99, mean = 1010, sd = 6)\n\nThe z with 97.5% of the area below it → 1.96\n=NORM.INV(0.975,0,1)\nqnorm(0.975)",
@@ -2937,11 +2930,11 @@ ICA.addUnit({
               cap:"For the top 10%, ask for the value with 90% of the area to its left."
             },
             {tip:"For a “top 10%” cut-off, use 0.9, not 0.1. NORM.INV and qnorm always work with the area to the **left**."},
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type and run:",
             {code:"qnorm(0.99, mean = 1010, sd = 6)\nqnorm(0.975)\nqnorm(0.9, 65, 10)\nqnorm(0.01)", lang:"r", label:"Type this"},
             {ex:"[1] 1023.958\n[1] 1.959964\n[1] 77.81552\n[1] -2.326348", label:"Expected output", mono:true},
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"},
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"},
             "The third line is the scholarship cut-off in the chart. The last line is the z for the 1st percentile: 2.326 SDs below the mean. You use it next. (In the Formula Lab the same four are `=NORM.INV(0.99,1010,6)`, `=NORM.INV(0.975,0,1)`, `=NORM.INV(0.9,65,10)` and `=NORM.INV(0.01,0,1)`.)"
           ]
         },
@@ -2956,7 +2949,7 @@ ICA.addUnit({
             },
             "In R, the first calculation is `1000 - qnorm(0.01) * 6`. The minus sign is right: `qnorm(0.01)` is negative (−2.326), and taking away a negative number adds it.",
             "This is a real trade-off. A higher mean gives away more rice in every bag. A steadier machine costs money but lets the mean come down. The same calculation sets passing scores, safety margins for loads, or stock levels that run out on no more than 1 day in 20.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "A coffee packer fills 500 g bags with SD 5 g. It wants at most **2%** of bags under 500 g. What mean does it need? Work it out with `qnorm()` or `NORM.INV`, then compare with the answer on the next card."
           ]
         },
@@ -2979,7 +2972,7 @@ ICA.addUnit({
               ]
             },
             {ex:"Expected output when it is right:\n[1] 0.04779035\n[1] 0.9044193\n[1] 1013.958", label:"What you should see", mono:true},
-            {lab:"dl-r-pnorm", t:"Challenge: Normal areas. Store the share under 1,000 g, the share between 1,000 and 1,020 g, and a target mean (works on a phone)"}
+            {lab:"dl-r-pnorm", t:"Challenge: Normal areas. Store the share under 1,000 g, the share between 1,000 and 1,020 g, and a target mean"}
           ]
         },
         {
@@ -2996,7 +2989,7 @@ ICA.addUnit({
             },
             "One warning sign is a model that predicts impossible values. Suppose a clinic’s waiting times (invented) have mean 13.1 minutes and SD 9.0. A normal model would put `pnorm(0, 13.1, 9)` = 0.073, or 7.3% of waits, **below zero minutes**. That is nonsense. Waiting times have a long right tail, and the normal model doesn’t fit.",
             "A second check uses the 68–95–99.7 rule: count the share of your data within 1, 2 and 3 SDs of the mean. Shares far from 68%, 95% and 99.7% mean the shape isn’t normal. Real data also often have more extreme values than a normal curve predicts, so treat normal areas far out in the tails (beyond about 3 SDs) with extra care.",
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "In the Data Lab, type and run `pnorm(0, 13.1, 9)`. You should see `[1] 0.07275776`. Then try a model for adult heights (invented): mean 165 cm, SD 7. Type `pnorm(0, 165, 7)`. You should see `[1] 3.785123e-123`. R writes very small numbers this way: `e-123` means the decimal point moves 123 places to the left, so the number is practically 0. The model predicts no negative heights, so there is no warning sign here.",
             {key:"NORM.INV and qnorm turn an area to the left into a value. Use them for cut-offs and targets, but only after checking that a normal model fits the data."}
           ]
@@ -3067,10 +3060,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"A target sheet, and a check of the normal model on real data. Both tasks **work on a phone**.",
+        intro:"A target sheet, and a check of the normal model on real data.",
         tasks:[
           {
-            t:"A target calculator (works on a phone, about 10 minutes)",
+            t:"A target calculator",
             how:[
               "In the Formula Lab practice sheet, type `Mean` in A1 and 1010 in B1, `SD` in A2 and 6 in B2, and `Max share short` in A3 and 0.01 in B3.",
               "In B5 type `=NORM.INV(0.99,B1,B2)`: the 99th percentile (1023.96).",
@@ -3080,7 +3073,7 @@ ICA.addUnit({
             write:"99th percentile… Mean needed with SD 6… with SD 4… with 5% allowed…"
           },
           {
-            t:"Test the 68–95 rule on real data (works on a phone, about 30 minutes)",
+            t:"Test the 68–95 rule on real data",
             how:[
               "Collect at least 30 values of one measurement: daily step counts from your phone’s health app, the weights of 30 eggs, your commute times, or a column from an open data set.",
               "Type them into column A of the Formula Lab practice sheet, A1 to A30. The sheet starts with 12 rows: type your first value in A1, type 29 in the **rows** box and tap **Copy down ↓**, and the sheet grows to row 30. Then type your other values over the copies. In C1 find the mean with `=AVERAGE(A1:A30)` and in C2 the SD with `=STDEV.S(A1:A30)`.",
@@ -3122,7 +3115,6 @@ ICA.addUnit({
           h:"Counts: the normal approximation",
           body:[
             {lead:"Lesson 9 said that binomial bars form a bell shape when n is large. Here is how close the bell gets."},
-            "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. Everything **works on a phone**: the Data Lab, the Formula Lab practice sheet and your calculator.",
             "A binomial count is a **sum** of many 0s and 1s, one per trial. When n is large enough (n × p ≥ 10 and n × (1 − p) ≥ 10, the success–failure condition), its bars trace out a normal curve with mean n × p and SD √(n × p × (1 − p)). For 100 fair coin flips, that is mean 50 and SD 5:",
             {
               fig:"<svg viewBox=\"0 0 340 250\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Heads in 100 fair flips: bars = exact,</text><text x=\"170\" y=\"34\" text-anchor=\"middle\">curve = normal, mean 50, SD 5</text><rect class=\"d-lup\" x=\"27.6\" y=\"188.6\" width=\"7.4\" height=\"1.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"36.8\" y=\"187.5\" width=\"7.4\" height=\"2.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"46\" y=\"185.6\" width=\"7.4\" height=\"4.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"55.3\" y=\"182.7\" width=\"7.4\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"64.5\" y=\"178.4\" width=\"7.4\" height=\"11.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"73.8\" y=\"172.3\" width=\"7.4\" height=\"17.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"83\" y=\"164.1\" width=\"7.4\" height=\"25.9\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"92.3\" y=\"153.6\" width=\"7.4\" height=\"36.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"101.5\" y=\"140.9\" width=\"7.4\" height=\"49.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"110.8\" y=\"126.4\" width=\"7.4\" height=\"63.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"120\" y=\"110.8\" width=\"7.4\" height=\"79.2\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"129.3\" y=\"95.3\" width=\"7.4\" height=\"94.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"138.6\" y=\"81.2\" width=\"7.4\" height=\"108.8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"147.8\" y=\"69.9\" width=\"7.4\" height=\"120.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"157.1\" y=\"62.5\" width=\"7.4\" height=\"127.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"166.3\" y=\"60\" width=\"7.4\" height=\"130\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"175.6\" y=\"62.5\" width=\"7.4\" height=\"127.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"184.8\" y=\"69.9\" width=\"7.4\" height=\"120.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"194.1\" y=\"81.2\" width=\"7.4\" height=\"108.8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"203.3\" y=\"95.3\" width=\"7.4\" height=\"94.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"212.6\" y=\"110.8\" width=\"7.4\" height=\"79.2\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"221.8\" y=\"126.4\" width=\"7.4\" height=\"63.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"231.1\" y=\"140.9\" width=\"7.4\" height=\"49.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"240.3\" y=\"153.6\" width=\"7.4\" height=\"36.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"249.6\" y=\"164.1\" width=\"7.4\" height=\"25.9\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"258.8\" y=\"172.3\" width=\"7.4\" height=\"17.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"268.1\" y=\"178.4\" width=\"7.4\" height=\"11.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"277.3\" y=\"182.7\" width=\"7.4\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"286.6\" y=\"185.6\" width=\"7.4\" height=\"4.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"295.8\" y=\"187.5\" width=\"7.4\" height=\"2.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"305.1\" y=\"188.6\" width=\"7.4\" height=\"1.4\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M22 189.2 L24.5 189.1 L26.9 188.9 L29.4 188.7 L31.9 188.5 L34.3 188.2 L36.8 187.9 L39.3 187.6 L41.7 187.2 L44.2 186.8 L46.7 186.3 L49.1 185.7 L51.6 185.1 L54.1 184.4 L56.5 183.6 L59 182.7 L61.5 181.7 L63.9 180.6 L66.4 179.4 L68.9 178.1 L71.3 176.6 L73.8 175 L76.3 173.3 L78.7 171.4 L81.2 169.4 L83.7 167.2 L86.1 164.8 L88.6 162.3 L91.1 159.6 L93.5 156.8 L96 153.8 L98.5 150.6 L100.9 147.3 L103.4 143.8 L105.9 140.2 L108.3 136.4 L110.8 132.6 L113.3 128.6 L115.7 124.5 L118.2 120.4 L120.7 116.2 L123.1 112 L125.6 107.8 L128.1 103.6 L130.5 99.4 L133 95.4 L135.5 91.4 L137.9 87.5 L140.4 83.8 L142.9 80.3 L145.3 77 L147.8 73.9 L150.3 71 L152.7 68.4 L155.2 66.2 L157.7 64.2 L160.1 62.6 L162.6 61.3 L165.1 60.4 L167.5 59.9 L170 59.7 L172.5 59.9 L174.9 60.4 L177.4 61.3 L179.9 62.6 L182.3 64.2 L184.8 66.2 L187.3 68.4 L189.7 71 L192.2 73.9 L194.7 77 L197.1 80.3 L199.6 83.8 L202.1 87.5 L204.5 91.4 L207 95.4 L209.5 99.4 L211.9 103.6 L214.4 107.8 L216.9 112 L219.3 116.2 L221.8 120.4 L224.3 124.5 L226.7 128.6 L229.2 132.6 L231.7 136.4 L234.1 140.2 L236.6 143.8 L239.1 147.3 L241.5 150.6 L244 153.8 L246.5 156.8 L248.9 159.6 L251.4 162.3 L253.9 164.8 L256.3 167.2 L258.8 169.4 L261.3 171.4 L263.7 173.3 L266.2 175 L268.7 176.6 L271.1 178.1 L273.6 179.4 L276.1 180.6 L278.5 181.7 L281 182.7 L283.5 183.6 L285.9 184.4 L288.4 185.1 L290.9 185.7 L293.3 186.3 L295.8 186.8 L298.3 187.2 L300.7 187.6 L303.2 187.9 L305.7 188.2 L308.1 188.5 L310.6 188.7 L313.1 188.9 L315.5 189.1 L318 189.2\" fill=\"none\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M22 190 L318 190\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M31.2 190 L31.2 195\" stroke-width=\"1\"/><text class=\"s\" x=\"31.2\" y=\"209\" text-anchor=\"middle\">35</text><path class=\"d-ink\" d=\"M77.5 190 L77.5 195\" stroke-width=\"1\"/><text class=\"s\" x=\"77.5\" y=\"209\" text-anchor=\"middle\">40</text><path class=\"d-ink\" d=\"M123.8 190 L123.8 195\" stroke-width=\"1\"/><text class=\"s\" x=\"123.8\" y=\"209\" text-anchor=\"middle\">45</text><path class=\"d-ink\" d=\"M170 190 L170 195\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"209\" text-anchor=\"middle\">50</text><path class=\"d-ink\" d=\"M216.2 190 L216.2 195\" stroke-width=\"1\"/><text class=\"s\" x=\"216.2\" y=\"209\" text-anchor=\"middle\">55</text><path class=\"d-ink\" d=\"M262.5 190 L262.5 195\" stroke-width=\"1\"/><text class=\"s\" x=\"262.5\" y=\"209\" text-anchor=\"middle\">60</text><path class=\"d-ink\" d=\"M308.8 190 L308.8 195\" stroke-width=\"1\"/><text class=\"s\" x=\"308.8\" y=\"209\" text-anchor=\"middle\">65</text><text class=\"s\" x=\"170\" y=\"230\" text-anchor=\"middle\">number of heads</text></svg>",
@@ -3136,12 +3128,12 @@ ICA.addUnit({
               mono:true
             },
             "The two answers differ by only 0.0003. Software makes the exact answer easy today, but the approximation explains **why** so many counts in real data look normal.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, type and run both lines from the worked example:",
             {code:"pnorm(59.5, 50, 5, lower.tail = FALSE)\n1 - pbinom(59, 100, 0.5)", lang:"r", label:"Type this"},
             {ex:"[1] 0.02871656\n[1] 0.02844397", label:"Expected output", mono:true},
             "Now try 60 instead of 59.5 in the first line. The answer drops to about 0.023: without the half step, the normal area leaves out half of the bar for 60.",
-            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code (works on a phone)"}
+            {lab:"dl-scratch", t:"Open the R scratchpad: a blank page for your own R code"}
           ]
         },
         {
@@ -3163,7 +3155,7 @@ ICA.addUnit({
             },
             "A shortfall of 2 g is ordinary for one bag but rare for an average of 25. That is why a sample average can pin down a population mean, and it is the whole idea behind Unit 7.",
             "The shape gets better too. Averages of many independent values are close to normal **even when single values aren’t**: the average of 50 rolls of a die is bell-shaped, although one roll is flat (each face 1/6). This result is the [[central-limit|central limit theorem]], which Unit 7 builds by simulation.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Parcels weigh 2 kg on average, with SD 0.6 kg, independently. A van carries 36 of them. Work out both SDs with your calculator, then compare with the answers on the next card.",
             {ex:"a) The SD of the total weight of the 36 parcels\nb) The SD of their average weight", label:"Your turn 2", mono:true}
           ]
@@ -3200,13 +3192,13 @@ ICA.addUnit({
         {
           h:"Your turn: averages of 25 and of 4 bags",
           body:[
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "Type the five lines in the R scratchpad and run them. The histogram appears below the Output. Then change `25` to `4` (bags per average) and run again:",
             {ex:"[1] 3.007515", label:"Expected first line with 4 bags", mono:true},
             "6 ÷ √4 = 3, and the simulation gives 3.01. The histogram is wider. With 4 bags the average still varies a lot; with 25 it is pinned down.",
             {
               lab:"dl-r-sim",
-              t:"Challenge (a preview of Unit 7): Simulate a sampling distribution. Store 1,000 averages of 10 dice rolls and draw their histogram (works on a phone)"
+              t:"Challenge (a preview of Unit 7): Simulate a sampling distribution. Store 1,000 averages of 10 dice rolls and draw their histogram"
             },
             "That challenge uses only pieces from this unit: `set.seed()`, `sample()` with `replace = TRUE`, `replicate()`, `mean()` and `hist()`. Its averages come from dice, which are flat, yet the histogram is a bell."
           ]
@@ -3276,10 +3268,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"See averages settle, with simulated and real values. Both tasks **work on a phone**.",
+        intro:"See averages settle, with simulated and real values.",
         tasks:[
           {
-            t:"Averages of different sizes (works on a phone, about 15 minutes)",
+            t:"Averages of different sizes",
             how:[
               "In the R scratchpad, run the five-line simulation from the lesson with 4, 25 and 100 bags per average (change the 25 each time).",
               "Write down `sd(means)` each time and compare with 6 ÷ √n: 3, 1.2 and 0.6.",
@@ -3288,7 +3280,7 @@ ICA.addUnit({
             write:"n = 4: SD… n = 25: SD… n = 100: SD… What the histograms showed…"
           },
           {
-            t:"Averages of real dice (works on a phone, about 20 minutes)",
+            t:"Averages of real dice",
             how:[
               "Roll 5 dice (or roll one die 5 times; or search for “roll 5 dice” in your phone’s browser) and write down the average of the 5. Do this 20 times.",
               "Also write down the first die of each roll: 20 single values.",

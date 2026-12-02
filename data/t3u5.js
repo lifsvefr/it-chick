@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"t3u5", track:"t3", n:5, title:"Describing data", icon:"📏",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Look at a whole set of numbers at once. Count values into bins and see the shape, measure the spread, find where one value stands, draw boxplots, compare groups fairly, and measure how two variables move together. Every lesson has you calculate by hand and type spreadsheet formulas, most lessons have you run a few lines of Python, and almost everything works on a phone.",
+  blurb:"Look at a whole set of numbers at once. Count values into bins and see the shape, measure the spread, find where one value stands, draw boxplots, compare groups fairly, and measure how two variables move together. Every lesson has you calculate by hand and type spreadsheet formulas, most lessons have you run a few lines of Python.",
   goals:[
     "Build frequency tables and histograms, and describe a distribution’s shape, center, spread and unusual values",
     "Calculate the range and the standard deviation by hand and in a spreadsheet, and use the 68–95–99.7 rule only where it fits",
@@ -28,13 +28,13 @@ ICA.addUnit({
    learn:[
     {h:"What a distribution is", body:[
       {lead:"One number tells you about one person. A distribution shows the whole group: every value, and how often each one turns up."},
-      "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone** except one optional chart step. You need paper, a calculator and somewhere to type formulas.",
+      "You need paper, a calculator and somewhere to type formulas.",
       "When you measure one thing for many cases, you get a list of numbers. The thing you measure is a [[variable]], such as the waiting time of each patient at a clinic one morning. The [[distribution]] of that variable is the pattern the numbers make: **which values occur, and how often**.",
       "The simplest picture of a distribution is a **dot plot**: a number line with one dot for each case. When a value appears twice, the second dot goes on top of the first. Here are 15 waiting times in minutes (invented data, used all through this unit): 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41.",
       {fig:'<svg viewBox="0 0 340 130"><text x="170" y="18" text-anchor="middle">Waiting times of 15 patients</text><circle class="d-lup" cx="46.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="60" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="66.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="68" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="80" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="86.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="93.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="68" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="113.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="120" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="140" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="166.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="293.3" cy="76" r="3.3" stroke-width="1.5"/><path class="d-ink" d="M20 84 L320 84" stroke-width="1.5"/><path class="d-ink" d="M20 84 L20 89" stroke-width="1"/><text class="s" x="20" y="103" text-anchor="middle">0</text><path class="d-ink" d="M53.3 84 L53.3 89" stroke-width="1"/><path class="d-ink" d="M86.7 84 L86.7 89" stroke-width="1"/><text class="s" x="86.7" y="103" text-anchor="middle">10</text><path class="d-ink" d="M120 84 L120 89" stroke-width="1"/><path class="d-ink" d="M153.3 84 L153.3 89" stroke-width="1"/><text class="s" x="153.3" y="103" text-anchor="middle">20</text><path class="d-ink" d="M186.7 84 L186.7 89" stroke-width="1"/><path class="d-ink" d="M220 84 L220 89" stroke-width="1"/><text class="s" x="220" y="103" text-anchor="middle">30</text><path class="d-ink" d="M253.3 84 L253.3 89" stroke-width="1"/><path class="d-ink" d="M286.7 84 L286.7 89" stroke-width="1"/><text class="s" x="286.7" y="103" text-anchor="middle">40</text><path class="d-ink" d="M320 84 L320 89" stroke-width="1"/><text class="s" x="170" y="122" text-anchor="middle">minutes waited</text><path class="d-rose" d="M293.3 62 L293.3 44" stroke-width="1.5"/><text class="s" x="289.3" y="38" text-anchor="end">far from the rest</text></svg>', alt:"A dot plot of 15 waiting times on a line from 0 to 45 minutes. Fourteen dots cluster between 4 and 22 minutes, with small stacks at 8 and 12. One dot sits alone at 41 minutes, labeled far from the rest.", cap:"A dot plot shows every value. You can already see the cluster, the spread and one value far from the rest."},
       "Even this small picture answers questions that one average can’t. Most people waited between about 5 and 20 minutes. Nobody waited less than 4. One person waited much longer than anyone else. Only 5 people waited longer than the mean of 13 minutes.",
       "Statisticians describe a distribution with four things: its **shape**, its **center** (a typical value), its **spread** (how far apart the values are) and any **unusual values**. This lesson is about seeing the distribution. The next lessons give you words and numbers for each of the four things.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Ten people timed how long a short online quiz took them, in minutes: 6, 7, 7, 8, 8, 8, 9, 10, 11, 19. On paper, draw a number line from 5 to 20 and put one dot for each person. Then answer the three questions. Compare with the answers on the next card.",
       {ex:"a) Which time appears most often?\nb) How many people took less than 8 minutes?\nc) Which time is far from the rest?", label:"Your turn 1", mono:true}
     ]},
@@ -45,7 +45,7 @@ ICA.addUnit({
       {ex:"The 15 clinic waits, in bins 10 minutes wide:\n\n0 to under 10:   4 6 7 8 8 9            → 6\n10 to under 20:  10 11 12 12 14 15 18   → 7\n20 to under 30:  22                     → 1\n30 to under 40:  (none)                 → 0\n40 to under 50:  41                     → 1\n\nCheck: 6 + 7 + 1 + 0 + 1 = 15, the number of patients.", label:"Worked example: a frequency table", mono:true},
       "Always add up the counts at the end. If the total isn’t the number of values you started with, a value was missed or counted twice.",
       "The width of each bin is the [[bin-width|bin width]]: 10 minutes here. Every bin in one table should have the same width. Choose round boundaries (0, 10, 20…), not awkward ones like 3.7 and 11.4.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Twenty phone calls to a help line lasted these numbers of minutes: 1, 2, 2, 3, 3, 3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 11, 12, 15, 19, 26. On paper, make a frequency table with bins 5 minutes wide: 0 to under 5, 5 to under 10, and so on up to 25 to under 30. Check that your counts add up to 20. The answers are on the next card."
     ]},
     {h:"Frequency tables in a spreadsheet", body:[
@@ -62,8 +62,8 @@ ICA.addUnit({
         "C2 and D2 have no `$` signs, so in the next row they change to C3 and D3: the next bin."
       ]},
       {tip:"If your app shows an error, check two things. The quotes must be straight (\"), not curly (“ ”); some phone keyboards change them. And in countries that write decimals with a comma, many apps want `;` between the parts instead of `,`."},
-      {lab:"fl-countifcell", t:"Practice: a test built from a sign and a cell with & (Formula Lab, works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 20 minutes"},
+      {lab:"fl-countifcell", t:"Practice: a test built from a sign and a cell with & (Formula Lab)"},
+      {h:"Your turn 3"},
       "**Where to type formulas:** any spreadsheet app (such as the free Google Sheets app), or the Formula Lab’s **Practice sheet** (link below). The Practice sheet is a blank grid: tap a cell, type a number or a formula, and tap **Enter**. To copy a formula down, select its cell, type how many rows you want in the **rows** box next to **Copy down ↓**, and tap **Copy down ↓** once. The Practice sheet runs every function in this unit.",
       "The Practice sheet starts with 12 rows and 6 columns (A to F). When a task needs more, tap **+ Row** or **+ Column** before you type. It is **one** sheet, saved on this device. When a task says “a new sheet”, tap **Clear the sheet** twice (**↩ Bring it back** undoes this). Use your browser’s Back button to return to the lesson.",
       "Now the task. Open a blank sheet. In the Practice sheet, tap **+ Row** four times first, so the grid reaches row 16. Type `Minutes` in A1 and the 15 clinic waits in A2 to A16. Type `From` in C1, `To (under)` in D1 and `Count` in E1. In C2:C6 type 0, 10, 20, 30, 40. In D2:D6 type 10, 20, 30, 40, 50.",
@@ -80,8 +80,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="16" text-anchor="middle">Time 60 visitors spent at an exhibit</text><rect class="d-lup" x="36" y="110.4" width="41.1" height="89.6" stroke-width="1.5"/><text class="s" x="56.5" y="104.4" text-anchor="middle">16</text><rect class="d-lup" x="77.1" y="48.8" width="41.2" height="151.2" stroke-width="1.5"/><text class="s" x="97.7" y="42.8" text-anchor="middle">27</text><rect class="d-lup" x="118.3" y="138.4" width="41.1" height="61.6" stroke-width="1.5"/><text class="s" x="138.8" y="132.4" text-anchor="middle">11</text><rect class="d-lup" x="159.4" y="183.2" width="41.2" height="16.8" stroke-width="1.5"/><text class="s" x="180" y="177.2" text-anchor="middle">3</text><rect class="d-lup" x="200.6" y="194.4" width="41.1" height="5.6" stroke-width="1.5"/><text class="s" x="221.2" y="188.4" text-anchor="middle">1</text><rect class="d-lup" x="241.7" y="194.4" width="41.2" height="5.6" stroke-width="1.5"/><text class="s" x="262.3" y="188.4" text-anchor="middle">1</text><rect class="d-lup" x="282.9" y="194.4" width="41.1" height="5.6" stroke-width="1.5"/><text class="s" x="303.4" y="188.4" text-anchor="middle">1</text><path class="d-ink" d="M36 200 L324 200" stroke-width="1.5"/><path class="d-ink" d="M36 200 L36 205" stroke-width="1"/><text class="s" x="36" y="219" text-anchor="middle">0</text><path class="d-ink" d="M77.1 200 L77.1 205" stroke-width="1"/><text class="s" x="77.1" y="219" text-anchor="middle">10</text><path class="d-ink" d="M118.3 200 L118.3 205" stroke-width="1"/><text class="s" x="118.3" y="219" text-anchor="middle">20</text><path class="d-ink" d="M159.4 200 L159.4 205" stroke-width="1"/><text class="s" x="159.4" y="219" text-anchor="middle">30</text><path class="d-ink" d="M200.6 200 L200.6 205" stroke-width="1"/><text class="s" x="200.6" y="219" text-anchor="middle">40</text><path class="d-ink" d="M241.7 200 L241.7 205" stroke-width="1"/><text class="s" x="241.7" y="219" text-anchor="middle">50</text><path class="d-ink" d="M282.9 200 L282.9 205" stroke-width="1"/><text class="s" x="282.9" y="219" text-anchor="middle">60</text><path class="d-ink" d="M324 200 L324 205" stroke-width="1"/><text class="s" x="324" y="219" text-anchor="middle">70</text><text class="s" x="170" y="238" text-anchor="middle">minutes (bins 10 wide)</text><path class="d-ink" d="M36 200 L36 40" stroke-width="1"/><text class="s" x="30" y="52" text-anchor="end">27</text><text class="s" x="30" y="204" text-anchor="end">0</text><text class="s" x="330" y="70" text-anchor="end">long tail</text><text class="s" x="330" y="86" text-anchor="end">to the right →</text></svg>', alt:"A histogram of 60 exhibit visit times with bins 10 minutes wide. Bar heights: 16 for 0 to 10 minutes, 27 for 10 to 20, 11 for 20 to 30, 3 for 30 to 40, then 1 each for 40 to 50, 50 to 60 and 60 to 70. The tallest bar is near the left and a long, low tail stretches to the right.", cap:"Most visits were short, with a long tail of a few long visits. This is a right-skewed distribution."},
       {warn:"A histogram isn’t a bar chart. A bar chart compares separate categories (bus, car, bicycle), so its bars can be in any order, with gaps between them. A histogram’s bars follow the number line in a fixed order."},
       "Spreadsheets can also draw a histogram straight from the list of values. But they choose their own bins. Excel, for example, starts its first bin at your smallest value, so its bars may not match your table. The Apply task shows the safe way: draw the chart from your own table.",
-      {lab:"fl-countifnum", t:"Practice: count values with a comparison in COUNTIF (Formula Lab, works on a phone)"},
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {lab:"fl-countifnum", t:"Practice: count values with a comparison in COUNTIF (Formula Lab)"},
+      {h:"Your turn 4"},
       "In your clinic sheet, change the bins to 5 minutes wide. In C2:C10 type 0, 5, 10, 15, 20, 25, 30, 35, 40. In D2:D10 type 5, 10, 15, 20, 25, 30, 35, 40, 45. Copy the formula in E2 down to E10 (in the Practice sheet: select E2, type 8 in the **rows** box, and tap **Copy down ↓**). This replaces the SUM in E7 with a count, so type `=SUM(E2:E10)` in E11 instead. Write down the nine counts and the total, then compare with the answers on the next card."
     ]},
     {h:"Bin width changes the picture", body:[
@@ -129,14 +129,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make a frequency table of numbers from your own life, then draw it.", tasks:[
-     {t:"A frequency table of your own numbers (works on a phone, about 20 minutes)", app:{all:[
+     {t:"A frequency table of your own numbers", app:{all:[
        "Collect 15 to 30 numbers of one kind. Examples: the minutes of each bus or train trip you take for two weeks, the prices of 20 items in one category of an online shop, or your daily step counts.",
        "Type them in column A of a new sheet, with a heading in A1.",
        "Choose round bin edges that cover your smallest and largest values, with 4 to 8 bins. Type the bottoms in column C and the tops in column D.",
        "Use the COUNTIFS formula from the lesson in column E, with your own range (for 20 values, `$A$2:$A$21`). Copy it down.",
        "Check: `=SUM(…)` of your counts equals the number of values you typed."
      ]}, appNote:"If a formula is rejected, check that the quotes are straight (\"), and try `;` instead of `,` between the parts. That is an app setting, not your mistake. Use a spreadsheet app for your own numbers if you can: the Practice sheet is a single sheet, and later lessons clear it. If you only have the Practice sheet, also keep your numbers in a note, so you can type them again.", write:"My variable, my bin width, my counts, and whether they add up"},
-     {t:"Draw the table as a histogram (best on a computer, about 15 minutes, optional)", app:{
+     {t:"Draw the table as a histogram (best on a computer; optional)", app:{
        ms:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels, hold [[kbd:Ctrl]] ([[kbd:Cmd]] on a Mac), and select the counts. Choose **Insert → Insert Column or Bar Chart → Clustered Column**.","Right-click a bar, choose **Format Data Series**, and set **Gap Width** to 0 so the bars touch.","Excel also has a Histogram chart that bins the raw values. It starts its first bin at your smallest value, so for the clinic data with **Bin width** set to 10 you would see bars from 4 to 14, 14 to 24 and so on, with counts 11, 3, 0, 1. Same data, different cut."],
        google:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels and the counts, then choose **Insert → Chart**. In the Chart editor, set **Chart type** to **Column chart**.","Google Sheets also has a **Histogram chart** type that makes its own bins from the raw values, so its bars may not match your table."],
        libre:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels, hold [[kbd:Ctrl]], and select the counts. Choose **Insert → Chart…**, pick **Column**, and click **Finish**.","To make the bars touch, double-click a bar, open **Options**, and set the spacing to 0."],
@@ -160,7 +160,6 @@ ICA.addUnit({
    learn:[
     {h:"Words for shape", body:[
       {lead:"Most histograms you meet have one of four shapes. Each shape has a name, and each name tells you something useful."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       {fig:'<svg viewBox="0 0 340 310"><rect class="d-lup" x="18" y="100" width="18" height="10" stroke-width="1.2"/><rect class="d-lup" x="36" y="80" width="18" height="30" stroke-width="1.2"/><rect class="d-lup" x="54" y="50" width="18" height="60" stroke-width="1.2"/><rect class="d-lup" x="72" y="20" width="18" height="90" stroke-width="1.2"/><rect class="d-lup" x="90" y="20" width="18" height="90" stroke-width="1.2"/><rect class="d-lup" x="108" y="50" width="18" height="60" stroke-width="1.2"/><rect class="d-lup" x="126" y="80" width="18" height="30" stroke-width="1.2"/><rect class="d-lup" x="144" y="100" width="18" height="10" stroke-width="1.2"/><path class="d-ink" d="M12 110 L168 110" stroke-width="1.5"/><text x="90" y="132" text-anchor="middle">Symmetric</text><rect class="d-gold" x="186" y="60" width="18" height="50" stroke-width="1.2"/><rect class="d-gold" x="204" y="20" width="18" height="90" stroke-width="1.2"/><rect class="d-gold" x="222" y="30" width="18" height="80" stroke-width="1.2"/><rect class="d-gold" x="240" y="50" width="18" height="60" stroke-width="1.2"/><rect class="d-gold" x="258" y="70" width="18" height="40" stroke-width="1.2"/><rect class="d-gold" x="276" y="90" width="18" height="20" stroke-width="1.2"/><rect class="d-gold" x="294" y="100" width="18" height="10" stroke-width="1.2"/><rect class="d-gold" x="312" y="100" width="18" height="10" stroke-width="1.2"/><path class="d-ink" d="M180 110 L336 110" stroke-width="1.5"/><text x="258" y="132" text-anchor="middle">Skewed right</text><rect class="d-sage" x="18" y="250" width="18" height="10" stroke-width="1.2"/><rect class="d-sage" x="36" y="250" width="18" height="10" stroke-width="1.2"/><rect class="d-sage" x="54" y="240" width="18" height="20" stroke-width="1.2"/><rect class="d-sage" x="72" y="220" width="18" height="40" stroke-width="1.2"/><rect class="d-sage" x="90" y="200" width="18" height="60" stroke-width="1.2"/><rect class="d-sage" x="108" y="180" width="18" height="80" stroke-width="1.2"/><rect class="d-sage" x="126" y="170" width="18" height="90" stroke-width="1.2"/><rect class="d-sage" x="144" y="210" width="18" height="50" stroke-width="1.2"/><path class="d-ink" d="M12 260 L168 260" stroke-width="1.5"/><text x="90" y="282" text-anchor="middle">Skewed left</text><rect class="d-rose" x="186" y="240" width="18" height="20" stroke-width="1.2"/><rect class="d-rose" x="204" y="190" width="18" height="70" stroke-width="1.2"/><rect class="d-rose" x="222" y="170" width="18" height="90" stroke-width="1.2"/><rect class="d-rose" x="240" y="230" width="18" height="30" stroke-width="1.2"/><rect class="d-rose" x="258" y="230" width="18" height="30" stroke-width="1.2"/><rect class="d-rose" x="276" y="180" width="18" height="80" stroke-width="1.2"/><rect class="d-rose" x="294" y="190" width="18" height="70" stroke-width="1.2"/><rect class="d-rose" x="312" y="240" width="18" height="20" stroke-width="1.2"/><path class="d-ink" d="M180 260 L336 260" stroke-width="1.5"/><text x="258" y="282" text-anchor="middle">Bimodal</text><text class="s" x="90" y="148" text-anchor="middle">mirror halves</text><text class="s" x="258" y="148" text-anchor="middle">tail to the right</text><text class="s" x="90" y="298" text-anchor="middle">tail to the left</text><text class="s" x="258" y="298" text-anchor="middle">two peaks</text></svg>', alt:"Four small histograms. Symmetric: bars rise to a peak in the middle and fall away evenly on both sides. Skewed right: the peak is on the left and a long tail stretches right. Skewed left: the peak is on the right and a long tail stretches left. Bimodal: two separate peaks with a dip between them.", cap:"The four shapes you’ll describe most often. Skew is named after the side with the long tail."},
       {list:[
         "**Symmetric**: the left and right halves are roughly mirror images. Measurement errors from a good instrument are often like this.",
@@ -172,7 +171,7 @@ ICA.addUnit({
     {h:"Skew is named after the tail", body:[
       "The general word for a lack of symmetry is [[skewness]]. The name of the skew is the side the **tail** points to, not the side with the peak. A right-skewed distribution has its peak on the left. This catches many people out, so say “long tail to the right” if it helps.",
       "Left skew is less common, but you will meet it. Another example is the age people die at, in a country where most people live long lives. Most die old, and a few die young, so the long tail points toward low ages: skewed left.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Here are three small data sets. For each one, find the mean and the median with a calculator, and look at the values to name the shape. Write down your answers, then compare with the answers on the next card.",
       {ex:"a) 11 values:  4 5 6 6 7 7 7 8 8 9 10\nb) 20 call lengths, in minutes (from Lesson 1):\n   1 2 2 3 3 3 4 4 5 5 6 7 7 8 9 11 12 15 19 26\nc) 11 quiz scores out of 10:  3 6 8 8 9 9 9 10 10 10 10", label:"Your turn 1", mono:true}
     ]},
@@ -185,8 +184,8 @@ ICA.addUnit({
       {warn:"“Mean above median means right skew” is a usual pattern, not a law. It can fail, especially with whole-number counts. Use the gap between the mean and the median as a clue, and confirm with a picture."}
     ]},
     {h:"See the pull in a spreadsheet", body:[
-      {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab (works on a phone)"},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab"},
+      {h:"Your turn 2"},
       "On a new sheet (a spreadsheet app, or the Practice sheet: clear it, then tap **+ Row** nine times so it reaches row 21), type `Minutes` in A1 and the 20 call lengths in A2 to A21. In C1 type `=AVERAGE(A2:A21)` and in C2 type `=MEDIAN(A2:A21)`.",
       {lab:"practice", t:"Your turn 2: mean and median of the call lengths (practice sheet)"},
       {ex:"C1:  7.6\nC2:  5.5", label:"Expected result", mono:true},
@@ -196,7 +195,7 @@ ICA.addUnit({
       "A histogram with two clear peaks usually means two different groups are mixed together in the data. A café that plots the arrival time of every customer may see a breakfast rush and a lunch rush. A swim class for parents and young children has heights in two clusters: children near 130 cm and adults near 170 cm.",
       "With two groups, one average describes nobody. The mean often falls in the empty gap between the peaks. The better summary is to describe each group on its own.",
       {tip:"Mixing groups doesn’t always give two peaks. Adult heights, with men and women together, usually show just one wide peak, because the two groups overlap so much. Two peaks appear only when the groups are far apart compared with the spread inside each group."},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "This time you use Python. Tap **Try in Python Lab**. The program opens in the Python Lab’s Scratchpad. Tap ▶ **Run**, and the result appears under **Output**. Then use your browser’s Back button, or the lab’s link back to the lesson.",
       "`quiz = [3, 6, …]` stores a list of numbers under the name `quiz`, and `print(…)` shows a result under **Output**. `import statistics` loads Python’s statistics tools, so `statistics.mean()` and `statistics.median()` work. `kids + adults` joins the two lists into one.",
       {code:['import statistics','quiz = [3, 6, 8, 8, 9, 9, 9, 10, 10, 10, 10]','print(statistics.mean(quiz))','print(statistics.median(quiz))','kids = [126, 128, 130, 131, 133]','adults = [165, 168, 170, 172, 175]','everyone = kids + adults','print(everyone)','print(statistics.mean(everyone))','print(statistics.median(everyone))'].join("\n"), lang:"py", label:"shape.py", pylab:"pl-hello"},
@@ -242,13 +241,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Describe the shape of your own numbers from Lesson 1.", tasks:[
-     {t:"Shape, mean and median of your own data (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Shape, mean and median of your own data", app:{all:[
        "Open the sheet with your own numbers from Lesson 1 (or collect 15 to 30 new ones).",
        "In two empty cells, type `=AVERAGE(…)` and `=MEDIAN(…)` with your range, for example `=AVERAGE(A2:A21)`.",
        "Look at your frequency table or histogram. Name the shape: symmetric, skewed right, skewed left, or two peaks.",
        "Check that the mean and median fit the shape: mean above the median for right skew, below it for left skew, close for symmetric."
      ]}, write:"Shape… Mean… Median… Do they fit the usual pattern?"},
-     {t:"One sentence with four parts (works on a phone, about 10 minutes)", how:[
+     {t:"One sentence with four parts", how:[
        "Write one sentence about your data with its shape, a typical value (the median), the range where most values are, and any unusual values.",
        "If you have an unusual value, write what it might be: a mistake, a different group, or real and important. Say how you could check."
      ], write:"My sentence… What my unusual value might be…"}
@@ -270,12 +269,12 @@ ICA.addUnit({
    learn:[
     {h:"Same center, different spread", body:[
       {lead:"A center says where the values are. A spread says how far apart they are. You need both."},
-      "**Time for this lesson:** about 20 minutes of reading and about 70 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**. You need a calculator with a square root key.",
+      "You need a calculator with a square root key.",
       "Here are two tiny data sets with the same mean, 5. Set A is 1, 5, 9. Set B is 4, 5, 6. The red lines show how far each value is from the mean.",
       {fig:'<svg viewBox="0 0 340 250"><text x="30" y="24">A: 1, 5, 9   mean 5</text><path class="d-soft" d="M170 34 L170 76" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 56 L58 56" stroke-width="2"/><text class="s" x="114" y="50" text-anchor="middle">−4</text><circle class="d-lup" cx="58" cy="70" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="70" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 56 L282 56" stroke-width="2"/><text class="s" x="226" y="50" text-anchor="middle">+4</text><circle class="d-lup" cx="282" cy="70" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 80 L310 80" stroke-width="1.5"/><path class="d-ink" d="M30 80 L30 85" stroke-width="1"/><text class="s" x="30" y="99" text-anchor="middle">0</text><path class="d-ink" d="M58 80 L58 85" stroke-width="1"/><path class="d-ink" d="M86 80 L86 85" stroke-width="1"/><text class="s" x="86" y="99" text-anchor="middle">2</text><path class="d-ink" d="M114 80 L114 85" stroke-width="1"/><path class="d-ink" d="M142 80 L142 85" stroke-width="1"/><text class="s" x="142" y="99" text-anchor="middle">4</text><path class="d-ink" d="M170 80 L170 85" stroke-width="1"/><path class="d-ink" d="M198 80 L198 85" stroke-width="1"/><text class="s" x="198" y="99" text-anchor="middle">6</text><path class="d-ink" d="M226 80 L226 85" stroke-width="1"/><path class="d-ink" d="M254 80 L254 85" stroke-width="1"/><text class="s" x="254" y="99" text-anchor="middle">8</text><path class="d-ink" d="M282 80 L282 85" stroke-width="1"/><path class="d-ink" d="M310 80 L310 85" stroke-width="1"/><text class="s" x="310" y="99" text-anchor="middle">10</text><text x="330" y="24" text-anchor="end">SD = 4</text><text x="30" y="154">B: 4, 5, 6   mean 5</text><path class="d-soft" d="M170 164 L170 206" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 186 L142 186" stroke-width="2"/><text class="s" x="156" y="180" text-anchor="middle">−1</text><circle class="d-lup" cx="142" cy="200" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="200" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 186 L198 186" stroke-width="2"/><text class="s" x="184" y="180" text-anchor="middle">+1</text><circle class="d-lup" cx="198" cy="200" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 210 L310 210" stroke-width="1.5"/><path class="d-ink" d="M30 210 L30 215" stroke-width="1"/><text class="s" x="30" y="229" text-anchor="middle">0</text><path class="d-ink" d="M58 210 L58 215" stroke-width="1"/><path class="d-ink" d="M86 210 L86 215" stroke-width="1"/><text class="s" x="86" y="229" text-anchor="middle">2</text><path class="d-ink" d="M114 210 L114 215" stroke-width="1"/><path class="d-ink" d="M142 210 L142 215" stroke-width="1"/><text class="s" x="142" y="229" text-anchor="middle">4</text><path class="d-ink" d="M170 210 L170 215" stroke-width="1"/><path class="d-ink" d="M198 210 L198 215" stroke-width="1"/><text class="s" x="198" y="229" text-anchor="middle">6</text><path class="d-ink" d="M226 210 L226 215" stroke-width="1"/><path class="d-ink" d="M254 210 L254 215" stroke-width="1"/><text class="s" x="254" y="229" text-anchor="middle">8</text><path class="d-ink" d="M282 210 L282 215" stroke-width="1"/><path class="d-ink" d="M310 210 L310 215" stroke-width="1"/><text class="s" x="310" y="229" text-anchor="middle">10</text><text x="330" y="154" text-anchor="end">SD = 1</text></svg>', alt:"Two dot plots on a 0 to 10 scale with a dashed line at the mean of 5. Set A has dots at 1, 5 and 9, with red lines showing deviations of minus 4 and plus 4; its SD is 4. Set B has dots at 4, 5 and 6, with deviations of minus 1 and plus 1; its SD is 1.", cap:"Same mean, different spread. The SD summarizes the lengths of the red deviation lines."},
       "The simplest measure of spread is the [[range-stat|range]]: the largest value minus the smallest. Set A has range 9 − 1 = 8. Set B has range 6 − 4 = 2. For the 15 clinic waits from Lesson 1, the range is 41 − 4 = **37** minutes.",
       "The range is easy to explain, but it depends on just two values: the two most extreme ones. Remove the 41-minute wait, and the clinic range falls from 37 to 18, less than half. The range also tends to grow when you collect more data, because you have more chances to meet an extreme value. So report it together with another measure, not on its own.",
-      {lab:"fl-minmax", t:"Practice: the range with MAX and MIN (Formula Lab, works on a phone)"}
+      {lab:"fl-minmax", t:"Practice: the range with MAX and MIN (Formula Lab)"}
     ]},
     {h:"The standard deviation, step by step", body:[
       "The [[standard-deviation|standard deviation]] (SD) uses every value. It answers: how far are the values from the mean, typically? It takes five steps. Each value’s distance from the mean, with its sign, is called its **deviation**.",
@@ -288,7 +287,7 @@ ICA.addUnit({
       ]},
       {ex:"Set A: 1, 5, 9\n1. Mean:        15 ÷ 3 = 5\n2. Deviations:  1 − 5 = −4,  5 − 5 = 0,  9 − 5 = +4\n3. Squares:     16, 0, 16\n4. Add:         32.  Divide by n − 1 = 2:  16  (the variance)\n5. Square root: √16 = 4  (the SD)\n\nSet B: 4, 5, 6\nDeviations −1, 0, +1  →  squares 1, 0, 1  →  sum 2\n2 ÷ 2 = 1  →  √1 = 1  (the SD)", label:"Worked example: two SDs by hand", mono:true},
       "Set A’s outer values are 4 away from the mean, and its SD is 4. Set B’s outer values are 1 away, and its SD is 1. Real data are messier, but the SD is always a kind of typical distance from the mean, in the same units as the data.",
-      {h:"Your turn 1 · works on a phone · about 12 minutes"},
+      {h:"Your turn 1"},
       "Find the SD of 3, 5, 6, 10 by hand, with your calculator for the last step. Follow the five steps and write each one down. Give two decimal places. Then compare with the answer on the next card."
     ]},
     {h:"Why square, and why n − 1?", body:[
@@ -299,7 +298,7 @@ ICA.addUnit({
       "If your data include **every** member of the group you want to describe, such as all 12 people on a team, use the **population SD**, which divides by n. For large data sets the two are almost the same.",
       {table:[["You want","Excel, Google Sheets, LibreOffice","Python (after `import statistics`)"],["Sample SD (n − 1)","`=STDEV.S(A2:A16)`","`statistics.stdev(list)`"],["Population SD (n)","`=STDEV.P(A2:A16)`","`statistics.pstdev(list)`"]]},
       "The older function `STDEV` gives the same result as `STDEV.S`, and Apple Numbers uses `STDEV` and `STDEVP`.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Open your clinic sheet from Lesson 1 (waits in A2:A16). If the waits are gone, type them in A2:A16 again: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. (In the Practice sheet, tap **+ Row** first until you can see row 16.) In three empty cells, type:",
       {ex:"=MAX(A2:A16)-MIN(A2:A16)\n=STDEV.S(A2:A16)\n=STDEV.P(A2:A16)", label:"Type these", mono:true},
       {lab:"practice", t:"Your turn 2: the range and two SDs (practice sheet)"},
@@ -314,7 +313,7 @@ ICA.addUnit({
         "**Multiplying** every value by the same number multiplies the SD by that number. Changing minutes to seconds multiplies the SD by 60.",
         "One extreme value can make the SD much bigger, because its deviation is squared."
       ]},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Here is a short Python program. List `b` is list `a` with 10 added to every value. List `c` is list `a` with every value multiplied by 10. Before you run it, write down what you think the three SDs will be. Then tap **Try in Python Lab** and ▶ **Run**. Compare with the output at the start of the next card.",
       {code:['import statistics','a = [3, 5, 6, 10]','b = [13, 15, 16, 20]','c = [30, 50, 60, 100]','print(statistics.stdev(a))','print(statistics.stdev(b))','print(statistics.stdev(c))'].join("\n"), lang:"py", label:"spread.py", pylab:"pl-hello"}
     ]},
@@ -362,12 +361,12 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Measure the spread of your own numbers.", tasks:[
-     {t:"Range and SD of your own data (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Range and SD of your own data", app:{all:[
        "Open the sheet with your own numbers from Lesson 1.",
        "In three empty cells, type `=MAX(…)-MIN(…)`, `=STDEV.S(…)` and `=AVERAGE(…)` with your range.",
        "Copy your values, without the largest one, into an empty column. Type the three formulas again for that column, and see how much the range and the SD change."
      ]}, appNote:"Apple Numbers: use `STDEV` instead of `STDEV.S`.", write:"Range… SD… Mean… What happened without the largest value…"},
-     {t:"SD by hand, checked by code (works on a phone, about 10 minutes)", how:[
+     {t:"SD by hand, checked by code", how:[
        "Choose any four or five of your values. Find their SD by hand, with the five steps.",
        "Check your answer in the Python Lab: change the list `a` in spread.py to your values and run it."
      ], write:"My values… My SD by hand… Python’s answer…"}
@@ -389,7 +388,6 @@ ICA.addUnit({
    learn:[
     {h:"A bell-shaped model", body:[
       {lead:"One symmetric, single-peaked shape is so useful that it has its own name: the normal distribution, or the “bell curve”."},
-      "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "The [[normal-distribution|normal distribution]] is a mathematical model: a smooth, symmetric curve with one peak in the middle. Two numbers describe it completely: its **mean** (where the center is) and its **standard deviation** (how wide the bell is). You calculated SDs in the last lesson.",
       "Real data are never perfectly normal, but many measurements come close: heights of adults of one sex, errors in careful measurements, scores on many large tests. For data that are roughly normal, the **68–95–99.7 rule** gives a quick feel for the spread:",
       {list:[
@@ -399,7 +397,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 290"><text x="170" y="18" text-anchor="middle">A normal curve: mean 65, SD 10</text><path class="d-softf" d="M86.0 170.0 L86.0 153.1 L86.4 152.7 L86.8 152.4 L87.3 152.0 L87.7 151.7 L88.1 151.3 L88.5 151.0 L88.9 150.6 L89.4 150.2 L89.8 149.8 L90.2 149.4 L90.6 149.0 L91.0 148.6 L91.5 148.2 L91.9 147.8 L92.3 147.4 L92.7 147.0 L93.1 146.6 L93.6 146.1 L94.0 145.7 L94.4 145.3 L94.8 144.8 L95.2 144.4 L95.7 143.9 L96.1 143.4 L96.5 143.0 L96.9 142.5 L97.3 142.0 L97.8 141.5 L98.2 141.0 L98.6 140.5 L99.0 140.0 L99.4 139.5 L99.9 139.0 L100.3 138.5 L100.7 138.0 L101.1 137.4 L101.5 136.9 L102.0 136.3 L102.4 135.8 L102.8 135.2 L103.2 134.7 L103.6 134.1 L104.1 133.6 L104.5 133.0 L104.9 132.4 L105.3 131.8 L105.7 131.2 L106.2 130.6 L106.6 130.0 L107.0 129.4 L107.4 128.8 L107.8 128.2 L108.3 127.6 L108.7 126.9 L109.1 126.3 L109.5 125.7 L109.9 125.0 L110.4 124.4 L110.8 123.7 L111.2 123.1 L111.6 122.4 L112.0 121.8 L112.5 121.1 L112.9 120.4 L113.3 119.7 L113.7 119.1 L114.1 118.4 L114.6 117.7 L115.0 117.0 L115.4 116.3 L115.8 115.6 L116.2 114.9 L116.7 114.2 L117.1 113.5 L117.5 112.8 L117.9 112.1 L118.3 111.3 L118.8 110.6 L119.2 109.9 L119.6 109.2 L120.0 108.4 L120.4 107.7 L120.9 107.0 L121.3 106.2 L121.7 105.5 L122.1 104.7 L122.5 104.0 L123.0 103.2 L123.4 102.5 L123.8 101.7 L124.2 101.0 L124.6 100.2 L125.1 99.5 L125.5 98.7 L125.9 98.0 L126.3 97.2 L126.7 96.5 L127.2 95.7 L127.6 94.9 L128.0 94.2 L128.4 93.4 L128.8 92.7 L129.3 91.9 L129.7 91.2 L130.1 90.4 L130.5 89.6 L130.9 88.9 L131.4 88.1 L131.8 87.4 L132.2 86.6 L132.6 85.9 L133.0 85.1 L133.5 84.4 L133.9 83.6 L134.3 82.9 L134.7 82.2 L135.1 81.4 L135.6 80.7 L136.0 80.0 L136.4 79.2 L136.8 78.5 L137.2 77.8 L137.7 77.1 L138.1 76.4 L138.5 75.6 L138.9 74.9 L139.3 74.2 L139.8 73.5 L140.2 72.8 L140.6 72.2 L141.0 71.5 L141.4 70.8 L141.9 70.1 L142.3 69.5 L142.7 68.8 L143.1 68.1 L143.5 67.5 L144.0 66.9 L144.4 66.2 L144.8 65.6 L145.2 65.0 L145.6 64.4 L146.1 63.7 L146.5 63.1 L146.9 62.5 L147.3 62.0 L147.7 61.4 L148.2 60.8 L148.6 60.2 L149.0 59.7 L149.4 59.1 L149.8 58.6 L150.3 58.1 L150.7 57.5 L151.1 57.0 L151.5 56.5 L151.9 56.0 L152.4 55.6 L152.8 55.1 L153.2 54.6 L153.6 54.2 L154.0 53.7 L154.5 53.3 L154.9 52.8 L155.3 52.4 L155.7 52.0 L156.1 51.6 L156.6 51.2 L157.0 50.9 L157.4 50.5 L157.8 50.1 L158.2 49.8 L158.7 49.5 L159.1 49.2 L159.5 48.8 L159.9 48.5 L160.3 48.3 L160.8 48.0 L161.2 47.7 L161.6 47.5 L162.0 47.2 L162.4 47.0 L162.9 46.8 L163.3 46.6 L163.7 46.4 L164.1 46.2 L164.5 46.1 L165.0 45.9 L165.4 45.8 L165.8 45.6 L166.2 45.5 L166.6 45.4 L167.1 45.3 L167.5 45.2 L167.9 45.2 L168.3 45.1 L168.7 45.1 L169.2 45.0 L169.6 45.0 L170.0 45.0 L170.4 45.0 L170.8 45.0 L171.3 45.1 L171.7 45.1 L172.1 45.2 L172.5 45.2 L172.9 45.3 L173.4 45.4 L173.8 45.5 L174.2 45.6 L174.6 45.8 L175.0 45.9 L175.5 46.1 L175.9 46.2 L176.3 46.4 L176.7 46.6 L177.1 46.8 L177.6 47.0 L178.0 47.2 L178.4 47.5 L178.8 47.7 L179.2 48.0 L179.7 48.3 L180.1 48.5 L180.5 48.8 L180.9 49.2 L181.3 49.5 L181.8 49.8 L182.2 50.1 L182.6 50.5 L183.0 50.9 L183.4 51.2 L183.9 51.6 L184.3 52.0 L184.7 52.4 L185.1 52.8 L185.5 53.3 L186.0 53.7 L186.4 54.2 L186.8 54.6 L187.2 55.1 L187.6 55.6 L188.1 56.0 L188.5 56.5 L188.9 57.0 L189.3 57.5 L189.7 58.1 L190.2 58.6 L190.6 59.1 L191.0 59.7 L191.4 60.2 L191.8 60.8 L192.3 61.4 L192.7 62.0 L193.1 62.5 L193.5 63.1 L193.9 63.7 L194.4 64.4 L194.8 65.0 L195.2 65.6 L195.6 66.2 L196.0 66.9 L196.5 67.5 L196.9 68.1 L197.3 68.8 L197.7 69.5 L198.1 70.1 L198.6 70.8 L199.0 71.5 L199.4 72.2 L199.8 72.8 L200.2 73.5 L200.7 74.2 L201.1 74.9 L201.5 75.6 L201.9 76.4 L202.3 77.1 L202.8 77.8 L203.2 78.5 L203.6 79.2 L204.0 80.0 L204.4 80.7 L204.9 81.4 L205.3 82.2 L205.7 82.9 L206.1 83.6 L206.5 84.4 L207.0 85.1 L207.4 85.9 L207.8 86.6 L208.2 87.4 L208.6 88.1 L209.1 88.9 L209.5 89.6 L209.9 90.4 L210.3 91.2 L210.7 91.9 L211.2 92.7 L211.6 93.4 L212.0 94.2 L212.4 94.9 L212.8 95.7 L213.3 96.5 L213.7 97.2 L214.1 98.0 L214.5 98.7 L214.9 99.5 L215.4 100.2 L215.8 101.0 L216.2 101.7 L216.6 102.5 L217.0 103.2 L217.5 104.0 L217.9 104.7 L218.3 105.5 L218.7 106.2 L219.1 107.0 L219.6 107.7 L220.0 108.4 L220.4 109.2 L220.8 109.9 L221.2 110.6 L221.7 111.3 L222.1 112.1 L222.5 112.8 L222.9 113.5 L223.3 114.2 L223.8 114.9 L224.2 115.6 L224.6 116.3 L225.0 117.0 L225.4 117.7 L225.9 118.4 L226.3 119.1 L226.7 119.7 L227.1 120.4 L227.5 121.1 L228.0 121.8 L228.4 122.4 L228.8 123.1 L229.2 123.7 L229.6 124.4 L230.1 125.0 L230.5 125.7 L230.9 126.3 L231.3 126.9 L231.7 127.6 L232.2 128.2 L232.6 128.8 L233.0 129.4 L233.4 130.0 L233.8 130.6 L234.3 131.2 L234.7 131.8 L235.1 132.4 L235.5 133.0 L235.9 133.6 L236.4 134.1 L236.8 134.7 L237.2 135.2 L237.6 135.8 L238.0 136.3 L238.5 136.9 L238.9 137.4 L239.3 138.0 L239.7 138.5 L240.1 139.0 L240.6 139.5 L241.0 140.0 L241.4 140.5 L241.8 141.0 L242.2 141.5 L242.7 142.0 L243.1 142.5 L243.5 143.0 L243.9 143.4 L244.3 143.9 L244.8 144.4 L245.2 144.8 L245.6 145.3 L246.0 145.7 L246.4 146.1 L246.9 146.6 L247.3 147.0 L247.7 147.4 L248.1 147.8 L248.5 148.2 L249.0 148.6 L249.4 149.0 L249.8 149.4 L250.2 149.8 L250.6 150.2 L251.1 150.6 L251.5 151.0 L251.9 151.3 L252.3 151.7 L252.7 152.0 L253.2 152.4 L253.6 152.7 L254.0 153.1 L254.0 170.0 Z" stroke-width="0"/><path class="d-lup" d="M128.0 170.0 L128.0 94.2 L128.4 93.4 L128.8 92.7 L129.3 91.9 L129.7 91.2 L130.1 90.4 L130.5 89.6 L130.9 88.9 L131.4 88.1 L131.8 87.4 L132.2 86.6 L132.6 85.9 L133.0 85.1 L133.5 84.4 L133.9 83.6 L134.3 82.9 L134.7 82.2 L135.1 81.4 L135.6 80.7 L136.0 80.0 L136.4 79.2 L136.8 78.5 L137.2 77.8 L137.7 77.1 L138.1 76.4 L138.5 75.6 L138.9 74.9 L139.3 74.2 L139.8 73.5 L140.2 72.8 L140.6 72.2 L141.0 71.5 L141.4 70.8 L141.9 70.1 L142.3 69.5 L142.7 68.8 L143.1 68.1 L143.5 67.5 L144.0 66.9 L144.4 66.2 L144.8 65.6 L145.2 65.0 L145.6 64.4 L146.1 63.7 L146.5 63.1 L146.9 62.5 L147.3 62.0 L147.7 61.4 L148.2 60.8 L148.6 60.2 L149.0 59.7 L149.4 59.1 L149.8 58.6 L150.3 58.1 L150.7 57.5 L151.1 57.0 L151.5 56.5 L151.9 56.0 L152.4 55.6 L152.8 55.1 L153.2 54.6 L153.6 54.2 L154.0 53.7 L154.5 53.3 L154.9 52.8 L155.3 52.4 L155.7 52.0 L156.1 51.6 L156.6 51.2 L157.0 50.9 L157.4 50.5 L157.8 50.1 L158.2 49.8 L158.7 49.5 L159.1 49.2 L159.5 48.8 L159.9 48.5 L160.3 48.3 L160.8 48.0 L161.2 47.7 L161.6 47.5 L162.0 47.2 L162.4 47.0 L162.9 46.8 L163.3 46.6 L163.7 46.4 L164.1 46.2 L164.5 46.1 L165.0 45.9 L165.4 45.8 L165.8 45.6 L166.2 45.5 L166.6 45.4 L167.1 45.3 L167.5 45.2 L167.9 45.2 L168.3 45.1 L168.7 45.1 L169.2 45.0 L169.6 45.0 L170.0 45.0 L170.4 45.0 L170.8 45.0 L171.3 45.1 L171.7 45.1 L172.1 45.2 L172.5 45.2 L172.9 45.3 L173.4 45.4 L173.8 45.5 L174.2 45.6 L174.6 45.8 L175.0 45.9 L175.5 46.1 L175.9 46.2 L176.3 46.4 L176.7 46.6 L177.1 46.8 L177.6 47.0 L178.0 47.2 L178.4 47.5 L178.8 47.7 L179.2 48.0 L179.7 48.3 L180.1 48.5 L180.5 48.8 L180.9 49.2 L181.3 49.5 L181.8 49.8 L182.2 50.1 L182.6 50.5 L183.0 50.9 L183.4 51.2 L183.9 51.6 L184.3 52.0 L184.7 52.4 L185.1 52.8 L185.5 53.3 L186.0 53.7 L186.4 54.2 L186.8 54.6 L187.2 55.1 L187.6 55.6 L188.1 56.0 L188.5 56.5 L188.9 57.0 L189.3 57.5 L189.7 58.1 L190.2 58.6 L190.6 59.1 L191.0 59.7 L191.4 60.2 L191.8 60.8 L192.3 61.4 L192.7 62.0 L193.1 62.5 L193.5 63.1 L193.9 63.7 L194.4 64.4 L194.8 65.0 L195.2 65.6 L195.6 66.2 L196.0 66.9 L196.5 67.5 L196.9 68.1 L197.3 68.8 L197.7 69.5 L198.1 70.1 L198.6 70.8 L199.0 71.5 L199.4 72.2 L199.8 72.8 L200.2 73.5 L200.7 74.2 L201.1 74.9 L201.5 75.6 L201.9 76.4 L202.3 77.1 L202.8 77.8 L203.2 78.5 L203.6 79.2 L204.0 80.0 L204.4 80.7 L204.9 81.4 L205.3 82.2 L205.7 82.9 L206.1 83.6 L206.5 84.4 L207.0 85.1 L207.4 85.9 L207.8 86.6 L208.2 87.4 L208.6 88.1 L209.1 88.9 L209.5 89.6 L209.9 90.4 L210.3 91.2 L210.7 91.9 L211.2 92.7 L211.6 93.4 L212.0 94.2 L212.0 170.0 Z" stroke-width="0"/><path class="d-ink" fill="none" d="M23.0 169.7 L25.1 169.7 L27.2 169.6 L29.3 169.5 L31.4 169.5 L33.5 169.4 L35.6 169.3 L37.7 169.1 L39.8 169.0 L41.9 168.8 L44.0 168.6 L46.1 168.4 L48.2 168.1 L50.3 167.8 L52.4 167.5 L54.5 167.2 L56.6 166.7 L58.7 166.3 L60.8 165.7 L62.9 165.2 L65.0 164.5 L67.1 163.8 L69.2 163.0 L71.3 162.1 L73.4 161.1 L75.5 160.1 L77.6 158.9 L79.7 157.6 L81.8 156.2 L83.9 154.7 L86.0 153.1 L88.1 151.3 L90.2 149.4 L92.3 147.4 L94.4 145.3 L96.5 143.0 L98.6 140.5 L100.7 138.0 L102.8 135.2 L104.9 132.4 L107.0 129.4 L109.1 126.3 L111.2 123.1 L113.3 119.7 L115.4 116.3 L117.5 112.8 L119.6 109.2 L121.7 105.5 L123.8 101.7 L125.9 98.0 L128.0 94.2 L130.1 90.4 L132.2 86.6 L134.3 82.9 L136.4 79.2 L138.5 75.6 L140.6 72.2 L142.7 68.8 L144.8 65.6 L146.9 62.5 L149.0 59.7 L151.1 57.0 L153.2 54.6 L155.3 52.4 L157.4 50.5 L159.5 48.8 L161.6 47.5 L163.7 46.4 L165.8 45.6 L167.9 45.2 L170.0 45.0 L172.1 45.2 L174.2 45.6 L176.3 46.4 L178.4 47.5 L180.5 48.8 L182.6 50.5 L184.7 52.4 L186.8 54.6 L188.9 57.0 L191.0 59.7 L193.1 62.5 L195.2 65.6 L197.3 68.8 L199.4 72.2 L201.5 75.6 L203.6 79.2 L205.7 82.9 L207.8 86.6 L209.9 90.4 L212.0 94.2 L214.1 98.0 L216.2 101.7 L218.3 105.5 L220.4 109.2 L222.5 112.8 L224.6 116.3 L226.7 119.7 L228.8 123.1 L230.9 126.3 L233.0 129.4 L235.1 132.4 L237.2 135.2 L239.3 138.0 L241.4 140.5 L243.5 143.0 L245.6 145.3 L247.7 147.4 L249.8 149.4 L251.9 151.3 L254.0 153.1 L256.1 154.7 L258.2 156.2 L260.3 157.6 L262.4 158.9 L264.5 160.1 L266.6 161.1 L268.7 162.1 L270.8 163.0 L272.9 163.8 L275.0 164.5 L277.1 165.2 L279.2 165.7 L281.3 166.3 L283.4 166.7 L285.5 167.2 L287.6 167.5 L289.7 167.8 L291.8 168.1 L293.9 168.4 L296.0 168.6 L298.1 168.8 L300.2 169.0 L302.3 169.1 L304.4 169.3 L306.5 169.4 L308.6 169.5 L310.7 169.5 L312.8 169.6 L314.9 169.7 L317.0 169.7" stroke-width="2"/><path class="d-ink" d="M20 170 L320 170" stroke-width="1.5"/><path class="d-ink" d="M44.0 170 L44.0 176" stroke-width="1"/><text class="s" x="44.0" y="190" text-anchor="middle">35</text><path class="d-ink" d="M86.0 170 L86.0 176" stroke-width="1"/><text class="s" x="86.0" y="190" text-anchor="middle">45</text><path class="d-ink" d="M128.0 170 L128.0 176" stroke-width="1"/><text class="s" x="128.0" y="190" text-anchor="middle">55</text><path class="d-ink" d="M170.0 170 L170.0 176" stroke-width="1"/><text class="s" x="170.0" y="190" text-anchor="middle">65</text><path class="d-ink" d="M212.0 170 L212.0 176" stroke-width="1"/><text class="s" x="212.0" y="190" text-anchor="middle">75</text><path class="d-ink" d="M254.0 170 L254.0 176" stroke-width="1"/><text class="s" x="254.0" y="190" text-anchor="middle">85</text><path class="d-ink" d="M296.0 170 L296.0 176" stroke-width="1"/><text class="s" x="296.0" y="190" text-anchor="middle">95</text><text class="s" x="170" y="120" text-anchor="middle">68%</text><path class="d-ink" fill="none" d="M128.0 207 L128.0 212 L212.0 212 L212.0 207" stroke-width="1.5"/><text class="s" x="170" y="228" text-anchor="middle">within 1 SD (55 to 75): about 68%</text><path class="d-ink" fill="none" d="M86.0 237 L86.0 242 L254.0 242 L254.0 237" stroke-width="1.5"/><text class="s" x="170" y="258" text-anchor="middle">within 2 SD (45 to 85): about 95%</text><path class="d-ink" fill="none" d="M44.0 267 L44.0 272 L296.0 272 L296.0 267" stroke-width="1.5"/><text class="s" x="170" y="288" text-anchor="middle">within 3 SD (35 to 95): about 99.7%</text></svg>', alt:"A smooth bell-shaped curve over a number line marked 35, 45, 55, 65, 75, 85 and 95. The area from 55 to 75 is shaded darker and labeled 68%. A lighter band reaches from 45 to 85. Brackets under the axis say: within 1 SD (55 to 75) about 68%, within 2 SD (45 to 85) about 95%, within 3 SD (35 to 95) about 99.7%.", cap:"The 68–95–99.7 rule for exam scores with mean 65 and SD 10."},
       {ex:"Exam scores: roughly normal, mean 65, SD 10\n\nWithin 1 SD:  65 − 10 = 55  to  65 + 10 = 75   → about 68%\nWithin 2 SD:  65 − 20 = 45  to  65 + 20 = 85   → about 95%\nWithin 3 SD:  65 − 30 = 35  to  65 + 30 = 95   → about 99.7%", label:"Worked example: the three intervals", mono:true},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Delivery times on one busy route are roughly normal, with mean 40 minutes and SD 6 minutes. Write down the three intervals: within 1, 2 and 3 SDs of the mean. Then compare with the answers on the next card."
     ]},
     {h:"Using the rule for shares", body:[
@@ -410,7 +408,7 @@ ICA.addUnit({
     {h:"One side of the curve, step by step", body:[
       {ex:"Exam scores: mean 65, SD 10. What share scored above 85?\n\n85 = 65 + 20, so 85 is 2 SDs above the mean.\nAbout 95% are within 2 SDs, so 5% are outside.\nHalf of them are above 85: about 2.5% of students.", label:"Worked example: one side of the curve", mono:true},
       {tip:"The rule’s numbers are rounded even for a perfect normal curve: more exactly 68.3%, 95.4% and 99.7%. For real data that are only roughly normal, treat them as a rough guide."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "A machine fills bags of rice. The weights are roughly normal, with mean 1,000 g and SD 5 g. About what share of bags are:",
       {ex:"a) heavier than 1,010 g?\nb) lighter than 995 g?\nc) between 990 g and 1,005 g?", label:"Your turn 2", mono:true},
       "Draw a quick bell curve and shade each part if it helps. Compare with the answers on the next card."
@@ -421,7 +419,7 @@ ICA.addUnit({
       "You don’t have to take the rule on trust. With a spreadsheet you can count how many values really are within 1 or 2 SDs of the mean. Put the mean in one cell and the SD in another, then use COUNTIFS with two tests, as in Lesson 1.",
       {ex:"Values in A2:A21, mean in D1, SD in D2.\n\nWithin 1 SD:\n=COUNTIFS(A2:A21,\">=\"&D1-D2,A2:A21,\"<=\"&D1+D2)\nWithin 2 SD:\n=COUNTIFS(A2:A21,\">=\"&D1-2*D2,A2:A21,\"<=\"&D1+2*D2)", label:"Counting values near the mean", mono:true},
       "The spreadsheet works out `D1-D2` first, then joins the result to the sign with `&`. So with a mean of 18.3 and an SD of 3.6, the first test becomes “at least 14.7”.",
-      {h:"Your turn 3 · works on a phone · about 20 minutes"},
+      {h:"Your turn 3"},
       "On a new sheet (a spreadsheet app, or the Practice sheet: clear it, then tap **+ Row** nine times so it reaches row 21), type `Height` in A1 and these 20 seedling heights in cm in A2 to A21: 12, 13, 14, 15, 16, 16, 17, 17, 18, 18, 18, 18, 19, 19, 20, 21, 22, 23, 24, 26.",
       "In D1 type `=AVERAGE(A2:A21)` and in D2 type `=STDEV.S(A2:A21)`. In D3 and D4 type the two COUNTIFS formulas from the box above.",
       {lab:"practice", t:"Your turn 3: count the heights within 1 and 2 SDs (practice sheet)"},
@@ -436,7 +434,7 @@ ICA.addUnit({
         "The one long wait is more than 3 SDs above the mean, which the rule says should almost never happen."
       ]},
       "Here is a quick warning sign. When mean − 2 SD, or even mean − 1 SD, falls below a natural floor such as zero, the data are probably skewed right. Then mean ± SD is the wrong summary. Nine people’s volunteer hours of 2, 3, 3, 4, 5, 5, 5, 6, 30 have mean 7 and SD 8.7, so mean − 1 SD is already negative.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "On a new sheet (in the Practice sheet: clear it, then tap **+ Row** four times), type the 15 clinic waits in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. In D1 and D2, find the mean and the SD (AVERAGE and STDEV.S). In D3 and D4, type the two COUNTIFS formulas from the box above, with `A2:A21` changed to `A2:A16` everywhere.",
       {lab:"practice", t:"Your turn 4: test the rule on the clinic waits (practice sheet)"},
       {ex:"Mean:          13.13…\nSD:            9.03…\nWithin 1 SD:   13   (87%, not 68%)\nWithin 2 SD:   14   (93%, not 95%)", label:"Expected result", mono:true},
@@ -469,7 +467,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Test the rule on your own numbers.", tasks:[
-     {t:"Does the rule fit your data? (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Does the rule fit your data?", app:{all:[
        "Open the sheet with your own numbers from Lesson 1. Put the mean and the SD (AVERAGE and STDEV.S) in two empty cells.",
        "Write the two COUNTIFS formulas from the lesson for your range, pointing at your mean and SD cells.",
        "Turn each count into a percentage of your number of values. Compare with 68% and 95%.",
@@ -493,7 +491,6 @@ ICA.addUnit({
    learn:[
     {h:"Where a value stands", body:[
       {lead:"A percentile is a place in a line: line everyone up from smallest to largest, and ask how far along a value is."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "The 75th [[percentile]] is a value with about 75% of the data at or below it. If your test score is at the 75th percentile, about 75% of the people who took the test scored the same as you or lower. It does **not** mean you got 75% of the questions right. On a very hard test, a score of 52% could be at the 90th percentile.",
       "A [[percentile-rank|percentile rank]] asks the question the other way round: for one value, what percentage of the group is at or below it? Count, divide and multiply by 100.",
       {ex:"Eight test scores, sorted: 52 60 63 67 70 74 81 95\nWhat is the percentile rank of 74?\n\nValues at or below 74: 52 60 63 67 70 74  → 6\n6 ÷ 8 = 0.75, × 100 = 75\nA score of 74 is at the 75th percentile of this group.", label:"Worked example: a percentile rank", mono:true},
@@ -504,7 +501,7 @@ ICA.addUnit({
         "**Q3** (the third quartile) is the 75th percentile."
       ]},
       "The distance from Q1 to Q3 is the [[interquartile-range|interquartile range]] (IQR): **IQR = Q3 − Q1**. It is the width of the middle half of the data, a measure of spread that ignores the lowest and highest quarters.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Use the 20 call lengths from Lesson 1: 1, 2, 2, 3, 3, 3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 11, 12, 15, 19, 26. What is the percentile rank of a 4-minute call? Of a 12-minute call? Compare with the answers on the next card."
     ]},
     {h:"Finding quartiles by hand", body:[
@@ -514,7 +511,7 @@ ICA.addUnit({
       "With an even number of values, the data split cleanly into two halves:",
       {ex:"Eight test scores, sorted: 52 60 63 67 | 70 74 81 95\nMedian = (67 + 70) ÷ 2 = 68.5\nLower half: 52 60 63 67  → Q1 = (60 + 63) ÷ 2 = 61.5\nUpper half: 70 74 81 95  → Q3 = (74 + 81) ÷ 2 = 77.5\nIQR = 77.5 − 61.5 = 16", label:"Worked example: an even number of values", mono:true},
       {tip:"Sort first, every time. Most mistakes with medians and quartiles come from forgetting to sort."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Eleven deliveries took these numbers of minutes: 12, 15, 17, 18, 20, 21, 23, 25, 28, 30, 45. On paper, find the median, Q1, Q3 and the IQR with the textbook method. Keep your answers: you use them again in Lesson 6. Compare with the answers on the next card."
     ]},
     {h:"Why apps give slightly different answers", body:[
@@ -534,7 +531,7 @@ ICA.addUnit({
       "The .EXC functions refuse percentiles too close to the ends of a small list. For the 90th percentile of 8 values, PERCENTILE.EXC would need position 0.9 × 9 = 8.1, past the last value, so it shows an error."
     ]},
     {h:"Two quartile methods in a spreadsheet", body:[
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type the eight scores 52, 60, 63, 67, 70, 74, 81, 95 in A2 to A9. Then type these formulas in C2 to C7:",
       {ex:"C2:  =QUARTILE.INC(A2:A9,1)\nC3:  =QUARTILE.EXC(A2:A9,1)\nC4:  =QUARTILE.INC(A2:A9,3)\nC5:  =QUARTILE.EXC(A2:A9,3)\nC6:  =PERCENTILE.INC(A2:A9,0.9)\nC7:  =PERCENTILE.EXC(A2:A9,0.9)", label:"Type these", mono:true},
       {lab:"practice", t:"Your turn 3: quartiles and percentiles two ways (practice sheet)"},
@@ -543,7 +540,7 @@ ICA.addUnit({
     ]},
     {h:"Quartiles in Python", body:[
       "Python’s `statistics.quantiles()` cuts a list into equal parts and returns the cut points. With `n=4` it gives the three quartiles. It uses the same method as the .EXC functions unless you ask for `method='inclusive'`.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "Tap **Try in Python Lab**, then ▶ **Run**.",
       {code:['import statistics','scores = [52, 60, 63, 67, 70, 74, 81, 95]','print(statistics.quantiles(scores, n=4))','print(statistics.quantiles(scores, n=4, method=\'inclusive\'))'].join("\n"), lang:"py", label:"quartiles.py", pylab:"pl-hello"},
       {ex:"[60.75, 68.5, 79.25]\n[62.25, 68.5, 75.75]", label:"Output", mono:true},
@@ -578,13 +575,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Find where values stand in your own data.", tasks:[
-     {t:"Quartiles of your own data, two ways (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Quartiles of your own data, two ways", app:{all:[
        "Open the sheet with your own numbers from Lesson 1.",
        "In empty cells, type `=QUARTILE.INC(…,1)`, `=MEDIAN(…)`, `=QUARTILE.INC(…,3)` with your range. Then the same with `QUARTILE.EXC`.",
        "Work out the IQR (Q3 − Q1) for each method. How big is the difference between the two IQRs?",
        "Pick one of your values and work out its percentile rank with `=COUNTIF(…,\"<=\"&A5)/COUNT(…)`, using the cell that holds it in place of A5. The result is a decimal such as 0.75: multiply by 100 for the percentage, or show the cell as a percent."
      ]}, appNote:"Apple Numbers has QUARTILE (like QUARTILE.INC) but no .EXC version; find the textbook quartiles by hand instead.", write:"Q1, median, Q3 and IQR by each method… One value’s percentile rank…"},
-     {t:"Find a percentile in the wild (works on a phone, about 10 minutes, optional)", how:["Find a published percentile: a growth chart, a test score report, an income table from a statistics office, or an internet speed test (“faster than 80% of users”).","Write what it means in one plain sentence, including who the comparison group is."], write:"Source… What it means… The comparison group…"}
+     {t:"Find a percentile in the wild (optional)", how:["Find a published percentile: a growth chart, a test score report, an income table from a statistics office, or an internet speed test (“faster than 80% of users”).","Write what it means in one plain sentence, including who the comparison group is."], write:"Source… What it means… The comparison group…"}
    ], proof:"Quartiles and the IQR of your own data by two methods, one percentile rank, and (optionally) one real percentile explained in a sentence."},
    read:[
      {book:"ostat", where:"Chapter 2, Section 2.3 “Measures of the Location of the Data”"},
@@ -603,12 +600,12 @@ ICA.addUnit({
    learn:[
     {h:"The five-number summary", body:[
       {lead:"Five numbers can tell the main story of a data set: where it starts, where its quarters fall, and where it ends."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**; you need paper and a pencil for one drawing.",
+      "You need paper and a pencil for one drawing.",
       "The [[five-number-summary|five-number summary]] lists the minimum, Q1, the median, Q3 and the maximum. For the 15 clinic waits (with the textbook quartiles from Lesson 5) it is:",
       {table:[["Part","Clinic waits (minutes)"],["Minimum","4"],["Q1","8"],["Median","11"],["Q3","15"],["Maximum","41"]]},
       "Read it like a story: about a quarter of the patients waited 8 minutes or less, half waited 11 or less, about three quarters waited 15 or less, and the longest wait was 41. With only 15 values the fractions are rough. (Count them: 5 of the 15 waited 8 minutes or less.)",
       "The gaps between the five numbers say something about shape. From Q3 to the maximum is 26 minutes; from the minimum to Q1 is only 4. A long stretch at the top is a sign of right skew.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Use your quartiles of the 11 delivery times from Lesson 5, Your turn 2: 12, 15, 17, 18, 20, 21, 23, 25, 28, 30, 45. Write the five-number summary, and one sentence that reads it as a story. Compare with the answers on the next card."
     ]},
     {h:"Fences: which values are far out?", body:[
@@ -618,7 +615,7 @@ ICA.addUnit({
       "A value beyond a fence is a **potential [[outlier]]**: worth a closer look. The rule became popular through the statistician John Tukey’s work in the 1970s, and most software uses it.",
       {ex:"Clinic waits: Q1 = 8, Q3 = 15\nIQR = 15 − 8 = 7\n1.5 × IQR = 1.5 × 7 = 10.5\nLower fence = 8 − 10.5 = −2.5    (no wait is below it)\nUpper fence = 15 + 10.5 = 25.5   (41 is above it)\n\nSo the 41-minute wait is a potential outlier.", label:"Worked example: the fences", mono:true},
       "Some handbooks also use outer fences 3 IQRs beyond the quartiles. They call values beyond the inner fences **mild outliers** and values beyond the outer fences **extreme outliers**.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Work out the IQR and the two fences for the delivery times (Q1 = 17, Q3 = 28). Which deliveries, if any, are beyond a fence? Compare with the answers on the next card."
     ]},
     {h:"Drawing a boxplot", body:[
@@ -633,7 +630,7 @@ ICA.addUnit({
       ]},
       {ex:"Clinic waits: box from 8 to 15, median line at 11\nLower whisker: from 8 down to 4 (the smallest wait; all are inside −2.5)\nUpper whisker: from 15 up to 22 (the largest wait inside 25.5)\nSeparate point: 41", label:"Worked example: the parts of the boxplot", mono:true},
       {fig:'<svg viewBox="0 0 340 256"><text class="s" x="170" y="16" text-anchor="middle">The 15 waiting times</text><circle class="d-lup" cx="46.7" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="60" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="66.7" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="38" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="80" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="86.7" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="93.3" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="38" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="113.3" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="120" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="140" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="166.7" cy="46" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="293.3" cy="46" r="3.3" stroke-width="1.5"/><path class="d-ink" d="M46.7 122 L73.3 122" stroke-width="2"/><path class="d-ink" d="M120 122 L166.7 122" stroke-width="2"/><path class="d-ink" d="M46.7 113 L46.7 131" stroke-width="2"/><path class="d-ink" d="M166.7 113 L166.7 131" stroke-width="2"/><rect class="d-gold" x="73.3" y="104" width="46.7" height="36" stroke-width="2"/><path class="d-ink" d="M93.3 104 L93.3 140" stroke-width="3"/><circle class="d-rose" cx="293.3" cy="122" r="5" stroke-width="2"/><path class="d-soft" d="M190 70 L190 172" stroke-width="1.5" stroke-dasharray="4 3"/><text class="s" x="93.3" y="96" text-anchor="middle">median 11</text><text class="s" x="73.3" y="158" text-anchor="end">Q1 = 8</text><text class="s" x="120" y="158">Q3 = 15</text><text class="s" x="46.7" y="108" text-anchor="middle">4</text><text class="s" x="166.7" y="108" text-anchor="middle">22</text><text class="s" x="293.3" y="110" text-anchor="middle">41</text><text class="s" x="194" y="186">fence 25.5</text><text class="s" x="293.3" y="144" text-anchor="middle">outlier</text><path class="d-ink" d="M20 206 L320 206" stroke-width="1.5"/><path class="d-ink" d="M20 206 L20 211" stroke-width="1"/><text class="s" x="20" y="225" text-anchor="middle">0</text><path class="d-ink" d="M53.3 206 L53.3 211" stroke-width="1"/><path class="d-ink" d="M86.7 206 L86.7 211" stroke-width="1"/><text class="s" x="86.7" y="225" text-anchor="middle">10</text><path class="d-ink" d="M120 206 L120 211" stroke-width="1"/><path class="d-ink" d="M153.3 206 L153.3 211" stroke-width="1"/><text class="s" x="153.3" y="225" text-anchor="middle">20</text><path class="d-ink" d="M186.7 206 L186.7 211" stroke-width="1"/><path class="d-ink" d="M220 206 L220 211" stroke-width="1"/><text class="s" x="220" y="225" text-anchor="middle">30</text><path class="d-ink" d="M253.3 206 L253.3 211" stroke-width="1"/><path class="d-ink" d="M286.7 206 L286.7 211" stroke-width="1"/><text class="s" x="286.7" y="225" text-anchor="middle">40</text><path class="d-ink" d="M320 206 L320 211" stroke-width="1"/><text class="s" x="170" y="244" text-anchor="middle">minutes waited</text></svg>', alt:"A dot plot of the 15 waiting times above a boxplot on the same 0 to 45 minute scale. The box runs from Q1 = 8 to Q3 = 15 with a thick line at the median, 11. The left whisker reaches 4 and the right whisker reaches 22. A dashed vertical line marks the upper fence at 25.5, and the value 41 beyond it is drawn as a separate point labeled outlier.", cap:"The boxplot of the clinic waits, drawn under the dot plot so you can see which values make each part."},
-      {h:"Your turn 3 · works on paper · about 10 minutes"},
+      {h:"Your turn 3 · works on paper"},
       "Draw a boxplot of the 11 delivery times on paper. Use a number line from 10 to 50, with a mark every 5 minutes. Label Q1, the median and Q3. Then compare with the description on the next card."
     ]},
     {h:"Reading a boxplot", body:[
@@ -648,7 +645,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"The five numbers in a spreadsheet", body:[
-      {h:"Your turn 4 · works on a phone · about 12 minutes"},
+      {h:"Your turn 4"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type the 11 delivery times (12, 15, 17, 18, 20, 21, 23, 25, 28, 30, 45) in A2 to A12. Then type these formulas in C2 to C8:",
       {ex:"C2:  =MIN(A2:A12)\nC3:  =QUARTILE.EXC(A2:A12,1)\nC4:  =MEDIAN(A2:A12)\nC5:  =QUARTILE.EXC(A2:A12,3)\nC6:  =MAX(A2:A12)\nC7:  =C3-1.5*(C5-C3)\nC8:  =C5+1.5*(C5-C3)", label:"Type these", mono:true},
       {lab:"practice", t:"Your turn 4: a five-number summary and fences (practice sheet)"},
@@ -702,7 +699,7 @@ ICA.addUnit({
     {id:"t3u5-l3-x8", after:5, type:"explain", q:"A delivery company’s times have the five-number summary 12, 17, 21, 28, 45 minutes, and the 45 is beyond the upper fence. Write a short report for a manager: what the boxplot shows, and what you would check next.", model:"The typical delivery took 21 minutes (the median), and the middle half took between 17 and 28 minutes, an IQR of 11. The fastest took 12 minutes. The upper part of the box and whisker is longer than the lower part, which suggests a slight right skew. One delivery took 45 minutes, beyond the upper fence of 44.5, so it is a potential outlier. It is only just beyond the fence, so I would check the record for that delivery: was it a typing error, a different kind of order, or a real delay worth fixing? With only 11 deliveries, I would also show the individual times.", points:["Gives the median and the middle half (Q1 to Q3, or the IQR) with numbers", "Mentions the shape or the balance of the plot", "Names the 45 as a potential outlier beyond the fence, not as an error", "Says what to check next, such as the original record, and notes the small number of values"]}
    ],
    apply:{intro:"Draw a boxplot of your own numbers.", tasks:[
-     {t:"Boxplot of your own data (works on a phone, about 20 minutes)", app:{all:[
+     {t:"Boxplot of your own data", app:{all:[
        "Open the sheet with your own numbers from Lesson 1.",
        "In seven empty cells, find the five-number summary and the two fences with the formulas from Your turn 4, using your own range.",
        "Draw the boxplot on paper with an even scale. Mark any values beyond the fences as separate points.",
@@ -726,14 +723,13 @@ ICA.addUnit({
    learn:[
     {h:"One value, two kinds of summary", body:[
       {lead:"Some summaries use the size of every value. Others only use the order. The difference matters as soon as one value is extreme."},
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Here are the clinic waits with and without the one 41-minute wait:",
       {table:[["Summary","All 15 waits","Without the 41"],["Mean","13.1","11.1"],["Median","11","10.5"],["Range","37","18"],["Standard deviation","9.0","4.9"],["IQR (textbook method)","7","6"]]},
       "One value roughly halved the SD and the range, but hardly moved the median and the IQR. A summary that changes little when a few values are extreme is called a [[robust-statistic|robust statistic]]. The median and the IQR are robust, because they depend on the order of the values, not their sizes. The mean, the SD and the range are not robust.",
       "Neither kind is wrong. They answer different questions. The SD says “waits were very unpredictable, partly because of one long one.” The IQR says “the middle half of the patients waited within a 7-minute band.”"
     ]},
     {h:"Check it: the summaries without the 41", body:[
-      {h:"Your turn 1 · works on a phone · about 15 minutes"},
+      {h:"Your turn 1"},
       "Open your clinic sheet (waits in A2:A16). If the waits are gone, type them in A2:A16 again: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. In the Practice sheet, tap **+ Row** until you can see row 16, and **+ Column** three times so you can see column I.",
       "Next, put the 14 waits **without** the 41 in column G. You don’t need to type them again. In G2 type `=A2`, which shows the value in A2. Copy G2 down to G15 (in the Practice sheet: select G2, type 13 in the **rows** box, and tap **Copy down ↓**). G2 to G15 now show A2 to A15: every wait except the 41 in A16. Then type these in I2 to I6:",
       {ex:"I2:  =AVERAGE(G2:G15)\nI3:  =MEDIAN(G2:G15)\nI4:  =MAX(G2:G15)-MIN(G2:G15)\nI5:  =STDEV.S(G2:G15)\nI6:  =QUARTILE.EXC(G2:G15,3)-QUARTILE.EXC(G2:G15,1)", label:"Type these", mono:true},
@@ -746,7 +742,7 @@ ICA.addUnit({
       {table:[["The data look like…","Report","Why"],["Roughly symmetric, no strong outliers","Mean and SD","Uses all the information; for roughly normal data the 68–95–99.7 rule helps readers"],["Skewed, or with outliers","Median and IQR (or the two quartiles)","Both are robust; they describe the typical case"],["Only a few values","The values themselves, or a dot plot","With five numbers, a summary hides more than it shows"]]},
       {ex:"Clinic waits (15 patients): median 11 minutes (quartiles 8 and 15); one patient waited 41 minutes.\nExam scores (120 students, roughly symmetric): mean 64.8 (SD 11.2).", label:"Worked example: two honest summaries (invented data)", mono:true},
       {tip:"When readers might not know your data are skewed, give both centers: “mean 13.1, median 11”. The gap itself tells them there is a long tail."},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "The 20 call lengths are skewed right. Run this program to see both pairs. `q[0]` means the first item in the list `q`, and `q[2]` the third, because Python counts list places from 0.",
       {code:['import statistics','calls = [1, 2, 2, 3, 3, 3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 11, 12, 15, 19, 26]','print(statistics.mean(calls), statistics.stdev(calls))','q = statistics.quantiles(calls, n=4)','print(statistics.median(calls), q)','print(q[2] - q[0])'].join("\n"), lang:"py", label:"which_pair.py", pylab:"pl-hello"},
       {ex:"7.6 6.361065782927955\n5.5 [3.0, 5.5, 10.5]\n7.5", label:"Output", mono:true},
@@ -756,7 +752,7 @@ ICA.addUnit({
       "A **[[trimmed-mean|trimmed mean]]** drops a fixed share of the smallest and largest values, then takes the mean of the rest. Some sports judging drops the highest and lowest scores for the same reason. A trimmed mean reacts less to extremes than the mean, but it uses more of the data than the median.",
       {ex:"Clinic waits: drop the smallest (4) and the largest (41).\nThe other 13 add up to 197 − 4 − 41 = 152.\nTrimmed mean = 152 ÷ 13 ≈ 11.7", label:"Worked example: dropping one value from each end", mono:true},
       "Spreadsheets have a function for it: `=TRIMMEAN(range, share)`. The share is the **total** you want to drop, from both ends together. `=TRIMMEAN(A2:A16,0.2)` asks to drop 20% of 15 values, which is 3. The function rounds this down to an even number, 2, so it drops one value from each end.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "TRIMMEAN works in Excel, Google Sheets, LibreOffice, Numbers and the Practice sheet. In your clinic sheet, type `=TRIMMEAN(A2:A16,0.2)`. Then type `=TRIMMEAN(A2:A16,0.4)`, which drops 6 values (3 from each end).",
       {lab:"practice", t:"Your turn 3: two trimmed means (practice sheet)"},
       {ex:"=TRIMMEAN(A2:A16,0.2)   11.69…\n=TRIMMEAN(A2:A16,0.4)   11", label:"Expected result", mono:true},
@@ -765,8 +761,8 @@ ICA.addUnit({
     {h:"Round honestly", body:[
       "A mean of 13.1333 minutes claims more precision than 15 waiting times can give. 13.1 or 13 is enough. A common rule of thumb is to report at most one more decimal place than the raw data have.",
       "Formatting a cell to show one decimal place only **hides** the extra digits; the cell still holds 13.1333…, and later formulas use it. The function `ROUND(value, places)` really rounds the number. Use it when a rounded result will be reused or exported.",
-      {lab:"fl-round", t:"Practice: round a result with ROUND (Formula Lab, works on a phone)"},
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {lab:"fl-round", t:"Practice: round a result with ROUND (Formula Lab)"},
+      {h:"Your turn 4"},
       "In your clinic sheet (waits in A2:A16), type `=ROUND(AVERAGE(A2:A16),1)` and `=ROUND(STDEV.S(A2:A16),1)`.",
       {lab:"practice", t:"Your turn 4: round the mean and the SD (practice sheet)"},
       {ex:"13.1\n9", label:"Expected result", mono:true},
@@ -809,13 +805,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose and write an honest summary of your own data.", tasks:[
-     {t:"Two pairs, one choice (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Two pairs, one choice", app:{all:[
        "Open the sheet with your own numbers from Lesson 1.",
        "Find the mean and SD, and the median and IQR, with the formulas from this lesson.",
        "Remove your most extreme value (in a copy of the column) and find all four again.",
        "Decide which pair suits your data, using the shape from Lesson 2 and what happened without the extreme value."
      ]}, write:"Mean and SD… Median and IQR… Without the extreme value… My choice and why…"},
-     {t:"Write two honest summary sentences (works on a phone, about 10 minutes)", how:[
+     {t:"Write two honest summary sentences", how:[
        "Write one sentence about your data with the pair you chose, rounded sensibly, and with the number of values.",
        "If you have an unusual value, mention it in the sentence, as in the clinic example."
      ], write:"My summary sentence…"}
@@ -837,7 +833,6 @@ ICA.addUnit({
    learn:[
     {h:"Standing out: the z-score", body:[
       {lead:"A z-score turns “how far from average” into one shared unit: standard deviations."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "The [[z-score]] of a value says how many standard deviations it is above or below the mean. Subtract the mean, then divide by the SD:",
       {ex:"z = (value − mean) ÷ SD\n\nChemistry: (78 − 70) ÷ 8  = 8 ÷ 8  = 1.0\nHistory:   (85 − 80) ÷ 10 = 5 ÷ 10 = 0.5", label:"The formula, with Amara’s scores", mono:true},
       {fig:'<svg viewBox="0 0 340 290"><text x="20" y="22">Chemistry: mean 70, SD 8</text><path class="d-ink" d="M35.6 52 L304.4 52" stroke-width="1.5"/><path class="d-ink" d="M58 52 L58 57" stroke-width="1"/><text class="s" x="58" y="71" text-anchor="middle">54</text><path class="d-ink" d="M114 52 L114 57" stroke-width="1"/><text class="s" x="114" y="71" text-anchor="middle">62</text><path class="d-ink" d="M170 52 L170 57" stroke-width="1"/><text class="s" x="170" y="71" text-anchor="middle">70</text><path class="d-ink" d="M226 52 L226 57" stroke-width="1"/><text class="s" x="226" y="71" text-anchor="middle">78</text><path class="d-ink" d="M282 52 L282 57" stroke-width="1"/><text class="s" x="282" y="71" text-anchor="middle">86</text><circle class="d-rose" cx="226" cy="52" r="6" stroke-width="2"/><text class="s" x="226" y="40" text-anchor="middle">78 (z = 1)</text><text x="20" y="114">History: mean 80, SD 10</text><path class="d-ink" d="M35.6 144 L304.4 144" stroke-width="1.5"/><path class="d-ink" d="M58 144 L58 149" stroke-width="1"/><text class="s" x="58" y="163" text-anchor="middle">60</text><path class="d-ink" d="M114 144 L114 149" stroke-width="1"/><text class="s" x="114" y="163" text-anchor="middle">70</text><path class="d-ink" d="M170 144 L170 149" stroke-width="1"/><text class="s" x="170" y="163" text-anchor="middle">80</text><path class="d-ink" d="M226 144 L226 149" stroke-width="1"/><text class="s" x="226" y="163" text-anchor="middle">90</text><path class="d-ink" d="M282 144 L282 149" stroke-width="1"/><text class="s" x="282" y="163" text-anchor="middle">100</text><circle class="d-lup" cx="198" cy="144" r="6" stroke-width="2"/><text class="s" x="198" y="132" text-anchor="middle">85 (z = 0.5)</text><text x="20" y="206">Both on one scale: z-scores</text><path class="d-ink" d="M35.6 236 L304.4 236" stroke-width="1.5"/><path class="d-ink" d="M58 236 L58 241" stroke-width="1"/><text class="s" x="58" y="255" text-anchor="middle">−2</text><path class="d-ink" d="M114 236 L114 241" stroke-width="1"/><text class="s" x="114" y="255" text-anchor="middle">−1</text><path class="d-ink" d="M170 236 L170 241" stroke-width="1"/><text class="s" x="170" y="255" text-anchor="middle">0</text><path class="d-ink" d="M226 236 L226 241" stroke-width="1"/><text class="s" x="226" y="255" text-anchor="middle">+1</text><path class="d-ink" d="M282 236 L282 241" stroke-width="1"/><text class="s" x="282" y="255" text-anchor="middle">+2</text><circle class="d-rose" cx="226" cy="236" r="6" stroke-width="2"/><circle class="d-lup" cx="198" cy="236" r="6" stroke-width="2"/><text class="s" x="226" y="224" text-anchor="middle">chem</text><text class="s" x="194" y="224" text-anchor="end">hist</text><text class="s" x="170" y="276" text-anchor="middle">standard deviations from the mean</text></svg>', alt:"Three aligned number lines. Chemistry, mean 70, SD 8, with checks 54, 62, 70, 78, 86 and Amara’s 78 marked at z = 1. History, mean 80, SD 10, with checks 60, 70, 80, 90, 100 and her 85 marked at z = 0.5. A third line in z-scores from −2 to +2 shows chemistry at +1 and history at +0.5.", cap:"Lining the scales up by standard deviations shows that the chemistry score stands further above its class."},
@@ -847,7 +842,7 @@ ICA.addUnit({
         "**No units.** You divide points by points, or minutes by minutes. So you can compare z-scores from completely different measurements."
       ]},
       "Turning values into z-scores is called **standardizing** them.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Kenji scored 72 on a math test (class mean 60, SD 8) and 30 on a spelling test (class mean 25, SD 2). Work out both z-scores with your calculator. On which test did he stand out more? Compare with the answers on the next card."
     ]},
     {h:"Back to the original units", body:[
@@ -855,7 +850,7 @@ ICA.addUnit({
       "If you got 12 and 5, you stopped after subtracting. Divide by the SD to get the distance in SDs.",
       "You can also go the other way. To find the value that has a given z-score, reverse the formula:",
       {ex:"value = mean + z × SD\n\nHeights: mean 165 cm, SD 7 cm. Which height has z = −1.5?\n165 + (−1.5 × 7) = 165 − 10.5 = 154.5 cm", label:"Worked example: from z back to a value", mono:true},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Bags of rice have mean weight 1,000 g and SD 5 g. Which weight has z = −2? Which has z = 1.4? Compare with the answers on the next card."
     ]},
     {h:"z-scores in a spreadsheet", body:[
@@ -863,8 +858,8 @@ ICA.addUnit({
       "In a spreadsheet, work out the mean and the SD once, in two cells. Then point every row at those two cells. Lock them with `$` so they stay fixed when you copy the formula down:",
       {ex:"Values in A2:A16, mean in D1, SD in D2.\n\nIn B2:  =(A2-$D$1)/$D$2\nCopy B2 down to B16.", label:"A column of z-scores", mono:true},
       "The parentheses make the spreadsheet subtract before it divides. `A2` has no `$`, so it changes to A3, A4… as you copy down; `$D$1` and `$D$2` stay the same. The function `=STANDARDIZE(A2,$D$1,$D$2)` does the same calculation.",
-      {lab:"fl-abs", t:"Practice: lock a cell with $ before copying down (Formula Lab, works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 15 minutes"},
+      {lab:"fl-abs", t:"Practice: lock a cell with $ before copying down (Formula Lab)"},
+      {h:"Your turn 3"},
       "Your Lesson 1 clinic sheet uses column D for the bins, so start a new sheet (in the Practice sheet: clear it, then tap **+ Row** four times). Type the 15 waits in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. In D1 type `=AVERAGE(A2:A16)` and in D2 type `=STDEV.S(A2:A16)`. In B2 type `=(A2-$D$1)/$D$2` and copy it down to B16 (in the Practice sheet: select B2, type 14 in the **rows** box, and tap **Copy down ↓**).",
       {lab:"practice", t:"Your turn 3: a column of z-scores (practice sheet)"},
       {ex:"B2   (the 4):    −1.011…\nB10  (the 12):   −0.125…\nB16  (the 41):    3.085…", label:"Expected result", mono:true},
@@ -875,7 +870,7 @@ ICA.addUnit({
       "You will sometimes see this written with bars: **|z| > 3**. The bars mean “the size of z without its sign”, so |−3.5| is 3.5 and |z| > 3 means “z above 3 or below −3”.",
       "For skewed data, the same z means different things on the two sides. In the clinic data, the 41-minute wait has z ≈ **3.1**, while the shortest wait, 4 minutes, has z ≈ **−1.0**. A long tail to the right allows big positive z-scores; the floor at zero makes big negative ones impossible. For skewed data, percentiles usually describe a value’s position better.",
       {tip:"Use the same SD for every z-score you compare. A z-score built with the sample SD (STDEV.S) is a little smaller than one built with the population SD (STDEV.P)."},
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "Here is the same z-score calculation in Python. Run it.",
       {code:['import statistics','waits = [4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41]','mean = statistics.mean(waits)','sd = statistics.stdev(waits)','print(mean, sd)','print((41 - mean) / sd)','print((4 - mean) / sd)'].join("\n"), lang:"py", label:"zscores.py", pylab:"pl-hello"},
       {ex:"13.133333333333333 9.030635689273538\n3.0857923656212045\n-1.011372138971543", label:"Output", mono:true},
@@ -913,13 +908,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use z-scores on numbers that matter to you.", tasks:[
-     {t:"A z-score column for your own data (works on a phone, about 15 minutes)", app:{all:[
+     {t:"A z-score column for your own data", app:{all:[
        "Open the sheet with your own numbers from Lesson 1. Put the mean and the SD (AVERAGE and STDEV.S) in two empty cells.",
        "In the column next to your values, type the z-score formula with `$` on the mean and SD cells, and copy it down.",
        "Check that the z-scores average to about 0.",
        "Find your largest and smallest z-scores. Are any beyond ±2? Compare with your 1.5 × IQR fences from Lesson 6."
      ]}, write:"Largest z… Smallest z… Do the z-score rule and the fences agree?"},
-     {t:"Compare two of your own results (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Compare two of your own results (optional)", how:[
        "Find two results of yours on different scales, each with a group mean and SD: two test scores, two race times, or two measurements compared with a published average.",
        "Work out both z-scores and say which result stands out more. If lower is better for one of them, say so."
      ], write:"Result 1 and its z… Result 2 and its z… Which stands out more…"}
@@ -941,12 +936,11 @@ ICA.addUnit({
    learn:[
     {h:"Same four features, one shared scale", body:[
       {lead:"Comparing groups is where describing data becomes useful: are waits longer at one clinic, or repairs slower in one district?"},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "To compare groups, compare the same four features you use for one distribution: **center**, **spread**, **shape** and **unusual values**. Draw the groups on the **same scale**, and use the same summaries and the same quartile method for both.",
       "A city recorded how many days it took to repair 12 reported streetlight faults in each of two districts (invented data):",
       {ex:"District A: 2 3 3 4 4 5 5 6 7 8 9 21\nDistrict B: 3 5 6 7 8 8 9 10 11 12 14 16", label:"The data (already sorted)", mono:true},
       {ex:"District A (12 values, so the halves have 6 each):\nLower half: 2 3 3 4 4 5   Upper half: 5 6 7 8 9 21\nMedian = (5 + 5) ÷ 2 = 5\nQ1 = (3 + 4) ÷ 2 = 3.5    Q3 = (7 + 8) ÷ 2 = 7.5\nIQR = 4.   Fences: 3.5 − 6 = −2.5 and 7.5 + 6 = 13.5\nThe 21-day repair is beyond the upper fence.", label:"Worked example: District A by the textbook method", mono:true},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Do the same for District B on paper: the median, Q1, Q3, the IQR and the two fences. Is any repair beyond a fence? Compare with the answers on the next card."
     ]},
     {h:"Side-by-side boxplots", body:[
@@ -962,7 +956,7 @@ ICA.addUnit({
         "**Unusual values**: one repair in A took 21 days. Worth asking why: a missing part, or a fault reported in the wrong district?"
       ]},
       "Because A has an outlier, medians and IQRs give the fairer picture here (Lesson 7). Comparing SDs (5.1 and 3.8) would suggest A is “more unpredictable”, which is mostly one value talking.",
-      {h:"Your turn 2 · works on a phone · about 12 minutes"},
+      {h:"Your turn 2"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type `A` in A1 and `B` in B1, and the two districts’ repair times in A2:A13 and B2:B13. (In the Practice sheet, tap **+ Row** once so it reaches row 13.) In D2 type `=MEDIAN(A2:A13)` and in D3 `=STDEV.S(A2:A13)`. In E2 and E3 type the same for column B.",
       {lab:"practice", t:"Your turn 2: medians and SDs of the two districts (practice sheet)"},
       {ex:"D2:  5       E2:  8.5\nD3:  5.053…   E3:  3.752…", label:"Expected result", mono:true},
@@ -972,7 +966,7 @@ ICA.addUnit({
       "A difference matters more when it is large **compared with the spread inside each group**. Here the medians differ by 3.5 days, close to a whole IQR. B’s median (8.5) is even above A’s Q3 (7.5).",
       "Another clear way to show the size of a difference is to count across the groups. How many of B’s repairs took longer than A’s typical repair? How many of A’s took longer than B’s typical one? A COUNTIF with a comparison answers each question.",
       "Researchers also measure the size of a difference in SDs, much like a z-score: the difference in means divided by a typical SD. This is one kind of [[effect-size|effect size]]. With an outlier in the data, though, counts and medians are easier to trust.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "In your streetlight sheet, type `=COUNTIF(B2:B13,\">5\")` and `=COUNTIF(A2:A13,\">8.5\")` in two empty cells.",
       {lab:"practice", t:"Your turn 3: count across the two districts (practice sheet)"},
       {ex:"=COUNTIF(B2:B13,\">5\")     10   (10 of B’s 12 repairs took longer than A’s median)\n=COUNTIF(A2:A13,\">8.5\")   2    (2 of A’s 12 took longer than B’s median)", label:"Expected result", mono:true},
@@ -1017,13 +1011,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Compare two groups that matter to you.", tasks:[
-     {t:"Compare two groups of your own (works on a phone, about 25 minutes)", app:{all:[
+     {t:"Compare two groups of your own", app:{all:[
        "Collect one kind of number for two groups, at least 8 values each. Examples: two routes to work, two weeks of sleep, prices of the same items in two shops.",
        "Put each group in its own column. For each, find the five-number summary with the formulas from Lesson 6, using the same quartile function for both.",
        "Draw side-by-side boxplots on paper, on one shared scale.",
        "Use COUNTIF to count how many values in each group are above the other group’s median."
      ]}, write:"Group 1 summary… Group 2 summary… The overlap counts…"},
-     {t:"Write the comparison (works on a phone, about 10 minutes)", how:[
+     {t:"Write the comparison", how:[
        "Write one sentence each about center, spread and unusual values, with numbers and the number of values in each group.",
        "Write one sentence about what your data can’t show: the cause, or whether the difference is more than chance."
      ], write:"My comparison… What I can’t conclude…"}
@@ -1045,7 +1039,6 @@ ICA.addUnit({
    learn:[
     {h:"Reading a scatterplot", body:[
       {lead:"A scatterplot is a map of pairs: each point is one case, placed by two measurements at once."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone** except one optional chart step.",
       "Sometimes you measure two numeric variables on the same cases, such as hours of practice and test score for each learner. A [[scatterplot]] puts one variable on each axis and draws one point per case. If one variable might help explain the other, it usually goes on the horizontal axis (the x-axis).",
       "Describe the [[scatter-pattern|pattern]] with four words:",
       {list:[
@@ -1055,7 +1048,7 @@ ICA.addUnit({
         "**Unusual points**: cases far from the overall pattern."
       ]},
       "For example, the age of second-hand cars plotted against their price usually shows a negative, curved pattern: prices fall fastest in the first few years, then level off.",
-      {h:"Your turn 1 · works on paper · about 8 minutes"},
+      {h:"Your turn 1 · works on paper"},
       "Six learners: hours of practice per week 1, 2, 3, 4, 5, 6, and test scores 52, 58, 55, 66, 70, 72. On paper, draw an x-axis for hours (0 to 7) and a y-axis for score (50 to 75). Plot the six points. Describe the direction, form and strength. Then compare with the plot on the next card."
     ]},
     {h:"Pearson’s r, built from z-scores", body:[
@@ -1071,7 +1064,7 @@ ICA.addUnit({
       "Why multiply? Look at the four regions in the figure. A point above average on both variables (top right) gives + × + = +. A point below average on both (bottom left) gives − × − = +. Points in the other two regions give negative products. If most points are top right and bottom left, the products add up to a large positive number, and r is close to +1.",
       {ex:"Hours (x):  1     2     3     4     5     6     mean 3.5, SD 1.87\nScore (y): 52    58    55    66    70    72     mean 62.2, SD 8.30\nz of x:  −1.34 −0.80 −0.27  0.27  0.80  1.34\nz of y:  −1.22 −0.50 −0.86  0.46  0.94  1.18\nproduct:  1.64  0.40  0.23  0.12  0.76  1.58   sum 4.73\nr = 4.73 ÷ (6 − 1) = 0.946", label:"Worked example (invented data)", mono:true},
       {warn:"Use the sample SD for the z-scores when you divide by n − 1. If you make the z-scores with the population SD (STDEV.P) instead, the sum of products comes out bigger (5.68 here), and dividing by 5 gives 1.14: impossible, because r is never above 1."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Four cases have these z-scores (already worked out with the sample SD). Multiply each pair, add the four products, and divide by n − 1. Give r to two decimal places. Compare with the answer on the next card.",
       {ex:"z of x:  −1.16  −0.39   0.39   1.16\nz of y:  −0.93   0.00  −0.46   1.39", label:"Your turn 2", mono:true}
     ]},
@@ -1083,12 +1076,12 @@ ICA.addUnit({
       {tip:"Words like “strong” or “moderate” for particular values of r differ between fields and textbooks. Give the number and show the plot, rather than relying on a label."}
     ]},
     {h:"r in a spreadsheet and in Python", body:[
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type `Hours` in A1 and `Score` in B1. In A2:A7 type 1, 2, 3, 4, 5, 6 and in B2:B7 type 52, 58, 55, 66, 70, 72. In D2 type `=CORREL(A2:A7,B2:B7)`. In D3 type `=CORREL(B2:B7,A2:A7)`, with the two ranges swapped.",
       {lab:"practice", t:"Your turn 3: r with CORREL (practice sheet)"},
       {ex:"D2:  0.946…\nD3:  0.946…", label:"Expected result", mono:true},
       "Swapping the variables gives exactly the same r. So r alone can’t tell you which variable affects which. Keep this sheet for the next lesson.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "Run the same calculation in Python.",
       {code:['import statistics','hours = [1, 2, 3, 4, 5, 6]','scores = [52, 58, 55, 66, 70, 72]','print(statistics.correlation(hours, scores))'].join("\n"), lang:"py", label:"correlation.py", pylab:"pl-hello"},
       {ex:"0.9461580627721095", label:"Output", mono:true},
@@ -1126,7 +1119,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Look for a straight-line pattern in two things you can measure.", tasks:[
-     {t:"r for two of your own variables (works on a phone, about 20 minutes)", app:{all:[
+     {t:"r for two of your own variables", app:{all:[
        "Collect pairs of numbers for at least 8 cases: for example, the distance and the time of each trip you make, or the price and the size of products in a shop.",
        "Put one variable in column A and the other in column B, one case per row.",
        "In an empty cell, type `=CORREL(…,…)` with your two ranges.",
@@ -1150,9 +1143,8 @@ ICA.addUnit({
    learn:[
     {h:"r only sees straight lines", body:[
       {lead:"r is a good summary of a straight-line pattern. For anything else, it can be badly wrong."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Pearson’s r measures how closely points follow a **straight line**. Points on a perfect U-shaped curve can have r = 0, even though each y is completely decided by its x. Half the points are in regions that push r up, and the other half are in regions that pull it down by exactly as much.",
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type these x values in A2:A8: −3, −2, −1, 0, 1, 2, 3 (type the minus sign with your keyboard’s - key). In B2:B8 type y = x × x: 9, 4, 1, 0, 1, 4, 9. In D2 type `=CORREL(A2:A8,B2:B8)`.",
       {lab:"practice", t:"Your turn 1: r for a perfect curve (practice sheet)"},
       {ex:"D2:  0", label:"Expected result", mono:true},
@@ -1163,7 +1155,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 212"><rect class="d-panel" x="6" y="12" width="156" height="150" stroke-width="1"/><circle class="d-lup" cx="23.7" cy="43.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="43.1" cy="102.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="62.6" cy="138.2" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="82" cy="150" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="101.4" cy="138.2" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="120.9" cy="102.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="140.3" cy="43.8" r="4.5" stroke-width="1.5"/><text x="84" y="182" text-anchor="middle">Strong curve</text><text class="s" x="84" y="200" text-anchor="middle">r = 0</text><rect class="d-panel" x="176" y="12" width="156" height="150" stroke-width="1"/><circle class="d-rose" cx="194" cy="82.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="214" cy="67.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="234" cy="75" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="254" cy="47.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="274" cy="37.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="294" cy="32.5" r="4.5" stroke-width="1.5"/><circle class="d-gold" cx="314" cy="137.5" r="5.5" stroke-width="2"/><text x="254" y="182" text-anchor="middle">One added point</text><text class="s" x="254" y="200" text-anchor="middle">r: 0.95 → −0.12</text></svg>', alt:"Two small scatterplots. Left: seven points forming a perfect U-shaped curve, labeled strong curve, r = 0. Right: the six practice and score points rising steadily, plus one extra point far to the right and far below the others. It is labeled one added point, r changes from 0.95 to −0.12.", cap:"Two ways r misleads: a strong curve with r = 0, and one point that flips the sign of r."},
       "In the right panel, a seventh learner practiced 7 hours but scored 30. Perhaps they were ill on the test day, or the score was typed wrongly. Adding this one learner changes r from **0.95 to −0.12**. The other six points haven’t changed at all.",
       "It works the other way too. A cloud with no pattern plus one point far away can show a high r. So when you see a correlation, ask to see the scatterplot. If one point controls the result, report r with and without it, and say what is known about that point.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Open your sheet from the last lesson (hours in A2:A7, scores in B2:B7, CORREL in D2). If Your turn 1 replaced it, type the six learners again: 1, 2, 3, 4, 5, 6 in A2:A7 and 52, 58, 55, 66, 70, 72 in B2:B7. Add a seventh learner: 7 in A8 and 30 in B8. In D2 type `=CORREL(A2:A8,B2:B8)`.",
       {lab:"practice", t:"Your turn 2: add one learner and watch r (practice sheet)"},
       {ex:"D2:  −0.123…", label:"Expected result", mono:true},
@@ -1180,7 +1172,7 @@ ICA.addUnit({
         "**IV**: ten of the eleven points have the same x. One far point creates the whole correlation."
       ]},
       "The line drawn through each panel is the straight line that fits each set best. It is the same line for all four sets. Unit 7 shows how such a line is found.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Check two of Anscombe’s sets in Python. They share the same x values.",
       {code:['import statistics','x = [10, 8, 13, 9, 11, 14, 6, 4, 12, 7, 5]','y1 = [8.04, 6.95, 7.58, 8.81, 8.33, 9.96, 7.24, 4.26, 10.84, 4.82, 5.68]','y2 = [9.14, 8.14, 8.74, 8.77, 9.26, 8.10, 6.13, 3.10, 9.13, 7.26, 4.74]','print(round(statistics.mean(y1), 2), round(statistics.mean(y2), 2))','print(round(statistics.stdev(y1), 2), round(statistics.stdev(y2), 2))','print(round(statistics.correlation(x, y1), 3), round(statistics.correlation(x, y2), 3))'].join("\n"), lang:"py", label:"anscombe.py", pylab:"pl-hello"},
       {ex:"7.5 7.5\n2.03 2.03\n0.816 0.816", label:"Output", mono:true},
@@ -1241,13 +1233,13 @@ ICA.addUnit({
     {id:"t3u5-l5-x7", after:4, type:"explain", q:"Across many towns, the number of cafés and the number of burglaries have a strong positive correlation (r = 0.8). Explain why this doesn’t show that cafés cause burglaries.", model:"Correlation only says the two counts move together. A third variable can drive both: bigger towns have more people, so more cafés and more burglaries. Reverse direction and chance are other explanations that a correlation alone can’t rule out. A strong r is a reason to look further. For example, compare rates per person, which removes the effect of town size, or use a study design that rules out other explanations. It isn’t evidence of cause on its own.", points:["Says correlation shows the variables move together, not cause", "Names a likely third variable, such as population", "Mentions another explanation: reverse direction or chance", "Suggests a fairer check, such as rates per person or a better design"]}
    ],
    apply:{intro:"Test a correlation of your own, and one from the news.", tasks:[
-     {t:"With and without your most unusual point (works on a phone, about 15 minutes)", app:{all:[
+     {t:"With and without your most unusual point", app:{all:[
        "Open your sheet from the last lesson’s Apply task (two variables, with CORREL).",
        "Find the point that is furthest from the pattern in your scatterplot.",
        "Work out r without that point (copy the two columns without it, and use CORREL on the copies).",
        "Write a sentence you could put in a report that gives r with and without the point."
      ]}, write:"r with the point… r without… My report sentence…"},
-     {t:"A correlation in the news (works on a phone, about 15 minutes, optional)", how:[
+     {t:"A correlation in the news (optional)", how:[
        "Find a news story that says two things are “linked” or “associated”.",
        "Write down: is there a plot? Could a third variable drive both? Could the direction run the other way? What kind of study would show cause?"
      ], write:"The claim… A possible third variable… What would show cause…"}

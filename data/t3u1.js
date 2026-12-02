@@ -2,7 +2,7 @@
 ICA.addUnit({
   id:"t3u1", track:"t3", n:1, title:"Reading numbers critically", icon:"🔢",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Learn the questions that turn a number in a headline, a report or a spreadsheet into something you can judge. Percent of what? Compared with what? Out of how many? Which average? How big in real terms? How sure? Who is missing? Every lesson has you calculate and type formulas yourself, and almost everything works on a phone. The spreadsheet steps use the basics taught in Digital Foundations Unit 9.",
+  blurb:"Learn the questions that turn a number in a headline, a report or a spreadsheet into something you can judge. Percent of what? Compared with what? Out of how many? Which average? How big in real terms? How sure? Who is missing? Every lesson has you calculate and type formulas yourself. The spreadsheet steps use the basics taught in Digital Foundations Unit 9.",
   goals:[
     "Work out percentages and percent changes, and tell a percentage-point change from a percent change",
     "Chain and reverse percent changes with multipliers, and turn counts into fair rates",
@@ -28,7 +28,7 @@ ICA.addUnit({
    learn:[
     {h:"Percent means “out of 100”", body:[
       {lead:"“Percent” means “per hundred”. 40% means 40 out of every 100."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is four **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**. You need a calculator (your phone has one) and a spreadsheet app, such as the free Google Sheets app. New to spreadsheets? Digital Foundations Unit 9 teaches the basics. This lesson shows the two phone skills the unit uses: copying a formula down and showing a number as a percentage.",
+      "You need a calculator (your phone has one) and a spreadsheet app, such as the free Google Sheets app. New to spreadsheets? Digital Foundations Unit 9 teaches the basics. This lesson shows the two phone skills the unit uses: copying a formula down and showing a number as a percentage.",
       "To turn a count into a percentage, divide the part by the whole. Then multiply by 100.",
       {ex:"8 of the 20 people at a meeting volunteered.\n\nStep 1, divide the part by the whole: 8 ÷ 20 = 0.4\nStep 2, multiply by 100:            0.4 × 100 = 40\nAnswer: 40% volunteered.", label:"Worked example: from a count to a percentage", mono:true},
       "The number you divide by, here the 20 people, is the [[denominator]]. It is the whole that the percentage is a share of. Every percentage has one, even when nobody tells you what it is.",
@@ -42,7 +42,7 @@ ICA.addUnit({
         ["0.5%","0.005","1 in 200"]
       ]},
       {tip:"A spreadsheet cell that shows 40% holds the number 0.4. The % sign is only a display format. You use this fact in Lesson 2."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Use your phone’s calculator. Write down each answer, then compare with the answers on the next card.",
       {ex:"a) 9 of the 36 members of a club voted yes. What percentage is that?\nb) 3 of 120 parcels arrived late. What percentage is that?\nc) Write 15% as a decimal.\nd) Write 0.5% as a decimal.", label:"Your turn 1", mono:true}
     ]},
@@ -63,7 +63,7 @@ ICA.addUnit({
         "“Only 12% of the budget goes on staff.” Which budget, and for which year?"
       ]},
       {tip:"When you can, find the count behind a percentage and write both: “40% (8 of 20 people)”. This is a good habit in your own reports too."},
-      {h:"Your turn 2 · works on a phone · about 15 minutes"},
+      {h:"Your turn 2"},
       "Open a blank spreadsheet, or the Formula Lab’s practice sheet (link below). Type this small monthly budget: `Item` in A1 and `Amount` in B1, then `Rent` 600, `Food` 450, `Transport` 150 and `Other` 300 in rows 2 to 5. In A6 type `Total`, and in B6 type `=SUM(B2:B5)`.",
       "In C2 type `=B2/$B$6`. Then **fill it down** to C5: copy C2 into C3, C4 and C5. In each copy, B2 moves down one row (B3, B4, B5). The `$` signs lock the total, so every row still divides by B6.",
       {h:"On a phone: fill down and show a percentage"},
@@ -76,7 +76,7 @@ ICA.addUnit({
       {ex:"B6:  1500\nC2:  0.4\nC3:  0.3\nC4:  0.1\nC5:  0.2", label:"Expected result (as plain numbers)", mono:true},
       "Shown as percentages, C2:C5 read 40%, 30%, 10% and 20%. The four shares add up to 100%, because each amount is a share of the same whole. Keep this spreadsheet open: you use it again in Your turn 3.",
       {lab:"practice", t:"Your turn 2: shares of a budget (practice sheet)"},
-      {lab:"fl-share", t:"More practice: shares of a total in the Formula Lab (works on a phone)"}
+      {lab:"fl-share", t:"More practice: shares of a total in the Formula Lab"}
     ]},
     {h:"Percent change", body:[
       "When a number changes, the **percent change** compares the change with where it started. It is also called the [[relative-change|relative change]].",
@@ -87,8 +87,8 @@ ICA.addUnit({
       "A fall gives a negative answer. A price that drops from 50 to 40 changes by (40 − 50) ÷ 50 = −0.2. That is a fall of 20%.",
       {ex:"Old value in B2, new value in C2:\n\n=(C2-B2)/B2", label:"Percent change in a spreadsheet", mono:true},
       "The parentheses matter. A spreadsheet divides before it subtracts. Without them, `=C2-B2/B2` works out `B2/B2` first. That is always 1, so the formula just takes 1 away from C2. With 2 in B2 and 2.5 in C2 it gives 1.5 instead of 0.25.",
-      {lab:"fl-order", t:"Practice: parentheses make one part happen first (Formula Lab, works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {lab:"fl-order", t:"Practice: parentheses make one part happen first (Formula Lab)"},
+      {h:"Your turn 3"},
       "In the same spreadsheet, type `Item`, `Old` and `New` in E1, F1 and G1, and `Change` in H1. Then type three rows: `Bus fare` 2 and 2.5; `Rent` 800 and 840; `Coffee` 4 and 3.6. (In the practice sheet, tap **+ Column** three times first, to add columns G, H and I.)",
       "In H2 type `=(G2-F2)/F2` and fill it down to H4, as in Your turn 2.",
       {ex:"H2:  0.25    (the fare rose 25%)\nH3:  0.05    (the rent rose 5%)\nH4:  -0.1    (the coffee fell 10%)", label:"Expected result", mono:true},
@@ -104,7 +104,7 @@ ICA.addUnit({
       {ex:"Turnout at a local election was 60%. A report says turnout “fell 10%”.\n\nIf it means 10 percentage points: 60 − 10 = 50%\nIf it means 10 percent:          60 × 0.90 = 54%\n\nThe two readings differ by 4 points. In a big town, that is thousands of voters.", label:"Worked example: an unclear “fell 10%” (invented figures)", mono:true},
       "Relative change also depends on the direction. From 4% to 5% is a 25% rise. From 5% back to 4% is (4 − 5) ÷ 5 = −0.2, a **20%** fall. The gap is 1 point both times, but the starting value is different.",
       {key:"Use points for the gap between two percentages. Use percent for the change compared with where you started. If a source says “up 3%” about something that is already a percentage, ask which one it means."},
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       "For each change, write the change in percentage points and the change in percent. Then compare with the answers on the next card.",
       {ex:"a) A savings rate goes from 12% to 15%.\nb) A club’s share of members under 30 goes from 50% to 45%.", label:"Your turn 4", mono:true}
     ]},
@@ -155,14 +155,14 @@ ICA.addUnit({
     ]},
     {id:"t3u1-l1-x7", after:4, type:"explain", q:"A news site says a party’s vote share “rose 5%” when it went from 20% to 25%. Explain why that wording is unclear, and give the two honest ways to describe the change.", hint:"One way subtracts; the other divides by where it started.", model:"From 20% to 25% the gap is 25 − 20 = **5 percentage points**: points measure the difference between two percentages. The relative change is that gap divided by the starting value, 5 ÷ 20 = 0.25, a **25% rise**. “Rose 5%” could mean either reading, and as a percent change it’s wrong. A careful writer says “up 5 percentage points” or “up 25%”, so readers know which denominator is meant.", points:["Gives the 5 percentage-point gap (25 − 20)", "Gives the 25% relative change (5 ÷ 20)", "Explains that points subtract, while percent divides by the starting value", "Suggests clear wording that says which one is meant"]},
    ],
-   apply:{intro:"Use percentages on numbers from your own life. Both tasks work on a phone.", tasks:[
-     {t:"Shares of your week (works on a phone, about 15 minutes)", app:{all:[
+   apply:{intro:"Use percentages on numbers from your own life.", tasks:[
+     {t:"Shares of your week", app:{all:[
        "A week has 168 hours. In a new sheet, list five things you spend time on in a normal week, with hours in column B: sleep, work or study, travel, screens, and everything else. Make the “everything else” row whatever is left, so the hours add up to 168.",
        "In B7 type `=SUM(B2:B6)`. It should show 168.",
        "In C2 type `=B2/$B$7`, fill it down to C6, and show C2:C6 as percentages (the phone steps are in Your turn 2).",
        "Check: the shares add up to 100%. For example, 56 hours of sleep is 56 ÷ 168 = 0.333, so 33.3%."
      ]}, write:"Your biggest share, as a count and a percentage: “Sleep: 56 of 168 hours (33%)”"},
-     {t:"Find a percentage in the news (works on a phone, about 15 minutes, optional)", how:[
+     {t:"Find a percentage in the news (optional)", how:[
        "Find one news story, report or advert that uses a percentage.",
        "Write down: percent of what (the denominator)? Is a change given in points or in percent? Are the counts given?",
        "If the counts aren’t given, look for them in the original source, or write what you would need to know."
@@ -184,7 +184,6 @@ ICA.addUnit({
    learn:[
     {h:"From a percent change to a multiplier", body:[
       {lead:"There is a quick way to apply a percent change: multiply by one number, called the [[pct-multiplier|multiplier]]."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Here is how to find the multiplier, step by step.",
       {ex:"A 10% rise\n10% as a decimal is 10 ÷ 100 = 0.10.\nYou keep the whole (1) and add 0.10: 1 + 0.10 = 1.10.\nSo a 10% rise means “multiply by 1.10”.\n\nA 15% fall\n15% as a decimal is 0.15.\nYou keep the whole (1) and take away 0.15: 1 − 0.15 = 0.85.\nSo a 15% fall means “multiply by 0.85”.", label:"Worked example: two multipliers", mono:true},
       "Check it with a jacket that costs 80 and has 15% off. With the multiplier: 80 × 0.85 = 68. The long way: 15% of 80 is 80 × 0.15 = 12, and 80 − 12 = 68. Same answer, one step.",
@@ -197,8 +196,8 @@ ICA.addUnit({
         ["Down 50% (halves)","0.5"]
       ]},
       "In a spreadsheet, a cell that shows 15% holds 0.15. So with the price in B2 and the percent in B3, `=B2*(1-B3)` takes the percent off and `=B2*(1+B3)` adds it.",
-      {lab:"fl-pct", t:"Practice: take a percentage off a price (Formula Lab, works on a phone)"},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {lab:"fl-pct", t:"Practice: take a percentage off a price (Formula Lab)"},
+      {h:"Your turn 1"},
       "In a blank spreadsheet, type `Price` in A1 and 120 in B1, and `Discount` in A2 and `25%` in B2. In A3 type `Sale price`, and in B3 type `=B1*(1-B2)`.",
       "Then type `Bill` in D1 and 50 in E1, and `Tax` in D2 and `8%` in E2. In D3 type `With tax`, and in E3 type `=E1*(1+E2)`.",
       {ex:"B3:  90    (120 × 0.75)\nE3:  54    (50 × 1.08)", label:"Expected result", mono:true},
@@ -213,7 +212,7 @@ ICA.addUnit({
         "**Up 20%, then down 20%:** 1.20 × 0.80 = 0.96. You end **4% below** where you started."
       ]},
       "Why don’t they add? Each change is a percent of a different number. The second change applies to the result of the first.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Use a calculator and multipliers. Write down each total change in percent, then compare with the answers on the next card.",
       {ex:"a) A town’s population grows 5% a year for two years. What is the total change?\nb) A share price falls 30%, then rises 30%. What is the total change?", label:"Your turn 2", mono:true}
     ]},
@@ -227,7 +226,7 @@ ICA.addUnit({
       "If you know the number **after** a change, divide by the multiplier to find the number before it.",
       {ex:"A coat costs 80 after a 20% discount. What was the original price?\n\nThe multiplier for 20% off is 0.80.\nOriginal price: 80 ÷ 0.80 = 100\n\nCheck: 20% of 100 is 20, and 100 − 20 = 80. ✓\nWrong way: 80 × 1.20 = 96. That adds 20% of the sale price, not of the original price.", label:"Worked example: undoing a discount", mono:true},
       "Prices that include a tax work the same way. A price of 120 includes 20% tax. The price before tax is 120 ÷ 1.20 = 100, so the tax is 20. That 20 is 20% of the price before tax, but only 20 ÷ 120 ≈ 16.7% of the price you pay. Both numbers are true. They have different denominators.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "In your spreadsheet, type 63 in B6 (a sale price after a discount) and `10%` in B7 (the discount). In B8 type `=B6/(1-B7)` to find the original price.",
       "Then type 230 in E6 (a price that includes tax) and `15%` in E7 (the tax). In E8 type `=E6/(1+E7)` to find the price before tax.",
       {ex:"B8:  70     (63 ÷ 0.90)\nE8:  200    (230 ÷ 1.15)", label:"Expected result", mono:true},
@@ -269,13 +268,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Follow a price through several changes. Works on a phone.", tasks:[
-     {t:"A price through three changes (works on a phone, about 10 minutes)", app:{all:[
+     {t:"A price through three changes", app:{all:[
        "In a new sheet, type `Start` in A1 and 200 in B1.",
        "In A2:A4 type `Up 10%`, `Down 10%` and `Up 5%`. In C2:C4 type the changes as `10%`, `-10%` and `5%`.",
        "In B2 type `=B1*(1+C2)` and fill it down to B4 (on a phone: copy B2, select B3:B4 and paste; Lesson 1 shows the steps). A fall works too, because 1 + (−0.10) = 0.90.",
        "Check: B2 220, B3 198, B4 207.9. In B6 type `=B4/B1-1` and show it as a percentage: 3.95%. That is the total change, and it isn’t 10 − 10 + 5 = 5%."
      ]}, write:"Your three results and the total change"},
-     {t:"Check a sale price (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Check a sale price (optional)", how:[
        "Find a price with a percent off, in a shop, an advert or an app.",
        "Work out the sale price with a multiplier and check it against the one shown.",
        "Then start from the sale price and divide by the multiplier. Do you get back the original price?"
@@ -297,7 +296,6 @@ ICA.addUnit({
    learn:[
     {h:"Counts need a denominator", body:[
       {lead:"A count on its own can’t tell you how common something is. A city has more births, burglaries and bus users than a village because more people live there."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "A [[rate-per|rate]] divides the count by the size of the group. Then it multiplies by a round number, such as 1,000 or 100,000, so the result is easy to read. A rate per person is called [[per-capita|per capita]] (Latin for “by heads”).",
       {ex:"Hillside: 120 cases, 40,000 people.\n\nStep 1, cases per person:  120 ÷ 40,000 = 0.003\nStep 2, per 100,000 people: 0.003 × 100,000 = 300\n\nRiverton: 900 cases, 600,000 people.\nStep 1: 900 ÷ 600,000 = 0.0015\nStep 2: 0.0015 × 100,000 = 150", label:"Worked example: rates per 100,000", mono:true},
       {table:[
@@ -306,7 +304,7 @@ ICA.addUnit({
         ["Riverton","900","600,000","150"]
       ]},
       "Riverton has 7.5 times as many cases (900 ÷ 120). But Hillside’s **rate** is twice as high. Rates per person are tiny decimals, like 0.003. Multiplying by 100,000 turns them into numbers people can read. Use the same base (per 1,000 or per 100,000) for every place you compare.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "In a blank spreadsheet, type `Place`, `Cases`, `Population` and `Per 100k` in A1:D1. Then type four rows: `Hillside` 120, 40000; `Riverton` 900, 600000; `Lakeview` 45, 9000; `Port Amara` 2600, 1300000.",
       "In D2 type `=B2/C2*100000` and fill it down to D5 (on a phone: copy D2, select D3:D5 and paste, as in Lesson 1). Check one row by hand.",
       {ex:"D2:  300    (Hillside)\nD3:  150    (Riverton)\nD4:  500    (Lakeview)\nD5:  200    (Port Amara)", label:"Expected result", mono:true},
@@ -322,7 +320,7 @@ ICA.addUnit({
         ["1 in 2,000","0.05%","50"]
       ]},
       "In the “1 in X” form, a **bigger** X means a **smaller** risk. 1 in 2,000 is much rarer than 1 in 50. That makes “1 in X” figures hard to compare at a glance. Before you compare, turn them all into the same form.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Use a calculator. Write down each answer, then compare with the answers on the next card.",
       {ex:"a) Write 1 in 250 as a rate per 100,000.\nb) Write 1 in 20 as a percentage.\nc) Write 80 per 100,000 as “1 in X”.\nd) Which is the bigger risk: 1 in 300 or 1 in 3,000?", label:"Your turn 2", mono:true}
     ]},
@@ -348,7 +346,7 @@ ICA.addUnit({
       "Percentages from groups of **different sizes** can’t simply be averaged. Add up the counts instead.",
       {ex:"Two classes took a test.\nClass A: 9 of 10 passed (90%).\nClass B: 20 of 40 passed (50%).\n\nWrong: (90% + 50%) ÷ 2 = 70%\nRight: (9 + 20) ÷ (10 + 40) = 29 ÷ 50 = 0.58, so 58%\n\nClass B has four times as many students, so it should count four times as much.", label:"Worked example: combining groups (invented figures)", mono:true},
       "The same goes for rates. The rate for two towns together is all their cases ÷ all their people. It is not the average of the two rates.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "In a new part of your sheet, type `Team`, `On time` and `Jobs` in F1:H1. Then `Team A` 18, 20 and `Team B` 42, 80. In I2 type `=G2/H2` and copy it down to I3.",
       "In I4 type `=SUM(G2:G3)/SUM(H2:H3)` for both teams together. In I5 type `=AVERAGE(I2:I3)` to see the wrong method.",
       {ex:"I2:  0.9      (Team A, 90%)\nI3:  0.525    (Team B, 52.5%)\nI4:  0.6      (both teams: 60 of 100 jobs, 60%)\nI5:  0.7125   (the average of the two shares: wrong)", label:"Expected result", mono:true},
@@ -376,13 +374,13 @@ ICA.addUnit({
     ]},
    ],
    apply:{intro:"Use the sheet from Your turn 1. Works on a phone.", tasks:[
-     {t:"Add a “1 in X” column (works on a phone, about 10 minutes)", app:{all:[
+     {t:"Add a “1 in X” column", app:{all:[
        "Open the sheet from Your turn 1. In E1 type `1 in X`.",
        "In E2 type `=C2/B2` (people ÷ cases) and fill it down to E5 (copy E2, then paste into E3:E5).",
        "Check: Hillside 333.3, Riverton 666.7, Lakeview 200, Port Amara 500 (your app may show more decimal places).",
        "Compare columns D and E. The place with the highest rate per 100,000 has the **smallest** X."
      ]}, write:"One sentence that compares Lakeview and Port Amara fairly"},
-     {t:"Make a rate from the news (works on a phone, about 15 minutes, optional)", how:[
+     {t:"Make a rate from the news (optional)", how:[
        "Find a count in the news for a town, region or country: crimes, accidents, new businesses, cases of an illness.",
        "Find the population from your national statistics office (search for its name and “population”).",
        "Work out the rate per 100,000 people. Then find the same count for a second place and compare the rates."
@@ -405,7 +403,6 @@ ICA.addUnit({
    learn:[
     {h:"Two ways to describe any change", body:[
       {lead:"Any change can be described in two ways: by how much it moved, or by how much it moved compared with where it started."},
-      "**Time for this lesson:** about 25 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       {ex:"A bus fare rises from 2.00 to 2.50. A taxi fare rises from 20 to 21.\n\nAbsolute change: bus +0.50, taxi +1.00. The taxi rose more.\nRelative change: bus 0.50 ÷ 2.00 = +25%, taxi 1 ÷ 20 = +5%. The bus rose more.", label:"Worked example: which rose more? (invented figures)", mono:true},
       "Both answers are correct. They answer different questions.",
       {list:[
@@ -413,7 +410,7 @@ ICA.addUnit({
         "The **relative change** ((new − old) ÷ old) compares the change with the start. It lets you compare things of very different sizes: compared with its starting price, the bus fare rose five times as much as the taxi fare."
       ]},
       "A claim that gives only one of the two leaves out half the picture. A relative change alone hides how big the change is in real units. An absolute change alone hides how big it is *compared with the starting point*.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "A small shop’s weekly sales go from 400 to 500. A large shop’s weekly sales go from 20,000 to 21,000. Work out the absolute change and the relative change for each shop. Which shop grew more? Write your answers, then compare with the answers on the next card."
     ]},
     {h:"Risk is a count out of a group, over a time", body:[
@@ -440,7 +437,7 @@ ICA.addUnit({
       "The [[risk-ratio|risk ratio]] divides one risk by the other. 0.75 means the treated group’s risk was three-quarters of the untreated group’s. A risk ratio of 1 means no difference.",
       "The [[relative-risk-reduction|relative risk reduction]] is the gap compared with the untreated risk: 5 ÷ 20 = 0.25, so 25%. It is also 1 − 0.75. Headlines usually give this one: “cuts the risk by 25%”.",
       "The [[number-needed-to-treat|number needed to treat]] (NNT) turns the absolute difference around. How many people must take the medicine for one of them to avoid a stroke? If 5 in 1,000 benefit, 1,000 ÷ 5 = **200** people take it for five years for one stroke to be prevented. (5 per 1,000 is 0.005, and 1 ÷ 0.005 = 200: the same thing.) The other 199 took it without that benefit. Some of them would never have had a stroke anyway, and some had one despite the medicine.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Build a risk calculator. In a blank spreadsheet, type these headers in A1:F1: `Group`, `Untreated`, `Treated`, `Difference`, `Relative cut`, `NNT`. In row 2 type `Trial` and the risks per 1,000 from a second invented trial: 12 untreated and 9 treated.",
       "Then type these formulas: D2 `=B2-C2`, E2 `=(B2-C2)/B2`, F2 `=1000/D2`.",
       {ex:"D2:  3          (3 fewer per 1,000)\nE2:  0.25       (a 25% relative cut)\nF2:  333.33…    (about 333 people treated for one to benefit)", label:"Expected result", mono:true},
@@ -463,7 +460,7 @@ ICA.addUnit({
         "“**Halves the risk**” is a 50% relative reduction, whatever the starting risk."
       ]},
       {warn:"Watch for **mismatched framing**: benefits given as relative figures (“cuts risk by 25%”) and harms as absolute ones (“side effects in 1 in 100”). The benefit sounds big and the harm small, even if, in counts of people, the harm is larger. Put both in the same form, ideally natural frequencies, before you compare them."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "A news story says a habit raises the risk of a condition by 30%. For people like Tomás, 20 in 1,000 get the condition over ten years. Work out: a) how many in 1,000 would get it with the habit, and b) how many more per 1,000 that is. Then compare with the answers on the next card."
     ]},
     {h:"Beyond health: relative claims everywhere", body:[
@@ -519,12 +516,12 @@ ICA.addUnit({
     {id:"t3u1-l2-x7", after:5, type:"explain", q:"A medicine cuts the risk of a heart attack over five years by 25% (a relative reduction). Without it, 8 in 1,000 people in one group would have a heart attack, and 80 in 1,000 in another. Explain why the medicine matters far more to the second group.", hint:"Turn the 25% into people per 1,000 for each group.", model:"A 25% cut is a relative figure, so how many heart attacks it prevents depends on the starting risk. In the first group it prevents 25% of 8 = **2 per 1,000**, so about 500 people must take it for one to benefit. In the second it prevents 25% of 80 = **20 per 1,000**, a number needed to treat of 50. The relative effect is the same, but the absolute benefit is ten times larger for the higher-risk group.", points:["Says 25% is a relative change that depends on the starting risk", "Works out the absolute benefit for each group (2 and 20 per 1,000)", "Uses the number needed to treat (500 and 50) or a similar absolute comparison", "Concludes the absolute benefit is ten times larger for the higher-risk group"]},
    ],
    apply:{intro:"Practice turning relative claims into counts of people.", tasks:[
-     {t:"Extend your risk calculator (works on a phone, about 10 minutes)", app:{all:[
+     {t:"Extend your risk calculator", app:{all:[
        "Open the sheet from Your turn 2. In row 3 type `Lower risk`, 20, 15. In row 4 type `Higher risk`, 200, 150.",
        "Fill D2:F2 down to row 4: copy D2:F2, select D3:F4 and paste (Lesson 1 shows the phone steps).",
        "Check: row 3 gives 5, 0.25 and 200. Row 4 gives 50, 0.25 and 20."
      ]}, write:"What stays the same between the rows, and what changes?"},
-     {t:"Rewrite a headline (works on a phone, about 15 minutes, optional)", how:[
+     {t:"Rewrite a headline (optional)", how:[
        "Find a news story that reports a risk as “cuts”, “raises”, “doubles” or “% more likely”.",
        "Find the starting risk in the story, its source or the study it is based on. If you can’t find it, note that.",
        "Rewrite the claim as natural frequencies: “Out of 1,000 people like this, about X would … without it and Y with it, over Z years.”"
@@ -546,7 +543,6 @@ ICA.addUnit({
    learn:[
     {h:"Three kinds of average", body:[
       {lead:"“Average” is a family name, not a single measure. Three members do most of the work."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       {list:[
         "The [[mean-stat|mean]]: add up the values, then divide by how many there are.",
         "The [[median-stat|median]]: the middle value when the values are sorted from smallest to largest.",
@@ -556,7 +552,7 @@ ICA.addUnit({
       "With an even number of values there is no single middle value. The median is halfway between the two middle ones.",
       {ex:"Eight values (add 25 to the list): 3, 5, 5, 8, 10, 12, 20, 25\n\nThe two middle values are the 4th and 5th: 8 and 10\nMedian = (8 + 10) ÷ 2 = 9\nMean = 88 ÷ 8 = 11", label:"Worked example: an even number of values", mono:true},
       "Spreadsheets do all three for you: `=AVERAGE(A2:A9)` gives the mean, `=MEDIAN(A2:A9)` the median and `=MODE(A2:A9)` the mode.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Six friends walk to the station. Their times, in minutes, are 12, 7, 15, 7, 30 and 9. On paper, find the mean, the median and the mode. Then compare with the answers on the next card."
     ]},
     {h:"Skew pulls the mean", body:[
@@ -567,13 +563,13 @@ ICA.addUnit({
       "So most households in this group earn **less than the average** (the mean). That isn’t a contradiction. It is what skew does.",
       "A mean can also be a value that nobody has. If 10 families have 18 children between them, the mean is 1.8 children per family, though every family has a whole number. That is fine for planning school places, but it doesn’t describe any real family.",
       {key:"For questions about a typical case of something skewed (incomes, house prices, waiting times), the median is usually the fairer summary. When a claim uses the mean, ask what the median is."},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In a blank spreadsheet, type `Price` in A1. In A2:A10 type nine home prices on one street, in thousands: 150, 160, 170, 175, 180, 190, 200, 210, 1500.",
       "In C1 type `=AVERAGE(A2:A10)`, in C2 `=MEDIAN(A2:A10)` and in C3 `=MODE(A2:A10)`.",
       {ex:"C1:  326.11…   (the mean)\nC2:  180       (the median)\nC3:  #N/A      (an error: no price appears twice, so there is no mode)", label:"Expected result", mono:true},
       "Numbers on iPhone shows a red warning triangle instead of #N/A. It means the same thing.",
       "Now change 1500 to 15000. The mean jumps to about 1,826. The median stays at 180. Change it back, then delete the 1500 so only eight prices are left. The median becomes 177.5: halfway between 175 and 180, the two middle values. The mean becomes 179.375.",
-      {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab (works on a phone)"}
+      {lab:"fl-average", t:"Practice: AVERAGE in the Formula Lab"}
     ]},
     {h:"When the mean is the right choice", body:[
       "The mean isn’t the villain. It is the right average whenever you care about **totals**, because mean × count = total.",
@@ -589,8 +585,8 @@ ICA.addUnit({
       {table:[["Place (invented)","Mean","Coldest month","Warmest month"],["Coastal town","15 °C","11 °C","20 °C"],["Inland town","15 °C","1 °C","30 °C"]]},
       "Pack the same clothes for both and you’ll be wrong in one of them for most of the year. An average describes the center, never the whole story. Ask also for the **spread**: how far apart the values are. The simplest measure is the [[range-stat|range]], the highest value minus the lowest. Unit 5 teaches better measures of spread.",
       "The same goes for averages about people. “On average, the training raised scores by 4 points” could mean everyone gained about 4 points. It could also mean a few people gained 20 and most gained nothing. Both give the same mean. When a decision depends on what will happen to *you*, ask how much the results varied from person to person.",
-      {lab:"fl-minmax", t:"Practice: highest minus lowest in the Formula Lab (works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {lab:"fl-minmax", t:"Practice: highest minus lowest in the Formula Lab"},
+      {h:"Your turn 3"},
       "In a blank part of your sheet, type `Town A` in E1 and `Town B` in F1. Type six daily temperatures for each, in E2:E7 and F2:F7. Town A: 14, 15, 16, 15, 14, 16. Town B: 3, 27, 15, 5, 25, 15.",
       "In E8 type `=AVERAGE(E2:E7)` and in E9 type `=MAX(E2:E7)-MIN(E2:E7)`. Copy E8:E9 into F8:F9 (or type them again with F).",
       {ex:"E8:  15    E9:  2     (Town A: mean 15, range 2)\nF8:  15    F9:  24    (Town B: mean 15, range 24)", label:"Expected result", mono:true},
@@ -625,13 +621,13 @@ ICA.addUnit({
     {id:"t3u1-l3-x7", after:3, type:"explain", q:"A council reports that the average (mean) household income in its town is 52,000, but most households a resident knows earn well below that. Explain how both can be true, and which figure you would ask for.", prompt:"Incomes are…", model:"Incomes are skewed: most households earn modest amounts and a few earn very large ones. Those few big values drag the mean upwards, while the median, the income of the middle household, barely moves. So the mean can be above what most households earn, and most can earn “less than the average” without any contradiction. For a question about a typical household, I’d ask for the median, and ideally for both figures and the spread.", points:["Says income data are skewed (a long tail of high values)", "Explains that a few large values pull the mean up", "Says the median is the middle value and barely moves", "Recommends the median for a “typical household” question"]},
    ],
    apply:{intro:"See the difference between averages in data of your own.", tasks:[
-     {t:"Mean and median of your own numbers (works on a phone, about 15 minutes)", app:{all:[
+     {t:"Mean and median of your own numbers", app:{all:[
        "Pick something you can count for ten days or ten items. Good choices are steps each day (a phone’s health app keeps these), money spent on food or messages received. Minutes on your phone also work, but screen-time settings show only about the last week, so note the other days yourself.",
        "Type the ten values in A2:A11.",
        "Type `=AVERAGE(A2:A11)`, `=MEDIAN(A2:A11)` and `=MAX(A2:A11)-MIN(A2:A11)` in three empty cells.",
        "Check one of them by hand: sort the values and find the middle (with ten values, halfway between the 5th and 6th)."
      ]}, write:"Your mean, median and range, and which one describes a typical day best"},
-     {t:"Find an average in the news (works on a phone, about 15 minutes, optional)", how:[
+     {t:"Find an average in the news (optional)", how:[
        "Find a story that uses “average” (pay, price, rent, time, age).",
        "Find out which average it is (the original source usually says). If it is a mean, look for the median too."
      ], write:"The claim, which average it used, and the other average if you found it"}
@@ -653,13 +649,12 @@ ICA.addUnit({
    learn:[
     {h:"Averages of averages", body:[
       {lead:"Averaging two averages from groups of different sizes gives the wrong answer. Each group has to count according to its size."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "An average in which each value counts according to its group’s size is a [[weighted-mean|weighted mean]]. The group sizes are the **weights**.",
       {ex:"Clinic A: 400 patients, mean wait 10 minutes.\nClinic B: 100 patients, mean wait 30 minutes.\n\nStep 1, total minutes in each clinic:  400 × 10 = 4,000   and   100 × 30 = 3,000\nStep 2, add them:                       4,000 + 3,000 = 7,000 minutes\nStep 3, divide by all patients:         7,000 ÷ 500 = 14 minutes\n\nWrong: (10 + 30) ÷ 2 = 20 minutes.", label:"Worked example: a weighted mean (invented figures)", mono:true},
       "Spreadsheets have a function that does steps 1 and 2 at once. `SUMPRODUCT` multiplies each pair of values and adds the results. With group sizes in B2:B3 and group means in C2:C3:",
       {ex:"=SUMPRODUCT(B2:B3,C2:C3)/SUM(B2:B3)", label:"Weighted mean in a spreadsheet", mono:true},
       "It works in Excel, Google Sheets, LibreOffice Calc and Numbers. The same idea applies to rates: the rate for two towns together is all events ÷ all people, not the average of the two rates.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "In a blank spreadsheet, type `Section`, `Students` and `Mean score` in A1:C1. Row 2: `Morning`, 30, 70. Row 3: `Evening`, 10, 90.",
       "In C5 type `=SUMPRODUCT(B2:B3,C2:C3)/SUM(B2:B3)`. In C6 type `=AVERAGE(C2:C3)` to see the unweighted answer.",
       {ex:"C5:  75    (the weighted mean: (30 × 70 + 10 × 90) ÷ 40)\nC6:  80    (the plain average of 70 and 90: wrong here)", label:"Expected result", mono:true},
@@ -669,7 +664,7 @@ ICA.addUnit({
       "Sometimes a comparison points one way in every group, and the opposite way when the groups are combined. This is [[simpsons-paradox|Simpson’s paradox]]. A real example comes from a 1986 study in the *British Medical Journal* (Charig and colleagues). It compared two treatments for kidney stones.",
       {table:[["Stones","Open surgery","Keyhole surgery"],["Small","81 of 87 (93%)","234 of 270 (87%)"],["Large","192 of 263 (73%)","55 of 80 (69%)"]]},
       "“81 of 87” means 81 of the 87 patients were treated successfully. Open surgery had the higher success rate for small stones **and** for large stones.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Rebuild the overall success rate for each treatment from the counts. Add the successes, add the patients, then divide. Write both percentages, then compare with the answers on the next card."
     ]},
     {h:"How the paradox happens", body:[
@@ -683,7 +678,7 @@ ICA.addUnit({
       "An average can move because **who is in the group** changed, even if nothing happened to anyone in it. This is called a [[composition-effect|composition effect]].",
       {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000.\nMean pay: (6 × 25,000 + 4 × 50,000) ÷ 10 = 350,000 ÷ 10 = 35,000\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (3 × 25,000 + 4 × 50,000) ÷ 7 = 275,000 ÷ 7 ≈ 39,286\n\nThe mean rose about 12%, but nobody got a raise.", label:"Worked example: a rise with no raises (invented figures)", mono:true},
       "Composition effects appear in school results (which students took the exam?), hospital results (which patients were admitted?) and average pay in a recession (who lost their jobs?). When an average changes, ask: **did the values change, or did the group change?**",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "A team has 10 people. Five earn 20 an hour and five earn 40 an hour. a) What is the mean hourly pay? b) Three of the people who earn 20 an hour leave. What is the new mean? Write both, then compare with the answers on the next card."
     ]},
     {h:"Questions to ask about any average", body:[
@@ -722,13 +717,13 @@ ICA.addUnit({
     ]},
    ],
    apply:{intro:"Combine groups correctly with your own numbers.", tasks:[
-     {t:"A weighted mean you can change (works on a phone, about 10 minutes)", app:{all:[
+     {t:"A weighted mean you can change", app:{all:[
        "In a new sheet, type `Clinic`, `Patients` and `Mean wait` in A1:C1. Row 2: `A`, 400, 10. Row 3: `B`, 100, 30.",
        "In C5 type `=SUMPRODUCT(B2:B3,C2:C3)/SUM(B2:B3)`. Check: 14.",
        "Add a third clinic in row 4: `C`, 500, 20. Change the formula to use rows 2 to 4: `=SUMPRODUCT(B2:B4,C2:C4)/SUM(B2:B4)`. Check: 17.",
        "Work out the plain average of the three means (10, 30, 20) in your head: 20. Why is the weighted mean lower?"
      ]}, write:"Your two weighted means and the reason the weighted mean is lower than 20"},
-     {t:"Spot a changing group (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Spot a changing group (optional)", how:[
        "Think of an average you have seen change: a team’s average age, a school’s average score, a shop’s average sale.",
        "Write down one way the group itself might have changed: who joined, who left, who was counted."
      ], write:"The average, and how the group may have changed"}
@@ -750,11 +745,10 @@ ICA.addUnit({
    learn:[
     {h:"“Of whom?”: conditional probability", body:[
       {lead:"Many mistakes with chances come from swapping two questions that sound alike."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Most professional basketball players are tall. But most tall people are not professional basketball players. “The chance someone is tall, **given** they play professionally” is high. “The chance someone plays professionally, **given** they are tall” is tiny. The words are the same; the group you start from is different.",
       "A chance that applies only inside a group is a [[conditional-probability|conditional probability]]. Its denominator is that group, not everyone. Words that signal one: *given*, *among*, *of those who*, *if*.",
       {key:"Before you trust a chance or a percentage, ask “out of whom?” The chance of A among Bs and the chance of B among As can be very different."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In a class of 30 students, 12 play a sport. 9 of those 12 also play music. Of the 18 who don’t play a sport, 6 play music. Work out: a) of the students who play a sport, what share play music? b) of the students who play music, what share play a sport? Write both as percentages, then compare with the answers on the next card."
     ]},
     {h:"The four outcomes of a test", body:[
@@ -776,13 +770,13 @@ ICA.addUnit({
       {ol:["Start with a round number of people: **10,000**.","Apply the base rate: 1% have the condition (**100**); **9,900** don’t.","Apply the sensitivity to the 100: 90% test positive (**90**); **10** are missed.","Apply the false positive rate to the 9,900: 5% test positive (**495**); **9,405** are cleared.","Count all positives: 90 + 495 = **585**. Of those, 90 have the condition: 90 ÷ 585 ≈ **15.4%**."]},
       "So a positive result from this test, used on people with no special reason to suspect the condition, is right only about 1 time in 6 or 7 (90 of 585). The test isn’t bad: it catches 90% of cases. There are simply far more healthy people for false alarms to happen to.",
       "A **negative** result is very reassuring here. 9,405 of the 9,415 negatives (99.9%) really don’t have the condition.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Use the same test (sensitivity 90%, false positive rate 5%) in a group where the base rate is **2%**. Start with 10,000 people and follow the five steps above. How many test positive, and what share of them have the condition? Write your counts, then compare with the answers on the next card."
     ]},
     {h:"A spreadsheet that counts people", body:[
       {ex:"Have it:          2% of 10,000 = 200\nTrue positives:   90% of 200 = 180\nDon’t have it:    10,000 − 200 = 9,800\nFalse positives:  5% of 9,800 = 490\nAll positives:    180 + 490 = 670\nShare that is real: 180 ÷ 670 ≈ 0.269, so about 26.9%", label:"Answer to Your turn 2", mono:true},
       "Doubling the base rate from 1% to 2% took the share of real positives from about 15% to about 27%. The test didn’t change.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       "Build the same counting in a spreadsheet, so you can change the numbers. In a blank sheet, type the labels and starting values:",
       {table:[["Column A","Column B"],["A1 `People`","B1 `10000`"],["A2 `Base rate`","B2 `1%`"],["A3 `Sensitivity`","B3 `90%`"],["A4 `False positive rate`","B4 `5%`"]]},
       "Then type five labels in A6:A10 and five formulas in B6:B10:",
@@ -815,13 +809,13 @@ ICA.addUnit({
     {id:"t3u1-l4-x7", after:3, type:"explain", q:"A screening test catches 90% of people with a condition and gives a false alarm to 5% of people without it. The condition affects 1 in 200 people with no symptoms. Explain to a friend why a positive result for such a person is still probably a false alarm.", hint:"Imagine 20,000 people and count both kinds of positive result.", model:"Picture 20,000 people. Only 1 in 200, so **100**, have the condition, and the test catches 90 of them. But 19,900 don’t have it, and 5% of them, **995** people, get a false alarm. That makes 1,085 positives, of whom only 90 really have it: about **8%**. The test is good, but healthy people far outnumber sick ones, so false alarms swamp the true cases. That’s why a positive screen is followed by a more accurate test.", points:["Starts from a round number of people and applies the base rate", "Counts the true positives (90) and the false positives (995)", "Works out that only about 8% of positives have the condition", "Explains that the low base rate is why false alarms dominate"]},
    ],
    apply:{intro:"Use your calculator sheet from Your turn 3.", tasks:[
-     {t:"Explore the base rate (works on a phone, about 10 minutes)", app:{all:[
+     {t:"Explore the base rate", app:{all:[
        "Open the sheet from Your turn 3.",
        "Change B2 (the base rate) to `0.1%`, then `10%`, then `50%`. Each time, write down B10 as a percentage.",
        "Check: about 1.8% at 0.1%, about 66.7% at 10%, and about 94.7% at 50%.",
        "Set B2 back to `1%`. Then change B4 (the false positive rate) to `1%`. B10 becomes about 47.6%. A test with fewer false alarms helps a lot when the condition is rare."
      ]}, write:"Your four results, and one sentence on what the base rate does"},
-     {t:"Explain it to someone (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Explain it to someone (optional)", how:[
        "Pick the lesson’s example or Your turn 2.",
        "Explain to a friend or family member, with a crowd of 10,000 people, why a positive result can be wrong more often than right.",
        "Notice which part they found surprising."
@@ -844,10 +838,9 @@ ICA.addUnit({
    learn:[
     {h:"Same test, different groups", body:[
       {lead:"In Lesson 7, the share of real positives rose from about 15% to about 27% when the base rate went from 1% to 2%. This lesson follows that idea further."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Take the same test (sensitivity 90%, false positive rate 5%) and use it in different groups of 100,000 people.",
       {ex:"Base rate 0.1%: 100 have it, 99,900 don’t\n  True positives:  90% of 100 = 90\n  False positives: 5% of 99,900 = 4,995\n  Share real:      90 ÷ (90 + 4,995) ≈ 1.8%\n\nBase rate 1%: 1,000 have it, 99,000 don’t\n  True positives:  90% of 1,000 = 900\n  False positives: 5% of 99,000 = 4,950\n  Share real:      900 ÷ (900 + 4,950) ≈ 15.4%", label:"Worked example: two base rates, same test", mono:true},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Now do the third group yourself: 100,000 people with a base rate of **20%**. Work out the true positives, the false positives and the share of positives that are real. Then compare with the answers on the next card."
     ]},
     {h:"What a negative result means", body:[
@@ -862,7 +855,7 @@ ICA.addUnit({
       "The base rate also changes what a **negative** means. Take 10,000 people from the 20% group. 2,000 have the condition, and the test misses 10% of them: 200 people. 8,000 don’t have it, and 95% of them test negative: 7,600 people. So there are 7,800 negatives, and 200 of them are missed cases: about 1 in 39.",
       "In 10,000 people from the 1% group, only 10 of the 9,415 negatives are missed cases: about 1 in 940. For someone at high risk, a negative from a test that misses 10% of cases may need a repeat or a different test.",
       {warn:"Ignoring the base rate (“the test is 95% accurate, so a positive means a 95% chance”) is called [[base-rate-neglect|base-rate neglect]]. It is one of the most common reasoning errors, and it isn’t a matter of intelligence: percentages hide the crowd of false alarms."},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Open your sheet from Lesson 7, Your turn 3. (If you don’t have it, build it again from that lesson: it takes about 10 minutes. In the practice sheet, tap **+ Row** once to get row 13.) Add three rows for negative results:",
       {table:[["Label in column A","Formula in column B"],["A11 `Missed`","B11 `=B6-B7`"],["A12 `True negatives`","B12 `=B8-B9`"],["A13 `Share of negatives that are wrong`","B13 `=B11/(B11+B12)`"]]},
       {ex:"Base rate 1%:   B11 10    B12 9405   B13 0.00106…  (about 1 in 940)\nBase rate 20%:  B11 200   B12 7600   B13 0.0256…   (about 1 in 39)", label:"Expected result (with 10,000 people in B1)", mono:true},
@@ -875,7 +868,7 @@ ICA.addUnit({
         "**Spam filters.** If 30 in 100 emails are spam (3,000 of 10,000), a filter that catches 98% (**2,940**) and wrongly flags 1% of real emails (**70** of 7,000) is right about 98% of the time when it flags something: 2,940 of 3,010. When the thing is common, flags are usually right.",
         "**AI-writing or copying detectors.** If a detector wrongly flags 1% of honest essays, a teacher who runs 1,000 honest essays through it can expect about **10** false accusations. A flag is a reason to look closer and talk to the writer, never proof on its own."
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "A bank checks 40,000 payments. 1 in 400 are fraud. Its system catches 90% of the fraud and wrongly flags 1% of genuine payments. How many alerts are there, and what share of them are fraud? Work it out on paper, then compare with the answers on the next card."
     ]},
     {h:"The prosecutor’s fallacy", body:[
@@ -913,12 +906,12 @@ ICA.addUnit({
     ]},
    ],
    apply:{intro:"Use the counting method on situations from your own life.", tasks:[
-     {t:"Test the spam example (works on a phone, about 10 minutes)", app:{all:[
+     {t:"Test the spam example", app:{all:[
        "Open your calculator sheet. Set B1 to `10000`, B2 (the base rate) to `30%`, B3 (sensitivity) to `98%` and B4 (false positive rate) to `1%`.",
        "Check: B7 shows 2940, B9 shows 70 and B10 about 0.977 (about 98%). This is the spam filter from the lesson.",
        "Now set B2 to `1%`, as if almost none of your email were spam. B10 drops to about 0.497 (about 50%)."
      ]}, write:"B10 at 30% and at 1%, and what this means for a spam folder"},
-     {t:"Find a “1 in a million” claim (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Find a “1 in a million” claim (optional)", how:[
        "Find a claim that something is very rare: “1 in a million”, “one in ten thousand”.",
        "Ask: out of how many people or events? Multiply to see how many times it would happen in a whole country or in a year."
      ], write:"The claim and how often it would really happen"}
@@ -939,14 +932,14 @@ ICA.addUnit({
    learn:[
     {h:"Thousand, million, billion, trillion", body:[
       {lead:"Thousand, million, billion and trillion are each a thousand times the one before."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and an Apply task. Everything **works on a phone**. One optional step in the Apply task is easier on a computer, and it has a **Phone only?** line.",
+      "One optional step in the Apply task is easier on a computer, and it has a **Phone only?** line.",
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="18" text-anchor="middle">Counting seconds</text><rect class="d-sage" x="40" y="30" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="51" text-anchor="middle">1 thousand seconds</text><text class="s" x="170" y="69" text-anchor="middle">about 17 minutes</text><rect class="d-lup" x="40" y="110" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="131" text-anchor="middle">1 million seconds</text><text class="s" x="170" y="149" text-anchor="middle">about 11.6 days</text><rect class="d-gold" x="40" y="190" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="211" text-anchor="middle">1 billion seconds</text><text class="s" x="170" y="229" text-anchor="middle">about 31.7 years</text><rect class="d-rose" x="40" y="270" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="291" text-anchor="middle">1 trillion seconds</text><text class="s" x="170" y="309" text-anchor="middle">about 31,700 years</text><text class="s" x="178" y="99">× 1,000</text><text class="s" x="178" y="179">× 1,000</text><text class="s" x="178" y="259">× 1,000</text><path class="d-ink" d="M170 80 L170 108 M170 160 L170 188 M170 240 L170 268" stroke-width="2" fill="none"/></svg>', alt:"Four stacked boxes, each a thousand times the one above. 1 thousand seconds is about 17 minutes. 1 million seconds is about 11.6 days. 1 billion seconds is about 31.7 years. 1 trillion seconds is about 31,700 years.", cap:"Each step is a thousand times bigger (years of 365.25 days)."},
       "Big numbers have many zeros, so people count the zeros instead. **10³** (say “ten to the power of three”) means 10 × 10 × 10 = 1,000: a 1 followed by 3 zeros. **10⁹** means a 1 followed by 9 zeros: a billion.",
       {table:[["Name · power of ten · spreadsheet","Written out"],["Thousand · 10³ · `1E+03`","1,000"],["Million · 10⁶ · `1E+06`","1,000,000"],["Billion · 10⁹ · `1E+09`","1,000,000,000"],["Trillion · 10¹² · `1E+12`","1,000,000,000,000"]]},
       "Each step of 10 is one [[order-of-magnitude|order of magnitude]]. A million and a billion are three orders of magnitude apart. Getting the order of magnitude right matters more than any decimal place.",
       "Scientists write big numbers in [[scientific-notation|scientific notation]]: a number times a power of ten. 3,200,000,000 is 3.2 × 10⁹, “3.2 billion”. A spreadsheet writes the same number as `3.2E+09`: the **E+09** means “× 10⁹”. You see this when a cell is formatted as scientific, or when a number is too long for its cell.",
       {warn:"Words for big numbers differ between languages. In English a **billion** means a thousand million (10⁹). But Spanish *billón*, German *Billion* and French *billion* mean a **million million** (10¹²). Their word for 10⁹ is *mil millones* (Spanish) or *Milliarde* / *milliard* (German, French). Translate one wrongly and a figure becomes a thousand times too big."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Write each number in words and with all its zeros. Then compare with the answers on the next card.",
       {ex:"a) 4.5E+06\nb) 7E+09\nc) 2.5 × 10¹²\nd) Write 60 million in the spreadsheet’s E form.", label:"Your turn 1", mono:true}
     ]},
@@ -959,7 +952,7 @@ ICA.addUnit({
       {ex:"A country of 25 million people spends 500 million a year on a program.\nTotal government spending is 100 billion.\n\nPer person:   500,000,000 ÷ 25,000,000 = 20 a year\nPer day:      20 ÷ 365 ≈ 0.05 per person\nShare:        500,000,000 ÷ 100,000,000,000 = 0.005, so 0.5%\n\n“Half a billion” sounds huge. “20 each a year, half a percent of the budget” lets readers judge it.", label:"Worked example: a big number made human-sized (invented figures)", mono:true},
       "One real anchor helps: the United Nations marked the world’s population passing **8 billion** on 15 November 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
       {tip:"Do a quick check on any big figure: does it mean something impossible per person? A claim that “each resident drinks 2,000 liters of water a day” fails at once."},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In a blank spreadsheet, type `Program cost` in A1 and 750000000 in B1. Type `Population` in A2 and 30000000 in B2. Type `Total budget` in A3 and 150000000000 in B3. Count the zeros carefully: 7, 7 and 10.",
       "Then type three formulas: B5 `=B1/B2`, B6 `=B1/B2/365` and B7 `=B1/B3`.",
       {ex:"B5:  25         (per person per year)\nB6:  0.0684…   (per person per day)\nB7:  0.005      (a share of the budget: 0.5%)", label:"Expected result", mono:true},
@@ -974,7 +967,7 @@ ICA.addUnit({
       {ex:"Amount in B2, from the year whose index is in C2.\nIndex for the target year in C3.\n\n=B2*C3/C2", label:"Convert money between years in a spreadsheet", mono:true},
       "This is why “record” figures often aren’t records in real terms: the highest-earning movie, the biggest budget, the most expensive house. With prices rising, nominal records are broken almost automatically.",
       {tip:"Official indexes describe an average basket. Your own costs may rise faster or slower, depending on what you buy and where you live."},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "In your sheet, type 2.50 in B10 (a bus fare in an old year), 92 in C10 (that year’s price index) and 115 in C11 (this year’s index). In B11 type `=B10*C11/C10`.",
       "Then work out a real change with the shortcut. A wage went from 15 to 18 an hour while prices rose 10%. In B13 type `=(18/15)/1.10-1`.",
       {ex:"B11:  3.125      (the old fare in today’s money)\nB13:  0.0909…    (a real rise of about 9.1%)", label:"Expected result", mono:true},
@@ -1005,12 +998,12 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Put real numbers from your own country in context.", tasks:[
-     {t:"Make a big number human-sized (works on a phone, about 15 minutes)", how:[
+     {t:"Make a big number human-sized", how:[
        "Find a big number in the news: a budget, a fine, a company’s profit, a number of people.",
        "Find your country’s population on your national statistics office’s website (search for its name and “population”).",
        "Divide to get a per-person figure, and per year if the number covers several years. If you can, also find it as a share of a total (the whole budget, the whole market)."
      ], write:"The number, your per-person figure, and whether it changed how big it felt"},
-     {t:"Adjust a price for inflation (works on a phone, about 20 minutes, optional)", app:{all:[
+     {t:"Adjust a price for inflation (optional)", app:{all:[
        "Search for your country’s official consumer price index (CPI) from its national statistics office or central bank. You need the **index values** for two years from the **same table**, not the yearly inflation rate.",
        "Pick something you remember the price of from some years ago (a bus fare, a coffee, a rent). Put the old price in B2, the old year’s index in C2 and this year’s index in C3.",
        "In B3 type `=B2*C3/C2`. That is the old price in today’s money. Compare it with today’s price: did it rise faster or slower than prices in general?",
@@ -1033,13 +1026,12 @@ ICA.addUnit({
    learn:[
     {h:"Estimates come with a range", body:[
       {lead:"Many numbers in the news are **estimates**. They come from a sample (a smaller group that was asked or counted), not from everyone."},
-      "**Time for this lesson:** about 25 minutes of reading and about 60 minutes of practice. The practice is three **Your turn** tasks, the Try questions, the check questions and a short Apply task. Everything **works on a phone**.",
       "Unemployment, jobs, inflation, crime surveys and opinion polls are usually estimates. A different sample would give a slightly different number, so a good estimate comes with a range. Polls call it the [[margin-of-error|margin of error]].",
       {ex:"A poll finds 43% support, with a margin of error of ±3 points (“plus or minus 3”).\n\nLow end:   43 − 3 = 40%\nHigh end:  43 + 3 = 46%\nThe true support is probably somewhere from 40% to 46%.", label:"Worked example: from an estimate to a range", mono:true},
       "Official statistics often give a [[confidence-interval|confidence interval]] instead. A **90% confidence interval** comes from a method that catches the true value in about 9 out of 10 uses. It doesn’t promise anything about one particular month.",
       "The US monthly jobs report is a well-documented example. It comes from a survey of more than 100,000 businesses and government agencies. In its technical notes, the US Bureau of Labor Statistics (BLS) has put the 90% confidence interval for the monthly change in jobs at more than 100,000 jobs either way. The exact figure is updated each year; this lesson uses a round **±120,000**.",
       {ex:"Jobs rise by 50,000 in a month, with an interval of ±120,000.\n\nLow end:   50,000 − 120,000 = −70,000\nHigh end:  50,000 + 120,000 = 170,000\n\nThe range includes values below zero, so we can’t say with confidence that jobs rose at all.", label:"Worked example: a small rise in jobs", mono:true},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Work out each range, then compare with the answers on the next card.",
       {ex:"a) A poll gives 52% for a plan, with a margin of error of ±3 points. Can you be sure that more than half support it?\nb) Jobs rise by 150,000, with an interval of ±120,000. Can you be confident that jobs rose?", label:"Your turn 1", mono:true}
     ]},
@@ -1056,7 +1048,7 @@ ICA.addUnit({
       {table:[["Year (invented)","Bike thefts"],["2019","400"],["2020","380"],["2021","450"],["2022","500"],["2023","400"]]},
       "A council says “bike thefts down 20%”. From 2022 to 2023 that is true: (400 − 500) ÷ 500 = −0.2. But 2022 was the highest year. Compared with 2019, thefts are exactly the same. Compared with 2020, they are up about 5%.",
       "Other “compared with what?” questions: compared with a similar place? With a group that didn’t get the treatment? With the size of the population, now and then?",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In a blank spreadsheet, type `Year` and `Thefts` in A1:B1 and the five rows from the table in A2:B6.",
       "In D2 type `=(B6-B2)/B2` (from 2019), in D3 `=(B6-B3)/B3` (from 2020), and in D4 `=(B6-B5)/B5` (from 2022).",
       {ex:"D2:  0           (no change since 2019)\nD3:  0.0526…    (up about 5% since 2020)\nD4:  -0.2        (down 20% since 2022)", label:"Expected result", mono:true},
@@ -1073,7 +1065,7 @@ ICA.addUnit({
         "**Reviews and testimonials.** People who quit a course or a diet rarely write about it."
       ]},
       "Survivorship bias is one kind of [[selection-bias|selection bias]]: the data were filtered by the very outcome you are studying.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "On one street, 12 restaurants are open today, and 10 of them have been open for more than ten years. A guide says: “83% of restaurants here last over ten years.” Town records show that 30 restaurants opened on the street between ten and twenty years ago. 20 of them have closed; the other 10 are the long-running ones still open today. What share of those 30 restaurants are still open? Write your answer, then compare with the answer on the next card."
     ]},
     {h:"A checklist for any number", body:[
@@ -1113,12 +1105,12 @@ ICA.addUnit({
     {id:"t3u1-l5-x7", after:4, type:"explain", q:"A gym advertises: “Members who have been with us for three years have lost an average of 8 kg.” Explain what is wrong with judging the gym from this figure.", model:"This is survivorship bias. Only people who stayed for three years are counted, and they’re likely to be the ones it worked for. Members who joined, didn’t lose weight and quit are missing, so the data were filtered by the very outcome being measured. The survivors look better than a typical new member would do. A fair figure would follow everyone who joined over the same period, including those who left.", points:["Names survivorship bias (or selection bias)", "Says who is missing: members who quit", "Explains why the missing people would probably change the result", "Suggests a fairer comparison, such as following everyone who joined"]},
    ],
    apply:{intro:"Use the checklist on numbers you meet this week.", tasks:[
-     {t:"Run the checklist on one news number (works on a phone, about 20 minutes)", how:[
+     {t:"Run the checklist on one news number", how:[
        "Find one news story with a number in its headline.",
        "Go through the eight questions in the checklist. For each one, write a short answer, or “not given” if the story doesn’t say.",
        "If you can, find the original source (a statistics office, a study, a company report) and see whether it answers any of the missing ones."
      ], write:"The headline, your eight short answers, and what the source added"},
-     {t:"Hunt for a missing group (works on a phone, about 10 minutes, optional)", how:[
+     {t:"Hunt for a missing group (optional)", how:[
        "Find a claim based on success stories: a testimonial, a “habits of successful people” article, a review page.",
        "Ask: who might be missing from this evidence? What would the claim look like if they were included?"
      ], write:"The claim and who might be missing"}

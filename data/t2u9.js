@@ -59,7 +59,6 @@ ICA.addUnit({
      h:"Why programs need files",
      body:[
       {lead:"Everything a program keeps in variables disappears when it finishes. Files are how a program remembers."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "In Unit 8 your programs kept values in memory: strings, lists, dictionaries. That memory is wiped the moment the program ends. To keep a shopping list, a log of what happened or the result of a long calculation, a program has to **save it to a file**. To use data that someone else made, it has to **read a file**.",
       "This unit works with **text files**: files that hold readable characters, such as `.txt`, `.csv`, `.json`, `.py` and `.html` files. You can open them in Notepad, TextEdit or any code editor and read them. A photo, a song or a Word document is a **binary file** instead: its bytes only make sense to the right app. Python can handle those too, but they need other tools.",
       {h:"Files in the Python Lab"},
@@ -95,7 +94,7 @@ ICA.addUnit({
         "`print(\"Saved\")` is not indented, so it runs after the `with` block, when the file is already closed."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In the Scratchpad, press **Clear** and type `write_list.py`. The Lab adds the spaces at the start of lines for you, so **don’t type them yourself**:",
       {
        ol:[
@@ -124,7 +123,7 @@ ICA.addUnit({
         "`print(text)` shows the three lines. The last `\\n` in the file and the line break that `print()` adds make one empty line at the end."
        ]
       },
-      {h:"Your turn 2 · works on a phone · about 7 minutes"},
+      {h:"Your turn 2"},
       "Add the reading part to your program from Your turn 1, so it matches `read_list.py`. Delete the `print(\"Saved\")` line first. Between the two blocks, press [[kbd:Enter]] once more for an empty line; it makes the program easier to read. Press **▶ Run**. Expected:",
       {code:"rice\nlentils\ncafé au lait", lang:"txt", label:"Output"},
       "Now delete the three `\\n` (the backslash and the n) and run again. This time the output is one line: `ricelentilscafé au lait`. Put the `\\n` back before you go on."
@@ -140,7 +139,7 @@ ICA.addUnit({
        label:"notes.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type `notes.py` and press **▶ Run**. Write down what you see before you go to the next card. The [[kbd:Enter]] and [[kbd:Backspace]] steps are the same as in Your turn 1: after the last indented line of each block, press [[kbd:Enter]], then [[kbd:Backspace]] once."
      ]
     },
@@ -254,10 +253,10 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Keep a real list in a file. The first task works on a phone; the second needs a computer with Python installed (Unit 8, Lesson 1).",
+    intro:"Keep a real list in a file. The second task needs a computer with Python installed (Unit 8, Lesson 1).",
     tasks:[
      {
-      t:"A list of your own (works on a phone, about 10 minutes)",
+      t:"A list of your own",
       how:[
        "In the Scratchpad, write a program that saves at least four lines of your own list (shopping, books to read, things to fix) to `mylist.txt` with `\"w\"` and `encoding=\"utf-8\"`. Include one word with an accent or an emoji.",
        "In the same program, read the file back with `f.read()` and print it.",
@@ -267,7 +266,7 @@ ICA.addUnit({
       write:"What did the file hold after the second \"w\" block?"
      },
      {
-      t:"Find your file on a computer (needs a computer, about 5 minutes)",
+      t:"Find your file on a computer (needs a computer)",
       how:[
        "Save the program as `mylist.py` in a folder of its own, for example a folder `filework` in Documents.",
        "Run it with your editor’s **Run** button (IDLE: **Run → Run Module**, or [[kbd:F5]]).",
@@ -314,7 +313,7 @@ ICA.addUnit({
      h:"Paths: the address of a file",
      body:[
       {lead:"Before Python can open a file, it needs to know where the file is."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply tasks at the end (about 15 minutes). Everything **works on a phone**; the second Apply task needs a computer or the Termux app (Unit 6).",
+      "The second Apply task needs a computer or the Termux app (Unit 6).",
       "A **[[file-path-py|path]]** is a file’s address: the chain of folders that leads to it, then the file’s name. You met paths in the shell in Unit 6. Here is a folder tree on Ana’s Mac:",
       {
        fig:"<svg viewBox=\"0 0 340 344\"><rect class=\"d-panel\" x=\"10\" y=\"10\" width=\"110\" height=\"26\" rx=\"5\" stroke-width=\"1.5\"/><text x=\"65\" y=\"28\" text-anchor=\"middle\">Users</text><path class=\"d-ink\" d=\"M22,36 L22,62 L34,62\" stroke-width=\"1.5\" fill=\"none\"/><rect class=\"d-panel\" x=\"34\" y=\"49\" width=\"90\" height=\"26\" rx=\"5\" stroke-width=\"1.5\"/><text x=\"79\" y=\"67\" text-anchor=\"middle\">ana</text><text class=\"s\" x=\"134\" y=\"66\">her home folder</text><path class=\"d-ink\" d=\"M46,75 L46,101 L58,101\" stroke-width=\"1.5\" fill=\"none\"/><rect class=\"d-gold\" x=\"58\" y=\"88\" width=\"90\" height=\"26\" rx=\"5\" stroke-width=\"2\"/><text x=\"103\" y=\"106\" text-anchor=\"middle\">club</text><text class=\"s\" x=\"158\" y=\"99\">working directory:</text><text class=\"s\" x=\"158\" y=\"114\">the program runs here</text><path class=\"d-ink\" d=\"M70,114 L70,140 L82,140\" stroke-width=\"1.5\" fill=\"none\"/><rect class=\"d-soft\" x=\"82\" y=\"127\" width=\"100\" height=\"26\" rx=\"5\" stroke-width=\"1.5\"/><text x=\"132\" y=\"145\" text-anchor=\"middle\">tidy.py</text><path class=\"d-ink\" d=\"M70,140 L70,179 L82,179\" stroke-width=\"1.5\" fill=\"none\"/><rect class=\"d-panel\" x=\"82\" y=\"166\" width=\"100\" height=\"26\" rx=\"5\" stroke-width=\"1.5\"/><text x=\"132\" y=\"184\" text-anchor=\"middle\">notes</text><path class=\"d-ink\" d=\"M94,192 L94,218 L106,218\" stroke-width=\"1.5\" fill=\"none\"/><rect class=\"d-sage\" x=\"106\" y=\"205\" width=\"130\" height=\"26\" rx=\"5\" stroke-width=\"2\"/><text x=\"171\" y=\"223\" text-anchor=\"middle\">shopping.txt</text><text x=\"10\" y=\"262\">Absolute: from the very top</text><text class=\"s\" x=\"10\" y=\"280\">/Users/ana/club/notes/shopping.txt</text><text class=\"s\" x=\"10\" y=\"296\">C:\\Users\\ana\\club\\notes\\shopping.txt</text><text x=\"10\" y=\"320\">Relative: from the working directory</text><text class=\"s\" x=\"10\" y=\"338\">notes/shopping.txt</text></svg>",
@@ -348,7 +347,7 @@ ICA.addUnit({
         "`Path.cwd()` asks for the working directory, and `print()` shows it."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "Type `where.py` in the Scratchpad and press **▶ Run**. Expected in the Lab: `/home/pyodide/lab`. That is the Lab’s pretend folder inside your browser, the one that is emptied before every run. (“Pyodide” is the name of the tool that runs Python in a browser.)",
       "On a computer the answer depends on **how** you start the program:",
       {
@@ -378,7 +377,7 @@ ICA.addUnit({
         "`.name` is the last part. `.stem` is the name without its [[file-extension|extension]]. `.suffix` is the extension, with its dot. `.parent` is the folder that holds it."
        ]
       },
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type `paths.py` and run it. Check the five lines against the caption. Then change the second line to `file = Path(\"club\") / \"2026\" / \"minutes.txt\"` (and delete the `folder = …` line). Before you run it, write down what you expect for each of the five lines. Run it and compare.",
       {h:"Seeing the full path"},
       "`.resolve()` turns a relative path into the absolute path it points to. It is the quickest way to see exactly where Python will look:",
@@ -397,7 +396,7 @@ ICA.addUnit({
      body:[
       "Windows paths use backslashes, and inside a normal Python string a backslash starts an **[[escape-sequence|escape sequence]]**: `\\n` means a new line and `\\t` means a tab. So a Windows path typed as an ordinary string can turn into something else.",
       {code:"print(\"C:\\new\\table.txt\")\nprint(r\"C:\\new\\table.txt\")\nprint(\"C:/new/table.txt\")", lang:"py", label:"Same path, three ways", pylab:"pl-hello"},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Type the three lines and run them. Expected:",
       {code:"C:\new\table.txt\nC:\\new\\table.txt\nC:/new/table.txt", lang:"txt", label:"Output"},
       "The first line came out as `C:`, then a line break, then `ew`, a tab and `able.txt`: the `\\n` and `\\t` were read as escapes. The second and third lines show the path as written.",
@@ -498,10 +497,10 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Find out where your programs are standing. The first task works on a phone; the second needs a computer.",
+    intro:"Find out where your programs are standing. The second task needs a computer.",
     tasks:[
      {
-      t:"Paths in the Lab (works on a phone, about 8 minutes)",
+      t:"Paths in the Lab",
       how:[
        "In the Scratchpad, make a Path for `photos/2026/beach.JPG` with `/`.",
        "Print its `.name`, `.stem`, `.suffix`, `.suffix.lower()` and `.parent`, and its `.resolve()`.",
@@ -510,7 +509,7 @@ ICA.addUnit({
       write:"What did .suffix.lower() and .resolve() print?"
      },
      {
-      t:"Same program, two working directories (needs a computer, about 10 minutes)",
+      t:"Same program, two working directories (needs a computer)",
       how:{
        win:[
         "In Documents, make a folder `filework` and save `where.py` from this lesson in it.",
@@ -564,7 +563,6 @@ ICA.addUnit({
      h:"Adding to the end: mode \"a\"",
      body:[
       {lead:"Mode `\"w\"` starts a file from scratch. Often you want the opposite: keep what is there and add more."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "Mode `\"a\"` means **append**: add to the end. A log is the classic example: each run adds one line and keeps every earlier one. This program opens the file three times, once per day, as three separate runs of a daily program would:",
       {
        code:"for day in [\"Mon\", \"Tue\", \"Wed\"]:\n    with open(\"log.txt\", \"a\", encoding=\"utf-8\") as f:\n        f.write(day + \": watered the plants\\n\")\n\nwith open(\"log.txt\", encoding=\"utf-8\") as f:\n    print(f.read())",
@@ -580,7 +578,7 @@ ICA.addUnit({
         "After the loop, the program reads the whole file and prints it."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 7 minutes"},
+      {h:"Your turn 1"},
       "Type `log.py` in the Scratchpad. This one has a block inside a block, so the Lab’s spaces go up to 8:",
       {
        ol:[
@@ -590,7 +588,7 @@ ICA.addUnit({
        ]
       },
       "Run it. Expected: `Mon: watered the plants`, `Tue: watered the plants` and `Wed: watered the plants`, then an empty line. Now change `\"a\"` to `\"w\"` and run again: only the `Wed` line is left, because each `\"w\"` emptied the file.",
-      {lab:"pl-file", t:"Challenge 19, Add to a to-do file: add three tasks with \"a\", then count the lines (works on a phone)"}
+      {lab:"pl-file", t:"Challenge 19, Add to a to-do file: add three tasks with \"a\", then count the lines"}
      ]
     },
     {
@@ -619,7 +617,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `rice appears 0 times`."
       },
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type `count.py`. The `if` inside the `for` inside the `with` takes the Lab’s spaces up to 12. After `count += 1`, press [[kbd:Enter]] and then [[kbd:Backspace]] 3 times, so `print` starts at the left edge. (If it stays indented, it only runs inside the `if`, and the program prints nothing at all.) Run it. You get `rice appears 0 times`, because `\"rice\\n\"` is not equal to `\"rice\"`. Fix it: change `if line == \"rice\":` to `if line.strip() == \"rice\":`. Expected: `rice appears 2 times`."
      ]
     },
@@ -667,7 +665,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `No to-do list yet.`"
       },
-      {h:"Your turn 3 · works on a phone · about 7 minutes"},
+      {h:"Your turn 3"},
       "Type `catch_it.py` and run it. Expected: `No to-do list yet.` Then add three lines **at the very top** that write a `todo.txt` with one task, using `\"w\"` (as in Lesson 1). Run again: now the task is printed instead.",
       {h:"Writing into a folder that doesn’t exist yet"},
       "Writing creates a missing file, but **not** a missing folder. `open(\"notes/todo.txt\", \"w\")` stops with `FileNotFoundError` if there is no `notes` folder. Make the folder first:",
@@ -809,7 +807,7 @@ ICA.addUnit({
     intro:"Keep a log that grows. Works on a phone in the Python Lab, or on a computer.",
     tasks:[
      {
-      t:"A reading log (works on a phone, about 15 minutes)",
+      t:"A reading log",
       how:[
        "Write a program that uses a loop and mode `\"a\"` to add three books you have read (or want to read) to `books.txt`, one per line.",
        "Read the file back line by line. Print each line with `line.strip()`, numbered from 1, like `1. The Hobbit`.",
@@ -847,7 +845,6 @@ ICA.addUnit({
      h:"CSV: a table written as plain text",
      body:[
       {lead:"A CSV file is a table with everything except the values taken away: one row per line, commas between the cells."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "You met [[csv|CSV]] files in Digital Foundations ({{csv-files}}). Banks, shops, survey tools and club membership systems all export them, so “read this CSV and work something out” is one of the most useful jobs for a short Python program. Here is a community bake sale’s record, saved as `sales.csv`:",
       {
        code:"date,item,qty,price\n2026-11-01,banana bread,3,4.50\n2026-11-01,\"cookies, oat\",12,1.25\n2026-11-02,banana bread,2,4.50\n2026-11-02,samosa,10,1.50",
@@ -898,7 +895,7 @@ ICA.addUnit({
         "`csv.reader(f)` turns the file into rows. Each row is a **list of strings**. The header row is just the first row."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Paste the setup, then type the reading part underneath. Type it yourself: it is short. Run it. Expected:",
       {
        code:"['date', 'item', 'qty', 'price']\n['2026-11-01', 'banana bread', '3', '4.50']\n['2026-11-01', 'cookies, oat', '12', '1.25']\n['2026-11-02', 'banana bread', '2', '4.50']\n['2026-11-02', 'samosa', '10', '1.50']",
@@ -918,7 +915,7 @@ ICA.addUnit({
        label:"by_name.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Keep the setup and replace only the lines below it. Run it. Expected: `banana bread 3`, `cookies, oat 12`, `banana bread 2` and `samosa 10`. The header row isn’t printed: it became the keys. Then change `row[\"qty\"]` to `row[\"Qty\"]` and run again. You get `KeyError: 'Qty'`, because keys must match the header exactly, capitals included. Change it back.",
       {h:"All the rows at once"},
       "To count the rows, or to loop over them twice, turn the reader into a list:",
@@ -943,7 +940,7 @@ ICA.addUnit({
        cap:"Prints `Takings: 52.50` (3 × 4.50 + 12 × 1.25 + 2 × 4.50 + 10 × 1.50). `:.2f` in the [[f-string]] shows two decimal places."
       },
       "`total += x` is short for `total = total + x` (Unit 8). Forget the conversion, and Python stops you. In the Lab the error is `TypeError: can't multiply sequence by non-int of type 'str'`. A “sequence” here is a string. Python can multiply a string only by a whole number, which is how `\"3\" * 2` became `\"33\"` in the warm-up. Two strings can’t be multiplied.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Under the setup, type the total part of `takings.py` and run it. Expected: `Takings: 52.50`. Then remove `int(` and `float(` and their closing brackets, so the line is `total += row[\"qty\"] * row[\"price\"]`, and run it to see the `TypeError` for yourself. Put the conversions back.",
       {h:"Only some rows"},
       "An `if` inside the loop uses only the rows you care about:",
@@ -954,7 +951,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `Banana bread sold: 5`."
       },
-      {lab:"pl-csv", t:"Challenge 20, Total a CSV column: its `sales.csv` is already in the folder, with the columns `date,item,amount` (works on a phone)"}
+      {lab:"pl-csv", t:"Challenge 20, Total a CSV column: its `sales.csv` is already in the folder, with the columns `date,item,amount`"}
      ]
     },
     {
@@ -1039,7 +1036,7 @@ ICA.addUnit({
     intro:"Make your own small CSV and calculate with it. Works on a phone in the Python Lab, or on a computer.",
     tasks:[
      {
-      t:"Your spending, totaled (works on a phone, about 15 minutes)",
+      t:"Your spending, totaled",
       how:[
        "Start a program that writes `spending.csv` with the header `date,category,amount` and at least six rows of made-up spending in two or three categories (food, travel, books…). Use one `f.write()` per row, as in this lesson’s setup.",
        "Underneath, read it with `csv.DictReader` and print the total of the `amount` column with two decimal places.",
@@ -1085,7 +1082,6 @@ ICA.addUnit({
      h:"A total for each item",
      body:[
       {lead:"Lesson 4 gave one total for the whole file. Often you want a total for each group: each item, each category, each month."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "Keep a [[py-dict|dictionary]] whose keys are the item names and whose values are the running totals. Unit 8 showed `.get()`: `per_item.get(name, 0)` means “the value for this key, or 0 if the key isn’t there yet”.",
       {
        code:"with open(\"sales.csv\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"date,item,qty,price\\n\")\n    f.write(\"2026-11-01,banana bread,3,4.50\\n\")\n    f.write('2026-11-01,\"cookies, oat\",12,1.25\\n')\n    f.write(\"2026-11-02,banana bread,2,4.50\\n\")\n    f.write(\"2026-11-02,samosa,10,1.50\\n\")\n\nimport csv\n\nper_item = {}\nwith open(\"sales.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for row in csv.DictReader(f):\n        name = row[\"item\"]\n        money = int(row[\"qty\"]) * float(row[\"price\"])\n        per_item[name] = per_item.get(name, 0) + money\n\nfor name, money in per_item.items():\n    print(f\"{name}: {money:.2f}\")",
@@ -1111,7 +1107,7 @@ ICA.addUnit({
         "`for name, money in per_item.items():` goes through the finished dictionary, giving each key and its value (Unit 8)."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Paste the setup, then type the new part underneath. The `for` line inside the `with` block takes you to 8 spaces. After the `per_item[name] = …` line, press [[kbd:Enter]] and then [[kbd:Backspace]] twice. Run it and compare with the caption. Then change `float(row[\"price\"])` to `1` and run again: now each total is the number of items sold (banana bread: 5.00).",
       "That one pattern (loop over the rows, convert, add into a dictionary) does the same job as a spreadsheet’s SUMIF or a pivot table. It works the same on four rows or four million."
      ]
@@ -1127,7 +1123,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `{'banana bread': 2, 'cookies, oat': 1, 'samosa': 1}`."
       },
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Change your program from Your turn 1 into `count_rows.py`: rename the dictionary, replace the money line with the `+ 1` line, and print the dictionary at the end. Expected: `{'banana bread': 2, 'cookies, oat': 1, 'samosa': 1}`."
      ]
     },
@@ -1149,7 +1145,7 @@ ICA.addUnit({
         "The last `with` reads `bread.csv` back, so you can check it."
        ]
       },
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Under the setup, type the rest of `filter_bread.py`. The second `writer.writerow(…)` line has 12 spaces in front. After it, press [[kbd:Enter]], [[kbd:Backspace]] 3 times and [[kbd:Enter]] again before the last `with` block. Run it. Expected:",
       {code:"date,qty\n2026-11-01,3\n2026-11-02,2", lang:"txt", label:"Output"},
       "In the Lab you also see `Files created: bread.csv, sales.csv`. Now change it to write the samosa rows with three columns, `date`, `qty` and `price`. Expected: `date,qty,price`, then `2026-11-02,10,1.50`.",
@@ -1276,7 +1272,7 @@ ICA.addUnit({
     intro:"Summarize your own data. Works on a phone in the Python Lab, or on a computer.",
     tasks:[
      {
-      t:"A summary file (works on a phone, about 15 minutes)",
+      t:"A summary file",
       how:[
        "Start from your `spending.csv` program from Lesson 4’s Apply task (or write a new one with at least six rows in three categories).",
        "Total each category with a dictionary and `.get(category, 0)`.",
@@ -1316,7 +1312,6 @@ ICA.addUnit({
      h:"When spreadsheet apps change your data",
      body:[
       {lead:"Opening a CSV by double-clicking it lets the spreadsheet app guess what each cell is."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply tasks at the end (about 15 minutes). Everything except the second Apply task **works on a phone**.",
       "Digital Foundations Unit 9 showed the damage ({{cell-data-types}}). Codes such as `00731` lose their leading zeros. Some codes and fractions, such as `1-2`, turn into dates. Long ID numbers can be rounded or shown as `1.23E+15`. Save the file, and the changes are written into it.",
       "Python doesn’t guess. The `csv` module gives you each cell exactly as it is stored, and converts only what you convert:",
       {
@@ -1325,7 +1320,7 @@ ICA.addUnit({
        label:"codes.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Type `codes.py` in the Scratchpad and run it. Expected: `Sione 00731` and `Lucía 1-2`, exactly as written. That makes a short Python program a safe way to look inside, clean or combine CSVs without opening them in a spreadsheet app first.",
       {
        tip:"Keep the original export untouched. Read it with Python and write your results to a new file. [[tidy-data|Tidy data]] ({{tidy-data}}), with one row per record and one value per cell, is also the easiest kind for a program to read."
@@ -1344,7 +1339,7 @@ ICA.addUnit({
        cap:"Prints `{'\\ufeffname': 'Sione', 'code': '00731'}`."
       },
       "`\\ufeff` is how Python shows the marker. It is stuck to the first column name, so `row[\"name\"]` stops with `KeyError: 'name'`. The fix: read with `encoding=\"utf-8-sig\"`. It removes the marker if it is there, and works fine if it isn’t.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type `bom.py` and run it. You see `'\\ufeffname'`. Now change the **second** `encoding=\"utf-8\"` (the one for reading) to `encoding=\"utf-8-sig\"` and run again. Expected: `{'name': 'Sione', 'code': '00731'}`."
      ]
     },
@@ -1398,7 +1393,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `Lagos`. `settings.json` is a readable text file."
       },
-      {h:"Your turn 3 · works on a phone · about 7 minutes"},
+      {h:"Your turn 3"},
       "Type `settings.py` and run it. Expected: `Lagos`, and `Files created: settings.json`. Then add a list to the settings, `\"stops\": [\"Market\", \"Library\"]`, and print `loaded[\"stops\"][1]`. Expected: `Library`.",
       {
        tip:"`json.dumps` writes letters like “í” as codes such as `\\u00ed`, unless you add `ensure_ascii=False`. Either way, `json.loads` turns them back into the right letters."
@@ -1501,7 +1496,7 @@ ICA.addUnit({
     intro:"See the difference between a spreadsheet and Python for yourself, and save something as JSON.",
     tasks:[
      {
-      t:"Save something as JSON (works on a phone, about 10 minutes)",
+      t:"Save something as JSON",
       how:[
        "Make a dictionary of your own: a recipe with a title, a number of servings, and a list of ingredients.",
        "Save it with `json.dump(…, indent=2)` and `encoding=\"utf-8\"`. Load it back with `json.load` and print the second ingredient.",
@@ -1510,7 +1505,7 @@ ICA.addUnit({
       write:"Which line of the JSON text shows the servings?"
      },
      {
-      t:"Watch a spreadsheet change a code (needs a computer, about 10 minutes)",
+      t:"Watch a spreadsheet change a code (needs a computer)",
       how:{
        win:[
         "Write a small CSV with Python, with a `code` column holding `00731` and `1-2`. Save it as `codes.csv` (in a folder you can find, as in Lesson 1’s Apply task).",
@@ -1565,7 +1560,7 @@ ICA.addUnit({
      h:"What’s worth automating",
      body:[
       {lead:"Computers are very good at doing the same small thing hundreds of times, the same way every time."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenge, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**; the Apply task also has computer steps.",
+      "The Apply task also has computer steps.",
       "**[[py-automation|Automation]]** means handing a repetitive job to a program. Good candidates have three things in common. The job is **repetitive** (300 photos, 50 files a week). The **rule is clear** enough to write down. Doing it by hand is slow or error-prone. Examples:",
       {
        list:[
@@ -1618,7 +1613,7 @@ ICA.addUnit({
         "`sorted()` puts them in name order."
        ]
       },
-      {h:"Your turn 1 · works on a phone · about 7 minutes"},
+      {h:"Your turn 1"},
       "Type `make_photos.py` in the Scratchpad and run it. Expected: `IMG_0412.jpg`, `IMG_0413.JPG` and `IMG_0415.jpg`, but not `notes.txt`. Then change the pattern to `\"*.txt\"` and run again. Expected: only `notes.txt`. Change it back to `\"IMG_*\"`."
      ]
     },
@@ -1642,7 +1637,7 @@ ICA.addUnit({
         "The last line reports how many files matched. A script that prints nothing at all leaves you wondering whether it ran."
        ]
       },
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Type the renamer under your practice-file lines. It has `if`, `elif` and `else` inside a `for` loop, so watch the spaces: after `if new.exists():` press [[kbd:Enter]] (8 spaces) and type the `print`. Then press [[kbd:Enter]] and [[kbd:Backspace]] once (back to 4 spaces) before typing `elif DRY_RUN:`. Do the same before `else:`. After the last `print`, press [[kbd:Enter]] and [[kbd:Backspace]] once for `number += 1`, then [[kbd:Enter]] and [[kbd:Backspace]] once again for the last line, at the left edge. Run it and compare with the caption."
      ]
     },
@@ -1656,11 +1651,11 @@ ICA.addUnit({
       },
       "When the plan is right, switch the dry run off. Add two lines at the very end, to list the folder afterwards:",
       {code:"for p in sorted(folder.iterdir()):\n    print(p.name)", lang:"py", label:"Add at the end", pylab:"pl-hello"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Change `DRY_RUN = True` to `DRY_RUN = False`, add the two lines above at the end, and run. Expected: three lines starting `Renamed`, then `3 files matched`, then the folder’s contents:",
       {code:"beach-001.jpg\nbeach-002.jpg\nbeach-003.jpg\nnotes.txt", lang:"txt", label:"End of the output"},
       "`IMG_0413.JPG` became `beach-002.jpg`, with a lower-case extension, and `notes.txt` was left alone. In the Lab the folder is rebuilt every time you press ▶ Run, so you can repeat this as often as you like. On a computer you can’t: a real run really renames.",
-      {lab:"pl-rename", t:"Challenge 21, Plan a rename (dry run): print the plan for a folder of photos (works on a phone)"}
+      {lab:"pl-rename", t:"Challenge 21, Plan a rename (dry run): print the plan for a folder of photos"}
      ]
     },
     {
@@ -1762,7 +1757,7 @@ ICA.addUnit({
     intro:"Build a renamer for files of your own choosing. Use practice files, never real photos.",
     tasks:[
      {
-      t:"Your own renamer (works on a phone, about 15 minutes)",
+      t:"Your own renamer",
       how:[
        "In the Lab, make practice files for a job you might really do, for example scans called `scan001.pdf`, `scan002.PDF`, `scan003.pdf` that should become `receipt-01.pdf`, `receipt-02.pdf`…",
        "Write the rule in plain words first, with the awkward cases.",
@@ -1772,7 +1767,7 @@ ICA.addUnit({
       write:"Your rule in words, and the dry-run output."
      },
      {
-      t:"On a computer (needs a computer, about 15 minutes)",
+      t:"On a computer (needs a computer)",
       how:[
        "Make a folder `scripts` in Documents, and inside it a folder `photos`. Make three empty practice files in `photos`, for example by running `make_photos.py` once (it only creates files).",
        "Save `rename_photos.py` (without the practice-file lines) in `scripts`, next to `photos`, and add `from pathlib import Path` and `folder = Path(\"photos\")` at the top.",
@@ -1817,7 +1812,6 @@ ICA.addUnit({
      h:"Name clashes: what rename really does",
      body:[
       {lead:"Lesson 7’s renamer checks `new.exists()` before renaming. Here is what happens without that check."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "The Lab runs Python on a Linux-like system, so it behaves like macOS and Linux. This program makes two small text files that stand in for photos, then renames one onto the other’s name:",
       {
        code:"from pathlib import Path\n\nfor name in [\"beach-001.jpg\", \"IMG_0420.jpg\"]:\n    with open(name, \"w\", encoding=\"utf-8\") as f:\n        f.write(\"photo of \" + name + \"\\n\")\n\nPath(\"IMG_0420.jpg\").rename(\"beach-001.jpg\")\n\nfor p in sorted(Path(\".\").iterdir()):\n    print(p.name)\nwith open(\"beach-001.jpg\", encoding=\"utf-8\") as f:\n    print(f.read())",
@@ -1825,7 +1819,7 @@ ICA.addUnit({
        label:"clash.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Type `clash.py` and run it. Expected:",
       {code:"beach-001.jpg\nphoto of IMG_0420.jpg", lang:"txt", label:"Output"},
       "Only one file is left, and it holds the **new** photo. The old `beach-001.jpg` was replaced without a word. On Windows the same `rename()` stops with `FileExistsError` instead.",
@@ -1859,7 +1853,7 @@ ICA.addUnit({
         "The second `copytree()` with the same name stops with an error: it refuses to overwrite an existing backup."
        ]
       },
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type `backup.py` and run it. Expected, with today’s date: `Copied to photos-backup-2026-12-01`, then `FileExistsError: [Errno 20] File exists: 'photos-backup-2026-12-01' (line 11)`. The error is the point: an old backup can’t be overwritten by accident. Delete the last line and run again: now there is no error, and the Lab lists the files it created, including `photos-backup-…/IMG_0412.jpg`.",
       "For real photos, also make sure you have the cloud or external-drive backup you rely on anyway ({{backup}})."
      ]
@@ -1875,7 +1869,7 @@ ICA.addUnit({
        label:"twice.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Type `twice.py`, or start from your `rename_photos.py`: put `def rename_all():` above the renamer and indent its lines by 4 spaces (tap at the start of each line and tap **⇥** once). Run it. Expected:",
       {
        code:"Renamed IMG_0412.jpg -> beach-001.jpg\nRenamed IMG_0413.JPG -> beach-002.jpg\nRenamed IMG_0415.jpg -> beach-003.jpg\n3 files matched\nSecond run:\n0 files matched",
@@ -2009,7 +2003,7 @@ ICA.addUnit({
     intro:"Make a script of your own safe to run twice. Works on a phone in the Python Lab.",
     tasks:[
      {
-      t:"Prove it with a second run (works on a phone, about 15 minutes)",
+      t:"Prove it with a second run",
       how:[
        "Take your renamer from Lesson 7’s Apply task and put it in a function.",
        "Add a backup step before the first call: `shutil.copytree()` with today’s date in the name.",
@@ -2055,7 +2049,7 @@ ICA.addUnit({
      h:"A folder-tidying script",
      body:[
       {lead:"Mei’s Downloads folder is a jumble. This script sorts files into subfolders by their extension."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 20 minutes). Your turns 1 to 3 **work on a phone**. Running a script from a terminal **needs a computer**, or the Termux app on Android (Unit 6).",
+      "Running a script from a terminal **needs a computer**, or the Termux app on Android (Unit 6).",
       "The first lines make five empty practice files in a folder called `practice-downloads`, as in Lesson 7. Open them with **Try in Python Lab**:",
       {
        code:"import sys\nfrom pathlib import Path\n\ndownloads = Path(\"practice-downloads\")\ndownloads.mkdir(exist_ok=True)\nfor name in [\"tickets.pdf\", \"resume.docx\", \"cat.PNG\", \"photos.zip\", \"song.mp3\"]:\n    (downloads / name).touch()",
@@ -2097,7 +2091,7 @@ ICA.addUnit({
     {
      h:"Run it in the Lab",
      body:[
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Paste the setup lines, then type the rest of `tidy.py` underneath. For the `kinds` lines, type the spaces at the start of the second and third lines yourself, or leave them out: inside `{ }` they don’t matter. Whenever the next line starts further to the left (after each `continue`, and before `elif` and `else`), press [[kbd:Enter]] and then [[kbd:Backspace]] once. After the last line of the loop (8 spaces), press [[kbd:Enter]], [[kbd:Backspace]] twice and [[kbd:Enter]] again before `if DRY_RUN:`. Run it. Expected:",
       {
        code:"Would move cat.PNG to Pictures\nWould move photos.zip to Archives\nWould move resume.docx to Documents\nWould move tickets.pdf to Documents\nDry run only. Add --go to move files.",
@@ -2114,7 +2108,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"In the Lab: `['']`. On a computer, `python3 argv.py --go` prints `['argv.py', '--go']`."
       },
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "The Lab can’t type `--go` for you, but you can add it to the list yourself. In `tidy.py`, add this line right **after** `import sys`: `sys.argv.append(\"--go\")`. Run it. Expected: four lines starting `Moved` (in the same order as before), and no “Dry run only” line. The Lab lists the files it created, now inside `practice-downloads/Archives`, `Documents` and `Pictures`, plus `practice-downloads/song.mp3`, which stayed where it was. Delete the line again when you’re done."
      ]
     },
@@ -2157,7 +2151,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"In the Lab: `/home/pyodide/lab/main.py`, then `/home/pyodide/lab`. (The Lab saves your program as `main.py` before it runs it.)"
       },
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       "Type `here.py` and run it. Compare with the caption. In `tidy.py`, the fix would be `downloads = Path(__file__).parent / \"practice-downloads\"`: then the folder is always looked for next to the script, whatever the working directory."
      ]
     },
@@ -2248,7 +2242,7 @@ ICA.addUnit({
     intro:"Run a script from a real terminal. This needs a computer, or the Termux app on an Android phone (Unit 6).",
     tasks:[
      {
-      t:"Tidy a practice folder from the terminal (needs a computer or Termux, about 20 minutes)",
+      t:"Tidy a practice folder from the terminal (needs a computer or Termux)",
       how:{
        win:[
         "Make a folder `scripts` in Documents. Save two files in it: `make_practice.py` (the setup lines from this lesson, ending with `print(\"Practice files ready\")`) and `tidy.py` **without** the setup lines (keep `import sys`, `from pathlib import Path` and `downloads = Path(\"practice-downloads\")` at the top).",
@@ -2307,7 +2301,6 @@ ICA.addUnit({
      h:"Bugs are normal: have a routine",
      body:[
       {lead:"Every programmer writes bugs every day. The skill is not avoiding them; it is finding them calmly."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "Think Python (section 1.7) warns that debugging can bring out strong feelings: anger, sadness, embarrassment. Expecting that helps. The computer isn’t being difficult; it does exactly what the code says, and your job is to find where that differs from what you meant. Bugs come in three kinds:",
       {
        table:[
@@ -2358,7 +2351,7 @@ ICA.addUnit({
        ]
       },
       "The crash is in `average`, but the **cause** is further up: line 8 passed an empty list. That is common. The line that fails is often innocent, so ask “where did this bad value come from?” and walk up the frames. The Lab names only the deepest line, so on a phone the walking up is your job.",
-      {h:"Your turn 1 · works on a phone · about 7 minutes"},
+      {h:"Your turn 1"},
       "Type `scores.py` in the Scratchpad and run it. Expected: `Kenji averages 82.33333333333333`, then the `ZeroDivisionError` on line 2. Fix it where the empty list arrives: replace the `report` function with this one.",
       {
        code:"def report(name, scores):\n    if scores:\n        print(name, \"averages\", average(scores))\n    else:\n        print(name, \"has no scores yet\")",
@@ -2391,7 +2384,7 @@ ICA.addUnit({
        cap:"Prints `p=4.5 total=4.5`, `p=1.25 total=1.25`, `p=1.5 total=1.5`, then `Total: 1.5`."
       },
       "The `=` inside the f-string braces is a shortcut for debugging: `{total=}` prints the name **and** the value, as `total=4.5`. The prints show the bug at once: `total` never grows; it is replaced by each price in turn.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type `total.py` and run it. Read the three debug lines. Then fix line 4: change `total = p` to `total += p`. Expected now: `p=4.5 total=4.5`, `p=1.25 total=5.75`, `p=1.5 total=7.25`, then `Total: 7.25`. When it works, delete the debug `print` line.",
       "Good places for a debug print: inside a loop, to watch values change; at the start of a function, to check what came in; and just before a `return`, to check what goes out (Think Python, section 6.10)."
      ]
@@ -2407,7 +2400,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `Kenji is not on the list`."
       },
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type `guests.py` and run it. Then add a debug line just after the second `with` block, at the left edge: `print(repr(names))`. Run it. Expected debug line:",
       {code:"['Amara', 'Kenji ', 'Lucía', '']", lang:"txt", label:"Debug output"},
       "Two surprises: `'Kenji '` has a space at the end, and there is an empty string at the end, from the last `\\n`. Fix it by reading the lines one at a time and stripping each one. Replace the second `with` block with this:",
@@ -2519,7 +2512,7 @@ ICA.addUnit({
     intro:"Debug a program of your own on purpose. Works on a phone in the Python Lab.",
     tasks:[
      {
-      t:"Break it, then find it (works on a phone, about 15 minutes)",
+      t:"Break it, then find it",
       how:[
        "Take a program you wrote in this unit, such as the CSV total from Lesson 4 or the summary from Lesson 5.",
        "Put one logic error in it on purpose (for example `=` instead of `+=`, or the wrong column name in an `if`), then put it aside for an hour.",
@@ -2561,7 +2554,6 @@ ICA.addUnit({
      h:"Narrow it down by halves",
      body:[
       {lead:"When you don’t know where a wrong value comes from, don’t check every line in turn. Check halfway."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes the Your turn tasks, the Lab challenges, the Try questions, the check questions and the Apply task at the end (about 15 minutes). Everything **works on a phone**.",
       "Suppose a program takes eight steps to turn raw data into a result. Print the data after step 4. If it is still correct there, the bug is in steps 5 to 8; if it is already wrong, it is in steps 1 to 4. Then check halfway through the half that is left.",
       {
        fig:"<svg viewBox=\"0 0 340 330\"><text x=\"10\" y=\"18\">8 steps. Each check halves the suspects.</text><g><text class=\"s\" x=\"55\" y=\"40\" text-anchor=\"middle\">Check 1</text><rect class=\"d-sage\" x=\"20\" y=\"48\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"64\" text-anchor=\"middle\">step 1</text><rect class=\"d-sage\" x=\"20\" y=\"72\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"88\" text-anchor=\"middle\">step 2</text><rect class=\"d-sage\" x=\"20\" y=\"96\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"112\" text-anchor=\"middle\">step 3</text><rect class=\"d-sage\" x=\"20\" y=\"120\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"136\" text-anchor=\"middle\">step 4</text><rect class=\"d-gold\" x=\"20\" y=\"148\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"164\" text-anchor=\"middle\">step 5</text><rect class=\"d-gold\" x=\"20\" y=\"172\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"188\" text-anchor=\"middle\">step 6</text><rect class=\"d-gold\" x=\"20\" y=\"196\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"212\" text-anchor=\"middle\">step 7</text><rect class=\"d-gold\" x=\"20\" y=\"220\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"55\" y=\"236\" text-anchor=\"middle\">step 8</text><path class=\"d-rose\" d=\"M14,145 L96,145\" stroke-width=\"3\"/></g><g><text class=\"s\" x=\"170\" y=\"40\" text-anchor=\"middle\">Check 2</text><rect class=\"d-panel\" x=\"135\" y=\"48\" width=\"70\" height=\"94\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"100\" text-anchor=\"middle\">cleared</text><rect class=\"d-gold\" x=\"135\" y=\"148\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"164\" text-anchor=\"middle\">step 5</text><rect class=\"d-gold\" x=\"135\" y=\"172\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"188\" text-anchor=\"middle\">step 6</text><rect class=\"d-panel\" x=\"135\" y=\"196\" width=\"70\" height=\"46\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"224\" text-anchor=\"middle\">cleared</text><path class=\"d-rose\" d=\"M129,193 L211,193\" stroke-width=\"3\"/></g><g><text class=\"s\" x=\"285\" y=\"40\" text-anchor=\"middle\">Check 3</text><rect class=\"d-panel\" x=\"250\" y=\"48\" width=\"70\" height=\"94\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"100\" text-anchor=\"middle\">cleared</text><rect class=\"d-sage\" x=\"250\" y=\"148\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"164\" text-anchor=\"middle\">step 5</text><rect class=\"d-rose\" x=\"250\" y=\"172\" width=\"70\" height=\"22\" rx=\"3\" stroke-width=\"2\"/><text class=\"s\" x=\"285\" y=\"188\" text-anchor=\"middle\">step 6 ✗</text><rect class=\"d-panel\" x=\"250\" y=\"196\" width=\"70\" height=\"46\" rx=\"3\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"224\" text-anchor=\"middle\">cleared</text><path class=\"d-rose\" d=\"M244,169 L326,169\" stroke-width=\"3\"/></g><text class=\"s\" x=\"10\" y=\"270\">Red line: where you print and check.</text><text class=\"s\" x=\"10\" y=\"288\">1: right after step 4, so the bug is in 5–8.</text><text class=\"s\" x=\"10\" y=\"306\">2: wrong after step 6, so it’s in 5–6.</text><text class=\"s\" x=\"10\" y=\"324\">3: right after step 5, so step 6 is the bug.</text></svg>",
@@ -2583,7 +2575,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `Total: 7.00`."
       },
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Type `steps.py` (the comments are optional; the Lab still adds spaces after a colon followed by a comment). Run it: `Total: 7.00`. Now check halfway, after step 2. Add this line at the left edge, just before `numbers = []`:",
       {code:"print(f\"{clean=}\")", lang:"py", label:"Check after step 2", pylab:"pl-hello"},
       "Run it. You see `clean=['4.50', '1.25', '1.50']`. That is right, so steps 1 and 2 are cleared. Now add `print(f\"{numbers=}\")` just before `total = sum(numbers)`. Run it and look closely at the numbers. Which step is wrong? Write down your answer, then go to the next card."
@@ -2618,11 +2610,11 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `All tests passed`."
       },
-      {h:"Your turn 2 · works on a phone · about 7 minutes"},
+      {h:"Your turn 2"},
       "Type `tests.py` and run it: `All tests passed`. Now break `average` on purpose: change `len(numbers)` to `2`. Run it. Expected: `AssertionError` on **line 5**. The first test still passes (6 / 2 is 3), but `average([5])` gives 2.5, not 5. There is no message after `AssertionError:`, because these asserts have none. Put `len(numbers)` back.",
       {
        lab:"pl-test",
-       t:"Challenge 26, Write tests with assert: this challenge decides that `average([])` should give 0, a third way to handle an empty list (works on a phone)"
+       t:"Challenge 26, Write tests with assert: this challenge decides that `average([])` should give 0, a third way to handle an empty list"
       },
       {
        warn:"Use `assert` to catch your **own** mistakes, not to check what people type or what is in a file. Running Python with the `-O` option (`python3 -O script.py`) switches every assert off. For bad input, use an `if` and a clear message."
@@ -2640,10 +2632,10 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `1 Kenji` and `2 Lucía`. Amara, at position 0, is skipped."
       },
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Type it and run it. Fix it so all three guests are listed, numbered from 1: `1 Amara`, `2 Kenji`, `3 Lucía`. One way: `for i in range(len(guests)):` and `print(i + 1, guests[i])`. Another, with no index arithmetic: `for number, name in enumerate(guests, start=1):` and `print(number, name)` (Unit 8).",
       "Go the other way, `range(len(guests) + 1)`, and the last round asks for `guests[3]`, which doesn’t exist: `IndexError: list index out of range`.",
-      {lab:"pl-fix-offbyone", t:"Challenge 25, Fix: off by one: number the weekdays from 1 to 5 (works on a phone)"}
+      {lab:"pl-fix-offbyone", t:"Challenge 25, Fix: off by one: number the weekdays from 1 to 5"}
      ]
     },
     {
@@ -2774,7 +2766,7 @@ ICA.addUnit({
     intro:"Hunt edge cases in a program of your own. Works on a phone in the Python Lab.",
     tasks:[
      {
-      t:"An edge-case hunt (works on a phone, about 15 minutes)",
+      t:"An edge-case hunt",
       how:[
        "Take your CSV total from Lesson 4’s Apply task.",
        "Write four versions of the CSV at the top of the program, one at a time: an empty file, a file with only the header, a file with a blank line at the end, and a file with `4.50` in a column you convert with `int()`.",
@@ -2812,7 +2804,7 @@ ICA.addUnit({
      h:"What a debugger does",
      body:[
       {lead:"Print debugging means adding a line for every question you have. A debugger lets you ask the questions while the program waits."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply tasks at the end (about 25 minutes). Your turns 1 and 2 **work on a phone**, in the Python Lab. A real debugger pauses and waits for you, so Your turn 3 **needs a computer**, or the Termux app on Android.",
+      "A real debugger pauses and waits for you, so Your turn 3 **needs a computer**, or the Termux app on Android.",
       "A **[[debugger]]** pauses a running program so you can look around. You choose where it pauses with a **[[debug-breakpoint|breakpoint]]**: a marked line. The program stops just **before** running that line. Then you can:",
       {
        list:[
@@ -2848,7 +2840,7 @@ ICA.addUnit({
        pylab:"pl-hello"
       },
       "This is the “total that is too small” bug from Lesson 10. The `print()` is where a debugger would pause: just above `total = price`.",
-      {h:"Your turn 1 · works on a phone · about 7 minutes"},
+      {h:"Your turn 1"},
       "Type `debug_total.py` in the Scratchpad. After the `total = price` line, press [[kbd:Enter]] and [[kbd:Backspace]] once before the last line. Run it. Expected:",
       {
        code:"paused: price=4.5 total=0\npaused: price=1.25 total=4.5\npaused: price=1.5 total=1.25\nTotal: 1.5",
@@ -2874,7 +2866,7 @@ ICA.addUnit({
        label:"tip.py",
        pylab:"pl-hello"
       },
-      {h:"Your turn 2 · works on a phone · about 7 minutes"},
+      {h:"Your turn 2"},
       "Type `tip.py`. After `return bill + tip`, press [[kbd:Enter]], [[kbd:Backspace]] once and [[kbd:Enter]] again for the empty line. Run it. Expected:",
       {
        code:"in: bill=40 percent=15\nout: tip=600\nTo pay: 640",
@@ -2907,7 +2899,7 @@ ICA.addUnit({
         "`q` quits. Python 3.14 and later first ask “Quitting pdb will kill the process. Quit anyway? [y/n]”: type `y`. Python 3.13 and earlier quit at once and print a short traceback ending in `bdb.BdbQuit`. That is normal: it only means you quit the debugger."
        ]
       },
-      {h:"Your turn 3 · needs a computer, or Termux on Android · about 10 minutes"},
+      {h:"Your turn 3 · needs a computer, or Termux on Android"},
       "Save `total.py` in a folder, open a terminal in that folder (Lesson 9) and run it. At each `(Pdb)` prompt, type one command and press [[kbd:Enter]]:",
       {
        ol:[
@@ -3006,10 +2998,10 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Watch a program of your own as it runs. The first task works on a phone; the second needs a computer, or Termux on Android.",
+    intro:"Watch a program of your own as it runs. The second task needs a computer, or Termux on Android.",
     tasks:[
      {
-      t:"Watch a loop in the Lab, with print (works on a phone, about 10 minutes)",
+      t:"Watch a loop in the Lab, with print",
       how:[
        "Take the `per_item.py` program from Lesson 5.",
        "Inside the reading loop, just **above** the line `per_item[name] = …`, add a debug line at the same indent: `print(f\"{name=} {money=} {per_item=}\")`.",
@@ -3019,7 +3011,7 @@ ICA.addUnit({
       write:"What were name, money and per_item at the third row?"
      },
      {
-      t:"Step through in a terminal or an editor (needs a computer or Termux, about 15 minutes)",
+      t:"Step through in a terminal or an editor (needs a computer or Termux)",
       how:{
        win:[
         "Install Thonny from thonny.org (it includes Python), or use VS Code with Microsoft’s Python extension.",
@@ -3081,7 +3073,6 @@ ICA.addUnit({
      h:"Being stuck is part of the work",
      body:[
       {lead:"Everyone who writes code gets stuck, many times a week. What differs is how quickly they get moving again."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The practice includes the Your turn tasks, the Try questions, the check questions and the Apply tasks at the end (about 20 minutes). Everything **works on a phone**.",
       "Getting unstuck is a skill with steps, not a matter of being clever. The steps go from things you can do alone in a minute to things that need someone else’s time. Work down the ladder, and notice that several of the steps solve the problem on their own, before you ever ask anyone:",
       {
        fig:"<svg viewBox=\"0 0 340 380\"><defs><marker id=\"t2u9a3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><rect class=\"d-sage\" x=\"10\" y=\"10\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"28\">1. Read the whole error</text><text class=\"s\" x=\"22\" y=\"44\">bottom line first</text><rect class=\"d-sage\" x=\"10\" y=\"58\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"76\">2. Reproduce, print, explain</text><text class=\"s\" x=\"22\" y=\"92\">to a rubber duck</text><rect class=\"d-lup\" x=\"10\" y=\"106\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"124\">3. Search the error</text><text class=\"s\" x=\"22\" y=\"140\">shared words, not your names</text><rect class=\"d-lup\" x=\"10\" y=\"154\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"172\">4. Read the documentation</text><text class=\"s\" x=\"22\" y=\"188\">docs.python.org, help()</text><rect class=\"d-gold\" x=\"10\" y=\"202\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"220\">5. Make a minimal example</text><text class=\"s\" x=\"22\" y=\"236\">this often solves it by itself</text><rect class=\"d-gold\" x=\"10\" y=\"250\" width=\"250\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"268\">6. Ask a person or an AI</text><text class=\"s\" x=\"22\" y=\"284\">code, error, expected vs got</text><path class=\"d-ink\" d=\"M300,22 L300,286\" stroke-width=\"2\" marker-end=\"url(#t2u9a3)\"/><text class=\"s\" x=\"286\" y=\"150\" text-anchor=\"middle\" transform=\"rotate(-90 286 150)\">more help, more time</text><rect class=\"d-rose\" x=\"10\" y=\"306\" width=\"320\" height=\"56\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"22\" y=\"326\">At any step: stuck and tense?</text><text class=\"s\" x=\"22\" y=\"344\">Undo back to code that worked, or take</text><text class=\"s\" x=\"22\" y=\"358\">a break. Come back with fresh eyes.</text></svg>",
@@ -3151,7 +3142,7 @@ ICA.addUnit({
        cap:"Each one shows the signature and, for most functions, a short description. The website usually explains more. (Some have no description at all: `help(csv.DictReader)` shows only its signature and a list of its methods.) Press [[kbd:Space]] for more, and [[kbd:Q]] to go back to the prompt. `help()` also works in a script and in the Python Lab, where it simply prints the text."
       },
       {tip:"`dir(\"text\")` lists everything a string can do (`upper`, `split`, `strip`…). It’s a quick way to remember a method’s exact name."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "`help()` also works in the Python Lab, where it simply prints the text. Type these two lines in the Scratchpad and run them:",
       {code:"help(str.strip)\nprint(dir(\"text\"))", lang:"py", label:"help and dir", pylab:"pl-hello"},
       "Expected first, the help text:",
@@ -3161,7 +3152,7 @@ ICA.addUnit({
        label:"Start of the output"
       },
       "Then a long list of names in square brackets, from `'__add__'` to `'upper', 'zfill']`. The names with two underscores on each side are for Python’s own use; the plain ones, such as `'split'`, `'strip'` and `'title'`, are the methods you call.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "The signature `str.split(sep=None, maxsplit=-1)` says both parameters have defaults, so you can leave them out, or give them by name. Try it. Type and run:",
       {code:"print(\"a b c\".split())\nprint(\"a b c\".split(maxsplit=1))\nprint(\"2026-11-01\".split(\"-\"))", lang:"py", label:"Using a signature", pylab:"pl-hello"},
       "Expected: `['a', 'b', 'c']`, then `['a', 'b c']` (only one split), then `['2026', '11', '01']` (split at each hyphen, given as `sep`)."
@@ -3190,7 +3181,7 @@ ICA.addUnit({
       {
        warn:"Before posting anything publicly, remove passwords, API keys, access tokens, personal data (real names, emails, addresses from your CSV) and anything your school or workplace treats as confidential. Replace them with made-up values. Anything posted publicly can be copied and kept, even if you delete it later."
       },
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Shrink a real bug. Open this program with **Try in Python Lab** and run it:",
       {
        code:"import csv\n\nwith open(\"orders.csv\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"name,qty,price\\n\")\n    f.write(\"Ana,2,3.00\\n\")\n    f.write(\"Tomás,1,4.50\\n\")\n\ndef money(row):\n    return int(row[\"qty\"]) * float(row[\"price\"])\n\ntotal = 0\ncount = 0\nwith open(\"orders.csv\", newline=\"\", encoding=\"utf-8\") as f:\n    for row in csv.DictReader(f):\n        count += row[\"qty\"]\n        total += money(row)\nprint(f\"{count} items, total {total:.2f}\")",
@@ -3408,7 +3399,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Practice each rung of the ladder on a real error. Everything here works on a phone, using the Python Lab and your browser.",
+    intro:"Practice each rung of the ladder on a real error.",
     tasks:[
      {
       t:"Search an error well",

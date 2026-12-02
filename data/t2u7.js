@@ -28,7 +28,6 @@ ICA.addUnit({
    learn:[
     {h:"The “final_v2_REAL.docx” problem", body:[
       {lead:"Most of us have a folder that looks like this: `report.docx`, `report_final.docx`, `report_final_v2.docx`, `report_final_v2_REAL.docx`."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice: three short **Your turn** tasks, the Try questions and the check questions. Everything **works on a phone**, in your browser.",
       "Each copy in that folder said “keep this version, just in case”. That works until you need answers. Which copy did the printer get? What changed between v2 and REAL? Who removed the paragraph about the budget, and why? The file names can’t tell you.",
       "**[[version-control|Version control]]** is a system that answers those questions. You keep **one** set of files. The system keeps a history of the versions you choose to save. For each version it records what changed, when, who changed it, and a short note saying why. You can look at any earlier version or bring it back.",
       "You may know a simple kind already: the [[version-history|version history]] in online documents, which saves a version every few minutes on its own. That is good for one document. People who build websites and programs need more:",
@@ -74,7 +73,7 @@ ICA.addUnit({
     {h:"Your turn: a repository on GitHub", body:[
       "Now make a repository and two commits yourself. You need your GitHub account from Unit 5 and a browser. Everything here works on a phone or a computer.",
       {tip:"**If a button is missing on your phone.** GitHub’s pages fit small screens, but now and then a menu is hidden. If you can’t find a button from these steps, switch your browser to the desktop version of the page. In Chrome on Android, tap **⋮** and check **Desktop site**. In Safari on iPhone, tap **aA** in the address bar and choose **Request Desktop Website**."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Sign in at **github.com**. Then open the address **github.com/new**. (On a computer you can also select **+** at the top right, then **New repository**.)",
         "In **Repository name**, type `git-practice`.",
@@ -83,7 +82,7 @@ ICA.addUnit({
         "Tap **Create repository**."
       ]},
       "**Expected result:** a page called `git-practice` with one file, `README.md`, and the words **git-practice** shown under the file list. GitHub has already made your first commit: it saved the new README.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Tap **README.md** to open it. Tap the **pencil** button (Edit this file) at the top right of the file.",
         "Tap at the end of the text, start a new line, and type: `I am learning Git, one commit at a time.`",
@@ -92,7 +91,7 @@ ICA.addUnit({
         "Leave **Commit directly to the main branch** selected, and tap **Commit changes**."
       ]},
       "**Expected result:** the README now shows your sentence. You have just made a commit with your own message.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Predict first: how many commits does `git-practice` have now? Write your answer down, then check.",
       {ol:[
         "Go back to the repository’s front page (tap **git-practice** at the top).",
@@ -153,8 +152,8 @@ ICA.addUnit({
     ]},
     {id:"t2u7-l1-x8", type:"explain", after:4, q:"A classmate says: “I don’t want my project online, so I can’t use Git.” Explain why that is a misunderstanding.", hint:"Think of a camera and a photo-sharing website.", model:"Git and GitHub are different things. Git is a program you install on your own computer. It keeps your project’s history in a hidden `.git` folder inside the project. It records snapshots called commits, each with a message saying what changed. It works perfectly well offline and alone. GitHub is one website, run by a company. You can choose to store a copy of a Git project there to share it, back it up or work with others. There are other such sites. It is like a camera and a photo-sharing site: nothing goes online unless you send it there.", points:["Says Git is a program on your own computer", "Says Git keeps the history (commits) locally and works offline", "Says GitHub is one website for storing a copy online", "Says nothing goes online unless you choose to send it"]}
    ],
-   apply:{intro:"Read a real project’s history, the same way you read your own. This works on a phone or a computer.", tasks:[
-     {t:"Read a real project’s history (works on a phone, about 10 minutes)", how:["In a browser, open one of your own repositories from Unit 5, or any public project on GitHub.","Tap the clock icon with the word **Commits** near the top of the file list.","Pick three commits. For each, read the message, the author, the date and the short hash. Open one and look at the green (added) and red (removed) lines.","Decide which of the three messages would help someone most in a year’s time, and why."], write:"Copy one clear commit message and one unclear one. What makes the difference?"}
+   apply:{intro:"Read a real project’s history, the same way you read your own.", tasks:[
+     {t:"Read a real project’s history", how:["In a browser, open one of your own repositories from Unit 5, or any public project on GitHub.","Tap the clock icon with the word **Commits** near the top of the file list.","Pick three commits. For each, read the message, the author, the date and the short hash. Open one and look at the green (added) and red (removed) lines.","Decide which of the three messages would help someone most in a year’s time, and why."], write:"Copy one clear commit message and one unclear one. What makes the difference?"}
    ], proof:"A private `git-practice` repository with two commits, and notes on three commits you read in another project."},
    read:[
      {book:"progit", where:"Chapter 1, “Getting Started”: 1.1 About Version Control, 1.3 What is Git?"},
@@ -174,7 +173,7 @@ ICA.addUnit({
    learn:[
     {h:"Git runs in a terminal", body:[
       {lead:"Git is a program without windows or buttons. You use it by typing commands in a terminal."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. Two **Your turn** tasks **work on a phone**. Two **need a computer**: Windows 10 or 11, a Mac, or a Chromebook. If you have only a phone today, do the phone tasks now and the computer tasks later.",
+      "Two of the tasks **need a computer**: Windows 10 or 11, a Mac, or a Chromebook. If you have only a phone today, do the phone tasks now and the computer tasks later.",
       "Unit 6 introduced the [[terminal|terminal]]: a window where you type a command, press [[kbd:Enter]], and read the answer the computer prints. In this unit, each command is shown on its own, and its output is shown in a second box below it, like this:",
       {code:"git --version", lang:"sh", label:"Type this"},
       {code:"$ git --version\ngit version 2.43.0", lang:"txt", label:"Output"},
@@ -194,7 +193,7 @@ ICA.addUnit({
         ["Chromebook","Turn on the **Linux development environment** (Settings → About ChromeOS → Developers). Then install Git in its Terminal app (steps below). Some school and work Chromebooks don’t allow Linux."],
         ["Phone or tablet","Git doesn’t come with phones. Use GitHub’s website: every lesson has phone tasks there."]
       ]},
-      {h:"Your turn 1 · needs a computer · about 15 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "**Windows:** open **git-scm.com** and go to the **Windows** download page. Download the installer for 64-bit Windows and run it. The default choices are fine: keep selecting **Next**, then **Install**.",
         "**Mac:** open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type Terminal). Type `git --version` and press [[kbd:Return]]. If a window offers to install the **command line developer tools**, select **Install** and wait. It can take several minutes.",
@@ -207,7 +206,7 @@ ICA.addUnit({
     {h:"Your commit email is public", body:[
       "Every commit records an author: a name and an email address. Here is something many people learn too late: **the email in your commits is public** once you share them. Anyone can read it in the history of a public repository, and spammers collect these addresses.",
       "GitHub gives every account a private **[[noreply-email|noreply address]]** for this reason. It looks like `12345678+amara-m@users.noreply.github.com`: your account’s ID number, a plus sign, your username, then `@users.noreply.github.com`. (Accounts made before July 18, 2017 may see a shorter form without the number.) Commits made with it still link to your GitHub account, but your real address stays hidden.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Sign in to GitHub and open the address **github.com/settings/emails**. (Or tap your profile picture at the top right, then **Settings**, then **Emails** in the **Access** section.)",
         "Check **Keep my email addresses private**.",
@@ -229,9 +228,9 @@ ICA.addUnit({
       "To check your settings, ask Git to list them:",
       {code:"git config --global --list", lang:"sh", label:"Type this"},
       {code:"$ git config --global --list\nuser.name=Amara Mensah\nuser.email=12345678+amara-m@users.noreply.github.com\ninit.defaultbranch=main", lang:"txt", label:"Output", cap:"Git shows setting names in small letters, so `init.defaultBranch` appears as `init.defaultbranch`. It’s the same setting."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Prepare your commands now, so they are ready for your computer. In your notes app, write the three `git config` lines above with **your** name and **your** noreply address inside the quotes. Use straight quotes (`\"`), not curly ones (“ ”). Most phone keyboards add curly quotes, so check each one.",
-      {h:"Your turn 4 · needs a computer · about 5 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       {ol:[
         "In your terminal, type your three `git config` lines, pressing [[kbd:Enter]] after each. Each one prints nothing.",
         "Type `git config --global --list` and press [[kbd:Enter]]."
@@ -290,7 +289,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Finish your setup on the device you will use for Git. If you have no computer yet, the phone steps prepare everything for later.", tasks:[
-     {t:"Set up Git and check it (about 10 minutes)", how:{
+     {t:"Set up Git and check it ", how:{
        win:["Open **PowerShell** and run `git --version`. If it isn’t found, install Git for Windows from git-scm.com first (Your turn 1).","Run your three `git config --global` lines, with your name and noreply address.","Run `git config --global --list` and compare the three lines with your notes."],
        mac:["Open **Terminal** and run `git --version`. Install the command line developer tools if macOS offers them.","Run your three `git config --global` lines, with your name and noreply address.","Run `git config --global --list` and compare the three lines with your notes."],
        chromeos:["Open the **Terminal** app, choose **penguin**, and run `git --version`. Install Git with `sudo apt install git` if needed.","Run your three `git config --global` lines. To paste into the Linux Terminal, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:V]].","Run `git config --global --list` and check the three lines."],
@@ -314,7 +313,7 @@ ICA.addUnit({
    learn:[
     {h:"Three places your work is kept", body:[
       {lead:"Making a commit is like posting a parcel: you choose what goes in the box, close it, and write a label."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Three **Your turn** tasks **need a computer** with Git set up (Lesson 2). Two **work on a phone**, on GitHub’s website. Phone-only today? Do the phone tasks, and read the computer ones with their outputs.",
+      "Three **Your turn** tasks **need a computer** with Git set up (Lesson 2). Phone-only today? Do the phone tasks, and read the computer ones with their outputs.",
       "On a computer, Git keeps your work in three places:",
       {list:[
         "The **[[working-tree|working tree]]** is your project folder as you see it: the files you open and edit. Saving a file in your editor changes the working tree, and nothing else.",
@@ -336,7 +335,7 @@ ICA.addUnit({
       {code:"$ git status\nfatal: not a git repository (or any of the parent directories): .git", lang:"txt", label:"Output"},
       "“Fatal” sounds scary, but nothing is damaged. It means “I found no `.git` folder here”. Move into the project with `cd garden-club` and try again.",
       {warn:"Run `git init` once, in the project’s own folder. Don’t run it in your [[home-directory|home folder]] or your Documents folder: Git would then treat everything inside as one giant project. If you do it by mistake, delete only the `.git` folder it made."},
-      {h:"Your turn 1 · needs a computer · about 5 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "Open a terminal. Type `mkdir garden-club` and press [[kbd:Enter]]. Then `cd garden-club`, then `git init`.",
         "Type `git status` and press [[kbd:Enter]]. You should see `No commits yet` and `nothing to commit`.",
@@ -354,7 +353,7 @@ ICA.addUnit({
       {code:"$ git commit -m \"Add home page and basic styles\"\n[main (root-commit) e5a98f1] Add home page and basic styles\n 2 files changed, 13 insertions(+)\n create mode 100644 index.html\n create mode 100644 style.css", lang:"txt", label:"Output", cap:"`root-commit` means the very first commit. `e5a98f1` is its short hash; yours will differ. “13 insertions” means 13 new lines."},
       "Now `git status` says `nothing to commit, working tree clean`: every file in the folder matches the last commit. From here the rhythm is always the same:",
       {ol:["Edit files and save them.","`git status` to see what changed.","`git add` the files that belong in this change.","`git commit -m \"…\"` with a clear message."]},
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Open your `garden-club` folder in VS Code (**File → Open Folder**), as in Unit 1. Create `index.html` with these lines and save it:",
       {code:"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>Riverside Garden Club</title>\n</head>\n<body>\n  <h1>Riverside Garden Club</h1>\n  <p>We meet every Saturday at 9:00.</p>\n</body>\n</html>", lang:"html", label:"index.html"},
       {ol:[
@@ -380,7 +379,7 @@ ICA.addUnit({
         ["`more changes`","`Add alt text to garden photos`"],
         ["`final version!!`","`Add seed swap to events page`"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "On GitHub’s website, add the same home page to your `git-practice` repository from Lesson 1.",
       {ol:[
         "Open `git-practice`. Tap **Add file**, then **Create new file**. (If you don’t see **Add file**, look for a **+** button above the file list.)",
@@ -403,14 +402,14 @@ ICA.addUnit({
         "A line that starts with a space is unchanged. Git shows three of these above and below each change, so you know where you are."
       ]},
       "After `git add index.html`, plain `git diff` shows **nothing**, because the folder now matches the staging area. To see what is staged, use `git diff --staged`. Checking it just before every commit is a good habit.",
-      {h:"Your turn 4 · needs a computer · about 10 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       {ol:[
         "In `index.html`, change `9:00` to `8:30` and save.",
         "Run `git diff`. Find the `-` line with 9:00 and the `+` line with 8:30.",
         "Run `git add index.html`, then `git diff` (empty), then `git diff --staged` (your change again).",
         "Run `git commit -m \"Change meeting time to 8:30\"`, then `git log --oneline`. You should see two lines, newest first."
       ]},
-      {h:"Your turn 5 · works on a phone · about 8 minutes"},
+      {h:"Your turn 5"},
       {ol:[
         "In `git-practice`, open `index.html` and tap the **pencil**. Change `9:00` to `8:30`.",
         "Tap **Preview** and turn on **Show diff**: the old line is marked in red (removed) and the new line in green (added).",
@@ -476,7 +475,7 @@ ICA.addUnit({
     {id:"t2u7-l2-x8", type:"explain", after:5, q:"Rosa fixed a broken link in `about.html` and has also half-rewritten `contact.html`. Explain how Git’s staging area lets her commit just the link fix, and why that is useful.", hint:"Think of packing a parcel: what goes in the box before you close and label it?", model:"Git keeps work in three places. The working tree is the files she edits. The staging area is the contents of the next commit, like an open parcel. The repository is every commit made. Saving a file only changes the working tree. Rosa can run `git add about.html` to put just the link fix in the parcel and leave `contact.html` out. Then she runs `git commit -m \"Fix broken link on about page\"` to close and label it. Each commit then holds one sensible change with a clear message. This makes the history easy to read and to undo.", points:["Names the working tree, staging area and repository", "Says `git add` stages only the chosen file’s changes", "Says the unfinished file is left out of the commit", "Says this keeps one logical change per commit"]}
    ],
    apply:{intro:"Build a small repository with a real history, then read it. The computer steps use Git; the phone steps use GitHub’s website.", tasks:[
-     {t:"A third commit, and the history (about 15 minutes)", how:{
+     {t:"A third commit, and the history ", how:{
        win:["In VS Code, create `style.css` in `garden-club` with one line, such as `h1 { color: green; }`, and save it.","In PowerShell, inside `garden-club`: `git status`, `git add style.css`, `git commit -m \"Add basic styles\"`.","Run `git log --oneline`. You should see three commits, newest first."],
        mac:["Create `style.css` in `garden-club` with one line, such as `h1 { color: green; }`, and save it.","In Terminal, inside `garden-club`: `git status`, `git add style.css`, `git commit -m \"Add basic styles\"`.","Run `git log --oneline`. You should see three commits."],
        chromeos:["Create `style.css` in `garden-club` with one line, such as `h1 { color: green; }`. In the Linux Terminal, `nano style.css` opens a simple editor: [[kbd:Ctrl]] + [[kbd:O]] then [[kbd:Enter]] saves, [[kbd:Ctrl]] + [[kbd:X]] exits.","Run `git status`, `git add style.css`, `git commit -m \"Add basic styles\"`.","Run `git log --oneline`. You should see three commits."],
@@ -502,7 +501,7 @@ ICA.addUnit({
    learn:[
     {h:"Where is the mistake?", body:[
       {lead:"Git makes most mistakes fixable. First, find where the mistake is."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. Three **Your turn** tasks **need a computer** and use the `garden-club` repository from Lesson 3. Three **work on a phone**, in your `git-practice` repository.",
+      "Three **Your turn** tasks **need a computer** and use the `garden-club` repository from Lesson 3.",
       "Remember the three places from Lesson 3: the working tree (your folder), the staging area (the next commit) and the repository (the commits). Each place has its own undo tool:",
       {table:[
         ["Where the mistake is","Example","Tool in this lesson"],
@@ -520,7 +519,7 @@ ICA.addUnit({
       {code:"$ git restore index.html\n$ git status\nOn branch main\nnothing to commit, working tree clean", lang:"txt", label:"Output"},
       "**[[git-restore|`git restore file`]]** copies the staged version of the file back into your folder. When nothing is staged, that is the version from the last commit.",
       {warn:"`git restore file` is one of the few Git commands that can lose work. Edits that were never staged or committed are thrown away, with no undo. Run `git diff file` first and be sure."},
-      {h:"Your turn 1 · needs a computer · about 5 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "In your `garden-club` folder, add the line `<p>TEST TEST</p>` at the end of `index.html` and save.",
         "Run `git status --short`. You should see ` M index.html`.",
@@ -537,7 +536,7 @@ ICA.addUnit({
       {code:"$ git restore --staged notes.txt\nfatal: could not resolve HEAD", lang:"txt", label:"Output"},
       "That is why, before the first commit, `git status` suggests a different command: `git rm --cached file` (you saw it in Lesson 3). It also unstages the file and leaves it in your folder:",
       {code:"$ git rm --cached notes.txt\nrm 'notes.txt'", lang:"txt", label:"Output", cap:"Despite the `rm`, the file is **not** deleted from your folder. `--cached` means “only from the staging area”."},
-      {h:"Your turn 2 · needs a computer · about 5 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "In `garden-club`, create `notes.txt` with any line of text, and save it.",
         "Run `git add notes.txt`, then `git status`: it is under **Changes to be committed**.",
@@ -552,7 +551,7 @@ ICA.addUnit({
       "**[[git-revert|`git revert`]]** undoes a commit by making a **new** commit that does the opposite. `--no-edit` accepts Git’s suggested message, so no editor opens:",
       {code:"$ git revert --no-edit HEAD\n[main d9868df] Revert \"Make headings green\"\n Date: Sat Mar 14 10:38:00 2026 +0100\n 1 file changed, 1 insertion(+), 1 deletion(-)\n$ git log --oneline\nd9868df Revert \"Make headings green\"\necdbd34 Make headings green\naa74433 Add About page and link to it\n6c5e38a Change meeting time to 8:30\ne5a98f1 Add home page and basic styles", lang:"txt", label:"Output", cap:"Your hashes and date will differ. Instead of `HEAD`, you can give any commit’s short hash: `git revert ecdbd34`."},
       "The mistake is still in the history, followed by a commit that undoes it. That is useful: nothing is hidden, and people who already have the old commits aren’t confused. That is why `git revert` is the safe way to undo a commit, even after others have it.",
-      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       {ol:[
         "In `garden-club`, change the heading text in `index.html` to something silly, and save.",
         "Run `git commit -am \"Make heading silly\"`. (`-am` stages and commits files Git already tracks, from Lesson 3.)",
@@ -578,13 +577,13 @@ ICA.addUnit({
     ]},
     {h:"Undoing on GitHub’s website", body:[
       "GitHub’s website has no `restore` or `revert` button for a single commit. You can still undo things there, by hand, in the same three places.",
-      {h:"Your turn 4 · works on a phone · about 3 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "In `git-practice`, open `README.md` and tap the **pencil**. Delete a line.",
         "Tap **Cancel changes** (next to **Commit changes…**). If GitHub asks whether to discard your changes, confirm."
       ]},
       "**Expected result:** the README is unchanged, and the commit list has no new commit. Like `git restore`, this threw away edits that were never committed.",
-      {h:"Your turn 5 · works on a phone · about 8 minutes"},
+      {h:"Your turn 5"},
       "Make a mistake on purpose, then undo it with a new commit, as `git revert` does.",
       {ol:[
         "Open `index.html`, tap the **pencil**, and change the heading to `Riverside Garden Clubb`. Commit with the message `Change heading`.",
@@ -593,7 +592,7 @@ ICA.addUnit({
         "Commit with the message `Revert \"Change heading\"`."
       ]},
       "**Expected result:** the heading is correct again, and the history shows both commits: the mistake, then the undo.",
-      {h:"Your turn 6 · works on a phone · about 6 minutes"},
+      {h:"Your turn 6"},
       {ol:[
         "Open `index.html` and tap **History**.",
         "Tap the oldest commit in the list, **Add home page**. Its green lines show the file’s first version. Find the meeting time: it says `9:00`.",
@@ -650,8 +649,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice each undo on purpose, so you know what it does before you need it.", tasks:[
-     {t:"Fix a commit message (needs a computer, about 5 minutes)", how:["In `garden-club`, change any line, save, and run `git commit -am \"Fix teh footer\"` (with the typo).","Run `git commit --amend -m \"Fix the footer\"`.","Run `git log --oneline`. Only the corrected message appears, with a new hash."], write:"Paste the two newest lines of your `git log --oneline`."},
-     {t:"Choose the right tool (works on a phone, about 5 minutes)", how:["Write the command you would use in each of these four situations.","Situation 1: you edited `style.css` and want the committed version back.","Situation 2: you staged `notes.txt` by mistake, after your first commit.","Situation 3: a commit you already shared added a wrong price.","Situation 4: your last commit has a typo in its message, and you haven’t shared it.","Check your answers with the table in **Where is the mistake?**"], write:"Your four commands."}
+     {t:"Fix a commit message (needs a computer)", how:["In `garden-club`, change any line, save, and run `git commit -am \"Fix teh footer\"` (with the typo).","Run `git commit --amend -m \"Fix the footer\"`.","Run `git log --oneline`. Only the corrected message appears, with a new hash."], write:"Paste the two newest lines of your `git log --oneline`."},
+     {t:"Choose the right tool", how:["Write the command you would use in each of these four situations.","Situation 1: you edited `style.css` and want the committed version back.","Situation 2: you staged `notes.txt` by mistake, after your first commit.","Situation 3: a commit you already shared added a wrong price.","Situation 4: your last commit has a typo in its message, and you haven’t shared it.","Check your answers with the table in **Where is the mistake?**"], write:"Your four commands."}
    ], proof:"A commit message fixed with `--amend`, a revert commit in your history, and the right undo tool for four situations."},
    read:[
      {book:"progit", where:"Chapter 2, “Git Basics”: 2.4 Undoing Things"},
@@ -671,7 +670,7 @@ ICA.addUnit({
    learn:[
     {h:"Why branches?", body:[
       {lead:"A branch lets you try something without putting the working version at risk."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Two **Your turn** tasks **need a computer** (the `garden-club` repository). Three **work on a phone** (`git-practice`).",
+      "Two **Your turn** tasks **need a computer** (the `garden-club` repository).",
       "Picture the garden club’s live website. GitHub Pages publishes it from the `main` branch, as in Unit 5. Amara wants to build an events page, which will take a few evenings. Meanwhile someone reports a typo on the home page that should be fixed today. If she does everything on `main`, a half-built events page could go live together with the typo fix.",
       "With branches she keeps the two apart:",
       {list:[
@@ -693,7 +692,7 @@ ICA.addUnit({
       {code:"$ git status --short\n M events.html\n$ git switch main\nerror: Your local changes to the following files would be overwritten by checkout:\n\tevents.html\nPlease commit your changes or stash them before you switch branches.\nAborting", lang:"txt", label:"Output", cap:"“Aborting” means the switch didn’t happen. Nothing changed."},
       "Commit the changes on the branch where they belong, or throw them away with `git restore`. Then switch. (`stash` is a third way, which puts changes aside; Pro Git section 7.3 explains it if you want it later.)",
       "If switching **wouldn’t** overwrite anything, Git lets you switch, and your uncommitted edits come with you. They belong to no branch until you commit them. Run `git status` after switching, so that doesn’t surprise you.",
-      {h:"Your turn 1 · needs a computer · about 10 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "In `garden-club`, run `git switch -c events-page`. You should see `Switched to a new branch 'events-page'`.",
         "In your editor, create `events.html` with a heading `<h1>Events</h1>` and one paragraph. Save it.",
@@ -717,7 +716,7 @@ ICA.addUnit({
       {h:"Deleting a merged branch"},
       "When a branch is merged, delete its label with `git branch -d name`. The commits stay in the history; only the label goes. Git refuses `-d` if the branch has commits that aren’t merged into the branch you’re on. That protects unfinished work:",
       {code:"$ git branch -d new-colors\nDeleted branch new-colors (was 57dab77).\n$ git branch -d draft-menu\nerror: the branch 'draft-menu' is not fully merged.\nIf you are sure you want to delete it, run 'git branch -D draft-menu'", lang:"txt", label:"Output", cap:"Capital `-D` deletes anyway. Use it only when you really want to drop that work."},
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "On `main`, run `git merge events-page`. Look for `Fast-forward` in the output.",
         "Run `git branch -d events-page`. You should see `Deleted branch events-page`.",
@@ -729,14 +728,14 @@ ICA.addUnit({
     ]},
     {h:"Branches on GitHub’s website", body:[
       "GitHub’s website has a **branch menu** above the file list. It shows the branch you’re looking at, usually `main`. You can create branches there and switch between them, just like `git switch`.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open `git-practice`. Tap the branch menu (it says **main**).",
         "In the box **Find or create a branch…**, type `events-page`.",
         "Tap the **Create branch** option that appears under the box. It names `events-page` and says it starts from `main`."
       ]},
       "**Expected result:** the branch menu now says **events-page**. The files are the same as on `main`, because the new label points at the same commit.",
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Check that the branch menu says **events-page**. Tap **Add file**, then **Create new file**.",
         "Name it `events.html` and type `<h1>Events</h1>` and one paragraph.",
@@ -748,7 +747,7 @@ ICA.addUnit({
     {h:"Merging on GitHub’s website", body:[
       "On `main`, `events.html` is **not** listed. It exists only on `events-page`, exactly like `events.html` on a computer before the merge.",
       "On GitHub’s website you merge branches through a page called a **pull request**. It asks: “please merge the commits on this branch into that branch”. Lesson 9 covers pull requests fully, with reviews and discussions. Here you use just the buttons to merge.",
-      {h:"Your turn 5 · works on a phone · about 8 minutes"},
+      {h:"Your turn 5"},
       {ol:[
         "On the repository’s front page, you may see a yellow banner that names `events-page`, with a button **Compare & pull request**. Tap it. (No banner? Tap **Pull requests**, then **New pull request**. Choose **base: main** and **compare: events-page**.)",
         "Check the arrow: **base: main ← compare: events-page**. Tap **Create pull request**.",
@@ -801,7 +800,7 @@ ICA.addUnit({
     {id:"t2u7-l3-x8", type:"explain", after:4, q:"The garden club’s site publishes from `main`. Explain why Amara should build a new events page on a separate branch, and what she does when it is ready.", hint:"What would go live if she committed a half-built page to `main`?", model:"Because the site publishes from `main`, anything committed there goes live. Suppose Amara built the events page on `main`. A half-finished page could be published along with any urgent fix, such as a typo on the home page. On a separate branch, `events-page`, the unfinished work stays off the live site. `main` keeps the working version. So she can still fix and publish the typo on `main` today. A branch is just a movable label on a commit, so it is cheap to make. When the page is ready, she switches to `main` and merges `events-page` into it.", points:["Says `main` holds the working, published site", "Says unfinished work on a branch doesn’t go live", "Says urgent fixes can still be made on `main`", "Says she merges the branch into `main` when it is ready"]}
    ],
    apply:{intro:"Use a branch for a real, small change, so it becomes a habit.", tasks:[
-     {t:"A branch for a small change (about 10 minutes)", how:{
+     {t:"A branch for a small change ", how:{
        win:["In `garden-club`, run `git switch -c fix-typo`. Change one word in `index.html`, then `git commit -am \"Fix typo on home page\"`.","Run `git switch main`, then `git merge fix-typo`. Was it a fast-forward?","Run `git branch -d fix-typo`, then `git log --oneline --graph`."],
        mac:["In `garden-club`, run `git switch -c fix-typo`. Change one word in `index.html`, then `git commit -am \"Fix typo on home page\"`.","Run `git switch main`, then `git merge fix-typo`. Was it a fast-forward?","Run `git branch -d fix-typo`, then `git log --oneline --graph`."],
        chromeos:["In the Linux Terminal, inside `garden-club`, run `git switch -c fix-typo`. Change one word in `index.html`, then `git commit -am \"Fix typo on home page\"`.","Run `git switch main`, then `git merge fix-typo`. Was it a fast-forward?","Run `git branch -d fix-typo`, then `git log --oneline --graph`."],
@@ -825,7 +824,7 @@ ICA.addUnit({
    learn:[
     {h:"When Git needs your help", body:[
       {lead:"Most merges finish on their own. A conflict happens only when two branches changed the same lines in different ways."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. Two **Your turn** tasks **need a computer** (`garden-club`). Three **work on a phone** (`git-practice`).",
+      "Two **Your turn** tasks **need a computer** (`garden-club`).",
       "Git compares each branch with the commit where the two branches split. Then it combines the changes:",
       {table:[
         ["What the two branches did","What Git does"],
@@ -863,7 +862,7 @@ ICA.addUnit({
       {code:"$ git add index.html\n$ git status\nOn branch main\nAll conflicts fixed but you are still merging.\n  (use \"git commit\" to conclude merge)\n\nChanges to be committed:\n\tmodified:   index.html\n$ git commit --no-edit\n[main 60c7ae8] Merge branch 'winter-hours'\n$ git log --oneline --graph\n*   60c7ae8 Merge branch 'winter-hours'\n|\\  \n| * ed7f387 Give winter meeting time\n* | 549843f Move meetings to Sunday\n|/  \n…", lang:"txt", label:"Output", cap:"The merge is done. The history continues below `…`."},
       {warn:"Don’t commit a file that still contains `<<<<<<<`, `=======` or `>>>>>>>` lines. Git won’t stop you, and in a web page those lines show up as text on the live site. Search for `<<<<<<<` before you commit."},
       {tip:"Many editors help with conflicts. VS Code highlights them and offers buttons such as **Accept Current Change**, **Accept Incoming Change** and **Accept Both Changes**. Check the result anyway."},
-      {h:"Your turn 1 · needs a computer · about 15 minutes"},
+      {h:"Your turn 1 · needs a computer"},
       {ol:[
         "In `garden-club`, on `main`, run `git switch -c winter-hours`. Change the meeting time sentence in your `index.html` paragraph to `We meet every Saturday at 10:00 in winter.` Save, then run `git commit -am \"Give winter meeting time\"`.",
         "Run `git switch main`. Change **the same sentence** to `We meet every Sunday at 8:30.` Save, then run `git commit -am \"Move meetings to Sunday\"`.",
@@ -876,7 +875,7 @@ ICA.addUnit({
     {h:"Backing out: git merge --abort", body:[
       "Changed your mind halfway? Merged the wrong branch? `git merge --abort` puts everything back exactly as it was before the merge started. Any resolving you typed is thrown away:",
       {code:"$ git merge summer-hours\nAuto-merging index.html\nCONFLICT (content): Merge conflict in index.html\nAutomatic merge failed; fix conflicts and then commit the result.\n$ git merge --abort\n$ git status\nOn branch main\nnothing to commit, working tree clean", lang:"txt", label:"Output"},
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "Run `git switch -c summer-hours`. Change your meeting sentence again, to a summer time. Save and run `git commit -am \"Give summer meeting time\"`.",
         "Run `git switch main`. Change the same sentence in a different way. Save and run `git commit -am \"Say which months are winter\"`.",
@@ -887,20 +886,20 @@ ICA.addUnit({
     ]},
     {h:"Conflicts on GitHub’s website", body:[
       "On GitHub, a conflict shows up in a pull request: the page says the branch has conflicts that must be resolved, and the merge button is not available. For simple conflicts like this one, GitHub offers an editor in the browser.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "First, make two branches change the same line.",
       {ol:[
         "In `git-practice`, open the branch menu and create a branch `winter-hours` from `main`.",
         "On `winter-hours`, open `index.html`, tap the **pencil**, and change the meeting sentence to `We meet every Saturday at 10:00 in winter.` Commit to `winter-hours`.",
         "Switch the branch menu to **main**. Edit the **same sentence** in `index.html` to `We meet every Sunday at 8:30.` Commit to `main`."
       ]},
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Tap **Pull requests**, then **New pull request**. Choose **base: main** and **compare: winter-hours**.",
         "Read the message at the top. GitHub says the branches **can’t be automatically merged**. Tap **Create pull request** anyway.",
         "Scroll down. The pull request says the branch has conflicts, and shows a **Resolve conflicts** button."
       ]},
-      {h:"Your turn 5 · works on a phone · about 8 minutes"},
+      {h:"Your turn 5"},
       {ol:[
         "Tap **Resolve conflicts**. The editor shows the same three kinds of marker lines, with a branch name after `<<<<<<<` and after `>>>>>>>`.",
         "Edit the text to `We meet every Sunday at 8:30 (10:00 in winter).` Delete all three marker lines.",
@@ -969,7 +968,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Explain a conflict in your own words. You can do this on any device.", tasks:[
-     {t:"Explain your conflict (works on a phone, about 10 minutes)", how:["Copy the conflict from Your turn 1 or Your turn 5, with its three marker lines.","Under each part, write what it is: your side, the divider, the incoming side, the end.","Write the line you chose, and why."], write:"The conflict, your labels and your chosen line."}
+     {t:"Explain your conflict", how:["Copy the conflict from Your turn 1 or Your turn 5, with its three marker lines.","Under each part, write what it is: your side, the divider, the incoming side, the end.","Write the line you chose, and why."], write:"The conflict, your labels and your chosen line."}
    ], proof:"A conflict resolved and merged, on a computer or on GitHub. On a computer, a merge you backed out of with `git merge --abort`. The parts of a conflict, explained in your own words."},
    read:[
      {book:"progit", where:"Chapter 3, “Git Branching”: 3.2 Basic Branching and Merging → “Basic Merge Conflicts”"},
@@ -988,7 +987,7 @@ ICA.addUnit({
    learn:[
     {h:"Remotes: the same repository, somewhere else", body:[
       {lead:"So far, your `garden-club` repository has been only on your computer. A remote is another copy of it, usually on GitHub, that you can send commits to and get commits from."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. Three **Your turn** tasks **work on a phone**. Two **need a computer**, and sign-in can take a while the first time.",
+      "Two of the tasks **need a computer**, and sign-in can take a while the first time.",
       "A **[[remote|remote]]** is a named address of another copy of the repository. The usual name for the main one is **`origin`**. It isn’t a special word: it is just the name most guides use, and the name `git clone` gives automatically.",
       {fig:'<svg viewBox="0 0 340 346"><defs><marker id="t2u7a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="30" y="10" width="280" height="72" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">GitHub: garden-club</text><text class="s" x="170" y="58" text-anchor="middle">the remote, called origin</text><text class="s" x="170" y="74" text-anchor="middle">commits + history, online</text><path class="d-ink" d="M55,200 L55,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="62" y="140">push</text><path class="d-ink" d="M115,88 L115,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="122" y="160">pull</text><path class="d-ink" d="M225,200 L225,90" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="232" y="140">push</text><path class="d-ink" d="M285,88 L285,198" stroke-width="2" marker-end="url(#t2u7a5)"/><text class="mono" x="292" y="160">pull</text><rect class="d-lup" x="10" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="85" y="232" text-anchor="middle">Amara’s laptop</text><text class="s" x="85" y="252" text-anchor="middle">full copy</text><text class="s" x="85" y="268" text-anchor="middle">+ all history</text><rect class="d-lup" x="180" y="204" width="150" height="72" rx="8" stroke-width="2"/><text x="255" y="232" text-anchor="middle">Kenji’s laptop</text><text class="s" x="255" y="252" text-anchor="middle">full copy</text><text class="s" x="255" y="268" text-anchor="middle">+ all history</text><text class="s" x="10" y="306">push sends commits the remote doesn’t have;</text><text class="s" x="10" y="322">pull gets commits you don’t have and merges them.</text><text class="s" x="10" y="338">git clone makes the first copy, with origin set.</text></svg>', alt:"A GitHub repository called garden-club, the remote named origin, at the top. Below it, Amara’s laptop and Kenji’s laptop, each with a full copy and all history. From each laptop, an arrow labeled push goes up to GitHub and an arrow labeled pull comes down. Notes: push sends commits the remote doesn’t have; pull gets commits you don’t have and merges them; git clone makes the first copy, with origin set.", cap:"Everyone has a complete repository. GitHub is the shared meeting point, not the only copy."},
       {table:[
@@ -1012,7 +1011,7 @@ ICA.addUnit({
     ]},
     {h:"Put your local repository on GitHub", body:[
       "To put `garden-club` on GitHub, Amara first creates an **empty** repository there. Empty matters: the history is coming from her computer, so GitHub must not make its own first commit.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open **github.com/new**. Name the repository `garden-club`.",
         "Choose **Public** or **Private**. Public means anyone can see the files and the whole history. Private means only you and people you invite. Either is fine for practice; never put secrets in either.",
@@ -1028,7 +1027,7 @@ ICA.addUnit({
         "`git push -u origin main` sends the `main` branch to `origin`. `-u` also links your `main` to GitHub’s `main` (Git calls it `origin/main`). After this first time, plain `git push` is enough."
       ]},
       {code:"$ git push -u origin main\n…\nTo https://github.com/amara-m/garden-club.git\n * [new branch]      main -> main\nbranch 'main' set up to track 'origin/main'.", lang:"txt", label:"Output", cap:"Tested with a stand-in for GitHub on the same computer; the address has been replaced. Git also prints some progress lines (the `…`), which vary."},
-      {h:"Your turn 2 · needs a computer · about 20 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "**Mac or Chromebook only:** install the GitHub CLI. Mac: download the installer from **cli.github.com**, or run `brew install gh` if you use Homebrew. Chromebook: follow the Debian steps linked from cli.github.com. Then run `gh auth login` and answer as above.",
         "In your terminal, `cd` into `garden-club`. Run `git status` and check it says `nothing to commit, working tree clean`. Commit anything left over first.",
@@ -1043,13 +1042,13 @@ ICA.addUnit({
       {code:"$ git clone https://github.com/amara-m/garden-club.git\nCloning into 'garden-club'...\n…\n$ cd garden-club\n$ git log --oneline -3\n31ae8f9 Say which months are winter\n60c7ae8 Merge branch 'winter-hours'\n549843f Move meetings to Sunday", lang:"txt", label:"Output", cap:"`-3` shows only the newest three commits. Kenji has the files and the full history."},
       "`git clone` made a new folder called `garden-club`, with all the files, every commit, and `origin` already set to the address.",
       {warn:"Clone into a normal folder, **not inside another repository**. Before cloning, run `git status`: it should say `fatal: not a git repository`. If it shows a branch instead, you are inside a repository. Move out with `cd ..` and check again."},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open your `git-practice` repository. Tap the green **Code** button. Under **HTTPS**, copy the address. It ends in `.git`.",
         "In your notes, write the clone command for it: `git clone` followed by a space and the address.",
         "Under it, write the `cd` command that moves into the new folder. (The folder has the repository’s name.)"
       ]},
-      {h:"Your turn 4 · needs a computer · about 10 minutes"},
+      {h:"Your turn 4 · needs a computer"},
       {ol:[
         "In your terminal, go to a normal folder, such as your Documents folder. (If you are inside `garden-club`, run `cd ..` first.) Run `git status` and check that it says `fatal: not a git repository`.",
         "Run your clone command for `git-practice` from Your turn 3. It is private, so Git signs you in.",
@@ -1112,7 +1111,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Put the repository you built on GitHub, and get a GitHub repository onto your computer. If you have only a phone, prepare the commands.", tasks:[
-     {t:"Push and clone (about 25 minutes)", how:{
+     {t:"Push and clone ", how:{
        win:["Do Your turn 2: push `garden-club` with the three lines from GitHub’s page. Sign in with your browser when the window opens.","Do Your turn 4: clone `git-practice` into your Documents folder.","Reload `garden-club` on GitHub and check the commit list."],
        mac:["Install `gh`, run `gh auth login`, then do Your turn 2: push `garden-club`.","Do Your turn 4: clone `git-practice` into your Documents folder.","Reload `garden-club` on GitHub and check the commit list."],
        chromeos:["Install `gh` (Debian steps from cli.github.com), run `gh auth login`, then do Your turn 2: push `garden-club`.","Do Your turn 4: clone `git-practice` in the Linux Terminal.","Reload `garden-club` on GitHub in Chrome and check the commit list."],
@@ -1137,7 +1136,7 @@ ICA.addUnit({
    learn:[
     {h:"The daily loop", body:[
       {lead:"When several people share a repository, every working session follows the same three steps."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. Three **Your turn** tasks **work on a phone**. Two **need a computer**, with the `garden-club` repository you pushed in Lesson 7.",
+      "Two of the tasks **need a computer**, with the `garden-club` repository you pushed in Lesson 7.",
       {ol:[
         "**`git pull`** first, to get everyone else’s new commits.",
         "Edit, `git add`, `git commit`, as in Lesson 3. Commit as often as you like: it all stays on your computer.",
@@ -1166,14 +1165,14 @@ ICA.addUnit({
     ]},
     {h:"Practice with a pretend teammate", body:[
       "You can meet a rejected push safely on your own: GitHub’s website plays your teammate.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Play Kenji. In your browser, open your `garden-club` repository on GitHub. (Phone only, with no computer? Use `git-practice` for all the phone tasks.)",
       {ol:[
         "Open `index.html` and tap the **pencil**.",
         "Under the `<h1>` line, add `<p>New members are always welcome.</p>`.",
         "Commit directly to `main` with the message `Welcome new members`."
       ]},
-      {h:"Your turn 2 · needs a computer · about 15 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Now be Amara, on your computer. **Don’t pull yet.**",
       {ol:[
         "In `garden-club`, open `style.css`, add the line `p { line-height: 1.5; }` and save. (A different file from Kenji’s, so there will be no conflict.)",
@@ -1182,7 +1181,7 @@ ICA.addUnit({
         "Run `git config --global pull.rebase false`, then `git pull`. If an editor opens, save and close it. You should see `Merge made by the 'ort' strategy.`",
         "Run `git log --oneline --graph -4` and find both commits joined by a merge commit. Then run `git push`. This time it goes through."
       ]},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open the commit list of `garden-club` on GitHub. The newest commit is **Merge branch 'main' of https://github.com/…**. Tap it.",
         "Near the top, find **2 parents**, with two short hashes: Kenji’s commit and yours.",
@@ -1192,7 +1191,7 @@ ICA.addUnit({
     {h:"Publishing your Pages site with Git", body:[
       "Your Unit 5 site is a repository on GitHub, and [[github-pages|GitHub Pages]] publishes it from one branch, usually `main`. Each new commit on that branch starts a new **deploy**: GitHub builds and publishes the site again. It doesn’t matter whether the commit was pushed from a computer or made on the website.",
       "With Git on a computer, you clone the site once. Then you edit, and preview the page in your browser straight from the folder. You commit, and push only when it looks right. If a push breaks something, `git revert` the bad commit and push again. Pages publishes the fixed version.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Open your Unit 5 site’s repository and open `index.html`.",
         "Tap the **pencil**, make one small change, such as a sentence in a paragraph.",
@@ -1200,7 +1199,7 @@ ICA.addUnit({
         "Tap the **Actions** tab. Wait until the newest run shows a green check mark. It usually takes a minute or two.",
         "Open your live site and reload it. Your change is there."
       ]},
-      {h:"Your turn 5 · needs a computer · about 15 minutes"},
+      {h:"Your turn 5 · needs a computer"},
       {ol:[
         "Go to a normal folder (not inside a repository). Copy your site’s HTTPS address from the green **Code** button, and run `git clone` with it. Then `cd` into the new folder.",
         "Change something small in `index.html`. Open the file in your browser to preview it.",
@@ -1250,7 +1249,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make the daily loop a habit on a real project.", tasks:[
-     {t:"One day of the loop (about 15 minutes)", how:{
+     {t:"One day of the loop ", how:{
        win:["In your site’s folder (Your turn 5), run `git pull` first, even if you think nothing changed.","Make two small commits, with a clear message each. Run `git status`: it should say you are ahead by 2 commits.","Run `git push`, then `git status`: “up to date”."],
        mac:["In your site’s folder, run `git pull` first.","Make two small commits. Run `git status`: ahead by 2 commits.","Run `git push`, then `git status`: “up to date”."],
        chromeos:["In your site’s folder, in the Linux Terminal, run `git pull` first.","Make two small commits. Run `git status`: ahead by 2 commits.","Run `git push`, then `git status`: “up to date”."],
@@ -1275,7 +1274,7 @@ ICA.addUnit({
    learn:[
     {h:"Pull requests", body:[
       {lead:"A pull request turns “I changed something” into a page where others can see the change, discuss it and approve it before it reaches `main`."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Four **Your turn** tasks **work on a phone**. One **needs a computer**.",
+      "One of the tasks **needs a computer**.",
       "A **[[pull-request|pull request]]** (PR) is a proposal: “please merge the commits on this branch into that branch”. It is a page on GitHub. (GitLab calls the same thing a merge request.) It has three tabs:",
       {list:[
         "**Conversation**: the description, and everyone’s comments.",
@@ -1292,7 +1291,7 @@ ICA.addUnit({
         "Write a clear title and a description: what changed, why, and how to check it.",
         "Tap **Create pull request**. If the work isn’t ready for review yet, choose **Create draft pull request** from the button’s menu instead."
       ]},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open `garden-club` on GitHub (phone only: `git-practice`). From the branch menu, create a branch `add-contact`.",
         "On `add-contact`, open `index.html`, tap the **pencil**, and add `<p>Contact: hello@example.com</p>` before `</body>`. Commit to `add-contact` with the message `Add contact line`.",
@@ -1317,7 +1316,7 @@ ICA.addUnit({
         ["(silence, then merge)","“Looks good. I checked it on my phone too. Approving.”"]
       ]},
       "When you receive a review, remember it is about the change, not about you. Reply to each comment, push fixes to the same branch, and say thank you.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In your pull request, open **Files changed** and read the diff.",
         "Tap **Review changes** (or **Submit review**, in GitHub’s newer layout). Write a short, helpful comment, for example: `The address is at the bottom, which is where visitors look for it. One idea: make it a link.`",
@@ -1335,7 +1334,7 @@ ICA.addUnit({
       ]},
       "For beginners, the default, **Create a merge commit**, is fine. After merging, GitHub offers **Delete branch**. On a computer, then run `git switch main` and `git pull` to get the merged result.",
       "A merged PR has one more button: **Revert**. It creates a **new** pull request that undoes the merge. Merge that one, and the change is gone, with the history kept, just like `git revert` (Lesson 4).",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your PR, tap **Merge pull request**, then **Confirm merge**, then **Delete branch**. Check `index.html` on `main`: the contact line is there.",
         "Back on the merged PR, scroll down and tap **Revert**. GitHub opens a new pull request called **Revert \"Add contact line to home page\"**.",
@@ -1362,7 +1361,7 @@ ICA.addUnit({
       {ex:"Title: Events page link gives 404 on phones\n\nSteps: open the home page on a phone, tap “Events”.\nExpected: the events page.\nActual: “404 File not found”.\nNotes: the link is href=\"Events.html\" but the file\nis events.html.", label:"A clear issue", mono:true},
       "A pull request can close an issue for you. If its description says `Fixes #12`, then merging the PR into `main` closes issue 12 automatically. `Closes #12` and `Resolves #12` work too.",
       "Before opening an issue in someone else’s project, search its existing issues, and read its `CONTRIBUTING` file if it has one.",
-      {h:"Your turn 4 · works on a phone · about 10 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "In the same repository, tap the **Issues** tab, then **New issue**. (If GitHub offers templates, choose a blank issue.)",
         "Title: `Home page has no opening hours`. Description: write steps, what you expected and what you saw, as in the example.",
@@ -1375,7 +1374,7 @@ ICA.addUnit({
     {h:"From a computer, and common misconceptions", body:[
       "On a computer, the only new step is pushing a branch. Amara pushed one to GitHub:",
       {code:"$ git push -u origin fix-menu-link\nTo https://github.com/amara-m/garden-club.git\n * [new branch]      fix-menu-link -> fix-menu-link\nbranch 'fix-menu-link' set up to track 'origin/fix-menu-link'.", lang:"txt", label:"Output", cap:"Tested with a stand-in for GitHub; the address has been replaced. GitHub itself also prints a few lines starting with `remote:`, including a link for opening a pull request."},
-      {h:"Your turn 5 · needs a computer · about 15 minutes"},
+      {h:"Your turn 5 · needs a computer"},
       {ol:[
         "In `garden-club`, run `git pull`, then `git switch -c add-footer`.",
         "Add `<footer>Riverside Garden Club</footer>` before `</body>` in `index.html`, save, and run `git commit -am \"Add footer\"`.",
@@ -1427,7 +1426,7 @@ ICA.addUnit({
     {id:"t2u7-l5-x8", type:"explain", after:5, q:"Explain what a pull request is, and why many teams, and even careful people working alone, merge every change through one.", hint:"Despite the name, who pulls what? What does the PR page let people do?", model:"A pull request is a proposal: “please merge the commits on this branch into that branch”. Despite the name, you don’t pull anything. You ask for your work to be pulled in. It is a page on GitHub. People can see the changes line by line on the Files changed tab. They can discuss, review and improve them. New commits pushed to the branch appear automatically. Finally, someone with write access merges it. Make every change on a branch and merge it through a pull request. This gives each change a second look. It also keeps a record of why it was made, while `main` stays working.", points:["Says a pull request proposes merging one branch into another", "Says the changes can be seen, discussed and reviewed before merging", "Says it gives a second look and a record of why, keeping `main` working"]}
    ],
    apply:{intro:"Find a real project you’d like to help one day, and read how it works.", tasks:[
-     {t:"Read a real project’s pull requests (works on a phone, about 10 minutes)", how:["Open a public project on GitHub that you use or like. Tap its **Pull requests** tab.","Open one merged pull request. Read its description, the **Files changed** tab and the comments.","Open the **Issues** tab and read one issue. Does it give steps, what was expected and what happened?","Look for a `CONTRIBUTING` file in its file list."], write:"Copy one helpful review comment you found, and say why it helps."}
+     {t:"Read a real project’s pull requests", how:["Open a public project on GitHub that you use or like. Tap its **Pull requests** tab.","Open one merged pull request. Read its description, the **Files changed** tab and the comments.","Open the **Issues** tab and read one issue. Does it give steps, what was expected and what happened?","Look for a `CONTRIBUTING` file in its file list."], write:"Copy one helpful review comment you found, and say why it helps."}
    ], proof:"A pull request with a description and a review, merged and then reverted. An issue closed by a pull request. On a computer, a branch you pushed and merged."},
    read:[
      {book:"progit", where:"Chapter 6, “GitHub”: 6.2 Contributing to a Project"},
@@ -1447,7 +1446,7 @@ ICA.addUnit({
    learn:[
     {h:"Keeping things out: .gitignore", body:[
       {lead:"Some files should never be committed. A `.gitignore` file tells Git to leave them alone."},
-      "**Time for this lesson:** about 20 minutes of reading and about 55 minutes of practice. Three **Your turn** tasks **work on a phone**. One **needs a computer**.",
+      "One of the tasks **needs a computer**.",
       "Which files? Clutter made by your computer (`.DS_Store` on a Mac, `Thumbs.db` on Windows), drafts, large exports, and above all **secrets**. A **[[gitignore|`.gitignore`]]** file, at the top of the repository, lists names and patterns for Git to ignore:",
       {code:"# Operating system clutter\n.DS_Store\nThumbs.db\n\n# Secrets: never commit these\n.env\n\n# Work in progress\ndrafts/", lang:"txt", label:".gitignore"},
       {list:[
@@ -1460,7 +1459,7 @@ ICA.addUnit({
       {code:"$ git status --short\n?? .DS_Store\n?? .env\n?? Thumbs.db\n?? drafts/\n$ git status --short\n?? .gitignore", lang:"txt", label:"Output", cap:"After: only `.gitignore` itself is listed. Commit it like any other file, so everyone on the project ignores the same things."},
       "To find out why a file is ignored, ask Git. It prints the file name and line number of the rule:",
       {code:"$ git check-ignore -v .env\n.gitignore:6:.env\t.env", lang:"txt", label:"Output", cap:"Line 6 of `.gitignore`, the rule `.env`, matches the file `.env`."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open `garden-club` on GitHub (phone only: `git-practice`). Tap **Add file → Create new file**.",
         "Name it `.gitignore` (with the dot at the start).",
@@ -1474,7 +1473,7 @@ ICA.addUnit({
       {code:"$ git status --short\n M .gitignore\n M settings.json", lang:"txt", label:"Output"},
       "To stop tracking a file but keep your copy, use `git rm --cached` (from Lesson 4), then commit:",
       {code:"$ git rm --cached settings.json\nrm 'settings.json'\n$ git commit -am \"Stop tracking settings.json\"\n[main 425d9a2] Stop tracking settings.json\n 2 files changed, 1 insertion(+), 1 deletion(-)\n delete mode 100644 settings.json", lang:"txt", label:"Output", cap:"“delete mode” means Git no longer tracks the file. It is still in Amara’s folder, and `.gitignore` now applies to it. Its old versions stay in the history."},
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {ol:[
         "In `garden-club`, run `git pull` to get the `.gitignore` from Your turn 1. (No phone task done? Create `.gitignore` in your editor with the same lines, and commit it.)",
         "Create an empty `.env` file. In PowerShell: `New-Item .env -ItemType File` (it prints a short table about the file; that’s fine). In bash or zsh (Mac, Chromebook, Git Bash): `touch .env`.",
@@ -1512,7 +1511,7 @@ ICA.addUnit({
         ["CC BY 4.0","For writing and images: reuse is allowed with credit"]
       ]},
       "This is general information, not legal advice. Work for an employer or a school may have its own rules.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your repository, tap **Add file → Create new file**. Type `LICENSE` as the file name, in capital letters.",
         "A button **Choose a license template** appears. Tap it.",
@@ -1523,7 +1522,7 @@ ICA.addUnit({
     ]},
     {h:"READMEs and good habits", body:[
       "A **[[readme|README]]** (`README.md`) is the front page of a repository: what the project is, how to use or view it, and how to help. GitHub shows it below the file list. The `.md` means it is written in Markdown, a way of formatting plain text: a line starting with `#` becomes a heading.",
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "Open your repository’s `README.md` (in `garden-club`, create it with **Add file → Create new file** if it doesn’t exist yet).",
         "Write three short parts. First, a heading: `#` and the project’s name. Then one sentence on what the project is. Then one sentence on how to view it, such as its Pages address.",
@@ -1592,7 +1591,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Check your own repositories for clutter and secrets, and give one of them a license and a README.", tasks:[
-     {t:"A safety check of your repositories (works on a phone, about 15 minutes)", how:["Open each of your repositories on GitHub, including your Unit 5 site.","Look through the files for passwords, keys, tokens or personal details such as a home address or phone number.","If you find a real secret: change it at the service first, then remove the file and commit.","Make sure each repository you care about has a `README.md` that says what it is, and add a `LICENSE` where you want others to reuse your work."], write:"What did you check, and did you find anything that shouldn’t be there?"}
+     {t:"A safety check of your repositories", how:["Open each of your repositories on GitHub, including your Unit 5 site.","Look through the files for passwords, keys, tokens or personal details such as a home address or phone number.","If you find a real secret: change it at the service first, then remove the file and commit.","Make sure each repository you care about has a `README.md` that says what it is, and add a `LICENSE` where you want others to reuse your work."], write:"What did you check, and did you find anything that shouldn’t be there?"}
    ], proof:"A committed `.gitignore` that keeps `.env` and `drafts/` out, a LICENSE, and a README that says what the project is."},
    read:[
      {book:"swc", where:"Version Control with Git → “Ignoring Things” and “Licensing”"},

@@ -26,7 +26,6 @@ ICA.addUnit({
    learn:[
     {h:"The third layer of a web page", body:[
       {lead:"HTML says what is on a page, CSS says how it looks, and JavaScript says what it does."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice. The practice is four short **Your turn** tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone**.",
       "Think of a café’s web page. The HTML holds the content: the menu items, the prices, the opening hours. The CSS decides the colors, fonts and layout. Neither of them can **react**. They can’t show today’s specials when someone taps a button, add up an order, or say that the café opens in 25 minutes. That is JavaScript’s job.",
       {table:[
         ["Layer","Its job","On the café page"],
@@ -52,7 +51,7 @@ ICA.addUnit({
       {h:"Where you’ll see the Console on a phone"},
       "On a computer, the Console is part of the browser’s [[devtools|developer tools]] (Lesson 2 shows how to open it). Phone browsers have no Console, so this unit uses the **Web Lab** in this app. In the Lab, you write a page with a `<script>` element, press **Check**, and the Lab shows what the script wrote under **Console output**.",
       "Your scratch page for the whole unit is the Web Lab challenge **Your first page**. Its task is a page for a community garden: a heading that says **Green Corner Garden** and a paragraph under it. If you keep those two lines at the top, **Check** always shows a ✓, and you can ignore the ticks. The part you want is **Console output**, under the ticks.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Step 2: copy these two lines", weblab:"wl-first-page"},
       {code:'<script>\nconsole.log("Hello from JavaScript");\n<\/script>', lang:"html", label:"Step 3: type these three lines"},
       {ol:[
@@ -77,13 +76,13 @@ ICA.addUnit({
         "Line 4 logs **Done**. The lines always appear in the order of the statements."
       ]},
       "Plain numbers need no quotes. Besides `*`, you can use `+` (add), `-` (subtract) and `/` (divide). Lesson 5 covers numbers in detail.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Predict what each line shows, then try it. In **Your first page**, delete the line between `<script>` and `<\/script>`, and type these four lines there instead:",
       {code:'console.log("Minutes in a day:");\nconsole.log(24 * 60);\nconsole.log("24 * 60");\nconsole.log(100 / 4);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
       "Press **Check**. You should see four lines under **Console output**: `Minutes in a day:`, then `1440`, then `24 * 60`, then `25`. On most phone keyboards, `*` is on the first page of symbols (tap **?123** or **!#1**).",
       {h:"JavaScript is case-sensitive"},
       "**Case-sensitive** means that capital and small letters count as different. `console.log` works. `Console.log` and `console.Log` don’t, because they are different names, and JavaScript knows no command with those names. When JavaScript meets a line it can’t run, it **stops**. The lines after it never run.",
-      {h:"Your turn 3 · works on a phone · about 3 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "In your four lines from Your turn 2, change line 3 to start with a capital C: `Console.log(\"24 * 60\");`",
         "Press **Check**. Under **Console output** you should now see only two lines, `Minutes in a day:` and `1440`. Line 3 stopped the script, so line 4 never ran.",
@@ -103,7 +102,7 @@ ICA.addUnit({
       "Line 3 is a statement with `//` in front of it, so it doesn’t run. This is called **commenting out** a line. It is handy when you test: you can switch a line off without deleting it. Line 4 shows that a comment can also follow code on the same line. The statement before the `//` still runs.",
       "Use comments to explain **why** you did something, not to repeat what the code clearly says.",
       {tip:"Inside quotes, `//` is just text. `console.log(\"https://example.com\");` logs the whole address. It doesn’t start a comment."},
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       "In **Your first page**, replace the lines between `<script>` and `<\/script>` with the five lines below. Type the `//` with the Lab’s `/` key, twice.",
       {code:'// My first script\nconsole.log("Line A");\nconsole.log("Line B");\nconsole.log("Line C");\nconsole.log("Visit https://example.com");', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ol:[
@@ -163,7 +162,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Write a short script of your own and check every line of its output. It works in the Web Lab on a phone.", tasks:[
-     {t:"A script about your day (works on a phone, about 10 minutes)", how:[
+     {t:"A script about your day", how:[
        "Open **Your first page**. Keep the heading and paragraph at the top, and the `<script>` and `<\/script>` lines.",
        "Between them, write a comment on the first line that says what the script is for.",
        "Write a `console.log` line with a short sentence about your day, in quotes.",
@@ -189,7 +188,7 @@ ICA.addUnit({
    learn:[
     {h:"Where to read error messages", body:[
       {lead:"An error message is JavaScript telling you where it got confused and why. Every programmer sees them all day."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. Your turns 1 to 3 and the Apply task **work on a phone**. Your turn 4 **needs a computer** and is optional on a phone.",
+      "Your turn 4 **needs a computer** and is optional on a phone.",
       "In Lesson 1, a capital C made the script stop, but **Your first page** showed no message about it. That page shows Console output only. To read error messages on a phone, use a second Web Lab page that has a box for JavaScript alone.",
       "This unit borrows the challenge **Read what someone types** for this. Lesson 11 uses it for its real task. Until then, it is your **error page**. It works like this:",
       {list:[
@@ -197,7 +196,7 @@ ICA.addUnit({
         "When you press **Check**, it shows **JavaScript stopped with an error**, the line number, JavaScript’s own message and a short explanation in plain words. It also shows **Console output**.",
         "It will always say **Not quite yet**, with white boxes (⬜) instead of green ticks. Its Preview also shows a name box and a **Greet me** button. All of these belong to the challenge’s real task, which you do in Lesson 11. Ignore them for now."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {code:'console.log("Start");\nconsole.log(visitorCount);\nconsole.log("End");', lang:"js", label:"Type this on the error page", weblab:"wl-js-input"},
       {ol:[
         "Open **Read what someone types** (the **Try in Web Lab** link above). The **JavaScript** tab is open and empty.",
@@ -223,7 +222,7 @@ ICA.addUnit({
     {h:"Two kinds of error", body:[
       "Your turn 1 was a **[[runtime-error|runtime error]]**. The code followed the grammar of the language, but something went wrong **while it ran**. The lines before it had already run.",
       "A **[[syntax-error|syntax error]]** is different. It means the code breaks the grammar of the language, for example with a missing bracket. The engine reads the whole script before it runs any of it. So with a syntax error, **nothing in the script runs**, not even the lines before the mistake.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "On your error page, change line 2 to `console.log(\"Middle\";`: the text Middle in quotes, but with **no closing bracket** `)`.",
         "Press **Check**. You should see the error below, and **no Console output at all**. Even line 1 didn’t run.",
@@ -243,7 +242,7 @@ ICA.addUnit({
     {h:"A calm routine", body:[
       {key:"Read the place, the type and the message. Look at that line and the line before it. Fix the first error first, then check again. Later errors are often caused by the first one."},
       "When a script has several mistakes, JavaScript reports only one at a time. A syntax error is always reported first, because the engine finds it before it runs anything. Fix it, check again, and the next error appears, if there is one.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "This shopping list has **two** mistakes. Type it on your error page exactly as shown, mistakes included. Delete your old lines first.",
       {code:'console.log("Shopping list");\nconsole.log("Bread");\nconsol.log("Milk");\nconsole.log("Eggs";', lang:"js", label:"Type this (two mistakes on purpose)", weblab:"wl-js-input"},
       {ol:[
@@ -279,7 +278,7 @@ ICA.addUnit({
         "`src=\"script.js\"` tells the browser which file to load, like `src` on an image. The file is in the same folder as `index.html`.",
         "`defer` means “run this file only after the whole page has been read”. It matters once a script changes the page; Lesson 10 shows why."
       ]},
-      {h:"Your turn 4 · needs a computer (Windows 10 or 11) · about 15 minutes · optional on a phone"},
+      {h:"Your turn 4 · needs a computer (Windows 10 or 11) · optional"},
       {ol:[
         "Make a folder called `js-practice`. Open **Notepad** and type the HTML above. Choose **File → Save as**, set **Save as type** to **All files**, and save it in the folder as `index.html`. (Without **All files**, Notepad adds `.txt` to the name.)",
         "Start a new Notepad file, type the two lines of `script.js`, and save it the same way as `script.js`.",
@@ -324,15 +323,15 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l6-x4", type:"explain", q:"Explain the difference between a syntax error and a runtime error. Say which lines of a script run in each case.", after:2, hint:"When does the engine find each kind of mistake: before it runs anything, or while it runs?", model:"A syntax error means the code breaks the grammar of the language, for example a missing bracket or a quote that is never closed. The engine reads the whole script before running it, so it finds the problem first. No line of the script runs, not even the lines before the mistake. A runtime error happens while valid code is running, for example when a line uses a name that doesn’t exist (a ReferenceError). The lines before that line have already run, and the lines after it don’t run.", points:["Says a syntax error breaks the grammar (for example a missing bracket)", "Says nothing in the script runs with a syntax error", "Says a runtime error happens while the code runs", "Says lines before a runtime error run, and lines after it don’t"]}
    ],
-   apply:{intro:"Make error messages familiar by causing them on purpose. The first task works on a phone; the second needs a computer.", tasks:[
-     {t:"Break it three ways (works on a phone, about 15 minutes)", how:[
+   apply:{intro:"Make error messages familiar by causing them on purpose. The second task needs a computer.", tasks:[
+     {t:"Break it three ways", how:[
        "On your error page (**Read what someone types**), delete everything and write three `console.log` lines of your own. Press **Check** and make sure all three appear under Console output.",
        "Delete the closing quote in line 2. Press **Check**. Note the error type, the line and whether anything appeared under Console output. Put the quote back.",
        "Misspell `console` in line 3 (for example `consle`). Press **Check** and note the same three things. Fix it.",
        "Change `log` to `Log` in line 1. Press **Check** and note the same three things. Fix it.",
        "Expected: the missing quote gives a SyntaxError and no output. `consle` gives a ReferenceError after two lines of output. `Log` gives a TypeError and no output, because line 1 failed."
      ], write:"For each mistake: the error type, the line, and which lines ran."},
-     {t:"The same three mistakes in a script file (needs a computer, about 15 minutes)", how:{
+     {t:"The same three mistakes in a script file (needs a computer)", how:{
        win:["Use the `js-practice` folder from Your turn 4 (Windows 10 or 11).","Make the same three mistakes in `script.js`, one at a time. Save and press [[kbd:F5]] after each change, with the Console open ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]).","Compare the Console’s message with the Lab’s. Look for the file name and line number, such as `script.js:2`."],
        mac:["Make a `js-practice` folder with `index.html` and `script.js` as in Your turn 4, using a code editor such as VS Code. (TextEdit works only after **Format → Make Plain Text**.)","Make the three mistakes one at a time. Save, reload the page and read the Console ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome or Edge)."],
        chromeos:["ChromeOS has no built-in editor for this. If Linux is turned on (Settings → About ChromeOS → Developers), you can install a code editor there and follow the Windows steps. Otherwise, do the phone task in the Web Lab."],
@@ -357,7 +356,6 @@ ICA.addUnit({
    learn:[
     {h:"Values come in types", body:[
       {lead:"Everything a program works with is a value, and every value has a type. The type decides what you can do with it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. All four **Your turn** tasks and both Apply tasks **work on a phone**.",
       "You can add two numbers, but “adding” two pieces of text joins them. You can ask whether something is true. So JavaScript keeps track of what kind of value each one is. These are the three types you’ll use most:",
       {table:[
         ["Type","Examples","Used for"],
@@ -369,7 +367,7 @@ ICA.addUnit({
       "The word **`typeof`** tells you a value’s type. `typeof` is an **[[js-operator|operator]]**: a symbol or word that does something with values. You already know some operators: `+`, `-`, `*` and `/`.",
       {code:'console.log(typeof "Amara");\nconsole.log(typeof 42);\nconsole.log(typeof "42");\nconsole.log(typeof true);', lang:"js", label:"Checking types"},
       {ex:"string\nnumber\nstring\nboolean", label:"Console output", mono:true},
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Predict each answer first. Then, in **Your first page**, replace the lines between `<script>` and `<\/script>` with these four lines and press **Check**:",
       {code:'console.log(typeof 3.5);\nconsole.log(typeof "3.5");\nconsole.log(typeof false);\nconsole.log(typeof "false");', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
       {ex:"number\nstring\nboolean\nstring", label:"Expected Console output", mono:true}
@@ -386,7 +384,7 @@ ICA.addUnit({
         "Read `visitors = visitors + 1` from the right: work out `visitors + 1`, which is 4, then move the tag `visitors` to that new value. The keyword `let` is used only once, when the variable is declared."
       ]},
       {fig:'<svg viewBox="0 0 340 266"><defs><marker id="t2u4a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">A variable is a name tag tied to a value</text><rect class="d-rose" x="10" y="34" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="54" text-anchor="middle">const siteName</text><path class="d-ink" d="M150,49 L196,49" stroke-width="2" marker-end="url(#t2u4a2)"/><rect class="d-panel" x="200" y="34" width="130" height="30" rx="4" stroke-width="1.5"/><text x="265" y="54" text-anchor="middle">"Garden club"</text><rect class="d-lup" x="10" y="110" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="130" text-anchor="middle">let visitors</text><path class="d-ink" d="M150,125 L196,104" stroke-width="1.5" stroke-dasharray="4 4"/><rect class="d-soft" x="200" y="88" width="60" height="28" rx="4" stroke-width="1.5"/><text x="230" y="107" text-anchor="middle">3</text><text class="s" x="268" y="107">before</text><path class="d-ink" d="M150,125 L196,146" stroke-width="2" marker-end="url(#t2u4a2)"/><rect class="d-sage" x="200" y="132" width="60" height="28" rx="4" stroke-width="2"/><text x="230" y="151" text-anchor="middle">4</text><text class="s" x="268" y="151">after</text><text class="s" x="10" y="184">visitors = visitors + 1 moves the tag</text><text class="s" x="10" y="200">to a new value. The old 3 is left behind.</text><rect class="d-rose" x="10" y="218" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="238" text-anchor="middle">const siteName</text><text x="164" y="230">✗ can’t be moved:</text><text class="s" x="164" y="248">reassigning is a TypeError</text></svg>', alt:"A name tag labeled const siteName points to the value Garden club. Below, a tag labeled let visitors has a dashed line to its old value 3 and an arrow to its new value 4. A note says that visitors = visitors + 1 moves the tag to a new value. At the bottom, the const siteName tag is marked as unable to move. Reassigning it is a TypeError.", cap:"Assignment moves a name to a value. `let` names can move; `const` names can’t."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. Type them yourself:",
       {code:'const cafe = "Café Luna";\nlet cups = 10;\nconsole.log(cups);\ncups = cups - 3;\nconsole.log(cups);\ncups = cups * 2;\nconsole.log(cups);\nconsole.log(cafe);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"10\n7\n14\nCafé Luna", label:"Expected Console output", mono:true},
@@ -398,7 +396,7 @@ ICA.addUnit({
       {ex:"JavaScript · line 3\nTypeError: Assignment to constant variable.", label:"What the error page shows", mono:true},
       "Console output shows `Lima`, and then the script stops on line 3. A `const` must also get its value straight away: `const total;` on its own is a SyntaxError (`Missing initializer in const declaration`). An initializer is the `= value` part.",
       {key:"Use `const` by default. Switch to `let` only when you know the value will change. MDN gives the same advice: “Use const when you can, and use let when you have to.”"},
-      {h:"Your turn 3 · works on a phone · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open your error page, **Read what someone types**. Delete the old lines and type the four lines of “Not allowed” above.",
         "Press **Check**. You should see the TypeError on line 3, and `Lima` under Console output.",
@@ -433,7 +431,7 @@ ICA.addUnit({
         ["`flag`","`isMember`","Reads like a yes-or-no question"],
         ["`n`","`peopleCount`","No guessing at what n counts"]
       ]},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "On your error page, type each line below **on its own** (delete the previous one first) and press **Check**:",
       {code:'let 2ndPlace = "Ana";\nlet first-name = "Lucía";\nlet firstName = "Lucía";', lang:"js", label:"Three names, one at a time", weblab:"wl-js-input"},
       {table:[
@@ -488,14 +486,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Write two short programs with variables, and check every line of output. Both work in the Web Lab on a phone; on a computer you can use `script.js` from Lesson 2 instead.", tasks:[
-     {t:"A small profile (works on a phone, about 10 minutes)", how:[
+     {t:"A small profile", how:[
        "In **Your first page**, between `<script>` and `<\/script>`, declare `const myTown` with the name of any town you like, in quotes.",
        "Declare `let visits = 0;`.",
        "Add 1 to `visits` twice, with `visits = visits + 1;` each time. Then log `visits`.",
        "Log `myTown`, `typeof myTown` and `typeof visits`.",
        "Press **Check**. Expected: `2`, your town’s name, `string` and `number`."
      ], write:"Paste your code and its Console output."},
-     {t:"Stock in a shop (works on a phone, about 10 minutes)", how:[
+     {t:"Stock in a shop", how:[
        "Declare `const item = \"notebooks\";` and `let stock = 12;`.",
        "Three customers buy 3, 2 and 4 notebooks. After each sale, write a line that takes the number away from `stock`, then log `stock`.",
        "Then a delivery brings 10 more. Add them, and log `stock` again.",
@@ -520,7 +518,6 @@ ICA.addUnit({
    learn:[
     {h:"Joining strings with +", body:[
       {lead:"Most programs build text: greetings, labels, receipts, messages. JavaScript gives you two ways to do it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. All four **Your turn** tasks and the Apply task **work on a phone**.",
       "A string can be written in double quotes or single quotes: `\"Mei\"` and `'Mei'` are the same value. Pick one style and stick to it; this unit uses double quotes. The `+` operator **joins** strings:",
       {code:'const firstName = "Mei";\nconst city = "Taipei";\nconsole.log("Hi, " + firstName + " from " + city + "!");', lang:"js", label:"Joining with +"},
       {ex:"Hi, Mei from Taipei!", label:"Console output", mono:true},
@@ -529,7 +526,7 @@ ICA.addUnit({
       {code:'const seats = 4;\nconsole.log("Seats: " + seats);\nconsole.log("3" + 4);', lang:"js", label:"A string and a number"},
       {ex:"Seats: 4\n34", label:"Console output", mono:true},
       "`\"3\" + 4` gives `34`, not 7, because `\"3\"` is a string. Lesson 5 explains these number surprises in detail.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. One of the lines has a missing space on purpose:",
       {code:'const dish = "lentil soup";\nconst price = 6;\nconsole.log("Today:" + dish);\nconsole.log("Price: " + price);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"Today:lentil soup\nPrice: 6", label:"Expected Console output", mono:true},
@@ -544,7 +541,7 @@ ICA.addUnit({
       {warn:"Only backticks make a template literal. With ordinary quotes, `${…}` is just text: `console.log(\"${firstName}\");` shows the dollar sign and the braces exactly as typed."},
       {h:"Where is the backtick key?"},
       "On most Android keyboards, tap **?123**, then **=\\<** (the second page of symbols), and look for the small slanted mark. On an iPhone, tap **123**, then touch and hold the apostrophe key `'`, and slide to the slanted mark. On a Windows computer with a US keyboard, it’s at the top left, next to **1**. Other layouts differ. The `$` and `{ }` keys are in the Web Lab’s key row.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. Check that both ends of each template are backticks, not quotes:",
       {code:'const guest = "Sione";\nconst seats = 2;\nconsole.log(`${guest} booked ${seats} seats.`);\nconsole.log(`With one more friend: ${seats + 1} seats.`);\nconsole.log("${guest} booked ${seats} seats.");', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"Sione booked 2 seats.\nWith one more friend: 3 seats.\n${guest} booked ${seats} seats.", label:"Expected Console output", mono:true},
@@ -565,7 +562,7 @@ ICA.addUnit({
         "`includes(\"den\")` asks a question: does the text contain `den`? The answer is a boolean, `true` or `false`. It is case-sensitive: `\"garden\".includes(\"Den\")` is `false`."
       ]},
       "These methods give back a **new** string. They don’t change the original: after `word.trim()`, `word` still has its spaces. To keep the result, store it: `const clean = word.trim();`.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Predict each line, then type them in **Your first page** and press **Check**:",
       {code:'const city = " Osaka ";\nconsole.log(city.length);\nconsole.log(city.trim().length);\nconsole.log(city.toUpperCase().includes("OSAKA"));\nconsole.log(city.includes("osaka"));', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
       {h:"Answers to Your turn 3"},
@@ -583,7 +580,7 @@ ICA.addUnit({
       {code:'const typed = "  amara okafor ";\nconst clean = typed.trim();\nconst badge = clean.toUpperCase();\nconsole.log(`Name: ${badge}`);\nconsole.log(`Letters and spaces: ${clean.length}`);', lang:"js", label:"A name badge"},
       {ex:"Name: AMARA OKAFOR\nLetters and spaces: 12", label:"Console output", mono:true},
       "Each line does one small job and stores the result under a clear name. This makes the code easy to read and easy to check: you can log any of the names to see the value at that step.",
-      {h:"Your turn 4 · works on a phone · about 6 minutes"},
+      {h:"Your turn 4"},
       "Write this one yourself in **Your first page**. A locker code was typed as `\"  ab12 \"`.",
       {ol:[
         "Declare `const typedCode` with that exact string, spaces included.",
@@ -629,7 +626,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build a small piece of text from variables, and check it character by character.", tasks:[
-     {t:"An event notice (works on a phone, about 15 minutes)", how:[
+     {t:"An event notice", how:[
        "In **Your first page**, declare three `const` variables: a person’s name, an event (for example `\"the choir concert\"`) and a number of days until it.",
        "Log one sentence with a template literal, such as `Hi Oluwaseun, the choir concert is in 5 days.`",
        "Log a second sentence that says how many days will be left tomorrow, using `${days - 1}` inside the template.",
@@ -655,7 +652,6 @@ ICA.addUnit({
    learn:[
     {h:"Arithmetic operators", body:[
       {lead:"JavaScript can calculate anything a calculator can, and it follows the same order as math."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. All four **Your turn** tasks and the Apply task **work on a phone**.",
       "JavaScript has one number type for whole numbers and decimals alike. These are its arithmetic **[[js-operator|operators]]**:",
       {table:[
         ["Operator","Meaning","Example → result"],
@@ -668,7 +664,7 @@ ICA.addUnit({
       {code:'console.log(2 + 3 * 4);\nconsole.log((2 + 3) * 4);\nconsole.log(135 % 60);\nconsole.log(2 ** 3);', lang:"js", label:"Order of operations"},
       {ex:"14\n20\n15\n8", label:"Console output", mono:true},
       "The remainder operator `%` is more useful than it looks. `135 % 60` is 15: 135 minutes is 2 hours and **15** minutes left over. And any number `% 2` is 0 when the number is even, and 1 when it is odd.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Predict each line. Then type them in **Your first page** between `<script>` and `<\/script>` and press **Check**. On a phone keyboard, `%` is on the first or the second page of symbols (on Gboard, tap **?123**, then **=\\<**).",
       {code:'console.log(10 - 2 * 3);\nconsole.log((10 - 2) * 3);\nconsole.log(17 % 5);\nconsole.log(9 / 2);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
       {h:"Answers to Your turn 1"},
@@ -686,7 +682,7 @@ ICA.addUnit({
       {code:'const total = 0.1 + 0.2;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(typeof total.toFixed(2));\nconsole.log((19.99 * 3).toFixed(2));', lang:"js", label:"Rounding for display"},
       {ex:"0.30000000000000004\n0.30\nstring\n59.97", label:"Console output", mono:true},
       "Notice line 3: `toFixed` gives back a **string**, `\"0.30\"`. That is fine for showing to people. Do your math with the numbers, and use `toFixed` only at the end, for display. For money, many programs count in whole cents (or yen, or pence) and divide only for display.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Three coffees cost 3.2, 2.9 and 4.1. Type this in **Your first page**:",
       {code:'const total = 3.2 + 2.9 + 4.1;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(`Total: ${total.toFixed(2)}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"10.2\n10.20\nTotal: 10.20", label:"Expected Console output", mono:true},
@@ -703,7 +699,7 @@ ICA.addUnit({
         "`10 / 0` is Infinity. It is a number, but rarely the one you wanted. Check for zero before you divide by something a person typed."
       ]},
       {warn:"**The Web Lab shows NaN and Infinity as `null`.** That is a limit of the Lab, not of JavaScript. `console.log(a)` on its own shows `null` in the Lab. Put the value in a template literal, as above, and the Lab shows the real word. A computer browser’s Console always shows `NaN` and `Infinity`."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "A bill of 60 is split between a number of people. Type this in **Your first page**:",
       {code:'const bill = 60;\nconst people = 4;\nconst share = bill / people;\nconsole.log(`Each person pays ${share}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ol:[
@@ -724,7 +720,7 @@ ICA.addUnit({
         "`Number(\"12 kg\")` is NaN, because `\"12 kg\"` isn’t a number. And `Number(\"\")` (an empty string) is 0, which surprises many people."
       ]},
       "This matters on real pages. Whatever someone types into a box on a page reaches JavaScript **as a string**, even when it is digits. Add 12 and 8 typed into two boxes with `+`, and you get `\"128\"` instead of 20. Convert first with `Number(…)`, then check that the result isn’t NaN. Lesson 11 does exactly this.",
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "These two values came from boxes on a page, so they are strings. Type this in **Your first page**:",
       {code:'const first = "12";\nconst second = "8";\nconsole.log(first + second);\nconsole.log(first * second);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"128\n96", label:"Expected Console output", mono:true},
@@ -765,7 +761,7 @@ ICA.addUnit({
     {id:"t2u4-l2-x8", type:"explain", after:3, q:"Kenji’s page adds the numbers typed into two boxes. He types 3 and 2 and the page shows 32. Explain why, and how to fix it.", hint:"What type is a value typed into a form box? What does `+` do with that type?", model:"Whatever someone types into a form box reaches JavaScript as a string, even if it is digits, so the values are `\"3\"` and `\"2\"`. The `+` operator prefers joining strings, so it glues them together as text: `\"32\"`. This quiet conversion is called type coercion; other operators such as `*` and `-` convert to numbers instead, which is why the bug is easy to miss. The fix is to convert each value on purpose with `Number(…)` before adding, then check the result isn’t `NaN` (and that the box wasn’t empty).", points:["Says values from form boxes are strings", "Says `+` joins strings instead of adding", "Fixes it by converting with `Number(…)` before adding", "Mentions checking for NaN or empty boxes"]}
    ],
    apply:{intro:"Use numbers for a real job, and catch the surprises. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
-     {t:"Split a restaurant bill (works on a phone, about 15 minutes)", how:[
+     {t:"Split a restaurant bill", how:[
        "In **Your first page**, declare `const bill = 84.5;`, `const tipPercent = 10;` and `const people = 3;`.",
        "Declare `const total`, the bill plus the tip: `bill + bill * tipPercent / 100`. Log it. Expected: `92.95`.",
        "Declare `const share = total / people;` and log it. Expected: `30.983333333333334`.",
@@ -790,7 +786,6 @@ ICA.addUnit({
    learn:[
     {h:"Comparing values", body:[
       {lead:"Programs make decisions by asking yes-or-no questions. Each question is a comparison, and its answer is true or false."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. All four **Your turn** tasks and both Apply tasks **work on a phone**.",
       {table:[
         ["Operator","Asks","Example → result"],
         ["`===`","Same type **and** same value?","`2 === 2` → true"],
@@ -806,7 +801,7 @@ ICA.addUnit({
       {code:'console.log("apple" < "banana");\nconsole.log("Zebra" < "apple");\nconsole.log("10" < "9");\nconsole.log(10 < 9);', lang:"js", label:"Comparing strings"},
       {ex:"true\ntrue\ntrue\nfalse", label:"Console output", mono:true},
       "Capital letters come before small ones, so `\"Zebra\"` comes before `\"apple\"`. And `\"10\" < \"9\"` is true because the character \"1\" comes before \"9\". Convert to numbers before you compare amounts.",
-      {h:"Your turn 1 · works on a phone · about 4 minutes"},
+      {h:"Your turn 1"},
       "Predict each line, then type them in **Your first page** and press **Check**. The `!` key is on your phone keyboard’s first page of symbols.",
       {code:'console.log(18 >= 18);\nconsole.log("18" === 18);\nconsole.log("Yes" === "yes");\nconsole.log(4 !== 4);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
       {ex:"true\nfalse\nfalse\nfalse", label:"Expected Console output", mono:true}
@@ -825,7 +820,7 @@ ICA.addUnit({
       {code:'const temp = 18;\nif (temp > 30) {\n  console.log("Hot today.");\n} else {\n  console.log("Not too hot.");\n}', lang:"js", label:"if and else"},
       {ex:"Not too hot.", label:"Console output", mono:true},
       {tip:"**Spaces at the start of a line.** The two spaces before the lines inside a block don’t change what JavaScript does. They only show which lines belong to the block. The Web Lab doesn’t add them for you: tap the **⇥** key once to type two spaces. You may also leave them out; the code still works."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type the `if`/`else` program above in **Your first page**, from top to bottom:",
       {ol:[
         "Type `const temp = 18;` and start a new line.",
@@ -848,7 +843,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t2u4a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="45" y="8" width="130" height="28" rx="14" stroke-width="1.5"/><text x="110" y="27" text-anchor="middle">const age = 70</text><path class="d-ink" d="M110,36 L110,50" stroke-width="2" marker-end="url(#t2u4a3)"/><path class="d-lup" d="M40,80 L110,54 L180,80 L110,106 Z" stroke-width="2"/><text x="110" y="85" text-anchor="middle">age &lt; 12?</text><path class="d-ink" d="M180,80 L226,80" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="203" y="72" text-anchor="middle">yes</text><rect class="d-soft" x="230" y="66" width="100" height="28" rx="5" stroke-width="1.5"/><text x="280" y="85" text-anchor="middle">price = 4</text><path class="d-ink" d="M110,106 L110,134" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="118" y="124">no</text><path class="d-lup" d="M40,164 L110,138 L180,164 L110,190 Z" stroke-width="2"/><text x="110" y="169" text-anchor="middle">age &gt;= 65?</text><path class="d-ink" d="M180,164 L226,164" stroke-width="2.5" marker-end="url(#t2u4a3)"/><text class="s" x="203" y="156" text-anchor="middle">yes</text><rect class="d-sage" x="230" y="150" width="100" height="28" rx="5" stroke-width="2.5"/><text x="280" y="169" text-anchor="middle">price = 6</text><path class="d-ink" d="M110,190 L110,218" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="118" y="208">no</text><rect class="d-soft" x="50" y="222" width="120" height="28" rx="5" stroke-width="1.5"/><text x="110" y="241" text-anchor="middle">else: price = 10</text><text class="s" x="10" y="276">Checks run top to bottom. The first true one</text><text class="s" x="10" y="292">wins; the rest are skipped. Age 70 gets 6.</text></svg>', alt:"A flowchart. Start: const age = 70. First diamond asks age less than 12. Yes leads to price = 4. No leads down to a second diamond asking age greater than or equal to 65. Yes leads to price = 6, which is highlighted. No leads down to else: price = 10. A note says checks run top to bottom. The first true one wins and the rest are skipped, so age 70 gets 6.", cap:"An `if … else if … else` chain is a set of questions asked in order."},
       {warn:"Order matters. If the first condition were `age >= 12` (adults and seniors), a 70-year-old would match it first, and the senior check below it would never be reached. Put the narrowest cases first."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type the ticket program in **Your first page**. Type from top to bottom, and tap **⇥** before each line inside a block. Then test it with four ages, changing only line 1 each time:",
       {table:[
         ["`age` on line 1","Expected Console output"],
@@ -879,7 +874,7 @@ ICA.addUnit({
       {ex:"Hi, friend", label:"Console output", mono:true},
       "`if (nickname)` reads as “if there is a nickname”. The empty string is falsy, so the `else` block runs.",
       {warn:"The zero trap: if someone orders `0` plates, `if (plates)` treats it like “no answer”, because 0 is falsy. When 0 is a real answer, compare on purpose: `if (plates >= 0)`."},
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "Type the nickname program in **Your first page** and press **Check**: you should see `Hi, friend`. Then try two changes, one at a time:",
       {ol:[
         "Change the first line to `const nickname = \"Kiki\";`. Expected: `Hi, Kiki`.",
@@ -926,13 +921,13 @@ ICA.addUnit({
     {id:"t2u4-l3-x8", type:"explain", after:4, q:"A quiz checks `if (answer == 0)`, where `answer` is read from a text box. Someone leaves the box empty and is marked as answering 0. Explain why, and how `===` helps.", hint:"What does an empty box give you? What does `==` do before it compares?", model:"A text box’s value is a string, and an empty box gives the empty string `\"\"`. Loose equality, `==`, converts values before comparing, using rules few people remember, and `\"\" == 0` is true, so the empty answer counts as 0. Strict equality, `===`, asks whether the type and the value are both the same, without converting: `\"\" === 0` is false. So use `===`, convert on purpose with `Number(…)` when you need a number, and check for an empty box first, since `Number(\"\")` is also 0.", points:["Says the empty box gives the empty string", "Says `==` converts before comparing, so `\"\" == 0` is true", "Says `===` compares type and value without converting", "Suggests converting on purpose and checking for an empty box"]}
    ],
    apply:{intro:"Write two decision programs and test them at their edges. Both work in the Web Lab on a phone.", tasks:[
-     {t:"Your own price rules (works on a phone, about 15 minutes)", how:[
+     {t:"Your own price rules", how:[
        "Invent a pricing rule with three cases, for example a bus fare or a workshop: children, adults and a discount group.",
        "In **Your first page**, write `const age = …;` and an `if … else if … else` chain that sets `let price`. Log the price with a template literal.",
        "Test at least four ages, including the exact edges of your rules (such as 12 and 65). Change only the first line each time.",
        "Swap the order of two conditions, and see whether any age now gets the wrong price. Swap them back."
      ], write:"Paste your program. Which ages did you test, and did any edge give a surprise?"},
-     {t:"Free delivery (works on a phone, about 10 minutes)", how:[
+     {t:"Free delivery", how:[
        "Declare `const total = 35;` and `const isMember = false;`.",
        "Log `Free delivery` when the total is at least 50 **or** the customer is a member. Otherwise log `Delivery costs 4.99`.",
        "Test four cases by changing the two first lines. Expected: 35 and false → `Delivery costs 4.99`; 60 and false → `Free delivery`; 35 and true → `Free delivery`; 50 and false → `Free delivery`."
@@ -956,7 +951,6 @@ ICA.addUnit({
    learn:[
     {h:"Arrays: lists in order", body:[
       {lead:"An array keeps many values under one name, in order."},
-      "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. All four **Your turn** tasks and both Apply tasks **work on a phone**.",
       "An **[[array]]** is a list of values in square brackets `[ ]`, separated by commas. Each item has a position number called its **[[js-array-index|index]]**, and **counting starts at 0**:",
       {code:'const guests = ["Amara", "Kenji", "Lucía"];\nconsole.log(guests[0]);\nconsole.log(guests.length);\nconsole.log(guests[guests.length - 1]);\n\nguests.push("Tomás");\nconsole.log(guests.length);\nconsole.log(guests.includes("Kenji"));', lang:"js", label:"A guest list"},
       {ex:"Amara\n3\nLucía\n4\ntrue", label:"Console output", mono:true},
@@ -969,7 +963,7 @@ ICA.addUnit({
       ]},
       "Why start at 0? The index says **how far from the start** an item is. The first item is 0 steps along.",
       {tip:"**In the Web Lab**, a whole array is shown as `[\"Amara\",\"Kenji\",\"Lucía\"]`, with no spaces. A computer browser’s Console shows it a little differently, but it is the same array. The `[` and `]` keys are on the second page of symbols on most Android keyboards (**=\\<**)."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Type this in **Your first page**, between `<script>` and `<\/script>`, and press **Check**:",
       {code:'const plants = ["basil", "mint", "fern"];\nconsole.log(plants[2]);\nplants.push("sage");\nconsole.log(plants.length);\nconsole.log(plants);\nconsole.log(plants.includes("rose"));', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"fern\n4\n[\"basil\",\"mint\",\"fern\",\"sage\"]\nfalse", label:"Expected Console output", mono:true},
@@ -991,7 +985,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t2u4a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">prices = [3.5, 2, 4.25]</text><rect class="d-gold" x="10" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="60" y="49" text-anchor="middle">3.5</text><rect class="d-gold" x="120" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="170" y="49" text-anchor="middle">2</text><rect class="d-gold" x="230" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="280" y="49" text-anchor="middle">4.25</text><text class="s" x="60" y="76" text-anchor="middle">index 0</text><text class="s" x="170" y="76" text-anchor="middle">index 1</text><text class="s" x="280" y="76" text-anchor="middle">index 2</text><text class="s" x="10" y="98">length is 3, so the last index is 2</text><path class="d-lup" d="M30,150 L120,122 L210,150 L120,178 Z" stroke-width="2"/><text x="120" y="155" text-anchor="middle">another item?</text><path class="d-ink" d="M120,178 L120,206" stroke-width="2" marker-end="url(#t2u4a4)"/><text class="s" x="128" y="198">yes</text><rect class="d-sage" x="30" y="210" width="180" height="48" rx="6" stroke-width="2"/><text x="120" y="230" text-anchor="middle">price = next item</text><text x="120" y="249" text-anchor="middle">run the { } block</text><path class="d-ink" d="M30,234 L14,234 L14,150 L26,150" stroke-width="2" marker-end="url(#t2u4a4)"/><path class="d-ink" d="M210,150 L246,150" stroke-width="2" marker-end="url(#t2u4a4)"/><text class="s" x="228" y="142" text-anchor="middle">no</text><rect class="d-panel" x="250" y="134" width="80" height="32" rx="6" stroke-width="1.5"/><text x="290" y="155" text-anchor="middle">carry on</text><text class="s" x="10" y="286">The block runs once per item: three times here.</text></svg>', alt:"Top: an array of three prices, 3.5, 2 and 4.25, in boxes labeled index 0, index 1 and index 2. A note says length is 3, so the last index is 2. Below is a loop flowchart. A diamond asks another item? Yes leads to a box saying price = next item, run the block, with an arrow looping back to the diamond. No leads to carry on.", cap:"A `for...of` loop asks “another item?” before every round, and stops when the answer is no."},
       "You will often see a shorter way to write the running total: `total += price;` means the same as `total = total + price;`. Both are fine.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Type the basket program in **Your first page**, from top to bottom, and type the closing `}` last. (Why this order matters is explained at the end of the lesson.) Use your own four prices. Before you press **Check**, trace it on paper with a table like the one above. Your last `total` should match the Console output."
     ]},
     {h:"The classic for loop", body:[
@@ -1005,7 +999,7 @@ ICA.addUnit({
       ]},
       "Inside the block, `steps[i]` is the item at position `i`, and `i + 1` turns 0, 1, 2 into the human numbers 1, 2, 3.",
       "The condition is `i < steps.length`, not `<=`. With `<=`, the loop would also run with `i` equal to 3, and log `4. undefined`. This is the classic **[[off-by-one|off-by-one]]** mistake: one round too many, or one too few.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type the numbered steps in **Your first page**, from top to bottom, with your own four recipe steps. Press **Check**: you should see four numbered lines. Then make the off-by-one mistake on purpose:",
       {ol:[
         "Change `<` to `<=` in the loop’s brackets. Press **Check**. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”, so the Lab shows it here.)",
@@ -1028,7 +1022,7 @@ ICA.addUnit({
         ["7","128","no: the loop stops"]
       ]},
       "The line `seedlings = seedlings * 2;` is the one that **moves toward the end**. Each round, `seedlings` grows, so one day `seedlings < 100` becomes false.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "A savings jar starts with 10 and grows by 15 each week. How many weeks until it holds at least 100? First, trace it on paper. Then type this in **Your first page**, **from top to bottom, closing `}` last**:",
       {code:'let jar = 10;\nlet weeks = 0;\nwhile (jar < 100) {\n  jar = jar + 15;\n  weeks = weeks + 1;\n}\nconsole.log(`${weeks} weeks, ${jar} in the jar`);', lang:"js", label:"Trace first, then type this", weblab:"wl-first-page"},
       {h:"Answer to Your turn 4"},
@@ -1097,13 +1091,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Write loops of your own and check them against a trace. Both tasks work in the Web Lab on a phone. Type every loop from top to bottom, closing `}` last.", tasks:[
-     {t:"Your shopping total (works on a phone, about 15 minutes)", how:[
+     {t:"Your shopping total", how:[
        "In **Your first page**, make an array of five prices from a real shopping trip or receipt.",
        "Add them up with `for...of` and a running total. Log the total with `toFixed(2)`.",
        "Trace the loop on paper first, and compare your last row with the Console output.",
        "Use `push` to add a sixth price **before** the loop, and check that the total changes by that amount."
      ], write:"Paste your code, your trace table and the output."},
-     {t:"Countdown (works on a phone, about 10 minutes)", how:[
+     {t:"Countdown", how:[
        "Write a classic `for` loop that logs 5, 4, 3, 2, 1: start `i` at 5, keep going while `i > 0`, and use `i--` (short for `i = i - 1`).",
        "Check that the Console shows exactly five lines.",
        "On paper only: what would happen with `i++` instead of `i--`? (The Lab would refuse to run it and warn you that it counts the wrong way.)"
@@ -1126,7 +1120,6 @@ ICA.addUnit({
    learn:[
     {h:"Why functions?", body:[
       {lead:"A function is a named, reusable piece of code. You write the steps once, then run them whenever you need them by calling the name."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. All five **Your turn** tasks and the Apply task **work on a phone**.",
       "Think of a recipe card. You write “Pancakes” at the top and the steps below, once. After that, saying “make pancakes” is enough. A **[[function-js|function]]** is a recipe card for the computer. You have already used built-in functions and methods: `console.log(…)`, `Number(…)`, `toUpperCase()`. Now you write your own.",
       {code:'function greet(person) {\n  console.log(`Hello, ${person}!`);\n}\n\ngreet("Amara");\ngreet("Kenji");', lang:"js", label:"Declaring and calling a function"},
       {ex:"Hello, Amara!\nHello, Kenji!", label:"Console output", mono:true},
@@ -1138,7 +1131,7 @@ ICA.addUnit({
         "The name alone, `greet` without brackets, is the function itself, used as a value. Nothing runs. Lesson 11 uses this to hand a function to a button."
       ]},
       "Functions also give an idea a **name**. A line like `splitBill(60, 4)` says what it does. The details are in one place, so a fix there fixes every use.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Type the `greet` program in **Your first page**, from top to bottom, and press **Check**. You should see the two greetings. Then add a third call with your own name, and check that a third line appears. Finally, delete both `greet(…)` calls: Console output should be empty, because declaring a function doesn’t run it."
     ]},
     {h:"Parameters and arguments", body:[
@@ -1149,7 +1142,7 @@ ICA.addUnit({
       "Leave an argument out and that parameter is `undefined`. You can give a parameter a **default value** to use when its argument is missing:",
       {code:'function welcome(person = "friend") {\n  console.log(`Welcome, ${person}!`);\n}\nwelcome();\nwelcome("Mei");', lang:"js", label:"A default value"},
       {ex:"Welcome, friend!\nWelcome, Mei!", label:"Console output", mono:true},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Write this one yourself in **Your first page**. A function `ticketCost(price, count)` logs the price times the count.",
       {ol:[
         "Declare the function with two parameters. In its body, log `price * count`.",
@@ -1169,7 +1162,7 @@ ICA.addUnit({
       {ex:"10\na is undefined\nb is 10", label:"Console output", mono:true},
       "`doubleAndLog(5)` shows 10 to a person, then gives back nothing, so `a` is `undefined`. `double(5)` shows nothing, but hands 10 back, so `b` is 10. `console.log` is for people; `return` is for the program. A function with no `return` gives back `undefined`: that is the answer to the **Guess first** question.",
       {tip:"The templates above use `${a}` so you can see `undefined` in the Web Lab, which shows a bare `undefined` as an empty line. Anything after a `return` in the same block never runs."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, replace the lines between `<script>` and `<\/script>` with this broken function, and press **Check**:",
       {code:'function areaOf(width, height) {\n  width * height;\n}\nconst area = areaOf(3, 5);\nconsole.log(`Area: ${area}`);\nconsole.log(`Twice: ${area * 2}`);', lang:"js", label:"Type this (broken on purpose)", weblab:"wl-first-page"},
       "You should see `Area: undefined` and `Twice: NaN`. The function worked out 15, but didn’t return it, and `undefined * 2` is NaN. Now add the word `return` at the start of line 2 and press **Check** again. Expected: `Area: 15` and `Twice: 30`."
@@ -1183,7 +1176,7 @@ ICA.addUnit({
       {code:'const taxRate = 0.1;\n\nfunction withTax(price) {\n  return price + price * taxRate;\n}\nconsole.log(withTax(20));', lang:"js", label:"Seeing outward"},
       {ex:"22", label:"Console output", mono:true},
       "Think of one-way windows: you can look out from inside a room, but not into it from outside. This protects you. Two functions can each have a variable called `total` without getting in each other’s way. Keep variables in the smallest scope that works, and pass values in as arguments.",
-      {h:"Your turn 4 · works on a phone · about 4 minutes"},
+      {h:"Your turn 4"},
       {ol:[
         "On your error page (**Read what someone types**), delete the old lines and type the `addShipping` program above. Press **Check**. You should see `24` under Console output and the ReferenceError on line 6.",
         "Fix line 6 so it shows the shipping price for an order of 35 instead: `console.log(addShipping(35));`. Press **Check**. Expected: no error, and `24` and `39`."
@@ -1200,7 +1193,7 @@ ICA.addUnit({
         "Here each arrow function is stored in a `const`. It is called the same way as any function: `double(21)`."
       ]},
       "For now, treat arrow functions and `function` declarations as two ways of writing the same idea. They differ in a few advanced ways that this unit doesn’t need.",
-      {h:"Your turn 5 · works on a phone · about 5 minutes"},
+      {h:"Your turn 5"},
       "In **Your first page**, delete the old lines between `<script>` and `<\/script>` first. (A name can be declared only once in a script. If your old `function ticketCost` is still there, the new `const ticketCost` is a SyntaxError, and **Your first page** shows no output at all.) Then write an arrow function `const square = (n) => …;` that returns `n` times `n`. Log `square(4)` and `square(9)`. Expected: `16` and `81`. Then write `ticketCost` from Your turn 2 again, this time as an arrow function that **returns** the cost, and log `ticketCost(8, 3)`. Expected: `24`."
     ]},
     {h:"Common misconceptions", body:[
@@ -1238,7 +1231,7 @@ ICA.addUnit({
     {id:"t2u4-l4-x8", type:"explain", after:2, q:"Explain the difference between a function that `return`s its result and one that only `console.log`s it. Use `splitBill(60, 4)` as your example.", hint:"Can the rest of the program use what appears in the Console?", model:"`console.log` only shows a value to a human in the Console. The program can’t use it. Suppose `splitBill` only logged its answer. Then `const share = splitBill(60, 4)` would give `undefined`, because a function with no `return` hands back `undefined`. The code couldn’t show 15 on the page or add a tip to it. `return` sends the value back to the code that called the function, and ends the function straight away. With `return total / people`, `share` holds 15 and the program can use it however it likes.", points:["Says console.log only displays a value for a person", "Says a function without `return` gives back `undefined`", "Says `return` hands the value back to the calling code", "Uses the example to show the returned value (15) can be stored or reused"]}
    ],
    apply:{intro:"Write three small functions that return values, and use their results. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
-     {t:"Three small functions (works on a phone, about 20 minutes)", how:[
+     {t:"Three small functions", how:[
        "Write `function splitBill(total, people)` that **returns** the share. Call it with three different bills, and log each result in a template literal.",
        "Add a third parameter, `tipPercent`, with a default of 10, and include the tip in the result: `total + total * tipPercent / 100`, divided by `people`. Expected: `splitBill(60, 4)` is now 16.5, and `splitBill(60, 4, 0)` is 15.",
        "Write `const toMinutes = (hours) => hours * 60;` and log `toMinutes(2.5)`. Expected: `150`.",
@@ -1262,7 +1255,6 @@ ICA.addUnit({
    learn:[
     {h:"Objects: values with named parts", body:[
       {lead:"An array keeps values in numbered order. An object keeps values under names, like a labeled card."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice. All four **Your turn** tasks and the Apply task **work on a phone**.",
       "An **[[object]]** is written in curly braces. Inside, each part is a name, a colon and a value, with commas between the parts. Each name–value pair is a **[[js-property|property]]**:",
       {code:'const book = {\n  title: "The Shared Garden",\n  pages: 320,\n  borrowed: false\n};\n\nconsole.log(book.title);\nconsole.log(book["pages"]);\nconsole.log(book.pages - 20);\nconsole.log(book);', lang:"js", label:"A library book"},
       {ex:"The Shared Garden\n320\n300\n{\"title\":\"The Shared Garden\",\"pages\":320,\"borrowed\":false}", label:"Console output in the Web Lab", mono:true},
@@ -1273,7 +1265,7 @@ ICA.addUnit({
         "The Web Lab shows a whole object on one line, with quotes around the names. A computer browser’s Console shows it a little differently, but it is the same object."
       ]},
       "The values can be anything: strings, numbers, booleans, even arrays: `{ name: \"Sione\", skills: [\"guitar\", \"first aid\"] }`.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, between `<script>` and `<\/script>`, type an object about a plant:",
       {code:'const plant = {\n  name: "Basil",\n  waterPerWeek: 3,\n  indoor: true\n};\nconsole.log(plant.name);\nconsole.log(plant.waterPerWeek * 4);\nconsole.log(plant["indoor"]);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"Basil\n12\ntrue", label:"Expected Console output", mono:true},
@@ -1288,7 +1280,7 @@ ICA.addUnit({
         "Reading a property that doesn’t exist gives `undefined`, **not an error**. So a typo such as `book.pagse` also gives `undefined` without any warning. When you see an unexpected `undefined`, check the spelling of the property name.",
         "`book` is a `const`, but its properties can still change. As with arrays, `const` only fixes which object the name points to."
       ]},
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "Add these three lines under your plant code from Your turn 1, and press **Check**:",
       {code:'plant.waterPerWeek = 2;\nplant.potSize = "medium";\nconsole.log(`${plant.name}: water ${plant.waterPerWeek} times, ${plant.potsize} pot`);', lang:"js", label:"Add these lines", weblab:"wl-first-page"},
       "You should see `Basil: water 2 times, undefined pot`. Find the typo (look at the capital letters) and fix it. Expected: `Basil: water 2 times, medium pot`."
@@ -1304,7 +1296,7 @@ ICA.addUnit({
       ]},
       "You will often see a shorter way to write the same method. Both mean exactly the same thing:",
       {code:'add: function () { … }   // the long form\nadd() { … }              // the short form', lang:"js", label:"Two ways to write a method"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, type this object, which has a method that returns a sentence:",
       {code:'const book = {\n  title: "Atlas",\n  pages: 120,\n  describe: function () {\n    return `${this.title} has ${this.pages} pages.`;\n  }\n};\nconsole.log(book.describe());\nbook.pages = 150;\nconsole.log(book.describe());', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"Atlas has 120 pages.\nAtlas has 150 pages.", label:"Expected Console output", mono:true},
@@ -1316,7 +1308,7 @@ ICA.addUnit({
       {ex:"Poems: 21 days\nRecipes: 14 days\n2", label:"Console output", mono:true},
       {fig:'<svg viewBox="0 0 340 312"><text x="10" y="18">loans: an array of three objects</text><rect class="d-gold" x="10" y="28" width="320" height="36" rx="6" stroke-width="1.5"/><text class="s" x="22" y="51">index 0</text><text class="s mono" x="90" y="51">title: "Atlas"   days: 7</text><rect class="d-sage" x="10" y="72" width="320" height="36" rx="6" stroke-width="2.5"/><text class="s" x="22" y="95">index 1</text><text class="s mono" x="90" y="95">title: "Poems"   days: 21</text><rect class="d-sage" x="10" y="116" width="320" height="36" rx="6" stroke-width="2.5"/><text class="s" x="22" y="139">index 2</text><text class="s mono" x="90" y="139">title: "Recipes" days: 14</text><text x="10" y="180">Each round, loan is one whole object:</text><rect class="d-panel" x="10" y="190" width="320" height="48" rx="6" stroke-width="1.5"/><text class="s mono" x="22" y="210">loan.days &gt; 10 ?</text><text class="s" x="22" y="228">7: no · 21: yes · 14: yes</text><text x="10" y="264">longLoans = 2</text><text class="s" x="10" y="286">The two green rows matched. The index finds an</text><text class="s" x="10" y="302">object; the property name finds a value in it.</text></svg>', alt:"Three rows, labeled index 0, 1 and 2. Row 0: title Atlas, days 7. Row 1: title Poems, days 21. Row 2: title Recipes, days 14. Rows 1 and 2 are highlighted green. Below: each round, loan is one whole object, and the test loan.days > 10 gives 7: no, 21: yes, 14: yes. Result: longLoans = 2. A note says the index finds an object, and the property name finds a value in it.", cap:"An array of objects: the index answers “which one?”, and the property answers “which part of it?”."},
       "Each time round, `loan` is one whole object, so `loan.days` and `loan.title` read that object’s properties. This pattern (loop, check, then count or list) appears in almost every program.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "In **Your first page**, make an array of four plants, each an object with `name` and `water` (glasses per week). Type from top to bottom, closing `}` last:",
       {code:'const plants = [\n  { name: "Basil", water: 2 },\n  { name: "Fern", water: 5 },\n  { name: "Cactus", water: 0 },\n  { name: "Mint", water: 3 }\n];\nlet total = 0;\nfor (const p of plants) {\n  total = total + p.water;\n}\nconsole.log(`Glasses per week: ${total}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
       {ex:"Glasses per week: 10", label:"Expected Console output", mono:true},
@@ -1358,7 +1350,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Model a small list of your own as an array of objects. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
-     {t:"An array of objects of your choice (works on a phone, about 20 minutes)", how:[
+     {t:"An array of objects of your choice", how:[
        "Pick a small list: books you want to read, plants, a club’s events, a week of meals.",
        "Make an array of at least four objects, each with the same two or three properties (for example `title`, `pages`, `finished`).",
        "Loop over it with `for...of` and log one line per item using a template literal. Keep it to six lines or fewer, because the Lab shows only the last six.",
@@ -1384,7 +1376,6 @@ ICA.addUnit({
    learn:[
     {h:"The DOM: the page as a tree", body:[
       {lead:"When a browser reads HTML, it builds a tree of objects in memory. JavaScript changes that tree, and the screen follows."},
-      "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. All five **Your turn** tasks and the Apply task **work on a phone**.",
       "That tree is the **[[dom|DOM]]**, short for Document Object Model. Each element of the page becomes an object, with properties you can read and change, such as its text and its classes. Elements inside other elements become their **children**, so the page forms a family tree with `document` at the top. `document` is an object the browser gives every script: it stands for the whole page.",
       {fig:'<svg viewBox="0 0 340 344"><defs><marker id="t2u4a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="d-ink" d="M170,32 L170,50 M170,74 L90,92 M170,74 L250,92 M90,116 L90,134 M250,116 L190,134 M250,116 L257,134 M250,116 L315,134" stroke-width="1.5"/><rect class="d-inkf" x="115" y="8" width="110" height="24" rx="12"/><text class="d-panel" x="170" y="25" text-anchor="middle" stroke-width="0">document</text><rect class="d-panel" x="135" y="50" width="70" height="24" rx="5" stroke-width="1.5"/><text x="170" y="67" text-anchor="middle">html</text><rect class="d-panel" x="55" y="92" width="70" height="24" rx="5" stroke-width="1.5"/><text x="90" y="109" text-anchor="middle">head</text><rect class="d-panel" x="215" y="92" width="70" height="24" rx="5" stroke-width="1.5"/><text x="250" y="109" text-anchor="middle">body</text><rect class="d-panel" x="55" y="134" width="70" height="24" rx="5" stroke-width="1.5"/><text x="90" y="151" text-anchor="middle">title</text><rect class="d-lup" x="165" y="134" width="50" height="24" rx="5" stroke-width="1.5"/><text x="190" y="151" text-anchor="middle">h1</text><rect class="d-rose" x="222" y="134" width="70" height="24" rx="5" stroke-width="2"/><text x="257" y="151" text-anchor="middle">button</text><rect class="d-sage" x="298" y="134" width="36" height="24" rx="5" stroke-width="2"/><text x="316" y="151" text-anchor="middle">p</text><text class="s" x="10" y="180">The DOM: the page as a tree of objects</text><rect class="d-rose" x="10" y="196" width="150" height="46" rx="8" stroke-width="2"/><text x="85" y="215" text-anchor="middle">1. You tap</text><text x="85" y="233" text-anchor="middle">the button</text><path class="d-ink" d="M160,219 L176,219" stroke-width="2" marker-end="url(#t2u4a6)"/><rect class="d-lup" x="180" y="196" width="150" height="46" rx="8" stroke-width="2"/><text x="255" y="215" text-anchor="middle">2. The listener</text><text x="255" y="233" text-anchor="middle">function runs</text><path class="d-ink" d="M255,242 L255,262" stroke-width="2" marker-end="url(#t2u4a6)"/><rect class="d-sage" x="180" y="266" width="150" height="46" rx="8" stroke-width="2"/><text x="255" y="285" text-anchor="middle">3. It changes</text><text x="255" y="303" text-anchor="middle">p.textContent</text><path class="d-ink" d="M180,289 L164,289" stroke-width="2" marker-end="url(#t2u4a6)"/><rect class="d-gold" x="10" y="266" width="150" height="46" rx="8" stroke-width="2"/><text x="85" y="285" text-anchor="middle">4. The browser</text><text x="85" y="303" text-anchor="middle">redraws the page</text><path class="d-ink" d="M85,266 L85,246" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#t2u4a6)"/><text class="s" x="10" y="336">JavaScript changes the tree; the screen follows.</text></svg>', alt:"Top: a tree. document at the top, then html, which has two children, head and body. head contains title; body contains h1, button and p. Below, a cycle of four steps: 1, you tap the button; 2, the listener function runs; 3, it changes p.textContent; 4, the browser redraws the page, ready for the next tap.", cap:"The DOM tree, and the cycle behind almost every interactive page: an event, a function, a change, a redraw. This lesson covers finding and changing; Lesson 11 adds the tap."},
       "The DOM is **live**. The page source shows the HTML file as it was downloaded. The DOM is the page as it is **now**, including every change your script has made. On a computer, the **Elements** panel of the developer tools (**Inspector** in Firefox) shows the DOM.",
@@ -1408,7 +1399,7 @@ ICA.addUnit({
         "Line 8 looks for `#hour`, a typo. Nothing matches, so `querySelector` gives back **`null`**: “deliberately nothing”, from Lesson 3."
       ]},
       "`null` itself is not an error. The error comes on the next line that **uses** it, for example `null.textContent = …`. That gives `TypeError: Cannot set properties of null (setting 'textContent')`. Most often the cause is a typo in the selector: ids and classes must match exactly, capitals included.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open **Your first page**. Add a third line under the paragraph: `<p id=\"hours\">Opening hours coming soon.</p>`.",
         "Replace the script lines with lines 5 to 8 above. Look at the **Preview** as you type: when line 6 is complete, the text changes.",
@@ -1419,7 +1410,7 @@ ICA.addUnit({
       "`document.querySelectorAll(…)` gives back **all** the matching elements, in a list that you can loop over with `for...of`:",
       {code:'<ul>\n  <li class="crop">Beans</li>\n  <li class="crop">Kale</li>\n  <li class="crop">Leeks</li>\n</ul>\n<script>\nconst crops = document.querySelectorAll(".crop");\nconsole.log(crops.length);\nfor (const crop of crops) {\n  console.log(crop.textContent);\n}\n<\/script>', lang:"html", label:"querySelectorAll", weblab:"wl-first-page"},
       {ex:"3\nBeans\nKale\nLeeks", label:"Console output", mono:true},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "In **Your first page**, keep the heading and the first paragraph. Add the list above under them, with the script, and press **Check**. Expected: the output above. Then add a fourth crop, `<li class=\"crop\">Peas</li>`, and check that the count and the list both change."
     ]},
     {h:"Changing text, safely", body:[
@@ -1432,7 +1423,7 @@ ICA.addUnit({
       ]},
       "This attack is called **[[js-xss|cross-site scripting (XSS)]]**: getting a site to run code that someone else wrote. MDN calls `innerHTML` “probably the most common vector” for it, meaning the most common way in. If a site shows comments, reviews or names with `innerHTML`, one visitor can plant code that runs in every other visitor’s browser, with their login.",
       {key:"For text, use `textContent`. It is safe with anything, because it never treats text as HTML. Use `innerHTML` only with fixed HTML that you wrote yourself, never with anything from a person or another site."},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In **Your first page**, keep the heading and the first paragraph, and add the two notes and the script above. (The single quotes `'` around the typed text let it contain double quotes.) Press **Check**. You should see the `<img …>` text in the Preview where note 1 was, a small broken-image icon where note 2 was, and `done` and `alert: 1` under Console output. Then change `innerHTML` to `textContent` on line 7: now both notes show plain text, and `alert: 1` is gone."
     ]},
     {h:"Changing looks with classList", body:[
@@ -1448,12 +1439,12 @@ ICA.addUnit({
       {ex:"true", label:"Console output", mono:true},
       "Class names in `classList` have **no dot**: it’s `\"highlight\"`, not `\".highlight\"`. The dot belongs only in CSS and in selectors.",
       "Keeping the look in CSS and the behavior in JavaScript means you can change the gold to green without touching the script. You can also set a style directly, as in `hours.style.color = \"red\"`, but that scatters design decisions through your code.",
-      {h:"Your turn 4 · works on a phone · about 5 minutes"},
+      {h:"Your turn 4"},
       "Type the page above in **Your first page**, with the `<style>` element at the very top. Press **Check**: the hours line has a gold background, and Console output shows `true`. Then add `hours.classList.toggle(\"highlight\");` and a second `contains` line at the end. Expected: the gold is gone, and Console output shows `true` and `false`."
     ]},
     {h:"Where the script goes, and defer", body:[
       "A browser reads HTML from top to bottom, and it runs a plain `<script>` element **as soon as it reaches it**. A script can only find elements that the browser has already read. In **Your first page**, the script comes after the paragraphs, so they exist when it runs.",
-      {h:"Your turn 5 · works on a phone · about 3 minutes"},
+      {h:"Your turn 5"},
       {ol:[
         "In your page from Your turn 4, move the line `<p id=\"hours\">…</p>` to the very end, **under** `<\/script>`.",
         "Press **Check**. Console output is now empty. The script ran before the paragraph existed, so `querySelector` gave back `null`, and the next line stopped with a TypeError.",
@@ -1506,14 +1497,14 @@ ICA.addUnit({
     {id:"t2u4-l1-x8", type:"explain", after:4, q:"A script linked in the `<head>` without `defer` tries to change a paragraph in the `<body>` and fails with “Cannot set properties of null”. Explain why, and what adding `defer` changes.", hint:"The browser reads HTML from top to bottom. What has it read when the script runs?", model:"A browser reads HTML from top to bottom. When it meets a plain `<script>` without `defer`, it stops reading, downloads the script and runs it straight away. At that moment the `<body>` hasn’t been read, so the paragraph doesn’t exist yet. `querySelector` finds nothing and returns `null`. Setting a property on `null` causes the error. With `defer`, the browser downloads the script while it keeps reading the HTML. It runs the script only once the whole page has been read, so the paragraph is there to find.", points:["Says a plain script runs as soon as the browser reaches it", "Says the body (the paragraph) doesn’t exist yet at that point", "Links the error to `querySelector` returning `null`", "Says `defer` runs the script after the whole page has been read"]}
    ],
    apply:{intro:"Make a page that JavaScript changes as it opens. It works in the Web Lab on a phone; on a computer you can also use the `js-practice` folder from Lesson 2.", tasks:[
-     {t:"A garden notice board (works on a phone, about 20 minutes)", how:[
+     {t:"A garden notice board", how:[
        "In **Your first page**, keep the heading and the first paragraph. Under them, add a paragraph with `id=\"today\"` and a list of three jobs, each `<li class=\"job\">…</li>`.",
        "At the top, add a `<style>` element with a rule for a class called `done`, for example `.done { text-decoration: line-through; }` (a line through the text).",
        "In the script, set the text of `#today` with a template literal, such as `Today: 3 jobs`. Use `querySelectorAll(\".job\")` and its `length` for the number, so it stays right when you add a job.",
        "Add the class `done` to the **first** job only, with `querySelector(\".job\")` and `classList.add`.",
        "Press **Check** and look at the Preview: the count is right, and the first job has a line through it. Add a fourth job and check that the count changes by itself."
      ], write:"Paste your page and describe what the Preview shows."},
-     {t:"Optional, needs a computer: the same page from files (Windows 10 or 11, about 15 minutes)", how:{
+     {t:"Optional, needs a computer: the same page from files (Windows 10 or 11)", how:{
        win:["In your `js-practice` folder from Lesson 2, put the HTML in the `<body>` of `index.html`, and the JavaScript (without `<script>` tags) in `script.js`. Keep `<script src=\"script.js\" defer><\/script>` in the head.","Open `index.html` and check that it looks the same as in the Lab.","Delete `defer`, save, and reload with [[kbd:F5]]. Read the TypeError in the Console ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]). Then put `defer` back."],
        mac:["Do the same in your `js-practice` folder, with a code editor such as VS Code.","Delete `defer`, save, reload, and read the error in the Console ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome or Edge). Put `defer` back."],
        chromeos:["If Linux and a code editor are set up (Settings → About ChromeOS → Developers), follow the Windows steps. Otherwise, the phone task covers the same skills."],
@@ -1538,7 +1529,7 @@ ICA.addUnit({
    learn:[
     {h:"Events and listeners", body:[
       {lead:"Pages respond to people through events: a click, a tap, a key press, typing in a box."},
-      "**Time for this lesson:** about 25 minutes of reading and about 75 minutes of practice. Everything **works on a phone**; one optional Apply task **needs a computer**. Take a break after the counter challenge if you need one.",
+      "One optional Apply task **needs a computer**. Take a break after the counter challenge if you need one.",
       "An **[[event]]** is something that happens on the page. An **[[event-listener|event listener]]** is a function that you ask the browser to run whenever that event happens on an element. You attach it with the method `addEventListener`:",
       {code:'<style>\n  .hidden { display: none; }\n</style>\n<button id="specials-btn" type="button">Show today’s specials</button>\n<p id="specials" class="hidden">Lentil soup and rye</p>\n<script>\nconst button = document.querySelector("#specials-btn");\nconst specials = document.querySelector("#specials");\n\nbutton.addEventListener("click", () => {\n  specials.classList.toggle("hidden");\n});\n<\/script>', lang:"html", label:"Show and hide on each click", weblab:"wl-first-page"},
       {list:[
@@ -1548,14 +1539,14 @@ ICA.addUnit({
         "The arrow function doesn’t run now. The browser keeps it, and calls it on **every** click. Each click toggles `hidden`, so the specials appear and disappear.",
         "`\"click\"` works for taps on a phone too. Use a real `<button>`: it also works with a keyboard and with screen readers."
       ]},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "In **Your first page**, keep the heading and paragraph, and add the style, the button, the specials paragraph and the script above. Type the script yourself, from top to bottom. Then tap **Show today’s specials** in the **Preview**, several times: the line should appear and disappear.",
       {warn:"**The Lab shows no Console output from inside a listener.** **Check** doesn’t click your buttons, so `console.log` lines inside a listener never run during a Check. To see what a listener does, change the page and look at the Preview."},
       "Old tutorials put JavaScript inside the HTML, as in `<button onclick=\"show()\">`. It still works, but MDN calls it bad practice: it mixes the two languages and has to be repeated on every element. Keep JavaScript in the script and use `addEventListener`."
     ]},
     {h:"Two Web Lab challenges", body:[
       "Now the Web Lab’s own click challenges. Each one gives you the HTML; you write the JavaScript in its **JavaScript** tab, without `<script>` tags.",
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "**Change text on click** has a paragraph `#msg` and a button `#btn`. When someone clicks the button, the paragraph should say **Good morning!** If you solved it in Unit 1, tap **Start again** and write it from memory. Find, listen, change:",
       {ol:[
         "Find the button and the paragraph with `document.querySelector`, and store each in a `const`.",
@@ -1563,10 +1554,10 @@ ICA.addUnit({
         "Inside the braces, set the paragraph’s `textContent`.",
         "Tap the button in the Preview, then press **Check**. You should see “✓” and two green ticks."
       ]},
-      {lab:"wl-js-hello", t:"Challenge: Change text on click (works on a phone)"},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {lab:"wl-js-hello", t:"Challenge: Change text on click"},
+      {h:"Your turn 3"},
       "**Toggle a class** has a panel and a **Dark mode** button. The CSS for the class `dark` is given. Make each click switch `dark` on and off, with `classList.toggle`, as in Your turn 1. Press **Check** when the Preview works.",
-      {lab:"wl-js-toggle", t:"Challenge: Toggle a class (works on a phone)"}
+      {lab:"wl-js-toggle", t:"Challenge: Toggle a class"}
     ]},
     {h:"Pass the function, don’t call it", body:[
       "A listener can also be a function declared with a name. Then you pass its **name**, without round brackets:",
@@ -1577,18 +1568,18 @@ ICA.addUnit({
       "A counter must remember its number from one click to the next. Declare the variable **outside** the listener, once, with `let`, because it changes:",
       {code:'let count = 0;\nconst out = document.querySelector("#count");\n\ndocument.querySelector("#add").addEventListener("click", () => {\n  count = count + 1;\n  out.textContent = count;\n});', lang:"js", label:"A counter"},
       "If `let count = 0;` were **inside** the listener, it would start again at 0 on every click, and the page would always show 1. And changing `count` doesn’t change the page by itself: the last line writes the new number back with `textContent`.",
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "**A counter** has a cup counter `#count` and a **+1** button `#add`. Its first line, `let count = 0;`, is already there. Write the rest, test it in the Preview with three taps, and press **Check**.",
-      {lab:"wl-js-counter", t:"Challenge: A counter (works on a phone)"}
+      {lab:"wl-js-counter", t:"Challenge: A counter"}
     ]},
     {h:"Reading what people type", body:[
       "A text box is an `<input>` element. What is typed in it right now is its **`value`** property. Read it **inside** the listener, so you get what is there at the moment of the click. If you read it when the page loads, you only ever get the empty box.",
       {code:'const nameInput = document.querySelector("#guest-name");\nconst hello = document.querySelector("#hello");\n\ndocument.querySelector("#hello-btn").addEventListener("click", () => {\n  const typed = nameInput.value.trim();\n  if (typed === "") {\n    hello.textContent = "Please type your name first.";\n  } else {\n    hello.textContent = `Hello, ${typed}!`;\n  }\n});', lang:"js", label:"A friendly greeting"},
       "Every part is something you’ve met: `trim()` from Lesson 4, `===` and `if` from Lesson 6, a template literal, and `textContent`. The page should say kindly what is missing; never trust that people typed what you expected.",
       "Remember Lesson 5: `value` is **always a string**, even in a box made for numbers (`<input type=\"number\">`). For sums, convert with `Number(…)`. Two traps: `Number(\"\")` is 0, so check for an empty box first; and anything that isn’t a number becomes NaN.",
-      {h:"Your turn 5 · works on a phone · about 8 minutes"},
+      {h:"Your turn 5"},
       "**Read what someone types** is the page you borrowed as your error page. Tap **Start again** first to clear your experiments. It has a box `#name`, a button `#go` and a paragraph `#out`. When the button is clicked, `#out` should show **Hi, NAME!** with whatever was typed, for example `Hi, Amara!`. Use a template literal. Type a name in the Preview’s box, tap **Greet me**, then press **Check**.",
-      {lab:"wl-js-input", t:"Challenge: Read what someone types (works on a phone)"}
+      {lab:"wl-js-input", t:"Challenge: Read what someone types"}
     ]},
     {h:"Mini-project: a bill splitter", body:[
       "Now put it all together: a small tool that splits a restaurant bill, with a tip, between friends. It runs in **Your first page**, as one HTML page with the script at the end.",
@@ -1603,7 +1594,7 @@ ICA.addUnit({
         "`!(bill >= 0)` is true for negative numbers and for NaN, because any comparison with NaN is false. `Number.isInteger(people)` is true only for whole numbers, so 2.5 people is caught.",
         "**Change:** `textContent` shows the answer, and `toFixed(2)` rounds it for display. `aria-live=\"polite\"` asks screen readers to announce the result when it changes."
       ]},
-      {h:"Your turn 6 · works on a phone · about 20 minutes"},
+      {h:"Your turn 6"},
       {ol:[
         "In **Your first page**, tap **Start again**. Paste Part 1 under the first line. Then type Part 2 yourself, from top to bottom. (Copying it is fine on a small screen, but typing it teaches more.)",
         "This page has no garden heading, so **Check** will say **Not quite yet**. Ignore it: test in the **Preview** instead.",
@@ -1631,9 +1622,9 @@ ICA.addUnit({
       ]},
       {tip:"**Where an error points.** If `#bill` is misspelled as `#bil` on line 1, the error appears only when you click, and it points to the line **inside the listener** that uses `billInput.value`: `Cannot read properties of null (reading 'value')`. The error line is where `null` was **used**. The cause is the line where that variable was **filled**."},
       "On a computer, developer tools can also **pause** a script. In Chrome’s **Sources** panel (Firefox’s **Debugger**), click a line number to set a **breakpoint**. The next time that line runs, everything stops, and you can look at every variable.",
-      {h:"Your turn 7 · works on a phone · about 8 minutes"},
+      {h:"Your turn 7"},
       "**Fix it: the button does nothing** gives you a Like button with two mistakes. One stops the script with an error; the other fails without one. Press **Check**, and read the error with the calm routine. The line checker above it already points to the second mistake. Fix both, and press **Check** again.",
-      {lab:"wl-js-fix", t:"Challenge: Fix it: the button does nothing (works on a phone)"},
+      {lab:"wl-js-fix", t:"Challenge: Fix it: the button does nothing"},
       {key:"Debugging is comparing what you assumed with what is really there. Showing a value, in the Console or on the page, is the simplest way to see what is really there."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1684,14 +1675,14 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. Everything works in the Web Lab on a phone; the last task is for a computer.", tasks:[
-     {t:"Break it and debug it (works on a phone, about 20 minutes)", how:[
+     {t:"Break it and debug it", how:[
        "Use your bill splitter from Your turn 6. Make each change below, test in the Preview, write down the symptom and the clue, then undo the change.",
        "Change `\"#bill\"` to `\"#bil\"` on the first line of the script. Tap **Split the bill**: nothing appears. Clue: the first line inside the listener uses `billInput.value`, and `billInput` is `null`, so the listener stops there.",
        "Remove `Number(…)` around `billInput.value`, so that line reads `const bill = billInput.value;`. Try 84.50, 10% and 3 people. What does the page show now, and why? (Show `typeof bill` on the page for a moment to check.)",
        "Change `\"click\"` to `\"onclick\"`. Tap the button: nothing happens, and there is no error at all. Why not?",
        "Extend it: round each share **up** to a whole number with `Math.ceil(share)`, or show the tip amount on its own line."
      ], write:"For each bug: the symptom, the clue, and the fix."},
-     {t:"Optional, needs a computer: the bill splitter from files (Windows 10 or 11, about 20 minutes)", how:{
+     {t:"Optional, needs a computer: the bill splitter from files (Windows 10 or 11)", how:{
        win:["In a new folder, create `index.html` with the usual skeleton from Lesson 2, the Part 1 HTML in the body, and `<script src=\"split.js\" defer><\/script>` in the head.","Create `split.js` with the Part 2 script **without** the `<script>` tags.","Open `index.html`, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]] for the Console, and repeat the three bugs. This time, read the real error for `#bil`: `Cannot read properties of null (reading 'value')`.","Add `console.log(bill, tip, people, share);` before the last line of the listener, and watch the values appear on each click."],
        mac:["Do the same with a code editor such as VS Code, and open the Console with [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] (Chrome or Edge)."],
        chromeos:["If Linux and a code editor are set up, follow the Windows steps. Otherwise, the phone task covers the same skills."],

@@ -26,7 +26,7 @@ ICA.addUnit({
    learn:[
     {h:"Talking to your computer in text", body:[
       {lead:"Most of the time you tell a computer what to do by pointing and tapping. A shell lets you tell it in typed sentences instead."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The practice is three short **Your turn** tasks, the Try questions, the check questions and one Apply task. Everything **works on a phone** with the free Termux app (Android), or on a computer. If you can’t install an app, each Your turn also has a version you do on paper.",
+      "If you can’t install an app, each Your turn also has a version you do on paper.",
       "Think of ordering in a café. You can point at pictures on a menu board, which is easy and needs no practice. Or you can say exactly what you want: “a large tea, no sugar, and two cookies to go”. Pointing is a **graphical interface** (windows, icons, buttons). Saying it exactly is a **[[command-line|command-line interface]]**: you type a line of text, press [[kbd:Enter]], and the computer replies with text.",
       "The program that reads your typed line and carries it out is called a **[[shell]]**. The name is old: it is the outer layer you touch, around the core of the system.",
       {h:"Why people use it"},
@@ -81,7 +81,7 @@ ICA.addUnit({
       "Your prompt will look a little different. That’s normal. The symbol at the end is what matters: it means the shell is waiting for you.",
       {key:"Never type the prompt itself. In guides, including this one, a line shown as `$ date` means: type `date` and press Enter. The `$` only shows which lines are typed and which are the computer’s reply."},
       "In this unit, code boxes labeled **Command line** contain only what you type, so the **Copy** button gives you something you can paste. Boxes labeled **What you see** show a conversation: the typed lines start with `$`, and the lines without `$` are the computer’s reply.",
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open a terminal on your device (see the table on the last card). Find the prompt and its last symbol.",
         "Type the line below and press [[kbd:Enter]]. Type it yourself; don’t paste it. On Windows, type it **with** the quote marks: `echo \"Hello from the shell\"`.",
@@ -101,7 +101,7 @@ ICA.addUnit({
         "`clear` wipes the window so you can start fresh. Nothing is lost. [[kbd:Ctrl]] + [[kbd:L]] does the same in most shells."
       ]},
       {code:['$ date','Fri Nov  6 09:15:42 UTC 2026','$ whoami','amara'].join("\n"), lang:"txt", label:"What you see (bash)", cap:"Your date, time zone and user name will be different."},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type each line, press [[kbd:Enter]], and read the reply before you type the next one. In the third line, put your own first name after `is`. Before you press Enter each time, say or write what you expect.",
       {code:['date','whoami','echo My name is Amara','clear'].join("\n"), lang:"sh", label:"Command line"},
       "**Paper version:** write the four commands, and next to each one what you think it shows. Then compare with the next card."
@@ -124,7 +124,7 @@ ICA.addUnit({
         ["No prompt comes back","The program is still running, or waiting for you to type","Press [[kbd:Ctrl]] + [[kbd:C]] to stop it"]
       ]},
       {key:"[[kbd:Ctrl]] + [[kbd:C]] is the shell’s “stop”. It interrupts the running command. In Termux, tap **CTRL** in the extra-keys row, then tap **C**. Copying in a terminal uses other keys: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:C]] on Linux and ChromeOS, [[kbd:Cmd]] + [[kbd:C]] on a Mac. On Windows, select the text and press [[kbd:Ctrl]] + [[kbd:C]]."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Type `ech hello` (a typo: the `o` is missing) and press [[kbd:Enter]]. Read the error. Nothing has changed.",
         "Type `cat` and press [[kbd:Enter]]. The cursor waits on an empty line, and no prompt comes back. (`cat` shows files, Lesson 5. With no file name, it waits for you to type.) Press [[kbd:Ctrl]] + [[kbd:C]].",
@@ -175,7 +175,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Open a real shell on your own device, run the first commands, and write down what you saw.", tasks:[
-     {t:"Open a terminal and run four commands (works on a phone with Termux, about 15 minutes)", how:{
+     {t:"Open a terminal and run four commands (on a computer, or Termux on Android)", how:{
        win:["**Windows 10:** click the search box on the taskbar, type `PowerShell`, and open **Windows PowerShell**. **Windows 11:** right-click **Start** and choose **Terminal**. Don’t choose an option marked **(Admin)**: nothing in this unit needs it.","Find the prompt. It looks like `PS C:\\Users\\yourname>`.","Type `echo \"Hello from the shell\"` (with the quotes), then `date`, then `whoami`. Press Enter after each one.","Now type `echo Hello from the shell` **without** quotes. Count the lines PowerShell prints.","Type `clear`."],
        mac:["Press [[kbd:Cmd]] + [[kbd:Space]], type `Terminal` and press [[kbd:Return]].","Find the prompt. It ends in `%`. If you see a message about zsh being the default shell, your account still uses bash; either is fine for this unit.","Type `echo Hello from the shell`, then `date`, then `whoami`. Press Return after each one.","Type `clear`."],
        chromeos:["Select the time at the bottom right, then **Settings → About ChromeOS → Developers**.","Next to **Linux development environment**, select **Set up** and follow the steps. It can take 10 minutes or more.","When it finishes, a Terminal window opens with a prompt ending in `$`. Later, open it from the Launcher by searching for Terminal.","Type `echo Hello from the shell`, then `date`, then `whoami`, then `clear`.","If the Developers option is missing or grayed out, your administrator may have turned Linux off. Use the Phone or tablet steps."],
@@ -199,7 +199,6 @@ ICA.addUnit({
    learn:[
     {h:"The shell splits your line into words", body:[
       {lead:"Before anything runs, the shell cuts your line into words at the spaces. Everything else follows from that."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer, and each has a paper version.",
       "When you press [[kbd:Enter]], the shell reads your line from left to right and splits it into **words** wherever there is a space. One space or ten makes no difference: they all just separate words. The **first word** is the name of the program to run. The other words are handed to that program.",
       {code:['$ echo Hello,    world','Hello, world','$ echo \"Hello,    world\"','Hello,    world'].join("\n"), lang:"txt", label:"What you see (bash or zsh)"},
       {ol:[
@@ -207,7 +206,7 @@ ICA.addUnit({
         "In line 3, the quote marks make everything between them **one word**, spaces included. The shell removes the quote marks and hands `echo` that one word. All four spaces stay."
       ]},
       {tip:"**PowerShell (Windows 10 and 11)** also splits at spaces, but its `echo` prints **each word on its own line**. A comma there joins words into a list, so `echo Hello,    world` prints `Hello` and `world` on two lines. With quote marks, PowerShell prints `Hello,    world` with all four spaces, just like bash."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 1"},
       "Before you press [[kbd:Enter]] each time, write down what you expect. Then type the line and compare. **Paper version:** write only your predictions. The answers are on the next card.",
       {code:['echo one     two','echo \"one     two\"','echo \"   spaces at the start\"'].join("\n"), lang:"sh", label:"Command line", cap:"Type five spaces between one and two. In the last line, type three spaces after the first quote mark."}
     ]},
@@ -237,7 +236,7 @@ ICA.addUnit({
       {code:['$ ls -l Documents','total 8','-rw-r--r-- 1 amara amara    3 Nov  6 15:43 notes.txt','drwxr-xr-x 2 amara amara 4096 Nov  6 15:43 recipes'].join("\n"), lang:"txt", label:"What you see (Linux)"},
       "The first character of each line says what the item is: `d` for a directory (a folder), `-` for an ordinary file. The next nine characters are **[[permissions]]**: who may read (`r`), change (`w`) or run (`x`) it. Then come the owner, a group, the size in bytes, the date it last changed, and the name. For now, noticing `d` versus `-` is enough.",
       {warn:"**PowerShell is different here.** Its `ls` always shows a table with details, and it doesn’t understand `-l` or `-a`: typing them gives an error in red. To include hidden items, type `ls -Force`."},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Open a terminal. Type `ls` and press [[kbd:Enter]]. Count the names.",
         "Type `ls -a`. Write down which names are new.",
@@ -255,7 +254,7 @@ ICA.addUnit({
         "**A wrong capital.** In bash and zsh, capitals matter: `ls -a` and `ls -A` are different flags. (`-A` lists hidden files but leaves out `.` and `..`.) PowerShell ignores capitals in its own command names, but it is wise to copy spelling exactly everywhere.",
         "**An open quote.** If you type a quote mark and no closing one, the shell thinks your line isn’t finished. It shows a different prompt, such as `>`, and waits for the rest. Press [[kbd:Ctrl]] + [[kbd:C]] and type the line again."
       ]},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 4 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Type `ls-a` (no space) and read the error.",
         "Type `echo \"Good morning` (no closing quote mark) and press [[kbd:Enter]]. Look at the prompt you get. Press [[kbd:Ctrl]] + [[kbd:C]].",
@@ -304,7 +303,7 @@ ICA.addUnit({
     {id:"t2u6-l1-x7", type:"explain", after:4, q:"Explain how the shell reads `ls -l Documents`, naming each part, and why typing `ls-l Documents` fails.", size:"2–3 sentences", hint:"Where does the shell split a line? What does the first word name?", model:"The shell splits the line at spaces into words. The first word, `ls`, names the program to run (it lists a folder’s contents). `-l` is a flag that changes how it behaves (a long, detailed list). `Documents` is the argument that says what to work on. In `ls-l Documents` there is no space after `ls`, so the first word is `ls-l`. There is no program with that name, so the shell reports that the command isn’t found.", points:["Says the shell splits the line at spaces", "Says the first word is the program (command)", "Identifies `-l` as a flag and `Documents` as the argument", "Explains that `ls-l` is one word with no matching program"]}
    ],
    apply:{intro:"Use flags and quotes on your own device, and record what changed.", tasks:[
-     {t:"Compare ls with and without flags (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"Compare ls with and without flags (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell (Windows 10) or Terminal (Windows 11).","Type `ls`. Then type `ls -Force`. Write down one item that appears only with `-Force`.","Type `ls -a` on purpose and read the red error. That flag is for bash and zsh.","Type `echo \"Hello,    world\"` and then `echo Hello,    world`. Write how the outputs differ."],
        mac:["Open Terminal. Type `ls`, then `ls -a`, then `ls -la`.","Write down one hidden name that `-a` showed, such as `.zshrc` or `.zsh_history`.","In the `ls -la` list, find a line starting with `d` (a folder).","Type `echo Hello,    world` and then the same with quote marks around the text. Write what changed."],
        chromeos:["Open Terminal. Type `ls`, then `ls -a`, then `ls -la`. A new Linux home folder has few visible files but several hidden ones, such as `.bashrc`.","Type `ls --all` and check that it shows the same names as `ls -a`.","Type `echo Hello,    world` and then the same with quote marks around the text. Write what changed."],
@@ -327,7 +326,7 @@ ICA.addUnit({
    learn:[
     {h:"Folders form a tree", body:[
       {lead:"Every file is inside a folder, which is inside another folder, all the way up to one folder at the top."},
-      "**Time for this lesson:** about 15 minutes of reading and about 40 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer. The last one is on paper.",
+      "The last one is on paper.",
       "Draw your folders and they look like an upside-down tree, with the trunk at the top. The top folder is called the **root**. In the shell world, folders are usually called **directories**. The two words mean the same thing.",
       "A **[[path]]** is the list of folders you pass through to reach something, with a **separator** between the names. On Linux, ChromeOS, Android and Macs, the separator is `/`, and the root is just `/`. So `/home/amara/Documents` means: start at the root, go into `home`, then `amara`, then `Documents`.",
       {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="10" y="12" width="80" height="26" rx="6" stroke-width="1.5"/><text x="50" y="30" text-anchor="middle">/ (root)</text><path class="d-ink" d="M30,38 L30,65 L40,65" stroke-width="1.5" fill="none"/><rect class="d-panel" x="40" y="52" width="70" height="26" rx="6" stroke-width="1.5"/><text x="75" y="70" text-anchor="middle">home</text><text class="s" x="120" y="70">On a Mac: /Users</text><path class="d-ink" d="M60,78 L60,105 L70,105" stroke-width="1.5" fill="none"/><rect class="d-lup" x="70" y="92" width="110" height="26" rx="6" stroke-width="1.5"/><text x="125" y="110" text-anchor="middle">amara (~)</text><path class="d-ink" d="M90,118 L90,265 M90,145 L100,145 M90,225 L100,225 M90,265 L100,265" stroke-width="1.5" fill="none"/><rect class="d-gold" x="100" y="132" width="110" height="26" rx="6" stroke-width="2.5"/><text x="155" y="150" text-anchor="middle">Documents</text><text x="216" y="150">◀ you are here</text><path class="d-ink" d="M120,158 L120,185 L130,185" stroke-width="1.5" fill="none"/><rect class="d-panel" x="130" y="172" width="90" height="26" rx="6" stroke-width="1.5"/><text x="175" y="190" text-anchor="middle">recipes</text><rect class="d-panel" x="100" y="212" width="100" height="26" rx="6" stroke-width="1.5"/><text x="150" y="230" text-anchor="middle">Pictures</text><rect class="d-panel" x="100" y="252" width="110" height="26" rx="6" stroke-width="1.5"/><text x="155" y="270" text-anchor="middle">Downloads</text><text x="10" y="306">Absolute path, from the root:</text><text class="s" x="10" y="322">/home/amara/Documents/recipes</text><text x="10" y="340">Relative path, from Documents: recipes</text></svg>', alt:"A folder tree. At the top is the root, written as a slash. Inside it is home (on a Mac this is /Users). Inside home is amara, marked with a tilde as the home folder. Inside amara are Documents, Pictures and Downloads; Documents is highlighted with the label you are here, and it contains recipes. Below, the absolute path from the root is /home/amara/Documents/recipes, and the relative path from Documents is just recipes.", cap:"The file system as a tree. An absolute path starts at the root; a relative path starts where you are."},
@@ -341,7 +340,7 @@ ICA.addUnit({
       "PowerShell also understands `pwd`, but answers with a small table:",
       {code:['PS C:\\Users\\amara> pwd','','Path','----','C:\\Users\\amara'].join("\n"), lang:"txt", label:"What you see (PowerShell)"},
       {tip:"When you feel lost, type `pwd`. It changes nothing and always tells you where you are."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 3 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open a new terminal and type `pwd`.",
         "Write the answer in your notes. Underline the part that is your user name, if there is one.",
@@ -365,7 +364,7 @@ ICA.addUnit({
         ["**[[absolute-path|Absolute path]]**","The root: it begins with `/` (or `C:\\` on Windows)","`/home/amara/Documents` means the same place from anywhere"],
         ["**[[relative-path-shell|Relative path]]**","The working directory","`Documents` works only if Documents is right here"]
       ]},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "**Termux or Chromebook only:** your new home folder is empty, so first make the folders from the drawing. Type this line exactly: `mkdir -p Documents/recipes Pictures Downloads` (Lesson 5 explains `mkdir`).",
         "Type `ls Documents`. **Windows:** type `ls Downloads` instead. Your Documents folder may be inside OneDrive, but Downloads is always in your home folder.",
@@ -377,7 +376,7 @@ ICA.addUnit({
       {h:"Check Your turn 2"},
       "Both commands should list the same names. In Termux or on a Chromebook, `ls Documents` shows `recipes`. If the absolute path fails with `No such file or directory`, compare it letter by letter with `pwd`: capitals count. For Amara, the relative path from her home folder is `Documents/recipes`, and the absolute path is `/home/amara/Documents/recipes`.",
       "The shell shows the same folders and files as your file manager (File Explorer, Finder or Files). It just shows them as text. Delete a file in one, and it’s gone from the other. Termux is the exception: its home folder is private, so the phone’s Files app doesn’t show it.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Use the tree in the drawing. On paper or in your notes, write each path. Then compare with the next card.",
       {ex:"a) The absolute path of Pictures\nb) The relative path to Pictures, from amara\nc) The absolute path of recipes, on a Mac (home is /Users/amara)\nd) The same folder as c), on Windows (home is C:\\Users\\amara)", label:"Write the path", mono:true}
     ]},
@@ -417,7 +416,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Map your own home folder from the shell. Nothing here changes any files, except the Termux and Chromebook setup line.", tasks:[
-     {t:"Map your home folder (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"Map your home folder (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell. Type `pwd`. You should see something like `C:\\Users\\yourname` under **Path**.","Type `ls` to see your folders, and `ls Downloads` to look inside one.","Type `ls C:\\Users\\yourname\\Downloads` with your own user name. It should list the same files.","In your notes, draw your home folder and three folders inside it as a small tree."],
        mac:["Open Terminal. Type `pwd`: you should see `/Users/yourname`.","Type `ls`, then `ls Documents`. If macOS asks whether Terminal may access your Documents folder, that’s a normal privacy check; allow it if you’re happy to.","Type `ls /Users/yourname/Documents` with your own user name.","Draw your home folder and three folders inside it as a small tree."],
        chromeos:["Open Terminal. Type `pwd`: you’ll see `/home/yourname`. The Files app shows this folder as **Linux files**.","If you haven’t yet, type `mkdir -p Documents/recipes Pictures Downloads`.","Type `ls`, then `ls Documents`, then the same folder as an absolute path.","Open the Files app → **Linux files** and find the same folders."],
@@ -441,13 +440,12 @@ ICA.addUnit({
    learn:[
     {h:"cd moves the shell", body:[
       {lead:"`pwd` tells you which room you are in. `cd` walks you into another one."},
-      "**Time for this lesson:** about 20 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer, and each has a paper version.",
       "[[cd|`cd`]] (change directory) moves the shell to another folder. When it works, it prints **nothing**. The prompt often changes to show the new folder, and `pwd` confirms it.",
       {code:['$ cd Documents','$ pwd','/home/amara/Documents'].join("\n"), lang:"txt", label:"What you see"},
       "The folder name is a relative path, so it must be inside the folder you are in now. If it isn’t, `cd` says so, and you stay where you were:",
       {code:['$ cd Music','bash: cd: Music: No such file or directory'].join("\n"), lang:"txt", label:"What you see"},
       "`cd` works the same way in PowerShell. Its error message is longer and in red, and it says that it cannot find the path.",
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "**Termux or Chromebook:** if you didn’t make the practice folders in Lesson 3, type `mkdir -p Documents/recipes Pictures Downloads` first.",
         "Type `cd Documents`, then `pwd`. **Windows:** type `cd Downloads`, then `pwd`.",
@@ -467,7 +465,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 262"><defs><marker id="t2u6a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="105" y="12" width="130" height="32" rx="6" stroke-width="1.5"/><text x="170" y="33" text-anchor="middle">amara (~)</text><path class="d-ink" d="M170,44 L170,64 M85,64 L255,64 M85,64 L85,90 M255,64 L255,90" stroke-width="1.5" fill="none"/><rect class="d-gold" x="20" y="90" width="130" height="32" rx="6" stroke-width="2"/><text x="85" y="111" text-anchor="middle">Documents</text><rect class="d-panel" x="190" y="90" width="130" height="32" rx="6" stroke-width="1.5"/><text x="255" y="111" text-anchor="middle">Pictures</text><path class="d-ink" d="M85,122 L85,170" stroke-width="1.5" fill="none"/><rect class="d-panel" x="20" y="170" width="130" height="32" rx="6" stroke-width="1.5"/><text x="85" y="191" text-anchor="middle">recipes</text><path class="d-ink" d="M110,128 L110,164" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#t2u6a4)"/><text class="s" x="118" y="150">cd recipes</text><path class="d-ink" d="M60,164 L60,128" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#t2u6a4)"/><text class="s" x="8" y="150">cd ..</text><path class="d-ink" d="M150,116 Q170,150 192,122" stroke-width="2" stroke-dasharray="4 3" fill="none" marker-end="url(#t2u6a4)"/><text class="s" x="255" y="142" text-anchor="middle">cd ../Pictures</text><text class="s" x="10" y="232">From anywhere: cd ~ goes home,</text><text class="s" x="10" y="250">and cd / goes to the root.</text></svg>', alt:"A small folder tree. amara, the home folder marked with a tilde, contains Documents and Pictures. Documents contains recipes. Dashed arrows show moves: cd recipes goes down from Documents into recipes; cd .. goes up from recipes to Documents; cd ../Pictures goes from Documents up and across into Pictures. A note says that from anywhere, cd ~ goes home and cd / goes to the root.", cap:"`..` climbs one level. A path like `../Pictures` climbs, then goes down into a folder next door."},
       {ex:"Amara is in /home/amara/Documents/recipes.\nEach line starts from there:\ncd ..             → /home/amara/Documents\ncd ../..          → /home/amara\ncd ../../Pictures → /home/amara/Pictures\ncd ~              → /home/amara", label:"Worked example", mono:true},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       "Before each `pwd`, write the answer you expect. Then type the lines one at a time.",
       {code:['cd ~/Documents/recipes','pwd','cd ..','pwd','cd ../Pictures','pwd','cd ~'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['cd ~/Downloads','pwd','cd ..','pwd','cd ..','pwd','cd ~'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -493,7 +491,7 @@ ICA.addUnit({
       {h:"History"},
       "The shell remembers what you typed. Press [[kbd:↑]] to bring back your last command, and again to go further back; [[kbd:↓]] comes forward. You can change the line with [[kbd:←]] and [[kbd:→]] before pressing Enter. `history` lists your recent commands. In bash and zsh, [[kbd:Ctrl]] + [[kbd:R]] searches them as you type.",
       {tip:"History is great for fixing typos: press ↑, move to the mistake, correct it, and press Enter. But read an old command again before you run it, especially one that deletes things."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Go home with `cd ~`. Type `cd Doc` and press [[kbd:Tab]]. (Windows: `cd Dow` and Tab.) Press [[kbd:Enter]], then type `pwd`.",
         "Press [[kbd:↑]] twice. Which command came back?",
@@ -554,7 +552,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Walk around your own folders from the shell, using each shortcut at least once. Nothing here changes any files.", tasks:[
-     {t:"A walk around your folders (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"A walk around your folders (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell. Type `cd ~`, then `cd Dow` and press [[kbd:Tab]], then Enter.","Type `pwd`, then `cd ..`, then `pwd`.","Type `cd C:\\`, then `pwd`, then `cd ~` to go home.","Press [[kbd:↑]] a few times to see your commands again, then type `history`."],
        mac:["Open Terminal. Type `cd ~`, then `cd Doc` and press [[kbd:Tab]], then Return.","Type `pwd`, then `cd ..`, then `pwd`.","Type `cd /`, then `ls`, then `cd` on its own to go home.","Press [[kbd:↑]] to see your commands again, then type `history`."],
        chromeos:["Open Terminal. Type `cd ~`, then `cd Doc` and press [[kbd:Tab]], then Enter.","Type `cd recipes`, `pwd`, `cd ../..`, `pwd`.","Type `cd /`, then `ls`, then `cd` on its own to go home.","Type `history`."],
@@ -578,11 +576,10 @@ ICA.addUnit({
    learn:[
     {h:"A safe place to practice", body:[
       {lead:"From this lesson on, commands change things. So you’ll practice them where nothing matters."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer, and each has a paper version.",
       "Make a folder just for practice, inside your home folder, and do everything there. If something goes wrong, you lose only practice files.",
       {code:['cd ~','mkdir shell-practice','cd shell-practice','pwd'].join("\n"), lang:"sh", label:"Command line", cap:"These four lines work in bash, zsh, Termux and PowerShell. `pwd` should end in `/shell-practice` (or `\\shell-practice` on Windows)."},
       {key:"Before any command that changes or deletes files, check where you are with `pwd`, and what’s there with `ls`. Most shell accidents happen in the wrong folder."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 4 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Type the four lines above, one at a time, and press [[kbd:Enter]] after each.",
         "Type `ls`. What do you expect a new folder to contain?",
@@ -605,7 +602,7 @@ ICA.addUnit({
       "Its first job is to update a file’s “last changed” time, as if you had touched it. If the file doesn’t exist yet, `touch` creates it, empty. Touching a file that exists doesn’t change what’s inside.",
       "PowerShell has no `touch`. Use `New-Item` with `-ItemType File`, and commas between the names. Unlike `touch`, it refuses if a file already exists.",
       {code:['New-Item notes.txt, todo.txt -ItemType File'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "In `shell-practice`, make the folders `drafts`, `photos` and `music`, and the chain `trip/2026/photos`, with the commands above for your shell.",
         "Make the empty files `notes.txt` and `todo.txt`.",
@@ -627,7 +624,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t2u6a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="87" y="20" text-anchor="middle">&gt; replaces</text><text x="253" y="20" text-anchor="middle">&gt;&gt; adds</text><rect class="d-panel" x="10" y="30" width="155" height="62" rx="6" stroke-width="1.5"/><text class="s" x="20" y="50">Buy seeds</text><text class="s" x="20" y="66">Water the beans</text><text class="s" x="20" y="82">Call Mei</text><rect class="d-panel" x="175" y="30" width="155" height="62" rx="6" stroke-width="1.5"/><text class="s" x="185" y="50">Buy seeds</text><text class="s" x="185" y="66">Water the beans</text><text class="s" x="87" y="112" text-anchor="middle">echo Oops</text><text class="s" x="87" y="128" text-anchor="middle">&gt; notes.txt</text><text class="s" x="253" y="112" text-anchor="middle">echo Call Mei</text><text class="s" x="253" y="128" text-anchor="middle">&gt;&gt; notes.txt</text><path class="d-ink" d="M87,134 L87,156" stroke-width="2" marker-end="url(#t2u6a5)"/><path class="d-ink" d="M253,134 L253,156" stroke-width="2" marker-end="url(#t2u6a5)"/><rect class="d-rose" x="10" y="160" width="155" height="62" rx="6" stroke-width="2"/><text class="s" x="20" y="180">Oops</text><rect class="d-sage" x="175" y="160" width="155" height="62" rx="6" stroke-width="2"/><text class="s" x="185" y="180">Buy seeds</text><text class="s" x="185" y="196">Water the beans</text><text class="s" x="185" y="212">Call Mei</text><text class="s" x="170" y="244" text-anchor="middle">One arrow replaces. Two arrows add.</text></svg>', alt:"Two columns. Left, titled replaces: a file holding Buy seeds, Water the beans and Call Mei. After echo Oops with one arrow into notes.txt, the file holds only Oops. Right, titled adds: a file holding Buy seeds and Water the beans. After echo Call Mei with two arrows into notes.txt, the file holds all three lines. A note says one arrow replaces, two arrows add.", cap:"`>` empties the file before writing. `>>` keeps what’s there and adds to the end."},
       {warn:"`>` overwrites without asking. If you meant to add a line but typed one arrow, the old lines are gone, and there is no undo. When you add to a list, check that you typed two arrows."},
       {tip:"**PowerShell** uses the same `>` and `>>`. Windows PowerShell 5.1 (on Windows 10, and the default on Windows 11) saves these files in a text format called UTF-16. PowerShell reads them correctly. Some other programs show them with odd spacing, and lines added later in a different format can look garbled. In this unit, write each file with `>` and `>>` only, and it stays readable."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type these lines one at a time. Before each `cat`, write what you expect it to print.",
       {code:['echo \"Buy seeds\" > notes.txt','cat notes.txt','echo \"Water the beans\" >> notes.txt','echo \"Call Mei\" >> notes.txt','cat notes.txt','echo \"Oops\" > notes.txt','cat notes.txt'].join("\n"), lang:"sh", label:"Command line (all shells)", cap:"Press [[kbd:↑]] to bring back the last `echo` line, then change the words. It saves typing."},
       "**Paper version:** write what each of the three `cat` lines prints. Check on the next card."
@@ -669,7 +666,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Build your practice folder: you’ll use it in the next three lessons.", tasks:[
-     {t:"Build the practice folder (works on a phone with Termux, about 15 minutes)", how:{
+     {t:"Build the practice folder (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell. Type `cd ~`, then `mkdir shell-practice` (skip it if it exists), then `cd shell-practice`, then `pwd`.","Make folders: `mkdir drafts, photos`. Make a file: `New-Item todo.txt -ItemType File`. If you made them in Your turn 2, PowerShell says they already exist. That’s fine: nothing was replaced.","Write a list: `echo \"Pick tomatoes\" > todo.txt`, then `echo \"Fix the gate\" >> todo.txt`.","Check with `cat todo.txt`. Then type `explorer .` to open the same folder in File Explorer."],
        mac:["Open Terminal: `cd ~`, `mkdir shell-practice` (skip it if it exists), `cd shell-practice`, `pwd`.","`mkdir drafts photos`, then `touch todo.txt`. If the folders are there from Your turn 2, `mkdir` says `File exists`. That’s fine.","`echo \"Pick tomatoes\" > todo.txt`, then `echo \"Fix the gate\" >> todo.txt`.","`cat todo.txt`. Then type `open .` to see the same folder in Finder."],
        chromeos:["In Terminal: `cd ~`, `mkdir shell-practice` (skip it if it exists), `cd shell-practice`, `pwd`.","`mkdir drafts photos`, then `touch todo.txt`. If the folders are there from Your turn 2, `mkdir` says `File exists`. That’s fine.","`echo \"Pick tomatoes\" > todo.txt`, then `echo \"Fix the gate\" >> todo.txt`.","`cat todo.txt`. Then open the Files app → **Linux files → shell-practice**."],
@@ -693,7 +690,7 @@ ICA.addUnit({
    learn:[
     {h:"Copying: cp", body:[
       {lead:"Copying and moving both take two names: where from, then where to."},
-      "**Time for this lesson:** about 15 minutes of reading and about 45 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer. Do them in your `shell-practice` folder from Lesson 5.",
+      "Do them in your `shell-practice` folder from Lesson 5.",
       "[[cp|`cp`]] (copy) takes a **source** and a **destination**, in that order: from, then to. The original stays where it was.",
       {code:['cp notes.txt notes-backup.txt','cp notes.txt drafts/','cp -r drafts drafts-copy'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {list:[
@@ -702,7 +699,7 @@ ICA.addUnit({
         "Line 3 copies a whole folder and everything in it. Folders need `-r` (recursive: “and everything inside, all the way down”). Without it, `cp` skips the folder: `cp: -r not specified; omitting directory 'drafts'`."
       ]},
       "In PowerShell, `cp` runs a command called `Copy-Item`. Lines 1 and 2 work as they are. For a folder, use `cp drafts drafts-copy -Recurse`: without `-Recurse`, PowerShell copies only the empty folder.",
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Type `cd ~/shell-practice` and `ls`. You should see `drafts`, `notes.txt` and `todo.txt`, among others.",
         "Type the three `cp` lines above (PowerShell: use `-Recurse` in line 3).",
@@ -717,7 +714,7 @@ ICA.addUnit({
       "[[mv|`mv`]] (move) also takes a source and a destination. It does two jobs, which are really the same job:",
       {code:['mv todo.txt drafts/','mv notes-backup.txt old-notes.txt'].join("\n"), lang:"sh", label:"Command line (all shells)", cap:"Line 1 moves `todo.txt` into `drafts`. Line 2 **renames** the file: it “moves” it to a new name in the same folder."},
       "bash has no separate rename command: renaming is moving to a new name. `mv` also works on folders, without `-r`: `mv drafts old-drafts` renames a whole folder. In PowerShell, `mv` runs `Move-Item`, and there is also `Rename-Item`.",
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Still in `shell-practice`, type the two `mv` lines above.",
         "Before you look, write what `ls` and `ls drafts` will show. Then type them.",
@@ -733,7 +730,7 @@ ICA.addUnit({
       {tip:"**PowerShell differs here.** Its `cp` also replaces an existing file. But its `mv` refuses, with the error `Cannot create a file when that file already exists.` That refusal protects you."},
       {h:"A typo that renames"},
       "If you mean to move a file into a folder but mistype the folder’s name, `mv notes.txt drafst` doesn’t fail. There’s no folder called `drafst`, so `mv` renames your file to `drafst`. Add a slash, `mv notes.txt drafst/`, and it fails safely instead: `mv: cannot move 'notes.txt' to 'drafst/': Not a directory`. Tab completion avoids the typo altogether.",
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 3"},
       "Type these lines in `shell-practice`. When `cp -i` asks, type `n` and press [[kbd:Enter]]. Before each `cat`, write what you expect.",
       {code:['echo first > a.txt','echo second > b.txt','cp -i a.txt b.txt','cat b.txt','mv a.txt b.txt','cat b.txt'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['echo first > a.txt','echo second > b.txt','mv a.txt b.txt','cat b.txt','cp a.txt b.txt','cat b.txt'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -780,7 +777,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Reorganize your practice folder with copies, moves and a rename, then check the result.", tasks:[
-     {t:"Tidy the practice folder (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"Tidy the practice folder (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell and type `cd ~/shell-practice`, then `ls`.","Make a backup folder: `cp drafts drafts-backup -Recurse`. Check with `ls drafts-backup`.","Rename a file: `mv old-notes.txt notes-2026.txt`.","Try `mv b.txt notes-2026.txt` on purpose, and read the error. Then type `explorer .` to see the folder."],
        mac:["Open Terminal and type `cd ~/shell-practice`, then `ls`.","Make a backup folder: `cp -r drafts drafts-backup`. Check with `ls drafts-backup`.","Rename a file: `mv old-notes.txt notes-2026.txt`.","Try `cp -i b.txt notes-2026.txt` and answer `n`. Then type `open .` to see the folder in Finder."],
        chromeos:["In Terminal, type `cd ~/shell-practice`, then `ls`.","`cp -r drafts drafts-backup`, then `ls drafts-backup`.","`mv old-notes.txt notes-2026.txt`.","Try `cp -i b.txt notes-2026.txt` and answer `n`. Open the Files app → **Linux files → shell-practice** to see the result."],
@@ -802,7 +799,7 @@ ICA.addUnit({
    learn:[
     {h:"Deleting: rm and rmdir", body:[
       {lead:"Deleting in the shell is fast and final. So this lesson is as much about checking as about deleting."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer. Do every one of them **inside your `shell-practice` folder**, and nowhere else.",
+      "Do every one of them **inside your `shell-practice` folder**, and nowhere else.",
       "[[rm|`rm`]] (remove) deletes files. `rmdir` (remove directory) deletes **empty** folders.",
       {code:['rm old.txt','rmdir music','rm -r drafts-copy'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {list:[
@@ -813,7 +810,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 290"><defs><marker id="t2u6a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="87" y="20" text-anchor="middle">File manager</text><text x="253" y="20" text-anchor="middle">Shell</text><rect class="d-panel" x="10" y="32" width="155" height="44" rx="8" stroke-width="1.5"/><text x="87" y="52" text-anchor="middle">Delete</text><text class="s" x="87" y="68" text-anchor="middle">notes.txt</text><rect class="d-panel" x="175" y="32" width="155" height="44" rx="8" stroke-width="1.5"/><text x="253" y="52" text-anchor="middle">rm notes.txt</text><text class="s" x="253" y="68" text-anchor="middle">press Enter</text><path class="d-ink" d="M87,76 L87,100" stroke-width="2" marker-end="url(#t2u6a2)"/><path class="d-ink" d="M253,76 L253,100" stroke-width="2" marker-end="url(#t2u6a2)"/><rect class="d-sage" x="10" y="104" width="155" height="56" rx="8" stroke-width="2"/><text x="87" y="128" text-anchor="middle">Recycle Bin</text><text x="87" y="146" text-anchor="middle">or Trash</text><rect class="d-rose" x="175" y="104" width="155" height="56" rx="8" stroke-width="2"/><text x="253" y="128" text-anchor="middle">No bin:</text><text x="253" y="146" text-anchor="middle">removed now</text><path class="d-ink" d="M87,160 L87,184" stroke-width="2" marker-end="url(#t2u6a2)"/><path class="d-ink" d="M253,160 L253,184" stroke-width="2" marker-end="url(#t2u6a2)"/><rect class="d-sage" x="10" y="188" width="155" height="56" rx="8" stroke-width="1.5"/><text x="87" y="212" text-anchor="middle">Restore it</text><text class="s" x="87" y="230" text-anchor="middle">any time until emptied</text><rect class="d-rose" x="175" y="188" width="155" height="56" rx="8" stroke-width="1.5"/><text x="253" y="212" text-anchor="middle">Back only from</text><text class="s" x="253" y="230" text-anchor="middle">a backup you made</text><text class="s" x="170" y="276" text-anchor="middle">No Ctrl + Z in the shell. Check, then press Enter.</text></svg>', alt:"Two columns. On the left, deleting notes.txt in a file manager sends it to the Recycle Bin or Trash. You can restore it any time until the bin is emptied. On the right, rm notes.txt in the shell has no bin. The file is removed at once. It can come back only from a backup you made. A note at the bottom says there is no Ctrl + Z in the shell: check, then press Enter.", cap:"Deleting in the shell skips the safety net your file manager gives you."},
       "**No undo, no bin.** `rm` removes the file at once. Special recovery tools can sometimes find traces of deleted data, so `rm` isn’t a safe way to destroy private files either. But don’t count on getting anything back.",
       {tip:"**PowerShell:** `rm` and `rmdir` both run `Remove-Item`, which also skips the Recycle Bin. If a folder still has items in it, PowerShell doesn’t refuse: it asks “The item at … has children and the Recurse parameter was not specified. … Are you sure you want to continue?” Answer `N` unless you are sure."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Type `cd ~/shell-practice`, then `pwd`, to check where you are.",
         "Make a file and delete it: `echo \"delete me\" > old.txt`, then `rm old.txt`, then `ls`.",
@@ -830,7 +827,7 @@ ICA.addUnit({
       "You’ll also see `rm -rf` in tutorials. `-r` means recursive, and `-f` means **force**: don’t ask, don’t complain, just delete. It has no safety catch. Never run it on a path you haven’t checked, never with `/` or `~` as the target, and never with `sudo` in front (Lesson 11).",
       "PowerShell has two useful extras for `Remove-Item` and many other commands. `-WhatIf` only **describes** what it would do, without doing it. `-Confirm` asks before each item.",
       {code:['PS> Remove-Item keep.txt -WhatIf','What if: Performing the operation \"Remove File\" on target \"C:\\Users\\amara\\shell-practice\\keep.txt\".'].join("\n"), lang:"txt", label:"What you see (PowerShell)"},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 2"},
       {code:['echo \"keep me\" > keep.txt','rm -i keep.txt','ls','rm -i keep.txt','ls'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)", cap:"Answer `n` the first time and `y` the second time."},
       {code:['echo \"keep me\" > keep.txt','Remove-Item keep.txt -WhatIf','ls','Remove-Item keep.txt -Confirm','ls'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)", cap:"At the `-Confirm` question, type `Y` and press Enter."},
       "Before each `ls`, write whether `keep.txt` will be in the list. **Paper version:** write only those predictions. Check on the next card."
@@ -847,7 +844,7 @@ ICA.addUnit({
       "In bash and zsh, **the shell turns the pattern into a list of names before the command runs**. `rm *.txt` never sees `*.txt`. It receives the names, for example `rm a.txt b.txt list.txt`. So you can preview exactly what a command will get, by putting `echo` or `ls` in front. Wildcards skip hidden names (those starting with a dot).",
       {fig:'<svg viewBox="0 0 340 268"><defs><marker id="t2u6a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="40" rx="8" stroke-width="1.5"/><text x="170" y="35" text-anchor="middle">You type: rm *.txt</text><path class="d-ink" d="M170,50 L170,72" stroke-width="2" marker-end="url(#t2u6a7)"/><rect class="d-gold" x="10" y="76" width="320" height="74" rx="8" stroke-width="1.5"/><text x="170" y="96" text-anchor="middle">The shell checks the names here</text><text class="s" x="170" y="118" text-anchor="middle">1.csv  22.csv  a.txt  b.txt</text><text class="s" x="170" y="136" text-anchor="middle">list.txt  notes.md</text><path class="d-ink" d="M170,150 L170,172" stroke-width="2" marker-end="url(#t2u6a7)"/><rect class="d-rose" x="10" y="176" width="320" height="50" rx="8" stroke-width="2"/><text x="170" y="198" text-anchor="middle">rm receives:</text><text class="s" x="170" y="216" text-anchor="middle">rm a.txt b.txt list.txt</text><text class="s" x="170" y="252" text-anchor="middle">rm never sees the *. Preview with echo or ls.</text></svg>', alt:"A vertical flow. You type rm *.txt. The shell checks the names in the folder: 1.csv, 22.csv, a.txt, b.txt, list.txt and notes.md. Then rm receives only rm a.txt b.txt list.txt. A note says rm never sees the star, so you can preview the list with echo or ls.", cap:"The shell swaps the pattern for the matching names before the command runs."},
       {warn:"**PowerShell works differently.** There, each command handles the pattern itself, so `echo rm *.txt` just prints `rm` and `*.txt`. To preview in PowerShell, use `ls *.txt` or `Remove-Item *.txt -WhatIf`."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 8 minutes"},
+      {h:"Your turn 3"},
       "Make a small folder of test files inside `shell-practice`, then preview some patterns. Before each line, write the names you expect.",
       {code:['cd ~/shell-practice','mkdir tidy','cd tidy','touch a.txt b.txt list.txt notes.md 1.csv 22.csv','ls *.txt','echo rm *.txt','ls ?.csv','echo rm * .txt'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)", cap:"The last line has a space between `*` and `.txt`. Only `echo` runs: nothing is deleted."},
       {code:['cd ~/shell-practice','mkdir tidy','cd tidy','New-Item a.txt, b.txt, list.txt, notes.md, 1.csv, 22.csv -ItemType File','ls *.txt','Remove-Item *.txt -WhatIf','ls ?.csv'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -907,7 +904,7 @@ ICA.addUnit({
     {id:"t2u6-l3-x7", type:"explain", after:3, q:"Explain why it’s wise to run `ls *.txt` before `rm *.txt`, and why deleting in the shell needs more care than deleting in a file manager.", hint:"When does the shell turn `*.txt` into a list of names? Where do files deleted with `rm` go?", model:"`rm` deletes at once: there is no bin, no undo, and by default it doesn’t ask “are you sure?”. With a wildcard, the shell expands the pattern into a list of names before the command runs, so `rm` just receives those names. Running `ls` with the same pattern first shows exactly which files `rm` will get. That catches mistakes such as being in the wrong folder, or an extra space in `rm * .txt`, where `*` matches every file. A safe routine is `pwd`, `ls` with the pattern, `rm -i` with the pattern, then `ls` again.", points:["Says `rm` has no bin or undo and doesn’t ask by default", "Says the shell expands the wildcard before the command runs", "Says `ls` with the same pattern previews what will be deleted", "Mentions checking the folder with `pwd` or using `rm -i`"]}
    ],
    apply:{intro:"Practice the safe deletion routine in a throwaway folder, so mistakes cost nothing.", tasks:[
-     {t:"Delete safely, with a dry run (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"Delete safely, with a dry run (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell: `cd ~/shell-practice`, then `mkdir cleanup`, then `cd cleanup`, then `pwd`.","Make files: `New-Item a.log, b.log, keep.txt -ItemType File`.","Preview: `ls *.log`. Only the two .log files should be listed. Then `Remove-Item *.log -WhatIf`.","Delete with a question for each: `Remove-Item *.log -Confirm`, and answer `Y`.","Run `ls` and check that `keep.txt` is still there. Then `cd ..`, `pwd` (it should end in `shell-practice`), and `Remove-Item cleanup -Recurse`."],
        mac:["Open Terminal: `cd ~/shell-practice`, `mkdir cleanup`, `cd cleanup`, `pwd`.","`touch a.log b.log keep.txt`.","Preview: `ls *.log`, then `echo rm *.log`.","`rm -i *.log`, answering `y` to each.","`ls`: `keep.txt` should still be there. Then `cd ..`, `pwd`, `rm -r cleanup`."],
        chromeos:["In Terminal: `cd ~/shell-practice`, `mkdir cleanup`, `cd cleanup`, `pwd`.","`touch a.log b.log keep.txt`.","Preview: `ls *.log`, then `echo rm *.log`.","`rm -i *.log`, answering `y` to each.","`ls`: `keep.txt` should still be there. Then `cd ..`, `pwd`, `rm -r cleanup`."],
@@ -931,10 +928,9 @@ ICA.addUnit({
    learn:[
     {h:"A small file to work with", body:[
       {lead:"Many useful files are plain text: notes, lists, logs, and data saved as CSV. The shell is very good at reading and searching them."},
-      "**Time for this lesson:** about 25 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer, and each has a paper version.",
       "Picture a community garden that logs each day’s harvest in a text file: one line per pick, with the day, the crop, the kilograms and who picked it. You’ll build it yourself with `echo`, `>` and `>>` from Lesson 5, in a new folder so that nothing else gets in the way.",
       {code:['cd ~/shell-practice','mkdir garden','cd garden','echo \"Mon tomatoes 3 Amara\" > harvest.txt','echo \"Mon beans 2 Kenji\" >> harvest.txt','echo \"Tue Tomatoes 4 Hana\" >> harvest.txt','echo \"Wed squash 1 Priya\" >> harvest.txt','echo \"Wed tomatoes 2 Dmitri\" >> harvest.txt','echo \"Thu beans 5 Mei\" >> harvest.txt','echo \"Fri herbs 1 Sione\" >> harvest.txt'].join("\n"), lang:"sh", label:"Command line (all shells)", cap:"The first `echo` uses one arrow, to start the file. The other six use two arrows, to add lines. Hana wrote “Tomatoes” with a capital T: that will matter soon."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 10 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Type the ten lines above, one at a time. To save typing, press [[kbd:↑]] after each `echo` line, then change the words. Check that every line after the first has **two** arrows.",
         "Type `cat harvest.txt`.",
@@ -949,7 +945,7 @@ ICA.addUnit({
       "`tail` is a favorite for **log files**, where the newest lines are at the bottom. `head` is handy for peeking at a big data file to see its column headings.",
       "`less` shows a file one screen at a time: [[kbd:Space]] for the next page, [[kbd:B]] to go back, `/` and a word to search, [[kbd:Q]] to quit. (If your system says `less` isn’t installed, use `cat`; a short file fits on one screen anyway.)",
       {tip:"**PowerShell:** `cat harvest.txt` works. For the start and the end, use `Get-Content harvest.txt -Head 3` and `Get-Content harvest.txt -Tail 2`. For page-by-page reading, `more harvest.txt` works."},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 2"},
       "Before each line, write what it will show. Then type it.",
       {code:['head -n 1 harvest.txt','tail -n 1 harvest.txt','head -n 4 harvest.txt'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['Get-Content harvest.txt -Head 1','Get-Content harvest.txt -Tail 1','Get-Content harvest.txt -Head 4'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -981,7 +977,7 @@ ICA.addUnit({
       {code:['$ grep -in tomatoes harvest.txt','1:Mon tomatoes 3 Amara','3:Tue Tomatoes 4 Hana','5:Wed tomatoes 2 Dmitri'].join("\n"), lang:"txt", label:"What you see", cap:"Short flags join: `-in` is `-i` plus `-n`."},
       "If nothing matches, grep prints **nothing**, and the prompt comes back. That isn’t an error. It means no line contains that pattern. Check your spelling and capitals before you decide the file doesn’t have it.",
       {tip:"**PowerShell:** use `Select-String tomatoes harvest.txt`. It **ignores case by default**, so it finds all three lines, and it shows the file name and line number with each one, like `harvest.txt:3:Tue Tomatoes 4 Hana`. Add `-CaseSensitive` to behave like grep, `-NotMatch` for grep’s `-v`. To count, type `(Select-String beans harvest.txt).Count`."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 8 minutes"},
+      {h:"Your turn 3"},
       "Before each line, write how many lines of output you expect. Then type it.",
       {code:['grep tomatoes harvest.txt','grep -i tomatoes harvest.txt','grep -c beans harvest.txt','grep -v -i tomatoes harvest.txt','grep potatoes harvest.txt'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['Select-String tomatoes harvest.txt -CaseSensitive','Select-String tomatoes harvest.txt','(Select-String beans harvest.txt).Count','Select-String tomatoes harvest.txt -NotMatch','Select-String potatoes harvest.txt'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -1032,7 +1028,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Ask real questions about the harvest log, and answer them with the shell.", tasks:[
-     {t:"Question the harvest log (works on a phone with Termux, about 15 minutes)", how:{
+     {t:"Question the harvest log (on a computer, or Termux on Android)", how:{
        win:["In PowerShell, go to the file: `cd ~/shell-practice/garden`. (If it doesn’t exist, build it with the ten lines from the lesson.)","Who picked on Wednesday? `Select-String Wed harvest.txt -CaseSensitive`.","Which lines are not about beans? `Select-String beans harvest.txt -NotMatch`.","How many lines mention Mon? `(Select-String Mon harvest.txt).Count`.","Write your own question and answer it with `Select-String` or `Get-Content`."],
        mac:["In Terminal: `cd ~/shell-practice/garden` (build the file first if needed).","Who picked on Wednesday? `grep Wed harvest.txt`.","Which lines are not about beans? `grep -v beans harvest.txt`.","How many lines mention Mon? `grep -c Mon harvest.txt`.","Write your own question and answer it with `grep`, `head`, `tail` or `wc`."],
        chromeos:["In Terminal: `cd ~/shell-practice/garden` (build the file first if needed).","`grep Wed harvest.txt`, then `grep -v beans harvest.txt`, then `grep -c Mon harvest.txt`.","Open it page by page with `less harvest.txt`; press Q to leave.","Write your own question and answer it."],
@@ -1056,13 +1052,13 @@ ICA.addUnit({
    learn:[
     {h:"One command’s output into the next", body:[
       {lead:"Each small command does one job. A pipe lets you join them into a new tool."},
-      "**Time for this lesson:** about 20 minutes of reading and about 50 minutes of practice. The three **Your turn** tasks **work on a phone** with Termux, or on a computer. Work in the `garden` folder from Lesson 8.",
+      "Work in the `garden` folder from Lesson 8.",
       "A **[[pipe]]** is written `|`, a vertical bar. On most computer keyboards it is [[kbd:Shift]] + [[kbd:\\]]. On a phone keyboard, look on the second page of symbols. A pipe joins two commands: the output of the left one becomes the input of the right one. Nothing goes to the screen in between, and no file is saved.",
       {code:['$ grep -i tomatoes harvest.txt | wc -l','3'].join("\n"), lang:"txt", label:"What you see"},
       {fig:'<svg viewBox="0 0 340 338"><defs><marker id="t2u6a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="40" y="10" width="200" height="44" rx="8" stroke-width="1.5"/><text x="140" y="30" text-anchor="middle">harvest.txt</text><text class="s" x="140" y="46" text-anchor="middle">7 lines</text><path class="d-ink" d="M140,54 L140,78" stroke-width="2" marker-end="url(#t2u6a3)"/><rect class="d-rose" x="40" y="82" width="200" height="48" rx="8" stroke-width="2"/><text x="140" y="102" text-anchor="middle">grep -i tomatoes</text><text class="s" x="140" y="120" text-anchor="middle">keeps lines that match</text><rect class="d-soft" x="128" y="130" width="24" height="44" stroke-width="1.5"/><text x="140" y="157" text-anchor="middle">|</text><text x="164" y="150">pipe</text><text class="s" x="164" y="166">3 lines flow through</text><rect class="d-gold" x="40" y="174" width="200" height="48" rx="8" stroke-width="2"/><text x="140" y="194" text-anchor="middle">wc -l</text><text class="s" x="140" y="212" text-anchor="middle">counts the lines it receives</text><path class="d-ink" d="M140,222 L140,246" stroke-width="2" marker-end="url(#t2u6a3)"/><rect class="d-sage" x="40" y="250" width="200" height="40" rx="8" stroke-width="2"/><text x="140" y="275" text-anchor="middle">3, shown on screen</text><text class="s" x="10" y="314">Replace “| wc -l” with “> tomatoes.txt”</text><text class="s" x="10" y="330">and the 3 lines go into a file instead.</text></svg>', alt:"A vertical flow. The file harvest.txt, 7 lines, feeds grep -i tomatoes, which keeps the lines that match. A short pipe section marked with a vertical bar carries 3 lines down to wc -l, which counts the lines it receives. Its result, 3, is shown on the screen. A note says that replacing the pipe and wc -l with > tomatoes.txt sends the 3 lines into a file instead.", cap:"A pipe connects two programs. Each one does one small job; together they answer a question."},
       "Read a pipeline from left to right, like a sentence: “find the lines that mention tomatoes, in any case, **then** count them.”",
       {tip:"**PowerShell** has pipes too, with the same `|`. `Select-String tomatoes harvest.txt | Measure-Object` shows `Count : 3` among a few other lines. Lesson 11 explains how PowerShell’s pipes differ."},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 1"},
       "Before each line, write what it will print. The last one is a puzzle: `head` keeps the first three lines, then `tail` keeps the last of those.",
       {code:['grep -i tomatoes harvest.txt | wc -l','grep beans harvest.txt | wc -l','head -n 3 harvest.txt | tail -n 1'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['Select-String tomatoes harvest.txt | Measure-Object','Select-String beans harvest.txt | Measure-Object','Get-Content harvest.txt -Head 3 | Select-Object -Last 1'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)"},
@@ -1082,7 +1078,7 @@ ICA.addUnit({
       {code:['$ sort -k3 -n harvest.txt','Fri herbs 1 Sione','Wed squash 1 Priya','Mon beans 2 Kenji','Wed tomatoes 2 Dmitri','Mon tomatoes 3 Amara','Tue Tomatoes 4 Hana','Thu beans 5 Mei'].join("\n"), lang:"txt", label:"What you see", cap:"Smallest harvest first. Where two lines have the same number, `sort` puts them in alphabetical order."},
       "`sort` is a natural partner for pipes. `grep beans harvest.txt | sort -k3 -n -r` keeps the bean lines, then sorts them by kilograms, largest first: Mei’s 5 kg, then Kenji’s 2 kg.",
       {tip:"**PowerShell:** `Get-Content harvest.txt | Sort-Object` sorts the lines alphabetically. Sorting by the 3rd word as a number takes more code there, so practice `-k` and `-n` in bash or Termux."},
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 6 minutes"},
+      {h:"Your turn 2"},
       "Who picked the most in one day? Build the answer step by step. Before each line, write what you expect.",
       {code:['sort -k3 -n harvest.txt | head -n 1','sort -k3 -n -r harvest.txt | head -n 1','grep beans harvest.txt | sort -k3 -n -r'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       "**Paper version (and PowerShell):** use the sorted list above to write the three answers. Check on the next card."
@@ -1095,7 +1091,7 @@ ICA.addUnit({
       {warn:"Never send output into the file you are reading. In `sort harvest.txt > harvest.txt`, the shell empties `harvest.txt` **before** `sort` starts, so `sort` reads an empty file and you lose everything, as in the warm-up. Write to a **new** name: `sort harvest.txt > sorted.txt`. Check it, then rename it if you want."},
       "Wildcards from Lesson 7 work with reading commands too. With several files, `wc` adds a total, and `grep` puts the file name in front of each result:",
       {code:['$ wc -l *.txt','  7 harvest.txt','  3 tomatoes.txt',' 10 total','$ grep -c -i tomatoes *.txt','harvest.txt:3','tomatoes.txt:3'].join("\n"), lang:"txt", label:"What you see (in the garden folder)"},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type these lines in the `garden` folder. The last four show the classic mistake on a throwaway copy. Before each `cat` or `wc`, write what you expect.",
       {code:['grep -i tomatoes harvest.txt > tomatoes.txt','cat tomatoes.txt','wc -l *.txt','cp harvest.txt test.txt','sort test.txt > test.txt','wc -l test.txt'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {code:['Select-String tomatoes harvest.txt | ForEach-Object Line > tomatoes.txt','cat tomatoes.txt','Get-Content harvest.txt | Sort-Object > sorted.txt','cat sorted.txt'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)", cap:"`ForEach-Object Line` keeps only the text of each matching line, without the file name and line number."},
@@ -1138,7 +1134,7 @@ ICA.addUnit({
     {id:"t2u6-l4-x7", type:"explain", after:3, q:"Explain, step by step, what `grep -i tomatoes harvest.txt | wc -l` does, and why pipes like this are useful.", hint:"Read it left to right like a sentence. Where does grep’s output go?", model:"`grep` prints every line of `harvest.txt` that contains “tomatoes”. `-i` makes it ignore case, so a line with “Tomatoes” matches too. The pipe `|` sends grep’s output straight into the next command as its input, instead of to the screen. `wc -l` then counts those lines. So the answer is how many harvest lines mention tomatoes. Pipes let small single-purpose programs (filters such as grep, sort and wc) be combined into new tools. You can build a pipeline one step at a time, checking each part.", points:["Says grep finds lines containing the pattern", "Says `-i` ignores case", "Says the pipe passes one command’s output to the next as input", "Says `wc -l` counts the lines, giving the answer", "Says pipes let small single-purpose tools be combined"]}
    ],
    apply:{intro:"Answer questions about the harvest log with pipelines you build one step at a time.", tasks:[
-     {t:"Build three pipelines (works on a phone with Termux, about 15 minutes)", how:{
+     {t:"Build three pipelines (on a computer, or Termux on Android)", how:{
        win:["In PowerShell: `cd ~/shell-practice/garden`.","How many lines mention beans? `Select-String beans harvest.txt | Measure-Object`.","Add a Saturday harvest: `echo \"Sat tomatoes 6 Ana\" >> harvest.txt`, then `Get-Content harvest.txt -Tail 2`.","Save a sorted copy: `Get-Content harvest.txt | Sort-Object > sorted.txt`, then `cat sorted.txt`.","Write your own question about the log and answer it with a pipeline."],
        mac:["In Terminal: `cd ~/shell-practice/garden`.","How many lines mention beans? `grep beans harvest.txt | wc -l`.","Add a Saturday harvest: `echo \"Sat tomatoes 6 Ana\" >> harvest.txt`, then `tail -n 2 harvest.txt`.","Who picked the most now? `sort -k3 -n -r harvest.txt | head -n 1`.","Write your own question and answer it with a pipeline."],
        chromeos:["In Terminal: `cd ~/shell-practice/garden`.","`grep beans harvest.txt | wc -l`.","`echo \"Sat tomatoes 6 Ana\" >> harvest.txt`, then `tail -n 2 harvest.txt`.","`sort -k3 -n -r harvest.txt | head -n 1`.","Write your own question and answer it with a pipeline."],
@@ -1161,7 +1157,7 @@ ICA.addUnit({
    learn:[
     {h:"Nobody remembers it all: --help", body:[
       {lead:"Experienced people look things up all the time. The skill is knowing where to look and how to read what you find."},
-      "**Time for this lesson:** about 20 minutes of reading and about 40 minutes of practice. Your turn 1 and 3 **work on a phone** with Termux, or on a computer. Your turn 2 has a version for each.",
+      "Your turn 2 has a version for each.",
       "Most commands on Linux, ChromeOS and Termux print a short summary of their flags when you add `--help`:",
       {code:['$ wc --help','Usage: wc [OPTION]... [FILE]...','  or:  wc [OPTION]... --files0-from=F','Print newline, word, and byte counts for each FILE, and a total line if','more than one FILE is specified.  …'].join("\n"), lang:"txt", label:"What you see (Linux, ChromeOS, Termux)", cap:"A list of flags follows. If it scrolls past, use a pipe from Lesson 9: `wc --help | less`."},
       "The first line is the **usage line**, a short grammar for the command:",
@@ -1175,7 +1171,7 @@ ICA.addUnit({
         "**Mac:** many of the Mac’s commands come from a different family (BSD), and some don’t understand `--help`. You get an error or a one-line usage message instead. Use `man` (next card).",
         "**PowerShell:** use `Get-Help` with a command’s name, for example `Get-Help Get-Content`. The first time, PowerShell may say its full help isn’t installed and suggest `Update-Help`. The same help pages are on Microsoft’s website."
       ]},
-      {h:"Your turn 1 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Type `wc --help`. Find the line for `-w`. What does it print?",
         "Find the line for `-l` too.",
@@ -1194,10 +1190,10 @@ ICA.addUnit({
         "Some small systems leave the manual out to save space, and Termux doesn’t include `man` at first. Then use `--help`, or the manuals on the web: the GNU manuals at gnu.org for Linux tools, and learn.microsoft.com for PowerShell.",
         "The community **tldr pages** (“too long; didn’t read”) give a few common examples per command, in plain words. You can read them on the project’s website."
       ]},
-      {h:"Your turn 2 · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "**Mac, Linux or Chromebook (needs a computer):** type `man grep`. Type `/-c` and press Enter. Read what `-c` does. Press Q.",
-        "**Termux or Windows (works on a phone):** in your browser, search for “GNU grep manual” and open the page on gnu.org. Find what `-c` (also written `--count`) does.",
+        "**Termux or Windows:** in your browser, search for “GNU grep manual” and open the page on gnu.org. Find what `-c` (also written `--count`) does.",
         "**Paper version:** write what you think `-c` does, from Lesson 8. Check on the next card."
       ]}
     ]},
@@ -1218,7 +1214,7 @@ ICA.addUnit({
       "`Permission denied` often appears when you try to change something that belongs to the system or to another account, such as `touch /etc/test`. That protection is usually right. Lesson 11 explains why adding `sudo` is rarely the answer.",
       "`command not found` right after you installed a tool usually means the shell doesn’t know where to look for it yet. Close the terminal and open a new one. If that doesn’t help, check the tool’s install guide.",
       {tip:"In PowerShell, errors appear in red and are longer. They have the same parts: what you ran, the item (often after “Cannot find path”), and the reason."},
-      {h:"Your turn 3 · works on a phone (Termux) or a computer · about 8 minutes"},
+      {h:"Your turn 3"},
       "In your `shell-practice` folder, make four errors on purpose. For each one, write the three parts: program, item, problem.",
       {code:['cd ~/shell-practice','cat missing.txt','cd notes.txt','gerp hello','ls -z'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)", cap:"`notes.txt` is the file from Lesson 5. If you deleted it, make it again with `touch notes.txt`."},
       "**Windows:** type the same lines in PowerShell. Your messages will be longer; find the same three parts. **Paper version:** write the messages you expect. Check on the next card."
@@ -1260,7 +1256,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice finding help and reading errors on your own device.", tasks:[
-     {t:"Get help three ways (works on a phone with Termux, about 10 minutes)", how:{
+     {t:"Get help three ways (on a computer, or Termux on Android)", how:{
        win:["In PowerShell, type `Get-Help Get-ChildItem`. If it offers to update help, you can say no and read the summary, or use the online version.","Try `Get-Help Remove-Item -Examples` and read one example.","Type `Get-Alias ls` to see which real command `ls` runs."],
        mac:["Type `man ls` and find the `-a` flag (type `/-a` and press Return; Q to quit).","Type `man grep` and find what `-v` does.","Try `ls --help`, and notice how the Mac version responds."],
        chromeos:["Type `ls --help | less` and find `-a` (type `/-a`, then Q to quit).","Type `grep --help` and find what `-v` does.","Try `man ls`. If it says there’s no manual entry, that’s the “small system” case from the lesson: use `--help`."],
@@ -1284,7 +1280,6 @@ ICA.addUnit({
    learn:[
     {h:"sudo and administrator power", body:[
       {lead:"Your everyday account is protected from changing the system. That protection is a feature, not a problem."},
-      "**Time for this lesson:** about 25 minutes of reading and about 40 minutes of practice. All three **Your turn** tasks **work on a phone**: one in Termux or on a computer, two on paper.",
       "Mac and Linux systems have one all-powerful account, **root**, which can change anything, including the files that keep the system running. Your everyday account can’t. That protects the system from accidents and from harmful programs you might run.",
       "**[[sudo]]** (“superuser do”) runs **one** command as root. It asks for **your** password. On most systems, **nothing appears** as you type the password, not even dots; a few newer ones show a `*` for each key. Either way, that’s normal: type it and press Enter.",
       {code:['$ sudo apt update','[sudo] password for amara:'].join("\n"), lang:"txt", label:"What you see (Linux)", cap:"An example where `sudo` is needed: updating the system’s list of software. You don’t need to run this now. Termux has no `sudo`: it runs without root on purpose."},
@@ -1297,7 +1292,7 @@ ICA.addUnit({
         "**Mistakes stay around.** Files created with `sudo` belong to root, so later your normal account gets `Permission denied` on them."
       ]},
       {key:"Use `sudo` or administrator rights only when you know exactly what the command does, and why it needs that power. Nothing in this unit’s practice needs it."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "On paper or in your notes, take this command apart before anyone runs it. Then compare with the next card.",
       {ex:"sudo rm -rf /var/log/old-app\n\na) Which program finally runs?\nb) What do -r and -f mean?\nc) What will it change, and where?\nd) Why is sudo there, and what is the risk?", label:"Read before you run", mono:true}
     ]},
@@ -1331,7 +1326,7 @@ ICA.addUnit({
       {warn:"**Paste with care.** If the text you copy ends with a new line, many terminals run it the moment you paste it. Paste, then read the whole line before you press Enter. Never paste passwords, access keys or other secrets into a command, a forum post or an AI chat: commands are saved in your history too."},
       "A **script** is a file full of commands, and it runs with all your permissions, so running a script someone sent you is the same decision, only bigger. On Windows, PowerShell’s **execution policy** may refuse to run script files. Microsoft says clearly that it isn’t a security boundary: it helps prevent accidents, but it is no reason to trust a script.",
       "**AI tools** are good at suggesting and explaining commands, and Missing Semester has a whole section on using them in the shell. They can also be confidently wrong. They may invent flags, mix up Mac, Linux and PowerShell, or suggest software packages that don’t exist. Attackers sometimes publish harmful packages under such made-up names (Unit 11 covers this). Ask the tool to explain each part, check unfamiliar pieces against `--help` or official documentation, and test in a practice folder.",
-      {h:"Your turn 2 · works on a phone (Termux) or a computer · about 5 minutes"},
+      {h:"Your turn 2"},
       "An AI tool suggests `rm -rf build/ *` to “clean the build folder”. Don’t run it. Preview it with `echo` in your practice folder instead, and look at what `rm` would receive.",
       {code:['cd ~/shell-practice','mkdir build','echo rm -rf build/ *'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)", cap:"Only `echo` runs. Nothing is deleted."},
       {code:['cd ~/shell-practice','mkdir build','ls *'].join("\n"), lang:"sh", label:"PowerShell (Windows 10 and 11)", cap:"PowerShell’s `echo` doesn’t expand `*`, so `ls *` shows what `*` would match."},
@@ -1365,7 +1360,7 @@ ICA.addUnit({
         "**Some short names are Windows-only.** PowerShell can also run on Mac and Linux. There, names like `ls`, `cp`, `rm` and `cat` run the system’s own tools instead, so the same line can behave differently."
       ]},
       "Microsoft recommends using full names (`Get-ChildItem`, not `ls`) in scripts, and keeping the short names for typing at the prompt.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "On paper or in your notes, translate each bash command into PowerShell, using the table. Then compare with the next card.",
       {ex:"a) ls -a\nb) cp -r photos photos-backup\nc) tail -n 3 log.txt\nd) wc -l list.txt", label:"bash → PowerShell", mono:true}
     ]},
@@ -1417,7 +1412,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Judge some commands you might meet online, and check one AI explanation against the real help.", tasks:[
-     {t:"Judge before you run (works on a phone, about 15 minutes)", how:[
+     {t:"Judge before you run", how:[
        "Look at these without running them: `curl -fsSL https://example.com/install.sh | bash`, `rm -rf ~/shell-practice/*`, `grep -c beans harvest.txt`.",
        "For each one, write what it would do, what it would change, and whether you’d run it now.",
        "Ask an AI assistant to explain `sort -k3 -n -r harvest.txt | head -n 1` word by word. Then check one of its claims with `sort --help` (Termux, Linux, ChromeOS), `man sort` (Mac), or the GNU manual on the web.",

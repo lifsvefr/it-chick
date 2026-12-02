@@ -26,7 +26,6 @@ ICA.addUnit({
    learn:[
     {h:"Symptom and cause", body:[
       {lead:"Unit 1 gave you first aid: [[reboot|restart]], update, free some storage. That fixes a lot. This unit is for the problems that survive it."},
-      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Typing answers on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "When first aid fails, people often try things at random. Sometimes it works. Often nobody knows which change helped, and sometimes things get worse.",
       "[[troubleshooting|Troubleshooting]] is a better way: a step-by-step search for the cause of a problem, and a fix that lasts. A good doctor works like this. They don’t give you the first medicine they think of. They ask about your symptoms and what happened recently, form an idea, test it, treat you, and then check that you got better.",
       "The doctor’s first job is to separate the [[symptom]] from the [[root-cause|root cause]]. The symptom is what you notice. The root cause is what is really wrong. A cough is a symptom. It can come from a cold, an allergy or something more serious, and each needs a different treatment. Tech problems work the same way:",
@@ -37,7 +36,7 @@ ICA.addUnit({
         ["“Nobody can hear me on calls”","Muted in the app, the wrong microphone chosen, a blocked permission, a headset mute switch, a dead headset battery"]
       ]},
       {key:"Fixing a symptom without finding its cause is guessing. A method turns guessing into a short, orderly search."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Write two possible root causes for each of these symptoms. Use a notes app or paper. Then read on.",
       {ol:["“My phone’s battery is empty by lunchtime.”","“The printer says it’s offline.”","“My photos don’t appear on my other phone.”"]},
       {h:"Answer to Your turn 1"},
@@ -76,7 +75,7 @@ ICA.addUnit({
       "Then try to [[reproduce]] the problem: can you make it happen again on purpose? If you can, you can test fixes, because you can check whether the problem goes away. Problems that come and go are harder. For those, note the time and what you were doing each time. Look for a pattern: only on battery, only in one room, only when one app is open.",
       {ex:"Kenji’s video freezes during online meetings.\n\nWhat exactly? The picture freezes for a few seconds; the sound keeps going.\nWhere? Only in meetings, and only on his laptop. His phone is fine on the same Wi-Fi.\nWhen? For about a week.\nWhat changed? He moved his desk to the spare room last week.\nReproduce? Yes: it happens in every meeting in that room, never in the kitchen.\n\nThe scope (only the laptop, only one room) and the change (the move) point to a weak Wi-Fi signal in the new room, not a broken laptop or meeting app.", label:"Worked example: describing a problem"},
       {tip:"Start your notes before you change anything. Once you start fixing, it’s easy to forget what the problem looked like at the start."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Mei says: “My tablet is broken.” When you ask questions, you learn these facts, in no particular order: the tablet is fine on Wi-Fi at home; she installed a new keyboard app on Saturday; since Sunday, typing in every app is slow and letters appear late; her phone types normally; there is no error message.",
       "Write Mei’s step 1 description under the five headings: What exactly, Where, When, What changed, Exact message. Then write one sentence: which cause does it point to?",
       {h:"Answer to Your turn 2"},
@@ -92,7 +91,7 @@ ICA.addUnit({
     ]},
     {h:"Your own problem, described", body:[
       "A good description is short. Five lines are enough. It is also the start of the help request you will learn to write in Lesson 10, so the effort is not wasted.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Pick a small problem you have had with any device in the last few months. It can be solved already. Write the five step 1 lines for it, as you did for Mei. Then check your lines:",
       {list:[
         "**What exactly** describes something you could see or hear, not a feeling such as “it’s weird”.",
@@ -143,13 +142,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Get the facts that every helper asks for, and start a place to keep your notes.", tasks:[
-     {t:"Find your device’s exact model and system version (works on a phone; the Windows steps need a computer; about 10 minutes)", how:{
+     {t:"Find your device’s exact model and system version", how:{
        win:["Windows 10 and 11: open **Settings → System → About**. (Windows 10 reached end of support in October 2025. Home PCs get security updates only if they are enrolled in Extended Security Updates, which Microsoft says runs until October 12, 2027 at the time of writing; Unit 3 explains how to enroll. If your PC still runs Windows 10, plan to move to Windows 11 or another supported system. Menus in this unit can have other names on Windows 10. If a path doesn’t match, type the word in bold into the search box in Settings.)","Write down the **Edition** and **Version** under Windows specifications, and the processor and installed RAM.","Expected: something like “Windows 11 Home, version 24H2” (on an older PC, “Windows 10 Home, version 22H2”)."],
        mac:["Choose **Apple menu → About This Mac**.","Write down the model name, the chip or processor, and the macOS version."],
        chromeos:["Open **Settings → About ChromeOS**.","Write down the ChromeOS version. The model is usually printed on the bottom of the Chromebook or its box."],
        phone:["iPhone: **Settings → General → About** shows the model name and iOS version.","Android: **Settings → About phone** shows the model and the Android version (sometimes under **Software information**). Names vary by maker; if you can’t find it, search Settings for “Android version”.","Expected: something like “Pixel 8, Android 16” or “Galaxy A54, Android 15”."]
      }},
-     {t:"Start a troubleshooting log (works on a phone, about 10 minutes)", write:"Date · Device and system · What exactly · Where · When it started · What changed · Exact message", how:["Make a note called “Troubleshooting log” in a notes app that syncs to your account, so you can reach it from another device if this one breaks.","Type seven headings into it, one per line. First **Date** and **Device and system** (from task 1). Then the five step 1 headings from this lesson:**What exactly**, **Where**, **When it started**, **What changed**, **Exact message**.","Add the problem from Your turn 3 as the first entry. The next lesson adds the rest of the headings: tests, fix and result."]}
+     {t:"Start a troubleshooting log", write:"Date · Device and system · What exactly · Where · When it started · What changed · Exact message", how:["Make a note called “Troubleshooting log” in a notes app that syncs to your account, so you can reach it from another device if this one breaks.","Type seven headings into it, one per line. First **Date** and **Device and system** (from task 1). Then the five step 1 headings from this lesson:**What exactly**, **Where**, **When it started**, **What changed**, **Exact message**.","Add the problem from Your turn 3 as the first entry. The next lesson adds the rest of the headings: tests, fix and result."]}
    ], proof:"Your device’s model and system version written down, and a log with one entry under the seven headings (date, device and system, and the five step 1 headings)."},
    read:[
      {book:"ics", where:"Background reading: Chapter 2, Section 2.1 “Computational Thinking”: “Decomposition”, “Logical Thinking and Pattern Recognition” and “Testing and Debugging”"},
@@ -168,10 +167,9 @@ ICA.addUnit({
    learn:[
     {h:"Guess well: likely and cheap first", body:[
       {lead:"In step 2 you choose what to test first. A good order saves a lot of time."},
-      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Allow extra time if you type on a phone.",
       "A [[hypothesis-tech|theory of probable cause]] is your best guess at the root cause, one you can test. Order your guesses by two things: how **likely** each one is, and how **cheap** it is to check. A loose cable is both likely and quick to check. So it comes before “the laptop’s main circuit board has failed”.",
       "CompTIA’s step 2 says **question the obvious**. Professionals check the obvious first because it is so often the answer. Is it plugged in and switched on? Is the volume up? Is airplane mode on? Is the monitor set to the right input? Is the app muted? Nobody is too experienced to check these.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Tomás’s laptop won’t charge. Write three guesses about the cause, in the order you would test them. Next to each, write the quickest test. Then read on.",
       {h:"Answer to Your turn 1"},
       {table:[
@@ -194,7 +192,7 @@ ICA.addUnit({
       ]},
       "Make **one change at a time**, then test. If you change three settings at once and the problem disappears, you don’t know which one fixed it. If a change makes no difference, undo it before you try the next one. That way you don’t leave behind changes nobody can explain.",
       {warn:"Before any change that could lose data (resetting an app, reinstalling, a factory reset), make sure your important files are backed up. Unit 2 shows how: {{backup}}."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Do a real swap test. On your phone, open any website on Wi-Fi. Then turn Wi-Fi off, so the phone uses mobile data, and open the same site. Turn Wi-Fi back on afterward. (No mobile data? Use two different websites instead.) Write one line: what changed, and what the result tells you.",
       ]},
     {h:"Answer to Your turn 2", body:[
@@ -217,7 +215,7 @@ ICA.addUnit({
       "Step 6 feels optional, but it turns one lucky fix into a skill. A short note helps when the problem returns, helps anyone you ask, and can support a warranty claim.",
       {ex:"Date: 2026-11-05\nDevice: laptop, Windows 11 Home 24H2\nWhat exactly: video freezes in meetings; sound continues\nWhere: laptop only, spare room only\nWhen: since last week\nWhat changed: desk moved to spare room\nExact message: none\nTests: phone fine on same Wi-Fi; laptop fine in kitchen\nCause: weak Wi-Fi signal in spare room\nFix: moved the router to the hallway\nVerified: two meetings without freezing", label:"A troubleshooting note", mono:true},
       "Capture evidence while the problem is visible: a screenshot of the error, a photo of the screen if you can’t take a screenshot, or a short screen recording. Devices also keep their own records of events and errors, called [[log-file|log files]]. Support staff may ask for them. On Windows 10 and 11, **Reliability Monitor** (search Start for “reliability history”) shows a timeline of crashes and updates.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       "Go back to the log entry you started in the last lesson. Add four headings: **Tests**, **Cause**, **Fix**, **Verified**. Fill them in for your problem. If you never solved it, write what you would test first, and “not yet” under the others.",
       "Check: every test changed only one thing; **Verified** says how you checked, not only “yes”. Compare the shape with the note above: eleven short lines."
     ]},
@@ -259,13 +257,13 @@ ICA.addUnit({
     {id:"t1u7-l1-x8", after:4, type:"explain", q:"Your laptop’s sound has stopped working. Explain why you should change one thing at a time and test after each change, rather than trying several fixes at once.", hint:"If the sound comes back after three changes, which one fixed it?", model:"Each change is a test of one guess about the root cause. Suppose I turn up the volume, swap the headphones and reinstall the sound software all at once, and the sound comes back. I don’t know which change fixed it, so I can’t prevent it or fix it quickly next time. I may also have changed things that didn’t need changing. Changing one thing and testing tells me clearly whether that guess was right. If a change makes no difference, I undo it before the next one.", points:["Says each change tests one guess about the cause", "Says several changes at once hide which one worked", "Mentions undoing a change that made no difference", "Uses an example such as the sound problem"]}
    ],
    apply:{intro:"Practice the steps on something real, and set up quick ways to capture evidence.", tasks:[
-     {t:"Capture evidence (works on a phone, about 10 minutes)", how:{
+     {t:"Capture evidence", how:{
        win:["Windows 10 and 11: press [[kbd:Win]] + [[kbd:Shift]] + [[kbd:S]] to take a screenshot of part of the screen. Windows 11’s Snipping Tool can also record the screen; on Windows 10, the Xbox Game Bar ([[kbd:Win]] + [[kbd:G]]) can record one app window.","Take a screenshot of **Settings → System → About** and save it in your log."],
        mac:["Press [[kbd:Shift]] + [[kbd:Cmd]] + [[kbd:5]]. The toolbar lets you take a screenshot or record the screen.","Take a screenshot of **About This Mac** and save it in your log."],
        chromeos:["Press [[kbd:Shift]] + [[kbd:Ctrl]] + the Show windows key (top row, a rectangle with two lines beside it). The toolbar lets you take a screenshot or record the screen.","Take a screenshot of **Settings → About ChromeOS**."],
        phone:["Take a screenshot of your phone’s **About** page (from the last lesson) and add it to your log.","Find screen recording too: on iPhone it is a control in Control Center (you may need to add it in Control Center’s edit view); on most Android phones it is a **Screen record** tile in Quick Settings. Record five seconds, then delete it."]
      }},
-     {t:"Run a full case (works on a phone, about 15 minutes)", how:["Choose a small, safe problem you have now: a slow app, a Bluetooth speaker that connects late, a website that loads badly.","Write step 1 (the five lines), then three guesses in order of likely and cheap.","Test the first guess with one change. Write the result. Undo the change if it made no difference.","Keep going until something works or you run out of guesses. Then fill in Cause, Fix and Verified, or write “escalate” and who you would ask."], write:"Your full log entry for the case"}
+     {t:"Run a full case", how:["Choose a small, safe problem you have now: a slow app, a Bluetooth speaker that connects late, a website that loads badly.","Write step 1 (the five lines), then three guesses in order of likely and cheap.","Test the first guess with one change. Write the result. Undo the change if it made no difference.","Keep going until something works or you run out of guesses. Then fill in Cause, Fix and Verified, or write “escalate” and who you would ask."], write:"Your full log entry for the case"}
    ], proof:"A complete log entry with all eleven headings, and a screenshot saved with it."},
    read:[
      {book:"ics", where:"Background reading: Chapter 2, Section 2.1 “Computational Thinking”: “Testing and Debugging”"}
@@ -283,7 +281,7 @@ ICA.addUnit({
    learn:[
     {h:"Three kinds of “won’t turn on”", body:[
       {lead:"“It won’t turn on” can mean three quite different things. Working out which one you have saves a lot of time."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 2 **work on a phone**; Your turn 3 **needs a computer** (Windows, Mac or Chromebook). Allow extra time if you type on a phone.",
+      "Your turn 3 **needs a computer** (Windows, Mac or Chromebook).",
       {table:[
         ["What you see","What it suggests","First checks"],
         ["Nothing at all: no lights, no fan, no sound, no vibration","No power is reaching the device, or the battery is completely empty","Outlet, cable, charger, power strip switch; charge for a while; hold the power button"],
@@ -294,7 +292,7 @@ ICA.addUnit({
       "Next, try a [[forced-restart|forced restart]]. This turns a stuck device off without the usual shutdown. Holding the power button for about 10 seconds turns off most stuck computers. Phones have their own button combinations, and they differ by model: an iPhone with Face ID uses volume up, volume down, then a long press of the side button. On Android it varies by maker; often you hold the power button, or power and a volume button, for up to a minute. Your maker’s support site has the exact steps for your model.",
       "For a **black screen**, question the obvious: is the brightness all the way down? Is an external monitor switched on, firmly cabled and set to the right input? On Windows, pressing [[kbd:Win]] + [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:B]] restarts the graphics software and can bring a picture back.",
       {warn:"Stop and get help if there is a burning smell, smoke, a swollen battery, liquid damage, or a device too hot to hold. Unplug it only if that is safe. Unit 1’s {{device-first-aid}} entry explains what to do."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "For each case, write which kind of “won’t turn on” it is, and the first thing you would check.",
       {ol:["Priya’s phone shows nothing and doesn’t vibrate. It was at 3% last night and she forgot to charge it.","Dmitri’s desktop shows the maker’s logo, then restarts, again and again.","Ana’s laptop light is on and the keyboard lights up, but the screen is black."]},
       {h:"Answer to Your turn 1"},
@@ -317,7 +315,7 @@ ICA.addUnit({
         ["iPhone and Chromebook","No safe mode you can choose. On a Chromebook, turn off browser extensions one at a time; on an iPhone, update iOS and remove recently added apps"]
       ]},
       {tip:"On Android, safe mode can remove some Home screen widgets. Take a screenshot of your Home screen first, so you can put them back."},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Oluwaseun’s laptop shows error pop-ups a minute after every sign-in. He starts it in safe mode, and the pop-ups don’t appear. Write two sentences: what this result tells him, and what he should test next.",
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -332,7 +330,7 @@ ICA.addUnit({
       "Its most useful tools are **Startup Repair**, **Uninstall Updates** (for problems that began straight after an update), **System Restore**, safe mode, and **Reset this PC** (Lesson 11).",
       "Some of these tools may ask for a [[bitlocker-key|BitLocker recovery key]]. BitLocker (on some PCs called **device encryption**) scrambles everything on the drive, so a thief can’t read it. The recovery key is a long number that unlocks the drive if Windows can’t. If you sign in with a Microsoft account, the key is usually saved in that account online. Find out where yours is **before** you need it: Apply task 2 shows how.",
       {warn:"Stop and ask a repair shop before you try more fixes if: the computer makes clicking or grinding sounds, it keeps asking to repair the disk, it was dropped or got wet, or files you need have no backup. Each extra attempt can make lost data harder to recover."},
-      {h:"Your turn 3 · needs a computer · about 8 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Find the recovery tools on your computer, but **don’t press any restart or reset button**. Windows 10: **Settings → Update & Security → Recovery**. Windows 11: **Settings → System → Recovery**. Mac: choose **Apple menu → About This Mac** and write whether it lists a **Chip** (Apple silicon) or a **Processor** (Intel). Chromebook: open **Settings → About ChromeOS**. Write down every option or fact you see.",
       {h:"Answer to Your turn 3"},
       {table:[
@@ -375,8 +373,8 @@ ICA.addUnit({
     {id:"t1u7-l2-x8", after:3, type:"explain", q:"Explain what safe mode does, and what it tells you if a problem disappears in safe mode compared with if it stays.", size:"2–3 sentences", hint:"Think of a restaurant opening with only the core kitchen staff.", model:"Safe mode starts the system with only its essential parts. It leaves out extras such as startup apps, extra drivers and extensions, like a restaurant opening with only the core kitchen staff. If the problem disappears in safe mode, something extra that loads at startup is the likely cause, so that is where to look next. If the problem stays even in safe mode, the extras are probably innocent, and the cause is more likely the core system or the hardware.", points:["Says safe mode loads only the essential parts", "Says a problem that disappears points to something extra that loads at startup", "Says a problem that stays points to the core system or hardware"]}
    ],
    apply:{intro:"Get to know these tools while everything works, so you aren’t learning them in a panic. You don’t need to restart into safe mode.", tasks:[
-     {t:"Write down your phone’s forced restart (works on a phone, about 10 minutes)", how:["Search your phone maker’s official support site for “force restart” and your model.","Write the exact button steps in your log.","Don’t try it now unless your phone is backed up. Expected for an iPhone with Face ID: volume up, volume down, then hold the side button until the Apple logo appears."]},
-     {t:"Find out whether your drive is encrypted, and where the key is (needs a computer, about 10 minutes)", how:{
+     {t:"Write down your phone’s forced restart", how:["Search your phone maker’s official support site for “force restart” and your model.","Write the exact button steps in your log.","Don’t try it now unless your phone is backed up. Expected for an iPhone with Face ID: volume up, volume down, then hold the side button until the Apple logo appears."]},
+     {t:"Find out whether your drive is encrypted, and where the key is (needs a computer)", how:{
        win:["In Settings, search for “encryption”. Windows 10 shows **Device encryption** under **Update & Security** on PCs that have it; Windows 11 shows it under **Privacy & security**. Some PCs show **BitLocker drive encryption** in Control Panel instead.","If encryption is on, sign in at `account.microsoft.com/devices/recoverykey` on any device and check that a key is listed for this PC.","Write in your log: encryption on or off, and where the key is. If nothing is listed and encryption is on, ask someone who knows more before you change anything."],
        mac:["Open **System Settings → Privacy & Security** and scroll to **FileVault** (Apple’s drive encryption). Note whether it is on. (Older macOS: **System Preferences → Security & Privacy → FileVault**.)","If it is on, note how you would unlock it: your Apple Account or a recovery key you saved."],
        chromeos:["Chromebooks encrypt your data automatically and unlock it with your Google Account. Write in your log that your Google Account password is what you need."],
@@ -399,7 +397,7 @@ ICA.addUnit({
    learn:[
     {h:"Why is it slow? Read the clues", body:[
       {lead:"“Slow” is a symptom with many causes. Buying a new device without checking is like buying new tires when the parking brake is on."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 3 **work on a phone**; Your turn 2 **needs a computer**. Allow extra time if you type on a phone.",
+      "Your turn 2 **needs a computer**.",
       {table:[
         ["Clue","Likely cause","How to check"],
         ["Slow for the first few minutes after you sign in","Too many [[startup-apps|startup apps]] (apps that open by themselves when you sign in)","The startup list (Your turn 2)"],
@@ -411,7 +409,7 @@ ICA.addUnit({
       ]},
       {ex:"Priya’s three-year-old laptop takes ten minutes to become usable after she signs in. The startup list shows 14 apps set to start by themselves, including two game launchers, a printer tool and a chat app she never uses on this laptop. She turns off the ones she doesn’t need at sign-in. This doesn’t uninstall them. After a restart, the laptop is usable in about a minute. Verify: her security app and cloud storage app still start, because she left those on.", label:"Worked example: a slow start"},
       {warn:"Avoid “PC cleaner”, “speed booster” and “driver updater” apps from ads or pop-ups. The built-in tools do the useful parts, and some of these apps are scams or bring unwanted software."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Write the most likely cause and your first check for each case.",
       {ol:["Fatima’s laptop is fine in the morning but slows down during a two-hour video call. The bottom gets very hot. She uses it on her bed.","Kenji’s laptop is slow only on the day after a big system update.","Ana’s phone is slow and the camera says there isn’t enough space for new photos."]},
       {h:"Answer to Your turn 1"},
@@ -425,7 +423,7 @@ ICA.addUnit({
     {h:"Startup apps", body:[
       "Many apps ask to start automatically when you sign in. Each one is small, but fifteen of them loading together make the first minutes slow. Turning one off doesn’t uninstall it: you can still open it when you need it.",
       "Leave security software and anything you don’t recognize alone. Look up unfamiliar names on official sites first.",
-      {h:"Your turn 2 · needs a computer · about 8 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       {list:[
         "**Windows 10 and 11:** press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]] to open Task Manager. If you see a small window, select **More details**. Open the **Startup** tab (Windows 11: **Startup apps**).",
         "**Mac:** open **Apple menu → System Settings → General → Login Items** (newer versions: **Login Items & Extensions**).",
@@ -451,7 +449,7 @@ ICA.addUnit({
       ]},
       {warn:"Never push metal into a charging port. To clean lint, turn the phone off and use a wooden toothpick gently, or ask a repair shop. If the phone’s back is bulging or the battery smells, stop using it."},
       "**When problems start after an update:** first wait a day, because phones and computers often do background work after updates. Then restart, and check for a second update that fixes the first. On Windows, you can remove a recent update: in Settings, search for “update history”, then choose **Uninstall updates**. Note the update’s name in your log in case you need help.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Open **Settings → Battery** on your phone (on some Android phones: **Battery and device care → Battery**). Write the three apps that used the most battery in the last day, with their percentages. Circle any app you hardly opened.",
       "Expected: a list such as “Screen or display 25%, a video app 18%, Messages 9%”. An app with a high percentage that you hardly opened is working in the background. Check its settings, or remove it if you don’t need it. On iPhone, also write the **Maximum Capacity** under **Battery Health**: below about 80% means the battery is worn."
     ]},
@@ -493,13 +491,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Fix the slowness and battery drain you already have, using the built-in tools.", tasks:[
-     {t:"Shorten your startup list (needs a computer, about 10 minutes)", how:{
+     {t:"Shorten your startup list (needs a computer)", how:{
        win:["Windows 10 and 11: open Task Manager ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:Esc]]; select **More details** if the window is small) → **Startup** (Windows 11: **Startup apps**).","Turn off (select it, then **Disable**) any app you don’t need the moment you sign in. Leave security software and names you don’t recognize alone.","Restart and compare: how long until the computer is usable?"],
        mac:["Open **Apple menu → System Settings → General → Login Items** (newer versions: **Login Items & Extensions**).","Select any item you don’t need and click the **−** (Remove) button. This only stops it opening automatically."],
        chromeos:["Open Chrome’s **⋮** menu → **Extensions → Manage Extensions** and turn off extensions you don’t use."],
        phone:["Phones manage startup themselves. Do the battery check in Your turn 3 instead, and remove one app you don’t use."]
      }},
-     {t:"Check your phone’s charging port and cable (works on a phone, about 5 minutes)", how:["Turn the phone off. Look into the charging port with a flashlight. Lint looks like gray fluff pressed flat at the back.","If you see some, remove it gently with a wooden toothpick, or ask a repair shop.","Write in your log which cable and charger came with your phone, and label them."]}
+     {t:"Check your phone’s charging port and cable", how:["Turn the phone off. Look into the charging port with a flashlight. Lint looks like gray fluff pressed flat at the back.","If you see some, remove it gently with a wooden toothpick, or ask a repair shop.","Write in your log which cable and charger came with your phone, and label them."]}
    ], proof:"A shorter startup list or fewer extensions (phone only: the battery check from Your turn 3), and a checked charging port."},
    read:[
      {book:"wss", where:"Background reading: Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Operating Systems”"}
@@ -517,7 +515,6 @@ ICA.addUnit({
    learn:[
     {h:"A chain with five links", body:[
       {lead:"To reach a website, your request travels through a chain. A break anywhere looks the same: “no internet”."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
       "The chain is: your **device**, its **Wi-Fi** link, the [[router]] (the box that makes your home Wi-Fi), the [[modem]] (the box that connects your home to the provider; often in the same box as the router) and your [[isp|internet service provider]], the company you pay for internet. (Codex page from Unit 4: {{home-network}}.) Good questions rule out whole parts of the chain at once.",
       {fig:'<svg viewBox="0 0 340 392"><defs><marker id="m72" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="41" text-anchor="middle">Just one site or app?</text><rect class="d-sage" x="236" y="10" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="32" text-anchor="middle">That site may</text><text class="s" x="284" y="48" text-anchor="middle">be down: wait</text><path class="d-ink" d="M197,36 L233,36" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="28" text-anchor="middle">yes</text><path class="d-ink" d="M103,63 L103,90" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="81">no</text><rect class="d-lup" x="10" y="92" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="114" text-anchor="middle">Other devices on this</text><text x="103" y="132" text-anchor="middle">Wi-Fi working?</text><rect class="d-sage" x="236" y="92" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="114" text-anchor="middle">Fix this</text><text class="s" x="284" y="130" text-anchor="middle">device first</text><path class="d-ink" d="M197,118 L233,118" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="110" text-anchor="middle">yes</text><path class="d-ink" d="M103,145 L103,172" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="163">no</text><rect class="d-lup" x="10" y="174" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="196" text-anchor="middle">Works after restarting</text><text x="103" y="214" text-anchor="middle">router and modem?</text><rect class="d-sage" x="236" y="174" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="196" text-anchor="middle">Fixed: note</text><text class="s" x="284" y="212" text-anchor="middle">what worked</text><path class="d-ink" d="M197,200 L233,200" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="192" text-anchor="middle">yes</text><path class="d-ink" d="M103,227 L103,254" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="245">no</text><rect class="d-lup" x="10" y="256" width="186" height="52" rx="9" stroke-width="2"/><text x="103" y="278" text-anchor="middle">Provider reports</text><text x="103" y="296" text-anchor="middle">an outage?</text><rect class="d-sage" x="236" y="256" width="96" height="52" rx="9" stroke-width="2"/><text class="s" x="284" y="278" text-anchor="middle">Wait for the</text><text class="s" x="284" y="294" text-anchor="middle">provider’s fix</text><path class="d-ink" d="M197,282 L233,282" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="215" y="274" text-anchor="middle">yes</text><path class="d-ink" d="M103,309 L103,336" stroke-width="2" marker-end="url(#m72)"/><text class="s" x="112" y="327">no</text><rect class="d-rose" x="10" y="338" width="322" height="46" rx="9" stroke-width="2"/><text x="171" y="357" text-anchor="middle">Contact the provider</text><text class="s" x="171" y="374" text-anchor="middle">with your notes and test results</text></svg>', alt:"A vertical decision tree. Question 1: Just one site or app? Yes: that site may be down, wait. No: question 2: Other devices on this Wi-Fi working? Yes: fix this device first. No: question 3: Works after restarting router and modem? Yes: fixed, note what worked. No: question 4: Provider reports an outage? Yes: wait for the provider’s fix. No: contact the provider with your notes and test results.", cap:"A no-internet decision tree. Each answer rules out part of the chain."},
       {list:[
@@ -527,7 +524,7 @@ ICA.addUnit({
         "**Provider reports an outage?** Use mobile data to check your provider’s status page or app. If there’s an outage, waiting is the fix. If not, contact the provider with your notes."
       ]},
       {tip:"“Connected, no internet” is a useful clue. Your device reached the router over Wi-Fi, but the router isn’t reaching the internet. Look past the Wi-Fi link: the router, the modem, the provider."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Follow the tree for this case and write each question with its answer, then where the break is. Sione’s laptop can’t open any website. His phone, on the same Wi-Fi, opens them fine.",
       ]},
     {h:"Answer to Your turn 1", body:[
@@ -555,7 +552,7 @@ ICA.addUnit({
         "Test on one device, and write the result in your log."
       ]},
       {ex:"Sione’s whole home lost internet. Two phones and a laptop all show “connected, no internet”, so the devices and the Wi-Fi link are fine. He power-cycles the modem and router in Microsoft’s order. Still nothing. On mobile data he opens his provider’s status page: a fault is listed in his area, with an estimated fix time. He stops changing settings, notes the time, and uses his phone as a [[hotspot]] (a phone sharing its mobile data over Wi-Fi) for an urgent email.", label:"Worked example: following the tree"},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Get ready for an outage before you have one. Turn Wi-Fi off on your phone, so it uses mobile data. Find your internet provider’s official status or outage page, or its app. Bookmark it. Write its address in your log. Turn Wi-Fi back on.",
       "Expected: an address on your provider’s own website, or the provider’s app installed from the app store. If your provider has no status page, write its support phone number from your bill or contract instead. Don’t use a number from a search ad: Lesson 11 explains why."
     ]},
@@ -567,7 +564,7 @@ ICA.addUnit({
         "**Android:** usually under **Settings → System → Reset options**. Newer phones show **Reset Bluetooth & Wi-Fi** and a separate item for mobile networks; older phones show one item for both. Samsung: **General management → Reset**."
       ]},
       "**When mobile data doesn’t work** but Wi-Fi does, check: airplane mode off; **mobile data** switched on; data not used up for the month (your provider’s app shows this); and, when abroad, **roaming** (using another country’s networks). If the phone says “No SIM” or shows no signal anywhere, restart it. Then turn it off, take out the SIM card (the small chip from your provider) and put it back. Phones with an eSIM have no card to remove; contact the provider.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "From memory, write the five steps for restarting a router and modem, in order. Then compare with the answer on the next card. Fix any step you had in the wrong place, and copy the correct order into your log, next to your provider’s status page."
     ]},
     {h:"Answer to Your turn 3", body:[
@@ -625,8 +622,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Prepare for the next outage while your internet works.", tasks:[
-     {t:"Map your home network (works on a phone, about 10 minutes)", how:["Find your router and modem (they may be one box). Take a photo of the cables at the back, so you know what goes where.","Write in your log: the provider’s name, the status page or app from Your turn 2, and the restart order.","Look at the lights on the front while everything works, and take a photo. Next time, you can compare."]},
-     {t:"Check your phone’s mobile data settings (works on a phone, about 5 minutes)", how:["iPhone: **Settings → Cellular** (called **Mobile Service** in some countries). Android: search Settings for “mobile data”.","Write down: mobile data on or off, how much data you used this month, and whether roaming is on.","If you travel, note your provider’s roaming prices from its official site or app."]}
+     {t:"Map your home network", how:["Find your router and modem (they may be one box). Take a photo of the cables at the back, so you know what goes where.","Write in your log: the provider’s name, the status page or app from Your turn 2, and the restart order.","Look at the lights on the front while everything works, and take a photo. Next time, you can compare."]},
+     {t:"Check your phone’s mobile data settings", how:["iPhone: **Settings → Cellular** (called **Mobile Service** in some countries). Android: search Settings for “mobile data”.","Write down: mobile data on or off, how much data you used this month, and whether roaming is on.","If you travel, note your provider’s roaming prices from its official site or app."]}
    ], proof:"Your provider’s status page bookmarked, the restart order and a photo of your router in your log, and your mobile data settings checked."},
    read:[
      {book:"wss", where:"Background reading: Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Networks” (including “Network Hardware”)"}
@@ -643,7 +640,7 @@ ICA.addUnit({
    learn:[
     {h:"Crashes, freezes and force quitting", body:[
       {lead:"Apps go wrong in two main ways. Telling them apart tells you what to try."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 2 **work on a phone**; Your turn 3 **needs a computer** (Windows). Allow extra time if you type on a phone.",
+      "Your turn 3 **needs a computer** (Windows).",
       "A [[crash]] is when an app closes suddenly by itself, often with a message such as “the app quit unexpectedly”. A [[freeze]] (also called a hang) is when the app stays on screen but stops responding: taps or clicks do nothing, or a spinning wheel or “Not responding” appears.",
       "With a freeze, **wait a minute** first. The app may be busy and may recover with your work. If it doesn’t, [[force-quit|force it to quit]]:",
       {table:[
@@ -671,7 +668,7 @@ ICA.addUnit({
       ]},
       {key:"Before step 5 or 6, ask: “Is this app’s data stored only on this device?” Data synced to an account (most email, notes and cloud photo apps) comes back when you sign in again. Data stored only on the device may not."},
       "Always reinstall from an official source: the app store, or the maker’s own website (Codex page from Unit 1: {{installing-apps}}). Microsoft advises trying **Repair** first and using **Reset** only if Repair isn’t offered or doesn’t help.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your phone’s settings for one app you use. **Android:** **Settings → Apps →** the app **→ Storage** (or **Storage & cache**). **iPhone:** **Settings → General → iPhone Storage →** the app. **Don’t tap any button.** Write the names of the two buttons you see, and what each one would delete.",
       ]},
     {h:"Answer to Your turn 1", body:[
@@ -684,7 +681,7 @@ ICA.addUnit({
     {h:"Using the steps on real cases", body:[
       {ex:"Mei’s notes app on Android crashes when she opens it.\n1. Close and reopen: still crashes.\n2. Restart the phone: still crashes.\n3. Update the app and Android: no update for the app; Android is up to date.\n4. Clear cache: still crashes.\nBefore step 5 she checks: her notes sync to her account (she can see them on the app’s website). So clearing storage is safe.\n5. Clear storage, then sign in again: the app opens, and her notes download again.\nVerify: she creates a test note and sees it on the website. Document: one entry in her log.", label:"Worked example: working through the steps"},
       "**When an app won’t install or update from the store:** check free storage first, because the download needs room. Then check the connection, restart the phone, and make sure the system is up to date: some apps need a newer system version. If the store says your device isn’t supported, the app’s maker has stopped supporting it on your device, and no setting will change that.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "For each case, write the number of the next step to try.",
       {ol:["A banking app shows a blank screen. Chen has closed it, restarted the phone and updated everything.","A drawing app on a tablet crashed once yesterday, for the first time.","After clearing its cache, Ana’s music app still crashes. All her songs are downloaded only to this phone, not from an account."]},
       {h:"Answer to Your turn 2"},
@@ -697,7 +694,7 @@ ICA.addUnit({
     ]},
     {h:"Repair and Reset on Windows", body:[
       "On Windows, apps from the Microsoft Store have **Repair** and **Reset** buttons. They are a good example of step 4 and step 5 side by side.",
-      {h:"Your turn 3 · needs a computer · about 6 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Windows 10: open **Settings → Apps → Apps & features**. Windows 11: **Settings → Apps → Installed apps**. Find **Calculator**, select it (Windows 11: the **⋯** button), then **Advanced options**. Scroll to the **Reset** section. **Don’t press any button.** Write what Windows says each button does.",
       "Expected: **Repair** (not every app has it) says the app’s data won’t be affected. **Reset** says the app’s data will be deleted. That matches steps 4 and 5. On a Mac or Chromebook, open the force-quit tool from the table above instead, look at the list of open apps, and close it without quitting anything."
     ]},
@@ -734,8 +731,8 @@ ICA.addUnit({
     {id:"t1u7-l3-x8", after:4, type:"explain", q:"A notes app keeps crashing and Chen is about to reinstall it. Explain why he should first ask “Is this app’s data stored only on this device?”", hint:"Which of the seven steps delete the app’s data? What comes back when you sign in again?", model:"Fixes for a misbehaving app go from gentle to drastic. The later steps (resetting, clearing storage, reinstalling) fix more problems, but they delete the app’s data and settings on the device. If Chen’s notes sync to an account, they come back when he signs in again after reinstalling. If they are stored only on this device, reinstalling could lose them for good. So he should check first, back up anything stored only on the device, and try the gentler steps, such as updating or Repair, before reinstalling.", points:["Says resetting or reinstalling can delete the app’s data on the device", "Says data synced to an account comes back after signing in", "Says data stored only on the device may be lost", "Suggests backing up first or trying gentler fixes before reinstalling"]}
    ],
    apply:{intro:"Practice the gentle steps on a real app, and check where your app data is kept.", tasks:[
-     {t:"Check which apps keep data only on your phone (works on a phone, about 10 minutes)", how:["List five apps you use every week: notes, photos, messages, a game, a fitness app.","For each, write whether its data is saved to an account (you could sign in on another device and see it) or only on this phone.","For any app that keeps data only on this phone, write how you would back it up before step 5 or 6 (an export option in the app, or the phone’s own backup)."], write:"Five apps, where each one’s data is kept, and how to back up the ones kept only on this phone"},
-     {t:"Clear one app’s cache (works on a phone, about 5 minutes)", how:["Android: pick an app that has felt slow. **Settings → Apps →** the app **→ Storage → Clear cache**. Note the cache size before and after.","iPhone: there’s no clear-cache button for most apps. Look at **Settings → General → iPhone Storage** and note which app uses the most **Documents & Data**. Some apps, such as browsers, let you clear their data in their own settings."]}
+     {t:"Check which apps keep data only on your phone", how:["List five apps you use every week: notes, photos, messages, a game, a fitness app.","For each, write whether its data is saved to an account (you could sign in on another device and see it) or only on this phone.","For any app that keeps data only on this phone, write how you would back it up before step 5 or 6 (an export option in the app, or the phone’s own backup)."], write:"Five apps, where each one’s data is kept, and how to back up the ones kept only on this phone"},
+     {t:"Clear one app’s cache", how:["Android: pick an app that has felt slow. **Settings → Apps →** the app **→ Storage → Clear cache**. Note the cache size before and after.","iPhone: there’s no clear-cache button for most apps. Look at **Settings → General → iPhone Storage** and note which app uses the most **Documents & Data**. Some apps, such as browsers, let you clear their data in their own settings."]}
    ], proof:"A list of where five apps keep their data, and one app’s cache cleared or checked."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software”"}
@@ -753,7 +750,6 @@ ICA.addUnit({
    learn:[
     {h:"When a file won’t open", body:[
       {lead:"A file that won’t open is a symptom with a few common causes. Check them in roughly this order."},
-      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
       "Every file name ends in a [[file-extension|file extension]], the letters after the last dot, such as `.pdf` or `.jpg`. It tells the system the file’s [[file-format|format]]: how the data inside is arranged.",
       {table:[
         ["Cause","Clue","Fix"],
@@ -764,7 +760,7 @@ ICA.addUnit({
         ["No access","“You need permission”, “access denied” or a password prompt","Ask the owner for access, through a channel you trust"]
       ]},
       {warn:"Never “force” open a file you weren’t expecting. A name like `invoice.pdf.exe` is a program pretending to be a PDF: the real extension is the last one. An unexpected `.html` or `.htm` attachment, such as a “delivery label”, is also a common trick: it opens as a web page, often a fake sign-in page. Unit 3’s {{malware}} entry explains why."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your phone’s files app (**Files** on iPhone; **Files** or **My Files** on Android). Open **Downloads** and pick three files. Write each full name, including its extension, and which app would open it. If the app hides extensions, open the file’s details to see them. iPhone: touch and hold the file, then tap **Get Info**. Android: tap **⋮** next to the file, then **File info** or **Details**.",
       "Expected: names such as `ticket.pdf` (a PDF reader or browser), `IMG_2041.jpg` (a photo app) or `notes.docx` (a word processor). If you see an extension you don’t know, that is a file your phone may not have an app for."
     ]},
@@ -799,7 +795,7 @@ ICA.addUnit({
       "Deleting apps from your phone won’t fix a full cloud account, and buying cloud storage won’t fix a full phone. Read the message: it says which one it means. A Google account’s storage is shared between Gmail, Google Drive and Google Photos, so a full Drive can stop email arriving.",
       "Common hidden space users: videos, photos and videos saved by messaging apps, offline downloads in streaming apps, installers in the Downloads folder, and a Recycle Bin or Trash that hasn’t been emptied. (Codex page: {{recycle-bin}}.)",
       {warn:"Before you delete photos or videos to make room, check that they’re backed up somewhere else, and that the backup opens (Codex page: {{restore-test}})."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Open your phone’s storage page (iPhone: **Settings → General → iPhone Storage**; Android: search Settings for “storage”). Write the space used and the total. Work out the percentage used: used ÷ total × 100. Then do the same for your main cloud account (in its app or on its website).",
       ]},
     {h:"Answer to Your turn 2", body:[
@@ -811,7 +807,7 @@ ICA.addUnit({
       "Your numbers will differ. Whichever percentage is higher is the one to tidy first. In this example the cloud account is closer to full, so deleting things from the phone wouldn’t help it."
     ]},
     {h:"Read the message, find the cause", body:[
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "For each message, write the cause (from this lesson’s tables) and the fix.",
       {ol:["`budget.numbers` won’t open on a Windows laptop.","“You need permission to access this item.”","“Your Google storage is full. You may not be able to send or receive email.”","A file in Downloads is called `report.pdf.part`."]},
       ]},
@@ -865,13 +861,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up your files so the common problems are easy to spot.", tasks:[
-     {t:"Show file extensions (needs a computer, about 5 minutes)", how:{
+     {t:"Show file extensions (needs a computer)", how:{
        win:["Windows 10: open File Explorer, choose the **View** tab and tick **File name extensions**. Windows 11: **View → Show → File name extensions**.","Open Downloads and check one file name: you should now see `.pdf`, `.jpg` and so on."],
        mac:["In Finder, choose **Finder → Settings** (older: **Preferences**) **→ Advanced** and tick **Show all filename extensions**."],
        chromeos:["The Files app shows extensions already. Open Downloads and check one file name."],
        phone:["Phones show extensions in the file’s info. You did this in Your turn 1."]
      }},
-     {t:"Tidy the fuller storage (works on a phone, about 15 minutes)", how:["Take the storage you found closer to full in Your turn 2.","Find its three biggest space users (the storage page lists them).","Delete or move one thing you don’t need, after checking it is backed up. Note the new percentage in your log."]}
+     {t:"Tidy the fuller storage", how:["Take the storage you found closer to full in Your turn 2.","Find its three biggest space users (the storage page lists them).","Delete or move one thing you don’t need, after checking it is backed up. Note the new percentage in your log."]}
    ], proof:"File extensions visible on your computer, and your fuller storage a little emptier, with the before and after percentages in your log."},
    read:[
      {book:"wss", where:"Background reading: Chapter 2, Section 2.1 “Software Basics”"}
@@ -888,7 +884,6 @@ ICA.addUnit({
    learn:[
     {h:"Think in a chain", body:[
       {lead:"Every accessory works through a chain of links. A break in any one gives the same symptom: “it doesn’t work”."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
       "A [[peripheral]] is any device you connect to a computer or phone: headphones, a mouse, a printer, a monitor. Take a microphone in a video call. Your voice passes through the microphone itself, then a cable or wireless link, then the system’s choice of input device, then the system’s privacy permission for the app. Next come the app’s or website’s own permission and microphone choice. Finally, it reaches the call’s mute button. Each link is a different setting in a different place.",
       {fig:'<svg viewBox="0 0 340 436"><defs><marker id="m74" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="26" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="45" text-anchor="middle">1 · Microphone itself</text><text class="s" x="136" y="62" text-anchor="middle">mute switch, plugged in, charged</text><path class="d-ink" d="M136,73 L136,86" stroke-width="2" marker-end="url(#m74)"/><rect class="d-lup" x="10" y="88" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="107" text-anchor="middle">2 · Connection</text><text class="s" x="136" y="124" text-anchor="middle">cable, adapter or Bluetooth link</text><path class="d-ink" d="M136,135 L136,148" stroke-width="2" marker-end="url(#m74)"/><rect class="d-rose" x="10" y="150" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="169" text-anchor="middle">3 · System input setting</text><text class="s" x="136" y="186" text-anchor="middle">right mic chosen, level up</text><path class="d-ink" d="M136,197 L136,210" stroke-width="2" marker-end="url(#m74)"/><rect class="d-rose" x="10" y="212" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="231" text-anchor="middle">4 · System privacy setting</text><text class="s" x="136" y="248" text-anchor="middle">the app may use the mic</text><path class="d-ink" d="M136,259 L136,272" stroke-width="2" marker-end="url(#m74)"/><rect class="d-gold" x="10" y="274" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="293" text-anchor="middle">5 · Browser or app permission</text><text class="s" x="136" y="310" text-anchor="middle">site allowed, right mic picked</text><path class="d-ink" d="M136,321 L136,334" stroke-width="2" marker-end="url(#m74)"/><rect class="d-gold" x="10" y="336" width="252" height="46" rx="9" stroke-width="2"/><text x="136" y="355" text-anchor="middle">6 · Mute button in the call</text><text class="s" x="136" y="372" text-anchor="middle">you are unmuted</text><text class="s" x="300" y="16" text-anchor="middle">your voice</text><path class="d-ink" d="M300,24 L300,388" stroke-width="2" marker-end="url(#m74)"/><rect class="d-sage" x="10" y="394" width="322" height="30" rx="9" stroke-width="2"/><text x="171" y="414" text-anchor="middle">Heard by everyone in the call</text></svg>', alt:"A vertical chain of six boxes that your voice passes through, from top to bottom. First, the microphone itself (mute switch, plugged in, charged). Second, the connection (cable, adapter or Bluetooth link). Third, the system input setting (right mic chosen, level up). Fourth, the system privacy setting (the app may use the mic). Fifth, the browser or app permission (site allowed, right mic picked). Sixth, the mute button in the call. At the bottom: heard by everyone in the call.", cap:"The path from your voice to a video call. Check each link in turn; a break anywhere means silence."},
       "This is the method from Lessons 1 and 2. Find the scope (every app or one? every device or this one?). Then use swap tests to find the broken link:",
@@ -912,7 +907,7 @@ ICA.addUnit({
       ]},
       "To remove a device: on Windows 10, **Settings → Devices → Bluetooth & other devices**, select the device, **Remove device** (Windows 11: **Settings → Bluetooth & devices → Devices**, then **⋯ → Remove device**). On a Mac or iPhone, open Bluetooth settings, tap the info button next to the device, then **Forget This Device**. On Android, open Bluetooth settings (often under **Connected devices**), tap the settings icon next to the device, then **Forget** or **Unpair**.",
       {tip:"AirPods are different from most accessories. Apple notes that when you forget AirPods on an iPhone or iPad, they are removed from all your devices signed in to the same Apple Account. Most other Bluetooth accessories are paired with each device separately."},
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open your phone’s Bluetooth settings. Count the devices in the paired list and write the number. Then remove one you no longer own or use, following the steps above. If every device is still in use, write which one you would remove first and why.",
       "Expected: most phones list between 2 and 15 devices: old cars, rental speakers, headphones you gave away. A shorter list means fewer accessories trying to connect to the wrong device."
     ]},
@@ -935,14 +930,14 @@ ICA.addUnit({
       ]},
       "The camera has a matching setting in the same places, called **Camera**.",
       {ex:"Amara joins a call in her browser. Others see her but can’t hear her.\nCall mute? Off. Headset mute switch? Off.\nWrong device? In the call’s audio settings the microphone is “Headset”, which is right.\nSystem test: in the sound input settings, the level bar moves when she speaks, so the system hears her.\nBrowser permission: the address bar shows a crossed-out microphone. She taps it and chooses **Allow** for this site, then reloads.\nVerify: the call’s mic test shows her voice. Document: “Site had mic blocked; allowed it.”", label:"Worked example: working down the chain"},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Pick one call or video app on your phone. Check its microphone and camera permission (iPhone: **Settings → Privacy & Security → Microphone**, then **Camera**; Android: **Settings → Apps →** the app **→ Permissions**). Write: allowed or not allowed, for each. Don’t change anything you don’t want to change.",
       "Expected: for an app you use for calls, both should be allowed (on Android, often “Allow only while using the app”). If one is blocked, that app hears or sees nothing, whatever else you fix."
     ]},
     {h:"No sound coming out", body:[
       "Sound going **out** has its own chain, in the other direction: the app’s volume, the system volume and mute, the chosen **output device** (speakers, headphones, a Bluetooth speaker, a TV), the connection, and the speaker or headphones themselves.",
       "The most common surprise is the output device. Sound goes to a Bluetooth speaker in another room, or to headphones you aren’t wearing, because the device connected to them by itself. On a phone, the output appears in Control Center (iPhone) or the media controls in Quick Settings (Android). On Windows 10 and 11, select the speaker icon near the clock to choose the output.",
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Abebe’s phone plays no sound from a video. The volume is up. His Bluetooth speaker in the kitchen is switched on. Write the link you would check first, and how.",
       {h:"Answer to Your turn 3"},
       {table:[
@@ -989,13 +984,13 @@ ICA.addUnit({
     {id:"t1u7-l4-x8", after:3, type:"explain", q:"Abebe’s headset microphone works in a voice-recorder app but nobody can hear him in a browser video call. Explain how thinking in a chain helps him find the problem.", hint:"List the links your voice passes through. Which links has the recorder app already proved are working?", model:"His voice passes through a chain: the microphone, the cable or Bluetooth link, the system’s choice of input device, the system’s privacy permission, the browser’s or website’s permission and microphone choice, and the call’s mute button. A break anywhere gives the same symptom: silence. The mic works in another app, so the microphone, the connection and the system’s input choice are probably fine. The break is in the links that belong to the browser and the call. He should check whether the system lets the browser use the microphone, whether the site is allowed, whether the call has the headset chosen, and whether he is muted.", points:["Describes the chain of links from microphone to call", "Says a break in any link gives the same symptom", "Uses the working recorder app to rule out the earlier links", "Points to the browser or call’s own permission, device choice or mute"]}
    ],
    apply:{intro:"Check your call setup and your accessories while nothing is urgent.", tasks:[
-     {t:"Test your microphone before a call (works on a phone; the computer steps need a computer; about 10 minutes)", how:{
+     {t:"Test your microphone before a call", how:{
        win:["Windows 10: **Settings → Privacy → Microphone** (Windows 11: **Settings → Privacy & security → Microphone**). Check that access is on, and which apps are allowed. Then do the same for **Camera**.","Open **Settings → System → Sound**. Under **Input**, choose your microphone and speak: the level bar should move."],
        mac:["Open **System Settings → Privacy & Security → Microphone**, then **Camera**, and check which apps are allowed.","Open **System Settings → Sound → Input**, pick your microphone and watch the input level as you speak."],
        chromeos:["In Chrome, visit a site you use for calls, select the icon at the left of the address bar, and check **Microphone** and **Camera**."],
        phone:["Open your call app and find its test or preview option (most have one in settings). Use it and check that your voice is heard and your picture appears.","Expected: a moving level bar or a recording you can play back."]
      }},
-     {t:"Tidy your Bluetooth list on a second device (works on a phone or computer, about 5 minutes)", how:["Do Your turn 1 again on another device you own: a tablet, laptop or computer.","Remove devices you no longer use. Write in your log which accessories are paired with which devices."]}
+     {t:"Tidy your Bluetooth list on a second device (works on a phone or computer)", how:["Do Your turn 1 again on another device you own: a tablet, laptop or computer.","Remove devices you no longer use. Write in your log which accessories are paired with which devices."]}
    ], proof:"A microphone test that worked, and shorter Bluetooth lists with a note of what is paired where."},
    read:[
      {book:"wss", where:"Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Personal Computers and Devices” (peripherals)"}
@@ -1013,7 +1008,7 @@ ICA.addUnit({
    learn:[
     {h:"External displays", body:[
       {lead:"When a monitor or TV shows nothing, or the wrong thing, check the chain from the screen back to the computer."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Your turns 1 and 3 **work on a phone**; Your turn 2 **needs a computer**. Allow extra time if you type on a phone.",
+      "Your turn 2 **needs a computer**.",
       {list:[
         "**The display:** switched on, brightness up, and set to the **right input** (the socket the cable is in, such as HDMI 1, HDMI 2 or USB-C). Use the monitor’s own buttons. This is one of the most common causes.",
         "**The cable and adapter:** firmly connected at both ends. Try another cable. With USB-C, the port, the cable and any adapter must **all** be able to carry video. Look next to the port for a small screen symbol (video) or the **Thunderbolt** symbol: a lightning bolt with an arrowhead at the bottom. Thunderbolt is a fast kind of USB-C port that always carries video. A plain lightning bolt or a battery symbol usually means the port charges, which says nothing about video. If there is no symbol, check the computer’s manual. (Apple’s **Lightning** cable for older iPhones is something else, and is not used for monitors.)",
@@ -1039,7 +1034,7 @@ ICA.addUnit({
       ]},
       {key:"When a USB-C accessory misbehaves, swap the cable first. Use the cable that came with the device, or one whose label lists the power and speed you need."},
       "A charger’s label gives its output as volts (V) and amps (A). Watts = volts × amps. For example, “5V⎓3A” means 5 volts at 3 amps, which gives 5 × 3 = 15 W. (The ⎓ symbol, a line over a dashed line, just means direct current, the kind of power chargers give. It is not a minus sign.) Many chargers list several outputs; the biggest watt figure is what it can give a device that asks for it.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Find the small print on two chargers you own (a phone charger and any other). For each, write the output lines and work out the watts. Some chargers print the watts directly, such as “20W”.",
       {h:"Answer to Your turn 1"},
       {table:[
@@ -1059,7 +1054,7 @@ ICA.addUnit({
         "**Mac, Chromebook, iPhone and Android:** drivers come with system updates.",
         "**Never** install drivers from pop-ups, ads or “driver updater” tools."
       ]},
-      {h:"Your turn 2 · needs a computer · about 6 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "Look at the sides and back of your laptop or computer. Write every port you see and any symbol next to it. Then decide which ones could carry video to a monitor. Check against the manual or the maker’s specification page for your model (Lesson 1’s Apply task gave you the model).",
       "Expected: for example “2 × USB-A (rectangular), 1 × USB-C with a Thunderbolt symbol, 1 × HDMI, headphone socket”. HDMI always carries video. A USB-C port carries video only if the maker says so; a Thunderbolt symbol (a bolt with an arrowhead) or a screen symbol means it does. A plain bolt or battery symbol on its own only tells you it charges. USB-A ports don’t carry video."
     ]},
@@ -1073,7 +1068,7 @@ ICA.addUnit({
         "**The driver:** get it through Windows Update or the printer maker’s official site."
       ]},
       "Phones and Chromebooks usually print over Wi-Fi without a separate driver. If the printer doesn’t appear, the same-network check is the first one.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Fatima got a new router yesterday. Today her wireless printer shows “offline” on every laptop at home. Write the link in the print chain that is most likely broken, and the fix.",
       ]},
     {h:"Answer to Your turn 3", body:[
@@ -1118,8 +1113,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Sort out the cables and printers you have now.", tasks:[
-     {t:"Sort your cables (works anywhere, about 15 minutes)", how:["Gather your USB-C cables and chargers. Look for printed ratings (such as 60W, 100W or 240W, or a speed such as 10Gbps) on the cable, plug or packaging.","Write each charger’s watts, using Your turn 1.","Label the cable that came with each device, and put aside any that only charge slowly or don’t copy files."]},
-     {t:"Print a test page and find the queue (needs a computer and a printer; about 10 minutes)", how:{
+     {t:"Sort your cables", how:["Gather your USB-C cables and chargers. Look for printed ratings (such as 60W, 100W or 240W, or a speed such as 10Gbps) on the cable, plug or packaging.","Write each charger’s watts, using Your turn 1.","Label the cable that came with each device, and put aside any that only charge slowly or don’t copy files."]},
+     {t:"Print a test page and find the queue (needs a computer and a printer)", how:{
        win:["Windows 10: **Settings → Devices → Printers & scanners →** your printer **→ Manage → Print a test page**, then **Open queue**. Windows 11: **Settings → Bluetooth & devices → Printers & scanners →** your printer **→ Print test page**, then **Open print queue**.","Note in your log where the queue is, for next time."],
        mac:["Open **System Settings → Printers & Scanners**, select the printer, and open the print queue. Note where it is."],
        chromeos:["Print any page from Chrome, then open the **Print jobs** app from the launcher to see the queue."],
@@ -1142,7 +1137,6 @@ ICA.addUnit({
    learn:[
     {h:"Search like a technician", body:[
       {lead:"Almost every problem you meet has happened to someone before. The skill is finding their answer quickly and judging whether it fits your situation."},
-      "**Time for this lesson:** about 95 minutes in all: about 15 minutes of reading and about 80 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone: Your turn 2 is a lot of typing.",
       "Start from the error message, copied exactly. The exact wording is what other people searched for and what official help pages contain. Then build your search in layers:",
       {table:[
         ["Layer","Example"],
@@ -1155,7 +1149,7 @@ ICA.addUnit({
       {ex:"Too vague: printer not working\nBetter: printer offline Windows 11\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer\n\nThe best search uses the exact status text, the system, and the detail that matters (a Wi-Fi printer, not a USB one).", label:"Worked example: building a search", mono:true},
       "Prefer the **official help pages** of whoever makes the device, system or app. Many keep a [[knowledge-base|knowledge base]], a searchable collection of articles about known problems. These are written for current versions and won’t suggest something unsafe.",
       {tip:"AI chatbots can be useful for explaining an error in plain words or suggesting guesses to test. Check what they suggest against official help before you act on it (Unit 6 covers why)."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Kenji’s iPhone 15 shows: Cannot take photo. There is not enough available storage. Write the best search for this, using the layers above. Then read on.",
       {h:"Answer to Your turn 1"},
       {table:[
@@ -1196,7 +1190,7 @@ ICA.addUnit({
       ]},
       {ex:"Subject: Laptop won’t print after router change (Windows 11)\n\nDevice: [laptop model], Windows 11 Home 24H2\nPrinter: [printer model], connected by Wi-Fi\nProblem: Since Monday, printing shows “Printer offline”. The other two laptops at home print fine.\nWhat changed: we got a new router on Monday.\nTried: restarted laptop and printer (no change); cleared the print queue (no change); the printer’s own network report shows the old network name.\nQuestion: how do I move the printer onto the new Wi-Fi network?", label:"Worked example: a clear help request", mono:true},
       {warn:"Never include passwords, full card numbers or one-time codes in a help request. Real support staff don’t need them in writing, and anyone who asks for a code you’ve been sent should be treated as a scammer (Codex page from Unit 3: {{social-engineering}})."},
-      {h:"Your turn 2 · works on a phone · about 15 minutes"},
+      {h:"Your turn 2"},
       "Take the log entry you wrote in Lessons 1 and 2. Turn it into a help request with the seven parts above. Remove personal details you wouldn’t show a stranger. Then read it as the helper: could you start testing right away? Check it against this list:",
       {list:[
         "The summary names the device **and** the problem.",
@@ -1218,7 +1212,7 @@ ICA.addUnit({
         ["“May I connect to your device?”","[[remote-access|Remote access]] lets them see and control your screen over the internet"]
       ]},
       "**Remote access can be safe**, for example when your workplace IT team or a company you contacted through its official website helps you. It’s reasonable when **you** started the contact through a channel you found yourself, you can watch everything they do, and you can end the session. It is not reasonable when a stranger contacted **you** first. If a caller says they are from your workplace IT, hang up and call the IT desk on the number you already have.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Find your device’s serial number, and its maker’s official support page. iPhone: **Settings → General → About**. Android: **Settings → About phone** (sometimes under **Status**). Windows: often on a label underneath, or in the maker’s support app. Then type the maker’s support address yourself (don’t use an ad), and bookmark it. Write both in your log.",
       "Expected: a serial number of letters and digits, usually 10 to 15 characters long, and a support page on the maker’s own website, such as support.apple.com or the support section of your Android maker’s site."
     ]},
@@ -1262,8 +1256,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Prepare your help kit now, so it’s ready when something breaks.", tasks:[
-     {t:"Send or save your help request (works on a phone, about 5 minutes)", how:["Take the help request from Your turn 2.","If the problem is still real, send it to the right place: the maker’s official support, your workplace or school IT desk, or a friend who helps you.","If not, save it in your log as a template for next time."], write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need"},
-     {t:"Check your warranty (works on a phone, about 10 minutes)", how:["On the maker’s support page you bookmarked, find the warranty or coverage check. Many need the serial number.","Write the warranty end date in your log, or “ended” with the date.","Find your country’s official consumer rights organization and bookmark it: Lesson 11 explains why."]}
+     {t:"Send or save your help request", how:["Take the help request from Your turn 2.","If the problem is still real, send it to the right place: the maker’s official support, your workplace or school IT desk, or a friend who helps you.","If not, save it in your log as a template for next time."], write:"Summary · Device and versions · What I did, expected, got · Exact message · When it started and what changed · What I tried · What I need"},
+     {t:"Check your warranty", how:["On the maker’s support page you bookmarked, find the warranty or coverage check. Many need the serial number.","Write the warranty end date in your log, or “ended” with the date.","Find your country’s official consumer rights organization and bookmark it: Lesson 11 explains why."]}
    ], proof:"A complete help request, your serial number and maker’s support page in your log, and your warranty date checked."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.1 “Software Basics”: “Installing and Maintaining Software” (Help menus and contacting the software company for support)"}
@@ -1281,7 +1275,6 @@ ICA.addUnit({
    learn:[
     {h:"Tech-support scams", body:[
       {lead:"Real support doesn’t find you. You find it."},
-      "**Time for this lesson:** about 85 minutes in all: about 15 minutes of reading and about 70 minutes of practice. Everything **works on a phone**. Allow extra time if you type on a phone.",
       "A [[tech-support-scam|tech-support scam]] is a fraud where criminals pretend to be technical support. They contact you, or trick you into contacting them, and claim your device has a problem. Then they ask for remote access, payment for a fake fix, or both. Common openings: a full-screen browser warning with alarms and a phone number; a call “from Microsoft” or your internet provider; fake support numbers in search ads; and “refund” calls claiming you were overcharged.",
       "Official warnings are clear:",
       {list:[
@@ -1293,7 +1286,7 @@ ICA.addUnit({
       "Fake warnings also copy real things to look convincing: a real product name in the title (“Windows Security Alert”), a real logo, an error code like the ones in Lesson 10. Anyone can type those, so on their own they prove nothing either way. Judge a warning by the signs above: a phone number to call, a locked screen, threats, a deadline, a request for payment.",
       {fig:'<svg viewBox="0 0 340 428"><defs><marker id="m75" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="6" y="6" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="28" text-anchor="middle">Safe: you start the contact</text><rect class="d-sage" x="18" y="40" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="59" text-anchor="middle">You notice a problem</text><text class="s" x="170" y="76" text-anchor="middle">you decide to get help</text><path class="d-ink" d="M170,85 L170,94" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="96" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="115" text-anchor="middle">You find official support yourself</text><text class="s" x="170" y="132" text-anchor="middle">maker’s site or app, or a shop you chose</text><path class="d-ink" d="M170,141 L170,150" stroke-width="2" marker-end="url(#m75)"/><rect class="d-sage" x="18" y="152" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="171" text-anchor="middle">Help through that channel</text><text class="s" x="170" y="188" text-anchor="middle">you can watch and end any remote session</text><rect class="d-panel" x="6" y="220" width="328" height="200" rx="12" stroke-width="2"/><text x="170" y="242" text-anchor="middle">Scam: they start the contact</text><rect class="d-rose" x="18" y="254" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="273" text-anchor="middle">A pop-up, call or message finds you</text><text class="s" x="170" y="290" text-anchor="middle">“Your device is infected!”</text><path class="d-ink" d="M170,299 L170,308" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="310" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="329" text-anchor="middle">Pressure to act right now</text><text class="s" x="170" y="346" text-anchor="middle">“Call this number. Don’t restart.”</text><path class="d-ink" d="M170,355 L170,364" stroke-width="2" marker-end="url(#m75)"/><rect class="d-rose" x="18" y="366" width="304" height="44" rx="9" stroke-width="2"/><text x="170" y="385" text-anchor="middle">Remote access, then payment</text><text class="s" x="170" y="402" text-anchor="middle">gift cards, crypto, transfers: stop</text></svg>', alt:"Two panels. Safe: you start the contact. You notice a problem. You find official support yourself (maker’s site or app, or a shop you chose). You get help through that channel, where you can watch and end any remote session. Scam: they start the contact. A pop-up, call or message finds you and says your device is infected. They pressure you to act right now (call this number, don’t restart). Then they ask for remote access, and payment by gift cards, crypto or transfers. Stop.", cap:"The main difference is who started the contact."},
       "**If a scary pop-up appears**, don’t call the number. Close the browser tab or the browser. If it won’t close, force the browser to quit (Lesson 6), and when you reopen it, don’t restore the previous pages. If you’re worried, run your built-in security scan yourself.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Read this email. Write every warning sign you can find, and one sentence on what Oluwaseun should do.",
       {ex:"From: Account Security <alerts@secure-device-help.net>\nSubject: Your device license expires today: renew for $249\n\nHello, we hope you are well. To stop the payment, call our support team on 1-877-555-0172 today. Your order number is DS-48817.", label:"The email", mono:true},
       {h:"Answer to Your turn 1"},
@@ -1315,7 +1308,7 @@ ICA.addUnit({
         ["Paid, or gave card or bank details","Contact your bank or card company immediately, using the number on your card or in its app"],
         ["Any of these","Report it. In the US, use ReportFraud.ftc.gov. Elsewhere, use your country’s official fraud reporting service (Codex page from Unit 3: {{incident-response}})"]
       ]},
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Twenty minutes ago, Ana let a caller “from her internet provider” connect to her laptop. Now she is suspicious. Write her first three actions, in order, from memory. Then compare with the answer below.",
       {h:"Answer to Your turn 2"},
       {table:[
@@ -1349,7 +1342,7 @@ ICA.addUnit({
         ["Chromebook","**Powerwash**: sign out, press and hold [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Shift]] + [[kbd:R]], then **Restart** and **Powerwash**"]
       ]},
       {warn:"Before a reset: back up and test the backup. Know the passwords for the accounts on the device. Google says an Android phone asks for its Google Account after a reset, and suggests waiting 24 hours after changing that password. Have your BitLocker recovery key for an encrypted Windows PC (Lesson 3), and charge the device. Work or school devices: ask IT first."},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Do a readiness check for your phone, without resetting it. Write the answers in your log:",
       {list:[
         "When was the last backup? (iPhone: **Settings →** your name **→ iCloud → iCloud Backup**. Android: search Settings for “backup”.)",
@@ -1391,8 +1384,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make sure a scam or a broken device would cost you as little as possible.", tasks:[
-     {t:"Write your scam plan (works on a phone, about 10 minutes)", how:["In your log, write your bank’s phone number from your card or its app.","Write your country’s official fraud reporting address.","Write one sentence you will say to any caller who offers tech support: for example, “I don’t accept support calls; I’ll contact the company myself.”"]},
-     {t:"Make a factory-reset readiness check for your computer (needs a computer; don’t reset; about 10 minutes)", how:{
+     {t:"Write your scam plan", how:["In your log, write your bank’s phone number from your card or its app.","Write your country’s official fraud reporting address.","Write one sentence you will say to any caller who offers tech support: for example, “I don’t accept support calls; I’ll contact the company myself.”"]},
+     {t:"Make a factory-reset readiness check for your computer (needs a computer; don’t reset)", how:{
        win:["Windows 10: find **Settings → Update & Security → Recovery → Reset this PC** but don’t press it. Windows 11: **Settings → System → Recovery → Reset PC**.","Check your backup is recent and opens, and that you know where your BitLocker recovery key is (Lesson 3)."],
        mac:["Find **System Settings → General → Transfer or Reset** but don’t erase.","Check Time Machine or your cloud backup is recent, and that you know your Apple Account password."],
        chromeos:["Check your important files are in Google Drive, not only in Downloads.","Write the Powerwash steps from this lesson in your log."],

@@ -28,7 +28,6 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of reader", body:[
       {lead:"A spreadsheet has two kinds of reader. People use context, color and position. Programs read only the values in the cells."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** in the Google Sheets app (typing is slower there, so the tables are small).",
       "Digital Foundations Unit 9, in its lesson “Tidy data”, gave three rules for a [[tidy-data|tidy table]]: each row is one record, each column is one variable, and each cell holds one value. If you haven’t done that lesson, do it first. This unit builds on it and goes deeper. It also uses that unit’s phone skills, such as adding a sheet and filling a formula down. Each one is explained again, in short, the first time this unit needs it.",
       "Many people analyze data in a program after the spreadsheet. Two common ones are **R** and **Python**: free programming languages that read a table and calculate with it. This track teaches R in Unit 8. You don’t need either for this unit. They matter here because they read only what is in the cells, so a sheet that is clear to you may still confuse them.",
       "This unit follows a free workshop lesson by Data Carpentry, a nonprofit project that teaches data skills to researchers. Its spreadsheet lesson lists five principles. Each one has a lesson in this unit:",
@@ -50,7 +49,7 @@ ICA.addUnit({
         "**Would you ever sort, filter, count or add up by it?** If yes, it needs its own column. “Village” passes. So does “number of goats”.",
         "**Does the cell hold more than one fact?** `13-A01` (plate 13, well A01) holds two. So does `45 g` (a number and a unit). Use a `plate` column and a `well` column. Put just the number in the cell, and the unit in the column name (`weight_g`)."
       ]},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "In a new spreadsheet, type this table in A1:D4. Type the numbers as plain numbers.",
       {ex:"hh_id  oxen  cows  goats\nH07    1     2     0\nH08    0     3     4\nH09    2     0     1", label:"Type this", mono:true},
       "Then type two formulas in empty cells. `=SUM(C2:C4)` adds the cows column. Expected: **5**. `=SUM(B2:D2)` adds household H07’s animals. Expected: **3**, the same total that the messy cell held, but now every part can be counted."
@@ -79,12 +78,12 @@ ICA.addUnit({
         ["A title, a total or a note inside the data","It is read as a record","Put it on another sheet"]
       ]},
       "The table follows Data Carpentry’s list of common spreadsheet errors. Freezing the header row is in Digital Foundations Unit 9, lesson “Sort, filter, freeze and validate”.",
-      {h:"Your turn 2 · works on a phone · about 12 minutes"},
+      {h:"Your turn 2"},
       "Mei kept one tab per day. The Mon tab holds Ana 3 hours and Ben 2 hours. The Tue tab holds Ana 4 hours and Chen 1 hour. Combine them into **one** table on a new sheet, with the headers `day`, `name`, `hours` in A1:C1 and four rows below.",
       {tip:"**New sheet on a phone.** In the Google Sheets app, tap **+** at the bottom left; a new tab appears at the bottom. To give it a name, tap the tab, tap it again and choose **Rename**. In the Excel app, tap the sheets button at the bottom, then **+**; touch and hold a tab to rename it."},
       "Then type `=SUMIF(B2:B5, \"Ana\", C2:C5)`. SUMIF adds the hours in the rows where the name is Ana (Digital Foundations Unit 9, lesson “Counting and adding with conditions”). Expected: **7**. Then type `=SUMIF(A2:A5, \"Tue\", C2:C5)`. Expected: **5**. With one tab per day, each of these questions needed a formula on every tab.",
       "If a formula with quotes gives an error, check that the quotes are straight (`\"`), not curly (“ ”). On an iPhone you can stop the curly ones in **Settings → General → Keyboard → Smart Punctuation**.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In the same sheet, add a row 6 that says `Total` in A6 and `10` in C6, as many people do. Now type `=SUM(C2:C6)` in an empty cell. Expected: **20**, not 10. The total row was counted as if it were a record. Delete row 6, and the sum goes back to **10**. (To delete a row on a phone, tap its number at the left edge, tap it again and choose **Delete row**.)"
     ]},
     {h:"Common misconceptions", body:[
@@ -115,11 +114,11 @@ ICA.addUnit({
       "Row 1: ", {t:"Survey 2026 (title in A1)", flag:true, why:"A title above the headers means the first row isn’t variable names. Put titles and notes on a separate sheet."}, "\nRow 2: ", {t:"hh_id | village | members", flag:false, why:"One header row with short, unique names: what programs expect."}, "\nRow 3: ", {t:"H01 | Kibo | 7", flag:false, why:"A clean record."}, "\nRow 4: ", {t:"H02 | Mto | 4      Plot table: P1 maize 0.5", flag:true, why:"A second table placed beside the first. A program reads row 4 as one observation mixing household H02 with plot P1."}, "\nRow 5: ", {t:"H03 | Kibo | 5", flag:false, why:"A clean record."}, "\nRow 6: ", {t:"hh_id | village | members", flag:true, why:"A repeated header row becomes a fake record. Freeze the real header instead."}, "\nRow 7: ", {t:"Total members: 16", flag:true, why:"A total isn’t an observation. Calculate it somewhere else, from the data."}
     ]}
    ],
-   apply:{intro:"Turn a sheet made for reading into one tidy table. Both tasks **work on a phone**.", tasks:[
-     {t:"Combine two weekly tabs into one table (works on a phone, about 20 minutes)", app:{
+   apply:{intro:"Turn a sheet made for reading into one tidy table.", tasks:[
+     {t:"Combine two weekly tabs into one table", app:{
        all:["A volunteer log has one tab per week, each with a Total row. Week 1: Ana 3 hours, Ben 2 hours, Total 5. Week 2: Ana 4, Ben 1, Chen 2, Total 7.","On a new sheet, type one table with the headers `week`, `name`, `hours` and one row per person per week. Leave out the totals. (Five rows.)","Check with three formulas. `=SUM(C2:C6)` should give **12**. `=COUNTA(B2:B6)` should give **5**. `=SUMIF(B2:B6, \"Ana\", C2:C6)` should give **7**.","Write “one row = one person in one week” in a cell on a separate notes sheet."]
      }, write:"What did the weekly tabs and Total rows make harder? Which formula would have broken if you had kept a Total row?"},
-     {t:"Check a sheet of your own (works on a phone, about 10 minutes)", how:["Open any sheet you use: a budget, a club list, a reading log.","Write its answer to “one row = one what?”. If you can’t give one short answer, note what is mixed together.","List any cells that hold more than one fact, and any titles, totals or blank rows inside the data. Fix one of them."], write:"Your sheet’s “one row = one what?”, and the one thing you fixed"}
+     {t:"Check a sheet of your own", how:["Open any sheet you use: a budget, a club list, a reading log.","Write its answer to “one row = one what?”. If you can’t give one short answer, note what is mixed together.","List any cells that hold more than one fact, and any titles, totals or blank rows inside the data. Fix one of them."], write:"Your sheet’s “one row = one what?”, and the one thing you fixed"}
    ], proof:"A tidy volunteer table (12 hours in total, 7 for Ana) and a note of what one row means in a sheet of your own."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets” (sections “Tidy data in spreadsheets” and “Using multiple tabs”)"},
@@ -138,11 +137,10 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of observation, two tables", body:[
       {lead:"Some data describes two kinds of thing at once. A household has one village, but it may farm several plots."},
-      "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. The practice is four Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "If you force households and plots into one table, you must either repeat the household facts on every plot row, or spread the plots across columns (`plot1_crop`, `plot2_crop` …). Both cause trouble. The researchers Karl Broman and Kara Woo suggest a **set of rectangles** instead: one table for each kind of observation, linked by an ID column.",
       {fig:'<svg viewBox="0 0 340 318"><defs><marker id="m321" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="20">households: one row = one household</text><rect class="d-panel" x="10" y="30" width="320" height="24" stroke-width="1"/><rect class="d-soft" x="10" y="54" width="320" height="48" stroke-width="1"/><rect class="d-gold" x="10" y="30" width="90" height="72" stroke-width="2"/><path class="d-soft" d="M10,78 L330,78 M210,30 L210,102" stroke-width="1"/><text x="18" y="47">hh_id</text><text x="108" y="47">village</text><text x="218" y="47">members</text><text x="18" y="71">H01</text><text x="108" y="71">Kibo</text><text x="322" y="71" text-anchor="end">7</text><text x="18" y="95">H02</text><text x="108" y="95">Mto</text><text x="322" y="95" text-anchor="end">4</text><path class="d-ink" d="M55,108 C55,140 135,135 135,166" stroke-width="2" fill="none" marker-end="url(#m321)"/><text x="160" y="140">the same ID links them</text><text x="10" y="186">plots: one row = one plot</text><rect class="d-panel" x="10" y="196" width="320" height="24" stroke-width="1"/><rect class="d-soft" x="10" y="220" width="320" height="72" stroke-width="1"/><rect class="d-gold" x="90" y="196" width="80" height="96" stroke-width="2"/><path class="d-soft" d="M10,244 L330,244 M10,268 L330,268 M250,196 L250,292" stroke-width="1"/><text x="18" y="213">plot_id</text><text x="98" y="213">hh_id</text><text x="178" y="213">crop</text><text x="258" y="213">area_ha</text><text x="18" y="237">P1</text><text x="98" y="237">H01</text><text x="178" y="237">maize</text><text x="322" y="237" text-anchor="end">0.5</text><text x="18" y="261">P2</text><text x="98" y="261">H01</text><text x="178" y="261">beans</text><text x="322" y="261" text-anchor="end">0.2</text><text x="18" y="285">P3</text><text x="98" y="285">H02</text><text x="178" y="285">maize</text><text x="322" y="285" text-anchor="end">0.8</text><text class="s" x="10" y="312">hh_id is unique in households, repeated in plots</text></svg>', alt:"Two small tables. The top table, households, has one row per household with columns hh_id, village and members: H01 Kibo 7, H02 Mto 4. The bottom table, plots, has one row per plot with columns plot_id, hh_id, crop and area in hectares: P1 H01 maize 0.5, P2 H01 beans 0.2, P3 H02 maize 0.8. The hh_id column is highlighted in both tables, and an arrow joins them, labeled the same ID links them. A note says hh_id is unique in households and repeated in plots.", cap:"Two kinds of observation, two tables. Each household fact is written once; each plot fact is written once."},
       "Now nothing is typed twice. Average household size uses the first table. Total maize area uses the second. A question that needs both, such as plot area per village, links them through `hh_id`. Digital Foundations Unit 12, lesson “Flat files and relational databases”, shows the same idea in a database.",
-      {h:"Your turn 1 · works on a phone · about 18 minutes"},
+      {h:"Your turn 1"},
       "Make the two tables from the picture, in one new spreadsheet with two sheets. Name the first sheet `households` and the second `plots`. The names matter: a formula later in this lesson finds the sheet by its name. (On a phone: tap **+** at the bottom to add a sheet; tap a tab, tap it again and choose **Rename**. Lesson 1 has the Excel steps.)",
       "On the `households` sheet, type `hh_id`, `village`, `members` in A1:C1 and the two households below. On the `plots` sheet, type `plot_id`, `hh_id`, `crop`, `area_ha` in A1:D1 and the three plots below. Type the areas as plain numbers.",
       "Check each table. On the plots sheet, `=SUMIF(C2:C4, \"maize\", D2:D4)` should give **1.3**. On the households sheet, `=AVERAGE(C2:C3)` should give **5.5**. Keep both sheets: you will use them again in this lesson."
@@ -167,11 +165,11 @@ ICA.addUnit({
       ]},
       {ex:"A (hh_id)   B  =COUNTIF($A$2:$A$6, A2)\nH01         1\nH02         2   ← appears twice\nH03         1\nH02         2   ← appears twice\nH05         1", label:"Worked example: finding a duplicate ID", mono:true},
       "Both copies of a duplicate show 2. Before you fix one, check which record each row really is. Two different samples may have been given the same label by mistake.",
-      {h:"Your turn 2 · works on a phone · about 6 minutes"},
+      {h:"Your turn 2"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Tap A1 and type `id`, then tap **Enter**; the next cell down is selected for you. In A2:A7 type `S01`, `S02`, `S03`, `S02`, `S04`, `S01`.",
       "Tap B2 and type `=COUNTIF($A$2:$A$7, A2)`, then tap **Enter**. Tap B2 again and tap **Copy down ↓** five times, so the formula fills B3:B7. Expected in B2:B7: **2, 2, 1, 2, 1, 2**. S01 and S02 each appear twice. Now change A7 to `S05`. Expected: B2 and B7 drop to **1**, and only the two S02 rows still show 2. Use your browser’s Back button to return here.",
       {lab:"practice", t:"Your turn 2: count how often an ID appears (practice sheet)"},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "On your plots sheet, add a fourth row with the plot ID `P2` again (a deliberate duplicate). In E2, type `=COUNTIF($A$2:$A$5, A2)` and fill it down to E5.",
       {tip:"**Fill down on a phone.** Tap E2, tap it again and choose **Copy**. Then select E3:E5. In the Google Sheets app, tap E3 and drag the blue dot at its corner down to E5. In the Excel app, drag the round handle instead. Tap the selection again and choose **Paste**. The formula’s references move down one row for each row, just as with dragging on a computer. To delete a column, tap its letter at the top, tap it again and choose **Delete column**."},
       "Expected: **1, 2, 1, 2**. Change the second P2 to `P4`. Expected: all four show **1**. Then delete row 5 and the helper column E, so you are back to three plots."
@@ -186,7 +184,7 @@ ICA.addUnit({
       ]},
       "Filled down to E4, it gives **Kibo, Kibo, Mto**. Now `=SUMIF(E2:E4, \"Kibo\", D2:D4)` gives the plot area in Kibo: **0.7** hectares. If a plot’s ID is missing from the households sheet, XLOOKUP shows **#N/A**, which is often how a typo in an ID is found.",
       {tip:"XLOOKUP works in Excel for Microsoft 365, Excel 2021 and later, Google Sheets and LibreOffice 24.8 and later. In older Excel, use `=VLOOKUP(B2, households!$A$2:$B$3, 2, FALSE)`. LibreOffice writes a sheet name with a dot: `$households.$A$2:$A$3`."},
-      {h:"Your turn 4 · works on a phone · about 8 minutes"},
+      {h:"Your turn 4"},
       "Type the XLOOKUP formula in E2 of your plots sheet and fill it down to E4. Expected: **Kibo, Kibo, Mto**. Then type `=SUMIF(E2:E4, \"Mto\", D2:D4)`. Expected: **0.8**.",
       "**If you see #REF!**, the formula can’t find a sheet called `households`. Check the tab’s name at the bottom: it must be exactly `households`, not `Sheet1` or `Households `. Rename the tab, and the formula works."
     ]},
@@ -214,14 +212,14 @@ ICA.addUnit({
     ]},
     {id:"t3u2-l1-x7", after:3, type:"explain", q:"A researcher keeps one sheet with a row per plot: each row repeats the household’s village and number of members, then gives the plot’s crop and area. Explain why splitting this into two tables linked by `hh_id` is better.", hint:"Ask “one row = one what?” for each piece of information.", model:"Village and household size describe the household. Crop and area describe each plot. They are two kinds of observation. In one plot-level sheet, household facts are typed again on every plot row. This wastes effort and invites copies that disagree, such as the same household listed in two villages. A households table (one row per household) and a plots table (one row per plot) both carry `hh_id`. They store each fact once, and a lookup can still join them for questions like plot area per village.", points:["Identifies two kinds of observation: households and plots", "Explains the problem of repeating household facts on every row", "Describes two tables linked by the `hh_id` ID column", "Says the tables can be joined again, for example with a lookup"]}
    ],
-   apply:{intro:"Check a list of IDs, then link tables of your own. The first task **works on a phone**.", tasks:[
-     {t:"Find duplicate IDs in a list (works on a phone, about 10 minutes)", app:{
+   apply:{intro:"Check a list of IDs, then link tables of your own.", tasks:[
+     {t:"Find duplicate IDs in a list", app:{
        ms:["In A1:A7 type `sample_id` and then `S01`, `S02`, `S03`, `S02`, `S05`, `S06`.","In B2 type `=COUNTIF($A$2:$A$7, A2)` and press [[kbd:Enter]]. Fill it down to B7 (drag the small square at the cell’s corner).","Expected: **1, 2, 1, 2, 1, 1**. Sort or filter column B to bring the 2s together. Change the second S02 to `S04`, check that every row shows 1, then delete column B."],
        google:["In A1:A7 type `sample_id` and then `S01`, `S02`, `S03`, `S02`, `S05`, `S06`.","In B2 type `=COUNTIF($A$2:$A$7, A2)`. Fill it down to B7: on a computer, drag the small square at the cell’s corner; on a phone, copy B2, select B3:B7 and paste.","Expected: **1, 2, 1, 2, 1, 1**. Change the second S02 to `S04`, check that every row shows 1, then delete column B."],
        libre:["In A1:A7 type `sample_id` and then `S01`, `S02`, `S03`, `S02`, `S05`, `S06`.","In B2 type `=COUNTIF($A$2:$A$7; A2)` and fill it down to B7. (LibreOffice uses semicolons between the parts; in some language settings it shows commas.)","Expected: **1, 2, 1, 2, 1, 1**. Change the second S02 to `S04`, check that every row shows 1, then delete column B."],
        apple:["In a new table, type `sample_id` in the header cell and then `S01`, `S02`, `S03`, `S02`, `S05`, `S06` below.","In the next column’s first body cell type `=COUNTIF($A$2:$A$7,A2)` and press [[kbd:Return]]. Fill it down by dragging the yellow dot.","Expected: **1, 2, 1, 2, 1, 1**. Change the second S02 to `S04`, check that every row shows 1, then delete the helper column."]
      }},
-     {t:"Link two tables of your own (works on a phone, about 20 minutes)", how:["Pick data with two kinds of thing: books and loans, members and payments, recipes and ingredients.","Make one table per kind, each with an ID column. Check the IDs in the first table with the COUNTIF helper.","In the second table, bring one fact across with XLOOKUP (or VLOOKUP in older Excel), and use it in one SUMIF or COUNTIF."], write:"Your two tables’ answers to “one row = one what?”, and the question your lookup helped answer"}
+     {t:"Link two tables of your own", how:["Pick data with two kinds of thing: books and loans, members and payments, recipes and ingredients.","Make one table per kind, each with an ID column. Check the IDs in the first table with the COUNTIF helper.","In the second table, bring one fact across with XLOOKUP (or VLOOKUP in older Excel), and use it in one SUMIF or COUNTIF."], write:"Your two tables’ answers to “one row = one what?”, and the question your lookup helped answer"}
    ], proof:"Households and plots tables linked by `hh_id`, a duplicate found and fixed with COUNTIF, and a lookup that brings the village into the plots table (Kibo 0.7 ha, Mto 0.8 ha)."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets” (section “Using multiple tables”)"}
@@ -239,12 +237,12 @@ ICA.addUnit({
    learn:[
     {h:"The same numbers in two shapes", body:[
       {lead:"The same numbers can be laid out in two shapes, called wide and long."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Your turn 3 and the first Apply task **need a computer**; everything else works on a phone.",
+      "Your turn 3 and the first Apply task **need a computer**.",
       "Here are monthly rainfall readings from three weather stations, in both shapes:",
       {ex:"WIDE (one row per station)\nstation  jan_mm  feb_mm  mar_mm\nA        80      62      95\nB        41      30      58\nC        12      9       20\n\nLONG (one row per station per month)\nstation  month  rain_mm\nA        jan    80\nA        feb    62\nA        mar    95\nB        jan    41\n…        …      …   (9 rows in all)", label:"Wide and long: the same nine numbers", mono:true},
       "In [[wide-format|wide format]], each repeated measurement gets its own column. In [[long-format|long format]], the thing that changes (the month) becomes a column of its own, and each measurement gets its own row.",
       "**Counting rows:** a long table has one row for every unit-and-measurement pair. Here that is 3 stations × 3 months = 9 rows. The `station` column doesn’t multiply anything; it is repeated on each row.",
-      {h:"Your turn 1 · works on a phone · about 12 minutes"},
+      {h:"Your turn 1"},
       "Reshape the wide table by hand. On a new sheet, type `station`, `month`, `rain_mm` in A1:C1. Then type the nine rows: all three months for station A, then for B, then for C.",
       "Check that nothing was lost. `=SUM(C2:C10)` should give **407**, the same as adding all nine numbers of the wide table. `=SUMIF(A2:A10, \"B\", C2:C10)` should give **129** (41 + 30 + 58)."
     ]},
@@ -261,7 +259,7 @@ ICA.addUnit({
     {h:"Long tables make questions short", body:[
       "In a long table, one SUMIF answers “how much in February?” or “how much at station B?”. In the wide table, “February” is a column name, not a value, so no condition can pick it out. You would need a different formula for each question.",
       {ex:"=SUMIF(B2:B10, \"feb\", C2:C10)   → 101   (62 + 30 + 9)\n=SUMIF(A2:A10, \"C\", C2:C10)     → 41    (12 + 9 + 20)", label:"Worked example: two questions, one pattern", mono:true},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Open the Formula Lab challenge “SUMIF: one person’s hours”. Its table is long: one row per person per day. Solve the challenge: in C10, add up Amara’s hours with `=SUMIF(A2:A9, \"Amara\", C2:C9)`. If the formula bar already holds a formula, delete it first. Expected: **11**, and the lab says the answer is right. Then use your browser’s Back button.",
       {lab:"fl-sumif", t:"Your turn 2: a question answered from a long table"}
     ]},
@@ -273,7 +271,7 @@ ICA.addUnit({
         "**Desktop Excel:** Power Query can do it in one step. Select the table and choose **Data → From Table/Range**. Select the station column, then **Transform → Unpivot Other Columns**. Rename the new columns and choose **Close & Load**."
       ]},
       "Copying by hand is where mistakes creep in. Broman and Woo advise against rearranging existing data by copy and paste when you can avoid it. Always compare a total before and after. In Unit 9 you will reshape with one line of R ({{reshaping-data}}), which also keeps a record of what was done.",
-      {h:"Your turn 3 · needs a computer · about 10 minutes"},
+      {h:"Your turn 3 · needs a computer"},
       "Open your long table from Your turn 1 in a browser or desktop app, and make a pivot table (Apply task 1 gives the steps for each app). Expected: rows A, B and C, one column per month, and the same nine numbers as the wide table. In Google Sheets and LibreOffice the months come out as **feb, jan, mar** (A to Z); the numbers are the same.",
       "**Phone only?** Rebuild one column of the wide table instead. In your long table, type `=SUMIF(B2:B10, \"jan\", C2:C10)`. Expected: **133** (80 + 41 + 12), the total of the wide table’s jan_mm column."
     ]},
@@ -306,13 +304,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make a wide summary from long data, then reshape a table of your own. The pivot table **needs a computer**; the second task works on a phone.", tasks:[
-     {t:"Build a wide summary with a pivot table (needs a computer, about 15 minutes)", app:{
+     {t:"Build a wide summary with a pivot table (needs a computer)", app:{
        ms:["Make (or open) the long table `station, month, rain_mm` with the nine rows from the lesson.","Click inside it and choose **Insert → PivotTable** → **OK**. Drag **station** to Rows, **month** to Columns and **rain_mm** to Values (Sum).","Expected: the nine numbers of the wide table. Excel usually orders the months jan, feb, mar, because it knows month names."],
        google:["Open the long table `station, month, rain_mm` in a browser on a computer. (The Sheets phone app may not offer pivot tables.)","Select it and choose **Insert → Pivot table** → **Create**. In the editor, add **station** under Rows, **month** under Columns and **rain_mm** under Values (SUM).","Expected: the nine numbers of the wide table. The months come out as feb, jan, mar (A to Z); the numbers are the same."],
        libre:["Make (or open) the long table `station, month, rain_mm` with the nine rows from the lesson.","Click inside it and choose **Insert → Pivot Table** → **Current selection** → **OK**. Drag **station** to Row Fields, **month** to Column Fields and **rain_mm** to Data Fields (Sum), then **OK**.","Expected: the nine numbers of the wide table, with the months as feb, jan, mar (A to Z) and a Total Result column."],
        apple:["Make the long table `station, month, rain_mm` with the nine rows from the lesson.","On a Mac, select the table and choose **Table → Create Pivot Table**. The **Organize** sidebar opens at **Pivot Options**.","Add station to **Rows**, month to **Columns** and rain_mm to **Values** (Sum). Expected: the nine numbers of the wide table."]
      }},
-     {t:"Reshape a wide table of your own (works on a phone, about 15 minutes)", how:["Find or invent a small wide table: weekly hours per person, monthly bills per type, test scores per subject.","Work out how many rows its long version will have (units × measured columns).","Type the long version and check the row count, and that the total of the value column matches the total of the wide table."], write:"Your row count and your two totals"}
+     {t:"Reshape a wide table of your own", how:["Find or invent a small wide table: weekly hours per person, monthly bills per type, test scores per subject.","Work out how many rows its long version will have (units × measured columns).","Type the long version and check the row count, and that the total of the value column matches the total of the wide table."], write:"Your row count and your two totals"}
    ], proof:"A long rainfall table that adds up to 407, a SUMIF answered from a long table, and a pivot table (or a SUMIF check on a phone) that rebuilds the wide view."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets” (section “Tidy data in spreadsheets”)"}
@@ -340,8 +338,7 @@ ICA.addUnit({
       ]},
       "Digital Foundations Unit 9, lesson “Tidy data”, showed that COUNTIF ignores capital letters but not spaces. Programs such as R and Python are stricter: they treat `Male` and `male` as two different categories. So a column that looks fine in a spreadsheet can split into extra categories later.",
       "One quick test: count each allowed value with COUNTIF and add the counts. If the sum equals the number of filled cells, every entry is one of the allowed values.",
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. A status column should hold only Done, Waiting or In progress. Tap A1, type `status` and tap **Enter**; the cell below is selected next. In A2:A7 type `Done`, `Waiting`, `In progress`, `done`, `Wating`, `Done`. (Yes, `Wating` is a typo on purpose.) Then tap C1 and type:",
       {ex:"=COUNTIF(A2:A7,\"Done\")+COUNTIF(A2:A7,\"Waiting\")+COUNTIF(A2:A7,\"In progress\")", label:"Type this in C1", mono:true},
       "Expected: **5**. (`done` is counted with Done, because COUNTIF ignores capitals.) In C2 type `=COUNTA(A2:A7)`, which counts every filled cell. Expected: **6**. The numbers don’t match, so one entry isn’t an allowed value. Fix A6 to `Waiting`. Expected: C1 becomes **6**, the same as C2. Use your browser’s Back button to return.",
@@ -366,7 +363,7 @@ ICA.addUnit({
         "**Units in the name or in the data dictionary:** `weight_kg` tells everyone the unit."
       ]},
       {tip:"Lowercase names with underscores are often called [[snake-case|snake_case]]. R, Python and databases all handle them without fuss. Write your naming style in the data dictionary (Lesson 7) and stick to it."},
-      {h:"Your turn 2 · works anywhere · about 4 minutes"},
+      {h:"Your turn 2"},
       "Rename these four headers so they follow the guidance: `Weight (kg)`, `Date of visit`, `#children`, `1st language`. Type them into a sheet, or write them on paper. The answer is at the start of the next part, after a Try question."
     ]},
     {h:"Units, notes and comments have their own place", body:[
@@ -381,7 +378,7 @@ ICA.addUnit({
       "**Keep one unit per column.** Sometimes measurements arrive in different units: some in grams, some in kilograms. Either convert them as you type, or keep the number in one column and the unit in the next. Then convert with a formula.",
       {ex:"A (weight)  B (unit)  C  =IF(B2=\"g\", A2/1000, A2)\n1.2         kg        1.2\n450         g         0.45\n2           kg        2", label:"Worked example: one unit, by formula", mono:true},
       "IF checks the unit in each row (Digital Foundations Unit 9, lesson “Decisions with IF”). If the unit is g, it divides by 1,000 to give kilograms. Otherwise it keeps the number as it is.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Type the weight and unit columns above into A1:B4, with the headers `weight` and `unit`. In C1 type `weight_kg`. In C2 type `=IF(B2=\"g\", A2/1000, A2)` and fill it down to C4 (on a phone: copy C2, select C3:C4 and paste, as in Lesson 2). Expected: **1.2, 0.45, 2**. Then `=SUM(C2:C4)` should give **3.65**. (Adding column A instead gives 453.2, which mixes grams and kilograms.)"
     ]},
     {h:"Formatting is not data", body:[
@@ -426,11 +423,11 @@ ICA.addUnit({
     ]},
     {id:"t3u2-l2-x7", after:3, type:"explain", q:"A colleague marks the rows to leave out of an analysis by shading them gray. Explain why an indicator column is a better way to record this decision.", model:"Color is formatting, not data. Formulas and analysis programs can’t read it, it disappears when the file is saved as CSV, and some people can’t see it. So the decision could be lost or ignored by the analysis. A column such as `exclude` (TRUE or FALSE), with an `exclude_reason`, can be filtered, counted and read by R or Python, and survives export. If people still want the gray, conditional formatting can shade rows from that column, so the color shows the data rather than being it.", points:["Says formulas and analysis programs can’t read color", "Says color is lost when saving as CSV (and not everyone can see it)", "Proposes an indicator column such as `exclude`, ideally with a reason", "Mentions that conditional formatting can still show the column as color"]}
    ],
-   apply:{intro:"Clean a small donations sheet, then let color come from a column. The first task **works on a phone**; the second is easier on a computer.", tasks:[
-     {t:"Clean a donations sheet (works on a phone, about 15 minutes)", app:{
+   apply:{intro:"Clean a small donations sheet, then let color come from a column. The second task is easier on a computer.", tasks:[
+     {t:"Clean a donations sheet", app:{
        all:["Type this sheet with the headers `date`, `donor`, `weight`, `note`: row 2 `2026-05-04`, `D-017`, `12.5`, `mixed cans`; row 3 (date left blank), `D-021`, `8 kg`, `cans only`; row 4 `2026-05-11`, `d17`, `20 (approx.)`, `rice`.","Fix it: fill in the date in row 3, write the donor in row 4 as `D-017`, rename `weight` to `weight_kg` and type plain numbers (12.5, 8, 20). Add an `estimated` column with `no`, `no`, `yes`.","Check with formulas. `=SUM(C2:C4)` should give **40.5**. `=COUNTIF(B2:B4, \"D-017\")` should give **2**. `=COUNTIF(E2:E4, \"yes\")` should give **1**."]
      }, write:"What did each fix change? Which formula would have given a wrong answer before the fixes?"},
-     {t:"Let color come from a column (easier on a computer, about 10 minutes)", app:{
+     {t:"Let color come from a column (easier on a computer)", app:{
        ms:["Select A2:E4 of your donations sheet. Choose **Home → Conditional Formatting → New Rule → Use a formula to determine which cells to format**.","Type `=$E2=\"yes\"`, pick a fill color, and click **OK**. Expected: only row 4 is shaded.","Change E4 to `no`. Expected: the shading disappears, because the color comes from the data."],
        google:["Select A2:E4 of your donations sheet. Choose **Format → Conditional formatting**. Under **Format cells if**, choose **Custom formula is**.","Type `=$E2=\"yes\"`, pick a fill color, and click **Done**. Expected: only row 4 is shaded. (On a phone the same menu is under the Format button, **A** with lines; menus vary by version.)","Change E4 to `no`. Expected: the shading disappears, because the color comes from the data."],
        libre:["Select A2:E4 of your donations sheet. Choose **Format → Conditional → Condition**.","Change the first box to **Formula is**, type `$E2=\"yes\"`, choose a style such as **Accent**, and click **OK**. Expected: only row 4 is styled.","Change E4 to `no`. Expected: the styling disappears, because it comes from the data."],
@@ -453,10 +450,9 @@ ICA.addUnit({
    learn:[
     {h:"Spaces you can’t see", body:[
       {lead:"An extra space at the start or end of an entry is invisible on screen. To a formula, it makes a different value."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "Digital Foundations Unit 9 showed that `=TRIM(A2)` gives a copy of A2 without spaces at the start and end, and with repeated spaces inside turned into one. One new function helps you see the problem first. `=LEN(A2)` counts the characters in A2, spaces included. If LEN gives more than the letters you can see, something is hidden.",
       {ex:"A2 holds  \"  Coffee \"   (two spaces before, one after)\n=LEN(A2)         → 9\n=LEN(TRIM(A2))   → 6   (C-o-f-f-e-e)", label:"Worked example: LEN shows the hidden spaces", mono:true},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab challenge “Fix: #N/A from hidden spaces”. Its E2 was pasted from an email. The formula bar already holds the challenge’s starting formula, `=XLOOKUP(E2,A2:A5,B2:B5)`. **Delete it first**: tap the bar, then tap ⌫ until it is empty (or touch and hold the text, choose **Select all**, and tap ⌫ once).",
       {ol:[
         "Type `=LEN(E2)` and tap **Check**. The lab says “Not quite yet”. That is expected: you are measuring, not solving yet. Read the answer cell: **9** (shown as 9.00, because that cell is formatted for prices).",
@@ -475,7 +471,7 @@ ICA.addUnit({
         "`SUBSTITUTE(A2, CHAR(160), \" \")` swaps every non-breaking space in A2 for an ordinary space.",
         "`TRIM( … )` then removes the ordinary spaces at the start and end."
       ]},
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "Make a test value with a hidden non-breaking space. In A2 type `=\"Lima\"&CHAR(160)`. It shows Lima. (If it gives an error, check that the quotes are straight; see Lesson 1, Your turn 2.) Then type these in B2, C2 and D2:",
       {list:[
         "B2: `=LEN(A2)`. Expected: **5**, so something is hidden.",
@@ -498,7 +494,7 @@ ICA.addUnit({
         "LibreOffice Calc: **Edit → Paste Special → Paste Unformatted Text** for text from another app. Within Calc, choose **Edit → Paste Special → Paste Special…** and click **Values Only**.",
         "Numbers: **Edit → Paste and Match Style**."
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "In the sheet from Your turn 2, type `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` in F2. It shows Lima. Copy F2 and paste it into G2 **as values only**. Expected: when you select G2, the formula bar shows the text **Lima**, not a formula, and `=LEN(G2)` gives **4**. An ordinary paste would copy the formula instead."
     ]},
     {h:"Finding variants in a column", body:[
@@ -538,14 +534,14 @@ ICA.addUnit({
       {t:"Add a dropdown list so new entries stay consistent", why:"Finally, stop the problem coming back (Lesson 10)."}
     ]}
    ],
-   apply:{intro:"Find hidden variants in a column, then practice pasting values. Both tasks **work on a phone**; menus are easier to find on a computer.", tasks:[
-     {t:"Find inconsistent entries (works on a phone, about 15 minutes)", app:{
+   apply:{intro:"Find hidden variants in a column, then practice pasting values. Menus are easier to find on a computer.", tasks:[
+     {t:"Find inconsistent entries", app:{
        ms:["Type a column called `category` with about 10 entries, including `Food`, `food`, `Food ` (with a space at the end) and `Foods`.","Next to it, type `=LEN(A2)` and fill it down. Expected: **5** for `Food `, 4 for `Food` and `food`, 5 for `Foods`.","Click in the data and choose **Data → Filter**. Open the arrow on the category header and read the list. Then sort the column A to Z. Note which variants the filter list showed, and which only LEN or sorting revealed."],
        google:["Type a column called `category` with about 10 entries, including `Food`, `food`, `Food ` (with a space at the end) and `Foods`.","Next to it, type `=LEN(A2)` and fill it down. Expected: **5** for `Food `, 4 for `Food` and `food`, 5 for `Foods`.","Create a filter (**Data → Create a filter**; on a phone, tap **⋮** and then **Create a filter**). Tap the filter button on the header and read the list. Then sort A to Z. Note which variants the list showed, and which only LEN or sorting revealed."],
        libre:["Type a column called `category` with about 10 entries, including `Food`, `food`, `Food ` (with a space at the end) and `Foods`.","Next to it, type `=LEN(A2)` and fill it down. Expected: **5** for `Food `, 4 for `Food` and `food`, 5 for `Foods`.","Click in the data and choose **Data → AutoFilter**. Open the arrow on the header and read the list. Then sort A to Z. Note which variants the list showed, and which only LEN or sorting revealed."],
        apple:["Type a column called `category` with about 10 entries, including `Food`, `food`, `Food ` (with a space at the end) and `Foods`.","Next to it, type `=LEN(A2)` and fill it down. Expected: **5** for `Food `, 4 for `Food` and `food`, 5 for `Foods`.","Hover over the column letter, click the arrow and choose **Quick Filter** to see the values. Then sort the column. Note which variants the list showed, and which only LEN or sorting revealed."]
      }, write:"Which variants did the filter list show? Which ones did only LEN or sorting reveal?"},
-     {t:"Paste text as values only (works on a phone, about 5 minutes)", app:{
+     {t:"Paste text as values only", app:{
        ms:["Copy a sentence with formatting (bold or a link) from a web page or document.","Click a cell and choose **Home → Paste → Paste Values**.","Paste the same sentence normally into another cell, and compare the two."],
        google:["Copy a sentence with formatting (bold or a link) from a web page or document.","On a computer, click a cell and choose **Edit → Paste special → Values only**. On a phone, tap the cell, tap again and choose **Paste special → Paste values only** if your app shows it.","Paste the same sentence normally into another cell, and compare the two."],
        libre:["Copy a sentence with formatting from a web page or document.","Click a cell and choose **Edit → Paste Special → Paste Unformatted Text**.","Paste the same sentence normally into another cell, and compare the two."],
@@ -572,8 +568,7 @@ ICA.addUnit({
       {ex:"Cow counts: 2, 1, [household 3], 4, 3     (household 3 has no cows)\n\nTyped 0:     =AVERAGE() = (2 + 1 + 0 + 4 + 3) ÷ 5 = 10 ÷ 5 = 2\nLeft blank:  =AVERAGE() = (2 + 1 + 4 + 3) ÷ 4     = 10 ÷ 4 = 2.5", label:"Worked example: zero or blank?", mono:true},
       "The blank version overstates the average, because the household with no cows drops out. The opposite mistake is just as bad: typing 0 for a value nobody measured pulls the average down.",
       {key:"Type 0 only for a real zero. Use your missing-value code only when the value is unknown."},
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Rebuild the cow counts from the worked example: tap A1, type `cows` and tap **Enter**. Type `2` in A2 and `1` in A3, leave A4 empty, then type `4` in A5 and `3` in A6.",
       "Tap A8 and type `=AVERAGE(A2:A6)`. Expected: **2.5**. In A9 type `=COUNT(A2:A6)`. Expected: **4**, so household 3 was left out. Now type `0` in A4, because that household really has no cows. Expected: A8 becomes **2** and A9 becomes **5**. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: see how a blank changes an average (practice sheet)"}
@@ -589,7 +584,7 @@ ICA.addUnit({
         ["`-999`","5 / 5","−958, with no warning"]
       ]},
       "COUNT counts numbers; COUNTA counts every filled cell (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). Two things stand out. A blank is skipped by AVERAGE but counts as 0 in direct arithmetic, so `=A2+A3` gives a confident wrong answer. And a text code such as NA is at least loud: arithmetic on it fails with #VALUE!.",
-      {h:"Your turn 2 · works on a phone · about 15 minutes"},
+      {h:"Your turn 2"},
       "Run the experiment yourself. In A1:A5 type the ages 34, 41, (leave A3 empty), 29, 36. Copy them to columns B, C and D. (On a phone: select A1:A5 as in Lesson 2, Your turn 3, then tap the selection and choose **Copy**. Tap B1 and paste. Do the same at C1 and D1.) Then type `NA` in B3, `0` in C3 and `-999` in D3.",
       "In row 7, type `=AVERAGE(A1:A5)` and the same for B, C and D. Expected: **35, 35, 28, −171.8**. In row 8, type `=COUNT(A1:A5)` for each column. Expected: **4, 4, 5, 5**. In row 9, `=COUNTA(A1:A5)`. Expected: **4, 5, 5, 5**. Finally type `=A2+A3` and `=B2+B3`. Expected: **41** with no warning, and **#VALUE!**."
     ]},
@@ -611,7 +606,7 @@ ICA.addUnit({
       ]},
       "Programs read codes differently. R (the data language this track teaches in Unit 8) reads `NA` and empty cells as missing. Its average of a list that includes a missing value is itself missing, unless you tell it to skip missing values. Python’s popular table add-on, pandas, reads blank, `NA`, `N/A`, `NULL` and a few more as missing. In a test for this lesson, it kept `na` and `-` as text, which turned the whole age column into text.",
       {warn:"If you use `NA`, check that it can’t be a real value in any column. A list of two-letter country codes includes Namibia as `NA`, and R and pandas would read it as missing."},
-      {h:"Your turn 3 · works on a phone · about 7 minutes"},
+      {h:"Your turn 3"},
       "Open the Formula Lab challenge “How many signed up?”. Here a blank Shift means the volunteer didn’t know their shift: a real unknown. You will check how many shifts are missing before analyzing. The formula bar keeps your last attempt, so empty it before each formula. Tap ⌫ until it is empty, or touch and hold the text, choose **Select all** and tap ⌫ once. Then type the formula and tap **Check**.",
       {ol:[
         "`=COUNTA(A2:A9)`. Expected: **7** names, and the lab says this is right.",
@@ -669,11 +664,11 @@ ICA.addUnit({
     ]},
     {id:"t3u2-l3-x7", after:3, type:"explain", q:"Four households report 3, 0, 5 and 2 cows. Explain why it matters whether the household with no cows is typed as 0 or left blank, and when a blank is the right choice.", hint:"Work out AVERAGE both ways.", model:"A 0 is a measurement: this household has no cows. A blank means “we don’t know”, and AVERAGE skips it. Typed as 0, the average is 10 ÷ 4 = **2.5**; left blank, the household drops out and the average becomes 10 ÷ 3 ≈ **3.3**, which is too high. Neither gives an error. A blank (or the dataset’s one missing-value code) is right only when nobody recorded the count; typing 0 for an unmeasured value would wrongly pull the average down.", points:["Says 0 is a real value and a blank means unknown", "Shows the two averages differ (2.5 against about 3.3)", "Notes that neither mistake produces an error message", "Says to use the missing code only when the value really wasn’t recorded"]}
    ],
-   apply:{intro:"Repair a column that mixes codes, then decide on a rule for your own data. Both tasks **work on a phone**.", tasks:[
-     {t:"Repair a column that mixes missing-value codes (works on a phone, about 15 minutes)", app:{
+   apply:{intro:"Repair a column that mixes codes, then decide on a rule for your own data.", tasks:[
+     {t:"Repair a column that mixes missing-value codes", app:{
        all:["In A1 type `age`, and in A2:A7 type 34, -999, NA, (leave A5 empty), 29, 36. Three different ways of saying “unknown” are mixed together.","In a spare cell type `=AVERAGE(A2:A7)`. Expected: **−225**, because −999 is averaged and NA and the blank are skipped.","Make one rule: missing = blank. Delete the −999 and the NA. In B1 type `age_missing_reason`, and in B3, B4 and B5 type a reason (for example `refused`, `not asked`, `form lost`).","Expected now: `=AVERAGE(A2:A7)` gives **33**, and `=COUNTBLANK(A2:A7)` gives **3**."]
      }, write:"Which reasons did you record? Why does the reason column help someone reading the data later?"},
-     {t:"Choose a missing-value rule for your own data (works anywhere, about 10 minutes)", how:["Pick a sheet you use, or the volunteer table from Lesson 1.","Decide: blank or NA? Check that NA can’t be a real value in any column.","Write the rule in one sentence, as it will appear in your data dictionary (Lesson 7), for example: “Missing values are left blank. The reason is in the column ending _missing_reason.”"], write:"Your one-sentence rule"}
+     {t:"Choose a missing-value rule for your own data", how:["Pick a sheet you use, or the volunteer table from Lesson 1.","Decide: blank or NA? Check that NA can’t be a real value in any column.","Write the rule in one sentence, as it will appear in your data dictionary (Lesson 7), for example: “Missing values are left blank. The reason is in the column ending _missing_reason.”"], write:"Your one-sentence rule"}
    ], proof:"An age column with one missing-value code (average 33, three blanks) and a reason column, plus a written rule for your own data."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets”, sections “Not filling in zeros” and “Using problematic null values”"}
@@ -707,8 +702,7 @@ ICA.addUnit({
         "the allowed range or list of categories, with what each category means",
         "how missing values are recorded (Lesson 6)"
       ]},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
-      {h:"Your turn 1 · works on a phone · about 15 minutes"},
+      {h:"Your turn 1"},
       "Open your households and plots workbook from Lesson 2. Add a sheet and rename it `dictionary` (on a phone: **+** at the bottom, then tap the new tab again → **Rename**; see Lesson 1, Your turn 2). Give it the headers `variable`, `description`, `type`, `unit`, `allowed_values`, `missing_code`. Fill in one row each for `hh_id`, `village` and `members`. Write what a stranger would need to know. A model answer is at the start of the next part, after a Try question."
     ]},
     {h:"A dictionary you can check against", body:[
@@ -717,7 +711,7 @@ ICA.addUnit({
       "Your wording can differ. Check that each row says what the column means, its type, its unit (if any), its allowed values and its missing code.",
       "The dictionary is also a checklist for the data. If `members` must be 1 to 30, MIN and MAX tell you at once whether every value fits (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). COUNTIF with a comparison counts the values outside the range.",
       {ex:"members:  7, 4, 70\n=MIN(C2:C4)            → 4    inside 1–30\n=MAX(C2:C4)            → 70   outside 1–30: check it\n=COUNTIF(C2:C4, \">30\")  → 1    one value to check", label:"Worked example: checking data against the dictionary", mono:true},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "On your households sheet, type `=MIN(C2:C3)` and `=MAX(C2:C3)`. Expected: **4** and **7**, both inside 1–30. Now type `70` in C4, as a typo for 7. Change the formulas to `C2:C4`. Expected: MAX gives **70**, and `=COUNTIF(C2:C4, \">30\")` gives **1**. Delete the 70 afterwards.",
       {tip:"Lesson 10 turns the allowed values into validation rules, so the spreadsheet refuses a 70 as it is typed."}
     ]},
@@ -728,7 +722,7 @@ ICA.addUnit({
         "**A [[readme|README]] file:** a short plain-text file in the project folder. It says who collected the data, when, where and how, what each file holds, and which version is current."
       ]},
       {ex:"README.txt\n\nHousehold survey, two villages, January–March 2026.\nCollected by: field team of the community water project.\nFiles:\n  households.csv            one row per household\n  plots.csv                 one row per plot (hh_id links)\n  households_dictionary.csv the columns, units and codes\nMissing values: blank cells (see dictionary).\nDates: YYYY-MM-DD. Encoding: UTF-8.\nVersion: 2026-04-02 (replaces 2026-03-20).", label:"A short README (invented project)", mono:true},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "In a notes app (or Notepad on a computer), write a README for your households and plots workbook, using the example as a pattern. Check that it has all six parts: **what the data is**, **who collected it and when**, **what each file or sheet holds**, **the missing-value code**, **the date format**, and **a version date**."
     ]},
     {h:"Keeping it current and safe", body:[
@@ -768,7 +762,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Document a small dataset of your own. **Works on a phone**; typing is quicker on a computer.", tasks:[
-     {t:"Write a data dictionary and a README (works on a phone, about 25 minutes)", app:{
+     {t:"Write a data dictionary and a README", app:{
        all:["Pick a small dataset: your households and plots sheets, the donations sheet from Lesson 4, or a list of your own (books read, plants watered, expenses).","Add a sheet called `dictionary` with the headers `variable`, `description`, `type`, `unit`, `allowed_values`, `missing_code`, and fill in one row per column of your data.","Check one number column against its allowed range with `=MIN( )`, `=MAX( )` and `=COUNTIF( , \">…\")`.","In a plain-text editor, write a short README: Notepad on Windows 10 or 11, TextEdit set to plain text on a Mac, or a notes app on a phone. Include the six parts from Your turn 3."]
      }, write:"Which column was hardest to describe, and why?"}
    ], proof:"A dictionary sheet with one row per column, a MIN/MAX check against one allowed range, and a six-part README."},
@@ -788,11 +782,11 @@ ICA.addUnit({
    learn:[
     {h:"A date is a count of days", body:[
       {lead:"A spreadsheet stores a date as a [[date-serial|serial number]]: a count of days from a starting day. Digital Foundations Unit 9 showed this in its lesson “Numbers, text and dates”."},
-      "**Time for this lesson:** about 30 minutes of reading (it covers several separate date traps, so take it slowly) and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Your turn 2 **needs a computer** (on a phone you read a table instead); everything else **works on a phone**.",
+      "Your turn 2 **needs a computer** (on a phone you read a table instead).",
       "Data Carpentry’s example: in Excel, 2 July 2014 is stored as **41822**. Add 90, and you get 41912, which shows as 30 September 2014. The app handles month lengths and the change of year for you, because underneath it is only counting.",
       {ex:"B2   2014-07-02      (stored as 41822)\nC2   =B2+90          → 41912 → 2014-09-30\nD2   =C2+90          → 42002 → 2014-12-29", label:"Worked example: a follow-up visit every 90 days", mono:true},
       "Because the display is only a format, the same stored date can appear as 02/07/2014, 7/2/2014 or 2 July 2014. That is helpful on screen and dangerous when data moves between people, apps and countries.",
-      {h:"Your turn 1 · works on a phone · about 6 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `2026-10-01` and tap **Enter**. The sheet reads it as a date. In A2 type `2026-12-15`.",
       "Tap B1 and type `=A1+30`. Expected: **46326**. B1 isn’t set to show dates, so you see the day count. Tap B1 again and set **Show as** to **Date**. Expected: **2026-10-31**, 30 days after 1 October. Now tap **Copy down ↓**. Expected in B2: **2027-01-14**. The app handled the month lengths and the new year, because underneath it only counts days. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: add days to a date and see the day count (practice sheet)"}
@@ -809,7 +803,7 @@ ICA.addUnit({
       ]},
       "Days 13 to 31 stay as text, and days 1 to 12 become different real dates (unless the day and month are the same). Sorting, charts and date arithmetic then mix wrong dates with text, with no error message. The same happens when a CSV file is opened: the app reads dates with its own locale unless you tell it otherwise.",
       {tip:"When importing, say what order the dates are in. LibreOffice’s Text Import dialog lets you set a column’s type to **Date (DMY)**, **Date (MDY)** or **Date (YMD)**. In desktop Excel’s Power Query editor, right-click a column → **Change Type → Using Locale**."},
-      {h:"Your turn 2 · needs a computer · about 10 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "**On a phone?** Skip the steps below and read the table above instead. The Sheets phone app has no locale setting, and a phone’s browser opens Sheets in a simpler view without it. The result is the same in every app set to read month first.",
       "**On a computer:** in Google Sheets, start a new spreadsheet and set its locale to **United States** (**File → Settings → Locale**). In A1:A3 type `12/07/2026`, `13/07/2026` and `25/07/2026`, meant as day first. In A5 type `=COUNT(A1:A3)`. COUNT counts numbers, and real dates are numbers. Expected: **1**. Only the first became a date (7 December); the other two are text, on the left. Set the locale back afterwards."
     ]},
@@ -823,7 +817,7 @@ ICA.addUnit({
       ]},
       "To show real dates as year-month-day: Excel, select the cells, press [[kbd:Ctrl]] + [[kbd:1]], choose **Custom** and type `yyyy-mm-dd`. Google Sheets, **Format → Number → Custom date and time**. LibreOffice Calc, **Format → Cells → Numbers**, category **Date**, the 1999-12-31 style.",
       "To split a real date in A2 into parts, use `=YEAR(A2)`, `=MONTH(A2)` and `=DAY(A2)`. They exist in Excel, Google Sheets, LibreOffice Calc and Numbers. `=DATE(B2, C2, D2)` puts the parts back together. If a result looks like a date (2026 can show as 1905-07-18), format that column as a plain number.",
-      {h:"Your turn 3 · works on a phone · about 12 minutes"},
+      {h:"Your turn 3"},
       "In A1 type `interview_date`, then three dates in A2:A4: `2026-01-05`, `2026-02-17`, `2026-03-31`. Check they are real dates: they line up on the right. In B1, C1 and D1 type `year`, `month`, `day`. In B2 type `=YEAR(A2)`, in C2 `=MONTH(A2)`, in D2 `=DAY(A2)`, and fill all three down (on a phone: select B2:D2, copy, select B3:D4 and paste). If any of them shows a date instead of a number (2026 as 1905-07-18), format columns B, C and D as plain numbers now.",
       "Expected for row 3: **2026, 2, 17**. Then in E2 type `=DATE(B2, C2, D2)-A2` and fill it down. Expected: **0** in every row, which proves the parts rebuild the same dates. (If Excel shows a date instead of 0, format column E as a number.)"
     ]},
@@ -889,14 +883,14 @@ ICA.addUnit({
       {t:"The text “17/11”, left exactly as typed", why:"Most apps recognize 17/11 as a date in a day-first locale and add a year. (In a month-first locale it might stay as text, which is a different problem.)"}
     ]}
    ],
-   apply:{intro:"See how your own app reads dates, then record partial dates safely. Both tasks **work on a phone**; some settings are only in desktop apps.", tasks:[
-     {t:"Find your date settings (about 10 minutes)", app:{
+   apply:{intro:"See how your own app reads dates, then record partial dates safely. Some settings are only in desktop apps.", tasks:[
+     {t:"Find your date settings ", app:{
        ms:["Open a blank workbook. Type `7/12/88` in A1 and press [[kbd:Enter]]. Format it as a long date (**Home → Number Format → Long Date**) to see which date Excel chose.","Desktop Excel for Windows 10 or 11: open **File → Options → Advanced** and scroll to **When calculating this workbook**. Make sure **Use 1904 date system** is not checked."],
        google:["Open a blank spreadsheet. Type `7/12/88` in A1. Choose **Format → Number → Custom date and time** and pick a style that writes the month as a word, to see which date Sheets chose.","Open **File → Settings** and look at **Locale**. The setting belongs to this spreadsheet. It is only in Sheets in a browser on a computer, not in the phone app."],
        libre:["Open a new spreadsheet. Type `7/12/88` in A1. Use **Format → Cells → Numbers**, category **Date**, and pick a long style to see which date Calc chose.","Open **Tools → Options → Language Settings → Languages** and look at **Locale setting**."],
        apple:["Open a blank spreadsheet. Type `7/12/88` in a cell. In the **Format** sidebar → **Cell** → **Data Format** → **Date & Time**, choose a style that writes the month as a word.","New spreadsheets follow your device’s region (on a Mac, **System Settings → General → Language & Region**; on an iPhone or iPad, **Settings → General → Language & Region**)."]
      }, write:"Which date did 7/12/88 become in your app: 7 December or 12 July?"},
-     {t:"Record partial dates without inventing a day (works on a phone, about 10 minutes)", app:{
+     {t:"Record partial dates without inventing a day", app:{
        all:["Type the headers `person`, `arrival_year`, `arrival_month`, `arrival_day`.","Row 2: Ana arrived in 2019 (only the year is known). Row 3: Ben arrived in March 2021. Row 4: Chen arrived on 2024-06-15. Type only what is known, and leave the rest blank.","Check: `=COUNT(B2:B4)` should give **3** (every year known), `=COUNT(C2:C4)` **2**, and `=COUNT(D2:D4)` **1**. Write in your dictionary what a blank month or day means."]
      }}
    ], proof:"A note of how your app read 7/12/88, a date column split into year, month and day that rebuilds to the same dates, and partial dates recorded without invented days."},
@@ -920,7 +914,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="m325" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="40" y="10" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Raw: households_raw.xlsx</text><text class="s" x="170" y="56" text-anchor="middle">read-only, backed up, never edited</text><path class="d-ink" d="M170,72 L170,104" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="93">copy</text><rect class="d-lup" x="40" y="108" width="260" height="78" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">Working copy</text><text class="s" x="170" y="154" text-anchor="middle">clean, check, validate</text><text class="s" x="170" y="172" text-anchor="middle">+ a notes tab listing each step</text><path class="d-ink" d="M170,186 L170,218" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="207">export</text><rect class="d-sage" x="40" y="222" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="248" text-anchor="middle">households.csv</text><text class="s" x="170" y="268" text-anchor="middle">+ dictionary + README</text><text class="s" x="170" y="306" text-anchor="middle">Found a mistake? Go back to the raw</text><text class="s" x="170" y="322" text-anchor="middle">file and redo the steps from your notes.</text></svg>', alt:"A flow from top to bottom. A gold box labeled Raw, households_raw.xlsx, read-only, backed up, never edited. An arrow labeled copy leads to a box, Working copy: clean, check, validate, plus a notes tab listing each step. An arrow labeled export leads to a green box, households.csv plus dictionary plus README. A note says: found a mistake? Go back to the raw file and redo the steps from your notes.", cap:"Raw data flows one way. Every file made from it can be rebuilt from the raw file and the notes."},
       "This applies to data you receive, too. A file a colleague sends, a download from a website or an export from a form is raw data for you. Save it untouched before you start.",
       {key:"Raw data flows one way: raw → working copy → exported file. Never edit backwards."},
-      "**Time for this lesson:** about 15 minutes of reading and about 50 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone** except locking a file, which needs a computer."
+      "Everything **works on a phone** except locking a file, which needs a computer."
     ]},
     {h:"Protect the original", body:[
       "The habits, from Data Carpentry and Broman and Woo:",
@@ -930,14 +924,14 @@ ICA.addUnit({
         "**No formulas or charts in the raw file.** Broman and Woo’s reason: if you keep opening it to calculate, sooner or later something gets typed into the data by accident.",
         "**Work on a copy**, and record every step you take there."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Pick one of your practice spreadsheets from this unit. In the Google Sheets app, open it, tap **⋮** and choose **Share & export → Make a copy** (on a computer: **File → Make a copy**). Name the copy with `_working` at the end. Expected: two files in your file list, the original and the working copy. From now on, change only the working copy."
     ]},
     {h:"See exactly what changed", body:[
       "Put a raw column and its cleaned version side by side, and let a formula compare them row by row. There is one trap. An ordinary comparison such as `=B2=C2` ignores capital letters, so it says `YES` and `Yes` are the same. `EXACT` compares every character, capitals included:",
       {ex:"     B (raw)              C (cleaned)   =B2=C2   =EXACT(B2,C2)\n2    Yes                  Yes           TRUE     TRUE\n3    \"yes \" (space)       Yes           FALSE    FALSE\n4    Prefer not to say    (blank)       FALSE    FALSE\n5    No                   No            TRUE     TRUE\n6    YES                  Yes           TRUE     FALSE", label:"Worked example: = misses a change that EXACT finds", mono:true},
       "`=COUNTIF(E2:E6, FALSE)` then counts the changed rows: **3**. The same count on the `=` column gives only 2, because it missed the change from YES to Yes.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes"},
+      {h:"Your turn 2"},
       "In your working copy (or a new sheet), type the raw values above in B2:B6 and the cleaned values in C2:C6. Leave C4 empty, and type the trailing space after `yes` in B3. In D2 type `=B2=C2` and in E2 type `=EXACT(B2, C2)`, then fill both down to row 6 (on a phone: select D2:E2, copy, select D3:E6 and paste). Expected: **TRUE, FALSE, FALSE, TRUE, TRUE** in D and **TRUE, FALSE, FALSE, TRUE, FALSE** in E. Then `=COUNTIF(E2:E6, FALSE)` should give **3**."
     ]},
     {h:"Write down every step", body:[
@@ -945,7 +939,7 @@ ICA.addUnit({
       {ex:"date        step                                         rows  why\n2026-05-12  Trimmed spaces in `answer`                    1     \"yes \" didn't match \"Yes\"\n2026-05-12  Changed YES to Yes                            1     one spelling per category\n2026-05-12  \"Prefer not to say\" → blank, reason column    1     missing-value rule (Lesson 6)", label:"A cleaning log", mono:true},
       "Unit 3 builds this into a full cleaning log ({{cleaning-log}}), and Units 8 and 9 do the same work with R, where the code itself is the record.",
       {tip:"A simple folder layout makes the flow clear to everyone: `raw/` for originals, `working/` for copies being cleaned, `output/` for exported files, and the README at the top."},
-      {h:"Your turn 3 · works on a phone · about 6 minutes"},
+      {h:"Your turn 3"},
       "Add a sheet called `notes` to your working copy, with the headers `date`, `step`, `rows`, `why`. Record the three changes from Your turn 2, one per row. Expected: three rows, and the `rows` column adds up to **3**, the same number your EXACT count gave."
     ]},
     {h:"Common misconceptions", body:[
@@ -973,13 +967,13 @@ ICA.addUnit({
     {id:"t3u2-l5-x8", after:3, type:"explain", q:"Explain why you should keep the raw data file untouched and do all your cleaning on a copy, recording each step as you go.", model:"The raw file is the only record of what was first collected. Suppose you clean that only copy and later find a mistake in your cleaning. You can’t tell what the original said or undo the damage. Instead, keep the raw file read-only and backed up. Work on a copy, with a note of every step. Then you can fix any error by going back to the raw file and redoing the steps. The notes also let others check exactly how the clean file was made.", points:["Says the raw file is the only record of the original values", "Explains that editing it makes mistakes impossible to undo", "Describes working on a copy and recording every step", "Says the steps can be redone or checked by others"]}
    ],
    apply:{intro:"Lock an original and set up folders for a small project. Locking a file **needs a computer**; on a phone, the copy and folders still work.", tasks:[
-     {t:"Protect your raw data (about 10 minutes)", how:{
+     {t:"Protect your raw data ", how:{
        win:["Windows 10 or 11: make a folder called `raw` and save your original workbook there.","In File Explorer, right-click the file → **Properties** → check **Read-only** → **OK**.","Open the file and try to save a change. Expected: the app says the file is read-only and offers to save a copy. Make your copy in a folder called `working`."],
        mac:["Make a folder called `raw` and save your original workbook there.","Select it in Finder, choose **File → Get Info**, and check **Locked**.","Duplicate it (**File → Duplicate**), move the copy to a folder called `working`, and do all further work there."],
        chromeos:["Open the original in Google Sheets and choose **File → Make a copy**; add `_working` to the name.","In the original, choose **Data → Protect sheets and ranges**, add the sheet, and set who can edit it to only you (or **Show a warning when editing this range**).","Do all further work in the copy."],
        phone:["In the Google Sheets app, open the original, tap **⋮** and choose **Share & export → Make a copy**. Add `_working` to the name.","Protecting a sheet (**Data → Protect sheets and ranges**) needs a browser. Until then, never edit the original.","**Phone only?** That is enough for now: the copy is where all changes go."]
      }},
-     {t:"Set up a project folder (works on a phone, about 10 minutes)", how:["In Google Drive (or File Explorer on a computer), make a folder for one small project with three folders inside: `raw`, `working`, `output`.","Put the original in `raw`, the working copy in `working`, and leave `output` empty for Lesson 11.","Add your README from Lesson 7 at the top of the project folder."], write:"Your folder names, and which file is in each"}
+     {t:"Set up a project folder", how:["In Google Drive (or File Explorer on a computer), make a folder for one small project with three folders inside: `raw`, `working`, `output`.","Put the original in `raw`, the working copy in `working`, and leave `output` empty for Lesson 11.","Add your README from Lesson 7 at the top of the project folder."], write:"Your folder names, and which file is in each"}
    ], proof:"A read-only (or untouched) original, a working copy, an EXACT comparison that found 3 changes, and a three-line cleaning log."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Formatting Data Tables in Spreadsheets”, section “Keeping track of your analyses”"}
@@ -997,7 +991,6 @@ ICA.addUnit({
    learn:[
     {h:"From dictionary to rule", body:[
       {lead:"Your data dictionary (Lesson 7) already says what each column may hold. [[data-validation|Data validation]] makes the spreadsheet check it while people type."},
-      "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. The Your turn tasks **work on a phone** in Google Sheets; the Apply tasks are easier on a computer.",
       "Digital Foundations Unit 9, lesson “Sort, filter, freeze and validate”, showed a dropdown list. Here are the other rules a dictionary suggests. Data Carpentry’s examples: household members must be a **whole number from 1 to 30** (a typed 90 is probably a slipped 9), and wall type must come **from a list**.",
       {table:[
         ["Dictionary says","Rule"],
@@ -1013,7 +1006,7 @@ ICA.addUnit({
         ["Google Sheets","**Data → Data validation → Add rule** (phone app: **⋮ → Data validation**)"],
         ["LibreOffice Calc","**Data → Validity** (Criteria, Input Help, Error Alert)"]
       ]},
-      {h:"Your turn 1 · works on a phone · about 15 minutes"},
+      {h:"Your turn 1"},
       "In Google Sheets, type `members` in C1. Select C2:C20 (on a phone: tap C2 and drag the blue dot at its corner down to C20) and add a validation rule: **Is between** 1 and 30. Under **Advanced options** (or **If the data is invalid**), choose **Reject the input**. Then type `31` in C2. Expected: **refused**. Type `12`: **accepted**. Type `2.5`: **accepted**, because “between 1 and 30” allows decimals. The next part fixes that.",
       "In Excel or LibreOffice, choose **Whole number** (LibreOffice: **Whole Numbers**) between 1 and 30 instead, and the 2.5 is refused too.",
       "**Is an option missing on your phone?** This lesson uses Data validation, Reject the input, Custom formula is and Dropdown from a range. Menus differ between phones and app versions. If your app doesn’t offer one of them, read the steps and the Expected results now. Do the task later on a computer."
@@ -1024,7 +1017,7 @@ ICA.addUnit({
       "**Unique IDs.** Select the ID cells starting from A2, then use a custom formula: `=COUNTIF($A$2:$A$500, A2)=1`. It is the duplicate check from Lesson 2, turned into a rule: an ID may appear only once.",
       "**How strict?** Excel’s error alert has three styles. **Stop** refuses the entry, **Warning** asks whether to continue, and **Information** just tells you. LibreOffice has the same three. Google Sheets either **rejects the input** or **shows a warning** and marks the cell. Use Stop for values that are always wrong (a member count of 0). Use Warning for values that are only unusual (a household of 25), so real cases can still be recorded.",
       "**Explain the rule.** An input message (Excel’s **Input Message** tab, LibreOffice’s **Input Help**) appears when someone selects the cell: “Whole number from 1 to 30: people who slept in the house last night.” It puts the dictionary in front of the person typing.",
-      {h:"Your turn 2 · works on a phone · about 18 minutes"},
+      {h:"Your turn 2"},
       "Add a sheet and rename it `lists` (as in Lesson 1, Your turn 2). The rule finds the list by this name, so check the spelling. Type `grass`, `muddaub`, `burntbricks`, `sunbricks`, `cement` in A2:A6. On your data sheet, type `wall_type` in D1, select D2:D20 and add a **Dropdown (from a range)** rule with `lists!A2:A6`, rejecting other input. Type `brick` in D2. Expected: **refused**. Choose `burntbricks` from the list instead: **accepted**.",
       "Then type `hh_id` in A1, select A2:A20, and add a **Custom formula is** rule: `=COUNTIF($A$2:$A$20, A2)=1`, rejecting other input. Type `H01` in A2 and `H01` again in A3. Expected: the second H01 is **refused**."
     ]},
@@ -1040,9 +1033,9 @@ ICA.addUnit({
       ]},
       {ex:"=AND(ISNUMBER(C2), C2>=1, C2<=30, C2=INT(C2))", label:"A check column for members in column C", mono:true},
       "`ISNUMBER(C2)` is TRUE only if C2 holds a number, so a blank gives FALSE. The other three parts test the range and whole numbers, as in the rule. Fill it down: every row that isn’t TRUE needs a look. (A text entry such as NA makes this formula show #VALUE!, which also needs a look.)",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "On a new sheet, type `members` in C1 and these values in C2:C6: `7`, `45`, `2.5`, (leave C5 empty), `12`. No rule this time: this is data that arrived some other way. In D2 type the check formula above and fill it down to D6 (on a phone: copy D2, select D3:D6 and paste). Expected: **TRUE, FALSE, FALSE, FALSE, TRUE**. Then `=COUNTIF(D2:D6, FALSE)` should give **3** rows to check.",
-      "**Extra practice · works on a phone · about 4 minutes.** Open the practice sheet (link below) and clear it if needed. Type `7`, `45`, `2.5`, `12` and `30` in A1:A5. In B1 type `=COUNTIF(A1:A5,\">30\")`. Expected: **1** (only 45 is above the limit). In B2 type `=COUNTIF(A1:A5,\">=30\")`. Expected: **2**, because 30 itself now counts. Your rule allows 30, so `\">30\"` is the right test.",
+      "**Extra practice.** Open the practice sheet (link below) and clear it if needed. Type `7`, `45`, `2.5`, `12` and `30` in A1:A5. In B1 type `=COUNTIF(A1:A5,\">30\")`. Expected: **1** (only 45 is above the limit). In B2 type `=COUNTIF(A1:A5,\">=30\")`. Expected: **2**, because 30 itself now counts. Your rule allows 30, so `\">30\"` is the right test.",
       {lab:"practice", t:"Extra practice: count values above a limit (practice sheet)"},
       {key:"Validation is a seatbelt, not a guarantee. Set rules before entry, and check after every paste or import."}
     ]},
@@ -1074,13 +1067,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Add rules to a small dataset, then find what slipped past them. Rules are **easier on a computer**; the phone app can use them once they exist. **Phone only?** Your turn 1 and 2 already practiced the main rules in the Sheets app.", tasks:[
-     {t:"Turn your dictionary into validation rules (about 20 minutes)", app:{
+     {t:"Turn your dictionary into validation rules ", app:{
        ms:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select the members cells (C2:C200). Choose **Data → Data Validation**. **Allow: Whole number**, **Data: between**, Minimum 1, Maximum 30.","On the **Input Message** tab, type a short help message. On the **Error Alert** tab, choose **Stop** and write a clear message. Click **OK**.","Select the wall-type cells. **Data → Data Validation** → **Allow: List**, **Source:** `=lists!$A$2:$A$6`.","Select the ID cells (A2:A200, starting from A2). **Allow: Custom**, **Formula:** `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID: expected, refused."],
        google:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Data validation → Add rule**. Choose **Custom formula is** and enter `=AND(C2>=1, C2<=30, C2=INT(C2))`. Under **Advanced options**, choose **Reject the input**, add help text, then **Done**.","Select the wall-type cells, **Add rule**, choose **Dropdown (from a range)** and enter `lists!A2:A6`.","Select A2:A200, **Add rule**, choose **Custom formula is** and enter `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID: expected, refused."],
        libre:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Validity**. On **Criteria**: **Allow: Whole Numbers**, **Data: valid range**, Minimum 1, Maximum 30.","On **Input Help**, add a title and message. On **Error Alert**, check **Show error message when invalid values are entered**, set **Action: Stop** and write a message. Click **OK**.","Select the wall-type cells. **Data → Validity** → **Allow: Cell range**, **Source:** `$lists.$A$2:$A$6`."],
        apple:["Numbers has no general validation rules, but its cell controls limit entries.","Select the wall-type cells. In the **Format** sidebar → **Cell**, set **Data Format** to **Pop-Up Menu** and enter the five wall types.","Select the members cells and set **Data Format** to **Stepper**, with **Minimum** 1, **Maximum** 30 and **Increment** 1. For unique IDs, use the COUNTIF helper column from Lesson 2."]
      }, write:"Which rules did you add, and which dictionary lines do they enforce?"},
-     {t:"Find what validation missed (about 10 minutes)", app:{
+     {t:"Find what validation missed ", app:{
        ms:["Type 45 in a spare cell, copy it, and paste it into a members cell **as values only** (**Home → Paste → Paste Values**). No error appears. (An ordinary paste would replace the rule in that cell, and then nothing gets circled.)","Desktop Excel: choose **Data → Data Validation** (click the small arrow) → **Circle Invalid Data**. Expected: the pasted 45 gets a red circle.","Fix it, then choose **Clear Validation Circles**."],
        google:["Type 45 in a spare cell, copy it, and paste it into a members cell with **Edit → Paste special → Values only**. Depending on your rule and version, Sheets may refuse it or mark it as invalid.","For a rule set to **Show a warning**, look for the marker in the cell’s corner.","Add the check column from the lesson in the next empty column, fill it down, and filter for FALSE. Expected: the 45 is flagged."],
        libre:["Type 45 in a spare cell, copy it, and paste it into a members cell with **Edit → Paste Special → Paste Only Numbers**. (An ordinary paste would replace the rule in that cell, and then nothing gets marked.)","Choose **Tools → Detective → Mark Invalid Data**. Expected: the 45 is circled.","Fix it, then choose **Tools → Detective → Remove All Traces**."],
@@ -1104,7 +1097,7 @@ ICA.addUnit({
    learn:[
     {h:"Why export to plain text", body:[
       {lead:"Data Carpentry’s fifth principle is to export cleaned data to a plain-text format. Digital Foundations Unit 9, lesson “Sharing data: CSV files and live sheets”, showed what a [[csv|CSV]] file keeps and loses."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Your turn 2 and the Apply task **need a computer**; the rest works on a phone.",
+      "Your turn 2 and the Apply task **need a computer**.",
       "Why plain text? Other programs may not open a spreadsheet app’s own format, or may read it differently. Different versions of one app can treat the same file differently. Many data archives, journals and funders ask for open formats. And a plain-text file can be opened with any text editor today and in decades to come.",
       {table:[
         ["Format","Between values","Good to know"],
@@ -1117,10 +1110,10 @@ ICA.addUnit({
       "A CSV holds **text**. When an app writes one, it turns each value into characters, and the usual choice is the text the cell **shows**. LibreOffice Calc calls this **Save cell content as shown**, and it is on by default. Excel’s CSV export also writes values as they are shown. So the format you chose for the screen becomes the data:",
       {ex:"Cell holds    Shown as        CSV contains\n1.26          1.3             1.3\n2026-04-03    03/04/2026      03/04/2026\n2026-04-03    2026-04-03      2026-04-03\n0412555019    0412555019      0412555019   (stored as text)", label:"Exported with LibreOffice Calc’s default settings", mono:true},
       "Digital Foundations Unit 9, lesson “Formats, rounding and codes”, showed that a format changes only the look, while ROUND changes the value. For export, decide on purpose: show all the decimals that were measured, or round the value itself.",
-      {h:"Your turn 1 · works on a phone · about 7 minutes"},
+      {h:"Your turn 1"},
       "Open the Formula Lab challenge “Round, don’t just hide”. If the formula bar already holds a formula, empty it first (tap ⌫ until it is empty, or touch and hold the text, choose **Select all** and tap ⌫ once). Type `=AVERAGE(B2:B7)` and tap **Check**. The lab says “Not quite”, because the challenge wants a rounded value. That is expected: read the answer cell, **4.166666667**. Empty the bar again, then solve the challenge with `=ROUND(AVERAGE(B2:B7),1)`. Expected: **4.2**, and the lab says it works. A CSV written from the first cell holds whatever the cell shows; from the second, it holds 4.2 because the value itself is 4.2. Use your browser’s Back button to return.",
       {lab:"fl-round", t:"Your turn 1: round the value itself"},
-      {h:"Your turn 2 · needs a computer · about 12 minutes"},
+      {h:"Your turn 2 · needs a computer"},
       "In LibreOffice Calc or Excel on your computer, type `1.26` in A1 and format it to show one decimal. Type `2026-04-03` in B1 and format it as day/month/year. In C1 type `'0412` (the apostrophe keeps it as text). Save a copy as CSV (Apply task 1 gives the steps), then open the file in Notepad (Windows 10 or 11: press the Windows key and type Notepad) or in TextEdit on a Mac.",
       "Expected: **1.3,03/04/2026,0412**. Now change A1 to show two decimals and B1 to yyyy-mm-dd, save again, and look. Expected: **1.26,2026-04-03,0412**. (Google Sheets may write the file differently; note what yours wrote.)",
       "**Phone only?** Read the worked example above instead. It shows what LibreOffice wrote in the same test."
@@ -1135,7 +1128,7 @@ ICA.addUnit({
       "**Separators and decimal marks.** Where the decimal mark is a comma, Excel for Windows writes semicolons between values, following the region settings. A comma-separated file opened on such a computer may end up all in column A. Neither file is broken: choose the separator when you import, and say which one you used in the README.",
       "**Encoding.** A text file stores letters as bytes, and the encoding is the code that links them. Choose [[utf-8|UTF-8]], which can store every script: in desktop Excel, **CSV UTF-8 (Comma delimited)**; in LibreOffice, the **Unicode (UTF-8)** character set. Excel’s older **CSV (Comma delimited)** option uses a region-based encoding, so names in other scripts can be damaged. A UTF-8 file read with the wrong encoding shows garbled text, such as `SÃ¸ren` for Søren.",
       {tip:"Excel’s CSV UTF-8 starts the file with an invisible marker called a [[byte-order-mark|byte-order mark]] (BOM). Most programs ignore it. If your first column name arrives as `ï»¿hh_id`, that marker is the reason: import the file again and choose UTF-8."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Write a small CSV by hand, in a notes app. The dictionary says: comma between values, a dot as the decimal mark, dates as YYYY-MM-DD, missing = NA. Write a header line `hh_id,name,weight_kg,interview_date` and two rows: H01, Zoë, 62.5 kg, interviewed 3 April 2026; and H02, Søren, weight not recorded, interviewed 5 April 2026. The answer is at the start of the next part, after two Try questions."
     ]},
     {h:"Before you share: a checklist", body:[
@@ -1187,7 +1180,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Export a CSV from your working copy and check it. This task **needs a computer**, because you open the file in a text editor. **Phone only?** In the Google Sheets app, tap **⋮ → Share & export → Save as** and look for CSV (menu names vary by version). Then compare your file list with the checklist items you can see.", tasks:[
-     {t:"Export a CSV that says what you mean (needs a computer, about 20 minutes)", app:{
+     {t:"Export a CSV that says what you mean (needs a computer)", app:{
        ms:["In the working copy, format dates as `yyyy-mm-dd` ([[kbd:Ctrl]] + [[kbd:1]] → **Custom**) and show full decimals.","Desktop: **File → Save a Copy** (or **Save As**) → **CSV UTF-8 (Comma delimited)**. Excel for the web: **File → Export → Download this sheet as CSV**.","Open the file in Notepad and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
        google:["Format dates with **Format → Number → Custom date and time** as year-month-day, and show full decimals.","Choose **File → Download → Comma Separated Values (.csv)** (or **Tab Separated Values (.tsv)**).","Open the file in Notepad (or another plain-text editor) and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
        libre:["Format dates with **Format → Cells → Numbers → Date** (the 1999-12-31 style) and show full decimals.","**File → Save As**, choose **Text CSV (.csv)** and check **Edit filter settings**. Keep the format, then choose **Unicode (UTF-8)**, the field delimiter, and notice **Save cell content as shown**.","Open the file in Notepad (or another plain-text editor) and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],

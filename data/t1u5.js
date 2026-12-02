@@ -27,7 +27,6 @@ ICA.addUnit({
    learn:[
     {h:"Footprints you leave on purpose, and by accident", body:[
       {lead:"Every time you go online you leave traces. You choose to leave some of them. Many you never see."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. The practice times allow for typing on a phone, which is slower than most people expect.",
       "Imagine walking across a beach. You might write your name in the sand on purpose. But you also leave a footprint with every step, without thinking about it. Someone could follow those footprints and see where you went and where you stopped.",
       "Your [[digital-footprint|digital footprint]] is the same idea online: the record of what you do, and what can be worked out from it. It has two parts, an active one and a passive one.",
       {list:[
@@ -42,7 +41,7 @@ ICA.addUnit({
         ["Tomás joins a running club’s chat group","His name, number and messages","Who he talks to, how often, and from where"]
       ]},
       {key:"Your active footprint is what you say. Your passive footprint is what can be seen and guessed. For most people, the passive part is much larger."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Think of three things you did online today or yesterday, for example a message, a search and a video. In a notes app or on paper, write each one with two parts. First, what you **chose** to share (active). Second, what was **recorded** without you choosing (passive). A model answer to compare with comes after the next question."
     ]},
     {h:"What apps and websites collect", body:[
@@ -57,7 +56,7 @@ ICA.addUnit({
       "The word **inferred** means “worked out from other facts”. The inferred row surprises most people. You never told a shop you were expecting a baby, but a pattern of purchases can suggest it. Inferences can also be wrong, and you usually can’t see them. This is one reason the laws in Lesson 6 let you ask what an organization holds about you.",
       {fig:'<svg viewBox="0 0 340 304"><defs><marker id="t1u5l1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="87" y="32" text-anchor="middle">Provided</text><text class="s" x="87" y="54" text-anchor="middle">you type or upload it</text><text class="s" x="87" y="74" text-anchor="middle">name, posts, photos</text><rect class="d-gold" x="174" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="253" y="32" text-anchor="middle">Observed</text><text class="s" x="253" y="54" text-anchor="middle">recorded as you use it</text><text class="s" x="253" y="74" text-anchor="middle">pages, taps, location</text><path class="d-ink" d="M87 94 L140 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><path class="d-ink" d="M253 94 L200 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-rose" x="40" y="140" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="164" text-anchor="middle">Inferred</text><text class="s" x="170" y="186" text-anchor="middle">guesses that software</text><text class="s" x="170" y="202" text-anchor="middle">works out from both</text><path class="d-ink" d="M170 210 L170 236" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-panel" x="8" y="240" width="324" height="56" rx="10" stroke-width="2"/><text class="s" x="170" y="262" text-anchor="middle">“probably a parent” · “likes running”</text><text class="s" x="170" y="282" text-anchor="middle">can be wrong, and you rarely see them</text></svg>', alt:"Two boxes at the top: Provided data, which you type or upload, such as your name, posts and photos; and Observed data, recorded as you use a service, such as pages, taps and location. Arrows from both lead to a third box: Inferred data, guesses that software works out from both. Below it, examples: “probably a parent”, “likes running”. They can be wrong, and you rarely see them.", cap:"Three kinds of personal data. The guesses at the bottom are made from the other two."},
       {ex:"Priya installs a free fitness app. In one week it records these things.\nProvided: her email address and her age.\nObserved: her step counts, her running routes, and the times she opens the app.\nInferred: she runs early in the morning near one park, and is “likely interested in sports nutrition”.\nThe running routes alone show roughly where she lives, because they start and end at her home.", label:"Worked example: one free app, one week", mono:true},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Both app stores show a short summary of what an app says it collects, called a **privacy label**. Read the label of one app you use every day.",
       {ol:[
         "**iPhone:** open the **App Store** and find the app. Scroll down to **App Privacy** and tap **See Details**. The data is sorted under up to three headings: **Data Used to Track You**, **Data Linked to You** and **Data Not Linked to You**.",
@@ -72,7 +71,7 @@ ICA.addUnit({
       "Most people-search sites let you ask them to remove your listing for free (Lesson 11 shows the steps). The FTC warns that listings can come back when public records change, so check again every few months.",
       {h:"Old accounts are part of your footprint too"},
       "A shop or forum you used years ago may still hold your name, email address, password and order history. If that company is hacked, your old details can leak. Closing accounts you no longer use makes your footprint smaller. Download anything you want to keep first.",
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Search for yourself, the way a stranger would. Use a **private window**: a browser window that doesn’t use your history or your sign-ins, so the results aren’t tailored to you. Lesson 3 explains private windows in detail.",
       {ol:[
         "Open a private window. **Chrome:** tap More (⋮ on Android, … on iPhone), then **New Incognito tab**. **Safari on iPhone:** tap More (…), or touch and hold the Tabs button (two squares), then **New Private Tab**.",
@@ -138,8 +137,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Make your footprint a little smaller. Both tasks use your own accounts and need nothing new.", tasks:[
-     {t:"Close one account you no longer use (works on a phone, about 15 minutes)", how:["In your email, search for words such as **welcome**, **verify your email** or **your new account**. Old sign-up emails show the services you joined.","Choose one service you no longer use. Sign in, and download anything you want to keep, such as photos, messages or receipts.","In the account settings, look for **Delete account** or **Close account**. It is often under **Account**, **Privacy** or **Your data**. If you can’t find it, search the service’s help pages for “delete account”.","**Expected:** a message or email confirming the request. Some services wait a few weeks before they delete everything, so you can change your mind."], write:"The account you closed, or the one you plan to close"},
-     {t:"Search for your email address and phone number (works on a phone, about 5 minutes)", how:["In a private window, search for your email address in quotes, then your phone number in quotes.","Note any site that shows them: an old forum, a club list, a people-search site.","If it is your own old profile, sign in and remove the detail. If it is someone else’s site, Lesson 11 shows how to ask them to remove it."], write:"What turned up for your email address and phone number"}
+     {t:"Close one account you no longer use", how:["In your email, search for words such as **welcome**, **verify your email** or **your new account**. Old sign-up emails show the services you joined.","Choose one service you no longer use. Sign in, and download anything you want to keep, such as photos, messages or receipts.","In the account settings, look for **Delete account** or **Close account**. It is often under **Account**, **Privacy** or **Your data**. If you can’t find it, search the service’s help pages for “delete account”.","**Expected:** a message or email confirming the request. Some services wait a few weeks before they delete everything, so you can change your mind."], write:"The account you closed, or the one you plan to close"},
+     {t:"Search for your email address and phone number", how:["In a private window, search for your email address in quotes, then your phone number in quotes.","Note any site that shows them: an old forum, a club list, a people-search site.","If it is your own old profile, sign in and remove the detail. If it is someone else’s site, Lesson 11 shows how to ask them to remove it."], write:"What turned up for your email address and phone number"}
    ], proof:"A private note of what a stranger can find about you online, two surprising items from one app’s privacy label, and one old account closed or planned for closing."},
    read:[
      {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Internet and Web Privacy” and “Posting on Social Media”"}
@@ -157,7 +156,6 @@ ICA.addUnit({
    learn:[
     {h:"Trackers, and the code that runs them", body:[
       {lead:"A web page is more than words and pictures. It also contains code: instructions that your browser carries out."},
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice: three Your turn tasks in the **Web Lab**, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**. Typing code on a phone is slow at first, and the times allow for that.",
       "A small program inside a web page is called a **script**. Most scripts are written in [[javascript|JavaScript]], the programming language that every browser can run. Scripts make pages do things: open a menu when you tap it, check a form, play a video.",
       "Many pages also load scripts from **other companies**. Two kinds are very common. **Analytics** scripts count visitors and record what they do on the site. **Ad network** scripts belong to companies that place ads on thousands of different websites.",
       "A [[tracker]] is anything that records what you do so it can be linked together later, often across many websites and apps. Most trackers are scripts, images or IDs that belong to analytics and advertising companies, not to the site you are visiting.",
@@ -175,7 +173,7 @@ ICA.addUnit({
         "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. The Lab shows it under **Console output**. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read.",
         "`<\/script>` ends the script."
       ]},
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       {lab:"wl-first-page", t:"Open **Your first page**"},
       "If your keyboard types curly quotes “ ”, switch them to straight quotes `\"` or the code won’t run.",
       {ol:[
@@ -189,7 +187,7 @@ ICA.addUnit({
     {h:"Why some cookies can follow you", body:[
       "**Check your guess.** You still see `Cookies: visits=1`. Your code no longer makes a cookie, but the browser kept the one from before and gave it back to the page. This is how a site recognizes you on your next visit.",
       "A cookie stays until it expires. A real site usually gives each cookie a lifetime with `max-age`, the number of seconds to keep it. One year is 365 × 24 × 60 × 60 = 31,536,000 seconds, a common choice. A `max-age` of 0 means “delete it now”.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Type this new line just above the `console.log` line, then press **Check**.",
       {code:'document.cookie = "visits=1; max-age=0";', lang:"js", label:"Type this line above console.log"},
       "**Expected:** `Cookies: ` with nothing after it. The browser has deleted the cookie. Clearing cookies in your browser’s settings does the same thing for many sites at once.",
@@ -206,7 +204,7 @@ ICA.addUnit({
       "`<img>` shows an image. `src` says where to download it from. The `?id=8841` part is a label that the shop gave to **this one email**, sent to you. When your email app downloads the image, the shop’s computer records: “email 8841 was opened, at this time, from this [[ip-address|IP address]]”. The width and height of 1 make it a single dot that you never notice.",
       {h:"Device fingerprinting"},
       "[[fingerprinting|Device fingerprinting]] stores nothing on your device. Instead, a script reads many small details that your browser shares with every site anyway: screen size, language, time zone, fonts, browser version. Each detail is shared by millions of people. The **combination** can be unusual enough to pick out one device, like recognizing a person by height, coat, walk and voice together. Clearing cookies doesn’t remove a fingerprint.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "See part of your own fingerprint. In your scratch page, delete the old script (keep the garden heading and paragraph), and type this one instead. Then press **Check**.",
       {code:'<script>\nconsole.log(screen.width);\nconsole.log(screen.height);\nconsole.log(navigator.language);\n<\/script>', lang:"html", label:"Type this script", weblab:"wl-first-page"},
       "`screen.width` and `screen.height` are your screen’s size, measured the way the browser measures it. `navigator.language` is the language your browser asks for. **Expected:** three lines under **Console output**. On a phone that is 390 wide, set to US English, they are:",
@@ -261,13 +259,13 @@ ICA.addUnit({
     {id:"t1u5-l1-x8", after:4, type:"explain", q:"Rahul looks at running shoes on an online shop. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The shop, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
    ],
    apply:{intro:"Use what you learned on your own devices: stop email pixels from reporting back, and look at the cookies one real site has stored.", tasks:[
-     {t:"Stop email images loading by themselves (works on a phone, about 10 minutes)", how:{
+     {t:"Stop email images loading by themselves", how:{
        phone:["**Gmail app (Android or iPhone):** tap Menu (☰) → **Settings**, then tap your account. Tap **Images** (on Android it is under **Data usage**) and choose the option that asks first, such as **Ask before showing** or **Ask before displaying external images**.","**Mail app on iPhone:** open **Settings → Apps → Mail → Privacy Protection** (on older iOS, **Settings → Mail → Privacy Protection**). Turn on **Protect Mail Activity**. Mail then downloads images privately, so senders can’t see when you open an email.","**Expected (Gmail):** marketing emails now show a link such as **Show pictures** or **Display images** instead of the pictures. Tap it only for senders you trust."],
        win:["**Gmail in a browser:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes** at the bottom.","**Expected:** marketing emails show a **Display images below** link instead of the pictures."],
        mac:["**Mail app:** choose **Mail → Settings → Privacy** and turn on **Protect Mail Activity**.","**Gmail in a browser:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes**."],
        chromeos:["**Gmail in Chrome:** click Settings (the gear) → **See all settings**. In **Images**, choose **Ask before displaying external images**, then click **Save Changes** at the bottom.","**Expected:** marketing emails show a **Display images below** link instead of the pictures."]
      }, write:"Which email app you changed, and what a marketing email looks like now"},
-     {t:"Look at the cookies one site has stored (works on a phone, about 5 minutes)", how:{
+     {t:"Look at the cookies one site has stored", how:{
        phone:["**Chrome on Android:** open a news or shopping site. Tap the icon at the left of the address bar (**Page info**), then **Cookies and site data**.","**Safari on iPhone:** open **Settings → Apps → Safari → Advanced → Website Data** (on older iOS, **Settings → Safari → Advanced → Website Data**). It lists the sites that have stored data on your phone.","**Expected:** a number of cookies or sites, often more than you would guess. You can delete them there if you want."],
        win:["**Chrome or Edge:** open a news or shopping site. Click the icon at the left of the address bar, then **Cookies and site data** (Edge: **Cookies**).","**Expected:** a count of cookies, often from several companies besides the site you opened."],
        mac:["**Safari:** choose **Safari → Settings → Privacy → Manage Website Data** and search for the site.","**Chrome:** click the icon at the left of the address bar, then **Cookies and site data**."],
@@ -289,7 +287,6 @@ ICA.addUnit({
    learn:[
     {h:"What your browser does by default", body:[
       {lead:"Your browser decides which cookies and trackers it accepts before you change anything. The browsers don’t all decide the same way."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**.",
       "Most browsers now have **tracking protection**: settings that block or limit trackers from other companies. As of late 2026, the defaults differ:",
       {table:[
         ["Browser","Third-party cookies, by default"],
@@ -300,7 +297,7 @@ ICA.addUnit({
       ]},
       "Chrome is the most used browser in the world, so third-party cookies still work for a large share of people. If you use Chrome, the setting below is worth a minute.",
       {warn:"Blocking third-party cookies helps, but it doesn’t make you invisible. Fingerprinting, pixels and signing in still work (Lesson 2). Think of it as closing one door, not locking the house."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Find your browser’s setting, and write down what it says now.",
       {ol:[
         "**Chrome on Android:** tap More (⋮) → **Settings → Privacy and security → Third-party cookies**. On some versions it is under **Settings → Site settings → Third-party cookies**.",
@@ -320,7 +317,7 @@ ICA.addUnit({
         ["**Manage**, **Settings** or **Options**","A list of switches, often with some turned on already. Turn off what you don’t want, then tap **Save** or **Confirm choices**."]
       ]},
       "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. That design is on purpose. Lesson 10 shows other designs like it. You can take the small link.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Most sites also let you change your choice later. Open a news or shopping site you use. Scroll to the very bottom of the page and look for a link such as **Cookie settings**, **Privacy choices** or **Manage cookies**.",
       {ol:[
         "Tap the link. A panel opens with your current choices.",
@@ -340,7 +337,7 @@ ICA.addUnit({
         ["Help on a shared or borrowed computer","Delete files you downloaded or bookmarks you saved"]
       ]},
       "Good uses: checking your email on a library computer, buying a surprise present on a shared family laptop, or seeing search results that aren’t shaped by your own history.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Open a private tab. **Chrome:** More (⋮ or …) → **New Incognito tab**. **Safari on iPhone:** tap More (…), or touch and hold the Tabs button (two squares), then **New Private Tab**. In Safari the address bar turns dark.",
         "In it, open a site you are normally signed in to, such as your email.",
@@ -382,13 +379,13 @@ ICA.addUnit({
     {id:"t1u5-l2-x8", after:3, type:"explain", q:"Your cousin uses Incognito mode because he thinks it hides what he does online. Explain what private browsing actually protects him from, and what it doesn’t.", size:"2–3 sentences", hint:"Who else can see your browsing: people on your device, or others along the way?", model:"Private browsing protects you from other people who use the same device. When you close the window, it forgets that session’s history, cookies and site data, and it starts signed out of your accounts. It doesn’t hide your activity from the websites you visit, from your school’s or employer’s network, or from your internet provider. It doesn’t stop fingerprinting or tracking once you sign in. Files you download and bookmarks you save are kept too.", points:["Says it protects against other people using the same device", "Says it forgets history and cookies when the window closes", "Says websites, networks or the internet provider can still see the activity", "Mentions that sign-ins, fingerprinting or downloads still give you away"]}
    ],
    apply:{intro:"Do the same on the computer you use, so both your devices make the same choices.", tasks:[
-     {t:"Set tracking protection on your computer’s browser (needs a computer, about 10 minutes)", how:{
+     {t:"Set tracking protection on your computer’s browser (needs a computer)", how:{
        win:["These steps work on Windows 10 and Windows 11.","**Chrome:** More (⋮) → **Settings → Privacy and security → Third-party cookies**. Choose **Block third-party cookies** if you want to.","**Edge:** Settings and more (…) → **Settings → Privacy, search, and services → Tracking prevention**. **Balanced** is the default; **Strict** blocks more.","**Firefox:** Menu (☰) → **Settings → Privacy & Security**. Check that **Enhanced Tracking Protection** is **Standard** or **Strict**.","**Expected:** the option you chose stays selected when you open the page again."],
        mac:["**Safari:** **Safari → Settings → Privacy**. Check that **Prevent cross-site tracking** is on.","**Chrome**, **Edge** or **Firefox:** the same steps as on Windows."],
        chromeos:["**Chrome:** More (⋮) → **Settings → Privacy and security → Third-party cookies**, and choose the option you want."],
        phone:["If you have no computer, you did this already in Your turn 1. If you use two browsers on your phone, check the other one too."]
      }, write:"Each browser you use, and its setting now"},
-     {t:"Open a private window on your computer (needs a computer, about 5 minutes)", how:{
+     {t:"Open a private window on your computer (needs a computer)", how:{
        win:["**Chrome or Edge:** press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:N]]. **Firefox:** [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:P]].","Notice that you are signed out of your usual sites.","Close the window and check that its pages are not in your normal history ([[kbd:Ctrl]] + [[kbd:H]])."],
        mac:["**Safari or Chrome:** press [[kbd:⌘]] + [[kbd:Shift]] + [[kbd:N]]. **Firefox:** [[kbd:⌘]] + [[kbd:Shift]] + [[kbd:P]].","Notice that you are signed out of your usual sites.","Close the window and check your normal history."],
        chromeos:["Press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:N]].","Notice that you are signed out of your usual sites.","Close the window and check that its pages are not in your normal history ([[kbd:Ctrl]] + [[kbd:H]])."],
@@ -411,7 +408,6 @@ ICA.addUnit({
    learn:[
     {h:"Start with the accounts that know the most", body:[
       {lead:"A handful of big accounts hold most of your data. Each one has a guided privacy review. Twenty minutes in them does more than hours of worrying."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, except one Apply step for your computer.",
       "Think of these reviews like a home safety check. Walk through each room once, decide what should be locked, and then look again only now and then. Most large providers offer a [[two-step-privacy-checkup|privacy checkup]]: a step-by-step tour of the settings that matter most.",
       {table:[
         ["Account","Where to find the review","What it helps you check"],
@@ -421,7 +417,7 @@ ICA.addUnit({
         ["Meta (Facebook, Instagram)","**Privacy Checkup** in Facebook’s **Settings & privacy**, and **Accounts Center**","Who sees your posts and profile, how people find you, ad preferences"]
       ]},
       "Menu names change often. If a path doesn’t match exactly, search the provider’s help pages for “privacy checkup”, or open the account’s **Privacy** or **Data & privacy** section.",
-      {h:"Your turn 1 · works on a phone · about 10 minutes"},
+      {h:"Your turn 1"},
       "Run the review of your main account. Most people use a Google Account; if yours is Microsoft or Apple, use its row in the table instead.",
       {ol:[
         "Open **myaccount.google.com** in your browser (or, on Android, **Settings → Google → Manage your Google Account**).",
@@ -439,7 +435,7 @@ ICA.addUnit({
         ["**Auto-delete**","Activity older than a period you choose, such as 3 months, is removed automatically."]
       ]},
       {ex:"Fatima uses Google Maps every day and likes its suggestions, so she keeps Web & App Activity on, with auto-delete after 3 months. She never watches YouTube on her account, so she turns YouTube History off. She doesn’t want a record of where she goes, so she leaves Google Maps Timeline off (Lesson 5). Three histories, three different choices.", label:"Worked example: choosing what is worth keeping"},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "Open the history you use most, for example **Web & App Activity** (from Privacy Checkup, or at **myactivity.google.com**).",
         "Look for **Auto-delete** and choose a period, such as 3 months.",
@@ -463,7 +459,7 @@ ICA.addUnit({
         ["Windows 11","**Settings → Privacy & security → Recommendations & offers**: turn off the advertising ID setting"],
         ["Facebook and Instagram","**Accounts Center → Ad preferences**"]
       ]},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "**iPhone:** open **Settings → Privacy & Security → Tracking** and turn off **Allow Apps to Request to Track**.",
         "**Android:** open **Settings** and search for **Ads**. Open it, tap **Delete advertising ID**, and confirm.",
@@ -534,8 +530,8 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Repeat the most useful steps for your second account and your computer.", tasks:[
-     {t:"Review a second account (works on a phone, about 15 minutes)", how:["**Microsoft:** go to **account.microsoft.com/privacy** and look at each kind of activity. Clear anything you don’t want kept.","**Meta:** in Facebook, open **Settings & privacy** and run **Privacy Checkup**. In **Accounts Center**, open **Ad preferences**.","**Apple:** on iPhone, open **Settings → Privacy & Security → App Privacy Report**. If it is off, turn it on and look again in a week.","Other providers: look for **Privacy**, **Data & privacy** or **Your data** in the account settings."], write:"The account you reviewed, and one thing you changed"},
-     {t:"Turn off the advertising ID on your computer (needs a computer, about 5 minutes)", how:{
+     {t:"Review a second account", how:["**Microsoft:** go to **account.microsoft.com/privacy** and look at each kind of activity. Clear anything you don’t want kept.","**Meta:** in Facebook, open **Settings & privacy** and run **Privacy Checkup**. In **Accounts Center**, open **Ad preferences**.","**Apple:** on iPhone, open **Settings → Privacy & Security → App Privacy Report**. If it is off, turn it on and look again in a week.","Other providers: look for **Privacy**, **Data & privacy** or **Your data** in the account settings."], write:"The account you reviewed, and one thing you changed"},
+     {t:"Turn off the advertising ID on your computer (needs a computer)", how:{
        win:["**Windows 10:** open **Settings → Privacy → General**. Turn off **Let apps use advertising ID to make ads more interesting to you based on your app activity**.","**Windows 11:** open **Settings → Privacy & security → Recommendations & offers**. Turn off the advertising ID setting.","**Expected:** the switch shows **Off**. Microsoft says you will see the same number of ads."],
        mac:["Open **System Settings → Privacy & Security → Apple Advertising** and turn off **Personalized Ads**."],
        chromeos:["A Chromebook uses your Google Account’s ad settings. Open **myadcenter.google.com** and choose whether ads are personalized."],
@@ -557,13 +553,12 @@ ICA.addUnit({
    learn:[
     {h:"Location: the most revealing data", body:[
       {lead:"A record of where your phone has been shows where you live, work, worship, get medical care and sleep."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply tasks. Everything **works on a phone**, except one Apply step for your computer.",
       "Your device’s [[location-services|location services]] work out where you are from GPS satellites, nearby Wi-Fi networks and cell towers. Then they share that position with the apps you allow. For each app you choose:",
       {list:[
         "**When.** **While using the app** shares your location only when the app is open on screen. **Always** shares it in the background too. **Never** shares nothing. Use “always” only for apps that really need it in the background, such as a family-safety app that shows relatives where you are. A navigation app needs only **while using**, because it is open on screen while it gives you directions.",
         "**How exact.** **Precise** location is your exact spot. **Approximate** is a general area of a few kilometers, enough for a weather forecast. iPhone and Android both let you turn precise location off for one app."
       ]},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "**iPhone:** open **Settings → Privacy & Security → Location Services**. Each app shows **Never**, **Ask Next Time**, **While Using** or **Always**.",
         "**Android:** open **Settings → Location → App location permissions** (on some phones, **Settings → Location → App permissions**). Apps are grouped under **Allowed all the time**, **Allowed only while in use** and **Not allowed**.",
@@ -580,7 +575,7 @@ ICA.addUnit({
       ]},
       "On iPhone, **Safety Check** (in **Settings → Privacy & Security**) shows every person and app you share information with, and lets you stop sharing one at a time. Its **Emergency Reset** stops all sharing at once.",
       {warn:"If you think someone may be secretly tracking your phone or accounts, for example a current or former partner, changing settings can alert them. Organizations that support people facing domestic abuse can help you plan safely first."},
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       {ol:[
         "**iPhone:** open the **Find My** app and tap **People**. (Also check **Settings → Privacy & Security → Safety Check → Manage Sharing & Access** if you want a full list.)",
         "**Android:** open **Google Maps**, tap your profile picture, then **Location sharing**.",
@@ -597,7 +592,7 @@ ICA.addUnit({
         "**Stop saving location** in photos you will mostly share. On iPhone: **Settings → Privacy & Security → Location Services → Camera → Never**. On Android, turn off the location option in your Camera app’s settings (often called **Save location** or **Location tags**).",
         "**Remove it on a computer.** Windows 10 and 11: right-click the photo → **Properties → Details → Remove Properties and Personal Information**. Mac **Photos**: select the photos, then **Image → Location → Hide Location**."
       ]},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       {ol:[
         "Take a test photo of something ordinary, like a cup.",
         "Open it in your photo app and look at its details. **iPhone Photos:** swipe up on the photo. **Google Photos:** swipe up. **Samsung Gallery:** swipe up, or tap ⋮ → **Details**.",
@@ -651,13 +646,13 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Finish the location review on your computer, and make a lasting choice about your camera.", tasks:[
-     {t:"Review location access on your computer (needs a computer, about 5 minutes)", how:{
+     {t:"Review location access on your computer (needs a computer)", how:{
        win:["**Windows 10:** open **Settings → Privacy → Location**. **Windows 11:** open **Settings → Privacy & security → Location**.","Check whether location is on, then which apps can use it. Turn off any that don’t need it.","**Expected:** only apps such as Maps or Weather keep access, if any."],
        mac:["Open **System Settings → Privacy & Security → Location Services**. Review the app list and turn off any that don’t need it."],
        chromeos:["Open **Settings → Privacy and security → Privacy controls** and review **Location access** (wording varies by ChromeOS version)."],
        phone:["If you have no computer, check a tablet or second phone if you have one, using Your turn 1."]
      }},
-     {t:"Decide whether your camera saves location (works on a phone, about 5 minutes)", how:{
+     {t:"Decide whether your camera saves location", how:{
        phone:["**iPhone:** **Settings → Privacy & Security → Location Services → Camera**. Choose **Never** if you share most photos, or **While Using** if you like seeing your photos on a map and will share without location.","**Android:** open the **Camera** app, tap its settings (often a gear icon), and find **Save location** or **Location tags**. Turn it on or off.","Take a new test photo and check its details, as in Your turn 3."],
        all:["Do this on the phone you take photos with."]
      }, write:"Your camera’s location setting now, and why you chose it"}
@@ -678,7 +673,6 @@ ICA.addUnit({
    learn:[
     {h:"Why data-protection laws exist", body:[
       {lead:"Lessons 1 to 5 showed how much is collected about you. Data-protection laws are the rules organizations must follow when they do it, and the rights you can use to check on them."},
-      "**Time for this lesson:** about 15 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "Imagine a library that lends your diary to strangers. You’d want rules: what it may keep, who it may show, how long it may hold it, and a way for you to see what it has. Data-protection laws do that for [[personal-data|personal data]].",
       "This lesson uses the European Union’s **General Data Protection Regulation** ([[gdpr|GDPR]]) as its main example. It is detailed, many countries copied parts of it, and it affects services used around the world. Other countries’ laws differ, sometimes a lot. This is general information, not legal advice.",
       {h:"Three words to know"},
@@ -708,7 +702,7 @@ ICA.addUnit({
         ["Unambiguous","A clear action from you","The box was already checked for you"]
       ]},
       {key:"You can withdraw consent at any time, and the GDPR says withdrawing must be as easy as giving it."},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "Withdraw one consent you no longer want. Find a marketing email you didn’t ask for, from a shop or service you know (not a suspicious one).",
       {ol:[
         "Scroll to the very bottom of the email and tap **Unsubscribe** (some say **Manage preferences** or **Email settings**).",
@@ -757,10 +751,10 @@ ICA.addUnit({
         ["Canada","PIPEDA, plus provincial laws","Rights to see and correct your data"]
       ]},
       {tip:"Even where no strong law covers you, large international services often offer the same download and deletion tools everywhere. Building one system is simpler than building many."},
-      {h:"Your turn 2 · works on a phone · about 8 minutes"},
+      {h:"Your turn 2"},
       "Find the data-protection authority for the country where you live, using the steps above. Open its website.",
       "**Expected:** an official site (often with a government address) with pages for the public. Write down the authority’s name, and whether it has a complaint form or template letters. If your country has no authority, write down the name of its consumer-protection office instead.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "A shop keeps sending Mei marketing texts. Write two or three sentences she could send to object to direct marketing. Don’t name a law, so the message works in any country. A model answer comes after the next two questions."
     ]},
     {h:"Common misconceptions", body:[
@@ -811,7 +805,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Keep what you found today where you can find it again.", tasks:[
-     {t:"Save your authority’s details (works on a phone, about 10 minutes)", how:["On your authority’s website, find the page for the public about your rights.","Save the link, the complaint form’s link, and any template letters.","Read the page about one right you might use: access, correction or erasure. Note one thing that is different from the GDPR, or say that it is similar."], write:"Your authority’s name, its website, and one right it explains"}
+     {t:"Save your authority’s details", how:["On your authority’s website, find the page for the public about your rights.","Save the link, the complaint form’s link, and any template letters.","Read the page about one right you might use: access, correction or erasure. Note one thing that is different from the GDPR, or say that it is similar."], write:"Your authority’s name, its website, and one right it explains"}
    ], proof:"You withdrew one marketing consent, you know which data-protection law and authority apply to you, and you wrote an objection to direct marketing."},
    read:[
      {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy” (including “Minimal Data Collection from Customers”)"},
@@ -830,7 +824,7 @@ ICA.addUnit({
    learn:[
     {h:"Reading a privacy policy in five minutes", body:[
       {lead:"Privacy policies are long, but you don’t need to read every word."},
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**. A data download can take a few hours or days to arrive.",
+      "A data download can take a few hours or days to arrive.",
       "A [[privacy-policy|privacy policy]] (or privacy notice) is the document where an organization says what personal data it collects and why. Look for the answers to six questions:",
       {ol:[
         "**Who** is responsible, and how do I contact them (or their Data Protection Officer)?",
@@ -842,7 +836,7 @@ ICA.addUnit({
       ]},
       "Search the page instead of scrolling. On a phone, open the browser menu and choose **Find in page**. On a computer, press [[kbd:Ctrl]] + [[kbd:F]] (Mac: [[kbd:⌘]] + [[kbd:F]]). Search for **sell**, **share**, **partners**, **advertising**, **retain** and **delete**.",
       {ex:"“We share information with our trusted partners for advertising and analytics.”\n→ Who are the partners? Look for a list or a link.\n“We retain your data for as long as necessary.”\n→ Vague. Look for a table of how long each kind is kept.\n“You can download or delete your data at Settings → Your data.”\n→ Useful: note where.\n“By using this app you consent to all processing described here.”\n→ Under the GDPR, simply using a service isn’t valid consent for things like marketing.", label:"Worked example: decoding four sentences", mono:true},
-      {h:"Your turn 1 · works on a phone · about 12 minutes"},
+      {h:"Your turn 1"},
       "Open the privacy policy of an app or site you use every day. It is usually linked at the bottom of the website, or in the app’s settings under **Privacy** or **About**. Use **Find in page** for the six search words, and write one line for each of the six questions.",
       "**Expected:** most large services answer at least questions 1, 2, 4 and 6 clearly: a contact, a list of what they collect, who gets it, and a link to download or delete. Question 5 (how long) is the one most often left vague."
     ]},
@@ -856,7 +850,7 @@ ICA.addUnit({
         "**Microsoft:** the **privacy dashboard**, at account.microsoft.com/privacy"
       ]},
       "These tools are quick, but they may not include everything, such as the guesses made about you or the list of companies your data went to. A written request can ask for those.",
-      {h:"Your turn 2 · works on a phone · about 10 minutes, then a wait"},
+      {h:"Your turn 2, then a wait"},
       {ol:[
         "Open the download tool for one of your accounts. With Google Takeout, tap **Deselect all**, then choose one or two products, such as **Maps** or **YouTube**, so the file stays small.",
         "Choose to receive a download link by email, and create the export.",
@@ -875,7 +869,7 @@ ICA.addUnit({
       "Here are two versions. Use the first if the GDPR or the UK GDPR covers you. Use the second anywhere else: it names no law, so it works in any country.",
       {ex:"Subject: Data access request\n\nHello,\nI am making a request under Article 15 of the GDPR. Please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 1: GDPR or UK GDPR", mono:true},
       {ex:"Subject: Request for a copy of my personal data\n\nHello,\nUnder the data-protection law that applies to me, please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 2: any country", mono:true},
-      {h:"Your turn 3 · works on a phone · about 10 minutes"},
+      {h:"Your turn 3"},
       "Write a request of your own, in a notes app or as an email draft. Choose a smaller organization that has your data, such as a gym, a club, a school or a shop. Use version 2 if you aren’t sure which law applies. Change the details so they fit you. A checklist to compare with comes after the next question."
     ]},
     {h:"What happens next", body:[
@@ -922,7 +916,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use your right of access on one real service.", tasks:[
-     {t:"Look through your downloaded data (works on a phone, about 15 minutes)", how:["When your export from Your turn 2 arrives, open it.","Look at two or three files or folders. Many exports include an **index** or **archive_browser** page that you can open in a browser.","Note one thing you didn’t expect to find, and one thing you expected but didn’t find."], write:"One surprise in your data, and one thing that was missing"}
+     {t:"Look through your downloaded data", how:["When your export from Your turn 2 arrives, open it.","Look at two or three files or folders. Many exports include an **index** or **archive_browser** page that you can open in a browser.","Note one thing you didn’t expect to find, and one thing you expected but didn’t find."], write:"One surprise in your data, and one thing that was missing"}
    ], proof:"Six one-line answers about a real privacy policy, a downloaded copy of some of your data, and a written data access request that you could send."},
    read:[
      {book:"wss", where:"Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Ensuring Privacy”"}
@@ -940,7 +934,6 @@ ICA.addUnit({
    learn:[
     {h:"Copyright in plain words", body:[
       {lead:"Almost everything you find online, from photos and songs to articles and the written steps of a recipe, belongs to someone. Being able to download it doesn’t mean you may reuse it."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "[[copyright|Copyright]] is a set of legal rights that the creator of an original work gets over it. The main rights are to copy it, share it, change it, and perform or show it in public. Other people need permission to do those things, unless the law makes an exception.",
       "Think of it like a house you built. You can live in it, rent it out, or let friends stay. Other people need your permission to move in, even if your door happens to be open.",
       {h:"Three facts that surprise people"},
@@ -960,9 +953,9 @@ ICA.addUnit({
       ]},
       {ex:"An author died in 1955. The country uses life plus 70 years.\nStep 1: 1955 + 70 = 2025. The work is protected until the end of 2025.\nStep 2: 2025 + 1 = 2026. It enters the public domain on 1 January 2026.", label:"Worked example: one author, one country", mono:true},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t1u5l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="40" y="8" width="260" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">The author dies</text><text class="s" x="170" y="50" text-anchor="middle">in 1955</text><path class="d-ink" d="M170 62 L170 88" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-rose" x="40" y="92" width="260" height="88" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Still protected</text><text class="s" x="170" y="138" text-anchor="middle">for 70 more years:</text><text class="s" x="170" y="158" text-anchor="middle">to the end of 2025</text><path class="d-ink" d="M170 180 L170 206" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-sage" x="40" y="210" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="234" text-anchor="middle">Public domain</text><text class="s" x="170" y="256" text-anchor="middle">from 1 January 2026</text></svg>', alt:"A timeline from top to bottom. The author dies in 1955. The work is still protected for 70 more years, to the end of 2025. It is in the public domain from 1 January 2026.", cap:"In a life-plus-70 country, a 1955 death means public domain on 1 January 2026."},
-      {h:"Your turn 1 · works on a phone · about 3 minutes"},
+      {h:"Your turn 1"},
       "A poet died in 1950. Her country uses life plus 70 years. In which year did her poems enter the public domain? Work it out with the two steps, on paper or with a calculator.",
-      {h:"Your turn 2 · works on a phone · about 4 minutes"},
+      {h:"Your turn 2"},
       "A novelist died in 1980. Work out the public-domain year twice: once for a country that uses life plus 50 years, and once for a country that uses life plus 70 years. The next card has both answers."
     ]},
     {h:"The public domain", body:[
@@ -995,7 +988,7 @@ ICA.addUnit({
       ]},
       {h:"Plagiarism is a different problem"},
       "**Plagiarism** means presenting someone else’s work or ideas as your own. It is about honesty, and schools and employers set the rules. Copyright is about permission, and the law sets the rules. You can break one without the other. Copying a public-domain poem into your essay without credit is plagiarism, even though no copyright is broken. Crediting a photographer while using their photo without permission still breaks copyright.",
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "Open the license page of one stock photo site you might use (for example, search for **Unsplash license**). Write down three things: may you use the photos in business, must you give credit, and one thing the license doesn’t allow.",
       "**Expected for Unsplash:** business use is allowed; credit isn’t required, though it is appreciated; you may not collect the photos to build a similar or competing service. Another site’s answers may be different, which is the point of checking."
     ]}
@@ -1030,7 +1023,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Check the images you already use.", tasks:[
-     {t:"Check where three of your images came from (works on a phone, about 15 minutes)", how:["Pick three images you have used in a post, a flyer, a presentation or a profile, and that you didn’t take yourself.","For each, find where it came from: a stock site, a design app, an AI tool, a friend, or a web search.","Decide: do you know its license, or did you have permission? If not, plan a replacement: your own photo, or one with a clear license (Lesson 9 shows how to find them)."], write:"Your three images, where each came from, and whether you had permission"}
+     {t:"Check where three of your images came from", how:["Pick three images you have used in a post, a flyer, a presentation or a profile, and that you didn’t take yourself.","For each, find where it came from: a stock site, a design app, an AI tool, a friend, or a web search.","Decide: do you know its license, or did you have permission? If not, plan a replacement: your own photo, or one with a clear license (Lesson 9 shows how to find them)."], write:"Your three images, where each came from, and whether you had permission"}
    ], proof:"You can work out when a work enters the public domain, you know what one stock site’s license allows, and you know where three of your own images came from."},
    read:[
      {book:"wss", where:"Background reading: Section 6.4 “Adding Visuals and Features to Microsoft PowerPoint Slides”: “Adding Images” (copyright and licensing of stock photos)", note:"A short practical mention only. Being a stock photo doesn’t make an image public domain; always check its license."}
@@ -1048,7 +1041,6 @@ ICA.addUnit({
    learn:[
     {h:"Creative Commons licenses", body:[
       {lead:"A license is permission given in advance. Creative Commons licenses let you reuse work without asking, as long as you follow the conditions."},
-      "**Time for this lesson:** about 12 minutes of reading and about 60 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "[[creative-commons|Creative Commons]] (CC) is a non-profit organization. It publishes free, standard licenses that creators attach to their work, saying “you may already do these things, on these conditions”. A CC license is an [[open-license|open license]]: you don’t need to ask, as long as you follow the conditions. The current version is 4.0.",
       "Every CC license is built from four elements, each with a short code such as **BY**.",
       {table:[
@@ -1074,7 +1066,7 @@ ICA.addUnit({
         "**Can I give credit?** Every license except CC0 needs it."
       ]},
       {ex:"Workplace Software and Skills, one of this course’s textbooks, is licensed CC BY-NC-SA 4.0. So a community group could:\n✓ print a chapter for a free study session, with credit to its publisher, OpenStax (BY, NC).\n✓ add local examples to a chapter, if they share the result under CC BY-NC-SA too (SA).\n✗ sell printed copies for profit without permission (NC).", label:"Worked example: what an open textbook’s license allows", mono:true},
-      {h:"Your turn 1 · works on a phone · about 8 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "Open a search tool for openly licensed work: **Openverse** (openverse.org) or **Wikimedia Commons** (commons.wikimedia.org).",
         "Search for something you might need, such as “bicycle” or “harvest”.",
@@ -1092,10 +1084,10 @@ ICA.addUnit({
         ["Photo: Creative Commons","Wrong: no title, author, source or license. Creative Commons is an organization, not a license."]
       ]},
       "**If you changed the work**, say so. For a crop, add “cropped from the original”. A bigger change, such as adding text or combining images, makes a new version. Credit the original with TASL and say what you did. Remember SA (share your version under the same license) and ND (don’t share a changed version at all).",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Write a TASL credit for the image you found in Your turn 1, in this pattern: **“Title” by Author is licensed under CC BY 4.0**. Use your image’s real license. If you write it online, link the title to the image’s page and the license to its page.",
       "**Expected:** one sentence with all four parts. Check it against the “Ideal” row of the table above.",
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Lucía wrote “Photo: Google Images” under a picture on her club’s website. The image’s own page says: title **Bicycle by the canal**, author **Sana Iqbal**, license **CC BY 4.0**. Lucía changed the photo to black and white. Write the correct credit. A model answer comes after the next three questions."
     ]},
     {h:"Open textbooks, and common misconceptions", body:[
@@ -1150,8 +1142,8 @@ ICA.addUnit({
     {id:"t1u5-l4-x8", after:3, type:"explain", q:"Ana finds a photo through a search engine. It has no © symbol, so she plans to use it on her club’s poster and credit the photographer. Explain why that may still not be allowed, and how she could find an image she can use.", hint:"Is copyright automatic? Does giving credit give you permission?", model:"Copyright is automatic, so a photo is protected the moment it is made, with or without a © symbol. Being online doesn’t make it free to reuse. Giving credit is polite, but on its own it isn’t permission. Ana needs a license or a clear exception. A better route is to search a tool with license filters, such as Openverse or Wikimedia Commons, for public-domain or Creative Commons images. She should check the license on the image’s own page, and credit it with TASL: title, author, source and license.", points:["Says copyright is automatic and doesn’t need a © symbol", "Says giving credit is not the same as permission", "Suggests finding public-domain or Creative Commons work and checking its license", "Mentions crediting with TASL (title, author, source, license)"]}
    ],
    apply:{intro:"Use what you learned on something you are making.", tasks:[
-     {t:"Replace or credit one image you use (works on a phone, about 15 minutes)", how:["Take one image from the Apply task in Lesson 8 that had no clear permission, or one you plan to use soon.","Find a replacement on Openverse or Wikimedia Commons whose license fits your plan, using the three questions.","Write its TASL credit and put it next to the image, or in a credits list at the end of your slides or document."], write:"The image, its license, and your TASL credit"},
-     {t:"Check an open textbook’s license (works on a phone, about 5 minutes)", how:["Open one of this course’s textbooks (for example, OpenStax’s Workplace Software and Skills).","Find its license on the book’s details page or in the preface.","Write one thing the license lets you do, and one thing it doesn’t."], write:"The license, one thing it allows and one it doesn’t"}
+     {t:"Replace or credit one image you use", how:["Take one image from the Apply task in Lesson 8 that had no clear permission, or one you plan to use soon.","Find a replacement on Openverse or Wikimedia Commons whose license fits your plan, using the three questions.","Write its TASL credit and put it next to the image, or in a credits list at the end of your slides or document."], write:"The image, its license, and your TASL credit"},
+     {t:"Check an open textbook’s license", how:["Open one of this course’s textbooks (for example, OpenStax’s Workplace Software and Skills).","Find its license on the book’s details page or in the preface.","Write one thing the license lets you do, and one thing it doesn’t."], write:"The license, one thing it allows and one it doesn’t"}
    ], proof:"An image you could legally reuse, with a correct TASL credit, and one sentence each on what an open textbook’s license allows and forbids."},
    read:[
      {book:"wss", where:"Background reading: Section 6.4 “Adding Visuals and Features to Microsoft PowerPoint Slides”: “Adding Images” (copyright and licensing of stock photos)", note:"A short practical mention only."}
@@ -1169,7 +1161,6 @@ ICA.addUnit({
    learn:[
     {h:"Your attention is the product", body:[
       {lead:"If you’ve ever opened an app to check one thing and looked up forty minutes later, that isn’t a personal failing. Many apps are carefully designed to keep you there."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       "Many free apps earn money from advertising, and advertising earns more when people look for longer. So teams test designs on millions of users and keep the ones that hold attention. None of this is secret, and some of it is convenient. Knowing the techniques makes them easier to notice, and easier to choose about.",
       {table:[
         ["Design","What it does","Why it holds you"],
@@ -1180,7 +1171,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 348"><defs><marker id="t1u5l5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-rose" x="44" y="10" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="33" text-anchor="middle">1. A notification arrives</text><text class="s" x="188" y="52" text-anchor="middle">a buzz, a banner or a red dot</text><path class="d-ink" d="M188 64 L188 84" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-gold" x="44" y="88" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="111" text-anchor="middle">2. You open the app</text><text class="s" x="188" y="130" text-anchor="middle">maybe something new is there</text><path class="d-ink" d="M188 142 L188 162" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-lup" x="44" y="166" width="288" height="72" rx="10" stroke-width="2"/><text x="188" y="189" text-anchor="middle">3. The feed never ends</text><text class="s" x="188" y="208" text-anchor="middle">infinite scroll and autoplay:</text><text class="s" x="188" y="226" text-anchor="middle">no natural place to stop</text><path class="d-ink" d="M188 238 L188 258" stroke-width="2" marker-end="url(#t1u5l5a)"/><rect class="d-panel" x="44" y="262" width="288" height="54" rx="10" stroke-width="2"/><text x="188" y="285" text-anchor="middle">4. You finally put it down</text><text class="s" x="188" y="304" text-anchor="middle">likes and badges build up again</text><path class="d-ink" d="M44 289 L18 289 L18 37 L40 37" stroke-width="2" marker-end="url(#t1u5l5a)"/><text class="s" x="188" y="338" text-anchor="middle">…and the loop starts again</text></svg>', alt:"A loop of four steps. A notification arrives (a buzz, banner or red dot). You open the app, hoping something new is there. The feed never ends because of infinite scroll and autoplay, so there is no natural place to stop. You finally put it down while likes and badges build up again. An arrow leads back to the first step.", cap:"The attention loop. Each step is designed, and each is also a place where you can add a stopping point."},
       "One result many people know is [[doomscrolling]]: scrolling on and on through bad or upsetting news, feeling worse but finding it hard to stop.",
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       {ol:[
         "**iPhone:** open **Settings → Screen Time** and tap **See All App & Website Activity** (some versions name it differently; open the report of your app use).",
         "**Android:** open **Settings → Digital Wellbeing & parental controls** (on some phones just **Digital Wellbeing**). The circle shows today’s screen time.",
@@ -1213,7 +1204,7 @@ ICA.addUnit({
         ["ChromeOS","**Focus** (select the time at the bottom right, then **Focus**); **Google Family Link** for children","A focus timer with Do Not Disturb. Family Link manages children’s accounts."]
       ]},
       "Often the most useful tool is the plainest: the **notification settings** for each app. Allow notifications from people and things that need you. Switch off the rest, or let them arrive silently.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Pick one app whose notifications you don’t need, such as a shopping app or a game. Turn its notifications off.",
       {ol:[
         "**iPhone:** **Settings → Notifications**, tap the app, and turn off **Allow Notifications**.",
@@ -1232,7 +1223,7 @@ ICA.addUnit({
         "**Decide before you open.** “I’m checking the bus time” is easier to stop after than “just a quick look”."
       ]},
       {ex:"Oluwaseun’s weekly report shows 5 hours a day, and he feels bad about it. Looking closer: 2 hours are video calls with family abroad and study videos, which he values. 2 hours are short videos late at night, after which he sleeps badly. He keeps the first, sets a 20-minute app timer and Bedtime mode for the second, and turns off autoplay. No guilt, one change at a time.", label:"Worked example: looking at what, as well as how long"},
-      {h:"Your turn 3 · works on a phone · about 5 minutes"},
+      {h:"Your turn 3"},
       "Choose the one app that most often leaves you feeling worse. Give it one stopping point:",
       {ol:[
         "**Android:** **Settings → Digital Wellbeing**, tap the app in the list, then **App timer**, and choose a time such as 20 minutes.",
@@ -1281,7 +1272,7 @@ ICA.addUnit({
     {id:"t1u5-l5-x8", after:3, type:"explain", q:"Explain to a friend why it is so hard to stop scrolling some apps, why that isn’t a personal failing, and one change that helps.", hint:"How do many free apps make money? What do infinite scroll and autoplay take away?", model:"Many free apps earn money from advertising, and advertising earns more the longer people look, so teams test designs that hold attention. Infinite scroll means the page never ends, so there is no natural place to stop. Autoplay starts the next video, so carrying on takes no action. Notifications and red dots pull you back in, and likes work like a slot machine’s random rewards. These designs work on everyone, so it isn’t about willpower. The fix is to put stopping points back, such as turning off autoplay or most notifications.", points:["Links the design to advertising and time spent", "Explains at least one design, such as infinite scroll or autoplay", "Says the designs work on everyone, so it isn’t a personal failing", "Suggests adding a stopping point, such as turning off autoplay or notifications"]}
    ],
    apply:{intro:"Give your changes a week, then look again. Be kind to yourself: this is a check, not a judgment.", tasks:[
-     {t:"Compare two weeks (works on a phone, about 10 minutes, one week later)", how:{
+     {t:"Compare two weeks (one week later)", how:{
        phone:["One week after Your turn 1, open your screen-time report again (**Settings → Screen Time** on iPhone, **Digital Wellbeing** on Android).","Compare the time in the app you limited, and the number of notifications, with what you wrote down before.","Decide: keep the change, adjust it, or try a different one."],
        win:["These steps are for Windows 10 and 11. Windows doesn’t show a detailed personal screen-time report. Open **Settings → System → Notifications** and turn off notifications for apps that don’t need them.","Windows 11: try a session in **Settings → System → Focus**. Windows 10: set quiet hours in **Settings → System → Focus assist**."],
        mac:["Open **System Settings → Screen Time → App & Website Activity** (turn it on if needed) to see time per app.","Note one app you value and one you’d like to use less, and add a limit if you want."],
@@ -1304,7 +1295,6 @@ ICA.addUnit({
    learn:[
     {h:"When other people cause harm", body:[
       {lead:"Online spaces bring other people, and sometimes people cause harm. Knowing the words helps you name what is happening and get the right help."},
-      "**Time for this lesson:** about 15 minutes of reading and about 55 minutes of practice: three Your turn tasks, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
       {table:[
         ["Term","What it is","Example"],
         ["Online harassment","Repeated or serious unwanted contact meant to frighten, threaten or upset","Abusive messages from new accounts after each block"],
@@ -1325,10 +1315,10 @@ ICA.addUnit({
         "**Report.** [[reporting-content|Reporting]] tells the platform that content breaks its rules. Use the report option on the post, message or profile. Workplaces, schools and clubs have their own procedures too.",
         "**Get support.** Tell someone you trust. Many countries have official online-safety services and helplines; search your government’s website for online abuse support."
       ]},
-      {h:"Your turn 1 · works on a phone · about 5 minutes"},
+      {h:"Your turn 1"},
       "In the app you use most for messages or social media, find the safety tools without using them. Open any profile or chat (a friend’s is fine) and tap its menu (⋮ or …).",
       "**Expected:** options such as **Block**, **Report**, and often **Mute** or **Restrict**. Write down where they are, so you can find them quickly when you are upset.",
-      {h:"Your turn 2 · works on a phone · about 5 minutes"},
+      {h:"Your turn 2"},
       "Practice a screenshot that would work as evidence. Open one ordinary chat message and take a screenshot (most Android phones: **Power + Volume down**; iPhone with Face ID: **side button + Volume up**; iPhone with a Home button: **side button + Home button**). Then open the screenshot.",
       "**Expected:** the picture shows three things: the **words**, the sender’s **name**, and the **date or time**. If the date isn’t visible, scroll so that it is, and take the screenshot again."
     ]},
@@ -1343,7 +1333,7 @@ ICA.addUnit({
         "Check again in a few months, because listings can come back when records change."
       ]},
       {warn:"Don’t pay a site to remove a listing that it published itself, and don’t send more ID than the listing already shows. Some “removal services” are useful, but check what they cover and what they cost first."},
-      {h:"Your turn 3 · works on a phone · about 8 minutes"},
+      {h:"Your turn 3"},
       "See your public profile the way a stranger does. Open a **private window** (Lesson 3), go to your profile on one social site, and look at it while signed out.",
       "**Expected:** you see only what you made public. If your phone number, birth date, workplace or town is visible, sign in normally and hide it, then check again in the private window. If the site shows only a sign-in page, look for a preview option in its privacy settings (for example **View as** on Facebook), or ask someone who doesn’t follow you to look."
     ]},
@@ -1396,7 +1386,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Prepare now, while things are calm, so you know where to go if you or a friend ever need help.", tasks:[
-     {t:"Make a short safety note (works on a phone, about 15 minutes)", how:["Search your government’s website for its official online safety or online abuse service. Note its name and how to contact it.","Note your local emergency number and, if there is one, a domestic abuse helpline.","Add where the block, mute and report tools are in your two most-used apps (from Your turn 1).","Name one person you would ask for help, and tell them you’d do the same for them."], write:"Your safety note: the official service, emergency number, where the tools are, and your trusted person"}
+     {t:"Make a short safety note", how:["Search your government’s website for its official online safety or online abuse service. Note its name and how to contact it.","Note your local emergency number and, if there is one, a domestic abuse helpline.","Add where the block, mute and report tools are in your two most-used apps (from Your turn 1).","Name one person you would ask for help, and tell them you’d do the same for them."], write:"Your safety note: the official service, emergency number, where the tools are, and your trusted person"}
    ], proof:"You know where the block, mute and report tools are, you can take a screenshot that works as evidence, your public profile shows only what you chose, and you have a short safety note."},
    read:[
      {book:"wss", where:"Background reading: Section 1.4 “Safety, Security, Privacy, and the Ethical Use of Technology”: “Posting on Social Media”"}

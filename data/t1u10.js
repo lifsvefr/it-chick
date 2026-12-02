@@ -60,7 +60,6 @@ ICA.addUnit({
       {
        "lead": "In this unit you plan, build and give one short talk of 5 to 10 minutes, step by step. Each lesson adds one part to the same practice deck."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "You need a slides app. A **slides app** (also called a presentation app) is an app for making and showing slides. The best-known are Microsoft PowerPoint, Google Slides, LibreOffice Impress and Apple Keynote. They look different, but they share the same ideas.",
       {
        "table": [
@@ -177,7 +176,7 @@ ICA.addUnit({
        "cap": "Each step comes from the one above it. The slides come last."
       },
       {
-       "h": "Your turn 1 · works on a phone · about 10 minutes"
+       "h": "Your turn 1"
       },
       "Choose a real talk you could give in 5 to 10 minutes: a club update, a work procedure, a family trip plan, a school project. Open your phone’s notes app (or use paper) and write your own card in the same shape as Priya’s: **Audience**, **They care about**, **Purpose**. Keep each answer to one or two lines.",
       "**Expected result:** three short answers. The purpose says what the audience should do, think or feel afterward, not what you will talk about. Keep this note: you will use it in every lesson of this unit."
@@ -212,7 +211,7 @@ ICA.addUnit({
        "warn": "A main message is a claim, so it must be true. The rows above are invented examples of the *shape* of a message. In a real talk, every finding or number in your message needs evidence you can show or name."
       },
       {
-       "h": "Your turn 2 · works on a phone · about 6 minutes"
+       "h": "Your turn 2"
       },
       "Rewrite each topic below as a main message: one sentence that makes a claim. You may invent the details. Write your three sentences in your notes app, then read on.",
       {
@@ -256,7 +255,7 @@ ICA.addUnit({
      "body": [
       "Now put your main message where you will see it every time you open your deck: on the first slide.",
       {
-       "h": "Your turn 3 · works on a phone · about 8 minutes"
+       "h": "Your turn 3"
       },
       "Start the practice deck that you will build through the whole unit. Open the Google Slides app and tap **+** (bottom right), then **New presentation** (some versions offer a template list first: choose a blank one). The first slide has two boxes. Tap the top one (it says **Tap to add title**) and type your main message. Tap the lower box and type your name. Then name the deck **Practice talk**: tap **⋮** and look for **Rename** (in some versions it is under **Share & export**). If you can’t find it, rename it later from the app’s file list (**⋮** next to the deck → **Rename**).",
       "**Expected result:** a one-slide deck called Practice talk, with your main message as the large title and your name under it. It saves by itself, so you can close the app and come back. On a computer, the same deck is at slides.google.com."
@@ -419,7 +418,7 @@ ICA.addUnit({
     "intro": "Finish the planning card for your own talk, and start the deck in the app you will use. Choose your app below.",
     "tasks": [
      {
-      "t": "Write your audience and purpose card (works on a phone, about 15 minutes)",
+      "t": "Write your audience and purpose card",
       "write": "Audience · What they already know · What they care about · Purpose · Main message in one sentence",
       "how": [
        "Use the talk you chose in Your turn 1, or choose another real one.",
@@ -491,7 +490,6 @@ ICA.addUnit({
       {
        "lead": "With the main message written, you can give the talk a simple shape."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       {
        "list": [
         "**Opening.** Earn attention in the first minute. An opening that does this is often called a **hook**. The textbook suggests a short story, a question, or a striking number, then one sentence that says what the talk will cover.",
@@ -541,7 +539,7 @@ ICA.addUnit({
        "label": "Worked example: a shape for a 10-minute talk"
       },
       {
-       "h": "Your turn 1 · works on a phone · about 8 minutes"
+       "h": "Your turn 1"
       },
       "Open the note with your card from Lesson 1. Under it, choose an order from the table and write five lines: an **opening**, **three key points** and a **close** that ends with a call to action. One line each.",
       "**Expected result:** five lines in the same shape as Priya’s. The close names one clear action: who does what, and when."
@@ -566,7 +564,7 @@ ICA.addUnit({
       },
       "Read the headlines alone, top to bottom: “Saturdays at risk. We need 6 people. 2 hours a month. No experience needed. What you get back. Sign up today.” They tell the whole story. That is a good sign: if the headlines make sense on their own, the structure works.",
       {
-       "h": "Your turn 2 · works on a phone · about 15 minutes"
+       "h": "Your turn 2"
       },
       "Fold a sheet of paper into six or eight boxes, or use sticky notes. Make one box per slide for your own talk: a headline, a quick sketch, and one line of what you’ll say. Start with the opening and end with the close. Then read only the headlines aloud, in order. If they don’t tell the story, move boxes or rewrite headlines. Take a photo of the finished storyboard with your phone.",
       "**Expected result:** five to eight boxes. Read alone, the headlines make the main message clear, and the last box contains the call to action."
@@ -588,7 +586,7 @@ ICA.addUnit({
        "label": "Worked example: from time slot to slide count"
       },
       {
-       "h": "Your turn 3 · works on a phone · about 5 minutes"
+       "h": "Your turn 3"
       },
       "Work these out in your head or with your phone’s calculator, and write the answers down. (a) Hana has a 30-minute slot, with 8 minutes kept for questions and 2 minutes for a welcome. What is her talking time, and roughly how many ordinary slides? (b) Do the same for your own talk: your slot, minus questions and introductions. Compare the result with the number of boxes in your storyboard."
      ]
@@ -777,7 +775,7 @@ ICA.addUnit({
     "intro": "Turn your plan into a storyboard and a slide count. This is all paper and a notes app, so it works anywhere.",
     "tasks": [
      {
-      "t": "Storyboard your talk and fit it to the time (works on a phone, about 20 minutes)",
+      "t": "Storyboard your talk and fit it to the time",
       "write": "Time slot · minus questions and introductions · talking time · number of boxes · what I cut or merged",
       "how": [
        "Use your storyboard from Your turn 2, or make one now: one box per slide with a headline, a sketch and what you’ll say.",
@@ -829,7 +827,6 @@ ICA.addUnit({
       {
        "lead": "Building the slides is now mostly copying: one storyboard box becomes one slide."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "Every slides app has the same three areas. The big one is the **slide** you are editing. Beside it (or below it on a phone) is the **slide list**: small pictures of every slide, called **thumbnails**, in order. Under the slide on a computer is the **notes area**, where you type what you want to say. On a phone the notes area is hidden until you open it.",
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><rect class=\"d-panel\" x=\"70\" y=\"6\" width=\"200\" height=\"288\" rx=\"18\" stroke-width=\"2\"/><rect class=\"d-lup\" x=\"84\" y=\"30\" width=\"172\" height=\"100\" rx=\"4\" stroke-width=\"2\"/><text x=\"170\" y=\"72\" text-anchor=\"middle\">Slide you</text><text x=\"170\" y=\"90\" text-anchor=\"middle\">are editing</text><rect class=\"d-sage\" x=\"84\" y=\"140\" width=\"172\" height=\"58\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"164\" text-anchor=\"middle\">Speaker notes:</text><text class=\"s\" x=\"170\" y=\"183\" text-anchor=\"middle\">only you see these</text><rect class=\"d-gold\" x=\"84\" y=\"210\" width=\"50\" height=\"34\" rx=\"3\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"145\" y=\"210\" width=\"50\" height=\"34\" rx=\"3\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"206\" y=\"210\" width=\"50\" height=\"34\" rx=\"3\" stroke-width=\"2\"/><text x=\"109\" y=\"232\" text-anchor=\"middle\">1</text><text x=\"170\" y=\"232\" text-anchor=\"middle\">2</text><text x=\"231\" y=\"232\" text-anchor=\"middle\">3</text><text class=\"s\" x=\"170\" y=\"266\" text-anchor=\"middle\">Slide list (thumbnails):</text><text class=\"s\" x=\"170\" y=\"283\" text-anchor=\"middle\">touch and hold one to move it</text></svg>",
@@ -838,7 +835,7 @@ ICA.addUnit({
       },
       "Each new slide comes with boxes ready for you to type in. The top one, the **title box**, says **Tap to add title** (on a computer, **Click to add title**). Type your storyboard headline there. Lesson 4 explains why that box matters more than a text box you draw yourself.",
       {
-       "h": "Your turn 1 · works on a phone · about 15 minutes"
+       "h": "Your turn 1"
       },
       "Open your **Practice talk** deck in the Google Slides app and tap the **pencil** if you see one. Add one slide for each storyboard box after the first: tap the **New slide** button (a **+** beside or below the slide list; in some versions it is under **+** Insert → **New slide**). If the app asks you to choose a layout, pick **Title and body**. Tap **Tap to add title** and type the box’s headline. Repeat for every box.",
       "**Expected result:** one slide per storyboard box, each with its headline as the title. The slide list shows them in order. On a computer, a new slide is **Slide → New slide**, or [[kbd:Ctrl]] + [[kbd:M]] ([[kbd:Cmd]] + [[kbd:M]] on a Mac)."
@@ -879,7 +876,7 @@ ICA.addUnit({
       },
       "Menus differ a little between versions. If you don’t see **Duplicate** after touching and holding, tap the slide once and look under **⋮**. To see all slides at once on a computer, choose **View → Grid view** (PowerPoint calls it **Slide Sorter**). Big changes in order are easier there.",
       {
-       "h": "Your turn 2 · works on a phone · about 6 minutes"
+       "h": "Your turn 2"
       },
       "Practice each move once on your deck. Duplicate slide 2. Delete the copy. Drag slide 3 so it becomes slide 2. Then tap **Undo** once.",
       "**Expected result:** after Undo, slide 3 is back where it was, because Undo reverses only the last change. The copy you deleted stays deleted. Nothing else has changed."
@@ -894,7 +891,7 @@ ICA.addUnit({
       },
       "**Playing** the deck shows it full screen, as the audience will see it. In the phone app, tap **Present** or **▶** at the top. Swipe left for the next slide, and use your phone’s Back gesture (or tap the screen and choose **Exit**) to stop. On a computer, click **Slideshow**; arrow keys move between slides and [[kbd:Esc]] stops.",
       {
-       "h": "Your turn 3 · works on a phone · about 10 minutes"
+       "h": "Your turn 3"
       },
       "Open the speaker notes on two of your slides and type your “what I’ll say” line in each. In the phone app, tap **⋮** and turn on **Speaker notes** (some versions show a notes button under the slide instead). Then play the deck from slide 1 to the end.",
       "**Expected result:** your notes appear under the slide while you edit, but not on the full-screen slides when you play the deck. Every headline is readable full screen. If a headline wraps onto three lines, write a shorter one."
@@ -1084,7 +1081,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Play the deck from start to finish (works on a phone, about 5 minutes)",
+      "t": "Play the deck from start to finish",
       "write": "Slides whose headline was too long · slides in the wrong order · what I changed",
       "how": [
        "Play the deck from the first slide: **Present** or **▶** on a phone, **Slideshow** (Google Slides) or **Slide Show → From Beginning** (PowerPoint) on a computer.",
@@ -1130,7 +1127,6 @@ ICA.addUnit({
       {
        "lead": "Before you design anything, check the shape of your slides, because changing it later affects every slide."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "The [[aspect-ratio|aspect ratio]] is a slide’s shape: its width compared with its height. **16:9** (widescreen) matches most modern TVs, laptops and projectors, and it is the default in PowerPoint, Google Slides and most other apps. **4:3** is squarer. It suits some older projectors. Google Slides also offers 16:10 (common on laptops) and custom sizes.",
       {
        "fig": "<svg viewBox=\"0 0 340 360\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">16:9 slide on a 4:3 screen</text><rect class=\"d-panel\" x=\"70\" y=\"28\" width=\"200\" height=\"150\" stroke-width=\"2\"/><rect class=\"d-softf\" x=\"70\" y=\"28\" width=\"200\" height=\"19\"/><rect class=\"d-softf\" x=\"70\" y=\"159\" width=\"200\" height=\"19\"/><rect class=\"d-lup\" x=\"70\" y=\"47\" width=\"200\" height=\"112\" stroke-width=\"2\"/><text x=\"170\" y=\"108\" text-anchor=\"middle\">slide</text><text x=\"170\" y=\"206\" text-anchor=\"middle\">4:3 slide on a 16:9 screen</text><rect class=\"d-panel\" x=\"50\" y=\"216\" width=\"240\" height=\"135\" stroke-width=\"2\"/><rect class=\"d-softf\" x=\"50\" y=\"216\" width=\"30\" height=\"135\"/><rect class=\"d-softf\" x=\"260\" y=\"216\" width=\"30\" height=\"135\"/><rect class=\"d-lup\" x=\"80\" y=\"216\" width=\"180\" height=\"135\" stroke-width=\"2\"/><text x=\"170\" y=\"288\" text-anchor=\"middle\">slide</text></svg>",
@@ -1185,7 +1181,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 1 · works on a phone in most app versions · about 6 minutes"
+       "h": "Your turn 1 in most app versions"
       },
       "Change the theme of your Practice talk deck. In the Google Slides app, tap **⋮** and look for **Change theme** (or **Theme**). Pick a plain theme with dark text on a light background, or light text on a dark one. If your app version has no theme option, do this step at slides.google.com with **Slide → Change theme**.",
       "**Expected result:** every slide changes colors and fonts at the same moment, and your headlines stay in their places. That is the theme doing the repeating for you."
@@ -1231,7 +1227,7 @@ ICA.addUnit({
       },
       "To change how a slide is arranged, change its **layout** instead of moving boxes by hand. The text you typed moves into the new layout’s placeholders.",
       {
-       "h": "Your turn 2 · works on a phone in most app versions · about 6 minutes"
+       "h": "Your turn 2 in most app versions"
       },
       "On one slide of your deck, change the layout to **Section header** and then to **Title and two columns**. In the phone app, touch and hold the slide’s thumbnail (or tap **⋮**) and look for **Change layout** or **Layout**. On a computer, click **Layout** in the toolbar. Finish with the layout you like best.",
       "**Expected result:** your headline moves with each layout and stays the slide’s title. A two-column layout adds a second empty placeholder. Empty placeholders don’t show when you play the deck."
@@ -1242,7 +1238,7 @@ ICA.addUnit({
      "body": [
       "Fonts, colors, a logo or slide numbers that should appear on every slide belong on the master (in Google Slides, the theme at the top of the theme builder). You change them once, and every slide follows.",
       {
-       "h": "Your turn 3 · needs a computer · about 8 minutes"
+       "h": "Your turn 3 · needs a computer"
       },
       "Open your deck at slides.google.com. Choose **Slide → Edit theme**. In the left column, click the large theme slide at the top (not a layout under it). Click its title text and choose a different font from the toolbar. Then close the theme builder with the **✕** at the top right.",
       "**Expected result:** every slide title in the deck now uses the new font, although you changed only one slide. If one title didn’t change, it is in a text box you drew, or it was given its own font by hand. Select it and choose **Format → Clear formatting** to let it follow the theme again.",
@@ -1442,7 +1438,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Make one deck-wide change on the master (needs a computer, about 10 minutes)",
+      "t": "Make one deck-wide change on the master (needs a computer)",
       "app": {
        "ms": [
         "Desktop PowerPoint only: choose **View → Slide Master**.",
@@ -1470,7 +1466,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Check every slide uses placeholders (works on a phone, about 5 minutes)",
+      "t": "Check every slide uses placeholders",
       "how": [
        "Go through each slide. Is the headline in the title placeholder, or in a box you drew?",
        "If it is in a drawn box, cut the text, delete the box, change the slide to a layout with a title, and paste the text into the title placeholder.",
@@ -1515,7 +1511,6 @@ ICA.addUnit({
       {
        "lead": "Unit 8 measured contrast in documents. Slides have the same rules, plus one extra problem: projectors."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "[[contrast|Contrast]] is the difference in brightness between text and its background. A **contrast ratio** measures it, from 1:1 (the same color, invisible) to 21:1 (black on white). [[wcag|WCAG]], the Web Content Accessibility Guidelines, sets minimums. WCAG has three levels: **A** (the basics), **AA** (the level most laws and organizations ask for) and **AAA** (stricter). At level AA:",
       {
        "list": [
@@ -1537,7 +1532,7 @@ ICA.addUnit({
        "warn": "Text over a photo is the classic trap: part of the photo may be light and part dark. Put the text on a solid band of color, or darken the photo behind it, then check the worst spot. Microsoft says its own accessibility checker misses some contrast problems like this."
       },
       {
-       "h": "Your turn 1 · works on a phone · about 10 minutes"
+       "h": "Your turn 1"
       },
       "In your phone’s browser, search for **WebAIM contrast checker** and open it. Before you test each pair below, guess: pass or fail for normal text? Then type the two codes (text color as the **Foreground**, background as the **Background**) and write down the ratio.",
       {
@@ -1596,7 +1591,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 2 · works on a phone · about 5 minutes"
+       "h": "Your turn 2"
       },
       "Play your Practice talk deck on your phone. Hold the phone at arm’s length, the way a person at the back of a room sees a screen. Note any slide where you have to squint. Make that text bigger, or cut words so it fits at a bigger size.",
       "**Expected result:** every headline is readable at arm’s length without squinting. If a headline only fits at a small size, it is too long: shorten it."
@@ -1648,7 +1643,7 @@ ICA.addUnit({
       },
       "This doesn’t mean “no words”. Headlines, labels, key numbers and short lists help, especially for people who are deaf, hard of hearing or listening in a second language. Write a **headline sentence** that states the slide’s point, show the evidence, and keep the paragraphs for your notes or a handout.",
       {
-       "h": "Your turn 3 · works on a phone · about 10 minutes"
+       "h": "Your turn 3"
       },
       "Here is a text-heavy slide from a library talk. Rewrite it in your notes app: one **headline sentence**, one **visual** (describe it in a few words), and the details you would move to the speaker notes.",
       {
@@ -1819,7 +1814,7 @@ ICA.addUnit({
     "intro": "Make your Practice talk deck easy to read. These checks work in any app.",
     "tasks": [
      {
-      "t": "Check your text and background colors (works on a phone, about 10 minutes)",
+      "t": "Check your text and background colors",
       "write": "Color pair · ratio · pass or fail · what I changed",
       "how": [
        "Find the hex code of your title color and your background color. In Google Slides on a computer, select the text, click the **Text color** button (an **A**), then **Custom** (under **+**). In PowerPoint, choose **Font Color → More Colors → Custom**. For the background: in Google Slides, click **Background** in the toolbar (or **Slide → Change background**), then **Color → Custom**; in PowerPoint, **Design → Format Background → Color → More Colors**. If you can’t find the codes on a phone, use a computer, or test the theme’s colors by eye and choose a plainer theme.",
@@ -1828,7 +1823,7 @@ ICA.addUnit({
       ]
      },
      {
-      "t": "Fix your most crowded slide (works on a phone, about 10 minutes)",
+      "t": "Fix your most crowded slide",
       "how": [
        "Find the slide with the most words.",
        "Rewrite its title as a headline sentence that states the point.",
@@ -1873,7 +1868,6 @@ ICA.addUnit({
       {
        "lead": "A good visual shows something words can’t: what a thing looks like, how big one number is next to another, how steps connect. A weak one fills a gap."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "Before adding any picture, ask: **what would the audience lose if it weren’t there?** If the answer is “nothing”, it is decoration. A little decoration is harmless. But research on [[seductive-details|seductive details]] (interesting but unrelated pictures or stories) has found that they can pull attention away from the main point and reduce what people learn.",
       {
        "table": [
@@ -1943,7 +1937,7 @@ ICA.addUnit({
       },
       "For your own photo, a short “Photo: your name” is enough. If you use an AI-generated image, say so in the credit, for example “Image made with an AI tool”. Never use one in place of real evidence, such as a “photo” of an event that didn’t happen ({{ai-generated-content}}).",
       {
-       "h": "Your turn 1 · works on a phone · about 5 minutes"
+       "h": "Your turn 1"
       },
       "Write a one-line credit for this picture in your notes app. Then read on. You found it on Openverse. Its page says: title “Bus stop at dawn”, by Lucía Romero, from Flickr, license CC BY-SA 4.0."
      ]
@@ -1964,7 +1958,7 @@ ICA.addUnit({
      "body": [
       "Your own photos are the easiest pictures to use: you own them, so the credit is just your name.",
       {
-       "h": "Your turn 2 · works on a phone · about 8 minutes"
+       "h": "Your turn 2"
       },
       "Add one of your own photos to a slide of your Practice talk deck. In the Google Slides app, tap **+** (Insert) → **Image** → **From photos** and choose a photo that does a job for that slide. Then add a small credit line: **+** → **Text box**, type “Photo: ” and your name, and drag the box under the picture.",
       "**Expected result:** a slide with your photo and a small credit line under it. If the photo shows other people, check with them before you share the deck."
@@ -1990,7 +1984,7 @@ ICA.addUnit({
        "label": "Worked example: alt text that does the job"
       },
       {
-       "h": "Your turn 3 · works on a phone in most app versions · about 6 minutes"
+       "h": "Your turn 3 in most app versions"
       },
       "Write alt text for the photo you added in Your turn 2. In the Google Slides app, tap the photo, then **⋮** → **Alt text** (in some versions it is in the menu that appears when you touch and hold the photo). On a computer, right-click the photo and choose **Alt text**. Type one sentence about what matters in the photo for this slide.",
       "**Expected result:** one sentence, with no “Image of”, that would let someone who can’t see the photo understand why it is on the slide."
@@ -2179,7 +2173,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Write alt text for the picture, or mark decoration as decorative (works on a phone in most app versions; about 5 minutes)",
+      "t": "Write alt text for the picture, or mark decoration as decorative",
       "app": {
        "google": [
         "**Phone:** tap the picture, then **⋮** → **Alt text**. **Computer:** right-click the picture and choose **Alt text**, or press [[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:Y]] ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:Y]] on a Mac).",
@@ -2243,7 +2237,6 @@ ICA.addUnit({
       {
        "lead": "A spreadsheet chart is built for exploring data. A slide chart is built for making one point in the few seconds the audience looks at it."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 75 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "So the rule of slide charts is subtraction:",
       {
        "ol": [
@@ -2261,7 +2254,7 @@ ICA.addUnit({
       },
       "Keep the honesty rules from Unit 6 ({{misleading-numbers}}): bar charts start at zero, scales are labeled, and you don’t hide the data that would spoil your point. A chart that misleads on a slide misleads a whole room at once.",
       {
-       "h": "Your turn 1 · works on a phone · about 6 minutes"
+       "h": "Your turn 1"
       },
       "A repair café counted its visitors each month. In May it moved to the market square. In your notes app, write: (a) the one point a slide chart should make; (b) the chart type; (c) the headline; (d) what you would highlight.",
       {
@@ -2316,9 +2309,9 @@ ICA.addUnit({
      "h": "Build the chart in the app",
      "body": [
       "Google Slides makes a chart from a small Google Sheets spreadsheet that it creates for you. The chart stays **linked**: when you change the numbers in the sheet, the chart on the slide shows an **Update** button. PowerPoint stores the numbers inside the deck instead, in a small sheet that opens when you insert the chart.",
-      "As far as we know, the Google Slides phone app can’t create a new chart, so this part needs a computer. The diagram task later in this lesson works on a phone.",
+      "As far as we know, the Google Slides phone app can’t create a new chart, so this part needs a computer.",
       {
-       "h": "Your turn 2 · needs a computer · about 15 minutes"
+       "h": "Your turn 2 · needs a computer"
       },
       "Build the repair café chart in your deck at slides.google.com.",
       {
@@ -2332,7 +2325,7 @@ ICA.addUnit({
        ]
       },
       "**Expected result:** six columns with May and June standing out, no legend, and a headline that states the point. If **Update** doesn’t appear, click the chart and look for it at its top right.",
-      "**Phone only?** Draw the chart on paper or describe it in your notes app instead: six columns, May and June dark, the other months pale, and your headline from Your turn 1 above them. Read the steps above now, and build the slide next time you’re at a computer (a library computer is fine). Your turn 3 works on a phone."
+      "**Phone only?** Draw the chart on paper or describe it in your notes app instead: six columns, May and June dark, the other months pale, and your headline from Your turn 1 above them. Read the steps above now, and build the slide next time you’re at a computer (a library computer is fine)."
      ]
     },
     {
@@ -2348,7 +2341,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 3 · works on a phone in most app versions · about 10 minutes"
+       "h": "Your turn 3 in most app versions"
       },
       "Make a three-step diagram on a new slide of your deck: three boxes in a row joined by two arrows. Use any process from your own talk, or “Sign up → Get trained → Join a Saturday”. In the phone app, tap **+** (Insert) → **Shape**, choose a rectangle, then type in it; add arrows from **+** → **Shape** (arrows) or **Line**. To make the other boxes the same size, copy the first one: tap the box and choose **Copy** from the menu that appears, then tap an empty part of the slide (in some versions, touch and hold it) and choose **Paste**. Drag the copy into place.",
       "**Expected result:** three boxes of the same size, lined up, with short labels and arrows pointing the same way. If lining them up by finger is fiddly, finish it on a computer, where guide lines appear as you drag."
@@ -2485,7 +2478,7 @@ ICA.addUnit({
     "intro": "Add one chart slide or one diagram to your own deck. Choose your app below.",
     "tasks": [
      {
-      "t": "Build one chart slide that makes one point (needs a computer, about 20 minutes)",
+      "t": "Build one chart slide that makes one point (needs a computer)",
       "app": {
        "google": [
         "Add a slide with a **Title only** layout, then **Insert → Chart → Column** (or **Bar**).",
@@ -2514,7 +2507,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Or: build a three-step diagram (works on a phone, about 10 minutes)",
+      "t": "Or: build a three-step diagram",
       "how": [
        "Pick a process, cycle or before-and-after from your talk.",
        "Draw three to five boxes of the same size with short labels, joined by arrows that point one way.",
@@ -2559,7 +2552,6 @@ ICA.addUnit({
       {
        "lead": "A short clip can show a process or a voice better than any slide. It is also where presentations most often go wrong on the day."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       {
        "table": [
         [
@@ -2615,7 +2607,7 @@ ICA.addUnit({
        "pylab": "pl-hello"
       },
       {
-       "h": "Your turn 1 · works on a phone · about 6 minutes"
+       "h": "Your turn 1"
       },
       "Tap **Try in Python Lab** above the code. The two lines are already in the editor. Press **▶ Run**; the result appears below, under **Output**. Then tap **‹ Back to the lesson** at the top to return here.",
       {
@@ -2636,7 +2628,7 @@ ICA.addUnit({
        "warn": "Microsoft says PowerPoint’s **Compress Media** and **Optimize Media Compatibility** remove caption files and extra audio tracks from videos. Compress first, then add captions, or keep an uncompressed copy."
       },
       {
-       "h": "Your turn 2 · needs a computer · about 10 minutes"
+       "h": "Your turn 2 · needs a computer"
       },
       "In your deck at slides.google.com, add a slide and choose **Insert → Video**. Search YouTube for a short talk or lesson on your topic, choose one, and click **Insert**. Play the deck (**Slideshow**), start the video, and click the **CC** (captions) button in the video player.",
       "**Expected result:** the words appear at the bottom of the video as people speak. If there is no **CC** button, or it is grayed out, that video has no captions: choose another one. If no video shows a **CC** button inside your slide show, open the same video on youtube.com and turn its captions on there. Write down one word the captions got wrong, if any.",
@@ -2652,7 +2644,7 @@ ICA.addUnit({
        "warn": "Never use anything that flashes more than three times a second. WCAG treats this as a seizure risk (its rule is called “Three Flashes or Below Threshold”). Large, fast movement can also make some people feel ill; keep movement small and slow."
       },
       {
-       "h": "Your turn 3 · works on a phone in some app versions · about 5 minutes"
+       "h": "Your turn 3 in some app versions"
       },
       "Give your whole deck one gentle transition. On a computer in Google Slides, choose **Slide → Transition**, pick **Dissolve** or **Fade** in the panel, and click **Apply to all slides**. In the phone app, tap **⋮** and look for **Transition**; if your version doesn’t have it, use a computer.",
       "**Expected result:** when you play the deck, each slide fades gently into the next, the same way every time. Nothing spins or flies."
@@ -2780,7 +2772,7 @@ ICA.addUnit({
     "intro": "Add a clip with captions, or a gentle transition, to your own deck, and check how it affects the file. Choose your app below.",
     "tasks": [
      {
-      "t": "Add a short clip and check it plays, with captions (needs a computer, about 15 minutes)",
+      "t": "Add a short clip and check it plays, with captions (needs a computer)",
       "app": {
        "google": [
         "Choose **Insert → Video** and pick a YouTube video or a video from your Google Drive.",
@@ -2805,7 +2797,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Estimate the size a clip would add (works on a phone, about 5 minutes)",
+      "t": "Estimate the size a clip would add",
       "write": "Clip length in seconds · bit rate in Mbps · my sum · size in MB · embed, link or online?",
       "how": [
        "Pick a clip you might use. If you don’t know its bit rate, assume 8 Mbps for ordinary HD video.",
@@ -2851,7 +2843,7 @@ ICA.addUnit({
       {
        "lead": "In Lesson 3 you copied a line from your storyboard into the speaker notes. Now make the notes useful."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 85 minutes of practice. Saying a talk out loud and recording it take longer than reading. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
+      "Saying a talk out loud and recording it take longer than reading.",
       "Notes work best as **prompts**: the point of the slide, the example you’ll use, a number you might forget, and the words that lead to the next slide. A full word-for-word script tempts you to read, and reading in a flat voice loses a room faster than any bad slide. Many speakers write the opening and the closing in full (those are the moments nerves hit hardest) and use prompts for the rest.",
       {
        "ex": "Slide 2 · “We need 6 people”\n• Now: 4 regulars, 2 moving away in spring\n• Story: last Saturday, gate locked by 11\n• Ask: “Who walked past and saw it closed?”\n→ Next: “The good news: it’s only two hours…”\n[2 min]",
@@ -2862,7 +2854,7 @@ ICA.addUnit({
        "warn": "Notes are saved in the file. If you share the deck, people can read them. Never write anything in notes that you wouldn’t say to the audience."
       },
       {
-       "h": "Your turn 1 · works on a phone · about 10 minutes"
+       "h": "Your turn 1"
       },
       "Open your Practice talk deck. Rewrite the notes on two slides as prompts, in the shape of the worked example: the point, one example or number, and a “Next:” line. Write your opening slide’s first two sentences in full.",
       "**Expected result:** each prompt fits on three to five short lines you could read in a glance. Nothing in the notes would embarrass you if the audience read it."
@@ -2884,7 +2876,7 @@ ICA.addUnit({
        "label": "Worked example: cutting to fit"
       },
       {
-       "h": "Your turn 2 · works on a phone · about 15 minutes"
+       "h": "Your turn 2"
       },
       "Rehearse your whole talk once, aloud, from start to finish. Play the deck on your phone (**Present** or **▶**) and start your phone’s stopwatch as you begin. Don’t stop for mistakes. Then write down: your time, your talking time from Lesson 2, and how many minutes you need to cut (if any). Mark which point you would cut or merge.",
       "**Expected result:** three numbers and one decision. Most first runs are too long. If yours fits, check that you didn’t rush."
@@ -2895,7 +2887,7 @@ ICA.addUnit({
      "body": [
       "A recording shows things you can’t notice while speaking: filler words (“um”, “so”, “basically”), speed, and habits such as turning away from the audience. The textbook recommends it too. One viewing is enough; you are looking for one or two things to change, not a list of faults.",
       {
-       "h": "Your turn 3 · works on a phone · about 10 minutes"
+       "h": "Your turn 3"
       },
       "Prop your phone up and record a video of yourself giving the first minute of your talk. Watch it once. Count your filler words, and note one thing you did well and one thing to change. Delete the video afterward if you like.",
       "**Expected result:** a number of filler words, one strength and one change. A pause feels long to you but normal to the audience, so the most common change is to pause instead of saying “um”."
@@ -3043,7 +3035,7 @@ ICA.addUnit({
     "intro": "Get your talk ready to give: prompts in the notes and a timed run that fits. Choose your app below.",
     "tasks": [
      {
-      "t": "Write prompts in the notes for every slide (works on a phone, about 15 minutes)",
+      "t": "Write prompts in the notes for every slide",
       "app": {
        "google": [
         "**Phone:** tap **⋮** → **Speaker notes** (or the notes button under the slide). **Computer:** type in the area under the slide (**View → Show speaker notes** if it is hidden).",
@@ -3062,7 +3054,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Rehearse with a timer, then cut if you run long (works on a phone, about 25 minutes)",
+      "t": "Rehearse with a timer, then cut if you run long",
       "write": "Run 1 time · talking time · minutes to cut · what I cut · Run 2 time",
       "app": {
        "google": [
@@ -3127,7 +3119,7 @@ ICA.addUnit({
       {
        "lead": "In a room, your laptop usually connects to a projector or a TV with a cable. Most problems on the day happen here, so practice it before."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 90 minutes of practice. Allow extra days to find a listener for Your turn 3, so ask someone early. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
+      "Allow extra days to find a listener for Your turn 3, so ask someone early.",
       "The usual cable is [[hdmi|HDMI]]. Many newer laptops have only [[usb-c|USB-C]] ports, so they need an adapter or a USB-C to HDMI cable. Ask the venue what they have, and bring your own adapter if your laptop needs one.",
       "Once connected, the computer can use the second screen in two ways. [[mirror-display|Mirror]] (Windows calls it **Duplicate**) shows the same picture on both screens. [[extend-display|Extend]] treats the projector as a second screen next to yours, so different things can appear on each.",
       {
@@ -3157,7 +3149,7 @@ ICA.addUnit({
       },
       "If in doubt on the day, choose mirror and keep a printed copy of your notes. The audience sees the slides either way.",
       {
-       "h": "Your turn 1 · needs a computer · about 5 minutes"
+       "h": "Your turn 1 · needs a computer"
       },
       "You can do this without a projector. On a Windows 11 laptop, press [[kbd:Win]] + [[kbd:P]]. Read the options in the panel that opens, then press [[kbd:Esc]] to close it without changing anything. On a Mac or Chromebook, open the display settings from the table and find where mirror and extend would appear.",
       "**Expected result (Windows):** four options: **PC screen only**, **Duplicate**, **Extend** and **Second screen only**. With no second screen connected, choosing one changes nothing, which is why it is safe to practice.",
@@ -3201,7 +3193,7 @@ ICA.addUnit({
        "tip": "Three keys work in most apps on a computer. The arrow keys move between slides. Type a slide number and press [[kbd:Enter]] to jump to it. Press [[kbd:B]] to make the screen black (press it again to return), which pulls attention back to you for a story or a discussion."
       },
       {
-       "h": "Your turn 2 · needs a computer · about 8 minutes"
+       "h": "Your turn 2 · needs a computer"
       },
       "Open your deck at slides.google.com. Click the arrow next to **Slideshow** and choose **Presenter view**. Two windows open: the slide show, and a smaller window with your notes and a timer. Click the slide show window and press the right arrow key twice: the notes in the smaller window change with each slide. Then press [[kbd:B]], and press it again. Press [[kbd:Esc]] to finish.",
       "**Expected result:** the notes change with each slide, the timer runs, and [[kbd:B]] turns the slide black and back. If the notes window doesn’t appear, your browser may have blocked a pop-up window: allow pop-ups for docs.google.com and try again.",
@@ -3251,7 +3243,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 3 · works on a phone · about 20 minutes"
+       "h": "Your turn 3"
       },
       "Give your talk (or at least the first three minutes and the close) to one person, in the room or by a video call on your phone. Show the slides on your phone or share them. Then ask the five questions and write down the answers.",
       "**Expected result:** five short answers. Compare the first answer with your main message from Lesson 1. If they don’t match, your message needs to be clearer, or said more than once.",
@@ -3387,7 +3379,7 @@ ICA.addUnit({
     "intro": "Practice the setup and give the talk to someone. Choose your app below for presenter view.",
     "tasks": [
      {
-      "t": "Open presenter view and practice the keys (needs a computer, about 10 minutes)",
+      "t": "Open presenter view and practice the keys (needs a computer)",
       "app": {
        "ms": [
         "Desktop PowerPoint: on the **Slide Show** tab, check **Use Presenter View**, then choose **From Beginning**. With only one screen, start the show, click the **…** button on the control bar at the bottom left and choose **Show Presenter View**.",
@@ -3411,7 +3403,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Give your talk to one listener and collect feedback (works on a phone, about 25 minutes)",
+      "t": "Give your talk to one listener and collect feedback",
       "write": "Their one-sentence message · hardest slide · speed · clear action? · one change",
       "how": [
        "Ask a friend, family member or colleague for 15 minutes, in person or on a video call.",
@@ -3458,7 +3450,7 @@ ICA.addUnit({
       {
        "lead": "Online, the audience sees exactly what you share and nothing else. The common mistakes are sharing too much (your whole screen, with messages popping up) or the wrong thing (your notes instead of the slides)."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 85 minutes of practice. Setting up two devices for a practice share takes time the first time. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
+      "Setting up two devices for a practice share takes time the first time.",
       "Most meeting apps let you choose what to share. Google Meet, for example, lets you present a browser tab, a single window or your entire screen. Choose the tab or window that shows the slide show, not presenter view.",
       {
        "fig": "<svg viewBox=\"0 0 340 290\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Share the whole screen</text><rect class=\"d-panel\" x=\"40\" y=\"28\" width=\"260\" height=\"100\" rx=\"6\" stroke-width=\"2\"/><rect class=\"d-lup\" x=\"54\" y=\"40\" width=\"160\" height=\"76\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"82\" text-anchor=\"middle\">Slide show</text><rect class=\"d-rose\" x=\"222\" y=\"40\" width=\"68\" height=\"34\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"256\" y=\"62\" text-anchor=\"middle\">Message</text><rect class=\"d-gold\" x=\"222\" y=\"82\" width=\"68\" height=\"34\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"256\" y=\"104\" text-anchor=\"middle\">Email</text><text class=\"s\" x=\"170\" y=\"146\" text-anchor=\"middle\">Audience sees all of it, pop-ups too</text><text x=\"170\" y=\"178\" text-anchor=\"middle\">Share one window or tab</text><rect class=\"d-panel\" x=\"40\" y=\"188\" width=\"260\" height=\"76\" rx=\"6\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect class=\"d-lup\" x=\"90\" y=\"196\" width=\"160\" height=\"60\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"231\" text-anchor=\"middle\">Slide show</text><text class=\"s\" x=\"170\" y=\"282\" text-anchor=\"middle\">Audience sees only the slides</text></svg>",
@@ -3526,7 +3518,7 @@ ICA.addUnit({
       "**Sound from videos needs an extra step.** In Google Meet, presenting a Chrome tab shares that tab’s sound by default; for a window or your whole screen, you have to turn on system audio. Other meeting apps have a similar “share sound” option.",
       "**Check before you start.** Ask one person, “Can you see the first slide?” When you make a key point, look at the camera, not at your own face on the screen.",
       {
-       "h": "Your turn 1 · needs a computer and a phone · about 15 minutes"
+       "h": "Your turn 1 · needs a computer and a phone"
       },
       "Practice sharing with yourself, using your phone as the audience. On the computer, open your deck in Chrome and click **Slideshow**. In another tab, go to meet.google.com, click **New meeting → Start an instant meeting**, and copy the meeting link. Join the same meeting from the Google Meet app on your phone, and turn the phone’s microphone and sound off to avoid echo. On the computer, click **Share screen** (or **Present now**), choose to share a tab (**Chrome Tab** or **A tab**, depending on the version), and pick the tab with your slides.",
       "**Expected result:** your phone shows the slide, and only the slide: no other tabs, no email. Move to the next slide on the computer and watch the phone follow, a moment later. Then stop sharing and leave the meeting on both devices. If you have no Google account, any meeting app with a share button works the same way.",
@@ -3560,12 +3552,12 @@ ICA.addUnit({
       "Your computer’s and phone’s own captions appear on your own screen. They reach the audience only if that screen is shown or shared. In an online meeting, remind people that they can turn on the meeting app’s captions for themselves.",
       "Automatic captions make mistakes, especially with names, technical terms and accents. Put key names and terms on your slides so people can check spellings, and speak clearly into a decent microphone.",
       {
-       "h": "Your turn 2 · works on a phone · about 5 minutes"
+       "h": "Your turn 2"
       },
       "Try your phone’s own captions. On many Android phones, press a volume button and tap the captions icon under the volume bar, or open **Settings** and search for **Live Caption**. On an iPhone, search **Settings** for **Live Captions** (not on every model or in every language). Play any video with speech, or a voice message, and watch the captions. Turn them off afterward if you like.",
       "**Expected result:** words appear on screen as people speak. Note one word the captions got wrong; names are the usual problem.",
       {
-       "h": "Your turn 3 · needs a computer · about 5 minutes"
+       "h": "Your turn 3 · needs a computer"
       },
       "In your deck at slides.google.com, click **Slideshow** and press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:C]]. Allow the microphone if asked. Say one sentence with a person’s name and a technical term in it, such as “Priya will show the slide master”.",
       "**Expected result:** your words appear at the bottom of the slide, without punctuation. If a name comes out wrong, that is a good reason to show key names on the slide.",
@@ -3686,7 +3678,7 @@ ICA.addUnit({
     "intro": "Get ready to present online: a window-only share, silence, and captions. Choose your app below.",
     "tasks": [
      {
-      "t": "Run the slide show in a window and share only that (needs a computer, about 15 minutes)",
+      "t": "Run the slide show in a window and share only that (needs a computer)",
       "app": {
        "google": [
         "Open the deck in a browser tab and click **Slideshow**.",
@@ -3718,7 +3710,7 @@ ICA.addUnit({
       ]
      },
      {
-      "t": "Try live captions (needs a computer, about 5 minutes)",
+      "t": "Try live captions (needs a computer)",
       "appNote": "LibreOffice Impress and Keynote don’t have built-in live captions. Try your computer’s instead. On Windows 11, press [[kbd:Win]] + [[kbd:Ctrl]] + [[kbd:L]] for **Live captions** (allow it to include microphone audio in its settings). On a Mac with Apple’s own chips, turn on **Live Captions** in **System Settings → Accessibility**. Or try the captions in your meeting app during the practice share.",
       "app": {
        "ms": [
@@ -3770,7 +3762,6 @@ ICA.addUnit({
       {
        "lead": "Your deck will meet more people than the ones in the room. Some will read it later on a phone. Some will use a screen reader. Some can’t tell red from green. Some will watch a recording without sound."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "Accessible slides work for all of them. You have already met most of the habits in this unit: titles in placeholders (Lesson 4), strong contrast (Lesson 5), alt text (Lesson 6) and captions (Lesson 8). This lesson adds the checks.",
       {
        "table": [
@@ -3843,7 +3834,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 1 · works on a phone · about 10 minutes"
+       "h": "Your turn 1"
       },
       "Go through your Practice talk deck slide by slide with the seven human checks from the list in this section: titles, alt text, color alone, contrast and size, captions, link text and tables. In your notes app, write each problem you find and the slide number. Fix two of them now.",
       "**Expected result:** a short list such as “Slide 4: title only says ‘Chart’; slide 6: no alt text”, and two fixes done. Finding problems is the point; a first check almost always finds some."
@@ -3865,7 +3856,7 @@ ICA.addUnit({
        "tip": "Testing with a real screen reader is useful, but on a phone it changes how every gesture works, which can be hard to undo. Learn how to turn it off before you turn it on. On Windows 11, [[kbd:Win]] + [[kbd:Ctrl]] + [[kbd:Enter]] turns Narrator on and off."
       },
       {
-       "h": "Your turn 2 · works on a phone · about 5 minutes"
+       "h": "Your turn 2"
       },
       "Mei built a slide in this order: (1) the organization’s logo in a corner, (2) a chart, (3) the slide title, (4) a small text box with the data source. In your notes app, write: the order a screen reader will read them, and the order they should be read. Then read on."
      ]
@@ -3891,7 +3882,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 3 · works on a phone · about 6 minutes"
+       "h": "Your turn 3"
       },
       "Look at your deck in grayscale on your phone. On many Android phones, open **Settings** and search for **grayscale** (it is often under **Accessibility → Color correction**, or in **Digital Wellbeing** as part of bedtime mode). On an iPhone: **Settings → Accessibility → Display & Text Size → Color Filters → Grayscale**. Play your deck, then turn grayscale off again.",
       "**Expected result:** every slide still makes sense in gray. If a chart or a status depends on color, add a label or a symbol to it.",
@@ -4086,7 +4077,6 @@ ICA.addUnit({
       {
        "lead": "When a deck leaves your hands, choose the form that fits how people will use it."
       },
-      "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice is three Your turn tasks, the Try questions, the check questions and the Apply tasks. Typing on a phone takes about 15 to 35 percent longer than most people expect, so allow for that.",
       "Unit 2 covered cloud sharing and permissions ({{sharing-permissions}}). For decks, the choice looks like this:",
       {
        "table": [
@@ -4167,12 +4157,12 @@ ICA.addUnit({
        "warn": "Before sharing any version, look through the speaker notes, comments and any hidden slides. They are saved in the file, and notes also appear in PDFs and handouts if you choose a layout with notes. In desktop PowerPoint for Windows, **File → Info → Check for Issues → Inspect Document** finds and removes notes, comments and personal information."
       },
       {
-       "h": "Your turn 1 · works on a phone · about 6 minutes"
+       "h": "Your turn 1"
       },
       "Share your Practice talk deck as a view-only link. In the Google Slides app, open the deck and tap the **Share** button (a person with a **+**) or **⋮** → **Share & export** → **Share**. Find the link setting (it may say **Restricted**, under **General access** or **Manage access**), change it to **Anyone with the link**, and set the role to **Viewer**. Tap **Copy link**.",
       "**Expected result:** a link you could paste into a message. Anyone who opens it can see the deck, but can’t change it. Set it back to **Restricted** afterward if you don’t want to share it yet.",
       {
-       "h": "Your turn 2 · works on a phone · about 6 minutes"
+       "h": "Your turn 2"
       },
       "Save a PDF of your deck. In the phone app, tap **⋮** → **Share & export**, then **Save as** or **Send a copy**, and choose **PDF** (the names vary a little by version). Save it to your phone or to Google Drive. On a computer, choose **File → Download → PDF document**. Open the PDF.",
       "**Expected result:** one page per slide, with your fonts and pictures in place. Your speaker notes are not in it, and any transition is gone."
@@ -4190,7 +4180,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 3 · works on a phone · about 5 minutes"
+       "h": "Your turn 3"
       },
       "Find the size of the PDF you saved in Your turn 2. Open your phone’s **Files** app (or Google Drive), find the PDF, and look at its details. iPhone: touch and hold the file, then tap **Get Info**. Android: tap **⋮** next to the file, then **File info** or **Details**. Write down the size, and compare it with a 25 MB email limit.",
       "**Expected result:** a size in KB or MB. A short deck with a few photos is usually well under 25 MB. If yours is larger, the photos are the likely cause: shrink them and save the PDF again."
@@ -4354,7 +4344,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Share a link with the right permission (works on a phone, about 5 minutes)",
+      "t": "Share a link with the right permission",
       "appNote": "LibreOffice Impress has no sharing service of its own. Save the file as .odp, or as .pptx if the other person uses PowerPoint, in a cloud storage service such as Google Drive, OneDrive or iCloud Drive. Then share it from there with view or edit permission.",
       "app": {
        "ms": [
@@ -4375,7 +4365,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Check notes, comments and size before sending (works on a phone, about 10 minutes)",
+      "t": "Check notes, comments and size before sending",
       "write": "Notes or comments I removed · file size before · file size after",
       "how": [
        "Read through every slide’s speaker notes and any comments. Remove anything not meant for the people you are sending to.",

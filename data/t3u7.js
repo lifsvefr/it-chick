@@ -52,7 +52,6 @@ ICA.addUnit({
           h:"What R is",
           body:[
             {lead:"R is a free programming language, and the program that runs it, made for statistics, data and charts."},
-            "**Time for this lesson:** about 20 minutes of reading and about 60 minutes of practice. The practice includes three Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply tasks at the end (about 15 minutes). Everything **works on a phone**.",
             "You have used R twice already. In Unit 6, Lesson 3, you flipped coins in the Data Lab with `<-`, `c()`, `==`, `sample()` and `set.seed()`. Unit 7 used R again for tests and a regression line. Those units gave you only the few pieces they needed. This unit starts again from the beginning, goes slowly, and fills the gaps. When a piece is one you already know, the lesson says so.",
             "A **programming language** is a precise way of writing instructions for a computer. [[r-language|R]] was designed by statisticians for working with data. Its everyday words are things like `mean()`, `table()` and `hist()`, so one short line of R often does the work of many clicks in a spreadsheet.",
             "The name means two things: the **language** you write, and the **program** that reads it and carries it out. R was created by Ross Ihaka and Robert Gentleman at the University of Auckland in New Zealand, and version 1.0.0 came out in February 2000. A volunteer group, the R Core Team, looks after it. It is free and **open source**: anyone can download it, use it for any purpose and read its code.",
@@ -66,9 +65,9 @@ ICA.addUnit({
                 ["CRAN", "The official website where R and most packages are downloaded"]
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "Open the R scratchpad with the link below. It is a blank page in the Data Lab where nothing is checked or graded, and your code is saved on this device. The first time, R downloads (up to 46 MB), so use Wi-Fi if you can; a line under the buttons says when R is ready. Delete the note line in the box, type these five lines and press **▶ Run**. To come back here, use your browser’s Back button.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {
               code:"2 + 3\nR.version.string\n# a note for people: R skips this line\n10 / 4\n2 ^ 10   # a note can also go at the end of a line",
               lang:"r",
@@ -107,7 +106,7 @@ ICA.addUnit({
             },
             "The Data Lab fits 80 characters on a line, so its breaks always fall in the same place. RStudio on a computer fits the width of its window, so the breaks there may fall elsewhere. The values are the same.",
             "On a phone, a long line may not fit the screen. Swipe sideways on the Output to see the whole line.",
-            {h:"Your turn 2 · works on a phone · about 5 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, delete what is in the box, then type and run these two lines. The `:` key is in the key row.",
             {code:"1:40\n100:130", lang:"r", label:"Type this"},
             "Before you look at the Output, say where you think the second line of each answer starts. Then compare. The answer is at the start of the next section."
@@ -191,7 +190,7 @@ ICA.addUnit({
               warn:"The Data Lab has **base R only**. Packages such as [[dplyr|dplyr]] and [[ggplot2|ggplot2]] (Unit 9) can’t be installed there. Use R on a computer or Posit Cloud for those."
             },
             "**Which version?** A new version of R (4.4, 4.5, 4.6) usually comes out once a year, in spring, with bug-fix releases in between, such as 4.6.1. `R.version.string` shows yours. Anything from R 4.1 onward runs every example in this unit.",
-            {h:"Your turn 3 · works on a phone · about 12 minutes"},
+            {h:"Your turn 3"},
             "First, a small script of your own. In the R scratchpad, delete the box and type these six lines. Three are notes; three are calculations about a phone plan that costs 12.99 a month.",
             {
               code:"# Phone plan: 12.99 a month\n12.99 * 12\n# Cost per day over a year\n12.99 * 12 / 365\n# The same, rounded to 2 decimals\nround(12.99 * 12 / 365, 2)",
@@ -201,7 +200,7 @@ ICA.addUnit({
             {ex:"[1] 155.88\n[1] 0.4270685\n[1] 0.43", label:"Expected output", mono:true},
             "`round(…, 2)` rounds to 2 decimal places; Lesson 4 explains it. Change 12.99 to the price of your own plan in all three lines and run again.",
             "Now try the buttons on a real challenge. You may have solved **Store and calculate** in Unit 6. Open it, press **Hint** twice, then **Show an answer**, then **Start again** to put the starting code back. Type the answer yourself and press **Check**. You should see “✓” and a green list of passed tests.",
-            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Try every button, then solve it and press Check (works on a phone)"}
+            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Try every button, then solve it and press Check"}
           ]
         }
       ],
@@ -252,10 +251,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Two short tasks in the Data Lab. Both **work on a phone**.",
+        intro:"Two short tasks in the Data Lab.",
         tasks:[
           {
-            t:"A calculator script about your own life (works on a phone, about 10 minutes)",
+            t:"A calculator script about your own life",
             how:[
               "In the R scratchpad, write at least three calculations about something you pay for or count: rent per day, minutes of exercise per week, liters of water per month.",
               "Put a `#` note above each calculation that says what it works out.",
@@ -265,7 +264,7 @@ ICA.addUnit({
             write:"My script… What it printed… What changed when I changed one number…"
           },
           {
-            t:"Read the brackets (works on a phone, about 5 minutes)",
+            t:"Read the brackets",
             how:[
               "In the R scratchpad, run `1:100`.",
               "Count how many lines R needs, and write down the number in brackets at the start of each line.",
@@ -308,7 +307,7 @@ ICA.addUnit({
           h:"RStudio: a window around R",
           body:[
             {lead:"Most people who use R on a computer type it into RStudio, a free program that wraps R in a friendlier window."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. Three Your turn tasks and the Try and check questions **work on a phone**. The Apply task that installs R and RStudio **needs a computer** and takes about 30 minutes; if you have no computer, Posit Cloud works in a browser. On a phone only, without the install, plan about 55 minutes.",
+            "The Apply task that installs R and RStudio **needs a computer** and takes about 30 minutes; if you have no computer, Posit Cloud works in a browser.",
             "[[rstudio|RStudio]] is an **[[ide|IDE]]**, an integrated development environment: one program that puts a code editor, a place to run code, a list of your objects, a file browser, charts and help pages in one window. It is made by **Posit**, a company that was itself called RStudio until 2022.",
             "RStudio doesn’t do the calculating. R does. So you install **R first** (from CRAN), then **RStudio** (from Posit), and from then on you open RStudio, which starts R for you in the background. The Apply task at the end gives the steps for Windows 10 and 11, macOS and Chromebooks.",
             "When RStudio opens, you see up to four **panes**. Data Carpentry describes the default layout like this:",
@@ -344,9 +343,9 @@ ICA.addUnit({
               ]
             },
             "**End of input** means “R reached the end of your code while it was still waiting for something”. An **incomplete string** is a piece of text (a **string**) whose closing quote is missing.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, delete the box. Type this line, with one `)` missing, and press **▶ Run**:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"mean(c(4, 8, 6)", lang:"r", label:"Type this"},
             {ex:"Error (couldn’t read the code): unexpected end of input", label:"Expected output", mono:true},
             "Under the Output, the Data Lab adds a plain-language note: R reached the end while still waiting for a closing bracket or quote. Now tap at the end of the line, add `)`, and run again. Expected: `[1] 6`.",
@@ -368,7 +367,7 @@ ICA.addUnit({
               ]
             },
             "The Data Lab’s box works like a script that runs from top to bottom every time you press ▶ Run. The scratchpad saves your code on this device, in this browser. To keep a copy somewhere else, select the code, copy it, and paste it into a notes app or an email to yourself.",
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, delete the box and type this script about bus fares. The spaces before each `#` are only for reading; one space is enough. The `<-` key types the arrow with spaces around it.",
             {
               code:"# Bus fares for one week\nfare <- 2.75        # one trip\ntrips <- 10         # trips this week\nweek <- fare * trips\nweek\n# A month is about 4.3 weeks\nweek * 4.3",
@@ -377,7 +376,7 @@ ICA.addUnit({
             },
             {ex:"[1] 27.5\n[1] 118.25", label:"Expected output", mono:true},
             "Only two lines print: `week` on its own line, and the last calculation. Lines that store a value with `<-` print nothing, and notes print nothing.",
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "The fare goes up to 3.10. Change only the second line to `fare <- 3.10` and press ▶ Run again. Every result that depends on the fare changes. Expected:",
             {ex:"[1] 31\n[1] 133.3", label:"Expected output", mono:true},
             "This is the point of a script: change one input, rerun, and every step is done again the same way. R drops the zero at the end, so 31.0 prints as 31."
@@ -517,7 +516,7 @@ ICA.addUnit({
         intro:"Set up R on a computer if you have one. If you don’t, Posit Cloud works in a browser, and the Data Lab is enough for this whole unit.",
         tasks:[
           {
-            t:"Install R and RStudio (needs a computer, about 30 minutes)",
+            t:"Install R and RStudio (needs a computer)",
             how:{
               win:[
                 "These steps are the same on Windows 10 and Windows 11. Go to **cloud.r-project.org** (CRAN). Choose **Download R for Windows**, then **base**, then the download link for the current version.",
@@ -547,7 +546,7 @@ ICA.addUnit({
             write:"Where I set up R… The version it showed… What `bus.R` printed…"
           },
           {
-            t:"Make a Posit Cloud project (works on a phone, easier on a tablet or computer; about 15 minutes)",
+            t:"Make a Posit Cloud project (easier on a tablet or computer)",
             how:[
               "Go to **posit.cloud**, choose **Sign Up** and make a free account.",
               "Open **Your Workspace**, then **New Project → New RStudio Project**, and name it `r-basics` (gear icon → **Info**).",
@@ -585,7 +584,6 @@ ICA.addUnit({
           h:"R as a calculator",
           body:[
             {lead:"The quickest way to get comfortable with R is to give it some sums."},
-            "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply tasks (about 20 minutes). Everything **works on a phone**, in the R scratchpad.",
             {code:"12.5 * 4\n(59 + 73 + 2) / 3\n2 ^ 10\n2 + 3 * 4\n(2 + 3) * 4", lang:"r", label:"R as a calculator"},
             {ex:"[1] 50\n[1] 44.66667\n[1] 1024\n[1] 14\n[1] 20", label:"Output", mono:true},
             {
@@ -600,9 +598,9 @@ ICA.addUnit({
             "These symbols are called **operators**. R uses the usual **order of operations**: parentheses first, then powers, then `*` and `/`, then `+` and `-`. So `2 + 3 * 4` is 2 + 12 = 14, but `(2 + 3) * 4` is 5 × 4 = 20. When you are not sure, add parentheses. Extra parentheses never hurt.",
             "Two habits from Unit 6 still apply. R always writes decimals with a **period** (`12.5`), whatever your phone’s language settings. And you type big numbers **without commas** (`1500`, not `1,500`), because in R a comma separates things.",
             "R **shows** about 7 digits (`44.66667`) but **keeps** many more, so later calculations stay accurate.",
-            {h:"Your turn 1 · works on a phone · about 5 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, delete the box. Before you run these lines, work out each answer in your head or on paper. Then type them and press **▶ Run**.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"100 - 20 * 3\n(100 - 20) * 3\n250 / 8", lang:"r", label:"Type this"},
             {ex:"[1] 40\n[1] 240\n[1] 31.25", label:"Expected output", mono:true},
             "If your first answer was 240, you worked from left to right. R multiplies first: 20 × 3 = 60, then 100 − 60 = 40."
@@ -636,11 +634,11 @@ ICA.addUnit({
             {
               tip:"You will also see `=` used to store a value (`price = 12.5`). It works, but most R guides use `<-` and keep `=` for naming the parts of a function, which Lesson 4 shows. This unit does the same."
             },
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Predict first, then run. Type these four lines in the scratchpad. Before you press ▶ Run, write down what you think the last line prints.",
             {code:"rate <- 20\npay <- rate * 3\nrate <- 25\npay", lang:"r", label:"Type this"},
             "The answer is at the start of the next section. The Lab challenge below uses exactly this idea. You met it in Unit 6 and in Lesson 1; if you solved it there, you can skip it now.",
-            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Store a price, a quantity and their product, then print it (works on a phone)"}
+            {lab:"dl-r-calc", t:"Challenge: Store and calculate. Store a price, a quantity and their product, then print it"}
           ]
         },
         {
@@ -662,7 +660,7 @@ ICA.addUnit({
             "The error message means “one side of `*` isn’t a number”. (A **binary operator** is a symbol with a value on each side, like `*` or `+`.) To turn text digits into a number, use `as.numeric()`: `as.numeric(\"12.5\")` gives the number 12.5. Lesson 5 explains error messages in detail.",
             "TRUE and FALSE are written in capitals and without quotes. `\"TRUE\"` in quotes is just four letters of text.",
             "In Unit 6 you made vectors (rows of values) with `c()`. A vector holds **one type**. If you mix types, R changes everything to the most flexible one, which is text: `c(1, \"two\", 3)` becomes `\"1\" \"two\" \"3\"`. That is why one stray word in a column of numbers can turn the whole column into text.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Type and run these four lines. Before each one, say which type you expect.",
             {code:"class(42)\nclass(\"42\")\nclass(FALSE)\nas.numeric(\"12.5\") * 4", lang:"r", label:"Type this"},
             {ex:"[1] \"numeric\"\n[1] \"character\"\n[1] \"logical\"\n[1] 50", label:"Expected output", mono:true},
@@ -695,7 +693,7 @@ ICA.addUnit({
               ]
             },
             "One more fact from Unit 6: in arithmetic, R counts TRUE as 1 and FALSE as 0. Lesson 4 uses that to count with vectors.",
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "Store your own age (or any number) as `age`, and a city name as `city`. Then write three questions about them and run all five lines. For example:",
             {code:"age <- 34\ncity <- \"Osaka\"\nage >= 18\nage == 40\ncity == \"osaka\"", lang:"r", label:"An example to adapt"},
             {ex:"[1] TRUE\n[1] FALSE\n[1] FALSE", label:"Output for this example", mono:true},
@@ -777,10 +775,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Two small programs in the R scratchpad. Both **work on a phone**.",
+        intro:"Two small programs in the R scratchpad.",
         tasks:[
           {
-            t:"A shopping trip with objects (works on a phone, about 10 minutes)",
+            t:"A shopping trip with objects",
             how:[
               "Store three prices you know, with good snake_case names, for example `bread_price <- 3.2`.",
               "Store how many of each you buy, then store the total in `total` and print it.",
@@ -790,7 +788,7 @@ ICA.addUnit({
             write:"My script… The total before and after rerunning… My sentence…"
           },
           {
-            t:"Types and comparisons (works on a phone, about 10 minutes)",
+            t:"Types and comparisons",
             how:[
               "Run `class()` on a number, on text in quotes, and on TRUE.",
               "Run `\"7\" * 2`. Read the error. Then fix it with `as.numeric(\"7\") * 2` (expected: `[1] 14`).",
@@ -827,7 +825,6 @@ ICA.addUnit({
           h:"Vectors: many values in one object",
           body:[
             {lead:"A vector is an ordered row of values of one type, and it is R’s basic building block."},
-            "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply tasks (about 20 minutes). Everything **works on a phone**.",
             "You made **[[r-vector|vectors]]** with `c()` in Unit 6 (`c` stands for “combine”). Each value in a vector is called an **element**. Here are Mei’s step counts for one week, stored as one object:",
             {code:"steps <- c(4200, 8100, 6550, 12030, 3900, 7400, 9800)\nlength(steps)\nsteps / 1000\nmean(steps)", lang:"r", label:"A week of steps"},
             {ex:"[1] 7\n[1]  4.20  8.10  6.55 12.03  3.90  7.40  9.80\n[1] 7425.714", label:"Output", mono:true},
@@ -840,9 +837,9 @@ ICA.addUnit({
               ]
             },
             "Remember from Lesson 3: a vector holds **one type**. A vector of numbers can’t also hold a word; if you add one, everything becomes text.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "Five daily temperatures in °C. Convert all of them to °F in one line (°F = °C × 9 ÷ 5 + 32). In the scratchpad, type:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"temps <- c(18, 21, 25, 19, 16)\ntemps * 9 / 5 + 32\nlength(temps)", lang:"r", label:"Type this"},
             {ex:"[1] 64.4 69.8 77.0 66.2 60.8\n[1] 5", label:"Expected output", mono:true},
             "R printed `77.0` with a zero so that all five values line up with one decimal place."
@@ -874,7 +871,7 @@ ICA.addUnit({
               cap:"A TRUE/FALSE vector inside [ ] keeps the TRUE positions."
             },
             "`sum(steps > 7000)` counts the days over 7,000, because TRUE counts as 1 and FALSE as 0 (Unit 6 used the same trick with `mean()` to get a share).",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Keep the `temps` line from Your turn 1, delete the rest, and add four lines:",
             {code:"temps <- c(18, 21, 25, 19, 16)\ntemps[3]\ntemps[temps > 18]\nsum(temps > 18)\nmean(temps > 18)", lang:"r", label:"Type this"},
             {ex:"[1] 25\n[1] 21 25 19\n[1] 3\n[1] 0.6", label:"Expected output", mono:true},
@@ -907,12 +904,12 @@ ICA.addUnit({
               ]
             },
             "On a computer, `?round` (or `help(round)`) opens the function’s help page in RStudio’s Help tab. It lists every argument and its default, and ends with examples. Help pages don’t open in the Data Lab; Lesson 5 shows other ways to get help.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "With the same `temps`, type and run:",
             {code:"temps <- c(18, 21, 25, 19, 16)\nmean(temps)\nround(mean(temps / 3), digits = 1)\nmax(temps) - min(temps)", lang:"r", label:"Type this"},
             {ex:"[1] 19.8\n[1] 6.6\n[1] 9", label:"Expected output", mono:true},
             "The second line works from the inside out: divide every temperature by 3, take the mean (6.6), then round to 1 decimal. The last line is the range: the warmest day minus the coldest. Now solve the Lab challenge, which asks for a mean, a median and a length:",
-            {lab:"dl-r-vector", t:"Challenge: A vector of scores. Store the mean, the median and the number of scores (works on a phone)"}
+            {lab:"dl-r-vector", t:"Challenge: A vector of scores. Store the mean, the median and the number of scores"}
           ]
         },
         {
@@ -933,7 +930,7 @@ ICA.addUnit({
             {
               warn:"Don’t replace a missing value with 0 to make the NA go away. A 0 claims the value was zero, which changes the mean. Leave it out with `na.rm = TRUE`, and say how many were missing."
             },
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "Sione recorded rainfall (mm) for five days, but day 3 is missing. Type and run:",
             {code:"rain <- c(4, 0, NA, 12, 6)\nsum(rain)\nsum(rain, na.rm = TRUE)\nmean(rain, na.rm = TRUE)\nsum(is.na(rain))", lang:"r", label:"Type this"},
             {ex:"[1] NA\n[1] 22\n[1] 5.5\n[1] 1", label:"Expected output", mono:true},
@@ -1012,7 +1009,7 @@ ICA.addUnit({
         intro:"Two small programs about your own numbers. Both **work on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"A week in numbers (works on a phone, about 12 minutes)",
+            t:"A week in numbers",
             how:[
               "Make a vector of something you count each day for a week: steps, cups of tea, minutes reading, money spent. For example `cups <- c(2, 3, 1, 4, 2, 0, 3)`.",
               "Find its `sum()`, `mean()`, `median()`, `min()` and `max()`. For the example: 15, 2.142857, 2, 0 and 4.",
@@ -1022,7 +1019,7 @@ ICA.addUnit({
             write:"My vector… Its total, mean and median… Days over my limit…"
           },
           {
-            t:"One missing day (works on a phone, about 8 minutes)",
+            t:"One missing day",
             how:[
               "Change one value in your vector to `NA` and run `mean()` again. You should see `NA`.",
               "Fix it with `na.rm = TRUE`, and count the missing values with `sum(is.na(…))`.",
@@ -1064,7 +1061,6 @@ ICA.addUnit({
           h:"Errors and warnings",
           body:[
             {lead:"Everyone who writes R sees error messages every day. They look stern, but most of them point straight at the problem."},
-            "**Time for this lesson:** about 15 minutes of reading and about 65 minutes of practice. The practice includes three Your turn tasks, the Try questions, the check questions and the Apply tasks (about 20 minutes). Everything **works on a phone**.",
             "R gives two kinds of message:",
             {
               list:[
@@ -1119,9 +1115,9 @@ ICA.addUnit({
               ]
             },
             "Two examples of the fourth row. `price <- 12,5` gives `unexpected ','`, because R reads a comma as “next item”, never as a decimal mark. `price <- 12.5 qty <- 4` on one line gives `unexpected symbol`: R expected the line to end after `12.5`, and then found another name. Put each command on its own line.",
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "Make each error on purpose, so you recognize it later. In the R scratchpad, run these lines **one at a time**: type one line, press ▶ Run, read the message and the note under it, then delete the line and type the next.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"Total\nMean(c(1, 2))\n\"3\" * 2\nprice <- 12,5", lang:"r", label:"Type one line at a time"},
             {
               ex:"Error: object 'Total' not found\nError: could not find function \"Mean\"\nError: non-numeric argument to binary operator\nError (couldn’t read the code): unexpected ','",
@@ -1144,7 +1140,7 @@ ICA.addUnit({
             {code:"x <- 5\nx * 2\ny * 2\nx + 1", lang:"r", label:"A running error on line 3"},
             {ex:"[1] 10\nError: object 'y' not found", label:"Output", mono:true},
             "Line 2 printed 10. Line 3 stopped R, so line 4 never ran. When a script has several mistakes, R shows the reading errors first. Fix one mistake, run again, and read the next message.",
-            {h:"Your turn 2 · works on a phone · about 12 minutes"},
+            {h:"Your turn 2"},
             "This script should print the mean of three numbers (2) and the mean of three scores (85). It has three mistakes. Type it exactly as shown, mistakes included:",
             {code:"scores <- c(72, 88, 95)\navg <- Mean(scores)\ndouble <- \"3\" * 2\nmean(c(1, 2, 3)\navg", lang:"r", label:"Type this (it has three mistakes)"},
             "Press ▶ Run, read the message, look at the line it names **and the line before it**, fix one thing, and run again. Repeat until it works. You should meet the messages in this order:",
@@ -1171,7 +1167,7 @@ ICA.addUnit({
               ]
             },
             "The habit that catches silent mistakes: look at every result and ask “is that about what I expected?”. Check how many values you have with `length()`, and look at a few of them. Lessons 6 and 7 add more checks for tables of data.",
-            {h:"Your turn 3 · works on a phone · about 5 minutes"},
+            {h:"Your turn 3"},
             "Type and run these three lines:",
             {code:"c(1,000, 2,500)\nlength(c(1,000, 2,500))\nlength(c(1000, 2500))", lang:"r", label:"Type this"},
             {ex:"[1]   1   0   2 500\n[1] 4\n[1] 2", label:"Expected output", mono:true},
@@ -1275,10 +1271,10 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Practice reading and fixing errors on purpose. Both tasks **work on a phone**.",
+        intro:"Practice reading and fixing errors on purpose.",
         tasks:[
           {
-            t:"An error diary (works on a phone, about 10 minutes)",
+            t:"An error diary",
             how:[
               "In the R scratchpad, make three different errors from the table in this lesson, one at a time.",
               "For each, write down the exact message and what it means in your own words.",
@@ -1287,7 +1283,7 @@ ICA.addUnit({
             write:"Message 1 means… fix… Message 2 means… fix… Message 3 means… fix…"
           },
           {
-            t:"Break a working script (works on a phone, about 10 minutes)",
+            t:"Break a working script",
             how:[
               "Type the bus-fare script from Lesson 2 (or any script of yours that works).",
               "Make one reading error (delete a `)` or a quote) and one running error (misspell a name). Run it and note which message appears first, and which lines printed.",
@@ -1328,7 +1324,6 @@ ICA.addUnit({
           h:"What a data frame is",
           body:[
             {lead:"A data frame is R’s table, and most data you will work with comes in this shape."},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply task (about 15 minutes). Everything **works on a phone**, in the R scratchpad.",
             "Picture a tidy spreadsheet (Track 1, Unit 9, and Track 3, Unit 2): one **[[observation-row|row per observation]]** (a person, a sale, a walk) and one **[[variable-column|column per variable]]** (age, price, minutes). A **[[data-frame|data frame]]** is that same shape in R, built from the vectors you met in Lesson 4.",
             "Each column **is a vector**, so each column has one type: a numeric column, a text column, a TRUE/FALSE column. Different columns can have different types. And every column has the **same length**, which is the number of rows.",
             {
@@ -1365,9 +1360,9 @@ ICA.addUnit({
             "Every column must have the same length. Give the columns different lengths, and R stops:",
             {code:"data.frame(item = c(\"Bread\", \"Scone\"), price = c(3.2, 1.8, 2.5))", lang:"r", label:"Two names, three prices"},
             {ex:"Error: arguments imply differing number of rows: 2, 3", label:"Output in the Data Lab", mono:true},
-            {h:"Your turn 1 · works on a phone · about 10 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, delete the box and type this small data frame about three pets. Use the `\"` key, the `(` and `)` keys and the `,` key in the key row. Press [[kbd:Enter]] at the end of each line.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {
               code:"pets <- data.frame(\n  name = c(\"Milo\", \"Luna\", \"Coco\"),\n  age = c(3, 7, 2),\n  indoor = c(TRUE, FALSE, TRUE)\n)\npets",
               lang:"r",
@@ -1409,7 +1404,7 @@ ICA.addUnit({
               ]
             },
             "RStudio also has `View(d)`, which opens the data frame in a viewer that looks like a spreadsheet. It doesn’t work in the Data Lab.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Under your `pets` code, add these four lines and press **▶ Run**. Before you run, say what you expect `dim(pets)` to print.",
             {code:"str(pets)\ndim(pets)\nnrow(pets)\nnames(pets)", lang:"r", label:"Add these lines"},
             {
@@ -1438,12 +1433,12 @@ ICA.addUnit({
               warn:"A misspelled column name after `$` doesn’t cause an error. `bakery$prices` (with an extra s) gives `NULL`, which means “nothing”. Then `mean(bakery$prices)` gives `NA` and the warning `argument is not numeric or logical: returning NA`. If a result is unexpectedly `NULL` or `NA`, check the spelling and capitals with `names()`."
             },
             "You will also see double square brackets: `bakery[[\"price\"]]` does the same as `bakery$price`. This unit uses `$`.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "Under your `pets` code, add these lines (the `$` key is in the key row). Predict each answer first.",
             {code:"pets$age\nmean(pets$age)\npets$name[pets$indoor]\npets$Age", lang:"r", label:"Add these lines"},
             {ex:"[1] 3 7 2\n[1] 4\n[1] \"Milo\" \"Coco\"\nNULL", label:"Expected output (after the earlier lines)", mono:true},
             "The last line gives `NULL` because the column is `age`, with a small a. Then solve the Lab challenge below. It asks you to build a data frame and store the mean of one column; **Check** tests both.",
-            {lab:"dl-r-df", t:"Challenge: Make a data frame. Build `cafes` and store the mean price (works on a phone)"}
+            {lab:"dl-r-df", t:"Challenge: Make a data frame. Build `cafes` and store the mean price"}
           ]
         },
         {
@@ -1468,7 +1463,7 @@ ICA.addUnit({
             "`1:2` is the numbers 1 to 2, as in Unit 6’s `1:10`. Column names go in quotes inside the brackets, and several names go inside `c()`.",
             "One more form. Without a comma, single brackets with a name, `bakery[\"price\"]`, give back a **data frame** with one column, not a vector. It prints as a little table, and `mean()` can’t average it. To get the values themselves, use `$` or `[ , \"price\"]`.",
             "The rows part can also be a TRUE/FALSE question, as you did with vectors. Lesson 8 is all about that.",
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Under your `pets` code, add these four lines. Before you run, write down what each one should give.",
             {code:"pets[2, ]\npets[, \"name\"]\npets[3, \"age\"]\npets[c(1, 3), c(\"name\", \"age\")]", lang:"r", label:"Add these lines"},
             {
@@ -1589,7 +1584,7 @@ ICA.addUnit({
         intro:"Build a data frame about something you know. It **works on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"A data frame of your own (works on a phone, about 15 minutes)",
+            t:"A data frame of your own",
             how:[
               "Choose 3 to 5 things with three facts each: books you have read (title, pages, finished), plants (name, height_cm, needs_sun), or meals (dish, minutes, cost).",
               "Make it with `data.frame()`, one `name = c(…)` per column. Include a text column, a numeric column and a TRUE/FALSE column. Give every column the same number of values.",
@@ -1632,7 +1627,7 @@ ICA.addUnit({
           h:"A CSV file, read into R",
           body:[
             {lead:"Most real data arrives as a file, and the most common kind is a CSV file."},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply task. The Your turn tasks and the challenge **work on a phone**. One Apply option **needs a computer**.",
+            "One Apply option **needs a computer**.",
             "A **[[csv|CSV]]** file (comma-separated values) is plain text: one line per row, values separated by commas, and a first line that gives the column names (Track 1, Unit 9). Here is `walks.csv`, an invented record of a walking club’s outings. Walk 13 has an empty `minutes` value: someone forgot to time it.",
             {
               ex:"id,route,km,minutes,weather\n1,River,4.2,52,Sunny\n2,Hill,3.5,61,Cloudy\n3,Park,2.0,27,Sunny\n4,River,5.1,66,Rain\n5,Hill,4.8,83,Sunny\n6,Park,2.5,31,Cloudy\n7,River,3.8,47,Cloudy\n8,Hill,2.9,49,Rain\n9,Park,1.8,25,Rain\n10,River,6.0,74,Sunny\n11,Hill,4.1,70,Cloudy\n12,Park,3.0,38,Sunny\n13,River,4.5,,Rain",
@@ -1660,9 +1655,9 @@ ICA.addUnit({
                 "The empty `minutes` value became `NA`, R’s mark for a missing value (Lesson 4). `str()` shows only the first ten values, so you can’t see it here yet."
               ]
             },
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "You don’t need to type the 14 lines of the file. Find the code block labeled “walks.csv, read from text” (go back a card if you need to) and tap **Copy** at its top. Then open the R scratchpad, delete what is in the box, touch and hold inside the box, and tap **Paste**. Add `str(walks)`, `nrow(walks)` and `head(walks, 3)` on three new lines at the end, and press **▶ Run**.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {
               ex:"[1] 13\n  id route  km minutes weather\n1  1 River 4.2      52   Sunny\n2  2  Hill 3.5      61  Cloudy\n3  3  Park 2.0      27   Sunny",
               label:"Expected output (after the str() lines)",
@@ -1682,7 +1677,7 @@ ICA.addUnit({
               mono:true
             },
             "The text starts with `\"` and ends with `\"` just before the `)`. Inside, each line of the file is one line of your code. Don’t put spaces after the commas inside the text: a CSV file doesn’t have them.",
-            {h:"Your turn 2 · works on a phone · about 10 minutes"},
+            {h:"Your turn 2"},
             "In the R scratchpad, add the three-book code under your `walks` code and run it. Expected: the output above, with a mean of 373 pages.",
             "Now break it on purpose. Change `474` to `474 pages` and run again:",
             {
@@ -1732,7 +1727,7 @@ ICA.addUnit({
               mono:true
             },
             "`na.strings = c(\"\", \"NA\", \"n/a\")` says: an empty cell, `NA` and `n/a` all mean missing. The mean of the two known page counts is (412 + 233) ÷ 2 = 322.5.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In your three-book code, change `474` to `n/a` and run it. `pages` arrives as `chr` again. Then add `, na.strings = c(\"\", \"NA\", \"n/a\")` before the last `)` of the `read.csv()` line, and add `na.rm = TRUE` to the mean, as in the example above. Expected: `pages : int  412 NA 233` and `[1] 322.5`."
           ]
         },
@@ -1762,9 +1757,9 @@ ICA.addUnit({
               mono:true
             },
             "Check the spelling and the working directory. On Linux, in Posit Cloud and in the Data Lab, capitals count: `Walks.csv` isn’t `walks.csv`. Windows and macOS usually ignore capitals in file names, but matching the name exactly keeps your script working everywhere.",
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Open the Lab challenge below. Tap `survey.csv` above the box to look inside: 12 people, with their group, age, hours of study, score and an answer. Read it into `d` with `read.csv(\"survey.csv\")`, then store the number of rows in `n_people` and the mean age in `avg_age`. Press **Check**. If you get stuck, press **Hint**.",
-            {lab:"dl-r-csv", t:"Challenge: Read a CSV. Read survey.csv, count its rows and take a mean (works on a phone)"}
+            {lab:"dl-r-csv", t:"Challenge: Read a CSV. Read survey.csv, count its rows and take a mean"}
           ]
         },
         {
@@ -1971,7 +1966,6 @@ ICA.addUnit({
           h:"One question for every row",
           body:[
             {lead:"Picking the rows you need is one of the jobs you will do most often with data."},
-            "**Time for this lesson:** about 15 minutes of reading and about 80 minutes of practice. The practice includes four Your turn tasks, two Lab challenges, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "In Lesson 4 you picked values from a vector with a question: `steps[steps > 7000]`. A data frame works the same way, with one change. The question goes in the **rows part** of `d[rows, columns]`, before the comma:",
             {code:"walks$km >= 5\nwalks[walks$km >= 5, ]\nlong <- walks[walks$km >= 5, ]\nnrow(long)", lang:"r", label:"Walks of 5 km or more"},
             {
@@ -1988,9 +1982,9 @@ ICA.addUnit({
               ]
             },
             "**Don’t forget the comma.** Without it, R thinks you are picking **columns**. `walks[walks$km >= 5]` gives `Error: undefined columns selected`, because it asks for 13 columns and `walks` has only 5.",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "Open the R scratchpad. Keep the `walks` lines from Lesson 7 at the top: from `walks <- read.csv(` down to the closing `\")`. If they are gone, copy them again from Lesson 7. Delete everything under them, including `str(walks)` if it is still there. Then add these lines and press **▶ Run**. The `[`, `]` and `,` keys are in the key row.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"short <- walks[walks$km < 2.5, ]\nshort\nnrow(short)", lang:"r", label:"Add these lines"},
             {ex:"  id route  km minutes weather\n3  3  Park 2.0      27   Sunny\n9  9  Park 1.8      25    Rain\n[1] 2", label:"Expected output", mono:true},
             "Then delete the comma inside the brackets and run again. Read the error and its note, and put the comma back."
@@ -2008,7 +2002,7 @@ ICA.addUnit({
             },
             "The first line gives the same two rows as `walks[walks$km >= 5, ]`. The second keeps the four Hill walks. Remember from Lesson 3: `==` has two equals signs, and text comparisons are exact, capitals included. `route == \"hill\"` would find nothing.",
             "The row names on the left (2, 5, 8, 11) are the rows’ positions in `walks`, so you can always see where each row came from.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines, write one `subset()` line that keeps only the walks in the rain, and one that keeps the walks under 40 minutes. Run them and compare with the expected output.",
             {
               ex:"   id route  km minutes weather\n4   4 River 5.1      66    Rain\n8   8  Hill 2.9      49    Rain\n9   9  Park 1.8      25    Rain\n13 13 River 4.5      NA    Rain\n   id route  km minutes weather\n3   3  Park 2.0      27   Sunny\n6   6  Park 2.5      31  Cloudy\n9   9  Park 1.8      25    Rain\n12 12  Park 3.0      38   Sunny",
@@ -2050,7 +2044,7 @@ ICA.addUnit({
               ]
             },
             "The `|` key is in the Data Lab’s key row (look for `|>`, then delete the `>`; or find `|` on your phone’s symbol keyboard). On many Android keyboards, `&` and `%` are on the first page of symbols, after **?123**. On an iPhone, `&` is on the **123** page and `%` on the **#+=** page.",
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "Write these three conditions yourself, one `subset()` line each, then run and compare. (1) River walks longer than 4 km. (2) Walks that were sunny **or** shorter than 2.5 km. (3) Walks that were **not** in the rain.",
             "Expected: (1) four rows, ids 1, 4, 10 and 13. (2) six rows, ids 1, 3, 5, 9, 10 and 12. (3) nine rows: every id except 4, 8, 9 and 13.",
             "If your count is different, check `&` against `|`, the capitals in `\"River\"` and `\"Sunny\"`, and the parentheses around a condition after `!`."
@@ -2073,7 +2067,7 @@ ICA.addUnit({
             {
               warn:"If you see a row of NAs that you didn’t expect, a value in the column you tested is missing. Use `subset()` (or `which()` inside the brackets), and say in your report how many values were missing."
             },
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "Under the `walks` lines, run `walks[walks$minutes < 40, ]` and then `subset(walks, minutes < 40)`. Expected: the first gives the four Park walks and a row of NAs; the second gives only the four Park walks. Explain the difference to yourself in one sentence."
           ]
         },
@@ -2081,9 +2075,9 @@ ICA.addUnit({
           h:"Practice in the lab: pick rows and fix errors",
           body:[
             "Two Lab challenges use the survey file from Lesson 7. In the first, keep the people aged 30 or over and count them. The answer has the shape `older <- d[d$age >= 30, ]` or `older <- subset(d, age >= 30)`, and then `nrow()`.",
-            {lab:"dl-r-subset", t:"Challenge: Pick rows. Keep the people aged 30 or over (works on a phone)"},
+            {lab:"dl-r-subset", t:"Challenge: Pick rows. Keep the people aged 30 or over"},
             "In the second, the code has two mistakes. Press ▶ Run, read the message, fix only that, and run again (Lesson 5). You should meet `undefined columns selected` first, which means a comma is missing inside `[ , ]`. Then you meet `object 'Yes' not found`, which means a name has the wrong capital. When both are fixed, the output is `[1] 75.83333`.",
-            {lab:"dl-r-fix", t:"Challenge: Fix the errors. Read two error messages and fix the code (works on a phone)"},
+            {lab:"dl-r-fix", t:"Challenge: Fix the errors. Read two error messages and fix the code"},
             {
               key:"Put a TRUE/FALSE question in the rows part, `d[condition, ]`, or use `subset(d, condition)`. Join questions with `&`, `|` and `!`; use `%in%` for “one of these”. A missing value gives an NA row in `[ ]`, but not in `subset()`."
             }
@@ -2201,7 +2195,7 @@ ICA.addUnit({
         intro:"Pick rows from data of your own. It **works on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"Questions for your own data (works on a phone, about 15 minutes)",
+            t:"Questions for your own data",
             how:[
               "Use the small CSV you made in Lesson 7’s Apply task (or the `walks` data).",
               "Write three questions about it in plain words, such as “Which books have more than 300 pages?”. Make one of them need `&` or `|`.",
@@ -2239,7 +2233,6 @@ ICA.addUnit({
           h:"Counting with sum() and mean()",
           body:[
             {lead:"Many questions about data start with “how many?” and “what share?”."},
-            "**Time for this lesson:** about 20 minutes of reading and about 80 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "A condition on a column gives one TRUE or FALSE for every row. `sum()` of those answers is a **count**, and `mean()` is a **proportion** (a share between 0 and 1):",
             {code:"sum(walks$km >= 4)\nmean(walks$km >= 4)\nmean(walks$weather == \"Rain\")", lang:"r", label:"How many, and what share?"},
             {ex:"[1] 6\n[1] 0.4615385\n[1] 0.3076923", label:"Output", mono:true},
@@ -2248,9 +2241,9 @@ ICA.addUnit({
             {code:"sum(walks$minutes > 60)\nsum(walks$minutes > 60, na.rm = TRUE)\nmean(walks$minutes > 60, na.rm = TRUE)", lang:"r", label:"With a missing time"},
             {ex:"[1] NA\n[1] 5\n[1] 0.4166667", label:"Output", mono:true},
             "5 of the 12 timed walks took more than 60 minutes (5 ÷ 12 = 0.42). Walk 13 has no time.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `walks` lines at the top and delete anything under them. Add three lines: the number of Park walks, the share of walks under 3 km, and the number of walks that took 50 minutes or less (with `na.rm = TRUE`).",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {ex:"[1] 4\n[1] 0.3076923\n[1] 6", label:"Expected output", mono:true},
             "If your answers differ, check `==` (two equals signs), the capital P in `\"Park\"`, and `<=` for “50 or less”. The answer code is at the start of the next section."
           ]
@@ -2274,7 +2267,7 @@ ICA.addUnit({
             {
               warn:"**Two traps.** First, `table()` leaves out missing values. Add `useNA = \"ifany\"` to see how many there are: `table(walks$minutes > 60, useNA = \"ifany\")` shows FALSE 7, TRUE 5 and `<NA>` 1. Second, text comparisons are exact: `sum(walks$weather == \"rain\")` gives 0, because the file says `Rain`. If a count is surprisingly 0, run `table()` on the column: it shows the exact values that are there."
             },
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines, add: a table of the routes, a two-way table of weather (rows) by route (columns), and the routes as proportions, rounded to 2 decimals.",
             {
               ex:"\n Hill  Park River \n    4     4     5 \n        \n         Hill Park River\n  Cloudy    2    1     1\n  Rain      1    1     2\n  Sunny     1    2     2\n\n Hill  Park River \n 0.31  0.31  0.38 ",
@@ -2282,7 +2275,7 @@ ICA.addUnit({
               mono:true
             },
             "The answer code is at the start of the next section. Then solve the Lab challenge: count each answer in the survey and store the share of Yes answers.",
-            {lab:"dl-r-table", t:"Challenge: Count answers. Count each answer and find the share of Yes (works on a phone)"}
+            {lab:"dl-r-table", t:"Challenge: Count answers. Count each answer and find the share of Yes"}
           ]
         },
         {
@@ -2302,7 +2295,7 @@ ICA.addUnit({
             },
             "Each row’s price was multiplied by the same row’s number sold: bread 3.2 × 40 = 128. The new column appears at the right.",
             "To change one value, pick it and store a new one. `bakery$price[4] <- 1.0` changes the roll’s price (row 4) to 1.0. This changes the copy in R, not any file it came from. That is a good thing: Unit 2 explained why you {{raw-data-raw|keep raw data raw}}.",
-            {h:"Your turn 3 · works on a phone · about 8 minutes"},
+            {h:"Your turn 3"},
             "In the R scratchpad, add this small shop data frame under the `walks` lines. Then add a column `cost`, equal to price times quantity, print `shop`, and print the total cost.",
             {
               code:"shop <- data.frame(\n  item = c(\"Tea\", \"Rice\", \"Soap\"),\n  price = c(4.5, 12, 2.5),\n  qty = c(2, 1, 4)\n)",
@@ -2334,7 +2327,7 @@ ICA.addUnit({
             },
             {ex:"[1] 1 3 4 2 5\n    item takings\n1  Bread     128\n3 Muffin      80\n4   Roll      54\n2  Scone      45\n5    Bun      27", label:"Output", mono:true},
             "`order(…, decreasing = TRUE)` says: row 1 (bread) has the most takings, then row 3, 4, 2 and 5. Used as the rows part, it puts the rows in that order. The row names travel with their rows (1, 3, 4, 2, 5), which shows where each row came from. Without `decreasing = TRUE`, `order()` puts the smallest first.",
-            {h:"Your turn 4 · works on a phone · about 6 minutes"},
+            {h:"Your turn 4"},
             "Under your `shop` lines, print `order(shop$cost)`, then sort the shop rows from the cheapest cost to the most expensive.",
             {
               ex:"[1] 1 3 2\n  item price qty cost\n1  Tea   4.5   2    9\n3 Soap   2.5   4   10\n2 Rice  12.0   1   12",
@@ -2443,7 +2436,7 @@ ICA.addUnit({
         intro:"Count, add a column and sort, in the R scratchpad. It **works on a phone**.",
         tasks:[
           {
-            t:"Counts and a sorted list (works on a phone, about 15 minutes)",
+            t:"Counts and a sorted list",
             how:[
               "Use the `walks` data or a small data frame of your own with a text column and two number columns.",
               "Count one category with `sum()` and find its share with `mean()`. Then count all categories with `table()`, and turn the table into proportions with `prop.table()`.",
@@ -2486,7 +2479,6 @@ ICA.addUnit({
           h:"Summary statistics, one function each",
           body:[
             {lead:"Unit 5 built center and spread by hand. In R, each one is a single function."},
-            "**Time for this lesson:** about 20 minutes of reading and about 65 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             {
               code:"mean(walks$minutes, na.rm = TRUE)\nmedian(walks$minutes, na.rm = TRUE)\nsd(walks$minutes, na.rm = TRUE)\nrange(walks$minutes, na.rm = TRUE)\nquantile(walks$minutes, na.rm = TRUE)\nIQR(walks$minutes, na.rm = TRUE)",
               lang:"r",
@@ -2507,9 +2499,9 @@ ICA.addUnit({
             },
             "`quantile()` prints names above its values: `25%` is the first quartile (Q1), `50%` the median and `75%` the third quartile (Q3).",
             "**Quartiles differ between programs.** R’s default rule matches the Formula Lab’s and Excel’s QUARTILE.INC. Other programs and textbooks sometimes use other rules, so small differences are normal (Unit 5, {{percentiles-quartiles}}).",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `walks` lines at the top and delete anything under them. Add a vector of cups of tea in one week, and summarize it:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"cups <- c(2, 3, 1, 4, 2, 0, 3)\nsd(cups)\nquantile(cups)\nIQR(cups)\nsummary(cups)", lang:"r", label:"Add these lines"},
             {
               ex:"[1] 1.345185\n  0%  25%  50%  75% 100% \n 0.0  1.5  2.0  3.0  4.0 \n[1] 1.5\n   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. \n  0.000   1.500   2.000   2.143   3.000   4.000 ",
@@ -2539,7 +2531,7 @@ ICA.addUnit({
               ]
             },
             "Always check how many values are in each group. `table(walks$route)` shows 4, 4 and 5 walks, and one River walk has no time. With so few walks, these means describe this club’s walks only.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines, find the **median** time for each route, and the mean **distance** (km) for each route.",
             {ex:" Hill  Park River \n 65.5  29.0  59.0 \n Hill  Park River \n3.825 2.325 4.720 ", label:"Expected output", mono:true},
             "The answer code is at the start of the next section."
@@ -2560,11 +2552,11 @@ ICA.addUnit({
               ]
             },
             "`aggregate()` with a formula leaves out rows with missing values by itself, so it doesn’t need `na.rm = TRUE`.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Under the `walks` lines, use `aggregate()` to find the **median** distance for each type of weather.",
             {ex:"  weather   km\n1  Cloudy 3.65\n2    Rain 3.70\n3   Sunny 4.20", label:"Expected output", mono:true},
             "The answer code is at the start of the next section. Then solve the Lab challenge: the mean score for each group in the survey. Either `tapply()` or `aggregate()` passes.",
-            {lab:"dl-r-groups", t:"Challenge: Compare groups. Store the mean score for each group (works on a phone)"}
+            {lab:"dl-r-groups", t:"Challenge: Compare groups. Store the mean score for each group"}
           ]
         },
         {
@@ -2582,7 +2574,7 @@ ICA.addUnit({
             },
             "Now the story is different. Hill walks take about 17 minutes per km. The flat routes take about 12 to 13, and River is no slower than Park. Totals and averages answer different questions. Before you compare groups, ask whether they differ in size, length or time observed. If they do, compare a rate (Unit 1, {{percentages-rates|rates}}).",
             "And with four or five walks per route, these numbers describe this club’s walks. They aren’t firm facts about routes in general (Unit 7 covers {{standard-error-ci|uncertainty}}).",
-            {h:"Your turn 4 · works on a phone · about 8 minutes"},
+            {h:"Your turn 4"},
             "Under the `walks` lines, add the `pace` column as above. Then find the **median** pace for each route, rounded to 1 decimal, and the pace of the slowest walk with `max(walks$pace, na.rm = TRUE)`, rounded to 1 decimal.",
             {ex:" Hill  Park River \n 17.2  13.1  12.4 \n[1] 17.4", label:"Expected output", mono:true},
             "The slowest pace, 17.4 minutes per km, is walk 2, on the Hill route.",
@@ -2670,7 +2662,7 @@ ICA.addUnit({
         {
           id:"t3u7-l5-x8",
           type:"explain",
-          q:"In the walking-club data, Park walks have the lowest mean time (about 30 minutes). Explain why that doesn’t show Park is the quickest route to walk, and what fairer comparison R can make.",
+          q:"In the walking-club data, Park walks have the lowest mean time. Explain why that doesn’t show Park is the quickest route to walk, and what fairer comparison R can make.",
           model:"Park walks are also the shortest, averaging about 2.3 km against about 3.8 km for Hill and 4.7 km for River, so they take less time partly because there’s less distance. Total minutes mix up length and speed. Dividing minutes by kilometers gives pace, minutes per km, which compares like with like: `walks$pace <- walks$minutes / walks$km`, then `tapply()` by route. By pace, River (12.5) and Park (13.1) are similar and Hill is slowest (17.2). With four or five walks per route, these describe this club only.",
           points:[
             "Says Park walks are shorter, so total time isn’t a fair comparison",
@@ -2685,7 +2677,7 @@ ICA.addUnit({
         intro:"Summarize and compare groups in data you choose. It **works on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"Summarize and compare (works on a phone, about 15 minutes)",
+            t:"Summarize and compare",
             how:[
               "Use the `walks` data or a small data frame of your own with a group column and a number column.",
               "Calculate the mean, median, standard deviation and IQR of the number column, with `na.rm = TRUE` where needed.",
@@ -2722,7 +2714,6 @@ ICA.addUnit({
           h:"A histogram with hist()",
           body:[
             {lead:"In base R, one function call draws one chart. Arguments add the labels."},
-            "**Time for this lesson:** about 15 minutes of reading and about 70 minutes of practice. The practice includes four Your turn tasks, one Lab challenge, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "In the Data Lab, a chart appears under the Output: on a phone, scroll down after you press ▶ Run. In RStudio and Posit Cloud it appears in the **Plots** tab. You drew a histogram of simulated means in Unit 7. Here is one of the walk times, with a title and an axis label:",
             {code:"hist(walks$minutes, main = \"How long the walks took\", xlab = \"Minutes\")", lang:"r", label:"A labeled histogram"},
             {
@@ -2738,9 +2729,9 @@ ICA.addUnit({
               ]
             },
             "R chose bins 10 minutes wide, from 20 to 90. Each bar counts the walks in one bin: 2 walks between 20 and 30 minutes, and 3 between 60 and 70. The argument **`breaks`** asks for a different number of bins. R treats the number as a suggestion and picks round values close to it, so the bins stay easy to read. The width of the bins changes how a histogram looks (Unit 4, {{distributions|bin width}}).",
-            {h:"Your turn 1 · works on a phone · about 8 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `walks` lines at the top and delete anything under them. Add the `hist()` line above and press **▶ Run**. Scroll down to see the chart; it should match the drawing. Then add `breaks = 4` inside the parentheses, after a comma, and run again:",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"hist(walks$minutes, breaks = 4, main = \"How long the walks took\", xlab = \"Minutes\")", lang:"r", label:"Change the line to this"},
             "Expected: four bars, each 20 minutes wide: 20–40, 40–60, 60–80 and 80–100. Their heights are 4, 3, 4 and 1. Which version shows the shape of the data better? With only 12 walks, there is no single right answer."
           ]
@@ -2767,7 +2758,7 @@ ICA.addUnit({
               ]
             },
             "The Hill box is far above the other two: hill walks are slower per km. But each box is drawn from only four timed walks, so say that when you show the chart.",
-            {h:"Your turn 2 · works on a phone · about 6 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines, add the two pace lines above and run them. Your chart should look like the drawing. Then draw a second boxplot of **minutes** by **weather**, with a title and a y-axis label that you choose. Expected: three boxes, Cloudy, Rain and Sunny, in alphabetical order."
           ]
         },
@@ -2786,7 +2777,7 @@ ICA.addUnit({
               cap:"In R, all twelve dots look the same. Here the Hill walks are drawn as squares so you can find them; Lesson 12 comes back to them."
             },
             "`pch = 19` draws solid dots instead of R’s default open circles (`pch` is short for “plot character”). Walk 13 has no time, so it has no dot. Longer walks took longer: the dots rise from left to right. Lesson 12 measures how closely they follow a straight line.",
-            {h:"Your turn 3 · works on a phone · about 6 minutes"},
+            {h:"Your turn 3"},
             "Under the `walks` lines, type the `plot()` command above (two lines) and run it. Check that you have 12 dots. Then remove `pch = 19` and run again, to see R’s default open circles."
           ]
         },
@@ -2816,10 +2807,10 @@ ICA.addUnit({
               ]
             },
             "Unit 4’s {{chart-types}} helps you choose the right chart for a question.",
-            {h:"Your turn 4 · works on a phone · about 10 minutes"},
+            {h:"Your turn 4"},
             "Under the `walks` lines, draw a bar chart of the **routes**, with a title, a y-axis label and a color of your choice. Expected: three bars, Hill 4, Park 4 and River 5.",
             "Then solve the Lab challenge: a histogram of hours of study with the exact title and x-axis label it asks for. **Check** reads your labels, so copy their spelling and capitals.",
-            {lab:"dl-r-hist", t:"Challenge: A histogram. Draw a labeled histogram of hours (works on a phone)"}
+            {lab:"dl-r-hist", t:"Challenge: A histogram. Draw a labeled histogram of hours"}
           ]
         },
         {
@@ -2933,7 +2924,7 @@ ICA.addUnit({
         intro:"Chart data you choose. It **works on a phone** in the R scratchpad; save the charts with a screenshot.",
         tasks:[
           {
-            t:"Three labeled charts (works on a phone, about 15 minutes)",
+            t:"Three labeled charts",
             how:[
               "Use the `walks` data or your own data frame.",
               "Draw a histogram of one number column, with `main` and an `xlab` that includes units. Try two values of `breaks`.",
@@ -2981,7 +2972,6 @@ ICA.addUnit({
           h:"Correlation with cor()",
           body:[
             {lead:"A scatterplot shows a pattern. A correlation puts one number on how close it is to a straight line."},
-            "**Time for this lesson:** about 20 minutes of reading and about 75 minutes of practice. The practice includes three Your turn tasks, two Lab challenges, the Try questions, the check questions and the Apply task. Everything **works on a phone**.",
             "`cor(x, y)` gives **[[pearson-r|Pearson’s r]]** (Unit 5, {{correlation-coefficient}}). With a missing value, you must tell it which rows to use:",
             {code:"cor(walks$km, walks$minutes)\ncor(walks$km, walks$minutes, use = \"complete.obs\")", lang:"r", label:"Distance and time"},
             {ex:"[1] NA\n[1] 0.8891209", label:"Output", mono:true},
@@ -2999,12 +2989,12 @@ ICA.addUnit({
               ]
             },
             "`cor()` also has `method = \"spearman\"`, a correlation based on ranks. It is less affected by extreme points and works for any steadily rising or falling pattern. Here it gives 0.90. Say which one you report.",
-            {h:"Your turn 1 · works on a phone · about 6 minutes"},
+            {h:"Your turn 1"},
             "In the R scratchpad, keep the `walks` lines at the top and delete anything under them. Add the two `cor()` lines above, then a third with `method = \"spearman\"` added after `use = \"complete.obs\"` (with a comma between them), and run.",
-            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code (works on a phone). To come back, use your browser’s Back button."},
+            {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {ex:"[1] NA\n[1] 0.8891209\n[1] 0.8951049", label:"Expected output", mono:true},
             "Then solve the Lab challenge: the correlation between hours of study and score in the survey file.",
-            {lab:"dl-r-cor", t:"Challenge: Correlation. Store r between hours and score (works on a phone)"}
+            {lab:"dl-r-cor", t:"Challenge: Correlation. Store r between hours and score"}
           ]
         },
         {
@@ -3030,7 +3020,7 @@ ICA.addUnit({
             {code:"predict(fit, data.frame(km = 5))", lang:"r", label:"The line’s value at 5 km"},
             {ex:"       1 \n70.10493 ", label:"Output", mono:true},
             "The `1` above the answer is a row name: `data.frame(km = 5)` is a one-row data frame holding the new distance.",
-            {h:"Your turn 2 · works on a phone · about 8 minutes"},
+            {h:"Your turn 2"},
             "Under the `walks` lines, fit the model and print `coef(fit)`. Then work out the line’s value for a **3 km** walk by hand, using 3.15 and 13.39. Check it with `predict(fit, data.frame(km = 3))`.",
             {ex:"(Intercept)          km \n   3.154278   13.390130 \n       1 \n43.32467 ", label:"Expected output", mono:true},
             "By hand: 3.15 + 13.39 × 3 = 3.15 + 40.17 = 43.32. The small difference from 43.32467 comes from rounding the slope and intercept."
@@ -3051,7 +3041,7 @@ ICA.addUnit({
             {
               warn:"A slope describes a pattern in these data. On its own, it doesn’t prove that one thing causes the other, and it says nothing reliable about values far outside the data, such as a 20 km walk."
             },
-            {h:"Your turn 3 · works on a phone · about 10 minutes"},
+            {h:"Your turn 3"},
             "Under the `walks` lines, fit the model and draw the scatterplot with the line, as above. Find the four Hill walks: they are at 2.9, 3.5, 4.1 and 4.8 km. Check that each one is above the line.",
             "Then try a model on numbers of your own. A café counts cold drinks sold on six days with different temperatures. Type and run:",
             {
@@ -3061,7 +3051,7 @@ ICA.addUnit({
             },
             {ex:"[1] 0.9996734\n(Intercept)        temp \n  -5.610592    3.214953 ", label:"Expected output (and a chart)", mono:true},
             "Each extra degree went with about 3.2 more drinks sold, on these six days. The intercept, −5.6, would be the sales at 0 °C, far outside the data, and a negative number of drinks is impossible: another reason not to read meaning into it. Then solve the Lab challenge, which stores a model and its slope.",
-            {lab:"dl-r-lm", t:"Challenge: A straight-line model. Fit lm() and store the slope (works on a phone)"}
+            {lab:"dl-r-lm", t:"Challenge: A straight-line model. Fit lm() and store the slope"}
           ]
         },
         {
@@ -3167,7 +3157,7 @@ ICA.addUnit({
         intro:"Correlate and fit a line to data you choose. It **works on a phone** in the R scratchpad.",
         tasks:[
           {
-            t:"A correlation and a careful sentence (works on a phone, about 15 minutes)",
+            t:"A correlation and a careful sentence",
             how:[
               "Use two number columns from the `walks` data, the survey challenge, or data of your own with at least six rows.",
               "Draw the scatterplot first. Then calculate `cor(x, y)`, with `use = \"complete.obs\"` if values are missing.",
