@@ -494,7 +494,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u2-l2-x2", after:1, type:"mcq", q:"Yến drags `thesis.docx` from her laptop’s Documents folder onto her USB stick. What is now true?", options:[
+    {id:"t1u2-l2-x2", after:1, type:"mcq", q:"Yến drags `essay.docx` from her laptop’s Documents folder onto her USB stick. What is now true?", options:[
       {t:"There are two copies: one on the laptop and one on the stick", ok:true, why:"Dragging to a different drive copies by default. The original stays in Documents."},
       {t:"The file has moved; it’s now only on the stick", why:"That’s what happens when you drag within the same drive. Between drives, the default is to copy."},
       {t:"Only a shortcut was put on the stick", why:"Dragging copies the actual file. A shortcut is only made if you ask for one (for example, holding Alt on Windows)."},
@@ -688,7 +688,7 @@ ICA.addUnit({
         ["iPhone or a Mac","Apple iCloud","5 GB, also used by iPhone backups and iCloud Photos"],
         ["Windows","Microsoft OneDrive","5 GB, shared by OneDrive files and photos and Outlook.com attachments"]
       ]},
-      "Google’s help page says “up to” 15 GB, so some accounts may start with less. Paid plans give more. Plans and prices change, so check your own account.",
+      "Google’s help page says “up to” 15 GB. Since 2026, some new Google accounts start with 5 GB and get the full 15 GB only after a phone number is added. Paid plans give more. Plans and prices change, so check your own account.",
       {h:"Your turn 1 · works on a phone · about 5 minutes"},
       "Find which cloud you use and how full it is.",
       {list:[
@@ -946,7 +946,7 @@ ICA.addUnit({
       "Use one counting rule: **a copy counts only if it keeps its contents when the original is deleted or damaged.** A synced copy (iCloud Photos, Google Photos, a OneDrive folder) follows the original, deletions included. So it is linked to the original. It protects you well against a lost or broken phone. It does not protect against a deletion, because the deletion reaches it within minutes.",
       {ex:"Kenji’s photos:\n1. On his phone: the original. Count 1.\n2. Google Photos, synced: protects against a lost phone, but a deletion reaches it. Not an independent copy.\n3. A copy on an external drive, made each month: independent, at home. Count 2.\nResult: 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Worked example: counting"},
       "The rule fits any life:",
-      {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a thesis on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
+      {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a long essay on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
       {h:"Your turn 3 · works on a phone · about 8 minutes"},
       "Pick your most important group of files (often your photos). On paper or in a note, list every place a copy exists. Mark each place: **independent** or **linked** (synced), and **home** or **off-site**.",
       "**Check:** count only the independent copies. Many people find they have **1**: the phone, plus a synced cloud copy. That is a common result, and it is exactly what Lesson 10 fixes. If you have 3 independent copies with one off-site, you already meet 3-2-1."
@@ -1404,7 +1404,7 @@ ICA.addUnit({
       ]},
       "Windows File Explorer and macOS Finder sort numbers by value, so `v2` appears before `v10` there, but websites, cloud listings and scripts often don’t. Padding makes order correct everywhere.",
       "Put the date first when time order matters (minutes, invoices, events); put the topic first when you browse by subject. Write your convention in a `README` so others follow it.",
-      "Worked example for different lives: a family might name scans `2026-01-15_electricity-bill.pdf`; a café, `2026-03-04_invoice_0147.pdf`; a student, `2026-05-02_thesis_chapter-03_v05.docx`; a researcher, `20260710_site-A_survey-results_v01.csv`. The same rules work across all of them, which is exactly why research guides recommend them."
+      "Worked example for different lives: a family might name scans `2026-01-15_electricity-bill.pdf`; a café, `2026-03-04_invoice_0147.pdf`; a student, `2026-05-02_essay_part-03_v05.docx`; a researcher, `20260710_site-A_survey-results_v01.csv`. The same rules work across all of them, which is exactly why research guides recommend them."
      ],
      pro:[
       "Design names to be **parseable**: if every name is `date_project_content_version.ext`, a script (or a spreadsheet formula) can split on underscores into columns. That’s why guides reserve underscores as field separators and use hyphens inside fields. Keep fields in a fixed order and define controlled vocabularies (site codes, sample types) in the README.",

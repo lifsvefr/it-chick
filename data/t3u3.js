@@ -227,7 +227,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Line breaks inside a cell: CLEAN and SUBSTITUTE", body:[
-      "A cell can also hold a **line break**, a hidden character that starts a new line inside the cell. People add one with a key combination while typing. It is [[kbd:Alt]] + [[kbd:Enter]] in Excel on Windows, [[kbd:Option]] + [[kbd:Return]] in Excel on a Mac, and [[kbd:Ctrl]] + [[kbd:Enter]] in Google Sheets and LibreOffice Calc. Line breaks also arrive in data copied from forms and emails. A line break is character code 10, so `CHAR(10)` produces it in a formula.",
+      "A cell can also hold a **line break**, a hidden character that starts a new line inside the cell. People add one with a key combination while typing. It is [[kbd:Alt]] + [[kbd:Enter]] in Excel on Windows, [[kbd:Option]] + [[kbd:Return]] in Excel on a Mac (in some versions [[kbd:Control]] + [[kbd:Option]] + [[kbd:Return]]), and [[kbd:Ctrl]] + [[kbd:Enter]] in Google Sheets and LibreOffice Calc. Line breaks also arrive in data copied from forms and emails. A line break is character code 10, so `CHAR(10)` produces it in a formula.",
       "**CLEAN** removes non-printing characters, such as the line break. But it removes the line break without putting anything in its place. So `Port⏎Ellis` (⏎ marks the line break) becomes `PortEllis`, a new wrong spelling. To keep the words apart, swap the line break for a space instead:",
       {ex:"A2: Port⏎Ellis\n=CLEAN(A2)                            →  PortEllis   (glued)\n=TRIM(SUBSTITUTE(A2, CHAR(10), \" \"))  →  Port Ellis  (kept apart)", label:"Worked example: removing a line break", mono:true},
       {h:"Your turn 5 · works on a phone · about 5 minutes"},

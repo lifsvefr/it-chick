@@ -1327,7 +1327,7 @@ ICA.addUnit({
         "You should see `4`, then the page’s title in quotes (such as `'Example Domain'`), then the number of images (`0` if the page has no photos), then `undefined`, and finally the heading changes to **Hello!**",
         "Reload the page: the heading comes back. The Console changes only your copy, just like the Inspector."
       ]},
-      {warn:"**Never paste code someone sends you into the Console.** Scammers use messages like “paste this to unlock free credits” to make people run code that takes over their accounts on that site. Chrome stops a first-time paste and asks you to type `allow pasting` first. If anyone asks you to do that, stop: it’s a scam."},
+      {warn:"**Never paste code someone sends you into the Console.** Scammers use messages like “paste this to unlock free credits” to make people run code that takes over their accounts on that site. If you haven’t used the Console much, Chrome stops a paste and asks you to type `allow pasting` first. If anyone asks you to do that, stop: it’s a scam."},
       "Don’t worry if you see red errors in the Console of big websites you didn’t make. Many sites have errors that visitors never notice. They’re the site’s problem, not your device’s."
     ]},
     {h:"On a phone: the Web Lab as your Console", body:[

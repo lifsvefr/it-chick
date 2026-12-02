@@ -35,7 +35,7 @@ ICA.addUnit({
         ["Kind of job","An everyday example"],
         ["Automating chores","Renaming 300 vacation photos, or merging a folder of spreadsheets"],
         ["Working with data","Totaling a community group’s membership fees, or charting survey results"],
-        ["Science and research","Analyzing lab measurements, or cleaning a dataset for a thesis"],
+        ["Science and research","Analyzing lab measurements, or cleaning a dataset for a research project"],
         ["Websites and apps","The server code behind sign-up forms and online shops"]
       ]},
       "[[python|Python]] is **general-purpose**: one language, many uses. This unit starts from zero, so you don’t need to know any other programming language first.",
@@ -127,7 +127,7 @@ ICA.addUnit({
       "On a computer, you write scripts in a **[[code-editor|code editor]]**: an app that colors the code, indents for you and has a **Run** button. Three free choices:",
       {table:[
         ["Editor","Good for","Notes"],
-        ["IDLE","Starting straight away","Comes with Python from python.org. **File → New File** for a script, **Run → Run Module** ([[kbd:F5]]) to run it"],
+        ["IDLE","Starting straight away","Comes with Python from python.org. **File → New File** for a script, **Run → Run Module** ([[kbd:F5]]) to run it. At the time of writing (late 2026), IDLE can freeze on macOS 27 when a menu opens a window; if that happens, use Thonny or VS Code"],
         ["Thonny","Complete beginners","Includes its own Python and a simple layout"],
         ["VS Code","Bigger projects later","Add Microsoft’s **Python** extension"]
       ]},
@@ -1379,7 +1379,7 @@ ICA.addUnit({
         ["`KeyError`","A dictionary key that isn’t there","Check spelling and capitals; use `in` or `get()`"],
         ["`ZeroDivisionError`","Dividing by zero, often an empty list’s `len()`","Check for zero or empty before dividing"]
       ]},
-      "Recent Python versions are kind about mistakes: `NameError: name 'mesage' is not defined. Did you mean: 'message'?`. For a misspelled keyword, such as `whille True:`, the Python Lab says only `invalid syntax`, so look at the line yourself and check each word’s spelling. (Python 3.14 on a computer may add `Did you mean 'while'?`.)",
+      "Recent Python versions are kind about mistakes: `NameError: name 'mesage' is not defined. Did you mean: 'message'?`. For a misspelled keyword, such as `whille True:`, Python 3.14 and later (including the Python Lab) may add `Did you mean 'while'?`, but older versions say only `invalid syntax`. Either way, look at the line yourself and check each word’s spelling.",
       {h:"Your turn 2 · works on a phone · about 6 minutes"},
       "Cause three errors on purpose. Type each one-line program in the Scratchpad, run it, and compare the error with the table:",
       {table:[

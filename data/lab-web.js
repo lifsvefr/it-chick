@@ -272,7 +272,7 @@ window.WLAB = [
  explain:"A media query applies CSS only when a condition is true, like the screen being 600px or narrower. Changing `flex-direction` to `column` stacks the items. Many designers write the phone layout first and add `min-width` queries for bigger screens (**mobile-first**); both approaches work."},
 {id:"wl-fix-css", group:"css", title:"Fix it: three CSS typos", lesson:"t2u3-l2", edit:["css"], fixed:{html:CAFE},
  task:"This CSS should make the h1 dark green (`#2f5d3a`), give the note a light border (`1px solid #ccc`) and padding, and make the menu items bold. Find and fix the three mistakes.",
- start:{css:"h1 {\n  color: #2f5d3a;\n}\n\n.note {\n  border: 1px solid #ccc\n  padding: 8px;\n}\n\n.menu li {\n  font-weight: bold;\n"},
+ start:{css:"h1 {\n  colour: #2f5d3a;\n}\n\n.note {\n  border: 1px solid #ccc\n  padding: 8px;\n}\n\n.menu li {\n  font-weight: bold;\n"},
  solution:{css:"h1 {\n  color: #2f5d3a;\n}\n\n.note {\n  border: 1px solid #ccc;\n  padding: 8px;\n}\n\n.menu li {\n  font-weight: bold;\n}"},
  also:[{"css": "h1 { color: #2F5D3A; }\n.note { border: 1px solid #cccccc; padding: 8px; }\n.menu li { font-weight: 700; }"}],
  traps:[{code:{css:"h1 {\n  color: #2f5d3a;\n}\n\n.note {\n  border: 1px solid #ccc\n  padding: 8px;\n}\n\n.menu li {\n  font-weight: bold;\n}"}, expect:"semicolon"}],

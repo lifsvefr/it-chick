@@ -595,7 +595,7 @@ ICA.addUnit({
         ["Is this small wobble important?","Add context: a longer period, a target line or the usual range"]
       ]},
       "One thing breaks the permission to zoom: shading. Wilke shows a share price that fell by about $15 and looked like a collapse. The axis started at $110, and the area under the line was shaded. The shading turned the line into an area, and an area must start at zero. Drop the fill, or use a wider range.",
-      "The UK Government Analysis Function’s chart guidance agrees. Don’t break the axis of a bar chart. Breaking a line chart’s axis is acceptable when necessary, if the break is obvious.",
+      "The UK Government Analysis Function’s chart guidance agrees. It calls breaking the axis of a bar chart “problematic” and suggests a different chart instead. Breaking a line chart’s axis is acceptable when necessary, if the break is obvious and the text mentions it.",
       {tip:"Whatever range you choose, say it: “Note: the axis starts at 36 °C.” Honest zooming is labeled zooming."},
       {h:"Your app chooses an axis for you"},
       "Spreadsheet apps choose the axis range from the data. When all the values are large and close, some apps start a bar chart’s axis above zero by themselves. Check the lowest number on the value axis every time. On a computer, every major app lets you type the minimum yourself (the steps are in the Apply task). The phone apps have fewer axis settings."
@@ -911,7 +911,7 @@ ICA.addUnit({
       "Turn on grayscale for your whole phone, look at the figures in this lesson and in Lesson 7, then turn it off again.",
       {list:[
         "**iPhone:** **Settings → Accessibility → Display & Text Size → Color Filters**. Turn on **Color Filters** and choose **Grayscale**.",
-        "**Android:** on many phones, **Settings → Accessibility → Color and motion → Color correction**, then **Grayscale**. On Samsung phones, look under **Accessibility → Vision enhancements** (on some versions **Visibility enhancements**) for **Color adjustment**, then **Grayscale**. Names and places vary by maker and version; searching the Settings app for “grayscale” usually finds it."
+        "**Android:** on many phones, **Settings → Accessibility → Color and motion → Color correction**, then **Grayscale**. On Samsung phones, look under **Accessibility → Vision enhancements** (on some versions **Visibility enhancements**) for **Color correction** (called **Color adjustment** on older versions), then **Grayscale**. Names and places vary by maker and version; searching the Settings app for “grayscale” usually finds it."
       ]},
       "Look at the palette figure in Lesson 7. Expected: the sequential row still runs from light to dark, but the four qualitative colors look like similar grays. That is why color should never be the only clue."
     ]},
@@ -1438,7 +1438,7 @@ ICA.addUnit({
       "Spreadsheets are weaker at small multiples (each panel needs its axes set by hand), labels at the ends of lines, and one style across many charts. Several free online tools make clean charts with less effort. Plans change often, so check the current terms before you rely on one. As this unit was written in late 2026:",
       {table:[
         ["Tool","Free option","Watch out for"],
-        ["Datawrapper","Charts, maps and tables; an alt-text field and a color-blind check","Free charts show “Created with Datawrapper”; image export only"],
+        ["Datawrapper","Charts, maps and tables; an alt-text field and a color-blind check","Free charts show “Created with Datawrapper”; PNG image export only (no SVG or PDF)"],
         ["Flourish","Many templates; strong on interactive and animated charts","What you publish on the free plan is public"],
         ["RAWGraphs","Free and open source; runs in your browser without sending your data away","Fewer reading aids built in"],
         ["Python or R","Free, and reproducible: the chart is rebuilt from code","Takes learning; Units 8 and 9 of this track teach R"]
