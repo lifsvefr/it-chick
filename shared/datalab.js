@@ -287,7 +287,7 @@ DL.explainR = function(err, ctx){
     if (/unexpected end of input/.test(m)) return "R reached the end while still waiting for something: a closing bracket ) ] }, or a closing quote.";
     if (/INCOMPLETE_STRING/.test(m)) return "A quote isn’t closed: text needs a quote at both ends, like \"Yes\".";
     if (/pipe operator requires a function call/.test(m)) return "After |> R needs a function call with brackets: d |> head(), not d |> head.";
-    if (/unexpected ','/.test(m)) return "There’s a comma where R didn’t expect one. R writes decimals with a full stop (12.5, not 12,5), and commas only go between the arguments inside brackets.";
+    if (/unexpected ','/.test(m)) return "There’s a comma where R didn’t expect one. R writes decimals with a period (12.5, not 12,5), and commas only go between the arguments inside brackets.";
     if (/unexpected symbol/.test(m)) return "Two things are next to each other with nothing between them. Often a missing comma between arguments, a missing operator (+, *), a missing bracket on the line before, or two commands on one line without a ; between them.";
     if (/unexpected string constant/.test(m)) return "There’s a piece of text in quotes where R didn’t expect one. Usually a comma is missing before it.";
     if (/unexpected numeric constant/.test(m)) return "There’s a number where R didn’t expect one. Usually a comma or an operator is missing before it.";
@@ -317,13 +317,13 @@ DL.explainR = function(err, ctx){
     return "There’s no function called “" + f + "”. Check the spelling and capital letters. If it comes from a package (like dplyr or ggplot2), the Data Lab only has base R: see the lesson for the base R way.";
   }
   if (/there is no package called|not set up to install|install\.packages/.test(m)) return "The Data Lab has base R only, and packages can’t be installed here. Everything in these challenges can be done with base R, so leave out library() and install.packages().";
-  if (/object of type 'closure' is not subsettable/.test(m)) return "You used $ or [ ] on a function rather than on data. R has built-in functions called df, data, c, t and mean, so a data frame name that’s misspelt or not created yet can land on one of them. Check the name: here the data frame is called " + df + ".";
+  if (/object of type 'closure' is not subsettable/.test(m)) return "You used $ or [ ] on a function rather than on data. R has built-in functions called df, data, c, t and mean, so a data frame name that’s misspelled or not created yet can land on one of them. Check the name: here the data frame is called " + df + ".";
   if (/non-numeric argument to (binary operator|mathematical function)/.test(m)) return "You’re doing math with text. Check the column type with str(): numbers stored as text can be converted with as.numeric().";
   if (/invalid 'type' \(character\) of argument/.test(m)) return "sum() and similar functions need numbers, but got text. Check the column type with str(" + df + "); numbers stored as text can be converted with as.numeric().";
   if (/'[xy]' must be numeric/.test(m) && !ctx.data) return "This function needs a vector of numbers, but got something else: text, or perhaps a function’s name (mean is a function; check you used the name of your own object).";
-  if (/'[xy]' must be numeric/.test(m)) return "This function needs numbers: one numeric column, like " + df + "$hours, not the whole data frame or a text column. A misspelt column name (like " + df + "$Hours) gives NULL, which isn’t numeric either.";
-  if (/supply both 'x' and 'y' or a matrix-like 'x'/.test(m)) return "cor() only got one set of numbers. Usually a misspelt column name: " + df + "$Score gives NULL when the column is score. Check with names(" + df + ").";
-  if (/arguments must have same length/.test(m)) return "The vectors you gave have different lengths. Usually a misspelt column name: " + df + "$Group gives NULL when the column is group. Check with names(" + df + ").";
+  if (/'[xy]' must be numeric/.test(m)) return "This function needs numbers: one numeric column, like " + df + "$hours, not the whole data frame or a text column. A misspelled column name (like " + df + "$Hours) gives NULL, which isn’t numeric either.";
+  if (/supply both 'x' and 'y' or a matrix-like 'x'/.test(m)) return "cor() only got one set of numbers. Usually a misspelled column name: " + df + "$Score gives NULL when the column is score. Check with names(" + df + ").";
+  if (/arguments must have same length/.test(m)) return "The vectors you gave have different lengths. Usually a misspelled column name: " + df + "$Group gives NULL when the column is group. Check with names(" + df + ").";
   if (/undefined columns selected/.test(m)) return "R was asked for a column that doesn’t exist. To pick rows, remember the comma: " + df + "[condition, ] (without the comma, R picks columns). Check column names with names(" + df + ").";
   if (/\$ operator is invalid for atomic vectors/.test(m)) return "$ only works on data frames and lists. This object is a plain vector: use [ ] instead, or check you used the data frame’s name.";
   if (/incorrect number of dimensions/.test(m)) return "You used [rows, columns] on something with only one dimension (a vector). Use x[i] for a vector, and " + df + "[rows, columns] for a data frame.";
@@ -334,7 +334,7 @@ DL.explainR = function(err, ctx){
   if ((x = /unused argument/.exec(m))) return "A function was given an argument it doesn’t have. Check the spelling of the argument names, and that each bracket closes in the right place.";
   if (/missing value where TRUE\/FALSE needed/.test(m)) return "An if() got NA instead of TRUE or FALSE, usually because of a missing value. Check with is.na().";
   if (/the condition has length > 1/.test(m)) return "if() needs a single TRUE or FALSE, but got several. To test every value of a vector, use ifelse(), or a condition inside [ ].";
-  if (/argument is of length zero/.test(m)) return "An if() got nothing at all to test, often because of a misspelt column name (" + df + "$Age gives NULL when the column is age).";
+  if (/argument is of length zero/.test(m)) return "An if() got nothing at all to test, often because of a misspelled column name (" + df + "$Age gives NULL when the column is age).";
   if (/cannot take a sample larger than the population/.test(m)) return "Without replace = TRUE, sample() uses each value at most once, like dealing cards, so it can’t draw 10 values from 6. For dice rolls add replace = TRUE: sample(1:6, 10, replace = TRUE).";
   if (/plot\.new has not been called yet/.test(m)) return "abline(), lines(), points() and text() add to a chart that’s already there: draw one first, for example plot(" + df + "$hours, " + df + "$score), then abline(fit).";
   if (/attempt to apply non-function/.test(m)) return "Something that isn’t a function is followed by ( ). Often a missing operator: write 2 * (3 + 4), not 2(3 + 4).";
@@ -343,7 +343,7 @@ DL.explainR = function(err, ctx){
 };
 DL.explainWarn = function(w, ctx){
   var df = (ctx && ctx.df) || "d", x;
-  if (/argument is not numeric or logical: returning NA/.test(w)) return "mean() was given something that isn’t numbers, so it returned NA: a text column, or NULL from a misspelt column name (" + df + "$Age when the column is age). Check with str(" + df + ").";
+  if (/argument is not numeric or logical: returning NA/.test(w)) return "mean() was given something that isn’t numbers, so it returned NA: a text column, or NULL from a misspelled column name (" + df + "$Age when the column is age). Check with str(" + df + ").";
   if (/NAs introduced by coercion/.test(w)) return "Some values couldn’t be turned into numbers, so they became NA. Look for stray text such as “n/a”, or commas in the numbers.";
   if (/longer object length is not a multiple of shorter object length|number of items to replace is not a multiple/.test(w)) return "Two things of different lengths were combined, so R reused (recycled) the shorter one. This usually means a mistake: check the lengths with length().";
   if (/NaNs produced/.test(w)) return "A calculation had no answer in ordinary numbers (like sqrt(-1) or log(-1)), so it gave NaN, “not a number”.";

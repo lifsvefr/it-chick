@@ -130,7 +130,7 @@ PL.explain = function(err){
     if (/'return' outside function/.test(m)) return "return only works inside a function (indented under a def line).";
     if (/'break' outside loop|'continue' not properly in loop/.test(m)) return "break and continue only work inside a loop (indented under a for or while line).";
     if (/expected 'except' or 'finally'/.test(m)) return "A try: block needs an except: (or finally:) after it.";
-    if ((x = /Did you mean '(\w+)'\?/.exec(m))) return "A keyword looks misspelt here. Python guesses you meant “" + x[1] + "”: check the spelling of the first word on this line.";
+    if ((x = /Did you mean '(\w+)'\?/.exec(m))) return "A keyword looks misspelled here. Python guesses you meant “" + x[1] + "”: check the spelling of the first word on this line.";
     return "Python couldn’t read this line. Look for a missing bracket, quote, colon or comma, here or on the line just above.";
   }
   if (t === "NameError"){
