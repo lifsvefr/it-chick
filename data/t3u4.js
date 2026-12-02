@@ -813,8 +813,8 @@ ICA.addUnit({
         "`style=\"…\"` gives that one paragraph a style. `background:` sets the color behind its text."
       ]},
       {h:"Your turn 1 · works on a phone · about 10 minutes"},
-      "Your scratch page is the Web Lab challenge **Your first page** (the link below). Ignore its task and its **Check** button. Under the first line, type these three lines. Use the Lab’s own `\"` key: curly quotes (“ ”) from a phone keyboard don’t work in code.",
-      {lab:"wl-first-page", t:"Your scratch page for this lesson: ignore the task and Check"},
+      "Open the Web Lab’s **Blank page** (the link below). In its **HTML** tab, delete what is there and type these three lines. Use the Lab’s own `\"` key: curly quotes (“ ”) from a phone keyboard don’t work in code.",
+      {lab:"wl-scratch", t:"Web Lab: Blank page (works on a phone)"},
       {code:['<p style="background:hsl(210,60%,85%)">10</p>','<p style="background:hsl(210,60%,65%)">20</p>','<p style="background:hsl(210,60%,45%)">30</p>'].join("\n"), lang:"html", label:"Type this: a sequential palette"},
       "Expected: the **Preview** updates as you type and shows three blue bars, from pale to strong. Only the lightness changes, so the eye reads them as low, middle and high. That is a sequential palette.",
       {h:"Your turn 2 · works on a phone · about 5 minutes"},

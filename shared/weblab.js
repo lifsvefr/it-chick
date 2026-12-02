@@ -10,7 +10,7 @@ var WL = {};
 /* :where() keeps these defaults at zero specificity, so any learner rule (html, :root, body, *) overrides them */
 var BASE_CSS = ":where(html){font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.45;color:#222}:where(body){margin:12px;background:#fff}:where(img){max-width:100%}";
 var PRELUDE = "window.__errs=[];window.__logs=[];window.addEventListener('error',function(e){window.__errs.push({msg:String(e.message||e),line:e.lineno||0,col:e.colno||0});});" +
-  "(function(){var L=console.log;console.log=function(){try{window.__logs.push([].map.call(arguments,function(a){try{return typeof a==='string'?a:JSON.stringify(a);}catch(x){return String(a);}}).join(' '));}catch(x){}return L.apply(console,arguments);};})();" +
+  "(function(){var L=console.log;console.log=function(){try{window.__logs.push([].map.call(arguments,function(a){try{if(typeof a==='string')return a;if(a===undefined||typeof a==='number'||typeof a==='boolean'||typeof a==='function'||a===null)return String(a);if(a instanceof Element)return '<'+a.tagName.toLowerCase()+'>';return JSON.stringify(a,function(k,v){return typeof v==='number'&&!isFinite(v)?String(v):v===undefined?'undefined':v;});}catch(x){return String(a);}}).join(' '));}catch(x){}return L.apply(console,arguments);};})();" +
   "window.alert=function(m){window.__logs.push('alert: '+m);};window.confirm=function(){return true;};window.prompt=function(){return '';};" +
   "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a){e.preventDefault();window.__logs.push('link: '+a.getAttribute('href'));}},true);" +
   "document.addEventListener('submit',function(e){e.preventDefault();window.__logs.push('form submitted');},true);";
@@ -193,7 +193,7 @@ WL.lintCSS = function(src, win, doc){
       if (/\n/.test(val) && /^[\s\S]*\n\s*[a-z-]+\s*:/i.test(val)){ var nl = val.split("\n"); out.push({line:line, msg:"The line with “"+prop+": "+nl[0].trim()+"” has no semicolon at the end, so the next line is read as part of its value and both are ignored. Add “;” after "+nl[0].trim()+"."}); return; }
       if (!prop){ out.push({line:line, msg:"A declaration is missing its property name before the colon."}); return; }
       if (/^--/.test(prop)) return;
-      if (!win.CSS.supports(prop, "inherit")){ var near = nearest(prop.toLowerCase(), propList(win), 3); out.push({line:line, msg:"“"+prop+"” isn’t a CSS property."+(prop.toLowerCase() === "color" ? " CSS uses American spelling: color." : /^(font|text)-colou?r$/i.test(prop) ? " The property for text color is just  color: …;" : near ? " Did you mean “"+near+"”?" : "")}); return; }
+      if (!win.CSS.supports(prop, "inherit")){ var near = nearest(prop.toLowerCase(), propList(win), 3); out.push({line:line, msg:"“"+prop+"” isn’t a CSS property."+(prop.toLowerCase() === "colour" ? " CSS uses American spelling: color." : /^(font|text)-colou?r$/i.test(prop) ? " The property for text color is just  color: …;" : near ? " Did you mean “"+near+"”?" : "")}); return; }
       var v = val.replace(/\s*!important\s*$/i, "");
       if (!v){ out.push({line:line, msg:"“"+prop+"” has no value after the colon."}); return; }
       if (!win.CSS.supports(prop, v)) out.push({line:line, msg:"“"+v+"” isn’t a valid value for "+prop+"."+valueHint(prop, v)});
@@ -344,7 +344,7 @@ function evalCheck(c, win, doc){
     if (c.text != null){ var tx = norm(el.textContent); if (c.text instanceof RegExp ? !c.text.test(tx) : tx.toLowerCase() !== String(c.text).toLowerCase()) return {ok:false, msg:(c.msg || "The text should be “"+c.text+"”.") + (tx ? " Right now it says “"+tx.slice(0, 60)+"”." : " Right now it’s empty.")}; }
     if (c.attr){ var av = el.getAttribute(c.attr); if (av == null) return {ok:false, msg:c.msg || "<"+el.tagName.toLowerCase()+"> needs a "+c.attr+" attribute."}; if (c.match && !c.match.test(av)) return {ok:false, msg:(c.msg || "The "+c.attr+" doesn’t look right.") + " It is “"+av+"”."}; if (c.nonempty && !av.trim()) return {ok:false, msg:c.msg || "The "+c.attr+" is empty."}; }
     if (c.style){ for (var p in c.style){ var sm = styleMatch(win, el, p, c.style[p]); if (!sm.ok) return {ok:false, msg:(c.msg || p+" isn’t right yet.") + " The browser currently shows "+p+": "+describe(p, sm.got)+"."}; } }
-    if (c.labelled && !(el.labels && el.labels.length) && !el.getAttribute("aria-label")) return {ok:false, msg:c.msg || "This input has no label connected to it."};
+    if ((c.labelled || c.labeled) && !(el.labels && el.labels.length) && !el.getAttribute("aria-label")) return {ok:false, msg:c.msg || "This input has no label connected to it."};
   }
   return {ok:true};
 }

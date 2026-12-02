@@ -176,7 +176,7 @@ window.WLAB = [
  checks:[{t:"The h1 is #8b3a3a", el:"h1", style:{color:"#8b3a3a"}, msg:"The <h1> isn’t #8b3a3a yet."},
          {t:"The rest of the text keeps its color", el:"p", style:{color:function(g){ return g !== "rgb(139, 58, 58)"; }}, msg:"Only the h1 should change: select h1, not every element."}],
  hints:["A rule is: selector { property: value; }", "h1 { color: #8b3a3a; }"],
- explain:"A CSS rule has a **selector** (which elements), then in curly braces one or more **declarations**: `property: value;`. CSS uses American spelling (`color`), and hex colours start with `#`."},
+ explain:"A CSS rule has a **selector** (which elements), then in curly braces one or more **declarations**: `property: value;`. CSS uses American spelling (`color`), and hex colors start with `#`."},
 {id:"wl-class", group:"css", title:"Style one thing with a class", lesson:"t2u3-l1", edit:["css"], fixed:{html:CAFE},
  task:"The paragraph has `class=\"note\"`. Using a **class selector**, give it a pale yellow background `#fff6d5` and make its text italic.",
  start:{css:""},
