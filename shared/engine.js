@@ -649,7 +649,7 @@ RENDER.mcq = function(el, ex, api){
           if (api.quiz){
             finishReveal();
             var right = ex.options.filter(function(x){ return x.ok; })[0];
-            fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+why(o)+"</div><div><b>Answer:</b> "+ICA.md(right.t)+". "+why(right)+(ex.why ? " "+ICA.md(ex.why) : "")+"</div>");
+            fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+why(o)+"</div><div><b>Answer:</b> "+ICA.md(right.t)+(/[.!?]["”’)]*\s*$/.test(right.t) ? " " : ". ")+(right.why ? ICA.md(right.why.replace(/^\s*(Correct|Right|Yes|That's right|That’s right)[.!,:]\s*/i, "")) : "")+(ex.why ? " "+ICA.md(ex.why) : "")+"</div>");
             api.attempt(false); api.solved(false);
             if (api.onAnswer) api.onAnswer(false, o);
           } else {
@@ -702,6 +702,9 @@ RENDER.sort = function(el, ex, api){
   el.addEventListener("click", function(e){
     if (api.state.solved) return;
     var it = e.target.closest("[data-item]");
+    /* an item is picked and they tap inside a group (even on an item already there): place it in that group */
+    var bk0 = e.target.closest(".bucket");
+    if (it && bk0 && sel !== null && +it.getAttribute("data-item") !== sel){ place[sel] = +bk0.getAttribute("data-b"); sel = null; fbw.innerHTML = ""; draw(); return; }
     if (it){ e.stopPropagation(); var i = +it.getAttribute("data-item"); if (place[i] !== undefined){ delete place[i]; sel = i; } else sel = (sel === i ? null : i); fbw.innerHTML = ""; draw(); return; }
     var bk = e.target.closest(".bucket");
     if (bk && sel !== null){ place[sel] = +bk.getAttribute("data-b"); sel = null; draw(); }
