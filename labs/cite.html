@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=143">
-<script src="../shared/engine.js?v=143"></script>
-<script src="../shared/citelab.js"></script>
-<script src="../data/lab-cite.js"></script>
+<link rel="stylesheet" href="../shared/style.css?v=144">
+<script src="../shared/engine.js?v=144"></script>
+<script src="../shared/citelab.js?v=1"></script>
+<script src="../data/lab-cite.js?v=1"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -99,7 +99,7 @@ function challenge(id){
     '<div class="keys" role="group" aria-label="Formatting and symbols"><button type="button" class="it" data-k="I" aria-label="Italics: wrap the selected words in asterisks">I</button>'+["–","&","\"","(",")","[","]",":",";",",","."].map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "–" ? "En dash" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
     '<div class="row wrapbtns"><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>'+
     '<div id="fb" aria-live="polite"></div>'+
-    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Research Skills</a>.</p>' : '')+
+    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: '+({t3:"Data Literacy"}[ch.lesson.split("u")[0]] || "Research Skills")+'</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   window.scrollTo(0, 0);
   ch.fields.forEach(function(f, k){

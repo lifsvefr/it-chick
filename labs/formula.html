@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=129">
-<script src="../shared/engine.js?v=129"></script>
-<script src="../shared/formula.js?v=3"></script>
-<script src="../shared/formulalab.js?v=2"></script>
-<script src="../data/lab-formula.js?v=3"></script>
+<link rel="stylesheet" href="../shared/style.css?v=144">
+<script src="../shared/engine.js?v=144"></script>
+<script src="../shared/formula.js?v=4"></script>
+<script src="../shared/formulalab.js?v=3"></script>
+<script src="../data/lab-formula.js?v=4"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -66,6 +66,8 @@ table.grid td.hl2{box-shadow:inset 0 0 0 2px var(--sage)} table.grid td.hl3{box-
 .psheet table.grid td{min-width:64px;max-width:150px;height:30px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .psheet table.grid th.rn{position:sticky;left:0;z-index:1}
 .psheet table.grid td.sel{outline:2.5px solid var(--lupine);outline-offset:-2px;background:var(--lupineTint, var(--panel2))}
+.psheet table.grid td.spill{background:var(--lupTint);color:var(--ink)}
+.psheet table.grid td.spillhead{box-shadow:inset 0 2px 0 var(--lupine),inset 2px 0 0 var(--lupine)}
 .psheet table.grid td.fx::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--sage);margin-left:3px;vertical-align:top}
 .pname{font-family:var(--mono);font-weight:700;font-size:14px;min-width:3.2em;text-align:center;background:var(--panel2);border-radius:8px;padding:9px 4px;color:var(--ink)}
 .pbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;margin-top:10px}
@@ -150,7 +152,7 @@ function drawSheet(results){
       var a = FX.addr(c, r), v = rows[r-1] ? rows[r-1][c-1] : null, cls = [], txt = "";
       if (tset[a]){
         cls.push(tset[a]);
-        if (results && a in results){ var rv = results[a]; txt = FX.display(rv, fmtOf(ch, a)); if (FX.isErr(rv)) cls.push("err"); else if (lastRes && lastRes.ok) cls.push("good"); }
+        if (results && a in results){ var rv = results[a]; txt = FX.display(rv, FormulaLab.targetFmt(ch, a)); if (FX.isErr(rv)) cls.push("err"); else if (lastRes && lastRes.ok) cls.push("good"); }
         else txt = tset[a] === "tgt" ? "?" : "";
       } else if (v !== null && v !== undefined && v !== ""){
         txt = typeof v === "number" ? FX.display(v, fmtOf(ch, a)) : String(v);
@@ -244,11 +246,15 @@ function readRaw(raw){
 function pcompute(ps){
   var cells = {}, autos = {};
   Object.keys(ps.cells).forEach(function(a){ var c = readRaw(ps.cells[a]); if (!c) return; if (c.auto) autos[a] = c.auto; delete c.auto; cells[a] = c; });
-  var sh = new FX.Sheet(cells), out = {};
+  var sh = new FX.Sheet(cells), out = {}, from = {};
+  sh.maxRow = 60; // the practice sheet stops at row 60 (and column Z)
   Object.keys(cells).forEach(function(a){ var p = FX.parseAddr(a); var v = sh.get(p.c, p.r);
     if (cells[a].f){ try { FX.parse(cells[a].f); } catch (e){ if (e.fx) v = new FX.Err("#SYNTAX", e.message); } }
     out[a] = v; });
-  return {vals:out, autos:autos, cells:cells};
+  // lists from FILTER, UNIQUE, SORT… spill into the empty cells below and to the right
+  Object.keys(sh.spills).forEach(function(a){ var sp = sh.spills[a]; if (!sp.ok) return;
+    for (var r = sp.r1; r <= sp.r2; r++) for (var c = sp.c1; c <= sp.c2; c++){ var b = FX.addr(c, r); if (b === a) continue; out[b] = sh.get(c, r); from[b] = a; } });
+  return {vals:out, autos:autos, cells:cells, from:from, spills:sh.spills};
 }
 function practice(){
   cur = null; setTitle("Practice sheet");
@@ -263,7 +269,7 @@ function practice(){
     '<div class="ptools"><button class="btn" type="button" id="pdown">Copy down ↓</button><label class="small">rows <input id="pdn" type="number" min="1" max="59" value="1" inputmode="numeric" style="width:4.2em;font:inherit;padding:6px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></label><button class="btn" type="button" id="pdel">Empty this cell</button>'+
     '<label class="small">Show as <select id="pfmt"><option value="">Number</option><option value="money">Money (0.00)</option><option value="pct">Percent</option><option value="date">Date</option></select></label></div>'+
     '<div class="ptools"><button class="btn" type="button" id="prow">+ Row</button><button class="btn" type="button" id="pcol">+ Column</button><button class="btn" type="button" id="pex">Load example data</button><button class="btn" type="button" id="pclear">Clear the sheet</button><button class="btn" type="button" id="pundo" hidden>↩ Bring it back</button></div>'+
-    '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER and UNIQUE, don’t run here yet; use a real spreadsheet app for those.</p></div>';
+    '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER, UNIQUE, SORT and SPLIT, work too: the list fills the empty cells below the formula (or to the right), as in Excel 365 and Google Sheets. If one of those cells isn’t empty, the formula shows <b>#SPILL!</b> until you empty it. In Excel (and here), another formula can point to the whole list by adding # to its first cell, like <code>=COUNTA(E2#)</code>.</p></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
   pdraw(); pselect("A1");
   var fx = document.getElementById("pfx");
@@ -273,13 +279,16 @@ function practice(){
 function pdraw(){
   var ps = pstore(), R = pcompute(ps), h = '<table class="grid" aria-label="Practice spreadsheet"><thead><tr><th class="rn"></th>';
   P.R = R;
-  for (var c = 1; c <= ps.cols; c++) h += '<th scope="col">'+FX.numToCol(c)+'</th>';
+  var ncols = ps.cols, nrows = ps.rows; // show the whole of a list that spills past the grid
+  Object.keys(R.spills).forEach(function(a){ var sp = R.spills[a]; if (sp.ok){ ncols = Math.max(ncols, sp.c2); nrows = Math.max(nrows, sp.r2); } });
+  for (var c = 1; c <= ncols; c++) h += '<th scope="col">'+FX.numToCol(c)+'</th>';
   h += '</tr></thead><tbody>';
-  for (var r = 1; r <= ps.rows; r++){
+  for (var r = 1; r <= nrows; r++){
     h += '<tr><th class="rn" scope="row">'+r+'</th>';
-    for (c = 1; c <= ps.cols; c++){
+    for (c = 1; c <= ncols; c++){
       var a = FX.addr(c, r), v = R.vals[a], cls = [], txt = "";
-      if (v !== undefined){ var fm = ps.fmt[a] || R.autos[a]; txt = FX.display(v, fm); if (FX.isErr(v)) cls.push("err"); else if (typeof v === "number" || typeof v === "boolean") cls.push("num"); if (R.cells[a] && R.cells[a].f) cls.push("fx"); }
+      if (v !== undefined){ var fm = ps.fmt[a] || R.autos[a] || (R.from[a] ? ps.fmt[R.from[a]] || R.autos[R.from[a]] : null); txt = FX.display(v, fm); if (FX.isErr(v)) cls.push("err"); else if (typeof v === "number" || typeof v === "boolean") cls.push("num"); if (R.cells[a] && R.cells[a].f) cls.push("fx"); }
+      if (R.from[a]) cls.push("spill"); else if (R.spills[a] && R.spills[a].ok && (R.spills[a].r2 > r || R.spills[a].c2 > c)) cls.push("spill", "spillhead");
       if (a === P.sel) cls.push("sel");
       h += '<td data-p="'+a+'" class="'+cls.join(" ")+'" title="'+a+'">'+esc(txt)+'</td>';
     }
@@ -290,8 +299,10 @@ function pdraw(){
 function pinfo(){
   var a = P.sel, v = P.R.vals[a], el = document.getElementById("pinfo"), raw = pstore().cells[a];
   el.className = "pinfo";
-  if (v !== undefined && FX.isErr(v)){ el.className = "pinfo err"; el.innerHTML = '<b>'+esc(({"#SYNTAX":"The formula can’t be read yet","#CIRC":"Circular reference","#LAB":"Not in this lab","#ARGS":"Wrong number of parts","#ERROR":"Problem"})[v.code] || v.code)+':</b> '+md(String(v.why || "Something in this formula doesn’t work.").replace(/^Circular reference: /, "")); }
-  else if (raw && String(raw).trim()[0] === "=") el.innerHTML = 'Result: <b>'+esc(FX.display(v, pstore().fmt[a] || P.R.autos[a]))+'</b>'+(typeof v === "number" && FX.display(v) !== FX.display(v, pstore().fmt[a] || P.R.autos[a]) ? ' <span class="muted">(stored value '+esc(FX.display(v))+')</span>' : '');
+  var sp = P.R.spills[a], src = P.R.from[a];
+  if (v !== undefined && FX.isErr(v)){ el.className = "pinfo err"; el.innerHTML = '<b>'+esc(({"#SYNTAX":"The formula can’t be read yet","#CIRC":"Circular reference","#LAB":"Not in this lab","#ARGS":"Wrong number of parts","#ERROR":"Problem","#SPILL!":"#SPILL!: no room for the list","#CALC!":"#CALC!: an empty list"})[v.code] || v.code)+':</b> '+md(String(v.why || "Something in this formula doesn’t work.").replace(/^Circular reference: /, "")); }
+  else if (src && !raw) el.innerHTML = 'Part of the list from <b>'+esc(src)+'</b> (<code>'+esc(String(pstore().cells[src]))+'</code>). To change it, edit '+esc(src)+'. Typing in this cell blocks the list (#SPILL!).';
+  else if (raw && String(raw).trim()[0] === "=") el.innerHTML = 'Result: <b>'+esc(FX.display(v, pstore().fmt[a] || P.R.autos[a]))+'</b>'+(typeof v === "number" && FX.display(v) !== FX.display(v, pstore().fmt[a] || P.R.autos[a]) ? ' <span class="muted">(stored value '+esc(FX.display(v))+')</span>' : '')+(sp && sp.ok && (sp.r2 > sp.r1 || sp.c2 > sp.c1) ? ' <span class="muted">This is the first value of a list that fills '+esc(a+":"+FX.addr(sp.c2, sp.r2))+'.</span>' : '');
   else if (typeof v === "string" && /^\s|\s$/.test(v)) el.innerHTML = 'Text with a space at the '+(/^\s/.test(v) ? 'start' : 'end')+'.';
   else el.innerHTML = v === undefined ? "&nbsp;" : (typeof v === "number" ? "Number" : typeof v === "boolean" ? "TRUE/FALSE value" : "Text") + (P.R.autos[a] === "date" ? " (a date, stored as the number "+esc(FX.display(v))+")" : "") + ".";
 }

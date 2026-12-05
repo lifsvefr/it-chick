@@ -77,7 +77,8 @@ ICA.addUnit({
         "Replace the three lines `x = 0`, `for i in prices:` and `x = x + i` with one line, `subtotal = sum(prices)`, indented by four spaces. Then change `x` to `subtotal` in the `return` line. Run: `30.0`."
       ]},
       "Your program now matches the After version. The output is the same, and the code is much easier to read.",
-      {tip:"Rename one name at a time, and run after each one. If something breaks, you know which change did it."}
+      {tip:"Rename one name at a time, and run after each one. If something breaks, you know which change did it."},
+      {lab:"pl-names", t:"Python Lab: Rename unclear names"}
     ]},
     {h:"Python’s naming style", body:[
       "PEP 8 also says how names should **look**, so that all Python code feels familiar. These are the two rules you need:",
@@ -205,7 +206,8 @@ ICA.addUnit({
         "Change the last line to `print(f\"Total: {total_cost(prices):.2f}\")`. Run: `Total: 19.75`.",
         "Last step: inside the function, replace all four lines with one line, `return sum(prices)`, indented by four spaces. Run again: still `Total: 19.75`."
       ]},
-      "One answer is at the start of the next section."
+      "One answer is at the start of the next section.",
+      {lab:"pl-extract", t:"Python Lab: Extract a function"}
     ]},
     {h:"Refactoring in small, safe steps", body:[
       "One answer for Your turn 3, after both steps:",
@@ -309,7 +311,8 @@ ICA.addUnit({
       "Type this on the scratch page, key by key. After `def to_minutes(hours):` and [[kbd:Enter]], the Lab adds four spaces, so the docstring and the `return` line are indented for you. After the `return` line, press [[kbd:Enter]] three times and tap **⌫** 4 times before `help(to_minutes)`.",
       {code:['def to_minutes(hours):','    """Turn a number of hours into minutes."""','    return hours * 60','','','help(to_minutes)','print(to_minutes(1.5))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Help on function to_minutes in module __main__:\n\nto_minutes(hours)\n    Turn a number of hours into minutes.\n\n90.0", label:"Expected output", mono:true},
-      "Then add a docstring of your own to `clean_name` from Lesson 2, and check it with `help(clean_name)`."
+      "Then add a docstring of your own to `clean_name` from Lesson 2, and check it with `help(clean_name)`.",
+      {lab:"pl-docstring", t:"Python Lab: Docstring and help()"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -404,7 +407,8 @@ ICA.addUnit({
       {code:['assert not is_leap_year(1900), "1900 was not a leap year"','assert is_leap_year(2000), "2000 was a leap year"'].join("\n"), lang:"py", label:"Add these two lines", pylab:"pl-hello"},
       "Run again. The Lab shows `AssertionError` on line 7, and Python says `1900 was not a leap year`. The test found the bug. Now fix the function: replace its `return` line with these five lines, which check the special cases first.",
       {code:['def is_leap_year(year):','    if year % 400 == 0:','        return True','    if year % 100 == 0:','        return False','    return year % 4 == 0'].join("\n"), lang:"py", label:"The fixed function", pylab:"pl-hello"},
-      "On line 2, select only the words `return year % 4 == 0` and keep the four spaces in front of them. Type `if year % 400 == 0:` over them, and go on from there. After each indented `return True` or `return False` line, press [[kbd:Enter]] and tap **⌫** 4 times before the next `if`. Run: `All checks passed`. All four tests pass, and this time they ask the right questions."
+      "On line 2, select only the words `return year % 4 == 0` and keep the four spaces in front of them. Type `if year % 400 == 0:` over them, and go on from there. After each indented `return True` or `return False` line, press [[kbd:Enter]] and tap **⌫** 4 times before the next `if`. Run: `All checks passed`. All four tests pass, and this time they ask the right questions.",
+      {lab:"pl-leapyear", t:"Python Lab: Leap years: tests that find the bug"}
     ]},
     {h:"Habits for good tests", body:[
       {warn:"Work out the expected answer **yourself**, by hand or from the rule. If you copy whatever the code currently returns into the test, the test will happily confirm a bug."},
@@ -1089,7 +1093,8 @@ ICA.addUnit({
         "`if s is not None:` says exactly what is meant: skip only `None`. A real 0 counts.",
         "`real` collects the real scores, so `len(real)` counts only those.",
         "The empty case is handled first, and returns `None` as Mei wanted."
-      ]}
+      ]},
+      {lab:"pl-ai-average", t:"Python Lab: Check AI-written code"}
     ]},
     {h:"Mistakes AI tools often make", body:[
       "The `average` example shows the most common kind of mistake: code that runs but misses an edge case. Here are others to look for when you read AI-written code:",

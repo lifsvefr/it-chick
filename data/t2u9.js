@@ -588,7 +588,7 @@ ICA.addUnit({
        ]
       },
       "Run it. Expected: `Mon: watered the plants`, `Tue: watered the plants` and `Wed: watered the plants`, then an empty line. Now change `\"a\"` to `\"w\"` and run again: only the `Wed` line is left, because each `\"w\"` emptied the file.",
-      {lab:"pl-file", t:"Challenge 19, Add to a to-do file: add three tasks with \"a\", then count the lines"}
+      {lab:"pl-file", t:"The **Add to a to-do file** challenge: add three tasks with \"a\", then count the lines"}
      ]
     },
     {
@@ -951,7 +951,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Prints `Banana bread sold: 5`."
       },
-      {lab:"pl-csv", t:"Challenge 20, Total a CSV column: its `sales.csv` is already in the folder, with the columns `date,item,amount`"}
+      {lab:"pl-csv", t:"The **Total a CSV column** challenge: its `sales.csv` is already in the folder, with the columns `date,item,amount`"}
      ]
     },
     {
@@ -1655,7 +1655,7 @@ ICA.addUnit({
       "Change `DRY_RUN = True` to `DRY_RUN = False`, add the two lines above at the end, and run. Expected: three lines starting `Renamed`, then `3 files matched`, then the folder’s contents:",
       {code:"beach-001.jpg\nbeach-002.jpg\nbeach-003.jpg\nnotes.txt", lang:"txt", label:"End of the output"},
       "`IMG_0413.JPG` became `beach-002.jpg`, with a lower-case extension, and `notes.txt` was left alone. In the Lab the folder is rebuilt every time you press ▶ Run, so you can repeat this as often as you like. On a computer you can’t: a real run really renames.",
-      {lab:"pl-rename", t:"Challenge 21, Plan a rename (dry run): print the plan for a folder of photos"}
+      {lab:"pl-rename", t:"The **Plan a rename (dry run)** challenge: print the plan for a folder of photos"}
      ]
     },
     {
@@ -2614,7 +2614,7 @@ ICA.addUnit({
       "Type `tests.py` and run it: `All tests passed`. Now break `average` on purpose: change `len(numbers)` to `2`. Run it. Expected: `AssertionError` on **line 5**. The first test still passes (6 / 2 is 3), but `average([5])` gives 2.5, not 5. There is no message after `AssertionError:`, because these asserts have none. Put `len(numbers)` back.",
       {
        lab:"pl-test",
-       t:"Challenge 26, Write tests with assert: this challenge decides that `average([])` should give 0, a third way to handle an empty list"
+       t:"The **Write tests with assert** challenge: this challenge decides that `average([])` should give 0, a third way to handle an empty list"
       },
       {
        warn:"Use `assert` to catch your **own** mistakes, not to check what people type or what is in a file. Running Python with the `-O` option (`python3 -O script.py`) switches every assert off. For bad input, use an `if` and a clear message."
@@ -2635,7 +2635,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Type it and run it. Fix it so all three guests are listed, numbered from 1: `1 Amara`, `2 Kenji`, `3 Lucía`. One way: `for i in range(len(guests)):` and `print(i + 1, guests[i])`. Another, with no index arithmetic: `for number, name in enumerate(guests, start=1):` and `print(number, name)` (Unit 8).",
       "Go the other way, `range(len(guests) + 1)`, and the last round asks for `guests[3]`, which doesn’t exist: `IndexError: list index out of range`.",
-      {lab:"pl-fix-offbyone", t:"Challenge 25, Fix: off by one: number the weekdays from 1 to 5"}
+      {lab:"pl-fix-offbyone", t:"The **Fix: off by one** challenge: number the weekdays from 1 to 5"}
      ]
     },
     {

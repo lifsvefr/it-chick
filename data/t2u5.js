@@ -53,13 +53,14 @@ ICA.addUnit({
       ]},
       "**A static site can still respond to taps.** Unit 4 showed that a page’s JavaScript runs in the visitor’s browser, on their own device. The host only sends the script file. So menus that open, quizzes and dark-mode buttons all work on static hosting. Everything you have built in this track so far is a static site.",
       {h:"Your turn 1"},
-      "Open the Web Lab challenge **Your first page** (the **Try in Web Lab** link below). It is your scratch page for this unit. Keep its first three lines: the note that starts with `<!--`, the heading **Green Corner Garden** and the paragraph under it. If the page is empty, tap **Start again** and type the heading and paragraph from Unit 4 again: `<h1>Green Corner Garden</h1>` and `<p>We grow vegetables together every weekend.</p>`. Delete anything else that is left from Unit 4.",
-      "Under the paragraph, type this button, a paragraph with an id, and a short script. The spaces at the start of the line inside the braces are optional.",
-      {code:'<button id="hours-btn" type="button">Opening hours</button>\n<p id="hours"></p>\n<script>\nconst button = document.querySelector("#hours-btn");\nconst hours = document.querySelector("#hours");\nbutton.addEventListener("click", () => {\n  hours.textContent = "Saturdays, 9:00 to 13:00";\n});\n<\/script>', lang:"html", label:"Type this under the paragraph", weblab:"wl-first-page"},
+      "Open the Web Lab’s **Blank page** (the **Try in Web Lab** link below). It is your scratch page for this unit, as in Unit 4: an **HTML** tab, a **CSS** tab and a **JavaScript** tab, a live **Preview**, and a **Console** under it.",
+      "In the **HTML** tab, keep the heading **Green Corner Garden** and the paragraph under it, and delete everything else. If they aren’t there, delete everything and type them: `<h1>Green Corner Garden</h1>` and `<p>We grow vegetables together every weekend.</p>`. Under the paragraph, type this button and a paragraph with an id:",
+      {code:'<button id="hours-btn" type="button">Opening hours</button>\n<p id="hours"></p>', lang:"html", label:"Type this under the paragraph", weblab:"wl-scratch"},
+      "In the **JavaScript** tab, delete everything and type this short script. The spaces at the start of the line inside the braces are optional.",
+      {code:'const button = document.querySelector("#hours-btn");\nconst hours = document.querySelector("#hours");\nbutton.addEventListener("click", () => {\n  hours.textContent = "Saturdays, 9:00 to 13:00";\n});', lang:"js", label:"Type this in the JavaScript tab"},
       {ol:[
         "Look at the **Preview**. You should see the heading, the paragraph and a button: **Opening hours**.",
-        "Tap the button. A new line appears under it: **Saturdays, 9:00 to 13:00**.",
-        "Press **Check**. You should see **✓ It works!**: the ticks are about the heading and paragraph, which you kept."
+        "Tap the button. A new line appears under it: **Saturdays, 9:00 to 13:00**."
       ]},
       "Your phone did all the work. If this page were on a static host, the host would only send the file once. The button would still work, even if the visitor lost the connection after the page loaded."
     ]},
@@ -67,8 +68,9 @@ ICA.addUnit({
       "A static site can’t **keep** what visitors do or send, by itself. A count of likes, messages from a contact form, accounts and logins, comments, orders: all of these need to be stored somewhere, so that the next visitor can see them too. A static host only sends files. It never changes them.",
       "Two small pages show you why.",
       {h:"Your turn 2"},
-      "In **Your first page**, delete your lines from Your turn 1 (keep the heading and paragraph). Type this counter instead:",
-      {code:'<p>Likes: <span id="likes">0</span></p>\n<button id="like-btn" type="button">+1</button>\n<script>\nlet likes = 0;\nconst out = document.querySelector("#likes");\ndocument.querySelector("#like-btn").addEventListener("click", () => {\n  likes = likes + 1;\n  out.textContent = likes;\n});\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "On the Blank page, delete your lines from Your turn 1 in both tabs (keep the heading and paragraph). Type this counter instead:",
+      {code:'<p>Likes: <span id="likes">0</span></p>\n<button id="like-btn" type="button">+1</button>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'let likes = 0;\nconst out = document.querySelector("#likes");\ndocument.querySelector("#like-btn").addEventListener("click", () => {\n  likes = likes + 1;\n  out.textContent = likes;\n});', lang:"js", label:"Type this in the JavaScript tab"},
       {ol:[
         "In the **Preview**, tap **+1** three times. It shows **Likes: 3**.",
         "Now type a space at the end of any line of your code. The Preview builds the page again, just as a browser does when you reload a page.",
@@ -76,8 +78,9 @@ ICA.addUnit({
       ]},
       "The number `3` was only in your browser’s memory, on your phone. It was never sent anywhere. A friend who opened the same page would see **Likes: 0** too.",
       {h:"Your turn 3"},
-      "Now try a guestbook. Replace the counter with these lines:",
-      {code:'<label for="guest">Your name</label>\n<input id="guest">\n<button id="sign" type="button">Sign</button>\n<p id="signed">Signed by:</p>\n<script>\nconst box = document.querySelector("#guest");\nconst signed = document.querySelector("#signed");\ndocument.querySelector("#sign").addEventListener("click", () => {\n  signed.textContent = `${signed.textContent} ${box.value}`;\n});\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "Now try a guestbook. Replace the counter’s lines in both tabs with these:",
+      {code:'<label for="guest">Your name</label>\n<input id="guest">\n<button id="sign" type="button">Sign</button>\n<p id="signed">Signed by:</p>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'const box = document.querySelector("#guest");\nconst signed = document.querySelector("#signed");\ndocument.querySelector("#sign").addEventListener("click", () => {\n  signed.textContent = `${signed.textContent} ${box.value}`;\n});', lang:"js", label:"Type this in the JavaScript tab"},
       {ol:[
         "In the Preview, type **Mei** in the box and tap **Sign**. Then type **Kenji** and tap **Sign** again. The last line says **Signed by: Mei Kenji**.",
         "Type a space at the end of any line of code, as before.",
@@ -201,26 +204,26 @@ ICA.addUnit({
       ]},
       {ex:"Rodrigo pays his own way while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Worked example", mono:true},
       {h:"Your turn 1"},
-      "In **Your first page**, delete your lines from Lesson 1, but keep the heading and paragraph. Under them, type a script that works out Rodrigo’s cost both ways:",
-      {code:'<script>\nconsole.log(3 + 16 + 16);\nconsole.log(3 * 3);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check** and scroll down to **Console output**. You should see `35`, then `9`. The first number is the real cost. The second is what you would expect if you only read the first-year price.",
+      "On the Blank page, delete your lines from Lesson 1 in the HTML tab, but keep the heading and paragraph. In the **JavaScript** tab, delete everything and type a script that works out Rodrigo’s cost both ways:",
+      {code:'console.log(3 + 16 + 16);\nconsole.log(3 * 3);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "Look at the **Console** under the Preview. You should see `35`, then `9`. The first number is the real cost. The second is what you would expect if you only read the first-year price.",
       {h:"Your turn 2"},
-      "Adding the years by hand gets slow. Write a function that does it. Replace the two `console.log` lines (keep `<script>` and `<\/script>`) with these lines:",
-      {code:'function totalCost(first, renewal, years) {\n  return first + renewal * (years - 1);\n}\nconsole.log(totalCost(3, 16, 3));\nconsole.log(totalCost(12, 12, 3));\nconsole.log(totalCost(5, 18, 5));', lang:"js", label:"Type this between the script tags", weblab:"wl-first-page"},
+      "Adding the years by hand gets slow. Write a function that does it. Replace the two `console.log` lines with these lines:",
+      {code:'function totalCost(first, renewal, years) {\n  return first + renewal * (years - 1);\n}\nconsole.log(totalCost(3, 16, 3));\nconsole.log(totalCost(12, 12, 3));\nconsole.log(totalCost(5, 18, 5));', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {list:[
         "`first` is the first-year price, `renewal` is the price of each later year, and `years` is how many years you keep the name.",
         "`years - 1` is the number of renewals: in three years you pay the first year once and renew twice.",
         "JavaScript does the multiplication before the addition, as in math. The parentheses `( )` make it subtract first."
       ]},
-      "Press **Check**. Expected **Console output**: `35`, `36` and `77`. So an offer of $12 every year costs only $1 more over three years than Rodrigo’s $3 offer. Over five years, a $5 offer that renews at $18 costs $77."
+      "Expected in the Console: `35`, `36` and `77`. So an offer of $12 every year costs only $1 more over three years than Rodrigo’s $3 offer. Over five years, a $5 offer that renews at $18 costs $77."
     ]},
     {h:"Comparing offers with a loop", body:[
       "When you compare sellers, you have a list of similar things, each with the same parts. Unit 4 kept lists like this as an array of objects, and walked through them with a `for...of` loop.",
       {h:"Your turn 3"},
       "Keep your function from Your turn 2, and delete only its three `console.log` lines. Under the function, type the offers and a loop:",
-      {code:'const offers = [\n  { seller: "Registrar A", first: 2, renewal: 18 },\n  { seller: "Registrar B", first: 10, renewal: 10 },\n  { seller: "Registrar C", first: 4, renewal: 14 }\n];\nfor (const offer of offers) {\n  const total = totalCost(offer.first, offer.renewal, 3);\n  console.log(`${offer.seller}: ${total} dollars for 3 years`);\n}', lang:"js", label:"Type this under the function", weblab:"wl-first-page"},
+      {code:'const offers = [\n  { seller: "Registrar A", first: 2, renewal: 18 },\n  { seller: "Registrar B", first: 10, renewal: 10 },\n  { seller: "Registrar C", first: 4, renewal: 14 }\n];\nfor (const offer of offers) {\n  const total = totalCost(offer.first, offer.renewal, 3);\n  console.log(`${offer.seller}: ${total} dollars for 3 years`);\n}', lang:"js", label:"Type this under the function", weblab:"wl-scratch"},
       {ex:"Registrar A: 38 dollars for 3 years\nRegistrar B: 30 dollars for 3 years\nRegistrar C: 32 dollars for 3 years", label:"Expected Console output", mono:true},
-      "Registrar A looks cheapest at first, with $2. Over three years it is the most expensive. Now change both `3`s in the loop to `1` (in `totalCost(…, 3)` and in the message) and press **Check** again. You should see 2, 10 and 4 dollars: the first-year prices, which make A look like the best deal.",
+      "Registrar A looks cheapest at first, with $2. Over three years it is the most expensive. Now change both `3`s in the loop to `1` (in `totalCost(…, 3)` and in the message). The Console should show 2, 10 and 4 dollars: the first-year prices, which make A look like the best deal.",
       {tip:"A **registrar** is a company that sells domain names. Lesson 6 explains registrars and renewals in detail."}
     ]},
     {h:"Choosing a host", body:[
@@ -325,9 +328,9 @@ ICA.addUnit({
     {h:"Write the page in the Lab first", body:[
       "Your first published page is the garden page you know, as a complete HTML file. Unit 2 showed the parts of a full page: the doctype, `<html lang=\"en\">`, a `<head>` with information about the page, and a `<body>` with the content.",
       {h:"Your turn 1"},
-      "Open **Your first page** and tap **Start again**. Under the note, type the whole page below. On a phone, the Lab’s keys give you `<`, `>`, `/`, `=` and `\"`. You don’t need spaces at the start of lines: HTML ignores them.",
-      {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Green Corner Garden</title>\n</head>\n<body>\n<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p>Join us on Saturdays at 9:00.</p>\n</body>\n</html>', lang:"html", label:"index.html: type this", weblab:"wl-first-page"},
-      "Press **Check**. You should see **✓ It works!**, and the Preview shows the heading and the two paragraphs.",
+      "Open the **Blank page**. In the **HTML** tab, delete everything and type the whole page below. On a phone, the Lab’s keys give you `<`, `>`, `/`, `=` and `\"`. You don’t need spaces at the start of lines: HTML ignores them.",
+      {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Green Corner Garden</title>\n</head>\n<body>\n<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p>Join us on Saturdays at 9:00.</p>\n</body>\n</html>', lang:"html", label:"index.html: type this", weblab:"wl-scratch"},
+      "The Preview shows the heading and the two paragraphs. Tap **Check my code**: it should say **✓ No problems found**. If it points to a line, compare that line with the page above.",
       {list:[
         "`<meta charset=\"utf-8\">` lets the page show every language’s letters correctly.",
         "`<meta name=\"viewport\" …>` makes the page fit a phone’s screen instead of showing a tiny desktop page.",
@@ -471,11 +474,11 @@ ICA.addUnit({
         "Keep images in a folder such as `images/`, and link to them with [[relative-path|relative paths]], which start from the folder of the current page (Unit 1)."
       ]},
       {ex:"garden-club/          ← the repository\n  README.md\n  index.html           ← home page, top level\n  about.html\n  style.css\n  images/\n    raised-beds.jpg", label:"The site you build in this lesson", mono:true},
-      "In the Web Lab, CSS often goes inside a `<style>` element in the same page. On a real site, you usually put it in its own file, `style.css`. Then every page can link the same file, and one change restyles the whole site."
+      "On the Web Lab’s Blank page, CSS has its own **CSS** tab. On a real site, CSS usually has its own file too, `style.css`. Then every page can link the same file, and one change restyles the whole site."
     ]},
     {h:"Add a stylesheet", body:[
       "A stylesheet file holds only CSS: no `<style>` tags. A page uses it through a `<link>` element in its `<head>`.",
-      {code:'body {\n  font-family: sans-serif;\n  max-width: 40rem;\n  margin: 0 auto;\n  padding: 1rem;\n  background: #f4f9f1;\n}', lang:"css", label:"style.css", weblab:"wl-first-page"},
+      {code:'body {\n  font-family: sans-serif;\n  max-width: 40rem;\n  margin: 0 auto;\n  padding: 1rem;\n  background: #f4f9f1;\n}', lang:"css", label:"style.css", weblab:"wl-scratch"},
       {list:[
         "`max-width: 40rem` keeps lines a comfortable length on a wide screen; `margin: 0 auto` puts the page in the middle (Unit 3).",
         "`background: #f4f9f1` is a very pale green."
@@ -484,7 +487,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {ol:[
         "In your `garden-club` repository, select **Add file → Create new file**. Name it `style.css`.",
-        "Type the seven lines of CSS above. (Try them in the Lab first if you like: put them between `<style>` and `</style>` in **Your first page**.)",
+        "Type the seven lines of CSS above. (Try them in the Lab first if you like: type them in the **CSS** tab of the **Blank page**, in place of what’s there.)",
         "Commit with the message `Add stylesheet`.",
         "Open `index.html`, select the pencil, and add the `<link>` line inside `<head>`, under the `<title>` line. Commit with the message `Link stylesheet`.",
         "When the run in **Actions** is green, open your site in a private tab. The background is pale green, and on a computer the text is in a column in the middle."
@@ -603,14 +606,14 @@ ICA.addUnit({
       "A [[404-page|404]] is the answer a server gives when it has no file at the address the browser asked for. Its full name is **404 Not Found**. So when an image, a stylesheet or a page is missing, the first job is to know exactly which address the browser asked for.",
       "JavaScript has a built-in tool for this: `new URL(path, pageAddress)`. You give it a path and the address of the page the path is written in. It works out the full address in the same way the browser does. Its `.href` is that address as text.",
       {h:"Your turn 1"},
-      "In **Your first page**, keep the heading and paragraph and delete everything under them. Type this script:",
-      {code:'<script>\nconst page = "https://your-username.github.io/garden-club/about.html";\nconsole.log(new URL("style.css", page).href);\nconsole.log(new URL("images/beds.jpg", page).href);\nconsole.log(new URL("/style.css", page).href);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "On the Blank page, in the **JavaScript** tab, delete everything and type this script:",
+      {code:'const page = "https://your-username.github.io/garden-club/about.html";\nconsole.log(new URL("style.css", page).href);\nconsole.log(new URL("images/beds.jpg", page).href);\nconsole.log(new URL("/style.css", page).href);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {ex:"https://your-username.github.io/garden-club/style.css\nhttps://your-username.github.io/garden-club/images/beds.jpg\nhttps://your-username.github.io/style.css", label:"Expected Console output", mono:true},
       {list:[
         "Lines 1 and 2 start from the page’s own folder, `/garden-club/`, as Lesson 4 said.",
         "Line 3 starts with a slash, so it goes to the top of the domain and leaves out `garden-club/`. On a project site, that file doesn’t exist: a 404."
       ]},
-      "Now add a fourth line of your own: `console.log(new URL(\"../index.html\", page).href);`. (`../` means one folder up from the page’s folder.) Press **Check**. Expected: `https://your-username.github.io/index.html`. One folder up from `/garden-club/` is the top of the domain, outside the project again."
+      "Now add a fourth line of your own: `console.log(new URL(\"../index.html\", page).href);`. (`../` means one folder up from the page’s folder.) Expected in the Console: `https://your-username.github.io/index.html`. One folder up from `/garden-club/` is the top of the domain, outside the project again."
     ]},
     {h:"The usual causes of a 404", body:[
       "GitHub’s own article “Troubleshooting 404 errors for GitHub Pages sites” lists the usual causes. Most of them are names and places. Work down this table:",
@@ -650,8 +653,8 @@ ICA.addUnit({
       "GitHub Pages shows a plain 404 page of its own when an address doesn’t exist. You can make a friendlier one: create a file named `404.html` at the top level of your publishing source. Visitors who follow an old link or mistype an address then see your page, with a way home.",
       "There is one catch. Your 404 page is shown **at the wrong address the visitor asked for**, such as `/garden-club/old/menu`. Relative paths are worked out from that wrong address.",
       {h:"Your turn 3"},
-      "First, in **Your first page**, replace your script from Your turn 1 with this one. It pretends a visitor asked for an old address that doesn’t exist:",
-      {code:'<script>\nconst wrong = "https://your-username.github.io/garden-club/old/menu";\nconsole.log(new URL("style.css", wrong).href);\nconsole.log(new URL("/garden-club/style.css", wrong).href);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "First, on the Blank page, replace your script from Your turn 1 in the **JavaScript** tab with this one. It pretends a visitor asked for an old address that doesn’t exist:",
+      {code:'const wrong = "https://your-username.github.io/garden-club/old/menu";\nconsole.log(new URL("style.css", wrong).href);\nconsole.log(new URL("/garden-club/style.css", wrong).href);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {ex:"https://your-username.github.io/garden-club/old/style.css\nhttps://your-username.github.io/garden-club/style.css", label:"Expected Console output", mono:true},
       "The relative path asks for a stylesheet in a folder called `old`, which doesn’t exist. The path that starts with `/garden-club/` finds the real file from any wrong address. So in `404.html`, and **only** there, start your own paths with `/` plus your repository’s name.",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>Page not found · Green Corner Garden</title>\n<link rel="stylesheet" href="/garden-club/style.css">\n</head>\n<body>\n<h1>Sorry, that page isn’t here</h1>\n<p>It may have moved. Try the <a href="/garden-club/">home page</a>.</p>\n</body>\n</html>', lang:"html", label:"404.html (project site called garden-club)"},
@@ -701,7 +704,7 @@ ICA.addUnit({
      {t:"A 404 page and a path check", how:[
        "If you haven’t yet, add `404.html` to your site, with paths that start with `/` and your repository’s name.",
        "Visit three made-up addresses on your site, one of them two folders deep (such as `…/a/b/c`). Your 404 page should appear with its styles each time.",
-       "In the Web Lab, use `new URL` to check one path from each of your pages: the stylesheet link and one image or link.",
+       "On the Web Lab’s Blank page, use `new URL` to check one path from each of your pages: the stylesheet link and one image or link.",
        "Open each page of your live site in a private tab and check every link and image."
      ], write:"The made-up addresses you tried, and anything you fixed."}
    ], proof:"A custom 404 page that keeps its styles at any wrong address, and a site where every link and image loads."},
@@ -753,9 +756,9 @@ ICA.addUnit({
       "Every record also has a [[ttl|TTL]], short for “time to live”: how many seconds other computers may keep a copy of the answer before they ask again. That is why a change can take a while to reach everyone.",
       {fig:'<svg viewBox="0 0 340 432"><defs><marker id="u25a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="40" y="8" width="260" height="66" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Registrar</text><text class="s" x="170" y="50" text-anchor="middle">you register example.com</text><text class="s" x="170" y="66" text-anchor="middle">for 1–10 years, then renew</text><path class="d-ink" d="M170 76L170 104" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="94">uses a DNS provider</text><rect class="d-panel" x="8" y="108" width="324" height="132" rx="8" stroke-width="1.5"/><text x="170" y="130" text-anchor="middle">DNS records for example.com</text><text class="s" x="20" y="156">@</text><text class="s" x="76" y="156">A</text><text class="s" x="136" y="156">185.199.108.153 (+3)</text><text class="s" x="20" y="178">www</text><text class="s" x="76" y="178">CNAME</text><text class="s" x="136" y="178">your-username.github.io</text><text class="s" x="20" y="200">_github…</text><text class="s" x="76" y="200">TXT</text><text class="s" x="136" y="200">a code from GitHub</text><text class="s" x="20" y="226">The TXT record proves the name is yours.</text><path class="d-ink" d="M170 242L170 280" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="265">browsers look it up</text><rect class="d-sage" x="40" y="284" width="260" height="62" rx="8" stroke-width="2"/><text x="170" y="308" text-anchor="middle">GitHub Pages servers</text><text class="s" x="170" y="328" text-anchor="middle">find your site by its domain</text><path class="d-ink" d="M170 348L170 378" stroke-width="2" marker-end="url(#u25a3)"/><text class="s" x="180" y="367">certificate: HTTPS</text><rect class="d-rose" x="40" y="382" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="409" text-anchor="middle">https://www.example.com</text></svg>', alt:"A top-to-bottom flow. A registrar, where you register example.com for one to ten years and renew, uses a DNS provider. The DNS records for example.com are: at @, A records to 185.199.108.153 and three more; at www, a CNAME to your-username.github.io; and a TXT record with a code from GitHub, which proves the name is yours. Browsers look the name up and reach GitHub Pages servers, which find your site by its domain. With a certificate, the site is served at https://www.example.com.", cap:"The registrar holds the name, DNS records point it at the host, and the host serves your site over HTTPS."},
       {h:"Your turn 1"},
-      "TTLs are written in seconds. In **Your first page**, keep the heading and paragraph, delete the rest, and turn three common TTLs into hours or minutes:",
-      {code:'<script>\nconsole.log(3600 / 60 / 60);\nconsole.log(86400 / 60 / 60);\nconsole.log(300 / 60);\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check**. Expected: `1`, `24` and `5`. So a TTL of 3600 means an old answer may be reused for up to 1 hour, 86400 for up to 24 hours, and 300 for up to 5 minutes. Dividing by 60 twice turns seconds into minutes, then minutes into hours."
+      "TTLs are written in seconds. On the Blank page, in the **JavaScript** tab, delete everything and turn three common TTLs into hours or minutes:",
+      {code:'console.log(3600 / 60 / 60);\nconsole.log(86400 / 60 / 60);\nconsole.log(300 / 60);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "Look at the Console. Expected: `1`, `24` and `5`. So a TTL of 3600 means an old answer may be reused for up to 1 hour, 86400 for up to 24 hours, and 300 for up to 5 minutes. Dividing by 60 twice turns seconds into minutes, then minutes into hours."
     ]},
     {h:"Connecting a domain to GitHub Pages, safely", body:[
       "GitHub’s documentation gives an order that keeps your domain safe at every step. Do the steps in this order:",
@@ -779,12 +782,12 @@ ICA.addUnit({
       ]},
       {tip:"These addresses are copied from GitHub’s article “Managing a custom domain for your GitHub Pages site”, checked in December 2026. Copy them from that article when you do this for real, in case they ever change."},
       {h:"Your turn 2"},
-      "Lesson 10 asks you to keep a private note of your DNS records. Here you write one as JavaScript, then add a check that catches a common mistake. In **Your first page**, replace your script with this one:",
-      {code:'<script>\nconst records = [\n  { name: "@", type: "A", value: "185.199.108.153" },\n  { name: "@", type: "A", value: "185.199.109.153" },\n  { name: "@", type: "A", value: "185.199.110.153" },\n  { name: "@", type: "A", value: "185.199.111.153" },\n  { name: "www", type: "CNAME", value: "your-username.github.io" }\n];\nfor (const r of records) {\n  console.log(`${r.name}  ${r.type}  ${r.value}`);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check**. You should see five lines, one per record, such as `@  A  185.199.108.153` and `www  CNAME  your-username.github.io`.",
+      "Lesson 10 asks you to keep a private note of your DNS records. Here you write one as JavaScript, then add a check that catches a common mistake. On the Blank page, replace your script in the **JavaScript** tab with this one:",
+      {code:'const records = [\n  { name: "@", type: "A", value: "185.199.108.153" },\n  { name: "@", type: "A", value: "185.199.109.153" },\n  { name: "@", type: "A", value: "185.199.110.153" },\n  { name: "@", type: "A", value: "185.199.111.153" },\n  { name: "www", type: "CNAME", value: "your-username.github.io" }\n];\nfor (const r of records) {\n  console.log(`${r.name}  ${r.type}  ${r.value}`);\n}', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "Look at the Console. You should see five lines, one per record, such as `@  A  185.199.108.153` and `www  CNAME  your-username.github.io`.",
       "Now make the mistake on purpose. Change the CNAME’s value to `your-username.github.io/garden-club`. Then, inside the loop, under the `console.log` line, add a check:",
-      {code:'  if (r.value.includes("/")) {\n    console.log("Problem: a DNS value never has a /");\n  }', lang:"js", label:"Add inside the loop", weblab:"wl-first-page"},
-      "Press **Check**. The sixth line says `Problem: a DNS value never has a /`. Change the value back, and the warning disappears."
+      {code:'  if (r.value.includes("/")) {\n    console.log("Problem: a DNS value never has a /");\n  }', lang:"js", label:"Add inside the loop", weblab:"wl-scratch"},
+      "Look at the Console again. The sixth line says `Problem: a DNS value never has a /`. Change the value back, and the warning disappears."
     ]},
     {h:"Takeovers, and why you verify first", body:[
       "Picture this. Sione points `www.example.com` at GitHub Pages. Later he deletes the repository but forgets the DNS record. The record still sends visitors to GitHub, where no site claims the name. Another GitHub user could add `www.example.com` to **their** repository and publish anything at Sione’s address. That is a [[domain-takeover|domain takeover]].",
@@ -796,9 +799,10 @@ ICA.addUnit({
       "Sites at `github.io` addresses use HTTPS already. For a domain of your own, GitHub does the work: once its DNS check passes, it gets a free certificate from **Let’s Encrypt** and renews it for you. Then you select **Enforce HTTPS** in **Settings → Pages**, which sends every `http://` visit to `https://`. GitHub says the option can take up to 24 hours to appear. If the certificate still hasn’t appeared some minutes after you saved the domain, select **Remove** next to the domain, type it again and select **Save**.",
       "**[[mixed-content|Mixed content]]** is an HTTPS page that loads an image, a stylesheet or a script from an `http://` address. Browsers block insecure scripts and stylesheets, and may block images or show a warning. The fix is to use `https://` addresses, or relative paths for your own files.",
       {h:"Your turn 3"},
-      "In **Your first page**, replace your script with an image from an insecure address and a script that checks it:",
-      {code:'<img src="http://example.com/band.jpg" alt="The band on stage">\n<script>\nconst photo = document.querySelector("img");\nconsole.log(photo.src);\nconsole.log(photo.src.includes("http://"));\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check**. You should see `http://example.com/band.jpg` and `true`: this image would be mixed content on an HTTPS page. (There is no real photo, so the Preview shows the alt text.) Now add an `s` to make the address start with `https://` and press **Check** again. Expected: `https://example.com/band.jpg` and `false`.",
+      "On the Blank page, add an image from an insecure address under the paragraph in the **HTML** tab. Then replace your script in the **JavaScript** tab with one that checks it:",
+      {code:'<img src="http://example.com/band.jpg" alt="The band on stage">', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'const photo = document.querySelector("img");\nconsole.log(photo.src);\nconsole.log(photo.src.includes("http://"));', lang:"js", label:"Type this in the JavaScript tab"},
+      "Look at the Console. You should see `http://example.com/band.jpg` and `true`: this image would be mixed content on an HTTPS page. (There is no real photo, so the Preview shows the alt text.) Now add an `s` to make the address start with `https://`. Expected: `https://example.com/band.jpg` and `false`.",
       {key:"Verify the domain, add it in Settings → Pages, create the DNS records, wait for the check, then enforce HTTPS."}
     ]},
     {h:"Waiting for DNS, and checking it", body:[
@@ -914,9 +918,9 @@ ICA.addUnit({
       "An image has two sizes. Its **dimensions** are its width and height in pixels. Its **file size** is how many bytes must be downloaded. A camera photo can be thousands of pixels wide and several megabytes (MB). A web page rarely shows a photo wider than about 1,000 to 1,600 pixels.",
       {fig:'<svg viewBox="0 0 340 310"><text x="170" y="20" text-anchor="middle">From the camera: 4000 × 3000</text><rect class="d-soft" x="20" y="30" width="300" height="225" stroke-width="2"/><path class="d-soft" d="M80 30L80 255M140 30L140 255M200 30L200 255M260 30L260 255M20 75L320 75M20 120L320 120M20 165L320 165M20 210L320 210" stroke-width="1"/><rect class="d-rose" x="20" y="30" width="60" height="45" stroke-width="3"/><rect class="d-panel" x="84" y="44" width="116" height="20" stroke-width="0"/><text class="s" x="88" y="58">shown: 800 × 600</text><rect class="d-panel" x="132" y="134" width="136" height="24" stroke-width="0"/><text x="200" y="151" text-anchor="middle">12 million pixels</text><text x="20" y="280">On screen it fills 1 of these 25 boxes:</text><text x="20" y="300">0.48 million pixels, 4% of the photo.</text></svg>', alt:"A large rectangle representing a 4000 by 3000 pixel camera photo, 12 million pixels, divided into a 5 by 5 grid. One small box in the top-left corner, outlined in rose, is labeled shown: 800 by 600. Text below: on screen it fills 1 of these 25 boxes, 0.48 million pixels, 4% of the photo.", cap:"A fifth of the width times a fifth of the height is a twenty-fifth of the pixels."},
       {h:"Your turn 1"},
-      "Check the hook’s answer with JavaScript. In **Your first page**, keep the heading and paragraph, delete the rest, and type:",
-      {code:'<script>\nconsole.log(4000 * 3000);\nconsole.log(800 * 600);\nconsole.log((800 * 600) / (4000 * 3000));\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check**. Expected: `12000000` (the photo’s pixels), `480000` (the pixels shown) and `0.04`, which is 4 in every 100. Now change `800 * 600` to `1600 * 1200` in the last line: a photo saved at twice the shown size. Expected: `0.16`. Even at twice the size, most of the original photo isn’t needed."
+      "Check the hook’s answer with JavaScript. On the Blank page, in the **JavaScript** tab, delete everything and type:",
+      {code:'console.log(4000 * 3000);\nconsole.log(800 * 600);\nconsole.log((800 * 600) / (4000 * 3000));', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "Look at the Console. Expected: `12000000` (the photo’s pixels), `480000` (the pixels shown) and `0.04`, which is 4 in every 100. Now change `800 * 600` to `1600 * 1200` in the last line: a photo saved at twice the shown size. Expected: `0.16`. Even at twice the size, most of the original photo isn’t needed."
     ]},
     {h:"Resize, compress, choose a format", body:[
       {ol:[
@@ -954,9 +958,9 @@ ICA.addUnit({
       {code:'<picture>\n<source srcset="market.avif" type="image/avif">\n<img src="market.jpg" alt="Fruit stalls at the Saturday market" width="800" height="533">\n</picture>', lang:"html", label:"AVIF with a JPEG fallback"},
       "The browser goes down the list and takes the first format it can show. A browser that can’t show AVIF skips the `<source>` and uses `market.jpg`.",
       {h:"Your turn 3"},
-      "In **Your first page**, replace your script from Your turn 1 with the `<picture>` above. Under it, add a script that logs which file the browser chose. `currentSrc` is the full address of the file an image is using. The browser chooses the file a moment after it reads the tag, so the script waits for the page’s `\"load\"` event, which happens when everything on the page has loaded (or failed to load):",
-      {code:'<script>\nwindow.addEventListener("load", () => {\n  console.log(document.querySelector("img").currentSrc);\n});\n<\/script>', lang:"html", label:"Add this under the picture", weblab:"wl-first-page"},
-      "Press **Check**. In a current browser, the Console output is a full address that ends in `market.avif`. (Neither file exists here, so the Preview shows the alt text.) Now change `image/avif` to `image/xyz`, a format no browser knows, and press **Check** again. The address now ends in `market.jpg`: the fallback.",
+      "On the Blank page, in the **HTML** tab, keep the heading and paragraph, delete the rest, and type the `<picture>` above under them. In the **JavaScript** tab, replace your script from Your turn 1 with a script that logs which file the browser chose. `currentSrc` is the full address of the file an image is using. The browser chooses the file a moment after it reads the tag, so the script waits for the page’s `\"load\"` event, which happens when everything on the page has loaded (or failed to load):",
+      {code:'window.addEventListener("load", () => {\n  console.log(document.querySelector("img").currentSrc);\n});', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "In a current browser, the Console shows a full address that ends in `market.avif`. (Neither file exists here, so the Preview shows the alt text.) Now change `image/avif` to `image/xyz`, a format no browser knows. The address now ends in `market.jpg`: the fallback.",
       {key:"Measure, fix the biggest problem (usually images), then measure again."}
     ]}
    ],
@@ -1034,16 +1038,16 @@ ICA.addUnit({
       {code:'<title>Opening times · Green Corner Garden</title>\n<meta name="description" content="A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.">', lang:"html", label:"In the head"},
       "A `<meta>` tag has no closing tag. Its `name` says what kind of information it holds, and its `content` holds the information.",
       {h:"Your turn 1"},
-      "In **Your first page**, keep the heading and paragraph and delete the rest. Type the two lines above under them, then a script that reads the title back:",
-      {code:'<script>\nconsole.log(document.title);\n<\/script>', lang:"html", label:"Then type this", weblab:"wl-first-page"},
-      "Press **Check**. Expected Console output: `Opening times · Green Corner Garden`. (The `·` is a middle dot. If your keyboard doesn’t have it, use a hyphen `-` instead.) `document.title` is the page’s title as the browser read it. In the Lab, your lines go into the body, but the browser still finds the `<title>`. In a real file, keep these tags inside `<head>`."
+      "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type the two lines above under them. Then, in the **JavaScript** tab, delete everything and type a script that reads the title back:",
+      {code:'console.log(document.title);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "Look at the Console. Expected: `Opening times · Green Corner Garden`. (The `·` is a middle dot. If your keyboard doesn’t have it, use a hyphen `-` instead.) `document.title` is the page’s title as the browser read it. In the Lab, the HTML tab’s lines go into the body, but the browser still finds the `<title>`. In a real file, keep these tags inside `<head>`."
     ]},
     {h:"Descriptions and search", body:[
       "To read the description back, JavaScript has to find the right `<meta>` tag, because a page usually has several. The square brackets in a selector pick an element by one of its attributes: `meta[name=\"description\"]` means “the `<meta>` tag whose `name` is `description`”. The quotes inside the selector differ from the quotes around it, so the code uses single quotes `'` outside and double quotes `\"` inside.",
       {h:"Your turn 2"},
-      "Under `console.log(document.title);` in your script, add two lines:",
-      {code:'const desc = document.querySelector(\'meta[name="description"]\');\nconsole.log(desc.content);', lang:"js", label:"Add these lines", weblab:"wl-first-page"},
-      "Press **Check**. The second line of Console output is your description: `A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.` Now change the description to one of your own and check again.",
+      "Under `console.log(document.title);` in the JavaScript tab, add two lines:",
+      {code:'const desc = document.querySelector(\'meta[name="description"]\');\nconsole.log(desc.content);', lang:"js", label:"Add these lines", weblab:"wl-scratch"},
+      "The second line in the Console is your description: `A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.` Now change the description to one of your own and look again.",
       "Some facts about search, from Google’s own guides:",
       {list:[
         "Google Search doesn’t use the old `<meta name=\"keywords\">` tag. Skip it.",
@@ -1060,9 +1064,9 @@ ICA.addUnit({
         "Apps keep copies of previews. If you change the tags, an old card may keep appearing for a while where the link was shared before."
       ]},
       {h:"Your turn 3"},
-      "In **Your first page**, under your description line, type the four Open Graph tags above, with your own username. Then add two lines at the end of your script:",
-      {code:'const image = document.querySelector(\'meta[property="og:image"]\');\nconsole.log(image.content);', lang:"js", label:"Add these lines to the script", weblab:"wl-first-page"},
-      "Press **Check**. The third line of Console output is the full image address. Now change the image’s `content` to just `images/card.jpg` and check again: that is what a preview builder would get, and it can’t use it. Change it back to the full address."
+      "In the **HTML** tab, under your description line, type the four Open Graph tags above, with your own username. Then add two lines at the end of the **JavaScript** tab:",
+      {code:'const image = document.querySelector(\'meta[property="og:image"]\');\nconsole.log(image.content);', lang:"js", label:"Add these lines to the script", weblab:"wl-scratch"},
+      "The third line in the Console is the full image address. Now change the image’s `content` to just `images/card.jpg` and look again: that is what a preview builder would get, and it can’t use it. Change it back to the full address."
     ]},
     {h:"A favicon", body:[
       "A [[favicon]] is the small icon in the browser tab and in bookmarks. Make a small square picture (PNG works well), upload it as `favicon.png` next to `index.html`, and link it in the `<head>`:",
@@ -1137,10 +1141,11 @@ ICA.addUnit({
       ]},
       "Don’t leave `alt` out completely, and don’t write the file name or “image of…”: screen readers already say it is an image.",
       {h:"Your turn 1"},
-      "In **Your first page**, keep the heading and paragraph and delete the rest. Type three images and a loop that lists their alt texts:",
-      {code:'<a href="index.html"><img src="logo.png" alt="Green Corner Garden home"></a>\n<img src="leaf-line.png" alt="">\n<img src="beds.jpg" alt="Six raised beds of young lettuce">\n<script>\nfor (const img of document.querySelectorAll("img")) {\n  console.log(`alt: "${img.alt}"`);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type three images under them. In the **JavaScript** tab, replace your script with a loop that lists their alt texts:",
+      {code:'<a href="index.html"><img src="logo.png" alt="Green Corner Garden home"></a>\n<img src="leaf-line.png" alt="">\n<img src="beds.jpg" alt="Six raised beds of young lettuce">', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'for (const img of document.querySelectorAll("img")) {\n  console.log(`alt: "${img.alt}"`);\n}', lang:"js", label:"Type this in the JavaScript tab"},
       {ex:"alt: \"Green Corner Garden home\"\nalt: \"\"\nalt: \"Six raised beds of young lettuce\"", label:"Expected Console output", mono:true},
-      "This is what a screen reader has to work with. Now delete ` alt=\"\"` from the second image and check again. Its line becomes `alt: \"\"` too: JavaScript gives an empty string for a missing alt. A screen reader can’t treat a missing alt like an empty one, though: it may read out the file name. So write `alt=\"\"` on purpose, and put it back."
+      "This is what a screen reader has to work with. Now delete ` alt=\"\"` from the second image and look at the Console again. Its line becomes `alt: \"\"` too: JavaScript gives an empty string for a missing alt. A screen reader can’t treat a missing alt like an empty one, though: it may read out the file name. So write `alt=\"\"` on purpose, and put it back."
     ]},
     {h:"Headings, language and link text", body:[
       {list:[
@@ -1152,9 +1157,10 @@ ICA.addUnit({
       "Open the Web Lab challenge **Heading levels** (the Practice link below). A recipe page uses bold text instead of headings. Make **Banana Bread** the `<h1>`, and **Ingredients** and **Method** `<h2>` headings. Press **Check**: you should see a ✓.",
       {lab:"wl-headings", t:"Challenge: Heading levels"},
       {h:"Your turn 3"},
-      "In **Your first page**, replace your images and script with this paragraph and a script that lists every link’s text:",
-      {code:'<p>To see what we grow, <a href="crops.html">click here</a>.</p>\n<script>\nfor (const link of document.querySelectorAll("a")) {\n  console.log(link.textContent);\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
-      "Press **Check**. The list says only `click here`: no idea where it goes. Rewrite the paragraph as `<p>See <a href=\"crops.html\">what we grow this year</a>.</p>` and check again. Expected: `what we grow this year`."
+      "On the Blank page, in the **HTML** tab, replace your three images with this paragraph. In the **JavaScript** tab, replace your loop with one that lists every link’s text:",
+      {code:'<p>To see what we grow, <a href="crops.html">click here</a>.</p>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'for (const link of document.querySelectorAll("a")) {\n  console.log(link.textContent);\n}', lang:"js", label:"Type this in the JavaScript tab"},
+      "The Console says only `click here`: no idea where it goes. Rewrite the paragraph as `<p>See <a href=\"crops.html\">what we grow this year</a>.</p>` and look again. Expected: `what we grow this year`."
     ]},
     {h:"Contrast", body:[
       "[[contrast|Contrast]] is the difference between the text color and the background color. Pale gray text on white is hard for many people to read, and for everyone in sunlight. The web’s accessibility standard asks for a contrast of at least **4.5 to 1** for normal text. You don’t need to calculate it: the tools in the next section measure it for you."
@@ -1402,23 +1408,24 @@ ICA.addUnit({
       "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, not as part of the address.",
       "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “tick the box”) and limits on how often one sender can submit. Turn them on.",
       {h:"Your turn 1"},
-      "In **Your first page**, keep the heading and paragraph and delete the rest. Type this form. The `action` address is an invented example: a real form service gives you your own.",
-      {code:'<form action="https://forms.example.com/f/garden" method="post">\n<label for="email">Your email</label>\n<input id="email" name="email" type="email" required>\n<label for="msg">Message</label>\n<textarea id="msg" name="message" required></textarea>\n<input class="hp" name="website" tabindex="-1" autocomplete="off">\n<button type="submit">Send</button>\n</form>\n<style>\n.hp { display: none; }\n</style>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type this form under them. The `action` address is an invented example: a real form service gives you your own. In the **CSS** tab, delete everything and type the rule that hides the honeypot. In the **JavaScript** tab, delete everything.",
+      {code:'<form action="https://forms.example.com/f/garden" method="post">\n<label for="email">Your email</label>\n<input id="email" name="email" type="email" required>\n<label for="msg">Message</label>\n<textarea id="msg" name="message" required></textarea>\n<input class="hp" name="website" tabindex="-1" autocomplete="off">\n<button type="submit">Send</button>\n</form>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
+      {code:'.hp { display: none; }', lang:"css", label:"Type this in the CSS tab"},
       {list:[
         "The Preview shows two labeled boxes and a **Send** button. The third `<input>`, the honeypot, doesn’t show: the CSS rule `display: none` hides it from people.",
         "`tabindex=\"-1\"` means keyboard users never land on it, and `autocomplete=\"off\"` stops the browser from filling it in.",
         "`required` makes the browser ask for an email and a message before it sends anything (Unit 2).",
         "In the Lab, **Send** does nothing: the Lab doesn’t let forms leave the page. On a real site, the message would go to the form service."
       ]},
-      "Press **Check** (the ticks are still about the heading and paragraph). Each form service tells you the exact name to give its honeypot field, so use the one in its instructions."
+      "Tap **Check my code**: it should say **✓ No problems found**. Each form service tells you the exact name to give its honeypot field, so use the one in its instructions."
     ]},
     {h:"Saying what you collect", body:[
       "A short [[privacy-policy|privacy notice]] in plain words is enough for a small site. Say who runs the site and how to contact them, what is collected, which outside services receive data (the host, the form service, any statistics), how long you keep messages, and how people can ask for their data to be deleted.",
       "Visitors’ names, email addresses and messages are [[personal-data|personal data]]. Never put your home address or private phone number on a public site unless you need to.",
       {h:"Your turn 2"},
-      "In **Your first page**, replace the form with a privacy notice for the garden site. Use headings in order (Lesson 9):",
-      {code:'<h2>Privacy</h2>\n<p>This site is run by the Green Corner Garden group.</p>\n<h3>What we collect</h3>\n<ul>\n<li>Our host, GitHub, logs visitors’ IP addresses for security.</li>\n<li>Our contact form sends your email and message to our form service.</li>\n</ul>\n<h3>Your messages</h3>\n<p>We delete messages after one year. Ask us any time to delete yours sooner.</p>', lang:"html", label:"Type this, then change it", weblab:"wl-first-page"},
-      "Press **Check** and look at the Preview: a heading, two smaller headings, a list and two paragraphs. Now change the notice so it is true for **your** site: remove the form line if you have no form, and add any service your pages load from."
+      "On the Blank page, in the **HTML** tab, replace the form with a privacy notice for the garden site. Use headings in order (Lesson 9):",
+      {code:'<h2>Privacy</h2>\n<p>This site is run by the Green Corner Garden group.</p>\n<h3>What we collect</h3>\n<ul>\n<li>Our host, GitHub, logs visitors’ IP addresses for security.</li>\n<li>Our contact form sends your email and message to our form service.</li>\n</ul>\n<h3>Your messages</h3>\n<p>We delete messages after one year. Ask us any time to delete yours sooner.</p>', lang:"html", label:"Type this, then change it", weblab:"wl-scratch"},
+      "Look at the Preview: a heading, two smaller headings, a list and two paragraphs. Now change the notice so it is true for **your** site: remove the form line if you have no form, and add any service your pages load from."
     ]},
     {h:"Secrets and accounts", body:[
       {list:[
@@ -1429,10 +1436,10 @@ ICA.addUnit({
         "**Be choosy about outside scripts.** A script you load from another site can do anything your own JavaScript can do on your page. Add only code you understand, from sources you trust."
       ]},
       {h:"Your turn 3"},
-      "Before you upload a batch of files, it helps to look at their names. Write a small checker. In **Your first page**, replace the notice with this script:",
-      {code:'<script>\nconst files = ["index.html", "style.css", "volunteers.csv", "api-keys.txt", "images/beds.jpg", "draft-private.html"];\nfor (const f of files) {\n  if (f.includes(".csv") || f.includes("key") || f.includes("private")) {\n    console.log(`Check before uploading: ${f}`);\n  }\n}\n<\/script>', lang:"html", label:"Type this", weblab:"wl-first-page"},
+      "Before you upload a batch of files, it helps to look at their names. Write a small checker. On the Blank page, type this script in the **JavaScript** tab:",
+      {code:'const files = ["index.html", "style.css", "volunteers.csv", "api-keys.txt", "images/beds.jpg", "draft-private.html"];\nfor (const f of files) {\n  if (f.includes(".csv") || f.includes("key") || f.includes("private")) {\n    console.log(`Check before uploading: ${f}`);\n  }\n}', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {ex:"Check before uploading: volunteers.csv\nCheck before uploading: api-keys.txt\nCheck before uploading: draft-private.html", label:"Expected Console output", mono:true},
-      "`||` means “or”: one match is enough (Unit 4). Now add `\"passwords.txt\"` to the list and a fourth test, `|| f.includes(\"password\")`, and check again: four lines. A name check is only a first filter: a file called `notes.txt` could still hold a password. Open and read anything you are unsure about.",
+      "`||` means “or”: one match is enough (Unit 4). Now add `\"passwords.txt\"` to the list and a fourth test, `|| f.includes(\"password\")`, and look at the Console again: four lines. A name check is only a first filter: a file called `notes.txt` could still hold a password. Open and read anything you are unsure about.",
       {key:"Collect only what you need, say what you collect, send forms to a service with spam protection, and keep secrets and personal data out of the repository."}
     ]}
    ],

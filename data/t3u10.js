@@ -434,7 +434,8 @@ ICA.addUnit({
       ]},
       {ex:"Invented yearly rate, %:  2018 5.1  2019 5.3  2020 5.2\n                         2021 6.4  2022 6.5\nNote: new survey method from 2021.\n\n2020 → 2021: +1.2 points, but this crosses the break.\n2021 → 2022: +0.1 points, same method: a fair comparison.", label:"Worked example: a jump that isn’t real", mono:true},
       "Don’t draw one trend line straight across a break, and don’t report the jump as a real change. Compare only years measured the same way, or use a series the producer has recalculated with the new method for every year.",
-      {tip:"Write the version or download date next to every number you save, for example “downloaded 2026-03-03”. Lesson 6 puts it into your citation."}
+      {tip:"Write the version or download date next to every number you save, for example “downloaded 2026-03-03”. Lesson 6 puts it into your citation."},
+      {lab:"dl-r-missing", t:"Challenge: A missing code and a break in a series. Turn −99 into NA, find where the method changed, and take a fair mean"}
     ]},
     {h:"Nominal or real money", body:[
       "Unit 1 showed that money changes value. A **nominal** amount is money as it was at the time. A **real** amount is adjusted for inflation, so different years can be compared. A dataset must say which one it uses.",
@@ -670,7 +671,8 @@ ICA.addUnit({
         ["“I analyzed exactly these files”","The version DOI of the version you used"],
         ["“This dataset in general exists”","The concept DOI"]
       ]},
-      "For an analysis, cite the version DOI. That is what Priya should have done in the hook."
+      "For an analysis, cite the version DOI. That is what Priya should have done in the hook.",
+      {lab:"cl-data", t:"Citation Lab challenge: cite a dataset in DataCite’s format and in APA style, with the right version and DOI"}
     ]},
     {h:"Data that change without versions", body:[
       "Many statistics portals update their tables without version numbers. For these, give the exact table or indicator, with its name and code if it has one. Add the **date you retrieved** (downloaded) the data. APA style has two simple rules here. (1) Add a retrieval date only when the data keep changing and old states aren’t saved anywhere. (2) If there is no publication date, write “n.d.”, which means no date.",

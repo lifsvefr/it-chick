@@ -49,20 +49,21 @@ ICA.addUnit({
         "The semicolon `;` ends the instruction, like a period ends a sentence."
       ]},
       {h:"Where you’ll see the Console on a phone"},
-      "On a computer, the Console is part of the browser’s [[devtools|developer tools]] (Lesson 2 shows how to open it). Phone browsers have no Console, so this unit uses the **Web Lab** in this app. In the Lab, you write a page with a `<script>` element, press **Check**, and the Lab shows what the script wrote under **Console output**.",
-      "Your scratch page for the whole unit is the Web Lab challenge **Your first page**. Its task is a page for a community garden: a heading that says **Green Corner Garden** and a paragraph under it. If you keep those two lines at the top, **Check** always shows a ✓, and you can ignore the ticks. The part you want is **Console output**, under the ticks.",
+      "On a computer, the Console is part of the browser’s [[devtools|developer tools]] (Lesson 2 shows how to open it). Phone browsers have no Console, so this unit uses the **Web Lab** in this app.",
+      "Your scratch page for the whole unit is the Web Lab’s **Blank page**. It has three tabs, **HTML**, **CSS** and **JavaScript**, and each tab is a separate editor. Under them, the **Preview** shows your page, and under the Preview, the **Console** shows what your JavaScript writes. Both change as you type. Nothing on the Blank page is graded, and it keeps your code on your device.",
       {h:"Your turn 1"},
-      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Step 2: copy these two lines", weblab:"wl-first-page"},
-      {code:'<script>\nconsole.log("Hello from JavaScript");\n<\/script>', lang:"html", label:"Step 3: type these three lines"},
+      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Step 2: copy these two lines", weblab:"wl-scratch"},
+      {code:'<script>\nconsole.log("Hello from my script");\n<\/script>', lang:"html", label:"Step 3: type these three lines"},
       {ol:[
-        "Open **Your first page** (the **Try in Web Lab** link above). Tap **Start again**. Now only the first line is left: a note that starts with `<!--`.",
-        "Tap at the end of that line and start a new line. Paste the heading and the paragraph (the **Copy** button on Step 2), or type them.",
+        "Open the **Blank page** (the **Try in Web Lab** link above). Tap **Start again**, so you start from the same page as this lesson. The **HTML** tab is open.",
+        "In the HTML tab, delete everything. Paste the heading and the paragraph (the **Copy** button on Step 2), or type them.",
         "Under them, **type** the three lines of Step 3 yourself. Use the Lab’s keys for `<`, `/`, `\"`, `(`, `)` and `;`.",
-        "Press **Check**. You should see **✓ It works!** and four green ticks.",
-        "Scroll down past the ticks. Under **Console output** you should see one line: `Hello from JavaScript`."
+        "Look at the **Preview**: it shows the heading and the paragraph. The `<script>` element shows nothing there.",
+        "Look at the **Console** under the Preview. You should see two lines: `Hello from my script`, then `Hello from JavaScript`."
       ]},
-      "Now change the words between the quotes to a message of your own, for example `Hi, I’m learning JavaScript`. Press **Check** again. Your new message should appear under **Console output**.",
-      {tip:"**How the Lab shows Console output.** It appears only after you press **Check**, and it shows only the **last six lines**. So in each Your turn, log six lines or fewer."},
+      "The first line comes from your script. The second comes from the **JavaScript** tab: tap it, and you see that it already has one `console.log` line. The JavaScript tab holds JavaScript only, so it needs no `<script>` tags. The Lab puts its code into a `<script>` element at the end of your page for you. From Your turn 2 on, you type your JavaScript in that tab.",
+      "In the JavaScript tab, change the words between the quotes to a message of your own, for example `Hi, I’m learning JavaScript`. Your new message appears in the Console as you type.",
+      {tip:"**While you type**, the Console may show a ⚠ error message for a moment. A half-typed line isn’t finished JavaScript yet. The message goes away when the line is complete."},
       {fig:'<svg viewBox="0 0 340 344"><defs><marker id="t2u4a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">1. The page you write</text><rect class="d-panel" x="10" y="28" width="320" height="122" rx="6" stroke-width="1.5"/><text class="s mono" x="22" y="50">&lt;h1&gt;Green Corner Garden&lt;/h1&gt;</text><text class="s mono" x="22" y="70">&lt;p&gt;We grow vegetables…&lt;/p&gt;</text><rect class="d-gold" x="18" y="80" width="304" height="62" rx="4" stroke-width="1.5"/><text class="s mono" x="28" y="99">&lt;script&gt;</text><text class="s mono" x="28" y="116">console.log("Hello");</text><text class="s mono" x="28" y="133">&lt;/script&gt;</text><path class="d-ink" d="M170,150 L170,182" stroke-width="2" marker-end="url(#t2u4a7)"/><text x="10" y="204">2. The browser’s JavaScript engine</text><rect class="d-lup" x="10" y="214" width="320" height="46" rx="6" stroke-width="2"/><text x="170" y="234" text-anchor="middle">runs each line, top to bottom,</text><text x="170" y="252" text-anchor="middle">on your own phone or computer</text><path class="d-ink" d="M170,260 L170,280" stroke-width="2" marker-end="url(#t2u4a7)"/><text x="10" y="300">3. Console output</text><rect class="d-inkf" x="10" y="308" width="320" height="30" rx="6"/><text class="d-panel mono" x="22" y="328" stroke-width="0">Hello</text></svg>', alt:"Three steps from top to bottom. 1, the page you write: a heading Green Corner Garden, a paragraph, and a highlighted script element containing console.log(\"Hello\"). An arrow leads to 2, the browser’s JavaScript engine, which runs each line, top to bottom, on your own phone or computer. An arrow leads to 3, Console output, a dark strip showing Hello.", cap:"You write the script inside the page. Your browser runs it on your device, and `console.log` messages appear in the Console."}
     ]},
     {h:"Statements run from top to bottom", body:[
@@ -77,18 +78,18 @@ ICA.addUnit({
       ]},
       "Plain numbers need no quotes. Besides `*`, you can use `+` (add), `-` (subtract) and `/` (divide). Lesson 5 covers numbers in detail.",
       {h:"Your turn 2"},
-      "Predict what each line shows, then try it. In **Your first page**, delete the line between `<script>` and `<\/script>`, and type these four lines there instead:",
-      {code:'console.log("Minutes in a day:");\nconsole.log(24 * 60);\nconsole.log("24 * 60");\nconsole.log(100 / 4);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
-      "Press **Check**. You should see four lines under **Console output**: `Minutes in a day:`, then `1440`, then `24 * 60`, then `25`. On most phone keyboards, `*` is on the first page of symbols (tap **?123** or **!#1**).",
+      "Predict what each line shows, then try it. On the Blank page, first go to the **HTML** tab and delete your three `<script>` lines from Your turn 1. Keep the heading and the paragraph. Then go to the **JavaScript** tab, delete what’s there, and type these four lines:",
+      {code:'console.log("Minutes in a day:");\nconsole.log(24 * 60);\nconsole.log("24 * 60");\nconsole.log(100 / 4);', lang:"js", label:"Predict, then type this", weblab:"wl-scratch"},
+      "Look at the **Console**. You should see four lines: `Minutes in a day:`, then `1440`, then `24 * 60`, then `25`. On most phone keyboards, `*` is on the first page of symbols (tap **?123** or **!#1**).",
       {h:"JavaScript is case-sensitive"},
       "**Case-sensitive** means that capital and small letters count as different. `console.log` works. `Console.log` and `console.Log` don’t, because they are different names, and JavaScript knows no command with those names. When JavaScript meets a line it can’t run, it **stops**. The lines after it never run.",
       {h:"Your turn 3"},
       {ol:[
         "In your four lines from Your turn 2, change line 3 to start with a capital C: `Console.log(\"24 * 60\");`",
-        "Press **Check**. Under **Console output** you should now see only two lines, `Minutes in a day:` and `1440`. Line 3 stopped the script, so line 4 never ran.",
-        "Change the capital C back to a small c and press **Check** again. All four lines are back."
+        "Look at the Console. You should now see only two lines, `Minutes in a day:` and `1440`. Line 3 stopped the script, so line 4 never ran.",
+        "Change the capital C back to a small c. All four lines are back."
       ]},
-      "The browser also wrote an **error message** about line 3, but **Your first page** doesn’t show error messages. Lesson 2 shows where to read them.",
+      "Under `1440`, the Console also showed an **error message** that starts with ⚠. That is JavaScript saying why it stopped. Lesson 2 shows how to read these messages.",
       {tip:"**Semicolons.** JavaScript can often add a missing semicolon for you, but its rules for this have surprising corners. Ending each statement with `;` yourself is the safe habit, and MDN’s examples do the same."}
     ]},
     {h:"Comments: notes for people", body:[
@@ -103,23 +104,23 @@ ICA.addUnit({
       "Use comments to explain **why** you did something, not to repeat what the code clearly says.",
       {tip:"Inside quotes, `//` is just text. `console.log(\"https://example.com\");` logs the whole address. It doesn’t start a comment."},
       {h:"Your turn 4"},
-      "In **Your first page**, replace the lines between `<script>` and `<\/script>` with the five lines below. Type the `//` with the Lab’s `/` key, twice.",
-      {code:'// My first script\nconsole.log("Line A");\nconsole.log("Line B");\nconsole.log("Line C");\nconsole.log("Visit https://example.com");', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "On the Blank page, in the **JavaScript** tab, delete what’s there and type the five lines below. Type the `//` with the Lab’s `/` key, twice.",
+      {code:'// My first script\nconsole.log("Line A");\nconsole.log("Line B");\nconsole.log("Line C");\nconsole.log("Visit https://example.com");', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ol:[
-        "Press **Check**. You should see four lines: `Line A`, `Line B`, `Line C` and `Visit https://example.com`. The comment on line 1 shows nothing.",
+        "Look at the Console. You should see four lines: `Line A`, `Line B`, `Line C` and `Visit https://example.com`. The comment on line 1 shows nothing.",
         "Now comment out line 3: put `//` at the very start of `console.log(\"Line B\");`.",
-        "Press **Check**. You should see `Line A`, `Line C` and the address. **Line B** is gone."
+        "Look at the Console again. You should see `Line A`, `Line C` and the address. **Line B** is gone."
       ]}
     ]},
     {h:"When nothing appears", body:[
-      "Sooner or later, you’ll press **Check** and see no Console output at all, or less than you expected. That is normal, and it is not your phone’s fault. It means JavaScript met something it couldn’t run.",
+      "Sooner or later, the Console will show less than you expected, or a message that starts with ⚠. That is normal, and it is not your phone’s fault. It means JavaScript met something it couldn’t run.",
       {table:[
         ["What you see","Look for"],
-        ["No **Console output** at all","A missing quote or bracket, curly quotes (“ ”) instead of straight ones (\" \"), or a missing `<\/script>`"],
-        ["Some lines, then nothing","The first line that didn’t appear: a spelling or capital-letter mistake, such as `Console.log`"],
-        ["**Not quite yet**, with empty boxes","The heading or paragraph above the script changed. Copy them again from Your turn 1"]
+        ["A ⚠ message and no other lines at all","A missing quote or bracket, or curly quotes (“ ”) instead of straight ones (\" \")"],
+        ["Some lines, then a ⚠ message","The first line that didn’t appear: a spelling or capital-letter mistake, such as `Console.log`"],
+        ["**(nothing printed yet)**","Your code is in the wrong tab. JavaScript goes in the **JavaScript** tab, or between `<script>` and `<\/script>` in the HTML tab"]
       ]},
-      "Look at one line at a time. Compare each quote, bracket and semicolon with the lesson. Lesson 2 then shows you how to read JavaScript’s own error messages, which point to the exact line."
+      "Look at one line at a time. Compare each quote, bracket and semicolon with the lesson. The **Check my code** button under the Console also points out curly quotes. Lesson 2 then shows you how to read JavaScript’s own error messages, which point to the exact line."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -163,12 +164,12 @@ ICA.addUnit({
    ],
    apply:{intro:"Write a short script of your own and check every line of its output. It works in the Web Lab on a phone.", tasks:[
      {t:"A script about your day", how:[
-       "Open **Your first page**. Keep the heading and paragraph at the top, and the `<script>` and `<\/script>` lines.",
-       "Between them, write a comment on the first line that says what the script is for.",
+       "Open the **Blank page** and go to the **JavaScript** tab. Delete what’s there.",
+       "On the first line, write a comment that says what the script is for.",
        "Write a `console.log` line with a short sentence about your day, in quotes.",
        "Write a `console.log` line that calculates something real, without quotes. For example, the hours in a week, `24 * 7` (168), or the minutes of a 45-minute walk done 4 times, `45 * 4` (180).",
        "Write one more `console.log` line, then comment it out with `//`.",
-       "Press **Check**. You should see two lines: your sentence and the number. If you see less, use the table in **When nothing appears**."
+       "Look at the Console. You should see two lines: your sentence and the number. If you see less, use the table in **When nothing appears**."
      ], write:"Paste your script and its Console output."}
    ], proof:"A script with a comment, a sentence and a calculation, and Console output that shows exactly two lines."},
    read:[
@@ -189,21 +190,20 @@ ICA.addUnit({
     {h:"Where to read error messages", body:[
       {lead:"An error message is JavaScript telling you where it got confused and why. Every programmer sees them all day."},
       "Your turn 4 **needs a computer** and is optional on a phone.",
-      "In Lesson 1, a capital C made the script stop, but **Your first page** showed no message about it. That page shows Console output only. To read error messages on a phone, use a second Web Lab page that has a box for JavaScript alone.",
-      "This unit borrows the challenge **Read what someone types** for this. Lesson 11 uses it for its real task. Until then, it is your **error page**. It works like this:",
+      "In Lesson 1, a capital C made the script stop, and the Blank page’s Console showed a message that starts with ⚠. The Blank page shows JavaScript’s error messages in two places:",
       {list:[
-        "Its **JavaScript** tab is a box for JavaScript only. You don’t need `<script>` tags there.",
-        "When you press **Check**, it shows **JavaScript stopped with an error**, the line number, JavaScript’s own message and a short explanation in plain words. It also shows **Console output**.",
-        "It will always say **Not quite yet**, with white boxes (⬜) instead of green ticks. Its Preview also shows a name box and a **Greet me** button. All of these belong to the challenge’s real task, which you do in Lesson 11. Ignore them for now."
+        "The **Console** shows the message as soon as the script stops, with a short explanation in plain words under it.",
+        "The **Check my code** button, under the Console, shows **JavaScript stopped with an error**, the **line** in the JavaScript tab, JavaScript’s own message and the same explanation. Under that, it shows **Console output**: the lines that ran. Tap the message to jump to that line.",
+        "The line number counts the lines of the **JavaScript** tab. So in this unit, type your scripts in the JavaScript tab, starting on line 1. For a `<script>` in the HTML tab, **Check my code** can’t give a line number."
       ]},
       {h:"Your turn 1"},
-      {code:'console.log("Start");\nconsole.log(visitorCount);\nconsole.log("End");', lang:"js", label:"Type this on the error page", weblab:"wl-js-input"},
+      {code:'console.log("Start");\nconsole.log(visitorCount);\nconsole.log("End");', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       {ol:[
-        "Open **Read what someone types** (the **Try in Web Lab** link above). The **JavaScript** tab is open and empty.",
+        "Open the **Blank page** (the **Try in Web Lab** link above) and go to the **JavaScript** tab. Delete what’s there.",
         "Type the three lines. Line 2 has no quotes on purpose: `visitorCount` is a name, and nothing has that name.",
-        "Press **Check**. Scroll past **Not quite yet** to **JavaScript stopped with an error**."
+        "Look at the Console: `Start`, then a ⚠ message. Then tap **Check my code** and read **JavaScript stopped with an error**."
       ]},
-      {ex:"JavaScript · line 2\nReferenceError: visitorCount is not defined", label:"What the error page shows", mono:true},
+      {ex:"JavaScript · line 2\nReferenceError: visitorCount is not defined", label:"What Check my code shows", mono:true},
       "Under it, **Console output** shows one line: `Start`. Line 1 ran. Line 2 stopped the script, so `End` never appeared."
     ]},
     {h:"The three parts of an error", body:[
@@ -216,7 +216,7 @@ ICA.addUnit({
       "On a computer, the browser’s Console shows the same error with a little more detail:",
       {ex:"Uncaught ReferenceError: visitorCount is not defined\n    at script.js:2:13", label:"What Chrome shows", mono:true},
       "`script.js:2:13` means: the file `script.js`, line 2, character 13. **Uncaught** only means that no code was set up to catch the error. You can ignore it.",
-      {fig:'<svg viewBox="0 0 340 338"><text x="10" y="18">In the Web Lab’s error page</text><rect class="d-rose" x="10" y="28" width="320" height="82" rx="6" stroke-width="1.5"/><text x="22" y="50">JavaScript · line 2</text><text x="300" y="50" text-anchor="middle">①</text><text class="s mono" x="22" y="74">ReferenceError:</text><text x="300" y="74" text-anchor="middle">②</text><text class="s mono" x="22" y="96">visitorCount is not defined</text><text x="300" y="96" text-anchor="middle">③</text><rect class="d-gold" x="10" y="124" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="143" text-anchor="middle">① place</text><text class="s" x="130" y="143">which line to look at</text><rect class="d-lup" x="10" y="160" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="179" text-anchor="middle">② type</text><text class="s" x="130" y="179">what kind of problem</text><rect class="d-sage" x="10" y="196" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="215" text-anchor="middle">③ message</text><text class="s" x="130" y="215">the details, in words</text><text x="10" y="252">In a computer browser’s Console</text><rect class="d-panel" x="10" y="262" width="320" height="70" rx="6" stroke-width="1.5"/><text class="s mono" x="22" y="282">Uncaught ReferenceError: ②</text><text class="s mono" x="22" y="302">visitorCount is not defined ③</text><text class="s mono" x="22" y="322">at script.js:2:13 ①</text></svg>', alt:"Top: the Web Lab’s error page shows JavaScript · line 2, marked 1, then ReferenceError, marked 2, then visitorCount is not defined, marked 3. A key explains: 1, place, which line to look at; 2, type, what kind of problem; 3, message, the details in words. Bottom: a computer browser’s Console shows the same three parts in another order: Uncaught ReferenceError (2), visitorCount is not defined (3), at script.js:2:13 (1).", cap:"The Lab and a computer’s Console show the same three parts. Read the place, the type, then the message."},
+      {fig:'<svg viewBox="0 0 340 338"><text x="10" y="18">In the Web Lab: Check my code</text><rect class="d-rose" x="10" y="28" width="320" height="82" rx="6" stroke-width="1.5"/><text x="22" y="50">JavaScript · line 2</text><text x="300" y="50" text-anchor="middle">①</text><text class="s mono" x="22" y="74">ReferenceError:</text><text x="300" y="74" text-anchor="middle">②</text><text class="s mono" x="22" y="96">visitorCount is not defined</text><text x="300" y="96" text-anchor="middle">③</text><rect class="d-gold" x="10" y="124" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="143" text-anchor="middle">① place</text><text class="s" x="130" y="143">which line to look at</text><rect class="d-lup" x="10" y="160" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="179" text-anchor="middle">② type</text><text class="s" x="130" y="179">what kind of problem</text><rect class="d-sage" x="10" y="196" width="110" height="28" rx="5" stroke-width="1.5"/><text x="65" y="215" text-anchor="middle">③ message</text><text class="s" x="130" y="215">the details, in words</text><text x="10" y="252">In a computer browser’s Console</text><rect class="d-panel" x="10" y="262" width="320" height="70" rx="6" stroke-width="1.5"/><text class="s mono" x="22" y="282">Uncaught ReferenceError: ②</text><text class="s mono" x="22" y="302">visitorCount is not defined ③</text><text class="s mono" x="22" y="322">at script.js:2:13 ①</text></svg>', alt:"Top: the Web Lab’s Check my code button shows JavaScript · line 2, marked 1, then ReferenceError, marked 2, then visitorCount is not defined, marked 3. A key explains: 1, place, which line to look at; 2, type, what kind of problem; 3, message, the details in words. Bottom: a computer browser’s Console shows the same three parts in another order: Uncaught ReferenceError (2), visitorCount is not defined (3), at script.js:2:13 (1).", cap:"The Lab and a computer’s Console show the same three parts. Read the place, the type, then the message."},
       "The wording can differ a little between browsers. Chrome, Edge and the Web Lab use the same words. Firefox and Safari say some things differently, but they give the same type and the same line."
     ]},
     {h:"Two kinds of error", body:[
@@ -224,11 +224,11 @@ ICA.addUnit({
       "A **[[syntax-error|syntax error]]** is different. It means the code breaks the grammar of the language, for example with a missing bracket. The engine reads the whole script before it runs any of it. So with a syntax error, **nothing in the script runs**, not even the lines before the mistake.",
       {h:"Your turn 2"},
       {ol:[
-        "On your error page, change line 2 to `console.log(\"Middle\";`: the text Middle in quotes, but with **no closing bracket** `)`.",
-        "Press **Check**. You should see the error below, and **no Console output at all**. Even line 1 didn’t run.",
-        "Add the missing `)` before the semicolon and press **Check** again. The error is gone, and Console output shows `Start`, `Middle` and `End`."
+        "In the JavaScript tab, change line 2 to `console.log(\"Middle\";`: the text Middle in quotes, but with **no closing bracket** `)`.",
+        "The Console now shows only a ⚠ message. Tap **Check my code**. You should see the error below, and **no Console output at all**. Even line 1 didn’t run.",
+        "Add the missing `)` before the semicolon. The error is gone, and the Console shows `Start`, `Middle` and `End`."
       ]},
-      {ex:"JavaScript · line 2\nSyntaxError: missing ) after argument list", label:"What the error page shows", mono:true},
+      {ex:"JavaScript · line 2\nSyntaxError: missing ) after argument list", label:"What Check my code shows", mono:true},
       "The three types you’ll meet most often:",
       {table:[
         ["Error type","Usually means","Check first"],
@@ -237,18 +237,18 @@ ICA.addUnit({
         ["TypeError","A value was used in a way that doesn’t work for it","The name before the dot, and its capitals"]
       ]},
       "For example, `Console.log(\"Ready\");` with a capital C gives `ReferenceError: Console is not defined`: there is nothing called `Console`. But `console.Log(\"Ready\");` gives `TypeError: console.Log is not a function`. The `console` part exists, but it has no command called `Log`. You meet TypeErrors properly from Lesson 3 on.",
-      {tip:"A quote that is never closed, or a curly quote (“ ”) from a notes app, gives `SyntaxError: Invalid or unexpected token`. A token is one word or symbol of code. The error page also warns you about curly quotes."}
+      {tip:"A quote that is never closed, or a curly quote (“ ”) from a notes app, gives `SyntaxError: Invalid or unexpected token`. A token is one word or symbol of code. **Check my code** also warns you about curly quotes."}
     ]},
     {h:"A calm routine", body:[
       {key:"Read the place, the type and the message. Look at that line and the line before it. Fix the first error first, then check again. Later errors are often caused by the first one."},
       "When a script has several mistakes, JavaScript reports only one at a time. A syntax error is always reported first, because the engine finds it before it runs anything. Fix it, check again, and the next error appears, if there is one.",
       {h:"Your turn 3"},
-      "This shopping list has **two** mistakes. Type it on your error page exactly as shown, mistakes included. Delete your old lines first.",
-      {code:'console.log("Shopping list");\nconsole.log("Bread");\nconsol.log("Milk");\nconsole.log("Eggs";', lang:"js", label:"Type this (two mistakes on purpose)", weblab:"wl-js-input"},
+      "This shopping list has **two** mistakes. Type it in the JavaScript tab exactly as shown, mistakes included. Delete your old lines first.",
+      {code:'console.log("Shopping list");\nconsole.log("Bread");\nconsol.log("Milk");\nconsole.log("Eggs";', lang:"js", label:"Type this (two mistakes on purpose)", weblab:"wl-scratch"},
       {ol:[
-        "Press **Check**. Which line does the error point to? Which type is it? Is there any Console output?",
-        "Fix that line and press **Check** again. A different error appears. Read its line and type, and fix it too.",
-        "Press **Check** a third time. There should be no error, and Console output should show all four lines."
+        "Tap **Check my code**. Which line does the error point to? Which type is it? Is there any Console output?",
+        "Fix that line and tap **Check my code** again. A different error appears. Read its line and type, and fix it too.",
+        "Tap **Check my code** a third time. It should say **✓ No problems found**, and Console output should show all four lines."
       ]},
       {h:"Answers to Your turn 3"},
       {table:[
@@ -260,7 +260,7 @@ ICA.addUnit({
       "Notice that line 3’s mistake was there all the time. JavaScript could only report it once line 4’s grammar was fixed. That is why you fix the first reported error, check again, and don’t panic when a new error appears."
     ]},
     {h:"On a computer: the Console and a script file", body:[
-      "On a computer, you can see the real Console. It shows every line (the Lab shows only the last six), and it shows every error message too.",
+      "On a computer, you can also use the browser’s own Console. Like the Blank page, it shows every line your script logs and every error message, with its line.",
       {table:[
         ["Device and browser","How to open the Console"],
         ["Windows 10 or 11, ChromeOS or Linux: Chrome or Edge","[[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]"],
@@ -271,7 +271,7 @@ ICA.addUnit({
       ]},
       "You can type one line of JavaScript after the `>` sign and press [[kbd:Enter]]. Type `2 + 2` and the Console answers `4`. Type `console.log(\"Hello\")` and it shows `Hello`, then a gray `undefined`. That `undefined` is not an error: the Console always shows the result of the line you typed, and `console.log` gives back nothing. Lesson 3 explains `undefined`.",
       {warn:"Never paste code into the Console because someone asked you to. Scammers use “paste this to unlock a feature” to take over accounts: code in the Console runs with your login on that site. Chrome and Firefox show a warning when someone who rarely uses the Console tries to paste there. Type only code you understand."},
-      "For anything longer than one line, put the JavaScript in a **file** and attach it to a page. A file ending in `.js` holds JavaScript only, like your error page’s box. One line in the HTML points to it:",
+      "For anything longer than one line, put the JavaScript in a **file** and attach it to a page. A file ending in `.js` holds JavaScript only, like the Blank page’s JavaScript tab. One line in the HTML points to it:",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <title>JavaScript practice</title>\n  <script src="script.js" defer><\/script>\n</head>\n<body>\n  <h1>JavaScript practice</h1>\n  <p>Open the Console to see the output.</p>\n</body>\n</html>', lang:"html", label:"index.html"},
       {code:'console.log("script.js ran");\nconsole.log(24 * 60);', lang:"js", label:"script.js"},
       {list:[
@@ -312,23 +312,23 @@ ICA.addUnit({
       {t:"`TypeError: console.Log is not a function`", b:1, why:"A TypeError happens while the script runs, so the lines before it have run."},
       {t:"`ReferenceError: Console is not defined`", b:1, why:"The script ran until it reached `Console` with a capital C."}
     ]},
-    {id:"t2u4-l6-x2", type:"spot", q:"The error page says `JavaScript · line 3` and `ReferenceError: prise is not defined`. Tap the part of the script that causes it.", ask:"causes the error", mono:true, after:3, parts:[
+    {id:"t2u4-l6-x2", type:"spot", q:"**Check my code** says `JavaScript · line 3` and `ReferenceError: prise is not defined`. Tap the part of the script that causes it.", ask:"causes the error", mono:true, after:3, parts:[
       {t:"console.log(\"Price list\");", flag:false, why:"Line 1 is fine. It runs and logs Price list."}, "\n", {t:"console.log(\"Tea: 2\");", flag:false, why:"Line 2 is fine. It runs too."}, "\n", "console.log(", {t:"prise", flag:true, why:"This is the unknown name on line 3. It has no quotes, so JavaScript looks for something called `prise`, and nothing has that name. In quotes, `\"prise\"` would just be text."}, ");\n", {t:"console.log(\"Done\");", flag:false, why:"Line 4 never runs, because the script stopped on line 3. It isn’t the cause."}
     ]},
-    {id:"t2u4-l6-x3", type:"mcq", q:"Fatima presses **Check** in **Your first page**. The ticks are green, but there is no **Console output** at all, though her script has three `console.log` lines. What is the most likely cause?", after:3, options:[
-      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"Right. With a syntax error, nothing in the script runs, so nothing is logged. Your first page doesn’t show error messages, so paste the lines into the error page to read the message."},
+    {id:"t2u4-l6-x3", type:"mcq", q:"Fatima’s script on the Blank page has three `console.log` lines. The Console shows none of them, only one message that starts with ⚠. What is the most likely cause?", after:3, options:[
+      {t:"A syntax error, such as a missing bracket or a curly quote, so nothing ran", ok:true, why:"Right. With a syntax error, nothing in the script runs, so nothing is logged. The ⚠ message names the error, and **Check my code** gives its line."},
       {t:"A runtime error on line 2", why:"A runtime error on line 2 would still let line 1 run, so one line of Console output would appear."},
-      {t:"`console.log` doesn’t work on phones", why:"It works in the Web Lab on any device. The Lab shows its output under Console output."},
-      {t:"The Lab needs more time; press Check again later", why:"The Lab runs the script straight away. Missing output means the script couldn’t run."}
+      {t:"`console.log` doesn’t work on phones", why:"It works in the Web Lab on any device. The Blank page shows its output in the Console."},
+      {t:"The Lab needs more time; she should wait and look again", why:"The Lab runs the script as you type. Missing output means the script couldn’t run."}
     ]},
     {id:"t2u4-l6-x4", type:"explain", q:"Explain the difference between a syntax error and a runtime error. Say which lines of a script run in each case.", after:2, hint:"When does the engine find each kind of mistake: before it runs anything, or while it runs?", model:"A syntax error means the code breaks the grammar of the language, for example a missing bracket or a quote that is never closed. The engine reads the whole script before running it, so it finds the problem first. No line of the script runs, not even the lines before the mistake. A runtime error happens while valid code is running, for example when a line uses a name that doesn’t exist (a ReferenceError). The lines before that line have already run, and the lines after it don’t run.", points:["Says a syntax error breaks the grammar (for example a missing bracket)", "Says nothing in the script runs with a syntax error", "Says a runtime error happens while the code runs", "Says lines before a runtime error run, and lines after it don’t"]}
    ],
    apply:{intro:"Make error messages familiar by causing them on purpose. The second task needs a computer.", tasks:[
      {t:"Break it three ways", how:[
-       "On your error page (**Read what someone types**), delete everything and write three `console.log` lines of your own. Press **Check** and make sure all three appear under Console output.",
-       "Delete the closing quote in line 2. Press **Check**. Note the error type, the line and whether anything appeared under Console output. Put the quote back.",
-       "Misspell `console` in line 3 (for example `consle`). Press **Check** and note the same three things. Fix it.",
-       "Change `log` to `Log` in line 1. Press **Check** and note the same three things. Fix it.",
+       "On the Blank page, in the **JavaScript** tab, delete everything and write three `console.log` lines of your own. Make sure all three appear in the Console.",
+       "Delete the closing quote in line 2. Tap **Check my code**. Note the error type, the line and whether anything appeared under Console output. Put the quote back.",
+       "Misspell `console` in line 3 (for example `consle`). Tap **Check my code** and note the same three things. Fix it.",
+       "Change `log` to `Log` in line 1. Tap **Check my code** and note the same three things. Fix it.",
        "Expected: the missing quote gives a SyntaxError and no output. `consle` gives a ReferenceError after two lines of output. `Log` gives a TypeError and no output, because line 1 failed."
      ], write:"For each mistake: the error type, the line, and which lines ran."},
      {t:"The same three mistakes in a script file (needs a computer)", how:{
@@ -367,9 +367,10 @@ ICA.addUnit({
       "The word **`typeof`** tells you a value’s type. `typeof` is an **[[js-operator|operator]]**: a symbol or word that does something with values. You already know some operators: `+`, `-`, `*` and `/`.",
       {code:'console.log(typeof "Amara");\nconsole.log(typeof 42);\nconsole.log(typeof "42");\nconsole.log(typeof true);', lang:"js", label:"Checking types"},
       {ex:"string\nnumber\nstring\nboolean", label:"Console output", mono:true},
+      {lab:"wl-js-total", t:"Web Lab: Add up an order"},
       {h:"Your turn 1"},
-      "Predict each answer first. Then, in **Your first page**, replace the lines between `<script>` and `<\/script>` with these four lines and press **Check**:",
-      {code:'console.log(typeof 3.5);\nconsole.log(typeof "3.5");\nconsole.log(typeof false);\nconsole.log(typeof "false");', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
+      "Predict each answer first. Then, on the Blank page, delete what’s in the **JavaScript** tab, type these four lines and look at the Console:",
+      {code:'console.log(typeof 3.5);\nconsole.log(typeof "3.5");\nconsole.log(typeof false);\nconsole.log(typeof "false");', lang:"js", label:"Predict, then type this", weblab:"wl-scratch"},
       {ex:"number\nstring\nboolean\nstring", label:"Expected Console output", mono:true}
     ]},
     {h:"Variables: names for values", body:[
@@ -385,22 +386,22 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 266"><defs><marker id="t2u4a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">A variable is a name tag tied to a value</text><rect class="d-rose" x="10" y="34" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="54" text-anchor="middle">const siteName</text><path class="d-ink" d="M150,49 L196,49" stroke-width="2" marker-end="url(#t2u4a2)"/><rect class="d-panel" x="200" y="34" width="130" height="30" rx="4" stroke-width="1.5"/><text x="265" y="54" text-anchor="middle">"Garden club"</text><rect class="d-lup" x="10" y="110" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="130" text-anchor="middle">let visitors</text><path class="d-ink" d="M150,125 L196,104" stroke-width="1.5" stroke-dasharray="4 4"/><rect class="d-soft" x="200" y="88" width="60" height="28" rx="4" stroke-width="1.5"/><text x="230" y="107" text-anchor="middle">3</text><text class="s" x="268" y="107">before</text><path class="d-ink" d="M150,125 L196,146" stroke-width="2" marker-end="url(#t2u4a2)"/><rect class="d-sage" x="200" y="132" width="60" height="28" rx="4" stroke-width="2"/><text x="230" y="151" text-anchor="middle">4</text><text class="s" x="268" y="151">after</text><text class="s" x="10" y="184">visitors = visitors + 1 moves the tag</text><text class="s" x="10" y="200">to a new value. The old 3 is left behind.</text><rect class="d-rose" x="10" y="218" width="140" height="30" rx="15" stroke-width="2"/><text x="80" y="238" text-anchor="middle">const siteName</text><text x="164" y="230">✗ can’t be moved:</text><text class="s" x="164" y="248">reassigning is a TypeError</text></svg>', alt:"A name tag labeled const siteName points to the value Garden club. Below, a tag labeled let visitors has a dashed line to its old value 3 and an arrow to its new value 4. A note says that visitors = visitors + 1 moves the tag to a new value. At the bottom, the const siteName tag is marked as unable to move. Reassigning it is a TypeError.", cap:"Assignment moves a name to a value. `let` names can move; `const` names can’t."},
       {h:"Your turn 2"},
-      "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. Type them yourself:",
-      {code:'const cafe = "Café Luna";\nlet cups = 10;\nconsole.log(cups);\ncups = cups - 3;\nconsole.log(cups);\ncups = cups * 2;\nconsole.log(cups);\nconsole.log(cafe);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, delete the old lines and type these yourself:",
+      {code:'const cafe = "Café Luna";\nlet cups = 10;\nconsole.log(cups);\ncups = cups - 3;\nconsole.log(cups);\ncups = cups * 2;\nconsole.log(cups);\nconsole.log(cafe);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"10\n7\n14\nCafé Luna", label:"Expected Console output", mono:true},
-      "Each assignment uses the value left by the line before: 10, then 10 − 3 = 7, then 7 × 2 = 14. Now change `let cups = 10;` to `let cups = 4;` and press **Check** again. Predict first: you should see `4`, `1`, `2` and `Café Luna`."
+      "Each assignment uses the value left by the line before: 10, then 10 − 3 = 7, then 7 × 2 = 14. Now change `let cups = 10;` to `let cups = 4;`. Predict first, then look at the Console: you should see `4`, `1`, `2` and `Café Luna`."
     ]},
     {h:"A const can’t be reassigned", body:[
       "Try to give a `const` a new value and JavaScript stops with a TypeError:",
-      {code:'const city = "Lima";\nconsole.log(city);\ncity = "Cusco";\nconsole.log(city);', lang:"js", label:"Not allowed", weblab:"wl-js-input"},
-      {ex:"JavaScript · line 3\nTypeError: Assignment to constant variable.", label:"What the error page shows", mono:true},
+      {code:'const city = "Lima";\nconsole.log(city);\ncity = "Cusco";\nconsole.log(city);', lang:"js", label:"Not allowed", weblab:"wl-scratch"},
+      {ex:"JavaScript · line 3\nTypeError: Assignment to constant variable.", label:"What Check my code shows", mono:true},
       "Console output shows `Lima`, and then the script stops on line 3. A `const` must also get its value straight away: `const total;` on its own is a SyntaxError (`Missing initializer in const declaration`). An initializer is the `= value` part.",
       {key:"Use `const` by default. Switch to `let` only when you know the value will change. MDN gives the same advice: “Use const when you can, and use let when you have to.”"},
       {h:"Your turn 3"},
       {ol:[
-        "Open your error page, **Read what someone types**. Delete the old lines and type the four lines of “Not allowed” above.",
-        "Press **Check**. You should see the TypeError on line 3, and `Lima` under Console output.",
-        "Fix it by changing **one word** on line 1. Press **Check** again. Console output should now show `Lima` and `Cusco`."
+        "On the Blank page, in the **JavaScript** tab, delete the old lines and type the four lines of “Not allowed” above.",
+        "Tap **Check my code**. You should see the TypeError on line 3, and `Lima` under Console output.",
+        "Fix it by changing **one word** on line 1. The Console should now show `Lima` and `Cusco`."
       ]},
       "The word to change is `const`: make it `let`. A city that changes needs a variable that can change."
     ]},
@@ -411,8 +412,7 @@ ICA.addUnit({
         "**[[null-value|`null`]]** is a value that people (and browser features) use on purpose to say “empty”. Think “deliberately nothing”. Lesson 10 shows the browser giving back `null` when it can’t find part of a page."
       ]},
       {code:'let nextEvent;\nconsole.log(nextEvent);\n\nnextEvent = null;  // we checked: nothing planned\nconsole.log(nextEvent);\n\nnextEvent = "Seed swap";\nconsole.log(nextEvent);', lang:"js", label:"Two kinds of nothing"},
-      {ex:"undefined\nnull\nSeed swap", label:"Console output in a computer browser", mono:true},
-      {warn:"**The Web Lab shows `undefined` as an empty line.** That is a limit of the Lab, not of JavaScript. If you run this code in **Your first page**, the first line of Console output is blank. A computer browser’s Console shows the word `undefined`."},
+      {ex:"undefined\nnull\nSeed swap", label:"Console output", mono:true},
       "One famous quirk: `typeof null` gives `\"object\"`, not `\"null\"`. It was a mistake in the very first version of JavaScript. Fixing it would break old websites, so it stays.",
       "When something says `undefined` or `null` and you didn’t expect it, ask: “Where was this supposed to get its value?” That question finds most bugs of this kind."
     ]},
@@ -432,10 +432,10 @@ ICA.addUnit({
         ["`n`","`peopleCount`","No guessing at what n counts"]
       ]},
       {h:"Your turn 4"},
-      "On your error page, type each line below **on its own** (delete the previous one first) and press **Check**:",
-      {code:'let 2ndPlace = "Ana";\nlet first-name = "Lucía";\nlet firstName = "Lucía";', lang:"js", label:"Three names, one at a time", weblab:"wl-js-input"},
+      "In the **JavaScript** tab, type each line below **on its own** (delete the previous one first), and read the Console:",
+      {code:'let 2ndPlace = "Ana";\nlet first-name = "Lucía";\nlet firstName = "Lucía";', lang:"js", label:"Three names, one at a time", weblab:"wl-scratch"},
       {table:[
-        ["Line","What the error page says"],
+        ["Line","What the Console says"],
         ["`let 2ndPlace = \"Ana\";`","`SyntaxError: Invalid or unexpected token`: a name can’t start with a digit"],
         ["`let first-name = \"Lucía\";`","`SyntaxError: Unexpected token '-'`: the hyphen is read as minus"],
         ["`let firstName = \"Lucía\";`","No error. Camel case is the usual style"]
@@ -448,8 +448,7 @@ ICA.addUnit({
         "**“`=` means equals.”** It means assign: from now on, this name refers to this value. Comparing uses `===` (Lesson 6).",
         "**“`\"42\"` is a number.”** Quotes make it a string. `typeof \"42\"` is `\"string\"`.",
         "**“`const` means the value can never change.”** It means the name can’t be pointed at a different value. Lesson 7 shows that you can still add items to a `const` list.",
-        "**“You write `let` every time you change a variable.”** Only once, when you declare it. After that, write just the name: `cups = cups - 3;`.",
-        "**“A blank line in the Lab means my code is wrong.”** It may be `undefined`, which the Web Lab shows as an empty line."
+        "**“You write `let` every time you change a variable.”** Only once, when you declare it. After that, write just the name: `cups = cups - 3;`."
       ]}
     ]}
    ],
@@ -487,18 +486,18 @@ ICA.addUnit({
    ],
    apply:{intro:"Write two short programs with variables, and check every line of output. Both work in the Web Lab on a phone; on a computer you can use `script.js` from Lesson 2 instead.", tasks:[
      {t:"A small profile", how:[
-       "In **Your first page**, between `<script>` and `<\/script>`, declare `const myTown` with the name of any town you like, in quotes.",
+       "On the Blank page, in the **JavaScript** tab, delete the old lines. Declare `const myTown` with the name of any town you like, in quotes.",
        "Declare `let visits = 0;`.",
        "Add 1 to `visits` twice, with `visits = visits + 1;` each time. Then log `visits`.",
        "Log `myTown`, `typeof myTown` and `typeof visits`.",
-       "Press **Check**. Expected: `2`, your town’s name, `string` and `number`."
+       "Look at the Console. Expected: `2`, your town’s name, `string` and `number`."
      ], write:"Paste your code and its Console output."},
      {t:"Stock in a shop", how:[
        "Declare `const item = \"notebooks\";` and `let stock = 12;`.",
        "Three customers buy 3, 2 and 4 notebooks. After each sale, write a line that takes the number away from `stock`, then log `stock`.",
        "Then a delivery brings 10 more. Add them, and log `stock` again.",
        "Expected: `9`, `7`, `3`, `13`.",
-       "Bonus: change `let stock` to `const stock`, and run it on your error page. Which line does the error point to, and why that line?"
+       "Bonus: change `let stock` to `const stock`, and tap **Check my code**. Which line does the error point to, and why that line?"
      ], write:"Paste your code, the output, and your answer to the bonus question."}
    ], proof:"Two short programs with `const` and `let` variables, each with Console output that matches the expected values."},
    read:[
@@ -527,10 +526,10 @@ ICA.addUnit({
       {ex:"Seats: 4\n34", label:"Console output", mono:true},
       "`\"3\" + 4` gives `34`, not 7, because `\"3\"` is a string. Lesson 5 explains these number surprises in detail.",
       {h:"Your turn 1"},
-      "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. One of the lines has a missing space on purpose:",
-      {code:'const dish = "lentil soup";\nconst price = 6;\nconsole.log("Today:" + dish);\nconsole.log("Price: " + price);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, delete the old lines and type these. One of the lines has a missing space on purpose:",
+      {code:'const dish = "lentil soup";\nconst price = 6;\nconsole.log("Today:" + dish);\nconsole.log("Price: " + price);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Today:lentil soup\nPrice: 6", label:"Expected Console output", mono:true},
-      "Now add the missing space: change `\"Today:\"` to `\"Today: \"`. Press **Check** again. The first line should read `Today: lentil soup`."
+      "Now add the missing space: change `\"Today:\"` to `\"Today: \"`. The first line in the Console should now read `Today: lentil soup`."
     ]},
     {h:"Template literals", body:[
       "All those quotes and plus signs are easy to get wrong. A **[[template-literal|template literal]]** is easier. It is a string written between **backticks**: a small slanted mark, also called a grave accent. It can hold values. Write `${…}` where a value should go:",
@@ -542,10 +541,10 @@ ICA.addUnit({
       {h:"Where is the backtick key?"},
       "On most Android keyboards, tap **?123**, then **=\\<** (the second page of symbols), and look for the small slanted mark. On an iPhone, tap **123**, then touch and hold the apostrophe key `'`, and slide to the slanted mark. On a Windows computer with a US keyboard, it’s at the top left, next to **1**. Other layouts differ. The `$` and `{ }` keys are in the Web Lab’s key row.",
       {h:"Your turn 2"},
-      "In **Your first page**, replace the lines between `<script>` and `<\/script>` with these. Check that both ends of each template are backticks, not quotes:",
-      {code:'const guest = "Sione";\nconst seats = 2;\nconsole.log(`${guest} booked ${seats} seats.`);\nconsole.log(`With one more friend: ${seats + 1} seats.`);\nconsole.log("${guest} booked ${seats} seats.");', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, delete the old lines and type these. Check that both ends of each template are backticks, not quotes:",
+      {code:'const guest = "Sione";\nconst seats = 2;\nconsole.log(`${guest} booked ${seats} seats.`);\nconsole.log(`With one more friend: ${seats + 1} seats.`);\nconsole.log("${guest} booked ${seats} seats.");', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Sione booked 2 seats.\nWith one more friend: 3 seats.\n${guest} booked ${seats} seats.", label:"Expected Console output", mono:true},
-      "The last line uses double quotes, so the slots are not filled in. Change its two double quotes to backticks and press **Check**: it should now show `Sione booked 2 seats.` a second time."
+      "The last line uses double quotes, so the slots are not filled in. Change its two double quotes to backticks: the Console should now show `Sione booked 2 seats.` a second time."
     ]},
     {h:"Properties and methods of text", body:[
       "Strings come with ready-made tools. You reach them with a **dot** after the string or its name.",
@@ -563,8 +562,8 @@ ICA.addUnit({
       ]},
       "These methods give back a **new** string. They don’t change the original: after `word.trim()`, `word` still has its spaces. To keep the result, store it: `const clean = word.trim();`.",
       {h:"Your turn 3"},
-      "Predict each line, then type them in **Your first page** and press **Check**:",
-      {code:'const city = " Osaka ";\nconsole.log(city.length);\nconsole.log(city.trim().length);\nconsole.log(city.toUpperCase().includes("OSAKA"));\nconsole.log(city.includes("osaka"));', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
+      "Predict each line, then type them in the **JavaScript** tab, in place of the old lines, and look at the Console:",
+      {code:'const city = " Osaka ";\nconsole.log(city.length);\nconsole.log(city.trim().length);\nconsole.log(city.toUpperCase().includes("OSAKA"));\nconsole.log(city.includes("osaka"));', lang:"js", label:"Predict, then type this", weblab:"wl-scratch"},
       {h:"Answers to Your turn 3"},
       {table:[
         ["Line","Output","Why"],
@@ -581,7 +580,7 @@ ICA.addUnit({
       {ex:"Name: AMARA OKAFOR\nLetters and spaces: 12", label:"Console output", mono:true},
       "Each line does one small job and stores the result under a clear name. This makes the code easy to read and easy to check: you can log any of the names to see the value at that step.",
       {h:"Your turn 4"},
-      "Write this one yourself in **Your first page**. A locker code was typed as `\"  ab12 \"`.",
+      "Write this one yourself in the **JavaScript** tab. A locker code was typed as `\"  ab12 \"`.",
       {ol:[
         "Declare `const typedCode` with that exact string, spaces included.",
         "Declare `const code` that holds the code without the spaces, in capital letters. (Use `trim()` and `toUpperCase()`.)",
@@ -627,12 +626,12 @@ ICA.addUnit({
    ],
    apply:{intro:"Build a small piece of text from variables, and check it character by character.", tasks:[
      {t:"An event notice", how:[
-       "In **Your first page**, declare three `const` variables: a person’s name, an event (for example `\"the choir concert\"`) and a number of days until it.",
+       "On the Blank page, in the **JavaScript** tab, declare three `const` variables: a person’s name, an event (for example `\"the choir concert\"`) and a number of days until it.",
        "Log one sentence with a template literal, such as `Hi Oluwaseun, the choir concert is in 5 days.`",
        "Log a second sentence that says how many days will be left tomorrow, using `${days - 1}` inside the template.",
        "Log the event’s name in capital letters, and log its `length`.",
-       "Press **Check** and compare every space and every period with what you meant.",
-       "Then swap the backticks of the first sentence for double quotes, press **Check**, and see what changes. Swap them back."
+       "Look at the Console and compare every space and every period with what you meant.",
+       "Then swap the backticks of the first sentence for double quotes, and see what changes in the Console. Swap them back."
      ], write:"Paste your code and its Console output."}
    ], proof:"Four lines of Console output made from variables: two sentences from template literals, a name in capital letters, and its length."},
    read:[
@@ -664,9 +663,10 @@ ICA.addUnit({
       {code:'console.log(2 + 3 * 4);\nconsole.log((2 + 3) * 4);\nconsole.log(135 % 60);\nconsole.log(2 ** 3);', lang:"js", label:"Order of operations"},
       {ex:"14\n20\n15\n8", label:"Console output", mono:true},
       "The remainder operator `%` is more useful than it looks. `135 % 60` is 15: 135 minutes is 2 hours and **15** minutes left over. And any number `% 2` is 0 when the number is even, and 1 when it is odd.",
+      {lab:"wl-js-nan", t:"Web Lab: Fix it: NaN instead of a number"},
       {h:"Your turn 1"},
-      "Predict each line. Then type them in **Your first page** between `<script>` and `<\/script>` and press **Check**. On a phone keyboard, `%` is on the first or the second page of symbols (on Gboard, tap **?123**, then **=\\<**).",
-      {code:'console.log(10 - 2 * 3);\nconsole.log((10 - 2) * 3);\nconsole.log(17 % 5);\nconsole.log(9 / 2);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
+      "Predict each line. Then type them in the **JavaScript** tab, in place of the old lines, and look at the Console. On a phone keyboard, `%` is on the first or the second page of symbols (on Gboard, tap **?123**, then **=\\<**).",
+      {code:'console.log(10 - 2 * 3);\nconsole.log((10 - 2) * 3);\nconsole.log(17 % 5);\nconsole.log(9 / 2);', lang:"js", label:"Predict, then type this", weblab:"wl-scratch"},
       {h:"Answers to Your turn 1"},
       {table:[
         ["Line","Output","Why"],
@@ -683,8 +683,8 @@ ICA.addUnit({
       {ex:"0.30000000000000004\n0.30\nstring\n59.97", label:"Console output", mono:true},
       "Notice line 3: `toFixed` gives back a **string**, `\"0.30\"`. That is fine for showing to people. Do your math with the numbers, and use `toFixed` only at the end, for display. For money, many programs count in whole cents (or yen, or pence) and divide only for display.",
       {h:"Your turn 2"},
-      "Three coffees cost 3.2, 2.9 and 4.1. Type this in **Your first page**:",
-      {code:'const total = 3.2 + 2.9 + 4.1;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(`Total: ${total.toFixed(2)}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "Three coffees cost 3.2, 2.9 and 4.1. Type this in the **JavaScript** tab, in place of the old lines:",
+      {code:'const total = 3.2 + 2.9 + 4.1;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(`Total: ${total.toFixed(2)}`);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"10.2\n10.20\nTotal: 10.20", label:"Expected Console output", mono:true},
       "This time the sum came out exact. Small errors appear with some decimals and not others, so always round for display. Now change `toFixed(2)` to `toFixed(0)` in the last line: you should see `Total: 10`."
     ]},
@@ -698,14 +698,13 @@ ICA.addUnit({
         "To test whether something is NaN, use `Number.isNaN(…)`. It gives `true` or `false`.",
         "`10 / 0` is Infinity. It is a number, but rarely the one you wanted. Check for zero before you divide by something a person typed."
       ]},
-      {warn:"**The Web Lab shows NaN and Infinity as `null`.** That is a limit of the Lab, not of JavaScript. `console.log(a)` on its own shows `null` in the Lab. Put the value in a template literal, as above, and the Lab shows the real word. A computer browser’s Console always shows `NaN` and `Infinity`."},
       {h:"Your turn 3"},
-      "A bill of 60 is split between a number of people. Type this in **Your first page**:",
-      {code:'const bill = 60;\nconst people = 4;\nconst share = bill / people;\nconsole.log(`Each person pays ${share}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "A bill of 60 is split between a number of people. Type this in the **JavaScript** tab:",
+      {code:'const bill = 60;\nconst people = 4;\nconst share = bill / people;\nconsole.log(`Each person pays ${share}`);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ol:[
-        "Press **Check**. You should see `Each person pays 15`.",
-        "Change `people` to `0` and press **Check**. You should see `Each person pays Infinity`.",
-        "Change `people` to `\"four\"` (in quotes) and press **Check**. You should see `Each person pays NaN`.",
+        "Look at the Console. You should see `Each person pays 15`.",
+        "Change `people` to `0`. You should see `Each person pays Infinity`.",
+        "Change `people` to `\"four\"` (in quotes). You should see `Each person pays NaN`.",
         "Put `people` back to `4`."
       ]}
     ]},
@@ -721,8 +720,8 @@ ICA.addUnit({
       ]},
       "This matters on real pages. Whatever someone types into a box on a page reaches JavaScript **as a string**, even when it is digits. Add 12 and 8 typed into two boxes with `+`, and you get `\"128\"` instead of 20. Convert first with `Number(…)`, then check that the result isn’t NaN. Lesson 11 does exactly this.",
       {h:"Your turn 4"},
-      "These two values came from boxes on a page, so they are strings. Type this in **Your first page**:",
-      {code:'const first = "12";\nconst second = "8";\nconsole.log(first + second);\nconsole.log(first * second);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "These two values came from boxes on a page, so they are strings. Type this in the **JavaScript** tab:",
+      {code:'const first = "12";\nconst second = "8";\nconsole.log(first + second);\nconsole.log(first * second);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"128\n96", label:"Expected Console output", mono:true},
       "Now add a third line that shows **20**: convert both values with `Number(…)` before adding. One way is `console.log(Number(first) + Number(second));`."
     ]},
@@ -762,7 +761,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use numbers for a real job, and catch the surprises. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
      {t:"Split a restaurant bill", how:[
-       "In **Your first page**, declare `const bill = 84.5;`, `const tipPercent = 10;` and `const people = 3;`.",
+       "On the Blank page, in the **JavaScript** tab, declare `const bill = 84.5;`, `const tipPercent = 10;` and `const people = 3;`.",
        "Declare `const total`, the bill plus the tip: `bill + bill * tipPercent / 100`. Log it. Expected: `92.95`.",
        "Declare `const share = total / people;` and log it. Expected: `30.983333333333334`.",
        "Log a sentence with a template literal and `toFixed(2)`. Expected: `Each person pays 30.98`.",
@@ -802,8 +801,8 @@ ICA.addUnit({
       {ex:"true\ntrue\ntrue\nfalse", label:"Console output", mono:true},
       "Capital letters come before small ones, so `\"Zebra\"` comes before `\"apple\"`. And `\"10\" < \"9\"` is true because the character \"1\" comes before \"9\". Convert to numbers before you compare amounts.",
       {h:"Your turn 1"},
-      "Predict each line, then type them in **Your first page** and press **Check**. The `!` key is on your phone keyboard’s first page of symbols.",
-      {code:'console.log(18 >= 18);\nconsole.log("18" === 18);\nconsole.log("Yes" === "yes");\nconsole.log(4 !== 4);', lang:"js", label:"Predict, then type this", weblab:"wl-first-page"},
+      "Predict each line, then type them in the **JavaScript** tab, in place of the old lines, and look at the Console. The `!` key is on your phone keyboard’s first page of symbols.",
+      {code:'console.log(18 >= 18);\nconsole.log("18" === 18);\nconsole.log("Yes" === "yes");\nconsole.log(4 !== 4);', lang:"js", label:"Predict, then type this", weblab:"wl-scratch"},
       {ex:"true\nfalse\nfalse\nfalse", label:"Expected Console output", mono:true}
     ]},
     {h:"if and else", body:[
@@ -821,7 +820,7 @@ ICA.addUnit({
       {ex:"Not too hot.", label:"Console output", mono:true},
       {tip:"**Spaces at the start of a line.** The two spaces before the lines inside a block don’t change what JavaScript does. They only show which lines belong to the block. The Web Lab doesn’t add them for you: tap the **⇥** key once to type two spaces. You may also leave them out; the code still works."},
       {h:"Your turn 2"},
-      "Type the `if`/`else` program above in **Your first page**, from top to bottom:",
+      "Type the `if`/`else` program above in the **JavaScript** tab, in place of the old lines, from top to bottom:",
       {ol:[
         "Type `const temp = 18;` and start a new line.",
         "Type `if (temp > 30) {` and start a new line.",
@@ -830,7 +829,7 @@ ICA.addUnit({
         "Tap **⇥**, type `console.log(\"Not too hot.\");` and start a new line.",
         "Type `}`."
       ]},
-      "Press **Check**. Console output should show `Not too hot.` Then change `18` to `35` and press **Check** again. You should see `Hot today.` If you see nothing, count the braces. Every `{` needs a `}`."
+      "Look at the Console. It should show `Not too hot.` Then change `18` to `35`. You should see `Hot today.` If you see a ⚠ message instead, count the braces. Every `{` needs a `}`."
     ]},
     {h:"else if: more than two choices", body:[
       "For three or more choices, put **`else if`** between `if` and `else`. Here’s a community cinema’s ticket price:",
@@ -844,7 +843,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t2u4a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="45" y="8" width="130" height="28" rx="14" stroke-width="1.5"/><text x="110" y="27" text-anchor="middle">const age = 70</text><path class="d-ink" d="M110,36 L110,50" stroke-width="2" marker-end="url(#t2u4a3)"/><path class="d-lup" d="M40,80 L110,54 L180,80 L110,106 Z" stroke-width="2"/><text x="110" y="85" text-anchor="middle">age &lt; 12?</text><path class="d-ink" d="M180,80 L226,80" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="203" y="72" text-anchor="middle">yes</text><rect class="d-soft" x="230" y="66" width="100" height="28" rx="5" stroke-width="1.5"/><text x="280" y="85" text-anchor="middle">price = 4</text><path class="d-ink" d="M110,106 L110,134" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="118" y="124">no</text><path class="d-lup" d="M40,164 L110,138 L180,164 L110,190 Z" stroke-width="2"/><text x="110" y="169" text-anchor="middle">age &gt;= 65?</text><path class="d-ink" d="M180,164 L226,164" stroke-width="2.5" marker-end="url(#t2u4a3)"/><text class="s" x="203" y="156" text-anchor="middle">yes</text><rect class="d-sage" x="230" y="150" width="100" height="28" rx="5" stroke-width="2.5"/><text x="280" y="169" text-anchor="middle">price = 6</text><path class="d-ink" d="M110,190 L110,218" stroke-width="2" marker-end="url(#t2u4a3)"/><text class="s" x="118" y="208">no</text><rect class="d-soft" x="50" y="222" width="120" height="28" rx="5" stroke-width="1.5"/><text x="110" y="241" text-anchor="middle">else: price = 10</text><text class="s" x="10" y="276">Checks run top to bottom. The first true one</text><text class="s" x="10" y="292">wins; the rest are skipped. Age 70 gets 6.</text></svg>', alt:"A flowchart. Start: const age = 70. First diamond asks age less than 12. Yes leads to price = 4. No leads down to a second diamond asking age greater than or equal to 65. Yes leads to price = 6, which is highlighted. No leads down to else: price = 10. A note says checks run top to bottom. The first true one wins and the rest are skipped, so age 70 gets 6.", cap:"An `if … else if … else` chain is a set of questions asked in order."},
       {warn:"Order matters. If the first condition were `age >= 12` (adults and seniors), a 70-year-old would match it first, and the senior check below it would never be reached. Put the narrowest cases first."},
       {h:"Your turn 3"},
-      "Type the ticket program in **Your first page**. Type from top to bottom, and tap **⇥** before each line inside a block. Then test it with four ages, changing only line 1 each time:",
+      "Type the ticket program in the **JavaScript** tab. Type from top to bottom, and tap **⇥** before each line inside a block. Then test it with four ages, changing only line 1 each time:",
       {table:[
         ["`age` on line 1","Expected Console output"],
         ["`70`","`Ticket: 6`"],
@@ -875,7 +874,7 @@ ICA.addUnit({
       "`if (nickname)` reads as “if there is a nickname”. The empty string is falsy, so the `else` block runs.",
       {warn:"The zero trap: if someone orders `0` plates, `if (plates)` treats it like “no answer”, because 0 is falsy. When 0 is a real answer, compare on purpose: `if (plates >= 0)`."},
       {h:"Your turn 4"},
-      "Type the nickname program in **Your first page** and press **Check**: you should see `Hi, friend`. Then try two changes, one at a time:",
+      "Type the nickname program in the **JavaScript** tab: the Console should show `Hi, friend`. Then try two changes, one at a time:",
       {ol:[
         "Change the first line to `const nickname = \"Kiki\";`. Expected: `Hi, Kiki`.",
         "Change it to `const nickname = \"0\";`. Expected: `Hi, 0`. The string `\"0\"` isn’t empty, so it is truthy, even though the number 0 is falsy."
@@ -923,7 +922,7 @@ ICA.addUnit({
    apply:{intro:"Write two decision programs and test them at their edges. Both work in the Web Lab on a phone.", tasks:[
      {t:"Your own price rules", how:[
        "Invent a pricing rule with three cases, for example a bus fare or a workshop: children, adults and a discount group.",
-       "In **Your first page**, write `const age = …;` and an `if … else if … else` chain that sets `let price`. Log the price with a template literal.",
+       "On the Blank page, in the **JavaScript** tab, write `const age = …;` and an `if … else if … else` chain that sets `let price`. Log the price with a template literal.",
        "Test at least four ages, including the exact edges of your rules (such as 12 and 65). Change only the first line each time.",
        "Swap the order of two conditions, and see whether any age now gets the wrong price. Swap them back."
      ], write:"Paste your program. Which ages did you test, and did any edge give a surprise?"},
@@ -964,8 +963,8 @@ ICA.addUnit({
       "Why start at 0? The index says **how far from the start** an item is. The first item is 0 steps along.",
       {tip:"**In the Web Lab**, a whole array is shown as `[\"Amara\",\"Kenji\",\"Lucía\"]`, with no spaces. A computer browser’s Console shows it a little differently, but it is the same array. The `[` and `]` keys are on the second page of symbols on most Android keyboards (**=\\<**)."},
       {h:"Your turn 1"},
-      "Type this in **Your first page**, between `<script>` and `<\/script>`, and press **Check**:",
-      {code:'const plants = ["basil", "mint", "fern"];\nconsole.log(plants[2]);\nplants.push("sage");\nconsole.log(plants.length);\nconsole.log(plants);\nconsole.log(plants.includes("rose"));', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "Type this in the **JavaScript** tab, in place of the old lines, and look at the Console:",
+      {code:'const plants = ["basil", "mint", "fern"];\nconsole.log(plants[2]);\nplants.push("sage");\nconsole.log(plants.length);\nconsole.log(plants);\nconsole.log(plants.includes("rose"));', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"fern\n4\n[\"basil\",\"mint\",\"fern\",\"sage\"]\nfalse", label:"Expected Console output", mono:true},
       "Now log `plants[0]` and `plants[plants.length - 1]`. You should see `basil` and `sage`."
     ]},
@@ -986,7 +985,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t2u4a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">prices = [3.5, 2, 4.25]</text><rect class="d-gold" x="10" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="60" y="49" text-anchor="middle">3.5</text><rect class="d-gold" x="120" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="170" y="49" text-anchor="middle">2</text><rect class="d-gold" x="230" y="28" width="100" height="32" rx="4" stroke-width="1.5"/><text x="280" y="49" text-anchor="middle">4.25</text><text class="s" x="60" y="76" text-anchor="middle">index 0</text><text class="s" x="170" y="76" text-anchor="middle">index 1</text><text class="s" x="280" y="76" text-anchor="middle">index 2</text><text class="s" x="10" y="98">length is 3, so the last index is 2</text><path class="d-lup" d="M30,150 L120,122 L210,150 L120,178 Z" stroke-width="2"/><text x="120" y="155" text-anchor="middle">another item?</text><path class="d-ink" d="M120,178 L120,206" stroke-width="2" marker-end="url(#t2u4a4)"/><text class="s" x="128" y="198">yes</text><rect class="d-sage" x="30" y="210" width="180" height="48" rx="6" stroke-width="2"/><text x="120" y="230" text-anchor="middle">price = next item</text><text x="120" y="249" text-anchor="middle">run the { } block</text><path class="d-ink" d="M30,234 L14,234 L14,150 L26,150" stroke-width="2" marker-end="url(#t2u4a4)"/><path class="d-ink" d="M210,150 L246,150" stroke-width="2" marker-end="url(#t2u4a4)"/><text class="s" x="228" y="142" text-anchor="middle">no</text><rect class="d-panel" x="250" y="134" width="80" height="32" rx="6" stroke-width="1.5"/><text x="290" y="155" text-anchor="middle">carry on</text><text class="s" x="10" y="286">The block runs once per item: three times here.</text></svg>', alt:"Top: an array of three prices, 3.5, 2 and 4.25, in boxes labeled index 0, index 1 and index 2. A note says length is 3, so the last index is 2. Below is a loop flowchart. A diamond asks another item? Yes leads to a box saying price = next item, run the block, with an arrow looping back to the diamond. No leads to carry on.", cap:"A `for...of` loop asks “another item?” before every round, and stops when the answer is no."},
       "You will often see a shorter way to write the running total: `total += price;` means the same as `total = total + price;`. Both are fine.",
       {h:"Your turn 2"},
-      "Type the basket program in **Your first page**, from top to bottom, and type the closing `}` last. (Why this order matters is explained at the end of the lesson.) Use your own four prices. Before you press **Check**, trace it on paper with a table like the one above. Your last `total` should match the Console output."
+      "Type the basket program in the **JavaScript** tab, from top to bottom, and type the closing `}` last. (Why this order matters is explained at the end of the lesson.) Use your own four prices. Before you type the last line, trace it on paper with a table like the one above. Your last `total` should match the Console."
     ]},
     {h:"The classic for loop", body:[
       "Sometimes you need the position number too, for example to number the steps of a recipe. The **classic `for` loop** has three parts in its brackets, separated by semicolons:",
@@ -1000,9 +999,9 @@ ICA.addUnit({
       "Inside the block, `steps[i]` is the item at position `i`, and `i + 1` turns 0, 1, 2 into the human numbers 1, 2, 3.",
       "The condition is `i < steps.length`, not `<=`. With `<=`, the loop would also run with `i` equal to 3, and log `4. undefined`. This is the classic **[[off-by-one|off-by-one]]** mistake: one round too many, or one too few.",
       {h:"Your turn 3"},
-      "Type the numbered steps in **Your first page**, from top to bottom, with your own four recipe steps. Press **Check**: you should see four numbered lines. Then make the off-by-one mistake on purpose:",
+      "Type the numbered steps in the **JavaScript** tab, from top to bottom, with your own four recipe steps. The Console should show four numbered lines. Then make the off-by-one mistake on purpose:",
       {ol:[
-        "Change `<` to `<=` in the loop’s brackets. Press **Check**. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”, so the Lab shows it here.)",
+        "Change `<` to `<=` in the loop’s brackets. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”.)",
         "Change `<=` back to `<`."
       ]}
     ]},
@@ -1023,8 +1022,8 @@ ICA.addUnit({
       ]},
       "The line `seedlings = seedlings * 2;` is the one that **moves toward the end**. Each round, `seedlings` grows, so one day `seedlings < 100` becomes false.",
       {h:"Your turn 4"},
-      "A savings jar starts with 10 and grows by 15 each week. How many weeks until it holds at least 100? First, trace it on paper. Then type this in **Your first page**, **from top to bottom, closing `}` last**:",
-      {code:'let jar = 10;\nlet weeks = 0;\nwhile (jar < 100) {\n  jar = jar + 15;\n  weeks = weeks + 1;\n}\nconsole.log(`${weeks} weeks, ${jar} in the jar`);', lang:"js", label:"Trace first, then type this", weblab:"wl-first-page"},
+      "A savings jar starts with 10 and grows by 15 each week. How many weeks until it holds at least 100? First, trace it on paper. Then type this in the **JavaScript** tab, **from top to bottom, closing `}` last**:",
+      {code:'let jar = 10;\nlet weeks = 0;\nwhile (jar < 100) {\n  jar = jar + 15;\n  weeks = weeks + 1;\n}\nconsole.log(`${weeks} weeks, ${jar} in the jar`);', lang:"js", label:"Trace first, then type this", weblab:"wl-scratch"},
       {h:"Answer to Your turn 4"},
       {table:[
         ["Week","`jar` at the end","Still under 100?"],
@@ -1041,7 +1040,7 @@ ICA.addUnit({
       "A loop stops only when its condition becomes false. If nothing inside the loop moves toward the end, it runs forever. This is an **infinite loop**. **Don’t type this one**; just read it:",
       {code:'// Do NOT type or run this: it never stops\nlet count = 0;\nwhile (count < 5) {\n  console.log(count);\n  // forgot: count = count + 1;\n}', lang:"js", label:"An infinite loop (read only)"},
       "`count` stays 0, so `count < 5` is true forever. The page freezes, because the browser is busy with your loop and can’t do anything else.",
-      {warn:"**Why the Web Lab needs care.** The Lab runs your code by itself as you type, and it saves your code. It catches obvious endless loops, like the one above, and doesn’t run them. But it can’t catch every one. A loop it misses freezes the page, and because the code was saved, the page can freeze again when you open it. So: type loops **from top to bottom, closing `}` last**, and never delete the line that moves a finished loop toward its end. While the closing `}` is missing, the code can’t run at all, so it can’t freeze."},
+      {warn:"**Why the Web Lab needs care.** The Lab runs your code by itself as you type, and it saves your code. It catches obvious endless loops, like the one above, and doesn’t run them. If another loop runs for more than 1.5 seconds, the Lab stops it, and the Console shows a ⚠ message with the loop’s line and what to check. Still, type loops **from top to bottom, closing `}` last**, and never delete the line that moves a finished loop toward its end. While the closing `}` is missing, the code can’t run at all, so a half-typed loop can’t run forever."},
       "Three checks keep you safe when you write a loop:",
       {list:[
         "**Prefer `for...of`** for arrays. It stops by itself when the items run out.",
@@ -1092,7 +1091,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Write loops of your own and check them against a trace. Both tasks work in the Web Lab on a phone. Type every loop from top to bottom, closing `}` last.", tasks:[
      {t:"Your shopping total", how:[
-       "In **Your first page**, make an array of five prices from a real shopping trip or receipt.",
+       "On the Blank page, in the **JavaScript** tab, make an array of five prices from a real shopping trip or receipt.",
        "Add them up with `for...of` and a running total. Log the total with `toFixed(2)`.",
        "Trace the loop on paper first, and compare your last row with the Console output.",
        "Use `push` to add a sixth price **before** the loop, and check that the total changes by that amount."
@@ -1132,7 +1131,7 @@ ICA.addUnit({
       ]},
       "Functions also give an idea a **name**. A line like `splitBill(60, 4)` says what it does. The details are in one place, so a fix there fixes every use.",
       {h:"Your turn 1"},
-      "Type the `greet` program in **Your first page**, from top to bottom, and press **Check**. You should see the two greetings. Then add a third call with your own name, and check that a third line appears. Finally, delete both `greet(…)` calls: Console output should be empty, because declaring a function doesn’t run it."
+      "Type the `greet` program in the **JavaScript** tab, in place of the old lines, from top to bottom. The Console should show the two greetings. Then add a third call with your own name, and check that a third line appears. Finally, delete both `greet(…)` calls: the Console should say **(nothing printed yet)**, because declaring a function doesn’t run it."
     ]},
     {h:"Parameters and arguments", body:[
       "A **parameter** is a placeholder name in the function’s definition. An **argument** is the actual value you pass in when you call it. When the function runs, each parameter takes the value of the matching argument, **by position**: first to first, second to second.",
@@ -1143,11 +1142,11 @@ ICA.addUnit({
       {code:'function welcome(person = "friend") {\n  console.log(`Welcome, ${person}!`);\n}\nwelcome();\nwelcome("Mei");', lang:"js", label:"A default value"},
       {ex:"Welcome, friend!\nWelcome, Mei!", label:"Console output", mono:true},
       {h:"Your turn 2"},
-      "Write this one yourself in **Your first page**. A function `ticketCost(price, count)` logs the price times the count.",
+      "Write this one yourself in the **JavaScript** tab. A function `ticketCost(price, count)` logs the price times the count.",
       {ol:[
         "Declare the function with two parameters. In its body, log `price * count`.",
         "Call it three times: `ticketCost(8, 3)`, `ticketCost(12, 2)` and `ticketCost(5, 10)`.",
-        "Press **Check**. Expected: `24`, `24` and `50`.",
+        "Look at the Console. Expected: `24`, `24` and `50`.",
         "Give `count` a default of 1: write `count = 1` in the brackets. Add the call `ticketCost(8)`. Expected: a fourth line, `8`."
       ]}
     ]},
@@ -1161,16 +1160,16 @@ ICA.addUnit({
       {code:'function doubleAndLog(n) {\n  console.log(n * 2);\n}\nfunction double(n) {\n  return n * 2;\n}\n\nconst a = doubleAndLog(5);\nconst b = double(5);\nconsole.log(`a is ${a}`);\nconsole.log(`b is ${b}`);', lang:"js", label:"Logging is not returning"},
       {ex:"10\na is undefined\nb is 10", label:"Console output", mono:true},
       "`doubleAndLog(5)` shows 10 to a person, then gives back nothing, so `a` is `undefined`. `double(5)` shows nothing, but hands 10 back, so `b` is 10. `console.log` is for people; `return` is for the program. A function with no `return` gives back `undefined`: that is the answer to the **Guess first** question.",
-      {tip:"The templates above use `${a}` so you can see `undefined` in the Web Lab, which shows a bare `undefined` as an empty line. Anything after a `return` in the same block never runs."},
+      {tip:"Anything after a `return` in the same block never runs."},
       {h:"Your turn 3"},
-      "In **Your first page**, replace the lines between `<script>` and `<\/script>` with this broken function, and press **Check**:",
-      {code:'function areaOf(width, height) {\n  width * height;\n}\nconst area = areaOf(3, 5);\nconsole.log(`Area: ${area}`);\nconsole.log(`Twice: ${area * 2}`);', lang:"js", label:"Type this (broken on purpose)", weblab:"wl-first-page"},
-      "You should see `Area: undefined` and `Twice: NaN`. The function worked out 15, but didn’t return it, and `undefined * 2` is NaN. Now add the word `return` at the start of line 2 and press **Check** again. Expected: `Area: 15` and `Twice: 30`."
+      "In the **JavaScript** tab, delete the old lines and type this broken function:",
+      {code:'function areaOf(width, height) {\n  width * height;\n}\nconst area = areaOf(3, 5);\nconsole.log(`Area: ${area}`);\nconsole.log(`Twice: ${area * 2}`);', lang:"js", label:"Type this (broken on purpose)", weblab:"wl-scratch"},
+      "You should see `Area: undefined` and `Twice: NaN`. The function worked out 15, but didn’t return it, and `undefined * 2` is NaN. Now add the word `return` at the start of line 2. Expected: `Area: 15` and `Twice: 30`."
     ]},
     {h:"Scope: where names can be seen", body:[
       "Variables created inside a function exist only inside it. The part of the code where a name can be used is called its **[[js-scope|scope]]**:",
-      {code:'function addShipping(price) {\n  const fee = 4;\n  return price + fee;\n}\nconsole.log(addShipping(20));\nconsole.log(fee);', lang:"js", label:"A variable that stays inside", weblab:"wl-js-input"},
-      {ex:"24\nJavaScript · line 6\nReferenceError: fee is not defined", label:"What the error page shows", mono:true},
+      {code:'function addShipping(price) {\n  const fee = 4;\n  return price + fee;\n}\nconsole.log(addShipping(20));\nconsole.log(fee);', lang:"js", label:"A variable that stays inside", weblab:"wl-scratch"},
+      {ex:"24\nJavaScript · line 6\nReferenceError: fee is not defined", label:"What Check my code shows", mono:true},
       "`fee` was created inside `addShipping`, so outside it, the name doesn’t exist. `let` and `const` are also limited to the **block** (the `{ }`) they’re created in, including the blocks of `if` and of loops.",
       "Code inside a function **can** see variables from outside it, though:",
       {code:'const taxRate = 0.1;\n\nfunction withTax(price) {\n  return price + price * taxRate;\n}\nconsole.log(withTax(20));', lang:"js", label:"Seeing outward"},
@@ -1178,8 +1177,8 @@ ICA.addUnit({
       "Think of one-way windows: you can look out from inside a room, but not into it from outside. This protects you. Two functions can each have a variable called `total` without getting in each other’s way. Keep variables in the smallest scope that works, and pass values in as arguments.",
       {h:"Your turn 4"},
       {ol:[
-        "On your error page (**Read what someone types**), delete the old lines and type the `addShipping` program above. Press **Check**. You should see `24` under Console output and the ReferenceError on line 6.",
-        "Fix line 6 so it shows the shipping price for an order of 35 instead: `console.log(addShipping(35));`. Press **Check**. Expected: no error, and `24` and `39`."
+        "In the **JavaScript** tab, delete the old lines and type the `addShipping` program above. Tap **Check my code**. You should see the ReferenceError on line 6, and `24` under Console output.",
+        "Fix line 6 so it shows the shipping price for an order of 35 instead: `console.log(addShipping(35));`. Expected: no ⚠ message, and `24` and `39` in the Console."
       ]}
     ]},
     {h:"Arrow functions", body:[
@@ -1194,7 +1193,7 @@ ICA.addUnit({
       ]},
       "For now, treat arrow functions and `function` declarations as two ways of writing the same idea. They differ in a few advanced ways that this unit doesn’t need.",
       {h:"Your turn 5"},
-      "In **Your first page**, delete the old lines between `<script>` and `<\/script>` first. (A name can be declared only once in a script. If your old `function ticketCost` is still there, the new `const ticketCost` is a SyntaxError, and **Your first page** shows no output at all.) Then write an arrow function `const square = (n) => …;` that returns `n` times `n`. Log `square(4)` and `square(9)`. Expected: `16` and `81`. Then write `ticketCost` from Your turn 2 again, this time as an arrow function that **returns** the cost, and log `ticketCost(8, 3)`. Expected: `24`."
+      "In the **JavaScript** tab, delete the old lines first. (A name can be declared only once in a script. If your old `function ticketCost` is still there, the new `const ticketCost` is a SyntaxError, and the Console shows only a ⚠ message.) Then write an arrow function `const square = (n) => …;` that returns `n` times `n`. Log `square(4)` and `square(9)`. Expected: `16` and `81`. Then write `ticketCost` from Your turn 2 again, this time as an arrow function that **returns** the cost, and log `ticketCost(8, 3)`. Expected: `24`."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1266,8 +1265,8 @@ ICA.addUnit({
       ]},
       "The values can be anything: strings, numbers, booleans, even arrays: `{ name: \"Sione\", skills: [\"guitar\", \"first aid\"] }`.",
       {h:"Your turn 1"},
-      "In **Your first page**, between `<script>` and `<\/script>`, type an object about a plant:",
-      {code:'const plant = {\n  name: "Basil",\n  waterPerWeek: 3,\n  indoor: true\n};\nconsole.log(plant.name);\nconsole.log(plant.waterPerWeek * 4);\nconsole.log(plant["indoor"]);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, in place of the old lines, type an object about a plant:",
+      {code:'const plant = {\n  name: "Basil",\n  waterPerWeek: 3,\n  indoor: true\n};\nconsole.log(plant.name);\nconsole.log(plant.waterPerWeek * 4);\nconsole.log(plant["indoor"]);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Basil\n12\ntrue", label:"Expected Console output", mono:true},
       "Then add a fourth property of your own, such as `color: \"green\"` (remember the comma after `true`), and log it with dot notation."
     ]},
@@ -1281,8 +1280,8 @@ ICA.addUnit({
         "`book` is a `const`, but its properties can still change. As with arrays, `const` only fixes which object the name points to."
       ]},
       {h:"Your turn 2"},
-      "Add these three lines under your plant code from Your turn 1, and press **Check**:",
-      {code:'plant.waterPerWeek = 2;\nplant.potSize = "medium";\nconsole.log(`${plant.name}: water ${plant.waterPerWeek} times, ${plant.potsize} pot`);', lang:"js", label:"Add these lines", weblab:"wl-first-page"},
+      "Add these three lines under your plant code from Your turn 1, and look at the Console:",
+      {code:'plant.waterPerWeek = 2;\nplant.potSize = "medium";\nconsole.log(`${plant.name}: water ${plant.waterPerWeek} times, ${plant.potsize} pot`);', lang:"js", label:"Add these lines", weblab:"wl-scratch"},
       "You should see `Basil: water 2 times, undefined pot`. Find the typo (look at the capital letters) and fix it. Expected: `Basil: water 2 times, medium pot`."
     ]},
     {h:"Methods", body:[
@@ -1297,8 +1296,8 @@ ICA.addUnit({
       "You will often see a shorter way to write the same method. Both mean exactly the same thing:",
       {code:'add: function () { … }   // the long form\nadd() { … }              // the short form', lang:"js", label:"Two ways to write a method"},
       {h:"Your turn 3"},
-      "In **Your first page**, type this object, which has a method that returns a sentence:",
-      {code:'const book = {\n  title: "Atlas",\n  pages: 120,\n  describe: function () {\n    return `${this.title} has ${this.pages} pages.`;\n  }\n};\nconsole.log(book.describe());\nbook.pages = 150;\nconsole.log(book.describe());', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, in place of the old lines, type this object, which has a method that returns a sentence:",
+      {code:'const book = {\n  title: "Atlas",\n  pages: 120,\n  describe: function () {\n    return `${this.title} has ${this.pages} pages.`;\n  }\n};\nconsole.log(book.describe());\nbook.pages = 150;\nconsole.log(book.describe());', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Atlas has 120 pages.\nAtlas has 150 pages.", label:"Expected Console output", mono:true},
       "The method reads `this.pages` each time it is called, so after the change it gives the new number. Now rewrite `describe: function () {` in the short form, `describe() {`, and check that the output is the same."
     ]},
@@ -1309,8 +1308,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 312"><text x="10" y="18">loans: an array of three objects</text><rect class="d-gold" x="10" y="28" width="320" height="36" rx="6" stroke-width="1.5"/><text class="s" x="22" y="51">index 0</text><text class="s mono" x="90" y="51">title: "Atlas"   days: 7</text><rect class="d-sage" x="10" y="72" width="320" height="36" rx="6" stroke-width="2.5"/><text class="s" x="22" y="95">index 1</text><text class="s mono" x="90" y="95">title: "Poems"   days: 21</text><rect class="d-sage" x="10" y="116" width="320" height="36" rx="6" stroke-width="2.5"/><text class="s" x="22" y="139">index 2</text><text class="s mono" x="90" y="139">title: "Recipes" days: 14</text><text x="10" y="180">Each round, loan is one whole object:</text><rect class="d-panel" x="10" y="190" width="320" height="48" rx="6" stroke-width="1.5"/><text class="s mono" x="22" y="210">loan.days &gt; 10 ?</text><text class="s" x="22" y="228">7: no · 21: yes · 14: yes</text><text x="10" y="264">longLoans = 2</text><text class="s" x="10" y="286">The two green rows matched. The index finds an</text><text class="s" x="10" y="302">object; the property name finds a value in it.</text></svg>', alt:"Three rows, labeled index 0, 1 and 2. Row 0: title Atlas, days 7. Row 1: title Poems, days 21. Row 2: title Recipes, days 14. Rows 1 and 2 are highlighted green. Below: each round, loan is one whole object, and the test loan.days > 10 gives 7: no, 21: yes, 14: yes. Result: longLoans = 2. A note says the index finds an object, and the property name finds a value in it.", cap:"An array of objects: the index answers “which one?”, and the property answers “which part of it?”."},
       "Each time round, `loan` is one whole object, so `loan.days` and `loan.title` read that object’s properties. This pattern (loop, check, then count or list) appears in almost every program.",
       {h:"Your turn 4"},
-      "In **Your first page**, make an array of four plants, each an object with `name` and `water` (glasses per week). Type from top to bottom, closing `}` last:",
-      {code:'const plants = [\n  { name: "Basil", water: 2 },\n  { name: "Fern", water: 5 },\n  { name: "Cactus", water: 0 },\n  { name: "Mint", water: 3 }\n];\nlet total = 0;\nfor (const p of plants) {\n  total = total + p.water;\n}\nconsole.log(`Glasses per week: ${total}`);', lang:"js", label:"Type this", weblab:"wl-first-page"},
+      "In the **JavaScript** tab, in place of the old lines, make an array of four plants, each an object with `name` and `water` (glasses per week). Type from top to bottom, closing `}` last:",
+      {code:'const plants = [\n  { name: "Basil", water: 2 },\n  { name: "Fern", water: 5 },\n  { name: "Cactus", water: 0 },\n  { name: "Mint", water: 3 }\n];\nlet total = 0;\nfor (const p of plants) {\n  total = total + p.water;\n}\nconsole.log(`Glasses per week: ${total}`);', lang:"js", label:"Type this", weblab:"wl-scratch"},
       {ex:"Glasses per week: 10", label:"Expected Console output", mono:true},
       "Now add an `if` inside the loop so that it also logs the name of every plant that needs more than 2 glasses. Expected, before the total: `Fern` and `Mint`."
     ]},
@@ -1353,7 +1352,7 @@ ICA.addUnit({
      {t:"An array of objects of your choice", how:[
        "Pick a small list: books you want to read, plants, a club’s events, a week of meals.",
        "Make an array of at least four objects, each with the same two or three properties (for example `title`, `pages`, `finished`).",
-       "Loop over it with `for...of` and log one line per item using a template literal. Keep it to six lines or fewer, because the Lab shows only the last six.",
+       "Loop over it with `for...of` and log one line per item using a template literal.",
        "Add an `if` to count the items that match a condition (unfinished books, events this month), and log the count.",
        "Change one object’s property before the loop, and check that the count changes."
      ], write:"Paste your array and the output."}
@@ -1390,32 +1389,35 @@ ICA.addUnit({
         ["`\"#hours\"`","The element with `id=\"hours\"` (hash = id)"],
         ["`\"nav a\"`","The first link inside a `<nav>`"]
       ]},
-      "Once you have found an element, its **`textContent`** property is the text inside it. Set `textContent` to a new string, and the page changes:",
-      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p id="hours">Opening hours coming soon.</p>\n<script>\nconst hours = document.querySelector("#hours");\nhours.textContent = "Open Saturday, 9 to 5";\nconsole.log(hours.textContent);\nconsole.log(document.querySelector("#hour"));\n<\/script>', lang:"html", label:"Find and change", weblab:"wl-first-page"},
+      "Once you have found an element, its **`textContent`** property is the text inside it. Set `textContent` to a new string, and the page changes. On the Blank page, the HTML goes in the **HTML** tab and the script in the **JavaScript** tab. The Lab runs the JavaScript tab at the very end of the page, after all your HTML.",
+      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p id="hours">Opening hours coming soon.</p>', lang:"html", label:"Find and change: the HTML tab"},
+      {code:'const hours = document.querySelector("#hours");\nhours.textContent = "Open Saturday, 9 to 5";\nconsole.log(hours.textContent);\nconsole.log(document.querySelector("#hour"));', lang:"js", label:"Find and change: the JavaScript tab", weblab:"wl-scratch"},
       {ex:"Open Saturday, 9 to 5\nnull", label:"Console output", mono:true},
       {list:[
-        "Line 5 finds the paragraph whose id is `hours`, and stores it in `const hours`.",
-        "Line 6 replaces its text. The Preview now says **Open Saturday, 9 to 5**.",
-        "Line 8 looks for `#hour`, a typo. Nothing matches, so `querySelector` gives back **`null`**: “deliberately nothing”, from Lesson 3."
+        "Line 1 of the script finds the paragraph whose id is `hours`, and stores it in `const hours`.",
+        "Line 2 replaces its text. The Preview now says **Open Saturday, 9 to 5**.",
+        "Line 4 looks for `#hour`, a typo. Nothing matches, so `querySelector` gives back **`null`**: “deliberately nothing”, from Lesson 3."
       ]},
       "`null` itself is not an error. The error comes on the next line that **uses** it, for example `null.textContent = …`. That gives `TypeError: Cannot set properties of null (setting 'textContent')`. Most often the cause is a typo in the selector: ids and classes must match exactly, capitals included.",
       {h:"Your turn 1"},
       {ol:[
-        "Open **Your first page**. Add a third line under the paragraph: `<p id=\"hours\">Opening hours coming soon.</p>`.",
-        "Replace the script lines with lines 5 to 8 above. Look at the **Preview** as you type: when line 6 is complete, the text changes.",
-        "Press **Check**. Console output should show `Open Saturday, 9 to 5` and `null`.",
-        "Change `\"#hours\"` on line 5 to `\"#Hours\"`, with a capital H. The Preview goes back to **Opening hours coming soon.**, and Console output is empty: `hours` is `null`, so line 6 stopped the script. Put the small h back."
+        "Open the **Blank page**. In the **HTML** tab, keep the heading and the paragraph, and add a third line under them: `<p id=\"hours\">Opening hours coming soon.</p>`.",
+        "In the **JavaScript** tab, delete the old lines and type the four lines of the script. Look at the **Preview** as you type: when line 2 is complete, the text changes.",
+        "The Console should show `Open Saturday, 9 to 5` and `null`.",
+        "Change `\"#hours\"` on line 1 to `\"#Hours\"`, with a capital H. The Preview goes back to **Opening hours coming soon.**, and the Console shows only a ⚠ TypeError: `hours` is `null`, so line 2 stopped the script. Put the small h back."
       ]},
       {h:"Finding every match"},
       "`document.querySelectorAll(…)` gives back **all** the matching elements, in a list that you can loop over with `for...of`:",
-      {code:'<ul>\n  <li class="crop">Beans</li>\n  <li class="crop">Kale</li>\n  <li class="crop">Leeks</li>\n</ul>\n<script>\nconst crops = document.querySelectorAll(".crop");\nconsole.log(crops.length);\nfor (const crop of crops) {\n  console.log(crop.textContent);\n}\n<\/script>', lang:"html", label:"querySelectorAll", weblab:"wl-first-page"},
+      {code:'<ul>\n  <li class="crop">Beans</li>\n  <li class="crop">Kale</li>\n  <li class="crop">Leeks</li>\n</ul>', lang:"html", label:"querySelectorAll: the HTML tab"},
+      {code:'const crops = document.querySelectorAll(".crop");\nconsole.log(crops.length);\nfor (const crop of crops) {\n  console.log(crop.textContent);\n}', lang:"js", label:"querySelectorAll: the JavaScript tab", weblab:"wl-scratch"},
       {ex:"3\nBeans\nKale\nLeeks", label:"Console output", mono:true},
       {h:"Your turn 2"},
-      "In **Your first page**, keep the heading and the first paragraph. Add the list above under them, with the script, and press **Check**. Expected: the output above. Then add a fourth crop, `<li class=\"crop\">Peas</li>`, and check that the count and the list both change."
+      "In the **HTML** tab, keep the heading and the first paragraph, and add the list under them. In the **JavaScript** tab, type the script in place of the old lines, closing `}` last. Expected: the output above. Then add a fourth crop, `<li class=\"crop\">Peas</li>`, and check that the count and the list both change."
     ]},
     {h:"Changing text, safely", body:[
       "There is a second way to change what an element shows: **`innerHTML`**. It reads the string you give it **as HTML**, and builds elements from it. With fixed HTML that you wrote yourself, that’s useful. With anything a person typed, it is dangerous:",
-      {code:'<p id="note1">Note 1</p>\n<p id="note2">Note 2</p>\n<script>\n// Imagine a visitor typed this into a name box:\nconst typed = \'<img src="x" onerror="alert(1)">\';\ndocument.querySelector("#note1").textContent = typed;\ndocument.querySelector("#note2").innerHTML = typed;\nconsole.log("done");\n<\/script>', lang:"html", label:"Why innerHTML is risky", weblab:"wl-first-page"},
+      {code:'<p id="note1">Note 1</p>\n<p id="note2">Note 2</p>', lang:"html", label:"Why innerHTML is risky: the HTML tab"},
+      {code:'// Imagine a visitor typed this into a name box:\nconst typed = \'<img src="x" onerror="alert(1)">\';\ndocument.querySelector("#note1").textContent = typed;\ndocument.querySelector("#note2").innerHTML = typed;\nconsole.log("done");', lang:"js", label:"Why innerHTML is risky: the JavaScript tab", weblab:"wl-scratch"},
       {ex:"done\nalert: 1", label:"Console output in the Web Lab", mono:true},
       {list:[
         "`textContent` shows the visitor’s typing as plain characters: you see the whole `<img …>` text on the page. Nothing runs.",
@@ -1424,7 +1426,7 @@ ICA.addUnit({
       "This attack is called **[[js-xss|cross-site scripting (XSS)]]**: getting a site to run code that someone else wrote. MDN calls `innerHTML` “probably the most common vector” for it, meaning the most common way in. If a site shows comments, reviews or names with `innerHTML`, one visitor can plant code that runs in every other visitor’s browser, with their login.",
       {key:"For text, use `textContent`. It is safe with anything, because it never treats text as HTML. Use `innerHTML` only with fixed HTML that you wrote yourself, never with anything from a person or another site."},
       {h:"Your turn 3"},
-      "In **Your first page**, keep the heading and the first paragraph, and add the two notes and the script above. (The single quotes `'` around the typed text let it contain double quotes.) Press **Check**. You should see the `<img …>` text in the Preview where note 1 was, a small broken-image icon where note 2 was, and `done` and `alert: 1` under Console output. Then change `innerHTML` to `textContent` on line 7: now both notes show plain text, and `alert: 1` is gone."
+      "In the **HTML** tab, keep the heading and the first paragraph, and add the two notes under them. In the **JavaScript** tab, type the script in place of the old lines. (The single quotes `'` around the typed text let it contain double quotes.) You should see the `<img …>` text in the Preview where note 1 was, a small broken-image icon where note 2 was, and `done` and `alert: 1` in the Console. Then change `innerHTML` to `textContent` on line 4 of the script: now both notes show plain text, and `alert: 1` is gone."
     ]},
     {h:"Changing looks with classList", body:[
       "To change how something looks, the clean way is to define the look in **CSS**, as a class, and let JavaScript switch the class on or off. Every element has a `classList` with four methods:",
@@ -1435,20 +1437,23 @@ ICA.addUnit({
         ["`toggle(\"name\")`","Puts it on if it’s off, and takes it off if it’s on"],
         ["`contains(\"name\")`","Asks whether it’s on: `true` or `false`. Changes nothing"]
       ]},
-      {code:'<style>\n  .highlight { background: gold; }\n</style>\n<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p id="hours">Open Saturday, 9 to 5</p>\n<script>\nconst hours = document.querySelector("#hours");\nhours.classList.add("highlight");\nconsole.log(hours.classList.contains("highlight"));\n<\/script>', lang:"html", label:"Switching a class", weblab:"wl-first-page"},
+      {code:'.highlight { background: gold; }', lang:"css", label:"Switching a class: the CSS tab"},
+      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>\n<p id="hours">Open Saturday, 9 to 5</p>', lang:"html", label:"Switching a class: the HTML tab"},
+      {code:'const hours = document.querySelector("#hours");\nhours.classList.add("highlight");\nconsole.log(hours.classList.contains("highlight"));', lang:"js", label:"Switching a class: the JavaScript tab", weblab:"wl-scratch"},
       {ex:"true", label:"Console output", mono:true},
       "Class names in `classList` have **no dot**: it’s `\"highlight\"`, not `\".highlight\"`. The dot belongs only in CSS and in selectors.",
       "Keeping the look in CSS and the behavior in JavaScript means you can change the gold to green without touching the script. You can also set a style directly, as in `hours.style.color = \"red\"`, but that scatters design decisions through your code.",
       {h:"Your turn 4"},
-      "Type the page above in **Your first page**, with the `<style>` element at the very top. Press **Check**: the hours line has a gold background, and Console output shows `true`. Then add `hours.classList.toggle(\"highlight\");` and a second `contains` line at the end. Expected: the gold is gone, and Console output shows `true` and `false`."
+      "On the Blank page, type each part above in its own tab, in place of what’s there. The hours line in the Preview has a gold background, and the Console shows `true`. Then add `hours.classList.toggle(\"highlight\");` and a second `contains` line at the end. Expected: the gold is gone, and the Console shows `true` and `false`."
     ]},
     {h:"Where the script goes, and defer", body:[
-      "A browser reads HTML from top to bottom, and it runs a plain `<script>` element **as soon as it reaches it**. A script can only find elements that the browser has already read. In **Your first page**, the script comes after the paragraphs, so they exist when it runs.",
+      "A browser reads HTML from top to bottom, and it runs a plain `<script>` element **as soon as it reaches it**. A script can only find elements that the browser has already read. On the Blank page, the Lab puts the JavaScript tab at the very end of the page, so all your HTML exists when it runs. A `<script>` element in the HTML tab runs where you put it.",
       {h:"Your turn 5"},
+      {code:'<script>\nconsole.log(document.querySelector("#hours"));\n<\/script>', lang:"html", label:"A script in the HTML tab"},
       {ol:[
-        "In your page from Your turn 4, move the line `<p id=\"hours\">…</p>` to the very end, **under** `<\/script>`.",
-        "Press **Check**. Console output is now empty. The script ran before the paragraph existed, so `querySelector` gave back `null`, and the next line stopped with a TypeError.",
-        "Move the paragraph back above `<script>`. Console output shows `true` and `false` again."
+        "In your page from Your turn 4, go to the **HTML** tab. At the very top, above the heading, type the three lines above.",
+        "Look at the Console. Its first line is now `null`. This script ran before the browser had read the hours paragraph, so `querySelector` found nothing. (The lines from your JavaScript tab still show `true` and `false`, because the Lab runs that tab at the end.)",
+        "Move the three lines to the very end of the HTML tab, under the hours paragraph. The `null` becomes `<p>`: the Lab’s short way of showing the paragraph that was found."
       ]},
       "On a real site, the JavaScript is usually in its own file, attached in the `<head>`, as in Lesson 2. The head comes before the body, so the script needs to wait. That is what **`defer`** does: download the file while the browser keeps reading, and run it only after the whole page has been read.",
       {code:'<script src="script.js" defer><\/script>', lang:"html", label:"In the head, with defer"},
@@ -1456,7 +1461,7 @@ ICA.addUnit({
       {list:[
         "**In the `<head>` with `defer`**: downloading starts early, and the script waits for the whole page. This is the usual choice today.",
         "**Just before `<\/body>`**: the older habit. It works, because the page above it has been read, but the download may start later.",
-        "`defer` works only on a script with a `src`. MDN says it has no effect on a script written inside the page, like the ones in **Your first page**. Those run where they are, so put them after the elements they use.",
+        "`defer` works only on a script with a `src`. MDN says it has no effect on a script written inside the page, like the one you typed in the HTML tab. Those run where they are, so put them after the elements they use.",
         "You may also meet `<script type=\"module\" src=\"…\">`. Module scripts wait for the page by themselves. But a page opened straight from a file on your computer can’t load them, so this unit uses `defer`."
       ]}
     ]},
@@ -1498,14 +1503,14 @@ ICA.addUnit({
    ],
    apply:{intro:"Make a page that JavaScript changes as it opens. It works in the Web Lab on a phone; on a computer you can also use the `js-practice` folder from Lesson 2.", tasks:[
      {t:"A garden notice board", how:[
-       "In **Your first page**, keep the heading and the first paragraph. Under them, add a paragraph with `id=\"today\"` and a list of three jobs, each `<li class=\"job\">…</li>`.",
-       "At the top, add a `<style>` element with a rule for a class called `done`, for example `.done { text-decoration: line-through; }` (a line through the text).",
-       "In the script, set the text of `#today` with a template literal, such as `Today: 3 jobs`. Use `querySelectorAll(\".job\")` and its `length` for the number, so it stays right when you add a job.",
+       "On the Blank page, in the **HTML** tab, keep the heading and the first paragraph. Delete anything else, including any `<script>` element. Under them, add a paragraph with `id=\"today\"` and a list of three jobs, each `<li class=\"job\">…</li>`.",
+       "In the **CSS** tab, add a rule for a class called `done`, for example `.done { text-decoration: line-through; }` (a line through the text).",
+       "In the **JavaScript** tab, in place of the old lines, set the text of `#today` with a template literal, such as `Today: 3 jobs`. Use `querySelectorAll(\".job\")` and its `length` for the number, so it stays right when you add a job.",
        "Add the class `done` to the **first** job only, with `querySelector(\".job\")` and `classList.add`.",
-       "Press **Check** and look at the Preview: the count is right, and the first job has a line through it. Add a fourth job and check that the count changes by itself."
+       "Look at the Preview: the count is right, and the first job has a line through it. Add a fourth job and check that the count changes by itself."
      ], write:"Paste your page and describe what the Preview shows."},
      {t:"Optional, needs a computer: the same page from files (Windows 10 or 11)", how:{
-       win:["In your `js-practice` folder from Lesson 2, put the HTML in the `<body>` of `index.html`, and the JavaScript (without `<script>` tags) in `script.js`. Keep `<script src=\"script.js\" defer><\/script>` in the head.","Open `index.html` and check that it looks the same as in the Lab.","Delete `defer`, save, and reload with [[kbd:F5]]. Read the TypeError in the Console ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]). Then put `defer` back."],
+       win:["In your `js-practice` folder from Lesson 2, put the HTML in the `<body>` of `index.html`, the CSS rule in a `<style>` element in the `<head>`, and the JavaScript in `script.js`. Keep `<script src=\"script.js\" defer><\/script>` in the head.","Open `index.html` and check that it looks the same as in the Lab.","Delete `defer`, save, and reload with [[kbd:F5]]. Read the TypeError in the Console ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]). Then put `defer` back."],
        mac:["Do the same in your `js-practice` folder, with a code editor such as VS Code.","Delete `defer`, save, reload, and read the error in the Console ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome or Edge). Put `defer` back."],
        chromeos:["If Linux and a code editor are set up (Settings → About ChromeOS → Developers), follow the Windows steps. Otherwise, the phone task covers the same skills."],
        phone:["This part needs a computer. The first task covers the same skills."]
@@ -1531,7 +1536,9 @@ ICA.addUnit({
       {lead:"Pages respond to people through events: a click, a tap, a key press, typing in a box."},
       "One optional Apply task **needs a computer**. Take a break after the counter challenge if you need one.",
       "An **[[event]]** is something that happens on the page. An **[[event-listener|event listener]]** is a function that you ask the browser to run whenever that event happens on an element. You attach it with the method `addEventListener`:",
-      {code:'<style>\n  .hidden { display: none; }\n</style>\n<button id="specials-btn" type="button">Show today’s specials</button>\n<p id="specials" class="hidden">Lentil soup and rye</p>\n<script>\nconst button = document.querySelector("#specials-btn");\nconst specials = document.querySelector("#specials");\n\nbutton.addEventListener("click", () => {\n  specials.classList.toggle("hidden");\n});\n<\/script>', lang:"html", label:"Show and hide on each click", weblab:"wl-first-page"},
+      {code:'.hidden { display: none; }', lang:"css", label:"Show and hide: the CSS tab"},
+      {code:'<button id="specials-btn" type="button">Show today’s specials</button>\n<p id="specials" class="hidden">Lentil soup and rye</p>', lang:"html", label:"Show and hide: the HTML tab"},
+      {code:'const button = document.querySelector("#specials-btn");\nconst specials = document.querySelector("#specials");\n\nbutton.addEventListener("click", () => {\n  specials.classList.toggle("hidden");\n});', lang:"js", label:"Show and hide: the JavaScript tab", weblab:"wl-scratch"},
       {list:[
         "The CSS rule `.hidden { display: none; }` hides any element with the class `hidden`. Without this rule, toggling the class would change nothing you can see.",
         "`addEventListener` takes two arguments: the event’s name as a string (`\"click\"`, not `\"onclick\"`), and the function to run.",
@@ -1540,8 +1547,8 @@ ICA.addUnit({
         "`\"click\"` works for taps on a phone too. Use a real `<button>`: it also works with a keyboard and with screen readers."
       ]},
       {h:"Your turn 1"},
-      "In **Your first page**, keep the heading and paragraph, and add the style, the button, the specials paragraph and the script above. Type the script yourself, from top to bottom. Then tap **Show today’s specials** in the **Preview**, several times: the line should appear and disappear.",
-      {warn:"**The Lab shows no Console output from inside a listener.** **Check** doesn’t click your buttons, so `console.log` lines inside a listener never run during a Check. To see what a listener does, change the page and look at the Preview."},
+      "On the Blank page, put each part in its own tab, in place of what’s there. In the HTML tab, keep only the heading and the paragraph, and put the button and the specials paragraph under them. Type the script yourself, from top to bottom. Then tap **Show today’s specials** in the **Preview**, several times: the line should appear and disappear.",
+      {tip:"**Console output from a listener.** A `console.log` line inside a listener runs on every tap, and the Blank page’s Console shows it each time. Try it: add `console.log(\"tapped\");` inside the braces, under the `toggle` line, and tap the button three times. You should see `tapped` three times."},
       "Old tutorials put JavaScript inside the HTML, as in `<button onclick=\"show()\">`. It still works, but MDN calls it bad practice: it mixes the two languages and has to be repeated on every element. Keep JavaScript in the script and use `addEventListener`."
     ]},
     {h:"Two Web Lab challenges", body:[
@@ -1578,13 +1585,13 @@ ICA.addUnit({
       "Every part is something you’ve met: `trim()` from Lesson 4, `===` and `if` from Lesson 6, a template literal, and `textContent`. The page should say kindly what is missing; never trust that people typed what you expected.",
       "Remember Lesson 5: `value` is **always a string**, even in a box made for numbers (`<input type=\"number\">`). For sums, convert with `Number(…)`. Two traps: `Number(\"\")` is 0, so check for an empty box first; and anything that isn’t a number becomes NaN.",
       {h:"Your turn 5"},
-      "**Read what someone types** is the page you borrowed as your error page. Tap **Start again** first to clear your experiments. It has a box `#name`, a button `#go` and a paragraph `#out`. When the button is clicked, `#out` should show **Hi, NAME!** with whatever was typed, for example `Hi, Amara!`. Use a template literal. Type a name in the Preview’s box, tap **Greet me**, then press **Check**.",
+      "**Read what someone types** has a box `#name`, a button `#go` and a paragraph `#out`. When the button is clicked, `#out` should show **Hi, NAME!** with whatever was typed, for example `Hi, Amara!`. Use a template literal. Type a name in the Preview’s box, tap **Greet me**, then press **Check**. If you tried this challenge before, tap **Start again** first.",
       {lab:"wl-js-input", t:"Challenge: Read what someone types"}
     ]},
     {h:"Mini-project: a bill splitter", body:[
-      "Now put it all together: a small tool that splits a restaurant bill, with a tip, between friends. It runs in **Your first page**, as one HTML page with the script at the end.",
-      {code:'<h1>Bill splitter</h1>\n<p><label for="bill">Bill total</label>\n<input id="bill" type="number" min="0" step="0.01"></p>\n<p><label for="tip">Tip (%)</label>\n<input id="tip" type="number" min="0" value="10"></p>\n<p><label for="people">Number of people</label>\n<input id="people" type="number" min="1" value="2"></p>\n<button id="split" type="button">Split the bill</button>\n<p id="result" aria-live="polite"></p>', lang:"html", label:"Part 1: the HTML", weblab:"wl-first-page"},
-      {code:'<script>\nconst billInput = document.querySelector("#bill");\nconst tipInput = document.querySelector("#tip");\nconst peopleInput = document.querySelector("#people");\nconst result = document.querySelector("#result");\n\nfunction splitBill(bill, tipPercent, people) {\n  const total = bill + bill * (tipPercent / 100);\n  return total / people;\n}\n\ndocument.querySelector("#split").addEventListener("click", () => {\n  const bill = Number(billInput.value);\n  const tip = Number(tipInput.value);\n  const people = Number(peopleInput.value);\n\n  if (billInput.value === "" || !(bill >= 0)) {\n    result.textContent = "Please enter the bill total.";\n    return;\n  }\n  if (!(tip >= 0)) {\n    result.textContent = "Please enter a tip of 0 or more.";\n    return;\n  }\n  if (!Number.isInteger(people) || people < 1) {\n    result.textContent = "Please enter a whole number of people, 1 or more.";\n    return;\n  }\n\n  const share = splitBill(bill, tip, people);\n  result.textContent = `Each person pays ${share.toFixed(2)}`;\n});\n<\/script>', lang:"html", label:"Part 2: the script, at the end"},
+      "Now put it all together: a small tool that splits a restaurant bill, with a tip, between friends. It runs on the Blank page: the HTML in the **HTML** tab, and the script in the **JavaScript** tab, which the Lab runs at the end of the page.",
+      {code:'<h1>Bill splitter</h1>\n<p><label for="bill">Bill total</label>\n<input id="bill" type="number" min="0" step="0.01"></p>\n<p><label for="tip">Tip (%)</label>\n<input id="tip" type="number" min="0" value="10"></p>\n<p><label for="people">Number of people</label>\n<input id="people" type="number" min="1" value="2"></p>\n<button id="split" type="button">Split the bill</button>\n<p id="result" aria-live="polite"></p>', lang:"html", label:"Part 1: the HTML tab", weblab:"wl-scratch"},
+      {code:'const billInput = document.querySelector("#bill");\nconst tipInput = document.querySelector("#tip");\nconst peopleInput = document.querySelector("#people");\nconst result = document.querySelector("#result");\n\nfunction splitBill(bill, tipPercent, people) {\n  const total = bill + bill * (tipPercent / 100);\n  return total / people;\n}\n\ndocument.querySelector("#split").addEventListener("click", () => {\n  const bill = Number(billInput.value);\n  const tip = Number(tipInput.value);\n  const people = Number(peopleInput.value);\n\n  if (billInput.value === "" || !(bill >= 0)) {\n    result.textContent = "Please enter the bill total.";\n    return;\n  }\n  if (!(tip >= 0)) {\n    result.textContent = "Please enter a tip of 0 or more.";\n    return;\n  }\n  if (!Number.isInteger(people) || people < 1) {\n    result.textContent = "Please enter a whole number of people, 1 or more.";\n    return;\n  }\n\n  const share = splitBill(bill, tip, people);\n  result.textContent = `Each person pays ${share.toFixed(2)}`;\n});', lang:"js", label:"Part 2: the JavaScript tab"},
       "Every piece is something you’ve met:",
       {list:[
         "**Find:** four `querySelector` calls at the top, stored in `const` variables.",
@@ -1596,11 +1603,11 @@ ICA.addUnit({
       ]},
       {h:"Your turn 6"},
       {ol:[
-        "In **Your first page**, tap **Start again**. Paste Part 1 under the first line. Then type Part 2 yourself, from top to bottom. (Copying it is fine on a small screen, but typing it teaches more.)",
-        "This page has no garden heading, so **Check** will say **Not quite yet**. Ignore it: test in the **Preview** instead.",
+        "On the Blank page, tap **Start again**. In the **HTML** tab, delete everything and paste Part 1.",
+        "In the **JavaScript** tab, delete everything and type Part 2 yourself, from top to bottom. (Copying it is fine on a small screen, but typing it teaches more.) Test in the **Preview**.",
         "Type 84.50 in **Bill total**, leave the tip at 10 and set people to 3. Tap **Split the bill**. Expected: `Each person pays 30.98`.",
         "Test the checks: an empty bill, a tip of -5, 0 people and 2.5 people. Each should show its own message.",
-        "If nothing at all appears when you tap, the listener stopped before its first message line. Compare the lines above the checks with Part 2, letter by letter."
+        "If nothing at all appears when you tap, the listener stopped before its first message line. Look for a ⚠ message in the Console, and tap **Check my code** to see its line. Then compare the lines above the checks with Part 2, letter by letter."
       ]}
     ]},
     {h:"Debugging with console.log and the Console", body:[
@@ -1608,7 +1615,7 @@ ICA.addUnit({
       {ol:[
         "**Reproduce it.** Do the exact steps that go wrong.",
         "**Check for an error** (Lesson 2): type, message, line. Fix the first one first.",
-        "**No error? Look at the values.** Show the value you expect, just before the line that misbehaves, and compare it with what you assumed. On a computer, use `console.log(\"bill:\", bill, typeof bill);`. In the Web Lab, inside a listener, show it on the page for a moment instead: `result.textContent = typeof bill;`.",
+        "**No error? Look at the values.** Log the value you expect, just before the line that misbehaves, and compare it with what you assumed: `console.log(\"bill:\", bill, typeof bill);`. On the Blank page and in a computer’s Console, the line appears each time the listener runs. In a Web Lab challenge, show it on the page for a moment instead: `result.textContent = typeof bill;`.",
         "**Move the check** earlier or later until you find the first place where the value is wrong.",
         "**Fix one thing, test again**, then remove the extra lines."
       ]},
@@ -1677,13 +1684,13 @@ ICA.addUnit({
    apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. Everything works in the Web Lab on a phone; the last task is for a computer.", tasks:[
      {t:"Break it and debug it", how:[
        "Use your bill splitter from Your turn 6. Make each change below, test in the Preview, write down the symptom and the clue, then undo the change.",
-       "Change `\"#bill\"` to `\"#bil\"` on the first line of the script. Tap **Split the bill**: nothing appears. Clue: the first line inside the listener uses `billInput.value`, and `billInput` is `null`, so the listener stops there.",
-       "Remove `Number(…)` around `billInput.value`, so that line reads `const bill = billInput.value;`. Try 84.50, 10% and 3 people. What does the page show now, and why? (Show `typeof bill` on the page for a moment to check.)",
+       "Change `\"#bill\"` to `\"#bil\"` on the first line of the script. Tap **Split the bill**: nothing appears on the page, and the Console shows a ⚠ TypeError. Clue: the first line inside the listener uses `billInput.value`, and `billInput` is `null`, so the listener stops there.",
+       "Remove `Number(…)` around `billInput.value`, so that line reads `const bill = billInput.value;`. Try 84.50, 10% and 3 people. What does the page show now, and why? (Add `console.log(typeof bill);` inside the listener to check.)",
        "Change `\"click\"` to `\"onclick\"`. Tap the button: nothing happens, and there is no error at all. Why not?",
        "Extend it: round each share **up** to a whole number with `Math.ceil(share)`, or show the tip amount on its own line."
      ], write:"For each bug: the symptom, the clue, and the fix."},
      {t:"Optional, needs a computer: the bill splitter from files (Windows 10 or 11)", how:{
-       win:["In a new folder, create `index.html` with the usual skeleton from Lesson 2, the Part 1 HTML in the body, and `<script src=\"split.js\" defer><\/script>` in the head.","Create `split.js` with the Part 2 script **without** the `<script>` tags.","Open `index.html`, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]] for the Console, and repeat the three bugs. This time, read the real error for `#bil`: `Cannot read properties of null (reading 'value')`.","Add `console.log(bill, tip, people, share);` before the last line of the listener, and watch the values appear on each click."],
+       win:["In a new folder, create `index.html` with the usual skeleton from Lesson 2, the Part 1 HTML in the body, and `<script src=\"split.js\" defer><\/script>` in the head.","Create `split.js` with the Part 2 script **without** the `<script>` tags.","Open `index.html`, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]] for the Console, and repeat the three bugs. For `#bil`, the Console shows the same error, `Cannot read properties of null (reading 'value')`, and also names the file and the line.","Add `console.log(bill, tip, people, share);` before the last line of the listener, and watch the values appear on each click."],
        mac:["Do the same with a code editor such as VS Code, and open the Console with [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] (Chrome or Edge)."],
        chromeos:["If Linux and a code editor are set up, follow the Windows steps. Otherwise, the phone task covers the same skills."],
        phone:["This part needs a computer. The first task covers the same skills."]
@@ -2237,7 +2244,7 @@ ICA.addUnit({
      {t:"A method has the wrong capitals: `console.Log(\"Hello\");`", why:"The grammar is fine. `console` exists but has no `Log`, so this is a TypeError while the script runs."},
      {t:"A line starts with `//`", why:"That is a comment. JavaScript skips it; it isn’t an error at all."}
    ]},
-   {id:"t2u4-q49", lesson:"t2u4-l6", level:3, q:"Mei’s error page shows `JavaScript · line 6` and `ReferenceError: tota is not defined`. Console output shows three lines. What does this tell her?", options:[
+   {id:"t2u4-q49", lesson:"t2u4-l6", level:3, q:"For Mei’s script, **Check my code** shows `JavaScript · line 6` and `ReferenceError: tota is not defined`. Console output shows three lines. What does this tell her?", options:[
      {t:"The script ran until line 6, where it used a name that doesn’t exist", ok:true, why:"A ReferenceError is a runtime error: the lines before it ran (and logged three lines), then line 6 stopped the script. `tota` is probably a typo for `total`."},
      {t:"Nothing in her script ran", why:"That happens with a SyntaxError. Here three lines were logged, so the script ran until line 6."},
      {t:"Lines 1 to 3 have mistakes", why:"Those lines ran fine. The message points to line 6."},

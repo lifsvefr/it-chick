@@ -651,3 +651,38 @@ ruby{ruby-position:over;ruby-align:center}rt{font-size:.62em;font-weight:400;let
 /* "‹ Back to the lesson" in a lab's top bar (only when the lab was opened from a lesson) */
 .topbar .labback{margin-left:auto;margin-right:8px;white-space:nowrap;font-size:15px;font-weight:700;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;background:var(--panel)}
 @media (max-width:420px){ .topbar .in:has(.labback) .title{display:none} }
+
+/* ---- lesson engine fixes, Dec 2026 ---- */
+/* Codex links: a small book icon before the title, glued to the first word */
+.xref{font-weight:700;text-underline-offset:3px}
+.xref .xg{white-space:nowrap}
+.xref .xi{width:.95em;height:.95em;vertical-align:-.12em;margin-right:.22em;color:var(--lupine)}
+/* "Spot it": short parts (de, co, jp, a single word) get a tap target of about 44 x 44 px */
+.seg.tap{display:inline-block;min-width:44px;min-height:44px;padding:0 6px;margin:2px 0;vertical-align:middle;text-align:center;line-height:42px;border-radius:8px}
+.spot .seg:not(.tap){padding:4px 2px}
+.seg.tap:not(.sel):not(.right):not(.wrong):not(.missed){background:var(--panel)}
+/* code blocks with a lab link: the link is the main action; Copy stays small. On a phone, the buttons get their own row */
+.codeblk .cbtns a,.codeblk .cbtns button{white-space:nowrap;min-height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.codeblk .cbtns a.cblab{font-weight:700;background:var(--lupTint);border-color:var(--lupine)}
+@media (max-width:520px){
+  .codeblk.haslab figcaption{flex-wrap:wrap;row-gap:6px}
+  .codeblk.haslab .cbtns{flex:1 1 100%}
+  .codeblk.haslab .cbtns a.cblab{flex:1 1 auto;min-height:44px;font-size:14px;padding:6px 12px}
+  .codeblk.haslab .cbtns button{min-height:44px;font-size:13px;padding:6px 14px}
+}
+/* Apply notes with `write:` — the outline stays visible above the box (and starts out in the box) */
+.wtpl{margin:4px 0 6px;padding:8px 12px;border:1px dashed var(--line);border-radius:10px;background:var(--bg);font-size:.92em}
+.wtpl ol{margin:4px 0 0;padding-left:22px}
+.wtpl li{margin:1px 0}
+.wprompt{margin:4px 0 6px;color:var(--soft)}
+textarea[data-write]{line-height:1.5}
+/* "Type the code" exercise */
+.ex .typecode{margin:4px 0}
+.ex .typecode pre{-webkit-user-select:none;user-select:none}
+.ex .codein{width:100%;font-family:var(--mono);font-size:15px;line-height:1.5;padding:10px 12px;border:1.5px solid var(--line);border-radius:11px;background:var(--panel);color:var(--ink);tab-size:4}
+.ex textarea.codein{min-height:0;white-space:pre;overflow-x:auto;resize:vertical}
+.ex .codein:focus{border-color:var(--lupine);outline:2px solid var(--lupTint)}
+.ex .codein[readonly]{background:var(--okTint)}
+.fb .cdiff{margin:4px 0 0;padding:8px 10px;background:var(--panel);border-radius:8px;font-family:var(--mono);font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.fb .cdiff .cdl{display:inline-block;min-width:3.6em;color:var(--soft);font-family:var(--body)}
+.fb .cdiff mark{background:var(--goldTint);color:var(--ink);outline:2px solid var(--gold);border-radius:3px;padding:0 1px}

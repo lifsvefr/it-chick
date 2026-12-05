@@ -163,32 +163,30 @@ ICA.addUnit({
     ]},
     {h:"A cookie: a note the site leaves in your browser", body:[
       "Unit 4’s lesson “Cookies, the cache and private windows” introduced the [[cookie]]: a small piece of text that a website asks your [[web-browser|browser]] to store and send back later. It works like a coat-check ticket. The site gives you a ticket, and next time it sees the ticket, it knows you are the same visitor.",
-      "You can make a cookie yourself, with a short script of four lines. The **Web Lab** in this app runs real web pages, even on a phone. Your scratch page is the Lab challenge **Your first page**. Its task is a page for a community garden, with a heading and a paragraph. If you keep those two lines at the top, **Check** always shows a ✓, and you can ignore the ticks. The part you want is **Console output**, under the ticks.",
-      {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Keep these two lines at the top", weblab:"wl-first-page"},
-      {code:'<script>\ndocument.cookie = "visits=1";\nconsole.log("Cookies: " + document.cookie);\n<\/script>', lang:"html", label:"Type these four lines under them"},
+      "You can make a cookie yourself, with a short script of two lines. The **Web Lab** in this app runs real web pages, even on a phone. Its **Blank page** is a scratch page. It has a tab for each part of a page, **HTML**, **CSS** and **JavaScript**, and a **Preview** of the page. Under the Preview, the **Console** shows the messages that a script writes.",
+      {code:'document.cookie = "visits=1";\nconsole.log("Cookies: " + document.cookie);', lang:"js", label:"Type these two lines in the JavaScript tab"},
       "Here is what each line does.",
       {ol:[
-        "`<script>` starts a script. The words in angle brackets are **tags**: labels that tell the browser what each part of a page is. This one says “JavaScript starts here”.",
         "`document.cookie = \"visits=1\";` asks the browser to store a cookie called `visits` with the value `1`, for this website. The semicolon `;` ends the instruction, like a period ends a sentence.",
-        "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. The Lab shows it under **Console output**. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read.",
-        "`<\/script>` ends the script."
+        "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read."
       ]},
+      "In a normal web page, a script sits between two **tags**, `<script>` and `<\/script>`. Tags are labels in angle brackets that tell the browser what each part of a page is: these two say where JavaScript starts and ends. The Blank page’s **JavaScript** tab adds them for you.",
       {h:"Your turn 1"},
-      {lab:"wl-first-page", t:"Open **Your first page**"},
+      {lab:"wl-scratch", t:"Web Lab: Blank page"},
       "If your keyboard types curly quotes “ ”, switch them to straight quotes `\"` or the code won’t run.",
       {ol:[
-        "Open **Your first page** (the **Practice in the Web Lab** link just above). If the editor doesn’t already have the garden heading and paragraph, tap **Start again**, then copy or type the two lines.",
-        "Under them, **type** the four lines of the script yourself. Use the Lab’s keys for `<`, `/`, `\"`, `=`, `(`, `)` and `;`. The `+` sign is on your keyboard’s symbol page (tap **123** or **?123**).",
-        "Press **Check**. Under **Console output** you should see: `Cookies: visits=1`",
-        "Now delete line 2 of the script, the one with `= \"visits=1\"`. Keep the other three lines. Before you press **Check** again, guess what you will see. The next card has the answer."
+        "Open the **Blank page** (the **Practice in the Web Lab** link just above). Tap the **JavaScript** tab and delete what’s there.",
+        "**Type** the two lines of the script yourself. Use the Lab’s keys for `\"`, `=`, `(`, `)` and `;`. The `+` sign is on your keyboard’s symbol page (tap **123** or **?123**).",
+        "Look at the **Console** under the Preview. You should see: `Cookies: visits=1`",
+        "Before you change anything, guess: if you delete line 1, the one with `= \"visits=1\"`, what will the Console show? Then delete line 1 and keep the `console.log` line. The next card has the answer."
       ]},
-      {tip:"Use the Lab’s own `\"` key. With curly quotes, nothing appears under **Console output**, and there is no error message."}
+      {tip:"Use the Lab’s own `\"` key. With curly quotes, the script can’t run: the Console shows a ⚠ message instead of `Cookies:`. The **Check my code** button points out curly quotes."}
     ]},
     {h:"Why some cookies can follow you", body:[
       "**Check your guess.** You still see `Cookies: visits=1`. Your code no longer makes a cookie, but the browser kept the one from before and gave it back to the page. This is how a site recognizes you on your next visit.",
       "A cookie stays until it expires. A real site usually gives each cookie a lifetime with `max-age`, the number of seconds to keep it. One year is 365 × 24 × 60 × 60 = 31,536,000 seconds, a common choice. A `max-age` of 0 means “delete it now”.",
       {h:"Your turn 2"},
-      "Type this new line just above the `console.log` line, then press **Check**.",
+      "Type this new line just above the `console.log` line, then look at the Console.",
       {code:'document.cookie = "visits=1; max-age=0";', lang:"js", label:"Type this line above console.log"},
       "**Expected:** `Cookies: ` with nothing after it. The browser has deleted the cookie. Clearing cookies in your browser’s settings does the same thing for many sites at once.",
       {h:"First-party and third-party cookies"},
@@ -205,9 +203,9 @@ ICA.addUnit({
       {h:"Device fingerprinting"},
       "[[fingerprinting|Device fingerprinting]] stores nothing on your device. Instead, a script reads many small details that your browser shares with every site anyway: screen size, language, time zone, fonts, browser version. Each detail is shared by millions of people. The **combination** can be unusual enough to pick out one device, like recognizing a person by height, coat, walk and voice together. Clearing cookies doesn’t remove a fingerprint.",
       {h:"Your turn 3"},
-      "See part of your own fingerprint. In your scratch page, delete the old script (keep the garden heading and paragraph), and type this one instead. Then press **Check**.",
-      {code:'<script>\nconsole.log(screen.width);\nconsole.log(screen.height);\nconsole.log(navigator.language);\n<\/script>', lang:"html", label:"Type this script", weblab:"wl-first-page"},
-      "`screen.width` and `screen.height` are your screen’s size, measured the way the browser measures it. `navigator.language` is the language your browser asks for. **Expected:** three lines under **Console output**. On a phone that is 390 wide, set to US English, they are:",
+      "See part of your own fingerprint. On the Blank page, in the **JavaScript** tab, delete the old lines and type these three instead. Then look at the Console.",
+      {code:'console.log(screen.width);\nconsole.log(screen.height);\nconsole.log(navigator.language);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
+      "`screen.width` and `screen.height` are your screen’s size, measured the way the browser measures it. `navigator.language` is the language your browser asks for. **Expected:** three lines in the Console. On a phone that is 390 wide, set to US English, they are:",
       {ex:"390\n844\nen-US", label:"Console output on one phone", mono:true},
       "Your numbers will differ. A computer usually shows larger numbers than a phone. The language is a short code: `en-US` is English as used in the United States, `ja` is Japanese. You read three details with three lines of code. A fingerprinting script reads dozens, without asking.",
       {h:"Signing in"},

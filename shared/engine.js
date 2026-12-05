@@ -231,6 +231,14 @@ ICA.termInSentence = function(term, before){
   if (!/^[A-Z][a-z]/.test(term) || ICA.KEEPCAP.test(term)) return term;
   return term.charAt(0).toLowerCase() + term.slice(1);
 };
+/* a Codex link (Dec 2026): a small book icon before the title, so "Task Manager (Task Manager and Activity Monitor)"
+   reads as a link to a Codex page, not a repeated word. The icon is glued to the first word so it never ends a line. */
+ICA.BOOK_ICON = '<svg class="xi" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3.6C6.6 2.6 4.6 2.2 2 2.4v9.8c2.6-.2 4.6.2 6 1.2 1.4-1 3.4-1.4 6-1.2V2.4c-2.6-.2-4.6.2-6 1.2z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 3.6v9.8" stroke="currentColor" stroke-width="1.5"/></svg>';
+ICA.xref = function(id, label){
+  var m = (label.indexOf("<") < 0 && /^(\S+)([\s\S]*)$/.exec(label)) || [label, "", label];   // label with markup: icon alone
+  var name = label.replace(/<rt>[\s\S]*?<\/rt>/g, "").replace(/<[^>]*>/g, "").replace(/\u0000\d+\u0000/g, "").replace(/"/g, "&quot;");
+  return '<a class="xref" href="'+ICA.base+'codex/index.html#'+id+'" aria-label="Codex: '+name+'" title="Open this page in the Codex"><span class="xg">'+ICA.BOOK_ICON+m[1]+'</span>'+m[2]+'</a>';
+};
 ICA.JA = /[\u3005\u3006\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff01-\uff60][\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff01-\uff60]*/g;
 ICA.md = function(s){
   var codes = [], out = ICA.esc(s);
@@ -247,7 +255,7 @@ ICA.md = function(s){
   out = out.replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, function(m, id, shown){
     var e = ICA.codex[id]; var label = shown || (e ? e.title : id.replace(/-/g, " "));
     if (!e && ICA.units && ICA.units.length) return label;   // entry not built yet: plain words, no broken link
-    return '<a class="xref" href="'+ICA.base+'codex/index.html#'+id+'">'+label+'</a>';
+    return ICA.xref(id, label);
   });
   out = out.replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   out = out.replace(/\n/g, "<br>");
@@ -279,7 +287,8 @@ ICA.blocks = function(list){
     if (b.beyond) return '<div class="callout beyond"><b class="h">Beyond the book</b>'+ICA.md(b.beyond)+'</div>';
     if (b.fix) return '<div class="callout fix"><b class="h">Textbook check</b>'+ICA.md(b.fix)+'</div>';
     if (b.code !== undefined){ var cid = "cb" + Math.random().toString(36).slice(2, 8); ICA.codes = ICA.codes || {}; ICA.codes[cid] = b.code;
-      return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+'"><figcaption><span>'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'">Try in Web Lab</a>' : '')+(b.pylab ? '<a href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
+      /* a lab link is the main action: on a phone it gets its own full-width row under the label, Copy stays small (Dec 2026) */
+      return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+(b.weblab || b.pylab ? ' haslab' : '')+'"><figcaption><span class="cbl">'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a class="cblab" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'">Try in Web Lab →</a>' : '')+(b.pylab ? '<a class="cblab" href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab →</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
@@ -560,7 +569,7 @@ document.addEventListener("click", function(e){
    Types: mcq · sort · order · match · spot · number · type
    ICA.exercise(el, ex, {onSolved(firstTry), quiz:false})
    ===================================================================== */
-var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it"};
+var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-listen]"); if (!b) return; e.preventDefault(); if (ICA.say("listen", b.getAttribute("data-listen"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
@@ -808,7 +817,8 @@ RENDER.spot = function(el, ex, api){
   var picked = {};
   el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc(ex.ask || "is a warning sign")+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
     if (typeof p === "string") return ICA.md(p);
-    return '<button type="button" class="seg" data-s="'+i+'" aria-pressed="false">'+ICA.md(p.t)+'</button>';
+    /* a short part (`de`, `co`, a single word) gets a full-size tap target, about 44 x 44 px (Dec 2026) */
+    return '<button type="button" class="seg'+(String(p.t).replace(/[*`]/g, "").length <= 14 && !/\s/.test(p.t) ? ' tap' : '')+'" data-s="'+i+'" aria-pressed="false">'+ICA.md(p.t)+'</button>';
   }).join("")+'</div><div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
   var fbw = el.querySelector(".fbw"), segs = ICA.$$(".seg", el);
   segs.forEach(function(s){ s.addEventListener("click", function(){ if (api.state.solved) return; var i = s.getAttribute("data-s"); picked[i] = !picked[i]; s.classList.toggle("sel", !!picked[i]); s.setAttribute("aria-pressed", picked[i] ? "true" : "false"); fbw.innerHTML = ""; }); });
@@ -858,6 +868,84 @@ RENDER.number = function(el, ex, api){
   }
   el.querySelector("[data-check]").addEventListener("click", go);
   inp.addEventListener("keydown", function(e){ if (e.key === "Enter") go(); });
+};
+
+/* --- type the code (Dec 2026): the learner retypes a short snippet shown above the box, so the fingers learn it.
+   ex.code: the snippet (one line or a few; "\n" between lines) · ex.lang: py | js | html | css | sh | sql | r | txt
+   ex.q: the task · ex.hint (shown under the task) · ex.why (shown once it matches) · ex.wrongs: [{v:"…", why:"…"}] for expected slips (optional).
+   The check ignores spaces at the end of a line and empty lines at the end; everything else counts, capitals and
+   spaces included. A no-break space counts as a space (it looks the same). Feedback says where the first difference
+   is (line and character), and spots curly quotes, long dashes and "…" that phone keyboards type for you. --- */
+var CURLY = {"“":'"', "”":'"', "„":'"', "‟":'"', "″":'"', "«":'"', "»":'"', "‘":"'", "’":"'", "‚":"'", "‛":"'", "′":"'", "—":"--", "–":"-", "…":"..."};
+ICA.codeLines = function(s){
+  var ls = String(s == null ? "" : s).replace(/\r\n?/g, "\n").replace(/ | /g, " ").split("\n").map(function(x){ return x.replace(/[ \t]+$/, ""); });
+  while (ls.length > 1 && ls[ls.length - 1] === "") ls.pop();
+  return ls;
+};
+/* the first difference between what was typed and the target: null when they match */
+ICA.codeDiff = function(got, want){
+  var g = ICA.codeLines(got), w = ICA.codeLines(want);
+  for (var i = 0; i < Math.max(g.length, w.length); i++){
+    var a = g[i], b = w[i];
+    if (a === b) continue;
+    if (a === undefined) return {line:i, col:0, got:null, want:b.charAt(0) || "\n", missingLine:true, gl:"", wl:b};
+    if (b === undefined) return {line:i, col:0, got:a.charAt(0) || "\n", want:null, extraLine:true, gl:a, wl:""};
+    var c = 0; while (c < a.length && c < b.length && a.charAt(c) === b.charAt(c)) c++;
+    return {line:i, col:c, got:c < a.length ? a.charAt(c) : null, want:c < b.length ? b.charAt(c) : null, gl:a, wl:b};
+  }
+  return null;
+};
+ICA.codeCurly = function(s){ var m = String(s).match(/[“-‟″«»‘’‚‛′—–…]/); return m ? m[0] : null; };
+function charName(c){ if (c == null || c === "") return "nothing (the line ends here)"; if (c === " ") return "a space"; if (c === "\t") return "a tab"; if (c === "\n") return "an empty line"; return "<code>"+ICA.esc(c)+"</code>"; }
+function markLine(s, col){
+  var x = String(s), at = x.charAt(col), show = at === "" ? " " : at === " " ? "␣" : at === "\t" ? "⇥" : at;
+  return ICA.esc(x.slice(0, col)) + '<mark>' + ICA.esc(show) + '</mark>' + ICA.esc(x.slice(col + 1));
+}
+ICA.codeAdvice = function(d, typed){
+  var q = d.got && CURLY[d.got], say;
+  if (q && (d.want === q || d.want === q.charAt(0))){
+    say = d.got === "—" || d.got === "–" ? "Your keyboard typed a long dash (<code>"+d.got+"</code>) where the code has <code>"+ICA.esc(d.want === "-" && q === "--" ? "--" : q)+"</code>. Phone keyboards turn <code>--</code> into a dash by themselves."
+      : d.got === "…" ? "Your keyboard typed one “…” character where the code has three dots <code>...</code>. Phone keyboards do this by themselves."
+      : "Your keyboard typed a curly quote (<code>"+d.got+"</code>) where the code needs a straight one (<code>"+ICA.esc(q)+"</code>). Code only understands straight quotes.";
+    return say + " On an iPhone or iPad, turn off <b>Settings → General → Keyboard → Smart Punctuation</b>. On Android, press and hold the quote key and choose the straight one.";
+  }
+  if (d.missingLine) return "Line "+(d.line+1)+" is missing. It should be: <code>"+ICA.esc(d.wl)+"</code>";
+  if (d.extraLine) return "There’s an extra line at the end: <code>"+ICA.esc(d.gl)+"</code>. The code stops before it.";
+  if (d.got != null && d.want != null && d.got !== d.want && d.got.toLowerCase() === d.want.toLowerCase()) return "Check capital letters: the code has "+charName(d.want)+" here, and you typed "+charName(d.got)+". Code treats capital and small letters as different.";
+  if (d.want === " " && d.got != null) return "A space is missing here: the code has a space before "+charName(d.wl.charAt(d.col + 1))+".";
+  if (d.got === " " && d.want != null) return "There’s an extra space here. The code has "+charName(d.want)+" straight after "+(d.col ? charName(d.wl.charAt(d.col - 1)) : "the start of the line")+".";
+  if (d.got == null) return "Your line stops early. Next comes "+charName(d.want)+".";
+  if (d.want == null) return "There’s extra text at the end of the line: <code>"+ICA.esc(d.gl.slice(d.col))+"</code>.";
+  return "The code has "+charName(d.want)+" here, and you typed "+charName(d.got)+".";
+};
+RENDER.code = function(el, ex, api){
+  var id = "c_"+(ex.id||Math.random().toString(36).slice(2)), lines = String(ex.code).split("\n"), multi = lines.length > 1;
+  var lang = {html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[ex.lang] || "Code";
+  var attrs = ' id="'+id+'" class="codein" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" translate="no"';
+  el.innerHTML = head(ex)+'<figure class="codeblk typecode"><figcaption><span class="cbl">Type this · '+lang+'</span></figcaption><pre><code class="lang-'+ICA.esc(ex.lang || "txt")+'">'+ICA.esc(ex.code)+'</code></pre></figure>'+
+    '<label class="lb" for="'+id+'">Your typing</label>'+(multi ? '<textarea'+attrs+' rows="'+(lines.length + 1)+'" wrap="off"></textarea>' : '<input type="text"'+attrs+'>')+
+    '<div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="small muted">Type it yourself, letter by letter: copying doesn’t teach your fingers. Spaces at the end of a line don’t matter; capitals and other spaces do.</div><div class="fbw"></div>';
+  var inp = el.querySelector(".codein"), fbw = el.querySelector(".fbw"), chk = el.querySelector("[data-check]");
+  /* Tab types spaces in a code box that needs indenting (Shift+Tab still leaves the box) */
+  if (multi && /\n[ \t]/.test(ex.code)) inp.addEventListener("keydown", function(e){
+    if (e.key !== "Tab" || e.shiftKey || e.altKey || e.ctrlKey || e.metaKey) return; e.preventDefault();
+    var a = inp.selectionStart, z = inp.selectionEnd; inp.value = inp.value.slice(0, a) + "    " + inp.value.slice(z); inp.setSelectionRange(a + 4, a + 4);
+  });
+  function go(){
+    var v = inp.value;
+    if (!v.trim()){ fbw.innerHTML = fbBox("part", "Type the code first.", ""); return; }
+    var d = ICA.codeDiff(v, ex.code);
+    if (!d){ fbw.innerHTML = fbBox("ok", "Exactly right.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.attempt(true); inp.readOnly = true; chk.disabled = true; return; }
+    api.attempt(false);
+    var hit = (ex.wrongs || []).filter(function(w){ return !ICA.codeDiff(v, w.v); })[0];
+    var where = (multi ? "Line "+(d.line + 1)+", character "+(d.col + 1) : "Character "+(d.col + 1));
+    var cmp = d.missingLine || d.extraLine ? "" : '<pre class="cdiff"><span class="cdl">Code:</span> '+markLine(d.wl, d.col)+'\n<span class="cdl">Yours:</span> '+markLine(d.gl, d.col)+'</pre>';
+    var curly = ICA.codeCurly(v), more = curly && !(d.got && CURLY[d.got]) ? '<div class="small">Also: your typing has a curly character (<code>'+ICA.esc(curly)+'</code>) somewhere. Code needs straight quotes <code>"</code> <code>\'</code>; on an iPhone, turn off Settings → General → Keyboard → Smart Punctuation.</div>' : "";
+    fbw.innerHTML = fbBox("no", "Not quite. "+where+":", "<div>"+(hit ? ICA.md(hit.why) : ICA.codeAdvice(d, v))+"</div>"+cmp+more);
+  }
+  chk.addEventListener("click", go);
+  if (!multi) inp.addEventListener("keydown", function(e){ if (e.key === "Enter") go(); });
+  inp.addEventListener("input", function(){ if (fbw.querySelector(".fb.part")) fbw.innerHTML = ""; });
 };
 
 /* ---------- typing: romaji → kana as you type (like a Japanese keyboard on a computer) ----------

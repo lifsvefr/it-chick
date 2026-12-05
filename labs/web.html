@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=143">
-<script src="../shared/engine.js?v=143"></script>
-<script src="../shared/weblab.js?v=3"></script>
-<script src="../data/lab-web.js?v=10"></script>
+<link rel="stylesheet" href="../shared/style.css?v=144">
+<script src="../shared/engine.js?v=144"></script>
+<script src="../shared/weblab.js?v=4"></script>
+<script src="../data/lab-web.js?v=11"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -70,14 +70,17 @@ BY.scratch = BY["wl-scratch"] = {id:"scratch", scratch:true, title:"Blank page",
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.web = s.labs.web || {}; return s.labs.web; }
 function setTitle(t){ document.title = t + " · Web Lab"; bar.querySelector(".title").textContent = t; }
 var LANG = {html:"HTML", css:"CSS", js:"JavaScript"};
+/* a live console under the preview: on the Blank page, console-only challenges and any challenge where you write JavaScript
+   (so console.log inside a click listener shows up when you tap the preview) */
+function hasConsole(ch){ return !!(ch && (ch.scratch || ch.console || (ch.edit || []).indexOf("js") > -1)); }
 
 function home(){
   setTitle("Web Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Web Lab</h1>'+
     '<p class="lead">Write real HTML, CSS and JavaScript, see the page change as you type, and press Check.</p></div>'+
-    ICA.mugi("tip", '<p><b>How checking works:</b> your code runs in a real browser page, and I look at what the page actually shows (the colours, the layout, what happens when the button is clicked), not the exact words you typed. So any correct way of writing it passes.</p><p class="small">If something’s off, you’ll see which line and why.</p>', {small:true})+
-    '<p class="small muted">'+n+' of '+LIST.length+' solved. Works on a phone: the symbol keys under the editor save hunting for &lt; &gt; { } and friends.</p>'+
+    ICA.mugi("tip", '<p><b>How checking works:</b> your code runs in a real browser page, and I look at what the page actually shows (the colors, the layout, what happens when the button is clicked), not the exact words you typed. So any correct way of writing it passes.</p><p class="small">If something’s off, you’ll see which line and why.</p>', {small:true})+
+    '<p class="small muted">'+n+' of '+LIST.length+' solved. The symbol keys under the editor save hunting for &lt; &gt; { } and friends.</p>'+
     '<a class="callout" href="#scratch" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ Blank page</b><span>Try HTML, CSS and JavaScript with a live preview and a console. Nothing is checked or graded here.</span></a>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
@@ -109,8 +112,8 @@ function challenge(id){
     '<div class="paneTabs" role="group" aria-label="Code panes">'+panes(ch).map(function(k){ var ro = (ch.edit || []).indexOf(k) < 0; return '<button data-pane="'+k+'" aria-pressed="'+(k === pane)+'">'+LANG[k]+(ro ? '<span class="ro">(given)</span>' : '')+'</button>'; }).join("")+'</div>'+
     '<label class="sr-only" for="ed">Code editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>'+
     '<div class="keys" role="group" aria-label="Code symbols">'+["<",">","/","=","\"","{","}",":",";","(",")",".","#","'","`","[","]","$","⇥"].map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
-    '<div class="previewbox"><div class="bar"><span>Preview</span><span id="pvnote">updates as you type</span></div><iframe id="pv" title="Preview of your page" sandbox="allow-scripts allow-same-origin"></iframe></div>'+
-    (ch.scratch ? '<div><p class="small muted" style="margin:0 0 4px">Console</p><div class="console" id="live" aria-live="polite" style="max-height:220px;overflow:auto;white-space:pre-wrap">(nothing printed yet)</div></div>' : '')+
+    '<div class="previewbox"'+(ch.console ? ' hidden' : '')+'><div class="bar"><span>Preview</span><span id="pvnote">updates as you type</span></div><iframe id="pv" title="Preview of your page" sandbox="allow-scripts allow-same-origin allow-forms"></iframe></div>'+
+    (hasConsole(ch) ? '<div><p class="small muted" style="margin:0 0 4px">Console'+(ch.console ? ' (updates as you type)' : '')+'</p><div class="console" id="live" aria-live="polite" style="max-height:220px;overflow:auto;white-space:pre-wrap">(nothing printed yet)</div></div>' : '')+
     (ch.scratch ? '<div class="row wrapbtns"><button class="btn primary" id="check">Check my code</button><button class="btn" id="reset">Start again</button><button class="btn" id="pundo"'+(ch.prev ? '' : ' hidden')+'>↩ Bring back what was here</button></div>' : '<div class="row wrapbtns"><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>')+
     '<div id="fb" aria-live="polite"></div>'+
     (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Making with Code</a>.</p>' : '')+
@@ -131,7 +134,7 @@ function showPane(){
 var liveTimer = null;
 function liveConsole(){
   clearInterval(liveTimer);
-  if (!cur || !cur.scratch) return;
+  if (!hasConsole(cur)) return;
   liveTimer = setInterval(function(){
     var el = document.getElementById("live"), pv = document.getElementById("pv"); if (!el || !pv){ clearInterval(liveTimer); return; }
     var w; try { w = pv.contentWindow; } catch (e){ return; }
@@ -143,7 +146,7 @@ function liveConsole(){
   }, 400);
 }
 function saveCode(){ var st = store(); st[cur.id] = st[cur.id] || {}; st[cur.id].code = Object.assign({}, code); ICA.save(); }
-function preview(){ var pv = document.getElementById("pv"); if (!pv) return; var note = document.getElementById("pvnote"); if (note) note.textContent = code.js != null && WebLab.loopRisk(code.js) ? "JavaScript paused: a loop never ends" : "updates as you type"; WebLab.run(pv, cur, code).then(function(){ try { var h = pv.contentDocument.documentElement.scrollHeight; pv.style.height = Math.max(140, Math.min(420, h + 8)) + "px"; } catch (e){} }); }
+function preview(){ var pv = document.getElementById("pv"); if (!pv) return; var note = document.getElementById("pvnote"); if (note) note.textContent = code.js != null && WebLab.loopRisk(code.js) ? "JavaScript paused: a loop never ends" : "updates as you type"; WebLab.run(pv, cur, code).then(function(){ try { var h = pv.contentDocument.documentElement.scrollHeight; pv.style.height = Math.max(140, Math.min(420, h + 8)) + "px"; if (note && (pv.contentWindow.__errs || []).some(function(x){ return /lab stopped it/.test(x.msg); })) note.textContent = "a loop ran too long and was stopped"; } catch (e){} }); }
 function insert(t){
   var ed = document.getElementById("ed"); if (ed.readOnly) return;
   var s = ed.selectionStart, e = ed.selectionEnd;
@@ -174,11 +177,12 @@ async function check(){
     h += '<div class="lint">'+hard.concat(soft).sort(function(a, b){ return a.pane === b.pane ? a.line - b.line : 0; }).slice(0, 6).map(function(x){ return '<button class="'+(x.soft ? "soft" : "")+'" data-goto="'+x.pane+':'+x.line+'"><b>'+LANG[x.pane]+' · line '+x.line+(x.soft ? ' · tip' : '')+'</b><br>'+esc(x.msg)+'</button>'; }).join("")+'</div>';
     if (hard.length) h += '<p class="small muted">Tap a message to jump to that line. Browsers quietly skip code they can’t read, so fix these first.</p>';
   }
-  if (res.errors.length && (ch.edit || []).indexOf("js") > -1){
-    h += '<p><b>JavaScript stopped with an error:</b></p><div class="lint">'+res.errors.slice(0, 3).map(function(e){ var ex = WebLab.explainError(e.msg); return '<button data-goto="js:'+(e.line || 1)+'"><b>JavaScript'+(e.line ? ' · line '+e.line : '')+'</b><br><code>'+esc(e.msg)+'</code>'+(ex ? '<br>'+esc(ex) : '')+'</button>'; }).join("")+'</div>';
+  if (res.errors.length){
+    var jsEdit = (ch.edit || []).indexOf("js") > -1;
+    h += '<p><b>'+(jsEdit ? 'JavaScript stopped with an error:' : 'A script in your HTML stopped with an error:')+'</b></p><div class="lint">'+res.errors.slice(0, 3).map(function(e){ var ex = WebLab.explainError(e.msg), p = e.pane || (jsEdit ? "js" : "html"); return '<button data-goto="'+p+':'+(e.line || 1)+'"><b>'+LANG[p]+(e.line ? ' · line '+e.line : '')+'</b><br><code>'+esc(e.msg)+'</code>'+(ex ? '<br>'+esc(ex) : '')+'</button>'; }).join("")+'</div>';
   }
   h += '<ul>'+res.checks.map(function(c){ return '<li><span aria-hidden="true">'+(c.ok ? "✅" : "⬜")+'</span><span>'+esc(c.t)+(c.ok ? "" : '<span class="sr-only"> (not yet)</span>')+'</span>'+(c.ok ? "" : '<span class="why muted">'+esc(c.msg)+'</span>')+'</li>'; }).join("")+'</ul>';
-  if (res.logs.length) h += '<p class="small muted">Console output:</p><div class="console">'+esc(res.logs.slice(ch.scratch ? -40 : -12).join("\n"))+'</div>';
+  if (res.logs.length) h += '<p class="small muted">Console output:</p><div class="console">'+esc(res.logs.slice(-40).join("\n"))+'</div>';
   if (res.ok && !ch.scratch) h += '<p>'+md(ch.explain || "")+'</p>';
   h += '</div>';
   document.getElementById("fb").innerHTML = h;

@@ -158,7 +158,7 @@ LAB.check = function(ch, text){
   if (errCell){
     var ev = first[errCell], atStart = errCell === t0;
     if (!atStart && ch.fill){ var lk = lockHint(ch, ast, ansAst, V[0]); if (lk) return fin(res, "lock", "It breaks when it’s copied", lk); }
-    var title = {"#DIV/0!":"#DIV/0!: dividing by zero", "#VALUE!":"#VALUE!: the wrong kind of value", "#NAME?":"#NAME?: a name the spreadsheet doesn’t know", "#REF!":"#REF!: a reference that doesn’t exist", "#N/A":"#N/A: not found", "#NUM!":"#NUM!: an impossible number", "#ARGS":"The function has the wrong number of parts", "#LAB":"Not available in this lab", "#ERROR":"The formula can’t run"}[ev.code] || ev.code;
+    var title = {"#DIV/0!":"#DIV/0!: dividing by zero", "#VALUE!":"#VALUE!: the wrong kind of value", "#NAME?":"#NAME?: a name the spreadsheet doesn’t know", "#REF!":"#REF!: a reference that doesn’t exist", "#N/A":"#N/A: not found", "#NUM!":"#NUM!: an impossible number", "#ARGS":"The function has the wrong number of parts", "#LAB":"Not available in this lab", "#ERROR":"The formula can’t run", "#SPILL!":"#SPILL!: no room for the list", "#CALC!":"#CALC!: an empty list"}[ev.code] || ev.code;
     var why = ev.why || "";
     if (ev.code === "#VALUE!" && /used in arithmetic/.test(why)){ var tr = textRefs(ch, refs, V[0]); if (tr) why += " " + tr; }
     var extra = specific(ch, ast, ansAst, refs, fns, V, got, want, ev.code === "#NAME?");
@@ -241,6 +241,12 @@ function specific(ch, ast, ansAst, refs, fns, V, got, want, skipNames){
   var ansOpCrit = false; FX.walk(ansAst, function(n){ if (n.k === "fn" && /^(COUNTIF|SUMIF|AVERAGEIF)$/.test(n.name) && n.args[1]){ var c = n.args[1], sv = c.k === "str" ? c.v : c.k === "bin" && c.op === "&" && c.l.k === "str" ? c.l.v : ""; if (/^[<>]/.test(sv)) ansOpCrit = true; } });
   if (ansOpCrit) FX.walk(ast, function(n){ if (n.k === "fn" && /^(COUNTIFS?|SUMIF|AVERAGEIF)$/.test(n.name) && n.args[1]){ var c = n.args[1]; if (c.k === "num" || c.k === "ref" || (c.k === "str" && !FX.isErr(FX.toNum(c.v)))) msgs.push("Criteria with no operator means “equal to”, so this only counts cells exactly equal to "+(c.k === "ref" ? "the value in `"+FX.refText(c)+"`" : "that number")+". For a comparison, put the operator in quotes first: `\">=100\"`, or `\">=\"&E2` to use a cell."); } });
   FX.walk(ast, function(n){ if (n.k === "bin" && /^(=|<>|<|>|<=|>=)$/.test(n.op) && [n.l, n.r].some(function(x){ return x.k === "str" && x.v.trim() !== "" && !FX.isErr(FX.toNum(x.v)); })) msgs.push("A number in quotes, like `\""+[n.l, n.r].filter(function(x){ return x.k === "str"; })[0].v+"\"`, is **text**, and spreadsheets never treat text as equal to a number (in comparisons, text counts as bigger than any number). Leave the quotes off numbers in a comparison."); });
+  // BINOM.DIST / NORM.DIST: the last part (TRUE or FALSE) decides what they give
+  var DIST = /^(BINOM\.?DIST|NORM\.?DIST)$/, cum = function(n){ var a = n.args[3]; return !a ? null : a.k === "bool" ? a.v : a.k === "num" ? a.v !== 0 : null; }, want = null;
+  FX.walk(ansAst, function(n){ if (n.k === "fn" && DIST.test(n.name) && cum(n) !== null) want = cum(n); });
+  if (want !== null) FX.walk(ast, function(n){ if (n.k !== "fn" || !DIST.test(n.name) || cum(n) === null || cum(n) === want) return; var nm = n.name, bin = /BINOM/.test(nm);
+    msgs.push(want ? (bin ? "`"+nm+"(…, FALSE)` is the chance of **exactly** k. For “at most k” (0 up to k), the last part is TRUE." : "`"+nm+"(…, FALSE)` gives the height of the curve, not an area. For a share or a chance, the last part is TRUE.")
+                   : "`"+nm+"(…, TRUE)` adds up everything from 0 to k (“at most k”). For **exactly** k, the last part is FALSE."); });
   return uniq(msgs).slice(0, 2).join("\n\n");
 }
 /* a known trap: the same results on every version of the data and, when the trap uses functions, the same functions and cells (so a trap's explanation is only given to formulas it describes) */
@@ -303,6 +309,21 @@ function norm(f){ return String(f).replace(/\s+/g, "").toUpperCase(); }
 function esc(s){ return String(s).replace(/`/g, "'"); }
 function pick(list, seed){ return list[hash(seed) % list.length]; }
 function fin(res, kind, title, msg, extra){ res.kind = kind; res.title = title; res.msg = msg; if (extra) for (var k in extra) res[k] = extra[k]; return res; }
+
+/* ---------- how a target cell shows its number ----------
+   A cell-specific fmt wins (fmt:{B10:"money"}), then ch.tfmt. A column format only fits results of the same kind:
+   a count in a money or percent column shows as a plain number (5, not 5.00), but any other result keeps the
+   column's format (a lesson relies on =ROUND(B3/7,0) showing 4.00 in fl-add's money column). */
+var COUNT_FNS = /^(COUNT|COUNTA|COUNTIF|COUNTIFS|COUNTBLANK|ROWS|COLUMNS)$/;
+LAB.targetFmt = function(ch, a){
+  var f = ch.fmt || {};
+  if (f[a] !== undefined) return f[a] || null;
+  if (ch.tfmt !== undefined) return ch.tfmt || null;
+  var col = f[a.replace(/\d+$/, "")];
+  if ((col === "money" || col === "pct") && COUNT_FNS.test(topFn(ch.answer))) return null;
+  return col || null;
+};
+function topFn(src){ try { var n = FX.parse(src).ast; while (n.k === "paren") n = n.x; return n.k === "fn" ? n.name : ""; } catch (e){ return ""; } }
 
 /* ---------- self-test of a challenge (used by tools/test_lab.js and the render checker) ---------- */
 LAB.selfTest = function(ch){

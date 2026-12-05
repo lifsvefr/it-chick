@@ -1438,7 +1438,8 @@ ICA.addUnit({
             {code:"pets$age\nmean(pets$age)\npets$name[pets$indoor]\npets$Age", lang:"r", label:"Add these lines"},
             {ex:"[1] 3 7 2\n[1] 4\n[1] \"Milo\" \"Coco\"\nNULL", label:"Expected output (after the earlier lines)", mono:true},
             "The last line gives `NULL` because the column is `age`, with a small a. Then solve the Lab challenge below. It asks you to build a data frame and store the mean of one column; **Check** tests both.",
-            {lab:"dl-r-df", t:"Challenge: Make a data frame. Build `cafes` and store the mean price"}
+            {lab:"dl-r-df", t:"Challenge: Make a data frame. Build `cafes` and store the mean price"},
+            {lab:"dl-r-dfvec", t:"Challenge: A data frame from vectors. Put three vectors side by side and add up one column"}
           ]
         },
         {
@@ -1728,7 +1729,8 @@ ICA.addUnit({
             },
             "`na.strings = c(\"\", \"NA\", \"n/a\")` says: an empty cell, `NA` and `n/a` all mean missing. The mean of the two known page counts is (412 + 233) ÷ 2 = 322.5.",
             {h:"Your turn 3"},
-            "In your three-book code, change `474` to `n/a` and run it. `pages` arrives as `chr` again. Then add `, na.strings = c(\"\", \"NA\", \"n/a\")` before the last `)` of the `read.csv()` line, and add `na.rm = TRUE` to the mean, as in the example above. Expected: `pages : int  412 NA 233` and `[1] 322.5`."
+            "In your three-book code, change `474` to `n/a` and run it. `pages` arrives as `chr` again. Then add `, na.strings = c(\"\", \"NA\", \"n/a\")` before the last `)` of the `read.csv()` line, and add `na.rm = TRUE` to the mean, as in the example above. Expected: `pages : int  412 NA 233` and `[1] 322.5`.",
+            {lab:"dl-r-walks", t:"Challenge: Read and check the walks file. Count the walks and the missing times, and take a fair mean"}
           ]
         },
         {
@@ -2334,7 +2336,8 @@ ICA.addUnit({
               label:"Expected output (after the earlier lines)",
               mono:true
             },
-            "Then add `decreasing = TRUE` and check that Rice comes first. The answer code is at the start of the next section."
+            "Then add `decreasing = TRUE` and check that Rice comes first. The answer code is at the start of the next section.",
+            {lab:"dl-r-order", t:"Challenge: Sort rows with order(). Sort the walks from longest to shortest and keep the top three"}
           ]
         },
         {

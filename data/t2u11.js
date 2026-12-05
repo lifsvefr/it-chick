@@ -112,7 +112,8 @@ ICA.addUnit({
           "Make `largest` safe for an empty list: it should return `None` (Python’s “no value” from Unit 8) instead of crashing. In the Scratchpad, press **Clear** and type this version:",
           {ol:["Type `def largest(numbers):` and press [[kbd:Enter]].", "Type `if len(numbers) == 0:` and press [[kbd:Enter]].", "Type `return None` and press [[kbd:Enter]].", "Tap **⌫** once. Type `biggest = numbers[0]` and press [[kbd:Enter]].", "Type the rest of the function as in Your turn 2: `for n in numbers:`, `if n > biggest:`, `biggest = n`, then tap **⌫** twice, type `return biggest` and press [[kbd:Enter]].", "Tap **⌫** once, then type `print(largest([6]))` and `print(largest([]))` on two lines."]},
           {code:['def largest(numbers):','    if len(numbers) == 0:','        return None','    biggest = numbers[0]','    for n in numbers:','        if n > biggest:','            biggest = n','    return biggest','','print(largest([6]))','print(largest([]))'].join("\n"), lang:"py", label:"What your code should look like", pylab:"pl-hello"},
-          "Press **▶ Run**. You should see `6` and then `None`. The new `if` is checked first, so an empty list never reaches `numbers[0]`. To see the crash for yourself, delete the two lines of the `if` and run it again: you get `IndexError` on line 2."
+          "Press **▶ Run**. You should see `6` and then `None`. The new `if` is checked first, so an empty list never reaches `numbers[0]`. To see the crash for yourself, delete the two lines of the `if` and run it again: you get `IndexError` on line 2.",
+          {lab:"pl-runmax", t:"Python Lab: Highest so far"}
         ]},
       {h:"Common misconceptions", body:[
           {list:["**“Algorithms are a computer thing.”** Any precise method is one: long division, a knitting pattern, a fire-drill plan. Computers just need them extra precise.", "**“If it works on my example, it’s correct.”** One example proves very little. Try the edge cases: empty, one item, negatives, ties, the biggest allowed size.", "**“Pseudocode must follow exact rules.”** It must be clear, not official. Use the habits your course or team uses.", "**“Flowcharts are old-fashioned, so skip them.”** They are still a common way to explain decisions to people who don’t read code, and drawing one often shows a missing branch.", "**“Tracing is a waste of time when I can just run it.”** Running shows *what* happens; tracing shows *why*. You need both."]}
@@ -222,7 +223,7 @@ ICA.addUnit({
             ]},
           "We usually care about the [[alg-worst-case|worst case]], because it is a promise: “it will never take more than this”. For linear search it is n checks, so a list twice as long can take twice as many. Python’s `in` and `.index()` work this way on lists.",
           {key:"Linear search works on any list, sorted or not, but it may have to look at every item."},
-          {lab:"pl-find", t:"Challenge 13, Linear search: write `find(items, target)` yourself"}
+          {lab:"pl-find", t:"The **Linear search** challenge: write `find(items, target)` yourself"}
         ]},
       {h:"Binary search: halve it every time", body:[
           "Now picture a paper dictionary. To find “otter”, you don’t start at “aardvark”. You open it near the middle, see “map”, and know “otter” is in the second half, so the whole first half is gone in one look. Then you do the same with the half that is left.",
@@ -248,7 +249,7 @@ ICA.addUnit({
           "`return min(numbers), max(numbers)` sends back both values together. `low, high = …` unpacks them: the first value goes into `low`, the second into `high`. The number of names on the left must match the number of values.",
           {h:"Your turn 4"},
           "Type the five lines in the Scratchpad (after `def lowest_and_highest(numbers):` and [[kbd:Enter]], the Lab adds four spaces; after the `return` line, tap **⌫** once). Run it: you should see `2 9`. Then change the list to `[15, -3, 8]` and run again: `-3 15`.",
-          {lab:"pl-binary", t:"Challenge 14, Binary search, count the checks: return the position and the number of checks"}
+          {lab:"pl-binary", t:"The **Binary search: count the checks** challenge: return the position and the number of checks"}
         ]},
       {h:"Counting the checks", body:[
           "Each check halves what is left. So the question “how many checks at most?” becomes “how many times can I halve n before one item is left?”, plus one final check of that item.",
@@ -349,7 +350,7 @@ ICA.addUnit({
       {id:"t2u11-l2-x8", type:"explain", after:6, q:"Explain why binary search can find a name in a sorted list of a million names in about 20 checks. Linear search might need a million. Also explain why the list must be sorted.", hint:"How much does one look at the middle rule out? How many times can you halve a million?", model:"Linear search checks items one at a time, so in the worst case it looks at every one of the million names. Binary search looks at the middle item first. Because the list is sorted, that one comparison tells it which half the name must be in, so the other half is thrown away. Each check halves what is left, and a million can only be halved about 20 times before one item remains, so doubling the list adds just one check. On unsorted data, ruling out half is no longer safe, so binary search gives wrong answers.", points:["Says linear search may check every item (n checks)", "Says binary search checks the middle and rules out half", "Says each check halves what is left (about 20 halvings for a million)", "Says it relies on sorted data and gives wrong answers otherwise"]}
     ],
    apply:{intro:"Count the checks yourself, and play the halving game.", tasks:[
-        {t:"Count the checks of a linear search", how:["Open `linear_search` from the lesson with **Try in Python Lab**. Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in round brackets. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to Lab challenge 14 on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
+        {t:"Count the checks of a linear search", how:["Open `linear_search` from the lesson with **Try in Python Lab**. Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in round brackets. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to the Lab’s **Binary search: count the checks** challenge on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
         {t:"Play the guessing game by hand", how:["Ask someone to think of a number from 1 to 100 (or write one down and hide it).", "Always guess the middle of what is still possible, and write down each guess and each “higher” or “lower”.", "Repeat three times. Did you ever need more than 7 guesses?"], write:"Write down your guesses for one round, and how many it took."}
       ], proof:"A table of linear and binary search checks for four targets. A record of a guessing game that took 7 guesses or fewer."},
    read:[
@@ -409,7 +410,7 @@ ICA.addUnit({
               ["4", "13", "13 < 10: no", "1 (10)"]
             ]},
           "After the inner loop, positions 0 and 1 swap: `[10, 29, 14, 37, 13]`. That pass made **4** comparisons. Pass 2 makes 3, pass 3 makes 2, and pass 4 makes 1.",
-          {lab:"pl-selection", t:"Challenge 15, Selection sort, pass by pass: finish the sort and print the list after each pass"}
+          {lab:"pl-selection", t:"The **Selection sort, pass by pass** challenge: finish the sort and print the list after each pass"}
         ]},
       {h:"Insertion sort: slide each one into place", body:[
           "[[alg-insertion-sort|Insertion sort]] is how many people sort a hand of cards. Keep the left part sorted. Take the next card, slide it left past every bigger card, and drop it into the gap.",
@@ -429,7 +430,8 @@ ICA.addUnit({
           {h:"Your turn 3"},
           "Open `insertion_sort.py` with **Try in Python Lab**. Now make it print the list after each step. Tap at the end of the line `items[j + 1] = current` and press [[kbd:Enter]]. The new line keeps eight spaces, which puts it inside the `for` loop but after the `while`. Type `print(items)`. Delete the last line, `print(scores)`, and run:",
           {ex:"[10, 29, 14, 37, 13]\n[10, 14, 29, 37, 13]\n[10, 14, 29, 37, 13]\n[10, 13, 14, 29, 37]", label:"Expected output", mono:true},
-          "Compare with the diagram: one line per step. The third line equals the second because 37 stayed where it was."
+          "Compare with the diagram: one line per step. The third line equals the second because 37 stayed where it was.",
+          {lab:"pl-insertion", t:"Python Lab: Insertion sort, largest first"}
         ]},
       {h:"Counting comparisons", body:[
           "A fair way to compare sorting methods is to count **comparisons**: the tests between two items, such as `items[j] < items[smallest]`. These versions add a counter to each sort and return it.",
@@ -571,7 +573,7 @@ ICA.addUnit({
           {tip:"You may see `key=lambda runner: runner[1]`. A `lambda` is a tiny function written in one line, with no name. It does exactly what `by_time` does; a named function is often easier to read."},
           {h:"Your turn 4"},
           "Open the runners code with **Try in Python Lab**. Run it and check the output. Then change the last line to `print(sorted(runners, key=by_time, reverse=True))` and **predict** the order before you run it. You should see `[('Hana', 31), ('Sione', 31), ('Tomás', 28), ('Mei', 28)]`: slowest first, and the ties still in their original order.",
-          {lab:"pl-sortkey", t:"Challenge 16, Sort books by pages: longest first, ties in their original order"}
+          {lab:"pl-sortkey", t:"The **Sort books by pages** challenge: longest first, ties in their original order"}
         ]},
       {h:"Common misconceptions", body:[
           {list:["**“`sorted()` and `.sort()` are the same.”** `sorted()` returns a new list and leaves the old one alone; `.sort()` changes the list and returns `None`.", "**“Sorting text is alphabetical.”** It’s by character codes: capitals first, and digits compared one character at a time. Use `key=str.lower` or `key=int` to get the order people expect.", "**“`key=len()` with brackets.”** Pass the function itself, `key=len`. With brackets, Python tries to call `len` straight away, with nothing to measure, and stops with a TypeError.", "**“A key function changes the items.”** It only decides the order. The result holds the original items.", "**“Sorting scrambles items that tie.”** Python’s sort is stable: ties keep their original order."]}
@@ -715,7 +717,7 @@ ICA.addUnit({
           {table:[["Items", "Slow (nested loops)", "Fast (set)"], ["1,000", "0.014 s", "0.0001 s"], ["2,000", "0.066 s", "0.0003 s"], ["4,000", "0.367 s", "0.0003 s"]]},
           "The slow one roughly quadruples each time; the fast one barely moves. Same answers, very different futures.",
           {tip:"When you see `if x in big_list:` inside a loop, ask: could `big_list` be a set or a dictionary instead? It is one of the most common speed fixes in real Python code."},
-          {lab:"pl-duplicates", t:"Challenge 17, Spot a duplicate, fast: replace a nested loop with a set"}
+          {lab:"pl-duplicates", t:"The **Spot a duplicate, fast** challenge: replace a nested loop with a set"}
         ]},
       {h:"When speed matters, and when it doesn’t", body:["For 50 items, almost anything is fast enough. Write the clearest code first; {{readable-code|Unit 11}} explains why readable code matters more than clever code. Then, if a program is too slow on **real** data, measure before you change anything: the slow part is often not where you would guess. Tools called profilers measure where a program spends its time.", "When you do need speed, a better method usually beats a faster computer. A computer twice as fast lets an O(n²) program handle only about 1.4 times as much data in the same time, because 1.4 × 1.4 is about 2. Switching to an O(n log n) or O(n) method can turn hours into seconds."]},
       {h:"Common misconceptions", body:[
@@ -866,7 +868,7 @@ ICA.addUnit({
               ["The depth could reach thousands", "The depth stays small (dozens or hundreds)"]
             ]},
           "Binary search (Lesson 2) can also be written recursively: each call searches one half, which is a smaller binary search. On a million items that is only about 20 calls deep, far below the limit, because each call halves the problem. Fast sorting methods such as merge sort work in the same way. In everyday Python, though, loops are more common.",
-          {lab:"pl-recursion", t:"Challenge 18, Total a list of lists: fix `total` with recursion"},
+          {lab:"pl-recursion", t:"The **Total a list of lists** challenge: fix `total` with recursion"},
           {h:"Your turn 5"},
           "After the Lab challenge, try a variation in the Scratchpad. Open `total` from above with **Try in Python Lab** and change it to `count_numbers`, which **counts** the numbers instead of adding them: rename the function in its `def` line and in the line where it calls itself, and change `result += item` to `result += 1`. Then print `count_numbers([1, [2, 3], [4, [5, 6]]])` and `count_numbers([[], [7, []], 1])`. You should see `6` and `2`."
         ]},
@@ -974,7 +976,8 @@ ICA.addUnit({
           "In the Scratchpad, press **Clear** and type:",
           {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(1)` and press [[kbd:Enter]].", "Type `trials = 10_000` and press [[kbd:Enter]], then `matches = 0` and press [[kbd:Enter]].", "Type `for _ in range(trials):` and press [[kbd:Enter]].", "Type `a = random.randint(1, 6)` and press [[kbd:Enter]], then `b = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `if a == b:` and press [[kbd:Enter]], then `matches += 1` and press [[kbd:Enter]].", "Tap **⌫** twice to reach the left edge, and type `print(matches / trials)`."]},
           {code:['import random','','random.seed(1)','trials = 10_000','matches = 0','for _ in range(trials):','    a = random.randint(1, 6)','    b = random.randint(1, 6)','    if a == b:','        matches += 1','print(matches / trials)'].join("\n"), lang:"py", label:"What your code should look like", pylab:"pl-hello"},
-          "Run it. You should see `0.1641` (on Python 3.13 and 3.14), close to the exact 0.167. Then remove the `random.seed(1)` line and run it three times. Each run gives a slightly different estimate, all near 0.167."
+          "Run it. You should see `0.1641` (on Python 3.13 and 3.14), close to the exact 0.167. Then remove the `random.seed(1)` line and run it three times. Each run gives a slightly different estimate, all near 0.167.",
+          {lab:"pl-simulate", t:"Python Lab: Roll for doubles"}
         ]},
       {h:"Optional: estimating π", body:[
           "This section uses a little geometry. It is optional: nothing later depends on it.",

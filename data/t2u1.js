@@ -73,7 +73,7 @@ ICA.addUnit({
         "At the end of the paragraph, add a few words of your own, before `</p>`. They should appear in the Preview in normal text.",
         "Add a third line: `<p>Everyone is welcome.</p>`. A second paragraph should appear under the first one."
       ]},
-      "Your page no longer says Green Corner Garden, so **Check** would now complain. That’s fine: your ✓ for the challenge stays. From now on you can use **Your first page** as your **scratch page**: a place to try any HTML. Whatever you write there replaces what was there before. **Start again** brings back the challenge’s first line."
+      "Your page no longer says Green Corner Garden, so **Check** would now complain. That’s fine: your ✓ for the challenge stays. To try other code from now on, use the Web Lab’s **Blank page**. It has a tab each for HTML, CSS and JavaScript, a live Preview, and nothing to check or pass. Whatever you write there stays on this device until you change it. **Start again** brings back its starting example."
     ]},
     {h:"One page, many files", body:[
       "Most pages need more than one file. While the browser reads the HTML, it finds lines that name **other** files, and it asks the server for each one. MDN sorts the files of a website into two groups:",
@@ -82,7 +82,7 @@ ICA.addUnit({
         "**Assets** are everything else that the page shows or offers: images, fonts, videos, sound files, PDFs."
       ]},
       "Here is one element that names another file. It shows a photo:",
-      {code:'<img src="tomatoes.jpg" alt="Ripe tomatoes on the vine">', lang:"html", label:"An image element", weblab:"wl-first-page"},
+      {code:'<img src="tomatoes.jpg" alt="Ripe tomatoes on the vine">', lang:"html", label:"An image element", weblab:"wl-scratch"},
       {list:[
         "`img` means image. This element has no closing tag, because it holds no text.",
         "`src=\"tomatoes.jpg\"` names the file to fetch. `src` is short for source.",
@@ -91,10 +91,10 @@ ICA.addUnit({
       "When the browser reaches this line, it sends a **new request**: “please send tomatoes.jpg”. Every file is a separate request with its own response. So a page with one HTML file and three photos needs at least four requests. A CSS file can name more files in turn, such as fonts. Real news and shopping pages often need dozens.",
       {h:"Your turn 3"},
       {ol:[
-        "In your scratch page (**Your first page**), add the image line from the box above under your paragraphs.",
+        "Open the Web Lab **Blank page** (the **Try in Web Lab** link above the image line). In the **HTML** tab, add the image line from the box above at the end, on a new line.",
         "Look at the Preview. The Web Lab has no file called tomatoes.jpg. So the browser asks for it and gets nothing back.",
         "You should see the words **Ripe tomatoes on the vine** where the photo would be. Some browsers also show a small broken-picture icon.",
-        "Notice that the heading and the paragraphs are still there. A missing file breaks only its own part of the page."
+        "Notice that the heading, the paragraph and the button are still there. A missing file breaks only its own part of the page."
       ]},
       {key:"Every file is its own request. The HTML comes first and tells the browser what else to fetch."}
     ]},
@@ -163,10 +163,10 @@ ICA.addUnit({
     ]},
     {id:"t2u1-l1-x7", type:"explain", q:"Explain why the same web page can look different on a phone and on a laptop, using what the server actually sends.", hint:"Think of a recipe sent by mail: where is the cake actually baked?", model:"The server doesn’t send a finished page. It sends files. These are the HTML, plus the CSS, JavaScript, images and fonts that the HTML names. Each file has its own request. The visitor’s browser then builds the page itself. This process is called rendering. It is like a cake baked from a mailed recipe in the visitor’s own kitchen. Each browser lays out the page for its own screen size, fonts and settings. So a narrow phone and a wide laptop show different layouts from the very same files.", points:["Says the server sends files, not a finished page","Says the browser fetches the other files the HTML names","Says the browser builds (renders) the page on the visitor’s device","Links the difference to each device’s screen, fonts or settings"]}
    ],
-   apply:{intro:"Make the scratch page your own, and see that a photo on a real page is a file of its own.", tasks:[
+   apply:{intro:"Make the Blank page your own, and see that a photo on a real page is a file of its own.", tasks:[
      {t:"A page about something you like", how:[
-       "Open your scratch page, **Your first page**, in the Web Lab.",
-       "Delete what you wrote before, but keep the first line, the note that starts with `<!--`. Write a page about something you like: a recipe, a team, a place.",
+       "Open the Web Lab **Blank page**.",
+       "In the **HTML** tab, delete everything that is there. Write a page about something you like: a recipe, a team, a place.",
        "Use one `<h1>` for the title and at least two `<p>` paragraphs.",
        "Check the Preview: one large heading and two paragraphs of normal text. If the second paragraph is large and bold too, look for a `</h1>` without its slash."
      ], write:"Paste your HTML."},
@@ -376,15 +376,15 @@ ICA.addUnit({
     ]},
     {h:"HTML: say what each part is", body:[
       "Here is the content of a tiny café page. You already know `<h1>` and `<p>` from Lesson 1.",
-      {code:'<h1>Café Luna</h1>\n<p>Fresh bread every morning.</p>\n<p id="msg">Hello!</p>\n<button id="btn">Say good morning</button>', lang:"html", label:"The café page (HTML)", weblab:"wl-first-page"},
+      {code:'<h1>Café Luna</h1>\n<p>Fresh bread every morning.</p>\n<p id="msg">Hello!</p>\n<button id="btn">Say good morning</button>', lang:"html", label:"The café page (HTML)", weblab:"wl-scratch"},
       {list:[
         "`<button>…</button>` makes a button. The words between the tags are its label.",
         "`id=\"msg\"` is extra information written **inside** an opening tag. Extra information like this is called an [[attribute]]. The `id` attribute gives an element a name, so that CSS and JavaScript can find it later. Here the second paragraph is called `msg` and the button is called `btn`."
       ]},
       {h:"Your turn 1"},
       {ol:[
-        "Open your scratch page, **Your first page**, in the Web Lab (the **Try in Web Lab** link above the code).",
-        "Delete what you wrote before, but keep the first line, the note that starts with `<!--`.",
+        "Open the Web Lab **Blank page** (the **Try in Web Lab** link above the code).",
+        "In the **HTML** tab, delete everything that is there.",
         "Type the four lines above, or tap **Copy** on the code box and paste them.",
         "The Preview should show the heading, two short paragraphs and a gray button. Tap the button. **Nothing happens**: so far there is no JavaScript to make it work."
       ]}
@@ -400,8 +400,8 @@ ICA.addUnit({
       ]},
       "One rule can hold several declarations, each ending with a semicolon: `button { background: gold; color: black; }`. Here, `background` is the color behind the button’s label.",
       {h:"Your turn 2"},
-      "In a page made of one HTML file, CSS goes inside a `<style>` element. It holds CSS rules instead of text to show. Add it at the very top of your scratch page, above the `<h1>` line:",
-      {code:'<style>\n  h1 { color: teal; }\n</style>', lang:"html", label:"Add at the top of your scratch page", weblab:"wl-first-page"},
+      "In a page made of one HTML file, CSS goes inside a `<style>` element. It holds CSS rules instead of text to show. Add it at the very top of the **HTML** tab on your Blank page, above the `<h1>` line. (The Blank page also has a CSS tab of its own; Unit 3 uses it. Here, practice the `<style>` way.)",
+      {code:'<style>\n  h1 { color: teal; }\n</style>', lang:"html", label:"Add at the top of the HTML tab", weblab:"wl-scratch"},
       {ol:[
         "The heading **Café Luna** in the Preview should turn teal (a blue-green).",
         "Change `teal` to `purple`. The heading should turn purple.",
@@ -500,7 +500,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Build a tiny page of your own in all three languages. Everything works in the Web Lab on a phone.", tasks:[
      {t:"Your own three-language page", how:[
-       "Open your scratch page, **Your first page**. Delete what is there, but keep the first line, the note that starts with `<!--`.",
+       "Open the Web Lab **Blank page**. In the **HTML** tab, delete everything that is there. Write all of this page in the HTML tab.",
        "Write a heading, one paragraph, an empty paragraph `<p id=\"out\"></p>` and a button `<button id=\"go\">…</button>` with a label of your choice.",
        "At the top, add a `<style>` element with two rules: one for `h1` and one for `button`. Choose your own colors (names such as `navy`, `tomato` or `seagreen` work).",
        "At the very bottom, add `<script>` and `<\/script>`. Between them, write the café script again, with three changes: `#btn` becomes `#go`, `#msg` becomes `#out`, and **Good morning!** becomes your own message.",
@@ -557,15 +557,16 @@ ICA.addUnit({
     {h:"HTML guesses", body:[
       "The three languages react to mistakes in completely different ways. Knowing this saves hours of confusion.",
       "**HTML guesses.** Browsers never refuse to show a page because of an HTML mistake. They follow repair rules written in the HTML standard and carry on, but their guess may not be what you meant. Here the closing `</h1>` is missing:",
-      {code:'<h1>Café Luna\n<p>Fresh bread every morning.</p>\n<p>Open 7 to 3.</p>', lang:"html", label:"Broken on purpose", weblab:"wl-first-page", cap:"The browser keeps the heading open until the end, so it puts both paragraphs **inside** the heading. Everything turns large and bold."},
+      {code:'<h1>Café Luna\n<p>Fresh bread every morning.</p>\n<p>Open 7 to 3.</p>', lang:"html", label:"Broken on purpose", weblab:"wl-scratch", cap:"The browser keeps the heading open until the end, so it puts both paragraphs **inside** the heading. Everything turns large and bold."},
       {h:"Your turn 2"},
       {ol:[
-        "Open your scratch page, **Your first page**. It should still hold a page with an `<h1>` heading and paragraphs from Lesson 3.",
-        "Delete the `</h1>` at the end of the heading line.",
-        "In the Preview, the paragraphs under it should turn large and bold, like the heading. No error message appears.",
-        "Type `</h1>` back. The paragraphs return to normal text."
+        "Open the Web Lab **Blank page** (the **Try in Web Lab** link above the code). In the **HTML** tab, delete everything that is there.",
+        "Type the three lines above, or tap **Copy** on the code box and paste them.",
+        "In the Preview, the two paragraphs should be large and bold, like the heading. The page shows no error message.",
+        "Type `</h1>` at the end of line 1. The paragraphs return to normal text.",
+        "Delete that `</h1>` again and press **Check my code**. The Web Lab points to line 1 and names the missing tag. A real browser never tells visitors this, so a checker like this one is useful."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
+      {lab:"wl-scratch", t:"Web Lab: Blank page"}
     ]},
     {h:"CSS skips", body:[
       "**CSS skips.** When the browser meets a declaration it can’t understand, it ignores that declaration and carries on with the next one. A single missing semicolon can make it skip two:",
@@ -658,7 +659,7 @@ ICA.addUnit({
    apply:{intro:"Break a page on purpose, three ways, so you’ll recognize each kind of failure later. Everything works in the Web Lab on a phone.", tasks:[
      {t:"Break it, three ways", how:[
        "In **Color a heading**, add a second declaration under the color, such as `font-size: 48px;`. Then delete the semicolon after the color. Which styles stop working? Put it back.",
-       "In your scratch page, **Your first page**, write a paragraph with a word in **bold**: `<p>Open <b>every</b> day</p>`. `<b>` makes text bold. Now delete `</b>` and add a second paragraph under it. What happens to the second paragraph? Put `</b>` back.",
+       "On the Web Lab **Blank page**, in the **HTML** tab, write a paragraph with a word in **bold**: `<p>Open <b>every</b> day</p>`. `<b>` makes text bold. Now delete `</b>` and add a second paragraph under it. What happens to the second paragraph? Put `</b>` back.",
        "In **Change text on click**, delete the closing quote after `Good morning!`. Does anything still happen when you tap the button? Press **Check** and read the Web Lab’s message, then fix it."
      ], write:"For each break: what you changed, what you saw, and which rule it shows (guesses, skips or stops)."},
      {t:"Optional, needs a computer: switch off a real page’s CSS", how:{
@@ -1208,23 +1209,23 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "The Web Lab shows the same difference. Its editor holds your source, and its Preview shows the page the browser built.",
       {ol:[
-        "Open your scratch page, **Your first page**, and add these two lines at the end: `<p>First` and `<p>Second`, with no closing tags.",
+        "Open the Web Lab **Blank page**. In the **HTML** tab, add these two lines at the end: `<p>First` and `<p>Second`, with no closing tags.",
         "The Preview should show **two separate paragraphs**. The browser added the missing `</p>` tags while building the page.",
         "Your editor still shows your text without them. On a computer, the Inspector would show the added `</p>` tags.",
         "Delete the two lines again."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page"}
+      {lab:"wl-scratch", t:"Web Lab: Blank page"}
     ]},
     {h:"Why a screenshot proves nothing", body:[
       "Anyone can make a page **show** anything with the Inspector, then take a screenshot. Scammers edit bank balances, order confirmations and “payment sent” pages in exactly this way (see {{social-engineering}}).",
       {h:"Your turn 4"},
       {ol:[
-        "Open your scratch page, **Your first page**, in the Web Lab.",
-        "Under your page, add `<h1>Payment received</h1>` and `<p>Amount: 5,000 dollars</p>`.",
+        "Open the Web Lab **Blank page**.",
+        "In the **HTML** tab, under what is there, add `<h1>Payment received</h1>` and `<p>Amount: 5,000 dollars</p>`.",
         "Look at the Preview: a convincing “payment” page, made in one minute with two lines of HTML.",
         "Delete the two lines again."
       ]},
-      {lab:"wl-first-page", t:"Open your scratch page: Your first page"},
+      {lab:"wl-scratch", t:"Web Lab: Blank page"},
       "So when someone sends you a screenshot of a page as proof, it proves nothing. Visit the real site yourself, by typing its address, and check there."
     ]},
     {h:"Pretend to be a phone", body:[
@@ -1326,15 +1327,16 @@ ICA.addUnit({
       "Don’t worry if you see red errors in the Console of big websites you didn’t make. Many sites have errors that visitors never notice. They’re the site’s problem, not your device’s."
     ]},
     {h:"On a phone: the Web Lab as your Console", body:[
-      "Phone browsers have no Console. For your own code, the Web Lab does the same two jobs: when you press **Check**, it shows JavaScript errors with a line number, and the messages your code wrote with `console.log` as it started.",
+      "Phone browsers have no Console. For your own code, the Web Lab’s **Blank page** has one: a **Console** box under the Preview. It shows the messages your code writes with `console.log` and any JavaScript errors, as they happen, with a plain explanation of each error. Its **Check my code** button adds the line number.",
       {h:"Your turn 2"},
       {ol:[
-        "Open **Change text on click** in the Web Lab.",
-        "Tap at the very start of line 1, press Enter to make an empty line, and type `console.log(\"Script ran\");` on it.",
-        "Press **Check**. Under **Console output** you should see **Script ran**: the message your code wrote to the Console.",
-        "Your ✓ stays, because the button still does its job. You can leave the line there."
+        "Open the Web Lab **Blank page** (the link below) and tap the **JavaScript** tab.",
+        "Delete what is there and type `console.log(\"Script ran\");`",
+        "Look at the **Console** under the Preview. You should see **Script ran**: the message your code wrote.",
+        "Now delete the `)` near the end. The Console shows a red error, `SyntaxError: missing ) after argument list`, with a plain explanation under it. Press **Check my code** to see the line number.",
+        "Type the `)` back. The error goes away, and **Script ran** comes back."
       ]},
-      {lab:"wl-js-hello", t:"Open: Change text on click"}
+      {lab:"wl-scratch", t:"Web Lab: Blank page"}
     ]},
     {h:"The Network panel: every file, one row each", body:[
       "The [[network-panel|Network panel]] lists every request the page makes. Open it, then **reload** the page, because it records only while it’s open. Each file gets a row. The row shows its **name**, **status** code, **type** (document, stylesheet, script, image, font), **size** and **time**. A **waterfall** chart shows when each file started and finished.",

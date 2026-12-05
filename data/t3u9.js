@@ -320,7 +320,8 @@ ICA.addUnit({
       "Type this and run it. Predict first: which names have a lowercase **a** as their second letter?",
       {code:"SELECT name FROM members WHERE name LIKE '_a%';", lang:"sql", label:"Type this"},
       {code:"name\nDana\nFatou", lang:"txt", label:"Output (2 rows)"},
-      "Dana and Fatou: D-**a** and F-**a**. Now change the pattern to `'%n%'` (an n anywhere). Expected: Chen, Dana and Eitan. The `%` and `_` keys are in the row under the box."
+      "Dana and Fatou: D-**a** and F-**a**. Now change the pattern to `'%n%'` (an n anywhere). Expected: Chen, Dana and Eitan. The `%` and `_` keys are in the row under the box.",
+      {lab:"dl-sql-inlike", t:"Lab challenge “IN and LIKE: pick members”: combine a list of years with a pattern"}
     ]},
     {h:"Quotes inside text", body:[
       "What if the text itself contains an apostrophe, like O’Neill or Kofi’s? A single quote inside single quotes ends the text early, and the rest is nonsense to SQL. (`AS label` in these two queries only gives the result column a name; Lesson 4 explains it.)",
@@ -362,7 +363,7 @@ ICA.addUnit({
       {t:"`WHERE name = ‘Kofi’s Garden Group’`", why:"Curly quotes aren’t SQL quotes. SQLite would read them as part of a name and stop with an error."}
     ]}
    ],
-   apply:{intro:"The Data Lab has no challenge for IN, BETWEEN or LIKE yet, so these tasks use the SQL scratchpad. Press ▶ Run and compare with the expected results below.", tasks:[
+   apply:{intro:"This lesson’s Data Lab challenge practices IN and LIKE together. These tasks use the SQL scratchpad for the rest, including BETWEEN. Press ▶ Run and compare with the expected results below.", tasks:[
      {t:"Three questions, three shortcuts", how:["(a) Show the crop and kg of every harvest that isn’t beans or tomatoes. Use `NOT IN`.","(b) Show the names of members who joined from 2021 to 2024, counting both years. Use `BETWEEN`.","(c) Show the crop, kg and month of the kale and squash harvests from June 2026 or later. Use `IN` for the crops and `month >= '2026-06'`.","Check each result against the proof below."], write:"My three queries and their results…"},
      {t:"Find the mistake", how:["Type `SELECT crop, kg FROM harvests WHERE crop = 'kale' OR 'squash';` and run it. How many rows do you get, and which crop is missing?","Fix it in two different ways: once with OR and a full second condition, once with IN. Both should give 4 rows."]}
    ], proof:"(a) kale 3.5, squash 10.5, kale 1.5, squash 6.5. (b) Ama 2021, Bilal 2024, Dana 2023. (c) squash 10.5 2026-08, kale 1.5 2026-06, squash 6.5 2026-09. The broken OR query returns only the 2 kale rows; both fixes return 4 rows."},
@@ -832,7 +833,8 @@ ICA.addUnit({
       "In the SQL scratchpad, type the LEFT JOIN from the previous card and run it:",
       {lab:"dl-sql-scratch", t:"Open the SQL scratchpad. To come back, use your browser’s Back button."},
       {code:"SELECT m.name, p.bed\nFROM members AS m\nLEFT JOIN plots AS p ON m.plot_id = p.id;", lang:"sql", label:"Type this"},
-      "Check: 6 rows, Eitan with NULL. Then delete the word `LEFT` and run it again: 5 rows."
+      "Check: 6 rows, Eitan with NULL. Then delete the word `LEFT` and run it again: 5 rows.",
+      {lab:"dl-sql-leftjoin", t:"Lab challenge “LEFT JOIN: every member, plot or not”"}
     ]},
     {h:"Finding what’s missing", body:[
       "The NULLs a left join adds are useful: they let you **find what’s missing**. Keep only the rows where the right-hand table found nothing:",
@@ -868,7 +870,8 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Type the bed query with two inner joins from the previous card, and run it. Expected: 3 rows.",
       {code:"SELECT p.bed, SUM(h.kg) AS kg\nFROM harvests AS h\nJOIN members AS m ON h.member_id = m.id\nJOIN plots AS p ON m.plot_id = p.id\nGROUP BY p.bed\nORDER BY kg DESC;", lang:"sql", label:"Type this"},
-      "Change the second `JOIN` to `LEFT JOIN` and run it again: 4 rows, one with bed NULL. Then check the total yourself: `SELECT SUM(kg) FROM harvests;` gives 46."
+      "Change the second `JOIN` to `LEFT JOIN` and run it again: 4 rows, one with bed NULL. Then check the total yourself: `SELECT SUM(kg) FROM harvests;` gives 46.",
+      {lab:"dl-sql-joingroup", t:"Lab challenge “JOIN and GROUP BY: kg per member”"}
     ]},
     {h:"Fan-out: when a join repeats rows", body:[
       "Joins can also make totals too **big**. Try totaling the plot area after joining plots to harvests:",
@@ -911,7 +914,7 @@ ICA.addUnit({
       {t:"size_m2 is stored as text", why:"Text would cause odd sorting, not a larger sum. The values are numbers."}
     ]}
    ],
-   apply:{intro:"The Data Lab has no LEFT JOIN challenge yet, so both tasks use the SQL scratchpad.", tasks:[
+   apply:{intro:"The Data Lab challenges in this lesson cover a LEFT JOIN and a JOIN with GROUP BY. These tasks use the SQL scratchpad.", tasks:[
      {t:"Who is missing?", how:["Write a left join that lists every plot with the name of its member: start `FROM plots AS p LEFT JOIN members AS m ON m.plot_id = p.id`. How many rows, and is anyone missing a member?","Write a query that lists the members who have **no harvests**, using `LEFT JOIN harvests` and `IS NULL`. On the garden data, the answer is no rows: every member has harvested."], write:"My two queries and what they showed…"},
      {t:"Kilograms per square meter", how:["Which member gets the most from each square meter of their plot? Start from this skeleton, and add the SELECT line and the rest: `FROM members AS m JOIN plots AS p ON m.plot_id = p.id JOIN harvests AS h ON h.member_id = m.id`.","Show `m.name` and `ROUND(SUM(h.kg) / p.size_m2, 2) AS kg_per_m2`. Group by `m.id, m.name, p.size_m2`, and sort highest first.","Explain in one sentence why Eitan isn’t in your result, and whether that’s right for this question."], write:"My query, the top member, and my sentence about Eitan…"}
    ], proof:"Every plot has a member (5 rows: 1 Ama, 2 Bilal, 3 Chen, 4 Dana, 5 Fatou). The no-harvest query returns no rows. Kilograms per square meter: Dana 1.9, Chen 1.44, Ama 1.08, Bilal 0.63, Fatou 0.55. Eitan has no plot, so there is no area to divide by, and leaving him out is right for this question."},

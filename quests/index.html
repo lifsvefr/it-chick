@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=143">
+<link rel="stylesheet" href="../shared/style.css?v=144">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=143"></script>
+<script src="../shared/engine.js?v=144"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="props.js?v=143"></script>
-<script src="../data/story.js?v=143"></script>
-<script src="../data/story-audio.js?v=143"></script>
+<script src="props.js?v=144"></script>
+<script src="../data/story.js?v=144"></script>
+<script src="../data/story-audio.js?v=144"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -210,7 +210,7 @@ function capstone(c){
     return '<div class="task"><input type="checkbox" id="tk'+i+'" data-task="'+i+'"'+((s.apply || {})[i] ? " checked" : "")+'><div style="flex:1;min-width:0"><label for="tk'+i+'"><b>'+(i + 1)+'.</b> '+md(st.t)+'</label>'+
       (st.units && st.units.length ? '<span class="small muted" style="display:block;margin-top:2px">Uses '+st.units.map(unitLink).join(", ")+'</span>' : '')+
       '<div class="how"><ol>'+st.how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>'+
-      (st.write ? '<label class="lb" for="w'+i+'" style="display:block;margin-top:8px">Your notes</label><textarea id="w'+i+'" data-write="'+i+'" placeholder="'+esc(st.write)+'">'+esc(notes[i] || "")+'</textarea><span class="small muted">Saved on this device as you type.</span>' : '')+'</div></div>';
+      (st.write ? writeBox(i, st.write, notes[i]) : '')+'</div></div>';
   }).join("")+'</div>';
   h += '<h2>Rubric: check your own work</h2><p class="small muted">For each point, would someone reading your work see this? Be honest: it’s just for you, and it goes into your capstone record in the Printer.</p><div class="stack">'+c.rubric.map(function(r, i){ var v = rub[i] == null ? -1 : rub[i];
     return '<div class="card"><b>'+md(r.c)+'</b><p class="small">'+md(r.d)+'</p><div class="seg3" role="group" aria-label="'+esc(r.c.replace(/[*_`]/g, ""))+'">'+[["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-rub="'+i+'" data-v="'+o[0]+'" aria-pressed="'+(+o[0] === v)+'">'+o[1]+'</button>'; }).join("")+'</div></div>'; }).join("")+'</div>';
@@ -218,6 +218,27 @@ function capstone(c){
   h += '<div class="lessonnav"><a class="btn" href="../forge/index.html">🖨️ Print my capstone record</a><button class="btn primary" data-capdone>'+(s.done ? "Finished ✓" : "Mark my capstone finished")+'</button></div>';
   h += '<button class="report" data-report="Capstone: '+esc(c.title)+'">Report a mistake in this capstone</button></div>';
   app.innerHTML = h;
+}
+
+/* ---------- a notes box for an Apply task or capstone stage with `write:` (Dec 2026) ----------
+   The `write` text used to be only grey placeholder text that vanished on the first key. Now it stays visible:
+   an outline ("Date · Device · …", "Title… Aim… Limitation…" or one heading per line) is shown above the box AND
+   put into the empty box as editable lines; a one-line prompt is shown above the box. Once the learner has typed
+   (even emptied the box), their own text is kept and the box is never refilled. */
+function writeParts(w){
+  var t = String(w).trim(), parts;
+  if (/\n/.test(t)) parts = t.split(/\n+/);
+  else if (/\s·\s/.test(t)) parts = t.split(/\s+·\s+/);
+  else if (/…\s*\S/.test(t)) parts = t.replace(/…\s*/g, "…\u0001").split("\u0001");   // no look-behind: older iPhones can’t read it
+  else parts = [t];
+  return parts.map(function(x){ return x.trim(); }).filter(Boolean);
+}
+function writePlain(x){ return String(x).replace(/\[([^\]]+)\]\{[^}]*\}/g, "$1").replace(/\*\*|`/g, ""); }
+function writeBox(i, w, saved){
+  var parts = w === true ? [] : writeParts(w), outline = parts.length > 1;
+  var fill = saved != null ? saved : outline ? parts.map(function(x){ x = writePlain(x); return x + (/[…:?.!。？]$/.test(x) ? " " : ": "); }).join("\n") : "";
+  var top = w === true ? '' : outline ? '<div class="wtpl"><span class="small muted">Your notes follow this outline (it’s in the box, ready to fill in):</span><ol>'+parts.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<p class="wprompt small">'+md(w)+'</p>';
+  return '<label class="lb" for="w'+i+'" style="display:block;margin-top:8px">Your notes</label>'+top+'<textarea id="w'+i+'" data-write="'+i+'"'+(outline ? ' rows="'+Math.min(12, parts.length + 2)+'"' : '')+' placeholder="'+esc(w === true ? "Write what you noticed…" : outline ? "Write your notes here…" : writePlain(w))+'">'+esc(fill)+'</textarea><span class="small muted">Saved on this device as you type.</span>';
 }
 
 /* ---------- one unit ---------- */
@@ -242,7 +263,7 @@ function unit(id){
 
 /* ---------- reading: always obvious ---------- */
 function bookTitle(r){ var b = ICA.books[r.book]; return b ? b.title : ""; }
-function readGroups(l){ var g = [], by = {}; l.read.forEach(function(r){ if (!by[r.book]){ by[r.book] = {b:ICA.books[r.book] || {}, items:[]}; g.push(by[r.book]); } by[r.book].items.push(r); }); return g; }
+function readGroups(l){ var g = [], by = {}; l.read.filter(function(r){ return ICA.books[r.book]; }).forEach(function(r){ if (!by[r.book]){ by[r.book] = {b:ICA.books[r.book] || {}, items:[]}; g.push(by[r.book]); } by[r.book].items.push(r); }); return g; }
 function readCard(l){
   if (!l.read || !l.read.length) return "";
   var s = ICA.lessonState(l.id);
@@ -296,6 +317,10 @@ document.addEventListener("click", function(e){
   a.play().catch(function(){});
   img.classList.remove("meow"); void img.offsetWidth; img.classList.add("meow");
 });
+/* "Before you start" opens once per lesson: the first time the learner opens it (Dec 2026). A lesson they have
+   already started (cards, Learn, Try, Apply or Check) or seen the pop-up for never shows it again; the reading
+   card or chip at the top of the lesson stays. It lists only the lesson's own `read:` entries. */
+function firstOpen(s){ return !s.readSeen && !s.readDone && !s.learn && !s.card && !s.done && !s.check && !s.applyDone && !Object.keys(s.tries || {}).length && !Object.keys(s.apply || {}).some(function(k){ return s.apply[k]; }); }
 function readingSheet(l, first){
   var s = ICA.lessonState(l.id), gs = readGroups(l);
   ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>Read this for “'+esc(l.title)+'”</h2>'+
@@ -382,7 +407,7 @@ function renderPart(l){
       if (Array.isArray(tk.how)) how = '<div class="how"><ol>'+tk.how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>';
       else if (tk.how){ var steps = tk.how[os] || tk.how.all; how = steps ? '<div class="how"><ol>'+steps.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<div class="how">No device-specific steps for this one. The idea is the same everywhere.</div>'; }
       if (tk.app){ var asteps = tk.app[app] || tk.app.all; how += asteps ? '<div class="how"><ol>'+asteps.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<div class="how">'+(tk.appNote ? md(tk.appNote) : 'This app doesn’t have this feature, or it works very differently. Try one of the other apps if you can.')+'</div>'; }
-      var wr = tk.write ? '<label class="lb" for="w'+i+'" style="display:block;margin-top:8px">Your notes</label><textarea id="w'+i+'" data-write="'+i+'" placeholder="'+esc(tk.write === true ? "Write what you noticed…" : tk.write)+'">'+esc((s.notes||{})[i]||"")+'</textarea><span class="small muted">Saved on this device as you type.</span>' : '';
+      var wr = tk.write ? writeBox(i, tk.write, (s.notes||{})[i]) : '';
       return '<div class="task"><input type="checkbox" id="tk'+i+'" data-task="'+i+'"'+(s.apply[i]?" checked":"")+'><div style="flex:1;min-width:0"><label for="tk'+i+'">'+md(tk.t)+'</label>'+how+wr+'</div></div>';
     }).join("")+'</div>';
     if (a.proof){ var pv = s.proof == null ? -1 : s.proof;
@@ -409,6 +434,11 @@ function termsOf(txt){
   (s.match(/[ぁ-ヿ㐀-鿿々ー]{2,}/g) || []).forEach(function(w){ t[w] = 1; });
   return t;
 }
+/* "Answer to Your turn 2" / "Answers to Your turn 1" as a sub-heading, an example box's label, or a paragraph's bold start */
+var ANS_RE = /^\s*(\*\*)?\s*Answers? (to|for) (Your turn|Try it)/i, TURN_RE = /^\s*(\*\*)?\s*Your turn\b/i;
+function blockHead(b){ if (b == null) return ""; if (typeof b === "string") return b; if (b.h) return b.h; if (b.ex != null || b.code !== undefined) return b.label || ""; return ""; }
+function isAnswer(b){ return ANS_RE.test(blockHead(b)); }
+function isTurn(b){ return TURN_RE.test(blockHead(b)); }
 window.ICA_buildDeck = function(l){ return buildDeck(l); };   /* for tools/tests */
 function buildDeck(l){
   var cards = [{k:"intro"}];
@@ -427,15 +457,20 @@ function buildDeck(l){
     (place[at] = place[at] || []).push(ex);
   });
   secs.forEach(function(sec, si){
-    var cur = {k:"content", h:sec.h, first:true, blocks:[]}, n = 0;
+    var cur = {k:"content", h:sec.h, first:true, blocks:[]}, n = 0, ansOnly = isAnswer(sec.h);
     (sec.body || []).forEach(function(b){
       var w = words(b), big = b && (b.fig || b.table);
+      /* an answer to a Your turn task always starts a new card, so it never shows under its task (Dec 2026);
+         a card that began with an answer keeps the rest of that answer, until the next Your turn starts */
+      if (isAnswer(b) && cur.blocks.length && !ansOnly){ cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks:[]}; n = 0; }
+      if (isAnswer(b) && !cur.blocks.length) ansOnly = true;
+      else if (isTurn(b)) ansOnly = false;
       if (cur.blocks.length && !(cur.blocks.length === 1 && typeof cur.blocks[0] === "string" && /:\s*\**\s*$/.test(cur.blocks[0])) && ((n >= 110 && n + w > 190 && w > 30) || (big && n > 70))){   // a short line (a "Check:", a tip) stays with the task above it
         var carry = [], L = cur.blocks.length, isHead = function(x){ return x && x.h && Object.keys(x).length === 1; }, isLead = function(x){ return typeof x === "string" && /:\s*\**\s*$/.test(x); };
         if (L > 2 && isHead(cur.blocks[L - 2]) && isLead(cur.blocks[L - 1])) carry = cur.blocks.splice(L - 2);   // a heading + "Here is what each part does:" move together
         else if (L > 1 && (isHead(cur.blocks[L - 1]) || isLead(cur.blocks[L - 1]))) carry = cur.blocks.splice(L - 1);   // a lead-in line ending in ":" never ends a card
         else if (L > 2 && isHead(cur.blocks[L - 2]) && words(cur.blocks[L - 1]) <= 45) carry = cur.blocks.splice(L - 2);
-        cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks: carry}; n = carry.reduce(function(s, x){ return s + words(x); }, 0); }   // a sub-heading (and its short intro line) never ends a card: they move to the next card with the steps
+        cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks: carry}; n = carry.reduce(function(s, x){ return s + words(x); }, 0); if (carry.length) ansOnly = isAnswer(carry[0]); }   // a sub-heading (and its short intro line) never ends a card: they move to the next card with the steps
       cur.blocks.push(b); n += w;
     });
     if (cur.blocks.length) cards.push(cur);
@@ -706,7 +741,7 @@ function route(){
   else if (/^place-/.test(h) && ICA.tracks[h.slice(6)]) placement(h.slice(6));
   else if (capById(h)) capstone(capById(h));
   else if (/^story-/.test(h) && storyEp(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h))) story(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h));
-  else if (ICA.lessons[h]){ curPart = "learn"; lesson(h); var L0 = ICA.lessons[h], S0 = ICA.lessonState(h); if (L0.read && L0.read.length && !S0.readSeen && !S0.readDone && ICA.load().settings.readPop !== "off") readingSheet(L0, true); }
+  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h), fresh = firstOpen(S0); curPart = "learn"; lesson(h); if (fresh && L0.read && L0.read.length && ICA.load().settings.readPop !== "off") readingSheet(L0, true); else if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
   else home();
   window.scrollTo(0, 0);
 }

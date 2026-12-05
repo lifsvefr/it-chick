@@ -61,6 +61,7 @@ function tokenize(src, opts){
     if (m){
       i += m[0].length;
       var parts = m[0].split(":"), refs = parts.map(function(p){ var q = /^(\$?)([A-Za-z]{1,3})(\$?)(\d+)$/.exec(p); return {c:colToNum(q[2]), r:+q[4], ac:!!q[1], ar:!!q[3]}; });
+      if (parts.length === 1 && s[i] === "#" && !/^#(DIV|VALUE|NAME|REF|N\/A|NUM|NULL)/i.test(s.slice(i))){ i++; refs[0].spill = true; } // B2# = the whole list that spills from B2
       push(parts.length === 2 ? "range" : "ref", refs, st); continue;
     }
     m = /^\$?[A-Za-z]{1,3}:\$?[A-Za-z]{1,3}(?![A-Za-z0-9_(])/.exec(s.slice(i));
@@ -131,7 +132,7 @@ function parse(src, opts){
     if (t.type === "str") return {k:"str", v:t.v};
     if (t.type === "bool") return {k:"bool", v:t.v};
     if (t.type === "errlit") return {k:"errlit", v:t.v};
-    if (t.type === "ref"){ var r = t.v[0]; return {k:"ref", c:r.c, r:r.r, ac:r.ac, ar:r.ar, pos:t.pos, end:t.end}; }
+    if (t.type === "ref"){ var r = t.v[0], rn = {k:"ref", c:r.c, r:r.r, ac:r.ac, ar:r.ar, pos:t.pos, end:t.end}; if (r.spill) rn.spill = true; return rn; }
     if (t.type === "range"){ return {k:"range", a:t.v[0], b:t.v[1], pos:t.pos, end:t.end}; }
     if (t.type === "name") return {k:"name", v:t.v, pos:t.pos};
     if (t.type === "("){ var x = cmp(); var c = next(); if (!c || c.type !== ")") throw syntax(c ? "Something unexpected after a part in parentheses: check for a missing operator like + or *." : "A parenthesis ( is opened but never closed. Add ).", c ? c.pos : body.length); return {k:"paren", x:x}; }
@@ -182,7 +183,7 @@ function print(n, sep){
     case "str": return '"' + n.v.replace(/"/g, '""') + '"';
     case "bool": return n.v ? "TRUE" : "FALSE";
     case "errlit": return n.v;
-    case "ref": return refText(n);
+    case "ref": return refText(n) + (n.spill ? "#" : "");
     case "range": return refText(n.a) + ":" + refText(n.b);
     case "name": return n.v;
     case "paren": return "(" + print(n.x, sep) + ")";
@@ -309,27 +310,88 @@ Range.prototype.at = function(i, j){ return this.sheet.get(this.c1 + j, this.r1 
 Range.prototype.values = function(){ var out = []; for (var i = 0; i < this.rows(); i++) for (var j = 0; j < this.cols(); j++) out.push(this.at(i, j)); return out; };
 Range.prototype.text = function(){ return numToCol(this.c1)+this.r1+":"+numToCol(this.c2)+this.r2; };
 FX.Range = Range;
+/* Arr: a list of values made by a function (FILTER, UNIQUE, SORT…), not cells on the sheet. It acts like a Range
+   for the functions that read it. As a cell's result it "spills" into the cells below and to the right (Excel 365,
+   Google Sheets and LibreOffice 24.8+ all do this). */
+function Arr(data){ this.data = data; this.sheet = null; this.c1 = 1; this.r1 = 1; this.c2 = data[0].length; this.r2 = data.length; }
+Arr.prototype = Object.create(Range.prototype);
+Arr.prototype.constructor = Arr;
+Arr.prototype.at = function(i, j){ return this.data[i][j]; };
+Arr.prototype.text = function(){ return "the list"; };
+FX.Arr = Arr;
+function grid(v){ if (v instanceof Arr) return v.data; if (v instanceof Range){ var g = []; for (var i = 0; i < v.rows(); i++){ var row = []; for (var j = 0; j < v.cols(); j++) row.push(v.at(i, j)); g.push(row); } return g; } return [[v]]; }
+function transpose(g){ return g[0].map(function(_, j){ return g.map(function(row){ return row[j]; }); }); }
+var ARRAY_FNS = {FILTER:1, UNIQUE:1, SORT:1, SPLIT:1, TEXTSPLIT:1, SEQUENCE:1};
 
 /* Sheet: cells keyed "A1" → {v:value} or {f:formulaText, ast} ; fmt per cell optional */
-function Sheet(cells){ this.cells = cells || {}; this.cache = {}; this.visiting = {}; this.maxCol = 26; this.maxRow = 999; }
+function Sheet(cells){ this.cells = cells || {}; this.cache = {}; this.visiting = {}; this.spills = {}; this.anchors = null; this.maxCol = 26; this.maxRow = 999; }
+function emptyCell(cell){ return !cell || (cell.ast === undefined && cell.f === undefined && (cell.v === undefined || cell.v === null || cell.v === "")); }
 Sheet.prototype.get = function(c, r){
   if (c < 1 || r < 1) return E("#REF!", "This reference points off the edge of the sheet (above row 1 or left of column A). That usually happens when a formula is copied and a reference moves too far.");
   var a = numToCol(c) + r, cell = this.cells[a];
-  if (!cell) return BLANK;
-  if (cell.ast === undefined && cell.f === undefined) return cell.v === undefined || cell.v === null || cell.v === "" ? BLANK : cell.v;
+  if (emptyCell(cell)) return this.spillAt(c, r);
+  if (cell.ast === undefined && cell.f === undefined) return cell.v;
   if (a in this.cache) return this.cache[a];
   if (this.visiting[a]) return E("#CIRC", "Circular reference: this formula depends on its own cell (directly or through other cells), so it can never finish calculating.");
   this.visiting[a] = true;
   var v;
-  try { var ast = cell.ast || parse(cell.f).ast; v = evaluate(ast, this); if (v instanceof Range) v = v.rows() === 1 && v.cols() === 1 ? v.at(0,0) : E("#VALUE!", "This formula gives a whole range, but a cell can only show one value. Wrap the range in a function such as SUM( ).");
+  try { var ast = cell.ast || parse(cell.f).ast; v = evaluate(ast, this);
+    if (v instanceof Arr) v = this.spill(a, c, r, v);
+    else if (v instanceof Range) v = v.rows() === 1 && v.cols() === 1 ? v.at(0,0) : E("#VALUE!", "This formula gives a whole range, but a cell can only show one value. Wrap the range in a function such as SUM( ).");
     if (isBlank(v)) v = 0; }
   catch (e){ v = E("#ERROR", e.message); }
   delete this.visiting[a];
   this.cache[a] = v;
   return v;
 };
-Sheet.prototype.reset = function(){ this.cache = {}; this.visiting = {}; };
+/* formula cells that may spill a list (they use FILTER, UNIQUE, SORT…), top to bottom, left to right */
+Sheet.prototype.anchorList = function(){
+  if (this.anchors) return this.anchors;
+  var out = [], cells = this.cells;
+  Object.keys(cells).forEach(function(a){
+    var cell = cells[a], ast = cell.ast; if (!ast && cell.f === undefined) return;
+    if (!ast){ try { ast = parse(cell.f).ast; } catch (e){ return; } }
+    var hit = false; walk(ast, function(n){ if (n.k === "fn" && ARRAY_FNS[n.name]) hit = true; });
+    if (hit){ var p = FX.parseAddr(a); if (p) out.push({a:a, c:p.c, r:p.r}); }
+  });
+  out.sort(function(x, y){ return x.r - y.r || x.c - y.c; });
+  return (this.anchors = out);
+};
+/* an empty cell shows a value if a list spills into it */
+Sheet.prototype.spillAt = function(c, r){
+  var L = this.anchorList();
+  for (var k = 0; k < L.length; k++){
+    var an = L[k]; if (an.c > c || an.r > r || this.visiting[an.a]) continue;
+    this.get(an.c, an.r);
+    var sp = this.spills[an.a];
+    if (sp && sp.ok && c <= sp.c2 && r <= sp.r2){ var v = sp.arr.at(r - an.r, c - an.c); return isBlank(v) ? 0 : v; }
+  }
+  return BLANK;
+};
+function sizeText(R, C){ return C === 1 ? R + " value" + (R > 1 ? "s" : "") + " (one under the other)" : R === 1 ? C + " values (side by side)" : R + " rows and " + C + " columns"; }
+Sheet.prototype.spill = function(a, c, r, arr){
+  var R = arr.rows(), C = arr.cols(), c2 = c + C - 1, r2 = r + R - 1;
+  if (R === 1 && C === 1){ this.spills[a] = {ok:true, c1:c, r1:r, c2:c, r2:r, arr:arr}; return arr.at(0, 0); }
+  if (c2 > this.maxCol || r2 > this.maxRow){ this.spills[a] = {ok:false}; return E("#SPILL!", "This formula gives a list of "+sizeText(R, C)+". From "+a+" that runs past the edge of the sheet (column "+numToCol(this.maxCol)+", row "+this.maxRow+"), so it can’t be shown. Move the formula up or to the left, or make the list shorter."); }
+  var area = a + ":" + numToCol(c2) + r2, blocked = [], self = this;
+  for (var i = 0; i < R; i++) for (var j = 0; j < C; j++){ if (!i && !j) continue; var b = numToCol(c + j) + (r + i); if (!emptyCell(this.cells[b])) blocked.push(b); }
+  if (!blocked.length) Object.keys(this.spills).forEach(function(o){ var sp = self.spills[o]; if (o !== a && sp.ok && !(sp.c2 < c || sp.c1 > c2 || sp.r2 < r || sp.r1 > r2)) blocked.push("the list from " + o); });
+  if (blocked.length){
+    this.spills[a] = {ok:false, area:area, blocked:blocked};
+    var many = blocked.length > 1, shown = blocked.slice(0, 4).join(", ") + (blocked.length > 4 ? "…" : "");
+    return E("#SPILL!", "This formula gives a list of "+sizeText(R, C)+", so it needs the cells "+area+" to spill into. "+shown+(many ? " aren’t" : " isn’t")+" empty, so the list has nowhere to go. Empty "+(many ? "those cells" : "that cell")+", or move the formula somewhere with room, and the list fills in by itself.");
+  }
+  this.spills[a] = {ok:true, c1:c, r1:r, c2:c2, r2:r2, arr:arr};
+  return arr.at(0, 0);
+};
+Sheet.prototype.reset = function(){ this.cache = {}; this.visiting = {}; this.spills = {}; this.anchors = null; };
 FX.Sheet = Sheet;
+function spillRange(sh, c, r){
+  var a = numToCol(c) + r, v = sh.get(c, r), sp = sh.spills && sh.spills[a];
+  if (sp && sp.ok) return new Range(sh, sp.c1, sp.r1, sp.c2, sp.r2);
+  if (isErr(v)) return v;
+  return E("#REF!", a+"# means “the whole list that spills from "+a+"”, but the formula in "+a+" doesn’t spill a list. Use a range like "+a+":"+a.replace(/\d+$/, "")+(r + 5)+" instead.");
+}
 
 function evaluate(n, sh){
   switch (n.k){
@@ -339,11 +401,11 @@ function evaluate(n, sh){
     case "errlit": return E(n.v, "This error was typed into the formula.");
     case "missing": return BLANK;
     case "paren": return evaluate(n.x, sh);
-    case "ref": return sh.get(n.c, n.r);
+    case "ref": return n.spill ? spillRange(sh, n.c, n.r) : sh.get(n.c, n.r);
     case "range": { var c1 = Math.min(n.a.c, n.b.c), c2 = Math.max(n.a.c, n.b.c), r1 = Math.min(n.a.r, n.b.r), r2 = Math.max(n.a.r, n.b.r); if (c1 < 1 || r1 < 1) return E("#REF!", "This range points off the edge of the sheet."); return new Range(sh, c1, r1, c2, r2); }
     case "name": return E("#NAME?", nameWhy(n.v));
-    case "un": { var x = scalar(evaluate(n.x, sh), "op"); if (isErr(x)) return x; if (n.op === "+") return isBlank(x) ? 0 : x; /* a leading + changes nothing, even for text (Excel, Sheets) */ var v = toNum(x); if (isErr(v)) return v; return -v; }
-    case "pct": { var y = scalar(evaluate(n.x, sh), "op"); var w = toNum(y); if (isErr(w)) return w; return w / 100; }
+    case "un": return unop(n.op, scalar(evaluate(n.x, sh), "op"));
+    case "pct": return pctop(scalar(evaluate(n.x, sh), "op"));
     case "bin": return binop(n.op, scalar(evaluate(n.l, sh), "op"), scalar(evaluate(n.r, sh), "op"));
     case "fn": {
       var f = FUNCS[n.name];
@@ -359,14 +421,39 @@ function evaluate(n, sh){
 }
 FX.evaluate = evaluate;
 /* inside a function's brackets a single cell reference acts as a 1-cell range (so SUM(B5) ignores text in B5, as spreadsheets do) */
-function evalR(n, sh){ if (n.k === "ref"){ if (n.c < 1 || n.r < 1) return E("#REF!", "This reference points off the edge of the sheet."); return new Range(sh, n.c, n.r, n.c, n.r); } return evaluate(n, sh); }
+function evalR(n, sh){ if (n.k === "ref" && !n.spill){ if (n.c < 1 || n.r < 1) return E("#REF!", "This reference points off the edge of the sheet."); return new Range(sh, n.c, n.r, n.c, n.r); } return evaluate(n, sh); }
 function scalar(v, ctx){
+  if (v instanceof Arr){
+    if (v.rows() === 1 && v.cols() === 1) return v.at(0, 0);
+    return E("#VALUE!", "This part gives a whole list of values, so it can’t be used directly with "+(ctx === "op" ? "+, -, *, / or &" : "this")+". Wrap it in a function such as SUM( ) or COUNTA( ).");
+  }
   if (v instanceof Range){
     if (v.rows() === 1 && v.cols() === 1) return v.at(0, 0);
     return E("#VALUE!", "A range like "+v.text()+" holds many values, so it can’t be used directly with "+(ctx === "op" ? "+, -, *, / or &" : "this")+". Use a function such as SUM("+v.text()+"), or point to a single cell.");
   }
   return v;
 }
+function unop(op, x){ if (isErr(x)) return x; if (op === "+") return isBlank(x) ? 0 : x; /* a leading + changes nothing, even for text (Excel, Sheets) */ var v = toNum(x); if (isErr(v)) return v; return -v; }
+function pctop(y){ var w = toNum(y); if (isErr(w)) return w; return w / 100; }
+/* evaluate a part value by value, the way list functions read their inputs: B2:B9>50 gives one TRUE/FALSE per row */
+function zip(l, r, f){
+  if (isErr(l) && !(r instanceof Range)) return l;
+  if (!(l instanceof Range) && !(r instanceof Range)) return f(l, r);
+  var A = grid(l), B = grid(r), R = Math.max(A.length, B.length), C = Math.max(A[0].length, B[0].length), out = [];
+  function pick(G, i, j){ var gi = G.length === 1 ? 0 : i, gj = G[0].length === 1 ? 0 : j; return gi < G.length && gj < G[0].length ? G[gi][gj] : E("#N/A", "Two lists of different sizes were combined, so some values have no partner. Make the ranges start and end on the same rows."); }
+  for (var i = 0; i < R; i++){ var row = []; for (var j = 0; j < C; j++) row.push(f(pick(A, i, j), pick(B, i, j))); out.push(row); }
+  return new Arr(out);
+}
+function evalArr(n, sh){
+  switch (n.k){
+    case "paren": return evalArr(n.x, sh);
+    case "bin": return zip(evalArr(n.l, sh), evalArr(n.r, sh), function(a, b){ return binop(n.op, a, b); });
+    case "un": return zip(evalArr(n.x, sh), 0, function(x){ return unop(n.op, x); });
+    case "pct": return zip(evalArr(n.x, sh), 0, function(x){ return pctop(x); });
+  }
+  return evaluate(n, sh);
+}
+FX.evalArr = evalArr;
 function binop(op, a, b){
   if (isErr(a)) return a; if (isErr(b)) return b;
   if (op === "&"){ return toText(a) + toText(b); }
@@ -496,11 +583,13 @@ function criteria(c){
 function wild(p){ var out = "", i; for (i = 0; i < p.length; i++){ var ch = p[i]; if (ch === "~" && i+1 < p.length){ out += esc(p[++i]); } else if (ch === "*") out += "[\\s\\S]*"; else if (ch === "?") out += "[\\s\\S]"; else out += esc(ch); } return new RegExp("^" + out + "$", "i"); }
 function esc(c){ return c.replace(/[.*+?^${}()|[\]\\\/]/g, "\\$&"); }
 FX.criteria = criteria;
-function needRange(x, fn, part){ return x instanceof Range ? null : E("#VALUE!", fn+"’s "+part+" must be a range of cells, like B2:B9."); }
+function needRange(x, fn, part){ return x instanceof Arr ? listNotRange(fn) : x instanceof Range ? null : E("#VALUE!", fn+"’s "+part+" must be a range of cells, like B2:B9."); }
+function listNotRange(fn){ return E("#VALUE!", fn+" reads ranges of cells on the sheet, like B2:B9, not a list made by another function. (Excel won’t even accept the formula.) Put the list in cells first, then point "+fn+" at them."); }
 def("COUNTIF", "COUNTIF(range, criteria)", 2, 2, function(a){ var bad = needRange(a[0], "COUNTIF", "first part"); if (bad) return bad; var cv = scalar(a[1]); if (isErr(cv)) return cv; var t = criteria(cv); return a[0].values().filter(function(v){ return !isErr(v) && t(v); }).length; });
 function sumifCore(a, avg, fname){
   var bad = needRange(a[0], fname, "first part"); if (bad) return bad;
   var rng = a[0], sr = a.length > 2 && !isBlank(a[2]) ? a[2] : rng;
+  if (sr instanceof Arr) return listNotRange(fname);
   if (!(sr instanceof Range)) return E("#VALUE!", fname+"’s third part must be a range of cells, like C2:C9.");
   var cv = scalar(a[1]); if (isErr(cv)) return cv;
   var t = criteria(cv), s = 0, n = 0, err = null;
@@ -515,7 +604,8 @@ function sumifCore(a, avg, fname){
 def("SUMIF", "SUMIF(range, criteria, [sum_range])", 2, 3, function(a){ return sumifCore(a, false, "SUMIF"); });
 def("AVERAGEIF", "AVERAGEIF(range, criteria, [average_range])", 2, 3, function(a){ return sumifCore(a, true, "AVERAGEIF"); });
 function ifsCore(target, pairs, mode, fname){
-  for (var k = 0; k < pairs.length; k++) if (!(pairs[k][0] instanceof Range)) return E("#VALUE!", fname+": every criteria range must be a range of cells."+(fname === "COUNTIFS" ? "" : " Note the order: "+fname+" starts with the range to "+(fname === "SUMIFS" ? "add up" : "average")+", then pairs of (range to check, criteria), e.g. "+fname+"(C2:C9, A2:A9, \"Amara\")."));
+  for (var k = 0; k < pairs.length; k++) if (pairs[k][0] instanceof Arr || target instanceof Arr) return listNotRange(fname);
+  for (k = 0; k < pairs.length; k++) if (!(pairs[k][0] instanceof Range)) return E("#VALUE!", fname+": every criteria range must be a range of cells."+(fname === "COUNTIFS" ? "" : " Note the order: "+fname+" starts with the range to "+(fname === "SUMIFS" ? "add up" : "average")+", then pairs of (range to check, criteria), e.g. "+fname+"(C2:C9, A2:A9, \"Amara\")."));
   for (k = 0; k < pairs.length; k++){ var cv = scalar(pairs[k][1]); if (isErr(cv)) return cv; }
   var base = target || pairs[0][0];
   for (k = 0; k < pairs.length; k++) if (pairs[k][0].rows() !== base.rows() || pairs[k][0].cols() !== base.cols()) return E("#VALUE!", fname+": all the ranges must be the same size (same number of rows and columns). Check where each range starts and ends.");
@@ -750,6 +840,110 @@ function extIfs(a, f, name){ if (!(a[0] instanceof Range)) return E("#VALUE!", n
   for (var i = 1; i < a.length; i += 2){ if (!(a[i] instanceof Range)) return E("#VALUE!", name+"’s criteria ranges must be ranges of cells."); var cv = scalar(a[i+1]); if (isErr(cv)) return cv; var t = criteria(cv), rv = a[i].values(); if (rv.length !== vals.length) return E("#VALUE!", name+"’s ranges must all be the same size."); rv.forEach(function(v, k){ if (isErr(v) || !t(v)) ok[k] = false; }); }
   var nums = vals.filter(function(v, k){ return ok[k] && typeof v === "number"; }); return nums.length ? nums.reduce(function(m, v){ return f(m, v); }) : 0; }
 
+["BINOM.DIST","BINOMDIST","NORM.DIST","NORMDIST"].forEach(function(n){ FUNCS[n].argsWhy = n+" needs all four parts, ending with TRUE or FALSE"+(/BINOM/.test(n) ? ": successes, trials, probability, then FALSE for “exactly” or TRUE for “at most”" : ": the value, the mean, the SD, then TRUE for the area to the left (FALSE gives the height of the curve)")+". Excel insists on the last part, so always type it"; });
+
+/* ---------- functions that give back a list (it spills into the cells below and to the right) ---------- */
+function optBool(args, i, sh, dflt){ if (args.length <= i || args[i].k === "missing") return dflt; var v = scalar(evaluate(args[i], sh)); if (isBlank(v)) return dflt; return toBool(v); }
+function optNum(args, i, sh, dflt){ if (args.length <= i || args[i].k === "missing") return dflt; var v = scalar(evaluate(args[i], sh)); if (isBlank(v)) return dflt; return toNum(v); }
+function listArg(n, sh){ var v = evalArr(n, sh); if (isErr(v)) return v; return v instanceof Range ? v : new Arr([[v]]); }
+def("FILTER", "FILTER(array, include, [if_empty])", 2, 3, function(args, sh){
+  var arr = listArg(args[0], sh); if (isErr(arr)) return arr;
+  var inc = listArg(args[1], sh); if (isErr(inc)) return inc;
+  var G = grid(arr), I = grid(inc), byRow;
+  if (I[0].length === 1 && I.length === G.length) byRow = true;
+  else if (I.length === 1 && I[0].length === G[0].length) byRow = false;
+  else return E("#VALUE!", "FILTER’s second part (the test) must line up with the first: one TRUE or FALSE for each row. Your list has "+G.length+" row"+(G.length > 1 ? "s" : "")+" and the test has "+I.length+". Make both ranges start and end on the same rows, like FILTER(A2:A9, B2:B9>50).");
+  var keep = [], n = byRow ? G.length : G[0].length;
+  for (var i = 0; i < n; i++){
+    var t = byRow ? I[i][0] : I[0][i];
+    if (isErr(t)) return t;
+    var b = isBlank(t) ? false : toBool(t);
+    if (isErr(b)) return E("#VALUE!", "FILTER’s second part must give TRUE or FALSE for each row, like B2:B9>50 or C2:C9=\"Red\". "+b.why);
+    keep.push(b);
+  }
+  var out = byRow ? G.filter(function(_, k){ return keep[k]; }) : G.map(function(row){ return row.filter(function(_, k){ return keep[k]; }); });
+  if (!out.length || !out[0].length){
+    if (args.length > 2 && args[2].k !== "missing") return evaluate(args[2], sh);
+    return E("#CALC!", "No rows pass FILTER’s test, and an empty list can’t be shown. Add a third part for what to show instead, like FILTER(A2:A9, B2:B9>50, \"None\").");
+  }
+  return new Arr(out);
+}, true);
+function sameRow(a, b){
+  for (var i = 0; i < a.length; i++){
+    var x = a[i], y = b[i];
+    if (isErr(x) || isErr(y)){ if (!(isErr(x) && isErr(y) && x.code === y.code)) return false; continue; }
+    if (isBlank(x) || isBlank(y)){ if (isBlank(x) !== isBlank(y)) return false; continue; }
+    if (typeof x !== typeof y || compare(x, y) !== 0) return false;
+  }
+  return true;
+}
+def("UNIQUE", "UNIQUE(array, [by_col], [exactly_once])", 1, 3, function(args, sh){
+  var a = listArg(args[0], sh); if (isErr(a)) return a;
+  var byCol = optBool(args, 1, sh, false); if (isErr(byCol)) return byCol;
+  var once = optBool(args, 2, sh, false); if (isErr(once)) return once;
+  var G = grid(a); if (byCol) G = transpose(G);
+  var keys = [], counts = [];
+  G.forEach(function(row){ for (var q = 0; q < keys.length; q++) if (sameRow(keys[q], row)){ counts[q]++; return; } keys.push(row); counts.push(1); });
+  var out = keys.filter(function(_, q){ return !once || counts[q] === 1; });
+  if (!out.length) return E("#CALC!", "No value appears exactly once, so UNIQUE(…, , TRUE) has nothing to show.");
+  return new Arr(byCol ? transpose(out) : out);
+}, true);
+function sortRank(v){ return isBlank(v) ? 5 : isErr(v) ? 4 : typeRank(v); }
+def("SORT", "SORT(array, [sort_index], [sort_order], [by_col])", 1, 4, function(args, sh){
+  var a = listArg(args[0], sh); if (isErr(a)) return a;
+  var idx = optNum(args, 1, sh, 1); if (isErr(idx)) return idx;
+  var ord = optNum(args, 2, sh, 1); if (isErr(ord)) return ord;
+  var byCol = optBool(args, 3, sh, false); if (isErr(byCol)) return byCol;
+  var G = grid(a); if (byCol) G = transpose(G);
+  idx = Math.floor(idx);
+  if (idx < 1 || idx > G[0].length) return E("#VALUE!", "SORT’s second part is which column to sort by, counted from the list’s first column: from 1 to "+G[0].length+" here.");
+  if (ord !== 1 && ord !== -1) return E("#VALUE!", "SORT’s third part is 1 for smallest first (A to Z) or -1 for largest first (Z to A).");
+  var rows = G.map(function(r, i){ return {r:r, i:i}; });
+  rows.sort(function(x, y){
+    var p = x.r[idx-1], q = y.r[idx-1], rp = sortRank(p), rq = sortRank(q), k;
+    if (rp >= 4 || rq >= 4) k = rp - rq; /* errors, then empty cells, always go last */
+    else k = compare(p, q) * ord;
+    return k || x.i - y.i;
+  });
+  var out = rows.map(function(x){ return x.r; });
+  return new Arr(byCol ? transpose(out) : out);
+}, true);
+def("SEQUENCE", "SEQUENCE(rows, [columns], [start], [step])", 1, 4, function(args, sh){
+  var R = optNum(args, 0, sh, 1), C = optNum(args, 1, sh, 1), s = optNum(args, 2, sh, 1), st = optNum(args, 3, sh, 1);
+  if (isErr(R)) return R; if (isErr(C)) return C; if (isErr(s)) return s; if (isErr(st)) return st;
+  R = Math.floor(R); C = Math.floor(C);
+  if (R < 1 || C < 1) return E("#CALC!", "SEQUENCE needs at least 1 row and 1 column.");
+  if (R * C > 10000) return E("#NUM!", "That list is too long for this lab (more than 10,000 numbers).");
+  var out = []; for (var i = 0; i < R; i++){ var row = []; for (var j = 0; j < C; j++) row.push(s + st*(i*C + j)); out.push(row); }
+  return new Arr(out);
+}, true);
+function pieceVal(p){ return /^\s*[-+]?(\d+\.?\d*|\.\d+)\s*$/.test(p) ? Number(p) : p; }
+def("SPLIT", "SPLIT(text, delimiter, [split_by_each], [remove_empty_text])", 2, 4, function(args, sh){
+  var t = toText(scalar(evaluate(args[0], sh))); if (isErr(t)) return t;
+  var d = toText(scalar(evaluate(args[1], sh))); if (isErr(d)) return d;
+  var each = optBool(args, 2, sh, true); if (isErr(each)) return each;
+  var rem = optBool(args, 3, sh, true); if (isErr(rem)) return rem;
+  if (d === "") return E("#VALUE!", "SPLIT needs a delimiter: the character that separates the pieces, like \",\" or \" \".");
+  var parts = each ? t.split(new RegExp("[" + d.replace(/[\]\\^-]/g, "\\$&") + "]")) : t.split(d);
+  if (rem) parts = parts.filter(function(p){ return p !== ""; });
+  if (!parts.length) return E("#VALUE!", "After splitting, nothing is left: the text is empty or only delimiters.");
+  return new Arr([parts.map(pieceVal)]);
+}, true);
+def("TEXTSPLIT", "TEXTSPLIT(text, col_delimiter, [row_delimiter], [ignore_empty])", 2, 4, function(args, sh){
+  var t = toText(scalar(evaluate(args[0], sh))); if (isErr(t)) return t;
+  var cd = args[1].k === "missing" ? "" : toText(scalar(evaluate(args[1], sh))); if (isErr(cd)) return cd;
+  var rd = args.length > 2 && args[2].k !== "missing" ? toText(scalar(evaluate(args[2], sh))) : ""; if (isErr(rd)) return rd;
+  var ign = optBool(args, 3, sh, false); if (isErr(ign)) return ign;
+  if (cd === "" && rd === "") return E("#VALUE!", "TEXTSPLIT needs a delimiter: the character that separates the pieces, like \",\" or \" \".");
+  var rows = (rd ? t.split(rd) : [t]).map(function(r){ var p = cd ? r.split(cd) : [r]; return ign ? p.filter(function(x){ return x !== ""; }) : p; });
+  if (ign) rows = rows.filter(function(r){ return r.length; });
+  if (!rows.length) return E("#CALC!", "After splitting, nothing is left.");
+  var w = Math.max.apply(null, rows.map(function(r){ return r.length; }));
+  return new Arr(rows.map(function(r){ var o = r.slice(); while (o.length < w) o.push(E("#N/A", "This row had fewer pieces than the longest one, so TEXTSPLIT fills the gap with #N/A.")); return o; }));
+}, true);
+def("ROWS", "ROWS(array)", 1, 1, function(a){ return a[0] instanceof Range ? a[0].rows() : isErr(a[0]) ? a[0] : 1; });
+def("COLUMNS", "COLUMNS(array)", 1, 1, function(a){ return a[0] instanceof Range ? a[0].cols() : isErr(a[0]) ? a[0] : 1; });
+
 /* functions this lab knows exist but doesn't run: give a clear message instead of #NAME? */
 ["FILTER","UNIQUE","SORT","SEQUENCE","LET","LAMBDA","HLOOKUP","XMATCH","MAXIFS","MINIFS","COUNTUNIQUE","AVERAGEA","ISBLANK","ISNUMBER","ISTEXT","ISERROR","INT","MOD","TRUNC","YEAR","MONTH","DAY","WEEKDAY","NETWORKDAYS","EDATE","EOMONTH","PROPER","CHOOSE","SUBTOTAL","SPLIT","JOIN","TEXTBEFORE","TEXTAFTER","TODAY","NOW","RAND","RANDBETWEEN","INDIRECT","OFFSET","SUMPRODUCT","TEXT","VALUE","DATE","SWITCH","TEXTJOIN","SUBSTITUTE","FIND","SEARCH","MID","QUERY","ARRAYFORMULA","IMPORTRANGE","STDEV","STDEV.S","MODE"].forEach(function(n){
   if (FUNCS[n]) return;
@@ -759,7 +953,9 @@ function extIfs(a, f, name){ if (!(a[0] instanceof Range)) return E("#VALUE!", n
 /* ---------- one-shot helper for tests and the lab ---------- */
 FX.calc = function(formula, cells){
   var sh = new Sheet(cells || {});
-  try { var p = parse(formula); var v = evaluate(p.ast, sh); if (v instanceof Range) v = v.rows() === 1 && v.cols() === 1 ? v.at(0, 0) : E("#VALUE!", "This formula gives a whole range."); return isBlank(v) ? 0 : v; }
+  try { var p = parse(formula); var v = evaluate(p.ast, sh);
+    if (v instanceof Arr && (v.rows() > 1 || v.cols() > 1)) return v; // a list: the caller reads v.data
+    if (v instanceof Range) v = v.rows() === 1 && v.cols() === 1 ? v.at(0, 0) : E("#VALUE!", "This formula gives a whole range."); return isBlank(v) ? 0 : v; }
   catch (e){ if (e.fx) return E("#SYNTAX", e.message); throw e; }
 };
 FX.isErr = isErr; FX.isBlank = isBlank;

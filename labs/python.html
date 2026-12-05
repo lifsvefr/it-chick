@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=136">
-<script src="../shared/engine.js?v=136"></script>
-<script src="../shared/pylab.js?v=2"></script>
-<script src="../data/lab-python.js"></script>
+<link rel="stylesheet" href="../shared/style.css?v=144">
+<script src="../shared/engine.js?v=144"></script>
+<script src="../shared/pylab.js?v=3"></script>
+<script src="../data/lab-python.js?v=1"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -95,7 +95,9 @@ function home(){
   window.scrollTo(0, 0);
 }
 
-var cur = null, hintN = 0, busy = false, USES_INPUT = /\binput\s*\(/;
+var cur = null, hintN = 0, busy = false, USES_INPUT = /\binput\s*\(|\bbreakpoint\s*\(|\bpdb\.set_trace\s*\(/, USES_PDB = /\bbreakpoint\s*\(|\bpdb\.set_trace\s*\(/;
+/* the input box doubles as the debugger's keyboard: breakpoint() reads its commands (n, p total, c) from it */
+function inLabel(code){ return USES_PDB.test(code || "") ? 'What to type when the program asks for <code>input()</code> or the debugger shows <code>(Pdb)</code>, one per line (for example <code>p total</code>, <code>n</code> or <code>c</code>):' : 'What to type when the program asks for <code>input()</code> (one answer per line):'; }
 /* the symbol row under the editor: what a phone keyboard hides (Dec 2026: added - * / < > and ⇤ to take an indent away) */
 var KEYS = ["(",")",":","\"","'","=","+","-","*","/","<",">","[","]","{","}","#","_",",",".","⇥","⇤"];
 var SCRATCH = {id:"scratch", title:"Scratchpad", i:-1, scratch:true, task:"", start:""};
@@ -121,7 +123,7 @@ function challenge(id){
     filesHtml(ch.files, "Files in the program’s folder (tap to look inside):")+
     '<label class="sr-only" for="ed">Python editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python editor"></textarea><p class="small muted" id="lnum" style="margin:2px 0 0;text-align:right;font-family:var(--mono)" aria-live="off"></p>'+
     '<div class="keys" role="group" aria-label="Code symbols">'+KEYS.map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent 4 spaces" : k === "⇤" ? "Remove one indent (4 spaces) from this line" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
-    '<div class="inbox" id="inbox"'+(asks ? '' : ' hidden')+'><label for="ins">What to type when the program asks for <code>input()</code> (one answer per line):</label><textarea id="ins" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea></div>'+
+    '<div class="inbox" id="inbox"'+(asks ? '' : ' hidden')+'><label for="ins" id="inslbl">'+inLabel(st0)+'</label><textarea id="ins" spellcheck="false" autocapitalize="off" autocorrect="off"></textarea></div>'+
     (sc ? '<div class="row wrapbtns"><button class="btn primary" id="run">▶ Run</button><button class="btn" id="reset">Clear</button></div>'
       : '<div class="row wrapbtns"><button class="btn" id="run">▶ Run</button><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>')+
     '<p class="status" id="pystatus" aria-live="polite"></p>'+
@@ -136,7 +138,7 @@ function challenge(id){
   size(); if (!sc) nav(); status(); startEngine();
   var lnum = function(){ var el = document.getElementById("lnum"); if (!el) return; var upto = ed.value.slice(0, ed.selectionStart || 0); el.textContent = "Line " + (upto.split("\n").length) + " of " + ed.value.split("\n").length; };
   ["input","click","keyup","focus","select"].forEach(function(ev){ ed.addEventListener(ev, lnum); }); lnum();
-  ed.addEventListener("input", function(){ var s = store(); s[cur.id] = s[cur.id] || {}; s[cur.id].code = ed.value; ICA.save(); size(); if (USES_INPUT.test(ed.value)) document.getElementById("inbox").hidden = false; });
+  ed.addEventListener("input", function(){ var s = store(); s[cur.id] = s[cur.id] || {}; s[cur.id].code = ed.value; ICA.save(); size(); if (USES_INPUT.test(ed.value)){ document.getElementById("inbox").hidden = false; var lb = document.getElementById("inslbl"), lt = inLabel(ed.value); if (lb.innerHTML !== lt) lb.innerHTML = lt; } });
   ed.addEventListener("keydown", function(e){
     if (e.key === "Tab" && !e.shiftKey){ e.preventDefault(); insert("    "); }
     else if (e.key === "Tab" && e.shiftKey){ e.preventDefault(); insert("⇤"); }

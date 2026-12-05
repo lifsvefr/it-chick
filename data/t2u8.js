@@ -74,7 +74,7 @@ ICA.addUnit({
       "Press **▶ Run**. You should see:",
       {ex:"Hello! I am learning Python.\n7 x 6 = 42\n100 - 1 = 99", label:"Expected output", mono:true},
       "Now change `7 * 6` to `7 * 8` and the text `\"7 x 6 =\"` to `\"7 x 8 =\"`. Run it again. The second line should now say `7 x 8 = 56`. If you see an error instead, compare your line with the one above, symbol by symbol.",
-      {lab:"pl-hello", t:"Challenge 1, Say hello: print two lines exactly, then press Check"}
+      {lab:"pl-hello", t:"The **Say hello** challenge: print two lines exactly, then press Check"}
     ]},
     {h:"Two ways to talk to Python: the REPL and scripts", body:[
       "On a computer, there are two ways to run Python. Knowing both helps you understand what the Lab does.",
@@ -428,8 +428,8 @@ ICA.addUnit({
       {code:['name = "Sione"','cups = 4','price = 1.75','print(f"{name} buys {cups} cups for {cups * price:.2f}")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"Sione buys 4 cups for 7.00", label:"Expected output", mono:true},
       "Now delete the `f` before the quote and run it again. You should see the braces printed as they are: `{name} buys {cups} cups for {cups * price:.2f}`. Put the `f` back.",
-      {lab:"pl-variables", t:"Challenge 2, Variables and f-strings: make two variables and print a sentence with them"},
-      {lab:"pl-math", t:"Challenge 3, Split the bill: work out a share with `/` and `round()`, using variables"},
+      {lab:"pl-variables", t:"The **Variables and f-strings** challenge: make two variables and print a sentence with them"},
+      {lab:"pl-math", t:"The **Split the bill** challenge: work out a share with `/` and `round()`, using variables"},
       {key:"**Halfway: a good place for a break.** So far: `=` ties a name to a value, names use snake_case, and an f-string puts values into text, with `:.2f` for money. Next: asking questions with `input()` and turning the answers into numbers. If you stop here, the app remembers this card."}
     ]},
     {h:"input(): asking the user", body:[
@@ -461,7 +461,7 @@ ICA.addUnit({
       "In the input box, type `3` on the first line and `4` on the second. Press **▶ Run**. You should see:",
       {ex:"First number: 3\nSecond number: 4\n34", label:"Expected output", mono:true},
       "Both answers are text, and `+` joins text. Now fix the last line to `print(int(a) + int(b))` and run again. The last line should now say `7`.",
-      {lab:"pl-input", t:"Challenge 4, Ask a question: ask for a name and an age, then reply"}
+      {lab:"pl-input", t:"The **Ask a question** challenge: ask for a name and an age, then reply"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -567,7 +567,8 @@ ICA.addUnit({
         "Tap **⌫** once again, and type `print(\"Have a nice day.\")`."
       ]},
       "Press **▶ Run**. You should see `Not too hot.` and `Have a nice day.` If you see an error instead, compare each line’s spaces with the program above: `else:` and the last line start at the left edge.",
-      "Then change the first line to `temp = 35` and run it again. You should see `Hot today.` and `Have a nice day.`"
+      "Then change the first line to `temp = 35` and run it again. You should see `Hot today.` and `Have a nice day.`",
+      {lab:"pl-if-else", t:"Python Lab: Even or odd?"}
     ]},
     {h:"Indentation is part of the grammar", body:[
       "In many languages, indentation is only for tidiness. In Python, **the indentation itself is the grammar**. The lines indented under a colon form a block. The block ends when the indentation goes back.",
@@ -583,6 +584,7 @@ ICA.addUnit({
       {code:['score = 72','if score >= 50:','print("Pass")','print("Done")'].join("\n"), lang:"py", label:"Type this (it is broken on purpose)", pylab:"pl-hello"},
       "You should see `IndentationError` on line 3, and Python says: `expected an indented block after 'if' statement on line 2`. Nothing is printed, because Python found the problem while reading the file. Now tap just before the `p` of `print(\"Pass\")`, tap **⇥** once to add four spaces, and run again:",
       {ex:"Pass\nDone", label:"Expected output", mono:true},
+      {lab:"pl-if-one", t:"Python Lab: Free delivery?"},
       {tip:"Mixing tab characters and spaces can cause a `TabError`. Code editors on a computer insert four spaces when you press [[kbd:Tab]] in a `.py` file. Copy code from the web carefully: some sites swap spaces for look-alike characters."}
     ]},
     {h:"elif: more than two choices", body:[
@@ -598,7 +600,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 384"><defs><marker id="t2u8a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="10" y="18">if / elif / else: the first True wins</text><rect class="d-lup" x="10" y="32" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="54" text-anchor="middle">age &lt; 12 ?</text><path class="d-ink" d="M160,49 L196,49" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="40">True</text><rect class="d-panel" x="200" y="32" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="54" text-anchor="middle">price = 3</text><path class="d-ink" d="M85,66 L85,94" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="86">False</text><rect class="d-sage" x="10" y="98" width="150" height="34" rx="6" stroke-width="2.5"/><text class="mono" x="85" y="120" text-anchor="middle">age &lt; 18 ?</text><path class="d-ink" d="M160,115 L196,115" stroke-width="2.5" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="106">True</text><rect class="d-sage" x="200" y="98" width="110" height="34" rx="6" stroke-width="2.5"/><text class="mono" x="255" y="120" text-anchor="middle">price = 5</text><path class="d-ink" d="M85,132 L85,160" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="152">False</text><rect class="d-lup" x="10" y="164" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="186" text-anchor="middle">age &gt;= 65 ?</text><path class="d-ink" d="M160,181 L196,181" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="162" y="172">True</text><rect class="d-panel" x="200" y="164" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="186" text-anchor="middle">price = 4</text><path class="d-ink" d="M85,198 L85,226" stroke-width="2" marker-end="url(#t2u8a3)"/><text class="s" x="92" y="218">False</text><rect class="d-soft" x="10" y="230" width="150" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="85" y="252" text-anchor="middle">else</text><path class="d-ink" d="M160,247 L196,247" stroke-width="2" marker-end="url(#t2u8a3)"/><rect class="d-panel" x="200" y="230" width="110" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="255" y="252" text-anchor="middle">price = 8</text><path class="d-ink" d="M310,49 L326,49 M310,115 L326,115 M310,181 L326,181 M310,247 L326,247 M326,49 L326,315" stroke-width="1.5"/><path class="d-ink" d="M326,315 L314,315" stroke-width="1.5" marker-end="url(#t2u8a3)"/><rect class="d-gold" x="10" y="298" width="300" height="34" rx="6" stroke-width="1.5"/><text class="mono" x="160" y="320" text-anchor="middle">print(f"Ticket: {price}")</text><text class="s" x="10" y="356">With age = 15 the 1st test is False and the</text><text class="s" x="10" y="372">2nd is True: price = 5, the rest is skipped.</text></svg>', alt:"A flowchart. The test age < 12 leads, if True, to price = 3; if False, down to age < 18, which leads to price = 5 if True; if False, down to age >= 65, leading to price = 4; otherwise else leads to price = 8. All four results join and continue to print(f\"Ticket: {price}\"). The path for age 15 is highlighted: the first test is False, the second True, so price = 5 and the remaining tests are skipped.", cap:"Python tries each test from the top and runs only the first block whose test is True."},
       "**Order matters.** If `age < 18` came before `age < 12`, an 8-year-old would match `age < 18` first and pay 5. Put the narrowest test first.",
       "Try it: in the Scratchpad, change `age` to 8, 40 and 70. You should get `Ticket: 3`, `Ticket: 8` and `Ticket: 4`.",
-      {lab:"pl-if", t:"Challenge 5, What should I wear?: three choices by temperature, with `if`, `elif` and `else`"}
+      {lab:"pl-if-three", t:"Python Lab: Traffic light"},
+      {lab:"pl-if", t:"The **What should I wear?** challenge: three choices by temperature, with `if`, `elif` and `else`"}
     ]},
     {h:"and, or, not", body:[
       "Combine questions with three words:",
@@ -702,7 +705,7 @@ ICA.addUnit({
       {code:['city = "  new york "','print(city.strip().title())','print(city.upper())','print(city.replace(" ", ""))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"New York\n  NEW YORK \nnewyork", label:"Expected output", mono:true},
       "Line 3 keeps the outer spaces, because it has no `strip()`. Line 4 replaces every space, including the one in the middle, with nothing (`\"\"`, an empty string).",
-      {lab:"pl-strings", t:"Challenge 6, Tidy a name: clean up a typed name and make a username"}
+      {lab:"pl-strings", t:"The **Tidy a name** challenge: clean up a typed name and make a username"}
     ]},
     {h:"split() and join(): text to pieces and back", body:[
       "`split()` cuts text into pieces. It gives back a **list**: several values in square brackets, separated by commas, such as `['red', 'green']`. Lesson 6 covers lists fully. For now, a list is an ordered group of values.",
@@ -841,7 +844,7 @@ ICA.addUnit({
         "`prices.sort()` sorts the list itself **in place**, and gives back `None` (Python’s value for “nothing”). So `prices = prices.sort()` throws your list away and leaves `prices` as `None`.",
         "Add `reverse=True` inside the brackets for largest first: `sorted(prices, reverse=True)`."
       ]},
-      {lab:"pl-list", t:"Challenge 7, Total and average: work out a total, a count and an average from a list"}
+      {lab:"pl-list", t:"The **Total and average** challenge: work out a total, a count and an average from a list"}
     ]},
     {h:"for loops: once for each item", body:[
       "A **[[py-for-loop|for loop]]** runs some lines once for each item in a list. Read the example, then follow it round by round:",
@@ -865,8 +868,8 @@ ICA.addUnit({
       {code:['colors = ["red", "green", "blue"]','for color in colors:','    print("I like", color)','print("That is", len(colors), "colors.")'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"I like red\nI like green\nI like blue\nThat is 3 colors.", label:"Expected output", mono:true},
       "Now tap just before the `p` of the last line and tap **⇥** once, to add four spaces, so it is inside the loop. Run it again and count the lines: there are now six, because `That is 3 colors.` prints in every round.",
-      {lab:"pl-loop", t:"Challenge 8, Loop through a list: print each item with a dash in front"},
-      {lab:"pl-fix-indent", t:"Challenge 22, Fix: indentation: decide which line belongs inside a loop"}
+      {lab:"pl-loop", t:"The **Loop through a list** challenge: print each item with a dash in front"},
+      {lab:"pl-fix-indent", t:"The **Fix: indentation** challenge: decide which line belongs inside a loop"}
     ]},
     {h:"A running total, and a block inside a block", body:[
       "One of the most useful patterns is the **running total**: start at zero and add each item as you go. A variable used like this is called an **accumulator**.",
@@ -1014,7 +1017,7 @@ ICA.addUnit({
       {ex:"{'the': 3, 'cat': 1, 'and': 2, 'hat': 1, 'bat': 1}", label:"What it prints", mono:true},
       "`text.split()` (from Lesson 5) cuts the sentence into a list of words. The first time a word appears, it isn’t a key yet, so the `else` adds it with a count of 1. After that, `counts[word] += 1` adds 1 to its count. Without the `if`, the first `counts[word] += 1` would stop with a KeyError, because there is no count yet to add to.",
       "To count “The” and “the” together, add `.lower()` before `.split()`: `text.lower().split()`. (Punctuation would still stick to words, so “day” and “day.” count separately. Unit 10 deals with messier text.)",
-      {lab:"pl-dict", t:"Challenge 12, Count words: count the words in a typed sentence"}
+      {lab:"pl-dict", t:"The **Count words** challenge: count the words in a typed sentence"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1080,7 +1083,7 @@ ICA.addUnit({
       {ex:"1 x 7 = 7\n2 x 7 = 14\n3 x 7 = 21\n4 x 7 = 28\n5 x 7 = 35", label:"What it prints", mono:true},
       "In round 1, `n` is 1; in round 2, `n` is 2; and so on up to 5. For a table up to 10, write `range(1, 11)`.",
       "`range()` doesn’t make a list; it hands out the numbers one at a time as the loop asks. To see them all at once, turn it into a list: `print(list(range(5)))` shows `[0, 1, 2, 3, 4]`.",
-      {lab:"pl-range", t:"Challenge 9, Times table: print a times table from 1 to 10 with `range()`"}
+      {lab:"pl-range", t:"The **Times table** challenge: print a times table from 1 to 10 with `range()`"}
     ]},
     {h:"Off-by-one errors", body:[
       "Getting the end number wrong by one is called an **off-by-one error**. When a loop does one round too few or too many, check the stop number first. Remember: the stop number itself is never included.",
@@ -1110,7 +1113,7 @@ ICA.addUnit({
       {code:['n = 1','while n < 20:','    n = n * 2','    print(n)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
       {ex:"2\n4\n8\n16\n32", label:"Expected output", mono:true},
       "Five rounds. Before the fifth round `n` is 16, which is under 20, so the loop runs once more and prints 32. Then `32 < 20` is False, and the loop ends.",
-      {lab:"pl-while", t:"Challenge 10, Savings goal: a while loop that stops at the right time"}
+      {lab:"pl-while", t:"The **Savings goal** challenge: a while loop that stops at the right time"}
     ]},
     {h:"Infinite loops, and how to stop them", body:[
       "The danger with `while` is an **infinite loop**: a loop that never ends. It happens when nothing inside the loop changes the condition, so it stays True forever. Delete `savings += 15` from the savings program, and `savings` stays 0, so `savings < 100` is always True.",
@@ -1122,7 +1125,8 @@ ICA.addUnit({
       ]},
       "Before you run a `while` loop, ask: “Which line moves this toward the end?” In the savings program it is `savings += 15`. A loop can also count down with `-=`, short for “subtract and keep the result”: `n -= 1` means `n = n - 1`.",
       {code:['n = 3','while n > 0:','    print(n)','    n -= 1','print("Go!")'].join("\n"), lang:"py", label:"Counting down with -=", pylab:"pl-hello"},
-      {ex:"3\n2\n1\nGo!", label:"What it prints", mono:true}
+      {ex:"3\n2\n1\nGo!", label:"What it prints", mono:true},
+      {lab:"pl-while-count", t:"Python Lab: Count down"}
     ]},
     {h:"Leaving early with break", body:[
       "Sometimes it is clearer to loop “forever” with `while True:` and leave with **`break`** when something happens. `break` ends the loop at once, and the program continues after it.",
@@ -1131,7 +1135,8 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Type the program above in the Scratchpad. In the input box, write three lines: `hi`, then `there`, then `stop`. Press **▶ Run**. You should see:",
       {ex:"A word, or stop: hi\nHI\nA word, or stop: there\nTHERE\nA word, or stop: stop\nBye!", label:"Expected output", mono:true},
-      "Now delete the `stop` line from the input box and run again. The Lab stops and says the program asked for more input than you gave it: without `stop`, the loop asked a fourth time. In the Lab, a `while True` loop with `input()` needs a `stop` line in the box."
+      "Now delete the `stop` line from the input box and run again. The Lab stops and says the program asked for more input than you gave it: without `stop`, the loop asked a fourth time. In the Lab, a `while True` loop with `input()` needs a `stop` line in the box.",
+      {lab:"pl-while-input", t:"Python Lab: Add items until done"}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1230,7 +1235,7 @@ ICA.addUnit({
       {code:['def to_hours(minutes):','    return minutes / 60','','print(to_hours(90))','print(to_hours(30) + to_hours(90))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
       {ex:"1.5\n2.0", label:"Expected output", mono:true},
       "Now change `return` to `print` on line 2 and run it again. You should see `1.5`, then `None`, then `0.5` and `1.5`, and then a `TypeError` on the last line: the calls now give `None`, and Python can’t add `None + None`. Change it back to `return`.",
-      {lab:"pl-function", t:"Challenge 11, Write a function: return a tip amount. (The first Run shows an IndentationError until the function has a line in its body.) Works on a phone"}
+      {lab:"pl-function", t:"The **Write a function** challenge: return a tip amount. (The first Run shows an IndentationError until the function has a line in its body.)"}
     ]},
     {h:"Default values and named arguments", body:[
       "A parameter can have a **default value**, used when the caller leaves that argument out:",
@@ -1379,8 +1384,8 @@ ICA.addUnit({
         ["`print([\"a\", \"b\"][2])`","`IndexError`. Python says: `list index out of range`"]
       ]},
       "Then fix each one: `print(\"Total: \" + str(5))`, `print(int(\"5\"))` and `print([\"a\", \"b\"][1])`. Expected: `Total: 5`, `5` and `b`.",
-      {lab:"pl-fix-name", t:"Challenge 24, Fix: NameError: two typos, one error at a time"},
-      {lab:"pl-fix-type", t:"Challenge 23, Fix: text and numbers: two TypeErrors in a ticket calculator"}
+      {lab:"pl-fix-name", t:"The **Fix: NameError** challenge: two typos, one error at a time"},
+      {lab:"pl-fix-type", t:"The **Fix: text and numbers** challenge: two TypeErrors in a ticket calculator"}
     ]},
     {h:"Catching an error you expect: try and except", body:[
       "Some errors are not bugs but things you **expect**, such as a person typing words where you asked for a number. You can catch them with `try` and `except` instead of letting the program stop:",

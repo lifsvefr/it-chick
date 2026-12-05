@@ -36,8 +36,13 @@ async function call(msg){
     throw new Error("Your program confused the Python engine, so I’ve restarted it. Press the button again; if this keeps happening, look for code that changes Python’s own tools (like print, sys or os).");
   }
 }
-PL.run = function(code, inputs, files){ return call({op:"run", code:code, inputs:inputs || [], files:files || {}}); };
-PL.check = function(code, tests){ return call({op:"check", code:code, tests:tests}); };
+/* Python 3.14's pdb reuses its last debugger, which still writes to the previous run's output, so breakpoint() showed
+   its output only on the first Run. Before code that uses the debugger, forget that old debugger with a tiny run. */
+PL.USES_PDB = /\bbreakpoint\s*\(|\bpdb\b/;
+var PDB_RESET = "import pdb\nif hasattr(pdb.Pdb, '_last_pdb_instance'):\n    pdb.Pdb._last_pdb_instance = None\n";
+async function pdbReset(code){ if (PL.USES_PDB.test(code || "")){ try { await call({op:"run", code:PDB_RESET, inputs:[], files:{}}); } catch (e){} } }
+PL.run = async function(code, inputs, files){ await pdbReset(code); return call({op:"run", code:code, inputs:inputs || [], files:files || {}}); };
+PL.check = async function(code, tests){ await pdbReset(code); return call({op:"check", code:code, tests:tests}); };
 
 /* Splits code into lines, noting for each the code outside strings and comments (string contents removed, quotes
    kept), whether it starts inside a triple-quoted string, and the bracket depth, so the tips below don't trip over
@@ -163,6 +168,8 @@ PL.explain = function(err){
     if ((x = /object of type '(\w+)' has no len\(\)/.exec(m))) return "len() counts the items in a list, a string or a dictionary; a " + kind(x[1]) + " has no length." + (x[1] === "int" ? " To count the digits of a number, use len(str(n))." : "");
     if (/type str doesn't define __round__/.test(m)) return "round() needs a number, but got text. Convert it first with float(…).";
     if (/write\(\) argument must be str/.test(m)) return "write() only takes text. Turn a number into text with str(…) or an f-string, and add \"\\n\" when you want a new line.";
+    if (/can only join an iterable/.test(m)) return "join() needs a list (or another collection) of text, but got a single value, often None. A common cause: a function that prints its list instead of using return.";
+    if (/not all arguments converted during string formatting/.test(m)) return "% on text doesn’t give a remainder: for text, Python treats % as a way to fill in values. If the text came from input(), convert it to a number first with int(…) or float(…).";
     if (/must be str, not|must be a string/.test(m)) return "This needs text (a str), but got something else. Convert it with str(…), or use an f-string.";
   }
   if (t === "ValueError"){

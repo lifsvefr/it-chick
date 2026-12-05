@@ -943,6 +943,7 @@ ICA.addUnit({
               mono:true
             },
             "Text conditions go in straight quotes. COUNTIFS works in Excel, Google Sheets, LibreOffice Calc (with `;` between parts in some countries), Numbers and the Formula Lab.",
+            {lab:"fl-countifs", t:"Practice: COUNTIFS with two conditions (Formula Lab)"},
             {h:"Your turn 3"},
             "In a fresh practice sheet (tap **Clear the sheet**), type ten appointments. Column A says whether a reminder was sent; column B says what happened. Type the heading in row 1 and one appointment per row below it.",
             {
@@ -2085,6 +2086,7 @@ ICA.addUnit({
                 "Excel requires the fourth argument; Google Sheets lets you leave it out and then assumes FALSE. Always type it, so the formula means the same everywhere."
               ]
             },
+            {lab:"fl-binom-exact", t:"Practice: exactly k with BINOM.DIST (Formula Lab)"},
             {
               fig:"<svg viewBox=\"0 0 340 262\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Right answers when guessing 10 questions</text><text class=\"s\" x=\"170\" y=\"34\" text-anchor=\"middle\">(4 options each: p = 0.25)</text><path class=\"d-ink\" d=\"M16 200 L326 200\" stroke-width=\"1.5\"/><rect class=\"d-lup\" x=\"24\" y=\"171.8\" width=\"24\" height=\"28.2\" stroke-width=\"1.2\"/><text class=\"s\" x=\"36\" y=\"217\" text-anchor=\"middle\">0</text><text class=\"s\" x=\"36\" y=\"165.8\" text-anchor=\"middle\">.056</text><rect class=\"d-lup\" x=\"52.4\" y=\"106.1\" width=\"24\" height=\"93.9\" stroke-width=\"1.2\"/><text class=\"s\" x=\"64.4\" y=\"217\" text-anchor=\"middle\">1</text><text class=\"s\" x=\"64.4\" y=\"100.1\" text-anchor=\"middle\">.188</text><rect class=\"d-lup\" x=\"80.8\" y=\"59.2\" width=\"24\" height=\"140.8\" stroke-width=\"1.2\"/><text class=\"s\" x=\"92.8\" y=\"217\" text-anchor=\"middle\">2</text><text class=\"s\" x=\"92.8\" y=\"53.2\" text-anchor=\"middle\">.282</text><rect class=\"d-lup\" x=\"109.2\" y=\"74.9\" width=\"24\" height=\"125.1\" stroke-width=\"1.2\"/><text class=\"s\" x=\"121.2\" y=\"217\" text-anchor=\"middle\">3</text><text class=\"s\" x=\"121.2\" y=\"68.9\" text-anchor=\"middle\">.250</text><rect class=\"d-lup\" x=\"137.6\" y=\"127\" width=\"24\" height=\"73\" stroke-width=\"1.2\"/><text class=\"s\" x=\"149.6\" y=\"217\" text-anchor=\"middle\">4</text><text class=\"s\" x=\"149.6\" y=\"121\" text-anchor=\"middle\">.146</text><rect class=\"d-rose\" x=\"166\" y=\"170.8\" width=\"24\" height=\"29.2\" stroke-width=\"1.2\"/><text class=\"s\" x=\"178\" y=\"217\" text-anchor=\"middle\">5</text><rect class=\"d-rose\" x=\"194.4\" y=\"191.9\" width=\"24\" height=\"8.1\" stroke-width=\"1.2\"/><text class=\"s\" x=\"206.4\" y=\"217\" text-anchor=\"middle\">6</text><rect class=\"d-rose\" x=\"222.8\" y=\"198.5\" width=\"24\" height=\"1.5\" stroke-width=\"1.2\"/><text class=\"s\" x=\"234.8\" y=\"217\" text-anchor=\"middle\">7</text><rect class=\"d-rose\" x=\"251.2\" y=\"199.8\" width=\"24\" height=\"0.6\" stroke-width=\"1.2\"/><text class=\"s\" x=\"263.2\" y=\"217\" text-anchor=\"middle\">8</text><rect class=\"d-rose\" x=\"279.6\" y=\"200\" width=\"24\" height=\"0.6\" stroke-width=\"1.2\"/><text class=\"s\" x=\"291.6\" y=\"217\" text-anchor=\"middle\">9</text><rect class=\"d-rose\" x=\"308\" y=\"200\" width=\"24\" height=\"0.6\" stroke-width=\"1.2\"/><text class=\"s\" x=\"320\" y=\"217\" text-anchor=\"middle\">10</text><text class=\"s\" x=\"250\" y=\"128\" text-anchor=\"middle\">5 or more right:</text><text class=\"s\" x=\"250\" y=\"144\" text-anchor=\"middle\">0.078 in total</text><path class=\"d-ink\" d=\"M250 150 L232 176\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"240\" text-anchor=\"middle\">number of right answers (k)</text></svg>",
               alt:"A bar chart of the number of right answers when guessing 10 questions with p = 0.25. Bar heights: 0 right 0.056, 1 right 0.188, 2 right 0.282, 3 right 0.250, 4 right 0.146, then small bars for 5 to 10. The bars for 5 or more are shaded differently and labeled 0.078 in total.",
@@ -2262,6 +2264,7 @@ ICA.addUnit({
               warn:"**The off-by-one trap.** “At least 5” is everything except 0 to 4, so it is 1 − P(X ≤ **4**). Writing 1 − P(X ≤ 5) gives P(6 or more) = 0.0197 instead of 0.0781. R also has `pbinom(4, 10, 0.25, lower.tail = FALSE)`, which gives P(X > 4), strictly more than 4: so “at least 5” uses 4 there too."
             },
             "Excel (2013 and later) and Google Sheets also have BINOM.DIST.RANGE for “between” questions. The subtraction above works in every app, including the Formula Lab.",
+            {lab:"fl-binom-atmost", t:"Practice: at most k with BINOM.DIST (Formula Lab)"},
             {h:"Your turn 2"},
             "Hana plants 15 seeds, and each sprouts with probability 0.8, independently. Use the table to write each formula, then work it out in the Data Lab or the Formula Lab. Compare with the answers on the next card.",
             {ex:"a) P(fewer than 12 sprout)\nb) P(more than 13 sprout)\nc) P(at least 12 sprout)", label:"Your turn 2", mono:true}
@@ -2768,7 +2771,9 @@ ICA.addUnit({
             },
             {lab:"practice", t:"Your turn 2: rice-bag areas (practice sheet)"},
             {ex:"B4: 0.0478\nB5: 0.0478\nB6: 0.9044", label:"Expected result (rounded)", mono:true},
-            "B4 and B5 match because the curve is symmetric: 1,000 and 1,020 are both 10 g from the mean. Now change B2 to 4 (a steadier machine). B4 should drop to about 0.0062."
+            "B4 and B5 match because the curve is symmetric: 1,000 and 1,020 are both 10 g from the mean. Now change B2 to 4 (a steadier machine). B4 should drop to about 0.0062.",
+            {lab:"fl-norm-left", t:"Practice: the share below a value with NORM.DIST (Formula Lab)"},
+            {lab:"fl-norm-between", t:"Practice: the share between two values with NORM.DIST (Formula Lab)"}
           ]
         },
         {
@@ -2972,6 +2977,7 @@ ICA.addUnit({
               ]
             },
             {ex:"Expected output when it is right:\n[1] 0.04779035\n[1] 0.9044193\n[1] 1013.958", label:"What you should see", mono:true},
+            {lab:"fl-norm-between", t:"Warm-up: the share between two values in the Formula Lab"},
             {lab:"dl-r-pnorm", t:"Challenge: Normal areas. Store the share under 1,000 g, the share between 1,000 and 1,020 g, and a target mean"}
           ]
         },

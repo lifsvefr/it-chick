@@ -13,7 +13,10 @@ var PRELUDE = "window.__errs=[];window.__logs=[];window.addEventListener('error'
   "(function(){var L=console.log;console.log=function(){try{window.__logs.push([].map.call(arguments,function(a){try{if(typeof a==='string')return a;if(a===undefined||typeof a==='number'||typeof a==='boolean'||typeof a==='function'||a===null)return String(a);if(a instanceof Element)return '<'+a.tagName.toLowerCase()+'>';return JSON.stringify(a,function(k,v){return typeof v==='number'&&!isFinite(v)?String(v):v===undefined?'undefined':v;});}catch(x){return String(a);}}).join(' '));}catch(x){}return L.apply(console,arguments);};})();" +
   "window.alert=function(m){window.__logs.push('alert: '+m);};window.confirm=function(){return true;};window.prompt=function(){return '';};" +
   "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a){e.preventDefault();window.__logs.push('link: '+a.getAttribute('href'));}},true);" +
-  "document.addEventListener('submit',function(e){e.preventDefault();window.__logs.push('form submitted');},true);";
+  "document.addEventListener('submit',function(e){e.preventDefault();window.__logs.push('form submitted');},true);" +
+  /* runtime loop guard: guardLoops() puts __wlLoop(line) at the top of every loop body. If one task (a script run or a
+     click) keeps looping for 1.5 seconds, it throws, so the page and the lab stay usable. The timer resets when the task ends. */
+  "window.__wlLoopN=0;window.__wlLoopT=0;window.__wlLoop=function(line,pane){if(!window.__wlLoopT){window.__wlLoopT=Date.now();window.__wlLoopN=0;setTimeout(function(){window.__wlLoopT=0;},0);}if(++window.__wlLoopN%500===0&&Date.now()-window.__wlLoopT>1500){window.__wlLoopT=0;throw new Error('This loop ran for more than 1.5 seconds without finishing, so the lab stopped it ('+(pane==='html'?'HTML ':'')+'line '+line+').');}};";
 WL.buildDoc = function(ch, code){
   var html = code.html != null ? code.html : (ch.fixed && ch.fixed.html) || "";
   var css = code.css != null ? code.css : (ch.fixed && ch.fixed.css) || "";
@@ -21,10 +24,16 @@ WL.buildDoc = function(ch, code){
   // never run code that would loop forever (it would freeze the whole tab); check() explains why
   if (code.js != null && WL.loopRisk(js)) js = "";
   if (code.html != null && scriptLoopRisk(html)) html = html.replace(/<script\b/gi, '<script type="text/plain"');
+  js = WL.guardLoops(js, "js", 0);
+  html = html.replace(/(<script\b([^>]*)>)([\s\S]*?)(?=<\/script)/gi, function(all, tag, attrs, body, at){
+    var t = /\btype\s*=\s*["']?([^"'\s>]*)/i.exec(attrs);
+    if (/\bsrc\s*=/i.test(attrs) || (t && !/^(text\/javascript|module|application\/javascript)?$/i.test(t[1]))) return all;
+    return tag + WL.guardLoops(body, "html", lineOf(html, at + tag.length) - 1);
+  });
   var head = '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<style>' + BASE_CSS + '</style>\n<style>\n' + css + '\n</style>\n<script>' + PRELUDE + '<\/script>\n</head><body>\n';
   var before = head + html + '\n<script>\n';
   var doc = before + js + '\n<\/script>\n</body></html>';
-  return {doc:doc, jsLine:before.split("\n").length};
+  return {doc:doc, jsLine:before.split("\n").length, htmlLine:head.split("\n").length};
 };
 
 /* ---------- helpers ---------- */
@@ -33,6 +42,7 @@ function lineOf(src, idx){ return src.slice(0, idx).split("\n").length; }
 function lev(a, b){ var m = [], i, j; for (i = 0; i <= a.length; i++) m[i] = [i]; for (j = 0; j <= b.length; j++) m[0][j] = j; for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) m[i][j] = Math.min(m[i-1][j]+1, m[i][j-1]+1, m[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1)); return m[a.length][b.length]; }
 function nearest(w, list, max){ var best = null, bd = (max || 2) + 1; list.forEach(function(k){ var d = lev(w, k); if (d < bd){ bd = d; best = k; } }); return best; }
 WL.esc = esc;
+WL.stripJS = function(src){ return stripJS(src || ""); };
 
 /* ---------- HTML lint ---------- */
 var VOID = "area base br col embed hr img input link meta source track wbr".split(" ");
@@ -69,7 +79,9 @@ WL.lintHTML = function(src){
       var attrs = tagText.replace(/^<[a-zA-Z0-9-]+/, "").replace(/\/?>$/, "").replace(/"[^"]*"|'[^']*'/g, '""');
       var am = /([a-zA-Z-]+)\s*=\s*([^"'\s>]+)\s+([^\s=>"'\/]+)(?=\s|$)/.exec(attrs);
       if (am && BOOL_ATTRS.indexOf(am[3].toLowerCase()) < 0 && !/^(data|aria)-/i.test(am[3])) out.push({line:lineOf(s, lt), msg:"In <"+m[2]+">, the value of "+am[1]+" has a space but no quotes, so the browser stops reading at the space. Put the value in quotes: "+am[1]+"=\""+am[2]+" "+am[3]+"…\""+(/\.(jpe?g|png|gif|webp|svg|html?)$/i.test(am[3]) ? " (and ideally avoid spaces in file names)." : ".")});
-      if (RAWTEXT[name] && !foreign){ var endTag = s.toLowerCase().indexOf("</" + name, i); if (endTag < 0){ out.push({line:lineOf(s, lt), msg:"<"+name+"> is never closed. Add </"+name+">."}); i = s.length; } else i = (s.indexOf(">", endTag) + 1) || s.length; continue; }
+      if (RAWTEXT[name] && !foreign){ var endTag = s.toLowerCase().indexOf("</" + name, i); if (endTag < 0){ out.push({line:lineOf(s, lt), msg:"<"+name+"> is never closed. Add </"+name+">."}); i = s.length; } else {
+          if (name === "script"){ var sb = stripJS(s.slice(i, endTag)), cq = sb.search(/[“”‘’]/); if (cq > -1) out.push({line:lineOf(s, i + cq), msg:"Curly quotes (“ ” or ‘ ’) in the script. JavaScript needs straight quotes: \"…\" or '…'. Phones and word processors often swap them in: retype them, or turn off “smart punctuation”."}); }
+          i = (s.indexOf(">", endTag) + 1) || s.length; } continue; }
       if (VOID.indexOf(name) > -1) continue;
       if (/\/>$/.test(tagText)){ if (!foreign) out.push({line:lineOf(s, lt), msg:"<"+name+"/> doesn’t close itself in HTML: the browser ignores the slash, so the <"+name+"> stays open. Write <"+name+"></"+name+"> instead. (Only empty elements like <br> and <img> work without a closing tag.)", soft:true}); continue; }
       var parentName = stack.length ? stack[stack.length-1].name : "";
@@ -275,6 +287,23 @@ function scriptLoopRisk(html){
   while (!r && (m = re.exec(html || ""))){ var k = WL.loopRisk(m[2]); if (k) r = {line:k.line + lineOf(html, m.index + m[1].length) - 1, msg:k.msg}; }
   return r;
 }
+/* Puts __wlLoop(line) at the start of every { … } loop body (for, while, do), on the same line, so line numbers in
+   error messages stay right. Loops without braces are left alone (loopRisk still catches the obvious ones). */
+WL.guardLoops = function(src, pane, lineOffset){
+  if (!src || !/\b(for|while|do)\b/.test(src)) return src || "";
+  var c = stripJS(src), ins = [], m, re = /\b(while|for)\s*\(/g, re2 = /\bdo\s*\{/g;
+  function call(at){ return "__wlLoop(" + (lineOf(src, at) + (lineOffset || 0)) + ",'" + pane + "');"; }
+  while ((m = re.exec(c))){
+    if (m.index && /[\w$.]/.test(c[m.index - 1])) continue;
+    var open = m.index + m[0].length - 1, close = matchClose(c, open, "(", ")"); if (close < 0) continue;
+    var bs = close + 1; while (bs < c.length && /\s/.test(c[bs])) bs++;
+    if (c[bs] === "{") ins.push({at:bs + 1, text:call(m.index)});
+  }
+  while ((m = re2.exec(c))){ if (m.index && /[\w$.]/.test(c[m.index - 1])) continue; ins.push({at:m.index + m[0].length, text:call(m.index)}); }
+  ins.sort(function(a, b){ return b.at - a.at; });
+  var out = src; ins.forEach(function(x){ out = out.slice(0, x.at) + x.text + out.slice(x.at); });
+  return out;
+};
 WL.lintJS = function(src){
   var out = [], lines = stripJS(src).split("\n"), raw = src.split("\n");
   lines.forEach(function(l, k){
@@ -283,17 +312,19 @@ WL.lintJS = function(src){
     if (/addEventListener\(\s*["']on[a-z]+["']/.test(raw[k])) out.push({line:n, msg:"Event names in addEventListener don’t start with “on”: use \"click\", not \"onclick\".", soft:false});
     var NAMES = ["textContent","innerText","innerHTML","classList","querySelector","querySelectorAll","getElementById","addEventListener","preventDefault","toUpperCase","toLowerCase","toFixed","forEach","appendChild","createElement","setAttribute","getAttribute","removeEventListener"];
     (l.match(/\.([A-Za-z]+)/g) || []).forEach(function(tok){ var w = tok.slice(1), hit = NAMES.filter(function(x){ return x !== w && x.toLowerCase() === w.toLowerCase(); })[0]; if (hit) out.push({line:n, msg:"JavaScript is case-sensitive: “"+w+"” should be “"+hit+"”. With the wrong capitals, JavaScript treats it as a different (non-existent) thing."}); });
-    if (/\bconsole\.Log\b|\bDocument\./.test(l)) out.push({line:n, msg:"JavaScript is case-sensitive: it’s console.log and document (all lower case)."});
+    if (/\bconsole\.Log\b|\bConsole\.|\bDocument\./.test(l)) out.push({line:n, msg:"JavaScript is case-sensitive: it’s console.log and document (all lower case)."});
   });
   return out;
 };
 WL.explainError = function(msg){
   var m;
   if ((m = /Cannot read propert(?:y|ies) of null \(reading '([^']+)'\)/.exec(msg))) return "Something you tried to use is null, so it has no “"+m[1]+"”. Most often, document.querySelector(…) or getElementById(…) found nothing: check the selector matches the HTML exactly (a class needs a dot: \".name\"; an id needs #; capitals count), and that the script runs after the HTML exists.";
-  if ((m = /Cannot read propert(?:y|ies) of undefined \(reading '([^']+)'\)/.exec(msg))) return "Something you tried to use is undefined, so it has no “"+m[1]+"”. Usually the name just before ."+m[1]+" is misspelt or has the wrong capitals (for example classlist instead of classList), or the variable was never given a value.";
+  if ((m = /Cannot read propert(?:y|ies) of undefined \(reading '([^']+)'\)/.exec(msg))) return "Something you tried to use is undefined, so it has no “"+m[1]+"”. Usually the name just before ."+m[1]+" is misspelled or has the wrong capitals (for example classlist instead of classList), or the variable was never given a value.";
   if ((m = /Cannot set propert(?:y|ies) of (null|undefined)/.exec(msg))) return "You’re setting something on "+m[1]+". Usually document.querySelector(…) found nothing: check the selector matches the HTML exactly.";
   if ((m = /(\S+) is not defined/.exec(msg))) return "“"+m[1]+"” hasn’t been created. Check the spelling and capitals, and that you declared it with const or let before using it.";
   if ((m = /(\S+) is not a function/.exec(msg))) return "“"+m[1]+"” isn’t a function you can call. Check the spelling and capitals (for example querySelector, addEventListener), and that you’re calling it on the right thing.";
+  if (/lab stopped it/.test(msg)) return "A loop that never finishes would freeze the page. Look at the loop’s condition: something inside the loop has to change it so that it becomes false (for example i++ in a for loop), or the loop needs a break.";
+  if ((m = /Cannot access '([^']+)' before initialization/.exec(msg))) return "“"+m[1]+"” is used before the line that creates it. JavaScript runs from top to bottom, so move the const or let line for "+m[1]+" above the line that uses it.";
   if (/Assignment to constant variable/.test(msg)) return "A const can’t be given a new value. Use let for a variable that changes (like a counter).";
   if (/Unexpected end of input/.test(msg)) return "The code ends while something is still open: usually a missing } or ). Count them: every { needs a }, every ( needs a ).";
   if ((m = /Unexpected token '?([^']*)'?/.exec(msg))) return "JavaScript didn’t expect “"+m[1]+"” here. Look just before it: a missing comma, bracket, quote or operator is the usual cause.";
@@ -316,7 +347,7 @@ WL.run = function(frame, ch, code){
 };
 function norm(t){ return String(t || "").replace(/\s+/g, " ").trim(); }
 function colorOf(win, c){ var e = win.document.createElement("span"); e.style.color = ""; e.style.color = c; win.document.body.appendChild(e); var v = win.getComputedStyle(e).color; e.remove(); return v; }
-/* colours match if each channel is within 2 of the target (hsl() or a colour picker can round a shade by 1) */
+/* colors match if each channel is within 2 of the target (hsl() or a color picker can round a shade by 1) */
 function sameColor(a, b){ if (a === b) return true; var x = (a.match(/[\d.]+/g) || []).map(Number), y = (b.match(/[\d.]+/g) || []).map(Number); if (x.length !== y.length || x.length < 3) return false; return x.every(function(v, k){ return Math.abs(v - y[k]) <= (k < 3 ? 2 : 0.01); }); }
 function px(v){ var n = parseFloat(v); return isNaN(n) ? null : n; }
 function styleMatch(win, el, prop, want){
@@ -332,9 +363,9 @@ var COLOR_NAMES = {"rgb(0, 0, 0)":"black", "rgb(255, 255, 255)":"white", "rgba(0
 function describe(prop, got){ return /color/.test(prop) ? (COLOR_NAMES[got] || got) : got; }
 
 /* evaluate one check; returns {ok, msg} */
-function evalCheck(c, win, doc){
+function evalCheck(c, win, doc, code){
   var els = c.el ? Array.prototype.slice.call(doc.querySelectorAll(c.el)) : [];
-  if (c.fn){ var r = c.fn(doc, win); return {ok:r === true, msg:typeof r === "string" ? r : c.msg}; }
+  if (c.fn){ var r = c.fn(doc, win, code || {}); return {ok:r === true, msg:typeof r === "string" ? r : c.msg}; }
   if (c.count != null && els.length !== c.count) return {ok:false, msg:c.msg || "Expected "+c.count+" × "+c.el+", found "+els.length+"."};
   if (c.min != null && els.length < c.min) return {ok:false, msg:c.msg || "Expected at least "+c.min+" × "+c.el+", found "+els.length+"."};
   if (c.el && !els.length && c.count !== 0) return {ok:false, msg:c.missing || c.msg || "Couldn’t find "+c.el+"."};
@@ -358,7 +389,12 @@ WL.check = async function(frame, ch, code){
   var loop = code.js != null ? WL.loopRisk(code.js) : null, hloop = code.html != null ? scriptLoopRisk(code.html) : null;
   if (loop) res.lint.push({pane:"js", line:loop.line, msg:loop.msg});
   if (hloop) res.lint.push({pane:"html", line:hloop.line, msg:hloop.msg});
-  var errs = (safe(function(){ return win.__errs; }) || []).map(function(e){ return {msg:e.msg.replace(/^Uncaught /, ""), line:e.line >= b.jsLine ? e.line - b.jsLine + 1 : 0}; });
+  function where(e){ var msg = e.msg.replace(/^Uncaught (Error: )?/, ""), lm = /lab stopped it \((HTML )?line (\d+)\)/.exec(msg);
+    if (lm) return {msg:msg, pane:lm[1] ? "html" : "js", line:+lm[2]};
+    if (e.line >= b.jsLine) return {msg:msg, pane:"js", line:e.line - b.jsLine + 1};
+    if (code.html != null && e.line >= b.htmlLine) return {msg:msg, pane:"html", line:e.line - b.htmlLine + 1};
+    return {msg:msg, pane:edit.indexOf("js") > -1 ? "js" : "html", line:0}; }
+  var errs = (safe(function(){ return win.__errs; }) || []).map(where);
   res.errors = errs.slice(); res.logs = (safe(function(){ return win.__logs; }) || []).slice();
   // checks (some include actions)
   var all = ch.checks || [];
@@ -368,13 +404,13 @@ WL.check = async function(frame, ch, code){
       if (c.width){ frame.style.width = c.width + "px"; await wait(80); }
       if (c.act){ await WL.run(frame, ch, code); win = frame.contentWindow; doc = frame.contentDocument; for (var a = 0; a < c.act.length; a++){ await act(win, doc, c.act[a]); } }
       if (frame.contentDocument !== doc) throw new Error("left");
-      r = evalCheck(c, win, doc);
+      r = evalCheck(c, win, doc, code);
       if (c.width){ frame.style.width = ""; await wait(40); }
     } catch (e){ r = {ok:false, msg:frame.contentDocument !== doc ? "The page went to a different address (a link, a form, or code that sets location), so there was nothing left to check. Remove the code that leaves the page." : "This check couldn’t run: "+e.message}; }
     res.checks.push({t:c.t, ok:r.ok, msg:r.ok ? "" : r.msg});
   }
   // errors that happened during actions
-  (safe(function(){ return win.__errs; }) || []).forEach(function(e){ var m = e.msg.replace(/^Uncaught /, ""); if (!res.errors.some(function(x){ return x.msg === m; })) res.errors.push({msg:m, line:e.line >= b.jsLine ? e.line - b.jsLine + 1 : 0}); });
+  (safe(function(){ return win.__errs; }) || []).forEach(function(e){ var w = where(e); if (!res.errors.some(function(x){ return x.msg === w.msg; })) res.errors.push(w); });
   res.ok = res.checks.every(function(x){ return x.ok; }) && !res.lint.some(function(x){ return !x.soft; }) && !(edit.indexOf("js") > -1 && res.errors.length);
   if (ch.checks && ch.checks.some(function(x){ return x.act; })) await WL.run(frame, ch, code);
   return res;

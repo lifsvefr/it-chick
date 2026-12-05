@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=143">
-<script src="../shared/engine.js?v=143"></script>
+<link rel="stylesheet" href="../shared/style.css?v=144">
+<script src="../shared/engine.js?v=144"></script>
 <script src="../shared/catalog.js"></script>
-<script src="../shared/datalab.js?v=4"></script>
-<script src="../data/lab-data.js?v=5"></script>
+<script src="../shared/datalab.js?v=5"></script>
+<script src="../data/lab-data.js?v=6"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -80,7 +80,7 @@ function home(){
   setTitle("Data Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Data Lab</h1>'+
-    '<p class="lead">Ask a database questions in SQL, and analyse data in R, right in your browser. Nothing to install, and nothing leaves your device.</p></div>'+
+    '<p class="lead">Ask a database questions in SQL, and analyze data in R, right in your browser. Nothing to install, and nothing leaves your device.</p></div>'+
     ICA.mugi("tip", '<p><b>How checking works:</b> for SQL I run your query and the model answer on the same database and compare the results, then do it again on a second version of the database with different numbers. For R I run your code and test the objects it makes, again on a second data file. Any correct way of writing it passes.</p><p class="small">R here is “base R”: the packages that come with R. Packages such as dplyr and ggplot2 need R on a computer or Posit Cloud.</p>', {small:true})+
     '<p class="small muted">'+n+' of '+LIST.length+' solved. The SQL engine is small; R downloads up to 46 MB the first time you open an R challenge. All the data is invented.</p>'+
     '<a class="callout" href="#scratch" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ R scratchpad</b><span>A blank page for trying R code. Nothing is checked or graded here.</span></a>'+

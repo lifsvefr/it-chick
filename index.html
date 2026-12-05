@@ -25,10 +25,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared/style.css?v=143">
+<link rel="stylesheet" href="shared/style.css?v=144">
 <script src="shared/catalog.js"></script>
-<script src="shared/engine.js?v=143"></script>
-<script src="shared/studyroom.js?v=143"></script>
+<script src="shared/engine.js?v=144"></script>
+<script src="shared/studyroom.js?v=144"></script>
 <script src="shared/theme.js?v=4"></script>
 <style>
 /* The hub: a top-down study desk. Every object is a link to an app. */
@@ -248,15 +248,15 @@ function today(st, due){
   }
   var l = nx.l, u = ICA.unitById[l.unit], tr = ICA.tracks[u.track], ls = st.lessons[l.id] || {};
   var where = nx.resume && ls.card ? "You were partway through, and I saved your place." : nx.resume ? "Pick up where you left off." : "Here’s your next lesson.";
-  var say = fresh ? '<p><b>Welcome!</b> Your first lesson is ready whenever you are: about '+l.minutes+' minutes, in short cards.</p>'+(st.welcomed ? '' : '<div class="quick"><button id="othertrack">Run setup</button></div>') : '<p><b>'+greeting()+'</b> '+where+(due ? ' You also have '+due+' flashcard'+(due === 1 ? '' : 's')+' ready in the Arcade.' : '')+'</p>';
-  var lines = fresh ? ["Welcome! Your first lesson is ready whenever you are, in short cards."] : [greeting(), where].concat(due ? ["You also have flashcards ready in the Arcade."] : []);
+  var say = fresh ? '<p><b>Welcome!</b> Your first lesson is ready whenever you are.</p>'+(st.welcomed ? '' : '<div class="quick"><button id="othertrack">Run setup</button></div>') : '<p><b>'+greeting()+'</b> '+where+(due ? ' You also have '+due+' flashcard'+(due === 1 ? '' : 's')+' ready in the Arcade.' : '')+'</p>';
+  var lines = fresh ? ["Welcome! Your first lesson is ready whenever you are."] : [greeting(), where].concat(due ? ["You also have flashcards ready in the Arcade."] : []);
   box.innerHTML = ICA.mugi(fresh ? "hello" : nx.resume ? "tip" : "hello", say, {cls:"mpop", say:lines});
   if (window.ICARoom) ICARoom.paint(box);
   /* the unit checklist: up to 6 lessons around the current one */
   var all = ICA.unitLessons(u.id), at = all.indexOf(l), from = Math.max(0, Math.min(at - 2, all.length - 6)), shown = all.slice(from, from + 6);
   var list = shown.map(function(x){ var d = (st.lessons[x.id] || {}).done; return '<li class="'+(d ? 'd' : x === l ? 'cur' : '')+'"><a href="quests/index.html#'+x.id+'"><i aria-hidden="true">'+(d ? '✓' : '')+'</i><span>'+esc(x.title)+'</span></a></li>'; }).join("");
   var left = all.length - from - shown.length;
-  sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span><span class="mt">About '+l.minutes+' min</span>'+
+  sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span><span class="mt">Time needed: ~'+l.minutes+' min</span>'+
     '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a></div>'+
     '<div class="pg"><h3>This unit</h3><ul class="chk">'+list+(left > 0 ? '<li class="more">+ '+left+' more</li>' : '')+'</ul><a class="all" href="quests/index.html">All courses →</a></div>';
   var ot = $("#othertrack"); if (ot) ot.onclick = welcome;

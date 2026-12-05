@@ -104,6 +104,8 @@ DL.explainSql = function(msg, code){
   if ((x = /near "([^"]*)": syntax error/.exec(m))){
     var near = x[1].toUpperCase();
     if (/\bTOP\s+\d/.test(cu)) return "SQLite doesn’t have TOP. Sort, then put LIMIT at the end: … ORDER BY kg DESC LIMIT 3.";
+    if (/\bIN\s+(?!\()[^\s(]/.test(cu)) return "IN needs its list in parentheses, with commas between the values: joined IN (2019, 2021, 2023).";
+    if (near.charAt(0) === "%" || /\bLIKE\s+(?!')[^\s']*%/.test(cu)) return "A LIKE pattern is text, so it goes in single quotes: name LIKE '%n%'.";
     if (near === "FROM" && /,\s*FROM\b/.test(cu)) return "There’s a comma just before FROM. Commas go between columns, not after the last one.";
     if (near === "WHERE" && /\bGROUP\s+BY\b[\s\S]*\bWHERE\b/.test(cu)) return "WHERE has to come before GROUP BY. To filter groups (on a COUNT or SUM), use HAVING after GROUP BY instead.";
     if (near === "GROUP" && /\bHAVING\b[\s\S]*\bGROUP\s+BY\b/.test(cu)) return "HAVING goes after GROUP BY: … GROUP BY crop HAVING SUM(kg) > 10.";
@@ -363,6 +365,12 @@ function stripComments(code, kind){
     return out;
   }).join("\n");
 }
+// a challenge's own tips for common slips: {re} must match the code, or {lacks} must not (comments left out, text kept)
+function sqlTip(ch, code){
+  var c = String(code || "").replace(/--[^\n]*/g, " ").replace(/\/\*[\s\S]*?\*\//g, " "), words = sqlWords(code);
+  var t = (ch.tips || []).filter(function(t){ return t.re ? new RegExp(t.re, t.f || "").test(c) : !new RegExp(t.lacks, "i").test(words); })[0];
+  return t ? t.msg : "";
+}
 DL.check = async function(ch, code){
   var res = {results:[], error:null, output:"", plots:[], table:null};
   if (ch.kind === "sql"){
@@ -376,10 +384,11 @@ DL.check = async function(ch, code){
       if (!cmp.ok && k > 0){
         var gl = got.results[got.results.length - 1], wl = want.results[want.results.length - 1], gn = gl ? gl.values.length : 0, wn = wl ? wl.values.length : 0, cu = sqlWords(code).toUpperCase(), why;
         if (/\bDISTINCT\b/.test(cu) && gn < wn) why = "DISTINCT removes repeated rows, but here two rows really are the same (for example two harvests of the same crop and weight), and both should be shown.";
-        else if (/\b(LEFT|RIGHT|FULL)\s+(OUTER\s+)?JOIN\b/.test(cu) && gn > wn) why = "An outer JOIN also keeps rows with no match (here a member with no harvests). Use a plain JOIN, which keeps only matching pairs.";
+        else if (/\b(LEFT|RIGHT|FULL)\s+(OUTER\s+)?JOIN\b/.test(cu) && !/\b(LEFT|RIGHT|FULL)\s+(OUTER\s+)?JOIN\b/i.test(ch.solution) && gn > wn) why = "An outer JOIN also keeps rows with no match (here a member with no harvests). Use a plain JOIN, which keeps only matching pairs.";
         else why = "Check the query doesn’t rely on particular values from the first database (typed-in answers, ids or names, or a LIMIT that happened to fit), and that each comparison is the right one (> or >=).";
         cmp.msg = "Right on the first database, but not on a second version with different data. " + cmp.msg + " " + why;
       }
+      if (!cmp.ok && got.results.length){ var tip = sqlTip(ch, code); if (tip) cmp.msg = (cmp.msg ? cmp.msg + " " : "") + tip; }
       res.results.push({t:k === 0 ? "The result matches" : "It also works on " + runs[k][1], ok:cmp.ok, msg:cmp.msg || ""});
       if (!cmp.ok) return res;
     }
