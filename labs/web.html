@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=144">
-<script src="../shared/engine.js?v=144"></script>
-<script src="../shared/weblab.js?v=4"></script>
-<script src="../data/lab-web.js?v=11"></script>
+<link rel="stylesheet" href="../shared/style.css?v=141">
+<script src="../shared/engine.js?v=141"></script>
+<script src="../shared/weblab.js?v=3"></script>
+<script src="../data/lab-web.js?v=10"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -98,17 +98,20 @@ function challenge(id){
   if (ch.scratch){ try { loaded = JSON.parse(sessionStorage.getItem("itchick-wl-load") || "null"); sessionStorage.removeItem("itchick-wl-load"); } catch (e){ loaded = null; } }
   code = {}; (ch.edit || ["html"]).forEach(function(k){ code[k] = st.code && st.code[k] != null ? st.code[k] : (ch.start && ch.start[k] != null ? ch.start[k] : ""); });
   pane = (ch.edit || ["html"])[0];
+  var offer = null;
   if (loaded && loaded.code != null && /^(html|css|js)$/.test(loaded.lang)){
-    var before = Object.assign({}, code);
-    if (String(code[loaded.lang] || "").trim() && code[loaded.lang] !== loaded.code) ch.prev = before;
-    code[loaded.lang] = loaded.code; pane = loaded.lang;
-    var s1 = store(); s1[ch.id] = s1[ch.id] || {}; s1[ch.id].code = Object.assign({}, code); ICA.save();
+    pane = loaded.lang;
+    var cur0 = String(code[loaded.lang] || "").trim(), start0 = String((ch.start || {})[loaded.lang] || "").trim();
+    if (!cur0 || cur0 === start0){ ch.prev = Object.assign({}, code); code[loaded.lang] = loaded.code; var s1 = store(); s1[ch.id] = s1[ch.id] || {}; s1[ch.id].code = Object.assign({}, code); ICA.save(); offer = {done:true, lang:loaded.lang}; }
+    else if (code[loaded.lang] !== loaded.code && code[loaded.lang].indexOf(loaded.code.trim()) < 0) offer = {lang:loaded.lang, code:loaded.code};
   }
   setTitle(ch.title);
   var g = GROUPS.filter(function(x){ return x.id === ch.group; })[0] || {};
   app.innerHTML = '<div class="stack"><a class="small" href="#">← All challenges</a>'+
     '<div><div class="eyebrow">'+(ch.scratch ? 'Web Lab' : esc(g.title || "")+' · '+(ch.i+1)+' of '+LIST.length+(st.done ? ' · ✓ solved' : ''))+'</div><h1 style="margin-top:4px">'+esc(ch.title)+'</h1></div>'+
     '<div class="prose"><p>'+md(ch.task)+'</p></div>'+
+    (offer ? (offer.done ? '<div class="callout" id="wloffer"><span>The code from your lesson is in the <b>'+LANG[offer.lang]+'</b> tab.</span></div>'
+      : '<div class="callout" id="wloffer"><b class="h">Code from your lesson</b><pre class="small" style="white-space:pre-wrap;margin:6px 0;max-height:9em;overflow:auto">'+esc(offer.code)+'</pre><span class="small">Your '+LANG[offer.lang]+' tab already has code. What should happen?</span><div class="row wrapbtns" style="margin-top:6px"><button class="btn primary" id="wladd">Add it to the end</button><button class="btn" id="wlrep">Replace the '+LANG[offer.lang]+' tab</button><button class="btn" id="wlno">Keep my code</button></div></div>') : '')+
     '<div class="paneTabs" role="group" aria-label="Code panes">'+panes(ch).map(function(k){ var ro = (ch.edit || []).indexOf(k) < 0; return '<button data-pane="'+k+'" aria-pressed="'+(k === pane)+'">'+LANG[k]+(ro ? '<span class="ro">(given)</span>' : '')+'</button>'; }).join("")+'</div>'+
     '<label class="sr-only" for="ed">Code editor</label><textarea id="ed" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>'+
     '<div class="keys" role="group" aria-label="Code symbols">'+["<",">","/","=","\"","{","}",":",";","(",")",".","#","'","`","[","]","$","⇥"].map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "⇥" ? "Indent" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
@@ -119,6 +122,7 @@ function challenge(id){
     (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Making with Code</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   window.scrollTo(0, 0);
+  window.__wloffer = offer && !offer.done ? offer : null;
   showPane(); preview(); nav(); liveConsole();
   var ed = document.getElementById("ed");
   ed.addEventListener("input", function(){ if ((cur.edit || []).indexOf(pane) < 0) return; code[pane] = ed.value; saveCode(); clearTimeout(timer); timer = setTimeout(preview, 450); });
@@ -200,6 +204,10 @@ document.addEventListener("click", function(e){
   if ((t = e.target.closest("[data-k]"))){ insert(t.getAttribute("data-k")); document.getElementById("ed").focus({preventScroll:true}); return; }
   if ((t = e.target.closest("[data-goto]"))){ var g = t.getAttribute("data-goto").split(":"); gotoLine(g[0], +g[1]); return; }
   if (e.target.id === "check"){ check(); return; }
+  if (e.target.id === "wladd" || e.target.id === "wlrep" || e.target.id === "wlno"){
+    var o = window.__wloffer; var box = document.getElementById("wloffer");
+    if (o && e.target.id !== "wlno"){ cur.prev = Object.assign({}, code); code[o.lang] = e.target.id === "wladd" ? String(code[o.lang] || "").replace(/\s*$/, "") + "\n\n" + o.code : o.code; pane = o.lang; saveCode(); showPane(); preview(); var u = document.getElementById("pundo"); if (u) u.hidden = false; }
+    if (box) box.hidden = true; window.__wloffer = null; return; }
   if (e.target.id === "pundo"){ if (cur.prev){ code = Object.assign({}, cur.prev); cur.prev = null; saveCode(); showPane(); preview(); e.target.hidden = true; } return; }
   if (e.target.id === "reset"){ if (cur.scratch){ cur.prev = Object.assign({}, code); var u = document.getElementById("pundo"); if (u) u.hidden = false; } (cur.edit || []).forEach(function(k){ code[k] = cur.start && cur.start[k] != null ? cur.start[k] : ""; }); saveCode(); showPane(); preview(); document.getElementById("fb").innerHTML = ""; return; }
   if (e.target.id === "hint"){ var hs = cur.hints || [], i = Math.min(hintN, hs.length - 1); hintN++; document.getElementById("fb").innerHTML = '<div class="fb"><b class="h">Hint '+(i+1)+' of '+hs.length+'</b><p>'+esc(hs[i] || "")+'</p></div>'; return; }

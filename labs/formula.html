@@ -14,11 +14,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=144">
-<script src="../shared/engine.js?v=144"></script>
-<script src="../shared/formula.js?v=4"></script>
-<script src="../shared/formulalab.js?v=3"></script>
-<script src="../data/lab-formula.js?v=4"></script>
+<link rel="stylesheet" href="../shared/style.css?v=145">
+<script src="../shared/engine.js?v=145"></script>
+<script src="../shared/formula.js?v=5"></script>
+<script src="../shared/formulalab.js?v=4"></script>
+<script src="../data/lab-formula.js?v=5"></script>
 <style>
 .groups{display:grid;gap:14px}
 .grp h2{font-size:1.15em;margin:0}
@@ -269,7 +269,8 @@ function practice(){
     '<div class="ptools"><button class="btn" type="button" id="pdown">Copy down ↓</button><label class="small">rows <input id="pdn" type="number" min="1" max="59" value="1" inputmode="numeric" style="width:4.2em;font:inherit;padding:6px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></label><button class="btn" type="button" id="pdel">Empty this cell</button>'+
     '<label class="small">Show as <select id="pfmt"><option value="">Number</option><option value="money">Money (0.00)</option><option value="pct">Percent</option><option value="date">Date</option></select></label></div>'+
     '<div class="ptools"><button class="btn" type="button" id="prow">+ Row</button><button class="btn" type="button" id="pcol">+ Column</button><button class="btn" type="button" id="pex">Load example data</button><button class="btn" type="button" id="pclear">Clear the sheet</button><button class="btn" type="button" id="pundo" hidden>↩ Bring it back</button></div>'+
-    '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER, UNIQUE, SORT and SPLIT, work too: the list fills the empty cells below the formula (or to the right), as in Excel 365 and Google Sheets. If one of those cells isn’t empty, the formula shows <b>#SPILL!</b> until you empty it. In Excel (and here), another formula can point to the whole list by adding # to its first cell, like <code>=COUNTA(E2#)</code>.</p></div>';
+    '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER, UNIQUE, SORT and SPLIT, work too: the list fills the empty cells below the formula (or to the right), as in Excel 365 and Google Sheets. If one of those cells isn’t empty, the formula shows <b>#SPILL!</b> until you empty it. When two lists would overlap, the one whose formula is higher up (or on the same row, further left) keeps its cells, and the other shows #SPILL!. In Excel (and here), another formula can point to the whole list by adding # to its first cell, like <code>=COUNTA(E2#)</code>.</p>'+
+    '<p class="small muted">Maths on a whole range works value by value, as in Excel 365 and Google Sheets: <code>=C2:C7*2</code>, <code>=A2:A7&amp;" ("&amp;B2:B7&amp;")"</code> and <code>=IF(C2:C7&gt;80,"high","low")</code> each fill a list. Inside SUM, AVERAGE, MAX and the like, the list becomes one answer: <code>=SUM((B2:B7="Red")*C2:C7)</code> adds the Red scores, because TRUE counts as 1 and FALSE as 0 when you multiply. Two ranges in one formula should be the same size; extra values with no partner show #N/A.</p></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
   pdraw(); pselect("A1");
   var fx = document.getElementById("pfx");

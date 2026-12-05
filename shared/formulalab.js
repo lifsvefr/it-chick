@@ -63,6 +63,7 @@ function runOn(cells, ast, ch){
   var ts = targets(ch);
   ts.forEach(function(t){ c2[FX.addr(t.c, t.r)] = {ast:FX.shift(ast, t.dr, t.dc)}; });
   var sh = new FX.Sheet(c2), res = {};
+  sh.oneCell = true; // each target shows one value: a list gets a plain #VALUE! message here (the Practice sheet spills it)
   ts.forEach(function(t){ var a = FX.addr(t.c, t.r); res[a] = sh.get(t.c, t.r); });
   return res;
 }
@@ -160,7 +161,10 @@ LAB.check = function(ch, text){
     if (!atStart && ch.fill){ var lk = lockHint(ch, ast, ansAst, V[0]); if (lk) return fin(res, "lock", "It breaks when it’s copied", lk); }
     var title = {"#DIV/0!":"#DIV/0!: dividing by zero", "#VALUE!":"#VALUE!: the wrong kind of value", "#NAME?":"#NAME?: a name the spreadsheet doesn’t know", "#REF!":"#REF!: a reference that doesn’t exist", "#N/A":"#N/A: not found", "#NUM!":"#NUM!: an impossible number", "#ARGS":"The function has the wrong number of parts", "#LAB":"Not available in this lab", "#ERROR":"The formula can’t run", "#SPILL!":"#SPILL!: no room for the list", "#CALC!":"#CALC!: an empty list"}[ev.code] || ev.code;
     var why = ev.why || "";
+    var listN = ev.code === "#VALUE!" && /^This makes a list of (\d+) values/.exec(why);
+    if (listN && ch.fill) why = "This makes a list of "+listN[1]+" values; this cell can show only one. Here each row gets its own copy of the formula, so point to this row’s cells instead of whole ranges" + rowCells(ast, FX.parseAddr(errCell).r) + ". (On the Practice sheet, a list like this fills the cells below by itself.)";
     if (ev.code === "#VALUE!" && /used in arithmetic/.test(why)){ var tr = textRefs(ch, refs, V[0]); if (tr) why += " " + tr; }
+    if (listN) title = "#VALUE!: a list in one cell";
     var extra = specific(ch, ast, ansAst, refs, fns, V, got, want, ev.code === "#NAME?");
     return fin(res, "error", title, (ts.length > 1 ? "In `"+errCell+"`: " : "") + why + (extra ? "\n\n" + extra : ""));
   }
@@ -298,6 +302,19 @@ function typedData(ast, cells, ch){
   var head = ch.header === false ? 0 : 1, hit = null;
   Object.keys(cells).forEach(function(a){ var p = FX.parseAddr(a), v = cells[a].v; if (!hit && p.r > head && !keep[a] && typeof v === "number" && v !== 0 && v !== 1 && nums.some(function(x){ return Math.abs(x - v) < 1e-12; })) hit = {a:a, v:FX.display(v)}; });
   return hit;
+}
+/* the learner's formula with each one-column range swapped for its cell in this row: =B2:B6*C2:C6 → =B2*C2 */
+function rowCells(ast, row){
+  var changed = false, left = false;
+  function sw(n){
+    if (n.k === "range" && n.a.c === n.b.c && !n.a.ar && !n.b.ar && Math.min(n.a.r, n.b.r) <= row && Math.max(n.a.r, n.b.r) >= row){ changed = true; return {k:"ref", c:n.a.c, r:row, ac:n.a.ac, ar:false}; }
+    if (n.k === "range") left = true;
+    var o = {}; for (var k in n) o[k] = n[k];
+    if (n.x) o.x = sw(n.x); if (n.k === "bin"){ o.l = sw(n.l); o.r = sw(n.r); } if (n.args) o.args = n.args.map(sw);
+    return o;
+  }
+  var out = sw(ast);
+  return changed && !left ? ", like `" + FX.print(out) + "`" : "";
 }
 function textRefs(ch, refs, cells){
   var t = refs.filter(function(r){ return r.node.k === "ref"; }).map(function(r){ var c = cells[FX.addr(r.c1, r.r1)]; return c && typeof c.v === "string" ? cellDesc(ch, cells, r.c1, r.r1) : null; }).filter(Boolean);
