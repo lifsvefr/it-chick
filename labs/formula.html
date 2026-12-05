@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=148">
-<script src="../shared/engine.js?v=148"></script>
+<link rel="stylesheet" href="../shared/style.css?v=149">
+<script src="../shared/engine.js?v=149"></script>
 <script src="../shared/formula.js?v=5"></script>
 <script src="../shared/formulalab.js?v=4"></script>
 <script src="../data/lab-formula.js?v=5"></script>
@@ -262,6 +262,8 @@ function practice(){
   var h = '<div class="stack"><a class="small" href="#">← All challenges</a>'+
     '<div><div class="eyebrow">Formula Lab</div><h1 style="margin-top:4px">Practice sheet</h1>'+
     '<p class="small muted" style="margin:4px 0 0">Tap a cell, type in the bar below it, then tap <b>Enter</b>. Start with <code>=</code> to write a formula. While you write a formula, tapping another cell adds its address. Your sheet is saved on this device.</p></div>'+
+    (function(){ var ps0 = pstore(), from = ""; try { from = sessionStorage.getItem("itchick-lab-from") || ""; } catch (e){}
+      return (from && Object.keys(ps0.cells).length) ? '<div class="callout" id="pleft"><b class="h">This sheet still has earlier work</b><span class="small">For a new task from your lesson, start with an empty sheet.</span><div class="row wrapbtns" style="margin-top:6px"><button class="btn primary" type="button" id="pfresh">Start an empty sheet</button><button class="btn" type="button" id="pkeep">Keep my work</button></div></div>' : ''; })()+
     '<div class="psheet" id="psheet"></div>'+
     '<div class="pbar"><span class="pname" id="pname">A1</span><input id="pfx" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type a value or =formula" aria-label="Contents of the selected cell"><button class="btn primary" id="penter" type="button">Enter</button></div>'+
     '<p class="pinfo" id="pinfo" aria-live="polite"></p>'+
@@ -372,6 +374,8 @@ document.addEventListener("click", function(e){
     st.practice = id === "pex" ? JSON.parse(JSON.stringify(EXAMPLE)) : {cols:6, rows:12, cells:{}, fmt:{}};
     psave(); practice(); if (hasData) document.getElementById("pundo").hidden = false; return;
   }
+  if (id === "pkeep"){ var pl = document.getElementById("pleft"); if (pl) pl.hidden = true; return; }
+  if (id === "pfresh"){ var s3 = store(); s3.practicePrev = JSON.parse(JSON.stringify(ps)); s3.practice = {cols:6, rows:12, cells:{}, fmt:{}}; psave(); practice(); var pl2 = document.getElementById("pleft"); if (pl2) pl2.hidden = true; document.getElementById("pundo").hidden = false; return; }
   if (id === "pundo"){ var s2 = store(); if (s2.practicePrev){ s2.practice = s2.practicePrev; delete s2.practicePrev; psave(); practice(); } return; }
 });
 document.addEventListener("change", function(e){
