@@ -853,7 +853,7 @@ RENDER.number = function(el, ex, api){
   function go(){
     /* accept numbers the way people type them (Dec 2026): spaces as thousands separators ("1 000 000"), a comma as the
        decimal mark ("4,5" — but "1,000" is still one thousand), a time typed as "19:30" (read as 1930), and $ % € ¥ £ signs */
-    var raw = inp.value.trim().replace(/^[−–]/, "-").replace(/[\s\u00a0\u202f]/g, "").replace(/^[$€¥£]|[%$€¥£]$/g, "").replace(/(\d)[A-Za-z]+\.?$/, "$1");   /* "45 min", "3 GB" */
+    var raw = inp.value.trim().replace(/^[−–]/, "-").replace(/[\s\u00a0\u202f]/g, "").replace(/^[$€¥£]|[%$€¥£]$/g, "").replace(/(\d)[A-Za-z]+\.?$/, "$1").replace(/^\+/, "");   /* "45 min", "3 GB", "+23000" */
     if (/^-?\d+,\d{1,2}$/.test(raw)) raw = raw.replace(",", ".");
     else if (/^\d{1,2}:\d{2}$/.test(raw)) raw = raw.replace(":", "");
     raw = raw.replace(/,/g, "");
