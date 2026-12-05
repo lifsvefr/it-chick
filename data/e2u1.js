@@ -1,63 +1,122 @@
 /* Social Science Primers · Sociology Unit 1 · Thinking sociologically */
 ICA.addUnit({
   id:"e2u1", track:"e2", n:1, title:"Thinking sociologically", icon:"🔭",
-  blurb:"What sociology is and where it came from. The big theoretical lenses sociologists look through. How they gather evidence carefully and ethically.",
+  blurb:"Ten lessons on what sociology is and how it works. Meet the founders and the five big lenses sociologists look through. Then learn how they test ideas: hypotheses, correlation and cause, rates, surveys, other methods and research ethics. You calculate percentages and rates, read small tables and write short answers along the way.",
   goals:[
-    "Explain what sociology studies. Use the sociological imagination to connect personal troubles to public issues.",
-    "Describe how industrialization, cities and revolution led to sociology. Say what its founders added.",
-    "Use five lenses on one everyday example. The lenses are functionalism, conflict theory, symbolic interactionism, feminist theory and intersectionality.",
-    "Use hypotheses, variables and operational definitions, and tell correlation from causation",
-    "Choose a fitting research method for a question and spot the ethical issues it raises"
+    "Explain what sociology studies, and tell a personal trouble from a public issue",
+    "Say why sociology began, and what Marx, Durkheim, Weber and Du Bois each added",
+    "Use five lenses on one everyday example, including an app’s algorithm",
+    "Write a testable hypothesis, tell correlation from cause, and compare places with rates",
+    "Choose a research method for a question, and protect the people being studied"
   ],
   read:[
     {book:"soc", where:"Chapter 1, “An Introduction to Sociology”: Sections 1.1 “What Is Sociology?”, 1.2 “The History of Sociology”, 1.3 “Theoretical Perspectives in Sociology” and 1.4 “Why Study Sociology?”", note:"On the LibreTexts mirror each chapter begins with an extra “Introduction” page, so its section numbers are one higher (for example, 1.2 “What Is Sociology?”)."},
     {book:"soc", where:"Chapter 2, “Sociological Research”: Sections 2.1 “Approaches to Sociological Research”, 2.2 “Research Methods” and 2.3 “Ethical Concerns”", note:"On the LibreTexts mirror these are numbered 2.2, 2.3 and 2.4."}
   ],
   lessons:[
-  /* ===================== LESSON 1 ===================== */
-  {id:"e2u1-l1", title:"What sociology is", minutes:45,
-   hook:{q:"Losing a job can feel deeply personal. When millions of people in one country lose their jobs in the same year, where would a sociologist look first for the main cause?", options:["At each person’s effort and character","At how the economy and society are organized","At bad luck, one person at a time","Nowhere: it can’t be explained"], answer:1, reveal:"**At how the economy is organized.** C. Wright Mills used this very example. One person out of work in a big city faces a [[personal-trouble|personal trouble]]. Millions losing jobs at once is a [[public-issue|public issue]]. Seeing the issue doesn’t erase anyone’s choices; it adds a second layer of explanation. Linking one life to the wider society is the [[sociological-imagination|sociological imagination]], where this lesson begins."},
+  /* ===================== LESSON 1 · What sociology is ===================== */
+  {id:"e2u1-l1", title:"What sociology is", minutes:90,
+   hook:{q:"Losing a job can feel deeply personal. When millions of people in one country lose their jobs in the same year, where would a sociologist look first for the main cause?", options:["At each person’s effort and character","At how the economy and society are organized","At bad luck, one person at a time","Nowhere: it can’t be explained"], answer:1, reveal:"**At how the economy is organized.** C. Wright Mills used this very example. One person out of work in a big city faces a [[personal-trouble|personal trouble]]. Millions losing jobs at once is a [[public-issue|public issue]]. Seeing the issue doesn’t erase anyone’s choices. It adds a second layer of explanation. Linking one life to the wider society is the [[sociological-imagination|sociological imagination]], and this lesson starts there."},
    goals:[
-     "Define sociology, society and culture in plain words",
-     "Use the sociological imagination to tell a personal trouble from a public issue.",
-     "See general social patterns in single lives. Do not treat patterns as predictions about one person.",
-     "Explain how sociology is useful in everyday life and in many kinds of work"
+     "Say what sociology, society and culture mean, with an example of each",
+     "Tell a personal trouble from a public issue",
+     "Work out a simple percentage for two groups, and say why it can’t predict one person",
+     "Tell close-up (micro) studies from big-picture (macro) studies"
    ],
-   guide:true,
    learn:[
-    {h:"Before you read", body:[
-      "Sections 1.1 and 1.4 introduce sociology’s basic vocabulary. They also teach its central habit of mind (the sociological imagination) and explain why it is worth learning. The textbook’s examples are mostly from the United States, so this guide adds others.",
-      {look:[
-        "How does the book define sociology, society and culture, and how are society and culture different? (1.1)",
-        "What is the difference between micro-level and macro-level analysis? (1.1)",
-        "What did C. Wright Mills mean by the sociological imagination, and what are social facts? (1.1)",
-        "How has sociological research shaped public decisions? Which careers use sociology’s skills? (1.4)"
+    {h:"Sociology: careful study of social life", body:[
+      {lead:"Everyone has ideas about how society works. Sociology checks those ideas against evidence."},
+      "**[[sociology|Sociology]]** is the systematic study of society and social interaction. *Social interaction* means people acting toward each other: a chat, a sale, a family meal, a protest. *Systematic* means the evidence is gathered in a careful, planned way that other people can check.",
+      "Why not just use common sense? Because common sense often says two opposite things. People say “birds of a feather flock together”. People also say “opposites attract”. Both can’t be the general rule. A sociologist would check records of thousands of couples, and ask which pattern is more common, for whom, and when."
+    ]},
+    {h:"Society and culture", body:[
+      "Two words come up all the time. A **[[society]]** is a group of people who live in a defined area, interact with one another and share a culture. **[[culture|Culture]]** is a group’s shared practices, values and beliefs: its whole way of life.",
+      "They aren’t the same thing. One society can hold many cultures. India, Nigeria and Indonesia each have many languages and religions inside one country. And one culture can cross borders. Spanish-language music, for example, is shared from Mexico to Spain.",
+      {key:"Society is the people and their ties. Culture is their shared way of life."},
+      {h:"Your turn 1"},
+      "Open your notes app. For each line, write **society** or **culture**, and one reason. The answers are at the start of the next part.",
+      {ol:[
+        "Everyone living in Ghana, linked by its laws, schools and markets",
+        "The custom of bowing to greet people",
+        "A religion followed in more than 50 countries",
+        "All the people in one city who depend on the same buses, shops and hospital"
       ]}
     ]},
-    {h:"The big ideas", body:[
+    {h:"Personal troubles and public issues", body:[
+      "**Answer to Your turn 1.** (1) Society: the people of one country, linked by shared institutions. (2) Culture: a shared practice. (3) Culture: shared beliefs, crossing many borders. (4) Society: people in one area who interact and depend on each other.",
+      "In 1959 the American sociologist {{c-wright-mills|C. Wright Mills}} wrote *The Sociological Imagination*. The book’s title names a habit of mind. The **[[sociological-imagination|sociological imagination]]** is the ability to see how one person’s life connects to the wider society and its history. Mills called these two sides *biography* and *history*.",
+      "His main tool is a pair of terms:",
       {list:[
-        "[[sociology|Sociology]] is the *systematic* study of society and social interaction, from a chat between two friends to the global economy. Systematic means evidence gathered in careful, checkable ways. That lifts it above common sense, which often contradicts itself. For example, “birds of a feather flock together” and “opposites attract” can’t both be the rule. So research tests which one holds, for whom and when. (1.1)",
-        "A [[society]] is a group of people who live in a defined area, interact and share a culture. [[culture|Culture]] is that group’s shared practices, values and beliefs: its whole way of life. They aren’t the same thing. One society can hold many cultures (think of India, Nigeria or Indonesia). And one culture, such as a language or religion, can cross borders. (1.1)",
-        "Sociologists work at two scales. [[micro-level|Micro-level]] analysis looks at face-to-face interaction in small groups, such as slang in a group chat. [[macro-level|Macro-level]] analysis looks at large structures and long-term change, such as a language spreading or declining over generations. (1.1)",
-        "The [[sociological-imagination|sociological imagination]] was named by {{c-wright-mills|C. Wright Mills}} in his book *The Sociological Imagination* (1959). It is the awareness of how one person’s experience connects to the wider society and its history: *biography* and *history*. (1.1)",
-        "Mills’s key tool: a [[personal-trouble|personal trouble]] lies within one person’s life and close circle. A [[public-issue|public issue]] affects many people and comes from how society is organized. One person out of work in a big city is a trouble; millions losing jobs at once points to the economy. Seeing the issue doesn’t erase personal choice. It adds a second layer of explanation. (adds to 1.1)",
-        "[[social-fact|Social facts]] are laws, morals, values, customs, beliefs, fashions and rituals. They exist outside any one person and shape how people act. {{emile-durkheim|Émile Durkheim}} named them. In *Suicide* (1897) he showed that even suicide rates differed steadily between groups. Patterns like these describe groups and averages. They never predict what one individual will do. (1.1, 1.2)",
-        "Social structures shape and limit choices but don’t remove them. People also act, resist and change their societies, a capacity sociologists call *agency*. And explaining a pattern is not the same as blaming or excusing anyone. (adds to 1.1)",
-        "Sociology has real uses. The US Supreme Court’s *Brown v. Board of Education* decision (1954) against segregated schools cited Kenneth and Mamie Clark’s research on how segregation harmed Black children. Sociology also builds skills you can take anywhere: research design, data analysis, understanding cultural difference and clear reporting. These skills serve careers from market research and public health to human resources, community planning, teaching and law. (1.4)"
+        "A **[[personal-trouble|personal trouble]]** is a problem inside one person’s life and close circle. Its causes are mainly in that small circle.",
+        "A **[[public-issue|public issue]]** affects many people and comes from how society is organized. One person can’t solve it alone."
+      ]},
+      "Mills used unemployment as his example. If one person in a city of 100,000 is out of work, look at that person: their skills, health or luck. If millions are out of work at the same time, the cause is unlikely to be millions of separate failures. Look at the economy instead.",
+      {fig:'<svg viewBox="0 0 340 518"><rect class="d-panel" x="6" y="6" width="328" height="232" rx="12" stroke-width="1.5"/><text x="170" y="30" text-anchor="middle">Personal trouble</text><text class="s" x="170" y="48" text-anchor="middle">one person out of work</text><circle class="d-soft" cx="65" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="100" r="9" stroke-width="1.5"/><circle class="d-rose" cx="215" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="184" r="9" stroke-width="1.5"/><text class="s" x="170" y="209" text-anchor="middle">Look for causes in the person’s</text><text class="s" x="170" y="226" text-anchor="middle">skills, health, choices, luck</text><rect class="d-panel" x="6" y="250" width="328" height="232" rx="12" stroke-width="1.5"/><text x="170" y="274" text-anchor="middle">Public issue</text><text class="s" x="170" y="292" text-anchor="middle">many people out of work at once</text><circle class="d-soft" cx="65" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="275" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="125" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="275" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="65" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="125" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="215" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="428" r="9" stroke-width="1.5"/><text class="s" x="170" y="453" text-anchor="middle">Look for causes in the economy,</text><text class="s" x="170" y="470" text-anchor="middle">history, technology and policy</text><circle class="d-soft" cx="92" cy="504" r="6" stroke-width="1.5"/><text class="s" x="103" y="508">in work</text><circle class="d-rose" cx="192" cy="504" r="6" stroke-width="1.5"/><text class="s" x="203" y="508">out of work</text></svg>', alt:"Two panels of 40 dots each, one above the other. In the top panel, labeled Personal trouble, one dot is highlighted as out of work. In the bottom panel, labeled Public issue, half the dots are highlighted. Under the top panel: look for causes in the person’s skills, health, choices and luck. Under the bottom panel: look for causes in the economy, history, technology and policy.", cap:"The same problem, unemployment, at two scales. When it affects one person, look at that person’s life. When it affects many at once, look at how society is organized."},
+    ]},
+    {h:"One problem, two views", body:[
+      {ex:"Rina, a nurse, spends three hours a day on buses to reach the hospital.\n\nAs a personal trouble: Rina could move closer, change jobs or change shifts.\n\nAs a public issue: many nurses, cleaners and teachers in her city may have the same long trip. Then the cause is probably the housing market or the bus network. Many people, one cause, outside any one life.", label:"Worked example: one problem, two views"},
+      "Seeing the public issue doesn’t erase Rina’s choices. It adds a second layer of explanation.",
+      {h:"Your turn 2"},
+      "In your notes, write about this case in two ways: one sentence as a personal trouble, then one or two sentences as a public issue. Say what you would need to know to decide it really is a public issue. The model answer is at the start of the next part.",
+      {ex:"Mateo trained as an engineer in his home country. He now lives abroad and drives a taxi, because employers there don’t accept his degree.", label:"Your turn 2: the case"}
+    ]},
+    {h:"Patterns describe groups, not one person", body:[
+      "**Answer to Your turn 2 (a model).** As a personal trouble: Mateo could take a local course or look for other jobs. As a public issue: many people trained abroad may face the same rule, so the cause is how degrees are recognized in that country. To decide, you would need to know how many migrants work below their training, and why. (The OECD is a group of mostly high-income countries. Its 2023 report on how immigrants settle in finds that in most of its member countries, immigrants with a college degree are more likely than locally born graduates to work in jobs below their level of education.)",
+      "The French sociologist {{emile-durkheim|Émile Durkheim}} argued that sociology studies **[[social-fact|social facts]]**. These are laws, morals, values, customs, beliefs, fashions and rituals. They exist before any one person and outside any one person, and they shape how people act. A custom of taking off shoes at the door is a social fact: you didn’t invent it, yet it guides you.",
+      "In *Suicide* (1897), Durkheim compared official statistics. He found that suicide rates differed steadily between groups, year after year. Something that looks completely private still followed social patterns. You will see why he thought this happened in Lesson 3.",
+      "Here is the careful part. A pattern describes a **group**. It tells you what is more common or less common. It never tells you what one person will do.",
+      {ex:"Town A: 50 of 200 young graduates moved abroad last year.\n50 ÷ 200 = 0.25, or 25%.\n\nTown B: 30 of 60 young graduates moved abroad.\n30 ÷ 60 = 0.5, or 50%.\n\nMoving abroad is twice as common in Town B. But Sione, a graduate in Town B, may stay. The pattern is about the group.", label:"Worked example: a pattern in two towns (invented numbers)", mono:true},
+      "People also act, resist and change their societies. Sociologists call this capacity **[[agency]]**. Social structures shape and limit choices, but they don’t remove them. And explaining a pattern is not the same as blaming or excusing anyone.",
+      {h:"Your turn 3"},
+      "The case: in one invented city, 36 of 120 women in a survey said they had left paid work to care for a family member. So did 18 of 90 men. In your notes, write the two percentages. Then answer in one sentence: can you tell from this whether Ana, a woman in that city, will leave her job? The answer is at the start of the next part.",
+      "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=36/120` and tap **Enter**. In A2 type `=18/90`. Expected: **0.3** and **0.2**. To see them as percentages, select A1 and set **Show as** to **Percent** (on a phone, **Show as** is below the keys, so scroll down to find it). Do the same for A2. Use your browser’s Back button to return.",
+      {lab:"practice", t:"Your turn 3: two percentages (practice sheet)"}
+    ]},
+    {h:"Two scales: micro and macro", body:[
+      "**Answer to Your turn 3.** Women: 36 ÷ 120 = 0.3, or **30%**. Men: 18 ÷ 90 = 0.2, or **20%**. Leaving paid work to care was more common among the women in this survey. But you can’t tell what Ana will do: the pattern describes the group, not one person.",
+      "Sociologists study social life at two scales.",
+      {list:[
+        "**[[micro-level|Micro-level]]** analysis looks close up at face-to-face interaction between people or in small groups. Example: how friends use slang in a group chat, or how strangers share seats on a crowded train.",
+        "**[[macro-level|Macro-level]]** analysis looks at large structures and long-term change. Example: how a language spreads or declines over generations, or how school systems in 30 countries sort students."
+      ]},
+      "Many good studies link the two. A study of one family’s budget (micro) can show how rising prices (macro) reach the kitchen table.",
+      "Many textbooks add two habits. The first is **seeing the general in the particular**, a phrase credited to Peter Berger’s *Invitation to Sociology* (1963). It means spotting broad patterns, such as who marries whom, inside single lives. The second is **making the familiar strange**: asking why an everyday thing is done the way it is. Why do people in some places face the door in an elevator? Nobody wrote a law, yet almost everyone does it.",
+      {table:[
+        ["Question","Scale"],
+        ["How do two coworkers settle a disagreement?","Micro"],
+        ["How has the share of people living in cities changed since 1950?","Macro"],
+        ["How does a family decide who cooks?","Micro"],
+        ["How do trade rules affect farmers in many countries?","Macro"]
       ]}
     ]},
-    {h:"Picture it", body:[
-      {fig:'<svg viewBox="0 0 340 518"><rect class="d-panel" x="6" y="6" width="328" height="232" rx="12" stroke-width="1.5"/><text x="170" y="30" text-anchor="middle">Personal trouble</text><text class="s" x="170" y="48" text-anchor="middle">one person out of work</text><circle class="d-soft" cx="65" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="72" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="100" r="9" stroke-width="1.5"/><circle class="d-rose" cx="215" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="100" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="128" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="156" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="184" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="184" r="9" stroke-width="1.5"/><text class="s" x="170" y="209" text-anchor="middle">Look for causes in the person’s</text><text class="s" x="170" y="226" text-anchor="middle">skills, health, choices, luck</text><rect class="d-panel" x="6" y="250" width="328" height="232" rx="12" stroke-width="1.5"/><text x="170" y="274" text-anchor="middle">Public issue</text><text class="s" x="170" y="292" text-anchor="middle">many people out of work at once</text><circle class="d-soft" cx="65" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="316" r="9" stroke-width="1.5"/><circle class="d-rose" cx="275" cy="316" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="125" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="344" r="9" stroke-width="1.5"/><circle class="d-soft" cx="245" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="275" cy="344" r="9" stroke-width="1.5"/><circle class="d-rose" cx="65" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="95" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="125" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="155" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="185" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="215" cy="372" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="372" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="400" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="400" r="9" stroke-width="1.5"/><circle class="d-soft" cx="65" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="95" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="125" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="155" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="185" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="215" cy="428" r="9" stroke-width="1.5"/><circle class="d-rose" cx="245" cy="428" r="9" stroke-width="1.5"/><circle class="d-soft" cx="275" cy="428" r="9" stroke-width="1.5"/><text class="s" x="170" y="453" text-anchor="middle">Look for causes in the economy,</text><text class="s" x="170" y="470" text-anchor="middle">history, technology and policy</text><circle class="d-soft" cx="92" cy="504" r="6" stroke-width="1.5"/><text class="s" x="103" y="508">in work</text><circle class="d-rose" cx="192" cy="504" r="6" stroke-width="1.5"/><text class="s" x="203" y="508">out of work</text></svg>', alt:"Two panels of 40 dots each, one above the other. In the top panel, labeled Personal trouble, one dot is highlighted as out of work. In the bottom panel, labeled Public issue, half the dots are highlighted. Under the top panel: look for causes in the person’s skills, health, choices and luck. Under the bottom panel: look for causes in the economy, history, technology and policy.", cap:"The same problem, unemployment, at two scales. When it affects one person, look at that person’s life. When it affects many at once, look at how society is organized."}
+    {h:"What sociology is for", body:[
+      "Sociology has real uses. In 1954 the US Supreme Court ended legal segregation in public schools in *Brown v. Board of Education*. The decision cited research by the psychologists Kenneth and Mamie Clark and other social scientists on how segregation harmed Black children.",
+      "Sociology also builds skills for many kinds of work. You learn to plan research, work with data, understand cultural difference and report clearly. People use these skills in market research and user research, public health, human resources, community planning, teaching and law.",
+      "Three things sociology is **not**:",
+      {list:[
+        "**Not social work.** Social work is a helping profession. It may draw on sociology, but sociology itself is a research discipline.",
+        "**Not a political position.** Sociologists hold many different views. The discipline asks how society works and tests the answers with evidence.",
+        "**Not only about problems.** Sociologists also study friendship, music, sport, food, religion and play."
+      ]}
     ]},
-    {h:"Key terms", body:[
-      {terms:["sociology","society","culture","micro-level","macro-level","sociological-imagination","personal-trouble","public-issue","social-fact"]}
-    ]},
-    {h:"Beyond the book", body:[
-      {beyond:"Section 1.1 doesn’t name Mills’s book or cover personal troubles, public issues or Durkheim’s *Suicide*. The big ideas add them. Many textbooks also teach two habits. The first is **seeing the general in the particular** (a phrase credited to Peter Berger’s *Invitation to Sociology*, 1963). It means spotting broad patterns, such as who marries whom, in individual lives. The second is **making the familiar strange**. It means asking why something taken for granted is done that way. Here is an example from beyond the US. OECD reports find that in many countries, migrants are more likely than locally born workers to hold jobs below their qualifications. So a trained pharmacist driving a taxi faces a trouble that is also a public issue. Finally, sociology is a research discipline. It is not the same as social work, which is a helping profession that draws on it. It is also not a political position. And it studies friendship, music, sport and religion as well as problems."}
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Sociology is just common sense.”** Common sense often contradicts itself. Sociology tests which claims hold, for whom and when.",
+        "**“A pattern tells you what each person will do.”** Patterns describe groups and averages, never one individual.",
+        "**“If society shapes us, we have no choices.”** Structures shape and limit choices. People still act and can change things.",
+        "**“A public issue isn’t personal.”** It is still felt in personal lives. The sociological imagination adds the wider cause; it doesn’t remove the person."
+      ]},
+      {tip:"Keep your notes from this lesson. Lesson 2 asks why people started to study society in this way at all."}
     ]}
    ],
    try:[
-    {id:"e2u1-l1-x1", type:"sort", q:"Each situation is described in a particular way. Sort it by whether the description treats it as a personal trouble or a public issue.", buckets:["Personal trouble","Public issue"], items:[
+    {id:"e2u1-l1-x4", after:0, type:"mcq", q:"Dmitri says: “Sociology is just common sense with long words.” What is the best response?", options:[
+      {t:"Common sense can contradict itself; sociology tests claims with systematic evidence.", ok:true, why:"Yes. “Birds of a feather flock together” and “opposites attract” can’t both be the rule. Research checks which is true, for whom and when."},
+      {t:"He’s right: sociology only describes what everyone already knows.", why:"Research often finds results that surprise people. One example is Durkheim showing that suicide, a seemingly private act, follows stable social patterns."},
+      {t:"Sociology avoids common sense by relying only on theory, never on evidence.", why:"The opposite is true. Sociology is strong because it gathers evidence carefully. Theories are tested against data."},
+      {t:"Sociology is about opinions, so there’s no way to say whether it’s more than common sense.", why:"Sociology isn’t a collection of opinions. It uses methods such as surveys, observation and experiments that others can check."}
+    ]},
+    {id:"e2u1-l1-x1", after:3, type:"sort", q:"Each situation is described in a particular way. Sort it by whether the description treats it as a personal trouble or a public issue.", buckets:["Personal trouble","Public issue"], items:[
       {t:"Kenji oversleeps, misses an important exam and has to retake the course.", b:0, why:"The cause and the fix are within Kenji’s own life: his alarm, his sleep, his course. Nothing here points to a wider pattern."},
       {t:"Across a country, young graduates in every region struggle to find jobs that match their training after a recession.", b:1, why:"Many people in different places are affected at once, and the cause named is the economy. That is a public issue in Mills’s sense."},
       {t:"Ana argues with her sister about who should host a family dinner.", b:0, why:"A disagreement inside one family, with no wider social cause described, is a personal trouble."},
@@ -65,13 +124,20 @@ ICA.addUnit({
       {t:"Tomás’s bicycle is stolen after he forgets to lock it one evening.", b:0, why:"One event with a cause in one person’s situation is described here. (If thefts were soaring across the city, the description would be different.)"},
       {t:"In many countries, women are much more likely than men to leave paid work to care for young children or older relatives.", b:1, why:"A difference between whole groups, repeated across many countries, points to social arrangements. Examples are expectations, pay gaps and childcare. It is not just individual preferences."}
     ]},
-    {id:"e2u1-l1-x2", type:"mcq", q:"Priya is researching why so many people in her town commute more than two hours a day. Which question shows the sociological imagination most clearly?", options:[
+    {id:"e2u1-l1-x2", after:3, type:"mcq", q:"Priya is researching why so many people in her town commute more than two hours a day. Which question shows the sociological imagination most clearly?", options:[
       {t:"How have housing costs, job locations and transport policy changed here?", ok:true, why:"Right. Ask how these have changed, and who has been pushed farthest from work. This links many individual commutes to history and social structure. Examples are the housing market, where jobs are, and public decisions about transport."},
       {t:"Why don’t these people just get up earlier and plan their journeys better?", why:"This treats a widespread pattern as a matter of individual effort only. It ignores why so many people face the same problem at once."},
       {t:"Which podcast would make a long commute more enjoyable?", why:"That may help one person cope, but it doesn’t explain anything about why long commutes are common."},
       {t:"Is commuting good or bad?", why:"This asks for a judgment, not an explanation. The sociological imagination asks how personal experience connects to wider social forces."}
     ]},
-    {id:"e2u1-l1-x3", type:"match", q:"Match each idea to the example that best shows it.", pairs:[
+    {id:"e2u1-l1-x6", after:4, type:"mcq", q:"Sione notices that most of his relatives in a Pacific island village have family members working abroad. These family members send money home. Which explanation best uses the sociological imagination?", options:[
+      {t:"Few local jobs and demand for workers abroad shape many families’ choices.", ok:true, why:"Right. Limited local jobs, overseas labor demand, migration schemes and family obligations together shape many families’ decisions in the same way. This explains a shared pattern through economic and social structures. It still leaves room for each family’s own choices."},
+      {t:"His relatives simply prefer living abroad to living at home.", why:"Personal preference alone can’t explain why the same choice is so common across a whole community."},
+      {t:"It’s a coincidence that so many families made the same choice.", why:"When the same choice repeats across many families, sociologists look for social causes, not luck."},
+      {t:"Because it’s a pattern, every family member there will eventually move abroad.", why:"A pattern describes a tendency, not a certainty about each person. Many people stay."}
+    ]},
+    {id:"e2u1-l1-x7", after:4, type:"explain", q:"In one city, rents have doubled in five years, and thousands of families have moved far from their jobs. Explain how the sociological imagination turns this from a set of personal troubles into a public issue, and why that doesn’t erase personal choice.", size:"3–5 sentences", hint:"Mills’s two terms: a trouble lies within one life; an issue comes from how society is organized.", model:"Seen as a personal trouble, each family’s move is about its own life: its income, budget or choices. Mills’s sociological imagination links biography to history and society. Suppose thousands of families face the same problem at the same time. Then the cause is likely to lie in how society is organized, such as the housing market, wages or city planning. So it is a public issue. Seeing the issue doesn’t erase personal choice. It adds a second layer of explanation. And the pattern describes the group, not what any one family will do.", points:["Describes the personal-trouble view, looking at one family’s life", "Explains that a problem shared by many points to how society is organized", "Names a possible social cause, such as housing, wages or planning", "Says that seeing the public issue adds to personal choice rather than erasing it"]},
+    {id:"e2u1-l1-x3", after:5, type:"match", q:"Match each idea to the example that best shows it.", pairs:[
       ["Society","Everyone living in Ghana, linked by laws, markets, schools and media","A society is a group of people living in an area, interacting and sharing a culture."],
       ["Culture","The shared foods, languages, festivals and values of a group","Culture is a group’s shared practices, values and beliefs."],
       ["Sociological imagination","Seeing that one person’s job loss is part of a wave of factory closures","This links a single life (biography) to wider social change (history)."],
@@ -79,13 +145,7 @@ ICA.addUnit({
       ["Micro-level study","Observing how strangers share seats on a crowded train","A face-to-face interaction in a small setting is micro-level."],
       ["Macro-level study","Comparing how school systems in 30 countries sort students","Large structures compared across whole countries are macro-level."]
     ]},
-    {id:"e2u1-l1-x4", type:"mcq", q:"Dmitri says: “Sociology is just common sense with long words.” What is the best response?", options:[
-      {t:"Common sense can contradict itself; sociology tests claims with systematic evidence.", ok:true, why:"Yes. “Birds of a feather flock together” and “opposites attract” can’t both be the rule. Research checks which is true, for whom and when."},
-      {t:"He’s right: sociology only describes what everyone already knows.", why:"Research often finds results that surprise people. One example is Durkheim showing that suicide, a seemingly private act, follows stable social patterns."},
-      {t:"Sociology avoids common sense by relying only on theory, never on evidence.", why:"The opposite is true. Sociology is strong because it gathers evidence carefully. Theories are tested against data."},
-      {t:"Sociology is about opinions, so there’s no way to say whether it’s more than common sense.", why:"Sociology isn’t a collection of opinions. It uses methods such as surveys, observation and experiments that others can check."}
-    ]},
-    {id:"e2u1-l1-x5", type:"spot", q:"Mei wrote this summary for a study group. Tap each claim that **misunderstands** sociology.", ask:"misunderstands sociology", parts:[
+    {id:"e2u1-l1-x5", after:6, type:"spot", q:"Mei wrote this summary for a study group. Tap each claim that **misunderstands** sociology.", ask:"misunderstands sociology", parts:[
       "Sociology is ",
       {t:"the systematic study of society and social interaction.", flag:false, why:"This is accurate: it matches the textbook definition."},
       " It studies ",
@@ -94,89 +154,230 @@ ICA.addUnit({
       {t:"its patterns tell you exactly what each individual will do.", flag:true, why:"Patterns describe groups and averages. They never predict an individual’s behavior with certainty."},
       " The sociological imagination ",
       {t:"links personal experience to wider social forces and history.", flag:false, why:"That is exactly Mills’s idea: connecting biography and history."},
-      " Because of this, ",
+      " So ",
       {t:"sociologists believe people have no real choices at all.", flag:true, why:"Sociologists study how structures shape and limit choices, not how they remove them. People’s agency is part of the picture."},
-      " Sociology is useful for ",
-      {t:"careers such as market research, public health and human resources.", flag:false, why:"Correct. Sociology’s research and people skills are used in many fields."},
       " ",
       {t:"It is basically the same thing as social work.", flag:true, why:"Social work is a helping profession that may draw on sociology. Sociology itself is a research discipline."}
-    ]},
-    {id:"e2u1-l1-x6", type:"mcq", q:"Sione notices that most of his relatives in a Pacific island village have family members working abroad. These family members send money home. Which explanation best uses the sociological imagination?", options:[
-      {t:"Few local jobs and demand for workers abroad shape many families’ choices.", ok:true, why:"Right. Limited local jobs, overseas labor demand, migration schemes and family obligations together shape many families’ decisions in the same way. This explains a shared pattern through economic and social structures. It still leaves room for each family’s own choices."},
-      {t:"His relatives simply prefer living abroad to living at home.", why:"Personal preference alone can’t explain why the same choice is so common across a whole community."},
-      {t:"It’s a coincidence that so many families made the same choice.", why:"When the same choice repeats across many families, sociologists look for social causes, not luck."},
-      {t:"Because it’s a pattern, every family member there will eventually move abroad.", why:"A pattern describes a tendency, not a certainty about each person. Many people stay."}
-    ]},
-    {id:"e2u1-l1-x7", type:"explain", q:"In one city, rents have doubled in five years, and thousands of families have moved far from their jobs. Explain how the sociological imagination turns this from a set of personal troubles into a public issue, and why that doesn’t erase personal choice.", size:"3–5 sentences", hint:"Mills’s two terms: a trouble lies within one life; an issue comes from how society is organized.", model:"Seen as a personal trouble, each family’s move is about its own life: its income, budget or choices. Mills’s sociological imagination links biography to history and society. Suppose thousands of families face the same problem at the same time. Then the cause is likely to lie in how society is organized, such as the housing market, wages or city planning. So it is a public issue. Seeing the issue doesn’t erase personal choice. It adds a second layer of explanation. And the pattern describes the group, not what any one family will do.", points:["Describes the personal-trouble view, looking at one family’s life", "Explains that a problem shared by many points to how society is organized", "Names a possible social cause, such as housing, wages or planning", "Says that seeing the public issue adds to personal choice rather than erasing it"]}
+    ]}
    ],
    apply:{intro:"Practice the sociological imagination on your own life and surroundings. Keep notes private unless you choose to share them, and don’t record or photograph anyone.", tasks:[
      {t:"Map one of your own decisions", how:["Choose a decision you’ve made: what you studied, a job you took, where you live, how you spend weekends.","Write two or three personal reasons for it.","Now write the social side. What in your family, community, country, economy or historical moment made that choice possible, likely or hard?","Finally, ask: would someone of a different age, gender, class or country have faced the same options?"], write:"My decision… Personal reasons… Social forces that shaped it… How it might differ for someone else…"},
      {t:"Turn a trouble into an issue", how:["Find a news story about one person’s hardship: a high bill, a lost job, a long wait for treatment.","Write one sentence describing it as a personal trouble.","Then write one or two sentences describing the public issue behind it: how many people might face the same thing, and why."], write:"The story… As a personal trouble… As a public issue…"},
-     {t:"Notice unwritten rules", how:["Spend 15 minutes somewhere public and ordinary: a waiting line, a bus, a market, a café, a waiting room.","Watch quietly, without recording anyone. List five unwritten rules people seem to follow (where they stand, how they speak, how they take turns).","For each rule, note one sign that people follow it, and what might happen if someone broke it."], write:"Where I was… Rule 1… Rule 2… What happens if someone breaks one…"}
+     {t:"Notice unwritten rules", how:["Spend 15 minutes somewhere public and ordinary: a waiting line, a bus, a market, a café, a waiting room.","Watch without recording anyone. List five unwritten rules people seem to follow (where they stand, how they speak, how they take turns).","For each rule, note one sign that people follow it, and what might happen if someone broke it."], write:"Where I was… Rule 1… Rule 2… What happens if someone breaks one…"}
    ], proof:"Three things. First, notes connecting one of your own decisions to wider social forces. Second, a news story rewritten as both a personal trouble and a public issue. Third, a list of five unwritten rules you observed."},
    read:[
      {book:"soc", where:"Chapter 1, Section 1.1 “What Is Sociology?” (on LibreTexts: 1.2)", note:"Covers society, culture, the sociological imagination and studying patterns."},
      {book:"soc", where:"Chapter 1, Section 1.4 “Why Study Sociology?” (on LibreTexts: 1.5)", note:"Includes the Brown v. Board of Education story and the careers sociology prepares people for."}
    ]
   },
-  /* ===================== LESSON 2 ===================== */
-  {id:"e2u1-l2", title:"Where sociology came from", minutes:50,
-   hook:{q:"Karl Marx explained society through who owns the land and the factories. When Max Weber explained the rise of capitalism, what extra ingredient did he point to?", options:["Steam engines and new machines","Religious beliefs about work and saving","Gold and silver from overseas","Fast-growing city populations"], answer:1, reveal:"**Religious beliefs.** In *The Protestant Ethic* Weber argued that beliefs about disciplined work and saving helped capitalism grow, not only material conditions. Historians still debate his thesis. But it shows how sociology’s founders disagreed about what drives society, and this lesson sets their ideas side by side."},
+  /* ===================== LESSON 2 · Why sociology began ===================== */
+  {id:"e2u1-l2", title:"Why sociology began", minutes:75,
+   hook:{q:"Before factories, most people worked on farms or in small workshops, near family. In the 1800s, millions moved to crowded cities to work for a wage. What new question did this raise for thinkers?", options:["How to build faster machines","What holds a society together when old ties weaken?","How to grow more food on less land","Whether cities should have streetlights"], answer:1, reveal:"**What holds a society together.** When village life, family work and old authorities weakened, thinkers asked what would keep people connected, and why society was changing so fast. Those two questions gave birth to sociology. This lesson shows the changes behind them and the first answers."},
    goals:[
-     "Explain why industrialization, urbanization and revolution made people want a science of society.",
-     "Describe the key ideas of Comte, Martineau, Marx, Spencer, Durkheim, Weber and Du Bois, and Ibn Khaldun as an early forerunner",
-     "Tell positivist from interpretive (antipositivist) sociology and explain verstehen",
-     "Recognize why some founders were long left out of sociology’s story"
+     "Name the three big changes that led to sociology",
+     "Say what positivism is, with an example of a question it could test",
+     "Explain Marx’s idea of class with a modern example",
+     "Say why sociology rejects social Darwinism"
    ],
-   guide:true,
    learn:[
-    {h:"Before you read", body:[
-      "Section 1.2 tells how sociology became a discipline and introduces the people who shaped it. For each name, focus on the problem that thinker tried to solve, and how.",
-      {look:[
-        "What changes in Europe in the 18th and 19th centuries made people want a science of society?",
-        "Who first wrote the word “sociology”, who made it famous, and what is positivism?",
-        "How did Marx, Durkheim and Weber each explain society, and how did their methods differ?",
-        "Which thinkers from outside the usual list of European men does the section include, and what did they add?"
-      ]}
+    {h:"People studied society long before sociology", body:[
+      {lead:"Sociology has a birthday in the 1800s, but questions about social life are much older."},
+      "Thinkers in many places wrote about how people live together. Examples include Confucius in China and Plato and Aristotle in ancient Greece. In the 13th century, the Chinese historian Ma Duanlin wrote a history that paid attention to the social forces behind events.",
+      "The North African scholar **Ibn Khaldun** (1332–1406) went further. In the first draft of his *Muqaddimah* (late 1370s), he proposed a science of society. His central idea was **ʿasabiyyah**, often translated as group cohesion: the loyalty and solidarity that bind a group together.",
+      "Think of a sports team. A team whose players trust each other can beat a team of stronger players who don’t. Ibn Khaldun argued that groups with strong cohesion could win power and found dynasties. Over generations, comfort and luxury weakened that cohesion, and a new group with stronger ties could replace them.",
+      "Ibn Khaldun wasn’t a sociologist in the modern sense, and the discipline didn’t grow directly from his work. Many scholars, and the course textbook, call him a **forerunner**: someone who had similar ideas before the field existed."
     ]},
-    {h:"The big ideas", body:[
+    {h:"Three big changes", body:[
+      "Sociology became a named discipline in 19th-century Europe because life there was changing fast. Three changes stand out:",
       {list:[
-        "People thought about social life long before sociology had a name. Examples run from Confucius, Plato and Aristotle to the 13th-century Chinese historian Ma Duanlin (Ma Tuan-Lin) and the North African scholar Ibn Khaldun. (1.2)",
-        "Sociology became a discipline in 19th-century Europe because life was changing fast. **Industrialization** brought factories and wage work. Meanwhile **urbanization** pulled people from villages into crowded cities. And **political revolutions** (American from 1775, French from 1789) challenged kings and church. With the Enlightenment’s trust in reason, that raised two questions: what holds society together, and why does it change? (1.2)",
-        "Emmanuel-Joseph Sieyès first wrote the word *sociology* around 1780, in an unpublished manuscript. Auguste Comte reintroduced it in 1838 and made it famous. His [[positivism]] held that society follows laws, as nature does, and that observation can discover them. (1.2)",
-        "Marx saw history as conflict between classes over the means of production. Under capitalism, the [[bourgeoisie]] (owners) profit from the labor of the [[proletariat]] (workers). Spencer instead pictured society as a body whose parts work together and evolve. Others turned his ideas into social Darwinism, which sociology rejects. (1.2)",
-        "Durkheim argued that sociology studies [[social-fact|social facts]]. In *Suicide* he used official statistics to show that rates differ between groups. The rates depend on how strongly people are integrated into, and regulated by, society; weak ties or [[anomie]] (normlessness) push rates up. He explained *rates*, not individual acts. (1.2)",
-        "Weber argued that people act on meanings, so researchers need [[verstehen]], an insider’s understanding. With Simmel he took an [[antipositivism|antipositivist]] stance. In *The Protestant Ethic* he explained capitalism’s rise partly through religious beliefs about work and saving. He did not explain it only through material conditions. (1.2)",
-        "The founders were more varied than old histories admit. Martineau and Du Bois did major empirical work but were long overlooked. Academic gatekeepers excluded or ignored women and Black scholars. Du Bois showed that problems blamed on Black Philadelphians’ character were rooted in discrimination, poverty and history. (1.2)",
-        "The founders left two ways of knowing. **Positivist** research looks for patterns and causes, usually with [[quantitative-data|quantitative data]] such as statistics and large surveys. **Interpretive** research seeks meanings from the inside, usually with [[qualitative-data|qualitative data]] such as interviews and observation. Most sociologists today use both. (1.2)"
+        "**Industrialization**: work moved from farms and small workshops into factories with machines. Many people now worked for a wage, for an employer they didn’t know, on a clock.",
+        "**[[urbanization|Urbanization]]**: people moved from villages into fast-growing cities. Cities were crowded, often unhealthy, and full of strangers.",
+        "**Political revolutions**: the American Revolution (from 1775) and the French Revolution (from 1789) challenged kings and the church."
+      ]},
+      "At the same time, the Enlightenment, a movement of the 1700s, spread trust in reason and science. If science could explain nature, people asked, could it also explain society?",
+      {fig:'<svg viewBox="0 0 340 452"><defs><marker id="e2u1-l2-cha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="31" text-anchor="middle">Industrialization</text><text class="s" x="170" y="51" text-anchor="middle">factories and wage work</text><rect class="d-lup" x="20" y="74" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="97" text-anchor="middle">Urbanization</text><text class="s" x="170" y="117" text-anchor="middle">crowded, fast-growing cities</text><rect class="d-lup" x="20" y="140" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="163" text-anchor="middle">Political revolutions</text><text class="s" x="170" y="183" text-anchor="middle">kings and church challenged</text><path class="d-ink" d="M170 200 L170 234" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-cha)"/><rect class="d-gold" x="20" y="240" width="300" height="104" rx="10" stroke-width="1.5"/><text x="170" y="264" text-anchor="middle">Two new questions</text><text class="s" x="170" y="290" text-anchor="middle">What holds society together</text><text class="s" x="170" y="307" text-anchor="middle">when old ties weaken?</text><text class="s" x="170" y="331" text-anchor="middle">Why is it changing so fast?</text><path class="d-ink" d="M170 348 L170 382" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-cha)"/><rect class="d-sage" x="20" y="388" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="411" text-anchor="middle">A science of society</text><text class="s" x="170" y="431" text-anchor="middle">Comte names it sociology, 1838</text></svg>', alt:"Three boxes stacked at the top: Industrialization (factories and wage work), Urbanization (crowded, fast-growing cities) and Political revolutions (kings and church challenged). An arrow leads down to a box of two new questions: what holds society together when old ties weaken, and why is it changing so fast? Another arrow leads to the last box: a science of society, which Comte named sociology in 1838.", cap:"Three changes in 19th-century Europe raised two questions. Sociology began as an attempt to answer them."},
+      {h:"Your turn 1"},
+      "Read three invented scenes from the 1840s. In your notes, write which change each one shows, and one question it might raise about society. The answers are at the start of the next part.",
+      {ol:[
+        "Anna’s village has 300 people. Her cousin writes from the capital, which has grown to 900,000.",
+        "Josef no longer weaves at home. He works 12 hours a day at a mill, for a wage, with 200 others.",
+        "In Pierre’s town, people who once obeyed the local lord now argue that ordinary citizens should vote."
       ]}
     ]},
-    {h:"Thinkers to know", body:[
+    {h:"Comte names a science of society", body:[
+      "**Answer to Your turn 1.** (1) Urbanization. A question: how do strangers in a huge city get along without village ties? (2) Industrialization. A question: what happens to family life when work leaves the home? (3) Political revolution. A question: where does authority come from, if not from kings or lords? Other questions are fine if they fit the change.",
+      "The word *sociology* was first written by the French writer Emmanuel-Joseph Sieyès, around 1780, in a manuscript he never published. The French thinker **Auguste Comte** (1798–1857) used it again in 1838 and made it famous. His *Course in Positive Philosophy* appeared in volumes from 1830 to 1842.",
+      "Comte’s approach is called **[[positivism]]**. Positivism means studying society with the methods of natural science. Society, Comte believed, follows laws, as nature does, and careful observation can discover them. A positivist looks for general patterns and causes in evidence that anyone can observe and check.",
+      {ex:"Claim: “People in big cities don’t help strangers.”\n\nA positivist question: In a city and a small town, how often do passers-by stop to help when someone drops a bag of shopping?\n\nWhat to observe: 50 staged drops in each place, counted the same way.\n\nThe result could support the claim or show that it is wrong.", label:"Worked example: from an opinion to a positivist question"},
+      "The British writer **Harriet Martineau** (1802–1876) translated and shortened Comte’s work into English in 1853, which spread his ideas to English readers. She was also a researcher herself. You will meet her own work in Lesson 3.",
+      {h:"Your turn 2"},
+      "Here is a common complaint: “Young people today don’t respect older people.” In your notes, turn it into a positivist question that observation could answer. Say what you would count, and where. The model answer is at the start of the next part."
+    ]},
+    {h:"Marx: who owns, and who works", body:[
+      "**Answer to Your turn 2 (a model).** “On public buses, do passengers aged 18–25 give up their seats to older passengers less often than passengers aged 40–60?” Count on 20 bus rides at different times, and record the age group of each person who gives up a seat. Your question may differ. A good one names something you can see and count, and compares groups.",
+      "The German thinker **Karl Marx** (1818–1883) explained society through work and ownership. With Friedrich Engels he wrote *The Communist Manifesto* (1848). Marx never called himself a sociologist, but sociology later took up many of his ideas.",
+      "His key terms:",
       {list:[
-        "**Ibn Khaldun** (1332–1406): *ʿasabiyyah*, group cohesion that helps groups win power; first draft of the *Muqaddimah* in the late 1370s.",
-        "**Auguste Comte** (1798–1857): positivism; *Course in Positive Philosophy* (1830–1842); reintroduced “sociology” in 1838.",
-        "**Harriet Martineau** (1802–1876): translated Comte into English (1853); *Society in America* (1837).",
-        "**Karl Marx** (1818–1883): class conflict drives history; *The Communist Manifesto* (1848, with Friedrich Engels). He never called himself a sociologist.",
-        "**Herbert Spencer** (1820–1903): society as an evolving organism; *The Study of Sociology* (1873).",
-        "**Émile Durkheim** (1858–1917): social facts; *The Rules of Sociological Method* (1895) and *Suicide* (1897).",
-        "**Max Weber** (1864–1920): verstehen; *The Protestant Ethic and the Spirit of Capitalism* (1904–05).",
-        "**W. E. B. Du Bois** (1868–1963): door-to-door study for *The Philadelphia Negro* (1899); double consciousness in *The Souls of Black Folk* (1903).",
-        "**Jane Addams** (1860–1935): co-founded Chicago’s Hull House, whose research informed policy on child labor and public health."
+        "The **means of production** are the things needed to make goods: land, factories, machines, tools.",
+        "The **[[bourgeoisie]]** are the owners of the means of production.",
+        "The **[[proletariat]]** are the workers, who own no means of production and must sell their labor for a wage."
+      ]},
+      "In Marx’s view, history is driven by conflict between classes. Under capitalism, he argued, owners profit from the work of the workers, so their interests clash.",
+      {ex:"A bakery owner owns the ovens, the shop and the flour. Five bakers own none of these. They work for a wage.\n\nIn Marx’s terms: the owner is the bourgeoisie, the bakers are the proletariat. The bread sells for more than the cost of wages and flour, and the owner keeps the difference.", label:"Worked example: Marx’s terms in a bakery"},
+      "Marx’s ideas are still debated. Critics point out that the revolutions he expected did not happen in the most industrial countries, and that many workers later gained a middle-class standard of living. Supporters reply that his questions about ownership and power still explain a great deal. Sociologists across this debate use his question **who owns, and who gains?** (Lesson 4).",
+      {h:"Your turn 3"},
+      "Apply Marx’s terms to a modern case. In your notes, write 2–3 sentences about a food delivery app. Check your answer against this list:",
+      {list:[
+        "Names who owns the main means of production (the app, its data and its software)",
+        "Names who sells their labor (the riders)",
+        "Notes one way their interests might clash",
+        "Notes one way this case differs from Marx’s factory (for example, riders often own their own bikes)"
+      ]},
+      "The model answer is at the start of the next part."
+    ]},
+    {h:"Spencer: society as a body", body:[
+      "**Answer to Your turn 3 (a model).** The company owns the app, its data and its software, which are the main means of production. The riders sell their labor, often paid per delivery. Their interests can clash: lower pay per delivery means higher profit for the company. Unlike Marx’s factory workers, riders often own their bikes and phones, so some sociologists argue the old terms need updating.",
+      "The English writer **Herbert Spencer** (1820–1903), author of *The Study of Sociology* (1873), pictured society as a living body. In a body, the heart, lungs and stomach each do a job, and the body survives because they work together. In a society, he argued, families, markets and governments are like organs. Societies, like bodies, evolve from simple to complex.",
+      "Spencer coined the phrase “survival of the fittest”. He and others who used his ideas built **social Darwinism**. It claimed that rich people and powerful nations had won a natural contest for survival. The poor and colonized peoples, it said, were “less fit” and should not be helped. Sociology rejects social Darwinism today. Evidence shows that poverty and power come from history and social arrangements, not from natural fitness. And the claim was used to defend cruelty.",
+      "Spencer’s picture of society as connected parts lived on in a different form: the functionalist lens you will meet in Lesson 4.",
+      {table:[
+        ["Thinker","Main idea","Still used today?"],
+        ["Ibn Khaldun","Group cohesion (ʿasabiyyah) and power","As a forerunner"],
+        ["Comte","Positivism: study society like nature","Yes, in changed forms"],
+        ["Marx","Class conflict over who owns","Yes, in conflict theory"],
+        ["Spencer","Society as a body of parts","The parts idea, yes; social Darwinism, no"]
       ]}
     ]},
-    {h:"Picture it", body:[
-      {fig:'<svg viewBox="0 0 340 484"><defs><marker id="e2u1-l2-tla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M96 10 L96 54" stroke-width="2" fill="none"/><path class="d-ink" d="M86 52 L106 60 M86 60 L106 68" stroke-width="2" fill="none"/><path class="d-ink" d="M96 66 L96 430" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-tla)"/><circle class="d-gold" cx="96" cy="30" r="8" stroke-width="2"/><text x="80" y="35" text-anchor="end">late 1370s</text><text x="114" y="28">Ibn Khaldun</text><text class="s" x="114" y="45">Muqaddimah</text><circle class="d-lup" cx="96" cy="100" r="8" stroke-width="2"/><text x="80" y="105" text-anchor="end">1838</text><text x="114" y="98">Comte</text><text class="s" x="114" y="115">names sociology</text><circle class="d-lup" cx="96" cy="146" r="8" stroke-width="2"/><text x="80" y="151" text-anchor="end">1848</text><text x="114" y="144">Marx and Engels</text><text class="s" x="114" y="161">Communist Manifesto</text><circle class="d-lup" cx="96" cy="192" r="8" stroke-width="2"/><text x="80" y="197" text-anchor="end">1853</text><text x="114" y="190">Martineau</text><text class="s" x="114" y="207">translates Comte</text><circle class="d-lup" cx="96" cy="238" r="8" stroke-width="2"/><text x="80" y="243" text-anchor="end">1897</text><text x="114" y="236">Durkheim</text><text class="s" x="114" y="253">Suicide</text><circle class="d-lup" cx="96" cy="284" r="8" stroke-width="2"/><text x="80" y="289" text-anchor="end">1899</text><text x="114" y="282">Du Bois</text><text class="s" x="114" y="299">Philadelphia Negro</text><circle class="d-lup" cx="96" cy="330" r="8" stroke-width="2"/><text x="80" y="335" text-anchor="end">1904–05</text><text x="114" y="328">Weber</text><text class="s" x="114" y="345">Protestant Ethic</text><circle class="d-sage" cx="96" cy="376" r="8" stroke-width="2"/><text x="80" y="381" text-anchor="end">1959</text><text x="114" y="374">Mills</text><text class="s" x="114" y="391">Sociological Imagination</text><text class="s" x="170" y="456" text-anchor="middle">Not to scale: the break after the 1370s</text><text class="s" x="170" y="474" text-anchor="middle">skips more than four centuries</text></svg>', alt:"A timeline running down the page, not to scale. Late 1370s: Ibn Khaldun, Muqaddimah. Then a break. 1838: Comte names sociology. 1848: Marx and Engels, Communist Manifesto. 1853: Martineau translates Comte. 1897: Durkheim, Suicide. 1899: Du Bois, The Philadelphia Negro. 1904–05: Weber, The Protestant Ethic. 1959: Mills, The Sociological Imagination.", cap:"Landmark works in this unit. Most of sociology’s classic texts come from a few decades of rapid industrial change."}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["positivism","antipositivism","verstehen","social-fact","anomie","bourgeoisie","proletariat","double-consciousness","quantitative-data","qualitative-data"]}
-    ]},
-    {h:"Beyond the book", body:[
-      {beyond:"Ibn Khaldun wasn’t a sociologist in the modern sense, and the discipline didn’t grow from his work. But many scholars, like the book, see him as a forerunner. Weber described *rationalization*. This means life organized around efficiency and rules, as in [[bureaucracy|bureaucracies]]. Historians still debate his Protestant Ethic thesis. In the 20th century sociology became global. For example, Latin American scholars developed dependency theory to explain global inequality ({{theories-global-inequality}})."},
-      {fix:"The book dates *The Protestant Ethic and the Spirit of Capitalism* to 1904. It first appeared as two journal articles, in 1904 and 1905, so this course writes 1904–05."}
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Nobody thought about society before the 1800s.”** Many thinkers did. What was new was a named, organized discipline.",
+        "**“Comte invented the word sociology.”** Sieyès wrote it first, around 1780. Comte made it famous.",
+        "**“Marx was a sociologist.”** He never called himself one. Sociology took up his ideas later.",
+        "**“Sociology is based on social Darwinism.”** The discipline rejects it."
+      ]}
     ]}
    ],
    try:[
-    {id:"e2u1-l2-x1", type:"match", q:"Match each thinker to the idea most associated with them.", pairs:[
+    {id:"e2u1-l2-x4", after:1, type:"mcq", q:"Why did sociology begin as a discipline in 19th-century Europe in particular?", options:[
+      {t:"Industrialization, cities and revolutions disrupted traditional life.", ok:true, why:"Right. Rapid industrialization, the growth of cities and political revolutions raised new questions about order and change. Familiar communities, work and authority were changed. The success of natural science also suggested that society could be studied in a planned way."},
+      {t:"Nobody had ever thought about society before that time.", why:"Thinkers such as Confucius, Plato, Aristotle, Ma Duanlin and Ibn Khaldun reflected on social life much earlier. What was new was a named, organized discipline."},
+      {t:"Governments ordered universities to create a new subject.", why:"Sociology grew from thinkers responding to social change, not from a government order."},
+      {t:"Societies had become stable, so people finally had time to study them.", why:"The reverse: it was rapid, unsettling change that made understanding society feel urgent."}
+    ]},
+    {id:"e2u1-l2-x9", after:1, type:"sort", q:"Which of the three big changes does each scene from the 1800s show most clearly?", buckets:["Industrialization","Urbanization","Political revolution"], items:[
+      {t:"A weaver stops working at home and takes a wage job in a mill with 300 machines.", b:0, why:"Work moving from the home into a factory, for a wage, is industrialization."},
+      {t:"A port town of 20,000 people grows to 200,000 in fifty years.", b:1, why:"Fast growth of a city as people move in from the countryside is urbanization."},
+      {t:"Citizens remove a king and write a constitution that limits the power of rulers.", b:2, why:"Challenging the old authority of kings is a political revolution."},
+      {t:"Families from many villages crowd into the same few streets, where nobody knows their neighbors.", b:1, why:"Crowded city life among strangers is a result of urbanization."},
+      {t:"A factory owner sets work hours by the clock instead of by daylight and the seasons.", b:0, why:"Clock-based wage work is part of industrialization."},
+      {t:"People who once obeyed the local lord now demand the right to vote.", b:2, why:"New demands about who holds power belong to the political revolutions of the period."}
+    ]},
+    {id:"e2u1-l2-x11", after:2, type:"mcq", q:"Which research plan would Auguste Comte most clearly call positivist?", options:[
+      {t:"Count how often passers-by help a stranger in a city and in a small town, using the same method in both places.", ok:true, why:"Right. It looks for a general pattern in evidence that anyone can observe and check, as natural science does. That is positivism."},
+      {t:"Ask a famous writer what he believes city people are like.", why:"One person’s opinion isn’t observed evidence. Positivism tests claims by observation."},
+      {t:"Decide that city people are unkind, because the researcher had a bad experience there.", why:"One bad day is not careful observation. Positivism needs evidence that others can check."},
+      {t:"Look for laws of society in old proverbs about cities.", why:"Proverbs are common sense, and they often contradict each other. Positivism checks claims against observation."}
+    ]},
+    {id:"e2u1-l2-x10", after:3, type:"mcq", q:"A clothing company owns a factory and its sewing machines. Two hundred workers sew shirts there for a wage. In Marx’s terms, which statement is accurate?", options:[
+      {t:"The company is the bourgeoisie, because it owns the means of production; the workers are the proletariat.", ok:true, why:"Right. The bourgeoisie own the means of production (the factory and machines). The proletariat own none and sell their labor for a wage."},
+      {t:"The workers are the bourgeoisie, because they make the shirts.", why:"Making the goods doesn’t make you an owner. In Marx’s terms, the workers are the proletariat."},
+      {t:"Both are the proletariat, because both earn money from the shirts.", why:"Marx divided them by ownership. The owner profits from owning; the workers earn wages."},
+      {t:"Marx’s terms only apply to farms, not factories.", why:"Marx wrote mainly about factories and industrial capitalism."}
+    ]},
+    {id:"e2u1-l2-x12", after:4, type:"mcq", q:"In the late 1800s, a writer argued that poor families were poor because they were “less fit”, so helping them would weaken society. What is this idea called, and how does sociology see it today?", options:[
+      {t:"Social Darwinism. Sociology rejects it: poverty comes from history and how society is set up.", ok:true, why:"Right. Others built social Darwinism from Spencer’s ideas. Sociology rejects it: poverty and power have social causes, and the idea was used to defend cruelty."},
+      {t:"Positivism; sociology still accepts it as Comte’s main idea.", why:"Positivism is a method: studying society through observation. It isn’t a claim about who is “fit”."},
+      {t:"Urbanization; sociology sees it as the main cause of poverty.", why:"Urbanization is the growth of cities, one of the three big changes. It isn’t a claim about who is “fit”."},
+      {t:"Social Darwinism; sociology accepts it, because Spencer was a founder.", why:"Being early doesn’t make an idea right. Sociology rejects social Darwinism."}
+    ]}
+   ],
+   apply:{intro:"Connect the start of sociology to your world. Use reliable sources, such as a library, an encyclopedia or a university website.", tasks:[
+     {t:"Look for sociology’s roots where you live", how:["Find one thinker from your own region, language or tradition who wrote about how society works. A library, an encyclopedia or a university sociology department page can help.","Note who they were, roughly when they lived, and one idea they had.","Ask whether that idea appears in this lesson’s Europe-centered story, and why or why not."], write:"Thinker… When… Their idea… Is it in the usual story?…"},
+     {t:"Three changes in your family’s history", how:["Ask an older relative who agrees, or think about your own family: did anyone move from a village to a city, or from farm work to wage work?","Write what changed in their daily life: work hours, neighbors, family time.","Name which of the three big changes it shows."], write:"Who moved or changed work… What changed day to day… Which big change it shows…"}
+   ], proof:"Two things. First, a short profile of a social thinker from your own region or tradition. Second, notes linking a change in one family’s life to industrialization, urbanization or political change."},
+   read:[
+     {book:"soc", where:"Chapter 1, Section 1.2 “The History of Sociology” (on LibreTexts: 1.3)", note:"Read up to and including Karl Marx and Herbert Spencer. The rest of the section is in Lesson 3."}
+   ]
+  },
+  /* ===================== LESSON 3 · Durkheim, Weber and Du Bois ===================== */
+  {id:"e2u1-l6", title:"Durkheim, Weber, Du Bois: two ways of knowing", minutes:70,
+   hook:{q:"Karl Marx explained society through who owns the land and the factories. When Max Weber explained the rise of capitalism, what extra ingredient did he point to?", options:["Steam engines and new machines","Religious beliefs about work and saving","Gold and silver from overseas","Fast-growing city populations"], answer:1, reveal:"**Religious beliefs.** In *The Protestant Ethic* Weber argued that beliefs about disciplined work and saving helped capitalism grow, not only material conditions. Historians still debate his argument. It shows that sociology’s founders disagreed about what drives society. This lesson sets three of them side by side, and the two ways of doing research they left behind."},
+   goals:[
+     "Explain how Durkheim used group rates as evidence",
+     "Explain Weber’s idea of verstehen and write questions that seek meaning",
+     "Say what Du Bois, Martineau and Addams added, and why they were long left out",
+     "Tell positivist research from interpretive research, and write one question of each kind"
+   ],
+   learn:[
+    {h:"Durkheim: rates as social facts", body:[
+      {lead:"Three founders, three answers to one question: how should we study society?"},
+      "**{{emile-durkheim|Émile Durkheim}}** (1858–1917) was a French sociologist who helped make sociology a university subject. In *The Rules of Sociological Method* (1895) he argued that sociology studies **[[social-fact|social facts]]** (Lesson 1). These are laws, customs, values and beliefs that exist outside any one person and shape how people act.",
+      "In *Suicide* (1897) he tested this idea on an act that seems completely private. He used official statistics from several European countries and compared suicide rates between groups. The rates were steady from year to year, and they differed between groups, for example between religious groups and between married and unmarried people.",
+      "His explanation was social. Rates depended on two things. The first was how strongly people were **integrated** into groups, meaning tied to other people. The second was how strongly they were **regulated**, meaning guided by shared rules. Groups with very weak ties had higher rates. So did times when the usual rules broke down, such as a sudden economic crisis.",
+      {key:"Durkheim explained rates, not individual acts. A rate is a fact about a group."}
+    ]},
+    {h:"Spotting a social fact", body:[
+      "A social fact is shared and comes from outside any one person: a law, a custom, a common belief. A personal taste or a feeling in one body is not a social fact.",
+      {h:"Your turn 1"},
+      "In your notes, write **social fact** or **not a social fact** for each line, with one reason. The answers are at the start of the next part.",
+      {ol:[
+        "A law that sets the age for starting school",
+        "Kofi’s favorite song",
+        "The custom of giving gifts at a New Year festival",
+        "A headache Mei had on Tuesday"
+      ]}
+    ]},
+    {h:"Weber: understanding meanings", body:[
+      "**Answer to Your turn 1.** (1) Social fact: a law that exists outside any one person and guides everyone. (2) Not a social fact: a personal taste. (3) Social fact: a shared custom that people learn and follow. (4) Not a social fact: something in one person’s body.",
+      "The German sociologist **{{max-weber|Max Weber}}** (1864–1920) agreed that patterns matter. But he argued that people act on **meanings**, so counting is not enough. Researchers also need **[[verstehen]]**, a German word for deep understanding: grasping what an action means to the people doing it.",
+      {ex:"Two people both skip lunch for a month.\n\nAisha is fasting for religious reasons.\nTom is saving money for a trip.\n\nA count shows the same behavior. Verstehen shows two different actions, because they mean different things to the people doing them.", label:"Worked example: one behavior, two meanings"},
+      "Weber and the German sociologist Georg Simmel took an **[[antipositivism|antipositivist]]** position. In their view, researchers should focus on the meanings people give their actions, rather than copy the methods of natural science.",
+      "Weber’s most famous book is *The Protestant Ethic and the Spirit of Capitalism* (1904–05). He argued that some Protestant beliefs pushed people to work hard and save. In his view, this helped capitalism grow, along with material changes. Historians and sociologists still debate his argument. Weber also described **[[rationalization]]**: more and more of life run by rules, plans and calculation.",
+      {h:"Your turn 2"},
+      "Kofi’s grandmother walks 3 km to a weekly market, although a supermarket is close to her home. In your notes, write two questions you could ask her that seek verstehen: what the market means to her. Avoid questions with a yes or no answer. Model questions are at the start of the next part."
+    ]},
+    {h:"Du Bois, Martineau and Addams", body:[
+      "**Answer to Your turn 2 (models).** “What does a market day look like for you, from start to finish?” “What would you miss if you shopped at the supermarket instead?” Good questions are open, and they ask about her experience in her own words.",
+      "Old histories of sociology often list only European men. The founders were more varied than that.",
+      "**W. E. B. Du Bois** (1868–1963) was a Black American sociologist. In 1896–97 he led a door-to-door study of a Black neighborhood in Philadelphia. He published it as *The Philadelphia Negro* (1899; “Negro” was the usual word then). Many white writers blamed the problems of Black residents on their character. Du Bois used evidence to show that the causes were discrimination, poverty and history. In *The Souls of Black Folk* (1903) he described **[[double-consciousness|double consciousness]]**: seeing yourself through your own eyes and, at the same time, through the eyes of a society that looks down on you.",
+      "**Harriet Martineau** (Lesson 2) wrote *Society in America* (1837), which analyzed slavery and the position of women in the United States. She also wrote an early guide to observing society. **Jane Addams** (1860–1935) co-founded Hull House in Chicago, whose research shaped policy on child labor and public health.",
+      "Why were they left out for so long? Universities and journals were run by people who excluded or ignored women and Black scholars, however good their work was. In the 20th century sociology also became global. For example, Latin American scholars developed dependency theory. It argues that poorer countries stay poor partly because their economies were shaped to serve richer ones. Other scholars dispute how much it explains. You will meet it again in Unit 3.",
+      {fig:'<svg viewBox="0 0 340 484"><defs><marker id="e2u1-l2-tla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M96 10 L96 54" stroke-width="2" fill="none"/><path class="d-ink" d="M86 52 L106 60 M86 60 L106 68" stroke-width="2" fill="none"/><path class="d-ink" d="M96 66 L96 430" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-tla)"/><circle class="d-gold" cx="96" cy="30" r="8" stroke-width="2"/><text x="80" y="35" text-anchor="end">late 1370s</text><text x="114" y="28">Ibn Khaldun</text><text class="s" x="114" y="45">Muqaddimah</text><circle class="d-lup" cx="96" cy="100" r="8" stroke-width="2"/><text x="80" y="105" text-anchor="end">1838</text><text x="114" y="98">Comte</text><text class="s" x="114" y="115">names sociology</text><circle class="d-lup" cx="96" cy="146" r="8" stroke-width="2"/><text x="80" y="151" text-anchor="end">1848</text><text x="114" y="144">Marx and Engels</text><text class="s" x="114" y="161">Communist Manifesto</text><circle class="d-lup" cx="96" cy="192" r="8" stroke-width="2"/><text x="80" y="197" text-anchor="end">1853</text><text x="114" y="190">Martineau</text><text class="s" x="114" y="207">translates Comte</text><circle class="d-lup" cx="96" cy="238" r="8" stroke-width="2"/><text x="80" y="243" text-anchor="end">1897</text><text x="114" y="236">Durkheim</text><text class="s" x="114" y="253">Suicide</text><circle class="d-lup" cx="96" cy="284" r="8" stroke-width="2"/><text x="80" y="289" text-anchor="end">1899</text><text x="114" y="282">Du Bois</text><text class="s" x="114" y="299">Philadelphia Negro</text><circle class="d-lup" cx="96" cy="330" r="8" stroke-width="2"/><text x="80" y="335" text-anchor="end">1904–05</text><text x="114" y="328">Weber</text><text class="s" x="114" y="345">Protestant Ethic</text><circle class="d-sage" cx="96" cy="376" r="8" stroke-width="2"/><text x="80" y="381" text-anchor="end">1959</text><text x="114" y="374">Mills</text><text class="s" x="114" y="391">Sociological Imagination</text><text class="s" x="170" y="456" text-anchor="middle">Not to scale: the break after the 1370s</text><text class="s" x="170" y="474" text-anchor="middle">skips more than four centuries</text></svg>', alt:"A timeline running down the page, not to scale. Late 1370s: Ibn Khaldun, Muqaddimah. Then a break. 1838: Comte names sociology. 1848: Marx and Engels, Communist Manifesto. 1853: Martineau translates Comte. 1897: Durkheim, Suicide. 1899: Du Bois, The Philadelphia Negro. 1904–05: Weber, The Protestant Ethic. 1959: Mills, The Sociological Imagination.", cap:"Landmark works in this unit. Most of sociology’s classic texts come from a few decades of rapid industrial change."}
+    ]},
+    {h:"Two ways of knowing", body:[
+      "The founders left two ways of doing research. Most sociologists today use both.",
+      {table:[
+        ["Feature","Positivist","Interpretive"],
+        ["Main aim","Find patterns and causes","Understand meanings from the inside"],
+        ["Usual data","[[quantitative-data|Quantitative data]]: numbers","[[qualitative-data|Qualitative data]]: words, observations, images"],
+        ["Typical methods","Statistics, large surveys","Interviews, observation"],
+        ["Founder example","Durkheim’s *Suicide*","Weber’s verstehen"]
+      ]},
+      "The textbook calls the second approach the **[[interpretive-framework|interpretive framework]]**. It seeks to understand social worlds from the participants’ point of view. It often starts without a fixed prediction and produces descriptive, story-like results. It grows from Weber’s verstehen."
+    ]},
+    {h:"One topic, two ways", body:[
+      {ex:"Topic: why more young adults in one city live with their parents into their 30s.\n\nPositivist: Use census figures to find which young adults live with their parents, and test whether this is linked to rents and wages.\n\nInterpretive: Interview 15 young adults and their parents about what living together means to them.\n\nThe numbers show how common it is. The interviews help explain why.", label:"Worked example: one topic, two ways"},
+      {h:"Your turn 3"},
+      "Choose a topic you care about, such as working from home, a local festival or a sports club. In your notes, write one positivist question and one interpretive question about it. For each, name the kind of data it needs. A model is at the start of the next part."
+    ]},
+    {h:"Common misconceptions", body:[
+      "**Answer to Your turn 3 (a model, topic: working from home).** Positivist: “Do employees who work from home two days a week report higher job satisfaction than those who never do?” This needs quantitative data, such as a large survey. Interpretive: “How do parents who work from home experience the line between work and family?” This needs qualitative data, such as interviews.",
+      {list:[
+        "**“Durkheim could predict who would die by suicide.”** He explained differences in group rates, not individual acts.",
+        "**“Weber ignored money and machines.”** He argued that beliefs mattered too, alongside material conditions.",
+        "**“Numbers are scientific and words are not.”** Both kinds of data can be gathered carefully or carelessly.",
+        "**“The founders were all European men.”** Du Bois, Martineau, Addams and others did major work. They were left out of the story, not out of the work."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"e2u1-l2-x6", after:2, type:"mcq", q:"Hana wants to understand why young people in her city spend so much time in internet cafés. A Weberian researcher would most likely start by…", options:[
+      {t:"talking with the young people to learn what the cafés mean to them.", ok:true, why:"Yes. The cafés might mean friendship, escape, gaming or a place of their own. Weber’s verstehen means grasping the meaning of an action from the actor’s point of view."},
+      {t:"counting café visits and ignoring what the visitors say about them.", why:"Counting can be useful, but a Weberian approach insists on understanding meaning too."},
+      {t:"assuming the cafés exist because they serve a function for society as a whole.", why:"That asks what the cafés do for society as a whole. Weber would start with what they mean to the young people."},
+      {t:"deciding in advance that the young people are wasting their time.", why:"That’s a value judgment, which Weber argued researchers should keep out of their analysis."}
+    ]},
+    {id:"e2u1-l2-x1", after:3, type:"match", q:"Match each thinker to the idea most associated with them.", pairs:[
       ["Ibn Khaldun","ʿAsabiyyah: group cohesion that helps groups gain power","Ibn Khaldun’s Muqaddimah linked the rise and fall of dynasties to social cohesion."],
       ["Auguste Comte","Positivism: studying society with the methods of natural science","Comte reintroduced the word sociology and named the positivist approach."],
       ["Karl Marx","History driven by conflict between classes over the means of production","Marx saw class conflict, especially between owners and workers, as the engine of change."],
@@ -184,7 +385,7 @@ ICA.addUnit({
       ["Max Weber","Verstehen: understanding action from the actor’s point of view","Weber argued that to explain an action, you must understand what it means to the people involved."],
       ["W. E. B. Du Bois","A door-to-door empirical study of a Black neighborhood in Philadelphia","The Philadelphia Negro (1899) was one of the first major empirical community studies in the US."]
     ]},
-    {id:"e2u1-l2-x2", type:"order", q:"Put these works in the order they were written or published, earliest first.", items:[
+    {id:"e2u1-l2-x2", after:3, type:"order", q:"Put these works in the order they were written or published, earliest first.", items:[
       {t:"Ibn Khaldun completes the first draft of the Muqaddimah", why:"Late 1370s: centuries before the European founders."},
       {t:"Comte’s Course in Positive Philosophy begins to appear", why:"Its volumes appeared from 1830 to 1842."},
       {t:"Marx and Engels publish The Communist Manifesto", why:"1848."},
@@ -193,21 +394,7 @@ ICA.addUnit({
       {t:"Weber publishes The Protestant Ethic and the Spirit of Capitalism", why:"1904–05, in two parts."},
       {t:"Mills publishes The Sociological Imagination", why:"1959, the most recent of these."}
     ]},
-    {id:"e2u1-l2-x3", type:"sort", q:"Sort each research plan by the approach it mainly follows.", buckets:["Positivist (patterns, numbers, causes)","Interpretive (meanings, from the inside)"], items:[
-      {t:"Compare official divorce rates across 40 countries and test whether they rise with women’s employment.", b:0, why:"Large-scale statistics used to test a general relationship between variables: positivist."},
-      {t:"Spend six months with a youth football club to understand what the club means to its players.", b:1, why:"Immersion to understand meaning from the insiders’ point of view: interpretive."},
-      {t:"Interview ten night-shift workers in depth about how they experience time and family life.", b:1, why:"In-depth interviews about lived experience aim at verstehen: interpretive."},
-      {t:"Survey 3,000 randomly chosen adults to measure how often they volunteer and how much they trust neighbors.", b:0, why:"A large random survey producing numbers to compare and relate: positivist."},
-      {t:"Read migrants’ letters home to understand how they describe success and failure.", b:1, why:"Interpreting the meanings in people’s own words: interpretive."},
-      {t:"Use census data to measure how average household size has changed over 50 years.", b:0, why:"Counting and comparing measurable patterns over time: positivist."}
-    ]},
-    {id:"e2u1-l2-x4", type:"mcq", q:"Why did sociology begin as a discipline in 19th-century Europe in particular?", options:[
-      {t:"Industrialization, cities and revolutions disrupted traditional life.", ok:true, why:"Right. Rapid industrialization, the growth of cities and political revolutions raised new questions about order and change. Familiar communities, work and authority were changed. The success of natural science also suggested that society could be studied in a planned way."},
-      {t:"Nobody had ever thought about society before that time.", why:"Thinkers such as Confucius, Plato, Aristotle, Ma Duanlin and Ibn Khaldun reflected on social life much earlier. What was new was a named, organized discipline."},
-      {t:"Governments ordered universities to create a new subject.", why:"Sociology grew from thinkers responding to social change, not from a government order."},
-      {t:"Societies had become stable, so people finally had time to study them.", why:"The reverse: it was rapid, unsettling change that made understanding society feel urgent."}
-    ]},
-    {id:"e2u1-l2-x5", type:"spot", q:"A student wrote this paragraph about sociology’s founders. Tap each statement that is **historically wrong**.", ask:"historically wrong", parts:[
+    {id:"e2u1-l2-x5", after:3, type:"spot", q:"A student wrote this paragraph about sociology’s founders. Tap each statement that is **historically wrong**.", ask:"historically wrong", parts:[
       {t:"Auguste Comte invented the word “sociology” for the very first time.", flag:true, why:"Sieyès used it in an unpublished manuscript around 1780. Comte reintroduced and popularized it in 1838."},
       " ",
       {t:"Harriet Martineau translated Comte’s work into English.", flag:false, why:"True: her condensed translation appeared in 1853."},
@@ -220,91 +407,225 @@ ICA.addUnit({
       " ",
       {t:"Du Bois carried out door-to-door research in Philadelphia.", flag:false, why:"True: his 1896–97 fieldwork led to The Philadelphia Negro (1899)."}
     ]},
-    {id:"e2u1-l2-x6", type:"mcq", q:"Hana wants to understand why young people in her city spend so much time in internet cafés. A Weberian researcher would most likely start by…", options:[
-      {t:"talking with the young people to learn what the cafés mean to them.", ok:true, why:"Yes. The cafés might mean friendship, escape, gaming or a place of their own. Weber’s verstehen means grasping the meaning of an action from the actor’s point of view."},
-      {t:"counting café visits and ignoring what the visitors say about them.", why:"Counting can be useful, but a Weberian approach insists on understanding meaning too."},
-      {t:"assuming the cafés exist because they serve a function for society as a whole.", why:"That is closer to a functionalist assumption, not Weber’s focus on meaning."},
-      {t:"deciding in advance that the young people are wasting their time.", why:"That’s a value judgment, which Weber argued researchers should keep out of their analysis."}
-    ]},
-    {id:"e2u1-l2-x7", type:"mcq", q:"Why were Harriet Martineau and W. E. B. Du Bois long left out of standard histories of sociology?", options:[
+    {id:"e2u1-l2-x7", after:3, type:"mcq", q:"Why were Harriet Martineau and W. E. B. Du Bois long left out of standard histories of sociology?", options:[
       {t:"Academic life and its gatekeepers shut out or ignored women and Black scholars, whatever the quality of their work.", ok:true, why:"Right. Their research was rigorous and pioneering; exclusion based on gender and race kept it out of the mainstream story for decades."},
       {t:"They didn’t do any empirical research.", why:"Both did: Martineau wrote an early guide to observing society, and Du Bois led major empirical studies."},
       {t:"They lived after the discipline was already complete.", why:"Martineau was contemporary with Comte, and Du Bois with Weber. They helped build the discipline."},
       {t:"They wrote only fiction.", why:"Martineau did write fiction, but also major non-fiction social analysis. Du Bois wrote extensive social research."}
     ]},
-    {id:"e2u1-l2-x8", type:"explain", q:"A researcher wants to know why young people in one region are leaving farming. Compare how a positivist approach (like Durkheim’s) and an interpretive approach (like Weber’s verstehen) would study this, and explain why most sociologists today use both.", size:"3–5 sentences", model:"A positivist approach looks for patterns and causes, usually with quantitative data. Durkheim used official statistics in *Suicide*. In the same way, a researcher might use census figures or a large survey. These could show which young people leave, and how leaving links to farm income or schooling. An interpretive approach builds on Weber’s idea that people act on meanings. So it seeks verstehen, an insider’s understanding, through interviews or observation. It asks what farming means to these young people and their families. Most sociologists combine the two. Numbers show how common a pattern is. Meanings help explain why it happens.", points:["Says the positivist approach looks for patterns and causes with quantitative data", "Says the interpretive approach looks for meanings from the inside (verstehen), using qualitative data", "Gives a fitting method for each, such as a survey and interviews", "Explains that the two answer different parts of the question, so they are combined"]}
+    {id:"e2u1-l2-x3", after:5, type:"sort", q:"Sort each research plan by the approach it mainly follows.", buckets:["Positivist (patterns, numbers, causes)","Interpretive (meanings, from the inside)"], items:[
+      {t:"Compare official divorce rates across 40 countries and test whether they rise with women’s employment.", b:0, why:"Large-scale statistics used to test a general relationship between variables: positivist."},
+      {t:"Spend six months with a youth football club to understand what the club means to its players.", b:1, why:"Immersion to understand meaning from the insiders’ point of view: interpretive."},
+      {t:"Interview ten night-shift workers in depth about how they experience time and family life.", b:1, why:"In-depth interviews about lived experience aim at verstehen: interpretive."},
+      {t:"Survey 3,000 randomly chosen adults to measure how often they volunteer and how much they trust neighbors.", b:0, why:"A large random survey producing numbers to compare and relate: positivist."},
+      {t:"Read migrants’ letters home to understand how they describe success and failure.", b:1, why:"Interpreting the meanings in people’s own words: interpretive."},
+      {t:"Use census data to measure how average household size has changed over 50 years.", b:0, why:"Counting and comparing measurable patterns over time: positivist."}
+    ]},
+    {id:"e2u1-l2-x8", after:5, type:"explain", q:"A researcher wants to know why young people in one region are leaving farming. Compare how a positivist approach (like Durkheim’s) and an interpretive approach (like Weber’s verstehen) would study this, and explain why most sociologists today use both.", size:"3–5 sentences", model:"A positivist approach looks for patterns and causes, usually with quantitative data. Durkheim used official statistics in *Suicide*. In the same way, a researcher might use census figures or a large survey. These could show which young people leave, and how leaving links to farm income or schooling. An interpretive approach builds on Weber’s idea that people act on meanings. So it seeks verstehen, an insider’s understanding, through interviews or observation. It asks what farming means to these young people and their families. Most sociologists combine the two. Numbers show how common a pattern is. Meanings help explain why it happens.", points:["Says the positivist approach looks for patterns and causes with quantitative data", "Says the interpretive approach looks for meanings from the inside (verstehen), using qualitative data", "Gives a fitting method for each, such as a survey and interviews", "Explains that the two answer different parts of the question, so they are combined"]}
    ],
-   apply:{intro:"Connect the founders’ questions to your world. Use reliable sources such as encyclopedias, libraries or university websites.", tasks:[
-     {t:"Find a founder’s question in today’s news", how:["Pick a news story from today about work, cities, technology, religion or inequality.","Decide which founder’s question it fits best. Marx asks: who gains and who loses? Durkheim asks: what holds people together? Weber asks: what does this mean to people? Du Bois asks: how does race shape life chances? Ibn Khaldun asks: how does group cohesion relate to power?","Write two or three sentences on what that founder might notice."], write:"The story… The founder I chose… What they might notice…"},
-     {t:"Look for sociology’s roots where you live", how:["Find one thinker from your own region, language or tradition who wrote about how society works. A library, an encyclopedia or a university sociology department page can help.","Note who they were, roughly when they lived, and one idea they had.","Ask whether that idea appears in this lesson’s European-centered story, and why or why not."], write:"Thinker… When… Their idea… Is it in the usual story?…"},
-     {t:"Two ways of asking", how:["Choose a topic you care about, such as working from home, a local festival or a sports club.","Write one positivist research question (about patterns, numbers or causes).","Write one interpretive question (about meanings and experiences).","Note which kind of data each would need."], write:"Topic… Positivist question… Interpretive question… Data each would need…"}
-   ], proof:"Three things. First, notes linking a news story to one founder’s question. Second, a short profile of a social thinker from your own region or tradition. Third, a positivist question and an interpretive question about the same topic."},
+   apply:{intro:"Connect the founders’ questions to your world. Keep notes about other people private and leave out their names.", tasks:[
+     {t:"Find a founder’s question in today’s news", how:["Pick a news story from today about work, cities, technology, religion or inequality.","Decide which founder’s question it fits best. Marx asks: who gains and who loses? Durkheim asks: what holds people together? Weber asks: what does this mean to people? Du Bois asks: how does race shape life chances?","Write two or three sentences on what that founder might notice."], write:"The story… The founder I chose… What they might notice…"},
+     {t:"Two ways of asking", how:["Choose a second topic, different from Your turn 3.","Write one positivist research question (about patterns, numbers or causes).","Write one interpretive question (about meanings and experiences).","Note which kind of data each would need, and one thing each would miss."], write:"Topic… Positivist question… Interpretive question… Data each would need… What each would miss…"}
+   ], proof:"Two things. First, notes linking a news story to one founder’s question. Second, a positivist question and an interpretive question about the same topic, with the data each needs."},
    read:[
-     {book:"soc", where:"Chapter 1, Section 1.2 “The History of Sociology” (on LibreTexts: 1.3)", note:"Covers Ibn Khaldun, Comte, Martineau, Marx, Spencer, Simmel, Durkheim, Weber, Du Bois, Addams and others."}
+     {book:"soc", where:"Chapter 1, Section 1.2 “The History of Sociology” (on LibreTexts: 1.3)", note:"From Georg Simmel and Émile Durkheim to the end of the section. Also covers Du Bois and Addams."}
    ]
   },
-  /* ===================== LESSON 3 ===================== */
-  {id:"e2u1-l3", title:"The big lenses", minutes:55,
-   hook:{q:"In many Western traditions, brides wear white. What has white long meant in parts of East Asia?", options:["Mourning","Wealth","Victory","Youth"], answer:0, reveal:"**Mourning.** One color can carry very different meanings, because meanings aren’t built into things. People create and share them in interaction: the starting point of [[symbolic-interactionism|symbolic interactionism]]. That is one of five lenses in this lesson, and each notices something the others miss."},
+  /* ===================== LESSON 4 · Functionalism and conflict theory ===================== */
+  {id:"e2u1-l3", title:"Functionalism and conflict theory", minutes:65,
+   hook:{q:"A road map and a subway map of the same city look very different. Which one is the true map?", options:["The road map","The subway map","Both: each shows something real, for a different purpose","Neither, because maps leave things out"], answer:2, reveal:"**Both.** Each map leaves things out on purpose so that it can show one thing clearly. Sociology’s big theories work the same way. This lesson shows two of them looking at the same things and seeing different parts of the truth."},
    goals:[
-     "Explain what a theoretical perspective is. Tell macro-level analysis from micro-level analysis.",
-     "Use manifest functions, latent functions and dysfunctions to analyze an institution",
-     "Use five lenses on one example. The lenses are functionalism, conflict theory, symbolic interactionism, feminist theory and intersectionality.",
-     "State a main strength and a main critique of each perspective"
+     "Say what a theory and a paradigm are",
+     "Use manifest functions, latent functions and dysfunctions to describe an institution",
+     "Ask conflict theory’s question about a real case",
+     "Give one main critique of each perspective"
    ],
-   guide:true,
    learn:[
-    {h:"Before you read", body:[
-      "Section 1.3 introduces sociology’s main theoretical perspectives. These are lenses that each ask a different question about society. The book develops three of them. This guide adds feminist theory and intersectionality, which the exercises also use.",
-      {look:[
-        "What is the difference between a theory and a paradigm, and which perspectives work at the macro or micro level?",
-        "What do functionalists mean by manifest functions, latent functions and dysfunctions?",
-        "What question does conflict theory ask, and who widened it beyond Marx’s focus on class?",
-        "How does symbolic interactionism explain meaning, and what is dramaturgical analysis? Note the main criticism the book gives of each perspective."
-      ]}
+    {h:"Theories are like maps", body:[
+      {lead:"A theory helps you notice some things by leaving other things out."},
+      "A **[[theory]]** is a proposed explanation of social life that is tested against evidence. For example: “People who move to a new city find work mainly through friends and relatives.” Research can check it.",
+      "A **[[paradigm]]** is bigger. It is a broad framework of assumptions and questions that guides which theories researchers build. Sociologists often call the big paradigms **theoretical perspectives**, or simply **lenses**.",
+      "Like maps, the lenses aren’t rivals for one prize. A road map and a subway map are both true. Each answers a different question. This lesson covers two lenses that work at the macro level (Lesson 1): they look at whole societies and large structures. Lesson 5 adds three more."
     ]},
-    {h:"The big ideas", body:[
+    {h:"Functionalism: what does it do for the whole?", body:[
+      "**[[structural-functionalism|Structural functionalism]]**, often just called functionalism, sees society as a structure of connected parts. Each part, such as the family, schools or religion, helps keep the whole society stable. It grew from Spencer’s picture of society as a body (Lesson 2) and from Durkheim’s interest in what holds people together.",
+      "The American sociologist Talcott Parsons saw a healthy society as balanced. Later sociologists called this state *dynamic equilibrium*: a society keeps changing but stays in balance."
+    ]},
+    {h:"Merton’s three kinds of effect", body:[
+      "Another American, Robert Merton, sorted the effects of any social pattern into three kinds:",
       {list:[
-        "A [[theory]] is a proposed explanation of social life, tested against evidence. A [[paradigm]] is a broader framework of assumptions and questions. Think of a road map and a transit map of one city. Each perspective shows something the others hide, and none is the single “true” view. (1.3)",
-        "[[structural-functionalism|Structural functionalism]] (macro) sees society as connected parts. Each part helps keep the whole stable. Parsons saw a healthy society as balanced, a state later sociologists called *dynamic equilibrium*. Merton separated three kinds of effect. [[manifest-function|Manifest functions]] are intended (schools teach skills). [[latent-function|Latent functions]] are unintended (students meet lifelong friends). [[dysfunction|Dysfunctions]] are harmful (exam pressure that pushes students out). **Critique:** weak on change and conflict, sometimes circular, and it can make inequality look necessary. (1.3)",
-        "[[conflict-theory|Conflict theory]] (macro) sees society as competition for scarce resources and asks **who benefits, and who pays?** It starts with Marx. Weber added status and political power to economic class, and Du Bois analyzed racial inequality. **Critique:** it can overlook the cooperation and stability that are also real. (1.3)",
-        "[[symbolic-interactionism|Symbolic interactionism]] (micro) holds that people act on meanings, and that meanings are made and changed in interaction. White means weddings in many Western traditions and has long meant mourning in parts of East Asia. Mead is seen as its founder; his student Herbert Blumer named it in 1937. **Critique:** it can neglect large structures and power, and its small studies are hard to generalize or keep objective. (1.3)",
-        "Erving Goffman’s [[dramaturgy|dramaturgical analysis]] treats life as theater (*The Presentation of Self in Everyday Life*, 1956, expanded 1959). On the **front stage** we manage the impression we give, like a salesclerk’s cheerful greeting. When we are **backstage** we relax, like staff joking in the break room. (1.3; the stage labels are added)",
-        "[[feminist-theory|Feminist theory]] puts gender at the center: how societies organize relationships between genders and produce inequality. The book places it in the conflict tradition, citing Janet Saltzman Chafetz. It works at both levels, from pay gaps and laws to who does unpaid care at home. **Critique:** early versions treated white, middle-class women’s experience as universal. (1.3)",
-        "[[intersectionality|Intersectionality]] is a term introduced by the legal scholar Kimberlé Crenshaw in 1989. It holds that categories such as gender, race, class, age and migration status combine, creating experiences no single category explains. A hospital with many women senior doctors and many minority-ethnic senior doctors may still have almost no senior doctors who are both. **Debate:** measuring many combined groups is hard, and some argue the idea is stretched too widely. (beyond the book)",
-        "The perspectives aren’t rival answers to one quiz question. Each asks something different, so researchers combine them. Functionalism asks what a festival does for a town; conflict theory asks who is priced out of it. The book also mentions critical theory and critical race theory. (1.3)"
+        "**[[manifest-function|Manifest functions]]** are intended and recognized. A school teaches reading and job skills.",
+        "**[[latent-function|Latent functions]]** are unintended or unnoticed. Students meet lifelong friends. Schools also give working parents childcare.",
+        "**[[dysfunction|Dysfunctions]]** are harmful effects. An exam system with very high stakes may push many students to drop out."
+      ]},
+      {ex:"A city opens a public library.\n\nManifest: people borrow books and use computers.\nLatent: older people living alone find company; students get a quiet place to study.\nDysfunction: if it closes at 5 p.m., people who work all day can’t use it.", label:"Worked example: Merton’s three effects"},
+      {h:"Your turn 1"},
+      "Think of a weekly farmers’ market in a town. In your notes, list one manifest function, two latent functions and one possible dysfunction. Say who the dysfunction affects. A model is at the start of the next part."
+    ]},
+    {h:"Critiques of functionalism", body:[
+      "**Answer to Your turn 1 (a model).** Manifest: farmers sell food and residents buy it. Latent: neighbors meet and talk; young people learn about local farming. Dysfunction: prices may be too high for people on low incomes, so they are left out. Your answers may differ, as long as each one fits its type.",
+      "Functionalism explains how societies hold together. Critics point to three weaknesses:",
+      {list:[
+        "**Weak on change and conflict.** If every part helps the whole, it is hard to explain revolutions, strikes or sudden change.",
+        "**Sometimes circular.** “Schools exist because society needs them, and we know society needs them because they exist.” The argument goes round in a circle.",
+        "**It can make inequality look necessary.** If an unequal arrangement lasts, a functionalist may assume it serves everyone, when it may mainly serve some groups."
+      ]},
+      "Functionalists reply that Merton’s idea of dysfunction already allows for harm, and that stability is as real as conflict."
+    ]},
+    {h:"Conflict theory: who gains, who pays?", body:[
+      "**[[conflict-theory|Conflict theory]]** sees society as a competition for limited resources: money, land, housing, jobs, power and respect. Its central question is **who benefits, and who pays?**",
+      "It starts with Marx and class (Lesson 2). Weber widened it: people compete over status (social honor) and political power as well as money. Du Bois analyzed racial inequality as a conflict over resources and rights.",
+      {ex:"A city turns an old public market into a shopping mall.\n\nWho gains? The developer, the city’s tax income, shoppers who like malls.\nWho pays? Stall holders who can’t afford the new rents, and low-income shoppers who lose cheap food.\nWho decided? Who was asked, and who wasn’t?", label:"Worked example: conflict theory’s questions"},
+      "**Critique:** conflict theory can overlook the cooperation and shared values that are also real. People don’t only compete; they also help each other, and many arrangements benefit most people.",
+      {fig:'<svg viewBox="0 0 340 352"><defs><marker id="e2u1-l3-tla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="90" y="8" width="160" height="50" rx="12" stroke-width="2"/><text x="170" y="31" text-anchor="middle">A school</text><text class="s" x="170" y="49" text-anchor="middle">one institution</text><path class="d-ink" d="M130 60 L88 92" stroke-width="2" fill="none" marker-end="url(#e2u1-l3-tla)"/><path class="d-ink" d="M210 60 L252 92" stroke-width="2" fill="none" marker-end="url(#e2u1-l3-tla)"/><rect class="d-lup" x="6" y="96" width="160" height="212" rx="10" stroke-width="1.5"/><text x="86" y="120" text-anchor="middle">Functionalism</text><text class="s" x="86" y="140" text-anchor="middle">What does it do</text><text class="s" x="86" y="157" text-anchor="middle">for the whole?</text><text class="s" x="86" y="192" text-anchor="middle">Teaches skills</text><text class="s" x="86" y="209" text-anchor="middle">(manifest)</text><text class="s" x="86" y="236" text-anchor="middle">Lifelong friends</text><text class="s" x="86" y="253" text-anchor="middle">(latent)</text><text class="s" x="86" y="280" text-anchor="middle">Exam pressure</text><text class="s" x="86" y="297" text-anchor="middle">(dysfunction)</text><rect class="d-rose" x="174" y="96" width="160" height="212" rx="10" stroke-width="1.5"/><text x="254" y="120" text-anchor="middle">Conflict theory</text><text class="s" x="254" y="140" text-anchor="middle">Who gains and</text><text class="s" x="254" y="157" text-anchor="middle">who pays?</text><text class="s" x="254" y="192" text-anchor="middle">Who gets into</text><text class="s" x="254" y="209" text-anchor="middle">the best schools?</text><text class="s" x="254" y="236" text-anchor="middle">Who pays the fees</text><text class="s" x="254" y="253" text-anchor="middle">and extra lessons?</text><text class="s" x="254" y="280" text-anchor="middle">Who decides what</text><text class="s" x="254" y="297" text-anchor="middle">is taught?</text><text class="s" x="170" y="330" text-anchor="middle">Same school, different questions,</text><text class="s" x="170" y="347" text-anchor="middle">different findings</text></svg>', alt:"A box labeled A school at the top, with arrows to two tall boxes. The left box, Functionalism, asks what the school does for the whole society: it teaches skills (manifest), creates lifelong friends (latent) and causes exam pressure (dysfunction). The right box, Conflict theory, asks who gains and who pays: who gets into the best schools, who pays the fees and extra lessons, and who decides what is taught.", cap:"Two macro lenses on one school. Functionalism looks at how it serves the whole society; conflict theory looks at who gains and who pays."},
+      {h:"Your turn 2"},
+      "Return to the farmers’ market from Your turn 1. In your notes, write two conflict-theory questions about it. The model is at the start of the next part."
+    ]},
+    {h:"Two lenses on one case", body:[
+      "**Answer to Your turn 2 (models).** “Who can afford the stall fees, and who is kept out?” “Who decides where the market is held, and whose neighborhood loses or gains from it?” Good questions ask about money, power or access.",
+      "The two lenses are often used together. Functionalism asks what a festival does for a town. Conflict theory asks who is priced out of it. Each answer is incomplete alone.",
+      {h:"Your turn 3"},
+      "Write 3–4 sentences about this case. Check your answer against the list below. A model is at the start of the next part.",
+      {ex:"A city builds a new tram line through an older neighborhood. Travel to the city center becomes faster. Within three years, rents near the stops have risen sharply.", label:"Your turn 3: the case"},
+      {list:[
+        "One functionalist point (a manifest or latent function)",
+        "One conflict-theory point (who gains and who pays)",
+        "One sentence on why using both lenses helps"
       ]}
     ]},
-    {h:"Picture it", body:[
-      {fig:'<svg viewBox="0 0 340 450"><path class="d-ink" d="M110 100 L110 140" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M230 100 L230 140" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M110 200 L110 240" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M230 200 L230 240" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M170 200 L170 344" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><text class="s" x="170" y="16" text-anchor="middle">macro lenses: big structures</text><rect class="d-lup" x="6" y="24" width="160" height="76" rx="10" stroke-width="1.5"/><text x="86" y="47" text-anchor="middle">Functionalism</text><text class="s" x="86" y="68" text-anchor="middle">What does it do</text><text class="s" x="86" y="86" text-anchor="middle">for society?</text><rect class="d-rose" x="174" y="24" width="160" height="76" rx="10" stroke-width="1.5"/><text x="254" y="47" text-anchor="middle">Conflict theory</text><text class="s" x="254" y="68" text-anchor="middle">Who gains and</text><text class="s" x="254" y="86" text-anchor="middle">who loses?</text><rect class="d-panel" x="70" y="140" width="200" height="60" rx="14" stroke-width="2"/><text x="170" y="166" text-anchor="middle">Food delivery app</text><text class="s" x="170" y="186" text-anchor="middle">one everyday thing</text><text class="s" x="52" y="228" text-anchor="middle">both levels</text><text class="s" x="288" y="228" text-anchor="middle">both levels</text><rect class="d-gold" x="6" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><text x="86" y="263" text-anchor="middle">Feminist theory</text><text class="s" x="86" y="284" text-anchor="middle">How does gender</text><text class="s" x="86" y="302" text-anchor="middle">shape the work?</text><rect class="d-panel" x="174" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><rect class="d-soft" x="174" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><text x="254" y="263" text-anchor="middle">Intersectionality</text><text class="s" x="254" y="284" text-anchor="middle">How do gender, class</text><text class="s" x="254" y="302" text-anchor="middle">and migration combine?</text><rect class="d-sage" x="60" y="344" width="220" height="76" rx="10" stroke-width="1.5"/><text x="170" y="367" text-anchor="middle">Symbolic interactionism</text><text class="s" x="170" y="388" text-anchor="middle">What do ratings and</text><text class="s" x="170" y="406" text-anchor="middle">messages mean?</text><text class="s" x="170" y="440" text-anchor="middle">micro lens: everyday interaction</text></svg>', alt:"A central box labeled Food delivery app, joined by dashed lines to five lens boxes. Above it are two macro lenses about big structures. They are Functionalism (what does it do for society?) and Conflict theory (who gains and who loses?). Below it are two lenses that work at both levels. They are Feminist theory (how does gender shape the work?) and Intersectionality (how do gender, class and migration combine?). At the bottom is the micro lens about everyday interaction: Symbolic interactionism (what do ratings and messages mean?).", cap:"Five perspectives looking at one everyday thing. Each asks a different question, so each notices different things."}
-    ]},
-    {h:"Key terms", body:[
-      {terms:["theory","paradigm","structural-functionalism","manifest-function","latent-function","dysfunction","conflict-theory","symbolic-interactionism","dramaturgy","feminist-theory","intersectionality"]}
-    ]},
-    {h:"Beyond the book", body:[
-      {beyond:"Section 1.3 gives feminist theory one sentence and doesn’t mention intersectionality; the big ideas above fill that gap. Crenshaw showed that US anti-discrimination law treated race and sex as separate categories. So it could miss discrimination aimed specifically at Black women. The sociologist Patricia Hill Collins later described overlapping systems of power as a “matrix of domination” (*Black Feminist Thought*, 1990). The book applies three lenses to US farming. The diagram applies all five to food delivery apps, found from Jakarta to São Paulo to Nairobi. In many large cities many riders are migrants. So an intersectional lens asks how gender, legal status and language combine to shape their risks."}
+    {h:"Common misconceptions", body:[
+      "**Answer to Your turn 3 (a model).** A functionalist would note the manifest function: faster travel links the neighborhood to jobs in the center. A latent function may be new shops and cafés near the stops. A conflict theorist would ask who gains and who pays: landlords and newcomers gain, while long-time renters may be pushed out by higher rents. Using both lenses shows the benefits and also who carries the costs.",
+      {list:[
+        "**“Functionalists think everything is good.”** Merton’s dysfunctions are harmful effects.",
+        "**“Conflict theory is only about violence.”** “Conflict” means competing interests, such as rents and wages, as well as open fights.",
+        "**“One lens must be right.”** Each asks a different question. Researchers choose the lens that fits their question, or combine several."
+      ]}
     ]}
    ],
    try:[
-    {id:"e2u1-l3-x1", type:"sort", q:"Which perspective does each research question come from most clearly?", buckets:["Structural functionalism","Conflict theory","Symbolic interactionism","Feminist theory"], items:[
-      {t:"How do national holidays help bind a diverse population together?", b:0, why:"Asking how a practice helps society stay stable and united is a functionalist question."},
-      {t:"Which groups gain and which lose when a city turns a public market into a shopping mall?", b:1, why:"Asking who benefits and who pays in a competition for space and resources is conflict theory."},
-      {t:"How do new members of an online gaming group learn what different emojis mean there?", b:2, why:"Studying how meanings are learned through everyday interaction is symbolic interactionism."},
-      {t:"Why do women in many countries spend more hours on unpaid care than men, even when both work full time?", b:3, why:"Putting gender and the division of care work at the center is a feminist question."},
-      {t:"What do families gain when grandparents help raise children, and how does this keep households running?", b:0, why:"Asking how an arrangement serves the needs of the wider system is a functionalist question."},
-      {t:"How do employers keep wages low when there are far more applicants than jobs?", b:1, why:"Focusing on power and competition between groups over money is conflict theory."},
-      {t:"How do job applicants manage the impression they give in a video interview?", b:2, why:"Managing the impression you give on a “front stage” is Goffman’s dramaturgy. It is part of symbolic interactionism."},
-      {t:"How do school textbooks show men and women in different jobs, and what might girls and boys learn from that?", b:3, why:"Looking at how gender roles are shown and taught is a feminist analysis."}
+    {id:"e2u1-l3-x9", after:2, type:"sort", q:"A city opens a big public swimming pool. Sort each effect into Merton’s three kinds.", buckets:["Manifest function","Latent function","Dysfunction"], items:[
+      {t:"Children learn to swim.", b:0, why:"Teaching swimming is the planned, recognized purpose of a public pool."},
+      {t:"People get exercise and cool off in summer.", b:0, why:"Exercise and relief from heat are also intended, recognized purposes."},
+      {t:"Teenagers from different schools become friends there.", b:1, why:"New friendships are a real result that nobody planned."},
+      {t:"Local cafés near the pool earn more.", b:1, why:"An unplanned side effect for local businesses is a latent function."},
+      {t:"Entry fees are too high for low-income families, so their children never learn to swim.", b:2, why:"A harmful effect that leaves some people out is a dysfunction."},
+      {t:"Parking near the pool blocks an ambulance route on busy days.", b:2, why:"An effect that harms how the city works is a dysfunction."}
     ]},
-    {id:"e2u1-l3-x2", type:"match", q:"Match each concept to the example that shows it.", pairs:[
-      ["Manifest function","A university’s stated aim of teaching students a profession","It is the intended, recognized purpose."],
-      ["Latent function","Students meet their future business partners at university","It’s a real but unintended consequence."],
-      ["Dysfunction","A strict exam system leads many students to drop out and leaves them without qualifications","It has undesirable consequences for how society works."],
-      ["Front stage","A salesclerk’s cheerful greeting to customers","Goffman’s front stage is where we perform for an audience."],
-      ["Backstage","Staff relaxing and joking in the break room","Backstage is out of the audience’s view, where people drop the performance."],
-      ["Intersectionality","Discovering that older migrant women face barriers that older people, migrants or women as a whole don’t face","It reveals experiences produced by the combination of categories."]
+    {id:"e2u1-l3-x4", after:3, type:"mcq", q:"Which critique is most often made of structural functionalism?", options:[
+      {t:"It struggles to explain change and can make inequality look necessary.", ok:true, why:"Right. By focusing on stability and function, it can miss conflict and change, and treat inequality as if it served everyone."},
+      {t:"It focuses so much on conflict that it ignores stability.", why:"That is the usual critique of conflict theory, the opposite perspective."},
+      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective (Lesson 1). It looks at whole societies and large structures."},
+      {t:"It refuses to consider institutions such as schools, families or religion.", why:"Institutions are exactly what functionalism analyzes."}
     ]},
-    {id:"e2u1-l3-x3", type:"sort", q:"Is each study mainly macro-level or micro-level?", buckets:["Macro-level","Micro-level"], items:[
+    {id:"e2u1-l3-x10", after:4, type:"mcq", q:"A government plans to move a city’s main bus station from the center to the edge of the city, to free land for offices. Which question shows conflict theory most clearly?", options:[
+      {t:"Who gains from the new land, and who pays with longer, costlier trips?", ok:true, why:"Right. Asking who benefits and who pays in a competition for space and money is conflict theory’s central question."},
+      {t:"How does a bus station help the city run smoothly?", why:"That is a functionalist question about how a part serves the whole."},
+      {t:"What does the old bus station mean to people who meet there?", why:"That is a question about meanings, like Weber’s verstehen (Lesson 3). It doesn’t ask who gains and who pays."},
+      {t:"How many buses leave the station each hour?", why:"That is a useful fact, but it doesn’t ask who gains and who loses."}
+    ]},
+    {id:"e2u1-l3-x7", after:5, type:"mcq", q:"A town’s annual music festival brings in tourists, but some long-time residents complain they’ve been priced out of the town center. Which pair of lenses fits this description best?", options:[
+      {t:"Functionalism for the festival’s benefits to the town, and conflict theory for who is being priced out", ok:true, why:"Right. The benefits to the economy and community are functionalist observations; the question of who gains and who loses is conflict theory."},
+      {t:"Conflict theory for both parts", why:"Conflict theory fits the complaint about prices. But the festival’s benefits to the whole town are a functionalist point."},
+      {t:"Positivism for the tourism, and verstehen for the prices", why:"These are ways of doing research (Lessons 2 and 3), not lenses on society. Neither asks what the festival does for the town or who is priced out."},
+      {t:"No sociological lens applies to festivals", why:"Every perspective can analyze festivals; they’re rich social events."}
+    ]}
+   ],
+   apply:{intro:"Use the two lenses on things in your own life. These are observation and reflection tasks; keep them respectful and don’t record anyone.", tasks:[
+     {t:"Manifest, latent and dysfunctional", how:["Choose an institution or event. Examples are a wedding, a national holiday, a school uniform rule or a community sports league.","List its manifest functions (what it’s meant to do).","List at least two latent functions (useful effects nobody planned).","List one possible dysfunction, and who it affects."], write:"Institution or event… Manifest… Latent… Dysfunction, and who it affects…"},
+     {t:"Who gains, who pays?", how:["Find a local news story about a change: a new road, a closed factory, a price rise, a new rule.","List who gains and who pays, as conflict theory would.","Add one thing a functionalist would notice about the same change."], write:"The change… Who gains… Who pays… What a functionalist would notice…"}
+   ], proof:"Two things. First, a list of manifest functions, latent functions and a dysfunction for one institution or event. Second, a local change analyzed with both lenses."},
+   read:[
+     {book:"soc", where:"Chapter 1, Section 1.3 “Theoretical Perspectives in Sociology” (on LibreTexts: 1.4 “Theoretical Perspectives”)", note:"Read the parts on functionalism and conflict theory. Lesson 5 covers the rest of the section."}
+   ]
+  },
+  /* ===================== LESSON 5 · Meanings, gender and combined inequalities ===================== */
+  {id:"e2u1-l7", title:"Meanings, gender and intersectionality", minutes:70,
+   hook:{q:"In many Western traditions, brides wear white. What has white long meant in parts of East Asia?", options:["Mourning","Wealth","Victory","Youth"], answer:0, reveal:"**Mourning.** One color can carry very different meanings, because meanings aren’t built into things. People create and share them in interaction. That is the starting point of [[symbolic-interactionism|symbolic interactionism]], the first of three more lenses in this lesson."},
+   goals:[
+     "Explain how symbolic interactionism studies meanings, and use Goffman’s front stage and backstage",
+     "Say what feminist theory puts at the center",
+     "Read a small table and find a gap that only appears when categories combine",
+     "Use several lenses on one app, including the algorithm behind it"
+   ],
+   learn:[
+    {h:"Symbolic interactionism: meanings made together", body:[
+      {lead:"The two lenses in Lesson 4 look at whole societies. This one looks closely at people in interaction."},
+      "**[[symbolic-interactionism|Symbolic interactionism]]** is a micro-level lens (Lesson 1). It holds that people act on the meanings things have for them, and that those meanings are made and changed in interaction. A *symbol* is anything that stands for something else: a word, a gesture, a color, an emoji.",
+      "White means weddings in many Western traditions and has long meant mourning in parts of East Asia. A thumbs-up is friendly in many places and rude in some others. In a group chat, some people read a single “ok.” with a period as cold, and “ok!” as warm. Nobody wrote these rules down; people learned them from each other.",
+      "The American thinker George Herbert Mead is seen as the founder of this lens. His student Herbert Blumer named it in 1937.",
+      "**Critique:** it can neglect large structures and power, which shape interactions from outside. Its small, close studies are also hard to generalize to whole populations."
+    ]},
+    {h:"Life as theater: Goffman", body:[
+      "The Canadian-American sociologist Erving Goffman treated social life as theater. His approach is called **[[dramaturgy|dramaturgical analysis]]**. His book *The Presentation of Self in Everyday Life* appeared in 1956 and in a longer edition in 1959.",
+      {list:[
+        "On the **front stage**, we perform for an audience and manage the impression we give. A salesclerk greets customers cheerfully. A job applicant chooses clothes and words with care.",
+        "**Backstage**, out of the audience’s view, we relax and drop the performance. Staff joke in the break room."
+      ]},
+      "Online profiles are a clear front stage: people choose which photos to post and which to delete.",
+      {h:"Your turn 1"},
+      "Choose one setting from your own life, such as work, a class or a video call. In your notes, write one thing you do on the front stage there to manage the impression you give, and what your backstage looks like. Write only about yourself, not about other people. A model is at the start of the next part."
+    ]},
+    {h:"Feminist theory", body:[
+      "**Answer to Your turn 1 (a model).** “On video calls for work, I sit in front of a plain wall, turn my camera on and speak more formally. Backstage, before the call, I’m in a messy room with my camera off, checking my notes.” Any honest example of managing an impression for an audience fits.",
+      "**[[feminist-theory|Feminist theory]]** is a family of perspectives that put **gender** at the center. They study how societies organize relationships between genders, and how this produces inequality. The textbook places feminist theory in the conflict tradition, citing the sociologist Janet Saltzman Chafetz.",
+      "Feminist theory works at both levels. At the macro level it studies pay gaps, laws and who holds power. At the micro level it studies everyday life, such as who does unpaid care work at home and who is interrupted in meetings.",
+      "**Critique:** early versions treated the experience of white, middle-class women as if it were every woman’s experience. That critique led to the next idea."
+    ]},
+    {h:"Intersectionality", body:[
+      "The American legal scholar Kimberlé Crenshaw introduced the term **[[intersectionality]]** in 1989. It holds that categories such as gender, race, class, age and migration status combine. Together they create experiences that no single category explains.",
+      "Crenshaw showed that US anti-discrimination law treated race and sex as separate categories. A company could hire Black men and white women, and so seem fair on both counts, while hiring almost no Black women. The law could miss discrimination aimed at Black women specifically. The sociologist Patricia Hill Collins later described overlapping systems of power as a “matrix of domination” (*Black Feminist Thought*, 1990).",
+      "**Debate:** combined groups can be small, so measuring them is hard. Some scholars also argue that the idea is now stretched to cover too much."
+    ]},
+    {h:"Finding a hidden gap", body:[
+      {h:"Your turn 2"},
+      "This invented table counts the 60 senior doctors at one hospital by gender and ethnic group.",
+      {table:[
+        ["Gender","Majority ethnic group","Minority ethnic groups"],
+        ["Men","10","20"],
+        ["Women","29","1"]
+      ]},
+      "In your notes, answer:",
+      {ol:[
+        "Do women look under-represented if you check gender alone?",
+        "Do doctors from minority ethnic groups look under-represented if you check ethnicity alone?",
+        "Which group is almost missing?"
+      ]},
+      "The answers are at the start of the next part."
+    ]},
+    {h:"Five lenses on one app", body:[
+      "**Answer to Your turn 2.** (1) Check gender alone: 30 men and 30 women, so women don’t look under-represented. (2) Check ethnicity alone: 39 from the majority group and 21 from minority groups, so minority groups also seem present. (3) Women from minority ethnic groups: only **1** of 60. That gap only appears when you look at the two categories together.",
+      "The lenses work best together. Here is one everyday thing seen through all five.",
+      {fig:'<svg viewBox="0 0 340 450"><path class="d-ink" d="M110 100 L110 140" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M230 100 L230 140" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M110 200 L110 240" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M230 200 L230 240" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><path class="d-ink" d="M170 200 L170 344" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/><text class="s" x="170" y="16" text-anchor="middle">macro lenses: big structures</text><rect class="d-lup" x="6" y="24" width="160" height="76" rx="10" stroke-width="1.5"/><text x="86" y="47" text-anchor="middle">Functionalism</text><text class="s" x="86" y="68" text-anchor="middle">What does it do</text><text class="s" x="86" y="86" text-anchor="middle">for society?</text><rect class="d-rose" x="174" y="24" width="160" height="76" rx="10" stroke-width="1.5"/><text x="254" y="47" text-anchor="middle">Conflict theory</text><text class="s" x="254" y="68" text-anchor="middle">Who gains and</text><text class="s" x="254" y="86" text-anchor="middle">who loses?</text><rect class="d-panel" x="70" y="140" width="200" height="60" rx="14" stroke-width="2"/><text x="170" y="166" text-anchor="middle">Food delivery app</text><text class="s" x="170" y="186" text-anchor="middle">one everyday thing</text><text class="s" x="52" y="228" text-anchor="middle">both levels</text><text class="s" x="288" y="228" text-anchor="middle">both levels</text><rect class="d-gold" x="6" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><text x="86" y="263" text-anchor="middle">Feminist theory</text><text class="s" x="86" y="284" text-anchor="middle">How does gender</text><text class="s" x="86" y="302" text-anchor="middle">shape the work?</text><rect class="d-panel" x="174" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><rect class="d-soft" x="174" y="240" width="160" height="76" rx="10" stroke-width="1.5"/><text x="254" y="263" text-anchor="middle">Intersectionality</text><text class="s" x="254" y="284" text-anchor="middle">How do gender, class</text><text class="s" x="254" y="302" text-anchor="middle">and migration combine?</text><rect class="d-sage" x="60" y="344" width="220" height="76" rx="10" stroke-width="1.5"/><text x="170" y="367" text-anchor="middle">Symbolic interactionism</text><text class="s" x="170" y="388" text-anchor="middle">What do ratings and</text><text class="s" x="170" y="406" text-anchor="middle">messages mean?</text><text class="s" x="170" y="440" text-anchor="middle">micro lens: everyday interaction</text></svg>', alt:"A central box labeled Food delivery app, joined by dashed lines to five lens boxes. Above it are two macro lenses about big structures. They are Functionalism (what does it do for society?) and Conflict theory (who gains and who loses?). Below it are two lenses that work at both levels. They are Feminist theory (how does gender shape the work?) and Intersectionality (how do gender, class and migration combine?). At the bottom is the micro lens about everyday interaction: Symbolic interactionism (what do ratings and messages mean?).", cap:"Five perspectives looking at one everyday thing. Each asks a different question, so each notices different things."}
+    ]},
+    {h:"Five lenses on an algorithm", body:[
+      "Many apps now use an **algorithm**, a set of steps a computer follows, to make decisions. A delivery app may use customer ratings to decide which riders get the best-paid orders. Each lens asks something different about that algorithm:",
+      {list:[
+        "**Functionalism:** what does the rating system do for the platform? It matches orders fast and keeps quality up.",
+        "**Conflict theory:** who gains and who pays? The company saves on managers; riders with low ratings lose income without a human to appeal to.",
+        "**Symbolic interactionism:** what does a star rating mean to customers and riders? A 4-star rating may feel like praise to one customer and like failure to a rider.",
+        "**Feminist theory and intersectionality:** do ratings carry customers’ biases about gender, accent or skin color into pay? When an algorithm learns from biased data, the result is called [[algorithmic-bias|algorithmic bias]]."
+      ]},
+      {h:"Your turn 3"},
+      "Write 3–5 sentences about the star ratings in a ride-hailing app, where passengers rate drivers. Use at least three lenses. Check your answer against this list. A model is at the start of the next part.",
+      {list:[
+        "Names at least three lenses",
+        "Asks or answers one question for each lens you name",
+        "Includes the conflict question: who gains and who pays?",
+        "Ends with why combining the lenses helps"
+      ]}
+    ]},
+    {h:"Common misconceptions", body:[
+      "**Answer to Your turn 3 (a model).** A functionalist would say ratings help the app run: they reward careful drivers and give passengers confidence. A conflict theorist would ask who gains and who pays: the company controls drivers through ratings, while drivers can lose work over one unfair score. A symbolic interactionist would study what a rating means: drivers may hand out water or chat politely to protect their score. An intersectional lens would ask whether drivers with certain accents or skin colors get lower ratings for the same service. Together the lenses show the system’s purpose, its costs and its hidden biases.",
+      {list:[
+        "**“Symbolic interactionism is only about symbols like flags.”** It is about all the meanings people make together, including words, looks and ratings.",
+        "**“Feminist theory is only about women.”** It is about gender, which shapes men’s lives too.",
+        "**“Intersectionality means adding up disadvantages.”** It means categories combine. The result can’t be seen in any one category alone.",
+        "**“An algorithm is neutral because a computer runs it.”** It follows rules and data that people chose, so it can repeat their biases."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"e2u1-l3-x3", after:0, type:"sort", q:"Is each study mainly macro-level or micro-level?", buckets:["Macro-level","Micro-level"], items:[
       {t:"Comparing how welfare systems in 20 countries affect child poverty", b:0, why:"Whole national systems compared across countries: macro."},
       {t:"Observing how strangers negotiate space at a busy bus stop", b:1, why:"Face-to-face interaction between a few people: micro."},
       {t:"Tracing how the share of people living in cities changed over a century", b:0, why:"A long-term, society-wide trend: macro."},
@@ -312,19 +633,33 @@ ICA.addUnit({
       {t:"Analyzing how global trade rules affect farmers in different regions", b:0, why:"Large structures operating across countries: macro."},
       {t:"Studying how friends use humor to settle an argument in a group chat", b:1, why:"Small-group interaction and meaning: micro."}
     ]},
-    {id:"e2u1-l3-x4", type:"mcq", q:"Which critique is most often made of structural functionalism?", options:[
-      {t:"It struggles to explain change and can make inequality look necessary.", ok:true, why:"Right. By focusing on stability and function, it can miss conflict and change, and treat inequality as if it served everyone."},
-      {t:"It focuses so much on conflict that it ignores stability.", why:"That is the usual critique of conflict theory, the opposite perspective."},
-      {t:"It studies only tiny face-to-face interactions.", why:"Functionalism is a macro perspective. That critique fits symbolic interactionism better."},
-      {t:"It refuses to consider institutions such as schools, families or religion.", why:"Institutions are exactly what functionalism analyses."}
+    {id:"e2u1-l3-x1", after:2, type:"sort", q:"Which of this lesson’s lenses does each research question come from most clearly?", buckets:["Symbolic interactionism","Feminist theory"], items:[
+      {t:"How do new members of a gaming group learn what each emoji means there?", b:0, why:"Studying how meanings are learned through everyday interaction is symbolic interactionism."},
+      {t:"Why do women spend more hours on unpaid care than men, even when both work full time?", b:1, why:"Putting gender and the division of care work at the center is a feminist question."},
+      {t:"How do job applicants manage the impression they give in a video interview?", b:0, why:"Managing the impression you give on a “front stage” is Goffman’s dramaturgy. It is part of symbolic interactionism."},
+      {t:"How do school textbooks show men and women at work, and what might children learn from that?", b:1, why:"Looking at how gender roles are shown and taught is a feminist analysis."}
     ]},
-    {id:"e2u1-l3-x5", type:"mcq", q:"Lucía studies a hospital’s promotion data. Women are well represented among senior doctors, and so are doctors from minority ethnic groups, but almost no senior doctors are women from minority ethnic groups. Which concept best explains why she needed to look at the categories together?", options:[
+    {id:"e2u1-l3-x11", after:2, type:"sort", q:"Review from Lesson 4: which lens does each research question come from most clearly?", buckets:["Functionalism","Conflict theory"], items:[
+      {t:"How do national holidays help bind a diverse population together?", b:0, why:"Asking how a practice helps society stay stable and united is a functionalist question."},
+      {t:"Who gains and who loses when a public market becomes a shopping mall?", b:1, why:"Asking who benefits and who pays in a competition for space and resources is conflict theory."},
+      {t:"How does grandparents’ help with children keep households running?", b:0, why:"Asking how an arrangement serves the needs of the wider system is a functionalist question."},
+      {t:"How do employers keep wages low when there are far more applicants than jobs?", b:1, why:"Focusing on power and competition between groups over money is conflict theory."}
+    ]},
+    {id:"e2u1-l3-x5", after:4, type:"mcq", q:"Lucía studies a hospital’s promotion data. Women are well represented among senior doctors, and so are doctors from minority ethnic groups, but almost no senior doctors are women from minority ethnic groups. Which concept best explains why she needed to look at the categories together?", options:[
       {t:"Intersectionality", ok:true, why:"Yes. Looking at gender and ethnicity separately hid a gap that only appears where they combine. This mirrors the problem Crenshaw identified in 1989."},
       {t:"Latent function", why:"A latent function is an unintended consequence of a social pattern. It doesn’t explain why categories must be combined."},
       {t:"Dramaturgy", why:"Dramaturgy is about acting for an audience. It is not about combined categories in data."},
       {t:"Dynamic equilibrium", why:"That functionalist idea is about society staying stable while adjusting. It doesn’t address hidden gaps between categories."}
     ]},
-    {id:"e2u1-l3-x6", type:"spot", q:"Oluwaseun wrote these notes before an exam. Tap each statement that is **wrong**.", ask:"wrong", parts:[
+    {id:"e2u1-l3-x2", after:4, type:"match", q:"Match each concept to the example that shows it.", pairs:[
+      ["Manifest function","A university’s stated aim of teaching students a profession","It is the intended, recognized purpose."],
+      ["Latent function","Students meet their future business partners at university","It’s a real but unintended consequence."],
+      ["Dysfunction","A strict exam system leads many students to drop out and leaves them without qualifications","It has undesirable consequences for how society works."],
+      ["Front stage","A salesclerk’s cheerful greeting to customers","Goffman’s front stage is where we perform for an audience."],
+      ["Backstage","Staff relaxing and joking in the break room","Backstage is out of the audience’s view, where people drop the performance."],
+      ["Intersectionality","Discovering that older migrant women face barriers that older people, migrants or women as a whole don’t face","It reveals experiences produced by the combination of categories."]
+    ]},
+    {id:"e2u1-l3-x6", after:4, type:"spot", q:"Oluwaseun wrote these notes before an exam. Tap each statement that is **wrong**.", ask:"wrong", parts:[
       {t:"Functionalism asks how parts of society contribute to stability.", flag:false, why:"Correct: that is its central question."},
       " ",
       {t:"Conflict theory asks who benefits and who pays.", flag:false, why:"Correct: competition for limited resources is its focus."},
@@ -339,69 +674,96 @@ ICA.addUnit({
       " ",
       {t:"Each perspective notices different things, so they are often used together.", flag:false, why:"Correct. The perspectives complement each other."}
     ]},
-    {id:"e2u1-l3-x7", type:"mcq", q:"A town’s annual music festival brings in tourists, but some long-time residents complain they’ve been priced out of the town center. Which pair of lenses fits this description best?", options:[
-      {t:"Functionalism for the festival’s benefits to the town, and conflict theory for who is being priced out", ok:true, why:"Right. The benefits to the economy and community are functionalist observations; the question of who gains and who loses is conflict theory."},
-      {t:"Symbolic interactionism for both parts", why:"Interactionism could study what the festival means to people. But the description is about economic benefits and who is priced out."},
-      {t:"Dramaturgy for the tourism, and intersectionality for the prices", why:"Neither fits well. Nothing here is about impression management or combined categories."},
-      {t:"No sociological lens applies to festivals", why:"Every perspective can analyze festivals; they’re rich social events."}
-    ]},
-    {id:"e2u1-l3-x8", type:"explain", q:"Choose a new example: a city’s football stadium. Explain what a functionalist, a conflict theorist and a symbolic interactionist would each ask about it, and why sociologists combine lenses instead of choosing one ‘true’ view.", size:"3–4 sentences", model:"A functionalist would ask what the stadium does for the city as a whole. It has manifest functions such as entertainment and jobs, and latent ones such as giving strangers a shared identity. A conflict theorist would ask who benefits and who pays: who can afford tickets, who profits, and whose homes or taxes made way for it. A symbolic interactionist would study the meanings people make in interaction. One example is what the team’s colors and chants mean to fans. Each lens shows something the others hide, so researchers combine them.", points:["Gives a functionalist question about what the stadium does for the whole", "Gives a conflict question about who benefits and who pays", "Gives an interactionist question about meanings made in interaction", "Explains that each lens shows something the others miss"]}
+    {id:"e2u1-l3-x8", after:6, type:"explain", q:"Choose a new example: a city’s football stadium. Explain what a functionalist, a conflict theorist and a symbolic interactionist would each ask about it, and why sociologists combine lenses instead of choosing one ‘true’ view.", size:"3–4 sentences", model:"A functionalist would ask what the stadium does for the city as a whole. It has manifest functions such as entertainment and jobs, and latent ones such as giving strangers a shared identity. A conflict theorist would ask who benefits and who pays: who can afford tickets, who profits, and whose homes or taxes made way for it. A symbolic interactionist would study the meanings people make in interaction. One example is what the team’s colors and chants mean to fans. Each lens shows something the others hide, so researchers combine them.", points:["Gives a functionalist question about what the stadium does for the whole", "Gives a conflict question about who benefits and who pays", "Gives an interactionist question about meanings made in interaction", "Explains that each lens shows something the others miss"]}
    ],
    apply:{intro:"Use the lenses on things in your own life. These are observation and reflection tasks; keep them respectful and don’t record anyone.", tasks:[
-     {t:"Five lenses on one familiar thing", how:["Choose something ordinary from your life: a local market, a family group chat, a sports club, a religious festival, a school.","Write one question about it for each lens. The lenses are functionalism, conflict theory, symbolic interactionism, feminist theory and intersectionality.","Answer two of your questions briefly from what you already know.","Note which lens taught you something new."], write:"The thing I chose… My five questions… Two short answers… The most surprising lens…"},
-     {t:"Your own front stage and backstage", how:["Over one day, notice moments when you are on a “front stage” (at work, in class, on a call, posting online) and moments when you are “backstage”.","For two front-stage moments, note what you did to manage the impression you gave: clothes, words, tone, timing.","Reflect only on yourself; don’t write about other people’s private behavior."], write:"Front-stage moment 1… What I did… Front-stage moment 2… Backstage…"},
-     {t:"Manifest, latent and dysfunctional", how:["Choose an institution or event. Examples are a wedding, a national holiday, a school uniform rule or a community sports league.","List its manifest functions (what it’s meant to do).","List at least two latent functions (unintended effects, good or bad).","List one possible dysfunction, and who it affects."], write:"Institution or event… Manifest… Latent… Dysfunction, and who it affects…"}
-   ], proof:"Three things. First, five lens questions about one familiar thing. Second, reflections on your own front-stage and backstage behavior. Third, a list of manifest functions, latent functions and a dysfunction for one institution or event."},
+     {t:"Five lenses on one familiar thing", how:["Choose something ordinary from your life: a local market, a family group chat, a sports club, a religious festival, a school.","Write one question about it for each of the five lenses from this lesson and Lesson 4.","Answer two of your questions briefly from what you already know.","Note which lens taught you something new."], write:"The thing I chose… My five questions… Two short answers… The most surprising lens…"},
+     {t:"Your own front stage and backstage", how:["Over one day, notice moments when you are on a “front stage” (at work, in class, on a call, posting online) and moments when you are “backstage”.","For two front-stage moments, note what you did to manage the impression you gave: clothes, words, tone, timing.","Reflect only on yourself; don’t write about other people’s private behavior."], write:"Front-stage moment 1… What I did… Front-stage moment 2… Backstage…"}
+   ], proof:"Two things. First, five lens questions about one familiar thing, with two short answers. Second, reflections on your own front-stage and backstage behavior."},
    read:[
-     {book:"soc", where:"Chapter 1, Section 1.3 “Theoretical Perspectives in Sociology” (on LibreTexts: 1.4 “Theoretical Perspectives”)", note:"Includes the comparison table of perspectives and the “Farming and Locavores” example applying all three classic lenses to food. Intersectionality isn’t covered there; this lesson adds it."}
+     {book:"soc", where:"Chapter 1, Section 1.3 “Theoretical Perspectives in Sociology” (on LibreTexts: 1.4 “Theoretical Perspectives”)", note:"Read the parts on symbolic interactionism and the comparison table. Intersectionality isn’t covered there; this lesson adds it."}
    ]
   },
-  /* ===================== LESSON 4 ===================== */
-  {id:"e2u1-l4", title:"How sociologists know things", minutes:55,
-   hook:{q:"Through the year, ice cream sales and sunscreen sales rise and fall together. What is the best explanation?", options:["Eating ice cream makes people want sunscreen","People who buy sunscreen treat themselves to ice cream","Hot weather drives both","Shops display them side by side"], answer:2, reveal:"**Hot weather drives both.** Two things can move together without either causing the other. That happens when a hidden third variable pushes them both: a [[spurious-correlation|spurious correlation]]. This lesson shows how researchers tell [[correlation]] from [[causation]] and measure ideas carefully enough to test them."},
+  /* ===================== LESSON 6 · Hypotheses, variables and measurement ===================== */
+  {id:"e2u1-l4", title:"Hypotheses, variables and measurement", minutes:65,
+   hook:{q:"A researcher wants to find out whether loneliness is rising among older people. What must she decide before she can count anything?", options:["Which answer she hopes to find","Exactly how she will measure loneliness","Which newspaper will publish her results","Nothing: loneliness is obvious when you see it"], answer:1, reveal:"**How she will measure it.** Loneliness can’t be counted until it is turned into something concrete, such as the number of conversations a person had last week. That step is called an [[operational-definition|operational definition]]. This lesson shows how a vague question becomes something evidence can test."},
    goals:[
-     "Describe the six steps of the scientific method as sociologists use it",
-     "Write a testable hypothesis and identify its independent and dependent variables",
-     "Turn an abstract concept into an operational definition",
-     "Explain why correlation doesn’t prove causation, and tell reliability from validity",
-     "Describe the interpretive framework and the debate about value neutrality"
+     "Put the six steps of research in order",
+     "Write a testable hypothesis and name its independent and dependent variables",
+     "Turn an idea into an operational definition, and say what it leaves out",
+     "Tell reliability from validity, and work out a simple agreement percentage"
    ],
-   guide:true,
    learn:[
-    {h:"Before you read", body:[
-      "Section 2.1 explains how sociologists turn a question into research. It covers the scientific method, variables and measurement, and the interpretive alternative. The start of Section 2.3 adds Weber’s ideal of value neutrality. Together they answer one question: what makes a claim about society trustworthy?",
-      {look:[
-        "What are the six steps of the scientific method, in the book’s order? (2.1)",
-        "What are independent and dependent variables? Why do researchers need operational definitions? (2.1)",
-        "How does the book define reliability and validity? (2.1)",
-        "How does the interpretive framework differ from the scientific method, and what did Weber mean by value neutrality? (2.1, 2.3)"
-      ]}
-    ]},
-    {h:"The big ideas", body:[
-      {list:[
-        "Sociology tests ideas against [[empirical-evidence|empirical evidence]]. The book’s six steps: ask a question, review the literature, formulate a hypothesis, design and conduct a study, draw conclusions, report results. Findings raise new questions, so the process is a cycle. (2.1)",
-        "A [[hypothesis]] is a testable statement about how [[variable|variables]] are related. Evidence must be able to show it is wrong. The [[independent-variable|independent variable]] is the presumed cause and the [[dependent-variable|dependent variable]] the effect. Rewrite it as “if X changes, Y changes”. In “night-shift workers report more health problems”, shift type is X and health problems are Y. (2.1)",
-        "An [[operational-definition|operational definition]] says exactly how an abstract idea will be measured. For example, “social isolation” can be the number of conversations a person had last week, not “feeling isolated”. Clear definitions let others repeat a study. But every definition leaves something out. (2.1)",
-        "[[reliability|Reliability]] is consistency: would a repeat of the study give the same results? [[validity|Validity]] is whether it measures what it is meant to. A scale that always reads 2 kg heavy is reliable but not valid. Counting weekly service attendance undercounts religiosity in faiths without weekly gatherings: a validity problem. (2.1)",
-        "A [[correlation]] means two variables change together, in the same direction (positive) or opposite directions (negative). [[causation|Causation]] means one actually changes the other. Claiming cause needs association, time order (does volunteering make people happy, or do happy people volunteer?) and no better explanation. A hidden third variable driving both creates a [[spurious-correlation|spurious correlation]]. (beyond the book)",
-        "The [[interpretive-framework|interpretive framework]] seeks to understand social worlds from participants’ point of view. It often starts without a hypothesis and produces descriptive, narrative results. It grows from Weber’s verstehen. Critical sociology goes further. It aims to expose inequality and help change it. (2.1)",
-        "Weber’s [[value-neutrality|value neutrality]] means staying fair while doing and explaining research. It also means reporting all important findings, even those that go against your own views. Many sociologists doubt that full objectivity is possible. So they rely on openness about methods, peer review and replication. (2.3)"
-      ]}
-    ]},
-    {h:"Picture it", body:[
+    {h:"From a question to a study", body:[
+      {lead:"Sociology tests ideas against evidence that other people can check."},
+      "Information that comes from watching, measuring or testing is called **[[empirical-evidence|empirical evidence]]**. “I feel that…” is not empirical evidence. “In 40 interviews, 31 people said…” is.",
+      "The course textbook describes research as six steps:",
+      {ol:[
+        "Ask a question or find a research topic.",
+        "Review the literature: find out what earlier studies found.",
+        "Form a hypothesis (explained below).",
+        "Design and carry out a study.",
+        "Draw conclusions from the data.",
+        "Report the results, with the methods, so others can check them."
+      ]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u1-l4-rca" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="14" y="12" width="140" height="54" rx="10" stroke-width="1.5"/><text x="84" y="35" text-anchor="middle">1 Ask a</text><text x="84" y="53" text-anchor="middle">question</text><rect class="d-lup" x="14" y="102" width="140" height="54" rx="10" stroke-width="1.5"/><text x="84" y="125" text-anchor="middle">2 Review the</text><text x="84" y="143" text-anchor="middle">literature</text><rect class="d-gold" x="14" y="192" width="140" height="54" rx="10" stroke-width="1.5"/><text x="84" y="215" text-anchor="middle">3 Form a</text><text x="84" y="233" text-anchor="middle">hypothesis</text><rect class="d-sage" x="186" y="192" width="140" height="54" rx="10" stroke-width="1.5"/><text x="256" y="215" text-anchor="middle">4 Design and</text><text x="256" y="233" text-anchor="middle">conduct</text><rect class="d-sage" x="186" y="102" width="140" height="54" rx="10" stroke-width="1.5"/><text x="256" y="125" text-anchor="middle">5 Draw</text><text x="256" y="143" text-anchor="middle">conclusions</text><rect class="d-rose" x="186" y="12" width="140" height="54" rx="10" stroke-width="1.5"/><text x="256" y="35" text-anchor="middle">6 Report</text><text x="256" y="53" text-anchor="middle">results</text><path class="d-ink" d="M84 68 L84 99" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><path class="d-ink" d="M84 158 L84 189" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><path class="d-ink" d="M156 219 L183 219" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><path class="d-ink" d="M256 190 L256 159" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><path class="d-ink" d="M256 100 L256 69" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><path class="d-ink" d="M184 39 L157 39" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-rca)"/><text class="s" x="170" y="272" text-anchor="middle">Results raise new questions,</text><text class="s" x="170" y="290" text-anchor="middle">so the process is a cycle</text></svg>', alt:"Six boxes arranged in a loop with arrows. Down the left side: 1 Ask a question, 2 Review the literature, 3 Form a hypothesis. Across to the right side and up: 4 Design and conduct, 5 Draw conclusions, 6 Report results. Then back across the top to 1. Below: results raise new questions, so the process is a cycle.", cap:"The research cycle. Findings feed new questions, so research rarely ends at step 6."},
-      {fig:'<svg viewBox="0 0 340 302"><defs><marker id="e2u1-l4-tva" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="80" y="8" width="180" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Hot weather</text><text class="s" x="170" y="50" text-anchor="middle">the hidden third variable</text><rect class="d-lup" x="6" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="66" y="191" text-anchor="middle">Ice cream</text><text x="66" y="208" text-anchor="middle">sales</text><rect class="d-lup" x="214" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="274" y="191" text-anchor="middle">Sunscreen</text><text x="274" y="208" text-anchor="middle">sales</text><path class="d-ink" d="M130 64 L72 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><path class="d-ink" d="M210 64 L268 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><text class="s" x="92" y="112" text-anchor="end">causes</text><text class="s" x="248" y="112">causes</text><path class="d-rose" d="M130 193 L210 193" stroke-width="2" fill="none" stroke-dasharray="6 5"/><text class="s" x="170" y="184" text-anchor="middle">correlated</text><text class="s" x="170" y="244" text-anchor="middle">but neither causes the other</text><text class="s" x="170" y="276" text-anchor="middle">Example adapted from the</text><text class="s" x="170" y="293" text-anchor="middle">Australian Bureau of Statistics</text></svg>', alt:"Hot weather at the top, labeled the hidden third variable, has arrows labeled causes pointing down to Ice cream sales and to Sunscreen sales. A dashed line between the two sales boxes is labeled correlated but neither causes the other.", cap:"A spurious correlation. The two sales figures move together because both respond to the weather."}
+      {ex:"1. Question: Do people in tall apartment blocks know fewer of their neighbors than people in houses?\n2. Literature: earlier studies on building type and friendship.\n3. Hypothesis: people in buildings with more than 10 floors know fewer neighbors by name.\n4. Study: a survey of 600 residents in both kinds of housing.\n5. Conclusion: the data support it, or they don’t.\n6. Report: results and methods, so others can repeat the study.", label:"Worked example: the six steps"}
     ]},
-    {h:"Key terms", body:[
-      {terms:["empirical-evidence","hypothesis","independent-variable","dependent-variable","operational-definition","reliability","validity","correlation","causation","spurious-correlation","interpretive-framework","value-neutrality"]}
+    {h:"Hypotheses and variables", body:[
+      "A **[[variable]]** is a characteristic that can differ between people, groups or times: age, income, trust, hours of sleep.",
+      "A **[[hypothesis]]** is a testable statement about how two or more variables are related. Evidence must be able to show it is wrong. “Life is hard” isn’t a hypothesis. “Workers on night shifts report more health problems than day workers” is: a survey could show it is false.",
+      "Hypotheses have two kinds of variable:",
+      {list:[
+        "The **[[independent-variable|independent variable]]** is the presumed cause: the X in “if X changes, Y changes”.",
+        "The **[[dependent-variable|dependent variable]]** is the presumed effect: the Y. It *depends* on X."
+      ]},
+      {ex:"Hypothesis: Workers on night shifts report more health problems than day workers.\n\nRewrite it: if shift type changes, health problems change.\nIndependent variable (X): shift type, night or day.\nDependent variable (Y): number of health problems reported.", label:"Worked example: finding X and Y"},
+      {h:"Your turn 1"},
+      "In your notes, write the independent and dependent variable for each hypothesis. The answers are at the start of the next part.",
+      {ol:[
+        "Students who sleep more than 8 hours get higher test scores.",
+        "The longer migrants have lived in a city, the more local friends they have.",
+        "Towns with more bus routes have fewer car accidents."
+      ]}
     ]},
-    {h:"Beyond the book", body:[
-      {beyond:"The book barely discusses correlation and causation, so the big ideas add them. The Australian Bureau of Statistics’ example: ice cream and sunscreen sales rise together because hot weather drives both. Experiments are the strongest test of cause, because the researcher changes X and keeps other things equal (Lesson 5). To compare places of different sizes, use **rates**, not raw counts: rate = events ÷ population × 100,000. So 12 thefts among 40,000 people is 30 per 100,000, higher than 30 thefts among 150,000 (20 per 100,000); Durkheim compared suicide rates for the same reason. When reading a news claim, also watch for samples that choose themselves (an online poll on a pet-care website). And watch for overgeneralization (“everyone everywhere”)."},
-      {fix:"Two slips in Section 2.1. Table 2.1 lists “Observation” as the independent variable for “the greater the amount of media coverage, the higher the public awareness”. In fact the independent variable is the amount of media coverage. And one sentence says reliability makes it likely that what happens to one person will happen to everyone in a group. That describes generalizability. Reliability means consistency: a repeated study gets the same results, as the book’s own definition says."}
+    {h:"Operational definitions", body:[
+      "**Answer to Your turn 1.** (1) Independent: hours of sleep. Dependent: test scores. (2) Independent: years lived in the city. Dependent: number of local friends. (3) Independent: number of bus routes. Dependent: number of car accidents.",
+      "Many ideas in sociology can’t be seen or touched: trust, isolation, community spirit. To measure one, a researcher writes an **[[operational-definition|operational definition]]**. It says exactly how the idea will be measured.",
+      {ex:"Idea: social isolation.\n\nVague: “feeling isolated”.\nOperational: “the number of times in the past week the person had a conversation, in person or by phone, with family, friends or neighbors”.", label:"Worked example: from an idea to a measure"},
+      "A clear definition lets other people repeat the study and compare results. But every definition leaves something out. Counting conversations misses a person who talks to many people every day and still feels alone.",
+      {h:"Your turn 2"},
+      "In your notes, write two different operational definitions of **community spirit** in a neighborhood. For each, write one thing it leaves out. A model is at the start of the next part."
+    ]},
+    {h:"Reliability and validity", body:[
+      "**Answer to Your turn 2 (a model).** (a) “The share of households that took part in a local event in the past year.” It leaves out people who help neighbors privately, at home. (b) “Answers to the survey question ‘If you needed help, how many neighbors could you ask?’” It leaves out what people actually do, since it records only what they say. Any definition you could count, with an honest weakness, fits.",
+      "Two words describe how good a measure is:",
+      {list:[
+        "**[[reliability|Reliability]]** is consistency. Does the measure give the same result when it is repeated, or used by a different researcher?",
+        "**[[validity|Validity]]** is accuracy. Does the measure capture what it is meant to measure?"
+      ]},
+      {table:[
+        ["Example","Reliable?","Valid?"],
+        ["A scale that always shows 2 kg too much","Yes: same error every time","No: never the true weight"],
+        ["Counting weekly service visits to measure how religious people are","Can be","No: misses faiths without weekly gatherings"],
+        ["Two coders who disagree about half the interview codes","No","Unclear until they agree"]
+      ]},
+      "When two people code the same material, researchers check how often they agree. **Percentage agreement** = agreements ÷ items × 100.",
+      {h:"Your turn 3"},
+      "Two students coded 20 TV ads: does each ad show a woman in a position of authority? They agreed on 14 ads and disagreed on 6. Work out their percentage agreement. Use a calculator, or open the Formula Lab practice sheet (tap **Clear the sheet** twice if it isn’t empty), type `=14/20*100` in A1 and tap **Enter**. Then say in your notes whether this is a reliability or a validity problem, and one fix. The answer is at the start of the next part.",
+      {lab:"practice", t:"Your turn 3: percentage agreement (practice sheet)"}
+    ]},
+    {h:"Common misconceptions", body:[
+      "**Answer to Your turn 3.** 14 ÷ 20 × 100 = **70%**. The coders don’t give the same result, so it is a **reliability** problem. A fix: first write a precise operational definition, such as “shown giving orders, or with a job title such as manager”. Then practice on a few ads and code again.",
+      {list:[
+        "**“A hypothesis is a guess.”** It is a precise, testable statement that evidence could show to be wrong.",
+        "**“If a measure is consistent, it must be accurate.”** A scale can be wrong by the same amount every time: reliable but not valid.",
+        "**“Operational definitions capture the whole idea.”** They capture one measurable part, so researchers say what they leave out."
+      ]},
+      {fix:"Only for readers of the course textbook: its Section 2.1 has two slips. (1) Table 2.1 gives “Observation” as the independent variable for “the greater the amount of media coverage, the higher the public awareness”. The independent variable is really the amount of media coverage. (2) One sentence says reliability makes it likely that what happens to one person will happen to everyone in a group. That describes whether a finding applies to a wider group, which is called generalizability. Reliability means consistency: a repeated study gets the same results, as the book’s own definition says."}
     ]}
    ],
    try:[
-    {id:"e2u1-l4-x1", type:"order", q:"Put the steps of the scientific method, as your textbook lists them, in order.", items:[
+    {id:"e2u1-l4-x1", after:0, type:"order", q:"Put the steps of the scientific method, as your textbook lists them, in order.", items:[
       {t:"Ask a question or find a research topic", why:"Research starts with a question that evidence can answer."},
       {t:"Review the literature", why:"Next, find out what is already known so you can build on it."},
       {t:"Formulate a hypothesis", why:"With the literature in mind, state a testable prediction."},
@@ -409,13 +771,126 @@ ICA.addUnit({
       {t:"Draw conclusions", why:"Analyze the data to see whether it supports the hypothesis."},
       {t:"Report results", why:"Finally, share findings and methods so others can check and build on them."}
     ]},
-    {id:"e2u1-l4-x2", type:"match", q:"Match each hypothesis to its **independent** variable (the presumed cause).", pairs:[
+    {id:"e2u1-l4-x2", after:1, type:"match", q:"Match each hypothesis to its **independent** variable (the presumed cause).", pairs:[
       ["Workers on night shifts report more health problems than day workers.","Shift type (night or day)","Shift type is what differs between the groups and is presumed to cause the health differences."],
       ["The more languages a city’s schools teach, the more tolerant its students are of other cultures.","Number of languages taught","The number of languages is thought to affect tolerance, the dependent variable."],
       ["People who live closer to a park visit it more often.","Distance from the park","Distance is presumed to affect how often people visit."],
       ["Households with fast internet are more likely to have someone working from home.","Internet speed","Internet speed is the presumed cause; working from home is the effect."]
     ]},
-    {id:"e2u1-l4-x3", type:"spot", q:"Read this news report. Tap each part that contains a **reasoning or research flaw**.", ask:"a flaw", parts:[
+    {id:"e2u1-l4-x7", after:2, type:"mcq", q:"Megumi, a nurse, wants to study whether “social isolation” affects the health of older adults. Which is the best operational definition of social isolation?", options:[
+      {t:"The number of times in the past week a person had a conversation, in person or by phone, with family, friends or neighbors", ok:true, why:"Yes. It’s concrete, countable and repeatable, so others can use the same measure and compare results."},
+      {t:"Feeling isolated", why:"That just repeats the concept without saying how to measure it."},
+      {t:"Being old", why:"Age is a different variable. Many older people are not isolated."},
+      {t:"Whatever the interviewer thinks after meeting the person", why:"That depends on each interviewer’s judgment, so it wouldn’t be reliable or easy to repeat."}
+    ]},
+    {id:"e2u1-l4-x5", after:3, type:"sort", q:"Is each problem mainly about reliability or about validity?", buckets:["Reliability problem (inconsistent results)","Validity problem (measures the wrong thing)"], items:[
+      {t:"Two researchers code the same interviews and disagree about half of the codes.", b:0, why:"The measurement isn’t consistent between coders, so results wouldn’t replicate: reliability."},
+      {t:"A study measures “health” only by counting doctor visits, although people who can’t afford a doctor visit less.", b:1, why:"Doctor visits show access and money as well as health. So the measure doesn’t capture health accurately. This is a validity problem."},
+      {t:"A question’s wording is so vague that people give different answers to it on Monday and Friday.", b:0, why:"The same people give inconsistent answers to the same question: reliability."},
+      {t:"A test of “intelligence” uses words that are familiar mostly to children from one region.", b:1, why:"It partly measures how well a child knows a dialect or culture, not intelligence. This is a validity problem."},
+      {t:"A survey measures “happiness at work” by asking about salary.", b:1, why:"Salary isn’t the same thing as happiness at work: validity."},
+      {t:"A counting tool gives different totals each time it processes the same files.", b:0, why:"Inconsistent results from identical input: reliability."}
+    ]}
+   ],
+   apply:{intro:"Practice thinking like a researcher with material from everyday life.", tasks:[
+     {t:"Operationalize a concept", how:["Choose an abstract idea: digital skills, work–life balance, trust in neighbors.","Write three different operational definitions for it.","For each, note one reliability concern and one validity concern."], write:"Concept… Definition 1… Definition 2… Definition 3… Reliability and validity concerns…"},
+     {t:"Write a testable hypothesis about your area", how:["Pick something you’ve noticed in your community, such as which streets have more people out walking in the evening.","Write a hypothesis, then name the independent and dependent variables.","Say how you would measure each variable, and what result would show your hypothesis is wrong."], write:"Hypothesis… Independent variable… Dependent variable… How I would measure them… What would show I am wrong…"}
+   ], proof:"Two things. First, three operational definitions of one concept, with their weaknesses. Second, a testable hypothesis with its variables and a way it could be shown wrong."},
+   read:[
+     {book:"soc", where:"Chapter 2, Section 2.1 “Approaches to Sociological Research” (on LibreTexts: 2.2)", note:"Covers the six steps of the scientific method, variables, operational definitions, reliability and validity."}
+   ]
+  },
+  /* ===================== LESSON 7 · Correlation, cause and rates ===================== */
+  {id:"e2u1-l8", title:"Correlation, cause and rates", minutes:70,
+   hook:{q:"Through the year, ice cream sales and sunscreen sales rise and fall together. What is the best explanation?", options:["Eating ice cream makes people want sunscreen","People who buy sunscreen treat themselves to ice cream","Hot weather drives both","Shops display them side by side"], answer:2, reveal:"**Hot weather drives both.** Two things can move together without either causing the other. That happens when a hidden third variable pushes them both: a [[spurious-correlation|spurious correlation]]. This lesson shows how to tell [[correlation]] from [[causation]], and how to compare places fairly with rates."},
+   goals:[
+     "Say what a correlation is, positive or negative",
+     "Use three tests to judge a claim that one thing causes another",
+     "Rewrite a headline so that it reports a correlation accurately",
+     "Work out a rate per 100,000 and compare two places"
+   ],
+   learn:[
+    {h:"When two things move together", body:[
+      {lead:"Lesson 6 turned ideas into variables. Now: what does it mean when two variables move together?"},
+      "A **[[correlation]]** is a relationship in which two variables change together.",
+      {list:[
+        "**Positive correlation:** both go up together, or down together. Example: across a year, hours of daylight and time spent outdoors.",
+        "**Negative correlation:** one goes up as the other goes down. Example: the more hours a student works for pay, the fewer hours they sleep."
+      ]},
+      "Correlations are useful. They tell researchers where to look. But a correlation alone doesn’t say *why* two things move together."
+    ]},
+    {h:"Three tests for cause", body:[
+      "**[[causation|Causation]]** means a change in one variable actually produces a change in another. To claim cause, researchers look for three things:",
+      {ol:[
+        "**Association:** the two variables really do change together.",
+        "**Time order:** the cause comes before the effect. Does volunteering make people happier, or are happy people more likely to volunteer?",
+        "**No better explanation:** no hidden third variable explains both."
+      ]},
+      "When a hidden third variable drives both, the correlation is **[[spurious-correlation|spurious]]**. A third variable like this is also called a **[[confounder]]**.",
+      {fig:'<svg viewBox="0 0 340 302"><defs><marker id="e2u1-l4-tva" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="80" y="8" width="180" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Hot weather</text><text class="s" x="170" y="50" text-anchor="middle">the hidden third variable</text><rect class="d-lup" x="6" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="66" y="191" text-anchor="middle">Ice cream</text><text x="66" y="208" text-anchor="middle">sales</text><rect class="d-lup" x="214" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="274" y="191" text-anchor="middle">Sunscreen</text><text x="274" y="208" text-anchor="middle">sales</text><path class="d-ink" d="M130 64 L72 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><path class="d-ink" d="M210 64 L268 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><text class="s" x="92" y="112" text-anchor="end">causes</text><text class="s" x="248" y="112">causes</text><path class="d-rose" d="M130 193 L210 193" stroke-width="2" fill="none" stroke-dasharray="6 5"/><text class="s" x="170" y="184" text-anchor="middle">correlated</text><text class="s" x="170" y="244" text-anchor="middle">but neither causes the other</text><text class="s" x="170" y="276" text-anchor="middle">Example adapted from the</text><text class="s" x="170" y="293" text-anchor="middle">Australian Bureau of Statistics</text></svg>', alt:"Hot weather at the top, labeled the hidden third variable, has arrows labeled causes pointing down to Ice cream sales and to Sunscreen sales. A dashed line between the two sales boxes is labeled correlated but neither causes the other.", cap:"A spurious correlation. The two sales figures move together because both respond to the weather."},
+      {ex:"Finding: neighborhoods with more cafés have lower crime rates.\n\nAssociation: yes.\nTime order: unclear. Did cafés come first, or did cafés open where crime was already low?\nThird variable: neighborhood wealth may bring both more cafés and less recorded crime.\n\nVerdict: a correlation, not proof of cause.", label:"Worked example: the three tests"},
+      {h:"Your turn 1"},
+      "A news story says: “Children who eat dinner with their family most days get better grades.” In your notes, write (a) one explanation where the direction runs the other way, and (b) one possible third variable. Models are at the start of the next part."
+    ]},
+    {h:"Writing accurate claims", body:[
+      "**Answer to Your turn 1 (models).** (a) Other direction: children who already do well at school may be happier to sit and talk at family meals. (b) Third variable: parents with regular working hours may have time both for family dinners and for helping with homework. Family income could also drive both.",
+      "Experiments are the strongest test of cause, because the researcher changes one thing and keeps other things the same (Lesson 9). Most social research can’t do that, so careful writers choose their words.",
+      {table:[
+        ["Says more than the evidence","Accurate for a correlation"],
+        ["“Pets make people happier”","“Pet owners report higher happiness”"],
+        ["“Parks cut heart disease”","“Towns with more parks have lower rates of heart disease”"],
+        ["“This proves…”","“This study found a link between…”"]
+      ]},
+      {h:"Your turn 2"},
+      "Rewrite these two headlines so that they report a correlation accurately. Write them in your notes. Models are at the start of the next part.",
+      {ol:[
+        "“Coffee makes you live longer”",
+        "“Playing sport as a child leads to a higher salary”"
+      ]}
+    ]},
+    {h:"Compare rates, not counts", body:[
+      "**Answer to Your turn 2 (models).** (1) “Coffee drinkers lived longer on average in one study.” (2) “Adults who played sport as children earn more on average, a study finds.” Good rewrites say “linked to”, “on average” or “a study found”, and don’t claim cause.",
+      "Another common trap is comparing **counts** between places of different sizes. A big city will usually have more thefts than a small town, simply because more people live there. To compare fairly, use a **rate**: the number of events for a fixed number of people.",
+      {ex:"rate = events ÷ population × 100,000\n\nTown A: 9 thefts, 20,000 residents\n9 ÷ 20,000 × 100,000 = 45 per 100,000\n\nTown B: 35 thefts, 140,000 residents\n35 ÷ 140,000 × 100,000 = 25 per 100,000\n\nTown B has more thefts. Town A has the higher rate.", label:"Worked example: a rate per 100,000", mono:true},
+      "Durkheim compared suicide **rates** for the same reason (Lesson 3). Rates can also use other bases, such as per 1,000 people or a percentage (per 100). The base must be stated.",
+      {h:"Your turn 3"},
+      "The case: Town C had 45 burglaries and 90,000 residents. Town D had 60 burglaries and 200,000 residents. In your notes, write both rates per 100,000, and which town has the higher risk per resident. The answer is at the start of the next part.",
+      "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=45/90000*100000` and tap **Enter**. In A2 type `=60/200000*100000`. Use your browser’s Back button to return.",
+      {lab:"practice", t:"Your turn 3: two rates per 100,000 (practice sheet)"}
+    ]},
+    {h:"Reading a claim like a sociologist", body:[
+      "**Answer to Your turn 3.** Town C: 45 ÷ 90,000 × 100,000 = **50 per 100,000**. Town D: 60 ÷ 200,000 × 100,000 = **30 per 100,000**. Town D has more burglaries, but Town C has the higher risk per resident.",
+      "When you read a claim about society, ask five questions:",
+      {list:[
+        "**Who was studied, and how were they chosen?** Suppose a pet-care website runs an online poll. The people who choose to answer are probably keen pet owners, so they may not represent anyone else. Lesson 8 explains how to choose people well.",
+        "**Counts or rates?** Bigger places have bigger counts.",
+        "**Correlation or cause?** Check time order and third variables.",
+        "**How was it measured?** Look for the operational definition (Lesson 6).",
+        "**How far does it reach?** One study of one group can’t prove something about “everyone everywhere”. Claiming that it does is called **overgeneralization**."
+      ]},
+      {h:"Common misconceptions"},
+      {list:[
+        "**“Correlation means nothing.”** It is useful evidence and often the first step. It just doesn’t prove cause alone.",
+        "**“A bigger number means a bigger problem.”** Not until you divide by the population.",
+        "**“A large sample proves cause.”** Size makes a correlation more trustworthy, not causal."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"e2u1-l4-x6", after:1, type:"mcq", q:"A study finds that neighborhoods with more cafés have lower crime rates. Ana concludes that opening cafés reduces crime. What is the most important thing she has overlooked?", options:[
+      {t:"A third variable, such as neighborhood wealth, may explain both.", ok:true, why:"Right. Wealthier areas may attract cafés and also have lower recorded crime for many other reasons. The correlation may be spurious."},
+      {t:"The sample of neighborhoods was too large.", why:"A larger sample generally makes a correlation more trustworthy, not less. The problem is reading it as cause."},
+      {t:"Correlations can never tell researchers anything useful about crime.", why:"Correlations are useful evidence and often the first step. They just don’t prove cause on their own."},
+      {t:"Crime and cafés can’t be measured.", why:"Both can be measured, with care. Measurement isn’t the main issue here."}
+    ]},
+    {id:"e2u1-l4-x8", after:1, type:"explain", q:"A school finds that students who eat breakfast get higher grades, and announces that ‘breakfast causes better grades’. Explain why this correlation doesn’t prove cause, using the three things needed to claim causation.", size:"3–5 sentences", hint:"Association, time order, and no better explanation.", model:"The finding shows a correlation: breakfast and grades change together. To claim cause, you need three things. The first, association, is there. The second is time order: did students’ grades rise after they started eating breakfast, or were they already higher before? The third is no better explanation. A hidden third variable, such as family income or a stable home routine, could drive both breakfast and grades, which would make the link spurious. Until these are ruled out, the school should say breakfast is linked to higher grades, not that it causes them.", points:["Calls the finding a correlation", "Raises time order or reverse direction", "Names a possible third variable that could drive both", "Says what claim the evidence does support"]},
+    {id:"e2u1-l4-x4", after:3, type:"number", q:"Town A has 12 reported bicycle thefts a year and 40,000 residents. Town B has 30 thefts and 150,000 residents. What is Town A’s rate of bicycle theft **per 100,000 residents**?", answer:30, tol:0.5, unit:"per 100,000", why:"Rate = (events ÷ population) × 100,000 = (12 ÷ 40,000) × 100,000 = 0.0003 × 100,000 = 30 per 100,000. (Town B: 30 ÷ 150,000 × 100,000 = 20 per 100,000.) So although Town B has more thefts in total, Town A has the higher rate. This is why Durkheim compared rates, not raw numbers.", wrongs:[
+      {v:0.0003, tol:0.00005, why:"That’s 12 ÷ 40,000, the rate per person. Multiply by 100,000 to express it per 100,000 residents."},
+      {v:3, tol:0.1, why:"That’s the rate per 10,000 residents. The question asks per 100,000, which is ten times bigger."},
+      {v:3333, tol:2, why:"You divided the population by the number of thefts (40,000 ÷ 12). Divide thefts by population instead."},
+      {v:20, tol:0.5, why:"That’s Town B’s rate. Town A’s rate uses 12 thefts and 40,000 residents."}
+    ], hint2:"Divide the number of thefts by the population, then multiply by 100,000."},
+    {id:"e2u1-l4-x3", after:4, type:"spot", q:"Read this news report. Tap each part that contains a **reasoning or research flaw**.", ask:"contains a reasoning or research flaw", parts:[
       "“A new study shows that ",
       {t:"people who own pets are happier.", flag:false, why:"Reporting that the study found an association is fine in itself. The problems come in how it was gathered and interpreted."},
       " Researchers asked ",
@@ -428,104 +903,113 @@ ICA.addUnit({
       {t:"The researchers published their full questionnaire online.", flag:false, why:"Transparency is good practice: others can check the questions."},
       " ",
       {t:"This proves that pets make everyone everywhere happier.”", flag:true, why:"This is an overgeneralization. One study with one non-random sample can’t “prove” anything about everyone everywhere."}
-    ]},
-    {id:"e2u1-l4-x4", type:"number", q:"Town A has 12 reported bicycle thefts a year and 40,000 residents. Town B has 30 thefts and 150,000 residents. What is Town A’s rate of bicycle theft **per 100,000 residents**?", answer:30, tol:0.5, unit:"per 100,000", why:"Rate = (events ÷ population) × 100,000 = (12 ÷ 40,000) × 100,000 = 0.0003 × 100,000 = 30 per 100,000. (Town B: 30 ÷ 150,000 × 100,000 = 20 per 100,000.) So although Town B has more thefts in total, Town A has the higher rate. This is why Durkheim compared rates, not raw numbers.", wrongs:[
-      {v:0.0003, tol:0.00005, why:"That’s 12 ÷ 40,000, the rate per person. Multiply by 100,000 to express it per 100,000 residents."},
-      {v:3, tol:0.1, why:"That’s the rate per 10,000 residents. The question asks per 100,000, which is ten times bigger."},
-      {v:3333, tol:2, why:"You divided the population by the number of thefts (40,000 ÷ 12). Divide thefts by population instead."},
-      {v:20, tol:0.5, why:"That’s Town B’s rate. Town A’s rate uses 12 thefts and 40,000 residents."}
-    ], hint2:"Divide the number of thefts by the population, then multiply by 100,000."},
-    {id:"e2u1-l4-x5", type:"sort", q:"Is each problem mainly about reliability or about validity?", buckets:["Reliability problem (inconsistent results)","Validity problem (measures the wrong thing)"], items:[
-      {t:"Two researchers code the same interviews and disagree about half of the codes.", b:0, why:"The measurement isn’t consistent between coders, so results wouldn’t replicate: reliability."},
-      {t:"A study measures “health” only by counting doctor visits, although people who can’t afford a doctor visit less.", b:1, why:"Doctor visits show access and money as well as health. So the measure doesn’t capture health accurately. This is a validity problem."},
-      {t:"A question’s wording is so vague that people give different answers to it on Monday and Friday.", b:0, why:"The same people give inconsistent answers to the same question: reliability."},
-      {t:"A test of “intelligence” uses words that are familiar mostly to children from one region.", b:1, why:"It partly measures how well a child knows a dialect or culture, not intelligence. This is a validity problem."},
-      {t:"A survey measures “happiness at work” by asking about salary.", b:1, why:"Salary isn’t the same thing as happiness at work: validity."},
-      {t:"A counting tool gives different totals each time it processes the same files.", b:0, why:"Inconsistent results from identical input: reliability."}
-    ]},
-    {id:"e2u1-l4-x6", type:"mcq", q:"A study finds that neighborhoods with more cafés have lower crime rates. Ana concludes that opening cafés reduces crime. What is the most important thing she has overlooked?", options:[
-      {t:"A third variable, such as neighborhood wealth, may explain both.", ok:true, why:"Right. Wealthier areas may attract cafés and also have lower recorded crime for many other reasons. The correlation may be spurious."},
-      {t:"The sample of neighborhoods was too large.", why:"A larger sample generally makes a correlation more trustworthy, not less. The problem is reading it as cause."},
-      {t:"Correlations can never tell researchers anything useful about crime.", why:"Correlations are useful evidence and often the first step. They just don’t prove cause on their own."},
-      {t:"Crime and cafés can’t be measured.", why:"Both can be measured, with care. Measurement isn’t the main issue here."}
-    ]},
-    {id:"e2u1-l4-x7", type:"mcq", q:"Megumi, a nurse at the city hospital, wants to study whether “social isolation” affects the health of older adults. Which is the best operational definition of social isolation?", options:[
-      {t:"The number of times in the past week a person had a conversation, in person or by phone, with family, friends or neighbors", ok:true, why:"Yes. It’s concrete, countable and repeatable, so others can use the same measure and compare results."},
-      {t:"Feeling isolated", why:"That just repeats the concept without saying how to measure it."},
-      {t:"Being old", why:"Age is a different variable. Many older people are not isolated."},
-      {t:"Whatever the interviewer thinks after meeting the person", why:"That depends on each interviewer’s judgment, so it wouldn’t be reliable or easy to repeat."}
-    ]},
-    {id:"e2u1-l4-x8", type:"explain", q:"A school finds that students who eat breakfast get higher grades, and announces that ‘breakfast causes better grades’. Explain why this correlation doesn’t prove cause, using the three things needed to claim causation.", size:"3–5 sentences", hint:"Association, time order, and no better explanation.", model:"The finding shows a correlation: breakfast and grades change together. To claim cause, you need three things. The first, association, is there. The second is time order: did students’ grades rise after they started eating breakfast, or were they already higher before? The third is no better explanation. A hidden third variable, such as family income or a stable home routine, could drive both breakfast and grades, which would make the link spurious. Until these are ruled out, the school should say breakfast is linked to higher grades, not that it causes them.", points:["Calls the finding a correlation", "Raises time order or reverse direction", "Names a possible third variable that could drive both", "Says what claim the evidence does support"]}
+    ]}
    ],
-   apply:{intro:"Practice thinking like a researcher with material from everyday life.", tasks:[
+   apply:{intro:"Practice reading claims about society carefully, with material from everyday life.", tasks:[
      {t:"Catch a correlation dressed as a cause", how:["Look for a headline or social media post that claims one thing causes another (“coffee drinkers live longer”, “children who play sport earn more”).","Write down the correlation the study actually found.","List at least two possible third variables, and consider whether the cause could run the other way.","Rewrite the headline so it is accurate."], write:"Original headline… What was found… Possible third variables… Reverse causation?… My accurate headline…"},
-     {t:"Operationalize a concept", how:["Choose an abstract idea: community spirit, digital skills, work–life balance, trust in neighbors.","Write three different operational definitions for it.","For each, note one reliability concern and one validity concern."], write:"Concept… Definition 1… Definition 2… Definition 3… Reliability and validity concerns…"},
-     {t:"Write a testable hypothesis about your area", how:["Pick something you’ve noticed in your community, such as which streets have more people out walking in the evening.","Write a hypothesis, then name the independent and dependent variables.","Say how you would measure each variable, and what result would show your hypothesis is wrong."], write:"Hypothesis… Independent variable… Dependent variable… How I would measure them… What would show I am wrong…"}
-   ], proof:"Three things. First, an accurately rewritten headline with possible third variables. Second, three operational definitions of one concept, with their weaknesses. Third, a testable hypothesis with its variables and a way it could be proved wrong."},
+     {t:"Turn two counts into rates", how:["Find two places of different sizes in a news story or an official table. Each needs a count of something, such as road accidents or library visits.","Find each place’s population from an official source.","Work out a rate per 1,000 or per 100,000 for each, and say whether the rates tell a different story from the counts."], write:"What was counted… Place 1: count and population… Place 2: count and population… Rates… Same story or different?…"}
+   ], proof:"Two things. First, an accurately rewritten headline with possible third variables. Second, two counts turned into rates, with a note on what changed."},
    read:[
-     {book:"soc", where:"Chapter 2, Section 2.1 “Approaches to Sociological Research” (on LibreTexts: 2.2)", note:"Covers the six steps of the scientific method, variables, operational definitions, reliability and validity, the interpretive framework and critical sociology."},
-     {book:"soc", where:"Chapter 2, Section 2.3 “Ethical Concerns” (on LibreTexts: 2.4)", note:"For Weber and value neutrality. The textbook covers correlation and causation only briefly; this lesson adds more."}
+     {book:"soc", where:"Chapter 2, Section 2.1 “Approaches to Sociological Research” (on LibreTexts: 2.2)", note:"The textbook mentions correlation and causation only briefly; this lesson adds more."}
    ]
   },
-  /* ===================== LESSON 5 ===================== */
-  {id:"e2u1-l5", title:"Research methods and ethics", minutes:60,
-   hook:{q:"In a 1971 US study, drivers with clean driving records put Black Panther Party stickers on their cars. What happened?", options:["Nothing noticeable changed","Other drivers gave them more room on the road","They got so many traffic tickets that the study was stopped early","Police stopped them less often than before"], answer:2, reveal:"They got **so many tickets that the study was stopped early**. Their records were clean and the sticker was the new difference. That is the logic of an [[experiment]]: change one thing and watch what follows. This lesson matches research methods to questions and sets out the ethical rules that protect the people being studied."},
+  /* ===================== LESSON 8 · Surveys and samples ===================== */
+  {id:"e2u1-l5", title:"Surveys and samples", minutes:70,
+   hook:{q:"You are cooking a big pot of soup. To check whether it is salty enough, what do you need to taste?", options:["The whole pot","One spoonful, after you stir it well","One spoonful from the top, without stirring","Nothing: you can tell by looking"], answer:1, reveal:"**One spoonful, after stirring.** A small taste can tell you about the whole pot, if every part had the same chance of reaching your spoon. Surveys work the same way: a well-chosen [[sample]] can describe millions of people. This lesson shows how samples are chosen and how survey questions can go wrong."},
    goals:[
-     "Choose between surveys, field research, experiments and secondary data to fit a research question",
-     "Explain populations, samples and why random sampling matters",
-     "Spot badly worded survey questions",
-     "Use the main principles of research ethics. They are informed consent, confidentiality and anonymity, avoiding harm, and ethics review."
+     "Explain population, sample and random sample with an example",
+     "Say who a sampling plan might miss",
+     "Work out a response rate and say why a low one matters",
+     "Find and fix leading, double-barreled, loaded and assuming questions"
    ],
-   guide:true,
    learn:[
-    {h:"Before you read", body:[
-      "Section 2.2 surveys sociology’s main research methods, and Section 2.3 the ethics that govern them. The key skill is matching a method to a question, then protecting the people who make the research possible.",
-      {look:[
-        "What are a population, a sample and a random sample, and what questions do surveys answer well? (2.2)",
-        "How do participant observation, ethnography and case studies differ? What is the Hawthorne effect? (2.2)",
-        "How does an experiment use experimental and control groups? What are secondary data and content analysis? (2.2)",
-        "Why do ethical standards exist, and which principles does the ASA Code of Ethics set out? (2.3)"
-      ]}
-    ]},
-    {h:"The big ideas", body:[
+    {h:"What surveys are for", body:[
+      {lead:"Some questions ask “how many?” or “how common?”. Surveys are built for those."},
+      "A **[[survey]]** collects information by asking people about their behavior, experiences or views. It uses a questionnaire (people answer on paper or online) or an interview (someone asks the questions). Data a researcher collects themselves, like this, are called **primary data**.",
+      "Three words matter in every survey:",
       {list:[
-        "No method is best for everything: fit it to the question. **Surveys** answer how many and how common. **Field research** answers how and why in real settings. **Experiments** test whether X causes Y. **Secondary data** shows big trends and comparisons. Researchers collect primary data themselves or reuse data someone else gathered. (2.2)",
-        "A [[survey]] asks people about their behavior or views through questionnaires or interviews. It studies a [[sample]] drawn from a [[population-research|population]]; in a [[random-sample|random sample]] everyone has the same chance of being picked. How people are chosen matters more than how many. A 50,000-vote website poll where visitors pick themselves can be less accurate than 1,000 randomly chosen people. (2.2)",
-        "Non-response can bias even a random sample: response rate = completed ÷ invited × 100, so 300 replies from 1,200 households is 25%. Wording matters too. Avoid **leading** questions (“Don’t you agree…?”) and **double-barrelled** ones that ask two things at once. Also avoid **loaded** words (“lazy bureaucrats”) and **assumptions** (“How often do you park your car?”). (beyond the book)",
-        "Field research studies people in natural settings. In [[participant-observation|participant observation]] the researcher joins in routine activities (Barbara Ehrenreich’s *Nickel and Dimed*). In [[ethnography]] they become part of a whole community (the Lynds’ *Middletown*, 1929). Dorothy E. Smith’s institutional ethnography traces how organizations shape everyday life. A [[case-study|case study]] looks at one case in depth. Be careful of the [[hawthorne-effect|Hawthorne effect]]. People behave differently because they know they’re being studied. (2.2)",
-        "An [[experiment]] changes the independent variable for an experimental group but not for a control group. Random assignment makes the groups alike in other ways, so experiments are the strongest test of cause. They run in labs or in real life. In a 1971 US study, drivers with clean records who displayed Black Panther Party stickers got so many tickets that the study was stopped early. But many questions can’t ethically be tested. (2.2)",
-        "[[secondary-data|Secondary data]] (censuses, official statistics, archives) and [[content-analysis|content analysis]] are **nonreactive**. This means they can’t change anyone’s behavior. Content analysis means coding texts and media in a planned way. But the data was collected for another purpose. (2.2)",
-        "Research has harmed people. Two examples are the Tuskegee syphilis study (1932–1972) and Laud Humphreys’ covert study of men seeking sex with men in public toilets. Today’s principles include [[informed-consent|informed consent]], protection from harm, [[confidentiality]], honest reporting and disclosure of funding. (2.3)"
+        "The **[[population-research|population]]** is everyone the study is about: for example, all adults in a city.",
+        "A **[[sample]]** is the smaller group who are actually asked.",
+        "In a **[[random-sample|random sample]]**, every member of the population has the same chance of being chosen. That is the stirred soup."
+      ]},
+      "Surveys answer questions like: What share of adults trust the local news? How many hours a week do students work for pay? They are weaker at explaining *why* people think what they think."
+    ]},
+    {h:"How people are chosen matters more than how many", body:[
+      "A big sample is not automatically a good one. Compare three ways of choosing people:",
+      {list:[
+        "**Random sample:** a computer picks 1,000 addresses from a full list of homes in the city.",
+        "**[[convenience-sample|Convenience sample]]:** a researcher asks whoever is at the train station at 9 a.m. People who work at home, drive or work night shifts are missed.",
+        "**Self-selected sample:** a website poll lets anyone vote. People with strong views, or a special interest, are more likely to take part."
+      ]},
+      {fig:'<svg viewBox="0 0 340 466"><defs><marker id="e2u1-l5-sma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="170" y="20" text-anchor="middle">Population</text><text class="s" x="170" y="38" text-anchor="middle">everyone the study is about</text><rect class="d-panel" x="45" y="48" width="250" height="210" rx="12" stroke-width="1.5"/><rect class="d-rose" x="49" y="52" width="122" height="66" rx="8" stroke-width="2" stroke-dasharray="6 4"/><circle class="d-lup" cx="65" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="65" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="65" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="136" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="170" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="204" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="238" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="238" r="9" stroke-width="1.5"/><circle class="d-ink" cx="95" cy="68" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="245" cy="102" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="155" cy="136" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="65" cy="170" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="215" cy="170" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="125" cy="204" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="275" cy="204" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="185" cy="238" r="13" fill="none" stroke-width="2"/><path class="d-ink" d="M130 262 L92 292" stroke-width="2" fill="none" marker-end="url(#e2u1-l5-sma)"/><path class="d-ink" d="M210 262 L248 292" stroke-width="2" fill="none" marker-end="url(#e2u1-l5-sma)"/><rect class="d-sage" x="6" y="296" width="160" height="120" rx="12" stroke-width="1.5"/><text x="86" y="318" text-anchor="middle">Random sample</text><text class="s" x="86" y="336" text-anchor="middle">(circled)</text><circle class="d-lup" cx="23" cy="360" r="6" stroke-width="1.5"/><circle class="d-sage" cx="41" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="59" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="77" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="113" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="131" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="149" cy="360" r="6" stroke-width="1.5"/><text class="s" x="86" y="388" text-anchor="middle">everyone had an</text><text class="s" x="86" y="405" text-anchor="middle">equal chance</text><rect class="d-rose" x="174" y="296" width="160" height="120" rx="12" stroke-width="1.5"/><text x="254" y="318" text-anchor="middle">Convenience</text><text class="s" x="254" y="336" text-anchor="middle">sample (boxed)</text><circle class="d-lup" cx="191" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="209" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="227" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="245" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="263" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="281" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="299" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="317" cy="360" r="6" stroke-width="1.5"/><text class="s" x="254" y="388" text-anchor="middle">only people</text><text class="s" x="254" y="405" text-anchor="middle">easy to reach</text><text class="s" x="170" y="438" text-anchor="middle">Shades are different groups. Only the</text><text class="s" x="170" y="456" text-anchor="middle">random sample keeps the population’s mix.</text></svg>', alt:"A population of 48 dots in three shades representing different groups. Eight scattered dots are circled as a random sample, which keeps a mix of shades similar to the population. A box around eight neighboring dots in one corner marks a convenience sample, which contains only one shade.", cap:"A random sample keeps the population’s mix. A convenience sample of people who are easy to reach can miss whole groups."},
+      "A website poll with 50,000 votes can be less accurate than 1,000 randomly chosen people. The large poll might contain almost nobody from some groups.",
+      {h:"Your turn 1"},
+      "For each plan, write in your notes who might be missing. The answers are at the start of the next part.",
+      {ol:[
+        "A survey about city transport, handed out on buses at lunchtime",
+        "A phone survey that calls home landlines only",
+        "A survey about working conditions, posted in an online forum for nurses who are unhappy with their pay"
       ]}
     ]},
-    {h:"Picture it", body:[
-      {fig:'<svg viewBox="0 0 340 466"><defs><marker id="e2u1-l5-sma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="170" y="20" text-anchor="middle">Population</text><text class="s" x="170" y="38" text-anchor="middle">everyone the study is about</text><rect class="d-panel" x="45" y="48" width="250" height="210" rx="12" stroke-width="1.5"/><rect class="d-rose" x="49" y="52" width="122" height="66" rx="8" stroke-width="2" stroke-dasharray="6 4"/><circle class="d-lup" cx="65" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="68" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="68" r="9" stroke-width="1.5"/><circle class="d-lup" cx="65" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="102" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="102" r="9" stroke-width="1.5"/><circle class="d-lup" cx="65" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="95" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="125" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="155" cy="136" r="9" stroke-width="1.5"/><circle class="d-lup" cx="185" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="215" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="245" cy="136" r="9" stroke-width="1.5"/><circle class="d-sage" cx="275" cy="136" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="170" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="170" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="204" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="204" r="9" stroke-width="1.5"/><circle class="d-gold" cx="65" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="125" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="155" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="185" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="215" cy="238" r="9" stroke-width="1.5"/><circle class="d-gold" cx="245" cy="238" r="9" stroke-width="1.5"/><circle class="d-lup" cx="275" cy="238" r="9" stroke-width="1.5"/><circle class="d-ink" cx="95" cy="68" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="245" cy="102" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="155" cy="136" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="65" cy="170" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="215" cy="170" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="125" cy="204" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="275" cy="204" r="13" fill="none" stroke-width="2"/><circle class="d-ink" cx="185" cy="238" r="13" fill="none" stroke-width="2"/><path class="d-ink" d="M130 262 L92 292" stroke-width="2" fill="none" marker-end="url(#e2u1-l5-sma)"/><path class="d-ink" d="M210 262 L248 292" stroke-width="2" fill="none" marker-end="url(#e2u1-l5-sma)"/><rect class="d-sage" x="6" y="296" width="160" height="120" rx="12" stroke-width="1.5"/><text x="86" y="318" text-anchor="middle">Random sample</text><text class="s" x="86" y="336" text-anchor="middle">(circled)</text><circle class="d-lup" cx="23" cy="360" r="6" stroke-width="1.5"/><circle class="d-sage" cx="41" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="59" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="77" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="95" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="113" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="131" cy="360" r="6" stroke-width="1.5"/><circle class="d-gold" cx="149" cy="360" r="6" stroke-width="1.5"/><text class="s" x="86" y="388" text-anchor="middle">everyone had an</text><text class="s" x="86" y="405" text-anchor="middle">equal chance</text><rect class="d-rose" x="174" y="296" width="160" height="120" rx="12" stroke-width="1.5"/><text x="254" y="318" text-anchor="middle">Convenience</text><text class="s" x="254" y="336" text-anchor="middle">sample (boxed)</text><circle class="d-lup" cx="191" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="209" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="227" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="245" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="263" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="281" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="299" cy="360" r="6" stroke-width="1.5"/><circle class="d-lup" cx="317" cy="360" r="6" stroke-width="1.5"/><text class="s" x="254" y="388" text-anchor="middle">only people</text><text class="s" x="254" y="405" text-anchor="middle">easy to reach</text><text class="s" x="170" y="438" text-anchor="middle">Shades are different groups. Only the</text><text class="s" x="170" y="456" text-anchor="middle">random sample keeps the population’s mix.</text></svg>', alt:"A population of 48 dots in three shades representing different groups. Eight scattered dots are circled as a random sample, which keeps a mix of shades similar to the population. A box around eight neighboring dots in one corner marks a convenience sample, which contains only one shade.", cap:"A random sample keeps the population’s mix. A convenience sample of people who are easy to reach can miss whole groups."}
+    {h:"Who answers: response rates", body:[
+      "**Answer to Your turn 1.** (1) People who drive, cycle or walk, and people who travel at other times. (2) The many households with only cell phones, often younger people. (3) Nurses who are happy with their pay, and nurses who don’t use that forum. Other sensible answers are fine.",
+      "Even a random sample can go wrong if many people don’t reply. The **[[response-rate|response rate]]** is the share of invited people who completed the survey:",
+      {ex:"response rate = completed ÷ invited × 100\n\n280 completed of 1,400 invited\n280 ÷ 1,400 × 100 = 20%", label:"Worked example: a response rate", mono:true},
+      "A low response rate is a warning sign. If the people who didn’t reply differ from those who did, the results are biased. For example, a survey about working hours may miss the people who are busiest.",
+      {h:"Your turn 2"},
+      "A city sends a survey to 1,800 randomly chosen households, and 540 complete it. Work out the response rate. Use a calculator, or open the Formula Lab practice sheet (tap **Clear the sheet** twice if it isn’t empty), type `=540/1800*100` in A1 and tap **Enter**. Then write one group that might be missing from the replies. The answer is at the start of the next part.",
+      {lab:"practice", t:"Your turn 2: a response rate (practice sheet)"}
     ]},
-    {h:"Key terms", body:[
-      {terms:["survey","sample","random-sample","participant-observation","ethnography","hawthorne-effect","experiment","secondary-data","content-analysis","informed-consent","confidentiality","anonymity"]}
+    {h:"Writing fair questions", body:[
+      "**Answer to Your turn 2.** 540 ÷ 1,800 × 100 = **30%**. Seven in ten households didn’t reply. People who work long hours, don’t read the local language well or don’t trust the city may be missing.",
+      "The way a question is worded can push the answer. Watch for four problems:",
+      {table:[
+        ["Problem","Example","Better"],
+        ["Leading: pushes one answer","“Don’t you agree the park is dirty?”","“How would you rate how clean the park is?”"],
+        ["Double-barreled: two questions in one","“Are you happy with the buses and trains?”","Ask about buses and trains separately"],
+        ["Loaded: emotional words","“Should the lazy council act?”","“Should the council change its plan?”"],
+        ["Assumption: not true for everyone","“How often do you drive to work?”","First ask: “How do you usually get to work?”"]
+      ]},
+      "Questions can be **closed** or **open**. In a closed question, people choose from fixed answers, which are easy to count. In an open question, people answer in their own words. The answers are richer but harder to count. Many surveys use mostly closed questions and one or two open ones.",
+      {h:"Your turn 3"},
+      "Rewrite each question so that it is fair. Write your versions in your notes. Models are at the start of the next part.",
+      {ol:[
+        "“Isn’t the new library a waste of money?”",
+        "“How satisfied are you with the price and quality of school meals?”",
+        "“How many hours a week do you spend with your grandchildren?”"
+      ]}
     ]},
-    {h:"Beyond the book", body:[
-      {beyond:"Section 2.3 lists ethical principles but explains few. Informed consent means agreeing freely after being told what a study involves, in plain words. That includes its risks and the fact that you can stop at any time. With **confidentiality** the researcher knows who said what but protects it (invented names, identifying details removed). With [[anonymity]] even the researcher can’t link answers to a person. Deception is allowed only when risk is minimal, there is no other way, an [[ethics-committee|ethics review]] approves it and participants are **debriefed** afterwards. That review happens before any data is collected. It is done by an institutional review board (IRB) in the US, or by a research ethics committee in many other countries. Public online posts still belong to people, and quoting them word for word can identify them. The Hawthorne effect is named after 1920s–30s studies at the Western Electric Hawthorne Works near Chicago. Combining methods (**mixed methods**) and checking one source against another (**triangulation**) covers each method’s weak spots."},
-      {fix:"The book says the ASA Code of Ethics was established in 1905 and revised in 1997. In fact 1905 is when the American Sociological Association itself was founded, and the current Code of Ethics was approved in June 2018."}
+    {h:"Common misconceptions", body:[
+      "**Answer to Your turn 3 (models).** (1) Leading and loaded: “What is your opinion of the new library?” (2) Double-barreled: ask “How satisfied are you with the price of school meals?” and then “…with the quality?” separately. (3) Assumes everyone has grandchildren: first ask “Do you have grandchildren?”, then ask the hours question only of people who say yes.",
+      {list:[
+        "**“A bigger sample is always better.”** How people are chosen matters more than how many.",
+        "**“A random sample means picking people at random on the street.”** That is a convenience sample. Random means every member of the population had the same chance.",
+        "**“If 1,000 people answered, the results are accurate.”** Check the response rate and who is missing.",
+        "**“Wording is a small detail.”** One leading word can change the answers."
+      ]},
+      {tip:"Research Skills Unit 8, “Surveys and numbers”, goes deeper into question design, rating scales and margins of error."}
     ]}
    ],
    try:[
-    {id:"e2u1-l5-x1", type:"sort", q:"Which method fits each research question best?", buckets:["Survey","Field research","Experiment","Secondary data or content analysis"], items:[
-      {t:"What percentage of adults in a country trust their national news media?", b:0, why:"“What percentage” of a large population calls for a survey of a representative sample."},
-      {t:"How do new nurses learn the unwritten rules of a hospital ward?", b:1, why:"Unwritten rules in a real setting are best seen through participant observation or ethnography."},
-      {t:"Does sending a reminder text increase attendance at free health checks?", b:2, why:"A cause-and-effect question: compare a randomly assigned group that gets the text with a control group that doesn’t."},
-      {t:"How has the share of people living alone changed in a country since 1980?", b:3, why:"A long-term trend is best measured with existing census and official statistics."},
-      {t:"How often are older people shown in television adverts, and in what roles?", b:3, why:"Systematically coding existing adverts is content analysis."},
-      {t:"What does a weekly community meal mean to the people who attend it?", b:1, why:"Meaning in a real setting calls for observation and in-depth conversation."},
-      {t:"Are employers less likely to answer identical job applications that carry different names?", b:2, why:"A field experiment changes only the name and compares the replies. This isolates the effect of the name."},
-      {t:"How many hours a week do university students in a region spend on paid work?", b:0, why:"Measuring how common something is across a population is a survey question."}
+    {id:"e2u1-l5-x7", after:1, type:"mcq", q:"A website asks visitors, “Do you support the new cycling lanes?” and receives 50,000 votes, 80% saying no. Why is this weak evidence of what the city’s population thinks?", options:[
+      {t:"Visitors chose themselves. So the sample may have too many people with strong views or special interests.", ok:true, why:"Yes. A self-selected sample isn’t random; however large it is, it may not reflect the population."},
+      {t:"50,000 is too small a number to mean anything.", why:"50,000 is a large number. The problem is who answered, not how many."},
+      {t:"Online surveys can never be useful.", why:"Online surveys with properly drawn samples can be very useful. The issue is the self-selection."},
+      {t:"The question uses jargon nobody understands.", why:"The question is simple and clear. The weakness lies in the sample."}
     ]},
-    {id:"e2u1-l5-x2", type:"spot", q:"Amara drafted this questionnaire for her neighborhood association. Tap each question with a **wording problem**.", ask:"a wording problem", parts:[
+    {id:"e2u1-l5-x8", after:1, type:"explain", q:"A radio station invites listeners to text in, and 20,000 say they support a new tax. A research team asks 1,000 randomly chosen adults, and only 35% support it. Explain which result you would trust more, and why.", size:"3–4 sentences", model:"I would trust the random sample more. In a random sample, everyone in the population has the same chance of being picked, so the sample tends to keep the population’s mix. The radio poll is self-selected. Only people who listen to that station and feel strongly enough to text take part. So whole groups may be missing, however many replies there are. How people are chosen matters more than how many. I would still check the response rate, because non-response can bias even a random sample.", points:["Chooses the random sample", "Explains that everyone has the same chance of being picked", "Explains why a self-selected sample can miss whole groups", "States that how people are chosen matters more than how many"]},
+    {id:"e2u1-l5-x3", after:2, type:"number", q:"Aoi, a graduate student, sends a questionnaire to 1,200 randomly chosen households. 300 complete it. What is the **response rate**, as a percentage?", answer:25, tol:0.1, unit:"%", why:"Response rate = completed ÷ invited × 100 = 300 ÷ 1,200 × 100 = 25%. A low response rate is a warning sign. Suppose the 900 who didn’t reply differ from those who did. Then the results may be biased, even though the original sample was random.", wrongs:[
+      {v:0.25, tol:0.001, why:"That’s the proportion (300 ÷ 1,200). Multiply by 100 to get a percentage."},
+      {v:400, tol:0.5, why:"You divided 1,200 by 300. The response rate is completed questionnaires divided by questionnaires sent."},
+      {v:75, tol:0.1, why:"That’s the non-response rate (900 of 1,200 didn’t reply). The response rate is the share who did."},
+      {v:4, tol:0.01, why:"That’s 1,200 ÷ 300. Divide the completed questionnaires by those sent, then multiply by 100."}
+    ], hint2:"Divide the number who completed it by the number invited, then multiply by 100."},
+    {id:"e2u1-l5-x2", after:3, type:"spot", q:"Amara drafted this questionnaire for her neighborhood association. Tap each question with a **wording problem**.", ask:"has a wording problem", parts:[
       {t:"1. How many years have you lived in this neighborhood?", flag:false, why:"Clear, neutral and answerable."},
       "\n",
       {t:"2. Don’t you agree that the council has neglected our streets?", flag:true, why:"A leading question: it pushes people toward “yes”. Better: “How would you rate the condition of the streets?”"},
       "\n",
-      {t:"3. How satisfied are you with street lighting and garbage collection?", flag:true, why:"Double-barrelled: someone could be happy with one and unhappy with the other. Ask two separate questions."},
+      {t:"3. How satisfied are you with street lighting and garbage collection?", flag:true, why:"Double-barreled: someone could be happy with one and unhappy with the other. Ask two separate questions."},
       "\n",
       {t:"4. How often do you walk in the neighborhood after dark? (Never / Rarely / Sometimes / Often)", flag:false, why:"Clear, neutral, with balanced answer options."},
       "\n",
@@ -534,22 +1018,218 @@ ICA.addUnit({
       {t:"6. Should the lazy bureaucrats at the council finally do their jobs?", flag:true, why:"Loaded, emotional words (“lazy bureaucrats”) bias the answer and may offend respondents."},
       "\n",
       {t:"7. Is there anything else you would like to tell us about living here?", flag:false, why:"A good open-ended question that invites qualitative answers without steering them."}
+    ]}
+   ],
+   apply:{intro:"Try a small, safe version of a survey. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
+     {t:"Draft and test a mini survey", how:["Choose a topic, such as how people in your household or friend group get their news.","Write five to eight questions: mostly closed, plus one open question.","Check each one against the four wording problems in this lesson: leading, double-barreled, loaded and assumptions.","Ask one willing friend or family member to try it and tell you which questions were unclear. Don’t send it to strangers."], write:"Topic… My questions… Problems I found and fixed… What my tester said…"},
+     {t:"Judge a poll in the news", how:["Find a poll or survey reported in the news.","Note who was asked, how they were chosen, and how many answered.","Write who might be missing, and whether the headline claims more than the sample allows."], write:"The poll… Who was asked and how… Who might be missing… Does the headline go too far?…"}
+   ], proof:"Two things. First, a tested mini questionnaire with notes on what you fixed. Second, notes judging one real poll’s sample."},
+   read:[
+     {book:"soc", where:"Chapter 2, Section 2.2 “Research Methods” (on LibreTexts: 2.3)", note:"Read the part on surveys, populations and samples."}
+   ]
+  },
+  /* ===================== LESSON 9 · Observing, experimenting and reusing data ===================== */
+  {id:"e2u1-l9", title:"Observing, experimenting and reusing data", minutes:75,
+   hook:{q:"In a 1971 US study, drivers with clean driving records put Black Panther Party stickers on their cars. (The Black Panther Party was a Black political group of the time, often in conflict with the police.) What happened?", options:["Nothing noticeable changed","Other drivers gave them more room on the road","They got so many traffic tickets that the study was stopped early","Police stopped them less often than before"], answer:2, reveal:"They got **so many tickets that the study was stopped early**. Their records were clean, and the sticker was the new difference. That is the logic of an [[experiment]]: change one thing and watch what follows. This lesson covers experiments and the other main methods besides surveys."},
+   goals:[
+     "Tell three kinds of field research apart, and spot the Hawthorne effect",
+     "Plan a simple experiment with two groups chosen by chance",
+     "Use secondary data and content analysis, and work out a share from a small coding table",
+     "Match a method to a research question, and say what each one misses"
+   ],
+   learn:[
+    {h:"Field research: studying people where they are", body:[
+      {lead:"Surveys ask people questions. Field research goes to where people live, work and play."},
+      "**Field research** studies people in their natural settings. Its main forms are:",
+      {list:[
+        "**[[participant-observation|Participant observation]]**: the researcher joins people’s routine activities for a while. The US writer Barbara Ehrenreich worked in low-wage jobs for her book *Nickel and Dimed* (2001).",
+        "**[[ethnography|Ethnography]]**: the researcher becomes part of a whole community or group for a long time. Robert and Helen Lynd’s *Middletown* (1929) studied one small US city in depth.",
+        "A **[[case-study|case study]]** looks at one case in depth: one school, one village, one company."
+      ]},
+      "Field research shows how and why in real settings. Its weak spot: people may behave differently because they know they are being studied. This is the **[[hawthorne-effect|Hawthorne effect]]**, named after studies in the 1920s and 1930s at the Western Electric Hawthorne Works, a factory near Chicago.",
+      {h:"Your turn 1"},
+      "A researcher wants to understand how a community choir welcomes new members. In your notes, write: (a) which field method fits, (b) one advantage, and (c) one way the Hawthorne effect could affect it. A model is at the start of the next part."
     ]},
-    {id:"e2u1-l5-x3", type:"number", q:"Aoi, a master’s student in regional disaster and community studies, sends a questionnaire to 1,200 randomly chosen households. 300 complete it. What is the **response rate**, as a percentage?", answer:25, tol:0.1, unit:"%", why:"Response rate = completed ÷ invited × 100 = 300 ÷ 1,200 × 100 = 25%. A low response rate is a warning sign. Suppose the 900 who didn’t reply differ from those who did. Then the results may be biased, even though the original sample was random.", wrongs:[
-      {v:0.25, tol:0.001, why:"That’s the proportion (300 ÷ 1,200). Multiply by 100 to get a percentage."},
-      {v:400, tol:0.5, why:"You divided 1,200 by 300. The response rate is completed questionnaires divided by questionnaires sent."},
-      {v:75, tol:0.1, why:"That’s the non-response rate (900 of 1,200 didn’t reply). The response rate is the share who did."},
-      {v:4, tol:0.01, why:"That’s 1,200 ÷ 300. Divide the completed questionnaires by those sent, then multiply by 100."}
-    ], hint2:"Divide the number who completed it by the number invited, then multiply by 100."},
-    {id:"e2u1-l5-x4", type:"sort", q:"Is each research plan ethically acceptable as described, or does it need to change?", buckets:["Acceptable as described","Needs to change"], items:[
-      {t:"Participants read a plain-language information sheet, sign a consent form and are told they can stop at any time.", b:0, why:"This is standard informed consent with a clear right to withdraw."},
-      {t:"A researcher secretly records conversations in a staff room to study workplace gossip.", b:1, why:"Secretly recording private talks without consent breaks privacy and informed consent."},
-      {t:"Interview quotes are published with the names changed. Details that could identify people, such as exact job titles, are removed.", b:0, why:"This protects confidentiality, as ethics codes require."},
-      {t:"A study of teenagers collects data from 15-year-olds without asking their parents or guardians. This is against local rules.", b:1, why:"Research with minors usually needs guardian permission as well as the young person’s agreement. Local law and ethics rules apply."},
-      {t:"An online study tells participants it is about “memory” when it is really about racial attitudes. There is no ethics review or debriefing.", b:1, why:"Deception is only allowed in rare cases with ethics approval and debriefing. Here there is neither."},
-      {t:"A researcher uses a published government dataset. It has no names or other identifying information.", b:0, why:"Analyzing properly anonymized public data is generally low risk and acceptable. This holds as long as no one tries to re-identify people."}
+    {h:"Experiments: testing cause", body:[
+      "**Answer to Your turn 1 (a model).** (a) Participant observation: join the choir as a new member, with the choir’s agreement. (b) You see the real welcome, including the unwritten rules, as well as what people say. (c) Members who know they are observed may be extra friendly at first. Staying longer helps, because people get used to the researcher.",
+      "An **[[experiment]]** tests whether one thing causes another. The researcher changes the independent variable (Lesson 6) for one group and not for another, and compares the results.",
+      {list:[
+        "The **experimental group** gets the change, such as a new reading program.",
+        "The **[[control-group|control group]]** doesn’t.",
+        "With **[[random-assignment|random assignment]]**, chance decides who goes into which group. The groups are then alike on average in everything else, so a difference in results can be credited to the change."
+      ]},
+      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="e2u1-l9-exa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="70" y="8" width="200" height="50" rx="12" stroke-width="2"/><text x="170" y="31" text-anchor="middle">200 volunteers</text><text class="s" x="170" y="49" text-anchor="middle">older adults</text><path class="d-ink" d="M170 60 L170 88" stroke-width="2" fill="none"/><text class="s" x="182" y="78">random assignment</text><path class="d-ink" d="M170 88 L86 88 L86 110" stroke-width="2" fill="none" marker-end="url(#e2u1-l9-exa)"/><path class="d-ink" d="M170 88 L254 88 L254 110" stroke-width="2" fill="none" marker-end="url(#e2u1-l9-exa)"/><rect class="d-sage" x="6" y="114" width="160" height="92" rx="10" stroke-width="1.5"/><text x="86" y="138" text-anchor="middle">Experimental</text><text x="86" y="156" text-anchor="middle">group: 100</text><text class="s" x="86" y="182" text-anchor="middle">get a free bus pass</text><rect class="d-soft" x="174" y="114" width="160" height="92" rx="10" stroke-width="1.5"/><text x="254" y="138" text-anchor="middle">Control</text><text x="254" y="156" text-anchor="middle">group: 100</text><text class="s" x="254" y="182" text-anchor="middle">no pass yet</text><path class="d-ink" d="M86 208 L86 240" stroke-width="2" fill="none" marker-end="url(#e2u1-l9-exa)"/><path class="d-ink" d="M254 208 L254 240" stroke-width="2" fill="none" marker-end="url(#e2u1-l9-exa)"/><rect class="d-panel" x="6" y="244" width="160" height="56" rx="10" stroke-width="1.5"/><text class="s" x="86" y="268" text-anchor="middle">visits to friends</text><text class="s" x="86" y="286" text-anchor="middle">per month</text><rect class="d-panel" x="174" y="244" width="160" height="56" rx="10" stroke-width="1.5"/><text class="s" x="254" y="268" text-anchor="middle">visits to friends</text><text class="s" x="254" y="286" text-anchor="middle">per month</text><path class="d-ink" d="M86 302 L86 324 L254 324 L254 302" stroke-width="2" fill="none"/><path class="d-ink" d="M170 324 L170 344" stroke-width="2" fill="none" marker-end="url(#e2u1-l9-exa)"/><rect class="d-gold" x="60" y="348" width="220" height="46" rx="10" stroke-width="1.5"/><text x="170" y="367" text-anchor="middle">Compare the averages</text><text class="s" x="170" y="385" text-anchor="middle">a gap points to the pass</text></svg>', alt:"200 older volunteers at the top. Random assignment splits them into two boxes: an experimental group of 100 who get a free bus pass, and a control group of 100 with no pass yet. Each group’s visits to friends per month are measured. Lines join the two measures to a final box: compare the averages; a gap points to the pass.", cap:"An experiment. Chance decides who gets the change, so the groups are alike in everything else."}
     ]},
-    {id:"e2u1-l5-x5", type:"match", q:"Match each ethics term to what it means in practice.", pairs:[
+    {h:"Experiments in real life", body:[
+      "Experiments run in labs or in real life. A real-life one is called a **field experiment**. For example, researchers send identical job applications that differ only in the applicant’s name, and compare how many get replies. The 1971 sticker study was a small field experiment: the sticker was the one new difference.",
+      "Experiments are the strongest test of cause. But many questions can’t ethically be tested this way. Researchers can’t make people poor, sick or lonely to see what happens.",
+      {h:"Your turn 2"},
+      "Design an experiment for this question: “Does a free bus pass make older people visit friends more often?” In your notes, write the independent variable, the dependent variable, the two groups, and how people get into each group. A model is at the start of the next part."
+    ]},
+    {h:"Secondary data and content analysis", body:[
+      "**Answer to Your turn 2 (a model).** Independent variable: having a free bus pass. Dependent variable: number of visits to friends per month. Recruit 200 older volunteers. Use random assignment to put 100 into the experimental group (they get a pass) and 100 into the control group (they don’t, for now). After six months, compare the average number of visits. Ethically, the control group could get its passes when the study ends.",
+      "Some research uses data that already exist. **[[secondary-data|Secondary data]]** were collected by someone else, often for another purpose. Examples are censuses, official statistics, old letters and company records.",
+      "**[[content-analysis|Content analysis]]** codes texts and media in a planned way: news articles, ads, textbooks, social media posts. The researcher writes coding rules first, then counts.",
+      "Both are **nonreactive**: the people who made the data can’t change their behavior because they are being studied. An old newspaper can’t act differently for a researcher. Their weak spot: the data were made for another purpose, so they may not measure exactly what the researcher wants.",
+      {h:"Your turn 3"},
+      "A student coded 10 TV ads that showed people over 65. The coding rule: is the older person **active** (working, doing sport, deciding something) or **passive** (being helped, sitting, watching)? Read the results and work out the percentage of ads showing an active older person. The answer is at the start of the next part.",
+      {table:[
+        ["Ad","Older person shown as"],
+        ["1–3","Passive"],
+        ["4","Active"],
+        ["5–7","Passive"],
+        ["8–9","Active"],
+        ["10","Passive"]
+      ]}
+    ]},
+    {h:"Choosing and combining methods", body:[
+      "**Answer to Your turn 3.** Active: ads 4, 8 and 9, so 3 of 10. 3 ÷ 10 × 100 = **30%**. Passive: 7 of 10, or 70%. Ten ads is a tiny sample, so this is practice, not a finding about all TV ads.",
+      "No method is best for everything. Fit the method to the question.",
+      {table:[
+        ["Method","Best for","Weak spot"],
+        ["Survey","How many? How common?","Shallow on why; who answers"],
+        ["Field research","How and why, in real settings","Hard to generalize; Hawthorne effect"],
+        ["Experiment","Does X cause Y?","Many questions can’t ethically be tested"],
+        ["Secondary data, content analysis","Big trends, change over time","Made for another purpose"]
+      ]},
+      "Many studies combine methods, an approach called **[[mixed-methods|mixed methods]]**. A study might use census tables to find where food prices hurt most, then interview families there. Checking one source against another is called **[[triangulation]]**: if a survey, interviews and records all point the same way, you can trust the finding more."
+    ]},
+    {h:"Common misconceptions", body:[
+      {list:[
+        "**“Observation is just watching.”** It needs a plan, notes taken the same way each time, and the group’s agreement.",
+        "**“Experiments only happen in labs.”** Many run in real settings, such as job markets or streets.",
+        "**“Old data are free of problems.”** They were collected for another purpose, with their own definitions.",
+        "**“One method is the scientific one.”** Each method answers some questions well and others badly."
+      ]}
+    ]}
+   ],
+   try:[
+    {id:"e2u1-l5-x6", after:0, type:"mcq", q:"Workers in a call center become noticeably more polite and productive during the two weeks a researcher sits in their office taking notes. Which problem does this show?", options:[
+      {t:"The Hawthorne effect", ok:true, why:"Right. People change their behavior because they know they are being studied, so the observation doesn’t show normal behavior."},
+      {t:"A spurious correlation", why:"A spurious correlation involves a third variable behind two others. Here the researcher’s presence is itself changing behavior."},
+      {t:"A double-barreled question", why:"That’s a survey wording problem. No questions were asked here."},
+      {t:"A latent function", why:"A latent function is an unintended consequence of a social pattern, not a research bias caused by being observed."}
+    ]},
+    {id:"e2u1-l5-x9", after:2, type:"mcq", q:"Researchers want to know whether a free homework club raises children’s reading scores. Which design best tests cause?", options:[
+      {t:"Randomly assign 200 volunteer children: 100 join the club now, 100 join next year. Compare reading scores after six months.", ok:true, why:"Right. Random assignment makes the two groups alike on average, so a difference in scores can be credited to the club. The control group joins later, which is fair."},
+      {t:"Let children choose whether to join, then compare those who joined with those who didn’t.", why:"Children who choose to join may already be keener readers. Without random assignment, that is a possible third variable."},
+      {t:"Ask parents whether they think the club helped.", why:"Opinions can be useful, but they don’t isolate the club’s effect."},
+      {t:"Measure the reading scores of club members only, before and after.", why:"Without a control group you can’t tell whether scores would have risen anyway, for example with age."}
+    ]},
+    {id:"e2u1-l5-x1", after:4, type:"sort", q:"Which method fits each research question best: asking many people, or going where people are?", buckets:["Survey","Field research"], items:[
+      {t:"What percentage of adults in a country trust the national news?", b:0, why:"“What percentage” of a large population calls for a survey of a representative sample."},
+      {t:"How do new nurses learn the unwritten rules of a hospital ward?", b:1, why:"Unwritten rules in a real setting are best seen through participant observation or ethnography."},
+      {t:"What does a weekly community meal mean to the people who attend it?", b:1, why:"Meaning in a real setting calls for observation and in-depth conversation."},
+      {t:"How many hours a week do students in a region spend on paid work?", b:0, why:"Measuring how common something is across a population is a survey question."}
+    ]},
+    {id:"e2u1-l5-x12", after:4, type:"sort", q:"Which method fits each research question best: changing one thing, or using data that already exist?", buckets:["Experiment","Secondary data or content analysis"], items:[
+      {t:"Does a reminder text raise attendance at free health checks?", b:0, why:"A cause-and-effect question: compare a randomly assigned group that gets the text with a control group that doesn’t."},
+      {t:"How has the share of people living alone changed since 1980?", b:1, why:"A long-term trend is best measured with existing census and official statistics."},
+      {t:"How often are older people shown in TV ads, and in what roles?", b:1, why:"Systematically coding existing ads is content analysis."},
+      {t:"Do employers reply less to identical job applications with different names?", b:0, why:"A field experiment changes only the name and compares the replies. This isolates the effect of the name."}
+    ]},
+    {id:"e2u1-l5-x10", after:4, type:"match", q:"Match each method to its main weak spot.", pairs:[
+      ["Survey with a self-selected sample","People with strong views may be overrepresented","Who answers decides how well the sample reflects the population."],
+      ["Participant observation","People may act differently because they know they are watched","That is the Hawthorne effect."],
+      ["Experiment","Many questions can’t ethically be tested by changing people’s lives","Researchers can’t make people poor or sick to see what happens."],
+      ["Secondary data","The data were collected for another purpose, with other definitions","They may not measure exactly what the researcher needs."]
+    ]}
+   ],
+   apply:{intro:"Try small, safe versions of these methods. Only involve people who agree, and keep what they say private.", tasks:[
+     {t:"A small content analysis", how:["Choose 20 items of public content: ads, news headlines, or covers of a magazine.","Decide on two or three things to count (for example, the apparent gender and age of people shown, and what they are doing).","Write your coding rules first, then count, and turn your counts into percentages.","Note one reliability problem (would someone else code the same way?) and one validity problem."], write:"My 20 items… Coding rules… Counts and percentages… Reliability and validity concerns…"},
+     {t:"Find secondary data about your area", how:["Visit your country’s national statistics office website (or a source such as the World Bank’s open data site).","Find one table about your region. It can show population by age, household size, jobs or education.","Write down the source, the year, what was measured and how (census or sample survey).","Note one question this data can answer and one it can’t."], write:"Source and year… What was measured… One question it answers… One it can’t…"}
+   ], proof:"Two things. First, a small content analysis with your coding rules, counts and percentages. Second, one table of official data with its source, year and limits."},
+   read:[
+     {book:"soc", where:"Chapter 2, Section 2.2 “Research Methods” (on LibreTexts: 2.3)", note:"Read the parts on field research, experiments and secondary data analysis."}
+   ]
+  },
+  /* ===================== LESSON 10 · Research ethics ===================== */
+  {id:"e2u1-l10", title:"Research ethics", minutes:75,
+   hook:{q:"A researcher has a plan for a study with people. Who should decide whether it is safe and fair enough to run?", options:["The researcher alone, because they know the study best","An independent ethics committee, before any data are collected","The organization paying for the study","The participants, after the study has ended"], answer:1, reveal:"**An independent committee, before the study starts.** Researchers can be too close to their own plans, and funders may want a particular result. Ethics review exists because research has harmed people in the past. This lesson sets out the rules that protect the people who make research possible."},
+   goals:[
+     "Explain why research ethics rules exist, using two historical cases",
+     "Write a short, plain consent explanation",
+     "Tell confidentiality from anonymity, and protect identities in a quote",
+     "Say when deception might be allowed, and what value neutrality asks of researchers"
+   ],
+   learn:[
+    {h:"Why ethics rules exist", body:[
+      {lead:"Research with people can help them. It has also harmed them."},
+      "Two cases from the United States changed the rules:",
+      {list:[
+        "**The Tuskegee syphilis study (1932–1972).** The US Public Health Service followed hundreds of Black men with syphilis, a serious infection. The men weren’t told the truth about the study. When penicillin became the standard cure in the 1940s, they weren’t offered it. The study ran for 40 years, until a news report ended it.",
+        "**Laud Humphreys’ study “Tearoom Trade” (1970).** A sociologist secretly observed men meeting other men for sex in public restrooms. He then noted their car license plates, found their homes and interviewed them later in disguise. The men never agreed to take part, and exposure could have ruined their lives."
+      ]},
+      "Today, professional bodies set out ethics codes. The American Sociological Association’s Code of Ethics in use at the time of writing was approved in June 2018. Its principles include respect for people’s rights, protection from harm, honesty and disclosure of who paid for a study.",
+      {fix:"Only for readers of the course textbook: it says the ASA Code of Ethics was established in 1905 and revised in 1997. In fact 1905 is when the American Sociological Association itself was founded, and the current Code of Ethics was approved in June 2018."}
+    ]},
+    {h:"Informed consent", body:[
+      "**[[informed-consent|Informed consent]]** means a person agrees freely to take part after being told, in plain words, what the study involves. That includes:",
+      {list:[
+        "what they will be asked to do, and for how long",
+        "any risks, and what will happen to their information",
+        "that they can skip any question or stop at any time, with no penalty (the **right to withdraw**)"
+      ]},
+      "Consent is ongoing, not a single signature. Research with children usually needs a parent’s or guardian’s permission as well as the child’s own agreement. Local laws and rules apply.",
+      {h:"Your turn 1"},
+      "You will interview a friend for 15 minutes about how shopping has changed in their lifetime. Write a consent explanation of 3–5 sentences that you could say to them. Check it against this list. A model is at the start of the next part.",
+      {list:[
+        "Says what the interview is about and how long it takes",
+        "Says what you will do with the notes",
+        "Says they can skip any question or stop at any time",
+        "Asks for their agreement, and whether you may record or only take notes"
+      ]}
+    ]},
+    {h:"Protecting identities", body:[
+      "**Answer to Your turn 1 (a model).** “I’m doing a short project for my sociology course about how shopping has changed. It takes about 15 minutes. I’ll take notes, and I won’t use your name or anything that could identify you. You can skip any question or stop at any time. Is that okay, and would you prefer notes only, or may I record?”",
+      "Two words protect people’s identities. They are often confused:",
+      {list:[
+        "With **[[confidentiality]]**, the researcher knows who said what but keeps it secret. Reports use invented names and leave out details that could show who someone is.",
+        "With **[[anonymity]]**, even the researcher can’t link answers to a person, because no names or identifying details are collected."
+      ]},
+      {fig:'<svg viewBox="0 0 340 330"><rect class="d-lup" x="6" y="8" width="160" height="276" rx="12" stroke-width="1.5"/><text x="86" y="32" text-anchor="middle">Confidentiality</text><circle class="d-soft" cx="86" cy="72" r="20" stroke-width="1.5"/><text class="s" x="86" y="77" text-anchor="middle">Joseph</text><text class="s" x="86" y="116" text-anchor="middle">The researcher</text><text class="s" x="86" y="133" text-anchor="middle">knows the name</text><path class="d-ink" d="M86 146 L86 166" stroke-width="2" fill="none"/><rect class="d-panel" x="22" y="172" width="128" height="40" rx="8" stroke-width="1.5"/><text class="s" x="86" y="197" text-anchor="middle">Report: “a nurse”</text><text class="s" x="86" y="240" text-anchor="middle">Name kept secret,</text><text class="s" x="86" y="257" text-anchor="middle">details removed</text><rect class="d-sage" x="174" y="8" width="160" height="276" rx="12" stroke-width="1.5"/><text x="254" y="32" text-anchor="middle">Anonymity</text><circle class="d-soft" cx="254" cy="72" r="20" stroke-width="1.5"/><text class="s" x="254" y="77" text-anchor="middle">?</text><text class="s" x="254" y="116" text-anchor="middle">No name is</text><text class="s" x="254" y="133" text-anchor="middle">ever collected</text><path class="d-ink" d="M254 146 L254 166" stroke-width="2" fill="none"/><rect class="d-panel" x="190" y="172" width="128" height="40" rx="8" stroke-width="1.5"/><text class="s" x="254" y="197" text-anchor="middle">Report: “a nurse”</text><text class="s" x="254" y="240" text-anchor="middle">Nobody, not even</text><text class="s" x="254" y="257" text-anchor="middle">the researcher, knows</text><text class="s" x="170" y="306" text-anchor="middle">Both protect people. Only anonymity</text><text class="s" x="170" y="323" text-anchor="middle">means the name never existed in the data.</text></svg>', alt:"Two panels side by side. Confidentiality: the researcher knows the participant’s name, Joseph, but the report says only “a nurse”, with the name kept secret and details removed. Anonymity: no name is ever collected, shown by a question mark; the report also says “a nurse”, and nobody, not even the researcher, knows who it was.", cap:"Confidentiality and anonymity. Both protect participants; they differ in whether the researcher ever knows who said what."},
+      "Identities can leak in small details. A quote that mentions “the only woman engineer at the town’s water plant” identifies someone, even without a name. Public online posts still belong to people, and searching for a quote word for word can lead back to its author.",
+      "New tools bring new risks. Before you paste interview notes into an online AI chatbot or translation tool, remove names and identifying details, and check what the tool does with what you type. Some tools keep it or use it to train their systems.",
+      {h:"Your turn 2"},
+      "Rewrite this interview quote so that it protects the speaker’s confidentiality. Keep its meaning. A model is at the start of the next part.",
+      {ex:"“I’m Joseph, the head nurse on the night shift at St. Mary’s in Riverton. Since the new manager came in 2024, I haven’t had a single full weekend off.”", label:"Your turn 2: the quote (invented)"}
+    ]},
+    {h:"Deception, debriefing and ethics review", body:[
+      "**Answer to Your turn 2 (a model).** “A senior nurse at a city hospital said: ‘Since the new manager came, I haven’t had a single full weekend off.’” The name, the exact job, the hospital, the town and the year are gone. The meaning stays.",
+      "Before any data are collected, a study with people goes to **[[ethics-committee|ethics review]]**. In the US this is an institutional review board (IRB). In many other countries it is a research ethics committee. The committee checks the risks and the consent process.",
+      "Sometimes telling participants everything would change their behavior. **Deception** (not telling the full truth about a study) is allowed only when:",
+      {ol:[
+        "the risk is minimal,",
+        "there is no other way to answer the question,",
+        "an ethics committee approves it, and",
+        "participants get a **[[debriefing]]** afterwards, where the researcher tells them what the study was really about."
+      ]},
+      {h:"Your turn 3"},
+      "Read this invented plan. In your notes, list three things that must change before it can go ahead. The answers are at the start of the next part.",
+      {ex:"Lina wants to study stress among 16-year-olds at a local school. She will hand out a survey in class without asking parents or the school. The survey will say it is about “sport”, though it is really about family problems. She will start next week and apply for ethics review afterwards.", label:"Your turn 3: the plan"}
+    ]},
+    {h:"Honest research and value neutrality", body:[
+      "**Answer to Your turn 3.** (1) Ethics review must come **before** any data are collected, not afterwards. (2) With 16-year-olds, she needs the school’s permission and usually a parent’s or guardian’s, as well as each student’s own agreement. (3) Calling it a “sport” survey is deception with no good reason; she should tell students the real topic, or get approval and plan a debriefing. A sensitive topic like family problems also needs a plan for students who become upset, such as information about where to get help.",
+      "Ethics also covers how results are reported. Max Weber (Lesson 3) argued for **[[value-neutrality|value neutrality]]**: staying fair while doing and reporting research, and reporting all important findings, even those that go against your own views.",
+      "Many sociologists doubt that anyone can be fully neutral. Everyone chooses topics for a reason. So the field relies on openness instead. Researchers publish their methods in detail and say who paid for a study. **Peer review** means other experts check a study before it is published. **Replication** means other researchers repeat the study.",
+      {h:"Common misconceptions"},
+      {list:[
+        "**“A signed form is enough.”** Consent must be informed and voluntary, and people can withdraw at any time.",
+        "**“Confidential and anonymous mean the same.”** With confidentiality, the researcher knows who said what. With anonymity, nobody does.",
+        "**“Public posts are free to quote.”** Quotes can be traced back to people.",
+        "**“Ethics review is just paperwork.”** It exists because researchers have harmed people."
+      ]},
+      {tip:"Research Skills Unit 9, “Ethics, integrity and AI”, covers consent, privacy and AI tools in research in more depth."}
+    ]}
+   ],
+   try:[
+    {id:"e2u1-l5-x11", after:2, type:"mcq", q:"Ana has notes from five interviews, with names and workplaces. She wants a free online AI tool to summarize them. What should she do first?", options:[
+      {t:"Remove names and identifying details, and check what the tool does with what she types.", ok:true, why:"Right. Confidentiality still applies. Some online tools keep what users type or use it to train their systems, so identifying details must come out first."},
+      {t:"Paste the notes as they are, because the tool is only a computer.", why:"She promised to keep identities secret. Pasting names into an outside tool can break that promise."},
+      {t:"Nothing: the interviews are over, so ethics rules no longer apply.", why:"Ethics rules cover how data are stored and used after collection too."},
+      {t:"Post the notes publicly first, so the tool can find them.", why:"That would expose the participants. It breaks confidentiality completely."}
+    ]},
+    {id:"e2u1-l5-x5", after:3, type:"match", q:"Match each ethics term to what it means in practice.", pairs:[
       ["Informed consent","Participants agree after being told what the study involves and its risks","Consent only counts if it is informed and voluntary."],
       ["Confidentiality","The researcher knows who said what but never reveals it","Identities are known to the researcher but protected."],
       ["Anonymity","Even the researcher can’t link answers to any person","No identifying information is collected at all."],
@@ -557,28 +1237,20 @@ ICA.addUnit({
       ["Debriefing","Explaining a study’s true purpose to participants afterwards","Required when any part of a study was concealed."],
       ["Ethics review","A committee checks a study’s risks before data collection starts","Called an IRB in the US and a research ethics committee or board in many countries."]
     ]},
-    {id:"e2u1-l5-x6", type:"mcq", q:"Workers in a call center become noticeably more polite and productive during the two weeks a researcher sits in their office taking notes. Which problem does this show?", options:[
-      {t:"The Hawthorne effect", ok:true, why:"Right. People change their behavior because they know they are being studied, so the observation doesn’t show normal behavior."},
-      {t:"A spurious correlation", why:"A spurious correlation involves a third variable behind two others. Here the researcher’s presence is itself changing behavior."},
-      {t:"A double-barrelled question", why:"That’s a survey wording problem. No questions were asked here."},
-      {t:"A latent function", why:"A latent function is an unintended consequence of a social pattern, not a research bias caused by being observed."}
-    ]},
-    {id:"e2u1-l5-x7", type:"mcq", q:"A website asks visitors, “Do you support the new cycling lanes?” and receives 50,000 votes, 80% saying no. Why is this weak evidence of what the city’s population thinks?", options:[
-      {t:"Visitors chose themselves. So the sample may have too many people with strong views or special interests.", ok:true, why:"Yes. A self-selected sample isn’t random; however large it is, it may not reflect the population."},
-      {t:"50,000 is too small a number to mean anything.", why:"50,000 is a large number. The problem is who answered, not how many."},
-      {t:"Online surveys can never be useful.", why:"Online surveys with properly drawn samples can be very useful. The issue is the self-selection."},
-      {t:"The question uses jargon nobody understands.", why:"The question is simple and clear. The weakness lies in the sample."}
-    ]},
-    {id:"e2u1-l5-x8", type:"explain", q:"A radio station invites listeners to text in, and 20,000 say they support a new tax. A research team asks 1,000 randomly chosen adults, and only 35% support it. Explain which result you would trust more, and why.", size:"3–4 sentences", model:"I would trust the random sample more. In a random sample, everyone in the population has the same chance of being picked, so the sample tends to keep the population’s mix. The radio poll is self-selected. Only people who listen to that station and feel strongly enough to text take part. So whole groups may be missing, however many replies there are. How people are chosen matters more than how many. I would still check the response rate, because non-response can bias even a random sample.", points:["Chooses the random sample", "Explains that everyone has the same chance of being picked", "Explains why a self-selected sample can miss whole groups", "States that how people are chosen matters more than how many"]}
+    {id:"e2u1-l5-x4", after:3, type:"sort", q:"Is each research plan ethically acceptable as described, or does it need to change?", buckets:["Acceptable as described","Needs to change"], items:[
+      {t:"Participants read a plain information sheet, sign a consent form and are told they can stop at any time.", b:0, why:"This is standard informed consent with a clear right to withdraw."},
+      {t:"A researcher secretly records conversations in a staff room to study workplace gossip.", b:1, why:"Secretly recording private talks without consent breaks privacy and informed consent."},
+      {t:"Quotes are published with names changed and identifying details, such as exact job titles, removed.", b:0, why:"This protects confidentiality, as ethics codes require."},
+      {t:"A study collects data from 15-year-olds without asking their parents, against local rules.", b:1, why:"Research with minors usually needs guardian permission as well as the young person’s agreement. Local law and ethics rules apply."},
+      {t:"An online study says it is about “memory” when it is really about racial attitudes, with no ethics review or debriefing.", b:1, why:"Deception is only allowed in rare cases with ethics approval and debriefing. Here there is neither."},
+      {t:"A researcher uses a published government dataset with no names or identifying details.", b:0, why:"Analyzing properly anonymized public data is generally low risk and acceptable. This holds as long as no one tries to re-identify people."}
+    ]}
    ],
-   apply:{intro:"Try small, safe versions of real research methods. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
-     {t:"Draft and test a mini survey", how:["Choose a topic, such as how people in your household or friend group get their news.","Write five to eight questions: mostly closed-ended, plus one open-ended question.","Check each one against the wording problems in this lesson: leading, double-barrelled, loaded and assumptions.","Ask one willing friend or family member to try it and tell you which questions were unclear. Don’t send it to strangers."], write:"Topic… My questions… Problems I found and fixed… What my tester said…"},
-     {t:"A short, consented interview", how:["Ask a friend or family member if they would talk for 15 minutes about how something has changed in their lifetime. Examples are shopping, communication, work or travel.","Explain what it’s for, that they can skip any question or stop at any time, and that you won’t use their name.","Ask open questions and take brief notes, not a recording, unless they agree to one.","Afterwards, write up three themes without any identifying details."], write:"Topic… How I explained consent… Three themes (no names or identifying details)…"},
-     {t:"A small content analysis", how:["Choose 20 items of public content: adverts, news headlines, or covers of a magazine.","Decide on two or three things to count (for example, the apparent gender and age of people shown, and what they are doing).","Write your coding rules first, then count.","Note one reliability problem (would someone else code the same way?) and one validity problem."], write:"My 20 items… Coding rules… Counts… Reliability and validity concerns…"},
-     {t:"Find secondary data about your area", how:["Visit your country’s national statistics office website (or a source such as the World Bank’s open data site).","Find one table about your region. It can show population by age, household size, jobs or education.","Write down the source, the year, what was measured and how (census or sample survey).","Note one question this data can answer and one it can’t."], write:"Source and year… What was measured… One question it answers… One it can’t…"}
-   ], proof:"Four things. First, a tested mini questionnaire with notes on what you fixed. Second, three anonymous interview themes. Third, a small content analysis with your coding rules and counts. Fourth, one table of official data with its source, year and limits."},
+   apply:{intro:"Try a short, consented interview, following this lesson’s rules. Only involve people who agree, let them skip any question, and keep what they say private.", tasks:[
+     {t:"A short, consented interview", how:["Ask a friend or family member if they would talk for 15 minutes about how something has changed in their lifetime. Examples are shopping, communication, work or travel.","Use your consent explanation from Your turn 1: what it’s for, that they can skip any question or stop at any time, and that you won’t use their name.","Ask open questions and take brief notes, not a recording, unless they agree to one.","Afterwards, write up three themes without any identifying details."], write:"Topic… How I explained consent… Three themes (no names or identifying details)…"},
+     {t:"Check a study’s ethics", how:["Find a news report about a study with people (health, education, social media).","Note whether the report says how people agreed to take part, how their identities were protected, and who paid for the study.","Write one question you would ask the researchers about ethics."], write:"The study… Consent… Identities… Funding… My question…"}
+   ], proof:"Two things. First, three interview themes with no identifying details, and the consent explanation you used. Second, notes on the ethics of one reported study."},
    read:[
-     {book:"soc", where:"Chapter 2, Section 2.2 “Research Methods” (on LibreTexts: 2.3)", note:"Covers surveys, populations and samples, field research (participant observation, ethnography, institutional ethnography, case studies), experiments and secondary data analysis."},
      {book:"soc", where:"Chapter 2, Section 2.3 “Ethical Concerns” (on LibreTexts: 2.4)", note:"Covers value neutrality, the ASA Code of Ethics and historical examples. The textbook says the code was established in 1905; 1905 is when the ASA itself was founded, and the current Code of Ethics was approved in 2018."}
    ]
   }
@@ -600,12 +1272,12 @@ ICA.addUnit({
      {t:"latent function", ok:true, why:"Yes. The study groups are a real, useful result that nobody planned. Unintended positive consequences are latent functions."},
      {t:"dysfunction", why:"A dysfunction is a harmful consequence. Teenagers studying together is helpful, so it is not a dysfunction."},
      {t:"social fact", why:"A social fact is a shared rule or custom that shapes behavior. Merton’s terms describe the consequences of a practice, and this one was unintended."}]},
-   {id:"e2u1-cp04", lesson:"e2u1-l4", level:2, q:"A town grew from 50,000 to 80,000 residents. Yearly burglaries rose from 20 to 24. A headline says “Burglary up 20%”. What happened to the **burglary rate** per 100,000?", options:[
+   {id:"e2u1-cp04", lesson:"e2u1-l8", level:2, q:"A town grew from 50,000 to 80,000 residents. Yearly burglaries rose from 20 to 24. A headline says “Burglary up 20%”. What happened to the **burglary rate** per 100,000?", options:[
      {t:"It rose by 20%, from 40 to 48, just as the headline says", why:"48 comes from dividing this year’s 24 burglaries by last year’s population. Use each year’s own population: 24 ÷ 80,000 × 100,000 = 30."},
      {t:"It fell from 40 to 30, because the population grew faster than burglaries", ok:true, why:"Correct. 20 ÷ 50,000 × 100,000 = 40, and 24 ÷ 80,000 × 100,000 = 30. The count rose, but each resident’s risk fell. Rates, not raw counts, show this."},
      {t:"It stayed the same, because burglaries and population both went up", why:"Both rose, but not by the same share: burglaries by 20%, population by 60%. So the rate fell from 40 to 30 per 100,000."},
      {t:"It can’t be calculated, because the town’s population changed between years", why:"That is exactly why we use rates. Dividing each year’s count by that year’s population (× 100,000) makes the two years comparable."}]},
-   {id:"e2u1-cp05", lesson:"e2u1-l5", level:2, q:"Ikaika wants to know whether newspapers in his country have described climate change differently since the 1990s. He can use a digital archive of old articles. Which method fits best?", options:[
+   {id:"e2u1-cp05", lesson:"e2u1-l9", level:2, q:"Ikaika wants to know whether newspapers in his country have described climate change differently since the 1990s. He can use a digital archive of old articles. Which method fits best?", options:[
      {t:"An experiment that shows readers different articles", why:"An experiment could test how articles affect readers today. But it cannot show how newspaper coverage changed over 30 years."},
      {t:"Participant observation in a newsroom for six months", why:"This shows how journalists work now. It cannot show how articles from the 1990s were written."},
      {t:"A survey asking readers what they remember about past coverage", why:"Memories are unreliable and show readers’ views, not what the articles actually said. The archive holds the real evidence."},
@@ -615,32 +1287,32 @@ ICA.addUnit({
      {t:"80%; that is high enough to trust the results", why:"Check the calculation: 400 ÷ 5,000 × 100 = 8%, not 80%. Only a small share of staff replied."},
      {t:"8%; but 400 replies is a large number, so the results represent all staff", why:"How people end up in a sample matters more than how many. A low response rate can leave out whole groups, however many replies there are."},
      {t:"12.5%; low, but normal for online surveys", why:"12.5 is 5,000 ÷ 400. The response rate is completed ÷ invited × 100, which is 8%."}]},
-   {id:"e2u1-cp07", lesson:"e2u1-l4", level:2, q:"Two students do a content analysis of 200 TV adverts. They code whether each advert shows a woman “in a position of authority”, but they disagree on a third of the adverts. What is the problem, and the best fix?", options:[
-     {t:"A Hawthorne effect; the adverts changed because they were being studied", why:"Content analysis is nonreactive: adverts can’t change their behavior when studied. The problem is the coders’ inconsistency."},
-     {t:"Weak reliability; agree a precise operational definition, then recode", ok:true, why:"Right. Coders who disagree produce inconsistent results that wouldn’t replicate. A clear operational definition (for example, giving orders, or a job title such as manager) makes coding consistent."},
-     {t:"A sample that is too small; code 2,000 adverts instead", why:"More adverts would not fix the disagreement. Unless the definition is clearer, the coders will still disagree on a third of them."},
-     {t:"Weak validity; they should replace the adverts with a survey of viewers", why:"Disagreement between coders is a consistency (reliability) problem. A survey would answer a different question: what viewers think, not what adverts show."}]},
-   {id:"e2u1-cp08", lesson:"e2u1-l3", level:2, q:"Nadia asks: “In households where both partners work full time, why do cooking and caring for older relatives still fall mostly on women?” Which lens frames her question most directly?", options:[
+   {id:"e2u1-cp07", lesson:"e2u1-l9", level:2, q:"Two students do a content analysis of 200 TV ads. They code whether each ad shows a woman “in a position of authority”, but they disagree on a third of the ads. What is the problem, and the best fix?", options:[
+     {t:"A Hawthorne effect; the ads changed because they were being studied", why:"Content analysis is nonreactive: ads can’t change their behavior when studied. The problem is the coders’ inconsistency."},
+     {t:"Weak reliability; agree on a precise operational definition, then recode", ok:true, why:"Right. Coders who disagree produce inconsistent results that wouldn’t replicate. A clear operational definition (for example, giving orders, or a job title such as manager) makes coding consistent."},
+     {t:"A sample that is too small; code 2,000 ads instead", why:"More ads would not fix the disagreement. Unless the definition is clearer, the coders will still disagree on a third of them."},
+     {t:"Weak validity; they should replace the ads with a survey of viewers", why:"Disagreement between coders is a consistency (reliability) problem. A survey would answer a different question: what viewers think, not what ads show."}]},
+   {id:"e2u1-cp08", lesson:"e2u1-l7", level:2, q:"Nadia asks: “In households where both partners work full time, why do cooking and caring for older relatives still fall mostly on women?” Which lens frames her question most directly?", options:[
      {t:"Structural functionalism", why:"Functionalism asks how a practice helps keep society stable. Nadia’s question asks why work is divided unequally by gender."},
      {t:"Symbolic interactionism", why:"Interactionism could explore what housework means to each partner. But Nadia’s question is about gender inequality."},
      {t:"Feminist theory", ok:true, why:"Yes. Feminist theory puts gender at the center and studies how inequality is produced, including who does unpaid care at home."},
      {t:"Positivism", why:"Positivism is an approach to evidence (finding laws through observation), not a lens that focuses on gender."}]},
-   {id:"e2u1-cp09", lesson:"e2u1-l1", level:3, q:"A report finds that, across 300 towns, those with more public parks have lower rates of heart disease. An official says: “Kwame lives in a town with many parks, so his heart is healthy. And building parks will cut heart disease.” What is the best criticism?", options:[
+   {id:"e2u1-cp09", lesson:"e2u1-l8", level:3, q:"A report finds that, across 300 towns, those with more public parks have lower rates of heart disease. An official says: “Kwame lives in a town with many parks, so his heart is healthy. And building parks will cut heart disease.” What is the best criticism?", options:[
      {t:"Nothing is wrong: a pattern across 300 towns proves both claims", why:"A pattern across many towns shows an association. It doesn’t prove cause, and it never tells you about one person."},
      {t:"The claim about Kwame is fair, but the claim about building parks is not", why:"Group rates describe averages; they never predict what is true of one individual, so the claim about Kwame is not fair either."},
      {t:"The only problem is the sample: 300 towns is too few to show a pattern", why:"300 towns is plenty to show a pattern. The real problems are applying a group rate to one person and treating correlation as cause."},
      {t:"Town rates say nothing certain about Kwame, and a third variable, such as town wealth, could explain both", ok:true, why:"Right. Patterns describe groups, not individuals. And wealthier towns may have more parks and less heart disease for other reasons, so the link may be spurious."}]},
-   {id:"e2u1-cp10", lesson:"e2u1-l2", level:3, q:"Lerato plans a study of how families cope with rising food prices. First she analyzes census figures on household income by neighborhood. Then she interviews 20 families about how they get by. How does her design relate to sociology’s two ways of knowing?", options:[
+   {id:"e2u1-cp10", lesson:"e2u1-l6", level:3, q:"Lerato plans a study of how families cope with rising food prices. First she analyzes census figures on household income by neighborhood. Then she interviews 20 families about how they get by. How does her design relate to sociology’s two ways of knowing?", options:[
      {t:"It is purely positivist, because it includes statistics", why:"The interviews seek meanings from the inside, which is interpretive. A study with some statistics can still use both approaches."},
      {t:"It combines a positivist, quantitative strand with an interpretive one", ok:true, why:"Yes. Census figures show patterns; interviews show meanings and experiences. Most sociologists today use both, and combining them covers each one’s weak spots."},
-     {t:"It mixes two approaches that cannot be combined in one study", why:"Positivist and interpretive research are often combined. The guide says most sociologists today use both, and mixed methods is common."},
+     {t:"It mixes two approaches that cannot be combined in one study", why:"Positivist and interpretive research are often combined. This unit says most sociologists today use both, and mixed methods is common."},
      {t:"It is purely interpretive, because the census figures don’t count as evidence", why:"Census figures are secondary data and are real evidence. They give the quantitative, positivist side of the study."}]},
-   {id:"e2u1-cp11", lesson:"e2u1-l3", level:3, q:"Ji-ho uses conflict theory to study a national university entrance exam. Which is a **testable hypothesis** that fits his lens?", options:[
+   {id:"e2u1-cp11", lesson:"e2u1-l4", level:3, q:"Ji-ho uses conflict theory to study a national university entrance exam. Which is a **testable hypothesis** that fits his lens?", options:[
      {t:"The exam is deeply unfair and should be abolished.", why:"This is a value judgment, not a testable statement about how variables are related. Evidence alone can’t show it is right or wrong."},
      {t:"The exam helps society by sorting people into suitable jobs.", why:"This is a functionalist claim about stability, and as worded it is too vague to test. Conflict theory asks who benefits and who pays."},
      {t:"Students from high-income families get higher scores than students from low-income families with similar school grades.", ok:true, why:"Right. It asks who benefits from the exam (the conflict question), and it relates two measurable variables, family income and exam score, so evidence could prove it wrong."},
      {t:"For students, sitting the exam feels like a rite of passage into adulthood.", why:"This is about meanings, which fits symbolic interactionism or interpretive research. It doesn’t ask who gains and who loses."}]},
-   {id:"e2u1-cp12", lesson:"e2u1-l5", level:3, q:"Selin wants to study how staff in a fast-food restaurant deal with rude customers. She fears staff will act differently if they know they are being studied. She plans to take a job there and observe secretly. What is the best advice?", options:[
+   {id:"e2u1-cp12", lesson:"e2u1-l10", level:3, q:"Selin wants to study how staff in a fast-food restaurant deal with rude customers. She fears staff will act differently if they know they are being studied. She plans to take a job there and observe secretly. What is the best advice?", options:[
      {t:"Go ahead without approval: avoiding the Hawthorne effect is enough reason on its own", why:"The Hawthorne effect is a real problem, but it doesn’t remove the need for ethical review. Deception needs approval and strict conditions."},
      {t:"Get ethics review approval first. Secret observation is allowed only if risk is minimal, there is no other way, and staff are debriefed", ok:true, why:"Correct. Deception is acceptable only under these conditions, and the ethics review must happen before any data is collected."},
      {t:"Start now and ask an ethics committee for approval later, once she knows the data is useful", why:"Ethics review happens before any data is collected, not after. Approval cannot be given to research that has already been done."},
@@ -814,7 +1486,7 @@ ICA.addUnit({
       {list:[
         "**Change and conflict:** functionalism struggles to explain how societies change, or why conflict is common.",
         "**Circularity:** assuming that whatever exists must serve a function, and then citing its existence as proof.",
-        "**Conservatism:** it can make existing inequalities look necessary. The [[davis-moore|Davis–Moore thesis]] (1945), which argued that unequal rewards ensure important jobs are filled, is the best-known example and is widely criticized (see {{class-caste}})."
+        "**Conservatism:** it can make existing inequalities look necessary. The [[davis-moore|Davis–Moore hypothesis]] (1945), which argued that unequal rewards ensure important jobs are filled, is the best-known example and is widely criticized (see {{class-caste}})."
       ]},
       "Your textbook notes that many sociologists now believe functionalism is no longer useful as a macro-level theory, though it still serves a useful purpose in some mid-level analyses. Terms like latent function and dysfunction are used across the discipline, including by researchers who reject functionalism as a whole.",
       "Merton also argued for theories of the “middle range”: explanations more general than single studies but far less sweeping than theories of whole societies. His strain theory of deviance, which you’ll meet in Unit 3 ([[strain-theory]]), is an example. Today functional analysis survives mostly in this middle-range form, as a set of questions about what institutions do and for whom, rather than as a complete theory of society."
@@ -1018,7 +1690,7 @@ ICA.addUnit({
       "**Probability (random) sampling** gives every unit a known chance of selection, which lets researchers estimate how accurate results are. Types include simple random, systematic and stratified sampling. **Non-probability sampling** (convenience, volunteer, quota, purposive) is quicker but its error can’t be estimated.",
       "**Question design** matters as much as sampling:",
       {list:[
-        "Avoid leading, loaded and double-barrelled questions.",
+        "Avoid leading, loaded and double-barreled questions.",
         "Don’t assume circumstances (car ownership, a partner, a job).",
         "Offer balanced answer options and a way to say “don’t know” where sensible.",
         "Pilot the questionnaire with a few people first."
@@ -1321,10 +1993,10 @@ ICA.addUnit({
       "Weber’s wife, Marianne Weber, a scholar in her own right, edited and published many of his works after his death."
      ],
      pro:[
-      "Weber wrote that rationalized modern life could become a kind of cage; Talcott Parsons’s 1930 English translation of *The Protestant Ethic* rendered this as the famous “iron cage”. Later scholars have debated the translation and its implications; George Ritzer’s McDonaldization thesis applies the idea to fast-food-style organization (see {{mcdonaldization}}).",
+      "Weber wrote that rationalized modern life could become a kind of cage; Talcott Parsons’s 1930 English translation of *The Protestant Ethic* rendered this as the famous “iron cage”. Later scholars have debated the translation and its implications; George Ritzer’s McDonaldization argument applies the idea to fast-food-style organization (see {{mcdonaldization}}).",
       "Critiques:",
       {list:[
-        "**The Protestant Ethic thesis:** historians have argued that capitalist practices existed earlier in Catholic regions such as the Italian city-states, and that other factors (trade, institutions, colonial wealth) mattered more. Weber himself said he was tracing one causal strand, not the whole story.",
+        "**The Protestant Ethic argument:** historians have argued that capitalist practices existed earlier in Catholic regions such as the Italian city-states, and that other factors (trade, institutions, colonial wealth) mattered more. Weber himself said he was tracing one causal strand, not the whole story.",
         "**Value neutrality:** many sociologists doubt full value freedom is possible; Weber’s own position was subtler, distinguishing the choice of topic (shaped by values) from the conduct of analysis (which should be impartial)."
       ]},
       "Weber’s legacy runs through interpretive sociology, the study of organizations and bureaucracy, the sociology of religion, political sociology and comparative historical research.",
@@ -1374,6 +2046,8 @@ ICA.addUnit({
    {id:"reliability", term:"Reliability", def:"How consistently a measure gives the same results, so that a repeated study would find the same thing.", codex:"scientific-method-sociology"},
    {id:"validity", term:"Validity", def:"How well a study or measure captures what it was designed to measure.", codex:"scientific-method-sociology"},
    {id:"interpretive-framework", term:"Interpretive framework", def:"A research approach that seeks to understand social worlds from participants’ points of view, often without a hypothesis at the start.", codex:"scientific-method-sociology"},
+   {id:"agency", term:"Agency", def:"People’s capacity to act, make choices and change their situation, even though society shapes and limits their options.", codex:"sociological-imagination"},
+   {id:"mixed-methods", term:"Mixed methods", def:"Using more than one research method in a study, such as statistics and interviews, so that each covers the other’s weak spots.", codex:"field-research"},
    {id:"value-neutrality", term:"Value neutrality", def:"Weber’s principle of staying impartial, without bias or judgment, when conducting and interpreting research.", codex:"scientific-method-sociology"},
    {id:"population-research", term:"Population (in research)", def:"Everyone a study is about, such as all secondary-school teachers in a country.", codex:"survey-research"},
    {id:"sample", term:"Sample", def:"A manageable number of people chosen from a population to represent it.", codex:"survey-research"},
@@ -1414,10 +2088,10 @@ ICA.addUnit({
    {id:"e2u1-q04", lesson:"e2u1-l1", level:2, q:"Which situation is best described as a public issue rather than a personal trouble?", options:[
      {t:"Across a country, many small farmers lose land after trade rules change.", ok:true, why:"Many people are affected at once by a structural cause, the trade rules. That is a public issue."},
      {t:"Lucía loses her phone on a bus.", why:"One event within one person’s life is a personal trouble."},
-     {t:"Kenji and his roommate argue for the third time this week about the washing-up.", why:"A disagreement in one household, with no wider cause described, is a personal trouble."},
+     {t:"Kenji and his roommate argue for the third time this week about the dishes.", why:"A disagreement in one household, with no wider cause described, is a personal trouble."},
      {t:"Amara catches a cold after walking home in the rain.", why:"A one-off personal event with an individual cause is a personal trouble."}
    ]},
-   {id:"e2u1-q05", lesson:"e2u1-l1", level:3, q:"Dmitri says: “Durkheim showed suicide follows social patterns, so I can predict which of my neighbours will take their own life.” What is wrong with his reasoning?", options:[
+   {id:"e2u1-q05", lesson:"e2u1-l1", level:3, q:"Dmitri says: “Durkheim showed suicide follows social patterns, so I can predict which of my neighbors will take their own life.” What is wrong with his reasoning?", options:[
      {t:"Patterns describe group rates, not what one person will do.", ok:true, why:"Group rates show tendencies. Using them to predict or judge one person is a basic error."},
      {t:"Durkheim actually found suicide has no social patterns.", why:"He found the opposite: rates differed steadily between groups."},
      {t:"Nothing: social patterns let you predict individuals exactly.", why:"Social patterns are probabilities across groups. They never determine one person’s actions."},
@@ -1435,11 +2109,11 @@ ICA.addUnit({
      {t:"Assume it’s a coincidence.", why:"A pattern that repeats across a family and across generations needs a social explanation, not luck."},
      {t:"Decide which sibling made the better choice.", why:"That is a value judgment, not an explanation of the pattern."}
    ]},
-   {id:"e2u1-q08", lesson:"e2u1-l1", level:2, q:"Someone says, “Sociology is just common sense.” Which reply is most accurate?", options:[
-     {t:"No: sociology tests common-sense claims with systematic evidence.", ok:true, why:"Common sense often contradicts itself or is wrong. Sayings like “birds of a feather flock together” and “opposites attract” can’t both be the rule. Research finds out which holds, when."},
-     {t:"Yes, sociologists just write down what everyone already believes.", why:"Research often contradicts popular beliefs. That’s much of its value."},
-     {t:"No, because sociology never uses evidence from everyday life.", why:"Sociology studies everyday life all the time. The difference is that it gathers evidence in a planned way."},
-     {t:"Yes, so sociological findings don’t need to be checked.", why:"All findings need checking. That is why methods are reported in detail."}
+   {id:"e2u1-q08", lesson:"e2u1-l1", level:2, q:"Someone claims that people mostly marry partners with a similar level of schooling. Which way of checking this is the most systematic?", options:[
+     {t:"Compare the schooling of both partners in a large set of marriage records or survey data", ok:true, why:"Right. Systematic means evidence gathered in a planned way that others can check, across many cases, not a few memorable ones."},
+     {t:"Ask three married friends what they think", why:"Three friends are a tiny, hand-picked group, and their views are opinions, not records of who married whom."},
+     {t:"Decide by which proverb sounds truer, “birds of a feather” or “opposites attract”", why:"Proverbs are common sense, and they contradict each other. Research is needed to decide."},
+     {t:"Read one famous couple’s life story", why:"One case, chosen because it is famous, can’t show what is common."}
    ]},
    {id:"e2u1-q09", lesson:"e2u1-l1", level:2, q:"Which job most directly uses the sociological skill of designing surveys and interviews?", options:[
      {t:"A user researcher studying how people use an app", ok:true, why:"Finding out how different people use, say, a public transport app is social research. Planning questions, choosing whom to ask and analyzing answers are core research skills from sociology."},
@@ -1472,31 +2146,31 @@ ICA.addUnit({
      {t:"founded conflict theory", why:"Conflict theory grew mainly from Marx."},
      {t:"invented the survey experiment", why:"That isn’t one of her contributions."}
    ]},
-   {id:"e2u1-q14", lesson:"e2u1-l2", level:2, q:"In Suicide (1897), what did Durkheim argue explains differences in suicide rates between groups?", options:[
+   {id:"e2u1-q14", lesson:"e2u1-l6", level:2, q:"In Suicide (1897), what did Durkheim argue explains differences in suicide rates between groups?", options:[
      {t:"How strongly groups integrate and regulate their members", ok:true, why:"He linked suicide rates to social integration and regulation. This showed a social cause behind an act that seems private."},
      {t:"Differences in the weather between countries", why:"Durkheim looked at explanations like climate and rejected them. He preferred social explanations."},
      {t:"Purely individual psychology, with no social pattern", why:"His point was the opposite: rates followed stable social patterns."},
      {t:"How wealthy each individual was, and nothing else about their lives", why:"Wealth wasn’t his central explanation; integration and regulation were."}
    ]},
-   {id:"e2u1-q15", lesson:"e2u1-l2", level:2, q:"Which statement best captures Weber’s idea of verstehen?", options:[
+   {id:"e2u1-q15", lesson:"e2u1-l6", level:2, q:"Which statement best captures Weber’s idea of verstehen?", options:[
      {t:"Researchers must understand what an action means to those doing it.", ok:true, why:"Verstehen is understanding action from the actor’s point of view."},
      {t:"Researchers should count behaviors and ignore the reasons people give.", why:"That is the opposite of verstehen."},
      {t:"Society is a body whose organs each have a function.", why:"That is Spencer’s organic analogy, part of functionalism."},
      {t:"History is driven only by class conflict.", why:"That is Marx’s view; Weber added the role of beliefs and meanings."}
    ]},
-   {id:"e2u1-q16", lesson:"e2u1-l2", level:3, q:"A researcher wants to compare unemployment rates across 50 countries and test whether they are linked to the share of jobs in manufacturing. Which approach is this closest to?", options:[
-     {t:"Positivist: large-scale quantitative data used to test a relationship", ok:true, why:"Comparing statistics across many cases to test a general pattern follows the positivist tradition of Comte and Durkheim."},
-     {t:"Interpretive: understanding meanings from the inside", why:"Nothing here involves exploring how people understand their situation."},
-     {t:"Dramaturgical: studying front-stage performance", why:"Dramaturgy is a micro approach to interaction, not cross-national statistics."},
-     {t:"Case study: analyzing a single organization in depth", why:"Fifty countries compared statistically is the opposite of a single case."}
+   {id:"e2u1-q16", lesson:"e2u1-l6", level:3, q:"A researcher compares unemployment rates across 50 countries and tests whether they are linked to the share of jobs in manufacturing. What kind of data, and which tradition, does this mainly use?", options:[
+     {t:"Quantitative data, in the positivist tradition", ok:true, why:"It compares numbers across many cases to test a general pattern. That is quantitative, positivist research, like Durkheim’s Suicide."},
+     {t:"Qualitative data, in the interpretive tradition", why:"Nothing here explores how people understand their situation in their own words. It compares statistics."},
+     {t:"Qualitative data, in the positivist tradition", why:"Unemployment rates and job shares are numbers, so the data are quantitative."},
+     {t:"No data: it is a theory only", why:"It uses statistics from 50 countries to test a relationship. That is empirical research."}
    ]},
-   {id:"e2u1-q17", lesson:"e2u1-l2", level:2, q:"What did W. E. B. Du Bois show in The Philadelphia Negro (1899)?", options:[
+   {id:"e2u1-q17", lesson:"e2u1-l6", level:2, q:"What did W. E. B. Du Bois show in The Philadelphia Negro (1899)?", options:[
      {t:"That problems blamed on character came from discrimination and poverty", ok:true, why:"People often blamed the character of Black residents for their problems. Du Bois showed that the causes were discrimination, poverty and history. His door-to-door study of 1896–97 used evidence to challenge explanations based on character or biology."},
      {t:"That cities have no effect on people’s lives", why:"His study showed how urban conditions and discrimination shaped life chances."},
      {t:"That positivist methods can never be used to study race", why:"He used systematic empirical methods to study race."},
      {t:"That the Industrial Revolution never reached cities in the United States", why:"That’s untrue and not his topic."}
    ]},
-   {id:"e2u1-q18", lesson:"e2u1-l2", level:3, q:"Tomás reads a textbook timeline that lists only Comte, Marx, Durkheim and Weber as sociology’s founders. What is the strongest criticism of this list?", options:[
+   {id:"e2u1-q18", lesson:"e2u1-l6", level:3, q:"Tomás reads a textbook timeline that lists only Comte, Marx, Durkheim and Weber as sociology’s founders. What is the strongest criticism of this list?", options:[
      {t:"It leaves out figures such as Martineau, Du Bois and Ibn Khaldun.", ok:true, why:"These figures were overlooked largely because of gender, race or region. Historians of sociology now recognize that the standard canon excluded important contributors. The reasons were unrelated to the quality of their work."},
      {t:"Marx should be removed from the list because he lived in London.", why:"Where Marx lived is irrelevant to his influence on the discipline."},
      {t:"Weber shouldn’t be included because he used interpretive methods.", why:"Interpretive sociology is a core tradition, and Weber was central to it."},
@@ -1512,34 +2186,34 @@ ICA.addUnit({
    {id:"e2u1-q20", lesson:"e2u1-l3", level:1, q:"Which question is most typical of conflict theory?", options:[
      {t:"Who benefits from this arrangement, and who pays?", ok:true, why:"Conflict theory sees society as a fight over limited resources. It asks whose interests are served."},
      {t:"How does this institution help society stay stable?", why:"That is the functionalist question."},
-     {t:"What does this symbol mean to the people using it?", why:"That is the symbolic interactionist question."},
-     {t:"How is the self formed through interaction?", why:"That is a symbolic interactionist question, from Mead."}
+     {t:"What does this symbol mean to the people using it?", why:"That asks about meanings, like Weber’s verstehen. It doesn’t ask who gains and who pays."},
+     {t:"How is the self formed through interaction?", why:"That is a close-up, micro question about everyday life. Conflict theory looks at groups competing for resources."}
    ]},
-   {id:"e2u1-q21", lesson:"e2u1-l3", level:2, q:"Mei studies how strangers in a hospital waiting room decide whether to start a conversation, using glances, posture and small talk. Which perspective fits best?", options:[
+   {id:"e2u1-q21", lesson:"e2u1-l7", level:2, q:"Mei studies how strangers in a hospital waiting room decide whether to start a conversation, using glances, posture and small talk. Which perspective fits best?", options:[
      {t:"Symbolic interactionism", ok:true, why:"Face-to-face interaction is the core of symbolic interactionism. So are the meanings of glances and gestures."},
      {t:"Structural functionalism", why:"Functionalism looks at how large structures help keep society stable. It does not look at the details of small interactions."},
      {t:"Conflict theory", why:"Nothing in this study focuses on competition for resources or power."},
      {t:"Positivism", why:"Positivism is a research approach. It is not one of the theoretical perspectives, and this study is about meanings."}
    ]},
-   {id:"e2u1-q22", lesson:"e2u1-l3", level:2, q:"In Goffman’s dramaturgy, which is an example of “backstage”?", options:[
+   {id:"e2u1-q22", lesson:"e2u1-l7", level:2, q:"In Goffman’s dramaturgy, which is an example of “backstage”?", options:[
      {t:"Teachers chatting informally in the staff room between classes", ok:true, why:"Backstage is out of the audience’s view, where people drop their public performance."},
      {t:"A teacher presenting a lesson to a class", why:"Performing for an audience is front stage."},
      {t:"A politician giving a televised speech", why:"That is a very public front-stage performance."},
      {t:"A receptionist greeting visitors", why:"Greeting the public is front stage."}
    ]},
-   {id:"e2u1-q23", lesson:"e2u1-l3", level:1, q:"Who introduced the term intersectionality, and when?", options:[
+   {id:"e2u1-q23", lesson:"e2u1-l7", level:1, q:"Who introduced the term intersectionality, and when?", options:[
      {t:"Kimberlé Crenshaw, in a 1989 article", ok:true, why:"The American legal scholar first used it in a 1989 article in the University of Chicago Legal Forum."},
      {t:"Karl Marx, in 1848", why:"Marx focused on class; the term came much later."},
      {t:"Erving Goffman, in 1959", why:"Goffman developed dramaturgy, not intersectionality."},
      {t:"Auguste Comte, in 1838", why:"Comte popularized the word sociology, not intersectionality."}
    ]},
-   {id:"e2u1-q24", lesson:"e2u1-l3", level:3, q:"A government report finds that, on average, women and men in a profession earn similar pay, and so do workers born in and outside the country. Fatima suspects a problem is still hidden. What analysis would best test her suspicion?", options:[
-     {t:"Compare pay for combined groups, such as women born abroad.", ok:true, why:"Comparing combined groups, such as women born outside the country, with other groups is an intersectional analysis. Gaps can hide where categories combine, even when each category looks equal on its own."},
-     {t:"Look only at the overall average pay for the whole profession.", why:"An overall average would hide even more than the separate comparisons."},
-     {t:"Interview one manager about whether there is a problem.", why:"One person’s opinion can’t test whether a pay gap exists in the data."},
-     {t:"Accept the report, because averages can’t hide anything.", why:"Averages for single categories can hide gaps at their intersections. That was Crenshaw’s point."}
+   {id:"e2u1-q24", lesson:"e2u1-l7", level:3, q:"A city survey finds that, on average, women feel as safe on night buses as men do, and older riders feel as safe as younger riders. Fatima suspects a problem is still hidden. What analysis would best test her suspicion?", options:[
+     {t:"Compare combined groups, such as older women, with other riders.", ok:true, why:"Comparing combined groups is an intersectional analysis. A gap can hide where categories combine, even when each category looks equal on its own."},
+     {t:"Look only at the average for all riders.", why:"An overall average would hide even more than the separate comparisons."},
+     {t:"Ask one bus driver whether there is a problem.", why:"One person’s opinion can’t test whether a gap exists in the data."},
+     {t:"Accept the survey, because averages can’t hide anything.", why:"Averages for single categories can hide gaps at their intersections. That was Crenshaw’s point."}
    ]},
-   {id:"e2u1-q25", lesson:"e2u1-l3", level:2, q:"Which critique is most often made of symbolic interactionism?", options:[
+   {id:"e2u1-q25", lesson:"e2u1-l7", level:2, q:"Which critique is most often made of symbolic interactionism?", options:[
      {t:"It tends to neglect large structures and power.", ok:true, why:"It can neglect the large structures and power differences that shape interactions. Its micro focus is both its strength and its main weakness."},
      {t:"It ignores what things mean to people.", why:"Meaning is precisely what it studies."},
      {t:"It tends to explain everything through economic class.", why:"That critique is aimed at some versions of conflict theory."},
@@ -1547,22 +2221,22 @@ ICA.addUnit({
    ]},
    {id:"e2u1-q26", lesson:"e2u1-l3", level:3, q:"A city introduces a congestion charge for driving into the center. Which statement correctly applies a perspective?", options:[
      {t:"A conflict theorist asks if poorer drivers pay a bigger share of their income.", ok:true, why:"Lower-income drivers may have fewer alternatives. Asking who bears the costs and who gains is the conflict perspective applied correctly."},
-     {t:"A symbolic interactionist calculates the total revenue the charge raises.", why:"Revenue totals are a macro, economic question, not a study of meaning in interaction."},
-     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Meanings to individuals are an interactionist focus. A functionalist would ask how the charge affects the city system, such as traffic flow and public transport."},
-     {t:"Feminist theory can’t say anything about transport.", why:"Feminist researchers often study transport. For example, they look at how travel patterns and safety differ by gender."}
+     {t:"A conflict theorist asks only how the charge helps traffic flow smoothly.", why:"How one part helps the whole system run is a functionalist question. Conflict theory asks who gains and who pays."},
+     {t:"A functionalist asks only what the charge means emotionally to individual drivers.", why:"Personal meanings are closer to Weber’s verstehen (Lesson 3). A functionalist would ask how the charge affects the city as a system, such as traffic flow and public transport."},
+     {t:"Neither lens can say anything about transport.", why:"Both can. Functionalism asks what transport does for the city as a whole; conflict theory asks who gains and who pays."}
    ]},
-   {id:"e2u1-q27", lesson:"e2u1-l3", level:2, q:"Why do sociologists often use several theoretical perspectives together?", options:[
+   {id:"e2u1-q27", lesson:"e2u1-l7", level:2, q:"Why do sociologists often use several theoretical perspectives together?", options:[
      {t:"Each asks different questions, so together they give a fuller picture.", ok:true, why:"Each perspective notices different things. Like different maps of one city, each perspective shows something the others leave out."},
      {t:"Because all the perspectives are wrong.", why:"They aren’t wrong; each is partial, which is why combining them helps."},
      {t:"Because the perspectives always agree, so using more makes a study longer.", why:"They often disagree. Their different questions are what make combining them useful."},
      {t:"Because a study must use exactly five perspectives.", why:"There’s no such rule. Researchers choose what fits the question."}
    ]},
    /* ---- Lesson 4 ---- */
-   {id:"e2u1-q28", lesson:"e2u1-l4", level:1, q:"Which is the third step of the scientific method as your textbook lists it?", options:[
-     {t:"Formulate a hypothesis", ok:true, why:"The steps are: ask a question, review the literature, form a hypothesis, design and carry out a study, draw conclusions, report results."},
-     {t:"Report results", why:"That is the sixth and final step."},
-     {t:"Ask a question", why:"That is the first step."},
-     {t:"Draw conclusions", why:"That is the fifth step, after collecting data."}
+   {id:"e2u1-q28", lesson:"e2u1-l4", level:1, q:"Juma has chosen his research question and read what earlier studies found. In the textbook’s six steps, what does he do next?", options:[
+     {t:"Form a hypothesis", ok:true, why:"The steps are: ask a question, review the literature, form a hypothesis, design and carry out a study, draw conclusions, report results. Juma has done the first two."},
+     {t:"Report his results", why:"That is the sixth and final step. He has no results yet."},
+     {t:"Draw conclusions", why:"That is the fifth step, after collecting data."},
+     {t:"Ask a research question", why:"He has already done that. It is the first step."}
    ]},
    {id:"e2u1-q29", lesson:"e2u1-l4", level:2, q:"In the hypothesis “Workers who can work from home some days report higher job satisfaction”, what is the dependent variable?", options:[
      {t:"Job satisfaction", ok:true, why:"Job satisfaction is the presumed effect that changes in response to working from home."},
@@ -1576,11 +2250,11 @@ ICA.addUnit({
      {t:"A definition used only by surgeons", why:"In research, “operational” means how a concept is put into practice as a measure."},
      {t:"A summary of a study’s results", why:"Results come after measurement. An operational definition is set before."}
    ]},
-   {id:"e2u1-q31", lesson:"e2u1-l4", level:3, q:"A news story says: “Cities with more libraries have lower crime, so building libraries cuts crime.” What is the best criticism?", options:[
-     {t:"A third variable, such as city wealth, may explain both.", ok:true, why:"City wealth or public spending could explain both more libraries and less crime, so the correlation may be spurious. Without ruling out third variables, it can’t show that libraries cause lower crime."},
-     {t:"Libraries and crime can’t be counted.", why:"Both can be counted. The flaw is in the causal leap."},
-     {t:"Correlations are always meaningless, so the story tells us nothing.", why:"Correlations are useful evidence; they just don’t prove cause on their own."},
-     {t:"There’s no problem: a correlation always proves cause.", why:"Correlation alone never proves causation."}
+   {id:"e2u1-q31", lesson:"e2u1-l8", level:3, q:"A study finds that cities with more public libraries have lower crime rates. Which headline reports this most accurately?", options:[
+     {t:"“Cities with more libraries have lower crime rates, study finds”", ok:true, why:"Right. It reports the correlation without claiming cause. City wealth or public spending could explain both."},
+     {t:"“Libraries cut crime”", why:"That claims cause. A correlation alone can’t show that libraries cause lower crime."},
+     {t:"“Build libraries to stop crime, study proves”", why:"One correlational study can’t prove cause, and “proves” overstates any single study."},
+     {t:"“Crime keeps people away from libraries”", why:"That claims cause in the other direction. The study found only that the two are linked."}
    ]},
    {id:"e2u1-q32", lesson:"e2u1-l4", level:2, q:"A bathroom scale always shows a weight exactly 2 kg too high. Its readings are…", options:[
      {t:"reliable but not valid", ok:true, why:"It’s consistent (reliable) but consistently wrong (not valid)."},
@@ -1592,21 +2266,21 @@ ICA.addUnit({
      {t:"Validity: it misses traditions that don’t hold weekly services.", ok:true, why:"The measure counts too few religious people in traditions that don’t center on weekly services. The operational definition doesn’t capture the concept equally for everyone. So it doesn’t measure what it claims to."},
      {t:"Reliability: people won’t remember how many services they attended.", why:"Recall could be an issue, but the central problem is that the measure misses whole ways of being religious."},
      {t:"There’s no problem, because attendance can be counted precisely.", why:"Being countable doesn’t make a measure valid."},
-     {t:"Value neutrality: Priya is biased against religion.", why:"Nothing suggests personal bias. The problem lies in the measure’s design."}
+     {t:"Her hypothesis has no dependent variable.", why:"The problem isn’t the hypothesis. It is that the measure misses whole ways of being religious."}
    ]},
-   {id:"e2u1-q34", lesson:"e2u1-l4", level:1, q:"What does the interpretive framework in sociological research aim to do?", options:[
+   {id:"e2u1-q34", lesson:"e2u1-l6", level:1, q:"What does the interpretive framework in sociological research aim to do?", options:[
      {t:"Understand social worlds from the point of view of the participants", ok:true, why:"It seeks in-depth understanding of how people experience and interpret their situations."},
      {t:"Test a fixed hypothesis using only statistics", why:"That describes a positivist, hypothesis-testing approach."},
      {t:"Avoid talking to participants", why:"The interpretive framework relies on close contact with participants."},
      {t:"Prove that one theoretical perspective is correct", why:"It aims at understanding, not at proving a perspective right."}
    ]},
-   {id:"e2u1-q35", lesson:"e2u1-l4", level:2, q:"Which action best follows Weber’s principle of value neutrality?", options:[
+   {id:"e2u1-q35", lesson:"e2u1-l10", level:2, q:"Which action best follows Weber’s principle of value neutrality?", options:[
      {t:"Reporting all findings, even those against the researcher’s own views", ok:true, why:"Value neutrality means not letting personal values bend what is collected or reported."},
      {t:"Leaving out results the researcher finds politically uncomfortable", why:"That is exactly what value neutrality forbids."},
      {t:"Choosing only participants who share the researcher’s opinions", why:"That would bias the study."},
      {t:"Changing the hypothesis after seeing the data so it always looks confirmed", why:"That undermines honest testing."}
    ]},
-   {id:"e2u1-q36", lesson:"e2u1-l4", level:3, q:"A study finds that people who volunteer report higher happiness. Kenji concludes, “Volunteering makes people happy.” Which alternative explanation shows a problem of time order?", options:[
+   {id:"e2u1-q36", lesson:"e2u1-l8", level:3, q:"A study finds that people who volunteer report higher happiness. Kenji concludes, “Volunteering makes people happy.” Which alternative explanation shows a problem of time order?", options:[
      {t:"Happier people may be more likely to start volunteering in the first place.", ok:true, why:"This is reverse causation: without knowing which came first, the direction of cause is unclear."},
      {t:"The study may have measured happiness with a standard scale.", why:"Using a standard scale is good practice, not a time-order problem."},
      {t:"Volunteering and happiness are both variables.", why:"That’s true but doesn’t challenge the causal claim."},
@@ -1620,52 +2294,161 @@ ICA.addUnit({
      {t:"everyone in the population takes part", why:"That would be a census, not a sample."}
    ]},
    {id:"e2u1-q38", lesson:"e2u1-l5", level:2, q:"“Do you agree that the new road has made the neighborhood dangerous and noisy?” What are the two main problems with this survey question?", options:[
-     {t:"It is leading and double-barrelled.", ok:true, why:"“Do you agree that…” pushes toward yes, and “dangerous and noisy” asks about two things at once."},
+     {t:"It is leading and double-barreled.", ok:true, why:"“Do you agree that…” pushes toward yes, and “dangerous and noisy” asks about two things at once."},
      {t:"It is too short and uses no jargon.", why:"Short, jargon-free questions are good. The problems are the leading wording and the double question."},
      {t:"It is open-ended and anonymous.", why:"It’s actually a closed question, and anonymity isn’t a wording problem."},
      {t:"It has no problems.", why:"It both pushes toward an answer and combines two separate issues."}
    ]},
-   {id:"e2u1-q39", lesson:"e2u1-l5", level:2, q:"Oluwaseun wants to understand how street vendors decide where to set up each morning and what their pitches mean to them. Which method fits best?", options:[
+   {id:"e2u1-q39", lesson:"e2u1-l9", level:2, q:"Oluwaseun wants to understand how street vendors decide where to set up each morning and what their pitches mean to them. Which method fits best?", options:[
      {t:"Field research, observing and talking with vendors", ok:true, why:"Field research, such as participant observation and conversations, suits this. Decisions and meanings in a real setting are best studied in the field."},
      {t:"A laboratory experiment", why:"A lab can’t reproduce the street setting, and the question isn’t about cause and effect."},
      {t:"Analysis of national census tables", why:"Census data can’t show how vendors make daily decisions or what pitches mean to them."},
      {t:"A large online poll of the general public about street markets", why:"The general public isn’t the group being studied, and a poll can’t capture these meanings well."}
    ]},
-   {id:"e2u1-q40", lesson:"e2u1-l5", level:1, q:"What is the Hawthorne effect?", options:[
+   {id:"e2u1-q40", lesson:"e2u1-l9", level:1, q:"What is the Hawthorne effect?", options:[
      {t:"People changing their behavior because they know they are being studied", ok:true, why:"Named after workplace studies at the Hawthorne Works near Chicago in the 1920s and 1930s."},
      {t:"A correlation caused by a hidden third variable", why:"That is a spurious correlation."},
-     {t:"A survey question that asks two things at once", why:"That is a double-barrelled question."},
+     {t:"A survey question that asks two things at once", why:"That is a double-barreled question."},
      {t:"The rise of sociology in the industrial era", why:"That is unrelated to the Hawthorne effect."}
    ]},
-   {id:"e2u1-q41", lesson:"e2u1-l5", level:2, q:"What is the key feature of an experiment that lets it test cause and effect?", options:[
+   {id:"e2u1-q41", lesson:"e2u1-l9", level:2, q:"What is the key feature of an experiment that lets it test cause and effect?", options:[
      {t:"Random assignment to experimental and control groups", ok:true, why:"Random assignment makes the groups alike on average. So any difference in outcome can be credited to the independent variable."},
      {t:"Asking participants what they think caused their behavior", why:"People’s own explanations can be useful, but they don’t isolate cause."},
      {t:"Studying a single case in great depth", why:"That is a case study, which can’t isolate cause in the same way."},
      {t:"Using data someone else collected", why:"That is secondary data analysis."}
    ]},
-   {id:"e2u1-q42", lesson:"e2u1-l5", level:3, q:"Hana interviews people about their experiences of debt. She knows who each person is, but in her report she uses invented names and removes details like exact job titles. Which principle is she following?", options:[
+   {id:"e2u1-q42", lesson:"e2u1-l10", level:3, q:"Hana interviews people about their experiences of debt. She knows who each person is, but in her report she uses invented names and removes details like exact job titles. Which principle is she following?", options:[
      {t:"Confidentiality", ok:true, why:"She knows identities but protects them in what she publishes. (Anonymity would mean even she couldn’t link answers to people.)"},
      {t:"Anonymity", why:"Anonymity means the researcher can’t link answers to individuals. Hana can, so this is confidentiality."},
      {t:"Deception", why:"She isn’t misleading participants about the study; she’s protecting them."},
      {t:"Value neutrality", why:"Value neutrality is about impartial analysis, not protecting identities."}
    ]},
-   {id:"e2u1-q43", lesson:"e2u1-l5", level:3, q:"A student plans to join an online support group for people with a health condition. The student will pretend to be a member and quote posts in a class project without telling anyone. What is the best advice?", options:[
+   {id:"e2u1-q43", lesson:"e2u1-l10", level:3, q:"A student plans to join an online support group for people with a health condition. The student will pretend to be a member and quote posts in a class project without telling anyone. What is the best advice?", options:[
      {t:"Don’t do it: it deceives members and lacks their consent.", ok:true, why:"Quotes could also identify vulnerable people, and any such study would need ethics review. Covert research with vulnerable people raises serious risks of harm. Ethics codes allow deception only rarely, with review and debriefing."},
      {t:"It’s fine because the posts are online.", why:"Being online doesn’t make posts free to use. Members may reasonably expect privacy, and quotes can be traced."},
      {t:"It’s fine as long as the student changes the group’s name.", why:"Changing one name doesn’t address deception, consent or traceable quotes."},
      {t:"It’s fine because class projects don’t involve real people.", why:"The posts come from real people who could be harmed."}
    ]},
-   {id:"e2u1-q44", lesson:"e2u1-l5", level:2, q:"Which research question is best answered with secondary data?", options:[
-     {t:"How has the average size of households in a country changed since 1970?", ok:true, why:"Long-term national trends are best measured with existing census and official statistics."},
-     {t:"What does a weekly family meal mean to the people who share it?", why:"Meanings in everyday life call for interviews or observation."},
-     {t:"Does a new reading program cause better reading scores?", why:"A cause-and-effect question like this is best tested with an experiment."},
-     {t:"How do new members of a choir learn its unwritten rules?", why:"That calls for field research."}
+   {id:"e2u1-q44", lesson:"e2u1-l9", level:2, q:"Bongani wants to compare the average age at first marriage in 40 countries over the past 30 years. He has no money for travel. Which method fits best?", options:[
+     {t:"Secondary data analysis of national and UN statistics", ok:true, why:"Right. Existing official statistics cover many countries and years. Collecting this himself would be impossible."},
+     {t:"An ethnography in each of the 40 countries", why:"Ethnography takes months in one place. It can’t cover 40 countries and 30 years, and he can’t travel."},
+     {t:"An experiment that assigns people to marry at different ages", why:"That would be impossible and unethical."},
+     {t:"In-depth interviews with ten married friends", why:"Ten friends can’t show national averages across 40 countries."}
    ]},
-   {id:"e2u1-q45", lesson:"e2u1-l5", level:1, q:"What must happen for consent to research to count as informed consent?", options:[
+   {id:"e2u1-q45", lesson:"e2u1-l10", level:1, q:"What must happen for consent to research to count as informed consent?", options:[
      {t:"The person agrees freely after learning about the study and its risks.", ok:true, why:"They must also know they can stop at any time. Consent must be both informed and voluntary, and it continues throughout the study."},
      {t:"The person signs a form, even if they weren’t told what the study is about.", why:"A signature without information isn’t informed consent."},
      {t:"The researcher decides the person would probably agree.", why:"Consent must come from the person, not be assumed."},
      {t:"The person’s employer agrees on their behalf.", why:"An employer can’t consent for an adult employee."}
+   ]},
+   /* ---- Added in the December 2026 redo ---- */
+   {id:"e2u1-q46", lesson:"e2u1-l2", level:2, q:"A farm is owned by a company. Seasonal workers own no land or machines and are paid by the day. Which Marxist terms fit?", options:[
+     {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"Right. The company owns the means of production (land and machines). The workers sell their labor for a wage."},
+     {t:"The workers are the bourgeoisie, because they do the farming.", why:"Doing the work doesn’t make someone an owner. The workers are the proletariat."},
+     {t:"Both are the proletariat, because both depend on the harvest.", why:"Marx divided classes by ownership of the means of production, not by who depends on what."},
+     {t:"Marx’s terms can’t apply, because the workers are seasonal.", why:"Seasonal or not, the workers own no means of production and sell their labor."}
+   ]},
+   {id:"e2u1-q47", lesson:"e2u1-l2", level:2, q:"Which part of Herbert Spencer’s thinking does sociology reject today?", options:[
+     {t:"Social Darwinism, the idea that the poor or colonized were “less fit” and shouldn’t be helped", ok:true, why:"Sociology rejects it. Evidence shows poverty and power come from history and social arrangements, and the idea was used to defend cruelty."},
+     {t:"The idea that a society has connected parts", why:"That idea lived on in functionalism, which is still used."},
+     {t:"The idea that societies change over time", why:"Sociologists agree that societies change. What they reject is the claim that the poor are naturally “unfit”."},
+     {t:"Writing a book called The Study of Sociology", why:"Writing about sociology isn’t an idea to reject. The rejected idea is social Darwinism."}
+   ]},
+   {id:"e2u1-q48", lesson:"e2u1-l3", level:1, q:"How is a paradigm different from a single theory?", options:[
+     {t:"A paradigm is a broad set of questions and assumptions. A theory is one explanation, tested against evidence.", ok:true, why:"Right. A paradigm, such as functionalism, guides which theories researchers build and test."},
+     {t:"A paradigm is always proven true; a theory is only a guess.", why:"Neither is simply true or a guess. A theory is tested against evidence, and a paradigm is a way of asking questions."},
+     {t:"They mean exactly the same thing.", why:"A paradigm is broader. Many theories can fit inside one paradigm."},
+     {t:"A paradigm is a research method, such as a survey.", why:"A survey is a method for collecting data. A paradigm is a framework of questions and assumptions."}
+   ]},
+   {id:"e2u1-q49", lesson:"e2u1-l3", level:2, q:"Which critique is most often made of conflict theory?", options:[
+     {t:"It can overlook the cooperation and shared values that also hold society together.", ok:true, why:"Right. By focusing on competition, it can miss the stability and cooperation that are also real."},
+     {t:"It ignores inequality between groups.", why:"Inequality is exactly what conflict theory studies."},
+     {t:"It only studies small face-to-face interactions.", why:"Conflict theory is a macro perspective (Lesson 1). It looks at whole groups and large structures."},
+     {t:"It assumes every social pattern helps society stay stable.", why:"That is the usual critique of functionalism."}
+   ]},
+   {id:"e2u1-q50", lesson:"e2u1-l3", level:2, q:"A country makes university entrance depend on a single exam. Many students who fail it leave education with no qualification at all. In Merton’s terms, this effect is a…", options:[
+     {t:"dysfunction", ok:true, why:"Right. It is a harmful effect on how society works: many young people are left without qualifications."},
+     {t:"manifest function", why:"A manifest function is the intended purpose, such as choosing students for university. Pushing students out of education isn’t the aim."},
+     {t:"latent function", why:"A latent function is an unintended result, usually neutral or helpful. Merton called harmful effects dysfunctions."},
+     {t:"social fact", why:"The exam rule could be a social fact, but Merton’s terms describe its consequences, and this one is harmful."}
+   ]},
+   {id:"e2u1-q51", lesson:"e2u1-l4", level:2, q:"Which statement is a testable hypothesis?", options:[
+     {t:"Residents who have lived on a street for more than ten years know more neighbors by name than newer residents.", ok:true, why:"Right. It relates two measurable variables (years lived on the street and neighbors known by name), and evidence could show it is wrong."},
+     {t:"Neighborhoods should be friendlier.", why:"That is a value judgment. No evidence could show it is true or false."},
+     {t:"Some people are friendly and some are not.", why:"This can’t be shown wrong, and it doesn’t relate two variables."},
+     {t:"Community is the most important thing in life.", why:"That is an opinion about values, not a testable statement about variables."}
+   ]},
+   {id:"e2u1-q52", lesson:"e2u1-l8", level:2, q:"District A had 18 road accidents and 60,000 residents. District B had 40 road accidents and 200,000 residents. Which statement is correct?", options:[
+     {t:"A’s rate is 30 per 100,000 and B’s is 20, so A has the higher risk per resident.", ok:true, why:"Right. 18 ÷ 60,000 × 100,000 = 30, and 40 ÷ 200,000 × 100,000 = 20. B has more accidents, but A has the higher rate."},
+     {t:"B has the higher risk, because 40 is more than 18.", why:"That compares counts. B is much bigger, so divide by population first."},
+     {t:"Both rates are the same, because both districts had accidents.", why:"The rates are 30 and 20 per 100,000, so they differ."},
+     {t:"A’s rate is 3 per 100,000 and B’s is 2.", why:"Those are the rates per 10,000. Per 100,000 they are ten times bigger: 30 and 20."}
+   ]},
+   {id:"e2u1-q53", lesson:"e2u1-l8", level:1, q:"Across many towns, the more hours people spend commuting, the fewer hours they spend on hobbies. What kind of correlation is this?", options:[
+     {t:"Negative: one goes up as the other goes down", ok:true, why:"Right. Commuting hours and hobby hours move in opposite directions."},
+     {t:"Positive: both go up together", why:"In a positive correlation both rise together. Here one rises while the other falls."},
+     {t:"Spurious: it must be caused by a third variable", why:"A correlation may or may not be spurious. The question asks about its direction, which is negative."},
+     {t:"No correlation, because the two never change", why:"They do change, in opposite directions. That is a correlation."}
+   ]},
+   {id:"e2u1-q54", lesson:"e2u1-l8", level:3, q:"A report says: “Our online poll of 5,000 readers proves that everyone everywhere prefers working from home.” Which two problems does this claim have?", options:[
+     {t:"A self-selected sample, and overgeneralization", ok:true, why:"Right. Readers who chose to answer may not represent anyone else, and one poll can’t prove anything about “everyone everywhere”."},
+     {t:"Too small a sample, and a spurious correlation", why:"5,000 is not small, and the claim isn’t about two variables moving together. The problems are who answered and how far the claim reaches."},
+     {t:"Low reliability, and a double-barreled question", why:"Nothing here shows inconsistent measurement or a question that asks two things."},
+     {t:"No problems, because 5,000 answers is a lot", why:"How people are chosen matters more than how many, and “everyone everywhere” goes far beyond the data."}
+   ]},
+   {id:"e2u1-q55", lesson:"e2u1-l8", level:3, q:"In one country, towns with more hospitals also have more deaths each year. Which explanation is most likely?", options:[
+     {t:"Town size: bigger towns have both more hospitals and more deaths.", ok:true, why:"Right. Population size is a third variable that drives both counts. Comparing death rates, not counts, would remove most of this effect."},
+     {t:"Hospitals cause deaths.", why:"That reads a correlation as cause and ignores the obvious third variable: how many people live there."},
+     {t:"Deaths cause hospitals to be built.", why:"That reverses the direction, but it still ignores the third variable: town size."},
+     {t:"It is pure coincidence.", why:"The link has a clear explanation. Bigger towns have more of almost everything."}
+   ]},
+   {id:"e2u1-q56", lesson:"e2u1-l5", level:2, q:"A university invites 2,000 randomly chosen students to a survey. 500 complete it. What is the response rate, and why does it matter?", options:[
+     {t:"25%; the students who replied may differ from those who didn’t, so results could be biased.", ok:true, why:"Right. 500 ÷ 2,000 × 100 = 25%. Non-response can bias even a random sample."},
+     {t:"4%; too low to use at all.", why:"4 is 2,000 ÷ 500. The response rate is completed ÷ invited × 100 = 25%."},
+     {t:"25%; but the sample was random, so non-response doesn’t matter.", why:"A random sample can still be biased if the people who don’t reply differ from those who do."},
+     {t:"75%; most students replied.", why:"75% is the share who did not reply. The response rate is 25%."}
+   ]},
+   {id:"e2u1-q57", lesson:"e2u1-l5", level:2, q:"A researcher studying shopping habits stands outside one supermarket on weekday mornings and asks whoever walks past. What kind of sample is this?", options:[
+     {t:"A convenience sample, which may miss whole groups", ok:true, why:"Right. People who shop elsewhere, online, or at other times are missed. Being easy to reach isn’t the same as being representative."},
+     {t:"A random sample, because the passers-by weren’t chosen in advance", why:"Random means every member of the population had the same chance. Many shoppers had no chance of passing that door."},
+     {t:"A self-selected sample, because people chose to walk past", why:"In a self-selected sample, people choose to take part, as in a website poll. Here the researcher simply asks whoever is easy to reach."},
+     {t:"A good sample, as long as enough people are asked", why:"Size doesn’t fix who is missing. People who shop elsewhere, online or at other times had no chance to be asked."}
+   ]},
+   {id:"e2u1-q58", lesson:"e2u1-l5", level:2, q:"What is the main problem with the survey question “How many hours a week do you spend helping your children with homework?”", options:[
+     {t:"It assumes everyone has school-age children.", ok:true, why:"Right. Add a filter question first (“Do you have children at school?”), and ask the hours question only of people who say yes."},
+     {t:"It is double-barreled.", why:"It asks about one thing: hours of homework help."},
+     {t:"It uses loaded, emotional words.", why:"The wording is neutral. The problem is the assumption."},
+     {t:"It is an open question.", why:"It asks for a number, and open questions aren’t a problem anyway."}
+   ]},
+   {id:"e2u1-q59", lesson:"e2u1-l5", level:1, q:"A study is about all nurses in one country. The researchers survey 800 of them. Which statement is correct?", options:[
+     {t:"All nurses in the country are the population; the 800 are the sample.", ok:true, why:"Right. The population is everyone the study is about; the sample is the group actually asked."},
+     {t:"The 800 are the population; all nurses are the sample.", why:"That is reversed. The sample is the smaller group drawn from the population."},
+     {t:"The 800 are a census.", why:"A census includes everyone in the population, not 800 of them."},
+     {t:"There is no population, because not everyone was asked.", why:"The population is defined by the study’s topic, whether or not everyone is asked."}
+   ]},
+   {id:"e2u1-q60", lesson:"e2u1-l9", level:2, q:"Why is content analysis of old school textbooks called nonreactive?", options:[
+     {t:"The textbooks can’t change because someone is studying them.", ok:true, why:"Right. The material already exists, so studying it can’t change what it says. There is no Hawthorne effect."},
+     {t:"The researcher never reacts to what the books say.", why:"Researchers do interpret what they read. Nonreactive is about the data, which can’t change in response to being studied."},
+     {t:"It never gives any results.", why:"Content analysis gives counts and patterns. Nonreactive describes the data, not the results."},
+     {t:"It is always more accurate than any survey.", why:"It has its own weak spots: the books were written for another purpose."}
+   ]},
+   {id:"e2u1-q61", lesson:"e2u1-l9", level:2, q:"A researcher studies a town’s water shortage with a survey, interviews and city records, and checks whether all three tell the same story. What is this called?", options:[
+     {t:"Triangulation", ok:true, why:"Right. Checking one source against others covers each method’s weak spots. If they agree, the finding is stronger."},
+     {t:"The Hawthorne effect", why:"That is people changing their behavior because they are studied."},
+     {t:"Random assignment", why:"That is how people are put into groups in an experiment."},
+     {t:"Operational definition", why:"That is how one idea is measured, not how sources are compared."}
+   ]},
+   {id:"e2u1-q62", lesson:"e2u1-l10", level:2, q:"An approved study told participants it was about “memory” when it was really about how people judge strangers. What must happen at the end?", options:[
+     {t:"A debriefing that explains the study’s true purpose", ok:true, why:"Right. When any part of a study was hidden, participants must be told the truth afterwards, and can usually ask for their data to be removed."},
+     {t:"Nothing, because the study was approved", why:"Approval for deception always comes with a duty to debrief."},
+     {t:"Publishing participants’ names so they get credit", why:"That would break confidentiality."},
+     {t:"Repeating the study with the same people", why:"That doesn’t correct the deception. A debriefing does."}
+   ]},
+   {id:"e2u1-q63", lesson:"e2u1-l10", level:2, q:"A study of a sugary drink is paid for by the company that makes it. Which practice best supports honest research?", options:[
+     {t:"State the funder in the report, and publish the methods so others can check them", ok:true, why:"Right. Disclosing funding and methods lets readers judge the study and lets other researchers repeat it."},
+     {t:"Hide the funder, so readers aren’t distracted", why:"Ethics codes require disclosure of funding. Hiding it damages trust."},
+     {t:"Report only the results the company likes", why:"Value neutrality means reporting all important findings, including unwelcome ones."},
+     {t:"Let the company write the conclusions", why:"The researchers must draw their own conclusions from the data."}
    ]}
   ]
 });
