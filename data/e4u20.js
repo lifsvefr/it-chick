@@ -118,7 +118,7 @@ ICA.addUnit({
       {t:"Five states found ASEAN in Bangkok.", why:"8 August 1967."},
       {t:"Timor-Leste becomes ASEAN’s eleventh member.", why:"26 October 2025."}
     ]},
-    {id:"e4u20-l1-x7", type:"spot", q:"A student’s seminar paragraph. Tap the claims that **essentialize or overgeneralize**.", ask:"weak claims", parts:[
+    {id:"e4u20-l1-x7", type:"spot", q:"A student’s seminar paragraph. Tap the claims that **essentialize or overgeneralize**.", ask:"makes a weak claim", parts:[
       {t:"Southeast Asia includes eleven states with very different political systems.", flag:false, why:"Accurate and properly cautious."},
       " ",
       {t:"Southeast Asians are naturally respectful of authority, which explains their governments.", flag:true, why:"A sweeping cultural claim about hundreds of millions of people, used as an explanation. Name groups, periods and evidence instead."},
@@ -541,7 +541,7 @@ ICA.addUnit({
       {t:"Strict neutrality under ZOPFAN", why:"Exercises with outside partners go beyond ZOPFAN’s ideal of keeping powers at arm’s length."},
       {t:"Supranational integration", why:"Nothing here transfers sovereignty to a regional body."}
     ]},
-    {id:"e4u20-l4-x7", type:"spot", q:"A draft paragraph on ASEAN and Myanmar. Tap the claims that are **inaccurate or unattributed judgments**.", ask:"weak claims", parts:[
+    {id:"e4u20-l4-x7", type:"spot", q:"A draft paragraph on ASEAN and Myanmar. Tap the claims that are **inaccurate or unattributed judgments**.", ask:"makes a weak claim", parts:[
       {t:"ASEAN agreed the Five-Point Consensus in April 2021.", flag:false, why:"Accurate and dated."},
       " ",
       {t:"ASEAN expelled Myanmar in 2021.", flag:true, why:"ASEAN has no expulsion rule. It invited only a non-political representative to summits."},

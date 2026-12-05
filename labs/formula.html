@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=145">
-<script src="../shared/engine.js?v=145"></script>
+<link rel="stylesheet" href="../shared/style.css?v=146">
+<script src="../shared/engine.js?v=146"></script>
 <script src="../shared/formula.js?v=5"></script>
 <script src="../shared/formulalab.js?v=4"></script>
 <script src="../data/lab-formula.js?v=5"></script>
@@ -338,7 +338,7 @@ document.addEventListener("click", function(e){
   var t, ps = pstore(), fx = document.getElementById("pfx");
   if ((t = e.target.closest("td[data-p]"))){
     var a = t.getAttribute("data-p");
-    if (P.editing && fx.value.trim()[0] === "=" && a !== P.sel){ pinsert(a); fx.focus({preventScroll:true}); return; }
+    if (P.editing && fx.value.trim()[0] === "=" && a !== P.sel && /[=(,:+\-*/^&<>;]\s*$/.test(fx.value.slice(0, fx.selectionStart == null ? fx.value.length : fx.selectionStart))){ pinsert(a); fx.focus({preventScroll:true}); return; }
     if (P.editing) pcommit(0);
     pselect(a); return;
   }

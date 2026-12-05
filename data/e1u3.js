@@ -112,7 +112,7 @@ ICA.addUnit({
       {t:"contributes to", b:0, why:"“Noise contributes to stress”: the cause is the subject. “Contributes” also shows it is one cause among several."},
       {t:"stems from", b:1, why:"“The conflict stems from a land dispute”: the effect comes first, its source second."}
     ]},
-    {id:"e1u3-l1-x5", type:"spot", q:"Mei wrote this cause–effect paragraph. Tap each **grammar or meaning error**. Some highlighted parts are correct.", ask:"error", parts:[
+    {id:"e1u3-l1-x5", type:"spot", q:"Mei wrote this cause–effect paragraph. Tap each **grammar or meaning error**. Some highlighted parts are correct.", ask:"is an error", parts:[
       {t:"Many coastal towns have lost beaches in recent decades.", flag:false, why:"Correct: a clear statement of the situation in the present perfect, which suits a change continuing up to now."},
       " ",
       {t:"This partly results from the removal of sand for construction.", flag:false, why:"Correct: “results from” puts the effect first and the cause after, and “partly” hedges the claim fairly."},
@@ -396,7 +396,7 @@ ICA.addUnit({
       {t:"Osei (2022) speculates that the new seed variety needs less water.", why:"“Speculates” suggests the idea is a guess without strong evidence."},
       {t:"Osei (2022) alleges that the new seed variety needs less water.", why:"“Alleges” is used for accusations that are not proven. It suggests doubt and sounds odd for a research finding."}
     ]},
-    {id:"e1u3-l3-x5", type:"spot", q:"Tap each part with a **grammar error in how the source is reported**. Some parts are correct.", ask:"error", parts:[
+    {id:"e1u3-l3-x5", type:"spot", q:"Tap each part with a **grammar error in how the source is reported**. Some parts are correct.", ask:"is an error", parts:[
       {t:"Rao (2019) questions whether the savings last,", flag:false, why:"Correct: “question” + a whether-clause."},
       " ",
       {t:"noting that many tanks were not maintained.", flag:false, why:"Correct: “noting that” + clause adds the source’s evidence."},

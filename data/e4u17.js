@@ -552,7 +552,7 @@ ICA.addUnit({
       {t:"The nexus bans humanitarian aid in conflict zones", why:"It does no such thing; it seeks coordination."},
       {t:"It moves all humanitarian funding to development banks", why:"The Grand Bargain itself says the aim is not to shift funding but to work across boundaries."}
     ]},
-    {id:"e4u17-l4-x7", type:"spot", q:"A seminar handout on food and water. Tap each **error**.", ask:"error", parts:[
+    {id:"e4u17-l4-x7", type:"spot", q:"A seminar handout on food and water. Tap each **error**.", ask:"is an error", parts:[
       {t:"Sen argued that famines can occur even when food availability has not fallen much.", flag:false, why:"Correct: the core of the entitlement approach."},
       " ",
       {t:"The Green Revolution began in sub-Saharan Africa in the 1940s.", flag:true, why:"Wrong: it spread mainly across South and Southeast Asia and Latin America from the mid-1960s, and Africa’s lack of one is a debate in itself."},
@@ -847,7 +847,7 @@ ICA.addUnit({
       "**From aid agenda to universal agenda.** Fukuda-Parr (2016) argued that the SDGs moved global goal-setting from a donor-led aid framework to a universal agenda shaped by developing countries, with inequality, sustainability and institutions added.",
       "**Insider accounts.** Kamau, Chasek and O’Connor’s *Transforming Multilateral Diplomacy* (2018) and the *Earth Negotiations Bulletin*’s session summaries are primary-like sources for process tracing (Unit 3) of the negotiations.",
       "**Debates on the MDG record.** Attribution (growth in China and India), Easterly’s “unfair to Africa” critique of proportional targets (2009), and feminist critiques of the narrow gender goal (Kabeer 2005).",
-      {tip:"For a thesis on the negotiations, triangulate the *Earth Negotiations Bulletin*, the OWG’s official documents and interviews or memoirs, and watch for hindsight in insiders’ accounts."}
+      {tip:"For a research project on the negotiations, triangulate the *Earth Negotiations Bulletin*, the OWG’s official documents and interviews or memoirs, and watch for hindsight in insiders’ accounts."}
      ]
     },
     related:["sdg-critiques","sdg-indicator-framework","development-ir","sakiko-fukuda-parr","norm-dynamics"],
@@ -1434,7 +1434,7 @@ ICA.addUnit({
    {id:"e4u17-q16", lesson:"e4u17-l2", level:1, q:"Which municipalities released the first voluntary local reviews in 2018?", options:[
      {t:"Kitakyushu, Toyama and Shimokawa in Japan, and New York City", ok:true, why:"Right, timed for the local and regional governments’ forum at the 2018 HLPF."},
      {t:"Paris, London and Berlin", why:"European cities followed later."},
-     {t:"Only national capitals", why:"None of the first four was a national capital; Shimokawa is a small town in Hokkaido."},
+     {t:"Only national capitals", why:"None of the first four was a national capital; Shimokawa is a small town in northern Japan."},
      {t:"No city has produced one", why:"UN DESA lists over 400."}]},
    {id:"e4u17-q17", lesson:"e4u17-l2", level:3, q:"A ministry boasts that its country rose ten places in the SDG Index this year. Which is the most important caution?", options:[
      {t:"Ranks depend on method and others’ changes, and can hide weak spots", ok:true, why:"Right: ranks depend on weights, data revisions and other countries’ changes, and a high score can hide poor results on climate or harmful spillovers. A rank change is not proof of a policy effect."},

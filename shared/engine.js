@@ -816,7 +816,7 @@ RENDER.match = function(el, ex, api){
 /* --- spot the parts that matter in a text (emails, links, file names) --- */
 RENDER.spot = function(el, ex, api){
   var picked = {};
-  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc(ex.ask || "is a warning sign")+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
+  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc((function(t){ var w = t.split(/\s+/)[0].toLowerCase(); return /^(is|are|was|were|has|have|had|will|would|should|can|could|does|do|did|need|may|might|must)$/.test(w) || (/[a-z]s$/.test(w) && !/(ous|ss|is|us)$/.test(w)) ? t : "is " + t; })(ex.ask || "is a warning sign"))+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
     if (typeof p === "string") return ICA.md(p);
     /* a short part (`de`, `co`, a single word) gets a full-size tap target, about 44 x 44 px (Dec 2026) */
     return '<button type="button" class="seg'+(String(p.t).replace(/[*`]/g, "").length <= 14 && !/\s/.test(p.t) ? ' tap' : '')+'" data-s="'+i+'" aria-pressed="false">'+ICA.md(p.t)+'</button>';
