@@ -14,9 +14,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=169">
-<script src="../shared/engine.js?v=169"></script>
-<script src="../shared/catalog.js?v=169"></script>
+<link rel="stylesheet" href="../shared/style.css?v=170">
+<script src="../shared/engine.js?v=170"></script>
+<script src="../shared/catalog.js?v=170"></script>
 <script src="../data/lab-speak.js?v=169"></script>
 <style>
 .sk h2{font-size:1.15em;margin:0 0 8px}
@@ -76,6 +76,7 @@ textarea.tx{width:100%;min-height:120px;border:1.5px solid var(--line);backgroun
 .taskp{font-size:1.08em}
 .btn.on{border-color:var(--gold);background:var(--goldTint)}
 /* read-aloud passage: sits right above ⏺ Record and scrolls inside itself, so it stays readable with the controls during a take */
+.passage.all{max-height:none!important;overflow:visible}
 .passage{font-size:1.12em;line-height:1.65;padding:12px 14px;border-radius:12px;background:var(--lupTint);border-left:4px solid var(--lupine);max-height:max(170px,calc(100vh - 430px));max-height:max(170px,calc(100svh - 430px));overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
 .passage p{margin:0 0 .7em}.passage p:last-child{margin-bottom:0}
 .passage .sub{margin-bottom:6px}
@@ -116,7 +117,7 @@ function parseHash(){
   if (!o.task || !/^[a-z0-9][a-z0-9-]{0,60}$/.test(o.task) || o.task === "free" || o.task === "impromptu") return null;
   var s = parseInt(o.s, 10);
   var ok = /^[a-z0-9][a-z0-9-]{0,60}$/, cmp = o.c && ok.test(o.c) ? o.c : /-after$/.test(o.task) ? o.task.replace(/-after$/, "") : "";   /* the starting task: a "-after" task compares with its id without "-after" */
-  return {id:o.task, prompt:o.p || "", seconds:s >= 10 && s <= 3600 ? s : 0, rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, model:o.m || "", title:o.t || "", text:o.x || "", compare:cmp !== o.task ? cmp : ""};
+  return {id:o.task, prompt:o.p || "", seconds:s >= 10 && s <= 3600 ? s : 0, rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, model:o.m || "", title:o.t || "", textLabel:o.xl || "", text:o.x || "", compare:cmp !== o.task ? cmp : ""};
 }
 var TASK = null, CTX = "free";   /* CTX: the task whose checklist ticks are saved ("free" in the free lab); takes go under the task id, "free" or "impromptu" */
 
@@ -238,7 +239,7 @@ function speakCard(){
     '<div class="custom tctl" id="cust" hidden><label class="small" for="cmin">Minutes</label><input type="number" id="cmin" min="0" max="60" step="1" value="1" inputmode="numeric"><label class="small" for="csec">Seconds</label><input type="number" id="csec" min="0" max="59" step="5" value="30" inputmode="numeric"><button class="btn small" id="cset">Set</button></div>'+
     '<div class="row tctl"><button class="btn" id="tstart">▶ Start timer</button><button class="btn" id="treset">Reset</button></div>'+
     (one ? '<div class="row tctl"><span class="small muted">This take:</span><div class="seg3" role="group" aria-label="What this take does"><button type="button" data-mode="rec" aria-pressed="'+(m === "rec")+'">⏺ Record</button><button type="button" data-mode="pace" aria-pressed="'+(m === "pace")+'">📈 Pace</button></div></div>' : '')+
-    (txt ? '<div class="passage" id="passage" role="region" aria-label="Text to read aloud" tabindex="0"><div class="sub">Read this aloud</div>'+paras(TASK.text)+'</div>' : '')+
+    (txt ? '<div class="passage" id="passage" role="region" aria-label="'+esc(TASK.textLabel || "Text to read aloud")+'" tabindex="0"><div class="sub">'+esc(TASK.textLabel || "Read this aloud")+'</div>'+paras(TASK.text)+'</div><button type="button" class="btn small" id="pmore" hidden>Show the whole card ▾</button>' : '')+
     (m === "none" ? '' : '<div class="row"><button class="btn primary recbtn" id="rec">'+recLabel()+'</button><button type="button" class="btn small" id="tocheck">Check yourself ↓</button></div>'+
       '<p class="small muted tctl">'+(CANREC ? (one ? 'A take (⏺ Record or 📈 Start)' : '⏺ Record') : '📈 Start')+' starts the timer too while the box below is ticked. ▶ Start timer only times you: nothing is recorded or measured.</p>')+
     (m === "none" ? '' : '<label class="small row tctl" style="gap:6px"><input type="checkbox" id="link" '+(lst().link === false ? '' : 'checked')+'> Start and stop the timer with each take</label>')+
@@ -594,6 +595,14 @@ window.addEventListener("hashchange", function(){ if (S) stopTake(); cancelPlan(
 window.addEventListener("pagehide", function(){ if (S){ try { if (S.sr) S.sr.abort(); } catch(e){} release(S); } });
 
 dbOpen().then(render);
+})();
+
+/* a long card: "Show the whole card" lifts the height limit (role-play closing lines sat below the fold) */
+(function(){
+  function fit(){ var p = document.getElementById("passage"), b = document.getElementById("pmore"); if (!p || !b) return; b.hidden = p.classList.contains("all") || p.scrollHeight <= p.clientHeight + 4; }
+  document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("#pmore"); if (!b) return; var p = document.getElementById("passage"); if (!p) return; p.classList.toggle("all"); b.textContent = p.classList.contains("all") ? "Show less ▴" : "Show the whole card ▾"; b.hidden = false; });
+  window.addEventListener("resize", fit); new MutationObserver(function(){ fit(); }).observe(document.body, {childList:true, subtree:true});
+  setTimeout(fit, 300);
 })();
 </script>
 </body>
