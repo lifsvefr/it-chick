@@ -577,7 +577,9 @@ function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; ret
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-sayja]"); if (!b) return; e.preventDefault(); if (ICA.say("ja", b.getAttribute("data-sayja"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-listen]"); if (!b) return; e.preventDefault(); if (ICA.say("listen", b.getAttribute("data-listen"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
-function head(ex){ return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q">'+ICA.md(ex.q)+'</div>'+(ex.listen ? listenBtn(ex.listen) : "")+(ex.say && ex.type !== "type" ? '<div class="row lrow"><button type="button" class="btn small" data-sayja="'+ICA.esc(ex.say)+'">▶ Listen</button></div>' : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
+/* a question that asks for a reading or a typed form gets no ▶ on its Japanese: the recording would say the answer */
+function head(ex){ var hush = ex.type === "type" || /\bread(ing)?\b|\bread\?|how is .* (read|said|pronounced)|読み方|読みます/i.test(String(ex.q || ""));
+  return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q"'+(hush ? ' data-nosay' : '')+'>'+ICA.md(ex.q)+'</div>'+(ex.listen ? listenBtn(ex.listen) : "")+(ex.say && ex.type !== "type" ? '<div class="row lrow"><button type="button" class="btn small" data-sayja="'+ICA.esc(ex.say)+'">▶ Listen</button></div>' : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
 function fbBox(cls, title, body){ return '<div class="fb '+cls+'" role="status"><b>'+title+'</b>'+(body||"")+'</div>'; }
 function lis(arr){ return arr.length ? "<ul>"+arr.map(function(x){ return "<li>"+x+"</li>"; }).join("")+"</ul>" : ""; }
 
