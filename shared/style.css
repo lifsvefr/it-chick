@@ -5,6 +5,7 @@
   --espresso:#3b2419; --rose:#a24a28; --lupine:#1f5a5c; --gold:#7d6012; --sage:#3d5c3e;
   --roseTint:#f6e2d8; --lupTint:#dcecea; --goldTint:#f3e8c8; --sageTint:#e1eadc;
   --ok:#3d6a35; --okTint:#e1edd8; --bad:#7a2d3a; --badTint:#f3dfe2;
+  --mauve:#6e3a6b; --mauveTint:#efdfeb;
   --wood1:#5a3a2a; --wood2:#4c3023; --shadow:0 6px 18px rgba(50,25,10,.14);
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --body:"Atkinson Hyperlegible","Noto Sans JP",ui-sans-serif,system-ui,sans-serif;
@@ -16,12 +17,14 @@
   --espresso:#f1e6d6; --rose:#e8946c; --lupine:#7cc4c2; --gold:#e2c068; --sage:#a3c79a;
   --roseTint:#3d2419; --lupTint:#1b3332; --goldTint:#3a2f17; --sageTint:#23301f;
   --ok:#a9d494; --okTint:#25331f; --bad:#e3939f; --badTint:#3e2328;
+  --mauve:#d9a9d4; --mauveTint:#35222f;
   --wood1:#5a3a2a; --wood2:#4c3023; --shadow:0 6px 18px rgba(0,0,0,.4); color-scheme:dark }}
 :root[data-theme="dark"]{
   --bg:#1a1310; --panel:#251a15; --panel2:#30231c; --ink:#f1e6d6; --soft:#cdb89c; --line:#4a372c;
   --espresso:#f1e6d6; --rose:#e8946c; --lupine:#7cc4c2; --gold:#e2c068; --sage:#a3c79a;
   --roseTint:#3d2419; --lupTint:#1b3332; --goldTint:#3a2f17; --sageTint:#23301f;
   --ok:#a9d494; --okTint:#25331f; --bad:#e3939f; --badTint:#3e2328;
+  --mauve:#d9a9d4; --mauveTint:#35222f;
   --wood1:#5a3a2a; --wood2:#4c3023; --shadow:0 6px 18px rgba(0,0,0,.4); color-scheme:dark }
 :root[data-size="large"]{--fs:19.5px}
 :root[data-size="small"]{--fs:15.5px}
@@ -84,6 +87,7 @@ kbd{font-family:var(--mono);font-size:.82em;border:1px solid var(--line);border-
 .chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 9px;border-radius:99px;background:var(--panel2);color:var(--soft);white-space:nowrap}
 .chip.t1{background:var(--roseTint);color:var(--rose)} .chip.t2{background:var(--lupTint);color:var(--lupine)}
 .chip.t3{background:var(--goldTint);color:var(--gold)} .chip.t4{background:var(--sageTint);color:var(--sage)}
+.chip.a1{background:var(--mauveTint);color:var(--mauve)}   /* Articulation */
 .chip.done{background:var(--okTint);color:var(--ok)}
 .chip{max-width:100%;overflow-wrap:anywhere} @media (max-width:520px){.chip{white-space:normal}}
 .ring{--p:0;width:42px;height:42px;border-radius:50%;background:conic-gradient(var(--sage) calc(var(--p)*1%),var(--panel2) 0);display:grid;place-items:center;flex:0 0 42px}

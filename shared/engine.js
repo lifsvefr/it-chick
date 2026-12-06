@@ -290,6 +290,7 @@ ICA.blocks = function(list){
     if (b.code !== undefined){ var cid = "cb" + Math.random().toString(36).slice(2, 8); ICA.codes = ICA.codes || {}; ICA.codes[cid] = b.code;
       /* a lab link is the main action: on a phone it gets its own full-width row under the label, Copy stays small (Dec 2026) */
       return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+(b.weblab || b.pylab ? ' haslab' : '')+'"><figcaption><span class="cbl">'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a class="cblab" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'"'+(b.weblab === "wl-scratch" && /^(html|css|js)$/.test(b.lang) ? ' data-wlload="'+cid+'" data-wllang="'+b.lang+'"' : '')+'>Try in Web Lab →</a>' : '')+(b.pylab ? '<a class="cblab" href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab →</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
+    if (b.lab === "speak") return speakLink(b);
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
@@ -573,6 +574,14 @@ document.addEventListener("click", function(e){
    ===================================================================== */
 var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
+/* {lab:"speak", task, prompt, seconds, rubric:[…], model, text, compare} → the Speaking Lab with that task (its details ride in the link's #)
+   text: a passage to read aloud (markdown, paragraphs split by a blank line), shown by the record button
+   compare: the id of the starting task whose best take plays beside this one (a task id ending "-after" defaults to the id without it) */
+function speakLink(b){
+  var q = [];
+  if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.seconds) q.push("s=" + (+b.seconds || "")); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.model) q.push("m=" + encodeURIComponent(b.model)); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare)); }
+  return '<a class="callout labcall" href="'+ICA.base+'labs/speaking.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">🎙️ Practice in the Speaking Lab</b><span>'+ICA.md(b.t || b.prompt || "Record yourself, time it and check your pace")+' →</span></a>';
+}
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-sayja]"); if (!b) return; e.preventDefault(); if (ICA.say("ja", b.getAttribute("data-sayja"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
@@ -1116,9 +1125,9 @@ ICA.applySettings();
 
 
 /* ---------- Audio: ▶ buttons for Japanese examples and Mugi's lines ----------
-   data/audio-index.js sets window.ICA_AUDIO = {ja:{text:file}, mugi:{text:file}}; clips live in audio/.
+   data/audio-index.js sets window.ICA_AUDIO = {ja:{text:file}, mugi:{text:file}, en:{text:file}}; clips live in audio/.
    Japanese text is found after rendering: runs of <span lang="ja"> and <ruby lang="ja"> that sit side by side. */
-ICA.audioIndex = function(){ var a = window.ICA_AUDIO || {ja:{}, mugi:{}}; if (window.ICA_STORY_AUDIO) a.story = window.ICA_STORY_AUDIO; a.listen = window.ICA_LISTEN || {}; return a; };
+ICA.audioIndex = function(){ var a = window.ICA_AUDIO || {ja:{}, mugi:{}}; if (!a.en) a.en = {};   /* en: model English lines (US voice, Speaking Lab) */ if (window.ICA_STORY_AUDIO) a.story = window.ICA_STORY_AUDIO; a.listen = window.ICA_LISTEN || {}; return a; };
 ICA.sayText = function(nodes){ return nodes.map(function(n){ if (n.nodeType === 3) return n.nodeValue; var c = n.cloneNode(true); ICA.$$("rt,rp", c).forEach(function(r){ r.parentNode.removeChild(r); }); return c.textContent; }).join("").replace(/\s+/g, " ").trim(); };
 function jaNode(n){ return n && n.nodeType === 1 && (n.tagName === "SPAN" || n.tagName === "RUBY") && n.getAttribute("lang") === "ja" && !n.classList.contains("say"); }
 /* a tappable word inside a Japanese line ("Spot it" exercises): part of the spoken line, not a break in it */

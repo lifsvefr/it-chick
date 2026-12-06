@@ -1,6 +1,6 @@
 /* IT CHICK Academy · Kanji Lab engine.
    Decks, Leitner scheduling (the same boxes and wording as the Arcade Flashcards: Again → box 1, back tomorrow;
-   Good → next box; Easy → skips a box; gaps of 1, 3, 7, 14 and 30 days), question building with safe distractors,
+   Good → next box; Easy → skips a box; gaps of 1, 3, 7, 14, 30, 60 and 120 days), question building with safe distractors,
    and romaji checking. No page code here, so tools/check_kanjilab.py can run it in node over every item.
    Distractor rule: no two options may share a reading (for reading questions) or a meaning word (for meaning
    questions), and no wrong option may be a reading or meaning of the item asked about. */

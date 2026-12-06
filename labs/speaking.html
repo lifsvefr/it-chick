@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Speaking Lab · IT CHICK Academy</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=168">
+<script src="../shared/engine.js?v=168"></script>
+<script src="../shared/catalog.js?v=168"></script>
+<script src="../data/lab-speak.js?v=168"></script>
+<style>
+.sk h2{font-size:1.15em;margin:0 0 8px}
+.sk .card{display:grid;gap:10px;min-width:0}
+.sk .sub{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:6px 13px;font-weight:700;font-size:.9em;min-height:38px}
+.chips button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose)}
+.clock{font-family:var(--mono);font-weight:600;font-size:clamp(40px,12vw,58px);line-height:1;letter-spacing:.02em;text-align:center;padding:14px 10px;border-radius:14px;background:var(--panel2);border:2px solid var(--line);transition:background .4s,border-color .4s}
+.clock.warn{background:var(--goldTint);border-color:var(--gold);color:var(--gold)}
+.clock.over{background:var(--roseTint);border-color:var(--rose);color:var(--rose)}
+.clock.warn,.clock.over{animation:skpulse 1.6s ease-in-out 2}
+@keyframes skpulse{50%{transform:scale(1.025)}}
+.cue{min-height:1.4em;text-align:center;font-weight:700}
+.cue.warn{color:var(--gold)} .cue.over{color:var(--rose)}
+.custom{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.custom input{width:4.2em}
+.sk input[type=number],.sk input[type=text],.sk select{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:6px 8px;min-height:38px;max-width:100%}
+.recbtn{font-size:1.15em;padding:13px 22px;min-height:54px}
+.recbtn.on{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.live{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.live div{background:var(--panel2);border-radius:10px;padding:8px 4px}
+.live b{display:block;font-family:var(--mono);font-size:1.3em}
+.live span{font-size:.8em;color:var(--soft)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--bad);margin-right:6px;animation:skblink 1s steps(2) infinite}
+@keyframes skblink{50%{opacity:.2}}
+.note{font-size:.9em;border-left:3px solid var(--gold);padding-left:9px;color:var(--soft)}
+.meter{position:relative;height:18px;border-radius:9px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
+.meter .band{position:absolute;top:0;bottom:0;background:var(--okTint);border-left:2px solid var(--ok);border-right:2px solid var(--ok)}
+.meter .pin{position:absolute;top:-2px;bottom:-2px;width:4px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+.scale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--soft)}
+.wpm{font-family:var(--mono);font-size:2.2em;font-weight:600;line-height:1}
+.ftable{width:100%;border-collapse:collapse;font-size:.95em}
+.ftable th,.ftable td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line)}
+.ftable td.n,.ftable th.n{text-align:right;font-family:var(--mono)}
+.ftable tr.zero td{color:var(--soft)}
+textarea.tx{width:100%;min-height:120px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;line-height:1.5;resize:vertical}
+.tview{font-size:.95em;line-height:1.6;overflow-wrap:anywhere;background:var(--panel2);border-radius:10px;padding:8px 11px}
+.tview mark{background:var(--goldTint);color:var(--ink);border-bottom:2px solid var(--gold);padding:0 2px;border-radius:3px}
+.rub{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rub label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px;align-items:start;padding:7px 9px;border-radius:10px;background:var(--panel2);cursor:pointer}
+.rub input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--ok)}
+.topic{font-family:var(--display);font-weight:700;font-size:1.3em;line-height:1.3;padding:12px 14px;border-radius:12px;background:var(--lupTint);border-left:4px solid var(--lupine);min-height:3em}
+.plan{height:8px;border-radius:4px;background:var(--panel2);overflow:hidden}
+.plan i{display:block;height:100%;background:var(--lupine);width:0}
+.takes{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.take{border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--panel);display:grid;gap:6px;min-width:0}
+.take .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.9em}
+.take .meta b{font-family:var(--mono);font-weight:600}
+.take audio,.pair audio{width:100%;min-width:0;height:40px}
+.take .tp{font-size:.88em;color:var(--soft);overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair>div{display:grid;gap:6px;min-width:0;align-content:start}
+.pair select{width:100%}
+@media (max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}}
+.best{color:var(--gold);font-weight:700}
+.taskp{font-size:1.08em}
+.btn.on{border-color:var(--gold);background:var(--goldTint)}
+/* read-aloud passage: sits right above ⏺ Record and scrolls inside itself, so it stays readable with the controls during a take */
+.passage{font-size:1.12em;line-height:1.65;padding:12px 14px;border-radius:12px;background:var(--lupTint);border-left:4px solid var(--lupine);max-height:max(170px,calc(100vh - 430px));max-height:max(170px,calc(100svh - 430px));overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere}
+.passage p{margin:0 0 .7em}.passage p:last-child{margin-bottom:0}
+.passage .sub{margin-bottom:6px}
+#speakc,#selfc{scroll-margin-top:62px}
+#speakc.taking.hastext .tctl{display:none}
+.cmp{border:1.5px solid var(--gold);border-radius:12px;padding:10px 11px;display:grid;gap:8px;background:var(--panel)}
+.cmp audio{width:100%;min-width:0;height:40px}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"><p class="muted">Loading…</p></main>
+<script>
+(function(){
+ICA.base = "../";
+var bar = ICA.topbar("Speaking Lab"), app = document.getElementById("app"), esc = ICA.esc, md = ICA.md;
+
+/* ---------- what this device can do ----------
+   Recording: getUserMedia + MediaRecorder. Speech recognition (for pace, fillers and the transcript): SpeechRecognition, en-US.
+   Android Chrome and iPads can't record and recognize at once (found with the arcade's Echo Booth, same rule as ECHO_SHARE):
+   there the learner picks one per take. */
+var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+var SHARE = !/Android/i.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1 && /Macintosh|iPad/.test(navigator.userAgent));
+var CANREC = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+var MAXREC = 10 * 60 * 1000;   /* a take stops itself after 10 minutes */
+var FILLERS = [["um", /\b(?:u+m+|uhm+|erm+)\b/g], ["uh", /\b(?:u+h+)\b/g], ["er", /\b(?:e+r+)\b/g], ["like", /\blike\b/g], ["you know", /\byou know\b/g], ["so", /\bso\b/g], ["basically", /\bbasically\b/g], ["actually", /\bactually\b/g], ["I mean", /\bi mean\b/g]];
+var RUBRIC = ["A clear opening: the listener knows the topic in the first few sentences", "One main point at a time", "Signposts (“first”, “next”, “to sum up”) show where I am", "A steady pace, not rushed", "Pauses instead of fillers", "A clear ending, not just stopping"];
+var TOPICS = window.SPEAK_TOPICS || [];
+
+/* ---------- saved settings (the usual store; recordings live in IndexedDB, below) ---------- */
+function lst(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.speak = s.labs.speak || {}; var L = s.labs.speak; L.tasks = L.tasks || {}; return L; }
+function band(){ var b = lst().band; return b && b[0] > 0 && b[1] > b[0] ? b : [130, 160]; }
+
+/* ---------- the task: from a lesson link (#task=…&p=…&s=…&r=…&m=…&t=…&x=…&c=…) or the free lab
+   x: a passage to read aloud (shown by the record button) · c: the starting task whose best take plays beside this one ---------- */
+function parseHash(){
+  var h = location.hash.replace(/^#/, ""), o = {};
+  h.split("&").forEach(function(kv){ var i = kv.indexOf("="); if (i < 1) return; try { o[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); } catch(e){} });
+  if (!o.task || !/^[a-z0-9][a-z0-9-]{0,60}$/.test(o.task) || o.task === "free" || o.task === "impromptu") return null;
+  var s = parseInt(o.s, 10);
+  var ok = /^[a-z0-9][a-z0-9-]{0,60}$/, cmp = o.c && ok.test(o.c) ? o.c : /-after$/.test(o.task) ? o.task.replace(/-after$/, "") : "";   /* the starting task: a "-after" task compares with its id without "-after" */
+  return {id:o.task, prompt:o.p || "", seconds:s >= 10 && s <= 3600 ? s : 0, rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, model:o.m || "", title:o.t || "", text:o.x || "", compare:cmp !== o.task ? cmp : ""};
+}
+var TASK = null, CTX = "free";   /* CTX: the task whose checklist ticks are saved ("free" in the free lab); takes go under the task id, "free" or "impromptu" */
+
+/* ---------- IndexedDB: takes stay on this device ---------- */
+var DB = {db:null, ok:false, mem:[], memId:1};
+function dbOpen(){
+  return new Promise(function(res){
+    try {
+      if (!window.indexedDB){ res(false); return; }
+      var r = indexedDB.open("itchick-speaking", 1);
+      r.onupgradeneeded = function(){ var st = r.result.createObjectStore("takes", {keyPath:"id", autoIncrement:true}); st.createIndex("task", "task"); };
+      r.onsuccess = function(){ DB.db = r.result; DB.ok = true; res(true); };
+      r.onerror = function(){ res(false); }; r.onblocked = function(){ res(false); };
+    } catch(e){ res(false); }
+  });
+}
+function tx(mode){ return DB.db.transaction("takes", mode).objectStore("takes"); }
+function dbTakes(tasks){
+  if (!DB.ok) return Promise.resolve(DB.mem.filter(function(t){ return tasks.indexOf(t.task) > -1; }));
+  return new Promise(function(res){
+    try { var out = [], r = tx("readonly").openCursor();
+      r.onsuccess = function(){ var c = r.result; if (c){ if (tasks.indexOf(c.value.task) > -1) out.push(c.value); c.continue(); } else res(out.sort(function(a, b){ return a.ts - b.ts; })); };
+      r.onerror = function(){ res([]); };
+    } catch(e){ res([]); }
+  });
+}
+function dbPut(t){
+  if (!DB.ok){ if (!t.id) t.id = DB.memId++; var i = DB.mem.map(function(x){ return x.id; }).indexOf(t.id); if (i > -1) DB.mem[i] = t; else DB.mem.push(t); return Promise.resolve(t.id); }
+  return new Promise(function(res){
+    try { var r = tx("readwrite").put(t); r.onsuccess = function(){ t.id = r.result; res(r.result); }; r.onerror = function(){ res(null); }; }
+    catch(e){ res(null); }
+  });
+}
+function dbDel(id){
+  if (!DB.ok){ DB.mem = DB.mem.filter(function(x){ return x.id !== id; }); return Promise.resolve(); }
+  return new Promise(function(res){ try { var r = tx("readwrite").delete(id); r.onsuccess = r.onerror = function(){ res(); }; } catch(e){ res(); } });
+}
+/* keep the first take, the best take and the 10 latest per task, so the device doesn't fill up */
+function prune(task){
+  return dbTakes([task]).then(function(ts){
+    if (ts.length <= 12) return;
+    var keep = {}; keep[ts[0].id] = 1; ts.slice(-10).forEach(function(t){ keep[t.id] = 1; }); ts.forEach(function(t){ if (t.best) keep[t.id] = 1; });
+    return Promise.all(ts.filter(function(t){ return !keep[t.id]; }).map(function(t){ return dbDel(t.id); }));
+  });
+}
+function blobToBuf(b){ if (b.arrayBuffer) return b.arrayBuffer(); return new Promise(function(res, rej){ var f = new FileReader(); f.onload = function(){ res(f.result); }; f.onerror = rej; f.readAsArrayBuffer(b); }); }
+
+/* ---------- small helpers ---------- */
+function aimText(sec){ var m = Math.floor(sec / 60), s = sec % 60, p = []; if (m) p.push(m + " minute" + (m === 1 ? "" : "s")); if (s || !m) p.push(s + " second" + (s === 1 ? "" : "s")); return p.join(" "); }
+function paras(t){ return String(t || "").split(/\n\s*\n/).filter(function(x){ return x.trim(); }).map(function(x){ return "<p>" + md(x.trim()) + "</p>"; }).join(""); }
+function mmss(ms, plus){ var s = Math.round(Math.abs(ms) / 1000), m = Math.floor(s / 60); return (plus ? "+" : "") + m + ":" + ("0" + (s % 60)).slice(-2); }
+function words(t){ return String(t || "").split(/\s+/).filter(function(w){ return /[a-z0-9]/i.test(w); }).length; }
+function fillers(t){ var low = " " + String(t || "").toLowerCase().replace(/[’']/g, "'") + " ", out = {}, tot = 0; FILLERS.forEach(function(f){ var n = (low.match(f[1]) || []).length; out[f[0]] = n; tot += n; }); out._total = tot; return out; }
+function parseTime(s){ s = String(s || "").trim(); var m = s.match(/^(\d{1,3}):([0-5]?\d)$/); if (m) return (+m[1] * 60 + +m[2]) * 1000; m = s.match(/^\d+(?:\.\d+)?$/); return m ? +s * 1000 : 0; }
+function when(ts){ try { return new Date(ts).toLocaleString("en-US", {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); } catch(e){ return new Date(ts).toDateString(); } }
+function $(id){ return document.getElementById(id); }
+function hushVoice(){ try { ICA.$$("audio").forEach(function(a){ a.pause(); }); } catch(e){} }
+var REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* =====================================================================
+   PAGE
+   ===================================================================== */
+function modeNow(){
+  if (CANREC && SR) return SHARE ? "both" : (lst().mode === "pace" ? "pace" : "rec");
+  return CANREC ? "rec" : SR ? "pace" : "none";
+}
+function render(){
+  TASK = parseHash(); CTX = TASK ? TASK.id : "free";
+  var rub = TASK && TASK.rubric && TASK.rubric.length ? TASK.rubric : RUBRIC;
+  document.title = (TASK ? (TASK.title || "Speaking task") + " · " : "") + "Speaking Lab · IT CHICK Academy";
+  bar.querySelector(".title").textContent = TASK ? "Speaking task" : "Speaking Lab";
+  var dev = "";
+  if (!CANREC && !SR) dev = "This browser can’t use the microphone here, so recording and the pace meter are off. The timer, the topics and the checklist still work, and you can count words and fillers from a transcript you type or paste.";
+  else if (!CANREC) dev = "This browser can’t record sound, but it can turn your speech into text, so the pace meter and filler counter work. To hear yourself, try a current Chrome, Edge, Firefox or Safari.";
+  else if (!SR) dev = "This browser can record you but can’t turn speech into text, so the pace meter can’t listen live. After a take, type or paste what you said into the transcript box to count your words and fillers.";
+  else if (!SHARE) dev = "On this device the microphone can’t record and recognize speech at the same time, so choose one for each take: <b>Record</b> to hear yourself, or <b>Pace</b> to see your words per minute and fillers.";
+  var b = band();
+  var h = '<div class="stack sk">'+
+    (TASK ? '<a class="small" href="speaking.html">← Speaking Lab</a>' : '<a class="small" href="index.html">← All labs</a>')+
+    '<div><div class="eyebrow">Labs</div><h1>'+(TASK ? esc(TASK.title || "Speaking task") : "Speaking Lab")+'</h1>'+
+    (TASK ? '' : '<p class="lead">Record yourself and play it back, time your talk, and see your pace and filler words.</p>')+'</div>'+
+    '<p class="small muted" id="privacy">Your recordings stay in this browser on this device. They are never uploaded, synced or added to backups. '+(SR ? 'The pace meter uses your browser’s own speech recognition. Some browsers (Chrome, for example) send your voice to the browser maker’s servers to turn it into text.' : '')+'</p>'+
+    (dev ? '<p class="note" id="devnote">'+dev+'</p>' : '')+
+    (TASK ? taskCard() : spinCard())+
+    speakCard()+
+    '<section class="card" id="resultc" hidden></section>'+
+    paceCard(b)+
+    transcriptCard()+
+    '<section class="card" id="selfc"><h2>Self-check</h2><p class="small muted">After a take, listen back and tick what you did well. Leave the rest for next time.</p><ul class="rub" id="rub">'+rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="'+i+'"><span>'+md(r)+'</span></label></li>'; }).join("")+'</ul><div class="row"><button class="btn small" id="rubclear">Clear ticks</button></div></section>'+
+    '<section class="card" id="takesc"><h2>Your takes</h2><div id="takes"><p class="small muted">Loading…</p></div></section>'+
+    '</div>';
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+  bindRubric(rub);
+  $("tocheck") && ($("tocheck").onclick = function(){ $("selfc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth", block:"start"}); });   /* a button, not a # link: the # holds the task */
+  bindTimer(); bindSpeak(); bindPace(); bindTranscript(); if (!TASK) bindSpin();
+  if (TASK && TASK.seconds) setTimer(TASK.seconds * 1000); else setTimer(lst().timer || 120000);
+  if (TASK && TASK.model) waitModel(TASK.model);
+  showTakes();
+}
+function taskCard(){
+  return '<section class="card"><div class="sub">Your task</div><p class="taskp">'+md(TASK.prompt || "Speak on the task from your lesson.")+'</p>'+
+    (TASK.seconds ? '<p class="small muted" id="aim">Aim for '+aimText(TASK.seconds)+'. The timer below is set for it.</p>' : '')+
+    (TASK.text ? '<p class="small muted">The text to read is just above the ⏺ Record button, so you can see it while you record.</p>' : '')+
+    '<div id="model" hidden><div class="row"><button class="btn" id="modelb">▶ Model</button><span class="small muted">Hear the line said clearly, then try it yourself.</span></div><p class="small" id="modelt"></p></div></section>';
+}
+function spinCard(){
+  return '<section class="card" id="spinc"><h2>Impromptu topic</h2><p class="small muted">Get a random everyday topic, plan for 30 seconds, then speak for 1 or 2 minutes. Short unplanned talks build the habit of finding a point fast.</p>'+
+    '<div class="topic" id="topic" aria-live="polite">Tap “Spin” for a topic.</div>'+
+    '<div class="row"><span class="small muted">Speak for</span><div class="chips" id="spinlen"><button type="button" data-sl="60000" aria-pressed="true">1 min</button><button type="button" data-sl="120000" aria-pressed="false">2 min</button></div></div>'+
+    '<div id="plan" hidden><p class="small"><b>Plan:</b> <span id="plants">0:30</span> left. Think of one main point and two examples.</p><div class="plan"><i id="planbar"></i></div></div>'+
+    '<div class="row"><button class="btn primary" id="spin">🎲 Spin</button><button class="btn" id="planskip" hidden>Start speaking now</button></div></section>';
+}
+function speakCard(){
+  var m = modeNow(), one = CANREC && SR && !SHARE, txt = TASK && TASK.text;
+  return '<section class="card'+(txt ? ' hastext' : '')+'" id="speakc"><h2>Speak</h2>'+
+    '<div class="clock" id="clock" role="timer" aria-label="Timer">2:00</div><div class="cue" id="cue" aria-live="assertive"></div>'+
+    '<div class="chips tctl" id="presets" role="group" aria-label="Timer length">'+[[30000,"30 s"],[60000,"1 min"],[120000,"2 min"],[180000,"3 min"],[300000,"5 min"]].map(function(p){ return '<button type="button" data-ms="'+p[0]+'" aria-pressed="false">'+p[1]+'</button>'; }).join("")+'<button type="button" id="custb" aria-pressed="false" aria-expanded="false">Custom</button></div>'+
+    '<div class="custom tctl" id="cust" hidden><label class="small" for="cmin">Minutes</label><input type="number" id="cmin" min="0" max="60" step="1" value="1" inputmode="numeric"><label class="small" for="csec">Seconds</label><input type="number" id="csec" min="0" max="59" step="5" value="30" inputmode="numeric"><button class="btn small" id="cset">Set</button></div>'+
+    '<div class="row tctl"><button class="btn" id="tstart">▶ Start timer</button><button class="btn" id="treset">Reset</button></div>'+
+    (one ? '<div class="row tctl"><span class="small muted">This take:</span><div class="seg3" role="group" aria-label="What this take does"><button type="button" data-mode="rec" aria-pressed="'+(m === "rec")+'">⏺ Record</button><button type="button" data-mode="pace" aria-pressed="'+(m === "pace")+'">📈 Pace</button></div></div>' : '')+
+    (txt ? '<div class="passage" id="passage" role="region" aria-label="Text to read aloud" tabindex="0"><div class="sub">Read this aloud</div>'+paras(TASK.text)+'</div>' : '')+
+    (m === "none" ? '' : '<div class="row"><button class="btn primary recbtn" id="rec">'+recLabel()+'</button><button type="button" class="btn small" id="tocheck">Check yourself ↓</button></div>'+
+      '<p class="small muted tctl">'+(CANREC ? (one ? 'A take (⏺ Record or 📈 Start)' : '⏺ Record') : '📈 Start')+' starts the timer too while the box below is ticked. ▶ Start timer only times you: nothing is recorded or measured.</p>')+
+    (m === "none" ? '' : '<label class="small row tctl" style="gap:6px"><input type="checkbox" id="link" '+(lst().link === false ? '' : 'checked')+'> Start and stop the timer with each take</label>')+
+    '<div class="live" id="live" hidden><div><b id="ldur">0:00</b><span>take length</span></div><div><b id="lwpm">–</b><span>words / min</span></div><div><b id="lfil">–</b><span>possible fillers</span></div></div>'+
+    '<p class="small" id="recmsg" aria-live="polite"></p></section>';
+}
+function paceHint(){ var m = modeNow(); return m === "both" ? "Speak with ⏺ Record and your pace shows here." : CANREC ? "Choose 📈 Pace for a take and your pace shows here." : "Speak with 📈 Start and your pace shows here."; }
+function recLabel(){ var m = modeNow(); return m === "pace" ? "📈 Start (pace only)" : "⏺ Record"; }
+function paceCard(b){
+  return '<section class="card" id="pacec"><h2>Pace and fillers</h2>'+
+    '<div class="row" style="align-items:baseline"><span class="wpm" id="wpm">–</span><span class="muted">words per minute</span></div>'+
+    '<div class="meter" aria-hidden="true"><div class="band" id="band"></div><div class="pin" id="pin" hidden></div></div><div class="scale" aria-hidden="true"><span>60</span><span>100</span><span>140</span><span>180</span><span>220</span></div>'+
+    '<p class="small" id="pacemsg">'+(SR ? paceHint() : 'Type or paste what you said in the transcript box below to see your pace.')+'</p>'+
+    '<div class="custom"><span class="small">Target:</span><input type="number" id="blo" min="60" max="250" step="5" value="'+b[0]+'" aria-label="Lowest words per minute"><span class="small">to</span><input type="number" id="bhi" min="60" max="260" step="5" value="'+b[1]+'" aria-label="Highest words per minute"><span class="small">words per minute</span><button class="btn small" id="bdef">Default</button></div>'+
+    '<p class="small muted">Typical rates vary. One public speaking textbook (Rose, <i>Communication in Practice</i>) gives 125–150 words per minute for speeches, and conversation is often faster. The default target here (130–160) is only a starting point: set your own. Slow down for new ideas, numbers and names.</p>'+
+    '<table class="ftable" id="ftab"><thead><tr><th>Possible filler</th><th class="n">Count</th><th class="n">Per minute</th></tr></thead><tbody></tbody></table>'+
+    '<p class="small muted">Speech recognition often leaves out “um” and “uh”, so the real count may be higher. The words (“like”, “so”, “basically”, “actually”, “you know”, “I mean”) are counted every time, even when they aren’t fillers (“I like tea”, “so tired”), so the count is a rough guide. Listen back to decide which ones were fillers.</p></section>';
+}
+function transcriptCard(){
+  return '<section class="card" id="transc"><h2>Transcript</h2>'+
+    '<p class="small muted">'+(SR ? 'What the recognizer heard appears here. Recognition makes mistakes, especially with names, quiet speech and fast speech: fix anything it got wrong and the counts update.' : 'Type or paste what you said, and the counts update.')+'</p>'+
+    '<label class="sr-only" for="tx">Transcript</label><textarea class="tx" id="tx" placeholder="Type or paste what you said…"></textarea>'+
+    '<div class="custom"><label class="small" for="tdur">Speaking time (m:ss)</label><input type="text" id="tdur" inputmode="numeric" placeholder="1:30" style="width:5.5em"><span class="small muted" id="tcount"></span></div>'+
+    '<div class="tview" id="tview" hidden></div></section>';
+}
+
+/* =====================================================================
+   TIMER: presets, custom, a cue at 30 s left (10 s for short timers) and at time; keeps counting over time
+   ===================================================================== */
+var T = {total:120000, left:120000, run:false, end:0, iv:null, stage:0};
+function setTimer(ms){
+  stopTimer(); T.total = T.left = ms; T.stage = 0; var q = $("cue"); if (q){ q.className = "cue"; q.textContent = ""; } drawTimer();
+  ICA.$$("#presets [data-ms]").forEach(function(b){ b.setAttribute("aria-pressed", String(+b.getAttribute("data-ms") === ms)); });
+  var cb = $("custb"); if (cb) cb.setAttribute("aria-pressed", String(!ICA.$$("#presets [data-ms]").some(function(b){ return +b.getAttribute("data-ms") === ms; })));
+}
+function warnAt(){ return T.total > 30000 ? 30000 : 10000; }
+function drawTimer(){
+  var c = $("clock"), q = $("cue"); if (!c) return;
+  c.textContent = T.left >= 0 ? mmss(T.left) : mmss(T.left, true);
+  var st = T.left <= 0 ? 2 : T.left <= warnAt() ? 1 : 0;
+  c.className = "clock" + (st === 2 ? " over" : st === 1 ? " warn" : "");
+  if (st !== T.stage){
+    T.stage = st;
+    q.className = "cue" + (st === 2 ? " over" : st === 1 ? " warn" : "");
+    q.textContent = st === 2 ? "Time. Finish your sentence." : st === 1 ? (warnAt() / 1000) + " seconds left: start wrapping up." : "";
+    if (st && navigator.vibrate) try { navigator.vibrate(st === 2 ? [120, 80, 120] : 80); } catch(e){}
+  }
+  var sb = $("tstart"); if (sb) sb.textContent = T.run ? "❚❚ Pause" : (T.left < T.total ? "▶ Resume" : "▶ Start timer");
+}
+function startTimer(){ if (T.run) return; T.run = true; T.end = Date.now() + T.left; T.iv = setInterval(function(){ T.left = T.end - Date.now(); drawTimer(); }, 200); drawTimer(); }
+function stopTimer(){ if (T.iv) clearInterval(T.iv); T.iv = null; if (T.run){ T.left = T.end - Date.now(); } T.run = false; drawTimer(); }
+function bindTimer(){
+  $("presets").addEventListener("click", function(e){ var b = e.target.closest("[data-ms]"); if (b){ setTimer(+b.getAttribute("data-ms")); var L = lst(); if (!TASK){ L.timer = T.total; ICA.save(); } $("cust").hidden = true; $("custb").setAttribute("aria-expanded", "false"); } });
+  $("custb").onclick = function(){ var c = $("cust"); c.hidden = !c.hidden; this.setAttribute("aria-expanded", String(!c.hidden)); if (!c.hidden) $("cmin").focus(); };
+  $("cset").onclick = function(){ var ms = ((+$("cmin").value || 0) * 60 + (+$("csec").value || 0)) * 1000; if (ms < 5000 || ms > 3600000){ ICA.toast("Choose between 5 seconds and 60 minutes."); return; } setTimer(ms); if (!TASK){ lst().timer = ms; ICA.save(); } };
+  $("tstart").onclick = function(){ if (T.run) stopTimer(); else startTimer(); };
+  $("treset").onclick = function(){ setTimer(T.total); };
+}
+
+/* =====================================================================
+   SPEAK: one take = recording and/or recognition, depending on the device
+   ===================================================================== */
+var S = null;   /* the take in progress */
+var LAST = null;   /* the last finished take, for the result card */
+function bindSpeak(){
+  ICA.$$("[data-mode]").forEach(function(b){ b.onclick = function(){ if (S) return; lst().mode = b.getAttribute("data-mode"); ICA.save(); ICA.$$("[data-mode]").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); $("rec").textContent = recLabel(); }; });
+  var r = $("rec"); if (r) r.onclick = function(){ if (S) stopTake(); else startTake(); };
+  var l = $("link"); if (l) l.onchange = function(){ lst().link = l.checked; ICA.save(); };
+}
+function linked(){ var l = $("link"); return !l || l.checked; }
+function msg(h){ var m = $("recmsg"); if (m) m.innerHTML = h || ""; }
+function startTake(topic){
+  var m = modeNow(); if (m === "none"){ if (linked()) { setTimer(T.total); startTimer(); } return; }
+  hushVoice();
+  S = {mode:m, t0:Date.now(), finals:[], interim:"", chunks:[], rec:null, stream:null, sr:null, srOn:false, srQuick:0, srStart:0, iv:null, topic:topic || (TASK ? "" : curTopic), task:TASK ? TASK.id : (topic || curTopic ? "impromptu" : "free"), waits:0, srErr:null};
+  var b = $("rec"); b.classList.add("on"); b.innerHTML = '<span class="dot" aria-hidden="true"></span>■ Stop';
+  $("speakc").classList.add("taking"); if (TASK && TASK.text){ $("speakc").scrollIntoView({behavior:"auto", block:"start"}); $("passage").scrollTop = 0; }
+  $("live").hidden = false; $("ldur").textContent = "0:00"; $("lwpm").textContent = "–"; $("lfil").textContent = "–";
+  $("lwpm").parentNode.hidden = $("lfil").parentNode.hidden = m === "rec"; $("live").style.gridTemplateColumns = m === "rec" ? "minmax(0,1fr)" : "";
+  $("tx").value = ""; $("tdur").value = ""; recount(0);
+  ICA.$$("[data-mode]").forEach(function(x){ x.disabled = true; });
+  msg(m === "both" ? "Recording and listening… Tap ■ Stop when you finish." : m === "rec" ? "Recording… Tap ■ Stop when you finish." : "Listening for your pace… Tap ■ Stop when you finish. (This take isn’t recorded.)");
+  if (linked()){ if (T.left <= 0 || !T.run && T.left < T.total) setTimer(T.total); startTimer(); }
+  S.iv = setInterval(liveTick, 300);
+  if (m === "rec" || m === "both") startRec(S);
+  if (m === "pace" || m === "both") startSR(S);
+}
+function startRec(s){
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
+    if (S !== s || s.stopping){ st.getTracks().forEach(function(k){ k.stop(); }); if (S === s){ s.recDone = true; finish(s); } return; }
+    s.stream = st;
+    try { s.rec = new MediaRecorder(st); } catch(e){ release(s); s.recFail = "This browser couldn’t start a recording."; msg(s.recFail); if (s.mode === "rec") stopTake(); return; }
+    s.rec.ondataavailable = function(e){ if (e.data && e.data.size) s.chunks.push(e.data); };
+    s.rec.onstop = function(){ release(s); s.recDone = true; finish(s); };
+    s.rec.start(1000);
+    s.recT0 = Date.now();
+  }).catch(function(e){
+    s.recFail = e && (e.name === "NotAllowedError" || e.name === "SecurityError") ? "The microphone is blocked. Allow it for this site in your browser’s settings (the 🔒 by the address), then try again." : e && e.name === "NotFoundError" ? "No microphone was found. Plug one in or check your sound settings." : "The microphone couldn’t start. Close other apps that use it, then try again.";
+    msg(s.recFail); if (s.mode === "rec") stopTake();
+  });
+}
+function release(s){ try { if (s.stream) s.stream.getTracks().forEach(function(k){ k.stop(); }); } catch(e){} s.stream = null; }
+function startSR(s){
+  var r; try { r = new SR(); } catch(e){ s.srErr = "start"; return; }
+  s.sr = r; r.lang = "en-US"; r.continuous = true; r.interimResults = true; r.maxAlternatives = 1;
+  r.onresult = function(e){
+    var interim = "";
+    for (var i = e.resultIndex; i < e.results.length; i++){ var t = e.results[i][0].transcript; if (e.results[i].isFinal) s.finals.push(t.trim()); else interim += t; }
+    s.interim = interim.trim();
+  };
+  r.onerror = function(e){ s.srErr = (e && e.error) || "error"; };
+  r.onend = function(){
+    s.srOn = false;
+    if (S === s && !s.stopping){
+      /* recognition stops by itself after a silence or a minute: start it again while the take goes on */
+      if (s.srErr === "not-allowed" || s.srErr === "service-not-allowed" || s.srErr === "language-not-supported" || s.srErr === "network" || s.srErr === "audio-capture"){ srProblem(s); return; }
+      if (Date.now() - s.srStart < 1200) s.srQuick++; else s.srQuick = 0;
+      if (s.srQuick >= 4){ srProblem(s); return; }
+      if (s.interim){ s.finals.push(s.interim); s.interim = ""; }
+      s.srErr = null; setTimeout(function(){ if (S === s && !s.stopping) try { s.srStart = Date.now(); r.start(); s.srOn = true; } catch(x){} }, 120);
+      return;
+    }
+    if (s.interim){ s.finals.push(s.interim); s.interim = ""; }
+    s.srDone = true; finish(s);
+  };
+  try { s.srStart = Date.now(); r.start(); s.srOn = true; } catch(e){ s.srErr = "start"; srProblem(s); }
+}
+function srProblem(s){
+  var e = s.srErr;
+  var t = e === "not-allowed" || e === "service-not-allowed" ? "Speech recognition is blocked. Allow the microphone for this site in your browser’s settings, then try again."
+    : e === "network" ? "Speech recognition needs the internet in this browser. Check your connection; your recording (if any) still works."
+    : e === "language-not-supported" ? "This browser can’t recognize US English speech. Type or paste a transcript below instead."
+    : e === "audio-capture" ? "The microphone was busy, so speech recognition stopped. Wait a moment and try again."
+    : "Speech recognition stopped working for this take. You can type or paste a transcript below instead.";
+  s.srGaveUp = t; msg(t);
+  if (s.mode === "pace") stopTake(); else { s.srDone = true; }
+}
+function liveTick(){
+  if (!S) return; var ms = Date.now() - S.t0;
+  $("ldur").textContent = mmss(ms);
+  if (S.mode !== "rec"){
+    var txt = S.finals.concat(S.interim ? [S.interim] : []).join(" "), w = words(txt);
+    $("lwpm").textContent = ms > 5000 && w >= 3 ? Math.round(w / (ms / 60000)) : "–";
+    $("lfil").textContent = fillers(txt)._total;
+    $("tx").value = txt; recount(ms);
+  }
+  if (ms > MAXREC){ msg("Takes stop at 10 minutes, so this one stopped by itself."); stopTake(); }
+}
+function stopTake(){
+  var s = S; if (!s || s.stopping) return; s.stopping = true; s.dur = Date.now() - s.t0;
+  clearInterval(s.iv); if (linked()) stopTimer();
+  var b = $("rec"); b.classList.remove("on"); b.textContent = "Saving…"; b.disabled = true;
+  if (s.rec && s.rec.state !== "inactive") try { s.rec.stop(); } catch(e){ s.recDone = true; } else { release(s); s.recDone = true; }
+  if (s.sr && s.srOn) try { s.sr.stop(); } catch(e){ s.srDone = true; } else s.srDone = true;
+  /* the recognizer can take a moment to send its last words: wait up to 2.5 s */
+  setTimeout(function(){ if (!s.finished){ s.srDone = s.recDone = true; try { if (s.sr) s.sr.abort(); } catch(e){} finish(s); } }, 2500);
+  finish(s);
+}
+function finish(s){
+  if (!s.stopping || s.finished || !s.recDone || !s.srDone) return;
+  s.finished = true; S = null;
+  var sc = $("speakc"); if (sc) sc.classList.remove("taking");
+  var b = $("rec"); if (b){ b.disabled = false; b.textContent = recLabel(); }
+  ICA.$$("[data-mode]").forEach(function(x){ x.disabled = false; });
+  var txt = s.finals.concat(s.interim ? [s.interim] : []).join(" ").replace(/\s+/g, " ").trim();
+  var heard = s.mode !== "rec" && words(txt) > 0;   /* recognition that caught nothing gives no pace (not "0 wpm") */
+  if (heard){ $("tx").value = txt; }
+  $("tdur").value = mmss(s.dur); recount(s.dur);
+  var take = {task:s.task, ts:s.t0, dur:s.dur, topic:s.topic || "", heard:heard, transcript:heard ? txt : "", words:heard ? words(txt) : null, wpm:heard && s.dur > 5000 ? Math.round(words(txt) / (s.dur / 60000)) : null, fillers:heard ? fillers(txt)._total : null, mime:"", data:null};
+  var blob = s.chunks.length ? new Blob(s.chunks, {type:(s.rec && s.rec.mimeType) || s.chunks[0].type || "audio/webm"}) : null;
+  if (!blob && !heard){ msg(s.recFail || s.srGaveUp || (s.mode === "pace" ? "I didn’t catch any words. Check the microphone, get a little closer and try again." : "Nothing was recorded. Try again.")); return; }
+  if (!s.srGaveUp && !s.recFail) msg(s.mode === "both" && !heard ? "Speech recognition didn’t catch any words this time, so there’s no pace for this take. Your recording was saved." : "");
+  else if (s.srGaveUp && blob) msg(s.srGaveUp + " Your recording was saved.");
+  var p = blob ? blobToBuf(blob).then(function(buf){ take.data = buf; take.mime = blob.type; }).catch(function(){}) : Promise.resolve();
+  p.then(function(){ return dbPut(take); }).then(function(){ return prune(take.task); }).then(function(){
+    var L = lst(), tk = L.tasks[take.task] = L.tasks[take.task] || {}; tk.n = (tk.n || 0) + 1; tk.last = take.ts; ICA.save();
+    LAST = take; showResult(take, blob); showTakes();
+  });
+}
+var URLS = [];
+function objUrl(t){ if (!t || !t.data) return ""; try { var u = URL.createObjectURL(new Blob([t.data], {type:t.mime || "audio/webm"})); URLS.push(u); return u; } catch(e){ return ""; } }
+function showResult(t){
+  var c = $("resultc"); if (!c) return; c.hidden = false;
+  var u = objUrl(t), b = band();
+  c.innerHTML = '<h2>This take</h2>'+
+    (u ? '<audio controls preload="metadata" src="'+u+'" aria-label="Play this take"></audio>' : '<p class="small muted">Pace-only take: nothing was recorded.</p>')+
+    '<div class="take" style="border:0;padding:0;background:none"><div class="meta"><span>Length <b>'+mmss(t.dur)+'</b></span>'+(t.wpm != null ? '<span>Pace <b>'+t.wpm+'</b> wpm'+(t.wpm < b[0] ? ' (slower than your target)' : t.wpm > b[1] ? ' (faster than your target)' : ' (in your target)')+'</span><span>Possible fillers <b>'+t.fillers+'</b></span>' : '')+'</div></div>'+
+    '<div class="row">'+(u ? '<button class="btn" data-best="'+t.id+'">'+(t.best ? '★ Best take' : '☆ Keep as best take')+'</button>' : '')+'<button class="btn primary" id="again">'+(u ? "⏺ Record again" : "Start again")+'</button></div>'+
+    '<p class="small muted">Listen once for what you said and once for how you said it. Then tick the self-check below.'+(DB.ok ? '' : ' This browser won’t let the lab save takes (a private window, perhaps), so they’ll be gone when you close the page.')+'</p>';
+  $("again").onclick = function(){ $("speakc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth", block:"start"}); if (!S) startTake(); };
+}
+
+/* =====================================================================
+   PACE + FILLERS + TRANSCRIPT
+   ===================================================================== */
+function drawBand(){ var b = band(), lo = 60, hi = 220, el = $("band"); if (!el) return; var a = Math.max(0, Math.min(1, (b[0] - lo) / (hi - lo))), z = Math.max(0, Math.min(1, (b[1] - lo) / (hi - lo))); el.style.left = (a * 100) + "%"; el.style.width = ((z - a) * 100) + "%"; }
+function recount(msOverride){
+  var txt = $("tx").value, ms = msOverride != null ? msOverride : parseTime($("tdur").value), w = words(txt), f = fillers(txt), b = band(), mins = ms / 60000;
+  var wpm = ms >= 5000 && w >= 3 ? Math.round(w / mins) : null;
+  $("wpm").textContent = wpm == null ? "–" : wpm;
+  var pin = $("pin"); if (wpm == null) pin.hidden = true; else { pin.hidden = false; pin.style.left = Math.max(0, Math.min(100, (wpm - 60) / 160 * 100)) + "%"; }
+  $("pacemsg").textContent = wpm == null ? (w && !ms ? "Add the speaking time (for example 1:30) to see your pace." : SR ? paceHint() : "Type or paste what you said in the transcript box below, with the speaking time, to see your pace.")
+    : wpm < b[0] ? "Slower than your target. That’s fine for hard ideas; elsewhere, try shorter pauses between sentences."
+    : wpm > b[1] ? "Faster than your target. Try a full stop’s pause at the end of each idea, and slow down for names and numbers."
+    : "In your target band. Nice and steady.";
+  $("ftab").querySelector("tbody").innerHTML = FILLERS.map(function(x){ var n = f[x[0]]; return '<tr'+(n ? '' : ' class="zero"')+'><td>'+esc(x[0])+'</td><td class="n">'+n+'</td><td class="n">'+(mins > 0.08 ? (n / mins).toFixed(1) : "–")+'</td></tr>'; }).join("")+
+    '<tr><td><b>All (a rough count)</b></td><td class="n"><b>'+f._total+'</b></td><td class="n"><b>'+(mins > 0.08 ? (f._total / mins).toFixed(1) : "–")+'</b></td></tr>';
+  $("tcount").textContent = w ? w + " word" + (w === 1 ? "" : "s") : "";
+  var tv = $("tview");
+  if (txt.trim()){
+    var safe = esc(txt), re = /\b(u+m+|uhm+|erm+|u+h+|e+r+|like|you know|so|basically|actually|I mean)\b/gi;
+    tv.innerHTML = '<span class="sub">Possible fillers marked</span><br>' + safe.replace(re, "<mark>$1</mark>"); tv.hidden = false;
+  } else tv.hidden = true;
+}
+function bindPace(){
+  drawBand();
+  function setB(){ var lo = parseInt($("blo").value, 10), hi = parseInt($("bhi").value, 10); if (lo >= 60 && hi > lo && hi <= 260){ lst().band = [lo, hi]; ICA.save(); drawBand(); recount(); } }
+  $("blo").onchange = setB; $("bhi").onchange = setB;
+  $("bdef").onclick = function(){ $("blo").value = 130; $("bhi").value = 160; delete lst().band; ICA.save(); drawBand(); recount(); };
+  recount(0);
+}
+function bindTranscript(){
+  $("tx").addEventListener("input", function(){ if (!S) recount(); });
+  $("tdur").addEventListener("input", function(){ if (!S) recount(); });
+}
+
+/* =====================================================================
+   SELF-CHECK
+   ===================================================================== */
+function bindRubric(rub){
+  var L = lst(), tk = L.tasks[CTX] = L.tasks[CTX] || {}, key = rub.join("|");
+  if (tk.rubKey !== key){ tk.rubKey = key; tk.rubric = []; }
+  ICA.$$("[data-rub]").forEach(function(c){ var i = +c.getAttribute("data-rub"); c.checked = !!tk.rubric[i]; c.onchange = function(){ tk.rubric[i] = c.checked; ICA.save(); }; });
+  $("rubclear").onclick = function(){ tk.rubric = []; ICA.save(); ICA.$$("[data-rub]").forEach(function(c){ c.checked = false; }); };
+}
+
+/* =====================================================================
+   MODEL LINE: ▶ Model plays the recorded English line (ICA.say "en"); hidden when no clip exists
+   ===================================================================== */
+function waitModel(key){
+  var n = 0;
+  (function look(){
+    var box = $("model"); if (!box || !TASK || TASK.model !== key) return;
+    var idx = ICA.audioIndex(), has = !!((idx.en || {})[key]);
+    if (has){ box.hidden = false; $("modelt").innerHTML = "Model: “" + esc(key) + "”"; $("modelb").onclick = function(){ if (S) return; ICA.say("en", key, $("modelb")); }; return; }
+    if (!window.ICA_AUDIO && n++ < 40) setTimeout(look, 300);   /* the audio list loads a moment after the page */
+  })();
+}
+
+/* =====================================================================
+   IMPROMPTU SPINNER
+   ===================================================================== */
+var curTopic = "", PL = null, spinLen = 60000;
+function bindSpin(){
+  ICA.$$("[data-sl]").forEach(function(b){ b.onclick = function(){ spinLen = +b.getAttribute("data-sl"); ICA.$$("[data-sl]").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); }; });
+  $("spin").onclick = spin;
+  $("planskip").onclick = endPlan;
+}
+function pick(){ if (!TOPICS.length) return "Something you learned recently"; var t; do { t = TOPICS[Math.floor(Math.random() * TOPICS.length)]; } while (TOPICS.length > 1 && t === curTopic); return t; }
+function spin(){
+  if (S) return; cancelPlan();
+  var el = $("topic"), n = 0, final = pick(), btn = $("spin"); btn.disabled = true;
+  function done(){ curTopic = final; el.textContent = final; btn.disabled = false; btn.textContent = "🎲 Spin again"; startPlan(); }
+  if (REDUCED){ done(); return; }
+  var iv = setInterval(function(){ el.textContent = TOPICS[Math.floor(Math.random() * TOPICS.length)] || ""; if (++n >= 9){ clearInterval(iv); done(); } }, 80);
+}
+function startPlan(){
+  setTimer(spinLen);
+  var end = Date.now() + 30000, ps = $("planskip");
+  $("plan").hidden = false; ps.hidden = false; ps.textContent = "Start speaking now"; ps.classList.remove("primary");
+  $("plants").textContent = "0:30"; $("planbar").style.width = "0%";
+  PL = setInterval(function(){
+    var left = end - Date.now();
+    if (left <= 0){
+      /* planning time is up: one tap starts the talk (most browsers need a tap before they use the microphone) */
+      clearInterval(PL); PL = null; $("plants").textContent = "0:00"; $("planbar").style.width = "100%";
+      ps.textContent = (modeNow() === "none" ? "▶" : "⏺") + " Start speaking"; ps.classList.add("primary"); try { ps.focus({preventScroll:true}); } catch(e){}
+      return;
+    }
+    $("plants").textContent = mmss(left); $("planbar").style.width = ((30000 - left) / 300) + "%";
+  }, 200);
+}
+function cancelPlan(){ if (PL) clearInterval(PL); PL = null; var p = $("plan"); if (p) p.hidden = true; var ps = $("planskip"); if (ps){ ps.hidden = true; ps.classList.remove("primary"); } }
+function endPlan(){
+  cancelPlan(); setTimer(spinLen);
+  $("speakc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth", block:"start"});
+  if (!S) startTake(curTopic);
+}
+
+/* =====================================================================
+   TAKES: history per task, best take, first and latest side by side
+   ===================================================================== */
+function showTakes(){
+  var box = $("takes"); if (!box) return;
+  var tasks = TASK ? [TASK.id] : ["free", "impromptu"], cmpId = TASK && TASK.compare;
+  Promise.all([dbTakes(tasks), cmpId ? dbTakes([cmpId]) : Promise.resolve(null)]).then(function(got){
+    var ts = got[0], cs = got[1];
+    URLS.forEach(function(u){ try { URL.revokeObjectURL(u); } catch(e){} }); URLS = [];
+    if (LAST && $("resultc") && !$("resultc").hidden){ var lt = ts.filter(function(t){ return t.id === LAST.id; })[0]; if (lt) showResult(lt); else $("resultc").hidden = true; }
+    var h = cs ? cmpBox(cs, ts) : "";
+    if (!ts.length){ box.innerHTML = h + '<p class="small muted">No takes yet. Your takes for '+(TASK ? 'this task' : 'the free lab and impromptu topics')+' will be listed here with their dates, so you can hear how you’ve changed.</p>'; bindCmp(box); return; }
+    var aud = ts.filter(function(t){ return t.data; });
+    if (aud.length >= 2){
+      var opt = function(sel){ return aud.map(function(t, i){ return '<option value="'+t.id+'"'+(t.id === sel ? ' selected' : '')+'>'+(i === 0 ? "First · " : i === aud.length - 1 ? "Latest · " : "")+esc(when(t.ts))+(t.best ? " ★" : "")+'</option>'; }).join(""); };
+      h += '<div class="sub">'+(cs ? 'Two of this task’s takes' : 'Before and after')+'</div><div class="pair"><div><label class="small" for="pa">Earlier take</label><select id="pa">'+opt(aud[0].id)+'</select><div id="pav"></div></div><div><label class="small" for="pb">Later take</label><select id="pb">'+opt(aud[aud.length - 1].id)+'</select><div id="pbv"></div></div></div>';
+    }
+    h += '<div class="sub" style="margin-top:6px">All takes ('+ts.length+')</div><ul class="takes">'+ts.slice().reverse().map(function(t){
+      var u = objUrl(t);
+      return '<li class="take"><div class="meta"><span>'+esc(when(t.ts))+'</span><span>Length <b>'+mmss(t.dur)+'</b></span>'+(t.wpm != null ? '<span><b>'+t.wpm+'</b> wpm</span><span><b>'+t.fillers+'</b> possible fillers</span>' : '')+(t.best ? '<span class="best">★ Best</span>' : '')+'</div>'+
+        (t.topic ? '<div class="tp">Topic: '+esc(t.topic)+'</div>' : '')+
+        (u ? '<audio controls preload="metadata" src="'+u+'" aria-label="Play the take from '+esc(when(t.ts))+'"></audio>' : '<div class="tp">Pace only (not recorded)</div>')+
+        '<div class="row">'+(u ? '<button class="btn small'+(t.best ? ' on' : '')+'" data-best="'+t.id+'">'+(t.best ? '★ Best take' : '☆ Keep as best')+'</button>' : '')+(t.transcript ? '<button class="btn small" data-load="'+t.id+'">Show transcript</button>' : '')+'<button class="btn small" data-del="'+t.id+'">Delete</button></div></li>';
+    }).join("")+'</ul><p class="small muted">The lab keeps your first take, your best take and your 10 latest for each task.</p>';
+    box.innerHTML = h; bindCmp(box);
+    var byId = {}; ts.forEach(function(t){ byId[t.id] = t; });
+    function side(sel, out){ var t = byId[+$(sel).value], u = objUrl(t); $(out).innerHTML = '<audio controls preload="metadata" src="'+u+'" aria-label="'+(out === "pav" ? "Play the earlier take" : "Play the later take")+'"></audio><div class="small">'+mmss(t.dur)+(t.wpm != null ? ' · '+t.wpm+' wpm · '+t.fillers+' possible fillers' : '')+'</div>'; }
+    if ($("pa")){ side("pa", "pav"); side("pb", "pbv"); $("pa").onchange = function(){ side("pa", "pav"); }; $("pb").onchange = function(){ side("pb", "pbv"); }; }
+    ICA.$$("[data-load]", box).forEach(function(b){ b.onclick = function(){ var t = byId[+b.getAttribute("data-load")]; $("tx").value = t.transcript; $("tdur").value = mmss(t.dur); recount(t.dur); $("transc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth"}); }; });
+    ICA.$$("[data-del]", box).forEach(function(b){ b.onclick = function(){ if (!confirm("Delete this take? This can’t be undone.")) return; dbDel(+b.getAttribute("data-del")).then(showTakes); }; });
+  });
+}
+/* before/after: the starting task's best take (★; else its latest) next to this task's best (else latest) */
+function pickTake(list){ var a = list.filter(function(t){ return t.data; }), b = a.filter(function(t){ return t.best; })[0]; return b ? {t:b, best:true} : a.length ? {t:a[a.length - 1], best:false} : null; }
+function cmpBox(cs, ts){
+  var st = pickTake(cs), me = pickTake(ts), su = st ? objUrl(st.t) : "", mu = me ? objUrl(me.t) : "";
+  function info(t){ return '<div class="small">'+esc(when(t.ts))+' · '+mmss(t.dur)+(t.wpm != null ? ' · '+t.wpm+' wpm · '+t.fillers+' possible fillers' : '')+'</div>'; }
+  var left = st ? '<div><b>Your starting take</b>'+(st.best ? ' <span class="best">★ Best</span>' : '')+'<audio id="cmpa" controls preload="metadata" src="'+su+'" aria-label="Play your starting take"></audio>'+info(st.t)+(st.best ? '' : '<div class="small muted">You haven’t marked a best take for the starting task, so this is its latest.</div>')+'</div>'
+    : '<div><b>Your starting take</b><p class="note" id="cmpnone">'+(cs.length ? 'Your starting takes were pace only, so there’s no recording to play.' : 'No starting take on this device yet. Record the starting task in your lesson first (on this device: takes aren’t synced); its best take plays here.')+'</p></div>';
+  var right = me ? '<div><b>This task: '+(me.best ? 'best take ★' : 'latest take')+'</b><audio id="cmpb" controls preload="metadata" src="'+mu+'" aria-label="Play this task’s '+(me.best ? 'best' : 'latest')+' take"></audio>'+info(me.t)+'</div>'
+    : '<div><b>This task</b><p class="small muted">No recording yet. Record a take above and it plays here, next to your starting take.</p></div>';
+  return '<div class="cmp" id="cmp"><div class="sub">Before and after</div><div class="pair">'+left+right+'</div>'+
+    (st ? '<div class="row"><button class="btn" id="cmpplay">▶ Play starting take</button>'+(me ? '<button class="btn" id="cmpboth">▶ Play both, starting first</button>' : '')+'</div>' : '')+'</div>';
+}
+function bindCmp(box){
+  var a = $("cmpa"), b = $("cmpb"), p = $("cmpplay"), both = $("cmpboth"); if (!a) return;
+  function play(x){ hushVoice(); x.currentTime = 0; var r = x.play(); if (r && r.catch) r.catch(function(){}); }
+  p.onclick = function(){ if (S) return; a.onended = null; play(a); };
+  if (both) both.onclick = function(){ if (S) return; a.onended = function(){ a.onended = null; play(b); }; play(a); };
+}
+/* ★ best: one per task */
+document.addEventListener("click", function(e){
+  var b = e.target.closest && e.target.closest("[data-best]"); if (!b) return;
+  var id = +b.getAttribute("data-best"), tasks = TASK ? [TASK.id] : ["free", "impromptu"];
+  dbTakes(tasks).then(function(ts){
+    var t = ts.filter(function(x){ return x.id === id; })[0]; if (!t) return;
+    var on = !t.best;
+    return Promise.all(ts.filter(function(x){ return x.task === t.task && (x.best || x.id === id); }).map(function(x){ x.best = x.id === id ? on : false; return dbPut(x); }));
+  }).then(showTakes);
+});
+
+/* leaving the page or switching task stops a take cleanly */
+window.addEventListener("hashchange", function(){ if (S) stopTake(); cancelPlan(); stopTimer(); LAST = null; render(); });
+window.addEventListener("pagehide", function(){ if (S){ try { if (S.sr) S.sr.abort(); } catch(e){} release(S); } });
+
+dbOpen().then(render);
+})();
+</script>
+</body>
+</html>
