@@ -1879,7 +1879,7 @@ ICA.addUnit({
         {t:"[大阪]{おおさか}に行きましたことがあります。", why:"ます forms can’t go before こと. Use the plain た-form: 行ったことがあります."},
         {t:"[大阪]{おおさか}に行ったことです。", why:"Without ある there is no “experience”. The pattern is ～たことがあります."}
       ]},
-      {id:"e3u5-l6-x2", type:"type", q:"Type the missing part in hiragana, in the polite form: “I have been to Kyoto.” 「[京都]{きょうと}に＿＿＿＿。」 (行く, go)", answer:["いったことがあります","いったことあります"],
+      {id:"e3u5-l6-x2", type:"type", q:"Type the missing part in hiragana, in the polite form: “I have been to Nara.” 「[奈良]{なら}に＿＿＿＿。」 (行く, go)", answer:["いったことがあります","いったことあります"],
         hint:"The た-form of 行く, then ことがあります.",
         wrongs:[
           {v:"いきたことがあります", why:"The た-form of 行く is 行った, with the same っ as its て-form 行って."},
@@ -2203,7 +2203,7 @@ ICA.addUnit({
       {t:"「[日本]{にほん}に[来]{く}る[前]{まえ}に、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", ok:true, why:"Dictionary form + 前に puts the two years of study before her move to Japan."},
       {t:"「[日本]{にほん}に[来]{き}た[後]{あと}で、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"～た後で puts the studying after she came to Japan: the wrong order."},
       {t:"「[日本]{にほん}に[来]{き}てから、[二年間]{にねんかん}[日本語]{にほんご}を[勉強]{べんきょう}しました。」", why:"～てから also means “after (since) coming to Japan”. She studied in Vietnam, before the move."}]},
-    {id:"e3u5-cp12", lesson:"e3u5-l6", level:3, q:"Toby asks Kaito 「[北海道]{ほっかいどう}、[行]{い}ったことある？」 Kaito has never been there. Which reply is natural?", options:[
+    {id:"e3u5-cp12", lesson:"e3u5-l6", level:3, q:"Toby asks Kaito 「[富士山]{ふじさん}、[行]{い}ったことある？」 Kaito has never been there. Which reply is natural?", options:[
       {t:"「ううん、[一度]{いちど}もない。」", ok:true, why:"ううん is a casual no, and ～たことがない (here just ない) with [一度]{いちど}も says “not even once”."},
       {t:"「ううん、行かない。」", why:"行かない says he isn’t going (now or later). It doesn’t answer the question about experience."},
       {t:"「うん、ない。」", why:"うん means yes. To say no casually, use ううん."},

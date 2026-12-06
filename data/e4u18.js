@@ -1097,7 +1097,7 @@ ICA.addUnit({
     summary:"The 1956 Joint Declaration, the island dispute as each side states it, Abe’s diplomacy with Putin, and the breakdown after Russia’s 2022 invasion of Ukraine.",
     levels:{
      starter:[
-      "Japan and the Soviet Union ended their state of war in 1956 but never signed a peace treaty. The reason is four groups of islands north-east of Hokkaido that the Soviet Union took in 1945.",
+      "Japan and the Soviet Union ended their state of war in 1956 but never signed a peace treaty. The reason is four groups of islands off Japan’s far north-east that the Soviet Union took in 1945.",
       "Japan calls them the [[northern-territories|Northern Territories]] and says they are illegally occupied. Russia calls them the Southern Kurils and says they became Russian lawfully as a result of the Second World War.",
       "After Japan joined sanctions over Russia’s invasion of Ukraine in 2022, Russia announced that it would not continue peace-treaty talks.",
       {key:"Seventy years after 1956, the islands and the treaty remain unresolved."}

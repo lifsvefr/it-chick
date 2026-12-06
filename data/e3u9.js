@@ -3473,10 +3473,6 @@ ICA.addUnit({
    ],
    sources: [
     {
-     t: "中村重穂 (1999) 「再び、『〜たばかり』について ―意味論的観点から―」『北海道大学留学生センター紀要』3 (repository PDF)",
-     url: "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/45576/BISC003_004.pdf"
-    },
-    {
      t: "Tae Kim’s Guide to Learning Japanese: Special Expressions with Generic Nouns (ところ as an abstract place)",
      url: "https://guidetojapanese.org/learn/grammar/genericnouns"
     },
