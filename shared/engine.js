@@ -244,18 +244,19 @@ ICA.md = function(s){
   var codes = [], out = ICA.esc(s);
   out = out.replace(/`([^`]+)`/g, function(m, c){ codes.push(c); return "\u0000"+(codes.length-1)+"\u0000"; });
   out = out.replace(/\[\[kbd:([^\]]+)\]\]/g, "<kbd>$1</kbd>");
-  out = out.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
-  out = out.replace(/(^|[\s(\u201c"'\u2014\u2013\/-])\*([^*\s](?:[^*]*?[^*\s])?)\*(?=[\s.,;:!?()\u201d"'\u2019\u2014\u2013\/-]|$)/g, "$1<i>$2</i>");   /* "(" too: APA "*Journal, 14*(2)" */
+  out = out.replace(/\*\*((?:[^*\n]|\*(?!\*))+?)(\*?)\*\*(?!\*)/g, function(m, c, x){ var odd = !(c.split("*").length % 2); if (x && !odd) return "<b>"+c+"</b>*"; if (!x && odd && c.charAt(0) === "*") return "*<b>"+c.slice(1)+"</b>"; return "<b>"+c+x+"</b>"; });   /* "*Mei is **happy***": the last * closes the italic */   /* italics may sit inside bold: **ふ (*fu*)** */
+  out = out.replace(/(^|[\s(\u201c"'\u2014\u2013\/-]|<b>)\*([^*\s](?:[^*]*?[^*\s])?)\*(?=[\s.,;:!?()\u201d"'\u2019\u2014\u2013\/\u2026-]|<\/b>|$)/g, "$1<i>$2</i>");   /* "(" too: APA "*Journal, 14*(2)" */
   out = out.replace(/\[([^\[\]<>]+)\]\{([^{}<>]+)\}/g, '<ruby lang="ja">$1<rt>$2</rt></ruby>');   // furigana: [漢字]{かんじ}
   out = out.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, function(m, id, shown, at, all){
     var t = ICA.terms[id]; var label = shown || (t ? ICA.termInSentence(t.term, all.slice(0, at)) : id.replace(/-/g, " "));
     if (!t && ICA.units && ICA.units.length) return label;   // term not built yet: plain words
+    label = String(label).replace(/\[([^\[\]<>]+)\]\{([^{}<>]+)\}/g, '<ruby lang="ja">$1<rt>$2</rt></ruby>');   /* a term name with furigana: タメ[口]{ぐち} */
     return '<button type="button" class="term" data-term="'+id+'">'+label+'</button>';
   });
   out = out.replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, function(m, id, shown){
     var e = ICA.codex[id]; var label = shown || (e ? e.title : id.replace(/-/g, " "));
     if (!e && ICA.units && ICA.units.length) return label;   // entry not built yet: plain words, no broken link
-    return ICA.xref(id, label);
+    return ICA.xref(id, String(label).replace(/\[([^\[\]<>]+)\]\{([^{}<>]+)\}/g, '<ruby lang="ja">$1<rt>$2</rt></ruby>'));
   });
   out = out.replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   out = out.replace(/\n/g, "<br>");
@@ -573,8 +574,10 @@ document.addEventListener("click", function(e){
 var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
+/* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
+document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-sayja]"); if (!b) return; e.preventDefault(); if (ICA.say("ja", b.getAttribute("data-sayja"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-listen]"); if (!b) return; e.preventDefault(); if (ICA.say("listen", b.getAttribute("data-listen"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
-function head(ex){ return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q">'+ICA.md(ex.q)+'</div>'+(ex.listen ? listenBtn(ex.listen) : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
+function head(ex){ return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q">'+ICA.md(ex.q)+'</div>'+(ex.listen ? listenBtn(ex.listen) : "")+(ex.say && ex.type !== "type" ? '<div class="row lrow"><button type="button" class="btn small" data-sayja="'+ICA.esc(ex.say)+'">▶ Listen</button></div>' : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
 function fbBox(cls, title, body){ return '<div class="fb '+cls+'" role="status"><b>'+title+'</b>'+(body||"")+'</div>'; }
 function lis(arr){ return arr.length ? "<ul>"+arr.map(function(x){ return "<li>"+x+"</li>"; }).join("")+"</ul>" : ""; }
 
@@ -801,7 +804,7 @@ RENDER.order = function(el, ex, api){
 /* --- match each left item with a right item (drop-downs) --- */
 RENDER.match = function(el, ex, api){
   var rights = ICA.shuffle(ex.pairs.map(function(p, i){ return i; }));
-  el.innerHTML = head(ex)+'<div class="stack">'+ex.pairs.map(function(p, i){ return '<div class="card" style="padding:10px 12px"><label class="lb" for="m'+i+'_'+(ex.id||"")+'">'+ICA.md(p[0])+'</label><select id="m'+i+'_'+(ex.id||"")+'" data-left="'+i+'" style="width:100%;margin-top:6px;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg)"><option value="">Choose…</option>'+rights.map(function(r){ return '<option value="'+r+'">'+ICA.esc(String(ex.pairs[r][1]).replace(/`([^`]*)`/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1"))+'</option>'; }).join("")+'</select></div>'; }).join("")+'</div><div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
+  el.innerHTML = head(ex)+'<div class="stack">'+ex.pairs.map(function(p, i){ return '<div class="card" style="padding:10px 12px"><label class="lb" for="m'+i+'_'+(ex.id||"")+'">'+ICA.md(p[0])+'</label><select id="m'+i+'_'+(ex.id||"")+'" data-left="'+i+'" style="width:100%;margin-top:6px;padding:9px;border-radius:10px;border:1px solid var(--line);background:var(--bg)"><option value="">Choose…</option>'+rights.map(function(r){ return '<option value="'+r+'">'+ICA.esc(String(ex.pairs[r][1]).replace(/\[([^\]]+)\]\{([^}]+)\}/g, "$1 ($2)").replace(/`([^`]*)`/g, "$1").replace(/\*\*([^*]+)\*\*/g, "$1"))+'</option>'; }).join("")+'</select></div>'; }).join("")+'</div><div class="row"><button type="button" class="btn primary" data-check>Check</button></div><div class="fbw"></div>';
   var fbw = el.querySelector(".fbw");
   el.querySelector("[data-check]").addEventListener("click", function(){
     var sels = ICA.$$("select", el), wrong = [], empty = 0;
@@ -1028,6 +1031,9 @@ RENDER.type = function(el, ex, api){
       if ((ex.accept || []).some(function(a){ return norm(a) === norm(v); })){ fbw.innerHTML = fbBox("ok", "Correct.", "<div>In kana: <span lang=\"ja\">"+ICA.esc(answers[0])+"</span></div>"+(ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : "")); api.attempt(true); done(); return; }
       fbw.innerHTML = fbBox("part", "Please type this one in kana.", "<div>This exercise checks the reading, so write it in hiragana (or katakana), not kanji.</div>"); return;
     }
+    /* "kinnyoubi": phone keyboards differ on nn + y/vowel (きんようび vs きんにょうび); accept the reading the answer has */
+    var nnAlt = v.replace(/んに([ゃゅょ])/g, function(m, y){ return "ん" + {"ゃ":"や","ゅ":"ゆ","ょ":"よ"}[y]; }).replace(/ん([なにぬねの])/g, function(m, k){ return "ん" + "あいうえお"["なにぬねの".indexOf(k)]; });
+    if (nnAlt !== v && !answers.some(function(a){ return kanaSlip(v, a) === "same"; }) && answers.some(function(a){ return kanaSlip(nnAlt, a) === "same"; })){ v = nnAlt; inp.value = v; }
     if (answers.some(function(a){ return kanaSlip(v, a) === "same"; })){
       var exact = answers.some(function(a){ return String(a).normalize("NFKC").replace(/\s/g, "") === v.normalize("NFKC").replace(/\s/g, ""); });
       fbw.innerHTML = fbBox("ok", "Correct.", (exact ? "" : "<div>Written as: <span lang=\"ja\">"+ICA.esc(answers[0])+"</span></div>")+(ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""));
@@ -1036,6 +1042,9 @@ RENDER.type = function(el, ex, api){
     api.attempt(false);
     var hit = (ex.wrongs||[]).filter(function(w){ return kanaSlip(v, w.v) === "same"; })[0];
     var near = hit ? null : kanaSlip(v, answers[0]);
+    /* particle spelled by sound (でわ for では, お for を, え for へ): say so instead of "Try again" */
+    if (!hit && answers.some(function(a){ var A = String(a).normalize("NFKC").replace(/\s/g, ""), V = v.normalize("NFKC").replace(/\s/g, ""); if (A.length !== V.length || A === V) return false; for (var j = 0; j < A.length; j++){ if (A[j] !== V[j] && !((A[j] === "は" && V[j] === "わ") || (A[j] === "を" && V[j] === "お") || (A[j] === "へ" && V[j] === "え"))) return false; } return true; }))
+      near = "Close: the particles は, を and へ are said *wa*, *o* and *e*, but written は, を and へ. Check the particle in your answer.";
     fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+(hit ? ICA.md(hit.why) : near || (ex.hint2 ? ICA.md(ex.hint2) : "Try again."))+"</div>"+(api.state.tries >= 2 ? '<div class="row"><button type="button" class="btn small" data-show>Show the answer</button></div>' : ""));
     var sb = fbw.querySelector("[data-show]");
     if (sb) sb.addEventListener("click", function(){ api.solved(false); inp.value = answers[0]; done(); fbw.innerHTML = fbBox("part", "The answer is <span lang=\"ja\">"+ICA.esc(answers[0])+"</span>.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); });

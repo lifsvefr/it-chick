@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=157">
+<link rel="stylesheet" href="../shared/style.css?v=158">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=157"></script>
+<script src="../shared/engine.js?v=158"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="props.js?v=145"></script>
-<script src="../data/story.js?v=157"></script>
-<script src="../data/story-audio.js?v=157"></script>
+<script src="../data/story.js?v=158"></script>
+<script src="../data/story-audio.js?v=158"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -229,7 +229,7 @@ function writeParts(w){
   var t = String(w).trim(), parts;
   if (/\n/.test(t)) parts = t.split(/\n+/);
   else if (/\s·\s/.test(t)) parts = t.split(/\s+·\s+/);
-  else if (/…\s*\S/.test(t)) parts = t.replace(/…\s*/g, "…\u0001").split("\u0001");   // no look-behind: older iPhones can’t read it
+  else if (/…\s*[A-Za-z0-9(]/.test(t)) parts = t.replace(/…\s*(?=[A-Za-z0-9(])/g, "…\u0001").split("\u0001");   /* "Title… Aim…" only: Japanese "それは…" stays whole */   // no look-behind: older iPhones can’t read it
   else parts = [t];
   return parts.map(function(x){ return x.trim(); }).filter(Boolean);
 }
