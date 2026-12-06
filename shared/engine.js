@@ -1017,7 +1017,14 @@ RENDER.type = function(el, ex, api){
   if (ex.say){ el.querySelector("[data-hear]").addEventListener("click", function(e){ ICA.say("ja", ex.say, e.currentTarget); }); }
   inp.addEventListener("compositionstart", function(){ composing = true; });
   inp.addEventListener("compositionend", function(){ composing = false; conv(); });
-  function conv(){ if (composing) return; var v = inp.value, k = ICA.toKana(v, {katakana:kata}); if (k !== v){ var end = inp.selectionStart === v.length; inp.value = k; if (end) inp.setSelectionRange(k.length, k.length); } }
+  /* a final "nn" shows ん at once (testers expected it); if a vowel or y follows, it was みんな-style after all, so the n comes back */
+  var nnShown = false;
+  function conv(){ if (composing) return; var v = inp.value;
+    if (nnShown && /[んン][aiueoy][a-z]*$/i.test(v)) v = v.replace(/[んン]([aiueoy][a-z]*)$/i, "nn$1");
+    nnShown = false;
+    var k = ICA.toKana(v, {katakana:kata});
+    if (/nn$/i.test(k)){ k = k.slice(0, -2) + (kata ? "ン" : "ん"); nnShown = true; }
+    if (k !== inp.value){ var end = inp.selectionStart === inp.value.length; inp.value = k; if (end) inp.setSelectionRange(k.length, k.length); } }
   inp.addEventListener("input", conv);
   function done(){ inp.disabled = true; el.querySelector("[data-check]").disabled = true; }
   function go(){
