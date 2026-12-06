@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=166">
+<link rel="stylesheet" href="../shared/style.css?v=167">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=166"></script>
+<script src="../shared/engine.js?v=167"></script>
 <script src="../shared/kanjilab.js"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -561,7 +561,7 @@ var HOW = {
   blitz:["As many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
   survival:["You have <b>three hearts</b>. Each wrong answer costs one.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
   sprint:["A Japanese word appears: tap its English meaning.","<b>60 seconds</b>. Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
-  match:["Pick the right reading before the gold bar runs out.","Seconds left on the bar are banked as bonus points.","A streak of right answers scores more, and speeds the bar up.","You have <b>three hearts</b>: a miss or a timeout costs one."],
+  match:["Pick the right match before the gold bar runs out.","Seconds left on the bar are banked as bonus points.","A streak of right answers scores more, and speeds the bar up.","You have <b>three hearts</b>: a miss or a timeout costs one."],
   pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way round). Each reading fits only one kanji on the board.","Clear the board fast with few slips for three stars."]
 };
 function howSeen(g){ var a = ICA.load().arcade; return !!(a.howSeen && a.howSeen[g]); }
@@ -1181,7 +1181,8 @@ function listen(gm){
 function bigrams(t){ t = t.replace(/[、。！？\s]/g, ""); var b = {}; for (var k = 0; k < t.length - 1; k++) b[t.substr(k, 2)] = 1; for (var c = 0; c < t.length; c++) b[t[c]] = (b[t[c]] || 0) + .25; return b; }
 function lookalikes(x, all){   // the lines most like x: shared characters and pairs, close length, ideally the same unit
   var bx = bigrams(x[0]), lx = x[0].length;
-  return all.filter(function(y){ return y[0] !== x[0]; }).map(function(y){ var by = bigrams(y[0]), sc = 0, n = 0;
+  var sx = echoNorm(echoReading(x[3], x[0]));
+  return all.filter(function(y){ return y[0] !== x[0] && echoNorm(echoReading(y[3], y[0])) !== sx; }).map(function(y){ var by = bigrams(y[0]), sc = 0, n = 0;
       for (var k in by){ n++; if (bx[k]) sc += Math.min(bx[k], by[k]); }
       sc = sc / Math.max(1, Math.sqrt(n * Object.keys(bx).length)) - Math.abs(y[0].length - lx) * .03 + (y[1] === x[1] ? .08 : 0) + Math.random() * .04;
       return [sc, y]; })
@@ -1347,7 +1348,8 @@ function typeGame(gm){
     '<p class="small muted ktip">ka → か · shi → し · nn → ん · - → ー · double a consonant for っ (kitte → きって)</p></div>';
   var inp = document.getElementById("ki"), kb = document.getElementById("kb");
   function hearts(){ var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
-  function play(){ var b = document.getElementById("kpl"); if (ICA.say("ja", w.w, b) === false) ICA.toast("That clip isn’t available offline."); }
+  function clipKey(x){ var k = x.w + "|" + x.r, ix = ICA.audioIndex(); return ix.ja && ix.ja[k] ? k : x.w; }   /* 月|がつ, not the つき clip */
+  function play(){ var b = document.getElementById("kpl"); if (ICA.say("ja", clipKey(w), b) === false) ICA.toast("That clip isn’t available offline."); }
   function next(){
     if (!cur.alive) return;
     if (i >= deck.length || lives <= 0) return over();
@@ -1393,7 +1395,9 @@ function typeGame(gm){
     var mine = RK.norm(RK.conv(v, false)), want = RK.norm(w.r);
     /* kinnyoubi: keyboards differ on nn + y/vowel (きんようび vs きんにょうび), so either counts */
     var alt = mine.replace(/んに([ゃゅょ])/g, function(m, y){ return "ん" + {"ゃ":"や","ゅ":"ゆ","ょ":"よ"}[y]; }).replace(/ん([なにぬねの])/g, function(m, k){ return "ん" + "あいうえお"["なにぬねの".indexOf(k)]; });
-    if (mine === want || alt === want || v === w.w) return good();
+    /* other real readings count too (開く ひらく, 月 つき, 人 ひと): the card shows only the kanji; 実は typed as heard (じつわ) too */
+    var cands = [want].concat((w.ar || []).map(RK.norm)), wa = function(x){ return x.replace(/わ$/, "は"); };
+    if (cands.some(function(c){ return c === mine || c === alt || c === wa(mine); }) || v === w.w) return good();
     if (final) miss(false);
   }
   var nnShown = false;
@@ -1410,7 +1414,7 @@ function typeGame(gm){
   function over(){
     stopTimer();
     end2("type", score, right + " of " + seen + " typed right" + (lives <= 0 ? " · out of hearts" : ""), right, seen,
-      revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(m.w)+'" aria-label="Listen">🔊</button></div>'; })));
+      revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(clipKey(m))+'" aria-label="Listen">🔊</button></div>'; })));
   }
   cur.stop = function(){ done = true; };
   next();
@@ -1507,7 +1511,14 @@ ART.echo = '<g class="mv"><rect x="40" y="10" width="20" height="32" rx="10" cla
 var ECHO_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 /* Android Chrome and iPads can't record and recognize at once (the owner's Speaking Quest found this): there, Say it only checks */
 var ECHO_SHARE = !/Android/i.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1 && /Macintosh|iPad/.test(navigator.userAgent));
-function echoNorm(s){ return String(s || "").replace(/\[([^\]]*)\]\{[^}]*\}/g, "$1").replace(/[\s、。！？!?,.「」『』・…ー〜～]/g, "").replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); }); }
+function echoNum(n){ n = +n; if (!n) return "零"; var d = "一二三四五六七八九", out = "", u = [["千",1000],["百",100],["十",10]]; u.forEach(function(x){ var q = Math.floor(n / x[1]); if (q){ out += (q > 1 ? d[q-1] : "") + x[0]; n -= q * x[1]; } }); return out + (n ? d[n-1] : ""); }
+var ECHO_V = {"あ":"あかさたなはまやらわがざだばぱゃ","い":"いきしちにひみりぎじぢびぴ","う":"うくすつぬふむゆるぐずづぶぷゅ","え":"えけせてねへめれげぜでべぺ","お":"おこそとのほもよろをごぞどぼぽょ"};
+function echoNorm(s){
+  s = String(s || "").replace(/\[([^\]]*)\]\{[^}]*\}/g, "$1").replace(/[0-9０-９]+/g, function(m){ m = m.replace(/[０-９]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }); return m.length < 5 ? echoNum(m) : m; })
+    .replace(/[\s、。！？!?,.「」『』・…〜～]/g, "").replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); });
+  /* ー = the vowel before it, so コーヒー and こおひい match */
+  return s.replace(/ー/g, function(m, i){ var p = s[i-1] || ""; for (var v in ECHO_V) if (ECHO_V[v].indexOf(p) > -1) return v; return ""; });
+}
 function echoReading(furi, t){ return furi ? furi.replace(/\[[^\]]*\]\{([^}]*)\}/g, "$1") : t; }
 function echoSim(a, b){   /* 2·LCS / (|a|+|b|): 1 = identical */
   a = echoNorm(a); b = echoNorm(b); if (!a || !b) return 0;
@@ -1579,7 +1590,8 @@ function echoGame(gm){
     tries++;
     if (best >= .8) return win(tries === 1 ? 100 : 70, '<p><b>Mugi heard it!</b> 🎉</p>' + h + cmpRow());
     react(best >= .55 ? "think" : "oops");
-    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow()); show(true); nav(); bindCmp();
+    var kanaOnly = !/[一-龯]/.test(x[0]);   /* the recognizer writes kanji, so a kana-only line can score low on perfect speech */
+    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what it hears in kanji, so lines in kana can look further off than they are. If it matched the recording, tick it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
   }
   function fail(err){
     srFails++; tries++;
