@@ -278,7 +278,7 @@ ICA.blocks = function(list){
     if (b.lead) return '<p class="lead">'+ICA.md(b.lead)+"</p>";
     if (b.list) return "<ul>"+b.list.map(function(x){ return "<li>"+ICA.md(x)+"</li>"; }).join("")+"</ul>";
     if (b.ol) return "<ol>"+b.ol.map(function(x){ return "<li>"+ICA.md(x)+"</li>"; }).join("")+"</ol>";
-    if (b.table){ var hd = b.table[0], t = '<div class="tw" tabindex="0"><table class="c'+hd.length+'">'; b.table.forEach(function(r, i){ t += "<tr>"+r.map(function(c, j){ return i ? '<td data-l="'+ICA.esc(String(hd[j]||"").replace(/[*`]/g,""))+'">'+ICA.md(c)+"</td>" : "<th>"+ICA.md(c)+"</th>"; }).join("")+"</tr>"; }); return t+"</table></div>"; }
+    if (b.table){ var hd = b.table[0], t = '<div class="tw" tabindex="0"><table class="c'+hd.length+'">'; b.table.forEach(function(r, i){ t += "<tr>"+r.map(function(c, j){ return i ? '<td data-l="'+ICA.esc(String(hd[j]||"").replace(/\[([^\[\]]+)\]\{([^{}]+)\}/g,"$1").replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,"$1").replace(/\{\{[^|}]+\|([^}]+)\}\}/g,"$1").replace(/[*`]/g,""))+'">'+ICA.md(c)+"</td>" : "<th>"+ICA.md(c)+"</th>"; }).join("")+"</tr>"; }); return t+"</table></div>"; }
     if (b.tip) return '<div class="callout tip"><b class="h">Tip</b>'+ICA.md(b.tip)+"</div>";
     if (b.warn) return '<div class="callout warn"><b class="h">Watch out</b>'+ICA.md(b.warn)+"</div>";
     if (b.key) return '<div class="callout key"><b class="h">Big idea</b>'+ICA.md(b.key)+"</div>";

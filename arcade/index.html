@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=162">
+<link rel="stylesheet" href="../shared/style.css?v=163">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=162"></script>
+<script src="../shared/engine.js?v=163"></script>
 <script src="../shared/kanjilab.js"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -1390,13 +1390,17 @@ function typeGame(gm){
   function check(final){
     if (lock || !w) return;
     var v = inp.value.trim(); if (!v) return;
-    var mine = RK.norm(RK.conv(v, false));
-    if (mine === RK.norm(w.r) || v === w.w) return good();
+    var mine = RK.norm(RK.conv(v, false)), want = RK.norm(w.r);
+    /* kinnyoubi: keyboards differ on nn + y/vowel (きんようび vs きんにょうび), so either counts */
+    var alt = mine.replace(/んに([ゃゅょ])/g, function(m, y){ return "ん" + {"ゃ":"や","ゅ":"ゆ","ょ":"よ"}[y]; }).replace(/ん([なにぬねの])/g, function(m, k){ return "ん" + "あいうえお"["なにぬねの".indexOf(k)]; });
+    if (mine === want || alt === want || v === w.w) return good();
     if (final) miss(false);
   }
+  var nnShown = false;
   inp.addEventListener("input", function(e){
     if (lock) return;
-    if (!e.isComposing && /[a-zA-Z\-']/.test(inp.value)){ var c = RK.conv(inp.value, true); if (c !== inp.value) inp.value = c; }
+    /* same as the lesson boxes: a final "nn" shows ん at once; a vowel or y after it brings the n back (みんな) */
+    if (!e.isComposing && /[a-zA-Z\-']/.test(inp.value)){ var raw = inp.value; if (nnShown && /ん[aiueoy][a-z]*$/i.test(raw)) raw = raw.replace(/ん([aiueoy][a-z]*)$/i, "nn$1"); nnShown = false; var c = RK.conv(raw, true); if (/nn$/i.test(c)){ c = c.slice(0, -2) + "ん"; nnShown = true; } if (c !== inp.value) inp.value = c; }
     if (!e.isComposing) check(false);
   });
   inp.addEventListener("compositionend", function(){ check(false); });
