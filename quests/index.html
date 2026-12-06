@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=159">
+<link rel="stylesheet" href="../shared/style.css?v=160">
 <script src="../shared/catalog.js"></script>
-<script src="../shared/engine.js?v=159"></script>
+<script src="../shared/engine.js?v=160"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="props.js?v=145"></script>
-<script src="../data/story.js?v=159"></script>
-<script src="../data/story-audio.js?v=159"></script>
+<script src="../data/story.js?v=160"></script>
+<script src="../data/story-audio.js?v=160"></script>
 <style>
 .lhead{display:grid;gap:8px}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
@@ -225,6 +225,12 @@ function capstone(c){
    an outline ("Date · Device · …", "Title… Aim… Limitation…" or one heading per line) is shown above the box AND
    put into the empty box as editable lines; a one-line prompt is shown above the box. Once the learner has typed
    (even emptied the box), their own text is kept and the box is never refilled. */
+/* Guess first: the right answer was option A far too often, so the order is mixed (stable per question, so it doesn't jump around) */
+function hookOrder(hk){
+  if (hk.options.some(function(o){ return /^\s*\(?[a-dA-D1-4][).]\s/.test(String(o)); }) || /\b(option|answer) [A-D]\b|\(\s*[a-d]\s*\)/.test(String(hk.reveal || ""))) return hk.options.map(function(o, j){ return j; });   /* labelled options keep their order */
+  function h(t){ var x = 2166136261; for (var i = 0; i < t.length; i++){ x ^= t.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
+  return hk.options.map(function(o, j){ return j; }).sort(function(a, b){ return h(String(hk.q)+"|"+a) - h(String(hk.q)+"|"+b); });
+}
 function writeParts(w){
   var t = String(w).trim(), parts;
   if (/\n/.test(t)) parts = t.split(/\n+/);
@@ -493,7 +499,7 @@ function deck(l, el){
     } else if (c.k === "hook"){
       var hk = l.hook, picked = s.hook;
       h = ICA.mugi("think", '<span class="eyebrow">Guess first</span><p><b>'+md(hk.q)+'</b></p><p class="small muted">No pressure: guessing before you learn helps it stick, even when the guess is wrong.</p>', {cls:"mpop", say:["No pressure: guessing before you learn helps it stick, even when the guess is wrong."]}) +
-        '<div class="hookopts">'+hk.options.map(function(o, j){ var cls = picked != null && j === hk.answer ? ' class="right"' : ''; return '<button data-hook="'+j+'" aria-pressed="'+(picked === j)+'"'+cls+'>'+md(o)+'</button>'; }).join("")+'</div>' +
+        '<div class="hookopts">'+hookOrder(hk).map(function(j){ var o = hk.options[j], cls = picked != null && j === hk.answer ? ' class="right"' : ''; return '<button data-hook="'+j+'" aria-pressed="'+(picked === j)+'"'+cls+'>'+md(o)+'</button>'; }).join("")+'</div>' +
         (picked != null ? ICA.mugi(picked === hk.answer ? "yay" : "tip", '<p><b>'+(picked === hk.answer ? "Good instinct!" : "Ooh, interesting guess. Here’s the twist:")+'</b></p><p>'+md(hk.reveal)+'</p>', {small:true, cls:"mpop", say:[picked === hk.answer ? "Good instinct!" : "Ooh, interesting guess. Here’s the twist:"]}) : '');
     } else if (c.k === "content"){
       h = (c.first && c.h ? '<h3>'+md(c.h)+'</h3>' : '<span class="eyebrow">'+esc(String(c.h || "").replace(/[*`]/g, ""))+' · continued</span>')+'<div class="prose">'+ICA.blocks(c.blocks)+'</div>';
