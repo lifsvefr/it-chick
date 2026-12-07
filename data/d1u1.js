@@ -12,8 +12,10 @@ ICA.addUnit({
     "Give and receive critique in three steps: describe, analyze, judge",
     "Design honestly and accessibly from the start, and use other people’s images, fonts and work legally, with credit"
   ],
+  read:[
+    {book:"gdppf", where:"Chapter 2 “Design Process”", note:"An open graphic design textbook. This chapter follows the design process: define, research, develop concepts and implement solutions. Each lesson points to the matching section."}
+  ],
   sources:[
-    {t:"Graphic Design and Print Production Fundamentals (BCcampus, CC BY 4.0), Chapter 2 “Design Process”", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"},
     {t:"Design Council: History of the Double Diamond", url:"https://www.designcouncil.org.uk/our-resources/the-double-diamond/history-of-the-double-diamond/"},
     {t:"W3C WAI: Understanding SC 1.4.3 Contrast (Minimum)", url:"https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum"},
     {t:"Creative Commons: About CC Licenses", url:"https://creativecommons.org/share-your-work/cclicenses/"},
@@ -185,7 +187,7 @@ ICA.addUnit({
      {t:"One small fix", how:["Find a notice, sign or label at home, at work or in your building that doesn’t do its job well.","Write one change that would help it. You don’t need to make it yet."]},
      {t:"Reflect", how:["Which test did you use for each thing you photographed?","Did anything mix art, decoration and design? Which part did which job?"]}
    ], proof:"A starting flyer saved in the Design Lab, three photos with notes, and one idea for a small fix."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process”, 2.1 Introduction (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.1 “Introduction”", note:"Optional. Communication design as visual messages made for a client’s audience."}]
   },
   /* ===================== LESSON 2 · Visual communication and graphic design ===================== */
   {id:"d1u1-l2", title:"Visual communication and graphic design", minutes:55,
@@ -323,7 +325,8 @@ ICA.addUnit({
      {t:"Notice the audience moment", how:["Choose two designs you see often: one you glance at and one you read slowly.","Write how long you look at each one, and how that changes how much text it has."]},
      {t:"Reflect", how:["Which kinds of design work did you find most often around you?","Which kind would you most like to make yourself?"]}
    ], proof:"A list of five pieces of visual communication, three versions of a drinking-water sign, a square post in the Design Lab, and one confusing symbol with your fix."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process”, 2.1 Introduction (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"},{t:"University of Cincinnati Libraries: W. A. Dwiggins", url:"https://libapps.libraries.uc.edu/exhibits/williammorris/influence-in-private-press/w-a-dwiggins/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.1 “Introduction”", note:"Optional. What communication design is, and how research, concepts and critique shape it."}],
+   sources:[{t:"University of Cincinnati Libraries: W. A. Dwiggins", url:"https://libapps.libraries.uc.edu/exhibits/williammorris/influence-in-private-press/w-a-dwiggins/"}]
   },
   /* ===================== LESSON 3 · Purpose, audience, message ===================== */
   {id:"d1u1-l3", title:"Purpose, audience and message", minutes:60,
@@ -471,7 +474,7 @@ ICA.addUnit({
      {t:"Test a design you see", how:["Find a flyer or poster near you. Read it for three seconds only, then look away.","Write what you remember. Was it the main message? Which facts were missing?"]},
      {t:"Reflect", how:["Could you say the purpose in one sentence?","Did your audience notes describe a moment as well as a group of people?"]}
    ], proof:"Three purpose–audience–message plans, a list of what was missing from the “Fun day” flyer, and a bike repair notice saved in the Design Lab."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process”, 2.1 Introduction (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.1 “Introduction”", note:"Optional. How research and clear goals shape the message for an audience."}]
   },
   /* ===================== LESSON 4 · The brief ===================== */
   {id:"d1u1-l4", title:"The brief", minutes:70,
@@ -619,7 +622,7 @@ ICA.addUnit({
      {t:"Read a design backwards", how:["Find a flyer or post you think works well.","Guess its brief: purpose, audience, main message, deliverable and one constraint."]},
      {t:"Reflect", how:["Which part of the brief was hardest to fill in?","Did a constraint make any decision easier?"]}
    ], proof:"A brief for Ines’s bakery with your questions, a list of problems in the yoga studio brief, a square post in the Design Lab, and one brief for a real job."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process”, 2.4 Research (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-4-research/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.4 “Research”", note:"Optional. Read the part “A Problem Well-stated is Half-solved” on stating the design problem clearly."}]
   },
   /* ===================== LESSON 5 · The design process ===================== */
   {id:"d1u1-l5", title:"The design process", minutes:60,
@@ -783,7 +786,8 @@ ICA.addUnit({
      {t:"One loop on a real piece", how:["Take a notice, slide or post you made before, at work or at home.","Test it on one person for five seconds. Fix the biggest problem. Save both versions."]},
      {t:"Reflect", how:["Which step of the loop do you usually skip?","What did a tester notice that you didn’t?"]}
    ], proof:"Amina’s notes in order, the answers from a five-second test of your starting flyer, and two saved versions in the Design Lab."},
-   sources:[{t:"Design Council: History of the Double Diamond", url:"https://www.designcouncil.org.uk/our-resources/the-double-diamond/history-of-the-double-diamond/"},{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process” (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-2-design-research-and-concept-generation/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.2 “Design Research and Concept Generation”", note:"Optional. The process in four steps: define, research, develop concepts and implement solutions."}],
+   sources:[{t:"Design Council: History of the Double Diamond", url:"https://www.designcouncil.org.uk/our-resources/the-double-diamond/history-of-the-double-diamond/"}]
   },
   /* ===================== LESSON 6 · Sketching for people who "can't draw" ===================== */
   {id:"d1u1-l6", title:"Sketching when you think you can’t draw", minutes:80,
@@ -970,7 +974,8 @@ ICA.addUnit({
      {t:"One-minute warm-up", how:["For five days, draw one box and fill it with a headline, an image X and three text lines.","On day five, compare your first and last boxes."]},
      {t:"Reflect", how:["What surprised you about sketching quickly?","Which of the six ways to vary an idea gave you the most different results?"]}
    ], proof:"A photo of six thumbnails with one starred, a clean rough (in ibisPaint X or on paper), and a digital rough saved in the Design Lab."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process”, 2.5 (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-5-concept-development/"},{t:"ibisPaint: product page for Windows and Mac", url:"https://ibispaint.com/productWin.jsp"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.5 “Develop Concepts”", note:"Optional. The part “Developmental Stages of Design” goes from thumbnails to roughs and comps."}],
+   sources:[{t:"ibisPaint: product page for Windows and Mac", url:"https://ibispaint.com/productWin.jsp"}]
   },
   /* ===================== LESSON 7 · Critique: describe, analyze, judge ===================== */
   {id:"d1u1-l7", title:"Critique: describe, analyze, judge", minutes:55,
@@ -1606,7 +1611,7 @@ ICA.addUnit({
      {t:"Make something for someone", how:["Offer to make a small flyer or post for a friend, a club or a neighbor.","Use the whole process: brief, thumbnails, make, test, revise, and only images you may use."]},
      {t:"Reflect", how:["Which habit from this unit made the biggest difference to your flyer?","Which step do you still want to skip? Why?","What would you like to learn next: type, color or layout?"]}
    ], proof:"A brief and six thumbnails for the plain flyer, a final flyer saved in the Design Lab next to your starting flyer, and a written comparison of the two."},
-   sources:[{t:"Graphic Design and Print Production Fundamentals, Chapter 2 “Design Process” (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"}]
+   read:[{book:"gdppf", where:"Chapter 2 “Design Process”", note:"Optional. The whole chapter, as a review of the process you use in this practice lesson."}]
   }
   ],
   cpBank:[
@@ -1706,7 +1711,8 @@ ICA.addUnit({
      ]
     },
     related:["purpose-audience-message","design-process-loop","slide-design","chart-types"],
-    sources:[{t:"Graphic Design and Print Production Fundamentals, 2.1 Introduction (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"},{t:"University of Cincinnati Libraries: W. A. Dwiggins", url:"https://libapps.libraries.uc.edu/exhibits/williammorris/influence-in-private-press/w-a-dwiggins/"}],
+    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.1 “Introduction”", note:"Communication design as visual messages for an audience."}],
+    sources:[{t:"University of Cincinnati Libraries: W. A. Dwiggins", url:"https://libapps.libraries.uc.edu/exhibits/williammorris/influence-in-private-press/w-a-dwiggins/"}],
     checked:"2026-12"},
    {id:"purpose-audience-message", title:"Purpose, audience and message in design", aka:["design purpose","target audience","main message","call to action"], tags:["design","planning","brief"],
     summary:"The three questions to answer before designing anything: why, for whom, and what to say.",
@@ -1728,7 +1734,7 @@ ICA.addUnit({
      ]
     },
     related:["what-is-design","design-brief-guide","purpose-and-audience","presentation-planning"],
-    sources:[{t:"Graphic Design and Print Production Fundamentals, 2.1 Introduction (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-1-introduction/"}],
+    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.1 “Introduction”", note:"How research and clear goals shape the message."}],
     checked:"2026-12"},
    {id:"design-brief-guide", title:"Writing a design brief", aka:["creative brief","design brief","deliverables","constraints"], tags:["design","planning","clients"],
     summary:"What goes in a short design brief, how to turn a vague request into one, and why constraints help.",
@@ -1750,7 +1756,7 @@ ICA.addUnit({
      ]
     },
     related:["purpose-audience-message","design-process-loop"],
-    sources:[{t:"Graphic Design and Print Production Fundamentals, 2.4 Research (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-4-research/"}],
+    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.4 “Research”", note:"The part “A Problem Well-stated is Half-solved”."}],
     checked:"2026-12"},
    {id:"design-process-loop", title:"The design process: research, sketch, make, test, revise", aka:["design process","Double Diamond","iteration","five-second test"], tags:["design","process","testing"],
     summary:"A simple loop for any design job, the Double Diamond model, and fast ways to test with real people.",
@@ -1772,7 +1778,8 @@ ICA.addUnit({
      ]
     },
     related:["design-sketching","design-critique-method","design-brief-guide"],
-    sources:[{t:"Design Council: History of the Double Diamond", url:"https://www.designcouncil.org.uk/our-resources/the-double-diamond/history-of-the-double-diamond/"},{t:"Graphic Design and Print Production Fundamentals, 2.2 Design Research and Concept Generation (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-2-design-research-and-concept-generation/"}],
+    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.2 “Design Research and Concept Generation”", note:"Define, research, develop concepts and implement solutions."}],
+    sources:[{t:"Design Council: History of the Double Diamond", url:"https://www.designcouncil.org.uk/our-resources/the-double-diamond/history-of-the-double-diamond/"}],
     checked:"2026-12"},
    {id:"design-sketching", title:"Sketching for design: thumbnails, roughs and comps", aka:["thumbnails","thumbnail sketch","rough layout","comprehensive layout","comp"], tags:["design","sketching","process"],
     summary:"How designers sketch many quick ideas, the three stages from thumbnail to comp, and a simple sketch alphabet anyone can use.",
@@ -1794,7 +1801,7 @@ ICA.addUnit({
      ]
     },
     related:["design-process-loop","what-is-design"],
-    sources:[{t:"Graphic Design and Print Production Fundamentals, 2.5 (BCcampus, CC BY 4.0)", url:"https://opentextbc.ca/graphicdesign/chapter/2-5-concept-development/"}],
+    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.5 “Develop Concepts”", note:"Thumbnails, roughs and comps."}],
     checked:"2026-12"},
    {id:"design-critique-method", title:"Design critique: describe, analyze, judge", aka:["critique","feedback on design","Feldman method","crit"], tags:["design","critique","feedback"],
     summary:"A three-step method for useful, fair feedback on any design, and how to receive critique of your own work.",
