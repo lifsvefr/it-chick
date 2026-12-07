@@ -25,10 +25,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="shared/style.css?v=178">
-<script src="shared/catalog.js?v=178"></script>
-<script src="shared/engine.js?v=178"></script>
-<script src="shared/studyroom.js?v=178"></script>
+<link rel="stylesheet" href="shared/style.css?v=179">
+<script src="shared/catalog.js?v=179"></script>
+<script src="shared/engine.js?v=179"></script>
+<script src="shared/studyroom.js?v=179"></script>
 <script src="shared/theme.js?v=4"></script>
 <style>
 /* The hub: a top-down study desk. Every object is a link to an app. */
@@ -264,7 +264,7 @@ function today(st, due){
 
 /* ---------- Setup: meet Mugi, pick courses, choose where to start (first visit, or from Settings) ---------- */
 /* tracks grouped by subject (owner, 1 Dec 2026; replaces "Core skills / Electives" and the suggested paths) */
-var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]]];
+var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]], ["Communication", ["a1"]]];
 function groupOf(id){ for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][1].indexOf(id) > -1) return GROUPS[i][0]; return ""; }
 var LEVELS = {e3:[["e3u1","From the first kana"],["e3u2","N5 (I know kana)"],["e3u5","N4"],["e3u9","N3"]]};
 var TCOL = {t1:"var(--rose)", t2:"var(--lupine)", t3:"var(--gold)", t4:"var(--sage)", a1:"var(--mauve)"};
