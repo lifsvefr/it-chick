@@ -1,6 +1,7 @@
 /* Design Lab starting documents (labs/design.html). A lesson link names one with start:"<id>" ({lab:"design", start:"flyer-plain", …}).
    Units: print formats in points (1/72 inch), screen and social formats in pixels. Fonts are Design Lab font ids (see shared/designlab.js).
-   Blocks: text {text, font, weight, size, lh, color, align, track, caps} · image {src:"gen:<pattern>:<seed>", pal:[…], radius} · shape {fill, shape:"rect"|"ellipse"|"pill"|"line", radius} · icon {icon:"<symbol id>", fill} with w = h (symbol ids: the ICONS list in shared/designlab.js, e.g. clock, pin, heart, chick)
+   Blocks: text {text, font, weight, size, lh, color, align, track, caps, hyph} · image {src:"gen:<pattern>:<seed>", pal:[…], radius} · shape {fill, shape:"rect"|"pill"|"ellipse"|"line"|"triangle"|"diamond"|"drop"|"star"|"arc", radius (rect), thick (arc)} · icon {icon:"<symbol id>", fill} with w = h (symbol ids: the ICONS list in shared/designlab.js, e.g. clock, pin, heart, chick)
+   Any block: opacity (0.1–1) and rot (degrees, −180 to 180, clockwise about its center). A line fills its box: a 4 × 200 line stands upright. Text never breaks inside a word unless hyph:true.
    Writers may ask for more presets: add one here and tools/validate.js accepts its id. */
 window.DLAB_PRESETS = [
   {id:"flyer-plain", name:"Plain event flyer", blurb:"A dull flyer with everything the same size, centered and crowded. Redesign it.",

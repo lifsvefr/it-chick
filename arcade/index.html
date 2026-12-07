@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=183">
-<script src="../shared/catalog.js?v=183"></script>
-<script src="../shared/engine.js?v=183"></script>
-<script src="../shared/kanjilab.js?v=183"></script>
+<link rel="stylesheet" href="../shared/style.css?v=184">
+<script src="../shared/catalog.js?v=184"></script>
+<script src="../shared/engine.js?v=184"></script>
+<script src="../shared/kanjilab.js?v=184"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=1"></script>
@@ -644,7 +644,7 @@ function results(o){
 /* ---------- one question (shared by practice, blitz, survival) ---------- */
 function ask(box, q, quick, cb){
   box.innerHTML = ""; var d = document.createElement("div"); box.appendChild(d);
-  ICA.exercise(d, {id:q.id, type:"mcq", q:q.q, options:q.options, why:q.why, fixed:q.fixed}, {quiz:true, onAnswer:function(ok){ if (!cur.alive) return; cur.answered++; logMiss(q, ok);
+  ICA.exercise(d, ICA.figFields(q, {id:q.id, type:"mcq", q:q.q, options:q.options, why:q.why, fixed:q.fixed}), {quiz:true, onAnswer:function(ok){ if (!cur.alive) return; cur.answered++; logMiss(q, ok);
     cb(ok, d.querySelector('[aria-checked="true"]') || d.querySelector(".right")); }});
   if (quick){ var f = d.querySelector(".fbw"); if (f) f.hidden = true; }
 }
@@ -652,7 +652,7 @@ function ask(box, q, quick, cb){
 function logMiss(q, ok){ var a = ICA.load().arcade; a.miss = a.miss || {}; if (ok){ if (a.miss[q.id]){ delete a.miss[q.id]; ICA.save(); } } else { a.miss[q.id] = Date.now(); ICA.save(); } }
 function review(missed){
   if (!missed.length) return '<p>No misses. 🎉</p>';
-  return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b><span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
+  return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
 }
 function endScreen(key, score, sub, missed, right, seen){
   stopTimer(); finish(key);
@@ -795,11 +795,11 @@ function flashcards(gm){
     var q = queue[done]; document.getElementById("pos").textContent = Math.min(done+1, queue.length); document.getElementById("tot").textContent = queue.length;
     var right = q.options.filter(function(o){ return o.ok; });
     var fc = document.getElementById("fc");
-    fc.innerHTML = '<div class="eyebrow">'+(cards()[q.id] ? "Review" : "New card")+'</div><div class="flashq">'+md(q.q)+'</div><p class="small muted">Think of your answer, then reveal it.</p><div class="row"><button class="btn primary" id="rev">Show answer</button></div>';
+    fc.innerHTML = '<div class="eyebrow">'+(cards()[q.id] ? "Review" : "New card")+'</div><div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<p class="small muted">Think of your answer, then reveal it.</p><div class="row"><button class="btn primary" id="rev">Show answer</button></div>';
     document.getElementById("rev").focus();
     document.getElementById("rev").onclick = function(){
       beep("flip");
-      fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div><div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small>Back tomorrow</small></button><button class="btn" data-r="1">Good<small>'+when(q,1)+'</small></button><button class="btn" data-r="2">Easy<small>'+when(q,2)+'</small></button></div>';
+      fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small>Back tomorrow</small></button><button class="btn" data-r="1">Good<small>'+when(q,1)+'</small></button><button class="btn" data-r="2">Easy<small>'+when(q,2)+'</small></button></div>';
       ICA.$$("[data-r]", fc).forEach(function(b){ b.onclick = function(){ rate(q, +b.getAttribute("data-r")); }; });
     };
   }

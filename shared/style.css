@@ -159,6 +159,13 @@ label.lb{font-weight:700;font-size:.9em}
 .opt.right{border-color:var(--ok);background:var(--okTint)} .opt.right .mk{border-color:var(--ok);background:var(--ok);color:var(--bg)}
 .opt.wrong{border-color:var(--bad);background:var(--badTint)} .opt.wrong .mk{border-color:var(--bad);background:var(--bad);color:var(--bg)}
 .opt:disabled{cursor:default;opacity:1}
+/* exercise figure ({fig, alt, cap} on a Try/bank/checkpoint item): between the question and the options */
+.exfig{min-width:0;max-width:100%;padding:10px}
+.exfig svg{max-width:520px}
+/* options that are short labels for parts of the figure ("A", "B", "Both"): side by side, in the writer's order */
+.opts.lbl{grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5em),1fr))}
+.opts.lbl .opt{align-items:center;font-weight:700}
+.opts.lbl .opt .mk{margin-top:0}
 .fb{border-radius:11px;padding:10px 12px;font-size:.94em;display:grid;gap:4px}
 .fb.ok{background:var(--okTint);border-left:4px solid var(--ok)}
 .fb.no{background:var(--badTint);border-left:4px solid var(--bad)}

@@ -297,14 +297,24 @@ ICA.blocks = function(list){
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
     if (b.lab && /^pl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/python.html#'+ICA.esc(b.lab)+'"><b class="h">🐍 Practice in the Python Lab</b><span>'+ICA.md(b.t || "Try it for real")+' →</span></a>';
     if (b.lab) return /^wl-/.test(b.lab) ? '<a class="callout labcall" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.lab)+'"><b class="h">🌐 Practice in the Web Lab</b><span>'+ICA.md(b.t || "Try it live")+' →</span></a>' : '<a class="callout labcall" href="'+ICA.base+'labs/formula.html#'+ICA.esc(b.lab)+'"><b class="h">🧮 Practice in the Formula Lab</b><span>'+ICA.md(b.t || "Try it on a real practice sheet")+' →</span></a>';
-    if (b.fig){
-      var vb = /viewBox="\s*[\d.-]+\s+[\d.-]+\s+([\d.]+)/.exec(b.fig), w = vb ? Math.round(+vb[1]*0.86) : 420;
-      var fid = ICA.figs.push(b) - 1;
-      return '<figure><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+b.fig+'</span><span class="hint">Tap to enlarge</span></button>'+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
-    }
+    if (b.fig) return ICA.figHTML(b);
     return "";
   }).join("");
 };
+
+/* One diagram: {fig:"<svg viewBox=…>…</svg>", alt:"what it shows", cap:"optional caption"}. Lesson/Codex blocks and
+   exercises (Try, bank, cpBank items carry the same three fields) share it. Tap to enlarge; cls adds a class to <figure>. */
+ICA.figHTML = function(b, cls){
+  var fid = ICA.figs.push(b) - 1;
+  return '<figure'+(cls ? ' class="'+cls+'"' : '')+'><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+b.fig+'</span><span class="hint">Tap to enlarge</span></button>'+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
+};
+/* exercise figure (shown between the question and the options); "" when the item has none */
+ICA.exFig = function(ex){ return ex && typeof ex.fig === "string" && ex.fig.indexOf("<svg") > -1 ? ICA.figHTML(ex, "exfig") : ""; };
+/* An item with a figure whose options are all short labels ("A", "B", "Both", "Layout C"): the options name parts of
+   the picture, so they keep the order the writer gave and sit side by side. */
+ICA.labelOpts = function(ex){ return !!(ex && ex.fig && (ex.options || []).length && ex.options.every(function(o){ return String(o.t || "").replace(/[*`_]/g, "").trim().length <= 12; })); };
+/* the fields a bank / checkpoint item passes on when it is shown as an exercise */
+ICA.figFields = function(q, ex){ if (q && q.fig){ ex.fig = q.fig; ex.alt = q.alt; ex.cap = q.cap; } return ex; };
 
 /* ---------- toast, sheet, glossary pop-up ---------- */
 var toastT;
@@ -572,6 +582,9 @@ document.addEventListener("click", function(e){
    Every exercise explains the specific mistake, not just right/wrong.
    Types: mcq · sort · order · match · spot · number · type
    ICA.exercise(el, ex, {onSolved(firstTry), quiz:false})
+   Any exercise, bank or cpBank item may carry a figure: fig:"<svg viewBox…>…</svg>", alt:"…" (required), cap:"…" (optional),
+   the same fields as a lesson fig block. It shows between the question and the options; options of 12 characters or
+   fewer ("A", "B", "Both") then name parts of the figure: they keep the written order and sit side by side.
    ===================================================================== */
 var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
@@ -599,7 +612,7 @@ document.addEventListener("click", function(e){ var b = e.target.closest && e.ta
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-listen]"); if (!b) return; e.preventDefault(); if (ICA.say("listen", b.getAttribute("data-listen"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
 /* a question that asks for a reading or a typed form gets no ▶ on its Japanese: the recording would say the answer */
 function head(ex){ var hush = ex.type === "type" || /\bread(ing)?\b|\bread\?|how is .* (read|said|pronounced)|読み方|読みます/i.test(String(ex.q || ""));
-  return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q"'+(hush ? ' data-nosay' : '')+'>'+ICA.md(ex.q)+'</div>'+(ex.listen ? listenBtn(ex.listen) : "")+(ex.say && ex.type !== "type" ? '<div class="row lrow"><button type="button" class="btn small" data-sayja="'+ICA.esc(ex.say)+'">▶ Listen</button></div>' : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
+  return '<div class="kind">'+(KIND[ex.type]||"Try")+'</div><div class="q"'+(hush ? ' data-nosay' : '')+'>'+ICA.md(ex.q)+'</div>'+ICA.exFig(ex)+(ex.listen ? listenBtn(ex.listen) : "")+(ex.say && ex.type !== "type" ? '<div class="row lrow"><button type="button" class="btn small" data-sayja="'+ICA.esc(ex.say)+'">▶ Listen</button></div>' : "")+(ex.hint ? '<div class="small muted">'+ICA.md(ex.hint)+'</div>' : ""); }
 function fbBox(cls, title, body){ return '<div class="fb '+cls+'" role="status"><b>'+title+'</b>'+(body||"")+'</div>'; }
 function lis(arr){ return arr.length ? "<ul>"+arr.map(function(x){ return "<li>"+x+"</li>"; }).join("")+"</ul>" : ""; }
 
@@ -648,9 +661,9 @@ RENDER.explain = function(el, ex, api){
 /* --- multiple choice (single or several right answers) --- */
 RENDER.mcq = function(el, ex, api){
   var multi = ex.options.filter(function(o){ return o.ok; }).length > 1;
-  var order = ex.fixed ? ex.options.map(function(o, i){ return i; }) : ICA.shuffle(ex.options.map(function(o, i){ return i; }));
+  var lbl = ICA.labelOpts(ex), order = ex.fixed || lbl ? ex.options.map(function(o, i){ return i; }) : ICA.shuffle(ex.options.map(function(o, i){ return i; }));
   el.innerHTML = head(ex) + (multi ? '<div class="small muted">Choose all that apply.</div>' : "") +
-    '<div class="opts" role="'+(multi?"group":"radiogroup")+'">'+order.map(function(i){ return '<button type="button" class="opt" data-i="'+i+'" role="'+(multi?"checkbox":"radio")+'" aria-checked="false"><span class="mk" aria-hidden="true"></span><span>'+ICA.md(ex.options[i].t)+'</span></button>'; }).join("")+'</div>'+
+    '<div class="opts'+(lbl ? ' lbl' : '')+'" role="'+(multi?"group":"radiogroup")+'">'+order.map(function(i){ return '<button type="button" class="opt" data-i="'+i+'" role="'+(multi?"checkbox":"radio")+'" aria-checked="false"><span class="mk" aria-hidden="true"></span><span>'+ICA.md(ex.options[i].t)+'</span></button>'; }).join("")+'</div>'+
     (multi ? '<div class="row"><button type="button" class="btn primary" data-check>Check</button></div>' : "")+'<div class="fbw"></div>';
   var fbw = el.querySelector(".fbw"), btns = ICA.$$(".opt", el), picked = {};
   function lock(){ btns.forEach(function(b){ b.disabled = true; }); }

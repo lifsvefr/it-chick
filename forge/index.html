@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=183">
-<script src="../shared/catalog.js?v=183"></script>
-<script src="../shared/engine.js?v=183"></script>
+<link rel="stylesheet" href="../shared/style.css?v=184">
+<script src="../shared/catalog.js?v=184"></script>
+<script src="../shared/engine.js?v=184"></script>
 <style>
 .kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 .kind{display:grid;gap:4px;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
@@ -57,6 +57,10 @@
 .paper .two{columns:2;column-gap:22px}
 .paper .two > *{break-inside:avoid}
 .paper dt{font-weight:700}
+/* exercise figures on paper: always the light palette (the paper is white in both themes) */
+.paper .pfig{--ink:#2e1d15;--soft:#6b5444;--line:#c9b89f;--panel:#fff;--rose:#a24a28;--lupine:#1f5a5c;--gold:#7d6012;--sage:#3d5c3e;--roseTint:#f6e2d8;--lupTint:#dcecea;--goldTint:#f3e8c8;--sageTint:#e1eadc;background:#fff;border:1px solid #c9b89f;margin:6px 0 8px;padding:8px;break-inside:avoid}
+.paper .pfig svg{max-width:340px}
+.paper .pfig figcaption{font-size:13px;color:#6a5549}
 .paper dd{margin:0 0 6px}
 .paper .box{border:1.5px solid #1d1511;border-radius:6px;padding:10px 12px;margin:10px 0}
 .paper .box.mine{border-style:dashed;font-family:inherit;white-space:normal}
@@ -109,13 +113,18 @@ function dot(s){ return /[.!?:;,…)”’"]$/.test(s.replace(/<[^>]+>/g,"").tri
 function readWhere(r){ var b = ICA.books[r.book]; return (b ? "<b>"+esc(b.title)+"</b>: " : "")+md(r.where); }
 
 /* ----- paper versions of exercises (mirrors the e-book) ----- */
+/* an exercise's figure ({fig, alt, cap}) on paper: the SVG itself, with its caption */
+function paperFig(ex){ return ex.fig ? '<figure class="pfig" role="img" aria-label="'+esc(ex.alt||ex.cap||"")+'">'+ex.fig+(ex.cap ? '<figcaption>'+md(ex.cap)+'</figcaption>' : '')+'</figure>' : ''; }
+/* options that are labels for parts of the figure ("A", "B", "Both") keep their order and are not re-lettered */
+function optMark(ex, i, k){ return ICA.labelOpts(ex) ? "" : "<b>"+L[k]+".</b> "; }
+function optName(ex, idx, i){ return ICA.labelOpts(ex) ? md(ex.options[i].t) : L[idx.indexOf(i)]; }
 function paperEx(n, ex){
-  var q = '<div><p class="q">'+n+'. '+md(ex.q.replace(/\b(Tap|Click)( on)? (every|each|all|the)\b/g, function(m, a, b, c){ return "Find "+c; }))+'</p>', a = '<div><p><b>'+n+'.</b> ';
+  var q = '<div><p class="q">'+n+'. '+md(ex.q.replace(/\b(Tap|Click)( on)? (every|each|all|the)\b/g, function(m, a, b, c){ return "Find "+c; }))+'</p>'+paperFig(ex), a = '<div><p><b>'+n+'.</b> ';
   if (ex.type === "mcq"){
-    var idx = ex.fixed ? ex.options.map(function(o, i){ return i; }) : shuf(ex.options.length, ex.id), multi = ex.options.filter(function(o){ return o.ok; }).length > 1;
+    var idx = ex.fixed || ICA.labelOpts(ex) ? ex.options.map(function(o, i){ return i; }) : shuf(ex.options.length, ex.id), multi = ex.options.filter(function(o){ return o.ok; }).length > 1;
     if (multi) q += '<p><i>Choose all that apply.</i></p>';
-    q += '<ol class="letters">'+idx.map(function(i, k){ return "<li>☐ <b>"+L[k]+".</b> "+md(ex.options[i].t)+"</li>"; }).join("")+'</ol>';
-    a += idx.filter(function(i){ return ex.options[i].ok; }).map(function(i){ return L[idx.indexOf(i)]; }).join(", ")+'</p><ul>'+idx.map(function(i, k){ return "<li><b>"+L[k]+" ("+(ex.options[i].ok ? "right" : "wrong")+").</b> "+md(ex.options[i].why||"")+"</li>"; }).join("")+'</ul>';
+    q += '<ol class="letters">'+idx.map(function(i, k){ return "<li>☐ "+optMark(ex, i, k)+md(ex.options[i].t)+"</li>"; }).join("")+'</ol>';
+    a += idx.filter(function(i){ return ex.options[i].ok; }).map(function(i){ return optName(ex, idx, i); }).join(", ")+'</p><ul>'+idx.map(function(i, k){ return "<li><b>"+optName(ex, idx, i)+" ("+(ex.options[i].ok ? "right" : "wrong")+").</b> "+md(ex.options[i].why||"")+"</li>"; }).join("")+'</ul>';
   } else if (ex.type === "sort"){
     var si = shuf(ex.items.length, ex.id);
     q += '<p><i>Write the group for each: '+ex.buckets.map(function(b){ return "<b>"+md(b)+"</b>"; }).join(" · ")+'</i></p><ol>'+si.map(function(i){ return "<li>"+md(ex.items[i].t)+" → ____________________</li>"; }).join("")+'</ol>';
@@ -143,9 +152,9 @@ function paperEx(n, ex){
   return {q:q+'</div>', a:a+'</div>'};
 }
 function paperQuiz(n, qd){
-  var idx = qd.fixed ? qd.options.map(function(o, i){ return i; }) : shuf(qd.options.length, qd.id), ri = idx.filter(function(i){ return qd.options[i].ok; })[0];
-  return {q:'<div><p class="q">'+n+'. '+md(qd.q)+'</p><ol class="letters">'+idx.map(function(i, k){ return "<li>☐ <b>"+L[k]+".</b> "+md(qd.options[i].t)+"</li>"; }).join("")+'</ol></div>',
-          a:'<div><p><b>'+n+'. '+L[idx.indexOf(ri)]+'</b> — '+md(qd.options[ri].why||"")+(qd.why ? " "+md(qd.why) : "")+'</p></div>'};
+  var idx = qd.fixed || ICA.labelOpts(qd) ? qd.options.map(function(o, i){ return i; }) : shuf(qd.options.length, qd.id), ri = idx.filter(function(i){ return qd.options[i].ok; })[0];
+  return {q:'<div><p class="q">'+n+'. '+md(qd.q)+'</p>'+paperFig(qd)+'<ol class="letters">'+idx.map(function(i, k){ return "<li>☐ "+optMark(qd, i, k)+md(qd.options[i].t)+"</li>"; }).join("")+'</ol></div>',
+          a:'<div><p><b>'+n+'. '+optName(qd, idx, ri)+'</b> — '+md(qd.options[ri].why||"")+(qd.why ? " "+md(qd.why) : "")+'</p></div>'};
 }
 
 /* ----- documents ----- */

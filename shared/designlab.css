@@ -189,6 +189,11 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-viewbar{display:flex;flex-wrap:wrap;gap:5px}
 .dl-vb{border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:4px 12px;font-weight:700;font-size:.82em}
 .dl-vb[aria-pressed="true"]{background:var(--lupine);border-color:var(--lupine);color:var(--bg)}
+/* Grid and Snap say "on" or "off" in words, with a switch dot, so lessons can say "make sure Grid is on" */
+.dl-vb.dl-onoff{display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.dl-vbk{width:10px;height:10px;border-radius:50%;border:2px solid currentColor;flex:0 0 auto}
+.dl-vb[aria-pressed="true"] .dl-vbk{background:currentColor;box-shadow:0 0 0 2px color-mix(in srgb,var(--bg) 60%,transparent)}
+.dl-vb.dl-onoff[aria-pressed="false"]{border-style:dashed}
 .dl-mat{position:relative;border-radius:20px;padding:28px;display:grid;place-items:normal;min-height:300px;overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y;background-color:var(--dl-mat);
   background-image:linear-gradient(var(--dl-matline2) 1px,transparent 1px),linear-gradient(90deg,var(--dl-matline2) 1px,transparent 1px),linear-gradient(var(--dl-matline) 1px,transparent 1px),linear-gradient(90deg,var(--dl-matline) 1px,transparent 1px);
   background-size:80px 80px,80px 80px,16px 16px,16px 16px;background-position:-1px -1px;box-shadow:inset 0 2px 10px rgba(0,0,0,.25)}
@@ -214,6 +219,14 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-hdl.r{right:-10px;top:50%;margin-top:-8px;cursor:ew-resize}
 .dl-hdl.b{bottom:-10px;left:50%;margin-left:-8px;cursor:ns-resize}
 .dl-selbox.txt .dl-hdl.b,.dl-selbox.txt .dl-hdl.br{display:none}
+.dl-selbox{transform-origin:50% 50%}
+.dl-hdl.rot{top:-40px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;cursor:grab}
+.dl-rotstem{position:absolute;top:-24px;left:50%;width:2px;height:22px;margin-left:-1px;background:var(--dl-sel)}
+.dl-selbox.thin .dl-hdl.br{display:none}
+.dl-shapes{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:5px}
+.dl-shapes button{display:grid;justify-items:center;gap:2px;border:1.5px solid var(--line);background:var(--panel);border-radius:10px;padding:6px 2px 4px;color:var(--ink);font-weight:700;font-size:.78em;min-height:56px}
+.dl-shapes svg{width:24px;height:24px}
+.dl-shapes button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose)}
 .dl-hint{min-height:1.3em}
 .dl-add{display:flex;flex-wrap:wrap;gap:6px}
 .dl-insp{display:grid;gap:12px;align-content:start;min-width:0}
