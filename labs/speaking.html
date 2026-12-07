@@ -14,9 +14,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=175">
-<script src="../shared/engine.js?v=175"></script>
-<script src="../shared/catalog.js?v=175"></script>
+<link rel="stylesheet" href="../shared/style.css?v=176">
+<script src="../shared/engine.js?v=176"></script>
+<script src="../shared/catalog.js?v=176"></script>
 <script src="../data/lab-speak.js?v=175"></script>
 <style>
 .sk h2{font-size:1.15em;margin:0 0 8px}
@@ -221,7 +221,7 @@ function render(){
 function taskCard(){
   return '<section class="card"><div class="sub">Your task</div><p class="taskp">'+md(TASK.prompt || "Speak on the task from your lesson.")+'</p>'+
     (TASK.seconds ? '<p class="small muted" id="aim">Aim for '+aimText(TASK.seconds)+'. The timer below is set for it.</p>' : '')+
-    (TASK.text ? '<p class="small muted">The text to read is just above the ⏺ Record button, so you can see it while you record.</p>' : '')+
+    (TASK.text ? '<p class="small muted">'+(TASK.textLabel ? 'Your card is' : 'The text to read is')+' just above the ⏺ Record button, so you can see it while you record.</p>' : '')+
     '<div id="model" hidden><div class="row"><button class="btn" id="modelb">▶ Model</button><span class="small muted">Hear the line said clearly, then try it yourself.</span></div><p class="small" id="modelt"></p></div></section>';
 }
 function spinCard(){
