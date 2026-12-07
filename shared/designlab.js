@@ -554,12 +554,19 @@ function wrap(ctx, text, w, track, hyph){
   return out;
 }
 function setLS(ctx, px){ if (HASLS) try { ctx.letterSpacing = px + "px"; } catch(e){} }
-function drawLine(ctx, s, x, y, track, align, w, justify){
-  if (justify && s.indexOf(" ") > 0){
-    var words = s.split(" "), tw = 0; words.forEach(function(q){ tw += ctx.measureText(q).width; });
-    var gap = (w - tw) / (words.length - 1), cx = x; ctx.textAlign = "left";
-    words.forEach(function(q){ ctx.fillText(q, cx, y); cx += ctx.measureText(q).width + gap; }); return;
+/* one line of text. align is where the line sits in the box (canvas "left" and "right" mean the box's edges in either
+   writing direction). A justified line spreads its words over the full width w: left to right, or for right-to-left
+   scripts (Arabic, Hebrew) from the right edge leftward, so the first word starts at the right edge and the last ends at the left. */
+function drawLine(ctx, s, x, y, track, align, w, justify, rtl){
+  var words = justify ? s.split(" ").filter(function(q){ return q; }) : [];
+  if (words.length > 1){
+    var tw = 0; words.forEach(function(q){ tw += ctx.measureText(q).width; });
+    var gap = Math.max(0, (w - tw) / (words.length - 1)), cx;
+    if (rtl){ ctx.textAlign = "right"; cx = x + w; words.forEach(function(q){ ctx.fillText(q, cx, y); cx -= ctx.measureText(q).width + gap; }); }
+    else { ctx.textAlign = "left"; cx = x; words.forEach(function(q){ ctx.fillText(q, cx, y); cx += ctx.measureText(q).width + gap; }); }
+    return;
   }
+  ctx.textAlign = align === "center" || align === "right" ? align : "left";
   if (!track || HASLS){ ctx.fillText(s, align === "center" ? x + w / 2 : align === "right" ? x + w : x, y); return; }
   var full = ctx.measureText(s).width + track * s.length, sx = align === "center" ? x + (w - full) / 2 : align === "right" ? x + w - full : x;
   ctx.textAlign = "left"; for (var i = 0; i < s.length; i++){ ctx.fillText(s[i], sx, y); sx += ctx.measureText(s[i]).width + track; }
@@ -575,9 +582,9 @@ function setText(ctx, text, x, y, w, o, measureOnly){
     var m = ctx.measureText("Hg"), asc = m.fontBoundingBoxAscent || size * 0.8, des = m.fontBoundingBoxDescent || size * 0.22;
     ctx.fillStyle = o.color || "#222"; ctx.textBaseline = "alphabetic";
     try { ctx.direction = rtl ? "rtl" : "ltr"; } catch(e){}
-    var al = o.align || (rtl ? "right" : "left");
-    ctx.textAlign = rtl ? (al === "left" ? "left" : al === "center" ? "center" : "right") : al === "justify" ? "left" : al;
-    lines.forEach(function(s, i){ var by = y + i * L + (L - (asc + des)) / 2 + asc; drawLine(ctx, s, x, by, HASLS ? 0 : tr, al === "justify" ? "left" : al, w, al === "justify" && i < lines.length - 1 && s && lines[i + 1] !== "" ); });
+    /* justified text: every line but a paragraph's last fills the width; the last line sits at the start side (left, or right for RTL) */
+    var al = o.align || (rtl ? "right" : "left"), la = al === "justify" ? (rtl ? "right" : "left") : al;
+    lines.forEach(function(s, i){ var by = y + i * L + (L - (asc + des)) / 2 + asc; drawLine(ctx, s, x, by, HASLS ? 0 : tr, la, w, al === "justify" && i < lines.length - 1 && !!s && lines[i + 1] !== "", rtl); });
     try { ctx.direction = "ltr"; } catch(e){}
   }
   setLS(ctx, 0);
@@ -938,15 +945,126 @@ var SAMPLES = {
   ar:{label:"العربية", font:"notoarabic", text:"الخط هو صوت الصفحة. قبل أن نقرأ أي كلمة، يخبرنا شكل الحروف بالكثير."},
   hi:{label:"हिन्दी", font:"notodeva", text:"अक्षर पन्ने की आवाज़ हैं। कोई शब्द पढ़ने से पहले ही अक्षरों का आकार हमें बहुत कुछ बता देता है।"}
 };
-var PAIRS = [
-  ["bodoni", "opensans", "A high-contrast serif for headings with a calm humanist sans for reading: a classic magazine pair."],
-  ["jost", "baskervville", "A geometric sans on top, a bookish transitional serif underneath."],
-  ["zillaslab", "inter", "A sturdy slab heading with a neutral sans body: clear and friendly."],
-  ["bebas", "opensans", "Tall display capitals for the headline only, with an easy-reading sans for the text."],
-  ["ebgaramond", "ebgaramond", "One family for both: contrast comes from size and weight instead of a second typeface."],
-  ["inter", "ebgaramond", "A plain sans heading over an old-style serif body: quiet contrast."],
-  ["pacifico", "jost", "A script for a few words of personality, a geometric sans for everything else."]
-];
+/* Pairing bench: a verdict and a specific reason for every pair of the twelve Latin typefaces (66 pairs, plus each face with
+   itself). Key: the two ids in alphabetical order, joined by "|". Verdict: "good", "care" (can work, with a condition) or
+   "clash" (its text completes "This pair clashes because …"). The text is about the two faces, whichever is the heading;
+   BODYNOTE adds what goes wrong when a face that is poor for paragraphs is chosen as the body. */
+var PAIRNOTE = {
+  "ebgaramond|ebgaramond":["good", "One family for both. EB Garamond has weights from 400 to 800 and a true italic, so headings can stand out by size and weight alone. Warm, bookish and very safe."],
+  "baskervville|baskervville":["good", "One family for both. Baskervville’s crisp thick–thin contrast looks sharp in large headings. It has only 400–700 and no italic here, so make headings clearly bigger."],
+  "bodoni|bodoni":["care", "Bodoni Moda headings look elegant, but at body sizes its hairlines get so thin that paragraphs sparkle and tire the eye. Keep it for headings and choose a calmer face for the body."],
+  "zillaslab|zillaslab":["good", "One family for both: sturdy, friendly, and its slab serifs hold up well at small sizes. There are only two weights (400 and 700), so make headings much bigger than the text."],
+  "jost|jost":["good", "One family for both: clean and modern, with weights from 300 to 900 for hierarchy. Its round geometric letters are less easy to read in long paragraphs than a humanist sans, so it suits short texts best."],
+  "opensans|opensans":["good", "One family for both: calm and easy to read, with weights up to 800 for headings. Safe, though plain: the page gets no contrast of character."],
+  "inter|inter":["good", "One family for both: a neutral, screen-friendly look with weights from 300 to 900. Make headings bold and a little tighter in tracking."],
+  "atkinson|atkinson":["good", "One family for both puts legibility first, which helps readers with low vision. Only 400 and 700, so build the hierarchy mostly from size."],
+  "redhatmono|redhatmono":["care", "All monospace looks like code or a typewritten note. Fine for a technical page or a few lines; long paragraphs read slowly, because every letter takes the same width."],
+  "pacifico|pacifico":["clash", "a whole page of joined brush script is very tiring to read. Pacifico is for a few words, not for paragraphs."],
+  "bebas|bebas":["clash", "Bebas Neue has capitals only, so the text becomes a wall of tall capitals that is hard to read. Use it for the headline and nothing else."],
+  "comic|comic":["care", "Comic Relief for both is readable and informal: fine for a children’s party flyer, but it makes serious content look unserious."],
+
+  "baskervville|ebgaramond":["clash", "EB Garamond and Baskervville are two classic book serifs with similar shapes. Side by side they look like a font mix-up, not a choice. Use one of them for both, or pair one with a sans."],
+  "bodoni|ebgaramond":["care", "Both are serifs, but their contrast differs a lot: Bodoni Moda’s hairlines against Garamond’s soft pen strokes. With Bodoni large for headings and Garamond for the text, it gives an elegant, old-fashioned editorial look. Never the other way round."],
+  "ebgaramond|zillaslab":["care", "Slab serifs and old-style serifs differ clearly, but the moods pull apart: Zilla Slab is sturdy and modern, Garamond delicate and historic. It suits a friendly bookshop or café look if the heading is clearly bigger."],
+  "ebgaramond|jost":["good", "A geometric sans with an old-style serif is a classic modern contrast, like Futura with Garamond. Jost’s circles and Garamond’s pen strokes differ clearly, and both are calm."],
+  "ebgaramond|opensans":["good", "Open Sans and EB Garamond both have shapes that come from the pen, so they feel related while looking clearly different. A safe, friendly pair."],
+  "ebgaramond|inter":["good", "A plain, neutral sans with a warm old-style serif: quiet contrast. Inter stays out of the way, so Garamond’s character shows."],
+  "atkinson|ebgaramond":["good", "Atkinson’s plain, open letters and Garamond’s warm pen shapes differ clearly. Garamond has a small x-height, so set it a little larger than Atkinson to look the same size."],
+  "ebgaramond|redhatmono":["care", "A typewriter-like mono with a book serif gives a ‘manuscript and notes’ look. It works when the mono is for small labels, dates or code; a paragraph of mono reads slowly."],
+  "ebgaramond|pacifico":["care", "A brush script and an elegant old-style serif: Pacifico for a few words in the heading, Garamond for the reading. A wedding or bakery look. Keep the script big and short."],
+  "bebas|ebgaramond":["care", "Tall, narrow capitals over a classical serif: a strong difference in shape, though the moods differ (poster and book). It works for a bold editorial look if Bebas is only the headline."],
+  "comic|ebgaramond":["clash", "Comic Relief’s casual, hand-drawn letters fight Garamond’s classical refinement: playful and bookish at once. Pick one mood."],
+
+  "baskervville|bodoni":["clash", "Baskervville and Bodoni Moda are close relatives: both are upright serifs with sharp thick–thin contrast. Together they look almost the same but not quite, which reads as a mistake."],
+  "baskervville|zillaslab":["care", "A slab serif and a transitional serif: the serifs differ, but both are serifs, so the contrast is mild. It works if the heading is much bigger and bolder; a sans would give clearer contrast."],
+  "baskervville|jost":["good", "A geometric sans and a crisp transitional serif: Jost’s circles against Baskervville’s sharp contrast. Clean and literary."],
+  "baskervville|opensans":["good", "Open Sans is calm and humanist, Baskervville crisp and traditional. Clear contrast and moods that suit each other."],
+  "baskervville|inter":["good", "Neutral Inter with crisp Baskervville: a tidy modern-classic pair, often seen in magazines and reports."],
+  "atkinson|baskervville":["good", "Atkinson’s plain, open letters and Baskervville’s sharp serifs differ clearly: a sober, readable pair."],
+  "baskervville|redhatmono":["care", "A mono with a transitional serif gives an ‘old report’ or literary look. Keep the mono for labels, numbers or code, not for paragraphs."],
+  "baskervville|pacifico":["care", "A few words of brush script add warmth while Baskervville keeps the reading formal. Keep Pacifico big and short."],
+  "baskervville|bebas":["care", "Condensed poster capitals with a traditional serif: a strong difference in shape, mixed moods. Fine for a bold headline over book-like text."],
+  "baskervville|comic":["clash", "Comic Relief’s casual strokes and Baskervville’s formal, sharp serifs are opposite moods: a party note next to a legal document."],
+
+  "bodoni|zillaslab":["clash", "both are serifs, but at opposite extremes: hairline serifs next to heavy slabs. The page looks undecided. Choose one of them and pair it with a sans."],
+  "bodoni|jost":["good", "Bodoni Moda’s dramatic contrast with Jost’s even geometric strokes: a fashion-magazine pair. Both come from ‘modern’ design traditions, so they share a mood."],
+  "bodoni|opensans":["good", "A high-contrast serif for headings with a calm humanist sans for reading: a classic magazine pair."],
+  "bodoni|inter":["good", "Dramatic Bodoni Moda with neutral Inter: the sans stays quiet so the serif can be the star. Elegant and modern."],
+  "atkinson|bodoni":["good", "Bodoni Moda’s drama against Atkinson’s very plain, clear letters: strong contrast. The moods are far apart (luxury and practical), so it suits a clear, accessible page with an elegant title."],
+  "bodoni|redhatmono":["care", "A high-contrast serif with a mono gives a fashionable ‘designer’ look when the mono is for small labels. A paragraph of mono is slow to read."],
+  "bodoni|pacifico":["clash", "both are show-off faces: Bodoni Moda’s hairlines and Pacifico’s brush loops both want attention, and neither reads well as body text. Pair one of them with a calm text face."],
+  "bebas|bodoni":["clash", "both are made for headlines, so each wants to be the heading, and neither can carry paragraphs: Bebas Neue has no lowercase and Bodoni Moda’s hairlines fade at small sizes."],
+  "bodoni|comic":["clash", "high-fashion Bodoni Moda and casual Comic Relief are opposite moods: formal and playful at once."],
+
+  "jost|zillaslab":["good", "A slab heading with a geometric sans is a classic poster pairing, like Rockwell with Futura: sturdy, friendly and clearly different."],
+  "opensans|zillaslab":["good", "Zilla Slab’s block serifs with Open Sans: friendly and sturdy, with a calm, readable body."],
+  "inter|zillaslab":["good", "A sturdy slab heading with a neutral sans body: clear and friendly. Inter’s plain shapes leave Zilla Slab’s serifs as the one bit of character."],
+  "atkinson|zillaslab":["good", "Both are sturdy and practical: slab against sans gives clear contrast, and the no-nonsense moods match. Good for signs, notices and instructions."],
+  "redhatmono|zillaslab":["care", "Zilla Slab and Red Hat Mono share an engineered, typewriter-like feel: good for a tech blog, with the mono for code and labels. A paragraph of mono reads slowly."],
+  "pacifico|zillaslab":["care", "A brush script with a chunky slab gives a retro diner or food-truck look. Pacifico for a few words; Zilla Slab can carry the rest."],
+  "bebas|zillaslab":["care", "Tall, narrow capitals and a chunky slab: a loud vintage-poster look. Both are heavy, so give the page plenty of white space."],
+  "comic|zillaslab":["care", "Zilla Slab and Comic Relief are both friendly and informal, so the moods match, but two faces with this much character compete. Fine for a children’s event; elsewhere, choose one."],
+
+  "jost|opensans":["care", "Two sans serifs built differently (Jost from circles, Open Sans from pen shapes), but at a glance they look alike. It works only if the heading is much bigger and bolder; otherwise it looks like a mistake. One sans in two weights is cleaner."],
+  "inter|jost":["care", "Jost’s round geometric letters next to Inter’s plain grotesque shapes: close enough to look like a mix-up at similar sizes. Make the heading much bigger and bolder, or use one sans in two weights."],
+  "atkinson|jost":["care", "Two sans serifs that look alike at a glance. Make the heading much bigger and bolder, or pair one of them with a serif for clear contrast."],
+  "jost|redhatmono":["care", "A geometric sans with a mono: a clean, technical look. Use the mono for labels, numbers or code, not paragraphs."],
+  "jost|pacifico":["good", "A script for a few words of personality, a geometric sans for everything else."],
+  "bebas|jost":["care", "Both are sans serifs, but very different widths: tall, narrow capitals against round, open letters. A modern poster look if Bebas stays in the headline."],
+  "comic|jost":["clash", "Jost’s precise geometry makes Comic Relief’s wobbly, casual shapes look careless, and the moods (exact and playful) pull apart. Choose one."],
+
+  "inter|opensans":["clash", "Open Sans and Inter are both plain, everyday sans serifs. Together they look almost the same: readers sense a difference but can’t say why. Use one of them in two weights."],
+  "atkinson|opensans":["clash", "Open Sans and Atkinson are two open, readable sans serifs that look alike at a glance, so there is no clear contrast. Use one family, or pair one with a serif."],
+  "opensans|redhatmono":["care", "Open Sans with Red Hat Mono gives a documentation look: mono for code and labels, Open Sans for reading."],
+  "opensans|pacifico":["good", "Brush script for a few words of personality, a calm humanist sans for everything else."],
+  "bebas|opensans":["good", "Tall display capitals for the headline only, with an easy-reading sans for the text."],
+  "comic|opensans":["clash", "Comic Relief is also a sans serif, so next to Open Sans it looks like a wobbly copy of the same thing: too little contrast in shape, and a jarring change of mood."],
+
+  "atkinson|inter":["clash", "Inter and Atkinson are both plain, neutral sans serifs. Side by side they look like a font mix-up. Use one of them in two weights."],
+  "inter|redhatmono":["good", "Neutral Inter with Red Hat Mono: a technical pair common in apps and software guides. Mono for code, numbers and labels."],
+  "inter|pacifico":["good", "Pacifico’s brush script gives a few words of personality, and Inter stays out of the way for the reading."],
+  "bebas|inter":["good", "Condensed poster capitals with a neutral sans: strong contrast of width and size. Keep Bebas for short headlines."],
+  "comic|inter":["clash", "Comic Relief is also a sans serif, so next to Inter it looks like a less tidy copy of it: too little contrast in shape, and a jarring change of mood."],
+
+  "atkinson|redhatmono":["good", "Both are practical and clear: Atkinson for reading, the mono for codes, numbers and labels. Good for instructions."],
+  "atkinson|pacifico":["care", "A brush script heading with a very plain, practical sans: it works, though Atkinson feels sober next to Pacifico’s fun. Keep Pacifico short."],
+  "atkinson|bebas":["good", "Bebas capitals for a headline and very legible Atkinson for the text: clear roles and strong contrast."],
+  "atkinson|comic":["clash", "both are sans serifs, and Comic Relief’s wobbly, casual shapes just look like a less tidy Atkinson: little contrast, mixed moods."],
+
+  "pacifico|redhatmono":["clash", "a brush script and a typewriter mono are two strong personalities from different worlds (handmade and machine). They compete, and neither suits long text well."],
+  "bebas|redhatmono":["care", "Condensed poster capitals with a mono: an industrial, technical look. Keep the mono for short text, as paragraphs of mono read slowly."],
+  "comic|redhatmono":["clash", "casual hand-drawn letters and a mechanical mono are opposite moods, and neither is comfortable for long reading."],
+
+  "bebas|pacifico":["clash", "both are display faces that shout in different voices: Pacifico loops and slants like a brush, Bebas Neue stands in upright, narrow capitals. Neither can set a paragraph (Bebas has no lowercase; joined script tires the eye). Pick one for the headline and a calm text face, such as Open Sans or Inter, for the body."],
+  "comic|pacifico":["clash", "two informal faces with strong character, a brush script and a casual hand-drawn sans, compete for attention. The page looks busy rather than playful."],
+  "bebas|comic":["clash", "Bebas Neue’s tall poster capitals and Comic Relief’s casual letters are opposite moods: a serious poster and a playful note."]
+};
+/* when a face that is poor for paragraphs is the body */
+var BODYNOTE = {
+  bodoni:"But Bodoni Moda is a heading face: at body sizes its hairlines get too thin to read comfortably.",
+  pacifico:"But Pacifico as the body is a problem: joined brush script is tiring to read in paragraphs.",
+  bebas:"But Bebas Neue has capitals only, so as the body it turns paragraphs into a wall of capitals.",
+  redhatmono:"Note: a monospace body reads slowly, because every letter takes the same width. Keep it for code or short notes.",
+  comic:"Comic Relief is readable in paragraphs, but it makes the whole text feel casual."
+};
+function pairKey(a, b){ return [a, b].sort().join("|"); }
+/* the tip for a heading + body pair: {v:"good"|"care"|"clash", text}. A display, script or hairline face as the body turns a
+   pair that is fine the other way round into a clash (with "Swap them"); a mono or casual body makes a good pair "can work". */
+var WEAKBODY = {bodoni:1, pacifico:1, bebas:1};
+function pairTip(h, b){
+  var n = PAIRNOTE[pairKey(h, b)] || ["care", "Check that the two faces differ clearly and share a mood."], v = n[0], extra = "";
+  if (h !== b && n[0] !== "clash" && BODYNOTE[b]){
+    extra = " " + BODYNOTE[b];
+    if (WEAKBODY[b]){ v = "swap"; if (!WEAKBODY[h] && !BODYNOTE[h]) extra += " Swap them: " + FONT[b].name + " for the heading, " + FONT[h].name + " for the body."; }
+    else if (v === "good") v = "care";
+  }
+  var lead = {good:"✓ Good pair: ", care:"◐ Can work: ", clash:"✗ This pair clashes because ", swap:"✗ Not this way round: "}[v];
+  return {v:v === "swap" ? "clash" : v, text:lead + n[1] + extra};
+}
+DL.pairTip = pairTip; DL.PAIRNOTE = PAIRNOTE; DL.goodPairs = function(){ return PAIRS; };
+/* 🎲 Try a good pair cycles through these (heading, body); each one is "good" in PAIRNOTE */
+var PAIRS = [["bodoni", "opensans"], ["jost", "baskervville"], ["zillaslab", "inter"], ["bebas", "opensans"], ["ebgaramond", "ebgaramond"], ["inter", "ebgaramond"], ["pacifico", "jost"],
+  ["bodoni", "inter"], ["zillaslab", "opensans"], ["jost", "ebgaramond"], ["bebas", "atkinson"], ["baskervville", "opensans"], ["pacifico", "inter"]];
 var RATIOS = [[1.2, "Minor third"], [1.25, "Major third"], [1.333, "Perfect fourth"], [1.5, "Perfect fifth"], [1.618, "Golden ratio"]];
 var PARTS = [
   ["baseline", "Baseline", "The invisible line the letters sit on. Parts of letters like p and y hang below it."],
@@ -972,6 +1090,10 @@ function setUnit(u){
   ST.size = snapTo(ST.size * f, R.size); ST.measure = snapTo(ST.measure * f, R.measure); ST.base = snapTo((ST.base || 18) * f, R.base); ST.unit = u;
 }
 function fmtN(v){ return String(Math.round(v * 100) / 100); }
+/* the lowest comfortable line height for text drawn at px CSS pixels: 1.3 for body sizes (20 px and below), 1.0 for
+   headlines of 32 px and up, and a straight line between */
+function lhMin(px){ return px >= 32 ? 1.0 : px <= 20 ? 1.3 : Math.round((1.3 - (px - 20) / 12 * 0.3) * 100) / 100; }
+DL.lhMin = lhMin;
 var Type = {id:"type"};
 Type.init = function(){ var p = lst().pair || {}; return {sec:"tester", font:"opensans", weight:400, size:20, lh:1.5, measure:560, track:0, align:"left", script:"en", text:"", head:p.head || "bodoni", body:p.body || "opensans", ratio:1.25, base:18, ana:"ebgaramond", part:"baseline"}; };
 function fontOpts(sel, list){ var g = {}; (list || LATIN).forEach(function(f){ (g[f.cls] = g[f.cls] || []).push(f); }); return (list || LATIN).map(function(f){ return '<option value="' + f.id + '"' + (f.id === sel ? ' selected' : '') + '>' + esc(f.name) + ' · ' + esc(f.cls) + '</option>'; }).join(""); }
@@ -1084,7 +1206,15 @@ Type.tester = function(){
   var latin = !sc.font, ok = cpl >= 45 && cpl <= 75, pin = $("t-cplpin");
   pin.style.left = clamp((cpl - 20) / 100 * 100, 0, 100) + "%"; $("t-cpl").className = "dl-cpl " + (latin ? (ok ? "ok" : "warn") : "na");
   $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t carry over directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.");
-  var tip = ST.lh < 1.2 ? "Tight line height: lines may collide, especially with ascenders and descenders." : ST.lh > 1.9 ? "Very loose line height: lines start to look like separate items." : ST.track > 120 && ST.size < 28 ? "Wide tracking makes body text slower to read; save it for short capitals." : U === "pt" ? (ST.size < 8 ? "Very small, even for print: use it only for tiny notes. Print body text is usually 9–12 pt." : ST.size <= 13 ? "A print body size: books and leaflets often use 9–12 pt. Line height between about 1.3 and 1.6 suits most body text." : "Line height between about 1.3 and 1.6 suits most body text.") : ST.size < 14 ? "Small for reading on a screen: body text is usually 16 px or more. For print sizes, choose Units: Print (pt)." : "Line height between about 1.3 and 1.6 suits most body text.";
+  /* Line height depends on size. Body text needs about 1.3–1.6; at display sizes the same ratio makes gaps that look too
+     big, so headlines from 32 px (24 pt) up are usually set at about 1.0–1.2. The lowest comfortable value runs from 1.3 at
+     20 px and below down to 1.0 at 32 px and up. */
+  var px = ST.size * K, big = px >= 32, minLH = lhMin(px), szT = fmtN(ST.size) + " " + U, bigT = U === "pt" ? "24 pt (32 px)" : "32 px";
+  var lhTip = ST.lh < minLH - 1e-9 ? (big ? "Too tight, even for a headline: below 1.0, ascenders and descenders of neighboring lines can touch. Large display text (" + bigT + " and up) looks best at about 1.0–1.2."
+      : "Tight line height for " + szT + " text: lines may collide and the eye loses its place. Below " + bigT + ", keep it at " + minLH.toFixed(2) + " or more (about 1.3–1.6 for body text). Tighter leading, about 1.0–1.2, is for headlines " + bigT + " and up, where the space between lines looks bigger.")
+    : big && ST.lh <= 1.25 ? "Tight leading suits a headline at " + szT + ": at " + bigT + " and up, the gaps between lines look bigger, so about 1.0–1.2 holds the lines together as one shape. Body text needs more, about 1.3–1.6."
+    : big && ST.lh > 1.5 && ST.lh <= 1.9 ? "Loose for a headline: at " + bigT + " and up, about 1.0–1.2 keeps the lines together. 1.3–1.6 is for body text." : "";
+  var tip = lhTip ? lhTip : ST.lh > 1.9 ? "Very loose line height: lines start to look like separate items." : ST.track > 120 && ST.size < 28 ? "Wide tracking makes body text slower to read; save it for short capitals." : U === "pt" ? (ST.size < 8 ? "Very small, even for print: use it only for tiny notes. Print body text is usually 9–12 pt." : ST.size <= 13 ? "A print body size: books and leaflets often use 9–12 pt. Line height between about 1.3 and 1.6 suits most body text." : "Line height between about 1.3 and 1.6 suits most body text.") : ST.size < 14 ? "Small for reading on a screen: body text is usually 16 px or more. For print sizes, choose Units: Print (pt)." : "Line height between about 1.3 and 1.6 suits most body text.";
   $("t-tiptext").textContent = tip;
   this.peek(p, width);
 };
@@ -1127,13 +1257,8 @@ Type.pair = function(){
   $("t-side").innerHTML = [["Heading", hd, 700], ["Body", bd, 400]].map(function(q){ return '<div class="dl-face"><span class="sub">' + q[0] + '</span><span class="ag" style="font-family:' + esc(fam(q[1].id)) + ';font-weight:' + fw(q[1].id, q[2]) + '">' + (q[1].id === "bebas" ? "AA" : "Aa") + '</span><b>' + esc(q[1].name) + '</b><span class="small muted">' + esc(q[1].cls) + '</span></div>'; }).join("");
   var a = $("t-art"); a.querySelector(".hd").style.fontFamily = fam(hd.id); a.querySelector(".hd").style.fontWeight = fw(hd.id, 700); a.querySelector(".k").style.fontFamily = fam(bd.id);
   qa("p", a).forEach(function(p){ p.style.fontFamily = fam(bd.id); });
-  var pr = PAIRS.filter(function(p){ return p[0] === hd.id && p[1] === bd.id; })[0], tip;
-  if (pr) tip = "✓ " + pr[2];
-  else if (/script|display/.test(bd.kind)) tip = "⚠ " + bd.name + " is hard to read in paragraphs. Use it for a few words in headings, and choose a calmer face for the body.";
-  else if (hd.id === bd.id) tip = "✓ One family for both is safe. Make headings stand out with size and weight.";
-  else if (hd.kind === bd.kind && hd.kind !== "display") tip = "⚠ Two different " + (hd.kind === "serif" ? "serifs" : hd.kind === "sans" ? "sans serifs" : "faces of the same kind") + " can look like a mistake: similar, but not the same. Choose one, or two that clearly differ.";
-  else tip = "✓ Different kinds of typeface give clear contrast between heading and body. Check that they share a mood.";
-  $("t-pairtip").textContent = tip;
+  var tip = pairTip(hd.id, bd.id), el = $("t-pairtip");
+  el.textContent = tip.text; el.setAttribute("data-v", tip.v);
 };
 Type.scale = function(){
   var hd = FONT[ST.head] || FONT.bodoni, bd = FONT[ST.body] || FONT.opensans, b = ST.base, r = ST.ratio, U = tu(ST), K = tk(ST), RB = TUNIT[U].base;
@@ -1680,15 +1805,36 @@ Layout.tapHint = function(){
   h.innerHTML = 'Selected: ' + KINDNAME[b.kind].toLowerCase() + '. <button type="button" class="btn small" id="l-jump">Edit it ↓</button>';
   $("l-jump").onclick = function(){ ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); var f = ins.querySelector("textarea") || ins.querySelector("button[data-pat], button[data-shape], button[data-icon]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400); };
 };
+/* where a new block goes: the first free spot, scanning down the page from the top margin (left column first, then the
+   other columns), where it overlaps nothing but page-sized backgrounds and keeps a gutter from its neighbors. If no spot is
+   free, it goes where it covers least: shapes and pictures count a little (text over them reads as a background), words and
+   symbols count fully, and the block added last counts most, so two new blocks never land on top of each other. */
+function freeSpot(d, b, last){
+  var G = gridLines(d), gap = Math.max(4, G.gu || 0), h = bh(b), W = d.w, H = d.h, m = G.m;
+  var others = (d.blocks || []).filter(function(o){ return o !== b && !((o.kind === "shape" || o.kind === "image") && o.w * bh(o) >= 0.5 * W * H); });
+  var boxes = others.map(function(o){ var r = bbox(o); r.k = o === last ? 5000 : o.kind === "text" || o.kind === "icon" ? 1000 : 1; return r; });
+  function cover(x, y, g){ var t = 0; boxes.forEach(function(o){ var ix = Math.min(x + b.w + g, o.x + o.w + g) - Math.max(x, o.x), iy = Math.min(y + h + g, o.y + o.h + g) - Math.max(y, o.y); if (ix > 0 && iy > 0) t += ix * iy * o.k; }); return t; }
+  var step = Math.max(2, (d.grid && d.grid.baseline) || Math.round(Math.min(W, H) * 0.01)), xs = [m], ys = [], best = null;
+  for (var c = 1; c < G.cols; c++){ var cx = Math.round(m + c * (G.cw + G.gu)); if (cx + b.w <= W - m + 0.5) xs.push(cx); }
+  for (var y = m; y + h <= H - m + 0.5; y += step) ys.push(y);
+  if (!ys.length) ys.push(Math.max(0, Math.min(m, H - h)));
+  for (var i = 0; i < xs.length; i++) for (var j = 0; j < ys.length; j++) if (!cover(xs[i], ys[j], gap)) return [Math.round(xs[i]), Math.round(ys[j])];
+  for (var i2 = 0; i2 < xs.length; i2++) for (var j2 = 0; j2 < ys.length; j2++){ var sc = cover(xs[i2], ys[j2], 0); if (!best || sc < best[2] - 1e-6) best = [xs[i2], ys[j2], sc]; }
+  return [Math.round(best[0]), Math.round(best[1])];
+}
+DL.freeSpot = function(b){ return freeSpot(ST.doc, b); };
 Layout.add = function(kind){
   var d = ST.doc, G = gridLines(d), s = Math.min(d.w, d.h), pal = sharedPalette(), pair = lst().pair || {}, b = {id:uid()};
-  var x0 = G.m, y0 = G.m + G.rh * 0.5 + (d.blocks.length % 5) * s * 0.03, w0 = Math.min(d.w - 2 * G.m, (G.cw + G.gu) * Math.max(1, Math.ceil(G.cols * 0.66)) - G.gu);
+  var x0 = G.m, w0 = Math.min(d.w - 2 * G.m, (G.cw + G.gu) * Math.max(1, Math.ceil(G.cols * 0.66)) - G.gu);
   if (kind === "head"){ b.kind = "text"; b.text = "A clear headline"; b.font = pair.head || "jost"; b.weight = 700; b.size = Math.round(s * 0.075); b.lh = 1.1; b.color = "#1d1410"; b.align = "left"; }
   else if (kind === "text"){ b.kind = "text"; b.text = "Body text. Tap this block, then write your own words in the box beside the page."; b.font = pair.body || "opensans"; b.weight = 400; b.size = Math.max(8, Math.round(s * 0.03)); b.lh = 1.45; b.color = "#2e2420"; b.align = "left"; }
   else if (kind === "image"){ b.kind = "image"; b.src = "gen:" + PATTERNS[Math.floor(Math.random() * PATTERNS.length)][0] + ":" + Math.floor(Math.random() * 999); b.pal = pal.slice(); b.pcol = "mine"; b.radius = 0; b.h = Math.round(w0 * 0.62); }
-  else if (kind === "icon"){ b.kind = "icon"; b.icon = "star"; b.fill = pal[1] || "#e07a4d"; b.h = Math.round(s * 0.16); }
-  else { b.kind = "shape"; b.shape = "rect"; b.fill = pal[1] || "#e07a4d"; b.radius = 0; b.h = Math.round(s * 0.12); }
-  b.x = Math.round(x0); b.y = Math.round(y0); b.w = kind === "icon" ? b.h : Math.round(kind === "shape" ? w0 / 2 : w0);
+  else if (kind === "icon"){ b.kind = "icon"; b.icon = "star"; b.fill = newFill(); b.h = Math.round(s * 0.16); }
+  else { b.kind = "shape"; b.shape = "rect"; b.fill = newFill(); b.radius = 0; b.h = Math.round(s * 0.12); }
+  b.x = Math.round(x0); b.w = kind === "icon" ? b.h : Math.round(kind === "shape" ? w0 / 2 : w0);
+  if (b.kind === "text") b.h = Math.max(4, setText(mkCanvas(10, 10).getContext("2d"), b.text, 0, 0, Math.max(8, b.w), b, true));
+  var spot = freeSpot(d, b, (this.lastAdd && this.find(this.lastAdd)) || d.blocks[d.blocks.length - 1]); b.x = spot[0]; b.y = spot[1];
+  this.lastAdd = b.id;
   /* a new shape goes behind every text block and symbol, so it never hides words; Bring forward puts it on top */
   var behind = -1; if (kind === "shape") d.blocks.some(function(o, i){ if (o.kind === "text" || o.kind === "icon"){ behind = i; return true; } return false; });
   if (behind > -1) d.blocks.splice(behind, 0, b); else d.blocks.push(b);
@@ -1710,13 +1856,25 @@ Layout.addPhoto = function(file, into){
   img.onerror = function(){ URL.revokeObjectURL(url); toast("That file couldn’t be opened as an image."); };
   img.src = url;
 };
+/* new shapes and symbols are filled with color 2 of My palette; a line instead gets LINE_T units and a neutral color */
+var LINE_T = 2;
+function newFill(){ return sharedPalette()[1] || "#e07a4d"; }
+function chroma(hex){ var c = hex2rgb(hex) || [0, 0, 0]; return Math.max(c[0], c[1], c[2]) - Math.min(c[0], c[1], c[2]); }
+function neutralOf(pal, bg){
+  var ok = (pal || []).filter(function(c){ return hex2rgb(c) && contrast(c, bg || "#ffffff") >= 3; }).sort(function(a, b){ return chroma(a) - chroma(b) || contrast(b, bg || "#ffffff") - contrast(a, bg || "#ffffff"); });
+  return ok.length && chroma(ok[0]) <= 90 ? normHex(ok[0]) : contrast("#4d4d4d", bg || "#ffffff") >= 3 ? "#4d4d4d" : "#d9d9d9";
+}
+DL.neutralOf = neutralOf; DL.LINE_T = LINE_T;
 /* change a shape's kind: a line becomes thin along its longer side; a thin line turned into a filled shape gets some height back */
 Layout.setShape = function(b, sh){
   if (!SHAPE[sh] || !b) return; var was = b.shape || "rect", cx = b.x + b.w / 2, cy = b.y + (b.h || 10) / 2, d = ST.doc;
   b.shape = sh;
   var t0 = Math.max(2, Math.round(Math.min(d.w, d.h) * 0.008));
   if (sh === "arc" && !(b.thick > 0)) b.thick = t0;
-  if (sh === "line" && Math.min(b.w, b.h) > t0){ if (b.w >= b.h) b.h = t0; else b.w = t0; }
+  /* a new line is a thin rule (2 units) in a quiet color: the most neutral color of My palette that still shows on the page
+     (3 : 1 or more against the page background), unless the shape was given its own color */
+  if (sh === "line" && was !== "line"){ if (b.w >= b.h) b.h = LINE_T; else b.w = LINE_T; if (!b.fill || b.fill.toLowerCase() === newFill().toLowerCase()) b.fill = neutralOf(sharedPalette(), d.bg); }
+  else if (sh === "line" && Math.min(b.w, b.h) > t0){ if (b.w >= b.h) b.h = t0; else b.w = t0; }
   else if (was === "line" || Math.min(b.w, b.h) < 12){ var L = Math.max(b.w, b.h); if (b.w >= b.h) b.h = Math.round(sh === "arc" ? L / 2 : L * 0.6); else b.w = Math.round(L * 0.6); }
   b.x = r1(cx - b.w / 2); b.y = r1(cy - b.h / 2);
   this.draw(); commit(); this.inspector(); this.olapUI();

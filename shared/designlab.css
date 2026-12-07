@@ -55,6 +55,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 @media (min-width:900px){ .dl-two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} }
 .dl-tip{color:var(--ink);background:var(--panel2);border-radius:10px;padding:8px 11px;min-height:2.4em}
 .dl-good{color:var(--ok);font-weight:700}
+#t-pairtip{border-left:4px solid var(--soft)} #t-pairtip[data-v="good"]{border-left-color:var(--ok)} #t-pairtip[data-v="care"]{border-left-color:var(--gold)} #t-pairtip[data-v="clash"]{border-left-color:var(--bad)}
 
 /* chips */
 .dl-chips{display:flex;flex-wrap:wrap;gap:6px}
