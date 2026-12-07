@@ -385,4 +385,9 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-peek[hidden]{display:none}
 .dl-peekl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
 .dl-peek .dl-preview{transition:none;max-width:100%}
-@media (min-width:900px){ .dl-peek{display:none!important} }
+@media (min-width:900px){ .dl-peek:not(.dl-cpeek){display:none!important} }
+/* the crop peek (Layout Studio and Poster Desk, phones): the selected photo stays in view while the Crop sliders are used */
+.dl-cpeek{text-align:center;background:var(--panel)}
+.dl-cpeek canvas{display:inline-block;max-width:100%;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.dl-cpeek .dl-peekl{text-align:left}
+@media (min-width:980px){ .dl-cpeek{display:none!important} }

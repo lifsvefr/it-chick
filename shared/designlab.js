@@ -222,7 +222,7 @@ RUBRIC.poster = RUBRIC.layout;
 /* "How to use this studio": a few plain steps for each studio (the ? Help button in the toolbar opens it) */
 var LAYHELP = [
   "Tap a block on the page to select it, and drag it to move it. Drag a blue handle to make it bigger or smaller. Its settings appear beside the page (on a phone, below it). Tapping a button or bar selects its shape: tap again, double-tap, or use <b>✎ Edit text</b> for its words.",
-  "Add things with the buttons under the page: <b>＋ Heading</b>, <b>＋ Text</b>, <b>＋ Image</b>, <b>＋ Shape</b> and <b>＋ Symbol</b> (simple pictures like a clock, a pin or a heart).",
+  "Add things with the buttons under the page: <b>＋ Heading</b>, <b>＋ Text</b>, <b>＋ Image</b>, <b>＋ Shape</b> and <b>＋ Symbol</b> (simple pictures like a clock, a pin or a heart). To copy the selected block, tap <b>⧉ Duplicate</b>: the copy lands 10 down and 10 to the right (X and Y each grow by 10). <b>⧉ Duplicate in place</b> puts the copy exactly on top of the original, selected, so you can drag it or type its new X and Y.",
   "Change the words, typeface, size and color in the settings. For any color, use <b>Custom color</b>: pick one, or type a code like #5A3A22.",
   "A <b>red dashed outline</b> means blocks overlap. Drag one away, or select the upper block and tap <b>↧ Make room below</b>.",
   "Use <b>Zoom</b> (−, + and <b>Fit</b>) to see small details or the whole page, and <b>Squint test</b> to see what stands out. Tap <b>☆ Save</b> when you like it. <b>↶ Undo</b> takes back a mistake."
@@ -475,6 +475,7 @@ function showVcmp(a, b, scroll){
   VCMP = [A.id, B.id];
   [A, B].forEach(function(v){ Object.keys(v.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = v.photos[k]; }); });
   box.hidden = false;
+  if (!showVcmp.ok && photosPending(A.data).concat(photosPending(B.data)).length){ return Promise.all([photosReady(A.data), photosReady(B.data)]).then(function(){ if (VCMP && VCMP[0] === A.id && VCMP[1] === B.id && !box.hidden){ showVcmp.ok = true; try { showVcmp(a, b, scroll); } finally { showVcmp.ok = false; } } }); }
   var S = STUDIO[A.studio] || CUR, wrapW = Math.min((box.clientWidth || 360) - 34, 720) || 320, px = Math.min(2, window.devicePixelRatio || 1);
   var after = (STUDIO[B.studio] || CUR).card(B.data, px, wrapW), ar = after.height / after.width, before = S.card(A.data, px, wrapW, ar); after._px = px;
   box.innerHTML = '<div class="dl-ph"><h2>Compare two versions</h2><button type="button" class="btn small" id="dl-vcmpx" aria-label="Close the comparison">✕ Close</button></div>' +
@@ -485,6 +486,16 @@ function showVcmp(a, b, scroll){
 }
 DL.compareVersions = showVcmp;
 
+/* the photos a saved design uses, loaded before a compare view draws it (else they stay "Loading photo…" in the wipe) */
+function photosPending(data){
+  var srcs = {};
+  (function walk(o){ if (!o || typeof o !== "object") return; if (typeof o.src === "string" && /^photo:/.test(o.src)) srcs[o.src] = 1; Object.keys(o).forEach(function(k){ if (o[k] && typeof o[k] === "object") walk(o[k]); }); })(data);
+  return Object.keys(srcs).map(function(src){ imgFor(src); return IMGS[src.slice(6)]; }).filter(function(im){ return im && !im.complete; });
+}
+function photosReady(data){
+  return Promise.all(photosPending(data).map(function(im){ return new Promise(function(res){ im.addEventListener("load", function(){ res(); }); im.addEventListener("error", function(){ res(); }); setTimeout(res, 6000); }); }));
+}
+DL.photosReady = photosReady;
 /* ---------- before and after: the starting task's ★ best (else its latest version, else its working copy) wiped against this one ---------- */
 var cmpT = null, CWIPE = {v:50};
 function cmpSoon(ms){ clearTimeout(cmpT); cmpT = setTimeout(showCompare, ms == null ? 500 : ms); }
@@ -504,6 +515,9 @@ function showCompare(){
     if (!$("dl-cmp")) return;
     if (!w){ box.innerHTML = '<h2>Before and after</h2><p class="note" id="dl-cmpnone">No starting design on this device yet. It comes from ' + esc(cmpWhere(TASK.compare)) + ', and work stays on the device where you made it. You can still do today’s task: it becomes your starting point for next time.</p>'; return; }
     Object.keys(w.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = w.photos[k]; });
+    return Promise.all([photosReady(w.data), photosReady(ST)]).then(function(){ return w; });
+  }).then(function(w){
+    if (!w || !$("dl-cmp") || !ST) return;
     var S = STUDIO[w.studio] || CUR, wrapW = Math.min(box.clientWidth - 34, 720) || 320;
     var px = Math.min(2, window.devicePixelRatio || 1), after = CUR.card(ST, px, wrapW), ar = after.height / after.width, before = S.card(w.data, px, wrapW, ar);
     after._px = px;
@@ -1437,10 +1451,10 @@ function iconSVG(id){
   return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + ic[2].map(function(p){ return p[0] === "s" ? '<path d="' + p[1] + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' : '<path d="' + p[1] + '" fill="currentColor"' + (p[0] === "e" ? ' fill-rule="evenodd"' : '') + '/>'; }).join("") + '</svg>';
 }
 var P2D = {};
-function drawIcon(x, id, X, Y, W, H, color){
-  var ic = ICON[id] || ICON.star, k = Math.min(W, H) / 24;
+function drawIcon(x, id, X, Y, W, H, color, cap){
+  var ic = ICON[id] || ICON.star, k = Math.min(W, H) / 24, sq = cap === "square";
   x.save(); x.translate(X + (W - 24 * k) / 2, Y + (H - 24 * k) / 2); x.scale(k, k);
-  x.fillStyle = color; x.strokeStyle = color; x.lineWidth = 2; x.lineCap = "round"; x.lineJoin = "round";
+  x.fillStyle = color; x.strokeStyle = color; x.lineWidth = 2; x.lineCap = sq ? "square" : "round"; x.lineJoin = sq ? "miter" : "round";
   ic[2].forEach(function(p){
     var path = null; try { path = P2D[p[1]] || (P2D[p[1]] = new Path2D(p[1])); } catch(e){}
     if (!path){ if (p[0] !== "s"){ x.globalAlpha *= 0.4; x.fillRect(2, 2, 20, 20); } return; }
@@ -1467,6 +1481,27 @@ var SHAPES = [
 var SHAPE = {}; SHAPES.forEach(function(q){ SHAPE[q[0]] = q; });
 DL.SHAPES = SHAPES.map(function(q){ return q[0]; });
 function isStroke(b){ return b.shape === "line" || b.shape === "arc"; }
+/* Line ends (b.cap): "round" or "square". Arcs and symbols are round unless set; a Line saved before the choice existed has no
+   b.cap and keeps its square ends, while a new Line gets cap "round" (Layout.setShape). A square-ended arc or symbol reaches as
+   far as a round one; a Line's ends stay inside its box either way. */
+function capOf(b){ return b.cap === "round" || b.cap === "square" ? b.cap : b.kind === "shape" && b.shape === "line" ? "square" : "round"; }
+function hasStrokes(id){ return (ICON[id] || ICON.star)[2].some(function(p){ return p[0] === "s"; }); }
+DL.capOf = capOf;
+/* a Line: its box is the line (long side = length, short side = thickness). Arrowhead (b.arrow): "end" (the right end, or the
+   bottom of an upright line), "both", or none. A head is 3 × the thickness long (at least 8) and as wide, its tip at the box's end. */
+function arrowHead(t, L, both){ return Math.min(Math.max(3 * t, 8), (both ? L / 2 : L) * 0.9); }
+DL.arrowHead = arrowHead;
+function drawLineShape(x, b, X, Y, W, H){
+  var hor = W >= H, L = Math.max(0.5, hor ? W : H), t = Math.max(0.5, hor ? H : W), ar = b.arrow === "end" || b.arrow === "both" ? b.arrow : "", both = ar === "both";
+  var hl = ar ? arrowHead(t, L, both) : 0, hw = ar ? Math.max(hl, 1.6 * t) / 2 : 0, a = both ? hl * 0.6 : 0, c = ar ? L - hl * 0.6 : L;
+  x.save();
+  if (hor) x.translate(X, Y + H / 2); else { x.translate(X + W / 2, Y); x.rotate(Math.PI / 2); }
+  if (c > a){ rrect(x, a, -t / 2, c - a, t, capOf(b) === "round" ? t / 2 : 0); x.fill(); }
+  function head(tip, dir){ x.beginPath(); x.moveTo(tip, 0); x.lineTo(tip - dir * hl, -hw); x.lineTo(tip - dir * hl, hw); x.closePath(); x.fill(); }
+  if (ar) head(L, 1);
+  if (both) head(0, -1);
+  x.restore();
+}
 function thickOf(b){ return b.shape === "line" ? r1(Math.max(0.5, Math.min(b.w, b.h || 6))) : b.thick > 0 ? b.thick : 6; }
 function shapeSVG(id){
   var q = SHAPE[id] || SHAPE.rect;
@@ -1478,8 +1513,8 @@ function drawShape(x, b){
   var X = b.x, Y = b.y, W = b.w, H = b.h || 10, sh = b.shape || "rect", t;
   x.fillStyle = b.fill || "#e07a4d"; x.strokeStyle = b.fill || "#e07a4d";
   if (sh === "ellipse"){ x.beginPath(); x.ellipse(X + W / 2, Y + H / 2, Math.abs(W / 2), Math.abs(H / 2), 0, 0, 7); x.fill(); }
-  else if (sh === "line"){ x.fillRect(X, Y, Math.max(0.5, W), Math.max(0.5, H)); }
-  else if (sh === "arc"){ t = thickOf(b); x.lineWidth = t; x.lineCap = "round"; x.beginPath(); x.ellipse(X + W / 2, Y + H, Math.max(0.5, W / 2 - t / 2), Math.max(0.5, H - t / 2), 0, Math.PI, 2 * Math.PI); x.stroke(); }
+  else if (sh === "line"){ drawLineShape(x, b, X, Y, W, H); }
+  else if (sh === "arc"){ t = thickOf(b); x.lineWidth = t; x.lineCap = capOf(b) === "square" ? "square" : "round"; x.beginPath(); x.ellipse(X + W / 2, Y + H, Math.max(0.5, W / 2 - t / 2), Math.max(0.5, H - t / 2), 0, Math.PI, 2 * Math.PI); x.stroke(); }
   else if (sh === "pill" || sh === "rect" || !SHAPE[sh] || !SHAPE[sh][2]){ rrect(x, X, Y, W, H, sh === "pill" ? Math.min(W, H) / 2 : (b.radius || 0)); x.fill(); }
   else { var path = null; try { path = P2D[SHAPE[sh][2]] || (P2D[SHAPE[sh][2]] = new Path2D(SHAPE[sh][2])); } catch(e){} x.save(); x.translate(X, Y); x.scale(W / 100, H / 100); if (path) x.fill(path); else x.fillRect(0, 0, 100, 100); x.restore(); }
 }
@@ -1546,7 +1581,7 @@ function drawDoc(x, doc, s, o){
       var src = b.src || "gen:sunrise:1";
       if (/^photo:/.test(src)){ var im = imgFor(src, o.redraw); if (im){ var pc = photoBox(b, im); x.drawImage(im, pc.x, pc.y, pc.w, pc.h); } else { x.fillStyle = "#d9d2c5"; x.fillRect(b.x, b.y, b.w, b.h); x.fillStyle = "#6b5444"; x.font = "600 " + Math.max(9, Math.min(b.w, b.h) / 10) + "px " + BODYFONT; x.textAlign = "center"; x.fillText(PHOTOS[src.slice(6)] ? "Loading photo…" : "Photo not on this device", b.x + b.w / 2, b.y + b.h / 2); } }
       else { var q = src.split(":"); drawPattern(x, q[1] || "sunrise", +q[2] || 1, b.x, b.y, b.w, b.h, b.pal); }
-    } else if (b.kind === "shape"){ drawShape(x, b); } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222"); }
+    } else if (b.kind === "shape"){ drawShape(x, b); } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222", capOf(b)); }
     x.restore();
   });
   x.restore();
@@ -1600,7 +1635,8 @@ Layout.mount = function(root){
       '<div class="dl-add" role="group" aria-label="Add to the page"><button class="btn small" data-add="head">＋ Heading</button><button class="btn small" data-add="text">＋ Text</button><button class="btn small" data-add="image">＋ Image</button><button class="btn small" data-add="shape">＋ Shape</button><button class="btn small" data-add="icon">＋ Symbol</button><label class="btn small dl-file">📷 Your photo<input type="file" id="l-file" accept="image/*"></label></div>' +
     '</div>' +
     '<div class="dl-insp" id="l-insp"></div>' +
-  '</div>';
+  '</div>' +
+  '<div class="dl-peek dl-cpeek" id="l-peek" aria-hidden="true" hidden><span class="dl-peekl">Your photo in its frame</span><canvas id="l-peekc"></canvas></div>';
   qa("[data-view]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-view"); self.view[k] = !self.view[k]; var L = lst().view; if (k !== "squint") L[k] = self.view[k]; ICA.save(true); self.viewUI(); self.draw(); }; });
   qa("[data-add]", root).forEach(function(b){ b.onclick = function(){ self.add(b.getAttribute("data-add")); }; });
   $("l-file").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f); this.value = ""; };
@@ -1612,6 +1648,8 @@ Layout.mount = function(root){
   this.bindStage(); this.bindZoom();
   this.ro = function(){ clearTimeout(self.rt); self.rt = setTimeout(function(){ self.fit(); self.draw(); }, 80); }; window.addEventListener("resize", this.ro);
   this.kd = function(e){ self.key(e); }; document.addEventListener("keydown", this.kd);
+  /* on a phone the Crop settings sit far below the page: a copy of the selected photo and what is around it stays at the top while they are on screen */
+  this.sc = function(){ if (self.pr) return; self.pr = requestAnimationFrame(function(){ self.pr = null; self.peekUI(); }); }; window.addEventListener("scroll", this.sc, {passive:true});
   this.fontsLoaded = function(){ clearTimeout(self.ft); self.ft = setTimeout(function(){ self.draw(); self.presetThumbs(); }, 40); };
 };
 var ZOOMS = [0.5, 0.75, 1, 1.25, 1.5, 2];
@@ -1631,7 +1669,31 @@ Layout.bindZoom = function(){
   mat.addEventListener("touchend", function(e){ if (pinch && e.touches.length < 2) pinch = null; });
   mat.addEventListener("wheel", function(e){ if (!e.ctrlKey) return; e.preventDefault(); later(self.zoom * (e.deltaY < 0 ? 1.1 : 1 / 1.1)); }, {passive:false});
 };
-Layout.destroy = function(){ window.removeEventListener("resize", this.ro); document.removeEventListener("keydown", this.kd); };
+Layout.destroy = function(){ window.removeEventListener("resize", this.ro); document.removeEventListener("keydown", this.kd); window.removeEventListener("scroll", this.sc); };
+/* the crop peek (phones and narrow windows, like the Type Studio's preview copy): shown when a photo's Crop settings are on screen
+   and the photo itself is mostly out of sight. It draws the photo's frame and a little around it, with the frame outlined. */
+Layout.peekUI = function(redraw){
+  var pk = $("l-peek"), cr = $("l-crop"), pg = $("l-page"); if (!pk || !ST || CUR !== this) return;
+  var b = this.sel && this.find(this.sel), show = false;
+  if (b && cr && pg && b.kind === "image" && window.innerWidth < 980){
+    var tb = bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0, a = pg.getBoundingClientRect(), c = cr.getBoundingClientRect(), bb = bbox(b), sc = this.scale;
+    var top = a.top + bb.y * sc, bot = top + bb.h * sc, vis = Math.max(0, Math.min(bot, window.innerHeight) - Math.max(top, tb)) / Math.max(1, bot - top);
+    show = vis < 0.5 && c.top < window.innerHeight - 60 && c.bottom > tb + 120;
+    pk.style.top = tb + "px";
+  }
+  var was = !pk.hidden; if (pk.hidden === show) pk.hidden = !show;
+  if (show && (redraw || !was)) this.peekDraw(b);
+};
+Layout.peekDraw = function(b){
+  var cv = $("l-peekc"), self = this; if (!cv) return;
+  var d = ST.doc, bb = bbox(b), pad = Math.max(bb.w, bb.h) * 0.12, rx = Math.max(0, bb.x - pad), ry = Math.max(0, bb.y - pad), rw = Math.min(d.w, bb.x + bb.w + pad) - rx, rh = Math.min(d.h, bb.y + bb.h + pad) - ry;
+  var W = Math.max(120, window.innerWidth - 32), H = Math.max(90, Math.min(window.innerHeight * 0.3, 260)), k = Math.min(W / rw, H / rh), dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(rw * k * dpr); cv.height = Math.round(rh * k * dpr); cv.style.width = Math.round(rw * k) + "px"; cv.style.height = Math.round(rh * k) + "px";
+  var x = cv.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.translate(-rx * k * dpr, -ry * k * dpr);
+  drawDoc(x, d, k * dpr, {redraw:function(){ self.peekUI(true); }});
+  x.save(); x.scale(k * dpr, k * dpr); var rot = rotOf(b); if (rot){ x.translate(b.x + b.w / 2, b.y + b.h / 2); x.rotate(rot * Math.PI / 180); x.translate(-b.x - b.w / 2, -b.y - b.h / 2); }
+  x.strokeStyle = "#2f7de1"; x.lineWidth = 2 / k; x.setLineDash([6 / k, 4 / k]); x.strokeRect(b.x, b.y, b.w, b.h); x.restore();
+};
 Layout.set = function(){ var self = this; if (this.sel && !this.find(this.sel)) this.sel = null; this.viewUI(); this.fit(); this.draw(); this.inspector(); this.presetThumbs(); needFonts(this.fontList()).then(function(){ self.draw(); self.inspector(true); }); };
 Layout.fontList = function(){ return (ST.doc.blocks || []).filter(function(b){ return b.kind === "text"; }).map(function(b){ return [b.font, b.weight, !!b.italic]; }); };
 Layout.beforeExport = function(){ return needFonts(this.fontList()); };
@@ -1669,7 +1731,7 @@ Layout.draw = function(){
   if (Object.keys(disp).length){ doc = JSON.parse(JSON.stringify(ST.doc)); doc.blocks.forEach(function(b){ var q = disp[b.id]; if (q){ b.x = q.x; b.y = q.y; } }); }
   drawDoc(x, doc, s, {redraw:function(){ self.draw(); }, over:this.over || (this.over = {})});
   if (doc !== ST.doc) ST.doc.blocks.forEach(function(b, i){ if (b.kind === "text") b.h = doc.blocks[i].h; });
-  this.overlay(); this.selUI();
+  this.overlay(); this.selUI(); this.peekUI(true);
 };
 Layout.overlay = function(guides){
   var ov = $("l-ov"), x = ov.getContext("2d"), s = this.scale * this.dpr, d = ST.doc, v = this.view, f = FORMATS[d.fmt] || {};
@@ -1925,7 +1987,7 @@ Layout.setShape = function(b, sh){
   if (sh === "arc" && !(b.thick > 0)) b.thick = t0;
   /* a new line is a thin rule (2 units) in a quiet color: the most neutral color of My palette that still shows on the page
      (3 : 1 or more against the page background), unless the shape was given its own color */
-  if (sh === "line" && was !== "line"){ if (b.w >= b.h) b.h = LINE_T; else b.w = LINE_T; if (!b.fill || b.fill.toLowerCase() === newFill().toLowerCase()) b.fill = neutralOf(sharedPalette(), d.bg); }
+  if (sh === "line" && was !== "line"){ b.cap = "round"; if (b.w >= b.h) b.h = LINE_T; else b.w = LINE_T; if (!b.fill || b.fill.toLowerCase() === newFill().toLowerCase()) b.fill = neutralOf(sharedPalette(), d.bg); }
   else if (sh === "line" && Math.min(b.w, b.h) > t0){ if (b.w >= b.h) b.h = t0; else b.w = t0; }
   else if (was === "line" || Math.min(b.w, b.h) < 12){ var L = Math.max(b.w, b.h); if (b.w >= b.h) b.h = Math.round(sh === "arc" ? L / 2 : L * 0.6); else b.w = Math.round(L * 0.6); }
   b.x = r1(cx - b.w / 2); b.y = r1(cy - b.h / 2);
@@ -1962,7 +2024,8 @@ Layout.inspector = function(soft){
   var unit = unitOf(), sw = function(attr, cur){ return colorPicker(attr, cur, attr === "bgc" ? "Background" : attr === "tc" ? "Text color" : "Fill"); };
   var h = "";
   if (b){
-    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + KINDNAME[b.kind] + '</h2><div class="row dl-lyb"><button class="btn small" id="l-dup">⧉ Duplicate</button><button class="btn small" id="l-back" title="Move it one layer back, behind the block under it">↓ Send backward</button><button class="btn small" id="l-fwd" title="Move it one layer forward, on top of the block above it">↑ Bring forward</button><button class="btn small" id="l-del" aria-label="Delete block">🗑 Delete</button></div></div>';
+    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + KINDNAME[b.kind] + '</h2><div class="row dl-lyb"><button class="btn small" id="l-dup" title="A copy 10 down and 10 to the right of this one">⧉ Duplicate</button><button class="btn small" id="l-dupin" title="A copy exactly on top of this one, selected so you can drag it">⧉ Duplicate in place</button><button class="btn small" id="l-back" title="Move it one layer back, behind the block under it">↓ Send backward</button><button class="btn small" id="l-fwd" title="Move it one layer forward, on top of the block above it">↑ Bring forward</button><button class="btn small" id="l-del" aria-label="Delete block">🗑 Delete</button></div></div>';
+    var capRow = '<div class="dl-fl" id="l-caprow"' + (b.kind === "icon" && !hasStrokes(b.icon) ? ' hidden' : '') + '><span class="small">Line ends</span><div class="seg3" role="group" aria-label="Line ends">' + [["round", "Round"], ["square", "Square"]].map(function(c){ return '<button type="button" data-cap="' + c[0] + '" aria-pressed="' + (capOf(b) === c[0]) + '">' + c[1] + '</button>'; }).join("") + '</div></div>';
     var kids = b.kind === "shape" ? contentsOf(b) : [], hold = b.kind === "text" ? holderOf(b) : null;
     if (kids.length) h += '<div class="dl-kids"><span class="small muted">Text on this shape:</span>' + kids.map(function(k){ return '<button type="button" class="btn small" data-edittext="' + k.id + '">✎ Edit text: “' + esc(String(k.text).split("\n")[0].slice(0, 24)) + '”</button>'; }).join("") + '</div>';
     if (hold) h += '<div class="dl-kids"><span class="small muted">This text sits on a shape.</span><button type="button" class="btn small" data-selblock="' + hold.id + '">Select the shape behind (' + esc(layerName(hold).replace(/^Shape: /, "")) + ')</button></div>';
@@ -1991,23 +2054,25 @@ Layout.inspector = function(soft){
           '<label class="dl-sl"><span>Position X</span><input type="range" id="l-px" min="0" max="100" step="1" value="' + (b.px == null ? 50 : b.px) + '"><output>' + (b.px == null ? 50 : b.px) + '</output></label>' +
           '<label class="dl-sl"><span>Position Y</span><input type="range" id="l-py" min="0" max="100" step="1" value="' + (b.py == null ? 50 : b.py) + '"><output>' + (b.py == null ? 50 : b.py) + '</output></label></div>' +
           '<div class="row"><button type="button" class="btn small" id="l-pan" aria-pressed="' + !!self.panPhoto + '">✋ Drag photo in frame' + (self.panPhoto ? ': on' : ': off') + '</button><button type="button" class="btn small" id="l-pcrop">Reset crop</button></div>' +
-          '<p class="small muted">Fill covers the frame and crops the edges; Fit shows the whole photo. Zoom in, then choose what to keep with Position X and Y, or turn on ✋ Drag photo in frame and drag the photo with a finger or the mouse.</p></div>' : '') +
+          '<p class="small muted">Fill covers the frame and crops the edges; Fit shows the whole photo (it sets Zoom photo back to 100% and centers the photo). Zoom in, then choose what to keep with Position X and Y, or turn on ✋ Drag photo in frame and drag the photo with a finger or the mouse.</p></div>' : '') +
         '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     } else if (b.kind === "icon"){
       h += '<div class="dl-fl"><span class="small">Symbol</span><div class="dl-icons" role="group" aria-label="Choose a symbol">' + ICONS.map(function(i){ return '<button type="button" data-icon="' + i[0] + '" aria-pressed="' + (b.icon === i[0]) + '" aria-label="' + esc(i[1]) + '" title="' + esc(i[1]) + '">' + iconSVG(i[0]) + '</button>'; }).join("") + '</div></div>' +
         '<p class="small muted">Want an emoji instead? Add a text block and type or paste one (🐔 ⏰). Emoji look different on each phone and computer, so the same design can change. These symbols look the same everywhere.</p>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Size</span><input type="range" id="l-isize" min="12" max="' + Math.round(Math.min(d.w, d.h)) + '" step="1" value="' + Math.round(b.w) + '"><output>' + Math.round(b.w) + ' ' + unit + '</output></label></div>' +
-        '<div class="dl-fl"><span class="small">Color</span>' + sw("fc", b.fill) + '</div>' +
+        '<div class="dl-fl"><span class="small">Color</span>' + sw("fc", b.fill) + '</div>' + capRow +
         '<p class="small dl-cr" id="l-cr"></p>';
     } else {
-      var shp = SHAPE[b.shape] ? b.shape : "rect", mxL = Math.round(Math.max(d.w, d.h) * 1.5), mxT = Math.max(20, Math.round(Math.min(d.w, d.h) * 0.08));
+      var shp = SHAPE[b.shape] ? b.shape : "rect", mxL = Math.round(Math.max(d.w, d.h) * 1.5), mxT = Math.max(64, Math.round(Math.min(d.w, d.h) * 0.08));
       h += '<div class="dl-fl"><span class="small">Shape</span><div class="dl-shapes" role="group" aria-label="Shape">' + SHAPES.map(function(a){ return '<button type="button" data-shape="' + a[0] + '" aria-pressed="' + (shp === a[0]) + '">' + shapeSVG(a[0]) + '<span>' + a[1] + '</span></button>'; }).join("") + '</div></div>' +
         '<div class="dl-fl"><span class="small">Fill</span>' + sw("fc", b.fill) + '</div>';
       if (shp === "line") h += '<div class="dl-fl"><span class="small">Direction</span><div class="seg3" role="group" aria-label="Direction"><button type="button" data-ldir="across" aria-pressed="' + (b.w >= b.h) + '">↔ Across</button><button type="button" data-ldir="up" aria-pressed="' + (b.w < b.h) + '">↕ Up and down</button></div></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Length</span><input type="range" id="l-len" min="4" max="' + mxL + '" step="1" value="' + Math.round(Math.max(b.w, b.h)) + '"><output>' + Math.round(Math.max(b.w, b.h)) + ' ' + unit + '</output></label>' +
-        '<label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div>';
-      else if (shp === "arc") h += '<div class="dl-sls"><label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div><p class="small muted">An arc is the top half of an oval. Make it wider, taller or flatter with the handles, and turn it with Rotate.</p>';
+        '<label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div>' + capRow +
+        '<div class="dl-fl"><span class="small">Arrowhead</span><div class="seg3" role="group" aria-label="Arrowhead">' + [["none", "None"], ["end", "End"], ["both", "Both"]].map(function(a){ return '<button type="button" data-arrow="' + a[0] + '" aria-pressed="' + ((b.arrow === "end" || b.arrow === "both" ? b.arrow : "none") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div></div>' +
+        '<p class="small muted">The <b>End</b> arrowhead is on the right end (the bottom end of an upright line). To point it the other way, set <b>Angle °</b> to 180.</p>';
+      else if (shp === "arc") h += '<div class="dl-sls"><label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div>' + capRow + '<p class="small muted">An arc is the top half of an oval. Make it wider, taller or flatter with the handles, and turn it with Rotate.</p>';
       else if (shp === "rect") h += '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     }
     h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0.1" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label>' +
@@ -2026,7 +2091,7 @@ Layout.inspector = function(soft){
     '<p class="small muted">' + ((FORMATS[d.fmt] || {}).pages > 1 ? 'On a spread, Columns counts the columns on each page; each page has its own margins at the fold. ' : '') + 'Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>');
   h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : x.kind === "icon" ? "★" : "■") + '</span><span class="n">' + esc(layerName(x)) + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image, a shape or a symbol.</p>') + '</section>';
   box.innerHTML = h;
-  this.bindInsp(); this.contrastNote(); this.olapUI();
+  this.bindInsp(); this.contrastNote(); this.olapUI(); this.peekUI(true);
 };
 Layout.softSync = function(){
   var box = $("l-insp"); if (!box) return; this.syncNums(); this.contrastNote(); this.olapUI();
@@ -2113,7 +2178,12 @@ Layout.bindInsp = function(){
     $("l-del").onclick = function(){ self.remove(); };
     qa("[data-edittext]", box).forEach(function(x){ x.onclick = function(){ self.editText(x.getAttribute("data-edittext")); }; });
     qa("[data-selblock]", box).forEach(function(x){ x.onclick = function(){ self.sel = x.getAttribute("data-selblock"); self.selUI(); self.inspector(); }; });
-    $("l-dup").onclick = function(){ var c = JSON.parse(JSON.stringify(b)); c.id = uid(); c.x += 10; c.y += 10; d.blocks.splice(d.blocks.indexOf(b) + 1, 0, c); self.sel = c.id; self.draw(); commit(); self.inspector(); };
+    /* ⧉ Duplicate: the copy lands 10 down and 10 right; ⧉ Duplicate in place: exactly on top, selected, ready to drag */
+    function dup(off){ var c = JSON.parse(JSON.stringify(b)); c.id = uid(); c.x += off; c.y += off; d.blocks.splice(d.blocks.indexOf(b) + 1, 0, c); self.sel = c.id; self.draw(); commit(); self.inspector(); if (!off) toast("Copy made on top of the original. Drag it to move it."); }
+    $("l-dup").onclick = function(){ dup(10); };
+    $("l-dupin").onclick = function(){ dup(0); };
+    qa("[data-cap]", box).forEach(function(x){ x.onclick = function(){ b.cap = x.getAttribute("data-cap"); qa("[data-cap]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
+    qa("[data-arrow]", box).forEach(function(x){ x.onclick = function(){ var v = x.getAttribute("data-arrow"); if (v === "none") delete b.arrow; else b.arrow = v; qa("[data-arrow]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
     $("l-fwd").onclick = function(){ var i = d.blocks.indexOf(b); if (i < d.blocks.length - 1){ d.blocks.splice(i, 1); d.blocks.splice(i + 1, 0, b); self.draw(); commit(); self.inspector(); } };
     $("l-back").onclick = function(){ var i = d.blocks.indexOf(b); if (i > 0){ d.blocks.splice(i, 1); d.blocks.splice(i - 1, 0, b); self.draw(); commit(); self.inspector(); } };
     if (b.kind === "text"){
@@ -2141,7 +2211,7 @@ Layout.bindInsp = function(){
       });
       $("l-file2").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f, b.id); this.value = ""; };
       if ($("l-crop")){
-        qa("[data-pfit]", box).forEach(function(x){ x.onclick = function(){ var m = x.getAttribute("data-pfit"); if (m === "fit") b.pfit = "fit"; else delete b.pfit; live(); commit(); self.inspector(); }; });
+        qa("[data-pfit]", box).forEach(function(x){ x.onclick = function(){ var m = x.getAttribute("data-pfit"); if (m === "fit"){ b.pfit = "fit"; delete b.pz; delete b.px; delete b.py; } else delete b.pfit; live(); commit(); self.inspector(); }; });
         var pz = $("l-pz"); pz.oninput = function(){ var v = +pz.value / 100; if (v > 1) b.pz = v; else delete b.pz; pz.nextElementSibling.textContent = pz.value + "%"; live(); }; pz.onchange = function(){ commit(); };
         ["px", "py"].forEach(function(k){ var el = $("l-" + k); el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = el.value; live(); }; el.onchange = function(){ commit(); }; });
         $("l-pan").onclick = function(){ self.panPhoto = !self.panPhoto; self.inspector(); toast(self.panPhoto ? "Drag the photo to choose what shows in its frame" : "Dragging moves the whole block again"); };
@@ -2149,7 +2219,7 @@ Layout.bindInsp = function(){
       }
       rng("l-rad", "radius");
     } else if (b.kind === "icon"){
-      qa("[data-icon]", box).forEach(function(x){ x.onclick = function(){ b.icon = x.getAttribute("data-icon"); qa("[data-icon]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); self.softSync(); }; });
+      qa("[data-icon]", box).forEach(function(x){ x.onclick = function(){ b.icon = x.getAttribute("data-icon"); qa("[data-icon]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); var cr = $("l-caprow"); if (cr) cr.hidden = !hasStrokes(b.icon); live(); commit(); self.softSync(); }; });
       var isz = $("l-isize"); isz.oninput = function(){ var v = +isz.value, cx = b.x + b.w / 2, cy = b.y + b.h / 2; b.w = b.h = v; b.x = r1(cx - v / 2); b.y = r1(cy - v / 2); isz.nextElementSibling.textContent = v + " " + unitOf(); live(); self.syncNums(); }; isz.onchange = function(){ commit(); self.olapUI(); };
       colorBind("fc", function(v){ b.fill = v; });
     } else {
