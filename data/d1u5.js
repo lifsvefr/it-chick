@@ -1931,13 +1931,13 @@ ICA.addUnit({
       {t:"Add the word “calm” to the headline", why:"Words that fight the type send mixed messages."},
       {t:"Test with different people until someone agrees", why:"That hides a real problem."}
     ]},
-    {id:"d1u5-l10-x8", after:7, type:"match", q:"Match each event to the typeface voice that suits it best.", pairs:[
+    {id:"d1u5-l10-x8", after:8, type:"match", q:"Match each event to the typeface voice that suits it best.", pairs:[
       ["A neighborhood picnic","Script: cheerful, handmade","A relaxed, friendly event."],
       ["A law office open day","Geometric sans: clean, calm","Serious and trustworthy, without being cold."],
       ["A 10 km night run","Display: loud, energetic","Tall, heavy capitals feel fast and sporty."],
       ["A fashion show","Modern serif: elegant, formal","Hair-thin lines feel refined."]
     ]},
-    {id:"d1u5-l10-x9", after:7, type:"mcq", q:"In an audition, Bebas Neue is clearly wrong for a picnic but just right for a night run. What does this show?", options:[
+    {id:"d1u5-l10-x9", after:8, type:"mcq", q:"In an audition, Bebas Neue is clearly wrong for a picnic but just right for a night run. What does this show?", options:[
       {t:"A typeface isn’t good or bad on its own: it fits a job or it doesn’t", ok:true, why:"Fit depends on the message and the audience."},
       {t:"Bebas Neue is a badly designed typeface", why:"It works well for the right job."},
       {t:"The audition was unfair, because the events were different", why:"Comparing jobs is the point of this exercise."},
@@ -2035,10 +2035,10 @@ ICA.addUnit({
       {t:"Choose, pair and check legibility and the license", why:"Finish with the practical checks."}
     ]},
     {id:"d1u5-l12-x1", after:1, type:"mcq", q:"In the model plan, why does the title use EB Garamond and not Pacifico?", options:[
-      {t:"EB Garamond’s warm, bookish voice fits “mysterious, warm, old”; Pacifico felt too cheerful", ok:true, why:"The choice comes from the three adjectives."},
-      {t:"Pacifico isn’t an open font", why:"All the lab’s fonts, Pacifico too, use the OFL."},
-      {t:"Script typefaces may not be used for titles", why:"Scripts often suit titles; this one just didn’t fit the mood."},
-      {t:"EB Garamond is always the best choice for posters", why:"No typeface is always best; it depends on the job."}
+      {t:"Its bookish voice fits the three adjectives; Pacifico felt too cheerful", ok:true, why:"The choice comes from the adjectives “mysterious, warm, old”."},
+      {t:"Pacifico isn’t an open font, so it can’t be used on a poster", why:"All the lab’s fonts, Pacifico too, use the OFL."},
+      {t:"Script typefaces may never be used for titles on posters", why:"Scripts often suit titles; this one just didn’t fit the mood."},
+      {t:"EB Garamond is always the best choice for any kind of poster", why:"No typeface is always best; it depends on the job."}
     ]},
     {id:"d1u5-l12-x2", after:2, type:"mcq", q:"On the Poster Desk, your title at 64 pt wraps onto two lines and now covers line 2. What is a quick fix?", options:[
       {t:"Keep the title selected and tap ↧ Make room below", ok:true, why:"It moves the blocks under the title down to make space."},
@@ -2053,10 +2053,10 @@ ICA.addUnit({
       {t:"They are equally clear", why:"In A, every line looks the same, so there is no clear order."}
     ]},
     {id:"d1u5-l12-x3", after:5, type:"mcq", q:"Which comparison note shows the most learning?", options:[
-      {t:"“The new one looks nicer.”", why:"True, perhaps, but it doesn’t say what changed or why."},
-      {t:"“I used one clear pair this time: a serif for the title’s voice and a sans for the facts.”", ok:true, why:"It names the change and the reason for it."},
-      {t:"“I spent longer on the second one.”", why:"Time isn’t the same as a better choice."},
-      {t:"“I changed the background color.”", why:"This unit is about type; the note says nothing about it."}
+      {t:"“The new one looks much nicer, and I like it better than the first.”", why:"True, perhaps, but it doesn’t say what changed or why."},
+      {t:"“I used one clear pair: a serif for the title, a sans for the facts.”", ok:true, why:"It names the change and the job of each typeface."},
+      {t:"“I spent about twice as long on the second one as on the first.”", why:"Time isn’t the same as a better choice."},
+      {t:"“I changed the background color from white to a very dark blue.”", why:"This unit is about type; the note says nothing about it."}
     ]},
     {id:"d1u5-l10-x7", after:6, type:"sort", q:"Which unit covers each topic: **this unit** (choosing letters) or **Unit 6** (setting text)?", buckets:["This unit","Unit 6"], items:[
       {t:"Telling typeface from font", b:0, why:"Lesson 1 of this unit."},
@@ -2150,6 +2150,18 @@ ICA.addUnit({
      {t:"Grotesque sans serif", why:"Grotesques have plain, even strokes and fairly closed apertures."},
      {t:"Humanist sans serif", ok:true, why:"Pen-like contrast and open apertures are the marks of a humanist sans."},
      {t:"Slab serif", why:"Slab serifs have heavy block serifs."}
+   ]},
+   {id:"d1u5-cp13", lesson:"d1u5-l11", level:2, q:"A client’s menu needs “Crème brûlée · €7”. You found a free font on a site that names no designer and shows no license. What should you do?", options:[
+     {t:"Pick an open font from a trusted library, and test it with the menu", ok:true, why:"A trusted source gives a real license, and the real text shows any missing characters."},
+     {t:"Use it, because a free download means you have permission to use it", why:"A free download says nothing about your permission."},
+     {t:"Use it, but only after checking that the accents and the € appear", why:"The characters may be fine, but you still have no license for client work."},
+     {t:"Rename the font file so the client can’t tell where it came from", why:"Renaming doesn’t give you a license."}
+   ]},
+   {id:"d1u5-cp14", lesson:"d1u5-l12", level:2, q:"You redo a type-only poster for an evening of ghost stories. What should you decide before you audition any typefaces?", options:[
+     {t:"Three adjectives for the mood of the evening", ok:true, why:"The mood tells you which voices to audition."},
+     {t:"The background color of the poster", why:"Color comes after the type’s voice is clear."},
+     {t:"How many typefaces you can fit on one page", why:"More typefaces make a poster less clear."},
+     {t:"Which typeface you used on your first version", why:"Start fresh, then compare at the end."}
    ]}
   ],
   codex:[

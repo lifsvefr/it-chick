@@ -25,7 +25,7 @@ ICA.addUnit({
   checkpoint:["d1u6-q02","d1u6-q06","d1u6-q08","d1u6-q14","d1u6-q20","d1u6-q26","d1u6-q32","d1u6-q38","d1u6-q44","d1u6-q53","d1u6-q50","d1u6-q56","d1u6-q61","d1u6-q62"],
   lessons:[
   /* ===================== LESSON 1 · Text size ===================== */
-  {id:"d1u6-l1", title:"Text size", minutes:60,
+  {id:"d1u6-l1", title:"Text size", minutes:70,
    hook:{q:"Text on a phone held 30 cm from your eyes is comfortable to read. A poster with the same words will be read from 3 meters away. How much taller must the poster’s letters be to look the same size?", options:["About 10 times taller","About 2 times taller","The same height works"], answer:0,
      reveal:"**About 10 times taller.** How big text looks depends on its size and on its distance from your eyes. Three meters is ten times 30 cm, so the letters must be about ten times taller to look the same. This lesson is about choosing text sizes for the job and for the distance. The next lesson makes the sizes on one page belong together."},
    goals:[
@@ -42,7 +42,7 @@ ICA.addUnit({
       "Good setting is mostly invisible. Readers don’t notice it; they just read more easily. Bad setting is noticed quickly: people give up on a page before they know why."
     ]},
     {h:"Your starting article", body:[
-      "Before you learn anything new, set one page. In lesson 14 you will do the same task again, and the Design Lab will show the two versions side by side. Don’t study first. Do what feels right to you today.",
+      "Before you learn anything new, set one page. In lesson 14 you will do the same task again, and the Design Lab will show the two versions together, with a line you drag to compare them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u6-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: set a one-page article",
        prompt:"Set this short article on an A4 page so that it is comfortable to read. Put every part on the page and decide sizes, spacing and line lengths yourself. Work quickly and don’t polish. Then save.",
        text:"**Starting task: set a one-page article.**\n\nA neighborhood newsletter needs this article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
@@ -84,7 +84,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**What most people find in Your turn 1.** Results depend on eyesight, light and the pen, but a pattern is common:",
-      {table:[["Distance","Usually easy to read"],["1 meter","All three sizes"],["3 meters","The 3 cm and 6 cm words"],["6 meters","Only the 6 cm word, and only just"]]},
+      {table:[["Distance","Usually easy to read"],["1 meter","All three sizes"],["3 meters","The 3 cm and 6 cm words; the 1 cm word takes effort"],["6 meters","The 6 cm word; the 3 cm word takes some effort, and the 1 cm word is hard to make out"]]},
       "The smallest comfortable letter roughly doubles when the distance doubles. For a sign read from 6 meters, most people want capital letters of at least 5–6 cm, and more for older readers or poor light. If your result was very different, check the light and the thickness of your pen. Thin strokes are harder to see from far away."
     ]},
     {h:"Test sizes on your own screen", body:[
@@ -168,7 +168,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 13 · Type scales (shown 2nd) ===================== */
-  {id:"d1u6-l13", title:"Type scales", minutes:45,
+  {id:"d1u6-l13", title:"Type scales", minutes:55,
    hook:{q:"A flyer uses text at 13, 15, 16, 17, 22 and 24 px. What is the most likely problem?", options:["Several sizes are nearly the same, so the order is unclear","It needs more sizes","All the sizes are too big"], answer:0,
      reveal:"**Several sizes are nearly the same.** 15, 16 and 17 px look almost alike, and so do 22 and 24, so readers can’t tell which text matters more. This lesson shows a simple fix: a type scale, where every size comes from one body size and one ratio."},
    goals:[
@@ -1958,7 +1958,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Plan the type for an article (shown 13th) ===================== */
-  {id:"d1u6-l11", title:"Plan the type for an article", minutes:50,
+  {id:"d1u6-l11", title:"Plan the type for an article", minutes:60,
    hook:{q:"Before setting a long text, what do experienced designers usually decide first?", options:["The body text: its size, leading and line length","The color of the headline","Which picture to use"], answer:0,
      reveal:"**The body text.** Readers spend most of their time in the body, so designers set it first, then build the headings, notes and details around it. In this lesson you write a type plan for the tool library article from lesson 1. In the last lesson, you set the article again from your plan."},
    goals:[
@@ -2023,7 +2023,7 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Body: EB Garamond 19 px (it looks small, so it needs more than Open Sans would), line height 1.5, one column the width of the screen, about 35–40 characters per line, flush left, space between paragraphs.\nScale: ratio 1.2 from 19 px: 22.8, 27.4 and 32.8 px.\nHeadline: 33 px, line height 1.15, about four short lines on a phone.\nStandfirst: 23 px. Kicker and byline: 14 px, the smallest size on the page.\nPull quote: 23 px between paragraphs, or left out, because on a phone it can look like a repeated paragraph.\nInformation box: full width, after the last paragraph.", label:"Model answer to Your turn 3"},
+      {ex:"Body: EB Garamond 19 px (it looks small, so it needs more than Open Sans would), line height 1.5, one column the width of the screen, about 35–40 characters per line, flush left, space between paragraphs.\nScale: ratio 1.2 from 19 px: 22.8, 27.4 and 32.8 px.\nHeadline: 33 px, line height 1.15, about three lines on a phone.\nStandfirst: 23 px. Kicker and byline: 14 px, the smallest size on the page.\nPull quote: 23 px between paragraphs, or left out, because on a phone it can look like a repeated paragraph.\nInformation box: full width, after the last paragraph.", label:"Model answer to Your turn 3"},
       "The print plan and the phone plan share the typefaces, the order of styles and the small marks. Only the numbers change. That is normal: each medium gets its own plan."
     ]},
     {h:"Common mistakes in planning", body:[
@@ -2088,11 +2088,11 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Set the article again", body:[
-      "Now return to the task you did at the very start of this unit. Use your type plan from lesson 13. The lab will show your starting version beside this one.",
+      "Now return to the task you did at the very start of this unit. Use your type plan from lesson 13. The lab shows your starting version together with this one, with a line you drag to compare them.",
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. When you save, the lab shows your starting version beside this one.\n\n**Lab tips:** for italic, choose **EB Garamond** and tick **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and tick **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -2114,7 +2114,7 @@ ICA.addUnit({
       "An example comparison is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Start: the headline was 18 pt, only a little bigger than the body, centered. The body was one block across the whole page, 10 pt, about 110 characters per line, line height 1.2, with an empty line and an indent between paragraphs. No kicker style; the byline looked like body text. Straight quotes and hyphens in the hours.\nFinal: a type plan with one scale; two columns of about 55 characters; line height 1.4; space between paragraphs only; four clear levels; a tracked kicker; curly quotes and en dashes.\nBiggest difference: line length. The first version was tiring after two lines.\nStill hard: kerning the headline by eye. I tried −10 tracking, then went back to 0.", label:"Example comparison from a learner"},
+      {ex:"Start: the headline was 18 pt, only a little bigger than the body, centered. The body was one block across the whole page, 10 pt, about 110 characters per line, line height 1.2, with an empty line and an indent between paragraphs. No kicker style; the byline looked like body text. Straight quotes and hyphens in the hours.\nFinal: a type plan with one scale; two columns of about 55 characters; line height 1.4; space between paragraphs only; four clear levels; a tracked kicker; curly quotes and en dashes.\nBiggest difference: line length. The first version was tiring after two lines.\nStill hard: tracking the headline by eye. I tried −10, then went back to 0.", label:"Example comparison from a learner"},
       "If your two versions look similar, that is fine too: maybe you already set text well. Then look for the small things: the rag, the dashes, the space around the headline. Typography is mostly many small decisions, each made on purpose."
     ]},
     {h:"A reader test", body:[
