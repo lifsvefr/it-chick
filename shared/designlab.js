@@ -15,6 +15,15 @@ function prng(seed){ var a = seed >>> 0; return function(){ a = a + 0x6D2B79F5 |
 function uid(){ return "b" + Date.now().toString(36).slice(-4) + Math.floor(Math.random() * 1296).toString(36); }
 function paras(t){ return String(t || "").split(/\n\s*\n/).filter(function(x){ return x.trim(); }).map(function(x){ return "<p>" + md(x.trim()) + "</p>"; }).join(""); }
 function when(ts){ try { return new Date(ts).toLocaleString("en-US", {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); } catch(e){ return new Date(ts).toDateString(); } }
+/* a saved version's time, to the second ("Today, 10:45:12 PM", "Dec 6, 9:03:40 AM"), so two saves a moment apart still differ */
+function whenSec(ts){
+  var d = new Date(ts), now = new Date(), t;
+  try { t = d.toLocaleTimeString("en-US", {hour:"numeric", minute:"2-digit", second:"2-digit"}); } catch(e){ t = d.toTimeString().slice(0, 8); }
+  var same = function(a, b){ return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate(); }, y = new Date(now.getTime() - 864e5);
+  var day; try { day = same(d, now) ? "Today" : same(d, y) ? "Yesterday" : d.toLocaleDateString("en-US", {month:"short", day:"numeric", year:d.getFullYear() === now.getFullYear() ? undefined : "numeric"}); } catch(e){ day = d.toDateString(); }
+  return day + ", " + t;
+}
+DL.whenSec = whenSec;
 var RMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
 function reduced(){ return !!(RMQ && RMQ.matches) || lst().motion === "off"; }
 function lst(){ var s = ICA.load(); s.labs = s.labs || {}; var L = s.labs.design = s.labs.design || {}; L.tasks = L.tasks || {}; L.palettes = L.palettes || []; L.view = L.view || {}; return L; }
@@ -209,6 +218,9 @@ var HELP = {
   layout:LAYHELP,
   poster:["To start again from a ready-made page, tap one under <b>Start from</b>. <b>↶ Undo</b> brings your page back."].concat(LAYHELP)
 };
+/* a "?" tip under the steps (Layout Studio and Poster Desk): how to tilt a block, with the exact control names */
+var ROTTIP = '<span class="q" aria-hidden="true">?</span><span><b>Tip: tilting things.</b> To put a block on a slant (a line joining two stars, for example), select it and move the <b>Rotate</b> slider in its settings: it turns in 15° steps. For an exact angle, type it in the <b>Angle °</b> box below the sliders. You can also drag the <b>round handle</b> above the selected block, or press <b>[</b> and <b>]</b>. Dragging a corner handle only makes a block longer or shorter, never slanted.</span>';
+var TIPS = {layout:ROTTIP, poster:ROTTIP};
 var IDRE = /^[a-z0-9][a-z0-9-]{0,60}$/;
 function parseHash(){
   var h = location.hash.replace(/^#/, ""), o = {};
@@ -274,7 +286,7 @@ function render(){
       '<button class="btn small" id="dl-helpbtn" aria-controls="dl-help" aria-expanded="false" aria-label="Help: how to use this studio">?<span class="lbl"> Help</span></button>' +
       '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
     '</div>' +
-    '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' +
+    '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' + (TIPS[TOOL] ? '<p class="small dl-tip" id="dl-tip">' + TIPS[TOOL] + '</p>' : '') +
       '<p class="small muted">With a keyboard: Tab moves between controls. In the Layout Studio and Poster Desk, choose a block under <b>Layers</b>, then use the arrow keys to move it (Shift for bigger steps).</p></details>' +
     '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
     '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
@@ -282,6 +294,7 @@ function render(){
       '<section class="card dl-check" id="dl-check"><h2>' + (TASK ? 'Check your design' : 'Design checklist') + '</h2><p class="small muted">Step back, look at your work, and tick what is true. Leave the rest for the next round.</p><ul class="dl-rub" id="dl-rub">' + rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="' + i + '"><span>' + md(r) + '</span></label></li>'; }).join("") + '</ul><div class="row"><button class="btn small" id="dl-rubclear">Clear ticks</button></div></section>' +
       '<section class="card dl-vers" id="dl-vers"><h2>Saved versions</h2><div id="dl-vlist"><p class="small muted">Loading…</p></div></section>' +
     '</div>' +
+    '<section class="card dl-cmpc dl-vcmp" id="dl-vcmp" aria-label="Compare two versions" hidden></section>' +
     '<p class="small muted dl-foot"><span>Typefaces: 15 free fonts under the SIL Open Font License, served from this site (<a href="../fonts/CREDITS.txt">credits</a>).</span> ' +
       '<label class="dl-mot"><input type="checkbox" id="dl-motion"' + (L.motion === "off" ? ' checked' : '') + '> Turn off animations in the lab</label></p>' +
   '</div>';
@@ -319,7 +332,7 @@ function load(){
     if (d && d.data){ Object.keys(d.photos || {}).forEach(function(k){ PHOTOS[k] = d.photos[k]; }); ST = d.data; status("✓ Saved on this device", "ok"); }
     else { ST = CUR.init(); status(DB.ok ? "Saves as you go" : "Storage blocked: work ends with this page", DB.ok ? "" : "bad"); }
     CUR.set(ST); HIST.reset(snap());
-    showVersions(); cmpSoon(0);
+    VCMP = null; showVersions(); cmpSoon(0);
     DL.ready = true;
   });
 }
@@ -330,7 +343,14 @@ function saveVersion(){
   if (!ST) return;
   var v = {task:TASK ? TASK.id : "free", studio:TOOL, key:KEY, ts:Date.now(), data:JSON.parse(snap()), photos:usedPhotos(ST), thumb:thumb(ST), best:false};
   saveNow();
-  putVersion(v).then(function(){ return prune(v.task, TOOL); }).then(function(){
+  /* every version gets its own time (at least a second after the one before, so the list never shows two identical times) and a number */
+  versions(v.task).then(function(vs){
+    vs = vs.filter(function(x){ return x.studio === TOOL && (TASK || x.key === KEY); });
+    var last = vs.length ? vs[vs.length - 1] : null;
+    if (last && v.ts < last.ts + 1000) v.ts = last.ts + 1000;
+    v.n = vs.reduce(function(m, x){ return Math.max(m, x.n || 0); }, vs.length) + 1;
+    return putVersion(v);
+  }).then(function(){ return prune(v.task, TOOL); }).then(function(){
     var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; tk.n = (tk.n || 0) + 1; ICA.save();
     toast(DB.ok ? "Version saved on this device" : "Version kept until you close this page"); showVersions(); cmpSoon(0);
   });
@@ -352,25 +372,75 @@ function exportPNG(){
   }).catch(function(){ toast("This browser couldn’t make the PNG. Try a current Chrome, Edge, Firefox or Safari."); }).then(function(){ b0.disabled = false; });
 }
 
-/* ---------- versions list ---------- */
+/* ---------- versions list: a thumbnail, a name the learner can change ("Before", "Try 2"), the time to the second,
+   and "Compare with…", which opens the before/after wipe between any two saved versions ---------- */
+var VERS = [];
+function vname(v){ return (v.name && String(v.name).trim()) || "Version " + (v.n || VERS.indexOf(v) + 1); }
+DL.vname = vname;
 function showVersions(){
   var box = $("dl-vlist"); if (!box) return;
-  versions(TASK ? TASK.id : "free").then(function(vs){
-    vs = vs.filter(function(v){ return v.studio === TOOL && (TASK || v.key === KEY); });
-    if (!vs.length){ box.innerHTML = '<p class="small muted">No saved versions yet. Tap <b>☆ Save version</b> to keep a snapshot. The lab keeps your 10 latest' + (TASK ? ' for this task' : ' for each studio') + ', plus the one you mark ★ best.' + (DB.ok ? '' : ' This browser won’t let the lab store them, so they’ll be gone when you close the page.') + '</p>'; return; }
+  return versions(TASK ? TASK.id : "free").then(function(vs){
+    vs = vs.filter(function(v){ return v.studio === TOOL && (TASK || v.key === KEY); }); VERS = vs;
+    if (!vs.length){ box.innerHTML = '<p class="small muted">No saved versions yet. Tap <b>☆ Save version</b> to keep a snapshot. The lab keeps your 10 latest' + (TASK ? ' for this task' : ' for each studio') + ', plus the one you mark ★ best.' + (DB.ok ? '' : ' This browser won’t let the lab store them, so they’ll be gone when you close the page.') + '</p>'; vcmpClose(); return; }
     box.innerHTML = '<ul class="dl-vl">' + vs.slice().reverse().map(function(v){
-      return '<li class="' + (v.best ? 'best' : '') + '">' + (v.thumb ? '<img src="' + v.thumb + '" alt="">' : '<span class="nothumb"></span>') + '<div class="vm"><b>' + esc(when(v.ts)) + '</b>' + (v.best ? '<span class="dl-star">★ Best</span>' : '') +
-        '<div class="row"><button class="btn small" data-vload="' + v.id + '">Open</button><button class="btn small' + (v.best ? ' on' : '') + '" data-vbest="' + v.id + '" aria-pressed="' + !!v.best + '">' + (v.best ? '★ Best' : '☆ Mark best') + '</button><button class="btn small" data-vdel="' + v.id + '" aria-label="Delete this version">Delete</button></div></div></li>';
-    }).join("") + '</ul><p class="small muted">Saved on this device only: the 10 latest, plus your ★ best. ' + (TASK && /-after$/.test(TASK.id) ? '' : 'A later task can show your ★ best as its “before”.') + '</p>';
+      var others = vs.filter(function(o){ return o !== v; }).reverse();
+      return '<li class="' + (v.best ? 'best' : '') + '" data-vid="' + v.id + '">' + (v.thumb ? '<img src="' + v.thumb + '" alt="Thumbnail of ' + esc(vname(v)) + '">' : '<span class="nothumb"></span>') + '<div class="vm">' +
+        '<label class="dl-vname"><input type="text" data-vname="' + v.id + '" value="' + esc(v.name || "") + '" placeholder="' + esc(vname(v)) + '" maxlength="40" spellcheck="false" autocomplete="off" aria-label="Name this version, like Before or Try 2"></label>' +
+        '<span class="small muted dl-vts"><time datetime="' + new Date(v.ts).toISOString() + '">' + esc(whenSec(v.ts)) + '</time>' + (v.best ? ' · <span class="dl-star">★ Best</span>' : '') + '</span>' +
+        '<div class="row"><button class="btn small" data-vload="' + v.id + '">Open</button><button class="btn small' + (v.best ? ' on' : '') + '" data-vbest="' + v.id + '" aria-pressed="' + !!v.best + '">' + (v.best ? '★ Best' : '☆ Mark best') + '</button><button class="btn small" data-vdel="' + v.id + '" aria-label="Delete ' + esc(vname(v)) + '">Delete</button></div>' +
+        (others.length ? '<label class="dl-vcw"><span class="small">Compare with…</span><select data-vcmp="' + v.id + '" aria-label="Compare ' + esc(vname(v)) + ' with another version"><option value="">Choose a version</option>' + others.map(function(o){ return '<option value="' + o.id + '">' + esc(vname(o)) + ' · ' + esc(whenSec(o.ts)) + '</option>'; }).join("") + '</select></label>' : '') +
+        '</div></li>';
+    }).join("") + '</ul><p class="small muted">Give each version a name, like <i>Before</i> or <i>Try 2</i>. Saved on this device only: the 10 latest, plus your ★ best. ' + (TASK && /-after$/.test(TASK.id) ? '' : 'A later task can show your ★ best as its “before”.') + '</p>';
     var byId = {}; vs.forEach(function(v){ byId[v.id] = v; });
-    qa("[data-vload]", box).forEach(function(b){ b.onclick = function(){ var v = byId[+b.getAttribute("data-vload")]; Object.keys(v.photos || {}).forEach(function(k){ PHOTOS[k] = v.photos[k]; }); ST = JSON.parse(JSON.stringify(v.data)); CUR.set(ST); commit(); toast("Version opened. Undo goes back."); $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"}); }; });
+    qa("[data-vload]", box).forEach(function(b){ b.onclick = function(){ var v = byId[+b.getAttribute("data-vload")]; Object.keys(v.photos || {}).forEach(function(k){ PHOTOS[k] = v.photos[k]; }); ST = JSON.parse(JSON.stringify(v.data)); CUR.set(ST); commit(); toast(vname(v) + " opened. Undo goes back."); $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"}); }; });
     qa("[data-vbest]", box).forEach(function(b){ b.onclick = function(){ var id = +b.getAttribute("data-vbest"), on = !byId[id].best; Promise.all(vs.map(function(v){ var nb = v.id === id ? on : false; if (!!v.best === nb) return null; v.best = nb; return putVersion(v); })).then(function(){ showVersions(); cmpSoon(0); }); }; });
-    qa("[data-vdel]", box).forEach(function(b){ b.onclick = function(){ if (!confirm("Delete this version? This can’t be undone.")) return; delVersion(+b.getAttribute("data-vdel")).then(function(){ showVersions(); cmpSoon(0); }); }; });
+    qa("[data-vdel]", box).forEach(function(b){ b.onclick = function(){ if (!confirm("Delete this version? This can’t be undone.")) return; var id = +b.getAttribute("data-vdel"); if (VCMP && (VCMP[0] === id || VCMP[1] === id)) vcmpClose(); delVersion(id).then(function(){ showVersions(); cmpSoon(0); }); }; });
+    qa("[data-vname]", box).forEach(function(i){ var v = byId[+i.getAttribute("data-vname")];
+      function keep(){ var nm = i.value.replace(/\s+/g, " ").trim().slice(0, 40); if ((v.name || "") === nm) return; if (nm) v.name = nm; else delete v.name; putVersion(v).then(function(){ i.placeholder = vname(v); qa('[data-vcmp] option[value="' + v.id + '"]', box).forEach(function(o){ o.textContent = vname(v) + " · " + whenSec(v.ts); }); if (VCMP && (VCMP[0] === v.id || VCMP[1] === v.id)) showVcmp(VCMP[0], VCMP[1]); }); }
+      i.onchange = keep; i.onblur = keep; i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); keep(); i.blur(); } }; });
+    qa("[data-vcmp]", box).forEach(function(sel){ sel.onchange = function(){ var a = +sel.getAttribute("data-vcmp"), b = +sel.value; sel.value = ""; if (b) showVcmp(a, b, true); }; });
+    if (VCMP && !(byId[VCMP[0]] && byId[VCMP[1]])) vcmpClose();
   });
 }
+DL.showVersions = showVersions;
+
+/* the before/after wipe: two canvases, a line to drag and a slider. Used for a task's starting design and for two saved versions. */
+function buildWipe(wrapEl, before, after, labels, ids, wipeRef){
+  wrapEl.innerHTML = '<div class="dl-wipe" id="' + ids[0] + '" style="max-width:' + after.width / (after._px || 1) + 'px"><div class="aft"></div><div class="bef"></div><span class="tag l">' + esc(labels[0]) + '</span><span class="tag r">' + esc(labels[1]) + '</span><div class="line" aria-hidden="true"><span class="grip">⟷</span></div></div>' +
+    '<label class="dl-sl"><span>Wipe</span><input type="range" id="' + ids[1] + '" min="0" max="100" value="' + wipeRef.v + '" aria-label="Show more of ' + esc(labels[0]) + ' or ' + esc(labels[1]) + '"></label>';
+  var wp = $(ids[0]), sl = $(ids[1]); after.className = "c"; before.className = "c";
+  wp.querySelector(".aft").appendChild(after); wp.querySelector(".bef").appendChild(before);
+  function set(p){ wipeRef.v = clamp(p, 0, 100); wp.querySelector(".bef").style.clipPath = "inset(0 " + (100 - wipeRef.v) + "% 0 0)"; wp.querySelector(".line").style.left = wipeRef.v + "%"; sl.value = Math.round(wipeRef.v); }
+  set(wipeRef.v);
+  sl.oninput = function(){ set(+this.value); };
+  var drag = false;
+  wp.addEventListener("pointerdown", function(e){ drag = true; try { wp.setPointerCapture(e.pointerId); } catch(x){} mv(e); });
+  wp.addEventListener("pointermove", function(e){ if (drag) mv(e); });
+  wp.addEventListener("pointerup", function(){ drag = false; }); wp.addEventListener("pointercancel", function(){ drag = false; });
+  function mv(e){ var r = wp.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); }
+}
+/* Compare with…: the older of the two versions is the "before" */
+var VCMP = null, VWIPE = {v:50};
+function vcmpClose(){ VCMP = null; var b = $("dl-vcmp"); if (b){ b.hidden = true; b.innerHTML = ""; } }
+function showVcmp(a, b, scroll){
+  var box = $("dl-vcmp"); if (!box) return;
+  var A = VERS.filter(function(v){ return v.id === a; })[0], B = VERS.filter(function(v){ return v.id === b; })[0]; if (!A || !B || A === B) return;
+  if (A.ts > B.ts){ var t = A; A = B; B = t; }
+  VCMP = [A.id, B.id];
+  [A, B].forEach(function(v){ Object.keys(v.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = v.photos[k]; }); });
+  box.hidden = false;
+  var S = STUDIO[A.studio] || CUR, wrapW = Math.min((box.clientWidth || 360) - 34, 720) || 320, px = Math.min(2, window.devicePixelRatio || 1);
+  var after = (STUDIO[B.studio] || CUR).card(B.data, px, wrapW), ar = after.height / after.width, before = S.card(A.data, px, wrapW, ar); after._px = px;
+  box.innerHTML = '<div class="dl-ph"><h2>Compare two versions</h2><button type="button" class="btn small" id="dl-vcmpx" aria-label="Close the comparison">✕ Close</button></div>' +
+    '<p class="small muted">Drag the line: <b>' + esc(vname(A)) + '</b> (' + esc(whenSec(A.ts)) + ') on the left, <b>' + esc(vname(B)) + '</b> (' + esc(whenSec(B.ts)) + ') on the right.</p><div id="dl-vcmpw"></div>';
+  buildWipe($("dl-vcmpw"), before, after, [vname(A), vname(B)], ["dl-vwipe", "dl-vwiper"], VWIPE);
+  $("dl-vcmpx").onclick = function(){ vcmpClose(); try { $("dl-vers").scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"nearest"}); } catch(e){} };
+  if (scroll) box.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"});
+}
+DL.compareVersions = showVcmp;
 
 /* ---------- before and after: the starting task's ★ best (else its latest version, else its working copy) wiped against this one ---------- */
-var cmpT = null, WIPE = 50;
+var cmpT = null, CWIPE = {v:50};
 function cmpSoon(ms){ clearTimeout(cmpT); cmpT = setTimeout(showCompare, ms == null ? 500 : ms); }
 function startingWork(c){
   return versions(c).then(function(vs){
@@ -390,19 +460,9 @@ function showCompare(){
     Object.keys(w.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = w.photos[k]; });
     var S = STUDIO[w.studio] || CUR, wrapW = Math.min(box.clientWidth - 34, 720) || 320;
     var px = Math.min(2, window.devicePixelRatio || 1), after = CUR.card(ST, px, wrapW), ar = after.height / after.width, before = S.card(w.data, px, wrapW, ar);
-    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare your starting design (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p>' +
-      '<div class="dl-wipe" id="dl-wipe" style="max-width:' + wrapW + 'px"><div class="aft"></div><div class="bef"></div><span class="tag l">Before</span><span class="tag r">After</span><div class="line" aria-hidden="true"><span class="grip">⟷</span></div></div>' +
-      '<label class="dl-sl"><span>Wipe</span><input type="range" id="dl-wiper" min="0" max="100" value="' + WIPE + '" aria-label="Show more of the before or the after design"></label>';
-    var wp = $("dl-wipe"); after.className = "c"; before.className = "c";
-    wp.querySelector(".aft").appendChild(after); wp.querySelector(".bef").appendChild(before);
-    function set(p){ WIPE = clamp(p, 0, 100); wp.querySelector(".bef").style.clipPath = "inset(0 " + (100 - WIPE) + "% 0 0)"; wp.querySelector(".line").style.left = WIPE + "%"; $("dl-wiper").value = Math.round(WIPE); }
-    set(WIPE);
-    $("dl-wiper").oninput = function(){ set(+this.value); };
-    var drag = false;
-    wp.addEventListener("pointerdown", function(e){ drag = true; try { wp.setPointerCapture(e.pointerId); } catch(x){} mv(e); });
-    wp.addEventListener("pointermove", function(e){ if (drag) mv(e); });
-    wp.addEventListener("pointerup", function(){ drag = false; }); wp.addEventListener("pointercancel", function(){ drag = false; });
-    function mv(e){ var r = wp.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); }
+    after._px = px;
+    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare your starting design (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p><div id="dl-cmpw"></div>';
+    buildWipe($("dl-cmpw"), before, after, ["Before", "After"], ["dl-wipe", "dl-wiper"], CWIPE);
   });
 }
 
@@ -1092,6 +1152,12 @@ function drawShape(x, b){
 function rotOf(b){ return +b.rot || 0; }
 function snapAngle(a, step){ a = Math.round(((+a % 360) + 540) % 360 - 180); if (a === -180) a = 180; return step > 1 ? (Math.round(a / step) * step === -180 ? 180 : Math.round(a / step) * step) : a; }
 function bbox(b){ var h = bh(b), a = rotOf(b) * Math.PI / 180; if (!a) return {x:b.x, y:b.y, w:b.w, h:h}; var c = Math.abs(Math.cos(a)), s = Math.abs(Math.sin(a)), ew = b.w * c + h * s, eh = b.w * s + h * c; return {x:b.x + b.w / 2 - ew / 2, y:b.y + h / 2 - eh / 2, w:ew, h:eh}; }
+/* the colors of a ＋ Image pattern (b.pcol): "mine" = My palette from the Color Studio, "gray" = grays only (true neutrals),
+   "custom" = a 5-step blend between two colors the learner picks (b.pcA, b.pcB). The result is stored in b.pal, which the renderer uses. */
+var GRAYS = ["#ececec", "#b8b8b8", "#808080", "#4d4d4d", "#1f1f1f"];
+function blend(a, b, t){ var A = hex2rgb(a) || [0, 0, 0], B = hex2rgb(b) || [255, 255, 255]; return rgb2hex([A[0] + (B[0] - A[0]) * t, A[1] + (B[1] - A[1]) * t, A[2] + (B[2] - A[2]) * t]); }
+function patPal(mode, a, b){ if (mode === "gray") return GRAYS.slice(); if (mode === "custom") return [0, 0.25, 0.5, 0.75, 1].map(function(t){ return blend(a, b, t); }); return sharedPalette().slice(); }
+DL.patPal = patPal;
 /* generated placeholder images: shapes and patterns in the given colors, the same every time for a seed */
 function drawPattern(x, kind, seed, X, Y, W, H, pal){
   var R = prng(seed * 9301 + 49297), p = pal && pal.length >= 3 ? pal : sharedPalette(), c = function(i){ return p[i % p.length]; };
@@ -1390,7 +1456,7 @@ Layout.add = function(kind){
   var x0 = G.m, y0 = G.m + G.rh * 0.5 + (d.blocks.length % 5) * s * 0.03, w0 = Math.min(d.w - 2 * G.m, (G.cw + G.gu) * Math.max(1, Math.ceil(G.cols * 0.66)) - G.gu);
   if (kind === "head"){ b.kind = "text"; b.text = "A clear headline"; b.font = pair.head || "jost"; b.weight = 700; b.size = Math.round(s * 0.075); b.lh = 1.1; b.color = "#1d1410"; b.align = "left"; }
   else if (kind === "text"){ b.kind = "text"; b.text = "Body text. Tap this block, then write your own words in the box beside the page."; b.font = pair.body || "opensans"; b.weight = 400; b.size = Math.max(8, Math.round(s * 0.03)); b.lh = 1.45; b.color = "#2e2420"; b.align = "left"; }
-  else if (kind === "image"){ b.kind = "image"; b.src = "gen:" + PATTERNS[Math.floor(Math.random() * PATTERNS.length)][0] + ":" + Math.floor(Math.random() * 999); b.pal = pal.slice(); b.radius = 0; b.h = Math.round(w0 * 0.62); }
+  else if (kind === "image"){ b.kind = "image"; b.src = "gen:" + PATTERNS[Math.floor(Math.random() * PATTERNS.length)][0] + ":" + Math.floor(Math.random() * 999); b.pal = pal.slice(); b.pcol = "mine"; b.radius = 0; b.h = Math.round(w0 * 0.62); }
   else if (kind === "icon"){ b.kind = "icon"; b.icon = "star"; b.fill = pal[1] || "#e07a4d"; b.h = Math.round(s * 0.16); }
   else { b.kind = "shape"; b.shape = "rect"; b.fill = pal[1] || "#e07a4d"; b.radius = 0; b.h = Math.round(s * 0.12); }
   b.x = Math.round(x0); b.y = Math.round(y0); b.w = kind === "icon" ? b.h : Math.round(kind === "shape" ? w0 / 2 : w0);
@@ -1467,7 +1533,10 @@ Layout.inspector = function(soft){
     } else if (b.kind === "image"){
       var cur = (b.src || "").split(":");
       h += '<div class="dl-fl"><span class="small">Placeholder picture</span><div class="dl-pats" role="group" aria-label="Pattern">' + PATTERNS.map(function(p){ return '<button type="button" data-pat="' + p[0] + '" aria-pressed="' + (cur[0] === "gen" && cur[1] === p[0]) + '">' + p[1] + '</button>'; }).join("") + '</div></div>' +
-        '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><button class="btn small" id="l-repal">🎨 Use my palette</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
+        '<div class="dl-fl"><span class="small">Pattern colors</span><div class="seg3 dl-pcol" role="group" aria-label="Pattern colors">' + [["mine", "My palette"], ["gray", "Grays only"], ["custom", "Custom"]].map(function(m){ return '<button type="button" data-pcol="' + m[0] + '" aria-pressed="' + (b.pcol === m[0]) + '">' + m[1] + '</button>'; }).join("") + '</div>' +
+          (b.pcol === "custom" ? '<div class="dl-pcc">' + [["pcA", "Color 1"], ["pcB", "Color 2"]].map(function(k){ var v = normHex(b[k[0]]) || "#000000"; return '<label class="dl-pci"><span class="small muted">' + k[1] + '</span><input type="color" data-pcc="' + k[0] + '" value="' + v + '" aria-label="' + k[1] + ': pick a color"><input type="text" data-pcx="' + k[0] + '" value="' + v.toUpperCase() + '" maxlength="7" spellcheck="false" autocomplete="off" aria-label="' + k[1] + ': color code, like #5A3A22"></label>'; }).join("") + '</div>' : '') +
+          '<p class="small muted">' + (b.pcol === "gray" ? 'Black, white and grays only: no hue at all.' : b.pcol === "custom" ? 'The pattern blends from Color 1 to Color 2. Two grays make a gray pattern; two shades of one hue make a calm one.' : b.pcol === "mine" ? 'Your latest palette from the Color Studio.' : 'The picture’s own colors. Choose an option to change them.') + '</p></div>' +
+        '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     } else if (b.kind === "icon"){
       h += '<div class="dl-fl"><span class="small">Symbol</span><div class="dl-icons" role="group" aria-label="Choose a symbol">' + ICONS.map(function(i){ return '<button type="button" data-icon="' + i[0] + '" aria-pressed="' + (b.icon === i[0]) + '" aria-label="' + esc(i[1]) + '" title="' + esc(i[1]) + '">' + iconSVG(i[0]) + '</button>'; }).join("") + '</div></div>' +
@@ -1587,9 +1656,17 @@ Layout.bindInsp = function(){
       $("l-hyph").onchange = function(){ if (this.checked) b.hyph = true; else delete b.hyph; live(); commit(); };
       colorBind("tc", function(v){ b.color = v; });
     } else if (b.kind === "image"){
-      qa("[data-pat]", box).forEach(function(x){ x.onclick = function(){ var q = (b.src || "").split(":"); b.src = "gen:" + x.getAttribute("data-pat") + ":" + (q[0] === "gen" ? q[2] || 1 : 1); if (!b.pal) b.pal = sharedPalette().slice(); live(); commit(); self.inspector(); }; });
+      qa("[data-pat]", box).forEach(function(x){ x.onclick = function(){ var q = (b.src || "").split(":"); b.src = "gen:" + x.getAttribute("data-pat") + ":" + (q[0] === "gen" ? q[2] || 1 : 1); if (!b.pal) b.pal = patPal(b.pcol || "mine", b.pcA, b.pcB); live(); commit(); self.inspector(); }; });
       $("l-reseed").onclick = function(){ var q = (b.src || "gen:sunrise:1").split(":"); if (q[0] !== "gen") q = ["gen", "blobs", "1"]; b.src = "gen:" + q[1] + ":" + Math.floor(Math.random() * 9999); live(); commit(); };
-      $("l-repal").onclick = function(){ b.pal = sharedPalette().slice(); if (!/^gen:/.test(b.src || "")) b.src = "gen:blobs:3"; live(); commit(); toast("Recolored with your Color Studio palette"); };
+      qa("[data-pcol]", box).forEach(function(x){ x.onclick = function(){ var m = x.getAttribute("data-pcol");
+        if (m === "custom" && !(normHex(b.pcA) && normHex(b.pcB))){ var p0 = b.pal && b.pal.length ? b.pal : sharedPalette(); b.pcA = normHex(p0[p0.length - 1]) || "#1d3b3a"; b.pcB = normHex(p0[0]) || "#f3e2c7"; if (b.pcA === b.pcB) b.pcB = "#ffffff"; }
+        b.pcol = m; b.pal = patPal(m, b.pcA, b.pcB); if (!/^gen:/.test(b.src || "")) b.src = "gen:stripes:3";
+        live(); commit(); self.inspector(); toast(m === "gray" ? "Pattern in grays only" : m === "custom" ? "Pattern in your two colors" : "Pattern in My palette"); }; });
+      qa("[data-pcc], [data-pcx]", box).forEach(function(i){ var k = i.getAttribute("data-pcc") || i.getAttribute("data-pcx"), lab = i.closest(".dl-pci");
+        function apply(v, done){ v = normHex(v); if (!v) return false; b[k] = v; b.pal = patPal("custom", b.pcA, b.pcB); var c = lab.querySelector("[data-pcc]"), t = lab.querySelector("[data-pcx]"); if (c !== i) c.value = v; if (t !== i) t.value = v.toUpperCase(); live(); if (done) commit(); return true; }
+        if (i.type === "color"){ i.oninput = function(){ apply(i.value, false); }; i.onchange = function(){ apply(i.value, true); }; }
+        else { i.oninput = function(){ if (/^#?[0-9a-f]{6}$/i.test(i.value.trim())) apply(i.value.trim(), false); }; i.onchange = function(){ if (!apply(i.value.trim(), true)){ toast("Type a color code like #5A3A22"); i.value = (normHex(b[k]) || "").toUpperCase(); } }; i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); i.onchange(); } }; }
+      });
       $("l-file2").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f, b.id); this.value = ""; };
       rng("l-rad", "radius");
     } else if (b.kind === "icon"){

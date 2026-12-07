@@ -324,3 +324,27 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-help[open]>summary::after{content:"−"}
 .dl-help ol{margin:0;padding:0 18px 14px 40px;display:grid;gap:6px;line-height:1.45}
 .dl-help .small{padding:0 18px 14px}
+
+/* the "?" tip under the help steps (rotation) */
+.dl-help .dl-tip{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start;margin:0 14px 12px;padding:10px 12px;border-radius:10px;background:var(--panel2)}
+.dl-help .dl-tip .q{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--lupine);color:var(--bg);font-weight:800;font-size:.9em}
+
+/* ＋ Image pattern colors: My palette, Grays only, Custom (two colors) */
+.dl-pcol button{min-height:40px}
+.dl-pcc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:6px}
+.dl-pci{display:grid;grid-template-columns:64px 44px minmax(90px,1fr);gap:6px;align-items:center}
+.dl-pci input[type=color]{width:44px;height:40px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.dl-pci input[type=text]{min-width:0;height:40px;font-family:var(--mono);font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+
+/* saved versions: a name the learner can change, the time to the second, Compare with… */
+.dl-vl li{grid-template-columns:96px minmax(0,1fr)}
+.dl-vl img,.dl-vl .nothumb{width:96px;height:96px;border:1px solid var(--line)}
+.dl-vname input{width:100%;min-width:0;height:40px;padding:0 10px;font:inherit;font-weight:700;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vname input::placeholder{color:var(--soft);opacity:1;font-weight:700}
+.dl-vname input:focus{outline:2px solid var(--lupine);outline-offset:1px}
+.dl-vts{line-height:1.3}
+.dl-vcw{display:grid;gap:3px}
+.dl-vcw select{min-width:0;width:100%;min-height:40px;font:inherit;font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vcmp .dl-ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dl-vcmp h2{margin:0}
+.dl-wipe .tag{max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

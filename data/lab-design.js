@@ -2,6 +2,9 @@
    Units: print formats in points (1/72 inch), screen and social formats in pixels. Fonts are Design Lab font ids (see shared/designlab.js).
    Blocks: text {text, font, weight, size, lh, color, align, track, caps, hyph} · image {src:"gen:<pattern>:<seed>", pal:[…], radius} · shape {fill, shape:"rect"|"pill"|"ellipse"|"line"|"triangle"|"diamond"|"drop"|"star"|"arc", radius (rect), thick (arc)} · icon {icon:"<symbol id>", fill} with w = h (symbol ids: the ICONS list in shared/designlab.js, e.g. clock, pin, heart, chick)
    Any block: opacity (0.1–1) and rot (degrees, −180 to 180, clockwise about its center). A line fills its box: a 4 × 200 line stands upright. Text never breaks inside a word unless hyph:true.
+   Image blocks may also carry pcol ("mine" | "gray" | "custom") with pcA, pcB (the two Custom colors): the Pattern colors choice in the lab.
+   Messy presets (card-messy, poster-messy, screen-cluttered) start badly on purpose, so a lesson has something to fix. tools/check_designlab.py
+   audits them (alignment, spacing, edges, sizes and fonts, contrast, focal point): keep each one flawed in the way its name says, and readable.
    Writers may ask for more presets: add one here and tools/validate.js accepts its id. */
 window.DLAB_PRESETS = [
   {id:"flyer-plain", name:"Plain event flyer", blurb:"A dull flyer with everything the same size, centered and crowded. Redesign it.",
@@ -49,5 +52,44 @@ window.DLAB_PRESETS = [
       {id:"b7", kind:"shape", x:20, y:740, w:350, h:52, fill:"#9a9a9a", shape:"pill", radius:26},
       {id:"b8", kind:"text", x:20, y:755, w:350, text:"Reserve", font:"inter", weight:400, size:16, lh:1.3, color:"#f0f0f0", align:"center"},
       {id:"b9", kind:"text", x:20, y:802, w:350, text:"Cancel", font:"inter", weight:400, size:14, lh:1.3, color:"#9a9a9a", align:"center"}
+    ]}},
+  {id:"card-messy", name:"Messy business card", blurb:"Mixed alignments, uneven gaps, text jammed against the edges, and five typefaces. Fix it.",
+    doc:{fmt:"card", w:252, h:144, bg:"#ffffff", grid:{cols:4, gutter:8, margin:14, rows:4, baseline:6}, blocks:[
+      {id:"b1", kind:"text", x:30, y:5, w:192, text:"Rosa Delgado", font:"bodoni", weight:700, size:15, lh:1.2, color:"#222222", align:"center"},
+      {id:"b2", kind:"text", x:92, y:29, w:156, text:"Bicycle repair and restoration", font:"pacifico", weight:400, size:9, lh:1.3, color:"#333333", align:"right"},
+      {id:"b3", kind:"text", x:44, y:70, w:150, text:"Spoke & Chain, 18 Harbor Street", font:"zillaslab", weight:400, size:8, lh:1.3, color:"#222222", align:"left"},
+      {id:"b4", kind:"text", x:4, y:112, w:110, text:"rosa@example.com", font:"jost", weight:400, size:7, lh:1.3, color:"#444444", align:"left"},
+      {id:"b5", kind:"text", x:140, y:127, w:108, text:"+1 555 0142", font:"inter", weight:600, size:11, lh:1.2, color:"#222222", align:"right"}
+    ]}},
+  {id:"poster-messy", name:"Flat centered poster", blurb:"Every line centered and the same size, so nothing leads. Give it hierarchy.",
+    doc:{fmt:"a4", w:595, h:842, bg:"#ffffff", grid:{cols:6, gutter:12, margin:36, rows:8, baseline:12}, blocks:[
+      {id:"b1", kind:"text", x:36, y:250, w:523, text:"Night Market by the River", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b2", kind:"text", x:36, y:292, w:523, text:"Friday, August 21", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b3", kind:"text", x:36, y:334, w:523, text:"6 p.m. to 11 p.m.", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b4", kind:"text", x:36, y:376, w:523, text:"Riverside Park, East Gate", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b5", kind:"text", x:36, y:418, w:523, text:"Street food from 30 stalls", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b6", kind:"text", x:36, y:460, w:523, text:"Live music and a lantern walk", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b7", kind:"text", x:36, y:502, w:523, text:"Free entry · Everyone welcome", font:"inter", weight:400, size:18, lh:1.3, color:"#333333", align:"center"},
+      {id:"b8", kind:"icon", x:285, y:544, w:24, h:24, icon:"moon", fill:"#333333"}
+    ]}},
+  {id:"screen-cluttered", name:"Cluttered app screen", blurb:"A booking screen where a loud photo, a badge and a big orange button all beat Reserve. Make Reserve the focal point.",
+    doc:{fmt:"phone", w:390, h:844, bg:"#ffffff", grid:{cols:4, gutter:16, margin:20, rows:12, baseline:8}, blocks:[
+      {id:"b1", kind:"shape", x:0, y:0, w:390, h:88, fill:"#1d3b3a", shape:"rect", radius:0},
+      {id:"b2", kind:"text", x:20, y:46, w:260, text:"Lantern Noodle Bar", font:"inter", weight:700, size:20, lh:1.2, color:"#ffffff", align:"left"},
+      {id:"b3", kind:"icon", x:322, y:40, w:32, h:32, icon:"bell", fill:"#f2b84b"},
+      {id:"b4", kind:"image", x:0, y:88, w:390, h:250, src:"gen:mosaic:5", pal:["#f2b84b","#e03131","#1c7ed6","#2f9e44","#f76707"], radius:0},
+      {id:"b5", kind:"shape", x:250, y:290, w:120, h:120, fill:"#c92a2a", shape:"ellipse"},
+      {id:"b6", kind:"text", x:258, y:328, w:104, text:"20% OFF", font:"inter", weight:800, size:22, lh:1.1, color:"#ffffff", align:"center"},
+      {id:"b7", kind:"text", x:20, y:360, w:220, text:"Book a table", font:"inter", weight:600, size:20, lh:1.2, color:"#222222", align:"left"},
+      {id:"b8", kind:"text", x:20, y:428, w:350, text:"Open today until 10 p.m. · 0.4 miles away · Noodles, dumplings, vegetarian dishes", font:"inter", weight:400, size:14, lh:1.4, color:"#555555", align:"left"},
+      {id:"b9", kind:"icon", x:20, y:490, w:44, h:44, icon:"heart", fill:"#e03131"},
+      {id:"b10", kind:"icon", x:80, y:490, w:44, h:44, icon:"chat", fill:"#1c7ed6"},
+      {id:"b11", kind:"icon", x:140, y:490, w:44, h:44, icon:"star", fill:"#e8590c"},
+      {id:"b12", kind:"text", x:20, y:552, w:350, text:"Date: Friday, June 12\nTime: 7:30 p.m.\nPeople: 2", font:"inter", weight:400, size:15, lh:1.6, color:"#222222", align:"left"},
+      {id:"b13", kind:"shape", x:20, y:650, w:350, h:64, fill:"#f59f00", shape:"pill"},
+      {id:"b14", kind:"text", x:20, y:670, w:350, text:"ORDER DELIVERY INSTEAD", font:"inter", weight:800, size:18, lh:1.3, color:"#1d1410", align:"center"},
+      {id:"b15", kind:"shape", x:20, y:740, w:150, h:44, fill:"#eeeeee", shape:"pill"},
+      {id:"b16", kind:"text", x:20, y:752, w:150, text:"Reserve", font:"inter", weight:400, size:15, lh:1.3, color:"#5f5f5f", align:"center"},
+      {id:"b17", kind:"text", x:190, y:752, w:180, text:"Cancel", font:"inter", weight:400, size:15, lh:1.3, color:"#5f5f5f", align:"center"}
     ]}}
 ];
