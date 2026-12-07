@@ -348,3 +348,40 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-vcmp .dl-ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .dl-vcmp h2{margin:0}
 .dl-wipe .tag{max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* d1u4–d1u6 lab fixes (Dec 2026): "just under" contrast note */
+.dl-under{margin:0;padding:8px 10px;border-radius:10px;background:var(--badTint,rgba(200,40,30,.1));color:var(--bad)}
+/* the Color Studio palette editor: lock badges, Add my own colors, Change this color, Use the wheel again */
+.dl-sw{position:relative}
+.dl-sw .lk{position:absolute;top:6px;right:6px;font-size:13px;line-height:1;filter:drop-shadow(0 0 2px rgba(255,255,255,.8))}
+.dl-swatches.many .dl-sw b{font-size:9.5px}
+.dl-addrow{align-items:center}
+.dl-addf,.dl-edit{display:grid;gap:8px;padding:10px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg)}
+.dl-addf .dl-pin,.dl-edit .dl-pin{flex-wrap:wrap;align-items:center}
+.dl-addf input[type=color],.dl-edit input[type=color]{width:44px;height:40px;min-height:40px;padding:2px;border-radius:10px}
+.dl-addf input[type=text],.dl-edit input[type=text]{width:8.5em;flex:0 1 auto}
+.dl-addf p,.dl-edit p{margin:0}
+.dl-ownbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dl-chips button[aria-disabled="true"],#c-rand[aria-disabled="true"]{opacity:.45}
+.dl-hd.lock{outline:2px dashed var(--ink);outline-offset:1px}
+.dl-hd.lock::after{content:"🔒";position:absolute;left:50%;top:-16px;transform:translateX(-50%);font-size:11px;line-height:1}
+.dl-hd.own{width:30px;height:30px}
+/* Poster Desk: labeled layer buttons, Edit text / shape-behind links, italic note */
+.dl-lyb{flex-wrap:wrap;gap:6px}
+.dl-lyb .btn{white-space:nowrap}
+.dl-kids{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 2px}
+.dl-itnote{margin:0}
+.dl-from{display:grid;gap:4px;margin-top:6px;padding:10px 12px;border:1.5px dashed var(--line);border-radius:12px}
+.dl-fromsel{display:grid;gap:4px}
+.dl-fromsel select{min-width:0;width:100%;min-height:44px;font:inherit;font-size:.95em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-from p{margin:0}
+/* Type Studio: units (px / pt), Hide group labels, and the preview copy that stays at the top on phones */
+.dl-units{display:grid;gap:4px;margin-bottom:6px}
+.dl-units .seg3 button{min-height:40px}
+.dl-units p{margin:0}
+.dl-hiderow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.dl-fontstrip.nocls .cl{visibility:hidden}
+.dl-peek{position:fixed;left:0;right:0;z-index:15;background:var(--dl-paper);border-bottom:1.5px solid var(--line);box-shadow:0 6px 14px rgba(0,0,0,.14);padding:6px 16px 8px;max-height:34vh;overflow:hidden}
+.dl-peek[hidden]{display:none}
+.dl-peekl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
+.dl-peek .dl-preview{transition:none;max-width:100%}
+@media (min-width:900px){ .dl-peek{display:none!important} }
