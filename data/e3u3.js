@@ -235,7 +235,7 @@ ICA.addUnit({
               list:[
                 "Say the chant once a day for a week.",
                 "Each time you learn a new verb, say its dictionary form, ます-form and て-form together: [買]{か}う, [買]{か}います, [買]{か}って.",
-                "Check forms in a dictionary that lists them. Jisho.org has a “Show inflections” button on verb entries, and the [Online Japanese Accent Dictionary (OJAD)](https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/pages/home), hosted by the University of Tokyo, lists the conjugated forms of verbs, with audio for each form. You can use both without an account.",
+                "Check forms in a dictionary that lists them. Jisho.org has a “Show inflections” button on verb entries, and the [Online Japanese Accent Dictionary (OJAD)](https://www.gavo.t.u-tokyo.ac.jp/ojad/eng/pages/home), hosted by the University of Tokyo, lists 12 conjugated forms of each verb and adjective (about 3,500 words), with recorded audio for each form. You can use both without an account.",
                 "When you read Japanese, notice the て-forms. Work backwards to the dictionary form: [読]{よ}んで could come from a verb ending in む, ぶ or ぬ, and with the kanji [読]{よ}, only [読]{よ}む exists. (Written in kana, よんで could also be [呼]{よ}んで, from [呼]{よ}ぶ, call: the kanji or the context tells you which.)"
               ]
             },

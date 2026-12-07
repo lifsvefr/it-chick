@@ -2063,7 +2063,7 @@ ICA.addUnit({
           {h:"Free audio"},
           {
             list:[
-              "**OJAD (Online Japanese Accent Dictionary)**, hosted by the University of Tokyo: free on the web. It plays recordings of verbs and adjectives in many forms, and its **Suzuki-kun** tool draws the predicted pitch line for any sentence you type. Which words have recordings can change, so check on the site.",
+              "**OJAD (Online Japanese Accent Dictionary)**, hosted by the University of Tokyo: free on the web. It shows Tokyo pitch accent. About 3,500 verbs and adjectives have recorded audio (a male and a female speaker) in 12 conjugated forms each; about 9,000 nouns show accent marks only, without audio. Its separate **Suzuki-kun** tool reads any text you type with synthesized speech and shows its predicted pitch line.",
               "**IRODORI**, the Japan Foundation’s course *Japanese for Life in Japan*: you can download its textbooks and MP3 audio from its website for free. It has natural conversations from beginner level. Lessons 1 and 2 of the Starter book have hiragana and katakana charts to listen to and repeat.",
               "**HIRAGANA / KATAKANA Memory Hint** apps (Japan Foundation) and the hiragana chart in **Tae Kim’s Guide** play the sound of each kana."
             ]
@@ -2308,7 +2308,7 @@ ICA.addUnit({
         {table:[["Sound","What to do","Example"],["う *u*","Lips relaxed, not pushed forward","くつ (*kutsu*, shoes)"],["ふ *fu*","Blow through nearly closed lips","ふね (*fune*, ship)"],["ら row","One quick tongue tap behind the top teeth","さくら (*sakura*)"],["ん before m, b, p","Sounds like *m*","さんぽ (*sanpo*, walk)"],["ん before k, g","Sounds like “ng”","ぎんこう (*ginkō*, bank)"],["Small っ","Hold the next consonant for one beat","きって (*kitte*, stamp)"]]},
         "**Whispered vowels.** In standard Tokyo speech, い and う are often whispered (devoiced) between or after voiceless sounds such as k, s, t, h and p: です sounds like “dess”, すき like “ski”. How much speakers do this varies by region and speed.",
         "**Voiced sounds.** The marks ゛ and ゜ turn k→g, s→z, t→d, h→b and h→p. じ/ぢ (*ji*) and ず/づ (*zu*) sound the same in standard Japanese.",
-        "**More listening.** Beyond the app’s own audio, use free sources such as OJAD (verbs and adjectives with recordings), the IRODORI course audio, or kana apps with sound. Copy rhythm first, then melody.",
+        "**More listening.** Beyond the app’s own audio, use free sources such as OJAD (recordings of verbs and adjectives; nouns have accent marks only), the IRODORI course audio, or kana apps with sound. Copy rhythm first, then melody.",
         "**Particles with old spellings.** は, へ and を as particles are said *wa*, *e* and *o*. This is a spelling rule, not a sound rule: inside other words は and へ keep the sounds *ha* and *he*.",
         "**Rhythm.** Give ん, small っ and each half of a long vowel a full beat. Many learners shorten these; tapping a finger for each beat while speaking is a quick fix."
       ],
@@ -2367,7 +2367,7 @@ ICA.addUnit({
         "The number is the mora **after which** the pitch drops; [0] means no drop. A two-mora word marked [2] is *odaka*: the drop comes after the last mora, so you hear it on the particle.",
         "In standard Tokyo Japanese a word said on its own usually starts low and rises at the second mora unless the first mora is accented; after the drop, everything stays low. A word has at most one drop.",
         "**Heiban and odaka words sound alike on their own.** はな ([花]{はな}, flower) and はな ([鼻]{はな}, nose) are both low–high; with が, [花]{はな}が drops on が and [鼻]{はな}が stays high.",
-        "**Free tools:** OJAD (University of Tokyo) plays verbs and adjectives in many forms and draws predicted pitch for sentences with its Suzuki-kun tool. Many Japanese dictionaries show accent numbers.",
+        "**Free tools:** OJAD (University of Tokyo) shows Tokyo pitch accent, with recordings of about 3,500 verbs and adjectives in 12 forms each (nouns have accent marks only, no audio); its Suzuki-kun tool reads any sentence with synthesized speech and shows the predicted pitch. Many Japanese dictionaries show accent numbers.",
         "**How to practice.** Listen first, then shadow: say a sentence straight after a recording, copying its melody. Draw high and low dots over new words in your notes. Don’t worry about every word; patterns become familiar with listening."
       ],
       pro:[

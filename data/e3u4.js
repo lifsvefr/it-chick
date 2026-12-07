@@ -2719,6 +2719,7 @@ ICA.addUnit({
         "The test is usually held twice a year, on a Sunday in early July and early December. Exact dates are set each year by the organizers. Check [jlpt.jp](https://www.jlpt.jp/e/) for the next dates before you plan.",
         "As of late 2026, Japan’s government is considering more test sessions a year and an online option; nothing has been decided.",
         "Not every city holds both tests: some cities outside Japan hold only one of the two. Outside Japan, you apply through the local host institution for your city, listed on jlpt.jp. Applications close months before the test date, and each city sets its own period, so check the deadline for your city early. Details such as test times have changed before, so always check jlpt.jp for your own test.",
+        {warn:"In late November 2026 jlpt.jp was “temporarily suspended due to ongoing maintenance”. If it doesn’t open, try again later, email the Japan Foundation (jlptinfo@jpf.go.jp) or ask your local host institution; for a test in Japan, the JEES site (info.jees-jlpt.jp) has the details."},
         {warn:"There are no official word or kanji lists. Any “complete N5 list” is an estimate. Use lists as a guide, and spend time reading and listening as well."},
         {h:"Your turn 2"},
         "Plan your own test in your notes: (a) which month you would aim for; (b) where you would check the date and the application deadline for your city; (c) two things you would do in the month before the test. A model answer is at the start of the next part."
@@ -2862,7 +2863,7 @@ ICA.addUnit({
     tasks:[
       {t:"Try official JLPT N5 sample questions",
        how:[
-         "Go to jlpt.jp, choose “Let’s Try Sample Questions!”, then N5. One sample question is shown for each type of test item.",
+         "Go to jlpt.jp, choose “Let’s Try Sample Questions!”, then N5. One sample question is shown for each type of test item. (If the site doesn’t open, do this step later.)",
          "Try the vocabulary items (kanji reading and orthography) first.",
          "Note which question types felt easy and which you need to practice."
        ],
@@ -3268,7 +3269,8 @@ ICA.addUnit({
         "The [[jlpt|JLPT]] ([日本語能力試験]{にほんごのうりょくしけん}) is a Japanese test for people whose first language is not Japanese. It has five levels: [[jlpt-n5|N5]] is the easiest and N1 the hardest. The official summary for N5 is “the ability to understand some basic Japanese”.",
         "It is a paper test with multiple-choice answers. There is no speaking or writing section. It is usually held twice a year, on a Sunday in early July and early December; the exact dates are set each year and posted on jlpt.jp. Some cities outside Japan hold only one of them.",
         "The JLPT publishes no official lists of words or kanji, so every N5 list is an estimate. The official sample questions on jlpt.jp are free and show what each kind of question looks like.",
-        {key:"Five levels, two dates a year, no official lists: check jlpt.jp for your own test."}
+        {key:"Five levels, two dates a year, no official lists: check jlpt.jp for your own test."},
+        "In late November 2026 jlpt.jp was “temporarily suspended due to ongoing maintenance”. If it doesn’t open, try again later, email the Japan Foundation (jlptinfo@jpf.go.jp) or ask your local host institution; for a test in Japan, the JEES site (info.jees-jlpt.jp) has the details."
       ],
       builder:[
         {table:[
@@ -3828,7 +3830,7 @@ ICA.addUnit({
      options:[
        {t:"Twice a year, in July and December",
         ok:true,
-        why:"The exact dates are set each year and posted on jlpt.jp. Some cities outside Japan hold only one of the two sessions."},
+        why:"The exact dates are set each year by the organizers. Some cities outside Japan hold only one of the two sessions."},
        {t:"Every month, online", why:"The JLPT is a paper test held on fixed dates, not monthly."},
        {t:"Once a year, in April", why:"It is usually held in July and December."},
        {t:"Whenever you book it, at a test center", why:"There are fixed dates, and you apply well in advance through your local host institution."}

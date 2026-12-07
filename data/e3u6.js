@@ -1769,7 +1769,7 @@ ICA.addUnit({
         {
           book:"taekim",
           where:"Essential Grammar, “Conditionals” (the page is headed “How to say ‘if’ in Japanese”; sections “Expressing natural consequence using 「と」” and “General conditionals using 「ば」”)",
-          note:"Tae Kim’s explanation of the four conditionals. He describes ば as focusing on the condition and たら on the result, and suggests learners treat them as near-equals with verbs and い-adjectives."
+          note:"Tae Kim’s explanation of the four conditionals. He says ば “focuses on the conditional part” and たら “focuses on what happens after the condition”."
         }
       ]
     },
@@ -2092,7 +2092,7 @@ ICA.addUnit({
         {
           book:"taekim",
           where:"Essential Grammar, “Conditionals” (the page is headed “How to say ‘if’ in Japanese”; sections “Past conditional using 「たら(ば)」” and “Contextual conditionals using 「なら(ば)」”)",
-          note:"Tae Kim’s explanation of the four conditionals. He describes ば as focusing on the condition and たら on the result, and suggests learners treat them as near-equals with verbs and い-adjectives."
+          note:"Tae Kim’s explanation of the four conditionals. He says ば “focuses on the conditional part” and たら “focuses on what happens after the condition”."
         }
       ]
     },
@@ -2371,7 +2371,7 @@ ICA.addUnit({
         {
           book:"taekim",
           where:"Essential Grammar, “Conditionals” (the page is headed “How to say ‘if’ in Japanese”; section “How does 「もし」 fit into all of this?”)",
-          note:"Tae Kim’s explanation of the four conditionals. He describes ば as focusing on the condition and たら on the result, and suggests learners treat them as near-equals with verbs and い-adjectives."
+          note:"Tae Kim’s explanation of the four conditionals. He says ば “focuses on the conditional part” and たら “focuses on what happens after the condition”."
         }
       ]
     },
@@ -4647,7 +4647,7 @@ ICA.addUnit({
         ],
         pro:[
           "**Where the forms come from.** ば attaches to the form school grammar calls the [仮定形]{かていけい}, which descends from the classical [已然形]{いぜんけい}. In Classical Japanese, [已然形]{いぜんけい} + ば meant “because” or “when”, and the [未然形]{みぜんけい} + ば meant “if”; modern ば took over the “if” meaning. たら comes from たらば (the old auxiliary たり), and なら from ならば (the copula なり). ならば and たらば survive as formal variants.",
-          "**Describing the differences.** Grammars agree on the limits above but describe the core meanings in different words. Tae Kim, for example, says ば focuses on the condition and たら on the result, and that learners can treat them as nearly the same with verbs and い-adjectives. Corpus work finds that なら is used most for hypothetical conditions and, with nouns, often as a topic marker (“if it’s X…”) (Nara 2020).",
+          "**Describing the differences.** Grammars agree on the limits above but describe the core meanings in different words. Tae Kim, for example, says ば “focuses on the conditional part” and たら “focuses on what happens after the condition”. Corpus work finds that なら is used most for hypothetical conditions and, with nouns, often as a topic marker (“if it’s X…”) (Nara 2020).",
           "**Counterfactuals and regret.** ～ばよかった and ～たらよかった (I should have…), ～ば／～たら…のに (if only…): もっと[早]{はや}く[出]{で}れば[間]{ま}に[合]{あ}ったのに.",
           "**Patterns built on conditionals.** ～ばいい／～たらいい／～といい (you should, it would be good to), ～たらどうですか (how about…?), ～ないと (warning: [早]{はや}くしないと[遅]{おく}れるよ; also “must”, see {{must-and-dont-have-to}}), ～ば～ほど (N3: the more…, the more…: [練習]{れんしゅう}すればするほど[上手]{じょうず}になる), and casual ～んだったら for なら.",
           "**Narrative と.** In stories, ～と、～た moves the action on: [部屋]{へや}に[入]{はい}ると、[電話]{でんわ}が[鳴]{な}った (As I entered the room, the phone rang). This is common in novels and less common in conversation, where たら is preferred.",

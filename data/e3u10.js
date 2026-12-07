@@ -26,7 +26,7 @@ ICA.addUnit({
     },
     {
       book:"imabi",
-      where:"Lessons 149, 223, 260, 262, 272, 334, 343 and 361 (～とおりに, ～に関して, ～に違いない, ～て以来, ～にかけて, わりに・にしては, ～を中心に, ～ついでに)",
+      where:"The lessons on ～とおりに, ～に関して, ～に違いない, ～て以来 (“After II”), ～にかけて (“Span”), わりに・にしては (第334課), ～を中心に and ～ついでに (“Incidental”)",
       note:"For Lessons 4, 5 and 11 to 13. Detailed and advanced: look up one pattern at a time."
     },
     {
@@ -1180,7 +1180,7 @@ ICA.addUnit({
           note:"Background: ～ばかり, とたん and ながら, other ways of placing actions in time. Tae Kim doesn’t cover ～たびに, ～[最中]{さいちゅう}に or ～て以来; this lesson does."
         },
         {book:"taekim", where:"Special Expressions, “Time-specific actions”, section “Express what occurred immediately after with 「とたん」”"},
-        {book:"imabi", where:"第262課 “After II” (～て以来)", note:"For reference when you want more examples."}
+        {book:"imabi", where:"Lesson “After II” (～て以来)", note:"For reference when you want more examples."}
       ],
       hook:{
         q:"In a sweet shop you see the label 「[最中]{もなか}」. In a sentence like 「[会議]{かいぎ}の[最中]{さいちゅう}に電話が[鳴]{な}った」, the same two kanji are read さいちゅう. What is a もなか?",
@@ -3740,7 +3740,7 @@ ICA.addUnit({
       read:[
         {book:"taekim", where:"Special Expressions, “Expressing a lack of change” (「まま」 and 「っぱなし」)"},
         {book:"taekim", where:"Special Expressions, “More negative verbs”, section “Doing something without doing something else” (～ずに)"},
-        {book:"imabi", where:"第149課 “～とおりに”", note:"Detailed and advanced: read the sections you need and skip the rest."}
+        {book:"imabi", where:"Lesson “～とおりに”", note:"Detailed and advanced: read the sections you need and skip the rest."}
       ],
       hook:{
         q:"At the door of a small clinic you see this sign: 「[靴]{くつ}のままお入りください。」 What should you do?",
@@ -4154,7 +4154,7 @@ ICA.addUnit({
       minutes:55,
       read:[
         {book:"taekim", where:"Special Expressions, “Expressing Amounts”, section on 「しか」 (“Indication that there’s nothing else”)"},
-        {book:"imabi", where:"第260課 “No Doubt that: ～に違いない & ～に相違ない”", note:"Detailed and advanced: read the sections you need and skip the rest."}
+        {book:"imabi", where:"Lesson “No Doubt that: ～に違いない & ～に相違ない”", note:"Detailed and advanced: read the sections you need and skip the rest."}
       ],
       hook:{
         q:"It’s time for dinner, but Sōta keeps his eyes shut on the sofa. His mother laughs: 「[寝]{ね}たふりをしてもだめよ。」 What is Sōta doing?",
@@ -4481,12 +4481,12 @@ ICA.addUnit({
       read:[
         {
           book:"imabi",
-          where:"第223課 “About: ～について, ～に関して, & ～をめぐって”",
+          where:"Lesson “About: ～について, ～に関して, & ～をめぐって”",
           note:"Detailed and advanced: read the sections on the pattern you want and skip the rest."
         },
         {
           book:"imabi",
-          where:"第272課 “Span” (～にかけて), 第343課 (～を中心に（して）) and 第361課 “Incidental” (～ついでに)",
+          where:"Lessons “Span” (～にかけて), the lesson on ～を中心に（して）, and “Incidental” (～ついでに)",
           note:"For reference when you want more examples of one pattern."
         }
       ],
@@ -5550,7 +5550,7 @@ ICA.addUnit({
       sources:[
         {t:"Tae Kim’s Guide to Learning Japanese: Expressing a lack of change (まま, っぱなし)", url:"https://guidetojapanese.org/learn/grammar/nochange"},
         {t:"Tae Kim’s Guide to Learning Japanese: More negative verbs (～ず, ～ずに)", url:"https://guidetojapanese.org/learn/grammar/negativeverbs2"},
-        {t:"IMABI, 第260課: No Doubt that: ～に違いない & ～に相違ない", url:"https://imabi.org/no-doubt-that/"}
+        {t:"IMABI: No Doubt that: ～に違いない & ～に相違ない", url:"https://imabi.org/no-doubt-that/"}
       ],
       checked:"2026-11"
     },
@@ -5636,7 +5636,7 @@ ICA.addUnit({
       ],
       sources:[
         {t:"Tae Kim’s Guide to Learning Japanese: Time-specific actions (とたん)", url:"https://guidetojapanese.org/learn/grammar/timeactions"},
-        {t:"IMABI, 第223課: About: ～について, ～に関して, & ～をめぐって", url:"https://imabi.org/about-2/"},
+        {t:"IMABI: About: ～について, ～に関して, & ～をめぐって", url:"https://imabi.org/about-2/"},
         {
           t:"IMABI, 第334課: Considering…: わりに（は） & にしては",
           url:"https://imabi.org/considering-%e3%82%8f%e3%82%8a%e3%81%ab%ef%bc%88%e3%81%af%ef%bc%89-%e3%81%ab%e3%81%97%e3%81%a6%e3%81%af/"
