@@ -1,0 +1,1360 @@
+/* IT CHICK Academy · Design Lab (labs/design.html)
+   Four studios: Color, Type, Layout and the Poster Desk (Layout with starting documents and a before/after wipe).
+   Work is saved per task in IndexedDB on this device (last 10 versions + one ★ best); nothing is uploaded.
+   Lesson links: #tool=…&task=…&p=…&r=…&t=…&x=…&xl=…&c=…&s=… (see designLink() in shared/engine.js).
+   Plain ES5 like the rest of the site, so it runs on older phones and tablets. */
+(function(){
+"use strict";
+var DL = window.DL = {};
+var esc = ICA.esc, md = ICA.md;
+function $(id){ return document.getElementById(id); }
+function qa(s, el){ return Array.prototype.slice.call((el || document).querySelectorAll(s)); }
+function clamp(v, a, b){ return v < a ? a : v > b ? b : v; }
+function r1(v){ return Math.round(v * 10) / 10; }
+function prng(seed){ var a = seed >>> 0; return function(){ a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function uid(){ return "b" + Date.now().toString(36).slice(-4) + Math.floor(Math.random() * 1296).toString(36); }
+function paras(t){ return String(t || "").split(/\n\s*\n/).filter(function(x){ return x.trim(); }).map(function(x){ return "<p>" + md(x.trim()) + "</p>"; }).join(""); }
+function when(ts){ try { return new Date(ts).toLocaleString("en-US", {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); } catch(e){ return new Date(ts).toDateString(); } }
+var RMQ = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+function reduced(){ return !!(RMQ && RMQ.matches) || lst().motion === "off"; }
+function lst(){ var s = ICA.load(); s.labs = s.labs || {}; var L = s.labs.design = s.labs.design || {}; L.tasks = L.tasks || {}; L.palettes = L.palettes || []; L.view = L.view || {}; return L; }
+function css(name){ try { return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || "#888"; } catch(e){ return "#888"; } }
+function toast(m){ if (ICA.toast) ICA.toast(m); }
+function buzz(){ try { if (navigator.vibrate && !reduced()) navigator.vibrate(6); } catch(e){} }
+
+/* =====================================================================
+   COLOR MATH
+   ===================================================================== */
+function hex2rgb(h){ h = String(h || "").trim().replace(/^#/, ""); if (/^[0-9a-f]{3}$/i.test(h)) h = h.replace(/./g, "$&$&"); if (!/^[0-9a-f]{6}$/i.test(h)) return null; var n = parseInt(h, 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+function rgb2hex(c){ return "#" + c.map(function(x){ x = clamp(Math.round(x), 0, 255); return (x < 16 ? "0" : "") + x.toString(16); }).join(""); }
+function hsv2rgb(h, s, v){ s /= 100; v /= 100; function f(n){ var k = (n + h / 60) % 6; return (v - v * s * Math.max(0, Math.min(k, 4 - k, 1))) * 255; } return [f(5), f(3), f(1)]; }
+function hueOf(r, g, b, mx, d){ var h = 0; if (d){ if (mx === r) h = ((g - b) / d) % 6; else if (mx === g) h = (b - r) / d + 2; else h = (r - g) / d + 4; h *= 60; if (h < 0) h += 360; } return h; }
+function rgb2hsv(c){ var r = c[0] / 255, g = c[1] / 255, b = c[2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; return [hueOf(r, g, b, mx, d), mx ? d / mx * 100 : 0, mx * 100]; }
+function rgb2hsl(c){ var r = c[0] / 255, g = c[1] / 255, b = c[2] / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn, l = (mx + mn) / 2; return [hueOf(r, g, b, mx, d), d ? d / (1 - Math.abs(2 * l - 1)) * 100 : 0, l * 100]; }
+function hsl2rgb(h, s, l){ s /= 100; l /= 100; var a = s * Math.min(l, 1 - l); function f(n){ var k = (n + h / 30) % 12; return (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))) * 255; } return [f(0), f(8), f(4)]; }
+function rnd3(c){ return [Math.round(c[0]), Math.round(c[1]), Math.round(c[2])]; }
+/* WCAG 2.x relative luminance and contrast ratio (https://www.w3.org/TR/WCAG22/#dfn-relative-luminance).
+   WCAG's text gives 0.03928 as the linear-segment threshold, the sRGB standard 0.04045: no 8-bit value falls between them, so results are identical. */
+function lin(v){ v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }
+function unlin(v){ v = clamp(v, 0, 1); return 255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055); }
+function lum(c){ return 0.2126 * lin(c[0]) + 0.7152 * lin(c[1]) + 0.0722 * lin(c[2]); }
+function contrast(a, b){ if (typeof a === "string") a = hex2rgb(a); if (typeof b === "string") b = hex2rgb(b); var A = lum(a), B = lum(b); return (Math.max(A, B) + 0.05) / (Math.min(A, B) + 0.05); }
+/* the text color closest in lightness (same hue and saturation, HSL) that reaches the target ratio on this background */
+function nearestPass(fg, bg, target){
+  var f = hex2rgb(fg), b = hex2rgb(bg); if (!f || !b) return null;
+  if (contrast(f, b) >= target) return rgb2hex(f);
+  var hsl = rgb2hsl(f);
+  for (var d = 0.5; d <= 100; d += 0.5){
+    for (var k = 0; k < 2; k++){ var l = hsl[2] + (k ? d : -d); if (l < 0 || l > 100) continue; var c = rnd3(hsl2rgb(hsl[0], hsl[1], l)); if (contrast(c, b) >= target) return rgb2hex(c); }
+  }
+  return contrast([0, 0, 0], b) >= contrast([255, 255, 255], b) ? "#000000" : "#ffffff";
+}
+/* Color-vision deficiency simulation.
+   Matrices: Machado, Oliveira & Fernandes (2009), "A Physiologically-based Model for Simulation of Color Vision Deficiency",
+   IEEE Transactions on Visualization and Computer Graphics 15(6): 1291–1298, severity 1.0 (dichromacy), applied to linear RGB.
+   Achromatopsia: the relative luminance (sRGB / Rec. 709 weights) shown as gray. */
+var CVD = {
+  protan:[0.152286, 1.052583, -0.204868, 0.114503, 0.786281, 0.099216, -0.003882, -0.048116, 1.051998],
+  deutan:[0.367322, 0.860646, -0.227968, 0.280085, 0.672501, 0.047413, -0.011820, 0.042940, 0.968881],
+  tritan:[1.255528, -0.076749, -0.178779, -0.078411, 0.930809, 0.147602, 0.004733, 0.691367, 0.303900]
+};
+function simulate(c, type){
+  if (typeof c === "string") c = hex2rgb(c);
+  if (!c || !type || type === "none") return c;
+  var r = lin(c[0]), g = lin(c[1]), b = lin(c[2]);
+  if (type === "achroma"){ var y = unlin(0.2126 * r + 0.7152 * g + 0.0722 * b); return [y, y, y]; }
+  var m = CVD[type]; if (!m) return c;
+  return [unlin(m[0] * r + m[1] * g + m[2] * b), unlin(m[3] * r + m[4] * g + m[5] * b), unlin(m[6] * r + m[7] * g + m[8] * b)];
+}
+function simHex(h, t){ return rgb2hex(simulate(h, t)); }
+function rgb2lab(c){
+  var r = lin(c[0]), g = lin(c[1]), b = lin(c[2]);
+  var x = (r * 0.4124 + g * 0.3576 + b * 0.1805) / 0.95047, y = r * 0.2126 + g * 0.7152 + b * 0.0722, z = (r * 0.0193 + g * 0.1192 + b * 0.9505) / 1.08883;
+  function f(t){ return t > 0.008856 ? Math.pow(t, 1 / 3) : 7.787 * t + 16 / 116; }
+  var fx = f(x), fy = f(y), fz = f(z); return [116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)];
+}
+/* palette from a photo: k-means++ in CIELAB on a small copy of the image; returns the cluster colors, biggest first */
+function kmeans(px, k){
+  var n = px.length; if (!n) return [];
+  var rng = prng(42), labs = px.map(function(p){ return rgb2lab(p); }), cent = [labs[Math.floor(rng() * n)].slice()], i, j, d, best;
+  function dist(a, b){ var x = a[0] - b[0], y = a[1] - b[1], z = a[2] - b[2]; return x * x + y * y + z * z; }
+  var D = new Float64Array(n);
+  while (cent.length < k){
+    var sum = 0; for (i = 0; i < n; i++){ best = Infinity; for (j = 0; j < cent.length; j++){ d = dist(labs[i], cent[j]); if (d < best) best = d; } D[i] = best; sum += best; }
+    if (!sum) break; var t = rng() * sum; for (i = 0; i < n; i++){ t -= D[i]; if (t <= 0) break; } cent.push(labs[Math.min(i, n - 1)].slice());
+  }
+  var asg = new Int32Array(n).fill(-1), it, ch;
+  for (it = 0; it < 20; it++){
+    ch = 0;
+    for (i = 0; i < n; i++){ best = Infinity; var bj = 0; for (j = 0; j < cent.length; j++){ d = dist(labs[i], cent[j]); if (d < best){ best = d; bj = j; } } if (asg[i] !== bj){ asg[i] = bj; ch++; } }
+    var acc = cent.map(function(){ return [0, 0, 0, 0]; });
+    for (i = 0; i < n; i++){ var a = acc[asg[i]]; a[0] += labs[i][0]; a[1] += labs[i][1]; a[2] += labs[i][2]; a[3]++; }
+    cent = cent.map(function(c, q){ var a = acc[q]; return a[3] ? [a[0] / a[3], a[1] / a[3], a[2] / a[3]] : c; });
+    if (!ch) break;
+  }
+  var out = cent.map(function(){ return [0, 0, 0, 0]; });
+  for (i = 0; i < n; i++){ var o = out[asg[i]]; o[0] += px[i][0]; o[1] += px[i][1]; o[2] += px[i][2]; o[3]++; }
+  return out.filter(function(o){ return o[3]; }).sort(function(a, b){ return b[3] - a[3]; }).map(function(o){ return rgb2hex([o[0] / o[3], o[1] / o[3], o[2] / o[3]]); });
+}
+function inkOn(hex){ return contrast(hex, "#111111") >= contrast(hex, "#ffffff") ? "#111111" : "#ffffff"; }
+DL.contrast = contrast; DL.nearestPass = nearestPass; DL.simulate = simHex; DL.kmeans = kmeans; DL.hex2rgb = hex2rgb;
+
+/* =====================================================================
+   FONTS: self-hosted OFL faces in ../fonts/ (credits: fonts/CREDITS.txt). Registered only when the Type, Layout or
+   Poster studio opens, and each file downloads only when something uses it.
+   ===================================================================== */
+var FONTS = [
+  {id:"ebgaramond", name:"EB Garamond", cls:"Old-style serif", kind:"serif", w:[400, 800], files:[["ebgaramond-var.woff2", "400 800"], ["ebgaramond-italic-var.woff2", "400 800", "italic"]], fb:"Georgia, serif", about:"Based on type cut by Claude Garamont in the 1500s. The thick and thin strokes differ only a little, and the curves lean as if drawn with a broad pen. Warm and bookish."},
+  {id:"baskervville", name:"Baskervville", cls:"Transitional serif", kind:"serif", w:[400, 700], files:[["baskervville-var.woff2", "400 700"]], fb:"Georgia, serif", about:"A revival of John Baskerville’s type from the 1700s: more upright curves and sharper thick–thin contrast than old-style faces."},
+  {id:"bodoni", name:"Bodoni Moda", cls:"Modern (high-contrast) serif", kind:"serif", w:[400, 900], files:[["bodonimoda-var.woff2", "400 900"]], fb:"Didot, Georgia, serif", about:"Very thin hairlines next to heavy strokes, the look of the late 1700s when pointed steel pens replaced quills. Best at large sizes, for headings."},
+  {id:"zillaslab", name:"Zilla Slab", cls:"Slab serif", kind:"serif", w:[400, 700], step:300, files:[["zillaslab-400.woff2", "400"], ["zillaslab-700.woff2", "700"]], fb:"Rockwell, serif", about:"Thick, block-shaped serifs. Sturdy and friendly. Made for Mozilla."},
+  {id:"jost", name:"Jost", cls:"Geometric sans", kind:"sans", w:[300, 900], files:[["jost-var.woff2", "300 900"]], fb:"Futura, sans-serif", about:"Built from circles, triangles and straight lines, in the spirit of 1920s geometric type like Futura."},
+  {id:"opensans", name:"Open Sans", cls:"Humanist sans", kind:"sans", w:[300, 800], files:[["opensans-var.woff2", "300 800"]], fb:"system-ui, sans-serif", about:"Shapes that remember the pen: open curves and slightly varied strokes. Calm and easy to read for long stretches."},
+  {id:"inter", name:"Inter", cls:"Grotesque sans", kind:"sans", w:[300, 900], files:[["inter-var.woff2", "300 900"]], fb:"Helvetica, Arial, sans-serif", about:"Plain, even shapes in the tradition of grotesques like Helvetica, tuned for screens. Neutral: it lets the words speak."},
+  {id:"atkinson", name:"Atkinson Hyperlegible", cls:"Sans for legibility", kind:"sans", w:[400, 700], step:300, files:[["atkinson-400.woff2", "400"], ["atkinson-700.woff2", "700"]], fb:"system-ui, sans-serif", about:"Designed by the Braille Institute for readers with low vision: letters that are easy to confuse, like l, I and 1, look clearly different."},
+  {id:"redhatmono", name:"Red Hat Mono", cls:"Monospace", kind:"mono", w:[400, 700], files:[["redhatmono-var.woff2", "400 700"]], fb:"ui-monospace, monospace", about:"Every character is the same width, like a typewriter. Good for code and for numbers that must line up."},
+  {id:"pacifico", name:"Pacifico", cls:"Script", kind:"script", w:[400, 400], files:[["pacifico-400.woff2", "400"]], fb:"cursive", about:"Looks like brush lettering, with joined letters. Charming for a few words; tiring in a paragraph."},
+  {id:"bebas", name:"Bebas Neue", cls:"Display", kind:"display", w:[400, 400], files:[["bebasneue-400.woff2", "400"]], fb:"Impact, sans-serif", about:"Tall, narrow capitals only. Made for big headlines and posters, not for reading text."},
+  {id:"comic", name:"Comic Relief", cls:"Casual", kind:"casual", w:[400, 700], step:300, files:[["comicrelief-400.woff2", "400"], ["comicrelief-700.woff2", "700"]], fb:"cursive", about:"A free stand-in for Comic Sans. A good way to see how much personality a typeface carries, for better or worse."},
+  {id:"notojp", name:"Noto Sans JP", cls:"Japanese sans", kind:"sans", script:"ja", w:[400, 700], step:300, files:[["notosansjp-400.woff2", "400"], ["notosansjp-700.woff2", "700"]], fb:"sans-serif", about:"Japanese kana and kanji with matching Latin letters. Part of Noto, a family that aims to cover every writing system."},
+  {id:"notoarabic", name:"Noto Naskh Arabic", cls:"Arabic (Naskh)", kind:"serif", script:"ar", w:[400, 700], step:300, files:[["notonaskharabic-400.woff2", "400"], ["notonaskharabic-700.woff2", "700"]], fb:"serif", about:"Naskh is the most common style for printed Arabic. Arabic is written right to left, and letters change shape depending on their neighbors."},
+  {id:"notodeva", name:"Noto Sans Devanagari", cls:"Devanagari sans", kind:"sans", script:"hi", w:[400, 700], step:300, files:[["notosansdevanagari-400.woff2", "400"], ["notosansdevanagari-700.woff2", "700"]], fb:"sans-serif", about:"Devanagari is used for Hindi, Marathi, Nepali and other languages. Most letters hang from a line across the top, the headline."}
+];
+var FONT = {}; FONTS.forEach(function(f){ f.fam = "DL " + f.name; FONT[f.id] = f; });
+/* Old ids from before the review swap (faces with a Reserved Font Name were replaced), so saved designs still open */
+var FONT_ALIAS = {librebaskerville:"baskervville", playfair:"bodoni", sourcesans:"opensans", plexmono:"redhatmono", dancing:"pacifico"};
+Object.keys(FONT_ALIAS).forEach(function(k){ FONT[k] = FONT[FONT_ALIAS[k]]; });
+DL.FONT_ALIAS = FONT_ALIAS;
+DL.FONTS = FONTS;
+var FONTREG = false;
+function registerFonts(){
+  if (FONTREG || !window.FontFace || !document.fonts) return; FONTREG = true;
+  FONTS.forEach(function(f){ f.files.forEach(function(x){ try { document.fonts.add(new FontFace(f.fam, "url(../fonts/" + x[0] + ") format('woff2')", {weight:x[1], style:x[2] || "normal", display:"swap"})); } catch(e){} }); });
+  try { document.fonts.addEventListener("loadingdone", function(){ if (CUR && CUR.fontsLoaded) CUR.fontsLoaded(); }); } catch(e){}
+}
+function fam(id){ var f = FONT[id] || FONT.inter; return '"' + f.fam + '", ' + f.fb; }
+function fw(id, w){ var f = FONT[id] || FONT.inter; return clamp(+w || 400, f.w[0], f.w[1]); }
+function needFonts(list){
+  if (!document.fonts || !document.fonts.load) return Promise.resolve();
+  var seen = {}, ps = [];
+  list.forEach(function(x){ var f = FONT[x[0]]; if (!f) return; var k = x[0] + x[1]; if (seen[k]) return; seen[k] = 1; var t = f.script === "ja" ? "文字あア" : f.script === "ar" ? "الخط" : f.script === "hi" ? "अक्षर" : "Ag";
+    try { ps.push(document.fonts.load(fw(x[0], x[1]) + ' 24px "' + f.fam + '"', t).catch(function(){})); } catch(e){} });
+  return Promise.all(ps);
+}
+
+/* =====================================================================
+   STORAGE: IndexedDB on this device (drafts: the working copy per task and studio; versions: saved snapshots)
+   with an in-memory fallback when the browser blocks storage (a private window, for example)
+   ===================================================================== */
+var DB = {db:null, ok:false, drafts:{}, vers:[], memId:1};
+function dbOpen(){
+  return new Promise(function(res){
+    try {
+      if (!window.indexedDB){ res(false); return; }
+      var r = indexedDB.open("itchick-design", 1);
+      r.onupgradeneeded = function(){ var d = r.result; d.createObjectStore("drafts", {keyPath:"key"}); var v = d.createObjectStore("versions", {keyPath:"id", autoIncrement:true}); v.createIndex("task", "task"); };
+      r.onsuccess = function(){ DB.db = r.result; DB.ok = true; res(true); };
+      r.onerror = function(){ res(false); }; r.onblocked = function(){ res(false); };
+    } catch(e){ res(false); }
+  });
+}
+function store(name, mode){ return DB.db.transaction(name, mode).objectStore(name); }
+function req(fn, dflt){ return new Promise(function(res){ try { var r = fn(); r.onsuccess = function(){ res(r.result); }; r.onerror = function(){ res(dflt); }; } catch(e){ res(dflt); } }); }
+function getDraft(key){ if (!DB.ok) return Promise.resolve(DB.drafts[key] || null); return req(function(){ return store("drafts", "readonly").get(key); }, null).then(function(x){ return x || null; }); }
+function putDraft(d){ if (!DB.ok){ DB.drafts[d.key] = d; return Promise.resolve(true); } return req(function(){ return store("drafts", "readwrite").put(d); }, null).then(function(x){ return x != null; }); }
+function versions(task){
+  if (!DB.ok) return Promise.resolve(DB.vers.filter(function(v){ return v.task === task; }).sort(function(a, b){ return a.ts - b.ts; }));
+  return req(function(){ return store("versions", "readonly").index("task").getAll(task); }, []).then(function(a){ return (a || []).sort(function(x, y){ return x.ts - y.ts; }); });
+}
+function putVersion(v){
+  if (!DB.ok){ if (!v.id) v.id = DB.memId++; var i = DB.vers.map(function(x){ return x.id; }).indexOf(v.id); if (i > -1) DB.vers[i] = v; else DB.vers.push(v); return Promise.resolve(v.id); }
+  return req(function(){ return store("versions", "readwrite").put(v); }, null).then(function(id){ if (id != null) v.id = id; return id; });
+}
+function delVersion(id){ if (!DB.ok){ DB.vers = DB.vers.filter(function(v){ return v.id !== id; }); return Promise.resolve(); } return req(function(){ return store("versions", "readwrite").delete(id); }, null); }
+/* keep the 10 latest versions per task and studio, plus the ★ best */
+function prune(task, studio){
+  return versions(task).then(function(vs){
+    vs = vs.filter(function(v){ return v.studio === studio; }); if (vs.length <= 10) return;
+    var keep = {}; vs.slice(-10).forEach(function(v){ keep[v.id] = 1; }); vs.forEach(function(v){ if (v.best) keep[v.id] = 1; });
+    return Promise.all(vs.filter(function(v){ return !keep[v.id]; }).map(function(v){ return delVersion(v.id); }));
+  });
+}
+
+/* =====================================================================
+   THE TASK (from a lesson link) and the page shell
+   ===================================================================== */
+var TOOLS = {
+  color:{name:"Color Studio", short:"Color", blurb:"Harmonies, contrast and color vision", icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 3a13 13 0 0 1 11.3 6.5L16 16z" fill="#e0724c"/><path d="M27.3 9.5a13 13 0 0 1 0 13L16 16z" fill="#e7b843"/><path d="M27.3 22.5A13 13 0 0 1 16 29V16z" fill="#7fb069"/><path d="M16 29a13 13 0 0 1-11.3-6.5L16 16z" fill="#3c8d93"/><path d="M4.7 22.5a13 13 0 0 1 0-13L16 16z" fill="#5a6fb0"/><path d="M4.7 9.5A13 13 0 0 1 16 3v13z" fill="#a05a9c"/><circle cx="16" cy="16" r="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5"/></svg>'},
+  type:{name:"Type Studio", short:"Type", blurb:"Typefaces, spacing, anatomy and pairs", icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><text x="1" y="25" style="fill:currentColor;font:700 24px Georgia,serif">A</text><text x="17.5" y="25" style="fill:currentColor;font:italic 400 19px Georgia,serif">g</text><path d="M2 26.5h28" stroke="#e0724c" stroke-width="1.5"/></svg>'},
+  layout:{name:"Layout Studio", short:"Layout", blurb:"Grids, blocks and page formats", icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="3" width="24" height="26" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v26M20 3v26" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2" opacity=".6"/><rect x="7" y="7" width="18" height="5" rx="1" fill="#3c8d93"/><rect x="7" y="15" width="10" height="10" rx="1" fill="#e7b843"/><path d="M19 16h6M19 19h6M19 22h4" stroke="currentColor" stroke-width="1.6"/></svg>'},
+  poster:{name:"Poster Desk", short:"Poster", blurb:"Redesign real pieces; before and after", icon:'<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="1.5" fill="#e0724c"/><circle cx="21" cy="10" r="3.5" fill="#f3d27a"/><path d="M6 21l6-6 5 5 3-3 6 6v4.5a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 6 27.5z" fill="#1d3b3a"/><path d="M9 7h7M9 10h5" stroke="#fff" stroke-width="1.6"/></svg>'}
+};
+var RUBRIC = {
+  color:["Text and background reach at least 4.5:1 contrast (AA)", "One main color, with one or two accents", "The palette still works in the color-vision simulator", "The colors suit the message and the audience"],
+  type:["The typeface suits the message and the audience", "Body text is a comfortable size", "Lines are about 45–75 characters long", "Line spacing gives the text room to breathe", "No more than two typefaces"],
+  layout:["The most important thing stands out first", "Things that belong together are close together", "Edges line up on the grid", "There is enough empty space around and between things", "Text is easy to read: big enough, with enough contrast", "No more than two typefaces"]
+};
+RUBRIC.poster = RUBRIC.layout;
+var IDRE = /^[a-z0-9][a-z0-9-]{0,60}$/;
+function parseHash(){
+  var h = location.hash.replace(/^#/, ""), o = {};
+  h.split("&").forEach(function(kv){ var i = kv.indexOf("="); if (i < 1) return; try { o[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, " ")); } catch(e){} });
+  var tool = TOOLS[o.tool] ? o.tool : "", start = o.s && IDRE.test(o.s) ? o.s : "";
+  if (!o.task || !IDRE.test(o.task) || o.task === "free") return {task:null, tool:tool, start:start};
+  var cmp = o.c && IDRE.test(o.c) ? o.c : /-after$/.test(o.task) ? o.task.replace(/-after$/, "") : "";
+  return {task:{id:o.task, prompt:o.p || "", rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, title:o.t || "", text:o.x || "", textLabel:o.xl || "", compare:cmp !== o.task ? cmp : ""}, tool:tool || "poster", start:start};
+}
+function preset(id){ var p = (window.DLAB_PRESETS || []).filter(function(x){ return x.id === id; })[0]; return p ? JSON.parse(JSON.stringify(p.doc)) : null; }
+
+var TASK = null, TOOL = "color", START = "", KEY = "", CUR = null, ST = null, HIST = null, PHOTOS = {}, IMGS = {};
+var app = null, bar = null;
+
+function Hist(){ this.s = []; this.i = -1; }
+Hist.prototype.reset = function(j){ this.s = [j]; this.i = 0; btns(); };
+Hist.prototype.push = function(j){ if (this.s[this.i] === j) return false; this.s = this.s.slice(0, this.i + 1); this.s.push(j); if (this.s.length > 120) this.s.shift(); this.i = this.s.length - 1; btns(); return true; };
+Hist.prototype.undo = function(){ if (this.i > 0){ this.i--; btns(); return this.s[this.i]; } return null; };
+Hist.prototype.redo = function(){ if (this.i < this.s.length - 1){ this.i++; btns(); return this.s[this.i]; } return null; };
+function btns(){ var u = $("dl-undo"), r = $("dl-redo"); if (!u || !HIST) return; u.disabled = HIST.i <= 0; r.disabled = HIST.i >= HIST.s.length - 1; }
+function snap(){ return JSON.stringify(ST); }
+/* every finished change: one undo step, an autosave, a fresh before/after */
+function commit(){ if (!HIST || !ST) return; if (HIST.push(snap())){ saveSoon(); cmpSoon(); } }
+function undo(){ var j = HIST && HIST.undo(); if (j){ ST = JSON.parse(j); CUR.set(ST); saveSoon(); cmpSoon(); } }
+function redo(){ var j = HIST && HIST.redo(); if (j){ ST = JSON.parse(j); CUR.set(ST); saveSoon(); cmpSoon(); } }
+
+var saveT = null;
+function status(t, cls){ var s = $("dl-status"); if (s){ s.textContent = t; s.className = "dl-status" + (cls ? " " + cls : ""); } }
+function saveSoon(){ clearTimeout(saveT); status("Saving…"); saveT = setTimeout(saveNow, 600); }
+function usedPhotos(st){ var out = {}, j = JSON.stringify(st || {}); (j.match(/photo:[a-z0-9]+/g) || []).forEach(function(m){ var id = m.slice(6); if (PHOTOS[id]) out[id] = PHOTOS[id]; }); return out; }
+function saveNow(){
+  clearTimeout(saveT); if (!ST) return Promise.resolve();
+  return putDraft({key:KEY, task:TASK ? TASK.id : "free", studio:TOOL, ts:Date.now(), data:JSON.parse(snap()), photos:usedPhotos(ST)}).then(function(ok){
+    status(ok && DB.ok ? "✓ Saved on this device" : "Storage blocked: not saved", ok && DB.ok ? "ok" : "bad");
+    var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; if (!tk.n){ tk.n = 1; } tk.last = Date.now(); ICA.save(true);
+  });
+}
+DL.saveNow = saveNow;
+
+function render(){
+  var H = parseHash(); TASK = H.task; START = H.start;
+  var L = lst();
+  TOOL = H.tool || (TASK ? "poster" : (TOOLS[L.last] ? L.last : "color"));
+  if (!TASK){ L.last = TOOL; ICA.save(true); }
+  KEY = (TASK ? TASK.id : "free") + "|" + TOOL + (!TASK && START ? "|" + START : "");
+  if (CUR && CUR.destroy) CUR.destroy();
+  CUR = STUDIO[TOOL]; ST = null; HIST = new Hist();
+  document.title = (TASK ? (TASK.title || "Design task") + " · " : "") + "Design Lab · IT CHICK Academy";
+  bar.querySelector(".title").textContent = TASK ? "Design task" : "Design Lab";
+  var rub = TASK && TASK.rubric && TASK.rubric.length ? TASK.rubric : RUBRIC[TOOL];
+  var tabs = Object.keys(TOOLS).map(function(k){ var t = TOOLS[k]; return '<a class="dl-tab" href="#tool=' + k + '"' + (k === TOOL ? ' aria-current="page"' : '') + '><span class="ic">' + t.icon + '</span><span class="tx"><b>' + t.short + '</b><span>' + t.blurb + '</span></span></a>'; }).join("");
+  app.innerHTML = '<div class="dl stack">' +
+    (TASK ? '<a class="small" href="design.html">← Design Lab</a>' : '<a class="small" href="index.html">← All labs</a>') +
+    '<header class="dl-head"><div class="eyebrow">Labs · ' + esc(TOOLS[TOOL].name) + '</div><h1>' + (TASK ? esc(TASK.title || "Design task") : "Design Lab") + '</h1>' +
+      (TASK ? '' : '<p class="lead">A small studio for trying design ideas: build color palettes, test typefaces, and lay out flyers, posters and screens on a grid.</p>') + '</header>' +
+    '<p class="small muted dl-priv"><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos you add never leave your device.</p>' +
+    (TASK ? taskCard() : '<nav class="dl-tabs" aria-label="Studios">' + tabs + '</nav>') +
+    '<div class="dl-bar" role="toolbar" aria-label="Undo, save and export">' +
+      '<button class="btn small" id="dl-undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>↶ <span class="lbl">Undo</span></button>' +
+      '<button class="btn small" id="dl-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>↷ <span class="lbl">Redo</span></button>' +
+      '<span class="dl-status" id="dl-status" role="status" aria-live="polite"></span>' +
+      '<button class="btn small" id="dl-save" aria-label="Save a version">☆ Save<span class="lbl"> version</span></button>' +
+      '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
+    '</div>' +
+    '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
+    '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
+    '<div class="dl-two">' +
+      '<section class="card dl-check" id="dl-check"><h2>' + (TASK ? 'Check your design' : 'Design checklist') + '</h2><p class="small muted">Step back, look at your work, and tick what is true. Leave the rest for the next round.</p><ul class="dl-rub" id="dl-rub">' + rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="' + i + '"><span>' + md(r) + '</span></label></li>'; }).join("") + '</ul><div class="row"><button class="btn small" id="dl-rubclear">Clear ticks</button></div></section>' +
+      '<section class="card dl-vers" id="dl-vers"><h2>Saved versions</h2><div id="dl-vlist"><p class="small muted">Loading…</p></div></section>' +
+    '</div>' +
+    '<p class="small muted dl-foot"><span>Typefaces: 15 free fonts under the SIL Open Font License, served from this site (<a href="../fonts/CREDITS.txt">credits</a>).</span> ' +
+      '<label class="dl-mot"><input type="checkbox" id="dl-motion"' + (L.motion === "off" ? ' checked' : '') + '> Turn off animations in the lab</label></p>' +
+  '</div>';
+  window.scrollTo(0, 0);
+  bindShell(rub);
+  if (TOOL !== "color") registerFonts();
+  CUR.mount($("dl-studio"));
+  return load();
+}
+function taskCard(){
+  return '<section class="card dl-task"><div class="sub">Your task</div><div class="taskp">' + paras(TASK.prompt || "Work on the design task from your lesson.") + '</div>' +
+    (TASK.text ? '<div class="dl-brief" role="region" aria-label="' + esc(TASK.textLabel || "Your brief") + '"><div class="sub">' + esc(TASK.textLabel || "Your brief") + '</div>' + paras(TASK.text) + '</div>' : '') +
+    '<p class="small muted">Studio: <b>' + esc(TOOLS[TOOL].name) + '</b>. Need colors or a typeface first? The free <a href="design.html#tool=color">Color Studio</a> and <a href="design.html#tool=type">Type Studio</a> share your palette and font pair with this task.</p></section>';
+}
+function bindShell(rub){
+  $("dl-undo").onclick = undo; $("dl-redo").onclick = redo;
+  $("dl-save").onclick = saveVersion; $("dl-export").onclick = function(){ exportPNG(); };
+  $("dl-motion").onchange = function(){ lst().motion = this.checked ? "off" : ""; ICA.save(); document.documentElement.classList.toggle("dl-still", this.checked); };
+  document.documentElement.classList.toggle("dl-still", lst().motion === "off");
+  var L = lst(), id = TASK ? TASK.id : "free:" + TOOL, tk = L.tasks[id] = L.tasks[id] || {}, k = rub.join("|");
+  if (tk.rubKey !== k){ tk.rubKey = k; tk.rubric = []; }
+  qa("[data-rub]").forEach(function(c){ var i = +c.getAttribute("data-rub"); c.checked = !!tk.rubric[i]; c.onchange = function(){ tk.rubric[i] = c.checked; ICA.save(); }; });
+  $("dl-rubclear").onclick = function(){ tk.rubric = []; ICA.save(); qa("[data-rub]").forEach(function(c){ c.checked = false; }); };
+}
+var GEN = 0;
+function load(){
+  var g = ++GEN;
+  return getDraft(KEY).then(function(d){
+    if (g !== GEN) return;   /* the person switched studio or task while this was loading */
+    if (d && d.data){ Object.keys(d.photos || {}).forEach(function(k){ PHOTOS[k] = d.photos[k]; }); ST = d.data; status("✓ Saved on this device", "ok"); }
+    else { ST = CUR.init(); status(DB.ok ? "Saves as you go" : "Storage blocked: work ends with this page", DB.ok ? "" : "bad"); }
+    CUR.set(ST); HIST.reset(snap());
+    showVersions(); cmpSoon(0);
+    DL.ready = true;
+  });
+}
+
+/* ---------- save a version, export ---------- */
+function thumb(st){ try { var c = CUR.card(st, 0.4, 360); return c.toDataURL("image/jpeg", 0.8); } catch(e){ return ""; } }
+function saveVersion(){
+  if (!ST) return;
+  var v = {task:TASK ? TASK.id : "free", studio:TOOL, key:KEY, ts:Date.now(), data:JSON.parse(snap()), photos:usedPhotos(ST), thumb:thumb(ST), best:false};
+  saveNow();
+  putVersion(v).then(function(){ return prune(v.task, TOOL); }).then(function(){
+    var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; tk.n = (tk.n || 0) + 1; ICA.save();
+    toast(DB.ok ? "Version saved on this device" : "Version kept until you close this page"); showVersions(); cmpSoon(0);
+  });
+}
+function fileName(){ var d = new Date(), p = function(n){ return (n < 10 ? "0" : "") + n; }; return "design-lab-" + (TASK ? TASK.id : TOOL) + "-" + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + "-" + p(d.getHours()) + p(d.getMinutes()) + ".png"; }
+function exportBlob(){
+  return new Promise(function(res, rej){
+    try { var c = CUR.card(ST, 2); if (!c.toBlob){ rej(new Error("no toBlob")); return; } c.toBlob(function(b){ b ? res(b) : rej(new Error("empty")); }, "image/png"); } catch(e){ rej(e); }
+  });
+}
+DL.exportBlob = exportBlob;
+function exportPNG(){
+  var b0 = $("dl-export"); b0.disabled = true;
+  var go = CUR.beforeExport ? CUR.beforeExport() : Promise.resolve();
+  go.then(exportBlob).then(function(b){
+    var u = URL.createObjectURL(b), a = document.createElement("a"); a.href = u; a.download = fileName(); document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ try { URL.revokeObjectURL(u); } catch(e){} }, 4000);
+    toast("PNG exported (" + Math.round(b.size / 1024) + " KB)");
+  }).catch(function(){ toast("This browser couldn’t make the PNG. Try a current Chrome, Edge, Firefox or Safari."); }).then(function(){ b0.disabled = false; });
+}
+
+/* ---------- versions list ---------- */
+function showVersions(){
+  var box = $("dl-vlist"); if (!box) return;
+  versions(TASK ? TASK.id : "free").then(function(vs){
+    vs = vs.filter(function(v){ return v.studio === TOOL && (TASK || v.key === KEY); });
+    if (!vs.length){ box.innerHTML = '<p class="small muted">No saved versions yet. Tap <b>☆ Save version</b> to keep a snapshot. The lab keeps your 10 latest' + (TASK ? ' for this task' : ' for each studio') + ', plus the one you mark ★ best.' + (DB.ok ? '' : ' This browser won’t let the lab store them, so they’ll be gone when you close the page.') + '</p>'; return; }
+    box.innerHTML = '<ul class="dl-vl">' + vs.slice().reverse().map(function(v){
+      return '<li class="' + (v.best ? 'best' : '') + '">' + (v.thumb ? '<img src="' + v.thumb + '" alt="">' : '<span class="nothumb"></span>') + '<div class="vm"><b>' + esc(when(v.ts)) + '</b>' + (v.best ? '<span class="dl-star">★ Best</span>' : '') +
+        '<div class="row"><button class="btn small" data-vload="' + v.id + '">Open</button><button class="btn small' + (v.best ? ' on' : '') + '" data-vbest="' + v.id + '" aria-pressed="' + !!v.best + '">' + (v.best ? '★ Best' : '☆ Mark best') + '</button><button class="btn small" data-vdel="' + v.id + '" aria-label="Delete this version">Delete</button></div></div></li>';
+    }).join("") + '</ul><p class="small muted">Saved on this device only: the 10 latest, plus your ★ best. ' + (TASK && /-after$/.test(TASK.id) ? '' : 'A later task can show your ★ best as its “before”.') + '</p>';
+    var byId = {}; vs.forEach(function(v){ byId[v.id] = v; });
+    qa("[data-vload]", box).forEach(function(b){ b.onclick = function(){ var v = byId[+b.getAttribute("data-vload")]; Object.keys(v.photos || {}).forEach(function(k){ PHOTOS[k] = v.photos[k]; }); ST = JSON.parse(JSON.stringify(v.data)); CUR.set(ST); commit(); toast("Version opened. Undo goes back."); $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"}); }; });
+    qa("[data-vbest]", box).forEach(function(b){ b.onclick = function(){ var id = +b.getAttribute("data-vbest"), on = !byId[id].best; Promise.all(vs.map(function(v){ var nb = v.id === id ? on : false; if (!!v.best === nb) return null; v.best = nb; return putVersion(v); })).then(function(){ showVersions(); cmpSoon(0); }); }; });
+    qa("[data-vdel]", box).forEach(function(b){ b.onclick = function(){ if (!confirm("Delete this version? This can’t be undone.")) return; delVersion(+b.getAttribute("data-vdel")).then(function(){ showVersions(); cmpSoon(0); }); }; });
+  });
+}
+
+/* ---------- before and after: the starting task's ★ best (else its latest version, else its working copy) wiped against this one ---------- */
+var cmpT = null, WIPE = 50;
+function cmpSoon(ms){ clearTimeout(cmpT); cmpT = setTimeout(showCompare, ms == null ? 500 : ms); }
+function startingWork(c){
+  return versions(c).then(function(vs){
+    var b = vs.filter(function(v){ return v.best; })[0] || vs[vs.length - 1];
+    if (b) return {data:b.data, photos:b.photos, studio:b.studio, best:!!b.best, ts:b.ts, kind:b.best ? "best" : "latest"};
+    var keys = [TOOL].concat(Object.keys(TOOLS).filter(function(k){ return k !== TOOL; }));
+    return (function next(i){ if (i >= keys.length) return null; return getDraft(c + "|" + keys[i]).then(function(d){ return d && d.data ? {data:d.data, photos:d.photos, studio:d.studio || keys[i], ts:d.ts, kind:"draft"} : next(i + 1); }); })(0);
+  });
+}
+function cmpWhere(c){ var m = c.match(/^[a-z]+\d*u(\d+)-l(\d+)/); return m ? "Unit " + m[1] + ", lesson " + m[2] : "the starting task"; }
+function showCompare(){
+  var box = $("dl-cmp"); if (!box || !TASK || !TASK.compare || !ST) { if (box) box.hidden = true; return; }
+  box.hidden = false;
+  startingWork(TASK.compare).then(function(w){
+    if (!$("dl-cmp")) return;
+    if (!w){ box.innerHTML = '<h2>Before and after</h2><p class="note" id="dl-cmpnone">No starting design on this device yet. It comes from ' + esc(cmpWhere(TASK.compare)) + ', and work stays on the device where you made it. You can still do today’s task: it becomes your starting point for next time.</p>'; return; }
+    Object.keys(w.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = w.photos[k]; });
+    var S = STUDIO[w.studio] || CUR, wrapW = Math.min(box.clientWidth - 34, 720) || 320;
+    var px = Math.min(2, window.devicePixelRatio || 1), after = CUR.card(ST, px, wrapW), ar = after.height / after.width, before = S.card(w.data, px, wrapW, ar);
+    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare your starting design (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p>' +
+      '<div class="dl-wipe" id="dl-wipe" style="max-width:' + wrapW + 'px"><div class="aft"></div><div class="bef"></div><span class="tag l">Before</span><span class="tag r">After</span><div class="line" aria-hidden="true"><span class="grip">⟷</span></div></div>' +
+      '<label class="dl-sl"><span>Wipe</span><input type="range" id="dl-wiper" min="0" max="100" value="' + WIPE + '" aria-label="Show more of the before or the after design"></label>';
+    var wp = $("dl-wipe"); after.className = "c"; before.className = "c";
+    wp.querySelector(".aft").appendChild(after); wp.querySelector(".bef").appendChild(before);
+    function set(p){ WIPE = clamp(p, 0, 100); wp.querySelector(".bef").style.clipPath = "inset(0 " + (100 - WIPE) + "% 0 0)"; wp.querySelector(".line").style.left = WIPE + "%"; $("dl-wiper").value = Math.round(WIPE); }
+    set(WIPE);
+    $("dl-wiper").oninput = function(){ set(+this.value); };
+    var drag = false;
+    wp.addEventListener("pointerdown", function(e){ drag = true; try { wp.setPointerCapture(e.pointerId); } catch(x){} mv(e); });
+    wp.addEventListener("pointermove", function(e){ if (drag) mv(e); });
+    wp.addEventListener("pointerup", function(){ drag = false; }); wp.addEventListener("pointercancel", function(){ drag = false; });
+    function mv(e){ var r = wp.getBoundingClientRect(); set((e.clientX - r.left) / r.width * 100); }
+  });
+}
+
+/* ---------- copying text ---------- */
+function copy(t){
+  function done(){ toast("Copied " + t); }
+  function old(){ try { var ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); var ok = document.execCommand("copy"); ta.remove(); if (ok) done(); else toast("Couldn’t copy. Select the text and copy it yourself: " + t); } catch(e){ toast("Couldn’t copy. Select the text and copy it yourself: " + t); } }
+  try { if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(done, old); return; } } catch(e){}
+  old();
+}
+
+/* ---------- canvas helpers ---------- */
+function mkCanvas(w, h){ var c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; }
+function rrect(ctx, x, y, w, h, r){ r = Math.max(0, Math.min(r || 0, w / 2, h / 2)); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.arcTo(x + w, y, x + w, y + r, r); ctx.lineTo(x + w, y + h - r); ctx.arcTo(x + w, y + h, x + w - r, y + h, r); ctx.lineTo(x + r, y + h); ctx.arcTo(x, y + h, x, y + h - r, r); ctx.lineTo(x, y + r); ctx.arcTo(x, y, x + r, y, r); ctx.closePath(); }
+var UIFONT = '"Bricolage Grotesque", "Atkinson Hyperlegible", system-ui, sans-serif', BODYFONT = '"Atkinson Hyperlegible", system-ui, sans-serif', MONOFONT = '"JetBrains Mono", ui-monospace, monospace';
+var HASLS = (function(){ try { return "letterSpacing" in document.createElement("canvas").getContext("2d"); } catch(e){ return false; } })();
+function isRTL(t){ return /[֐-ࣿיִ-﷿ﹰ-﻿]/.test(t); }
+function isCJK(t){ return /[぀-ヿ㐀-鿿豈-﫿＀-￯]/.test(t); }
+/* break text into lines that fit width w (words; CJK by character; very long words by character) */
+function wrap(ctx, text, w, track){
+  var out = [];
+  function mw(s){ return ctx.measureText(s).width + (HASLS ? 0 : track * s.length); }
+  String(text == null ? "" : text).split("\n").forEach(function(par){
+    if (!par){ out.push(""); return; }
+    var toks = isCJK(par) ? par.match(/[぀-ヿ㐀-鿿豈-﫿＀-￯][、。，．」』）！？ー]*|[^぀-ヿ㐀-鿿豈-﫿＀-￯]+/g) || [par] : par.split(/(\s+)/);
+    var line = "";
+    toks.forEach(function(t){
+      if (!t) return;
+      var tryL = line + t;
+      if (mw(tryL.replace(/\s+$/, "")) <= w || !line.trim()){
+        if (!line.trim() && mw(t) > w && t.length > 1){ var cur = line; for (var i = 0; i < t.length; i++){ if (mw(cur + t[i]) > w && cur){ out.push(cur); cur = ""; } cur += t[i]; } line = cur; }
+        else line = tryL;
+      } else { out.push(line.replace(/\s+$/, "")); line = /^\s+$/.test(t) ? "" : t; }
+    });
+    out.push(line.replace(/\s+$/, ""));
+  });
+  return out;
+}
+function setLS(ctx, px){ if (HASLS) try { ctx.letterSpacing = px + "px"; } catch(e){} }
+function drawLine(ctx, s, x, y, track, align, w, justify){
+  if (justify && s.indexOf(" ") > 0){
+    var words = s.split(" "), tw = 0; words.forEach(function(q){ tw += ctx.measureText(q).width; });
+    var gap = (w - tw) / (words.length - 1), cx = x; ctx.textAlign = "left";
+    words.forEach(function(q){ ctx.fillText(q, cx, y); cx += ctx.measureText(q).width + gap; }); return;
+  }
+  if (!track || HASLS){ ctx.fillText(s, align === "center" ? x + w / 2 : align === "right" ? x + w : x, y); return; }
+  var full = ctx.measureText(s).width + track * s.length, sx = align === "center" ? x + (w - full) / 2 : align === "right" ? x + w - full : x;
+  ctx.textAlign = "left"; for (var i = 0; i < s.length; i++){ ctx.fillText(s[i], sx, y); sx += ctx.measureText(s[i]).width + track; }
+}
+/* set a block of text: returns its height. o: {font, weight, size, lh, color, align, track(1/1000 em), caps, italic} */
+function setText(ctx, text, x, y, w, o, measureOnly){
+  var size = o.size || 16, L = size * (o.lh || 1.3), tr = (o.track || 0) / 1000 * size, t = o.caps ? String(text || "").toUpperCase() : String(text || "");
+  ctx.font = (o.italic ? "italic " : "") + fw(o.font, o.weight) + " " + size + "px " + fam(o.font);
+  setLS(ctx, tr);
+  var lines = wrap(ctx, t, w, tr), rtl = isRTL(t);
+  if (!measureOnly){
+    var m = ctx.measureText("Hg"), asc = m.fontBoundingBoxAscent || size * 0.8, des = m.fontBoundingBoxDescent || size * 0.22;
+    ctx.fillStyle = o.color || "#222"; ctx.textBaseline = "alphabetic";
+    try { ctx.direction = rtl ? "rtl" : "ltr"; } catch(e){}
+    var al = o.align || (rtl ? "right" : "left");
+    ctx.textAlign = rtl ? (al === "left" ? "left" : al === "center" ? "center" : "right") : al === "justify" ? "left" : al;
+    lines.forEach(function(s, i){ var by = y + i * L + (L - (asc + des)) / 2 + asc; drawLine(ctx, s, x, by, HASLS ? 0 : tr, al === "justify" ? "left" : al, w, al === "justify" && i < lines.length - 1 && s && lines[i + 1] !== "" ); });
+    try { ctx.direction = "ltr"; } catch(e){}
+  }
+  setLS(ctx, 0);
+  return lines.length * L;
+}
+
+/* =====================================================================
+   COLOR STUDIO
+   ===================================================================== */
+var MODES = [
+  ["complementary", "Complementary", "Opposite colors on the wheel: strong contrast and energy. Use one as the main color and the other as an accent."],
+  ["analogous", "Analogous", "Neighbors on the wheel: calm and natural, like a sunset or a forest. Add a dark or light color for contrast."],
+  ["triadic", "Triadic", "Three colors evenly spaced around the wheel: lively and balanced. Let one lead and the others support."],
+  ["split", "Split", "One color plus the two neighbors of its opposite: contrast that is gentler than complementary."],
+  ["tetradic", "Tetradic", "Two pairs of opposites (a rectangle on the wheel): rich, but hard to balance. Keep one color in charge."],
+  ["mono", "Monochrome", "One hue in different lightness and strength: tidy and elegant, but check that the contrast is enough."]
+];
+var SIMS = [["none", "Typical vision", ""], ["protan", "Protanopia", "No working red-sensitive cones: reds look dark and close to green."], ["deutan", "Deuteranopia", "No working green-sensitive cones: the most common type of red–green color blindness."], ["tritan", "Tritanopia", "No working blue-sensitive cones (rare): blue and green, and yellow and pink, get confused."], ["achroma", "Achromatopsia", "No color vision at all (very rare): only lightness is left. A good test of value contrast."]];
+var SIMPLAIN = {protan:"red-blind", deutan:"green-blind", tritan:"blue-blind", achroma:"no color"};
+function hsv(h, s, v){ return {h:(h % 360 + 360) % 360, s:clamp(s, 0, 100), v:clamp(v, 0, 100)}; }
+function harmony(st){
+  var H = st.h, S = st.s, V = st.v, sp = st.spread || 30, m = st.mode, lt = Math.min(100, V + 12);
+  if (m === "analogous") return {base:2, c:[hsv(H - 2 * sp, S, V), hsv(H - sp, S, V), hsv(H, S, V), hsv(H + sp, S, V), hsv(H + 2 * sp, S, V)]};
+  if (m === "complementary") return {base:0, c:[hsv(H, S, V), hsv(H, S * 0.4, lt), hsv(H, S, V * 0.55), hsv(H + 180, S, V), hsv(H + 180, S * 0.4, lt)]};
+  if (m === "triadic") return {base:0, c:[hsv(H, S, V), hsv(H + 120, S, V), hsv(H + 240, S, V), hsv(H, S * 0.3, lt), hsv(H + 240, S, V * 0.5)]};
+  if (m === "split") return {base:0, c:[hsv(H, S, V), hsv(H + 180 - sp, S, V), hsv(H + 180 + sp, S, V), hsv(H, S * 0.3, lt), hsv(H, S, V * 0.5)]};
+  if (m === "tetradic") return {base:0, c:[hsv(H, S, V), hsv(H + 2 * sp, S, V), hsv(H + 180, S, V), hsv(H + 180 + 2 * sp, S, V), hsv(H, S * 0.3, lt)]};
+  return {base:0, c:[hsv(H, S, V), hsv(H, S * 0.55, Math.min(100, V + 8)), hsv(H, S * 0.22, Math.min(100, V + 14)), hsv(H, S, V * 0.68), hsv(H, Math.min(100, S * 1.05), V * 0.38)]};
+}
+function paletteOf(st){ if (st.src === "photo" && st.photo && st.photo.length) return st.photo.slice(); return harmony(st).c.map(function(c){ return rgb2hex(hsv2rgb(c.h, c.s, c.v)); }); }
+DL.paletteOf = paletteOf;
+function sharedPalette(){ var p = lst().cur; return p && p.length ? p : ["#1d3b3a", "#e07a4d", "#f2b84b", "#f3e2c7", "#2f6f73"]; }
+
+var Color = {id:"color"};
+Color.init = function(){ return {h:16, s:68, v:88, mode:"complementary", spread:30, src:"harmony", photo:null, fg:"#2e1d15", bg:"#fff7ec", sim:"none", sel:0}; };
+Color.mount = function(root){
+  var self = this; self.root = root; self.photoPx = null; self.photoImg = null;
+  root.innerHTML = '<div class="dl-cols">' +
+    '<div class="dl-col">' +
+      '<section class="dl-panel" aria-labelledby="c-wh"><div class="dl-ph"><h2 id="c-wh">Color wheel</h2><button class="btn small" id="c-rand">🎲 Random harmony</button></div>' +
+        '<div class="dl-chips" id="c-modes" role="group" aria-label="Harmony">' + MODES.map(function(m){ return '<button type="button" data-mode="' + m[0] + '" aria-pressed="false">' + m[1] + '</button>'; }).join("") + '</div>' +
+        '<p class="small dl-tip" id="c-modetip" aria-live="polite"></p>' +
+        '<div class="dl-wheelwrap"><div class="dl-wheel" id="c-wheel"><canvas id="c-wc" aria-hidden="true"></canvas><svg id="c-wl" class="dl-wlines" viewBox="0 0 100 100" aria-hidden="true"></svg><div id="c-handles"></div></div></div>' +
+        '<div class="dl-sls"><label class="dl-sl"><span>Brightness</span><input type="range" id="c-v" min="12" max="100" step="1"><output id="c-vo"></output></label>' +
+        '<label class="dl-sl" id="c-spw"><span>Spread</span><input type="range" id="c-sp" min="10" max="60" step="1"><output id="c-spo"></output></label></div>' +
+        '<p class="small muted">Drag the big dot to choose your main color; the others follow. This wheel mixes screen light (RGB), so red sits opposite cyan. A painter’s wheel (red, yellow, blue) puts red opposite green.</p>' +
+      '</section>' +
+      '<section class="dl-panel" aria-labelledby="c-ph"><div class="dl-ph"><h2 id="c-ph">Your palette</h2><span class="small muted" id="c-src"></span></div>' +
+        '<div class="dl-swatches" id="c-sw" role="group" aria-label="Palette colors"></div>' +
+        '<div class="dl-read" id="c-read"></div>' +
+        '<div class="row"><button class="btn small" id="c-save">♥ Save this palette</button><span class="small muted">The Layout Studio and Poster Desk use your latest palette.</span></div>' +
+        '<div id="c-saved"></div>' +
+      '</section>' +
+    '</div><div class="dl-col">' +
+      '<section class="dl-panel" aria-labelledby="c-ch"><h2 id="c-ch">Contrast checker</h2>' +
+        '<div class="dl-pair2"><div class="dl-pick"><label for="c-fgt">Text color</label><div class="dl-pin"><input type="color" id="c-fgc" aria-label="Pick the text color"><input type="text" id="c-fgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="fg"></div></div>' +
+        '<button class="btn small dl-swap" id="c-swap" aria-label="Swap text and background colors" title="Swap">⇄</button>' +
+        '<div class="dl-pick"><label for="c-bgt">Background</label><div class="dl-pin"><input type="color" id="c-bgc" aria-label="Pick the background color"><input type="text" id="c-bgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="bg"></div></div></div>' +
+        '<div class="dl-sample" id="c-sample"><b class="lg">Large text: 24 px</b><p>Normal text at 16 px. Can you read this easily, in sunlight, on an old phone, or with tired eyes?</p></div>' +
+        '<div class="dl-ratio"><b id="c-ratio">–</b><span>: 1 contrast ratio</span></div>' +
+        '<div class="dl-badges" id="c-badges"></div>' +
+        '<div id="c-fix"></div>' +
+        '<p class="small muted">WCAG 2.2 asks for at least 4.5 : 1 for normal text (level AA) and 3 : 1 for large text: 24 px and up, or 18.66 px (14 pt) and up in bold. Level AAA asks for 7 : 1 and 4.5 : 1.</p>' +
+      '</section>' +
+      '<section class="dl-panel" aria-labelledby="c-sh"><h2 id="c-sh">Color-vision simulator</h2>' +
+        '<div class="dl-chips" id="c-sims" role="group" aria-label="Simulate">' + SIMS.map(function(s){ return '<button type="button" data-sim="' + s[0] + '" aria-pressed="false">' + s[1] + (SIMPLAIN[s[0]] ? ' <span class="dl-simp">(' + SIMPLAIN[s[0]] + ')</span>' : '') + '</button>'; }).join("") + '</div>' +
+        '<p class="small dl-tip" id="c-simtip"></p>' +
+        '<div class="dl-simrow"><span class="small">Typical</span><div class="dl-strip" id="c-simA"></div></div><div class="dl-simrow"><span class="small" id="c-simlab">Simulated</span><div class="dl-strip" id="c-simB"></div></div>' +
+        '<div class="dl-sample sm" id="c-simsample"><b>Can you still read this?</b> Text and background, simulated.</div>' +
+        '<canvas id="c-simph" class="dl-simph" hidden aria-label="Your photo, simulated"></canvas>' +
+        '<p class="small muted">Simulations are approximate (Machado, Oliveira and Fernandes, 2009). Red–green color blindness is common: about 1 in 12 men and 1 in 200 women of Northern European ancestry. Never use color alone to carry meaning; add a label, icon or pattern too.</p>' +
+      '</section>' +
+      '<section class="dl-panel" aria-labelledby="c-pp"><h2 id="c-pp">Palette from a photo</h2>' +
+        '<p class="small muted">Choose a photo and the lab finds its main colors. The photo stays on your device and is not saved: the lab keeps only the colors.</p>' +
+        '<div class="row"><label class="btn small dl-file">📷 Choose a photo<input type="file" id="c-file" accept="image/*"></label><div class="dl-chips" role="group" aria-label="How many colors"><button type="button" data-k="5" aria-pressed="true">5 colors</button><button type="button" data-k="6" aria-pressed="false">6 colors</button></div></div>' +
+        '<div class="dl-photo" id="c-photo" hidden><canvas id="c-phc" aria-label="Your photo"></canvas><div class="dl-strip big" id="c-phsw"></div><div class="row"><button class="btn small primary" id="c-phuse">Use these colors</button><button class="btn small" id="c-phback">Back to the wheel</button></div></div>' +
+      '</section>' +
+    '</div></div>';
+  /* modes */
+  qa("[data-mode]", root).forEach(function(b){ b.onclick = function(){ ST.mode = b.getAttribute("data-mode"); ST.src = "harmony"; if (ST.mode === "split" || ST.mode === "tetradic") ST.spread = clamp(ST.spread, 10, 45); self.update(true); commit(); }; });
+  $("c-rand").onclick = function(){ var m = MODES[Math.floor(Math.random() * MODES.length)][0]; ST.mode = m; ST.src = "harmony"; ST.h = Math.floor(Math.random() * 360); ST.s = Math.round(45 + Math.random() * 40); ST.v = Math.round(68 + Math.random() * 28); ST.spread = Math.round(18 + Math.random() * 22); self.update(true); commit(); buzz(); };
+  $("c-v").oninput = function(){ ST.v = +this.value; ST.src = "harmony"; self.update(false); }; $("c-v").onchange = commit;
+  $("c-sp").oninput = function(){ ST.spread = +this.value; ST.src = "harmony"; self.update(false); }; $("c-sp").onchange = commit;
+  /* contrast */
+  function setC(k, v){ var c = hex2rgb(v); if (!c) return false; ST[k] = rgb2hex(c); self.contrastUI(); return true; }
+  $("c-fgc").oninput = function(){ setC("fg", this.value); }; $("c-fgc").onchange = commit;
+  $("c-bgc").oninput = function(){ setC("bg", this.value); }; $("c-bgc").onchange = commit;
+  $("c-fgt").onchange = function(){ if (setC("fg", this.value)) commit(); else { this.value = ST.fg; toast("Type a hex color like #1f5a5c"); } };
+  $("c-bgt").onchange = function(){ if (setC("bg", this.value)) commit(); else { this.value = ST.bg; toast("Type a hex color like #fffaf2"); } };
+  $("c-swap").onclick = function(){ var t = ST.fg; ST.fg = ST.bg; ST.bg = t; self.contrastUI(); commit(); };
+  root.addEventListener("click", function(e){
+    var m = e.target.closest("[data-pickc]"); if (m){ ST[m.getAttribute("data-pickc")] = m.getAttribute("data-c"); self.contrastUI(); commit(); return; }
+    var f = e.target.closest("[data-fix]"); if (f){ ST.fg = f.getAttribute("data-fix"); self.contrastUI(); commit(); toast("Text color changed to " + ST.fg); return; }
+    var cp = e.target.closest("[data-copy]"); if (cp){ copy(cp.getAttribute("data-copy")); return; }
+    var sw = e.target.closest("[data-sw]"); if (sw){ ST.sel = +sw.getAttribute("data-sw"); self.swatches(false); commit(); return; }
+    var use = e.target.closest("[data-use]"); if (use){ var col = paletteOf(ST)[ST.sel || 0]; if (col){ ST[use.getAttribute("data-use")] = col; self.contrastUI(); commit(); } return; }
+    var lp = e.target.closest("[data-loadpal]"); if (lp){ var p = lst().palettes[+lp.getAttribute("data-loadpal")]; if (p){ ST.src = "photo"; ST.photo = p.colors.slice(); ST.sel = 0; self.update(true); commit(); toast("Palette loaded"); } return; }
+    var dp = e.target.closest("[data-delpal]"); if (dp){ lst().palettes.splice(+dp.getAttribute("data-delpal"), 1); ICA.save(); self.saved(); return; }
+  });
+  $("c-save").onclick = function(){ var L = lst(); L.palettes.unshift({colors:paletteOf(ST), ts:Date.now(), mode:ST.src === "photo" ? "photo" : ST.mode}); L.palettes = L.palettes.slice(0, 24); ICA.save(); self.saved(); toast("Palette saved"); buzz(); };
+  qa("[data-sim]", root).forEach(function(b){ b.onclick = function(){ ST.sim = b.getAttribute("data-sim"); self.simUI(); commit(); }; });
+  /* photo */
+  var K = 5;
+  qa("[data-k]", root).forEach(function(b){ b.onclick = function(){ K = +b.getAttribute("data-k"); qa("[data-k]", root).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); if (self.photoPx) self.runK(K); }; });
+  $("c-file").onchange = function(){ var f = this.files && this.files[0]; if (f) self.photo(f, K); this.value = ""; };
+  $("c-phuse").onclick = function(){ if (!self.photoCols) return; ST.src = "photo"; ST.photo = self.photoCols.slice(); ST.sel = 0; self.update(true); commit(); toast("Your palette now uses the photo’s colors"); };
+  $("c-phback").onclick = function(){ ST.src = "harmony"; self.update(true); commit(); };
+  this.wheelBind();
+  this.ro = function(){ self.drawWheel(); }; window.addEventListener("resize", this.ro);
+};
+Color.destroy = function(){ window.removeEventListener("resize", this.ro); };
+Color.set = function(st){ this.update(true); this.saved(); };
+Color.update = function(anim){
+  if (!ST || CUR !== this || !$("c-wheel")) return;
+  qa("[data-mode]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(ST.src !== "photo" && b.getAttribute("data-mode") === ST.mode)); });
+  var mi = MODES.filter(function(m){ return m[0] === ST.mode; })[0]; $("c-modetip").textContent = ST.src === "photo" ? "Showing colors from a photo or a saved palette. Choose a harmony or drag the wheel to go back." : mi ? mi[2] : "";
+  $("c-v").value = ST.v; $("c-vo").textContent = Math.round(ST.v) + "%";
+  $("c-sp").value = ST.spread; $("c-spo").textContent = Math.round(ST.spread) + "°";
+  $("c-spw").hidden = ST.src === "photo" || !/analogous|split|tetradic/.test(ST.mode);
+  this.drawWheel(); this.swatches(anim); this.contrastUI(); this.simUI();
+  lst().cur = paletteOf(ST); ICA.save(true);
+};
+Color.drawWheel = function(){
+  var wrap = $("c-wheel"), cv = $("c-wc"); if (!wrap || !ST) return;
+  var W = Math.max(180, Math.min(340, wrap.parentNode.clientWidth - 8)), dpr = Math.min(2, window.devicePixelRatio || 1), N = Math.round(W * dpr);
+  wrap.style.width = wrap.style.height = W + "px";
+  if (this._wk !== N + ":" + Math.round(ST.v)){
+    this._wk = N + ":" + Math.round(ST.v); cv.width = cv.height = N; cv.style.width = cv.style.height = W + "px";
+    var ctx = cv.getContext("2d"), img = ctx.createImageData(N, N), d = img.data, R = N / 2, v = ST.v;
+    for (var y = 0; y < N; y++) for (var x = 0; x < N; x++){
+      var dx = x + 0.5 - R, dy = y + 0.5 - R, r = Math.sqrt(dx * dx + dy * dy), i = (y * N + x) * 4;
+      if (r > R) continue;
+      var hue = (Math.atan2(dy, dx) * 180 / Math.PI + 90 + 360) % 360, c = hsv2rgb(hue, Math.min(1, r / (R - 1)) * 100, v);
+      d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = r > R - 1.2 ? 255 * (R - r) / 1.2 : 255;
+    }
+    ctx.putImageData(img, 0, 0);
+  }
+  var hs = $("c-handles"), lines = $("c-wl"), pts;
+  if (ST.src === "photo" && ST.photo){ pts = ST.photo.map(function(h){ var q = rgb2hsv(hex2rgb(h)); return {h:q[0], s:q[1], v:q[2], hex:h}; }); }
+  else { var hm = harmony(ST); pts = hm.c.map(function(c, i){ return {h:c.h, s:c.s, v:c.v, hex:rgb2hex(hsv2rgb(c.h, c.s, c.v)), base:i === hm.base}; }); }
+  function pos(p){ var a = (p.h - 90) * Math.PI / 180, r = p.s / 100 * 0.5; return [50 + Math.cos(a) * r * 100, 50 + Math.sin(a) * r * 100]; }
+  lines.innerHTML = pts.map(function(p){ var q = pos(p); return '<line x1="50" y1="50" x2="' + q[0] + '" y2="' + q[1] + '"/>'; }).join("");
+  hs.innerHTML = pts.map(function(p, i){ var q = pos(p); return '<button type="button" class="dl-hd' + (p.base ? ' base' : '') + '" data-hd="' + i + '" style="left:' + q[0] + '%;top:' + q[1] + '%;--c:' + p.hex + '" aria-label="' + (p.base ? 'Main color' : 'Color ' + (i + 1)) + ': hue ' + Math.round(p.h) + ' degrees, saturation ' + Math.round(p.s) + ' percent. Arrow keys move it." ' + (p.base ? '' : 'tabindex="-1"') + '></button>'; }).join("");
+  this.pts = pts;
+};
+Color.wheelBind = function(){
+  var self = this, wrap = $("c-wheel"), drag = null;
+  function at(e){ var r = wrap.getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2), R = r.width / 2; return {h:(Math.atan2(dy, dx) * 180 / Math.PI + 90 + 360) % 360, s:clamp(Math.sqrt(dx * dx + dy * dy) / R * 100, 0, 100)}; }
+  wrap.addEventListener("pointerdown", function(e){
+    if (!ST) return; e.preventDefault();
+    var p = at(e), hd = e.target.closest && e.target.closest("[data-hd]"), idx = hd ? +hd.getAttribute("data-hd") : -1;
+    if (ST.src === "photo"){ var cur = harmony(ST); ST.src = "harmony"; idx = -1; void cur; }
+    var hm = harmony(ST), it = idx > -1 ? hm.c[idx] : null;
+    if (!it || idx === hm.base){ drag = {off:0, k:1}; ST.h = p.h; ST.s = p.s; }
+    else drag = {off:((it.h - ST.h) % 360 + 360) % 360, k:ST.s ? it.s / ST.s : 1};
+    try { wrap.setPointerCapture(e.pointerId); } catch(x){}
+    wrap.classList.add("drag"); self.update(false);
+    if (idx > -1){ var b = $("c-handles").querySelector('[data-hd="' + (hm.base) + '"]'); if (b) b.focus({preventScroll:true}); }
+  });
+  wrap.addEventListener("pointermove", function(e){ if (!drag) return; var p = at(e); ST.h = (p.h - drag.off + 360) % 360; ST.s = clamp(p.s / (drag.k || 1), 0, 100); self.update(false); });
+  function end(){ if (!drag) return; drag = null; wrap.classList.remove("drag"); commit(); }
+  wrap.addEventListener("pointerup", end); wrap.addEventListener("pointercancel", end);
+  wrap.addEventListener("keydown", function(e){
+    var hd = e.target.closest && e.target.closest(".dl-hd.base"); if (!hd || !ST) return;
+    var st = e.shiftKey ? 10 : 2, k = e.key;
+    if (k === "ArrowLeft") ST.h = (ST.h - st + 360) % 360; else if (k === "ArrowRight") ST.h = (ST.h + st) % 360; else if (k === "ArrowUp") ST.s = clamp(ST.s + st, 0, 100); else if (k === "ArrowDown") ST.s = clamp(ST.s - st, 0, 100); else return;
+    e.preventDefault(); ST.src = "harmony"; self.update(false); clearTimeout(self.kt); self.kt = setTimeout(commit, 400);
+    var b = $("c-handles").querySelector(".dl-hd.base"); if (b) b.focus({preventScroll:true});
+  });
+};
+Color.swatches = function(anim){
+  var pal = paletteOf(ST), sel = clamp(ST.sel || 0, 0, pal.length - 1), box = $("c-sw"), old = qa(".dl-sw", box);
+  if (old.length === pal.length && !anim){ old.forEach(function(b, i){ b.style.setProperty("--c", pal[i]); b.style.color = inkOn(pal[i]); b.querySelector("b").textContent = pal[i].toUpperCase(); b.setAttribute("aria-pressed", String(i === sel)); b.setAttribute("aria-label", "Color " + (i + 1) + ": " + pal[i]); }); }
+  else {
+    box.innerHTML = pal.map(function(c, i){ return '<button type="button" class="dl-sw" data-sw="' + i + '" aria-pressed="' + (i === sel) + '" aria-label="Color ' + (i + 1) + ': ' + c + '" style="--c:' + c + ';color:' + inkOn(c) + ';--i:' + i + '"><b>' + c.toUpperCase() + '</b></button>'; }).join("");
+    if (anim && !reduced()){ box.classList.remove("dl-pop"); void box.offsetWidth; box.classList.add("dl-pop"); }
+  }
+  $("c-src").textContent = ST.src === "photo" ? "From a photo or saved palette" : (MODES.filter(function(m){ return m[0] === ST.mode; })[0] || [0, ""])[1] + " harmony";
+  var c = pal[sel], rgb = hex2rgb(c), hl = rgb2hsl(rgb), H = c.toUpperCase(), R = "rgb(" + rgb.join(", ") + ")", S = "hsl(" + Math.round(hl[0]) + ", " + Math.round(hl[1]) + "%, " + Math.round(hl[2]) + "%)";
+  $("c-read").innerHTML = '<span class="dl-bigsw" style="background:' + c + '"></span><div class="dl-codes"><button type="button" class="dl-copy" data-copy="' + H + '"><span>HEX</span><b>' + H + '</b></button><button type="button" class="dl-copy" data-copy="' + R + '"><span>RGB</span><b>' + rgb.join(", ") + '</b></button><button type="button" class="dl-copy" data-copy="' + S + '"><span>HSL</span><b>' + Math.round(hl[0]) + '°, ' + Math.round(hl[1]) + '%, ' + Math.round(hl[2]) + '%</b></button></div>' +
+    '<div class="row dl-use"><span class="small muted">Tap a code to copy it.</span><button type="button" class="btn small" data-use="fg">Use as text color</button><button type="button" class="btn small" data-use="bg">Use as background</button></div>';
+  qa(".dl-mini", this.root).forEach(function(m){ var k = m.getAttribute("data-for"); m.innerHTML = pal.concat(["#ffffff", "#111111"]).map(function(x){ return '<button type="button" data-pickc="' + k + '" data-c="' + x + '" style="background:' + x + '" aria-label="Use ' + x + '"></button>'; }).join(""); });
+  this.simUI();
+};
+Color.contrastUI = function(){
+  var fg = ST.fg, bg = ST.bg, r = contrast(fg, bg);
+  $("c-fgc").value = fg; $("c-bgc").value = bg; if (document.activeElement !== $("c-fgt")) $("c-fgt").value = fg; if (document.activeElement !== $("c-bgt")) $("c-bgt").value = bg;
+  var sm = $("c-sample"); sm.style.color = fg; sm.style.background = bg;
+  $("c-ratio").textContent = (Math.floor(r * 100) / 100).toFixed(2);
+  var tests = [["AA", "Normal text", 4.5], ["AA", "Large text", 3], ["AAA", "Normal text", 7], ["AAA", "Large text", 4.5]];
+  $("c-badges").innerHTML = tests.map(function(t){ var ok = r >= t[2]; return '<div class="dl-badge ' + (ok ? 'ok' : 'no') + '"><b>' + (ok ? '✓' : '✗') + ' ' + t[0] + '</b><span>' + t[1] + '<br>' + (ok ? 'passes' : 'needs ' + t[2] + ' : 1') + '</span></div>'; }).join("");
+  var fx = "";
+  [[4.5, "AA"], [7, "AAA"]].forEach(function(t){ if (r >= t[0]) return; var n = nearestPass(fg, bg, t[0]); if (!n) return; fx += '<div class="dl-fix"><span class="dl-fixsw" style="background:' + bg + ';color:' + n + '">Aa</span><span class="small">Closest text color that passes <b>' + t[1] + '</b>: <code>' + n + '</code> (' + contrast(n, bg).toFixed(2) + ' : 1)</span><button type="button" class="btn small" data-fix="' + n + '">Use it</button></div>'; });
+  $("c-fix").innerHTML = fx || '<p class="small dl-good">✓ This pair passes every level for text.</p>';
+  this.simUI();
+};
+Color.simUI = function(){
+  if (!ST) return; var t = ST.sim || "none", pal = paletteOf(ST);
+  qa("[data-sim]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-sim") === t)); });
+  var info = SIMS.filter(function(s){ return s[0] === t; })[0] || SIMS[0];
+  $("c-simtip").textContent = t === "none" ? "Choose a type of color-vision deficiency to see your palette and your contrast pair through it." : info[2];
+  $("c-simlab").textContent = t === "none" ? "Simulated" : info[1];
+  $("c-simA").innerHTML = pal.map(function(c){ return '<span style="background:' + c + '"></span>'; }).join("");
+  $("c-simB").innerHTML = pal.map(function(c){ return '<span style="background:' + simHex(c, t) + '"></span>'; }).join("");
+  var s = $("c-simsample"); s.style.color = simHex(ST.fg, t); s.style.background = simHex(ST.bg, t);
+  var ph = $("c-simph");
+  if (this.photoImg){ ph.hidden = t === "none"; if (t !== "none"){ var src = $("c-phc"); ph.width = src.width; ph.height = src.height; var x = ph.getContext("2d"); x.drawImage(src, 0, 0); try { var im = x.getImageData(0, 0, ph.width, ph.height), d = im.data; for (var i = 0; i < d.length; i += 4){ var q = simulate([d[i], d[i + 1], d[i + 2]], t); d[i] = q[0]; d[i + 1] = q[1]; d[i + 2] = q[2]; } x.putImageData(im, 0, 0); } catch(e){} } }
+};
+Color.saved = function(){
+  var box = $("c-saved"); if (!box) return; var P = lst().palettes;
+  box.innerHTML = P.length ? '<div class="sub">Saved palettes</div><ul class="dl-pals">' + P.map(function(p, i){ return '<li><button type="button" class="dl-pal" data-loadpal="' + i + '" aria-label="Load saved palette ' + (i + 1) + '">' + p.colors.map(function(c){ return '<span style="background:' + c + '"></span>'; }).join("") + '</button><button type="button" class="dl-x" data-delpal="' + i + '" aria-label="Delete saved palette ' + (i + 1) + '">×</button></li>'; }).join("") + '</ul>' : '';
+};
+Color.photo = function(file, K){
+  var self = this, url = URL.createObjectURL(file), img = new Image();
+  img.onload = function(){
+    var c = $("c-phc"), mx = 640, s = Math.min(1, mx / Math.max(img.width, img.height)); c.width = Math.max(1, Math.round(img.width * s)); c.height = Math.max(1, Math.round(img.height * s));
+    var x = c.getContext("2d"); x.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+    var t = mkCanvas(Math.max(1, Math.round(c.width * 96 / Math.max(c.width, c.height))), Math.max(1, Math.round(c.height * 96 / Math.max(c.width, c.height)))), tx = t.getContext("2d"); tx.drawImage(c, 0, 0, t.width, t.height);
+    var d; try { d = tx.getImageData(0, 0, t.width, t.height).data; } catch(e){ toast("This photo couldn’t be read."); return; }
+    var px = []; for (var i = 0; i < d.length; i += 4) if (d[i + 3] > 128) px.push([d[i], d[i + 1], d[i + 2]]);
+    self.photoPx = px; self.photoImg = true; $("c-photo").hidden = false; self.runK(K); self.simUI();
+  };
+  img.onerror = function(){ URL.revokeObjectURL(url); toast("That file couldn’t be opened as an image."); };
+  img.src = url;
+};
+Color.runK = function(K){ var self = this; $("c-phsw").innerHTML = '<span class="small muted">Finding colors…</span>'; setTimeout(function(){ self.photoCols = kmeans(self.photoPx, K); $("c-phsw").innerHTML = self.photoCols.map(function(c, i){ return '<span style="background:' + c + ';--i:' + i + '" title="' + c + '"></span>'; }).join(""); if (!reduced()){ var b = $("c-phsw"); b.classList.remove("dl-pop"); void b.offsetWidth; b.classList.add("dl-pop"); } }, 30); };
+/* the PNG: palette, codes and the contrast pair */
+Color.card = function(st, scale, fitW, aspect){
+  var W = 1200, H = aspect ? Math.round(W * aspect) : 760, s = fitW ? fitW / W * (scale || 1) : (scale || 1), c = mkCanvas(W * s, H * s), x = c.getContext("2d"); x.scale(s, s);
+  var pal = paletteOf(st), sim = st.sim && st.sim !== "none" ? st.sim : null;
+  x.fillStyle = "#fbf7f0"; x.fillRect(0, 0, W, H);
+  var top = aspect ? Math.max(0, (H - 760) / 2) : 0; x.translate(0, top);
+  x.fillStyle = "#2e1d15"; x.font = "800 44px " + UIFONT; x.textBaseline = "alphabetic"; x.textAlign = "left";
+  x.fillText(st.src === "photo" ? "Palette from a photo" : ((MODES.filter(function(m){ return m[0] === st.mode; })[0] || [0, "Color"])[1] + " palette"), 60, 92);
+  var gw = (W - 120 - (pal.length - 1) * 16) / pal.length;
+  pal.forEach(function(col, i){ var px0 = 60 + i * (gw + 16); x.fillStyle = col; rrect(x, px0, 130, gw, 330, 22); x.fill(); x.fillStyle = inkOn(col); x.font = "600 " + (pal.length > 5 ? 22 : 26) + "px " + MONOFONT; x.fillText(col.toUpperCase(), px0 + 18, 430);
+    if (sim){ x.fillStyle = simHex(col, sim); rrect(x, px0, 476, gw, 46, 12); x.fill(); } });
+  if (sim){ x.fillStyle = "#6b5444"; x.font = "400 22px " + BODYFONT; x.fillText("Below each color: as seen with " + ((SIMS.filter(function(q){ return q[0] === sim; })[0] || [0, ""])[1]).toLowerCase(), 60, 556); }
+  var y0 = sim ? 590 : 510, r = contrast(st.fg, st.bg);
+  x.fillStyle = st.bg; rrect(x, 60, y0, W - 120, 150, 22); x.fill(); x.strokeStyle = "rgba(0,0,0,.12)"; x.lineWidth = 2; x.stroke();
+  x.fillStyle = st.fg; x.font = "800 40px " + UIFONT; x.fillText("Aa  Text on background", 92, y0 + 68);
+  x.font = "400 24px " + BODYFONT; x.fillText(st.fg.toUpperCase() + " on " + st.bg.toUpperCase() + " · " + (Math.floor(r * 100) / 100).toFixed(2) + " : 1 · " + (r >= 7 ? "AAA" : r >= 4.5 ? "AA" : r >= 3 ? "AA for large text only" : "fails WCAG for text"), 92, y0 + 112);
+  x.setTransform(1, 0, 0, 1, 0, 0);
+  return c;
+};
+
+/* =====================================================================
+   TYPE STUDIO
+   ===================================================================== */
+var SAMPLES = {
+  en:{label:"English", text:"Type is the voice of a page. Before anyone reads a word, the shapes of the letters set a mood: calm or loud, old or new, careful or playful. Choose a typeface for the job the words have to do. Then give the text room to breathe: a comfortable size, enough space between the lines, and lines that are not too long to follow."},
+  ja:{label:"日本語", font:"notojp", text:"文字は、ページの声です。読む前に、文字の形で気持ちが伝わります。読みやすくするために、文字の大きさ、行の間、一行の長さを考えましょう。"},
+  ar:{label:"العربية", font:"notoarabic", text:"الخط هو صوت الصفحة. قبل أن نقرأ أي كلمة، يخبرنا شكل الحروف بالكثير."},
+  hi:{label:"हिन्दी", font:"notodeva", text:"अक्षर पन्ने की आवाज़ हैं। कोई शब्द पढ़ने से पहले ही अक्षरों का आकार हमें बहुत कुछ बता देता है।"}
+};
+var PAIRS = [
+  ["bodoni", "opensans", "A high-contrast serif for headings with a calm humanist sans for reading: a classic magazine pair."],
+  ["jost", "baskervville", "A geometric sans on top, a bookish transitional serif underneath."],
+  ["zillaslab", "inter", "A sturdy slab heading with a neutral sans body: clear and friendly."],
+  ["bebas", "opensans", "Tall display capitals for the headline only, with an easy-reading sans for the text."],
+  ["ebgaramond", "ebgaramond", "One family for both: contrast comes from size and weight instead of a second typeface."],
+  ["inter", "ebgaramond", "A plain sans heading over an old-style serif body: quiet contrast."],
+  ["pacifico", "jost", "A script for a few words of personality, a geometric sans for everything else."]
+];
+var RATIOS = [[1.2, "Minor third"], [1.25, "Major third"], [1.333, "Perfect fourth"], [1.5, "Perfect fifth"], [1.618, "Golden ratio"]];
+var PARTS = [
+  ["baseline", "Baseline", "The invisible line the letters sit on. Parts of letters like p and y hang below it."],
+  ["xheight", "x-height", "The height of lowercase letters without ascenders, like x, o and a. A larger x-height makes text look bigger and easier to read at small sizes."],
+  ["cap", "Cap height", "The height of capital letters, like H."],
+  ["asc", "Ascender", "The part of a lowercase letter that rises above the x-height, as in b, d, h and k."],
+  ["desc", "Descender", "The part of a letter that drops below the baseline, as in p, g and y."],
+  ["counter", "Counter", "The enclosed or partly enclosed space inside a letter, as in o, b and e."],
+  ["serif", "Serif", "The small finishing stroke at the end of a main stroke. Typefaces without them are sans serif: sans means “without”."],
+  ["stem", "Stem", "The main vertical stroke of a letter, as in H, l and b."],
+  ["bowl", "Bowl", "The curved stroke that surrounds a counter, as in b, d, o and p."]
+];
+var LATIN = FONTS.filter(function(f){ return !f.script; });
+var Type = {id:"type"};
+Type.init = function(){ var p = lst().pair || {}; return {sec:"tester", font:"opensans", weight:400, size:20, lh:1.5, measure:560, track:0, align:"left", script:"en", text:"", head:p.head || "bodoni", body:p.body || "opensans", ratio:1.25, base:18, ana:"ebgaramond", part:"baseline"}; };
+function fontOpts(sel, list){ var g = {}; (list || LATIN).forEach(function(f){ (g[f.cls] = g[f.cls] || []).push(f); }); return (list || LATIN).map(function(f){ return '<option value="' + f.id + '"' + (f.id === sel ? ' selected' : '') + '>' + esc(f.name) + ' · ' + esc(f.cls) + '</option>'; }).join(""); }
+Type.mount = function(root){
+  var self = this; self.root = root;
+  root.innerHTML = '<div class="dl-chips dl-secs" role="group" aria-label="Type Studio sections">' + [["tester", "Type tester"], ["anatomy", "Anatomy"], ["pair", "Pairing bench"], ["scale", "Hierarchy"]].map(function(s){ return '<button type="button" data-sec="' + s[0] + '" aria-pressed="false">' + s[1] + '</button>'; }).join("") + '</div>' +
+  /* tester */
+  '<div class="dl-sec" id="t-tester"><div class="dl-cols wide">' +
+    '<div class="dl-col"><section class="dl-panel"><div class="dl-ph"><h2>Type tester</h2><div class="dl-chips" id="t-scripts" role="group" aria-label="Writing system">' + Object.keys(SAMPLES).map(function(k){ return '<button type="button" data-script="' + k + '" aria-pressed="false" lang="' + k + '">' + SAMPLES[k].label + '</button>'; }).join("") + '</div></div>' +
+      '<div class="dl-fontstrip" id="t-fonts" role="group" aria-label="Typefaces"></div>' +
+      '<p class="small dl-about" id="t-about"></p>' +
+      '<div class="dl-measurewrap" id="t-mw"><div class="dl-preview" id="t-prev" tabindex="0" aria-label="Preview text"></div></div>' +
+      '<label class="small dl-own"><span>Your own text (optional)</span><textarea id="t-own" rows="2" placeholder="Type or paste your own words to see them set…"></textarea></label>' +
+    '</section></div>' +
+    '<div class="dl-col narrow"><section class="dl-panel"><h2>Settings</h2>' +
+      '<div class="dl-cpl" id="t-cpl"><div class="dl-cplbar" aria-hidden="true"><i class="band"></i><i class="pin" id="t-cplpin"></i></div><p class="small" id="t-cplmsg" aria-live="polite"></p></div>' +
+      '<div class="dl-sls">' +
+        '<label class="dl-sl"><span>Size</span><input type="range" id="t-size" min="10" max="72" step="1"><output id="t-sizeo"></output></label>' +
+        '<label class="dl-sl"><span>Line height</span><input type="range" id="t-lh" min="0.9" max="2.4" step="0.05"><output id="t-lho"></output></label>' +
+        '<label class="dl-sl"><span>Line length</span><input type="range" id="t-meas" min="160" max="1000" step="10"><output id="t-measo"></output></label>' +
+        '<label class="dl-sl"><span>Tracking</span><input type="range" id="t-track" min="-60" max="300" step="5"><output id="t-tracko"></output></label>' +
+        '<label class="dl-sl" id="t-wrow"><span>Weight</span><input type="range" id="t-weight" min="300" max="900" step="50"><output id="t-weighto"></output></label>' +
+      '</div>' +
+      '<div class="dl-alg"><span class="small">Alignment</span><div class="seg3" role="group" aria-label="Alignment">' + [["left", "Left"], ["center", "Center"], ["right", "Right"], ["justify", "Justify"]].map(function(a){ return '<button type="button" data-align="' + a[0] + '" aria-pressed="false">' + a[1] + '</button>'; }).join("") + '</div></div>' +
+      '<p class="small muted" id="t-tiptext"></p>' +
+    '</section></div></div></div>' +
+  /* anatomy */
+  '<div class="dl-sec" id="t-anatomy" hidden><section class="dl-panel"><div class="dl-ph"><h2>Anatomy of a letter</h2><select id="t-anaf" aria-label="Typeface for the anatomy view">' + fontOpts("", FONTS.filter(function(f){ return /ebgaramond|baskervville|bodoni|zillaslab|jost|opensans|inter|comic/.test(f.id); })) + '</select></div>' +
+    '<div class="dl-chips" id="t-parts" role="group" aria-label="Parts of letters">' + PARTS.map(function(p){ return '<button type="button" data-part="' + p[0] + '" aria-pressed="false">' + p[1] + '</button>'; }).join("") + '</div>' +
+    '<div class="dl-anawrap"><canvas id="t-ana" role="img" aria-label="The word Hobby, set large"></canvas></div>' +
+    '<p class="dl-def" id="t-def" aria-live="polite"></p></section></div>' +
+  /* pairing */
+  '<div class="dl-sec" id="t-pair" hidden><section class="dl-panel"><div class="dl-ph"><h2>Pairing bench</h2><button class="btn small" id="t-try">🎲 Try a good pair</button></div>' +
+    '<div class="dl-pairsel"><label><span class="small">Heading typeface</span><select id="t-head">' + fontOpts("", LATIN) + '</select></label><label><span class="small">Body typeface</span><select id="t-body">' + fontOpts("", LATIN) + '</select></label></div>' +
+    '<div class="dl-pairside" id="t-side"></div>' +
+    '<p class="dl-tip small" id="t-pairtip" aria-live="polite"></p>' +
+    '<article class="dl-article" id="t-art"><h3 class="k">Neighborhood</h3><h2 class="hd">The little library on Elm Street</h2><p class="dk">How one wooden box of books turned strangers into neighbors.</p><p>It started with a single shelf by a garden gate. Anyone could take a book or leave one. Within a month, the box needed a second shelf, and people who had lived on the same street for years began to stop and talk.</p><p>Small, shared things work like this. They give people a reason to pause, and a pause is often all a conversation needs.</p></article>' +
+  '</section></div>' +
+  /* hierarchy */
+  '<div class="dl-sec" id="t-scale" hidden><section class="dl-panel"><h2>Hierarchy builder</h2><p class="small muted">Pick a body size and a ratio. Each level is the one below it multiplied by the ratio, so the sizes feel related. Fonts come from the Pairing bench.</p>' +
+    '<div class="dl-sls"><label class="dl-sl"><span>Body size</span><input type="range" id="t-base" min="12" max="24" step="1"><output id="t-baseo"></output></label></div>' +
+    '<div class="dl-chips" id="t-ratios" role="group" aria-label="Scale ratio">' + RATIOS.map(function(r){ return '<button type="button" data-ratio="' + r[0] + '" aria-pressed="false">' + r[0] + ' · ' + r[1] + '</button>'; }).join("") + '</div>' +
+    '<div class="dl-ladder" id="t-ladder"></div></section></div>';
+  qa("[data-sec]", root).forEach(function(b){ b.onclick = function(){ ST.sec = b.getAttribute("data-sec"); self.update(); commit(); }; });
+  qa("[data-script]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-script"); ST.script = k; if (SAMPLES[k].font) ST.font = SAMPLES[k].font; else if (FONT[ST.font].script) ST.font = "opensans"; ST.text = ""; self.update(); commit(); }; });
+  $("t-fonts").addEventListener("click", function(e){ var b = e.target.closest("[data-font]"); if (!b) return; ST.font = b.getAttribute("data-font"); ST.weight = fw(ST.font, ST.weight); self.update(); commit(); });
+  function sl(id, k, fmt){ var el = $(id); el.oninput = function(){ ST[k] = +el.value; self.update(); }; el.onchange = commit; }
+  sl("t-size", "size"); sl("t-lh", "lh"); sl("t-meas", "measure"); sl("t-track", "track"); sl("t-weight", "weight"); sl("t-base", "base");
+  qa("[data-align]", root).forEach(function(b){ b.onclick = function(){ ST.align = b.getAttribute("data-align"); self.update(); commit(); }; });
+  $("t-own").oninput = function(){ ST.text = this.value; self.update(); clearTimeout(self.tt); self.tt = setTimeout(commit, 700); };
+  $("t-anaf").onchange = function(){ ST.ana = this.value; self.update(); commit(); };
+  qa("[data-part]", root).forEach(function(b){ b.onclick = function(){ ST.part = b.getAttribute("data-part"); self.update(); commit(); }; });
+  $("t-head").onchange = function(){ ST.head = this.value; self.pairSave(); self.update(); commit(); };
+  $("t-body").onchange = function(){ ST.body = this.value; self.pairSave(); self.update(); commit(); };
+  $("t-try").onclick = function(){ var cur = PAIRS.map(function(p){ return p[0] + p[1]; }).indexOf(ST.head + ST.body), p = PAIRS[(cur + 1) % PAIRS.length]; ST.head = p[0]; ST.body = p[1]; self.pairSave(); self.update(); commit(); };
+  qa("[data-ratio]", root).forEach(function(b){ b.onclick = function(){ ST.ratio = +b.getAttribute("data-ratio"); self.update(); commit(); }; });
+  this.ro = function(){ clearTimeout(self.rt); self.rt = setTimeout(function(){ self.update(); }, 120); }; window.addEventListener("resize", this.ro);
+  this.fontsLoaded = function(){ clearTimeout(self.ft); self.ft = setTimeout(function(){ self._ak = ""; self.update(); }, 60); };
+};
+Type.destroy = function(){ window.removeEventListener("resize", this.ro); if (this._cl){ try { this._cl.remove(); } catch(e){} this._cl = null; } };
+Type.pairSave = function(){ lst().pair = {head:ST.head, body:ST.body}; ICA.save(true); };
+Type.set = function(){ this._ak = ""; $("t-own").value = ST.text || ""; this.update(); };
+Type.update = function(){
+  if (!ST || CUR !== this || !$("t-tester")) return; var root = this.root, self = this;
+  qa("[data-sec]", root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-sec") === ST.sec)); });
+  ["tester", "anatomy", "pair", "scale"].forEach(function(s){ $("t-" + s).hidden = ST.sec !== s; });
+  needFonts([[ST.font, ST.weight], [ST.ana, 400], [ST.head, 700], [ST.body, 400]]);
+  if (ST.sec === "tester") this.tester(); else if (ST.sec === "anatomy") this.anatomy(); else if (ST.sec === "pair") this.pair(); else this.scale();
+};
+Type.tester = function(){
+  var f = FONT[ST.font] || FONT.opensans, sc = SAMPLES[ST.script] || SAMPLES.en, list = sc.font ? [FONT[sc.font]] : LATIN;
+  qa("[data-script]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-script") === ST.script)); });
+  var strip = $("t-fonts");
+  if (strip.getAttribute("data-k") !== ST.script){ strip.setAttribute("data-k", ST.script); strip.innerHTML = list.map(function(x){ return '<button type="button" class="dl-font" data-font="' + x.id + '" aria-pressed="false"><span class="ag" style="font-family:' + esc(fam(x.id)) + '">' + (x.script === "ja" ? "文字" : x.script === "ar" ? "خط" : x.script === "hi" ? "अक्षर" : x.id === "bebas" ? "AG" : "Ag") + '</span><b>' + esc(x.name) + '</b><span class="cl">' + esc(x.cls) + '</span></button>'; }).join("") + (sc.font ? '<p class="small muted dl-scriptnote">Most typefaces cover only some writing systems. Families like Noto, made for many scripts, keep a page with mixed languages looking consistent.</p>' : ''); }
+  qa("[data-font]", strip).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-font") === f.id)); });
+  if (strip.getAttribute("data-f") !== f.id){ strip.setAttribute("data-f", f.id); var on = strip.querySelector('[aria-pressed="true"]'); if (on) strip.scrollLeft = Math.max(0, on.offsetLeft - strip.offsetLeft - 8); }
+  $("t-about").innerHTML = '<b>' + esc(f.name) + '</b> · ' + esc(f.cls) + '. ' + esc(f.about);
+  var w = fw(f.id, ST.weight), single = f.w[0] === f.w[1];
+  $("t-weight").min = f.w[0]; $("t-weight").max = f.w[1]; $("t-weight").step = f.step || 50; $("t-weight").value = w; $("t-weight").disabled = single; $("t-weighto").textContent = single ? "only " + w : w;
+  $("t-size").value = ST.size; $("t-sizeo").textContent = ST.size + " px";
+  $("t-lh").value = ST.lh; $("t-lho").textContent = (+ST.lh).toFixed(2);
+  $("t-track").value = ST.track; $("t-tracko").textContent = (ST.track > 0 ? "+" : "") + ST.track;
+  qa("[data-align]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-align") === ST.align)); });
+  var mw = $("t-mw"), mcs = getComputedStyle(mw), avail = Math.max(120, mw.clientWidth - (parseFloat(mcs.paddingLeft) || 0) - (parseFloat(mcs.paddingRight) || 0) - 2), width = Math.min(ST.measure, avail);
+  $("t-meas").value = ST.measure; $("t-measo").textContent = ST.measure + " px" + (width < ST.measure ? " (" + Math.round(width) + " fits here)" : "");
+  var p = $("t-prev"), text = ST.text || sc.text;
+  p.style.fontFamily = fam(f.id); p.style.fontWeight = w; p.style.fontSize = ST.size + "px"; p.style.lineHeight = ST.lh; p.style.letterSpacing = (ST.track / 1000) + "em"; p.style.textAlign = ST.align; p.style.width = width + "px";
+  p.setAttribute("dir", isRTL(text) ? "rtl" : "ltr"); p.setAttribute("lang", ST.script === "en" ? "en" : ST.script);
+  if (p.textContent !== text) p.textContent = text;
+  /* Characters per line. Bringhurst (The Elements of Typographic Style, §2.1.2): 45–75 characters is widely regarded as
+     satisfactory for a single column, 66 as ideal. Butterick (Practical Typography, "Line length"): an average of 45–90.
+     The meter is green inside 45–75 and amber outside. The guide is for alphabetic scripts, so other scripts get no color. */
+  var cv = this._m || (this._m = mkCanvas(10, 10)), x = cv.getContext("2d"); x.font = w + " " + ST.size + "px " + fam(f.id);
+  var sample = text.replace(/\s+/g, " ").slice(0, 400), avg = x.measureText(sample).width / Math.max(1, sample.length) + ST.track / 1000 * ST.size, cpl = Math.round(width / Math.max(0.1, avg));
+  /* Count the real lines when there are enough of them: width ÷ average letter is the most a line can hold, but ragged
+     line ends lose part of a word each time, so real lines run 3–7 characters shorter. A hidden copy is measured because
+     the visible preview animates its width. */
+  var real = this.realCPL(p, width, sample); if (real) cpl = real;
+  var latin = !sc.font, ok = cpl >= 45 && cpl <= 75, pin = $("t-cplpin");
+  pin.style.left = clamp((cpl - 20) / 100 * 100, 0, 100) + "%"; $("t-cpl").className = "dl-cpl " + (latin ? (ok ? "ok" : "warn") : "na");
+  $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t carry over directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.");
+  var tip = ST.lh < 1.2 ? "Tight line height: lines may collide, especially with ascenders and descenders." : ST.lh > 1.9 ? "Very loose line height: lines start to look like separate items." : ST.track > 120 && ST.size < 28 ? "Wide tracking makes body text slower to read; save it for short capitals." : ST.size < 14 ? "Small for reading on a screen: body text is usually 16 px or more." : "Line height between about 1.3 and 1.6 suits most body text.";
+  $("t-tiptext").textContent = tip;
+};
+Type.realCPL = function(p, width, sample){
+  try {
+    var c = this._cl; if (!c || !document.body.contains(c)){ c = this._cl = document.createElement("div"); c.className = "dl-preview"; c.setAttribute("aria-hidden", "true"); c.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;transition:none"; document.body.appendChild(c); }
+    ["fontFamily", "fontWeight", "fontSize", "lineHeight", "letterSpacing"].forEach(function(k){ c.style[k] = p.style[k]; });
+    c.style.width = width + "px"; c.setAttribute("dir", p.getAttribute("dir") || "ltr"); c.setAttribute("lang", p.getAttribute("lang") || "en"); c.textContent = sample;
+    var t = c.firstChild, r = document.createRange(), tops = [], n = [], i, rc;
+    if (!t) return 0;
+    for (i = 0; i < sample.length; i++){ r.setStart(t, i); r.setEnd(t, i + 1); rc = r.getClientRects()[0]; if (!rc) continue; var y = Math.round(rc.top); if (!tops.length || Math.abs(y - tops[tops.length - 1]) > 2){ tops.push(y); n.push(0); } n[n.length - 1]++; }
+    if (n.length < 3) return 0;
+    n.pop();   /* the last line is usually short: leave it out */
+    return Math.round(n.reduce(function(a, b){ return a + b; }, 0) / n.length);
+  } catch(e){ return 0; }
+};
+Type.pair = function(){
+  var hd = FONT[ST.head] || FONT.bodoni, bd = FONT[ST.body] || FONT.opensans;
+  $("t-head").value = hd.id; $("t-body").value = bd.id;
+  $("t-side").innerHTML = [["Heading", hd, 700], ["Body", bd, 400]].map(function(q){ return '<div class="dl-face"><span class="sub">' + q[0] + '</span><span class="ag" style="font-family:' + esc(fam(q[1].id)) + ';font-weight:' + fw(q[1].id, q[2]) + '">' + (q[1].id === "bebas" ? "AA" : "Aa") + '</span><b>' + esc(q[1].name) + '</b><span class="small muted">' + esc(q[1].cls) + '</span></div>'; }).join("");
+  var a = $("t-art"); a.querySelector(".hd").style.fontFamily = fam(hd.id); a.querySelector(".hd").style.fontWeight = fw(hd.id, 700); a.querySelector(".k").style.fontFamily = fam(bd.id);
+  qa("p", a).forEach(function(p){ p.style.fontFamily = fam(bd.id); });
+  var pr = PAIRS.filter(function(p){ return p[0] === hd.id && p[1] === bd.id; })[0], tip;
+  if (pr) tip = "✓ " + pr[2];
+  else if (/script|display/.test(bd.kind)) tip = "⚠ " + bd.name + " is hard to read in paragraphs. Use it for a few words in headings, and choose a calmer face for the body.";
+  else if (hd.id === bd.id) tip = "✓ One family for both is safe. Make headings stand out with size and weight.";
+  else if (hd.kind === bd.kind && hd.kind !== "display") tip = "⚠ Two different " + (hd.kind === "serif" ? "serifs" : hd.kind === "sans" ? "sans serifs" : "faces of the same kind") + " can look like a mistake: similar, but not the same. Choose one, or two that clearly differ.";
+  else tip = "✓ Different kinds of typeface give clear contrast between heading and body. Check that they share a mood.";
+  $("t-pairtip").textContent = tip;
+};
+Type.scale = function(){
+  var hd = FONT[ST.head] || FONT.bodoni, bd = FONT[ST.body] || FONT.opensans, b = ST.base, r = ST.ratio;
+  $("t-base").value = b; $("t-baseo").textContent = b + " px";
+  qa("[data-ratio]", this.root).forEach(function(x){ x.setAttribute("aria-pressed", String(+x.getAttribute("data-ratio") === r)); });
+  var steps = [["H1", b * r * r * r, hd, 700, "Main title"], ["H2", b * r * r, hd, 700, "Section heading"], ["H3", b * r, hd, 600, "Subheading"], ["Body", b, bd, 400, "Text for reading, sized for comfort."], ["Caption", b / r, bd, 400, "Captions, notes and labels"]];
+  $("t-ladder").innerHTML = steps.map(function(s){ return '<div class="rung"><span class="lab"><b>' + s[0] + '</b><span>' + r1(s[1]) + ' px</span></span><span class="spec" style="font-family:' + esc(fam(s[2].id)) + ';font-weight:' + fw(s[2].id, s[3]) + ';font-size:' + r1(Math.min(s[1], 96)) + 'px">' + esc(s[4]) + '</span></div>'; }).join("");
+};
+/* anatomy: the word drawn large; lines from the font's own measurements; letter parts found from the pixels of each letter */
+Type.anatomy = function(){
+  var cv = $("t-ana"), wrapW = cv.parentNode.clientWidth || 320, W = Math.min(wrapW, 760), H = Math.round(W * 0.56), dpr = Math.min(2, window.devicePixelRatio || 1);
+  $("t-anaf").value = ST.ana;
+  qa("[data-part]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-part") === ST.part)); });
+  var part = PARTS.filter(function(p){ return p[0] === ST.part; })[0] || PARTS[0], fstr0 = function(sz){ return "400 " + sz + "px " + fam(ST.ana); };
+  var key = [W, dpr, ST.ana, ST.part, document.documentElement.getAttribute("data-theme") || "", matchMedia("(prefers-color-scheme: dark)").matches, (function(){ try { return document.fonts.check(fstr0(40)); } catch(e){ return ""; } })()].join("|"); if (this._ak === key) return; this._ak = key;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + "px"; cv.style.height = H + "px";
+  var x = cv.getContext("2d"), word = "Hobby", fstr = function(sz){ return "400 " + sz + "px " + fam(ST.ana); };
+  var F = H * 0.46; x.font = fstr(F); var tw = x.measureText(word).width; if (tw > W * 0.84){ F *= W * 0.84 / tw; x.font = fstr(F); tw = x.measureText(word).width; }
+  var x0 = (W - tw) / 2, base = H * 0.68;
+  function asc(s){ var m = x.measureText(s); return m.actualBoundingBoxAscent || 0; } function des(s){ var m = x.measureText(s); return m.actualBoundingBoxDescent || 0; }
+  var xh = asc("x"), cap = asc("H"), ah = Math.max(asc("b"), asc("d"), asc("h")), dh = Math.max(des("p"), des("y"));
+  var ink = css("--ink"), soft = css("--soft"), acc = css("--rose"), line = css("--line"), bg = css("--panel");
+  x.setTransform(dpr, 0, 0, dpr, 0, 0); x.fillStyle = bg; x.fillRect(0, 0, W, H);
+  var gl = [["baseline", base, "Baseline"], ["xheight", base - xh, "x-height"], ["cap", base - cap, "Cap height"], ["asc", base - ah, "Ascender line"], ["desc", base + dh, "Descender line"]];
+  gl.forEach(function(g){ var on = g[0] === ST.part; x.strokeStyle = on ? acc : line; x.lineWidth = on ? 2.5 : 1; x.setLineDash(on ? [] : [4, 4]); x.beginPath(); x.moveTo(6, Math.round(g[1]) + 0.5); x.lineTo(W - 6, Math.round(g[1]) + 0.5); x.stroke(); });
+  x.setLineDash([]);
+  var lettersX = []; for (var i = 0; i < word.length; i++) lettersX.push(x0 + x.measureText(word.slice(0, i)).width);
+  /* per-letter masks, in device pixels */
+  var PW = cv.width, PH = cv.height, off = this._off || (this._off = document.createElement("canvas")); off.width = PW; off.height = PH; var ox = off.getContext("2d");
+  function mask(i){ ox.setTransform(1, 0, 0, 1, 0, 0); ox.clearRect(0, 0, PW, PH); ox.setTransform(dpr, 0, 0, dpr, 0, 0); ox.font = fstr(F); ox.fillStyle = "#000"; ox.textBaseline = "alphabetic"; ox.textAlign = "left"; ox.fillText(word[i], lettersX[i], base); var d = ox.getImageData(0, 0, PW, PH).data, a = new Uint8Array(PW * PH), al = new Uint8Array(PW * PH), bb = [PW, PH, -1, -1]; for (var p = 0, q = 3; p < a.length; p++, q += 4){ al[p] = d[q] > 24 ? 1 : 0; if (d[q] > 110){ a[p] = 1; var px = p % PW, py = (p - px) / PW; if (px < bb[0]) bb[0] = px; if (py < bb[1]) bb[1] = py; if (px > bb[2]) bb[2] = px; if (py > bb[3]) bb[3] = py; } } return {a:a, al:al, bb:bb}; }
+  function runs(m, y0, y1, x0b, x1b, need){ var out = [], cur = null; for (var cx = x0b; cx <= x1b; cx++){ var n = 0, t = 0; for (var cy = Math.round(y0); cy <= Math.round(y1); cy++){ t++; if (m.a[cy * PW + cx]) n++; } var on = t && n / t >= need; if (on){ if (!cur) cur = [cx, cx]; else cur[1] = cx; } else if (cur){ out.push(cur); cur = null; } } if (cur) out.push(cur); return out; }
+  function counters(m){ var b = m.bb, x1 = Math.max(0, b[0] - 2), y1 = Math.max(0, b[1] - 2), x2 = Math.min(PW - 1, b[2] + 2), y2 = Math.min(PH - 1, b[3] + 2), w = x2 - x1 + 1, h = y2 - y1 + 1, seen = new Uint8Array(w * h), st = [];
+    for (var cx = 0; cx < w; cx++){ st.push(cx, 0, cx, h - 1); } for (var cy = 0; cy < h; cy++){ st.push(0, cy, w - 1, cy); }
+    while (st.length){ var yy = st.pop(), xx = st.pop(); if (xx < 0 || yy < 0 || xx >= w || yy >= h) continue; var k = yy * w + xx; if (seen[k] || m.al[(yy + y1) * PW + xx + x1]) continue; seen[k] = 1; st.push(xx + 1, yy, xx - 1, yy, xx, yy + 1, xx, yy - 1); }
+    var out = []; for (var yy2 = 0; yy2 < h; yy2++) for (var xx2 = 0; xx2 < w; xx2++){ var kk = yy2 * w + xx2; if (!seen[kk] && !m.al[(yy2 + y1) * PW + xx2 + x1]) out.push((yy2 + y1) * PW + xx2 + x1); } return out; }
+  var hi = new Uint8Array(PW * PH), tint = new Uint8Array(PW * PH), note = "";
+  var D = dpr, bY = Math.round(base * D), xY = Math.round((base - xh) * D);
+  if (ST.part === "asc"){ var mb = mask(2); for (var p = 0; p < hi.length; p++) if (mb.a[p] && p / PW < xY - 1) hi[p] = 1; }
+  else if (ST.part === "desc"){ [3, 4].forEach(function(i){ var m = mask(i); for (var p = 0; p < hi.length; p++) if (m.a[p] && p / PW > bY + 1) hi[p] = 1; }); }
+  else if (ST.part === "counter"){ [1, 2].forEach(function(i){ counters(mask(i)).forEach(function(p){ tint[p] = 1; }); }); }
+  else if (ST.part === "stem" || ST.part === "serif"){
+    var mh = mask(0), b0 = mh.bb, hh = b0[3] - b0[1], st = runs(mh, b0[1] + hh * 0.14, b0[1] + hh * 0.36, b0[0], b0[2], 0.97);
+    if (ST.part === "stem"){ var s0 = st[0]; if (s0) for (var p2 = 0; p2 < hi.length; p2++){ var px = p2 % PW; if (mh.a[p2] && px >= s0[0] && px <= s0[1]) hi[p2] = 1; } }
+    else { var n = 0, tot = 0; for (var p3 = 0; p3 < hi.length; p3++){ if (!mh.a[p3]) continue; tot++; var qx = p3 % PW, qy = (p3 - qx) / PW; var inStem = st.some(function(r){ return qx >= r[0] - 1 && qx <= r[1] + 1; }); var band = qy <= b0[1] + hh * 0.12 || qy >= b0[3] - hh * 0.12; if (!inStem && band){ hi[p3] = 1; n++; } } if (n < tot * 0.02){ note = " " + FONT[ST.ana].name + " has no serifs: it is a sans serif. Try a serif typeface from the menu."; hi = new Uint8Array(PW * PH); } }
+  }
+  else if (ST.part === "bowl"){ var m2 = mask(2), bb2 = m2.bb, st2 = runs(m2, bb2[1] + 2, xY - (bY - xY) * 0.15, bb2[0], bb2[2], 0.9), s2 = st2[0]; if (s2) for (var p4 = 0; p4 < hi.length; p4++){ var x4 = p4 % PW, y4 = (p4 - x4) / PW; if (m2.a[p4] && x4 > s2[1] + 1 && y4 >= xY - (bY - xY) * 0.12) hi[p4] = 1; } counters(m2).forEach(function(p){ tint[p] = 2; }); }
+  /* draw: counters tinted, then the letters, then the highlighted pixels in the accent color */
+  function rgbOf(c){ var h = hex2rgb(c); if (h) return h; var m = /(\d+)\D+(\d+)\D+(\d+)/.exec(c); return m ? [+m[1], +m[2], +m[3]] : [200, 80, 40]; }
+  var A = rgbOf(acc);
+  if (tint.some ? tint.some(function(v){ return v; }) : true){ x.setTransform(1, 0, 0, 1, 0, 0); var im = x.getImageData(0, 0, PW, PH), d = im.data; for (var p5 = 0; p5 < tint.length; p5++) if (tint[p5]){ var q5 = p5 * 4, al = tint[p5] === 2 ? 0.18 : 0.38; d[q5] = d[q5] * (1 - al) + A[0] * al; d[q5 + 1] = d[q5 + 1] * (1 - al) + A[1] * al; d[q5 + 2] = d[q5 + 2] * (1 - al) + A[2] * al; } x.putImageData(im, 0, 0); x.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  x.font = fstr(F); x.fillStyle = ink; x.textBaseline = "alphabetic"; x.textAlign = "left";
+  for (var j = 0; j < word.length; j++) x.fillText(word[j], lettersX[j], base);
+  if (hi.some ? hi.some(function(v){ return v; }) : true){ x.setTransform(1, 0, 0, 1, 0, 0); var im2 = x.getImageData(0, 0, PW, PH), d2 = im2.data; for (var p6 = 0; p6 < hi.length; p6++) if (hi[p6]){ var q6 = p6 * 4; d2[q6] = A[0]; d2[q6 + 1] = A[1]; d2[q6 + 2] = A[2]; d2[q6 + 3] = 255; } x.putImageData(im2, 0, 0); x.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  /* labels */
+  x.font = "700 12px " + BODYFONT; x.textAlign = "left";
+  gl.forEach(function(g){ if (g[0] !== ST.part) return; x.fillStyle = acc; x.fillText(g[2], 8, g[1] - 5); });
+  if (ST.part === "counter" || ST.part === "bowl" || ST.part === "stem" || ST.part === "serif" || ST.part === "asc" || ST.part === "desc"){ x.fillStyle = acc; x.fillText(part[1], 8, 18); }
+  cv.setAttribute("aria-label", "The word Hobby in " + FONT[ST.ana].name + ", with the " + part[1].toLowerCase() + " highlighted");
+  $("t-def").innerHTML = '<b>' + esc(part[1]) + '.</b> ' + esc(part[2]) + esc(note);
+};
+/* the PNG: whichever section is open */
+Type.card = function(st, scale, fitW, aspect){
+  var W = 1200, f = FONT[st.font] || FONT.opensans, s;
+  if (st.sec === "anatomy"){ var a = $("t-ana"); if (a && a.width){ var Wa = 1200, Ha = aspect ? Math.round(Wa * aspect) : Math.round(Wa * a.height / a.width); s = fitW ? fitW / Wa * (scale || 1) : (scale || 1); var ca = mkCanvas(Wa * s, Ha * s), xa = ca.getContext("2d"); xa.fillStyle = css("--panel"); xa.fillRect(0, 0, ca.width, ca.height); var k = Math.min(ca.width / a.width, ca.height / a.height); xa.drawImage(a, (ca.width - a.width * k) / 2, (ca.height - a.height * k) / 2, a.width * k, a.height * k); return ca; } }
+  var tmp = mkCanvas(10, 10).getContext("2d"), pad = 70, body, H;
+  if (st.sec === "pair" || st.sec === "scale"){
+    var hd = st.head, bd = st.body, r = st.ratio || 1.25, b = (st.base || 18) * 2;
+    var items = st.sec === "scale" ? [["Main title", hd, 700, b * r * r * r], ["Section heading", hd, 700, b * r * r], ["Subheading", hd, 600, b * r], ["Text for reading, sized for comfort: this is the body size, and every other level is built from it.", bd, 400, b], ["Captions, notes and labels", bd, 400, b / r]]
+      : [["NEIGHBORHOOD", bd, 700, 22], ["The little library on Elm Street", hd, 700, 64], ["How one wooden box of books turned strangers into neighbors.", bd, 400, 30], ["It started with a single shelf by a garden gate. Anyone could take a book or leave one. Within a month, the box needed a second shelf, and people who had lived on the same street for years began to stop and talk.", bd, 400, 26]];
+    H = pad + 50; items.forEach(function(it){ H += setText(tmp, it[0], 0, 0, W - pad * 2, {font:it[1], weight:it[2], size:it[3], lh:it[3] > 40 ? 1.15 : 1.5}, true) + 22; }); H += pad;
+    body = function(x){ var y = pad + 10; x.fillStyle = "#8a7563"; x.font = "600 18px " + MONOFONT; x.fillText((st.sec === "scale" ? "Type scale · ratio " + r + " · " : "Pairing · ") + FONT[hd].name + " + " + FONT[bd].name, pad, y); y += 40;
+      items.forEach(function(it){ y += setText(x, it[0], pad, y, W - pad * 2, {font:it[1], weight:it[2], size:it[3], lh:it[3] > 40 ? 1.15 : 1.5, color:"#1d1410"}) + 22; }); };
+  } else {
+    var sc = SAMPLES[st.script] || SAMPLES.en, text = st.text || sc.text, sz = st.size * 2, mw = Math.min(st.measure * 2, W - pad * 2);
+    var o = {font:f.id, weight:st.weight, size:sz, lh:st.lh, track:st.track, align:st.align, color:"#1d1410"};
+    H = pad + 150 + setText(tmp, text, 0, 0, mw, o, true) + pad + 40;
+    body = function(x){ x.fillStyle = "#1d1410"; x.font = fw(f.id, 700) + " 76px " + fam(f.id); x.textAlign = "left"; x.fillText(f.script ? f.name : "Aa " + f.name, pad, pad + 60);
+      x.fillStyle = "#8a7563"; x.font = "600 18px " + MONOFONT; x.fillText(f.cls + " · " + st.size + " px · line height " + (+st.lh).toFixed(2) + " · tracking " + st.track, pad, pad + 100);
+      setText(x, text, pad, pad + 140, mw, o); };
+  }
+  if (aspect) H = Math.max(H, Math.round(W * aspect));
+  s = fitW ? fitW / W * (scale || 1) : (scale || 1);
+  var c = mkCanvas(W * s, H * s), x = c.getContext("2d"); x.scale(s, s); x.fillStyle = "#fbf7f0"; x.fillRect(0, 0, W, H); x.textBaseline = "alphabetic"; body(x); x.setTransform(1, 0, 0, 1, 0, 0); return c;
+};
+Type.beforeExport = function(){ return needFonts([[ST.font, ST.weight], [ST.font, 700], [ST.head, 700], [ST.head, 600], [ST.body, 400], [ST.body, 700]]); };
+
+/* =====================================================================
+   LAYOUT STUDIO and POSTER DESK: one document model, one canvas renderer (the screen and the PNG match)
+   ===================================================================== */
+var FORMATS = {
+  a4:{name:"A4 page", w:595, h:842, print:true, note:"210 × 297 mm"},
+  letter:{name:"US Letter", w:612, h:792, print:true, note:"8.5 × 11 in"},
+  a5:{name:"A5 flyer", w:420, h:595, print:true, note:"148 × 210 mm"},
+  card:{name:"Business card", w:252, h:144, print:true, note:"3.5 × 2 in"},
+  square:{name:"Square post", w:1080, h:1080, social:true, note:"1080 × 1080 px"},
+  story:{name:"Story", w:1080, h:1920, social:true, note:"1080 × 1920 px"},
+  phone:{name:"Phone screen", w:390, h:844, screen:"phone", note:"390 × 844 px"},
+  desktop:{name:"Desktop screen", w:1440, h:900, screen:"desktop", note:"1440 × 900 px"}
+};
+var PATTERNS = [["sunrise", "Sunrise"], ["hills", "Hills"], ["waves", "Waves"], ["dots", "Dots"], ["stripes", "Stripes"], ["blobs", "Blobs"], ["leaves", "Leaves"], ["confetti", "Confetti"], ["mosaic", "Mosaic"]];
+/* generated placeholder images: shapes and patterns in the given colors, the same every time for a seed */
+function drawPattern(x, kind, seed, X, Y, W, H, pal){
+  var R = prng(seed * 9301 + 49297), p = pal && pal.length >= 3 ? pal : sharedPalette(), c = function(i){ return p[i % p.length]; };
+  x.save(); x.beginPath(); x.rect(X, Y, W, H); x.clip(); x.translate(X, Y);
+  var i, n;
+  if (kind === "sunrise" || kind === "hills"){
+    var g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, c(0)); g.addColorStop(1, c(3)); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    if (kind === "sunrise"){ x.fillStyle = c(4); x.beginPath(); x.arc(W * (0.3 + R() * 0.4), H * 0.55, Math.min(W, H) * 0.2, 0, 7); x.fill(); }
+    for (n = 0; n < 3; n++){ x.fillStyle = c(1 + n); x.beginPath(); x.moveTo(0, H); var base = H * (0.55 + n * 0.14), amp = H * (0.12 - n * 0.025), ph = R() * 6, fr = 1 + R() * 2; for (i = 0; i <= 40; i++){ var tx = W * i / 40; x.lineTo(tx, base - Math.sin(i / 40 * Math.PI * fr + ph) * amp); } x.lineTo(W, H); x.closePath(); x.fill(); }
+  } else if (kind === "waves"){
+    x.fillStyle = c(0); x.fillRect(0, 0, W, H);
+    for (n = 0; n < 6; n++){ x.fillStyle = c(1 + n % (p.length - 1)); x.beginPath(); var by = H * (0.2 + n * 0.15), am = H * 0.05, fr2 = 2 + R() * 2, ph2 = R() * 6; x.moveTo(0, H); for (i = 0; i <= 60; i++){ x.lineTo(W * i / 60, by + Math.sin(i / 60 * Math.PI * fr2 + ph2) * am); } x.lineTo(W, H); x.closePath(); x.fill(); }
+  } else if (kind === "dots"){
+    x.fillStyle = c(0); x.fillRect(0, 0, W, H); var s = Math.max(W, H) / 9;
+    for (var yy = 0; yy < H + s; yy += s) for (var xx = (yy / s % 2) * s / 2; xx < W + s; xx += s){ x.fillStyle = c(1 + Math.floor(R() * (p.length - 1))); x.beginPath(); x.arc(xx, yy, s * (0.18 + R() * 0.16), 0, 7); x.fill(); }
+  } else if (kind === "stripes"){
+    x.fillStyle = c(0); x.fillRect(0, 0, W, H); x.rotate(-0.5); var sw = Math.max(W, H) / 10;
+    for (i = -12; i < 24; i++){ x.fillStyle = c(1 + ((i % (p.length - 1)) + p.length - 1) % (p.length - 1)); x.fillRect(i * sw * 1.6, -H, sw, H * 4); }
+  } else if (kind === "blobs" || kind === "confetti"){
+    x.fillStyle = c(0); x.fillRect(0, 0, W, H);
+    for (i = 0; i < (kind === "blobs" ? 7 : 70); i++){ x.fillStyle = c(1 + Math.floor(R() * (p.length - 1))); x.globalAlpha = kind === "blobs" ? 0.85 : 1; x.save(); x.translate(R() * W, R() * H); x.rotate(R() * 6);
+      if (kind === "blobs"){ x.beginPath(); x.arc(0, 0, Math.min(W, H) * (0.12 + R() * 0.25), 0, 7); x.fill(); } else { var cs = Math.min(W, H) * 0.035; x.fillRect(-cs, -cs / 2.5, cs * 2, cs / 1.25); } x.restore(); }
+    x.globalAlpha = 1;
+  } else if (kind === "leaves"){
+    x.fillStyle = c(0); x.fillRect(0, 0, W, H);
+    for (i = 0; i < 26; i++){ var lx = R() * W, ly = R() * H, ls = Math.min(W, H) * (0.08 + R() * 0.1), la = R() * 6.28; x.save(); x.translate(lx, ly); x.rotate(la); x.fillStyle = c(1 + Math.floor(R() * (p.length - 1))); x.beginPath(); x.moveTo(-ls, 0); x.quadraticCurveTo(0, -ls * 0.6, ls, 0); x.quadraticCurveTo(0, ls * 0.6, -ls, 0); x.fill(); x.strokeStyle = "rgba(0,0,0,.18)"; x.lineWidth = Math.max(1, ls * 0.05); x.beginPath(); x.moveTo(-ls * 0.9, 0); x.lineTo(ls * 0.9, 0); x.stroke(); x.restore(); }
+  } else {
+    var cols = 8, cw = W / cols, rows = Math.ceil(H / cw);
+    for (var ry = 0; ry < rows; ry++) for (var rx = 0; rx < cols; rx++){ x.fillStyle = c(Math.floor(R() * p.length)); x.fillRect(rx * cw, ry * cw, cw + 0.5, cw + 0.5); if (R() > 0.6){ x.fillStyle = c(Math.floor(R() * p.length)); x.beginPath(); if (R() > 0.5) x.arc(rx * cw + (R() > 0.5 ? cw : 0), ry * cw + (R() > 0.5 ? cw : 0), cw, 0, 7); else { x.moveTo(rx * cw, ry * cw); x.lineTo(rx * cw + cw, ry * cw + cw); x.lineTo(rx * cw, ry * cw + cw); } x.fill(); } }
+  }
+  x.restore();
+}
+function imgFor(src, cb){
+  var id = src.slice(6), u = PHOTOS[id]; if (!u) return null;
+  var im = IMGS[id]; if (im) return im.complete && im.naturalWidth ? im : null;
+  im = IMGS[id] = new Image(); im.onload = function(){ if (cb) cb(); }; im.src = u; return null;
+}
+/* draw a whole document. o: {redraw (when a photo finishes loading), skipText} */
+function drawDoc(x, doc, s, o){
+  o = o || {};
+  x.save(); x.scale(s, s);
+  x.fillStyle = doc.bg || "#ffffff"; x.fillRect(0, 0, doc.w, doc.h);
+  (doc.blocks || []).forEach(function(b){
+    x.save(); x.globalAlpha = b.opacity == null ? 1 : b.opacity;
+    if (b.kind === "text"){ b.h = Math.max(4, setText(x, b.text, b.x, b.y, Math.max(8, b.w), b)); }
+    else if (b.kind === "image"){
+      rrect(x, b.x, b.y, b.w, b.h, b.radius || 0); x.clip();
+      var src = b.src || "gen:sunrise:1";
+      if (/^photo:/.test(src)){ var im = imgFor(src, o.redraw); if (im){ var k = Math.max(b.w / im.naturalWidth, b.h / im.naturalHeight), iw = im.naturalWidth * k, ih = im.naturalHeight * k; x.drawImage(im, b.x + (b.w - iw) / 2, b.y + (b.h - ih) / 2, iw, ih); } else { x.fillStyle = "#d9d2c5"; x.fillRect(b.x, b.y, b.w, b.h); x.fillStyle = "#6b5444"; x.font = "600 " + Math.max(9, Math.min(b.w, b.h) / 10) + "px " + BODYFONT; x.textAlign = "center"; x.fillText(PHOTOS[src.slice(6)] ? "Loading photo…" : "Photo not on this device", b.x + b.w / 2, b.y + b.h / 2); } }
+      else { var q = src.split(":"); drawPattern(x, q[1] || "sunrise", +q[2] || 1, b.x, b.y, b.w, b.h, b.pal); }
+    } else if (b.kind === "shape"){
+      x.fillStyle = b.fill || "#e07a4d"; x.strokeStyle = b.fill || "#e07a4d";
+      if (b.shape === "ellipse"){ x.beginPath(); x.ellipse(b.x + b.w / 2, b.y + b.h / 2, Math.abs(b.w / 2), Math.abs(b.h / 2), 0, 0, 7); x.fill(); }
+      else if (b.shape === "line"){ x.fillRect(b.x, b.y + b.h / 2 - Math.max(1, Math.min(b.h, 6)) / 2, b.w, Math.max(1, Math.min(b.h, 6))); }
+      else { rrect(x, b.x, b.y, b.w, b.h, b.shape === "pill" ? b.h / 2 : (b.radius || 0)); x.fill(); }
+    }
+    x.restore();
+  });
+  x.restore();
+}
+function gridLines(doc){
+  var g = doc.grid || {}, W = doc.w, H = doc.h, m = g.margin || 0, gu = g.gutter || 0, cols = Math.max(1, g.cols || 1), rows = Math.max(1, g.rows || 1);
+  var cw = (W - 2 * m - (cols - 1) * gu) / cols, rh = (H - 2 * m - (rows - 1) * gu) / rows, xs = [], ys = [], i;
+  for (i = 0; i < cols; i++){ xs.push(m + i * (cw + gu)); xs.push(m + i * (cw + gu) + cw); }
+  for (i = 0; i < rows; i++){ ys.push(m + i * (rh + gu)); ys.push(m + i * (rh + gu) + rh); }
+  return {xs:xs, ys:ys, cw:cw, rh:rh, m:m, gu:gu, cols:cols, rows:rows};
+}
+var Layout = {id:"layout"};
+Layout.init = function(){
+  var p = this.poster ? (START && preset(START)) || preset("flyer-plain") : (START && preset(START));
+  if (p) return {doc:p, from:START || (this.poster ? "flyer-plain" : "")};
+  var pal = sharedPalette();
+  return {doc:{fmt:"a5", w:420, h:595, bg:"#fbf7f0", grid:{cols:6, gutter:10, margin:28, rows:8, baseline:12}, blocks:[
+    {id:"b1", kind:"image", x:28, y:28, w:364, h:250, src:"gen:sunrise:4", pal:pal, radius:0},
+    {id:"b2", kind:"text", x:28, y:300, w:364, text:"Your headline here", font:"jost", weight:700, size:34, lh:1.1, color:"#1d1410", align:"left"},
+    {id:"b3", kind:"text", x:28, y:350, w:239, text:"Drag the blocks around. They snap to the grid’s columns and rows. Tap a block to change its words, typeface, size and color.", font:"opensans", weight:400, size:12, lh:1.45, color:"#3a2a20", align:"left"}
+  ]}, from:""};
+};
+Layout.mount = function(root){
+  var self = this, V = lst().view; self.root = root; self.sel = null; self.disp = {};
+  self.view = {grid:V.grid !== false, base:!!V.base, thirds:!!V.thirds, print:!!V.print, safe:!!V.safe, squint:false, frame:V.frame !== false, snap:V.snap !== false};
+  var gallery = this.poster ? '<section class="dl-panel dl-presets"><div class="dl-ph"><h2>Start from</h2><span class="small muted">Replaces the page (Undo brings it back)</span></div><div class="dl-pres" id="l-pres">' + (window.DLAB_PRESETS || []).map(function(p){ return '<button type="button" class="dl-pre" data-preset="' + p.id + '"><canvas width="160" height="160" data-prev="' + p.id + '" aria-hidden="true"></canvas><span class="tx"><b>' + esc(p.name) + '</b><span class="small">' + esc(p.blurb) + '</span></span></button>'; }).join("") + '</div></section>' : '';
+  root.innerHTML = gallery + '<div class="dl-lay">' +
+    '<div class="dl-stagecol">' +
+      '<div class="dl-viewbar" role="group" aria-label="View">' +
+        [["grid", "Grid"], ["base", "Baseline"], ["thirds", "Thirds"], ["print", "Bleed and trim"], ["safe", "Safe zones"], ["frame", "Device frame"], ["squint", "Squint test"], ["snap", "Snap"]].map(function(v){ return '<button type="button" class="dl-vb" data-view="' + v[0] + '" aria-pressed="false">' + v[1] + '</button>'; }).join("") +
+      '</div>' +
+      '<div class="dl-mat" id="l-mat"><div class="dl-frame" id="l-frame"><div class="dl-browserbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="dl-page" id="l-page"><canvas id="l-cv" role="img" aria-label="Your design"></canvas><canvas id="l-ov" aria-hidden="true"></canvas><div class="dl-selbox" id="l-sel" hidden><span class="dl-hdl r" data-h="r" aria-hidden="true"></span><span class="dl-hdl b" data-h="b" aria-hidden="true"></span><span class="dl-hdl br" data-h="br" aria-hidden="true"></span></div></div></div></div>' +
+      '<p class="small muted dl-hint" id="l-hint"></p>' +
+      '<div class="dl-add" role="group" aria-label="Add to the page"><button class="btn small" data-add="head">＋ Heading</button><button class="btn small" data-add="text">＋ Text</button><button class="btn small" data-add="image">＋ Image</button><button class="btn small" data-add="shape">＋ Shape</button><label class="btn small dl-file">📷 Your photo<input type="file" id="l-file" accept="image/*"></label></div>' +
+    '</div>' +
+    '<div class="dl-insp" id="l-insp"></div>' +
+  '</div>';
+  qa("[data-view]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-view"); self.view[k] = !self.view[k]; var L = lst().view; if (k !== "squint") L[k] = self.view[k]; ICA.save(true); self.viewUI(); self.draw(); }; });
+  qa("[data-add]", root).forEach(function(b){ b.onclick = function(){ self.add(b.getAttribute("data-add")); }; });
+  $("l-file").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f); this.value = ""; };
+  if (this.poster) $("l-pres").addEventListener("click", function(e){ var b = e.target.closest("[data-preset]"); if (!b) return; var d = preset(b.getAttribute("data-preset")); if (!d) return; ST.doc = d; ST.from = b.getAttribute("data-preset"); self.sel = null; self.set(ST); commit(); toast("Started from: " + b.querySelector("b").textContent + ". Undo goes back."); });
+  this.bindStage();
+  this.ro = function(){ clearTimeout(self.rt); self.rt = setTimeout(function(){ self.fit(); self.draw(); }, 80); }; window.addEventListener("resize", this.ro);
+  this.kd = function(e){ self.key(e); }; document.addEventListener("keydown", this.kd);
+  this.fontsLoaded = function(){ clearTimeout(self.ft); self.ft = setTimeout(function(){ self.draw(); self.presetThumbs(); }, 40); };
+};
+Layout.destroy = function(){ window.removeEventListener("resize", this.ro); document.removeEventListener("keydown", this.kd); };
+Layout.set = function(){ var self = this; if (this.sel && !this.find(this.sel)) this.sel = null; this.viewUI(); this.fit(); this.draw(); this.inspector(); this.presetThumbs(); needFonts(this.fontList()).then(function(){ self.draw(); self.inspector(true); }); };
+Layout.fontList = function(){ return (ST.doc.blocks || []).filter(function(b){ return b.kind === "text"; }).map(function(b){ return [b.font, b.weight]; }); };
+Layout.beforeExport = function(){ return needFonts(this.fontList()); };
+Layout.find = function(id){ return (ST.doc.blocks || []).filter(function(b){ return b.id === id; })[0] || null; };
+Layout.presetThumbs = function(){
+  if (!this.poster) return;
+  qa("[data-prev]", this.root).forEach(function(c){ var d = preset(c.getAttribute("data-prev")); if (!d) return; var N = 160, m = 10, s = Math.min((N - 2 * m) / d.w, (N - 2 * m) / d.h), x = c.getContext("2d"); x.clearRect(0, 0, N, N); x.save(); x.translate((N - d.w * s) / 2, (N - d.h * s) / 2); x.shadowColor = "rgba(0,0,0,.35)"; x.shadowBlur = 6; x.fillStyle = d.bg; x.fillRect(0, 0, d.w * s, d.h * s); x.shadowBlur = 0; drawDoc(x, d, s); x.restore(); });
+};
+Layout.viewUI = function(){
+  var f = FORMATS[ST.doc.fmt] || {}, v = this.view;
+  qa("[data-view]", this.root).forEach(function(b){ var k = b.getAttribute("data-view"), show = k === "print" ? !!f.print : k === "safe" ? !!(f.social || f.print) : k === "frame" ? !!f.screen : true; b.hidden = !show; b.setAttribute("aria-pressed", String(!!v[k])); });
+  var fr = $("l-frame"); fr.className = "dl-frame" + (f.screen && v.frame ? " " + f.screen : "");
+  $("l-page").classList.toggle("bleed", !!(f.print && v.print));
+  $("l-cv").style.filter = v.squint ? "blur(" + Math.max(3, Math.round(this.scale * Math.min(ST.doc.w, ST.doc.h) / 70)) + "px)" : "";
+  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && v.print ? "Red band: bleed, printed past the edge and cut off. Dashed line: the trim (the cut). Green dashed line: keep text inside this safe area." : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : "Drag blocks to move them. Drag a blue handle to resize. With a keyboard: choose a block under Layers, then use the arrow keys (Shift for bigger steps).";
+};
+Layout.fit = function(){
+  var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
+  var f = FORMATS[d.fmt] || {}, framed = f.screen && this.view.frame, pad = framed ? (f.screen === "phone" ? 34 : 26) : 28;
+  var availW = Math.max(160, mat.clientWidth - pad * 2), availH = Math.max(260, Math.min(window.innerHeight * (window.innerWidth < 700 ? 0.62 : 0.74), 900) - (framed && f.screen === "desktop" ? 28 : 0));
+  var s = Math.min(availW / d.w, availH / d.h); this.scale = s;
+  var cw = Math.round(d.w * s), ch = Math.round(d.h * s), dpr = Math.min(2.5, window.devicePixelRatio || 1);
+  page.style.width = cw + "px"; page.style.height = ch + "px";
+  var b = f.print ? 9 * s : 0; page.style.setProperty("--bleed", b + "px"); page.style.setProperty("--pbg", d.bg || "#fff");
+  ["l-cv", "l-ov"].forEach(function(id){ var c = $(id); c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr); c.style.width = cw + "px"; c.style.height = ch + "px"; });
+  this.dpr = dpr;
+};
+Layout.draw = function(){
+  if (!ST || CUR !== this || !$("l-cv") || !ST.doc) return; var self = this;
+  if (Math.round(ST.doc.w * this.scale) !== $("l-page").clientWidth) this.fit();
+  var cv = $("l-cv"), x = cv.getContext("2d"), s = this.scale * this.dpr;
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+  var doc = ST.doc, disp = this.disp;
+  if (Object.keys(disp).length){ doc = JSON.parse(JSON.stringify(ST.doc)); doc.blocks.forEach(function(b){ var q = disp[b.id]; if (q){ b.x = q.x; b.y = q.y; } }); }
+  drawDoc(x, doc, s, {redraw:function(){ self.draw(); }});
+  if (doc !== ST.doc) ST.doc.blocks.forEach(function(b, i){ if (b.kind === "text") b.h = doc.blocks[i].h; });
+  this.overlay(); this.selUI();
+};
+Layout.overlay = function(guides){
+  var ov = $("l-ov"), x = ov.getContext("2d"), s = this.scale * this.dpr, d = ST.doc, v = this.view, f = FORMATS[d.fmt] || {};
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, ov.width, ov.height); x.setTransform(s, 0, 0, s, 0, 0);
+  var lw = 1 / s, G = gridLines(d);
+  if (v.grid){
+    x.fillStyle = "rgba(224,80,110,.09)"; for (var i = 0; i < G.cols; i++) x.fillRect(G.m + i * (G.cw + G.gu), G.m, G.cw, d.h - 2 * G.m);
+    x.strokeStyle = "rgba(224,80,110,.55)"; x.lineWidth = lw; x.setLineDash([]); x.strokeRect(G.m, G.m, d.w - 2 * G.m, d.h - 2 * G.m);
+    x.strokeStyle = "rgba(224,80,110,.35)"; G.ys.forEach(function(y){ x.beginPath(); x.moveTo(G.m, y); x.lineTo(d.w - G.m, y); x.stroke(); });
+  }
+  if (v.base && d.grid.baseline > 2){ x.strokeStyle = "rgba(40,140,200,.35)"; x.lineWidth = lw; for (var y = G.m + d.grid.baseline; y < d.h - G.m; y += d.grid.baseline){ x.beginPath(); x.moveTo(G.m, y); x.lineTo(d.w - G.m, y); x.stroke(); } }
+  if (v.thirds){ x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = 3 * lw; x.setLineDash([]); [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.strokeStyle = "rgba(20,20,20,.7)"; x.lineWidth = lw; [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.fillStyle = "rgba(20,20,20,.75)"; var dotR = 4 / this.scale; [1, 2].forEach(function(a){ [1, 2].forEach(function(b){ x.beginPath(); x.arc(d.w * a / 3, d.h * b / 3, dotR, 0, 7); x.fill(); }); }); }
+  if (f.print && v.print){ x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(200,30,30,.9)"; x.strokeRect(0, 0, d.w, d.h); x.strokeStyle = "rgba(30,150,70,.95)"; x.strokeRect(14, 14, d.w - 28, d.h - 28); x.setLineDash([]); }
+  if ((f.social || f.print) && v.safe){
+    x.fillStyle = "rgba(30,30,60,.28)";
+    if (d.fmt === "story"){ x.fillRect(0, 0, d.w, d.h * 0.13); x.fillRect(0, d.h * 0.8, d.w, d.h * 0.2); }
+    else if (f.social){ var m = d.w * 0.06; x.fillRect(0, 0, d.w, m); x.fillRect(0, d.h - m, d.w, m); x.fillRect(0, m, m, d.h - 2 * m); x.fillRect(d.w - m, m, m, d.h - 2 * m); }
+    else { x.fillRect(0, 0, d.w, 14); x.fillRect(0, d.h - 14, d.w, 14); x.fillRect(0, 14, 14, d.h - 28); x.fillRect(d.w - 14, 14, 14, d.h - 28); }
+  }
+  if (guides && guides.length){ x.strokeStyle = "#e2338a"; x.lineWidth = 1.5 * lw; guides.forEach(function(g){ x.beginPath(); if (g[0] === "x"){ x.moveTo(g[1], 0); x.lineTo(g[1], d.h); } else { x.moveTo(0, g[1]); x.lineTo(d.w, g[1]); } x.stroke(); }); }
+};
+Layout.selUI = function(){
+  var b = this.sel && this.find(this.sel), box = $("l-sel"); if (!box) return;
+  if (!b){ box.hidden = true; return; }
+  var s = this.scale, q = this.disp[b.id] || b; box.hidden = false;
+  box.style.left = q.x * s + "px"; box.style.top = q.y * s + "px"; box.style.width = Math.max(4, b.w * s) + "px"; box.style.height = Math.max(4, (b.h || 10) * s) + "px";
+  box.classList.toggle("txt", b.kind === "text");
+};
+/* pointer: tap selects, drag moves (snapping to the grid), handles resize */
+Layout.bindStage = function(){
+  var self = this, page = $("l-page"), drag = null;
+  function pt(e){ var r = page.getBoundingClientRect(); return {x:(e.clientX - r.left) / self.scale, y:(e.clientY - r.top) / self.scale}; }
+  function hit(p){ var bl = ST.doc.blocks || []; for (var i = bl.length - 1; i >= 0; i--){ var b = bl[i], pad = 6 / self.scale; if (p.x >= b.x - pad && p.x <= b.x + b.w + pad && p.y >= b.y - pad && p.y <= b.y + (b.h || 10) + pad) return b; } return null; }
+  /* on touch screens, stop the page scrolling only when the finger starts on a block or a handle */
+  page.addEventListener("touchstart", function(e){ var t = e.touches[0]; if (!t) return; if (e.target.closest(".dl-hdl") || hit(pt(t))) e.preventDefault(); }, {passive:false});
+  page.addEventListener("pointerdown", function(e){
+    if (!ST || e.button > 0) return;
+    var p = pt(e), h = e.target.closest(".dl-hdl"), b = h ? self.find(self.sel) : hit(p);
+    if (!b){ self.sel = null; self.selUI(); self.inspector(); return; }
+    if (self.sel !== b.id){ self.sel = b.id; self.inspector(); }
+    drag = {id:b.id, mode:h ? h.getAttribute("data-h") : "move", p0:p, b0:{x:b.x, y:b.y, w:b.w, h:b.h || 10}, moved:false};
+    try { page.setPointerCapture(e.pointerId); } catch(x){} self.selUI(); e.preventDefault();
+  });
+  page.addEventListener("pointermove", function(e){
+    if (!drag) return; var b = self.find(drag.id); if (!b) return;
+    var p = pt(e), dx = p.x - drag.p0.x, dy = p.y - drag.p0.y; if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 2 / self.scale) return; drag.moved = true;
+    var guides = [], thr = 9 / self.scale, G = gridLines(ST.doc), d = ST.doc, snapOn = self.view.snap;
+    var XS = [0, d.w, d.w / 2].concat(G.xs), YS = [0, d.h, d.h / 2].concat(G.ys);
+    if (self.view.base && d.grid.baseline > 2) for (var y = G.m; y < d.h - G.m; y += d.grid.baseline) YS.push(y);
+    function sn(v, list){ var best = null; list.forEach(function(t){ if (Math.abs(t - v) <= thr && (best === null || Math.abs(t - v) < Math.abs(best - v))) best = t; }); return best; }
+    if (drag.mode === "move"){
+      var nx = drag.b0.x + dx, ny = drag.b0.y + dy, bw = b.w, bh = b.h || 10;
+      if (snapOn){
+        var cands = [[nx, 0], [nx + bw / 2, bw / 2], [nx + bw, bw]], bx = null;
+        cands.forEach(function(c){ var t = sn(c[0], XS); if (t !== null && (bx === null || Math.abs(t - c[0]) < Math.abs(bx[0] - bx[2]))) bx = [t, c[1], c[0]]; });
+        if (bx){ nx = bx[0] - bx[1]; guides.push(["x", bx[0]]); }
+        var cy = [[ny, 0], [ny + bh / 2, bh / 2], [ny + bh, bh]], by = null;
+        cy.forEach(function(c){ var t = sn(c[0], YS); if (t !== null && (by === null || Math.abs(t - c[0]) < Math.abs(by[0] - by[2]))) by = [t, c[1], c[0]]; });
+        if (by){ ny = by[0] - by[1]; guides.push(["y", by[0]]); }
+      }
+      var snapped = (b.x !== Math.round(nx * 10) / 10 || b.y !== Math.round(ny * 10) / 10) && guides.length;
+      b.x = Math.round(nx * 10) / 10; b.y = Math.round(ny * 10) / 10;
+      if (snapped && !self.lastSnap) buzz(); self.lastSnap = guides.length > 0;
+    } else {
+      var nw = drag.b0.w, nh = drag.b0.h;
+      if (/r/.test(drag.mode)){ nw = Math.max(12, drag.b0.w + dx); if (snapOn){ var t = sn(b.x + nw, XS); if (t !== null){ nw = t - b.x; guides.push(["x", t]); } } }
+      if (/b/.test(drag.mode) && b.kind !== "text"){ nh = Math.max(6, drag.b0.h + dy); if (snapOn){ var t2 = sn(b.y + nh, YS); if (t2 !== null){ nh = t2 - b.y; guides.push(["y", t2]); } } }
+      b.w = Math.round(nw * 10) / 10; if (b.kind !== "text") b.h = Math.round(nh * 10) / 10;
+    }
+    self.animTo(b, guides);
+  });
+  function end(){ if (!drag) return; var moved = drag.moved; drag = null; self.lastSnap = false; self.disp = {}; self.draw(); self.overlay(); if (moved){ commit(); self.inspector(true); } else self.tapHint(); }
+  page.addEventListener("pointerup", end); page.addEventListener("pointercancel", end);
+  page.addEventListener("dblclick", function(e){ var b = hit(pt(e)); if (b && b.kind === "text"){ self.sel = b.id; self.inspector(); var t = $("l-text"); if (t){ t.focus(); t.select(); } } });
+};
+/* smooth snapping: the drawn block eases toward its (snapped) position */
+Layout.animTo = function(b, guides){
+  var self = this;
+  if (reduced()){ self.disp = {}; self.draw(); self.overlay(guides); return; }
+  var q = self.disp[b.id] || (self.disp[b.id] = {x:b.x, y:b.y});
+  self.guides = guides;
+  if (self.raf) return;
+  (function step(){
+    var bb = self.find(b.id), q2 = self.disp[b.id]; if (!bb || !q2){ self.raf = null; return; }
+    q2.x += (bb.x - q2.x) * 0.5; q2.y += (bb.y - q2.y) * 0.5;
+    if (Math.abs(bb.x - q2.x) < 0.3 && Math.abs(bb.y - q2.y) < 0.3){ q2.x = bb.x; q2.y = bb.y; }
+    self.draw(); self.overlay(self.guides);
+    if (q2.x !== bb.x || q2.y !== bb.y) self.raf = requestAnimationFrame(step); else self.raf = null;
+  })();
+};
+Layout.key = function(e){
+  if (!this.sel || !ST) return; var t = e.target, tag = t && t.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
+  if (!$("l-page") || !document.body.contains($("l-page"))) return;
+  var b = this.find(this.sel); if (!b) return; var st = e.shiftKey ? 10 : 1;
+  if (e.key === "ArrowLeft") b.x -= st; else if (e.key === "ArrowRight") b.x += st; else if (e.key === "ArrowUp") b.y -= st; else if (e.key === "ArrowDown") b.y += st;
+  else if (e.key === "Delete" || e.key === "Backspace"){ e.preventDefault(); this.remove(); return; }
+  else if (e.key === "Escape"){ this.sel = null; this.selUI(); this.inspector(); return; }
+  else return;
+  e.preventDefault(); this.draw(); var self = this; clearTimeout(this.kt); this.kt = setTimeout(function(){ commit(); self.inspector(true); }, 350);
+};
+/* on a narrow screen the block's settings sit below the page, out of sight: point to them */
+Layout.tapHint = function(){
+  var h = $("l-hint"), ins = $("l-insp"), b = this.sel && this.find(this.sel); if (!h || !ins) return;
+  if (!b){ this.viewUI(); return; }
+  var below = ins.getBoundingClientRect().top > window.innerHeight - 40;
+  if (!below){ this.viewUI(); return; }
+  h.innerHTML = 'Selected: ' + (b.kind === "text" ? "text block" : b.kind === "image" ? "image block" : "shape") + '. <button type="button" class="btn small" id="l-jump">Edit it ↓</button>';
+  $("l-jump").onclick = function(){ ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); var f = ins.querySelector("textarea") || ins.querySelector("button[data-pat], button[data-shape]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400); };
+};
+Layout.add = function(kind){
+  var d = ST.doc, G = gridLines(d), s = Math.min(d.w, d.h), pal = sharedPalette(), pair = lst().pair || {}, b = {id:uid()};
+  var x0 = G.m, y0 = G.m + G.rh * 0.5 + (d.blocks.length % 5) * s * 0.03, w0 = Math.min(d.w - 2 * G.m, (G.cw + G.gu) * Math.max(1, Math.ceil(G.cols * 0.66)) - G.gu);
+  if (kind === "head"){ b.kind = "text"; b.text = "A clear headline"; b.font = pair.head || "jost"; b.weight = 700; b.size = Math.round(s * 0.075); b.lh = 1.1; b.color = "#1d1410"; b.align = "left"; }
+  else if (kind === "text"){ b.kind = "text"; b.text = "Body text. Tap this block, then write your own words in the box beside the page."; b.font = pair.body || "opensans"; b.weight = 400; b.size = Math.max(8, Math.round(s * 0.03)); b.lh = 1.45; b.color = "#2e2420"; b.align = "left"; }
+  else if (kind === "image"){ b.kind = "image"; b.src = "gen:" + PATTERNS[Math.floor(Math.random() * PATTERNS.length)][0] + ":" + Math.floor(Math.random() * 999); b.pal = pal.slice(); b.radius = 0; b.h = Math.round(w0 * 0.62); }
+  else { b.kind = "shape"; b.shape = "rect"; b.fill = pal[1] || "#e07a4d"; b.radius = 0; b.h = Math.round(s * 0.12); }
+  b.x = Math.round(x0); b.y = Math.round(y0); b.w = Math.round(kind === "shape" ? w0 / 2 : w0);
+  d.blocks.push(b); this.sel = b.id; this.draw(); commit(); this.inspector(); buzz();
+  needFonts(this.fontList()).then(this.draw.bind(this));
+};
+Layout.addPhoto = function(file, into){
+  var self = this, url = URL.createObjectURL(file), img = new Image();
+  img.onload = function(){
+    var mx = 1600, s = Math.min(1, mx / Math.max(img.width, img.height)), c = mkCanvas(img.width * s, img.height * s); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+    var data; try { data = c.toDataURL("image/jpeg", 0.85); } catch(e){ toast("This photo couldn’t be read."); return; }
+    var id = "p" + Date.now().toString(36); PHOTOS[id] = data;
+    var tgt = into && self.find(into);
+    if (tgt && tgt.kind === "image"){ tgt.src = "photo:" + id; }
+    else { var d = ST.doc, G = gridLines(d), w = Math.min(d.w - 2 * G.m, d.w * 0.6), b = {id:uid(), kind:"image", src:"photo:" + id, x:Math.round(G.m), y:Math.round(G.m), w:Math.round(w), h:Math.round(w * c.height / c.width), radius:0}; d.blocks.push(b); self.sel = b.id; }
+    self.draw(); commit(); self.inspector(); toast("Photo added. It stays on this device.");
+  };
+  img.onerror = function(){ URL.revokeObjectURL(url); toast("That file couldn’t be opened as an image."); };
+  img.src = url;
+};
+Layout.remove = function(){ var id = this.sel; if (!id) return; ST.doc.blocks = ST.doc.blocks.filter(function(b){ return b.id !== id; }); this.sel = null; this.draw(); commit(); this.inspector(); };
+Layout.setFormat = function(k){
+  var f = FORMATS[k], d = ST.doc; if (!f || d.fmt === k) return;
+  var sx = f.w / d.w, sy = f.h / d.h, sm = Math.min(sx, sy);
+  d.blocks.forEach(function(b){ b.x = r1(b.x * sx); b.y = r1(b.y * sy); b.w = r1(b.w * sx); if (b.kind === "text") b.size = r1(b.size * sm); else b.h = r1(b.h * sy); });
+  d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm));
+  d.fmt = k; d.w = f.w; d.h = f.h; this.viewUI(); this.fit(); this.draw(); commit(); this.inspector();
+};
+Layout.inspector = function(soft){
+  var box = $("l-insp"); if (!box || !ST) return; var self = this, d = ST.doc, b = this.sel && this.find(this.sel);
+  if (soft && box.contains(document.activeElement) && document.activeElement.tagName !== "BUTTON") { this.syncNums(); return; }
+  var unit = unitOf(), pal = sharedPalette(), sw = function(attr, cur){ var list = pal.concat(["#ffffff", "#f5efe6", "#777777", "#222222", "#111111"]).filter(function(c, i, a){ return a.indexOf(c) === i; }); return '<div class="dl-swl" role="group" aria-label="Colors">' + list.map(function(c){ return '<button type="button" data-' + attr + '="' + c + '" style="background:' + c + '" aria-label="' + c + '" aria-pressed="' + (String(cur).toLowerCase() === c.toLowerCase()) + '"></button>'; }).join("") + '<input type="color" data-' + attr + 'c value="' + esc(cur || "#000000") + '" aria-label="Pick any color"></div>'; };
+  var h = "";
+  if (b){
+    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + (b.kind === "text" ? "Text block" : b.kind === "image" ? "Image block" : "Shape") + '</h2><div class="row"><button class="btn small" id="l-dup" aria-label="Duplicate">⧉</button><button class="btn small" id="l-back" aria-label="Send backward" title="Send backward">↓</button><button class="btn small" id="l-fwd" aria-label="Bring forward" title="Bring forward">↑</button><button class="btn small" id="l-del" aria-label="Delete block">🗑</button></div></div>';
+    if (b.kind === "text"){
+      h += '<label class="dl-fl"><span class="small">Words</span><textarea id="l-text" rows="3">' + esc(b.text) + '</textarea></label>' +
+        '<label class="dl-fl"><span class="small">Typeface</span><select id="l-font">' + (lst().pair ? '<optgroup label="Your pair">' + [lst().pair.head, lst().pair.body].filter(function(v, i, a){ return FONT[v] && a.indexOf(v) === i; }).map(function(id){ return '<option value="' + id + '">' + esc(FONT[id].name) + '</option>'; }).join("") + '</optgroup>' : '') + '<optgroup label="All typefaces">' + fontOpts(b.font, FONTS) + '</optgroup></select></label>' +
+        '<div class="dl-sls">' +
+          '<label class="dl-sl"><span>Size</span><input type="range" id="l-size" min="4" max="' + Math.round(Math.max(d.w, d.h) * 0.2) + '" step="0.5" value="' + b.size + '"><output>' + b.size + ' ' + unit + '</output></label>' +
+          '<label class="dl-sl"><span>Weight</span><input type="range" id="l-weight" min="' + FONT[b.font].w[0] + '" max="' + FONT[b.font].w[1] + '" step="' + (FONT[b.font].step || 50) + '" value="' + fw(b.font, b.weight) + '"' + (FONT[b.font].w[0] === FONT[b.font].w[1] ? ' disabled' : '') + '><output>' + fw(b.font, b.weight) + '</output></label>' +
+          '<label class="dl-sl"><span>Line height</span><input type="range" id="l-lh" min="0.8" max="2.4" step="0.05" value="' + (b.lh || 1.3) + '"><output>' + (+b.lh || 1.3).toFixed(2) + '</output></label>' +
+          '<label class="dl-sl"><span>Tracking</span><input type="range" id="l-track" min="-60" max="400" step="5" value="' + (b.track || 0) + '"><output>' + (b.track || 0) + '</output></label>' +
+        '</div>' +
+        '<div class="dl-alg"><div class="seg3" role="group" aria-label="Alignment">' + [["left", "Left"], ["center", "Center"], ["right", "Right"], ["justify", "Justify"]].map(function(a){ return '<button type="button" data-al="' + a[0] + '" aria-pressed="' + ((b.align || "left") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div><label class="small dl-chk"><input type="checkbox" id="l-caps"' + (b.caps ? ' checked' : '') + '> CAPITALS</label></div>' +
+        '<div class="dl-fl"><span class="small">Color</span>' + sw("tc", b.color) + '</div>' +
+        '<p class="small dl-cr" id="l-cr"></p>';
+    } else if (b.kind === "image"){
+      var cur = (b.src || "").split(":");
+      h += '<div class="dl-fl"><span class="small">Placeholder picture</span><div class="dl-pats" role="group" aria-label="Pattern">' + PATTERNS.map(function(p){ return '<button type="button" data-pat="' + p[0] + '" aria-pressed="' + (cur[0] === "gen" && cur[1] === p[0]) + '">' + p[1] + '</button>'; }).join("") + '</div></div>' +
+        '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><button class="btn small" id="l-repal">🎨 Use my palette</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
+        '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
+    } else {
+      h += '<div class="dl-fl"><span class="small">Shape</span><div class="seg3" role="group" aria-label="Shape">' + [["rect", "Box"], ["pill", "Pill"], ["ellipse", "Circle"], ["line", "Line"]].map(function(a){ return '<button type="button" data-shape="' + a[0] + '" aria-pressed="' + ((b.shape || "rect") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div></div>' +
+        '<div class="dl-fl"><span class="small">Fill</span>' + sw("fc", b.fill) + '</div>' +
+        '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
+    }
+    h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0.1" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label></div>';
+    h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "text" ? [] : [["h", "Height"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(b[n[0]]) + '" step="1" inputmode="decimal"></label>'; }).join("") + '</div></section>';
+  } else {
+    h += '<section class="dl-panel dl-nosel"><p class="small muted">Tap a block on the page to edit it, or add one below the page.</p></section>';
+  }
+  var g = d.grid;
+  h += '<section class="dl-panel"><h2>Page and grid</h2>' +
+    '<label class="dl-fl"><span class="small">Format</span><select id="l-fmt">' + Object.keys(FORMATS).map(function(k){ return '<option value="' + k + '"' + (k === d.fmt ? ' selected' : '') + '>' + FORMATS[k].name + ' (' + FORMATS[k].note + ')</option>'; }).join("") + '</select></label>' +
+    '<div class="dl-fl"><span class="small">Background</span>' + sw("bgc", d.bg) + '</div>' +
+    '<div class="dl-sls">' + [["cols", "Columns", 1, 12, 1], ["gutter", "Gutter", 0, Math.round(Math.min(d.w, d.h) * 0.08), 1], ["margin", "Margin", 0, Math.round(Math.min(d.w, d.h) * 0.2), 1], ["rows", "Rows", 1, 16, 1], ["baseline", "Baseline", 4, Math.round(Math.min(d.w, d.h) * 0.06), 1]].map(function(q){ var u = q[0] === "cols" || q[0] === "rows" ? "" : " " + unit; return '<label class="dl-sl"><span>' + q[1] + '</span><input type="range" data-grid="' + q[0] + '" data-u="' + u + '" min="' + q[2] + '" max="' + q[3] + '" step="' + q[4] + '" value="' + g[q[0]] + '"><output>' + g[q[0]] + u + '</output></label>'; }).join("") + '</div>' +
+    '<p class="small muted">Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>';
+  h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : "■") + '</span><span class="n">' + esc(x.kind === "text" ? String(x.text).split("\n")[0].slice(0, 40) || "(empty text)" : x.kind === "image" ? (/^photo:/.test(x.src) ? "Your photo" : "Picture: " + (x.src || "").split(":")[1]) : "Shape") + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image or a shape.</p>') + '</section>';
+  box.innerHTML = h;
+  this.bindInsp(); this.contrastNote();
+};
+function unitOf(){ return ST && ST.doc && (FORMATS[ST.doc.fmt] || {}).print ? "pt" : "px"; }
+Layout.syncNums = function(){ var b = this.sel && this.find(this.sel); if (!b) return; qa("[data-num]", $("l-insp")).forEach(function(i){ if (document.activeElement !== i) i.value = r1(b[i.getAttribute("data-num")]); }); };
+Layout.contrastNote = function(){
+  var b = this.sel && this.find(this.sel), el = $("l-cr"); if (!b || !el || b.kind !== "text") return;
+  var under = ST.doc.bg || "#ffffff"; ST.doc.blocks.forEach(function(o){ if (o === b || o.kind !== "shape") return; if (ST.doc.blocks.indexOf(o) < ST.doc.blocks.indexOf(b) && b.x + b.w / 2 >= o.x && b.x + b.w / 2 <= o.x + o.w && b.y + (b.h || 0) / 2 >= o.y && b.y + (b.h || 0) / 2 <= o.y + o.h) under = o.fill; });
+  if (!hex2rgb(under) || !hex2rgb(b.color)) { el.textContent = ""; return; }
+  /* WCAG large text: 24 CSS px, or 18.66 px bold. Print formats are measured in points, where that is 18 pt, or 14 pt bold. */
+  var pt = !!(FORMATS[ST.doc.fmt] || {}).print, r = contrast(b.color, under), big = pt ? b.size >= 18 || (b.size >= 14 && b.weight >= 700) : b.size >= 24 || (b.size >= 18.66 && b.weight >= 700), need = big ? 3 : 4.5;
+  el.innerHTML = (r >= need ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + (Math.floor(r * 100) / 100).toFixed(2) + " : 1</b> " + (r >= need ? "(passes AA" + (big ? " for large text" : "") + ")" : "(AA needs " + need + " : 1" + (big ? " for large text" : "") + ")");
+  el.className = "small dl-cr " + (r >= need ? "ok" : "warn");
+};
+Layout.bindInsp = function(){
+  var self = this, box = $("l-insp"), b = this.sel && this.find(this.sel), d = ST.doc;
+  function live(){ self.draw(); self.contrastNote(); }
+  function rng(id, k, fmt){ var el = $(id); if (!el || !b) return; el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = fmt ? fmt(+el.value) : el.value; live(); }; el.onchange = function(){ commit(); }; }
+  if (b){
+    $("l-del").onclick = function(){ self.remove(); };
+    $("l-dup").onclick = function(){ var c = JSON.parse(JSON.stringify(b)); c.id = uid(); c.x += 10; c.y += 10; d.blocks.splice(d.blocks.indexOf(b) + 1, 0, c); self.sel = c.id; self.draw(); commit(); self.inspector(); };
+    $("l-fwd").onclick = function(){ var i = d.blocks.indexOf(b); if (i < d.blocks.length - 1){ d.blocks.splice(i, 1); d.blocks.splice(i + 1, 0, b); self.draw(); commit(); self.inspector(); } };
+    $("l-back").onclick = function(){ var i = d.blocks.indexOf(b); if (i > 0){ d.blocks.splice(i, 1); d.blocks.splice(i - 1, 0, b); self.draw(); commit(); self.inspector(); } };
+    if (b.kind === "text"){
+      $("l-text").oninput = function(){ b.text = this.value; live(); clearTimeout(self.tt); self.tt = setTimeout(function(){ commit(); }, 600); };
+      $("l-text").onblur = function(){ commit(); self.inspector(true); };
+      $("l-font").value = b.font; $("l-font").onchange = function(){ b.font = this.value; b.weight = fw(b.font, b.weight); needFonts([[b.font, b.weight]]).then(live); live(); commit(); self.inspector(); };
+      rng("l-size", "size", function(v){ return v + " " + unitOf(); }); rng("l-lh", "lh", function(v){ return v.toFixed(2); }); rng("l-track", "track");
+      var wv = $("l-weight"); wv.oninput = function(){ b.weight = +wv.value; wv.nextElementSibling.textContent = wv.value; needFonts([[b.font, b.weight]]).then(live); live(); }; wv.onchange = commit;
+      qa("[data-al]", box).forEach(function(x){ x.onclick = function(){ b.align = x.getAttribute("data-al"); qa("[data-al]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
+      $("l-caps").onchange = function(){ b.caps = this.checked; live(); commit(); };
+      qa("[data-tc]", box).forEach(function(x){ x.onclick = function(){ b.color = x.getAttribute("data-tc"); qa("[data-tc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
+      var tcc = box.querySelector("[data-tcc]"); tcc.oninput = function(){ b.color = this.value; live(); }; tcc.onchange = commit;
+    } else if (b.kind === "image"){
+      qa("[data-pat]", box).forEach(function(x){ x.onclick = function(){ var q = (b.src || "").split(":"); b.src = "gen:" + x.getAttribute("data-pat") + ":" + (q[0] === "gen" ? q[2] || 1 : 1); if (!b.pal) b.pal = sharedPalette().slice(); live(); commit(); self.inspector(); }; });
+      $("l-reseed").onclick = function(){ var q = (b.src || "gen:sunrise:1").split(":"); if (q[0] !== "gen") q = ["gen", "blobs", "1"]; b.src = "gen:" + q[1] + ":" + Math.floor(Math.random() * 9999); live(); commit(); };
+      $("l-repal").onclick = function(){ b.pal = sharedPalette().slice(); if (!/^gen:/.test(b.src || "")) b.src = "gen:blobs:3"; live(); commit(); toast("Recolored with your Color Studio palette"); };
+      $("l-file2").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f, b.id); this.value = ""; };
+      rng("l-rad", "radius");
+    } else {
+      qa("[data-shape]", box).forEach(function(x){ x.onclick = function(){ b.shape = x.getAttribute("data-shape"); if (b.shape === "line") b.h = Math.min(b.h, 6); qa("[data-shape]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
+      qa("[data-fc]", box).forEach(function(x){ x.onclick = function(){ b.fill = x.getAttribute("data-fc"); qa("[data-fc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
+      var fcc = box.querySelector("[data-fcc]"); fcc.oninput = function(){ b.fill = this.value; live(); }; fcc.onchange = commit;
+      rng("l-rad", "radius");
+    }
+    rng("l-op", "opacity", function(v){ return Math.round(v * 100) + "%"; });
+    qa("[data-num]", box).forEach(function(i){ i.onchange = function(){ var v = parseFloat(i.value); if (isNaN(v)) return; var k = i.getAttribute("data-num"); b[k] = (k === "w" || k === "h") ? Math.max(4, v) : v; live(); commit(); }; });
+  }
+  $("l-fmt").onchange = function(){ self.setFormat(this.value); };
+  qa("[data-bgc]", box).forEach(function(x){ x.onclick = function(){ d.bg = x.getAttribute("data-bgc"); qa("[data-bgc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); $("l-page").style.setProperty("--pbg", d.bg); live(); commit(); }; });
+  var bgcc = box.querySelector("[data-bgcc]"); bgcc.oninput = function(){ d.bg = this.value; $("l-page").style.setProperty("--pbg", d.bg); live(); }; bgcc.onchange = commit;
+  qa("[data-grid]", box).forEach(function(i){ i.oninput = function(){ d.grid[i.getAttribute("data-grid")] = +i.value; i.nextElementSibling.textContent = i.value + (i.getAttribute("data-u") || ""); self.overlay(); }; i.onchange = commit; });
+  qa("[data-layer]", box).forEach(function(x){ x.onclick = function(){ var id = x.getAttribute("data-layer"); self.sel = id; self.selUI(); self.inspector(); var nb = $("l-insp").querySelector('[data-layer="' + id + '"]'); if (nb) try { nb.focus({preventScroll:true}); } catch(e){ nb.focus(); } self.tapHint(); }; });
+};
+/* the PNG (and thumbnails, and the before/after): the document drawn by the same renderer */
+Layout.card = function(st, scale, fitW, aspect){
+  var d = st.doc, s = fitW ? fitW / d.w * (scale || 1) : (scale || 1), W = d.w * s, H = aspect ? fitW * aspect * (scale || 1) : d.h * s;
+  if (aspect){ var k = Math.min(W / d.w, H / d.h); s = k; }
+  var c = mkCanvas(fitW && aspect ? fitW * (scale || 1) : W, H), x = c.getContext("2d");
+  if (aspect){ x.fillStyle = "#d9d2c5"; x.fillRect(0, 0, c.width, c.height); x.translate((c.width - d.w * s) / 2, (c.height - d.h * s) / 2); }
+  drawDoc(x, d, s); return c;
+};
+var Poster = Object.create(Layout); Poster.id = "poster"; Poster.poster = true;
+Layout.poster = false;
+
+var STUDIO = {color:Color, type:Type, layout:Layout, poster:Poster};
+DL.state = function(){ return ST; }; DL.studio = function(){ return CUR; }; DL.tool = function(){ return TOOL; };
+
+/* =====================================================================
+   START
+   ===================================================================== */
+document.addEventListener("keydown", function(e){
+  if (!(e.ctrlKey || e.metaKey) || e.altKey) return; var k = (e.key || "").toLowerCase(), t = e.target, tag = t && t.tagName;
+  if (tag === "INPUT" && /^(text|number|search)$/.test(t.type) || tag === "TEXTAREA") return;
+  if (k === "z" && !e.shiftKey){ e.preventDefault(); undo(); } else if ((k === "z" && e.shiftKey) || k === "y"){ e.preventDefault(); redo(); }
+});
+window.addEventListener("hashchange", function(){ if (ST) saveNow(); render(); });
+window.addEventListener("pagehide", function(){ if (ST) saveNow(); });
+DL.start = function(){
+  ICA.base = "../";
+  bar = ICA.topbar("Design Lab"); app = document.getElementById("app");
+  return dbOpen().then(render);
+};
+})();

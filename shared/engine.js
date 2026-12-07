@@ -291,6 +291,7 @@ ICA.blocks = function(list){
       /* a lab link is the main action: on a phone it gets its own full-width row under the label, Copy stays small (Dec 2026) */
       return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+(b.weblab || b.pylab ? ' haslab' : '')+'"><figcaption><span class="cbl">'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a class="cblab" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'"'+(b.weblab === "wl-scratch" && /^(html|css|js)$/.test(b.lang) ? ' data-wlload="'+cid+'" data-wllang="'+b.lang+'"' : '')+'>Try in Web Lab →</a>' : '')+(b.pylab ? '<a class="cblab" href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab →</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
     if (b.lab === "speak") return speakLink(b);
+    if (b.lab === "design") return designLink(b);
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
@@ -450,10 +451,10 @@ ICA.offline = (function(){
         : 'Not saved yet. Pages you’ve opened before may still work without a signal.';
       box.innerHTML = '<p class="small muted">Save IT CHICK Academy on this device so lessons, the story and the labs work with no signal. Your progress is always kept on the device; Drive sync catches up when you’re back online.</p>' +
         '<div class="stack offpick">' +
-        '<label class="chk"><input type="checkbox" checked disabled> Lessons, story, pictures <span class="small muted">· about 37 MB</span></label>' +
-        '<label class="chk"><input type="checkbox" id="off-audio"' + (p.audio ? ' checked' : '') + (run ? ' disabled' : '') + '> Voice audio <span class="small muted">· about 173 MB</span></label>' +
+        '<label class="chk"><input type="checkbox" checked disabled> Lessons, story, pictures <span class="small muted">· about 55 MB</span></label>' +
+        '<label class="chk"><input type="checkbox" id="off-audio"' + (p.audio ? ' checked' : '') + (run ? ' disabled' : '') + '> Voice audio <span class="small muted">· about 314 MB</span></label>' +
         '<label class="chk"><input type="checkbox" id="off-labs"' + (p.labs ? ' checked' : '') + (run ? ' disabled' : '') + '> Coding labs: Python, SQL and R <span class="small muted">· about 62 MB</span></label>' +
-        '<label class="chk"><input type="checkbox" id="off-reader"' + (p.reader ? ' checked' : '') + (run ? ' disabled' : '') + '> Books in the Reader <span class="small muted">· about 146 MB</span></label></div>' +
+        '<label class="chk"><input type="checkbox" id="off-reader"' + (p.reader ? ' checked' : '') + (run ? ' disabled' : '') + '> Books in the Reader <span class="small muted">· about 206 MB</span></label></div>' +
         (run ? '<progress max="100" value="' + pct + '" aria-label="Saving for offline use"></progress>' : '') +
         '<p class="small" role="status">' + status + '</p>' +
         '<div class="row"><button class="btn small" id="off-go"' + (run ? ' disabled' : '') + '>' + (on ? 'Update offline copy' : 'Save for offline use') + '</button>' + (on && !run ? '<button class="btn small ghost" id="off-rm">Remove offline copy</button>' : '') + '</div>' +
@@ -581,6 +582,16 @@ function speakLink(b){
   var q = [];
   if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.seconds) q.push("s=" + (+b.seconds || "")); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.model) q.push("m=" + encodeURIComponent(b.model)); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); }
   return '<a class="callout labcall" href="'+ICA.base+'labs/speaking.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">🎙️ Practice in the Speaking Lab</b><span>'+ICA.md(b.t || b.prompt || "Record yourself, time it and check your pace")+' →</span></a>';
+}
+/* {lab:"design", tool, task, prompt, rubric:[…], t, text, textLabel, compare, start} → the Design Lab (labs/design.html), its details in the link's #
+   tool: color | type | layout | poster · text: the brief (markdown) shown under textLabel (default "Your brief") · start: a starting document from data/lab-design.js
+   compare: the starting task whose ★ best design shows in the before/after wipe (a task id ending "-after" defaults to the id without it) */
+function designLink(b){
+  var q = [], tools = {color:"🎨 Practice in the Color Studio", type:"🔤 Practice in the Type Studio", layout:"📐 Practice in the Layout Studio", poster:"🖼️ Practice at the Poster Desk"};
+  if (b.tool) q.push("tool=" + encodeURIComponent(b.tool));
+  if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare)); }
+  if (b.start) q.push("s=" + encodeURIComponent(b.start));
+  return '<a class="callout labcall" href="'+ICA.base+'labs/design.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "🎨 Practice in the Design Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Design Lab")+' →</span></a>';
 }
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */

@@ -1,0 +1,20 @@
+Design Lab font credits
+
+Each typeface below is free software under the SIL Open Font License 1.1 (see OFL.txt in this folder).
+Thank you to the designers and projects who share them.
+
+EB Garamond, old-style serif. Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+Baskervville, transitional serif. Copyright 2018 The Baskervville Project Authors (https://github.com/anrt-type/ANRT-Baskervville)
+Bodoni Moda, modern (Didone) serif. Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+Zilla Slab, slab serif. Copyright 2017, The Mozilla Foundation
+Jost, geometric sans. Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+Open Sans, humanist sans. Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)
+Inter, grotesque (neo-grotesque) sans. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+Red Hat Mono, monospace. Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)
+Pacifico, script. Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)
+Bebas Neue, display. Copyright © 2010 by Dharma Type.
+Atkinson Hyperlegible, humanist sans designed for legibility. Copyright 2020 Braille Institute of America, Inc.
+Comic Relief, casual (informal). Copyright 2013 The Comic Relief Project Authors (https://github.com/loudifier/Comic-Relief)
+Noto Sans JP, Japanese (CJK) sans. Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source' (the reserved name "Source" is not used: this subset keeps the name Noto Sans JP)
+Noto Naskh Arabic, Arabic (Naskh). Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+Noto Sans Devanagari, Devanagari sans. Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
