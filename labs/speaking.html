@@ -14,9 +14,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=177">
-<script src="../shared/engine.js?v=177"></script>
-<script src="../shared/catalog.js?v=177"></script>
+<link rel="stylesheet" href="../shared/style.css?v=178">
+<script src="../shared/engine.js?v=178"></script>
+<script src="../shared/catalog.js?v=178"></script>
 <script src="../data/lab-speak.js?v=177"></script>
 <style>
 .sk h2{font-size:1.15em;margin:0 0 8px}
@@ -563,11 +563,17 @@ function showTakes(){
 }
 /* before/after: the starting task's best take (★; else its latest) next to this task's best (else latest) */
 function pickTake(list){ var a = list.filter(function(t){ return t.data; }), b = a.filter(function(t){ return t.best; })[0]; return b ? {t:b, best:true} : a.length ? {t:a[a.length - 1], best:false} : null; }
+/* no starting take: say which lesson it came from (takes stay on the device where they were recorded) */
+function cmpNone(){
+  var c = (TASK && TASK.compare) || "", m = c.match(/^[a-z]+(\d+)u(\d+)-l(\d+)-/), where = m ? 'Unit '+m[2]+', lesson '+m[3] : 'the starting task';
+  var sameUnit = m && TASK && TASK.id.indexOf(c.split("-l")[0]+"-") === 0 && /-after$/.test(TASK.id);
+  return 'No starting take on this device yet. It comes from '+(sameUnit ? 'the first lesson of this unit' : where)+', and takes stay on the device where you recorded them. You can still record today’s take and check it with the checklist: it becomes your starting point for next time.';
+}
 function cmpBox(cs, ts){
   var st = pickTake(cs), me = pickTake(ts), su = st ? objUrl(st.t) : "", mu = me ? objUrl(me.t) : "";
   function info(t){ return '<div class="small">'+esc(when(t.ts))+' · '+mmss(t.dur)+(t.wpm != null ? ' · '+t.wpm+' wpm · '+t.fillers+' possible fillers' : '')+'</div>'; }
   var left = st ? '<div><b>Your starting take</b>'+(st.best ? ' <span class="best">★ Best</span>' : '')+'<audio id="cmpa" controls preload="metadata" src="'+su+'" aria-label="Play your starting take"></audio>'+info(st.t)+(st.best ? '' : '<div class="small muted">You haven’t marked a best take for the starting task, so this is its latest.</div>')+'</div>'
-    : '<div><b>Your starting take</b><p class="note" id="cmpnone">'+(cs.length ? 'Your starting takes were pace only, so there’s no recording to play.' : 'No starting take on this device yet. Record the starting task in your lesson first (on this device: takes aren’t synced); its best take plays here.')+'</p></div>';
+    : '<div><b>Your starting take</b><p class="note" id="cmpnone">'+(cs.length ? 'Your starting takes were pace only, so there’s no recording to play.' : cmpNone())+'</p></div>';
   var right = me ? '<div><b>This task: '+(me.best ? 'best take ★' : 'latest take')+'</b><audio id="cmpb" controls preload="metadata" src="'+mu+'" aria-label="Play this task’s '+(me.best ? 'best' : 'latest')+' take"></audio>'+info(me.t)+'</div>'
     : '<div><b>This task</b><p class="small muted">No recording yet. Record a take above and it plays here, next to your starting take.</p></div>';
   return '<div class="cmp" id="cmp"><div class="sub">Before and after</div><div class="pair">'+left+right+'</div>'+
