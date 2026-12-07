@@ -195,6 +195,20 @@ var RUBRIC = {
   layout:["The most important thing stands out first", "Things that belong together are close together", "Edges line up on the grid", "There is enough empty space around and between things", "Text is easy to read: big enough, with enough contrast", "No more than two typefaces"]
 };
 RUBRIC.poster = RUBRIC.layout;
+/* "How to use this studio": a few plain steps for each studio (the ? Help button in the toolbar opens it) */
+var LAYHELP = [
+  "Tap a block on the page to select it, and drag it to move it. Drag a blue handle to make it bigger or smaller. Its settings appear beside the page (on a phone, below it).",
+  "Add things with the buttons under the page: <b>＋ Heading</b>, <b>＋ Text</b>, <b>＋ Image</b>, <b>＋ Shape</b> and <b>＋ Symbol</b> (simple pictures like a clock, a pin or a heart).",
+  "Change the words, typeface, size and color in the settings. For any color, use <b>Custom color</b>: pick one, or type a code like #5A3A22.",
+  "A <b>red dashed outline</b> means blocks overlap. Drag one away, or select the upper block and tap <b>↧ Make room below</b>.",
+  "Use <b>Zoom</b> (−, + and <b>Fit</b>) to see small details or the whole page, and <b>Squint test</b> to see what stands out. Tap <b>☆ Save</b> when you like it. <b>↶ Undo</b> takes back a mistake."
+];
+var HELP = {
+  color:["Choose a harmony, for example <b>Complementary</b>. Then drag the big dot on the wheel to choose your main color.", "Tap a color under <b>Your palette</b> to see its codes. Tap a code to copy it.", "In the <b>Contrast checker</b> (further down), type or pick a text color and a background. Aim for 4.5 : 1 or more.", "Try the <b>Color-vision simulator</b> to check that your colors still work for everyone.", "Tap <b>♥ Save this palette</b>. The Layout Studio and Poster Desk show your latest palette under <b>My palette</b>."],
+  type:["Choose a part of the studio at the top: <b>Type tester</b>, <b>Anatomy</b>, <b>Pairing bench</b> or <b>Hierarchy</b>.", "In the Type tester, choose a typeface and move the sliders for size, line spacing and line length. Watch the text change.", "Type your own words in the box to test them.", "In the Pairing bench, choose a heading typeface and a body typeface, or tap <b>🎲 Try a good pair</b>. The Layout Studio and Poster Desk use your pair.", "Tap <b>☆ Save</b> to keep a version, and <b>⤓ Export PNG</b> to download a picture."],
+  layout:LAYHELP,
+  poster:["To start again from a ready-made page, tap one under <b>Start from</b>. <b>↶ Undo</b> brings your page back."].concat(LAYHELP)
+};
 var IDRE = /^[a-z0-9][a-z0-9-]{0,60}$/;
 function parseHash(){
   var h = location.hash.replace(/^#/, ""), o = {};
@@ -257,8 +271,11 @@ function render(){
       '<button class="btn small" id="dl-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>↷ <span class="lbl">Redo</span></button>' +
       '<span class="dl-status" id="dl-status" role="status" aria-live="polite"></span>' +
       '<button class="btn small" id="dl-save" aria-label="Save a version">☆ Save<span class="lbl"> version</span></button>' +
+      '<button class="btn small" id="dl-helpbtn" aria-controls="dl-help" aria-expanded="false" aria-label="Help: how to use this studio">?<span class="lbl"> Help</span></button>' +
       '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
     '</div>' +
+    '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' +
+      '<p class="small muted">With a keyboard: Tab moves between controls. In the Layout Studio and Poster Desk, choose a block under <b>Layers</b>, then use the arrow keys to move it (Shift for bigger steps).</p></details>' +
     '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
     '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
     '<div class="dl-two">' +
@@ -281,6 +298,11 @@ function taskCard(){
 }
 function bindShell(rub){
   $("dl-undo").onclick = undo; $("dl-redo").onclick = redo;
+  var hp = $("dl-help"), hb = $("dl-helpbtn");
+  function helpSeen(){ var L = lst(); L.help = L.help || {}; if (!L.help[TOOL]){ L.help[TOOL] = 1; ICA.save(true); } }
+  hb.setAttribute("aria-expanded", String(hp.open));
+  hp.addEventListener("toggle", function(){ hb.setAttribute("aria-expanded", String(hp.open)); if (!hp.open) helpSeen(); });
+  hb.onclick = function(){ hp.open = !hp.open; helpSeen(); if (hp.open){ hp.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"nearest"}); try { hp.querySelector("summary").focus({preventScroll:true}); } catch(e){} } };
   $("dl-save").onclick = saveVersion; $("dl-export").onclick = function(){ exportPNG(); };
   $("dl-motion").onchange = function(){ lst().motion = this.checked ? "off" : ""; ICA.save(); document.documentElement.classList.toggle("dl-still", this.checked); };
   document.documentElement.classList.toggle("dl-still", lst().motion === "off");
@@ -950,6 +972,80 @@ var FORMATS = {
   desktop:{name:"Desktop screen", w:1440, h:900, screen:"desktop", note:"1440 × 900 px"}
 };
 var PATTERNS = [["sunrise", "Sunrise"], ["hills", "Hills"], ["waves", "Waves"], ["dots", "Dots"], ["stripes", "Stripes"], ["blobs", "Blobs"], ["leaves", "Leaves"], ["confetti", "Confetti"], ["mosaic", "Mosaic"]];
+/* Symbols (the "＋ Symbol" block): simple pictograms drawn for this lab on a 24 × 24 grid, one color each.
+   Each part is "f" (fill), "e" (fill with holes: even-odd) or "s" (a 2-unit round line) and an SVG path.
+   The same paths draw the picker buttons (inline SVG) and the page and PNG (canvas Path2D). */
+function CI(cx, cy, r){ return "M" + (cx - r) + " " + cy + "a" + r + " " + r + " 0 1 0 " + 2 * r + " 0a" + r + " " + r + " 0 1 0 " + -2 * r + " 0z"; }
+var ICONS = [
+  ["arrowR", "Arrow right", [["s", "M4 12h15M13 6l6 6-6 6"]]],
+  ["arrowL", "Arrow left", [["s", "M20 12H5M11 6l-6 6 6 6"]]],
+  ["arrowU", "Arrow up", [["s", "M12 20V5M6 11l6-6 6 6"]]],
+  ["arrowD", "Arrow down", [["s", "M12 4v15M6 13l6 6 6-6"]]],
+  ["check", "Check mark", [["s", "M4 12.5l5 5L20 6.5"]]],
+  ["cross", "Cross", [["s", "M6 6l12 12M18 6L6 18"]]],
+  ["plus", "Plus", [["s", "M12 5v14M5 12h14"]]],
+  ["info", "Information", [["e", CI(12, 12, 10) + CI(12, 7.6, 1.5) + "M10.8 10.5h2.4v7.5h-2.4z"]]],
+  ["warn", "Warning", [["e", "M12 2.5c.6 0 1.1.3 1.4.8l8.4 15.2c.6 1.1-.2 2.5-1.4 2.5H3.6c-1.2 0-2-1.4-1.4-2.5l8.4-15.2c.3-.5.8-.8 1.4-.8zM10.9 8.5h2.2l-.3 6.5h-1.6z" + CI(12, 17.6, 1.3)]]],
+  ["star", "Star", [["f", "M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"]]],
+  ["heart", "Heart", [["f", "M12 21s-7.5-4.6-9.4-9.3C1.3 8.4 3.3 4.5 7 4.5c2.1 0 3.6 1.1 5 2.9 1.4-1.8 2.9-2.9 5-2.9 3.7 0 5.7 3.9 4.4 7.2C19.5 16.4 12 21 12 21z"]]],
+  ["smile", "Smile", [["e", CI(12, 12, 10) + CI(8.6, 9.6, 1.4) + CI(15.4, 9.6, 1.4) + "M7.5 13.5h9a4.5 4.5 0 0 1-9 0z"]]],
+  ["clock", "Clock", [["s", CI(12, 12, 9) + "M12 7v5l3.5 2.5"]]],
+  ["calendar", "Calendar", [["e", "M4.5 5h15A1.5 1.5 0 0 1 21 6.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19.5v-13A1.5 1.5 0 0 1 4.5 5zM5 10v9h14v-9zM7 12h3v2.5H7zM11 12h3v2.5h-3zM15 12h3v2.5h-3zM7 15.5h3V18H7zM11 15.5h3V18h-3z"], ["s", "M8 2.5v4M16 2.5v4"]]],
+  ["pin", "Map pin", [["e", "M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" + CI(12, 9, 2.7)]]],
+  ["phone", "Phone", [["f", "M6.6 2.6l2.7-.5 2 4.9-2 1.6c1.2 2.7 3.3 4.8 6 6l1.6-2 4.9 2-.5 2.7c-.2 1-1.1 1.7-2.1 1.7C10.6 18.9 5.1 13.4 4.9 4.7c0-1 .7-1.9 1.7-2.1z"]]],
+  ["mail", "Mail", [["e", "M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM4.4 7.5v.6l7.6 5.6 7.6-5.6v-.6z"]]],
+  ["chat", "Speech bubble", [["f", "M4 3.5h16A1.5 1.5 0 0 1 21.5 5v10.5A1.5 1.5 0 0 1 20 17h-9l-5 4.5V17H4a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 4 3.5z"]]],
+  ["bell", "Bell", [["f", "M12 2.5a6 6 0 0 0-6 6V13l-2 4h16l-2-4V8.5a6 6 0 0 0-6-6zM9.5 18.5h5a2.5 2.5 0 0 1-5 0z"]]],
+  ["house", "House", [["f", "M12 2.5l9.5 8.5H19v10h-5v-6h-4v6H5V11H2.5z"]]],
+  ["person", "Person", [["f", CI(12, 6, 3.3) + "M6 21.5V16a6 6 0 0 1 12 0v5.5z"]]],
+  ["people", "People", [["f", CI(8.5, 7, 2.8) + "M3 21v-5a5.5 5.5 0 0 1 11 0v5z" + CI(16.5, 7.5, 2.4) + "M15.5 21v-5c0-1.6-.4-3-1.2-4.2a4.6 4.6 0 0 1 7.2 3.8V21z"]]],
+  ["chick", "Chick", [["e", CI(13, 7.5, 4) + CI(14.3, 6.8, 0.9)], ["f", CI(11.5, 15, 6) + "M16.6 6.4l3.6 1.3-3.4 1.6z"], ["s", "M9.5 20.5v2M13.5 20.5v2"]]],
+  ["paw", "Paw print", [["f", CI(6.5, 10, 2) + CI(10, 6, 2.1) + CI(14, 6, 2.1) + CI(17.5, 10, 2) + "M12 11.5c-3 0-5.5 3.7-5.5 6 0 1.6 1.4 2.5 3 2.5 1 0 1.7-.5 2.5-.5s1.5.5 2.5.5c1.6 0 3-.9 3-2.5 0-2.3-2.5-6-5.5-6z"]]],
+  ["leaf", "Leaf", [["f", "M20.5 3C10.5 3 4.5 7.5 4.5 14.5c0 2 .6 3.6 1.4 4.9C14.5 19.5 20.5 13.5 20.5 3z"], ["s", "M3 21.5l9-9"]]],
+  ["flower", "Flower", [["f", "M7 3l2.6 2.6L12 2.5l2.4 3.1L17 3v6a5 5 0 0 1-10 0zM12 20c-.6-3.2-3-5-6.5-5 0 3.2 2.6 5.3 6.5 5zM12 18.5c.6-3 3-4.8 6.5-4.8 0 3-2.6 5-6.5 4.8z"], ["s", "M12 13v9"]]],
+  ["tree", "Tree", [["f", "M12 2l6.5 8.5h-2.8l4.3 6.5H4l4.3-6.5H5.5z"], ["s", "M12 16v6"]]],
+  ["sun", "Sun", [["f", CI(12, 12, 4.5)], ["s", "M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"]]],
+  ["moon", "Moon", [["f", "M20.5 14.5A9 9 0 1 1 9.5 3.5a7.2 7.2 0 0 0 11 11z"]]],
+  ["cloud", "Cloud", [["f", "M7 19.5a4.7 4.7 0 0 1-.7-9.4 6.2 6.2 0 0 1 12 .9 4.3 4.3 0 0 1-.3 8.5z"]]],
+  ["umbrella", "Umbrella", [["f", "M12 2.5a9.5 9.5 0 0 0-9.5 9.5h19A9.5 9.5 0 0 0 12 2.5z"], ["s", "M12 12v7a2 2 0 0 1-4 0"]]],
+  ["drop", "Water drop", [["f", "M12 2.3S5.3 10 5.3 14.7a6.7 6.7 0 0 0 13.4 0C18.7 10 12 2.3 12 2.3z"]]],
+  ["bolt", "Lightning", [["f", "M13.5 1.5L4.5 13.5h6.2L9.5 22.5l10-12.5h-6.3z"]]],
+  ["cup", "Cup", [["f", "M3.5 8.5h14v5.5a5.5 5.5 0 0 1-5.5 5.5H9A5.5 5.5 0 0 1 3.5 14z"], ["s", "M17.5 10.5h1a2.5 2.5 0 0 1 0 5h-1.3M3 22h15M8 2.5c-1 1.2 1 2 0 3.5M12.5 2.5c-1 1.2 1 2 0 3.5"]]],
+  ["bread", "Bread", [["e", "M5 11C3.3 10.5 2.5 9.2 2.5 8 2.5 5.2 6.5 3.5 12 3.5s9.5 1.7 9.5 4.5c0 1.2-.8 2.5-2.5 3v8.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5zM8.5 9.5l.9-.9 2.2 2.2-.9.9zM12.5 13.5l.9-.9 2.2 2.2-.9.9zM13 8.5l.9-.9 2.2 2.2-.9.9z"]]],
+  ["cake", "Cake", [["f", "M4.5 11h15a1 1 0 0 1 1 1v8.5h-17V12a1 1 0 0 1 1-1zM12 2c-1 1.1-1.5 1.9-1.5 2.6a1.5 1.5 0 0 0 3 0c0-.7-.5-1.5-1.5-2.6z"], ["s", "M12 8v3M2 21.5h20"]]],
+  ["apple", "Apple", [["f", "M12 7.6c-1.6-1-5.6-1.5-7 2-1.3 3.2.3 8.2 2.6 10.4 1.2 1.2 2.6 1 3.4.6.7-.3 1.3-.3 2 0 .8.4 2.2.6 3.4-.6 2.3-2.2 3.9-7.2 2.6-10.4-1.4-3.5-5.4-3-7-2zM12.6 6.6c0-2.3 1.5-3.9 3.9-4.1-.1 2.4-1.6 4-3.9 4.1z"]]],
+  ["book", "Book", [["s", "M12 6.5C10 5 7 4.5 3 5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5zM12 6.5v14"]]],
+  ["music", "Music note", [["f", "M9 5.5l11-2.3v3L9 8.5z" + CI(6.5, 17.5, 2.7) + CI(17.5, 15.5, 2.7)], ["s", "M9 17.5V6M20 15.5V4"]]],
+  ["bike", "Bicycle", [["s", CI(5.5, 16, 3.7) + CI(18.5, 16, 3.7) + "M5.5 16H11L9 8.5M5.5 16L9 8.5M9 8.5h7M16 8.5L11 16M16 8.5l2.5 7.5M16 8.5l.5-3h2.5M7 8.5h4"]]],
+  ["bus", "Bus", [["e", "M5 2.5h14A1.5 1.5 0 0 1 20.5 4v14h-17V4A1.5 1.5 0 0 1 5 2.5zM6 5.5v6h12v-6z" + CI(7.5, 14.8, 1.3) + CI(16.5, 14.8, 1.3)], ["s", "M7 18v3M17 18v3"]]],
+  ["camera", "Camera", [["e", "M4 6.5h3.5L9 4h6l1.5 2.5H20a1.5 1.5 0 0 1 1.5 1.5v10.5A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5V8A1.5 1.5 0 0 1 4 6.5z" + CI(12, 13, 4.3) + CI(12, 13, 2.3)]]],
+  ["gift", "Gift", [["f", "M3 8h8v4H3zM13 8h8v4h-8zM4.5 13.5H11V21H4.5zM13 13.5h6.5V21H13z"], ["s", "M12 8C10.5 4.5 6.5 4 7 6.5 7.3 8 10 8 12 8zm0 0c1.5-3.5 5.5-4 5-1.5-.3 1.5-3 1.5-5 1.5z"]]],
+  ["ticket", "Ticket", [["e", "M2.5 6.5h19v3.5a2 2 0 0 0 0 4v3.5h-19V14a2 2 0 0 0 0-4zM14.5 8h1.2v2h-1.2zM14.5 11h1.2v2h-1.2zM14.5 14h1.2v2h-1.2z"]]],
+  ["tag", "Price tag", [["e", "M3 3h8.5l10 10-8.5 8.5-10-10z" + CI(7.6, 7.6, 1.8)]]],
+  ["wrench", "Wrench", [["f", "M15.2 2.5a6 6 0 0 0-5.6 8.1l-6.8 6.8a2.3 2.3 0 0 0 3.3 3.3l6.8-6.8a6 6 0 0 0 8.1-5.6c0-.6-.1-1.1-.2-1.6l-3.4 3.4-3.1-.8-.8-3.1 3.4-3.4c-.5-.1-1-.3-1.7-.3z"]]],
+  ["bulb", "Light bulb", [["f", "M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V17h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2zM9 18.5h6V20H9zM10 21h4v1.5h-4z"]]],
+  ["globe", "Globe", [["s", CI(12, 12, 9.3) + "M2.7 12h18.6M12 2.7c2.6 2.6 3.9 5.7 3.9 9.3s-1.3 6.7-3.9 9.3C9.4 18.7 8.1 15.6 8.1 12S9.4 5.3 12 2.7z"]]],
+  ["bag", "Shopping bag", [["f", "M4.5 8h15l-1.2 13.5H5.7z"], ["s", "M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"]]],
+  ["flag", "Flag", [["f", "M6 3.5h13l-3 4.5 3 4.5H6z"], ["s", "M5 2.5v19"]]]
+];
+var ICON = {}; ICONS.forEach(function(i){ ICON[i[0]] = i; });
+DL.ICONS = ICONS.map(function(i){ return i[0]; });
+function iconSVG(id){
+  var ic = ICON[id] || ICON.star;
+  return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + ic[2].map(function(p){ return p[0] === "s" ? '<path d="' + p[1] + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' : '<path d="' + p[1] + '" fill="currentColor"' + (p[0] === "e" ? ' fill-rule="evenodd"' : '') + '/>'; }).join("") + '</svg>';
+}
+var P2D = {};
+function drawIcon(x, id, X, Y, W, H, color){
+  var ic = ICON[id] || ICON.star, k = Math.min(W, H) / 24;
+  x.save(); x.translate(X + (W - 24 * k) / 2, Y + (H - 24 * k) / 2); x.scale(k, k);
+  x.fillStyle = color; x.strokeStyle = color; x.lineWidth = 2; x.lineCap = "round"; x.lineJoin = "round";
+  ic[2].forEach(function(p){
+    var path = null; try { path = P2D[p[1]] || (P2D[p[1]] = new Path2D(p[1])); } catch(e){}
+    if (!path){ if (p[0] !== "s"){ x.globalAlpha *= 0.4; x.fillRect(2, 2, 20, 20); } return; }
+    if (p[0] === "s") x.stroke(path); else x.fill(path, p[0] === "e" ? "evenodd" : "nonzero");
+  });
+  x.restore();
+}
 /* generated placeholder images: shapes and patterns in the given colors, the same every time for a seed */
 function drawPattern(x, kind, seed, X, Y, W, H, pal){
   var R = prng(seed * 9301 + 49297), p = pal && pal.length >= 3 ? pal : sharedPalette(), c = function(i){ return p[i % p.length]; };
@@ -1005,7 +1101,7 @@ function drawDoc(x, doc, s, o){
       if (b.shape === "ellipse"){ x.beginPath(); x.ellipse(b.x + b.w / 2, b.y + b.h / 2, Math.abs(b.w / 2), Math.abs(b.h / 2), 0, 0, 7); x.fill(); }
       else if (b.shape === "line"){ x.fillRect(b.x, b.y + b.h / 2 - Math.max(1, Math.min(b.h, 6)) / 2, b.w, Math.max(1, Math.min(b.h, 6))); }
       else { rrect(x, b.x, b.y, b.w, b.h, b.shape === "pill" ? b.h / 2 : (b.radius || 0)); x.fill(); }
-    }
+    } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222"); }
     x.restore();
   });
   x.restore();
@@ -1038,8 +1134,10 @@ Layout.mount = function(root){
         [["grid", "Grid"], ["base", "Baseline"], ["thirds", "Thirds"], ["print", "Bleed and trim"], ["safe", "Safe zones"], ["frame", "Device frame"], ["squint", "Squint test"], ["snap", "Snap"]].map(function(v){ return '<button type="button" class="dl-vb" data-view="' + v[0] + '" aria-pressed="false">' + v[1] + '</button>'; }).join("") +
       '</div>' +
       '<div class="dl-mat" id="l-mat"><div class="dl-frame" id="l-frame"><div class="dl-browserbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="dl-page" id="l-page"><canvas id="l-cv" role="img" aria-label="Your design"></canvas><canvas id="l-ov" aria-hidden="true"></canvas><div class="dl-selbox" id="l-sel" hidden><span class="dl-hdl r" data-h="r" aria-hidden="true"></span><span class="dl-hdl b" data-h="b" aria-hidden="true"></span><span class="dl-hdl br" data-h="br" aria-hidden="true"></span></div></div></div></div>' +
+      '<div class="dl-zoom" role="group" aria-label="Zoom"><span class="small">Zoom</span><button type="button" class="btn small" data-zoom="out" aria-label="Zoom out">−</button><output id="l-zo" aria-live="polite">100%</output><button type="button" class="btn small" data-zoom="in" aria-label="Zoom in">+</button><button type="button" class="btn small" data-zoom="fit">Fit</button></div>' +
+      '<p class="dl-olap" id="l-olap" role="status" hidden></p>' +
       '<p class="small muted dl-hint" id="l-hint"></p>' +
-      '<div class="dl-add" role="group" aria-label="Add to the page"><button class="btn small" data-add="head">＋ Heading</button><button class="btn small" data-add="text">＋ Text</button><button class="btn small" data-add="image">＋ Image</button><button class="btn small" data-add="shape">＋ Shape</button><label class="btn small dl-file">📷 Your photo<input type="file" id="l-file" accept="image/*"></label></div>' +
+      '<div class="dl-add" role="group" aria-label="Add to the page"><button class="btn small" data-add="head">＋ Heading</button><button class="btn small" data-add="text">＋ Text</button><button class="btn small" data-add="image">＋ Image</button><button class="btn small" data-add="shape">＋ Shape</button><button class="btn small" data-add="icon">＋ Symbol</button><label class="btn small dl-file">📷 Your photo<input type="file" id="l-file" accept="image/*"></label></div>' +
     '</div>' +
     '<div class="dl-insp" id="l-insp"></div>' +
   '</div>';
@@ -1047,10 +1145,31 @@ Layout.mount = function(root){
   qa("[data-add]", root).forEach(function(b){ b.onclick = function(){ self.add(b.getAttribute("data-add")); }; });
   $("l-file").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f); this.value = ""; };
   if (this.poster) $("l-pres").addEventListener("click", function(e){ var b = e.target.closest("[data-preset]"); if (!b) return; var d = preset(b.getAttribute("data-preset")); if (!d) return; ST.doc = d; ST.from = b.getAttribute("data-preset"); self.sel = null; self.set(ST); commit(); toast("Started from: " + b.querySelector("b").textContent + ". Undo goes back."); });
-  this.bindStage();
+  this.zoom = 1;
+  qa("[data-zoom]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-zoom"), Z = ZOOMS, z = self.zoom, i;
+    if (k === "fit") z = 1; else if (k === "in"){ for (i = 0; i < Z.length && Z[i] <= z + 0.001; i++); z = Z[Math.min(i, Z.length - 1)]; } else { for (i = Z.length - 1; i >= 0 && Z[i] >= z - 0.001; i--); z = Z[Math.max(i, 0)]; }
+    self.setZoom(z); }; });
+  this.bindStage(); this.bindZoom();
   this.ro = function(){ clearTimeout(self.rt); self.rt = setTimeout(function(){ self.fit(); self.draw(); }, 80); }; window.addEventListener("resize", this.ro);
   this.kd = function(e){ self.key(e); }; document.addEventListener("keydown", this.kd);
   this.fontsLoaded = function(){ clearTimeout(self.ft); self.ft = setTimeout(function(){ self.draw(); self.presetThumbs(); }, 40); };
+};
+var ZOOMS = [0.5, 0.75, 1, 1.25, 1.5, 2];
+/* zoom: 100% = the whole page fits the screen; 50% to 200%. Buttons, Ctrl + mouse wheel (or a trackpad pinch), and a two-finger pinch on touch screens */
+Layout.setZoom = function(z){
+  this.zoom = Math.round(clamp(z, 0.5, 2) * 100) / 100;
+  var o = $("l-zo"); if (o) o.textContent = Math.round(this.zoom * 100) + "%";
+  qa("[data-zoom]", this.root).forEach(function(b){ var k = b.getAttribute("data-zoom"); b.disabled = false; if (k === "in") b.disabled = this.zoom >= 2; if (k === "out") b.disabled = this.zoom <= 0.5; }, this);
+  this.fit(); this.draw();
+};
+Layout.bindZoom = function(){
+  var self = this, mat = $("l-mat"), pinch = null, raf = null, want = 1;
+  function dist(t){ var dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY; return Math.sqrt(dx * dx + dy * dy) || 1; }
+  function later(z){ want = z; if (raf) return; raf = requestAnimationFrame(function(){ raf = null; self.setZoom(want); }); }
+  mat.addEventListener("touchstart", function(e){ if (e.touches.length === 2){ e.preventDefault(); if (self.cancelDrag) self.cancelDrag(); pinch = {d0:dist(e.touches), z0:self.zoom}; } }, {passive:false});
+  mat.addEventListener("touchmove", function(e){ if (pinch && e.touches.length === 2){ e.preventDefault(); later(pinch.z0 * dist(e.touches) / pinch.d0); } }, {passive:false});
+  mat.addEventListener("touchend", function(e){ if (pinch && e.touches.length < 2) pinch = null; });
+  mat.addEventListener("wheel", function(e){ if (!e.ctrlKey) return; e.preventDefault(); later(self.zoom * (e.deltaY < 0 ? 1.1 : 1 / 1.1)); }, {passive:false});
 };
 Layout.destroy = function(){ window.removeEventListener("resize", this.ro); document.removeEventListener("keydown", this.kd); };
 Layout.set = function(){ var self = this; if (this.sel && !this.find(this.sel)) this.sel = null; this.viewUI(); this.fit(); this.draw(); this.inspector(); this.presetThumbs(); needFonts(this.fontList()).then(function(){ self.draw(); self.inspector(true); }); };
@@ -1073,7 +1192,8 @@ Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
   var f = FORMATS[d.fmt] || {}, framed = f.screen && this.view.frame, pad = framed ? (f.screen === "phone" ? 34 : 26) : 28;
   var availW = Math.max(160, mat.clientWidth - pad * 2), availH = Math.max(260, Math.min(window.innerHeight * (window.innerWidth < 700 ? 0.62 : 0.74), 900) - (framed && f.screen === "desktop" ? 28 : 0));
-  var s = Math.min(availW / d.w, availH / d.h); this.scale = s;
+  var z = this.zoom || 1, s = Math.min(availW / d.w, availH / d.h) * z; this.scale = s;
+  mat.classList.toggle("zoomed", z > 1); mat.style.maxHeight = z > 1 ? Math.round(availH + pad * 2 + (framed ? 60 : 0)) + "px" : "";
   var cw = Math.round(d.w * s), ch = Math.round(d.h * s), dpr = Math.min(2.5, window.devicePixelRatio || 1);
   page.style.width = cw + "px"; page.style.height = ch + "px";
   var b = f.print ? 9 * s : 0; page.style.setProperty("--bleed", b + "px"); page.style.setProperty("--pbg", d.bg || "#fff");
@@ -1109,6 +1229,11 @@ Layout.overlay = function(guides){
     else if (f.social){ var m = d.w * 0.06; x.fillRect(0, 0, d.w, m); x.fillRect(0, d.h - m, d.w, m); x.fillRect(0, m, m, d.h - 2 * m); x.fillRect(d.w - m, m, m, d.h - 2 * m); }
     else { x.fillRect(0, 0, d.w, 14); x.fillRect(0, d.h - 14, d.w, 14); x.fillRect(0, 14, 14, d.h - 28); x.fillRect(d.w - 14, 14, 14, d.h - 28); }
   }
+  /* overlap warning: a white line under a red dashed one, so it shows on light and dark pages */
+  var olw = lw * (this.dpr || 1), seen = {}; overlaps(d).forEach(function(pr){ pr.forEach(function(o){ if (seen[o.id]) return; seen[o.id] = 1; var p = 3 * olw;
+    x.setLineDash([]); x.lineWidth = 4 * olw; x.strokeStyle = "rgba(255,255,255,.9)"; x.strokeRect(o.x - p, o.y - p, o.w + 2 * p, bh(o) + 2 * p);
+    x.setLineDash([7 * olw, 4 * olw]); x.lineWidth = 2.5 * olw; x.strokeStyle = "#d42a1e"; x.strokeRect(o.x - p, o.y - p, o.w + 2 * p, bh(o) + 2 * p); }); });
+  x.setLineDash([]);
   if (guides && guides.length){ x.strokeStyle = "#e2338a"; x.lineWidth = 1.5 * lw; guides.forEach(function(g){ x.beginPath(); if (g[0] === "x"){ x.moveTo(g[1], 0); x.lineTo(g[1], d.h); } else { x.moveTo(0, g[1]); x.lineTo(d.w, g[1]); } x.stroke(); }); }
 };
 Layout.selUI = function(){
@@ -1156,13 +1281,16 @@ Layout.bindStage = function(){
     } else {
       var nw = drag.b0.w, nh = drag.b0.h;
       if (/r/.test(drag.mode)){ nw = Math.max(12, drag.b0.w + dx); if (snapOn){ var t = sn(b.x + nw, XS); if (t !== null){ nw = t - b.x; guides.push(["x", t]); } } }
-      if (/b/.test(drag.mode) && b.kind !== "text"){ nh = Math.max(6, drag.b0.h + dy); if (snapOn){ var t2 = sn(b.y + nh, YS); if (t2 !== null){ nh = t2 - b.y; guides.push(["y", t2]); } } }
+      if (/b/.test(drag.mode) && b.kind !== "text" && b.kind !== "icon"){ nh = Math.max(6, drag.b0.h + dy); if (snapOn){ var t2 = sn(b.y + nh, YS); if (t2 !== null){ nh = t2 - b.y; guides.push(["y", t2]); } } }
+      if (b.kind === "icon"){ nw = nh = Math.max(12, drag.mode === "r" ? nw : drag.mode === "b" ? nh : Math.max(drag.b0.w + dx, drag.b0.h + dy)); }
       b.w = Math.round(nw * 10) / 10; if (b.kind !== "text") b.h = Math.round(nh * 10) / 10;
     }
     self.animTo(b, guides);
   });
   function end(){ if (!drag) return; var moved = drag.moved; drag = null; self.lastSnap = false; self.disp = {}; self.draw(); self.overlay(); if (moved){ commit(); self.inspector(true); } else self.tapHint(); }
   page.addEventListener("pointerup", end); page.addEventListener("pointercancel", end);
+  /* a second finger means a pinch: put the block back and stop the drag */
+  self.cancelDrag = function(){ if (!drag) return; var b = self.find(drag.id); if (b){ b.x = drag.b0.x; b.y = drag.b0.y; b.w = drag.b0.w; if (b.kind !== "text") b.h = drag.b0.h; } drag = null; self.disp = {}; self.draw(); };
   page.addEventListener("dblclick", function(e){ var b = hit(pt(e)); if (b && b.kind === "text"){ self.sel = b.id; self.inspector(); var t = $("l-text"); if (t){ t.focus(); t.select(); } } });
 };
 /* smooth snapping: the drawn block eases toward its (snapped) position */
@@ -1197,8 +1325,8 @@ Layout.tapHint = function(){
   if (!b){ this.viewUI(); return; }
   var below = ins.getBoundingClientRect().top > window.innerHeight - 40;
   if (!below){ this.viewUI(); return; }
-  h.innerHTML = 'Selected: ' + (b.kind === "text" ? "text block" : b.kind === "image" ? "image block" : "shape") + '. <button type="button" class="btn small" id="l-jump">Edit it ↓</button>';
-  $("l-jump").onclick = function(){ ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); var f = ins.querySelector("textarea") || ins.querySelector("button[data-pat], button[data-shape]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400); };
+  h.innerHTML = 'Selected: ' + KINDNAME[b.kind].toLowerCase() + '. <button type="button" class="btn small" id="l-jump">Edit it ↓</button>';
+  $("l-jump").onclick = function(){ ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); var f = ins.querySelector("textarea") || ins.querySelector("button[data-pat], button[data-shape], button[data-icon]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400); };
 };
 Layout.add = function(kind){
   var d = ST.doc, G = gridLines(d), s = Math.min(d.w, d.h), pal = sharedPalette(), pair = lst().pair || {}, b = {id:uid()};
@@ -1206,9 +1334,10 @@ Layout.add = function(kind){
   if (kind === "head"){ b.kind = "text"; b.text = "A clear headline"; b.font = pair.head || "jost"; b.weight = 700; b.size = Math.round(s * 0.075); b.lh = 1.1; b.color = "#1d1410"; b.align = "left"; }
   else if (kind === "text"){ b.kind = "text"; b.text = "Body text. Tap this block, then write your own words in the box beside the page."; b.font = pair.body || "opensans"; b.weight = 400; b.size = Math.max(8, Math.round(s * 0.03)); b.lh = 1.45; b.color = "#2e2420"; b.align = "left"; }
   else if (kind === "image"){ b.kind = "image"; b.src = "gen:" + PATTERNS[Math.floor(Math.random() * PATTERNS.length)][0] + ":" + Math.floor(Math.random() * 999); b.pal = pal.slice(); b.radius = 0; b.h = Math.round(w0 * 0.62); }
+  else if (kind === "icon"){ b.kind = "icon"; b.icon = "star"; b.fill = pal[1] || "#e07a4d"; b.h = Math.round(s * 0.16); }
   else { b.kind = "shape"; b.shape = "rect"; b.fill = pal[1] || "#e07a4d"; b.radius = 0; b.h = Math.round(s * 0.12); }
-  b.x = Math.round(x0); b.y = Math.round(y0); b.w = Math.round(kind === "shape" ? w0 / 2 : w0);
-  d.blocks.push(b); this.sel = b.id; this.draw(); commit(); this.inspector(); buzz();
+  b.x = Math.round(x0); b.y = Math.round(y0); b.w = kind === "icon" ? b.h : Math.round(kind === "shape" ? w0 / 2 : w0);
+  d.blocks.push(b); this.sel = b.id; this.draw(); commit(); this.inspector(); buzz(); this.tapHint();
   needFonts(this.fontList()).then(this.draw.bind(this));
 };
 Layout.addPhoto = function(file, into){
@@ -1229,17 +1358,32 @@ Layout.remove = function(){ var id = this.sel; if (!id) return; ST.doc.blocks = 
 Layout.setFormat = function(k){
   var f = FORMATS[k], d = ST.doc; if (!f || d.fmt === k) return;
   var sx = f.w / d.w, sy = f.h / d.h, sm = Math.min(sx, sy);
-  d.blocks.forEach(function(b){ b.x = r1(b.x * sx); b.y = r1(b.y * sy); b.w = r1(b.w * sx); if (b.kind === "text") b.size = r1(b.size * sm); else b.h = r1(b.h * sy); });
+  d.blocks.forEach(function(b){ b.x = r1(b.x * sx); b.y = r1(b.y * sy); if (b.kind === "icon"){ b.w = b.h = r1(b.w * sm); return; } b.w = r1(b.w * sx); if (b.kind === "text") b.size = r1(b.size * sm); else b.h = r1(b.h * sy); });
   d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm));
   d.fmt = k; d.w = f.w; d.h = f.h; this.viewUI(); this.fit(); this.draw(); commit(); this.inspector();
 };
+var KINDNAME = {text:"Text block", image:"Image block", shape:"Shape", icon:"Symbol"};
+function layerName(x){ return x.kind === "text" ? String(x.text).split("\n")[0].slice(0, 40) || "(empty text)" : x.kind === "image" ? (/^photo:/.test(x.src) ? "Your photo" : "Picture: " + (x.src || "").split(":")[1]) : x.kind === "icon" ? "Symbol: " + (ICON[x.icon] || ICON.star)[1] : "Shape"; }
+function normHex(v){ var c = hex2rgb(v); return c ? rgb2hex(c) : null; }
+/* a color choice: My palette (from the Color Studio), basic colors, colors already on this page, and a custom color (native picker + hex code) */
+function colorPicker(attr, cur, label){
+  var mine = sharedPalette().map(function(c){ return c.toLowerCase(); }), basic = ["#ffffff", "#f5efe6", "#777777", "#222222", "#111111"].filter(function(c){ return mine.indexOf(c) < 0; }), seen = mine.concat(basic), page = [];
+  JSON.stringify(ST.doc).replace(/"(?:color|fill|bg)":"(#[0-9a-fA-F]{6})"/g, function(m, c){ c = c.toLowerCase(); if (seen.indexOf(c) < 0 && page.indexOf(c) < 0) page.push(c); return m; });
+  var curL = String(cur || "").toLowerCase();
+  function row(name, list){ return list.length ? '<div class="dl-swrow"><span class="small muted">' + name + '</span><div class="dl-swl" role="group" aria-label="' + esc(label + ': ' + name) + '">' + list.map(function(c){ return '<button type="button" data-' + attr + '="' + c + '" style="background:' + c + '" aria-label="' + c + '" aria-pressed="' + (curL === c) + '"></button>'; }).join("") + '</div></div>' : ''; }
+  return '<div class="dl-colors" data-cp="' + attr + '">' + row("My palette (from the Color Studio)", mine) + row("Basic colors", basic) + row("Used on this page", page.slice(0, 8)) +
+    '<div class="dl-cust"><span class="small muted">Custom color</span><div class="dl-custin"><input type="color" data-' + attr + 'c value="' + esc(normHex(cur) || "#000000") + '" aria-label="' + esc(label) + ': pick a custom color"><input type="text" data-' + attr + 'x value="' + esc((normHex(cur) || "").toUpperCase()) + '" maxlength="7" spellcheck="false" autocomplete="off" placeholder="#5A3A22" aria-label="' + esc(label) + ': custom color code, like #5A3A22"></div></div></div>';
+}
 Layout.inspector = function(soft){
   var box = $("l-insp"); if (!box || !ST) return; var self = this, d = ST.doc, b = this.sel && this.find(this.sel);
-  if (soft && box.contains(document.activeElement) && document.activeElement.tagName !== "BUTTON") { this.syncNums(); return; }
-  var unit = unitOf(), pal = sharedPalette(), sw = function(attr, cur){ var list = pal.concat(["#ffffff", "#f5efe6", "#777777", "#222222", "#111111"]).filter(function(c, i, a){ return a.indexOf(c) === i; }); return '<div class="dl-swl" role="group" aria-label="Colors">' + list.map(function(c){ return '<button type="button" data-' + attr + '="' + c + '" style="background:' + c + '" aria-label="' + c + '" aria-pressed="' + (String(cur).toLowerCase() === c.toLowerCase()) + '"></button>'; }).join("") + '<input type="color" data-' + attr + 'c value="' + esc(cur || "#000000") + '" aria-label="Pick any color"></div>'; };
+  /* a "soft" refresh (after typing, dragging or nudging) updates numbers and names in place: rebuilding the panel
+     would swap the buttons under the person's finger and swallow their next tap */
+  if (soft && box.getAttribute("data-for") === String(this.sel || "")){ this.softSync(); return; }
+  box.setAttribute("data-for", String(this.sel || ""));
+  var unit = unitOf(), sw = function(attr, cur){ return colorPicker(attr, cur, attr === "bgc" ? "Background" : attr === "tc" ? "Text color" : "Fill"); };
   var h = "";
   if (b){
-    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + (b.kind === "text" ? "Text block" : b.kind === "image" ? "Image block" : "Shape") + '</h2><div class="row"><button class="btn small" id="l-dup" aria-label="Duplicate">⧉</button><button class="btn small" id="l-back" aria-label="Send backward" title="Send backward">↓</button><button class="btn small" id="l-fwd" aria-label="Bring forward" title="Bring forward">↑</button><button class="btn small" id="l-del" aria-label="Delete block">🗑</button></div></div>';
+    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + KINDNAME[b.kind] + '</h2><div class="row"><button class="btn small" id="l-dup" aria-label="Duplicate">⧉</button><button class="btn small" id="l-back" aria-label="Send backward" title="Send backward">↓</button><button class="btn small" id="l-fwd" aria-label="Bring forward" title="Bring forward">↑</button><button class="btn small" id="l-del" aria-label="Delete block">🗑</button></div></div>';
     if (b.kind === "text"){
       h += '<label class="dl-fl"><span class="small">Words</span><textarea id="l-text" rows="3">' + esc(b.text) + '</textarea></label>' +
         '<label class="dl-fl"><span class="small">Typeface</span><select id="l-font">' + (lst().pair ? '<optgroup label="Your pair">' + [lst().pair.head, lst().pair.body].filter(function(v, i, a){ return FONT[v] && a.indexOf(v) === i; }).map(function(id){ return '<option value="' + id + '">' + esc(FONT[id].name) + '</option>'; }).join("") + '</optgroup>' : '') + '<optgroup label="All typefaces">' + fontOpts(b.font, FONTS) + '</optgroup></select></label>' +
@@ -1257,13 +1401,20 @@ Layout.inspector = function(soft){
       h += '<div class="dl-fl"><span class="small">Placeholder picture</span><div class="dl-pats" role="group" aria-label="Pattern">' + PATTERNS.map(function(p){ return '<button type="button" data-pat="' + p[0] + '" aria-pressed="' + (cur[0] === "gen" && cur[1] === p[0]) + '">' + p[1] + '</button>'; }).join("") + '</div></div>' +
         '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><button class="btn small" id="l-repal">🎨 Use my palette</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
+    } else if (b.kind === "icon"){
+      h += '<div class="dl-fl"><span class="small">Symbol</span><div class="dl-icons" role="group" aria-label="Choose a symbol">' + ICONS.map(function(i){ return '<button type="button" data-icon="' + i[0] + '" aria-pressed="' + (b.icon === i[0]) + '" aria-label="' + esc(i[1]) + '" title="' + esc(i[1]) + '">' + iconSVG(i[0]) + '</button>'; }).join("") + '</div></div>' +
+        '<p class="small muted">Want an emoji instead? Add a text block and type or paste one (🐔 ⏰). Emoji look different on each phone and computer, so the same design can change. These symbols look the same everywhere.</p>' +
+        '<div class="dl-sls"><label class="dl-sl"><span>Size</span><input type="range" id="l-isize" min="12" max="' + Math.round(Math.min(d.w, d.h)) + '" step="1" value="' + Math.round(b.w) + '"><output>' + Math.round(b.w) + ' ' + unit + '</output></label></div>' +
+        '<div class="dl-fl"><span class="small">Color</span>' + sw("fc", b.fill) + '</div>' +
+        '<p class="small dl-cr" id="l-cr"></p>';
     } else {
       h += '<div class="dl-fl"><span class="small">Shape</span><div class="seg3" role="group" aria-label="Shape">' + [["rect", "Box"], ["pill", "Pill"], ["ellipse", "Circle"], ["line", "Line"]].map(function(a){ return '<button type="button" data-shape="' + a[0] + '" aria-pressed="' + ((b.shape || "rect") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div></div>' +
         '<div class="dl-fl"><span class="small">Fill</span>' + sw("fc", b.fill) + '</div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     }
     h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0.1" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label></div>';
-    h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "text" ? [] : [["h", "Height"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(b[n[0]]) + '" step="1" inputmode="decimal"></label>'; }).join("") + '</div></section>';
+    h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "text" || b.kind === "icon" ? [] : [["h", "Height"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(b[n[0]]) + '" step="1" inputmode="decimal"></label>'; }).join("") + '</div>' +
+      '<div class="dl-room"><button type="button" class="btn small" id="l-room">↧ Make room below</button><span class="small muted">Moves the blocks under this one down, so nothing overlaps it.</span></div></section>';
   } else {
     h += '<section class="dl-panel dl-nosel"><p class="small muted">Tap a block on the page to edit it, or add one below the page.</p></section>';
   }
@@ -1273,24 +1424,71 @@ Layout.inspector = function(soft){
     '<div class="dl-fl"><span class="small">Background</span>' + sw("bgc", d.bg) + '</div>' +
     '<div class="dl-sls">' + [["cols", "Columns", 1, 12, 1], ["gutter", "Gutter", 0, Math.round(Math.min(d.w, d.h) * 0.08), 1], ["margin", "Margin", 0, Math.round(Math.min(d.w, d.h) * 0.2), 1], ["rows", "Rows", 1, 16, 1], ["baseline", "Baseline", 4, Math.round(Math.min(d.w, d.h) * 0.06), 1]].map(function(q){ var u = q[0] === "cols" || q[0] === "rows" ? "" : " " + unit; return '<label class="dl-sl"><span>' + q[1] + '</span><input type="range" data-grid="' + q[0] + '" data-u="' + u + '" min="' + q[2] + '" max="' + q[3] + '" step="' + q[4] + '" value="' + g[q[0]] + '"><output>' + g[q[0]] + u + '</output></label>'; }).join("") + '</div>' +
     '<p class="small muted">Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>';
-  h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : "■") + '</span><span class="n">' + esc(x.kind === "text" ? String(x.text).split("\n")[0].slice(0, 40) || "(empty text)" : x.kind === "image" ? (/^photo:/.test(x.src) ? "Your photo" : "Picture: " + (x.src || "").split(":")[1]) : "Shape") + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image or a shape.</p>') + '</section>';
+  h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : x.kind === "icon" ? "★" : "■") + '</span><span class="n">' + esc(layerName(x)) + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image, a shape or a symbol.</p>') + '</section>';
   box.innerHTML = h;
-  this.bindInsp(); this.contrastNote();
+  this.bindInsp(); this.contrastNote(); this.olapUI();
+};
+Layout.softSync = function(){
+  var box = $("l-insp"); if (!box) return; this.syncNums(); this.contrastNote(); this.olapUI();
+  qa("[data-layer]", box).forEach(function(x){ var bl = this.find(x.getAttribute("data-layer")), n = x.querySelector(".n"); if (bl && n) n.textContent = layerName(bl); }, this);
+  var b = this.sel && this.find(this.sel), is = $("l-isize"); if (b && is && document.activeElement !== is){ is.value = Math.round(b.w); is.nextElementSibling.textContent = Math.round(b.w) + " " + unitOf(); }
+};
+/* overlaps worth a warning: something lies on top of a text block or a symbol (a shape or picture under text is a background, so that's fine) */
+function bh(b){ return b.h || 10; }
+function overlaps(doc){
+  var bl = doc.blocks || [], out = [];
+  for (var i = 0; i < bl.length; i++) for (var j = i + 1; j < bl.length; j++){
+    var a = bl[i], c = bl[j]; if (a.kind !== "text" && a.kind !== "icon") continue;
+    var ix = Math.min(a.x + a.w, c.x + c.w) - Math.max(a.x, c.x), iy = Math.min(a.y + bh(a), c.y + bh(c)) - Math.max(a.y, c.y);
+    if (ix > 1 && iy > 1) out.push([a, c]);
+  }
+  return out;
+}
+DL.overlaps = function(){ return ST && ST.doc ? overlaps(ST.doc).map(function(p){ return [p[0].id, p[1].id]; }) : []; };
+Layout.olapUI = function(){
+  var el = $("l-olap"); if (!el || !ST) return; var o = overlaps(ST.doc);
+  var ids = {}; o.forEach(function(p){ ids[p[0].id] = ids[p[1].id] = 1; }); var n = Object.keys(ids).length;
+  el.hidden = !o.length;
+  el.innerHTML = o.length ? '<span aria-hidden="true">⚠</span> <b>Blocks overlap.</b> ' + n + ' blocks have a red dashed outline. Drag a block away, or select the upper block and tap <b>↧ Make room below</b>.' : '';
+};
+/* push the blocks under b down, all together, until they clear its bottom edge (one undo step) */
+Layout.makeRoom = function(b){
+  var d = ST.doc, gap = Math.max(4, (d.grid && d.grid.gutter) || 8), bottom = b.y + bh(b);
+  var hits = d.blocks.filter(function(o){ return o !== b && o.y > b.y + 0.5 && o.x < b.x + b.w && o.x + o.w > b.x && o.y < bottom + gap - 0.5; });
+  if (!hits.length){ toast("Nothing under this block needs to move."); return; }
+  var top = Math.min.apply(null, hits.map(function(o){ return o.y; })), shift = r1(bottom + gap - top), n = 0, out = false;
+  d.blocks.forEach(function(o){ if (o !== b && o.y >= top - 0.01){ o.y = r1(o.y + shift); n++; if (o.y + bh(o) > d.h + 0.5) out = true; } });
+  this.draw(); commit(); this.softSync();
+  toast(out ? "Moved " + n + " blocks down. Some now go past the bottom of the page: make something smaller." : "Moved " + n + (n === 1 ? " block" : " blocks") + " down to make room. Undo goes back.");
 };
 function unitOf(){ return ST && ST.doc && (FORMATS[ST.doc.fmt] || {}).print ? "pt" : "px"; }
 Layout.syncNums = function(){ var b = this.sel && this.find(this.sel); if (!b) return; qa("[data-num]", $("l-insp")).forEach(function(i){ if (document.activeElement !== i) i.value = r1(b[i.getAttribute("data-num")]); }); };
 Layout.contrastNote = function(){
-  var b = this.sel && this.find(this.sel), el = $("l-cr"); if (!b || !el || b.kind !== "text") return;
+  var b = this.sel && this.find(this.sel), el = $("l-cr"); if (!b || !el || (b.kind !== "text" && b.kind !== "icon")) return;
   var under = ST.doc.bg || "#ffffff"; ST.doc.blocks.forEach(function(o){ if (o === b || o.kind !== "shape") return; if (ST.doc.blocks.indexOf(o) < ST.doc.blocks.indexOf(b) && b.x + b.w / 2 >= o.x && b.x + b.w / 2 <= o.x + o.w && b.y + (b.h || 0) / 2 >= o.y && b.y + (b.h || 0) / 2 <= o.y + o.h) under = o.fill; });
-  if (!hex2rgb(under) || !hex2rgb(b.color)) { el.textContent = ""; return; }
+  var col = b.kind === "icon" ? b.fill : b.color;
+  if (!hex2rgb(under) || !hex2rgb(col)) { el.textContent = ""; return; }
+  if (b.kind === "icon"){ var ri = contrast(col, under); el.innerHTML = (ri >= 3 ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + (Math.floor(ri * 100) / 100).toFixed(2) + " : 1</b> " + (ri >= 3 ? "(passes: symbols need 3 : 1)" : "(symbols need 3 : 1)"); el.className = "small dl-cr " + (ri >= 3 ? "ok" : "warn"); return; }
   /* WCAG large text: 24 CSS px, or 18.66 px bold. Print formats are measured in points, where that is 18 pt, or 14 pt bold. */
-  var pt = !!(FORMATS[ST.doc.fmt] || {}).print, r = contrast(b.color, under), big = pt ? b.size >= 18 || (b.size >= 14 && b.weight >= 700) : b.size >= 24 || (b.size >= 18.66 && b.weight >= 700), need = big ? 3 : 4.5;
+  var pt = !!(FORMATS[ST.doc.fmt] || {}).print, r = contrast(col, under), big = pt ? b.size >= 18 || (b.size >= 14 && b.weight >= 700) : b.size >= 24 || (b.size >= 18.66 && b.weight >= 700), need = big ? 3 : 4.5;
   el.innerHTML = (r >= need ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + (Math.floor(r * 100) / 100).toFixed(2) + " : 1</b> " + (r >= need ? "(passes AA" + (big ? " for large text" : "") + ")" : "(AA needs " + need + " : 1" + (big ? " for large text" : "") + ")");
   el.className = "small dl-cr " + (r >= need ? "ok" : "warn");
 };
 Layout.bindInsp = function(){
   var self = this, box = $("l-insp"), b = this.sel && this.find(this.sel), d = ST.doc;
-  function live(){ self.draw(); self.contrastNote(); }
+  function live(){ self.draw(); self.contrastNote(); self.olapUI(); }
+  /* one color control: swatches, the native picker and the hex box stay in step; each finished choice is one undo step */
+  function colorBind(attr, setv){
+    var wrap = box.querySelector('[data-cp="' + attr + '"]'); if (!wrap) return;
+    var pk = wrap.querySelector("[data-" + attr + "c]"), hx = wrap.querySelector("[data-" + attr + "x]");
+    function show(v, from){ qa("[data-" + attr + "]", wrap).forEach(function(y){ y.setAttribute("aria-pressed", String(y.getAttribute("data-" + attr) === v)); }); if (from !== pk) pk.value = v; if (from !== hx) hx.value = v.toUpperCase(); }
+    function apply(v, from, done){ v = normHex(v); if (!v) return false; setv(v); show(v, from); live(); if (done) commit(); return true; }
+    qa("[data-" + attr + "]", wrap).forEach(function(x){ x.onclick = function(){ apply(x.getAttribute("data-" + attr), x, true); }; });
+    pk.oninput = function(){ apply(pk.value, pk, false); }; pk.onchange = function(){ apply(pk.value, pk, true); };
+    hx.oninput = function(){ if (/^#?[0-9a-f]{6}$/i.test(hx.value.trim())) apply(hx.value.trim(), hx, false); };
+    hx.onchange = function(){ if (!apply(hx.value.trim(), hx, true)){ toast("Type a color code like #5A3A22"); hx.value = (normHex(pk.value) || "").toUpperCase(); } else hx.value = normHex(hx.value.trim()).toUpperCase(); };
+    hx.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); hx.onchange(); } };
+  }
   function rng(id, k, fmt){ var el = $(id); if (!el || !b) return; el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = fmt ? fmt(+el.value) : el.value; live(); }; el.onchange = function(){ commit(); }; }
   if (b){
     $("l-del").onclick = function(){ self.remove(); };
@@ -1299,32 +1497,34 @@ Layout.bindInsp = function(){
     $("l-back").onclick = function(){ var i = d.blocks.indexOf(b); if (i > 0){ d.blocks.splice(i, 1); d.blocks.splice(i - 1, 0, b); self.draw(); commit(); self.inspector(); } };
     if (b.kind === "text"){
       $("l-text").oninput = function(){ b.text = this.value; live(); clearTimeout(self.tt); self.tt = setTimeout(function(){ commit(); }, 600); };
-      $("l-text").onblur = function(){ commit(); self.inspector(true); };
+      $("l-text").onblur = function(){ commit(); self.softSync(); };
       $("l-font").value = b.font; $("l-font").onchange = function(){ b.font = this.value; b.weight = fw(b.font, b.weight); needFonts([[b.font, b.weight]]).then(live); live(); commit(); self.inspector(); };
       rng("l-size", "size", function(v){ return v + " " + unitOf(); }); rng("l-lh", "lh", function(v){ return v.toFixed(2); }); rng("l-track", "track");
       var wv = $("l-weight"); wv.oninput = function(){ b.weight = +wv.value; wv.nextElementSibling.textContent = wv.value; needFonts([[b.font, b.weight]]).then(live); live(); }; wv.onchange = commit;
       qa("[data-al]", box).forEach(function(x){ x.onclick = function(){ b.align = x.getAttribute("data-al"); qa("[data-al]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
       $("l-caps").onchange = function(){ b.caps = this.checked; live(); commit(); };
-      qa("[data-tc]", box).forEach(function(x){ x.onclick = function(){ b.color = x.getAttribute("data-tc"); qa("[data-tc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
-      var tcc = box.querySelector("[data-tcc]"); tcc.oninput = function(){ b.color = this.value; live(); }; tcc.onchange = commit;
+      colorBind("tc", function(v){ b.color = v; });
     } else if (b.kind === "image"){
       qa("[data-pat]", box).forEach(function(x){ x.onclick = function(){ var q = (b.src || "").split(":"); b.src = "gen:" + x.getAttribute("data-pat") + ":" + (q[0] === "gen" ? q[2] || 1 : 1); if (!b.pal) b.pal = sharedPalette().slice(); live(); commit(); self.inspector(); }; });
       $("l-reseed").onclick = function(){ var q = (b.src || "gen:sunrise:1").split(":"); if (q[0] !== "gen") q = ["gen", "blobs", "1"]; b.src = "gen:" + q[1] + ":" + Math.floor(Math.random() * 9999); live(); commit(); };
       $("l-repal").onclick = function(){ b.pal = sharedPalette().slice(); if (!/^gen:/.test(b.src || "")) b.src = "gen:blobs:3"; live(); commit(); toast("Recolored with your Color Studio palette"); };
       $("l-file2").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f, b.id); this.value = ""; };
       rng("l-rad", "radius");
+    } else if (b.kind === "icon"){
+      qa("[data-icon]", box).forEach(function(x){ x.onclick = function(){ b.icon = x.getAttribute("data-icon"); qa("[data-icon]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); self.softSync(); }; });
+      var isz = $("l-isize"); isz.oninput = function(){ var v = +isz.value, cx = b.x + b.w / 2, cy = b.y + b.h / 2; b.w = b.h = v; b.x = r1(cx - v / 2); b.y = r1(cy - v / 2); isz.nextElementSibling.textContent = v + " " + unitOf(); live(); self.syncNums(); }; isz.onchange = function(){ commit(); self.olapUI(); };
+      colorBind("fc", function(v){ b.fill = v; });
     } else {
       qa("[data-shape]", box).forEach(function(x){ x.onclick = function(){ b.shape = x.getAttribute("data-shape"); if (b.shape === "line") b.h = Math.min(b.h, 6); qa("[data-shape]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
-      qa("[data-fc]", box).forEach(function(x){ x.onclick = function(){ b.fill = x.getAttribute("data-fc"); qa("[data-fc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
-      var fcc = box.querySelector("[data-fcc]"); fcc.oninput = function(){ b.fill = this.value; live(); }; fcc.onchange = commit;
+      colorBind("fc", function(v){ b.fill = v; });
       rng("l-rad", "radius");
     }
     rng("l-op", "opacity", function(v){ return Math.round(v * 100) + "%"; });
-    qa("[data-num]", box).forEach(function(i){ i.onchange = function(){ var v = parseFloat(i.value); if (isNaN(v)) return; var k = i.getAttribute("data-num"); b[k] = (k === "w" || k === "h") ? Math.max(4, v) : v; live(); commit(); }; });
+    qa("[data-num]", box).forEach(function(i){ i.onchange = function(){ var v = parseFloat(i.value); if (isNaN(v)) return; var k = i.getAttribute("data-num"); b[k] = (k === "w" || k === "h") ? Math.max(4, v) : v; if (b.kind === "icon" && k === "w") b.h = b[k]; live(); commit(); self.softSync(); }; });
+    $("l-room").onclick = function(){ self.makeRoom(b); };
   }
   $("l-fmt").onchange = function(){ self.setFormat(this.value); };
-  qa("[data-bgc]", box).forEach(function(x){ x.onclick = function(){ d.bg = x.getAttribute("data-bgc"); qa("[data-bgc]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); $("l-page").style.setProperty("--pbg", d.bg); live(); commit(); }; });
-  var bgcc = box.querySelector("[data-bgcc]"); bgcc.oninput = function(){ d.bg = this.value; $("l-page").style.setProperty("--pbg", d.bg); live(); }; bgcc.onchange = commit;
+  colorBind("bgc", function(v){ d.bg = v; $("l-page").style.setProperty("--pbg", v); });
   qa("[data-grid]", box).forEach(function(i){ i.oninput = function(){ d.grid[i.getAttribute("data-grid")] = +i.value; i.nextElementSibling.textContent = i.value + (i.getAttribute("data-u") || ""); self.overlay(); }; i.onchange = commit; });
   qa("[data-layer]", box).forEach(function(x){ x.onclick = function(){ var id = x.getAttribute("data-layer"); self.sel = id; self.selUI(); self.inspector(); var nb = $("l-insp").querySelector('[data-layer="' + id + '"]'); if (nb) try { nb.focus({preventScroll:true}); } catch(e){ nb.focus(); } self.tapHint(); }; });
 };
@@ -1353,7 +1553,7 @@ document.addEventListener("keydown", function(e){
 window.addEventListener("hashchange", function(){ if (ST) saveNow(); render(); });
 window.addEventListener("pagehide", function(){ if (ST) saveNow(); });
 DL.start = function(){
-  ICA.base = "../";
+  ICA.base = "../"; document.documentElement.classList.add("dl-body");
   bar = ICA.topbar("Design Lab"); app = document.getElementById("app");
   return dbOpen().then(render);
 };
