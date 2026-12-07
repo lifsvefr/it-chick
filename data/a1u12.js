@@ -1044,7 +1044,7 @@ ICA.addUnit({
        "Keep the notes private. Don’t write names or private details."],
       write:"Symptom 1… What the body is doing… My plan… Symptom 2… My plan… What helped…"}],
     proof:"A recorded explanation of the stress response, and a symptom plan used before a real speaking moment."},
-   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.2 “Managing Anxiety”", note:"A scale of speaking anxiety, the fight-or-flight mismatch and planning for your own symptoms."}]
+   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.2 “Managing Anxiety”", note:"A scale of speaking anxiety, the fight-or-flight mismatch and planning for your own symptoms."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.1 “What Is Communication Apprehension?”", note:"Optional. What speaking anxiety is, its physical symptoms and some common myths about it."}]
   },
   /* ===================== LESSON 8 · Methods with evidence ===================== */
   {id:"a1u12-l8", title:"Managing nerves: methods with evidence", minutes:70,
@@ -1215,7 +1215,7 @@ ICA.addUnit({
        "Each day this week, practice cyclic sighing for two minutes.",
        "Notice whether it gets easier to use just before you speak."]}],
     proof:"A recorded answer that starts with reappraisal, and a first step on your fear ladder with before and after ratings."},
-   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"Practical techniques, from finding friendly faces to preparing for things going wrong."},{book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, Section 1.2 “Anxiety and Public Speaking”", note:"Thinking habits that feed anxiety, and mental, physical and practical preparation."}]
+   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"Practical techniques, from finding friendly faces to preparing for things going wrong."},{book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, Section 1.2 “Anxiety and Public Speaking”", note:"Thinking habits that feed anxiety, and mental, physical and practical preparation."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.3 “Reducing Communication Apprehension”", note:"Optional. Preparation, positive thinking and stress management."}]
   },
   /* ===================== LESSON 9 · Rehearsal that works ===================== */
   {id:"a1u12-l9", title:"Rehearsal that works", minutes:60,
@@ -1515,7 +1515,7 @@ ICA.addUnit({
        "Note what happened. Keep your notes private."],
       write:"My two phrases… When I used one… A word I described instead of stopping… How it went…"}],
     proof:"A recorded talk with a planned pause and a calm recovery, and one real moment when you recovered from a lost word or thread."},
-   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"The train and the car: preparing to adjust when something goes wrong."}]
+   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"The train and the car: preparing to adjust when something goes wrong."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.4 “Coping with the Unexpected”", note:"Optional. What to do when you forget your place, the technology fails or something distracts the room."}]
   },
   /* ===================== LESSON 11 · Practice: five impromptu topics ===================== */
   {id:"a1u12-l11", title:"Practice: five impromptu topics", minutes:80,

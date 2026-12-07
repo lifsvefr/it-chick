@@ -249,7 +249,7 @@ ICA.addUnit({
       "If your talk has slides, the slides unit has a short version of the same questions in {{presentation-planning}}. Here the focus is on what you say."
     ]},
     {h:"Three kinds of audience questions", body:[
-      "Public-speaking textbooks group audience questions into three kinds. *Stand up, Speak out* (Jason Wrench and others) calls them demographic, psychographic and situational. *Exploring Public Speaking* uses the word “contextual” for the third kind.",
+      "Public-speaking textbooks group audience questions into three kinds. *Stand up, Speak out* calls them demographic, psychographic and situational. *Exploring Public Speaking* uses the word “contextual” for the third kind.",
       {table:[["Kind","Questions to ask"],["[[demographic-analysis|Demographic]]: who they are","What age range? What jobs or studies? Which languages do they use? What do they have in common?"],["[[psychographic-analysis|Psychographic]]: what they think","What do they already know about the topic? What do they believe or value? How do they feel about it: interested, worried, bored, against it?"],["[[situational-analysis|Situational]]: the setting","How many? Where and when? How long do I have? Why are they there? Did they choose to come? In person or online? What comes before and after me?"]]},
       "The second kind is often the most useful. A talk to people who already agree with you needs a next step. A talk to people who are worried needs to answer the worry first."
     ]},
@@ -379,7 +379,7 @@ ICA.addUnit({
      {t:"Ask one question before you speak", how:["Ask the organizer or one listener a question from the lesson, such as “What do people already know about this?”","Notice what you learned that you didn’t expect."]},
      {t:"Reflect", how:["Did I use facts about my listeners as questions, not as answers?","Did I remove words that only my own team uses?","Did my talk answer “What’s in it for me?” for these listeners?"]}
    ], proof:"Three lines of audience notes for a real situation, one change you made, and what you learned from asking."},
-   read:[{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, sections 2.1 “The Importance of Audience Analysis” to 2.4 “Contextual Factors of Audience Analysis”", note:"Demographic, psychographic and contextual questions, with examples."},{book:"commprac", where:"Chapter 5 “Audiences”, Section 5.3 “Levels of Audience Information: Demographics, Experiences, and Attitudes”", note:"Optional. A short, practical version of the same questions."}]
+   read:[{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, sections 2.1 “The Importance of Audience Analysis” to 2.4 “Contextual Factors of Audience Analysis”", note:"Demographic, psychographic and contextual questions, with examples."},{book:"commprac", where:"Chapter 5 “Audiences”, Section 5.3 “Levels of Audience Information: Demographics, Experiences, and Attitudes”", note:"Optional. A short, practical version of the same questions."},{book:"susso", where:"Chapter 5 “Audience Analysis”, Section 5.2 “Three Types of Audience Analysis”", note:"Optional. Demographic, psychographic and situational analysis, the three kinds this lesson names."}]
   },
   /* ===================== LESSON 3 · Choosing and narrowing a topic ===================== */
   {id:"a1u8-l3", title:"Choosing and narrowing a topic", minutes:55,
@@ -785,7 +785,7 @@ ICA.addUnit({
      {t:"Name the pattern", how:["Listen to a short talk, news report or video.","Write its main points and name the pattern.","Was it a good choice for the purpose?"]},
      {t:"Reflect", how:["Did my pattern come from my purpose?","Did I put the problem before the solution?","In short answers, did I say my point first?"]}
    ], proof:"One PREP answer you used in real life, and the pattern of one talk you heard."},
-   read:[{book:"eps", where:"Chapter 6 “Organizing and Outlining Your Speech”, Section 6.2 “Patterns of Organization”", note:"Chronological, spatial, topical, cause–effect, problem–solution and problem–cause–solution, with examples."}]
+   read:[{book:"eps", where:"Chapter 6 “Organizing and Outlining Your Speech”, Section 6.2 “Patterns of Organization”", note:"Chronological, spatial, topical, cause–effect, problem–solution and problem–cause–solution, with examples."},{book:"susso", where:"Chapter 10 “Creating the Body of a Speech”, Section 10.2 “Using Common Organizing Patterns”", note:"Optional. Adds comparison–contrast, biographical and psychological patterns."}]
   },
   /* ===================== LESSON 6 · Openings ===================== */
   {id:"a1u8-l6", title:"Openings that make people listen", minutes:60,
@@ -1301,7 +1301,7 @@ ICA.addUnit({
      {t:"Read a draft aloud", how:["Before your next talk or voice message, read your notes or draft aloud.","Mark every stumble and every place you run out of breath, and fix them."]},
      {t:"Reflect", how:["Did my sentences have one idea each?","Did I use fewer, simpler numbers?","Did my central idea come back at the end in the same key words?"]}
    ], proof:"One written text and its spoken version, with the changes you made after reading it aloud."},
-   read:[{book:"eps", where:"Chapter 10 “Language”, Section 10.2 “Standards for Language in Public Speaking”", note:"Clarity, jargon, slang and complicated vocabulary in talks."},{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, Section 2.5 “Listening in Public Speaking Settings”", note:"Optional. Why a talk is “linear in time”, and planned redundancy."}]
+   read:[{book:"eps", where:"Chapter 10 “Language”, Section 10.2 “Standards for Language in Public Speaking”", note:"Clarity, jargon, slang and complicated vocabulary in talks."},{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, Section 2.5 “Listening in Public Speaking Settings”", note:"Optional. Why a talk is “linear in time”, and planned redundancy."},{book:"susso", where:"Chapter 13 “The Importance of Language”, Section 13.1 “Oral versus Written Language”", note:"Optional. How spoken language differs from written language, the list this lesson uses."}]
   },
   /* ===================== LESSON 10 · Notes, outline or script ===================== */
   {id:"a1u8-l10", title:"Notes, outline or script", minutes:60,
@@ -1596,7 +1596,7 @@ ICA.addUnit({
       {key:"Plan from what listeners know, need and feel."}
      ],
      builder:[
-      "*Stand up, Speak out* (Wrench and others) names three kinds of audience analysis: demographic (age, jobs, languages, shared groups), psychographic (knowledge, beliefs, attitudes, values) and situational (size, place, time, why people came). *Exploring Public Speaking* calls the third kind contextual.",
+      "*Stand up, Speak out* names three kinds of audience analysis: demographic (age, jobs, languages, shared groups), psychographic (knowledge, beliefs, attitudes, values) and situational (size, place, time, why people came). *Exploring Public Speaking* calls the third kind contextual.",
       "Psychographic questions often change a talk most. Listeners who are against an idea need to hear their concern answered first. Listeners who don’t care yet need a reason to care. Listeners who agree need a next step.",
       "Ways to find out: ask the organizer, ask two or three listeners, look at the place and time, arrive early, and check at the start with a show of hands."
      ],
@@ -1605,8 +1605,8 @@ ICA.addUnit({
       "Adapting covers five things: words (remove or explain jargon), examples (from the listeners’ world), starting point (from what they know), length (the real time, for tired or busy listeners) and the reason to listen, which *Exploring Public Speaking* calls WIIFM: “What’s in it for me?”"
      ]},
     related:["purpose-and-audience","presentation-planning","we-accommodation-theory","talk-purpose-central-idea"],
-    read:[{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, sections 2.1 to 2.4"}],
-    sources:[{t:"Tucker, Barton and others, Exploring Public Speaking, Edition 4.2", url:"https://oer.galileo.usg.edu/communication-textbooks/1/"},{t:"Wrench, Goding, Johnson and Attias, Stand up, Speak out: The Practice and Ethics of Public Speaking (Open Textbook Library)", url:"https://open.umn.edu/opentextbooks/textbooks/stand-up-speak-out-the-practice-and-ethics-of-public-speaking"}],
+    read:[{book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, sections 2.1 to 2.4"},{book:"susso", where:"Chapter 5 “Audience Analysis”, Section 5.2 “Three Types of Audience Analysis”"}],
+    sources:[{t:"Tucker, Barton and others, Exploring Public Speaking, Edition 4.2", url:"https://oer.galileo.usg.edu/communication-textbooks/1/"},{t:"Stand up, Speak out: The Practice and Ethics of Public Speaking (Open Textbook Library)", url:"https://open.umn.edu/opentextbooks/textbooks/stand-up-speak-out-the-practice-and-ethics-of-public-speaking"}],
     checked:"2026-12"},
    {id:"choosing-narrowing-topic", title:"Choosing and narrowing a topic", aka:["topic selection","topic ladder","time budget"], tags:["speaking","public speaking","planning"],
     summary:"How to find a topic where you, the listeners and the occasion meet, and make it small enough for the time.",
@@ -1667,7 +1667,7 @@ ICA.addUnit({
       "Clue words in a purpose sentence often suggest a pattern: “steps” or “stages” (time order), “types” or “reasons” (topics), “which is better” (comparison), “causes” or “effects” (cause–effect), “we should” (problem–solution). Monroe’s motivated sequence, a longer persuasive pattern, is in Unit 10."
      ]},
     related:["main-points-structure","connectives-signposts","talk-purpose-central-idea","presentation-planning"],
-    read:[{book:"eps", where:"Chapter 6 “Organizing and Outlining Your Speech”, Section 6.2 “Patterns of Organization”"}],
+    read:[{book:"eps", where:"Chapter 6 “Organizing and Outlining Your Speech”, Section 6.2 “Patterns of Organization”"},{book:"susso", where:"Chapter 10 “Creating the Body of a Speech”, Section 10.2 “Using Common Organizing Patterns”"}],
     sources:[{t:"Tucker, Barton and others, Exploring Public Speaking, Edition 4.2", url:"https://oer.galileo.usg.edu/communication-textbooks/1/"},{t:"Stand up, Speak out, Section 10.2 “Using Common Organizing Patterns”", url:"https://saylordotorg.github.io/text_stand-up-speak-out-the-practice-and-ethics-of-public-speaking/s13-02-using-common-organizing-patter.html"},{t:"Business Communication Skills for Managers, 11.3 “Impromptu Speech” (Lumen Learning)", url:"https://courses.lumenlearning.com/suny-oswego-businesscommunicationmgrs2/chapter/11-3-impromptu-speech/"}],
     checked:"2026-12"},
    {id:"speech-openings", title:"Openings for a talk", aka:["introductions","attention-getter","preview statement","hook"], tags:["speaking","public speaking","openings"],
@@ -1748,7 +1748,7 @@ ICA.addUnit({
       "Numbers need care: keep one or two per point, round honestly (“almost half” for 47 percent, not for 38), make them human (“about one in four”) or compare them with something familiar. Test every draft by reading it aloud: fix stumbles, split sentences that need two breaths, and listen to a recording as a stranger would."
      ]},
     related:["thought-groups-focus","breath-and-posture","names-numbers-spelling","connectives-signposts"],
-    read:[{book:"eps", where:"Chapter 10 “Language”, Section 10.2 “Standards for Language in Public Speaking”"}],
+    read:[{book:"eps", where:"Chapter 10 “Language”, Section 10.2 “Standards for Language in Public Speaking”"},{book:"susso", where:"Chapter 13 “The Importance of Language”, Section 13.1 “Oral versus Written Language”"}],
     sources:[{t:"Stand up, Speak out, Section 13.1 “Oral versus Written Language”", url:"https://saylordotorg.github.io/text_stand-up-speak-out-the-practice-and-ethics-of-public-speaking/s16-01-oral-versus-written-language.html"},{t:"Tucker, Barton and others, Exploring Public Speaking, Edition 4.2", url:"https://oer.galileo.usg.edu/communication-textbooks/1/"}],
     checked:"2026-12"},
    {id:"notes-outline-script", title:"Notes, outline or script", aka:["delivery methods","extemporaneous speaking","speaking outline","preparation outline","manuscript speaking"], tags:["speaking","public speaking","delivery","rehearsal"],

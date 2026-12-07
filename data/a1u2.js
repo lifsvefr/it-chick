@@ -168,7 +168,8 @@ ICA.addUnit({
     proof:"Notes on one conversation with a purpose and a one-sentence main point, and notes on when you caught yourself pseudo-listening. Reflection: Did a purpose change what you noticed? Which HURIER step slips most often for you?"
    },
    read:[
-    {book:"commprac", where:"Chapter 4 “Listening”, sections 4.1 “Can You Hear Me Now?” and 4.2 “Components of the Listening Process”", note:"Optional. A friendly introduction to what listening involves."}
+    {book:"commprac", where:"Chapter 4 “Listening”, sections 4.1 “Can You Hear Me Now?” and 4.2 “Components of the Listening Process”", note:"Optional. A friendly introduction to what listening involves."},
+    {book:"susso", where:"Chapter 4 “The Importance of Listening”, Section 4.1 “Listening vs. Hearing”", note:"Optional. Hearing as an automatic response to sound, listening as attention to meaning."}
    ]
   },
   /* ===================== LESSON 2 · What gets in the way ===================== */
@@ -303,7 +304,8 @@ ICA.addUnit({
    },
    read:[
     {book:"commprac", where:"Chapter 4 “Listening”, section 4.3 “Understanding Listening to Become a Better Communicator”", note:"Optional. The textbook’s five barriers, with examples."},
-    {book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, section 2.5 “Listening in Public Speaking Settings”", note:"Optional. Barriers to listening in talks and lectures, and what helps."}
+    {book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, section 2.5 “Listening in Public Speaking Settings”", note:"Optional. Barriers to listening in talks and lectures, and what helps."},
+    {book:"susso", where:"Chapter 4 “The Importance of Listening”, Section 4.3 “Why Listening Is Difficult”", note:"Optional. Kinds of noise, attention, personal bias and receiver apprehension."}
    ]
   },
   /* ===================== LESSON 3 · Active listening ===================== */
@@ -1004,7 +1006,8 @@ ICA.addUnit({
    },
    read:[
     {book:"eps", where:"Chapter 13 “Persuasive Speaking”, section 13.5 “Constructing a Persuasive Speech”", note:"Optional. Claims of fact, value and policy, from the speaker’s side."},
-    {book:"commprac", where:"Chapter 7 “Logic & Reasoning”", note:"Optional. More on how arguments are built and where they go wrong."}
+    {book:"commprac", where:"Chapter 7 “Logic & Reasoning”", note:"Optional. More on how arguments are built and where they go wrong."},
+    {book:"susso", where:"Chapter 4 “The Importance of Listening”, Section 4.5 “Listening Critically”", note:"Optional. Critical and ethical listening, with ways to judge a speaker’s message."}
    ]
   },
   /* ===================== LESSON 8 · Accents and fast speech ===================== */

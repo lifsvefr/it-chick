@@ -1349,7 +1349,8 @@ ICA.addUnit({
        "Did I credit ideas and numbers out loud?"]}],
     proof:"Notes on one real message you checked with the three questions and the change you made."},
    read:[{book:"commprac", where:"Chapter 3 “Ethics”, sections “What Is Lying?” and “Specific Ethical Guidelines”", note:"Optional. More on honesty and everyday ethics."},
-         {book:"eps", where:"Chapter 3 “Ethics in Public Speaking”", note:"Optional. Includes credibility and how to credit sources in a speech."}]
+         {book:"eps", where:"Chapter 3 “Ethics in Public Speaking”", note:"Optional. Includes credibility and how to credit sources in a speech."},
+         {book:"susso", where:"Chapter 2 “Ethics Matters: Understanding the Ethics of Public Speaking”, Section 2.2 “Ethics in Public Speaking”", note:"Optional. A speaker’s duties to be truthful, to avoid plagiarism, to respect the audience and to take responsibility for what is said."}]
   },
   /* ===================== LESSON 10 · Listening to yourself ===================== */
   {id:"a1u1-l10", title:"Listening to yourself: review, re-record and compare", minutes:50,
