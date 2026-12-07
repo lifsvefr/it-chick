@@ -3,8 +3,11 @@
    Blocks: text {text, font, weight, size, lh, color, align, track, caps, hyph} · image {src:"gen:<pattern>:<seed>", pal:[…], radius} · shape {fill, shape:"rect"|"pill"|"ellipse"|"line"|"triangle"|"diamond"|"drop"|"star"|"arc", radius (rect), thick (arc)} · icon {icon:"<symbol id>", fill} with w = h (symbol ids: the ICONS list in shared/designlab.js, e.g. clock, pin, heart, chick)
    Any block: opacity (0.1–1) and rot (degrees, −180 to 180, clockwise about its center). A line fills its box: a 4 × 200 line stands upright. Text never breaks inside a word unless hyph:true.
    Image blocks may also carry pcol ("mine" | "gray" | "custom") with pcA, pcB (the two Custom colors): the Pattern colors choice in the lab.
-   Messy presets (card-messy, poster-messy, screen-cluttered) start badly on purpose, so a lesson has something to fix. tools/check_designlab.py
+   Messy presets (card-messy, poster-messy, screen-cluttered, explainer-plain) start badly on purpose, so a lesson has something to fix. tools/check_designlab.py
    audits them (alignment, spacing, edges, sizes and fonts, contrast, focal point): keep each one flawed in the way its name says, and readable.
+   icon-grid uses the "icon" format: a 24 × 24 unit square (20 px a unit) drawn with a safe area and keylines; its grid is the units.
+   spread-blank uses the "spread" format: two A4 pages (1190 × 842 pt) with a fold in the middle; grid.cols counts the columns on each page.
+   Photo blocks (src "photo:…", added on the learner's device) may carry a crop: pfit ("fill" | "fit"), pz (zoom 1–3), px and py (position 0–100).
    Writers may ask for more presets: add one here and tools/validate.js accepts its id. */
 window.DLAB_PRESETS = [
   {id:"flyer-plain", name:"Plain event flyer", blurb:"A dull flyer with everything the same size, centered and crowded. Redesign it.",
@@ -91,5 +94,19 @@ window.DLAB_PRESETS = [
       {id:"b15", kind:"shape", x:20, y:740, w:150, h:44, fill:"#eeeeee", shape:"pill"},
       {id:"b16", kind:"text", x:20, y:752, w:150, text:"Reserve", font:"inter", weight:400, size:15, lh:1.3, color:"#5f5f5f", align:"center"},
       {id:"b17", kind:"text", x:190, y:752, w:180, text:"Cancel", font:"inter", weight:400, size:15, lh:1.3, color:"#5f5f5f", align:"center"}
-    ]}}
+    ]}},
+  {id:"explainer-plain", name:"Plain explainer", blurb:"A one-page explainer about a community fridge. Everything is the same size, with no headings or icons. Give it structure.",
+    doc:{fmt:"a4", w:595, h:842, bg:"#ffffff", grid:{cols:6, gutter:14, margin:48, rows:10, baseline:14}, blocks:[
+      {id:"b1", kind:"text", x:48, y:60, w:499, text:"The Elm Street Community Fridge", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b2", kind:"text", x:48, y:89, w:499, text:"What it is: a shared fridge outside the community center on Elm Street. Neighbors leave food they don’t need, and anyone can take what they need. It is free, and nobody asks questions.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b3", kind:"text", x:48, y:134, w:499, text:"How to give food: bring fresh fruit and vegetables, bread, dairy, sealed packaged food or home-cooked meals. Label home-cooked food with what it is, the date you made it and any allergens, such as nuts, milk or gluten. Put new food behind older food, so the oldest is taken first.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b4", kind:"text", x:48, y:210, w:499, text:"How to take food: take what you need for today and tomorrow, and leave the rest for others. You don’t need to sign up or explain anything. Please close the door firmly afterwards.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b5", kind:"text", x:48, y:255, w:499, text:"What’s not allowed: raw meat or fish, alcohol, opened cans or jars, food past its use-by date, and anything that has been reheated. Please don’t leave food on top of the fridge or bags on the ground.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b6", kind:"text", x:48, y:315, w:499, text:"Opening hours: every day from 7 a.m. to 10 p.m. Volunteers clean the fridge each morning at 8 a.m. and check the dates each evening.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"},
+      {id:"b7", kind:"text", x:48, y:360, w:499, text:"Questions? Ask at the community center front desk.", font:"inter", weight:400, size:11, lh:1.4, color:"#333333", align:"left"}
+    ]}},
+  {id:"icon-grid", name:"Icon grid (24 units)", blurb:"A 24 × 24 unit square with a safe area and keylines, for drawing one icon. Blocks snap to whole units.",
+    doc:{fmt:"icon", w:480, h:480, bg:"#ffffff", grid:{cols:20, gutter:0, margin:40, rows:20, baseline:20}, blocks:[]}},
+  {id:"spread-blank", name:"Blank two-page spread", blurb:"Two empty A4 pages side by side, with a six-column grid on each page and the center fold marked.",
+    doc:{fmt:"spread", w:1190, h:842, bg:"#ffffff", grid:{cols:6, gutter:12, margin:36, rows:8, baseline:12}, blocks:[]}}
 ];

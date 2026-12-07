@@ -1364,8 +1364,15 @@ var FORMATS = {
   square:{name:"Square post", w:1080, h:1080, social:true, note:"1080 × 1080 px"},
   story:{name:"Story", w:1080, h:1920, social:true, note:"1080 × 1920 px"},
   phone:{name:"Phone screen", w:390, h:844, screen:"phone", note:"390 × 844 px"},
-  desktop:{name:"Desktop screen", w:1440, h:900, screen:"desktop", note:"1440 × 900 px"}
+  desktop:{name:"Desktop screen", w:1440, h:900, screen:"desktop", note:"1440 × 900 px"},
+  spread:{name:"Two-page spread (A4 × 2)", w:1190, h:842, print:true, pages:2, note:"420 × 297 mm"},
+  icon:{name:"Icon grid", w:480, h:480, icon:24, pad:2, note:"24 × 24 units, 20 px each"}
 };
+/* the icon grid: a square of 24 × 24 units with a 2-unit padding (the safe area is the 20 × 20 inside it) and keylines:
+   a circle 20 units across, a square 18 units, a portrait rectangle 16 × 20 and a landscape one 20 × 16, all centered.
+   Its grid is the units themselves, so dragging snaps to whole units. */
+function iconGrid(d){ var f = FORMATS[d.fmt] || {}; return f.icon ? {n:f.icon, pad:f.pad, u:d.w / f.icon} : null; }
+function iconGridOf(n, u){ return {cols:n - 4, gutter:0, margin:2 * u, rows:n - 4, baseline:u}; }
 var PATTERNS = [["sunrise", "Sunrise"], ["hills", "Hills"], ["waves", "Waves"], ["dots", "Dots"], ["stripes", "Stripes"], ["blobs", "Blobs"], ["leaves", "Leaves"], ["confetti", "Confetti"], ["mosaic", "Mosaic"]];
 /* Symbols (the "＋ Symbol" block): simple pictograms drawn for this lab on a 24 × 24 grid, one color each.
    Each part is "f" (fill), "e" (fill with holes: even-odd) or "s" (a 2-unit round line) and an SVG path.
@@ -1537,19 +1544,34 @@ function drawDoc(x, doc, s, o){
     else if (b.kind === "image"){
       rrect(x, b.x, b.y, b.w, b.h, b.radius || 0); x.clip();
       var src = b.src || "gen:sunrise:1";
-      if (/^photo:/.test(src)){ var im = imgFor(src, o.redraw); if (im){ var k = Math.max(b.w / im.naturalWidth, b.h / im.naturalHeight), iw = im.naturalWidth * k, ih = im.naturalHeight * k; x.drawImage(im, b.x + (b.w - iw) / 2, b.y + (b.h - ih) / 2, iw, ih); } else { x.fillStyle = "#d9d2c5"; x.fillRect(b.x, b.y, b.w, b.h); x.fillStyle = "#6b5444"; x.font = "600 " + Math.max(9, Math.min(b.w, b.h) / 10) + "px " + BODYFONT; x.textAlign = "center"; x.fillText(PHOTOS[src.slice(6)] ? "Loading photo…" : "Photo not on this device", b.x + b.w / 2, b.y + b.h / 2); } }
+      if (/^photo:/.test(src)){ var im = imgFor(src, o.redraw); if (im){ var pc = photoBox(b, im); x.drawImage(im, pc.x, pc.y, pc.w, pc.h); } else { x.fillStyle = "#d9d2c5"; x.fillRect(b.x, b.y, b.w, b.h); x.fillStyle = "#6b5444"; x.font = "600 " + Math.max(9, Math.min(b.w, b.h) / 10) + "px " + BODYFONT; x.textAlign = "center"; x.fillText(PHOTOS[src.slice(6)] ? "Loading photo…" : "Photo not on this device", b.x + b.w / 2, b.y + b.h / 2); } }
       else { var q = src.split(":"); drawPattern(x, q[1] || "sunrise", +q[2] || 1, b.x, b.y, b.w, b.h, b.pal); }
     } else if (b.kind === "shape"){ drawShape(x, b); } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222"); }
     x.restore();
   });
   x.restore();
 }
+/* a photo in its frame (crop and pan): pfit "fill" (default: covers the frame) or "fit" (the whole photo shows), pz the zoom
+   (1 to 3 = 100% to 300%), px and py the position (0 to 100: 0 shows the left or top edge, 50 the middle, 100 the right or bottom) */
+var PZMAX = 3;
+function photoBox(b, im){
+  var nw = im.naturalWidth || im.width || 1, nh = im.naturalHeight || im.height || 1, f = b.pfit === "fit" ? Math.min : Math.max;
+  var k = f(b.w / nw, b.h / nh) * clamp(+b.pz || 1, 1, PZMAX), iw = nw * k, ih = nh * k;
+  var px = b.px == null ? 50 : clamp(+b.px, 0, 100), py = b.py == null ? 50 : clamp(+b.py, 0, 100);
+  return {x:b.x + (b.w - iw) * px / 100, y:b.y + (b.h - ih) * py / 100, w:iw, h:ih};
+}
+function resetCrop(b){ delete b.pfit; delete b.pz; delete b.px; delete b.py; }
+DL.photoBox = function(id){ var b = ST.doc.blocks.filter(function(o){ return o.id === id; })[0], im = b && imgFor(b.src); return im ? photoBox(b, im) : null; };
 function gridLines(doc){
+  var ig = iconGrid(doc);
+  if (ig){ var us = [], k; for (k = 0; k <= ig.n; k++) us.push(r1(k * ig.u)); return {xs:us, ys:us.slice(), cw:ig.u, rh:ig.u, m:ig.pad * ig.u, gu:0, cols:ig.n - 2 * ig.pad, rows:ig.n - 2 * ig.pad, icon:ig}; }
   var g = doc.grid || {}, W = doc.w, H = doc.h, m = g.margin || 0, gu = g.gutter || 0, cols = Math.max(1, g.cols || 1), rows = Math.max(1, g.rows || 1);
-  var cw = (W - 2 * m - (cols - 1) * gu) / cols, rh = (H - 2 * m - (rows - 1) * gu) / rows, xs = [], ys = [], i;
-  for (i = 0; i < cols; i++){ xs.push(m + i * (cw + gu)); xs.push(m + i * (cw + gu) + cw); }
+  /* a spread: the grid (Columns = columns on each page) is set on each page, mirrored, with its own margins at the fold */
+  var pages = (FORMATS[doc.fmt] || {}).pages || 1, PW = W / pages;
+  var cw = (PW - 2 * m - (cols - 1) * gu) / cols, rh = (H - 2 * m - (rows - 1) * gu) / rows, xs = [], ys = [], cx = [], i, pg;
+  for (pg = 0; pg < pages; pg++) for (i = 0; i < cols; i++){ var c0 = pg * PW + m + i * (cw + gu); xs.push(c0); xs.push(c0 + cw); cx.push([c0, cw]); }
   for (i = 0; i < rows; i++){ ys.push(m + i * (rh + gu)); ys.push(m + i * (rh + gu) + rh); }
-  return {xs:xs, ys:ys, cw:cw, rh:rh, m:m, gu:gu, cols:cols, rows:rows};
+  return {xs:xs, ys:ys, cw:cw, rh:rh, m:m, gu:gu, cols:cols, rows:rows, colsX:cx, pages:pages, pw:PW};
 }
 var Layout = {id:"layout"};
 Layout.init = function(){
@@ -1624,7 +1646,7 @@ Layout.viewUI = function(){
   var fr = $("l-frame"); fr.className = "dl-frame" + (f.screen && v.frame ? " " + f.screen : "");
   $("l-page").classList.toggle("bleed", !!(f.print && v.print));
   $("l-cv").style.filter = v.squint ? "blur(" + Math.max(3, Math.round(this.scale * Math.min(ST.doc.w, ST.doc.h) / 70)) + "px)" : "";
-  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && v.print ? "Red band: bleed, printed past the edge and cut off. Dashed line: the trim (the cut). Green dashed line: keep text inside this safe area." : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: choose a block under Layers, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to rotate it by 15°.";
+  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && v.print ? "Red band: bleed, printed past the edge and cut off. Dashed line: the trim (the cut). Green dashed line: keep text inside this safe area." : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: choose a block under Layers, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to rotate it by 15°.";
 };
 Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
@@ -1653,12 +1675,18 @@ Layout.overlay = function(guides){
   var ov = $("l-ov"), x = ov.getContext("2d"), s = this.scale * this.dpr, d = ST.doc, v = this.view, f = FORMATS[d.fmt] || {};
   x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, ov.width, ov.height); x.setTransform(s, 0, 0, s, 0, 0);
   var lw = 1 / s, G = gridLines(d);
-  if (v.grid){
-    x.fillStyle = "rgba(224,80,110,.09)"; for (var i = 0; i < G.cols; i++) x.fillRect(G.m + i * (G.cw + G.gu), G.m, G.cw, d.h - 2 * G.m);
-    x.strokeStyle = "rgba(224,80,110,.55)"; x.lineWidth = lw; x.setLineDash([]); x.strokeRect(G.m, G.m, d.w - 2 * G.m, d.h - 2 * G.m);
-    x.strokeStyle = "rgba(224,80,110,.35)"; G.ys.forEach(function(y){ x.beginPath(); x.moveTo(G.m, y); x.lineTo(d.w - G.m, y); x.stroke(); });
+  if (v.grid && G.icon) drawKeylines(x, d, G.icon, lw);
+  else if (v.grid){
+    x.fillStyle = "rgba(224,80,110,.09)"; G.colsX.forEach(function(c){ x.fillRect(c[0], G.m, c[1], d.h - 2 * G.m); });
+    for (var pg = 0; pg < G.pages; pg++){ var px0 = pg * G.pw;
+      x.strokeStyle = "rgba(224,80,110,.55)"; x.lineWidth = lw; x.setLineDash([]); x.strokeRect(px0 + G.m, G.m, G.pw - 2 * G.m, d.h - 2 * G.m);
+      x.strokeStyle = "rgba(224,80,110,.35)"; G.ys.forEach(function(y){ x.beginPath(); x.moveTo(px0 + G.m, y); x.lineTo(px0 + G.pw - G.m, y); x.stroke(); }); }
   }
-  if (v.base && d.grid.baseline > 2){ x.strokeStyle = "rgba(40,140,200,.35)"; x.lineWidth = lw; for (var y = G.m + d.grid.baseline; y < d.h - G.m; y += d.grid.baseline){ x.beginPath(); x.moveTo(G.m, y); x.lineTo(d.w - G.m, y); x.stroke(); } }
+  /* a spread's center fold: always shown (a guide, not printed in the PNG); a soft shadow and a dashed line */
+  if (G.pages > 1){ for (var fp = 1; fp < G.pages; fp++){ var fx = fp * G.pw, fw = Math.min(24, G.pw * 0.04), gr = x.createLinearGradient(fx - fw, 0, fx + fw, 0);
+    gr.addColorStop(0, "rgba(0,0,0,0)"); gr.addColorStop(0.5, "rgba(0,0,0,.14)"); gr.addColorStop(1, "rgba(0,0,0,0)"); x.fillStyle = gr; x.fillRect(fx - fw, 0, 2 * fw, d.h);
+    x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(60,60,90,.8)"; x.beginPath(); x.moveTo(fx, 0); x.lineTo(fx, d.h); x.stroke(); x.setLineDash([]); } }
+  if (v.base && d.grid.baseline > 2){ x.strokeStyle = "rgba(40,140,200,.35)"; x.lineWidth = lw; for (var y = G.m + d.grid.baseline; y < d.h - G.m; y += d.grid.baseline){ for (var bp = 0; bp < (G.pages || 1); bp++){ x.beginPath(); x.moveTo(bp * G.pw + G.m, y); x.lineTo((bp + 1) * G.pw - G.m, y); x.stroke(); } } }
   if (v.thirds){ x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = 3 * lw; x.setLineDash([]); [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.strokeStyle = "rgba(20,20,20,.7)"; x.lineWidth = lw; [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.fillStyle = "rgba(20,20,20,.75)"; var dotR = 4 / this.scale; [1, 2].forEach(function(a){ [1, 2].forEach(function(b){ x.beginPath(); x.arc(d.w * a / 3, d.h * b / 3, dotR, 0, 7); x.fill(); }); }); }
   if (f.print && v.print){ x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(200,30,30,.9)"; x.strokeRect(0, 0, d.w, d.h); x.strokeStyle = "rgba(30,150,70,.95)"; x.strokeRect(14, 14, d.w - 28, d.h - 28); x.setLineDash([]); }
   if ((f.social || f.print) && v.safe){
@@ -1674,6 +1702,20 @@ Layout.overlay = function(guides){
   x.setLineDash([]);
   if (guides && guides.length){ x.strokeStyle = "#e2338a"; x.lineWidth = 1.5 * lw; guides.forEach(function(g){ x.beginPath(); if (g[0] === "x"){ x.moveTo(g[1], 0); x.lineTo(g[1], d.h); } else { x.moveTo(0, g[1]); x.lineTo(d.w, g[1]); } x.stroke(); }); }
 };
+/* the icon grid overlay: shaded padding, every unit, the center lines and diagonals, and the four keyline shapes */
+function drawKeylines(x, d, ig, lw){
+  var u = ig.u, W = d.w, p = ig.pad * u, i, c = W / 2;
+  x.fillStyle = "rgba(224,80,110,.10)"; x.fillRect(0, 0, W, p); x.fillRect(0, W - p, W, p); x.fillRect(0, p, p, W - 2 * p); x.fillRect(W - p, p, p, W - 2 * p);
+  x.setLineDash([]); x.lineWidth = lw; x.strokeStyle = "rgba(90,110,140,.28)";
+  for (i = 1; i < ig.n; i++){ x.beginPath(); x.moveTo(i * u, 0); x.lineTo(i * u, W); x.moveTo(0, i * u); x.lineTo(W, i * u); x.stroke(); }
+  x.strokeStyle = "rgba(90,110,140,.5)"; x.beginPath(); x.moveTo(c, 0); x.lineTo(c, W); x.moveTo(0, c); x.lineTo(W, c); x.moveTo(p, p); x.lineTo(W - p, W - p); x.moveTo(W - p, p); x.lineTo(p, W - p); x.stroke();
+  x.strokeStyle = "rgba(224,80,110,.75)"; x.lineWidth = 1.5 * lw; x.strokeRect(p, p, W - 2 * p, W - 2 * p);
+  x.strokeStyle = "rgba(30,130,200,.8)"; x.lineWidth = 1.5 * lw;
+  x.beginPath(); x.arc(c, c, 10 * u, 0, 2 * Math.PI); x.stroke();
+  x.beginPath(); x.arc(c, c, 4 * u, 0, 2 * Math.PI); x.stroke();
+  x.strokeRect(3 * u, 3 * u, 18 * u, 18 * u); x.strokeRect(4 * u, 2 * u, 16 * u, 20 * u); x.strokeRect(2 * u, 4 * u, 20 * u, 16 * u);
+}
+DL.gridLines = function(){ return gridLines(ST.doc); };
 Layout.selUI = function(){
   var b = this.sel && this.find(this.sel), box = $("l-sel"); if (!box) return;
   if (!b){ box.hidden = true; return; }
@@ -1702,6 +1744,8 @@ Layout.bindStage = function(){
     if (!b){ self.sel = null; self.selUI(); self.inspector(); return; }
     var wasSel = self.sel === b.id;
     if (!wasSel){ self.sel = b.id; self.inspector(); }
+    var pan = !h && wasSel && self.panPhoto && b.kind === "image" && /^photo:/.test(b.src || "") && imgFor(b.src);
+    if (pan){ var pb = photoBox(b, pan); drag = {id:b.id, mode:"pan", p0:p, pb:pb, px0:b.px == null ? 50 : +b.px, py0:b.py == null ? 50 : +b.py, rot:rotOf(b), moved:false, pt:p, kids:[]}; try { page.setPointerCapture(e.pointerId); } catch(x){} e.preventDefault(); return; }
     var kids = !h && b.kind === "shape" ? contentsOf(b).map(function(k){ return {id:k.id, x:k.x, y:k.y}; }) : [];
     drag = {id:b.id, mode:h ? h.getAttribute("data-h") : "move", p0:p, b0:{x:b.x, y:b.y, w:b.w, h:b.h || 10, rot:rotOf(b)}, moved:false, shift:e.shiftKey, wasSel:wasSel, kids:kids, pt:p};
     try { page.setPointerCapture(e.pointerId); } catch(x){} self.selUI(); e.preventDefault();
@@ -1709,6 +1753,12 @@ Layout.bindStage = function(){
   page.addEventListener("pointermove", function(e){
     if (!drag) return; var b = self.find(drag.id); if (!b) return;
     var p = pt(e), dx = p.x - drag.p0.x, dy = p.y - drag.p0.y; if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 2 / self.scale) return; drag.moved = true;
+    if (drag.mode === "pan"){
+      var ra0 = drag.rot * Math.PI / 180, ldx0 = dx * Math.cos(ra0) + dy * Math.sin(ra0), ldy0 = -dx * Math.sin(ra0) + dy * Math.cos(ra0), ex0 = b.w - drag.pb.w, ey0 = b.h - drag.pb.h;
+      if (Math.abs(ex0) > 0.5) b.px = Math.round(clamp(drag.px0 + ldx0 * 100 / ex0, 0, 100));
+      if (Math.abs(ey0) > 0.5) b.py = Math.round(clamp(drag.py0 + ldy0 * 100 / ey0, 0, 100));
+      self.draw(); ["px", "py"].forEach(function(k){ var el = $("l-" + k); if (el && b[k] != null){ el.value = b[k]; el.nextElementSibling.textContent = b[k]; } }); return;
+    }
     var guides = [], thr = 9 / self.scale, G = gridLines(ST.doc), d = ST.doc, snapOn = self.view.snap;
     var XS = [0, d.w, d.w / 2].concat(G.xs), YS = [0, d.h, d.h / 2].concat(G.ys);
     if (self.view.base && d.grid.baseline > 2) for (var y = G.m; y < d.h - G.m; y += d.grid.baseline) YS.push(y);
@@ -1759,7 +1809,7 @@ Layout.bindStage = function(){
   }
   page.addEventListener("pointerup", end); page.addEventListener("pointercancel", end);
   /* a second finger means a pinch: put the block back and stop the drag */
-  self.cancelDrag = function(){ if (!drag) return; drag.kids.forEach(function(k){ var t = self.find(k.id); if (t){ t.x = k.x; t.y = k.y; } }); var b = self.find(drag.id); if (b){ b.x = drag.b0.x; b.y = drag.b0.y; b.w = drag.b0.w; if (b.kind !== "text") b.h = drag.b0.h; if (drag.b0.rot) b.rot = drag.b0.rot; else delete b.rot; } drag = null; self.disp = {}; self.draw(); };
+  self.cancelDrag = function(){ if (!drag) return; if (drag.mode === "pan"){ var pb0 = self.find(drag.id); if (pb0){ pb0.px = drag.px0; pb0.py = drag.py0; } drag = null; self.draw(); return; } drag.kids.forEach(function(k){ var t = self.find(k.id); if (t){ t.x = k.x; t.y = k.y; } }); var b = self.find(drag.id); if (b){ b.x = drag.b0.x; b.y = drag.b0.y; b.w = drag.b0.w; if (b.kind !== "text") b.h = drag.b0.h; if (drag.b0.rot) b.rot = drag.b0.rot; else delete b.rot; } drag = null; self.disp = {}; self.draw(); };
   page.addEventListener("dblclick", function(e){ var b = hit(pt(e)); if (b && b.kind === "text") self.editText(b.id); });
 };
 /* select a text block and put the cursor in its Words box */
@@ -1832,6 +1882,8 @@ Layout.add = function(kind){
   else if (kind === "icon"){ b.kind = "icon"; b.icon = "star"; b.fill = newFill(); b.h = Math.round(s * 0.16); }
   else { b.kind = "shape"; b.shape = "rect"; b.fill = newFill(); b.radius = 0; b.h = Math.round(s * 0.12); }
   b.x = Math.round(x0); b.w = kind === "icon" ? b.h : Math.round(kind === "shape" ? w0 / 2 : w0);
+  /* on the icon grid, new shapes, pictures and symbols are whole units in size */
+  if (G.icon && b.kind !== "text"){ var U = G.icon.u; b.w = Math.max(U, Math.round(b.w / U) * U); b.h = b.kind === "icon" ? b.w : Math.max(U, Math.round(b.h / U) * U); }
   if (b.kind === "text") b.h = Math.max(4, setText(mkCanvas(10, 10).getContext("2d"), b.text, 0, 0, Math.max(8, b.w), b, true));
   var spot = freeSpot(d, b, (this.lastAdd && this.find(this.lastAdd)) || d.blocks[d.blocks.length - 1]); b.x = spot[0]; b.y = spot[1];
   this.lastAdd = b.id;
@@ -1884,7 +1936,9 @@ Layout.setFormat = function(k){
   var f = FORMATS[k], d = ST.doc; if (!f || d.fmt === k) return;
   var sx = f.w / d.w, sy = f.h / d.h, sm = Math.min(sx, sy);
   d.blocks.forEach(function(b){ b.x = r1(b.x * sx); b.y = r1(b.y * sy); if (b.kind === "icon"){ b.w = b.h = r1(b.w * sm); return; } b.w = r1(b.w * sx); if (b.kind === "text") b.size = r1(b.size * sm); else b.h = r1(b.h * sy); });
-  d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm));
+  if (f.icon) d.grid = iconGridOf(f.icon, f.w / f.icon);
+  else if ((FORMATS[d.fmt] || {}).icon){ var mn = Math.min(f.w, f.h); d.grid = {cols:f.screen === "phone" ? 4 : 6, gutter:Math.round(mn * 0.025), margin:Math.round(mn * 0.06), rows:8, baseline:Math.max(4, Math.round(mn * 0.02))}; }
+  else { d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm)); }
   d.fmt = k; d.w = f.w; d.h = f.h; this.viewUI(); this.fit(); this.draw(); commit(); this.inspector();
 };
 var KINDNAME = {text:"Text block", image:"Image block", shape:"Shape", icon:"Symbol"};
@@ -1931,6 +1985,13 @@ Layout.inspector = function(soft){
         '<div class="dl-fl"><span class="small">Pattern colors</span><div class="seg3 dl-pcol" role="group" aria-label="Pattern colors">' + [["mine", "My palette"], ["gray", "Grays only"], ["custom", "Custom"]].map(function(m){ return '<button type="button" data-pcol="' + m[0] + '" aria-pressed="' + (b.pcol === m[0]) + '">' + m[1] + '</button>'; }).join("") + '</div>' +
           (b.pcol === "custom" ? '<div class="dl-pcc">' + [["pcA", "Color 1"], ["pcB", "Color 2"]].map(function(k){ var v = normHex(b[k[0]]) || "#000000"; return '<label class="dl-pci"><span class="small muted">' + k[1] + '</span><input type="color" data-pcc="' + k[0] + '" value="' + v + '" aria-label="' + k[1] + ': pick a color"><input type="text" data-pcx="' + k[0] + '" value="' + v.toUpperCase() + '" maxlength="7" spellcheck="false" autocomplete="off" aria-label="' + k[1] + ': color code, like #5A3A22"></label>'; }).join("") + '</div>' : '') +
           '<p class="small muted">' + (b.pcol === "gray" ? 'Black, white and grays only: no hue at all.' : b.pcol === "custom" ? 'The pattern blends from Color 1 to Color 2. Two grays make a gray pattern; two shades of one hue make a calm one.' : b.pcol === "mine" ? 'Your latest palette from the Color Studio.' : 'The picture’s own colors. Choose an option to change them.') + '</p></div>' +
+        (/^photo:/.test(b.src || "") ? '<div class="dl-fl dl-crop" id="l-crop"><span class="small">Crop</span>' +
+          '<div class="seg3" role="group" aria-label="Fit / Fill">' + [["fill", "Fill the frame"], ["fit", "Fit the whole photo"]].map(function(m){ return '<button type="button" data-pfit="' + m[0] + '" aria-pressed="' + ((b.pfit || "fill") === m[0]) + '">' + m[1] + '</button>'; }).join("") + '</div>' +
+          '<div class="dl-sls"><label class="dl-sl"><span>Zoom photo</span><input type="range" id="l-pz" min="100" max="' + PZMAX * 100 + '" step="5" value="' + Math.round((+b.pz || 1) * 100) + '"><output>' + Math.round((+b.pz || 1) * 100) + '%</output></label>' +
+          '<label class="dl-sl"><span>Position X</span><input type="range" id="l-px" min="0" max="100" step="1" value="' + (b.px == null ? 50 : b.px) + '"><output>' + (b.px == null ? 50 : b.px) + '</output></label>' +
+          '<label class="dl-sl"><span>Position Y</span><input type="range" id="l-py" min="0" max="100" step="1" value="' + (b.py == null ? 50 : b.py) + '"><output>' + (b.py == null ? 50 : b.py) + '</output></label></div>' +
+          '<div class="row"><button type="button" class="btn small" id="l-pan" aria-pressed="' + !!self.panPhoto + '">✋ Drag photo in frame' + (self.panPhoto ? ': on' : ': off') + '</button><button type="button" class="btn small" id="l-pcrop">Reset crop</button></div>' +
+          '<p class="small muted">Fill covers the frame and crops the edges; Fit shows the whole photo. Zoom in, then choose what to keep with Position X and Y, or turn on ✋ Drag photo in frame and drag the photo with a finger or the mouse.</p></div>' : '') +
         '<div class="row"><button class="btn small" id="l-reseed">🎲 New variation</button><label class="btn small dl-file">📷 Use your photo<input type="file" id="l-file2" accept="image/*"></label></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     } else if (b.kind === "icon"){
@@ -1960,8 +2021,9 @@ Layout.inspector = function(soft){
   h += '<section class="dl-panel"><h2>Page and grid</h2>' +
     '<label class="dl-fl"><span class="small">Format</span><select id="l-fmt">' + Object.keys(FORMATS).map(function(k){ return '<option value="' + k + '"' + (k === d.fmt ? ' selected' : '') + '>' + FORMATS[k].name + ' (' + FORMATS[k].note + ')</option>'; }).join("") + '</select></label>' +
     '<div class="dl-fl"><span class="small">Background</span>' + sw("bgc", d.bg) + '</div>' +
+    (iconGrid(d) ? '<p class="small muted" id="l-icongrid">The page is 24 × 24 units (1 unit = ' + r1(iconGrid(d).u) + ' px), and blocks snap to whole units. Keep the icon inside the pink line: the shaded 2-unit edge is padding. The blue keylines are guides for size: round shapes fill the circle, square ones the square, tall ones the upright rectangle and wide ones the flat one, so icons in a set look the same size.</p></section>' :
     '<div class="dl-sls">' + [["cols", "Columns", 1, 12, 1], ["gutter", "Gutter", 0, Math.round(Math.min(d.w, d.h) * 0.08), 1], ["margin", "Margin", 0, Math.round(Math.min(d.w, d.h) * 0.2), 1], ["rows", "Rows", 1, 16, 1], ["baseline", "Baseline", 4, Math.round(Math.min(d.w, d.h) * 0.06), 1]].map(function(q){ var u = q[0] === "cols" || q[0] === "rows" ? "" : " " + unit; return '<label class="dl-sl"><span>' + q[1] + '</span><input type="range" data-grid="' + q[0] + '" data-u="' + u + '" min="' + q[2] + '" max="' + q[3] + '" step="' + q[4] + '" value="' + g[q[0]] + '"><output>' + g[q[0]] + u + '</output></label>'; }).join("") + '</div>' +
-    '<p class="small muted">Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>';
+    '<p class="small muted">' + ((FORMATS[d.fmt] || {}).pages > 1 ? 'On a spread, Columns counts the columns on each page; each page has its own margins at the fold. ' : '') + 'Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>');
   h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : x.kind === "icon" ? "★" : "■") + '</span><span class="n">' + esc(layerName(x)) + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image, a shape or a symbol.</p>') + '</section>';
   box.innerHTML = h;
   this.bindInsp(); this.contrastNote(); this.olapUI();
@@ -2078,6 +2140,13 @@ Layout.bindInsp = function(){
         else { i.oninput = function(){ if (/^#?[0-9a-f]{6}$/i.test(i.value.trim())) apply(i.value.trim(), false); }; i.onchange = function(){ if (!apply(i.value.trim(), true)){ toast("Type a color code like #5A3A22"); i.value = (normHex(b[k]) || "").toUpperCase(); } }; i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); i.onchange(); } }; }
       });
       $("l-file2").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f, b.id); this.value = ""; };
+      if ($("l-crop")){
+        qa("[data-pfit]", box).forEach(function(x){ x.onclick = function(){ var m = x.getAttribute("data-pfit"); if (m === "fit") b.pfit = "fit"; else delete b.pfit; live(); commit(); self.inspector(); }; });
+        var pz = $("l-pz"); pz.oninput = function(){ var v = +pz.value / 100; if (v > 1) b.pz = v; else delete b.pz; pz.nextElementSibling.textContent = pz.value + "%"; live(); }; pz.onchange = function(){ commit(); };
+        ["px", "py"].forEach(function(k){ var el = $("l-" + k); el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = el.value; live(); }; el.onchange = function(){ commit(); }; });
+        $("l-pan").onclick = function(){ self.panPhoto = !self.panPhoto; self.inspector(); toast(self.panPhoto ? "Drag the photo to choose what shows in its frame" : "Dragging moves the whole block again"); };
+        $("l-pcrop").onclick = function(){ resetCrop(b); live(); commit(); self.inspector(); toast("Crop reset: the photo fills its frame, centered"); };
+      }
       rng("l-rad", "radius");
     } else if (b.kind === "icon"){
       qa("[data-icon]", box).forEach(function(x){ x.onclick = function(){ b.icon = x.getAttribute("data-icon"); qa("[data-icon]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); self.softSync(); }; });
