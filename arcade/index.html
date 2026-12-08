@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=198">
-<script src="../shared/catalog.js?v=198"></script>
-<script src="../shared/engine.js?v=198"></script>
-<script src="../shared/kanjilab.js?v=198"></script>
+<link rel="stylesheet" href="../shared/style.css?v=199">
+<script src="../shared/catalog.js?v=199"></script>
+<script src="../shared/engine.js?v=199"></script>
+<script src="../shared/kanjilab.js?v=199"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=1"></script>
@@ -37,7 +37,12 @@
 .sh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:2px 0 8px}
 .sh h2{margin:0;font-size:1.08em}
 .arc{display:grid;gap:14px}
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sh .gtog{margin-left:auto;min-height:40px;gap:4px}
+.sh .gtog svg{width:16px;height:16px;transition:transform .15s}
+.sh .gtog[aria-expanded="true"] svg{transform:rotate(180deg)}
+.grp .sh h2 + .small{margin-right:auto}
+@media (prefers-reduced-motion:reduce){.sh .gtog svg{transition:none}}
 /* ---------- arcade skin: lit sign, wooden cabinets, game screens; one palette per display mode ---------- */
 :root{--pixel:"Silkscreen","JetBrains Mono",ui-monospace,monospace;
   /* light: honey-wood cabinets, cream screens, deep-ink "glows" */
@@ -340,6 +345,21 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .een{color:var(--soft);min-height:1.2em;margin-top:-4px}.eout{min-height:2.4em}.eout p{margin:4px 0}.eheard{font-weight:700}.enav{justify-content:flex-end;gap:8px}.ktip{text-align:center;margin:0}
 @media (prefers-reduced-motion:reduce){.bossbox,.choice.popped,.rainf .dk.splash{animation:none}}
 @media (prefers-reduced-motion:reduce){.jg-shake,.jg-pulse,.combo.hot,.float,.gc svg .idle{animation:none}.gc,.gc svg .mv{transition:none}}
+/* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
+@media (max-width:599px){
+  .arc{gap:12px}
+  #topics,.sh .gtog{min-height:44px}
+  .games{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .gc{border-radius:12px 12px 9px 9px;padding-bottom:7px;grid-template-rows:auto auto 1fr}
+  .gc .mq{white-space:normal;font-size:10px;line-height:1.25;min-height:calc(2.5em + 8px);display:grid;place-items:center;padding:4px 3px;margin:5px 5px 0;text-wrap:balance}
+  .gc .art{height:48px;margin:4px 5px 0}
+  .gc .hs{display:none}
+  .gc .sub{font-size:.7em;line-height:1.3;padding:5px 6px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .games.one .gc{grid-column:1 / -1;grid-template-columns:minmax(0,118px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:4px}
+  .games.one .gc .art{grid-row:1 / span 2;height:auto;min-height:64px;margin:5px 0 0 5px}
+  .games.one .gc .mq{min-height:0;justify-items:start;margin-left:6px}
+  .games.one .gc .sub{font-size:.8em}
+}
 </style>
 </head>
 <body>
@@ -437,6 +457,8 @@ function card(mode, name, key, sub, acc){
   return '<button class="gc '+acc+'" data-mode="'+mode+'"><span class="mq">'+esc(name.toUpperCase())+'</span><span class="art">'+art(mode)+'</span>'+
     (key ? '<span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(key, AFX.MUGI[key])+'</em></span>' : '')+'<span class="sub">'+sub+'</span></button>';
 }
+/* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
+function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
 /* the player's own best on a board */
 function mine(key){ var t = AFX.top(ICA.load(), key); return t == null ? "" : ' · You <b>'+AFX.fmt(key, t)+'</b>'; }
@@ -470,9 +492,9 @@ function home(){
       card("mix","Track Mix","mix","A whole track, mixed"+mine("mix"),"a4")+
     '</div>'+shelf()+'</section>'+
     '<section aria-labelledby="h-code"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">no clock, no score</span></div>'+
-    '<div class="games"><a class="gc a2" href="../labs/chick.html?from=arcade"><span class="mq">CHICK CODE</span><span class="art">'+art("chick")+'</span><span class="sub">Guide the IT Chick with little programs, from arrows to real Python →</span></a></div></section>'+
-    '<section aria-labelledby="h-jp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span></div>'+
-    '<div class="games">'+
+    '<div class="games one"><a class="gc a2" href="../labs/chick.html?from=arcade"><span class="mq">CHICK CODE</span><span class="art">'+art("chick")+'</span><span class="sub">Guide the IT Chick with little programs, from arrows to real Python →</span></a></div></section>'+
+    '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+    '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana"+mine("rain"),"a2")+
       card("type","Kana Keys","type","Type the reading"+mine("type"),"a1")+
       card("sprint","Word Sprint","sprint","Word → meaning"+mine("sprint"),"a1")+
@@ -1676,6 +1698,9 @@ app.addEventListener("click", function(e){
   if (e.target.closest("[data-furi]")){ ICA.load().arcade.furi = !furiOn(); ICA.save(); syncSnd(); beep("tap"); ICA.toast && ICA.toast(furiOn() ? "Furigana on" : "Readings off: read the kanji yourself. Tap the word to peek."); return; }
   if (!furiOn() && (t = e.target.closest("ruby")) && !t.closest("button,label,.choice,.opt,.pc")){ t.classList.toggle("peek"); return; }
   if (!furiOn() && (t = e.target.closest(".stage")) && t.querySelector(".qsub") && !e.target.closest("button")){ t.querySelector(".qsub").classList.toggle("peek"); return; }
+  if ((t = e.target.closest("[data-grp]"))){ var gk = t.getAttribute("data-grp"), on = t.getAttribute("aria-expanded") !== "true", gb = document.getElementById(t.getAttribute("aria-controls"));
+    try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
+    t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
   if ((t = e.target.closest("[data-unmiss]"))){ unmiss(t.getAttribute("data-unmiss"), t); return; }
   if (e.target.closest("[data-unmissall]")){ ICA.$$("[data-unmiss]").forEach(function(b){ if (!b.disabled) unmiss(b.getAttribute("data-unmiss"), b); }); e.target.closest("[data-unmissall]").disabled = true; return; }

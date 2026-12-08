@@ -22,24 +22,137 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=198">
-<script src="../shared/catalog.js?v=198"></script>
-<script src="../shared/engine.js?v=198"></script>
+<link rel="stylesheet" href="../shared/style.css?v=199">
+<script src="../shared/catalog.js?v=199"></script>
+<script src="../shared/engine.js?v=199"></script>
 <style>
-.search{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);padding:8px 0 10px;display:grid;gap:8px}
-.entries{display:grid;gap:8px}
-.entry{display:grid;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;text-decoration:none;color:var(--ink)}
-.entry:hover{border-color:var(--lupine)}
-.entry b{font-family:var(--display);font-size:1.05em}
-.entry span{font-size:.88em;color:var(--soft)}
-.gterm{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:grid;gap:4px}
-.gterm .spread b{font-family:var(--display)}
-.letter{font-family:var(--display);font-weight:800;color:var(--rose);font-size:1.3em;margin-top:8px}
-.lvl{display:grid;gap:4px}
-.lvl small{color:var(--soft)}
-.meta{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:14px}
-.meta ul{margin:0;padding-left:20px}
+/* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
+   Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cx{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.cx.reading .cx-index{display:none}
+.cx:not(.reading) .cx-read{display:none}
+.cx-index,.cx-read{display:grid;gap:14px;align-content:start;min-width:0}
+
+/* hello row: Mugi with the Codex book */
+.cx-hi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}
+.cx-hi img{width:56px;height:auto;display:block;filter:drop-shadow(0 3px 4px rgba(59,36,25,.18))}
+.cx-hi h1{font-size:clamp(28px,7vw,36px)}
+.cx-hi p{color:var(--soft);font-size:.92em;line-height:1.45;margin-top:2px}
+
+/* search: the only sticky part, one line tall */
+.cx-search{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);padding:6px 0;margin:-6px 0}
+.cx-search .box{position:relative}
+.cx-search svg{position:absolute;left:13px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--soft);pointer-events:none}
+.cx-search input[type=search]{min-height:48px;padding-left:40px;border-width:1.5px;font-size:1em}
+.cx-search input:focus{border-color:var(--lupine)}
+
+/* Entries / Glossary and the course row */
+.cx-modes{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cx-modes .seg3 button{min-height:44px;padding:6px 16px}
+.cx-count{font-size:.86em;color:var(--soft)}
+.cx-subj{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 4px;scroll-padding-inline:16px}
+.cx-subj::-webkit-scrollbar{display:none}
+.cx-subj button{flex:0 0 auto;min-height:44px;border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:6px 14px;font-weight:700;font-size:.9em;white-space:nowrap}
+.cx-subj button[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--bg)}
+
+.cx-sec{display:grid;gap:8px}
+.cx-sec > h2{font-size:1.06em;font-weight:800;color:var(--espresso)}
+.cx-sec > h2 small{font-family:var(--body);font-weight:400;font-size:.84em;color:var(--soft)}
+
+/* a list of entry titles */
+.cx-list{list-style:none;margin:0;padding:0;display:grid}
+.cx-list li + li{border-top:1px solid var(--line)}
+.cx-list a{display:grid;gap:1px;min-height:44px;align-content:center;padding:8px 4px 8px 12px;text-decoration:none;color:var(--ink);border-radius:8px;line-height:1.35}
+.cx-list a b{font-weight:700}
+.cx-list a span{font-size:.82em;color:var(--soft)}
+.cx-list a:hover b{text-decoration:underline;text-decoration-color:var(--lupine);text-underline-offset:3px}
+.cx-list a[aria-current="page"]{background:var(--lupTint)}
+.cx-list a[aria-current="page"] b{color:var(--lupine)}
+.cx-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:4px 8px}
+
+/* course drawers: a coloured spine like the books on the desk */
+.cx-drawers{display:grid;gap:8px}
+.dr{--sp:var(--soft);--spT:var(--panel2);background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--sp);border-radius:12px;overflow:hidden}
+.dr.t1{--sp:var(--rose);--spT:var(--roseTint)} .dr.t2{--sp:var(--lupine);--spT:var(--lupTint)} .dr.t3{--sp:var(--gold);--spT:var(--goldTint)}
+.dr.t4,.dr.d1{--sp:var(--sage);--spT:var(--sageTint)} .dr.a1{--sp:var(--mauve);--spT:var(--mauveTint)}
+.dr > summary,.un > summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px;align-items:center;min-height:52px;padding:8px 12px}
+.dr > summary::-webkit-details-marker,.un > summary::-webkit-details-marker{display:none}
+.dr > summary .ic{font-size:1.2em;line-height:1}
+.dr > summary .nm{font-family:var(--display);font-weight:800;font-size:1.02em;line-height:1.25}
+.dr > summary .n,.un > summary .n{font-size:.8em;color:var(--soft);font-variant-numeric:tabular-nums}
+.chev{width:18px;height:18px;color:var(--soft);transition:transform .15s}
+details[open] > summary .chev{transform:rotate(180deg)}
+.dr[open] > summary{background:var(--spT)}
+.dr > summary:focus-visible,.un > summary:focus-visible{outline:3px solid var(--lupine);outline-offset:-3px;border-radius:9px}
+.dr .units{display:grid;padding:4px 8px 8px}
+.un + .un{border-top:1px solid var(--line)}
+.un > summary{grid-template-columns:minmax(0,1fr) auto auto;min-height:48px;padding:6px 6px 6px 8px}
+.un > summary .nm{font-weight:700;line-height:1.3}
+.un > summary .nm small{display:block;font-weight:400;font-size:.8em;color:var(--soft)}
+.un .cx-list{padding:0 0 8px 8px}
+.un .cx-list a{padding-left:12px;border-left:2px solid var(--line);border-radius:0 8px 8px 0}
+
+.more{justify-self:start;min-height:44px}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:var(--r);padding:14px 16px;display:grid;gap:6px}
 mark{background:var(--goldTint);color:inherit;border-radius:3px;padding:0 2px}
+
+/* glossary */
+.gl{display:grid;gap:8px}
+.letters{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 4px}
+.letters::-webkit-scrollbar{display:none}
+.letters button{flex:0 0 auto;min-width:44px;min-height:44px;border:1.5px solid var(--line);background:var(--panel);border-radius:10px;font-family:var(--display);font-weight:800;color:var(--soft)}
+.letters button[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--bg)}
+.gt > summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;min-height:46px;padding:8px 4px 8px 10px}
+.gt > summary::-webkit-details-marker{display:none}
+.gt > summary:focus-visible{outline:3px solid var(--lupine);outline-offset:-3px;border-radius:9px}
+.gt .gd{display:grid;gap:6px;padding:0 10px 12px;line-height:1.5}
+.gt .gm{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;justify-content:space-between;font-size:.84em;color:var(--soft)}
+.gt .gm a{min-height:36px;display:inline-flex;align-items:center;font-weight:700}
+/* one entry */
+.ebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ebar .btn{min-height:44px}
+.ehead{display:grid;gap:6px}
+.ehead .where{justify-self:start;display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:0;min-height:32px;font:inherit;font-size:.86em;color:var(--soft);text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px;cursor:pointer}
+.ehead .where:hover{color:var(--ink)}
+.ehead .where .dot{width:10px;height:10px;border-radius:3px;background:var(--sp,var(--soft));flex:none}
+.ehead h1{font-size:clamp(28px,7.4vw,40px)}
+.ehead .aka{font-size:.88em;color:var(--soft)}
+.lvrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lvrow .seg3 button{min-height:44px;padding:6px 14px}
+.lvrow .small{color:var(--soft)}
+.ebody{max-width:68ch}
+.meta{display:grid;gap:14px;border-top:1px solid var(--line);padding-top:14px;max-width:68ch}
+.meta ul{margin:4px 0 0;padding-left:20px;display:grid;gap:4px}
+.meta .row .chip{border:0;cursor:pointer;min-height:32px}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:68ch}
+.pn a{display:grid;gap:2px;align-content:start;min-height:64px;padding:10px 12px;background:var(--panel);border:1.5px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);line-height:1.3}
+.pn a:hover{border-color:var(--lupine)}
+.pn a span{font-size:.8em;color:var(--soft)}
+.pn a b{overflow-wrap:anywhere}
+.pn .nx{text-align:right;grid-column:2}
+.pos{font-size:.84em;color:var(--soft)}
+
+/* no entry open (wide screens only) */
+.welcome{display:grid;gap:12px;justify-items:start;padding:28px;background:var(--panel);border:1px dashed var(--line);border-radius:18px}
+.welcome img{width:120px;height:auto}
+.welcome p{max-width:46ch;color:var(--soft)}
+
+@media (min-width:1000px){
+  #app.wrap{max-width:1220px}
+  .cx{grid-template-columns:360px minmax(0,1fr);gap:32px;align-items:start}
+  .cx.reading .cx-index,.cx:not(.reading) .cx-read{display:grid}
+  .cx-index{position:sticky;top:calc(62px + env(safe-area-inset-top,0px));max-height:calc(100vh - 62px);max-height:calc(100dvh - 62px);overflow:auto;overscroll-behavior:contain;padding:14px 10px 40px 2px;margin-top:-14px;scrollbar-width:thin}
+  .cx-search{top:-14px;padding-top:14px}
+  .cx-subj{margin:0;padding-inline:0}
+  .letters{margin:0;padding-inline:0;flex-wrap:wrap;overflow:visible}
+  .letters button{min-width:36px;min-height:36px}
+  .cx-subj button{min-height:38px;padding:4px 12px;font-size:.86em}
+  .cx-read{padding-top:4px}
+  .ebar .toindex{display:none}
+}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+@media print{.cx-index,.ebar,.pn{display:none!important}.cx.reading .cx-read{display:grid}}
 </style>
 </head>
 <body>
@@ -48,86 +161,222 @@ mark{background:var(--goldTint);color:inherit;border-radius:3px;padding:0 2px}
 (function(){
 var esc = ICA.esc, md = ICA.md, app = document.getElementById("app"), bar;
 var LV = [["starter","Starter","Never done it"],["builder","Builder","Can do it with help"],["pro","Pro","Can teach it"]];
-var q = "", filt = "all", view = "entries";
+var SPINE = {t1:"t1", t2:"t2", t3:"t3", t4:"t4", a1:"a1", d1:"d1"};
+var CHEV = '<svg class="chev" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var q = "", filt = "all", view = "entries", letter = "", limit = 40, open = {}, listY = 0, cur = null;
+var byUnit = {}, unitsOf = {}, trackIds = [], bodyCache = {}, built = false, cx, idx, read, body;
+var fromLesson = (function(){ try { var r = document.referrer; if (/\/quests\//.test(r)) { sessionStorage.setItem("itchick-codex-from", r); return r; } if (!/\/codex\//.test(r)) sessionStorage.removeItem("itchick-codex-from"); return sessionStorage.getItem("itchick-codex-from") || ""; } catch(e){ return ""; } })();
 
+/* ---------- data helpers ---------- */
 function setTitle(t){ document.title = t + " · Codex"; bar.querySelector(".title").textContent = t; }
 function plain(blocks){ return JSON.stringify(blocks||[]).replace(/\[\[(?:[a-z0-9-]+\|)?([^\]]+)\]\]|\{\{(?:[a-z0-9-]+\|)?([^}]+)\}\}/g, "$1$2").replace(/<[^>]+>/g," ").replace(/["\\{}\[\]]|\b(list|ol|table|tip|warn|key|ex|label|lead|fig|alt|cap|h)\b:/g," "); }
-function norm(s){ return String(s).toLowerCase().normalize ? String(s).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"") : String(s).toLowerCase(); }
+function norm(s){ s = String(s).toLowerCase(); return s.normalize ? s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"") : s; }
 function unitName(id){ var u = ICA.unitById[id]; return u ? "Unit "+u.n+" · "+u.title : ""; }
-function trackOfEntry(e){ var u = ICA.unitById[e.unit]; return u ? ICA.tracks[u.track] : null; }
-function snippet(e){ var s = e.summary || plain(e.levels && e.levels.starter).replace(/\s+/g," ").trim(); return s.length > 140 ? s.slice(0,137)+"…" : s; }
-
-function list(){
-  setTitle("Codex");
-  var units = ICA.units.filter(function(u){ return Object.keys(ICA.codex).some(function(k){ return ICA.codex[k].unit === u.id; }); });
-  app.innerHTML = '<div class="stack"><div><div class="eyebrow">Codex</div><h1>The library</h1><p class="muted">Look anything up. Every entry has three levels, so you can start simple and go deeper when you’re ready.</p></div>'+
-    '<div class="search"><label class="lb" for="q">Search the Codex</label><input type="search" id="q" placeholder="Try “backup”, “norms” or “Durkheim”" value="'+esc(q)+'" autocomplete="off">'+
-    '<div class="tabs" role="tablist"><button role="tab" data-view="entries" aria-selected="'+(view==="entries")+'">Entries</button><button role="tab" data-view="glossary" aria-selected="'+(view==="glossary")+'">Glossary</button></div>'+
-    '<div class="tabs wrap" aria-label="Filter by subject"><button data-f="all" aria-selected="'+(filt==="all")+'">Everything</button>'+tracksWith().map(function(t){ return '<button data-f="t:'+t.id+'" aria-selected="'+(filt==="t:"+t.id)+'">'+t.icon+' '+esc(t.name)+'</button>'; }).join("")+'</div>'+
-    '<div class="tabs wrap" aria-label="Filter by unit">'+units.filter(function(u){ return filt === u.id || filt === "t:"+u.track || (ICA.unitById[filt] && ICA.unitById[filt].track === u.track); }).map(function(u){ return '<button data-f="'+u.id+'" aria-selected="'+(filt===u.id)+'">'+esc(u.title)+'</button>'; }).join("")+'</div></div><div id="results"></div></div>';
-  draw();
-  var inp = document.getElementById("q");
-  inp.addEventListener("input", function(){ q = inp.value; draw(); });
+function trackOf(uid){ var u = ICA.unitById[uid]; return u ? ICA.tracks[u.track] : null; }
+function spine(tr){ return tr && SPINE[tr.cls] ? SPINE[tr.cls] : ""; }
+function mine(){ var y = ICA.load(); return (y.tracks || []).filter(function(t){ return ICA.tracks[t]; }); }
+function build(){
+  if (built) return; built = true;
+  Object.keys(ICA.codex).forEach(function(k){ var e = ICA.codex[k]; (byUnit[e.unit] = byUnit[e.unit] || []).push(e); });
+  ICA.units.forEach(function(u){ if (byUnit[u.id] && ICA.tracks[u.track]) (unitsOf[u.track] = unitsOf[u.track] || []).push(u); });
+  var my = mine();
+  trackIds = Object.keys(unitsOf).sort(function(a, b){ var ma = my.indexOf(a), mb = my.indexOf(b); return (ma < 0 ? 99 : ma) - (mb < 0 ? 99 : mb) || ICA.tracks[a].n - ICA.tracks[b].n; });
 }
-function tracksWith(){ var seen = {}; ICA.units.forEach(function(u){ if (Object.keys(ICA.codex).some(function(k){ return ICA.codex[k].unit === u.id; })) seen[u.track] = 1; }); return Object.keys(seen).map(function(k){ return ICA.tracks[k]; }).sort(function(a,b){ return a.n - b.n; }); }
-function inFilter(unitId){ if (filt === "all") return true; if (filt.indexOf("t:") === 0){ var u = ICA.unitById[unitId]; return !!u && u.track === filt.slice(2); } return unitId === filt; }
-function hl(text){ if (!q.trim()) return esc(text); var i = norm(text).indexOf(norm(q.trim())); if (i < 0) return esc(text); return esc(text.slice(0,i))+"<mark>"+esc(text.slice(i,i+q.trim().length))+"</mark>"+esc(text.slice(i+q.trim().length)); }
+function countTrack(t){ return (unitsOf[t] || []).reduce(function(n, u){ return n + byUnit[u.id].length; }, 0); }
+function inFilter(uid){ if (filt === "all") return true; var u = ICA.unitById[uid]; return !!u && u.track === filt; }
+function hl(text){ var t = q.trim(); if (!t) return esc(text); var i = norm(text).indexOf(norm(t)); if (i < 0) return esc(text); return esc(text.slice(0,i))+"<mark>"+esc(text.slice(i,i+t.length))+"</mark>"+esc(text.slice(i+t.length)); }
+function bodyOf(e){ return bodyCache[e.id] || (bodyCache[e.id] = norm(plain([e.levels.starter, e.levels.builder, e.levels.pro]) + " " + (e.summary || ""))); }
+
+/* recently opened (this browser only) */
+function recent(){ try { return (JSON.parse(localStorage.getItem("itchick-codex-recent")) || []).filter(function(id){ return ICA.codex[id]; }); } catch(e){ return []; } }
+function remember(id){ try { var r = recent().filter(function(x){ return x !== id; }); r.unshift(id); localStorage.setItem("itchick-codex-recent", JSON.stringify(r.slice(0, 8))); } catch(e){} }
+
+function row(e, sub){ return '<li><a href="#'+e.id+'"'+(cur === e.id ? ' aria-current="page"' : '')+'><b>'+hl(e.title)+'</b>'+(sub ? '<span>'+esc(sub)+'</span>' : '')+'</a></li>'; }
+
+/* ---------- the index (left pane / phone landing) ---------- */
+function shell(){
+  cx = document.createElement("div"); cx.className = "cx";
+  cx.innerHTML = '<section class="cx-index" aria-label="Codex index">'+
+      '<div class="cx-hi"><img src="../shared/mascot/think.webp" alt="" width="64" height="98"><div><h1>Codex</h1><p>Look up any idea from your lessons. Search, or open a course below.</p></div></div>'+
+      '<div class="cx-search" role="search"><label class="vh" for="q">Search the Codex</label><div class="box"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="Search, e.g. backup, norms, Durkheim" autocomplete="off" enterkeyhint="search"></div></div>'+
+      '<div class="cx-modes"><div class="seg3" role="group" aria-label="What to look in"><button type="button" data-view="entries">Entries</button><button type="button" data-view="glossary">Glossary</button></div><span class="cx-count" id="cxcount" aria-live="polite"></span></div>'+
+      '<div class="cx-subj" role="group" aria-label="Show one course" id="subj"></div>'+
+      '<div id="cxbody" class="stack"></div>'+
+    '</section><article class="cx-read" id="cxread" aria-label="Codex entry"></article>';
+  app.innerHTML = ""; app.appendChild(cx);
+  idx = cx.querySelector(".cx-index"); read = cx.querySelector(".cx-read"); body = cx.querySelector("#cxbody");
+  var inp = cx.querySelector("#q"), t = null;
+  inp.addEventListener("input", function(){ clearTimeout(t); t = setTimeout(function(){ q = inp.value; limit = 40; if (cx.classList.contains("reading") && window.innerWidth < 1000) location.hash = view === "glossary" ? "glossary" : ""; draw(); keepTop(); }, 120); });
+  inp.addEventListener("keydown", function(e){ if (e.key === "Escape" && inp.value){ inp.value = ""; q = ""; draw(); } });
+  /* lazy drawers: a course's units, and a unit's titles, are built when first opened */
+  cx.addEventListener("toggle", function(e){
+    var d = e.target; if (!d.matches || !d.matches("details")) return;
+    open[d.getAttribute("data-k")] = d.open;
+    if (d.open && d.classList.contains("dr") && !d.querySelector(".units")) d.insertAdjacentHTML("beforeend", unitsHTML(d.getAttribute("data-k").slice(2)));
+    if (d.open && d.classList.contains("un") && !d.querySelector(".cx-list")) d.insertAdjacentHTML("beforeend", titlesHTML(d.getAttribute("data-k").slice(2)));
+  }, true);
+}
+/* while typing, the results start right under the search box instead of somewhere above the screen */
+function keepTop(){ if (window.innerWidth >= 1000) return; var top = cx.querySelector(".cx-hi").getBoundingClientRect().bottom + window.scrollY - 61; if (window.scrollY > top) window.scrollTo(0, top); }
+function subjHTML(){
+  var b = '<button type="button" data-f="all" aria-pressed="'+(filt === "all")+'">All courses</button>';
+  return b + trackIds.map(function(t){ var tr = ICA.tracks[t]; return '<button type="button" data-f="'+t+'" aria-pressed="'+(filt === t)+'"><span aria-hidden="true">'+tr.icon+'</span> '+esc(tr.name)+'</button>'; }).join("");
+}
+function unitsHTML(t){
+  return '<div class="units">'+(unitsOf[t] || []).map(function(u){ var k = "u:"+u.id, o = open[k];
+    return '<details class="un" data-k="'+k+'"'+(o ? " open" : "")+'><summary><span class="nm">'+esc(u.title)+'<small>Unit '+u.n+'</small></span><span class="n">'+byUnit[u.id].length+'</span>'+CHEV+'</summary>'+(o ? titlesHTML(u.id) : "")+'</details>'; }).join("")+'</div>';
+}
+function titlesHTML(uid){ return '<ul class="cx-list">'+byUnit[uid].map(function(e){ return row(e); }).join("")+'</ul>'; }
+function drawerHTML(t){
+  var tr = ICA.tracks[t], k = "t:"+t, o = open[k] || filt === t;
+  return '<details class="dr '+spine(tr)+'" data-k="'+k+'"'+(o ? " open" : "")+'><summary><span class="ic" aria-hidden="true">'+tr.icon+'</span><span class="nm">'+esc(tr.name)+'</span><span class="n">'+countTrack(t)+'</span>'+CHEV+'</summary>'+(o ? unitsHTML(t) : "")+'</details>';
+}
 function draw(){
-  var box = document.getElementById("results"), nq = norm(q.trim());
-  if (view === "entries"){
-    var es = Object.keys(ICA.codex).map(function(k){ return ICA.codex[k]; }).filter(function(e){ return inFilter(e.unit); });
-    if (nq){
-      es = es.map(function(e){ var t = norm(e.title), tags = norm((e.tags||[]).join(" ")), body = norm(plain([e.levels.starter, e.levels.builder, e.levels.pro])); var s = t.indexOf(nq) === 0 ? 4 : t.indexOf(nq) > -1 ? 3 : tags.indexOf(nq) > -1 ? 2 : body.indexOf(nq) > -1 ? 1 : 0; return {e:e, s:s}; }).filter(function(x){ return x.s; }).sort(function(a,b){ return b.s - a.s || (a.e.title < b.e.title ? -1 : 1); }).map(function(x){ return x.e; });
-    } else es.sort(function(a,b){ return a.title.toLowerCase() < b.title.toLowerCase() ? -1 : 1; });
-    box.innerHTML = es.length ? '<p class="small muted">'+es.length+' entr'+(es.length===1?"y":"ies")+'</p><div class="entries">'+es.map(function(e){ return '<a class="entry" href="#'+e.id+'"><b>'+hl(e.title)+'</b><span>'+esc(snippet(e))+'</span><span class="small">'+esc(unitName(e.unit))+'</span></a>'; }).join("")+'</div>' : '<p class="muted">Nothing matches “'+esc(q)+'”. Try a shorter word, or check the Glossary tab.</p>';
-  } else {
-    var ts = Object.keys(ICA.terms).map(function(k){ return ICA.terms[k]; }).filter(function(t){ return inFilter(t.unit) && (!nq || norm(t.term+" "+t.def).indexOf(nq) > -1); }).sort(function(a,b){ return a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1; });
-    var last = "", h = '<p class="small muted">'+ts.length+' term'+(ts.length===1?"":"s")+'</p><div class="stack">';
-    ts.forEach(function(t){ var L = t.term.charAt(0).toUpperCase(); if (!/[A-Z]/.test(L)) L = "#"; if (L !== last){ h += '<div class="letter">'+L+'</div>'; last = L; } h += '<div class="gterm" id="term-'+t.id+'"><div class="spread"><b>'+hl(t.term)+'</b>'+(t.codex && ICA.codex[t.codex] ? '<a class="small" href="#'+t.codex+'">Codex entry →</a>' : '')+'</div><div>'+md(t.def)+'</div></div>'; });
-    box.innerHTML = ts.length ? h+'</div>' : '<p class="muted">No terms match “'+esc(q)+'”.</p>';
+  build();
+  ICA.$$("[data-view]", cx).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === view)); });
+  cx.querySelector("#subj").innerHTML = subjHTML();
+  var cnt = cx.querySelector("#cxcount"), nq = norm(q.trim()), h = "";
+  if (view === "glossary") return glossary(nq, cnt);
+  if (nq){
+    var es = Object.keys(ICA.codex).map(function(k){ return ICA.codex[k]; }).filter(function(e){ return inFilter(e.unit); }).map(function(e){
+      var t = norm(e.title), aka = norm((e.aka || []).join(" | ")), tags = norm((e.tags || []).join(" "));
+      var s = t.indexOf(nq) === 0 ? 5 : t.indexOf(nq) > -1 ? 4 : aka.indexOf(nq) > -1 ? 3 : tags.indexOf(nq) > -1 ? 2 : bodyOf(e).indexOf(nq) > -1 ? 1 : 0; return {e:e, s:s};
+    }).filter(function(x){ return x.s; }).sort(function(a, b){ return b.s - a.s || (a.e.title.toLowerCase() < b.e.title.toLowerCase() ? -1 : 1); }).map(function(x){ return x.e; });
+    cnt.textContent = es.length + (es.length === 1 ? " entry" : " entries");
+    if (!es.length){ body.innerHTML = '<div class="empty"><b>Nothing matches “'+esc(q.trim())+'”'+(filt !== "all" ? ' in '+esc(ICA.tracks[filt].name) : '')+'.</b><span class="small muted">Try a shorter word'+(filt !== "all" ? ', choose All courses' : '')+', or look in the Glossary.</span><div class="row">'+(filt !== "all" ? '<button class="btn small" data-f="all">Search all courses</button>' : '')+'<button class="btn small" data-view="glossary">Look in the Glossary</button></div></div>'; return; }
+    body.innerHTML = '<div class="cx-card"><ul class="cx-list">'+es.slice(0, limit).map(function(e){ return row(e, (trackOf(e.unit) || {}).name + " · " + unitName(e.unit)); }).join("")+'</ul></div>'+
+      (es.length > limit ? '<button class="btn small more" data-more>Show '+Math.min(40, es.length - limit)+' more</button>' : '');
+    return;
   }
+  /* no search: recently opened, where you are now, then every course as a closed drawer */
+  var total = 0, ts = trackIds.filter(function(t){ return filt === "all" || filt === t; });
+  ts.forEach(function(t){ total += countTrack(t); });
+  cnt.textContent = total + " entries";
+  if (filt === "all"){
+    var rc = recent().slice(0, 4);
+    if (rc.length) h += '<section class="cx-sec" aria-labelledby="h-rec"><h2 id="h-rec">Recently opened</h2><div class="cx-card"><ul class="cx-list">'+rc.map(function(id){ var e = ICA.codex[id]; return row(e, unitName(e.unit)); }).join("")+'</ul></div></section>';
+    var y = ICA.load(), ll = y.last && ICA.lessons[y.last.lesson], lu = ll && byUnit[ll.unit] && ICA.unitById[ll.unit];
+    if (lu){ var le = byUnit[lu.id];
+      h += '<section class="cx-sec" aria-labelledby="h-now"><h2 id="h-now">From your lessons</h2><p class="small muted" style="margin-top:-6px">'+esc(unitName(lu.id))+'</p><div class="cx-card"><ul class="cx-list">'+le.slice(0, 5).map(function(e){ return row(e); }).join("")+'</ul></div>'+
+        (le.length > 5 ? '<button class="btn small more" data-unit="'+lu.id+'">See all '+le.length+' entries in this unit</button>' : '')+'</section>'; }
+  }
+  var my = mine(), mineTs = ts.filter(function(t){ return my.indexOf(t) > -1; }), other = ts.filter(function(t){ return my.indexOf(t) < 0; });
+  if (filt !== "all") h += '<div class="cx-drawers">'+ts.map(drawerHTML).join("")+'</div>';
+  else {
+    if (mineTs.length) h += '<section class="cx-sec" aria-labelledby="h-mine"><h2 id="h-mine">Your courses</h2><div class="cx-drawers">'+mineTs.map(drawerHTML).join("")+'</div></section>';
+    if (other.length) h += '<section class="cx-sec" aria-labelledby="h-oth"><h2 id="h-oth">'+(mineTs.length ? "More courses" : "All courses")+'</h2><div class="cx-drawers">'+other.map(drawerHTML).join("")+'</div></section>';
+  }
+  body.innerHTML = h;
+}
+function glossary(nq, cnt){
+  var ts = Object.keys(ICA.terms).map(function(k){ return ICA.terms[k]; }).filter(function(t){ return inFilter(t.unit); });
+  var L = function(t){ var c = norm(t.term.replace(/[*`\[\]]/g, "")).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
+  var letters = {}; ts.forEach(function(t){ letters[L(t)] = 1; });
+  var ls = Object.keys(letters).sort(function(a, b){ return a === "#" ? 1 : b === "#" ? -1 : a < b ? -1 : 1; });
+  if (nq) ts = ts.filter(function(t){ return norm(t.term+" "+t.def).indexOf(nq) > -1; }).sort(function(a, b){ var at = norm(a.term).indexOf(nq) > -1, bt = norm(b.term).indexOf(nq) > -1; return (bt - at) || (a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1); });
+  else { if (!letters[letter]) letter = ls[0] || ""; ts = ts.filter(function(t){ return L(t) === letter; }).sort(function(a, b){ return a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1; }); }
+  cnt.textContent = ts.length + (ts.length === 1 ? " term" : " terms") + (nq ? "" : " under " + letter);
+  var h = nq ? "" : '<div class="letters" role="group" aria-label="First letter">'+ls.map(function(c){ return '<button type="button" data-letter="'+c+'" aria-pressed="'+(c === letter)+'"'+(c === "#" ? ' aria-label="Numbers and symbols"' : '')+'>'+c+'</button>'; }).join("")+'</div>';
+  if (!ts.length){ body.innerHTML = h + '<div class="empty"><b>No terms match “'+esc(q.trim())+'”.</b><span class="small muted">Try a shorter word, or search the Entries instead.</span><div class="row"><button class="btn small" data-view="entries">Search the Entries</button></div></div>'; return; }
+  var per = nq ? 20 : 60, n = per * limit / 40;
+  h += '<div class="cx-card gl"><ul class="cx-list">'+ts.slice(0, n).map(function(t){ var tr = trackOf(t.unit);
+    return '<li><details class="gt" id="term-'+t.id+'"'+(nq ? ' open' : '')+'><summary><b>'+(nq ? hl(t.term.replace(/[*`]/g, "")) : md(t.term))+'</b>'+CHEV+'</summary><div class="gd"><div>'+md(t.def)+'</div><div class="gm"><span>'+esc(tr ? tr.name + " · Unit " + ICA.unitById[t.unit].n : "")+'</span>'+(t.codex && ICA.codex[t.codex] ? '<a href="#'+t.codex+'">Open “'+esc(ICA.codex[t.codex].title)+'”</a>' : '')+'</div></div></details></li>'; }).join("")+'</ul></div>';
+  if (ts.length > n) h += '<button class="btn small more" data-more>Show '+Math.min(per, ts.length - n)+' more</button>';
+  body.innerHTML = h;
+}
+/* open one unit's drawer in the index (from "See all" or an entry's "Unit …" line) */
+function revealUnit(uid){
+  var u = ICA.unitById[uid]; if (!u) return;
+  q = ""; cx.querySelector("#q").value = ""; view = "entries"; filt = u.track; open["t:"+u.track] = true; open["u:"+uid] = true; limit = 40;
+  listY = -1; if (location.hash.length > 1) go(""); else { lastHref = null; route(); }
+  var d = cx.querySelector('[data-k="u:'+uid+'"]');
+  if (d){ var s = d.querySelector("summary"); s.focus({preventScroll:true}); d.scrollIntoView({block:"start"}); window.scrollBy(0, -130); }
 }
 
+/* ---------- one entry ---------- */
+var lessonText = null;
 function backlinks(e){
-  var hits = [];
-  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], s = JSON.stringify([l.learn, l.try]); var termIds = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === e.id; }); if (s.indexOf("{{"+e.id) > -1 || termIds.some(function(t){ return s.indexOf("[["+t) > -1; })) hits.push(l); });
+  var termIds = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === e.id; }), hits = [];
+  if (!lessonText) { lessonText = {}; Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k]; lessonText[k] = JSON.stringify([l.learn, l.try]); }); }
+  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], s = lessonText[k]; if (s.indexOf("{{"+e.id) > -1 || termIds.some(function(t){ return s.indexOf("[["+t) > -1; })) hits.push(l); });
   return hits;
 }
 function entry(id){
-  var e = ICA.codex[id], tr = trackOfEntry(e), lv = ICA.load().settings.level || "starter";
+  var e = ICA.codex[id], tr = trackOf(e.unit), lv = ICA.load().settings.level || "starter";
   if (!e.levels[lv]) lv = "starter";
-  setTitle(e.title);
+  setTitle(e.title); remember(id);
+  var sib = byUnit[e.unit] || [e], i = sib.indexOf(e), prev = sib[i-1], next = sib[i+1];
   var terms = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === id; }).map(function(t){ return ICA.terms[t]; });
   var bl = backlinks(e);
-  var h = '<div class="stack"><a href="#" class="small">← All entries</a><div><span class="chip '+(tr?tr.cls:"")+'">'+esc(unitName(e.unit))+'</span><h1 style="margin-top:6px">'+esc(e.title)+'</h1>'+(e.aka ? '<p class="small muted">Also called: '+esc(e.aka.join(", "))+'</p>' : '')+'</div>'+
-    '<div class="tabs" role="tablist" aria-label="Level">'+LV.map(function(L){ return '<button role="tab" data-lv="'+L[0]+'" aria-selected="'+(L[0]===lv)+'">'+L[1]+'</button>'; }).join("")+'</div><div class="small muted" id="lvhint">'+LV.filter(function(L){ return L[0]===lv; })[0][2]+'</div><div class="prose" id="lvbody">'+ICA.blocks(e.levels[lv])+'</div><div class="meta">';
-  if (terms.length) h += '<div><b>Key terms</b><div class="row" style="margin-top:6px">'+terms.map(function(t){ return '<button class="chip" data-term="'+t.id+'" style="border:0;cursor:pointer">'+ICA.md(t.term)+'</button>'; }).join("")+'</div></div>';
+  var h = '<div class="ebar"><button type="button" class="btn small toindex" data-back>‹ Codex index</button>'+(backLesson() ? '<a class="btn small ghost" href="'+esc(backLesson())+'">‹ Back to your lesson</a>' : '')+'</div>'+
+    '<header class="ehead"><button type="button" class="where" data-unit="'+e.unit+'" style="--sp:var(--'+({t1:"rose",t2:"lupine",t3:"gold",t4:"sage",a1:"mauve",d1:"sage"}[spine(tr)] || "soft")+')"><span class="dot" aria-hidden="true"></span>'+esc((tr ? tr.name + " · " : "") + unitName(e.unit))+'</button>'+
+    '<h1 id="eh" tabindex="-1">'+esc(e.title)+'</h1>'+(e.aka && e.aka.length ? '<p class="aka">Also called: '+esc(e.aka.join(", "))+'</p>' : '')+'</header>'+
+    '<div class="lvrow"><div class="seg3" role="group" aria-label="Level">'+LV.map(function(L){ return '<button type="button" data-lv="'+L[0]+'" aria-pressed="'+(L[0]===lv)+'" aria-selected="'+(L[0]===lv)+'">'+L[1]+'</button>'; }).join("")+'</div><span class="small" id="lvhint">'+LV.filter(function(L){ return L[0]===lv; })[0][2]+'</span></div>'+
+    '<div class="prose ebody" id="lvbody">'+ICA.blocks(e.levels[lv])+'</div><div class="meta">';
+  if (terms.length) h += '<div><b>Key terms</b><div class="row" style="margin-top:6px">'+terms.map(function(t){ return '<button class="chip" data-term="'+t.id+'">'+md(t.term)+'</button>'; }).join("")+'</div></div>';
   if (e.related && e.related.length) h += '<div><b>Related entries</b><ul>'+e.related.filter(function(r){ return ICA.codex[r]; }).map(function(r){ return '<li><a href="#'+r+'">'+esc(ICA.codex[r].title)+'</a></li>'; }).join("")+'</ul></div>';
   if (bl.length) h += '<div><b>Learn it in Quests</b><ul>'+bl.map(function(l){ return '<li><a href="../quests/index.html#'+l.id+'">'+esc(l.title)+'</a> <span class="small muted">('+esc(unitName(l.unit))+')</span></li>'; }).join("")+'</ul></div>';
-  var reads = (e.read||[]).concat([]), srcs = e.sources || [];
+  var reads = e.read || [], srcs = e.sources || [];
   if (reads.length || srcs.length) h += '<div><b>Read more</b><ul>'+reads.map(function(r){ var b = ICA.books[r.book]; return b ? '<li><a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.title)+'</a>: '+md(r.where)+'</li>' : ""; }).join("")+srcs.map(function(s){ return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.t)+'</a></li>'; }).join("")+'</ul></div>';
   if (e.checked) h += '<p class="small muted">Facts checked: '+esc(e.checked)+'.</p>';
-  h += '<button class="report" data-report="Codex: '+esc(e.title)+'">Report a mistake in this entry</button></div></div>';
-  app.innerHTML = h;
+  h += '<button class="report" data-report="Codex: '+esc(e.title)+'">Report a mistake in this entry</button></div>';
+  h += '<nav class="pn" aria-label="Other entries in this unit">'+(prev ? '<a href="#'+prev.id+'" rel="prev"><span>‹ Previous</span><b>'+esc(prev.title)+'</b></a>' : '')+(next ? '<a class="nx" href="#'+next.id+'" rel="next"><span>Next ›</span><b>'+esc(next.title)+'</b></a>' : '')+'</nav>'+
+    '<p class="pos">Entry '+(i+1)+' of '+sib.length+' in '+esc(unitName(e.unit))+'.</p>';
+  read.innerHTML = h;
+}
+/* opened from a lesson: the referrer has no #lesson part, so go back to the lesson the learner last opened */
+function backLesson(){ if (!fromLesson) return ""; var y = ICA.load(), l = y.last && ICA.lessons[y.last.lesson]; return "../quests/index.html" + (l ? "#" + l.id : ""); }
+function welcome(){
+  setTitle("Codex");
+  read.innerHTML = '<div class="welcome"><img src="../shared/mascot/tip.webp" alt="" width="120" height="159"><h2>Pick an entry</h2><p>Open a course on the left and choose a title, or search for a word. Every entry has three levels, so you can start simple and go deeper when you’re ready.</p></div>';
 }
 
-app.addEventListener("click", function(e){
-  var t;
-  if ((t = e.target.closest("[data-view]"))){ view = t.getAttribute("data-view"); list(); return; }
-  if ((t = e.target.closest("[data-f]"))){ filt = t.getAttribute("data-f"); var y = window.scrollY, qv = document.getElementById("q").value; q = qv; list(); window.scrollTo(0, y); return; }
-  if ((t = e.target.closest("[data-lv]"))){ var lv = t.getAttribute("data-lv"), en = ICA.codex[location.hash.slice(1)]; ICA.load().settings.level = lv; ICA.save(); ICA.$$("[data-lv]").forEach(function(b){ b.setAttribute("aria-selected", b === t ? "true" : "false"); }); document.getElementById("lvbody").innerHTML = ICA.blocks(en.levels[lv]); document.getElementById("lvhint").textContent = LV.filter(function(L){ return L[0]===lv; })[0][2]; return; }
-  if ((t = e.target.closest("[data-report]"))){ ICA.report(t.getAttribute("data-report")); }
+/* ---------- events and routing ---------- */
+app.addEventListener("click", function(ev){
+  var t = ev.target.closest ? ev.target : null; if (!t) return;
+  if ((t = ev.target.closest("[data-view]"))){ view = t.getAttribute("data-view"); limit = 40; if (location.hash.slice(1) === "glossary" && view === "entries") history.replaceState(null, "", location.pathname + location.search); draw(); return; }
+  if ((t = ev.target.closest("[data-f]"))){ filt = t.getAttribute("data-f"); limit = 40; if (filt !== "all") open["t:"+filt] = true; draw(); var b = cx.querySelector('#subj [data-f="'+filt+'"]'); if (b){ b.focus({preventScroll:true}); if (b.scrollIntoView) b.scrollIntoView({block:"nearest", inline:"nearest"}); } return; }
+  if ((t = ev.target.closest("[data-letter]"))){ letter = t.getAttribute("data-letter"); limit = 40; draw(); var lb = cx.querySelector('[data-letter="'+letter+'"]'); if (lb) lb.focus({preventScroll:true}); return; }
+  if ((t = ev.target.closest("[data-more]"))){ limit += 40; draw(); return; }
+  if ((t = ev.target.closest("[data-unit]"))){ revealUnit(t.getAttribute("data-unit")); return; }
+  if ((t = ev.target.closest("[data-back]"))){ go(""); return; }
+  if ((t = ev.target.closest("[data-lv]"))){ var lv = t.getAttribute("data-lv"), en = ICA.codex[cur]; if (!en) return; ICA.load().settings.level = lv; ICA.save(); ICA.$$("[data-lv]", read).forEach(function(b){ var on = b === t ? "true" : "false"; b.setAttribute("aria-pressed", on); b.setAttribute("aria-selected", on); }); read.querySelector("#lvbody").innerHTML = ICA.blocks(en.levels[lv]); read.querySelector("#lvhint").textContent = LV.filter(function(L){ return L[0]===lv; })[0][2]; return; }
+  if ((t = ev.target.closest("[data-report]"))){ ICA.report(t.getAttribute("data-report")); return; }
 });
+var lastHref = null, booted = false;
+function go(hash){ history.pushState(null, "", location.pathname + location.search + (hash ? "#" + hash : "")); route(); }
 function route(){
+  if (location.href === lastHref) return; lastHref = location.href;
   ICA.closePop();
-  var h = location.hash.slice(1);
-  if (h === "glossary"){ view = "glossary"; list(); }
-  else if (h && ICA.codex[h]) entry(h);
-  else list();
-  window.scrollTo(0,0);
+  var h = decodeURIComponent(location.hash.slice(1)), wasReading = cx.classList.contains("reading"), wide = window.innerWidth >= 1000;
+  if (/^term-/.test(h) && ICA.terms[h.slice(5)]){ view = "glossary"; q = ICA.terms[h.slice(5)].term.replace(/[*`]/g, ""); cx.querySelector("#q").value = q; h = "glossary"; }
+  if (h && ICA.codex[h]){
+    if (!wasReading && !wide) listY = window.scrollY;
+    cur = h; cx.classList.add("reading");
+    entry(h); draw();
+    var a = idx.querySelector('a[aria-current="page"]');
+    if (wide && a) a.scrollIntoView({block:"nearest"});
+    window.scrollTo(0, 0);
+    var hd = read.querySelector("#eh"); if (hd && booted) hd.focus({preventScroll:true});
+    return;
+  }
+  var leftEntry = cur; cur = null;
+  if (h === "glossary") view = "glossary";
+  cx.classList.remove("reading"); setTitle("Codex");
+  draw(); welcome();
+  if (h && h !== "glossary") body.insertAdjacentHTML("afterbegin", '<div class="empty" role="status"><b>We couldn’t find that page.</b><span class="small muted">The link may be old. Try searching for the word instead.</span></div>');
+  if (listY > 0) window.scrollTo(0, listY); else if (listY === 0) window.scrollTo(0, 0);
+  if (leftEntry){ var back = idx.querySelector('.un a[href="#'+leftEntry+'"]') || idx.querySelector('a[href="#'+leftEntry+'"]'); if (back) back.focus({preventScroll:true}); }
+  listY = 0;
 }
 bar = ICA.topbar("Codex");
-ICA.loadAll("../", function(){ window.addEventListener("hashchange", route); route(); });
+ICA.loadAll("../", function(){
+  shell();
+  /* links to entries inside the Codex: one history step each, so the phone's Back button returns to the same place */
+  document.addEventListener("click", function(ev){ var a = ev.target.closest && ev.target.closest('a[href^="#"]'); if (!a || ev.defaultPrevented || ev.metaKey || ev.ctrlKey || ev.shiftKey) return; var id = a.getAttribute("href").slice(1); if (ICA.codex[id]){ ev.preventDefault(); if (location.hash.slice(1) !== id) go(id); } });
+  window.addEventListener("hashchange", route); window.addEventListener("popstate", route);
+  route(); booted = true;
+});
 })();
 </script>
 </body>
