@@ -949,7 +949,7 @@ Color.update = function(anim){
 };
 Color.drawWheel = function(){
   var wrap = $("c-wheel"), cv = $("c-wc"); if (!wrap || !ST) return;
-  var W = Math.max(180, Math.min(340, wrap.parentNode.clientWidth - 8)), dpr = Math.min(2, window.devicePixelRatio || 1), N = Math.round(W * dpr);
+  var W = Math.max(180, Math.min(window.innerWidth <= 600 ? 280 : 340, wrap.parentNode.clientWidth - 8)), dpr = Math.min(2, window.devicePixelRatio || 1), N = Math.round(W * dpr);
   wrap.style.width = wrap.style.height = W + "px";
   if (this._wk !== N + ":" + Math.round(ST.v)){
     this._wk = N + ":" + Math.round(ST.v); cv.width = cv.height = N; cv.style.width = cv.style.height = W + "px";
@@ -1290,7 +1290,7 @@ Type.mount = function(root){
       '<div class="dl-alg"><span class="small">Alignment</span><div class="seg3" role="group" aria-label="Alignment">' + [["left", "Left"], ["center", "Center"], ["right", "Right"], ["justify", "Justify"]].map(function(a){ return '<button type="button" data-align="' + a[0] + '" aria-pressed="false">' + a[1] + '</button>'; }).join("") + '</div></div>' +
       '<p class="small muted" id="t-tiptext"></p>' +
     '</section></div></div>' +
-    '<div class="dl-peek" id="t-peek" aria-hidden="true" hidden><span class="dl-peekl">Preview</span><div class="dl-preview" id="t-peekp"></div></div></div>' +
+    '<div class="dl-peek" id="t-peek" aria-hidden="true" hidden><span class="dl-peekl">Preview</span><span class="dl-peekend" id="t-peekend">line end</span><div class="dl-preview" id="t-peekp"></div></div></div>' +
   /* anatomy */
   '<div class="dl-sec" id="t-anatomy" hidden><section class="dl-panel"><div class="dl-ph"><h2>Anatomy of a letter</h2><select id="t-anaf" aria-label="Typeface for the anatomy view">' + fontOpts("", FONTS.filter(function(f){ return /ebgaramond|baskervville|bodoni|zillaslab|jost|opensans|inter|comic/.test(f.id); })) + '</select></div>' +
     '<div class="dl-chips" id="t-parts" role="group" aria-label="Parts of letters">' + PARTS.map(function(p){ return '<button type="button" data-part="' + p[0] + '" aria-pressed="false">' + p[1] + '</button>'; }).join("") + '</div>' +
@@ -1358,10 +1358,11 @@ Type.tester = function(){
   $("t-track").value = ST.track; $("t-tracko").textContent = (ST.track > 0 ? "+" : "") + ST.track;
   qa("[data-align]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-align") === ST.align)); });
   var mw = $("t-mw"), mcs = getComputedStyle(mw), avail = Math.max(120, mw.clientWidth - (parseFloat(mcs.paddingLeft) || 0) - (parseFloat(mcs.paddingRight) || 0) - 2), width = Math.min(ST.measure * K, avail);
-  $("t-meas").value = ST.measure; $("t-measo").textContent = fmtN(ST.measure) + " " + U + (width < ST.measure * K - 0.5 ? " (" + Math.round(width / K) + " fits here)" : "");
+  var clip = width < ST.measure * K - 0.5;
+  $("t-meas").value = ST.measure; $("t-measo").textContent = fmtN(ST.measure) + " " + U + (clip ? " · " + Math.round(width / K) + " shown" : "");
   var p = $("t-prev"), text = ST.text || sc.text;
   p.style.fontFamily = fam(f.id); p.style.fontWeight = w; p.style.fontSize = ST.size + U; p.style.lineHeight = ST.lh; p.style.letterSpacing = (ST.track / 1000) + "em"; p.style.textAlign = ST.align; p.style.width = width + "px";
-  p.setAttribute("dir", isRTL(text) ? "rtl" : "ltr"); p.setAttribute("lang", ST.script === "en" ? "en" : ST.script);
+  p.setAttribute("dir", isRTL(text) ? "rtl" : "ltr"); p.setAttribute("lang", ST.script === "en" ? "en" : ST.script); p.setAttribute("data-end", "line end");
   if (p.textContent !== text) p.textContent = text;
   /* Characters per line. Bringhurst (The Elements of Typographic Style, §2.1.2): 45–75 characters is widely regarded as
      satisfactory for a single column, 66 as ideal. Butterick (Practical Typography, "Line length"): an average of 45–90.
@@ -1374,7 +1375,8 @@ Type.tester = function(){
   var real = this.realCPL(p, width, sample); if (real) cpl = real;
   var latin = !sc.font, ok = cpl >= 45 && cpl <= 75, pin = $("t-cplpin");
   pin.style.left = clamp((cpl - 20) / 100 * 100, 0, 100) + "%"; $("t-cpl").className = "dl-cpl " + (latin ? (ok ? "ok" : "warn") : "na");
-  $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t carry over directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.");
+  $("t-cplmsg").innerHTML = '<b>≈ ' + cpl + '</b> characters per line. ' + (!latin ? "The 45–75 guide is for alphabets like English; it doesn’t carry over directly to Japanese, Arabic or Hindi." : ok ? "Comfortable: most readers find 45–75 easy to follow." : cpl < 45 ? "Short lines: the eye jumps back too often. Widen the line or use a smaller size." : "Long lines: it’s hard to find the start of the next line. Narrow the line or use a larger size.") +
+    (clip ? ' <span class="muted">This screen fits ' + Math.round(width / K) + ' ' + U + ' of the ' + fmtN(ST.measure) + ' ' + U + ' line, so the preview shows the shorter line.</span>' : '');
   /* Line height depends on size. Body text needs about 1.3–1.6; at display sizes the same ratio makes gaps that look too
      big, so headlines from 32 px (24 pt) up are usually set at about 1.0–1.2. The lowest comfortable value runs from 1.3 at
      20 px and below down to 1.0 at 32 px and up. */
@@ -1403,9 +1405,22 @@ Type.peek = function(p, width){
 Type.peekUI = function(){
   var pk = $("t-peek"), pv = $("t-mw"), sp = $("t-setp"); if (!pk || !pv || !sp || !ST || CUR !== this) return;
   var tb = bar ? Math.max(0, bar.getBoundingClientRect().bottom) : 0, a = pv.getBoundingClientRect(), s = sp.getBoundingClientRect();
+  /* sit below the lab's own toolbar while it sticks, so Undo and Save stay usable while the sliders move */
+  var db = document.querySelector(".dl-bar"), r = db && !db.classList.contains("dl-unstuck") ? db.getBoundingClientRect() : null;
+  if (r && r.top <= tb + 2 && r.bottom > tb) tb = r.bottom;
   var show = ST.sec === "tester" && window.innerWidth < 900 && a.bottom < tb + 60 && s.bottom > tb + 120 && s.top < window.innerHeight;
-  pk.style.top = tb + "px";
+  pk.style.top = (tb + 6) + "px";
   if (pk.hidden === show){ pk.hidden = !show; }
+  if (show) this.peekFit();
+};
+/* the copy shows whole lines only (never a line cut in half), at most about a fifth of the screen; when the text goes on,
+   the last line fades out. The "line end" tag sits on the dashed marker. */
+Type.peekFit = function(){
+  var k = $("t-peekp"), e = $("t-peekend"); if (!k) return;
+  var lh = Math.max(8, ST.lh * ST.size * tk(ST)), room = Math.max(lh, Math.min(window.innerHeight * 0.22, 190)), n = Math.max(1, Math.floor(room / lh));
+  k.style.maxHeight = ""; var full = k.scrollHeight, more = full > n * lh + 2;
+  k.style.maxHeight = (more ? Math.floor(n * lh) : Math.ceil(full)) + "px"; k.classList.toggle("more", more); k.style.setProperty("--fade", Math.round(Math.min(lh, 40) * 0.9) + "px");
+  if (e) e.style.left = Math.round(k.offsetLeft + k.offsetWidth) + "px";
 };
 Type.realCPL = function(p, width, sample){
   try {
@@ -1893,7 +1908,7 @@ Layout.viewUI = function(){
 };
 Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
-  var f = FORMATS[d.fmt] || {}, framed = f.screen && this.view.frame, pad = framed ? (f.screen === "phone" ? 34 : 26) : 28;
+  var f = FORMATS[d.fmt] || {}, framed = f.screen && this.view.frame, pad = framed ? (f.screen === "phone" ? 34 : 26) : (parseFloat(getComputedStyle(mat).paddingLeft) || 28);
   var availW = Math.max(160, mat.clientWidth - pad * 2), availH = Math.max(260, Math.min(window.innerHeight * (window.innerWidth < 700 ? 0.62 : 0.74), 900) - (framed && f.screen === "desktop" ? 28 : 0));
   var z = this.zoom || 1, s = Math.min(availW / d.w, availH / d.h) * z; this.scale = s;
   mat.classList.toggle("zoomed", z > 1); mat.style.maxHeight = z > 1 ? Math.round(availH + pad * 2 + (framed ? 60 : 0)) + "px" : "";

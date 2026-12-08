@@ -154,7 +154,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-scriptnote{grid-column:span 3;align-self:center;max-width:36ch}
 .dl-about{color:var(--soft)}
 .dl-about b{color:var(--ink)}
-.dl-measurewrap{background:var(--dl-paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px;overflow:hidden;min-height:180px;background-image:linear-gradient(90deg,transparent calc(100% - 1px),var(--line) 0);background-size:100% 100%}
+.dl-measurewrap{background:var(--dl-paper);border:1px solid var(--line);border-radius:14px;padding:20px 16px 18px;overflow:hidden;min-height:180px;background-image:linear-gradient(90deg,transparent calc(100% - 1px),var(--line) 0);background-size:100% 100%}
 .dl-preview{color:var(--ink);overflow-wrap:break-word;transition:width .18s ease;max-width:100%;outline-offset:6px;hyphens:manual;border-right:2px dashed color-mix(in srgb,var(--rose) 45%,transparent);padding-right:4px}
 .dl-own{display:grid;gap:4px}
 .dl-own textarea{min-height:64px}
@@ -404,10 +404,16 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-units p{margin:0}
 .dl-hiderow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
 .dl-fontstrip.nocls .cl{visibility:hidden}
-.dl-peek{position:fixed;left:0;right:0;z-index:15;background:var(--dl-paper);border-bottom:1.5px solid var(--line);box-shadow:0 6px 14px rgba(0,0,0,.14);padding:6px 16px 8px;max-height:34vh;overflow:hidden}
+.dl-peek{position:fixed;left:12px;right:12px;z-index:16;background:var(--dl-paper);border:1.5px solid var(--line);border-radius:14px;box-shadow:0 -7px 0 1px var(--bg),0 10px 26px rgba(0,0,0,.26),0 1px 3px rgba(0,0,0,.12);padding:6px 13px 10px;max-height:40vh;overflow:hidden}
 .dl-peek[hidden]{display:none}
-.dl-peekl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:2px}
-.dl-peek .dl-preview{transition:none;max-width:100%}
+.dl-peekl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:4px;line-height:14px}
+.dl-peek .dl-preview{transition:none;max-width:100%;overflow:hidden}
+/* whole lines only; when the text goes on, the last line fades (designlab.js Type.peekFit) */
+.dl-peek .dl-preview.more{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fade,24px)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fade,24px)),transparent)}
+/* the dashed line is a marker, and says so: "line end" */
+.dl-measurewrap .dl-preview{position:relative}
+.dl-measurewrap .dl-preview::after,.dl-peekend{position:absolute;right:-2px;top:-15px;content:attr(data-end);font:600 10px/12px var(--mono);letter-spacing:.04em;font-style:normal;text-transform:uppercase;text-align:right;white-space:nowrap;color:var(--rose);opacity:.9;pointer-events:none}
+.dl-peekend{right:auto;top:6px;transform:translateX(-100%);padding-right:1px;line-height:14px}
 @media (min-width:900px){ .dl-peek:not(.dl-cpeek){display:none!important} }
 /* the crop peek (Layout Studio and Poster Desk, phones): the selected photo stays in view while the Crop sliders are used */
 .dl-cpeek{text-align:center;background:var(--panel)}
@@ -433,3 +439,87 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 #dl-cmpnone p{margin:0 0 6px}
 #dl-cmpnone .row{margin-top:4px}
 #dl-cmpshow,#dl-cmpgo{min-height:44px}
+
+/* ---------- phones (≤600 px): denser studios, so the preview and the main controls share one screen ----------
+   Every control keeps a 44 px hit area; only the space around them shrinks. Desktop is unchanged. */
+@media (max-width:600px){
+  .dl.stack{gap:10px}
+  .dl-head h1{margin:0}
+  .dl-head .lead{font-size:.94em;line-height:1.4;padding-left:10px;border-left-width:3px}
+  .dl-priv{margin-top:-2px;font-size:.8em;line-height:1.35}
+  .dl .card{padding:12px 14px}
+  .dl-studio,.dl-cols,.dl-col,.dl-sec,.dl-lay,.dl-two{gap:10px}
+  .dl-panel{padding:12px;gap:10px;border-radius:16px}
+  .dl-ph h2,.dl h2{font-size:1.06em}
+  /* sliders: label and value on one line, the slider full width below; its 44 px hit area tucks under the label line */
+  .dl-sls{gap:0}
+  .dl-sl{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l o" "s s";gap:0 10px;align-items:end}
+  .dl-sl>span{grid-area:l;line-height:18px}
+  .dl-sl>input[type=range]{grid-area:s;margin:-10px 0 -2px;position:relative}
+  .dl-sl>output{grid-area:o;white-space:nowrap;line-height:18px;overflow-wrap:normal}
+  /* chips and segmented controls: same 44 px height, less padding */
+  .dl-chips{gap:5px}
+  .dl-chips button{padding:4px 11px;font-size:.84em}
+  .dl-secs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .dl-secs button{padding:3px 4px;border-radius:12px;line-height:1.12;font-size:.8em}
+  .seg3 button{padding:6px 10px}
+  .dl-alg{gap:6px 8px}
+  .dl-alg .seg3{display:flex;flex:1 1 220px}
+  .dl-alg .seg3 button{flex:1 1 0;padding:6px 4px}
+  .dl-units{gap:3px;margin-bottom:0}
+  .dl-units .seg3{align-self:start}
+  .dl-tip{padding:7px 10px;min-height:0}
+  /* studio tabs: one row of four */
+  .dl-tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .dl-tab{flex-direction:column;justify-content:center;gap:2px;padding:5px 2px;min-height:56px;border-radius:14px;text-align:center}
+  .dl-tab .ic,.dl-tab .ic svg{width:24px;height:24px;flex-basis:24px}
+  .dl-tab .tx{justify-items:center}
+  .dl-tab b{font-size:.9em;line-height:1.15}
+  .dl-tab .tx span{display:none}
+  /* Color Studio */
+  .dl-wheelwrap{padding:2px 0}
+  .dl-swatches{min-height:78px}
+  .dl-sw{height:78px;padding-bottom:7px;border-radius:12px}
+  .dl-sample{padding:10px 12px}
+  .dl-ratio b{font-size:42px}
+  .dl-badge{padding:6px 9px}
+  .dl-strip{height:34px}
+  #c-sims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  #c-sims button{border-radius:12px;line-height:1.15;padding:3px 8px;text-align:left}
+  #c-sims button:first-child{grid-column:1/-1;justify-self:start}
+  .dl-use .btn{padding:6px 10px}
+  /* Type Studio */
+  .dl-hiderow{margin-bottom:0;gap:6px 8px}
+  .dl-fontstrip{grid-auto-columns:minmax(108px,118px);padding-bottom:6px}
+  .dl-font{padding:6px 9px 8px}
+  .dl-font .ag{font-size:30px;height:36px}
+  .dl-measurewrap{padding:20px 12px 14px;min-height:0}
+  .dl-own textarea{min-height:48px}
+  .dl-cpl{padding:8px 10px;gap:5px}
+  .dl-cplbar{height:12px}
+  .dl-face .ag{font-size:44px}
+  .dl-article{padding:16px 14px}
+  .dl-ladder{padding:10px 12px}
+  /* Layout Studio and Poster Desk */
+  .dl-stagecol{gap:8px}
+  .dl-viewbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .dl-vb.dl-onoff{padding:3px 6px 3px 7px;font-size:.74em;gap:5px;border-radius:12px;line-height:1.12;text-align:left;min-width:0}
+  .dl-vb.dl-onoff>span:last-child{min-width:0;overflow-wrap:anywhere}
+  .dl-presets .dl-ph{gap:0 8px}
+  .dl-mat{padding:14px;min-height:220px;border-radius:16px}
+  .dl-pres{grid-auto-columns:minmax(176px,200px);padding-bottom:6px}
+  .dl-pre{grid-template-columns:52px minmax(0,1fr);gap:8px;padding:7px 8px}
+  .dl-pre canvas{width:52px;height:52px}
+  .dl-insp{gap:10px}
+  .dl-layers{gap:3px}
+  /* task card, checklist, saved versions */
+  .dl-task{gap:8px}
+  .dl-task .taskp{font-size:1em;gap:6px}
+  .dl-brief{padding:10px 12px;gap:6px}
+  .dl-check,.dl-vers{gap:8px}
+  .dl-rub{gap:4px}
+  .dl-rub label{padding:7px 9px;line-height:1.35;align-items:center}
+  .dl-rub input{margin:0}
+  .dl-help ol{padding:0 14px 12px 36px}
+  .dl-foot{gap:2px 12px}
+}
