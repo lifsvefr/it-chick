@@ -14,7 +14,7 @@ ICA.addUnit({
     "Describe compounds, conversion, clipping, blending, acronyms and initialisms, and explain how new words enter a dictionary"
   ],
   read:[
-    {book:"eling", where:"The Morphology chapter (sections “What is morphology?”, “Roots, bases, and affixes”, “Lexical categories”, “Derivational morphology”, “Inflectional morphology” and “Compounding”) and the Syntax chapter (section “Functional categories”)", note:"Read each section after the matching lesson. The book is written for linguistics students, so use this unit’s explanations first."}
+    {book:"eling", where:"The Morphology chapter (sections “What is morphology?” “Roots, bases, and affixes,” “Lexical categories,” “Derivational morphology,” “Inflectional morphology” and “Compounding”), the Syntax chapter (section “Functional categories”) and the Historical Linguistics chapter (section “Lexical change”)", note:"Read each section after the matching lesson. The book is written for linguistics students, so use this unit’s explanations first."}
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
@@ -37,22 +37,22 @@ ICA.addUnit({
       "The old definitions are not useless. They describe the most typical members of each class. Most words for people and objects are nouns. Most words for actions are verbs. But the typical cases are only the center of each class. The tests below also work on the edges."
     ]},
     {h:"Form tests and function tests", body:[
-      "Descriptive grammars, such as the *Cambridge Grammar of the English Language* by Rodney Huddleston and Geoffrey Pullum, use two kinds of test. A **form test** asks which endings a word can take. A **function test** asks where the word can go and what it does there.",
-      {table:[["Class","Form test","Function test"],["Noun","Can take a plural *-s* or possessive *’s*: *books, Maria’s*","Can follow *the* or *a* and head a phrase; can be the subject: *The book fell.*"],["Verb","Has forms such as *walk, walks, walked, walking*","Can follow *to* or *will*: *to walk, will walk*; shows tense"],["Adjective","Many take *-er* and *-est*: *taller, tallest*","Can come before a noun (*a tall man*) or after *be* (*He is tall.*); can follow *very*"],["Adverb","Few endings. Many end in *-ly*, but this is not a test.","Changes a verb, an adjective, another adverb or a whole clause; can often move: *Slowly, she left. / She left slowly.*"]]},
+      "Descriptive grammars, such as *The Cambridge Grammar of the English Language* by Rodney Huddleston and Geoffrey Pullum, use two kinds of test. A **form test** asks which endings a word can take. A **function test** asks where the word can go and what it does there.",
+      {table:[["Class","Form test","Function test"],["Noun","Can take a plural *-s* or possessive *’s*: *books, Maria’s*","Can follow *the* or *a* and head a phrase; can be the subject: *The book fell.*"],["Verb","Has forms such as *walk, walks, walked, walking*","Can follow infinitive *to* or *will*: *want to walk, will walk*; shows tense"],["Adjective","Many take *-er* and *-est*: *taller, tallest*","Can come before a noun (*a tall man*) or after *be* (*He is tall.*); can follow *very*"],["Adverb","Few endings. Many end in *-ly*, but this is not a test.","Changes a verb, an adjective, another adverb or a whole clause; can often move: *Slowly, she left. / She left slowly.*"]]},
       "Use the tests together. No single test works for every word. Here are three reasons.",
       {list:[
         "**Some nouns have no plural.** *Information*, *advice* and *rice* are nouns, but you cannot say *informations*. They pass the function test instead: *the information, this advice*.",
         "**Some adjectives have no *-er* form.** *Beautiful* and *wooden* are adjectives. They pass the function test: *a beautiful day, The box is wooden.*",
         "**Many words end in the same letters.** *Friendly* ends in *-ly* but is an adjective. *Quickly* is an adverb. The ending alone does not decide."
       ]},
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e5u4a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">One word, three jobs: light</text><rect class="d-sage" x="14" y="36" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">The light in the hall is on.</text><text class="s" x="170" y="73" text-anchor="middle">follows “The”, is the subject</text><path class="d-ink" d="M170 82V100" stroke-width="2" marker-end="url(#e5u4a)"/><text x="170" y="116" text-anchor="middle">noun (plural: lights)</text><rect class="d-lup" x="14" y="130" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="150" text-anchor="middle">Please light the candle.</text><text class="s" x="170" y="167" text-anchor="middle">has -s, -ed, -ing forms; follows “Please”</text><path class="d-ink" d="M170 176V194" stroke-width="2" marker-end="url(#e5u4a)"/><text x="170" y="210" text-anchor="middle">verb (lights, lit, lighting)</text><rect class="d-gold" x="14" y="224" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="244" text-anchor="middle">She carries a light bag.</text><text class="s" x="170" y="261" text-anchor="middle">comes before a noun; can follow “very”</text><text x="170" y="290" text-anchor="middle">adjective (lighter, lightest)</text></svg>', alt:"Three boxes, each with a sentence using the word light. In The light in the hall is on, light follows The and is the subject, so it is a noun. In Please light the candle, it has verb forms, so it is a verb. In She carries a light bag, it comes before a noun and can follow very, so it is an adjective.", cap:"The same spelling does three different jobs. The tests look at the form and the position, not the meaning."}
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e5u4a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">One word, three jobs: light</text><rect class="d-sage" x="14" y="36" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">The light in the hall is on.</text><text class="s" x="170" y="73" text-anchor="middle">follows “The,” is the subject</text><path class="d-ink" d="M170 82V100" stroke-width="2" marker-end="url(#e5u4a)"/><text x="170" y="116" text-anchor="middle">noun (plural: lights)</text><rect class="d-lup" x="14" y="130" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="150" text-anchor="middle">Please light the candle.</text><text class="s" x="170" y="167" text-anchor="middle">has -s, -ed, -ing forms; follows “Please”</text><path class="d-ink" d="M170 176V194" stroke-width="2" marker-end="url(#e5u4a)"/><text x="170" y="210" text-anchor="middle">verb (lights, lit, lighting)</text><rect class="d-gold" x="14" y="224" width="312" height="44" rx="8" stroke-width="2"/><text x="170" y="244" text-anchor="middle">She carries a light bag.</text><text class="s" x="170" y="261" text-anchor="middle">comes before a noun; can follow “very”</text><text x="170" y="290" text-anchor="middle">adjective (lighter, lightest)</text></svg>', alt:"Three boxes, each with a sentence using the word light. In The light in the hall is on, light follows The and is the subject, so it is a noun. In Please light the candle, it has verb forms, so it is a verb. In She carries a light bag, it comes before a noun and can follow very, so it is an adjective.", cap:"The same spelling does three different jobs. The tests look at the form and the position, not the meaning."}
     ]},
     {h:"Testing real words", body:[
       "Here is how the tests settle the hard cases from the table above.",
-      {ex:"destruction\nForm: the destruction, two destructions (as in “the destructions of war”)\nFunction: follows the; can be a subject: The destruction was complete.\nResult: noun, although it names an event.\n\nseem\nForm: seem, seems, seemed, seeming\nFunction: follows will: She will seem tired.\nResult: verb, although nothing happens.", label:"Worked example", mono:true},
+      {ex:"destruction\nForm: usually no plural (like information), so the form test says little here.\nFunction: follows the; can follow an adjective (total destruction); can be a subject: The destruction was complete.\nResult: noun, although it names an event.\n\nseem\nForm: seem, seems, seemed, seeming\nFunction: follows will: She will seem tired.\nResult: verb, although nothing happens.", label:"Worked example", mono:true},
       "Now try a word that has two jobs. Take *walk*. In *We walk to school*, it follows *we*, and it takes *-s* and *-ed*: *she walks, she walked*. It is a verb. In *We took a walk*, it follows *a*, and it takes a plural: *two walks*. It is a noun. The spelling is the same, but the behavior is different.",
       "This is common in English. Many words have the same form in two or more classes, with no change in spelling. Lesson 5 explains how this happens, and it has a name: **conversion**.",
-      {tip:"To test an unknown word, put it into a **frame**: a short sentence with a gap. *The ___ was interesting* accepts nouns (*book, destruction*). *She will ___ it* accepts verbs (*read, finish*). *It is very ___* accepts gradable adjectives (*tall, strange*). Learner dictionaries use the same kind of check."}
+      {tip:"To test an unknown word, put it into a **frame**: a short sentence with a gap. *The ___ was interesting* accepts nouns (*book, destruction*). *She will ___ it* accepts verbs (*read, finish*). *It is very ___* accepts most adjectives (*tall, strange*); Lesson 2 shows the exceptions. Learner dictionaries use the same kind of check."}
     ]},
     {h:"Open classes and closed classes", body:[
       "Word classes also differ in how easily they take new members. Nouns, verbs, adjectives and adverbs are **open classes**. People add new members all the time: *podcast* (noun), *to text* (verb), *cringe* (adjective).",
@@ -60,7 +60,8 @@ ICA.addUnit({
       {table:[["","Open classes","Closed classes"],["Members","Very many, always growing","Few (tens or hundreds), almost fixed"],["Examples","*podcast, finish, strange, quickly*","*the, she, in, because, can*"],["Meaning","Name things, events, qualities","Do grammar work"],["Unit 3 name","Content words","Function words"]]},
       "This links to Unit 3. Open-class words are mostly content words, and they carry stress. Closed-class words are mostly function words, and they have weak forms. A speaker uses closed-class words all the time, so they are the most frequent words in any large collection of English text: *the, of, and, to, a, in*.",
       {h:"Compared with Japanese"},
-      "Japanese also has a closed set of grammar words: particles such as *wa*, *ga*, *o* and *ni*. New words enter Japanese mostly as nouns, often from English, and then take *suru* (“do”) to work as verbs: *dēto suru* (デートする) “go on a date”. English does it differently. A new noun can often be used as a verb with no change at all: *to text*, *to google*.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese also has a closed set of grammar words: particles such as *wa*, *ga*, *o* and *ni*. New words enter Japanese mostly as nouns, often from English, and then take *suru* (“do”) to work as verbs: *dēto suru* (デートする) “go on a date.” English does it differently. A new noun can often be used as a verb with no change at all: *to text*, *to google*.",
       {h:"Why this matters"},
       "Word classes explain many learner errors. *I am boring* (for *bored*) is a mix-up between two adjective forms. *She is a engineer* is an article problem. A dictionary label such as *noun* or *adverb* tells you where the word can go. Teachers need the tests so they can explain *why* a sentence is wrong, not only that it is wrong."
     ]},
@@ -85,14 +86,14 @@ ICA.addUnit({
       {t:"“The ROUND table is old.”", b:2, why:"It comes before *table*, and it can take *-er* (*rounder*). Adjective."}
     ]},
     M("e5u4-l1-x2","*Destruction* names an event, not a person, place or thing. What is the best reason to call it a noun?",2,[
-      ["Because it ends in *-ion*.","An ending is a clue, not a test. Most nouns do not end in *-ion* (*teacher, table*), so the ending cannot be the reason."],
+      ["Because it ends in *-ion*, a typical noun ending.","An ending is a clue, not a test. Most nouns do not end in *-ion* (*teacher, table*), so the ending cannot be the reason."],
       ["Because the old definition says an event can be a thing.","That stretches the old definition until it means nothing. Grammar uses behavior instead."],
-      ["Because it behaves like a noun: it follows *the*, can be a subject, and has a plural form.","Right. These are function and form tests, and *destruction* passes them."],
+      ["It behaves like a noun: it follows *the* and can be a subject.","Right. These are function tests, and *destruction* passes them. (It usually has no plural, so the form test says little here.)"],
       ["Because a dictionary says so, and dictionaries are always right.","A dictionary label is based on this evidence. The evidence is the behavior of the word."]
     ]),
     {id:"e5u4-l1-x3", type:"match", q:"Match each test to the class it helps to identify.", pairs:[
       ["Can follow *the* and be the subject","Noun","These are function tests for nouns: *the destruction was complete*."],
-      ["Can follow *to* or *will*, and takes *-ed* and *-ing*","Verb","*To walk*, *will walk*, *walked* and *walking* are verb frames and verb forms. Nouns and adjectives do not fit them."],
+      ["Can follow infinitive *to* or *will*, and takes *-ed* and *-ing*","Verb","*Want to walk*, *will walk*, *walked* and *walking* are verb frames and verb forms. Nouns and adjectives do not fit them."],
       ["Can come before a noun and follow *very*","Adjective","*A very tall man* works. Many adverbs also follow *very* (*very slowly*), so use this together with the other tests."],
       ["Often movable; changes a verb or a whole clause","Adverb","*Slowly, she left. / She left slowly.* An adverb can often move in the sentence."]
     ]},
@@ -113,12 +114,10 @@ ICA.addUnit({
     ], hint2:"Test each word: can it follow *the* or *a* and have a plural? *Work* can follow *the*. *Tuesday* can follow *this*."},
     {id:"e5u4-l1-x7", type:"order", q:"Put these steps in a sensible order for finding the class of an unfamiliar word in a sentence.", items:[
       {t:"Read the whole sentence and find the word’s position.", why:"Start with the evidence in front of you. Class depends on the sentence."},
-      {t:"Look at the words next to it: what comes before and after?", why:"Neighbors such as *the*, *to* or *very* show the class."},
-      {t:"Try the form tests: does it take *-s*, *-ed*, *-ing*, *-er*?", why:"Endings give extra evidence, but they are not enough alone."},
-      {t:"Try a frame, or swap the word for a known word of the same class.", why:"If *thing* or *walk* fits where the word is, the class is probably the same."},
+      {t:"Run the tests: neighbors, endings and a frame.", why:"Neighbors such as *the*, *to* or *very*, endings such as *-s* or *-ed*, and a frame (*The ___ was interesting*) show the class. You can only run them once you know where the word sits."},
       {t:"Check a dictionary label for that use of the word.", why:"The dictionary confirms the result. It comes last so that you learn the method."}
     ]},
-    {id:"e5u4-l1-x8", type:"explain", q:"Hana says: “My school taught that a noun is a person, place or thing. But my dictionary says *destruction* is a noun. Is the dictionary wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what grammar uses instead of meaning, and give two tests.", model:"The dictionary is right. The school rule describes typical nouns, such as *teacher* or *table*, but it does not decide the class. Grammar decides the class by behavior. *Destruction* follows *the* (*the destruction of the bridge*), can be a subject, and has a plural form (*destructions*), so it passes the noun tests, even though it names an event. I would show her the same tests on *Tuesday* and *kindness*.", points:["Says that the dictionary is right and the school rule is only a rough guide", "Says that class is decided by behavior (form and function), not meaning", "Gives at least one test that *destruction* passes (follows *the*, subject, plural)", "Gives or hints at another example, such as *Tuesday* or *kindness*"]}
+    {id:"e5u4-l1-x8", type:"explain", q:"Hana says: “My school taught that a noun is a person, place or thing. But my dictionary says *destruction* is a noun. Is the dictionary wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what grammar uses instead of meaning, and give two tests.", model:"The dictionary is right. The school rule describes typical nouns, such as *teacher* or *table*, but it does not decide the class. Grammar decides the class by behavior. *Destruction* follows *the* (*the destruction of the bridge*), can follow an adjective (*total destruction*) and can be a subject, so it passes the noun tests, even though it names an event. I would show her the same tests on *Tuesday* and *kindness*.", points:["Says that the dictionary is right and the school rule is only a rough guide", "Says that class is decided by behavior (form and function), not meaning", "Gives at least one test that *destruction* passes (follows *the*, takes an adjective, or is a subject)", "Gives or hints at another example, such as *Tuesday* or *kindness*"]}
    ],
    apply:{
     intro:"These tasks use a free online dictionary and any text you like. Nothing needs an account.",
@@ -161,8 +160,9 @@ ICA.addUnit({
       {table:[["Kind","What it does","Examples"],["[[hew-count-noun|Count noun]]","Can be counted. Has a plural. Takes *a/an*, *many*, *few*.","*chair, idea, student*: a chair, three chairs, many ideas"],["[[hew-mass-noun|Mass noun]]","Is not counted one by one. Has no plural. Takes *much*, *a little*.","*information, advice, rice, furniture*: much information, a little advice"]]},
       "Some words are count in one sense and mass in another: *two coffees* (cups) and *some coffee* (the drink). The class depends on the use, as in Lesson 1. A common learner error is to add *-s* to a mass noun: *informations, furnitures, advices*. The standard forms are *information, furniture, advice*, or *a piece of advice*.",
       {h:"Compared with Japanese"},
-      "Japanese nouns are usually not marked for plural. *Hon* (本) can mean “a book” or “books”, and the context decides. So the count/mass choice in English, and the *-s*, are new things to learn. This is a normal difficulty and not a sign of poor English.",
-      "A **verb** names an action, an event or a state, and it has the most forms of any class. A regular verb has four forms. An irregular verb can have five.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese nouns are usually not marked for plural. *Hon* (本) can mean “a book” or “books,” and the context decides. So the count/mass choice in English, and the *-s*, are new things to learn. This is a normal difficulty and not a sign of poor English.",
+      "A **verb** names an action, an event or a state, and it has the most forms of any class. A regular verb has four forms. An irregular verb can have five (*sing, sings, sang, sung, singing*), and *be* has eight.",
       {table:[["Form","Regular verb: *walk*","Irregular verb: *sing*","Used in"],["Base","walk","sing","*to walk*, *They walk*"],["-s form","walks","sings","*She walks*"],["Past","walked","sang","*She walked*"],["-ing form","walking","singing","*She is walking*"],["Past participle","walked","sung","*She has walked*"]]},
       "In regular verbs the past and the past participle look the same. In irregular verbs they are often different (*sang, sung*), and *be* has the most forms: *be, am, is, are, was, were, been, being*. Verbs also divide into **main verbs** (*walk, seem, own*) and **auxiliary verbs** (*can, have, do*). Lesson 3 covers auxiliaries."
     ]},
@@ -170,7 +170,7 @@ ICA.addUnit({
       "An **adjective** says something about a noun. It has two positions, and that is a useful test.",
       {list:[
         "**Before a noun** (attributive use): *a tall man, an interesting idea.*",
-        "**After *be*, *seem* or *become*** (predicative use): *The man is tall. The idea seems interesting.*"
+        "**After *be*, *seem*, *become* or *feel*** (predicative use): *The man is tall. The idea seems interesting.*"
       ]},
       "Most adjectives can do both. A few are limited to one position. *Main* works before a noun (*the main reason*) but not after *be* (*The reason is main*). *Asleep* works after *be* (*The child is asleep*) but not before a noun (*the asleep child*). These are small facts, but they help to separate adjectives from other classes.",
       {h:"Gradable and non-gradable adjectives"},
@@ -181,29 +181,31 @@ ICA.addUnit({
       "Many learners mix up *boring/bored*, *interesting/interested* and *tiring/tired*. The *-ing* form describes the **cause**. The *-ed* form describes the **person who has the feeling**.",
       {ex:"The film is boring.        (the film causes boredom)\nI am bored.                (I feel boredom)\nThe news is surprising.    (it causes surprise)\nWe were surprised.         (we felt surprise)", label:"Cause and feeling", mono:true},
       {h:"Compared with Japanese"},
-      "Japanese has two kinds of adjectives. An *i*-adjective such as *takai* (高い, “tall, high, expensive”) changes for tense, like a verb: *takakatta* (高かった) “was tall”. A *na*-adjective such as *kirei* (きれい, “pretty, clean”) is followed by *da* or *na*. English adjectives do not change for tense or number. The verb *be* carries the tense: *was tall*. So *He was tall* is correct."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese has two kinds of adjectives. An *i*-adjective such as *takai* (高い, “tall, high, expensive”) changes for tense, like a verb: *takakatta* (高かった) “was tall.” A *na*-adjective such as *kirei* (きれい, “pretty, clean”) is followed by *da* or *na*. English adjectives do not change for tense or number. The verb *be* carries the tense: *was tall*. So *He was tall* is correct."
     ]},
     {h:"Adverbs: a catch-all class", body:[
       "An **adverb** changes a verb (*runs quickly*), an adjective (*very tall*), another adverb (*quite slowly*), or a whole clause (*Probably, it will rain*). Adverbs have the weakest form tests, so the function test matters most. An adverb can often move in the sentence: *Slowly, he left. He slowly left. He left slowly.*",
-      "The adverb class holds many different words. Grammarians have long called it a catch-all class: traditional grammars put there any word that did not fit another class. Here are the main kinds.",
+      "The adverb class holds many different words. Grammarians have long called it a catch-all class: traditional grammars put any word that did not fit another class into this group. Here are the main kinds.",
+      "Learner dictionaries call *very* an adverb of degree. Some linguistics books, including *Essentials of Linguistics*, put degree words in their own small class.",
       {table:[["Kind","Examples","What it tells you"],["Manner","*slowly, carefully, well, hard*","how"],["Time and frequency","*soon, yesterday, often, never*","when, how often"],["Place","*here, abroad, upstairs*","where"],["Degree","*very, quite, too, almost*","how much"],["Sentence adverbs","*probably, luckily, however*","the speaker’s view, or a link to the last sentence"]]},
       "Many adverbs end in *-ly*, made from an adjective: *quick → quickly*, *careful → carefully*. But the ending is not a test. *Soon, here, never* and *very* have no *-ly*, and *friendly* has *-ly* but is an adjective.",
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="e5u4b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="50" y="14" width="240" height="40" rx="8" stroke-width="2"/><text x="170" y="39" text-anchor="middle">What does the word change?</text><path class="d-ink" d="M120 56L89 90" stroke-width="2" marker-end="url(#e5u4b)"/><path class="d-ink" d="M220 56L251 90" stroke-width="2" marker-end="url(#e5u4b)"/><rect class="d-lup" x="14" y="94" width="150" height="62" rx="8" stroke-width="2"/><text class="s" x="89" y="118" text-anchor="middle">a noun</text><text x="89" y="140" text-anchor="middle">adjective</text><rect class="d-gold" x="176" y="94" width="150" height="62" rx="8" stroke-width="2"/><text class="s" x="251" y="112" text-anchor="middle">a verb, adjective,</text><text class="s" x="251" y="128" text-anchor="middle">adverb or clause</text><text x="251" y="147" text-anchor="middle">adverb</text><text class="s" x="89" y="182" text-anchor="middle">a fast car</text><text class="s" x="251" y="182" text-anchor="middle">drives fast</text><text class="s" x="170" y="222" text-anchor="middle">Some words do both: fast, hard, early, late</text></svg>', alt:"A decision chart. A box asks what the word changes. If it changes a noun, the word is an adjective, as in a fast car. If it changes a verb, adjective, adverb or clause, it is an adverb, as in drives fast. A note says some words do both, such as fast, hard, early and late.", cap:"The class comes from what the word changes. Fast changes a noun in one sentence and a verb in the other."}
     ]},
     {h:"The tricky cases", body:[
       "These are the words that cause most learner questions. Each has a reason, so you do not need to memorize a list blindly.",
-      {table:[["Word","As adjective","As adverb","Note"],["fast","*a fast car*","*She drives fast.*","No *fastly*."],["hard","*a hard test*","*He works hard.*","*Hardly* is a different word."],["hardly","","*She hardly slept.*","Means “almost not”."],["late","*a late bus*","*We arrived late.*","*Lately* means “recently”."],["well","*I am well.* (healthy)","*She plays well.*","The adverb of *good*."],["early","*an early train*","*They left early.*","Ends in *-ly* but is both."]]},
-      "Pairs such as *high/highly* and *near/nearly* also have different meanings. *She jumped high* is about height. *A highly paid job* means “very well paid”. *It is nearly noon* means “almost noon”, and *come near* means “come close”. When a word has both a plain adverb and an *-ly* adverb, the meanings often differ. Check a dictionary.",
+      {table:[["Word","As adjective","As adverb","Note"],["fast","*a fast car*","*She drives fast.*","No *fastly*."],["hard","*a hard test*","*He works hard.*","*Hardly* is a different word."],["hardly","","*She hardly slept.*","Means “almost not.”"],["late","*a late bus*","*We arrived late.*","*Lately* means “recently.”"],["well","*I am well. I don’t feel well.* (healthy)","*She plays well.*","The adverb of *good*."],["early","*an early train*","*They left early.*","Ends in *-ly* but is both."]]},
+      "Pairs such as *high/highly* and *near/nearly* also have different meanings. *She jumped high* is about height. *A highly paid job* means “very well paid.” *It is nearly noon* means “almost noon,” and *come near* means “come close.” When a word has both a plain adverb and an *-ly* adverb, the meanings often differ. Check a dictionary.",
       {h:"Adjectives that end in -ly"},
       "*Friendly, lovely, lonely, lively, silly, ugly, elderly* and *costly* are adjectives. A few large dictionaries list the adverb *friendlily*, but it is very rare, and most speakers avoid it. To express the idea, use a phrase: *She spoke in a friendly way* or *She spoke in a friendly manner*. Some words, such as *daily, weekly* and *early*, are both adjectives and adverbs: *a daily visit, They meet daily.*",
       {warn:"Do not add *-ly* to every adjective and do not remove it from every adverb. *Hard* and *fast* are adverbs without it. *Hardly* and *lately* are adverbs with a new meaning."},
       {h:"Checking real examples"},
-      "A large collection of real English lets you check how words are used. The Corpus of Contemporary American English (COCA) at english-corpora.org is one: millions of real American sentences, free after you register. It can search by class. A search for *hard* in the adverb class shows phrases such as *work hard* and *try hard*. A search for *hard* in the adjective class shows *hard work* and *hard time*. You will use this in the Apply tasks.",
+      "A large collection of real English lets you check how words are used. The Corpus of Contemporary American English (COCA) at english-corpora.org is one: about a billion words of real American English, free after you register. It can search by class. A search for *hard* in the adverb class shows phrases such as *work hard* and *try hard*. A search for *hard* in the adjective class shows *hard work* and *hard time*. You will use this in the Apply tasks.",
       {h:"Habits and misconceptions"},
       {list:[
         "**“-ly makes an adverb.”** Often, but not always. *Friendly* and *lovely* are adjectives. *Fast* and *hard* are adverbs with no *-ly*.",
         "**“Adverbs only change verbs.”** They also change adjectives (*very tall*), other adverbs (*quite slowly*) and whole clauses (*Luckily, nobody was hurt*).",
-        "**“*Good* and *well* are the same.”** *Good* is an adjective (*a good player*). *Well* is usually its adverb (*She plays well*). *Well* is also an adjective meaning “healthy”.",
+        "**“*Good* and *well* are the same.”** *Good* is an adjective (*a good player*). *Well* is usually its adverb (*She plays well*). *Well* is also an adjective meaning “healthy.”",
         "**“All adjectives can follow *very*.”** Only gradable ones can. *Very dead* and *very wooden* are not normal."
       ]}
     ]}
@@ -212,12 +214,12 @@ ICA.addUnit({
     {id:"e5u4-l2-x1", type:"sort", q:"Is the word in capitals an adjective or an adverb in its sentence?", buckets:["Adjective","Adverb"], items:[
       {t:"“It is a FAST car.”", b:0, why:"It comes before the noun *car* and tells us about it. Adjective."},
       {t:"“She drives FAST.”", b:1, why:"It changes the verb *drives*. Adverb. There is no *fastly*."},
-      {t:"“I did a HARD test.”", b:0, why:"It comes before *test*. Adjective."},
+      {t:"“I took a HARD test.”", b:0, why:"It comes before *test*. Adjective."},
       {t:"“He works HARD.”", b:1, why:"It changes the verb *works*. Adverb with no *-ly*."},
       {t:"“They left on an EARLY train.”", b:0, why:"It comes before *train*. Adjective, although it ends in *-ly*."},
       {t:"“They left EARLY.”", b:1, why:"It changes the verb *left*. Adverb."},
       {t:"“She plays WELL.”", b:1, why:"It changes the verb *plays* and tells us how. Adverb."},
-      {t:"“I don’t feel WELL today.”", b:0, why:"It follows *feel* and describes the speaker, like *I feel ill*. Adjective meaning “healthy”."}
+      {t:"“I don’t feel WELL today.”", b:0, why:"It follows *feel* and describes the speaker, like *I feel ill*. Adjective meaning “healthy.”"}
     ]},
     M("e5u4-l2-x2","Which word is **not** an adverb in the sentence?",1,[
       ["“She spoke quickly.” (*quickly*)","An adverb: it changes the verb *spoke*."],
@@ -227,19 +229,19 @@ ICA.addUnit({
     ]),
     {id:"e5u4-l2-x3", type:"match", q:"Match each word to its meaning in the sentence.", pairs:[
       ["hardly (She hardly slept.)","almost not","*Hardly* is not the adverb of *hard*. It has a different meaning."],
-      ["lately (I have been busy lately.)","recently","*Late* means “not on time”, and *lately* means “in the past few weeks”."],
-      ["nearly (It is nearly noon.)","almost","*Near* means “close”, and *nearly* means “almost”."],
+      ["lately (I have been busy lately.)","recently","*Late* means “not on time,” and *lately* means “in the past few weeks.”"],
+      ["nearly (It is nearly noon.)","almost","*Near* means “close,” and *nearly* means “almost.”"],
       ["highly (a highly paid job)","to a great degree","*High* is about height, and *highly* is about degree."]
     ]},
     {id:"e5u4-l2-x4", type:"spot", q:"Kaito, a first-year undergraduate in information engineering, writes about his English study. Tap each word that needs a **change** in standard written English.", ask:"needs a change", parts:[
-      "“My English is improving ", {t:"fastly", flag:true, why:"There is no standard modern *fastly*. The adverb is *fast*: *improving fast*. (*Quickly* is also fine.)"}, ". I study ", {t:"hard", flag:false, why:"Correct. *Hard* is an adverb here. *Hardly* would mean “almost not”, which is the opposite."}, " every day, and my teacher is very ", {t:"friendly", flag:false, why:"Correct. It is an adjective after *is*, and it can follow *very*."}, ". Last week I did the test ", {t:"good", flag:true, why:"*Good* is an adjective. The adverb for *did the test* is *well*: *did the test well*. (Informal speech often uses *good*, but writing should use *well*.)"}, ", but I arrived ", {t:"late", flag:false, why:"Correct. *Late* is an adverb here, meaning “after the time”. *Lately* would mean “recently”."}, ".”"
+      "“My English is improving ", {t:"fastly", flag:true, why:"There is no standard modern *fastly*. The adverb is *fast*: *improving fast*. (*Quickly* is also fine.)"}, ". I study ", {t:"hard", flag:false, why:"Correct. *Hard* is an adverb here. *Hardly* would mean “almost not,” which is the opposite."}, " every day, and my teacher is very ", {t:"friendly", flag:false, why:"Correct. It is an adjective after *is*, and it can follow *very*."}, ". Last week I did ", {t:"good", flag:true, why:"*Good* is an adjective. The adverb is *well*: *did well on the test*. (Informal speech often uses *good*, but writing should use *well*.)"}, " on the test, but I arrived ", {t:"late", flag:false, why:"Correct. *Late* is an adverb here, meaning “after the time.” *Lately* would mean “recently.”"}, ".”"
     ]},
     {id:"e5u4-l2-x5", type:"sort", q:"Can the adjective follow *very* and be compared (*taller*, *more*)? Sort the adjectives.", buckets:["Gradable","Non-gradable"], items:[
       {t:"tall", b:0, why:"*Very tall, taller, tallest* all work."},
       {t:"expensive", b:0, why:"*Very expensive, more expensive, the most expensive.*"},
-      {t:"dead", b:1, why:"Dead is an all-or-nothing quality. People say *completely dead*, not *very dead*, in normal use."},
-      {t:"wooden", b:1, why:"A box is made of wood or it is not. *Very wooden* is not normal for the material meaning."},
-      {t:"Japanese", b:1, why:"A nationality adjective is not gradable in its usual sense."},
+      {t:"dead (*a dead battery*)", b:1, why:"Dead is an all-or-nothing quality. People say *completely dead*, not *very dead*, in normal use."},
+      {t:"wooden (*a wooden box*)", b:1, why:"A box is made of wood or it is not. *Very wooden* is not normal for the material meaning."},
+      {t:"Japanese (*a Japanese passport*)", b:1, why:"A nationality adjective is not gradable in its usual sense."},
       {t:"clever", b:0, why:"*Very clever, cleverer, the cleverest.*"}
     ]},
     {id:"e5u4-l2-x6", type:"number", q:"How many **adverbs** are in this sentence? “She probably worked very hard, and she never complained loudly.”", answer:5, tol:0, unit:"adverbs", why:"The adverbs are *probably* (a sentence adverb), *very* (degree, changing *hard*), *hard* (manner, changing *worked*), *never* (frequency) and *loudly* (manner).", wrongs:[
@@ -297,21 +299,23 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 196"><text x="170" y="20" text-anchor="middle">Small words build phrases</text><rect class="d-rose" x="8" y="36" width="76" height="36" rx="6" stroke-width="2"/><text x="46" y="59" text-anchor="middle">in</text><rect class="d-lup" x="90" y="36" width="76" height="36" rx="6" stroke-width="2"/><text x="128" y="59" text-anchor="middle">the</text><rect class="d-sage" x="172" y="36" width="76" height="36" rx="6" stroke-width="2"/><text x="210" y="59" text-anchor="middle">old</text><rect class="d-gold" x="254" y="36" width="76" height="36" rx="6" stroke-width="2"/><text x="292" y="59" text-anchor="middle">house</text><text class="s" x="46" y="92" text-anchor="middle">preposition</text><text class="s" x="128" y="92" text-anchor="middle">determiner</text><text class="s" x="210" y="92" text-anchor="middle">adjective</text><text class="s" x="292" y="92" text-anchor="middle">noun</text><path class="d-ink" d="M92 108V116H330V108" stroke-width="2"/><text x="211" y="136" text-anchor="middle">noun phrase: the old house</text><path class="d-ink" d="M8 150V158H330V150" stroke-width="2"/><text x="169" y="178" text-anchor="middle">prepositional phrase: in the old house</text></svg>', alt:"Four word boxes in a row: in, the, old, house, labeled preposition, determiner, adjective and noun. A bracket under the last three words marks the noun phrase the old house. A longer bracket under all four marks the prepositional phrase in the old house.", cap:"The determiner opens the noun phrase. The preposition opens a bigger phrase that contains it."}
     ]},
     {h:"Determiners and pronouns", body:[
-      "A determiner comes at the start of a noun phrase, before any adjectives: *the old house, my two best friends*. The main kinds are articles (*a, an, the*), demonstratives (*this, that, these, those*), possessives (*my, your, her, our, their*) and quantity words (*some, any, many, much, every, each, no*). Numbers such as *two* often work in the same position.",
+      "A determiner comes at the start of a noun phrase, before any adjectives: *the old house, my two best friends*. The main kinds are articles (*a, an, the*), demonstratives (*this, that, these, those*), possessives (*my, your, her, our, their*) and quantity words (*some, any, many, much, every, each, no*). Numbers such as *two* can follow a determiner (*my two friends*) or start a noun phrase on their own (*two friends*).",
       "A simple test: you normally cannot use two of the main determiners together. *The my book* and *a this house* are not possible. Some words can come before a determiner, such as *all the books* and *both my parents*, but that is a special pattern.",
       "A pronoun does something different. It replaces a whole noun phrase. *The tall girl who lives next door* can become *she*. This is why *my* and *mine* are in different classes.",
       {table:[["","Determiner (before a noun)","Pronoun (alone)"],["I","*my book*","*mine*: The book is mine."],["you","*your bag*","*yours*: The bag is yours."],["they","*their house*","*theirs*: The house is theirs."]]},
       {ex:"This is my book.         (my + noun: determiner)\nThe book is mine.        (mine stands alone: pronoun)\nThis is mine book.       (not possible: mine cannot go before a noun)", label:"Worked example", mono:true},
       "Pronouns come in several kinds: personal (*she, them*), possessive (*mine, yours*), reflexive (*herself, themselves*), demonstrative (*this is mine*), indefinite (*someone, nothing*), and question or relative words (*who, which*). The same word can be in two classes: *this* is a determiner in *this book* and a pronoun in *I like this*.",
       {h:"Articles and the choice of *a* and *the*"},
-      "Choose *the* when the speaker and the listener both know which one is meant: *Please close the door.* Choose *a* when the thing is new or one of many: *I saw a dog.* After the first mention, the noun is known, so it takes *the*: *I saw a dog. The dog was big.* Plural and mass nouns often have no article: *Dogs bark. Rice is cheap.*",
+      "Choose *the* when the speaker and the listener both know which one is meant: *Please close the door.* Choose *a* when the thing is new or one of many: *I saw a dog.* After the first mention, the noun is known, so it takes *the*: *I saw a dog. The dog was big.* Plural and mass nouns often have no article: *Dogs bark. Rice is cheap.* Use *an* before a vowel sound: *an engineer*, *an hour*, but *a university*.",
       {h:"Compared with Japanese"},
-      "Japanese has no articles. *Hon o yonda* (本を読んだ) can mean “I read a book”, “I read the book” or “I read books”. A Japanese learner has to decide, for every noun, whether it is known, new or general. This is a real difficulty for many learners, and it is the reason that *a/the* mistakes stay for a long time. Reading texts and noticing the choice helps more than learning a long rule list."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese has no articles. *Hon o yonda* (本を読んだ) can mean “I read a book,” “I read the book” or “I read books.” A Japanese learner has to decide, for every noun, whether it is known, new or general. This is a real difficulty for many learners, and it is the reason that *a/the* mistakes stay for a long time. Reading texts and noticing the choice helps more than learning a long rule list."
     ]},
     {h:"Prepositions and conjunctions", body:[
       "A preposition usually comes before a noun phrase and forms a phrase with it: *in the box, after lunch, by bus, for her*. It shows a relation: place (*in, on, under*), time (*at, after, during*), means (*by*), purpose (*for*) and others. Some words work both as prepositions and in other roles: *in the house* but *Come in!*",
       "Prepositions are hard because the choice is often a fixed habit. We say *in the morning* but *at night*. We say *on Monday* but *in May* and *at 6:00*. There are some patterns (*on* for days and dates, *in* for months and years), but the exceptions are many. You cannot work them out from meaning. Unit 5 shows how chunks and collocations help.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese uses particles that come *after* the noun. One particle often covers many English prepositions. *Ni* (に) is “to” in *Tōkyō ni iku* (東京に行く, “go to Tokyo”) and “in” in *Tōkyō ni sumu* (東京に住む, “live in Tokyo”). *De* (で) is “at” in *eki de* (駅で, “at the station”) and “by” in *densha de* (電車で, “by train”), but English also has *on the train*. So there is no one-to-one match, and a translation habit leads to errors.",
       {h:"Conjunctions"},
       "A **coordinating conjunction** joins two things of the same kind: *and, but, or*. It must stand between the two parts. A **subordinating conjunction** introduces a dependent clause: *because, although, if, when, that*. The dependent clause can often move to the front.",
@@ -320,10 +324,12 @@ ICA.addUnit({
     ]},
     {h:"Auxiliary verbs", body:[
       "Auxiliary verbs are verbs that help a main verb. The list is short: *be, have* and *do*, and the **modal verbs** *can, could, may, might, will, would, shall, should* and *must*. A modal adds an idea such as ability, possibility or obligation. It has no *-s* form (*she can*, not *she cans*) and it is followed by the base verb (*she can swim*).",
-      "How do you tell an auxiliary from a main verb? Use the four properties that descriptive grammars call NICE. An auxiliary can do all four. A main verb cannot.",
-      {table:[["Property","Auxiliary: *can* / *has*","Main verb: *like*"],["**N**egation: add *n’t* directly","*She can’t swim. She hasn’t left.*","*She likes it* → not *She likesn’t*. English adds *do*: *She doesn’t like it.*"],["**I**nversion: move before the subject for a question","*Can she swim? Has she left?*","*Likes she it?* is not normal. English adds *do*: *Does she like it?*"],["**C**ode: stand for the whole verb phrase","*She can swim, and so can he.*","*She likes tea, and so does he.*"],["**E**mphasis: carry the stress","*She CAN swim.*","*She DOES like it.*"]]},
+      "How do you tell an auxiliary from a main verb? Use the four properties that descriptive grammars call NICE. An auxiliary can do all four. Most main verbs cannot; they need *do*.",
+      {table:[["Property","Auxiliary: *can* / *has*","Main verb: *like*"],["**N**egation: add *n’t* directly","*She can’t swim. She hasn’t left.*","*She likes it* → not *She likesn’t*. English adds *do*: *She doesn’t like it.*"],["**I**nversion: move before the subject for a question","*Can she swim? Has she left?*","*Likes she it?* is not normal. English adds *do*: *Does she like it?*"],["**C**ode: stand for the whole verb phrase","*She can swim, and so can he.*","*She likes tea, and so does he.*"],["**E**mphasis: stress it to insist that something is true","*She CAN swim.*","*She DOES like it.*"]]},
+      "*Be* is special. Even as a main verb (*She is tired*), it passes all four tests: *She isn’t tired. Is she tired?* So it does not need *do*, except in commands such as *Don’t be late*.",
       "When there is no other auxiliary, English uses **do** as a helper. This is called *do*-support: *Does she like it? She doesn’t like it.* The main verb then returns to its base form (*like*, not *likes*). Learners who write *Does she likes it?* or *She don’t like it* are applying part of the rule. Notice that **be** and **have** can be main verbs too. *She has a car* has *have* as a main verb. *She has finished* has *have* as an auxiliary.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese has no helper like *do*. The negative is part of the verb: *tabenai* (食べない, “do not eat”), and a question is formed with the particle *ka* (か). So English *do*-support is new, and it is normal to forget it when speaking fast."
     ]},
     {h:"Why learners cannot skip them", body:[
@@ -345,10 +351,10 @@ ICA.addUnit({
       {t:"because", b:3, why:"It introduces a dependent clause: *because it rained*. Conjunction."},
       {t:"my", b:0, why:"It comes before a noun: *my book*. Determiner."},
       {t:"mine", b:1, why:"It stands alone, with no noun after it: *The book is mine*. Pronoun."},
-      {t:"after", b:2, why:"In *after lunch*, it begins a phrase with a noun phrase. Preposition."},
+      {t:"after (in *after lunch*)", b:2, why:"In *after lunch*, it begins a phrase with a noun phrase. Preposition."},
       {t:"but", b:3, why:"It joins two clauses of equal rank. Conjunction."}
     ]},
-    M("e5u4-l3-x2","Which sentence is correct, and why?",1,[
+    M("e5u4-l3-x2","Which sentence is correct?",1,[
       ["“This book is my.”","*My* is a determiner. It needs a noun after it, so it cannot stand alone."],
       ["“This book is mine.”","Right. *Mine* is a possessive pronoun, and it can stand alone."],
       ["“This is mine book.”","*Mine* is a pronoun. It cannot come before a noun. Use *my book*."],
@@ -381,14 +387,14 @@ ICA.addUnit({
       ["“They have lunch at noon.”","Here *have* means “eat” and is a main verb. The question is *Do they have lunch?*"],
       ["“They have a good time.”","*Have* is a main verb in this expression. It needs *do* in questions: *Do they have a good time?*"]
     ]),
-    {id:"e5u4-l3-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “Why do we say *in the morning* but *at night*? I cannot find a reason, and it makes me worry before I speak.” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say whether there is a reason, and give her a way to learn them.", model:"There is no meaning-based reason, so it is not a problem with her thinking. Preposition choices are often fixed habits of the language, and they are learned with the words around them. The best method is to learn them in chunks, such as *in the morning, in the afternoon, at night, on the weekend* (British English: *at the weekend*), and to say them aloud until they feel natural. Japanese particles such as *ni* do not match English prepositions one to one, so translating word by word does not help here. A mistake in a small word like this almost never stops a listener from understanding, so she can relax a little when she speaks.", points:["Says that there is no logical reason; it is a fixed habit of the language", "Suggests learning prepositions in chunks, with the nouns they go with", "Mentions that Japanese particles do not map one to one onto English prepositions, or that a translation habit does not help", "Is kind and reassures her that such errors rarely stop understanding"]}
+    {id:"e5u4-l3-x8", type:"explain", q:"Mariya, who studies English interpreting and gets nervous speaking English, asks: “Why do we say *in the morning* but *at night*? I cannot find a reason, and it makes me worry before I speak.” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say whether there is a reason, and give her a way to learn them.", model:"There is no meaning-based reason, so it is not a problem with her thinking. Preposition choices are often fixed habits of the language, and they are learned with the words around them. The best method is to learn them in chunks, such as *in the morning, in the afternoon, at night, on the weekend* (British English: *at the weekend*), and to say them aloud until they feel natural. The small words of her first language (in Japanese, particles such as *ni*) do not match English prepositions one to one, so translating word by word does not help here. A mistake in a small word like this almost never stops a listener from understanding, so she can relax a little when she speaks.", points:["Says that there is no logical reason; it is a fixed habit of the language", "Suggests learning prepositions in chunks, with the nouns they go with", "Mentions that her first language’s small words do not map one to one onto English prepositions, or that a translation habit does not help", "Is kind and reassures her that such errors rarely stop understanding"]}
    ],
    apply:{
     intro:"These tasks use a free dictionary and a short text or recording. Nothing needs an account.",
     tasks:[
      {t:"Run the NICE tests", how:[
        "Choose five verbs: *can, have, do, like, be*. For each one, write a negative, a question and an emphasis sentence, in standard English.",
-       "Look at your sentences. Mark each verb as auxiliary (passes all four tests directly) or main (needs *do*).",
+       "Mark each verb: passes the tests directly, or needs *do*. Which verb passes even when it is the main verb?",
        "Find one verb that works as both an auxiliary and a main verb. Write one sentence for each use."
      ], write:"Verb… negative… question… emphasis… auxiliary or main… My dual-use verb: …"},
      {t:"Keep a chunk notebook for prepositions", how:[
@@ -433,6 +439,7 @@ ICA.addUnit({
       "Not every root can stand alone. Some **bound roots** appear in many words but are not words themselves. *-ject* is in *reject, inject, project* and *object*. *-ceive* is in *receive, perceive* and *conceive*. They come from Latin, and a dictionary with word histories shows the link.",
       {warn:"Do not cut a word just because its last letters look like an affix. *Corner* is not *corn + -er*. *Finger* is not *fing + -er*. Test whether the shorter part has the right meaning and shows up in related words."},
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese builds long words by adding endings to a verb stem. *Tabe-sase-rare-ta* (食べさせられた) means “was made to eat”: the stem *tabe-* (“eat”), the causative *-sase-*, the passive *-rare-* and the past *-ta*. English uses separate words for the same idea. Japanese also has affixes from Chinese-origin words that work like English ones: *fu-* (不) in *fukanō* (不可能, “impossible”), and *-sei* (性) in *kanōsei* (可能性, “possibility”). So the idea of an affix is not new to a Japanese learner."
     ]},
     {h:"Inflection and derivation", body:[
@@ -440,12 +447,13 @@ ICA.addUnit({
       {table:[["","Inflection","Derivation"],["Job","Gives another form of the same word","Makes a new word"],["Class","Stays the same: *walk, walked* (both verbs)","Often changes: *kind* (adjective), *kindness* (noun)"],["Meaning","Grammar only: past, plural, comparison","New meaning: *teach*, *teacher*"],["Pattern","Regular, and it applies to almost all words in the class","Less regular: only some words take it"],["Position","Last, on the outside: *teach-er-s*","Inside, next to the root"],["Dictionary","Not listed as separate words","Often listed as a separate entry"]]},
       "English has only **eight** inflectional suffixes, which is a small number compared with many languages.",
       {table:[["Class","Inflectional suffixes","Examples"],["Nouns","plural *-s*, possessive *’s*","books, Maria’s"],["Verbs","*-s*, *-ed*, *-ing*, *-en/-ed* (participle)","walks, walked, walking, taken"],["Adjectives and adverbs","comparative *-er*, superlative *-est*","taller, tallest, faster"]]},
-      "Many other suffixes are derivational: *-ness, -ity, -er* (a person who does it), *-ment, -ize, -ful, -less, -ly, -able*. Some suffixes look the same but do different jobs. The *-er* in *taller* is inflection, because it compares and the word stays an adjective. The *-er* in *teacher* is derivation, because it makes a noun meaning “a person who teaches”.",
+      "Traditional lists count eight. Some linguistics books, including *Essentials of Linguistics*, leave out possessive *’s*, because it attaches to a whole phrase (*the man next door’s car*).",
+      "Many other suffixes are derivational: *-ness, -ity, -er* (a person who does it), *-ment, -ize, -ful, -less, -ly, -able*. Some suffixes look the same but do different jobs. The *-er* in *taller* is inflection, because it compares and the word stays an adjective. The *-er* in *teacher* is derivation, because it makes a noun meaning “a person who teaches.”",
       {tip:"A useful test: if the dictionary has a separate entry for the new form, and the meaning is more than grammar, it is probably derivation. *Walked* has no entry. *Walker* has one."},
       "Derivational affixes can stack on each other, but the inflection goes last. We say *teachers*, with the plural last, and *unhappier*, with *-er* on the outside. Prefixes also derive new words: *do/undo*, *agree/disagree*, *write/rewrite*."
     ]},
     {h:"un-, in-, im-, il- and ir-", body:[
-      "English has several prefixes that mean “not”. The main ones are *un-*, *in-* and its variants, *dis-* and *non-*. A learner cannot choose by meaning, but there are patterns.",
+      "English has several prefixes that mean “not.” The main ones are *un-*, *in-* and its variants, *dis-* and *non-*. A learner cannot choose by meaning, but there are patterns.",
       {list:[
         "**un-** is the most common and the most open. It attaches to many adjectives: *unhappy, unkind, unclear, unable*. It also attaches to verbs, with a different meaning, “reverse the action”: *untie, undo, unlock*.",
         "**in-** is a Latin prefix. It attaches to many adjectives of Latin origin: *inactive, incorrect, indirect, incomplete*.",
@@ -453,13 +461,13 @@ ICA.addUnit({
       ]},
       "This change is an example of **assimilation**, the same kind of process you met in Unit 3 (*ten pounds* said as /tɛm paʊndz/). It happened in Latin, before these words came into English. The /n/ of *in-* became /m/ before /p/, /l/ before /l/ and /r/ before /r/. English kept these spellings, so *impossible* has *m* and *illegal* has *ll*.",
       {table:[["Prefix","Before","Examples"],["in-","most sounds","inactive, incorrect, indirect"],["im-","p, b, m","impossible, imbalance, immature"],["il-","l","illegal, illogical, illiterate"],["ir-","r","irregular, irrelevant, irresponsible"]]},
-      "Which prefix a word takes is mostly a fact about that word, so check a dictionary. We say *unhappy*, not *inhappy*, and *impossible*, not *unpossible*. *Un-* tends to go with everyday words, and *in-* with words from Latin and French. Both are tendencies. A word to watch is *inflammable*: here *in-* is the Latin “in, into”, not “not”, so it means the same as *flammable*. Use *flammable* for safety.",
+      "Which prefix a word takes is mostly a fact about that word, so check a dictionary. We say *unhappy*, not *inhappy*, and *impossible*, not *unpossible*. *Un-* tends to go with everyday words, and *in-* with words from Latin and French. Both are tendencies. A word to watch is *inflammable*: here *in-* is the Latin “in, into,” not “not,” so it means the same as *flammable*. Use *flammable* for safety.",
       {tip:"Some words with *un-* have two readings. *Unlockable* can mean “cannot be locked” (*un-* + *lockable*) or “can be unlocked” (*unlock* + *-able*). The same morphemes can join in two orders, and the order changes the meaning."}
     ]},
     {h:"-ness, -ity and the class and stress of suffixes", body:[
       "Two suffixes make nouns from adjectives: *-ness* and *-ity*. *Happy* gives *happiness*. *Active* gives *activity*. *-ness* is the more open one. It attaches to almost any adjective, native or borrowed: *kindness, politeness, sadness*. *-ity* is choosier. It goes mostly with adjectives from Latin and French: *possibility, activity, nationality*. For many adjectives, only one is normal in everyday use: *kindness* (not *kindity*), *possibility* (the form *possibleness* is rare).",
       "Suffixes also change the class of the base. A few common patterns:",
-      {table:[["Suffix","Makes","Examples"],["-er, -or","noun (a person or thing that does it), from a verb","teacher, actor, printer"],["-ment, -tion","noun, from a verb","movement, education"],["-ness, -ity","noun, from an adjective","happiness, activity"],["-ize, -ify, -en","verb, from an adjective or noun","modernize, simplify, widen"],["-ful, -less, -ous, -able, -al","adjective","useful, careless, famous, readable, national"],["-ly","adverb from an adjective, or adjective from a noun","slowly (adverb), friendly (adjective)"]]},
+      {table:[["Suffix","Makes","Examples"],["-er, -or","noun (a person or thing that does it), from a verb","teacher, actor, printer"],["-ment, -tion","noun, from a verb","movement, education"],["-ness, -ity","noun, from an adjective","happiness, activity"],["-ize, -ify, -en","verb, from an adjective or noun","modernize, simplify, widen"],["-ful, -less, -ous, -able, -al","adjective","useful, careless, famous, readable, national"],["-ly","adverb from an adjective, or adjective from a noun","slowly (adverb), friendly (adjective)"],["-y","adjective, from a noun","noisy, sunny, rainy (*y* becomes *i* before *-er*: *noisier*)"]]},
       "Remember Unit 3: some suffixes move the stress and some do not. This is partly predictable from the suffix.",
       {table:[["Suffix","Stress","Examples (GA)"],["-ness, -ful, -er, -ly, -ize","stays where it was","ˈhappy → ˈhappiness; ˈmodern → ˈmodernize"],["-ity, -ic, -ion","moves to the syllable before the suffix","ˈactive → acˈtivity; ˈorganize → ˌorganiˈzation"],["-ify","moves to the syllable before the suffix","ˈsolid → soˈlidify; ˈhumid → huˈmidify"]]},
       "Suffixes can also change the vowels. *Sane* is /ˈseɪn/ in GA, but *sanity* is /ˈsænəti/, with a short vowel. *Nation* is /ˈneɪʃən/ and *national* is /ˈnæʃənəl/. Check a dictionary when it matters, because there are exceptions.",
@@ -468,11 +476,11 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u4-l4-x1", type:"sort", q:"Is the ending **inflection** (a grammatical form of the same word) or **derivation** (a new word)?", buckets:["Inflection","Derivation"], items:[
+    {id:"e5u4-l4-x1", type:"sort", q:"Is the affix **inflection** (a grammatical form of the same word) or **derivation** (a new word)?", buckets:["Inflection","Derivation"], items:[
       {t:"-s in *books*", b:0, why:"Plural: a grammatical form of *book*. The class stays a noun."},
       {t:"-ness in *kindness*", b:1, why:"It makes a new noun from an adjective. Derivation."},
       {t:"-ed in *walked*", b:0, why:"Past tense of the same verb. Inflection."},
-      {t:"-er in *teacher*", b:1, why:"It makes a new noun meaning “a person who teaches”. Derivation."},
+      {t:"-er in *teacher*", b:1, why:"It makes a new noun meaning “a person who teaches.” Derivation."},
       {t:"-er in *taller*", b:0, why:"Comparative of the same adjective, with the same class. Inflection."},
       {t:"un- in *unhappy*", b:1, why:"It makes a new word with the opposite meaning. Derivation."},
       {t:"-ing in *walking* (*She is walking*)", b:0, why:"A verb form that helps to build the progressive. Inflection."},
@@ -488,17 +496,17 @@ ICA.addUnit({
       {v:4, tol:0, why:"This counts the four syllables. A morpheme is a unit of meaning, not of sound."},
       {v:2, tol:0, why:"This treats *breakable* as one piece. But *break* and *-able* are separate parts, and *-able* also appears with other roots (*readable, washable*)."}
     ], hint2:"Find the root first (*break*). Then look for the prefix and the suffix."},
-    M("e5u4-l4-x4","Which set of words is spelled correctly, and why?",0,[
+    M("e5u4-l4-x4","Which set of words is spelled correctly?",0,[
       ["impossible, illegal, irregular","Right. The prefix *in-* changes to *im-* before *p*, to *il-* before *l*, and to *ir-* before *r*."],
       ["inpossible, inlegal, inregular","This uses *in-* everywhere. Before *p*, *l* and *r* the prefix takes a different form."],
       ["unpossible, unlegal, unregular","*Un-* does not go with these words. The usual forms use *in-* and its variants."],
       ["impossible, unlegal, irregular","The first and third are correct, but *unlegal* is not the usual form. *Illegal* is."]
     ]),
-    {id:"e5u4-l4-x5", type:"ipa", q:"Transcribe *activity* in GA. Mark the stress. (Hint: *active* is /ˈæktɪv/.)", answer:["ækˈtɪvəti","ækˈtɪvɪti"], stress:true, why:"The suffix *-ity* moves the main stress to the syllable just before it: /ækˈtɪvəti/. The first vowel keeps its full sound, but it no longer has the main stress.", wrongs:[{v:"ˈæktɪvəti", why:"This keeps the stress on the first syllable, as in *active*. The suffix *-ity* moves it."},{v:"æktɪvəti", why:"The sounds are right, but there is no stress mark. This exercise tests stress."}]},
+    {id:"e5u4-l4-x5", type:"ipa", q:"Transcribe *activity* in GA. Mark the stress. (Hint: *active* is /ˈæktɪv/.)", answer:["ækˈtɪvəti","ækˈtɪvɪti","ækˈtɪvət̬i","ækˈtɪvəɾi","ækˈtɪvɪɾi"], stress:true, why:"The suffix *-ity* moves the main stress to the syllable just before it: /ækˈtɪvəti/. The first vowel keeps its full sound, but it no longer has the main stress.", wrongs:[{v:"ˈæktɪvəti", why:"This keeps the stress on the first syllable, as in *active*. The suffix *-ity* moves it."},{v:"æktɪvəti", why:"The sounds are right, but there is no stress mark. This exercise tests stress."}]},
     {id:"e5u4-l4-x6", type:"order", q:"Build the word *unfriendliness* one step at a time. Put the forms in the order that matches the affixes being added.", items:[
       {t:"friend", why:"The root, with no affix. It is a noun."},
       {t:"friendly", why:"Add *-ly* to the noun and you get an adjective. The spelling stays *friend-ly*."},
-      {t:"unfriendly", why:"Add *un-* to the adjective *friendly*. The class stays the same, and the meaning becomes “not friendly”."},
+      {t:"unfriendly", why:"Add *un-* to the adjective *friendly*. The class stays the same, and the meaning becomes “not friendly.”"},
       {t:"unfriendliness", why:"Add *-ness* to *unfriendly* to make a noun. The spelling changes from *y* to *i*."}
     ]},
     {id:"e5u4-l4-x7", type:"spot", q:"Tap each word that has at least one **derivational** affix. (Inflection alone does not count.)", ask:"has a derivational affix", parts:[
@@ -528,7 +536,7 @@ ICA.addUnit({
     proof:"Ten words cut into morphemes. A sorted list of ten prefixed adjectives with your rule. Five words in IPA with stress marks, and a short recording."
    },
    read:[
-    {book:"eling", where:"The Morphology chapter, sections “Roots, bases, and affixes”, “Derivational morphology” and “Inflectional morphology”", note:"Look for how the book defines root, base and affix, and what it says about the order of derivation and inflection."}
+    {book:"eling", where:"The Morphology chapter, sections “Roots, bases, and affixes,” “Derivational morphology” and “Inflectional morphology”", note:"Look for how the book defines root, base and affix, and what it says about the order of derivation and inflection."}
    ]
   },
   /* ===================== LESSON 5 ===================== */
@@ -538,25 +546,26 @@ ICA.addUnit({
      "Describe a compound, name its head, and use stress to separate a compound from a phrase",
      "Explain conversion and give examples such as *to google* and *a must*",
      "Tell clipping, blending, acronyms and initialisms apart",
-     "Explain how a new word enters a dictionary, and compare English clipping with Japanese katakana clipping"
+     "Explain how a new word enters a dictionary, and compare English clipping with clipping in another language"
    ],
    learn:[
     {h:"Compounds", body:[
       {lead:"A compound is a word made by joining two words. *Toothbrush* is *tooth* + *brush*. *Bookshelf* is *book* + *shelf*."},
-      "A [[hew-compound|compound]] puts two or more roots (often free morphemes) together to make a new word. English has many types: noun + noun (*toothbrush*), adjective + noun (*blackboard*), verb + noun (*pickpocket*), noun + verb (*haircut*), and others. Noun + noun is the most common.",
+      "A [[hew-compound|compound]] puts two or more roots (often free morphemes) together to make a new word. English has many types: noun + noun (*toothbrush*), adjective + noun (*blackboard*), verb + noun (*pickpocket*), noun + verb (*babysit*), and others. Noun + noun is the most common.",
       "In most English compounds, the word on the **right** is the **head**. The head decides the class and the basic kind of thing. A *toothbrush* is a kind of *brush*, so it is a noun. A *blackboard* is a kind of *board*. The plural also goes on the head: *toothbrushes*, *blackboards*. A compound made from a phrase, such as *mother-in-law*, is an exception. Its head is the first word, so the plural is *mothers-in-law*.",
-      {table:[["Type","Examples","Head and class"],["noun + noun","toothbrush, bookshelf, bathroom","the second noun: a noun"],["adjective + noun","blackboard, greenhouse, high school","the noun: a noun"],["verb + noun","pickpocket, scarecrow","a noun (the compound as a whole)"],["noun + verb","haircut, sunrise","a noun"]]},
-      "Not every compound has a head that names its own kind. A *redhead* is a person with red hair, not a kind of head. A *pickpocket* is not a kind of pocket. These are compounds in which the meaning comes from the whole word.",
+      {table:[["Type","Examples","Head and class"],["noun + noun","toothbrush, bookshelf, bathroom","the second noun: a noun"],["adjective + noun","blackboard, greenhouse, high school","the noun: a noun"],["verb + noun","pickpocket, scarecrow","a noun (the compound as a whole)"],["noun + verb used as a noun","haircut, sunrise","a noun: here *cut* and *rise* are nouns (*a cut*, *a rise*)"],["noun + verb","babysit, sidestep","a verb"]]},
+      "In some compounds, the whole word is not a kind of the right-hand word. A *redhead* is a person with red hair, not a kind of head. A *pickpocket* is not a kind of pocket. These are compounds in which the meaning comes from the whole word.",
       {h:"Spelling and stress"},
       "Compounds are written in three ways: one word (*toothbrush*), with a hyphen (*mother-in-law*) or as two words (*ice cream, high school*). Writers and dictionaries do not agree on every one, so the spelling does not define a compound. **Stress** gives a better clue, as you saw in Unit 3: in most noun compounds the first part is stressed. A *ˈgreenhouse* is a compound. A *green ˈhouse* is a phrase.",
       "The meaning of a compound is not always the sum of its parts. A *butterfly* is not made of butter. A *honeymoon* is not a moon. A new compound is often easy to guess (*smartphone*), but an older one may have lost the link.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Compounding is very productive in Japanese. *Hondana* (本棚, “bookshelf”) is *hon* (“book”) + *tana* (“shelf”). The *t* of *tana* becomes *d* inside the compound, a sound change called *rendaku* (連濁). English compounds do not change sounds in this way, but the pattern of putting two nouns together is the same, and the head is on the right in both languages for most compounds."
     ]},
     {h:"Conversion: a new class with no change", body:[
       "Sometimes a word moves to a new class with no affix and no change of form. This is **[[hew-conversion|conversion]]** (also called *zero derivation*). The verb *google* comes from the company name. The noun *a must* comes from the modal verb *must*, as in *This book is a must*.",
       {table:[["From","To","Examples"],["noun → verb","verb","*to text, to email, to bottle, to chair a meeting, to google*"],["verb → noun","noun","*a run, a walk, a download, a guess*"],["adjective → verb","verb","*to empty, to clean, to open*"],["other → noun","noun","*a must, a maybe, the ups and downs*"]]},
-      "How do you know it is conversion and not a new word? The new class behaves in the new way. A noun that has become a verb takes verb endings: *emailed, emailing*. A verb that has become a noun takes a plural and can follow *a*: *two downloads*. The class test from Lesson 1 settles it.",
+      "How do you know the word has really changed class? The new class behaves in the new way. A noun that has become a verb takes verb endings: *emailed, emailing*. A verb that has become a noun takes a plural and can follow *a*: *two downloads*. The class test from Lesson 1 settles it.",
       {ex:"We will text you the time.       (verb: texted, texting)\nShe sent me a text.             (noun: two texts)\n\nPlease google the address.       (verb: googled, googling)\nThat meeting is a must.         (noun: musts)", label:"Worked example", mono:true},
       "Conversion is common in English because the language has so few endings. Many noun/verb pairs also change stress (*ˈrecord* and *reˈcord*, Unit 3), but many do not (*a ˈtext* and *to ˈtext*). Dictionaries now list *google* as a verb. The company name stays a trademark, written with a capital letter. People sometimes object to a new conversion, but this is a normal way for English to grow, and many words that people now use without a thought began this way, such as *to host* and *to access*.",
       {tip:"If a word is new and you cannot find it, try another class. A new verb may be an old noun, or the other way around. Look up the noun form in the dictionary, then ask whether the new use has verb or noun endings."}
@@ -564,18 +573,19 @@ ICA.addUnit({
     {h:"Clipping, blending and abbreviations", body:[
       "Three more ways of making new words work on the form of existing words.",
       {table:[["Process","What happens","Examples"],["[[hew-clipping|Clipping]]","Part of a word is cut off","*phone* (telephone), *exam, ad, lab, fridge, flu*"],["[[hew-blend|Blending]]","Parts of two words are joined, usually the start of one and the end of the other","*brunch* (breakfast + lunch), *smog* (smoke + fog), *motel* (motor + hotel)"],["[[hew-acronym|Acronym]]","Initial letters make a word that is said as a word","*NASA, laser, radar*"],["[[hew-initialism|Initialism]]","Initial letters are said one by one","*BBC, USB, FBI*"]]},
-      "**Clipping** has two types. A *back-clipping* removes the end (*exam* from *examination*). A *fore-clipping* removes the beginning (*phone* from *telephone*, *plane* from *airplane*). The clipped form is usually informal at first, and it may become standard.",
+      "**Clipping** has two main types. A *back-clipping* removes the end (*exam* from *examination*). A *fore-clipping* removes the beginning (*phone* from *telephone*, *plane* from *airplane*). Sometimes both ends go: *flu* (influenza), *fridge* (refrigerator). And sometimes both words of a phrase are clipped and the pieces joined: *sitcom* (situation comedy). Many books count this last kind as a blend. The clipped form is usually informal at first, and it may become standard.",
       "**Blending** is not the same as a compound. In a compound, both parts are whole words (*tooth* + *brush*). In a blend, at least one part is cut (*smoke* + *fog* gives *smog*). A blend takes sounds from both words but does not follow the morpheme boundaries. Some recent blends are *podcast* (from *iPod* and *broadcast*) and *Brexit* (from *British* and *exit*).",
-      "**Acronym or initialism?** Many people use *acronym* for both. A stricter use, common in linguistics and in many style guides, separates them. An *acronym* is said as a word: *NASA* /ˈnæsə/, and *laser*, which is now an ordinary word in lowercase. An *initialism* is said letter by letter: *B-B-C*. Some can be both: *FAQ* is said as letters or as *fack*. The stricter use is not universal, so you may see the broad use in other books.",
+      "**Acronym or initialism?** Many people use *acronym* for both. A stricter use, common in linguistics and in many style guides, separates them. An *acronym* is said as a word: *NASA* /ˈnæsə/, and *laser*, which is now an ordinary word in lowercase. An *initialism* is said letter by letter: *B-B-C*. Some can be both: *FAQ* is said as letters or as one word, /fæk/. The stricter use is not universal, so you may see the broad use in other books.",
       {fig:'<svg viewBox="0 0 340 292"><text x="170" y="18" text-anchor="middle">Six ways to make a new word</text><rect class="d-sage" x="8" y="30" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="52">compound</text><text x="110" y="52">tooth + brush → toothbrush</text><rect class="d-lup" x="8" y="74" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="96">clipping</text><text x="110" y="96">telephone → phone</text><rect class="d-gold" x="8" y="118" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="140">blend</text><text x="110" y="140">breakfast + lunch → brunch</text><rect class="d-rose" x="8" y="162" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="184">conversion</text><text x="110" y="184">text (noun) → to text (verb)</text><rect class="d-panel" x="8" y="206" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="228">acronym</text><text x="110" y="228">NASA: said as one word</text><rect class="d-panel" x="8" y="250" width="324" height="34" rx="8" stroke-width="2"/><text x="18" y="272">initialism</text><text x="110" y="272">BBC: said letter by letter</text></svg>', alt:"Six rows, each naming a way to make a new word with an example: compound, tooth plus brush gives toothbrush; clipping, telephone gives phone; blend, breakfast plus lunch gives brunch; conversion, text as a noun becomes to text as a verb; acronym, NASA said as one word; initialism, BBC said letter by letter.", cap:"Different processes work on different things: whole words, parts of words, a word’s class, or the first letters."},
       {h:"Other routes"},
       "A **back-formation** works backward from a longer word. The verb *edit* is usually described as formed from the noun *editor*, and *burgle* from *burglar*. Other words come from names (*sandwich*) or are borrowed from other languages (Unit 5, Lesson 5).",
       {h:"Compared with Japanese"},
-      "Japanese clips English-origin words very often, and the short forms are the normal ones. *Pasokon* (パソコン) comes from *pāsonaru konpyūtā*, “personal computer”. *Sumaho* (スマホ) comes from *sumātofon*, “smartphone”. *Konbini* (コンビニ) is a clipped *konbiniensu sutoa*, “convenience store”. *Terebi* (テレビ) is *terebijon*, “television”, and *rimokon* (リモコン) is “remote control”. Japanese clippings are often only three or four morae long.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese clips English-origin words very often, and the short forms are the normal ones. *Pasokon* (パソコン) comes from *pāsonaru konpyūtā*, “personal computer.” *Sumaho* (スマホ) comes from *sumātofon*, “smartphone.” *Konbini* (コンビニ) is a clipped *konbiniensu sutoa*, “convenience store.” *Terebi* (テレビ) is *terebijon*, “television,” and *rimokon* (リモコン) is “remote control.” Japanese clippings are often only three or four [[hew-mora|morae]] (timing beats) long. *Pasokon* and *rimokon* clip both words of a phrase and join the pieces, like English *sitcom*.",
       "English clips too (*phone, fridge, fax*), but it clips in its own way and often uses initials instead (*PC, TV*). So a Japanese clipping is a normal word-making process, the same kind of process as *phone*. It is not a mistake. Some Japanese short forms have no English equivalent, and Unit 5 returns to this."
     ]},
     {h:"How a word gets into a dictionary", body:[
-      "People often ask whether a new word is “real”. A dictionary does not make a word real. It records the words that people already use. Editors watch large collections of text, such as news, books, blogs and speech, and look for evidence.",
+      "People often ask whether a new word is “real.” A dictionary does not make a word real. It records the words that people already use. Editors watch large collections of text, such as news, books, blogs and speech, and look for evidence.",
       "They look for use that is **widespread** (by many writers and speakers, not one person), **sustained** (it lasts for years, not a few weeks) and **clear** (it has a meaning that readers can understand). When a word meets these tests, the editors write a definition and add examples. New editions or online updates add the entries. Dictionaries also use labels such as *informal* or *slang* to mark where the word is used.",
       {list:[
         "**A word that is not in a dictionary is not necessarily wrong.** It may be new, or rare, or too informal. A search of real English can show how common it is.",
@@ -618,8 +628,8 @@ ICA.addUnit({
       ["motel","motor + hotel","A blend of *motor* and *hotel*."]
     ]},
     M("e5u4-l5-x4","*This book is a must.* Why is *must* in this sentence an example of conversion?",1,[
-      ["Because *must* got a new ending.","There is no new ending. *Must* is spelled the same."],
-      ["Because *must* is normally a modal verb, and here it works as a noun with no change of form.","Right. It follows *a*, and it can take a plural (*musts*). The class has changed, and the form has not."],
+      ["Because *must* got a new ending that makes it a noun.","There is no new ending. *Must* is spelled the same."],
+      ["Here the modal *must* is used as a noun, with no change.","Right. It follows *a*, and it can take a plural (*musts*). The class has changed, and the form has not."],
       ["Because *must* is clipped from a longer word.","*Must* is not a clipping. It has not lost any letters."],
       ["Because *must* is a compound of two words.","There is only one root in *must*, so it is not a compound."]
     ]),
@@ -631,10 +641,10 @@ ICA.addUnit({
       "The ", {t:"toothbrush", flag:true, why:"*Tooth* + *brush*. A noun compound."}, " is next to the ", {t:"bookshelf", flag:true, why:"*Book* + *shelf*. A noun compound."}, " in the ", {t:"bathroom", flag:true, why:"*Bath* + *room*. A noun compound."}, ", but my ", {t:"brother", flag:false, why:"A single root. It has no smaller parts that make it up."}, " left his ", {t:"phone", flag:false, why:"A clipping of *telephone*, not a compound. It is one root."}, " on the ", {t:"table", flag:false, why:"A single root."}, "."
     ]},
     M("e5u4-l5-x7","Hana hears the word *hangry* (hungry + angry) and cannot find it in her small dictionary. What is the best conclusion?",2,[
-      ["It is not a real word, because the dictionary does not have it.","A dictionary records use. A small one may leave out informal or new words."],
+      ["It is not a real word, because a dictionary would list every word that people use.","A dictionary records use. A small one may leave out informal or new words."],
       ["It is a compound, so it must be written as two words.","It is a blend, not a compound. The parts are cut, and it is written as one word."],
-      ["It is probably a blend that is new or informal. She can check a larger dictionary or search real English to see how common it is.","Right. The evidence for a new word is its use, so real examples or a current dictionary are the next check."],
-      ["She should not use it in any situation.","Informal blends are fine in informal speech, with a label such as *informal*."]
+      ["It is probably a new, informal blend; check a bigger dictionary or real English.","Right. The evidence for a new word is its use, so real examples or a current dictionary are the next check."],
+      ["She should not use it in any situation, even with friends.","Informal blends are fine in informal speech, with a label such as *informal*."]
     ]),
     {id:"e5u4-l5-x8", type:"explain", q:"Toby, who taught English in the Japanese countryside for two years and now studies Japanese linguistics, is asked by a former student: “My teacher said never to use a brand name as a verb. Is *to google* really English?” Explain what Toby could say.", size:"3–5 sentences", prompt:"Toby could say: …", hint:"Name the process, give a test, and say what a dictionary does.", model:"Yes, it is English. It is an example of conversion: a word that was a name (and a noun) is used as a verb, with no change in form. You can tell it is a real verb because it takes verb endings (*googled, googling*). Dictionaries record words that many people use over time, and several now list *google* as a verb, though the company name stays a trademark. Her teacher may mean that it can sound informal in formal writing, and in careful writing *search* is an alternative. English has done this for a long time with words like *to host* and *to text*.", points:["Names the process as conversion (a name or noun used as a verb)", "Gives evidence that it behaves like a verb (googled, googling)", "Says that dictionaries record use over time, not permission", "Notes that register matters, such as informal vs formal writing"]}
    ],
@@ -644,21 +654,22 @@ ICA.addUnit({
      {t:"Check real usage: google, text and download", how:[
        "Open COCA at english-corpora.org and sign in. Search for *google*, and use the part-of-speech (POS) list on the search page to choose verb. Note the verb forms you find (*googled, googling, googles*).",
        "Search for *text* twice: once with verb chosen in the POS list, and once with noun chosen. Compare the first ten example lines for each.",
+       "Search for *download* twice, as a noun and as a verb, and compare the first ten lines.",
        "Look up the same three words in the Cambridge Dictionary or Merriam-Webster. Does the dictionary list each class?",
        "Write two sentences on what the evidence says about conversion."
-     ], write:"google as a verb… text noun and verb… The dictionary shows… What the evidence says…"},
+     ], write:"google as a verb… text noun and verb… download noun and verb… The dictionary shows… What the evidence says…"},
      {t:"Sort ten new words", how:[
        "Collect ten words or short forms that you met recently: from news, social media, school or work. Try *podcast, selfie, hangry, WFH, to DM* or your own.",
        "For each, decide how it was made: compound, clipping, blend, conversion, acronym or initialism. Write the longer form if there is one.",
        "Check two of them in a dictionary and note the label (*informal*, *slang* or none)."
      ], write:"Word… process… longer form… dictionary label…"},
-     {t:"Japanese clippings", how:[
-       "Write eight katakana words that you know from English, such as *pasokon, sumaho, konbini, terebi, rimokon*.",
-       "For each, write the full English phrase it comes from, and the English short form, if there is one (*PC, TV, remote*).",
-       "Count the morae in each Japanese clipping. Write one sentence on what you notice."
-     ], write:"Katakana word… full phrase… English short form… morae… What I notice…"}
+     {t:"Short forms and their full forms", how:[
+       "Write eight short forms from English or from your first language (*phone, fridge, ad, flu*…; Japanese speakers can use *pasokon, sumaho, konbini*…).",
+       "For each, write the full form, and say how it was shortened: the end cut, the start cut, both ends cut, or pieces of two words joined.",
+       "Write one sentence on what you notice."
+     ], write:"Short form… full form… how it was shortened… What I notice…"}
     ],
-    proof:"A short table of COCA results for three words, with notes on conversion. Ten words sorted by process with dictionary labels. Eight Japanese clippings with their full forms."
+    proof:"A short table of COCA results for three words, with notes on conversion. Ten words sorted by process with dictionary labels. Eight short forms with their full forms."
    },
    read:[
     {book:"eling", where:"The Morphology chapter, section “Compounding”; and the Historical Linguistics chapter, section “Lexical change”", note:"Look for how the book describes compounds and heads, and how new words enter a language."}
@@ -668,22 +679,22 @@ ICA.addUnit({
   checkpoint:["e5u4-q03","e5u4-q07","e5u4-q12","e5u4-q16","e5u4-q22","e5u4-q25","e5u4-q31","e5u4-q34","e5u4-q36","e5u4-q39","e5u4-q43","e5u4-q44"],
   cpBank:[
    Q("e5u4-cp01","e5u4-l1",1,"Which statement about word classes is correct?",2,[
-     ["A word belongs to one class forever, whatever sentence it is in.","Many words belong to several classes. *Light* can be a noun, a verb or an adjective."],
+     ["A word belongs to one class forever, whatever sentence or phrase it is in.","Many words belong to several classes. *Light* can be a noun, a verb or an adjective."],
      ["A word’s class is decided by its meaning alone.","Meaning is only a clue. *Destruction* names an event but behaves as a noun."],
-     ["A word’s class is decided by how it behaves: the forms it takes and the job it does in a phrase.","Right. This is why form tests and function tests are used."],
+     ["A word’s class is decided by its forms and the job it does in a phrase.","Right. This is why form tests and function tests are used."],
      ["A word’s class is decided by its spelling.","Spelling can help with endings, but *friendly* ends in *-ly* and is an adjective."]]),
-   Q("e5u4-cp02","e5u4-l1",2,"In “They will walk home”, which test shows that *walk* is a verb?",1,[
-     ["It follows *the*.","*The walk* would make it a noun. Here it follows *will*."],
-     ["It follows *will* and has verb forms (*walks, walked*).","Right. A word after a modal such as *will* in this way is a verb."],
-     ["It names an action.","Meaning is not the test. *A walk* also names an action but is a noun."],
-     ["It ends in *k*.","Spelling does not decide class."]]),
+   Q("e5u4-cp02","e5u4-l1",2,"In “They will walk home,” which test shows that *walk* is a verb?",1,[
+     ["It follows *the*, like a noun.","*The walk* would make it a noun. Here it follows *will*."],
+     ["It follows *will* and has verb forms.","Right. A word after a modal such as *will* in this way is a verb."],
+     ["It names an action that happens.","Meaning is not the test. *A walk* also names an action but is a noun."],
+     ["It ends in *-k*, like many verbs.","Spelling does not decide class."]]),
    Q("e5u4-cp03","e5u4-l2",1,"Which pair of words shows a mass noun and a count noun?",3,[
-     ["quickly and slowly","Both are adverbs."],
-     ["happy and sad","Both are adjectives."],
-     ["run and walk","Both are verbs in this use."],
+     ["chair and table","Both are count nouns: *two chairs, two tables*."],
+     ["rice and advice","Both are mass nouns: *much rice, some advice*."],
+     ["student and book","Both are count nouns: *three students, many books*."],
      ["information and idea","Right. *Information* is mass (no plural: *much information*), and *idea* is count (*two ideas*)."]]),
    Q("e5u4-cp04","e5u4-l2",3,"Kaito writes: “She speaks English very good.” What is the best correction and reason?",0,[
-     ["*Very well*, because *well* is the adverb that changes the verb *speaks*.","Right. *Good* is an adjective and describes a noun, as in *good English*."],
+     ["*Very well*: the verb *speaks* needs the adverb *well*.","Right. *Good* is an adjective and describes a noun, as in *good English*."],
      ["*Very goodly*, because adverbs end in *-ly*.","There is no standard adverb *goodly*, so the *-ly* habit does not help here."],
      ["No change. *Good* works as an adverb in all writing.","In informal speech it is common, but writing should use *well*."],
      ["*Very goods*, because the word needs a plural.","*Goods* is a noun meaning products. It does not fit here."]]),
@@ -694,18 +705,18 @@ ICA.addUnit({
      ["is","An auxiliary or main verb. Here *is* links the subject to *mine*."]]),
    Q("e5u4-cp06","e5u4-l3",3,"A learner writes “Did you went to the market?” Which explanation is best?",1,[
      ["The learner should use *do* instead of *did*.","*Did* is correct as the helper. The error is elsewhere in the sentence."],
-     ["After *did*, the main verb must be the base form: *Did you go to the market?*","Right. With *do*-support the helper carries the tense, so the main verb goes back to *go*."],
+     ["After *did*, the main verb must be the base form: *go*.","Right. With *do*-support the helper carries the tense, so the main verb goes back to *go*."],
      ["The word *the* must be removed.","*The market* is correct."],
-     ["The sentence is correct in standard English.","*Did you went* is not standard."]]),
+     ["The sentence is correct in standard English, because *went* shows the past.","*Did you went* is not standard."]]),
    Q("e5u4-cp07","e5u4-l4",2,"What is the root of *unforgettable*?",3,[
      ["*un-*","This is a prefix. It is bound."],
      ["*-able*","This is a suffix. It is bound."],
      ["*forgettable*","This is a base, an intermediate form. It is not the root."],
      ["*forget*","Right. The root is the core morpheme with no affixes: *un- + forget + -able*."]]),
    Q("e5u4-cp08","e5u4-l4",3,"Mei says: “The *-er* in *taller* and the *-er* in *teacher* are the same, so they do the same job.” What is the best reply?",2,[
-     ["She is right. Both make a new word.","Only one of them does."],
-     ["She is right. Both are comparisons.","Only *taller* is a comparison."],
-     ["The spelling is the same, but they are different morphemes: *taller* is inflection, and *teacher* is derivation.","Right. *Taller* is the same adjective in comparative form. *Teacher* is a new noun."],
+     ["She is right. Both make a new word from the base, with a new meaning.","Only one of them does."],
+     ["She is right. Both compare two people or things.","Only *taller* is a comparison."],
+     ["They differ: inflection in *taller*, derivation in *teacher*.","Right. *Taller* is the same adjective in comparative form. *Teacher* is a new noun."],
      ["She is wrong. Neither is a morpheme.","Both are bound morphemes."]]),
    Q("e5u4-cp09","e5u4-l4",2,"Which word keeps the stress on the same syllable as its base?",0,[
      ["*happiness* (from *happy*)","Right. *-ness* does not move the stress: ˈhappy, ˈhappiness."],
@@ -718,15 +729,15 @@ ICA.addUnit({
      ["*toothbrush*","This is a compound of two whole words."],
      ["*BBC*","This is an initialism."]]),
    Q("e5u4-cp11","e5u4-l5",2,"Why is the verb in “Please email me” an example of conversion?",2,[
-     ["It has a new suffix.","There is no new suffix. The form is the same as the noun."],
+     ["It has a new suffix that makes the noun *email* into a verb.","There is no new suffix. The form is the same as the noun."],
      ["It is shortened from a longer word.","That would be clipping. *Email* is not a shortened verb."],
-     ["It is the noun *email* used as a verb with no change of form, and it takes verb endings (*emailed*).","Right. The class changes, and the form does not."],
+     ["The noun *email* is used as a verb with no change of form.","Right. The class changes, and the form does not."],
      ["It joins two words, *e* and *mail*.","It does come from *electronic mail*, but the change here is class, not compounding."]]),
-   Q("e5u4-cp12","e5u4-l5",3,"A learner notices that Japanese *sumaho* and English *phone* are both short forms. What is the best description?",1,[
-     ["Both are blends of two words.","Each is a cut form of one longer word or phrase, so they are clippings."],
-     ["Both are clippings: parts of a longer form (*sumātofon*, *telephone*) were cut.","Right. The processes are similar, though the languages cut the words in different places."],
+   Q("e5u4-cp12","e5u4-l5",3,"Japanese *terebi* is a short form of *terebijon* (“television”). English *phone* is a short form of *telephone*. What is the best description of both?",1,[
+     ["Both are blends that join parts of two words.","Each is a cut form of one longer word or phrase, so they are clippings."],
+     ["Both are clippings: part of a longer form was cut.","Right. The processes are similar, though the languages cut the words in different places."],
      ["Only the Japanese one is a real word.","Both are normal words in their languages."],
-     ["Both are acronyms.","Neither is made from the first letters of a phrase."]])
+     ["Both are acronyms made from first letters.","Neither is made from the first letters of a phrase."]])
   ],
   codex:[
    {id:"word-classes-english", title:"Word classes (parts of speech) in English", aka:["parts of speech","lexical categories","form and function tests"], tags:["grammar","word classes"],
@@ -735,7 +746,7 @@ ICA.addUnit({
      starter:[
       "A **word class**, also called a **part of speech**, is a group of words that behave in the same way in sentences. The main open classes are nouns, verbs, adjectives and adverbs. The smaller closed classes are determiners, pronouns, prepositions, conjunctions and auxiliary verbs.",
       "School definitions use meaning: a noun is a person, place or thing, and a verb is an action. These are rough guides. They fail for *destruction* (a noun that names an event), *Tuesday* (a noun that names a time) and *seem* (a verb with no action).",
-      "Grammar uses **behavior** instead. A noun can follow *the*, can be a subject and usually has a plural. A verb has forms such as *walk, walks, walked, walking* and can follow *will* or *to*. An adjective can come before a noun or after *be*, and many take *-er* and *-est*. An adverb changes a verb, an adjective, another adverb or a whole clause.",
+      "Grammar uses **behavior** instead. A noun can follow *the*, can be a subject and usually has a plural. A verb has forms such as *walk, walks, walked, walking* and can follow *will* or infinitive *to*. An adjective can come before a noun or after *be*, and many take *-er* and *-est*. An adverb changes a verb, an adjective, another adverb or a whole clause.",
       "The same spelling can belong to different classes in different sentences. *Light* is a noun in *the light*, a verb in *light the candle* and an adjective in *a light bag*. Check the class in the sentence you have, not in the word alone.",
       {key:"Class is behavior, not meaning. Use a form test and a function test together."}
      ],
@@ -761,14 +772,14 @@ ICA.addUnit({
      starter:[
       "An **adjective** says something about a noun: *a tall man, The man is tall.* An **adverb** changes a verb, an adjective, another adverb or a whole clause: *runs quickly, very tall, Probably it will rain.*",
       "Many adverbs end in *-ly* (*quickly, carefully*). But some adjectives end in *-ly* too: *friendly, lovely, lonely, elderly*. The adverb *friendlily* is very rare. To express the idea, say *in a friendly way*.",
-      "Some words are both: *fast* (*a fast car, She drives fast*), *hard* (*a hard test, He works hard*), *early* and *late*. Do not add *-ly* to these. And note that *hardly* and *lately* are different words: *hardly* means “almost not”, and *lately* means “recently”.",
+      "Some words are both: *fast* (*a fast car, She drives fast*), *hard* (*a hard test, He works hard*), *early* and *late*. Do not add *-ly* to these. And note that *hardly* and *lately* are different words: *hardly* means “almost not,” and *lately* means “recently.”",
       "*Good* is an adjective (*a good player*). Its adverb is *well* (*She plays well*). *Well* is also an adjective meaning “healthy” (*I don’t feel well*).",
       {key:"The ending -ly is a clue, not a test. Ask what the word changes."}
      ],
      builder:[
       "A **gradable** adjective names a quality that has degrees. It can follow *very* and can be compared: *very tall, taller, the tallest*. A non-gradable adjective names a yes-or-no quality: *dead, wooden, Japanese, daily*. Gradable adjectives take *-er/-est* if short and *more/most* if long. Two-syllable adjectives vary (*happier, more careful*).",
       {table:[["Word","Adjective","Adverb","Warning"],["fast","a fast car","drives fast","no *fastly*"],["hard","a hard test","works hard","*hardly* = barely"],["late","a late bus","arrived late","*lately* = recently"],["well","I am well (healthy)","plays well","adverb of *good*"],["early","an early train","left early","ends in *-ly*, both classes"]]},
-      "Pairs like *high/highly* and *near/nearly* have different meanings. *She jumped high* is about height. *A highly paid job* means “very well paid”. *It is nearly noon* means “almost noon”. When both forms exist, expect different meanings and check a dictionary.",
+      "Pairs like *high/highly* and *near/nearly* have different meanings. *She jumped high* is about height. *A highly paid job* means “very well paid.” *It is nearly noon* means “almost noon.” When both forms exist, expect different meanings and check a dictionary.",
       "Learners confuse *-ing* and *-ed* adjectives: *The film is boring* (it causes boredom), *I am bored* (I feel it). The *-ing* form describes the cause, and the *-ed* form describes the person who feels.",
       "The adverb class is the most mixed. Manner (*slowly*), time (*soon*), place (*here*), frequency (*often*), degree (*very*) and sentence adverbs (*probably, however*) all differ in behavior. Grammarians have called it a catch-all class for this reason."
      ],
@@ -796,10 +807,10 @@ ICA.addUnit({
       "A coordinating conjunction (*and, but, or*) joins equal parts and must stand between them. A subordinating conjunction (*because, although, if*) starts a dependent clause that can often move to the front. A learner error is to use both: *Although it rained, but we went out.*",
       {table:[["Property (NICE)","Auxiliary: can","Main verb: like"],["Negation: add *n’t*","can’t","doesn’t like"],["Inversion: question","Can she swim?","Does she like it?"],["Code: stands for the verb phrase","so can he","so does he"],["Emphasis","She CAN swim","She DOES like it"]]},
       "*Be* and *have* work as auxiliaries (*She is working, She has finished*) and as main verbs (*She is tired, She has a car*). Modal verbs (*can, could, may, might, will, would, shall, should, must*) have no *-s* form and take the base verb.",
-      "Compared with Japanese: Japanese has no articles, so a noun such as *hon* can mean “a book”, “the book” or “books”. Japanese particles follow the noun, and one particle can match several English prepositions (*ni* is “to” and “in”). Negation is part of the Japanese verb (*tabenai*), so English *do*-support is new."
+      "Compared with Japanese (optional): Japanese has no articles, so a noun such as *hon* can mean “a book,” “the book” or “books.” Japanese particles follow the noun, and one particle can match several English prepositions (*ni* is “to” and “in”). Negation is part of the Japanese verb (*tabenai*), so English *do*-support is new."
      ],
      pro:[
-      "The Cambridge Grammar of the English Language uses the term *determinative* for the class and *determiner* for the function. It also includes words such as *after* and *before* among the prepositions, even when a clause follows (*after we ate*), where traditional grammars use the term subordinating conjunction. This is one modern analysis, and many teaching grammars and dictionaries keep the traditional label. It shows that class lists depend on the analysis.",
+      "*The Cambridge Grammar of the English Language* uses the term *determinative* for the class and *determiner* for the function. It also includes words such as *after* and *before* among the prepositions, even when a clause follows (*after we ate*), where traditional grammars use the term subordinating conjunction. This is one modern analysis, and many teaching grammars and dictionaries keep the traditional label. It shows that class lists depend on the analysis.",
       "The NICE properties (Negation, Inversion, Code, Emphasis) are the standard test for auxiliaries. The auxiliary *do* is a late development: *do*-support spread through Early Modern English, and it is now the way to form questions and negatives with main verbs. Earlier English could say *Know you him?* Modern English cannot.",
       "The articles come from older words. The indefinite *a(n)* comes from the Old English word for *one*, and *the* comes from a demonstrative. This is typical of closed classes: their members often come from older content or demonstrative words by a long process of change. New members are rare because that process is slow.",
       "Some forms are ambiguous between classes: *that* is a determiner (*that book*), a pronoun (*I like that*), a conjunction (*I know that she left*) and a relative word (*the book that I read*). Dictionaries give each use its own label. A teacher should show learners the frame for each use."
@@ -830,7 +841,7 @@ ICA.addUnit({
       "Productivity measures how freely an affix makes new words. *-ness* and *un-* are highly productive. *-th* (as in *warmth, growth*) is not: speakers rarely make new words with it. Productivity is a matter of degree. Latinate suffixes such as *-ity* tend to attach to Latinate bases, while native suffixes such as *-ness* are more open, and this explains why some adjectives take only one.",
       "Complex words can have structural ambiguity. *Unlockable* can be *[un-lock]-able* (“able to be unlocked”) or *un-[lockable]* (“not able to be locked”). The Essentials of Linguistics chapter shows how to draw trees to represent these differences. Morpheme boundaries and meanings must be examined together, which is why a list of letters is not enough."
      ]},
-    related:["word-classes-english","compounds-conversion-new-words"], read:[{book:"eling", where:"The Morphology chapter, sections “Roots, bases, and affixes”, “Derivational morphology” and “Inflectional morphology”"}],
+    related:["word-classes-english","compounds-conversion-new-words"], read:[{book:"eling", where:"The Morphology chapter, sections “Roots, bases, and affixes,” “Derivational morphology” and “Inflectional morphology”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},
 
    {id:"compounds-conversion-new-words", title:"Compounds, conversion and new words", aka:["word formation","clipping and blending","acronyms and initialisms","how words enter dictionaries"], tags:["morphology","vocabulary","new words"],
@@ -864,7 +875,7 @@ ICA.addUnit({
    {id:"hew-open-class", term:"Open class", def:"A word class that takes new members easily: nouns, verbs, adjectives and adverbs.", codex:"word-classes-english"},
    {id:"hew-closed-class", term:"Closed class", def:"A word class with few members that almost never takes new ones: determiners, pronouns, prepositions, conjunctions and auxiliary verbs.", codex:"word-classes-english"},
    {id:"hew-noun", term:"Noun", def:"A word that can follow *the* or *a*, head a noun phrase and be a subject. Most nouns have a plural.", codex:"word-classes-english"},
-   {id:"hew-verb", term:"Verb", def:"A word that has forms such as *walk, walks, walked, walking*, can follow *will* or *to*, and is the core of a clause.", codex:"word-classes-english"},
+   {id:"hew-verb", term:"Verb", def:"A word that has forms such as *walk, walks, walked, walking*, can follow *will* or infinitive *to*, and is the core of a clause.", codex:"word-classes-english"},
    {id:"hew-adjective", term:"Adjective", def:"A word that describes a noun. It can come before a noun or after *be*, and many take *-er/-est*.", codex:"adjectives-adverbs-english"},
    {id:"hew-adverb", term:"Adverb", def:"A word that changes a verb, an adjective, another adverb or a whole clause. Many end in *-ly*, but the ending is not a test.", codex:"adjectives-adverbs-english"},
    {id:"hew-count-noun", term:"Count noun", def:"A noun that can be counted and has a plural, such as *chair* or *idea*.", codex:"adjectives-adverbs-english"},
@@ -897,15 +908,15 @@ ICA.addUnit({
      ["A group of words that begin with the same letter","The first letter has nothing to do with class."]]),
    Q("e5u4-q02","e5u4-l1",1,"What is wrong with the school definition “a noun is a person, place or thing”?",2,[
      ["It is completely false, and no noun names a person, place or thing.","It describes the typical nouns well. The problem is that it does not cover every noun."],
-     ["It applies only to proper nouns.","It was meant for all nouns, and it fails for many of them."],
-     ["It fails for nouns such as *destruction* and *Tuesday*, which are nouns but name an event and a time.","Right. These words behave like nouns, so behavior is the test."],
+     ["It applies only to proper nouns, such as *Paris*.","It was meant for all nouns, and it fails for many of them."],
+     ["It fails for nouns such as *destruction* and *Tuesday*.","Right. *Destruction* names an event and *Tuesday* a time, but both behave like nouns, so behavior is the test."],
      ["It is correct, but only in written English.","Class is the same in speech and in writing."]]),
    Q("e5u4-q03","e5u4-l1",1,"Which is a **function test** for a noun?",0,[
-     ["It can follow *the* or *a* and be the subject of a sentence.","Right. This is where a noun can go and what it does."],
-     ["It ends in *-ing*.","An ending is a clue to form, and many nouns do not have this ending."],
-     ["It names a person.","This is meaning, not behavior."],
-     ["It has four letters.","Length has nothing to do with class."]]),
-   Q("e5u4-q04","e5u4-l1",2,"In “We took a walk”, which class is *walk*?",1,[
+     ["It can follow *the* and be a subject.","Right. This is where a noun can go and what it does."],
+     ["It ends in a noun suffix such as *-ness*.","An ending is a clue to form, not a function test, and many nouns do not have it."],
+     ["It names a person, place or thing.","This is meaning, not behavior."],
+     ["It can take *-er* and *-est*.","*-Er* and *-est* are adjective endings (*taller, tallest*), not a noun test."]]),
+   Q("e5u4-q04","e5u4-l1",2,"In “We took a walk,” which class is *walk*?",1,[
      ["Verb","*Walk* follows *a* and has a plural (*walks*, as in *two walks*), so it behaves as a noun."],
      ["Noun","Right. It names an action but behaves like a noun."],
      ["Adjective","It does not describe a noun here."],
@@ -913,28 +924,28 @@ ICA.addUnit({
    Q("e5u4-q05","e5u4-l1",2,"*Seem* names no action. Why is it a verb?",3,[
      ["Because it is a short word.","Length does not decide class."],
      ["Because it is an action word in disguise.","*Seem* names no action, so the definition does not help."],
-     ["Because dictionaries say so, and there is no other reason.","Dictionaries follow the evidence of behavior."],
-     ["Because it has verb forms (*seems, seemed*) and follows *will* (*will seem*).","Right. Form and function show the class."]]),
+     ["Because dictionaries label it a verb, and there is no other reason.","Dictionaries follow the evidence of behavior."],
+     ["It has verb forms (*seems, seemed*) and follows *will*.","Right. Form and function show the class."]]),
    Q("e5u4-q06","e5u4-l1",2,"Which group contains only closed-class words?",0,[
      ["the, of, because, can","Right. A determiner, a preposition, a conjunction and an auxiliary. All are closed classes."],
      ["table, run, happy, slowly","A noun, a verb, an adjective and an adverb. These are open classes."],
      ["the, run, in, happy","*Run* and *happy* are open-class words."],
      ["she, idea, and, quick","*Idea* and *quick* are open-class words."]]),
    Q("e5u4-q07","e5u4-l1",3,"Mei says: “*Information* has no plural, so it is not a noun.” Which reply is best?",2,[
-     ["She is right, because every noun needs a plural.","Many nouns have no plural, such as *advice* and *rice*."],
+     ["She is right, because every noun needs a plural form such as *-s*.","Many nouns have no plural, such as *advice* and *rice*."],
      ["She is right, because it does not name a thing.","Meaning is not the test."],
-     ["It is a noun, because it passes the function test: it follows *the* or *this* and can be a subject. The plural test is one clue, not a rule for all nouns.","Right. No single test works for every word."],
+     ["It is a noun: it follows *the* and can be a subject.","Right. No single test works for every word."],
      ["It is an adjective, because it has no plural.","It does not describe a noun and cannot follow *very*."]]),
    Q("e5u4-q08","e5u4-l1",3,"Kenji looks up *round* and sees three entries: adjective, noun and verb. He says the dictionary is confused. What is the best reply?",1,[
      ["He is right, and the dictionary should have only one class.","Many words belong to several classes, and a good dictionary lists each."],
-     ["The dictionary is correct: *round* is used in three ways (*a round table, a round of drinks, to round a corner*), and class depends on the sentence.","Right. Check the use in the sentence you have."],
-     ["Only the first entry is correct.","All three uses are real."],
+     ["The dictionary is right: class depends on how *round* is used in the sentence.","Right. *A round table, a round of drinks, to round a corner*: check the use in the sentence you have."],
+     ["Only the first entry is correct; the others are rare uses.","All three uses are real."],
      ["The dictionary has made an error that real examples would remove.","Real examples would confirm that all three uses are common."]]),
    Q("e5u4-q09","e5u4-l1",3,"Two grammar books give different lists of word classes. One treats pronouns as a kind of noun, and the other lists them separately. What explains this?",3,[
-     ["One book has made an error.","Both can be correct, because they make different choices."],
+     ["One book has made an error that an editor missed.","Both can be correct, because they make different choices."],
      ["Pronouns behave differently in different books.","Pronouns behave in the same way. The books group them differently."],
      ["English has changed between the two books.","The difference is in analysis, not in the language."],
-     ["The same tests apply, but the books draw the boundaries of the classes in different ways.","Right. Grouping is a choice about where to draw the line, and the evidence is the same."]]),
+     ["The books draw the class boundaries in different ways.","Right. Grouping is a choice about where to draw the line, and the evidence is the same."]]),
 
    /* ---- Lesson 2: the big four ---- */
    Q("e5u4-q10","e5u4-l2",1,"Which of these is a **mass noun**?",2,[
@@ -953,14 +964,14 @@ ICA.addUnit({
      ["friendly","An adjective in normal use. The adverb *friendlily* is very rare, so people say *in a friendly way*."],
      ["careful","An adjective. The adverb is *carefully*."]]),
    Q("e5u4-q13","e5u4-l2",2,"What is the difference between “He works hard” and “He hardly works”?",1,[
-     ["There is no difference.","The two sentences have almost opposite meanings."],
-     ["The first says he works with great effort. The second says he works very little.","Right. *Hardly* is not the adverb of *hard*. It means “almost not”."],
+     ["There is no difference in meaning.","The two sentences have almost opposite meanings."],
+     ["The first means great effort; the second means very little work.","Right. *Hardly* is not the adverb of *hard*. It means “almost not.”"],
      ["The first is formal and the second is informal.","The difference is in meaning, not in register."],
      ["The first uses an adjective and the second uses a noun.","Both words are adverbs here."]]),
    Q("e5u4-q14","e5u4-l2",2,"What is the usual adverb for the adjective *good*?",2,[
      ["goodly","There is no ordinary modern adverb *goodly*."],
      ["goodness","This is a noun formed from *good*."],
-     ["well","Right. *She plays well.* (*Well* can also be an adjective meaning “healthy”.)"],
+     ["well","Right. *She plays well.* (*Well* can also be an adjective meaning “healthy.”)"],
      ["gooder","This is not a standard comparative form. The comparative of *good* is *better*."]]),
    Q("e5u4-q15","e5u4-l2",2,"Which sentence is correct?",3,[
      ["“The lesson was bored, so I was boring.”","The two forms are swapped. The cause is *boring*, and the person who feels is *bored*."],
@@ -968,19 +979,19 @@ ICA.addUnit({
      ["“The news was surprised.”","The news causes surprise, so it is *surprising*."],
      ["“The film was boring, so I was bored.”","Right. The *-ing* form describes the cause, and the *-ed* form describes the person who feels."]]),
    Q("e5u4-q16","e5u4-l2",3,"Mei writes “He ran quick.” She says: “*Fast* has no *-ly*, so *quick* should work too.” What is the best reply?",1,[
-     ["She is right. Any adjective can act as an adverb.","*Fast* is a special case that is both. *Quick* is an adjective in standard English."],
-     ["*Fast* is both an adjective and an adverb, but *quick* is an adjective only. The adverb is *quickly* (or *fast*).","Right. *Fast* is an exception, so it is not a pattern to copy."],
-     ["She is wrong because adverbs must end in *-ly*.","*Fast*, *hard* and *early* are adverbs without *-ly*."],
-     ["Both forms are equally standard.","Standard English uses *quickly* or *fast* here."]]),
+     ["She is right. Any adjective can act as an adverb.","*Fast* is a special case that is both. As an adverb, *quick* is informal (*Come quick!*)."],
+     ["*Fast* is both; *quick* is mainly an adjective, so use *quickly*.","Right. *Fast* is an exception, so it is not a pattern to copy. As an adverb (*Come quick!*), *quick* is informal."],
+     ["She is wrong, because every adverb must end in *-ly*.","*Fast*, *hard* and *late* are adverbs without *-ly*."],
+     ["Both forms are equally standard in formal writing.","Standard English uses *quickly* or *fast* here."]]),
    Q("e5u4-q17","e5u4-l2",3,"A learner asks whether *lovely* is an adverb, because it ends in *-ly*. Which check is best?",0,[
-     ["See what it describes and how it behaves: *a lovely day* (before a noun) and *The day is lovely* (after *be*). It is an adjective.","Right. Position and function decide, and the ending does not."],
-     ["Count the letters.","Length has nothing to do with class."],
+     ["Test its behavior: *a lovely day*, *The day is lovely*.","Right. It goes before a noun and after *be*, so it is an adjective. Position and function decide, and the ending does not."],
+     ["Count its letters and syllables.","Length has nothing to do with class."],
      ["Check if it ends in *-ly*. If it does, it is an adverb.","Many *-ly* words are adjectives (*friendly, lonely, lovely*)."],
-     ["Translate it into the learner’s language.","Translation can mislead. The tests are about English behavior."]]),
+     ["Translate it into the learner’s first language and compare.","Translation can mislead. The tests are about English behavior."]]),
    Q("e5u4-q18","e5u4-l2",3,"Why have grammarians called the adverb class a catch-all?",2,[
      ["Because it has more words than any other class.","Nouns are a larger class. The problem is the variety of the words."],
-     ["Because every adverb ends in *-ly*.","Many do not (*soon, here, very, never*)."],
-     ["Because it holds many words that behave in very different ways (manner, time, place, degree, sentence adverbs).","Right. Traditional grammars put there words that did not fit another class."],
+     ["Because every adverb ends in *-ly*, whatever it means.","Many do not (*soon, here, very, never*)."],
+     ["Because its members behave in very different ways.","Right. Manner, time, place and degree words all sit here. Traditional grammars put words that did not fit another class into it."],
      ["Because adverbs can be used in place of any other word.","They cannot. They have their own jobs."]]),
 
    /* ---- Lesson 3: the small words ---- */
@@ -995,47 +1006,47 @@ ICA.addUnit({
      ["myself","A reflexive pronoun."],
      ["mine","Right. It stands alone and replaces a noun phrase: *The book is mine.*"]]),
    Q("e5u4-q21","e5u4-l3",1,"What does a preposition do?",1,[
-     ["It replaces a noun phrase.","That is the job of a pronoun."],
-     ["It forms a phrase with a noun phrase and shows a relation such as place or time.","Right. *In the box* and *after lunch* are examples."],
+     ["It replaces a whole noun phrase.","That is the job of a pronoun."],
+     ["It forms a phrase with a noun phrase and shows a relation.","Right. *In the box* and *after lunch* are examples."],
      ["It helps a main verb to form a question.","That is the job of an auxiliary verb."],
-     ["It tells us how much of something there is.","That is the job of a quantity determiner such as *some* or *many*."]]),
+     ["It tells us how much of something there is, as *some* does.","That is the job of a quantity determiner such as *some* or *many*."]]),
    Q("e5u4-q22","e5u4-l3",2,"Which sentence contains a **subordinating** conjunction?",2,[
      ["“We bought tea and coffee.”","*And* is coordinating. It joins two nouns of equal rank."],
      ["“She was tired, but she kept working.”","*But* is coordinating. It joins two clauses of equal rank."],
      ["“We left because it was late.”","Right. *Because* starts a dependent clause, which can move: *Because it was late, we left.*"],
      ["“Do you want tea or juice?”","*Or* is coordinating."]]),
    Q("e5u4-q23","e5u4-l3",2,"Which sentence shows that *can* is an auxiliary verb?",0,[
-     ["“Can she swim?” (it moves before the subject with no *do*)","Right. Inversion without *do* is an auxiliary property."],
-     ["“She swims every day.”","This shows a main verb with an *-s* form."],
-     ["“She is a good swimmer.”","This has no *can*."],
-     ["“Swimming is healthy.”","This shows *swimming* as a noun use. It has no *can*."]]),
+     ["“Can she swim?”","Right. *Can* moves before the subject with no *do*."],
+     ["“Does she swim?”","Here *do* does the inversion. This shows *do*-support, not an auxiliary *can*."],
+     ["“She opened a can.”","Here *can* is a noun (a metal container), not a verb."],
+     ["“She swims every day.”","This shows a main verb with an *-s* form, and it has no *can*."]]),
    Q("e5u4-q24","e5u4-l3",2,"Which of these is a **modal** verb?",3,[
      ["be","An auxiliary, but not a modal."],
      ["have","An auxiliary and a main verb, but not a modal."],
      ["do","An auxiliary that helps in *do*-support. It is not a modal."],
      ["must","Right. Modals such as *can, will, must* have no *-s* form and take the base verb."]]),
    Q("e5u4-q25","e5u4-l3",3,"Ana writes “She don’t like tea.” Which explanation is best?",1,[
-     ["*Don’t* should be *doesn’t* because the main verb *like* needs an *-s*.","The main verb after *do* stays in its base form. It is the auxiliary that changes."],
-     ["With *she*, the auxiliary must be *does*: *She doesn’t like tea*. The main verb stays in its base form.","Right. The auxiliary carries the person, and the main verb is *like*, with no *-s*."],
+     ["*Don’t* should be *doesn’t*, and the main verb *like* also needs an *-s*: *likes*.","The main verb after *do* stays in its base form. It is the auxiliary that changes."],
+     ["With *she*, the auxiliary must be *does*: *She doesn’t like tea*.","Right. The auxiliary carries the person, and the main verb is *like*, with no *-s*."],
      ["*Don’t* is correct, and the sentence has no error.","Standard English uses *doesn’t* with *she*."],
      ["The sentence needs *can* instead of *do*.","That would change the meaning, and *do*-support is the usual way to form this negative."]]),
-   Q("e5u4-q26","e5u4-l3",3,"A Japanese learner writes “I read book yesterday.” Which explanation is most useful?",2,[
+   Q("e5u4-q26","e5u4-l3",3,"A learner whose first language has no articles writes “I read book yesterday.” Which explanation is most useful?",2,[
      ["The learner does not know the word *book*.","The word is fine. The problem is the missing article."],
-     ["The sentence is correct because Japanese has no articles.","The sentence is not standard English. English needs *a book* or *the book*."],
-     ["Japanese *hon o yonda* can mean “read a book”, “read the book” or “read books”, so there is no habit of choosing. English needs *a book* or *the book*.","Right. Naming the contrast helps the learner see the choice."],
+     ["The sentence is correct because the learner’s language has no articles.","The sentence is not standard English. English needs *a book* or *the book*."],
+     ["There is no habit of choosing an article; English needs *a* or *the* here.","Right. Naming the contrast helps the learner see the choice. (Japanese is one such language.)"],
      ["The learner should use *books* in every sentence.","Plural is not always the right choice, and the question is about articles."]]),
    Q("e5u4-q27","e5u4-l3",3,"Ana says: “I will learn every preposition by its meaning, and then I will not make mistakes.” What is the best reply?",3,[
      ["She is right. Every preposition has one meaning.","Most prepositions have several uses."],
-     ["She is right if she studies the Japanese particles first.","Particles do not map one to one onto English prepositions."],
+     ["She is right if she compares them with her first language first.","A first language rarely maps one to one onto English prepositions."],
      ["She should stop learning prepositions, because they are random.","They are not random. They are best learned in chunks."],
-     ["Meaning helps with some, but many choices are fixed habits (*in the morning, at night*), so she should learn them in chunks.","Right. Chunks keep the preposition with the words that go with it."]]),
+     ["Meaning helps with some, but many are fixed habits, best learned in chunks.","Right. Chunks keep the preposition with the words that go with it."]]),
 
    /* ---- Lesson 4: building words ---- */
    Q("e5u4-q28","e5u4-l4",1,"What is a morpheme?",0,[
-     ["The smallest piece of a word with a meaning or a grammatical job","Right. *Un-, happy* and *-ness* are three morphemes in *unhappiness*."],
-     ["A syllable of a word","A morpheme is a unit of meaning. *Cats* has one syllable and two morphemes."],
-     ["A letter of the alphabet","Letters write sounds, and they are not units of meaning."],
-     ["A word that has a plural","Many morphemes are not words, and many words have no plural."]]),
+     ["The smallest piece of a word with a meaning or a job","Right. *Un-, happy* and *-ness* are three morphemes in *unhappiness*."],
+     ["A syllable of a word, such as *ta* in *table*","A morpheme is a unit of meaning. *Cats* has one syllable and two morphemes."],
+     ["A letter of the alphabet inside a word","Letters write sounds, and they are not units of meaning."],
+     ["A word that has a plural form, such as *books*","Many morphemes are not words, and many words have no plural."]]),
    Q("e5u4-q29","e5u4-l4",1,"What is the root of *teachers*?",2,[
      ["*-er*","This is a derivational suffix."],
      ["*-s*","This is the plural suffix, an inflection."],
@@ -1045,7 +1056,7 @@ ICA.addUnit({
      ["*-ness* in *kindness*","It makes a new noun from an adjective, so it is derivation."],
      ["*-ed* in *walked*","Right. It gives the past form of the same verb."],
      ["*un-* in *unhappy*","It makes a new word with an opposite meaning, so it is derivation."],
-     ["*-er* in *teacher*","It makes a new noun meaning “a person who teaches”, so it is derivation."]]),
+     ["*-er* in *teacher*","It makes a new noun meaning “a person who teaches,” so it is derivation."]]),
    Q("e5u4-q31","e5u4-l4",2,"How many morphemes are in *disagreements*?",3,[
      ["2","This misses the prefix and the plural."],
      ["3","This misses one affix. Check each part of the word."],
@@ -1068,14 +1079,14 @@ ICA.addUnit({
      ["*-ly*","It leaves the stress where it was: ˈslow, ˈslowly."]]),
    Q("e5u4-q35","e5u4-l4",3,"Tomás says: “*Corner* has two morphemes: *corn* and *-er*.” What is the best reply?",1,[
      ["He is right, because every *-er* is a suffix.","Not every *-er* is a suffix. Some are part of the root."],
-     ["He is wrong. *Corner* has no connection with *corn*, so it is a single morpheme.","Right. Test whether the shorter part has the right meaning and appears in related words."],
-     ["He is right, and *corn* here means a kind of grain.","The word *corner* does not mean “a person or thing related to grain”."],
+     ["He is wrong. *Corner* has nothing to do with *corn*.","Right. Test whether the shorter part has the right meaning and appears in related words."],
+     ["He is right, and *corn* here means a kind of grain.","The word *corner* does not mean “a person or thing related to grain.”"],
      ["He is wrong, because a word cannot have two morphemes.","Many words have two or more morphemes."]]),
-   Q("e5u4-q36","e5u4-l4",3,"*Unlockable* can mean “cannot be locked” or “can be unlocked”. What explains the two meanings?",2,[
-     ["The word has two roots.","It has one root, *lock*."],
-     ["The prefix *un-* has no meaning.","*Un-* has a clear meaning. It means “not” or “reverse”."],
-     ["The affixes can be joined in two orders: *un-* + *lockable* or *unlock* + *-able*.","Right. The order of attachment changes the meaning."],
-     ["One reading is a spelling mistake.","Both readings are real."]]),
+   Q("e5u4-q36","e5u4-l4",3,"*Unlockable* can mean “cannot be locked” or “can be unlocked.” What explains the two meanings?",2,[
+     ["The word has two roots, *un* and *lock*.","It has one root, *lock*."],
+     ["The prefix *un-* has no meaning.","*Un-* has a clear meaning. It means “not” or “reverse.”"],
+     ["*Un-* and *-able* can attach in either order.","Right. The order of attachment changes the meaning."],
+     ["One reading is a spelling mistake for *lockable*.","Both readings are real."]]),
 
    /* ---- Lesson 5: compounds, conversion and new words ---- */
    Q("e5u4-q37","e5u4-l5",1,"Which word is a **blend**?",3,[
@@ -1089,9 +1100,9 @@ ICA.addUnit({
      ["There is no head.","Most compounds have a head, and here it is clear."],
      ["The letter *s*.","There is no *s* in *toothbrush*."]]),
    Q("e5u4-q39","e5u4-l5",1,"What is **conversion**?",0,[
-     ["A word moves to a new class with no change of form, such as *a text* and *to text*.","Right. The form stays, and the class changes."],
+     ["A word changes class with no change of form: *a text*, *to text*.","Right. The form stays, and the class changes."],
      ["Two words are joined into one, such as *tooth + brush*.","That is a compound."],
-     ["A long word is cut short, such as *telephone* to *phone*.","That is clipping."],
+     ["A long word is cut short to make a new word, such as *phone* from *telephone*.","That is clipping."],
      ["First letters make a word, such as *NASA*.","That is an acronym."]]),
    Q("e5u4-q40","e5u4-l5",2,"In the stricter use of the terms, which is an **acronym**?",2,[
      ["BBC","It is said letter by letter, so it is an initialism."],
@@ -1103,26 +1114,26 @@ ICA.addUnit({
      ["phone (from *telephone*)","Right. The beginning, *tele-*, is cut off."],
      ["lab (from *laboratory*)","This is a back-clipping."],
      ["ad (from *advertisement*)","This is a back-clipping."]]),
-   Q("e5u4-q42","e5u4-l5",2,"How is Japanese *pasokon* (パソコン) best described?",3,[
-     ["A blend of *pasu* and *kon*, which are two Japanese words.","The parts are not words with these meanings. They are cut from English-origin words."],
-     ["An acronym of the English phrase *personal computer*.","It is not made of initials. It is made of the first parts of the Japanese forms."],
-     ["A mistake that English speakers do not understand.","It is a normal Japanese word."],
-     ["A clipping of *pāsonaru konpyūtā* (“personal computer”)","Right. The first parts of the two words are kept."]]),
+   Q("e5u4-q42","e5u4-l5",2,"*Sitcom* comes from *situation comedy*. How is it best described?",3,[
+     ["A clipping of one word, like *phone* from *telephone*","Two words were cut here, not one."],
+     ["An acronym made from the first letters of the phrase","It is not made of initials. *Sit* and *com* are pieces of the two words."],
+     ["A compound of two whole words, like *toothbrush*","Neither part is a whole word. Both were cut."],
+     ["Both words of a phrase clipped, and the pieces joined","Right. Many books count this as a kind of blend."]]),
    Q("e5u4-q43","e5u4-l5",3,"Mei hears a colleague say “I will trash that report.” She asks what kind of word *trash* is here. What is the best answer?",2,[
      ["It is a clipping of *trash can*.","*Trash* is an older word, and *trash can* is built from it. Nothing has been cut off."],
-     ["It is an acronym.","It is not made of first letters."],
-     ["It is the noun *trash* used as a verb with no change of form, so it is conversion.","Right. It takes verb endings (*trashed, trashing*)."],
+     ["It is an acronym, said as one word.","It is not made of first letters."],
+     ["It is the noun *trash* used as a verb: conversion.","Right. It takes verb endings (*trashed, trashing*)."],
      ["It is a blend of *trash* and *crash*.","Nothing is blended. There is only the one word."]]),
    Q("e5u4-q44","e5u4-l5",3,"A friend says: “*Hangry* is not a real word, because it is not in my dictionary.” Which reply is best?",1,[
      ["She is right. If a dictionary does not list a word, nobody uses it.","A dictionary records use. It may not list new or informal words."],
-     ["A word is real when many people use it, and a dictionary follows that use. A newer or bigger dictionary, or a search of real English, can show whether *hangry* is common.","Right. The evidence is use over time."],
+     ["A word is real when people use it; check real English.","Right. The evidence is use over time."],
      ["She is wrong, because every blend is automatically a word.","A new blend becomes a word only through use."],
-     ["She is right, because blends are never words.","Many blends, such as *brunch* and *smog*, are ordinary words."]]),
+     ["She is right, because blends are never real words.","Many blends, such as *brunch* and *smog*, are ordinary words."]]),
    Q("e5u4-q45","e5u4-l5",3,"Which pair shows the stress difference between a **compound** and a **phrase**?",0,[
-     ["a ˈblackbird (a kind of bird) and a black ˈbird (any bird that is black)","Right. First-part stress marks the compound, and the second part is stressed in the phrase."],
-     ["ˈrecord (noun) and reˈcord (verb)","This shows a noun and verb pair, not a compound and a phrase."],
-     ["ˈhappy and ˈhappiness","This shows a suffix that does not move stress."],
-     ["acˈtivity and ˈactive","This shows a suffix that moves stress."]])
+     ["a blackbird (a kind of bird) and a black bird","Right. First-part stress marks the compound, and the second part is stressed in the phrase."],
+     ["record (the noun) and record (the verb), as in *a record*","This shows a noun and verb pair, not a compound and a phrase."],
+     ["happy and happiness (adding *-ness*)","This shows a suffix that does not move stress."],
+     ["activity and active (adding *-ity*)","This shows a suffix that moves stress."]])
   ]
 });
 })();

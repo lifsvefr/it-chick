@@ -704,7 +704,7 @@ RENDER.mcq = function(el, ex, api){
           if (api.quiz){
             finishReveal();
             var right = ex.options.filter(function(x){ return x.ok; })[0];
-            fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+why(o)+"</div><div><b>Answer:</b> "+ICA.md(right.t)+(/[.!?]["”’)]*\s*$/.test(right.t) ? " " : ". ")+(right.why ? ICA.md(right.why.replace(/^\s*(Correct|Right|Yes|That's right|That’s right)[.!,:]\s*/i, "")) : "")+(ex.why ? " "+ICA.md(ex.why) : "")+"</div>");
+            fbw.innerHTML = fbBox("no", "Not quite.", "<div>"+why(o)+"</div><div><b>Answer:</b> "+ICA.md(right.t)+(/[.!?…][*_"”’)\]]*\s*$/.test(right.t) ? " " : ". ")+(right.why ? ICA.md(right.why.replace(/^\s*(Correct|Right|Yes|That's right|That’s right)[.!,:]\s*/i, "")) : "")+(ex.why ? " "+ICA.md(ex.why) : "")+"</div>");
             api.attempt(false); api.solved(false);
             if (api.onAnswer) api.onAnswer(false, o);
           } else {

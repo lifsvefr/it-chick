@@ -29,14 +29,14 @@ ICA.addUnit({
    learn:[
     {h:"Spelling is a record of old sounds", body:[
       {lead:"Spelling is not a recording of how we speak today. It is closer to a photograph of how people spoke several hundred years ago."},
-      "Many learners meet English in writing first. They then expect each letter to have one sound, as in *kana*. Unit 2 showed that this does not work. This lesson explains why.",
-      "Here is the basic story. When people first wrote English down, they used the Latin alphabet and tried to match letters to sounds. Over the centuries, the **sounds** of English changed a great deal. The **spelling** changed much more slowly, because printed books and dictionaries made it stable. So today the spelling shows an older pronunciation. This is called an [[hew-orthography|orthography]] (a writing system) that is far from the speech it describes.",
+      "Many learners meet English in writing first. They then expect each letter to have one sound, as in Spanish or Japanese kana. Unit 2 showed that this does not work. This lesson explains why.",
+      "Here is the basic story. When people first wrote English with the Latin alphabet, they tried to match letters to sounds. Over the centuries, the **sounds** of English changed a great deal. The **spelling** changed much more slowly, because printed books and dictionaries made it stable. So today the spelling often shows an older pronunciation. A language’s writing system is called its [[hew-orthography|orthography]], and the English one is far from modern speech.",
       {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e5u11a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">One word, three stages</text><rect class="d-sage" x="20" y="32" width="300" height="62" rx="8" stroke-width="2"/><text x="34" y="56">Old English, about 900: cniht</text><text class="s" x="34" y="80">Said with k, n, i and a rough sound</text><path class="d-ink" d="M170 96V122" stroke-width="2" marker-end="url(#e5u11a)"/><rect class="d-gold" x="20" y="126" width="300" height="62" rx="8" stroke-width="2"/><text x="34" y="150">Middle English, about 1400: knyght</text><text class="s" x="34" y="174">Spelling changes, but k and gh still said</text><path class="d-ink" d="M170 190V216" stroke-width="2" marker-end="url(#e5u11a)"/><rect class="d-rose" x="20" y="220" width="300" height="62" rx="8" stroke-width="2"/><text x="34" y="244">Today: knight</text><text class="s" x="34" y="268">Said /naɪt/. The letters stayed, the sounds went.</text></svg>', alt:"Three boxes from top to bottom show the word knight: cniht in Old English with k, n and a rough sound; knyght in Middle English still with k and gh; and knight today, said with no k and no gh.", cap:"The letters in knight record an older pronunciation. The dates are approximate."},
       {key:"Spelling changes slowly and sound changes continue, so the two drift apart. The odd spellings are mostly old pronunciations that the letters kept."}
     ]},
     {h:"Four layers of history", body:[
       "English spelling is a stack of layers. Each layer left marks. Dates below are approximate, because the changes were slow and different in different places.",
-      {table:[["Period","What happened","What it left in spelling"],["Old English (about 450–1100)","Germanic language, written first with the Latin alphabet, plus a few extra letters.","Letters were mostly pronounced: *cniht* had a *k* and an *h*-like sound."],["Middle English (about 1100–1500)","After 1066, French became the language of the Norman rulers. Scribes (writers) used French habits.","*qu-* in *queen* (Old English *cwēn*), *ou* in *house*, *c* for /s/ in *city*."],["Early Modern English (about 1500–1700)","Printing, new Latin and Greek loanwords, and the Great Vowel Shift.","Fixed spellings. Latin-style letters such as the *b* in *debt*."],["Modern English (1700 on)","Dictionaries, schools and standard printing.","Spellings were mostly set. In the US, Webster changed some of them."]]},
+      {table:[["Period","What happened","What it left in spelling"],["Old English (about 450–1100)","Germanic language. A few early texts used runes; from about 700, it was written with the Latin alphabet, plus a few extra letters.","Letters were mostly pronounced: *cniht* had a *k* and an *h*-like sound."],["Middle English (about 1100–1500)","After 1066, French became the language of the Norman rulers. Scribes (writers) used French habits.","*qu-* in *queen* (Old English *cwēn*), *ou* in *house*, *c* for /s/ in *city*."],["Early Modern English (about 1500–1700)","Printing, new Latin and Greek loanwords, and the Great Vowel Shift.","Fixed spellings. Latin-style letters such as the *b* in *debt*."],["Modern English (1700 on)","Dictionaries, schools and standard printing.","Spellings were mostly set. In the US, Webster changed some of them."]]},
       "French brought more than words. Scribes who knew French wrote *qu* for the sound /kw/ and *ou* for the long /uː/ sound, so Old English *hūs* became *house*. They also used *c* for /s/ before *e* and *i*: *ice*, *city*. A common explanation says that scribes wrote *o* instead of *u* next to letters made of short strokes (*m, n, v, w*), because a row of strokes was hard to read. That may be why we write *love*, *son* and *come*.",
       "Spelling also stayed varied for a long time. A writer in the 1400s could spell the same word two ways on one page. There was no national standard, no school system with spelling tests, and no single dictionary.",
       "**Printing** changed this. In Europe, movable-type printing began about 1450 with Johannes Gutenberg. William Caxton set up the first printing press in England in 1476, at Westminster. Printers wanted books that readers across the country could use, and they favored habits that repeated. Over the next two centuries, spelling became more fixed. But it was not fixed in one moment, and no printer or king ordered it.",
@@ -46,7 +46,7 @@ ICA.addUnit({
     {h:"The Great Vowel Shift", body:[
       "The biggest sound change is the [[hew-great-vowel-shift|Great Vowel Shift]]. It changed the long vowels of English, roughly between 1400 and 1700. It was gradual, it did not happen at the same speed in all dialects, and scholars still discuss why it began. Do not think of it as one event with a date.",
       "In general, long vowels moved up in the mouth. The vowels that could not move up any more became diphthongs, which are vowels that glide from one sound to another. The spelling stayed. Here are some examples, with sounds shown in simple, approximate form.",
-      {table:[["Word","Before the shift (approximate)","After the shift (GA)"],["*bite*","like *bee-teh*","/baɪt/"],["*meet*","like the vowel in *mate*, but with no glide","/mit/"],["*house*","like *hoose*","/haʊs/"],["*goose*","like *go-ss*, with a long *o*","/gus/"],["*name*","like *nah-meh*","/neɪm/"]]},
+      {table:[["Word","Before the shift (approximate)","After the shift (GA)"],["*bite*","like *beet*","/baɪt/"],["*meet*","like the vowel in *mate*, but with no glide","/mit/"],["*house*","like *hoose*","/haʊs/"],["*goose*","like *gohss*, a long *o* with no glide","/gus/"],["*name*","like *nahm*","/neɪm/"]]},
       "This is why the vowel letters of English often have different values from the same letters in Italian, Spanish or Japanese romaji. In *bite*, the letter *i* once stood for the sound we now spell *ee*. Words borrowed from other languages after the shift, or spelled by writers who knew those languages, kept the continental values: *machine*, *police* and *pizza* have *i* said /i/.",
       {ex:"**GA:** bite, meet, house, goose, name.", label:"Listen (GA)", listen:"e5u11-l1-a1"},
       {ex:"**SSBE:** bite, meet, house, goose, name.", label:"Listen (SSBE)", listen:"e5u11-l1-a2"},
@@ -69,7 +69,8 @@ ICA.addUnit({
       "It is easy to see only the problems. But the same system keeps meaning visible. The spelling *-ed* marks the past in *walked*, *played* and *wanted*, although it is said /t/, /d/ and /ɪd/. If English spelled each sound, the three endings would look different, and the link to the past would be harder to see. In the same way, *sign* and *signature*, *bomb* and *bombard*, and *nation* and *national* look alike because they are related, even if the sound changes.",
       "This means English spelling is a compromise between two jobs: showing sound, and showing the relation between words. Many spelling systems do the same, to different degrees.",
       {h:"Compared with Japanese"},
-      "Japanese had a similar gap and closed it by a reform. In older kana spelling, the word for “today” was written *けふ*, but it was said *kyō*. In 1946, the government introduced a modern kana system, *現代かなづかい* (*gendai kanazukai*, “modern kana usage”), that follows pronunciation more closely, so it is now written *きょう*. English has never had such an official reform. There is no academy that decides English spelling, so the gap between writing and speech has stayed open. Kanji has its own difficulty: one character can have several readings (*生* is read many ways), a little like *ough*.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese had a similar gap and closed it by a reform. In older kana spelling, the word for “today” was written *けふ* (*kefu*), but it was said *kyō*. In 1946, the government introduced a modern kana system, *現代かなづかい* (*gendai kanazukai*, “modern kana usage”), that follows pronunciation more closely, so it is now written *きょう* (*kyō*). English has never had such an official reform. There is no academy that decides English spelling, so the gap between writing and speech has stayed open. Kanji has its own difficulty: one character can have several readings (*生*, “life” or “raw,” is read *sei*, *ikiru*, *nama* and more), a little like *ough*.",
       {h:"Why not simply reform it?"},
       "People have proposed spelling reforms for centuries, and only small changes have lasted. A reform would have to choose one accent, because GA and SSBE say many words differently. It would make old books harder to read. It would hide the links between related words. And there is no body with the power to enforce it. So, for now, the practical answer is to learn the patterns that exist (Lesson 2), and to look up the rest.",
       {key:"English spelling is irregular because the language kept changing after printing and dictionaries held the spelling in place. Most irregular spellings have a reason."}
@@ -78,9 +79,9 @@ ICA.addUnit({
    try:[
     M("e5u11-l1-x1","Which statement about the Great Vowel Shift is the most accurate?",1,[
       ["It happened in 1476 when Caxton opened his printing press.","The shift took place over about three centuries and was not caused by a single event. Caxton’s date belongs to printing."],
-      ["It changed English long vowels gradually, roughly between 1400 and 1700, while spelling stayed the same.","Right. The sounds moved, the letters stayed, and so *bite* still has an *i* that once stood for a different sound."],
+      ["It changed the long vowels from about 1400 to 1700, while spelling stayed.","Right. The sounds moved, the letters stayed, and so *bite* still has an *i* that once stood for a different sound."],
       ["It changed all English words in the same way at the same speed in every dialect.","The shift was uneven. Different places changed at different speeds, and some words kept older sounds."],
-      ["It only affected words from French.","It affected native English words such as *bite*, *house* and *meet*."]
+      ["It only affected words that came from French.","It affected native English words such as *bite*, *house* and *meet*."]
     ]),
     {id:"e5u11-l1-x2", type:"sort", q:"For each silent letter, say whether it was once pronounced or was added later to look like Latin or to suggest a word origin.", buckets:["Once pronounced","Added later"], items:[
       {t:"the k in *knight*", b:0, why:"People said /k/ in this word in Old and Middle English."},
@@ -131,7 +132,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e5u11-l2", title:"Spelling patterns that help", minutes:55,
-   hook:{q:"Which pair is spelled correctly?", options:["hoping and hopping, for hope and hop","hopeing and hoping, for hope and hop","hoping and hoping, for hope and hop","hopping and hopping, for hope and hop"], answer:0, reveal:"**Hoping (from hope) and hopping (from hop).** One tiny pattern tells the two words apart: a final *e* is dropped before *-ing*, but a short vowel before one consonant makes the consonant double. English spelling has many rules like this. They have exceptions, but they work more often than they fail."},
+   hook:{q:"Which pair is spelled correctly?", options:["hoping and hopping, for hope and hop","hopeing and hoping, for hope and hop","hoping and hoping, for hope and hop","hopping and hopping, for hope and hop"], answer:0, reveal:"**Hoping (from hope) and hopping (from hop).** One tiny pattern tells the two words apart: a final *e* is dropped before *-ing*, but one vowel letter before one final consonant letter makes the consonant double. English spelling has many rules like this. They have exceptions, but they work more often than they fail."},
    goals:[
      "Use the magic *e* pattern, doubling rules and the *e*-drop rule to spell *-ing* and *-ed* forms",
      "Choose *-tion*, *-sion* and *-cian* by the usual tendencies, and read soft and hard *c* and *g*",
@@ -142,22 +143,22 @@ ICA.addUnit({
     {h:"Patterns, not laws", body:[
       {lead:"English spelling is irregular, but not random. Many patterns help you to spell and to read a new word."},
       "A spelling [[hew-spelling-pattern|pattern]] is a regular link between letters and sounds, or between a word and its suffix. These patterns work most of the time. They have exceptions, and that is normal. Many exceptions are old words that people use often, so they kept an older spelling (*have, give, said, was*). New and rare words usually follow the pattern.",
-      "When you learn a pattern, also learn two or three exceptions. A good teacher says, “This is the pattern. These are the common words that do not follow it.” This is more honest and more useful than saying “English has no rules”.",
+      "When you learn a pattern, also learn two or three exceptions. A good teacher says, “This is the pattern. These are the common words that do not follow it.” This is more honest and more useful than saying “English has no rules.”",
       {h:"Magic e"},
       "A final *e* that is not said can show that the vowel before it is long. This is often called “magic *e*” (or silent *e*). Compare these pairs:",
       {table:[["Short vowel (GA)","Long vowel with final e (GA)"],["*cap* /kæp/","*cape* /keɪp/"],["*kit* /kɪt/","*kite* /kaɪt/"],["*hop* /hɑp/","*hope* /hoʊp/"],["*cut* /kʌt/","*cute* /kjut/"],["*pet* /pɛt/","*Pete* /pit/"]]},
-      "The pattern is **vowel + one consonant + e**. The long vowel is the “name” of the letter, with the changes from Lesson 1. There are exceptions: *have, give, live* (the verb), *come, some, done, gone, love, one, none*. All are common words that keep old vowels or old spellings.",
+      "The pattern is **vowel + one consonant + e**. The long vowel is the “name” of the letter, with the changes from Lesson 1. There are exceptions: *have, give, live* (the verb), *come, some, done, gone, love, one, none*. All are common words that keep old vowels or old spellings. English words also do not usually end in *v*, so *have, give, love* get an *e* that does not make the vowel long.",
       {h:"Doubling and dropping letters"},
       "When you add *-ing* or *-ed* (or *-er, -est, -y*), two rules interact.",
       {list:[
         "**Drop the final *e* before a vowel ending:** *hope → hoping, hoped; make → making; write → writing.* Keep the *e* after soft *c* or *g* before *-able* or *-ous*: *noticeable, courageous*.",
-        "**Double the final consonant** when the word ends in one vowel plus one consonant and the stress is on the last syllable: *hop → hopping, hopped; stop → stopping; plan → planning; begin → beginning; refer → referring.* The doubled letter keeps the vowel short.",
+        "**Double the final consonant** when the word ends in one vowel letter plus one consonant letter and the stress is on the last syllable: *hop → hopping, hopped; stop → stopping; plan → planning; begin → beginning; refer → referring.* The doubled letter keeps the vowel short.",
         "**Do not double** when the stress is not on the last syllable: *visit → visiting, open → opening, listen → listening.* **Do not double** *w, x* or *y*: *fixing, showing, playing.*",
         "**Change *y* to *i* after a consonant:** *try → tries, tried; happy → happiness.* But keep the *y* before *-ing* (*trying*) and after a vowel (*played, enjoys*)."
       ]},
       {ex:"**GA and SSBE:** hopping, hoping, hopped, hoped.", label:"Listen (GA and SSBE)", listen:"e5u11-l2-a1"},
-      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e5u11b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Adding -ing to a verb</text><rect class="d-panel" x="40" y="32" width="260" height="38" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">Does the verb end in -e?</text><path class="d-ink" d="M100 72V100" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="108" y="92">yes</text><path class="d-ink" d="M240 72V100" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="248" y="92">no</text><rect class="d-lup" x="14" y="104" width="172" height="46" rx="8" stroke-width="2"/><text x="100" y="124" text-anchor="middle">Drop the e</text><text class="s" x="100" y="142" text-anchor="middle">hope → hoping</text><rect class="d-panel" x="196" y="104" width="130" height="46" rx="8" stroke-width="2"/><text x="261" y="124" text-anchor="middle">One vowel +</text><text x="261" y="142" text-anchor="middle">one consonant?</text><path class="d-ink" d="M261 152V180" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="269" y="172">yes</text><rect class="d-panel" x="160" y="184" width="166" height="46" rx="8" stroke-width="2"/><text x="243" y="204" text-anchor="middle">Is the last syllable</text><text x="243" y="222" text-anchor="middle">stressed?</text><path class="d-ink" d="M200 232V260" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="208" y="252">yes</text><rect class="d-gold" x="104" y="264" width="118" height="46" rx="8" stroke-width="2"/><text x="163" y="284" text-anchor="middle">Double it</text><text class="s" x="163" y="302" text-anchor="middle">hop → hopping</text><path class="d-ink" d="M290 232V260" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="298" y="252">no</text><rect class="d-sage" x="232" y="264" width="98" height="46" rx="8" stroke-width="2"/><text x="281" y="284" text-anchor="middle">Just add it</text><text class="s" x="281" y="302" text-anchor="middle">visit → visiting</text></svg>', alt:"A flowchart for adding -ing. If the verb ends in e, drop it (hope, hoping). If not, ask whether the word ends in one vowel and one consonant. If yes, ask whether the last syllable is stressed. If it is, double the consonant (hop, hopping). If not, just add -ing (visit, visiting).", cap:"A simple decision path for -ing. Other words (play, fix) just add -ing."},
-      {warn:"The doubling rule is for words that end in one vowel and one consonant, such as *hop, plan, begin*. Words that end in two consonants (*help, start*) just add *-ing*: *helping, starting*."}
+      {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e5u11b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Adding -ing to a verb</text><rect class="d-panel" x="40" y="32" width="260" height="38" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">Does the verb end in -e?</text><path class="d-ink" d="M100 72V100" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="108" y="92">yes</text><path class="d-ink" d="M240 72V100" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="248" y="92">no</text><rect class="d-lup" x="14" y="104" width="172" height="46" rx="8" stroke-width="2"/><text x="100" y="124" text-anchor="middle">Drop the e</text><text class="s" x="100" y="142" text-anchor="middle">hope → hoping</text><rect class="d-panel" x="196" y="104" width="130" height="46" rx="8" stroke-width="2"/><text x="261" y="124" text-anchor="middle">One vowel +</text><text x="261" y="142" text-anchor="middle">one consonant?</text><path class="d-ink" d="M261 152V180" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="269" y="172">yes</text><rect class="d-panel" x="160" y="184" width="166" height="46" rx="8" stroke-width="2"/><text x="243" y="204" text-anchor="middle">Is the last syllable</text><text x="243" y="222" text-anchor="middle">stressed?</text><path class="d-ink" d="M200 232V260" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="208" y="252">yes</text><rect class="d-gold" x="104" y="264" width="118" height="46" rx="8" stroke-width="2"/><text x="163" y="284" text-anchor="middle">Double it</text><text class="s" x="163" y="302" text-anchor="middle">hop → hopping</text><path class="d-ink" d="M290 232V260" stroke-width="2" marker-end="url(#e5u11b)"/><text class="s" x="298" y="252">no</text><rect class="d-sage" x="232" y="264" width="98" height="46" rx="8" stroke-width="2"/><text x="281" y="284" text-anchor="middle">Just add it</text><text class="s" x="281" y="302" text-anchor="middle">visit → visiting</text></svg>', alt:"A flowchart for adding -ing. If the verb ends in e, drop it (hope, hoping). If not, ask whether the word ends in one vowel letter and one consonant letter. If yes, ask whether the last syllable is stressed. If it is, double the consonant (hop, hopping). If not, just add -ing (visit, visiting).", cap:"A simple decision path for -ing. Other words (play, fix) just add -ing."},
+      {warn:"The doubling rule is for words that end in one vowel letter and one consonant letter, such as *hop, plan, begin*. Words such as *read* and *wait* have two vowel letters, so they do not double. Words that end in two consonants (*help, start*) just add *-ing*: *helping, starting*."}
     ]},
     {h:"-tion, -sion, and the soft and hard sounds", body:[
       {h:"-tion, -sion and -cian"},
@@ -170,8 +171,9 @@ ICA.addUnit({
       "The *c* rule is very reliable. The *g* rule has more exceptions. Many common words keep a hard *g* before *e* and *i*, often because they come from Old English or Old Norse: *get, give, gift, begin, together*. Others, such as *girl* and *tiger*, have a hard *g* too. So, for *g* before *e, i, y*, learn the hard-*g* words as a short list.",
       {ex:"**GA and SSBE:** cat, city, go, giant, get, gem.", label:"Listen (GA and SSBE)", listen:"e5u11-l2-a3"},
       {h:"The “i before e” rule"},
-      "Many people learn: “*i* before *e*, except after *c*.” It works for the long *ee* sound (GA /i/, SSBE /iː/) after a consonant: *believe, field, achieve* (ie) and *receive, ceiling, deceive* (cei). It fails often: *weird, seize, protein, caffeine*, and words where the sound is different (*science, species, neighbor, weigh, foreign, their*). Use it only for /iː/ and keep a short list of exceptions. Good dictionaries and a spellchecker are still your friends.",
+      "Many people learn: “*i* before *e*, except after *c*.” It works for the long *ee* sound (GA /i/, SSBE /iː/) after a consonant: *believe, field, achieve* (ie) and *receive, ceiling, deceive* (cei). It fails often: *weird, seize, protein, caffeine*, and words where the sound is different (*science, species, neighbor, weigh, foreign, their*). Use it only for this *ee* sound and keep a short list of exceptions. Good dictionaries and a spellchecker are still your friends.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "In kana, you can almost always spell a word from its sound. English asks you to remember patterns as well. A practical tip: when you learn a new word, say it, spell it aloud letter by letter, and write it. Notice the pattern and note any exception in the margin. For *-ing* words, say them aloud: *hopping* has a short vowel, *hoping* has a long vowel."
     ]},
     {h:"US and UK spelling sets", body:[
@@ -188,7 +190,7 @@ ICA.addUnit({
       "Some words have one spelling in both countries, but GA and SSBE say them differently. These are good words to check in a dictionary that gives both.",
       {table:[["Word","GA","SSBE"],["*schedule*","/ˈskɛdʒul/","/ˈʃedjuːl/ (also /ˈskedʒuːl/)"],["*tomato*","/təˈmeɪtoʊ/","/təˈmɑːtəʊ/"],["*vase*","/veɪs/ or /veɪz/","/vɑːz/"],["*herb*","/ɝb/ (usually)","/hɜːb/"],["*leisure*","/ˈliʒɚ/","/ˈleʒə/"]]},
       {ex:"**GA and SSBE:** schedule, tomato, vase, herb, leisure.", label:"Listen (GA and SSBE)", listen:"e5u11-l2-a4"},
-      "Neither accent is wrong. They are two normal sets of habits. Use the ones that belong with your spelling set: if you write *schedule* in a US text, the GA pronunciation is the matching one."
+      "Neither accent is wrong. They are two normal sets of habits. Keep your own accent. You do not need to change it to match the spelling style of a document."
     ]},
     {h:"Habits that help you spell", body:[
       {list:[
@@ -202,20 +204,20 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    M("e5u11-l2-x1","Listen to or say these words. Which pair shows the right spelling of the *-ing* forms of *hope* and *hop*?",1,[
-      ["*hopeing* and *hoping*","*Hope* drops its final *e* before *-ing*: *hoping*. *Hopeing* is not a word."],
-      ["*hoping* and *hopping*","Right. *Hope* drops the *e*. *Hop* has one vowel and one consonant and is stressed on the last syllable, so the *p* doubles."],
-      ["*hopping* and *hopping*","These are two different words, and the spellings must differ to show the difference. *Hoping* has a long vowel."],
-      ["*hoping* and *hoping*","They must be spelled differently, because the vowels differ. *Hop* has a short vowel, so the consonant doubles."]
-    ],{listen:"e5u11-l2-a1"}),
+    M("e5u11-l2-x1","Which pair shows the right *-ing* forms of *tape* and *tap*?",1,[
+      ["*tapeing* and *taping*","*Tape* drops its final *e* before *-ing*: *taping*. *Tapeing* is not a word."],
+      ["*taping* and *tapping*","Right. *Tape* drops the *e*. *Tap* ends in one vowel letter and one consonant letter and is stressed, so the *p* doubles."],
+      ["*tapping* and *tapping*","These are two different words, and the spellings must differ to show the difference. *Taping* has a long vowel."],
+      ["*taping* and *taping*","They must be spelled differently, because the vowels differ. *Tap* has a short vowel, so the consonant doubles."]
+    ]),
     {id:"e5u11-l2-x2", type:"sort", q:"Which words double the final consonant before *-ing*?", buckets:["Doubles","Does not double"], items:[
-      {t:"stop → stopping", b:0, why:"One vowel + one consonant, and *stop* has one syllable (stressed)."},
-      {t:"visit → visiting", b:1, why:"The stress is on the first syllable, not the last."},
-      {t:"begin → beginning", b:0, why:"The last syllable is stressed, with one vowel and one consonant."},
-      {t:"open → opening", b:1, why:"The last syllable is not stressed."},
-      {t:"fix → fixing", b:1, why:"*x* is never doubled."},
-      {t:"plan → planning", b:0, why:"One vowel + one consonant, stressed."},
-      {t:"help → helping", b:1, why:"The word ends in two consonants, so nothing doubles."}
+      {t:"stop", b:0, why:"*stopping*: one vowel letter + one consonant letter, and *stop* has one syllable (stressed)."},
+      {t:"visit", b:1, why:"*visiting*: the stress is on the first syllable, not the last."},
+      {t:"begin", b:0, why:"*beginning*: the last syllable is stressed, with one vowel letter + one consonant letter."},
+      {t:"open", b:1, why:"*opening*: the last syllable is not stressed."},
+      {t:"fix", b:1, why:"*fixing*: *x* is never doubled."},
+      {t:"plan", b:0, why:"*planning*: one vowel letter + one consonant letter, stressed."},
+      {t:"help", b:1, why:"*helping*: the word ends in two consonants, so nothing doubles."}
     ]},
     {id:"e5u11-l2-x3", type:"sort", q:"Which spelling set does each word belong to? Sort by the US spelling used on this site.", buckets:["US spelling","UK spelling"], items:[
       {t:"color", b:0, why:"US *-or*."},
@@ -224,11 +226,11 @@ ICA.addUnit({
       {t:"defence", b:1, why:"UK *-ence*."},
       {t:"gray", b:0, why:"US *gray*. UK *grey*."},
       {t:"cheque (for money)", b:1, why:"UK. The US writes *check*."},
-      {t:"organize", b:0, why:"US *-ize*. It is also used in some British house styles, but it is the US standard."}
+      {t:"analyze", b:0, why:"US *-yze*. UK writes *analyse*, even in Oxford style."}
     ]},
     {id:"e5u11-l2-x4", type:"match", q:"Match each word to the spelling idea that explains it.", pairs:[
       ["*cute* (not *cut*)","Magic e: the final e makes the vowel long.","*Cut* has a short vowel; *cute* has a long one."],
-      ["*stopped*","Doubling: one vowel + one consonant, stressed.","The doubled *p* keeps the vowel short."],
+      ["*stopped*","Doubling: one vowel letter + one consonant letter, stressed.","The doubled *p* keeps the vowel short."],
       ["*hoping*","The e is dropped before a vowel ending.","The *e* of *hope* goes before *-ing*."],
       ["*city* /s/ and *cat* /k/","Soft c before e, i, y; hard c elsewhere.","*I* is a front vowel, so *c* is soft."],
       ["*have* (not *hav*)","A common word that does not follow the pattern.","It is an exception, kept from older spelling."]
@@ -271,9 +273,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What commas do", body:[
-      {lead:"A comma is a small mark with five main jobs. It separates, it joins, and it sets apart."},
-      "Many comma questions have one answer: grammar. A comma follows the structure of the sentence. Unlike a breath mark, it is not placed where you pause to take a breath. People often say “put a comma where you pause”, but pauses and commas do not always match. Use grammar first.",
+      {lead:"A comma is a small mark with five main jobs. They come down to three actions: it separates, it joins, and it sets apart."},
+      "Many comma questions have one answer: grammar. A comma follows the structure of the sentence. Unlike a breath mark, it is not placed where you pause to take a breath. People often say “put a comma where you pause,” but pauses and commas do not always match. Use grammar first.",
       {table:[["Job","Example"],["Separate items in a list","*We bought tea, rice, and bread.*"],["After an introductory phrase or clause","*After the meeting, we went home.* / *If it rains, we will stay.*"],["Before a conjunction that joins two full clauses","*I called Mei, but she did not answer.*"],["Around extra information","*My brother, who lives in Sendai, is a pilot.*"],["Between adjectives that equally describe a noun","*a long, difficult climb* (but not *a small red car*)"]]},
+      "To check two adjectives, put *and* between them or swap them. If it still sounds natural (*a long and difficult climb*, *a difficult, long climb*), use a comma. If not (*a red small car*), do not.",
       "Avoid a comma between a subject and its verb (*The students in my class, are tired*) and between a verb and its object. A comma alone cannot join two full sentences; that is a [[hew-comma-splice|comma splice]] (Unit 10, Lesson 1). Use a period, a semicolon, or a comma with *and*, *but* or *so*.",
       {h:"Commas that change meaning"},
       "Look at *non-defining* and *defining* clauses from Unit 10. A comma-marked clause adds extra information that is not needed to identify the noun. A clause without commas identifies which noun.",
@@ -282,13 +285,14 @@ ICA.addUnit({
       "In speech, the voice marks the difference with pauses and intonation. In writing, only the commas do it.",
       {tip:"Test a clause with commas: if you can remove it and the sentence still makes sense and still points to the same person or thing, the commas are right. If removing it changes who or what you mean, do not use commas."},
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "The Japanese comma 、 follows few strict rules, and writers use it for readability. In English, a comma follows the grammar. A common error is a comma after a topic, where Japanese writers would use 、 after *wa*: *Mei, likes tea.* English needs *Mei likes tea.* with no comma."
     ]},
     {h:"The serial comma: a style choice", body:[
       "A [[hew-serial-comma|serial comma]] (also called the Oxford comma) is the comma before *and* or *or* in a list of three or more items: *tea, rice, **and** bread*. Without it: *tea, rice and bread*. Both are correct, in different styles. This is a style choice. It is not a rule of English.",
       {table:[["Style","Serial comma?","Example"],["Chicago Manual of Style","Yes","*apples, oranges, and bananas*"],["APA (the psychology style guide)","Yes","*apples, oranges, and bananas*"],["AP Stylebook (news writing)","Usually not, except for clarity","*apples, oranges and bananas*"],["UK publishers","Varies: many omit it, and Oxford University Press uses it","Either form"]]},
-      "The reasons are practical. A serial comma makes a list clearer when an item has *and* inside it: *I had bread, ham and cheese, and tea* (the serial comma shows that *ham and cheese* is one item). A style without it saves a character and looks lighter. In some lists, each style creates an ambiguity.",
-      {ex:"We thank our parents, Sam and Dr. Rivera.   (Without the serial comma, this could mean that the parents are Sam and Dr. Rivera.)\nWe thank our parents, Sam, and Dr. Rivera.   (With it, there are three groups: the parents, Sam and Dr. Rivera.)", label:"Worked example"},
+      "The reasons are practical. A serial comma makes a list clearer when an item has *and* inside it: *I had bread, ham and cheese, and tea* (the serial comma shows that *ham and cheese* is one item). A style without it saves a character and looks lighter. In some lists, each style can give two possible meanings.",
+      {ex:"We thank our parents, Sam and Dr. Rivera.   (Without the serial comma, this could mean that the parents are Sam and Dr. Rivera.)\nWe thank our parents, Sam, and Dr. Rivera.   (With it, there are three groups: the parents, Sam and Dr. Rivera.)\nWe thank my mother, a nurse, and Dr. Rivera.   (With the serial comma, *a nurse* could describe my mother, so this could mean two people.)", label:"Worked example"},
       "A real case shows the same problem. In *O’Connor v. Oakhurst Dairy* (2017), a US federal appeals court (the First Circuit) looked at a Maine law on overtime pay. The law listed jobs that get no overtime, and the list had no serial comma before its last item. The court said that the law was unclear, and the missing comma was part of the problem. It decided for the delivery drivers, and the dairy later agreed to pay them $5 million. For a writer, the lesson is simple: one comma can change what a list means.",
       {key:"Choose a style, such as the serial comma or no serial comma, and use it throughout a document. Change only when a particular sentence would be unclear."}
     ]},
@@ -297,10 +301,10 @@ ICA.addUnit({
       "A [[hew-semicolon|semicolon]] has two jobs. First, it joins two full sentences that are closely related: *I like tea; my brother prefers coffee.* This is stronger than a comma and softer than a period. Second, it separates list items that already contain commas: *We visited Nara, Japan; Busan, Korea; and Taipei, Taiwan.*",
       "Do not use a semicolon before a list or after a greeting. Do not join a full sentence to a fragment.",
       {h:"The colon :"},
-      "A colon introduces something that the first part prepares: a list, an explanation, or a quotation. The part before the colon should be a full clause. *You need three things: a pen, paper, and time.* Style guides differ on whether to capitalize after a colon. AP and APA capitalize the first word when a full sentence follows. Chicago capitalizes it only when two or more full sentences, or a quotation, follow.",
+      "A colon introduces something that the first part prepares: a list, an explanation, or a quotation. The part before the colon should be a full clause. *You need three things: a pen, paper, and time.* Style guides differ on whether to capitalize after a colon. AP, APA and Chicago (since its 2024 edition) capitalize the first word when a full sentence follows. Many UK publishers, and older Chicago editions, keep it lowercase.",
       {h:"Hyphens and dashes"},
-      "A hyphen (-) joins words and parts of words. It is short and has no spaces. In a compound adjective before a noun, a hyphen shows which words belong together: *a well-known author* but *The author is well known*; *a small-business owner* (an owner of a small business) versus *a small business owner* (a small owner of a business). Numbers 21 to 99 are hyphenated when written in words: *twenty-one*.",
-      "A dash (—) is longer. An **em dash** marks a sudden break, and a pair of em dashes sets apart an extra idea, like a pair of commas or brackets. US style usually writes the em dash with no spaces. Many UK publishers use a spaced en dash ( – ) for the same job. Use dashes sparingly, because a text full of them reads in a breathless way. An **en dash** (–) is for ranges: *pages 10–20*, *2020–2026*.",
+      "A hyphen (-) joins words and parts of words. It is short and has no spaces. In a compound adjective before a noun, a hyphen shows which words belong together: *a well-known author* but *The author is well known*; *a small-business owner* (an owner of a small business) versus *a small business owner* (a small owner of a business). Compound numbers from 21 to 99 are hyphenated when written in words: *twenty-one, forty-five*.",
+      "A dash (—) is longer. An **em dash** marks a sudden break, and a pair of em dashes sets apart an extra idea, like a pair of commas or parentheses. Chicago and APA write the em dash with no spaces. AP news style puts a space on each side ( — ) and uses a hyphen for ranges (*pages 10-20*). Many UK publishers use a spaced en dash ( – ) for the same job. Use dashes sparingly, because a text full of them reads in a breathless way. In Chicago and APA, an **en dash** (–) is for ranges: *pages 10–20*, *2020–2026*.",
       {h:"Quotation marks"},
       "In US style, **double quotation marks** are the default for speech and quoted words. A quotation inside a quotation takes single marks: *She said, “Read ‘Spring’ first.”*",
       {table:[["Rule","US style","UK style (common)"],["First marks","Double: *“Hello,” she said.*","Single: *‘Hello,’ she said.*"],["Period and comma","Always inside the marks: *“Come in.”*","Inside only if they belong to the quotation"],["Question mark, exclamation mark","Inside if they belong to the quotation, outside if they belong to the whole sentence","Same"],["Colon and semicolon","Outside the marks","Outside the marks"]]},
@@ -321,8 +325,8 @@ ICA.addUnit({
       {t:"After the lesson, we had tea.", b:0, why:"A comma follows an introductory phrase."},
       {t:"The teacher, is waiting for us.", b:1, why:"A comma between the subject and its verb is wrong."},
       {t:"I like tea, but my brother likes coffee.", b:0, why:"A comma before *but* joins two full clauses."},
-      {t:"She bought a small, red car.", b:1, why:"*Small* and *red* are not equal adjectives (size and color are in a fixed order), so no comma."},
-      {t:"It was a long, difficult climb.", b:0, why:"Both adjectives describe the climb equally. You can say *difficult, long* or *long and difficult*."},
+      {t:"We bought two, red chairs.", b:1, why:"*Red, two chairs* and *two and red chairs* do not work, so the words are not equal. A number takes no comma after it: *two red chairs*."},
+      {t:"It was a cold, windy night.", b:0, why:"Both adjectives describe the night equally. You can say *a windy, cold night* or *cold and windy*."},
       {t:"He said that, he was late.", b:1, why:"A comma after *that* in reported speech is wrong."}
     ]},
     {id:"e5u11-l3-x3", type:"spot", q:"Tap each comma that does **not** belong in this paragraph. Assume US style with the serial comma.", ask:"does not belong", parts:[
@@ -408,12 +412,12 @@ ICA.addUnit({
     ]},
     {h:"Capital letters", body:[
       "In English, a capital letter marks the start of a sentence, the pronoun *I*, and proper names. A [[hew-proper-noun|proper noun]] names a particular person, place or thing. Japanese has no capital letters, so this habit takes effort.",
-      {table:[["Capitalize","Examples","Do not capitalize"],["Names of people, places, organizations","*Amara, Nara, Kobe University*","common nouns: *the city, the university*"],["Days, months, holidays","*Monday, March, New Year’s Day*","seasons: *spring, autumn* (US: also *fall*)"],["Languages, nationalities, adjectives made from proper names","*English, Japanese, Filipino, Victorian*","school subjects (except languages): *biology, math*"],["A title before a name","*Professor Lee, Dr. Silva*","a title after a name or alone: *Ana Silva, a doctor*; *the professor*"],["Compass directions as regions or names","*the South, Southeast Asia*","directions: *go north*"]]},
+      {table:[["Capitalize","Examples","Do not capitalize"],["Names of people, places, organizations","*Amara, Nara, Kobe University*","common nouns: *the city, the university*"],["Days, months, holidays","*Monday, March, New Year’s Day*","seasons: *spring, fall* (UK: *autumn*)"],["Languages, nationalities, adjectives made from proper names","*English, Japanese, Filipino, Victorian*","school subjects (except languages): *biology, math*"],["A title before a name","*Professor Lee, Dr. Silva*","a title after a name or alone: *Ana Silva, a doctor*; *the professor*"],["Compass directions as regions or names","*the South, Southeast Asia*","directions: *go north*"]]},
       "Days, months and languages are lowercase in Spanish and French but capitalized in English, and this is a frequent error for speakers of those languages. Also, job titles are lowercase in general use: *She is a professor.*, but capitalized before a name: *Professor Lee*.",
       {h:"Title case and sentence case"},
-      "A [[hew-title-case|title case]] heading capitalizes the main words. [[hew-sentence-case|Sentence case]] capitalizes only the first word and proper nouns. Both are styles.",
-      {table:[["Style","Example","Where you see it"],["Title case (Chicago)","*Walking through the Rain: A Study of City Life*","Book titles; many US headlines"],["Title case (AP)","*Walking Through the Rain: A Study of City Life*","Titles of books, films and songs in AP-style news stories"],["Sentence case","*Walking through the rain: A study of city life*","AP-style news headlines; APA article titles in reference lists; many websites; this site’s lesson titles"]]},
-      "The title-case rules differ. In all of them, capitalize the first and last word and major words such as nouns, verbs and adjectives. Chicago style lowercases prepositions whatever their length, and AP capitalizes prepositions and conjunctions of four or more letters. So *through* is lowercase in Chicago but capitalized in AP. If your reader gives you a style, use it, and in all other cases, choose one and be consistent.",
+      "A [[hew-title-case|title case]] heading capitalizes the main words. [[hew-sentence-case|Sentence case]] capitalizes only the first word, proper nouns, and (in most styles) the first word after a colon. Both are styles.",
+      {table:[["Style","Example","Where you see it"],["Title case (Chicago)","*Letters from the City: A Study of Urban Life*","Book titles; many US headlines"],["Title case (AP)","*Letters From the City: A Study of Urban Life*","Titles of books, films and songs in AP-style news stories"],["Sentence case","*Letters from the city: A study of urban life*","AP-style news headlines; APA article titles in reference lists; many websites; this site’s lesson titles"]]},
+      "The title-case rules differ. In all of them, capitalize the first and last word and major words such as nouns, verbs and adjectives. Chicago (18th edition, 2024) lowercases prepositions of four letters or fewer and capitalizes longer ones. AP capitalizes prepositions and conjunctions of four or more letters. So *from* is lowercase in Chicago but capitalized in AP. *Through* is capitalized in both. If your reader gives you a style, use it, and in all other cases, choose one and be consistent.",
       "Do not write whole sentences in ALL CAPITALS. Readers often take them as shouting, and capitals are slower to read.",
       {h:"Dates, titles and abbreviations"},
       "US and UK writers also differ in date order and some abbreviations. In US style the date is month/day/year: *11/23/2026* means 23 November 2026. In UK style it is day/month/year: *23/11/2026*. The date *03/04/2026* is therefore 4 March in the US and 3 April in the UK. For international readers, write the month in words (*November 23, 2026* or *23 November 2026*).",
@@ -427,13 +431,13 @@ ICA.addUnit({
       ["*The cat licked its paws.*","Right. *Its* is a possessive pronoun, like *his* and *her*, and it has no apostrophe."],
       ["*The cat licked it paws.*","The possessive form of *it* is *its*."]
     ]),
-    {id:"e5u11-l4-x2", type:"sort", q:"Does the phrase need an apostrophe, or not?", buckets:["Needs an apostrophe","No apostrophe"], items:[
-      {t:"it’s raining (= it is raining)", b:0, why:"A contraction of *it is*: *it’s*."},
-      {t:"the dog wagged its tail", b:1, why:"*Its* is a possessive pronoun."},
-      {t:"the children’s toys", b:0, why:"A plural without *-s* takes *’s* for possession."},
+    {id:"e5u11-l4-x2", type:"sort", q:"Does the phrase need an apostrophe? The apostrophes have been removed.", buckets:["Needs an apostrophe","No apostrophe"], items:[
+      {t:"its raining (= it is raining)", b:0, why:"A contraction of *it is*: *it’s raining*."},
+      {t:"the dog wagged its tail", b:1, why:"*Its* is a possessive pronoun, so no apostrophe."},
+      {t:"the childrens toys", b:0, why:"A plural without *-s* takes *’s* for possession: *the children’s toys*."},
       {t:"hers, ours, theirs", b:1, why:"Possessive pronouns never take an apostrophe."},
       {t:"the 1990s", b:1, why:"A plural of a number. Chicago style uses no apostrophe."},
-      {t:"the Okafors’ house (the house of the Okafor family)", b:0, why:"A plural possessive. The family name has no apostrophe by itself (*the Okafors*), then one is added for possession."}
+      {t:"the Okafors house (the house of the Okafor family)", b:0, why:"A plural possessive: *the Okafors’ house*. The family name has no apostrophe by itself (*the Okafors*), then one is added for possession."}
     ]},
     {id:"e5u11-l4-x3", type:"spot", q:"Kaito, a first-year undergraduate in information engineering, writes a note for the shared fridge in his house. Tap each place that needs a **change** in standard English.", ask:"needs a change", parts:[
       "“Please ", {t:"dont", flag:true, why:"A contraction needs an apostrophe: *don’t*."}, " take other ", {t:"peoples", flag:true, why:"A plural without *-s* takes *’s* for possession: *people’s*."}, " food. The blue box is ", {t:"mine", flag:false, why:"Correct. Possessive pronouns have no apostrophe."}, ". ", {t:"Its", flag:true, why:"This means *It is*, so it needs an apostrophe: *It’s*."}, " my lunch for ", {t:"Monday", flag:false, why:"Correct. Days of the week have a capital letter."}, ". Thank you ", {t:"all", flag:false, why:"Correct. No change is needed."}, "!”"
@@ -447,16 +451,16 @@ ICA.addUnit({
     ]},
     {id:"e5u11-l4-x5", type:"number", q:"How many words need a capital letter in this sentence? “on friday, amara and tomás spoke spanish with dr. lee in nara.”", answer:8, tol:0, unit:"capitals", why:"*On* (sentence start), *Friday*, *Amara*, *Tomás*, *Spanish*, *Dr.*, *Lee* and *Nara* are eight.", wrongs:[{v:7, tol:0, why:"You missed one. The first word of the sentence also needs a capital."},{v:6, tol:0, why:"You missed two. Check the language, the title *Dr.* and the first word."}], hint2:"Check the first word, the day, the people’s names, the language, the title, and the place."},
     M("e5u11-l4-x6","A US teacher and a UK teacher both write the date *03/04/2026*. What can a reader conclude?",1,[
-      ["Both mean 3 April 2026.","This is the UK reading. In the US the first number is the month."],
-      ["It could mean 4 March (US) or 3 April (UK), so write the month in words for an international reader.","Right. The numeric order differs, so the safe choice is a word for the month."],
-      ["It must be a mistake.","Both orders are normal in their own systems."],
-      ["It means 2026 March 4.","This is the year-first order of ISO dates, which is written *2026-03-04*."]
+      ["Both teachers mean 3 April 2026, the usual reading.","This is the UK reading. In the US the first number is the month."],
+      ["It is unclear: 4 March (US) or 3 April (UK).","Right. The numeric order differs, so for an international reader write the month in words."],
+      ["It must be a mistake, since the two orders clash.","Both orders are normal in their own systems."],
+      ["It means 2026 March 4, in year-first order.","This is the year-first order of ISO dates, which is written *2026-03-04*."]
     ]),
     M("e5u11-l4-x7","Which title is in sentence case?",3,[
-      ["*WALKING THROUGH THE RAIN*","All capitals is not sentence case."],
-      ["*Walking Through the Rain* (main words capitalized)","This is title case (AP style), with the major words capitalized."],
-      ["*walking through the rain* (no capitals at all)","This is all lowercase."],
-      ["*Walking through the rain* (only the first word)","Right. Only the first word and proper nouns have capital letters."]
+      ["*CITY LIGHTS AFTER DARK*","All capitals is not sentence case."],
+      ["*Notes From a Small Kitchen*","This is title case, with the major words capitalized."],
+      ["*a short history of tea*","This is all lowercase. Sentence case still capitalizes the first word."],
+      ["*Walking through the rain*","Right. Only the first word and proper nouns have capital letters."]
     ]),
     {id:"e5u11-l4-x8", type:"explain", q:"A learner sees a market sign that says *Fresh tomato’s, 3 for $1* and asks: “Why do people write *tomato’s*? Is it correct?” Write a short, kind explanation.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what the apostrophe is for, and why the mistake is common.", model:"In standard English, a plural needs only *s*, so the sign should say *tomatoes*. The apostrophe is for missing letters (*it’s*) and for owners (*the farmer’s tomatoes*). This mistake is common in signs and menus, even among native speakers, because the plural *s* and the possessive *’s* sound the same. It is called the greengrocer’s apostrophe. It is not a serious problem, but a careful writer would write *Fresh tomatoes, 3 for $1*.", points:["Says a plain plural needs only s", "Names the two jobs of the apostrophe", "Says the error is common and gives a reason", "Stays kind and short"]}
    ],
@@ -494,13 +498,13 @@ ICA.addUnit({
       {lead:"People speak and write English in very different ways. Neither way is the “real” one. Each fits its job."},
       "Speech is made on the spot. The speaker has no time to edit, the listener is usually present, and the two share a place and a topic. A speaker also has voice, face and hands to help. Writing is made slowly. The writer can plan and edit, but the reader is often far away and has only the page. These conditions shape the grammar.",
       {table:[["","Speech (conversation)","Writing (for example, an essay)"],["Planning","None. It happens in real time.","Time to plan, edit and rewrite."],["Shared context","Often high: *that, here, you know*.","Low: the writer must explain."],["Extra signals","Voice, pauses, face, gestures.","Punctuation and layout."],["Typical sentence","Short; often added piece by piece.","Longer; built with careful structure."]]},
-      "Research on millions of words of real English, such as the work of Douglas Biber and colleagues, shows a pattern. Conversation tends to use more short clauses, pronouns and everyday verbs. Academic writing tends to pack information into longer noun phrases. These are tendencies of whole groups of texts, and a single speaker or writer may differ.",
-      {key:"Speech and writing follow different norms. A feature that is natural in conversation may look odd on the page, and the reverse is also true. Neither is “better”."},
+      "Research on millions of words of real English, such as the work of Douglas Biber and colleagues, shows a pattern. Conversation tends to use more short clauses, pronouns and everyday verbs. Academic writing tends to pack information into longer noun phrases. These are averages across many texts, and one speaker or writer may differ.",
+      {key:"Speech and writing follow different norms. A feature that is natural in conversation may look odd on the page, and the reverse is also true. Neither is “better.”"},
       "This also means that a learner who “speaks like a book” can sound stiff, and a learner who “writes like a conversation” can sound too casual. Good English users switch."
     ]},
     {h:"Features of spoken grammar", body:[
       "Many learners met English mostly in written form, such as textbooks, so spoken grammar can surprise them. Here are the main features. All are normal in native and fluent speech.",
-      {table:[["Feature","Example","What it does"],["Fragment","*Coffee?* *Sounds good.* *Not yet.*","Leaves out words that the listener can supply."],["Ellipsis","*Want some?* *Seen it.*","Drops the subject and an auxiliary at the start."],["Fillers","*um, uh, er*","Gives the speaker thinking time."],["Discourse markers","*well, so, anyway, I mean, you know*","Organize the conversation and show attitude."],["Vague language","*and stuff, or something, kind of, sort of, a bit, and things like that*","Gives a general idea, softens, or shows shared knowledge."],["Repetition and restart","*It’s a, it’s a really good one.*","Shows planning in real time."],["*like*","*It was, like, ten people.* *I was like, no way.*","Marks approximation, a pause, or a quotation of thoughts."]]},
+      {table:[["Feature","Example","What it does"],["Fragment","*Coffee?* *Not yet.* *Great idea!*","Leaves out words that the listener can supply."],["Ellipsis","*Want some?* *Seen it.* *Sounds good.*","Drops the subject (and often an auxiliary) at the start."],["Fillers","*um, uh, er*","Gives the speaker thinking time."],["Discourse markers","*well, so, anyway, I mean, you know*","Organize the conversation and show attitude."],["Vague language","*and stuff, or something, kind of, sort of, a bit, and things like that*","Gives a general idea, softens, or shows shared knowledge."],["Repetition and restart","*It’s a, it’s a really good one.*","Shows planning in real time."],["*like*","*It was, like, ten people.* *I was like, no way.*","Marks approximation, a pause, or a quotation of thoughts."]]},
       "A [[hew-discourse-marker|discourse marker]] such as *well* or *anyway* does not add to the main meaning. It manages the talk: *well* can show a slight disagreement, and *anyway* can return to a topic. [[hew-vague-language|Vague language]] is very common and has real jobs. If you say *We bought milk and eggs and things like that*, you tell the listener that the list is not complete and that they will understand the general idea. In a careful essay, you would usually be exact.",
       "*Like* needs a note. Linguists describe several uses, and they are well recorded in conversation. Some people dislike them, but the dislike is a style opinion. It is not a grammar rule. In formal speech and in writing, many speakers use *like* less, which shows how a speaker chooses a register.",
       {h:"Heads and tails"},
@@ -511,6 +515,7 @@ ICA.addUnit({
       "Heads help the listener to get ready for the topic. Tails check or clarify, often with a friendly tone. Both are common in informal conversation. Do not overstate the claim: they are frequent in the speech of many people, but they are not found in every conversation, and the exact numbers depend on which recordings are counted. They are tools for describing talk. They are not a list of errors, and they do not belong in a formal essay.",
       {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">Head and tail in speech</text><rect class="d-lup" x="14" y="34" width="312" height="44" rx="8" stroke-width="2"/><text x="28" y="54">HEAD: My brother,</text><text x="28" y="72" class="s">names the topic first</text><rect class="d-panel" x="14" y="86" width="312" height="44" rx="8" stroke-width="2"/><text x="28" y="106">MAIN CLAUSE: he lives in Sendai.</text><text x="28" y="124" class="s">a pronoun takes the head’s place</text><rect class="d-panel" x="14" y="158" width="312" height="44" rx="8" stroke-width="2"/><text x="28" y="178">MAIN CLAUSE: It was really good,</text><text x="28" y="196" class="s">a pronoun comes first</text><rect class="d-gold" x="14" y="210" width="312" height="44" rx="8" stroke-width="2"/><text x="28" y="230">TAIL: that film.</text><text x="28" y="248" class="s">names the topic after the clause</text></svg>', alt:"Four boxes. First example: head My brother, then main clause he lives in Sendai. Second example: main clause It was really good, then tail that film.", cap:"A head comes before the main clause. A tail comes after it."},
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese speech does something close to a tail. In *Oishii yo, kore.* (“It’s tasty, this.”), the speaker says the comment first and the thing after. Japanese linguists call this *tōchi* (inversion). Spoken Japanese also drops subjects and particles, as spoken English drops words. So the idea that speech is “looser” is not a feature of English only."
     ]},
     {h:"Writing for different readers", body:[
@@ -521,18 +526,18 @@ ICA.addUnit({
       "In the second version, the head and the *like* are gone. The doubt (*I think*) is checked and replaced by a fact. The vague phrase *and stuff* is replaced by a clear request. The meaning is the same, and the second version is better for a reader who cannot ask a follow-up question.",
       {h:"Speaking like a book"},
       "The reverse also happens. Someone who reads a written text aloud, or who says *I shall be very pleased if you would care to join us* in conversation, can sound distant. You can build spoken fluency by listening to real talk and noticing fragments, markers and contractions. For academic writing, the Academic English units on this site show how written norms work.",
-      {tip:"When you correct a learner’s speech, say what you hear in plain words: “This is natural in speech, but in an essay I would write it as one sentence.” This is more helpful than just saying “wrong”."}
+      {tip:"When you correct a learner’s speech, say what you hear in plain words: “This is natural in speech, but in an essay I would write it as one sentence.” This is more helpful than just saying “wrong.”"}
     ]}
    ],
    try:[
     M("e5u11-l5-x1","A tutor says: “Heads and tails are errors that learners should avoid.” What would you reply?",1,[
-      ["The tutor is right. They are grammar mistakes.","Heads and tails are described as normal in conversation, including among native speakers."],
-      ["They are normal features of informal speech, but a formal essay would usually use one clause.","Right. The same sentence can be natural in conversation and unnatural in a report."],
+      ["The tutor is right. They are grammar mistakes in any setting.","Heads and tails are described as normal in conversation, including among native speakers."],
+      ["They are normal in informal speech, but an essay would use one clause.","Right. The same sentence can be natural in conversation and unnatural in a report."],
       ["They are found in every conversation, so students must use them.","They are common, but not used in every conversation, and no learner has to use them."],
-      ["They only appear in writing.","They are a spoken pattern."]
+      ["They only appear in writing, not in natural speech.","They are a spoken pattern."]
     ],{listen:"e5u11-l5-a1"}),
     {id:"e5u11-l5-x2", type:"sort", q:"Is each sentence more typical of conversation or of formal writing?", buckets:["Conversation","Formal writing"], items:[
-      {t:"Coffee? Sounds good.", b:0, why:"Fragments are normal in conversation."},
+      {t:"Coffee? Sounds good.", b:0, why:"Short forms like these are normal in conversation."},
       {t:"The committee will review all applications received before the deadline.", b:1, why:"A long noun phrase and careful structure are typical of formal writing."},
       {t:"It was, like, ten people or something.", b:0, why:"*Like* and *or something* are vague language of speech."},
       {t:"It was really good, that film.", b:0, why:"A tail is a spoken pattern."},
@@ -547,14 +552,12 @@ ICA.addUnit({
       ["fragment","*Not yet.*","A short reply without a full clause."]
     ]},
     {id:"e5u11-l5-x4", type:"spot", q:"Tap each part of this spoken message that you would **change** if you turned it into a formal email.", ask:"would change", parts:[
-      "“", {t:"So, ", flag:true, why:"A discourse marker of speech. A formal email usually starts with a greeting or the main point."}, "the report, ", {t:"it’s ", flag:true, why:"This is the pronoun of a head (*the report, it…*). Write *The report is…*."}, "due ", {t:"like", flag:true, why:"*Like* as an approximator is spoken. Write *due on* or *due by*."}, " on Friday, ", {t:"and stuff", flag:true, why:"Vague language. Name the items, or delete the phrase."}, ". Please send me ", {t:"your section", flag:false, why:"Fine. A clear, exact request."}, " by Thursday.”"
+      "“", {t:"So, ", flag:true, why:"A discourse marker of speech. A formal email usually starts with a greeting or the main point."}, "the report", {t:", it’s ", flag:true, why:"This comma and pronoun follow a head (*the report, it…*). Write *The report is…* with no comma."}, " due ", {t:"like", flag:true, why:"*Like* as an approximator is spoken. Write *due on* or *due by*."}, " on Friday, ", {t:"and stuff", flag:true, why:"Vague language. Name the items, or delete the phrase."}, ". Please send me ", {t:"your section", flag:false, why:"Fine. A clear, exact request."}, " by Thursday.”"
     ]},
     {id:"e5u11-l5-x5", type:"order", q:"Put these steps in a sensible order for turning a spoken message into a formal written one.", items:[
       {t:"Read the spoken version and find the main point.", why:"You need the main point before you can organize the rest."},
-      {t:"Remove fillers, markers and vague phrases.", why:"They have a job in speech, but a reader cannot ask what *stuff* means."},
-      {t:"Rewrite heads and tails as one clause.", why:"The topic goes in the subject, and the pronoun goes."},
-      {t:"Replace uncertain words with exact facts.", why:"A reader needs dates and names."},
-      {t:"Read it as the recipient and check the tone.", why:"The last step checks that it fits the reader."}
+      {t:"Rewrite it in full written sentences: remove fillers and vague words, and turn heads and tails into one clause.", why:"You can only rewrite well once you know the main point. A reader cannot ask what *stuff* means."},
+      {t:"Read it as the recipient and check the tone.", why:"You can only check the tone of a finished text, so this step comes last."}
     ]},
     {id:"e5u11-l5-x6", type:"number", q:"How many of these sentences contain a **head** or a **tail**? “1. My sister, she works in Kobe. 2. The train leaves at nine. 3. It’s a great place, that restaurant. 4. Coffee? 5. That book on the table, did you read it?”", answer:3, tol:0, unit:"sentences", why:"Sentence 1 has a head (*My sister*). Sentence 3 has a tail (*that restaurant*). Sentence 5 has a head (*That book on the table*). Sentence 2 is a plain clause, and sentence 4 is a fragment.", wrongs:[{v:2, tol:0, why:"You missed one. Check sentence 5: *That book on the table* is a head."},{v:4, tol:0, why:"*Coffee?* is a fragment, not a head or a tail. *The train leaves at nine* has neither."}], hint2:"Look for a noun phrase that is repeated by a pronoun in the clause."},
     {id:"e5u11-l5-x7", type:"explain", q:"A student says: “My teacher says that *like* is bad grammar. I hear people use it a lot. Which is right?” Write a short answer you could give.", size:"3–5 sentences", prompt:"I would say: …", hint:"Separate grammar from style, and mention the reader.", model:"People use *like* in several ways, and linguists describe them as normal features of everyday speech. Calling it “bad grammar” mixes grammar with style. In a formal essay or an interview, many speakers use it less, because the setting calls for a more careful register. So your teacher may be right about a school essay, and what you hear in conversation is also real English. I would suggest that you notice it and decide when to use it.", points:["Separates grammar from style or register", "Says that like is a normal feature of speech", "Says that formal settings often avoid it", "Offers a practical suggestion"]},
@@ -582,10 +585,72 @@ ICA.addUnit({
   }
   ],
   checkpoint:["e5u11-q01","e5u11-q03","e5u11-q07","e5u11-q11","e5u11-q14","e5u11-q19","e5u11-q22","e5u11-q25","e5u11-q29","e5u11-q33","e5u11-q38","e5u11-q43"],
+  cpBank:[
+   Q("e5u11-cp01","e5u11-l1",1,"A learner asks why *gnaw* has a *g* that nobody says. Which answer is accurate?",2,[
+     ["Writers added the *g* in the 1500s to make the word look like Latin.","That is the story of *debt* and *doubt*. The *g* in *gnaw* is older."],
+     ["The *g* shows that the vowel after it is long.","Letters before a vowel do not mark length. Magic *e* works at the end of a word."],
+     ["People once said the *g*; the sound was lost, but the spelling stayed.","Right. Like the *k* in *knight*, the *g* is a fossil of an older pronunciation."],
+     ["Noah Webster added the *g* for American readers in 1828.","Webster simplified spellings, and *gnaw* has the *g* in UK spelling too."]]),
+   Q("e5u11-cp02","e5u11-l5",2,"In a meeting, a speaker says: “Well, the budget, it’s kind of tight.” What is *the budget, it’s…*?",0,[
+     ["A head: the topic comes first, then a pronoun for it.","Right. *The budget* sets the topic, and *it* stands for it in the clause."],
+     ["A tail: the topic comes after the clause.","A tail comes at the end, as in *It’s tight, the budget.*"],
+     ["A fragment: a short reply without a full clause.","The speaker says a full clause, *it’s kind of tight*."],
+     ["A filler: a sound that gives the speaker time.","*Well* is a discourse marker. *The budget* is a noun phrase with a meaning."]]),
+   Q("e5u11-cp03","e5u11-l1",3,"Why is the *i* in *mine* said /aɪ/, while the *i* in *machine* is said /i/?",1,[
+     ["The final *e* makes the *i* long in *mine* but short in *machine*, as usual.","Both words end in *e*, so magic *e* cannot explain the difference."],
+     ["*Mine* changed in the Vowel Shift; *machine* came later from French.","Right. Words borrowed after the shift often kept the continental vowel values."],
+     ["*Mine* is the American form, and *machine* is the British form.","Both words are said this way in GA and SSBE."],
+     ["Webster respelled *mine* in 1828 to show its American sound.","The spelling of *mine* is much older, and Webster did not change it."]]),
+   Q("e5u11-cp04","e5u11-l2",1,"Which is the correct *-ing* form of *swim*?",1,[
+     ["*swiming*","*Swim* ends in one vowel letter + one consonant letter and is stressed, so the *m* doubles."],
+     ["*swimming*","Right. One vowel letter + one consonant letter, stressed: double the *m*."],
+     ["*swimmming*","Only one extra *m* is added."],
+     ["*swimeing*","There is no *e* to keep or drop in *swim*."]]),
+   Q("e5u11-cp05","e5u11-l2",2,"Lena writes *occured* in a report. Which correction and reason fit?",3,[
+     ["Keep *occured*: two-syllable words do not double.","*Begin* and *refer* double. The stress decides, not the number of syllables."],
+     ["Keep *occured*: the stress is on the first syllable.","*Occur* is stressed on the last syllable: *ocCUR*."],
+     ["*occurred* in British English only; US writes *occured*.","The US/UK difference is about *l* (*traveled*). Both write *occurred*."],
+     ["*occurred*: the stress is on the last syllable, so the *r* doubles.","Right. One vowel letter + one consonant letter, stressed: *occurring, occurred*."]]),
+   Q("e5u11-cp06","e5u11-l2",2,"Your company uses US spelling. A UK colleague writes: *The organisation cancelled the programme on monday.* Which version is right?",3,[
+     ["*The organisation canceled the program on Monday.*","*Organisation* is UK spelling. US writes *organization*."],
+     ["*The organization canceled the programme on Monday.*","*Programme* is UK spelling. US writes *program*."],
+     ["*The organization cancelled the programme on monday.*","These keep the UK forms, and days of the week need a capital."],
+     ["*The organization canceled the program on Monday.*","Right. US spelling (*-ization*, one *l*, *program*), and a capital only for the day."]]),
+   Q("e5u11-cp07","e5u11-l3",1,"Which sentence uses a colon correctly?",1,[
+     ["*You need: a pen and some paper.*","The part before a colon should be a full clause."],
+     ["*Bring two things: a pen and some paper.*","Right. A full clause comes first, and the colon introduces the list."],
+     ["*Because it rained: we stayed at home.*","The first part is not a full clause, and a comma is the usual mark here."],
+     ["*She asked for: tea, rice and bread.*","The colon splits the verb from its object."]]),
+   Q("e5u11-cp08","e5u11-l3",2,"A news writer follows AP style. How should she write this list?",0,[
+     ["*We sold cakes, cookies and pies.*","Right. AP generally leaves out the serial comma unless a list would be unclear."],
+     ["*We sold cakes, cookies, and pies.*","This is Chicago and APA style, with the serial comma."],
+     ["*We sold cakes cookies and pies.*","List items need commas between them in every style."],
+     ["*We sold cakes, cookies, and, pies.*","No style puts a comma after *and* in a list."]]),
+   Q("e5u11-cp09","e5u11-l4",3,"A US student writes: *My teacher called it “easy”, but its not.* What needs to change?",2,[
+     ["Only *its*: write *it’s*. The comma is fine outside the marks.","In US style, the comma goes inside the closing marks."],
+     ["Only the comma: move it inside. *Its* is correct here.","*Its* is the possessive. Here the meaning is *it is*, so write *it’s*."],
+     ["Move the comma inside the marks, and write *it’s*.","Right. US style puts the comma inside: *“easy,” but it’s not.*"],
+     ["Use single marks, and write *its’*.","US style uses double marks, and *its’* is never correct."]]),
+   Q("e5u11-cp10","e5u11-l4",2,"The Garcia family owns one car. Which sentence is correct?",0,[
+     ["*The Garcias’ car is new.*","Right. The plural family name is *the Garcias*, and a plural in *-s* adds only an apostrophe."],
+     ["*The Garcia’s car is new.*","This reads as one person called Garcia. The family is plural."],
+     ["*The Garcias car is new.*","The possessive needs an apostrophe."],
+     ["*The Garcias’s car is new.*","A plural that ends in *-s* adds only the apostrophe."]]),
+   Q("e5u11-cp11","e5u11-l4",3,"A blog uses sentence case for headings. Which heading fits its style?",2,[
+     ["*Five Easy Meals for Busy Weeknights*","This is title case, with the main words capitalized."],
+     ["*a weekend walk around nairobi in june*","Sentence case still capitalizes the first word and proper nouns (*Nairobi*, *June*)."],
+     ["*Ten tips for visiting Lagos in July*","Right. The first word and the proper nouns (*Lagos*, *July*) take capitals."],
+     ["*WHAT TO PACK FOR A TRIP TO PERU*","All capitals is not sentence case, and readers may take it as shouting."]]),
+   Q("e5u11-cp12","e5u11-l5",3,"Ana writes in a report: *The survey, it shows clear results and stuff.* Which revision fits formal writing best?",3,[
+     ["*The survey, it shows clear results.*","The head (*The survey, it…*) is still there."],
+     ["*The survey shows clear results and stuff.*","*And stuff* is vague language. Name the results, or delete it."],
+     ["*The survey, shows clear results.*","A comma between a subject and its verb is wrong."],
+     ["*The survey shows clear results.*","Right. One clause, no head, and no vague phrase."]])
+  ],
   bank:[
    /* ---- Lesson 1: why spelling is irregular ---- */
    Q("e5u11-q01","e5u11-l1",1,"Which statement best explains why English spelling and pronunciation often disagree?",1,[
-     ["English spelling was never planned, so it is random.","It is not random. Most irregular spellings have a historical reason."],
+     ["English spelling was never planned, so it is completely random.","It is not random. Most irregular spellings have a historical reason."],
      ["Spelling became fairly fixed while pronunciation kept changing.","Right. The letters kept older pronunciations, such as the *k* in *knight*."],
      ["Speakers pronounce words wrongly.","Pronunciation changes naturally. It is not an error."],
      ["The English alphabet has too few letters.","The number of letters is only one small factor. The history of the spelling matters more."]]),
@@ -601,40 +666,40 @@ ICA.addUnit({
      ["The *g* in *gnat*.","The *g* was once pronounced."]]),
    Q("e5u11-q04","e5u11-l1",1,"Who set up the first printing press in England, and in which year?",0,[
      ["William Caxton, in 1476, at Westminster.","Right. Printing made spelling more stable over the following centuries."],
-     ["Samuel Johnson, in 1755.","1755 is the date of Johnson’s dictionary, not a press."],
+     ["Samuel Johnson, in 1755, in London.","1755 is the date of Johnson’s dictionary, not a press."],
      ["Noah Webster, in 1828.","1828 is the date of Webster’s American dictionary."],
-     ["Johannes Gutenberg, in 1476.","Gutenberg worked in Mainz, Germany, from about 1450. He never had a press in England."]]),
+     ["Johannes Gutenberg, in 1476, in central London.","Gutenberg worked in Mainz, Germany, from about 1450. He never had a press in England."]]),
    Q("e5u11-q05","e5u11-l1",2,"A learner says, “English spelling makes no sense.” Which answer is the most accurate and helpful?",3,[
-     ["“You are right. Just memorize every word.”","This is discouraging and not accurate."],
-     ["“It is easy once you learn the alphabet.”","This hides the real difficulty."],
-     ["“It is a mistake. Nobody can explain it.”","Many oddities can be explained by history."],
-     ["“It looks that way, but many oddities have reasons, such as old sounds and Latin spellings, and there are also useful patterns.”","Right. It respects the learner’s experience and gives hope."]]),
+     ["“You are right. There is no system at all, so you must memorize every word.”","This is discouraging and not accurate."],
+     ["“It is easy once you learn the alphabet and say each letter.”","This hides the real difficulty."],
+     ["“It is a mistake in the language, and nobody can explain it.”","Many oddities can be explained by history."],
+     ["“It looks that way, but history explains a lot, and there are patterns.”","Right. It respects the learner’s experience and gives hope: old sounds and Latin spellings explain a lot."]]),
    Q("e5u11-q06","e5u11-l1",2,"Mei notices that *sign* and *signature* look alike though the *g* is silent in one of them. What does this show?",2,[
      ["The spelling is wrong in one of the words.","Both spellings are standard."],
      ["Spelling only records sounds.","If it did, the two would not look alike."],
      ["Spelling also keeps related words visible, even when the sounds change.","Right. Spelling is a compromise between sound and meaning."],
-     ["The word *signature* is a recent invention.","It is not recent, and this does not explain the spelling."]]),
+     ["The word *signature* is a recent invention, so it follows newer spelling rules.","It is not recent, and this does not explain the spelling."]]),
    Q("e5u11-q07","e5u11-l1",3,"Toby, a master’s student in Japanese linguistics who used to teach English, is asked: “Did Noah Webster invent American spelling?” Which answer is the most accurate?",1,[
-     ["Yes, he invented every American spelling in 1828.","Many differences were already present or developed in other ways."],
-     ["He helped to make some spellings, such as *color* and *center*, standard in the US through his dictionaries, but not all his ideas were adopted.","Right. His role was important but limited."],
-     ["No, he had no influence.","His dictionary and spelling book were widely used."],
-     ["He changed all English spelling worldwide.","His influence was mostly in the US."]]),
-   Q("e5u11-q08","e5u11-l1",3,"A student asks why the Japanese word for “today” changed its written form in 1946 but English never made such a change. Which is the best part of an answer?",0,[
-     ["Japan introduced a modern kana system by government decision, while no body controls English spelling.","Right. English has no official authority that can order a reform."],
-     ["English speakers do not care about spelling.","Many care a great deal, and reforms have been proposed."],
-     ["English spelling is already perfectly regular.","It is not. Many spellings are irregular, and this lesson shows why."],
-     ["Japanese does not change.","It did change, in 1946."]]),
+     ["Yes. He invented every American spelling in his 1828 dictionary.","Many differences were already present or developed in other ways."],
+     ["He made some spellings, such as *color*, standard in the US.","Right. His role was important but limited: some of his bolder ideas did not last."],
+     ["No. His dictionary had no effect on how Americans spell.","His dictionary and spelling book were widely used."],
+     ["He changed English spelling in every country, not only the US.","His influence was mostly in the US."]]),
+   Q("e5u11-q08","e5u11-l1",3,"Why has English never had an official spelling reform?",0,[
+     ["No body controls English spelling, and many countries use it.","Right. There is no academy for English, so no one can order a reform. A reform would also have to choose one accent."],
+     ["Nobody has ever proposed a reform of English spelling.","People have proposed reforms for centuries, and only small changes have lasted."],
+     ["English spelling is already regular, so no reform is needed.","It is not. Many spellings are irregular, and this lesson shows why."],
+     ["Johnson’s dictionary of 1755 was the official reform.","Johnson’s dictionary was a widely used reference, not a reform ordered by any authority."]]),
    Q("e5u11-q09","e5u11-l1",2,"Why do *bite*, *meet* and *house* have letters that stand for different sounds than in Italian or Spanish?",3,[
-     ["Because the words are borrowed from French.","They are native English words."],
-     ["Because English teachers changed the rules in school.","The change was a natural change in speech."],
-     ["Because the letters were chosen at random.","The letters had regular values at first."],
-     ["Because the Great Vowel Shift changed the long vowels, while the spellings changed much less.","Right. The sounds moved, the spellings stayed."]]),
+     ["Because the words were borrowed from French after 1066.","They are native English words."],
+     ["Because English teachers changed the rules in schools.","The change was a natural change in speech."],
+     ["Because English scribes chose the vowel letters at random.","The letters had regular values at first."],
+     ["Because the Great Vowel Shift moved the sounds, not the spellings.","Right. The sounds moved, the spellings stayed."]]),
    /* ---- Lesson 2: spelling patterns ---- */
    Q("e5u11-q10","e5u11-l2",1,"What does a final silent *e* usually show in a word such as *kite*?",0,[
      ["The vowel before the consonant is long.","Right. Compare *kit* and *kite*."],
      ["The word is a verb.","The final *e* does not show word class."],
      ["The word is a loanword.","It is a native English pattern."],
-     ["The consonant is doubled.","A final *e* does not double a consonant."]]),
+     ["The consonant before the *e* is doubled.","A final *e* does not double a consonant."]]),
    Q("e5u11-q11","e5u11-l2",1,"Which is the correct *-ing* form of *begin*?",2,[
      ["*begining*","*Begin* is stressed on the last syllable and ends in one vowel and one consonant, so the *n* doubles."],
      ["*beginnning*","Only one *n* is doubled, not two."],
@@ -656,31 +721,31 @@ ICA.addUnit({
      ["*home*","It follows the pattern."],
      ["*bike*","It follows the pattern."]]),
    Q("e5u11-q15","e5u11-l2",2,"Amara spells *recieve* in an email. What is the best correction and tip?",2,[
-     ["*recieve* is correct, because *i* comes before *e*.","After *c*, the rule puts *e* before *i*: *receive*."],
-     ["*recieve* is correct in the US.","It is not correct in the US or UK."],
-     ["*receive*: “i before e, except after c” works for words with the sound /iː/, but learn the exceptions.","Right. The rule works here, although it fails in many other words."],
-     ["*receve*, because the second vowel is not stressed.","The spelling *receve* is not used."]]),
+     ["*recieve* is correct, because *i* always comes before *e*.","After *c*, the rule puts *e* before *i*: *receive*."],
+     ["*recieve* is correct in American English, but not in British English.","It is not correct in the US or UK."],
+     ["*receive*: “i before e, except after c” works for the *ee* sound.","Right. The rule works for the *ee* sound (GA /i/) after a consonant, although it fails in many other words."],
+     ["*receve*, because the second vowel is long and unstressed.","The spelling *receve* is not used."]]),
    Q("e5u11-q16","e5u11-l2",2,"Which sentence uses GA and SSBE accurately about *tomato*?",3,[
      ["The spelling differs in the two countries.","The spelling is the same."],
      ["The pronunciation is the same in both.","GA and SSBE say the second vowel differently."],
-     ["GA says /təˈmɑːtəʊ/ and SSBE says /təˈmeɪtoʊ/.","These are reversed."],
-     ["The spelling is the same, but GA says /təˈmeɪtoʊ/ and SSBE says /təˈmɑːtəʊ/.","Right. The spelling is shared, and the vowels differ between the accents."]]),
+     ["The spelling is the same, but GA says /təˈmɑːtəʊ/ and SSBE says /təˈmeɪtoʊ/.","These are reversed."],
+     ["The spelling is the same; GA says /təˈmeɪtoʊ/, SSBE /təˈmɑːtəʊ/.","Right. The spelling is shared, and the vowels differ between the accents."]]),
    Q("e5u11-q17","e5u11-l2",3,"Tomás writes a US report. He uses *color* and *organize* in the first page, and *centre* and *behaviour* on the second page. What is the best advice?",1,[
-     ["Leave it. Readers do not notice.","Mixed sets look careless to many readers."],
-     ["Choose one set, here US, and change *centre* to *center* and *behaviour* to *behavior*.","Right. Keep one set through the whole report."],
-     ["Change everything to UK spelling.","Either set is fine, but the report is meant for a US reader."],
-     ["Use only words with no spelling difference.","This is impossible and not needed."]]),
+     ["Leave it. Most readers do not notice mixed spellings.","Mixed sets look careless to many readers."],
+     ["Choose one set, here US: *center* and *behavior*.","Right. Keep one set through the whole report."],
+     ["Change everything to UK spelling for consistency.","Either set is consistent, but the report is meant for a US reader."],
+     ["Use only words with no US/UK spelling difference.","This is impossible and not needed."]]),
    Q("e5u11-q18","e5u11-l2",3,"A teacher says, “There are no spelling rules in English.” How would you reply most accurately?",0,[
-     ["There are many useful patterns, such as magic *e* and the doubling rule, with some real exceptions.","Right. Patterns help, and exceptions should be learned too."],
-     ["The teacher is correct. Rules do not exist.","Many patterns work most of the time."],
-     ["Every word follows a rule, with no exceptions.","There are real exceptions, such as *give*."],
-     ["Only the US has spelling rules.","Both US and UK have patterns."]]),
+     ["There are useful patterns, such as doubling, with some real exceptions.","Right. Patterns such as magic *e* and doubling help, and exceptions should be learned too."],
+     ["The teacher is correct: English has no spelling rules at all.","Many patterns work most of the time."],
+     ["Every word follows a rule, and there are no exceptions.","There are real exceptions, such as *give*."],
+     ["Only American English has spelling rules; British does not.","Both US and UK have patterns."]]),
    /* ---- Lesson 3: commas and other marks ---- */
    Q("e5u11-q19","e5u11-l3",1,"What is the serial comma?",2,[
-     ["A comma before a quotation.","That is a different use of the comma."],
-     ["A comma after an introductory phrase.","That is a different use."],
-     ["The comma before *and* or *or* in a list of three or more items.","Right. It is also called the Oxford comma."],
-     ["A comma that separates two full sentences.","That is a comma splice."]]),
+     ["A comma before a quotation, as in *He said, “Yes.”*","That is a different use of the comma."],
+     ["A comma after an introductory phrase, such as *After lunch,*","That is a different use."],
+     ["A comma before *and* or *or* in a list of three or more.","Right. It is also called the Oxford comma."],
+     ["A comma that joins two full sentences without a conjunction.","That is a comma splice."]]),
    Q("e5u11-q20","e5u11-l3",1,"Which style guide generally uses the serial comma?",0,[
      ["Chicago Manual of Style","Right. Chicago recommends it. AP generally omits it unless it is needed for clarity."],
      ["AP Stylebook","AP generally does not use it."],
@@ -692,10 +757,10 @@ ICA.addUnit({
      ["*He said, “I’m ready”.*","In US style the period goes inside the marks."],
      ["*He said “I’m ready”.*","The comma is missing and the period is outside."]]),
    Q("e5u11-q22","e5u11-l3",2,"What is the difference in meaning between these sentences? *My brother who lives in Sendai is a pilot.* and *My brother, who lives in Sendai, is a pilot.*",2,[
-     ["There is no difference.","Commas change the meaning here."],
-     ["The first says I have no brother.","It says that I have more than one."],
-     ["The first suggests more than one brother, and the second suggests one.","Right. Without commas the clause identifies which brother."],
-     ["The second is incorrect.","Both are correct, with different meanings."]]),
+     ["There is no difference; the commas are optional here.","Commas change the meaning here."],
+     ["The first says that I have no brother at all.","It says that I have more than one."],
+     ["The first suggests more than one brother; the second, just one.","Right. Without commas the clause identifies which brother."],
+     ["The second is incorrect, because it has extra commas.","Both are correct, with different meanings."]]),
    Q("e5u11-q23","e5u11-l3",2,"Which sentence has a comma splice?",3,[
      ["*I called Mei, but she did not answer.*","A comma before *but* joining two clauses is correct."],
      ["*After lunch, we went home.*","A comma after an introduction is correct."],
@@ -707,15 +772,15 @@ ICA.addUnit({
      ["*Dear Sam; thank you.*","A greeting takes a comma or a colon."],
      ["*Because I was late; I missed the bus.*","The first part is not a full sentence."]]),
    Q("e5u11-q25","e5u11-l3",3,"Mariya, who studies English interpreting, writes “*Mei, likes tea.*” in a practice email. What should you tell her?",0,[
-     ["Remove the comma: English has no comma between a subject and its verb.","Right. Japanese 、 and English commas work differently."],
-     ["The comma is correct because Mei is a name.","A comma after a subject name is not needed."],
-     ["Add a comma after *likes*.","This also splits the verb and object."],
-     ["Use a semicolon instead.","A semicolon is wrong here."]]),
+     ["Remove the comma: no comma goes between a subject and its verb.","Right. Japanese 、 and English commas work differently."],
+     ["The comma is correct, because *Mei* is a name.","A comma after a subject name is not needed."],
+     ["Add another comma after *likes* to balance the first one in the sentence.","This also splits the verb and object."],
+     ["Use a semicolon instead, to show a topic.","A semicolon joins two full sentences, so it is wrong here."]]),
    Q("e5u11-q26","e5u11-l3",3,"A company’s house style says “Use double quotation marks.” A writer trained in the UK writes: *The manager called it ‘a small problem’.* What should the editor change for a US audience?",2,[
-     ["Nothing. Single marks are always correct.","In US style, double marks are the default."],
-     ["Only the period.","Both the marks and the period change."],
-     ["Use double marks and place the period inside: *The manager called it “a small problem.”*","Right. US style uses double marks, and the period goes inside them."],
-     ["Delete the quotation marks.","This changes the meaning."]]),
+     ["Nothing. Single marks are correct in every style.","In US style, double marks are the default."],
+     ["Change only the period; single marks are fine in US style.","Both the marks and the period change."],
+     ["Use double marks and put the period inside them.","Right. US style: *The manager called it “a small problem.”*"],
+     ["Delete the quotation marks, since the words are not a quote.","This changes the meaning: the marks show that these were the manager’s words."]]),
    Q("e5u11-q27","e5u11-l3",1,"Which mark is used for a range such as *pages 10–20*?",1,[
      ["A hyphen","A hyphen joins words; a range uses an en dash."],
      ["An en dash","Right. An en dash marks a range of numbers or dates."],
@@ -723,10 +788,10 @@ ICA.addUnit({
      ["A colon","A colon introduces something."]]),
    /* ---- Lesson 4: apostrophes and capitals ---- */
    Q("e5u11-q28","e5u11-l4",1,"What are the two main jobs of an apostrophe?",3,[
-     ["To make plurals and show stress.","Plurals do not use an apostrophe, usually."],
+     ["To make plurals and show stress.","Plurals usually take no apostrophe, and stress is not marked in spelling."],
      ["To mark questions and quotations.","These are different marks."],
      ["To show silent letters and word origin.","These are not apostrophe jobs."],
-     ["To show missing letters in a contraction and to show possession.","Right. These are the two main jobs."]]),
+     ["To mark contractions and possession.","Right. These are the two main jobs."]]),
    Q("e5u11-q29","e5u11-l4",1,"Which is the correct possessive for more than one student?",0,[
      ["*the students’ books*","Right. The plural ends in *-s*, so add only an apostrophe."],
      ["*the student’s books*","This means one student."],
@@ -753,66 +818,66 @@ ICA.addUnit({
      ["2026 March 4","This is a year-first order."],
      ["It is not a valid date.","It is valid in both systems, with different meanings."]]),
    Q("e5u11-q34","e5u11-l4",3,"A friend’s shop sign says *Fresh egg’s*. How should you respond kindly?",2,[
-     ["Tell the friend that this is a serious error.","This is harsh, and the error is common."],
-     ["Say nothing and tell other people.","This is not kind."],
-     ["Say that a plural needs only *s* (*eggs*), that the mistake is very common, and that the apostrophe is for owners and missing letters.","Right. It explains the rule briefly and kindly."],
-     ["Say that the apostrophe is correct.","It is not standard."]]),
+     ["Tell the friend that this is a serious, embarrassing error.","This is harsh, and the error is common."],
+     ["Say nothing to the friend, but mention it to other people.","This is not kind."],
+     ["Say that a plural needs only *s* (*eggs*), and the mistake is common.","Right. It explains the rule briefly and kindly. The apostrophe is for owners and missing letters."],
+     ["Say that the apostrophe is correct, because *egg* is a noun.","It is not standard. A plain plural takes no apostrophe."]]),
    Q("e5u11-q35","e5u11-l4",3,"Kaito, a first-year undergraduate, writes a note: “Dont take other peoples food.” Which two corrections are needed?",0,[
      ["*Don’t* and *people’s*","Right. A contraction needs an apostrophe, and *people* is an irregular plural that takes *’s* for possession."],
      ["*Dont’* and *peoples’*","The apostrophes are in the wrong places."],
      ["*Do not* and *peoples*","*Do not* is fine, but *peoples* still needs the apostrophe."],
      ["Only *Don’t*","*People’s* also needs correction."]]),
    Q("e5u11-q36","e5u11-l4",2,"Which title is in sentence case?",1,[
-     ["*HOW TO WRITE A GOOD EMAIL*","All capitals is not sentence case."],
-     ["*How to write a good email* (only the first word)","Right. Only the first word is capitalized, since there is no proper noun."],
-     ["*how to write a good email* (no capitals at all)","The first word needs a capital."],
-     ["*How to Write a Good Email* (main words capitalized)","This is title case."]]),
+     ["*TIPS FOR A CALMER MORNING*","All capitals is not sentence case."],
+     ["*How to write a good email*","Right. Only the first word is capitalized, since there is no proper noun."],
+     ["*why we sleep less in summer*","The first word needs a capital."],
+     ["*How to Plan a Better Meeting*","This is title case, with the main words capitalized."]]),
    /* ---- Lesson 5: spoken and written grammar ---- */
    Q("e5u11-q37","e5u11-l5",1,"Which pair best describes the main difference between speech and writing?",2,[
-     ["Speech has no grammar, and writing does.","Speech has its own grammar."],
-     ["Writing is always better than speech.","Neither is better; each fits its job."],
-     ["Speech is planned in real time with shared context, and writing can be planned and edited for a distant reader.","Right. The conditions of production shape the grammar."],
-     ["Speech is only for informal topics.","People also give formal speeches."]]),
+     ["Speech has no grammar of its own, and writing does.","Speech has its own grammar."],
+     ["Writing is always better than speech, because it is planned.","Neither is better; each fits its job."],
+     ["Speech happens in real time with shared context; writing can be edited.","Right. The conditions of production shape the grammar."],
+     ["Speech is only for informal topics, and writing is for all the formal ones.","People also give formal speeches."]]),
    Q("e5u11-q38","e5u11-l5",1,"What is a *head* in spoken grammar?",0,[
-     ["A noun phrase at the start that sets the topic, followed by a clause with a pronoun for it.","Right. For example: *My brother, he lives in Sendai.*"],
-     ["A noun phrase at the end that clarifies a pronoun.","That is a tail."],
-     ["A filler such as *um*.","A filler is a different feature."],
-     ["The first word of a sentence.","A head is a particular spoken pattern."]]),
+     ["A noun phrase at the start that sets the topic before a clause.","Right. The clause then uses a pronoun for it: *My brother, he lives in Sendai.*"],
+     ["A noun phrase at the end of the clause that clarifies a pronoun in it.","That is a tail."],
+     ["A filler such as *um* that gives thinking time.","A filler is a different feature."],
+     ["The first word of any sentence, spoken or written.","A head is a particular spoken pattern."]]),
    Q("e5u11-q39","e5u11-l5",1,"Which sentence has a tail?",1,[
      ["*My sister, she works in Kobe.*","This has a head."],
      ["*It was really good, that film.*","Right. *That film* comes after the clause."],
      ["*Coffee?*","This is a fragment."],
      ["*The train leaves at nine.*","This is a plain clause."]]),
    Q("e5u11-q40","e5u11-l5",2,"Which statement about *like* in speech is the most accurate?",3,[
-     ["It is always a grammar error.","Linguists describe it as a regular feature of speech."],
-     ["It is used only by young people.","It is used in many ages and groups."],
-     ["It is not used in any formal setting.","Its use varies, and speakers use it less in formal talk."],
-     ["It has several uses, and it is a normal part of conversation. People may use it less in formal settings.","Right. It is a feature of speech, and its use depends on the setting."]]),
+     ["It is always a grammar error, in speech and in writing.","Linguists describe it as a regular feature of speech."],
+     ["It is mostly a habit of young people, who use it only in informal talk.","It is used in many ages and groups."],
+     ["It is not used in formal settings at all.","Its use varies, and speakers use it less in formal talk."],
+     ["It has several normal uses in conversation, less so in formal settings.","Right. It is a feature of speech, and its use depends on the setting."]]),
    Q("e5u11-q41","e5u11-l5",2,"Why is vague language such as *and things like that* useful in conversation?",2,[
-     ["It shows that the speaker does not know the topic.","It often shows shared knowledge."],
-     ["It is always a sign of poor English.","It has real jobs."],
-     ["It gives a general idea and shows that the speaker assumes the listener understands.","Right. It has a real job in conversation."],
-     ["It makes the sentence grammatical.","It does not do this."]]),
+     ["It shows that the speaker does not know the topic well.","It often shows shared knowledge."],
+     ["It is a sign of poor English that learners should avoid.","It has real jobs."],
+     ["It gives a general idea and assumes the listener understands.","Right. It has a real job in conversation."],
+     ["It makes the sentence grammatical and complete.","It does not do this."]]),
    Q("e5u11-q42","e5u11-l5",2,"Which version of this message is better for a formal email? Spoken: “So, the report, it’s due like Friday and stuff.”",1,[
      ["*So, the report, it’s due like Friday and stuff.*","This is the spoken version."],
      ["*The report is due on Friday.*","Right. It removes the marker, head, *like* and vague phrase."],
      ["*The report, it is due Friday.*","The head remains."],
      ["*Report due Friday and stuff.*","The vague phrase remains."]]),
    Q("e5u11-q43","e5u11-l5",3,"A student writes in an essay: “The film, it was very good.” What is the best way to explain this to the student?",0,[
-     ["“This is a normal spoken pattern. In an essay, write one clause: *The film was very good.*”","Right. It names the pattern, explains the register, and gives the formal form."],
-     ["“This is the worst kind of error.”","This is harsh and inaccurate."],
-     ["“This is perfect for an essay.”","A formal essay usually avoids it."],
-     ["“Never use a pronoun.”","This is not a rule."]]),
+     ["“This is a spoken pattern. In an essay, write *The film was very good.*”","Right. It names the pattern, explains the register, and gives the formal form."],
+     ["“This is a serious grammar error in English. Never write it again anywhere.”","This is harsh and inaccurate."],
+     ["“This is perfect for an essay, so you can keep it.”","A formal essay usually avoids it."],
+     ["“Never use a pronoun after a noun in English.”","This is not a rule."]]),
    Q("e5u11-q44","e5u11-l5",3,"Carter and McCarthy’s “headers and tails” (often called heads and tails) are described mainly as…",3,[
-     ["rules that every speaker must use.","They are not obligatory."],
-     ["errors found only in learners.","They are found in native and fluent speech."],
-     ["patterns of written academic English.","They are spoken patterns."],
-     ["patterns found in informal conversation, which are not wrong, and which usually become one clause in formal writing.","Right. They are spoken patterns, not errors."]]),
-   Q("e5u11-q45","e5u11-l5",2,"What is the Japanese pattern that is somewhat like an English tail?",1,[
-     ["Using *wa* after the subject.","This marks a topic, not a tail."],
-     ["Putting the comment first and the topic after, as in *Oishii yo, kore.*","Right. This is called *tōchi* (inversion)."],
-     ["Leaving out the subject.","This is ellipsis, a different thing."],
-     ["Using katakana words.","This is unrelated."]])
+     ["rules that every speaker must follow in every conversation, formal or informal.","They are not obligatory."],
+     ["errors that are found only in the speech of learners.","They are found in native and fluent speech."],
+     ["patterns of written academic English, such as essays.","They are spoken patterns."],
+     ["patterns of informal conversation, which become one clause in formal writing.","Right. They are spoken patterns, not errors."]]),
+   Q("e5u11-q45","e5u11-l5",2,"In the sentence *It’s really good, that café*, what does *that café* do?",1,[
+     ["It names the topic before the main clause, as a head does.","A head comes first. Here the noun phrase comes after the clause."],
+     ["It names, after the clause, the thing that *it* referred to.","Right. This is a tail: it clarifies the pronoun *it*."],
+     ["It is a filler that gives the speaker time to think.","A filler is a sound such as *um*. *That café* has a meaning."],
+     ["It is a fragment that answers an earlier question.","It belongs to the same sentence and adds to the clause before it."]])
   ],
   codex:[
    {id:"english-spelling-history", title:"Why English spelling is irregular", aka:["history of English spelling","Great Vowel Shift","silent letters"], tags:["spelling","history","writing"],
@@ -820,7 +885,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Spelling is like an old photograph. It shows how English sounded several hundred years ago, but the language has kept changing since then. This is why *knight* has a *k* and *gh* that we do not say.",
-      "Four events shaped the spelling. Old English was written with the Latin alphabet. After 1066, French scribes added their own habits (*queen, house*). Printing arrived in England in 1476 with William Caxton, and over the next two centuries spelling became more fixed. Then dictionaries, such as Samuel Johnson’s (1755) and Noah Webster’s (1828), made the standards stronger.",
+      "Four events shaped the spelling. Old English was written mostly with the Latin alphabet (a few early texts used runes). After 1066, French scribes added their own habits (*queen, house*). Printing arrived in England in 1476 with William Caxton, and over the next two centuries spelling became more fixed. Then dictionaries, such as Samuel Johnson’s (1755) and Noah Webster’s (1828), made the standards stronger.",
       "Meanwhile, the long vowels moved in the Great Vowel Shift, roughly between 1400 and 1700. The letters stayed. So the *i* in *bite* once stood for a sound like *ee*.",
       "Most odd spellings have a reason. Some silent letters were once pronounced (*knee, write*). Others were added later to look like Latin (*debt, doubt*)."
      ],
@@ -846,7 +911,7 @@ ICA.addUnit({
       "US and UK spelling also differ in a few regular sets: *color / colour*, *center / centre*, *organize / organise*, *traveling / travelling*."
      ],
      builder:[
-      "The **-ing rule**: drop a final *e* before a vowel ending (*hoping*). Double a final consonant after one vowel when the last syllable is stressed (*beginning*, *referring*). Do not double when the stress is earlier (*visiting*), or after *w, x, y*.",
+      "The **-ing rule**: drop a final *e* before a vowel ending (*hoping*). Double a final consonant after one vowel letter when the last syllable is stressed (*beginning*, *referring*). Do not double when the stress is earlier (*visiting*), or after *w, x, y*.",
       "The **-tion/-sion** tendencies: *-tion* is the default for /ʃən/; *-sion* is common after consonants (*tension*), and /ʒən/ is spelled *-sion* after vowels (*vision*). *-cian* names skilled people (*musician*).",
       "US/UK sets: *-or/-our*, *-ize/-ise* (British publishers use both), *-er/-re*, *-l-/-ll-*, *-ense/-ence*, and single words (*gray/grey, program/programme, tire/tyre*). Canada mixes (*colour, centre, -ize*), and Australia follows the UK in most. Choose one set and keep it."
      ],
@@ -874,7 +939,7 @@ ICA.addUnit({
      pro:[
       "Details to know when you explain or edit. US practice places periods and commas inside closing quotation marks regardless of logic. Question marks and exclamation marks go inside when they belong to the quoted matter, outside when they belong to the whole sentence. Colons and semicolons go outside. UK practice varies by publisher: single quotation marks with “logical” placement are common, but some British publishers use double marks.",
       "On the serial comma, a 2017 US appeals court decision in a Maine overtime dispute (*O’Connor v. Oakhurst Dairy*, First Circuit) turned on a list with no serial comma, which the court found ambiguous. This is a famous illustration, not evidence that one style is correct.",
-      "On the capitalization after a colon, styles differ. Chicago capitalizes after a colon only when what follows is two or more sentences or a quotation. AP and APA capitalize when one full sentence follows. A learner or writer should follow the target publication’s guide."
+      "On the capitalization after a colon, styles differ. AP, APA and current Chicago capitalize the first word when one full sentence follows a colon. Many UK styles do not. A learner or writer should follow the target publication’s guide."
      ]},
     related:["english-spelling-history","apostrophes-and-capitals","spoken-and-written-english"], read:[{book:"eling", where:"The Syntax chapter, section “Structure within the sentence: Phrases, heads, and selection”"}],
     sources:[{t:"The Chicago Manual of Style Online", url:"https://www.chicagomanualofstyle.org/"},{t:"APA Style", url:"https://apastyle.apa.org/"},{t:"Purdue Online Writing Lab", url:"https://owl.purdue.edu/owl/"}], checked:"2026-11"},
@@ -890,7 +955,7 @@ ICA.addUnit({
      builder:[
       "Use the full-words test for *it’s, who’s, you’re, they’re*. Replace the word with the full form. If the sentence still works, use the apostrophe.",
       "Names ending in *s* vary: Chicago writes *James’s book*, and AP writes *James’ book*. Family names have no apostrophe in the plural (*the Smiths*) and one in the possessive (*the Smiths’ house*).",
-      "Title case capitalizes the main words, and sentence case only the first word and proper nouns. Chicago lowercases prepositions whatever their length, and AP capitalizes prepositions and conjunctions of four or more letters. US dates are month/day/year, and UK dates are day/month/year, so write the month in words for international readers."
+      "Title case capitalizes the main words, and sentence case only the first word and proper nouns. Chicago (18th edition) lowercases prepositions of four letters or fewer and capitalizes longer ones, and AP capitalizes prepositions and conjunctions of four or more letters. US dates are month/day/year, and UK dates are day/month/year, so write the month in words for international readers."
      ],
      pro:[
       "Edge cases. Plurals of single lowercase letters often take an apostrophe (*p’s and q’s*) to avoid confusion, but plurals of years and abbreviations usually do not in Chicago style (*the 1990s, CDs*). Joint possession takes one *’s* (*Tom and Mei’s house*), separate possession takes two.",
@@ -934,8 +999,10 @@ ICA.addUnit({
    {id:"hew-homophone", term:"Homophone", def:"A word that sounds the same as another word but is spelled differently, such as *its* and *it’s*, or *their* and *there*.", codex:"apostrophes-and-capitals"},
    {id:"hew-proper-noun", term:"Proper noun", def:"A noun that names a particular person, place or thing, such as *Nara* or *Monday*. In English it begins with a capital letter.", codex:"apostrophes-and-capitals"},
    {id:"hew-title-case", term:"Title case", def:"A style for titles that capitalizes the main words. The rules for small words differ between style guides.", codex:"apostrophes-and-capitals"},
-   {id:"hew-sentence-case", term:"Sentence case", def:"A style for titles and headings that capitalizes only the first word and proper nouns.", codex:"apostrophes-and-capitals"},
+   {id:"hew-sentence-case", term:"Sentence case", def:"A style for titles and headings that capitalizes only the first word and proper nouns (and, in many styles, the first word after a colon).", codex:"apostrophes-and-capitals"},
    {id:"hew-discourse-marker", term:"Discourse marker", def:"A word or phrase such as *well, so* or *anyway* that organizes a conversation or shows an attitude. It adds little to the main meaning.", codex:"spoken-and-written-english"},
+   {id:"hew-heads-tails", term:"Heads and tails", def:"A noun phrase said before a clause (head: *My sister, she…*) or after it (tail: *…that restaurant*), common in conversation.", codex:"spoken-and-written-english"},
+   {id:"hew-ellipsis", term:"Ellipsis", def:"Leaving out words the listener can supply, such as the subject in *Seen it*.", codex:"spoken-and-written-english"},
    {id:"hew-vague-language", term:"Vague language", def:"Words such as *and stuff, or something* and *kind of* that give a general idea and show shared knowledge. It is normal and useful in speech.", codex:"spoken-and-written-english"}
   ]
 });

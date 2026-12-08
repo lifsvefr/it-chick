@@ -11,7 +11,7 @@ ICA.addUnit({
     "Build defining and non-defining relative clauses with who, which, that and whose, and decide when to use commas and when to leave the pronoun out",
     "Report statements and questions with the right word order, and choose reporting verbs with the right patterns (suggest, insist, tell, explain)",
     "Use end focus, end weight, clefts, there sentences and the passive to put new information in the best place",
-    "Link sentences with pronouns, this plus a noun and linking adverbs, and explain how this differs from Japanese -te chains and long sentences"
+    "Link sentences with pronouns, this plus a noun and linking adverbs, and (optionally) compare this with Japanese -te chains and long sentences"
   ],
   read:[
     {book:"eling", where:"The Syntax chapter (sections “Clausal embedding” and “Embedded content questions and relative clauses”) and the Pragmatics chapter (section “At-issue vs. non-at-issue meaning”)", note:"Read each section after the matching lesson. The book is written for linguistics students, so use this unit’s explanations first."}
@@ -39,7 +39,7 @@ ICA.addUnit({
       "How can you tell which kind of joining you have? Try to move the clause to the front of the sentence.",
       {ex:"Subordination: the clause can move.\nWe stayed in because it rained.\nBecause it rained, we stayed in.\n\nCoordination: the clause cannot move.\nIt rained, so we stayed in.\nNot possible: So we stayed in, it rained.", label:"Worked example", mono:true},
       "A subordinate clause can come first, because it is only a part of the main clause, like an adverb of reason. A coordinated clause cannot come first, because the coordinator belongs to the second clause and links back to the first one.",
-      "The test also shows why one word can be tricky. *While* can mean *at the same time* (*She read while he cooked*) or *but, in contrast* (*Hana likes tea, while Tomás likes coffee*). Both uses are subordination: you can say *While he cooked, she read*. But *while* is not a coordinator, so it does not follow the comma rule for *and* and *but*.",
+      "The test also shows why one word can be tricky. *While* can mean *at the same time* (*She read while he cooked*) or *but, in contrast* (*Hana likes tea, while Tomás likes coffee*). Both uses are subordination: you can say *While he cooked, she read*. So *while* follows the rules for subordinate clauses, not the rule for *and* and *but*. With the time meaning, there is usually no comma before it (*She read while he cooked*). With the contrast meaning, writers usually add one (*Hana likes tea, while Tomás likes coffee*).",
       {h:"Choosing the word"},
       {table:[["Relation","Coordinator","Subordinator"],["Addition","*and*","no true subordinator (*as well as* + *-ing* is a preposition)"],["Contrast","*but, yet*","*although, though, whereas, while*"],["Reason","*for* (formal)","*because, since, as*"],["Result","*so*","*so that* (purpose), *such that*"],["Choice or condition","*or* (*Hurry, or you’ll miss it*)","*unless, if*"],["Time","*and then*","*when, after, before, until, as soon as*"]]},
       "*So* and *because* are opposites in order. *Because* introduces the reason. *So* introduces the result. *It rained, so we stayed in.* *We stayed in because it rained.* Learners sometimes swap them.",
@@ -62,11 +62,12 @@ ICA.addUnit({
       {table:[["Fix","Example"],["Use a period","*It was late. We went home.*"],["Use a semicolon","*It was late; we went home.*"],["Add a coordinator after the comma","*It was late, so we went home.*"],["Make one clause subordinate","*Because it was late, we went home.*"],["Use a colon (the second clause explains the first)","*We went home: it was late.*"]]},
       "Choose by meaning. If the clauses are closely linked, the semicolon is neat. If you want to show a reason or result, add a word that says it. If the ideas are not closely linked, use a period.",
       {h:"This is a written-style rule"},
-      "Comma splices are not “wrong English”. People speak in clauses with no commas, and no one can hear a splice. Published writers also use them on purpose. A series of very short parallel clauses (*I came, I saw, I conquered*) is an accepted style. Formal academic and business writing treats the splice as an error, and many readers notice it. So ask a different question: *does this reader expect it?* Toby, who taught English in the Japanese countryside for two years, told his students the same: the sentence is fine when you say it, and in an essay it needs one more mark.",
+      "Comma splices are not “wrong English.” People speak in clauses with no commas, and no one can hear a splice. Published writers also use them on purpose. A series of very short parallel clauses (*I came, I saw, I conquered*) is an accepted style. Formal academic and business writing treats the splice as an error, and many readers notice it. So ask a different question: *does this reader expect it?* Toby, who taught English in the Japanese countryside for two years, told his students the same: the sentence is fine when you say it, and in an essay it needs one more mark.",
       {h:"Fragments, and doubled connectors"},
       "The opposite problem is a **fragment**: a subordinate clause written alone. *Because it was late.* This is not a full sentence, because it asks a question: because it was late, what happened? It is natural in speech (*Why did you leave? Because it was late.*), and in writing it is usually joined to a main clause.",
       "Another common learner pattern is a doubled connector: *Although it rained, but we went out* or *Because it rained, so we stayed in*. In English one joining word is enough for each link. Choose *although* or *but*, not both. Learners from several first languages do this, so it is not special to Japanese.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "In Japanese the comma (the *tōten*, 、) is a flexible mark for a pause. A Japanese sentence can run through many clauses with *-te* forms and *ga* or *kedo*, and only the last verb ends the sentence. A writer may put 、 after each clause. In English the same habit creates a splice, because English clauses each carry their own subject and tense. Lesson 5 compares this in detail."
     ]}
    ],
@@ -88,10 +89,10 @@ ICA.addUnit({
       {t:"Maria opened the door, she walked in.", b:1, why:"Two full clauses, each with its own subject, joined only by a comma. Splice."}
     ]},
     M("e5u10-l1-x3","Which test shows that *although* in *We went out although it rained* is a subordinator and not a coordinator?",1,[
-      ["It has more than three letters.","Length of a word has nothing to do with its class."],
-      ["The clause can move to the front: *Although it rained, we went out.*","Right. Only subordinate clauses move freely. A coordinated clause cannot be fronted with its coordinator."],
-      ["It always follows a comma.","A subordinate clause at the end often has no comma, as in *We stayed in because it rained*."],
-      ["It joins two nouns.","*Although* joins clauses. Nouns are joined by *and* and *or*."]
+      ["It comes after the main clause in this sentence.","Position alone is not a test: *so* also comes second, and it is a coordinator."],
+      ["It can move to the front, together with its clause.","Right. *Although it rained, we went out* works. Only subordinate clauses move freely. A coordinated clause cannot be fronted with its coordinator."],
+      ["It must follow a comma, as *but* does.","A subordinate clause at the end often has no comma, as in *We stayed in because it rained*."],
+      ["It can join two nouns, as *and* can.","*Although* joins clauses. Nouns are joined by *and* and *or*."]
     ]),
     {id:"e5u10-l1-x4", type:"spot", q:"Kaito, a first-year student in information engineering, wrote part of a lab report. Tap each sentence that needs fixing for formal writing.", ask:"needs fixing", parts:[
       {t:"The battery was new, but the sensor stopped on Monday. ", flag:false, why:"Fine. A comma plus *but* joins two equal clauses."},
@@ -99,7 +100,7 @@ ICA.addUnit({
       {t:"We replaced it on Tuesday, it worked again. ", flag:true, why:"A comma splice. Add *and* or *so*, or use a period."},
       {t:"After the change, the data was stable. ", flag:false, why:"Fine. A short phrase at the start with a comma after it."},
       {t:"Because the new sensor worked. ", flag:true, why:"A fragment: a subordinate clause alone. Join it to a main clause."},
-      {t:"The data was stable and the team was relieved.", flag:false, why:"Acceptable. Two short, closely linked clauses may drop the comma before *and*."}
+      {t:"The data stayed stable and matched the model.", flag:false, why:"Fine. One subject with two verbs, so no comma is needed before *and*."}
     ]},
     {id:"e5u10-l1-x5", type:"number", q:"How many **main (independent) clauses** are in this sentence? “Mei checked the data, and she found an error because the sensor had failed, so she told the team.”", answer:3, tol:0, unit:"main clauses", why:"The main clauses are *Mei checked the data*, *she found an error* and *she told the team*. *Because the sensor had failed* is a subordinate clause inside the second one. *And* and *so* join equal clauses.", wrongs:[
       {v:4, tol:0, why:"You counted *because the sensor had failed* as a main clause. It depends on *she found an error*, so it is subordinate."},
@@ -112,12 +113,12 @@ ICA.addUnit({
       {t:"Decide the relation: addition, contrast, reason, result or time.", why:"The meaning tells you which joining word to choose."},
       {t:"Repair the join and read the sentence aloud.", why:"Reading aloud confirms that the new sentence sounds right and the pauses match the commas."}
     ]},
-    {id:"e5u10-l1-x7", type:"match", q:"Match each comma splice to the fix that suits it best.", pairs:[
-      ["*The train was late, I missed the meeting.* (reason)","Make one clause subordinate","*Because the train was late, I missed the meeting.* The relation is a reason, so a subordinator shows it."],
-      ["*I like this city, the winters are long.* (contrast)","Add a coordinator after the comma","*I like this city, but the winters are long.* *But* shows the contrast."],
-      ["*The results are clear, they need no explanation.* (closely linked)","Use a semicolon","*The results are clear; they need no explanation.* A semicolon suits two clauses with a close link."],
-      ["*Submit the form today, the office closes at five.* (a separate point)","Use a period","*Submit the form today. The office closes at five.* Separate points can stand as two sentences."]
-    ]},
+    M("e5u10-l1-x7","*I like this city, the winters are long.* The writer wants to fix the splice and show the contrast. Which repair does both?",3,[
+      ["*I like this city; the winters are long.*","The splice is fixed, but a semicolon does not say that the ideas contrast."],
+      ["*Because I like this city, the winters are long.*","*Because* shows a reason, and liking a city does not cause long winters."],
+      ["*I like this city, however, the winters are long.*","*However* is a linking adverb, so a comma alone is still a splice."],
+      ["*I like this city, but the winters are long.*","Right. A comma plus *but* joins the clauses and names the contrast."]
+    ]),
     {id:"e5u10-l1-x8", type:"explain", q:"Hana says: “My teacher wrote *comma splice* next to *It was raining, we stayed home.* But I see sentences like this in novels. Is my teacher wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say whether it is a grammar problem or a style problem, and explain who the reader is.", model:"Your teacher is not wrong, and the novel is not wrong either. A comma splice is not a grammar mistake, because people speak this way all the time. It is a rule of formal written style: a comma is too weak to mark the end of a clause. Novelists sometimes use splices on purpose for rhythm. In an essay or a report the reader expects a stronger join, so you would write *It was raining, so we stayed home* or use a period or semicolon. Know the rule so that you can choose it.", points:["Says the sentence is a style problem for formal writing, not a grammar error in the language","Explains why a comma is a weak join for two independent clauses","Accepts that published writers can break the rule on purpose","Gives one or two fixes (coordinator, period, semicolon, subordinate clause)"]}
    ],
    apply:{
@@ -153,14 +154,14 @@ ICA.addUnit({
      "Tell defining from non-defining clauses, and use commas to match the meaning",
      "Know when the relative pronoun can be left out, and when it must stay",
      "Place prepositions in relative clauses, and know when whom is the right word",
-     "Explain why learners say *the book that I read it*, and compare with Japanese"
+     "Explain why learners say *the book that I read it*, and (optionally) compare with Japanese"
    ],
    learn:[
     {h:"What a relative clause does", body:[
       {lead:"A [[hew-relative-clause|relative clause]] is a clause that gives more information about a noun. It comes right after the noun, and it usually starts with a relative pronoun."},
       "The noun that it describes is the **antecedent**. In *the book that I read*, the antecedent is *book*, and the relative clause is *that I read*. Inside the clause, the relative pronoun *that* stands for *the book*, and it has a job there: it is the object of *read*. That is why the clause has a gap. You say *I read the book*, but *the book that I read ___*.",
       {table:[["Pronoun","Used for","Example"],["who","people (subject, and often object)","*the woman who lives next door*"],["whom","people, as object (formal)","*the woman whom I met*"],["which","things and animals","*the bag which was on the chair*"],["that","people or things, in defining clauses only","*the bag that was on the chair*"],["whose","possession, for people or things","*the student whose bike was stolen*"],["where, when, why","place, time, reason","*the town where she grew up*, *the day when we met*, *the reason why he left*"]]},
-      "Two points. First, *who* is the usual word for people, and *that* for a person is also common: *the man that called*. Some style guides prefer *who* for people in careful writing. Second, *what* is not a relative pronoun in standard English: *the thing what I need* is not standard. Use *the thing that I need* or *what I need*."
+      "Two points. First, *who* is the usual word for people, and *that* for a person is also common: *the man that called*. Some style guides prefer *who* for people in careful writing. Second, *what* cannot follow a noun: ✗ *the thing what I need* is not standard. Say *the thing that I need*, or *what I need* with no noun before it."
     ]},
     {h:"Defining and non-defining clauses", body:[
       "There are two kinds of relative clause, and commas show which one you mean.",
@@ -181,19 +182,20 @@ ICA.addUnit({
     {h:"Leaving out the pronoun, and whom", body:[
       "In everyday English, the relative pronoun is often left out. The rule is simple. **You can drop the pronoun when it is the object of the relative clause, and the clause is defining.** If the pronoun is the subject of the clause, it must stay.",
       {table:[["Sentence","Pronoun's job in the clause","Can you drop it?"],["*The book that I read was long.*","Object of *read*","Yes: *The book I read was long.*"],["*The man who I met is a pilot.*","Object of *met*","Yes: *The man I met is a pilot.*"],["*The woman who lives next door is a nurse.*","Subject of *lives*","No: *The woman lives next door* means something else."],["*The student whose bike was stolen called.*","Possessive","No: *whose* always stays."],["*My bag, which I lost, was red.*","Object, but non-defining","No: commas mean the pronoun stays."]]},
-      "A quick test: after the antecedent, is the next word a subject (*I, she, the teacher*)? If yes, the pronoun was an object, and you can drop it. If the next word is a verb (*lives, was*), the pronoun was the subject, and it stays.",
+      "A quick test for *who, which* and *that* in a defining clause: look at the word right after the pronoun. If it is a subject (*I, she, the teacher*), the pronoun is an object, and you can drop it. If it is a verb (*lives, was*), the pronoun is the subject, and it stays. *Whose* always stays.",
       {h:"Whom and prepositions"},
       "*Whom* is the object form of *who*. It is correct in formal writing: *the woman whom I met*. In ordinary speech and writing, most people use *who* or leave the pronoun out: *the woman who I met, the woman I met*. After a preposition, *whom* is required in formal style: *the person to whom I spoke*.",
       "English lets you place the preposition in two ways. Neither is a mistake (Unit 1 already looked at the “rule” against ending with a preposition).",
       {table:[["Style","Example"],["Formal: preposition first, then *whom* or *which*","*the person to whom I spoke, the chair on which she sat*"],["Neutral: preposition at the end, pronoun dropped","*the person I spoke to, the chair she sat on*"],["Informal: preposition at the end, with *who*","*the person who I spoke to*"]]},
-      "Do not mix the two: *the person to who I spoke* and *the chair on that she sat* are not standard. After a fronted preposition use *whom* or *which*, never *who* or *that*.",
+      "Do not mix the two: ✗ *the person to who I spoke* and ✗ *the chair on that she sat* are not standard. After a fronted preposition use *whom* or *which*, never *who* or *that*.",
       "**Agreement.** The verb in the relative clause agrees with the antecedent: *She is one of the people who work here* (the antecedent is *people*, so *work*). *She is the only person who works here* uses a singular verb."
     ]},
     {h:"Learner patterns and Japanese", body:[
       "The most frequent error is the extra pronoun: *The book that I read it was long.* The word *that* already stands for the book, so *it* is a copy. Learners from many languages do this. The fix is to leave the gap: *the book that I read* or *the book I read*.",
       "Other patterns to watch: the wrong pronoun (*the thing who happened*, because *who* is for people), and a missing comma that changes the meaning. Another is a missing preposition: *the town which I was born*. Say *the town where I was born* or *the town I was born in*.",
       {h:"Compared with Japanese"},
-      "In Japanese the relative clause comes **before** the noun, and there is no relative pronoun at all. *Watashi ga yonda hon* (私が読んだ本) is “the book that I read”. The verb *yonda* (read, past) comes right before *hon* (book). *Kinō atta hito wa sensei desu* (昨日会った人は先生です) is “The person I met yesterday is a teacher.” Because Japanese leaves a gap in the same way, a Japanese speaker may find it natural to drop the pronoun in English, which is correct for objects. The difficulty is the order: in English the clause follows the noun, and the pronoun marks where it starts. Some learners may also add *it* because the clause feels unfinished to them without a word in the gap.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "In Japanese the relative clause comes **before** the noun, and there is no relative pronoun at all. *Watashi ga yonda hon* (私が読んだ本) is “the book that I read.” The verb *yonda* (read, past) comes right before *hon* (book). *Kinō atta hito wa sensei desu* (昨日会った人は先生です) is “The person I met yesterday is a teacher.” Because Japanese leaves a gap in the same way, a Japanese speaker may find it natural to drop the pronoun in English, which is correct for objects. The difficulty is the order: in English the clause follows the noun, and the pronoun marks where it starts. Some learners may also add *it* because the clause feels unfinished to them without a word in the gap.",
       {key:"A relative clause follows its noun in English, starts with a pronoun that stands for the noun, and leaves a gap where the noun would be."}
     ]}
    ],
@@ -221,7 +223,7 @@ ICA.addUnit({
       {t:"The man who answered the phone was rude.", b:1, why:"*Who* is the subject of *answered*."}
     ]},
     {id:"e5u10-l2-x4", type:"spot", q:"A learner wrote this paragraph about her apartment. Tap each place that is **not** standard English.", ask:"is not standard", parts:[
-      "I live in a small apartment ", {t:"that it has two rooms", flag:true, why:"An extra pronoun. *That* already stands for the apartment. Say *that has two rooms*."}, ". My landlord, ", {t:"who is very kind", flag:false, why:"Correct: a non-defining clause for a person, with commas."}, ", repaired the window ", {t:"that I broke", flag:false, why:"Correct: a defining clause with *that* and no commas."}, ". The neighbor ", {t:"what lives upstairs", flag:true, why:"*What* is not a relative pronoun. Use *who* or *that*."}, " plays the piano. The room ", {t:"I use for study", flag:false, why:"Correct: the pronoun is dropped because it is the object of *use* in a defining clause."}, " has a big window."
+      "I live in a small apartment ", {t:"that it has two rooms", flag:true, why:"An extra pronoun. *That* already stands for the apartment. Say *that has two rooms*."}, ". My landlord, ", {t:"who is very kind", flag:false, why:"Correct: a non-defining clause for a person, with commas."}, ", repaired the window ", {t:"that I broke", flag:false, why:"Correct: a defining clause with *that* and no commas."}, ". The neighbor ", {t:"what lives upstairs", flag:true, why:"*What* cannot follow a noun like this. Use *who* or *that*."}, " plays the piano. The room ", {t:"I use for study", flag:false, why:"Correct: the pronoun is dropped because it is the object of *use* in a defining clause."}, " has a big window."
     ]},
     {id:"e5u10-l2-x5", type:"number", q:"In how many places can the relative pronoun be left out? “The woman who lives next door has a dog that barks. The dog, which we call Max, is a friend of the cat that I adopted. The students whose bikes were stolen met the officer who I know.”", answer:2, tol:0, unit:"places", why:"Only *that I adopted* and *who I know* can lose the pronoun: each is a defining clause and the pronoun is an object. *Who lives* and *that barks* have subject pronouns. *Which we call Max* is non-defining. *Whose* always stays.", wrongs:[
       {v:3, tol:0, why:"You counted *which we call Max*. It is an object relative, but it is non-defining, so the pronoun must stay."},
@@ -240,7 +242,7 @@ ICA.addUnit({
       {t:"Check the pronoun: in a clause with commas, use *who* or *which*, not *that*.", why:"*That* belongs only to defining clauses."},
       {t:"If the clause is defining and the pronoun is an object, decide whether to drop it.", why:"This last choice is a style choice. It is not available in a non-defining clause."}
     ]},
-    {id:"e5u10-l2-x8", type:"explain", q:"Toby taught English in the Japanese countryside for two years. A former student of his writes: “Why is *The book that I read it* wrong? In Japanese I say 私が読んだ本 (*watashi ga yonda hon*), and I thought *it* helped.” Write the explanation Toby could give.", size:"3–5 sentences", prompt:"Toby could say: …", hint:"Say what *that* already does, and say what the Japanese pattern shows about the gap.", model:"Your idea is natural, because the Japanese phrase has no word to mark the end of the clause, and an extra word can feel helpful. In English the pronoun *that* already stands for the book. It is the object of *read*, so the clause has a gap after *read*: *the book that I read*. Adding *it* fills the gap twice. You can also drop *that* and say *the book I read*, which is close to your Japanese pattern. The main difference is the order: in English the clause follows the noun.", points:["Accepts that the learner’s guess is natural","Explains that the relative pronoun stands for the noun, so *it* is a copy","Shows the gap: *the book that I read*, or *the book I read*","Mentions that English puts the clause after the noun, and Japanese before it"]}
+    {id:"e5u10-l2-x8", type:"explain", q:"Toby taught English in the Japanese countryside for two years. A former student of his writes: “Why is *The book that I read it* wrong? In Japanese I say 私が読んだ本 (*watashi ga yonda hon*, “the book I read”). The clause comes before the noun, and there is no word like *that*. I thought *it* helped.” Write the explanation Toby could give.", size:"3–5 sentences", prompt:"Toby could say: …", hint:"Say what *that* already does, and say what the student’s pattern shows about the gap.", model:"Your idea is natural. Japanese has no word like *that* to start the clause, so an extra word inside it can feel helpful. In English the pronoun *that* already stands for the book. It is the object of *read*, so the clause has a gap after *read*: *the book that I read*. Adding *it* fills the gap twice. You can also drop *that* and say *the book I read*, which is close to your Japanese pattern. The main difference is the order: in English the clause follows the noun.", points:["Accepts that the learner’s guess is natural","Explains that the relative pronoun stands for the noun, so *it* is a copy","Shows the gap: *the book that I read*, or *the book I read*","Mentions that English puts the clause after the noun, and Japanese before it"]}
    ],
    apply:{
     intro:"These tasks use a text that you like and a free dictionary or COCA, a free online collection of real American English. COCA at english-corpora.org is free with a registered account and has a daily search limit.",
@@ -248,7 +250,7 @@ ICA.addUnit({
      {t:"Collect twelve relative clauses", how:[
        "Open a news story or a chapter of a book. Find twelve relative clauses.",
        "For each one, write the noun it describes, the pronoun, and whether it is defining or non-defining.",
-       "Check each one against the comma rule. Which pronoun did the writer choose when they dropped it, and when did they keep it?"
+       "Check each one against the comma rule. Where did the writer leave the pronoun out? When they kept it, which pronoun did they choose?"
      ], write:"Noun… clause… pronoun or none… defining or not… commas yes or no…"},
      {t:"Check real usage: that or which", how:[
        "Open COCA at english-corpora.org and sign in. Search for *the book that* and then *the book which*.",
@@ -258,7 +260,7 @@ ICA.addUnit({
      {t:"Rewrite with and without the pronoun", how:[
        "Write six defining relative clauses, three with a subject pronoun and three with an object pronoun.",
        "Drop the pronoun where you can. Mark where you cannot.",
-       "Write one of them in Japanese order (clause before the noun) and in English order. Say what changes."
+       "(Optional) If you know a language that puts the clause before the noun, such as Japanese, write one of them in that order and in English order. Say what changes."
      ], write:"Sentence… pronoun dropped? Yes or no… Why…"}
     ],
     proof:"A list of twelve relative clauses with class and punctuation. COCA counts for *the book that* and *the book which*. Six sentences with the pronoun dropped or kept, with reasons."
@@ -275,7 +277,7 @@ ICA.addUnit({
      "Explain that backshift is optional when the information is still true, and say when it is the better choice",
      "Use reporting verbs with their correct patterns: *tell someone that*, *suggest doing*, *insist that*, *promise to*",
      "Report questions with statement word order, and use *if* and *whether*",
-     "Compare with Japanese, where the quoted verb does not shift"
+     "Optionally, compare with Japanese, where the quoted verb does not shift"
    ],
    learn:[
     {h:"Direct speech and reported speech", body:[
@@ -310,7 +312,7 @@ ICA.addUnit({
       {table:[["Pattern","Verbs","Example"],["verb + (that) clause","*say, explain, mention, announce, claim*","*She said (that) she was late.*"],["verb + person + (that) clause","*tell, inform, remind, warn, assure*","*She told me (that) she was late.*"],["verb + person + *to*-infinitive","*tell, ask, advise, warn, remind, order, invite*","*She told me to wait.*"],["verb + *to*-infinitive (no person)","*agree, promise, offer, refuse, threaten, decide*","*He promised to call.*"],["verb + *-ing*","*suggest, recommend, admit, deny, mention*","*She suggested leaving early.*"],["verb + person + preposition + *-ing*","*thank (for), blame (for), accuse (of), congratulate (on)*","*They accused him of lying.*"]]},
       {h:"Patterns that learners often get wrong"},
       {list:[
-        "**Say and tell.** *Tell* needs a person: *She told me that she was tired.* *Say* does not: *She said that she was tired.* If you add a person to *say*, use *to*: *She said to me that…* The forms *She said me* and *She told that she…* are not standard.",
+        "**Say and tell.** *Tell* needs a person: *She told me that she was tired.* *Say* does not: *She said that she was tired.* If you add a person to *say*, use *to*: *She said to me that…* The forms ✗ *She said me* and ✗ *She told that she…* are not standard.",
         "**Suggest.** It takes a clause or *-ing*, and it **does not take a person followed by *to*.** Say *She suggested that we leave*, or *She suggested leaving*. Never *She suggested me to leave* or *She suggested to leave*. The same is true of *recommend* (*recommended that I go*, *recommended going*).",
         "**Explain.** The person comes with *to*: *He explained the rule to me* and *He explained to me that…*. *He explained me the rule* is not standard.",
         "**Insist.** It has two uses. It can report a demand, with a clause that uses the base form, which is usual in American English: *She insisted that he come.* British English often uses *should come*. It can also report a firm statement, with a normal tense: *She insisted that she was right.* With an *-ing* verb, use *on*: *She insisted on paying.*"
@@ -326,6 +328,7 @@ ICA.addUnit({
       {h:"Choosing a reporting verb"},
       "The verb you choose adds a view. *She said the bridge was safe* only reports. *She claimed the bridge was safe* may suggest doubt. *She admitted she had made a mistake* suggests that she was at fault. News writers choose these verbs with care, and readers should notice them. Unit 8 looked at a similar choice when the agent disappears from a passive.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese quotes a sentence with *to* (と) and does not shift the verb. *Kare wa raishū kuru to itta* (彼は来週来ると言った) means “He said he would come next week.” The verb *kuru* (come) stays in its plain present form inside the quotation, as it was in the original words. Japanese also has no *do*-support or inversion in questions: *Kare wa nanji ni hajimaru no ka kiita* (彼は何時に始まるのか聞いた) “He asked what time it starts.” So a Japanese speaker does not meet backshift or question inversion in Japanese. This helps explain why backshift feels like a new idea, and why *She asked me where did I go* appears, because the learner is applying the English direct-question order."
     ]}
    ],
@@ -359,9 +362,7 @@ ICA.addUnit({
     ], hint2:"A reported question has no helping verb before the subject. Check where *did*, *was* and *did* appear."},
     {id:"e5u10-l3-x6", type:"order", q:"Put these steps in a good order for turning “Tomás said, ‘I will bring my laptop tomorrow.’” into reported speech.", items:[
       {t:"Choose the reporting verb and the person who is speaking (*Tomás said*).", why:"The reporting clause comes first and sets the point of view."},
-      {t:"Change the pronouns to fit your point of view (*my* becomes *his*).", why:"*My laptop* belongs to Tomás, so a reporter says *his laptop*."},
-      {t:"Decide whether the time word still fits (*tomorrow* or *the next day*).", why:"If you report on the same day, *tomorrow* stays. Otherwise change it."},
-      {t:"Decide whether to backshift (*will* or *would*).", why:"The plan may still be true or not. The choice is yours."},
+      {t:"Change the pronouns, the time word and, if you choose, the tense to fit your point of view (*his*, *the next day*, *would*).", why:"The reporter looks from a new point of view. *Tomorrow* stays only if you report on the same day, and backshift is a choice."},
       {t:"Check the final sentence for sense and tense.", why:"A last read ensures the times agree: *Tomás said he would bring his laptop the next day.*"}
     ]},
     M("e5u10-l3-x7","Which sentence is correct?",2,[
@@ -405,7 +406,7 @@ ICA.addUnit({
      "Use end focus and end weight to place new and long information last",
      "Build and use it-clefts and wh-clefts, and say what each one does",
      "Use *there* sentences and the passive to improve flow",
-     "Compare English word order with the Japanese particles wa and ga"
+     "Optionally, compare English word order with the Japanese particles wa and ga"
    ],
    learn:[
     {h:"Given before new", body:[
@@ -433,7 +434,8 @@ ICA.addUnit({
       "Clefts can also focus other parts. *It was in March that the plan changed* focuses the time. *It was the delay that worried us* focuses the thing. Use *who* for people and *that* for others, and *that* for people is also acceptable.",
       "Don't mix up a cleft with the dummy *it* of *It is raining*. In a cleft there is a *who/that* clause, and you can rebuild the plain sentence: *Mei found the error.*",
       {h:"Compared with Japanese"},
-      "Japanese has a close match, the pattern *no wa … desu* (のは…です). *Kita no wa Yamada-san desu* (来たのは山田さんです) is “It was Yamada who came”, or “The one who came was Yamada.” The part before *wa* is the given frame. The part before *desu* is the focus. The match is useful when you teach clefts: it shows that the English structure has a Japanese counterpart."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese has a close match, the pattern *no wa … desu* (のは…です). *Kita no wa Yamada-san desu* (来たのは山田さんです) is “It was Yamada who came,” or “The one who came was Yamada.” The part before *wa* is the given frame. The part before *desu* is the focus. The match is useful when you teach clefts: it shows that the English structure has a Japanese counterpart."
     ]},
     {h:"There sentences and the passive for flow", body:[
       "The existential [[hew-existential-there|*there*]] (Unit 6) has a second job: it puts new information after the verb. Compare these.",
@@ -446,7 +448,8 @@ ICA.addUnit({
         "Use the **passive without an agent** when the doer is unknown or unimportant: *The window was broken.* Unit 8 explains how this can also hide responsibility."
       ]},
       {h:"Compared with Japanese: wa and ga"},
-      "Japanese marks given and new information with particles. In general, *wa* (は) marks the topic, often something known, and *ga* (が) marks a subject that is new or in focus. A classic story opening shows it. *Mukashi mukashi, aru tokoro ni ojīsan to obāsan ga imashita. Ojīsan wa yama e shibakari ni ikimashita.* (昔々、あるところにおじいさんとおばあさんがいました。おじいさんは山へ芝刈りに行きました。) “Once upon a time there lived an old man and an old woman. The old man went to the mountain to cut brushwood.” In the first sentence the characters are new, so they take *ga*. In the second they are known, so the old man takes *wa*.",
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese marks given and new information with particles. In general, *wa* (は) marks the topic, often something known, and *ga* (が) marks a subject that is new or in focus. A classic story opening shows it. *Mukashi mukashi, aru tokoro ni ojiisan to obāsan ga imashita. Ojīsan wa yama e shibakari ni ikimashita.* (昔々、あるところにおじいさんとおばあさんがいました。おじいさんは山へ芝刈りに行きました。) “Once upon a time there lived an old man and an old woman. The old man went to the mountain to cut brushwood.” In the first sentence the characters are new, so they take *ga*. In the second they are known, so the old man takes *wa*.",
       "English has no such particles. It uses other tools for the same job: **articles** (*a* for new, *the* for known), **word order**, **stress**, **there sentences**, the **passive** and **clefts**. The English version of the story above uses *there lived* and then *the old man*. This is useful when you explain articles (Unit 9) and when you notice why a Japanese learner’s sentence feels “out of order”: the learner may be using the logic of *wa* and *ga* in English word order."
     ]}
    ],
@@ -458,18 +461,18 @@ ICA.addUnit({
       ["*Residents read it, a group who live near the old station.*","This is awkward. The new information is split, and *a group* is left loose at the end."]
     ]),
     {id:"e5u10-l4-x2", type:"sort", q:"Which structure is each sentence?", buckets:["it-cleft","wh-cleft","there sentence","passive"], items:[
-      {t:"It was Mei who found the error.", b:0, why:"*It* + *was* + focus + *who* clause. An it-cleft."},
-      {t:"What I need is a break.", b:1, why:"A *what* clause + *is* + focus. A wh-cleft."},
-      {t:"There is a problem with the server.", b:2, why:"Existential *there* introduces new information after the verb."},
-      {t:"The bridge was built in 1920 by a local firm.", b:3, why:"*Was built* with an agent in a *by*-phrase. A passive."},
-      {t:"It was in March that the plan changed.", b:0, why:"An it-cleft that focuses on the time."},
-      {t:"What worried us was the delay.", b:1, why:"A wh-cleft that puts the news last."}
+      {t:"It was Ana who locked the door.", b:0, why:"*It* + *was* + focus + *who* clause. An it-cleft."},
+      {t:"What surprised me was the price.", b:1, why:"A *what* clause + *was* + focus. A wh-cleft."},
+      {t:"There are two cafés near the station.", b:2, why:"Existential *there* introduces new information after the verb."},
+      {t:"The museum was designed by a young architect.", b:3, why:"*Was designed* with an agent in a *by*-phrase. A passive."},
+      {t:"It was on Friday that the results arrived.", b:0, why:"An it-cleft that focuses on the time."},
+      {t:"What we want is a quieter room.", b:1, why:"A wh-cleft that puts the news last."}
     ]},
     M("e5u10-l4-x3","Which sentence follows the principle of end weight?",1,[
-      ["*She handed the man who had come to repair the roof the keys.*","The long phrase comes before a short one, so the reader waits for the keys."],
-      ["*She handed the keys to the man who had come to repair the roof.*","Right. The short phrase comes first and the long phrase last."],
-      ["*She handed to the man who had come to repair the roof the keys.*","The long phrase still comes before the short object, and the word order is awkward."],
-      ["*The keys to the man who had come to repair the roof she handed.*","This word order is not natural in standard prose."]
+      ["*He sent the woman who had organized the whole conference a card.*","The long phrase comes before a short one, so the reader waits for the card."],
+      ["*He sent a card to the woman who had organized the whole conference.*","Right. The short phrase comes first and the long phrase last."],
+      ["*He sent to the woman who had organized the whole conference a card.*","The long phrase still comes before the short object, and the word order is awkward."],
+      ["*A card to the woman who had organized the whole conference he sent.*","This word order is not natural in standard prose."]
     ]),
     {id:"e5u10-l4-x4", type:"spot", q:"Read this short paragraph. Tap each sentence that has the long, new information in the wrong place.", ask:"has heavy new information too early", parts:[
       {t:"The town has a small harbor. ", flag:false, why:"Fine. A short, simple opening that introduces the topic."},
@@ -478,15 +481,15 @@ ICA.addUnit({
       {t:"That the crossing is cheap and the view is beautiful is part of the reason. ", flag:true, why:"A long clause as subject makes the reader wait. Say: *Part of the reason is that the crossing is cheap and the view is beautiful.*"},
       {t:"Many visitors come back every year.", flag:false, why:"Fine. A short sentence with the news at the end."}
     ]},
-    {id:"e5u10-l4-x5", type:"number", q:"How many of these sentences are clefts? (1) It was Mei who found the error. (2) What worried us was the delay. (3) It is raining. (4) There is a bus at six. (5) It was in March that the plan changed. (6) The error was found by Mei.", answer:3, tol:0, unit:"clefts", why:"Sentences 1, 2 and 5 are clefts. Sentence 3 has a dummy *it* with no clause to split, sentence 4 is a *there* sentence, and sentence 6 is a passive.", wrongs:[
-      {v:4, tol:0, why:"You counted *It is raining*. The *it* there is a dummy subject, and you cannot rebuild a plain sentence from it."},
-      {v:2, tol:0, why:"You missed one. Sentence 5 is a cleft on the time. You can rebuild *The plan changed in March.*"}
+    {id:"e5u10-l4-x5", type:"number", q:"How many of these sentences are clefts? (1) It was the cat that broke the vase. (2) What I want is some sleep. (3) It is late. (4) There is a key under the mat. (5) It was in 2019 that they met. (6) The vase was broken by the cat.", answer:3, tol:0, unit:"clefts", why:"Sentences 1, 2 and 5 are clefts. Sentence 3 has a dummy *it* with no clause to split, sentence 4 is a *there* sentence, and sentence 6 is a passive.", wrongs:[
+      {v:4, tol:0, why:"You counted *It is late*. The *it* there is a dummy subject, and you cannot rebuild a plain sentence from it."},
+      {v:2, tol:0, why:"You missed one. Sentence 5 is a cleft on the time. You can rebuild *They met in 2019.*"}
     ], hint2:"A cleft has a clause that you can put back into a plain sentence: *It was Mei who found…* gives *Mei found…*"},
     {id:"e5u10-l4-x6", type:"match", q:"Match each sentence to what it does best.", pairs:[
-      ["*It was Mei who found the error.*","Corrects or contrasts: not someone else","The cleft takes for granted that someone found it, and names the person."],
-      ["*What I need is a break.*","Gives the known frame first and the news last","The *what* clause is the frame, and *a break* is the new information."],
-      ["*There is a problem with the server.*","Introduces something new after the verb","*There* fills the subject place, and the new noun comes last."],
-      ["*The report was written by a team from three universities.*","Keeps the known topic first and the long agent last","This is the passive used for flow and end weight."]
+      ["*It was Kofi who paid the bill.*","Corrects or contrasts: not someone else","The cleft takes for granted that someone paid, and names the person."],
+      ["*What we lack is time.*","Gives the known frame first and the news last","The *what* clause is the frame, and *time* is the new information."],
+      ["*There is a letter for you on the desk.*","Introduces something new after the verb","*There* fills the subject place, and the new noun comes last."],
+      ["*The bridge was repaired by a crew from two nearby towns.*","Keeps the known topic first and the long agent last","This is the passive used for flow and end weight."]
     ]},
     {id:"e5u10-l4-x7", type:"order", q:"Put these sentences in the order that makes the paragraph flow, with the new information of each sentence becoming the start of the next.", items:[
       {t:"Amara started a small garden behind her apartment.", why:"It introduces the topic: the garden."},
@@ -529,7 +532,7 @@ ICA.addUnit({
      "Use *this* plus a noun to point back, and avoid a vague *this*",
      "Tell linking adverbs (*however, therefore, moreover*) from conjunctions (*but, so, and*), and punctuate each correctly",
      "Avoid over-linking, and let word order and given-new order carry the logic",
-     "Compare with Japanese *-te* chains, zero subjects and long sentences, and explain the differences kindly"
+     "Explain kindly why long chains of clauses joined by commas cause trouble in English (with an optional comparison with Japanese *-te* chains)"
    ],
    learn:[
     {h:"What holds a text together", body:[
@@ -550,8 +553,9 @@ ICA.addUnit({
       "Linking words come from two different classes, and they follow different punctuation rules. This is the main point of this lesson.",
       "**Conjunctions** join clauses in one sentence: *and, but, or, so, yet* (coordinators) and *because, although, while, if* (subordinators). Lesson 1 gave their rules.",
       "**Linking adverbs** (also called conjunctive adverbs) show a link between ideas, but they are adverbs. They cannot join two clauses with only a comma. Examples: *however, therefore, moreover, furthermore, nevertheless, instead, otherwise, besides, meanwhile, thus, then, also*.",
-      {table:[["Meaning","Conjunction (one sentence, comma)","Linking adverb (needs a period or semicolon)"],["Contrast","*but, yet, although*","*however, nevertheless, instead*"],["Result","*so*","*therefore, thus, as a result, consequently*"],["Addition","*and*","*moreover, furthermore, in addition, besides*"],["Time","*and then, when, after*","*then, meanwhile, afterward*"]]},
-      "A simple test tells you the class. A linking adverb can move inside its clause, and a conjunction cannot. *It was late. We, however, stayed.* *It was late. We stayed, however.* A conjunction stays in one place: *We stayed but* and *We but stayed* are not possible. The word *however* also has an adverb use meaning *no matter how*, with no link between sentences: *However hard she tried, she failed.* That one is not a linking word.",
+      {table:[["Meaning","Conjunction (joins clauses in one sentence)","Linking adverb (needs a period or semicolon)"],["Contrast","*but, yet* (comma before); *although*","*however, nevertheless, instead*"],["Result","*so*","*therefore, thus, as a result, consequently*"],["Addition","*and*","*moreover, furthermore, in addition, besides*"],["Time","*and*; *when, after*","*then, meanwhile, afterward*"]]},
+      "*But, yet, so* and *and* usually take a comma before them. *Although, when* and *after* follow the rules in Lesson 1.",
+      "A simple test tells you the class. A linking adverb can move inside its clause, and a conjunction cannot. *It was late. We, however, stayed.* *It was late. We stayed, however.* A conjunction stays in one place: ✗ *We stayed but* and ✗ *We but stayed* are not possible. The word *however* also has an adverb use meaning *no matter how*, with no link between sentences: *However hard she tried, she failed.* That one is not a linking word.",
       {h:"Three ways to punctuate a linking adverb"},
       {table:[["Pattern","Example"],["Period, then the adverb with a comma","*The train was late. However, we arrived on time.*"],["Semicolon, then the adverb with a comma","*The train was late; however, we arrived on time.*"],["Adverb in the middle, between commas","*The train was late. We, however, arrived on time.*"]]},
       "A comma alone is a splice: *The train was late, however, we arrived on time.* Notice that the same fix applies to *therefore*: *It rained, therefore we stayed in* is a splice, and *It rained, so we stayed in* is correct. The word *so* is a conjunction, and *therefore* is not.",
@@ -567,6 +571,7 @@ ICA.addUnit({
       ]},
       "Speech works differently. People link with small words like *so, well, anyway, but* and by tone and pauses. Written linking adverbs such as *moreover* are rare in conversation, and using them in speech can sound stiff.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
       "Japanese joins many clauses in one sentence with the **-te form** and with *ga* or *kedo*. *Asa okite, kao o aratte, asagohan o tabete, gakkō ni ikimashita.* (朝起きて、顔を洗って、朝ごはんを食べて、学校に行きました。) means “I got up, washed my face, ate breakfast and went to school.” Only the last verb has the tense. The earlier verbs share it.",
       "English can do this when the subject stays the same and the verbs are in a list, as the translation shows. The trouble starts when the subject changes. *Ame ga futte kite, shiai ga chūshi ni natte, minna kaerimashita.* (雨が降ってきて、試合が中止になって、みんな帰りました。) A word-for-word English version, *Rain started, the game was canceled, everyone went home*, has three clauses with only commas, so it reads as a splice. English needs a clearer link: *It started to rain, so the game was canceled, and everyone went home*, or two sentences with a linking word: *It started to rain. As a result, the game was canceled, and everyone went home.*",
       {list:[
@@ -595,14 +600,14 @@ ICA.addUnit({
       {t:"It rained, therefore we stayed in.", b:1, why:"*Therefore* is an adverb, not a conjunction. Splice."},
       {t:"It rained, so we stayed in.", b:0, why:"*So* is a conjunction. Correct."}
     ]},
-    M("e5u10-l5-x3","A paragraph describes three events: a fire, a flood and a power cut. The last sentence says *This is a problem.* What is the best fix?",2,[
-      ["Delete the sentence, because it adds nothing.","The writer may need the point. A better choice is to say clearly what the problem is."],
-      ["Change *This* to *That*.","The same vagueness remains, because *that* has no noun either."],
-      ["Add a noun that names the idea, such as *This series of events is a problem for the town.*","Right. A *this* plus noun packages the three events and makes the reference clear."],
-      ["Add *however* before it.","*However* signals contrast, which the paragraph does not need. It does not fix the unclear *this*."]
+    M("e5u10-l5-x3","A paragraph describes three events: a fire, a flood and a power outage. The last sentence says *This is a problem.* What is the best fix?",2,[
+      ["Delete the sentence, because it adds nothing to the paragraph.","The writer may need the point. A better choice is to say clearly what the problem is."],
+      ["Change *This* to *That*, which points further back.","The same vagueness remains, because *that* has no noun either."],
+      ["Add a noun that names the idea: *This series of events…*","Right. A *this* plus noun packages the three events and makes the reference clear."],
+      ["Add *however* before it to link it to the events.","*However* signals contrast, which the paragraph does not need. It does not fix the unclear *this*."]
     ]),
     {id:"e5u10-l5-x4", type:"spot", q:"Tap each word or phrase that makes the reference **unclear**.", ask:"is unclear", parts:[
-      "The manager met Amara after the meeting. ", {t:"She", flag:true, why:"Two people are possible: the manager or Amara. The reader cannot tell. Repeat a name."}, " said the report had to be done by Friday. ", {t:"The deadline", flag:false, why:"Clear. A noun phrase that names the thing."}, " had already moved twice. ", {t:"This", flag:true, why:"A bare *this* could mean the moved deadline, the Friday date or the whole situation. Try *This delay*."}, " worried the team. ", {t:"They", flag:false, why:"Clear. *The team* is the only plural group, and *They* refers to it."}, " asked for more time."
+      "The manager met Amara after the meeting. ", {t:"She", flag:true, why:"Two people are possible: the manager or Amara. The reader cannot tell. Repeat a name."}, " said the report had to be done by Friday. ", {t:"The deadline", flag:false, why:"Clear. A noun phrase that names the thing."}, " had already moved twice. ", {t:"This", flag:true, why:"A bare *this* could mean the moved deadline, the Friday date or the whole situation. Try *This delay*."}, " worried the team. ", {t:"They", flag:false, why:"Clear. *The team* is the only group of people mentioned, so *They* refers to it."}, " asked for more time."
     ]},
     {id:"e5u10-l5-x5", type:"number", q:"How many **linking adverbs** are in this passage? “The bus was late. However, we arrived on time, because the road was empty. Therefore, we did not miss the start, and the tickets were cheap, so nobody complained. Besides, the weather was perfect.”", answer:3, tol:0, unit:"linking adverbs", why:"The linking adverbs are *However*, *Therefore* and *Besides*. The words *because*, *and* and *so* are conjunctions.", wrongs:[
       {v:6, tol:0, why:"You counted every connecting word. *Because*, *and* and *so* are conjunctions, so they follow different rules."},
@@ -620,7 +625,7 @@ ICA.addUnit({
       {t:"This decision cost money.", why:"*This decision* packages the previous idea in a noun phrase."},
       {t:"As a result, the council asked residents for donations.", why:"*As a result* links the cost to the response."}
     ]},
-    {id:"e5u10-l5-x8", type:"explain", q:"Kenji writes in English: “I woke up, I washed my face, I ate breakfast, I went to school.” His teacher marks it as a comma splice. Kenji says: “In Japanese, 朝起きて、顔を洗って、朝ごはんを食べて、学校に行きました is perfectly fine.” Write an explanation for him.", size:"4–5 sentences", prompt:"I would say: …", hint:"Say what the *-te* forms do, and what English needs instead. Give one or two repairs.", model:"Your Japanese sentence is correct. The *-te* forms link the clauses and share one tense, which appears on the last verb. The *-te* forms do the joining, and the commas only mark pauses. In English every clause has its own subject and tense, and a comma alone is too weak to join full clauses, so four clauses with commas look like a splice. When the subject is the same, you can use one subject with a list of verbs: *I woke up, washed my face, ate breakfast and went to school.* You can also use periods or words such as *then* and *after that*. English needs that extra signal at each boundary.", points:["Accepts that the Japanese sentence is correct","Explains that *-te* forms share the tense and link the clauses in Japanese","Says that English clauses need a stronger link than a comma","Gives a repair: one subject with a list of verbs, or separate sentences with a linking word"]}
+    {id:"e5u10-l5-x8", type:"explain", q:"Kenji writes in English: “I woke up, I washed my face, I ate breakfast, I went to school.” His teacher marks it as a comma splice. Kenji says: “In Japanese, 朝起きて、顔を洗って、朝ごはんを食べて、学校に行きました (*Asa okite, kao o aratte, asagohan o tabete, gakkō ni ikimashita*, “I got up, washed my face, ate breakfast and went to school”) is perfectly fine. The *-te* forms link the clauses, and only the last verb shows the tense.” Write an explanation for him.", size:"4–5 sentences", prompt:"I would say: …", hint:"Say what the *-te* forms do, and what English needs instead. Give one or two repairs.", model:"Your Japanese sentence is correct. The *-te* forms link the clauses and share one tense, which appears on the last verb. The *-te* forms do the joining, and the commas only mark pauses. In English every clause has its own subject and tense, and a comma alone is too weak to join full clauses, so four clauses with commas look like a splice. When the subject is the same, you can use one subject with a list of verbs: *I woke up, washed my face, ate breakfast and went to school.* You can also use periods or words such as *then* and *after that*. English needs that extra signal at each boundary.", points:["Accepts that the Japanese sentence is correct","Explains that *-te* forms share the tense and link the clauses in Japanese","Says that English clauses need a stronger link than a comma","Gives a repair: one subject with a list of verbs, or separate sentences with a linking word"]}
    ],
    apply:{
     intro:"These tasks use paragraphs of your own, and a news article or an essay of your choice. Nothing needs an account.",
@@ -635,13 +640,13 @@ ICA.addUnit({
        "Rewrite each one with a noun after *this* that names the earlier idea.",
        "Say whether the new noun adds any judgment (*this success*, *this failure*)."
      ], write:"Original… with this + noun… what the noun adds…"},
-     {t:"Turn a Japanese -te chain into English", how:[
-       "Write a five-clause sentence in Japanese with *-te* forms. Use a day of your own: getting up, traveling, working.",
+     {t:"Turn a comma chain into clear English", how:[
+       "Write a long sentence about your day, in your first language or in English, that joins five actions with commas only (for example, *I got up, I washed my face, …*). If you know Japanese, you can use *-te* forms.",
        "Write an English version with a list of verbs for one subject, and then another version with separate sentences and a linking word.",
        "Check each linking word: is it a conjunction or a linking adverb, and is the punctuation right?"
-     ], write:"Japanese… English version 1… version 2… the linking words I used and their class…"}
+     ], write:"My chain… English version 1… version 2… the linking words I used and their class…"}
     ],
-    proof:"One paragraph with every link marked. Five repaired sentences with this plus a noun. A Japanese chain with two English versions and a note on each linking word."
+    proof:"One paragraph with every link marked. Five repaired sentences with this plus a noun. A five-action chain with two English versions and a note on each linking word."
    }
   }
   ],
@@ -658,28 +663,28 @@ ICA.addUnit({
      ["*Because the shop was open, we went in.*","A subordinate clause first, then a comma. Correct."],
      ["*The shop was open; we went in.*","A semicolon can join two linked clauses. Correct."]]),
    Q("e5u10-cp03","e5u10-l1",3,"A student writes: *Because the bus was late, so we missed the start.* What is the best advice?",1,[
-     ["Add a comma before *so*.","The comma is not the problem. Two connectors are doing the same job."],
-     ["Keep one connector: *Because the bus was late, we missed the start*, or *The bus was late, so we missed the start*.","Right. *Because* and *so* both show the reason and result, so one is enough."],
-     ["Replace *because* with *although*.","*Although* shows contrast, and the meaning here is reason and result."],
-     ["Nothing. Both words are needed in English.","They are not. A doubled connector is a common learner pattern."]]),
+     ["Add a comma before *so* to mark the result clearly.","The comma is not the problem. Two connectors are doing the same job."],
+     ["Keep one connector: *Because the bus was late, we missed the start*.","Right. *Because* and *so* both show the reason and result, so one is enough. *The bus was late, so we missed the start* also works."],
+     ["Replace *because* with *although* to show the link.","*Although* shows contrast, and the meaning here is reason and result."],
+     ["Nothing. English needs both words to show reason and result.","It does not. A doubled connector is a common learner pattern."]]),
    Q("e5u10-cp04","e5u10-l2",1,"Which sentence has a non-defining relative clause?",3,[
-     ["*The students who finished early left.* (only some left)","This clause says which students. It is defining."],
-     ["*The bag that I lost was red.*","This clause says which bag. It is defining."],
-     ["*I know a woman who speaks four languages.*","This clause identifies the woman. It is defining."],
-     ["*My brother, who lives in Nara, is a chef.*","Right. The commas show extra information about a person we already know."]]),
+     ["*The players who scored got a prize.* (only some scored)","This clause says which players. It is defining."],
+     ["*The key that opens this door is lost.*","This clause says which key. It is defining."],
+     ["*I met a man who builds boats.*","This clause identifies the man. It is defining."],
+     ["*Our coach, who played for Brazil, is strict.*","Right. The commas show extra information about a person we already know."]]),
    Q("e5u10-cp05","e5u10-l2",2,"In which sentence can the relative pronoun be left out?",2,[
-     ["*The man who called me is a pilot.*","*Who* is the subject of *called*. It must stay."],
-     ["*The student whose phone rang apologized.*","*Whose* is possessive. It always stays."],
-     ["*The film that we watched was slow.*","Right. *That* is the object of *watched*, and the clause is defining."],
-     ["*My bag, which I lost, was red.*","The clause is non-defining. The pronoun must stay."]]),
+     ["*The girl who won the race is my cousin.*","*Who* is the subject of *won*. It must stay."],
+     ["*The writer whose book I read is coming.*","*Whose* is possessive. It always stays."],
+     ["*The song that she sang was beautiful.*","Right. *That* is the object of *sang*, and the clause is defining."],
+     ["*Our car, which we bought last year, broke down.*","The clause is non-defining. The pronoun must stay."]]),
    Q("e5u10-cp06","e5u10-l2",3,"A learner writes: *The man what lives next door is kind.* What is the best correction and reason?",1,[
      ["*The man whom lives next door*, because *whom* is formal.","*Whom* is for objects. Here the pronoun is the subject of *lives*."],
-     ["*The man who lives next door*, because *what* is not a relative pronoun in standard English.","Right. *Who* (or *that*) is the standard pronoun for a person."],
+     ["*The man who lives next door*: *what* cannot follow a noun like this.","Right. *What* cannot follow a noun like this. Use *who* (or *that*) for a person."],
      ["*The man which lives next door*, because *which* is the main relative pronoun.","*Which* is normally for things, not people."],
      ["No change. *What* works here in all writing.","It is heard in some dialects, but it is not standard in writing."]]),
    Q("e5u10-cp07","e5u10-l3",1,"A friend said last week, “I will visit you.” You report it today, and the visit has not happened. Which report fits best?",0,[
-     ["*She said she would visit me.*","Right. *Would* is the backshifted form, and it works when the plan is in the past of the report."],
-     ["*She said me she will visit.*","*Say* does not take a person directly, and the tense does not fit."],
+     ["*She said she would visit me.*","Right. *Would* is the usual backshifted form. *She said she will visit me* is also possible, because the visit is still to come."],
+     ["*She said me she will visit.*","*Say* does not take a person directly. Use *told me* or *said to me*."],
      ["*She told that she would visit me.*","*Tell* needs a person: *told me*."],
      ["*She said, she visited me.*","The verb is in the wrong tense, and the comma is not needed."]]),
    Q("e5u10-cp08","e5u10-l3",2,"Which sentence has the correct verb pattern?",3,[
@@ -702,11 +707,11 @@ ICA.addUnit({
      ["*It was late, therefore we left.*","*Therefore* is an adverb. A comma alone is a splice."],
      ["*It was late however; we stayed.*","The punctuation is in the wrong place."],
      ["*It was late; however, we stayed.*","Right. A semicolon, then the adverb with a comma."]]),
-   Q("e5u10-cp12","e5u10-l5",3,"A report ends a paragraph with *This is a problem.* The paragraph described a fire, a flood and a power cut. What should the writer do?",0,[
-     ["Add a noun that names the idea, such as *This series of events*.","Right. The noun packages the earlier ideas and makes the reference clear."],
-     ["Use *that* instead of *this*.","*That* has the same problem. It points to an idea but does not name it."],
-     ["Add *Moreover* at the start.","*Moreover* adds a new point, and it does not fix the reference."],
-     ["Delete the paragraph.","The writer only needs a clearer reference, not a new paragraph."]])
+   Q("e5u10-cp12","e5u10-l5",3,"A report describes a strike, a storm and a fuel shortage. Which last sentence makes the link to all three clearest?",2,[
+     ["*This cost the company a week.*","*This* alone points back, but it does not say whether it means one event or all three."],
+     ["*That cost the company a week.*","*That* has the same problem as *this*: it points to an idea but does not name it."],
+     ["*These delays cost the company a week.*","Right. The noun *delays* packages the three events, so the reference is clear."],
+     ["*Moreover, it cost the company a week.*","*Moreover* adds a new point, and *it* is still unclear."]])
   ],
   codex:[
    {id:"coordination-subordination-english", title:"Coordination, subordination and comma splices", aka:["joining clauses","FANBOYS","run-on sentences","fused sentences"], tags:["grammar","punctuation","clauses"],
@@ -750,11 +755,11 @@ ICA.addUnit({
       "**Whom and prepositions.** After a preposition, formal English uses *whom* or *which*: *the person to whom I spoke, the chair on which she sat.* In neutral English the preposition moves to the end and the pronoun is dropped: *the person I spoke to.* *The person who I spoke to* is informal. Mixed forms such as *to who* are not standard.",
       "**That and which.** US style guides such as *The Chicago Manual of Style* and the AP Stylebook prefer *that* for defining clauses and *which* for non-defining ones. This is a house-style choice. *Which* in a defining clause is common and standard, especially in British English. The firm rule is the comma rule: with commas, use *which* or *who*.",
       "**Agreement.** The verb agrees with the antecedent: *one of the people who work here* (plural), *the only person who works here* (singular).",
-      "**Japanese.** Japanese puts the clause before the noun and has no relative pronoun: *watashi ga yonda hon* (私が読んだ本) “the book I read”. Learners may add *it* in English because the pronoun is new to them."
+      "**Japanese.** Japanese puts the clause before the noun and has no relative pronoun: *watashi ga yonda hon* (私が読んだ本) “the book I read.” Learners may add *it* in English because the pronoun is new to them."
      ],
      pro:[
       "Relative clauses are analyzed as a modifier with a gap, where the gap corresponds to the function the pronoun has inside the clause. In *the book that I read ___*, the gap is the object. The relative pronoun in many analyses has moved to the front of the clause, and in the reduced form (*the book I read*) no pronoun is pronounced. This is why only some functions can be left out. A subject gap needs the pronoun to mark the clause, because *the woman lives next door* would be a complete sentence.",
-      "Non-defining clauses are called appositive or supplementary in some grammars. Semantically they add a separate comment to the main statement, which is often discussed as not-at-issue content (the Pragmatics chapter, “At-issue vs. non-at-issue meaning”, explains this idea with other examples). They cannot take *that* and cannot drop the pronoun. Proper names usually take them, because a name already picks out one referent.",
+      "Non-defining clauses are called appositive or supplementary in some grammars. Semantically they add a separate comment to the main statement, which is often discussed as not-at-issue content (the Pragmatics chapter, “At-issue vs. non-at-issue meaning,” explains this idea with other examples). They cannot take *that* and cannot drop the pronoun. Proper names usually take them, because a name already picks out one referent.",
       "A *which* clause can also modify a whole clause: *The train was late, which surprised nobody.* Prescriptive guides sometimes warn that the antecedent of *which* may be unclear in such cases. The unclear case is a style issue, not a grammar error.",
       "Teachers should note that *that* for people (*the man that called*) is established usage. Advice that it is wrong is a style choice, not a fact about English. Searches in COCA show how each choice varies by genre."
      ]},
@@ -801,7 +806,7 @@ ICA.addUnit({
       "Information structure is a tendency, and a text can break it for effect. When a writer breaks it, the reader may need more effort, and the text feels abrupt. A smooth paragraph often makes the new information of one sentence the starting point of the next (a chain).",
       {table:[["Tool","Pattern","What it does"],["it-cleft","*It was Mei who found the error.*","Focus on one item, often a correction"],["wh-cleft","*What worried us was the delay.*","Frame first, news last"],["there sentence","*There are three buses.*","Introduces a new thing after the verb"],["passive","*The report was written by a team of…*","Keeps the known thing first, the agent last"],["extraposition","*It is clear that the plan failed.*","Moves a long clause to the end"]]},
       "**Stress.** The main stress usually falls on the last content word (see Unit 3), which fits end focus. A speaker can put it elsewhere to show contrast.",
-      "**Japanese.** *Wa* and *ga* mark topic and new subject (*mukashi mukashi … ojīsan to obāsan ga imashita. Ojīsan wa …*). The cleft pattern *no wa … desu* is a close match for the English cleft (*kita no wa Yamada-san desu*)."
+      "**Japanese.** *Wa* and *ga* mark topic and new subject (*mukashi mukashi … ojiisan to obāsan ga imashita. Ojīsan wa …*). The cleft pattern *no wa … desu* is a close match for the English cleft (*kita no wa Yamada-san desu*)."
      ],
      pro:[
       "Terms vary between traditions. Some grammars use *theme* and *rheme*, or *topic* and *comment*, or *given* and *new*. They overlap, but they are not the same. *Given* can mean mentioned before, or only known to the hearer. A cleft focuses a part of the sentence and also takes for granted the rest, and in many accounts the content of the *who/that* clause is a presupposition. Because of that, an it-cleft is odd when the presupposition is false: *It was Mei who found the error* is a misleading answer if nobody found it.",
@@ -860,25 +865,25 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1: coordination, subordination, comma splices ---- */
    Q("e5u10-q01","e5u10-l1",1,"What is coordination?",1,[
-     ["Making one clause depend on another","That is subordination."],
-     ["Joining clauses or phrases of equal rank, for example with *and, but* or *or*","Right. Each coordinated clause could stand alone."],
-     ["Joining a verb and its object","That is not coordination. It is part of one clause."],
-     ["Putting a comma between two nouns","A comma is a mark of punctuation, and coordination is a grammatical relation."]]),
+     ["Making one clause depend on another clause","That is subordination."],
+     ["Joining clauses or phrases of equal rank","Right. Each coordinated clause could stand alone, as with *and, but* or *or*."],
+     ["Joining a verb and its object in one clause","That is not coordination. It is part of one clause."],
+     ["Putting a comma between two nouns in a list","A comma is a mark of punctuation, and coordination is a grammatical relation."]]),
    Q("e5u10-q02","e5u10-l1",1,"Which word is a subordinator?",2,[
      ["*and*","A coordinator."],
      ["*but*","A coordinator."],
-     ["*because*","Right. It begins a clause that depends on a main clause."],
+     ["*if*","Right. It begins a clause that depends on a main clause."],
      ["*or*","A coordinator."]]),
    Q("e5u10-q03","e5u10-l1",1,"What is a comma splice?",0,[
-     ["Two independent clauses joined with only a comma","Right. A comma alone is too weak to join two full clauses in formal writing."],
-     ["A sentence with too many commas","The number of commas is not the point. A splice is a type of join."],
+     ["Two full clauses joined by only a comma","Right. A comma alone is too weak to join two full clauses in formal writing."],
+     ["A sentence with too many commas in it","The number of commas is not the point. A splice is a type of join."],
      ["A comma before *and* in a list","This is the serial comma, which is a different issue."],
-     ["A fragment written alone","That is a fragment. A splice has two full clauses."]]),
+     ["Two clauses joined by *and* with no comma","That is a normal compound sentence. A splice joins full clauses with only a comma."]]),
    Q("e5u10-q04","e5u10-l1",2,"*We stayed in because it rained.* Which test shows that *because it rained* is subordinate?",3,[
-     ["It starts with a letter *b*.","Spelling is not a test."],
+     ["It has a subject and a verb.","A main clause has them too."],
      ["It always follows a comma.","It follows no comma here, and a test must work in every case."],
-     ["It cannot move.","It can move, and that movement is the test for subordination."],
-     ["It can move to the front: *Because it rained, we stayed in.*","Right. Only a subordinate clause can move freely."]]),
+     ["It cannot move to another place in the sentence.","It can move, and that movement is the test for subordination."],
+     ["It can move to the front of the sentence.","Right. *Because it rained, we stayed in* works. Only a subordinate clause can move freely."]]),
    Q("e5u10-q05","e5u10-l1",2,"Which is **not** a good repair for the splice *It was late, we went home.*?",2,[
      ["*It was late, so we went home.*","A coordinator after the comma works."],
      ["*Because it was late, we went home.*","A subordinate clause works."],
@@ -892,33 +897,33 @@ ICA.addUnit({
    Q("e5u10-q07","e5u10-l1",3,"Mei writes: *Although the shop was closed, but we waited.* What is the best correction?",0,[
      ["Delete *but*: *Although the shop was closed, we waited.*","Right. *Although* already shows the contrast, so *but* is a doubled connector."],
      ["Replace the comma with a semicolon.","A semicolon does not remove the doubled connector."],
-     ["Add *so* after the comma.","This adds a third connector and changes the meaning."],
-     ["No change. Both words are needed.","One connector is enough for one link."]]),
+     ["Add *so* after the comma to show the result.","This adds a third connector and changes the meaning."],
+     ["No change. Both words are needed for the contrast.","One connector is enough for one link."]]),
    Q("e5u10-q08","e5u10-l1",3,"Toby, who taught English in Japan for two years, once told a student: “This sentence is fine when you say it, but in an essay it needs one more mark.” What was he saying about *It rained, we stayed in*?",3,[
-     ["It is incorrect English in every situation.","He says it is fine when spoken."],
+     ["It is incorrect English in every situation, spoken or written.","He says it is fine when spoken."],
      ["It is correct in formal writing too.","He says that an essay needs a stronger mark."],
      ["It has too many words.","The number of words is not the issue."],
-     ["It is a style problem for formal writing, not a spoken-grammar problem.","Right. A comma is too weak for a formal reader, but speakers produce the same clauses with no comma."]]),
+     ["It is a problem for formal writing, not for spoken grammar.","Right. A comma is too weak for a formal reader, but speakers produce the same clauses with no comma."]]),
    Q("e5u10-q09","e5u10-l1",3,"A report says: *The team repaired the sensor, and tested it.* What is wrong?",2,[
      ["The sentence is a fragment.","It has a subject and a verb. It is a full sentence."],
-     ["*And* must be replaced by *but*.","The meaning is addition, so *and* is right."],
+     ["*And* must be replaced by *but* to join the two verbs here.","The meaning is addition, so *and* is right."],
      ["The comma separates two verbs that share one subject.","Right. There is only one clause, so no comma is needed."],
      ["The word *tested* must be first.","The order of the actions is correct."]]),
    /* ---- Lesson 2: relative clauses ---- */
    Q("e5u10-q10","e5u10-l2",1,"What does a relative clause do?",1,[
-     ["It joins two equal clauses","That is coordination."],
+     ["It joins two equal clauses together","That is coordination."],
      ["It gives more information about a noun","Right. It follows the noun and describes it."],
      ["It reports what someone said","That is reported speech."],
-     ["It asks a question","A relative clause is not a question."]]),
+     ["It asks a question about a noun","A relative clause is not a question."]]),
    Q("e5u10-q11","e5u10-l2",1,"Which pronoun cannot be used in a non-defining clause?",3,[
      ["*who*","*Who* is the normal choice for people with commas."],
      ["*which*","*Which* is the normal choice for things with commas."],
      ["*whose*","*Whose* works with commas: *Mei, whose bike was stolen, …*"],
      ["*that*","Right. *That* is used only in defining clauses."]]),
    Q("e5u10-q12","e5u10-l2",2,"What does *My sister, who lives in Osaka, is a nurse* suggest?",0,[
-     ["I have one sister, and where she lives is extra information.","Right. The commas show a non-defining clause."],
+     ["I have one sister; where she lives is extra information.","Right. The commas show a non-defining clause."],
      ["I have several sisters, and this one lives in Osaka.","That reading needs no commas: *My sister who lives in Osaka*."],
-     ["My sister lives in several cities.","The sentence says nothing about several cities."],
+     ["My sister lives in Osaka for only part of the year.","The sentence says nothing about how long she lives there."],
      ["I do not have a sister.","The sentence assumes one."]]),
    Q("e5u10-q13","e5u10-l2",2,"When can the relative pronoun be left out?",2,[
      ["When it is the subject of the clause","A subject pronoun must stay."],
@@ -936,8 +941,8 @@ ICA.addUnit({
      ["*She is the only person who work here.*","The antecedent is *the only person*, so the verb is singular: *works*."],
      ["*She is one of the people who work here.*","Right. The verb agrees with *people*."]]),
    Q("e5u10-q16","e5u10-l2",3,"A learner writes *The film that I watched it was long.* What is the best explanation?",0,[
-     ["The relative pronoun *that* already stands for the film, so *it* is a copy.","Right. Leave the gap: *the film that I watched*."],
-     ["The word *that* must be removed and *it* kept.","Dropping *that* is fine, but *it* is still a copy."],
+     ["The word *that* stands for the film, so *it* is an extra copy.","Right. Leave the gap: *the film that I watched*."],
+     ["The word *that* must be removed and *it* kept, to make one clause.","Dropping *that* is fine, but *it* is still a copy."],
      ["The verb *watched* must be in the present tense.","The tense is fine."],
      ["The sentence needs a comma after *film*.","A comma would make the clause non-defining and would not remove *it*."]]),
    Q("e5u10-q17","e5u10-l2",3,"Only some students passed the test. Which sentence is correct?",2,[
@@ -946,13 +951,13 @@ ICA.addUnit({
      ["*The students who passed the test celebrated.*","Right. No commas: the clause tells which students."],
      ["*The students whom passed the test celebrated.*","*Whom* is an object form, and the pronoun here is a subject."]]),
    Q("e5u10-q18","e5u10-l2",3,"An editor says: “Use *that* for defining clauses and *which* for non-defining ones.” How should you describe this advice?",1,[
-     ["A fixed grammar rule that all writers follow","Real usage is wider, and *which* is common in defining clauses."],
-     ["A house-style choice that makes writing consistent, although real usage is wider","Right. Follow the guide, but know that it is a choice."],
+     ["A fixed grammar rule that all careful writers in English follow","Real usage is wider, and *which* is common in defining clauses."],
+     ["A house-style choice for consistency; real usage is wider","Right. Follow the guide, but know that it is a choice."],
      ["A mistake that no style guide recommends","Many US style guides recommend it."],
      ["A rule that only applies to speech","It is a rule about writing."]]),
    /* ---- Lesson 3: reported speech ---- */
    Q("e5u10-q19","e5u10-l3",1,"What is true about backshift?",2,[
-     ["It is required in every report","The present may stay when the fact is still true."],
+     ["It is required in every report of speech, true or not","The present may stay when the fact is still true."],
      ["It is wrong in standard English","It is common and correct."],
      ["It is optional when the information is still true","Right. The choice follows the meaning."],
      ["It applies only to questions","It applies to statements and questions."]]),
@@ -986,20 +991,20 @@ ICA.addUnit({
      ["*The manager said us to hire two people.*","*Say* does not take a person directly, and the pattern is wrong."],
      ["*The manager told that they would hire two people.*","*Tell* needs a person."],
      ["*The manager said they would hire two people.*","Right. The past form fits a plan from last month, and it does not claim that the plan is still current."]]),
-   Q("e5u10-q26","e5u10-l3",3,"Why can backshift feel like a new idea to a Japanese speaker?",1,[
-     ["Japanese also uses backshift","Japanese quotations keep the verb as in the original speech."],
-     ["Japanese does not shift the tense of a quoted verb, as in *kuru to itta*","Right. The quoted verb stays in its form."],
-     ["Japanese has no past tense","Japanese has a past tense (*-ta*)."],
-     ["Japanese never quotes speech","Japanese quotes with *to* (と)."]]),
+   Q("e5u10-q26","e5u10-l3",3,"A learner writes: *Last year Ken said he is a student.* Ken has since graduated. What is the best advice?",1,[
+     ["Keep *is*: the verb in a report always stays as it was spoken.","The present is possible only when the fact is still true. Here it is not."],
+     ["Use the past, *he was a student*, because the fact is no longer true.","Right. Backshift is the clear choice when the situation has changed."],
+     ["Use *will be*, because a report looks forward from the speech.","Nothing in the report is about the future."],
+     ["Use *had been*, because reports go back two steps in time.","Backshift moves one step at most, and here *was* is enough."]]),
    Q("e5u10-q27","e5u10-l3",3,"A learner writes *She asked me where did I go.* What is the best correction and reason?",2,[
      ["*She asked me where I did go.*, because *did* must follow the subject","*Did* is not needed in a reported question."],
      ["*She asked me where go I.*, because the verb goes last","This is not English word order."],
-     ["*She asked me where I went.*, because a reported question has statement order and no *do*","Right. The helper *did* belongs to direct questions."],
-     ["No change. This is correct","The direct order is not standard in a reported question."]]),
+     ["*She asked me where I went.*: statement order, with no *do*","Right. The helper *did* belongs to direct questions."],
+     ["No change. This is correct in reported speech","The direct order is not standard in a reported question."]]),
    /* ---- Lesson 4: information structure ---- */
    Q("e5u10-q28","e5u10-l4",1,"What is given information?",0,[
      ["Information that the hearer already knows or can guess","Right. It often starts the sentence."],
-     ["Information that is new and surprising","That is new information."],
+     ["Information that is new and surprising to the hearer or reader","That is new information."],
      ["Information that is always at the end","The end usually holds new information."],
      ["Information that comes from a teacher","Given has nothing to do with the source."]]),
    Q("e5u10-q29","e5u10-l4",1,"What does end weight mean?",2,[
@@ -1008,20 +1013,20 @@ ICA.addUnit({
      ["Long, heavy phrases tend to go last","Right. *She handed the keys to the man who had come to repair the roof.*"],
      ["The stress falls on the first word","End focus puts the main stress near the end."]]),
    Q("e5u10-q30","e5u10-l4",1,"What does an it-cleft such as *It was Mei who found the error* do?",1,[
-     ["It makes the sentence a question","It does not."],
+     ["It turns the statement into a polite question","It is still a statement."],
      ["It focuses one part and takes the rest for granted","Right. It names the person and takes for granted that someone found it."],
-     ["It changes the tense","The tense is the same."],
-     ["It removes the subject","The subject is *it*, with the focus after *was*."]]),
+     ["It moves the event into a different tense","The tense is the same as in *Mei found the error*."],
+     ["It removes the real subject from the sentence","*Mei* is still there, as the focus after *was*."]]),
    Q("e5u10-q31","e5u10-l4",2,"Which *there* sentence is the most natural?",3,[
      ["*There is the cat on the roof.*","The noun after existential *there* is normally new, so *the* sounds odd."],
      ["*There are the three buses to the airport.*","The same problem."],
      ["*There is everyone at the door.*","*Everyone* is not a new indefinite noun here, and this order is unnatural."],
      ["*There is a cat on the roof.*","Right. The noun is new and indefinite."]]),
    Q("e5u10-q32","e5u10-l4",2,"When is the passive a good choice for flow?",0,[
-     ["When the known thing should start the sentence and the doer is long or unimportant","Right. The passive keeps the topic first."],
-     ["Always, because it sounds more formal","Many writers prefer the active when it is clear."],
-     ["Never, because the passive is an error","The passive is standard English."],
-     ["Only in questions","The passive is used in statements as well."]]),
+     ["When the known thing should start the sentence","Right. The passive keeps the topic first and can put a long or unimportant doer last."],
+     ["Always, because the passive sounds more formal","Many writers prefer the active when it is clear."],
+     ["Never, because the passive is a grammar error","The passive is standard English."],
+     ["Only in questions, where it sounds more polite","The passive is used in statements as well."]]),
    Q("e5u10-q33","e5u10-l4",2,"In *What I need is a break*, which part is the focus?",2,[
      ["*What I need*","This is the known frame."],
      ["*is*","The verb *is* links the two parts."],
@@ -1032,7 +1037,7 @@ ICA.addUnit({
      ["*It was Tomás who broke it.*","Right. An it-cleft corrects the claim and names the person."],
      ["*There was Tomás at the window.*","This is not a correction."],
      ["*The window was broken.*","A passive removes the doer, which does not correct anything."]]),
-   Q("e5u10-q35","e5u10-l4",3,"A Japanese story opens with *ojīsan to obāsan ga imashita*. Which English tool matches the new characters?",3,[
+   Q("e5u10-q35","e5u10-l4",3,"A story opens by introducing an old man and an old woman for the first time. Which English sentence marks them as new characters?",3,[
      ["*The old man and the old woman lived there.*","*The* shows known information, so it does not suit the first mention."],
      ["*An old man and an old woman, they lived.*","This repeats the subject and is not standard."],
      ["*Lived an old man and an old woman.*","This is not natural in standard prose."],
@@ -1047,47 +1052,47 @@ ICA.addUnit({
      ["The speed of a text","Cohesion is not about speed."],
      ["The links that connect the sentences of a text","Right. Pronouns, repeated words and linking words are examples."],
      ["The length of a sentence","Length is a different feature."],
-     ["The spelling of linking words","Spelling is not cohesion."]]),
+     ["The spelling of linking words such as *however*","Spelling is not cohesion."]]),
    Q("e5u10-q38","e5u10-l5",1,"Which word is a linking adverb?",2,[
      ["*and*","A coordinator."],
      ["*because*","A subordinator."],
-     ["*therefore*","Right. It links ideas across sentences and is not a conjunction."],
+     ["*thus*","Right. It links ideas across sentences and is not a conjunction."],
      ["*so*","A coordinator."]]),
    Q("e5u10-q39","e5u10-l5",1,"Why use *this* plus a noun, such as *this decision*?",0,[
-     ["The noun names the earlier idea, so the reference is clear","Right. It packages the earlier idea."],
-     ["It makes the sentence longer","Length is not the aim."],
-     ["It avoids pronouns","It uses a pronoun-like word and adds a noun."],
-     ["It makes the sentence a question","It does not."]]),
+     ["It names the earlier idea, so the reference is clear","Right. It packages the earlier idea."],
+     ["It makes the sentence longer and more academic","Length is not the aim."],
+     ["It avoids pronouns, which are too informal for academic essays","Pronouns are fine in essays. *This* plus a noun adds a name for the idea."],
+     ["It turns the sentence into a polite question","It does not."]]),
    Q("e5u10-q40","e5u10-l5",2,"Which sentence is correctly punctuated?",3,[
      ["*It was late, however we stayed.*","A comma alone cannot join the clauses."],
      ["*It was late however, we stayed.*","The punctuation is in the wrong place."],
      ["*It was late. However we stayed.*","A comma is expected after the adverb in this position."],
      ["*It was late. However, we stayed.*","Right. A period, then the adverb with a comma."]]),
    Q("e5u10-q41","e5u10-l5",2,"Why is *It rained, therefore we stayed in* a problem?",1,[
-     ["*Therefore* is a noun","It is an adverb."],
+     ["*Therefore* is a noun, so it cannot start a clause","It is an adverb."],
      ["*Therefore* is an adverb, so a comma alone is a splice","Right. Use a period, a semicolon, or *so*."],
-     ["*Rained* is the wrong tense","The tense is fine."],
-     ["The sentence has too few words","Length is not the issue."]]),
+     ["*Rained* is the wrong tense after *therefore*","The tense is fine."],
+     ["The sentence is too short for a linking word","Length is not the issue."]]),
    Q("e5u10-q42","e5u10-l5",2,"How do *so* and *therefore* differ?",2,[
-     ["They have different meanings","They have the same meaning of result."],
+     ["They differ in meaning: *so* is result, *therefore* is reason","Both show a result."],
      ["*So* is an adverb and *therefore* is a conjunction","The reverse."],
-     ["*So* is a conjunction that can follow a comma, and *therefore* is an adverb that cannot join clauses with a comma","Right. *It rained, so we stayed in* is correct. *It rained, therefore we stayed in* is a splice."],
-     ["Both are conjunctions","*Therefore* is an adverb."]]),
+     ["*So* can join clauses after a comma, and *therefore* cannot","Right. *So* is a conjunction and *therefore* is an adverb. *It rained, therefore we stayed in* is a splice."],
+     ["Both are conjunctions, so both can follow a comma","*Therefore* is an adverb."]]),
    Q("e5u10-q43","e5u10-l5",3,"A student’s paragraph begins every sentence with *Moreover, Furthermore, In addition* or *Therefore*. What is the best advice?",0,[
-     ["Keep a connector only where the relation could be missed, and use other links such as *this* plus a noun","Right. Too many connectors sound mechanical."],
-     ["Add more connectors to make it more academic","This makes the problem worse."],
-     ["Remove all links, including pronouns","Pronouns and other links are needed."],
-     ["Change every connector to *and*","This loses the relations."]]),
-   Q("e5u10-q44","e5u10-l5",3,"A Japanese chain says *Ame ga futte kite, shiai ga chūshi ni natte, minna kaerimashita.* Which English version is clearest?",1,[
-     ["*Rain started, the game was canceled, everyone went home.*","Three clauses with commas only read as a splice."],
-     ["*It started to rain, so the game was canceled, and everyone went home.*","Right. The connectors show reason and sequence."],
-     ["*It started to rain the game was canceled everyone went home.*","This is a run-on."],
+     ["Keep a connector only where the link could be missed, and vary the tools","Right. Too many connectors sound mechanical. *This* plus a noun and given-new order also link sentences."],
+     ["Add more connectors to make the paragraph sound more academic","This makes the problem worse."],
+     ["Remove all links, including pronouns, so each sentence stands alone","Pronouns and other links are needed."],
+     ["Change every connector to *and*, which is simpler for readers","This loses the relations."]]),
+   Q("e5u10-q44","e5u10-l5",3,"A learner writes *Rain started, the game was canceled, everyone went home.* Which version is clearest?",1,[
+     ["*Rain started, and the game was canceled, everyone went home.*","The last comma still joins two full clauses, so it is a splice."],
+     ["*Rain started, so the game was canceled, and everyone went home.*","Right. The connectors show reason and sequence."],
+     ["*It started to rain the game was canceled so everyone went home.*","This is a run-on."],
      ["*Starting to rain, canceled the game, going home everyone.*","This is not standard English."]]),
-   Q("e5u10-q45","e5u10-l5",3,"Why must an English writer make a choice when translating *Ame ga futte ita ga, dekaketa*?",2,[
-     ["English has no word for contrast","English has *but* and *although*."],
-     ["The Japanese sentence is a fragment","It is a full sentence."],
-     ["*Ga* joins the clauses loosely, and English connectors say the relation: *although, but* or *and*","Right. English asks for the relation to be named."],
-     ["English forbids two clauses in one sentence","English allows them with a proper join."]])
+   Q("e5u10-q45","e5u10-l5",3,"A writer translates a sentence from a language whose joining word can mean *but* or only a soft *and*. What must the English version do?",2,[
+     ["Keep a comma only, because English commas can show any relation","A comma alone does not name the relation, and between two full clauses it is a splice."],
+     ["Use *however* with a comma, because it fits every relation","*However* shows contrast only, and a comma before it makes a splice."],
+     ["Name the relation with a connector: *although*, *but* or *and*","Right. English asks for the relation to be named."],
+     ["Split it into two sentences with no linking word at all","This is possible, but the reader may miss a contrast. The point is to name the relation."]])
   ]
 });
 })();

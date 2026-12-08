@@ -14,7 +14,7 @@ ICA.addUnit({
     "Explain how agentless passives and similar structures remove the doer, and rewrite a sentence so that the doer is named"
   ],
   read:[
-    {book:"eling", where:"The Semantics chapter (sections “Linguistic meaning” and “Events and thematic roles”), the Pragmatics chapter (sections “Conversational implicatures” and “Illocutionary meaning”) and the Syntax chapter (section “Changing argument structure: Causatives and passives”)", note:"Read each section after the matching lesson. The book is written for linguistics students and has no section on modal verbs or conditionals, so use this unit’s explanations first."}
+    {book:"eling", where:"The Semantics chapter (section “Events and thematic roles”), the Pragmatics chapter (sections “What is a context?” “Conversational implicatures” and “Illocutionary meaning”) and the Syntax chapter (section “Changing argument structure: Causatives and passives”)", note:"Read each section after the matching lesson. The book is written for linguistics students and has no section on modal verbs or conditionals, so use this unit’s explanations first."}
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
@@ -31,9 +31,9 @@ ICA.addUnit({
       {lead:"Modal verbs are small helper words that add a speaker’s view to a sentence: how sure they are, what is allowed, what is possible."},
       "The core modals are **can, could, may, might, will, would, shall, should** and **must**. Grammars also count *ought to* and, in some uses, *need* and *dare*. A [[hew-modal-verb|modal verb]] is a kind of auxiliary verb (Lesson 3 of Unit 4). The word [[hew-modality|modality]] names the meanings they express.",
       "Modals behave differently from ordinary verbs. This is a form test, like the tests in Unit 4.",
-      {table:[["Feature","Modal: *can*","Ordinary verb: *walk*"],["Third person","*She can swim.* No *-s*","*She walks.* Takes *-s*"],["Next verb","Base form: *can swim*","Takes *to*: *wants to swim*"],["Question","*Can she swim?* Moves first","*Does she walk?* Needs *do*"],["Negative","*She can’t swim.* No *do*","*She doesn’t walk.* Needs *do*"],["Other forms","No *to can*, no *canning*, no *has can*","*to walk, walking, has walked*"]]},
+      {table:[["Feature","Modal: *can*","Ordinary verb: *walk*"],["Third person","*She can swim.* No *-s*","*She walks.* Takes *-s*"],["Next verb","Base form: *can swim*","Often *to* or *-ing*: *wants to swim, enjoys swimming*"],["Question","*Can she swim?* Moves first","*Does she walk?* Needs *do*"],["Negative","*She can’t swim.* No *do*","*She doesn’t walk.* Needs *do*"],["Other forms","No *to can*, no *canning*, no *has can*","*to walk, walking, has walked*"]]},
       "Because modals lack other forms, English uses substitutes when it needs them. For *can* in the future we say *will be able to*. For *must* in the past we say *had to*. These substitutes, such as *be able to*, *have to* and *be going to*, are called [[hew-semi-modal|semi-modals]]. They act like modals in meaning but like ordinary verbs in form.",
-      {tip:"The pairs *can/could*, *may/might*, *will/would* and *shall/should* were once present and past. Today they often are not. *She might come tomorrow* is about the future, not the past. Do not teach *might* as “the past of *may*”."}
+      {tip:"The pairs *can/could*, *may/might*, *will/would* and *shall/should* were once present and past. Today they often are not. *She might come tomorrow* is about the future, not the past. Do not teach *might* as “the past of *may*.”"}
     ]},
     {h:"Three kinds of meaning", body:[
       "Modal meanings fall into three families. The names come from Greek and Latin. The ideas are simple.",
@@ -44,7 +44,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="20" text-anchor="middle">Three questions behind a modal</text><rect class="d-lup" x="14" y="34" width="312" height="82" rx="10" stroke-width="2"/><text x="170" y="58" text-anchor="middle">Epistemic: how sure am I?</text><text class="s" x="170" y="80" text-anchor="middle">She must be home. (a conclusion)</text><text class="s" x="170" y="100" text-anchor="middle">It may rain. (a chance)</text><rect class="d-gold" x="14" y="126" width="312" height="82" rx="10" stroke-width="2"/><text x="170" y="150" text-anchor="middle">Deontic: what is required or allowed?</text><text class="s" x="170" y="172" text-anchor="middle">You must wear a helmet. (a rule)</text><text class="s" x="170" y="192" text-anchor="middle">You may leave now. (permission)</text><rect class="d-sage" x="14" y="218" width="312" height="82" rx="10" stroke-width="2"/><text x="170" y="242" text-anchor="middle">Dynamic: what can the subject do?</text><text class="s" x="170" y="264" text-anchor="middle">Mei can speak four languages.</text><text class="s" x="170" y="284" text-anchor="middle">I couldn’t open the jar.</text></svg>', alt:"Three stacked boxes. Epistemic asks how sure the speaker is, with examples She must be home and It may rain. Deontic asks what is required or allowed, with examples You must wear a helmet and You may leave now. Dynamic asks what the subject can do, with examples Mei can speak four languages and I couldn’t open the jar.", cap:"The same modal word can fit in more than one box. The question behind the sentence decides which one."}
     ]},
     {h:"One modal, several jobs", body:[
-      "Most modals work in more than one family. This is why learners cannot just memorize “can = ability”.",
+      "Most modals work in more than one family. This is why learners cannot just memorize “can = ability.”",
       {table:[["Modal","Meanings you will meet"],["*can*","ability (*I can swim*), permission (*You can park here*), general possibility (*It can get cold here*)"],["*could*","past ability (*I could swim at five*), a polite request (*Could you help?*), a possibility (*It could be a bug*)"],["*may*","permission, formal (*You may enter*), possibility (*It may snow*)"],["*might*","possibility (*She might be late*), a softer suggestion (*You might ask Ana*)"],["*must*","obligation (*You must register*), a conclusion (*He must be tired*)"],["*will*","a prediction (*It will rain*), willingness (*I’ll help*), a guess about now (*That’ll be Mei at the door*)"],["*should*","advice (*You should rest*), an expectation (*The bus should be here soon*)"]]},
       "How do you decide? Use **paraphrase tests**. Replace the modal with a longer phrase and see which one keeps the meaning.",
       {list:[
@@ -63,15 +63,16 @@ ICA.addUnit({
     {h:"Negatives need care", body:[
       "The negative of a modal does not always negate the same part of the meaning. Three pairs cause the most trouble.",
       {table:[["Sentence","Meaning"],["*He can’t be at home.*","Epistemic. I am sure he is **not** at home. (A conclusion about what is impossible.)"],["*He mustn’t be at home.*","Usually a rule: he is not allowed to be at home. In American English, *He must not be home* is also used as a weaker conclusion (“I guess he is not home”)."],["*You mustn’t park here.*","Deontic. Parking is forbidden."],["*You don’t have to park here.*","Deontic. Parking here is not required. You may park elsewhere."],["*You needn’t park here.*","The same as *don’t have to*. *Needn’t* is more common in British English. Americans usually say *don’t need to*."],["*She may not come.*","Epistemic: perhaps she will not come. It can also be deontic: she is not allowed to come."]]},
-      {key:"*Mustn’t* means “forbidden”. *Don’t have to* means “not required”. They are not the same, and learners who mix them can give the wrong instruction."},
+      {key:"*Mustn’t* means “forbidden.” *Don’t have to* means “not required.” They are not the same, and learners who mix them can give the wrong instruction."},
       {warn:"For a conclusion that something is impossible, use *can’t* (*That can’t be Tomás; he is in Lima*). *Mustn’t* is not used this way in British English, so *can’t* is the safe choice everywhere."},
       {h:"Compared with Japanese"},
-      "Japanese uses separate endings for these meanings. *-kamoshirenai* (かもしれない) is epistemic “might”. *-ni chigainai* (にちがいない) is strong epistemic “must be”. *-nakereba naranai* (なければならない) is deontic “must, have to”. *-te mo ii* (てもいい) is permission, “may”. *-te wa ikenai* (てはいけない) is prohibition, “must not”. And *dekiru* (できる) is dynamic, “can”. The Japanese ending tells you the kind of meaning. The English modal does not, so learners need the tests above."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese uses separate endings for these meanings. *-kamoshirenai* (かもしれない) is epistemic “might.” *-ni chigainai* (にちがいない) is strong epistemic “must be.” *-nakereba naranai* (なければならない) is deontic “must, have to.” *-te mo ii* (てもいい) is permission, “may.” *-te wa ikenai* (てはいけない) is prohibition, “must not.” And *dekiru* (できる) is dynamic, “can.” The Japanese ending tells you the kind of meaning. The English modal does not, so learners need the tests above."
     ]},
     {h:"Talking about the past, and common myths", body:[
       "A modal followed by *have* and a past participle reaches into the past. The meaning depends on the family.",
       {table:[["Form","Meaning","Example"],["*must have* + participle","a conclusion: I am nearly sure it happened","*She must have missed the bus.*"],["*can’t have* + participle","a conclusion: it cannot have happened","*He can’t have known.*"],["*might / could have* + participle","a possibility, or an unreal chance that did not happen","*It might have been a mistake. We could have won.*"],["*should have* + participle","a duty that was not met; often criticism or regret","*You should have called me.*"],["*would have* + participle","an unreal result (Lesson 3)","*I would have helped.*"]]},
-      "For one clear, completed event in the past, English uses *was able to*, not *could*: *I was able to finish the report* (and I did). *I could finish it* sounds like a general ability. In the negative both work: *I couldn’t finish it*.",
+      "For one clear, completed event in the past, English uses *was able to*, not *could*: *I was able to finish the report* (and I did). *I could finish it* does not say that you did it. It sounds like a general ability or a possibility now. With verbs of the senses, *could* is normal for one event: *I could see the stage.* In the negative both work: *I couldn’t finish it*.",
       {h:"Myths to drop"},
       {list:[
         "**“Can is ability and may is permission, so *Can I sit here?* is wrong.”** Both are used for permission. *May* is more formal. Everyday English uses *can* freely.",
@@ -114,18 +115,16 @@ ICA.addUnit({
     ], hint2:"A modal has no *-s* in the third person and is followed directly by a base form."},
     {id:"e5u8-l1-x6", type:"order", q:"Put these steps in a sensible order for deciding the meaning of a modal in a sentence.", items:[
       {t:"Read the whole sentence and the situation around it.", why:"The same modal word has different meanings in different situations, so context comes first."},
-      {t:"Try the epistemic paraphrase: “It is likely, certain or possible that…”", why:"If this fits, the speaker is judging how true something is."},
-      {t:"Try the deontic paraphrase: “You are required or allowed to…”", why:"If someone or something decides what is required or allowed, the meaning is deontic."},
-      {t:"Try the dynamic paraphrase: “… is able to…”", why:"If the sentence describes the subject’s own ability, this fits."},
-      {t:"Check the grammar clues: *have* + participle, a progressive, a state verb.", why:"These clues often settle a case that two paraphrases both fit."}
+      {t:"Try the three paraphrases: “It is likely that…” (epistemic), “You are required or allowed to…” (deontic), “… is able to…” (dynamic).", why:"The paraphrase that keeps the meaning tells you the kind of meaning."},
+      {t:"If two paraphrases still fit, check the grammar clues: *have* + participle, a progressive, a state verb.", why:"These clues often settle a case that two paraphrases both fit."}
     ]},
     M("e5u8-l1-x7","Tomás writes: “She cans swim very well, and he must to go now.” What is the best explanation of the two errors?",2,[
       ["Modals need *to* before the next verb, and the *-s* goes on the verb after the modal.","This is the reverse. Modals take no *to* and no *-s*."],
       ["*Can* and *must* are not modal verbs, so they follow ordinary verb rules.","They are core modals. That is why they do not follow ordinary verb rules."],
-      ["A modal has no third-person *-s* and is followed by a base form without *to*: *She can swim. He must go.*","Right. These are two of the form tests for modals."],
-      ["The sentence is correct in informal speech.","*Cans* and *must to* are not used in standard English, formal or informal."]
+      ["A modal takes no *-s* and no *to* before the next verb: *She can swim. He must go.*","Right. These are two of the form tests for modals."],
+      ["The sentence is correct in informal speech, though not in writing.","*Cans* and *must to* are not used in standard English, formal or informal."]
     ]),
-    {id:"e5u8-l1-x8", type:"explain", q:"Mei asks: “If someone says *You must be joking*, why does that not mean I am forced to joke?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Name the two kinds of meaning of *must*, say which one this is, and give a clue.", model:"*Must* has two main meanings. It can be deontic, a rule, as in *You must register by Friday*. It can also be epistemic, a conclusion, as in *You must be joking*, where the speaker is sure that you are joking because the facts point that way. In *You must be joking*, nobody gives an order. The clue is the state verb *be* and the situation: the speaker is reacting to something surprising. A good test is to replace *must* with *I conclude that*: *I conclude that you are joking*.", points:["Says that *must* has both a rule meaning (deontic) and a conclusion meaning (epistemic)","Says that this sentence is epistemic: the speaker draws a conclusion from evidence","Gives a clue or a test (a state verb, the situation, or a paraphrase)","Explains clearly that nobody is ordering Mei to joke"]}
+    {id:"e5u8-l1-x8", type:"explain", q:"Mei asks: “If someone says *You must be joking*, why does that not mean I am forced to joke?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Name the two kinds of meaning of *must*, say which one this is, and give a clue.", model:"*Must* has two main meanings. It can be deontic, a rule, as in *You must register by Friday*. It can also be epistemic, a conclusion, as in *You must be joking*, where the speaker is sure that you are joking because the facts point that way. In *You must be joking*, nobody gives an order. The clue is the progressive form *be joking* and the situation: the speaker is reacting to something surprising. A good test is to replace *must* with *I conclude that*: *I conclude that you are joking*.", points:["Says that *must* has both a rule meaning (deontic) and a conclusion meaning (epistemic)","Says that this sentence is epistemic: the speaker draws a conclusion from evidence","Gives a clue or a test (the progressive form, the situation, or a paraphrase)","Explains clearly that nobody is ordering Mei to joke"]}
    ],
    apply:{
     intro:"These tasks use real texts and a free online dictionary. Nothing needs an account.",
@@ -140,16 +139,16 @@ ICA.addUnit({
        "Count the numbered senses of each modal. Read the labels and examples.",
        "Match three of the dictionary examples to epistemic, deontic or dynamic meaning. Write one sentence on how the dictionary marks the difference."
      ], write:"must: … senses. One example of each kind: …"},
-     {t:"Choose the English modal for Japanese endings", how:[
-       "Take these five Japanese ideas: *ame ga furu kamoshirenai*, *Tarō wa uchi ni iru ni chigainai*, *kyō wa kaeranakereba naranai*, *koko de tabete mo ii*, *Mei wa piano ga hikeru*.",
-       "Write an English sentence for each, using a modal. Say whether you chose an epistemic, deontic or dynamic meaning.",
+     {t:"Choose the English modal for five ideas", how:[
+       "Write an English sentence with a modal for each idea: rain is possible; Tarō is surely at home; I have to go home today; you are allowed to eat here; Mei is able to play the piano. (If you know Japanese, compare *kamoshirenai*, *ni chigainai*, *nakereba naranai*, *te mo ii* and *dekiru*.)",
+       "Say whether you chose an epistemic, deontic or dynamic meaning for each.",
        "Check each answer by adding a paraphrase from the lesson."
-     ], write:"Japanese idea… my English sentence… kind of meaning… paraphrase…"}
+     ], write:"Idea… my English sentence… kind of meaning… paraphrase…"}
     ],
-    proof:"A list of ten labeled modal sentences with paraphrase tests, a dictionary note on three modals, and five sentences that show how Japanese endings map to English modals."
+    proof:"A list of ten labeled modal sentences with paraphrase tests, a dictionary note on three modals, and five sentences that express five ideas with English modals."
    },
    read:[
-    {book:"eling", where:"The Semantics chapter, section “Linguistic meaning”", note:"The book has no section on modal verbs. Read this section for the idea that the meaning of a sentence depends on the situation, then return to the tests in this lesson."}
+    {book:"eling", where:"The Pragmatics chapter, section “What is a context?”", note:"The book has no section on modal verbs. Read this section to see how the situation of a conversation shapes what a sentence means, then return to the tests in this lesson."}
    ]
   },
   /* ===================== LESSON 2 ===================== */
@@ -184,15 +183,16 @@ ICA.addUnit({
         "**A reminder of a duty.** *You should wear a helmet.* The speaker agrees with a rule.",
         "**Criticism after the event.** *You should have told me.* The duty was not met, and the speaker is not pleased."
       ]},
-      "The negative *shouldn’t* advises against something: *You shouldn’t stay up so late.* It does not forbid it. For a forbidding use *mustn’t* or *can’t*."
+      "The negative *shouldn’t* advises against something: *You shouldn’t stay up so late.* It does not forbid it. To forbid something, use *mustn’t* or *can’t*."
     ]},
     {h:"Had better: advice with a warning inside", body:[
       "*Had better* is the form that surprises learners most. Its form is odd: *had*, but with a present or future meaning, and a base verb with no *to*. In speech it is nearly always *’d better*. The negative is *had better not*.",
       {ex:"You’d better take an umbrella. (Present or future, not past.)\nWe’d better leave now.\nYou’d better not touch that.\nI’d better go.", label:"Form", mono:true},
-      "The meaning is advice plus a consequence. *You’d better take an umbrella* means “or you will get wet”. The unpleasant result may not be said, but the listener hears it. That is why the sentence can sound like a warning, and a warning from someone who seems to hold power over you can sound like a threat.",
+      "The meaning is advice plus a consequence. *You’d better take an umbrella* means “or you will get wet.” The unpleasant result may not be said, but the listener hears it. That is why the sentence can sound like a warning, and a warning from someone who seems to hold power over you can sound like a threat.",
       {table:[["Sentence","Who says it","How it sounds"],["*I’d better go.*","the speaker, about themselves","Neutral. A plan with a reason."],["*We’d better hurry.*","a group, including the speaker","Neutral. A shared warning."],["*You’d better take a coat.*","a friend or a parent","Caring. The result is mild."],["*You’d better be on time tomorrow.*","a boss or a teacher","A threat. The result is a penalty."],["*You’d better stop talking.*","a classmate to a classmate","Rude. It sounds like an order with a warning."]]},
-      "Mariya, a student of English interpreting, practices a pharmacy dialogue. The pharmacist says in Japanese *Shokuji no ato ni nonda hō ga ii desu* (食事の後に飲んだほうがいいです). She writes *You had better take it after meals*, then stops. Her teacher’s first comment is kind: the sentence is correct, but the pharmacist would sound strict. *You should take it after meals* matches the Japanese better.",
       {h:"Compared with Japanese"},
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Mariya, a student of English interpreting, practices a pharmacy dialogue. The pharmacist says in Japanese *Shokuji no ato ni nonda hō ga ii desu* (食事の後に飲んだほうがいいです, “It is better to take it after meals”). She writes *You had better take it after meals*, then stops. Her teacher’s first comment is kind: the sentence is correct, but the pharmacist would sound strict. *You should take it after meals* matches the Japanese better.",
       "Japanese advice with *-ta hō ga ii* (〜たほうがいい, “it is better to…”) is a common, fairly soft suggestion, and with *desu* it is polite. Many textbooks translate it as *had better*. In English the match is not close, because *had better* is stronger and adds a warning. In most cases *should* or *it’s a good idea to* is the better translation."
     ]},
     {h:"Might, could and softening", body:[
@@ -238,22 +238,22 @@ ICA.addUnit({
     ]},
     {id:"e5u8-l2-x5", type:"number", q:"How many of these five sentences say that staying is **not required**? 1) You must stay. 2) You don’t have to stay. 3) You needn’t stay. 4) You mustn’t stay. 5) You shouldn’t stay.", answer:2, tol:0, unit:"sentences", why:"Sentences 2 and 3 say that staying is not required (*don’t have to*, *needn’t*). Sentence 1 says staying is required. Sentence 4 forbids it. Sentence 5 advises against it, and the listener may still choose to stay.", wrongs:[
       {v:1, tol:0, why:"This counts only *don’t have to*. *Needn’t* means the same thing."},
-      {v:3, tol:0, why:"This adds *shouldn’t*. That sentence is advice not to stay, so it is not the same as “not required”."}
+      {v:3, tol:0, why:"This adds *shouldn’t*. That sentence is advice not to stay, so it is not the same as “not required.”"}
     ], hint2:"Ask for each one: if you stayed anyway, would you break a rule or ignore advice?"},
     {id:"e5u8-l2-x6", type:"order", q:"Order these requests from the most direct to the most indirect.", items:[
-      {t:"Open the window.", why:"A direct command, with no softening."},
-      {t:"Can you open the window?", why:"A question form that asks for ability, which is the common neutral request."},
-      {t:"Could you open the window?", why:"The past form adds distance and a little more politeness."},
-      {t:"Would you mind opening the window?", why:"This asks about the listener’s feelings, which gives more choice."},
-      {t:"I was wondering if you could open the window.", why:"The most indirect form. It does not even ask a question."}
+      {t:"Pass the salt.", why:"A direct command, with no softening."},
+      {t:"Can you pass the salt?", why:"A question form that asks for ability, which is the common neutral request."},
+      {t:"Could you pass the salt?", why:"The past form adds distance and a little more politeness."},
+      {t:"Would you mind passing the salt?", why:"This asks about the listener’s feelings, which gives more choice."},
+      {t:"I was wondering if you could pass the salt.", why:"The most indirect form. It does not even ask a question."}
     ]},
     M("e5u8-l2-x7","Hana wants to tell a classmate to hand in a form soon, in a friendly way. Which sentence is best?",2,[
       ["*You had better hand in the form soon.*","This adds a warning that something bad will follow. A friendly classmate would not usually say it."],
       ["*You must hand in the form soon.*","This sounds like an order from someone with authority."],
-      ["*You should hand in the form soon, or you could ask Mei if she can help.*","Right. *Should* is mild advice, and *could* offers an option. Nothing in it is a threat."],
+      ["*You should hand in the form soon.*","Right. *Should* is mild, friendly advice. Nothing in it is a threat."],
       ["*You will hand in the form soon.*","This is a prediction or an order, not friendly advice."]
     ]),
-    {id:"e5u8-l2-x8", type:"explain", q:"Hana says: “In class I told a classmate, *You’d better stop talking*. She looked upset. My teacher says it was a correct sentence. Why did she look upset?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what *had better* adds to advice, and give a gentler choice.", model:"The sentence is grammatical, but *had better* carries a warning, so it sounds like “stop talking, or something bad will happen”. Between classmates, who have equal rank, that sounds like an order or a threat, and it is rude. A gentler choice is *Could you stop talking?* or *Maybe we should be quiet*. *You might want to stop talking* is also softer. The grammar was right, and the effect on the listener was wrong.", points:["Says that the sentence is grammatical, so the problem is tone, not form","Says that *had better* adds a warning or a consequence","Says that equal rank makes the warning sound rude","Gives a gentler alternative (*could you*, *should*, *might want to*)"]}
+    {id:"e5u8-l2-x8", type:"explain", q:"Hana says: “In class I told a classmate, *You’d better stop talking*. She looked upset. My teacher says it was a correct sentence. Why did she look upset?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what *had better* adds to advice, and give a gentler choice.", model:"The sentence is grammatical, but *had better* carries a warning, so it sounds like “stop talking, or something bad will happen.” Between classmates, who have equal rank, that sounds like an order or a threat, and it is rude. A gentler choice is *Could you stop talking?* or *Maybe we should be quiet*. *You might want to stop talking* is also softer. The grammar was right, and the effect on the listener was wrong.", points:["Says that the sentence is grammatical, so the problem is tone, not form","Says that *had better* adds a warning or a consequence","Says that equal rank makes the warning sound rude","Gives a gentler alternative (*could you*, *should*, *might want to*)"]}
    ],
    apply:{
     intro:"These tasks need a free account for a dictionary or a collection of real English, or none. COCA, a free online collection of real American English, needs a free registration. The Cambridge and Merriam-Webster sites do not.",
@@ -293,7 +293,7 @@ ICA.addUnit({
    learn:[
     {h:"Start with meaning, not numbers", body:[
       {lead:"A [[hew-conditional|conditional]] sentence says that one thing depends on another. The *if* part is the condition, and the other part is the result."},
-      "Textbooks usually teach “zero, first, second and third conditional”. The labels are a useful teaching shortcut, and most learner books use them. But they hide the logic. Two questions explain nearly every case.",
+      "Textbooks usually teach “zero, first, second and third conditional.” The labels are a useful teaching shortcut, and most learner books use them. But they hide the logic. Two questions explain nearly every case.",
       {list:[
         "**Is the situation real or unreal?** A [[hew-real-conditional|real conditional]] treats the condition as open: it may be true, as far as the speaker knows. An [[hew-unreal-conditional|unreal conditional]] treats the condition as imagined, untrue or unlikely.",
         "**What time does it refer to?** General time, the future, the present, or the past."
@@ -304,13 +304,13 @@ ICA.addUnit({
     {h:"Real conditionals", body:[
       "In a real conditional, the speaker treats the condition as possible. The *if* clause uses the **present simple** even when the time is future: *If it rains tomorrow*, not *If it will rain tomorrow*. This is the main rule that learners must remember.",
       {table:[["Kind","Example","What it says"],["General truth (zero)","*If you mix blue and yellow, you get green.*","Whenever the condition is true, the result follows. *If* can be replaced by *when* or *whenever*."],["Future possibility (first)","*If the bus is late, I’ll walk.*","One possible future event and its result."],["Advice or instruction","*If you see Mei, tell her about the meeting.*","The main clause can be an imperative."],["Other modals","*If it rains, we might cancel. If you finish early, you can leave.*","The result clause can use *may, might, can, should*."],["Past, open","*If she was at the party, I didn’t see her.*","A real condition about the past: the speaker does not know the facts."]]},
-      {warn:"A past form in an *if* clause does not always mean “unreal”. In *If she was upset, she hid it well*, *was* is simply past, and the condition may be true."},
-      "**If or when?** *If* is for something uncertain, and *when* is for something that will happen. *Call me when you arrive* means “you will arrive”. *Call me if you arrive late* means “you may or may not”. Japanese *-tara* can mean both, and learners often choose the wrong English word."
+      {warn:"A past form in an *if* clause does not always mean “unreal.” In *If she was upset, she hid it well*, *was* is simply past, and the condition may be true."},
+      "**If or when?** *If* is for something uncertain, and *when* is for something that will happen. *Call me when you arrive* means “you will arrive.” *Call me if you arrive late* means “you may or may not.” Some languages use one form for both (Japanese *-tara* is an example), so learners often choose the wrong English word."
     ]},
     {h:"Unreal conditionals and the “past” that is not past", body:[
       "In unreal conditionals, English uses a **past form to show distance from reality**. The form is past, but the time is present or future. *If I had a car* talks about now: I do not have one. This idea is called remoteness, and it also works in *I wish I had a car* and *It’s time we left*.",
       {table:[["Time","Pattern","Example","Reality"],["Present or future","*if* + past, *would* + base verb","*If I knew her number, I would call.*","I do not know it."],["Past","*if* + past perfect, *would have* + participle","*If we had known, we would have helped.*","We did not know."],["Unlikely future","*if* + past, *would*","*If you won the lottery, what would you do?*","It may happen, but the speaker thinks it unlikely."]]},
-      "The result clause can also use *could* or *might* instead of *would*. *If I had a car, I could drive you* says “I would be able to”. *If I had a car, I might drive you* says “maybe”.",
+      "The result clause can also use *could* or *might* instead of *would*. *If I had a car, I could drive you* says “I would be able to.” *If I had a car, I might drive you* says “maybe.”",
       "The second conditional is not always impossible. It is used for the imagined, the unlikely and the hypothetical. This is why the label “second = impossible” is wrong.",
       {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e5u8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Distance from reality</text><rect class="d-sage" x="14" y="34" width="312" height="60" rx="10" stroke-width="2"/><text x="170" y="58" text-anchor="middle">Open: if + present</text><text class="s" x="170" y="80" text-anchor="middle">If it rains, we’ll stay home.</text><path class="d-ink" d="M170 96V116" stroke-width="2" marker-end="url(#e5u8c)"/><rect class="d-gold" x="14" y="120" width="312" height="60" rx="10" stroke-width="2"/><text x="170" y="144" text-anchor="middle">Remote: if + past</text><text class="s" x="170" y="166" text-anchor="middle">If I had a car, I would drive you.</text><path class="d-ink" d="M170 182V202" stroke-width="2" marker-end="url(#e5u8c)"/><rect class="d-rose" x="14" y="206" width="312" height="60" rx="10" stroke-width="2"/><text x="170" y="230" text-anchor="middle">Past and untrue: if + had done</text><text class="s" x="170" y="252" text-anchor="middle">If we had known, we would have helped.</text><text class="s" x="170" y="296" text-anchor="middle">Each step moves the verb one step back in time,</text><text class="s" x="170" y="312" text-anchor="middle">which signals one step farther from fact.</text></svg>', alt:"Three boxes connected by downward arrows. The first, open, uses if plus the present: If it rains, we’ll stay home. The second, remote, uses if plus the past: If I had a car, I would drive you. The third, past and untrue, uses if plus had done: If we had known, we would have helped. A note says each step moves the verb one step back in time, which signals one step farther from fact.", cap:"The tense in the if clause shows how far the speaker is from the facts, as well as when the event happens."}
     ]},
@@ -321,7 +321,7 @@ ICA.addUnit({
       "The same idea works with *wish* and *if only*. *I wish I had asked* regrets the past. *If only I knew the answer* regrets the present."
     ]},
     {h:"If … will: when it is fine", body:[
-      "Teachers often say “never use *will* after *if*”. This is a good rule for *future time*, but it is not absolute. *Will* is grammatical after *if* in these cases.",
+      "Teachers often say “never use *will* after *if*.” This is a good rule for *future time*, but it is not absolute. *Will* is grammatical after *if* in these cases.",
       {table:[["Case","Example","Meaning of will"],["Willingness (a polite request)","*If you’ll wait here, I’ll get the manager.*","*If you are willing to…*"],["Insistence (*will* is stressed; more common in British English)","*If you will eat so much, no wonder you feel sick.*","*If you insist on…* It sounds annoyed."],["A later result (a prediction)","*If it will help, I’ll come early.* *If this system will save us time, we should buy it.*","*If it is true that it will help.* The helping comes after the coming early."],["*If* means *whether*","*I don’t know if it will rain.*","*Whether it will rain.* This is a question inside a sentence, not a condition."]]},
       "*Would* works in the same way for politeness: *If you would sign here, please*. The wrong use is the one that only marks the future time of the condition. *If it will rain tomorrow, we will stay home* is not standard. Use *If it rains tomorrow*.",
       {tip:"A quick test: ask what *will* adds. If it means willingness, insistence or a prediction about a later result, it is fine. If it only says that the condition is in the future, use the present simple. When *if* means *whether* (*I wonder if it will rain*), the clause is a question, so *will* is fine."}
@@ -332,7 +332,8 @@ ICA.addUnit({
       "In formal English, *were* can begin the sentence without *if*: *Were I to leave, who would take over?* Similarly, *Had I known, I would have called* means *If I had known*. These forms sound formal, and they are not needed in everyday speech.",
       "Toby, who taught English in the Japanese countryside for two years, remembers a student who asked why *If I were a bird, I would fly* does not say *was*. “*Was* is the past of *am*,” the student said. The answer Toby now gives is that *were* here is not past tense. It is a form that marks an imagined situation, and *was* has taken over in much informal speech.",
       {h:"Compared with Japanese"},
-      "Japanese has four common conditional forms: *-tara* (たら), *-ba* (ば), *-to* (と) and *-nara* (なら). English uses *if* for all of them, so the choice shifts to the verb forms. *-To* often matches the zero conditional, as in *Haru ni naru to, sakura ga saku* (春になると、桜が咲く, “When spring comes, the cherries bloom”). A *-ba* ending can express regret, as in *Benkyō shite ireba yokatta* (勉強していればよかった, “If only I had studied”), which English renders with *if only* or *I should have*. The mapping is not one to one, so teach each English pattern by meaning."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese has four common conditional forms: *-tara* (たら), *-ba* (ば), *-to* (と) and *-nara* (なら). English uses *if* for all of them, so the choice shifts to the verb forms. *-To* often matches the zero conditional, as in *Haru ni naru to, sakura ga saku* (春になると、桜が咲く, “When spring comes, the cherry trees bloom”). A *-ba* ending can express regret, as in *Benkyō shite ireba yokatta* (勉強していればよかった, “If only I had studied”), which English renders with *if only* or *I should have*. The mapping is not one to one, so teach each English pattern by meaning."
     ]}
    ],
    try:[
@@ -368,7 +369,7 @@ ICA.addUnit({
     M("e5u8-l3-x6","Sione writes to a friend who will arrive at six: “Please call me if you arrive.” What is the better word, and why?",0,[
       ["*When*, because the arrival is certain, not uncertain.","Right. *If* marks an uncertain event. Here the arrival is expected, so *when* is right."],
       ["*If* is correct, because *if* is always more polite.","Politeness is not the issue. *If* says that the arrival may not happen."],
-      ["*Unless*, because it is a polite request.","*Unless* means “if not”. It would reverse the meaning."],
+      ["*Unless*, because it is a polite request.","*Unless* means “if not.” It would reverse the meaning."],
       ["*Whether*, because it follows *call*.","*Whether* does not fit this sentence. It would introduce a question."]
     ]),
     M("e5u8-l3-x7","Which sentence is a **real** conditional about the past?",2,[
@@ -388,20 +389,20 @@ ICA.addUnit({
        "Check each with the two questions from the lesson. Which sentence was the hardest to label? Why?"
      ], write:"Sentence… real or unreal… time… teaching label…"},
      {t:"Check real usage: if I were or if I was?", how:[
-       "Open the Google Books Ngram Viewer (books.google.com/ngrams). Type *if I were,if I was* (a comma separates the two phrases). Choose American English from the list of book collections and tick “case-insensitive”, so that lines starting with *If* are counted too. Look at the lines from 1900 to the latest year shown.",
+       "Open the Google Books Ngram Viewer (books.google.com/ngrams). Type *if I were,if I was* (a comma separates the two phrases). Choose American English from the list of book collections and tick “case-insensitive,” so that lines starting with *If* are counted too. Look at the lines from 1900 to the latest year shown.",
        "Then open COCA at English-Corpora.org and search *if I was*. Look at 20 sample lines. Note whether they are unreal conditionals or real past conditions.",
        "Write what you see: which form is more frequent in books, and what does the COCA sample show? Do not guess before you look."
      ], write:"Ngram: which line is higher… COCA sample: unreal / real past…"},
-     {t:"Translate Japanese conditionals", how:[
-       "Write English for these: *Ame ga futtara, ikimasen.* *Haru ni naru to, sakura ga saku.* *Moshi okane ga areba, ryokō shitai.* *Benkyō shite ireba yokatta.*",
-       "For each one, choose *if* or *when* and the tense pattern. Say whether it is real or unreal.",
-       "Explain in one sentence why a word-for-word translation would not work."
-     ], write:"Japanese… my English… real or unreal… why *if* or *when*…"}
+     {t:"Write conditionals from four ideas", how:[
+       "Write an English sentence for each idea: rain is possible tomorrow, and then I won’t go; spring comes every year, and the cherry trees bloom; I have no money now, but I imagine traveling; I did not study, and I regret it. (If you know Japanese, compare *Ame ga futtara…*, *Haru ni naru to…*, *Moshi okane ga areba…* and *Benkyō shite ireba yokatta*.)",
+       "For each one, choose *if*, *when* or *if only*, and the tense pattern. Say whether it is real or unreal.",
+       "Explain in one sentence why the idea needs that pattern."
+     ], write:"Idea… my English… real or unreal… why *if*, *when* or *if only*…"}
     ],
-    proof:"Six labeled conditionals from your own life, a short note on your Ngram and COCA results for *if I were* and *if I was*, and four translated Japanese conditionals with notes."
+    proof:"Six labeled conditionals from your own life, a short note on your Ngram and COCA results for *if I were* and *if I was*, and four conditionals written from ideas, with notes."
    },
    read:[
-    {book:"eling", where:"The Semantics chapter, section “Linguistic meaning”", note:"The book has no section on conditionals. Read this section for the idea that the same words carry different meanings in different situations."}
+    {book:"eling", where:"The Pragmatics chapter, section “What is a context?”", note:"The book has no section on conditionals. Read this section to see how the situation of a conversation shapes what a sentence means."}
    ]
   },
   /* ===================== LESSON 4 ===================== */
@@ -417,50 +418,51 @@ ICA.addUnit({
    learn:[
     {h:"Voice: who is the subject?", body:[
       {lead:"The same event can be described in two ways, depending on which participant comes first."},
-      "[[hew-voice|Voice]] is the grammar choice that decides who or what is the subject. In an **active** sentence, the subject is the **agent**, the one who does the action: *The storm damaged the roof.* In a **passive** sentence, the subject is the one that receives the action: *The roof was damaged by the storm.* The agent moves to a *by*-phrase, or it disappears.",
+      "[[hew-voice|Voice]] is the grammar choice that decides who or what is the subject. In an **active** sentence, the subject is usually the **agent**, the one who does or causes the action: *The storm damaged the roof.* In a **passive** sentence, the subject is the one that receives the action: *The roof was damaged by the storm.* The agent moves to a *by*-phrase, or it disappears.",
       {fig:'<svg viewBox="0 0 340 290"><defs><marker id="e5u8d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="20" text-anchor="middle">Active</text><rect class="d-rose" x="12" y="30" width="98" height="40" rx="8" stroke-width="2"/><text x="61" y="55" text-anchor="middle">The storm</text><rect class="d-gold" x="121" y="30" width="98" height="40" rx="8" stroke-width="2"/><text x="170" y="55" text-anchor="middle">damaged</text><rect class="d-sage" x="230" y="30" width="98" height="40" rx="8" stroke-width="2"/><text x="279" y="55" text-anchor="middle">the roof</text><text class="s" x="61" y="86" text-anchor="middle">agent = subject</text><text class="s" x="279" y="86" text-anchor="middle">object</text><path class="d-ink" d="M170 100V140" stroke-width="2" marker-end="url(#e5u8d)"/><text class="s" x="180" y="124">swap the two ends</text><text x="170" y="170" text-anchor="middle">Passive</text><rect class="d-sage" x="12" y="180" width="98" height="40" rx="8" stroke-width="2"/><text x="61" y="205" text-anchor="middle">The roof</text><rect class="d-gold" x="121" y="180" width="98" height="40" rx="8" stroke-width="2"/><text x="170" y="205" text-anchor="middle">was damaged</text><rect class="d-rose" x="230" y="180" width="98" height="40" rx="8" stroke-width="2"/><text x="279" y="205" text-anchor="middle">by the storm</text><text class="s" x="61" y="236" text-anchor="middle">subject</text><text class="s" x="279" y="236" text-anchor="middle">agent (optional)</text><text class="s" x="170" y="274" text-anchor="middle">be + past participle</text></svg>', alt:"Two rows of three boxes. In the active row, The storm (the agent and subject), damaged, and the roof (the object). An arrow labeled swap the two ends points down to the passive row: The roof (subject), was damaged, and by the storm (the agent, optional). A note says the verb is be plus a past participle.", cap:"The meaning stays the same. The passive moves the object into the subject slot and puts the agent in an optional phrase."},
       "In the passive, the verb changes from a single verb to *be* + a **past participle**, the *-ed* or *-en* form: *damaged, taken, written, broken*. The word *be* carries the tense. The agent is **optional**. Counts in large collections of real English show that most passives do not name the doer, and this fact is the topic of Lesson 5."
     ]},
     {h:"Form: be + past participle", body:[
       "To make a passive, follow three steps. Move the object to the subject position. Use *be* in the tense of the original verb, then the past participle. Put the old subject after *by*, or drop it.",
-      {table:[["Time or form","Active","Passive"],["Present simple","*They build bridges.*","*Bridges are built.*"],["Past simple","*Someone wrote the report.*","*The report was written.*"],["Present perfect","*They have finished it.*","*It has been finished.*"],["Present progressive","*They are repairing the road.*","*The road is being repaired.*"],["Future","*They will announce the winner.*","*The winner will be announced.*"],["Modal","*Someone must clean the room.*","*The room must be cleaned.*"],["Perfect modal","*Someone should have told her.*","*She should have been told.*"],["Infinitive or -ing","*I want them to help me.*","*I want to be helped.*"]]},
+      {table:[["Time or form","Active","Passive"],["Present simple","*They build bridges.*","*Bridges are built.*"],["Past simple","*Someone wrote the report.*","*The report was written.*"],["Present perfect","*They have finished it.*","*It has been finished.*"],["Present progressive","*They are repairing the road.*","*The road is being repaired.*"],["Future","*They will announce the winner.*","*The winner will be announced.*"],["Modal","*Someone must clean the room.*","*The room must be cleaned.*"],["Perfect modal","*Someone should have told her.*","*She should have been told.*"],["Infinitive","*I want them to help me.*","*I want to be helped.*"],["*-ing*","*I hate people interrupting me.*","*I hate being interrupted.*"]]},
       "Progressive passives with *being* are normal in the present and past (*is being built, was being built*). Longer forms such as *has been being built* are rare, and most writers avoid them.",
       {h:"Which verbs can be passive?"},
       "The ordinary passive needs a **transitive** verb, a verb that has an object in the active sentence. *Build, write, give* and *see* are transitive. Some other cases also work.",
       {list:[
-        "**Two objects.** *She gave me a key* gives two passives: *I was given a key* and *A key was given to me.* English lets the recipient become the subject. Japanese learners often avoid the first.",
+        "**Two objects.** *She gave me a key* gives two passives: *I was given a key* and *A key was given to me.* English lets the recipient become the subject. Many learners avoid the first, but it is very common in English.",
         "**Verb + preposition.** *Someone looked after the child → The child was looked after.* *Everyone talked about her → She was talked about.*",
         "**Phrasal verbs.** *They called off the meeting → The meeting was called off.*"
       ]},
       "Verbs with no object have no passive. *Happen, arrive, die, seem, fall* and *exist* are intransitive. A few verbs with objects, such as *have, fit, resemble* and *cost*, also resist the passive. *Ten dollars is cost by the book* is not English.",
       {warn:"A common error is *The accident was happened yesterday*. *Happen* has no object, so it cannot be passive. The correct sentence is *The accident happened yesterday*."},
       {h:"Compared with Japanese"},
-      "Japanese passives with *-(r)areru* ((ら)れる) include direct ones, like *Tarō wa sensei ni homerareta* (太郎は先生にほめられた, “Tarō was praised by the teacher”), which match English well. They also include the **affected passive**, used even with verbs that have no object: *Ame ni furareta* (雨に降られた, “I was rained on”, meaning the rain bothered me) and *Kodomo ni nakareta* (子どもに泣かれた, “The child cried, and it troubled me”). English cannot copy this with an intransitive verb. Learners write *I was rained* or *I was cried by my baby*. English says *I got rained on*, *We were caught in the rain*, or *My baby cried all night and I couldn’t sleep*."
+      {tip:"This note is optional. Skip it if you prefer."},
+      "Japanese passives with *-(r)areru* ((ら)れる) include direct ones, like *Tarō wa sensei ni homerareta* (太郎は先生にほめられた, “Tarō was praised by the teacher”), which match English well. They also include the **affected passive**, used even with verbs that have no object: *Ame ni furareta* (雨に降られた, “I was rained on,” meaning the rain bothered me) and *Kodomo ni nakareta* (子どもに泣かれた, “The child cried, and it troubled me”). English cannot copy this with an intransitive verb. Learners write *I was rained* or *I was cried by my baby*. English says *I got rained on*, *We were caught in the rain*, or *My baby cried all night and I couldn’t sleep*."
     ]},
     {h:"The get-passive", body:[
       "English also has a [[hew-get-passive|get-passive]]: *get* + past participle. *He got fired. My bike got stolen. We got invited.* It is common in informal speech and less common in formal writing.",
       {table:[["","*Be*-passive","*Get*-passive"],["Tone","Neutral. Used in all styles.","Informal. Common in speech."],["Focus","The result or the state, or the event","The event or the change"],["Agent with *by*","Possible, though most have none","Rare"],["Subject","Any thing","Usually someone or something affected"],["Example","*The door was closed.*","*The door got closed.*"]]},
       "Four points help in teaching.",
       {list:[
-        "**It shows an event, not a state.** *The door was closed* can mean “someone closed it” or “it was shut”. *The door got closed* is only the event.",
+        "**It shows an event, not a state.** *The door was closed* can mean “someone closed it” or “it was shut.” *The door got closed* is only the event.",
         "**The subject is often affected, usually badly.** Many get-passives report something unwanted: *He got fired. My bike got stolen. She got hurt.* Good news also works (*She got promoted*), but the get-passive is a common way to talk about bad luck.",
         "**It can show some responsibility.** *He got himself arrested* says that he caused it.",
         "**It needs an action or a change.** With state verbs it sounds odd: *The answer was known*, not *The answer got known*. Many *get* + participle combinations are fixed: *get married, get dressed, get lost, get used to*."
       ]},
-      "The get-passive is not “incorrect”. It is informal, and writers choose it for tone."
+      "The get-passive is not “incorrect.” It is informal, and writers choose it for tone."
     ]},
     {h:"When the passive is the better choice", body:[
       "The passive is a tool, not an error. It is useful in five situations.",
       {table:[["Reason","Example"],["The doer is unknown","*My bike was stolen.*"],["The doer is obvious or unimportant","*The suspect was arrested. English is spoken in many countries.*"],["The receiver is the topic","*Maria joined the company in 2020. She was promoted last year.* The second sentence keeps *she* as the topic."],["A long agent goes at the end","*The proposal was rejected by a committee of senior staff who had reviewed every budget line.*"],["A formal or impersonal style","*Samples were stored at 4 °C. Visitors are asked to sign in.*"]]},
       "Flow is a good test. Read two versions of a short paragraph.",
       {ex:"Active only:\nA famous architect designed the library. Fire destroyed it in 1950. Workers rebuilt it in 1955.\n\nWith passives:\nThe library was designed by a famous architect. It was destroyed by fire in 1950 and rebuilt in 1955.\n\nIn the second version, *the library* stays the topic, and the sentences connect.", label:"Worked example", mono:true},
-      "The passive is a worse choice when the doer matters and the reader wants to know who it was, when the sentence is long and awkward (*It was decided that the report would be written*), or when a chain of passives makes the reader work. Writing guides often say “avoid the passive”. That advice is a style choice, not a grammar rule. Guides also often mislabel sentences: *It was raining* and *She was tired* are not passives."
+      "The passive is a worse choice when the doer matters and the reader wants to know who it was, when the sentence is long and awkward (*It was decided that the report would be written*), or when a chain of passives makes the reader work. Writing guides often say “avoid the passive.” That advice is a style choice, not a grammar rule. Guides also often mislabel sentences: *It was raining* and *She was tired* are not passives."
     ]},
     {h:"Testing for a passive", body:[
       "Do not decide by looking for *was*. Use three tests.",
       {list:[
-        "**Can you add *by* + a doer that fits the action?** *The roof was damaged by the storm* works. *The room was empty by the manager* does not, because *empty* is an adjective.",
-        "**Can you rewrite it as an active sentence?** *Someone damaged the roof* keeps the meaning. *Someone emptied the room* is a different idea from *The room was empty*.",
+        "**Can you add *by* + a doer that fits the action?** *The door was closed by the guard* works. *The door was closed all day* describes a state, and *by the guard* does not fit that meaning.",
+        "**Can you rewrite it as an active sentence?** *The guard closed the door* fits the first sentence, not the second.",
         "**Can *very* come before the participle?** *Very* goes with adjectives. *The guests were very bored* works, so *bored* is acting as an adjective and describes a state. *The guests were very invited* is not English, so *invited* is a passive participle."
       ]},
       "Some sentences are ambiguous. *The shop is closed on Sundays* can be a state (it is shut) or a passive (someone closes it). Dictionaries treat many such participles as adjectives. Both analyses exist, and the tests above settle most cases."
@@ -497,7 +499,7 @@ ICA.addUnit({
       ["They will announce the winner tomorrow.","The winner will be announced tomorrow.","The future passive is *will be* + participle."]
     ]},
     {id:"e5u8-l4-x5", type:"spot", q:"Hana wrote this short story. Tap each sentence that **has an error** with the passive.", ask:"has a passive error", parts:[
-      {t:"The accident was happened yesterday.", flag:true, why:"*Happen* has no object, so it cannot be passive. The correct form is *The accident happened yesterday.*"}, " ", {t:"I was rained on the way home.", flag:true, why:"*Rain* has no object, so English cannot copy the Japanese affected passive. Only *rain on* someone can be passive: *I got rained on during my walk home*, or *I was caught in the rain on the way home.*"}, " ", {t:"The bridge was built in 1998.", flag:false, why:"A correct passive. The agent is not important."}, " ", {t:"My phone was stolen.", flag:false, why:"A correct passive. The doer is unknown."}
+      {t:"The accident was happened yesterday.", flag:true, why:"*Happen* has no object, so it cannot be passive. The correct form is *The accident happened yesterday.*"}, " ", {t:"I was rained during my walk home.", flag:true, why:"*Rain* has no object, so it has no passive. (Japanese has an affected passive here, but English cannot copy it.) Only *rain on* someone can be passive: *I got rained on during my walk home*, or *I was caught in the rain on the way home.*"}, " ", {t:"The bridge was built in 1998.", flag:false, why:"A correct passive. The agent is not important."}, " ", {t:"My phone was stolen.", flag:false, why:"A correct passive. The doer is unknown."}
     ]},
     {id:"e5u8-l4-x6", type:"number", q:"How many of these six verbs can normally be used in a passive sentence? *arrive, build, seem, write, resemble, give*", answer:3, tol:0, unit:"verbs", why:"*Build, write* and *give* take objects, so they have passives (*The house was built*, *It was written*, *I was given a key*). *Arrive* and *seem* have no object. *Resemble* has an object but resists the passive.", wrongs:[
       {v:4, tol:0, why:"This counts *resemble*. A few verbs with objects, such as *resemble*, *have* and *fit*, do not form a passive."},
@@ -524,11 +526,11 @@ ICA.addUnit({
        "Rewrite it twice: once with all active sentences, and once with two or three passives that keep one topic across the paragraph.",
        "Read both aloud. Which version flows better, and why? Is there a place where the passive would hurt?"
      ], write:"Version 1… Version 2… The better one is… because…"},
-     {t:"Fix Japanese-style passives", how:[
-       "Write English for these: *Ame ni furareta.* *Tomodachi ni kaban o torareta.* *Kodomo ni nakareta.*",
+     {t:"Fix affected passives", how:[
+       "Write natural English for these three situations: I got caught in the rain; a friend took my bag; my baby cried all night (and kept me awake). (If you know Japanese, compare *Ame ni furareta*, *Tomodachi ni kaban o torareta* and *Kodomo ni nakareta*.)",
        "Say which ones can become a normal English passive (*my bag was taken*), and which need a different structure (*I got rained on*, *My baby cried all night*).",
-       "Look up *get* in the Cambridge Dictionary and read the senses that mean “become”. Which of your sentences could use *get*?"
-     ], write:"Japanese… my English… passive or other structure… why…"}
+       "Look up *get* in the Cambridge Dictionary and read the senses that mean “become.” Which of your sentences could use *get*?"
+     ], write:"Situation… my English… passive or other structure… why…"}
     ],
     proof:"A list of ten passives with notes on form and agent, two versions of one paragraph with a note on flow, and three fixed sentences with the structure used."
    },
@@ -538,7 +540,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e5u8-l5", title:"Voice and responsibility: when the doer disappears", minutes:55,
-   hook:{q:"A news report says: *The files were deleted.* What does the sentence tell you?", options:["That someone deleted the files, and who it was","That the files were deleted, with no word on who did it","That the files deleted themselves","That the writer does not know English well"], answer:1, reveal:"**That the files were deleted, with no word on who did it.** The sentence is true and complete in grammar. The doer is left out, and the reader cannot tell if the writer does not know, does not care or prefers not to say. This lesson looks at how English removes the doer, when that is natural, and when a reader should ask “by whom?”."},
+   hook:{q:"A news report says: *The files were deleted.* What does the sentence tell you?", options:["That someone deleted the files, and who it was","That the files were deleted, with no word on who did it","That the files deleted themselves","That the writer does not know English well"], answer:1, reveal:"**That the files were deleted, with no word on who did it.** The sentence is true and complete in grammar. The doer is left out, and the reader cannot tell if the writer does not know, does not care or prefers not to say. This lesson looks at how English removes the doer, when that is natural, and when a reader should ask “by whom?”"},
    goals:[
      "Name five ways English can leave the doer out of a sentence",
      "Explain the phrase “mistakes were made” and why people comment on it",
@@ -556,7 +558,7 @@ ICA.addUnit({
     ]},
     {h:"“Mistakes were made”", body:[
       "The best-known agentless passive in English is *mistakes were made*. It is a common phrase in political and business language, and writers use it as the standard example of a sentence that admits an error without naming anyone.",
-      "One often-cited use is from US President Ronald Reagan’s State of the Union Address of January 27, 1987, about the Iran-Contra affair: “But we did not achieve what we wished, and serious mistakes were made in trying to do so.” Other speakers have used the phrase before and since, and many commentators treat it as a model of the “non-apology”. It is sometimes called the *past exonerative*, a joking grammar term for a past-tense form that clears the speaker.",
+      "One often-cited use is from US President Ronald Reagan’s State of the Union Address of January 27, 1987, about the Iran-Contra affair: “But we did not achieve what we wished, and serious mistakes were made in trying to do so.” Other speakers have used the phrase before and since, and many commentators treat it as a model of the “non-apology.” It is sometimes called the *past exonerative*, a joking grammar term for a past-tense form that clears the speaker.",
       "Look at what the sentence leaves out.",
       {table:[["Version","What the reader learns"],["*Mistakes were made.*","That mistakes happened. Not who made them."],["*I made mistakes.*","That the speaker takes the blame."],["*We made mistakes.*","That a group takes the blame."],["*Our staff made mistakes in the billing.*","Who, and in what area."],["*I made mistakes, and I will fix the billing by Friday.*","Who, what, and what follows."]]},
       "The grammar is correct in every row. The difference is in what the reader can know and ask. In the first row, the reader must ask: “Made by whom?”",
@@ -575,7 +577,7 @@ ICA.addUnit({
       "Cheska, a master’s student in regional disaster and community studies, reads incident reports for her seminar. She notices lines like *The warning was sent late* and *The gate was left open*. She does not decide that the writer is hiding something. She writes a question in the margin for each one: who sent it, who left it, and does the report say elsewhere? The grammar tells her where to look. The rest of the report tells her what happened."
     ]},
     {h:"News and policy language", body:[
-      "News headlines have their own grammar, often called headlinese. They drop *be* and use the present tense: *Man shot, Three hurt in crash, Mayor questioned*. These are passives with no *be* and no agent. The space is short, and the receiver is the story.",
+      "News headlines have their own grammar, often called headlinese. Passive headlines drop *be* and keep the past participle: *Man shot, Three hurt in crash, Mayor questioned*. These are passives with no *be* and no agent. Active headlines use the present tense for past events: *Driver hits cyclist*. The space is short, and the receiver is often the story.",
       "Headlines show how choice of subject changes the picture. Both of these are true descriptions of the same invented event.",
       {table:[["Headline","Who is first"],["*Pedestrian struck by car*","The pedestrian. A car, not a driver, is the agent."],["*Driver hits pedestrian*","The driver."],["*Cyclist injured in collision*","The cyclist. The collision has no doer."],["*Two vehicles collide*","The vehicles. The people disappear."]]},
       "Reporters often do not know who did something when they publish, so a passive can be accurate. Reporters also choose a subject for brevity and for the angle. Psychology experiments suggest that such choices can matter. In one well-known study, Fausey and Boroditsky (2010) found that English speakers gave more blame and higher fines when an accident was described with a doer (*she ignited the napkin*) than without one (*the napkin ignited*). Results depend on the wording and the case, so treat this as a reason to read carefully, not a law.",
@@ -594,7 +596,7 @@ ICA.addUnit({
       "The rewrites are not always better. A writer who does not know the doer, or who must protect a name for a good reason, should say that and not guess. Some documents, such as safety reports, use roles (*the shift supervisor*) instead of names.",
       {h:"Teaching this well"},
       {list:[
-        "**Do not teach “passive = bad”.** Teach the question: “Who did it, and does the reader need to know?”",
+        "**Do not teach “passive = bad.”** Teach the question: “Who did it, and does the reader need to know?”",
         "**Use real or realistic texts.** Ask learners to compare two versions and say what each tells the reader.",
         "**Include fair uses.** Show methods, instructions and unknown doers, so that learners hear that the passive is a normal tool.",
         "**Look at all the ways to remove a doer.** A learner who only avoids the passive can still write *A failure occurred*.",
@@ -628,10 +630,10 @@ ICA.addUnit({
     {id:"e5u8-l5-x4", type:"spot", q:"Cheska is reading an invented incident report about a storm. Tap each sentence where **a person or group must have acted, but is not named**.", ask:"leaves out a doer who must exist", parts:[
       {t:"The gate was left open.", flag:true, why:"A person left it open, and the report does not say who."}, " ", {t:"Rain fell for two days.", flag:false, why:"No person is needed. Rain is a natural event."}, " ", {t:"The warning was sent late.", flag:true, why:"Someone sent it. The report does not say who or why it was late."}, " ", {t:"The river rose by two meters.", flag:false, why:"A natural event with no person needed."}, " ", {t:"Residents were told to stay home.", flag:true, why:"Someone told them. The report does not say who."}
     ]},
-    {id:"e5u8-l5-x5", type:"number", q:"How many of these six sentences do **not** name the doer? 1) The window was broken. 2) Mei broke the window. 3) The window broke. 4) The window was broken by a ball. 5) There was a breakage. 6) A ball broke the window.", answer:3, tol:0, unit:"sentences", why:"Sentences 1, 3 and 5 do not name the doer. In sentence 1, the passive has no agent. In 3, *broke* has no doer. In 5, the verb became a noun. Sentences 2, 4 and 6 name Mei or the ball.", wrongs:[
+    {id:"e5u8-l5-x5", type:"number", q:"How many of these six sentences do **not** name the doer? 1) The window was broken. 2) Mei broke the window. 3) The window broke. 4) The window was broken by a child. 5) There was a breakage. 6) A child broke the window.", answer:3, tol:0, unit:"sentences", why:"Sentences 1, 3 and 5 do not name the doer. In sentence 1, the passive has no agent. In 3, *broke* has no doer. In 5, the verb became a noun. Sentences 2, 4 and 6 name Mei or the child.", wrongs:[
       {v:2, tol:0, why:"This misses one. Sentence 5 changes the verb *break* into the noun *breakage*, so the doer also disappears."},
-      {v:4, tol:0, why:"This counts sentence 4 as a doer-less sentence. *By a ball* is a *by*-phrase that names the doer."}
-    ], hint2:"A ball is a doer here, because it caused the breaking. A *by*-phrase names it."},
+      {v:4, tol:0, why:"This counts sentence 4 as a doer-less sentence. *By a child* is a *by*-phrase that names the doer."}
+    ], hint2:"A *by*-phrase names the doer. A sentence with no person or thing doing the action leaves the doer out."},
     {id:"e5u8-l5-x6", type:"order", q:"Put these steps in order for rewriting a sentence so that it names the doer.", items:[
       {t:"Ask “who?” of the verb in the original sentence.", why:"The question tells you what is missing."},
       {t:"Find the answer in the text, or say that it is not known.", why:"Do not guess. If the doer is unknown, an honest sentence says so."},
@@ -669,7 +671,7 @@ ICA.addUnit({
     proof:"Three rewritten headlines with notes on what you would need to check, an official notice rewritten with named doers, and a short note on how two articles discuss *mistakes were made*."
    },
    read:[
-    {book:"eling", where:"The Semantics chapter, section “Events and thematic roles”, and the Pragmatics chapter, section “Conversational implicatures”", note:"The book has no section on voice and blame. The first section explains the agent and other roles in an event. The second shows how hearers infer what a speaker leaves out."}
+    {book:"eling", where:"The Semantics chapter, section “Events and thematic roles,” and the Pragmatics chapter, section “Conversational implicatures”", note:"The book has no section on voice and blame. The first section explains the agent and other roles in an event. The second shows how hearers infer what a speaker leaves out."}
    ]
   }
   ],
@@ -691,10 +693,10 @@ ICA.addUnit({
      ["It is impossible to sign.","That would be *You can’t sign*."],
      ["You should sign, but you may refuse.","*Should* gives advice. It is not the meaning of *don’t have to*."]]),
    Q("e5u8-cp04","e5u8-l2",3,"A learner tells a classmate: “You’d better stop talking.” Why might the classmate be upset?",3,[
-     ["The grammar is wrong, because *had* cannot be used with *better*.","*Had better* is a standard form."],
+     ["The grammar is wrong, because *had* cannot be used with *better* in the present.","*Had better* is a standard form."],
      ["*Had better* is a request for permission.","It is advice with a warning."],
      ["*Had better* is a very polite form, and it sounds old-fashioned.","It is not especially polite or old-fashioned."],
-     ["*Had better* implies that something bad may follow, so it sounds like a warning or order.","Right. Between equals it can sound rude."]]),
+     ["*Had better* implies that something bad may follow, so it sounds like a warning.","Right. Between equals it can sound rude."]]),
    Q("e5u8-cp05","e5u8-l3",1,"Which sentence is a real conditional about the future?",1,[
      ["*If I had time, I would help.*","This is unreal. It means I do not have time."],
      ["*If it rains tomorrow, we’ll stay home.*","Right. It uses the present simple in the *if* clause and *will* in the result."],
@@ -711,30 +713,30 @@ ICA.addUnit({
      ["*If I saw Mei tomorrow, I’ll tell her.*","The past form is unreal and does not match the result."],
      ["No correction is needed.","In this sentence *will* does not mean willingness, so the sentence is not standard."]]),
    Q("e5u8-cp08","e5u8-l4",2,"Which sentence is a passive?",3,[
-     ["*They were walking home.*","This is a progressive. The subject does the walking."],
+     ["*They were walking home from the station.*","This is a progressive. The subject does the walking."],
      ["*She was very tired.*","*Tired* is an adjective here."],
      ["*It was raining.*","This is a progressive."],
-     ["*The letter was posted yesterday.*","Right. *Was* + the participle *posted*, with the letter as the receiver."]]),
+     ["*The letter was mailed yesterday.*","Right. *Was* + the participle *mailed*, with the letter as the receiver."]]),
    Q("e5u8-cp09","e5u8-l4",3,"A student writes “My baby was cried all night.” What is the best explanation?",1,[
      ["*Cry* is a transitive verb, so it must be passive.","*Cry* has no object here, so it cannot be passive."],
-     ["*Cry* has no object, so it has no passive. Say *My baby cried all night*.","Right. The affected passive of Japanese does not copy into English."],
-     ["The sentence needs *by*: *My baby was cried by all night*.","*By* does not repair it."],
+     ["*Cry* has no object, so it has no passive. Say *My baby cried all night*.","Right. Like *happen*, *cry* has no object, so it has no passive."],
+     ["The sentence needs *by* to show the doer: *My baby was cried by all night*.","*By* does not repair it."],
      ["The sentence is correct in informal English.","It is not used in standard English."]]),
-   Q("e5u8-cp10","e5u8-l5",1,"Which description fits an agentless passive?",2,[
-     ["A passive that names the doer in a *by*-phrase","That has an agent."],
-     ["An active sentence with no object","That is an intransitive clause."],
-     ["A passive with no *by*-phrase, so the doer is not named","Right. *The file was deleted* is an example."],
-     ["A sentence with no verb","It must have a verb."]]),
+   Q("e5u8-cp10","e5u8-l5",1,"Which sentence is an agentless passive?",2,[
+     ["*The results were checked by Ana.*","The *by*-phrase names the doer, so it is not agentless."],
+     ["*The results arrived late.*","This is an active sentence with an intransitive verb."],
+     ["*The results were checked twice.*","Right. *Be* + participle, and no doer is named."],
+     ["*The team was checking the results.*","This is an active progressive. The team is the doer."]]),
    Q("e5u8-cp11","e5u8-l5",2,"Which sentence leaves the doer unnamed?",0,[
      ["*The decision was made last week.*","Right. It is an agentless passive."],
      ["*The board made the decision last week.*","The board is the doer."],
      ["*The decision was made by the board.*","The *by*-phrase names the doer."],
      ["*We made the decision last week.*","*We* is the doer."]]),
-   Q("e5u8-cp12","e5u8-l5",3,"A teacher says: “The agentless passive is always a way to avoid blame.” What is the best reply?",1,[
-     ["That is true, because the doer is missing.","A missing doer has many reasons, such as unknown or unimportant doers."],
-     ["Not always: the doer may be unknown, obvious or unimportant, so ask who, and ask if the reader needs to know.","Right. The grammar alone does not show the writer’s reason."],
-     ["That is false, because passives never leave out the doer.","Most passives do leave the doer out."],
-     ["That is true only in news.","The same question applies in every kind of text."]])
+   Q("e5u8-cp12","e5u8-l5",3,"A student says: “*The vase broke* has no doer, so it is a passive.” What is the best reply?",1,[
+     ["That is right: any sentence with no doer is a passive.","Many sentences with no doer are active."],
+     ["It is active: *broke* is not *be* + past participle.","Right. It leaves out the doer with a non-agentive verb, not with a passive."],
+     ["It is a get-passive, because *broke* is a past form.","A get-passive needs *get* + past participle."],
+     ["It is a nominalization, because *vase* is a noun.","A nominalization turns a verb into a noun, such as *breakage*."]])
   ],
   codex:[
    {id:"modal-verbs-english", title:"Modal verbs and modality in English", aka:["modals","epistemic and deontic","can, may, must"], tags:["grammar","modality","verbs"],
@@ -756,17 +758,17 @@ ICA.addUnit({
       "Modals form a closed class of auxiliary verbs. They have the NICE properties (Unit 6): they take *n’t* directly, invert in questions, appear in short answers (*Yes, she can*) and take no *do*. They have no *to*-infinitive, no *-ing* form and no third-person *-s*. English fills the gaps with semi-modals: *be able to, have to, be going to*, *had better*, *be supposed to*.",
       {table:[["Modal","Common meanings"],["can","ability, permission, general possibility"],["could","past ability, polite request, possibility"],["may","permission (formal), possibility"],["might","possibility (weaker), soft suggestion"],["will / would","prediction, willingness, habit (would), politeness"],["shall","offers (*Shall I…?*), legal duty"],["should / ought to","advice, expectation"],["must","obligation, strong conclusion"]]},
       "Modals with *have* + participle refer to the past: *must have left* (a conclusion), *should have called* (an unmet duty), *could have won* (an unreal chance). Epistemic meanings often take a state verb or a progressive (*must be tired, must be working*). Deontic meanings usually take action verbs (*must wait*).",
-      "Negatives need care. *Can’t* is the usual epistemic negative of *must* (*He can’t be home*). *Mustn’t* forbids. In American English, *must not* is also used for a weaker negative conclusion (*He must not be home*). *Don’t have to* says there is no requirement. *May not* can mean either “perhaps not” or “not allowed”.",
+      "Negatives need care. *Can’t* is the usual epistemic negative of *must* (*He can’t be home*). *Mustn’t* forbids. In American English, *must not* is also used for a weaker negative conclusion (*He must not be home*). *Don’t have to* says there is no requirement. *May not* can mean either “perhaps not” or “not allowed.”",
       "For one completed event in the past, English prefers *was able to* to *could*: *I was able to finish*. Teaching tip: avoid the myths that *might* is the past of *may*, and that *Can I…?* is wrong for permission."
      ],
      pro:[
-      "Linguists also use the terms *root modality* (deontic and dynamic together) and *epistemic modality*. Some grammars treat dynamic modality with deontic, as “root”. Huddleston and Pullum’s descriptive grammar uses the labels epistemic, deontic and dynamic and notes that the same modal can show all three.",
+      "Linguists also use the terms *root modality* (deontic and dynamic together) and *epistemic modality*. Some grammars treat dynamic modality with deontic, as “root.” Huddleston and Pullum’s descriptive grammar uses the labels epistemic, deontic and dynamic and notes that the same modal can show all three.",
       "Epistemic and root readings differ in scope and in what they allow. Epistemic modals are usually about the whole proposition and sit outside tense: *She must have left* is a present judgment about a past event. Root modals are usually about the subject or the situation and can interact with tense: *He had to leave*. This difference explains why *must* has *had to* as a past in the deontic reading, and no matching past in the epistemic one.",
       "The pairs *can/could, may/might, will/would, shall/should* come from present and past forms of the same verbs. In current English the past forms have mostly developed their own meanings, such as tentativeness and politeness. *Might* is more than a past of *may*. In indirect speech and conditionals, the old past/present relation still appears (*She said she would come*).",
       "Modal strength is a matter of degree. *Must, will* and *can’t* are at the strong end of the epistemic scale. *Should* and *ought to* come lower. *May, might* and *could* express possibility, and the differences among them are small and depend on speaker and context. Studies of real English show that regional usage varies. For example, *shall* is less common in American English than in British English, and *needn’t* is mainly British.",
       "Cross-linguistic work shows that many languages mark modality with verb endings or particles instead of auxiliary verbs. Japanese *-kamoshirenai, -ni chigainai* and *-nakereba naranai* are examples. Translators need to work out the family before they choose an English modal."
      ]},
-    related:["obligation-politeness-english","conditionals-english"], read:[{book:"eling", where:"The Semantics chapter, section “Linguistic meaning”"}],
+    related:["obligation-politeness-english","conditionals-english"], read:[{book:"eling", where:"The Pragmatics chapter, section “What is a context?”"}],
     sources:[{t:"Cambridge Dictionary: English Grammar Today", url:"https://dictionary.cambridge.org/"},{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"}], checked:"2026-11"},
 
    {id:"obligation-politeness-english", title:"Must, have to, should, had better and politeness", aka:["obligation and advice","had better","you might want to"], tags:["grammar","modality","politeness"],
@@ -774,7 +776,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "English has a range of words for telling people what to do. In order of strength: *might want to, could* (soft suggestion), *should* (advice), *need to, have to* (obligation from the situation), *must* (strong obligation, common in rules), *had better* (advice with a warning).",
-      "The most important differences are these. *Must not* means “forbidden”. *Don’t have to* means “not required”. *Had better* says what to do and suggests that something bad will follow if you do not, so it can sound like a threat. *You should have called* is mild but can still be criticism.",
+      "The most important differences are these. *Must not* means “forbidden.” *Don’t have to* means “not required.” *Had better* says what to do and suggests that something bad will follow if you do not, so it can sound like a threat. *You should have called* is mild but can still be criticism.",
       "In everyday speech, especially in American English, *have to* is much more common than *must* for obligation. *Must* is common in signs and rules: *Visitors must sign in.*",
       "For polite requests, the more indirect the form, the more polite it usually is: *Open the window* < *Can you…?* < *Could you…?* < *Would you mind…?* < *I was wondering if you could…*",
       {key:"Choose the word for the relationship, not only the meaning. The same duty can be said gently or sharply."}
@@ -826,7 +828,7 @@ ICA.addUnit({
       "*If … will* is explained by what *will* means. In the willingness use, *will* is a dynamic modal and is not about time. In *If it will help, I’ll do it*, *will* expresses a prediction about the condition itself (“if it turns out to help”), which is why the sentence is acceptable. The rule “no *will* in an *if* clause” is a useful simplification of the ban on *will* for future time in the condition.",
       "*Were* in unreal conditions is a remnant of the English subjunctive. Today *was* competes with *were* for singular subjects, and both appear in print. Grammars based on millions of real sentences report that *were* is more frequent in writing and in fixed expressions (*If I were you*), and *was* appears more in speech. Other conditional links include *unless, as long as, provided that* and *in case*, which usually means “because of the chance that” (*Take an umbrella in case it rains*)."
      ]},
-    related:["modal-verbs-english"], read:[{book:"eling", where:"The Semantics chapter, section “Linguistic meaning”"}],
+    related:["modal-verbs-english"], read:[{book:"eling", where:"The Pragmatics chapter, section “What is a context?”"}],
     sources:[{t:"Cambridge Dictionary: English Grammar Today", url:"https://dictionary.cambridge.org/"},{t:"Merriam-Webster: Usage notes", url:"https://www.merriam-webster.com/"},{t:"Google Books Ngram Viewer", url:"https://books.google.com/ngrams"}], checked:"2026-11"},
 
    {id:"passive-voice-english", title:"The passive and the get-passive", aka:["active and passive","be + past participle","got fired"], tags:["grammar","voice","verbs"],
@@ -870,7 +872,7 @@ ICA.addUnit({
      builder:[
       "US President Ronald Reagan used this phrase about the Iran-Contra affair in his State of the Union Address on January 27, 1987: “But we did not achieve what we wished, and serious mistakes were made in trying to do so.” Commentators have used the phrase, which has older uses, as a model for non-apologies. Do not claim a single origin: the phrase appears in several speeches.",
       "News headlines use a bare passive without *be* (*Man shot*) and often choose a subject that is an object or a thing (*Pedestrian struck by car*). Two headlines for one event may differ in who comes first (*Driver hits pedestrian*).",
-      "To name the doer: ask “who?”, find the answer or say that it is unknown, make the doer the subject with an action verb, and add the next step. *Mistakes were made → My team made mistakes in the billing, and we will fix them by Friday.*",
+      "To name the doer: ask “who?” find the answer or say that it is unknown, make the doer the subject with an action verb, and add the next step. *Mistakes were made → My team made mistakes in the billing, and we will fix them by Friday.*",
       "Teach a method, not a rule. “The passive is bad” is wrong, and learners will remove fair uses. Show fair uses next to questionable ones and ask learners what each tells the reader.",
       "The active voice can hide things too, through word choice: *The company let 200 workers go* is active."
      ],
@@ -887,7 +889,7 @@ ICA.addUnit({
   terms:[
    {id:"hew-modal-verb", term:"Modal verb", def:"A helper verb such as *can, may, must, should* or *will*. It has no *-s* in the third person and is followed by a base verb without *to*.", codex:"modal-verbs-english"},
    {id:"hew-modality", term:"Modality", def:"The meanings a speaker adds to a sentence about how sure something is, what is allowed or required, and what someone is able to do.", codex:"modal-verbs-english"},
-   {id:"hew-semi-modal", term:"Semi-modal", def:"An expression that works like a modal in meaning but like an ordinary verb in form, such as *have to, be able to* or *had better*.", codex:"modal-verbs-english"},
+   {id:"hew-semi-modal", term:"Semi-modal", def:"An expression that works like a modal in meaning but like an ordinary verb in form, such as *have to, be able to* or *need to*. *Had better* is close to a modal: it has only one form.", codex:"modal-verbs-english"},
    {id:"hew-epistemic", term:"Epistemic meaning", def:"A modal meaning about how sure the speaker is, based on evidence: *She must be home. It may rain.*", codex:"modal-verbs-english"},
    {id:"hew-deontic", term:"Deontic meaning", def:"A modal meaning about rules, duty and permission: *You must sign. Students may leave early.*", codex:"modal-verbs-english"},
    {id:"hew-dynamic", term:"Dynamic meaning", def:"A modal meaning about what the subject is able or willing to do: *Mei can speak four languages.*", codex:"modal-verbs-english"},
@@ -935,14 +937,14 @@ ICA.addUnit({
      ["A dynamic ability: Tomás was able to leave","This sentence is not about ability."],
      ["A future prediction","*Must have* is about a past event."]]),
    Q("e5u8-q07","e5u8-l1",2,"Which statement about *might* is most accurate?",3,[
-     ["It is always the past tense of *may*.","In current use, *might* is mostly about possibility now or later, not the past."],
-     ["It is incorrect in formal writing.","It is common in formal writing."],
-     ["It always means “permission”.","Permission is usually *may* or *can*."],
-     ["It expresses possibility, often a little weaker than *may*, and can soften a suggestion.","Right. The difference from *may* and *could* is small."]]),
+     ["It is always the past tense of *may*, as in reported speech.","In current use, *might* is mostly about possibility now or later, not the past."],
+     ["It is incorrect in formal writing and should be avoided.","It is common in formal writing."],
+     ["It always means permission, as in *Might I come in?*","Permission is usually *may* or *can*."],
+     ["It marks possibility, often a little weaker than *may*.","Right. It can also soften a suggestion. The difference from *may* and *could* is small."]]),
    Q("e5u8-q08","e5u8-l1",3,"Hana says: “My teacher told me *Can I sit here?* is wrong, because *can* means ability.” What is the best reply?",2,[
-     ["She is right, because *may* is the only modal for permission.","*Can* is used for permission in everyday English."],
+     ["She is right, because *may* is the only modal for permission in English.","*Can* is used for permission in everyday English."],
      ["She is right in formal writing and speech.","Even in formal situations, many speakers use *can*. *May* sounds more formal."],
-     ["*Can* is widely used for permission. *May* is more formal, and neither is wrong.","Right. The “rule” is a usage preference, not a fact about meaning."],
+     ["*Can* is normal for permission; *may* is more formal. Neither is wrong.","Right. The “rule” is a usage preference, not a fact about meaning."],
      ["Both are wrong. The correct form is *Do I sit here?*","That is not a request for permission."]]),
    Q("e5u8-q09","e5u8-l1",2,"Which sentence uses the right form for one completed event in the past?",1,[
      ["*Yesterday I could finish the report.*","For one completed event, English prefers *was able to*. *Could* suggests a general ability."],
@@ -958,43 +960,43 @@ ICA.addUnit({
    Q("e5u8-q11","e5u8-l2",2,"What is the main difference between *You mustn’t go* and *You don’t have to go*?",3,[
      ["There is no difference in meaning.","They are close to opposites for the listener."],
      ["*Mustn’t* is polite and *don’t have to* is rude.","Politeness is not the difference."],
-     ["*Mustn’t* gives advice and *don’t have to* gives an order.","The reverse: neither is advice."],
-     ["*Mustn’t* forbids going, and *don’t have to* says going is not required.","Right. One is a prohibition and the other removes a duty."]]),
+     ["*Mustn’t* gives friendly advice, and *don’t have to* gives an order.","Neither is advice. *Mustn’t* forbids it, and *don’t have to* says it is not required."],
+     ["*Mustn’t* forbids going; *don’t have to* says it is not required.","Right. One is a prohibition and the other removes a duty."]]),
    Q("e5u8-q12","e5u8-l2",1,"What time does *You’d better go now* refer to?",2,[
-     ["The past","Despite *had*, the sentence is not about the past."],
-     ["Only a habit","It is a single piece of advice."],
+     ["The past, because of *had*","Despite *had*, the sentence is not about the past."],
+     ["A habit that happens every day","It is a single piece of advice."],
      ["The present or the near future","Right. *Had better* has a present or future meaning."],
-     ["It has no time reference.","Every sentence like this has one: now or soon."]]),
+     ["No time at all","Every sentence like this has one: now or soon."]]),
    Q("e5u8-q13","e5u8-l2",2,"Why can *You’d better be on time tomorrow* sound like a threat from a boss?",1,[
-     ["Because *better* is a rude word","The word *better* is not rude. The structure carries the warning."],
-     ["Because *had better* suggests an unpleasant result if the listener does not obey, and the boss controls it","Right. The warning is part of the meaning."],
-     ["Because it is in the future","The future is not the reason."],
-     ["Because the sentence is ungrammatical","The sentence is grammatical."]]),
-   Q("e5u8-q14","e5u8-l2",3,"Mariya is interpreting a pharmacist’s advice, Japanese *-ta hō ga ii desu*. Which English is most natural?",0,[
-     ["*You should take it after meals.*","Right. *Should* gives ordinary advice, like the Japanese."],
-     ["*You had better take it after meals.*","This adds a warning that the Japanese does not carry."],
-     ["*You must take it after meals.*","This is stronger than the Japanese advice."],
+     ["Because *better* is a rude word in English, even in other phrases","The word *better* is not rude. The structure carries the warning."],
+     ["Because *had better* implies a bad result, and the boss controls it.","Right. The warning is part of the meaning."],
+     ["Because the sentence is about the future","The future is not the reason."],
+     ["Because the sentence is not grammatical","The sentence is grammatical."]]),
+   Q("e5u8-q14","e5u8-l2",3,"A pharmacist gives ordinary advice about when to take a medicine. Which English is most natural?",0,[
+     ["*You should take it after meals.*","Right. *Should* gives ordinary advice. (Japanese *-ta hō ga ii desu* is often translated as *had better*, but *should* is closer.)"],
+     ["*You had better take it after meals.*","This adds a warning that ordinary advice does not carry."],
+     ["*You must take it after meals.*","This is stronger than ordinary advice."],
      ["*You may take it after meals.*","This gives permission, not advice."]]),
    Q("e5u8-q15","e5u8-l2",2,"Which request is the most indirect?",3,[
      ["*Open the window.*","A direct command."],
      ["*Can you open the window?*","A common, direct question."],
-     ["*Would you mind opening the window?*","More indirect, but there is still a question."],
+     ["*Would you mind opening the window for me, please?*","More indirect, but there is still a question."],
      ["*I was wondering if you could open the window.*","Right. It does not ask a direct question at all."]]),
    Q("e5u8-q16","e5u8-l2",3,"A manager says: “You might want to double-check the figures.” What should a listener new to American workplaces understand?",1,[
      ["That checking the figures is optional","It is usually a polite instruction. Treating it as optional can cause a problem."],
      ["That the manager expects the figures to be checked, in a polite way","Right. *Might want to* often softens an instruction."],
-     ["That the manager is asking if the listener is able to check","*Might want to* does not ask about ability."],
+     ["That the manager is asking if the listener is able to check the figures","*Might want to* does not ask about ability."],
      ["That the manager is threatening the listener","A threat is more typical of *had better*."]]),
    Q("e5u8-q17","e5u8-l2",2,"What does *You should have called me* usually express?",2,[
-     ["An offer","It does not offer anything."],
-     ["A prediction about the future","*Should have* refers to the past."],
+     ["An offer to call the listener later","It does not offer anything."],
+     ["A prediction about a call that will happen in the future","*Should have* refers to the past."],
      ["A duty that was not met, with mild criticism","Right. It looks back at what should have happened."],
-     ["Permission to call","Permission would use *may* or *can*."]]),
+     ["Permission for the listener to call","Permission would use *may* or *can*."]]),
    Q("e5u8-q18","e5u8-l2",3,"A factory sign says *Employees must not use this door*. A new worker says, “That only means it is better not to.” What is the best reply?",1,[
      ["She is right, because *must* is weak in American English.","*Must not* is a prohibition in rules."],
-     ["No. *Must not* in a rule forbids the action. *Don’t have to* would only say it is not required.","Right. The negative of *must* is a prohibition."],
+     ["No. In a rule, *must not* forbids the action; it is not just advice.","Right. The negative of *must* is a prohibition."],
      ["She is right, because the sign has no *shall*.","*Shall* is not needed for a prohibition."],
-     ["No. The sign is a suggestion, because signs are always polite.","Signs are not always polite, and this one states a rule."]]),
+     ["No. The sign is only a suggestion, because signs at work are always polite.","Signs are not always polite, and this one states a rule."]]),
    /* ---- Lesson 3: conditionals ---- */
    Q("e5u8-q19","e5u8-l3",1,"Which pattern is the real future conditional (the “first conditional”)?",0,[
      ["*if* + present simple, *will* + base verb","Right. *If it rains, we’ll stay home.*"],
@@ -1002,7 +1004,7 @@ ICA.addUnit({
      ["*if* + past perfect, *would have* + participle","This is the unreal past pattern."],
      ["*if* + *will*, *will*","*Will* is not used for future time in the *if* clause."]]),
    Q("e5u8-q20","e5u8-l3",1,"In *If I knew her number, I would call her*, what does the past form *knew* show?",2,[
-     ["That the event happened in the past","The time is now. I do not know her number."],
+     ["That the event happened in the past, before now","The time is now. I do not know her number."],
      ["That the speaker is being polite","Politeness is not the main point here."],
      ["That the situation is imagined or not real","Right. The past form signals distance from reality."],
      ["That the verb is irregular","The form is irregular, but that does not explain its use."]]),
@@ -1014,31 +1016,31 @@ ICA.addUnit({
    Q("e5u8-q22","e5u8-l3",2,"Which sentence is a mixed conditional?",3,[
      ["*If I have time, I’ll call you.*","A real future conditional."],
      ["*If I had time, I would call you.*","An unreal present conditional."],
-     ["*If I had had time, I would have called you.*","An unreal past conditional. Both clauses are in the past."],
+     ["*If I had had more time last week, I would have called you then.*","An unreal past conditional. Both clauses are in the past."],
      ["*If I had taken that job, I would be living in Osaka now.*","Right. A past condition with a present result."]]),
    Q("e5u8-q23","e5u8-l3",3,"Tomás says: “If she was upset, she hid it well.” Is this an unreal conditional?",1,[
-     ["Yes, because *was* is a past form.","A past form can be a plain past tense. It is not always unreal."],
-     ["No. The speaker does not know if she was upset, so the condition is open.","Right. It is a real conditional about the past."],
-     ["Yes, because the result is in the past.","A past result does not make it unreal."],
-     ["No, because it uses *hid*.","*Hid* is just the past tense of *hide*."]]),
+     ["Yes, because *was* is a past form, and past forms are unreal.","A past form can be a plain past tense. It is not always unreal."],
+     ["No. It is open: the speaker does not know if she was upset.","Right. It is a real conditional about the past."],
+     ["Yes, because the result clause is in the past.","A past result does not make it unreal."],
+     ["No, because it uses *hid*, which is not a modal.","*Hid* is just the past tense of *hide*. That is not the reason."]]),
    Q("e5u8-q24","e5u8-l3",2,"Why is *If you’ll wait here, I’ll get the manager* acceptable?",0,[
-     ["*Will* means willingness, and it is a polite request.","Right. *If you are willing to wait here…*"],
+     ["Because *will* here means willingness, so it is a polite request.","Right. *If you are willing to wait here…*"],
      ["Because the sentence is about the past","It is about a request now."],
-     ["Because *will* is always allowed after *if*","*Will* is not allowed for the time of the condition."],
+     ["Because *will* is always allowed after *if* in modern English","*Will* is not allowed for the time of the condition."],
      ["Because *if* here means *unless*","*Unless* would reverse the meaning."]]),
    Q("e5u8-q25","e5u8-l3",2,"Which statement about *were* and *was* in an unreal conditional is most accurate?",2,[
-     ["Only *were* is correct.","Both are used. *Were* is more formal."],
-     ["Only *was* is correct.","*Were* is the traditional form and is normal in formal writing."],
-     ["Both are used with *I*, and *were* is the safer choice in formal writing.","Right. For *you, we, they*, only *were* is possible."],
-     ["*Were* is used for the past and *was* for the present.","Neither form marks time here."]]),
+     ["Only *were* is correct, with every subject.","Both are used with *I, he, she, it*. *Were* is more formal."],
+     ["Only *was* is correct in modern English.","*Were* is the traditional form and is normal in formal writing."],
+     ["Both occur with *I*; *were* is safer in formal writing.","Right. For *you, we, they*, only *were* is possible."],
+     ["*Were* is for the past and *was* for the present, as with other verbs.","Neither form marks time here."]]),
    Q("e5u8-q26","e5u8-l3",3,"Dmitri writes: “If I will have time, I will help.” What is the best correction and reason?",3,[
-     ["*If I would have time, I will help.* *Would* is more polite.","*Would* does not repair the future time problem."],
+     ["*If I would have time, I will help.* *Would* is more polite in requests.","*Would* does not repair the future time problem."],
      ["No correction. *Will* is always fine after *if*.","*Will* is not standard for the time of the condition."],
      ["*If I had time, I will help.* The past form is needed.","The past form would change the meaning to unreal and does not match *will*."],
-     ["*If I have time, I will help.* The present simple stands for future time in the condition.","Right. This is the usual form of a real future conditional."]]),
+     ["*If I have time, I will help.* The present stands for future time.","Right. This is the usual form of a real future conditional."]]),
    Q("e5u8-q27","e5u8-l3",2,"A learner book says: “The second conditional is for impossible situations.” What is the best comment?",1,[
-     ["That is exactly right.","It is too narrow."],
-     ["It is too narrow. The second conditional also covers unlikely and imagined situations, such as *If you won the lottery*.","Right. It marks distance from reality, which includes the unlikely."],
+     ["That is exactly right, and it is the best rule to teach.","It is too narrow."],
+     ["Too narrow: it also covers unlikely and imagined situations.","Right. *If you won the lottery* is unlikely, not impossible. The form marks distance from reality."],
      ["It is wrong, because the second conditional is about the past.","It is about the present or future."],
      ["It is wrong, because the second conditional has no *would*.","It normally has *would*, *could* or *might*."]]),
    /* ---- Lesson 4: the passive ---- */
@@ -1058,81 +1060,81 @@ ICA.addUnit({
      ["*give*","It takes objects and has two passives."],
      ["*arrive*","Right. It has no object, so it has no passive."]]),
    Q("e5u8-q31","e5u8-l4",2,"Which statement about the get-passive is correct?",1,[
-     ["It is the only passive that can have a *by*-agent.","A *be*-passive often has a *by*-agent. A get-passive rarely does."],
+     ["It is the only passive that can have a *by*-agent naming the doer.","A *be*-passive often has a *by*-agent. A get-passive rarely does."],
      ["It is informal and shows an event that affects the subject.","Right. *He got fired* is a typical example."],
      ["It is incorrect in standard English.","It is standard, but informal."],
      ["It is the same as the progressive.","The progressive uses *be* + *-ing*."]]),
-   Q("e5u8-q32","e5u8-l4",3,"Hana writes: “I was rained on the way home.” What is the best explanation and fix?",0,[
-     ["*Rain* has no object, so it has no passive. Use *rain on*: *I got rained on during my walk home*, or say *I was caught in the rain.*","Right. English cannot copy the Japanese affected passive. Only *rain on* someone can be passive."],
-     ["The sentence is correct in English.","It is not a standard sentence."],
-     ["The verb needs *by*: *I was rained by the clouds.*","This does not repair it."],
-     ["The tense is wrong. Say *I am rained.*","The tense is not the problem."]]),
+   Q("e5u8-q32","e5u8-l4",3,"Hana writes: “I was rained during my walk home.” What is the best explanation and fix?",0,[
+     ["*Rain* has no object here. Say *I was caught in the rain*.","Right. Only *rain on* someone can be passive. (Japanese has an affected passive here, but English cannot copy it.)"],
+     ["The sentence is correct, but it is informal English.","It is not a standard sentence."],
+     ["It needs *by*: *I was rained by the clouds on my walk*.","This does not repair it."],
+     ["The tense is wrong, so say *I am rained during my walk home*.","The tense is not the problem."]]),
    Q("e5u8-q33","e5u8-l4",2,"Which situation is a good reason to use the passive?",2,[
      ["The reader needs to know who made the mistake.","Then the doer matters, and the active is clearer."],
      ["The sentence is short and the doer is the topic.","The active is natural here."],
      ["The doer is unknown, as in *My bike was stolen.*","Right. Nobody can name the doer."],
      ["You want to avoid every use of *by*.","This is not a reason to choose the passive."]]),
-   Q("e5u8-q34","e5u8-l4",3,"Sione writes: “Maria joined the company in 2020. The manager promoted her last year.” His teacher suggests changing the second sentence. Why?",1,[
-     ["Because *promoted* is not a passive","The change is about flow, not about the verb form."],
-     ["To keep *Maria* as the topic: *She was promoted last year.*","Right. The passive keeps one topic, and the manager’s role is not needed."],
-     ["Because the active voice is wrong in a paragraph","The active voice is correct. The change improves flow."],
-     ["To add a *by*-agent","The agent is not needed."]]),
+   Q("e5u8-q34","e5u8-l4",3,"Sione writes: “The museum opened in 1990. A local architect designed it.” His teacher suggests a passive for the second sentence. Why?",1,[
+     ["Because *design* cannot be used in an active sentence in English","*Design* is fine in the active. The change is about flow."],
+     ["To keep *the museum* as the topic: *It was designed by…*","Right. The passive keeps one topic across the two sentences: *It was designed by a local architect.*"],
+     ["Because the active voice is wrong inside a paragraph","The active voice is correct. The change improves flow."],
+     ["To remove the architect, who should never be named","The architect can stay in a *by*-phrase. The point is the topic."]]),
    Q("e5u8-q35","e5u8-l4",1,"What is the agent in *The roof was damaged by the storm*?",3,[
      ["*the roof*","The roof receives the action."],
      ["*was damaged*","This is the verb."],
      ["*damaged*","This is the past participle."],
      ["*the storm*","Right. The agent is the doer, and here it follows *by*."]]),
    Q("e5u8-q36","e5u8-l4",3,"Which test shows that *She was very tired* is **not** a passive?",2,[
-     ["It uses *was*.","*Was* appears in many sentences that are not passive."],
-     ["It has a subject.","Every clause has a subject."],
-     ["*Tired* is an adjective: it follows *very*, and you cannot add *by* + a doer that fits the action.","Right. These tests show that the participle works as an adjective."],
-     ["It is in the past tense.","The passive is not defined by tense."]]),
+     ["It uses *was*, so it cannot be a passive.","*Was* appears in passives and in many other sentences."],
+     ["It has a subject, and passives have no subject.","Every clause has a subject, including a passive."],
+     ["It allows *very* before *tired*, so *tired* is an adjective.","Right. You also cannot add *by* + a doer that fits. These tests show that the participle works as an adjective."],
+     ["It is in the past tense, and passives are present.","The passive is not defined by tense."]]),
    /* ---- Lesson 5: voice and responsibility ---- */
    Q("e5u8-q37","e5u8-l5",1,"What is an agentless passive?",1,[
-     ["A passive that has a *by*-phrase","That names the doer, so it is not agentless."],
+     ["A passive that has a *by*-phrase naming the doer of the action","That names the doer, so it is not agentless."],
      ["A passive with no *by*-phrase, so the doer is not named","Right. *The file was deleted* is an example."],
      ["An active sentence with no object","That is an intransitive active clause."],
      ["A sentence with no verb","Every sentence needs a verb."]]),
    Q("e5u8-q38","e5u8-l5",2,"Which sentence does **not** name the doer?",0,[
      ["*The window was broken.*","Right. It is an agentless passive."],
      ["*Mei broke the window.*","*Mei* is the doer."],
-     ["*The window was broken by a ball.*","The *by*-phrase names the doer."],
-     ["*A ball broke the window.*","*A ball* is the doer."]]),
+     ["*The window was broken by a child.*","The *by*-phrase names the doer."],
+     ["*A child broke the window.*","*A child* is the doer."]]),
    Q("e5u8-q39","e5u8-l5",2,"What does *Mistakes were made* leave out?",2,[
      ["That mistakes happened","The sentence does say that."],
      ["The time of the mistakes","The sentence does not give a time, but this is not the main point."],
      ["Who made the mistakes","Right. It is an agentless passive."],
      ["The verb","The verb is *were made*."]]),
    Q("e5u8-q40","e5u8-l5",3,"Cheska reads an incident report that says *The warning was sent late.* What is the best response?",1,[
-     ["Decide that the writer is hiding the doer","The grammar alone does not show why the doer is missing."],
-     ["Note the question “who sent it, and why late?” and look for the answer elsewhere in the report","Right. The passive shows where to look. The rest of the report may answer."],
-     ["Rewrite it as *The warning sent late.*","This is not a standard sentence."],
-     ["Ignore it, because all passives are the same","Context decides whether the missing doer matters."]]),
+     ["Decide that the writer is hiding the doer on purpose","The grammar alone does not show why the doer is missing."],
+     ["Note the question “Who sent it?” and look elsewhere in the report","Right. The passive shows where to look. The rest of the report may answer."],
+     ["Rewrite it as *The warning sent late* to make it active and clearer","This is not a standard sentence."],
+     ["Ignore it, because all passives work the same way","Context decides whether the missing doer matters."]]),
    Q("e5u8-q41","e5u8-l5",2,"In which sentence is an agentless passive the most natural choice?",3,[
-     ["*Mistakes were made by me in the billing.*","The speaker is the doer, and the passive makes that harder to see."],
-     ["*A decision was made by our team to close the office.*","The doer is known and relevant, so the active is clearer."],
+     ["“*Mistakes were made in the billing*,” said by the manager who made them.","The speaker is the doer, and the passive makes that harder to see."],
+     ["“*A decision was made to close the office*,” in a note from the team that decided.","The doer is known and relevant, so the active is clearer."],
      ["“*I’m sorry the window was broken*,” said by the child who broke it.","The speaker is the doer and is responsible, so *I’m sorry I broke the window* is clearer."],
-     ["*Samples were stored at 4 °C overnight.*","Right. In a method, the process matters and the doer does not."]]),
+     ["“*Samples were stored at 4 °C overnight*,” in the methods section of a lab report.","Right. In a method, the process matters and the doer does not."]]),
    Q("e5u8-q42","e5u8-l5",3,"A student says: “Passive voice is always a way to avoid blame.” What is the best teaching response?",2,[
-     ["Agree, and tell the student never to use it","This removes fair uses of the passive."],
+     ["Agree, and tell the student never to use the passive in any writing","This removes fair uses of the passive."],
      ["Disagree, because passives never leave the doer out","Most passives do leave the doer out."],
-     ["Show fair and questionable uses side by side and ask who is missing, whether the writer knows and whether the reader needs it","Right. This teaches a method instead of a rule."],
-     ["Say the question is not about grammar","The grammar of the choice is part of the topic."]]),
+     ["Show fair and unfair uses side by side, and ask who is missing","Right. Also ask whether the writer knows and whether the reader needs it. This teaches a method instead of a rule."],
+     ["Say that the question has nothing to do with grammar","The grammar of the choice is part of the topic."]]),
    Q("e5u8-q43","e5u8-l5",2,"Which sentence uses a nominalization that hides the doer?",1,[
      ["*The team failed to check the numbers.*","This names the doer and uses a verb."],
      ["*There was a failure of oversight.*","Right. The verb *fail* became a noun, and no doer is named."],
      ["*We missed the deadline.*","*We* is the doer."],
      ["*Mei broke the window.*","*Mei* is the doer."]]),
    Q("e5u8-q44","e5u8-l5",3,"Two headlines describe one invented event: *Pedestrian struck by car* and *Driver hits pedestrian*. What is the best comment?",0,[
-     ["Both can be true, and they put different participants first","Right. The grammar of each places a different person or thing as the subject."],
-     ["Only the first is grammatical","Both are grammatical."],
-     ["Only the second is accurate","Both can describe the same event accurately."],
-     ["They mean the same in every way","They do not. The first puts the pedestrian first and names a car, not a person."]]),
+     ["Both can be true; they put different people first","Right. The grammar of each places a different person or thing as the subject."],
+     ["Only the first headline is grammatical English","Both are grammatical."],
+     ["Only the second headline is accurate","Both can describe the same event accurately."],
+     ["They mean exactly the same in every way","They do not. The first puts the pedestrian first and names a car, not a person."]]),
    Q("e5u8-q45","e5u8-l5",2,"What is the first step in rewriting a sentence so that it names the doer?",1,[
      ["Change the verb to the past tense","Tense is not the issue."],
      ["Ask “who?” of the verb","Right. The question shows what is missing."],
-     ["Delete the sentence","This removes information."],
-     ["Add *very* to the verb","This does not name the doer."]])
+     ["Add *by someone* at the end","*By someone* does not say who."],
+     ["Change the verb to the progressive","This does not name the doer."]])
   ]
 });
 })();
