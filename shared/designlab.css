@@ -39,14 +39,14 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 
 /* toolbar */
 .dl-bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 61px);z-index:15;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:7px;border:1px solid var(--line);border-radius:14px;background:var(--panel);background:color-mix(in srgb,var(--panel) 94%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(50,25,10,.08)}
-.dl-bar .btn{min-height:44px}
+.dl-bar .btn{min-height:44px;min-width:44px;justify-content:center}
 /* an open compare panel under the toolbar: the toolbar stops sticking (designlab.js barGuard), and a panel scrolled to
    lands below the site's top bar */
 .dl-bar.dl-unstuck{position:relative;top:auto}
 .dl-cmpc{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 72px)}
 .dl-status{flex:1 1 120px;min-width:0;font-size:.84em;color:var(--soft);padding:0 4px}
 .dl-status.ok{color:var(--ok)} .dl-status.bad{color:var(--bad)}
-@media (max-width:520px){ .dl-bar .lbl{display:none} .dl-status{flex:1 1 0;font-size:.74em;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical} .dl-bar .btn{padding:6px 11px} }
+@media (max-width:520px){ .dl-bar .lbl{display:none} .dl-status{order:9;flex:1 1 100%;font-size:.78em;line-height:1.25;padding:0 6px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis} .dl-bar .btn{padding:6px 11px} .dl-bar .btn.primary{margin-left:auto} }
 
 /* panels and columns */
 .dl-studio{display:grid;gap:14px;min-width:0}
@@ -112,10 +112,10 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-pick>label{font-weight:700;font-size:.9em}
 .dl-pin{display:flex;gap:6px}
 .dl-pin input[type=text]{font-family:var(--mono);font-size:.95em;min-width:0;padding:6px 10px}
-.dl-mini{display:flex;flex-wrap:wrap;gap:4px}
-.dl-mini button{width:28px;height:28px;min-height:28px!important;border-radius:8px;border:1.5px solid var(--line);padding:0;position:relative}
+.dl-mini{display:flex;flex-wrap:wrap;gap:6px}
+.dl-mini button{width:32px;height:32px;min-height:32px!important;border-radius:8px;border:1.5px solid var(--line);padding:0;position:relative}
 .dl-mini button::before{content:"";position:absolute;inset:-6px}
-.dl-swap{margin-top:30px;font-size:1.1em}
+.dl-swap{margin-top:30px;font-size:1.1em;min-width:44px;justify-content:center}
 @media (max-width:520px){ .dl-pair2{grid-template-columns:minmax(0,1fr)} .dl-swap{margin:0;justify-self:start} }
 .dl-sample{border-radius:14px;padding:14px 16px;border:1px solid var(--line);display:grid;gap:6px;transition:background-color .3s,color .3s}
 .dl-sample .lg{font-family:var(--display);font-size:24px;line-height:1.2}
@@ -165,7 +165,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-cpl.ok .pin{background:var(--ok)} .dl-cpl.na .pin{background:var(--soft)} .dl-cpl.na .band{opacity:.35}
 .dl-cpl.ok #t-cplmsg b{color:var(--ok)} .dl-cpl.warn #t-cplmsg b{color:var(--gold)}
 .dl-alg{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.dl-alg .seg3 button{min-height:40px}
+.dl-alg .seg3 button{min-height:44px}
 .dl-anawrap{display:grid;justify-items:center;background:var(--panel);border-radius:12px}
 .dl-anawrap canvas{max-width:100%;display:block}
 .dl-def{background:var(--lupTint);border-radius:12px;padding:10px 12px;min-height:3.2em}
@@ -195,7 +195,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-vb{border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:4px 12px;font-weight:700;font-size:.82em}
 .dl-vb[aria-pressed="true"]{background:var(--lupine);border-color:var(--lupine);color:var(--bg)}
 /* Grid and Snap say "on" or "off" in words, with a switch dot, so lessons can say "make sure Grid is on" */
-.dl-vb.dl-onoff{display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.dl-vb.dl-onoff{display:inline-flex;align-items:center;gap:6px;min-height:44px}
 .dl-vbk{width:10px;height:10px;border-radius:50%;border:2px solid currentColor;flex:0 0 auto}
 .dl-vb[aria-pressed="true"] .dl-vbk{background:currentColor;box-shadow:0 0 0 2px color-mix(in srgb,var(--bg) 60%,transparent)}
 .dl-vb.dl-onoff[aria-pressed="false"]{border-style:dashed}
@@ -216,6 +216,12 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-page canvas{display:block}
 #l-cv{transition:filter .25s ease}
 #l-ov{position:absolute;inset:0;pointer-events:none}
+/* a pen over the page: no panning, so a pen drag moves the block (designlab.js bindStage) */
+.dl-page.pen{touch-action:none}
+/* keyboard buttons over the blocks (designlab.js blocksUI): invisible until focused, never in the way of a pointer */
+.dl-kb{position:absolute;inset:0;pointer-events:none;z-index:2}
+.dl .dl-kbb{position:absolute;min-height:0;margin:0;padding:0;border:0;border-radius:3px;background:transparent;pointer-events:none;transform-origin:50% 50%}
+.dl .dl-kbb:focus-visible{outline:3px solid var(--lupine);outline-offset:4px;box-shadow:0 0 0 2px #fff,0 0 0 9px color-mix(in srgb,var(--lupine) 25%,transparent)}
 .dl-page.bleed::before{content:"";position:absolute;inset:calc(var(--bleed,8px) * -1);z-index:-1;background:repeating-linear-gradient(45deg,rgba(214,40,40,.42) 0 5px,rgba(214,40,40,.2) 5px 10px),var(--pbg,#fff)}
 .dl-selbox{position:absolute;outline:2px solid var(--dl-sel);outline-offset:1px;pointer-events:none;box-shadow:0 0 0 9999px rgba(0,0,0,0)}
 .dl-hdl{position:absolute;width:16px;height:16px;border-radius:5px;background:#fff;border:2.5px solid var(--dl-sel);pointer-events:auto;touch-action:none;box-shadow:0 1px 4px rgba(0,0,0,.35)}
@@ -262,7 +268,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 /* 👁 Hide: on each layer and in the block's buttons. Hidden layers are dimmed; the eye gets a slash while the block is hidden. */
 .dl-layers li{display:flex;gap:4px;align-items:stretch;min-width:0}
 .dl-layers li>[data-layer]{flex:1;min-width:0}
-.dl-layers .dl-hide{width:auto;flex:0 0 auto;justify-content:center;gap:4px;padding:4px 8px;font-size:.85em;min-height:36px}
+.dl-layers .dl-hide{width:auto;flex:0 0 auto;justify-content:center;gap:4px;padding:4px 8px;font-size:.85em;min-height:44px}
 .dl-layers li.off [data-layer] .n{opacity:.55;font-style:italic}
 .dl-hide{display:inline-flex;align-items:center;gap:5px}
 .dl-hide .eye{width:18px;height:18px;flex:0 0 18px}
@@ -348,21 +354,21 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-help .dl-tip .q{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--lupine);color:var(--bg);font-weight:800;font-size:.9em}
 
 /* ＋ Image pattern colors: My palette, Grays only, Custom (two colors) */
-.dl-pcol button{min-height:40px}
+.dl-pcol button{min-height:44px}
 .dl-pcc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:6px}
 .dl-pci{display:grid;grid-template-columns:64px 44px minmax(90px,1fr);gap:6px;align-items:center}
-.dl-pci input[type=color]{width:44px;height:40px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
-.dl-pci input[type=text]{min-width:0;height:40px;font-family:var(--mono);font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-pci input[type=color]{width:44px;height:44px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.dl-pci input[type=text]{min-width:0;height:44px;font-family:var(--mono);font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 
 /* saved versions: a name the learner can change, the time to the second, Compare with… */
 .dl-vl li{grid-template-columns:96px minmax(0,1fr)}
 .dl-vl img,.dl-vl .nothumb{width:96px;height:96px;border:1px solid var(--line)}
-.dl-vname input{width:100%;min-width:0;height:40px;padding:0 10px;font:inherit;font-weight:700;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vname input{width:100%;min-width:0;height:44px;padding:0 10px;font:inherit;font-weight:700;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 .dl-vname input::placeholder{color:var(--soft);opacity:1;font-weight:700}
 .dl-vname input:focus{outline:2px solid var(--lupine);outline-offset:1px}
 .dl-vts{line-height:1.3}
 .dl-vcw{display:grid;gap:3px}
-.dl-vcw select{min-width:0;width:100%;min-height:40px;font:inherit;font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vcw select{min-width:0;width:100%;min-height:44px;font:inherit;font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
 .dl-vcmp .dl-ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .dl-vcmp h2{margin:0}
 .dl-wipe .tag{max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -375,7 +381,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-addrow{align-items:center}
 .dl-addf,.dl-edit{display:grid;gap:8px;padding:10px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg)}
 .dl-addf .dl-pin,.dl-edit .dl-pin{flex-wrap:wrap;align-items:center}
-.dl-addf input[type=color],.dl-edit input[type=color]{width:44px;height:40px;min-height:40px;padding:2px;border-radius:10px}
+.dl-addf input[type=color],.dl-edit input[type=color]{width:44px;height:44px;min-height:44px;padding:2px;border-radius:10px}
 .dl-addf input[type=text],.dl-edit input[type=text]{width:8.5em;flex:0 1 auto}
 .dl-addf p,.dl-edit p{margin:0}
 .dl-ownbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -394,7 +400,7 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
 .dl-from p{margin:0}
 /* Type Studio: units (px / pt), Hide group labels, and the preview copy that stays at the top on phones */
 .dl-units{display:grid;gap:4px;margin-bottom:6px}
-.dl-units .seg3 button{min-height:40px}
+.dl-units .seg3 button{min-height:44px}
 .dl-units p{margin:0}
 .dl-hiderow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
 .dl-fontstrip.nocls .cl{visibility:hidden}

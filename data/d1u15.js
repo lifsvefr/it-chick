@@ -861,7 +861,7 @@ ICA.addUnit({
         ]},
         {ex:"Name and headings: EB Garamond, weight 600. A bookish old-style serif, warm and calm. Its real italic can set “Books” in the name.\nSmall text: Atkinson Hyperlegible, 400. Made by the Braille Institute so that similar letters are easy to tell apart; plain and friendly.\nWhy not Pacifico? Playful, but hard to read small and it can feel like a café chain.",
           label:"A type choice for Late Page"},
-        {tip:"In the Design Lab, only EB Garamond has a real italic. If your plan uses italic, use EB Garamond for that line."}
+        {tip:"In the Design Lab, most text faces have a real italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces do not. If your plan uses italic, check that your face has one."}
       ]},
       {h:"Your turn 2: choose the brand type", body:[
         {h:"Your turn 2"},
@@ -929,11 +929,11 @@ ICA.addUnit({
         {t:"Because 8 pt is the standard size for all body text", why:"Body text is usually larger; 8–9 pt is for small card details."},
         {t:"Because the lab can’t show larger print sizes", why:"Print runs from 6 to 54 pt in the lab."},
         {t:"To make the name look bigger and stronger when the two sit side by side", why:"The test is about legibility, not contrast with the name."}]},
-      {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants italic for one line on her card. In the Design Lab, which typeface should that line use?", options:[
-        {t:"EB Garamond", ok:true, why:"It is the only typeface in the lab with a real italic."},
-        {t:"Any typeface, with the Italic box ticked", why:"The other faces have no italic file in the lab."},
+      {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants italic for one line on her card. In the Design Lab, which choice gives her real italic letters?", options:[
+        {t:"Inter, with the Italic box ticked", ok:true, why:"Inter has a real italic file in the lab."},
+        {t:"Bebas Neue, with the Italic box ticked", why:"Bebas Neue has no italic, and it is capitals only."},
         {t:"Pacifico, because script looks slanted", why:"A script face is not an italic."},
-        {t:"Bebas Neue at a small size", why:"Bebas has no italic, and it is capitals only."}]},
+        {t:"Any typeface, turned a few degrees", why:"Turning a block tilts the whole line; it is not italic."}]},
       {id:"d1u15-l11-x5", after:7, type:"sort", q:"Sort each feature of a business card: does it follow the identity, or break it?", buckets:["Follows","Breaks"], items:[
         {t:"The mark and name in the agreed lockup", b:0, why:"The lockup is part of the system."},
         {t:"Clear space around the mark", b:0, why:"Clear space keeps the mark readable."},

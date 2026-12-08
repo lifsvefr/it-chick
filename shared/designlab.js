@@ -30,6 +30,23 @@ function lst(){ var s = ICA.load(); s.labs = s.labs || {}; var L = s.labs.design
 function css(name){ try { return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || "#888"; } catch(e){ return "#888"; } }
 function toast(m){ if (ICA.toast) ICA.toast(m); }
 function buzz(){ try { if (navigator.vibrate && !reduced()) navigator.vibrate(6); } catch(e){} }
+/* the site's saved state (localStorage) is written at most once every 400 ms while a slider or the wheel moves */
+var lsT = 0;
+function lsSave(){ clearTimeout(lsT); lsT = setTimeout(function(){ lsT = 0; ICA.save(true); }, 400); }
+function lsFlush(){ if (lsT){ clearTimeout(lsT); lsT = 0; ICA.save(true); } }
+/* a version name as typed: spaces tidied, at most 40 characters */
+function cleanName(t){ return String(t || "").replace(/\s+/g, " ").trim().slice(0, 40); }
+/* open a picture file the person chose (it never leaves the device): done(img) draws it while it is open, then the file's
+   temporary URL is released */
+function readImage(file, done){
+  if (!file) return;
+  if (file.type && !/^image\//.test(file.type)){ toast("That file isn’t a picture. Choose a photo (JPEG, PNG, WebP or GIF)."); return; }
+  var url; try { url = URL.createObjectURL(file); } catch(e){ toast("That file couldn’t be opened."); return; }
+  var img = new Image();
+  img.onload = function(){ try { done(img); } catch(e){ toast("This photo couldn’t be read."); } finally { try { URL.revokeObjectURL(url); } catch(x){} } };
+  img.onerror = function(){ try { URL.revokeObjectURL(url); } catch(x){} toast("That file couldn’t be opened as a picture. Try a JPEG or PNG photo."); };
+  img.src = url;
+}
 
 /* =====================================================================
    COLOR MATH
@@ -122,14 +139,14 @@ DL.contrast = contrast; DL.nearestPass = nearestPass; DL.simulate = simHex; DL.k
    ===================================================================== */
 var FONTS = [
   {id:"ebgaramond", name:"EB Garamond", cls:"Old-style serif", kind:"serif", w:[400, 800], files:[["ebgaramond-var.woff2", "400 800"], ["ebgaramond-italic-var.woff2", "400 800", "italic"]], fb:"Georgia, serif", about:"Based on type cut by Claude Garamont in the 1500s. The thick and thin strokes differ only a little, and the curves lean as if drawn with a broad pen. Warm and bookish."},
-  {id:"baskervville", name:"Baskervville", cls:"Transitional serif", kind:"serif", w:[400, 700], files:[["baskervville-var.woff2", "400 700"]], fb:"Georgia, serif", about:"A revival of John Baskerville’s type from the 1700s: more upright curves and sharper thick–thin contrast than old-style faces."},
-  {id:"bodoni", name:"Bodoni Moda", cls:"Modern (high-contrast) serif", kind:"serif", w:[400, 900], files:[["bodonimoda-var.woff2", "400 900"]], fb:"Didot, Georgia, serif", about:"Very thin hairlines next to heavy strokes, the look of the late 1700s when pointed steel pens replaced quills. Best at large sizes, for headings."},
-  {id:"zillaslab", name:"Zilla Slab", cls:"Slab serif", kind:"serif", w:[400, 700], step:300, files:[["zillaslab-400.woff2", "400"], ["zillaslab-700.woff2", "700"]], fb:"Rockwell, serif", about:"Thick, block-shaped serifs. Sturdy and friendly. Made for Mozilla."},
-  {id:"jost", name:"Jost", cls:"Geometric sans", kind:"sans", w:[300, 900], files:[["jost-var.woff2", "300 900"]], fb:"Futura, sans-serif", about:"Built from circles, triangles and straight lines, in the spirit of 1920s geometric type like Futura."},
-  {id:"opensans", name:"Open Sans", cls:"Humanist sans", kind:"sans", w:[300, 800], files:[["opensans-var.woff2", "300 800"]], fb:"system-ui, sans-serif", about:"Shapes that remember the pen: open curves and slightly varied strokes. Calm and easy to read for long stretches."},
-  {id:"inter", name:"Inter", cls:"Grotesque sans", kind:"sans", w:[300, 900], files:[["inter-var.woff2", "300 900"]], fb:"Helvetica, Arial, sans-serif", about:"Plain, even shapes in the tradition of grotesques like Helvetica, tuned for screens. Neutral: it lets the words speak."},
-  {id:"atkinson", name:"Atkinson Hyperlegible", cls:"Sans for legibility", kind:"sans", w:[400, 700], step:300, files:[["atkinson-400.woff2", "400"], ["atkinson-700.woff2", "700"]], fb:"system-ui, sans-serif", about:"Designed by the Braille Institute for readers with low vision: letters that are easy to confuse, like l, I and 1, look clearly different."},
-  {id:"redhatmono", name:"Red Hat Mono", cls:"Monospace", kind:"mono", w:[400, 700], files:[["redhatmono-var.woff2", "400 700"]], fb:"ui-monospace, monospace", about:"Every character is the same width, like a typewriter. Good for code and for numbers that must line up."},
+  {id:"baskervville", name:"Baskervville", cls:"Transitional serif", kind:"serif", w:[400, 700], files:[["baskervville-var.woff2", "400 700"], ["baskervville-italic-var.woff2", "400 700", "italic"]], fb:"Georgia, serif", about:"A revival of John Baskerville’s type from the 1700s: more upright curves and sharper thick–thin contrast than old-style faces."},
+  {id:"bodoni", name:"Bodoni Moda", cls:"Modern (high-contrast) serif", kind:"serif", w:[400, 900], files:[["bodonimoda-var.woff2", "400 900"], ["bodonimoda-italic-var.woff2", "400 900", "italic"]], fb:"Didot, Georgia, serif", about:"Very thin hairlines next to heavy strokes, the look of the late 1700s when pointed steel pens replaced quills. Best at large sizes, for headings."},
+  {id:"zillaslab", name:"Zilla Slab", cls:"Slab serif", kind:"serif", w:[400, 700], step:300, files:[["zillaslab-400.woff2", "400"], ["zillaslab-700.woff2", "700"], ["zillaslab-400-italic.woff2", "400", "italic"], ["zillaslab-700-italic.woff2", "700", "italic"]], fb:"Rockwell, serif", about:"Thick, block-shaped serifs. Sturdy and friendly. Made for Mozilla."},
+  {id:"jost", name:"Jost", cls:"Geometric sans", kind:"sans", w:[300, 900], files:[["jost-var.woff2", "300 900"], ["jost-italic-var.woff2", "300 900", "italic"]], fb:"Futura, sans-serif", about:"Built from circles, triangles and straight lines, in the spirit of 1920s geometric type like Futura."},
+  {id:"opensans", name:"Open Sans", cls:"Humanist sans", kind:"sans", w:[300, 800], files:[["opensans-var.woff2", "300 800"], ["opensans-italic-var.woff2", "300 800", "italic"]], fb:"system-ui, sans-serif", about:"Shapes that remember the pen: open curves and slightly varied strokes. Calm and easy to read for long stretches."},
+  {id:"inter", name:"Inter", cls:"Grotesque sans", kind:"sans", w:[300, 900], files:[["inter-var.woff2", "300 900"], ["inter-italic-var.woff2", "300 900", "italic"]], fb:"Helvetica, Arial, sans-serif", about:"Plain, even shapes in the tradition of grotesques like Helvetica, tuned for screens. Neutral: it lets the words speak."},
+  {id:"atkinson", name:"Atkinson Hyperlegible", cls:"Sans for legibility", kind:"sans", w:[400, 700], step:300, files:[["atkinson-400.woff2", "400"], ["atkinson-700.woff2", "700"], ["atkinson-400-italic.woff2", "400", "italic"], ["atkinson-700-italic.woff2", "700", "italic"]], fb:"system-ui, sans-serif", about:"Designed by the Braille Institute for readers with low vision: letters that are easy to confuse, like l, I and 1, look clearly different."},
+  {id:"redhatmono", name:"Red Hat Mono", cls:"Monospace", kind:"mono", w:[400, 700], files:[["redhatmono-var.woff2", "400 700"], ["redhatmono-italic-var.woff2", "400 700", "italic"]], fb:"ui-monospace, monospace", about:"Every character is the same width, like a typewriter. Good for code and for numbers that must line up."},
   {id:"pacifico", name:"Pacifico", cls:"Script", kind:"script", w:[400, 400], files:[["pacifico-400.woff2", "400"]], fb:"cursive", about:"Looks like brush lettering, with joined letters. Charming for a few words; tiring in a paragraph."},
   {id:"bebas", name:"Bebas Neue", cls:"Display", kind:"display", w:[400, 400], files:[["bebasneue-400.woff2", "400"]], fb:"Impact, sans-serif", about:"Tall, narrow capitals only. Made for big headlines and posters, not for reading text."},
   {id:"comic", name:"Comic Relief", cls:"Casual", kind:"casual", w:[400, 700], step:300, files:[["comicrelief-400.woff2", "400"], ["comicrelief-700.woff2", "700"]], fb:"cursive", about:"A free stand-in for Comic Sans. A good way to see how much personality a typeface carries, for better or worse."},
@@ -268,13 +285,14 @@ function undo(){ var j = HIST && HIST.undo(); if (j){ ST = JSON.parse(j); CUR.se
 function redo(){ var j = HIST && HIST.redo(); if (j){ ST = JSON.parse(j); CUR.set(ST); saveSoon(); cmpSoon(); } }
 
 var saveT = null;
-function status(t, cls){ var s = $("dl-status"); if (s){ s.textContent = t; s.className = "dl-status" + (cls ? " " + cls : ""); } }
+/* the save line in the toolbar. Screen readers hear a result once (not "Saving…" at every change): #dl-said is the live region */
+function status(t, cls){ var s = $("dl-status"); if (s){ s.textContent = t; s.className = "dl-status" + (cls ? " " + cls : ""); } if (t !== "Saving…"){ var a = $("dl-said"); if (a && a.textContent !== t) a.textContent = t; } }
 function saveSoon(){ clearTimeout(saveT); status("Saving…"); saveT = setTimeout(saveNow, 600); }
 function usedPhotos(st){ var out = {}, j = JSON.stringify(st || {}); (j.match(/photo:[a-z0-9]+/g) || []).forEach(function(m){ var id = m.slice(6); if (PHOTOS[id]) out[id] = PHOTOS[id]; }); return out; }
 function saveNow(){
   clearTimeout(saveT); if (!ST) return Promise.resolve();
   return putDraft({key:KEY, task:TASK ? TASK.id : "free", studio:TOOL, ts:Date.now(), data:JSON.parse(snap()), photos:usedPhotos(ST)}).then(function(ok){
-    status(ok && DB.ok ? "✓ Saved on this device" : "Storage blocked: not saved", ok && DB.ok ? "ok" : "bad");
+    status(!DB.ok ? "Can’t save in this browser: work lasts until you close the page" : ok ? "✓ Saved on this device" : "Couldn’t save: this device’s storage may be full", ok && DB.ok ? "ok" : "bad");
     var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; if (!tk.n){ tk.n = 1; } tk.last = Date.now(); ICA.save(true);
   });
 }
@@ -299,16 +317,16 @@ function render(){
     '<p class="small muted dl-priv"><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos you add never leave your device.</p>' +
     (TASK ? taskCard() : '<nav class="dl-tabs" aria-label="Studios">' + tabs + '</nav>') +
     '<div class="dl-bar" role="toolbar" aria-label="Undo, save and export">' +
-      '<button class="btn small" id="dl-undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>↶ <span class="lbl">Undo</span></button>' +
-      '<button class="btn small" id="dl-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>↷ <span class="lbl">Redo</span></button>' +
-      '<span class="dl-status" id="dl-status" role="status" aria-live="polite"></span>' +
+      '<button class="btn small" id="dl-undo" aria-label="Undo" aria-keyshortcuts="Control+Z Meta+Z" title="Undo (Ctrl+Z)" disabled>↶ <span class="lbl">Undo</span></button>' +
+      '<button class="btn small" id="dl-redo" aria-label="Redo" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z Control+Y" title="Redo (Ctrl+Shift+Z)" disabled>↷ <span class="lbl">Redo</span></button>' +
+      '<span class="dl-status" id="dl-status"></span><span class="sr-only" id="dl-said" role="status" aria-live="polite"></span>' +
       '<button class="btn small" id="dl-save" aria-label="Save a version">☆ Save<span class="lbl"> version</span></button>' +
       '<button class="btn small" id="dl-helpbtn" aria-controls="dl-help" aria-expanded="false" aria-label="Help: how to use this studio">?<span class="lbl"> Help</span></button>' +
       '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
       '<div class="dl-vnb" id="dl-vnb" role="group" aria-label="Name the version you saved" hidden></div>' +
     '</div>' +
     '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' + (TIPS[TOOL] ? '<p class="small dl-tip" id="dl-tip">' + TIPS[TOOL] + '</p>' : '') +
-      '<p class="small muted">With a keyboard: Tab moves between controls. In the Layout Studio and Poster Desk, choose a block under <b>Layers</b>, then use the arrow keys to move it (Shift for bigger steps).</p></details>' +
+      '<p class="small muted">With a keyboard: Tab moves between controls, and Esc closes a panel. In the Layout Studio and Poster Desk, Tab also reaches each block on the page (it gets an outline). Then the arrow keys move it (hold Shift for bigger steps), <b>[</b> and <b>]</b> turn it, Enter opens its settings, and Delete removes it. Ctrl+Z undoes and Ctrl+Shift+Z redoes (⌘ on a Mac).</p></details>' +
     '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
     '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
     '<div class="dl-two">' +
@@ -352,7 +370,7 @@ function load(){
   return getDraft(KEY).then(function(d){
     if (g !== GEN) return;   /* the person switched studio or task while this was loading */
     if (d && d.data){ Object.keys(d.photos || {}).forEach(function(k){ PHOTOS[k] = d.photos[k]; }); ST = d.data; status("✓ Saved on this device", "ok"); }
-    else { ST = CUR.init(); status(DB.ok ? "Saves as you go" : "Storage blocked: work ends with this page", DB.ok ? "" : "bad"); }
+    else { ST = CUR.init(); status(DB.ok ? "Saves as you go" : "Can’t save in this browser: work lasts until you close the page", DB.ok ? "" : "bad"); }
     CUR.set(ST); HIST.reset(snap());
     VCMP = null; showVersions(); cmpSoon(0); showFrom();
     DL.ready = true;
@@ -435,7 +453,10 @@ function saveVersion(){
     if (last && v.ts < last.ts + 1000) v.ts = last.ts + 1000;
     v.n = vs.reduce(function(m, x){ return Math.max(m, x.n || 0); }, vs.length) + 1;
     return putVersion(v);
-  }).then(function(){ return prune(v.task, TOOL); }).then(function(){
+  }).then(function(id){
+    if (id == null){ toast("This version couldn’t be saved. The device’s storage may be full: export a PNG to keep a copy."); return null; }
+    return prune(v.task, TOOL).then(function(){ return true; });
+  }).then(function(ok){ if (!ok) return;
     var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; tk.n = (tk.n || 0) + 1; ICA.save();
     toast(DB.ok ? "Version saved on this device" : "Version kept until you close this page"); showVersions(); cmpSoon(0); showFrom(); nameBar(v);
   });
@@ -447,7 +468,7 @@ function nameBar(v){
   nb.innerHTML = '<label for="dl-vnbi" class="small"><b>✓ Saved.</b> Name it:</label><input type="text" id="dl-vnbi" maxlength="40" spellcheck="false" autocomplete="off" value="' + esc(dflt) + '"><button type="button" class="btn small primary" id="dl-vnbok">OK</button><button type="button" class="btn small" id="dl-vnbskip">Skip</button>';
   nb.hidden = false;
   var i = $("dl-vnbi");
-  function close(keep){ if (done) return; done = true; var nm = i.value.replace(/\s+/g, " ").trim().slice(0, 40); nb.hidden = true; nb.innerHTML = "";
+  function close(keep){ if (done) return; done = true; var nm = cleanName(i.value); nb.hidden = true; nb.innerHTML = "";
     if (!keep || !nm || nm === dflt || nm === (v.name || "")) return; v.name = nm; VERS.forEach(function(o){ if (o.id === v.id) o.name = nm; });
     versions(v.task).then(function(vs){ var cur = vs.filter(function(o){ return o.id === v.id; })[0] || v; cur.name = nm; return putVersion(cur); }).then(function(){ showVersions(); showFrom(); toast("Saved as " + nm); }); }
   $("dl-vnbok").onclick = function(){ close(true); };
@@ -533,7 +554,7 @@ function showVersions(){
     qa("[data-vbest]", box).forEach(function(b){ b.onclick = function(){ var id = +b.getAttribute("data-vbest"), on = !byId[id].best; Promise.all(vs.map(function(v){ var nb = v.id === id ? on : false; if (!!v.best === nb) return null; v.best = nb; return putVersion(v); })).then(function(){ showVersions(); cmpSoon(0); }); }; });
     qa("[data-vdel]", box).forEach(function(b){ b.onclick = function(){ if (!confirm("Delete this version? This can’t be undone.")) return; var id = +b.getAttribute("data-vdel"); if (VCMP && (VCMP[0] === id || VCMP[1] === id)) vcmpClose(); delVersion(id).then(function(){ showVersions(); cmpSoon(0); }); }; });
     qa("[data-vname]", box).forEach(function(i){ var v = byId[+i.getAttribute("data-vname")];
-      function keep(){ var nm = i.value.replace(/\s+/g, " ").trim().slice(0, 40); if ((v.name || "") === nm) return; if (nm) v.name = nm; else delete v.name; putVersion(v).then(function(){ i.placeholder = vname(v); qa('[data-vcmp] option[value="' + v.id + '"]', box).forEach(function(o){ o.textContent = vname(v) + " · " + whenSec(v.ts); }); if (VCMP && (VCMP[0] === v.id || VCMP[1] === v.id)) showVcmp(VCMP[0], VCMP[1]); }); }
+      function keep(){ var nm = cleanName(i.value); if ((v.name || "") === nm) return; if (nm) v.name = nm; else delete v.name; putVersion(v).then(function(){ i.placeholder = vname(v); qa('[data-vcmp] option[value="' + v.id + '"]', box).forEach(function(o){ o.textContent = vname(v) + " · " + whenSec(v.ts); }); if (VCMP && (VCMP[0] === v.id || VCMP[1] === v.id)) showVcmp(VCMP[0], VCMP[1]); }); }
       i.onchange = keep; i.onblur = keep; i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); keep(); i.blur(); } }; });
     qa("[data-vcmp]", box).forEach(function(sel){ sel.onchange = function(){ var a = +sel.getAttribute("data-vcmp"), b = +sel.value; sel.value = ""; if (b) showVcmp(a, b, true); }; });
     if (VCMP && !(VALL[VCMP[0]] && VALL[VCMP[1]])) vcmpClose();
@@ -614,6 +635,7 @@ DL.cmpName = function(){ return TASK && TASK.compare ? cmpName() : ""; };
    (c= from another unit) or a comparison with another final has no next time. */
 function cmpBaseline(){ return /-after$/.test(TASK.id) && TASK.compare === TASK.id.replace(/-after$/, "") && cmpUnit(TASK.id) === cmpUnit(TASK.compare); }
 /* no peeking: the earlier version stays hidden until the learner taps "Show my earlier version" (remembered per task) */
+function cmpKind(w){ return w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy"; }
 function cmpShown(){ var t = lst().tasks[TASK.id]; return !!(t && t.cmpShown); }
 function showCompare(){
   var box = $("dl-cmp"); if (!box || !TASK || !TASK.compare || !ST) { if (box) box.hidden = true; return; }
@@ -629,7 +651,7 @@ function showCompare(){
       $("dl-cmpgo").onclick = function(){ box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmpok">' + esc(Name) + ' isn’t on this device, so there is nothing to compare here. Carry on with today’s task.</p>'; try { $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"}); } catch(e){} };
       return;
     }
-    var kind = w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy";
+    var kind = cmpKind(w);
     if (!cmpShown()){
       box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmphid">' + esc(Name) + ' is saved on this device (' + kind + ', ' + esc(when(w.ts)) + '). It stays hidden, so it doesn’t steer today’s work. Show it when you’re ready to compare.</p>' +
         '<div class="row"><button type="button" class="btn small" id="dl-cmpshow">Show my earlier version</button></div>';
@@ -643,7 +665,7 @@ function showCompare(){
     var S = STUDIO[w.studio] || CUR, wrapW = Math.min(box.clientWidth - 34, 720) || 320;
     var px = Math.min(2, window.devicePixelRatio || 1), after = CUR.card(ST, px, wrapW), ar = after.height / after.width, before = S.card(w.data, px, wrapW, ar);
     after._px = px;
-    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare ' + esc(name) + ' (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p><div id="dl-cmpw"></div>';
+    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare ' + esc(name) + ' (' + cmpKind(w) + ', ' + esc(when(w.ts)) + ') with this one.</p><div id="dl-cmpw"></div>';
     buildWipe($("dl-cmpw"), before, after, ["Before", "After"], ["dl-wipe", "dl-wiper"], CWIPE);
   });
 }
@@ -778,7 +800,7 @@ function setColor(i, hex){ hex = normHex(hex); if (!hex) return false; if (isOwn
 function toggleLock(i){ ST.locks = ST.locks || []; var on = !ST.locks[i]; if (!isOwn(ST)){ ST.fix = ST.fix || []; if (on) ST.fix[i] = paletteOf(ST)[i]; } ST.locks[i] = on; return on; }
 function ownFrom(pal){ ST.photo = pal.slice(); ST.src = "photo"; }
 Color.mount = function(root){
-  var self = this; self.root = root; self.photoPx = null; self.photoImg = null;
+  var self = this; self.root = root; self.photoPx = null; self.photoImg = null; self._wk = self._mini = self._simT = null;
   root.innerHTML = '<div class="dl-cols">' +
     '<div class="dl-col">' +
       '<section class="dl-panel" aria-labelledby="c-wh"><div class="dl-ph"><h2 id="c-wh">Color wheel</h2><button class="btn small" id="c-rand">🎲 Random harmony</button></div>' +
@@ -810,9 +832,9 @@ Color.mount = function(root){
         '<div class="dl-pick"><label for="c-bgt">Background</label><div class="dl-pin"><input type="color" id="c-bgc" aria-label="Pick the background color"><input type="text" id="c-bgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="bg"></div></div></div>' +
         '<div class="dl-sample" id="c-sample"><b class="lg">Large text: 24 px</b><p>Normal text at 16 px. Can you read this easily, in sunlight, on an old phone, or with tired eyes?</p></div>' +
         '<div class="dl-ratio"><b id="c-ratio">–</b><span>: 1 contrast ratio</span></div><p class="small dl-under" id="c-under" hidden></p>' +
-        '<div class="dl-badges" id="c-badges"></div>' +
+        '<div class="dl-badges" id="c-badges"></div><p class="sr-only" id="c-live" role="status" aria-live="polite"></p>' +
         '<div id="c-fix"></div>' +
-        '<p class="small muted">WCAG 2.2 asks for at least 4.5 : 1 for normal text (level AA) and 3 : 1 for large text: 24 px and up, or 18.66 px (14 pt) and up in bold. Level AAA asks for 7 : 1 and 4.5 : 1.</p>' +
+        '<p class="small muted">The web’s accessibility guidelines (WCAG 2.2) ask for at least 4.5 : 1 for normal text (level AA) and 3 : 1 for large text: 24 px and up, or 18.66 px (14 pt) and up in bold. The stricter level AAA asks for 7 : 1 and 4.5 : 1.</p>' +
       '</section>' +
       '<section class="dl-panel" aria-labelledby="c-sh"><h2 id="c-sh">Color-vision simulator</h2>' +
         '<div class="dl-chips" id="c-sims" role="group" aria-label="Simulate">' + SIMS.map(function(s){ return '<button type="button" data-sim="' + s[0] + '" aria-pressed="false">' + s[1] + (SIMPLAIN[s[0]] ? ' <span class="dl-simp">(' + SIMPLAIN[s[0]] + ')</span>' : '') + '</button>'; }).join("") + '</div>' +
@@ -890,7 +912,7 @@ Color.mount = function(root){
     var dp = e.target.closest("[data-delpal]"); if (dp){ lst().palettes.splice(+dp.getAttribute("data-delpal"), 1); ICA.save(); self.saved(); return; }
   });
   $("c-save").onclick = function(){ var L = lst(); L.palettes.unshift({colors:paletteOf(ST), ts:Date.now(), mode:ST.src === "photo" ? "photo" : ST.mode}); L.palettes = L.palettes.slice(0, 24); ICA.save(); self.saved(); toast("Palette saved"); buzz(); };
-  qa("[data-sim]", root).forEach(function(b){ b.onclick = function(){ ST.sim = b.getAttribute("data-sim"); self.simUI(); commit(); }; });
+  qa("[data-sim]", root).forEach(function(b){ b.onclick = function(){ ST.sim = b.getAttribute("data-sim"); self.simUI(true); commit(); }; });
   /* photo */
   var K = 5;
   qa("[data-k]", root).forEach(function(b){ b.onclick = function(){ K = +b.getAttribute("data-k"); qa("[data-k]", root).forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); }); if (self.photoPx) self.runK(K); }; });
@@ -922,8 +944,8 @@ Color.update = function(anim){
   $("c-v").value = ST.v; $("c-vo").textContent = Math.round(ST.v) + "%";
   $("c-sp").value = ST.spread; $("c-spo").textContent = Math.round(ST.spread) + "°";
   $("c-spw").hidden = ST.src === "photo" || !/analogous|split|tetradic/.test(ST.mode);
-  this.drawWheel(); this.swatches(anim); this.contrastUI(); this.simUI();
-  lst().cur = paletteOf(ST); ICA.save(true);
+  this.drawWheel(); this.swatches(anim); this.contrastUI(true); this.simUI();
+  lst().cur = paletteOf(ST); lsSave();
 };
 Color.drawWheel = function(){
   var wrap = $("c-wheel"), cv = $("c-wc"); if (!wrap || !ST) return;
@@ -969,9 +991,12 @@ Color.wheelBind = function(){
     wrap.classList.add("drag"); self.update(false);
     if (idx > -1){ var b = $("c-handles").querySelector('[data-hd="' + (hm.base) + '"]'); if (b) b.focus({preventScroll:true}); }
   });
-  wrap.addEventListener("pointermove", function(e){ if (!drag) return; var p = at(e); if (drag.own != null){ ST.photo[drag.own] = rgb2hex(hsv2rgb(p.h, p.s, drag.v)); self.update(false); return; } ST.h = (p.h - drag.off + 360) % 360; ST.s = clamp(p.s / (drag.k || 1), 0, 100); self.update(false); });
-  function end(){ if (!drag) return; drag = null; wrap.classList.remove("drag"); commit(); }
-  wrap.addEventListener("pointerup", end); wrap.addEventListener("pointercancel", end);
+  /* a pen or a fast mouse sends far more moves than the screen shows: work out the newest one once per frame */
+  var last = null, raf = 0;
+  function apply(){ raf = 0; if (!drag || !last) return; var p = at(last); last = null; if (drag.own != null){ ST.photo[drag.own] = rgb2hex(hsv2rgb(p.h, p.s, drag.v)); self.update(false); return; } ST.h = (p.h - drag.off + 360) % 360; ST.s = clamp(p.s / (drag.k || 1), 0, 100); self.update(false); }
+  wrap.addEventListener("pointermove", function(e){ if (!drag) return; last = {clientX:e.clientX, clientY:e.clientY}; if (!raf) raf = requestAnimationFrame(apply); });
+  function end(){ if (!drag) return; if (raf){ cancelAnimationFrame(raf); apply(); } drag = null; wrap.classList.remove("drag"); commit(); }
+  wrap.addEventListener("pointerup", end); wrap.addEventListener("pointercancel", end); wrap.addEventListener("lostpointercapture", end);
   wrap.addEventListener("keydown", function(e){
     var st = e.shiftKey ? 10 : 2, k = e.key, oh = e.target.closest && e.target.closest(".dl-hd.own:not(.lock)");
     if (oh && isOwn(ST)){
@@ -1010,10 +1035,11 @@ Color.swatches = function(anim){
   $("c-lock").setAttribute("aria-label", L[sel] ? "Color " + (sel + 1) + " is locked. Tap to unlock it." : "Lock color " + (sel + 1) + " so the wheel and Brightness leave it alone");
   $("c-del").hidden = !own || pal.length <= 2;
   $("c-ednote").textContent = L[sel] ? "Locked: the wheel and Brightness leave this color alone." : own ? "Changes only this color. Lock it to keep it while you move Brightness." : "Changing it by hand locks it, so the wheel won’t move it.";
-  qa(".dl-mini", this.root).forEach(function(m){ var k = m.getAttribute("data-for"); m.innerHTML = pal.concat(["#ffffff", "#111111"]).map(function(x){ return '<button type="button" data-pickc="' + k + '" data-c="' + x + '" style="background:' + x + '" aria-label="Use ' + x + '"></button>'; }).join(""); });
-  this.simUI();
+  var mini = pal.concat(["#ffffff", "#111111"]).join(",");
+  if (this._mini !== mini){ this._mini = mini; qa(".dl-mini", this.root).forEach(function(m){ var k = m.getAttribute("data-for"); m.innerHTML = pal.concat(["#ffffff", "#111111"]).map(function(x){ return '<button type="button" data-pickc="' + k + '" data-c="' + x + '" style="background:' + x + '" aria-label="Use ' + x + ' as the ' + (k === "fg" ? "text color" : "background") + '"></button>'; }).join(""); }); }
 };
-Color.contrastUI = function(){
+/* the contrast checker. inUpdate: called from update(), which simulates afterwards anyway */
+Color.contrastUI = function(inUpdate){
   var fg = ST.fg, bg = ST.bg, r = contrast(fg, bg);
   $("c-fgc").value = fg; $("c-bgc").value = bg; if (document.activeElement !== $("c-fgt")) $("c-fgt").value = fg; if (document.activeElement !== $("c-bgt")) $("c-bgt").value = bg;
   var sm = $("c-sample"); sm.style.color = fg; sm.style.background = bg;
@@ -1025,9 +1051,13 @@ Color.contrastUI = function(){
   var fx = "";
   [[4.5, "AA"], [7, "AAA"]].forEach(function(t){ if (r >= t[0]) return; var n = nearestPass(fg, bg, t[0]); if (!n) return; fx += '<div class="dl-fix"><span class="dl-fixsw" style="background:' + bg + ';color:' + n + '">Aa</span><span class="small">Closest text color that passes <b>' + t[1] + '</b>: <code>' + n + '</code> (' + r2(contrast(n, bg)) + ' : 1)</span><button type="button" class="btn small" data-fix="' + n + '">Use it</button></div>'; });
   $("c-fix").innerHTML = fx || '<p class="small dl-good">✓ This pair passes every level for text.</p>';
-  this.simUI();
+  /* screen readers hear the result once the colors stop changing, not at every step of a slider or picker */
+  var say = "Contrast " + r2(r) + " to 1. " + (r >= 7 ? "Passes every level for text." : r >= 4.5 ? "Passes AA for all text; AAA needs 7 to 1." : r >= 3 ? "Passes AA for large text only; normal text needs 4.5 to 1." : "Too low for any text: it needs at least 3 to 1.");
+  clearTimeout(this.sayT); this.sayT = setTimeout(function(){ var lv = $("c-live"); if (lv && lv.textContent !== say) lv.textContent = say; }, 700);
+  if (!inUpdate) this.simUI();
 };
-Color.simUI = function(){
+/* photo: the photo is simulated again only when the type of vision or the photo changes (a pixel loop, too slow for every drag step) */
+Color.simUI = function(photo){
   if (!ST) return; var t = ST.sim || "none", pal = paletteOf(ST);
   qa("[data-sim]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-sim") === t)); });
   var info = SIMS.filter(function(s){ return s[0] === t; })[0] || SIMS[0];
@@ -1037,24 +1067,22 @@ Color.simUI = function(){
   $("c-simB").innerHTML = pal.map(function(c){ return '<span style="background:' + simHex(c, t) + '"></span>'; }).join("");
   var s = $("c-simsample"); s.style.color = simHex(ST.fg, t); s.style.background = simHex(ST.bg, t);
   var ph = $("c-simph");
-  if (this.photoImg){ ph.hidden = t === "none"; if (t !== "none"){ var src = $("c-phc"); ph.width = src.width; ph.height = src.height; var x = ph.getContext("2d"); x.drawImage(src, 0, 0); try { var im = x.getImageData(0, 0, ph.width, ph.height), d = im.data; for (var i = 0; i < d.length; i += 4){ var q = simulate([d[i], d[i + 1], d[i + 2]], t); d[i] = q[0]; d[i + 1] = q[1]; d[i + 2] = q[2]; } x.putImageData(im, 0, 0); } catch(e){} } }
+  if (this.photoImg && (photo || this._simT !== t)){ this._simT = t; ph.hidden = t === "none"; if (t !== "none"){ var src = $("c-phc"); ph.width = src.width; ph.height = src.height; var x = ph.getContext("2d"); x.drawImage(src, 0, 0); try { var im = x.getImageData(0, 0, ph.width, ph.height), d = im.data; for (var i = 0; i < d.length; i += 4){ var q = simulate([d[i], d[i + 1], d[i + 2]], t); d[i] = q[0]; d[i + 1] = q[1]; d[i + 2] = q[2]; } x.putImageData(im, 0, 0); } catch(e){} } }
 };
 Color.saved = function(){
   var box = $("c-saved"); if (!box) return; var P = lst().palettes;
   box.innerHTML = P.length ? '<div class="sub">Saved palettes</div><ul class="dl-pals">' + P.map(function(p, i){ return '<li><button type="button" class="dl-pal" data-loadpal="' + i + '" aria-label="Load saved palette ' + (i + 1) + '">' + p.colors.map(function(c){ return '<span style="background:' + c + '"></span>'; }).join("") + '</button><button type="button" class="dl-x" data-delpal="' + i + '" aria-label="Delete saved palette ' + (i + 1) + '">×</button></li>'; }).join("") + '</ul>' : '';
 };
 Color.photo = function(file, K){
-  var self = this, url = URL.createObjectURL(file), img = new Image();
-  img.onload = function(){
-    var c = $("c-phc"), mx = 640, s = Math.min(1, mx / Math.max(img.width, img.height)); c.width = Math.max(1, Math.round(img.width * s)); c.height = Math.max(1, Math.round(img.height * s));
-    var x = c.getContext("2d"); x.drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+  var self = this;
+  readImage(file, function(img){
+    var c = $("c-phc"); if (!c) return; var mx = 640, s = Math.min(1, mx / Math.max(img.width, img.height)); c.width = Math.max(1, Math.round(img.width * s)); c.height = Math.max(1, Math.round(img.height * s));
+    var x = c.getContext("2d"); x.drawImage(img, 0, 0, c.width, c.height);
     var t = mkCanvas(Math.max(1, Math.round(c.width * 96 / Math.max(c.width, c.height))), Math.max(1, Math.round(c.height * 96 / Math.max(c.width, c.height)))), tx = t.getContext("2d"); tx.drawImage(c, 0, 0, t.width, t.height);
     var d; try { d = tx.getImageData(0, 0, t.width, t.height).data; } catch(e){ toast("This photo couldn’t be read."); return; }
     var px = []; for (var i = 0; i < d.length; i += 4) if (d[i + 3] > 128) px.push([d[i], d[i + 1], d[i + 2]]);
-    self.photoPx = px; self.photoImg = true; $("c-photo").hidden = false; self.runK(K); self.simUI();
-  };
-  img.onerror = function(){ URL.revokeObjectURL(url); toast("That file couldn’t be opened as an image."); };
-  img.src = url;
+    self.photoPx = px; self.photoImg = true; $("c-photo").hidden = false; self.runK(K); self.simUI(true);
+  });
 };
 Color.runK = function(K){ var self = this; $("c-phsw").innerHTML = '<span class="small muted">Finding colors…</span>'; setTimeout(function(){ self.photoCols = kmeans(self.photoPx, K); $("c-phsw").innerHTML = self.photoCols.map(function(c, i){ return '<span style="background:' + c + ';--i:' + i + '" title="' + c + '"></span>'; }).join(""); if (!reduced()){ var b = $("c-phsw"); b.classList.remove("dl-pop"); void b.offsetWidth; b.classList.add("dl-pop"); } }, 30); };
 /* the PNG: palette, codes and the contrast pair */
@@ -1072,7 +1100,7 @@ Color.card = function(st, scale, fitW, aspect){
   var y0 = sim ? 590 : 510, r = contrast(st.fg, st.bg);
   x.fillStyle = st.bg; rrect(x, 60, y0, W - 120, 150, 22); x.fill(); x.strokeStyle = "rgba(0,0,0,.12)"; x.lineWidth = 2; x.stroke();
   x.fillStyle = st.fg; x.font = "800 40px " + UIFONT; x.fillText("Aa  Text on background", 92, y0 + 68);
-  x.font = "400 24px " + BODYFONT; x.fillText(st.fg.toUpperCase() + " on " + st.bg.toUpperCase() + " · " + ratioTxt(r) + " : 1 · " + (r >= 7 ? "AAA" : r >= 4.5 ? "AA" : r >= 3 ? "AA for large text only" : "fails WCAG for text"), 92, y0 + 112);
+  x.font = "400 24px " + BODYFONT; x.fillText(st.fg.toUpperCase() + " on " + st.bg.toUpperCase() + " · " + ratioTxt(r) + " : 1 · " + (r >= 7 ? "AAA" : r >= 4.5 ? "AA" : r >= 3 ? "AA for large text only" : "too low for text"), 92, y0 + 112);
   x.setTransform(1, 0, 0, 1, 0, 0);
   return c;
 };
@@ -1092,7 +1120,7 @@ var SAMPLES = {
    BODYNOTE adds what goes wrong when a face that is poor for paragraphs is chosen as the body. */
 var PAIRNOTE = {
   "ebgaramond|ebgaramond":["good", "One family for both. EB Garamond has weights from 400 to 800 and a true italic, so headings can stand out by size and weight alone. Warm, bookish and very safe."],
-  "baskervville|baskervville":["good", "One family for both. Baskervville’s crisp thick–thin contrast looks sharp in large headings. It has only 400–700 and no italic here, so make headings clearly bigger."],
+  "baskervville|baskervville":["good", "One family for both. Baskervville’s crisp thick–thin contrast looks sharp in large headings. It has only 400–700 (with a true italic), so make headings clearly bigger."],
   "bodoni|bodoni":["care", "Bodoni Moda headings look elegant, but at body sizes its hairlines get so thin that paragraphs sparkle and tire the eye. Keep it for headings and choose a calmer face for the body."],
   "zillaslab|zillaslab":["good", "One family for both: sturdy, friendly, and its slab serifs hold up well at small sizes. There are only two weights (400 and 700), so make headings much bigger than the text."],
   "jost|jost":["good", "One family for both: clean and modern, with weights from 300 to 900 for hierarchy. Its round geometric letters are less easy to read in long paragraphs than a humanist sans, so it suits short texts best."],
@@ -1237,7 +1265,7 @@ function lhMin(px){ return px >= 32 ? 1.0 : px <= 20 ? 1.3 : Math.round((1.3 - (
 DL.lhMin = lhMin;
 var Type = {id:"type"};
 Type.init = function(){ var p = lst().pair || {}; return {sec:"tester", font:"opensans", weight:400, size:20, lh:1.5, measure:560, track:0, align:"left", script:"en", text:"", head:p.head || "bodoni", body:p.body || "opensans", ratio:1.25, base:18, ana:"ebgaramond", part:"baseline"}; };
-function fontOpts(sel, list){ var g = {}; (list || LATIN).forEach(function(f){ (g[f.cls] = g[f.cls] || []).push(f); }); return (list || LATIN).map(function(f){ return '<option value="' + f.id + '"' + (f.id === sel ? ' selected' : '') + '>' + esc(f.name) + ' · ' + esc(f.cls) + '</option>'; }).join(""); }
+function fontOpts(sel, list){ return (list || LATIN).map(function(f){ return '<option value="' + f.id + '"' + (f.id === sel ? ' selected' : '') + '>' + esc(f.name) + ' · ' + esc(f.cls) + '</option>'; }).join(""); }
 Type.mount = function(root){
   var self = this; self.root = root;
   root.innerHTML = '<div class="dl-chips dl-secs" role="group" aria-label="Type Studio sections">' + [["tester", "Type tester"], ["anatomy", "Anatomy"], ["pair", "Pairing bench"], ["scale", "Hierarchy"]].map(function(s){ return '<button type="button" data-sec="' + s[0] + '" aria-pressed="false">' + s[1] + '</button>'; }).join("") + '</div>' +
@@ -1284,7 +1312,7 @@ Type.mount = function(root){
   qa("[data-sec]", root).forEach(function(b){ b.onclick = function(){ ST.sec = b.getAttribute("data-sec"); self.update(); commit(); }; });
   qa("[data-script]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-script"); ST.script = k; if (SAMPLES[k].font) ST.font = SAMPLES[k].font; else if (FONT[ST.font].script) ST.font = "opensans"; ST.text = ""; self.update(); commit(); }; });
   $("t-fonts").addEventListener("click", function(e){ var b = e.target.closest("[data-font]"); if (!b) return; ST.font = b.getAttribute("data-font"); ST.weight = fw(ST.font, ST.weight); self.update(); commit(); });
-  function sl(id, k, fmt){ var el = $(id); el.oninput = function(){ ST[k] = +el.value; self.update(); }; el.onchange = commit; }
+  function sl(id, k){ var el = $(id); el.oninput = function(){ ST[k] = +el.value; self.update(); }; el.onchange = commit; }
   sl("t-size", "size"); sl("t-lh", "lh"); sl("t-meas", "measure"); sl("t-track", "track"); sl("t-weight", "weight"); sl("t-base", "base");
   qa("[data-align]", root).forEach(function(b){ b.onclick = function(){ ST.align = b.getAttribute("data-align"); self.update(); commit(); }; });
   qa("[data-unit]", root).forEach(function(b){ b.onclick = function(){ setUnit(b.getAttribute("data-unit")); self.update(); commit(); }; });
@@ -1778,7 +1806,7 @@ Layout.mount = function(root){
       '<div class="dl-viewbar" role="group" aria-label="View">' +
         [["grid", "Grid"], ["snap", "Snap"], ["base", "Baseline"], ["thirds", "Thirds"], ["print", "Bleed and trim"], ["safe", "Safe area"], ["frame", "Device frame"], ["squint", "Squint test"]].map(function(v){ return '<button type="button" class="dl-vb dl-onoff" data-view="' + v[0] + '" aria-pressed="false"><span class="dl-vbk" aria-hidden="true"></span><span><span class="dl-vbn">' + v[1] + '</span><span class="dl-vbs" aria-hidden="true">: off</span></span></button>'; }).join("") +
       '</div>' +
-      '<div class="dl-mat" id="l-mat"><div class="dl-frame" id="l-frame"><div class="dl-browserbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="dl-page" id="l-page"><canvas id="l-cv" role="img" aria-label="Your design"></canvas><canvas id="l-ov" aria-hidden="true"></canvas><div class="dl-selbox" id="l-sel" hidden><span class="dl-hdl r" data-h="r" aria-hidden="true"></span><span class="dl-hdl b" data-h="b" aria-hidden="true"></span><span class="dl-hdl br" data-h="br" aria-hidden="true"></span><span class="dl-rotstem" aria-hidden="true"></span><span class="dl-hdl rot" data-h="rot" aria-hidden="true" title="Drag to rotate"></span></div></div></div></div>' +
+      '<div class="dl-mat" id="l-mat"><div class="dl-frame" id="l-frame"><div class="dl-browserbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="dl-page" id="l-page"><canvas id="l-cv" role="img" aria-label="Your design"></canvas><canvas id="l-ov" aria-hidden="true"></canvas><div class="dl-kb" id="l-kb" role="group" aria-label="Blocks on the page"></div><span class="sr-only" id="l-kbhelp">Arrow keys move it; hold Shift for bigger steps. The [ and ] keys turn it. Enter opens its settings. Delete removes it. Escape lets go of it.</span><div class="dl-selbox" id="l-sel" hidden><span class="dl-hdl r" data-h="r" aria-hidden="true"></span><span class="dl-hdl b" data-h="b" aria-hidden="true"></span><span class="dl-hdl br" data-h="br" aria-hidden="true"></span><span class="dl-rotstem" aria-hidden="true"></span><span class="dl-hdl rot" data-h="rot" aria-hidden="true" title="Drag to rotate"></span></div></div></div></div>' +
       '<div class="dl-zoom" role="group" aria-label="Zoom"><span class="small">Zoom</span><button type="button" class="btn small" data-zoom="out" aria-label="Zoom out">−</button><output id="l-zo" aria-live="polite">100%</output><button type="button" class="btn small" data-zoom="in" aria-label="Zoom in">+</button><button type="button" class="btn small" data-zoom="fit">Fit</button></div>' +
       '<p class="dl-olap" id="l-olap" role="status" hidden></p>' +
       '<p class="small muted dl-hint" id="l-hint"></p>' +
@@ -1796,6 +1824,9 @@ Layout.mount = function(root){
     if (k === "fit") z = 1; else if (k === "in"){ for (i = 0; i < Z.length && Z[i] <= z + 0.001; i++); z = Z[Math.min(i, Z.length - 1)]; } else { for (i = Z.length - 1; i >= 0 && Z[i] >= z - 0.001; i--); z = Z[Math.max(i, 0)]; }
     self.setZoom(z); }; });
   this.bindStage(); this.bindZoom();
+  var kb = $("l-kb");
+  kb.addEventListener("focusin", function(e){ var k = e.target.closest("[data-kb]"); if (!k || !ST) return; var id = k.getAttribute("data-kb"); if (self.sel !== id){ self.sel = id; self.selUI(); self.inspector(); self.blocksUI(); } });
+  kb.addEventListener("click", function(e){ var k = e.target.closest("[data-kb]"); if (k) self.openSettings(k.getAttribute("data-kb")); });
   this.ro = function(){ clearTimeout(self.rt); self.rt = setTimeout(function(){ self.fit(); self.draw(); }, 80); }; window.addEventListener("resize", this.ro);
   this.kd = function(e){ self.key(e); }; document.addEventListener("keydown", this.kd);
   /* on a phone the Crop settings sit far below the page: a copy of the selected photo and what is around it stays at the top while they are on screen */
@@ -1858,7 +1889,7 @@ Layout.viewUI = function(){
   var fr = $("l-frame"); fr.className = "dl-frame" + (f.screen && v.frame ? " " + f.screen : "");
   $("l-page").classList.toggle("bleed", !!(f.print && v.print));
   $("l-cv").style.filter = v.squint ? "blur(" + Math.max(3, Math.round(this.scale * Math.min(ST.doc.w, ST.doc.h) / 70)) + "px)" : "";
-  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && (v.print || v.safe) ? (v.print ? "Red band: bleed, printed past the edge and cut off. Red dashed line: the trim (the cut). " : "") + (v.safe ? "Green dashed line: the safe area. Keep words and key pictures inside it; the shaded edge may be trimmed off." : "Turn on Safe area for the green safe line.") : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: choose a block under Layers, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to rotate it by 15°.";
+  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && (v.print || v.safe) ? (v.print ? "Red band: bleed, printed past the edge and cut off. Red dashed line: the trim (the cut). " : "") + (v.safe ? "Green dashed line: the safe area. Keep words and key pictures inside it; the shaded edge may be trimmed off." : "Turn on Safe area for the green safe line.") : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: press Tab until a block on the page has an outline, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to turn it by 15°.";
 };
 Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
@@ -1872,16 +1903,37 @@ Layout.fit = function(){
   ["l-cv", "l-ov"].forEach(function(id){ var c = $(id); c.width = Math.round(cw * dpr); c.height = Math.round(ch * dpr); c.style.width = cw + "px"; c.style.height = ch + "px"; });
   this.dpr = dpr;
 };
-Layout.draw = function(){
+/* guides: the pink snap lines while a block is dragged */
+Layout.draw = function(guides){
   if (!ST || CUR !== this || !$("l-cv") || !ST.doc) return; var self = this;
   if (Math.round(ST.doc.w * this.scale) !== $("l-page").clientWidth) this.fit();
   var cv = $("l-cv"), x = cv.getContext("2d"), s = this.scale * this.dpr;
   x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
   var doc = ST.doc, disp = this.disp;
-  if (Object.keys(disp).length){ doc = JSON.parse(JSON.stringify(ST.doc)); doc.blocks.forEach(function(b){ var q = disp[b.id]; if (q){ b.x = q.x; b.y = q.y; } }); }
+  /* while a block eases toward its snapped place, it is drawn from a copy at its eased position (only the moving blocks are copied) */
+  if (Object.keys(disp).length){ doc = shallow(ST.doc); doc.blocks = ST.doc.blocks.map(function(b){ var q = disp[b.id]; if (!q) return b; var c = shallow(b); c.x = q.x; c.y = q.y; return c; }); }
   drawDoc(x, doc, s, {redraw:function(){ self.draw(); }, over:this.over || (this.over = {})});
-  if (doc !== ST.doc) ST.doc.blocks.forEach(function(b, i){ if (b.kind === "text") b.h = doc.blocks[i].h; });
-  this.overlay(); this.selUI(); this.peekUI(true);
+  if (doc !== ST.doc) ST.doc.blocks.forEach(function(b, i){ if (b.kind === "text" && doc.blocks[i] !== b) b.h = doc.blocks[i].h; });
+  this.overlay(guides); this.selUI(); this.peekUI(true); this.blocksUI();
+};
+function shallow(o){ var c = {}; for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) c[k] = o[k]; return c; }
+/* the keyboard's way onto the page: one invisible button over each block, in reading order (top to bottom, then left to right).
+   Tab reaches them; the focused one is outlined and selected, so arrow keys, [ ] and Delete act on it (Layout.key), and Enter
+   opens its settings. Screen readers hear each block's kind and name. Pointer events pass through them to the canvas. */
+Layout.blocksUI = function(){
+  var kb = $("l-kb"); if (!kb || !ST || !ST.doc) return; var self = this, s = this.scale || 1, bl = ST.doc.blocks || [];
+  var list = bl.map(function(b, i){ return {b:b, i:i, r:bbox(b)}; }).sort(function(p, q){ return (Math.round(p.r.y) - Math.round(q.r.y)) || (p.r.x - q.r.x) || (p.i - q.i); });
+  var names = list.map(function(p, n){ var b = p.b; return KINDNAME[b.kind] + " " + (n + 1) + " of " + list.length + ": " + layerName(b) + (gone(b) ? " (hidden)" : ""); });
+  var skey = list.map(function(p, n){ return p.b.id + "\u0001" + names[n]; }).join("\u0002");
+  if (skey !== this._kbs || kb.children.length !== list.length){
+    var had = document.activeElement && kb.contains(document.activeElement) ? document.activeElement.getAttribute("data-kb") : null;
+    this._kbs = skey;
+    kb.innerHTML = list.map(function(p, n){ return '<button type="button" class="dl-kbb" data-kb="' + p.b.id + '" aria-describedby="l-kbhelp" aria-label="' + esc(names[n]) + '"></button>'; }).join("");
+    if (had){ var f = kb.querySelector('[data-kb="' + had + '"]'); if (f) try { f.focus({preventScroll:true}); } catch(e){} }
+  }
+  qa(".dl-kbb", kb).forEach(function(el, n){ var b = list[n].b, h = bh(b), st = el.style, a = rotOf(b);
+    st.left = b.x * s + "px"; st.top = b.y * s + "px"; st.width = Math.max(6, b.w * s) + "px"; st.height = Math.max(6, h * s) + "px"; st.transform = a ? "rotate(" + a + "deg)" : "";
+    el.setAttribute("aria-pressed", String(b.id === self.sel)); });
 };
 Layout.overlay = function(guides){
   var ov = $("l-ov"), x = ov.getContext("2d"), s = this.scale * this.dpr, d = ST.doc, v = this.view, f = FORMATS[d.fmt] || {};
@@ -1955,20 +2007,32 @@ Layout.bindStage = function(){
   var lastTap = {t:0, x:0, y:0};
   /* on touch screens, stop the page scrolling only when the finger starts on a block or a handle */
   page.addEventListener("touchstart", function(e){ var t = e.touches[0]; if (!t) return; if (e.target.closest(".dl-hdl") || hit(pt(t))) e.preventDefault(); }, {passive:false});
+  /* a pen (Surface, iPad) pans the page like a finger, and it sends no touchstart to stop that. A pen hovers before it
+     touches, so while one is over the page it turns panning off (CSS .pen); fingers still scroll past empty parts of the page */
+  function penNear(e){ if (e.pointerType === "pen") page.classList.add("pen"); }
+  page.addEventListener("pointerover", penNear);
+  page.addEventListener("pointerleave", function(e){ if (e.pointerType === "pen" && !drag) page.classList.remove("pen"); });
   page.addEventListener("pointerdown", function(e){
+    penNear(e);
     if (!ST || e.button > 0) return;
     var p = pt(e), h = e.target.closest(".dl-hdl"), b = h ? self.find(self.sel) : pick(p);
     if (!b){ self.sel = null; self.selUI(); self.inspector(); return; }
     var wasSel = self.sel === b.id;
     if (!wasSel){ self.sel = b.id; self.inspector(); }
+    /* a mouse or pen click puts keyboard focus on the block too, so arrow keys and Delete work on it next */
+    if (e.pointerType !== "touch"){ self.blocksUI(); var kbb = $("l-kb") && $("l-kb").querySelector('[data-kb="' + b.id + '"]'); if (kbb && document.activeElement !== kbb) try { kbb.focus({preventScroll:true}); } catch(x){} }
     var pan = !h && wasSel && self.panPhoto && b.kind === "image" && /^photo:/.test(b.src || "") && imgFor(b.src);
     if (pan){ var pb = photoBox(b, pan); drag = {id:b.id, mode:"pan", p0:p, pb:pb, px0:b.px == null ? 50 : +b.px, py0:b.py == null ? 50 : +b.py, rot:rotOf(b), moved:false, pt:p, kids:[]}; try { page.setPointerCapture(e.pointerId); } catch(x){} e.preventDefault(); return; }
     var kids = !h ? movers(b).map(function(k){ return {id:k.id, x:k.x, y:k.y}; }) : [];
     drag = {id:b.id, mode:h ? h.getAttribute("data-h") : "move", p0:p, b0:{x:b.x, y:b.y, w:b.w, h:b.h || 10, rot:rotOf(b)}, moved:false, shift:e.shiftKey, wasSel:wasSel, kids:kids, pt:p};
     try { page.setPointerCapture(e.pointerId); } catch(x){} self.selUI(); e.preventDefault();
   });
-  page.addEventListener("pointermove", function(e){
-    if (!drag) return; var b = self.find(drag.id); if (!b) return;
+  /* a pen or a fast mouse sends many moves per frame: only the newest one is worked out, once per frame */
+  var mvE = null, mvF = 0;
+  function flushMove(){ mvF = 0; var e = mvE; mvE = null; if (e && drag) move(e); }
+  page.addEventListener("pointermove", function(e){ if (!drag) return; mvE = {clientX:e.clientX, clientY:e.clientY, shiftKey:e.shiftKey}; if (!mvF) mvF = requestAnimationFrame(flushMove); });
+  function move(e){
+    var b = self.find(drag.id); if (!b) return;
     var p = pt(e), dx = p.x - drag.p0.x, dy = p.y - drag.p0.y; if (!drag.moved && Math.abs(dx) + Math.abs(dy) < 2 / self.scale) return; drag.moved = true;
     if (drag.mode === "pan"){
       var ra0 = drag.rot * Math.PI / 180, ldx0 = dx * Math.cos(ra0) + dy * Math.sin(ra0), ldy0 = -dx * Math.sin(ra0) + dy * Math.cos(ra0), ex0 = b.w - drag.pb.w, ey0 = b.h - drag.pb.h;
@@ -2013,8 +2077,9 @@ Layout.bindStage = function(){
         var ncx = tlx - ((-b.w / 2) * c - (-hh / 2) * sn2), ncy = tly - ((-b.w / 2) * sn2 + (-hh / 2) * c); b.x = r1(ncx - b.w / 2); b.y = r1(ncy - hh / 2); }
     }
     self.animTo(b, guides);
-  });
+  }
   function end(){
+    if (mvF){ cancelAnimationFrame(mvF); flushMove(); }
     if (!drag) return; var d0 = drag, moved = drag.moved; drag = null; self.lastSnap = false; self.disp = {}; self.draw(); self.overlay();
     if (moved){ commit(); self.inspector(true); lastTap.t = 0; return; }
     /* a tap without a drag: a second tap on a button or bar selects its words; a double-tap also opens the Words box */
@@ -2025,9 +2090,11 @@ Layout.bindStage = function(){
     if (dbl && b && b.kind === "text"){ self.editText(b.id); return; }
     self.tapHint();
   }
-  page.addEventListener("pointerup", end); page.addEventListener("pointercancel", end);
+  /* the browser took the gesture over (it began to scroll or zoom): the block goes back where it was */
+  page.addEventListener("pointerup", end); page.addEventListener("pointercancel", function(){ if (self.cancelDrag) self.cancelDrag(); });
+  page.addEventListener("lostpointercapture", end);
   /* a second finger means a pinch: put the block back and stop the drag */
-  self.cancelDrag = function(){ if (!drag) return; if (drag.mode === "pan"){ var pb0 = self.find(drag.id); if (pb0){ pb0.px = drag.px0; pb0.py = drag.py0; } drag = null; self.draw(); return; } drag.kids.forEach(function(k){ var t = self.find(k.id); if (t){ t.x = k.x; t.y = k.y; } }); var b = self.find(drag.id); if (b){ b.x = drag.b0.x; b.y = drag.b0.y; b.w = drag.b0.w; if (b.kind !== "text") b.h = drag.b0.h; if (drag.b0.rot) b.rot = drag.b0.rot; else delete b.rot; } drag = null; self.disp = {}; self.draw(); };
+  self.cancelDrag = function(){ if (mvF){ cancelAnimationFrame(mvF); mvF = 0; mvE = null; } if (!drag) return; self.lastSnap = false; if (drag.mode === "pan"){ var pb0 = self.find(drag.id); if (pb0){ pb0.px = drag.px0; pb0.py = drag.py0; } drag = null; self.draw(); return; } drag.kids.forEach(function(k){ var t = self.find(k.id); if (t){ t.x = k.x; t.y = k.y; } }); var b = self.find(drag.id); if (b){ b.x = drag.b0.x; b.y = drag.b0.y; b.w = drag.b0.w; if (b.kind !== "text") b.h = drag.b0.h; if (drag.b0.rot) b.rot = drag.b0.rot; else delete b.rot; } drag = null; self.disp = {}; self.draw(); };
   page.addEventListener("dblclick", function(e){ var b = hit(pt(e)); if (b && b.kind === "text") self.editText(b.id); });
 };
 /* select a text block and put the cursor in its Words box */
@@ -2039,7 +2106,7 @@ Layout.editText = function(id){
 /* smooth snapping: the drawn block eases toward its (snapped) position */
 Layout.animTo = function(b, guides){
   var self = this;
-  if (reduced()){ self.disp = {}; self.draw(); self.overlay(guides); return; }
+  if (reduced()){ self.disp = {}; self.draw(guides); return; }
   var q = self.disp[b.id] || (self.disp[b.id] = {x:b.x, y:b.y});
   self.guides = guides;
   if (self.raf) return;
@@ -2047,20 +2114,26 @@ Layout.animTo = function(b, guides){
     var bb = self.find(b.id), q2 = self.disp[b.id]; if (!bb || !q2){ self.raf = null; return; }
     q2.x += (bb.x - q2.x) * 0.5; q2.y += (bb.y - q2.y) * 0.5;
     if (Math.abs(bb.x - q2.x) < 0.3 && Math.abs(bb.y - q2.y) < 0.3){ q2.x = bb.x; q2.y = bb.y; }
-    self.draw(); self.overlay(self.guides);
+    self.draw(self.guides);
     if (q2.x !== bb.x || q2.y !== bb.y) self.raf = requestAnimationFrame(step); else self.raf = null;
   })();
 };
 Layout.key = function(e){
-  if (!this.sel || !ST) return; var t = e.target, tag = t && t.tagName;
+  if (!ST || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return; var t = e.target, tag = t && t.tagName;
+  /* the keyboard is on a block that Esc let go of: a key that acts on a block selects it again */
+  var kb0 = t && t.closest && t.closest("[data-kb]");
+  if (kb0 && this.sel !== kb0.getAttribute("data-kb") && /^(Arrow|Delete|Backspace|\[|\]|\{|\})/.test(e.key)){ this.sel = kb0.getAttribute("data-kb"); this.selUI(); this.inspector(); this.blocksUI(); }
+  if (!this.sel) return;
   if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
+  /* Delete and Backspace remove a block only when the keyboard is on the page or in Layers, never from some other button */
+  var onStage = !t || t === document.body || !!(t.closest && (t.closest("#l-page") || t.closest("[data-layer]")));
   if (!$("l-page") || !document.body.contains($("l-page"))) return;
   var b = this.find(this.sel); if (!b) return; var st = e.shiftKey ? 10 : 1;
   if (/^Arrow/.test(e.key) && movers(b).length){ var ddx = e.key === "ArrowLeft" ? -st : e.key === "ArrowRight" ? st : 0, ddy = e.key === "ArrowUp" ? -st : e.key === "ArrowDown" ? st : 0; movers(b).forEach(function(t){ t.x += ddx; t.y += ddy; }); }
   if (e.key === "ArrowLeft") b.x -= st; else if (e.key === "ArrowRight") b.x += st; else if (e.key === "ArrowUp") b.y -= st; else if (e.key === "ArrowDown") b.y += st;
   else if (e.key === "[" || e.key === "]" || e.key === "{" || e.key === "}"){ var stp = e.shiftKey ? 1 : 15, dir = e.key === "]" || e.key === "}" ? 1 : -1, cur = rotOf(b); b.rot = snapAngle(e.shiftKey ? cur + dir : (Math.round(cur / 15) * 15 === cur ? cur + dir * 15 : (dir > 0 ? Math.ceil(cur / 15) : Math.floor(cur / 15)) * 15), stp); if (!b.rot) delete b.rot; this.rotUI(); }
-  else if (e.key === "Delete" || e.key === "Backspace"){ e.preventDefault(); this.remove(); return; }
-  else if (e.key === "Escape"){ this.sel = null; this.selUI(); this.inspector(); return; }
+  else if (e.key === "Delete" || e.key === "Backspace"){ if (!onStage) return; e.preventDefault(); var kf = t && t.closest && t.closest("[data-kb]"); this.remove(); if (kf){ var nx = $("l-kb") && $("l-kb").querySelector(".dl-kbb"); if (nx) try { nx.focus({preventScroll:true}); } catch(x){} } return; }
+  else if (e.key === "Escape"){ this.sel = null; this.selUI(); this.inspector(); this.blocksUI(); return; }
   else return;
   e.preventDefault(); this.draw(); var self = this; clearTimeout(this.kt); this.kt = setTimeout(function(){ commit(); self.inspector(true); }, 350);
 };
@@ -2071,7 +2144,15 @@ Layout.tapHint = function(){
   var below = ins.getBoundingClientRect().top > window.innerHeight - 40;
   if (!below){ this.viewUI(); return; }
   h.innerHTML = 'Selected: ' + KINDNAME[b.kind].toLowerCase() + '. <button type="button" class="btn small" id="l-jump">Edit it ↓</button>';
-  $("l-jump").onclick = function(){ ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); var f = ins.querySelector("textarea") || ins.querySelector("button[data-pat], button[data-shape], button[data-icon]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400); };
+  var self = this; $("l-jump").onclick = function(){ self.openSettings(b.id); };
+};
+/* Edit it ↓, or Enter on a block: scroll to its settings and put the keyboard on the first one (the Words box for text) */
+Layout.openSettings = function(id){
+  var b = this.find(id), ins = $("l-insp"); if (!b || !ins) return;
+  if (b.kind === "text"){ this.editText(id); return; }
+  if (this.sel !== id){ this.sel = id; this.selUI(); this.inspector(); }
+  ins.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"});
+  var f = ins.querySelector("button[data-pat], button[data-shape], button[data-icon]") || ins.querySelector("button"); if (f) setTimeout(function(){ try { f.focus({preventScroll:true}); } catch(e){} }, reduced() ? 0 : 400);
 };
 /* where a new block goes: the first free spot, scanning down the page from the top margin (left column first, then the
    other columns), where it overlaps nothing but page-sized backgrounds and keeps a gutter from its neighbors. If no spot is
@@ -2113,18 +2194,17 @@ Layout.add = function(kind){
   needFonts(this.fontList()).then(this.draw.bind(this));
 };
 Layout.addPhoto = function(file, into){
-  var self = this, url = URL.createObjectURL(file), img = new Image();
-  img.onload = function(){
-    var mx = 1600, s = Math.min(1, mx / Math.max(img.width, img.height)), c = mkCanvas(img.width * s, img.height * s); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+  var self = this;
+  readImage(file, function(img){
+    if (!ST || CUR !== self) return;
+    var mx = 1600, s = Math.min(1, mx / Math.max(img.width, img.height)), c = mkCanvas(img.width * s, img.height * s); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
     var data; try { data = c.toDataURL("image/jpeg", 0.85); } catch(e){ toast("This photo couldn’t be read."); return; }
     var id = "p" + Date.now().toString(36); PHOTOS[id] = data;
     var tgt = into && self.find(into);
     if (tgt && tgt.kind === "image"){ tgt.src = "photo:" + id; }
     else { var d = ST.doc, G = gridLines(d), w = Math.min(d.w - 2 * G.m, d.w * 0.6), b = {id:uid(), kind:"image", src:"photo:" + id, x:Math.round(G.m), y:Math.round(G.m), w:Math.round(w), h:Math.round(w * c.height / c.width), radius:0}; d.blocks.push(b); self.sel = b.id; }
     self.draw(); commit(); self.inspector(); toast("Photo added. It stays on this device.");
-  };
-  img.onerror = function(){ URL.revokeObjectURL(url); toast("That file couldn’t be opened as an image."); };
-  img.src = url;
+  });
 };
 /* new shapes and symbols are filled with color 2 of My palette; a line instead gets LINE_T units and a neutral color */
 var LINE_T = 2;
@@ -2227,7 +2307,7 @@ Layout.inspector = function(soft){
         '<p class="small muted dl-itnote">' + (hasItalic(b.font) ? '<i>Italic</i> uses ' + esc(FONT[b.font].name) + '’s own italic letters (a true italic).' : 'Italic: ' + esc(FONT[b.font].name) + ' has no italic file here, so the lab keeps it upright rather than fake a slant. For true italics, choose ' + FONTS.filter(function(f){ return f.it; }).map(function(f){ return f.name; }).join(" or ") + '.') + '</p>' +
         '<p class="small muted dl-itnote">' + (boldW(b.font, b.weight) ? '<b>Bold first line</b> makes the words before the first line break bolder, like a heading that starts a paragraph: type the heading, press Enter, then the paragraph.' : '<b>Bold first line</b>: ' + esc(FONT[b.font].name) + ' has no bolder weight here' + (fw(b.font, b.weight) > 400 ? ' than ' + fw(b.font, b.weight) : '') + '. Choose a lighter Weight or another typeface.') + '</p>' +
         '<div class="dl-fl"><span class="small">Color</span>' + sw("tc", b.color) + '</div>' +
-        '<p class="small dl-cr" id="l-cr"></p>';
+        '<p class="small dl-cr" id="l-cr" aria-live="polite"></p>';
     } else if (b.kind === "image"){
       var cur = (b.src || "").split(":");
       h += '<div class="dl-fl"><span class="small">Placeholder picture</span><div class="dl-pats" role="group" aria-label="Pattern">' + PATTERNS.map(function(p){ return '<button type="button" data-pat="' + p[0] + '" aria-pressed="' + (cur[0] === "gen" && cur[1] === p[0]) + '">' + p[1] + '</button>'; }).join("") + '</div></div>' +
@@ -2249,7 +2329,7 @@ Layout.inspector = function(soft){
         '<div class="dl-sls"><label class="dl-sl"><span>Size</span><input type="range" id="l-isize" min="12" max="' + Math.round(Math.min(d.w, d.h)) + '" step="1" value="' + Math.round(b.w) + '"><output>' + Math.round(b.w) + ' ' + unit + '</output></label></div>' +
         '<label class="small dl-chk"><input type="checkbox" id="l-keep"' + (b.free ? '' : ' checked') + '> Keep proportions</label><p class="small muted dl-keepn">' + (b.free ? 'Off: drag the handles or type Width and Height to stretch the symbol. A stretched logo or symbol looks wrong: use this only to show that mistake.' : 'On: the symbol keeps its shape. Turn it off only to show what a stretched (distorted) symbol looks like.') + '</p>' +
         '<div class="dl-fl"><span class="small">Color</span>' + sw("fc", b.fill) + '</div>' + capRow +
-        '<p class="small dl-cr" id="l-cr"></p>';
+        '<p class="small dl-cr" id="l-cr" aria-live="polite"></p>';
     } else {
       var shp = SHAPE[b.shape] ? b.shape : "rect", mxL = Math.round(Math.max(d.w, d.h) * 1.5), mxT = Math.max(64, Math.round(Math.min(d.w, d.h) * 0.08));
       h += '<div class="dl-fl"><span class="small">Shape</span><div class="dl-shapes" role="group" aria-label="Shape">' + SHAPES.map(function(a){ return '<button type="button" data-shape="' + a[0] + '" aria-pressed="' + (shp === a[0]) + '">' + shapeSVG(a[0]) + '<span>' + a[1] + '</span></button>'; }).join("") + '</div></div>' +
@@ -2532,8 +2612,20 @@ document.addEventListener("keydown", function(e){
   if (tag === "INPUT" && /^(text|number|search)$/.test(t.type) || tag === "TEXTAREA") return;
   if (k === "z" && !e.shiftKey){ e.preventDefault(); undo(); } else if ((k === "z" && e.shiftKey) || k === "y"){ e.preventDefault(); redo(); }
 });
-window.addEventListener("hashchange", function(){ if (ST) saveNow(); render(); });
-window.addEventListener("pagehide", function(){ if (ST) saveNow(); });
+/* Escape closes the panel the keyboard is in (help, Add a color, Compare two versions, Start from a saved version…) and
+   puts the keyboard back on the button that opened it. The name field after ☆ Save handles its own Escape. */
+document.addEventListener("keydown", function(e){
+  if (e.key !== "Escape" || e.defaultPrevented) return; var a = document.activeElement;
+  function inside(id){ var el = $(id); return el && !el.hidden && a && el.contains(a) ? el : null; }
+  function back(id){ var el = $(id); if (el) try { el.focus({preventScroll:true}); } catch(x){} }
+  var hp = $("dl-help");
+  if (hp && hp.open && a && hp.contains(a)){ e.preventDefault(); hp.open = false; back("dl-helpbtn"); return; }
+  if (inside("c-addf")){ e.preventDefault(); $("c-addx").click(); back("c-add"); return; }
+  if (inside("dl-vcmp")){ e.preventDefault(); var s2 = VCMP && (document.querySelector('[data-vcmp="' + VCMP[1] + '"]') || document.querySelector('[data-vcmp="' + VCMP[0] + '"]')); vcmpClose(); if (s2) try { s2.focus({preventScroll:true}); } catch(x){} return; }
+  if (inside("dl-fromgo")){ e.preventDefault(); $("dl-fromno").click(); back("dl-fromsel"); return; }
+});
+window.addEventListener("hashchange", function(){ lsFlush(); if (ST) saveNow(); render(); });
+window.addEventListener("pagehide", function(){ lsFlush(); if (ST) saveNow(); });
 /* the sticky toolbar never covers "Compare two versions" or the before/after wipe: while an open compare panel reaches the
    band where the toolbar sticks, the toolbar lets go and scrolls away with the page (it sticks again once the panel is past) */
 function barGuard(){
