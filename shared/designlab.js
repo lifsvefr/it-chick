@@ -154,6 +154,8 @@ function registerFonts(){
 }
 function fam(id){ var f = FONT[id] || FONT.inter; return '"' + f.fam + '", ' + f.fb; }
 function fw(id, w){ var f = FONT[id] || FONT.inter; return clamp(+w || 400, f.w[0], f.w[1]); }
+/* the weight of a "Bold first line": at least 700 and 200 above the block's own weight, as far as the typeface goes (0: no bolder weight) */
+function boldW(id, w){ var b = fw(id, Math.max(700, (+w || 400) + 200)); return b > fw(id, w) ? b : 0; }
 function needFonts(list){
   if (!document.fonts || !document.fonts.load) return Promise.resolve();
   var seen = {}, ps = [];
@@ -243,8 +245,11 @@ function parseHash(){
   var tool = TOOLS[o.tool] ? o.tool : "", start = o.s && IDRE.test(o.s) ? o.s : "";
   if (!o.task || !IDRE.test(o.task) || o.task === "free") return {task:null, tool:tool, start:start};
   var cmp = o.c && IDRE.test(o.c) ? o.c : /-after$/.test(o.task) ? o.task.replace(/-after$/, "") : "";
-  return {task:{id:o.task, prompt:o.p || "", rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, title:o.t || "", text:o.x || "", textLabel:o.xl || "", compare:cmp !== o.task ? cmp : ""}, tool:tool || "poster", start:start};
+  return {task:{id:o.task, prompt:o.p || "", rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, title:o.t || "", text:o.x || "", textLabel:o.xl || "", compare:cmp !== o.task ? cmp : "", where:place(o.ul), ltitle:clean(o.lt, 120), cwhere:place(o.cw)}, tool:tool || "poster", start:start};
 }
+/* ul / cw: the lesson's place as the learner sees it ("Unit 14 · Lesson 4"), lt: its title (from designLink() in engine.js) */
+function clean(v, n){ return String(v || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, n); }
+function place(v){ v = clean(v, 40); return /^Unit \d+ · Lesson \d+$/.test(v) ? v : ""; }
 function preset(id){ var p = (window.DLAB_PRESETS || []).filter(function(x){ return x.id === id; })[0]; return p ? JSON.parse(JSON.stringify(p.doc)) : null; }
 
 var TASK = null, TOOL = "color", START = "", KEY = "", CUR = null, ST = null, HIST = null, PHOTOS = {}, IMGS = {};
@@ -300,6 +305,7 @@ function render(){
       '<button class="btn small" id="dl-save" aria-label="Save a version">☆ Save<span class="lbl"> version</span></button>' +
       '<button class="btn small" id="dl-helpbtn" aria-controls="dl-help" aria-expanded="false" aria-label="Help: how to use this studio">?<span class="lbl"> Help</span></button>' +
       '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
+      '<div class="dl-vnb" id="dl-vnb" role="group" aria-label="Name the version you saved" hidden></div>' +
     '</div>' +
     '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' + (TIPS[TOOL] ? '<p class="small dl-tip" id="dl-tip">' + TIPS[TOOL] + '</p>' : '') +
       '<p class="small muted">With a keyboard: Tab moves between controls. In the Layout Studio and Poster Desk, choose a block under <b>Layers</b>, then use the arrow keys to move it (Shift for bigger steps).</p></details>' +
@@ -366,15 +372,47 @@ function showFrom(){
     vs.sort(function(a, b){ return b.ts - a.ts; }).forEach(function(v){ if (!groups[v.task]){ groups[v.task] = []; order.push(v.task); } groups[v.task].push(v); });
     var first = [TASK.id, TASK.compare].filter(function(k){ return k && groups[k]; });
     order = first.concat(order.filter(function(k){ return first.indexOf(k) < 0; }));
-    function gname(k){ var t = groups[k][0].title; return k === TASK.id ? "This task" : k === "free" ? "Free studio" : (t ? t + " · " : "") + cmpWhere(k); }
+    function gname(k){ return k === TASK.id ? "This task" : taskLabel(k, groups[k]); }
     var byId = {};
     box.innerHTML = '<label class="dl-fromsel"><span class="small"><b>Start from a saved version…</b></span><select id="dl-fromsel" aria-label="Start from a saved version"><option value="">Choose a version</option>' +
       order.map(function(k){ return '<optgroup label="' + esc(gname(k)) + '">' + groups[k].map(function(v){ byId[v.id] = v; return '<option value="' + v.id + '">' + (v.best ? '★ ' : '') + esc(v.name && String(v.name).trim() || "Version " + (v.n || "")) + ' · ' + esc(whenSec(v.ts)) + '</option>'; }).join("") + '</optgroup>'; }).join("") +
-      '</select></label><p class="small muted">Opens a version you saved here or in an earlier task. It replaces the page you see now; ↶ Undo brings it back.</p>';
+      '</select></label><div class="dl-fromgo" id="dl-fromgo" role="group" aria-label="What to do with this version" hidden></div><p class="small muted">Opens a version you saved here or in an earlier task. <b>Replace this page</b> puts it in place of the page you see now; ' + (family(TOOL) === "doc" ? '<b>Add to this page</b> puts its blocks on this page as one group (a mark on a business card, for example). ' : '') + '↶ Undo goes back.</p>';
     box.hidden = false;
-    $("dl-fromsel").onchange = function(){ var v = byId[+this.value]; this.value = ""; if (!v) return; openVersion(v, (v.task === TASK.id ? "" : gname(v.task) + ": ")); };
+    var sel = $("dl-fromsel"), go = $("dl-fromgo");
+    sel.onchange = function(){ var v = byId[+this.value]; if (!v){ go.hidden = true; go.innerHTML = ""; return; }
+      var where = v.task === TASK.id ? "" : gname(v.task) + ": ";
+      go.innerHTML = '<span class="small"><b>' + esc(vname(v)) + '</b>:</span><button type="button" class="btn small" id="dl-fromrep">Replace this page</button>' + (family(TOOL) === "doc" && v.data.doc ? '<button type="button" class="btn small" id="dl-fromadd">Add to this page</button>' : '') + '<button type="button" class="btn small" id="dl-fromno">Cancel</button>';
+      go.hidden = false;
+      function done(){ sel.value = ""; go.hidden = true; go.innerHTML = ""; }
+      $("dl-fromrep").onclick = function(){ done(); openVersion(v, where); };
+      if ($("dl-fromadd")) $("dl-fromadd").onclick = function(){ done(); addVersion(v, where); };
+      $("dl-fromno").onclick = done;
+    };
   });
 }
+/* "Add to this page": the saved version's blocks (not its page color) go onto this page as one group, scaled down evenly
+   (never stretched) to fit inside the margins, at most half the page's shorter side for a page of another format, and centered */
+function addVersion(v, where){
+  if (!ST || !ST.doc || !v.data || !v.data.doc) return;
+  var src = v.data.doc, bl = (src.blocks || []).filter(function(b){ return !gone(b); });
+  if (!bl.length){ toast(vname(v) + " has no blocks to add."); return; }
+  Object.keys(v.photos || {}).forEach(function(k){ PHOTOS[k] = v.photos[k]; });
+  var d = ST.doc, G = gridLines(d), x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  bl.forEach(function(b){ var r = bbox(b); x0 = Math.min(x0, r.x); y0 = Math.min(y0, r.y); x1 = Math.max(x1, r.x + r.w); y1 = Math.max(y1, r.y + r.h); });
+  var gw = Math.max(1, x1 - x0), gh = Math.max(1, y1 - y0), aw = Math.max(20, d.w - 2 * G.m), ah = Math.max(20, d.h - 2 * G.m);
+  var s = Math.min(1, aw / gw, ah / gh); if (src.fmt !== d.fmt) s = Math.min(s, 0.5 * Math.min(d.w, d.h) / Math.max(gw, gh));
+  var ox = (d.w - gw * s) / 2, oy = (d.h - gh * s) / 2, g = "g" + uid().slice(1), first = null;
+  bl.forEach(function(b0){
+    var b = JSON.parse(JSON.stringify(b0)); b.id = uid(); b.grp = g;
+    b.x = r1(ox + (b.x - x0) * s); b.y = r1(oy + (b.y - y0) * s); b.w = r1(b.w * s);
+    if (b.h != null) b.h = r1(b.h * s); if (b.size != null) b.size = r1(b.size * s); if (b.fh > 0) b.fh = r1(b.fh * s); if (b.thick > 0) b.thick = r1(Math.max(0.5, b.thick * s)); if (b.radius > 0) b.radius = r1(b.radius * s);
+    d.blocks.push(b); if (!first) first = b;
+  });
+  CUR.sel = first.id; CUR.set(ST); commit();
+  toast((where || "") + vname(v) + " added as a group of " + bl.length + ". Drag it to move it all; Undo takes it away.");
+  $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"});
+}
+DL.addVersion = addVersion;
 function openVersion(v, where){
   Object.keys(v.photos || {}).forEach(function(k){ PHOTOS[k] = v.photos[k]; });
   ST = JSON.parse(JSON.stringify(v.data)); CUR.set(ST); commit();
@@ -388,6 +426,7 @@ function thumb(st){ try { var c = CUR.card(st, 0.4, 360); return c.toDataURL("im
 function saveVersion(){
   if (!ST) return;
   var v = {task:TASK ? TASK.id : "free", title:TASK ? TASK.title || "" : "", studio:TOOL, key:KEY, ts:Date.now(), data:JSON.parse(snap()), photos:usedPhotos(ST), thumb:thumb(ST), best:false};
+  if (TASK && TASK.where){ v.where = TASK.where; if (TASK.ltitle) v.ltitle = TASK.ltitle; }
   saveNow();
   /* every version gets its own time (at least a second after the one before, so the list never shows two identical times) and a number */
   versions(v.task).then(function(vs){
@@ -398,10 +437,40 @@ function saveVersion(){
     return putVersion(v);
   }).then(function(){ return prune(v.task, TOOL); }).then(function(){
     var L = lst(), id = TASK ? TASK.id : "free", tk = L.tasks[id] = L.tasks[id] || {}; tk.n = (tk.n || 0) + 1; ICA.save();
-    toast(DB.ok ? "Version saved on this device" : "Version kept until you close this page"); showVersions(); cmpSoon(0); showFrom();
+    toast(DB.ok ? "Version saved on this device" : "Version kept until you close this page"); showVersions(); cmpSoon(0); showFrom(); nameBar(v);
   });
 }
-function fileName(){ var d = new Date(), p = function(n){ return (n < 10 ? "0" : "") + n; }; return "design-lab-" + (TASK ? TASK.id : TOOL) + "-" + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + "-" + p(d.getHours()) + p(d.getMinutes()) + ".png"; }
+/* right after ☆ Save: a quick name field under the toolbar ("Version 3", selected, so typing replaces it). The version is
+   already saved: ✓ OK or Enter keeps the name; Skip, Esc or tapping anywhere else keeps "Version N" (or the typed name). */
+function nameBar(v){
+  var nb = $("dl-vnb"); if (!nb) return; var dflt = "Version " + v.n, done = false;
+  nb.innerHTML = '<label for="dl-vnbi" class="small"><b>✓ Saved.</b> Name it:</label><input type="text" id="dl-vnbi" maxlength="40" spellcheck="false" autocomplete="off" value="' + esc(dflt) + '"><button type="button" class="btn small primary" id="dl-vnbok">OK</button><button type="button" class="btn small" id="dl-vnbskip">Skip</button>';
+  nb.hidden = false;
+  var i = $("dl-vnbi");
+  function close(keep){ if (done) return; done = true; var nm = i.value.replace(/\s+/g, " ").trim().slice(0, 40); nb.hidden = true; nb.innerHTML = "";
+    if (!keep || !nm || nm === dflt || nm === (v.name || "")) return; v.name = nm; VERS.forEach(function(o){ if (o.id === v.id) o.name = nm; });
+    versions(v.task).then(function(vs){ var cur = vs.filter(function(o){ return o.id === v.id; })[0] || v; cur.name = nm; return putVersion(cur); }).then(function(){ showVersions(); showFrom(); toast("Saved as " + nm); }); }
+  $("dl-vnbok").onclick = function(){ close(true); };
+  $("dl-vnbskip").onpointerdown = function(e){ e.preventDefault(); }; $("dl-vnbskip").onclick = function(){ close(false); };
+  $("dl-vnbok").onpointerdown = function(e){ e.preventDefault(); };
+  i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); close(true); } else if (e.key === "Escape"){ e.preventDefault(); close(false); } };
+  i.onblur = function(){ setTimeout(function(){ close(true); }, 0); };
+  try { i.focus({preventScroll:true}); i.select(); } catch(e){}
+}
+DL.nameBar = function(){ return !$("dl-vnb").hidden; };
+/* the PNG's name says what it is: task id, task title (or studio), and the saved version the page matches
+   ("d1u14-l4-s3-Your-turn-poster-v3.png", "…-Before.png"); unsaved changes end in "-draft" */
+function safeName(t){
+  return String(t || "").normalize ? String(t).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/^Version (\d+)$/, "v$1").replace(/[^A-Za-z0-9_\u00C0-\u1FFF\u3040-\uD7FF\uF900-\uFDFF]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48).replace(/-+$/, "")
+    : String(t || "").replace(/[^A-Za-z0-9_]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48);
+}
+function fileName(){
+  var j = ST ? snap() : "", cur = null;
+  for (var i = VERS.length - 1; i >= 0 && j; i--) if (JSON.stringify(VERS[i].data) === j){ cur = VERS[i]; break; }
+  var parts = [TASK ? TASK.id : "design-lab", TASK ? TASK.title : TOOLS[TOOL].name, cur ? vname(cur) : "draft"].map(safeName).filter(Boolean);
+  return parts.join("-") + ".png";
+}
+DL.fileName = fileName;
 function exportBlob(){
   return new Promise(function(res, rej){
     try { var c = CUR.card(ST, 2); if (!c.toBlob){ rej(new Error("no toBlob")); return; } c.toBlob(function(b){ b ? res(b) : rej(new Error("empty")); }, "image/png"); } catch(e){ rej(e); }
@@ -423,10 +492,31 @@ function exportPNG(){
 var VERS = [];
 function vname(v){ return (v.name && String(v.name).trim()) || "Version " + (v.n || VERS.indexOf(v) + 1); }
 DL.vname = vname;
+/* Compare with… also lists versions saved in other tasks (the ones "Start from a saved version…" reaches), grouped by task title */
+var VALL = {}, VWHERE = {};
+function otherTaskGroups(all){
+  var here = TASK ? TASK.id : "free", groups = {}, order = [];
+  all.filter(function(v){ return v.task !== here && v.data && family(v.studio) === family(TOOL); }).sort(function(a, b){ return b.ts - a.ts; })
+    .forEach(function(v){ if (!groups[v.task]){ groups[v.task] = []; order.push(v.task); } groups[v.task].push(v); });
+  var first = TASK && TASK.compare && groups[TASK.compare] ? [TASK.compare] : [];
+  return first.concat(order.filter(function(k){ return first.indexOf(k) < 0; })).map(function(k){ return {task:k, label:taskLabel(k, groups[k]), vs:groups[k]}; });
+}
+/* a group of saved versions: "task title · Unit 14 · Lesson 4: lesson title", from the place the versions were saved with.
+   Versions saved before the lab knew it (no where) fall back to the place read from the task id. */
+function taskLabel(k, vs){
+  if (k === "free") return "Free studio";
+  var t = (vs.filter(function(v){ return v.title; })[0] || {}).title || "", w = vs.filter(function(v){ return v.where; })[0];
+  var where = w ? w.where : TASK && k === TASK.id && TASK.where ? TASK.where : TASK && k === TASK.compare && TASK.cwhere ? TASK.cwhere : "";
+  var lt = w ? w.ltitle || "" : TASK && k === TASK.id ? TASK.ltitle || "" : "";
+  return where ? (t ? t + " · " : "") + where + (lt && lt !== t ? ": " + lt : "") : (t ? t + " · " : "") + cmpWhere(k);
+}
+DL.taskLabel = taskLabel;
 function showVersions(){
   var box = $("dl-vlist"); if (!box) return;
-  return versions(TASK ? TASK.id : "free").then(function(vs){
-    vs = vs.filter(function(v){ return v.studio === TOOL && (TASK || v.key === KEY); }); VERS = vs;
+  return Promise.all([versions(TASK ? TASK.id : "free"), allVersions()]).then(function(r){
+    var vs = r[0].filter(function(v){ return v.studio === TOOL && (TASK || v.key === KEY); }), og = otherTaskGroups(r[1] || []); VERS = vs;
+    VALL = {}; VWHERE = {}; vs.forEach(function(v){ VALL[v.id] = v; }); og.forEach(function(g){ g.vs.forEach(function(v){ VWHERE[v.id] = g.label; VALL[v.id] = v; }); });
+    var otherOpts = og.map(function(g){ return '<optgroup label="Other tasks: ' + esc(g.label) + '">' + g.vs.map(function(o){ return '<option value="' + o.id + '">' + (o.best ? '★ ' : '') + esc(vname(o)) + ' · ' + esc(whenSec(o.ts)) + '</option>'; }).join("") + '</optgroup>'; }).join("");
     if (!vs.length){ box.innerHTML = '<p class="small muted">No saved versions yet. Tap <b>☆ Save version</b> to keep a snapshot. The lab keeps your 10 latest' + (TASK ? ' for this task' : ' for each studio') + ', plus the one you mark ★ best.' + (DB.ok ? '' : ' This browser won’t let the lab store them, so they’ll be gone when you close the page.') + '</p>'; vcmpClose(); return; }
     box.innerHTML = '<ul class="dl-vl">' + vs.slice().reverse().map(function(v){
       var others = vs.filter(function(o){ return o !== v; }).reverse();
@@ -434,7 +524,8 @@ function showVersions(){
         '<label class="dl-vname"><input type="text" data-vname="' + v.id + '" value="' + esc(v.name || "") + '" placeholder="' + esc(vname(v)) + '" maxlength="40" spellcheck="false" autocomplete="off" aria-label="Name this version, like Before or Try 2"></label>' +
         '<span class="small muted dl-vts"><time datetime="' + new Date(v.ts).toISOString() + '">' + esc(whenSec(v.ts)) + '</time>' + (v.best ? ' · <span class="dl-star">★ Best</span>' : '') + '</span>' +
         '<div class="row"><button class="btn small" data-vload="' + v.id + '">Open</button><button class="btn small' + (v.best ? ' on' : '') + '" data-vbest="' + v.id + '" aria-pressed="' + !!v.best + '">' + (v.best ? '★ Best' : '☆ Mark best') + '</button><button class="btn small" data-vdel="' + v.id + '" aria-label="Delete ' + esc(vname(v)) + '">Delete</button></div>' +
-        (others.length ? '<label class="dl-vcw"><span class="small">Compare with…</span><select data-vcmp="' + v.id + '" aria-label="Compare ' + esc(vname(v)) + ' with another version"><option value="">Choose a version</option>' + others.map(function(o){ return '<option value="' + o.id + '">' + esc(vname(o)) + ' · ' + esc(whenSec(o.ts)) + '</option>'; }).join("") + '</select></label>' : '') +
+        (others.length || og.length ? '<label class="dl-vcw"><span class="small">Compare with…</span><select data-vcmp="' + v.id + '" aria-label="Compare ' + esc(vname(v)) + ' with another version"><option value="">Choose a version</option>' +
+          (others.length ? (og.length ? '<optgroup label="This task">' : '') + others.map(function(o){ return '<option value="' + o.id + '">' + esc(vname(o)) + ' · ' + esc(whenSec(o.ts)) + '</option>'; }).join("") + (og.length ? '</optgroup>' : '') : '') + otherOpts + '</select></label>' : '') +
         '</div></li>';
     }).join("") + '</ul><p class="small muted">Give each version a name, like <i>Before</i> or <i>Try 2</i>. Saved on this device only: the 10 latest, plus your ★ best. ' + (TASK && /-after$/.test(TASK.id) ? '' : 'A later task can show your ★ best as its “before”.') + '</p>';
     var byId = {}; vs.forEach(function(v){ byId[v.id] = v; });
@@ -445,7 +536,7 @@ function showVersions(){
       function keep(){ var nm = i.value.replace(/\s+/g, " ").trim().slice(0, 40); if ((v.name || "") === nm) return; if (nm) v.name = nm; else delete v.name; putVersion(v).then(function(){ i.placeholder = vname(v); qa('[data-vcmp] option[value="' + v.id + '"]', box).forEach(function(o){ o.textContent = vname(v) + " · " + whenSec(v.ts); }); if (VCMP && (VCMP[0] === v.id || VCMP[1] === v.id)) showVcmp(VCMP[0], VCMP[1]); }); }
       i.onchange = keep; i.onblur = keep; i.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); keep(); i.blur(); } }; });
     qa("[data-vcmp]", box).forEach(function(sel){ sel.onchange = function(){ var a = +sel.getAttribute("data-vcmp"), b = +sel.value; sel.value = ""; if (b) showVcmp(a, b, true); }; });
-    if (VCMP && !(byId[VCMP[0]] && byId[VCMP[1]])) vcmpClose();
+    if (VCMP && !(VALL[VCMP[0]] && VALL[VCMP[1]])) vcmpClose();
   });
 }
 DL.showVersions = showVersions;
@@ -470,7 +561,7 @@ var VCMP = null, VWIPE = {v:50};
 function vcmpClose(){ VCMP = null; var b = $("dl-vcmp"); if (b){ b.hidden = true; b.innerHTML = ""; } }
 function showVcmp(a, b, scroll){
   var box = $("dl-vcmp"); if (!box) return;
-  var A = VERS.filter(function(v){ return v.id === a; })[0], B = VERS.filter(function(v){ return v.id === b; })[0]; if (!A || !B || A === B) return;
+  var A = VALL[a], B = VALL[b]; if (!A || !B || A === B) return;
   if (A.ts > B.ts){ var t = A; A = B; B = t; }
   VCMP = [A.id, B.id];
   [A, B].forEach(function(v){ Object.keys(v.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = v.photos[k]; }); });
@@ -479,7 +570,7 @@ function showVcmp(a, b, scroll){
   var S = STUDIO[A.studio] || CUR, wrapW = Math.min((box.clientWidth || 360) - 34, 720) || 320, px = Math.min(2, window.devicePixelRatio || 1);
   var after = (STUDIO[B.studio] || CUR).card(B.data, px, wrapW), ar = after.height / after.width, before = S.card(A.data, px, wrapW, ar); after._px = px;
   box.innerHTML = '<div class="dl-ph"><h2>Compare two versions</h2><button type="button" class="btn small" id="dl-vcmpx" aria-label="Close the comparison">✕ Close</button></div>' +
-    '<p class="small muted">Drag the line: <b>' + esc(vname(A)) + '</b> (' + esc(whenSec(A.ts)) + ') on the left, <b>' + esc(vname(B)) + '</b> (' + esc(whenSec(B.ts)) + ') on the right.</p><div id="dl-vcmpw"></div>';
+    '<p class="small muted">Drag the line: <b>' + esc(vname(A)) + '</b> (' + (VWHERE[A.id] ? esc(VWHERE[A.id]) + ', ' : '') + esc(whenSec(A.ts)) + ') on the left, <b>' + esc(vname(B)) + '</b> (' + (VWHERE[B.id] ? esc(VWHERE[B.id]) + ', ' : '') + esc(whenSec(B.ts)) + ') on the right.</p><div id="dl-vcmpw"></div>';
   buildWipe($("dl-vcmpw"), before, after, [vname(A), vname(B)], ["dl-vwipe", "dl-vwiper"], VWIPE);
   $("dl-vcmpx").onclick = function(){ vcmpClose(); try { $("dl-vers").scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"nearest"}); } catch(e){} };
   if (scroll) box.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"});
@@ -508,20 +599,51 @@ function startingWork(c){
   });
 }
 function cmpWhere(c){ var m = c.match(/^[a-z]+\d*u(\d+)-l(\d+)/); return m ? "Unit " + m[1] + ", lesson " + m[2] : "the starting task"; }
+/* the earlier version, named by the place the learner sees: "your Unit 1 flyer (Unit 1 · Lesson 1)". The place comes from
+   the link's cw; without it only the unit is named (a lesson number read from the task id can be wrong). The noun is the
+   last word of this task's title when it names a kind of design ("…redesign a plain event flyer" → flyer). */
+var NOUNS = /^(flyer|poster|post|card|screen|page|cover|board|mark|logo|story|slide|announcement|layout|plan|palette|menu|sign|leaflet|brochure|banner|label|ticket|invitation|newsletter|spread)$/;
+function cmpUnit(id){ var m = String(id || "").match(/^[a-z]+\d*u(\d+)-/); return m ? m[1] : ""; }
+function cmpName(){
+  var w = (String(TASK.title || "").toLowerCase().match(/([a-z]+)\W*$/) || [])[1] || "", noun = NOUNS.test(w) ? w : "design";
+  var u = (TASK.cwhere.match(/^Unit (\d+)/) || [])[1] || cmpUnit(TASK.compare);
+  return "your " + (u ? "Unit " + u + " " : "earlier ") + noun + (TASK.cwhere ? " (" + TASK.cwhere + ")" : "");
+}
+DL.cmpName = function(){ return TASK && TASK.compare ? cmpName() : ""; };
+/* "starting point for next time" fits only a normal unit baseline: a same-unit "-after" task. A whole-track task
+   (c= from another unit) or a comparison with another final has no next time. */
+function cmpBaseline(){ return /-after$/.test(TASK.id) && TASK.compare === TASK.id.replace(/-after$/, "") && cmpUnit(TASK.id) === cmpUnit(TASK.compare); }
+/* no peeking: the earlier version stays hidden until the learner taps "Show my earlier version" (remembered per task) */
+function cmpShown(){ var t = lst().tasks[TASK.id]; return !!(t && t.cmpShown); }
 function showCompare(){
   var box = $("dl-cmp"); if (!box || !TASK || !TASK.compare || !ST) { if (box) box.hidden = true; return; }
   box.hidden = false;
+  var name = cmpName(), Name = name.charAt(0).toUpperCase() + name.slice(1);
   startingWork(TASK.compare).then(function(w){
     if (!$("dl-cmp")) return;
-    if (!w){ box.innerHTML = '<h2>Before and after</h2><p class="note" id="dl-cmpnone">No starting design on this device yet. It comes from ' + esc(cmpWhere(TASK.compare)) + ', and work stays on the device where you made it. You can still do today’s task: it becomes your starting point for next time.</p>'; return; }
+    if (!w){
+      if (box.querySelector("#dl-cmpok")) return;
+      box.innerHTML = '<h2>Before and after</h2><div class="note" id="dl-cmpnone"><p>' + esc(Name) + ' isn’t on this device. Work stays on the device where you made it.</p>' +
+        '<p>You can carry on anyway: do today’s task here. ' + (cmpBaseline() ? 'It becomes your starting point for next time.' : 'Then compare it with a screenshot of your earlier version from the other device, or with the page the task starts from.') + '</p>' +
+        '<div class="row"><button type="button" class="btn small primary" id="dl-cmpgo">Carry on without it</button></div></div>';
+      $("dl-cmpgo").onclick = function(){ box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmpok">' + esc(Name) + ' isn’t on this device, so there is nothing to compare here. Carry on with today’s task.</p>'; try { $("dl-studio").scrollIntoView({behavior:reduced() ? "auto" : "smooth"}); } catch(e){} };
+      return;
+    }
+    var kind = w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy";
+    if (!cmpShown()){
+      box.innerHTML = '<h2>Before and after</h2><p class="small muted" id="dl-cmphid">' + esc(Name) + ' is saved on this device (' + kind + ', ' + esc(when(w.ts)) + '). It stays hidden, so it doesn’t steer today’s work. Show it when you’re ready to compare.</p>' +
+        '<div class="row"><button type="button" class="btn small" id="dl-cmpshow">Show my earlier version</button></div>';
+      $("dl-cmpshow").onclick = function(){ var t = lst().tasks[TASK.id] = lst().tasks[TASK.id] || {}; t.cmpShown = 1; ICA.save(true); showCompare(); };
+      return;
+    }
     Object.keys(w.photos || {}).forEach(function(k){ if (!PHOTOS[k]) PHOTOS[k] = w.photos[k]; });
     return Promise.all([photosReady(w.data), photosReady(ST)]).then(function(){ return w; });
   }).then(function(w){
-    if (!w || !$("dl-cmp") || !ST) return;
+    if (!w || !$("dl-cmp") || !ST || !cmpShown()) return;
     var S = STUDIO[w.studio] || CUR, wrapW = Math.min(box.clientWidth - 34, 720) || 320;
     var px = Math.min(2, window.devicePixelRatio || 1), after = CUR.card(ST, px, wrapW), ar = after.height / after.width, before = S.card(w.data, px, wrapW, ar);
     after._px = px;
-    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare your starting design (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p><div id="dl-cmpw"></div>';
+    box.innerHTML = '<h2>Before and after</h2><p class="small muted">Drag the line to compare ' + esc(name) + ' (' + (w.kind === "best" ? "your ★ best" : w.kind === "latest" ? "its latest saved version" : "its working copy") + ', ' + esc(when(w.ts)) + ') with this one.</p><div id="dl-cmpw"></div>';
     buildWipe($("dl-cmpw"), before, after, ["Before", "After"], ["dl-wipe", "dl-wiper"], CWIPE);
   });
 }
@@ -588,17 +710,22 @@ function drawLine(ctx, s, x, y, track, align, w, justify, rtl){
 /* set a block of text: returns its height. o: {font, weight, size, lh, color, align, track(1/1000 em), caps, italic} */
 function setText(ctx, text, x, y, w, o, measureOnly){
   var size = o.size || 16, L = size * (o.lh || 1.3), tr = (o.track || 0) / 1000 * size, t = o.caps ? String(text || "").toUpperCase() : String(text || "");
-  ctx.font = (o.italic && hasItalic(o.font) ? "italic " : "") + fw(o.font, o.weight) + " " + size + "px " + fam(o.font);
+  var it = o.italic && hasItalic(o.font) ? "italic " : "", f0 = it + fw(o.font, o.weight) + " " + size + "px " + fam(o.font), bw = o.bold1 ? boldW(o.font, o.weight) : 0, fB = bw ? it + bw + " " + size + "px " + fam(o.font) : f0;
+  ctx.font = f0;
   setLS(ctx, tr);
-  var lines = wrap(ctx, t, w, tr, o.hyph), rtl = isRTL(t);
-  setText.lines = lines; setText.over = WRAPOVER;
+  /* Bold first line: the words before the first line break are set bolder (a run-in heading); the rest as usual */
+  var lines, nB = 0, rtl = isRTL(t);
+  if (bw){ var cut = t.indexOf("\n"), head = cut < 0 ? t : t.slice(0, cut); ctx.font = fB; var hl = wrap(ctx, head, w, tr, o.hyph), ov = WRAPOVER; ctx.font = f0; lines = cut < 0 ? hl : hl.concat(wrap(ctx, t.slice(cut + 1), w, tr, o.hyph)); if (ov) WRAPOVER = ov; nB = hl.length; }
+  else lines = wrap(ctx, t, w, tr, o.hyph);
+  setText.lines = lines; setText.over = WRAPOVER; setText.nB = nB;
   if (!measureOnly){
     var m = ctx.measureText("Hg"), asc = m.fontBoundingBoxAscent || size * 0.8, des = m.fontBoundingBoxDescent || size * 0.22;
     ctx.fillStyle = o.color || "#222"; ctx.textBaseline = "alphabetic";
     try { ctx.direction = rtl ? "rtl" : "ltr"; } catch(e){}
     /* justified text: every line but a paragraph's last fills the width; the last line sits at the start side (left, or right for RTL) */
     var al = o.align || (rtl ? "right" : "left"), la = al === "justify" ? (rtl ? "right" : "left") : al;
-    lines.forEach(function(s, i){ var by = y + i * L + (L - (asc + des)) / 2 + asc; drawLine(ctx, s, x, by, HASLS ? 0 : tr, la, w, al === "justify" && i < lines.length - 1 && !!s && lines[i + 1] !== "", rtl); });
+    lines.forEach(function(s, i){ var by = y + i * L + (L - (asc + des)) / 2 + asc; if (nB) ctx.font = i < nB ? fB : f0; drawLine(ctx, s, x, by, HASLS ? 0 : tr, la, w, al === "justify" && i < lines.length - 1 && i !== nB - 1 && !!s && lines[i + 1] !== "", rtl); });
+    ctx.font = f0;
     try { ctx.direction = "ltr"; } catch(e){}
   }
   setLS(ctx, 0);
@@ -1377,6 +1504,8 @@ var FORMATS = {
   card:{name:"Business card", w:252, h:144, print:true, note:"3.5 × 2 in"},
   square:{name:"Square post", w:1080, h:1080, social:true, note:"1080 × 1080 px"},
   story:{name:"Story", w:1080, h:1920, social:true, note:"1080 × 1920 px"},
+  portrait:{name:"Portrait post 4:5", w:1080, h:1350, social:true, note:"1080 × 1350"},
+  slide:{name:"Slide or thumbnail 16:9", w:1920, h:1080, note:"1920 × 1080"},
   phone:{name:"Phone screen", w:390, h:844, screen:"phone", note:"390 × 844 px"},
   desktop:{name:"Desktop screen", w:1440, h:900, screen:"desktop", note:"1440 × 900 px"},
   spread:{name:"Two-page spread (A4 × 2)", w:1190, h:842, print:true, pages:2, note:"420 × 297 mm"},
@@ -1451,9 +1580,10 @@ function iconSVG(id){
   return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + ic[2].map(function(p){ return p[0] === "s" ? '<path d="' + p[1] + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>' : '<path d="' + p[1] + '" fill="currentColor"' + (p[0] === "e" ? ' fill-rule="evenodd"' : '') + '/>'; }).join("") + '</svg>';
 }
 var P2D = {};
-function drawIcon(x, id, X, Y, W, H, color, cap){
+function drawIcon(x, id, X, Y, W, H, color, cap, stretch){
   var ic = ICON[id] || ICON.star, k = Math.min(W, H) / 24, sq = cap === "square";
-  x.save(); x.translate(X + (W - 24 * k) / 2, Y + (H - 24 * k) / 2); x.scale(k, k);
+  /* stretch (Keep proportions off): the symbol fills its box, squashed or pulled out of shape, strokes and all */
+  x.save(); if (stretch){ x.translate(X, Y); x.scale(W / 24, H / 24); } else { x.translate(X + (W - 24 * k) / 2, Y + (H - 24 * k) / 2); x.scale(k, k); }
   x.fillStyle = color; x.strokeStyle = color; x.lineWidth = 2; x.lineCap = sq ? "square" : "round"; x.lineJoin = sq ? "miter" : "round";
   ic[2].forEach(function(p){
     var path = null; try { path = P2D[p[1]] || (P2D[p[1]] = new Path2D(p[1])); } catch(e){}
@@ -1481,6 +1611,11 @@ var SHAPES = [
 var SHAPE = {}; SHAPES.forEach(function(q){ SHAPE[q[0]] = q; });
 DL.SHAPES = SHAPES.map(function(q){ return q[0]; });
 function isStroke(b){ return b.shape === "line" || b.shape === "arc"; }
+/* Fill: solid or none (outline only), for Arc, Triangle, Diamond, Circle, Pill and Star. An Arc is a stroke unless set to solid
+   (then it is a filled half-oval, a dome); the others are solid unless set to none (then an outline of Thickness, drawn inside the box). */
+var OUTLINABLE = {arc:1, triangle:1, diamond:1, ellipse:1, pill:1, star:1};
+function noFill(b){ return b.kind === "shape" && OUTLINABLE[b.shape] ? (b.fillmode ? b.fillmode === "none" : b.shape === "arc") : false; }
+DL.noFill = function(id){ var b = ST.doc.blocks.filter(function(o){ return o.id === id; })[0]; return !!(b && noFill(b)); };
 /* Line ends (b.cap): "round" or "square". Arcs and symbols are round unless set; a Line saved before the choice existed has no
    b.cap and keeps its square ends, while a new Line gets cap "round" (Layout.setShape). A square-ended arc or symbol reaches as
    far as a round one; a Line's ends stay inside its box either way. */
@@ -1512,8 +1647,17 @@ function shapeSVG(id){
 function drawShape(x, b){
   var X = b.x, Y = b.y, W = b.w, H = b.h || 10, sh = b.shape || "rect", t;
   x.fillStyle = b.fill || "#e07a4d"; x.strokeStyle = b.fill || "#e07a4d";
-  if (sh === "ellipse"){ x.beginPath(); x.ellipse(X + W / 2, Y + H / 2, Math.abs(W / 2), Math.abs(H / 2), 0, 0, 7); x.fill(); }
+  if (sh === "ellipse" && !noFill(b)){ x.beginPath(); x.ellipse(X + W / 2, Y + H / 2, Math.abs(W / 2), Math.abs(H / 2), 0, 0, 7); x.fill(); }
   else if (sh === "line"){ drawLineShape(x, b, X, Y, W, H); }
+  else if (OUTLINABLE[sh] && (sh === "arc" ? !noFill(b) : noFill(b))){
+    var p = new Path2D();
+    if (sh === "arc"){ p.ellipse(X + W / 2, Y + H, Math.max(0.5, Math.abs(W / 2)), Math.max(0.5, Math.abs(H)), 0, Math.PI, 2 * Math.PI); p.closePath(); x.fill(p); return; }
+    if (sh === "ellipse") p.ellipse(X + W / 2, Y + H / 2, Math.abs(W / 2), Math.abs(H / 2), 0, 0, 7);
+    else if (sh === "pill"){ var r = Math.min(W, H) / 2; p.moveTo(X + r, Y); p.lineTo(X + W - r, Y); p.arcTo(X + W, Y, X + W, Y + r, r); p.arcTo(X + W, Y + H, X + W - r, Y + H, r); p.lineTo(X + r, Y + H); p.arcTo(X, Y + H, X, Y + H - r, r); p.arcTo(X, Y, X + r, Y, r); p.closePath(); }
+    else { try { p.addPath(new Path2D(SHAPE[sh][2]), new DOMMatrix([W / 100, 0, 0, H / 100, X, Y])); } catch(e){ p.rect(X, Y, W, H); } }
+    /* an inner outline: the stroke is twice the Thickness, clipped to the shape, so it never grows past the box */
+    x.save(); x.clip(p); x.lineWidth = 2 * thickOf(b); x.lineJoin = "miter"; x.stroke(p); x.restore();
+  }
   else if (sh === "arc"){ t = thickOf(b); x.lineWidth = t; x.lineCap = capOf(b) === "square" ? "square" : "round"; x.beginPath(); x.ellipse(X + W / 2, Y + H, Math.max(0.5, W / 2 - t / 2), Math.max(0.5, H - t / 2), 0, Math.PI, 2 * Math.PI); x.stroke(); }
   else if (sh === "pill" || sh === "rect" || !SHAPE[sh] || !SHAPE[sh][2]){ rrect(x, X, Y, W, H, sh === "pill" ? Math.min(W, H) / 2 : (b.radius || 0)); x.fill(); }
   else { var path = null; try { path = P2D[SHAPE[sh][2]] || (P2D[SHAPE[sh][2]] = new Path2D(SHAPE[sh][2])); } catch(e){} x.save(); x.translate(X, Y); x.scale(W / 100, H / 100); if (path) x.fill(path); else x.fillRect(0, 0, 100, 100); x.restore(); }
@@ -1573,7 +1717,8 @@ function drawDoc(x, doc, s, o){
   (doc.blocks || []).forEach(function(b){
     x.save(); x.globalAlpha = b.opacity == null ? 1 : b.opacity;
     var rot = rotOf(b);
-    if (b.kind === "text") b.h = Math.max(4, setText(x, b.text, b.x, b.y, Math.max(8, b.w), b, true));
+    if (b.kind === "text"){ var nat = Math.max(4, setText(x, b.text, b.x, b.y, Math.max(8, b.w), b, true)); b.h = b.fh > 0 ? +b.fh : nat; }
+    if (gone(b)){ if (o.over) delete o.over[b.id]; x.restore(); return; }
     if (rot){ var cx = b.x + b.w / 2, cy = b.y + (b.h || 10) / 2; x.translate(cx, cy); x.rotate(rot * Math.PI / 180); x.translate(-cx, -cy); }
     if (b.kind === "text"){ setText(x, b.text, b.x, b.y, Math.max(8, b.w), b); if (o.over){ if (setText.over) o.over[b.id] = setText.over; else delete o.over[b.id]; } }
     else if (b.kind === "image"){
@@ -1581,7 +1726,7 @@ function drawDoc(x, doc, s, o){
       var src = b.src || "gen:sunrise:1";
       if (/^photo:/.test(src)){ var im = imgFor(src, o.redraw); if (im){ var pc = photoBox(b, im); x.drawImage(im, pc.x, pc.y, pc.w, pc.h); } else { x.fillStyle = "#d9d2c5"; x.fillRect(b.x, b.y, b.w, b.h); x.fillStyle = "#6b5444"; x.font = "600 " + Math.max(9, Math.min(b.w, b.h) / 10) + "px " + BODYFONT; x.textAlign = "center"; x.fillText(PHOTOS[src.slice(6)] ? "Loading photo…" : "Photo not on this device", b.x + b.w / 2, b.y + b.h / 2); } }
       else { var q = src.split(":"); drawPattern(x, q[1] || "sunrise", +q[2] || 1, b.x, b.y, b.w, b.h, b.pal); }
-    } else if (b.kind === "shape"){ drawShape(x, b); } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222", capOf(b)); }
+    } else if (b.kind === "shape"){ drawShape(x, b); } else if (b.kind === "icon"){ drawIcon(x, b.icon, b.x, b.y, b.w, b.h, b.fill || "#222222", capOf(b), !!b.free); }
     x.restore();
   });
   x.restore();
@@ -1619,14 +1764,19 @@ Layout.init = function(){
     {id:"b3", kind:"text", x:28, y:350, w:239, text:"Drag the blocks around. They snap to the grid’s columns and rows. Tap a block to change its words, typeface, size and color.", font:"opensans", weight:400, size:12, lh:1.45, color:"#3a2a20", align:"left"}
   ]}, from:""};
 };
+/* view toggles (Grid, Snap, Bleed and trim, Safe area…): the free studios remember them; a task starts with the defaults
+   (Grid, Snap and Device frame on, the rest off) and keeps its own while it stays open, so an overlay never carries over
+   from one lesson's task to the next */
+var VIEWDEF = {grid:true, snap:true, frame:true};
+function viewStore(){ var L = lst(); if (!TASK) return L.view; if (!L.tview || L.tview.id !== TASK.id){ L.tview = {id:TASK.id}; ICA.save(true); } return L.tview; }
 Layout.mount = function(root){
-  var self = this, V = lst().view; self.root = root; self.sel = null; self.disp = {};
+  var self = this, V = viewStore(); self.root = root; self.sel = null; self.disp = {};
   self.view = {grid:V.grid !== false, base:!!V.base, thirds:!!V.thirds, print:!!V.print, safe:!!V.safe, squint:false, frame:V.frame !== false, snap:V.snap !== false};
   var gallery = this.poster ? '<section class="dl-panel dl-presets"><div class="dl-ph"><h2>Start from</h2><span class="small muted">Replaces the page (Undo brings it back)</span></div><div class="dl-pres" id="l-pres">' + (window.DLAB_PRESETS || []).map(function(p){ return '<button type="button" class="dl-pre" data-preset="' + p.id + '"><canvas width="160" height="160" data-prev="' + p.id + '" aria-hidden="true"></canvas><span class="tx"><b>' + esc(p.name) + '</b><span class="small">' + esc(p.blurb) + '</span></span></button>'; }).join("") + '</div></section>' : '';
   root.innerHTML = gallery + '<div class="dl-lay">' +
     '<div class="dl-stagecol">' +
       '<div class="dl-viewbar" role="group" aria-label="View">' +
-        [["grid", "Grid"], ["snap", "Snap"], ["base", "Baseline"], ["thirds", "Thirds"], ["print", "Bleed and trim"], ["safe", "Safe zones"], ["frame", "Device frame"], ["squint", "Squint test"]].map(function(v){ var st = v[0] === "grid" || v[0] === "snap"; return '<button type="button" class="dl-vb' + (st ? ' dl-onoff' : '') + '" data-view="' + v[0] + '" aria-pressed="false">' + (st ? '<span class="dl-vbk" aria-hidden="true"></span><span>' + v[1] + '<span class="dl-vbs" aria-hidden="true">: off</span></span>' : v[1]) + '</button>'; }).join("") +
+        [["grid", "Grid"], ["snap", "Snap"], ["base", "Baseline"], ["thirds", "Thirds"], ["print", "Bleed and trim"], ["safe", "Safe area"], ["frame", "Device frame"], ["squint", "Squint test"]].map(function(v){ return '<button type="button" class="dl-vb dl-onoff" data-view="' + v[0] + '" aria-pressed="false"><span class="dl-vbk" aria-hidden="true"></span><span><span class="dl-vbn">' + v[1] + '</span><span class="dl-vbs" aria-hidden="true">: off</span></span></button>'; }).join("") +
       '</div>' +
       '<div class="dl-mat" id="l-mat"><div class="dl-frame" id="l-frame"><div class="dl-browserbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div><div class="dl-page" id="l-page"><canvas id="l-cv" role="img" aria-label="Your design"></canvas><canvas id="l-ov" aria-hidden="true"></canvas><div class="dl-selbox" id="l-sel" hidden><span class="dl-hdl r" data-h="r" aria-hidden="true"></span><span class="dl-hdl b" data-h="b" aria-hidden="true"></span><span class="dl-hdl br" data-h="br" aria-hidden="true"></span><span class="dl-rotstem" aria-hidden="true"></span><span class="dl-hdl rot" data-h="rot" aria-hidden="true" title="Drag to rotate"></span></div></div></div></div>' +
       '<div class="dl-zoom" role="group" aria-label="Zoom"><span class="small">Zoom</span><button type="button" class="btn small" data-zoom="out" aria-label="Zoom out">−</button><output id="l-zo" aria-live="polite">100%</output><button type="button" class="btn small" data-zoom="in" aria-label="Zoom in">+</button><button type="button" class="btn small" data-zoom="fit">Fit</button></div>' +
@@ -1637,7 +1787,7 @@ Layout.mount = function(root){
     '<div class="dl-insp" id="l-insp"></div>' +
   '</div>' +
   '<div class="dl-peek dl-cpeek" id="l-peek" aria-hidden="true" hidden><span class="dl-peekl">Your photo in its frame</span><canvas id="l-peekc"></canvas></div>';
-  qa("[data-view]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-view"); self.view[k] = !self.view[k]; var L = lst().view; if (k !== "squint") L[k] = self.view[k]; ICA.save(true); self.viewUI(); self.draw(); }; });
+  qa("[data-view]", root).forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-view"); self.view[k] = !self.view[k]; var L = viewStore(); if (k !== "squint") L[k] = self.view[k]; ICA.save(true); self.viewUI(); self.draw(); }; });
   qa("[data-add]", root).forEach(function(b){ b.onclick = function(){ self.add(b.getAttribute("data-add")); }; });
   $("l-file").onchange = function(){ var f = this.files && this.files[0]; if (f) self.addPhoto(f); this.value = ""; };
   if (this.poster) $("l-pres").addEventListener("click", function(e){ var b = e.target.closest("[data-preset]"); if (!b) return; var d = preset(b.getAttribute("data-preset")); if (!d) return; ST.doc = d; ST.from = b.getAttribute("data-preset"); self.sel = null; self.set(ST); commit(); toast("Started from: " + b.querySelector("b").textContent + ". Undo goes back."); });
@@ -1695,7 +1845,7 @@ Layout.peekDraw = function(b){
   x.strokeStyle = "#2f7de1"; x.lineWidth = 2 / k; x.setLineDash([6 / k, 4 / k]); x.strokeRect(b.x, b.y, b.w, b.h); x.restore();
 };
 Layout.set = function(){ var self = this; if (this.sel && !this.find(this.sel)) this.sel = null; this.viewUI(); this.fit(); this.draw(); this.inspector(); this.presetThumbs(); needFonts(this.fontList()).then(function(){ self.draw(); self.inspector(true); }); };
-Layout.fontList = function(){ return (ST.doc.blocks || []).filter(function(b){ return b.kind === "text"; }).map(function(b){ return [b.font, b.weight, !!b.italic]; }); };
+Layout.fontList = function(){ var out = []; (ST.doc.blocks || []).forEach(function(b){ if (b.kind !== "text") return; out.push([b.font, b.weight, !!b.italic]); if (b.bold1 && boldW(b.font, b.weight)) out.push([b.font, boldW(b.font, b.weight), !!b.italic]); }); return out; };
 Layout.beforeExport = function(){ return needFonts(this.fontList()); };
 Layout.find = function(id){ return (ST.doc.blocks || []).filter(function(b){ return b.id === id; })[0] || null; };
 Layout.presetThumbs = function(){
@@ -1704,11 +1854,11 @@ Layout.presetThumbs = function(){
 };
 Layout.viewUI = function(){
   var f = FORMATS[ST.doc.fmt] || {}, v = this.view;
-  qa("[data-view]", this.root).forEach(function(b){ var k = b.getAttribute("data-view"), show = k === "print" ? !!f.print : k === "safe" ? !!(f.social || f.print) : k === "frame" ? !!f.screen : true; b.hidden = !show; b.setAttribute("aria-pressed", String(!!v[k])); var on = b.querySelector(".dl-vbs"); if (on) on.textContent = v[k] ? ": on" : ": off"; });
+  qa("[data-view]", this.root).forEach(function(b){ var k = b.getAttribute("data-view"), show = k === "print" ? !!f.print : k === "safe" ? !!(f.social || f.print) : k === "frame" ? !!f.screen : true; b.hidden = !show; b.setAttribute("aria-pressed", String(!!v[k])); if (k === "safe") b.querySelector(".dl-vbn").textContent = f.print ? "Safe area" : "Safe zones"; var on = b.querySelector(".dl-vbs"); if (on) on.textContent = v[k] ? ": on" : ": off"; });
   var fr = $("l-frame"); fr.className = "dl-frame" + (f.screen && v.frame ? " " + f.screen : "");
   $("l-page").classList.toggle("bleed", !!(f.print && v.print));
   $("l-cv").style.filter = v.squint ? "blur(" + Math.max(3, Math.round(this.scale * Math.min(ST.doc.w, ST.doc.h) / 70)) + "px)" : "";
-  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && v.print ? "Red band: bleed, printed past the edge and cut off. Dashed line: the trim (the cut). Green dashed line: keep text inside this safe area." : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: choose a block under Layers, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to rotate it by 15°.";
+  $("l-hint").textContent = v.squint ? "Squint test: the page is blurred so you see shapes and contrast, not words. What stands out first? Is that what should?" : f.print && (v.print || v.safe) ? (v.print ? "Red band: bleed, printed past the edge and cut off. Red dashed line: the trim (the cut). " : "") + (v.safe ? "Green dashed line: the safe area. Keep words and key pictures inside it; the shaded edge may be trimmed off." : "Turn on Safe area for the green safe line.") : f.social && v.safe ? "Shaded: a rule-of-thumb area where apps often place buttons, names and captions. Keep key words out of it." : f.pages > 1 ? "Two A4 pages side by side. The dashed line in the middle is the fold: keep words and faces away from it, because the binding swallows them. Pictures may cross it. Columns are set on each page." : iconGrid(ST.doc) && v.grid ? "Icon grid: 24 × 24 units. Build one icon from shapes and symbols inside the pink safe area; size it to the blue keylines. Blocks snap to whole units. Turn Grid off to see the icon plain." : "Drag blocks to move them. Drag a blue square handle to resize, or the round handle above a block to rotate it. With a keyboard: choose a block under Layers, then use the arrow keys to move it (Shift for bigger steps) and [ or ] to rotate it by 15°.";
 };
 Layout.fit = function(){
   var mat = $("l-mat"), page = $("l-page"), d = ST.doc; if (!mat) return;
@@ -1750,18 +1900,23 @@ Layout.overlay = function(guides){
     x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(60,60,90,.8)"; x.beginPath(); x.moveTo(fx, 0); x.lineTo(fx, d.h); x.stroke(); x.setLineDash([]); } }
   if (v.base && d.grid.baseline > 2){ x.strokeStyle = "rgba(40,140,200,.35)"; x.lineWidth = lw; for (var y = G.m + d.grid.baseline; y < d.h - G.m; y += d.grid.baseline){ for (var bp = 0; bp < (G.pages || 1); bp++){ x.beginPath(); x.moveTo(bp * G.pw + G.m, y); x.lineTo((bp + 1) * G.pw - G.m, y); x.stroke(); } } }
   if (v.thirds){ x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = 3 * lw; x.setLineDash([]); [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.strokeStyle = "rgba(20,20,20,.7)"; x.lineWidth = lw; [1, 2].forEach(function(k){ x.beginPath(); x.moveTo(d.w * k / 3, 0); x.lineTo(d.w * k / 3, d.h); x.moveTo(0, d.h * k / 3); x.lineTo(d.w, d.h * k / 3); x.stroke(); }); x.fillStyle = "rgba(20,20,20,.75)"; var dotR = 4 / this.scale; [1, 2].forEach(function(a){ [1, 2].forEach(function(b){ x.beginPath(); x.arc(d.w * a / 3, d.h * b / 3, dotR, 0, 7); x.fill(); }); }); }
-  if (f.print && v.print){ x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(200,30,30,.9)"; x.strokeRect(0, 0, d.w, d.h); x.strokeStyle = "rgba(30,150,70,.95)"; x.strokeRect(14, 14, d.w - 28, d.h - 28); x.setLineDash([]); }
+  if (f.print && v.print){ x.setLineDash([6 * lw * (this.dpr || 1), 4 * lw * (this.dpr || 1)]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(200,30,30,.9)"; x.strokeRect(0, 0, d.w, d.h); x.setLineDash([]); }
   if ((f.social || f.print) && v.safe){
-    x.fillStyle = "rgba(30,30,60,.28)";
+    x.fillStyle = f.print ? "rgba(30,30,60,.14)" : "rgba(30,30,60,.28)";
     if (d.fmt === "story"){ x.fillRect(0, 0, d.w, d.h * 0.13); x.fillRect(0, d.h * 0.8, d.w, d.h * 0.2); }
     else if (f.social){ var m = d.w * 0.06; x.fillRect(0, 0, d.w, m); x.fillRect(0, d.h - m, d.w, m); x.fillRect(0, m, m, d.h - 2 * m); x.fillRect(d.w - m, m, m, d.h - 2 * m); }
     else { x.fillRect(0, 0, d.w, 14); x.fillRect(0, d.h - 14, d.w, 14); x.fillRect(0, 14, 14, d.h - 28); x.fillRect(d.w - 14, 14, 14, d.h - 28); }
   }
+  /* print: Safe area is the green dashed line 14 pt inside the trim (on a white line, so it shows on dark pages too) */
+  if (f.print && v.safe){ var sd = 6 * lw * (this.dpr || 1); x.setLineDash([]); x.lineWidth = 3 * lw; x.strokeStyle = "rgba(255,255,255,.85)"; x.strokeRect(14, 14, d.w - 28, d.h - 28);
+    x.setLineDash([sd, sd * 2 / 3]); x.lineWidth = 1.5 * lw; x.strokeStyle = "rgba(20,150,70,1)"; x.strokeRect(14, 14, d.w - 28, d.h - 28); x.setLineDash([]); }
   /* overlap warning: a white line under a red dashed one, so it shows on light and dark pages */
   var olw = lw * (this.dpr || 1), seen = {}; overlaps(d).forEach(function(pr){ pr.forEach(function(o){ if (seen[o.id]) return; seen[o.id] = 1; var p = 3 * olw, q = bbox(o);
     x.setLineDash([]); x.lineWidth = 4 * olw; x.strokeStyle = "rgba(255,255,255,.9)"; x.strokeRect(q.x - p, q.y - p, q.w + 2 * p, q.h + 2 * p);
     x.setLineDash([7 * olw, 4 * olw]); x.lineWidth = 2.5 * olw; x.strokeStyle = "#d42a1e"; x.strokeRect(q.x - p, q.y - p, q.w + 2 * p, q.h + 2 * p); }); });
   x.setLineDash([]);
+  spills(d).forEach(function(p){ var b = p[0]; x.save(); if (rotOf(b)){ x.translate(b.x + b.w / 2, b.y + b.fh / 2); x.rotate(rotOf(b) * Math.PI / 180); x.translate(-b.x - b.w / 2, -b.y - b.fh / 2); }
+    x.fillStyle = "rgba(212,42,30,.22)"; x.fillRect(b.x, b.y + b.fh, b.w, p[1] - b.fh); x.lineWidth = 2.5 * olw; x.strokeStyle = "rgba(255,255,255,.9)"; x.beginPath(); x.moveTo(b.x, b.y + b.fh); x.lineTo(b.x + b.w, b.y + b.fh); x.stroke(); x.lineWidth = 1.5 * olw; x.strokeStyle = "#d42a1e"; x.stroke(); x.restore(); });
   if (guides && guides.length){ x.strokeStyle = "#e2338a"; x.lineWidth = 1.5 * lw; guides.forEach(function(g){ x.beginPath(); if (g[0] === "x"){ x.moveTo(g[1], 0); x.lineTo(g[1], d.h); } else { x.moveTo(0, g[1]); x.lineTo(d.w, g[1]); } x.stroke(); }); }
 };
 /* the icon grid overlay: shaded padding, every unit, the center lines and diagonals, and the four keyline shapes */
@@ -1786,14 +1941,14 @@ Layout.selUI = function(){
   box.style.left = (q.x * s + (W - pw) / 2) + "px"; box.style.top = (q.y * s + (H - ph) / 2) + "px"; box.style.width = pw + "px"; box.style.height = ph + "px";
   box.style.transform = rotOf(b) ? "rotate(" + rotOf(b) + "deg)" : "";
   box.classList.toggle("txt", b.kind === "text"); box.classList.toggle("icon", b.kind === "icon");
-  box.classList.toggle("thin", b.kind === "shape" && b.shape === "line");
+  box.classList.toggle("thin", b.kind === "shape" && b.shape === "line"); box.classList.toggle("gone", gone(b));
 };
 /* pointer: tap selects, drag moves (snapping to the grid), handles resize */
 Layout.bindStage = function(){
   var self = this, page = $("l-page"), drag = null;
   function pt(e){ var r = page.getBoundingClientRect(); return {x:(e.clientX - r.left) / self.scale, y:(e.clientY - r.top) / self.scale}; }
   function on(b, p){ var pad = 6 / self.scale, h = b.h || 10, a = -rotOf(b) * Math.PI / 180, dx = p.x - (b.x + b.w / 2), dy = p.y - (b.y + h / 2), lx = dx * Math.cos(a) - dy * Math.sin(a), ly = dx * Math.sin(a) + dy * Math.cos(a); return Math.abs(lx) <= b.w / 2 + pad && Math.abs(ly) <= h / 2 + pad; }
-  function hit(p){ var bl = ST.doc.blocks || []; for (var i = bl.length - 1; i >= 0; i--) if (on(bl[i], p)) return bl[i]; return null; }
+  function hit(p){ var bl = ST.doc.blocks || []; for (var i = bl.length - 1; i >= 0; i--) if (!gone(bl[i]) && on(bl[i], p)) return bl[i]; return null; }
   /* what a tap picks: the block that is already selected, if the finger is on it (so it can be dragged); else a shape that
      holds the text under the finger (a button, a bar); else the top block */
   function pick(p){ var cur = self.sel && self.find(self.sel); if (cur && on(cur, p)) return cur; var t = hit(p); return (t && holderOf(t)) || t; }
@@ -1808,7 +1963,7 @@ Layout.bindStage = function(){
     if (!wasSel){ self.sel = b.id; self.inspector(); }
     var pan = !h && wasSel && self.panPhoto && b.kind === "image" && /^photo:/.test(b.src || "") && imgFor(b.src);
     if (pan){ var pb = photoBox(b, pan); drag = {id:b.id, mode:"pan", p0:p, pb:pb, px0:b.px == null ? 50 : +b.px, py0:b.py == null ? 50 : +b.py, rot:rotOf(b), moved:false, pt:p, kids:[]}; try { page.setPointerCapture(e.pointerId); } catch(x){} e.preventDefault(); return; }
-    var kids = !h && b.kind === "shape" ? contentsOf(b).map(function(k){ return {id:k.id, x:k.x, y:k.y}; }) : [];
+    var kids = !h ? movers(b).map(function(k){ return {id:k.id, x:k.x, y:k.y}; }) : [];
     drag = {id:b.id, mode:h ? h.getAttribute("data-h") : "move", p0:p, b0:{x:b.x, y:b.y, w:b.w, h:b.h || 10, rot:rotOf(b)}, moved:false, shift:e.shiftKey, wasSel:wasSel, kids:kids, pt:p};
     try { page.setPointerCapture(e.pointerId); } catch(x){} self.selUI(); e.preventDefault();
   });
@@ -1850,7 +2005,8 @@ Layout.bindStage = function(){
       if (ra){ var ldx = dx * Math.cos(ra) + dy * Math.sin(ra), ldy = -dx * Math.sin(ra) + dy * Math.cos(ra); dx = ldx; dy = ldy; snapOn = false; }
       if (/r/.test(drag.mode)){ nw = Math.max(b.kind === "shape" && b.shape === "line" ? 2 : 12, drag.b0.w + dx); if (snapOn){ var t = sn(b.x + nw, XS); if (t !== null){ nw = t - b.x; guides.push(["x", t]); } } }
       if (/b/.test(drag.mode) && b.kind !== "text" && b.kind !== "icon"){ nh = Math.max(b.kind === "shape" && b.shape === "line" ? 2 : 6, drag.b0.h + dy); if (snapOn){ var t2 = sn(b.y + nh, YS); if (t2 !== null){ nh = t2 - b.y; guides.push(["y", t2]); } } }
-      if (b.kind === "icon"){ nw = nh = Math.max(12, drag.mode === "r" ? nw : drag.mode === "b" ? nh : Math.max(drag.b0.w + dx, drag.b0.h + dy)); }
+      if (/b/.test(drag.mode) && b.kind === "icon" && b.free){ nh = Math.max(6, drag.b0.h + dy); }
+      if (b.kind === "icon" && !b.free){ nw = nh = Math.max(12, drag.mode === "r" ? nw : drag.mode === "b" ? nh : Math.max(drag.b0.w + dx, drag.b0.h + dy)); }
       b.w = Math.round(nw * 10) / 10; if (b.kind !== "text") b.h = Math.round(nh * 10) / 10;
       /* a rotated block keeps its top-left corner where it is on the page */
       if (ra){ var hh = b.kind === "text" ? drag.b0.h : b.h, c = Math.cos(ra), sn2 = Math.sin(ra), tlx = drag.b0.x + drag.b0.w / 2 + (-drag.b0.w / 2) * c - (-drag.b0.h / 2) * sn2, tly = drag.b0.y + drag.b0.h / 2 + (-drag.b0.w / 2) * sn2 + (-drag.b0.h / 2) * c;
@@ -1900,7 +2056,7 @@ Layout.key = function(e){
   if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (t && t.isContentEditable)) return;
   if (!$("l-page") || !document.body.contains($("l-page"))) return;
   var b = this.find(this.sel); if (!b) return; var st = e.shiftKey ? 10 : 1;
-  if (/^Arrow/.test(e.key) && b.kind === "shape"){ var ddx = e.key === "ArrowLeft" ? -st : e.key === "ArrowRight" ? st : 0, ddy = e.key === "ArrowUp" ? -st : e.key === "ArrowDown" ? st : 0; contentsOf(b).forEach(function(t){ t.x += ddx; t.y += ddy; }); }
+  if (/^Arrow/.test(e.key) && movers(b).length){ var ddx = e.key === "ArrowLeft" ? -st : e.key === "ArrowRight" ? st : 0, ddy = e.key === "ArrowUp" ? -st : e.key === "ArrowDown" ? st : 0; movers(b).forEach(function(t){ t.x += ddx; t.y += ddy; }); }
   if (e.key === "ArrowLeft") b.x -= st; else if (e.key === "ArrowRight") b.x += st; else if (e.key === "ArrowUp") b.y -= st; else if (e.key === "ArrowDown") b.y += st;
   else if (e.key === "[" || e.key === "]" || e.key === "{" || e.key === "}"){ var stp = e.shiftKey ? 1 : 15, dir = e.key === "]" || e.key === "}" ? 1 : -1, cur = rotOf(b); b.rot = snapAngle(e.shiftKey ? cur + dir : (Math.round(cur / 15) * 15 === cur ? cur + dir * 15 : (dir > 0 ? Math.ceil(cur / 15) : Math.floor(cur / 15)) * 15), stp); if (!b.rot) delete b.rot; this.rotUI(); }
   else if (e.key === "Delete" || e.key === "Backspace"){ e.preventDefault(); this.remove(); return; }
@@ -1923,7 +2079,7 @@ Layout.tapHint = function(){
    symbols count fully, and the block added last counts most, so two new blocks never land on top of each other. */
 function freeSpot(d, b, last){
   var G = gridLines(d), gap = Math.max(4, G.gu || 0), h = bh(b), W = d.w, H = d.h, m = G.m;
-  var others = (d.blocks || []).filter(function(o){ return o !== b && !((o.kind === "shape" || o.kind === "image") && o.w * bh(o) >= 0.5 * W * H); });
+  var others = (d.blocks || []).filter(function(o){ return o !== b && !gone(o) && !((o.kind === "shape" || o.kind === "image") && o.w * bh(o) >= 0.5 * W * H); });
   var boxes = others.map(function(o){ var r = bbox(o); r.k = o === last ? 5000 : o.kind === "text" || o.kind === "icon" ? 1000 : 1; return r; });
   function cover(x, y, g){ var t = 0; boxes.forEach(function(o){ var ix = Math.min(x + b.w + g, o.x + o.w + g) - Math.max(x, o.x), iy = Math.min(y + h + g, o.y + o.h + g) - Math.max(y, o.y); if (ix > 0 && iy > 0) t += ix * iy * o.k; }); return t; }
   var step = Math.max(2, (d.grid && d.grid.baseline) || Math.round(Math.min(W, H) * 0.01)), xs = [m], ys = [], best = null;
@@ -1996,13 +2152,40 @@ Layout.setShape = function(b, sh){
 Layout.remove = function(){ var id = this.sel; if (!id) return; ST.doc.blocks = ST.doc.blocks.filter(function(b){ return b.id !== id; }); this.sel = null; this.draw(); commit(); this.inspector(); };
 Layout.setFormat = function(k){
   var f = FORMATS[k], d = ST.doc; if (!f || d.fmt === k) return;
-  var sx = f.w / d.w, sy = f.h / d.h, sm = Math.min(sx, sy);
-  d.blocks.forEach(function(b){ b.x = r1(b.x * sx); b.y = r1(b.y * sy); if (b.kind === "icon"){ b.w = b.h = r1(b.w * sm); return; } b.w = r1(b.w * sx); if (b.kind === "text") b.size = r1(b.size * sm); else b.h = r1(b.h * sy); });
+  reformat(d, f);
   if (f.icon) d.grid = iconGridOf(f.icon, f.w / f.icon);
   else if ((FORMATS[d.fmt] || {}).icon){ var mn = Math.min(f.w, f.h); d.grid = {cols:f.screen === "phone" ? 4 : 6, gutter:Math.round(mn * 0.025), margin:Math.round(mn * 0.06), rows:8, baseline:Math.max(4, Math.round(mn * 0.02))}; }
-  else { d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm)); }
+  else { var sm = Math.min(f.w / d.w, f.h / d.h); d.grid.margin = Math.round(d.grid.margin * sm); d.grid.gutter = Math.round(d.grid.gutter * sm); d.grid.baseline = Math.max(4, Math.round(d.grid.baseline * sm)); }
   d.fmt = k; d.w = f.w; d.h = f.h; this.viewUI(); this.fit(); this.draw(); commit(); this.inspector();
 };
+/* Changing Format: positions move with the page (x by its width, y by its height), but nothing is stretched out of shape.
+   Circles, stars, triangles, diamonds, drops, arcs, symbols with Keep proportions and photos keep their width-to-height
+   ratio: they are scaled evenly (by the smaller of the two page changes) around their own center, and words on such a
+   shape stay with it. Boxes, pills and lines (bands and bars) stretch with the page, as before. Text keeps its shape too:
+   its size changes evenly, never below a readable size for the new format (MINTEXT). */
+var ROUND = {ellipse:1, star:1, triangle:1, diamond:1, drop:1, arc:1};
+function keepsRatio(b){ return b.kind === "icon" ? !b.free : b.kind === "shape" ? !!ROUND[b.shape] : b.kind === "image" ? /^photo:/.test(b.src || "") : false; }
+function minText(f){ return f.print ? 6 : f.screen ? 12 : Math.max(12, Math.round(Math.min(f.w, f.h) * 0.02)); }
+DL.keepsRatio = function(id){ var b = ST && (ST.doc.blocks || []).filter(function(x){ return x.id === id; })[0]; return !!(b && keepsRatio(b)); };
+DL.minText = function(k){ return FORMATS[k] ? minText(FORMATS[k]) : 0; };
+function reformat(d, f){
+  var sx = f.w / d.w, sy = f.h / d.h, sm = Math.min(sx, sy), min = minText(f);
+  /* words that sit on a shape that keeps its ratio move with that shape, not with the page */
+  var on = {}; d.blocks.forEach(function(t){ var hb = t.kind === "text" ? holderOf(t, d) : null; if (hb && keepsRatio(hb)) on[t.id] = hb; });
+  var c0 = {}; d.blocks.forEach(function(b){ c0[b.id] = {x:b.x + b.w / 2, y:b.y + bh(b) / 2}; });
+  function even(b, k){ b.w = r1(b.w * k); if (b.h != null && b.kind !== "text") b.h = r1(b.h * k); if (b.thick > 0) b.thick = r1(Math.max(0.5, b.thick * k)); if (b.radius > 0) b.radius = r1(b.radius * k); }
+  /* the drawn height follows the size (the next draw measures it exactly) */
+  function textSize(b, k){ var s0 = b.size, s1 = Math.max(Math.min(min, s0), s0 * k); b.size = r1(s1); if (b.fh > 0) b.fh = r1(b.fh * s1 / s0); if (b.h != null) b.h = r1(b.h * s1 / s0); return s1 / s0; }
+  d.blocks.forEach(function(b){
+    var hb = on[b.id];
+    if (hb){ var hc = c0[hb.id], tc = c0[b.id], ts = textSize(b, sm); b.w = r1(b.w * Math.max(sm, ts));
+      b.x = r1(hc.x * sx + (tc.x - hc.x) * sm - b.w / 2); b.y = r1(hc.y * sy + (tc.y - hc.y) * sm - bh(b) / 2); return; }
+    if (keepsRatio(b)){ var c = c0[b.id]; even(b, sm); b.x = r1(c.x * sx - b.w / 2); b.y = r1(c.y * sy - bh(b) / 2); return; }
+    b.x = r1(b.x * sx); b.y = r1(b.y * sy);
+    if (b.kind === "text"){ var r = textSize(b, sm); b.w = r1(b.w * Math.max(sx, r)); return; }
+    b.w = r1(b.w * sx); b.h = r1(b.h * sy); if (b.thick > 0) b.thick = r1(Math.max(0.5, b.thick * sm)); if (b.radius > 0) b.radius = r1(b.radius * sm);
+  });
+}
 var KINDNAME = {text:"Text block", image:"Image block", shape:"Shape", icon:"Symbol"};
 function layerName(x){ return x.kind === "text" ? String(x.text).split("\n")[0].slice(0, 40) || "(empty text)" : x.kind === "image" ? (/^photo:/.test(x.src) ? "Your photo" : "Picture: " + (x.src || "").split(":")[1]) : x.kind === "icon" ? "Symbol: " + (ICON[x.icon] || ICON.star)[1] : "Shape: " + (SHAPE[x.shape] || SHAPE.rect)[1]; }
 function normHex(v){ var c = hex2rgb(v); return c ? rgb2hex(c) : null; }
@@ -2024,10 +2207,12 @@ Layout.inspector = function(soft){
   var unit = unitOf(), sw = function(attr, cur){ return colorPicker(attr, cur, attr === "bgc" ? "Background" : attr === "tc" ? "Text color" : "Fill"); };
   var h = "";
   if (b){
-    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + KINDNAME[b.kind] + '</h2><div class="row dl-lyb"><button class="btn small" id="l-dup" title="A copy 10 down and 10 to the right of this one">⧉ Duplicate</button><button class="btn small" id="l-dupin" title="A copy exactly on top of this one, selected so you can drag it">⧉ Duplicate in place</button><button class="btn small" id="l-back" title="Move it one layer back, behind the block under it">↓ Send backward</button><button class="btn small" id="l-fwd" title="Move it one layer forward, on top of the block above it">↑ Bring forward</button><button class="btn small" id="l-del" aria-label="Delete block">🗑 Delete</button></div></div>';
+    h += '<section class="dl-panel"><div class="dl-ph"><h2>' + KINDNAME[b.kind] + '</h2><div class="row dl-lyb"><button class="btn small" id="l-dup" title="A copy 10 down and 10 to the right of this one">⧉ Duplicate</button><button class="btn small" id="l-dupin" title="A copy exactly on top of this one, selected so you can drag it">⧉ Duplicate in place</button><button class="btn small" id="l-back" title="Move it one layer back, behind the block under it">↓ Send backward</button><button class="btn small" id="l-fwd" title="Move it one layer forward, on top of the block above it">↑ Bring forward</button><button type="button" class="btn small dl-hide" id="l-hide" aria-pressed="' + gone(b) + '" title="Hide the block without deleting it. It stays in Layers.">' + EYE + '<span>Hide</span></button><button class="btn small" id="l-del" aria-label="Delete block">🗑 Delete</button></div></div>';
     var capRow = '<div class="dl-fl" id="l-caprow"' + (b.kind === "icon" && !hasStrokes(b.icon) ? ' hidden' : '') + '><span class="small">Line ends</span><div class="seg3" role="group" aria-label="Line ends">' + [["round", "Round"], ["square", "Square"]].map(function(c){ return '<button type="button" data-cap="' + c[0] + '" aria-pressed="' + (capOf(b) === c[0]) + '">' + c[1] + '</button>'; }).join("") + '</div></div>';
     var kids = b.kind === "shape" ? contentsOf(b) : [], hold = b.kind === "text" ? holderOf(b) : null;
-    if (kids.length) h += '<div class="dl-kids"><span class="small muted">Text on this shape:</span>' + kids.map(function(k){ return '<button type="button" class="btn small" data-edittext="' + k.id + '">✎ Edit text: “' + esc(String(k.text).split("\n")[0].slice(0, 24)) + '”</button>'; }).join("") + '</div>';
+    if (b.kind === "shape") h += '<div class="dl-kids" id="l-kids"' + (kids.length ? '' : ' hidden') + '>' + kidsHTML(kids) + '</div>';
+    var mates = groupOf(b);
+    if (mates.length > 1) h += '<div class="dl-kids dl-grp" id="l-grp"><span class="small muted">Part of a group of ' + mates.length + ' blocks, added from a saved version. Dragging any of them moves the whole group.</span><label class="dl-sl"><span>Group size</span><input type="range" id="l-gsize" min="20" max="300" step="5" value="100"><output>100%</output></label><button type="button" class="btn small" id="l-ungroup">Ungroup</button></div>';
     if (hold) h += '<div class="dl-kids"><span class="small muted">This text sits on a shape.</span><button type="button" class="btn small" data-selblock="' + hold.id + '">Select the shape behind (' + esc(layerName(hold).replace(/^Shape: /, "")) + ')</button></div>';
     if (b.kind === "text"){
       h += '<label class="dl-fl"><span class="small">Words</span><textarea id="l-text" rows="3">' + esc(b.text) + '</textarea></label>' +
@@ -2038,8 +2223,9 @@ Layout.inspector = function(soft){
           '<label class="dl-sl"><span>Line height</span><input type="range" id="l-lh" min="0.8" max="2.4" step="0.05" value="' + (b.lh || 1.3) + '"><output>' + (+b.lh || 1.3).toFixed(2) + '</output></label>' +
           '<label class="dl-sl"><span>Tracking</span><input type="range" id="l-track" min="-60" max="400" step="5" value="' + (b.track || 0) + '"><output>' + (b.track || 0) + '</output></label>' +
         '</div>' +
-        '<div class="dl-alg"><div class="seg3" role="group" aria-label="Alignment">' + [["left", "Left"], ["center", "Center"], ["right", "Right"], ["justify", "Justify"]].map(function(a){ return '<button type="button" data-al="' + a[0] + '" aria-pressed="' + ((b.align || "left") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div><label class="small dl-chk"><input type="checkbox" id="l-caps"' + (b.caps ? ' checked' : '') + '> CAPITALS</label><label class="small dl-chk"' + (hasItalic(b.font) ? '' : ' title="This typeface has no italic file in the lab"') + '><input type="checkbox" id="l-ital"' + (b.italic && hasItalic(b.font) ? ' checked' : '') + (hasItalic(b.font) ? '' : ' disabled') + '> <i>Italic</i></label><label class="small dl-chk" title="Off: lines break only between words. On: a word too long for the block is split with a hyphen."><input type="checkbox" id="l-hyph"' + (b.hyph ? ' checked' : '') + '> Hyphens</label></div>' +
+        '<div class="dl-alg"><div class="seg3" role="group" aria-label="Alignment">' + [["left", "Left"], ["center", "Center"], ["right", "Right"], ["justify", "Justify"]].map(function(a){ return '<button type="button" data-al="' + a[0] + '" aria-pressed="' + ((b.align || "left") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div><label class="small dl-chk"><input type="checkbox" id="l-caps"' + (b.caps ? ' checked' : '') + '> CAPITALS</label><label class="small dl-chk"' + (hasItalic(b.font) ? '' : ' title="This typeface has no italic file in the lab"') + '><input type="checkbox" id="l-ital"' + (b.italic && hasItalic(b.font) ? ' checked' : '') + (hasItalic(b.font) ? '' : ' disabled') + '> <i>Italic</i></label><label class="small dl-chk" title="' + (boldW(b.font, b.weight) ? 'The words before the first line break are bold, like a heading. Press Enter after them.' : esc(FONT[b.font].name) + ' has no bolder weight in the lab') + '"><input type="checkbox" id="l-bold1"' + (b.bold1 && boldW(b.font, b.weight) ? ' checked' : '') + (boldW(b.font, b.weight) ? '' : ' disabled') + '> <b>Bold first line</b></label><label class="small dl-chk" title="Off: lines break only between words. On: a word too long for the block is split with a hyphen."><input type="checkbox" id="l-hyph"' + (b.hyph ? ' checked' : '') + '> Hyphens</label></div>' +
         '<p class="small muted dl-itnote">' + (hasItalic(b.font) ? '<i>Italic</i> uses ' + esc(FONT[b.font].name) + '’s own italic letters (a true italic).' : 'Italic: ' + esc(FONT[b.font].name) + ' has no italic file here, so the lab keeps it upright rather than fake a slant. For true italics, choose ' + FONTS.filter(function(f){ return f.it; }).map(function(f){ return f.name; }).join(" or ") + '.') + '</p>' +
+        '<p class="small muted dl-itnote">' + (boldW(b.font, b.weight) ? '<b>Bold first line</b> makes the words before the first line break bolder, like a heading that starts a paragraph: type the heading, press Enter, then the paragraph.' : '<b>Bold first line</b>: ' + esc(FONT[b.font].name) + ' has no bolder weight here' + (fw(b.font, b.weight) > 400 ? ' than ' + fw(b.font, b.weight) : '') + '. Choose a lighter Weight or another typeface.') + '</p>' +
         '<div class="dl-fl"><span class="small">Color</span>' + sw("tc", b.color) + '</div>' +
         '<p class="small dl-cr" id="l-cr"></p>';
     } else if (b.kind === "image"){
@@ -2061,6 +2247,7 @@ Layout.inspector = function(soft){
       h += '<div class="dl-fl"><span class="small">Symbol</span><div class="dl-icons" role="group" aria-label="Choose a symbol">' + ICONS.map(function(i){ return '<button type="button" data-icon="' + i[0] + '" aria-pressed="' + (b.icon === i[0]) + '" aria-label="' + esc(i[1]) + '" title="' + esc(i[1]) + '">' + iconSVG(i[0]) + '</button>'; }).join("") + '</div></div>' +
         '<p class="small muted">Want an emoji instead? Add a text block and type or paste one (🐔 ⏰). Emoji look different on each phone and computer, so the same design can change. These symbols look the same everywhere.</p>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Size</span><input type="range" id="l-isize" min="12" max="' + Math.round(Math.min(d.w, d.h)) + '" step="1" value="' + Math.round(b.w) + '"><output>' + Math.round(b.w) + ' ' + unit + '</output></label></div>' +
+        '<label class="small dl-chk"><input type="checkbox" id="l-keep"' + (b.free ? '' : ' checked') + '> Keep proportions</label><p class="small muted dl-keepn">' + (b.free ? 'Off: drag the handles or type Width and Height to stretch the symbol. A stretched logo or symbol looks wrong: use this only to show that mistake.' : 'On: the symbol keeps its shape. Turn it off only to show what a stretched (distorted) symbol looks like.') + '</p>' +
         '<div class="dl-fl"><span class="small">Color</span>' + sw("fc", b.fill) + '</div>' + capRow +
         '<p class="small dl-cr" id="l-cr"></p>';
     } else {
@@ -2073,11 +2260,15 @@ Layout.inspector = function(soft){
         '<div class="dl-fl"><span class="small">Arrowhead</span><div class="seg3" role="group" aria-label="Arrowhead">' + [["none", "None"], ["end", "End"], ["both", "Both"]].map(function(a){ return '<button type="button" data-arrow="' + a[0] + '" aria-pressed="' + ((b.arrow === "end" || b.arrow === "both" ? b.arrow : "none") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div></div>' +
         '<p class="small muted">The <b>End</b> arrowhead is on the right end (the bottom end of an upright line). To point it the other way, set <b>Angle °</b> to 180.</p>';
       else if (shp === "arc") h += '<div class="dl-sls"><label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div>' + capRow + '<p class="small muted">An arc is the top half of an oval. Make it wider, taller or flatter with the handles, and turn it with Rotate.</p>';
-      else if (shp === "rect") h += '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
+      if (OUTLINABLE[shp]){ var nf = noFill(b); h += '<div class="dl-fl"><span class="small">Fill or outline</span><div class="seg3" role="group" aria-label="Fill or outline">' + [["solid", "Fill: solid"], ["none", "Fill: none (outline only)"]].map(function(a){ return '<button type="button" data-fillmode="' + a[0] + '" aria-pressed="' + ((nf ? "none" : "solid") === a[0]) + '">' + a[1] + '</button>'; }).join("") + '</div></div>' +
+        (shp !== "arc" && nf ? '<div class="dl-sls"><label class="dl-sl"><span>Thickness</span><input type="range" id="l-thick" min="1" max="' + mxT + '" step="0.5" value="' + thickOf(b) + '"><output>' + thickOf(b) + ' ' + unit + '</output></label></div>' : '') +
+        '<p class="small muted">' + (shp === "arc" ? 'Fill: none draws the arc as a curved line of its Thickness. Fill: solid fills the half-oval (a dome).' : 'Fill: none draws only the outline, with its own Thickness, inside the box: a ring, a frame, a chain link.') + '</p>'; }
+      if (shp === "rect") h += '<div class="dl-sls"><label class="dl-sl"><span>Corners</span><input type="range" id="l-rad" min="0" max="' + Math.round(Math.min(b.w, b.h) / 2) + '" step="1" value="' + (b.radius || 0) + '"><output>' + (b.radius || 0) + '</output></label></div>';
     }
-    h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0.1" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label>' +
+    h += '<div class="dl-sls"><label class="dl-sl"><span>Opacity</span><input type="range" id="l-op" min="0" max="1" step="0.05" value="' + (b.opacity == null ? 1 : b.opacity) + '"><output>' + Math.round((b.opacity == null ? 1 : b.opacity) * 100) + '%</output></label>' +
       '<label class="dl-sl"><span>Rotate</span><input type="range" id="l-rot" min="-180" max="180" step="15" value="' + rotOf(b) + '" aria-valuetext="' + rotOf(b) + ' degrees"><output>' + rotOf(b) + '°</output></label></div>';
-    h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "text" || b.kind === "icon" ? [] : [["h", "Height"]]).concat([["rot", "Angle °"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(n[0] === "rot" ? rotOf(b) : b[n[0]]) + '" step="1" inputmode="decimal"' + (n[0] === "rot" ? ' min="-180" max="180"' : '') + '></label>'; }).join("") + '</div>' +
+    h += '<div class="dl-nums">' + [["x", "X"], ["y", "Y"], ["w", "Width"]].concat(b.kind === "icon" && !b.free ? [] : [["h", "Height"]]).concat([["rot", "Angle °"]]).map(function(n){ return '<label><span class="small">' + n[1] + '</span><input type="number" data-num="' + n[0] + '" value="' + r1(n[0] === "rot" ? rotOf(b) : b[n[0]]) + '" step="1" inputmode="decimal"' + (n[0] === "rot" ? ' min="-180" max="180"' : '') + '></label>'; }).join("") + '</div>' +
+      (b.kind === "text" ? '<label class="small dl-chk dl-hauto"><input type="checkbox" id="l-hauto"' + (b.fh > 0 ? '' : ' checked') + '> Auto height (the box grows with the words)</label><p class="small muted dl-hnote">Type a <b>Height</b> to fix the box, for example to a multiple of 8. If the words don’t fit, a warning shows under the page and the spill is shaded red.</p>' : '') +
       '<div class="dl-room"><button type="button" class="btn small" id="l-room">↧ Make room below</button><span class="small muted">Moves the blocks under this one down, so nothing overlaps it.</span></div></section>';
   } else {
     h += '<section class="dl-panel dl-nosel"><p class="small muted">Tap a block on the page to edit it, or add one below the page.</p></section>';
@@ -2089,21 +2280,38 @@ Layout.inspector = function(soft){
     (iconGrid(d) ? '<p class="small muted" id="l-icongrid">The page is 24 × 24 units (1 unit = ' + r1(iconGrid(d).u) + ' px), and blocks snap to whole units. Keep the icon inside the pink line: the shaded 2-unit edge is padding. The blue keylines are guides for size: round shapes fill the circle, square ones the square, tall ones the upright rectangle and wide ones the flat one, so icons in a set look the same size.</p></section>' :
     '<div class="dl-sls">' + [["cols", "Columns", 1, 12, 1], ["gutter", "Gutter", 0, Math.round(Math.min(d.w, d.h) * 0.08), 1], ["margin", "Margin", 0, Math.round(Math.min(d.w, d.h) * 0.2), 1], ["rows", "Rows", 1, 16, 1], ["baseline", "Baseline", 4, Math.round(Math.min(d.w, d.h) * 0.06), 1]].map(function(q){ var u = q[0] === "cols" || q[0] === "rows" ? "" : " " + unit; return '<label class="dl-sl"><span>' + q[1] + '</span><input type="range" data-grid="' + q[0] + '" data-u="' + u + '" min="' + q[2] + '" max="' + q[3] + '" step="' + q[4] + '" value="' + g[q[0]] + '"><output>' + g[q[0]] + u + '</output></label>'; }).join("") + '</div>' +
     '<p class="small muted">' + ((FORMATS[d.fmt] || {}).pages > 1 ? 'On a spread, Columns counts the columns on each page; each page has its own margins at the fold. ' : '') + 'Columns hold the content; gutters are the gaps between them; margins frame the page. The baseline grid is a fine rhythm for lines of text. ' + (unit === "pt" ? 'Print sizes are in points (pt): 72 points make an inch.' : 'Screen sizes are in pixels (px).') + '</p></section>');
-  h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : x.kind === "icon" ? "★" : "■") + '</span><span class="n">' + esc(layerName(x)) + '</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image, a shape or a symbol.</p>') + '</section>';
+  h += '<section class="dl-panel"><h2>Layers</h2><ol class="dl-layers" reversed>' + d.blocks.slice().reverse().map(function(x){ return '<li' + (gone(x) ? ' class="off"' : '') + '><button type="button" data-layer="' + x.id + '" aria-pressed="' + (x.id === self.sel) + '"><span class="k">' + (x.kind === "text" ? "T" : x.kind === "image" ? "▣" : x.kind === "icon" ? "★" : "■") + '</span><span class="n">' + esc(layerName(x)) + '</span></button><button type="button" class="dl-hide" data-hide="' + x.id + '" aria-pressed="' + gone(x) + '" aria-label="Hide ' + esc(layerName(x)) + '">' + EYE + '<span>Hide</span></button></li>'; }).join("") + '</ol>' + (d.blocks.length ? '' : '<p class="small muted">The page is empty. Add a heading, text, an image, a shape or a symbol.</p>') + '</section>';
   box.innerHTML = h;
   this.bindInsp(); this.contrastNote(); this.olapUI(); this.peekUI(true);
 };
+Layout.hideUI = function(){
+  var box = $("l-insp"); if (!box) return; var self = this;
+  qa("[data-hide]", box).concat(qa("#l-hide", box)).forEach(function(x){ var bl = self.find(x.getAttribute("data-hide") || self.sel); if (!bl) return; x.setAttribute("aria-pressed", String(gone(bl))); var li = x.closest("li"); if (li) li.classList.toggle("off", gone(bl)); });
+};
+/* the "✎ Edit text" buttons of the selected shape: rebuilt on every refresh (after typing, dragging, undo), so they stay while the shape is selected */
+function kidsHTML(kids){ return kids.length ? '<span class="small muted">Text on this shape:</span>' + kids.map(function(k){ return '<button type="button" class="btn small" data-edittext="' + k.id + '">✎ Edit text: “' + esc(String(k.text).split("\n")[0].slice(0, 24) || "(empty text)") + '”</button>'; }).join("") : ''; }
+Layout.kidsUI = function(){
+  var self = this, el = $("l-kids"), b = this.sel && this.find(this.sel); if (!el || !b || b.kind !== "shape") return;
+  var kids = contentsOf(b), html = kidsHTML(kids);
+  if (el.innerHTML !== html){ var f = document.activeElement && el.contains(document.activeElement) ? document.activeElement.getAttribute("data-edittext") : null; el.innerHTML = html; if (f){ var fb = el.querySelector('[data-edittext="' + f + '"]'); if (fb) fb.focus(); } }
+  el.hidden = !kids.length;
+  qa("[data-edittext]", el).forEach(function(x){ x.onclick = function(){ self.editText(x.getAttribute("data-edittext")); }; });
+};
 Layout.softSync = function(){
-  var box = $("l-insp"); if (!box) return; this.syncNums(); this.contrastNote(); this.olapUI();
+  var box = $("l-insp"); if (!box) return; this.syncNums(); this.kidsUI(); this.contrastNote(); this.olapUI(); this.hideUI();
   qa("[data-layer]", box).forEach(function(x){ var bl = this.find(x.getAttribute("data-layer")), n = x.querySelector(".n"); if (bl && n) n.textContent = layerName(bl); }, this);
   var b = this.sel && this.find(this.sel), is = $("l-isize"); if (b && is && document.activeElement !== is){ is.value = Math.round(b.w); is.nextElementSibling.textContent = Math.round(b.w) + " " + unitOf(); }
 };
 /* overlaps worth a warning: something lies on top of a text block or a symbol (a shape or picture under text is a background, so that's fine) */
 function bh(b){ return b.h || 10; }
+/* a block that isn't there: Hide is on, or Opacity is 0%. It stays in Layers (and can be selected there), but the page and the
+   PNG don't draw it, taps go through it, and overlap warnings, contrast checks and Make room below leave it out. */
+function gone(b){ return !!(b && (b.hide || (b.opacity != null && +b.opacity <= 0))); }
+var EYE = '<svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="currentColor"/><path class="slash" d="M4 4l16 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
 function overlaps(doc){
   var bl = doc.blocks || [], out = [];
   for (var i = 0; i < bl.length; i++) for (var j = i + 1; j < bl.length; j++){
-    var a = bl[i], c = bl[j]; if (a.kind !== "text" && a.kind !== "icon") continue;
+    var a = bl[i], c = bl[j]; if ((a.kind !== "text" && a.kind !== "icon") || gone(a) || gone(c)) continue;
     var A = bbox(a), C = bbox(c), ix = Math.min(A.x + A.w, C.x + C.w) - Math.max(A.x, C.x), iy = Math.min(A.y + A.h, C.y + C.h) - Math.max(A.y, C.y);
     if (ix > 1 && iy > 1) out.push([a, c]);
   }
@@ -2115,28 +2323,51 @@ function overlaps(doc){
 function holderOf(t, doc){
   doc = doc || ST.doc; if (!t || t.kind !== "text") return null;
   var bl = doc.blocks, T = bbox(t), ta = Math.max(1, T.w * T.h);
-  for (var j = bl.indexOf(t) - 1; j >= 0; j--){ var o = bl[j]; if (o.kind !== "shape" || isStroke(o)) continue; var O = bbox(o), oa = O.w * O.h;
-    if (T.x >= O.x - 2 && T.y >= O.y - 2 && T.x + T.w <= O.x + O.w + 2 && T.y + T.h <= O.y + O.h + 2 && oa <= 8 * ta && oa <= 0.4 * doc.w * doc.h) return o; }
+  for (var j = bl.indexOf(t) - 1; j >= 0; j--){ var o = bl[j]; if (o.kind !== "shape" || isStroke(o) || gone(o)) continue; var O = bbox(o), oa = O.w * O.h;
+    if (oa > 8 * ta || oa > 0.4 * doc.w * doc.h) continue;
+    if (T.x >= O.x - 2 && T.y >= O.y - 2 && T.x + T.w <= O.x + O.w + 2 && T.y + T.h <= O.y + O.h + 2) return o;
+    /* words wider (or, wrapped, taller) than their shape still belong to it: their center is on the shape, and the shape is
+       not a small dot under a big heading (at least 15% of the words' area) */
+    var tcx = T.x + T.w / 2, tcy = T.y + T.h / 2;
+    if (tcx >= O.x - 2 && tcx <= O.x + O.w + 2 && tcy >= O.y - 2 && tcy <= O.y + O.h + 2 && oa >= 0.15 * ta) return o; }
   return null;
 }
 function contentsOf(sh, doc){ doc = doc || ST.doc; return (doc.blocks || []).filter(function(t){ return t.kind === "text" && holderOf(t, doc) === sh; }); }
+/* a group (blocks added together with "Add to this page"): the other blocks with the same grp */
+function groupOf(b, doc){ doc = doc || ST.doc; return b && b.grp ? (doc.blocks || []).filter(function(o){ return o.grp === b.grp; }) : b ? [b] : []; }
+/* the blocks that move with b: a shape's words, and the rest of b's group (and their words) */
+function movers(b){
+  var out = [], seen = {}; seen[b.id] = 1;
+  function add(o){ if (!seen[o.id]){ seen[o.id] = 1; out.push(o); } }
+  groupOf(b).forEach(function(o){ add(o); if (o.kind === "shape") contentsOf(o).forEach(add); });
+  return out;
+}
+DL.groupOf = function(id){ var b = ST && (ST.doc.blocks || []).filter(function(x){ return x.id === id; })[0]; return groupOf(b).map(function(o){ return o.id; }); };
 DL.holderOf = function(id){ var b = ST && (ST.doc.blocks || []).filter(function(x){ return x.id === id; })[0], h = b && holderOf(b); return h ? h.id : null; };
 /* the lines a text block is set in (for checks): the same wrap the page and the PNG use */
 DL.lines = function(id){ var b = ST && ST.doc && (ST.doc.blocks || []).filter(function(x){ return x.id === id; })[0]; if (!b || b.kind !== "text") return null; var x = mkCanvas(10, 10).getContext("2d"); setText(x, b.text, 0, 0, Math.max(8, b.w), b, true); return {lines:setText.lines.slice(), over:setText.over}; };
+/* a text block with a typed Height (fh) whose words need more room: [block, the height the words need]. The words are never
+   cut off: they spill below the box, the spill is shaded red on the page (not in the PNG), and a warning says what to change. */
+var MCX = null;
+function textNeed(b){ MCX = MCX || mkCanvas(10, 10).getContext("2d"); return Math.max(4, setText(MCX, b.text, 0, 0, Math.max(8, b.w), b, true)); }
+function spills(doc){ return (doc.blocks || []).filter(function(b){ return b.kind === "text" && b.fh > 0 && !gone(b); }).map(function(b){ return [b, textNeed(b)]; }).filter(function(p){ return p[1] > p[0].fh + 0.5; }); }
+DL.spills = function(){ return ST && ST.doc ? spills(ST.doc).map(function(p){ return [p[0].id, r1(p[1])]; }) : []; };
 DL.overlaps = function(){ return ST && ST.doc ? overlaps(ST.doc).map(function(p){ return [p[0].id, p[1].id]; }) : []; };
 Layout.olapUI = function(){
   var el = $("l-olap"); if (!el || !ST) return; var o = overlaps(ST.doc);
   var ids = {}; o.forEach(function(p){ ids[p[0].id] = ids[p[1].id] = 1; }); var n = Object.keys(ids).length;
-  var over = this.over || {}, wide = (ST.doc.blocks || []).filter(function(b){ return b.kind === "text" && over[b.id]; }), msg = [];
+  var over = this.over || {}, wide = (ST.doc.blocks || []).filter(function(b){ return b.kind === "text" && over[b.id] && !gone(b); }), msg = [];
   if (o.length) msg.push('<span aria-hidden="true">⚠</span> <b>Blocks overlap.</b> ' + n + ' blocks have a red dashed outline. Drag a block away, or select the upper block and tap <b>↧ Make room below</b>.');
   if (wide.length) msg.push('<span aria-hidden="true">⚠</span> <b>A word is wider than its block:</b> “' + esc(over[wide[0].id]) + '”. Make the text smaller or the block wider' + (wide[0].hyph ? '.' : ', or tick <b>Hyphens</b> to split long words.'));
+  var sp = spills(ST.doc), u = unitOf();
+  if (sp.length) msg.push('<span aria-hidden="true">⚠</span> <b>The words don’t fit the Height</b> of ' + (sp.length === 1 ? '“' + esc(layerName(sp[0][0]).slice(0, 30)) + '”' : sp.length + ' text blocks') + ': they need ' + r1(sp[0][1]) + ' ' + u + ', and the box is ' + r1(sp[0][0].fh) + ' ' + u + '. The spill is shaded red. Make the Height bigger, the words shorter or smaller, or tick <b>Auto height</b>.');
   el.hidden = !msg.length;
   el.innerHTML = msg.join("<br>");
 };
 /* push the blocks under b down, all together, until they clear its bottom edge (one undo step) */
 Layout.makeRoom = function(b){
   var d = ST.doc, gap = Math.max(4, (d.grid && d.grid.gutter) || 8), bottom = b.y + bh(b);
-  var hits = d.blocks.filter(function(o){ return o !== b && o.y > b.y + 0.5 && o.x < b.x + b.w && o.x + o.w > b.x && o.y < bottom + gap - 0.5; });
+  var hits = d.blocks.filter(function(o){ return o !== b && !gone(o) && o.y > b.y + 0.5 && o.x < b.x + b.w && o.x + o.w > b.x && o.y < bottom + gap - 0.5; });
   if (!hits.length){ toast("Nothing under this block needs to move."); return; }
   var top = Math.min.apply(null, hits.map(function(o){ return o.y; })), shift = r1(bottom + gap - top), n = 0, out = false;
   d.blocks.forEach(function(o){ if (o !== b && o.y >= top - 0.01){ o.y = r1(o.y + shift); n++; if (o.y + bh(o) > d.h + 0.5) out = true; } });
@@ -2147,15 +2378,27 @@ function unitOf(){ return ST && ST.doc && (FORMATS[ST.doc.fmt] || {}).print ? "p
 Layout.syncNums = function(){ var b = this.sel && this.find(this.sel); if (!b) return; qa("[data-num]", $("l-insp")).forEach(function(i){ var k = i.getAttribute("data-num"); if (document.activeElement !== i) i.value = r1(k === "rot" ? rotOf(b) : b[k]); }); this.rotUI(); };
 /* the Rotate slider, its readout and the Angle box follow the block (after a handle drag or [ ]) */
 Layout.rotUI = function(){ var b = this.sel && this.find(this.sel), el = $("l-rot"); if (!b || !el) return; var a = rotOf(b); if (document.activeElement !== el) el.value = a; el.setAttribute("aria-valuetext", a + " degrees"); el.nextElementSibling.textContent = a + "°"; var n = $("l-insp").querySelector('[data-num="rot"]'); if (n && document.activeElement !== n) n.value = a; };
+/* the colors a reader actually sees for a text block or symbol: the page, then every filled shape under its center (lowest
+   first), each laid over what is behind it at its Opacity; then the text or symbol itself at its Opacity over all that.
+   (A 25% blue tint over white is a pale blue; black text at 50% is a mid gray.) mixed: some Opacity below 100% counted. */
+function seenColors(doc, b){
+  var bl = doc.blocks || [], i0 = bl.indexOf(b), under = normHex(doc.bg) || "#ffffff", mixed = false, cx = b.x + b.w / 2, cy = b.y + bh(b) / 2;
+  if (gone(b)) return null;
+  bl.forEach(function(o, i){ if (i >= i0 || gone(o) || o.kind !== "shape" || !normHex(o.fill) || noFill(o) || o.shape === "line") return; if (cx >= o.x && cx <= o.x + o.w && cy >= o.y && cy <= o.y + bh(o)){ var a = o.opacity == null ? 1 : +o.opacity; if (a < 1) mixed = true; under = blend(under, o.fill, clamp(a, 0, 1)); } });
+  var col = normHex(b.kind === "icon" ? b.fill : b.color); if (!col) return null;
+  var ab = b.opacity == null ? 1 : +b.opacity; if (ab < 1){ mixed = true; col = blend(under, col, clamp(ab, 0, 1)); }
+  return {fg:col, bg:under, mixed:mixed};
+}
+DL.seen = function(id){ var b = ST && (ST.doc.blocks || []).filter(function(x){ return x.id === id; })[0], c = b && seenColors(ST.doc, b); return c ? {fg:c.fg, bg:c.bg, mixed:c.mixed, r:contrast(c.fg, c.bg)} : null; };
 Layout.contrastNote = function(){
   var b = this.sel && this.find(this.sel), el = $("l-cr"); if (!b || !el || (b.kind !== "text" && b.kind !== "icon")) return;
-  var under = ST.doc.bg || "#ffffff"; ST.doc.blocks.forEach(function(o){ if (o === b || o.kind !== "shape") return; if (ST.doc.blocks.indexOf(o) < ST.doc.blocks.indexOf(b) && b.x + b.w / 2 >= o.x && b.x + b.w / 2 <= o.x + o.w && b.y + (b.h || 0) / 2 >= o.y && b.y + (b.h || 0) / 2 <= o.y + o.h) under = o.fill; });
-  var col = b.kind === "icon" ? b.fill : b.color;
-  if (!hex2rgb(under) || !hex2rgb(col)) { el.textContent = ""; return; }
-  if (b.kind === "icon"){ var ri = contrast(col, under); el.innerHTML = (ri >= 3 ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + ratioTxt(ri) + " : 1</b> " + (ri >= 3 ? "(passes: symbols need 3 : 1)" : "(symbols need 3 : 1)"); el.className = "small dl-cr " + (ri >= 3 ? "ok" : "warn"); return; }
+  if (gone(b)){ el.innerHTML = '<span aria-hidden="true">👁</span> Hidden' + (b.hide ? '' : ' (Opacity 0%)') + ': not checked for contrast, and not in the PNG.'; el.className = "small dl-cr"; return; }
+  var sc = seenColors(ST.doc, b); if (!sc){ el.textContent = ""; return; }
+  var col = sc.fg, under = sc.bg, see = sc.mixed ? ' <span class="dl-crsee">Opacity counted: you see <span class="dl-crsw" style="background:' + col + '" aria-hidden="true"></span>' + col.toUpperCase() + ' on <span class="dl-crsw" style="background:' + under + '" aria-hidden="true"></span>' + under.toUpperCase() + '.</span>' : '';
+  if (b.kind === "icon"){ var ri = contrast(col, under); el.innerHTML = (ri >= 3 ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + ratioTxt(ri) + " : 1</b> " + (ri >= 3 ? "(passes: symbols need 3 : 1)" : "(symbols need 3 : 1)") + see; el.className = "small dl-cr " + (ri >= 3 ? "ok" : "warn"); return; }
   /* WCAG large text: 24 CSS px, or 18.66 px bold. Print formats are measured in points, where that is 18 pt, or 14 pt bold. */
   var pt = !!(FORMATS[ST.doc.fmt] || {}).print, r = contrast(col, under), big = pt ? b.size >= 18 || (b.size >= 14 && b.weight >= 700) : b.size >= 24 || (b.size >= 18.66 && b.weight >= 700), need = big ? 3 : 4.5;
-  el.innerHTML = (r >= need ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + ratioTxt(r) + " : 1</b> " + (r >= need ? "(passes AA" + (big ? " for large text" : "") + ")" : "(AA needs " + need + " : 1" + (big ? " for large text" : "") + ")");
+  el.innerHTML = (r >= need ? "✓" : "⚠") + " Contrast with what’s behind it: <b>" + ratioTxt(r) + " : 1</b> " + (r >= need ? "(passes AA" + (big ? " for large text" : "") + ")" : "(AA needs " + need + " : 1" + (big ? " for large text" : "") + ")") + see;
   el.className = "small dl-cr " + (r >= need ? "ok" : "warn");
 };
 Layout.bindInsp = function(){
@@ -2176,10 +2419,20 @@ Layout.bindInsp = function(){
   function rng(id, k, fmt){ var el = $(id); if (!el || !b) return; el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = fmt ? fmt(+el.value) : el.value; live(); }; el.onchange = function(){ commit(); }; }
   if (b){
     $("l-del").onclick = function(){ self.remove(); };
-    qa("[data-edittext]", box).forEach(function(x){ x.onclick = function(){ self.editText(x.getAttribute("data-edittext")); }; });
+    if ($("l-ungroup")) $("l-ungroup").onclick = function(){ groupOf(b).forEach(function(o){ delete o.grp; }); commit(); self.inspector(); toast("Ungrouped: each block moves on its own now."); };
+    /* Group size: the whole group grows or shrinks evenly around its center (never stretched) */
+    var gs = $("l-gsize"); if (gs){ var base = groupOf(b).map(function(o){ return JSON.parse(JSON.stringify(o)); }), gx0 = Infinity, gy0 = Infinity, gx1 = -Infinity, gy1 = -Infinity;
+      base.forEach(function(o){ var r = bbox(o); gx0 = Math.min(gx0, r.x); gy0 = Math.min(gy0, r.y); gx1 = Math.max(gx1, r.x + r.w); gy1 = Math.max(gy1, r.y + r.h); });
+      var gcx = (gx0 + gx1) / 2, gcy = (gy0 + gy1) / 2;
+      gs.oninput = function(){ var k = +gs.value / 100; gs.nextElementSibling.textContent = gs.value + "%";
+        base.forEach(function(o0){ var o = self.find(o0.id); if (!o) return; o.x = r1(gcx + (o0.x - gcx) * k); o.y = r1(gcy + (o0.y - gcy) * k); o.w = r1(Math.max(1, o0.w * k));
+          if (o0.h != null && o.kind !== "text") o.h = r1(Math.max(1, o0.h * k)); if (o0.size != null) o.size = r1(Math.max(1, o0.size * k)); if (o0.fh > 0) o.fh = r1(o0.fh * k); if (o0.thick > 0) o.thick = r1(Math.max(0.5, o0.thick * k)); if (o0.radius > 0) o.radius = r1(o0.radius * k); });
+        live(); self.syncNums(); };
+      gs.onchange = function(){ commit(); self.inspector(); self.olapUI(); }; }
+    self.kidsUI();
     qa("[data-selblock]", box).forEach(function(x){ x.onclick = function(){ self.sel = x.getAttribute("data-selblock"); self.selUI(); self.inspector(); }; });
     /* ⧉ Duplicate: the copy lands 10 down and 10 right; ⧉ Duplicate in place: exactly on top, selected, ready to drag */
-    function dup(off){ var c = JSON.parse(JSON.stringify(b)); c.id = uid(); c.x += off; c.y += off; d.blocks.splice(d.blocks.indexOf(b) + 1, 0, c); self.sel = c.id; self.draw(); commit(); self.inspector(); if (!off) toast("Copy made on top of the original. Drag it to move it."); }
+    function dup(off){ var c = JSON.parse(JSON.stringify(b)); c.id = uid(); delete c.grp; c.x += off; c.y += off; d.blocks.splice(d.blocks.indexOf(b) + 1, 0, c); self.sel = c.id; self.draw(); commit(); self.inspector(); if (!off) toast("Copy made on top of the original. Drag it to move it."); }
     $("l-dup").onclick = function(){ dup(10); };
     $("l-dupin").onclick = function(){ dup(0); };
     qa("[data-cap]", box).forEach(function(x){ x.onclick = function(){ b.cap = x.getAttribute("data-cap"); qa("[data-cap]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
@@ -2195,6 +2448,7 @@ Layout.bindInsp = function(){
       qa("[data-al]", box).forEach(function(x){ x.onclick = function(){ b.align = x.getAttribute("data-al"); qa("[data-al]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); live(); commit(); }; });
       $("l-caps").onchange = function(){ b.caps = this.checked; live(); commit(); };
       $("l-ital").onchange = function(){ if (this.checked) b.italic = true; else delete b.italic; needFonts([[b.font, b.weight, !!b.italic]]).then(live); live(); commit(); };
+      $("l-bold1").onchange = function(){ if (this.checked) b.bold1 = true; else delete b.bold1; needFonts(self.fontList()).then(live); live(); commit(); };
       $("l-hyph").onchange = function(){ if (this.checked) b.hyph = true; else delete b.hyph; live(); commit(); };
       colorBind("tc", function(v){ b.color = v; });
     } else if (b.kind === "image"){
@@ -2220,10 +2474,12 @@ Layout.bindInsp = function(){
       rng("l-rad", "radius");
     } else if (b.kind === "icon"){
       qa("[data-icon]", box).forEach(function(x){ x.onclick = function(){ b.icon = x.getAttribute("data-icon"); qa("[data-icon]", box).forEach(function(y){ y.setAttribute("aria-pressed", String(y === x)); }); var cr = $("l-caprow"); if (cr) cr.hidden = !hasStrokes(b.icon); live(); commit(); self.softSync(); }; });
-      var isz = $("l-isize"); isz.oninput = function(){ var v = +isz.value, cx = b.x + b.w / 2, cy = b.y + b.h / 2; b.w = b.h = v; b.x = r1(cx - v / 2); b.y = r1(cy - v / 2); isz.nextElementSibling.textContent = v + " " + unitOf(); live(); self.syncNums(); }; isz.onchange = function(){ commit(); self.olapUI(); };
+      var isz = $("l-isize"); isz.oninput = function(){ var v = +isz.value, cx = b.x + b.w / 2, cy = b.y + b.h / 2; if (b.free){ b.h = r1(b.h * v / Math.max(1, b.w)); b.w = v; } else b.w = b.h = v; b.x = r1(cx - v / 2); b.y = r1(cy - v / 2); isz.nextElementSibling.textContent = v + " " + unitOf(); live(); self.syncNums(); }; isz.onchange = function(){ commit(); self.olapUI(); };
       colorBind("fc", function(v){ b.fill = v; });
+      $("l-keep").onchange = function(){ if (this.checked){ var cy = b.y + b.h / 2; delete b.free; b.h = b.w; b.y = r1(cy - b.h / 2); } else b.free = true; live(); self.selUI(); commit(); self.inspector(); };
     } else {
       qa("[data-shape]", box).forEach(function(x){ x.onclick = function(){ self.setShape(b, x.getAttribute("data-shape")); }; });
+      qa("[data-fillmode]", box).forEach(function(x){ x.onclick = function(){ var m = x.getAttribute("data-fillmode"); if ((b.shape === "arc" ? "none" : "solid") === m) delete b.fillmode; else b.fillmode = m; if (m === "none" && !(b.thick > 0)) b.thick = Math.max(2, Math.round(Math.min(d.w, d.h) * 0.008)); live(); commit(); self.inspector(); }; });
       colorBind("fc", function(v){ b.fill = v; });
       rng("l-rad", "radius");
       /* a line: its thickness is the short side of its box, its length the long side; both keep the line's center */
@@ -2231,14 +2487,27 @@ Layout.bindInsp = function(){
       var ln = $("l-len"); if (ln){ ln.oninput = function(){ var L = +ln.value; if (b.w >= b.h){ b.x = r1(b.x + b.w / 2 - L / 2); b.w = L; } else { b.y = r1(b.y + b.h / 2 - L / 2); b.h = L; } ln.nextElementSibling.textContent = L + " " + unitOf(); live(); self.syncNums(); self.selUI(); }; ln.onchange = function(){ commit(); }; }
       qa("[data-ldir]", box).forEach(function(x){ x.onclick = function(){ var up = x.getAttribute("data-ldir") === "up"; if (up !== (b.w < b.h)){ var cx = b.x + b.w / 2, cy = b.y + b.h / 2, w = b.w; b.w = b.h; b.h = w; b.x = r1(cx - b.w / 2); b.y = r1(cy - b.h / 2); } live(); commit(); self.inspector(); }; });
     }
-    rng("l-op", "opacity", function(v){ return Math.round(v * 100) + "%"; });
+    rng("l-op", "opacity", function(v){ self.hideUI(); return Math.round(v * 100) + "%"; });
     var rt = $("l-rot"); rt.oninput = function(){ var a = snapAngle(+rt.value, 1); if (a) b.rot = a; else delete b.rot; self.rotUI(); live(); self.selUI(); }; rt.onchange = function(){ commit(); };
-    qa("[data-num]", box).forEach(function(i){ i.onchange = function(){ var v = parseFloat(i.value); if (isNaN(v)) return; var k = i.getAttribute("data-num"); if (k === "rot"){ v = snapAngle(v, 1); if (v) b.rot = v; else delete b.rot; } else b[k] = (k === "w" || k === "h") ? Math.max(b.kind === "shape" && b.shape === "line" ? 1 : 4, v) : v; if (b.kind === "icon" && k === "w") b.h = b[k]; live(); self.selUI(); commit(); self.softSync(); }; });
+    /* typed numbers. A shape's words (a button's label, a bar's title) move with it, exactly as when it is dragged.
+       A text block's Height fixes its box (fh); Auto height lets the words set it again. */
+    qa("[data-num]", box).forEach(function(i){ i.onchange = function(){ var v = parseFloat(i.value); if (isNaN(v)) return; var k = i.getAttribute("data-num");
+      if (k === "rot"){ v = snapAngle(v, 1); if (v) b.rot = v; else delete b.rot; }
+      else if (k === "x" || k === "y"){ var dv = v - b[k]; movers(b).forEach(function(t){ t[k] = r1(t[k] + dv); }); b[k] = v; }
+      else if (k === "h" && b.kind === "text"){ b.fh = Math.max(4, v); b.h = b.fh; var ha = $("l-hauto"); if (ha) ha.checked = false; }
+      else b[k] = (k === "w" || k === "h") ? Math.max(b.kind === "shape" && b.shape === "line" ? 1 : 4, v) : v;
+      if (b.kind === "icon" && k === "w" && !b.free) b.h = b[k]; live(); self.selUI(); commit(); self.softSync(); }; });
+    var hau = $("l-hauto"); if (hau) hau.onchange = function(){ if (this.checked) delete b.fh; else b.fh = Math.ceil(bh(b)); live(); self.selUI(); commit(); self.softSync(); };
     $("l-room").onclick = function(){ self.makeRoom(b); };
   }
   $("l-fmt").onchange = function(){ self.setFormat(this.value); };
   colorBind("bgc", function(v){ d.bg = v; $("l-page").style.setProperty("--pbg", v); });
   qa("[data-grid]", box).forEach(function(i){ i.oninput = function(){ d.grid[i.getAttribute("data-grid")] = +i.value; i.nextElementSibling.textContent = i.value + (i.getAttribute("data-u") || ""); self.overlay(); }; i.onchange = commit; });
+  /* 👁 Hide (in the block's buttons and on each layer): on hides the block, off shows it again (at 100% if its Opacity was 0%) */
+  qa("[data-hide], #l-hide", box).forEach(function(x){ x.onclick = function(){ var hb = self.find(x.getAttribute("data-hide") || self.sel); if (!hb) return; var was = gone(hb);
+    if (was){ delete hb.hide; if (hb.opacity != null && +hb.opacity <= 0) delete hb.opacity; } else hb.hide = true;
+    self.draw(); commit(); self.inspector(); var nb = $("l-insp").querySelector(x.id === "l-hide" ? "#l-hide" : '[data-hide="' + hb.id + '"]'); if (nb) try { nb.focus({preventScroll:true}); } catch(e){ nb.focus(); }
+    toast(was ? "Shown again" : "Hidden. It stays in Layers: tap Hide there to show it again."); }; });
   qa("[data-layer]", box).forEach(function(x){ x.onclick = function(){ var id = x.getAttribute("data-layer"); self.sel = id; self.selUI(); self.inspector(); var nb = $("l-insp").querySelector('[data-layer="' + id + '"]'); if (nb) try { nb.focus({preventScroll:true}); } catch(e){ nb.focus(); } self.tapHint(); }; });
 };
 /* the PNG (and thumbnails, and the before/after): the document drawn by the same renderer */
@@ -2265,6 +2534,19 @@ document.addEventListener("keydown", function(e){
 });
 window.addEventListener("hashchange", function(){ if (ST) saveNow(); render(); });
 window.addEventListener("pagehide", function(){ if (ST) saveNow(); });
+/* the sticky toolbar never covers "Compare two versions" or the before/after wipe: while an open compare panel reaches the
+   band where the toolbar sticks, the toolbar lets go and scrolls away with the page (it sticks again once the panel is past) */
+function barGuard(){
+  var b = document.querySelector(".dl-bar"); if (!b) return;
+  if (!b.classList.contains("dl-unstuck")) b._top = parseFloat(getComputedStyle(b).top) || 0;
+  var top = b._top || 0, band = top + b.offsetHeight + 8, hit = false;
+  qa(".dl-cmpc").forEach(function(p){ if (p.hidden) return; var r = p.getBoundingClientRect(); if (r.height && r.top < band && r.bottom > top - 8) hit = true; });
+  b.classList.toggle("dl-unstuck", hit);
+}
+var guardF = 0; function guardSoon(){ if (!guardF) guardF = requestAnimationFrame(function(){ guardF = 0; barGuard(); }); }
+window.addEventListener("scroll", guardSoon, {passive:true}); window.addEventListener("resize", guardSoon);
+if (typeof MutationObserver === "function") new MutationObserver(guardSoon).observe(document.documentElement, {subtree:true, childList:true, attributes:true, attributeFilter:["hidden"]});
+DL.barGuard = barGuard;
 DL.start = function(){
   ICA.base = "../"; document.documentElement.classList.add("dl-body");
   bar = ICA.topbar("Design Lab"); app = document.getElementById("app");

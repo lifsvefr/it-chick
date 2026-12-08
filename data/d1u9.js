@@ -149,9 +149,9 @@ ICA.addUnit({
       {t:"Make it as detailed as possible, so that every visitor sees exactly what happens", why:"More detail often makes a small sign harder to read."},
       {t:"Use a color that means medicine", why:"Color alone can’t say “blood tests”, and color meanings vary."}
     ]},
-    {id:"d1u9-l1-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><path class="d-ink" d="M64 40 V70 M53 60 L64 71 L75 60 M46 70 V80 H82 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="100" text-anchor="middle" class="s">(no label)</text><path class="d-ink" d="M206 40 V70 M195 60 L206 71 L217 60 M188 70 V80 H224 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="66" font-weight="bold">Download</text><text x="85" y="30" text-anchor="middle" font-weight="bold">A</text><text x="255" y="30" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two buttons. A shows only an arrow pointing down into a tray. B shows the same icon with the word Download next to it.", q:"Which button follows the usability advice in this lesson?", options:[
-      {t:"B", ok:true, why:"The label removes the guessing: the arrow into a tray could mean download, save or import."},
-      {t:"A", why:"Only a few icons, such as home and search, are understood without words. This one splits people."}
+    {id:"d1u9-l1-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><path class="d-ink" d="M64 40 V70 M53 60 L64 71 L75 60 M46 70 V80 H82 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="100" text-anchor="middle" class="s">(no label)</text><path class="d-ink" d="M206 40 V70 M195 60 L206 71 L217 60 M188 70 V80 H224 V70" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="236" y="66" font-weight="bold">Download</text><text x="85" y="30" text-anchor="middle" font-weight="bold">B</text><text x="255" y="30" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two buttons. B shows only an arrow pointing down into a tray. A shows the same icon with the word Download next to it.", q:"Which button follows the usability advice in this lesson?", options:[
+      {t:"A", ok:true, why:"The label removes the guessing: the arrow into a tray could mean download, save or import."},
+      {t:"B", why:"Only a few icons, such as home and search, are understood without words. This one splits people."}
     ]},
     {id:"d1u9-l1-x5", after:4, type:"mcq", q:"Why can the floppy-disk “save” icon confuse some users?", options:[
       {t:"Many users have never seen a floppy disk", ok:true, why:"It began as a pictogram of an object; for many people today it is a symbol by agreement."},
@@ -292,8 +292,8 @@ ICA.addUnit({
       {t:"Stop one step before the meaning is lost", why:"That is the simplest version that still works."}
     ]},
     {id:"d1u9-l2-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><circle class="d-inkf" cx="85" cy="60" r="32"/><circle class="d-panel" cx="85" cy="60" r="22" stroke-width="0"/><rect class="d-inkf" x="216" y="34" width="62" height="56" rx="8"/><path class="d-ink" d="M284 46 C304 46 304 78 284 78" stroke-width="8"/><text x="22" y="30" font-weight="bold">A</text><text x="192" y="30" font-weight="bold">B</text></svg>', alt:"Two silhouettes of a cup. A is seen from above: a dark ring. B is seen from the side: a body with a handle on the right, with a gap.", q:"Which view makes the better cup pictogram?", options:[
-      {t:"B", ok:true, why:"The side view shows the handle, the feature that says “cup”."},
-      {t:"A", why:"From above, a cup is a ring that could be a plate, a tire or a donut."}
+      {t:"A", why:"From above, a cup is a ring that could be a plate, a tire or a donut."},
+      {t:"B", ok:true, why:"The side view shows the handle, the feature that says “cup”."}
     ]},
     {id:"d1u9-l2-x4", after:2, type:"mcq", q:"In a small pictogram, the handle of a cup touches the cup’s body. What will probably happen?", options:[
       {t:"When small, the parts merge", ok:true, why:"Without a gap of negative space, the shapes run together."},
@@ -612,8 +612,8 @@ ICA.addUnit({
       {t:"Add a long paragraph under the diagram", why:"Text can help, but it doesn’t fix the crowded diagram."}
     ]},
     {id:"d1u9-l4-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="10" width="150" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="180" y="10" width="150" height="100" rx="6" stroke-width="2"/><circle class="d-lup" cx="60" cy="60" r="24" stroke-width="2"/><text x="56" y="65" class="s">1</text><text x="104" y="50" class="s">1 Lens</text><text x="104" y="70" class="s">2 Button</text><rect class="d-inkf" x="50" y="22" width="20" height="8"/><text x="72" y="30" class="s">2</text><circle class="d-lup" cx="230" cy="60" r="24" stroke-width="2"/><rect class="d-inkf" x="220" y="22" width="20" height="8"/><path class="d-soft" d="M254 60 H270 M240 26 H270" stroke-width="1.5"/><text x="274" y="64" class="s">Lens</text><text x="274" y="30" class="s">Button</text><text x="20" y="104" font-weight="bold">A</text><text x="190" y="104" font-weight="bold">B</text></svg>', alt:"Two drawings of a simple camera part. A uses numbers on the parts and a list of names beside them. B puts the names Lens and Button next to the parts with short lines.", q:"Which version follows the spatial contiguity principle?", options:[
-      {t:"B", ok:true, why:"The words are next to the parts, so the eye doesn’t jump back and forth."},
-      {t:"A", why:"Numbers and a list make the reader match them up."}
+      {t:"A", why:"Numbers and a list make the reader match them up."},
+      {t:"B", ok:true, why:"The words are next to the parts, so the eye doesn’t jump back and forth."}
     ]},
     {id:"d1u9-l4-x4", after:3, type:"mcq", q:"Why should the steps in a wordless instruction sheet be numbered?", options:[
       {t:"The order is then clear in every reading direction", ok:true, why:"Numbers show the order whatever the reader’s habit."},
@@ -776,9 +776,9 @@ ICA.addUnit({
       {t:"“Room 104” next to a door", b:0, why:"It names the place you are at."},
       {t:"“Car park ↑”", b:1, why:"An arrow and a destination: directional."}
     ]},
-    {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. A lists Lifts right, Café left, Exit right in one column. B puts Café with a left arrow at the left, and Lifts and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
-      {t:"B", ok:true, why:"Places are grouped by direction, and each arrow is on the side it points."},
-      {t:"A", why:"Directions are mixed, so the reader has to check every line."}
+    {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">B</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">A</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. B lists Lifts right, Café left, Exit right in one column. A puts Café with a left arrow at the left, and Lifts and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
+      {t:"A", ok:true, why:"Places are grouped by direction, and each arrow is on the side it points."},
+      {t:"B", why:"Directions are mixed, so the reader has to check every line."}
     ]},
     {id:"d1u9-l5-x3", after:2, type:"mcq", q:"In most sign systems, what does an arrow pointing straight up mean?", options:[
       {t:"Go straight ahead", ok:true, why:"Up means forward, the way the reader is facing."},
@@ -1113,8 +1113,8 @@ ICA.addUnit({
    try:[
     {id:"d1u9-l7-x1", after:0, type:"match", q:"Match each person to their part in the Isotype story.", pairs:[["Otto Neurath","Directed the Vienna museum and led the method","He wanted everyone to understand social facts."],["Marie Reidemeister (Neurath)","The transformer: turned data into chart plans","She decided what each chart should say and how."],["Gerd Arntz","Drew the symbols, cut as linocuts","His simple figures could be repeated exactly."]]},
     {id:"d1u9-l7-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><g class="d-inkf"><circle cx="40" cy="70" r="6"/><rect x="34" y="78" width="12" height="20" rx="3"/><circle cx="110" cy="50" r="14"/><rect x="96" y="68" width="28" height="48" rx="8"/></g><text x="180" y="18" font-weight="bold">B</text><g class="d-inkf"><circle cx="200" cy="50" r="6"/><rect x="194" y="58" width="12" height="20" rx="3"/><circle cx="200" cy="96" r="6"/><rect x="194" y="104" width="12" height="20" rx="3"/><circle cx="224" cy="96" r="6"/><rect x="218" y="104" width="12" height="20" rx="3"/><circle cx="248" cy="96" r="6"/><rect x="242" y="104" width="12" height="20" rx="3"/></g></svg>', alt:"A shows a small person figure and a much bigger person figure. B shows one small figure in the top row and three figures of the same size in the bottom row.", q:"A town’s population grew three times. Which picture follows Isotype’s rules?", options:[
-      {t:"B", ok:true, why:"Three same-size figures against one: you can count the change."},
-      {t:"A", why:"A figure drawn bigger exaggerates the change, because area grows faster than height."}
+      {t:"A", why:"A figure drawn bigger exaggerates the change, because area grows faster than height."},
+      {t:"B", ok:true, why:"Three same-size figures against one: you can count the change."}
     ]},
     {id:"d1u9-l7-x3", after:1, type:"number", q:"In an Isotype chart, each symbol stands for 10 tonnes. A row must show 45 tonnes. How many symbols does it need? (Write halves as .5.)", answer:4.5, tol:0, unit:"symbols", why:"45 ÷ 10 = 4.5: four whole symbols and half a symbol.", wrongs:[{v:45, tol:0, why:"That is one symbol per tonne. Divide by what one symbol stands for."},{v:5, tol:0, why:"Rounding up to 5 shows 50 tonnes. Use half a symbol for the remainder."}]},
     {id:"d1u9-l7-x4", after:2, type:"mcq", q:"What was the transformer’s job in Isotype?", options:[
@@ -1465,8 +1465,8 @@ ICA.addUnit({
       {t:"Contrast rules don’t apply to symbols", why:"Rule 1.4.11 covers icons and graphics."}
     ]},
     {id:"d1u9-l9-x5", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><circle class="d-sage" cx="30" cy="46" r="9" stroke-width="2"/><text x="48" y="51">Room 1</text><circle class="d-rose" cx="30" cy="76" r="9" stroke-width="2"/><text x="48" y="81">Room 2</text><text x="180" y="18" font-weight="bold">B</text><circle class="d-sage" cx="200" cy="46" r="9" stroke-width="2"/><text x="218" y="51">Room 1 · free</text><circle class="d-rose" cx="200" cy="76" r="9" stroke-width="2"/><path class="d-ink" d="M194 70 L206 82 M206 70 L194 82" stroke-width="2"/><text x="218" y="81">Room 2 · busy</text></svg>', alt:"Two room lists. In A, Room 1 has a green dot and Room 2 a pink dot, with no words. In B, the dots have the words free and busy, and the busy dot also has a cross.", q:"Which version follows WCAG’s rule on use of color?", options:[
-      {t:"B", ok:true, why:"The words and the cross carry the meaning as well as the color."},
-      {t:"A", why:"Only color shows which room is busy."}
+      {t:"A", why:"Only color shows which room is busy."},
+      {t:"B", ok:true, why:"The words and the cross carry the meaning as well as the color."}
     ]},
     {id:"d1u9-l9-x6", after:9, type:"mcq", q:"What is WCAG 2.2’s minimum target size for things people tap or click?", options:[
       {t:"24 × 24 CSS pixels, or enough space around smaller targets", ok:true, why:"Rule 2.5.8. Platform guides such as Apple’s and Google’s suggest more (44 and 48)."},
@@ -1655,9 +1655,9 @@ ICA.addUnit({
      {t:"A 3D bar for each town", why:"3D distorts the amounts."}
    ]},
    {id:"d1u9-cp08", lesson:"d1u9-l8", level:2, fig:'<svg viewBox="0 0 340 110"><path class="d-ink" d="M28 62 L50 42 L72 62 M34 58 V84 H66 V58" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="130" cy="62" r="20" stroke-width="4"/><path class="d-ink" d="M130 50 V62 L138 68" stroke-width="4" stroke-linecap="round"/><path class="d-inkf" d="M194 44 H238 V82 H194 Z"/><circle class="d-ink" cx="294" cy="60" r="14" stroke-width="4"/><path class="d-ink" d="M304 70 L316 82" stroke-width="4" stroke-linecap="round"/><text x="50" y="104" text-anchor="middle" class="s">1</text><text x="130" y="104" text-anchor="middle" class="s">2</text><text x="216" y="104" text-anchor="middle" class="s">3</text><text x="300" y="104" text-anchor="middle" class="s">4</text></svg>', alt:"Four icons: 1 an outline house, 2 an outline clock, 3 a solid dark rectangle, 4 an outline magnifier. All outlines use the same thick line.", q:"Which icon breaks the family?", options:[
-     {t:"3", ok:true, why:"It is solid, while the others are line icons."},
-     {t:"2", why:"It matches the line weight and style."},
      {t:"1", why:"It matches the line weight and style."},
+     {t:"2", why:"It matches the line weight and style."},
+     {t:"3", ok:true, why:"It is solid, while the others are line icons."},
      {t:"4", why:"It matches the line weight and style."}
    ]},
    {id:"d1u9-cp09", lesson:"d1u9-l9", level:2, q:"An app’s map pin button opens directions. A designer writes the alt text “red pin icon”. What is better?", options:[

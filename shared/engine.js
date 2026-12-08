@@ -599,10 +599,27 @@ function speakLink(b){
 /* {lab:"design", tool, task, prompt, rubric:[…], t, text, textLabel, compare, start} → the Design Lab (labs/design.html), its details in the link's #
    tool: color | type | layout | poster · text: the brief (markdown) shown under textLabel (default "Your brief") · start: a starting document from data/lab-design.js
    compare: the starting task whose ★ best design shows in the before/after wipe (a task id ending "-after" defaults to the id without it) */
+/* where a design block sits, as the learner sees it: lessons were split and reordered, so a task id (d1u14-l3-s3) no longer
+   says the lesson's number (d1u14-l3 is shown as Lesson 4). The lab gets "Unit 14 · Lesson 4" (ul) and the lesson title (lt),
+   and for compare: the place of the starting task (cw). Lessons found by the block object itself, then by task id. */
+var DLX = {n:-1, blk:null, task:{}};
+function dlIndex(){
+  var ids = Object.keys(ICA.lessons); if (ids.length === DLX.n) return DLX;
+  DLX = {n:ids.length, blk:typeof WeakMap === "function" ? new WeakMap() : null, task:{}};
+  ids.forEach(function(id){ var l = ICA.lessons[id];
+    (function walk(o, d){ if (!o || typeof o !== "object" || d > 8) return;
+      if (o.lab === "design"){ if (DLX.blk) DLX.blk.set(o, l); if (o.task && !DLX.task[o.task]) DLX.task[o.task] = l; return; }
+      for (var k in o) if (o.hasOwnProperty(k) && o[k] && typeof o[k] === "object") walk(o[k], d + 1); })(l.learn, 0); });
+  return DLX;
+}
+function lessonPlace(l){ var u = l && ICA.unitById[l.unit]; return u && l.n ? "Unit " + u.n + " · Lesson " + l.n : ""; }
 function designLink(b){
   var q = [], tools = {color:"🎨 Practice in the Color Studio", type:"🔤 Practice in the Type Studio", layout:"📐 Practice in the Layout Studio", poster:"🖼️ Practice at the Poster Desk"};
   if (b.tool) q.push("tool=" + encodeURIComponent(b.tool));
-  if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare)); }
+  if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare));
+    var X = dlIndex(), l = (X.blk && X.blk.get(b)) || X.task[b.task], cl = X.task[b.compare || (/-after$/.test(b.task) ? b.task.replace(/-after$/, "") : "")];
+    if (lessonPlace(l)){ q.push("ul=" + encodeURIComponent(lessonPlace(l))); if (l.title) q.push("lt=" + encodeURIComponent(l.title)); }
+    if (lessonPlace(cl)) q.push("cw=" + encodeURIComponent(lessonPlace(cl))); }
   if (b.start) q.push("s=" + encodeURIComponent(b.start));
   return '<a class="callout labcall" href="'+ICA.base+'labs/design.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "🎨 Practice in the Design Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Design Lab")+' →</span></a>';
 }
