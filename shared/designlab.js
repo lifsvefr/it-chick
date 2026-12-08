@@ -238,6 +238,9 @@ var RUBRIC = {
   layout:["The most important thing stands out first", "Things that belong together are close together", "Edges line up on the grid", "There is enough empty space around and between things", "Text is easy to read: big enough, with enough contrast", "No more than two typefaces"]
 };
 RUBRIC.poster = RUBRIC.layout;
+/* what you do in each studio, in one line (the landing page and each studio's header) */
+var DOES = {color:"Build a palette, then check its contrast and how it looks to everyone.", type:"Try typefaces, line spacing and pairs, and learn the parts of a letter.",
+  layout:"Arrange words, shapes and photos on a grid, for print or a screen.", poster:"Redesign real flyers and posters, and compare before and after."};
 /* "How to use this studio": a few plain steps for each studio (the ? Help button in the toolbar opens it) */
 var LAYHELP = [
   "Tap a block on the page to select it, and drag it to move it. Drag a blue handle to make it bigger or smaller. Its settings appear beside the page (on a phone, below it). Tapping a button or bar selects its shape: tap again, double-tap, or use <b>✎ Edit text</b> for its words.",
@@ -247,7 +250,7 @@ var LAYHELP = [
   "Use <b>Zoom</b> (−, + and <b>Fit</b>) to see small details or the whole page, and <b>Squint test</b> to see what stands out. Tap <b>☆ Save</b> when you like it. <b>↶ Undo</b> takes back a mistake."
 ];
 var HELP = {
-  color:["Choose a harmony, for example <b>Complementary</b>. Then drag the big dot on the wheel to choose your main color.", "Tap a color under <b>Your palette</b> to see its codes (tap a code to copy it), change it, or <b>Lock</b> it. <b>＋ Add my own colors</b> adds a color by its code.", "In the <b>Contrast checker</b> (further down), type or pick a text color and a background. Aim for 4.5 : 1 or more.", "Try the <b>Color-vision simulator</b> to check that your colors still work for everyone.", "Tap <b>♥ Save this palette</b>. The Layout Studio and Poster Desk show your latest palette under <b>My palette</b>."],
+  color:["Choose a tool at the top: <b>Wheel</b>, <b>From a photo</b>, <b>Contrast</b> or <b>Color vision</b>. <b>Your palette</b> stays in view under it (beside it on a big screen).", "On the <b>Wheel</b>, choose a harmony, for example <b>Complementary</b>. Then drag the big dot to choose your main color. <b>From a photo</b> finds a photo’s main colors instead.", "Tap a color under <b>Your palette</b> to see its codes (tap a code to copy it), change it, or <b>Lock</b> it. <b>＋ Add my own colors</b> adds a color by its code.", "In <b>Contrast</b>, type or pick a text color and a background. Aim for 4.5 : 1 or more. <b>Color vision</b> checks that your colors still work for everyone.", "Tap <b>♥ Save this palette</b>. The Layout Studio and Poster Desk show your latest palette under <b>My palette</b>."],
   type:["Choose a part of the studio at the top: <b>Type tester</b>, <b>Anatomy</b>, <b>Pairing bench</b> or <b>Hierarchy</b>.", "In the Type tester, choose a typeface and move the sliders for size, line spacing and line length. Watch the text change.", "Type your own words in the box to test them.", "In the Pairing bench, choose a heading typeface and a body typeface, or tap <b>🎲 Try a good pair</b>. The Layout Studio and Poster Desk use your pair.", "Tap <b>☆ Save</b> to keep a version, and <b>⤓ Export PNG</b> to download a picture."],
   layout:LAYHELP,
   poster:["To start again from a ready-made page, tap one under <b>Start from</b>. <b>↶ Undo</b> brings your page back."].concat(LAYHELP)
@@ -259,17 +262,17 @@ var IDRE = /^[a-z0-9][a-z0-9-]{0,60}$/;
 function parseHash(){
   var h = location.hash.replace(/^#/, ""), o = {};
   h.split("&").forEach(function(kv){ var i = kv.indexOf("="); if (i < 1) return; try { o[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, " ")); } catch(e){} });
-  var tool = TOOLS[o.tool] ? o.tool : "", start = o.s && IDRE.test(o.s) ? o.s : "";
-  if (!o.task || !IDRE.test(o.task) || o.task === "free") return {task:null, tool:tool, start:start};
+  var tool = TOOLS[o.tool] ? o.tool : "", start = o.s && IDRE.test(o.s) ? o.s : "", sec = /^[a-z]{2,12}$/.test(o.sec || "") ? o.sec : "";
+  if (!o.task || !IDRE.test(o.task) || o.task === "free") return {task:null, tool:tool, start:start, sec:sec, home:!tool && !start};
   var cmp = o.c && IDRE.test(o.c) ? o.c : /-after$/.test(o.task) ? o.task.replace(/-after$/, "") : "";
-  return {task:{id:o.task, prompt:o.p || "", rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, title:o.t || "", text:o.x || "", textLabel:o.xl || "", compare:cmp !== o.task ? cmp : "", where:place(o.ul), ltitle:clean(o.lt, 120), cwhere:place(o.cw)}, tool:tool || "poster", start:start};
+  return {sec:sec, task:{id:o.task, prompt:o.p || "", rubric:o.r ? o.r.split("\n").filter(function(x){ return x.trim(); }) : null, title:o.t || "", text:o.x || "", textLabel:o.xl || "", compare:cmp !== o.task ? cmp : "", where:place(o.ul), ltitle:clean(o.lt, 120), cwhere:place(o.cw)}, tool:tool || "poster", start:start};
 }
 /* ul / cw: the lesson's place as the learner sees it ("Unit 14 · Lesson 4"), lt: its title (from designLink() in engine.js) */
 function clean(v, n){ return String(v || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, n); }
 function place(v){ v = clean(v, 40); return /^Unit \d+ · Lesson \d+$/.test(v) ? v : ""; }
 function preset(id){ var p = (window.DLAB_PRESETS || []).filter(function(x){ return x.id === id; })[0]; return p ? JSON.parse(JSON.stringify(p.doc)) : null; }
 
-var TASK = null, TOOL = "color", START = "", KEY = "", CUR = null, ST = null, HIST = null, PHOTOS = {}, IMGS = {};
+var TASK = null, TOOL = "color", START = "", SEC = "", KEY = "", CUR = null, ST = null, HIST = null, PHOTOS = {}, IMGS = {};
 var app = null, bar = null;
 
 function Hist(){ this.s = []; this.i = -1; }
@@ -299,10 +302,12 @@ function saveNow(){
 DL.saveNow = saveNow; DL.commit = function(){ commit(); };
 
 function render(){
-  var H = parseHash(); TASK = H.task; START = H.start;
+  var H = parseHash(); TASK = H.task; START = H.start; SEC = H.sec || "";
   var L = lst();
+  if (H.home) return renderHome();
   TOOL = H.tool || (TASK ? "poster" : (TOOLS[L.last] ? L.last : "color"));
   if (!TASK){ L.last = TOOL; ICA.save(true); }
+  else remember(L);
   KEY = (TASK ? TASK.id : "free") + "|" + TOOL + (!TASK && START ? "|" + START : "");
   if (CUR && CUR.destroy) CUR.destroy();
   CUR = STUDIO[TOOL]; ST = null; HIST = new Hist();
@@ -311,11 +316,11 @@ function render(){
   var rub = TASK && TASK.rubric && TASK.rubric.length ? TASK.rubric : RUBRIC[TOOL];
   var tabs = Object.keys(TOOLS).map(function(k){ var t = TOOLS[k]; return '<a class="dl-tab" href="#tool=' + k + '"' + (k === TOOL ? ' aria-current="page"' : '') + '><span class="ic">' + t.icon + '</span><span class="tx"><b>' + t.short + '</b><span>' + t.blurb + '</span></span></a>'; }).join("");
   app.innerHTML = '<div class="dl stack">' +
-    (TASK ? '<a class="small" href="design.html">← Design Lab</a>' : '<a class="small" href="index.html">← All labs</a>') +
-    '<header class="dl-head"><div class="eyebrow">Labs · ' + esc(TOOLS[TOOL].name) + '</div><h1>' + (TASK ? esc(TASK.title || "Design task") : "Design Lab") + '</h1>' +
-      (TASK ? '' : '<p class="lead">A small studio for trying design ideas: build color palettes, test typefaces, and lay out flyers, posters and screens on a grid.</p>') + '</header>' +
-    '<p class="small muted dl-priv"><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos you add never leave your device.</p>' +
-    (TASK ? taskCard() : '<nav class="dl-tabs" aria-label="Studios">' + tabs + '</nav>') +
+    '<a class="small dl-back" href="design.html">← Design Lab</a>' +
+    (TASK ? '<header class="dl-head"><div class="eyebrow">Design Lab · ' + esc(TOOLS[TOOL].name) + '</div><h1>' + esc(TASK.title || "Design task") + '</h1></header>' +
+      '<p class="small muted dl-priv"><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos you add never leave your device.</p>' + taskCard()
+    : '<header class="dl-head dl-shead"><div class="eyebrow">Design Lab</div><h1>' + esc(TOOLS[TOOL].name) + '</h1><p class="dl-sdoes">' + esc(DOES[TOOL]) + '</p></header>' +
+      '<nav class="dl-tabs" aria-label="Studios">' + tabs + '</nav>') +
     '<div class="dl-bar" role="toolbar" aria-label="Undo, save and export">' +
       '<button class="btn small" id="dl-undo" aria-label="Undo" aria-keyshortcuts="Control+Z Meta+Z" title="Undo (Ctrl+Z)" disabled>↶ <span class="lbl">Undo</span></button>' +
       '<button class="btn small" id="dl-redo" aria-label="Redo" aria-keyshortcuts="Control+Shift+Z Meta+Shift+Z Control+Y" title="Redo (Ctrl+Shift+Z)" disabled>↷ <span class="lbl">Redo</span></button>' +
@@ -334,14 +339,82 @@ function render(){
       '<section class="card dl-vers" id="dl-vers"><h2>Saved versions</h2><div id="dl-vlist"><p class="small muted">Loading…</p></div></section>' +
     '</div>' +
     '<section class="card dl-cmpc dl-vcmp" id="dl-vcmp" aria-label="Compare two versions" hidden></section>' +
-    '<p class="small muted dl-foot"><span>Typefaces: 15 free fonts under the SIL Open Font License, served from this site (<a href="../fonts/CREDITS.txt">credits</a>).</span> ' +
+    '<p class="small muted dl-foot">' + (TASK ? '' : '<span><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos never leave your device.</span> ') + '<span>Typefaces: 15 free fonts under the SIL Open Font License, served from this site (<a href="../fonts/CREDITS.txt">credits</a>).</span> ' +
       '<label class="dl-mot"><input type="checkbox" id="dl-motion"' + (L.motion === "off" ? ' checked' : '') + '> Turn off animations in the lab</label></p>' +
   '</div>';
   window.scrollTo(0, 0);
   bindShell(rub);
+  if (SEC && TOOL === "color" && CSECS.some(function(c){ return c[0] === SEC; })){ L.csec = SEC; ICA.save(true); }
+  if (SEC && !TASK) try { history.replaceState(null, "", location.pathname + location.search + "#tool=" + TOOL); } catch(e){}
   if (TOOL !== "color") registerFonts();
   CUR.mount($("dl-studio"));
   return load();
+}
+/* ---------- the landing page (design.html with no #tool or #task): what the lab is, the four studios, the standout tools,
+   the last design to continue and the lesson tasks opened on this device ---------- */
+/* a lesson task opened from a link is remembered (title, place, studio, and the link itself for the 40 latest), for the landing page */
+function remember(L){
+  var tk = L.tasks[TASK.id] = L.tasks[TASK.id] || {}, h = location.hash.replace(/^#/, "");
+  tk.t = TASK.title || tk.t || ""; tk.tool = TOOL; if (TASK.where) tk.ul = TASK.where; if (TASK.ltitle) tk.lt = TASK.ltitle;
+  tk.seen = Date.now(); if (h.length <= 1500) tk.h = h; else delete tk.h;
+  Object.keys(L.tasks).filter(function(k){ return L.tasks[k] && L.tasks[k].h; }).sort(function(a, b){ return (L.tasks[b].seen || 0) - (L.tasks[a].seen || 0); })
+    .slice(40).forEach(function(k){ delete L.tasks[k].h; });
+  ICA.save(true);
+}
+/* the starred tools: each opens its studio at that part (#sec=…) */
+var FEAT = [
+  ["color", "wheel", "Color wheel", "Pick a harmony", '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 4a12 12 0 0 1 10.4 6L16 16z" fill="#e0724c"/><path d="M26.4 10a12 12 0 0 1 0 12L16 16z" fill="#e7b843"/><path d="M26.4 22A12 12 0 0 1 16 28V16z" fill="#7fb069"/><path d="M16 28a12 12 0 0 1-10.4-6L16 16z" fill="#3c8d93"/><path d="M5.6 22a12 12 0 0 1 0-12L16 16z" fill="#5a6fb0"/><path d="M5.6 10A12 12 0 0 1 16 4v12z" fill="#a05a9c"/><circle cx="22" cy="9" r="3" fill="#fff" stroke="currentColor" stroke-width="1.5"/></svg>'],
+  ["color", "photo", "Palette from a photo", "Your photo’s main colors", '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="16" rx="2" fill="#3c8d93"/><circle cx="22" cy="10" r="2.6" fill="#f3d27a"/><path d="M3 19l7-7 6 6 4-3 9 6v0a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="#1d3b3a"/><rect x="3" y="24" width="6" height="4" rx="1" fill="#3c8d93"/><rect x="10" y="24" width="6" height="4" rx="1" fill="#f3d27a"/><rect x="17" y="24" width="6" height="4" rx="1" fill="#1d3b3a"/><rect x="24" y="24" width="5" height="4" rx="1" fill="#e0724c"/></svg>'],
+  ["color", "contrast", "Contrast checker", "Can everyone read it?", '<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 6h10a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H16z" fill="currentColor"/><text x="6.5" y="21" style="font:700 11px sans-serif;fill:currentColor">A</text><text x="19" y="21" style="font:700 11px sans-serif;fill:var(--panel)">a</text></svg>'],
+  ["color", "vision", "Color-vision simulator", "See it as others do", '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2.5 16C6 9.5 10.5 7 16 7s10 2.5 13.5 9C26 22.5 21.5 25 16 25S6 22.5 2.5 16z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="16" r="6" fill="#7fb069"/><path d="M16 10a6 6 0 0 1 0 12z" fill="#b9a24c"/><circle cx="16" cy="16" r="2.4" fill="currentColor"/></svg>'],
+  ["type", "anatomy", "Type anatomy", "The parts of a letter", '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8h28M2 23h28" stroke="#e0724c" stroke-width="1.2" stroke-dasharray="2 2"/><text x="5" y="23" style="font:700 22px Georgia,serif;fill:currentColor">Ag</text></svg>'],
+  ["type", "pair", "Pairing bench", "Two typefaces that fit", '<svg viewBox="0 0 32 32" aria-hidden="true"><text x="1" y="16" style="font:700 14px Georgia,serif;fill:currentColor">Aa</text><text x="14" y="28" style="font:400 13px sans-serif;fill:currentColor">Aa</text><path d="M19 6h9M19 10h6" stroke="#3c8d93" stroke-width="2"/><path d="M3 22h8M3 26h6" stroke="#e7b843" stroke-width="2"/></svg>']
+];
+function ago(ts){ var m = Math.round((Date.now() - ts) / 60000); if (m < 1) return "just now"; if (m < 60) return m + " min ago"; var h = Math.round(m / 60); if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago"); var d = Math.round(h / 24); return d < 7 ? d + (d === 1 ? " day ago" : " days ago") : when(ts); }
+function lessonOf(id){ var m = String(id).match(/^([a-z]+\d*u\d+-l\d+)/); return m ? m[1] : ""; }
+function taskHref(k, tk){ if (tk.h) return "design.html#" + tk.h; var l = lessonOf(k); return l ? "../quests/index.html#" + l : ""; }
+function homeTasks(L){
+  return Object.keys(L.tasks).filter(function(k){ var t = L.tasks[k]; return t && !/^free/.test(k) && (t.seen || t.last); })
+    .map(function(k){ var t = L.tasks[k]; return {k:k, t:t, ts:Math.max(t.last || 0, t.seen || 0)}; }).sort(function(a, b){ return b.ts - a.ts; });
+}
+function taskWhere(k, tk){ return tk.ul ? tk.ul + (tk.lt && tk.lt !== tk.t ? ": " + tk.lt : "") : cmpWhere(k); }
+function renderHome(){
+  if (CUR && CUR.destroy) CUR.destroy(); CUR = null; ST = null; HIST = null; GEN++; clearTimeout(cmpT); clearTimeout(saveT); VCMP = null;
+  document.title = "Design Lab · IT CHICK Academy"; bar.querySelector(".title").textContent = "Design Lab";
+  var L = lst(), tasks = homeTasks(L), free = L.tasks.free && L.tasks.free.last ? {k:"free", t:L.tasks.free, ts:L.tasks.free.last} : null;
+  var rec = tasks.filter(function(x){ return x.t.last; })[0]; if (!rec || (free && free.ts > rec.ts)) rec = free || rec;
+  var cont = "";
+  if (rec){
+    var isFree = rec.k === "free", tool = isFree ? (TOOLS[L.last] ? L.last : "color") : (TOOLS[rec.t.tool] ? rec.t.tool : "poster"), href = isFree ? "design.html#tool=" + tool : taskHref(rec.k, rec.t);
+    if (href) cont = '<a class="dlh-cont" href="' + esc(href) + '" data-cont="' + esc(rec.k) + '"><span class="th" id="dlh-th">' + TOOLS[tool].icon + '</span><span class="tx"><span class="k">Continue where you left off</span><b>' + esc(isFree ? TOOLS[tool].name : rec.t.t || "Design task") + '</b><span class="m">' + esc((isFree ? "" : taskWhere(rec.k, rec.t) + " · ") + TOOLS[tool].name + " · " + ago(rec.t.last)) + '</span></span><span class="go" aria-hidden="true">›</span></a>';
+  }
+  var studios = Object.keys(TOOLS).map(function(k){ var t = TOOLS[k]; return '<a class="dlh-st" href="#tool=' + k + '" data-st="' + k + '"><span class="ic">' + t.icon + '</span><b>' + esc(t.name) + '</b><span>' + esc(DOES[k]) + '</span></a>'; }).join("");
+  var feats = FEAT.map(function(f){ return '<a class="dlh-ft" href="#tool=' + f[0] + '&sec=' + f[1] + '"><span class="ic">' + f[4] + '</span><b>' + esc(f[2]) + '</b><span>' + esc(f[3]) + '</span></a>'; }).join("");
+  var SHOW = 4, rows = tasks.map(function(x, i){ var tk = x.t, href = taskHref(x.k, tk), tool = TOOLS[tk.tool] ? tk.tool : "poster";
+    return '<li' + (i >= SHOW ? ' class="more" hidden' : '') + '>' + (href ? '<a href="' + esc(href) + '"' + (tk.h ? '' : ' title="Opens the lesson; its task link brings you back here"') + '>' : '<span class="na">') +
+      '<span class="ic">' + TOOLS[tool].icon + '</span><span class="tx"><b data-tlabel="' + esc(x.k) + '">' + esc(tk.t || "Design task") + '</b><span>' + esc(taskWhere(x.k, tk)) + '</span></span><span class="w">' + esc(ago(x.ts)) + '</span>' + (href ? '</a>' : '</span>') + '</li>'; }).join("");
+  app.innerHTML = '<div class="dl dlh stack">' +
+    '<a class="small" href="index.html">← All labs</a>' +
+    '<header class="dlh-hero"><div class="tx"><div class="eyebrow">Labs</div><h1>Design Lab</h1><p>A small studio for color, type and layout. Try an idea, check it, and export a picture of it.</p></div><img src="../shared/mascot/think.webp" alt="" width="96" height="96"></header>' +
+    cont +
+    '<section aria-labelledby="dlh-s"><h2 id="dlh-s">Four studios</h2><div class="dlh-sts">' + studios + '</div></section>' +
+    '<section aria-labelledby="dlh-f"><h2 id="dlh-f">Jump straight to a tool</h2><div class="dlh-fts">' + feats + '</div></section>' +
+    '<section aria-labelledby="dlh-t"><h2 id="dlh-t">Lesson tasks</h2>' +
+      (rows ? '<p class="small muted">Design tasks you opened from a lesson, newest first.</p><ul class="dlh-tasks">' + rows + '</ul>' + (tasks.length > SHOW ? '<button type="button" class="btn small" id="dlh-more" aria-expanded="false">Show all ' + tasks.length + ' tasks</button>' : '')
+        : '<p class="dlh-none small">When a Visual Design lesson asks you to try something here, its task shows up in this list, so you can come back to it any time.</p>') + '</section>' +
+    '<p class="small muted dl-priv"><span aria-hidden="true">🔒</span> Your work stays in this browser on this device. Nothing is uploaded, and photos you add never leave your device.</p>' +
+  '</div>';
+  var mb = $("dlh-more"); if (mb) mb.onclick = function(){ var open = mb.getAttribute("aria-expanded") !== "true"; qa(".dlh-tasks li.more").forEach(function(li){ li.hidden = !open; }); mb.setAttribute("aria-expanded", String(open)); mb.textContent = open ? "Show fewer" : "Show all " + tasks.length + " tasks"; };
+  window.scrollTo(0, 0);
+  /* saved versions add what the store doesn't know yet: a picture for "Continue" and titles of tasks opened before the lab remembered them */
+  allVersions().then(function(all){
+    if (CUR) return;
+    var th = $("dlh-th"), ck = th && th.parentNode.getAttribute("data-cont");
+    var mine = all.filter(function(v){ return v.task === ck && v.thumb; }).sort(function(a, b){ return b.ts - a.ts; })[0];
+    if (mine && th){ th.innerHTML = '<img src="' + mine.thumb + '" alt="">'; th.classList.add("pic"); }
+    qa("[data-tlabel]").forEach(function(b){ var k = b.getAttribute("data-tlabel"), tk = L.tasks[k]; if (tk && tk.t) return; var v = all.filter(function(x){ return x.task === k && x.title; })[0]; if (v) b.textContent = v.title; });
+  });
+  DL.ready = true;
 }
 function taskCard(){
   return '<section class="card dl-task"><div class="sub">Your task</div><div class="taskp">' + paras(TASK.prompt || "Work on the design task from your lesson.") + '</div>' +
@@ -371,6 +444,7 @@ function load(){
     if (g !== GEN) return;   /* the person switched studio or task while this was loading */
     if (d && d.data){ Object.keys(d.photos || {}).forEach(function(k){ PHOTOS[k] = d.photos[k]; }); ST = d.data; status("✓ Saved on this device", "ok"); }
     else { ST = CUR.init(); status(DB.ok ? "Saves as you go" : "Can’t save in this browser: work lasts until you close the page", DB.ok ? "" : "bad"); }
+    if (SEC && TOOL === "type" && /^(tester|anatomy|pair|scale)$/.test(SEC)) ST.sec = SEC;
     CUR.set(ST); HIST.reset(snap());
     VCMP = null; showVersions(); cmpSoon(0); showFrom();
     DL.ready = true;
@@ -793,6 +867,7 @@ DL.paletteOf = paletteOf;
 function sharedPalette(){ var p = lst().cur; return p && p.length ? p : ["#1d3b3a", "#e07a4d", "#f2b84b", "#f3e2c7", "#2f6f73"]; }
 
 var Color = {id:"color"};
+var CSECS = [["wheel", "Wheel"], ["photo", "From a photo"], ["contrast", "Contrast"], ["vision", "Color vision"]];
 Color.init = function(){ return {h:16, s:68, v:88, mode:"complementary", spread:30, src:"harmony", photo:null, locks:[], fix:[], fg:"#2e1d15", bg:"#fff7ec", sim:"none", sel:0}; };
 var MAXCOLS = 8;
 /* change color i by hand: in your own palette it simply changes; on the wheel it is locked, so the wheel won't move it */
@@ -801,9 +876,10 @@ function toggleLock(i){ ST.locks = ST.locks || []; var on = !ST.locks[i]; if (!i
 function ownFrom(pal){ ST.photo = pal.slice(); ST.src = "photo"; }
 Color.mount = function(root){
   var self = this; self.root = root; self.photoPx = null; self.photoImg = null; self._wk = self._mini = self._simT = null;
-  root.innerHTML = '<div class="dl-cols">' +
+  root.innerHTML = '<div class="dl-chips dl-secs" id="c-secs" role="group" aria-label="Color Studio tools">' + CSECS.map(function(c){ return '<button type="button" data-csec="' + c[0] + '" aria-pressed="false" aria-controls="c-s-' + c[0] + '">' + c[1] + '</button>'; }).join("") + '</div>' +
+    '<div class="dl-cols dl-ccols">' +
     '<div class="dl-col">' +
-      '<section class="dl-panel" aria-labelledby="c-wh"><div class="dl-ph"><h2 id="c-wh">Color wheel</h2><button class="btn small" id="c-rand">🎲 Random harmony</button></div>' +
+      '<section class="dl-panel dl-cs" data-cs="wheel" id="c-s-wheel" aria-labelledby="c-wh"><div class="dl-ph"><h2 id="c-wh">Color wheel</h2><button class="btn small" id="c-rand">🎲 Random harmony</button></div>' +
         '<div class="dl-chips" id="c-modes" role="group" aria-label="Harmony">' + MODES.map(function(m){ return '<button type="button" data-mode="' + m[0] + '" aria-pressed="false">' + m[1] + '</button>'; }).join("") + '</div>' +
         '<p class="small dl-tip" id="c-modetip" aria-live="polite"></p>' +
         '<div class="dl-ownbar" id="c-ownbar" hidden><button type="button" class="btn small primary" id="c-wheel1">↺ Use the wheel again</button><span class="small muted">Locked colors stay.</span></div>' +
@@ -812,6 +888,30 @@ Color.mount = function(root){
         '<label class="dl-sl" id="c-spw"><span>Spread</span><input type="range" id="c-sp" min="10" max="60" step="1"><output id="c-spo"></output></label></div>' +
         '<p class="small muted">Drag the big dot to choose your main color; the others follow. This wheel mixes screen light (RGB), so red sits opposite cyan. A painter’s wheel (red, yellow, blue) puts red opposite green.</p>' +
       '</section>' +
+      '<section class="dl-panel dl-cs" data-cs="photo" id="c-s-photo" aria-labelledby="c-pp"><h2 id="c-pp">Palette from a photo</h2>' +
+        '<p class="small muted">Choose a photo and the lab finds its main colors. The photo stays on your device and is not saved: the lab keeps only the colors.</p>' +
+        '<div class="row"><label class="btn small dl-file">📷 Choose a photo<input type="file" id="c-file" accept="image/*"></label><div class="dl-chips" role="group" aria-label="How many colors"><button type="button" data-k="5" aria-pressed="true">5 colors</button><button type="button" data-k="6" aria-pressed="false">6 colors</button></div></div>' +
+        '<div class="dl-photo" id="c-photo" hidden><canvas id="c-phc" aria-label="Your photo"></canvas><div class="dl-strip big" id="c-phsw"></div><div class="row"><button class="btn small primary" id="c-phuse">Use these colors</button><button class="btn small" id="c-phback">Back to the wheel</button></div></div>' +
+      '</section>' +
+      '<section class="dl-panel dl-cs" data-cs="contrast" id="c-s-contrast" aria-labelledby="c-ch"><h2 id="c-ch">Contrast checker</h2>' +
+        '<div class="dl-pair2"><div class="dl-pick"><label for="c-fgt">Text color</label><div class="dl-pin"><input type="color" id="c-fgc" aria-label="Pick the text color"><input type="text" id="c-fgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="fg"></div></div>' +
+        '<button class="btn small dl-swap" id="c-swap" aria-label="Swap text and background colors" title="Swap">⇄</button>' +
+        '<div class="dl-pick"><label for="c-bgt">Background</label><div class="dl-pin"><input type="color" id="c-bgc" aria-label="Pick the background color"><input type="text" id="c-bgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="bg"></div></div></div>' +
+        '<div class="dl-sample" id="c-sample"><b class="lg">Large text: 24 px</b><p>Normal text at 16 px. Can you read this easily, in sunlight, on an old phone, or with tired eyes?</p></div>' +
+        '<div class="dl-ratio"><b id="c-ratio">–</b><span>: 1 contrast ratio</span></div><p class="small dl-under" id="c-under" hidden></p>' +
+        '<div class="dl-badges" id="c-badges"></div><p class="sr-only" id="c-live" role="status" aria-live="polite"></p>' +
+        '<div id="c-fix"></div>' +
+        '<p class="small muted">The web’s accessibility guidelines (WCAG 2.2) ask for at least 4.5 : 1 for normal text (level AA) and 3 : 1 for large text: 24 px and up, or 18.66 px (14 pt) and up in bold. The stricter level AAA asks for 7 : 1 and 4.5 : 1.</p>' +
+      '</section>' +
+      '<section class="dl-panel dl-cs" data-cs="vision" id="c-s-vision" aria-labelledby="c-sh"><h2 id="c-sh">Color-vision simulator</h2>' +
+        '<div class="dl-chips" id="c-sims" role="group" aria-label="Simulate">' + SIMS.map(function(s){ return '<button type="button" data-sim="' + s[0] + '" aria-pressed="false">' + s[1] + (SIMPLAIN[s[0]] ? ' <span class="dl-simp">(' + SIMPLAIN[s[0]] + ')</span>' : '') + '</button>'; }).join("") + '</div>' +
+        '<p class="small dl-tip" id="c-simtip"></p>' +
+        '<div class="dl-simrow"><span class="small">Typical</span><div class="dl-strip" id="c-simA"></div></div><div class="dl-simrow"><span class="small" id="c-simlab">Simulated</span><div class="dl-strip" id="c-simB"></div></div>' +
+        '<div class="dl-sample sm" id="c-simsample"><b>Can you still read this?</b> Text and background, simulated.</div>' +
+        '<canvas id="c-simph" class="dl-simph" hidden aria-label="Your photo, simulated"></canvas>' +
+        '<p class="small muted">Simulations are approximate (Machado, Oliveira and Fernandes, 2009). Red–green color blindness is common: about 1 in 12 men and 1 in 200 women of Northern European ancestry. Never use color alone to carry meaning; add a label, icon or pattern too.</p>' +
+      '</section>' +
+    '</div><div class="dl-col dl-palcol">' +
       '<section class="dl-panel" aria-labelledby="c-ph"><div class="dl-ph"><h2 id="c-ph">Your palette</h2><span class="small muted" id="c-src"></span></div>' +
         '<div class="dl-swatches" id="c-sw" role="group" aria-label="Palette colors"></div>' +
         '<div class="row dl-addrow"><button type="button" class="btn small" id="c-add" aria-expanded="false" aria-controls="c-addf">＋ Add my own colors</button><span class="small muted">Tap a color to change it or lock it.</span></div>' +
@@ -824,30 +924,6 @@ Color.mount = function(root){
           '<p class="small muted" id="c-ednote"></p></div>' +
         '<div class="row"><button class="btn small" id="c-save">♥ Save this palette</button><span class="small muted">The Layout Studio and Poster Desk use your latest palette.</span></div>' +
         '<div id="c-saved"></div>' +
-      '</section>' +
-    '</div><div class="dl-col">' +
-      '<section class="dl-panel" aria-labelledby="c-ch"><h2 id="c-ch">Contrast checker</h2>' +
-        '<div class="dl-pair2"><div class="dl-pick"><label for="c-fgt">Text color</label><div class="dl-pin"><input type="color" id="c-fgc" aria-label="Pick the text color"><input type="text" id="c-fgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="fg"></div></div>' +
-        '<button class="btn small dl-swap" id="c-swap" aria-label="Swap text and background colors" title="Swap">⇄</button>' +
-        '<div class="dl-pick"><label for="c-bgt">Background</label><div class="dl-pin"><input type="color" id="c-bgc" aria-label="Pick the background color"><input type="text" id="c-bgt" maxlength="7" spellcheck="false" autocomplete="off"></div><div class="dl-mini" data-for="bg"></div></div></div>' +
-        '<div class="dl-sample" id="c-sample"><b class="lg">Large text: 24 px</b><p>Normal text at 16 px. Can you read this easily, in sunlight, on an old phone, or with tired eyes?</p></div>' +
-        '<div class="dl-ratio"><b id="c-ratio">–</b><span>: 1 contrast ratio</span></div><p class="small dl-under" id="c-under" hidden></p>' +
-        '<div class="dl-badges" id="c-badges"></div><p class="sr-only" id="c-live" role="status" aria-live="polite"></p>' +
-        '<div id="c-fix"></div>' +
-        '<p class="small muted">The web’s accessibility guidelines (WCAG 2.2) ask for at least 4.5 : 1 for normal text (level AA) and 3 : 1 for large text: 24 px and up, or 18.66 px (14 pt) and up in bold. The stricter level AAA asks for 7 : 1 and 4.5 : 1.</p>' +
-      '</section>' +
-      '<section class="dl-panel" aria-labelledby="c-sh"><h2 id="c-sh">Color-vision simulator</h2>' +
-        '<div class="dl-chips" id="c-sims" role="group" aria-label="Simulate">' + SIMS.map(function(s){ return '<button type="button" data-sim="' + s[0] + '" aria-pressed="false">' + s[1] + (SIMPLAIN[s[0]] ? ' <span class="dl-simp">(' + SIMPLAIN[s[0]] + ')</span>' : '') + '</button>'; }).join("") + '</div>' +
-        '<p class="small dl-tip" id="c-simtip"></p>' +
-        '<div class="dl-simrow"><span class="small">Typical</span><div class="dl-strip" id="c-simA"></div></div><div class="dl-simrow"><span class="small" id="c-simlab">Simulated</span><div class="dl-strip" id="c-simB"></div></div>' +
-        '<div class="dl-sample sm" id="c-simsample"><b>Can you still read this?</b> Text and background, simulated.</div>' +
-        '<canvas id="c-simph" class="dl-simph" hidden aria-label="Your photo, simulated"></canvas>' +
-        '<p class="small muted">Simulations are approximate (Machado, Oliveira and Fernandes, 2009). Red–green color blindness is common: about 1 in 12 men and 1 in 200 women of Northern European ancestry. Never use color alone to carry meaning; add a label, icon or pattern too.</p>' +
-      '</section>' +
-      '<section class="dl-panel" aria-labelledby="c-pp"><h2 id="c-pp">Palette from a photo</h2>' +
-        '<p class="small muted">Choose a photo and the lab finds its main colors. The photo stays on your device and is not saved: the lab keeps only the colors.</p>' +
-        '<div class="row"><label class="btn small dl-file">📷 Choose a photo<input type="file" id="c-file" accept="image/*"></label><div class="dl-chips" role="group" aria-label="How many colors"><button type="button" data-k="5" aria-pressed="true">5 colors</button><button type="button" data-k="6" aria-pressed="false">6 colors</button></div></div>' +
-        '<div class="dl-photo" id="c-photo" hidden><canvas id="c-phc" aria-label="Your photo"></canvas><div class="dl-strip big" id="c-phsw"></div><div class="row"><button class="btn small primary" id="c-phuse">Use these colors</button><button class="btn small" id="c-phback">Back to the wheel</button></div></div>' +
       '</section>' +
     '</div></div>';
   /* modes */
@@ -896,7 +972,7 @@ Color.mount = function(root){
   $("c-lock").onclick = function(){ var on = toggleLock(selI()); self.update(false); commit(); toast(on ? "Locked: this color stays when you move the wheel or Brightness." : "Unlocked: this color follows the wheel again."); };
   $("c-del").onclick = function(){ if (!isOwn(ST) || ST.photo.length <= 2) return; var i = selI(); ST.photo.splice(i, 1); if (ST.locks) ST.locks.splice(i, 1); ST.sel = Math.max(0, i - 1); self.update(true); commit(); };
   /* contrast */
-  function setC(k, v){ var c = hex2rgb(v); if (!c) return false; ST[k] = rgb2hex(c); self.contrastUI(); return true; }
+  function setC(k, v){ var c = hex2rgb(v); if (!c || !ST || CUR !== self) return false; ST[k] = rgb2hex(c); self.contrastUI(); return true; }
   $("c-fgc").oninput = function(){ setC("fg", this.value); }; $("c-fgc").onchange = commit;
   $("c-bgc").oninput = function(){ setC("bg", this.value); }; $("c-bgc").onchange = commit;
   $("c-fgt").onchange = function(){ if (setC("fg", this.value)) commit(); else { this.value = ST.fg; toast("Type a hex color like #1f5a5c"); } };
@@ -921,6 +997,18 @@ Color.mount = function(root){
   $("c-phback").onclick = function(){ if (isOwn(ST)) self.useWheel(); else { $("c-photo").hidden = true; } };
   this.wheelBind();
   this.ro = function(){ self.drawWheel(); }; window.addEventListener("resize", this.ro);
+  qa("[data-csec]", root).forEach(function(b){ b.onclick = function(){ self.section(b.getAttribute("data-csec"), true); }; });
+  this.section(lst().csec, false);
+};
+/* the Color Studio shows one tool at a time (Wheel, From a photo, Contrast, Color vision), with Your palette always beside or under it.
+   The choice is a view, not part of the design: it is kept with the lab's settings, never in undo. */
+Color.section = function(k, user){
+  if (!CSECS.some(function(c){ return c[0] === k; })) k = "wheel";
+  var L = lst(); if (L.csec !== k){ L.csec = k; ICA.save(true); }
+  qa("[data-csec]", this.root).forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-csec") === k)); });
+  qa("[data-cs]", this.root).forEach(function(p){ p.hidden = p.getAttribute("data-cs") !== k; });
+  if (k === "wheel" && ST) this.drawWheel();
+  if (user){ var sec = $("c-s-" + k), top = sec && sec.getBoundingClientRect().top; if (sec && (top < 60 || top > window.innerHeight * 0.6)) sec.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"nearest"}); }
 };
 Color.destroy = function(){ window.removeEventListener("resize", this.ro); };
 /* back from your own palette to the wheel: locked colors (the first five) stay; the main color starts from the color you chose */

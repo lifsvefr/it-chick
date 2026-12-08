@@ -523,3 +523,75 @@ body:has(.dlwrap) .topbar .in{max-width:1240px}
   .dl-help ol{padding:0 14px 12px 36px}
   .dl-foot{gap:2px 12px}
 }
+
+/* ---------- landing page (design.html with no #tool): the lab at a glance ---------- */
+.dlh{max-width:880px;margin:0 auto;width:100%}
+.dlh section{display:grid;gap:8px;min-width:0}
+.dlh h2{font-size:1.1em}
+.dlh-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.dlh-hero h1{letter-spacing:-.02em;margin:0}
+.dlh-hero p{margin:.3em 0 0;color:var(--soft);max-width:34em}
+.dlh-hero img{width:96px;height:96px;object-fit:contain;margin-bottom:-6px}
+.dlh-cont{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--espresso);color:var(--bg);border-radius:16px;padding:10px 14px 10px 10px;text-decoration:none;box-shadow:var(--shadow);min-height:64px}
+.dlh-cont .th{width:64px;height:64px;border-radius:11px;background:var(--panel);color:var(--ink);display:grid;place-items:center;overflow:hidden}
+.dlh-cont .th svg{width:38px;height:38px}
+.dlh-cont .th.pic img{width:100%;height:100%;object-fit:cover}
+.dlh-cont .tx{display:grid;min-width:0;line-height:1.3}
+.dlh-cont .k{font-size:.8em;opacity:.8}
+.dlh-cont b{font-family:var(--display);font-size:1.12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dlh-cont .m{font-size:.8em;opacity:.8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dlh-cont .go{font-size:28px;line-height:1;opacity:.8}
+.dlh-cont:focus-visible,.dlh-st:focus-visible,.dlh-ft:focus-visible,.dlh-tasks a:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.dlh-sts{display:grid;gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dlh-st{--t:var(--roseTint);display:grid;grid-template-rows:auto auto 1fr;gap:4px;background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:12px;color:var(--ink);text-decoration:none;min-width:0}
+.dlh-st[data-st="type"]{--t:var(--goldTint)} .dlh-st[data-st="layout"]{--t:var(--lupTint)} .dlh-st[data-st="poster"]{--t:var(--mauveTint)}
+.dlh-st:hover{border-color:var(--soft)}
+.dlh-st .ic{width:46px;height:46px;border-radius:12px;background:var(--t);display:grid;place-items:center;margin-bottom:2px}
+.dlh-st .ic svg{width:32px;height:32px}
+.dlh-st b{font-family:var(--display);font-size:1.06em;line-height:1.2}
+.dlh-st span:last-child{font-size:.84em;line-height:1.38;color:var(--soft)}
+.dlh-fts{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dlh-ft{display:grid;grid-template-columns:32px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;gap:1px 10px;align-items:center;background:var(--panel2);border-radius:14px;padding:10px 12px;color:var(--ink);text-decoration:none;min-height:56px;min-width:0}
+.dlh-ft:hover{background:var(--panel);box-shadow:inset 0 0 0 1.5px var(--line)}
+.dlh-ft .ic{grid-row:1/span 2;width:32px;height:32px;display:grid;place-items:center}
+.dlh-ft .ic svg{width:32px;height:32px}
+.dlh-ft b{font-size:.92em;line-height:1.2;align-self:end}
+.dlh-ft span:last-child{font-size:.78em;color:var(--soft);line-height:1.3;align-self:start}
+.dlh-tasks{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dlh-tasks a,.dlh-tasks .na{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--ink);text-decoration:none;min-height:44px}
+.dlh-tasks a:hover{border-color:var(--soft)}
+.dlh-tasks .ic svg{width:28px;height:28px}
+.dlh-tasks .tx{display:grid;min-width:0;line-height:1.3}
+.dlh-tasks .tx b{font-size:.95em}
+.dlh-tasks .tx span{font-size:.8em;color:var(--soft)}
+.dlh-tasks .w{font-size:.76em;color:var(--soft);text-align:right;line-height:1.3;white-space:nowrap}
+.dlh-none{background:var(--panel);border:1.5px dashed var(--line);border-radius:12px;padding:10px 14px;margin:0;color:var(--soft)}
+#dlh-more{justify-self:start}
+@media (max-width:860px){ .dlh-sts{grid-template-columns:repeat(2,minmax(0,1fr))} .dlh-fts{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:600px){
+  .dlh.stack{gap:14px}
+  .dlh-hero img{width:76px;height:76px}
+  .dlh-hero p{font-size:.94em;line-height:1.45}
+  .dlh-st{padding:10px;gap:3px}
+  .dlh-st .ic{width:40px;height:40px}
+  .dlh-st .ic svg{width:28px;height:28px}
+  .dlh-ft{padding:8px 10px;gap:0 8px;grid-template-columns:28px minmax(0,1fr)}
+  .dlh-ft .ic,.dlh-ft .ic svg{width:28px;height:28px}
+  .dlh-cont{grid-template-columns:56px minmax(0,1fr) auto;padding:8px 12px 8px 8px}
+  .dlh-cont .th{width:56px;height:56px}
+}
+
+/* ---------- a free studio's header: the studio's name and what you do there, then the studio switcher ---------- */
+.dl-back{justify-self:start}
+.dl-shead h1{margin:0}
+.dl-sdoes{margin:.2em 0 0;color:var(--soft)}
+/* Color Studio: one tool at a time, Your palette beside it (under it on a phone) */
+#c-secs{max-width:640px}
+.dl-ccols .dl-cs[hidden]{display:none}
+@media (min-width:900px){ .dl-palcol{position:sticky;top:134px;align-self:start} }
+@media (max-width:600px){
+  .dl-shead h1{font-size:1.7em}
+  .dl-sdoes{font-size:.92em;line-height:1.4}
+}
+/* back links: a 44 px tap area without adding height */
+.dl-back,.dlh>a.small:first-child{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0;justify-self:start}

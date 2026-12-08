@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=196">
-<script src="../shared/engine.js?v=196"></script>
+<link rel="stylesheet" href="../shared/style.css?v=197">
+<script src="../shared/engine.js?v=197"></script>
 <script src="../data/lab-formula.js?v=1"></script>
 <script src="../data/lab-web.js?v=1"></script>
 <script src="../data/lab-python.js?v=1"></script>
@@ -31,32 +31,67 @@
 <script src="../data/lab-data.js?v=6"></script>
 <script src="../data/lab-chick.js?v=2"></script>
 <style>
-.labs{display:grid;gap:10px}
-.lab{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:14px;color:var(--ink);text-decoration:none}
-a.lab:hover{border-color:var(--lupine)}
-.lab .ic{font-size:28px;line-height:1}
-.lab b{font-family:var(--display);font-size:1.12em;display:block}
-.lab .st{display:block;margin-top:4px}
-.lab.off{opacity:.72;border-style:dashed}
+/* Labs hub: labs grouped by the site's subject groups, as compact cards in a grid, with a quick filter */
+.lbhead p{margin:.35em 0 0}
+.lfilt{display:flex;flex-wrap:wrap;gap:6px}
+.lfilt button{min-height:44px;font:inherit;font-size:.9em;font-weight:700;border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:6px 14px;cursor:pointer}
+.lfilt button:hover{color:var(--ink);border-color:var(--soft)}
+.lfilt button[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--bg)}
+.lfilt button .n{font-weight:400;opacity:.75;margin-left:4px}
+.lfilt button:focus-visible{outline:2px solid var(--lupine);outline-offset:2px}
+.lgrp{display:grid;gap:8px;--g:var(--lupine);--gt:var(--lupTint)}
+.lgrp[data-g="lang"]{--g:var(--rose);--gt:var(--roseTint)}
+.lgrp[data-g="study"]{--g:var(--sage);--gt:var(--sageTint)}
+.lgrp[data-g="expr"]{--g:var(--mauve);--gt:var(--mauveTint)}
+.lgh{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--g);padding-bottom:4px}
+.lgh h2{font-size:1.15em;color:var(--ink)}
+.lgh span{color:var(--soft);font-size:.86em}
+.labs{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.lab{display:grid;grid-template-columns:36px minmax(0,1fr);gap:3px 10px;align-content:start;align-items:center;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;color:var(--ink);text-decoration:none;min-height:44px}
+a.lab:hover{border-color:var(--g)}
+a.lab:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.lab .ic{width:36px;height:36px;border-radius:10px;background:var(--gt);display:grid;place-items:center;font-size:20px;line-height:1}
+.lab b{font-family:var(--display);font-size:1.04em;line-height:1.15}
+.lab .d{grid-column:1/-1;font-size:.85em;line-height:1.38;color:var(--soft)}
+.lab .ft{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin-top:2px;font-size:.78em;color:var(--soft)}
+.lab .trk{border-radius:99px;padding:1px 8px;background:var(--panel2);color:var(--soft)}
+.lab .trk.mine{background:var(--gt);color:var(--g);font-weight:700}
+.lab .trk.mine::before{content:"★ "}
+.lab .st:empty{display:none}
+@media (max-width:520px){
+  .labs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lab{padding:9px 10px;gap:3px 8px;grid-template-columns:30px minmax(0,1fr)}
+  .lab .ic{width:30px;height:30px;font-size:17px;border-radius:8px}
+  .lab b{font-size:.98em}
+  /* a lone card at the end of a group spans the row, so no half-empty rows */
+  .lab:last-child:nth-child(odd){grid-column:1/-1}
+}
 </style>
 </head>
 <body>
 <main class="wrap" id="app">
   <div class="stack">
-    <div><div class="eyebrow">Labs</div><h1>Hands-on sandboxes</h1>
-    <p class="lead">Lessons explain; labs let you try things for real and tell you exactly what happened. Nothing you do here can break anything.</p></div>
-    <div class="labs">
-      <a class="lab" href="formula.html"><span class="ic" aria-hidden="true">🧮</span><span><b>Formula Lab</b><span class="small">Write real spreadsheet formulas on a small sheet. The lab checks them on hidden data too, and explains each mistake in plain words.</span><span class="st small" id="flprog"></span></span></a>
-      <a class="lab" href="web.html"><span class="ic" aria-hidden="true">🌐</span><span><b>Web Lab</b><span class="small">Write real HTML, CSS and JavaScript and watch the page change. The checker runs your code in a real browser page and points to the exact line when something’s off.</span><span class="st small" id="wlprog"></span></span></a>
-      <a class="lab" href="chick.html"><span class="ic" aria-hidden="true">🐥</span><span><b>Chick Code</b><span class="small">New to code? Learn how programs work by guiding the IT Chick around town. You watch each idea run first, then fix, finish and write programs yourself, and end by typing real Python. No clock, no score.</span><span class="st small" id="ccprog"></span></span></a>
-      <a class="lab" href="python.html"><span class="ic" aria-hidden="true">🐍</span><span><b>Python Lab</b><span class="small">Write and run real Python right in your browser, with nothing to install. The checker tries your program with different inputs and explains error messages in plain words.</span><span class="st small" id="plprog"></span></span></a>
-      <a class="lab" href="cite.html"><span class="ic" aria-hidden="true">📚</span><span><b>Citation Lab</b><span class="small">Build references and in-text citations in APA, MLA and Chicago, and fix the ones that are wrong. The checker goes part by part and says exactly what’s off.</span><span class="st small" id="clprog"></span></span></a>
-      <a class="lab" href="kanji.html"><span class="ic" aria-hidden="true">🀄</span><span><b>Kanji Lab</b><span class="small">A few minutes of spaced review a day: hiragana and katakana, then JLPT N5–N3 kanji and words. Every reading and meaning is checked against the KANJIDIC2 and JMdict dictionaries.</span><span class="st small" id="klprog"></span></span></a>
-      <a class="lab" href="jlpt.html"><span class="ic" aria-hidden="true">📝</span><span><b>JLPT Practice Room</b><span class="small">Short practice tests in the JLPT format for N5, N4 and N3: vocabulary, grammar and reading, timed if you like, with an explanation for every answer.</span></span></a>
-      <a class="lab" href="data.html"><span class="ic" aria-hidden="true">📈</span><span><b>Data Lab</b><span class="small">Ask a database questions in SQL, and analyze data and draw charts in R, right in your browser. The checker runs your answer on a second dataset too.</span><span class="st small" id="dlprog"></span></span></a>
-      <a class="lab" href="speaking.html"><span class="ic" aria-hidden="true">🎙️</span><span><b>Speaking Lab</b><span class="small">Record yourself and play it back, time your talk, and see your pace in words per minute and your filler words. Spin a random topic for a short unplanned talk, and compare your first and latest takes.</span><span class="st small" id="skprog"></span></span></a>
-      <a class="lab" href="design.html"><span class="ic" aria-hidden="true">🎨</span><span><b>Design Lab</b><span class="small">A small studio for visual design. Build color palettes and check contrast and color blindness, test typefaces and line spacing, and lay out flyers, posters and screens on a grid. Export a PNG; your work stays on your device.</span><span class="st small" id="dsprog"></span></span></a>
-    </div>
+    <div class="lbhead"><div class="eyebrow">Labs</div><h1>Hands-on sandboxes</h1>
+    <p class="muted">Lessons explain; labs let you try things for real. Nothing you do here can break anything.</p></div>
+    <div class="lfilt" role="group" aria-label="Show labs for" id="lfilt"></div>
+    <section class="lgrp" data-g="tech" aria-labelledby="g-tech"><div class="lgh"><h2 id="g-tech">Tech</h2><span>Code, spreadsheets and data</span></div><div class="labs">
+      <a class="lab" href="chick.html" data-t="t2"><span class="ic" aria-hidden="true">🐥</span><b>Chick Code</b><span class="d">New to code? Guide the chick around town, then write real Python.</span><span class="ft"><span class="st" id="ccprog"></span></span></a>
+      <a class="lab" href="python.html" data-t="t2"><span class="ic" aria-hidden="true">🐍</span><b>Python Lab</b><span class="d">Write and run real Python in your browser. Nothing to install.</span><span class="ft"><span class="st" id="plprog"></span></span></a>
+      <a class="lab" href="web.html" data-t="t2"><span class="ic" aria-hidden="true">🌐</span><b>Web Lab</b><span class="d">Write HTML, CSS and JavaScript and watch the page change.</span><span class="ft"><span class="st" id="wlprog"></span></span></a>
+      <a class="lab" href="formula.html" data-t="t1"><span class="ic" aria-hidden="true">🧮</span><b>Formula Lab</b><span class="d">Write spreadsheet formulas and learn from each mistake.</span><span class="ft"><span class="st" id="flprog"></span></span></a>
+      <a class="lab" href="data.html" data-t="t3"><span class="ic" aria-hidden="true">📈</span><b>Data Lab</b><span class="d">Ask a database questions in SQL, and draw charts in R.</span><span class="ft"><span class="st" id="dlprog"></span></span></a>
+    </div></section>
+    <section class="lgrp" data-g="lang" aria-labelledby="g-lang"><div class="lgh"><h2 id="g-lang">Languages</h2><span>Japanese, every day</span></div><div class="labs">
+      <a class="lab" href="kanji.html" data-t="e3"><span class="ic" aria-hidden="true">🀄</span><b>Kanji Lab</b><span class="d">A few minutes of spaced review a day, from kana to N3 kanji.</span><span class="ft"><span class="st" id="klprog"></span></span></a>
+      <a class="lab" href="jlpt.html" data-t="e3"><span class="ic" aria-hidden="true">📝</span><b>JLPT Practice Room</b><span class="d">Short N5–N3 practice tests, with every answer explained.</span><span class="ft"><span class="st">N5, N4 and N3</span></span></a>
+    </div></section>
+    <section class="lgrp" data-g="study" aria-labelledby="g-study"><div class="lgh"><h2 id="g-study">Study skills</h2><span>Research and writing</span></div><div class="labs">
+      <a class="lab" href="cite.html" data-t="t4"><span class="ic" aria-hidden="true">📚</span><b>Citation Lab</b><span class="d">Build and fix references in APA, MLA and Chicago, part by part.</span><span class="ft"><span class="st" id="clprog"></span></span></a>
+    </div></section>
+    <section class="lgrp" data-g="expr" aria-labelledby="g-expr"><div class="lgh"><h2 id="g-expr">Expression</h2><span>Speaking and visual design</span></div><div class="labs">
+      <a class="lab" href="speaking.html" data-t="a1"><span class="ic" aria-hidden="true">🎙️</span><b>Speaking Lab</b><span class="d">Record yourself, then check your pace and filler words.</span><span class="ft"><span class="st" id="skprog"></span></span></a>
+      <a class="lab" href="design.html" data-t="d1"><span class="ic" aria-hidden="true">🎨</span><b>Design Lab</b><span class="d">A small studio for color, type and layout. Export a picture of your work.</span><span class="ft"><span class="st" id="dsprog"></span></span></a>
+    </div></section>
   </div>
 </main>
 <script>
@@ -65,23 +100,44 @@ ICA.topbar("Labs");
 ICA.applySettings && ICA.applySettings();
 (function(){
   var s = ICA.load(), done = (s.labs && s.labs.formula) || {}, n = (window.FLAB||[]).filter(function(c){ return done[c.id] && done[c.id].done; }).length;
+  function put(id, t){ var e = document.getElementById(id); if (e) e.textContent = t; }
   var wd = (s.labs && s.labs.web) || {}, wn = (window.WLAB||[]).filter(function(c){ return wd[c.id] && wd[c.id].done; }).length;
   var pd = (s.labs && s.labs.python) || {}, pn = (window.PLAB||[]).filter(function(c){ return pd[c.id] && pd[c.id].done; }).length;
   var dd = (s.labs && s.labs.data) || {}, dn = (window.DLAB||[]).filter(function(c){ return dd[c.id] && dd[c.id].done; }).length;
-  document.getElementById("dlprog").textContent = (window.DLAB||[]).length + " challenges" + (dn ? " · " + dn + " solved" : "");
+  put("dlprog", (window.DLAB||[]).length + " challenges" + (dn ? " · " + dn + " solved" : ""));
   var cd = (s.labs && s.labs.cite) || {}, cn = (window.CLAB||[]).filter(function(c){ return cd[c.id] && cd[c.id].done; }).length;
-  document.getElementById("clprog").textContent = (window.CLAB||[]).length + " challenges" + (cn ? " · " + cn + " solved" : "");
-  document.getElementById("plprog").textContent = (window.PLAB||[]).length + " challenges" + (pn ? " · " + pn + " solved" : "");
-  document.getElementById("wlprog").textContent = (window.WLAB||[]).length + " challenges" + (wn ? " · " + wn + " solved" : "");
+  put("clprog", (window.CLAB||[]).length + " challenges" + (cn ? " · " + cn + " solved" : ""));
+  put("plprog", (window.PLAB||[]).length + " challenges" + (pn ? " · " + pn + " solved" : ""));
+  put("wlprog", (window.WLAB||[]).length + " challenges" + (wn ? " · " + wn + " solved" : ""));
   var kd = (s.labs && s.labs.kanji && s.labs.kanji.c) || {}, kk = Object.keys(kd), now = Date.now(), kdue = kk.filter(function(k){ return kd[k].d <= now; }).length;
-  document.getElementById("klprog").textContent = "8 decks" + (kk.length ? " · " + kk.length + " cards started · " + kdue + " due today" : "");
+  put("klprog", "8 decks" + (kk.length ? " · " + kk.length + " cards started · " + kdue + " due today" : ""));
   var ccd = (s.labs && s.labs.chick) || {}, ccl = (window.CCLAB || {}).levels || [], ccn = ccl.filter(function(c){ return ccd[c.id] && ccd[c.id].done; }).length;
-  document.getElementById("ccprog").textContent = ccl.length + " levels" + (ccn ? " · " + ccn + " done" : "");
+  put("ccprog", ccl.length + " levels" + (ccn ? " · " + ccn + " done" : ""));
   var sk = (s.labs && s.labs.speak && s.labs.speak.tasks) || {}, skn = Object.keys(sk).filter(function(k){ return sk[k].n; }).length;
-  document.getElementById("skprog").textContent = "Timer, pace meter and impromptu topics" + (skn ? " · " + skn + (skn === 1 ? " task" : " tasks") + " practiced" : "");
+  put("skprog", skn ? skn + (skn === 1 ? " task" : " tasks") + " practiced" : "Timer and pace meter");
   var ds = (s.labs && s.labs.design && s.labs.design.tasks) || {}, dsn = Object.keys(ds).filter(function(k){ return ds[k].n && !/^free/.test(k); }).length;
-  document.getElementById("dsprog").textContent = "Color, Type, Layout and Poster studios" + (dsn ? " · " + dsn + (dsn === 1 ? " task" : " tasks") + " practiced" : "");
-  document.getElementById("flprog").textContent = (window.FLAB||[]).length + " challenges" + (n ? " · " + n + " solved" : "");
+  put("dsprog", "4 studios" + (dsn ? " · " + dsn + (dsn === 1 ? " task" : " tasks") + " practiced" : ""));
+  put("flprog", (window.FLAB||[]).length + " challenges" + (n ? " · " + n + " solved" : ""));
+  /* the course each lab belongs to; "yours" when it is one of the learner's courses (tracks.js isn't loaded here, so names are listed) */
+  var TN = {t1:"Digital Foundations", t2:"Making with Code", t3:"Data Literacy", t4:"Research Skills", e3:"Japanese Foundations", a1:"Articulation", d1:"Visual Design"};
+  var mine = s.tracks || [];
+  Array.prototype.forEach.call(document.querySelectorAll(".lab[data-t]"), function(a){
+    var t = a.getAttribute("data-t"), ft = a.querySelector(".ft"), own = mine.indexOf(t) > -1, c = document.createElement("span");
+    c.className = "trk" + (own ? " mine" : ""); c.textContent = TN[t] || ""; if (own) c.title = "One of your courses";
+    ft.insertBefore(c, ft.firstChild);
+  });
+  /* quick filter: All, or one group (remembered for this visit) */
+  var groups = Array.prototype.slice.call(document.querySelectorAll(".lgrp")), f = document.getElementById("lfilt"), cur = "all";
+  try { cur = sessionStorage.getItem("itchick-labs-filter") || "all"; } catch(e){}
+  var opts = [["all", "All labs", document.querySelectorAll(".lab").length]].concat(groups.map(function(g){ return [g.getAttribute("data-g"), g.querySelector("h2").textContent, g.querySelectorAll(".lab").length]; }));
+  if (!opts.some(function(o){ return o[0] === cur; })) cur = "all";
+  f.innerHTML = opts.map(function(o){ return '<button type="button" data-f="' + o[0] + '" aria-pressed="false">' + o[1] + '<span class="n">' + o[2] + '</span></button>'; }).join("");
+  function show(){
+    groups.forEach(function(g){ g.hidden = cur !== "all" && g.getAttribute("data-g") !== cur; });
+    Array.prototype.forEach.call(f.children, function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-f") === cur)); });
+  }
+  f.addEventListener("click", function(e){ var b = e.target.closest("[data-f]"); if (!b) return; cur = b.getAttribute("data-f"); try { sessionStorage.setItem("itchick-labs-filter", cur); } catch(x){} show(); });
+  show();
 })();
 </script>
 </body>

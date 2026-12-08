@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=196">
-<script src="../shared/catalog.js?v=196"></script>
-<script src="../shared/engine.js?v=196"></script>
+<link rel="stylesheet" href="../shared/style.css?v=197">
+<script src="../shared/catalog.js?v=197"></script>
+<script src="../shared/engine.js?v=197"></script>
 <script src="../shared/readaloud.js?v=1"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -80,6 +80,51 @@
 .einkrow{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .rtools .rbtns{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .shelfitem{display:grid;gap:6px}
+/* the library (shelf) */
+.lbintro{margin:.3em 0 .6em}
+.libbar{display:grid;gap:8px}
+.libbar .lb{margin-bottom:-4px}
+.libscope{justify-self:start;max-width:100%}
+.libscope button{min-height:44px}
+.libscope .n,.libchips .n{font-weight:400;opacity:.75}
+.libchips{display:flex;flex-wrap:wrap;gap:6px}
+.libchips button{min-height:44px;font:inherit;font-size:.9em;font-weight:700;border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:6px 14px;cursor:pointer}
+.libchips button:hover{color:var(--ink)}
+.libchips button[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--bg)}
+.libchips button:focus-visible,.libscope button:focus-visible{outline:2px solid var(--lupine);outline-offset:2px}
+.libgrp{--g:var(--lupine);background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--g);border-radius:14px}
+.libgrp[data-g="world"]{--g:var(--gold)} .libgrp[data-g="lang"]{--g:var(--rose)} .libgrp[data-g="study"]{--g:var(--sage)} .libgrp[data-g="expr"]{--g:var(--mauve)} .libgrp[data-g="more"]{--g:var(--line)}
+.libgrp>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"h n c" "t t t";gap:0 10px;align-items:baseline;padding:10px 14px;min-height:44px;border-radius:12px}
+.libgrp>summary::-webkit-details-marker{display:none}
+.libgrp>summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);grid-area:c;transform:translateY(-3px) rotate(45deg);align-self:center;transition:transform .15s}
+.libgrp[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.libgrp>summary:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.libgh{grid-area:h;font-family:var(--display);font-weight:800;font-size:1.2em}
+.libgn{grid-area:n;font-size:.86em;color:var(--soft);font-weight:700}
+.libgt{grid-area:t;font-size:.84em;color:var(--soft);line-height:1.35}
+.libgrp[open]>summary{border-bottom:1px solid var(--line);border-radius:12px 12px 0 0}
+.libgrp>.libtr,.libgrp>.books{padding:10px 10px 12px}
+.libgrp>.libtr+.libtr{padding-top:0}
+@media (prefers-reduced-motion:reduce){ .libgrp>summary::after{transition:none} }
+.libtr{display:grid;gap:6px}
+.libtr h3{font-size:1em;font-family:var(--display);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.libtr h3 .mine{font-family:var(--body);font-size:.75em;font-weight:700;color:var(--g);border:1px solid var(--g);border-radius:99px;padding:0 8px}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.bk{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--g);border-radius:10px;min-width:0}
+.bk.ext{background:transparent;border-style:dashed;border-left-style:solid}
+.bkm{display:grid;gap:1px;padding:8px 10px 8px 12px;text-decoration:none;color:var(--ink);min-width:0;min-height:44px}
+.bkm:hover .bt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.bkm:focus-visible{outline:3px solid var(--lupine);outline-offset:2px;border-radius:8px}
+.bt{font-weight:700;line-height:1.3}
+.ba{font-size:.84em;color:var(--soft);line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bm{font-size:.78em;color:var(--soft);line-height:1.35}
+.bkm{padding:7px 10px 7px 12px}
+.bke{align-self:stretch;display:grid;place-items:center;align-content:center;padding:0 10px;min-width:56px;min-height:44px;border-left:1px solid var(--line);text-decoration:none;font-weight:700;text-align:center;line-height:1.2}
+.libnone{background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+.libnone p{margin:0 0 .4em}
+html[data-eink="on"] .bk,html[data-eink="on"] .libchips button{background:#fff;border:2px solid #000;border-radius:0}
+html[data-eink="on"] .libchips button[aria-pressed="true"]{background:#000;color:#fff}
+html[data-eink="on"] .libgrp{background:#fff;border:2px solid #000;border-radius:0}
 .epubl{justify-self:start;margin-left:4px}
 .epubrow{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 #einkpager,.einkzone{display:none}
@@ -187,14 +232,89 @@ function backLink(){ var from = null; try { from = sessionStorage.getItem("itchi
 function credit(b, s){
   return '<p class="credit">From <a href="'+esc(b.home)+'" target="_blank" rel="noopener"><i>'+esc(b.title)+'</i></a> by '+esc(b.by)+', under the <a href="'+esc(b.licUrl)+'" target="_blank" rel="noopener">'+esc(b.lic)+'</a> license. '+esc(b.changes)+(s ? ' <a href="'+esc(s.src)+'" target="_blank" rel="noopener">Read this page on the original site ↗</a>' : '')+'</p>';
 }
+/* ---------- the library: every book grouped by subject group and course, with search and filters ----------
+   Which course a book belongs to comes from the lessons that cite it (each lesson's read:[{book}]), so new units sort themselves. */
+var GROUPS = [["tech", "Tech", ["t1","t2","t3"]], ["world", "World", ["e2","e4"]], ["lang", "Languages", ["e3","e5","e6"]], ["study", "Study skills", ["t4","e1"]], ["expr", "Expression", ["a1","d1"]]];
+var LIB = {q:"", g:"all", scope:"here", open:{}};
+try { var lv = JSON.parse(sessionStorage.getItem("itchick-reader-lib") || "null"); if (lv) LIB = {q:lv.q || "", g:lv.g || "all", scope:lv.scope === "all" ? "all" : "here", open:lv.open || {}}; } catch(e){}
+function libKeep(){ try { sessionStorage.setItem("itchick-reader-lib", JSON.stringify(LIB)); } catch(e){} }
+function norm(t){ t = String(t || "").toLowerCase(); return t.normalize ? t.normalize("NFKD").replace(/[̀-ͯ]/g, "") : t; }
+function trackOrder(){ var o = []; GROUPS.forEach(function(g){ g[2].forEach(function(t){ if (ICA.tracks[t]) o.push(t); }); }); Object.keys(ICA.tracks).forEach(function(t){ if (o.indexOf(t) < 0) o.push(t); }); return o; }
+function groupOfTrack(t){ for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][2].indexOf(t) > -1) return GROUPS[i][0]; return "more"; }
+var LIBDATA = null;
+function libData(){
+  if (LIBDATA) return LIBDATA;
+  var use = {}, order = trackOrder(), idx = window.ICA_READIDX || {};
+  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (!u || !ICA.tracks[u.track]) return;
+    (l.read || []).forEach(function(r){ if (!r || !r.book) return; var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; }); });
+  function shortLic(t){ return String(t || "").replace(/Creative Commons Attribution/i, "CC BY").replace(/-NonCommercial/i, "-NC").replace(/-ShareAlike/i, "-SA").replace(/-NoDerivatives/i, "-ND").replace(/\s*International$/i, ""); }
+  var ids = Object.keys(idx).concat(Object.keys(ICA.books).filter(function(id){ return !idx[id]; }));
+  var list = ids.map(function(id){
+    var r = idx[id], b = ICA.books[id] || {}, m = use[id] || {};
+    var ts = Object.keys(m).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); });
+    var main = ts[0] || "", tracks = ts.filter(function(t, i){ return i === 0 || m[t] >= 2; });
+    var o = {id:id, here:!!r, title:(r && r.title) || b.title || id, by:b.by || "", lic:b.lic || shortLic(r && r.lic), chs:r ? r.chs.length : 0, url:b.url || (r && r.home) || "", fmt:b.fmt || "", main:main, tracks:tracks, n:m[main] || 0};
+    o.key = norm(o.title + " " + o.by + " " + tracks.map(function(t){ return ICA.tracks[t].name; }).join(" "));
+    return o; });
+  LIBDATA = {list:list, order:order};
+  return LIBDATA;
+}
 function shelf(){
   setTitle("Reader");
-  var idx = window.ICA_READIDX || {}, ids = Object.keys(idx);
-  Promise.all(ids.map(book)).then(function(bs){
-    app.innerHTML = '<div class="stack"><div><div class="eyebrow">Reader</div><h1>Books you can read here</h1><p class="muted">These are free, openly licensed textbooks, reformatted so they’re easy to read on any screen. Lessons link straight to the right section.</p>'+einkRow()+'</div>'+
-      '<div class="stack">'+bs.map(function(b){ return '<div class="shelfitem"><a class="tile" href="#'+esc(b.id)+'"><span class="ic" aria-hidden="true">📖</span><span class="tx"><span class="tt">'+esc(b.title)+'</span><span class="small muted">'+esc(b.by)+' · '+b.toc.length+' chapters</span></span></a>'+epubLink(b.id, "epubl small")+'</div>'; }).join("")+'</div>'+
-      '<p class="small muted">Other books in the course are linked from each lesson’s reading card. Some can’t be copied here because of their license, so the card links to the right page on the publisher’s site instead.</p></div>';
+  var D = libData(), mine = (ICA.load().tracks || []).filter(function(t){ return ICA.tracks[t]; });
+  var nHere = D.list.filter(function(b){ return b.here; }).length;
+  if (LIB.g === "mine" && !mine.length) LIB.g = "all";
+  var chips = [["all", "All"]].concat(mine.length ? [["mine", "My courses"]] : []).concat(GROUPS.map(function(g){ return [g[0], g[1]]; }));
+  app.innerHTML = '<div class="stack"><div><div class="eyebrow">Reader</div><h1>Books for your courses</h1><p class="muted lbintro">Free, openly licensed textbooks. The ones in the Reader are reformatted for easy reading on any screen, and lessons link straight to the right section.</p>'+einkRow()+'</div>'+
+    '<div class="libbar"><label class="lb" for="libq">Find a book</label><input type="search" id="libq" placeholder="Title, author or course" autocomplete="off" value="'+esc(LIB.q)+'">'+
+      '<div class="seg3 libscope" role="group" aria-label="Which books"><button type="button" data-scope="here" aria-pressed="'+(LIB.scope === "here")+'">In the Reader <span class="n">'+nHere+'</span></button><button type="button" data-scope="all" aria-pressed="'+(LIB.scope === "all")+'">All course books <span class="n">'+D.list.length+'</span></button></div>'+
+      '<div class="libchips" role="group" aria-label="Subject">'+chips.map(function(c){ return '<button type="button" data-g="'+c[0]+'" aria-pressed="'+(LIB.g === c[0])+'">'+esc(c[1])+'</button>'; }).join("")+'</div></div>'+
+    '<div id="libout" class="stack"></div>'+
+    '<p class="small muted">Some books can’t be copied here because of their license. Their lessons link to the right page on the publisher’s site instead; choose <b>All course books</b> to see them.</p></div>';
+  var q = app.querySelector("#libq");
+  q.addEventListener("input", function(){ LIB.q = q.value; libKeep(); libDraw(); });
+  app.querySelector(".libbar").addEventListener("click", function(e){
+    var s = e.target.closest("[data-scope]"), g = e.target.closest("[data-g]");
+    if (s){ LIB.scope = s.getAttribute("data-scope"); ICA.$$("[data-scope]").forEach(function(b){ b.setAttribute("aria-pressed", String(b === s)); }); }
+    else if (g){ LIB.g = g.getAttribute("data-g"); ICA.$$("[data-g]").forEach(function(b){ b.setAttribute("aria-pressed", String(b === g)); }); }
+    else return;
+    libKeep(); libDraw();
   });
+  libDraw();
+}
+function libDraw(){
+  var out = document.getElementById("libout"); if (!out) return;
+  var D = libData(), mine = ICA.load().tracks || [], words = norm(LIB.q).split(/\s+/).filter(Boolean);
+  function allowed(t){ return LIB.g === "all" ? true : LIB.g === "mine" ? mine.indexOf(t) > -1 : groupOfTrack(t) === LIB.g; }
+  var by = {}, more = [];
+  D.list.forEach(function(b){
+    if (LIB.scope === "here" && !b.here) return;
+    if (words.some(function(w){ return b.key.indexOf(w) < 0; })) return;
+    var t = b.tracks.filter(allowed)[0];
+    if (t) (by[t] = by[t] || []).push(b); else if (!b.tracks.length && LIB.g === "all") more.push(b);
+  });
+  var html = "", shown = 0, filtering = !!words.length || LIB.g !== "all";
+  GROUPS.concat([["more", "More", D.order.filter(function(t){ return groupOfTrack(t) === "more"; })]]).forEach(function(g){
+    var ts = g[2].filter(function(t){ return by[t] && by[t].length; }); if (!ts.length) return;
+    var n = ts.reduce(function(a, t){ return a + by[t].length; }, 0), open = filtering || LIB.open[g[0]] || (LIB.open[g[0]] == null && ts.some(function(t){ return mine.indexOf(t) > -1; }));
+    shown += n;
+    html += '<details class="libgrp" data-g="'+g[0]+'"'+(open ? ' open' : '')+'><summary><span class="libgh">'+esc(g[1])+'</span><span class="libgn">'+n+(n === 1 ? ' book' : ' books')+'</span><span class="libgt">'+ts.map(function(t){ return esc(ICA.tracks[t].name); }).join(", ")+'</span></summary>'+ts.map(function(t){
+      var tr = ICA.tracks[t], bs = by[t].sort(function(x, y){ return (x.main === t ? 0 : 1) - (y.main === t ? 0 : 1) || (y.here - x.here) || x.title.localeCompare(y.title); });
+      return '<div class="libtr"><h3><span aria-hidden="true">'+tr.icon+'</span> '+esc(tr.name)+(mine.indexOf(t) > -1 ? ' <span class="mine">Your course</span>' : '')+'</h3><ul class="books">'+bs.map(function(b){ return bookRow(b, t); }).join("")+'</ul></div>'; }).join("")+'</details>';
+  });
+  if (more.length){ shown += more.length; html += '<details class="libgrp" data-g="more" open><summary><span class="libgh">Other books</span><span class="libgn">'+more.length+'</span></summary><ul class="books">'+more.map(function(b){ return bookRow(b, ""); }).join("")+'</ul></details>'; }
+  out.innerHTML = shown ? html : '<div class="libnone"><p><b>No books match'+(LIB.q.trim() ? ' “'+esc(LIB.q.trim())+'”' : ' these filters')+'.</b></p><p class="small muted">Try a shorter word, choose <b>All</b>'+(LIB.scope === "here" ? ', or switch to <b>All course books</b>' : '')+'.</p><button type="button" class="btn small" id="libreset">Show every book</button></div>';
+  if (!filtering) ICA.$$("details.libgrp", out).forEach(function(d){ d.addEventListener("toggle", function(){ LIB.open[d.getAttribute("data-g")] = d.open; libKeep(); }); });
+  var r = document.getElementById("libreset"); if (r) r.onclick = function(){ LIB = {q:"", g:"all", scope:"all", open:LIB.open}; libKeep(); shelf(); };
+}
+function bookRow(b, t){
+  var also = b.tracks.filter(function(x){ return x !== t; }).map(function(x){ return ICA.tracks[x].name; });
+  var meta = (b.here ? b.chs + " chapters" : "On the publisher’s site") + (b.lic ? " · " + esc(b.lic) : "");
+  var tip = also.length ? ' title="Also used in '+esc(also.join(", "))+'"' : '';
+  var main = b.here ? '<a class="bkm" href="#'+esc(b.id)+'"'+tip+'>' : '<a class="bkm" href="'+esc(b.url)+'" target="_blank" rel="noopener"'+tip+'>';
+  return '<li class="bk'+(b.here ? '' : ' ext')+'">'+main+'<span class="bt">'+esc(b.title)+(b.here ? '' : ' <span aria-hidden="true">↗</span><span class="sr-only"> (opens the publisher’s site)</span>')+'</span>'+
+    (b.by ? '<span class="ba">'+esc(b.by)+'</span>' : '')+'<span class="bm">'+meta+'</span></a>'+
+    (b.here ? '<a class="bke small" href="epub/'+esc(b.id)+'.epub" download aria-label="Download '+esc(b.title)+' as an EPUB for e-readers" title="EPUB for e-readers"><span aria-hidden="true">⬇</span>EPUB</a>' : '')+'</li>';
 }
 function contents(id){
   book(id).then(function(b){

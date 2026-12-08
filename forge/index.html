@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=196">
-<script src="../shared/catalog.js?v=196"></script>
-<script src="../shared/engine.js?v=196"></script>
+<link rel="stylesheet" href="../shared/style.css?v=197">
+<script src="../shared/catalog.js?v=197"></script>
+<script src="../shared/engine.js?v=197"></script>
 <style>
 .kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 .kind{display:grid;gap:4px;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
@@ -250,6 +250,17 @@ function docReading(u){
 
 /* ----- screens ----- */
 /* Pick a subject (chips), then one of its units, then a lesson. The choice is remembered (settings.printPick). */
+/* the Textbooks picker, grouped by the course whose lessons cite each book most (the same order as the courses above) */
+function bookOpts(RI, ids){
+  var use = {}, order = Object.keys(ICA.tracks).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
+  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (!u) return; (l.read || []).forEach(function(r){ if (r && RI[r.book]){ var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; } }); });
+  var by = {}, rest = [];
+  ids.forEach(function(id){ var m = use[id] || {}, t = Object.keys(m).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); })[0]; if (t && ICA.tracks[t]) (by[t] = by[t] || []).push(id); else rest.push(id); });
+  function opt(id){ return '<option value="'+id+'">'+esc(RI[id].title || id)+'</option>'; }
+  function byTitle(a, b){ return String(RI[a].title).localeCompare(String(RI[b].title)); }
+  return order.filter(function(t){ return by[t]; }).map(function(t){ return '<optgroup label="'+esc(ICA.tracks[t].name)+'">'+by[t].sort(byTitle).map(opt).join("")+'</optgroup>'; }).join("")+
+    (rest.length ? '<optgroup label="More books">'+rest.sort(byTitle).map(opt).join("")+'</optgroup>' : '');
+}
 function home(){
   setTitle("Printer");
   var st = ICA.load(), pk = st.settings.printPick || {};
@@ -263,7 +274,7 @@ function home(){
     '<label class="lb" for="lesson">Lesson (for worksheets, quizzes and notes)</label><select id="lesson"></select></div>'+
     '<div class="kinds">'+KINDS.map(function(k){ return '<button class="kind" data-kind="'+k[0]+'"><b>'+k[1]+'</b><span>'+k[2]+'</span></button>'; }).join("")+'</div>'+
     (rbooks.length ? '<h2>Textbooks</h2><div class="card stack pick"><p class="small muted" style="margin:0">Free, openly licensed textbooks from the Reader, one chapter at a time, with the book’s credit on every copy.</p>'+
-      '<label class="lb" for="rbook">Book</label><select id="rbook">'+rbooks.map(function(b){ return '<option value="'+b+'">'+esc(RI[b].title || b)+'</option>'; }).join("")+'</select>'+
+      '<label class="lb" for="rbook">Book</label><select id="rbook">'+bookOpts(RI, rbooks)+'</select>'+
       '<label class="lb" for="rch">Chapter</label><select id="rch"></select>'+
       '<div class="row"><a class="btn" id="rgo" href="#">🖨️ Open the chapter to print</a></div></div>' : '')+'</div>';
   var us = document.getElementById("unit"), ls = document.getElementById("lesson");
