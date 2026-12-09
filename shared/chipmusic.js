@@ -139,6 +139,8 @@ function sched(){
   if (next < AC.currentTime) next = AC.currentTime + .03;
   while (next < AC.currentTime + .15){ play(next, sp); step++; next += sp; }
 }
+/* a game can bring its own tune: ChipMusic.add(id, song) with the same fields as SONGS above */
+M.add = function(id, sg){ SONGS[id] = sg; };
 M.ids = function(){ return Object.keys(SONGS); };
 M.has = function(id){ return !!SONGS[id]; };
 M.start = function(ctx, out, id){

@@ -1,0 +1,112 @@
+/* IT CHICK Academy · Retro arcade shell, page chrome (arcade/retro.js draws the game itself).
+   The cabinet, marquee and screen bezel follow the Arcade hub's wooden cabinets (arcade/index.html); the canvas keeps
+   Chick Code's own pixel palette in both themes. */
+:root{--px:"Silkscreen","JetBrains Mono",ui-monospace,monospace;
+  --rg-cab:#a87650;--rg-cabDk:#7f5536;--rg-cabInk:#fffaf2;--rg-cabSoft:#f6e6cf;--rg-bezel:#2b1a12;--rg-glow:#efcd6e;--rg-mqInk:#2e1d15;
+  --rg-scr:#fbf5ea;--rg-scr2:#f3e9d8;--rg-line:#dccab0;--rg-ink:#2e1d15;--rg-soft:#6b5444;--rg-gY:#7d6012;--rg-gT:#1f5a5c;--rg-gR:#a24a28;--rg-gG:#3d5c3e;--rg-gP:#7a2d3a;
+  --rg-on:#1f5a5c;--rg-onT:#dcecea;--rg-hi:rgba(125,96,18,.1);--rg-scan:rgba(46,29,21,.035)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --rg-cab:#5a3a2a;--rg-cabDk:#3e271c;--rg-cabInk:#f1e6d6;--rg-cabSoft:#e9d9c2;--rg-bezel:#0d0806;--rg-glow:#f2cf6b;--rg-mqInk:#1a1310;
+  --rg-scr:#120d0b;--rg-scr2:#1f1612;--rg-line:#4a372c;--rg-ink:#f1e6d6;--rg-soft:#cdb89c;--rg-gY:#f2cf6b;--rg-gT:#7cc4c2;--rg-gR:#f09a70;--rg-gG:#a3c79a;--rg-gP:#e3939f;
+  --rg-on:#7cc4c2;--rg-onT:#1b3332;--rg-hi:rgba(242,207,107,.09);--rg-scan:rgba(255,255,255,.03)}}
+:root[data-theme="dark"]{
+  --rg-cab:#5a3a2a;--rg-cabDk:#3e271c;--rg-cabInk:#f1e6d6;--rg-cabSoft:#e9d9c2;--rg-bezel:#0d0806;--rg-glow:#f2cf6b;--rg-mqInk:#1a1310;
+  --rg-scr:#120d0b;--rg-scr2:#1f1612;--rg-line:#4a372c;--rg-ink:#f1e6d6;--rg-soft:#cdb89c;--rg-gY:#f2cf6b;--rg-gT:#7cc4c2;--rg-gR:#f09a70;--rg-gG:#a3c79a;--rg-gP:#e3939f;
+  --rg-on:#7cc4c2;--rg-onT:#1b3332;--rg-hi:rgba(242,207,107,.09);--rg-scan:rgba(255,255,255,.03)}
+
+.rg{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.rg .wrap{padding-bottom:40px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* game bar: back, title, pause, sound, music */
+.rg-bar{display:flex;align-items:center;gap:8px;min-height:44px}
+.rg-bar .bk{min-height:44px}
+.rg-bar .gt{flex:1;min-width:0;font-family:var(--px);font-weight:700;font-size:15px;letter-spacing:.05em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rg-bar .iconbtn{min-width:44px;height:44px;font-size:18px;font-weight:800}
+.rg-bar .iconbtn.off{opacity:.55;text-decoration:line-through}
+.rg-bar .iconbtn[hidden]{display:none}
+/* the cabinet: a lit marquee over a dark bezel; the canvas sits centered in it (letterboxed on wide screens) */
+.rg-cab{background:var(--rg-cab);border-radius:16px 16px 12px 12px;padding:6px 6px 10px;box-shadow:0 5px 0 var(--rg-cabDk);display:grid;gap:6px}
+.rg-mq{font-family:var(--px);font-weight:700;text-align:center;font-size:clamp(15px,4.6vw,20px);letter-spacing:.12em;color:var(--rg-mqInk);background:var(--rg-glow);padding:5px 8px;box-shadow:0 0 14px color-mix(in srgb,var(--rg-glow) 55%,transparent);border-radius:4px}
+.rg-mq span{display:inline-block}
+.rg-scr{position:relative;background:var(--rg-bezel);border-radius:10px;display:grid;place-items:center;padding:6px 0;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;cursor:pointer}
+.rg-scr canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges;outline:none}
+.rg-scr canvas:focus-visible{outline:3px solid var(--rg-glow);outline-offset:3px}
+/* optional CRT look: scanlines and a soft glow at the edges (off by default when the device asks for reduced motion) */
+.rg-scr .crt{position:absolute;pointer-events:none;inset:0;margin:auto;display:none}
+.rg-scr.crt-on .crt{display:block;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px),radial-gradient(ellipse at center,transparent 58%,rgba(0,0,0,.42));box-shadow:inset 0 0 24px rgba(255,214,92,.12);border-radius:6px}
+/* the panel under the screen: mode chips, options, Start */
+.rg-panel{background:var(--rg-scr);color:var(--rg-ink);border:2px solid var(--rg-line);border-radius:12px;padding:12px;display:grid;gap:12px}
+.rg-panel h2{font-family:var(--px);font-size:13px;letter-spacing:.06em;font-weight:700;color:var(--rg-gR);margin:0}
+.rg-panel p{margin:0}
+.rg-panel .intro{font-size:.95em}
+.segs{display:flex;flex-wrap:wrap;gap:8px}
+.segs button{border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:99px;padding:8px 14px;min-height:44px;font:inherit;font-weight:700;cursor:pointer}
+.segs button[aria-pressed=true]{border-color:var(--rg-on);background:var(--rg-onT);color:var(--rg-on)}
+.rg-opts{display:flex;flex-wrap:wrap;gap:4px 18px}
+.rg-opts label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:.92em;cursor:pointer}
+.rg-opts input{width:20px;height:20px;accent-color:var(--rg-on);margin:0}
+.rg-hint{font-size:.85em;color:var(--rg-soft)}
+.rg-best{font-family:var(--px);font-size:11.5px;letter-spacing:.04em;color:var(--rg-soft);display:flex;gap:6px 14px;flex-wrap:wrap}
+.rg-best b{color:var(--rg-gP);font-weight:400}
+.rg-go{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rg-go .btn{min-height:48px;font-family:var(--px);letter-spacing:.06em;font-size:15px}
+.rg-keys{font-size:.82em;color:var(--rg-soft);margin:0}
+.rg-keys kbd{font-family:var(--mono);font-size:.92em;border:1px solid var(--rg-line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--rg-scr2)}
+.rg-play{display:flex;gap:8px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.rg-play .btn{min-height:44px}
+/* results */
+.rg-res{background:var(--rg-scr);color:var(--rg-ink);border:4px solid var(--rg-cab);border-radius:16px;padding:14px 12px;display:grid;gap:12px;justify-items:center;text-align:center;position:relative;overflow:hidden}
+.rg-res::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--rg-scan) 0 1px,transparent 1px 3px);pointer-events:none}
+.rg-res>*{position:relative}
+.rg-res .rt{font-family:var(--px);font-size:13px;letter-spacing:.08em;color:var(--rg-soft)}
+.rg-res .newhi{font-family:var(--px);font-weight:700;font-size:20px;color:var(--rg-gY)}
+.rg-res .grow{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}
+.rg-res .grade{width:72px;height:72px;border:3px solid var(--rg-gT);display:grid;place-items:center;font-family:var(--px);font-weight:700;font-size:42px;color:var(--rg-gT)}
+.rg-res .final{text-align:left;font-family:var(--px);font-size:12px;color:var(--rg-soft);display:grid;gap:2px;letter-spacing:.03em}
+.rg-res .final b{font-size:26px;color:var(--rg-gY);font-weight:700}
+.rg-rules,.rg-learn,.rg-board{width:min(100%,440px);box-sizing:border-box;background:var(--rg-scr2);border:2px solid var(--rg-line);padding:10px 12px;display:grid;gap:6px;text-align:left}
+.rg-rules h3,.rg-learn h3,.rg-board h3{margin:0 0 2px;font-family:var(--px);font-size:12px;font-weight:400;letter-spacing:.08em;color:var(--rg-gR)}
+.rg-rule{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:.92em;min-height:28px}
+.rg-rule .sw{width:20px;height:20px;border:2px solid var(--rg-ink);box-sizing:border-box;display:grid;place-items:center;font-family:var(--px);font-size:10px;font-weight:700}
+.rg-rule .ok{font-family:var(--px);font-size:11px;color:var(--rg-gG);white-space:nowrap}
+.rg-rule .no{font-family:var(--px);font-size:11px;color:var(--rg-gR);white-space:nowrap}
+.rg-learn ul{margin:0;padding-left:18px;display:grid;gap:8px}
+.rg-learn li{font-size:.94em;line-height:1.45}
+.rg-learn a{color:var(--rg-gT);font-weight:700}
+.rg-board .brow{display:grid;grid-template-columns:20px 26px minmax(0,1fr) auto;gap:8px;align-items:center;font-family:var(--px);font-size:13px;color:var(--rg-ink);font-variant-numeric:tabular-nums;min-height:26px}
+.rg-board .brow img{width:26px;height:26px;object-fit:contain;image-rendering:pixelated}
+.rg-board .brow .s{text-align:right}
+.rg-board .brow.mugi{color:var(--rg-gP)}
+.rg-board .brow.you{color:var(--rg-gY);background:var(--rg-hi);font-weight:700}
+.rg-board .brow .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rg-res .mline{display:flex;gap:10px;align-items:center;text-align:left;background:var(--rg-scr2);border:1px dashed var(--rg-line);padding:8px 12px;max-width:440px;width:100%;box-sizing:border-box}
+.rg-res .mline img{width:56px;height:56px;object-fit:contain;flex:none;image-rendering:pixelated}
+.rg-res .mline p{margin:0;font-size:.92em}
+.rg-res .row{justify-content:center}
+.rg-res .row .btn{min-height:48px}
+.brk{display:flex;gap:10px;align-items:center;flex-wrap:wrap;text-align:left;background:var(--panel);color:var(--ink);border:2px dashed var(--gold);border-radius:12px;padding:8px 12px;max-width:440px;width:100%;box-sizing:border-box;justify-self:center}
+.brk img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;flex:none}
+.brk p{margin:0;flex:1;min-width:180px;font-size:.92em}
+.brk .btn{min-height:44px;margin-left:auto}
+@media (prefers-reduced-motion:reduce){.rg *{transition:none!important;animation:none!important}}
+/* the quit pop-up */
+dialog.rg-dlg{border:0;border-radius:16px;padding:16px;background:var(--bg);color:var(--ink);width:min(380px,calc(100% - 24px));box-shadow:0 18px 50px rgba(0,0,0,.35);display:grid;gap:10px}
+dialog.rg-dlg:not([open]){display:none}
+dialog.rg-dlg::backdrop{background:rgba(20,10,6,.55)}
+dialog.rg-dlg h2{font-size:1.1em}
+dialog.rg-dlg .row{justify-content:flex-end}
+dialog.rg-dlg .btn{min-height:44px}
+/* Mugi's note under the screen (the canvas shows it in the rule card), the letter key */
+.rg-note{margin:0;min-height:1.4em;font-size:.95em;font-weight:700;color:var(--rg-gR)}
+.rg-note:empty{display:none}
+.rg-key{margin:0;display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.82em;color:var(--rg-soft)}
+.rg-key b{font-family:var(--px);color:var(--rg-ink)}
+.rg-bar .iconbtn svg{display:block}
+/* wide screens: the panel (modes, Start) stands beside the screen, so nothing hides below the fold */
+@media (min-width:900px){
+  .wrap.rg{max-width:1000px}
+  .rg{grid-template-columns:minmax(0,1.25fr) minmax(280px,1fr);align-items:start}
+  .rg>*{grid-column:1 / -1}
+  .rg>#cab{grid-column:1}
+  .rg>#panel{grid-column:2}
+}

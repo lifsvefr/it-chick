@@ -58,6 +58,10 @@ var SFX = {
   clear: function(){ [659,784,988].forEach(function(f, i){ tone(f, i*.1, .12, "triangle", .2); }); tone(1319, .32, .35, "triangle", .2); tone(988, .32, .35, "square", .08); },   /* all right, no new best: bright, short, no fanfare */
   best:  function(){ [523,659,784,1046,784,1046].forEach(function(f, i){ tone(f, i*.08, .1, "square", .18); }); tone(1319, .5, .6, "square", .2); tone(659, .5, .6, "triangle", .28); noise(.5, .25, .18, 8000); }
 };
+/* raw notes for games that make their own sounds (arcade/retro.js): same switch, same effects bus and volume */
+AFX.tone = function(f, t0, d, type, vol, slide){ if (!AFX.soundOn() || !AFX.fxVol()) return; try { ac(); vols(); OUT = FXG; tone(f, t0, d, type, vol, slide); } catch(e){} OUT = null; };
+AFX.noise = function(t0, d, vol, freq){ if (!AFX.soundOn() || !AFX.fxVol()) return; try { ac(); vols(); OUT = FXG; noise(t0, d, vol, freq); } catch(e){} OUT = null; };
+AFX.unlock = function(){ try { ac(); } catch(e){} };   /* call from a tap: browsers start audio only after the player touches the page */
 AFX.sfx = function(kind, arg){ if (!AFX.soundOn() || !AFX.fxVol()) return; try { ac(); vols(); OUT = FXG; (SFX[kind] || SFX.tap)(arg); } catch(e){} OUT = null; };
 
 /* ---------- music: one tune per game (shared/chipmusic.js) ----------
@@ -126,6 +130,8 @@ AFX.roll = function(el, to, fmt){
 
 /* ---------- high-score boards (Mugi made every game, so her score tops each board) ---------- */
 AFX.MUGI = {practice:10, blitz:99999, survival:99999, today:9999, sprint:9999, match:9999, pairs:3};
+/* retro games (arcade/retro.js): Color Match, one board per mode */
+AFX.MUGI["color.relaxed"] = 2200; AFX.MUGI["color.timed"] = 2300; AFX.MUGI["color.endless"] = 3500;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };

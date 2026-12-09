@@ -22,14 +22,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=204">
-<script src="../shared/catalog.js?v=204"></script>
-<script src="../shared/engine.js?v=204"></script>
-<script src="../shared/kanjilab.js?v=204"></script>
+<link rel="stylesheet" href="../shared/style.css?v=205">
+<script src="../shared/catalog.js?v=205"></script>
+<script src="../shared/engine.js?v=205"></script>
+<script src="../shared/kanjilab.js?v=205"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="../shared/chipmusic.js?v=1"></script>
-<script src="../shared/arcadefx.js?v=4"></script>
+<script src="../shared/chipmusic.js?v=205"></script>
+<script src="../shared/arcadefx.js?v=205"></script>
 <style>
 /* ---------- landing: two 2×2 grids of game cards ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -351,6 +351,12 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .brk img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;flex:none}
 .brk p{margin:0;flex:1;min-width:180px;font-size:.92em}
 .brk .btn{min-height:44px;margin-left:auto}
+/* Coding and Expression: one card each, side by side (Dec 2026), so the hub stays within two phone screens */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.duo .sh{flex-wrap:wrap;row-gap:0}
+.duo .sh .small{font-size:.78em}
+.duo .games.one{grid-template-columns:minmax(0,1fr)}
+@media (min-width:600px){.duo .games.one .gc{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr}}
 /* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
 @media (max-width:599px){
   .arc{gap:12px}
@@ -361,6 +367,14 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
   .gc .art{height:48px;margin:4px 5px 0}
   .gc .hs{display:none}
   .gc .sub{font-size:.7em;line-height:1.3;padding:5px 6px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .duo .games.one .gc{grid-column:auto!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto 1fr!important}
+  .duo .games.one .gc .art{grid-row:auto!important;height:48px!important;min-height:0!important;margin:4px 5px 0!important}
+  .duo .games.one .gc .mq{min-height:0!important;justify-items:center!important;margin-left:5px!important}
+  .duo .games.one .gc .sub{font-size:.7em!important;-webkit-line-clamp:2!important}
+  .duo .sh h2{font-size:1em}
+  .duo .sh .small{font-size:.7em}
+  .duo{gap:8px}
+  .duo .sh{margin-bottom:4px;line-height:1.2}
   .games.one .gc{grid-column:1 / -1;grid-template-columns:minmax(0,118px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:4px}
   .games.one .gc .art{grid-row:1 / span 2;height:auto;min-height:64px;margin:5px 0 0 5px}
   .games.one .gc .mq{min-height:0;justify-items:start;margin-left:6px}
@@ -449,6 +463,7 @@ function hit(ok, el, streak, pts){
 
 /* ---------- game cards (inline art) ---------- */
 var ART = {
+  color:'<g shape-rendering="crispEdges" style="stroke:#3b2419;stroke-width:1.5"><rect x="13" y="7" width="20" height="9" style="fill:#e0583a"/><rect x="36" y="7" width="20" height="9" style="fill:#f28434"/><rect x="64" y="7" width="20" height="9" style="fill:#5a8fd6"/><rect x="87" y="7" width="20" height="9" style="fill:#ffd65c"/><rect x="13" y="19" width="20" height="9" style="fill:#8d8079"/><rect x="36" y="19" width="20" height="9" style="fill:#3c8d93"/><rect x="64" y="19" width="20" height="9" style="fill:#a05a9c"/><rect x="87" y="19" width="20" height="9" style="fill:#7fb069"/><rect x="44" y="58" width="32" height="6" style="fill:#8c5c3e"/></g><g class="mv idle"><rect x="70" y="38" width="7" height="7" rx="2" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M66 47 l-6 6 M62 45 l-6 3" style="fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round"/></g>',
   chick:'<path d="M24 20 L11 34 L24 48" class="S"/><path d="M96 20 L109 34 L96 48" class="S"/><path d="M60 21 v-7 M55 22 l-3 -5" style="fill:none;stroke:#3b2419;stroke-width:2.5;stroke-linecap:round"/><ellipse cx="60" cy="37" rx="19" ry="17" style="fill:#ffd65c;stroke:#3b2419;stroke-width:2"/><circle cx="53" cy="33" r="2.4" style="fill:#3b2419"/><circle cx="67" cy="33" r="2.4" style="fill:#3b2419"/><path d="M56 39 h8 l-4 5 z" style="fill:#f28434"/><path d="M50 62 h6 M64 62 h6" style="fill:none;stroke:#f28434;stroke-width:2.5;stroke-linecap:round"/><g class="mv idle"><path d="M84 60 h14 m-5 -4 l5 4 -5 4" class="S"/></g><circle cx="16" cy="60" r="2.5" class="G idle"/>',
   practice:'<circle cx="44" cy="38" r="25" class="A"/><circle cx="44" cy="38" r="18" class="P"/><circle cx="44" cy="38" r="11" class="A"/><circle cx="44" cy="38" r="4.5" class="P"/><g class="mv"><g transform="translate(44 38) rotate(-32)"><path d="M8 0 H50" class="S" style="stroke:var(--ink);stroke-width:3"/><path d="M0 0 L11 -5.5 L11 5.5 Z" class="K"/><path d="M41 0 L52 0 L59 -8 L48 -8 Z M41 0 L52 0 L59 8 L48 8 Z" class="G" style="stroke:var(--panel);stroke-width:1"/></g></g><circle cx="100" cy="54" r="2.5" class="G idle"/><circle cx="16" cy="12" r="3" class="G idle"/>',
   cards:'<rect x="30" y="14" width="40" height="46" rx="6" class="O" transform="rotate(-14 50 37)"/><rect x="44" y="11" width="40" height="46" rx="6" class="O" transform="rotate(-3 64 34)"/><g class="mv"><g transform="rotate(9 76 33)"><rect x="56" y="10" width="40" height="46" rx="6" class="A"/><text x="76" y="33" text-anchor="middle" dominant-baseline="central" font-size="26" class="P">?</text></g></g><path d="M18 22 l4 4 M22 22 l-4 4" class="S idle"/>',
@@ -498,8 +513,10 @@ function home(){
       card("boss","Boss Battle","boss","Beat each unit’s boss"+mine("boss"),"a1")+
       card("mix","Track Mix","mix","A whole track, mixed"+mine("mix"),"a4")+
     '</div>'+shelf()+'</section>'+
-    '<section aria-labelledby="h-code"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">no clock, no score</span></div>'+
+    '<div class="duo"><section aria-labelledby="h-code"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">no clock, no score</span></div>'+
     '<div class="games one"><a class="gc a2" href="../labs/chick.html?from=arcade"><span class="mq">CHICK CODE</span><span class="art">'+art("chick")+'</span><span class="sub">Guide the IT Chick with little programs, from arrows to real Python →</span></a></div></section>'+
+    '<section aria-labelledby="h-exp"><div class="sh"><h2 id="h-exp">Expression</h2><span class="small muted">Visual Design</span></div>'+
+    '<div class="games one"><a class="gc a3" href="color.html" data-retro="color"><span class="mq">COLOR MATCH</span><span class="art">'+art("color")+'</span><span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(boardKey("color"), AFX.MUGI[boardKey("color")])+'</em></span><span class="sub">Break the colors that fit the rule · '+esc(modeRow("color")[1])+mine("color")+'</span></a></div></section></div>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana"+mine("rain"),"a2")+
@@ -624,6 +641,8 @@ var MODES = {
   pairs:    {def:"relaxed", list:[["relaxed","Relaxed","No clock. Fewer slips score more.","RELAXED"],["timed","Timed","Beat the clock: clear the board as fast as you can.","TIMED"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
   pop:      {def:"relaxed", list:[["relaxed","Relaxed","15 sentences, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
   rain:     {def:"relaxed", list:[["relaxed","Relaxed","25 kana. They wait for you at the bottom.","RELAXED"],["timed","Timed","Beat the clock: 90 seconds. A kana that lands counts as a miss.","90 S"],["endless","Endless","Three hearts. A kana that lands costs one.","ENDLESS"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
+  /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
+  color:    {def:"relaxed", list:[["relaxed","Relaxed","No clock. 3 balls a round, and a wrong brick just shows you why.","RELAXED"],["timed","Timed","Beat the clock: 150 seconds for 5 rounds.","TIMED"],["endless","Endless","Rounds keep coming until your hearts run out.","ENDLESS"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
   type:     {def:"relaxed", list:[["relaxed","Relaxed","20 words, no time limit, three hearts.","RELAXED"],["timed","Timed","Beat the clock: as many words as you can in 90 seconds.","90 S"]], board:{relaxed:"type", timed:"type.timed"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
