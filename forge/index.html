@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/catalog.js?v=203"></script>
-<script src="../shared/engine.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/catalog.js?v=204"></script>
+<script src="../shared/engine.js?v=204"></script>
 <style>
 .kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 .kind{display:grid;gap:4px;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
@@ -252,7 +252,7 @@ function docReading(u){
 /* Pick a subject (chips), then one of its units, then a lesson. The choice is remembered (settings.printPick). */
 /* the Textbooks picker, grouped by the course whose lessons cite each book most (the same order as the courses above) */
 function bookOpts(RI, ids){
-  var use = {}, order = Object.keys(ICA.tracks).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
+  var use = {}, order = ICA.trackOrder ? ICA.trackOrder() : Object.keys(ICA.tracks).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (!u) return; (l.read || []).forEach(function(r){ if (r && RI[r.book]){ var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; } }); });
   var by = {}, rest = [];
   ids.forEach(function(id){ var m = use[id] || {}, t = Object.keys(m).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); })[0]; if (t && ICA.tracks[t]) (by[t] = by[t] || []).push(id); else rest.push(id); });
@@ -265,7 +265,7 @@ function home(){
   setTitle("Printer");
   var st = ICA.load(), pk = st.settings.printPick || {};
   var tids = Object.keys(ICA.tracks).filter(function(t){ return ICA.units.some(function(u){ return u.track === t; }); })
-    .sort(function(a, b){ var am = st.tracks.indexOf(a) > -1 ? 0 : 1, bm = st.tracks.indexOf(b) > -1 ? 0 : 1; return am - bm || ICA.tracks[a].n - ICA.tracks[b].n; });
+    .sort(function(a, b){ var am = st.tracks.indexOf(a) > -1 ? 0 : 1, bm = st.tracks.indexOf(b) > -1 ? 0 : 1; return am - bm || (ICA.trackOrder ? ICA.trackOrder().indexOf(a) : ICA.tracks[a].n) - (ICA.trackOrder ? ICA.trackOrder().indexOf(b) : ICA.tracks[b].n); });
   var tid = tids.indexOf(pk.track) > -1 ? pk.track : tids[0];
   var RI = window.ICA_READIDX || {}, rbooks = Object.keys(RI);
   app.innerHTML = '<div class="stack"><div><div class="eyebrow">Printer</div><h1>Printables</h1><p class="muted">Make a page to print or save as a PDF: study without a screen, or keep notes on paper.</p></div>'+

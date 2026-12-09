@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/catalog.js?v=203"></script>
-<script src="../shared/engine.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/catalog.js?v=204"></script>
+<script src="../shared/engine.js?v=204"></script>
 <script src="../shared/readaloud.js?v=1"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -234,13 +234,15 @@ function credit(b, s){
 }
 /* ---------- the library: every book grouped by subject group and course, with search and filters ----------
    Which course a book belongs to comes from the lessons that cite it (each lesson's read:[{book}]), so new units sort themselves. */
-var GROUPS = [["tech", "Tech", ["t1","t2","t3"]], ["world", "World", ["e2","e4"]], ["lang", "Languages", ["e3","e5","e6"]], ["study", "Study skills", ["t4","e1"]], ["expr", "Expression", ["a1","d1","w1"]]];
+/* subject groups come from data/tracks.js (ICA.GROUPS), as [id, label, track ids] */
+var GROUPS_ = null;
+function groups(){ if (!GROUPS_) GROUPS_ = (ICA.GROUPS || []).map(function(g){ return [g.id, g.label, g.tracks]; }); return GROUPS_; }
 var LIB = {q:"", g:"all", scope:"here", open:{}};
 try { var lv = JSON.parse(sessionStorage.getItem("itchick-reader-lib") || "null"); if (lv) LIB = {q:lv.q || "", g:lv.g || "all", scope:lv.scope === "all" ? "all" : "here", open:lv.open || {}}; } catch(e){}
 function libKeep(){ try { sessionStorage.setItem("itchick-reader-lib", JSON.stringify(LIB)); } catch(e){} }
 function norm(t){ t = String(t || "").toLowerCase(); return t.normalize ? t.normalize("NFKD").replace(/[̀-ͯ]/g, "") : t; }
-function trackOrder(){ var o = []; GROUPS.forEach(function(g){ g[2].forEach(function(t){ if (ICA.tracks[t]) o.push(t); }); }); Object.keys(ICA.tracks).forEach(function(t){ if (o.indexOf(t) < 0) o.push(t); }); return o; }
-function groupOfTrack(t){ for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][2].indexOf(t) > -1) return GROUPS[i][0]; return "more"; }
+function trackOrder(){ var o = []; groups().forEach(function(g){ g[2].forEach(function(t){ if (ICA.tracks[t]) o.push(t); }); }); Object.keys(ICA.tracks).forEach(function(t){ if (o.indexOf(t) < 0) o.push(t); }); return o; }
+function groupOfTrack(t){ for (var i = 0; i < groups().length; i++) if (groups()[i][2].indexOf(t) > -1) return groups()[i][0]; return "more"; }
 var LIBDATA = null;
 function libData(){
   if (LIBDATA) return LIBDATA;
@@ -264,7 +266,7 @@ function shelf(){
   var D = libData(), mine = (ICA.load().tracks || []).filter(function(t){ return ICA.tracks[t]; });
   var nHere = D.list.filter(function(b){ return b.here; }).length;
   if (LIB.g === "mine" && !mine.length) LIB.g = "all";
-  var chips = [["all", "All"]].concat(mine.length ? [["mine", "My courses"]] : []).concat(GROUPS.map(function(g){ return [g[0], g[1]]; }));
+  var chips = [["all", "All"]].concat(mine.length ? [["mine", "My courses"]] : []).concat(groups().map(function(g){ return [g[0], g[1]]; }));
   app.innerHTML = '<div class="stack"><div><div class="eyebrow">Reader</div><h1>Books for your courses</h1><p class="muted lbintro">Free, openly licensed textbooks. The ones in the Reader are reformatted for easy reading on any screen, and lessons link straight to the right section.</p>'+einkRow()+'</div>'+
     '<div class="libbar"><label class="lb" for="libq">Find a book</label><input type="search" id="libq" placeholder="Title, author or course" autocomplete="off" value="'+esc(LIB.q)+'">'+
       '<div class="seg3 libscope" role="group" aria-label="Which books"><button type="button" data-scope="here" aria-pressed="'+(LIB.scope === "here")+'">In the Reader <span class="n">'+nHere+'</span></button><button type="button" data-scope="all" aria-pressed="'+(LIB.scope === "all")+'">All course books <span class="n">'+D.list.length+'</span></button></div>'+
@@ -294,7 +296,7 @@ function libDraw(){
     if (t) (by[t] = by[t] || []).push(b); else if (!b.tracks.length && LIB.g === "all") more.push(b);
   });
   var html = "", shown = 0, filtering = !!words.length || LIB.g !== "all";
-  GROUPS.concat([["more", "More", D.order.filter(function(t){ return groupOfTrack(t) === "more"; })]]).forEach(function(g){
+  groups().concat([["more", "More", D.order.filter(function(t){ return groupOfTrack(t) === "more"; })]]).forEach(function(g){
     var ts = g[2].filter(function(t){ return by[t] && by[t].length; }); if (!ts.length) return;
     var n = ts.reduce(function(a, t){ return a + by[t].length; }, 0), open = filtering || LIB.open[g[0]] || (LIB.open[g[0]] == null && ts.some(function(t){ return mine.indexOf(t) > -1; }));
     shown += n;

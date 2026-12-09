@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/catalog.js?v=203"></script>
-<script src="../shared/engine.js?v=203"></script>
-<script src="../shared/kanjilab.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/catalog.js?v=204"></script>
+<script src="../shared/engine.js?v=204"></script>
+<script src="../shared/kanjilab.js?v=204"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=1"></script>
@@ -1329,7 +1329,8 @@ function bossPick(){
   us.sort(function(a, b){ return (studied(b) - studied(a)) || ((mine.indexOf(b.track) > -1) - (mine.indexOf(a.track) > -1)); });
   /* grouped by track, units in order; tracks you study (or have fought in) start open */
   var tids = []; us.forEach(function(u){ if (tids.indexOf(u.track) < 0) tids.push(u.track); });
-  tids.sort(function(a, b){ return ((ICA.tracks[a] || {}).n || 99) - ((ICA.tracks[b] || {}).n || 99); });
+  var tord = ICA.trackOrder ? ICA.trackOrder() : []; function trank(t){ var i = tord.indexOf(t); return i > -1 ? i : 50 + ((ICA.tracks[t] || {}).n || 99); }   /* subject-group order (tracks.js) */
+  tids.sort(function(a, b){ return trank(a) - trank(b); });
   var anyOpen = tids.some(function(tid){ return mine.indexOf(tid) > -1 || us.some(function(u){ return u.track === tid && (studied(u) || bg[u.id]); }); });
   app.innerHTML = '<div class="stack">'+gbar("Boss Battle", false)+'<p class="small muted">Pick a unit to fight its boss. '+Object.keys(bg).length+' of '+us.length+' bosses beaten.</p>'+
     tids.map(function(tid, ti){ var t = ICA.tracks[tid] || {}, tu = us.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }),
@@ -1366,7 +1367,7 @@ function boss(gm, uid){
 /* ---------- Track Mix: 15 questions across a whole track ---------- */
 function mixPick(){
   stopGame(); setTitle("Track Mix"); cur = {s:"setup", g:"mix", hs:history.state};
-  var st = ICA.load(), lessonsSt = st.lessons || {}, ids = Object.keys(ICA.tracks).sort(function(a, b){ return ((st.tracks || []).indexOf(b) > -1) - ((st.tracks || []).indexOf(a) > -1) || ICA.tracks[a].n - ICA.tracks[b].n; });
+  var st = ICA.load(), lessonsSt = st.lessons || {}, ids = Object.keys(ICA.tracks).sort(function(a, b){ return ((st.tracks || []).indexOf(b) > -1) - ((st.tracks || []).indexOf(a) > -1) || (ICA.trackOrder ? ICA.trackOrder().indexOf(a) : ICA.tracks[a].n) - (ICA.trackOrder ? ICA.trackOrder().indexOf(b) : ICA.tracks[b].n); });
   var a = st.arcade; if (a.mixStudied == null) a.mixStudied = true;
   app.innerHTML = '<div class="stack">'+gbar("Track Mix", false)+'<div class="card stack setup"><div class="sg"><b>Track</b><div class="stack">'+ids.filter(function(id){ return unitsWithQs().some(function(u){ return u.track === id; }); }).map(function(id){ var t = ICA.tracks[id];
       return '<button type="button" class="btn" data-mixt="'+id+'" style="justify-content:flex-start">'+(t.icon || "")+' '+esc(t.name)+'</button>'; }).join("")+'</div></div>'+

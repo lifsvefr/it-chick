@@ -22,8 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/engine.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/engine.js?v=204"></script>
+<script src="../data/tracks.js?v=204"></script>
 <script src="../data/lab-formula.js?v=1"></script>
 <script src="../data/lab-web.js?v=1"></script>
 <script src="../data/lab-python.js?v=1"></script>
@@ -121,8 +122,11 @@ ICA.applySettings && ICA.applySettings();
   var wr = (s.labs && s.labs.write && s.labs.write.tasks) || {}, wrn = Object.keys(wr).filter(function(k){ return wr[k].n; }).length;
   put("wrprog", "7 tools" + (wrn ? " · " + wrn + (wrn === 1 ? " task" : " tasks") + " practiced" : ""));
   put("flprog", (window.FLAB||[]).length + " challenges" + (n ? " · " + n + " solved" : ""));
-  /* the course each lab belongs to; "yours" when it is one of the learner's courses (tracks.js isn't loaded here, so names are listed) */
-  var TN = {t1:"Digital Foundations", t2:"Making with Code", t3:"Data Literacy", t4:"Research Skills", e3:"Japanese Foundations", a1:"Articulation", d1:"Visual Design", w1:"Writing Craft"};
+  /* the course each lab belongs to; "yours" when it is one of the learner's courses */
+  var TN = {}; Object.keys(ICA.tracks || {}).forEach(function(t){ TN[t] = ICA.tracks[t].name; });
+  /* lab groups follow the subject groups in data/tracks.js (order and names); a group with no labs is left out */
+  var holder = document.querySelector(".lgrp").parentNode;
+  (ICA.GROUPS || []).forEach(function(g){ var sec = holder.querySelector('.lgrp[data-g="' + g.id + '"]'); if (!sec) return; sec.querySelector("h2").textContent = g.label; holder.appendChild(sec); });
   var mine = s.tracks || [];
   Array.prototype.forEach.call(document.querySelectorAll(".lab[data-t]"), function(a){
     var t = a.getAttribute("data-t"), ft = a.querySelector(".ft"), own = mine.indexOf(t) > -1, c = document.createElement("span");

@@ -22,18 +22,35 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/catalog.js?v=203"></script>
-<script src="../shared/engine.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/catalog.js?v=204"></script>
+<script src="../shared/engine.js?v=204"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="props.js?v=145"></script>
-<script src="../data/story.js?v=203"></script>
-<script src="../data/story-audio.js?v=203"></script>
+<script src="../data/story.js?v=204"></script>
+<script src="../data/story-audio.js?v=204"></script>
 <style>
 .tgrps{gap:8px}
 .tgrp{font-size:.95em;color:var(--soft);margin:8px 0 -2px}
 .tgrps>.tgrp:first-child{margin-top:0}
 .lhead{display:grid;gap:8px}
+/* "Your tracks": a bookmark card for the next lesson, then pinned courses, then the rest by subject group */
+.contcard{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:start;background:var(--panel);border:1.5px solid var(--rose);border-radius:var(--r);padding:12px 44px 12px 14px;text-decoration:none;color:var(--ink)}
+.contcard:after{content:"";position:absolute;top:-1.5px;right:16px;width:14px;height:30px;background:var(--rose);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
+.contcard .ic{grid-row:1/span 4;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:var(--roseTint)}
+.contcard .k{font-size:.84em;color:var(--soft)}
+.contcard .lt{font-family:var(--display);font-weight:800;font-size:1.12em;line-height:1.25}
+.contcard .st{font-size:.84em;color:var(--soft)}
+.contcard .go{justify-self:start;margin-top:6px;background:var(--rose);color:var(--bg);border-radius:99px;padding:0 16px;min-height:36px;display:inline-flex;align-items:center;font-weight:700;font-size:.92em}
+.contcard:hover .go,.contcard:focus-visible .go{background:var(--espresso)}
+.trow{position:relative}
+.trow .tile{padding-right:58px}
+.pin{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--soft);font-size:21px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.pin:hover{background:var(--panel2);color:var(--gold)}
+.pin[aria-pressed="true"]{color:var(--gold)}
+.pin:focus-visible{outline:3px solid var(--lupine);outline-offset:-2px}
+.mytracks{gap:8px}
+.mytracks>.tgrp:first-child{margin-top:0}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
 .partnav{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
 .sec{display:grid;gap:12px}
@@ -73,21 +90,64 @@ function home(){
   var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
   if (!mine.length) h += '<div class="card">You haven’t chosen any tracks yet. Every track is listed below, and you can choose yours on the sticky note on the desk.</div>';
-  function trackTile(id){
+  function trackTile(id, compact){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
     var done = 0, total = 0; units.forEach(function(u){ var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
     var pct = total ? Math.round(done/total*100) : 0;
-    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.soon))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
+    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.soon))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
   }
-  if (mine.length) h += '<h2>Your tracks</h2><div class="stack">'+mine.map(trackTile).join("")+'</div>';
-  /* the other tracks, by subject group (the same groups as setup on the desk) */
-  var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]], ["Expression", ["a1","d1","w1"]]];
-  var placed = [], grouped = GROUPS.map(function(g){ var ts = rest.filter(function(id){ return g[1].indexOf(id) > -1; }); placed = placed.concat(ts); return ts.length ? '<h3 class="tgrp">'+esc(g[0])+'</h3>'+ts.map(trackTile).join("") : ""; }).join("");
-  var left = rest.filter(function(id){ return placed.indexOf(id) < 0; });
-  if (left.length) grouped += '<h3 class="tgrp">More</h3>'+left.map(trackTile).join("");
-  h += '<h2>'+(mine.length ? "Other tracks" : "All tracks")+'</h2><div class="stack tgrps">'+grouped+'</div></div>';
-  app.innerHTML = h;
+  if (mine.length) h += '<h2>Your tracks</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
+  /* the other tracks, by subject group (data/tracks.js, the same groups as setup on the desk) */
+  var grouped = ICA.trackGroups(rest).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.map(trackTile).join(""); }).join("");
+  if (grouped) h += '<h2>'+(mine.length ? "Other tracks" : "All tracks")+'</h2><div class="stack tgrps">'+grouped+'</div>';
+  app.innerHTML = h + '</div>';
+  /* track tiles in "Your tracks" have a ★ pin next to them */
+  function pinned(id){ return pinsOf(st).indexOf(id) > -1; }
+  function myTile(id){ var t = ICA.tracks[id], on = pinned(id);
+    return '<div class="trow">'+trackTile(id, true)+'<button type="button" class="pin" data-pin="'+id+'" aria-pressed="'+on+'" aria-label="Pin '+esc(t.name)+' to the top" title="'+(on ? "Unpin" : "Pin to the top")+'"><span aria-hidden="true">'+(on ? "★" : "☆")+'</span></button></div>'; }
+  function myTracks(st, mine){
+    var pins = pinsOf(st).filter(function(id){ return mine.indexOf(id) > -1; }), others = mine.filter(function(id){ return pins.indexOf(id) < 0; });
+    var order = ICA.trackOrder(), byRecent = function(a, b){ return (trackSeen(st, b) - trackSeen(st, a)) || (order.indexOf(a) - order.indexOf(b)); };
+    var out = pins.length ? '<h3 class="tgrp">Pinned</h3>'+pins.map(myTile).join("") : "";
+    return out + ICA.trackGroups(others).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.slice().sort(byRecent).map(myTile).join(""); }).join("");
+  }
 }
+/* ---------- "Your tracks" helpers: pins, when each track was last studied, and its next lesson ---------- */
+function pinsOf(st){ return Array.isArray(st.pins) ? st.pins.filter(function(id){ return ICA.tracks[id]; }) : []; }
+function trackSeen(st, tid){   /* the last time a lesson on this track was opened or finished (0 if never) */
+  var t = (st.trackSeen || {})[tid] || 0, l = st.last && ICA.lessons[st.last.lesson];
+  if (l && ICA.unitById[l.unit] && ICA.unitById[l.unit].track === tid) t = Math.max(t, +st.last.ts || 1);
+  Object.keys(st.lessons).forEach(function(k){ var d = st.lessons[k].done, x = ICA.lessons[k]; if (d && x && ICA.unitById[x.unit] && ICA.unitById[x.unit].track === tid) t = Math.max(t, +d || 1); });
+  return t;
+}
+function nextInTrack(st, tid){   /* {l, resume}: the lesson left open on this track, else its first lesson not done (from the starting point set in setup) */
+  var l = st.last && ICA.lessons[st.last.lesson];
+  if (l && ICA.unitById[l.unit].track === tid && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
+  var us = ICA.units.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }), from = 0;
+  var sl = st.startAt && ICA.lessons[st.startAt], su = sl && ICA.unitById[sl.unit];
+  if (su && su.track === tid) from = su.n;
+  var passes = from ? [us.filter(function(u){ return u.n >= from; }), us] : [us];
+  for (var p = 0; p < passes.length; p++) for (var i = 0; i < passes[p].length; i++){ var ls = ICA.unitLessons(passes[p][i].id); for (var j = 0; j < ls.length; j++) if (!(st.lessons[ls[j].id] || {}).done) return {l:ls[j], resume:false}; }
+  return null;
+}
+function contCard(st, mine){   /* the most recently studied course with a lesson left (or, before any study, the first chosen one) */
+  var cands = mine.concat(Object.keys(ICA.tracks).filter(function(t){ return mine.indexOf(t) < 0 && trackSeen(st, t); }));
+  cands.sort(function(a, b){ return (trackSeen(st, b) - trackSeen(st, a)) || (mine.indexOf(a) - mine.indexOf(b)); });
+  for (var i = 0; i < cands.length; i++){ var nx = nextInTrack(st, cands[i]); if (!nx) continue;
+    var t = ICA.tracks[cands[i]], l = nx.l, u = ICA.unitById[l.unit];
+    return '<a class="contcard" href="#'+l.id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="k">'+esc(t.name)+'</span><span class="lt">'+esc(l.title)+'</span>'+
+      '<span class="st">Unit '+u.n+', lesson '+l.n+' · about '+l.minutes+' min</span><span class="go">'+(nx.resume ? "Continue" : "Start")+'</span></a>'; }
+  return "";
+}
+app.addEventListener("click", function(e){
+  var b = e.target.closest("[data-pin]"); if (!b) return;
+  var id = b.getAttribute("data-pin"), st = ICA.load(), ps = pinsOf(st), i = ps.indexOf(id);
+  if (i > -1) ps.splice(i, 1); else ps.unshift(id);
+  try { st.pins = ps; ICA.save(); } catch(x){}
+  var y = window.scrollY; home(); window.scrollTo(0, y);
+  var nb = app.querySelector('[data-pin="'+id+'"]'); if (nb) nb.focus();
+  ICA.toast(i > -1 ? "Unpinned" : "Pinned to the top");
+});
 
 /* ---------- one track ---------- */
 function track(id){
@@ -372,7 +432,7 @@ function lesson(id, part){
   var l = ICA.lessons[id], u = ICA.unitById[l.unit], t = trackOf(u.track);
   setTitle(l.title);
   curPart = part || curPart || "learn";
-  var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; ICA.save();
+  var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; st.trackSeen = st.trackSeen || {}; st.trackSeen[u.track] = st.last.ts; ICA.save();   /* trackSeen: "Your tracks" puts recent courses first */
   var parts = PART.filter(function(p){ return p[0] !== "read" || hasRead(l); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
   var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1><span class="small muted">Time needed: ~'+l.minutes+' minutes</span>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+'</div>';
   h += (cardMode() ? readChip(l) : readCard(l)) + '<div class="partnav"><div class="tabs" role="tablist" style="--n:'+parts.length+'">'+parts.map(function(p){ return '<button role="tab" data-part="'+p[0]+'" aria-selected="'+(p[0]===curPart)+'">'+(partDone(l,p[0]) ? '<span class="ck" aria-label="done">✓</span>' : '')+p[1]+'</button>'; }).join("")+'</div></div><div id="part" class="sec"></div>';

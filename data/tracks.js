@@ -8,13 +8,34 @@ ICA.addTrack({id:"e3", tip:"Starts from zero; you can begin at N5, N4 or N3 in s
 ICA.addTrack({id:"e2", n:6, name:"Social Science Primers", icon:"🌏", cls:"t4", elective:true, blurb:"Introductions to sociology, International Relations and migration studies.", basis:"OpenStax Introduction to Sociology 3e · E-International Relations textbooks · OpenStax Introduction to Political Science · IMISCOE Introduction to Migration Studies · introductory university courses", soon:"All three primers are here: Sociology (Units 1–4), International Relations (Units 5–8) and Migration Studies (Units 9–12)."});
 ICA.addTrack({id:"e4", tip:"Easier after the Social Science Primers, especially Units 5–8.", n:8, name:"International Studies", icon:"🗺️", cls:"t2", elective:true, blurb:"Global political history, IR theory, research methods, Japan and the Asia-Pacific, global governance, development, and culture, society and media.", basis:"Topics typical of graduate programs in international relations and international studies · E-International Relations · OpenStax · primary sources", soon:"All 23 units are here: foundations (Units 1–4), culture, society and media (5–8), global governance (9–13), economics for international affairs (14), sustainable development (15–18), and Japan and the regions (19–23: Japan in the world, East Asia, Southeast Asia, South Asia and the Pacific, and Africa, Latin America and the Middle East)."});
 ICA.addTrack({id:"e5", tip:"From about B1 up. Also useful if you explain English to others.", n:9, name:"How English Works", icon:"🔤", cls:"t3", elective:true, blurb:"The sounds, words and grammar of English, and how to explain them.", basis:"Modern descriptive grammars · Essentials of Linguistics (2nd ed.) · English Profile · learner dictionaries and corpora", soon:"All 12 units are here: myths and sounds (Units 1–3), words (4–5), grammar (6–10), then spelling, punctuation and style, and how to explain English to others (11–12), with model recordings in American and British English."});
-ICA.addTrack({id:"e6", tip:"From about B1 up.", n:10, name:"World Englishes", icon:"🌏", cls:"t3", elective:true, blurb:"Varieties of English around the world: their history, sounds, grammar and vocabulary.", basis:"eWAVE 3.0 (CC BY 3.0) · Speech Accent Archive (CC BY-NC-SA 4.0) · Essentials of Linguistics (2nd ed.) · Kachru, Schneider, Jenkins (cited, not copied)", soon:"All 10 units are here: how English became many Englishes (Units 1–2), a tour from Britain and Ireland to Asia, Africa, the Caribbean and the creoles (3–7), and using and teaching Englishes (8–10), with real speakers from around the world."});
-/* Articulation (speaking and communication): live since v179, in the setup group "Expression".
+ICA.addTrack({id:"e6", tip:"From about B1 up.", n:10, name:"World Englishes", icon:"💬", cls:"t3", elective:true, blurb:"Varieties of English around the world: their history, sounds, grammar and vocabulary.", basis:"eWAVE 3.0 (CC BY 3.0) · Speech Accent Archive (CC BY-NC-SA 4.0) · Essentials of Linguistics (2nd ed.) · Kachru, Schneider, Jenkins (cited, not copied)", soon:"All 10 units are here: how English became many Englishes (Units 1–2), a tour from Britain and Ireland to Asia, Africa, the Caribbean and the creoles (3–7), and using and teaching Englishes (8–10), with real speakers from around the world."});
+/* Articulation (speaking and communication): live since v179, in the group "Expression".
    Practice happens in the Speaking Lab (labs/speaking.html; lesson links {lab:"speak", task:"…", …}). */
 ICA.addTrack({id:"a1", n:11, name:"Articulation", icon:"🗣️", cls:"a1", elective:true, blurb:"Listening, voice and clear speech, body language, conversation and hard talks, planning and giving talks, explaining, persuasion, argument and debate, stories and nerves, speaking at work and online, and a final speaking portfolio.", basis:"University public speaking and communication courses (NCA Learning Outcomes in Communication) · Toastmasters Pathways core competencies",});
-/* Visual Design (preview until its units are written; not in the setup GROUPS yet). Practice happens in the Design Lab
+/* Visual Design, in the group "Expression". Practice happens in the Design Lab
    (labs/design.html; lesson links {lab:"design", tool:"…", task:"…", …}). */
 ICA.addTrack({id:"d1", n:12, name:"Visual Design", icon:"🎨", cls:"d1", elective:true, blurb:"How visual communication works: seeing like a designer, color, type, layout, images, icons and information graphics, identity, print, screens, motion and a final portfolio.", basis:"CMU OLI Visual Design · Graphic Design and Print Production Fundamentals (BCcampus) · Digital Foundations · Practical Typography"});
-/* Writing Craft (preview until its units are written; not in the setup GROUPS yet). Practice happens in the Writing Lab
+/* Writing Craft, in the group "Expression". Practice happens in the Writing Lab
    (labs/write.html; lesson links {lab:"write", tool:"…", task:"…", …}). */
-ICA.addTrack({id:"w1", n:13, name:"Writing Craft", icon:"✍️", cls:"w1", elective:true, blurb:"Clear, strong writing for real life: sentences, words, paragraphs and structure; revising; emails, instructions, summaries, persuasion and writing for screens; then personal essays, fiction and poetry, and a final portfolio.", basis:"Federal Plain Language Guidelines · Writing for Success · open writing and creative-writing textbooks"});
+ICA.addTrack({id:"w1", n:13, name:"Writing Craft", icon:"🖋️", cls:"w1", elective:true, blurb:"Clear, strong writing for real life: sentences, words, paragraphs and structure; revising; emails, instructions, summaries, persuasion and writing for screens; then personal essays, fiction and poetry, and a final portfolio.", basis:"Federal Plain Language Guidelines · Writing for Success · open writing and creative-writing textbooks"});
+
+/* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
+   Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
+ICA.GROUPS = [
+  {id:"tech",  label:"Tech",         tracks:["t1","t2","t3"]},
+  {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
+  {id:"expr",  label:"Expression",   tracks:["w1","a1","d1"]},
+  {id:"study", label:"Study skills", tracks:["e1","t4"]},
+  {id:"world", label:"World",        tracks:["e2","e4"]}
+];
+/* the group a track belongs to ("more" if none) */
+ICA.groupOf = function(id){ for (var i = 0; i < ICA.GROUPS.length; i++) if (ICA.GROUPS[i].tracks.indexOf(id) > -1) return ICA.GROUPS[i]; return {id:"more", label:"More", tracks:[]}; };
+/* the groups with their tracks that exist (or only those in "ids"), in group order, plus "More" for the rest; empty groups left out */
+ICA.trackGroups = function(ids){
+  var all = Object.keys(ICA.tracks || {}).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; }), want = ids || all, placed = {};
+  var out = ICA.GROUPS.map(function(g){ var ts = g.tracks.filter(function(t){ return ICA.tracks[t] && want.indexOf(t) > -1; }); ts.forEach(function(t){ placed[t] = 1; }); return {id:g.id, label:g.label, tracks:ts}; });
+  out.push({id:"more", label:"More", tracks:all.filter(function(t){ return !placed[t] && want.indexOf(t) > -1; })});
+  return out.filter(function(g){ return g.tracks.length; });
+};
+/* every track id in group order (tracks in "More" last) */
+ICA.trackOrder = function(){ var o = []; ICA.trackGroups().forEach(function(g){ o = o.concat(g.tracks); }); return o; };

@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=203">
-<script src="../shared/catalog.js?v=203"></script>
-<script src="../shared/engine.js?v=203"></script>
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<script src="../shared/catalog.js?v=204"></script>
+<script src="../shared/engine.js?v=204"></script>
 <style>
 /* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
    Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
@@ -180,7 +180,7 @@ function build(){
   Object.keys(ICA.codex).forEach(function(k){ var e = ICA.codex[k]; (byUnit[e.unit] = byUnit[e.unit] || []).push(e); });
   ICA.units.forEach(function(u){ if (byUnit[u.id] && ICA.tracks[u.track]) (unitsOf[u.track] = unitsOf[u.track] || []).push(u); });
   var my = mine();
-  trackIds = Object.keys(unitsOf).sort(function(a, b){ var ma = my.indexOf(a), mb = my.indexOf(b); return (ma < 0 ? 99 : ma) - (mb < 0 ? 99 : mb) || ICA.tracks[a].n - ICA.tracks[b].n; });
+  trackIds = Object.keys(unitsOf).sort(function(a, b){ var ma = my.indexOf(a), mb = my.indexOf(b); return (ma < 0 ? 99 : ma) - (mb < 0 ? 99 : mb) || (ICA.trackOrder ? ICA.trackOrder().indexOf(a) : ICA.tracks[a].n) - (ICA.trackOrder ? ICA.trackOrder().indexOf(b) : ICA.tracks[b].n); });
 }
 function countTrack(t){ return (unitsOf[t] || []).reduce(function(n, u){ return n + byUnit[u.id].length; }, 0); }
 function inFilter(uid){ if (filt === "all") return true; var u = ICA.unitById[uid]; return !!u && u.track === filt; }
