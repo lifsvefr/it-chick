@@ -22,10 +22,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=201">
-<script src="../shared/catalog.js?v=201"></script>
-<script src="../shared/engine.js?v=201"></script>
-<script src="../shared/kanjilab.js?v=201"></script>
+<link rel="stylesheet" href="../shared/style.css?v=202">
+<script src="../shared/catalog.js?v=202"></script>
+<script src="../shared/engine.js?v=202"></script>
+<script src="../shared/kanjilab.js?v=202"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=1"></script>
@@ -345,6 +345,12 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .een{color:var(--soft);min-height:1.2em;margin-top:-4px}.eout{min-height:2.4em}.eout p{margin:4px 0}.eheard{font-weight:700}.enav{justify-content:flex-end;gap:8px}.ktip{text-align:center;margin:0}
 @media (prefers-reduced-motion:reduce){.bossbox,.choice.popped,.rainf .dk.splash{animation:none}}
 @media (prefers-reduced-motion:reduce){.jg-shake,.jg-pulse,.combo.hot,.float,.gc svg .idle{animation:none}.gc,.gc svg .mv{transition:none}}
+/* rounds and the break card (Dec 2026) */
+.rhint{margin:0}
+.brk{display:flex;gap:10px;align-items:center;flex-wrap:wrap;text-align:left;background:var(--panel);color:var(--ink);border:2px dashed var(--gold);border-radius:12px;padding:8px 12px;max-width:420px;width:100%;box-sizing:border-box;justify-self:center}
+.brk img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;flex:none}
+.brk p{margin:0;flex:1;min-width:180px;font-size:.92em}
+.brk .btn{min-height:44px;margin-left:auto}
 /* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
 @media (max-width:599px){
   .arc{gap:12px}
@@ -388,13 +394,14 @@ function push(s){ s.d = depth() + 1; try { history.pushState(s, ""); } catch(e){
 function replace(s){ s.d = depth(); try { history.replaceState(s, ""); } catch(e){} }
 function goBack(){ if (depth() > 0) history.back(); else { stopGame(); home(); } }
 function goHome(){ var d = depth(); if (d > 0) history.go(-d); else { stopGame(); home(); } }
-function stopGame(){ stopTimer(); keyFn = null; paused = false; if (cur.stop) cur.stop(); if (cur.cancel) cur.cancel(); cur.alive = false; AFX.musicStop(); }
+function stopGame(){ playOff(); stopTimer(); keyFn = null; paused = false; if (cur.stop) cur.stop(); if (cur.cancel) cur.cancel(); cur.alive = false; AFX.musicStop(); }
 function progress(){ return cur.s === "play" && cur.alive && cur.answered > 0 && cur.g !== "cards"; }
 function render(s){
   stopGame(); window.scrollTo(0, 0);
   if (!s || s.s === "home") return home();
   if (GAMES[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData(function(){ setup(s.g); }); }
   if (G2[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData2(G2[s.g].data, function(){ setup2(s.g); }); }
+  if (LSET[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return setupL(s.g); }
   if (s.g === "boss" || s.g === "mix"){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return s.g === "boss" ? bossPick() : mixPick(); }
   replace({s:"home"}); home();
 }
@@ -455,13 +462,13 @@ var ART = {
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
 function card(mode, name, key, sub, acc){
   return '<button class="gc '+acc+'" data-mode="'+mode+'"><span class="mq">'+esc(name.toUpperCase())+'</span><span class="art">'+art(mode)+'</span>'+
-    (key ? '<span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(key, AFX.MUGI[key])+'</em></span>' : '')+'<span class="sub">'+sub+'</span></button>';
+    (key ? '<span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(boardKey(key), AFX.MUGI[boardKey(key)])+'</em></span>' : '')+'<span class="sub">'+sub+'</span></button>';
 }
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
 /* the player's own best on a board */
-function mine(key){ var t = AFX.top(ICA.load(), key); return t == null ? "" : ' · You <b>'+AFX.fmt(key, t)+'</b>'; }
+function mine(key){ key = boardKey(key); var t = AFX.top(ICA.load(), key); return t == null ? "" : ' · You <b>'+AFX.fmt(key, t)+'</b>'; }
 /* old "best" numbers become the first board entries (Blitz and Survival now score points, so they start fresh) */
 function migrateBoards(){
   var st = ICA.load(), a = st.arcade, j = jp(), ch = false;
@@ -479,15 +486,15 @@ function home(){
   if (!picked) picked = savedPick();
   var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo();
   app.innerHTML = '<div class="arc">'+
-    '<div class="ctlrow">'+sndBtn()+'</div>'+
+    '<div class="ctlrow">'+sndBtn()+'</div>'+brkCard()+
     '<div class="sign"><div class="bulbs"></div><h1>MUGI’S ARCADE</h1><div class="bulbs alt"></div></div>'+
     '<button class="today" data-today><span class="tl">TODAY’S CHALLENGE</span><span class="td">'+esc(T.desc)+'</span><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></button>'+
     '<section aria-labelledby="h-les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games">'+
       card("practice","Practice","practice","10 questions, no clock"+mine("practice"),"a2")+
       card("cards","Flashcards",null,(due ? '<b>'+due+' due today</b> · ' : '')+"spaced review, no score","a4")+
-      card("blitz","Blitz","blitz","60 seconds, go!"+mine("blitz"),"a1")+
-      card("survival","Survival","survival","Three hearts"+mine("survival"),"a3")+
+      card("blitz","Blitz","blitz","Quick-fire: relaxed or 60 s"+mine("blitz"),"a1")+
+      card("survival","Survival","survival","20 questions or endless"+mine("survival"),"a3")+
       card("boss","Boss Battle","boss","Beat each unit’s boss"+mine("boss"),"a1")+
       card("mix","Track Mix","mix","A whole track, mixed"+mine("mix"),"a4")+
     '</div>'+shelf()+'</section>'+
@@ -498,7 +505,7 @@ function home(){
       card("rain","Kana Rain","rain","Catch the kana"+mine("rain"),"a2")+
       card("type","Kana Keys","type","Type the reading"+mine("type"),"a1")+
       card("sprint","Word Sprint","sprint","Word → meaning"+mine("sprint"),"a1")+
-      card("match","Kanji Match","match","Beat the clock"+mine("match"),"a2")+
+      card("match","Kanji Match","match","Kanji → reading"+mine("match"),"a2")+
       card("pairs","Pair Up","pairs","Kanji ↔ reading"+mine("pairs"),"a3")+
       card("pop","Particle Pop","pop","は・が・を…"+mine("pop"),"a1")+
       card("build","Sentence Builder","build","Tiles into order"+mine("build"),"a4")+
@@ -531,7 +538,7 @@ function dlg(head, body, foot, o){
 }
 function closeDlg(r){ if (openD){ var d = openD.el; d.close(r); } }
 function backBtn(label){ return '<button class="btn small bk" data-r="back">‹ '+(label || "Back")+'</button>'; }
-function setPaused(b){ paused = b; if (cur.alive){ if (b && cur.pause) cur.pause(); if (!b && cur.resume) cur.resume(); } }
+function setPaused(b){ paused = b; if (cur.alive && cur.s === "play"){ if (b) playOff(); else playOn(); } if (cur.alive){ if (b && cur.pause) cur.pause(); if (!b && cur.resume) cur.resume(); } }
 
 /* topics: grouped by track, collapsible, All / None per group, remembered */
 function topicsDlg(then){
@@ -580,11 +587,11 @@ var HOW = {
   today:["10 questions picked for you from your recent lessons and the questions you missed lately.","Answer quickly for a speed bonus. Right answers in a row build a combo.","The same set all day, so you can replay it to beat your score. A new set comes tomorrow."],
   practice:["10 questions from your topics. No clock.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a combo."],
   cards:["Think of the answer, then tap <b>Show answer</b>.","Say how well you knew it: tricky cards come back tomorrow, easy ones days later.","Ratings save as you go, so you can stop any time."],
-  blitz:["As many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
-  survival:["You have <b>three hearts</b>. Each wrong answer costs one.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
-  sprint:["A Japanese word appears: tap its English meaning.","<b>60 seconds</b>. Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
-  match:["Pick the right match before the gold bar runs out.","Seconds left on the bar are banked as bonus points.","A streak of right answers scores more, and speeds the bar up.","You have <b>three hearts</b>: a miss or a timeout costs one."],
-  pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way round). Each reading fits only one kanji on the board.","Clear the board fast with few slips for three stars."]
+  blitz:["<b>Relaxed:</b> 10 quick questions, no clock. <b>Timed:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
+  survival:["You have <b>three hearts</b>. Each wrong answer costs one.","A round is <b>20 questions</b>. Choose <b>Endless</b> to keep going until the hearts run out.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
+  sprint:["A Japanese word appears: tap its English meaning.","<b>Relaxed:</b> 20 words, no clock. <b>Timed:</b> 60 seconds. <b>Endless:</b> keep going until three misses.","Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
+  match:["Pick the right match. <b>Relaxed:</b> 15 questions, no clock.","<b>Timed:</b> 20 questions against a gold bar. <b>Endless:</b> the gold bar until you run out of hearts.","With the bar, seconds left are banked as bonus points, and a streak scores more but speeds the bar up.","With the bar you have <b>three hearts</b>: a miss or a timeout costs one."],
+  pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Relaxed:</b> no clock; fewer slips score more. <b>Timed:</b> clear the board fast with few slips for three stars."]
 };
 function howSeen(g){ var a = ICA.load().arcade; return !!(a.howSeen && a.howSeen[g]); }
 function howDlg(g, atStart, go){
@@ -605,6 +612,56 @@ function confirmQuit(){
   dlg('<h2 id="dlgt">Quit '+esc(LNAME[cur.g])+'?</h2>', '<p>Your score for this round won’t be saved.</p>', '<button class="btn" data-r="stay" autofocus>Keep playing</button><button class="btn primary" data-r="quit">Quit</button>', {onClose:function(r){ if (r === "quit"){ stopGame(); goBack(); } }});
 }
 
+/* ---------- rounds (Dec 2026): every game ends after a standard round (about 10–25 items, 1–3 minutes).
+   Games that had a clock also offer Relaxed (no clock, the default) and Timed ("Beat the clock"); a few offer Endless.
+   The choice is remembered per game (arcade.modes). Boards: the mode that plays like the old game keeps the old
+   board key, so saved bests carry over; the other modes get their own boards ("sprint.relaxed" …). ---------- */
+var MODES = {
+  blitz:    {def:"relaxed", list:[["relaxed","Relaxed","10 quick questions, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
+  survival: {def:"std", list:[["std","20 questions","Three hearts, 20 questions.","20 Q"],["endless","Endless","Three hearts, no end: how far can you get?","ENDLESS"]], board:{std:"survival.std", endless:"survival"}},
+  sprint:   {def:"relaxed", list:[["relaxed","Relaxed","20 words, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"],["endless","Endless","No clock. Keep going until three misses.","ENDLESS"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
+  match:    {def:"relaxed", list:[["relaxed","Relaxed","15 questions, no clock.","RELAXED"],["timed","Timed","Beat the clock: 20 questions against the gold bar, three hearts.","TIMED"],["endless","Endless","The gold bar until three misses.","ENDLESS"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
+  pairs:    {def:"relaxed", list:[["relaxed","Relaxed","No clock. Fewer slips score more.","RELAXED"],["timed","Timed","Beat the clock: clear the board as fast as you can.","TIMED"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
+  pop:      {def:"relaxed", list:[["relaxed","Relaxed","15 sentences, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
+  rain:     {def:"relaxed", list:[["relaxed","Relaxed","25 kana. They wait for you at the bottom.","RELAXED"],["timed","Timed","Beat the clock: 90 seconds. A kana that lands counts as a miss.","90 S"],["endless","Endless","Three hearts. A kana that lands costs one.","ENDLESS"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
+  type:     {def:"relaxed", list:[["relaxed","Relaxed","20 words, no time limit, three hearts.","RELAXED"],["timed","Timed","Beat the clock: as many words as you can in 90 seconds.","90 S"]], board:{relaxed:"type", timed:"type.timed"}}
+};
+/* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
+(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":1950, "survival.std":4950, "sprint.relaxed":480, "sprint.endless":9999, "match.relaxed":280, "match.timed":540,
+  "pairs.relaxed":600, "pop.relaxed":400, "rain.relaxed":1100, "rain.timed":9999, "type.timed":2000});
+function modeOf(g){ var M = MODES[g]; if (!M) return null; var a = ICA.load().arcade, m = a.modes && a.modes[g]; return M.list.some(function(x){ return x[0] === m; }) ? m : M.def; }
+function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){ return x[0] === m; })[0]; }
+function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.modes[g] = m; ICA.save(); }
+function boardKey(g){ var M = MODES[g]; return M ? M.board[modeOf(g)] : g; }
+function modeTag(g){ return MODES[g] ? " · " + modeRow(g)[1] : ""; }
+/* the "Round" chips on a game's start screen */
+function roundUI(g){ if (!MODES[g]) return ''; var m = modeOf(g);
+  return '<div class="sg"><b id="rd-l">Round</b><div class="segs" role="group" aria-labelledby="rd-l">'+MODES[g].list.map(function(x){ return '<button type="button" data-round="'+x[0]+'" aria-pressed="'+(x[0] === m)+'">'+esc(x[1])+'</button>'; }).join("")+'</div>'+
+    '<p class="small muted rhint" id="rdh" aria-live="polite">'+esc(modeRow(g)[2])+'</p></div>'; }
+function bindRound(g){ ICA.$$("[data-round]").forEach(function(t){ t.onclick = function(){ setMode(g, t.getAttribute("data-round")); beep("tap");
+  ICA.$$("[data-round]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); var h = document.getElementById("rdh"); if (h) h.textContent = modeRow(g)[2]; }; }); }
+/* Blitz and Survival get a small start screen for their rounds */
+var LSET = {blitz:1, survival:1};
+function setupL(g){
+  stopGame(); setTitle(LNAME[g]); cur = {s:"setup", g:g, hs:history.state};
+  if (!picked) picked = savedPick();
+  app.innerHTML = '<div class="stack">'+gbar(LNAME[g], false)+brkCard()+
+    '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
+    '<div class="card stack setup">'+roundUI(g)+'<div class="sg"><b>Questions from</b><div><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div></div>'+
+    '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
+  bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
+}
+
+/* ---------- a gentle stop: after about 10 minutes of play in a row, a small card suggests a break (it never blocks) ---------- */
+var BRK = "itchick-arcade-session", brkMem = {t:0, last:0}, playFrom = 0;
+function sessGet(){ try { var v = JSON.parse(sessionStorage.getItem(BRK) || "null"); if (v && typeof v.t === "number") return v; } catch(e){} return brkMem; }
+function sessPut(v){ brkMem = v; try { sessionStorage.setItem(BRK, JSON.stringify(v)); } catch(e){} }
+function playOn(){ if (!playFrom) playFrom = Date.now(); }
+function playOff(){ if (!playFrom) return; var now = Date.now(), s = sessGet(); if (s.last && playFrom - s.last > 5*60000) s.t = 0;   // a 5-minute gap starts a new session
+  s.t += now - playFrom; s.last = now; playFrom = 0; sessPut(s); }
+function brkCard(){ var s = sessGet(); if (s.t < 10*60000 || Date.now() - s.last > 5*60000) return '';
+  return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice session!</b> You’ve played for about '+Math.round(s.t/60000)+' minutes. Take a break? Stretch, drink some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
+
 /* ---------- entering a game ---------- */
 function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back>‹ '+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
 function launch(g, again){
@@ -614,12 +671,12 @@ function launch(g, again){
   var hs = {s:"play", g:g}; if (again) replace(hs); else push(hs);
   cur = {s:"play", g:g, answered:0, alive:true, hs:history.state || hs};
   snaps = {};
-  setTitle(LNAME[g]);
-  var key = (g === "cards" || g === "beat") ? null : g, t = key ? AFX.top(ICA.load(), key) : null;
-  app.innerHTML = '<div class="stack">'+gbar(LNAME[g], true)+'<div class="crt" id="scr">'+
+  setTitle(LNAME[g] + modeTag(g));
+  var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
+  app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
     (key ? '<div class="hiline"><span>HI SCORE <b>MUGI '+AFX.fmt(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>YOUR BEST '+AFX.fmt(key, t)+'</span>' : '')+'</div>' : '')+
     '<div id="gm"><p class="ready">Ready…</p></div></div></div>';
-  var run = function(){ if (!cur.alive) return; var gm = document.getElementById("gm");
+  var run = function(){ if (!cur.alive) return; var gm = document.getElementById("gm"); playOn();
     if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
     else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
     else if (g === "boss") boss(gm, lastArg.boss);
@@ -631,11 +688,11 @@ function launch(g, again){
     cur.cancel = AFX.countdown(document.getElementById("scr"), function(){ cur.cancel = null; run(); }); };
   if (howSeen(g)) go(); else howDlg(g, true, go);
 }
-function finish(g){ cur.alive = false; cur.s = "done"; replace({s:"done", g:g}); cur.hs = history.state; keyFn = null; AFX.musicStop(); window.scrollTo(0, 0); }
-function resultsBar(g){ return gbar(LNAME[g]+" · results", null); }
+function finish(g){ playOff(); cur.alive = false; cur.s = "done"; replace({s:"done", g:g}); cur.hs = history.state; keyFn = null; AFX.musicStop(); window.scrollTo(0, 0); }
+function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · results", null); }
 /* the results screen for every scored game: grade, score, NEW HIGH SCORE!, name entry, top 5 with Mugi on top */
 function results(o){
-  var st = ICA.load(), key = o.key, low = AFX.LOWER[key], prev = AFX.top(st, key);
+  var st = ICA.load(), g = o.key, key = o.board || boardKey(g), low = AFX.LOWER[key], prev = AFX.top(st, key);
   var isBest = !o.noBoard && o.score > 0 && (prev == null || (low ? o.score < prev : o.score > prev));
   var entry = !o.noBoard && o.score > 0 ? AFX.add(st, key, o.score) : null; ICA.save();
   var clean = !isBest && o.perfect;   // every answer right, but not a new best: its own chime, not the "too bad" one
@@ -643,11 +700,11 @@ function results(o){
   var G = o.grade, mood = (isBest && prev != null) || clean || G === "S" || G === "A" ? "yay" : G === "B" ? "hello" : "think";
   var say = isBest && prev != null ? "Nice run! That’s your best score yet." : clean ? (low ? "Every answer right! Not your fastest time, but a clean run." : "Every answer right! Not your best score, but a clean run.") : G === "S" ? "A perfect round. Brilliant!" : G === "A" ? "Great playing!" : G === "B" ? "Nice work. Keep it up!" : "Good practice. The ones you missed are below.";
   var rows = AFX.board(st, key).slice(0, 4);
-  var board = o.noBoard ? '' : '<div class="board" aria-label="Top five"><h3>'+esc(LNAME[key].toUpperCase())+' · TOP 5</h3>'+
+  var board = o.noBoard ? '' : '<div class="board" aria-label="Top five"><h3>'+esc(LNAME[g].toUpperCase())+(MODES[g] ? ' · '+modeRow(g)[3] : '')+' · TOP 5</h3>'+
     '<div class="brow mugi"><span>1</span><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">'+AFX.fmt(key, AFX.MUGI[key])+'</span></div>'+
     rows.map(function(e, i){ return '<div class="brow'+(e === entry ? ' you' : '')+'"><span>'+(i+2)+'</span><span></span><span class="n"'+(e === entry ? ' id="youname"' : '')+'>'+esc(e.n)+'</span><span class="s">'+AFX.fmt(key, e.s)+'</span></div>'; }).join("")+
     (rows.length < 4 ? new Array(4 - rows.length + 1).join("x").split("").map(function(_, i){ return '<div class="brow"><span>'+(rows.length+i+2)+'</span><span></span><span class="n">– – –</span><span class="s"></span></div>'; }).join("") : '')+'</div>';
-  app.innerHTML = '<div class="stack">'+resultsBar(key)+'<div class="crt res" id="scr">'+
+  app.innerHTML = '<div class="stack">'+resultsBar(g)+'<div class="crt res" id="scr">'+
     '<div class="rt">'+esc(o.title.toUpperCase())+'</div>'+
     (isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : clean ? '<div class="newhi clean">ALL CORRECT!</div>' : '')+
     '<div class="grow"><div class="grade" aria-label="Grade '+G+'">'+G+'</div><div class="final">SCORE<b>'+AFX.fmt(key, o.score)+'</b>'+esc(o.sub)+'</div></div>'+
@@ -655,7 +712,7 @@ function results(o){
     board+
     '<div class="mline"><img src="../shared/mascot/pixel/mugi-px-'+mood+'.webp" alt="Mugi"><p><b>Mugi:</b> '+esc(say)+'</p></div>'+
     (o.note || '')+
-    '<div class="row"><button class="btn primary" data-again="'+key+'">Play again</button><button class="btn" data-home>Choose another game</button></div></div>'+
+    '<div class="row"><button class="btn primary" data-again="'+g+'">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div>'+
     (o.review || '')+'</div>';
   var inp = document.getElementById("pname");
   if (inp){ inp.addEventListener("input", function(){ var v = inp.value.replace(/\s+/g, " ").trim().toUpperCase().slice(0, 12) || "PLAYER 1"; entry.n = v; ICA.load().arcade.name = v; ICA.save(); var y = document.getElementById("youname"); if (y) y.textContent = v; }); }
@@ -678,7 +735,7 @@ function review(missed){
 }
 function endScreen(key, score, sub, missed, right, seen){
   stopTimer(); finish(key);
-  results({key:key, title:LNAME[key], score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
+  results({key:key, title:LNAME[key] + modeTag(key), score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
 }
 function hudL(left){ return '<div class="hud">'+left+'<span class="combo" id="cb" aria-label="Streak"></span><span>SCORE <span id="sc">0</span></span></div>'; }
 var points = function(streak){ return 100 + 20*Math.min(streak - 1, 10); };
@@ -700,36 +757,39 @@ function practice(gm){
 
 /* ---------- blitz ---------- */
 function blitz(gm){
-  var qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="timer" id="tm" aria-label="Seconds left">60</span>')+'<div id="qb"></div><p class="small muted">Answers flash green or red, then the next question appears. Full explanations come at the end.</p></div>';
-  timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0) endScreen("blitz", score, right+" right of "+seen+" in 60 seconds", missed, right, seen); }, 1000);
+  var timed = modeOf("blitz") === "timed", N = 10, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
+  gm.innerHTML = '<div class="stack">'+hudL(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : '<span>Q <span id="pos">1</span>/'+N+'</span>')+'<div id="qb"></div><p class="small muted">Answers flash green or red, then the next question appears. Full explanations come at the end.</p></div>';
+  function over(){ endScreen("blitz", score, timed ? right+" right of "+seen+" in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
+  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
+    if (left <= 0) over(); }, 1000);
+  else timerId = 1;   // marks the round running
   function next(){
     if (i >= qs.length){ qs = qs.concat(ICA.shuffle(pool())); }
-    busy = false;
+    busy = false; if (!timed) document.getElementById("pos").textContent = i+1;
     ask(document.getElementById("qb"), qs[i], true, function(ok, el){ if (busy) return; busy = true; seen++;
       if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); }
       AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
-      setTimeout(function(){ if (!timerId) return; i++; next(); }, ok ? 500 : 950); });
+      setTimeout(function(){ if (!timerId || !cur.alive) return; i++; if (!timed && seen >= N) over(); else next(); }, ok ? 500 : 950); });
   }
   next();
 }
 
 /* ---------- survival ---------- */
 function survival(gm){
-  var qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp" aria-label="Hearts left">❤️❤️❤️</span>')+'<div id="qb"></div><div id="nav"></div></div>';
+  var endless = modeOf("survival") === "endless", N = 20, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = [];
+  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp" aria-label="Hearts left">❤️❤️❤️</span>'+(endless ? '' : '<span>Q <span id="pos">1</span>/'+N+'</span>'))+'<div id="qb"></div><div id="nav"></div></div>';
   function next(){
     document.getElementById("nav").innerHTML = "";
     if (i >= qs.length){ endScreen("survival", score, "You answered every question in the pool! "+right+" right.", missed, right, i); return; }
+    if (!endless) document.getElementById("pos").textContent = i+1;
     ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; lives--; missed.push(qs[i]); }
       AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
       document.getElementById("hp").textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔";
       document.getElementById("hp").setAttribute("aria-label", lives+" hearts left");
-      var last = lives <= 0;
+      var last = lives <= 0 || (!endless && i + 1 >= N);
       document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(last ? "See my score" : "Next →")+'</button></div>';
-      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last) endScreen("survival", score, right+" right before the hearts ran out", missed, right, i+1); else { i++; next(); } };
+      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last) endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" heart"+(lives === 1 ? "" : "s")+" left" : right+" right before the hearts ran out", missed, right, i+1); else { i++; next(); } };
     });
   }
   next();
@@ -810,7 +870,8 @@ function todayGame(gm){
 
 /* ---------- flashcards (Leitner boxes) ---------- */
 function flashcards(gm){
-  var due = ICA.shuffle(dueList()), fresh = ICA.shuffle(newList()).slice(0, Math.max(0, 10 - Math.min(due.length, 10))), queue = due.concat(fresh), done = 0, again = [];
+  /* a session is 10 cards (due ones first); "Play again" brings the next 10 */
+  var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = ICA.shuffle(newList()).slice(0, 10 - due.length), queue = due.concat(fresh), done = 0, again = [];
   if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>All caught up</h2><p>No cards are due right now and there are no new cards in the units you chose. Cards come back on their own schedule, so check again tomorrow, or play Practice for now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change topics</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
   gm.innerHTML = '<div class="stack"><div class="hud"><span>Card <span id="pos">1</span> / <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div><div class="card flash stack" id="fc"></div></div>';
   function show(){
@@ -839,7 +900,9 @@ function flashcards(gm){
     else {
       finish("cards"); beep("combo");
       var learned = Object.keys(st.cards).filter(function(k){ return st.cards[k].box >= 3; }).length;
-      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done</div><div class="big">'+done+'</div><p>cards reviewed. Each one comes back when it’s due: soon if it was tricky, later if it was easy.</p><p class="small muted">Cards you know well: '+learned+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-home>Back to the Arcade</button></div></div></div>';
+      var still = dueList().length;
+      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done</div><div class="big">'+done+'</div><p>cards reviewed. Each one comes back when it’s due: soon if it was tricky, later if it was easy.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
+      var pa = app.querySelector("[data-again]"); if (pa) pa.focus();
     }
   }
   show();
@@ -864,17 +927,17 @@ function setup(g){
   cur = {s:"setup", g:g, hs:history.state};
   var nMiss = JG.pool(G.kind, "missed", j).length;
   if (j.level === "missed" && nMiss < 4){ j.level = "N5"; ICA.save(); }
-  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+
+  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+brkCard()+
     '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
     '<div class="card stack setup"><div class="sg"><b id="lvl-l">Level</b><div class="segs" role="group" aria-labelledby="lvl-l">'+JG.LEVELS.map(function(l){
       var dis = l === "missed" && nMiss < 4;
       return '<button data-lv="'+l+'" aria-pressed="'+(j.level === l ? "true" : "false")+'"'+(dis ? " disabled" : "")+'>'+esc(LV[l])+(l === "missed" ? " ("+nMiss+")" : "")+'</button>'; }).join("")+'</div>'+
     (nMiss < 4 ? '<p class="small muted" style="margin:0">“My missed ones” opens once you have missed 4 or more.</p>' : '')+'</div>'+
-    (g === "match" ? '<div class="sg"><b id="dir-l">Direction</b><div class="segs" role="group" aria-labelledby="dir-l">'+[["kr","Kanji → reading"],["rk","Reading → kanji"],["mix","Mixed"]].map(function(d){ return '<button data-dir="'+d[0]+'" aria-pressed="'+((j.dir||"kr") === d[0] ? "true" : "false")+'">'+d[1]+'</button>'; }).join("")+'</div></div>' : '')+
+    roundUI(g)+(g === "match" ? '<div class="sg"><b id="dir-l">Direction</b><div class="segs" role="group" aria-labelledby="dir-l">'+[["kr","Kanji → reading"],["rk","Reading → kanji"],["mix","Mixed"]].map(function(d){ return '<button data-dir="'+d[0]+'" aria-pressed="'+((j.dir||"kr") === d[0] ? "true" : "false")+'">'+d[1]+'</button>'; }).join("")+'</div></div>' : '')+
     '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
   app.querySelector(".segs").onclick = function(e){ var t = e.target.closest("[data-lv]"); if (!t || t.disabled) return; j.level = t.getAttribute("data-lv"); ICA.save(); ICA.$$("[data-lv]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); };
   ICA.$$("[data-dir]").forEach(function(t){ t.onclick = function(){ j.dir = t.getAttribute("data-dir"); ICA.save(); ICA.$$("[data-dir]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  var st = document.getElementById("start"); st.focus();
+  bindRound(g); var st = document.getElementById("start"); st.focus();
   st.onclick = function(){ var p = JG.pool(G.kind, j.level, j); if (p.length < 4){ ICA.toast("Not enough cards at this level yet."); return; } launch(g); };
 }
 function choiceHTML(q){
@@ -908,7 +971,7 @@ function unmiss(key, btn){
 }
 function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
   stopTimer(); finish(g);
-  results({key:g, title:GAMES[g].name+" · "+LV[level], score:score, sub:sub, grade:AFX.gradeStars(stars, missed.length), noBoard: level === "missed", perfect: !missed.length,
+  results({key:g, title:GAMES[g].name+" · "+LV[level]+modeTag(g), score:score, sub:sub, grade:AFX.gradeStars(stars, missed.length), noBoard: level === "missed", perfect: !missed.length,
     note: (level === "missed" ? '<p class="small">Practice rounds on “My missed ones” don’t go on the board.</p>' : '')+
       (missed.length ? '<p class="small" id="labnote">'+missed.length+' card'+(missed.length === 1 ? "" : "s")+' sent to the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>: '+(missed.length === 1 ? "it’s" : "they’re")+' due now, so '+(missed.length === 1 ? "it comes" : "they come")+' up in your next Lab session.</p>' : ''),
     review: jpMissList(missed, "Worth another look")});
@@ -918,23 +981,30 @@ function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.
 
 /* ---------- Word Sprint ---------- */
 function sprint(gm, pool, level){
-  var deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, right = 0, seen = 0, missed = [], left = 60, t0;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span class="timer" id="tm" aria-label="Seconds left">60</span>')+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
-  timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0){ var acc = seen ? right/seen : 0; jpEnd("sprint", score, "pts", right+" right of "+seen+" · longest streak "+bestStreak, missed, level, right >= 20 && acc >= .9 ? 3 : right >= 10 && acc >= .7 ? 2 : right ? 1 : 0); } }, 1000);
+  var mode = modeOf("sprint"), timed = mode === "timed", endless = mode === "endless", N = 20,
+      deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, right = 0, seen = 0, lives = 3, missed = [], left = 60, t0;
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : endless ? '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>' : '<span>Word <span id="pos">1</span>/'+N+'</span>')+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
+  function over(){ var acc = seen ? right/seen : 0;
+    jpEnd("sprint", score, "pts", (timed ? right+" right of "+seen : endless ? right+" right before three misses" : right+" of "+N+" right")+" · longest streak "+bestStreak, missed, level,
+      timed ? (right >= 20 && acc >= .9 ? 3 : right >= 10 && acc >= .7 ? 2 : right ? 1 : 0) : endless ? (right >= 40 ? 3 : right >= 20 ? 2 : right ? 1 : 0) : (acc >= .9 ? 3 : acc >= .7 ? 2 : right ? 1 : 0)); }
+  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
+    if (left <= 0) over(); }, 1000);
+  else timerId = 1;   // marks the round running
   function next(){
     var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
     if (i >= deck.length){ deck = deck.concat(ICA.shuffle(pool)); }
     var it = deck[i++], q = JG.wordQ(it);
+    if (!timed && !endless) document.getElementById("pos").textContent = i;
     stg.innerHTML = '<div class="qtext">What does this word mean?</div><div class="glyph" lang="ja">'+esc(q.prompt)+'</div>'+(q.sub ? '<div class="qsub" lang="ja">'+esc(q.sub)+'</div>' : '');
     ch.innerHTML = choiceHTML(q); t0 = Date.now();
     bindChoices(ch, q, function(ok, k){
       if (!timerId) return; seen++;
       var el = ICA.$$(".choice", ch)[k];
       if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var quick = Date.now() - t0 < 2000, pts = 10 + Math.min(streak-1, 5)*2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "+"+pts+(quick ? " QUICK!" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
-      else { hit(false, el, streak); streak = 0; recordMiss(missed, it); }
+      else { hit(false, el, streak); streak = 0; recordMiss(missed, it);
+        if (endless){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(next, ok ? 420 : 1000);
+      setTimeout(function(){ if (!timerId || !cur.alive) return; if ((endless && lives <= 0) || (!timed && !endless && seen >= N)) over(); else next(); }, ok ? 420 : 1000);
     });
   }
   next();
@@ -944,7 +1014,9 @@ function sprint(gm, pool, level){
 function match(gm, pool, level){
   var j = jp(), deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, lives = 3, right = 0, missed = [], BAR = 9000, tId = null, barT = BAR, deadline = 0, remain = null, to = null;
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>')+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
+  /* Relaxed: 15 questions, no bar, no hearts. Beat the clock: 20 questions with the bar and hearts. Endless: the bar until the hearts run out. */
+  var mode = modeOf("match"), bar = mode !== "relaxed", cap = mode === "relaxed" ? 15 : mode === "timed" ? 20 : 0;
+  gm.innerHTML = '<div class="stack">'+hudJP((bar ? '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>' : '')+(cap ? '<span>Q <span id="pos">1</span>/'+cap+'</span>' : ''))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
   timerId = 1; // marks the game running
   function stopBar(){ if (tId){ clearTimeout(tId); tId = null; } remain = null; }
   cur.stop = stopBar;
@@ -958,26 +1030,28 @@ function match(gm, pool, level){
   }
   cur.pause = function(){ if (!tId) return; clearTimeout(tId); tId = null; var ms = Math.max(0, deadline - Date.now()); arm(ms); };
   cur.resume = function(){ if (remain != null) arm(remain); };
-  function end(){ stopBar(); timerId = null; jpEnd("match", score, "pts", right+" right · longest streak "+bestStreak, missed, level, right >= 25 ? 3 : right >= 12 ? 2 : right ? 1 : 0); }
+  function end(){ stopBar(); timerId = null; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
+    mode === "relaxed" ? (right >= 14 ? 3 : right >= 10 ? 2 : right ? 1 : 0) : mode === "timed" ? (right >= 19 ? 3 : right >= 13 ? 2 : right ? 1 : 0) : (right >= 25 ? 3 : right >= 12 ? 2 : right ? 1 : 0)); }
   function next(){
     var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
     if (i >= deck.length) deck = deck.concat(ICA.shuffle(pool));
     var it = deck[i++], dir = j.dir === "mix" ? (Math.random() < .5 ? "kr" : "rk") : (j.dir || "kr"), q = JG.kanjiQ(it, dir);
-    barT = Math.max(4500, BAR - streak*150);   // a streak speeds the bar up
-    stg.innerHTML = '<div class="qtext">'+(dir === "kr" ? (q.readType === "on" ? "Pick an on reading (katakana)" : "Pick a kun reading (hiragana)") : "Which kanji has this reading?")+'</div><div class="glyph'+(dir === "rk" ? " rd" : "")+'" lang="ja">'+esc(q.prompt)+'</div><div class="tbar" aria-hidden="true"><i id="sp"></i></div>';
+    if (cap) document.getElementById("pos").textContent = i;
+    barT = Math.max(4500, BAR - streak*150);   // a streak speeds the bar up, to a limit
+    stg.innerHTML = '<div class="qtext">'+(dir === "kr" ? (q.readType === "on" ? "Pick an on reading (katakana)" : "Pick a kun reading (hiragana)") : "Which kanji has this reading?")+'</div><div class="glyph'+(dir === "rk" ? " rd" : "")+'" lang="ja">'+esc(q.prompt)+'</div>'+(bar ? '<div class="tbar" aria-hidden="true"><i id="sp"></i></div>' : '');
     ch.innerHTML = choiceHTML(q);
     var sp = document.getElementById("sp");
-    if (!reduce){ sp.style.transition = "none"; sp.style.transform = "scaleX(1)"; void sp.offsetWidth; }
+    if (sp && !reduce){ sp.style.transition = "none"; sp.style.transform = "scaleX(1)"; void sp.offsetWidth; }
     to = bindChoices(ch, q, function(ok, k){
-      var left = remain != null ? remain : Math.max(0, deadline - Date.now());
+      var left = !bar ? 0 : remain != null ? remain : Math.max(0, deadline - Date.now());
       stopBar(); if (!timerId) return;
       var el = k >= 0 ? ICA.$$(".choice", ch)[k] : null;
       if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var bank = Math.floor(left/1000), pts = 10 + Math.min(streak-1, 5)*2 + bank; score += pts; hit(true, el, streak, "+"+pts+(bank ? " · "+bank+"s BANKED" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
-      else { hit(false, el, streak); streak = 0; lives--; recordMiss(missed, it); var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
+      else { hit(false, el, streak); streak = 0; recordMiss(missed, it); if (bar){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(function(){ if (!timerId) return; if (lives <= 0) end(); else next(); }, ok ? 480 : 1300);
+      setTimeout(function(){ if (!timerId) return; if (lives <= 0 || (cap && i >= cap)) end(); else next(); }, ok ? 480 : 1300);
     });
-    arm(barT);
+    if (bar) arm(barT);
   }
   next();
 }
@@ -988,11 +1062,12 @@ function pairs(gm, pool, level){
   if (board.length < 4){ ICA.toast("Not enough distinct kanji here yet."); stopGame(); goBack(); return; }
   board.forEach(function(p, n){ cards.push({n:n, k:true, t:p.it.c}); cards.push({n:n, k:false, t:p.r}); });
   cards = ICA.shuffle(cards);
-  gm.innerHTML = '<div class="stack"><div class="hud"><span class="timer" id="tm" aria-label="Seconds">0 s</span><span>Pairs <span id="pf">0</span> / '+board.length+'</span><span>Slips <span id="sl">0</span></span></div>'+
+  var timed = modeOf("pairs") === "timed";   /* Relaxed: no stopwatch; 100 points a pair, 25 off for each slip */
+  gm.innerHTML = '<div class="stack"><div class="hud">'+(timed ? '<span class="timer" id="tm" aria-label="Seconds">0 s</span>' : '')+'<span>Pairs <span id="pf">0</span> / '+board.length+'</span><span>Slips <span id="sl">0</span></span></div>'+
     '<p class="small muted">Tap a kanji, then its reading.</p><div class="pairs" id="pb">'+cards.map(function(c, i){ return '<button type="button" class="pc '+(c.k ? "kc" : "rc")+'" data-c="'+i+'" lang="ja" aria-label="'+(c.k ? "Kanji " : "Reading ")+esc(c.t)+'">'+esc(c.t)+'</button>'; }).join("")+'</div></div>';
   cur.pause = function(){ pausedAt = Date.now(); };
   cur.resume = function(){ if (pausedAt){ start += Date.now() - pausedAt; pausedAt = 0; } };
-  timerId = setInterval(function(){ if (paused) return; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = Math.round((Date.now()-start)/1000)+" s"; }, 1000);
+  timerId = timed ? setInterval(function(){ if (paused) return; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = Math.round((Date.now()-start)/1000)+" s"; }, 1000) : 1;
   var pb = document.getElementById("pb");
   pb.addEventListener("click", function(e){
     if (!cur.alive) return;
@@ -1001,7 +1076,9 @@ function pairs(gm, pool, level){
     if (!sel || sel.c.k === c.k){ if (sel) sel.b.classList.remove("sel"); if (sel && sel.b === b){ sel = null; return; } sel = {b:b, c:c}; b.classList.add("sel"); beep("tap"); return; }
     var a = sel; sel = null; a.b.classList.remove("sel"); cur.answered++;
     if (a.c.n === c.n){ run++; hit(true, b, run, null); [a.b, b].forEach(function(x){ x.classList.add("done"); x.disabled = true; }); found++; document.getElementById("pf").textContent = found;
-      if (found === board.length){ var secs = Math.max(1, Math.round((Date.now()-start)/1000)); stopTimer(); cur.alive = false; setTimeout(function(){ jpEnd("pairs", secs, "s", board.length+" pairs · "+slips+" slip"+(slips === 1 ? "" : "s"), missed, level, slips <= 1 && secs <= 40 ? 3 : slips <= 3 && secs <= 80 ? 2 : 1, true); }, 300); }
+      if (found === board.length){ var secs = Math.max(1, Math.round((Date.now()-start)/1000)), sl = board.length+" pairs · "+slips+" slip"+(slips === 1 ? "" : "s"); stopTimer(); cur.alive = false;
+        setTimeout(function(){ if (timed) jpEnd("pairs", secs, "s", sl, missed, level, slips <= 1 && secs <= 40 ? 3 : slips <= 3 && secs <= 80 ? 2 : 1, true);
+          else jpEnd("pairs", Math.max(0, board.length*100 - slips*25), "pts", sl, missed, level, slips <= 1 ? 3 : slips <= 3 ? 2 : 1); }, 300); }
       var nx = pb.querySelector(".pc:not(.done)"); if (nx && document.activeElement && document.activeElement.disabled) nx.focus();
     } else {
       hit(false, b, run); run = 0; slips++; document.getElementById("sl").textContent = slips;
@@ -1022,8 +1099,8 @@ var G2 = {
 };
 LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth"; LNAME.boss = "Boss Battle"; LNAME.mix = "Track Mix";
 ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3"; ACC.boss = "a1"; ACC.mix = "a4";
-HOW.rain = ["Kana fall from the sky. Tap the right reading before each one lands.", "They fall faster as you go. A kana that lands costs a heart; you have <b>three</b>.", "Right answers in a row build a combo."];
-HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>60 seconds</b>. Quick answers and combos score more.", "The explanations for anything you missed wait at the end."];
+HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Relaxed:</b> 25 kana, and they wait for you at the bottom. <b>Timed:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>three hearts</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a combo."];
+HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Relaxed:</b> 15 sentences, no clock. <b>Timed:</b> as many as you can in 60 seconds. Quick answers and combos score more.", "The explanations for anything you missed wait at the end."];
 HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
 HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>▶ Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
 HOW.boss = ["Every unit has a boss. Right answers knock its health down; combos hit harder.", "A wrong answer lets the boss hit back: you have <b>three hearts</b>.", "Beat a unit’s boss to put its badge on your shelf."];
@@ -1061,42 +1138,50 @@ function withData2(kind, cb){
 function lv2(g){ var j = jp(); j.lv2 = j.lv2 || {}; return j.lv2[g] || G2[g].def; }
 function setup2(g){
   stopGame(); var G = G2[g], j = jp(); setTitle(G.name); cur = {s:"setup", g:g, hs:history.state};
-  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+
+  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+brkCard()+
     '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
     '<div class="card stack setup"><div class="sg"><b id="lvl-l">'+(G.lvLabel || (g === "rain" ? "Script" : "Level"))+'</b><div class="segs" role="group" aria-labelledby="lvl-l">'+G.levels.map(function(l){
-      return '<button data-lv2="'+l[0]+'" aria-pressed="'+(lv2(g) === l[0])+'">'+esc(l[1])+'</button>'; }).join("")+'</div></div>'+
+      return '<button data-lv2="'+l[0]+'" aria-pressed="'+(lv2(g) === l[0])+'">'+esc(l[1])+'</button>'; }).join("")+'</div></div>'+roundUI(g)+
     (G.speeds ? '<div class="sg"><b id="sp-l">Speed</b><div class="segs" role="group" aria-labelledby="sp-l">'+G.speeds.map(function(v){ return '<button data-sp2="'+v+'" aria-pressed="'+(sp2(g) === v)+'">'+v+'×</button>'; }).join("")+'</div></div>' : '')+
     (G.modes ? '<div class="sg"><b id="md-l">Mode</b><div class="segs" role="group" aria-labelledby="md-l">'+G.modes.map(function(m){ return '<button data-md2="'+m[0]+'" aria-pressed="'+(md2(g) === m[0])+'">'+esc(m[1])+'</button>'; }).join("")+'</div></div>' : '')+
     '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
   ICA.$$("[data-lv2]").forEach(function(t){ t.onclick = function(){ j.lv2 = j.lv2 || {}; j.lv2[g] = t.getAttribute("data-lv2"); ICA.save(); ICA.$$("[data-lv2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
   ICA.$$("[data-sp2]").forEach(function(t){ t.onclick = function(){ j.sp2 = j.sp2 || {}; j.sp2[g] = parseFloat(t.getAttribute("data-sp2")); ICA.save(); ICA.$$("[data-sp2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
   ICA.$$("[data-md2]").forEach(function(t){ t.onclick = function(){ j.md2 = j.md2 || {}; j.md2[g] = t.getAttribute("data-md2"); ICA.save(); ICA.$$("[data-md2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
+  bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
 }
 function end2(g, score, sub, right, seen, review){
   stopTimer(); finish(g);
-  results({key:g, title:LNAME[g] + (G2[g] ? " · " + G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0][1] : ""), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
+  results({key:g, title:LNAME[g] + (G2[g] ? " · " + G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0][1] : "") + modeTag(g), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
 }
 function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses. 🎉</p>'; }
 
 /* ---------- Kana Rain ---------- */
 function kanaPool(set){ var out = []; KL.decks.forEach(function(dk){ if (dk.kind === "kana" && set.indexOf(dk.set) > -1) dk.items.forEach(function(it){ out.push(it); }); }); return out; }
 function rain(gm){
-  var pool = kanaPool(lv2("rain")), score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], fall = 6500, raf = null, t0 = 0, held = 0, it = null, q = null, done = false;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>')+'<div class="rainf" id="rf" data-nosay><span class="drop" id="dp" lang="ja"><span class="dk" id="dk"></span></span><div class="ground"></div></div><div id="ch"></div></div>';
+  /* Relaxed: 25 kana that wait at the bottom. Beat the clock: 90 seconds, a landing is a miss. Endless: three hearts.
+     The fall speeds up a little with each catch, to a top speed (it no longer speeds up forever). */
+  var mode = modeOf("rain"), relaxed = mode === "relaxed", timed = mode === "timed", N = 25, left = 90, MINF = relaxed ? 4000 : timed ? 3000 : 2800;
+  var pool = kanaPool(lv2("rain")), score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], fall = 6500, raf = null, t0 = 0, held = 0, it = null, q = null, done = false, over = false;
+  gm.innerHTML = '<div class="stack">'+hudJP(relaxed ? '<span>Kana <span id="pos">1</span>/'+N+'</span>' : timed ? '<span class="timer" id="tm" aria-label="Seconds left">90</span>' : '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>')+'<div class="rainf" id="rf" data-nosay><span class="drop" id="dp" lang="ja"><span class="dk" id="dk"></span></span><div class="ground"></div></div><div id="ch"></div></div>';
   timerId = 1;
   cur.stop = function(){ if (raf) cancelAnimationFrame(raf); raf = null; };
   cur.pause = function(){ held = performance.now(); };
   cur.resume = function(){ if (held){ t0 += performance.now() - held; held = 0; } };
+  function end(){ if (over) return; over = true; cur.stop(); stopTimer();
+    end2("rain", score, right + " caught · " + (seen - right) + " missed" + (timed ? " in 90 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.6em">'+esc(m.q)+'</span> = <b>'+esc(m.ro)+'</b></span></div>'; }))); }
+  if (timed) timerId = setInterval(function(){ if (paused || over) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
+    if (left <= 0) end(); }, 1000);
   function frame(now){
     if (!cur.alive) return; raf = requestAnimationFrame(frame); if (paused || done) return;
     var p = Math.min(1, (now - t0) / fall), dp = document.getElementById("dp"); if (!dp) return;
     dp.style.transform = "translate(-50%," + (p * 230) + "px)";
-    if (p >= 1 && to) to();
+    if (p >= 1 && to && !relaxed) to();   // in Relaxed the kana waits on the ground
   }
   var to = null;
   function next(){
-    if (!timerId) return; done = false;
+    if (!timerId || over) return; done = false;
+    if (relaxed) document.getElementById("pos").textContent = seen + 1;
     it = pool[Math.floor(Math.random() * pool.length)];
     var opts = [it], tries = 0;
     while (opts.length < 4 && tries++ < 200){ var c = pool[Math.floor(Math.random() * pool.length)]; if (opts.every(function(o){ return o.ro !== c.ro && o.q !== c.q; }) && (c.grp === it.grp || tries > 60)) opts.push(c); }
@@ -1104,12 +1189,13 @@ function rain(gm){
     var dp = document.getElementById("dp"), dk = document.getElementById("dk"); dp.style.transition = "none"; dp.style.opacity = "0"; dp.style.transform = "translate(-50%,0)"; dk.textContent = it.q; dk.classList.remove("splash"); void dp.offsetWidth; dp.style.transition = "opacity .25s"; dp.style.opacity = "1";
     document.getElementById("ch").innerHTML = choiceHTML(q);
     to = bindChoices(document.getElementById("ch"), q, function(ok, k){
+      if (over) return;
       done = true; seen++; var el = k >= 0 ? ICA.$$(".choice", document.getElementById("ch"))[k] : document.getElementById("dp");
-      if (ok){ right++; streak++; var p = 10 + Math.min(streak - 1, 10) * 3 + Math.round((1 - (performance.now() - t0) / fall) * 10); score += p; hit(true, el, streak, "+" + p); fall = Math.max(2200, fall * 0.96); juice(document.getElementById("dk"), "splash"); }
-      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(it) < 0) missed.push(it); var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
+      if (ok){ right++; streak++; var p = 10 + Math.min(streak - 1, 10) * 3 + Math.max(0, Math.round((1 - (performance.now() - t0) / fall) * 10)); score += p; hit(true, el, streak, "+" + p); fall = Math.max(MINF, fall * 0.98); juice(document.getElementById("dk"), "splash"); }
+      else { hit(false, el, streak); streak = 0; if (missed.indexOf(it) < 0) missed.push(it); if (!relaxed && !timed){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       var dq = document.getElementById("dp"); if (dq){ dq.style.transition = "opacity " + (ok ? ".3s" : ".5s") + " " + (ok ? ".08s" : ".5s"); dq.style.opacity = "0"; }
-      setTimeout(function(){ if (!cur.alive) return; if (lives <= 0){ cur.stop(); timerId = null; end2("rain", score, right + " caught · " + (seen - right) + " missed", right, seen, revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.6em">'+esc(m.q)+'</span> = <b>'+esc(m.ro)+'</b></span></div>'; }))); } else { t0 = performance.now(); next(); } }, ok ? 380 : 1100);
+      setTimeout(function(){ if (!cur.alive || over) return; if (lives <= 0 || (relaxed && seen >= N)) end(); else { t0 = performance.now(); next(); } }, ok ? 380 : 1100);
     });
     t0 = performance.now();
   }
@@ -1119,13 +1205,17 @@ function rain(gm){
 /* ---------- Particle Pop ---------- */
 function blankHTML(ja, fill){ return md(ja).replace("（　）", '<span class="blank'+(fill ? " filled" : "")+'">'+(fill ? esc(fill) : "?")+'</span>'); }
 function pop(gm){
+  var timed = modeOf("pop") === "timed", N = 15;
   var lv = lv2("pop"), deck = ICA.shuffle((window.JPD.particles || []).filter(function(p){ return p.lv === lv; })), i = 0, score = 0, streak = 0, right = 0, seen = 0, missed = [], left = 60, t1;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span class="timer" id="tm" aria-label="Seconds left">60</span>')+'<div class="stage" id="stg" data-nosay></div><div id="ch"></div></div>';
-  timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0) end2("pop", score, right + " right of " + seen + " in 60 seconds", right, seen, revList("Worth another look", missed.map(function(p){ return '<div class="card"><span lang="ja">'+blankHTML(p.ja, p.ok)+'</span><span class="small muted">'+esc(p.en)+'</span><span class="small">'+md(p.why)+'</span></div>'; }))); }, 1000);
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : '<span>No. <span id="pos">1</span>/'+N+'</span>')+'<div class="stage" id="stg" data-nosay></div><div id="ch"></div></div>';
+  function over(){ end2("pop", score, right + " right of " + seen + (timed ? " in 60 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(p){ return '<div class="card"><span lang="ja">'+blankHTML(p.ja, p.ok)+'</span><span class="small muted">'+esc(p.en)+'</span><span class="small">'+md(p.why)+'</span></div>'; }))); }
+  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
+    if (left <= 0) over(); }, 1000);
+  else timerId = 1;   // marks the round running
   function next(){
     var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
     if (i >= deck.length){ deck = deck.concat(ICA.shuffle(deck.slice())); }
+    if (!timed) document.getElementById("pos").textContent = i + 1;
     var p = deck[i++], q = {opts: ICA.shuffle(p.opts.slice()).map(function(o){ return {t:o, ok:o === p.ok}; }), ja:true};
     stg.innerHTML = '<div class="qtext">Pop the particle that fits</div><div class="psent" lang="ja">'+blankHTML(p.ja)+'</div><div class="qsub small">'+esc(p.en)+'</div>';
     ch.innerHTML = choiceHTML(q).replace(/class="choice"/g, 'class="choice bub"'); t1 = Date.now();
@@ -1135,7 +1225,7 @@ function pop(gm){
       if (ok){ right++; streak++; var quick = Date.now() - t1 < 2500, pts = 10 + Math.min(streak - 1, 8) * 2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "POP! +" + pts); if (el) el.classList.add("popped"); }
       else { hit(false, el, streak); streak = 0; if (missed.indexOf(p) < 0) missed.push(p); }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(next, ok ? 520 : 1500);
+      setTimeout(function(){ if (!timerId || !cur.alive) return; if (!timed && seen >= N) over(); else next(); }, ok ? 520 : 1500);
     });
   }
   next();
@@ -1309,7 +1399,7 @@ function mix(gm, tid){
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
 G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
 LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 690;   /* the most a 20-word round can score, answering every word instantly */
-HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second costs a heart. You have <b>three</b>.", "20 words a round."];
+HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Relaxed:</b> 20 words, no time limit, and a miss costs one of your <b>three hearts</b>. <b>Timed:</b> as many words as you can in 90 seconds."];
 ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
 function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }
 
@@ -1360,21 +1450,23 @@ var RK = (function(){
 })();
 
 function typeGame(gm){
-  var lv = lv2("type"), mode = md2("type"), deck = ICA.shuffle(window.KLAB.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8; })).slice(0, 20),
-      i = 0, score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], w = null, el = 0, hintAt = 6, limit = 20, tries = 0, done = false, lock = false;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span><span>Word <span id="pos">1</span>/'+deck.length+'</span>')+
+  /* Relaxed: 20 words, no time limit, three hearts. Beat the clock: as many words as you can in 90 seconds (no hearts). */
+  var timed = modeOf("type") === "timed", T = 90, tl = T;
+  var lv = lv2("type"), mode = md2("type"), deck = ICA.shuffle(window.KLAB.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8; })).slice(0, timed ? 400 : 20),
+      i = 0, score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], w = null, el = 0, hintAt = 6, tries = 0, done = false, lock = false;
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">'+T+'</span><span>Word <span id="pos">1</span></span>' : '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span><span>Word <span id="pos">1</span>/'+deck.length+'</span>')+
     '<div class="stage kstage" id="stg" data-nosay><div class="qtext" id="kq"></div><div class="kword" id="kw" lang="ja"></div><div class="qsub small" id="km"></div>'+
-      '<div class="khint" id="kh" lang="ja" aria-live="polite"></div><div class="kbar" aria-hidden="true"><i id="kb"></i></div></div>'+
+      '<div class="khint" id="kh" lang="ja" aria-live="polite"></div>'+(timed ? '<div class="kbar" aria-hidden="true"><i id="kb"></i></div>' : '')+'</div>'+
     '<div class="kin"><input id="ki" type="text" lang="ja" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type the reading" placeholder="type in romaji or kana"></div>'+
     '<div class="row kbtns"><button class="btn" id="kgive">Show me</button><button class="btn primary" id="kchk">Check ⏎</button></div>'+
     '<p class="small muted ktip">ka → か · shi → し · nn → ん · - → ー · double a consonant for っ (kitte → きって)</p></div>';
   var inp = document.getElementById("ki"), kb = document.getElementById("kb");
-  function hearts(){ var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
+  function hearts(){ var hp = document.getElementById("hp"); if (!hp) return; hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
   function clipKey(x){ var k = x.w + "|" + x.r, ix = ICA.audioIndex(); return ix.ja && ix.ja[k] ? k : x.w; }   /* 月|がつ, not the つき clip */
   function play(){ var b = document.getElementById("kpl"); if (ICA.say("ja", clipKey(w), b) === false) ICA.toast("That clip isn’t available offline."); }
   function next(){
     if (!cur.alive) return;
-    if (i >= deck.length || lives <= 0) return over();
+    if (i >= deck.length || lives <= 0 || (timed && tl <= 0)) return over();
     w = deck[i]; el = 0; tries = 0; done = false; lock = false;
     document.getElementById("pos").textContent = i + 1;
     document.getElementById("kq").textContent = mode === "hear" ? "Type what you hear" : "Type how it’s read";
@@ -1384,14 +1476,16 @@ function typeGame(gm){
     document.getElementById("km").textContent = w.m[0].split(";")[0];
     var kh = document.getElementById("kh"); kh.textContent = ""; kh.className = "khint";
     inp.value = ""; inp.className = ""; inp.disabled = false; inp.focus();
-    kb.style.width = "100%"; kb.className = "";
   }
   function clue(){ var kh = document.getElementById("kh"); if (kh && !kh.textContent){ kh.textContent = w.r; kh.className = "khint on"; } }
+  var ended = false;
   timerId = setInterval(function(){
-    if (paused || done || !cur.alive) return; el += 0.1;
-    kb.style.width = Math.max(0, 100 - el / limit * 100) + "%"; if (el > limit * 0.75) kb.className = "low";
+    if (paused || !cur.alive || ended) return;
+    if (timed){ tl = Math.max(0, tl - 0.1); kb.style.width = (tl / T * 100) + "%"; kb.className = tl < 10 ? "low" : "";
+      var tm = document.getElementById("tm"), sec = Math.ceil(tl - 1e-9); if (tm && tm.textContent !== String(sec)){ tm.textContent = sec; tm.classList.toggle("low", sec <= 10); if (sec <= 5 && sec > 0) beep("tick"); }
+      if (tl <= 0){ lock = true; done = true; return over(); } }
+    if (done) return; el += 0.1;
     if (el >= hintAt) clue();
-    if (el >= limit) miss(true);
   }, 100);
   function good(){
     done = true; lock = true; seen++; right++; streak++; cur.answered++;
@@ -1404,7 +1498,7 @@ function typeGame(gm){
   function miss(timeout){
     if (done) return;
     if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite. The reading is up there now; try again."); inp.focus(); return; }
-    done = true; lock = true; seen++; streak = 0; lives--; hearts(); cur.answered++;
+    done = true; lock = true; seen++; streak = 0; if (!timed){ lives--; hearts(); } cur.answered++;
     if (missed.indexOf(w) < 0) missed.push(w);
     hit(false, inp, 0); showCombo(0); inp.className = "bad"; inp.value = w.r; inp.disabled = true;
     var kh = document.getElementById("kh"); kh.textContent = w.r; kh.className = "khint on";
@@ -1434,8 +1528,8 @@ function typeGame(gm){
   document.getElementById("kchk").onclick = function(){ check(true); inp.focus(); };
   document.getElementById("kgive").onclick = function(){ if (lock) return; tries = 1; miss(false); };
   function over(){
-    stopTimer();
-    end2("type", score, right + " of " + seen + " typed right" + (lives <= 0 ? " · out of hearts" : ""), right, seen,
+    if (ended) return; ended = true; stopTimer();
+    end2("type", score, right + " of " + seen + " typed right" + (timed ? " in " + T + " seconds" : lives <= 0 ? " · out of hearts" : ""), right, seen,
       revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(clipKey(m))+'" aria-label="Listen">🔊</button></div>'; })));
   }
   cur.stop = function(){ done = true; };
@@ -1479,7 +1573,7 @@ function beat(gm){
   for (var r = 0; r < R; r++){ var row = [], prev = -1; for (var b = 0; b < BEAT.per; b++){ var k, g = 0; do { k = Math.floor(Math.random() * set.length); } while (k === prev && ++g < 8); prev = k; row.push(set[k]); } rounds.push(row); }
   gm.innerHTML = '<div class="stack beatg" data-nosay><div class="hud"><span>Round <b id="brn">1</b>/'+R+'</span><span>'+speed+'×</span></div>'+
     '<div class="bgrid" id="bg"></div>'+
-    '<div class="bvn" id="bvn"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><div class="bsay"><b>Mugi</b><p id="bvt">Eight pictures a round. When a card lights up, that’s your cue: say it out loud!</p><p lang="ja" class="small" id="bvj">カードが光ったら、声に出して言ってみよう！</p><p class="small muted bcue" id="bcue">♪ Counting you in… ♪</p><div class="row" id="bbt" hidden><button class="btn primary" data-again="beat">▶ Again, new words</button><button class="btn" data-back>Change set</button></div></div></div></div>';
+    '<div class="bvn" id="bvn"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><div class="bsay"><b>Mugi</b><p id="bvt">Eight pictures a round. When a card lights up, that’s your cue: say it out loud!</p><p lang="ja" class="small" id="bvj">カードが光ったら、声に出して言ってみよう！</p><p class="small muted bcue" id="bcue">♪ Counting you in… ♪</p><div class="row" id="bbt" hidden><button class="btn primary" data-again="beat">▶ Play again</button><button class="btn" data-back>Change set</button><button class="btn" data-home>Done</button></div></div></div></div>';
   var a = beatAudio || (beatAudio = new Audio("beat_challenge.mp3"));
   a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = true;
   a.pause(); a.currentTime = 0; a.playbackRate = speed; a.volume = Math.max(0, Math.min(1, AFX.musicVol())); a.muted = !soundOn();
@@ -1508,7 +1602,8 @@ function beat(gm){
     document.getElementById("bvt").textContent = "That’s a wrap! Did your mouth keep up with the beat?";
     document.getElementById("bvj").textContent = "おつかれさま！ビートについていけた？";
     document.getElementById("bcue").hidden = true; document.getElementById("bbt").hidden = false;
-    vn.classList.remove("hide"); bg.classList.remove("on");
+    vn.classList.remove("hide"); bg.classList.remove("on"); playOff();
+    var pa = vn.querySelector("[data-again]"); if (pa) pa.focus();
     var st = ICA.load().arcade; st.beatPlays = (st.beatPlays || 0) + 1; ICA.save();
   }
   cur.stop = function(){ if (raf) cancelAnimationFrame(raf); raf = null; a.pause(); };
@@ -1702,6 +1797,7 @@ app.addEventListener("click", function(e){
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
     t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
+  if ((t = e.target.closest("[data-brk]"))){ var bs = sessGet(); bs.t = 0; sessPut(bs); var bc = t.closest(".brk"), nx = bc.parentNode.querySelector("[data-again], #start, .today"); bc.parentNode.removeChild(bc); if (nx) nx.focus(); return; }
   if ((t = e.target.closest("[data-unmiss]"))){ unmiss(t.getAttribute("data-unmiss"), t); return; }
   if (e.target.closest("[data-unmissall]")){ ICA.$$("[data-unmiss]").forEach(function(b){ if (!b.disabled) unmiss(b.getAttribute("data-unmiss"), b); }); e.target.closest("[data-unmissall]").disabled = true; return; }
   if (e.target.closest("#topics")){ topicsDlg(); return; }
@@ -1711,6 +1807,7 @@ app.addEventListener("click", function(e){
   if ((t = e.target.closest("[data-mode]"))){ var m = t.getAttribute("data-mode");
     if (GAMES[m]){ push({s:"setup", g:m}); withData(function(){ setup(m); }); return; }
     if (G2[m]){ push({s:"setup", g:m}); withData2(G2[m].data, function(){ setup2(m); }); return; }
+    if (LSET[m]){ push({s:"setup", g:m}); setupL(m); return; }
     if (m === "boss"){ push({s:"setup", g:m}); bossPick(); return; }
     if (m === "mix"){ push({s:"setup", g:m}); mixPick(); return; }
     launch(m); return; }
