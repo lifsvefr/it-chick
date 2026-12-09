@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=200">
-<script src="../shared/catalog.js?v=200"></script>
-<script src="../shared/engine.js?v=200"></script>
+<link rel="stylesheet" href="../shared/style.css?v=201">
+<script src="../shared/catalog.js?v=201"></script>
+<script src="../shared/engine.js?v=201"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="props.js?v=145"></script>
-<script src="../data/story.js?v=200"></script>
-<script src="../data/story-audio.js?v=200"></script>
+<script src="../data/story.js?v=201"></script>
+<script src="../data/story-audio.js?v=201"></script>
 <style>
 .tgrps{gap:8px}
 .tgrp{font-size:.95em;color:var(--soft);margin:8px 0 -2px}
@@ -81,7 +81,7 @@ function home(){
   }
   if (mine.length) h += '<h2>Your tracks</h2><div class="stack">'+mine.map(trackTile).join("")+'</div>';
   /* the other tracks, by subject group (the same groups as setup on the desk) */
-  var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]], ["Expression", ["a1","d1"]]];
+  var GROUPS = [["Tech", ["t1","t2","t3"]], ["World", ["e2","e4"]], ["Languages", ["e3","e5","e6"]], ["Study skills", ["t4","e1"]], ["Expression", ["a1","d1","w1"]]];
   var placed = [], grouped = GROUPS.map(function(g){ var ts = rest.filter(function(id){ return g[1].indexOf(id) > -1; }); placed = placed.concat(ts); return ts.length ? '<h3 class="tgrp">'+esc(g[0])+'</h3>'+ts.map(trackTile).join("") : ""; }).join("");
   var left = rest.filter(function(id){ return placed.indexOf(id) < 0; });
   if (left.length) grouped += '<h3 class="tgrp">More</h3>'+left.map(trackTile).join("");

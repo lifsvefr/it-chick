@@ -22,9 +22,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=200">
-<script src="../shared/catalog.js?v=200"></script>
-<script src="../shared/engine.js?v=200"></script>
+<link rel="stylesheet" href="../shared/style.css?v=201">
+<script src="../shared/catalog.js?v=201"></script>
+<script src="../shared/engine.js?v=201"></script>
 <script src="../shared/readaloud.js?v=1"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -234,7 +234,7 @@ function credit(b, s){
 }
 /* ---------- the library: every book grouped by subject group and course, with search and filters ----------
    Which course a book belongs to comes from the lessons that cite it (each lesson's read:[{book}]), so new units sort themselves. */
-var GROUPS = [["tech", "Tech", ["t1","t2","t3"]], ["world", "World", ["e2","e4"]], ["lang", "Languages", ["e3","e5","e6"]], ["study", "Study skills", ["t4","e1"]], ["expr", "Expression", ["a1","d1"]]];
+var GROUPS = [["tech", "Tech", ["t1","t2","t3"]], ["world", "World", ["e2","e4"]], ["lang", "Languages", ["e3","e5","e6"]], ["study", "Study skills", ["t4","e1"]], ["expr", "Expression", ["a1","d1","w1"]]];
 var LIB = {q:"", g:"all", scope:"here", open:{}};
 try { var lv = JSON.parse(sessionStorage.getItem("itchick-reader-lib") || "null"); if (lv) LIB = {q:lv.q || "", g:lv.g || "all", scope:lv.scope === "all" ? "all" : "here", open:lv.open || {}}; } catch(e){}
 function libKeep(){ try { sessionStorage.setItem("itchick-reader-lib", JSON.stringify(LIB)); } catch(e){} }
