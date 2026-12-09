@@ -89,6 +89,7 @@ kbd{font-family:var(--mono);font-size:.82em;border:1px solid var(--line);border-
 .chip.t3{background:var(--goldTint);color:var(--gold)} .chip.t4{background:var(--sageTint);color:var(--sage)}
 .chip.a1{background:var(--mauveTint);color:var(--mauve)}   /* Articulation */
 .chip.d1{background:var(--sageTint);color:var(--sage)}   /* Visual Design */
+.chip.w1{background:var(--lupTint);color:var(--lupine)}   /* Writing Craft */
 .chip.done{background:var(--okTint);color:var(--ok)}
 .chip{max-width:100%;overflow-wrap:anywhere} @media (max-width:520px){.chip{white-space:normal}}
 .ring{--p:0;width:42px;height:42px;border-radius:50%;background:conic-gradient(var(--sage) calc(var(--p)*1%),var(--panel2) 0);display:grid;place-items:center;flex:0 0 42px}

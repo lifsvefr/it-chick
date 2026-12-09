@@ -292,6 +292,7 @@ ICA.blocks = function(list){
       return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+(b.weblab || b.pylab ? ' haslab' : '')+'"><figcaption><span class="cbl">'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a class="cblab" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'"'+(b.weblab === "wl-scratch" && /^(html|css|js)$/.test(b.lang) ? ' data-wlload="'+cid+'" data-wllang="'+b.lang+'"' : '')+'>Try in Web Lab →</a>' : '')+(b.pylab ? '<a class="cblab" href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab →</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
     if (b.lab === "speak") return speakLink(b);
     if (b.lab === "design") return designLink(b);
+    if (b.lab === "write") return writeLink(b);
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
@@ -608,7 +609,7 @@ function dlIndex(){
   DLX = {n:ids.length, blk:typeof WeakMap === "function" ? new WeakMap() : null, task:{}};
   ids.forEach(function(id){ var l = ICA.lessons[id];
     (function walk(o, d){ if (!o || typeof o !== "object" || d > 8) return;
-      if (o.lab === "design"){ if (DLX.blk) DLX.blk.set(o, l); if (o.task && !DLX.task[o.task]) DLX.task[o.task] = l; return; }
+      if (o.lab === "design" || o.lab === "write"){ if (DLX.blk) DLX.blk.set(o, l); if (o.task && !DLX.task[o.task]) DLX.task[o.task] = l; return; }
       for (var k in o) if (o.hasOwnProperty(k) && o[k] && typeof o[k] === "object") walk(o[k], d + 1); })(l.learn, 0); });
   return DLX;
 }
@@ -622,6 +623,21 @@ function designLink(b){
     if (lessonPlace(cl)) q.push("cw=" + encodeURIComponent(lessonPlace(cl))); }
   if (b.start) q.push("s=" + encodeURIComponent(b.start));
   return '<a class="callout labcall" href="'+ICA.base+'labs/design.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "🎨 Practice in the Design Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Design Lab")+' →</span></a>';
+}
+/* {lab:"write", tool, task, prompt, rubric:[…], t, text, textLabel, compare, start, words:[min,max], seconds} → the Writing Lab (labs/write.html),
+   its details in the link's # (#tool=…&task=…&p=…&r=…&t=…&x=…&xl=…&c=…&s=…&w=min-max&sec=…&ul=…&lt=…&cw=…)
+   tool: draft | check | outline | cut | free | aloud | compare · start: a starting text id in data/lab-write.js · words: a word target
+   seconds: the freewriting timer · compare: the starting task whose latest draft shows in Before and after ("-after" ids default to the id without it) */
+function writeLink(b){
+  var q = [], tools = {draft:"✍️ Write it in the Writing Lab", check:"🔍 Check it in the Writing Lab", outline:"🧭 Outline it in the Writing Lab", cut:"✂️ Cut it in the Writing Lab", free:"⏱️ Freewrite in the Writing Lab", aloud:"🔊 Hear it in the Writing Lab", compare:"🔁 Compare versions in the Writing Lab"};
+  if (b.tool) q.push("tool=" + encodeURIComponent(b.tool));
+  if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare));
+    if (b.words && b.words.length === 2) q.push("w=" + (+b.words[0]) + "-" + (+b.words[1])); if (b.seconds) q.push("sec=" + (+b.seconds));
+    var X = dlIndex(), l = (X.blk && X.blk.get(b)) || X.task[b.task], cl = X.task[b.compare || (/-after$/.test(b.task) ? b.task.replace(/-after$/, "") : "")];
+    if (lessonPlace(l)){ q.push("ul=" + encodeURIComponent(lessonPlace(l))); if (l.title) q.push("lt=" + encodeURIComponent(l.title)); }
+    if (lessonPlace(cl)) q.push("cw=" + encodeURIComponent(lessonPlace(cl))); }
+  if (b.start) q.push("s=" + encodeURIComponent(b.start));
+  return '<a class="callout labcall" href="'+ICA.base+'labs/write.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "✍️ Practice in the Writing Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Writing Lab")+' →</span></a>';
 }
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
@@ -874,7 +890,7 @@ RENDER.match = function(el, ex, api){
 /* --- spot the parts that matter in a text (emails, links, file names) --- */
 RENDER.spot = function(el, ex, api){
   var picked = {};
-  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc((function(t){ var w = t.split(/\s+/)[0].toLowerCase(); return /^(is|are|was|were|has|have|had|will|would|should|can|could|does|do|did|need|may|might|must)$/.test(w) || /\s(is|are|was|were|will|would|should|can|could|might|must)\s/.test(" "+t+" ") || (/[a-z]s$/.test(w) && !/(ous|ss|is|us)$/.test(w)) ? t : "is " + t; })(ex.ask || "is a warning sign"))+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
+  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc((function(t){ var w = t.split(/\s+/)[0].toLowerCase(); return /^(is|are|was|were|has|have|had|will|would|should|can|could|does|do|did|need|may|might|must|uses|makes|gives|shows|needs)$/.test(w) || /n['’]t$/.test(w) || /\s(is|are|was|were|will|would|should|can|could|might|must)\s/.test(" "+t+" ") || (/[a-z]s$/.test(w) && !/(ous|ss|is|us)$/.test(w)) ? t : "is " + t; })(ex.ask || "is a warning sign"))+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
     if (typeof p === "string") return ICA.md(p);
     /* a short part (`de`, `co`, a single word) gets a full-size tap target, about 44 x 44 px (Dec 2026) */
     return '<button type="button" class="seg'+(String(p.t).replace(/[*`]/g, "").length <= 14 && !/\s/.test(p.t) ? ' tap' : '')+'" data-s="'+i+'" aria-pressed="false">'+ICA.md(p.t)+'</button>';

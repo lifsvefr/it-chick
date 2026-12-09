@@ -15,3 +15,6 @@ ICA.addTrack({id:"a1", n:11, name:"Articulation", icon:"🗣️", cls:"a1", elec
 /* Visual Design (preview until its units are written; not in the setup GROUPS yet). Practice happens in the Design Lab
    (labs/design.html; lesson links {lab:"design", tool:"…", task:"…", …}). */
 ICA.addTrack({id:"d1", n:12, name:"Visual Design", icon:"🎨", cls:"d1", elective:true, blurb:"How visual communication works: seeing like a designer, color, type, layout, images, icons and information graphics, identity, print, screens, motion and a final portfolio.", basis:"CMU OLI Visual Design · Graphic Design and Print Production Fundamentals (BCcampus) · Digital Foundations · Practical Typography"});
+/* Writing Craft (preview until its units are written; not in the setup GROUPS yet). Practice happens in the Writing Lab
+   (labs/write.html; lesson links {lab:"write", tool:"…", task:"…", …}). */
+ICA.addTrack({id:"w1", n:13, name:"Writing Craft", icon:"✍️", cls:"w1", elective:true, blurb:"Clear, strong writing for real life: sentences, words, paragraphs and structure; revising; emails, instructions, summaries, persuasion and writing for screens; then personal essays, fiction and poetry, and a final portfolio.", basis:"Federal Plain Language Guidelines · Writing for Success · open writing and creative-writing textbooks"});

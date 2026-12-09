@@ -22,8 +22,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=199">
-<script src="../shared/engine.js?v=199"></script>
+<link rel="stylesheet" href="../shared/style.css?v=200">
+<script src="../shared/engine.js?v=200"></script>
 <script src="../data/lab-formula.js?v=1"></script>
 <script src="../data/lab-web.js?v=1"></script>
 <script src="../data/lab-python.js?v=1"></script>
@@ -88,8 +88,9 @@ a.lab:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
     <section class="lgrp" data-g="study" aria-labelledby="g-study"><div class="lgh"><h2 id="g-study">Study skills</h2><span>Research and writing</span></div><div class="labs">
       <a class="lab" href="cite.html" data-t="t4"><span class="ic" aria-hidden="true">📚</span><b>Citation Lab</b><span class="d">Build and fix references in APA, MLA and Chicago, part by part.</span><span class="ft"><span class="st" id="clprog"></span></span></a>
     </div></section>
-    <section class="lgrp" data-g="expr" aria-labelledby="g-expr"><div class="lgh"><h2 id="g-expr">Expression</h2><span>Speaking and visual design</span></div><div class="labs">
+    <section class="lgrp" data-g="expr" aria-labelledby="g-expr"><div class="lgh"><h2 id="g-expr">Expression</h2><span>Speaking, writing and visual design</span></div><div class="labs">
       <a class="lab" href="speaking.html" data-t="a1"><span class="ic" aria-hidden="true">🎙️</span><b>Speaking Lab</b><span class="d">Record yourself, then check your pace and filler words.</span><span class="ft"><span class="st" id="skprog"></span></span></a>
+      <a class="lab" href="write.html" data-t="w1"><span class="ic" aria-hidden="true">✍️</span><b>Writing Lab</b><span class="d">Draft, check and revise your writing, one tool at a time.</span><span class="ft"><span class="st" id="wrprog"></span></span></a>
       <a class="lab" href="design.html" data-t="d1"><span class="ic" aria-hidden="true">🎨</span><b>Design Lab</b><span class="d">A small studio for color, type and layout. Export a picture of your work.</span><span class="ft"><span class="st" id="dsprog"></span></span></a>
     </div></section>
   </div>
@@ -117,9 +118,11 @@ ICA.applySettings && ICA.applySettings();
   put("skprog", skn ? skn + (skn === 1 ? " task" : " tasks") + " practiced" : "Timer and pace meter");
   var ds = (s.labs && s.labs.design && s.labs.design.tasks) || {}, dsn = Object.keys(ds).filter(function(k){ return ds[k].n && !/^free/.test(k); }).length;
   put("dsprog", "4 studios" + (dsn ? " · " + dsn + (dsn === 1 ? " task" : " tasks") + " practiced" : ""));
+  var wr = (s.labs && s.labs.write && s.labs.write.tasks) || {}, wrn = Object.keys(wr).filter(function(k){ return wr[k].n; }).length;
+  put("wrprog", "7 tools" + (wrn ? " · " + wrn + (wrn === 1 ? " task" : " tasks") + " practiced" : ""));
   put("flprog", (window.FLAB||[]).length + " challenges" + (n ? " · " + n + " solved" : ""));
   /* the course each lab belongs to; "yours" when it is one of the learner's courses (tracks.js isn't loaded here, so names are listed) */
-  var TN = {t1:"Digital Foundations", t2:"Making with Code", t3:"Data Literacy", t4:"Research Skills", e3:"Japanese Foundations", a1:"Articulation", d1:"Visual Design"};
+  var TN = {t1:"Digital Foundations", t2:"Making with Code", t3:"Data Literacy", t4:"Research Skills", e3:"Japanese Foundations", a1:"Articulation", d1:"Visual Design", w1:"Writing Craft"};
   var mine = s.tracks || [];
   Array.prototype.forEach.call(document.querySelectorAll(".lab[data-t]"), function(a){
     var t = a.getAttribute("data-t"), ft = a.querySelector(".ft"), own = mine.indexOf(t) > -1, c = document.createElement("span");

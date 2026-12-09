@@ -22,13 +22,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=199">
-<script src="../shared/catalog.js?v=199"></script>
-<script src="../shared/engine.js?v=199"></script>
+<link rel="stylesheet" href="../shared/style.css?v=200">
+<script src="../shared/catalog.js?v=200"></script>
+<script src="../shared/engine.js?v=200"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="props.js?v=145"></script>
-<script src="../data/story.js?v=199"></script>
-<script src="../data/story-audio.js?v=199"></script>
+<script src="../data/story.js?v=200"></script>
+<script src="../data/story-audio.js?v=200"></script>
 <style>
 .tgrps{gap:8px}
 .tgrp{font-size:.95em;color:var(--soft);margin:8px 0 -2px}
@@ -271,12 +271,15 @@ function unit(id){
   if (cpq.length){ var cp = ICA.load().lessons[u.id+"-cp"], fresh = !!(u.cpBank && u.cpBank.length), need = Math.ceil(cpq.length * ICA.CP_PASS), passed = cp && cp.check && cp.check.best >= need;
     h += '<h2>Unit checkpoint</h2><a class="tile" href="#'+u.id+'-cp"><span class="ic" aria-hidden="true">'+(passed ? "✅" : "🏁")+'</span><span class="tx"><span class="tt">Checkpoint: '+cpq.length+' questions'+(passed ? ' · passed' : '')+'</span><span class="st">'+(cp && cp.check ? "Best: "+cp.check.best+" of "+cp.check.of+(passed ? "." : ". "+need+" right is a pass, if you want one.")+" Retake any time." : (fresh ? "New questions you haven’t seen in the lessons, mixing the whole unit. "+need+" of "+cpq.length+" is a pass, if you want one." : "Mixed questions from the whole unit.")+" Take it whenever you feel ready.")+'</span></span></a>'; }
   if (u.read && u.read.length) h += '<h2>Read alongside</h2><div class="stack">'+u.read.map(bookRef).join("")+'</div>';
+  h += srcList(u.sources);
   h += '<button class="report" data-report="Unit: '+esc(u.title)+'">Report a mistake in this unit</button></div>';
   app.innerHTML = h;
 }
 
 /* ---------- reading: always obvious ---------- */
 function bookTitle(r){ var b = ICA.books[r.book]; return b ? b.title : ""; }
+function srcList(list){ list = (list || []).filter(function(x){ return x && x.url && /^https:\/\//.test(x.url); }); return list.length ? '<h3 style="margin-top:16px">Sources and links</h3><ul class="srclist">'+list.map(function(x){ return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+md(x.t || x.url)+' ↗</a></li>'; }).join("")+'</ul>' : ''; }
+function hasRead(l){ return (l.read && l.read.length) || (l.sources && l.sources.length); }
 function readGroups(l){ var g = [], by = {}; l.read.filter(function(r){ return ICA.books[r.book]; }).forEach(function(r){ if (!by[r.book]){ by[r.book] = {b:ICA.books[r.book] || {}, items:[]}; g.push(by[r.book]); } by[r.book].items.push(r); }); return g; }
 function readCard(l){
   if (!l.read || !l.read.length) return "";
@@ -370,7 +373,7 @@ function lesson(id, part){
   setTitle(l.title);
   curPart = part || curPart || "learn";
   var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; ICA.save();
-  var parts = PART.filter(function(p){ return p[0] !== "read" || (l.read && l.read.length); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
+  var parts = PART.filter(function(p){ return p[0] !== "read" || hasRead(l); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
   var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1><span class="small muted">Time needed: ~'+l.minutes+' minutes</span>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+'</div>';
   h += (cardMode() ? readChip(l) : readCard(l)) + '<div class="partnav"><div class="tabs" role="tablist" style="--n:'+parts.length+'">'+parts.map(function(p){ return '<button role="tab" data-part="'+p[0]+'" aria-selected="'+(p[0]===curPart)+'">'+(partDone(l,p[0]) ? '<span class="ck" aria-label="done">✓</span>' : '')+p[1]+'</button>'; }).join("")+'</div></div><div id="part" class="sec"></div>';
   h += '<button class="report" data-report="Lesson: '+esc(l.title)+' ('+curPart+')">Report a mistake in this lesson</button></div>';
@@ -378,7 +381,7 @@ function lesson(id, part){
   renderPart(l);
 }
 function nextPartBtn(l, after){
-  var order = ["learn","try","apply","check"].concat(l.read && l.read.length ? ["read"] : []), i = order.indexOf(after);
+  var order = ["learn","try","apply","check"].concat(hasRead(l) ? ["read"] : []), i = order.indexOf(after);
   if (i < order.length-1) return '<div class="lessonnav"><span></span><button class="btn primary" data-go="'+order[i+1]+'">Next: '+PART.filter(function(p){ return p[0] === order[i+1]; })[0][1]+' →</button></div>';
   return nextLessonNav(l);
 }
@@ -432,7 +435,7 @@ function renderPart(l){
   } else if (curPart === "check"){
     checkQuiz(el, l.id, ICA.lessonBank(l.id), function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of, last:score}; ICA.save(); var c = maybeComplete(l); markTabs(l); return c; }, function(){ return completeBanner(l) + nextLessonNav(l); });
   } else if (curPart === "read"){
-    el.innerHTML = '<p class="muted">This lesson is based on free, legal textbooks. Reading the section below gives you the same ideas in more depth.</p><div class="stack">'+l.read.map(bookRef).join("")+'</div>'+completeBanner(l)+nextLessonNav(l);
+    el.innerHTML = (l.read && l.read.length ? '<p class="muted">This lesson is based on free, legal textbooks. Reading the section below gives you the same ideas in more depth.</p><div class="stack">'+l.read.map(bookRef).join("")+'</div>' : '')+srcList(l.sources)+completeBanner(l)+nextLessonNav(l);
   }
 }
 function markTabs(l){ ICA.$$(".tabs [data-part]").forEach(function(b){ var k = b.getAttribute("data-part"), ck = b.querySelector(".ck"); if (partDone(l,k) && !ck) b.insertAdjacentHTML("afterbegin",'<span class="ck" aria-label="done">✓</span>'); }); }
