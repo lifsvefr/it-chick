@@ -22,14 +22,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=205">
-<script src="../shared/catalog.js?v=205"></script>
-<script src="../shared/engine.js?v=205"></script>
-<script src="../shared/kanjilab.js?v=205"></script>
+<link rel="stylesheet" href="../shared/style.css?v=206">
+<script src="../shared/catalog.js?v=206"></script>
+<script src="../shared/engine.js?v=206"></script>
+<script src="../shared/kanjilab.js?v=206"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=205"></script>
-<script src="../shared/arcadefx.js?v=205"></script>
+<script src="../shared/arcadefx.js?v=206"></script>
 <style>
 /* ---------- landing: two 2×2 grids of game cards ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -646,8 +646,8 @@ var MODES = {
   type:     {def:"relaxed", list:[["relaxed","Relaxed","20 words, no time limit, three hearts.","RELAXED"],["timed","Timed","Beat the clock: as many words as you can in 90 seconds.","90 S"]], board:{relaxed:"type", timed:"type.timed"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
-(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":1950, "survival.std":4950, "sprint.relaxed":480, "sprint.endless":9999, "match.relaxed":280, "match.timed":540,
-  "pairs.relaxed":600, "pop.relaxed":400, "rain.relaxed":1100, "rain.timed":9999, "type.timed":2000});
+(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":99999, "survival.std":99999, "sprint.relaxed":99999, "sprint.endless":99999, "match.relaxed":99999, "match.timed":99999,
+  "pairs.relaxed":99999, "pop.relaxed":99999, "rain.relaxed":99999, "rain.timed":99999, "type.timed":99999});
 function modeOf(g){ var M = MODES[g]; if (!M) return null; var a = ICA.load().arcade, m = a.modes && a.modes[g]; return M.list.some(function(x){ return x[0] === m; }) ? m : M.def; }
 function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){ return x[0] === m; })[0]; }
 function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.modes[g] = m; ICA.save(); }

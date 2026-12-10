@@ -177,7 +177,8 @@ var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
 var TUNE = {
   speed:   {relaxed: [116, 3], timed: [126, 4], endless: [122, 4]},   /* ball speed: base + per round (px/s); Endless caps at maxSpeed */
   maxSpeed: 160,
-  paddle:  {relaxed: 36, timed: 30, endless: 30},                   /* paddle width: Relaxed is visibly wider */
+  paddle:  {relaxed: 38, timed: 32, endless: 32},                   /* paddle width: Relaxed is visibly wider (Dec 2026: +2 for thumbs) */
+  catchGrace: 2,                                                    /* a capsule counts as caught when its middle is this close past the paddle's ends */
   drop:    {relaxed: [40, 0], timed: [44, 1], endless: [42, 1.5]},  /* capsule fall speed: base + per round (px/s), at most dropMax */
   dropMax: 60,
   keySpeed: 140, keyMax: 230, keyAccel: 500,                        /* arrow keys: start speed, top speed, acceleration (px/s, px/s²) */
@@ -187,9 +188,10 @@ var TUNE = {
   wrongPts: 100,                                                    /* points off for catching a wrong capsule (every mode) */
   penalty: 3,                                                       /* Timed: a lost ball costs this many seconds */
   notePause: 1.4,                                                   /* Relaxed: the ball and capsules wait this long while Mugi's note shows */
-  serveWait: 3                                                      /* Timed and Endless: the ball launches by itself after this many seconds */
+  serveWait: {relaxed: 4, timed: 3, endless: 3},                    /* the ball launches by itself after this many seconds (a countdown shows) */
+  introWait: {relaxed: 6, timed: 1.5, endless: 1.5}                 /* extra seconds on a round's rule card before that, to read it */
 };
-var W = 160, H = 240, TOP = 42, PY = 222, BS = 6, BW = 17, BH = 8, BX0 = 5, BY0 = 66, CW = 13, CH = 9;
+var W = 160, H = 240, TOP = 42, PY = 222, BS = 6, BW = 17, BH = 8, BX0 = 5, BY0 = 66, CW = 15, CH = 11;
 var MODES = [["relaxed", "Relaxed", "No clock, a wider paddle and a slower ball. 3 balls a round. A wrong capsule just shows you why."],
   ["timed", "Timed", "Beat the clock: 200 seconds for 5 rounds. 5 hearts: a wrong capsule costs one, a lost ball 3 seconds."],
   ["endless", "Endless", "Rounds keep coming and get harder. 5 hearts: a wrong capsule or a lost ball costs one; a cleared round gives one back."]];
@@ -197,7 +199,7 @@ var BOARD = {relaxed: "color.relaxed", timed: "color.timed", endless: "color.end
 var KEY = [["R", "red"], ["O", "orange"], ["Y", "yellow"], ["L", "lime"], ["G", "green"], ["C", "cyan"], ["S", "sky blue"], ["B", "blue"], ["V", "violet"], ["M", "magenta"], ["P", "pink"]];
 var RM = R.reduced();
 
-var app, cv, scr, screen, g, inp, loop, live, SP = {};
+var app, cv, scr, screen, g, inp, loop, live, thumb, SP = {};
 var G = null, title = {t: 0, bx: 40, by: 160, vx: 38, vy: -46, px: 60}, paused = false, state = "title";
 
 function store(){ return ICA.load(); }
@@ -257,6 +259,8 @@ function startRound(){
 }
 function shuffle2(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(G.rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function serve(fresh){ G.sub = fresh ? "intro" : "serve"; G.t = 0; G.vx = G.vy = 0; G.bx = G.padX + G.padW / 2 - BS / 2; G.by = PY - BS; }
+/* seconds from the start of a serve (or a round's rule card) until the ball goes by itself */
+function serveIn(){ return TUNE.serveWait[G.mode] + (G.sub === "intro" ? TUNE.introWait[G.mode] : 0); }
 function launch(){
   if (G.sub !== "intro" && G.sub !== "serve") return;
   var a = (G.rng() - .5) * .7; G.vx = Math.sin(a) * G.speed; G.vy = -Math.cos(a) * G.speed; G.sub = "play"; G.t = 0; R.sfx("launch");
@@ -331,7 +335,7 @@ function step(dt){
   else { g0.keyT = 0; if (d) g0.padX += d; else if (inp.aimX != null) g0.padX += R.clamp(inp.aimX - g0.padW / 2 - g0.padX, -6, 6); }
   g0.padX = R.clamp(g0.padX, 4, W - 4 - g0.padW);
   var sub = g0.sub;
-  if (sub === "intro" || sub === "serve"){ g0.bx = g0.padX + g0.padW / 2 - BS / 2; g0.by = PY - BS; if (g0.mode !== "relaxed" && g0.t > TUNE.serveWait + (sub === "intro" ? 1.5 : 0)) launch(); }
+  if (sub === "intro" || sub === "serve"){ g0.bx = g0.padX + g0.padW / 2 - BS / 2; g0.by = PY - BS; if (g0.t > serveIn()) launch(); }
   if (sub === "clear"){ if (g0.t > 1.7) nextRound(); return; }
   if (sub === "skip"){ if (g0.t > 2.4) nextRound(); return; }
   if (sub === "end"){ if (g0.t > 1.7) results(); return; }
@@ -348,7 +352,7 @@ function capsules(dt){
   for (var k = 0; k < CAPS.length; k++){ var c = CAPS[k]; if (!c.on) continue;
     c.y += G.drop * dt;
     /* caught when its middle is over the paddle, so a capsule that only grazes the edge falls past */
-    if (c.y + CH >= PY && c.y <= PY + 4 && c.x + CW / 2 >= G.padX - 1 && c.x + CW / 2 <= G.padX + G.padW + 1){ caught(c); if (G.sub === "end") return; continue; }
+    if (c.y + CH >= PY && c.y <= PY + 4 && c.x + CW / 2 >= G.padX - TUNE.catchGrace && c.x + CW / 2 <= G.padX + G.padW + TUNE.catchGrace){ caught(c); if (G.sub === "end") return; continue; }
     if (c.y > PY + 6) fell(c);
   }
 }
@@ -411,15 +415,16 @@ function bestNow(){ return AFX.top(store(), BOARD[modeOf()]); }
 /* ---------- drawing the game ---------- */
 function wood(){ g.fillStyle = P.wood; g.fillRect(0, 0, 4, H); g.fillRect(W - 4, 0, 4, H); g.fillStyle = P.ink; g.fillRect(3, 0, 1, H); g.fillRect(W - 4, 0, 1, H); g.fillStyle = P.wood2; g.fillRect(1, 0, 1, H); g.fillRect(W - 2, 0, 1, H); }
 function brickAt(x, y, base, lit, dk){ g.fillStyle = base; g.fillRect(x, y, BW, BH); g.fillStyle = lit; g.fillRect(x, y, BW, 1); g.fillStyle = dk; g.fillRect(x, y + BH - 1, BW, 1); }
-function paddle(x, y, w){ g.fillStyle = P.ink; g.fillRect(x, y, w, 5); g.fillStyle = P.wood2; g.fillRect(x + 1, y + 1, w - 2, 1); g.fillStyle = P.wood; g.fillRect(x + 1, y + 2, w - 2, 2); g.fillStyle = P.gold; g.fillRect(x + 3, y + 2, 1, 1); g.fillRect(x + w - 4, y + 2, 1, 1); g.fillRect(x + (w >> 1), y + 2, 1, 1); }
+/* a bright paddle (gold rim over wood) so it reads at arm's length on a phone */
+function paddle(x, y, w){ g.fillStyle = P.ink; g.fillRect(x, y, w, 6); g.fillStyle = P.gold; g.fillRect(x + 1, y + 1, w - 2, 1); g.fillStyle = P.wood2; g.fillRect(x + 1, y + 2, w - 2, 3); g.fillStyle = P.gold; g.fillRect(x + 3, y + 3, 1, 1); g.fillRect(x + w - 4, y + 3, 1, 1); g.fillRect(x + (w >> 1), y + 3, 1, 1); }
 /* a capsule: a pill with an ink outline, in the brick's color, with its letter when "Letters on bricks" is on */
 function capsule(c){
   var x = Math.round(c.x), y = Math.round(c.y);
   g.fillStyle = P.ink; g.fillRect(x + 2, y, CW - 4, 1); g.fillRect(x + 2, y + CH - 1, CW - 4, 1); g.fillRect(x, y + 2, 1, CH - 4); g.fillRect(x + CW - 1, y + 2, 1, CH - 4);
   g.fillRect(x + 1, y + 1, 1, 1); g.fillRect(x + CW - 2, y + 1, 1, 1); g.fillRect(x + 1, y + CH - 2, 1, 1); g.fillRect(x + CW - 2, y + CH - 2, 1, 1);
   g.fillStyle = c.hex; g.fillRect(x + 2, y + 1, CW - 4, CH - 2); g.fillRect(x + 1, y + 2, CW - 2, CH - 4);
-  if (shapesOn() && c.mark) R.text(g, c.mark, x + CW / 2 + 1, y + 1, c.ink, {align: "center"});
-  else if (!c.ratio){ g.fillStyle = c.lit; g.fillRect(x + 3, y + 2, 3, 1); }
+  if (shapesOn() && c.mark) R.text(g, c.mark, x + CW / 2 + 1, y + 2, c.ink, {align: "center"});
+  else if (!c.ratio){ g.fillStyle = c.lit; g.fillRect(x + 3, y + 2, 4, 1); g.fillRect(x + 2, y + 3, 1, 2); }
 }
 function hearts(n, x, y, max){ for (var i = 0; i < max; i++) R.text(g, "♥", x - (max - i) * 7, y, i < n ? P.pink : P.dot); }
 function bannerCanvas(){
@@ -476,7 +481,9 @@ function draw(now){
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; R.text(g, q.t, q.x, Math.round(q.y), q.c, {align: "center", shadow: P.ink}); }
   /* overlays */
   if (G.sub === "intro") introCard(now);
-  else if (G.sub === "serve" && (RM || Math.floor(now / 500) % 2 === 0)) R.text(g, G.mode === "relaxed" ? "TAP TO LAUNCH" : "READY", W / 2, 150, P.gold, {align: "center", shadow: P.ink});
+  else if (G.sub === "serve"){
+    if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, R.coarse() ? "TAP BELOW TO LAUNCH" : "CLICK OR SPACE", W / 2, 150, P.gold, {align: "center", shadow: P.ink});
+    var cd = Math.ceil(serveIn() - G.t); if (cd <= 3 && cd > 0) R.text(g, String(cd), W / 2, 164, P.cream, {align: "center", scale: 2, shadow: P.ink}); }
   else if (G.sub === "clear") big(G.rc === r.targets.length && !G.rw ? "PERFECT!" : "ROUND CLEAR!", P.gold, "Caught " + G.rc + " of " + r.targets.length);
   else if (G.sub === "miss") big("MISS", P.pink);
   else if (G.sub === "end") big(G.end, G.end === "GAME OVER" || G.end === "TIME UP!" ? P.pink : P.gold);
@@ -495,41 +502,50 @@ function introCard(now){
   var yy = y + 30 + lines.length * 9;
   R.text(g, "Catch the right capsules.", W / 2, yy, P.woodDk, {align: "center"});
   R.text(g, "Let the wrong ones fall.", W / 2, yy + 9, P.woodDk, {align: "center"});
-  if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, "TAP OR SPACE TO GO", W / 2, y + h - 9, P.red, {align: "center"});
+  var cd = Math.max(1, Math.ceil(serveIn() - G.t));
+  if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, (R.coarse() ? "TAP BELOW TO GO" : "CLICK OR SPACE TO GO") + " · " + cd, W / 2, y + h - 9, P.red, {align: "center"});
 }
-/* pause: the game waits, with the key to the letters */
-function pauseCard(){
-  g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H);
-  R.text(g, "PAUSED", W / 2, 60, P.gold, {align: "center", scale: 2, shadow: P.ink});
-  R.text(g, "Tap or press P to play", W / 2, 84, P.cream, {align: "center"});
-  R.text(g, "LETTERS ON BRICKS", W / 2, 110, P.pink, {align: "center"});
-  for (var i = 0; i < KEY.length; i++){ var col = i % 2, row = i >> 1, x = 14 + col * 72, y = 124 + row * 12, hx = CORE.hsl([0, 30, 60, 90, 120, 180, 210, 240, 270, 300, 330][i], 88, i === 2 || i === 3 ? 55 : 50);
-    g.fillStyle = hx; g.fillRect(x, y - 1, 9, 9); R.text(g, KEY[i][0], x + 5, y, inkOn(hx), {align: "center"}); R.text(g, KEY[i][1], x + 13, y, P.cream); }
-}
+/* pause: the game waits under the pause menu (a page element over the stage: Resume, help, the letter key, Quit) */
+function pauseCard(){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); }
 
 /* ---------- page ---------- */
 var PAUSE_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="3" width="4" height="14" rx="1" fill="currentColor"/><rect x="12" y="3" width="4" height="14" rx="1" fill="currentColor"/></svg>';
 var PLAY_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 3 L17 10 L5 17 Z" fill="currentColor"/></svg>';
 function setPaused(b){
   if (state !== "play" || !G || G.sub === "end") b = false;
-  if (paused === b) return; paused = b; var pz = document.getElementById("pz");
+  if (paused === b) return; paused = b; var pz = document.getElementById("pz"), mn = document.getElementById("menu");
   if (pz){ pz.setAttribute("aria-pressed", String(b)); pz.setAttribute("aria-label", b ? "Resume" : "Pause"); pz.innerHTML = b ? PLAY_SVG : PAUSE_SVG; }
-  if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); }
-  else { R.session.on(); AFX.musicStart("prism"); say("Playing."); }
+  if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
+  if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); AFX.musicStart("prism"); say("Playing."); if (state === "play") cv.focus({preventScroll: true}); }
 }
-function tap(){
+/* the pause menu: everything that used to sit around the screen */
+function menuHTML(){
+  return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
+    '<button class="btn primary" id="resume">▶ Resume</button>' +
+    '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the paddle follows it from above. Tap down there to launch, or wait for the countdown. Taps higher up do nothing.' :
+      'Move the mouse or press <kbd>←</kbd> <kbd>→</kbd> (<kbd>A</kbd> <kbd>D</kbd>) to steer. Click or <kbd>Space</kbd> to launch, or wait for the countdown.') + ' <kbd>P</kbd> pauses.</p>' +
+    '<p class="rg-keys">Catch the capsules that fit the rule at the top; let the others fall.</p>' +
+    '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on bricks</label></div>' + keyHTML() +
+    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+}
+/* taps: on the title screen anywhere starts; in a game only the control zone (or Space) launches, never pauses or quits */
+function tapAt(i){
   R.unlock();
   if (state === "title"){ start(); return; }
-  if (state !== "play") return;
-  if (paused){ setPaused(false); return; }
+  if (state !== "play" || paused || !G) return;
+  if (!i.zone && !i.mouse && !i.key) return;
   if (G.sub === "intro" || G.sub === "serve") launch();
 }
+/* lifting the thumb after steering also launches a waiting ball (not the round's rule card, which needs a real tap) */
+function releaseAt(i){ if (state === "play" && !paused && G && G.sub === "serve" && i.zone && G.t > .35) launch(); }
+function tap(){ tapAt({tap: true, zone: true, key: true}); }
 function start(){
-  R.unlock(); R.sfx("start"); state = "play"; paused = false; inp.active = true;
+  R.unlock(); R.sfx("start"); state = "play"; paused = false; inp.active = true; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
-  panelPlay(); newGame(); AFX.musicStart("prism"); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
+  panelPlay(); newGame(); R.play(true); AFX.musicStart("prism"); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
 }
-function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
+function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; } document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
 function sndBtns(){
   var on = AFX.soundOn(), mu = AFX.musicOn();
   return '<button class="iconbtn" id="snd" aria-pressed="' + on + '" aria-label="Sound effects" title="Sound ' + (on ? "on" : "off") + '"><span aria-hidden="true">' + (on ? "🔊" : "🔇") + '</span></button>' +
@@ -548,19 +564,21 @@ function panelTitle(){
     '<p class="intro">Each round has a rule, like <b>“Break the warm colors.”</b> Every brick you break drops a capsule. <b>Catch</b> the capsules that fit the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on bricks (a letter for each color family)</label>' +
     '<label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + keyHTML() +
-    '<p class="rg-keys">Slide a finger or move the mouse to steer. Tap or <kbd>Space</kbd> to launch. Keys: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, <kbd>P</kbd> to pause.</p>';
+    '<p class="rg-keys">On a phone the game fills the screen: slide your thumb in the <b>lower part</b> to steer (the paddle stays above your thumb) and tap there to launch; taps higher up do nothing. Mouse: move to steer, click to launch. Keys: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, <kbd>Space</kbd> to launch, <kbd>P</kbd> to pause. The ball also goes by itself after a countdown.</p>';
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
-  document.getElementById("panel").innerHTML = '<p class="rg-note" id="note" aria-hidden="true"></p><div class="rg-play"><p class="rg-keys">Slide or <kbd>←</kbd> <kbd>→</kbd> to steer · Tap or <kbd>Space</kbd> to launch · <kbd>P</kbd> pause</p><button class="btn small" id="quit">Quit to title</button></div>';
+  /* while playing the panel is folded away (retro.css, play mode); help and Quit live in the pause menu */
+  document.getElementById("panel").innerHTML = '<p class="rg-note" id="note" aria-hidden="true"></p>';
 }
 /* scanlines are off in contrast rounds, so the background is judged as it really is */
-function sizeCrt(){ var c = scr && scr.querySelector(".crt"); if (!c) return; c.style.width = cv.style.width; c.style.height = cv.style.height;
+function sizeCrt(){ var c = scr && scr.querySelector(".crt"); if (!c) return;
   scr.classList.toggle("crt-on", crtOn() && !(state === "play" && G && G.rule && G.rule.kind === "contrast")); }
 
 /* ---------- results: score, what you caught for each rule, what you learned ---------- */
 function results(){
-  state = "res"; paused = false; AFX.musicStop(); R.session.off();
+  state = "res"; paused = false; AFX.musicStop(); R.session.off(); R.play(false);
+  var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
   var entry = G.score > 0 ? AFX.add(st, key, G.score) : null; ICA.save();
   /* the grade: right capsules caught, against every right capsule plus every wrong one caught */
@@ -614,18 +632,21 @@ function mount(){
   app = document.getElementById("app");
   app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">COLOR MATCH</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Color Match game screen. The rule for each round is read out. Break bricks, catch the capsules that fit the rule and let the others fall. Arrow keys move, Space launches." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div></div></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Color Match game screen. The rule for each round is read out. Break bricks, catch the capsules that fit the rule and let the others fall. Arrow keys move, Space launches." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
   cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live");
   var cab = document.getElementById("cab");
-  screen = R.Screen(cv, W, H, {box: scr, maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
+  thumb = R.Pad(scr, cv, "Slide here to steer");
+  screen = R.Screen(cv, W, H, {box: scr, thumb: 120, overlays: [scr.querySelector(".crt")], onFit: function(){ thumb.fit(); },
+    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
   g = screen.ctx; sprites();
-  inp = R.Input(scr, screen, {onTap: tap, onKey: function(k){
+  /* the control zone starts a little above the paddle's row of play (screen y 144 of 240): the bricks and the field above never take a touch */
+  inp = R.Input(scr, screen, {zone: .6, onTap: tapAt, onRelease: releaseAt, onKey: function(k){
     if (k === " " || k === "Spacebar" || (k === "Enter" && document.activeElement === cv)){ if (document.activeElement && document.activeElement.tagName === "BUTTON" && document.activeElement !== cv) return false; tap(); return true; }
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     return false; }});
-  loop = R.Loop(step, draw); loop.start();
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G) thumb.set((G.padX + G.padW / 2) / W); }); loop.start();
   panelTitle(); sizeCrt();
   root.addEventListener("resize", sizeCrt); if (root.ResizeObserver) new ResizeObserver(sizeCrt).observe(scr);
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
@@ -640,10 +661,11 @@ function mount(){
     if (e.target.closest("#again")){ start(); return; }
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
     if (e.target.closest("#pz")){ setPaused(!paused); return; }
+    if (e.target.closest("#resume")){ setPaused(false); return; }
     if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); R.sfx("tick"); if (AFX.soundOn() && state === "play" && !paused) AFX.musicStart("prism"); return; }
     if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) AFX.musicStart("prism"); return; }
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
-    if ((t = e.target.closest("#back"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
+    if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
   app.addEventListener("change", function(e){
     if (e.target.id === "optsh"){ cfg().shapes = e.target.checked; ICA.save(); if (G) G.banner = null; }

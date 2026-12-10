@@ -1,10 +1,13 @@
 /* IT CHICK Academy · Retro arcade shell (Dec 2026). Shared by the retro games in the Arcade (Color Match first).
    What it gives a game:
-     Retro.Screen   a low-res canvas (e.g. 160 x 240) scaled up by whole device pixels, so every pixel stays crisp
+     Retro.Screen   a low-res canvas (e.g. 160 x 240) shown as large as the space allows, every pixel kept crisp
+     Retro.play     play mode: the page chrome folds away and the stage fills the phone (html.rg-playing in retro.css)
+     Retro.Pad      the thumb strip under the screen on phones
      Retro.text     a small bitmap font drawn in code (5 x 7 capitals, lowercase with descenders), cached per string
      Retro.sprite   pixel sprites from strings, one character per pixel; Retro.mugi() and Retro.chick() reuse ChickPix
      Retro.sfx      chiptune effects made with the Web Audio API through ArcadeFX (same switch and volume as the Arcade)
-     Retro.Input    drag or slide (touch), mouse, and keys (arrows or A/D, Space, P); a tap is a launch
+     Retro.Input    a thumb sliding in the lower control zone (relative), mouse, and keys (arrows or A/D, Space, P);
+                    touches in the field above do nothing, so a stray tap can't launch, pause or quit
      Retro.Loop     one requestAnimationFrame loop with a fixed time step; it stops when the tab is hidden
      Retro.session  the Arcade's play timer for the "take a break?" card (same sessionStorage key as arcade/index.html)
    Nothing here allocates per frame except the text cache, which only grows when a new string appears. */
@@ -101,49 +104,107 @@ R.sprite = function(rows, pal){
 /* Mugi and the IT Chick, exactly as Chick Code draws them (shared/chickpix.js) */
 R.sprites = function(){ return root.ChickPix ? root.ChickPix.sprites() : {}; };
 
-/* ---------- the screen: a low-res canvas, scaled by a whole number of device pixels ---------- */
+/* ---------- play mode: while a game runs, the page becomes the game ----------
+   Retro.play(true) sets html.rg-playing (retro.css): the site header, help text and panels hide, the bar slims down to
+   pause and sound, the stage fills the rest of the screen, and the browser can't scroll, zoom or pull-to-refresh.
+   Retro.play(false) gives the page back (it scrolls normally on the title and results screens). */
+var SCREENS = [], tmBound = false;
+R.playing = function(){ return document.documentElement.classList.contains("rg-playing"); };
+R.coarse = function(){ return !!(root.matchMedia && root.matchMedia("(pointer: coarse)").matches); };
+R.play = function(on){
+  document.documentElement.classList.toggle("rg-playing", !!on);
+  if (!tmBound){ tmBound = true;
+    /* belt and braces for browsers that ignore touch-action / overscroll-behavior (older iOS Safari) */
+    document.addEventListener("touchmove", function(e){ if (R.playing() && !(e.target.closest && e.target.closest(".rg-menu"))) e.preventDefault(); }, {passive: false});
+    document.addEventListener("contextmenu", function(e){ if (R.playing() && e.target.closest && e.target.closest(".rg-scr") && !e.target.closest(".rg-menu")) e.preventDefault(); });
+  }
+  if (on) root.scrollTo(0, 0);
+  SCREENS.forEach(function(S){ S.fit(); });
+};
+
+/* ---------- the screen: a low-res canvas, shown as large as the space allows ----------
+   The game draws on a small offscreen canvas (S.ctx, w x h). S.present() copies it to the visible canvas scaled up by a
+   whole number k with no smoothing, so every pixel stays a crisp square. When the best fit is close to a whole number of
+   device pixels it is used exactly; otherwise (a phone 5.15x wide, a laptop 3.6x tall) the canvas fills the space and
+   the browser shrinks the k-times copy by less than one step, which keeps edges sharp without uneven pixel columns.
+   opt: box (element to fit in), maxH() (height limit when not playing), thumb (CSS px kept free under the screen for a
+   thumb on touch screens while playing), overlays (elements laid exactly over the canvas), onFit(S). */
 R.Screen = function(canvas, w, h, opt){
-  opt = opt || {}; var S = {canvas: canvas, w: w, h: h, scale: 1};
-  canvas.width = w; canvas.height = h; var g = canvas.getContext("2d", {alpha: false}); g.imageSmoothingEnabled = false; S.ctx = g;
+  opt = opt || {}; var S = {canvas: canvas, w: w, h: h, scale: 1, k: 1};
+  var lo = document.createElement("canvas"); lo.width = w; lo.height = h;
+  var g = lo.getContext("2d", {alpha: false}); g.imageSmoothingEnabled = false; S.ctx = g; S.lo = lo;
+  var out = canvas.getContext("2d", {alpha: false});
   S.fit = function(){
-    var box = opt.box || canvas.parentNode, dpr = root.devicePixelRatio || 1;
-    var aw = box.clientWidth, ah = Math.max(200, (opt.maxH ? opt.maxH() : root.innerHeight));
-    var s = Math.max(1, Math.floor(Math.min(aw * dpr / w, ah * dpr / h)));
-    if (s * w / dpr > aw + .5) s = Math.max(1, s - 1);
-    S.scale = s / dpr; canvas.style.width = (w * s / dpr) + "px"; canvas.style.height = (h * s / dpr) + "px";
+    var box = opt.box || canvas.parentNode, dpr = root.devicePixelRatio || 1, aw = box.clientWidth, ah;
+    if (!aw) return;
+    if (R.playing()){
+      var th = R.coarse() && box.clientHeight > box.clientWidth * .9 ? (opt.thumb == null ? 120 : opt.thumb) : 0;
+      ah = box.clientHeight - th; if (ah < h) ah = box.clientHeight;
+    } else ah = Math.max(200, opt.maxH ? opt.maxH() : root.innerHeight);
+    var fit = Math.min(aw * dpr / w, ah * dpr / h), fl = Math.floor(fit);
+    var s = fit < 2 || fit - fl < .12 ? Math.max(1, fl) : fit, k = Math.min(8, Math.max(1, Math.ceil(s - 1e-6)));
+    if (canvas.width !== w * k || canvas.height !== h * k){ canvas.width = w * k; canvas.height = h * k; }
+    S.k = k; S.scale = s / dpr;
+    canvas.style.width = (w * s / dpr) + "px"; canvas.style.height = (h * s / dpr) + "px";
+    (opt.overlays || []).forEach(function(o){ if (!o) return; o.style.left = canvas.offsetLeft + "px"; o.style.top = canvas.offsetTop + "px"; o.style.width = canvas.style.width; o.style.height = canvas.style.height; });
+    S.present(); if (opt.onFit) opt.onFit(S);
   };
+  S.present = function(){ out.imageSmoothingEnabled = false; out.drawImage(lo, 0, 0, w * S.k, h * S.k); };
   /* client (CSS px) point to screen pixels */
   S.toScreen = function(cx, cy){ var r = canvas.getBoundingClientRect(); return {x: (cx - r.left) * w / r.width, y: (cy - r.top) * h / r.height}; };
   var ro = root.ResizeObserver ? new ResizeObserver(function(){ S.fit(); }) : null;
   if (ro) ro.observe(opt.box || canvas.parentNode); root.addEventListener("resize", S.fit);
-  S.fit(); return S;
+  SCREENS.push(S); S.fit(); return S;
+};
+
+/* ---------- the thumb pad: the strip under the screen on a phone, where the thumb slides ----------
+   It only shows the way (a rail and a knob that follows the paddle); the stage itself takes the touches. */
+R.Pad = function(stage, canvas, label){
+  var el = document.createElement("div"); el.className = "rg-pad"; el.setAttribute("aria-hidden", "true");
+  el.innerHTML = '<span class="rail"></span><span class="knob"></span><span class="lbl"></span>';
+  el.querySelector(".lbl").textContent = label || "Slide here to steer";
+  stage.appendChild(el);
+  var knob = el.querySelector(".knob"), rail = el.querySelector(".rail"), L = 0, Wd = 0, last = -1;
+  return {el: el,
+    fit: function(){ L = canvas.offsetLeft; Wd = canvas.offsetWidth; rail.style.left = L + "px"; rail.style.width = Wd + "px"; last = -1; },
+    set: function(f){ var x = Math.round(L + f * Wd); if (x === last) return; last = x; knob.style.transform = "translateX(" + x + "px)"; }};
 };
 
 /* ---------- input ---------- */
-/* el: the element that takes drags (usually the stage around the canvas). Keys work while no dialog or text field has focus.
+/* el: the stage around the canvas. Keys work while no dialog or text field has focus.
+   Touch: the CONTROL ZONE is everything below o.zone (a fraction of the canvas height, default .6) across the whole stage,
+   including the thumb pad under the canvas. A finger that lands there steers by relative drag (the thumb never has to
+   cover the paddle). A finger that lands higher up, in the field, does nothing at all.
+   Mouse: the paddle follows the pointer anywhere over the stage.
    state: left / right (held), dx (relative drag since the last read, in screen pixels), aimX (mouse position, screen px or null).
-   o.onTap(), o.onKey(key) -> return true to swallow the key. */
+   o.onTap(info), o.onRelease(info) (a drag that ends), info = {zone, mouse, key, tap, dur}; o.onKey(key) -> true swallows it. */
 R.Input = function(el, screen, o){
-  var I = {left: false, right: false, dx: 0, aimX: null, active: true}, down = null;
-  var SENS = 1.25;   /* a finger slide moves the paddle a little further than the finger, so a thumb never runs out of room */
+  o = o || {};
+  var I = {left: false, right: false, dx: 0, aimX: null, active: true, zone: o.zone == null ? .6 : o.zone}, down = null;
+  var SENS = o.sens || 1.25;   /* a finger slide moves the paddle a little further than the finger, so a thumb never runs out of room */
   function sx(e){ return screen.toScreen(e.clientX, e.clientY).x; }
+  I.inZone = function(cy){ var r = screen.canvas.getBoundingClientRect(); return cy >= r.top + r.height * I.zone; };
+  function skip(e){ return e.target && e.target.closest && e.target.closest("button, a, input, select, textarea, label, .rg-menu"); }
   el.addEventListener("pointerdown", function(e){
-    if (!I.active) return; if (e.button > 0) return;
-    down = {id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), last: e.clientX, moved: 0, mouse: e.pointerType === "mouse"};
-    try { el.setPointerCapture(e.pointerId); } catch(x){}
-    if (down.mouse) I.aimX = sx(e);
+    if (!I.active || e.button > 0 || skip(e)) return;
+    var mouse = e.pointerType === "mouse";
+    if (down && !down.mouse && !mouse) return;   /* first finger wins; a second one (a palm, the other thumb) is ignored */
+    down = {id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), last: e.clientX, moved: 0, mouse: mouse, zone: mouse || I.inZone(e.clientY)};
+    if (down.zone){ try { el.setPointerCapture(e.pointerId); } catch(x){} }
+    if (mouse) I.aimX = sx(e);
   });
   el.addEventListener("pointermove", function(e){
     if (!I.active) return;
-    if (e.pointerType === "mouse"){ I.aimX = sx(e); if (down) down.moved += Math.abs(e.clientX - down.last); if (down) down.last = e.clientX; return; }
-    if (!down || down.id !== e.pointerId) return;
+    if (e.pointerType === "mouse"){ I.aimX = sx(e); if (down){ down.moved += Math.abs(e.clientX - down.last); down.last = e.clientX; } return; }
+    if (!down || down.id !== e.pointerId || !down.zone) return;
     var r = screen.canvas.getBoundingClientRect(), d = e.clientX - down.last; down.last = e.clientX; down.moved += Math.abs(d);
     I.dx += d * screen.w / r.width * SENS; e.preventDefault();
   }, {passive: false});
-  function up(e){ if (!down || down.id !== e.pointerId) return; var dn = down; down = null;
-    var dist = Math.abs(e.clientX - dn.x) + Math.abs(e.clientY - dn.y);
-    if (I.active && dist < 12 && performance.now() - dn.t < 450 && o.onTap) o.onTap(); }
-  el.addEventListener("pointerup", up); el.addEventListener("pointercancel", function(){ down = null; });
+  function up(e){ if (!down || down.id !== e.pointerId) return; var dn = down; down = null; if (!I.active) return;
+    var dist = Math.abs(e.clientX - dn.x) + Math.abs(e.clientY - dn.y), dur = performance.now() - dn.t;
+    var info = {zone: dn.zone, mouse: dn.mouse, key: false, tap: dist < 12 && dur < 450, dur: dur};
+    if (info.tap){ if (o.onTap) o.onTap(info); } else if (dn.zone && o.onRelease) o.onRelease(info); }
+  el.addEventListener("pointerup", up); el.addEventListener("pointercancel", function(e){ if (down && down.id === e.pointerId) down = null; });
   el.addEventListener("pointerleave", function(e){ if (e.pointerType === "mouse") I.aimX = null; });
   function typing(t){ return t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable); }
   function blocked(){ return !I.active || document.querySelector("dialog[open]") || document.getElementById("sheetbg"); }
