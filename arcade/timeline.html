@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Which Came First? · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Which Came First?: a retro timeline game. Events fall one at a time with no date; drop each into its place in time. Decks from the site's courses, from cuneiform to the web.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=208">
+<link rel="stylesheet" href="retro.css?v=3">
+<style>
+/* Which Came First?'s own bits on top of the retro shell (retro.css): the DROP button and the rows on the results */
+.tl-drop{display:none}
+html.rg-playing .tl-drop:not([hidden]){display:grid;place-items:center;position:absolute;z-index:2;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));
+  width:92px;height:92px;border-radius:50%;border:3px solid #ffd65c;background:#3b2419;color:#ffd65c;font-family:var(--px);font-weight:700;font-size:17px;letter-spacing:.08em;
+  box-shadow:0 5px 0 #8c5c3e;touch-action:none;-webkit-tap-highlight-color:transparent;cursor:pointer;-webkit-user-select:none;user-select:none}
+html.rg-playing .tl-drop:active{transform:translateY(3px);box-shadow:0 2px 0 #8c5c3e}
+html.rg-playing .tl-drop:focus-visible{outline:3px solid #fffcf0;outline-offset:3px}
+/* phones only: with a mouse or on a wide screen, Space or a click drops */
+@media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .tl-drop:not([hidden]){display:none}}
+.tl-rows{gap:10px}
+.tl-row h4{margin:0 0 4px;font-family:var(--px);font-size:11px;font-weight:400;letter-spacing:.06em;color:var(--rg-soft)}
+.tl-row ol{list-style:none;margin:0;padding:0;display:grid;gap:4px;border-left:3px solid var(--rg-line);padding-left:8px}
+.tl-row li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:.92em}
+.tl-row .tl-y{font-family:var(--px);font-size:11px;font-weight:400;color:var(--rg-gY)}
+.tl-row .tl-t{min-width:0;overflow-wrap:anywhere}
+.tl-row .tl-src{font-size:.82em;color:var(--rg-soft);font-weight:400;white-space:nowrap}
+.tl-row .ok,.tl-row .no,.tl-row .tl-an{font-family:var(--px);font-size:11px;white-space:nowrap}
+.tl-row .ok{color:var(--rg-gG)}
+.tl-row .no{color:var(--rg-gR)}
+.tl-row .tl-an{color:var(--rg-soft)}
+.rg-learn i{font-style:normal;font-weight:700}
+/* phones: the date stays on the same line as its own event (narrower column); the result moves under the title */
+@media (max-width:420px){.tl-row li{grid-template-columns:72px minmax(0,1fr);row-gap:0;padding-top:4px}.tl-row li>span:last-child{grid-column:2}}
+/* after a touch, the canvas keeps focus for the keyboard but shows no ring (a keyboard user still sees it) */
+@media (pointer:coarse){#cv:focus-visible{outline:none}}
+</style>
+<script src="../shared/engine.js?v=208"></script>
+<script src="../shared/chipmusic.js?v=2"></script>
+<script src="../shared/arcadefx.js?v=208"></script>
+<script src="../shared/chickpix.js?v=1"></script>
+<script src="retro.js?v=4"></script>
+<script src="../data/arcade-timeline.js?v=208"></script>
+<script src="timeline.js?v=2"></script>
+</head>
+<body>
+<main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
+<noscript><p style="padding:16px">Which Came First? needs JavaScript to run.</p></noscript>
+<script>
+/* Which Came First?: a Tetris-style timeline game (arcade/timeline.js on the retro shell, arcade/retro.js). */
+ICA.base = "../";
+ICA.topbar("Which Came First?");
+ICA.applySettings && ICA.applySettings();
+WhichFirst.mount();
+</script>
+</body>
+</html>

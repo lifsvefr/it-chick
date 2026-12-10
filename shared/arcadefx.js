@@ -136,6 +136,8 @@ AFX.MUGI = {practice:10, blitz:99999, survival:99999, today:9999, sprint:9999, m
 AFX.MUGI["color.relaxed"] = 99999; AFX.MUGI["color.timed"] = 99999; AFX.MUGI["color.endless"] = 99999;
 /* Bug Hunt (arcade/bug.html): Normal, Time Attack, Endless */
 AFX.MUGI["bug.normal"] = 99999; AFX.MUGI["bug.timeattack"] = 99999; AFX.MUGI["bug.endless"] = 99999;
+/* Which Came First? (arcade/timeline.html): Normal, Time Attack, Endless */
+AFX.MUGI["timeline.normal"] = 99999; AFX.MUGI["timeline.timeattack"] = 99999; AFX.MUGI["timeline.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };
