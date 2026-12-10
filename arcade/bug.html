@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Bug Hunt · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Bug Hunt: a retro invaders game. Each wave is a tiny program with one broken line. Compare what it should show with what it shows, then shoot the bug.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=207">
+<link rel="stylesheet" href="retro.css?v=3">
+<style>
+/* Bug Hunt's own bits on top of the retro shell (retro.css): the FIRE button and the waves list on the results */
+.bh-fire{display:none}
+html.rg-playing .bh-fire:not([hidden]){display:grid;place-items:center;position:absolute;z-index:2;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));
+  width:92px;height:92px;border-radius:50%;border:3px solid #ffd65c;background:#3b2419;color:#ffd65c;font-family:var(--px);font-weight:700;font-size:17px;letter-spacing:.08em;
+  box-shadow:0 5px 0 #8c5c3e;touch-action:none;-webkit-tap-highlight-color:transparent;cursor:pointer;-webkit-user-select:none;user-select:none}
+html.rg-playing .bh-fire:active{transform:translateY(3px);box-shadow:0 2px 0 #8c5c3e}
+html.rg-playing .bh-fire:focus-visible{outline:3px solid #fffcf0;outline-offset:3px}
+/* phones only: with a mouse or on a wide screen, Space or a click fires */
+@media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .bh-fire:not([hidden]){display:none}}
+.rg-rule .bh-lang{width:auto;min-width:30px;height:20px;padding:0 3px;font-size:9px;letter-spacing:.02em}
+.rg-rules .rg-rule{grid-template-columns:auto minmax(0,1fr) auto}
+.bh-fix{display:grid;font-family:var(--mono);font-size:.84em;color:var(--rg-soft);overflow-wrap:anywhere;font-variant-ligatures:none}
+.bh-fix b{font-weight:700;color:var(--rg-ink)}
+.rg-learn li{font-variant-ligatures:none}
+.bh-fix s{text-decoration-thickness:2px}
+.bh-fix .bh-ind{font-style:normal;color:var(--rg-gT);letter-spacing:.1em}
+.bh-fix em{font-family:var(--px);font-style:normal;font-size:11px;color:var(--rg-gT);white-space:nowrap}
+</style>
+<script src="../shared/engine.js?v=207"></script>
+<script src="../shared/chipmusic.js?v=2"></script>
+<script src="../shared/arcadefx.js?v=207"></script>
+<script src="../shared/chickpix.js?v=1"></script>
+<script src="retro.js?v=4"></script>
+<script src="bughunt.js?v=2"></script>
+</head>
+<body>
+<main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
+<noscript><p style="padding:16px">Bug Hunt needs JavaScript to run.</p></noscript>
+<script>
+/* Bug Hunt: a Space Invaders-style debugging game (arcade/bughunt.js on the retro shell, arcade/retro.js). */
+ICA.base = "../";
+ICA.topbar("Bug Hunt");
+ICA.applySettings && ICA.applySettings();
+BugHunt.mount();
+</script>
+</body>
+</html>

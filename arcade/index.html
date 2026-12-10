@@ -22,14 +22,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=206">
-<script src="../shared/catalog.js?v=206"></script>
-<script src="../shared/engine.js?v=206"></script>
-<script src="../shared/kanjilab.js?v=206"></script>
+<link rel="stylesheet" href="../shared/style.css?v=207">
+<script src="../shared/catalog.js?v=207"></script>
+<script src="../shared/engine.js?v=207"></script>
+<script src="../shared/kanjilab.js?v=207"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=205"></script>
-<script src="../shared/arcadefx.js?v=206"></script>
+<script src="../shared/arcadefx.js?v=207"></script>
 <style>
 /* ---------- landing: two 2×2 grids of game cards ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -85,17 +85,20 @@
 .today .go{grid-row:1 / span 3;grid-column:2;font-family:var(--pixel);font-weight:700;font-size:14px;background:var(--gold);color:var(--bg);padding:10px 12px;box-shadow:0 4px 0 color-mix(in srgb,var(--gold) 55%,#000)}
 .today:hover .go,.today:focus-visible .go{filter:brightness(1.12)}
 .today:active{transform:translateY(2px)}
-.gc{--glow:var(--mR);-webkit-user-select:none;user-select:none;position:relative;display:grid;grid-template-rows:auto auto auto 1fr;text-align:left;padding:0 0 8px;overflow:hidden;border-radius:14px 14px 10px 10px;border:0;background:var(--cab);color:var(--cabInk);font:inherit;cursor:pointer;text-decoration:none;box-shadow:0 5px 0 var(--cabDk);transition:transform .08s,box-shadow .08s;min-width:0;-webkit-tap-highlight-color:transparent}
+.gc{--glow:var(--mR);-webkit-user-select:none;user-select:none;position:relative;display:grid;grid-template-rows:auto auto 1fr auto;text-align:left;padding:0 0 6px;overflow:hidden;border-radius:14px 14px 10px 10px;border:0;background:var(--cab);color:var(--cabInk);font:inherit;cursor:pointer;text-decoration:none;box-shadow:0 5px 0 var(--cabDk);transition:transform .08s,box-shadow .08s;min-width:0;-webkit-tap-highlight-color:transparent}
 .gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 7px 0 var(--cabDk)}
 .gc:active{transform:translateY(3px);box-shadow:0 2px 0 var(--cabDk)}
 .gc:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
 .gc .mq{margin:6px 6px 0;padding:5px 4px;text-align:center;font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--mInk);background:var(--glow);box-shadow:0 0 12px color-mix(in srgb,var(--glow) 55%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative;display:block;margin:5px 6px 0;height:72px;background:var(--scr2);overflow:hidden;border:0}
 .gc .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--scan) 0 1px,transparent 1px 3px);pointer-events:none}
-.gc .hs{margin:6px 8px 0;font-family:var(--pixel);font-size:10.5px;line-height:1.35;color:var(--cabSoft);display:grid;letter-spacing:.03em}
-.gc .hs em{font-style:normal;color:var(--cabInk);font-weight:700;overflow-wrap:anywhere}
-.gc .sub{font-size:.74em;color:var(--cabSoft);padding:3px 8px 0;line-height:1.3}
-.gc .sub b{color:var(--cabInk);font-family:var(--mono);font-weight:600}
+/* caption: one short line; the score plate under it is the same height on every card, so the grid stays even */
+.gc .sub{font-size:.8em;color:var(--cabSoft);padding:6px 8px 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gc .hi{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin:6px 6px 0;padding:0 6px;height:20px;background:var(--cabDk);border-radius:3px;font-family:var(--pixel);font-size:11px;line-height:1;letter-spacing:.05em;color:var(--cabInk);white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
+.gc .hi i{font-style:normal;color:var(--cabSoft)}
+.gc .hi b{font-weight:700}
+.gc .hi .nw{font-weight:700;color:var(--mInk);background:var(--glow);padding:2px 5px 1px;margin-right:-3px;border-radius:2px}
+.gc .hi .fp{color:var(--cabSoft)}
 .gc .pl{display:none}
 .a1{--glow:var(--mR);--ink2:var(--gR)}.a2{--glow:var(--mT);--ink2:var(--gT)}.a3{--glow:var(--mY);--ink2:var(--gY)}.a4{--glow:var(--mG);--ink2:var(--gG)}
 .gc svg .A{fill:var(--acc)} .gc svg .P{fill:var(--panel)} .gc svg .K{fill:var(--ink)} .gc svg .G{fill:var(--gold)} .gc svg .R{fill:var(--rose)}
@@ -141,6 +144,8 @@
 /* results */
 .res{justify-items:center;text-align:center;min-height:0}
 .res .rt{font-family:var(--pixel);font-size:13px;letter-spacing:.08em;color:var(--soft)}
+.endl{font-family:var(--pixel);font-weight:700;font-size:26px;letter-spacing:.06em;color:var(--gT);text-shadow:var(--glowT)}
+.endl.out{color:var(--gR);text-shadow:var(--glowP)}
 .newhi{font-family:var(--pixel);font-weight:700;font-size:20px;color:var(--gY);text-shadow:var(--glowY);animation:blink .8s steps(1) infinite}
 .newhi.clean{color:var(--gG);text-shadow:var(--glowG,0 0 8px currentColor);animation:none}
 .grow{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}
@@ -351,35 +356,32 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .brk img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;flex:none}
 .brk p{margin:0;flex:1;min-width:180px;font-size:.92em}
 .brk .btn{min-height:44px;margin-left:auto}
-/* Coding and Expression: one card each, side by side (Dec 2026), so the hub stays within two phone screens */
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+/* Coding (two cards) and Expression (one card) share one row of the same grid as the other games (Dec 2026) */
+.duo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end}
+.duo>section{grid-column:span 2;min-width:0}
 .duo .sh{flex-wrap:wrap;row-gap:0}
 .duo .sh .small{font-size:.78em}
-.duo .games.one{grid-template-columns:minmax(0,1fr)}
-@media (min-width:600px){.duo .games.one .gc{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto 1fr}}
+.duo .games{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:600px){.games{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
 @media (max-width:599px){
   .arc{gap:12px}
   #topics,.sh .gtog{min-height:44px}
   .games{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  .gc{border-radius:12px 12px 9px 9px;padding-bottom:7px;grid-template-rows:auto auto 1fr}
+  .gc{border-radius:12px 12px 9px 9px;padding-bottom:5px}
   .gc .mq{white-space:normal;font-size:10px;line-height:1.25;min-height:calc(2.5em + 8px);display:grid;place-items:center;padding:4px 3px;margin:5px 5px 0;text-wrap:balance}
-  .gc .art{height:48px;margin:4px 5px 0}
-  .gc .hs{display:none}
-  .gc .sub{font-size:.7em;line-height:1.3;padding:5px 6px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-  .duo .games.one .gc{grid-column:auto!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto 1fr!important}
-  .duo .games.one .gc .art{grid-row:auto!important;height:48px!important;min-height:0!important;margin:4px 5px 0!important}
-  .duo .games.one .gc .mq{min-height:0!important;justify-items:center!important;margin-left:5px!important}
-  .duo .games.one .gc .sub{font-size:.7em!important;-webkit-line-clamp:2!important}
+  .gc .art{height:46px;margin:4px 5px 0}
+  .gc .sub{font-size:.72em;padding:4px 6px 0}
+  .gc .hi{margin:4px 5px 0;padding:0 5px;height:18px;font-size:10px;gap:4px}
+  .duo .exp .sh .small{display:none}
+  .duo{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .duo>.exp{grid-column:span 1}
+  .duo .exp .games{grid-template-columns:minmax(0,1fr)}
+  .duo .sh{margin-bottom:4px;line-height:1.2}
   .duo .sh h2{font-size:1em}
   .duo .sh .small{font-size:.7em}
-  .duo{gap:8px}
-  .duo .sh{margin-bottom:4px;line-height:1.2}
-  .games.one .gc{grid-column:1 / -1;grid-template-columns:minmax(0,118px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:4px}
-  .games.one .gc .art{grid-row:1 / span 2;height:auto;min-height:64px;margin:5px 0 0 5px}
-  .games.one .gc .mq{min-height:0;justify-items:start;margin-left:6px}
-  .games.one .gc .sub{font-size:.8em}
 }
+@media (max-width:380px){.gc .sub{font-size:.68em;padding-inline:5px}}
 </style>
 </head>
 <body>
@@ -464,6 +466,7 @@ function hit(ok, el, streak, pts){
 /* ---------- game cards (inline art) ---------- */
 var ART = {
   color:'<g shape-rendering="crispEdges" style="stroke:#3b2419;stroke-width:1.5"><rect x="13" y="7" width="20" height="9" style="fill:#e0583a"/><rect x="36" y="7" width="20" height="9" style="fill:#f28434"/><rect x="64" y="7" width="20" height="9" style="fill:#5a8fd6"/><rect x="87" y="7" width="20" height="9" style="fill:#ffd65c"/><rect x="13" y="19" width="20" height="9" style="fill:#8d8079"/><rect x="36" y="19" width="20" height="9" style="fill:#3c8d93"/><rect x="64" y="19" width="20" height="9" style="fill:#a05a9c"/><rect x="87" y="19" width="20" height="9" style="fill:#7fb069"/><rect x="44" y="58" width="32" height="6" style="fill:#8c5c3e"/></g><g class="mv idle"><rect x="70" y="38" width="7" height="7" rx="2" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M66 47 l-6 6 M62 45 l-6 3" style="fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round"/></g>',
+  bug:'<g shape-rendering="crispEdges"><rect x="14" y="7" width="40" height="5" class="A"/><rect x="58" y="7" width="22" height="5" class="A" style="opacity:.55"/><rect x="14" y="17" width="26" height="5" class="A" style="opacity:.55"/><rect x="44" y="17" width="48" height="5" class="R"/><rect x="14" y="27" width="52" height="5" class="A"/><rect x="70" y="27" width="16" height="5" class="A" style="opacity:.55"/></g><g class="idle" shape-rendering="crispEdges"><path d="M95 13h3v2h2v-2h3v3h2v3h-2v2h3v3h-3v-2h-2v2h-3v-2h-2v2h-3v-3h3v-2h-2v-3h2z" class="R"/><rect x="97" y="17" width="2" height="2" class="P"/><rect x="101" y="17" width="2" height="2" class="P"/></g><path d="M60 38 V54" class="S" style="stroke:var(--gold);stroke-width:2;stroke-dasharray:3 3"/><g class="mv" shape-rendering="crispEdges"><path d="M57 54h6v3h3v3h4v6h-20v-6h4v-3h3z" class="K"/><rect x="59" y="58" width="2" height="2" class="G"/></g>',
   chick:'<path d="M24 20 L11 34 L24 48" class="S"/><path d="M96 20 L109 34 L96 48" class="S"/><path d="M60 21 v-7 M55 22 l-3 -5" style="fill:none;stroke:#3b2419;stroke-width:2.5;stroke-linecap:round"/><ellipse cx="60" cy="37" rx="19" ry="17" style="fill:#ffd65c;stroke:#3b2419;stroke-width:2"/><circle cx="53" cy="33" r="2.4" style="fill:#3b2419"/><circle cx="67" cy="33" r="2.4" style="fill:#3b2419"/><path d="M56 39 h8 l-4 5 z" style="fill:#f28434"/><path d="M50 62 h6 M64 62 h6" style="fill:none;stroke:#f28434;stroke-width:2.5;stroke-linecap:round"/><g class="mv idle"><path d="M84 60 h14 m-5 -4 l5 4 -5 4" class="S"/></g><circle cx="16" cy="60" r="2.5" class="G idle"/>',
   practice:'<circle cx="44" cy="38" r="25" class="A"/><circle cx="44" cy="38" r="18" class="P"/><circle cx="44" cy="38" r="11" class="A"/><circle cx="44" cy="38" r="4.5" class="P"/><g class="mv"><g transform="translate(44 38) rotate(-32)"><path d="M8 0 H50" class="S" style="stroke:var(--ink);stroke-width:3"/><path d="M0 0 L11 -5.5 L11 5.5 Z" class="K"/><path d="M41 0 L52 0 L59 -8 L48 -8 Z M41 0 L52 0 L59 8 L48 8 Z" class="G" style="stroke:var(--panel);stroke-width:1"/></g></g><circle cx="100" cy="54" r="2.5" class="G idle"/><circle cx="16" cy="12" r="3" class="G idle"/>',
   cards:'<rect x="30" y="14" width="40" height="46" rx="6" class="O" transform="rotate(-14 50 37)"/><rect x="44" y="11" width="40" height="46" rx="6" class="O" transform="rotate(-3 64 34)"/><g class="mv"><g transform="rotate(9 76 33)"><rect x="56" y="10" width="40" height="46" rx="6" class="A"/><text x="76" y="33" text-anchor="middle" dominant-baseline="central" font-size="26" class="P">?</text></g></g><path d="M18 22 l4 4 M22 22 l-4 4" class="S idle"/>',
@@ -475,15 +478,21 @@ var ART = {
   lab:'<path d="M50 8 h20 M54 8 v18 L36 58 Q34 62 40 62 H80 Q86 62 84 58 L66 26 V8" class="O"/><path d="M44 46 H76 L83 58 Q84 61 80 61 H40 Q36 61 37 58 Z" class="A"/><text x="60" y="53.5" text-anchor="middle" dominant-baseline="central" font-size="12" class="P" lang="ja">漢</text><circle cx="58" cy="36" r="3" class="A idle"/><circle cx="66" cy="30" r="2" class="A idle"/><path d="M94 40 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" class="G"/>'
 };
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
-function card(mode, name, key, sub, acc){
-  return '<button class="gc '+acc+'" data-mode="'+mode+'"><span class="mq">'+esc(name.toUpperCase())+'</span><span class="art">'+art(mode)+'</span>'+
-    (key ? '<span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(boardKey(key), AFX.MUGI[boardKey(key)])+'</em></span>' : '')+'<span class="sub">'+sub+'</span></button>';
+/* a cabinet: marquee, art, a one-line caption, and the score plate (the player's best for the chosen mode, NEW! if never
+   played, or a short label for games without a score). href makes it a link to a game on its own page. */
+function card(mode, name, key, sub, acc, o){
+  o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '') : ' data-mode="'+mode+'"';
+  return '<'+tag+' class="gc '+acc+'"'+at+'><span class="mq">'+esc(name.toUpperCase())+'</span><span class="art">'+art(o.art || mode)+'</span>'+
+    '<span class="sub">'+sub+'</span>'+(key ? hiRow(key) : '<span class="hi"><span class="fp">'+(o.row || "FREE PLAY")+'</span></span>')+'</'+tag+'>';
 }
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
 /* the player's own best on a board */
-function mine(key){ key = boardKey(key); var t = AFX.top(ICA.load(), key); return t == null ? "" : ' · You <b>'+AFX.fmt(key, t)+'</b>'; }
+function hiRow(g){ var key = boardKey(g), t = AFX.top(ICA.load(), key);
+  if (t == null) return '<span class="hi"><span class="sr-only">Not played yet</span><span class="nw" aria-hidden="true">NEW!</span></span>';
+  if (AFX.LOWER[key]) return '<span class="hi"><span class="sr-only">Your best time: </span><i aria-hidden="true">BEST</i><b>'+Math.floor(t/60)+':'+(t%60 < 10 ? "0" : "")+(t%60)+'</b></span>';
+  return '<span class="hi"><span class="sr-only">Your high score: </span><i aria-hidden="true">HI</i><b>'+AFX.fmt(key, t)+'</b></span>'; }
 /* old "best" numbers become the first board entries (Blitz and Survival now score points, so they start fresh) */
 function migrateBoards(){
   var st = ICA.load(), a = st.arcade, j = jp(), ch = false;
@@ -506,30 +515,31 @@ function home(){
     '<button class="today" data-today><span class="tl">TODAY’S CHALLENGE</span><span class="td">'+esc(T.desc)+'</span><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></button>'+
     '<section aria-labelledby="h-les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games">'+
-      card("practice","Practice","practice","10 questions, no clock"+mine("practice"),"a2")+
-      card("cards","Flashcards",null,(due ? '<b>'+due+' due today</b> · ' : '')+"spaced review, no score","a4")+
-      card("blitz","Blitz","blitz","Quick-fire: relaxed or 60 s"+mine("blitz"),"a1")+
-      card("survival","Survival","survival","20 questions or endless"+mine("survival"),"a3")+
-      card("boss","Boss Battle","boss","Beat each unit’s boss"+mine("boss"),"a1")+
-      card("mix","Track Mix","mix","A whole track, mixed"+mine("mix"),"a4")+
+      card("practice","Practice","practice","10 Qs, no clock","a2")+
+      card("cards","Flashcards",null,"Spaced review","a4",{row: due ? due+" DUE" : "FREE PLAY"})+
+      card("blitz","Blitz","blitz","Quick-fire Qs","a1")+
+      card("survival","Survival","survival","Three hearts","a3")+
+      card("boss","Boss Battle","boss","Beat every boss","a1")+
+      card("mix","Track Mix","mix","A whole track","a4")+
     '</div>'+shelf()+'</section>'+
-    '<div class="duo"><section aria-labelledby="h-code"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">no clock, no score</span></div>'+
-    '<div class="games one"><a class="gc a2" href="../labs/chick.html?from=arcade"><span class="mq">CHICK CODE</span><span class="art">'+art("chick")+'</span><span class="sub">Guide the IT Chick with little programs, from arrows to real Python →</span></a></div></section>'+
-    '<section aria-labelledby="h-exp"><div class="sh"><h2 id="h-exp">Expression</h2><span class="small muted">Visual Design</span></div>'+
-    '<div class="games one"><a class="gc a3" href="color.html" data-retro="color"><span class="mq">COLOR MATCH</span><span class="art">'+art("color")+'</span><span class="hs"><span>HI SCORE</span><em>MUGI '+AFX.fmt(boardKey("color"), AFX.MUGI[boardKey("color")])+'</em></span><span class="sub">Break the colors that fit the rule · '+esc(modeRow("color")[1])+mine("color")+'</span></a></div></section></div>'+
+    '<div class="duo"><section aria-labelledby="h-code" class="cod"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">Code it, debug it</span></div>'+
+    '<div class="games">'+card("chick","Chick Code",null,"Code the Chick","a2",{href:"../labs/chick.html?from=arcade"})+
+      card("bug","Bug Hunt","bug","Shoot the bug","a1",{href:"bug.html", retro:"bug"})+'</div></section>'+
+    '<section aria-labelledby="h-exp" class="exp"><div class="sh"><h2 id="h-exp">Expression</h2><span class="small muted">Design</span></div>'+
+    '<div class="games">'+card("color","Color Match","color","Color rules","a3",{href:"color.html", retro:"color"})+'</div></section></div>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
-      card("rain","Kana Rain","rain","Catch the kana"+mine("rain"),"a2")+
-      card("type","Kana Keys","type","Type the reading"+mine("type"),"a1")+
-      card("sprint","Word Sprint","sprint","Word → meaning"+mine("sprint"),"a1")+
-      card("match","Kanji Match","match","Kanji → reading"+mine("match"),"a2")+
-      card("pairs","Pair Up","pairs","Kanji ↔ reading"+mine("pairs"),"a3")+
-      card("pop","Particle Pop","pop","は・が・を…"+mine("pop"),"a1")+
-      card("build","Sentence Builder","build","Tiles into order"+mine("build"),"a4")+
-      card("listen","Listening Booth","listen","What did you hear?"+mine("listen"),"a3")+
-      card("echo","Echo Booth","echo","Say it back"+mine("echo"),"a2")+
-      card("beat","Beat Challenge",null,"Say it on the beat","a3")+
-      '<a class="gc a4" href="../labs/kanji.html?from=arcade"><span class="mq">KANJI LAB</span><span class="art">'+art("lab")+'</span><span class="sub">Your missed cards, on a calm daily schedule →</span></a>'+
+      card("rain","Kana Rain","rain","Catch the kana","a2")+
+      card("type","Kana Keys","type","Type readings","a1")+
+      card("sprint","Word Sprint","sprint","Word → meaning","a1")+
+      card("match","Kanji Match","match","Kanji → reading","a2")+
+      card("pairs","Pair Up","pairs","Kanji pairs","a3")+
+      card("pop","Particle Pop","pop","は・が・を…","a1")+
+      card("build","Sentence Builder","build","Tiles into order","a4")+
+      card("listen","Listening Booth","listen","Hear it, pick it","a3")+
+      card("echo","Echo Booth","echo","Say it back","a2")+
+      card("beat","Beat Challenge",null,"Talk on the beat","a3")+
+      card("lab","Kanji Lab",null,"Your misses","a4",{href:"../labs/kanji.html?from=arcade", row:"DAILY ▶"})+
     '</div></section>'+
   '</div>';
 }
@@ -604,11 +614,11 @@ var HOW = {
   today:["10 questions picked for you from your recent lessons and the questions you missed lately.","Answer quickly for a speed bonus. Right answers in a row build a combo.","The same set all day, so you can replay it to beat your score. A new set comes tomorrow."],
   practice:["10 questions from your topics. No clock.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a combo."],
   cards:["Think of the answer, then tap <b>Show answer</b>.","Say how well you knew it: tricky cards come back tomorrow, easy ones days later.","Ratings save as you go, so you can stop any time."],
-  blitz:["<b>Relaxed:</b> 10 quick questions, no clock. <b>Timed:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
-  survival:["You have <b>three hearts</b>. Each wrong answer costs one.","A round is <b>20 questions</b>. Choose <b>Endless</b> to keep going until the hearts run out.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
-  sprint:["A Japanese word appears: tap its English meaning.","<b>Relaxed:</b> 20 words, no clock. <b>Timed:</b> 60 seconds. <b>Endless:</b> keep going until three misses.","Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
-  match:["Pick the right match. <b>Relaxed:</b> 15 questions, no clock.","<b>Timed:</b> 20 questions against a gold bar. <b>Endless:</b> the gold bar until you run out of hearts.","With the bar, seconds left are banked as bonus points, and a streak scores more but speeds the bar up.","With the bar you have <b>three hearts</b>: a miss or a timeout costs one."],
-  pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Relaxed:</b> no clock; fewer slips score more. <b>Timed:</b> clear the board fast with few slips for three stars."]
+  blitz:["<b>Normal:</b> 10 quick questions, no clock. <b>Time Attack:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
+  survival:["You have <b>three hearts</b>. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until the hearts run out.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
+  sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no clock. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until three misses.","Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
+  match:["Pick the right match. <b>Normal:</b> 15 questions, no clock.","<b>Time Attack:</b> 20 questions against a gold bar. <b>Endless:</b> the gold bar until you run out of hearts.","With the bar, seconds left are banked as bonus points, and a streak scores more but speeds the bar up.","With the bar you have <b>three hearts</b>: a miss or a timeout costs one."],
+  pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Normal:</b> no clock; fewer slips score more. <b>Time Attack:</b> clear the board fast with few slips for three stars."]
 };
 function howSeen(g){ var a = ICA.load().arcade; return !!(a.howSeen && a.howSeen[g]); }
 function howDlg(g, atStart, go){
@@ -630,20 +640,23 @@ function confirmQuit(){
 }
 
 /* ---------- rounds (Dec 2026): every game ends after a standard round (about 10–25 items, 1–3 minutes).
-   Games that had a clock also offer Relaxed (no clock, the default) and Timed ("Beat the clock"); a few offer Endless.
+   Games that had a clock also offer Normal (no clock, the default; stored id "relaxed") and Time Attack (stored id "timed");
+   a few offer Endless. The stored ids and board keys kept their old names when the labels changed (Dec 2026), so saved choices and bests carry over.
    The choice is remembered per game (arcade.modes). Boards: the mode that plays like the old game keeps the old
    board key, so saved bests carry over; the other modes get their own boards ("sprint.relaxed" …). ---------- */
 var MODES = {
-  blitz:    {def:"relaxed", list:[["relaxed","Relaxed","10 quick questions, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
-  survival: {def:"std", list:[["std","20 questions","Three hearts, 20 questions.","20 Q"],["endless","Endless","Three hearts, no end: how far can you get?","ENDLESS"]], board:{std:"survival.std", endless:"survival"}},
-  sprint:   {def:"relaxed", list:[["relaxed","Relaxed","20 words, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"],["endless","Endless","No clock. Keep going until three misses.","ENDLESS"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
-  match:    {def:"relaxed", list:[["relaxed","Relaxed","15 questions, no clock.","RELAXED"],["timed","Timed","Beat the clock: 20 questions against the gold bar, three hearts.","TIMED"],["endless","Endless","The gold bar until three misses.","ENDLESS"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
-  pairs:    {def:"relaxed", list:[["relaxed","Relaxed","No clock. Fewer slips score more.","RELAXED"],["timed","Timed","Beat the clock: clear the board as fast as you can.","TIMED"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
-  pop:      {def:"relaxed", list:[["relaxed","Relaxed","15 sentences, no clock.","RELAXED"],["timed","Timed","Beat the clock: as many as you can in 60 seconds.","60 S"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
-  rain:     {def:"relaxed", list:[["relaxed","Relaxed","25 kana. They wait for you at the bottom.","RELAXED"],["timed","Timed","Beat the clock: 90 seconds. A kana that lands counts as a miss.","90 S"],["endless","Endless","Three hearts. A kana that lands costs one.","ENDLESS"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
+  blitz:    {def:"relaxed", list:[["relaxed","Normal","10 quick questions. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 S"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
+  survival: {def:"std", list:[["std","Normal","20 questions. Three hearts.","NORMAL"],["endless","Endless","Three hearts. No end. How far can you go?","ENDLESS"]], board:{std:"survival.std", endless:"survival"}},
+  sprint:   {def:"relaxed", list:[["relaxed","Normal","20 words. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 S"],["endless","Endless","No clock. Three misses and it’s over.","ENDLESS"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
+  match:    {def:"relaxed", list:[["relaxed","Normal","15 questions. No clock.","NORMAL"],["timed","Time Attack","20 questions against the gold bar. Three hearts.","TIME ATTACK"],["endless","Endless","Race the gold bar. Three misses and it’s over.","ENDLESS"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
+  pairs:    {def:"relaxed", list:[["relaxed","Normal","No clock. Fewer slips, more points.","NORMAL"],["timed","Time Attack","Clear the board as fast as you can!","TIME ATTACK"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
+  pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Pop as many as you can!","60 S"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
+  rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","NORMAL"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 S"],["endless","Endless","Three hearts. A kana that lands costs one.","ENDLESS"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
   /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
-  color:    {def:"relaxed", list:[["relaxed","Relaxed","No clock. 3 balls a round, and a wrong brick just shows you why.","RELAXED"],["timed","Timed","Beat the clock: 150 seconds for 5 rounds.","TIMED"],["endless","Endless","Rounds keep coming until your hearts run out.","ENDLESS"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
-  type:     {def:"relaxed", list:[["relaxed","Relaxed","20 words, no time limit, three hearts.","RELAXED"],["timed","Timed","Beat the clock: as many words as you can in 90 seconds.","90 S"]], board:{relaxed:"type", timed:"type.timed"}}
+  color:    {def:"relaxed", list:[["relaxed","Normal","No clock. 3 balls a round. A wrong catch shows you why.","NORMAL"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","TIME ATTACK"],["endless","Endless","Rounds keep coming until your hearts run out.","ENDLESS"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
+  type:     {def:"relaxed", list:[["relaxed","Normal","20 words. No clock. Three hearts.","NORMAL"],["timed","Time Attack","90 seconds. Type as many as you can!","90 S"]], board:{relaxed:"type", timed:"type.timed"}},
+  /* Bug Hunt (arcade/bug.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.bug for the score plate */
+  bug:      {def:"normal", list:[["normal","Normal","No clock. Shoot the line with the bug.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Bugs keep coming. How far can you go?","ENDLESS"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
 (function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":99999, "survival.std":99999, "sprint.relaxed":99999, "sprint.endless":99999, "match.relaxed":99999, "match.timed":99999,
@@ -679,7 +692,7 @@ function playOn(){ if (!playFrom) playFrom = Date.now(); }
 function playOff(){ if (!playFrom) return; var now = Date.now(), s = sessGet(); if (s.last && playFrom - s.last > 5*60000) s.t = 0;   // a 5-minute gap starts a new session
   s.t += now - playFrom; s.last = now; playFrom = 0; sessPut(s); }
 function brkCard(){ var s = sessGet(); if (s.t < 10*60000 || Date.now() - s.last > 5*60000) return '';
-  return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice session!</b> You’ve played for about '+Math.round(s.t/60000)+' minutes. Take a break? Stretch, drink some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
+  return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice run!</b> That’s about '+Math.round(s.t/60000)+' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
 
 /* ---------- entering a game ---------- */
 function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back>‹ '+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
@@ -694,7 +707,7 @@ function launch(g, again){
   var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
     (key ? '<div class="hiline"><span>HI SCORE <b>MUGI '+AFX.fmt(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>YOUR BEST '+AFX.fmt(key, t)+'</span>' : '')+'</div>' : '')+
-    '<div id="gm"><p class="ready">Ready…</p></div></div></div>';
+    '<div id="gm"><p class="ready">GET READY!</p></div></div></div>';
   var run = function(){ if (!cur.alive) return; var gm = document.getElementById("gm"); playOn();
     if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
     else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
@@ -717,7 +730,9 @@ function results(o){
   var clean = !isBest && o.perfect;   // every answer right, but not a new best: its own chime, not the "too bad" one
   beep(isBest ? "best" : clean ? "clear" : "end");
   var G = o.grade, mood = (isBest && prev != null) || clean || G === "S" || G === "A" ? "yay" : G === "B" ? "hello" : "think";
-  var say = isBest && prev != null ? "Nice run! That’s your best score yet." : clean ? (low ? "Every answer right! Not your fastest time, but a clean run." : "Every answer right! Not your best score, but a clean run.") : G === "S" ? "A perfect round. Brilliant!" : G === "A" ? "Great playing!" : G === "B" ? "Nice work. Keep it up!" : "Good practice. The ones you missed are below.";
+  var say = isBest && prev != null ? "New record! That’s your best yet." : clean ? (low ? "All correct! Not your fastest time, but a clean run." : "All correct! No new high score, but a clean run.") : G === "S" ? "Perfect round!" : G === "A" ? "Great playing!" : G === "B" ? "Solid run. Go for an A!" : "Not bad! Check your misses below, then go again.";
+  /* the arcade banner: GAME OVER when the hearts ran out, TIME UP! when the clock did, STAGE CLEAR when the round was played through */
+  var endL = o.end || (MODES[g] && modeOf(g) === "timed" && !low ? "TIME UP!" : MODES[g] && modeOf(g) === "endless" ? "GAME OVER" : "STAGE CLEAR");
   var rows = AFX.board(st, key).slice(0, 4);
   var board = o.noBoard ? '' : '<div class="board" aria-label="Top five"><h3>'+esc(LNAME[g].toUpperCase())+(MODES[g] ? ' · '+modeRow(g)[3] : '')+' · TOP 5</h3>'+
     '<div class="brow mugi"><span>1</span><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">'+AFX.fmt(key, AFX.MUGI[key])+'</span></div>'+
@@ -725,6 +740,7 @@ function results(o){
     (rows.length < 4 ? new Array(4 - rows.length + 1).join("x").split("").map(function(_, i){ return '<div class="brow"><span>'+(rows.length+i+2)+'</span><span></span><span class="n">– – –</span><span class="s"></span></div>'; }).join("") : '')+'</div>';
   app.innerHTML = '<div class="stack">'+resultsBar(g)+'<div class="crt res" id="scr">'+
     '<div class="rt">'+esc(o.title.toUpperCase())+'</div>'+
+    '<div class="endl'+(endL === "GAME OVER" || endL === "TIME UP!" ? " out" : "")+'">'+esc(endL)+'</div>'+
     (isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : clean ? '<div class="newhi clean">ALL CORRECT!</div>' : '')+
     '<div class="grow"><div class="grade" aria-label="Grade '+G+'">'+G+'</div><div class="final">SCORE<b>'+AFX.fmt(key, o.score)+'</b>'+esc(o.sub)+'</div></div>'+
     (entry ? '<div class="nm"><label for="pname">YOUR NAME ON THE BOARD</label><input id="pname" maxlength="12" value="'+esc(entry.n)+'" autocomplete="off" spellcheck="false"></div>' : '')+
@@ -749,12 +765,12 @@ function ask(box, q, quick, cb){
 /* misses in the lesson games are kept (with the date) for Today's Challenge; a later right answer clears them */
 function logMiss(q, ok){ var a = ICA.load().arcade; a.miss = a.miss || {}; if (ok){ if (a.miss[q.id]){ delete a.miss[q.id]; ICA.save(); } } else { a.miss[q.id] = Date.now(); ICA.save(); } }
 function review(missed){
-  if (!missed.length) return '<p>No misses. 🎉</p>';
+  if (!missed.length) return '<p>No misses! 🎉</p>';
   return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
 }
 function endScreen(key, score, sub, missed, right, seen){
   stopTimer(); finish(key);
-  results({key:key, title:LNAME[key] + modeTag(key), score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
+  results({key:key, title:LNAME[key] + modeTag(key), end:cur.end, score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
 }
 function hudL(left){ return '<div class="hud">'+left+'<span class="combo" id="cb" aria-label="Streak"></span><span>SCORE <span id="sc">0</span></span></div>'; }
 var points = function(streak){ return 100 + 20*Math.min(streak - 1, 10); };
@@ -808,7 +824,7 @@ function survival(gm){
       document.getElementById("hp").setAttribute("aria-label", lives+" hearts left");
       var last = lives <= 0 || (!endless && i + 1 >= N);
       document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(last ? "See my score" : "Next →")+'</button></div>';
-      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last) endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" heart"+(lives === 1 ? "" : "s")+" left" : right+" right before the hearts ran out", missed, right, i+1); else { i++; next(); } };
+      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last){ cur.end = lives > 0 ? "STAGE CLEAR" : "GAME OVER"; endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" heart"+(lives === 1 ? "" : "s")+" left" : right+" right before the hearts ran out", missed, right, i+1); } else { i++; next(); } };
     });
   }
   next();
@@ -891,7 +907,7 @@ function todayGame(gm){
 function flashcards(gm){
   /* a session is 10 cards (due ones first); "Play again" brings the next 10 */
   var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = ICA.shuffle(newList()).slice(0, 10 - due.length), queue = due.concat(fresh), done = 0, again = [];
-  if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>All caught up</h2><p>No cards are due right now and there are no new cards in the units you chose. Cards come back on their own schedule, so check again tomorrow, or play Practice for now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change topics</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
+  if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>All clear!</h2><p>No cards are due and there are no new cards in the units you chose. Come back tomorrow, or play Practice now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change topics</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
   gm.innerHTML = '<div class="stack"><div class="hud"><span>Card <span id="pos">1</span> / <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div><div class="card flash stack" id="fc"></div></div>';
   function show(){
     var q = queue[done]; document.getElementById("pos").textContent = Math.min(done+1, queue.length); document.getElementById("tot").textContent = queue.length;
@@ -920,7 +936,7 @@ function flashcards(gm){
       finish("cards"); beep("combo");
       var learned = Object.keys(st.cards).filter(function(k){ return st.cards[k].box >= 3; }).length;
       var still = dueList().length;
-      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done</div><div class="big">'+done+'</div><p>cards reviewed. Each one comes back when it’s due: soon if it was tricky, later if it was easy.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
+      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session clear!</div><div class="big">'+done+'</div><p>cards reviewed. Tricky ones come back soon, easy ones later.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
       var pa = app.querySelector("[data-again]"); if (pa) pa.focus();
     }
   }
@@ -990,7 +1006,7 @@ function unmiss(key, btn){
 }
 function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
   stopTimer(); finish(g);
-  results({key:g, title:GAMES[g].name+" · "+LV[level]+modeTag(g), score:score, sub:sub, grade:AFX.gradeStars(stars, missed.length), noBoard: level === "missed", perfect: !missed.length,
+  results({key:g, title:GAMES[g].name+" · "+LV[level]+modeTag(g), end:cur.end, score:score, sub:sub, grade:AFX.gradeStars(stars, missed.length), noBoard: level === "missed", perfect: !missed.length,
     note: (level === "missed" ? '<p class="small">Practice rounds on “My missed ones” don’t go on the board.</p>' : '')+
       (missed.length ? '<p class="small" id="labnote">'+missed.length+' card'+(missed.length === 1 ? "" : "s")+' sent to the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>: '+(missed.length === 1 ? "it’s" : "they’re")+' due now, so '+(missed.length === 1 ? "it comes" : "they come")+' up in your next Lab session.</p>' : ''),
     review: jpMissList(missed, "Worth another look")});
@@ -1049,7 +1065,7 @@ function match(gm, pool, level){
   }
   cur.pause = function(){ if (!tId) return; clearTimeout(tId); tId = null; var ms = Math.max(0, deadline - Date.now()); arm(ms); };
   cur.resume = function(){ if (remain != null) arm(remain); };
-  function end(){ stopBar(); timerId = null; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
+  function end(){ stopBar(); timerId = null; cur.end = lives <= 0 ? "GAME OVER" : "STAGE CLEAR"; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
     mode === "relaxed" ? (right >= 14 ? 3 : right >= 10 ? 2 : right ? 1 : 0) : mode === "timed" ? (right >= 19 ? 3 : right >= 13 ? 2 : right ? 1 : 0) : (right >= 25 ? 3 : right >= 12 ? 2 : right ? 1 : 0)); }
   function next(){
     var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
@@ -1118,8 +1134,8 @@ var G2 = {
 };
 LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth"; LNAME.boss = "Boss Battle"; LNAME.mix = "Track Mix";
 ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3"; ACC.boss = "a1"; ACC.mix = "a4";
-HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Relaxed:</b> 25 kana, and they wait for you at the bottom. <b>Timed:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>three hearts</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a combo."];
-HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Relaxed:</b> 15 sentences, no clock. <b>Timed:</b> as many as you can in 60 seconds. Quick answers and combos score more.", "The explanations for anything you missed wait at the end."];
+HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25 kana, and they wait at the bottom. <b>Time Attack:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>three hearts</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a combo."];
+HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no clock. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and combos score more.", "The explanations for anything you missed wait at the end."];
 HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
 HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>▶ Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
 HOW.boss = ["Every unit has a boss. Right answers knock its health down; combos hit harder.", "A wrong answer lets the boss hit back: you have <b>three hearts</b>.", "Beat a unit’s boss to put its badge on your shelf."];
@@ -1171,9 +1187,9 @@ function setup2(g){
 }
 function end2(g, score, sub, right, seen, review){
   stopTimer(); finish(g);
-  results({key:g, title:LNAME[g] + (G2[g] ? " · " + G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0][1] : "") + modeTag(g), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
+  results({key:g, end:cur.end, title:LNAME[g] + (G2[g] ? " · " + G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0][1] : "") + modeTag(g), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
 }
-function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses. 🎉</p>'; }
+function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses! 🎉</p>'; }
 
 /* ---------- Kana Rain ---------- */
 function kanaPool(set){ var out = []; KL.decks.forEach(function(dk){ if (dk.kind === "kana" && set.indexOf(dk.set) > -1) dk.items.forEach(function(it){ out.push(it); }); }); return out; }
@@ -1277,7 +1293,7 @@ function build(gm){
     tries++; hit(false, bl, 0); juice(bl, "jg-shake");
     if (tries >= 2){ if (missed.indexOf(b) < 0) missed.push(b); placed = b.orders[0].slice(); var h = placed.map(function(k){ return '<span class="btile on show" lang="ja">'+md(b.tiles[k])+'</span>'; }).join("");
       setTimeout(function(){ bl.innerHTML = h; ICA.$$("#bt .btile").forEach(function(t){ t.hidden = true; }); document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small">'+(b.why ? md(b.why) : "")+'</span><button class="btn primary" id="nx">Next →</button></div>'; var nb = document.getElementById("nx"); nb.focus(); nb.onclick = function(){ i++; next(); }; }, 500); }
-    else setTimeout(function(){ placed = []; draw(); ICA.toast("Not quite: try once more."); }, 600);
+    else setTimeout(function(){ placed = []; draw(); ICA.toast("Not quite! One more try."); }, 600);
   }
   gm.addEventListener("click", function(e){ if (!cur.alive || cur.g !== "build") return; var t = e.target.closest("[data-t]"), u = e.target.closest("[data-back-t]");
     if (t && placed.length < b.tiles.length){ beep("tap"); placed.push(+t.getAttribute("data-t")); draw(); }
@@ -1374,8 +1390,8 @@ function boss(gm, uid){
         if (hp <= 0 || lives <= 0){ var won = hp <= 0, score = dealt * 10 + (won ? lives * 300 + 500 : 0);
           if (won){ var bg = badges(), first = !bg[uid]; bg[uid] = {t:Date.now(), hearts:Math.max(bg[uid] ? bg[uid].hearts : 0, lives)}; ICA.save(); }
           stopTimer(); finish("boss");
-          results({key:"boss", title:name, score:score, sub:(won ? "Boss beaten with " + lives + " heart" + (lives === 1 ? "" : "s") + " left" : "The boss got away · " + (100 - hp) + "% damage"), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
-            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b>🏅 Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">Bosses come back at full health, so try again whenever you like. The questions you missed are below.</p>', review:review(missed)});
+          results({key:"boss", title:name, end:won ? "BOSS DOWN!" : "GAME OVER", score:score, sub:(won ? "Boss beaten with " + lives + " heart" + (lives === 1 ? "" : "s") + " left" : "The boss got away · " + (100 - hp) + "% damage"), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
+            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b>🏅 Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss is back at full health. Rematch? The questions you missed are below.</p>', review:review(missed)});
           return; }
         i++; next(); }, ok ? 650 : 1200);
     });
@@ -1419,7 +1435,7 @@ function mix(gm, tid){
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
 G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
 LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 690;   /* the most a 20-word round can score, answering every word instantly */
-HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Relaxed:</b> 20 words, no time limit, and a miss costs one of your <b>three hearts</b>. <b>Timed:</b> as many words as you can in 90 seconds."];
+HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three hearts</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
 ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
 function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }
 
@@ -1517,7 +1533,7 @@ function typeGame(gm){
   }
   function miss(timeout){
     if (done) return;
-    if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite. The reading is up there now; try again."); inp.focus(); return; }
+    if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite! The reading is up there now. Try again."); inp.focus(); return; }
     done = true; lock = true; seen++; streak = 0; if (!timed){ lives--; hearts(); } cur.answered++;
     if (missed.indexOf(w) < 0) missed.push(w);
     hit(false, inp, 0); showCombo(0); inp.className = "bad"; inp.value = w.r; inp.disabled = true;
@@ -1548,7 +1564,7 @@ function typeGame(gm){
   document.getElementById("kchk").onclick = function(){ check(true); inp.focus(); };
   document.getElementById("kgive").onclick = function(){ if (lock) return; tries = 1; miss(false); };
   function over(){
-    if (ended) return; ended = true; stopTimer();
+    if (ended) return; ended = true; stopTimer(); if (!timed) cur.end = lives <= 0 ? "GAME OVER" : "STAGE CLEAR";
     end2("type", score, right + " of " + seen + " typed right" + (timed ? " in " + T + " seconds" : lives <= 0 ? " · out of hearts" : ""), right, seen,
       revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(clipKey(m))+'" aria-label="Listen">🔊</button></div>'; })));
   }

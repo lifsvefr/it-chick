@@ -60,6 +60,8 @@
 .rg-res::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--rg-scan) 0 1px,transparent 1px 3px);pointer-events:none}
 .rg-res>*{position:relative}
 .rg-res .rt{font-family:var(--px);font-size:13px;letter-spacing:.08em;color:var(--rg-soft)}
+.rg-res .endl{font-family:var(--px);font-weight:700;font-size:26px;letter-spacing:.06em;color:var(--rg-gT)}
+.rg-res .endl.out{color:var(--rg-gR)}
 .rg-res .newhi{font-family:var(--px);font-weight:700;font-size:20px;color:var(--rg-gY)}
 .rg-res .grow{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}
 .rg-res .grade{width:72px;height:72px;border:3px solid var(--rg-gT);display:grid;place-items:center;font-family:var(--px);font-weight:700;font-size:42px;color:var(--rg-gT)}

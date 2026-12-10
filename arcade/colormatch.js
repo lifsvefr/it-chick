@@ -4,8 +4,8 @@
      the wheel that screens and the Color Studio use (Lesson 3), and WCAG 2.x contrast, AA = 4.5 : 1 for normal text (Lesson 7).
    The contrast math is copied from shared/designlab.js (WCAG 2.x relative luminance and contrast ratio).
    A standard game is 5 short rounds with rising variety (about 2–3 minutes). Modes, as in the Arcade (arcade.modes.color):
-     Relaxed (default): no clock, 3 balls a round, a wrong brick only shows why ("not that one") and turns to stone.
-     Timed: beat the clock, 150 seconds for the 5 rounds; a wrong brick or a lost ball costs 3 seconds.
+     Normal (default; stored id "relaxed"): no clock, 3 balls a round, a wrong brick only shows why ("not that one") and turns to stone.
+     Time Attack (stored id "timed"): beat the clock, 200 seconds for the 5 rounds; a wrong brick or a lost ball costs 3 seconds.
      Endless: rounds keep coming, harder each time, until the hearts run out: 5 hearts, a wrong brick costs half a heart,
        a lost ball a whole one, and a cleared round gives one back (5 at most). Best scores: arcade.boards["color.<mode>"].
    "Shapes on bricks" (arcade.color.shapes) prints a letter for each color family on every brick: a cue that doesn't
@@ -192,9 +192,11 @@ var TUNE = {
   introWait: {relaxed: 6, timed: 1.5, endless: 1.5}                 /* extra seconds on a round's rule card before that, to read it */
 };
 var W = 160, H = 240, TOP = 42, PY = 222, BS = 6, BW = 17, BH = 8, BX0 = 5, BY0 = 66, CW = 15, CH = 11;
-var MODES = [["relaxed", "Relaxed", "No clock, a wider paddle and a slower ball. 3 balls a round. A wrong capsule just shows you why."],
-  ["timed", "Timed", "Beat the clock: 200 seconds for 5 rounds. 5 hearts: a wrong capsule costs one, a lost ball 3 seconds."],
-  ["endless", "Endless", "Rounds keep coming and get harder. 5 hearts: a wrong capsule or a lost ball costs one; a cleared round gives one back."]];
+/* stored ids stay "relaxed" / "timed" (saved choices and boards); the player sees Normal / Time Attack (Dec 2026) */
+var MODES = [["relaxed", "Normal", "No clock. Wider paddle, slower ball, 3 balls a round. A wrong catch shows you why."],
+  ["timed", "Time Attack", "200 seconds for 5 rounds. Beat the clock! 5 hearts: a wrong catch costs one, a lost ball 3 seconds."],
+  ["endless", "Endless", "Rounds keep coming, faster and harder. 5 hearts: a wrong catch or a lost ball costs one. Clear a round to win one back."]];
+function modeName(m){ return MODES.filter(function(x){ return x[0] === m; })[0][1]; }
 var BOARD = {relaxed: "color.relaxed", timed: "color.timed", endless: "color.endless"};
 var KEY = [["R", "red"], ["O", "orange"], ["Y", "yellow"], ["L", "lime"], ["G", "green"], ["C", "cyan"], ["S", "sky blue"], ["B", "blue"], ["V", "violet"], ["M", "magenta"], ["P", "pink"]];
 var RM = R.reduced();
@@ -306,10 +308,10 @@ function clearRound(){
   popup(W / 2, 150, (perfect ? "PERFECT +" : "CLEAR +") + bonus, P.gold);
   say("Round clear. You caught " + G.rc + " of " + G.rule.targets.length + (G.rw ? ", and " + G.rw + " wrong." : ".") + " Score " + G.score + ".");
 }
-function nextRound(){ G.n++; if (G.mode !== "endless" && G.n >= 5) return over("ALL DONE!"); if (G.mode === "timed" && G.clock <= 0) return over("TIME UP!"); startRound(); }
+function nextRound(){ G.n++; if (G.mode !== "endless" && G.n >= 5) return over("STAGE CLEAR!"); if (G.mode === "timed" && G.clock <= 0) return over("TIME UP!"); startRound(); }
 function lost(){
   R.sfx("lose");
-  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast("Out of balls for this round. On to the next rule!", 2.4); return; } }
+  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast("Out of balls! Next rule!", 2.4); return; } }
   else if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); toast("Lost the ball: −" + TUNE.penalty + " seconds.", 1.6); }
   else { G.hearts = Math.max(0, G.hearts - 1); if (!RM) G.shake = .25; if (G.hearts <= 0) return over("GAME OVER"); }
   G.sub = "miss"; G.t = 0;
@@ -317,9 +319,9 @@ function lost(){
 function over(label){
   if (G.sub === "end") return;
   if (G.log.length < G.n + 1 && G.rule && G.sub !== "skip" && G.sub !== "clear") logRound(false);
-  if (G.mode === "timed" && label === "ALL DONE!" && G.clock > 0){ var tb = 5 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 160, "TIME +" + tb, P.teal); }
+  if (G.mode === "timed" && label === "STAGE CLEAR!" && G.clock > 0){ var tb = 5 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 160, "TIME +" + tb, P.teal); }
   G.end = label; G.sub = "end"; G.t = 0; G.vx = G.vy = 0; AFX.musicStop(); R.session.off();
-  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All five rounds done.");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "Stage clear! All five rounds done.");
 }
 
 /* ---------- one fixed step (1/120 s) ---------- */
@@ -585,7 +587,7 @@ function results(){
   var grade = AFX.grade(G.caught, G.targets + G.wrong, 10), cleared = G.log.filter(function(x){ return x.cleared; }).length;
   AFX.sfx(isBest ? "best" : G.wrong === 0 && G.missed === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = first ? "First score saved! Play again to beat it." : isBest ? "Nice run! That’s your best score yet." : grade === "S" ? "Every capsule right. You really know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? "Nice work. The notes above are worth a look." : "Good practice. Read the notes above, then try again.";
+  var line = first ? "First score on the board! Now beat it." : isBest ? "New record! That’s your best yet." : grade === "S" ? "Every capsule right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? "Solid run! The notes above can push you higher." : "Not bad! Check the notes above, then go again.";
   /* notes: topics with slips first, then the rest in the order played; one note per lesson, at most four */
   var order = [], seenG = {};
   G.log.filter(function(x){ return x.wrong || x.missed || !x.cleared; }).concat(G.log).forEach(function(x){ if (!seenG[x.group]){ seenG[x.group] = 1; order.push(x.group); } });
@@ -598,13 +600,13 @@ function results(){
     var res = '<span class="' + (x.cleared ? "ok" : "no") + '">' + (x.caught === x.targets && !x.wrong ? "✓ " : "") + 'caught ' + x.caught + '/' + x.targets + (x.wrong ? ' · ' + x.wrong + ' wrong' : '') + '</span>';
     return '<div class="rg-rule">' + sw + '<span>' + esc(x.text) + '</span>' + res + '</div>'; }).join("");
   var rows = AFX.board(st, key).slice(0, 4), base = "../";
-  var board = '<div class="rg-board" aria-label="Top five"><h3>COLOR MATCH · ' + G.mode.toUpperCase() + ' · TOP 5</h3>' +
+  var board = '<div class="rg-board" aria-label="Top five"><h3>COLOR MATCH · ' + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key]) + '</span></div>' +
     rows.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
-  var label = G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : G.mode.toUpperCase();
+  var label = G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase();
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
-  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">COLOR MATCH · ' + esc(label) + '</h2>' +
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">COLOR MATCH · ' + esc(label) + '</h2><div class="endl' + (G.end === "STAGE CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>caught ' + G.caught + ' of ' + G.targets + ' · ' + G.wrong + ' wrong</div></div>' +
     '<div class="rg-rules"><h3>YOUR RULES</h3>' + rules + '</div>' +

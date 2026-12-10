@@ -131,8 +131,11 @@ AFX.roll = function(el, to, fmt){
 /* ---------- high-score boards (Mugi made every game, so her score tops each board).
    OWNER RULE: Mugi's score must be out of reach in every game and mode (99,999; lowest time for timed-low boards). Never tune it down. ---------- */
 AFX.MUGI = {practice:10, blitz:99999, survival:99999, today:9999, sprint:9999, match:9999, pairs:3};
-/* retro games (arcade/retro.js): Color Match, one board per mode */
+/* retro games (arcade/retro.js): one board per mode */
+/* board keys keep their first names: "relaxed" is shown as Normal, "timed" as Time Attack (Dec 2026) */
 AFX.MUGI["color.relaxed"] = 99999; AFX.MUGI["color.timed"] = 99999; AFX.MUGI["color.endless"] = 99999;
+/* Bug Hunt (arcade/bug.html): Normal, Time Attack, Endless */
+AFX.MUGI["bug.normal"] = 99999; AFX.MUGI["bug.timeattack"] = 99999; AFX.MUGI["bug.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };
