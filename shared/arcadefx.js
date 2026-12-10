@@ -18,7 +18,10 @@ function ac(){
     try {
       AC = new (root.AudioContext || root.webkitAudioContext)();
       MASTER = AC.createGain(); MASTER.gain.value = 0.9;
-      var comp = AC.createDynamicsCompressor(); MASTER.connect(comp); comp.connect(AC.destination);
+      /* the compressor adds make-up gain, so a soft ceiling after it keeps every peak under -3 dBFS (linear below -6 dBFS, never a hard clip) */
+      var comp = AC.createDynamicsCompressor(), ceil = AC.createWaveShaper(), cv = new Float32Array(2049), a = .5, c = .708;
+      for (var k = 0; k < cv.length; k++){ var x = k / 1024 - 1, m = Math.abs(x); cv[k] = (m <= a ? m : a + (c - a) * Math.tanh((m - a) / (c - a))) * (x < 0 ? -1 : 1); }
+      ceil.curve = cv; ceil.oversample = "2x"; MASTER.connect(comp); comp.connect(ceil); ceil.connect(AC.destination);
       FXG = AC.createGain(); FXG.connect(MASTER); MUSG = AC.createGain(); MUSG.connect(MASTER);
       NOISE = AC.createBuffer(1, AC.sampleRate * 0.5, AC.sampleRate);
       var d = NOISE.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random()*2 - 1;
@@ -27,8 +30,12 @@ function ac(){
   if (AC && AC.state === "suspended" && AC.resume) AC.resume();
   return AC;
 }
-function vols(){ if (FXG){ FXG.gain.value = AFX.fxVol(); MUSG.gain.value = AFX.musicVol() * (talking ? .2 : 1); } }
+var duckF = 1;   /* a game can turn its music down under its own effects (Color Match while a ball is in play) */
+function vols(){ if (FXG){ FXG.gain.value = AFX.fxVol(); MUSG.gain.value = AFX.musicVol() * (talking ? .2 : 1) * duckF; } }
 AFX.applyVolume = vols;
+AFX.duckMusic = function(f){ duckF = f == null ? 1 : Math.max(0, Math.min(1, +f || 0)); vols(); };
+/* the effects bus for games that build their own sounds: null when sound is off or the effects volume is 0 */
+AFX.fxOut = function(){ if (!AFX.soundOn() || !AFX.fxVol()) return null; try { var c = ac(); if (!c || !FXG) return null; vols(); return {ctx: c, out: FXG}; } catch(e){ return null; } };
 var OUT = null;   // which bus the next tones go to: effects by default, music while the tune is scheduled
 function tone(f, t0, d, type, vol, slide){
   var c = ac(); if (!c) return;

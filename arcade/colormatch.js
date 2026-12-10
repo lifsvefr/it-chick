@@ -239,6 +239,81 @@ function burst(x, y, col, n){ if (RM) return; for (var k = 0, m = 0; k < PARTS.l
 function popup(x, y, t, col){ for (var k = 0; k < POPS.length; k++){ var p = POPS[k]; if (p.life > 0) continue; p.life = 1; p.x = x; p.y = y; p.t = t; p.c = col || P.gold; return; } }
 function capsLive(targetOnly){ var n = 0; for (var k = 0; k < CAPS.length; k++) if (CAPS[k].on && (!targetOnly || CAPS[k].target)) n++; return n; }
 
+/* ---------- sound (owner, Dec 2026: "make the sound effects way more prominent over the bgm") ----------
+   The game's own chiptune effects, built on ArcadeFX's effects bus (same sound switch and effects volume as the Arcade).
+   While a ball is in play the music is ducked to 35% of the music volume (AFX.duckMusic); pause, results and the title
+   put it back. Every effect is short, softened by a low-pass (no harsh highs), and nudged by a few cents at random so
+   repeats don't tire the ear. A brick's pop follows its hue around the wheel on a pentatonic scale, so a run of pops
+   plays a little tune. ArcadeFX's master has a soft ceiling, so everything at once stays under -3 dBFS. */
+var DUCK = .35, SND = null;
+function bus(){
+  var o = AFX.fxOut && AFX.fxOut(); if (!o) return null;
+  if (!SND || SND.out !== o.out){
+    var c = o.ctx, inG = c.createGain(), lp = c.createBiquadFilter(), n = 32, re = new Float32Array(n), im = new Float32Array(n), nb = c.createBuffer(1, c.sampleRate * .3, c.sampleRate), d = nb.getChannelData(0);
+    lp.type = "lowpass"; lp.frequency.value = 6000; lp.Q.value = .4; inG.gain.value = 1.5; inG.connect(lp); lp.connect(o.out);
+    for (var k = 1; k < n; k++) re[k] = 2 / (k * Math.PI) * Math.sin(k * Math.PI * .25) * Math.exp(-k / 14);   /* a 25% pulse, its top harmonics rolled off */
+    for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    SND = {ctx: c, out: o.out, in: inG, pw: c.createPeriodicWave(re, im), nb: nb};
+  }
+  return SND;
+}
+function midi(n){ return 440 * Math.pow(2, (n - 69) / 12); }
+function jit(cents){ return Math.pow(2, (Math.random() - .5) * 2 * (cents == null ? 18 : cents) / 1200); }
+/* one voice: f Hz at t0 s from now for d s; w "pulse" | "square" | "triangle" | "sine"; slide = end pitch */
+function vo(s, f, t0, d, w, vol, slide, slideT){
+  var c = s.ctx, t = c.currentTime + .005 + t0, o = c.createOscillator(), g = c.createGain();
+  if (w === "pulse") o.setPeriodicWave(s.pw); else o.type = w;
+  o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(slide, t + (slideT || d));
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + .004); g.gain.setValueAtTime(vol, t + Math.min(.02, d * .3)); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+  o.connect(g); g.connect(s.in); o.start(t); o.stop(t + d + .03);
+}
+function nz(s, t0, d, vol, type, f1, f2){
+  var c = s.ctx, t = c.currentTime + .005 + t0, n = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  n.buffer = s.nb; f.type = type; f.frequency.setValueAtTime(f1, t); if (f2) f.frequency.exponentialRampToValueAtTime(f2, t + d);
+  g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+  n.connect(f); f.connect(g); g.connect(s.in); n.start(t, Math.random() * .15); n.stop(t + d + .02);
+}
+function hueOf(hex){ var n = parseInt(String(hex).replace("#", ""), 16), r = (n >> 16 & 255) / 255, g2 = (n >> 8 & 255) / 255, b = (n & 255) / 255, mx = Math.max(r, g2, b), mn = Math.min(r, g2, b), dd = mx - mn;
+  if (!dd) return {h: 0, s: 0, l: mx}; var h = mx === r ? (g2 - b) / dd % 6 : mx === g2 ? (b - r) / dd + 2 : (r - g2) / dd + 4; return {h: (h * 60 + 360) % 360, s: dd, l: (mx + mn) / 2}; }
+var PENTA = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21];   /* C major pentatonic over two octaves: the color wheel, red at the bottom */
+var CSFX = {
+  /* paddle: a solid bop, a little higher with each hit of the rally */
+  paddle: function(s, k){ var f = midi(55 + Math.min(k || 0, 10) * .6) * jit(); vo(s, f * 1.5, 0, .11, "triangle", .55, f, .03); vo(s, f, 0, .07, "pulse", .2, f * .9); nz(s, 0, .03, .22, "lowpass", 2400, 400); },
+  /* walls and ceiling: a short soft tick */
+  wall: function(s){ var f = 1050 * jit(30); vo(s, f, 0, .035, "triangle", .2, f * .8); },
+  /* a brick: a bright pop at its hue's note (grays: the middle of the scale; tints up an octave, shades down one) */
+  brick: function(s, hex){ var c = hueOf(hex), i = c.s < .12 ? 4 : Math.round(c.h / 36) % 10, n = 72 + PENTA[i] + (c.l > .78 ? 12 : c.l < .3 ? -12 : 0), f = midi(n) * jit(6);
+    vo(s, f * .75, 0, .09, "pulse", .3, f, .012); vo(s, f * 2, .012, .12, "triangle", .2); nz(s, 0, .035, .18, "bandpass", 3200); },
+  /* a right capsule: a rising two-note chime; on a streak an arpeggio climbs after it */
+  right: function(s, k){ var j = jit(8), b = 76 + Math.min(k || 0, 7);
+    vo(s, midi(b) * j, 0, .09, "pulse", .26); vo(s, midi(b + 5) * j, .07, .22, "pulse", .26); vo(s, midi(b + 12) * j, .07, .26, "triangle", .3);
+    for (var a = 0, A = [0, 4, 7, 12, 16]; a < Math.min(A.length, (k || 0)); a++) vo(s, midi(b + 12 + A[a]) * j, .17 + a * .045, .08, "triangle", .2); },
+  /* a wrong capsule: a short low bonk, round, not harsh */
+  wrong: function(s){ var f = 165 * jit(); vo(s, f, 0, .2, "triangle", .6, f * .55, .16); vo(s, f / 2, 0, .16, "pulse", .14, f * .3); nz(s, 0, .06, .2, "lowpass", 900, 200); },
+  /* a right capsule that got away: a soft falling blip */
+  missed: function(s){ var f = midi(76) * jit(); vo(s, f, 0, .2, "triangle", .3, f * .6, .18); vo(s, f * .5, .02, .16, "pulse", .08, f * .3); },
+  launch: function(s){ vo(s, midi(67), 0, .1, "pulse", .2, midi(79), .08); },
+  lost: function(s){ [67, 64, 60].forEach(function(n, i){ vo(s, midi(n), i * .09, .1, "pulse", .26); }); vo(s, midi(55), .27, .32, "triangle", .45, midi(43), .3); },
+  clear: function(s){ [72, 76, 79, 84].forEach(function(n, i){ vo(s, midi(n), i * .075, .09, "pulse", .26); vo(s, midi(n - 12), i * .075, .09, "triangle", .3); });
+    [84, 88, 91].forEach(function(n){ vo(s, midi(n), .32, .45, n === 88 ? "pulse" : "triangle", .2); }); vo(s, midi(48), .32, .4, "triangle", .45); },
+  win: function(s){ [72, 72, 72, 76, 79, 76, 79].forEach(function(n, i){ vo(s, midi(n), [0, .1, .2, .3, .45, .6, .7][i], .1, "pulse", .26); vo(s, midi(n - 12), [0, .1, .2, .3, .45, .6, .7][i], .1, "triangle", .28); });
+    [84, 88, 91].forEach(function(n){ vo(s, midi(n), .82, .6, "triangle", .22); }); vo(s, midi(84), .82, .5, "pulse", .16); vo(s, midi(48), .82, .55, "triangle", .45); },
+  over: function(s){ [67, 66, 65].forEach(function(n, i){ vo(s, midi(n), i * .2, .17, "pulse", .26); vo(s, midi(n - 12), i * .2, .17, "triangle", .3); });
+    vo(s, midi(64), .6, .55, "pulse", .22, midi(60), .5); vo(s, midi(48), .6, .6, "triangle", .45, midi(40), .55); },
+  best: function(s){ [72, 76, 79, 84, 88, 91].forEach(function(n, i){ vo(s, midi(n), i * .065, .09, "pulse", .24); });
+    for (var t = 0; t < 6; t++) vo(s, midi(t % 2 ? 96 : 91), .42 + t * .05, .06, "triangle", .16);
+    [84, 88, 91, 96].forEach(function(n){ vo(s, midi(n), .72, .7, "triangle", .2); }); vo(s, midi(88), .72, .6, "pulse", .14); vo(s, midi(48), .72, .7, "triangle", .45); }
+};
+/* the old ArcadeFX effects stand in if an older cached arcadefx.js has no effects bus for the game */
+var OLD = {paddle: "paddle", wall: "wall", brick: "stone", right: "pop", wrong: "wrong", missed: "wall", launch: "launch", lost: "lose", clear: "clear", win: "clear", over: "lose"};
+function sfx(kind, arg){
+  if (!AFX.fxOut){ if (kind === "best") AFX.sfx("best"); else if (OLD[kind]) R.sfx(OLD[kind], arg); return; }
+  var s = bus(); if (!s) return; try { CSFX[kind](s, arg); } catch(e){}
+}
+/* the music sits under the effects only while a game is being played */
+function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); }
+function music(){ duck(true); AFX.musicStart("prism"); }
+
 /* ---------- a new game ---------- */
 function newGame(){
   var m = modeOf(), seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0;
@@ -260,12 +335,12 @@ function startRound(){
   say("Round " + (G.n + 1) + total + ". " + r.text + " " + r.intro + " Catch the capsules that fit the rule and let the others fall.");
 }
 function shuffle2(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(G.rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-function serve(fresh){ G.sub = fresh ? "intro" : "serve"; G.t = 0; G.vx = G.vy = 0; G.bx = G.padX + G.padW / 2 - BS / 2; G.by = PY - BS; }
+function serve(fresh){ G.sub = fresh ? "intro" : "serve"; G.t = 0; G.rally = 0; G.vx = G.vy = 0; G.bx = G.padX + G.padW / 2 - BS / 2; G.by = PY - BS; }
 /* seconds from the start of a serve (or a round's rule card) until the ball goes by itself */
 function serveIn(){ return TUNE.serveWait[G.mode] + (G.sub === "intro" ? TUNE.introWait[G.mode] : 0); }
 function launch(){
   if (G.sub !== "intro" && G.sub !== "serve") return;
-  var a = (G.rng() - .5) * .7; G.vx = Math.sin(a) * G.speed; G.vy = -Math.cos(a) * G.speed; G.sub = "play"; G.t = 0; R.sfx("launch");
+  var a = (G.rng() - .5) * .7; G.vx = Math.sin(a) * G.speed; G.vy = -Math.cos(a) * G.speed; G.sub = "play"; G.t = 0; sfx("launch");
 }
 /* Mugi's note shows in the rule card at the top (never over the field) and in the panel under the screen */
 function toast(t, secs){ G.toast = t; G.toastT = secs || 3.2; say(t); note(t); }
@@ -275,7 +350,7 @@ function note(t){ var n = document.getElementById("note"); if (n) n.textContent 
 /* every brick breaks when the ball hits it, and drops a capsule of its color */
 function hit(b){
   b.st = 2; if (b.target) G.left--;
-  R.sfx("stone"); burst(b.x + BW / 2, b.y + BH / 2, b.hex, 6);
+  sfx("brick", b.hex); burst(b.x + BW / 2, b.y + BH / 2, b.hex, 6);
   for (var k = 0; k < CAPS.length; k++){ var c = CAPS[k]; if (c.on) continue;
     c.on = true; c.x = b.x + (BW - CW) / 2; c.y = b.y; c.hex = b.hex; c.lit = b.lit; c.mark = b.mark; c.ink = b.ink; c.target = b.target; c.why = b.why; c.ratio = b.ratio; break; }
 }
@@ -284,10 +359,10 @@ function caught(c){
   c.on = false;
   if (c.target){
     G.caught++; G.rc++; G.combo++; var pts = 100 + 25 * Math.min(8, G.combo - 1); G.score += pts;
-    R.sfx("pop", G.combo - 1); burst(c.x + CW / 2, PY, c.hex, 8);
+    sfx("right", G.combo - 1); burst(c.x + CW / 2, PY, c.hex, 8);
     popup(c.x + CW / 2, PY - 12, c.ratio ? (Math.floor(c.ratio * 10) / 10).toFixed(1) + ":1" : "+" + pts, P.gold);
   } else {
-    G.wrong++; G.rw++; G.combo = 0; G.score = Math.max(0, G.score - TUNE.wrongPts); R.sfx("wrong"); popup(c.x + CW / 2, PY - 12, "-" + TUNE.wrongPts, P.pink);
+    G.wrong++; G.rw++; G.combo = 0; G.score = Math.max(0, G.score - TUNE.wrongPts); sfx("wrong"); popup(c.x + CW / 2, PY - 12, "-" + TUNE.wrongPts, P.pink);
     if (G.mode === "relaxed"){ toast("Not that one. " + c.why); G.hold = TUNE.notePause; }
     else { G.hearts--; if (!RM) G.shake = .25; toast("−1 heart. " + c.why); if (G.hearts <= 0) return over("GAME OVER"); }
   }
@@ -296,7 +371,7 @@ function caught(c){
 /* a right capsule that falls past is a soft miss: no heart, but the streak ends */
 function fell(c){
   c.on = false;
-  if (c.target){ G.missed++; G.rm++; G.combo = 0; R.sfx("wall"); popup(c.x + CW / 2, PY - 6, "MISSED", P.stone3); }
+  if (c.target){ G.missed++; G.rm++; G.combo = 0; sfx("missed"); popup(c.x + CW / 2, PY - 6, "MISSED", P.stone3); }
   checkEnd();
 }
 function checkEnd(){ if (G.sub !== "end" && G.left <= 0 && !capsLive(true) && G.sub !== "clear" && G.sub !== "skip") clearRound(); }
@@ -304,13 +379,13 @@ function logRound(cleared){ var r = G.rule; G.log.push({title: r.title, text: r.
 function clearRound(){
   var perfect = G.rc === G.rule.targets.length && !G.rw, bonus = 200 + (perfect ? 200 : 0) + (G.mode === "endless" ? 25 * G.n : 0); G.score += bonus;
   if (G.mode !== "relaxed") G.hearts = Math.min(TUNE.maxHearts, G.hearts + 1);
-  logRound(true); R.sfx("clear"); G.sub = "clear"; G.t = 0; G.vx = G.vy = 0;
+  logRound(true); sfx("clear"); G.sub = "clear"; G.t = 0; G.vx = G.vy = 0;
   popup(W / 2, 150, (perfect ? "PERFECT +" : "CLEAR +") + bonus, P.gold);
   say("Round clear. You caught " + G.rc + " of " + G.rule.targets.length + (G.rw ? ", and " + G.rw + " wrong." : ".") + " Score " + G.score + ".");
 }
 function nextRound(){ G.n++; if (G.mode !== "endless" && G.n >= 5) return over("STAGE CLEAR!"); if (G.mode === "timed" && G.clock <= 0) return over("TIME UP!"); startRound(); }
 function lost(){
-  R.sfx("lose");
+  sfx("lost");
   if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast("Out of balls! Next rule!", 2.4); return; } }
   else if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); toast("Lost the ball: −" + TUNE.penalty + " seconds.", 1.6); }
   else { G.hearts = Math.max(0, G.hearts - 1); if (!RM) G.shake = .25; if (G.hearts <= 0) return over("GAME OVER"); }
@@ -320,7 +395,7 @@ function over(label){
   if (G.sub === "end") return;
   if (G.log.length < G.n + 1 && G.rule && G.sub !== "skip" && G.sub !== "clear") logRound(false);
   if (G.mode === "timed" && label === "STAGE CLEAR!" && G.clock > 0){ var tb = 5 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 160, "TIME +" + tb, P.teal); }
-  G.end = label; G.sub = "end"; G.t = 0; G.vx = G.vy = 0; AFX.musicStop(); R.session.off();
+  G.end = label; G.sub = "end"; G.t = 0; G.vx = G.vy = 0; AFX.musicStop(); duck(false); R.session.off(); sfx(label === "STAGE CLEAR!" ? "win" : "over");
   say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "Stage clear! All five rounds done.");
 }
 
@@ -364,13 +439,13 @@ function physics(dt){
   var g1 = G, i, b;
   /* x */
   g1.bx += g1.vx * dt;
-  if (g1.bx < 4){ g1.bx = 4; g1.vx = Math.abs(g1.vx); R.sfx("wall"); } else if (g1.bx + BS > W - 4){ g1.bx = W - 4 - BS; g1.vx = -Math.abs(g1.vx); R.sfx("wall"); }
+  if (g1.bx < 4){ g1.bx = 4; g1.vx = Math.abs(g1.vx); sfx("wall"); } else if (g1.bx + BS > W - 4){ g1.bx = W - 4 - BS; g1.vx = -Math.abs(g1.vx); sfx("wall"); }
   g0x = g1.bx; g0y = g1.by;
   for (i = 0; i < g1.bricks.length; i++){ b = g1.bricks[i]; if (b.st === 2 || !overlap(b)) continue;
     if (g1.vx > 0) g1.bx = b.x - BS; else g1.bx = b.x + BW; g1.vx = -g1.vx; hit(b); break; }
   /* y */
   g1.by += g1.vy * dt;
-  if (g1.by < TOP){ g1.by = TOP; g1.vy = Math.abs(g1.vy); R.sfx("wall"); }
+  if (g1.by < TOP){ g1.by = TOP; g1.vy = Math.abs(g1.vy); sfx("wall"); }
   g0x = g1.bx; g0y = g1.by;
   for (i = 0; i < g1.bricks.length; i++){ b = g1.bricks[i]; if (b.st === 2 || !overlap(b)) continue;
     if (g1.vy > 0) g1.by = b.y - BS; else g1.by = b.y + BH; g1.vy = -g1.vy; hit(b); break; }
@@ -378,7 +453,7 @@ function physics(dt){
   if (g1.vy > 0 && g1.by + BS >= PY && g1.by + BS <= PY + 5 && g1.bx + BS > g1.padX - 1 && g1.bx < g1.padX + g1.padW + 1){
     var a = R.clamp((g1.bx + BS / 2 - (g1.padX + g1.padW / 2)) / (g1.padW / 2), -1, 1) * 1.05;
     if (Math.abs(a) < .14) a = (a < 0 || (a === 0 && G.rng() < .5) ? -1 : 1) * (.14 + G.rng() * .1);   /* never straight up: no endless vertical loops */
-    g1.vx = Math.sin(a) * g1.speed; g1.vy = -Math.cos(a) * g1.speed; g1.by = PY - BS; R.sfx("paddle");
+    g1.vx = Math.sin(a) * g1.speed; g1.vy = -Math.cos(a) * g1.speed; g1.by = PY - BS; sfx("paddle", g1.rally++);
   }
   /* keep the ball from sliding along flat (a minimum climb) */
   if (Math.abs(g1.vy) < g1.speed * .3){ g1.vy = (g1.vy < 0 ? -1 : 1) * g1.speed * .3; g1.vx = (g1.vx < 0 ? -1 : 1) * Math.sqrt(g1.speed * g1.speed - g1.vy * g1.vy); }
@@ -518,8 +593,8 @@ function setPaused(b){
   if (paused === b) return; paused = b; var pz = document.getElementById("pz"), mn = document.getElementById("menu");
   if (pz){ pz.setAttribute("aria-pressed", String(b)); pz.setAttribute("aria-label", b ? "Resume" : "Pause"); pz.innerHTML = b ? PLAY_SVG : PAUSE_SVG; }
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
-  if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { inp.take(); R.session.on(); AFX.musicStart("prism"); say("Playing."); if (state === "play") cv.focus({preventScroll: true}); }
+  if (b){ R.sfx("pause"); AFX.musicStop(); duck(false); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); music(); say("Playing."); if (state === "play") cv.focus({preventScroll: true}); }
 }
 /* the pause menu: everything that used to sit around the screen */
 function menuHTML(){
@@ -545,9 +620,9 @@ function tap(){ tapAt({tap: true, zone: true, key: true}); }
 function start(){
   R.unlock(); R.sfx("start"); state = "play"; paused = false; inp.active = true; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
-  panelPlay(); newGame(); R.play(true); AFX.musicStart("prism"); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
+  panelPlay(); newGame(); R.play(true); music(); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
 }
-function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; } document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
+function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); duck(false); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; } document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
 function sndBtns(){
   var on = AFX.soundOn(), mu = AFX.musicOn();
   return '<button class="iconbtn" id="snd" aria-pressed="' + on + '" aria-label="Sound effects" title="Sound ' + (on ? "on" : "off") + '"><span aria-hidden="true">' + (on ? "🔊" : "🔇") + '</span></button>' +
@@ -579,13 +654,13 @@ function sizeCrt(){ var c = scr && scr.querySelector(".crt"); if (!c) return;
 
 /* ---------- results: score, what you caught for each rule, what you learned ---------- */
 function results(){
-  state = "res"; paused = false; AFX.musicStop(); R.session.off(); R.play(false);
+  state = "res"; paused = false; AFX.musicStop(); duck(false); R.session.off(); R.play(false);
   var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
   var entry = G.score > 0 ? AFX.add(st, key, G.score) : null; ICA.save();
   /* the grade: right capsules caught, against every right capsule plus every wrong one caught */
   var grade = AFX.grade(G.caught, G.targets + G.wrong, 10), cleared = G.log.filter(function(x){ return x.cleared; }).length;
-  AFX.sfx(isBest ? "best" : G.wrong === 0 && G.missed === 0 ? "clear" : "end");
+  if (isBest) sfx("best");   /* the game-over or stage-clear jingle has just played */
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
   var line = first ? "First score on the board! Now beat it." : isBest ? "New record! That’s your best yet." : grade === "S" ? "Every capsule right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? "Solid run! The notes above can push you higher." : "Not bad! Check the notes above, then go again.";
   /* notes: topics with slips first, then the rest in the order played; one note per lesson, at most four */
@@ -626,7 +701,7 @@ function confirmQuit(then){
   d.innerHTML = '<h2 id="qdt">Quit Color Match?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
   document.body.appendChild(d);
   d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
-  d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } else { cv.focus({preventScroll: true}); } });
+  d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); duck(false); R.session.off(); then(); } else { cv.focus({preventScroll: true}); } });
   if (d.showModal) d.showModal(); else d.setAttribute("open", "");
 }
 
@@ -664,8 +739,8 @@ function mount(){
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
     if (e.target.closest("#pz")){ setPaused(!paused); return; }
     if (e.target.closest("#resume")){ setPaused(false); return; }
-    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); R.sfx("tick"); if (AFX.soundOn() && state === "play" && !paused) AFX.musicStart("prism"); return; }
-    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) AFX.musicStart("prism"); return; }
+    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); R.sfx("tick"); if (AFX.soundOn() && state === "play" && !paused) music(); return; }
+    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) music(); return; }
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
@@ -683,7 +758,7 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("prism", {bpm: 140,
 
 root.ColorMatch = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_arcade.py): the live game state */
-  _g: function(){ return G; }, _state: function(){ return state; }, _tap: function(){ tap(); },
+  _g: function(){ return G; }, _sfx: sfx, _state: function(){ return state; }, _tap: function(){ tap(); },
   /* runs the game without drawing, as fast as it goes, with bot(G) called every step (the play-test in tools/) */
   _spawn: function(target){ var b = G.bricks.filter(function(x){ return x.st !== 2 && x.target === target; })[0] || G.bricks[0]; hit(b); var c = CAPS.filter(function(x){ return x.on; }).pop(); c.x = G.padX + G.padW / 2 - CW / 2; c.y = PY - CH - 4; return c; },
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};
