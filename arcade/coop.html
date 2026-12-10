@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Coop Corners · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Coop Corners: a retro maze quiz. Read a question from your lessons, then run the IT Chick to the nest in the corner with the right answer before the Glitches catch her.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=211">
+<link rel="stylesheet" href="retro.css?v=3">
+<style>
+/* Coop Corners' own bits on top of the retro shell (retro.css): the text layer over the canvas (question strip, the four
+   answer signs, the reading and answer cards), the thumb pad, the course picker and the question list on the results.
+   The text layer is HTML so answers stay sharp and readable at 412 px (and Japanese shows in the Japanese courses). */
+.cc-ov{position:absolute;z-index:1;pointer-events:none;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;color:#fffcf0;--u:2.5px;--tx:1}
+.cc-ov[hidden],.cc-ov.off{display:none}
+.cc-ov>*{position:absolute;box-sizing:border-box}
+.cc-ov code{font-family:var(--mono);font-size:.92em;background:rgba(255,255,255,.1);padding:0 .15em;border-radius:3px}
+.cc-ov [hidden]{display:none!important}
+.cc-q{display:flex;align-items:center;padding:0 .45em;overflow:hidden}
+.cc-q .qt{display:block;width:100%;max-height:100%;overflow:hidden;line-height:1.24;font-weight:700;color:#fffcf0;overflow-wrap:anywhere}
+.cc-sign{display:flex;align-items:center;overflow:hidden}
+.cc-sign .t{display:block;width:100%;max-height:100%;overflow:hidden;line-height:1.13;font-weight:700;color:#fffcf0;padding:0 .2em;overflow-wrap:break-word}
+.cc-sign.s1 .t,.cc-sign.s3 .t{text-align:right}
+.cc-sign.ok .t{color:#ffd65c}
+.cc-sign.no .t{color:#f6c8c0;text-decoration:line-through;text-decoration-thickness:2px}
+/* the cards: the question while the coop waits, then right / not quite with the why */
+.cc-card{display:flex;flex-direction:column;gap:calc(var(--u)*2.4);padding:calc(var(--u)*3) calc(var(--u)*3.6);background:#f6ead2;color:#2e1d15;border:3px solid #3b2419;border-radius:6px;
+  box-shadow:0 0 0 2px #ecaa3e,0 6px 0 rgba(0,0,0,.35);pointer-events:auto;overflow:hidden}
+.cc-card p{margin:0}
+.cc-card .ch{font-family:var(--px);font-size:max(10px,calc(var(--u)*3.7*var(--tx)));letter-spacing:.06em;color:#a24a28;line-height:1.25}
+.cc-card .cq{flex:0 1 auto;min-height:0;overflow:hidden;font-weight:700;line-height:1.3;overflow-wrap:anywhere;padding:calc(var(--u)*2) 0}
+.cc-card .cs{font-size:max(12px,calc(var(--u)*4.6*var(--tx)));color:#6b5444;line-height:1.3}
+.cc-card .cbar{flex:none;height:6px;background:#e2cfae;border:1px solid #3b2419}
+.cc-card .cbar i{display:block;height:100%;background:#f28434;transform-origin:left}
+.cc-card .cgo{flex:none;min-height:48px;font-family:var(--px);font-weight:700;font-size:max(16px,calc(var(--u)*6.4));letter-spacing:.08em;background:#3b2419;color:#ffd65c;border:3px solid #ffd65c;border-radius:10px;
+  box-shadow:0 4px 0 #8c5c3e;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.cc-card .cgo:active{transform:translateY(3px);box-shadow:0 1px 0 #8c5c3e}
+.cc-card .cgo:focus-visible{outline:3px solid #1f5a5c;outline-offset:2px}
+.cc-card .cgo:disabled{opacity:.6}
+.cc-card.judge{gap:calc(var(--u)*1.6)}
+.cc-card.judge .ct{font-family:var(--px);font-weight:700;font-size:max(16px,calc(var(--u)*6.6));letter-spacing:.06em;line-height:1.1}
+.cc-card.good{box-shadow:0 0 0 3px #ffd65c,0 6px 0 rgba(0,0,0,.35)}
+.cc-card.good .ct{color:#1f5a5c}
+.cc-card.bad{box-shadow:0 0 0 3px #f6968c,0 6px 0 rgba(0,0,0,.35)}
+.cc-card.bad .ct{color:#a24a28}
+.cc-card .ca{font-weight:700;font-size:max(13px,calc(var(--u)*5.2*var(--tx)));line-height:1.25}
+.cc-card .cl{display:inline-grid;place-items:center;min-width:1.4em;height:1.4em;margin-right:.25em;background:#3b2419;color:#ffd65c;font-family:var(--px);border-radius:3px}
+.cc-card .cw{flex:0 1 auto;min-height:0;overflow:hidden;line-height:1.3;overflow-wrap:anywhere}
+.cc-card .cx{color:#6b5444}
+.cc-card .cs.nudge{color:#a24a28;font-weight:700}
+.cc-card .sk{font-size:.6em;color:#7d6012;letter-spacing:.04em;white-space:nowrap}
+.cc-card .cq{box-sizing:border-box}
+.cc-card .cgo{min-height:44px}
+/* the thumb pad under the coop (phones held upright): hold an arrow, or slide between them */
+.cc-pad{display:none}
+html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;flex:1 1 0;align-self:stretch;min-height:0;position:relative;touch-action:none;padding:6px 0 10px;box-sizing:border-box}
+@media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .cc-pad{display:none}}
+.cc-pad .dp{position:relative;height:min(172px,100%);aspect-ratio:1/1;max-width:80vw}
+.cc-pad .ar{position:absolute;background:rgba(246,234,210,.1);border:2px solid rgba(239,205,110,.45);box-sizing:border-box}
+.cc-pad .ar::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border:9px solid transparent;transform:translate(-50%,-50%)}
+.cc-pad .up{left:33%;top:0;width:34%;height:37%;border-radius:10px 10px 2px 2px}
+.cc-pad .up::after{border-bottom-color:#efcd6e;margin-top:-5px}
+.cc-pad .down{left:33%;bottom:0;width:34%;height:37%;border-radius:2px 2px 10px 10px}
+.cc-pad .down::after{border-top-color:#efcd6e;margin-top:5px}
+.cc-pad .left{left:0;top:33%;width:37%;height:34%;border-radius:10px 2px 2px 10px}
+.cc-pad .left::after{border-right-color:#efcd6e;margin-left:-5px}
+.cc-pad .right{right:0;top:33%;width:37%;height:34%;border-radius:2px 10px 10px 2px}
+.cc-pad .right::after{border-left-color:#efcd6e;margin-left:5px}
+.cc-pad .ar.on{background:rgba(239,205,110,.38);border-color:#ffd65c}
+.cc-pad .hub{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;background:rgba(246,234,210,.06)}
+.cc-pad .lbl{font-family:var(--px);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,234,210,.45);margin-top:6px}
+/* the course picker */
+.cc-sel{min-height:44px;font:inherit;font-weight:700;border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:10px;padding:8px 10px;max-width:100%}
+.rg-panel h2 label{cursor:pointer}
+/* the results: every question with its answer */
+.cc-qs ol{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.cc-qs li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:6px;font-size:.9em;line-height:1.35}
+.cc-qs .ok,.cc-qs .no{font-family:var(--px);font-size:12px}
+.cc-qs .ok{color:var(--rg-gG)}
+.cc-qs .no{color:var(--rg-gR)}
+.cc-qs .cq2{min-width:0;overflow-wrap:anywhere}
+.cc-qs .ra{color:var(--rg-soft)}
+.cc-qs .ra,.rg-learn li b{font-weight:700}
+.cc-qs .yp{font-weight:400}
+.rg-learn li a{display:inline}
+.rg-learn .lq{color:var(--rg-soft);font-size:.92em}
+@media (pointer:coarse){#cv:focus-visible{outline:none}}
+@media (prefers-reduced-motion:reduce){.cc-card .cgo:active{transform:none}}
+</style>
+<script src="../shared/engine.js?v=211"></script>
+<script src="../shared/chipmusic.js?v=2"></script>
+<script src="../shared/arcadefx.js?v=211"></script>
+<script src="../shared/chickpix.js?v=1"></script>
+<script src="retro.js?v=4"></script>
+<script src="coop.js?v=2"></script>
+</head>
+<body>
+<main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
+<noscript><p style="padding:16px">Coop Corners needs JavaScript to run.</p></noscript>
+<script>
+/* Coop Corners: a Pac-Man-style quiz maze (arcade/coop.js on the retro shell, arcade/retro.js). */
+ICA.base = "../";
+ICA.topbar("Coop Corners");
+ICA.applySettings && ICA.applySettings();
+CoopCorners.mount();
+</script>
+</body>
+</html>

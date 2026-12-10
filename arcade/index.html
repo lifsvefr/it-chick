@@ -22,14 +22,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=210">
-<script src="../shared/catalog.js?v=210"></script>
-<script src="../shared/engine.js?v=210"></script>
-<script src="../shared/kanjilab.js?v=210"></script>
+<link rel="stylesheet" href="../shared/style.css?v=211">
+<script src="../shared/catalog.js?v=211"></script>
+<script src="../shared/engine.js?v=211"></script>
+<script src="../shared/kanjilab.js?v=211"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=205"></script>
-<script src="../shared/arcadefx.js?v=210"></script>
+<script src="../shared/arcadefx.js?v=211"></script>
 <style>
 /* ---------- landing: two 2×2 grids of game cards ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -363,8 +363,12 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .duo .sh .small{font-size:.78em}
 .duo .games{grid-template-columns:repeat(2,minmax(0,1fr))}
 /* Expression and History (Dec 2026, Which Came First?): one card each, side by side next to Coding */
-.duo>.exp,.duo>.his{grid-column:span 1}
-.duo .exp .games,.duo .his .games{grid-template-columns:minmax(0,1fr)}
+.duo>.exp,.duo>.his,.duo>.rev{grid-column:span 1}
+.duo .exp .games,.duo .his .games,.duo .rev .games{grid-template-columns:minmax(0,1fr)}
+/* Review (Dec 2026, Coop Corners): a fifth column on wide screens */
+@media (min-width:600px){.duo{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .duo .exp .sh .small,.duo .his .sh .small,.duo .rev .sh .small{display:none}
+  .duo .gc .mq{white-space:normal;line-height:1.25;min-height:calc(2.5em + 8px);display:grid;place-items:center;text-wrap:balance}}
 @media (min-width:600px){.games{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
 @media (max-width:599px){
@@ -379,7 +383,7 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
   .duo .exp .sh .small{display:none}
   .duo{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .duo>.exp{grid-column:span 1}
-  .duo .his .sh .small{display:none}
+  .duo .his .sh .small,.duo .rev .sh .small{display:none}
   .duo .exp .games{grid-template-columns:minmax(0,1fr)}
   .duo .sh{margin-bottom:4px;line-height:1.2}
   .duo .sh h2{font-size:1em}
@@ -472,6 +476,7 @@ var ART = {
   color:'<g shape-rendering="crispEdges" style="stroke:#3b2419;stroke-width:1.5"><rect x="13" y="7" width="20" height="9" style="fill:#e0583a"/><rect x="36" y="7" width="20" height="9" style="fill:#f28434"/><rect x="64" y="7" width="20" height="9" style="fill:#5a8fd6"/><rect x="87" y="7" width="20" height="9" style="fill:#ffd65c"/><rect x="13" y="19" width="20" height="9" style="fill:#8d8079"/><rect x="36" y="19" width="20" height="9" style="fill:#3c8d93"/><rect x="64" y="19" width="20" height="9" style="fill:#a05a9c"/><rect x="87" y="19" width="20" height="9" style="fill:#7fb069"/><rect x="44" y="58" width="32" height="6" style="fill:#8c5c3e"/></g><g class="mv idle"><rect x="70" y="38" width="7" height="7" rx="2" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M66 47 l-6 6 M62 45 l-6 3" style="fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round"/></g>',
   timeline:'<g shape-rendering="crispEdges"><path d="M8 58 H112" class="S" style="stroke:var(--soft);stroke-dasharray:3 3"/><rect x="14" y="40" width="16" height="16" class="A"/><rect x="38" y="40" width="16" height="16" class="A" style="opacity:.55"/><rect x="74" y="40" width="16" height="16" class="A"/><rect x="98" y="40" width="16" height="16" class="A" style="opacity:.55"/><rect x="63" y="38" width="2" height="20" class="G"/></g><g class="mv"><rect x="56" y="8" width="16" height="16" class="R"/><path d="M64 28 V34" class="S" style="stroke:var(--gold);stroke-width:2;stroke-dasharray:2 2"/></g><text x="80" y="20" font-size="12" class="P idle">?</text>',
   bug:'<g shape-rendering="crispEdges"><rect x="14" y="7" width="40" height="5" class="A"/><rect x="58" y="7" width="22" height="5" class="A" style="opacity:.55"/><rect x="14" y="17" width="26" height="5" class="A" style="opacity:.55"/><rect x="44" y="17" width="48" height="5" class="R"/><rect x="14" y="27" width="52" height="5" class="A"/><rect x="70" y="27" width="16" height="5" class="A" style="opacity:.55"/></g><g class="idle" shape-rendering="crispEdges"><path d="M95 13h3v2h2v-2h3v3h2v3h-2v2h3v3h-3v-2h-2v2h-3v-2h-2v2h-3v-3h3v-2h-2v-3h2z" class="R"/><rect x="97" y="17" width="2" height="2" class="P"/><rect x="101" y="17" width="2" height="2" class="P"/></g><path d="M60 38 V54" class="S" style="stroke:var(--gold);stroke-width:2;stroke-dasharray:3 3"/><g class="mv" shape-rendering="crispEdges"><path d="M57 54h6v3h3v3h4v6h-20v-6h4v-3h3z" class="K"/><rect x="59" y="58" width="2" height="2" class="G"/></g>',
+  coop:'<g shape-rendering="crispEdges"><path d="M10 6 H110 V64 H10 Z" style="fill:none;stroke:var(--soft);stroke-width:2"/><path d="M34 6 V26 M86 6 V26 M34 44 V64 M86 44 V64 M10 35 H24 M96 35 H110" style="fill:none;stroke:var(--soft);stroke-width:2"/><rect x="14" y="10" width="14" height="10" class="A"/><rect x="92" y="10" width="14" height="10" class="O"/><rect x="14" y="50" width="14" height="10" class="O"/><rect x="92" y="50" width="14" height="10" class="O"/><text x="21" y="18" font-size="9" text-anchor="middle" class="P">A</text><text x="99" y="18" font-size="9" text-anchor="middle" class="K">B</text><text x="21" y="58" font-size="9" text-anchor="middle" class="K">C</text><text x="99" y="58" font-size="9" text-anchor="middle" class="K">D</text><rect x="44" y="34" width="2" height="2" class="G"/><rect x="52" y="34" width="2" height="2" class="G"/><rect x="74" y="34" width="2" height="2" class="G"/></g><g class="mv"><circle cx="62" cy="35" r="6" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M67 34 l4 1.5 -4 1.5 z" style="fill:#f28434"/><circle cx="63.5" cy="33" r="1.1" style="fill:#3b2419"/></g><g class="idle" shape-rendering="crispEdges"><path d="M86 30h8v2h2v8h-2v-2h-2v2h-2v-2h-2v2h-2z" class="R"/><rect x="88" y="33" width="2" height="2" class="P"/><rect x="92" y="33" width="2" height="2" class="P"/></g>',
   chick:'<path d="M24 20 L11 34 L24 48" class="S"/><path d="M96 20 L109 34 L96 48" class="S"/><path d="M60 21 v-7 M55 22 l-3 -5" style="fill:none;stroke:#3b2419;stroke-width:2.5;stroke-linecap:round"/><ellipse cx="60" cy="37" rx="19" ry="17" style="fill:#ffd65c;stroke:#3b2419;stroke-width:2"/><circle cx="53" cy="33" r="2.4" style="fill:#3b2419"/><circle cx="67" cy="33" r="2.4" style="fill:#3b2419"/><path d="M56 39 h8 l-4 5 z" style="fill:#f28434"/><path d="M50 62 h6 M64 62 h6" style="fill:none;stroke:#f28434;stroke-width:2.5;stroke-linecap:round"/><g class="mv idle"><path d="M84 60 h14 m-5 -4 l5 4 -5 4" class="S"/></g><circle cx="16" cy="60" r="2.5" class="G idle"/>',
   practice:'<circle cx="44" cy="38" r="25" class="A"/><circle cx="44" cy="38" r="18" class="P"/><circle cx="44" cy="38" r="11" class="A"/><circle cx="44" cy="38" r="4.5" class="P"/><g class="mv"><g transform="translate(44 38) rotate(-32)"><path d="M8 0 H50" class="S" style="stroke:var(--ink);stroke-width:3"/><path d="M0 0 L11 -5.5 L11 5.5 Z" class="K"/><path d="M41 0 L52 0 L59 -8 L48 -8 Z M41 0 L52 0 L59 8 L48 8 Z" class="G" style="stroke:var(--panel);stroke-width:1"/></g></g><circle cx="100" cy="54" r="2.5" class="G idle"/><circle cx="16" cy="12" r="3" class="G idle"/>',
   cards:'<rect x="30" y="14" width="40" height="46" rx="6" class="O" transform="rotate(-14 50 37)"/><rect x="44" y="11" width="40" height="46" rx="6" class="O" transform="rotate(-3 64 34)"/><g class="mv"><g transform="rotate(9 76 33)"><rect x="56" y="10" width="40" height="46" rx="6" class="A"/><text x="76" y="33" text-anchor="middle" dominant-baseline="central" font-size="26" class="P">?</text></g></g><path d="M18 22 l4 4 M22 22 l-4 4" class="S idle"/>',
@@ -533,7 +538,9 @@ function home(){
     '<section aria-labelledby="h-exp" class="exp"><div class="sh"><h2 id="h-exp">Expression</h2><span class="small muted">Design</span></div>'+
     '<div class="games">'+card("color","Color Match","color","Color rules","a3",{href:"color.html", retro:"color"})+'</div></section>'+
     '<section aria-labelledby="h-his" class="his"><div class="sh"><h2 id="h-his">History</h2><span class="small muted">Timelines</span></div>'+
-    '<div class="games">'+card("timeline","Which Came First?","timeline","Order in time","a2",{href:"timeline.html", retro:"timeline"})+'</div></section></div>'+
+    '<div class="games">'+card("timeline","Which Came First?","timeline","Order in time","a2",{href:"timeline.html", retro:"timeline"})+'</div></section>'+
+    '<section aria-labelledby="h-rev" class="rev"><div class="sh"><h2 id="h-rev">Review</h2><span class="small muted">All your courses</span></div>'+
+    '<div class="games">'+card("coop","Coop Corners","coop","Corner quiz","a4",{href:"coop.html", retro:"coop"})+'</div></section></div>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana","a2")+
@@ -665,7 +672,9 @@ var MODES = {
   /* Bug Hunt (arcade/bug.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.bug for the score plate */
   bug:      {def:"normal", list:[["normal","Normal","No clock. Shoot the line with the bug.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Bugs keep coming. How far can you go?","ENDLESS"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
-  timeline: {def:"normal", list:[["normal","Normal","No clock. Drop each event into its place in time.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Rows keep coming. How far can you go?","ENDLESS"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}}
+  timeline: {def:"normal", list:[["normal","Normal","No clock. Drop each event into its place in time.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Rows keep coming. How far can you go?","ENDLESS"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
+  /* Coop Corners (arcade/coop.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.coop for the score plate */
+  coop:     {def:"normal", list:[["normal","Normal","No clock. Read, then run to the right corner.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Questions keep coming. How far can you go?","ENDLESS"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
 (function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":99999, "survival.std":99999, "sprint.relaxed":99999, "sprint.endless":99999, "match.relaxed":99999, "match.timed":99999,

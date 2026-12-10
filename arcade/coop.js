@@ -1,0 +1,1164 @@
+/* IT CHICK Academy · Coop Corners (Arcade, retro games). "Four Corners" meets Pac-Man.
+   Each round a question from the site's own lesson banks appears, and the coop FREEZES while you read it. The four answers
+   hang on signs by the four nests in the corners: A top left, B top right, C bottom left, D bottom right. Then press GO and
+   steer the IT Chick (Chick Code's chick) through the coop to the nest with your answer; walking in locks it in.
+   Seeds (corn) are pecked on the way for bonus points; a golden power seed now and then lets the chick scare the Glitches.
+   The Glitches (little static gremlins) chase: Blip chases, Zap heads to where you are going, Fuzz wanders.
+   Questions: the learner's own courses (ICA.load().tracks; the core four if none are chosen) or one course picked on the
+   title screen. The questions come from data/coop/<track>.js (tools/build_coop_bank.js): only 4-option, one-answer items
+   with short options (40 characters at most) and a question that fits; no figures, no "all of the above", no Japanese
+   outside the Japanese courses, and nothing that needs its lesson ("this unit", "in the Design Lab"...: CTX below).
+   Options are shuffled; the right corner is random for each question, but no corner more than 3 times in any 10 and never
+   3 times in a row. The "why" is the bank's own (without a "Right." opener).
+   A standard game is 10 questions in 3 stages (3 mazes: the Barnyard, the Circuit Coop, the Glitch Grid), about 3 minutes.
+   Modes (arcade.modes.coop): Normal (the coop waits for GO; slow Glitches that never block a nest; a Glitch only knocks the
+   chick back to the middle; a wrong nest scores nothing), Time Attack (150 s; the coop starts on its own after a reading
+   bar of 2.5 s + 0.06 s a character, 8-20 s; 3 hearts for wrong nests; a Glitch costs 5 seconds; time left is bonus),
+   Endless (questions keep coming, the Glitches speed up slowly, 3 hearts for wrong nests and Glitches, a streak of 5 gives
+   one back). Keys 1-4 walk the chick to a nest, round the Glitches when they can. Boards: arcade.boards["coop.<mode>"].
+   The text layer follows the site's text size setting. Tuning: TUNE below.
+   Test: tools/check_coop.py (node checks of CORE, then the page with Playwright, bots and screenshots). */
+(function(root){
+"use strict";
+
+/* =====================================================================
+   CORE: mazes, question filter, dealing and paths (no DOM; tools/check_coop.py loads it in node)
+   ===================================================================== */
+var CORE = (function(){
+  /* the top half of each coop (rows 0-8 of 17); the bottom half mirrors it. # fence, . seed, o power seed, S start,
+     A / B nests (C / D below). Ports: where the Glitches boot up, [row, col], in the order chaser, ambusher, wanderer. */
+  var LAYOUTS = [
+    {id: "barn", name: "THE BARNYARD", n: 2, ports: [[4, 9], [12, 9]], rows: [
+      "###################",
+      "#A.......#.......B#",
+      "#.##.###.#.###.##.#",
+      "#o##.###.#.###.##o#",
+      "#.................#",
+      "#.##.#.#####.#.##.#",
+      "#....#...#...#....#",
+      "####.###.#.###.####",
+      "####.....S.....####"]},
+    {id: "circ", name: "THE CIRCUIT COOP", n: 3, ports: [[1, 9], [15, 9], [7, 3]], rows: [
+      "###################",
+      "#A...#.......#...B#",
+      "#.##.#.#####.#.##.#",
+      "#o...............o#",
+      "##.#.##.#.#.##.#.##",
+      "#..#....#.#....#..#",
+      "#.###.###.###.###.#",
+      "#.....#.....#.....#",
+      "###.#.#..S..#.#.###"]},
+    {id: "grid", name: "THE GLITCH GRID", n: 3, ports: [[1, 9], [15, 9], [6, 15]], rows: [
+      "###################",
+      "#A....#.....#....B#",
+      "#.###.#.###.#.###.#",
+      "#.#......#......#.#",
+      "#...###..#..###...#",
+      "###.#.........#.###",
+      "#o..#.##.#.##.#..o#",
+      "#.###.#..#..#.###.#",
+      "#.....#..S..#.....#"]}];
+  var MW = 19, MH = 17, DX = [0, 1, 0, -1], DY = [-1, 0, 1, 0];   /* directions: 0 up, 1 right, 2 down, 3 left */
+  var LETTERS = ["A", "B", "C", "D"], SHAPES = ["triangle", "circle", "square", "diamond"], CORNER = ["top left", "top right", "bottom left", "bottom right"];
+  var MAX_OPT = 40, MAX_Q = 190;
+  function full(L){ var top = L.rows; return top.concat(top.slice(0, 8).reverse().map(function(r){ return r.replace("A", "C").replace("B", "D"); })); }
+  /* a maze ready to play: tiles (0 fence, 1 path, 2 nest), seeds, the nests, the start, the ports, and the tiles next to
+     each nest that Glitches keep off in Normal ("approach") */
+  function build(k){
+    var L = LAYOUTS[k % LAYOUTS.length], rows = full(L), tile = [], seed = [], nests = [], start = null;
+    for (var y = 0; y < MH; y++) for (var x = 0; x < MW; x++){
+      var c = rows[y][x], i = y * MW + x;
+      tile[i] = c === "#" ? 0 : "ABCD".indexOf(c) > -1 ? 2 : 1;
+      seed[i] = c === "." ? 1 : c === "o" ? 2 : 0;
+      if ("ABCD".indexOf(c) > -1) nests["ABCD".indexOf(c)] = {k: "ABCD".indexOf(c), x: x, y: y};
+      if (c === "S") start = {x: x, y: y};
+    }
+    var ports = L.ports.map(function(p){ return {x: p[1], y: p[0]}; });
+    ports.forEach(function(p){ seed[p.y * MW + p.x] = 0; });
+    var approach = {};
+    nests.forEach(function(n){ for (var y2 = 0; y2 < MH; y2++) for (var x2 = 0; x2 < MW; x2++){ var d = Math.abs(x2 - n.x) + Math.abs(y2 - n.y);
+      if (tile[y2 * MW + x2] === 1 && d <= 3) approach[y2 * MW + x2] = Math.min(approach[y2 * MW + x2] || 9, d); } });
+    return {k: k % LAYOUTS.length, id: L.id, name: L.name, glitches: L.n, W: MW, H: MH, tile: tile, seed: seed, nests: nests, start: start, ports: ports, approach: approach};
+  }
+  function open(M, x, y){ return x >= 0 && y >= 0 && x < MW && y < MH && M.tile[y * MW + x] > 0; }
+  /* cheapest path by Dijkstra on the small grid; cost(x, y) adds to a step (Infinity = blocked). Returns the steps as directions. */
+  function path(M, sx, sy, tx, ty, cost){
+    var N = MW * MH, dist = new Array(N), prev = new Array(N), done = new Array(N), s = sy * MW + sx, t = ty * MW + tx;
+    for (var i = 0; i < N; i++){ dist[i] = Infinity; prev[i] = -1; done[i] = false; }
+    dist[s] = 0;
+    for (;;){
+      var u = -1, best = Infinity;
+      for (var j = 0; j < N; j++) if (!done[j] && dist[j] < best){ best = dist[j]; u = j; }
+      if (u < 0 || u === t) break; done[u] = true;
+      var ux = u % MW, uy = (u - ux) / MW;
+      for (var d = 0; d < 4; d++){ var nx = ux + DX[d], ny = uy + DY[d]; if (!open(M, nx, ny)) continue;
+        var v = ny * MW + nx; if (M.tile[v] === 2 && v !== t) continue;
+        var c = 1 + (cost ? cost(nx, ny) : 0); if (dist[u] + c < dist[v]){ dist[v] = dist[u] + c; prev[v] = u; } }
+    }
+    if (dist[t] === Infinity) return null;
+    var out = [], cur = t;
+    while (cur !== s){ var p = prev[cur], px = p % MW, py = (p - px) / MW, cx = cur % MW, cy = (cur - cx) / MW;
+      out.unshift(cx > px ? 1 : cx < px ? 3 : cy > py ? 2 : 0); cur = p; }
+    return out;
+  }
+
+  /* ---------- questions ---------- */
+  /* plain text of a bank string: glossary and Codex marks become their words, links their text, furigana its base */
+  function clean(s){
+    return String(s == null ? "" : s).replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, function(m, id, l){ return l || id.replace(/-/g, " "); })
+      .replace(/\{\{([a-z0-9-]+)(?:\|([^}]+))?\}\}/g, function(m, id, l){ return l || id.replace(/-/g, " "); })
+      .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, "$1");
+  }
+  /* plain text (for length checks and the screen reader): code spans are kept exactly as written (`7776 ** 2` stays
+     7776 ** 2); outside code, emphasis stars go and furigana keeps its base */
+  function plain(s){
+    return clean(s).split(/(`[^`]*`)/).map(function(seg, i){
+      if (i % 2) return seg.slice(1, -1);
+      return seg.replace(/\[\[kbd:([^\]]+)\]\]/g, "$1").replace(/\[([^\[\]]+)\]\{[^{}]+\}/g, "$1").replace(/\*+/g, "");
+    }).join("");
+  }
+  var JP = /[぀-ヿ㐀-䶿一-鿿！-｠]/;
+  var REF = /\b(all|none|both|neither) (of )?(the )?(above|these|options|answers)\b|^\s*(both|neither|all of|none of)\b|\b(option|answer) [A-D]\b|\b[A-D] (and|or) [A-D]\b/i;
+  /* items that only make sense inside their lesson (a unit, a lab, a worked example or project the learner made there),
+     found in the Dec 2026 play-test (reviews/2026-12-arcade/coop-playtest.md); tools/build_coop_bank.js reports the count */
+  var CTX = /\b(this|that|next|previous|earlier) (lesson|unit|course|track|module)\b|\bthe (lesson|course)\b|\b(lesson|unit) \d+\b|\bcovered in\b|\b(according to|from|in) (this|the) (reading|text|example|study|case|video)\b|\b(shown|listed|given|described|quoted|the [a-z]+) (above|below)\b|\b(above|below)\s*[?:.]?\s*$|\b(in|on|from|see|use|using) the (figure|card|lab|table|chart|graph|diagram|picture|image|screenshot|worksheet|rubric|checklist)\b|\b(Design|Formula|Web|Python|Data|Citation|Write|Writing|Kanji) Lab\b|\b(Color|Type) Studio\b|\bLicense Chooser\b|\bChick Code\b|\byour (final|photo story|poster|project|portfolio|draft|before[- ]and[- ]after|own notes)\b|\brubric\b|\bfour-step\b|\bsix-question\b|\btrack[’']s\b|\bphone version of (the|a)\b|\bdescribed (here|earlier)\b|\bthe (method|model|framework|steps) (from|in) (this|the)\b/i;
+  /* in the answers, only names of the site's tools and its units or lessons give a lesson away */
+  var CTX_O = /\b(this|that|next|previous) (lesson|unit|course|track)\b|\b(lesson|unit) \d+\b|\b(Design|Formula|Web|Python|Data|Citation|Write|Writing|Kanji) Lab\b|\b(Color|Type) Studio\b|\bLicense Chooser\b|\bChick Code\b/i;
+  function needsLesson(q){ return CTX.test(plain(q.q)) || q.options.some(function(o){ return CTX_O.test(plain(o.t)); }); }
+  var SEE = /\b(listen to|you hear|the audio|the clip|the recording below)\b|\b(the|this) (figure|chart|graph|image|picture|diagram|table|map|photo|screenshot) (above|below|shown)\b|\bshown (above|below)\b|\bin the (figure|picture|image|diagram)\b/i;
+  /* jpOK: the item's course teaches Japanese (Japanese Foundations, or Academic Japanese, Units 5-8 of Academic Language) */
+  function jpCourse(unit){ return /^e3u/.test(unit) || /^e1u[5-8]$/.test(unit); }
+  function eligible(q, noCtx){
+    if (!q || !q.options || q.options.length !== 4 || q.fig || q.audio || q.img) return false;
+    var ok = 0; for (var i = 0; i < 4; i++){ var o = q.options[i]; if (!o || typeof o.t !== "string") return false; if (o.ok) ok++; if (plain(o.t).length > MAX_OPT || !plain(o.t).trim() || REF.test(plain(o.t))) return false; }
+    if (ok !== 1 || (!noCtx && needsLesson(q))) return false;
+    var qt = plain(q.q); if (!qt || qt.length > MAX_Q || SEE.test(qt) || /\n/.test(q.q)) return false;
+    var all = qt + " " + q.options.map(function(o){ return plain(o.t); }).join(" ");
+    if (JP.test(all) && !jpCourse(q.unit || "")) return false;
+    var seen = {}; for (var k = 0; k < 4; k++){ var t = plain(q.options[k].t).toLowerCase(); if (seen[t]) return false; seen[t] = 1; }
+    return true;
+  }
+  function trackOf(unit){ var m = /^([a-z]\d+)u\d+$/.exec(unit || ""); return m ? m[1] : ""; }
+  function shuffle(rng, a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  /* corners for the right answers: random for each question, but no corner more than 3 times in any 10 and never 3 times
+     in a row, so a game of 10 spreads them out without a pattern a player could learn (past: the corners before) */
+  function balance(rng, n, past){
+    var out = (past || []).slice(), start = out.length;
+    while (out.length < start + n){
+      var win = out.slice(Math.max(0, out.length - 9)), ok = [];
+      for (var c = 0; c < 4; c++){
+        var cnt = win.filter(function(x){ return x === c; }).length, L = out.length;
+        if (cnt >= 3) continue; if (L >= 2 && out[L - 1] === c && out[L - 2] === c) continue; ok.push(c);
+      }
+      out.push(ok[Math.floor(rng() * ok.length)]);
+    }
+    return out.slice(start);
+  }
+  /* a question dealt to the corners: the right option at corner pos, the others shuffled into the rest */
+  function deal(rng, q, pos){
+    var right = null, wrong = []; q.options.forEach(function(o){ if (o.ok) right = o; else wrong.push(o); });
+    shuffle(rng, wrong); var opts = [], w = 0;
+    for (var i = 0; i < 4; i++) opts.push(i === pos ? right : wrong[w++]);
+    return {q: q, opts: opts, right: pos};
+  }
+  /* the questions of a game: the courses take turns (in a shuffled order), items from recent games only when needed */
+  function plan(rng, pools, n, avoid){
+    var tracks = shuffle(rng, Object.keys(pools).filter(function(t){ return pools[t].length; })), out = [], used = {};
+    if (!tracks.length) return out;
+    var bags = {}; tracks.forEach(function(t){ var a = shuffle(rng, pools[t].slice()), av = avoid || [];
+      bags[t] = a.filter(function(q){ return av.indexOf(q.id) < 0; }).concat(a.filter(function(q){ return av.indexOf(q.id) > -1; })); });
+    for (var i = 0, guard = 0; out.length < n && guard < n * 8; guard++, i++){
+      var t = tracks[i % tracks.length], b = bags[t];
+      while (b.length && used[b[0].id]) b.shift();
+      if (!b.length){ if (tracks.every(function(x){ return !bags[x].length; })) break; continue; }
+      var q = b.shift(); used[q.id] = 1; out.push(q);
+    }
+    return out;
+  }
+  /* reading time (seconds) before the coop starts on its own: longer for longer questions */
+  function words(q){ return (plain(q.q) + " " + q.options.map(function(o){ return plain(o.t); }).join(" ")).split(/\s+/).length; }
+  /* Time Attack and Endless start the coop on their own after this long: 2.5 s + 0.06 s a character of the question and
+     the answers (8-20 s; Japanese counts double). Normal waits for GO. */
+  function chars(q){ return (plain(q.q) + q.options.map(function(o){ return plain(o.t); }).join("")).replace(/\s+/g, " ").length; }
+  function readSecs(mode, q){
+    if (mode === "normal") return Infinity;
+    var n = chars(q); if (JP.test(plain(q.q))) n *= 2;
+    return Math.max(8, Math.min(20, 2.5 + .06 * n));
+  }
+  return {LAYOUTS: LAYOUTS, MW: MW, MH: MH, DX: DX, DY: DY, LETTERS: LETTERS, SHAPES: SHAPES, CORNER: CORNER, MAX_OPT: MAX_OPT, MAX_Q: MAX_Q,
+    build: build, open: open, path: path, clean: clean, plain: plain, eligible: eligible, jpCourse: jpCourse, trackOf: trackOf,
+    shuffle: shuffle, balance: balance, deal: deal, plan: plan, readSecs: readSecs, words: words, chars: chars, needsLesson: needsLesson, CTX: CTX};
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = CORE;
+if (!root || !root.document) return;
+
+/* =====================================================================
+   GAME
+   ===================================================================== */
+var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
+var TUNE = {
+  n: 10, stages: [0, 3, 6],                                  /* a standard game: 10 questions; a new maze at questions 1, 4 and 7 */
+  endlessStage: 4,                                           /* Endless: a new maze every 4 questions */
+  chick: {normal: 6.2, timeattack: 6.6, endless: 6.4},       /* tiles a second */
+  glitch: {normal: [3.6, 3.4, 3.0], timeattack: [4.2, 4.0, 3.6], endless: [3.9, 3.7, 3.3]},   /* chaser, ambusher, wanderer */
+  endlessUp: .05, endlessMax: 5.4,                           /* Endless: Glitches gain this much each question, up to a limit */
+  boot: {normal: .6, timeattack: .3, endless: .4}, bootStep: .3,   /* the Glitches wait this long after GO before they move (+ a little more for each) */
+  keepAway: 7,                                               /* a Glitch closer than this (tiles) to the middle at a new question goes back to its port */
+  power: {normal: 7, timeattack: 5.5, endless: 6},           /* seconds the Glitches stay scared */
+  scaredSpeed: .55, respawn: 3,
+  lives: 3, maxLives: 5, clock: 150, bonkSecs: 5,          /* Time Attack: a Glitch costs 5 seconds, not a heart */
+  inv: 2,                                                    /* seconds the chick can't be bonked again */
+  readySecs: 1.8, stageSecs: 2.6, okSecs: 3.6, wrongSecs: 15, endSecs: 1.8, guard: .7,
+  pts: {right: 500, speed: 300, speedLoss: 40, streak: 100, seed: 10, power: 50, scare: 200, field: 500, timeLeft: 10}
+};
+var W = 160, H = 240, T = 8, MX = 4, MY = 68, HUD = 10, QY = 10, QH = 36, SAY = 46, SBY = 204, SH = 22, BAR = 226;
+var SIGNS = [{x: 2, y: SAY, w: 77}, {x: 81, y: SAY, w: 77}, {x: 2, y: SBY, w: 77}, {x: 81, y: SBY, w: 77}];
+var MODES = [["normal", "Normal", "No clock. The coop waits until you tap GO. Slow Glitches that never block a nest; a Glitch just bumps you back to the middle."],
+  ["timeattack", "Time Attack", "150 seconds for 10 questions; the coop starts on its own after a reading bar. 3 hearts: a wrong nest costs one, a Glitch costs 5 seconds. Time left is bonus."],
+  ["endless", "Endless", "Questions keep coming and the Glitches speed up. 3 hearts: a wrong nest or a Glitch costs one; a streak of 5 gives one back."]];
+var BOARD = {normal: "coop.normal", timeattack: "coop.timeattack", endless: "coop.endless"};
+var GNAMES = ["BLIP", "ZAP", "FUZZ"], GCOL = [["#f6968c", "#e0583a", "#ffd0c8"], ["#7cc4c2", "#3c8d93", "#cfeceb"], ["#c0a8cc", "#8f6fa3", "#e8dcef"]];
+var NCOL = ["#f28434", "#7cc4c2", "#a3c79a", "#f6968c"];
+var RM = R.reduced();
+
+var app, cv, scr, screen, g, live, ov, pad, loop, SP = {};
+var G = null, paused = false, state = "title", title = {t: 0};
+var DATA = {items: {}, lessons: {}, asked: {}, busy: 0, got: 0, of: 0};
+
+function store(){ return ICA.load(); }
+function cfg(){ var a = store().arcade; a.coop = a.coop || {}; return a.coop; }
+function modeOf(){ var m = (store().arcade.modes || {}).coop; return BOARD[m] ? m : "normal"; }
+function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.coop = m; ICA.save(); }
+function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
+function mugiTop(key){ return (AFX.MUGI && AFX.MUGI[key]) || 99999; }
+function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
+function md(s){ s = CORE.clean(s); return ICA.md ? ICA.md(s) : esc(s); }
+function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
+function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
+
+/* ---------- courses: which tracks, and their question files ----------
+   tools/build_coop_bank.js writes data/coop/<track>.js with only the playable items of a course (about 50-150 KB, the
+   Japanese course 450 KB), so a phone never downloads the whole lesson files (megabytes) just to play. */
+var CORE4 = ["t1", "t2", "t3", "t4"];
+function myTracks(){ var t = (store().tracks || []).filter(function(id){ return !ICA.hiddenTracks || !ICA.hiddenTracks[id]; }); return t.length ? t : CORE4; }
+function courseOf(){ var c = cfg().course; return c && c !== "mine" && ICA.tracks[c] ? c : "mine"; }
+function courseTracks(c){ c = c || courseOf(); return c === "mine" ? myTracks().filter(function(t){ return !Object.keys(ICA.tracks).length || ICA.tracks[t]; }) : [c]; }
+root.COOP_ADD = function(d){ if (!d || !d.track) return; DATA.items[d.track] = d.items || []; for (var k in (d.lessons || {})) DATA.lessons[k] = d.lessons[k]; };
+function loadScripts(files, done, each){
+  var n = 0; if (!files.length){ done(); return; }
+  files.forEach(function(f){ var s = document.createElement("script"); s.async = false; s.src = "../" + f + "?v=" + ICA.version;
+    s.onload = s.onerror = function(){ n++; if (each) each(n, files.length); if (n === files.length) done(); }; document.head.appendChild(s); });
+}
+function ensure(tracks, done){
+  var need = tracks.filter(function(t){ return !DATA.asked[t]; });
+  need.forEach(function(t){ DATA.asked[t] = 1; });
+  if (!need.length){ syncStart(); if (done) done(); return; }
+  DATA.busy++; DATA.got = 0; DATA.of = need.length; syncStart();
+  loadScripts(need.map(function(t){ return "data/coop/" + t + ".js"; }), function(){ DATA.busy--; syncStart(); if (done) done(); }, function(n, of){ DATA.got = n; DATA.of = of; syncStart(); });
+}
+function ready(tracks){ return !DATA.busy && tracks.every(function(t){ return DATA.asked[t]; }); }
+/* playable questions per track (the files are already filtered; eligible() runs again in case of an older cached file) */
+function pools(tracks){
+  var by = {}; tracks.forEach(function(t){ by[t] = (DATA.items[t] || []).filter(function(q){ return CORE.eligible(q); }); });
+  return by;
+}
+
+/* ---------- sprites ---------- */
+/* the IT Chick, small enough for the coop: Chick Code's chick (shared/chickpix.js) redrawn at 10 x 10 in its colors */
+var CHICK_S = ["...K.K....", "..KYKYKK..", ".KYYYYYYK.", ".KYYYYKWK.", "KYYYYYKYOO", "KPYYYYYYOK", "KYYYYYYYK.", ".KyYYYYyK.", "..KKKKKK..", "...O..O..."];
+var CHICK_S2 = CHICK_S.slice(0, 9).concat(["..O....O.."]);
+var CHICK_PECK = ["..........", "...K.K....", "..KYKYKK..", ".KYYYYYYK.", ".KYYYYYWK.", "KYYYYYYKOO", "KPYYYYYYOO", ".KyYYYYyK.", "..KKKKKK..", "...O..O..."];
+var CHICK_DIZZY = ["...K.K....", "..KYKYKK..", ".KYYYYYYK.", ".KYYYYKYK.", "KYYYYKYKOO", "KPYYYYKYOK", "KYYYYYYYK.", ".KyYYYYyK.", "..KKKKKK..", "...O..O..."];
+/* a Glitch: a little gremlin of static with big eyes. # body (static), w eye, k pupil, a antenna spark */
+var GLITCH = [
+  ["....a....", "....#....", ".#######.", "#########", "#ww###ww#", "#wk###wk#", "#########", "#########", "#.##.##.#"],
+  ["..a...a..", "...#.#...", ".#######.", "#########", "#ww###ww#", "#wk###wk#", "#########", "#########", ".#.###.#."],
+  [".a.#.#.a.", "..#####..", ".#######.", "#########", "#ww###ww#", "#kw###kw#", "#########", "#########", "#.#.#.#.#"]];
+function sprites(){
+  var C = (root.ChickPix && root.ChickPix.C) || {K: "#3b2419", Y: "#ffd65c", y: "#ecaa3e", O: "#f28434", P: "#f6968c", W: "#fffcf0"};
+  var pal = {K: C.K, Y: C.Y, y: C.y, O: C.O, P: C.P, W: C.W};
+  SP.c1 = R.sprite(CHICK_S, pal); SP.c2 = R.sprite(CHICK_S2, pal); SP.cp = R.sprite(CHICK_PECK, pal); SP.cd = R.sprite(CHICK_DIZZY, pal);
+  [SP.c1, SP.c2, SP.cp, SP.cd].forEach(function(c, i){ SP["f" + i] = flip(c); });
+  var cp = R.sprites(); SP.mugi = cp.mugi; SP.chick = cp.chick; SP.step = cp.step; SP.happy = cp.happy; SP.bonk = cp.bonk;
+  SP.g = [];
+  for (var r = 0; r < 3; r++){ SP.g[r] = []; for (var v = 0; v < 4; v++) SP.g[r].push(glitchSprite(GLITCH[r], GCOL[r], v)); SP.g[r].scared = [glitchSprite(GLITCH[r], ["#9cc0d8", "#5b93c6", "#e6f2fa"], 0, true), glitchSprite(GLITCH[r], ["#fffcf0", "#cfe3ef", "#ffffff"], 1, true)]; }
+}
+function flip(c){ var o = document.createElement("canvas"); o.width = c.width; o.height = c.height; var q = o.getContext("2d"); q.translate(c.width, 0); q.scale(-1, 1); q.drawImage(c, 0, 0); return o; }
+/* each Glitch has 4 frames of static; frame v picks the noise (seeded, so it is the same every time) */
+function glitchSprite(rows, col, v, scared){
+  var c = document.createElement("canvas"); c.width = 9; c.height = 9; var q = c.getContext("2d"), rnd = R.rng(17 + v * 31 + col[0].charCodeAt(2));
+  rows.forEach(function(row, y){ for (var x = 0; x < 9; x++){ var ch = row[x]; if (ch === ".") continue;
+    var f = ch === "#" ? (rnd() < .22 ? col[1] : rnd() < .2 ? col[2] : col[0]) : ch === "w" ? "#fffcf0" : ch === "k" ? (scared ? "#5b93c6" : "#2b1a12") : (v % 2 ? "#ffd65c" : col[2]);
+    q.fillStyle = f; q.fillRect(x, y, 1, 1); } });
+  if (scared){ q.fillStyle = "#2b1a12"; [[2, 7], [4, 7], [6, 7]].forEach(function(p){ q.fillRect(p[0], p[1], 1, 1); }); q.fillStyle = "#5b93c6"; [[3, 6], [5, 6]].forEach(function(p){ q.fillRect(p[0], p[1], 1, 1); }); }
+  return c;
+}
+/* the coop's background, drawn once per maze: dark soil paths; the fences are little circuit-board plots (green board,
+   copper traces inside) edged with a wooden rail, with a gold solder-pad post at every outside corner */
+function mazeArt(M){
+  var c = document.createElement("canvas"); c.width = W; c.height = T * M.H; var q = c.getContext("2d");
+  q.fillStyle = P.night; q.fillRect(0, 0, W, c.height);
+  q.fillStyle = P.dot; for (var y = 2; y < c.height; y += 8) for (var x = 2 + (y / 8 % 2) * 4; x < W; x += 8) q.fillRect(x, y, 1, 1);
+  function wall(x, y){ return x < 0 || y < 0 || x >= M.W || y >= M.H || M.tile[y * M.W + x] === 0; }
+  var board = "#1e3424", board2 = "#26422d", trace = "#3f6b45", rail = "#c08a5c", railDk = "#6e4630", pad = "#ecaa3e", via = "#7cc4c2";
+  for (y = 0; y < M.H; y++) for (x = 0; x < M.W; x++){
+    if (!wall(x, y)) continue;
+    var X = MX + x * T, Y = y * T, n = [wall(x, y - 1), wall(x + 1, y), wall(x, y + 1), wall(x - 1, y)];
+    q.fillStyle = board; q.fillRect(X, Y, T, T);
+    /* copper traces toward the neighbouring board tiles */
+    q.fillStyle = trace;
+    if (n[1]) q.fillRect(X + 4, Y + 3, 4, 1); if (n[3]) q.fillRect(X, Y + 3, 4, 1);
+    if (n[0]) q.fillRect(X + 3, Y, 1, 4); if (n[2]) q.fillRect(X + 3, Y + 3, 1, 5);
+    if ((x * 7 + y * 3) % 5 === 0 && n[0] && n[1] && n[2] && n[3]){ q.fillStyle = via; q.fillRect(X + 3, Y + 3, 1, 1); }
+    else { q.fillStyle = board2; q.fillRect(X + 3, Y + 3, 1, 1); }
+    /* the fence: a rail on each side that faces a path */
+    if (!n[0]){ q.fillStyle = rail; q.fillRect(X, Y, T, 1); q.fillStyle = railDk; q.fillRect(X, Y + 1, T, 1); }
+    if (!n[2]){ q.fillStyle = railDk; q.fillRect(X, Y + T - 2, T, 1); q.fillStyle = rail; q.fillRect(X, Y + T - 1, T, 1); }
+    if (!n[3]){ q.fillStyle = rail; q.fillRect(X, Y, 1, T); q.fillStyle = railDk; q.fillRect(X + 1, Y + 1, 1, T - 2); }
+    if (!n[1]){ q.fillStyle = railDk; q.fillRect(X + T - 2, Y + 1, 1, T - 2); q.fillStyle = rail; q.fillRect(X + T - 1, Y, 1, T); }
+    /* posts: outside corners */
+    q.fillStyle = pad;
+    if (!n[0] && !n[3]) q.fillRect(X, Y, 2, 2); if (!n[0] && !n[1]) q.fillRect(X + T - 2, Y, 2, 2);
+    if (!n[2] && !n[3]) q.fillRect(X, Y + T - 2, 2, 2); if (!n[2] && !n[1]) q.fillRect(X + T - 2, Y + T - 2, 2, 2);
+  }
+  /* the middle of the coop, where the chick starts: a little hatch mark */
+  q.fillStyle = "#4a3226"; var sx = MX + M.start.x * T, sy = M.start.y * T; q.fillRect(sx, sy + 7, T, 1); q.fillRect(sx, sy, T, 1);
+  return c;
+}
+
+/* ---------- sound: the game's own chiptune effects on ArcadeFX's effects bus (as in Color Match) ----------
+   While the chick is out in the coop the music is ducked to 35% of the music volume, so the pecks, bonks and chimes are
+   clearly on top. Effects are short, soft at the top (a low-pass) and nudged a few cents at random so repeats don't tire. */
+var DUCK = .35, SND = null;
+function bus(){
+  var o = AFX.fxOut && AFX.fxOut(); if (!o) return null;
+  if (!SND || SND.out !== o.out){
+    var c = o.ctx, inG = c.createGain(), lp = c.createBiquadFilter(), n = 32, re = new Float32Array(n), im = new Float32Array(n), nb = c.createBuffer(1, c.sampleRate * .3, c.sampleRate), d = nb.getChannelData(0);
+    lp.type = "lowpass"; lp.frequency.value = 6500; lp.Q.value = .4; inG.gain.value = 1.5; inG.connect(lp); lp.connect(o.out);
+    for (var k = 1; k < n; k++) re[k] = 2 / (k * Math.PI) * Math.sin(k * Math.PI * .25) * Math.exp(-k / 14);
+    for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    SND = {ctx: c, out: o.out, in: inG, pw: c.createPeriodicWave(re, im), nb: nb};
+  }
+  return SND;
+}
+function midi(n){ return 440 * Math.pow(2, (n - 69) / 12); }
+function jit(cents){ return Math.pow(2, (Math.random() - .5) * 2 * (cents == null ? 18 : cents) / 1200); }
+function vo(s, f, t0, d, w, vol, slide, slideT){
+  var c = s.ctx, t = c.currentTime + .005 + t0, o = c.createOscillator(), gn = c.createGain();
+  if (w === "pulse") o.setPeriodicWave(s.pw); else o.type = w;
+  o.frequency.setValueAtTime(f, t); if (slide) o.frequency.exponentialRampToValueAtTime(slide, t + (slideT || d));
+  gn.gain.setValueAtTime(.0001, t); gn.gain.exponentialRampToValueAtTime(vol, t + .004); gn.gain.setValueAtTime(vol, t + Math.min(.02, d * .3)); gn.gain.exponentialRampToValueAtTime(.0001, t + d);
+  o.connect(gn); gn.connect(s.in); o.start(t); o.stop(t + d + .03);
+}
+function nz(s, t0, d, vol, type, f1, f2){
+  var c = s.ctx, t = c.currentTime + .005 + t0, n = c.createBufferSource(), f = c.createBiquadFilter(), gn = c.createGain();
+  n.buffer = s.nb; f.type = type; f.frequency.setValueAtTime(f1, t); if (f2) f.frequency.exponentialRampToValueAtTime(f2, t + d);
+  gn.gain.setValueAtTime(vol, t); gn.gain.exponentialRampToValueAtTime(.0001, t + d);
+  n.connect(f); f.connect(gn); gn.connect(s.in); n.start(t, Math.random() * .15); n.stop(t + d + .02);
+}
+var CSFX = {
+  /* a peck: a tiny two-tone chirp, alternating up and down like a waka-waka */
+  peck: function(s, k){ var f = midi(k % 2 ? 86 : 83) * jit(10); vo(s, f, 0, .045, "pulse", .14, f * 1.25, .03); },
+  power: function(s){ [72, 76, 79, 84, 88].forEach(function(n, i){ vo(s, midi(n), i * .05, .08, "pulse", .22); }); vo(s, midi(91), .25, .3, "triangle", .3); nz(s, .25, .18, .12, "highpass", 6000); },
+  scare: function(s, k){ var b = 79 + Math.min(k || 0, 3) * 4; vo(s, midi(b + 12), 0, .18, "pulse", .26, midi(b - 12), .16); nz(s, 0, .16, .3, "bandpass", 2400, 600); vo(s, midi(b), .16, .14, "triangle", .3); },
+  bonk: function(s){ var f = 196 * jit(); vo(s, f, 0, .22, "triangle", .6, f * .5, .2); vo(s, f * 2, 0, .06, "pulse", .14); nz(s, 0, .12, .35, "bandpass", 1800, 300); },
+  hurt: function(s){ [67, 63, 58].forEach(function(n, i){ vo(s, midi(n), i * .09, .1, "pulse", .26); }); vo(s, midi(51), .27, .3, "triangle", .45, midi(43), .28); nz(s, 0, .2, .25, "bandpass", 1500, 400); },
+  right: function(s, k){ var j = jit(8), b = 76 + Math.min(k || 0, 7);
+    vo(s, midi(b) * j, 0, .09, "pulse", .26); vo(s, midi(b + 5) * j, .07, .22, "pulse", .26); vo(s, midi(b + 12) * j, .07, .28, "triangle", .3);
+    for (var a = 0, A = [0, 4, 7, 12, 16]; a < Math.min(A.length, (k || 0)); a++) vo(s, midi(b + 12 + A[a]) * j, .18 + a * .045, .08, "triangle", .2); },
+  wrong: function(s){ var f = 165 * jit(); vo(s, f, 0, .22, "triangle", .6, f * .55, .18); vo(s, f / 2, 0, .16, "pulse", .14, f * .3); nz(s, 0, .06, .2, "lowpass", 900, 200); },
+  go: function(s){ vo(s, midi(79), 0, .08, "pulse", .24); vo(s, midi(84), .08, .08, "pulse", .24); vo(s, midi(91), .16, .2, "pulse", .22); vo(s, midi(67), .16, .2, "triangle", .4); },
+  tick: function(s){ vo(s, midi(96) * jit(5), 0, .03, "pulse", .12); },
+  step: function(s){ vo(s, 900 * jit(30), 0, .03, "triangle", .14); },
+  field: function(s){ [84, 88, 91, 96].forEach(function(n, i){ vo(s, midi(n), i * .06, .07, "pulse", .2); }); },
+  clear: function(s){ [72, 76, 79, 84].forEach(function(n, i){ vo(s, midi(n), i * .075, .09, "pulse", .26); vo(s, midi(n - 12), i * .075, .09, "triangle", .3); });
+    [84, 88, 91].forEach(function(n){ vo(s, midi(n), .32, .45, n === 88 ? "pulse" : "triangle", .2); }); vo(s, midi(48), .32, .4, "triangle", .45); },
+  over: function(s){ [67, 66, 65].forEach(function(n, i){ vo(s, midi(n), i * .2, .17, "pulse", .26); vo(s, midi(n - 12), i * .2, .17, "triangle", .3); });
+    vo(s, midi(64), .6, .55, "pulse", .22, midi(60), .5); vo(s, midi(48), .6, .6, "triangle", .45, midi(40), .55); },
+  start: function(s){ vo(s, midi(84), 0, .08, "pulse", .2); vo(s, midi(91), .08, .16, "pulse", .2); },
+  pause: function(s){ vo(s, midi(79), 0, .05, "pulse", .16); vo(s, midi(72), .06, .08, "pulse", .16); }
+};
+var OLD = {peck: "tick", power: "clear", scare: "pop", bonk: "wrong", hurt: "lose", right: "pop", wrong: "wrong", go: "start", tick: "tick", step: "tick", field: "pop", clear: "clear", over: "lose", start: "start", pause: "pause"};
+function sfx(kind, arg){
+  if (!AFX.fxOut){ if (OLD[kind]) R.sfx(OLD[kind], arg); return; }
+  var s = bus(); if (!s) return; try { CSFX[kind](s, arg); } catch(e){}
+}
+function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); }
+function music(){ duck(true); AFX.musicStart("coop"); }
+
+/* ---------- pools ---------- */
+var PARTS = [], POPS = [];
+for (var i0 = 0; i0 < 60; i0++) PARTS.push({life: 0, x: 0, y: 0, vx: 0, vy: 0, c: "#fff"});
+for (var j0 = 0; j0 < 8; j0++) POPS.push({life: 0, x: 0, y: 0, t: "", c: "#fff"});
+function burst(x, y, n, cols){ if (RM) return; cols = cols || [P.gold, P.teal, P.sage, P.cream, P.orange];
+  for (var k = 0, m = 0; k < PARTS.length && m < n; k++){ var p = PARTS[k]; if (p.life > 0) continue; m++;
+    var a = Math.random() * Math.PI * 2, v = 18 + Math.random() * 40; p.life = .45 + Math.random() * .3; p.x = x; p.y = y; p.vx = Math.cos(a) * v; p.vy = Math.sin(a) * v - 20; p.c = cols[k % cols.length]; } }
+function popup(x, y, t, col){ for (var k = 0; k < POPS.length; k++){ var p = POPS[k]; if (p.life > 0) continue; p.life = 1; p.x = x; p.y = y; p.t = t; p.c = col || P.gold; return; } }
+
+/* ---------- a game ---------- */
+function newGame(mode){
+  var seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0, rng = R.rng(seed), tracks = courseTracks(), pl = pools(tracks);
+  var total = Object.keys(pl).reduce(function(s, t){ return s + pl[t].length; }, 0);
+  G = {mode: mode, rng: rng, tracks: tracks, pools: pl, total: total, plan: mode === "endless" ? null : CORE.plan(rng, pl, TUNE.n, cfg().recent || []), corners: [], used: {},
+    k: -1, stage: 0, M: null, art: null, seeds: null, seedsLeft: 0, cur: null, pick: -1, sub: "ready", t: 0, chaseT: 0, readT: 0, readMax: 0,
+    chick: {x: 0, y: 0, dir: -1, want: -1, face: 1, anim: 0, inv: 0, peck: 0, dizzy: 0}, gl: [], auto: -1, power: 0, chain: 0,
+    score: 0, streak: 0, best: 0, right: 0, answered: 0, wrongs: 0, pecked: 0, scared: 0, bonks: 0, fields: 0,
+    lives: TUNE.lives, clock: TUNE.clock, log: [], toast: "", toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0, banner: null, hint: 0};
+  G.corners = CORE.balance(rng, mode === "endless" ? 4 : TUNE.n);
+  say("Get ready!");
+}
+function stageOf(k){ if (G.mode === "endless") return Math.floor(k / TUNE.endlessStage); for (var s = TUNE.stages.length - 1; s >= 0; s--) if (k >= TUNE.stages[s]) return s; return 0; }
+function nQ(){ return G.plan ? G.plan.length : 0; }
+function setMaze(s){
+  G.stage = s; G.M = CORE.build(s); G.art = mazeArt(G.M); G.seeds = G.M.seed.slice(); G.seedsLeft = G.seeds.filter(Boolean).length;
+}
+function nextQ(){
+  G.k++;
+  if (G.plan && G.k >= G.plan.length) return over("ALL CLEAR!");
+  if (G.mode === "timeattack" && G.clock <= 0) return over("TIME UP!");
+  var s = stageOf(G.k);
+  if (!G.M || s !== G.stage){
+    if (G.M){ setStrip(false); setSigns(null); hideCard(); G.sub = "stage"; G.t = 0; G.banner = {a: "STAGE CLEAR!", b: "STAGE " + (s + 1) + " · " + CORE.LAYOUTS[s % 3].name}; sfx("clear"); say("Stage clear! Stage " + (s + 1) + ": " + CORE.LAYOUTS[s % 3].name.toLowerCase() + "."); G.pendingStage = s; return; }
+    setMaze(s);
+  }
+  startQ();
+}
+function drawQ(){
+  if (G.plan) return G.plan[G.k];
+  /* Endless: the courses take turns; a question comes back only after the whole pool has been seen */
+  var ts = G.tracks.filter(function(t){ return G.pools[t].length; }); if (!ts.length) return null;
+  for (var tries = 0; tries < 2; tries++){
+    for (var i = 0; i < ts.length; i++){ var t = ts[(G.k + i) % ts.length], a = G.pools[t].filter(function(q){ return !G.used[q.id]; });
+      if (a.length) return a[Math.floor(G.rng() * a.length)]; }
+    G.used = {};
+  }
+  return null;
+}
+function startQ(){
+  var q = drawQ(); if (!q) return over("ALL CLEAR!");
+  G.used[q.id] = 1;
+  if (G.k >= G.corners.length) G.corners = G.corners.concat(CORE.balance(G.rng, 4, G.corners));
+  if (G.seedsLeft <= 0){ G.seeds = G.M.seed.slice(); G.seedsLeft = G.seeds.filter(Boolean).length; }
+  G.cur = CORE.deal(G.rng, q, G.corners[G.k]); G.pick = -1; G.auto = -1;
+  resetActors(true);
+  G.sub = "read"; G.t = 0; G.readT = 0; G.nudged = false; G.readMax = CORE.readSecs(G.mode, q); G.chaseT = 0; G.ticked = 0;
+  showRead(); say(readText());
+}
+/* a new question: the chick hops back to the middle. The Glitches stay where they were (as in Pac-Man), so each round
+   starts a little different, except on a new maze, or when one is too close to the middle: that one goes back to its port. */
+function resetActors(all){
+  var c = G.chick, M = G.M; c.x = M.start.x; c.y = M.start.y; c.dir = -1; c.want = -1; c.face = 1; c.dizzy = 0;
+  if (all) c.inv = 0;
+  var sp = glitchSpeeds(), fresh = !G.gl.length || G.gl.M !== M || (!all && G.mode !== "normal");
+  if (fresh){ G.gl = []; G.gl.M = M; }
+  for (var i = 0; i < M.glitches; i++){
+    var p = M.ports[i], q = G.gl[i];
+    if (!q){ q = G.gl[i] = {role: i, x: p.x, y: p.y, dir: -1, frame: i}; }
+    var near = Math.abs(q.x - M.start.x) + Math.abs(q.y - M.start.y) < TUNE.keepAway;
+    if (fresh || near || q.dead > 0 || !CORE.open(M, Math.round(q.x), Math.round(q.y))){ q.x = p.x; q.y = p.y; q.dir = -1; }
+    q.speed = sp[i]; q.boot = TUNE.boot[G.mode] + i * TUNE.bootStep; q.scared = 0; q.dead = 0; q.daze = 0;
+  }
+  G.power = 0;
+}
+function glitchSpeeds(){
+  var b = TUNE.glitch[G.mode];
+  if (G.mode !== "endless") return b.map(function(v){ return v + (G.stage >= 2 ? .2 : 0); });
+  return b.map(function(v){ return Math.min(TUNE.endlessMax, v + TUNE.endlessUp * Math.max(0, G.k)); });
+}
+function go(){
+  if (!G || G.sub !== "read" || paused) return;
+  if (G.t < TUNE.guard && !G.forceGo) return;
+  G.forceGo = false; G.sub = "chase"; G.t = 0; G.chaseT = 0; hideCard(); setStrip(true); sfx("go"); music();
+  if (document.activeElement === document.body || !document.activeElement || document.activeElement.id === "go") cv.focus({preventScroll: true});
+  say("Go! " + (R.coarse() ? "Swipe or use the pad" : "Arrow keys") + " to steer to your nest.");
+}
+function readText(){
+  var c = G.cur, q = c.q;
+  return (G.plan ? "Question " + (G.k + 1) + " of " + nQ() + ". " : "Question " + (G.k + 1) + ". ") + CORE.plain(q.q) + " " +
+    c.opts.map(function(o, i){ return CORE.LETTERS[i] + ", " + CORE.CORNER[i] + ": " + CORE.plain(o.t) + "."; }).join(" ") +
+    " Press Space or GO when ready, then steer the chick to the nest with your answer. Keys 1 to 4 walk to nest A to D.";
+}
+/* the chick walks into a nest: that answer is locked in */
+function lockIn(k){
+  if (G.sub !== "chase") return;
+  var c = G.cur, ok = k === c.right, q = c.q, secs = G.chaseT;
+  G.pick = k; G.answered++;
+  var entry = {q: q, cur: c, pick: k, ok: ok, secs: secs};
+  G.log.push(entry);
+  var N = G.M.nests[k], nx = MX + N.x * T + 4, ny = MY + N.y * T + 4;
+  if (ok){
+    G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
+    var pts = TUNE.pts.right + Math.max(0, Math.round(TUNE.pts.speed - TUNE.pts.speedLoss * Math.max(0, secs - 1.5))) + TUNE.pts.streak * Math.min(5, G.streak - 1);
+    if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
+    G.score += pts; entry.pts = pts; sfx("right", Math.min(7, G.streak - 1)); burst(nx, ny, 22); popup(nx, ny - 8, "+" + pts, P.gold);
+    if (G.mode === "endless" && G.streak % 5 === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(W - 18, 12, "+1 ♥", P.pink); }
+    say("Right! " + CORE.plain(c.opts[k].t) + ". " + CORE.plain(whyOf(c.opts[k])) + " Plus " + pts + ".");
+  } else {
+    G.wrongs++; G.streak = 0; sfx("wrong"); if (!RM) G.shake = .25;
+    if (G.mode !== "normal"){ G.lives--; if (G.lives <= 0) G.endAfter = true; }
+    var rt = c.opts[c.right];
+    say("Not quite. The answer is " + CORE.LETTERS[c.right] + ": " + CORE.plain(rt.t) + ". " + CORE.plain(whyOf(rt)) + (G.mode !== "normal" ? " You lose a heart." : ""));
+  }
+  G.sub = "judge"; G.t = 0; showJudge(entry);
+}
+function next(){
+  if (!G || G.sub !== "judge" || G.t < .5) return;
+  hideCard(); if (state === "play") cv.focus({preventScroll: true});
+  if (G.endAfter) return over("GAME OVER");
+  if (G.mode === "timeattack" && G.clock <= 0 && G.k < nQ() - 1) return over("TIME UP!");
+  nextQ();
+}
+function over(label){
+  if (G.sub === "end") return;
+  if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = TUNE.pts.timeLeft * Math.ceil(G.clock); G.score += tb; G.timeBonus = tb; }
+  hideCard(); setStrip(false); setSigns(null);
+  G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); duck(false); R.session.off(); sfx(label === "ALL CLEAR!" ? "clear" : "over");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All clear!");
+}
+
+/* ---------- movement: grid steps, like Pac-Man; a turn asked for early waits for the next junction ---------- */
+function canChick(x, y){ return CORE.open(G.M, x, y); }
+function canGlitch(x, y){
+  var M = G.M; if (!CORE.open(M, x, y)) return false; var i = y * M.W + x;
+  if (M.tile[i] === 2) return false;
+  /* a nest's doorway is always free: in Normal the last 3 tiles before a nest, in the other modes the tile in front of it */
+  if (M.approach[i] && M.approach[i] <= (G.mode === "normal" ? 3 : 1)) return false;
+  return true;
+}
+/* moves e by d tiles; at every tile center, onCenter(e) may change things, then pick(e) chooses the way on */
+function advance(e, d, can, pick, onCenter){
+  var guard = 0;
+  while (d > 1e-9 && guard++ < 8){
+    if (e.dir < 0){ pick(e); if (e.dir < 0) return; }
+    var dx = CORE.DX[e.dir], dy = CORE.DY[e.dir], nx, ny, r;
+    if (dx){ nx = dx > 0 ? Math.floor(e.x + 1e-6) + 1 : Math.ceil(e.x - 1e-6) - 1; ny = e.y; r = Math.abs(nx - e.x); }
+    else { ny = dy > 0 ? Math.floor(e.y + 1e-6) + 1 : Math.ceil(e.y - 1e-6) - 1; nx = e.x; r = Math.abs(ny - e.y); }
+    /* the tile ahead must be open (checked when leaving a center) */
+    if (d < r){ e.x += dx * d; e.y += dy * d; return; }
+    e.x = nx; e.y = ny; d -= r;
+    if (onCenter && onCenter(e)) return;
+    pick(e);
+  }
+}
+function atCenter(e){ return Math.abs(e.x - Math.round(e.x)) < 1e-6 && Math.abs(e.y - Math.round(e.y)) < 1e-6; }
+/* keys 1-4 walk the chick to a nest on the cheapest path, where tiles at or next to an awake Glitch cost a lot more,
+   so it goes round them when it can (and turns back mid-tile if one steps in front of it) */
+function glitchCost(){
+  var gl = G.gl.filter(function(q){ return !q.dead && !q.scared && q.boot < .6; });
+  return function(tx, ty){ var k = 0; for (var i = 0; i < gl.length; i++){ var d = Math.abs(Math.round(gl[i].x) - tx) + Math.abs(Math.round(gl[i].y) - ty); k += d === 0 ? 40 : d === 1 ? 12 : d === 2 ? 3 : 0; } return k; };
+}
+function autoDodge(c){
+  if (G.auto < 0 || c.dir < 0 || atCenter(c)) return;
+  var ax = c.x + CORE.DX[c.dir] * .6, ay = c.y + CORE.DY[c.dir] * .6;
+  for (var i = 0; i < G.gl.length; i++){ var q = G.gl[i]; if (q.dead || q.scared || q.boot > 0) continue;
+    if (Math.abs(q.x - ax) + Math.abs(q.y - ay) < 1.1 && Math.abs(q.x - c.x) + Math.abs(q.y - c.y) < 1.6){ c.dir = (c.dir + 2) % 4; c.want = c.dir; return; } }
+}
+function chickPick(c){
+  var x = Math.round(c.x), y = Math.round(c.y);
+  if (G.auto > -1){ var N = G.M.nests[G.auto], p = CORE.path(G.M, x, y, N.x, N.y, glitchCost()); if (p && p.length) c.want = p[0]; }
+  if (c.want > -1 && canChick(x + CORE.DX[c.want], y + CORE.DY[c.want])){ c.dir = c.want; }
+  else if (c.dir > -1 && !canChick(x + CORE.DX[c.dir], y + CORE.DY[c.dir])) c.dir = -1;
+  if (c.dir === 1) c.face = 1; else if (c.dir === 3) c.face = -1;
+}
+function chickCenter(c){
+  var M = G.M, x = Math.round(c.x), y = Math.round(c.y), i = y * M.W + x;
+  if (G.seeds[i]){
+    var pw = G.seeds[i] === 2; G.seeds[i] = 0; G.seedsLeft--; G.pecked++; c.peck = .14;
+    G.score += pw ? TUNE.pts.power : TUNE.pts.seed;
+    if (pw){ scare(); } else sfx("peck", G.pecked);
+    if (G.seedsLeft <= 0){ G.score += TUNE.pts.field; G.fields++; popup(MX + x * T + 4, MY + y * T - 4, "FIELD +" + TUNE.pts.field, P.sage); sfx("field"); }
+  }
+  if (M.tile[i] === 2){ var k = M.nests.filter(function(n){ return n.x === x && n.y === y; })[0].k; c.dir = -1; c.want = -1; lockIn(k); return true; }
+  return false;
+}
+function scare(){
+  sfx("power"); G.power = TUNE.power[G.mode]; G.chain = 0;
+  G.gl.forEach(function(q){ if (q.dead) return; q.scared = 1; if (q.dir > -1 && !q.boot) q.dir = (q.dir + 2) % 4; });
+  toast("POWER SEED! ZAP 'EM!", 2.2); say("Power seed! The Glitches are scared for a few seconds.");
+}
+function glitchTarget(q){
+  var c = G.chick, cx = Math.round(c.x), cy = Math.round(c.y);
+  if (q.role === 0) return {x: cx, y: cy};
+  if (q.role === 1){ var d = c.dir > -1 ? c.dir : c.want > -1 ? c.want : 0; return {x: cx + CORE.DX[d] * 4, y: cy + CORE.DY[d] * 4}; }
+  return null;   /* the wanderer: random turns */
+}
+function glitchPick(q){
+  var x = Math.round(q.x), y = Math.round(q.y), opts = [], back = q.dir > -1 ? (q.dir + 2) % 4 : -1;
+  for (var d = 0; d < 4; d++) if (d !== back && canGlitch(x + CORE.DX[d], y + CORE.DY[d])) opts.push(d);
+  if (!opts.length){ q.dir = back > -1 && canGlitch(x + CORE.DX[back], y + CORE.DY[back]) ? back : -1; return; }
+  var tg = q.scared ? null : glitchTarget(q);
+  if (!tg){ q.dir = opts[Math.floor(G.rng() * opts.length)]; return; }
+  var best = opts[0], bd = Infinity;
+  opts.forEach(function(d){ var nx = x + CORE.DX[d], ny = y + CORE.DY[d], dd = (nx - tg.x) * (nx - tg.x) + (ny - tg.y) * (ny - tg.y); if (dd < bd){ bd = dd; best = d; } });
+  q.dir = best;
+}
+function moveChick(dt){
+  var c = G.chick;
+  if (c.dizzy > 0){ c.dizzy -= dt; return; }
+  /* a reverse is allowed at once, mid-tile */
+  if (c.want > -1 && c.dir > -1 && c.want === (c.dir + 2) % 4 && G.auto < 0){ c.dir = c.want; c.face = c.dir === 1 ? 1 : c.dir === 3 ? -1 : c.face; }
+  autoDodge(c);
+  if (c.dir < 0 && atCenter(c)) chickPick(c);
+  var before = c.dir;
+  advance(c, TUNE.chick[G.mode] * dt, canChick, chickPick, chickCenter);
+  if (c.dir > -1) c.anim += dt;
+  if (before > -1 && c.dir < 0 && G.sub === "chase") c.stopT = 0;
+}
+function moveGlitches(dt){
+  for (var i = 0; i < G.gl.length; i++){ var q = G.gl[i];
+    q.frame += dt * (RM ? 0 : 9);
+    if (q.dead > 0){ q.dead -= dt; if (q.dead <= 0){ var p = G.M.ports[q.role]; q.x = p.x; q.y = p.y; q.dir = -1; q.dead = 0; q.boot = 1; q.scared = 0; } continue; }
+    if (q.boot > 0){ q.boot -= dt; continue; }
+    if (q.daze > 0){ q.daze -= dt; continue; }
+    if (q.dir < 0 && atCenter(q)) glitchPick(q);
+    advance(q, q.speed * (q.scared ? TUNE.scaredSpeed : 1) * dt, canGlitch, glitchPick, null);
+  }
+}
+function collide(){
+  var c = G.chick; if (c.inv > 0 || c.dizzy > 0) return;
+  for (var i = 0; i < G.gl.length; i++){ var q = G.gl[i]; if (q.dead > 0 || q.boot > 0) continue;
+    if (Math.abs(q.x - c.x) + Math.abs(q.y - c.y) > .62) continue;
+    if (q.scared){ G.chain++; var pts = TUNE.pts.scare * Math.pow(2, Math.min(3, G.chain - 1)); G.score += pts; G.scared++; q.dead = TUNE.respawn; q.scared = 0;
+      var px = MX + q.x * T + 4, py = MY + q.y * T + 4; popup(px, py - 6, "+" + pts, P.teal); burst(px, py, 14, GCOL[q.role]); sfx("scare", G.chain - 1); say(GNAMES[q.role] + " zapped away! Plus " + pts + "."); continue; }
+    return bonk(q);
+  }
+}
+function bonk(q){
+  var c = G.chick; G.bonks++; G.streakBonks = (G.streakBonks || 0) + 1; c.dizzy = .7; c.inv = TUNE.inv + .7; c.want = -1; c.dir = -1;
+  burst(MX + c.x * T + 4, MY + c.y * T + 4, 10, [P.cream, P.gold]); if (!RM) G.shake = .3;
+  if (G.mode === "normal"){
+    sfx("bonk"); q.daze = 1.6; q.dir = q.dir > -1 ? (q.dir + 2) % 4 : -1;
+    toast("BONK! BACK TO THE MIDDLE.", 2); say("Bonk! " + GNAMES[q.role] + " bumped you back to the middle.");
+    G.knock = .7;
+  } else if (G.mode === "timeattack"){
+    sfx("hurt"); G.clock = Math.max(0, G.clock - TUNE.bonkSecs); popup(W / 2 + 4, 14, "-" + TUNE.bonkSecs + " S", P.orange);
+    toast("BONK! -" + TUNE.bonkSecs + " SECONDS", 2); say("Bonk! " + GNAMES[q.role] + " cost you " + TUNE.bonkSecs + " seconds.");
+    G.knock = .7;
+  } else {
+    sfx("hurt"); G.lives--; toast("OUCH! -1 ♥", 2); say("Ouch! " + GNAMES[q.role] + " got you. You lose a heart." + (G.lives <= 0 ? "" : " " + G.lives + " left."));
+    if (G.lives <= 0){ G.sub = "chase"; G.endAfter = true; G.knock = .9; return; }
+    G.knock = .7;
+  }
+}
+function toast(t, s){ G.toast = t; G.toastT = s || 2; }
+
+/* ---------- one fixed step (1/120 s) ---------- */
+function step(dt){
+  if (state === "title"){ title.t += dt; return; }
+  if (state !== "play" || paused || !G) return;
+  G.t += dt; if (G.shake > 0) G.shake -= dt; if (G.toastT > 0) G.toastT -= dt; if (G.hint > 0) G.hint -= dt;
+  particles(dt);
+  var sub = G.sub, c = G.chick;
+  if (c.peck > 0) c.peck -= dt; if (c.inv > 0 && sub === "chase") c.inv -= dt;
+  if (sub === "ready"){ if (G.t > TUNE.readySecs) nextQ(); return; }
+  if (sub === "stage"){ if (G.t > TUNE.stageSecs){ G.banner = null; setMaze(G.pendingStage); startQ(); } return; }
+  if (sub === "end"){ if (G.t > TUNE.endSecs) results(); return; }
+  if (sub === "judge"){ if (G.t > (G.pick === G.cur.right ? TUNE.okSecs : TUNE.wrongSecs) && !G.hold) next(); updateNext(); return; }
+  if (G.mode === "timeattack" && (sub === "read" || sub === "chase")){
+    var before = Math.ceil(G.clock); G.clock -= dt;
+    if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) sfx("tick");
+    if (G.clock <= 0){ G.clock = 0; return over("TIME UP!"); }
+  }
+  if (sub === "read"){
+    G.readT += dt; updateBar();
+    var left = G.readMax - G.readT; if (left < 3 && Math.ceil(left) !== G.ticked && left > 0){ G.ticked = Math.ceil(left); sfx("tick"); }
+    if (G.readT >= G.readMax){ G.forceGo = true; go(); }
+    else if (G.mode === "normal" && G.readT > 25 && !G.nudged){ G.nudged = true; var cs = ov.querySelector("#card .cs"); if (cs){ cs.textContent = "Ready? Tap GO! when you are. Take all the time you need."; cs.classList.add("nudge"); } }
+    return;
+  }
+  /* chase */
+  if (G.knock > 0){ G.knock -= dt; if (G.knock <= 0){ G.knock = 0; if (G.endAfter) return over("GAME OVER"); resetActors(false); G.chick.inv = TUNE.inv; } return; }
+  G.chaseT += dt;
+  if (G.power > 0){ G.power -= dt; if (G.power <= 0){ G.power = 0; G.gl.forEach(function(q){ q.scared = 0; }); } }
+  moveChick(dt); if (G.sub !== "chase") return;
+  moveGlitches(dt); collide();
+  if (G.chaseT > 6 && G.k < 2 && G.mode === "normal" && !G.hinted){ G.hinted = true; toast(R.coarse() ? "SWIPE OR USE THE PAD" : "ARROWS OR WASD TO STEER", 3); }
+}
+function particles(dt){
+  for (var k = 0; k < PARTS.length; k++){ var p = PARTS[k]; if (p.life <= 0) continue; p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 110 * dt; }
+  for (k = 0; k < POPS.length; k++){ var q = POPS[k]; if (q.life <= 0) continue; q.life -= dt * .9; q.y -= 14 * dt; }
+}
+
+/* ---------- drawing ---------- */
+function draw(now){
+  if (state === "title"){ drawTitle(now); return; }
+  if (!G) return;
+  var sx = 0, sy = 0, i;
+  if (G.shake > 0 && !RM){ sx = Math.random() < .5 ? -1 : 1; sy = Math.random() < .5 ? -1 : 0; }
+  g.save(); g.translate(sx, sy);
+  g.fillStyle = P.night2; g.fillRect(-2, -2, W + 4, H + 4);
+  if (G.M){
+    g.drawImage(G.art, 0, MY);
+    seeds(now); nests(now); glitches(now); chick(now);
+  }
+  for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
+  hud(); strip(); signs(); bottomBar();
+  if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "150 SECONDS" : G.mode === "endless" ? "ENDLESS" : "10 QUESTIONS", 116);
+  else if (G.sub === "stage" && G.banner) big(G.banner.a, P.gold, G.banner.b, 116);
+  else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 124);
+  else if (G.sub === "read") readDim();
+  if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); }
+  g.restore();
+}
+function px(x){ return Math.round(MX + x * T + 4); }
+function py(y){ return Math.round(MY + y * T + 4); }
+function seeds(now){
+  var M = G.M, pulse = RM ? 0 : Math.floor(now / 300) % 2;
+  for (var y = 0; y < M.H; y++) for (var x = 0; x < M.W; x++){ var s = G.seeds[y * M.W + x]; if (!s) continue;
+    var cx = MX + x * T, cy = MY + y * T;
+    if (s === 1){ g.fillStyle = P.gold2; g.fillRect(cx + 3, cy + 3, 2, 2); g.fillStyle = P.gold; g.fillRect(cx + 3, cy + 3, 1, 1); }
+    else { g.fillStyle = P.ink; g.fillRect(cx + 1, cy + 2, 6, 4); g.fillRect(cx + 2, cy + 1, 4, 6); g.fillStyle = pulse ? P.gold : P.gold2; g.fillRect(cx + 2, cy + 2, 4, 4); g.fillStyle = P.cream; g.fillRect(cx + 3, cy + 2, 1, 1); }
+  }
+}
+/* the shapes that go with the letters (so a nest never depends on color): triangle, circle, square, diamond, 5 x 5 */
+var SHP = [["..#..", ".###.", ".###.", "#####", "#####"], [".###.", "#####", "#####", "#####", ".###."], ["#####", "#####", "#####", "#####", "#####"], ["..#..", ".###.", "#####", ".###.", "..#.."]];
+function shape(k, x, y, col){ g.fillStyle = col; var s = SHP[k]; for (var r = 0; r < 5; r++) for (var c = 0; c < 5; c++) if (s[r][c] === "#") g.fillRect(x + c, y + r, 1, 1); }
+/* an egg in the nest with its letter: 9 px wide inside, so the 5 x 7 capital has room */
+function eggAt(cx, cy, col, k){
+  g.fillStyle = P.ink; g.fillRect(cx - 5, cy - 10, 11, 11); g.fillStyle = col; g.fillRect(cx - 4, cy - 9, 9, 9);
+  g.fillStyle = P.ink; g.fillRect(cx - 4, cy - 9, 1, 1); g.fillRect(cx + 4, cy - 9, 1, 1);
+  txt(CORE.LETTERS[k], cx + 1, cy - 8, P.ink, {align: "center"});
+}
+function nests(now){
+  var M = G.M, judged = G.sub === "judge" && G.cur;
+  M.nests.forEach(function(n){
+    var cx = px(n.x), cy = py(n.y), k = n.k, right = judged && k === G.cur.right, picked = judged && k === G.pick;
+    /* a glow under the nest that is lit */
+    if (right){ g.fillStyle = "rgba(255,214,92,.35)"; g.fillRect(cx - 9, cy - 8, 18, 16); }
+    else if (picked){ g.fillStyle = "rgba(246,150,140,.3)"; g.fillRect(cx - 9, cy - 8, 18, 16); }
+    /* the bowl: woven twigs */
+    g.fillStyle = P.ink; g.fillRect(cx - 7, cy - 1, 14, 6); g.fillRect(cx - 6, cy + 5, 12, 1);
+    g.fillStyle = picked && !right ? P.stone2 : P.wood; g.fillRect(cx - 6, cy, 12, 4); g.fillRect(cx - 5, cy + 4, 10, 1);
+    g.fillStyle = picked && !right ? P.stone3 : P.wood2; for (var t = -6; t < 6; t += 3) g.fillRect(cx + t, cy + 1, 2, 1); for (t = -5; t < 5; t += 3) g.fillRect(cx + t + 1, cy + 3, 2, 1);
+    /* an egg with the letter on it */
+    var egg = right ? P.gold : picked ? P.stone3 : P.cream;
+    eggAt(cx, cy, egg, k);
+    /* the shape on the fence post at the corner */
+    var ox = k % 2 ? cx + 5 : cx - 10, oy = k < 2 ? cy - 11 : cy + 6;
+    g.fillStyle = P.ink; g.fillRect(ox - 1, oy - 1, 7, 7); shape(k, ox, oy, NCOL[k]);
+    if (right && !RM && Math.floor(now / 250) % 2) burstDots(cx, cy);
+  });
+}
+function burstDots(cx, cy){ g.fillStyle = P.gold; g.fillRect(cx - 9, cy - 9, 1, 1); g.fillRect(cx + 8, cy - 9, 1, 1); g.fillRect(cx - 9, cy + 6, 1, 1); g.fillRect(cx + 8, cy + 6, 1, 1); }
+function glitches(now){
+  var warn = G.power > 0 && G.power < 1.6;
+  G.gl.forEach(function(q){
+    if (q.dead > 0){ /* a puff of static where it was zapped */
+      if (q.dead > TUNE.respawn - .5 && !RM){ g.fillStyle = "rgba(255,252,240,.6)"; for (var i = 0; i < 6; i++) g.fillRect(px(q.x) - 4 + ((i * 37) % 9), py(q.y) - 4 + ((i * 53) % 9), 1, 1); }
+      return; }
+    var x = px(q.x) - 4, y = py(q.y) - 5, spr;
+    if (q.scared) spr = SP.g[q.role].scared[warn && !RM && Math.floor(now / 400) % 2 ? 1 : 0];
+    else spr = SP.g[q.role][Math.floor(q.frame) % 4];
+    if (q.boot > 0 && G.sub === "chase"){ /* booting up: drawn half there, as scattered static */
+      g.globalAlpha = .45 + .25 * Math.max(0, 1 - q.boot); g.drawImage(spr, x, y); g.globalAlpha = 1; return; }
+    if (q.daze > 0){ g.globalAlpha = .7; g.drawImage(spr, x, y); g.globalAlpha = 1; txt("z", x + 8, y - 6, P.cream, {shadow: P.ink}); return; }
+    g.drawImage(spr, x, y);
+  });
+}
+function chick(now){
+  var c = G.chick, x = px(c.x) - 5, y = py(c.y) - 6, f = c.face < 0, spr;
+  if (G.knock > 0 || c.dizzy > 0) spr = f ? SP.f3 : SP.cd;
+  else if (c.peck > 0) spr = f ? SP.f2 : SP.cp;
+  else spr = (RM || Math.floor(c.anim * 8) % 2 === 0) ? (f ? SP.f0 : SP.c1) : (f ? SP.f1 : SP.c2);
+  /* can't be bonked for a moment: a soft ring instead of blinking (no flashing) */
+  if (c.inv > 0 && G.sub === "chase" && !(G.knock > 0)){ g.fillStyle = "rgba(124,196,194,.45)"; g.fillRect(x - 1, y + 10, 12, 1); g.fillRect(x - 1, y - 1, 12, 1); g.fillRect(x - 1, y, 1, 10); g.fillRect(x + 10, y, 1, 10); }
+  g.drawImage(spr, x, y);
+  if (G.knock > 0 || c.dizzy > 0){ var a = (RM ? 0 : now / 120) % 4; txt("*", x + 1 + (a < 2 ? 0 : 6), y - 7, P.gold, {shadow: P.ink}); }
+}
+function pad6(n){ var s = String(n); while (s.length < 6) s = "0" + s; return s; }
+function hud(){
+  g.fillStyle = P.night2; g.fillRect(0, 0, W, HUD);
+  txt(pad6(G.score), 3, 1, P.gold);
+  if (G.mode === "timeattack"){ var s = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 4, 1, s <= 10 ? P.orange : P.cream, {align: "center"}); }
+  else if (G.k >= 0) txt(G.plan ? "Q" + Math.min(G.k + 1, nQ()) + "/" + nQ() : "Q" + (G.k + 1), W / 2 + 4, 1, P.cream, {align: "center"});
+  if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 3 - (max - i) * 7, 1, i < G.lives ? P.pink : P.dot); }
+  else if (G.streak > 1) txt("x" + G.streak, W - 3, 1, P.teal, {align: "right"});
+}
+/* the question strip (its text is the HTML layer, #qs) */
+function strip(){ g.fillStyle = P.ink; g.fillRect(0, QY, W, QH); g.fillStyle = "#1a0f0a"; g.fillRect(1, QY + 1, W - 2, QH - 2);
+  if (G.sub === "read" || G.sub === "ready" || G.sub === "stage"){
+    R.text(g, G.sub === "read" ? "READ IT..." : G.M ? CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.stage) % 3].name : "COOP CORNERS", W / 2, QY + 7, P.gold, {align: "center", scale: G.sub === "read" ? 2 : 1, shadow: P.ink});
+    if (G.sub === "read") txt(G.mode === "normal" ? "THE COOP WAITS FOR YOU" : "IT STARTS ON ITS OWN!", W / 2, QY + 25, G.mode === "normal" ? P.stone3 : P.orange, {align: "center"});
+    else if (SP.chick) g.drawImage(SP.chick, W / 2 - 10, QY + 15, 20, 20);
+  } }
+/* the four signs: a wooden board, a letter and shape badge on the outer edge (the answer text is HTML, .cc-sign) */
+function signs(){
+  var near = nearNest(), judged = G.sub === "judge" && G.cur;
+  SIGNS.forEach(function(s, k){
+    var right = judged && k === G.cur.right, picked = judged && k === G.pick, hot = !judged && G.sub === "chase" && near === k;
+    var edge = right ? P.gold : picked ? P.pink : hot ? P.cream : P.ink;
+    g.fillStyle = edge; g.fillRect(s.x, s.y, s.w, SH); g.fillStyle = P.woodDk; g.fillRect(s.x + 1, s.y + 1, s.w - 2, SH - 2);
+    g.fillStyle = "#5a3a2a"; g.fillRect(s.x + 1, s.y + 1, s.w - 2, 1);
+    var bx = k % 2 ? s.x + s.w - 14 : s.x + 1;
+    g.fillStyle = right ? P.gold : P.cream; g.fillRect(bx, s.y + 1, 13, SH - 2);
+    txt(CORE.LETTERS[k], bx + 7, s.y + 3, P.ink, {align: "center"});
+    g.fillStyle = P.ink; g.fillRect(bx + 3, s.y + 12, 7, 7); shape(k, bx + 4, s.y + 13, NCOL[k]);
+    /* a post down (or up) to its nest */
+    var N = G.M && G.M.nests[k]; if (N){ var nx = px(N.x); g.fillStyle = P.woodDk; if (k < 2) g.fillRect(nx - 1, s.y + SH, 2, 2); else g.fillRect(nx - 1, s.y - 2, 2, 2); }
+  });
+}
+function nearNest(){
+  if (!G.M || G.sub !== "chase") return -1; var c = G.chick, b = -1, bd = 5;
+  G.M.nests.forEach(function(n){ var d = Math.abs(n.x - c.x) + Math.abs(n.y - c.y); if (d < bd){ bd = d; b = n.k; } });
+  return b;
+}
+function bottomBar(){
+  g.fillStyle = P.night2; g.fillRect(0, BAR, W, H - BAR); g.fillStyle = P.ink; g.fillRect(0, BAR, W, 1);
+  if (G.toast && G.toastT > 0 && G.sub === "chase"){ txt(G.toast, W / 2, BAR + 4, P.gold, {align: "center"}); return; }
+  g.fillStyle = P.gold2; g.fillRect(4, BAR + 6, 2, 2); txt("x" + G.pecked, 8, BAR + 4, P.cream);
+  if (G.power > 0 && G.sub === "chase"){ var w = Math.round(50 * G.power / TUNE.power[G.mode]); txt("POWER", 46, BAR + 4, P.gold); g.fillStyle = P.dot; g.fillRect(78, BAR + 6, 50, 3); g.fillStyle = P.gold; g.fillRect(78, BAR + 6, w, 3); }
+  else if (G.sub === "read") txt(G.mode === "normal" ? "TAKE YOUR TIME" : "READ FAST!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
+  else if (G.sub === "chase") txt(G.k === 0 && G.mode === "normal" ? (R.coarse() ? "SWIPE OR PAD TO STEER" : "ARROWS TO STEER") : "FIND YOUR NEST!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
+  else if (G.M) txt(CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.M.k) % 3].name, W / 2 + 10, BAR + 4, P.stone2, {align: "center"});
+}
+function readDim(){ g.fillStyle = "rgba(26,15,10,.4)"; g.fillRect(0, MY, W, T * 17); }
+function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(0, y - 4, W, sub ? 34 : 22); var sc = R.measure(t, 2) > W - 10 ? 1 : 2; R.text(g, t, W / 2, y, col, {align: "center", scale: sc, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 18, P.cream, {align: "center", shadow: P.ink}); }
+/* the title: the logo, a little coop with four nests, the chick, a Glitch, and Mugi */
+function drawTitle(now){
+  var t = title.t;
+  g.fillStyle = P.night; g.fillRect(0, 0, W, H);
+  g.fillStyle = P.dot; for (var y = 3; y < H; y += 9) for (var x = 3 + ((y / 9) % 2) * 5; x < W; x += 10) g.fillRect(x, y, 1, 1);
+  R.text(g, "COOP", W / 2, 14, P.cream, {align: "center", scale: 3, shadow: P.ink});
+  R.text(g, "CORNERS", W / 2, 40, P.gold, {align: "center", scale: 2, shadow: P.ink});
+  /* a mini coop: a fence square with the four lettered nests in its corners */
+  var bx = 22, by = 66, bw = 116, bh = 96;
+  g.fillStyle = "#a8744f"; g.fillRect(bx, by, bw, 1); g.fillRect(bx, by + 3, bw, 1); g.fillRect(bx, by + bh, bw, 1); g.fillRect(bx, by + bh - 3, bw, 1);
+  g.fillRect(bx, by, 1, bh); g.fillRect(bx + 3, by, 1, bh); g.fillRect(bx + bw, by, 1, bh + 1); g.fillRect(bx + bw - 3, by, 1, bh);
+  g.fillStyle = "#ecaa3e"; [[bx - 1, by - 1], [bx + bw - 3, by - 1], [bx - 1, by + bh - 3], [bx + bw - 3, by + bh - 3], [bx + bw / 2 - 2, by - 1], [bx + bw / 2 - 2, by + bh - 3]].forEach(function(p){ g.fillRect(p[0], p[1], 5, 5); });
+  var nc = [[bx + 16, by + 16], [bx + bw - 16, by + 16], [bx + 16, by + bh - 14], [bx + bw - 16, by + bh - 14]];
+  nc.forEach(function(p, k){ var cx = p[0], cy = p[1];
+    g.fillStyle = P.ink; g.fillRect(cx - 7, cy - 1, 14, 6); g.fillStyle = P.wood; g.fillRect(cx - 6, cy, 12, 4);
+    eggAt(cx, cy, P.cream, k); g.fillStyle = P.ink; g.fillRect(cx + (k % 2 ? 7 : -13), cy - 7, 7, 7); shape(k, cx + (k % 2 ? 8 : -12), cy - 6, NCOL[k]); });
+  /* seeds along the middle, the chick pecking its way right, a Glitch behind */
+  var cyc = RM ? .4 : (t % 6) / 6, chx = 34 + cyc * 92;
+  for (var sx = 36; sx < 128; sx += 8) if (sx > chx + 4){ g.fillStyle = P.gold2; g.fillRect(sx, 115, 2, 2); }
+  if (SP.chick) g.drawImage(RM || Math.floor(now / 250) % 2 ? SP.chick : (SP.step || SP.chick), Math.round(chx) - 10, 100);
+  var gx = Math.round(chx) - 34; if (gx > bx + 4) g.drawImage(SP.g[0][Math.floor(now / 110) % 4], gx, 108);
+  txt("Read the question,", W / 2, 172, P.cream, {align: "center"});
+  txt("run to the right corner!", W / 2, 182, P.cream, {align: "center"});
+  if (SP.mugi) g.drawImage(SP.mugi, 6, 196);
+  var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("BEST " + AFX.num(b), W / 2 + 6, 202, P.pink, {align: "center"});
+  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2 + 6, 216, P.gold, {align: "center", shadow: P.ink});
+  var cn = courseOf() === "mine" ? "YOUR COURSES" : (ICA.tracks[courseOf()] || {}).name || ""; cn = String(cn).toUpperCase(); while (cn.length > 4 && R.measure(cn, 1) > 120) cn = cn.slice(0, -2) + ".";
+  txt(cn, W / 2 + 6, 228, P.stone3, {align: "center"});
+}
+
+/* ---------- the HTML layer over the canvas: question strip, answer signs, reading and answer cards ---------- */
+function pos(el, x, y, w, h){ el.style.left = (x / W * 100) + "%"; el.style.top = (y / H * 100) + "%"; el.style.width = (w / W * 100) + "%"; el.style.height = (h / H * 100) + "%"; }
+var U = 2.5;
+/* the site's text size setting (Settings: Smaller / Normal / Larger) scales the text layer too */
+function TX(){ var z = document.documentElement.getAttribute("data-size"); return z === "large" ? 1.18 : z === "small" ? .92 : 1; }
+function fitText(el, start, min){
+  if (!el || el.hidden) return; var s = start; el.style.fontSize = s + "px";
+  var guard = 0; while ((el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1) && s > min && guard++ < 40){ s -= .5; el.style.fontSize = s + "px"; }
+}
+function refit(){
+  if (!ov) return;
+  var qs = ov.querySelector("#qs .qt"); if (qs) fitText(qs, Math.max(11, Math.min(21, U * 5.2 * TX())), 9);
+  /* the four signs share one size: as big as the longest answer allows (short answers like a kanji are not left tiny) */
+  var ts = [].slice.call(ov.querySelectorAll(".cc-sign .t")).filter(function(t){ return t.innerHTML; }), min = 99;
+  ts.forEach(function(t){ fitText(t, Math.max(12, Math.min(24, U * 6.2 * TX())), 8.5); min = Math.min(min, parseFloat(t.style.fontSize)); });
+  ts.forEach(function(t){ t.style.fontSize = min + "px"; });
+  var cq = ov.querySelector("#card .cq");
+  if (cq) fitText(cq, Math.max(15, Math.min(32, U * 7.6 * TX())), 11);
+  var cw = ov.querySelector("#card .cw"); if (cw) fitText(cw, Math.max(12, Math.min(21, U * 5.2 * TX())), 9.5);
+}
+function setStrip(on){
+  var el = ov.querySelector("#qs");
+  if (!on || !G || !G.cur){ el.innerHTML = ""; el.hidden = true; return; }
+  el.hidden = false; el.innerHTML = '<span class="qt">' + md(G.cur.q.q) + '</span>'; refit();
+}
+function setSigns(c){
+  ov.querySelectorAll(".cc-sign").forEach(function(s, k){ var t = s.querySelector(".t"); t.innerHTML = c ? md(c.opts[k].t) : ""; s.hidden = !c; s.classList.remove("ok", "no"); });
+  refit();
+}
+/* a "why" without its "Right." or "Correct." opener (it reads oddly under NOT QUITE, and RIGHT! already says it) */
+function whyOf(o){ return String((o && o.why) || "").replace(/^\s*(Right|Correct|Yes|Exactly|That's right|That’s right)\s*[.!:,;–—-]\s*/i, ""); }
+function courseName(q){ var t = ICA.tracks[CORE.trackOf(q.unit)]; return t ? t.name : ""; }
+function showRead(){
+  var c = G.cur, card = ov.querySelector("#card");
+  setStrip(false); setSigns(c);
+  var hdr = (G.plan ? "QUESTION " + (G.k + 1) + " OF " + nQ() : "QUESTION " + (G.k + 1)) + " · " + esc(courseName(c.q).toUpperCase());
+  card.className = "cc-card read"; card.hidden = false; midCard(card, 3, T * 17 - 6);
+  card.innerHTML = '<p class="ch">' + hdr + '</p><div class="cq"><div class="qi">' + md(c.q.q) + '</div></div>' +
+    '<p class="cs">' + (G.mode === "normal" ? 'The answers are on the signs. The coop waits: tap GO! when you’re ready.' : 'The answers are on the signs. The coop starts when the bar runs out.') + '</p>' +
+    (G.mode === "normal" ? '' : '<div class="cbar" aria-hidden="true"><i></i></div>') + '<button type="button" class="cgo" id="go">GO! ▶</button>';
+  refit(); updateBar();
+  var b = card.querySelector("#go"); if (b && !R.coarse()) b.focus({preventScroll: true});
+}
+/* a card centered on the coop, as tall as its text (up to maxH), so the coop and the Glitches still show around it */
+function midCard(card, x, maxH){ pos(card, x, MY, W - 2 * x, maxH); card.style.height = "auto"; card.style.maxHeight = (maxH / H * 100) + "%"; card.style.top = ((MY + T * 17 / 2) / H * 100) + "%"; card.style.transform = "translateY(-50%)"; }
+function updateBar(){ var i = ov && ov.querySelector("#card .cbar i"); if (i && G) i.style.transform = "scaleX(" + Math.max(0, 1 - G.readT / G.readMax).toFixed(3) + ")"; }
+function showJudge(e){
+  var c = e.cur, card = ov.querySelector("#card"), rt = c.opts[c.right], ok = e.ok;
+  ov.querySelectorAll(".cc-sign").forEach(function(s, k){ s.classList.toggle("ok", k === c.right); s.classList.toggle("no", !ok && k === e.pick); });
+  var why = whyOf(rt);
+  card.className = "cc-card judge " + (ok ? "good" : "bad"); card.hidden = false; midCard(card, 6, 96);
+  card.innerHTML = '<p class="ct">' + (ok ? "RIGHT! +" + AFX.num(e.pts) + (G.streak > 1 ? ' <span class="sk">STREAK ×' + G.streak + '</span>' : '') : "NOT QUITE") + '</p>' +
+    '<p class="ca"><b class="cl">' + CORE.LETTERS[c.right] + '</b> ' + md(rt.t) + '</p>' +
+    '<div class="cw">' + md(why) + (!ok && c.opts[e.pick] && c.opts[e.pick].why ? '<span class="cx"> ' + CORE.LETTERS[e.pick] + ': ' + md(whyOf(c.opts[e.pick])) + '</span>' : '') + '</div>' +
+    '<button type="button" class="cgo" id="nx">NEXT ▶</button>';
+  refit(); updateNext();
+  var b = card.querySelector("#nx"); if (b && !R.coarse()) b.focus({preventScroll: true});
+}
+function updateNext(){ var b = ov && ov.querySelector("#nx"); if (b) b.disabled = G.t < .5; }
+function hideCard(){ var card = ov.querySelector("#card"); card.hidden = true; card.innerHTML = ""; }
+
+/* ---------- page ---------- */
+var PAUSE_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="3" width="4" height="14" rx="1" fill="currentColor"/><rect x="12" y="3" width="4" height="14" rx="1" fill="currentColor"/></svg>';
+var PLAY_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 3 L17 10 L5 17 Z" fill="currentColor"/></svg>';
+function setPaused(b){
+  if (state !== "play" || !G || G.sub === "end") b = false;
+  if (paused === b) return; paused = b; var pz = document.getElementById("pz"), mn = document.getElementById("menu");
+  if (pz){ pz.setAttribute("aria-pressed", String(b)); pz.setAttribute("aria-label", b ? "Resume" : "Pause"); pz.innerHTML = b ? PLAY_SVG : PAUSE_SVG; }
+  if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
+  ov.classList.toggle("off", b);
+  if (b){ sfx("pause"); AFX.musicStop(); duck(false); R.session.off(); padUp(); say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
+  else { R.session.on(); if (G.sub === "chase") music(); say("Playing."); cv.focus({preventScroll: true}); }
+}
+function howHTML(){
+  return '<p class="rg-keys">' + (R.coarse() ? '<b>Swipe</b> on the coop, or hold the <b>pad</b> under it, to steer the chick. Taps on the coop do nothing, so you can’t pick by accident. Tap <b>GO!</b> when you’ve read the question.' :
+    'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (press a turn early: the chick takes it at the next gap). <kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to nest A–D on its own. <kbd>P</kbd> pauses.') + '</p>';
+}
+function rulesHTML(){
+  return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the coop waits until you press GO.' : 'the coop starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> ▲ top left, <b>B</b> ● top right, <b>C</b> ■ bottom left, <b>D</b> ◆ bottom right. Walk into the nest with your answer to lock it in. Peck seeds for bonus points; a <b>golden power seed</b> lets you scare the Glitches for a few seconds. ' +
+    (modeOf() === "normal" ? 'In Normal a Glitch only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong nest costs a heart; a Glitch costs ' + TUNE.bonkSecs + ' seconds.' : 'A Glitch or a wrong nest costs a heart.') + '</p>';
+}
+function menuHTML(){
+  return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
+    '<button class="btn primary" id="resume">▶ Resume</button>' + rulesHTML() + howHTML() +
+    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+}
+function start(){
+  R.unlock();
+  var tr = courseTracks();
+  if (!ready(tr)){ DATA.pending = true; ensure(tr); syncStart(); return; }
+  var pl = pools(tr), n = Object.keys(pl).reduce(function(s, t){ return s + pl[t].length; }, 0);
+  if (n < 10){ var h = document.getElementById("crh"); if (h) h.textContent = "Not enough short questions in this course yet. Try “Your courses”."; return; }
+  sfx("start"); state = "play"; paused = false; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
+  panelPlay(); newGame(modeOf()); R.play(true); ov.hidden = false; ov.classList.remove("off"); music(); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
+}
+function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); duck(false); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  ov.hidden = true; hideCard(); setStrip(false); setSigns(null);
+  document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
+function sndBtns(){
+  var on = AFX.soundOn(), mu = AFX.musicOn();
+  return '<button class="iconbtn" id="snd" aria-pressed="' + on + '" aria-label="Sound effects" title="Sound ' + (on ? "on" : "off") + '"><span aria-hidden="true">' + (on ? "🔊" : "🔇") + '</span></button>' +
+    '<button class="iconbtn' + (mu ? "" : " off") + '" id="mus" aria-pressed="' + mu + '" aria-label="Music" title="Music ' + (mu ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>';
+}
+function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
+function courseHint(c){
+  if (c === "mine"){ var t = myTracks(), names = t.map(function(id){ return ICA.tracks[id] ? ICA.tracks[id].name : ""; }).filter(Boolean);
+    return ((store().tracks || []).length ? "Your courses: " : "No courses chosen yet, so the core four: ") + names.join(", ") + ". They take turns."; }
+  var T2 = ICA.tracks[c]; return T2 ? T2.name + ": every question from this course." : "";
+}
+function syncStart(){
+  var b = document.getElementById("start"); if (!b) return;
+  var ok = ready(courseTracks());
+  b.textContent = ok ? "START ▶" : "LOADING " + (DATA.of > 1 ? DATA.got + "/" + DATA.of + " " : "") + "…"; b.setAttribute("aria-busy", String(!ok));
+  if (ok && DATA.pending && state === "title"){ DATA.pending = false; start(); }
+}
+function panelTitle(){
+  var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]), cr = courseOf();
+  document.getElementById("pz").hidden = true;
+  var ids = Object.keys(ICA.tracks).sort(function(a, b){ return (ICA.trackOrder ? ICA.trackOrder().indexOf(a) - ICA.trackOrder().indexOf(b) : 0) || ICA.tracks[a].n - ICA.tracks[b].n; });
+  document.getElementById("panel").innerHTML =
+    '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+    '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
+    '<div><h2 id="cr-l">Questions from</h2></div><select id="crs" class="cc-sel" aria-labelledby="cr-l" aria-describedby="crh">' +
+      '<option value="mine"' + (cr === "mine" ? " selected" : "") + '>Your courses</option>' +
+      ids.map(function(id){ return '<option value="' + id + '"' + (cr === id ? " selected" : "") + '>' + esc(ICA.tracks[id].name) + '</option>'; }).join("") + '</select>' +
+    '<p class="rg-hint" id="crh" aria-live="polite">' + esc(courseHint(cr)) + '</p>' +
+    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
+    '<p class="intro">A question from your lessons, and the coop <b>freezes</b> while you read it. The four answers hang on signs by the four nests: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>Glitches</b> catch her, pecking seeds on the way!</p>' +
+    '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+  syncStart();
+}
+function panelPlay(){
+  document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
+  document.getElementById("panel").innerHTML = '<p class="rg-note" id="note" aria-hidden="true"></p>';
+}
+function sizeCrt(){ if (scr) scr.classList.toggle("crt-on", crtOn()); }
+
+/* ---------- results: score, the questions, what you learned (with lesson links), the board ---------- */
+function lessonLink(q){
+  var t = DATA.lessons[q.lesson];
+  return t ? ' <a href="../quests/index.html#' + esc(q.lesson) + '">' + esc(t) + '</a>' : "";
+}
+function results(){
+  state = "res"; paused = false; AFX.musicStop(); duck(false); R.session.off(); R.play(false); ov.hidden = true;
+  var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
+  var entry = G.score > 0 ? AFX.add(st, key, G.score) : null;
+  cfg().recent = G.log.map(function(e){ return e.q.id; }).concat(cfg().recent || []).slice(0, 60);
+  /* misses go to the Arcade's miss list, so Today's Challenge brings them back (as the lesson games do) */
+  var a = st.arcade; a.miss = a.miss || {}; G.log.forEach(function(e){ if (!e.ok) a.miss[e.q.id] = Date.now(); else if (a.miss[e.q.id]) delete a.miss[e.q.id]; });
+  ICA.save();
+  var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, G.mode === "endless" ? 5 : 10);
+  AFX.sfx(isBest ? "best" : G.wrongs === 0 ? "clear" : "end");
+  var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
+  var line = grade === "S" ? "Every nest right! The Glitches never stood a chance." + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+    first ? "First score saved! Play again to beat it." : isBest ? "New best! That chick knows her corners." :
+    grade === "A" ? "Sharp! Just a slip or two. The notes below explain them." : grade === "B" ? "Nice run. Read the notes, then go again!" : "Good practice. Read slowly: the coop waits for you in Normal.";
+  /* what you learned: the misses first, then right answers, one per lesson, three at most */
+  var pick = [], seen = {};
+  G.log.filter(function(e){ return !e.ok; }).concat(G.log.filter(function(e){ return e.ok; })).forEach(function(e){ if (pick.length < 3 && !seen[e.q.lesson]){ seen[e.q.lesson] = 1; pick.push(e); } });
+  var notes = pick.map(function(e){ var rt = e.cur.opts[e.cur.right];
+    var why = whyOf(rt);
+    return '<li><span class="lq">' + md(e.q.q) + '</span><br><b>' + (e.ok ? '✓ ' : '') + md(rt.t) + (/[.!?…)]$/.test(CORE.plain(rt.t)) ? '' : '.') + '</b> ' + md(why) + lessonLink(e.q) + '</li>'; }).join("");
+  var rows = G.log.map(function(e, i){ var rt = e.cur.opts[e.cur.right];
+    return '<li><span class="' + (e.ok ? 'ok' : 'no') + '">' + (e.ok ? '✓' : '✗') + '</span><span class="cq2">' + md(e.q.q) + '<br><span class="ra">' + CORE.LETTERS[e.cur.right] + ': ' + md(rt.t) + (e.ok ? '' : ' <span class="yp">(you: ' + CORE.LETTERS[e.pick] + ')</span>') + '</span></span></li>'; }).join("");
+  var brow = AFX.board(st, key).slice(0, 4), base = "../";
+  var board = '<div class="rg-board" aria-label="Top five"><h3>COOP CORNERS · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
+    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
+    brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+  var label = G.mode === "endless" ? "ENDLESS · " + n + " QUESTIONS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
+  document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
+  document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">COOP CORNERS · ' + esc(label) + '</h2>' +
+    '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
+    (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
+    '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
+    G.right + ' of ' + n + ' right · accuracy ' + acc + '%<br>' + G.pecked + ' seeds pecked · ' + G.scared + ' Glitches zapped' + (G.best > 1 ? '<br>best streak ×' + G.best : '') + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' +
+    '<div class="rg-rules cc-qs"><h3>YOUR QUESTIONS</h3><ol>' + rows + '</ol></div>' + board +
+    '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
+  say("Results. " + G.end + " Score " + G.score + ". " + G.right + " of " + n + " right. Accuracy " + acc + " percent.");
+  var ag = document.getElementById("again"); if (ag) ag.focus({preventScroll: true});
+  window.scrollTo(0, 0);
+}
+function confirmQuit(then){
+  if (state !== "play" || !G || G.sub === "end"){ then(); return; }
+  setPaused(true);
+  var d = document.createElement("dialog"); d.className = "rg-dlg"; d.setAttribute("aria-labelledby", "qdt");
+  d.innerHTML = '<h2 id="qdt">Quit Coop Corners?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
+  document.body.appendChild(d);
+  d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
+  d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } else { cv.focus({preventScroll: true}); } });
+  if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+}
+
+/* ---------- input: keys, swipes on the coop, the thumb pad ---------- */
+function steer(d){
+  if (!G || paused || state !== "play") return;
+  if (G.sub === "read"){ if (G.t < TUNE.guard) return; G.chick.want = d; G.auto = -1; go(); return; }
+  if (G.sub !== "chase") return;
+  G.auto = -1; G.chick.want = d;
+}
+function autoNest(k){ if (!G || paused || state !== "play") return; if (G.sub === "read"){ if (G.t < TUNE.guard) return; G.auto = k; go(); return; } if (G.sub === "chase"){ G.auto = k; G.chick.want = -1; } }
+var KEYDIR = {ArrowUp: 0, w: 0, W: 0, ArrowRight: 1, d: 1, D: 1, ArrowDown: 2, s: 2, S: 2, ArrowLeft: 3, a: 3, A: 3};
+function typing(t){ return t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable); }
+function blocked(){ return document.querySelector("dialog[open]") || document.getElementById("sheetbg"); }
+function onKey(e){
+  if (e.altKey || e.ctrlKey || e.metaKey || typing(e.target) || blocked()) return;
+  var k = e.key;
+  if (state === "title"){ return; }
+  if (state !== "play") return;
+  if ((k === "p" || k === "P" || k === "Escape") && G && G.sub !== "end"){ setPaused(!paused); e.preventDefault(); return; }
+  if (paused) return;
+  if (KEYDIR[k] != null){ steer(KEYDIR[k]); e.preventDefault(); return; }
+  if (/^[1-4]$/.test(k)){ autoNest(+k - 1); e.preventDefault(); return; }
+  if (k === " " || k === "Spacebar" || k === "Enter"){
+    var ae = document.activeElement; if (ae && (ae.tagName === "A" || (ae.tagName === "BUTTON" && ae.id !== "go" && ae.id !== "nx"))) return;
+    if (G.sub === "read") go(); else if (G.sub === "judge") next(); else if ((G.sub === "stage" || G.sub === "ready") && G.t > .6) G.t = 99;
+    e.preventDefault();
+  }
+}
+var sw = null, padPtr = null;
+function padDir(e){
+  var r = pad.querySelector(".dp").getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+  if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return -1;
+  return Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0);
+}
+function padShow(d){ pad.querySelectorAll(".dp [data-d]").forEach(function(a){ a.classList.toggle("on", +a.getAttribute("data-d") === d); }); }
+function padUp(){ padPtr = null; padShow(-1); }
+function bindPointers(){
+  scr.addEventListener("pointerdown", function(e){
+    if (e.button > 0 || (e.target.closest && e.target.closest("button, a, input, select, .rg-menu"))) return;
+    R.unlock();
+    if (state === "title"){ start(); return; }
+    if (state !== "play" || paused) return;
+    if (e.target.closest && e.target.closest(".cc-pad")){ padPtr = e.pointerId; try { scr.setPointerCapture(e.pointerId); } catch(x){} var d = padDir(e); padShow(d); if (d > -1) steer(d); e.preventDefault(); return; }
+    sw = {id: e.pointerId, x: e.clientX, y: e.clientY}; try { scr.setPointerCapture(e.pointerId); } catch(x){}
+  });
+  scr.addEventListener("pointermove", function(e){
+    if (padPtr === e.pointerId){ var d = padDir(e); padShow(d); if (d > -1 && G && G.chick.want !== d) steer(d); e.preventDefault(); return; }
+    if (!sw || sw.id !== e.pointerId) return;
+    var dx = e.clientX - sw.x, dy = e.clientY - sw.y;
+    if (Math.abs(dx) + Math.abs(dy) < 16) return;
+    steer(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0)); sw.x = e.clientX; sw.y = e.clientY; e.preventDefault();
+  }, {passive: false});
+  function up(e){ if (padPtr === e.pointerId) padUp(); if (sw && sw.id === e.pointerId) sw = null; }
+  scr.addEventListener("pointerup", up); scr.addEventListener("pointercancel", up);
+}
+
+function mount(){
+  app = document.getElementById("app");
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">COOP CORNERS</span>' +
+    '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Coop Corners game screen. Each question is read out with its four answers and their corners. Arrow keys steer the chick, Space is GO and NEXT, 1 to 4 walk to a nest, P pauses." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="cc-ov" id="ov" hidden><div class="cc-q" id="qs" aria-hidden="true" hidden></div>' +
+      [0, 1, 2, 3].map(function(k){ return '<div class="cc-sign s' + k + '" aria-hidden="true" hidden><span class="t"></span></div>'; }).join("") +
+      '<div class="cc-card" id="card" role="group" aria-label="Question" hidden></div></div>' +
+    '<div class="cc-pad" aria-hidden="true"><div class="dp">' + ["up", "right", "down", "left"].map(function(n, d){ return '<span class="ar ' + n + '" data-d="' + d + '"></span>'; }).join("") + '<span class="hub"></span></div><span class="lbl">Hold to steer · or swipe the coop</span></div>' +
+    '<div class="rg-menu" id="menu" hidden></div></div></div>' +
+    '<p class="sr-only" id="live" aria-live="polite"></p>' +
+    '<section class="rg-panel" id="panel"></section><div id="res"></div>';
+  cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); ov = document.getElementById("ov"); pad = scr.querySelector(".cc-pad");
+  pos(ov.querySelector("#qs"), 1, QY + 1, W - 2, QH - 2);
+  ov.querySelectorAll(".cc-sign").forEach(function(s, k){ var S = SIGNS[k]; pos(s, k % 2 ? S.x + 2 : S.x + 15, S.y + 1, S.w - 17, SH - 2); });
+  pos(ov.querySelector("#card"), 3, MY + 2, W - 6, T * 17 - 4);
+  var cab = document.getElementById("cab");
+  screen = R.Screen(cv, W, H, {box: scr, thumb: 170, overlays: [scr.querySelector(".crt"), ov], onFit: function(S){ U = cv.offsetWidth / W; ov.style.setProperty("--u", U + "px"); ov.style.setProperty("--tx", TX()); refit(); },
+    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
+  g = screen.ctx; sprites();
+  bindPointers();
+  document.addEventListener("keydown", onKey);
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); }); loop.start();
+  document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
+  root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });
+  ICA.onSheet = function(o){ if (o && state === "play") setPaused(true); };
+  ICA.onSettings = function(k){ if (k === "size"){ setTimeout(function(){ ov.style.setProperty("--tx", TX()); refit(); }, 0); } if (k === "sound" || k === "vol"){ syncSnd(); AFX.applyVolume && AFX.applyVolume(); if (!AFX.soundOn()) AFX.musicStop(); } };
+  app.addEventListener("click", function(e){
+    var t;
+    if ((t = e.target.closest("[data-cmode]"))){ setMode(t.getAttribute("data-cmode")); sfx("tick"); panelTitle(); var nb = app.querySelector('[data-cmode="' + modeOf() + '"]'); if (nb) nb.focus(); return; }
+    if (e.target.closest("#start")){ start(); return; }
+    if (e.target.closest("#again")){ start(); return; }
+    if (e.target.closest("#go")){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); return; }
+    if (e.target.closest("#nx")){ next(); return; }
+    if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
+    if (e.target.closest("#pz")){ setPaused(!paused); return; }
+    if (e.target.closest("#resume")){ setPaused(false); return; }
+    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); sfx("tick"); if (AFX.soundOn() && state === "play" && !paused && G && G.sub === "chase") music(); return; }
+    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) music(); return; }
+    if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
+    if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
+  });
+  app.addEventListener("change", function(e){
+    if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); }
+    if (e.target.id === "crs"){ cfg().course = e.target.value; ICA.save(); var h = document.getElementById("crh"); if (h) h.textContent = courseHint(courseOf()); ensure(courseTracks()); syncStart(); }
+  });
+  /* the course list needs the track names; then the chosen courses' lessons load in the background */
+  loadScripts(["data/tracks.js"], function(){ panelTitle(); ensure(courseTracks()); });
+  panelTitle(); sizeCrt();
+}
+
+/* the game's own tune: G major, 150 bpm, a skipping farmyard lead over a walking bass (original, made with ChipMusic) */
+if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("coop", {bpm: 150, prog: ["G", "Em", "C", "D", "G", "Bm", "C", "D"], leadLen: .7,
+  lead: [[79,1],[0,1],[83,1],[86,1],[83,1],[79,1],[81,2], [76,1],[79,1],[83,2],[81,1],[79,1],[76,2], [72,1],[76,1],[79,1],[84,1],[83,2],[79,2], [81,1],[78,1],[74,1],[78,1],[81,4],
+         [86,1],[0,1],[83,1],[79,1],[86,2],[83,2], [78,1],[83,1],[86,1],[83,1],[90,2],[86,2], [84,1],[83,1],[79,1],[76,1],[79,2],[84,2], [78,2],[81,2],[79,4]],
+  bass: [[0,0],[2,7],[4,12],[6,7],[8,0],[10,7],[12,12],[14,7]], k: [0,8,10], s: [4,12]});
+
+root.CoopCorners = {mount: mount, CORE: CORE, TUNE: TUNE,
+  /* for tests (tools/check_coop.py) */
+  _g: function(){ return G; }, _state: function(){ return state; }, _start: start, _go: function(){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); }, _next: function(){ if (G) G.t = Math.max(G.t, .6); next(); },
+  _steer: steer, _auto: autoNest, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,
+  _new: function(mode, course){ setMode(mode); if (course) cfg().course = course; start(); },
+  /* runs the game without drawing, as fast as it goes, with bot(G, dt) called every step */
+  _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};
+R.bindSettings();
+})(typeof window !== "undefined" ? window : null);
