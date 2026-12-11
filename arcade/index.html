@@ -28,8 +28,8 @@
 <script src="../shared/kanjilab.js?v=v212"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="../shared/chipmusic.js?v=v212"></script>
-<script src="../shared/arcadefx.js?v=v212"></script>
+<script src="../shared/chipmusic.js?v=2"></script>
+<script src="../shared/arcadefx.js?v=v213"></script>
 <style>
 /* ---------- landing: two 2×2 grids of game cards ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -523,6 +523,9 @@ function home(){
     '<div class="ctlrow">'+sndBtn()+'</div>'+brkCard()+
     '<div class="sign"><div class="bulbs"></div><h1>MUGI’S ARCADE</h1><div class="bulbs alt"></div></div>'+
     '<button class="today" data-today><span class="tl">TODAY’S CHALLENGE</span><span class="td">'+esc(T.desc)+'</span><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></button>'+
+    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="small muted">No questions</span></div>'+
+    '<div class="games">'+card("coopplay","Coop Corners",null,"Peck every seed","a2",{href:"coop.html#play", art:"coop", row:"NO QUIZ"})+
+      card("colorplay","Color Match","color","Color rules","a3",{href:"color.html", art:"color"})+'</div></section>'+
     '<section aria-labelledby="h-les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games">'+
       card("practice","Practice","practice","10 Qs, no clock","a2")+
@@ -540,7 +543,7 @@ function home(){
     '<section aria-labelledby="h-his" class="his"><div class="sh"><h2 id="h-his">History</h2><span class="small muted">Timelines</span></div>'+
     '<div class="games">'+card("timeline","Which Came First?","timeline","Order in time","a2",{href:"timeline.html", retro:"timeline"})+'</div></section>'+
     '<section aria-labelledby="h-rev" class="rev"><div class="sh"><h2 id="h-rev">Review</h2><span class="small muted">All your courses</span></div>'+
-    '<div class="games">'+card("coop","Coop Corners","coop","Corner quiz","a4",{href:"coop.html", retro:"coop"})+'</div></section></div>'+
+    '<div class="games">'+card("coop","Coop Corners","coop","Corner quiz","a4",{href:"coop.html#quiz", retro:"coop"})+'</div></section></div>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana","a2")+

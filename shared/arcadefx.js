@@ -147,6 +147,8 @@ AFX.MUGI["bug.normal"] = 99999; AFX.MUGI["bug.timeattack"] = 99999; AFX.MUGI["bu
 AFX.MUGI["timeline.normal"] = 99999; AFX.MUGI["timeline.timeattack"] = 99999; AFX.MUGI["timeline.endless"] = 99999;
 /* Coop Corners (arcade/coop.html): Normal, Time Attack, Endless */
 AFX.MUGI["coop.normal"] = 99999; AFX.MUGI["coop.timeattack"] = 99999; AFX.MUGI["coop.endless"] = 99999;
+/* Coop Corners, Just play (one mode, its own board) */
+AFX.MUGI["coopplay.normal"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };
