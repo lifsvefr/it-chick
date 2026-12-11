@@ -4,9 +4,10 @@
    four answers hang on signs by the four coops in the corners: A top left, B top right, C bottom left, D bottom right.
    Then press GO and steer the IT Chick through the field to the coop with your answer; walking in locks it in.
    JUST PLAY: no questions. Peck every seed to clear the field; 3 eggs (lives); the cats get a bit faster each field.
-   Field 1 is a light one (CORE.lite: about 60 seeds). The coops are safe spots: walk in and the cats give up and walk
-   home; the chick hops out after 3 s and that coop is shut for 20 s (hideIn, hopOut). Steering forgives: a turn is
-   buffered until it can be taken and still taken up to .4 tile late (lateTurn).
+   Fields 1-3 are small fields with bigger tiles and a slower pace (CORE.PLAY, TUNE.playPace); then the three quiz mazes.
+   The coops are safe spots at the ends of the corner paths: walk in and the cats walk home; any arrow hops the chick
+   out (or she hops out after 5 s), and the same coop takes her again after 2 s (hideIn, hopOut). Steering forgives: a
+   turn is buffered until it can be taken and still taken up to .4 tile late (lateTurn).
    Seeds (grain) are pecked on the way for points; a yarn ball now and then makes the cats nap (slow, and the chick can
    catch them). The barn cats chase: Mochi (orange tabby) chases, Soba (grey) heads to where you are going, Nori (tuxedo)
    wanders. The field is painted with shared/chickpix.js (grass, bushes, trees, cream paths) at the screen's own pixel
@@ -70,47 +71,106 @@ var CORE = (function(){
   var MW = 19, MH = 17, DX = [0, 1, 0, -1], DY = [-1, 0, 1, 0];   /* directions: 0 up, 1 right, 2 down, 3 left */
   var LETTERS = ["A", "B", "C", "D"], SHAPES = ["triangle", "circle", "square", "diamond"], CORNER = ["top left", "top right", "bottom left", "bottom right"];
   var MAX_OPT = 40, MAX_Q = 190;
+  /* Just play, fields 1-3 (owner, 12 Dec 2026, on her phone: the big fields were too much to start with): small fields
+     drawn with bigger tiles (the field scales to fill the same screen area), whole rows here (not mirrored); "_" is a
+     path with no seed. Each coop is the dead end of its corner path, with its door on the side, so it opens onto the
+     path tile next to it. Field 1 has two cats. From field 4 on, the three big quiz mazes take turns (playBuild). */
+  var PLAY = [
+    {id: "run", name: "THE CHICK RUN", n: 2, ports: [[4, 1], [4, 9]], rows: [
+      "###########",
+      "#A...o...B#",
+      "##.##.##.##",
+      "#.........#",
+      "#.#.#S#.#.#",
+      "#.........#",
+      "##.##.##.##",
+      "#C...o...D#",
+      "###########"]},
+    {id: "yard", name: "THE HEN YARD", n: 3, ports: [[1, 6], [9, 6], [5, 1]], rows: [
+      "#############",
+      "#A.........B#",
+      "##_##_#_##_##",
+      "#o.........o#",
+      "#_#_##_##_#_#",
+      "#.#...S...#.#",
+      "#_#_##_##_#_#",
+      "#o.........o#",
+      "##_##_#_##_##",
+      "#C.........D#",
+      "#############"]},
+    {id: "pen", name: "THE BIG PEN", n: 3, ports: [[1, 7], [11, 7], [6, 1]], rows: [
+      "###############",
+      "#A...........B#",
+      "##.###.#.###.##",
+      "#o...........o#",
+      "#.##.##.##.##.#",
+      "#....#...#....#",
+      "#.#..#.S.#..#.#",
+      "#....#...#....#",
+      "#.##.##.##.##.#",
+      "#o...........o#",
+      "##.###.#.###.##",
+      "#C...........D#",
+      "###############"]}];
   function full(L){ var top = L.rows; return top.concat(top.slice(0, 8).reverse().map(function(r){ return r.replace("A", "C").replace("B", "D"); })); }
   /* a maze ready to play: tiles (0 fence, 1 path, 2 nest), seeds, the nests, the start, the ports, and the tiles next to
      each nest that Glitches keep off in Normal ("approach") */
-  function build(k){
-    var L = LAYOUTS[k % LAYOUTS.length], rows = full(L), tile = [], seed = [], nests = [], start = null;
-    for (var y = 0; y < MH; y++) for (var x = 0; x < MW; x++){
-      var c = rows[y][x], i = y * MW + x;
+  function make(L, rows, k){
+    var w = rows[0].length, h = rows.length, tile = [], seed = [], nests = [], start = null;
+    for (var y = 0; y < h; y++) for (var x = 0; x < w; x++){
+      var c = rows[y][x], i = y * w + x;
       tile[i] = c === "#" ? 0 : "ABCD".indexOf(c) > -1 ? 2 : 1;
       seed[i] = c === "." ? 1 : c === "o" ? 2 : 0;
       if ("ABCD".indexOf(c) > -1) nests["ABCD".indexOf(c)] = {k: "ABCD".indexOf(c), x: x, y: y};
       if (c === "S") start = {x: x, y: y};
     }
     var ports = L.ports.map(function(p){ return {x: p[1], y: p[0]}; });
-    ports.forEach(function(p){ seed[p.y * MW + p.x] = 0; });
+    ports.forEach(function(p){ seed[p.y * w + p.x] = 0; });
     var approach = {};
-    nests.forEach(function(n){ for (var y2 = 0; y2 < MH; y2++) for (var x2 = 0; x2 < MW; x2++){ var d = Math.abs(x2 - n.x) + Math.abs(y2 - n.y);
-      if (tile[y2 * MW + x2] === 1 && d <= 3) approach[y2 * MW + x2] = Math.min(approach[y2 * MW + x2] || 9, d); } });
-    return {k: k % LAYOUTS.length, id: L.id, name: L.name, glitches: L.n, W: MW, H: MH, tile: tile, seed: seed, nests: nests, start: start, ports: ports, approach: approach};
+    nests.forEach(function(n){ for (var y2 = 0; y2 < h; y2++) for (var x2 = 0; x2 < w; x2++){ var d = Math.abs(x2 - n.x) + Math.abs(y2 - n.y);
+      if (tile[y2 * w + x2] === 1 && d <= 3) approach[y2 * w + x2] = Math.min(approach[y2 * w + x2] || 9, d); } });
+    return reach({k: k, id: L.id, name: L.name, glitches: L.n, W: w, H: h, tile: tile, seed: seed, nests: nests, start: start, ports: ports, approach: approach});
   }
-  /* Just play, field 1 (owner, 12 Dec 2026: the full field was too much to start with): seeds only on the two side
-     columns and the three long rows (4, 8 and 12), about 60 seeds; the yarn balls stay */
-  function lite(M){ for (var i = 0; i < M.seed.length; i++){ var x = i % MW, y = (i - x) / MW;
-    if (M.seed[i] === 1 && !(x === 1 || x === MW - 2 || y === 4 || y === 8 || y === 12)) M.seed[i] = 0; } return M; }
-  function open(M, x, y){ return x >= 0 && y >= 0 && x < MW && y < MH && M.tile[y * MW + x] > 0; }
+  function build(k){ var L = LAYOUTS[k % LAYOUTS.length]; return make(L, full(L), k % LAYOUTS.length); }
+  /* Just play, field n (0-based): the three small fields, then the big mazes in turn. In the big mazes each coop gets a
+     side door: the path above or below it becomes fence, so every coop is the dead end of its corner row. */
+  function playLayout(n){ return n < PLAY.length ? PLAY[n] : LAYOUTS[(n - PLAY.length) % LAYOUTS.length]; }
+  function playBuild(n){
+    if (n < PLAY.length) return make(PLAY[n], PLAY[n].rows, n);
+    var M = build(n - PLAY.length);
+    M.nests.forEach(function(nt){ var i = (nt.y + (nt.y < M.H / 2 ? 1 : -1)) * M.W + nt.x; M.tile[i] = 0; M.seed[i] = 0; });
+    return reach(M);
+  }
+  /* every seed can be pecked: a seed on a tile the chick cannot walk to from the start goes (coops are ends, not ways
+     through). Each coop also learns its door: the path tile it opens onto (the side one if there are two). */
+  function reach(M){
+    var w = M.W, seen = {}, Q = [M.start.y * w + M.start.x]; seen[Q[0]] = 1;
+    while (Q.length){ var u = Q.shift(), ux = u % w, uy = (u - ux) / w; if (M.tile[u] === 2) continue;
+      for (var d = 0; d < 4; d++){ var nx = ux + DX[d], ny = uy + DY[d], v = ny * w + nx; if (seen[v] || !open(M, nx, ny)) continue; seen[v] = 1; Q.push(v); } }
+    for (var i = 0; i < M.seed.length; i++) if (M.seed[i] && !seen[i]) M.seed[i] = 0;
+    M.nests.forEach(function(nt){ var ds = [1, 3, 0, 2].filter(function(d){ return open(M, nt.x + DX[d], nt.y + DY[d]); }), d = ds.length ? ds[0] : 1;
+      nt.door = {x: nt.x + DX[d], y: nt.y + DY[d], d: d}; });
+    M.reach = seen;
+    return M;
+  }
+  function open(M, x, y){ return x >= 0 && y >= 0 && x < M.W && y < M.H && M.tile[y * M.W + x] > 0; }
   /* cheapest path by Dijkstra on the small grid; cost(x, y) adds to a step (Infinity = blocked). Returns the steps as directions. */
-  function path(M, sx, sy, tx, ty, cost, thru){   /* thru: walk through the coops (Just play) */
-    var N = MW * MH, dist = new Array(N), prev = new Array(N), done = new Array(N), s = sy * MW + sx, t = ty * MW + tx;
+  function path(M, sx, sy, tx, ty, cost, thru){   /* thru: walk through the coops */
+    var w = M.W, N = w * M.H, dist = new Array(N), prev = new Array(N), done = new Array(N), s = sy * w + sx, t = ty * w + tx;
     for (var i = 0; i < N; i++){ dist[i] = Infinity; prev[i] = -1; done[i] = false; }
     dist[s] = 0;
     for (;;){
       var u = -1, best = Infinity;
       for (var j = 0; j < N; j++) if (!done[j] && dist[j] < best){ best = dist[j]; u = j; }
       if (u < 0 || u === t) break; done[u] = true;
-      var ux = u % MW, uy = (u - ux) / MW;
+      var ux = u % w, uy = (u - ux) / w;
       for (var d = 0; d < 4; d++){ var nx = ux + DX[d], ny = uy + DY[d]; if (!open(M, nx, ny)) continue;
-        var v = ny * MW + nx; if (M.tile[v] === 2 && v !== t && !thru) continue;
+        var v = ny * w + nx; if (M.tile[v] === 2 && v !== t && !thru) continue;
         var c = 1 + (cost ? cost(nx, ny) : 0); if (dist[u] + c < dist[v]){ dist[v] = dist[u] + c; prev[v] = u; } }
     }
     if (dist[t] === Infinity) return null;
     var out = [], cur = t;
-    while (cur !== s){ var p = prev[cur], px = p % MW, py = (p - px) / MW, cx = cur % MW, cy = (cur - cx) / MW;
+    while (cur !== s){ var p = prev[cur], px = p % w, py = (p - px) / w, cx = cur % w, cy = (cur - cx) / w;
       out.unshift(cx > px ? 1 : cx < px ? 3 : cy > py ? 2 : 0); cur = p; }
     return out;
   }
@@ -199,7 +259,7 @@ var CORE = (function(){
     return Math.max(8, Math.min(20, 2.5 + .06 * n));
   }
   return {LAYOUTS: LAYOUTS, MW: MW, MH: MH, DX: DX, DY: DY, LETTERS: LETTERS, SHAPES: SHAPES, CORNER: CORNER, MAX_OPT: MAX_OPT, MAX_Q: MAX_Q,
-    build: build, lite: lite, open: open, path: path, clean: clean, plain: plain, eligible: eligible, jpCourse: jpCourse, trackOf: trackOf,
+    build: build, PLAY: PLAY, playLayout: playLayout, playBuild: playBuild, reach: reach, open: open, path: path, clean: clean, plain: plain, eligible: eligible, jpCourse: jpCourse, trackOf: trackOf,
     shuffle: shuffle, balance: balance, deal: deal, plan: plan, readSecs: readSecs, words: words, chars: chars, needsLesson: needsLesson, CTX: CTX};
 })();
 if (typeof module !== "undefined" && module.exports) module.exports = CORE;
@@ -213,18 +273,20 @@ var TUNE = {
   n: 10, stages: [0, 3, 6],                                  /* a standard game: 10 questions; a new maze at questions 1, 4 and 7 */
   endlessStage: 4,                                           /* Endless: a new maze every 4 questions */
   chick: {normal: 6.2, timeattack: 6.6, endless: 6.4, play: 6.4},   /* tiles a second */
+  /* Just play, fields 1-4 (owner on her phone, 12 Dec 2026: too fast to start with): the chick at 72%, 74%, 86%, 95% of
+     her speed, then 100%; the cats get playPace x playCats of theirs, so they ramp up gently and stay well below her */
+  playPace: [.72, .74, .86, .95], playCats: [.9, 1.1, 1.2, 1.3],
   /* cats: chaser, ambusher, wanderer. Normal is 20% slower than before (owner, 11 Dec 2026: friendlier) */
   glitch: {normal: [2.9, 2.7, 2.4], timeattack: [4.2, 4.0, 3.6], endless: [3.9, 3.7, 3.3], play: [2.6, 2.5, 2.2]},
   endlessUp: .05, endlessMax: 5.4,                           /* Endless: cats gain this much each question, up to a limit */
   playCycle: [13, 6],                                        /* Just play: a 13 s cycle, the cats hunt for the first 6 */
   playUp: .1, playMax: 1.7,                                  /* Just play: cats x(1 + .1 a field), up to x1.7 */
-  playFirst: .9,                                             /* Just play, field 1 (the light one): the cats at 90% */
   boot: {normal: .6, timeattack: .3, endless: .4, play: .9}, bootStep: .3,   /* the cats wait this long after GO before they move (+ a little more for each) */
   keepAway: 7,                                               /* a Glitch closer than this (tiles) to the middle at a new question goes back to its port */
   power: {normal: 7, timeattack: 5.5, endless: 6, play: 6},  /* seconds the cats nap after a yarn ball */
   scaredSpeed: .45, respawn: 3,
   lateTurn: .4,                                              /* a turn asked for up to .4 tile after an opening still takes it */
-  hideSecs: 3, shutSecs: 20, hopInv: 1.2,                    /* Just play: safe in a coop 3 s, then that coop is shut for 20 s */
+  hideSecs: 5, coolSecs: 2, hopInv: 1.2,                     /* Just play: safe in a coop up to 5 s (any arrow hops out); 2 s before the same coop takes her again */
   lives: 3, maxLives: 5, clock: 150, bonkSecs: 5,          /* Time Attack: a Glitch costs 5 seconds, not a heart */
   inv: 2,                                                    /* seconds the chick can't be bonked again */
   readySecs: 1.8, stageSecs: 2.6, okSecs: 3.6, wrongSecs: 15, endSecs: 1.8, guard: .7,
@@ -447,7 +509,7 @@ function newGame(mode){
 function stageOf(k){ if (G.mode === "endless") return Math.floor(k / TUNE.endlessStage); for (var s = TUNE.stages.length - 1; s >= 0; s--) if (k >= TUNE.stages[s]) return s; return 0; }
 function nQ(){ return G.plan ? G.plan.length : 0; }
 function setMaze(s){
-  G.stage = s; G.M = CORE.build(s); if (G.play && G.field === 0) CORE.lite(G.M); G.art = mazeArt(G.M); G.seeds = G.M.seed.slice(); G.seedsLeft = G.seeds.filter(Boolean).length;
+  G.stage = s; G.M = G.play ? CORE.playBuild(s) : CORE.build(s); fieldFit(G.M); G.art = mazeArt(G.M); G.seeds = G.M.seed.slice(); G.seedsLeft = G.seeds.filter(Boolean).length;
 }
 function nextQ(){
   G.k++;
@@ -462,13 +524,13 @@ function nextQ(){
 }
 /* Just play: a new field (the mazes take turns); the chick starts in the middle and the cats boot up at their ports */
 function startField(n){
-  G.field = n; setMaze(n % CORE.LAYOUTS.length); G.cur = null; G.pick = -1; G.auto = -1; G.hide = null; G.shut = [0, 0, 0, 0];
+  G.field = n; setMaze(n); G.cur = null; G.pick = -1; G.auto = -1; G.hide = null; G.shut = [0, 0, 0, 0];
   resetActors(true); G.sub = "chase"; G.t = 0; G.chaseT = 0; setStrip(false); setSigns(null); hideCard(); sfx("go"); music();
-  say("Field " + (n + 1) + ": " + CORE.LAYOUTS[n % CORE.LAYOUTS.length].name.toLowerCase() + ". Peck every seed. " + G.seedsLeft + " seeds. " + G.lives + " eggs left.");
+  say("Field " + (n + 1) + ": " + CORE.playLayout(n).name.toLowerCase() + ". Peck every seed. " + G.seedsLeft + " seeds. " + G.lives + " eggs left.");
 }
 function fieldClear(){
   var b = TUNE.pts.field * (G.field + 1); G.score += b; G.fields++;
-  var nx = G.field + 1, L = CORE.LAYOUTS[nx % CORE.LAYOUTS.length];
+  var nx = G.field + 1, L = CORE.playLayout(nx);
   popup(W / 2, MY + 60, "FIELD +" + b, P.gold); sfx("clear"); burst(px(G.chick.x), py(G.chick.y), 22);
   G.sub = "stage"; G.t = 0; G.pendingStage = nx; G.banner = {a: "FIELD CLEAR!", b: "FIELD " + (nx + 1) + " · FASTER CATS"};
   say("Field clear! Plus " + b + ". Field " + (nx + 1) + ": " + L.name.toLowerCase() + ". The cats are a little faster.");
@@ -512,7 +574,7 @@ function resetActors(all){
 }
 function glitchSpeeds(){
   var b = TUNE.glitch[G.mode];
-  if (G.play) return b.map(function(v){ return v * (G.field ? Math.min(TUNE.playMax, 1 + TUNE.playUp * G.field) : TUNE.playFirst); });
+  if (G.play){ var f = G.field, pc = TUNE.playPace, m = f < pc.length ? pc[f] * TUNE.playCats[f] : Math.min(TUNE.playMax, 1 + TUNE.playUp * f); return b.slice(0, G.M.glitches).map(function(v){ return v * m; }); }
   if (G.mode !== "endless") return b.map(function(v){ return v + (G.stage >= 2 ? .2 : 0); });
   return b.map(function(v){ return Math.min(TUNE.endlessMax, v + TUNE.endlessUp * Math.max(0, G.k)); });
 }
@@ -541,7 +603,7 @@ function lockIn(k){
     G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
     var pts = TUNE.pts.right + Math.max(0, Math.round(TUNE.pts.speed - TUNE.pts.speedLoss * Math.max(0, secs - 1.5))) + TUNE.pts.streak * Math.min(5, G.streak - 1);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
-    G.score += pts; entry.pts = pts; sfx("right", Math.min(7, G.streak - 1)); burst(nx, ny, 22); popup(nx, ny - 8, "+" + pts, P.gold);
+    G.score += pts; entry.pts = pts; sfx("right", Math.min(7, G.streak - 1)); burst(nx, ny, 22); popup(sx(nx), sy(ny - 8), "+" + pts, P.gold);
     if (G.mode === "endless" && G.streak % 5 === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(W - 18, 12, "+1 ♥", P.pink); }
     say("Right! " + CORE.plain(c.opts[k].t) + ". " + CORE.plain(whyOf(c.opts[k])) + " Plus " + pts + ".");
   } else {
@@ -571,7 +633,8 @@ function over(label){
    cleared only by a new press, a bonk or a new field); a turn asked for just after an opening (up to TUNE.lateTurn of a
    tile) snaps the chick back onto that crossing and takes it, so steering forgives a late thumb ---------- */
 function nestAt(x, y){ var N = G.M.nests; for (var k = 0; k < N.length; k++) if (N[k].x === x && N[k].y === y) return k; return -1; }
-/* Just play: a shut coop (the chick just hid there) is closed to the chick */
+/* Just play: a coop she has just hopped out of takes her again only after TUNE.coolSecs (no rapid in and out) */
+function chickSpeed(){ return TUNE.chick[G.mode] * (G.play && G.field < TUNE.playPace.length ? TUNE.playPace[G.field] : 1); }
 function canChick(x, y){ if (!CORE.open(G.M, x, y)) return false; if (G.play && G.M.tile[y * G.M.W + x] === 2 && G.shut[nestAt(x, y)] > 0) return false; return true; }
 function canGlitch(x, y){
   var M = G.M; if (!CORE.open(M, x, y)) return false; var i = y * M.W + x;
@@ -625,28 +688,31 @@ function chickCenter(c){
     G.score += pw ? TUNE.pts.power : TUNE.pts.seed;
     if (pw){ scare(); } else sfx("peck", G.pecked);
     if (G.seedsLeft <= 0 && G.play){ fieldClear(); return true; }
-    if (G.seedsLeft <= 0){ G.score += TUNE.pts.field; G.fields++; popup(MX + x * T + 4, MY + y * T - 4, "FIELD +" + TUNE.pts.field, P.sage); sfx("field"); }
+    if (G.seedsLeft <= 0){ G.score += TUNE.pts.field; G.fields++; popup(sx(MX + x * T + 4), sy(MY + y * T - 4), "FIELD +" + TUNE.pts.field, P.sage); sfx("field"); }
   }
   if (M.tile[i] === 2 && G.play){ hideIn(nestAt(x, y)); return true; }
   if (M.tile[i] === 2){ var k = M.nests.filter(function(n){ return n.x === x && n.y === y; })[0].k; c.dir = -1; c.want = -1; lockIn(k); return true; }
   return false;
 }
-/* Just play (owner's story, 12 Dec 2026): the barn cats want the chick to go into a coop. When she does, they give up:
-   she is safe for TUNE.hideSecs (hiding in the door), every cat turns round and walks back to its start, then she hops
-   out onto the path on her own and that coop is shut for TUNE.shutSecs, so the next time she must use another one. */
+/* Just play (owner, 12 Dec 2026): the coops are safe spots. Each one is the dead end of its corner path, with its door
+   on the side. Walk in and the chick hides; every cat turns round and walks back to its start. Any arrow (a new press)
+   hops her straight out onto the path tile in front of the door, and she hops out on her own after TUNE.hideSecs. The
+   same coop takes her again only after TUNE.coolSecs. */
 function hideIn(k){
-  var c = G.chick, d = c.dir > -1 ? c.dir : 0, M = G.M, N = M.nests[k];
-  G.hide = {k: k, t: TUNE.hideSecs, out: {x: N.x - CORE.DX[d], y: N.y - CORE.DY[d], face: (d + 2) % 4 === 3 ? -1 : 1}}; G.hides++;
-  c.dir = -1; c.want = -1;
+  var c = G.chick, N = G.M.nests[k];
+  G.hide = {k: k, t: TUNE.hideSecs, held: c.dir, out: {x: N.door.x, y: N.door.y, face: N.door.d === 3 ? -1 : 1}}; G.hides++;
+  c.dir = -1; c.want = -1; c.face = G.hide.out.face;
   G.gl.forEach(function(q){ if (q.dead > 0) return; q.home = true; if (q.dir > -1 && !q.boot) q.dir = (q.dir + 2) % 4; });
-  sfx("right", 2); toast("SAFE! THE CATS GIVE UP", TUNE.hideSecs);
-  say("Safe in the coop! The cats give up and walk home. You hop out in " + TUNE.hideSecs + " seconds.");
+  sfx("right", 2); toast("SAFE! ANY ARROW HOPS OUT", 2.5);
+  say("Safe in the coop! The cats walk home. Press any arrow to hop out, or wait " + TUNE.hideSecs + " seconds.");
 }
-function hopOut(){
-  var h = G.hide, c = G.chick; G.hide = null; G.shut[h.k] = TUNE.shutSecs;
-  c.x = h.out.x; c.y = h.out.y; c.dir = -1; c.face = h.out.face; c.inv = TUNE.hopInv; c.peck = .14;
+function hopOut(d){
+  var h = G.hide, c = G.chick; G.hide = null; G.shut[h.k] = TUNE.coolSecs;
+  c.x = h.out.x; c.y = h.out.y; c.dir = -1; c.want = d > -1 && d !== (G.M.nests[h.k].door.d + 2) % 4 ? d : -1; c.face = h.out.face; c.inv = TUNE.hopInv; c.peck = .14;
+  G.gl.forEach(function(q){ q.home = false; });
   sfx("step"); burst(px(c.x), py(c.y), 6, [P.cream, P.gold]);
-  say("Out you hop! That coop is shut for " + TUNE.shutSecs + " seconds.");
+  if (c.want > -1) chickPick(c);
+  say("Out you hop!");
 }
 function scare(){
   sfx("power"); G.power = TUNE.power[G.mode]; G.chain = 0;
@@ -684,7 +750,7 @@ function moveChick(dt){
   autoDodge(c);
   if (c.dir < 0 && atCenter(c)) chickPick(c);
   var before = c.dir;
-  advance(c, TUNE.chick[G.mode] * dt, canChick, chickPick, chickCenter);
+  advance(c, chickSpeed() * dt, canChick, chickPick, chickCenter);
   if (c.dir > -1) c.anim += dt;
   if (before > -1 && c.dir < 0 && G.sub === "chase") c.stopT = 0;
 }
@@ -715,7 +781,7 @@ function collide(){
   for (var i = 0; i < G.gl.length; i++){ var q = G.gl[i]; if (q.dead > 0 || q.boot > 0 || q.home) continue;
     if (Math.abs(q.x - c.x) + Math.abs(q.y - c.y) > .62) continue;
     if (q.scared){ G.chain++; var pts = TUNE.pts.scare * Math.pow(2, Math.min(3, G.chain - 1)); G.score += pts; G.scared++; q.dead = TUNE.respawn; q.scared = 0;
-      var px = MX + q.x * T + 4, py = MY + q.y * T + 4; popup(px, py - 6, "+" + pts, P.teal); burst(px, py, 14, GCOL[q.role]); sfx("scare", G.chain - 1); say(GNAMES[q.role] + " caught napping! Back to the barn. Plus " + pts + "."); continue; }
+      var px = MX + q.x * T + 4, py = MY + q.y * T + 4; popup(sx(px), sy(py - 6), "+" + pts, P.teal); burst(px, py, 14, GCOL[q.role]); sfx("scare", G.chain - 1); say(GNAMES[q.role] + " caught napping! Back to the barn. Plus " + pts + "."); continue; }
     return bonk(q);
   }
 }
@@ -766,8 +832,10 @@ function step(dt){
   if (G.knock > 0){ G.knock -= dt; if (G.knock <= 0){ G.knock = 0; if (G.endAfter) return over("GAME OVER"); resetActors(false); G.chick.inv = TUNE.inv; } return; }
   G.chaseT += dt;
   if (G.play){ for (var sk = 0; sk < 4; sk++) if (G.shut[sk] > 0) G.shut[sk] = Math.max(0, G.shut[sk] - dt);
-    if (G.hide){ G.hide.t -= dt; if (G.hide.t <= 0) hopOut(); } }
+    if (G.hide){ G.hide.t -= dt; if (G.hide.t <= 0) hopOut(-1); } }
   if (G.power > 0){ G.power -= dt; if (G.power <= 0){ G.power = 0; G.gl.forEach(function(q){ q.scared = 0; }); } }
+  /* a finger held on the pad keeps asking for its arrow (after a bump cleared the turn, too) */
+  if (padPtr != null && padHeld > -1 && G.chick.want < 0 && !G.hide && !(G.chick.dizzy > 0)) G.chick.want = padHeld;
   moveChick(dt); if (G.sub !== "chase") return;
   moveGlitches(dt); collide();
   if (G.chaseT > 6 && G.k < 2 && G.mode === "normal" && !G.hinted){ G.hinted = true; toast(R.coarse() ? "SWIPE OR USE THE PAD" : "ARROWS OR WASD TO STEER", 3); }
@@ -790,10 +858,13 @@ function draw(now){
   g.save(); g.translate(sx, sy);
   g.fillStyle = P.night2; g.fillRect(-2, -2, W + 4, H + 4);
   if (G.M){
+    g.fillStyle = root.ChickPix ? root.ChickPix.C.g1 : "#a9d18e"; g.fillRect(0, MY, W, FH);
+    g.save(); g.translate(G.M.ox, G.M.oy); g.scale(G.M.Z, G.M.Z);
     g.drawImage(G.art, 0, MY, W, T * G.M.H);
     seeds(now); nests(now); glitches(now); chick(now);
   }
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  if (G.M) g.restore();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   hud(); strip(); signs(); bottomBar();
   if (G.sub === "ready") big("GET READY!", P.gold, G.play ? "3 EGGS · PECK EVERY SEED" : G.mode === "timeattack" ? "150 SECONDS" : G.mode === "endless" ? "ENDLESS" : "10 QUESTIONS", 116);
@@ -803,6 +874,16 @@ function draw(now){
   if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); }
   g.restore();
 }
+/* the field's scale: the small Just play fields are drawn with bigger tiles so they fill the same area as the 19 x 17
+   mazes (FH px between the fences). Field drawing works in "field px" as for a 19 x 17 maze (tile x at MX + x * T); the
+   canvas transform puts field px p on screen at M.ox + M.Z * p (Z: 1, or 1.25 to 1.75 for the small fields). */
+var FH = T * 17;
+function fieldFit(M){
+  var z = Math.min((W - 4) / (M.W * T), FH / (M.H * T)); M.Z = z = Math.max(1, Math.floor(z * 8 + 1e-9) / 8);
+  M.ox = (W - M.W * T * z) / 2 - z * MX; M.oy = MY + (FH - M.H * T * z) / 2 - z * MY;
+}
+function sx(x){ return G.M ? G.M.ox + G.M.Z * x : x; }   /* field px to screen px (for the score pop-ups) */
+function sy(y){ return G.M ? G.M.oy + G.M.Z * y : y; }
 function px(x){ return Math.round(MX + x * T + 4); }
 function py(y){ return Math.round(MY + y * T + 4); }
 /* seeds: grain dots; the yarn ball bobs */
@@ -820,7 +901,7 @@ function shape(k, x, y, col){ g.fillStyle = col; var s = SHP[k]; for (var r = 0;
 /* a little hen coop (art.js coop()), 15 x 16 screen px, with a sign board on its front: the letter in the game's pixel
    capitals (5 x 7), so A-D read clearly at phone size. plate: the board's color; letter: null draws an egg instead. */
 var CC = {K: "#3b2419", roof: "#7a3f2c", roof2: "#94523a", wall: "#f8edd8", wall2: "#ead8b8", door2: "#6e4630", M: "#d9a640", Y: "#ffd65c", W: "#fffcf0"};
-function coopAt(x0, y0, letter, plate, shut){
+function coopAt(x0, y0, letter, plate){
   function r(x, y, w, h, c){ g.fillStyle = c; g.fillRect(x0 + x, y0 + y, w, h); }
   r(1, 16, 14, 1, "rgba(59,36,25,.25)");
   for (var i = 0; i < 6; i++){ var w = 5 + 2 * i, x = (15 - w) / 2; r(x, i, w, 1, i === 0 ? CC.K : i % 2 ? CC.roof : CC.roof2); r(x, i, 1, 1, CC.K); r(x + w - 1, i, 1, 1, CC.K); }
@@ -829,34 +910,47 @@ function coopAt(x0, y0, letter, plate, shut){
   /* the round door with straw: tall without a sign, short under the sign board */
   var d = letter ? 12 : 10;
   r(5, d + 1, 5, 14 - d, CC.door2); r(6, d, 3, 1, CC.K); r(5, d + 1, 1, 14 - d, CC.K); r(9, d + 1, 1, 14 - d, CC.K); r(6, 14, 3, 1, CC.M); r(7, 13, 1, 1, CC.Y);
-  /* Just play: a shut coop has its plank door closed, with a bar across */
-  if (shut){ r(6, d + 1, 3, 14 - d, "#c08a5c"); r(6, d + 1, 1, 14 - d, "#e2b98a");
-    for (var k = 0; k < 5; k++){ r(5 + k, d + k, 1, 1, CC.K); r(9 - k, d + k, 1, 1, CC.K); }   /* two planks nailed across */
-    r(0, 0, 15, 16, "rgba(59,36,25,.22)"); }
   /* the sign board with the letter, over the gable */
   if (letter){ r(3, 0, 9, 11, CC.K); r(4, 1, 7, 9, plate); txt(letter, x0 + 7.5, y0 + 2, CC.K, {align: "center"}); }
 }
 function coopBox(n){ var tx = MX + n.x * T, ty = MY + n.y * T; return {x: n.x < G.M.W / 2 ? tx + T - 15 : tx, y: n.y < G.M.H / 2 ? ty + T - 16 : ty}; }
 function nests(now){
+  if (G.play) return playCoops(now);
   var M = G.M, judged = G.sub === "judge" && G.cur;
   M.nests.forEach(function(n){
     var k = n.k, right = judged && k === G.cur.right, picked = judged && k === G.pick, b = coopBox(n);
     if (right){ g.fillStyle = "rgba(255,214,92,.5)"; g.fillRect(b.x - 2, b.y - 1, 19, 19); }
     else if (picked){ g.fillStyle = "rgba(246,150,140,.45)"; g.fillRect(b.x - 2, b.y - 1, 19, 19); }
-    coopAt(b.x, b.y, G.play ? null : CORE.LETTERS[k], right ? "#ffd65c" : picked ? "#c9b9ad" : "#fffcf0", G.play && G.shut[k] > 0);
+    coopAt(b.x, b.y, CORE.LETTERS[k], right ? "#ffd65c" : picked ? "#c9b9ad" : "#fffcf0");
     if (right && !RM && Math.floor(now / 250) % 2) burstDots(b.x + 7, b.y + 9);
-    if (G.play && G.hide && G.hide.k === k) hiding(b, now);
-    else if (G.play && G.shut[k] > 0){ var w = 13 * G.shut[k] / TUNE.shutSecs, by = b.y < MY + 40 ? b.y + 18 : b.y - 3;   /* the time until it opens again */
-      g.fillStyle = "rgba(34,20,14,.6)"; g.fillRect(b.x + 1, by, 13, 1); g.fillStyle = P.stone3; g.fillRect(b.x + 1, by, w, 1); }
   });
 }
-/* the chick hiding in the coop door (her head and shoulders in the doorway), with a little gold timer bar on the field
-   side of the coop that runs down to the hop out */
-function hiding(b, now){
-  var c = G.chick, spr = c.face < 0 ? SP.f0 : SP.c1, sw = spr.width, sh = spr.height, top = b.y < MY + 40;
-  g.fillStyle = CC.door2; g.fillRect(b.x + 5, b.y + 10, 5, 5);
-  g.drawImage(spr, 0, 0, sw, sh * .62, b.x + 2.5, b.y + 7.5 - (RM ? 0 : Math.floor(now / 400) % 2 * .5), 10, 6.2);
-  var w = 13 * Math.max(0, G.hide.t) / TUNE.hideSecs, by = top ? b.y + 18 : b.y - 3;
+/* Just play: a hen house seen from the side, 15 x 16 field px, over its own tile and the fence behind it. Its door is
+   in the side wall that faces the path, level with the path row, with a little straw ramp down onto the path tile, so
+   the way in (and out) is plain. face 1: the door is on the right (coops A and C), -1: on the left (B and D). */
+function coopSide(x0, y0, face){
+  function r(x, y, w, h, c){ g.fillStyle = c; g.fillRect(face > 0 ? x0 + x : x0 + 15 - x - w, y0 + y, w, h); }
+  r(1, 16, 14, 1, "rgba(59,36,25,.25)");
+  r(3, 1, 9, 1, CC.K); r(2, 2, 11, 1, CC.roof2); r(1, 3, 13, 1, CC.roof); r(0, 4, 15, 1, CC.roof2); r(0, 5, 15, 1, CC.roof);
+  r(2, 1, 1, 2, CC.K); r(12, 1, 1, 2, CC.K); r(1, 2, 1, 2, CC.K); r(13, 2, 1, 2, CC.K); r(0, 3, 1, 3, CC.K); r(14, 3, 1, 3, CC.K);
+  r(0, 6, 15, 1, CC.K);
+  r(1, 7, 13, 8, CC.wall); r(1, 7, 1, 9, CC.K); r(1, 15, 13, 1, CC.K); r(13, 7, 1, 2, CC.K); r(2, 12, 6, 1, CC.wall2);
+  r(3, 8, 3, 3, CC.K); r(4, 9, 1, 1, CC.Y);   /* a little window */
+  /* the door: open to the side, from the eave down to the ground */
+  r(8, 9, 7, 6, CC.door2); r(9, 8, 5, 1, CC.K); r(8, 9, 1, 7, CC.K); r(9, 14, 6, 1, CC.M); r(11, 13, 1, 1, CC.Y);
+  /* the ramp onto the path */
+  r(14, 14, 4, 1, "#c08a5c"); r(14, 15, 5, 1, CC.K); r(15, 13, 2, 1, "#e2b98a");
+}
+function sideBox(n){ var tx = MX + n.x * T, ty = MY + n.y * T, f = n.door.d === 3 ? -1 : 1; return {x: f > 0 ? tx + T - 15 : tx, y: ty + T - 16, f: f}; }
+function playCoops(now){
+  G.M.nests.forEach(function(n){ var b = sideBox(n); coopSide(b.x, b.y, b.f); if (G.hide && G.hide.k === n.k) hiding(b, n, now); });
+}
+/* the chick in the coop door, looking out, with a gold timer bar that runs down to the hop out (under a top coop,
+   over a bottom one) */
+function hiding(b, n, now){
+  var spr = b.f < 0 ? SP.f0 : SP.c1, sw = spr.width, sh = spr.height, dx = b.f > 0 ? b.x + 7 : b.x;
+  g.drawImage(spr, 0, 0, sw, sh * .7, dx, b.y + 9.4 - (RM ? 0 : Math.floor(now / 400) % 2 * .5), 8, 5.6);
+  var w = 13 * Math.max(0, G.hide.t) / TUNE.hideSecs, by = n.y < G.M.H / 2 ? b.y + 18 : b.y - 2;
   g.fillStyle = P.ink; g.fillRect(b.x + 1, by - .5, 13, 2); g.fillStyle = P.gold; g.fillRect(b.x + 1, by - .5, w, 2);
 }
 function burstDots(cx, cy){ g.fillStyle = P.gold; g.fillRect(cx - 10, cy - 10, 1, 1); g.fillRect(cx + 9, cy - 10, 1, 1); g.fillRect(cx - 10, cy + 8, 1, 1); g.fillRect(cx + 9, cy + 8, 1, 1); }
@@ -916,7 +1010,7 @@ function strip(){ g.fillStyle = P.ink; g.fillRect(0, QY, W, QH); g.fillStyle = "
   if (G.play){
     R.text(g, G.sub === "ready" ? "JUST PLAY" : "FIELD " + ((G.sub === "stage" ? G.pendingStage : G.field) + 1), W / 2, QY + 5, P.gold, {align: "center", scale: 2, shadow: P.ink});
     if (G.sub === "chase" && G.hide){ txt("SAFE! OUT IN " + Math.ceil(G.hide.t), W / 2, QY + 25, P.gold, {align: "center"}); return; }
-    txt(G.sub === "chase" ? "SEEDS LEFT " + G.seedsLeft : G.M ? CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.field) % 3].name : "PECK EVERY SEED!", W / 2, QY + 25, G.sub === "chase" ? P.cream : P.stone3, {align: "center"});
+    txt(G.sub === "chase" ? "SEEDS LEFT " + G.seedsLeft : G.M ? CORE.playLayout(G.sub === "stage" ? G.pendingStage : G.field).name : "PECK EVERY SEED!", W / 2, QY + 25, G.sub === "chase" ? P.cream : P.stone3, {align: "center"});
     return; }
   if (G.sub === "read" || G.sub === "ready" || G.sub === "stage"){
     R.text(g, G.sub === "read" ? "READ IT..." : G.M ? CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.stage) % 3].name : "COOP CORNERS", W / 2, QY + 7, P.gold, {align: "center", scale: G.sub === "read" ? 2 : 1, shadow: P.ink});
@@ -958,7 +1052,7 @@ function bottomBar(){
   else if (G.play) txt(G.sub === "chase" ? (Math.floor(G.chaseT / 4) % 2 ? "HIDE IN A COOP!" : "PECK EVERY SEED!") : "JUST PLAY", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
   else if (G.sub === "read") txt(G.mode === "normal" ? "TAKE YOUR TIME" : "READ FAST!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
   else if (G.sub === "chase") txt(G.k === 0 && G.mode === "normal" ? (R.coarse() ? "SWIPE OR PAD TO STEER" : "ARROWS TO STEER") : "FIND YOUR COOP!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
-  else if (G.M) txt(CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.M.k) % 3].name, W / 2 + 10, BAR + 4, P.stone2, {align: "center"});
+  else if (G.M) txt((G.play ? CORE.playLayout(G.sub === "stage" ? G.pendingStage : G.field) : CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.M.k) % 3]).name, W / 2 + 10, BAR + 4, P.stone2, {align: "center"});
 }
 function readDim(){ g.fillStyle = "rgba(26,15,10,.4)"; g.fillRect(0, MY, W, T * 17); }
 function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(0, y - 4, W, sub ? 34 : 22); var sc = R.measure(t, 2) > W - 10 ? 1 : 2; R.text(g, t, W / 2, y, col, {align: "center", scale: sc, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 18, P.cream, {align: "center", shadow: P.ink}); }
@@ -1081,7 +1175,7 @@ function howHTML(){
     'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (press a turn early and the chick takes it at the next gap; a little late works too). ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
 }
 function rulesHTML(){
-  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Three barn cats chase you: Mochi, Soba and Nori. A cat costs an egg, and you have 3. Run into a <b>coop</b> to hide: the cats give up and walk home, you hop out after ' + TUNE.hideSecs + ' seconds, and that coop stays shut for ' + TUNE.shutSecs + ' seconds. Each new field the cats get a bit faster. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points!</p>';
+  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Three barn cats chase you: Mochi, Soba and Nori. A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot at the end of its corner path: run in to hide, and the cats give up and walk home. Press any arrow to hop out again, or wait ' + TUNE.hideSecs + ' seconds. Each new field the cats get a bit faster. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points!</p>';
   return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> ▲ top left, <b>B</b> ● top right, <b>C</b> ■ bottom left, <b>D</b> ◆ bottom right. Walk into the coop with your answer to lock it in. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
     (modeOf() === "normal" ? 'In Normal a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs a heart; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs a heart.') + '</p>';
 }
@@ -1243,10 +1337,13 @@ function confirmQuit(then){
 }
 
 /* ---------- input: keys, swipes on the coop, the thumb pad ---------- */
-function steer(d){
+/* fresh: a new press (a key going down, a finger landing on the pad or sliding to another arrow, a swipe). In a coop,
+   only a new press hops the chick out, so an arrow still held from walking in does not pull her straight back out. */
+function steer(d, fresh){
   if (!G || paused || state !== "play") return;
   if (G.sub === "read"){ if (G.t < TUNE.guard) return; G.chick.want = d; G.auto = -1; go(); return; }
   if (G.sub !== "chase") return;
+  if (G.hide){ if ((fresh !== false || d !== G.hide.held) && !(G.knock > 0)) hopOut(d); return; }
   G.auto = -1; G.chick.want = d;
 }
 function autoNest(k){ if (!G || paused || state !== "play") return; if (G.sub === "read"){ if (G.t < TUNE.guard) return; G.auto = k; go(); return; } if (G.sub === "chase"){ G.auto = k; G.chick.want = -1; } }
@@ -1260,7 +1357,7 @@ function onKey(e){
   if (state !== "play") return;
   if ((k === "p" || k === "P" || k === "Escape") && G && G.sub !== "end"){ setPaused(!paused); e.preventDefault(); return; }
   if (paused) return;
-  if (KEYDIR[k] != null){ steer(KEYDIR[k]); e.preventDefault(); return; }
+  if (KEYDIR[k] != null){ steer(KEYDIR[k], !e.repeat); e.preventDefault(); return; }
   if (/^[1-4]$/.test(k) && !G.play){ autoNest(+k - 1); e.preventDefault(); return; }
   if (k === " " || k === "Spacebar" || k === "Enter"){
     var ae = document.activeElement; if (ae && (ae.tagName === "A" || (ae.tagName === "BUTTON" && ae.id !== "go" && ae.id !== "nx"))) return;
@@ -1268,29 +1365,29 @@ function onKey(e){
     e.preventDefault();
   }
 }
-var sw = null, padPtr = null;
+var sw = null, padPtr = null, padHeld = -1;
 function padDir(e){
   var r = pad.querySelector(".dp").getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
-  if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return -1;
+  if (Math.abs(dx) < 14 && Math.abs(dy) < 14) return -1;
   return Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0);
 }
 function padShow(d){ pad.querySelectorAll(".dp [data-d]").forEach(function(a){ a.classList.toggle("on", +a.getAttribute("data-d") === d); }); }
-function padUp(){ padPtr = null; padShow(-1); }
+function padUp(){ padPtr = null; padHeld = -1; padShow(-1); }
 function bindPointers(){
   scr.addEventListener("pointerdown", function(e){
     if (e.button > 0 || (e.target.closest && e.target.closest("button, a, input, select, .rg-menu"))) return;
     R.unlock();
     if (state === "title"){ start(); return; }
     if (state !== "play" || paused) return;
-    if (e.target.closest && e.target.closest(".cc-pad")){ padPtr = e.pointerId; try { scr.setPointerCapture(e.pointerId); } catch(x){} var d = padDir(e); padShow(d); if (d > -1) steer(d); e.preventDefault(); return; }
+    if (e.target.closest && e.target.closest(".cc-pad")){ padPtr = e.pointerId; try { scr.setPointerCapture(e.pointerId); } catch(x){} var d = padDir(e); padShow(d); padHeld = d; if (d > -1) steer(d, true); e.preventDefault(); return; }
     sw = {id: e.pointerId, x: e.clientX, y: e.clientY}; try { scr.setPointerCapture(e.pointerId); } catch(x){}
   });
   scr.addEventListener("pointermove", function(e){
-    if (padPtr === e.pointerId){ var d = padDir(e); padShow(d); if (d > -1 && G && G.chick.want !== d) steer(d); e.preventDefault(); return; }
+    if (padPtr === e.pointerId){ var d = padDir(e), moved = d !== padHeld; padShow(d); padHeld = d; if (d > -1 && G && (moved || G.chick.want !== d)) steer(d, moved); e.preventDefault(); return; }
     if (!sw || sw.id !== e.pointerId) return;
     var dx = e.clientX - sw.x, dy = e.clientY - sw.y;
     if (Math.abs(dx) + Math.abs(dy) < 12) return;
-    steer(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0)); sw.x = e.clientX; sw.y = e.clientY; sw.done = true; e.preventDefault();
+    var sd = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0); steer(sd, !sw.done || sd !== sw.d); sw.x = e.clientX; sw.y = e.clientY; sw.done = true; sw.d = sd; e.preventDefault();
   }, {passive: false});
   /* a short quick flick that never moved far enough mid-swipe still steers when the finger lifts */
   function up(e){ if (padPtr === e.pointerId) padUp();
@@ -1327,7 +1424,7 @@ function mount(){
   /* coop.html#play (or ?play) opens on Just play, #quiz on Quiz run (the Review cabinet); with neither, the last choice */
   function fromHash(){ var h = location.hash + "&" + location.search.replace(/^\?/, "&"); if (/(^#|[?&])play\b/.test(h)) setKind("play"); else if (/(^#|[?&])quiz\b/.test(h)) setKind("quiz"); }
   fromHash(); root.addEventListener("hashchange", function(){ if (state === "title"){ fromHash(); panelTitle(); } });
-  screen = R.Screen(cv, W, H, {box: scr, thumb: 170, overlays: [scr.querySelector(".crt"), ov], onFit: function(S){ hiFit(); U = cv.offsetWidth / W; ov.style.setProperty("--u", U + "px"); ov.style.setProperty("--tx", TX()); refit(); },
+  screen = R.Screen(cv, W, H, {box: scr, thumb: 226, overlays: [scr.querySelector(".crt"), ov], onFit: function(S){ hiFit(); U = cv.offsetWidth / W; ov.style.setProperty("--u", U + "px"); ov.style.setProperty("--tx", TX()); refit(); },
     maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
   screen.present = function(){};   /* draw() paints the visible canvas itself (hiFit) */
   hiFit(); sprites();
@@ -1374,7 +1471,7 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("coop", {bpm: 150, 
 root.CoopCorners = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_coop.py) */
   _g: function(){ return G; }, _state: function(){ return state; }, _start: start, _go: function(){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); }, _next: function(){ if (G) G.t = Math.max(G.t, .6); next(); },
-  _steer: steer, _auto: autoNest, _scare: function(){ if (G) scare(); }, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,
+  _steer: steer, _field: function(n){ if (G && G.play) startField(n); }, _chickSpeed: function(){ return G ? chickSpeed() : 0; }, _auto: autoNest, _scare: function(){ if (G) scare(); }, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,
   _new: function(mode, course){ if (mode === "play") setKind("play"); else { setKind("quiz"); setMode(mode); } if (course) cfg().course = course; start(); },
   /* runs the game without drawing, as fast as it goes, with bot(G, dt) called every step */
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};

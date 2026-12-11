@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=v214">
+<link rel="stylesheet" href="../shared/style.css?v=v215">
 <link rel="stylesheet" href="retro.css?v=3">
 <style>
 /* Coop Corners' own bits on top of the retro shell (retro.css): the text layer over the canvas (question strip, the four
@@ -65,22 +65,24 @@
 .cc-pad{display:none}
 /* while playing, the whole screen box takes swipes (no page scroll or pull-to-refresh stealing them) */
 html.rg-playing .rg-scr,html.rg-playing .rg-scr canvas{touch-action:none;overscroll-behavior:contain}
-html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;flex:1 1 0;align-self:stretch;min-height:0;position:relative;touch-action:none;padding:6px 0 10px;box-sizing:border-box}
+html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;flex:1 1 0;align-self:stretch;min-height:0;position:relative;touch-action:none;padding:2px 0 4px;box-sizing:border-box}
 @media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .cc-pad{display:none}}
-.cc-pad .dp{position:relative;height:min(172px,100%);aspect-ratio:1/1;max-width:80vw}
-.cc-pad .ar{position:absolute;background:rgba(246,234,210,.1);border:2px solid rgba(239,205,110,.45);box-sizing:border-box}
-.cc-pad .ar::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border:9px solid transparent;transform:translate(-50%,-50%)}
-.cc-pad .up{left:33%;top:0;width:34%;height:37%;border-radius:10px 10px 2px 2px}
-.cc-pad .up::after{border-bottom-color:#efcd6e;margin-top:-5px}
-.cc-pad .down{left:33%;bottom:0;width:34%;height:37%;border-radius:2px 2px 10px 10px}
-.cc-pad .down::after{border-top-color:#efcd6e;margin-top:5px}
-.cc-pad .left{left:0;top:33%;width:37%;height:34%;border-radius:10px 2px 2px 10px}
-.cc-pad .left::after{border-right-color:#efcd6e;margin-left:-5px}
-.cc-pad .right{right:0;top:33%;width:37%;height:34%;border-radius:2px 10px 10px 2px}
-.cc-pad .right::after{border-left-color:#efcd6e;margin-left:5px}
+/* a plus-shaped pad: four arrows of 58 px with 10 px gaps and an empty middle, so a thumb never lands on two (owner's
+   phone, Dec 2026); the pad still steers by where the thumb is from the middle, so the gaps steer too */
+.cc-pad .dp{position:relative;display:grid;grid-template-columns:repeat(3,58px);grid-template-rows:repeat(3,58px);gap:10px}
+.cc-pad .ar{position:relative;background:rgba(246,234,210,.1);border:2px solid rgba(239,205,110,.5);border-radius:12px;box-sizing:border-box}
+.cc-pad .ar::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border:11px solid transparent;transform:translate(-50%,-50%)}
+.cc-pad .up{grid-area:1/2}
+.cc-pad .up::after{border-bottom-color:#efcd6e;margin-top:-6px}
+.cc-pad .down{grid-area:3/2}
+.cc-pad .down::after{border-top-color:#efcd6e;margin-top:6px}
+.cc-pad .left{grid-area:2/1}
+.cc-pad .left::after{border-right-color:#efcd6e;margin-left:-6px}
+.cc-pad .right{grid-area:2/3}
+.cc-pad .right::after{border-left-color:#efcd6e;margin-left:6px}
 .cc-pad .ar.on{background:rgba(239,205,110,.38);border-color:#ffd65c}
-.cc-pad .hub{position:absolute;left:35%;top:35%;width:30%;height:30%;border-radius:50%;background:rgba(246,234,210,.06)}
-.cc-pad .lbl{font-family:var(--px);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,234,210,.45);margin-top:6px}
+.cc-pad .hub{grid-area:2/2;place-self:center;width:14px;height:14px;border-radius:50%;background:rgba(246,234,210,.1)}
+.cc-pad .lbl{font-family:var(--px);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,234,210,.45);margin-top:3px}
 /* the course picker */
 .cc-sel{min-height:44px;font:inherit;font-weight:700;border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:10px;padding:8px 10px;max-width:100%}
 .rg-panel h2 label{cursor:pointer}
@@ -99,13 +101,13 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 @media (pointer:coarse){#cv:focus-visible{outline:none}}
 @media (prefers-reduced-motion:reduce){.cc-card .cgo:active{transform:none}}
 </style>
-<script src="../shared/engine.js?v=v214"></script>
+<script src="../shared/engine.js?v=v215"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=1"></script>
-<script src="../shared/arcadefx.js?v=v214"></script>
+<script src="../shared/arcadefx.js?v=10"></script>
 <script src="../shared/chickpix.js?v=1"></script>
 <script src="retro.js?v=4"></script>
-<script src="coop.js?v=5"></script>
+<script src="coop.js?v=6"></script>
 </head>
 <body>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
