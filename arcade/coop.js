@@ -384,7 +384,7 @@ function sfx(kind, arg){
   var s = bus(); if (!s) return; try { CSFX[kind](s, arg); } catch(e){}
 }
 function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); }
-function music(){ duck(true); AFX.musicStart("coop"); }
+function music(){ duck(true); AFX.musicStart(song()); }
 
 /* ---------- pools ---------- */
 var PARTS = [], POPS = [];
@@ -1147,6 +1147,8 @@ function mount(){
   panelTitle(); sizeCrt();
 }
 
+/* the music (owner, 11 Dec 2026): her mix "mix-quest" from shared/chipmusic-styles.js; the game's own tune "coop" if that file is missing */
+function song(){ var CM = root.ChipMusic; return CM && CM.has && CM.has("mix-quest") ? "mix-quest" : "coop"; }
 /* the game's own tune: G major, 150 bpm, a skipping farmyard lead over a walking bass (original, made with ChipMusic) */
 if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("coop", {bpm: 150, prog: ["G", "Em", "C", "D", "G", "Bm", "C", "D"], leadLen: .7,
   lead: [[79,1],[0,1],[83,1],[86,1],[83,1],[79,1],[81,2], [76,1],[79,1],[83,2],[81,1],[79,1],[76,2], [72,1],[76,1],[79,1],[84,1],[83,2],[79,2], [81,1],[78,1],[74,1],[78,1],[81,4],

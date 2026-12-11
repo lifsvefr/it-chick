@@ -244,7 +244,10 @@ function capsLive(targetOnly){ var n = 0; for (var k = 0; k < CAPS.length; k++) 
    While a ball is in play the music is ducked to 35% of the music volume (AFX.duckMusic); pause, results and the title
    put it back. Every effect is short, softened by a low-pass (no harsh highs), and nudged by a few cents at random so
    repeats don't tire the ear. A brick's pop follows its hue around the wheel on a pentatonic scale, so a run of pops
-   plays a little tune. ArcadeFX's master has a soft ceiling, so everything at once stays under -3 dBFS. */
+   plays a little tune. ArcadeFX's master has a soft ceiling, so everything at once stays under -3 dBFS.
+   The music is the owner's mix of the game's tune ("prism-mix", 11 Dec 2026: no melody, arpeggio or hats; harmony, bass, sub,
+   kick, snare and the crash/riser). While the ball is moving it is also subdued (as Chick Code's quiet tune): muffled by a
+   1800 Hz low-pass and the harmony a little softer; between serves and on the cards it opens up again. */
 var DUCK = .35, SND = null;
 function bus(){
   var o = AFX.fxOut && AFX.fxOut(); if (!o) return null;
@@ -311,8 +314,11 @@ function sfx(kind, arg){
   var s = bus(); if (!s) return; try { CSFX[kind](s, arg); } catch(e){}
 }
 /* the music sits under the effects only while a game is being played */
-function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); }
-function music(){ duck(true); AFX.musicStart("prism"); }
+function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); if (!on) hush(false); }
+function music(){ duck(true); AFX.musicStart(song()); }
+function song(){ var CM = root.ChipMusic; return CM && CM.has && CM.has("prism-mix") ? "prism-mix" : "prism"; }
+var HUSH = {lp: 1800, gain: {harm: .7}}, hushed = false;
+function hush(on){ on = !!on; if (on === hushed) return; hushed = on; var CM = root.ChipMusic; if (CM && CM.subdue) CM.subdue(on ? HUSH : null); }
 
 /* ---------- a new game ---------- */
 function newGame(){
@@ -403,6 +409,7 @@ function over(label){
 function step(dt){
   if (state === "title"){ if (!RM) attract(dt); return; }
   if (state !== "play" || paused) return;
+  hush(G.sub === "play");
   var g0 = G, k; g0.t += dt; if (g0.shake > 0) g0.shake -= dt; if (g0.toastT > 0){ g0.toastT -= dt; if (g0.toastT <= 0) note(""); }
   for (k = 0; k < PARTS.length; k++){ var p = PARTS[k]; if (p.life <= 0) continue; p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 120 * dt; }
   for (k = 0; k < POPS.length; k++){ var q = POPS[k]; if (q.life <= 0) continue; q.life -= dt * .9; q.y -= 14 * dt; }
@@ -755,6 +762,9 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("prism", {bpm: 140,
   lead: [[72,1],[76,1],[79,1],[84,1],[83,2],[79,2], [81,1],[0,1],[76,1],[81,1],[84,2],[81,2], [77,1],[81,1],[84,1],[81,1],[79,2],[77,2], [79,2],[74,1],[71,1],[74,4],
          [76,1],[79,1],[84,1],[88,1],[86,2],[84,2], [81,1],[84,1],[88,1],[84,1],[81,2],[76,2], [77,1],[81,1],[86,1],[81,1],[77,2],[74,2], [79,2],[83,2],[86,4]],
   bass: [[0,0],[3,12],[4,0],[6,7],[8,0],[11,12],[12,0],[14,7]], k: [0,8,10], s: [4,12]});
+/* the owner's mix of it (dev/music/bgm-mixer.html, 11 Dec 2026): tempo 100%, melody, arpeggio and hats off, the rest at full */
+if (root.ChipMusic && root.ChipMusic.add && root.ChipMusic.subdue) root.ChipMusic.add("prism-mix", {from: "prism", tempoMul: 1,
+  mix: {lead: 0, harm: 1, arp: 0, bass: 1, sub: 1, kick: 1, snare: 1, hats: 0, fx: 1}});
 
 root.ColorMatch = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_arcade.py): the live game state */

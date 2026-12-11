@@ -1,7 +1,8 @@
 /* IT CHICK Academy · Arcade music STYLES (samples for the owner to choose from, 10 Dec 2026).
    Eight original loops of about 20–25 s, made with the SAME instruments as shared/chipmusic.js: NES-style 12.5% and 25% pulse
    waves, square, triangle bass, sine sub, filtered-noise drums and the dotted echo. Nothing here changes the current tunes:
-   no page loads this file yet, and loading it only ADDS ids (the defaults and every game's own tune stay the same).
+   loading it only ADDS ids (the defaults and every game's own tune stay the same). Since 11 Dec 2026 three arcade games
+   (Bug Hunt, Which Came First?, Coop Corners) load it for the owner's mixes below; Color Match's mix is in chipmusic.js.
    The styles are "inspired by" textures (scales, meters, instrument roles), not any traditional or existing song.
 
    Why a second engine: chipmusic.js only knows 4/4 bars of sixteen 16ths and a fixed chord table, and these styles need
@@ -19,7 +20,10 @@
                midi may be fractional (63.15 = an E-flat a koma sharp); a track shorter than the song repeats
      drums:  {k: kick, s: snare, r: rim, h: hat, O: open hat, c: crash, t: low tom, b: bell, g: gong}: one character a step,
                "x" full, "o" soft, anything else rest; a pattern shorter than the song repeats
-     bell: [high midi, low midi] for "x"/"o" bell hits · gong: midi of the gong */
+     bell: [high midi, low midi] for "x"/"o" bell hits · gong: midi of the gong
+   Mixes (owner, 11 Dec 2026, made in dev/music/bgm-mixer.html): a song can be a mix of another without copying notes:
+     tempoMul: tempo factor (1.25 = 125%) · a track's gain: 0..1, or mute: true · drumGain: {k: .95, h: .48, t: 0, …}
+     (the open hat "O" follows "h" unless given, a crash "c" also comes from sg.crash). mixOf(base, {…}) below builds one. */
 (function(root){
 "use strict";
 var S = {}, AC = null, OUT = null, BUS = null, ECHO = null, NB = null, PW = {}, timer = null, step = 0, next = 0, cur = null;
@@ -61,12 +65,12 @@ function kick(t, v){ var o = AC.createOscillator(), g = AC.createGain(); o.frequ
   o.connect(g); g.connect(BUS); o.start(t); o.stop(t + .26); voice(1400, t, .012, "square", .06*v); }
 function snare(t, v){ voice(210, t, .09, "triangle", .32*v, {slide:150}); nz(t, .16, .42*v, "highpass", 1300); }
 function hat(t, v, open){ nz(t, open ? .2 : .035, (open ? .1 : .13)*v, "highpass", 8000); }
-function crash(t){ nz(t, 1.5, .2, "highpass", 4200); nz(t, .9, .1, "bandpass", 6500, 0, 1); }
+function crash(t, g){ g = g == null ? 1 : g; nz(t, 1.5, .2*g, "highpass", 4200); nz(t, .9, .1*g, "bandpass", 6500, 0, 1); }
 /* a few more hits, built from the same two primitives */
 function rim(t, v){ voice(420, t, .03, "triangle", .2*v); nz(t, .045, .22*v, "bandpass", 2600, 0, 3); }
 function tom(t, v){ voice(150, t, .22, "triangle", .5*v, {slide:85}); }
 function bell(t, v, n){ voice(mf(n), t, .09, "p12", .07*v); voice(mf(n)*2.76, t, .03, "triangle", .03*v); nz(t, .02, .06*v, "bandpass", 5200, 0, 6); }
-function gong(t, n){ var f = mf(n); voice(f, t, 3.4, "triangle", .34); voice(f + .7, t, 3.4, "triangle", .2); voice(f/2, t, 2.6, "sine", .22); voice(f*2.4, t, .9, "sine", .035); }
+function gong(t, n, g){ var f = mf(n); g = g == null ? 1 : g; voice(f, t, 3.4, "triangle", .34*g); voice(f + .7, t, 3.4, "triangle", .2*g); voice(f/2, t, 2.6, "sine", .22*g); voice(f*2.4, t, .9, "sine", .035*g); }
 
 /* ---------- small helpers for writing the songs ---------- */
 function rep(a, n){ var r = []; for (var i = 0; i < n; i++) r = r.concat(a); return r; }
@@ -355,10 +359,29 @@ function graces(notes, at, scale){ var r = []; notes.forEach(function(m, i){
     drums: {k: "x.......x.......", r: "............o...", h: "..o...o...o...o."}};
 })();
 
+/* ===== the owner's mixes (11 Dec 2026, dev/music/bgm-mixer.html): melody off or low, the groove kept, one texture layer,
+   faster, quieter hats. Gains follow each song's tracks[] in order (the mixer's layers), and its drum keys. ===== */
+function mixOf(base, o){
+  var b = X[base], v = {}, k; for (k in b) v[k] = b[k];
+  v.name = o.name; v.feel = o.feel; v.from = base; v.tempoMul = o.tempoMul || 1; v.drumGain = o.drums || {};
+  v.tracks = b.tracks.map(function(tr, i){ var c = {}, g = o.tracks[i]; for (var j in tr) c[j] = tr[j]; c.gain = g == null ? 1 : g; return c; });   /* the same notes arrays */
+  return v;
+}
+/* Coop Corners: Pocket Quest at 125% (175 bpm): bass and light drums only */
+X["mix-quest"] = mixOf("st-quest", {name: "Pocket Quest · mix", feel: "owner's mix: bass and light drums, quiet hats, 125% tempo", tempoMul: 1.25,
+  tracks: [0, .74, 0], drums: {k: .95, r: 1, h: .48}});   /* arp, bass, lead */
+/* Which Came First?: Lo-fi Run at 120% (154 bpm): the 7th-chord keys over the bass and a full kit */
+X["mix-lofirun"] = mixOf("st-lofirun", {name: "Lo-fi Run · mix", feel: "owner's mix: keys and bass, no lead, quiet hats, 120% tempo", tempoMul: 1.2,
+  tracks: [1, 0, 0, 1, 0], drums: {k: 1, s: 1, h: .51}});   /* keys, keys sparkle, pulse bass, bass, lead */
+/* Bug Hunt: Amber Road at 140% (185 bpm): arpeggio, pulse bass, the lead lower, every drum but the tom */
+X["mix-amber"] = mixOf("st-amberroad", {name: "Amber Road · mix", feel: "owner's mix: arp, pulse bass and a softer lead over full drums, 140% tempo", tempoMul: 1.4,
+  tracks: [0, 1, .42, 0, .68], drums: {k: 1, s: 1, r: 1, h: 1, t: 0}});   /* keys, arp, pulse bass, bass, lead */
+
 /* ---------- the engine: the same look-ahead scheduler as chipmusic.js, with fractional positions ---------- */
 function build(sg){
   var L = sg.bar*sg.bars, ev = [];
   sg.tracks.forEach(function(tr){
+    if (tr.mute || tr.gain === 0) return;
     var len = tr.notes.reduce(function(a, m){ return a + m[1]; }, 0); if (!len) return;
     for (var base = 0; base < L; base += len){
       var pos = base;
@@ -366,31 +389,34 @@ function build(sg){
     }
   });
   Object.keys(sg.drums || {}).forEach(function(k){
-    var pat = sg.drums[k].replace(/\|/g, ""); if (!pat.length) return;
+    var pat = sg.drums[k].replace(/\|/g, ""); if (!pat.length || !dg(sg, k)) return;
     for (var i = 0; i < L; i++){ var c = pat[i % pat.length]; if (c === "x" || c === "o") ev.push({p: i, dr: k, v: c === "x" ? 1 : .6}); }
   });
   ev.sort(function(a, b){ return a.p - b.p; });
   return {ev: ev, L: L};
 }
+/* a drum's gain in a mix (the open hat follows the hats) */
+function dg(sg, k){ var m = sg.drumGain; if (!m) return 1; if (m[k] != null) return m[k]; if (k === "O" && m.h != null) return m.h; return 1; }
 function fire(e, t, sp, sg){
-  if (e.dr){ var v = e.v;
+  if (e.dr){ var g = dg(sg, e.dr), v = e.v*g;
     if (e.dr === "k") kick(t, v); else if (e.dr === "s") snare(t, .85*v); else if (e.dr === "r") rim(t, v); else if (e.dr === "h") hat(t, v);
-    else if (e.dr === "O") hat(t, v, true); else if (e.dr === "c") crash(t); else if (e.dr === "t") tom(t, v);
-    else if (e.dr === "b") bell(t, v, (sg.bell || [86, 79])[v === 1 ? 0 : 1]); else if (e.dr === "g") gong(t, sg.gong || 38);
+    else if (e.dr === "O") hat(t, v, true); else if (e.dr === "c") crash(t, g); else if (e.dr === "t") tom(t, v);
+    else if (e.dr === "b") bell(t, v, (sg.bell || [86, 79])[e.v === 1 ? 0 : 1]); else if (e.dr === "g") gong(t, sg.gong || 38, g);
     return; }
-  var tr = e.tr, d = sp*e.d*(tr.len || .85), ns = Array.isArray(e.n) ? e.n : [e.n], o = tr.oct || 0;
+  var tr = e.tr, d = sp*e.d*(tr.len || .85), ns = Array.isArray(e.n) ? e.n : [e.n], o = tr.oct || 0, tg = tr.gain == null ? 1 : tr.gain;
   ns.forEach(function(n, i){
     var ti = t + i*(tr.strum || 0);
-    voice(mf(n + o), ti, d, tr.w || "p25", tr.v || .08, {echo: tr.echo, vib: tr.vib && e.d*sp >= .3});
-    if (tr.dbl) voice(mf(n + o + (tr.dbl.oct || 0) + (tr.dbl.det || 0)), ti, d, tr.dbl.w || "p12", tr.dbl.v || .03);
+    voice(mf(n + o), ti, d, tr.w || "p25", (tr.v || .08)*tg, {echo: tr.echo, vib: tr.vib && e.d*sp >= .3});
+    if (tr.dbl) voice(mf(n + o + (tr.dbl.oct || 0) + (tr.dbl.det || 0)), ti, d, tr.dbl.w || "p12", (tr.dbl.v || .03)*tg);
   });
 }
+function bpmOf(sg){ return sg.bpm*(sg.tempoMul || 1); }
 function sched(){
-  if (!AC || !cur) return; var sg = cur.sg, sp = 60/sg.bpm/sg.grid;
+  if (!AC || !cur) return; var sg = cur.sg, sp = 60/bpmOf(sg)/sg.grid;
   if (next < AC.currentTime) next = AC.currentTime + .03;
   while (next < AC.currentTime + .15){
     var s = step % cur.L;
-    if (s === 0 && sg.crash) crash(next);
+    if (s === 0 && sg.crash && dg(sg, "c")) crash(next, dg(sg, "c"));
     for (var i = cur.idx[s]; i < cur.ev.length && cur.ev[i].p < s + 1; i++){
       var e = cur.ev[i], f = e.p - s, sw = (s % 2 === 1) ? (sg.swing || 0)*sp : 0;   /* swing: every 2nd step a little late */
       fire(e, next + f*sp + sw, sp, sg);
@@ -402,12 +428,12 @@ var SONGS = X;
 S.add = function(id, sg){ SONGS[id] = sg; };
 S.ids = function(){ return Object.keys(SONGS); };
 S.has = function(id){ return !!SONGS[id]; };
-S.info = function(id){ var s = SONGS[id]; return s ? {name: s.name, feel: s.feel, seconds: 60/s.bpm/s.grid*s.bar*s.bars} : null; };
+S.info = function(id){ var s = SONGS[id]; return s ? {name: s.name, feel: s.feel, seconds: 60/bpmOf(s)/s.grid*s.bar*s.bars, bpm: bpmOf(s)} : null; };
 S.start = function(ctx, out, id){
   S.stop(); if (!SONGS[id]) return false; setup(ctx, out);
   var sg = SONGS[id], b = build(sg), idx = [], j = 0;
   for (var s = 0; s < b.L; s++){ while (j < b.ev.length && b.ev[j].p < s) j++; idx.push(j); }
-  ECHO.delayTime.value = Math.min(.95, 60/sg.bpm*(sg.echo || .75));
+  ECHO.delayTime.value = Math.min(.95, 60/bpmOf(sg)*(sg.echo || .75));
   cur = {sg: sg, ev: b.ev, L: b.L, idx: idx}; step = 0; next = AC.currentTime + .06; timer = setInterval(sched, 25); return true;
 };
 S.stop = function(){ if (timer){ clearInterval(timer); timer = null; } cur = null; };

@@ -618,7 +618,7 @@ function setPaused(b){
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
   setFire(!b);
   if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { inp.take(); R.session.on(); AFX.musicStart("swarm"); say("Playing."); cv.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Playing."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
   return '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb in the <b>strip under the screen</b> to move the cannon, then press <b>FIRE</b>. Taps on the code do nothing, so you can’t shoot by accident.' :
@@ -651,7 +651,7 @@ function start(){
   if (!cfg().seen){ startDemo(start); return; }
   R.sfx("start"); state = "play"; paused = false; inp.active = true; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
-  panelPlay(); newGame(modeOf()); R.play(true); setFire(true); AFX.musicStart("swarm"); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
+  panelPlay(); newGame(modeOf()); R.play(true); setFire(true); AFX.musicStart(song()); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
 }
 function toTitle(){ state = "title"; paused = false; G = null; demo = null; AFX.musicStop(); R.play(false); setFire(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; } document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
 function sndBtns(){
@@ -773,14 +773,16 @@ function mount(){
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
     if (e.target.closest("#pz")){ setPaused(!paused); return; }
     if (e.target.closest("#resume")){ setPaused(false); return; }
-    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); R.sfx("tick"); if (AFX.soundOn() && state === "play" && !paused) AFX.musicStart("swarm"); return; }
-    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) AFX.musicStart("swarm"); return; }
+    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); R.sfx("tick"); if (AFX.soundOn() && state === "play" && !paused) AFX.musicStart(song()); return; }
+    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) AFX.musicStart(song()); return; }
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
   app.addEventListener("change", function(e){ if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); } });
 }
 
+/* the music (owner, 11 Dec 2026): her mix "mix-amber" from shared/chipmusic-styles.js; the game's own tune "swarm" if that file is missing */
+function song(){ var CM = root.ChipMusic; return CM && CM.has && CM.has("mix-amber") ? "mix-amber" : "swarm"; }
 /* the game's own tune: E minor, 150 bpm, a marching bass under a bright lead (original, made with ChipMusic) */
 if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("swarm", {bpm: 150, prog: ["Em", "C", "D", "B", "Em", "C", "Am", "B"],
   lead: [[76,1],[0,1],[79,1],[76,1],[83,2],[81,1],[79,1], [76,1],[72,1],[76,1],[79,1],[84,2],[79,2], [74,1],[0,1],[78,1],[81,1],[86,2],[81,2], [78,2],[75,2],[71,4],
