@@ -149,6 +149,8 @@ AFX.MUGI["timeline.normal"] = 99999; AFX.MUGI["timeline.timeattack"] = 99999; AF
 AFX.MUGI["coop.normal"] = 99999; AFX.MUGI["coop.timeattack"] = 99999; AFX.MUGI["coop.endless"] = 99999;
 /* Coop Corners, Just play (one mode, its own board) */
 AFX.MUGI["coopplay.normal"] = 99999;
+/* Color Match, Just play (same color only): its own boards, one per mode */
+AFX.MUGI["colorplay.relaxed"] = 99999; AFX.MUGI["colorplay.timed"] = 99999; AFX.MUGI["colorplay.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=v213">
+<link rel="stylesheet" href="../shared/style.css?v=v214">
 <link rel="stylesheet" href="retro.css?v=3">
 <style>
 /* Coop Corners' own bits on top of the retro shell (retro.css): the text layer over the canvas (question strip, the four
@@ -63,6 +63,8 @@
 .cc-card .cgo{min-height:44px}
 /* the thumb pad under the coop (phones held upright): hold an arrow, or slide between them */
 .cc-pad{display:none}
+/* while playing, the whole screen box takes swipes (no page scroll or pull-to-refresh stealing them) */
+html.rg-playing .rg-scr,html.rg-playing .rg-scr canvas{touch-action:none;overscroll-behavior:contain}
 html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;align-items:center;flex:1 1 0;align-self:stretch;min-height:0;position:relative;touch-action:none;padding:6px 0 10px;box-sizing:border-box}
 @media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .cc-pad{display:none}}
 .cc-pad .dp{position:relative;height:min(172px,100%);aspect-ratio:1/1;max-width:80vw}
@@ -97,13 +99,13 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 @media (pointer:coarse){#cv:focus-visible{outline:none}}
 @media (prefers-reduced-motion:reduce){.cc-card .cgo:active{transform:none}}
 </style>
-<script src="../shared/engine.js?v=v213"></script>
+<script src="../shared/engine.js?v=v214"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=1"></script>
-<script src="../shared/arcadefx.js?v=v213"></script>
+<script src="../shared/arcadefx.js?v=v214"></script>
 <script src="../shared/chickpix.js?v=1"></script>
 <script src="retro.js?v=4"></script>
-<script src="coop.js?v=4"></script>
+<script src="coop.js?v=5"></script>
 </head>
 <body>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>

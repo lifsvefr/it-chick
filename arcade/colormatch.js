@@ -10,6 +10,10 @@
        a lost ball a whole one, and a cleared round gives one back (5 at most). Best scores: arcade.boards["color.<mode>"].
    "Shapes on bricks" (arcade.color.shapes) prints a letter for each color family on every brick: a cue that doesn't
    depend on seeing color, so the hue rules can be played with any kind of color vision.
+   JUST PLAY (Dec 2026; color.html#play, arcade.color.kind "play"): no rule to learn. Each round shows one color; catch
+   the capsules of that SAME color and let the others fall (the other colors are always far from it on the wheel). The
+   same modes; its own boards arcade.boards["colorplay.<mode>"]. The title offers "Color rules" (the game above) and
+   "Just play"; color.html#rules opens on Color rules.
    Tuning: see TUNE below (ball speed, paddle width, clock, brick counts, aim help). */
 (function(root){
 "use strict";
@@ -91,6 +95,16 @@ var CORE = (function(){
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its partners are " + nm(t1) + " and " + nm(t2) + "." : "Not triadic. " + cap(nm(b)) + "’s partners are " + nm(t1) + " and " + nm(t2) + "."); })};
     }
   };
+  /* Just play: the SAME color only. Targets are exactly the color in the square; the others are at least 90° away on
+     the wheel (60° from round 3 on), so no rule is needed to tell them apart */
+  GEN.same = function(rng, d, nT, nD){
+    var b = pick(rng, ALL), hex = hueHex(function(){ return .5; }, b), far = d >= .3 ? 60 : 90;
+    var pool = ALL.filter(function(h){ return hd(h, b) >= far; });
+    return {kind:"same", group:"same", title:"Same color", text:"Catch the " + nm(b) + " capsules.", intro:"Catch the capsules that are the same color as the square. Let the others fall.",
+      sw:{hex: hex, mark: mk(b), name: nm(b)},
+      targets: fill(rng, nT, [b]).map(function(h){ return brick(hex, h, true); }),
+      decoys: fill(rng, nD, shuffle(rng, pool)).map(function(h){ return brick(hueHex(rng, h), h, false, "That one is " + nm(h) + ", not " + nm(b) + "."); })};
+  };
   /* tints, shades and tones of one hue (Lesson 2): white makes a tint, black a shade, gray a tone */
   var TST = {
     tint: {t:"Tints", w:"tints (lighter)", def:"A tint is a hue mixed with white: lighter and softer.", make: function(rng, h){ return hsl(h, between(rng, 70, 92), between(rng, 74, 87)); }},
@@ -135,9 +149,10 @@ var CORE = (function(){
   var COUNTS = [[5, 5], [5, 5], [4, 6], [5, 5], [5, 5]];
   /* prevKind: the kind of the round before (Endless never repeats its topic). Endless starts with the five standard
      topics in order, easiest first, then picks a different topic each round. */
-  function round(n, mode, rng, prevKind){
+  function round(n, mode, rng, prevKind, play){
     var kind, d, nT, nD, last = prevKind ? GROUP_OF[prevKind] : null;
-    if (n < STANDARD.length){ kind = pick(rng, STANDARD[n]); }
+    if (play) kind = "same";
+    else if (n < STANDARD.length){ kind = pick(rng, STANDARD[n]); }
     else { var gs = Object.keys(GROUPS).filter(function(k){ return k !== last; }); kind = pick(rng, GROUPS[pick(rng, gs)]); }
     if (mode !== "endless" && n < STANDARD.length){ d = n * .15; nT = COUNTS[n][0]; nD = COUNTS[n][1]; }
     else { d = Math.min(1, n * .08); nT = 5 + Math.min(4, Math.floor(n / 3)); nD = 4 + Math.min(8, Math.floor(n / 2)); }
@@ -198,6 +213,7 @@ var MODES = [["relaxed", "Normal", "No clock. Wider paddle, slower ball, 3 balls
   ["endless", "Endless", "Rounds keep coming, faster and harder. 5 hearts: a wrong catch or a lost ball costs one. Clear a round to win one back."]];
 function modeName(m){ return MODES.filter(function(x){ return x[0] === m; })[0][1]; }
 var BOARD = {relaxed: "color.relaxed", timed: "color.timed", endless: "color.endless"};
+var PLAY_BOARD = {relaxed: "colorplay.relaxed", timed: "colorplay.timed", endless: "colorplay.endless"};   /* Just play: its own boards */
 var KEY = [["R", "red"], ["O", "orange"], ["Y", "yellow"], ["L", "lime"], ["G", "green"], ["C", "cyan"], ["S", "sky blue"], ["B", "blue"], ["V", "violet"], ["M", "magenta"], ["P", "pink"]];
 var RM = R.reduced();
 
@@ -208,6 +224,9 @@ function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.color = a.color || {}; return a.color; }
 function modeOf(){ var m = (store().arcade.modes || {}).color; return BOARD[m] ? m : "relaxed"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.color = m; ICA.save(); }
+function kindOf(){ return cfg().kind === "play" ? "play" : "rules"; }   /* Color rules or Just play */
+function setKind(k){ cfg().kind = k === "play" ? "play" : "rules"; ICA.save(); }
+function boardOf(m, play){ return (play ? PLAY_BOARD : BOARD)[m]; }
 function shapesOn(){ return !!cfg().shapes; }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
@@ -323,13 +342,13 @@ function hush(on){ on = !!on; if (on === hushed) return; hushed = on; var CM = r
 /* ---------- a new game ---------- */
 function newGame(){
   var m = modeOf(), seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0;
-  G = {mode: m, rng: R.rng(seed), n: 0, score: 0, hearts: TUNE.hearts, balls: TUNE.balls, clock: TUNE.clock, log: [], caught: 0, wrong: 0, missed: 0, targets: 0,
+  G = {mode: m, play: kindOf() === "play", rng: R.rng(seed), n: 0, score: 0, hearts: TUNE.hearts, balls: TUNE.balls, clock: TUNE.clock, log: [], caught: 0, wrong: 0, missed: 0, targets: 0,
     padW: TUNE.paddle[m], padX: (W - TUNE.paddle[m]) / 2, bx: 0, by: 0, vx: 0, vy: 0, speed: 0, drop: 0, combo: 0, t: 0, toast: null, toastT: 0, hold: 0, shake: 0, keyT: 0,
     bricks: [], caps: CAPS, left: 0, rule: null, sub: "serve", banner: null, end: ""};
   startRound();
 }
 function startRound(){
-  var prev = G.rule ? G.rule.kind : null, r = CORE.round(G.n, G.mode, G.rng, prev), list = shuffle2(r.targets.concat(r.decoys)), slots = CORE.layout(list.length, G.rng);
+  var prev = G.rule ? G.rule.kind : null, r = CORE.round(G.n, G.mode, G.rng, prev, G.play), list = shuffle2(r.targets.concat(r.decoys)), slots = CORE.layout(list.length, G.rng);
   G.rule = r; G.left = r.targets.length; G.targets += r.targets.length; G.rc = 0; G.rw = 0; G.rm = 0; G.balls = TUNE.balls; G.combo = 0; G.toast = null; G.toastT = 0; G.hold = 0;
   for (var k = 0; k < CAPS.length; k++) CAPS[k].on = false;
   var sp = TUNE.speed[G.mode], dr = TUNE.drop[G.mode]; G.speed = Math.min(TUNE.maxSpeed, sp[0] + sp[1] * G.n); G.drop = Math.min(TUNE.dropMax, dr[0] + dr[1] * G.n);
@@ -338,7 +357,7 @@ function startRound(){
       mark: b.mark, ink: inkOn(b.hex), target: b.target, why: b.why, ratio: b.ratio || 0, st: 0}; });
   G.banner = null; serve(true); sizeCrt(); note("");
   var total = G.mode === "endless" ? "" : " of 5";
-  say("Round " + (G.n + 1) + total + ". " + r.text + " " + r.intro + " Catch the capsules that fit the rule and let the others fall.");
+  say("Round " + (G.n + 1) + total + ". " + r.text + " " + r.intro + (G.play ? "" : " Catch the capsules that fit the rule and let the others fall."));
 }
 function shuffle2(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(G.rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 function serve(fresh){ G.sub = fresh ? "intro" : "serve"; G.t = 0; G.rally = 0; G.vx = G.vy = 0; G.bx = G.padX + G.padW / 2 - BS / 2; G.by = PY - BS; }
@@ -392,7 +411,7 @@ function clearRound(){
 function nextRound(){ G.n++; if (G.mode !== "endless" && G.n >= 5) return over("STAGE CLEAR!"); if (G.mode === "timed" && G.clock <= 0) return over("TIME UP!"); startRound(); }
 function lost(){
   sfx("lost");
-  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast("Out of balls! Next rule!", 2.4); return; } }
+  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast(G.play ? "Out of balls! Next color!" : "Out of balls! Next rule!", 2.4); return; } }
   else if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); toast("Lost the ball: −" + TUNE.penalty + " seconds.", 1.6); }
   else { G.hearts = Math.max(0, G.hearts - 1); if (!RM) G.shake = .25; if (G.hearts <= 0) return over("GAME OVER"); }
   G.sub = "miss"; G.t = 0;
@@ -489,12 +508,13 @@ function drawTitle(now){
   var t = title; g.drawImage(SP.ball, Math.round(t.bx), Math.round(t.by)); paddle(Math.round(R.clamp(t.px, 4, W - 32)), 202, 28);
   if (SP.mugi) g.drawImage(SP.mugi, 12, 166);
   if (SP.chick) g.drawImage(RM || Math.floor(now / 400) % 2 ? SP.chick : (SP.step || SP.chick), W - 32, 178);
-  R.text(g, "Break the bricks, then catch", W / 2, 104, P.cream, {align: "center"});
-  R.text(g, "the colors that fit the rule!", W / 2, 114, P.cream, {align: "center"});
+  var jp = kindOf() === "play";
+  R.text(g, jp ? "Break the bricks, then catch" : "Break the bricks, then catch", W / 2, 104, P.cream, {align: "center"});
+  R.text(g, jp ? "the same color as the square!" : "the colors that fit the rule!", W / 2, 114, P.cream, {align: "center"});
   var b = bestNow(); if (b != null) R.text(g, "BEST " + AFX.num(b), W / 2, 222, P.pink, {align: "center"});
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 232 - (b != null ? 0 : 6), P.gold, {align: "center", shadow: P.ink});
 }
-function bestNow(){ return AFX.top(store(), BOARD[modeOf()]); }
+function bestNow(){ return AFX.top(store(), boardOf(modeOf(), kindOf() === "play")); }
 
 /* ---------- drawing the game ---------- */
 function wood(){ g.fillStyle = P.wood; g.fillRect(0, 0, 4, H); g.fillRect(W - 4, 0, 4, H); g.fillStyle = P.ink; g.fillRect(3, 0, 1, H); g.fillRect(W - 4, 0, 1, H); g.fillStyle = P.wood2; g.fillRect(1, 0, 1, H); g.fillRect(W - 2, 0, 1, H); }
@@ -580,12 +600,14 @@ function panel(x, y, w, h){ g.fillStyle = P.ink; g.fillRect(x + 2, y + 2, w, h);
 function introCard(now){
   var r = G.rule, lines = R.wrap(r.intro, 120), h = 58 + lines.length * 9;
   var y = 100; panel(14, y, W - 28, h);
-  R.text(g, G.mode === "endless" ? "ROUND " + (G.n + 1) : "ROUND " + (G.n + 1) + " OF 5", W / 2, y + 4, P.wood, {align: "center"});
+  R.text(g, (G.mode === "endless" ? "ROUND " + (G.n + 1) : "ROUND " + (G.n + 1) + " OF 5"), W / 2, y + 4, P.wood, {align: "center"});
   g.fillStyle = P.ink; g.fillRect(14, y + 13, W - 28, 11); R.text(g, r.title.toUpperCase(), W / 2, y + 15, P.gold, {align: "center"});
   lines.forEach(function(l, k){ R.text(g, l, W / 2, y + 28 + k * 9, P.ink, {align: "center"}); });
   var yy = y + 30 + lines.length * 9;
-  R.text(g, "Catch the right capsules.", W / 2, yy, P.woodDk, {align: "center"});
-  R.text(g, "Let the wrong ones fall.", W / 2, yy + 9, P.woodDk, {align: "center"});
+  if (G.play && r.sw){ g.fillStyle = P.ink; g.fillRect(W / 2 - 9, yy - 1, 18, 18); g.fillStyle = r.sw.hex; g.fillRect(W / 2 - 8, yy, 16, 16);
+    if (shapesOn() && r.sw.mark) R.text(g, r.sw.mark, W / 2 + 1, yy + 5, inkOn(r.sw.hex), {align: "center"}); }
+  else { R.text(g, "Catch the right capsules.", W / 2, yy, P.woodDk, {align: "center"});
+    R.text(g, "Let the wrong ones fall.", W / 2, yy + 9, P.woodDk, {align: "center"}); }
   var cd = Math.max(1, Math.ceil(serveIn() - G.t));
   if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, (R.coarse() ? "TAP BELOW TO GO" : "CLICK OR SPACE TO GO") + " · " + cd, W / 2, y + h - 9, P.red, {align: "center"});
 }
@@ -609,7 +631,7 @@ function menuHTML(){
     '<button class="btn primary" id="resume">▶ Resume</button>' +
     '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the paddle follows it from above. Tap down there to launch, or wait for the countdown. Taps higher up do nothing.' :
       'Move the mouse or press <kbd>←</kbd> <kbd>→</kbd> (<kbd>A</kbd> <kbd>D</kbd>) to steer. Click or <kbd>Space</kbd> to launch, or wait for the countdown.') + ' <kbd>P</kbd> pauses.</p>' +
-    '<p class="rg-keys">Catch the capsules that fit the rule at the top; let the others fall.</p>' +
+    '<p class="rg-keys">' + (G && G.play ? 'Catch the capsules that are the same color as the square at the top; let the others fall.' : 'Catch the capsules that fit the rule at the top; let the others fall.') + '</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on bricks</label></div>' + keyHTML() +
     '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
 }
@@ -637,15 +659,19 @@ function sndBtns(){
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
 function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
+var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Break the warm colors.”"], ["play", "Just play", "No rules to learn: catch the capsules that are the same color as the square."]];
 function panelTitle(){
-  var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow();
+  var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow(), kd = kindOf(), play = kd === "play";
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
+    '<div><h2 id="kd-l">Play</h2></div><div class="segs" role="group" aria-labelledby="kd-l">' + KINDS.map(function(x){ return '<button type="button" data-ckind="' + x[0] + '" aria-pressed="' + (x[0] === kd) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+    '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[play ? 1 : 0][2]) + '</p>' +
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
-    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(AFX.MUGI[BOARD[m]]) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-    '<p class="intro">Each round has a rule, like <b>“Break the warm colors.”</b> Every brick you break drops a capsule. <b>Catch</b> the capsules that fit the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>' +
+    (play ? '<p class="intro">Each round shows one color in a square at the top. Every brick you break drops a capsule. <b>Catch</b> the capsules of the <b>same color</b> and <b>let the others fall</b>.</p>' :
+    '<p class="intro">Each round has a rule, like <b>“Break the warm colors.”</b> Every brick you break drops a capsule. <b>Catch</b> the capsules that fit the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on bricks (a letter for each color family)</label>' +
     '<label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + keyHTML() +
     '<p class="rg-keys">On a phone the game fills the screen: slide your thumb in the <b>lower part</b> to steer (the paddle stays above your thumb) and tap there to launch; taps higher up do nothing. Mouse: move to steer, click to launch. Keys: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, <kbd>Space</kbd> to launch, <kbd>P</kbd> to pause. The ball also goes by itself after a countdown.</p>';
@@ -663,36 +689,36 @@ function sizeCrt(){ var c = scr && scr.querySelector(".crt"); if (!c) return;
 function results(){
   state = "res"; paused = false; AFX.musicStop(); duck(false); R.session.off(); R.play(false);
   var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
-  var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
+  var st = store(), key = boardOf(G.mode, G.play), prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
   var entry = G.score > 0 ? AFX.add(st, key, G.score) : null; ICA.save();
   /* the grade: right capsules caught, against every right capsule plus every wrong one caught */
   var grade = AFX.grade(G.caught, G.targets + G.wrong, 10), cleared = G.log.filter(function(x){ return x.cleared; }).length;
   if (isBest) sfx("best");   /* the game-over or stage-clear jingle has just played */
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = first ? "First score on the board! Now beat it." : isBest ? "New record! That’s your best yet." : grade === "S" ? "Every capsule right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? "Solid run! The notes above can push you higher." : "Not bad! Check the notes above, then go again.";
+  var line = first ? "First score on the board! Now beat it." : isBest ? "New record! That’s your best yet." : grade === "S" ? "Every capsule right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? (G.play ? "Solid run! Watch the square at the top." : "Solid run! The notes above can push you higher.") : (G.play ? "Not bad! Go again and beat it." : "Not bad! Check the notes above, then go again.");
   /* notes: topics with slips first, then the rest in the order played; one note per lesson, at most four */
   var order = [], seenG = {};
   G.log.filter(function(x){ return x.wrong || x.missed || !x.cleared; }).concat(G.log).forEach(function(x){ if (!seenG[x.group]){ seenG[x.group] = 1; order.push(x.group); } });
   if (shapesOn()) order.push("cvd");
   var byLesson = [], idx = {};
-  order.forEach(function(k){ var L = CORE.LEARN[k]; if (idx[L.l] == null){ idx[L.l] = byLesson.length; byLesson.push({l: L.l, lt: L.lt, t: [L.t]}); } else byLesson[idx[L.l]].t.push(L.t); });
+  order.forEach(function(k){ var L = CORE.LEARN[k]; if (!L) return; if (idx[L.l] == null){ idx[L.l] = byLesson.length; byLesson.push({l: L.l, lt: L.lt, t: [L.t]}); } else byLesson[idx[L.l]].t.push(L.t); });
   var notes = byLesson.slice(0, 4).map(function(L){ return '<li>' + esc(L.t.join(" ")) + ' <a href="../quests/index.html#' + L.l + '">' + esc(L.lt) + '</a></li>'; }).join("");
   var rules = G.log.map(function(x){
     var sw = x.icon ? '<span class="sw" style="background:' + (x.icon === "sun" ? "#ffd65c" : "#8fc1ea") + '" aria-hidden="true"></span>' : '<span class="sw" style="background:' + x.sw + ';color:' + inkOn(x.sw || "#fff") + '" aria-hidden="true">' + (shapesOn() ? esc(x.mark) : "") + '</span>';
     var res = '<span class="' + (x.cleared ? "ok" : "no") + '">' + (x.caught === x.targets && !x.wrong ? "✓ " : "") + 'caught ' + x.caught + '/' + x.targets + (x.wrong ? ' · ' + x.wrong + ' wrong' : '') + '</span>';
     return '<div class="rg-rule">' + sw + '<span>' + esc(x.text) + '</span>' + res + '</div>'; }).join("");
   var rows = AFX.board(st, key).slice(0, 4), base = "../";
-  var board = '<div class="rg-board" aria-label="Top five"><h3>COLOR MATCH · ' + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key]) + '</span></div>' +
+  var board = '<div class="rg-board" aria-label="Top five"><h3>COLOR MATCH · ' + (G.play ? 'JUST PLAY · ' : '') + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
+    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key] || 99999) + '</span></div>' +
     rows.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
-  var label = G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase();
+  var label = (G.play ? "JUST PLAY · " : "") + (G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase());
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">COLOR MATCH · ' + esc(label) + '</h2><div class="endl' + (G.end === "STAGE CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>caught ' + G.caught + ' of ' + G.targets + ' · ' + G.wrong + ' wrong</div></div>' +
-    '<div class="rg-rules"><h3>YOUR RULES</h3>' + rules + '</div>' +
-    '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' +
+    '<div class="rg-rules"><h3>' + (G.play ? 'YOUR ROUNDS' : 'YOUR RULES') + '</h3>' + rules + '</div>' +
+    (G.play ? '' : '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>') +
     board +
     '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
@@ -731,6 +757,9 @@ function mount(){
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     return false; }});
   loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G) thumb.set((G.padX + G.padW / 2) / W); }); loop.start();
+  /* color.html#play (or ?play) opens on Just play, #rules on Color rules; with neither, the last choice */
+  function fromHash(){ var h = location.hash + "&" + location.search.replace(/^\?/, "&"); if (/(^#|[?&])play\b/.test(h)) setKind("play"); else if (/(^#|[?&])rules\b/.test(h)) setKind("rules"); }
+  fromHash(); root.addEventListener("hashchange", function(){ if (state === "title"){ fromHash(); panelTitle(); } });
   panelTitle(); sizeCrt();
   root.addEventListener("resize", sizeCrt); if (root.ResizeObserver) new ResizeObserver(sizeCrt).observe(scr);
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
@@ -739,6 +768,7 @@ function mount(){
   ICA.onSettings = function(k){ if (k === "sound" || k === "vol"){ syncSnd(); AFX.applyVolume(); if (!AFX.soundOn()) AFX.musicStop(); } };
   app.addEventListener("click", function(e){
     var t;
+    if ((t = e.target.closest("[data-ckind]"))){ setKind(t.getAttribute("data-ckind")); R.sfx("tick"); panelTitle(); var kb = app.querySelector('[data-ckind="' + kindOf() + '"]'); if (kb) kb.focus(); return; }
     if ((t = e.target.closest("[data-cmode]"))){ setMode(t.getAttribute("data-cmode")); R.sfx("tick");
       ICA.$$("[data-cmode]").forEach(function(x){ x.setAttribute("aria-pressed", String(x === t)); }); panelTitle(); var nb = app.querySelector('[data-cmode="' + modeOf() + '"]'); if (nb) nb.focus(); return; }
     if (e.target.closest("#start")){ start(); return; }
@@ -768,7 +798,7 @@ if (root.ChipMusic && root.ChipMusic.add && root.ChipMusic.subdue) root.ChipMusi
 
 root.ColorMatch = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_arcade.py): the live game state */
-  _g: function(){ return G; }, _sfx: sfx, _state: function(){ return state; }, _tap: function(){ tap(); },
+  _g: function(){ return G; }, _sfx: sfx, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _state: function(){ return state; }, _tap: function(){ tap(); },
   /* runs the game without drawing, as fast as it goes, with bot(G) called every step (the play-test in tools/) */
   _spawn: function(target){ var b = G.bricks.filter(function(x){ return x.st !== 2 && x.target === target; })[0] || G.bricks[0]; hit(b); var c = CAPS.filter(function(x){ return x.on; }).pop(); c.x = G.padX + G.padW / 2 - CW / 2; c.y = PY - CH - 4; return c; },
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};
