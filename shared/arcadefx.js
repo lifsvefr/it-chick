@@ -138,7 +138,7 @@ AFX.roll = function(el, to, fmt){
 /* ---------- high-score boards (Mugi made every game, so her score tops each board).
    OWNER RULE (12 Dec 2026): Mugi's score is the HIGHEST SCORE A PLAYER CAN ACTUALLY REACH, PLUS 1, so it is always just
    out of reach (on the timed-low board "pairs", the fastest time a perfect player can reach: 1 s, never lower). Boards with no upper bound (Endless,
-   Coop Corners Just play) keep 99,999. How each maximum was worked out: the comment by each value, and the table the
+   Coop Corners Just for fun) keep 99,999. How each maximum was worked out: the comment by each value, and the table the
    owner has (mugi-scores.md). If a game's scoring or round length changes, work its maximum out again. ---------- */
 AFX.MUGI = {
   practice: 11,        /* 10 questions × 1 */
@@ -163,9 +163,9 @@ AFX.MUGI["timeline.normal"] = 15376; AFX.MUGI["timeline.timeattack"] = 17956; AF
 /* Coop Corners (arcade/coop.html): Normal has no clock, so every question can clear a full field (seeds, 4 yarn balls,
    every cat caught after each, + 500): 68,170 + 9,000 for the answers. Time Attack: an upper bound for 150 s of running */
 AFX.MUGI["coop.normal"] = 77171; AFX.MUGI["coop.timeattack"] = 69671; AFX.MUGI["coop.endless"] = 99999;
-/* Coop Corners, Just play (one mode, its own board): it never ends */
+/* Coop Corners, Just for fun (one mode, its own board): it never ends */
 AFX.MUGI["coopplay.normal"] = 99999;
-/* Color Match, Just play (same color only): its own boards, one per mode (same counts as above) */
+/* Color Match, Just for fun (same color only): its own boards, one per mode (same counts as above) */
 AFX.MUGI["colorplay.relaxed"] = 5551; AFX.MUGI["colorplay.timed"] = 6461; AFX.MUGI["colorplay.endless"] = 99999;
 /* Stress Tap (arcade/stress.html): 18 words. Normal: 18 × 100 + 25 a streak step (max +150) = 3,975. Time Attack: all perfect
    (300 each) = 7,575, + 10 a second left: each word uses at least (4 + stressed syllable) beats × 0.6 s - 0.09 s, and the
@@ -189,7 +189,7 @@ AFX.add = function(st, key, score){
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=1");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=2");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();

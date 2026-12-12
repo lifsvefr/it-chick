@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b2419">
 <title>Coop Corners · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Coop Corners: a retro maze quiz on the farm. Read a question from your lessons, then run the IT Chick to the coop in the corner with the right answer before the barn cats catch her. Or just play: peck every seed.">
+<meta name="description" content="Coop Corners: a retro maze quiz on the farm. Read a question from your lessons, then run the IT Chick to the coop in the corner with the right answer before the barn cats catch her. Or play just for fun: peck every seed.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
@@ -86,7 +86,7 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 /* the course picker */
 .cc-sel{min-height:44px;font:inherit;font-weight:700;border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:10px;padding:8px 10px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;text-overflow:ellipsis}
 .rg-panel h2 label{cursor:pointer}
-/* Quiz run with no finished lesson yet: a friendly note and a way to Just play */
+/* Quiz run with no finished lesson yet: a friendly note and a way to play just for fun */
 .cc-none{border:1.5px dashed var(--rg-line);border-radius:10px;padding:10px 12px;display:grid;gap:6px;line-height:1.4}
 .cc-none p{margin:0}
 /* the results: every question with its answer */
@@ -108,10 +108,11 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 <script src="../shared/engine.js?v=210"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=4"></script>
-<script src="../shared/arcadefx.js?v=10"></script>
-<script src="../shared/chickpix.js?v=1"></script>
+<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/chickpix.js?v=2"></script>
+<script src="../shared/prizes.js?v=2"></script>
 <script src="retro.js?v=4"></script>
-<script src="coop.js?v=11"></script>
+<script src="coop.js?v=12"></script>
 </head>
 <body>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>

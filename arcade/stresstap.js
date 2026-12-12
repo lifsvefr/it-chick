@@ -425,6 +425,8 @@ function crates(){
     if (!J && i < 9 && !R.coarse()) txt(String(i + 1), x + cwi / 2, BY + BH + 6, P.stone3, {align: "center"});
   }
 }
+/* a chick sprite with the hat from the Prize Counter if one is worn (shared/prizes.js ICAPrizes.drawWorn) */
+function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y); else g.drawImage(spr, x, y); }
 /* the chick: bobs on the count-in, then hops one crate a beat and lands on each syllable */
 function chick(){
   var w = G.cur, n = w.syl.length, cw = crateW(n), bp = G.judge ? (G.judge.b >= 0 ? G.judge.b : n - 1) : beatPos(), x, y = BY - 20, hop = 0;
@@ -437,7 +439,7 @@ function chick(){
   if (G.judge && G.judge.b >= 0 && G.judge.b === w.st) y -= 3;
   if (RM) hop = 0;
   var s = G.moodT > 0 && G.mood && SP[G.mood] ? SP[G.mood] : hop > 4 ? SP.step || SP.chick : SP.chick;
-  if (s) g.drawImage(s, Math.round(x - 10), Math.round(y - hop));
+  if (s) worn(s, Math.round(x - 10), Math.round(y - hop));
 }
 function judgeLine(){
   if (!G.cur) return;
@@ -497,7 +499,7 @@ function drawTitle(now){
   var cx = function(i){ return crateX(i, n) + cw / 2; }, px, hop = 0;
   if (b < 0){ px = cx(0); hop = 4 * Math.sin(Math.PI * (((b % 1) + 1) % 1)); } else if (b < n - 1){ var k = Math.floor(b), f = b - k; px = cx(k) + (cx(k + 1) - cx(k)) * f; hop = 14 * Math.sin(Math.PI * f); } else px = cx(n - 1);
   if (RM) hop = 0;
-  if (SP.chick) g.drawImage(b >= .9 && b < 1.6 ? SP.wings || SP.chick : SP.chick, Math.round(px - 10), Math.round(BY - 20 - hop));
+  if (SP.chick) worn(b >= .9 && b < 1.6 ? SP.wings || SP.chick : SP.chick, Math.round(px - 10), Math.round(BY - 20 - hop));
   if (b >= .9 && b < 2) R.text(g, "phoTOGrapher", W / 2, 96, P.gold, {align: "center", scale: meas("phoTOGrapher", 2) <= W - 6 ? 2 : 1, shadow: P.ink});
   else R.text(g, "photographer", W / 2, 96, P.cream, {align: "center", scale: 2, shadow: P.ink});
   if (SP.mugi) g.drawImage(SP.mugi, 8, 190);

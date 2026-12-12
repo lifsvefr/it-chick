@@ -12,10 +12,10 @@
        a lost ball a whole one, and a cleared round gives one back (5 at most). Best scores: arcade.boards["color.<mode>"].
    "Shapes on bricks" (arcade.color.shapes) prints a letter for each color family on every brick: a cue that doesn't
    depend on seeing color, so the hue rules can be played with any kind of color vision.
-   JUST PLAY (Dec 2026; color.html#play, arcade.color.kind "play"): no rule to learn. Each round shows one color; catch
+   JUST FOR FUN (Dec 2026; color.html#play, arcade.color.kind "play"): no rule to learn. Each round shows one color; catch
    the capsules of that SAME color and let the others fall (the other colors are always far from it on the wheel). The
    same modes; its own boards arcade.boards["colorplay.<mode>"]. The title offers "Color rules" (the game above) and
-   "Just play"; color.html#rules opens on Color rules.
+   "Just for fun"; color.html#rules opens on Color rules.
    Tuning: see TUNE below (ball speed, paddle width, clock, brick counts, aim help). */
 (function(root){
 "use strict";
@@ -97,7 +97,7 @@ var CORE = (function(){
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its partners are " + nm(t1) + " and " + nm(t2) + "." : "Not triadic. " + cap(nm(b)) + "’s partners are " + nm(t1) + " and " + nm(t2) + "."); })};
     }
   };
-  /* Just play: the SAME color only. Targets are exactly the color in the square; the others are at least 90° away on
+  /* Just for fun: the SAME color only. Targets are exactly the color in the square; the others are at least 90° away on
      the wheel (60° from round 3 on), so no rule is needed to tell them apart */
   GEN.same = function(rng, d, nT, nD){
     var b = pick(rng, ALL), hex = hueHex(function(){ return .5; }, b), far = d >= .3 ? 60 : 90;
@@ -207,7 +207,7 @@ var TUNE = {
   notePause: 1.4,                                                   /* Relaxed: the ball and capsules wait this long while Mugi's note shows */
   serveWait: {relaxed: 4, timed: 3, endless: 3},                    /* the ball launches by itself after this many seconds (a countdown shows) */
   introWait: {relaxed: 6, timed: 1.5, endless: 1.5},                /* extra seconds on a round's rule card before that, to read it */
-  bannerWait: 2                                                     /* Just play, rounds 2 on: a short "ROUND 2: BLUE YARN" banner instead of the card, then the usual serve */
+  bannerWait: 2                                                     /* Just for fun, rounds 2 on: a short "ROUND 2: BLUE YARN" banner instead of the card, then the usual serve */
 };
 /* Dye Shed (Dec 2026): the view is 16 px taller than the field (VH) so the chick can stand on the straw under its
    basket; the ball (a seed) is still lost at H, the same place as before */
@@ -220,7 +220,7 @@ var MODES = [["relaxed", "Normal", "No clock. Wider basket, slower seed, and 3 e
 var RULES_NORMAL = "No clock. Wider basket, slower seed, and 3 eggs a round. A wrong catch won’t cost an egg, and Mugi shows you why it breaks the rule.";
 function modeName(m){ return MODES.filter(function(x){ return x[0] === m; })[0][1]; }
 var BOARD = {relaxed: "color.relaxed", timed: "color.timed", endless: "color.endless"};
-var PLAY_BOARD = {relaxed: "colorplay.relaxed", timed: "colorplay.timed", endless: "colorplay.endless"};   /* Just play: its own boards */
+var PLAY_BOARD = {relaxed: "colorplay.relaxed", timed: "colorplay.timed", endless: "colorplay.endless"};   /* Just for fun: its own boards */
 var KEY = [["R", "red"], ["O", "orange"], ["Y", "yellow"], ["L", "lime"], ["G", "green"], ["C", "cyan"], ["S", "sky blue"], ["B", "blue"], ["V", "violet"], ["M", "magenta"], ["P", "pink"]];
 var RM = R.reduced();
 /* a touch device (the same check as Coop Corners): the title says TAP TO START there, PRESS ENTER elsewhere */
@@ -233,7 +233,7 @@ function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.color = a.color || {}; return a.color; }
 function modeOf(){ var m = (store().arcade.modes || {}).color; return BOARD[m] ? m : "relaxed"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.color = m; ICA.save(); }
-function kindOf(){ return cfg().kind === "play" ? "play" : "rules"; }   /* Color rules or Just play */
+function kindOf(){ return cfg().kind === "play" ? "play" : "rules"; }   /* Color rules or Just for fun */
 function setKind(k){ cfg().kind = k === "play" ? "play" : "rules"; ICA.save(); }
 function boardOf(m, play){ return (play ? PLAY_BOARD : BOARD)[m]; }
 function shapesOn(){ return !!cfg().shapes; }
@@ -248,7 +248,7 @@ function inkOn(hex){ return CORE.contrast(hex, "#000000") >= CORE.contrast(hex, 
 var SEED = ["..KK..", ".KYYK.", "KYWYYK", "KYYYyK", ".KyyK.", "..KK.."];
 var SUN = ["....K..K..K...", "...KYK.K.KYK..", "....K.KYK.K...", "......KYK.....", "..KK.KOOOK.KK.", ".KYYKOYYYOKYYK", "..KK.OYYYO.KK.", "....KOYYYOK...", "......KOK.....", "....K.KYK.K...", "...KYK.K.KYK..", "....K.....K...", ".............."];
 var SNOW = ["......B.......", "....B.B.B.....", ".....BBB......", ".B....B....B..", "..B...B...B...", "...B..B..B....", "BBBBBBBBBBBBB.", "...B..B..B....", "..B...B...B...", ".B....B....B..", ".....BBB......", "....B.B.B.....", "......B.......", ".............."];
-/* a yarn ball (10 x 10): A the color, D its darker strand, K the outline */
+/* a yarn ball (10 x 10): ChickPix.yarn (wound strands, a thread end); this plain one only without ChickPix. A the color, D its darker strand, K the outline */
 var YARN = ["...KKKK...", "..KAAAAK..", ".KADAAAAK.", "KAADAADAAK", "KADAADAAAK", "KAAADADAAK", "KAADAAADAK", ".KADAAAAK.", "..KAADAK..", "...KKKK..."];
 var EGG = ["..##..", ".####.", ".####.", "######", "######", "######", ".####."];
 var PLANK = ["#8a5636", "#7d4c2f", "#93603d", "#835232"], NAIL = "#5a341f", BEAM = ["#a8744a", "#6b3f25"], STRAW = "#e7c76a";
@@ -257,7 +257,8 @@ function grid(rows, pal){ var c = document.createElement("canvas"); c.width = ro
 /* the strand color: a little darker, so yellow stays yellow (not olive); flat in contrast rounds, where the color is judged as it is */
 function strand(hex, flat){ return flat ? hex : CORE.mix(hex, "#000000", .16); }
 var YC = {};
-function yarnSprite(hex, flat){ var k = hex + (flat ? "f" : ""); if (!YC[k]){ YC[k] = grid(YARN, {K: P.ink, A: hex, D: strand(hex, flat)}); if (!flat){ var q = YC[k].getContext("2d"); q.fillStyle = "#fffcf0"; q.fillRect(3, 2, 1, 1); q.fillStyle = "rgba(255,252,240,.55)"; q.fillRect(4, 2, 1, 1); q.fillRect(3, 3, 1, 1); } } return YC[k]; }
+function yarnSprite(hex, flat){ var CP = root.ChickPix; if (CP && CP.yarn) return CP.yarn(hex, 10, flat, CP.C.K);   /* the wound yarn ball (shared/chickpix.js, Dec 2026) */
+  var k = hex + (flat ? "f" : ""); if (!YC[k]){ YC[k] = grid(YARN, {K: P.ink, A: hex, D: strand(hex, flat)}); if (!flat){ var q = YC[k].getContext("2d"); q.fillStyle = "#fffcf0"; q.fillRect(3, 2, 1, 1); q.fillStyle = "rgba(255,252,240,.55)"; q.fillRect(4, 2, 1, 1); q.fillRect(3, 3, 1, 1); } } return YC[k]; }
 /* a twisted hank of yarn (Dec 2026): 17 x 8 over the brick's hit box, plus 2 rows on top for the loop over the rack beam
    (drawn at the brick's y - 2). Two lobes with diagonal twist stripes that run opposite ways, a wrapped tie at the
    pinched waist (where the letter sits), the dark outline round it all */
@@ -573,18 +574,22 @@ function basket(x, y, w){
   g.fillStyle = "#8a5636"; for (var i = 2; i < w - 1; i += 3) g.fillRect(x + i, y + 2, 1, 5); g.fillRect(x + 1, y + 4, w - 2, 1);
   g.fillStyle = P.ink; g.fillRect(x, y, w, 1); g.fillRect(x, y + 7, w, 1); g.fillRect(x, y, 1, 8); g.fillRect(x + w - 1, y, 1, 8);
 }
+/* the chick wearing its Prize Counter hat (shared/prizes.js) stands lower in the straw, so the hat shows under the basket,
+   and reaches up with longer wings: down = how much lower */
 function chickBasket(x, w, spr, pile){
-  var cx = Math.round(x + w / 2 - 10), cy = FY - 19;
-  ChickPix.shadow(cx + 10, FY + 2, 10, 2); g.drawImage(spr, cx, cy);
+  var PZ = root.ICAPrizes, hat = PZ && PZ.hat && PZ.hat(), dr = hat && PZ.dress ? PZ.dress(spr) : null, down = dr ? Math.max(0, hat.rows.length - 3) : 0;
+  var cx = Math.round(x + w / 2 - 10), cy = FY - 19 + down, wy = cy - down;
+  ChickPix.shadow(cx + 10, FY + 2 + down, 10, 2);
+  if (dr) g.drawImage(dr, cx, cy - PZ.dress.PAD); else g.drawImage(spr, cx, cy);
   /* little wings up at the basket's sides */
-  g.fillStyle = P.gold; g.fillRect(cx - 1, cy + 3, 2, 4); g.fillRect(cx + 19, cy + 3, 2, 4); g.fillStyle = P.ink; g.fillRect(cx - 2, cy + 3, 1, 4); g.fillRect(cx + 21, cy + 3, 1, 4); g.fillRect(cx - 1, cy + 2, 2, 1); g.fillRect(cx + 19, cy + 2, 2, 1);
+  g.fillStyle = P.gold; g.fillRect(cx - 1, wy + 3, 2, 4 + down); g.fillRect(cx + 19, wy + 3, 2, 4 + down); g.fillStyle = P.ink; g.fillRect(cx - 2, wy + 3, 1, 4 + down); g.fillRect(cx + 21, wy + 3, 1, 4 + down); g.fillRect(cx - 1, wy + 2, 2, 1); g.fillRect(cx + 19, wy + 2, 2, 1);
   if (pile) for (var i = 0; i < pile.length; i++) g.drawImage(pile[i].spr, Math.round(x + pile[i].dx - 5), PY - 6 - (i === 1 && pile.length > 2 ? 3 : 0));
   basket(x, PY, w);
 }
 /* a falling yarn ball in the skein's color (its letter on top when "Letters on yarn" is on) */
 function capsule(c){
   var x = Math.round(c.x), y = Math.round(c.y);
-  g.drawImage(c.spr, x + 2, y + 1);
+  g.drawImage(c.spr, x + (c.spr.width === 10 && root.ChickPix && root.ChickPix.yarn ? 3 : 2), y + 1);
   if (shapesOn() && c.mark) R.text(g, c.mark, x + CW / 2 + 1, y + 3, c.ink, {align: "center"});
 }
 /* an egg for each life (as in Coop Corners) */
@@ -682,7 +687,7 @@ function introCard(now){
   var cd = Math.max(1, Math.ceil(serveIn() - G.t));
   if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, (R.coarse() ? "TAP BELOW TO GO" : "CLICK OR SPACE TO GO") + " (" + cd + ")", W / 2, y + h - 9, P.red, {align: "center"});
 }
-/* Just play, rounds 2 on: the color is all that changes, so a short banner (2 s), then the usual serve and countdown */
+/* Just for fun, rounds 2 on: the color is all that changes, so a short banner (2 s), then the usual serve and countdown */
 function roundBanner(){
   var r = G.rule, t = "ROUND " + (G.n + 1) + ": " + (r.sw ? r.sw.name.toUpperCase() + " YARN" : r.title.toUpperCase()), y = 124;
   panel(10, y, W - 20, 15); g.fillStyle = P.ink; g.fillRect(10, y, W - 20, 15); R.text(g, t, W / 2, y + 4, P.gold, {align: "center"});
@@ -735,7 +740,7 @@ function sndBtns(){
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
 function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
-var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Break the warm colors.”"], ["play", "Just play", "No rules to learn: catch the yarn that is the same color as the dye pot."]];
+var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Break the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that is the same color as the dye pot."]];
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow(), kd = kindOf(), play = kd === "play";
   document.getElementById("pz").hidden = true;
@@ -784,10 +789,10 @@ function results(){
     var res = '<span class="' + (x.cleared ? "ok" : "no") + '">' + (x.caught === x.targets && !x.wrong ? "✓ " : "") + 'caught ' + x.caught + '/' + x.targets + (x.wrong ? ' · ' + x.wrong + ' wrong' : '') + '</span>';
     return '<div class="rg-rule">' + sw + '<span>' + esc(x.text) + '</span>' + res + '</div>'; }).join("");
   var rows = AFX.board(st, key).slice(0, 4), base = "../";
-  var board = '<div class="rg-board" aria-label="Top five"><h3>DYE SHED · ' + (G.play ? 'JUST PLAY · ' : '') + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
+  var board = '<div class="rg-board" aria-label="Top five"><h3>DYE SHED · ' + (G.play ? 'JUST FOR FUN · ' : '') + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key] || 99999) + '</span></div>' +
     rows.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
-  var label = (G.play ? "JUST PLAY · " : "") + (G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase());
+  var label = (G.play ? "JUST FOR FUN · " : "") + (G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase());
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">DYE SHED · ' + esc(label) + '</h2><div class="endl' + (G.end === "STAGE CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
@@ -834,8 +839,9 @@ function mount(){
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     return false; }});
   loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G) thumb.set((G.padX + G.padW / 2) / W); }); loop.start();
-  /* color.html#play (or ?play) opens on Just play, #rules on Color rules; with neither, the last choice */
-  function fromHash(){ var h = location.hash + "&" + location.search.replace(/^\?/, "&"); if (/(^#|[?&])play\b/.test(h)) setKind("play"); else if (/(^#|[?&])rules\b/.test(h)) setKind("rules"); }
+  /* color.html#play (or ?play) opens on Just for fun, #rules on Color rules; with neither, Just for fun (the hub's "Just for fun" cards link #play, its "Play and learn" cards #rules; the
+     link always wins over the last choice) */
+  function fromHash(){ var h = location.hash + "&" + location.search.replace(/^\?/, "&"); if (/(^#|[?&])play\b/.test(h)) setKind("play"); else if (/(^#|[?&])rules\b/.test(h)) setKind("rules"); else setKind("play"); }
   fromHash(); root.addEventListener("hashchange", function(){ if (state === "title"){ fromHash(); panelTitle(); } });
   panelTitle(); sizeCrt();
   root.addEventListener("resize", sizeCrt); if (root.ResizeObserver) new ResizeObserver(sizeCrt).observe(scr);

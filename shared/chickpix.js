@@ -203,7 +203,33 @@ function grain(X, Y, t){
   px(X + 9, Y + 8 - b, 2, 5, C.M); px(X + 8, Y + 10 - b, 4, 1, C.M); px(X + 9, Y + 8 - b, 1, 2, C.Y);
   px(X + 10, Y + 4 - b, 1, 3, C.K); px(X + 12, Y + 5 - b, 1, 2, C.K); px(X + 7, Y + 5 - b, 1, 2, C.K);
 }
-window.ChickPix = {W: W, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
+/* a wound ball of yarn (Dec 2026), for Coop Corners, the Dye Shed and the Arcade home: a round ball with a soft dark-brown
+   outline, wound strands as bands in two crossing directions (a lighter and a darker shade of the yarn's color), a small
+   highlight, and a short loose thread end at the bottom right. Two sizes: 12 x 12 (Coop Corners) and 10 x 10 (the Dye Shed).
+   K outline, A the yarn color, L lighter strand, D darker strand, d shadow strand, H highlight, T the thread end. */
+var YARN12 = ["...KKKKK....", "..KLDLLDK...", ".KLHDLDLAK..", "KLLLDADLALK.", "KDDDDADLAAK.", "KLLAAADLAAK.", "KDDDDDAAAdK.",
+  "KLLLLLAdAdK.", ".KAAAAAAdK..", "..KLAddAKT..", "...KKKKK.T..", "..........TT"];
+var YARN10 = ["..KKKKK...", ".KDLDLAK..", "KLHLDLADK.", "KLLLDLADK.", "KDDDADADK.", "KLLLDDAAK.", "KAAAAAddK.", ".KDDDAAKT.", "..KKKKK.T.", ".........T"];
+var YK0 = "#5a3826", yarnC = {}, rgbQ = null;
+function rgbOf(col){
+  var m = /^#([0-9a-f]{6})$/i.exec(col);
+  if (!m){ try { rgbQ = rgbQ || document.createElement("canvas").getContext("2d"); rgbQ.fillStyle = "#000"; rgbQ.fillStyle = col; m = /^#([0-9a-f]{6})$/i.exec(rgbQ.fillStyle); } catch(e){} }
+  if (!m) return [128, 128, 128];
+  var n = parseInt(m[1], 16); return [n >> 16 & 255, n >> 8 & 255, n & 255];
+}
+function mixTo(col, to, t){ var a = rgbOf(col); return "rgb(" + a.map(function(v, i){ return Math.round(v + (to[i] - v) * t); }).join(",") + ")"; }
+/* yarn(color, 12 | 10, flat, outline): a cached sprite canvas. flat: one plain color (the Dye Shed's contrast rounds judge
+   it as it is). outline: another outline color (the Dye Shed's dark brown, so the ball reads on its brown barn wall) */
+function yarn(col, size, flat, outline){
+  var rows = size === 10 ? YARN10 : YARN12, YK = outline || YK0, k = col + "|" + rows.length + (flat ? "f" : "") + YK;
+  if (yarnC[k]) return yarnC[k];
+  var dk = mixTo(col, [0, 0, 0], .3), pal = flat ? {K: YK, A: col, L: col, D: col, d: col, H: col, T: col} :
+    {K: YK, A: col, L: mixTo(col, [255, 255, 255], .34), D: dk, d: mixTo(col, [0, 0, 0], .46), H: C.W, T: dk};
+  var c = document.createElement("canvas"); c.width = rows[0].length; c.height = rows.length; var q = c.getContext("2d");
+  rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var p = pal[r[i]]; if (!p) continue; q.fillStyle = p; q.fillRect(i, j, 1, 1); } });
+  return (yarnC[k] = c);
+}
+window.ChickPix = {W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
   use: function(ctx, map){ g = ctx; if (map) lvlRef = {map: map}; }, setMap: function(map){ lvlRef = {map: map}; },
   sprite: sprite, sprites: function(){ sprites(); return SP; }, variant: variant,
   px: px, blob: blob, shadow: shadow, hash: hash, grass: grass, pathTile: pathTile, bush: bush, tree: tree, flowers: flowers,

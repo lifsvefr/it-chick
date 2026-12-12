@@ -29,13 +29,13 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=10"></script>
-<script src="../shared/chickpix.js?v=1"></script>
+<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/chickpix.js?v=2"></script>
 <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=1"></script>
+<script src="../shared/prizes.js?v=2"></script>
 <style>
-/* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just play, Play and learn, Lesson games ---------- */
+/* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
 .ahead h1{margin:0;font-size:1.6em}
 .sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:10px 0 10px}
@@ -110,7 +110,7 @@
 .today:hover .go,.today:focus-visible .go{background:#ffe48a}
 .today:active .go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
 .today:focus-visible{outline:3px solid #f28434;outline-offset:2px}
-/* every hub card or button is a .gc: jbig (Just play), lc (Play and learn), lb (Lesson games and Japanese) */
+/* every hub card or button is a .gc: jbig (Just for fun), lc (Play and learn), lb (Lesson games and Japanese) */
 .games{display:grid;gap:12px}
 .jgrid{grid-template-columns:minmax(0,1fr);gap:14px}
 .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -122,13 +122,13 @@
 .gc:focus-visible{outline:3px solid #f28434;outline-offset:2px}
 .gc .nm{font-family:var(--pixel);font-weight:700;line-height:1.2;overflow-wrap:anywhere}
 .gc .sub{line-height:1.35}
-/* score plates: dark plates with the player's best (HI, BEST, NEW!) and, on Just play, Mugi's score */
+/* score plates: dark plates with the player's best (HI, BEST, NEW!) and, on Just for fun, Mugi's score */
 .gc .hi{display:inline-flex;align-items:center;gap:4px;justify-self:start;align-self:end;background:#3b2419;color:#ffd65c;font-family:var(--pixel);font-size:10px;line-height:1;letter-spacing:.03em;padding:4px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gc .hi i{font-style:normal;color:#f6d9b8}
 .gc .hi b{font-weight:700}
 .gc .hi .nw{font-weight:700;color:#3b2419;background:#ffd65c;padding:2px 4px;margin:-2px -4px}
 .gc .hi .fp{color:#f6d9b8}
-/* Just play: big cards with a pixel picture */
+/* Just for fun: big cards with a pixel picture */
 .jbig{display:flex;flex-direction:column;overflow:hidden}
 .jbig .art{display:block;border-bottom:3px solid var(--hEdge);background:#a9d18e}
 .jbig canvas{display:block;width:100%;height:auto;aspect-ratio:8/3;image-rendering:pixelated}
@@ -515,7 +515,7 @@ var ART = {
 };
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
 /* hub cards (Dec 2026 restyle). card(): a compact pixel button (Lesson games, Japanese). learnCard(): Play and learn, with
-   a small game screen, a subject tag and the player's best. bigCard(): Just play, with a pixel picture and YOU / MUGI
+   a small game screen, a subject tag and the player's best. bigCard(): Just for fun, with a pixel picture and YOU / MUGI
    plates. The score plate is the player's best for the chosen mode, NEW! if never played, or a short label for games
    without a score. href makes a card a link to a game on its own page. */
 function plate(key, o){ return key ? hiRow(key) : '<span class="hi"><span class="fp">'+((o && o.row) || "FREE PLAY")+'</span></span>'; }
@@ -535,7 +535,7 @@ function bigCard(name, kind, sub, href, key, pic){
     '<span class="hi"><span class="yu">'+(t == null ? '<span class="sr-only">Not played yet</span><i aria-hidden="true">YOU · NEW!</i>' : '<span class="sr-only">Your high score: </span><i aria-hidden="true">YOU</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
     '<span class="mg"><span class="sr-only">Mugi’s score: </span><i aria-hidden="true">MUGI</i> <b>'+AFX.num(mg)+'</b></span></span></span></a>';
 }
-/* the hub's pixel pictures, drawn with ChickPix (shared/chickpix.js): the fence under the sign and the two Just play
+/* the hub's pixel pictures, drawn with ChickPix (shared/chickpix.js): the fence under the sign and the two Just for fun
    screens. Without ChickPix the cards keep a plain green screen. The cat is Soba from Coop Corners (coop.js CAT_FRONT). */
 var PIC_CAT = ["..KK..........KK....", "..KAK........KAK....", "..KAPK......KPAK....", ".KAAAAKKKKKKAAAAK...", ".KAAaAAAaaAAAaAAK...", ".KAAAAAAAAAAAAAAK...",
   ".KAAHEAAAAAAHEAAK...", ".KAAEEAAAAAAEEAAK...", ".KAAAAAwwwwAAAAAK...", ".KaAAAwwPPwwAAAaK...", "..KaAAwwwwwwAAaK....", "...KKaaawwaaaKK.....",
@@ -550,6 +550,8 @@ function drawFence(CP, c){
   [4, 10].forEach(function(y){ CP.px(0, y - 1, c.width, 1, K); CP.px(0, y, c.width, 2, F); CP.px(0, y, c.width, 1, L); CP.px(0, y + 2, c.width, 1, K); });
   for (var p = 4; p < c.width; p += 12){ CP.px(p, 1, 4, 15, K); CP.px(p + 1, 2, 2, 13, F); CP.px(p + 1, 2, 1, 12, L); CP.px(p + 1, 0, 2, 1, K); }
 }
+/* a chick sprite with the hat from the Prize Counter if one is worn (shared/prizes.js) */
+function worn(x, spr, X, Y){ var PZ = window.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(x, spr, X, Y); else x.drawImage(spr, X, Y); }
 function picCoop(CP, x){
   /* Coop Corners as it looks now (Dec 2026): a corner coop (hen house on the fence, straw porch, gate onto the column),
      the row path with plump outlined grains, the chick pecking her way right, Mochi (orange tabby) coming the other way,
@@ -571,16 +573,15 @@ function picCoop(CP, x){
   r(1, 1, 7, 6, straw); r(2, 2, 1, 1, straw2); r(5, 3, 2, 1, straw2); r(3, 5, 1, 1, fleck); r(6, 5, 1, 1, fleck);
   r(1, 0, 7, 2, rail); r(1, 0, 7, 1, K); r(1, 7, 7, 1, straw2); r(1, 6, 1, 3, K); r(7, 6, 1, 3, K); r(0, 8, 1, 4, rail); r(-1, 8, 1, 4, K); r(2, 8, 5, 1, ramp2);
   r(8, 1, 1, 6, straw); r(8, 5, 1, 1, ramp2); r(8, 6, 1, 1, rail); r(7, 0, 2, 1, K);
-  /* grains: the game's 6 x 6 seed at 2 px a pixel, with its shadow */
-  var GR = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GC = {K: "#4a2a12", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
-  function grain(c, rw){ var X = c * T + 4, Y = rw * T + 3; CP.px(X + 2, Y + 13, 8, 2, "rgba(59,36,25,.28)");
-    GR.forEach(function(line, j){ for (var i = 0; i < 6; i++){ var k = line[i]; if (k !== ".") CP.px(X + i * 2, Y + j * 2, 2, 2, GC[k]); } }); }
+  /* grains: the game's small 6 x 6 seed with its soft brown outline (coop.js GRAIN), 1 px a pixel in the tile's middle, with its shadow */
+  var GR = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GC = {K: "#6b4423", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
+  function grain(c, rw){ var X = c * T + 7, Y = rw * T + 7; CP.px(X + 1, Y + 6, 4, 1, "rgba(59,36,25,.24)");
+    GR.forEach(function(line, j){ for (var i = 0; i < 6; i++){ var k = line[i]; if (k !== ".") CP.px(X + i, Y + j, 1, 1, GC[k]); } }); }
   [[3, 1], [4, 1], [6, 1], [7, 1]].forEach(function(g){ grain(g[0], g[1]); });
-  /* a yarn ball on the column under the coop (coop.js YARN at 2 px) */
-  var YA = ["....KKKK....", "..KKPPPPKK..", ".KPPpPPPPPK.", ".KPpPPPpPHK.", "KPPpPPpPPPPK", "KPPPpPpPPPPK", "KPPPPpPPpPPK", "KPPPpPPpPPPK", ".KPpPPpPPPK.", ".KPPPPPPPPK.", "..KKPPPPKK..", "....KKKK...."], YC = {K: K, P: "#f6968c", p: "#d9644a", H: "#fffcf0"};
-  YA.forEach(function(line, j){ for (var i = 0; i < 12; i++){ var k = line[i]; if (k !== ".") CP.px(T - 1 + i * 3 / 2 | 0, 2 * T + 1 + (j * 3 / 2 | 0), 2, 2, YC[k]); } });
+  /* a yarn ball on the column under the coop (the game's wound yarn ball, ChickPix.yarn, at 1.5 px a pixel) */
+  CP.px(T + 3, 2 * T + 17, 12, 1, "rgba(59,36,25,.22)"); x.drawImage(CP.yarn("#f6968c", 12), T + 1, 2 * T + 1, 18, 18);
   /* the chick pecking her way right */
-  CP.shadow(2 * T + 10, 2 * T - 1, 6, 1); x.drawImage(SP.chick, 2 * T, T - 2);
+  CP.shadow(2 * T + 10, 2 * T - 1, 6, 1); worn(x, SP.chick, 2 * T, T - 2);
   /* Mochi, the orange tabby, side view walking left (coop.js CAT_TOP + CAT_LEGS stepA, mirrored) */
   var CT = ["...KK........KK....KK...", "..KAwK......KPAK..KAPK..", ".KAKK......KAAAAKKAAAAK.", "KAK.......KAAaAAaaAAaAAK", "KAK.......KAAAAAAAAAAAAK",
     "KAK.......KAAEEAAAAEEAAK", ".KAK......KAAEHAAAAEHAAK", "..KAKKKKKKKwAAAwPPwAAAwK", ".KAAaAAaAAKAwwwwwwwwwAK.", "KAAAaAAaAAAKAwwwwwwwAK..",
@@ -599,14 +600,16 @@ function picColor(CP, x){
   CP.px(0, 50, 160, 10, "#e7c76a"); CP.px(0, 50, 160, 1, K); for (var s = 0; s < 14; s++) CP.px((s * 53) % 160, 52 + (s * 7) % 7, 4, 1, s % 2 ? "#c9a446" : "#f3dc8e");
   CP.px(0, 4, 160, 1, "#a8744a"); CP.px(0, 5, 160, 1, "#6b3f25");
   var SK = [".KKKKKKKKKKKKK.", "KAADAADAADAADAK", ".KADAADAADAADK.", "..KAADAADAADK..", "..KDAADAADAAK..", ".KAADAADAADAAK.", "KADAADAADAADAAK", ".KKKKKKKKKKKKK."],
-    YN = ["...KKKK...", "..KAAAAK..", ".KADAAAAK.", "KAADAADAAK", "KADAADAAAK", "KAAADADAAK", "KAADAAADAK", ".KADAAAAK.", "..KAADAK..", "...KKKK..."];
+    YN = function(X, Y, col){ x.drawImage(CP.yarn(col, 10, false, K), X, Y); };   /* the game's wound yarn ball (ChickPix.yarn) */
   function g(rows, X, Y, a, d){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var ch = r[i]; if (ch !== ".") CP.px(X + i, Y + j, 1, 1, ch === "K" ? K : ch === "A" ? a : d); } }); }
   var C = [["#f28434", "#c85e1c"], ["#ffd65c", "#d9a92e"], ["#86b9e0", "#4f86b8"], ["#a9d18e", "#6d9e52"], ["#f6968c", "#d0645a"], ["#c0a8cc", "#8f73a0"]];
   [0, 1, 2, 0, 3, 4, 5, 1].forEach(function(k, i){ g(SK, 3 + i * 20, 6, C[k][0], C[k][1]); });
-  g(YN, 30, 22, C[0][0], C[0][1]); CP.px(33, 24, 1, 1, "#fffcf0"); g(YN, 118, 26, C[2][0], C[2][1]); CP.px(121, 28, 1, 1, "#fffcf0");
+  YN(30, 22, C[0][0]); YN(118, 26, C[2][0]);
   CP.px(102, 20, 4, 4, K); CP.px(103, 21, 2, 2, "#e9b949");
-  g(YN, 72, 20, C[0][0], C[0][1]); CP.px(75, 22, 1, 1, "#fffcf0");
-  CP.shadow(80, 52, 10, 2); x.drawImage(SP.chick, 70, 31);
+  YN(73, 20, C[0][0]);
+  /* the chick under its basket; with a Prize Counter hat it stands a little lower so the hat shows */
+  var PZ = window.ICAPrizes, hat = PZ && PZ.hat && PZ.hat(), dn = hat ? Math.max(0, hat.rows.length - 5) : 0;
+  CP.shadow(80, 52 + dn, 10, 2); worn(x, SP.chick, 70, 31 + dn);
   CP.px(63, 23, 34, 8, "#b0773f"); for (var w = 65; w < 96; w += 3) CP.px(w, 25, 1, 5, "#8a5636"); CP.px(64, 27, 32, 1, "#8a5636");
   CP.px(63, 23, 34, 1, K); CP.px(63, 30, 34, 1, K); CP.px(63, 23, 1, 8, K); CP.px(96, 23, 1, 8, K);
 }
@@ -632,7 +635,7 @@ function picStress(CP, x, c){
   var cx0 = x0 + cw / 2, cx1 = x0 + cw + gap + cw / 2;
   for (var t = .15; t < .8; t += .16){ var ax = Math.round(cx0 + (cx1 - cx0) * t), ay = Math.round(by - 4 - 14 * Math.sin(Math.PI * t)); CP.px(ax, ay, 1, 1, gold); }
   [[-12, 4], [11, 2], [13, 9]].forEach(function(s){ var sx = Math.round(cx1 + s[0]), sy = s[1]; CP.px(sx, sy, 1, 1, gold); CP.px(sx - 1, sy + 1, 3, 1, gold); CP.px(sx, sy + 2, 1, 1, gold); });
-  x.drawImage(SP.wings || SP.chick, Math.round(cx1 - 10), by - 2 - 20);
+  x.drawImage(SP.wings || SP.chick, Math.round(cx1 - 10), by - 2 - 20);   /* no hat here: the picture has no room above her */
 }
 function drawPics(){
   var CP = window.ChickPix; if (!CP) return;
@@ -675,12 +678,12 @@ function home(){
     /* Arcade prizes: the Prize Counter strip (shared/prizes.js fills in the chick, the tickets and the stickers) */
     '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">PRIZE COUNTER</span>'+
       '<span class="pz-ht"><b data-pz-tickets>0</b><small>TICKETS</small><span data-pz-stickers aria-hidden="true"></span></span></span><span class="pz-go" aria-hidden="true">PRIZES ▶</span></a>'+
-    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
+    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
     '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed", "CATCH", "A color shows in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">YOUR LESSONS</span></div>'+
     '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop"})+
-      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html", retro:"color"})+
+      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html#rules", retro:"color"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline"})+
       learnCard("stress","Stress Tap","stress","REcord or reCORD? Tap the strong syllable as the chick lands on it.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+

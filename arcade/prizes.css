@@ -108,6 +108,8 @@
 .pz-tile.locked canvas{filter:grayscale(1);opacity:.6}
 .pz-tile b{font-family:var(--pzvt);font-weight:400;font-size:21px;line-height:1}
 .pz-tile .pz-act{width:100%;min-width:0}
+.pz-own{font-family:var(--pzpx);font-weight:700;font-size:11px;letter-spacing:.04em;color:var(--pzSoft);line-height:1}
+.pz-tile.worn .pz-own{color:var(--pzOn)}
 
 /* how to earn, and the last tickets */
 .pz-how{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:4px 12px}

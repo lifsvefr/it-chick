@@ -13,13 +13,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=204">
-<link rel="stylesheet" href="prizes.css?v=1">
+<link rel="stylesheet" href="prizes.css?v=2">
 <script src="../shared/engine.js?v=204"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=3"></script>
-<script src="../shared/arcadefx.js?v=10"></script>
-<script src="../shared/chickpix.js?v=1"></script>
-<script src="../shared/prizes.js?v=1"></script>
+<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/chickpix.js?v=2"></script>
+<script src="../shared/prizes.js?v=2"></script>
 </head>
 <body>
 <main class="wrap pz" id="app">
@@ -58,11 +58,11 @@
     <div id="music"></div>
   </section>
   <section class="pz-panel" id="p-sticker" role="tabpanel" aria-labelledby="t-sticker" hidden>
-    <p class="pz-note">Wear up to 3 stickers. They show on the Arcade home.</p>
+    <p class="pz-note">Stickers you buy are yours to keep. Wear up to 3 at a time and switch them whenever you like. They show on the Arcade home.</p>
     <div class="pz-tiles" id="stickers"></div>
   </section>
   <section class="pz-panel" id="p-hat" role="tabpanel" aria-labelledby="t-hat" hidden>
-    <p class="pz-note">Your chick wears one hat at a time. It shows here and on the Arcade home.</p>
+    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take it off whenever you like. It shows here, on the Arcade home and in Coop Corners, the Dye Shed and Stress Tap.</p>
     <div class="pz-tiles" id="hats"></div>
   </section>
   <details class="pz-how" id="how">
@@ -159,7 +159,7 @@ function act(it){
   }
   if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'PAUSE' : 'PLAY')+'</button>'; }
   var w = PZ.wearing(), on = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'">'+(on ? 'TAKE OFF' : 'WEAR')+'</button>';
+  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'" aria-label="'+(on ? 'Take off ' : 'Wear ')+esc(it.name)+'">'+(on ? 'TAKE OFF' : 'WEAR')+'</button>';
 }
 function paintMusic(){
   $("music").innerHTML = GROUPS.map(function(g){
@@ -172,7 +172,7 @@ function paintMusic(){
 }
 function paintTiles(box, list){
   box.innerHTML = list.map(function(it){ var w = PZ.wearing(), worn = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+act(it)+'</div>'; }).join("");
+    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+(PZ.owns(it.id) ? '<span class="pz-own">OWNED</span>' : '')+act(it)+'</div>'; }).join("");
   Array.prototype.forEach.call(box.querySelectorAll("canvas[data-item]"), function(c){
     var it = PZ.item(c.getAttribute("data-item"));
     if (it.kind === "hat") PZ.drawChick(c, {hat: it.id}); else PZ.drawItem(c, it.id); });
@@ -207,7 +207,9 @@ document.getElementById("app").addEventListener("click", function(e){
   }
   if ((b = e.target.closest("[data-play]"))){ var pid = b.getAttribute("data-play"); if (player.on && player.id === pid) stop(); else play(pid); focusBack(pid, "play"); return; }
   if ((b = e.target.closest("[data-wear]"))){ var wid = b.getAttribute("data-wear"), w = PZ.wearing();
+    var wit = PZ.item(wid), full = wit.kind === "sticker" && w.stickers.length >= 3 && w.stickers.indexOf(wid) < 0, off = full ? PZ.item(w.stickers[0]).name : "";
     if (w.hat === wid || w.stickers.indexOf(wid) > -1) PZ.unwear(wid); else PZ.wear(wid);
+    if (full) msgFor(wit, "You can wear 3 stickers at a time, so the " + off.toLowerCase() + " came off. It’s still yours.");
     AFX && AFX.sfx("flip"); paintAll(); focusBack(wid, "wear"); return; }
 });
 function focusBack(id, kind){ var el = document.querySelector('[data-'+kind+'="'+id+'"]') || document.querySelector('[data-buy="'+id+'"]'); if (el) el.focus({preventScroll: true}); }

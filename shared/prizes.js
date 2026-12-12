@@ -4,7 +4,7 @@
      sticker pixel stickers for the chick, up to 3 shown on the Arcade home
      hat     one hat for the chick. DATA HOOK ONLY for the games: ICAPrizes.hat() gives {id, name, rows, pal, anchor}
              (rows: one character a pixel, pal: character -> color, anchor: the hat's bottom row sits on the chick's
-             head row 4 of the 20 x 20 ChickPix chick, centered on x = 10). Coop Corners can draw it later.
+             head row 4 of the 20 x 20 ChickPix chick, centered on x = 10). The games draw it with ICAPrizes.dress() / drawWorn().
    Earning (one hook: ArcadeFX.add() in shared/arcadefx.js calls ICAPrizes.earn(boardKey, score, {best}) after every scored run):
      1 ticket for the run + score tickets (score / the game's unit, at most 6) + 2 for a new personal best
      + 5 once a day for the first scored run (DAILY BONUS). After 60 tickets in a day each run gives 1 (no grinding).
@@ -172,6 +172,28 @@ P.unwear = function(id){
 };
 /* the data hook for the games (Coop Corners): the hat the chick wears, or null */
 P.hat = function(){ var id = P.load().wear.hat, it = id && BY[id]; return it ? {id: it.id, name: it.name, rows: it.rows, pal: PAL, anchor: {headRow: 4, centerX: 10}} : null; };
+
+/* the games' hook (Dec 2026): a chick sprite (a 20 x 20 ChickPix canvas, or a mirrored copy) wearing the hat, as a new
+   20 x 26 canvas with the chick at y = 6 (the head tuft taken off under the hat) and the hat's bottom row on the chick's
+   row 4, centered. Draw it 6 chick px higher than the plain sprite (dress.PAD). null when no hat is worn. Cached. */
+var dressed = typeof WeakMap === "function" ? new WeakMap() : null;
+P.dress = function(spr, hatId){
+  var id = hatId !== undefined ? hatId : P.load().wear.hat, it = id && BY[id];
+  if (!it || it.kind !== "hat" || !spr || !spr.width || !root.document) return null;
+  var m = dressed && dressed.get(spr); if (m && m[id]) return m[id];
+  var pad = P.dress.PAD, c = document.createElement("canvas"); c.width = spr.width; c.height = spr.height + pad; var q = c.getContext("2d");
+  q.drawImage(spr, 0, pad); q.clearRect(0, pad, spr.width, 3);
+  var w = 0; it.rows.forEach(function(r){ w = Math.max(w, r.length); });
+  P.sprite(q, it.rows, Math.round(spr.width / 2) - Math.floor(w / 2), pad + 5 - it.rows.length);
+  if (dressed){ if (!m){ m = {}; dressed.set(spr, m); } m[id] = c; }
+  return c;
+};
+P.dress.PAD = 6;
+/* draw a chick sprite at (x, y), s px wide and tall (the plain 20 x 20 size), with the worn hat if there is one */
+P.drawWorn = function(g, spr, x, y, s){
+  s = s || spr.width; var d = P.dress(spr), k = s / spr.width;
+  if (d) g.drawImage(d, x, y - P.dress.PAD * k, s, d.height * k); else g.drawImage(spr, x, y, s, s);
+};
 
 /* ---------- drawing (canvas; nothing here runs unless a page asks) ---------- */
 function CHICK(){ return root.ChickPix && root.ChickPix.CHICK; }
