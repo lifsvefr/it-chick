@@ -170,7 +170,7 @@ ICA.addUnit({
         "`document.cookie = \"visits=1\";` asks the browser to store a cookie called `visits` with the value `1`, for this website. The semicolon `;` ends the instruction, like a period ends a sentence.",
         "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read."
       ]},
-      "In a normal web page, a script sits between two **tags**, `<script>` and `<\/script>`. Tags are labels in angle brackets that tell the browser what each part of a page is: these two say where JavaScript starts and ends. The Blank page’s **JavaScript** tab adds them for you.",
+      "In a normal web page, a script goes between two **tags**, `<script>` and `<\/script>`. Tags are labels in angle brackets that tell the browser what each part of a page is: these two say where JavaScript starts and ends. The Blank page’s **JavaScript** tab adds them for you.",
       {h:"Your turn 1"},
       {lab:"wl-scratch", t:"Web Lab: Blank page"},
       "If your keyboard types curly quotes “ ”, switch them to straight quotes `\"` or the code won’t run.",

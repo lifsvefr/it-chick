@@ -683,7 +683,7 @@ ICA.addUnit({id:"e3u2",
           items:[
             {t:"[駅]{えき}", why:"The place you are asking about is the topic, so it comes first."},
             {t:"は", why:"は marks [駅]{えき} as the topic."},
-            {t:"どこ", why:"The question word sits where the answer will go (ここ, そこ or あそこ)."},
+            {t:"どこ", why:"The question word stands where the answer will go (ここ, そこ or あそこ)."},
             {t:"ですか", why:"です + the question particle か close the sentence."}
           ],
           after:8},
@@ -796,7 +796,7 @@ ICA.addUnit({id:"e3u2",
         {h:"は and が: a gentle first look",
           body:[
             "**Answers to Your turn 2.** (1) なん, before です. (2) なん, before の. (3) なに, before を.",
-            "Japanese has two particles that can sit after the “who” or “what” of a sentence: は and が. Learners worry about them for years, so here is a gentle start, enough for N5. You will add more uses later.",
+            "Japanese has two particles that can come after the “who” or “what” of a sentence: は and が. Learners worry about them for years, so here is a gentle start, enough for N5. You will add more uses later.",
             "**は marks the topic**: something already in the conversation, which you now say something about. **が marks the** [[subject-marker|subject]] when that subject is the new or important information. It is the thing that answers “who?” or “which?”.",
             {h:"Rule 1: a question word as the subject takes が"},
             "A question word is new information by definition, so it can’t be a topic. It takes が, never は:",
@@ -2980,7 +2980,7 @@ ICA.addUnit({id:"e3u2",
           "Answer with はい (yes) or いいえ (no). For questions about nouns, short answers are はい、そうです and いいえ、ちがいます.",
           "Question words such as [何]{なん} (what), だれ (who) and どこ (where) go **exactly where the answer will go**: 「それは[何]{なん}ですか。」「これはペンです。」",
           "Pointing words come in families that start with こ, そ, あ and ど. こ is near me, そ is near you, あ is far from both of us, and ど asks “which?”. So これ is “this one”, それ “that one (near you)”, あれ “that one over there” and どれ “which one?”.",
-          {key:"か makes a question; the question word sits where the answer goes; こ near me, そ near you, あ far, ど which."}
+          {key:"か makes a question; the question word stands where the answer goes; こ near me, そ near you, あ far, ど which."}
         ],
         builder:[
           {table:[
@@ -3328,7 +3328,7 @@ ICA.addUnit({id:"e3u2",
     {id:"dictionary-form", term:"Dictionary form", def:"The plain non-past form of a verb, the one listed in dictionaries. It always ends in a sound from the う column: [書]{か}く, [食]{た}べる, する.", codex:"verb-groups"},
     {id:"question-particle-ka", term:"Question particle か", def:"The particle か at the end of a sentence, which turns a statement into a question without changing the word order: 「[学生]{がくせい}ですか。」", codex:"question-sentences"},
     {id:"sentence-final-particle", term:"Sentence-final particle", def:"A particle at the very end of a sentence that adds a question or a feeling: か (question), ね (checking agreement), よ (telling the listener something new).", codex:"question-sentences"},
-    {id:"question-word", term:"Question word", def:"A word that asks for information, such as [何]{なん} (what), だれ (who), どこ (where), いつ (when), どれ (which one) and いくら (how much). In Japanese it sits where the answer will go.", codex:"question-sentences"},
+    {id:"question-word", term:"Question word", def:"A word that asks for information, such as [何]{なん} (what), だれ (who), どこ (where), いつ (when), どれ (which one) and いくら (how much). In Japanese it goes in the same place as the answer.", codex:"question-sentences"},
     {id:"particle-no", term:"Particle の (joining nouns)", def:"The particle that joins two nouns, the first describing the second: [私]{わたし}の[本]{ほん} (my book), [日本語]{にほんご}の[先生]{せんせい} (a teacher of Japanese).", codex:"japanese-sentence-basics"},
     {id:"ko-so-a-do", term:"こそあど words (ko-so-a-do)", def:"The families of pointing words that start with こ (near the speaker), そ (near the listener), あ (far from both) and ど (the question): これ・それ・あれ・どれ, この・その・あの・どの, ここ・そこ・あそこ・どこ.", codex:"question-sentences"},
     {id:"aru-iru", term:"あります and います (ある, いる)", def:"The two verbs for “there is” and “is (somewhere)”: います (いる) for people and animals, あります (ある) for things, plants, buildings and events. They also say what you have: 「[時間]{じかん}があります。」", codex:"existence-aru-iru"},

@@ -137,7 +137,7 @@ ICA.addUnit({
     ]},
     {id:"e4u13-l1-x5", type:"mcq", q:"Banking supervisors from about 30 jurisdictions agree on capital standards, which more than 100 countries then apply. A critic calls this a democratic problem. What is the best version of the critic’s argument?", options:[
       {t:"Affected publics cannot easily hold the officials to account, and many countries had no seat", ok:true, why:"Right. The rules are made by officials whom affected publics cannot easily see or hold to account. Many countries that apply them had no seat when they were written. This is the accountability critique of government networks, made by Alston and others."},
-      {t:"Banking supervisors are not real government officials, so they have no right to make rules", why:"They are officials; the problem is that their network sits outside normal democratic oversight."},
+      {t:"Banking supervisors are not real government officials, so they have no right to make rules", why:"They are officials; the problem is that their network is outside normal democratic oversight."},
       {t:"Any international rule is illegitimate", why:"Too sweeping. The critique targets how these rules are made and who takes part, not international rules as such."},
       {t:"The standards cannot work because no court enforces them", why:"Compliance is a separate question, and in practice many countries apply the standards. The democratic critique is about voice and accountability."}
     ]},
@@ -1398,7 +1398,7 @@ ICA.addUnit({
      {t:"A plurilateral workaround inside the WTO", ok:true, why:"Right: a plurilateral or minilateral workaround inside a larger organization. Willing members created their own mechanism when the universal one was blocked."},
      {t:"A universal reform adopted by all members of the WTO", why:"Only some members joined it."},
      {t:"A bilateral trade deal", why:"It involves many members, not two."},
-     {t:"A new UN agency", why:"It sits within the WTO framework, not the UN."}]},
+     {t:"A new UN agency", why:"It is part of the WTO framework, not the UN."}]},
 
    /* ---- Lesson 3 ---- */
    {id:"e4u13-q19", lesson:"e4u13-l3", level:1, q:"Why could no country sign the WHO Pandemic Agreement as of November 2026?", options:[

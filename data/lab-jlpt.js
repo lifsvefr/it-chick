@@ -638,7 +638,7 @@ JLAB.mocks.push({
        "q": "あした 友だちが 来るので、きのう へやを そうじして （　　）。",
        "options": ["いきました", "みせました", "ありました", "おきました"],
        "ok": 3,
-       "why": "～て おく is doing something in advance to get ready: \"A friend is coming tomorrow, so I cleaned the room yesterday (in advance).\" ～て ありました describes a state and doesn't sit well with へやを and a time like きのう in a sentence about what I did. ～て いきました and ～て みせました (\"showed\") don't fit getting ready."
+       "why": "～て おく is doing something in advance to get ready: \"A friend is coming tomorrow, so I cleaned the room yesterday (in advance).\" ～て ありました describes a state and doesn't fit well with へやを and a time like きのう in a sentence about what I did. ～て いきました and ～て みせました (\"showed\") don't fit getting ready."
       },
       {
        "id": "n4a-g06",

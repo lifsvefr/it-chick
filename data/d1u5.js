@@ -211,7 +211,7 @@ ICA.addUnit({
       {lead:"Letters in a line of type are lined up on a few invisible lines, like notes on a music staff."},
       {fig:'<svg viewBox="0 0 340 194"><path class="d-soft" d="M8 56 H332 M8 74 H332 M8 106 H332 M8 170 H332" stroke-width="1.5" stroke-dasharray="5 4"/><path class="d-rose" d="M8 150 H332" stroke-width="2.5"/><rect class="d-inkf" x="12" y="74" width="7" height="76"/><rect class="d-inkf" x="58.2" y="74" width="7" height="76"/><rect class="d-inkf" x="19" y="107" width="39.2" height="6.4"/><path class="d-inkf" d="M72 106 L78.6 106 L107.2 150 L100.6 150 Z M100.6 106 L107.2 106 L78.6 150 L72 150 Z"/><path class="d-inkf" fill-rule="evenodd" d="M153.6 128 A19.8 23.3 0 1 0 114 128 A19.8 23.3 0 1 0 153.6 128 Z M147.9 128 A14.1 18.3 0 1 0 119.7 128 A14.1 18.3 0 1 0 147.9 128 Z"/><rect class="d-inkf" x="149.7" y="55.8" width="6.2" height="94.2"/><path class="d-inkf" fill-rule="evenodd" d="M209.8 128 A19.8 23.3 0 1 0 170.2 128 A19.8 23.3 0 1 0 209.8 128 Z M204 128 A14.1 18.3 0 1 0 175.9 128 A14.1 18.3 0 1 0 204 128 Z"/><rect class="d-inkf" x="168" y="106" width="6.2" height="63.8"/><text class="s" x="332" y="51" text-anchor="end">ascender line</text><text class="s" x="332" y="69" text-anchor="end">cap height</text><text class="s" x="332" y="101" text-anchor="end">x-height</text><text x="332" y="144" text-anchor="end" font-weight="bold">baseline</text><text class="s" x="332" y="186" text-anchor="end">descender line</text></svg>', alt:"The letters H, x, d and p drawn large on five lines. The H reaches the cap height line. The x reaches the lower x-height line. The d rises above the cap height to the ascender line. The p drops below the bold baseline to the descender line.", cap:"The five lines of a line of type. The baseline is drawn in bold."},
       {list:[
-        "**[[type-baseline|Baseline]]:** the line the letters sit on.",
+        "**[[type-baseline|Baseline]]:** the line the letters stand on.",
         "**[[x-height]]:** the height of small letters with no parts going up or down, such as x, o and a. It is named after the letter x.",
         "**[[cap-height|Cap height]]:** the height of capital letters, such as H.",
         "**[[ascender]]:** the part of a small letter that rises above the x-height, as in b, d, h and k. Ascenders are often a little taller than capitals.",
@@ -284,7 +284,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {fig:'<svg viewBox="0 0 340 200"><path class="d-soft" d="M10 30 H330 M10 44 H330 M10 74 H330 M10 104 H330 M10 124 H330" stroke-width="1.2"/><path class="d-rose" d="M10 104 H330" stroke-width="2"/><rect class="d-inkf" x="18" y="44" width="7.8" height="60"/><rect class="d-inkf" x="52.2" y="44" width="7.8" height="60"/><rect class="d-inkf" x="25.8" y="69.5" width="26.4" height="6.6"/><path class="d-inkf" fill-rule="evenodd" d="M89 89 A13.5 15.9 0 1 0 62 89 A13.5 15.9 0 1 0 89 89 Z M85.1 89 A9.6 12.5 0 1 0 65.9 89 A9.6 12.5 0 1 0 85.1 89 Z"/><path class="d-inkf" fill-rule="evenodd" d="M124.5 89 A13.5 15.9 0 1 0 97.5 89 A13.5 15.9 0 1 0 124.5 89 Z M120.6 89 A9.6 12.5 0 1 0 101.4 89 A9.6 12.5 0 1 0 120.6 89 Z"/><rect class="d-inkf" x="96" y="51.5" width="4.2" height="52.5"/><path class="d-inkf" fill-rule="evenodd" d="M162.5 89 A13.5 15.9 0 1 0 135.5 89 A13.5 15.9 0 1 0 162.5 89 Z M158.6 89 A9.6 12.5 0 1 0 139.4 89 A9.6 12.5 0 1 0 158.6 89 Z"/><rect class="d-inkf" x="134" y="51.5" width="4.2" height="52.5"/><path class="d-ink" d="M174 74 L186 104 M198 74 L182 116 C178 124 172 124 168 122" stroke-width="5" stroke-linecap="round" fill="none"/><path class="d-lup" d="M74 132 L76 92 M152 132 L150 62 M178 150 L176 118 M290 92 L316 104" stroke-width="1.5"/><text class="s" x="62" y="148">counter</text><text class="s" x="132" y="148">ascender</text><text class="s" x="176" y="166">descender</text><text class="s" x="236" y="82">x-height</text><text class="s" x="236" y="98">baseline</text><text class="s" x="10" y="190">Model: “Hobby” on five guidelines, with labels</text></svg>', alt:"The word Hobby drawn on five guidelines, with the baseline in color. Labels with thin lines point to the counter of the o, the ascender of a b, the descender of the y, the x-height line and the baseline.", cap:"Model answer to Your turn 2: a labeled word on guidelines."},
       "**What to notice in Your turn 2.** In the second version, the higher x-height makes the words look bigger, even though the capitals and the total height didn’t change. You have just made a typeface with a larger x-height. Many typefaces designed for screens and signs do the same thing to stay clear at small sizes.",
-      "If your letters wandered above or below the lines, that’s normal for handwriting. Type designers spend a lot of time making every letter sit on the same lines."
+      "If your letters wandered above or below the lines, that’s normal for handwriting. Type designers spend a lot of time making every letter line up with the same lines."
     ]},
     {h:"Same size, different size", body:[
       {h:"Your turn 3"},
@@ -318,7 +318,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l2-x1", after:0, type:"match", q:"Match each line to what it measures.", pairs:[
-      ["Baseline","The line that letters sit on","Almost every letter sits on it."],
+      ["Baseline","The line that letters stand on","Almost every letter stands on it."],
       ["x-height","The height of small letters like x and o","It is named after the letter x."],
       ["Cap height","The height of capital letters like H","Cap means capital."],
       ["Descender line","How far g, p and y drop below","Descenders go down below the baseline."]
@@ -350,7 +350,7 @@ ICA.addUnit({
       " ",
       {t:"The bowl is a curve that goes around a space.", flag:false, why:"True: b, d, o and p have bowls."},
       " ",
-      {t:"The baseline is the top of the small letters.", flag:true, why:"That is the x-height. The baseline is the line letters sit on."},
+      {t:"The baseline is the top of the small letters.", flag:true, why:"That is the x-height. The baseline is the line letters stand on."},
       " ",
       {t:"Descenders drop below the baseline.", flag:false, why:"True: as in g, p and y."}
     ]},
@@ -2192,7 +2192,7 @@ ICA.addUnit({
     summary:"The names of the lines and parts of letters, and how they explain why typefaces look and work differently.",
     levels:{
      starter:[
-      "Letters line up on invisible lines. The **baseline** is the line they sit on. The **x-height** is the height of small letters like x and o. The **cap height** is the height of capitals. **Ascenders** rise above the x-height (b, d, h); **descenders** drop below the baseline (g, p, y).",
+      "Letters line up on invisible lines. The **baseline** is the line they stand on. The **x-height** is the height of small letters like x and o. The **cap height** is the height of capitals. **Ascenders** rise above the x-height (b, d, h); **descenders** drop below the baseline (g, p, y).",
       "Inside letters: a **stem** is the main upright stroke; a **bowl** is a curve around a space; the **counter** is the space itself. The **aperture** is the opening of a partly closed letter such as c or e. **Serifs** are the small strokes at the ends of main strokes.",
       {key:"The x-height decides how big text looks, more than the size number does."}
      ],
@@ -2398,7 +2398,7 @@ ICA.addUnit({
    {id:"italic-type", term:"Italic", def:"Slanted letters with their own shapes based on quick handwriting, used with upright type for emphasis and titles. First cut in Venice in 1501.", codex:"type-and-fonts"},
    {id:"oblique-type", term:"Oblique", def:"Upright letters simply slanted, keeping the same shapes. Common in sans serif families instead of a true italic.", codex:"type-and-fonts"},
    {id:"type-width", term:"Width (of type)", def:"How narrow or wide the letters of a family are, from condensed (narrow) to extended (wide).", codex:"type-and-fonts"},
-   {id:"type-baseline", term:"Baseline", def:"The invisible line that letters sit on. Descenders such as the tail of p drop below it.", codex:"letter-anatomy"},
+   {id:"type-baseline", term:"Baseline", def:"The invisible line that letters stand on. Descenders such as the tail of p drop below it.", codex:"letter-anatomy"},
    {id:"x-height", term:"x-height", def:"The height of small letters with no parts going up or down, such as x, o and a. A larger x-height makes text look bigger.", codex:"letter-anatomy"},
    {id:"cap-height", term:"Cap height", def:"The height of the capital letters, such as H, measured from the baseline.", codex:"letter-anatomy"},
    {id:"ascender", term:"Ascender", def:"The part of a small letter that rises above the x-height, as in b, d, h and k.", codex:"letter-anatomy"},
@@ -2502,7 +2502,7 @@ ICA.addUnit({
      {t:"g", ok:true, why:"Its tail drops below the baseline."},
      {t:"h", why:"h has an ascender."},
      {t:"x", why:"x stays between baseline and x-height."},
-     {t:"T", why:"Capitals sit on the baseline and reach the cap height."}
+     {t:"T", why:"Capitals stand on the baseline and reach the cap height."}
    ]},
    {id:"d1u5-q09", lesson:"d1u5-l2", level:2, q:"Why can a typeface with a large x-height stay clear at small sizes?", options:[
      {t:"Its capitals are smaller", why:"The capitals aren’t the point; the small letters are."},

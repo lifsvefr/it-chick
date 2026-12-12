@@ -5119,7 +5119,7 @@ ICA.addUnit({
     "pro": [
      {
       "list": [
-       "**One screen online.** Run the slide show in a window and share only that window, while notes sit elsewhere: PowerPoint’s **Set Up Slide Show → Browsed by an individual (window)**, Keynote’s **Play → In Window** (older versions: **Play Slideshow in Window**), or LibreOffice’s windowed modes. Never share the presenter view itself.",
+       "**One screen online.** Run the slide show in a window and share only that window, while your notes stay somewhere else: PowerPoint’s **Set Up Slide Show → Browsed by an individual (window)**, Keynote’s **Play → In Window** (older versions: **Play Slideshow in Window**), or LibreOffice’s windowed modes. Never share the presenter view itself.",
        "**Useful keys.** Number + Enter jumps to a slide (PowerPoint, Google Slides, Impress, Keynote); B blanks the screen in PowerPoint, Google Slides and Impress; in Keynote, press ? during a show to see its keys; Esc ends the show.",
        "**Mirroring vs extending.** If your computer mirrors its display, both screens show the same image and presenter view can’t separate them. Set the second display to extend (Windows 11: [[kbd:Win]] + [[kbd:P]] → Extend; macOS: **System Settings → Displays**, **Use as: Extended display**; ChromeOS: **Settings → Device → Displays**, clear **Mirror Built-in display**). If in doubt, mirror and keep printed notes.",
        "**Changing interfaces.** Presenter view layouts change between versions and updates. If a button has moved, look for the same functions (notes, timer, next slide, black screen, slide overview); they rarely disappear.",

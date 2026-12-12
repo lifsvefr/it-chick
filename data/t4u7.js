@@ -633,7 +633,7 @@ ICA.addUnit({
       " ",
       {t:"The first author, a former community health worker, kept a reflexive journal throughout.", flag:false, why:"Reporting positionality and reflexive practice supports trustworthiness."},
       " ",
-      {t:"Saturation was reached.", flag:true, why:"Claimed without saying how it was judged, and saturation sits awkwardly with reflexive TA. Explain the sample and stopping decision instead."},
+      {t:"Saturation was reached.", flag:true, why:"Claimed without saying how it was judged, and saturation fits awkwardly with reflexive TA. Explain the sample and stopping decision instead."},
       " ",
       {t:"We describe the clinic, its staff and patients in detail so readers can judge relevance to their own settings.", flag:false, why:"Thick description supporting transferability."}
     ]},

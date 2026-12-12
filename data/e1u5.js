@@ -60,7 +60,7 @@ ICA.addUnit({
       {table:[["Kind","What it is","Examples"],["[[wago|和語]] (*wago*)","Native Japanese words, usually read with kun readings or written in kana","[調]{しら}べる、[増]{ふ}える、[述]{の}べる、ため"],["[[kango|漢語]] (*kango*)","Words of Chinese origin, usually two or more kanji read with on readings","[調査]{ちょうさ}、[増加]{ぞうか}、[分析]{ぶんせき}、[結果]{けっか}"],["[[gairaigo|外来語]] (*gairaigo*)","Loanwords from other languages, mostly written in katakana","データ、アンケート、インタビュー"]]},
       "Here is one sentence that uses all three:",
       {ex:"[本研究]{ほんけんきゅう}では、[留学生]{りゅうがくせい}の[食生活]{しょくせいかつ}を[明]{あき}らかにするため、アンケートのデータを[分析]{ぶんせき}した。\n\n漢語: 本研究、留学生、食生活、分析\n和語: 明らかにする、ため\n外来語: アンケート、データ", label:"One sentence, three kinds of words"},
-      "Academic writing leans on 漢語, because they are compact and precise. But notice that the formal 和語 明らかにする sits naturally in the middle of this academic sentence. Lesson 4 explains why 和語 are not “wrong” in academic writing."
+      "Academic writing leans on 漢語, because they are compact and precise. But notice that the formal 和語 明らかにする fits naturally in the middle of this academic sentence. Lesson 4 explains why 和語 are not “wrong” in academic writing."
     ]},
     {h:"Reading kanji: furigana and yomigana", body:[
       "[[furigana|Furigana]] (振り仮名) are small kana printed next to kanji to show how to read them. In horizontal text they are printed above the kanji, like this: [考察]{こうさつ}. [[yomigana|Yomigana]] (読み仮名) is the general word for a reading written in kana, wherever it appears, for example in brackets after a word or in a name field on a form: 氏名（よみがな）.",
@@ -958,7 +958,7 @@ ICA.addUnit({
      starter:[
       "**Hedging** means showing exactly how strongly you claim something. In Japanese it happens mostly at the end of the sentence.",
       "**断定** (*dantei*) states something as fact: ～である, ～している. Use it for established facts and for what your own data show: 回答者の約7割が…と答えた.",
-      "**推量** (*suiryō*) presents a guess: ～であろう, ～と推測される. Between them sit judgments based on reasons: ～といえる, ～と考えられる. And ～可能性がある marks a possibility.",
+      "**推量** (*suiryō*) presents a guess: ～であろう, ～と推測される. Between them come judgments based on reasons: ～といえる, ～と考えられる. And ～可能性がある marks a possibility.",
       "Match the ending to the evidence. Data → fact. Interpretation → ～と考えられる or ～といえる. Untested cause → ～可能性がある.",
       "Hedging is not weakness. Careful endings show that you know the limits of your evidence, which is what readers trust. The aim is the right strength for each claim: not too strong, and not so soft that the reader can’t tell what you claim.",
       "In reports, the personal ending ～と思う is usually replaced: by ～と考える for your own argued view, or ～と考えられる for an interpretation.",
@@ -1024,7 +1024,7 @@ ICA.addUnit({
      {t:"データ", why:"A 外来語: a loanword written in katakana."},
      {t:"明らかにする", why:"A 和語 expression (あきらか + にする), formal but native."}]},
    {id:"e1u5-q04", lesson:"e1u5-l1", level:1, q:"What are furigana?", options:[
-     {t:"Small kana printed next to kanji to show how they are read", ok:true, why:"In horizontal text they sit above the kanji."},
+     {t:"Small kana printed next to kanji to show how they are read", ok:true, why:"In horizontal text they appear above the kanji."},
      {t:"Kanji that are written in a simplified form", why:"That describes simplified characters, not furigana."},
      {t:"The katakana used for loanwords", why:"Katakana spell loanwords; furigana show readings of kanji."},
      {t:"Notes in the margin of a 論文", why:"Margin notes are not furigana. Furigana show readings."}]},

@@ -277,7 +277,7 @@ ICA.addUnit({
       "A mouse pointer is one pixel wide. A fingertip is much bigger, and it covers what it touches. So buttons on touch screens need room.",
       {table:[["Guideline","Minimum size"],["WCAG 2.2, 2.5.8 Target Size (Minimum), level AA","24 × 24 CSS px, or enough space around a smaller target"],["WCAG 2.2, 2.5.5 Target Size (Enhanced), level AAA","44 × 44 CSS px"],["Apple Human Interface Guidelines (iPhone)","44 × 44 pt by default"],["Android accessibility help (Material)","48 × 48 dp, with about 8 dp between targets"]]},
       "Points (pt) on Apple devices and dp on Android work like CSS pixels: they are about the same size to the eye on every screen. WCAG is the standard that many accessibility laws point to. The platform numbers are what most app designers aim for.",
-      "The **[[target-size|target]]** can be bigger than what you see. A small icon can sit inside an invisible 48 × 48 tap area. And space between targets matters as much as size: two small buttons with no gap invite wrong taps.",
+      "The **[[target-size|target]]** can be bigger than what you see. A small icon can be inside an invisible 48 × 48 tap area. And space between targets matters as much as size: two small buttons with no gap invite wrong taps.",
       "There is also a law of movement behind this. In 1954 the psychologist Paul Fitts showed that the time to reach a target depends on its **distance** and its **size**: big, close targets are quicker to hit. This is called **[[fitts-law|Fitts’s law]]**. It is why the main button is large and near the thumb, and why a dangerous button should not be right next to it."
     ]},
     {h:"A clear Reserve button", body:[
@@ -657,10 +657,10 @@ ICA.addUnit({
       {t:"A", why:"“Details” doesn’t say details of what, and there is no way back."},
       {t:"B", ok:true, why:"A clear title and a back arrow answer both questions."}
     ]},
-    {id:"d1u12-l12-x2", after:1, type:"mcq", q:"A recipe website has hundreds of pages in sections and subsections, such as Baking, then Bread, then Flatbreads. What helps people see where a page sits and jump back up a level?", options:[
+    {id:"d1u12-l12-x2", after:1, type:"mcq", q:"A recipe website has hundreds of pages in sections and subsections, such as Baking, then Bread, then Flatbreads. What helps people see where a page is in the site and jump back up a level?", options:[
       {t:"Breadcrumbs, such as “Home › Baking › Bread”", ok:true, why:"They show the path, and each step is a link."},
       {t:"A tab bar with one tab for every section", why:"A tab bar holds three to five main sections, not hundreds."},
-      {t:"A ☰ menu and nothing else on the page", why:"It hides the sections and doesn’t show where the page sits."},
+      {t:"A ☰ menu and nothing else on the page", why:"It hides the sections and doesn’t show where the page is in the site."},
       {t:"A bigger logo at the top of every page", why:"A logo may lead home, but it doesn’t show the path."}
     ]},
     {id:"d1u12-l12-x3", after:4, type:"mcq", q:"In a gym app, the tab for class bookings is called “Hub”. In a test, three of five people can’t find their bookings. What is the best fix?", options:[
@@ -929,7 +929,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Top bar: 0–96 px, with “Book a table” at Y 56 and a white Arrow left at X 16, Y 54 (below the status bar).\nPhoto: X 20, Y 112, 350 × 150.\nName: Y 278. Information line: Y 308, #555555.\nCancel: moved up under the information line as a quiet text link, renamed “Not now” because nothing is booked yet, Y 352, #1F5F5B. In the lab it is just words; the handoff note asks for a tap area about 44 px tall around them (lesson 12).\nDetails: three rows from Y 560 to 680.\nReserve: pill X 20, Y 744, 350 × 56, #1F5F5B, white words. Its bottom edge is at 800, leaving 44 px below it.", label:"Model answer to Your turn 2"},
-      "The model moves Cancel well away from Reserve. In lesson 2, Back sat under Reserve with a 12-px gap, which is common for a harmless choice; a thumb that slips while reaching for the bottom of the screen is the reason to keep Cancel elsewhere. Some designers would leave only the back arrow at the top and remove Cancel; that is fine too. The point is that the most used action is the easiest to reach, and the risky one is the hardest to hit by accident."
+      "The model moves Cancel well away from Reserve. In lesson 2, Back was under Reserve with a 12-px gap, which is common for a harmless choice; a thumb that slips while reaching for the bottom of the screen is the reason to keep Cancel elsewhere. Some designers would leave only the back arrow at the top and remove Cancel; that is fine too. The point is that the most used action is the easiest to reach, and the risky one is the hardest to hit by accident."
     ]},
     {h:"Plan navigation for both", body:[
       {h:"Your turn 3"},
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l7-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a button family from tokens",
        prompt:"Make three button variants for the booking screen (primary, secondary and text) using only the tokens in the brief. Then save.",
-       text:"**A button family from tokens.**\n\nLantern Noodle Bar is starting a small design system. Use **only** these tokens:\n\n- color-primary **#1F5F5B** · color-on-primary **#FFFFFF** · color-secondary-bg **#E7F2F1**\n- color-text **#222222** · color-text-muted **#555555**\n- spacing: **8, 16, 24, 32** px · button height **52** (large) or **44** (small)\n\nThe screen needs three buttons. Make sure **Grid** is on.\n\n1. **Make room first.** Reserve sits near the bottom, so there is no room under it for a second button. Drag the Reserve pill up until its **Y** is 600; its word moves with it. (Typing **Y** 600 for the pill works too: its word moves with it, to Y 615.)\n2. **Primary:** “Reserve table”. Select the Reserve pill: **Fill** #1F5F5B, **Height** 52. Its words: white, **Weight** 600, **Size** 17.\n3. **Secondary:** “Add a note”. Select the Reserve pill and tap **⧉ Duplicate in place**, so that the shape, width and corners match. Type **Y** 668 for the copy (16 px below Reserve) and give it **Fill** #E7F2F1. The copy has no words: tap **＋ Text**, type “Add a note”, and set X 20, **Width** 350, **Alignment** Center, Y 683, #1F5F5B, Weight 600, Size 17.\n4. **Text button:** select the word Cancel. Make it #1F5F5B, Weight 600, Size 16, and type Y 755. The empty space around it, from Y 744 to 788, is its tap area.\n5. Use only 8, 16, 24 or 32 px for the gaps between the buttons.\n6. Make the information line color-text-muted. Check that every label shows ✓. Save.",
+       text:"**A button family from tokens.**\n\nLantern Noodle Bar is starting a small design system. Use **only** these tokens:\n\n- color-primary **#1F5F5B** · color-on-primary **#FFFFFF** · color-secondary-bg **#E7F2F1**\n- color-text **#222222** · color-text-muted **#555555**\n- spacing: **8, 16, 24, 32** px · button height **52** (large) or **44** (small)\n\nThe screen needs three buttons. Make sure **Grid** is on.\n\n1. **Make room first.** Reserve is near the bottom, so there is no room under it for a second button. Drag the Reserve pill up until its **Y** is 600; its word moves with it. (Typing **Y** 600 for the pill works too: its word moves with it, to Y 615.)\n2. **Primary:** “Reserve table”. Select the Reserve pill: **Fill** #1F5F5B, **Height** 52. Its words: white, **Weight** 600, **Size** 17.\n3. **Secondary:** “Add a note”. Select the Reserve pill and tap **⧉ Duplicate in place**, so that the shape, width and corners match. Type **Y** 668 for the copy (16 px below Reserve) and give it **Fill** #E7F2F1. The copy has no words: tap **＋ Text**, type “Add a note”, and set X 20, **Width** 350, **Alignment** Center, Y 683, #1F5F5B, Weight 600, Size 17.\n4. **Text button:** select the word Cancel. Make it #1F5F5B, Weight 600, Size 16, and type Y 755. The empty space around it, from Y 744 to 788, is its tap area.\n5. Use only 8, 16, 24 or 32 px for the gaps between the buttons.\n6. Make the information line color-text-muted. Check that every label shows ✓. Save.",
        rubric:["There are three clearly different button levels","The primary and secondary buttons have the same width and corners","Every color on the buttons is one of the tokens","The gaps between buttons are 8, 16, 24 or 32 px","Every label shows ✓ for contrast","I saved a version"]},
       "A model is at the start of the next part."
     ]},
@@ -2181,7 +2181,7 @@ ICA.addUnit({
      {t:"Hide words that don’t fit", why:"Cut-off words fail people."},
      {t:"Nothing; large text is rare and can be ignored by most designers", why:"Many people use it, and WCAG 1.4.4 asks for it."}
    ]},
-   {id:"d1u12-cp11", lesson:"d1u12-l11", level:2, q:"Your final booking screen has Reserve as a big dark button, but a large red badge still sits on the photo. What should you check first?", options:[
+   {id:"d1u12-cp11", lesson:"d1u12-l11", level:2, q:"Your final booking screen has Reserve as a big dark button, but a large red badge is still on the photo. What should you check first?", options:[
      {t:"The squint test: does Reserve still stand out most?", ok:true, why:"The badge may still compete with the main action."},
      {t:"Whether the badge could be even bigger", why:"That makes the competition worse."},
      {t:"Whether the photo uses enough colors", why:"More color adds noise."},
@@ -2300,7 +2300,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "On a phone, many people use one thumb. The lower middle of the screen is easy to reach; the top corners are hard. Put the main action low, and risky actions away from it.",
-      "On a desktop, a mouse is exact and there is more space, so navigation can sit in a side panel and show every section.",
+      "On a desktop, a mouse is exact and there is more space, so navigation can go in a side panel and show every section.",
       {key:"Main actions where thumbs reach; nothing important only in a hover or a gesture."}
      ],
      builder:[
@@ -2580,7 +2580,7 @@ ICA.addUnit({
      {t:"Remove the button until the form is complete", why:"Then people can’t find how to finish."},
      {t:"Add a sound when it is tapped", why:"A sound doesn’t explain what is missing."}
    ]},
-   {id:"d1u12-q12", lesson:"d1u12-l2", level:2, q:"Two small icon buttons, Delete and Edit, sit edge to edge, each 20 × 20 px. What helps most?", options:[
+   {id:"d1u12-q12", lesson:"d1u12-l2", level:2, q:"Two small icon buttons, Delete and Edit, touch edge to edge, each 20 × 20 px. What helps most?", options:[
      {t:"Bigger tap areas with space between them", ok:true, why:"Size and spacing both prevent wrong taps."},
      {t:"Different colors for the two icons", why:"Color doesn’t make them easier to hit."},
      {t:"Smaller icons, so that more of them fit in the same row", why:"Smaller targets cause more wrong taps."},
@@ -2716,7 +2716,7 @@ ICA.addUnit({
      {t:"Only a back arrow", why:"Desktop users need to see the sections."},
      {t:"No navigation", why:"People need to know where they can go."}
    ]},
-   {id:"d1u12-q28", lesson:"d1u12-l5", level:2, q:"A button sits right on the bottom edge of an iPhone screen, under the home indicator. What is the problem?", options:[
+   {id:"d1u12-q28", lesson:"d1u12-l5", level:2, q:"A button is right on the bottom edge of an iPhone screen, under the home indicator. What is the problem?", options:[
      {t:"It is outside the safe area", ok:true, why:"The home indicator covers that strip; keep controls above it."},
      {t:"It is too easy to reach", why:"The problem is the system bar, not reach."},
      {t:"Buttons can’t be dark", why:"Color is not the issue."},

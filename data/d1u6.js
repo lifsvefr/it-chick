@@ -291,7 +291,7 @@ ICA.addUnit({
     {h:"What leading is", body:[
       {lead:"The space between lines decides whether a paragraph feels calm or crowded."},
       "Designers call it **[[leading|leading]]** (it rhymes with “heading”). The name comes from metal type: printers put thin strips of lead between the rows of letters. Apps call it **line spacing** or **line height**.",
-      "Leading is measured from one **baseline** to the next. The **[[type-baseline|baseline]]** is the invisible line that letters sit on. So it includes the letters themselves, not only the gap.",
+      "Leading is measured from one **baseline** to the next. The **[[type-baseline|baseline]]** is the invisible line that letters stand on. So it includes the letters themselves, not only the gap.",
       {fig:'<svg viewBox="0 0 340 176"><path class="d-soft" d="M20 52 H320 M20 98 H320 M20 144 H320" stroke-width="1.5" stroke-dasharray="5 4"/><text x="24" y="52">Leading is measured from one</text><text x="24" y="98">baseline to the next, so it</text><text x="24" y="144">includes the letters as well.</text><path class="d-ink" d="M300 52 V98" stroke-width="2"/><path class="d-ink" d="M294 52 H306 M294 98 H306" stroke-width="2"/><text class="s" x="296" y="80" text-anchor="end">leading</text><text class="s" x="24" y="166">dashed lines: baselines</text></svg>', alt:"Three lines of text with a dashed baseline under each. A bracket on the right spans from one baseline to the next and is labeled leading.", cap:"Leading runs from baseline to baseline."},
       "Designers write size and leading together: **10/13**, said “ten on thirteen”, means 10-point type with 13 points from baseline to baseline. Many apps show the same idea as a multiple: 13 ÷ 10 = 1.3."
     ]},
@@ -624,7 +624,7 @@ ICA.addUnit({
     ]},
     {h:"When to track", body:[
       {table:[["Text","Tracking"],["Body text in lowercase","Leave it at 0. The type designer already spaced it for reading."],["Capitals and small capitals","Add a little: Butterick suggests 5–12% (+50 to +120)."],["Very small text, such as a 7–8 pt label","A little positive tracking can help."],["Big headlines","Often a little negative (−10 to −30), because big type looks loose."],["Connected scripts such as Arabic and Devanagari","Don’t track. It breaks the joins between letters (lessons 10 and 11)."]]},
-      "Capitals need extra space because they were designed to sit next to lowercase letters. When a whole word is in capitals, they crowd each other.",
+      "Capitals need extra space because they were designed to be used next to lowercase letters. When a whole word is in capitals, they crowd each other.",
       {fig:'<svg viewBox="0 0 340 136"><text x="10" y="22" font-weight="bold">Tracking 0</text><text transform="translate(10 60) scale(1.8)" font-weight="bold">OPEN DAILY</text><text x="10" y="90" font-weight="bold">Tracking +120</text><text transform="translate(10 126) scale(1.8)" font-weight="bold" letter-spacing="1.6">OPEN DAILY</text></svg>', alt:"The words OPEN DAILY in bold capitals, twice. The first version is tracked at 0 and looks crowded. The second is tracked at plus 120 and looks clear and even.", cap:"Capitals with no tracking, and with a little tracking."},
       {warn:"Don’t track lowercase body text to make it fill a line or a box. Wide tracking makes words fall apart and slows reading. Change the wording or the box instead."}
     ]},
@@ -982,7 +982,7 @@ ICA.addUnit({
       "Many news sites give the byline and the caption the same style, because both are “small notes”. That keeps the number of styles low. If two levels looked almost the same in your example, ask whether that was on purpose."
     ]},
     {h:"Space shows structure", body:[
-      "Space is one of the strongest hierarchy tools, and the cheapest. The [[proximity-principle|proximity principle]] from Unit 3 applies to headings: a heading belongs to the text **below** it, so it should sit closer to that text than to the text above.",
+      "Space is one of the strongest hierarchy tools, and the cheapest. The [[proximity-principle|proximity principle]] from Unit 3 applies to headings: a heading belongs to the text **below** it, so it should be closer to that text than to the text above.",
       {fig:'<svg viewBox="0 0 340 176"><rect class="d-softf" x="10" y="12" width="140" height="5"/><rect class="d-softf" x="10" y="22" width="120" height="5"/><rect class="d-inkf" x="10" y="54" width="80" height="8"/><rect class="d-softf" x="10" y="90" width="140" height="5"/><rect class="d-softf" x="10" y="100" width="130" height="5"/><rect class="d-softf" x="190" y="12" width="140" height="5"/><rect class="d-softf" x="190" y="22" width="120" height="5"/><rect class="d-inkf" x="190" y="62" width="80" height="8"/><rect class="d-softf" x="190" y="78" width="140" height="5"/><rect class="d-softf" x="190" y="88" width="130" height="5"/><text x="80" y="140" text-anchor="middle" font-weight="bold">Floating heading</text><text class="s" x="80" y="158" text-anchor="middle">same above and below</text><text x="260" y="140" text-anchor="middle" font-weight="bold">Attached heading</text><text class="s" x="260" y="158" text-anchor="middle">more above, less below</text></svg>', alt:"Two sketches of a heading between two paragraphs. On the left, the heading has equal space above and below, so it floats between them. On the right, the heading has a large space above and a small space below, so it clearly belongs to the paragraph under it.", cap:"Put more space above a heading than below it."},
       "A simple way to plan it: if body text has a line height of 1.5, put about two lines of space above a subheading and about half a line below it. Use the same spacing for every heading of the same level."
     ]},
@@ -1162,8 +1162,8 @@ ICA.addUnit({
         "A **[[block-quote|block quote]]** sets a long quotation apart as its own paragraph, usually indented or with a thin line beside it. It doesn’t need quotation marks, because the setting already shows it is a quote.",
         "A **[[pull-quote|pull quote]]** repeats a short, striking line from the article in large type, to catch the eye. It is display type, not a new quote, so take it word for word from the text."
       ]},
-      "In big quotes, **[[hanging-punctuation|hanging punctuation]]** helps: the opening quotation mark sits outside the text edge, so the letters line up with the text above and below.",
-      {fig:'<svg viewBox="0 0 340 128"><path class="d-rose" d="M30 8 V112 M200 8 V112" stroke-width="1.5" stroke-dasharray="3 3"/><text transform="translate(30 40) scale(1.6)">“People come</text><text transform="translate(30 68) scale(1.6)">for a tool.”</text><text x="30" y="98" class="s">quote mark inside: letters</text><text x="30" y="112" class="s">don’t line up</text><text transform="translate(190 40) scale(1.6)">“People come</text><text transform="translate(200 68) scale(1.6)">for a tool.”</text><text x="200" y="98" class="s">quote mark hangs: the</text><text x="200" y="112" class="s">letters line up</text></svg>', alt:"The quote People come for a tool, twice, with a dashed line showing the text edge. On the left, the opening quote mark starts at the edge, so the P sits to the right of the f below it. On the right, the quote mark hangs outside the edge, so the P and the f line up.", cap:"Hanging punctuation in a pull quote."}
+      "In big quotes, **[[hanging-punctuation|hanging punctuation]]** helps: the opening quotation mark is placed outside the text edge, so the letters line up with the text above and below.",
+      {fig:'<svg viewBox="0 0 340 128"><path class="d-rose" d="M30 8 V112 M200 8 V112" stroke-width="1.5" stroke-dasharray="3 3"/><text transform="translate(30 40) scale(1.6)">“People come</text><text transform="translate(30 68) scale(1.6)">for a tool.”</text><text x="30" y="98" class="s">quote mark inside: letters</text><text x="30" y="112" class="s">don’t line up</text><text transform="translate(190 40) scale(1.6)">“People come</text><text transform="translate(200 68) scale(1.6)">for a tool.”</text><text x="200" y="98" class="s">quote mark hangs: the</text><text x="200" y="112" class="s">letters line up</text></svg>', alt:"The quote People come for a tool, twice, with a dashed line showing the text edge. On the left, the opening quote mark starts at the edge, so the P is to the right of the f below it. On the right, the quote mark hangs outside the edge, so the P and the f line up.", cap:"Hanging punctuation in a pull quote."}
     ]},
     {h:"Numbers", body:[
       "Fonts often have more than one style of digits:",
@@ -1173,7 +1173,7 @@ ICA.addUnit({
         "**[[tabular-figures|Tabular figures]]** all have the same width, so columns of numbers line up. **Proportional figures** have different widths; they look better in sentences."
       ]},
       {fig:'<svg viewBox="0 0 340 128"><text x="10" y="18" font-weight="bold">Proportional</text><text x="20" y="44">111.10</text><text x="20" y="66">808.85</text><text x="20" y="88">47.15</text><text x="180" y="18" font-weight="bold">Tabular, flush right</text><text x="300" y="44" text-anchor="end" font-family="mono">111.10</text><text x="300" y="66" text-anchor="end" font-family="mono">808.85</text><text x="300" y="88" text-anchor="end" font-family="mono">47.15</text><text class="s" x="10" y="118">ragged decimal points</text><text class="s" x="180" y="118">digits and points line up</text></svg>', alt:"Two columns of three prices. On the left, proportional digits set flush left: the decimal points don’t line up. On the right, equal-width digits set flush right: digits and decimal points line up.", cap:"Numbers in a column: same-width digits, set flush right."},
-      "Set numbers in a column **flush right**, or on the decimal point, so ones sit under ones. In apps that offer it, choose tabular figures for tables. Some apps call this setting “tabular” or “monospaced numbers”."
+      "Set numbers in a column **flush right**, or on the decimal point, so ones line up under ones. In apps that offer it, choose tabular figures for tables. Some apps call this setting “tabular” or “monospaced numbers”."
     ]},
     {h:"Numbers that every reader understands", body:[
       "Number styles differ between countries. A design for an international audience should be clear to all of them.",
@@ -1488,7 +1488,7 @@ ICA.addUnit({
        "**What learners usually notice in Your turn 1.**",
        {list:[
          "**Arabic** lines start from the **right** edge, and the left edge is ragged.",
-         "A comfortable line height is often about 1.6–1.8, more than for English at the same size: the letters reach high and low, and marks sit above and below.",
+         "A comfortable line height is often about 1.6–1.8, more than for English at the same size: the letters reach high and low, and marks appear above and below.",
          "With tracking, Arabic either breaks into separate pieces or doesn’t change, depending on the browser. Both show why tracking is not a tool for Arabic.",
          "With **Left**, each line starts at a different place on the right, which makes reading harder. **Right** gives the straight starting edge, the same job that flush left does for English."
        ]},
@@ -1532,7 +1532,7 @@ ICA.addUnit({
        "A model is at the start of the next part."
      ]},
      {h:"Check Your turn 3", body:[
-       {ex:"Layout: two halves of the grid, each three grid columns (about 255 pt) wide, with the 12 pt gutter between them.\nEnglish, flush left: “Community Library” in Open Sans bold, 24 pt, on one line; the two other lines in Open Sans regular, 16 pt. Line height 1.6.\nArabic, flush right: “مكتبة الحي” in Noto Naskh Arabic bold, 24 pt; the two other lines in regular, 16 pt. Line height 1.6, tracking 0.\nBoth blocks start at the same height and use the same sizes and line height, so each English line sits level with its Arabic line.", label:"Model answer to Your turn 3"},
+       {ex:"Layout: two halves of the grid, each three grid columns (about 255 pt) wide, with the 12 pt gutter between them.\nEnglish, flush left: “Community Library” in Open Sans bold, 24 pt, on one line; the two other lines in Open Sans regular, 16 pt. Line height 1.6.\nArabic, flush right: “مكتبة الحي” in Noto Naskh Arabic bold, 24 pt; the two other lines in regular, 16 pt. Line height 1.6, tracking 0.\nBoth blocks start at the same height and use the same sizes and line height, so each English line is level with its Arabic line.", label:"Model answer to Your turn 3"},
        "Each language starts on its own outer edge: an English reader starts at the top left, an Arabic reader at the top right. Both headings use the same weight, so neither language looks less important. Check that the English heading fits on one line: at 32 pt bold, “Community Library” is wider than 255 pt and breaks, and then the rows can’t stay level. In the model, the Arabic at 24 pt looks about as big as the English; lesson 11 shows what to do when two scripts look different at the same size."
      ]},
      {h:"Common mistakes", body:[
@@ -1648,7 +1648,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"type", task:"d1u6-l9-s1", textLabel:"Your brief", t:"Your turn 1: Japanese and Hindi, alone and mixed with English",
        prompt:"In the Type tester, set the Japanese and Hindi samples and find a comfortable line height for each. Then set one short line that mixes each script with English, and compare how the two scripts look side by side.",
-       text:"**Japanese and Hindi, alone and mixed with English.**\n\nIn the Type Studio, tap **Type tester**. Above the preview, there are buttons for **English**, **日本語** (Japanese), **العربية** (Arabic) and **हिन्दी** (Hindi). Each one opens a sample in a matching Noto font. You tried Arabic in lesson 10, so this task uses the other two.\n\n1. Tap **日本語**. Set **Size** 20. Look at the characters-per-line meter: what does it say about the 45–75 guide? Find a comfortable **Line height**.\n2. Still in **日本語**, paste this line into **Your own text**: **週末マーケット Weekend Market 10:00–16:00** (“weekend market” in Japanese, then in English). Compare the English letters and the numbers with the Japanese characters. Which look bigger?\n3. Tap **हिन्दी**. Find the headline along the tops of the letters. Find a comfortable line height, and compare it with English at the same size.\n4. Still in **हिन्दी**, paste this line into **Your own text**: **खुला दिन Open Day 10:00** (“open day” in Hindi, then in English). Where does the top of the English capitals sit, compared with the Hindi headline? Do the English small letters look smaller than the Hindi letters?\n\nWrite one or two sentences about each script, and one about each mixed line.",
+       text:"**Japanese and Hindi, alone and mixed with English.**\n\nIn the Type Studio, tap **Type tester**. Above the preview, there are buttons for **English**, **日本語** (Japanese), **العربية** (Arabic) and **हिन्दी** (Hindi). Each one opens a sample in a matching Noto font. You tried Arabic in lesson 10, so this task uses the other two.\n\n1. Tap **日本語**. Set **Size** 20. Look at the characters-per-line meter: what does it say about the 45–75 guide? Find a comfortable **Line height**.\n2. Still in **日本語**, paste this line into **Your own text**: **週末マーケット Weekend Market 10:00–16:00** (“weekend market” in Japanese, then in English). Compare the English letters and the numbers with the Japanese characters. Which look bigger?\n3. Tap **हिन्दी**. Find the headline along the tops of the letters. Find a comfortable line height, and compare it with English at the same size.\n4. Still in **हिन्दी**, paste this line into **Your own text**: **खुला दिन Open Day 10:00** (“open day” in Hindi, then in English). How high do the English capitals reach, compared with the Hindi headline? Do the English small letters look smaller than the Hindi letters?\n\nWrite one or two sentences about each script, and one about each mixed line.",
        rubric:["I noticed that the 45–75 guide doesn’t apply directly to Japanese","I found the headline in Devanagari","I found comfortable line heights for Japanese and Hindi and compared them with English","I set a line mixing Japanese and English and compared the size and darkness of the two scripts","I set a line mixing Hindi and English and compared the two scripts"]},
       "What learners usually notice is at the start of the next part."
     ]},
@@ -1656,7 +1656,7 @@ ICA.addUnit({
       "**What learners usually notice in Your turn 1.**",
       {list:[
         "**Japanese:** the meter says that the 45–75 guide is for alphabets. Japanese characters each carry more, so lines hold fewer of them. Many people choose a line height of about 1.6–1.8 for Japanese body text.",
-        "**Japanese mixed with English:** each Japanese character fills most of a square, so the English small letters look smaller beside it, even at the same size. The numbers sit closer in size to the Japanese.",
+        "**Japanese mixed with English:** each Japanese character fills most of a square, so the English small letters look smaller beside it, even at the same size. The numbers are closer in size to the Japanese.",
         "**Hindi:** the headline joins each word. Line heights around 1.6 often feel right, more than for English at the same size.",
         "**Hindi mixed with English:** the tops of the English capitals reach about as high as the headline, but the English small letters look clearly smaller than the Hindi letters."
       ]},
@@ -1742,7 +1742,7 @@ ICA.addUnit({
       {t:"It can cut through the vowel signs below the letters", ok:true, why:"Devanagari has marks below the letters; use bold or color instead."},
       {t:"Hindi has no words long enough to underline", why:"Hindi words come in all lengths."},
       {t:"Underlines turn Devanagari text into a link that readers will try to tap", why:"An underline is just a line; the problem is the marks below."},
-      {t:"Devanagari letters don’t sit on a line at all", why:"They hang from a headline at the top; the issue is the signs below."}
+      {t:"Devanagari letters don’t stand on a line at all", why:"They hang from a headline at the top; the issue is the signs below."}
     ]},
     {id:"d1u6-l12-x1", after:4, type:"sort", q:"Devanagari or Latin? Sort each feature.", buckets:["Devanagari","Latin alphabet"], items:[
       {t:"Most letters hang from a line across the top", b:0, why:"That line is the headline, or shirorekha."},
@@ -2224,7 +2224,7 @@ ICA.addUnit({
      {t:"Centered text uses more ink", why:"Ink isn’t the issue."},
      {t:"Centered text always has rivers", why:"Rivers come from justified text."}
    ]},
-   {id:"d1u6-cp06", lesson:"d1u6-l6", level:2, q:"In a report, each heading sits exactly halfway between the paragraph above and the paragraph below. What should change?", options:[
+   {id:"d1u6-cp06", lesson:"d1u6-l6", level:2, q:"In a report, each heading is exactly halfway between the paragraph above and the paragraph below. What should change?", options:[
      {t:"More space above each heading and less below it", ok:true, why:"The heading then belongs to the text it introduces."},
      {t:"More space below each heading than above it", why:"That ties the heading to the wrong paragraph."},
      {t:"Underline the headings so readers can tell them apart from the body", why:"Underlines mean links on screens and don’t fix grouping."},

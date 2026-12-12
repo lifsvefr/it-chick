@@ -1973,7 +1973,7 @@ ICA.addUnit({
      {t:"“I see why you like it. I see it differently: the room’s too small.”", ok:true, why:"Heard, clear signal, reason, invitation."},
      {t:"“Sorry, sorry, it’s probably just me, but maybe the room is a little small?”", why:"The apology hides the view."}]},
    {id:"a1u11-q27", lesson:"a1u11-l5", level:2, q:"According to Erin Meyer, how do groups differ in disagreement?", options:[
-     {t:"They sit on a scale, and positions are relative", ok:true, why:"A group can seem direct to one visitor and indirect to another."},
+     {t:"They form a scale, and positions are relative", ok:true, why:"A group can seem direct to one visitor and indirect to another."},
      {t:"All groups disagree in the same way", why:"Meyer describes real differences."},
      {t:"Only individuals differ, never groups", why:"Meyer describes group tendencies."},
      {t:"Every person in a country disagrees in the same way", why:"That is a stereotype."}]},

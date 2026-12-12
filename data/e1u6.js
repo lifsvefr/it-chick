@@ -1264,7 +1264,7 @@ ICA.addUnit({
    {id:"e1u6-q18", lesson:"e1u6-l2", level:2, q:"In IMRaD terms, which Japanese section is the D (Discussion)?", options:[
      {t:"考察", ok:true, why:"序論 (I), 方法 (M), 結果 (R), 考察 (D)."},
      {t:"結論", why:"結論 is a separate, usually short conclusion."},
-     {t:"要旨", why:"要旨 is the abstract, which sits outside IMRaD."},
+     {t:"要旨", why:"要旨 is the abstract, which is not part of IMRaD."},
      {t:"先行研究", why:"先行研究 belongs to the introduction part (I)."}
    ]},
    /* ---------- Lesson 3 ---------- */

@@ -209,7 +209,7 @@ ICA.addUnit({
       {warn:"Don’t present this as “law matters” versus “law doesn’t”. Each theory explains some cases better. A good seminar answer says which mechanism, for which rule, under what conditions."}
     ]},
     {h:"Critical voices: law as argument", body:[
-      "Two further traditions question the whole frame. Martti Koskenniemi’s *From Apology to Utopia* (1989) argued that international legal argument swings between two poles. In his account, legal argument can sit too close to state behavior, and so become an **apology** for power. Or it can sit too far from it, and so become a **utopia** with no grip on reality. On this view, the compliance debate is part of that swing. In this reading, law matters less as a cause of behavior than as the language in which states must justify themselves.",
+      "Two further traditions question the whole frame. Martti Koskenniemi’s *From Apology to Utopia* (1989) argued that international legal argument swings between two poles. In his account, legal argument can stay too close to state behavior, and so become an **apology** for power. Or it can move too far from it, and so become a **utopia** with no grip on reality. On this view, the compliance debate is part of that swing. In this reading, law matters less as a cause of behavior than as the language in which states must justify themselves.",
       "The TWAIL tradition (Lesson 5) asks **who** is asked to comply. TWAIL scholars point out that debt conditions, investment rules and non-proliferation demands fall more heavily on some states than on others. Breaches by powerful states, they add, often bring few costs. Compliance, in this reading, is a question about hierarchy as well as incentives. Realists put a blunter version: law reflects the distribution of power and gives way when vital interests are at stake (see {{realism}}).",
       "These views explain a puzzle the other theories leave open: why governments put so much effort into legal justification even when they break a rule. Most scholars agree on this much: legal argument shapes what governments can say in public, and so what they can do without paying a price."
     ]},
@@ -700,7 +700,7 @@ ICA.addUnit({
      ], write:"Situation… Trigger… Crimes and suspects… Government’s statement… Another view…"},
      {t:"Compare two justice models", how:[
        "Pick one ad hoc tribunal, one hybrid court and one national trial under universal jurisdiction from this lesson.",
-       "For each, note where it sat, who the judges were, and one strength and one weakness.",
+       "For each, note where it was based, who the judges were, and one strength and one weakness.",
        "Decide which would best suit a conflict you follow, and why."
      ], write:"Ad hoc… Hybrid… Universal jurisdiction… Strengths and weaknesses… My choice and why…"},
      {t:"Seminar questions", how:[
@@ -944,7 +944,7 @@ ICA.addUnit({
      pro:[
       "**Arguments for a right**: Article 2(4) bans force against territorial integrity or political independence, which a limited rescue might not threaten; human rights are among the UN’s purposes; Council paralysis should not condemn victims.",
       "**Arguments against**: the drafting history and practice; the risk of abuse by powerful states; postcolonial memory of “civilizing” interventions (see {{postcolonialism-ir}}); the Libya 2011 experience, which many states read as a protection mandate turned into regime change.",
-      {tip:"Distinguish legality (what the law allows), legitimacy (what is widely accepted as justified) and prudence (what is likely to work). Kosovo’s “illegal but legitimate” verdict sits exactly on that line."}
+      {tip:"Distinguish legality (what the law allows), legitimacy (what is widely accepted as justified) and prudence (what is likely to work). Kosovo’s “illegal but legitimate” verdict falls exactly on that line."}
      ]
     },
     related:["responsibility-to-protect","use-of-force-law","human-rights-regime","postcolonialism-ir"],

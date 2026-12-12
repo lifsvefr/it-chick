@@ -81,7 +81,7 @@ ICA.addUnit({
     ]},
     {h:"A discovery in a tapestry factory", body:[
       "In 1839, the French chemist Michel-Eugène Chevreul published a book about this. He ran the dye works at the Gobelins tapestry factory in Paris. Weavers had complained that some dyes looked wrong, but the dyes were fine. The colors next to them had changed how they looked. Over a century later, the artist and teacher Josef Albers built a whole course on the idea. His book *Interaction of Color* (1963) shows the same color looking like two different colors, and two different colors looking the same.",
-      {key:"A color has no fixed look. Judge every color next to the colors it will really sit beside."}
+      {key:"A color has no fixed look. Judge every color next to the colors that will really surround it."}
     ]},
     {h:"Make the illusion yourself", body:[
       {h:"Your turn 2"},
@@ -778,7 +778,7 @@ ICA.addUnit({
       "Look at the **＋ Symbol** list in the lab to see which symbols are available. The contrast line under **Color** checks the color behind the **middle** of a text block. If a line of text crosses two colors, for example half on a circle and half on the page, test the other color too, in the Color Studio’s **Contrast checker**. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"What I heard: Lina said warm colors like orange and yellow feel like a party. Tomás said gold and red feel festive, but too much red reminds him of warning signs. Both liked a light background.\n\nPalette: warm cream background (#FFF4E0), deep red-brown for the title (#7A2E1F), dark teal for the facts (#1F4E5A, 8.39 : 1), a golden yellow (#F2B33D) for a large circle behind half of the title, and a small orange accent.\n\nThe title sits partly on the cream and partly on the gold. The Poster Desk said 8.61 : 1, but that was against the cream only. In the Contrast checker, #7A2E1F on #F2B33D gives 5.04 : 1, so it passes on the gold too.\n\nSymbol: a large Cake symbol in dark teal beside the title.\n\nAll text passes AA. The title, the cake and the words “Everyone welcome” carry the message even in black and white.", label:"Model answer to Your turn 3"},
+      {ex:"What I heard: Lina said warm colors like orange and yellow feel like a party. Tomás said gold and red feel festive, but too much red reminds him of warning signs. Both liked a light background.\n\nPalette: warm cream background (#FFF4E0), deep red-brown for the title (#7A2E1F), dark teal for the facts (#1F4E5A, 8.39 : 1), a golden yellow (#F2B33D) for a large circle behind half of the title, and a small orange accent.\n\nThe title is partly on the cream and partly on the gold. The Poster Desk said 8.61 : 1, but that was against the cream only. In the Contrast checker, #7A2E1F on #F2B33D gives 5.04 : 1, so it passes on the gold too.\n\nSymbol: a large Cake symbol in dark teal beside the title.\n\nAll text passes AA. The title, the cake and the words “Everyone welcome” carry the message even in black and white.", label:"Model answer to Your turn 3"},
       "Your colors will be different, because the people you asked are different. That is the point. What matters is the process: ask, choose, back up with words and symbols, and check contrast."
     ]},
     {h:"Common mistakes", body:[

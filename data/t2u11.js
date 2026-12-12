@@ -1493,7 +1493,7 @@ ICA.addUnit({
         {t:"Yes: rewrite it with recursion, which is always faster", why:"Recursion is not faster than a loop in Python, and nothing needs changing while the program is already instant."}
       ]},
    {id:"t2u11-q37", lesson:"t2u11-l5", level:1, q:"In a recursive function, what is the **base case**?", options:[
-        {t:"The first line of the function", why:"The base case is a condition and its answer, wherever it sits."},
+        {t:"The first line of the function", why:"The base case is a condition and its answer, wherever it appears."},
         {t:"The case that answers directly, without another call", ok:true, why:"Right. It’s where the chain of calls stops. Without it, the calls never end."},
         {t:"The case that calls the function on a smaller problem", why:"That’s the recursive case."},
         {t:"The biggest input the function can handle", why:"It’s usually the *smallest* input, like 0, 1 or an empty list."}

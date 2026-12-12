@@ -928,7 +928,7 @@ ICA.addUnit({
         {t:"It is the size of contact details on a business card", ok:true, why:"Test at the size of the hardest real use."},
         {t:"Because 8 pt is the standard size for all body text", why:"Body text is usually larger; 8–9 pt is for small card details."},
         {t:"Because the lab can’t show larger print sizes", why:"Print runs from 6 to 54 pt in the lab."},
-        {t:"To make the name look bigger and stronger when the two sit side by side", why:"The test is about legibility, not contrast with the name."}]},
+        {t:"To make the name look bigger and stronger when the two are side by side", why:"The test is about legibility, not contrast with the name."}]},
       {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants italic for one line on her card. In the Design Lab, which choice gives her real italic letters?", options:[
         {t:"Inter, with the Italic box ticked", ok:true, why:"Inter has a real italic file in the lab."},
         {t:"Bebas Neue, with the Italic box ticked", why:"Bebas Neue has no italic, and it is capitals only."},

@@ -114,7 +114,7 @@ ICA.addUnit({
     ], hint2:"Test each word: can it follow *the* or *a* and have a plural? *Work* can follow *the*. *Tuesday* can follow *this*."},
     {id:"e5u4-l1-x7", type:"order", q:"Put these steps in a sensible order for finding the class of an unfamiliar word in a sentence.", items:[
       {t:"Read the whole sentence and find the word’s position.", why:"Start with the evidence in front of you. Class depends on the sentence."},
-      {t:"Run the tests: neighbors, endings and a frame.", why:"Neighbors such as *the*, *to* or *very*, endings such as *-s* or *-ed*, and a frame (*The ___ was interesting*) show the class. You can only run them once you know where the word sits."},
+      {t:"Run the tests: neighbors, endings and a frame.", why:"Neighbors such as *the*, *to* or *very*, endings such as *-s* or *-ed*, and a frame (*The ___ was interesting*) show the class. You can only run them once you know where the word is in the sentence."},
       {t:"Check a dictionary label for that use of the word.", why:"The dictionary confirms the result. It comes last so that you learn the method."}
     ]},
     {id:"e5u4-l1-x8", type:"explain", q:"Hana says: “My school taught that a noun is a person, place or thing. But my dictionary says *destruction* is a noun. Is the dictionary wrong?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what grammar uses instead of meaning, and give two tests.", model:"The dictionary is right. The school rule describes typical nouns, such as *teacher* or *table*, but it does not decide the class. Grammar decides the class by behavior. *Destruction* follows *the* (*the destruction of the bridge*), can follow an adjective (*total destruction*) and can be a subject, so it passes the noun tests, even though it names an event. I would show her the same tests on *Tuesday* and *kindness*.", points:["Says that the dictionary is right and the school rule is only a rough guide", "Says that class is decided by behavior (form and function), not meaning", "Gives at least one test that *destruction* passes (follows *the*, takes an adjective, or is a subject)", "Gives or hints at another example, such as *Tuesday* or *kindness*"]}
@@ -991,7 +991,7 @@ ICA.addUnit({
    Q("e5u4-q18","e5u4-l2",3,"Why have grammarians called the adverb class a catch-all?",2,[
      ["Because it has more words than any other class.","Nouns are a larger class. The problem is the variety of the words."],
      ["Because every adverb ends in *-ly*, whatever it means.","Many do not (*soon, here, very, never*)."],
-     ["Because its members behave in very different ways.","Right. Manner, time, place and degree words all sit here. Traditional grammars put words that did not fit another class into it."],
+     ["Because its members behave in very different ways.","Right. Manner, time, place and degree words all belong here. Traditional grammars put words that did not fit another class into it."],
      ["Because adverbs can be used in place of any other word.","They cannot. They have their own jobs."]]),
 
    /* ---- Lesson 3: the small words ---- */

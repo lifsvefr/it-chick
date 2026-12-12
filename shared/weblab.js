@@ -86,7 +86,7 @@ WL.lintHTML = function(src){
       if (/\/>$/.test(tagText)){ if (!foreign) out.push({line:lineOf(s, lt), msg:"<"+name+"/> doesn’t close itself in HTML: the browser ignores the slash, so the <"+name+"> stays open. Write <"+name+"></"+name+"> instead. (Only empty elements like <br> and <img> work without a closing tag.)", soft:true}); continue; }
       var parentName = stack.length ? stack[stack.length-1].name : "";
       if (parentName !== "template" && !foreign){
-      if ((name === "td" || name === "th") && ["tr","td","th"].indexOf(parentName) < 0) out.push({line:lineOf(s, lt), msg:"<"+name+"> is a table cell, so it must sit inside a row: <tr><"+name+">…</"+name+"></tr>. Is a <tr> missing?"});
+      if ((name === "td" || name === "th") && ["tr","td","th"].indexOf(parentName) < 0) out.push({line:lineOf(s, lt), msg:"<"+name+"> is a table cell, so it must go inside a row: <tr><"+name+">…</"+name+"></tr>. Is a <tr> missing?"});
       if (name === "tr" && ["table","thead","tbody","tfoot","tr","td","th"].indexOf(parentName) < 0) out.push({line:lineOf(s, lt), msg:"<tr> (a table row) must be inside a <table>."});
       if (name === "li" && ["ul","ol","menu","li"].indexOf(parentName) < 0) out.push({line:lineOf(s, lt), msg:"<li> (a list item) must be inside a <ul> or <ol>."});
       }

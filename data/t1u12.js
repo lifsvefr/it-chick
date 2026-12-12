@@ -1556,7 +1556,7 @@ ICA.addUnit({
     {id:"t1u12-cp11", lesson:"t1u12-l11", level:3, q:"A video studio needs huge computing power for about two weeks each month and almost none the rest of the time. What’s the strongest reason for it to use IaaS rather than buy servers?", options:[
       {t:"The cloud is always cheaper than owning hardware", why:"Not always: a steady workload can cost more in the cloud. The argument here depends on the uneven demand."},
       {t:"The provider becomes responsible for the studio’s files", why:"Data stays the customer’s responsibility in every cloud model."},
-      {t:"Servers that the studio owns itself can’t be used for video editing", why:"Owned servers can do the same work. The question is paying for them when they sit idle."},
+      {t:"Servers that the studio owns itself can’t be used for video editing", why:"Owned servers can do the same work. The question is paying for them when they are not in use."},
       {t:"It can add capacity when needed and pay only for what it uses", ok:true, why:"Rapid elasticity and measured service suit workloads that rise and fall: rent for the busy weeks, release it afterwards."}
     ]},
     {id:"t1u12-cp12", lesson:"t1u12-l4", level:3, q:"An AI assistant writes Lucía a short Python loop to total a list of prices. She doesn’t fully follow it. What should she do before using it?", options:[
@@ -2157,7 +2157,7 @@ ICA.addUnit({
     summary:"The three broad categories of data by how it’s organized: fixed rows and columns, labeled but flexible records, or free content such as images, audio and text.",
     levels:{
      starter:[
-      "[[structured-data|Structured data]] fits a fixed design: every record has the same fields, so it sits neatly in rows and columns. A bank statement or a class register is structured.",
+      "[[structured-data|Structured data]] fits a fixed design: every record has the same fields, so it fits neatly into rows and columns. A bank statement or a class register is structured.",
       "[[unstructured-data|Unstructured data]] has no predefined layout; its meaning is in the content. Photos, videos, voice messages, scanned letters and free-text documents are unstructured.",
       "[[semi-structured-data|Semi-structured data]] is in between: every value is labeled, but records can have different fields. JSON and XML files are the usual examples.",
       {key:"Structured data is easiest to search and count; unstructured data is the most common, and often the richest."},

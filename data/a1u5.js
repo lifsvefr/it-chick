@@ -1010,7 +1010,7 @@ ICA.addUnit({
       {list:[
         "**After you ask a question** in a meeting or a class, wait. Count to five silently before you rephrase or answer it yourself.",
         "**After a key point,** pause for two or three seconds before you go on.",
-        "**In a difficult conversation,** let a silence sit for a moment after the other person speaks. They may have more to say."
+        "**In a difficult conversation,** leave a moment of silence after the other person speaks. They may have more to say."
       ]},
       "Silence feels much longer to the speaker than to the listener. Five seconds will feel like a long time the first few times. That is normal."
     ]},

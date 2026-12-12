@@ -1765,7 +1765,7 @@ ICA.addUnit({
      starter:[
       "**Values** are a culture’s ideas about what is good, right and worth aiming for: honesty, family loyalty, independence, harmony, hard work. **Beliefs** are ideas people hold to be true: that effort leads to success, that ancestors protect the living, that education opens doors.",
       "A simple way to remember: values answer “What matters?”, beliefs answer “How does the world work?”.",
-      "Values and beliefs sit underneath norms. If a group values respect for elders and believes elders hold wisdom, then norms such as serving elders first or asking their advice will feel natural.",
+      "Under norms are values and beliefs. If a group values respect for elders and believes elders hold wisdom, then norms such as serving elders first or asking their advice will feel natural.",
       "Values and beliefs are shared, but never perfectly. Within any society people disagree about them, and they change as generations change.",
       {tip:"“Value” here doesn’t mean price. It means a shared standard of what is desirable."}
      ],

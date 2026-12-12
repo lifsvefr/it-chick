@@ -1718,7 +1718,7 @@ ICA.addUnit({
         ["International Court of Justice","Disputes between states; advisory opinions"],
         ["Trusteeship Council","Supervised trust territories; suspended in 1994"]
       ]},
-      "Beyond these sit funds and programs (UNICEF, UNDP, WFP, UNHCR) and specialized agencies with their own members and budgets (WHO, ILO, FAO, UNESCO, the IMF and World Bank, among others).",
+      "Beyond these are funds and programs (UNICEF, UNDP, WFP, UNHCR) and specialized agencies with their own members and budgets (WHO, ILO, FAO, UNESCO, the IMF and World Bank, among others).",
       "Membership grew from 51 in 1945 to 193 by 2011, mostly through decolonization. The regular budget is shared by a scale of assessments based on ability to pay; for 2025–2027 the highest share is 22% and the lowest 0.001%. Peacekeeping has its own budget, and much of the system depends on voluntary contributions.",
       "How decisions are made: in the General Assembly, “important questions”, such as recommendations on peace and security, elections to the Councils and budget questions, need a two-thirds majority of members present and voting (Article 18); others need a simple majority. Many resolutions are adopted by consensus without a vote. The Secretary-General can bring to the Security Council’s attention any matter that may threaten peace (Article 99), and also offers “good offices”: quiet mediation between parties."
      ],

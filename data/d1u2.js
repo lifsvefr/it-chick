@@ -141,7 +141,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Background: a light sky color.\nTop: “KITE DAY” in very large, bold capitals, filling the width.\nMiddle: a large kite in a strong color: a diamond shape, or a square turned on its corner, tilted a little so it leans across the page. A thin line hangs from it as the string.\nBottom: “Sun April 19 · Windy Hill” in bold, about a third of the title size.\nWord count: 7.", label:"Model answer to Your turn 3"},
-      "The model follows the 1890s lesson: the name is huge, the image is one shape that moves, and the facts sit together. Yours can look very different and still work. Check it against the rubric."
+      "The model follows the 1890s lesson: the name is huge, the image is one shape that moves, and the facts are grouped together. Yours can look very different and still work. Check it against the rubric."
     ]},
     {h:"See the real works", body:[
       "These works are shown in words and original drawings here. You can see the real ones on museum and library websites:",
@@ -677,7 +677,7 @@ ICA.addUnit({
       {lab:"design", tool:"poster", task:"d1u2-l4-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a poster on a grid",
        prompt:"Make a Swiss-style poster for invented free summer concerts. Show the grid, and line up every block with its columns. Use one sans-serif family, text flush left, and shapes placed in a rhythm.",
        text:"**A poster on a grid.**\n\nThe City Orchestra plays free concerts in Lakeside Park on summer evenings.\n\n**Must include:** City Orchestra · Free summer concerts · Lakeside Park · Every Thursday in July · 7:30 p.m. · Bring a blanket.\n\n**Style rules:** turn on the 6-column grid. Use Inter (or one other sans serif) only, with contrast of size and weight. Line all text up on the left. Make a pattern of circles or bars of a few sizes, placed on the columns, as a picture of the music. Put the facts in one or two columns.\n\n**Limit:** no centered text, no decorative fonts.",
-       rubric:["The grid is turned on and every block starts on a column line","All text is flush left in one sans-serif family","The title spans several columns and is much larger than the facts","The shapes make a rhythm, with a few sizes repeated","The facts sit together in one or two columns"]},
+       rubric:["The grid is turned on and every block starts on a column line","All text is flush left in one sans-serif family","The title spans several columns and is much larger than the facts","The shapes make a rhythm, with a few sizes repeated","The facts are grouped in one or two columns"]},
       "Snap can pull a block’s right edge or center to a line instead of its left edge. To be sure a block starts on a column, select it and type its X position: the six columns start at about 36, 125, 214, 304, 393 and 482. When you finish, turn off the grid and look again. Does the poster still feel ordered? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[

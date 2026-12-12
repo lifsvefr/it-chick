@@ -145,7 +145,7 @@ ICA.addUnit({
     {h:"Multiculturalism: recognizing difference", body:[
       {lead:"The last lesson compared one-way assimilation with two-way integration. Societies have built several other answers to “who adapts to whom?”"},
       "[[multiculturalism|Multiculturalism]] as a policy goes further than tolerance. The state publicly **recognizes and supports** cultural diversity, with equal rights for all. Canada adopted it first, in 1971, and made it law in the Canadian Multiculturalism Act of 1988. Australia followed from the 1970s.",
-      "The sociology units called the pattern behind this [[pluralism]]. Groups keep their own ways of life, and all of them have equal standing. People sometimes call this a “salad bowl”: the pieces sit together, but each keeps its own taste.",
+      "The sociology units called the pattern behind this [[pluralism]]. Groups keep their own ways of life, and all of them have equal standing. People sometimes call this a “salad bowl”: the pieces are mixed together, but each keeps its own taste.",
       "Typical multicultural measures include:",
       {list:["public money for community organizations","teaching in heritage languages (the languages families brought with them)","public broadcasting in several languages","anti-discrimination law","exceptions to rules so that people can follow their faith, for example a head covering worn with a uniform"]}
     ]},
@@ -807,7 +807,7 @@ ICA.addUnit({
     ]},
     {h:"Transnational ties and integration", body:[
       "Are transnational ties a barrier to integration? Research suggests: not necessarily. Marta Bivand Erdal and Ceri Oeppen (2013) described how the two can **add up**, **support each other** or sometimes **pull against each other**. It depends on the person and the context.",
-      {list:["**Add up:** the two sit side by side without changing each other. A woman coaches a local youth football team and also video-calls her sister back home every week.","**Support each other:** each one makes the other stronger. A good job abroad pays for a house back home, and the house project keeps the family close.","**Pull against each other:** saving everything for a return home can mean a person spends little time learning the local language."]},
+      {list:["**Add up:** the two exist side by side without changing each other. A woman coaches a local youth football team and also video-calls her sister back home every week.","**Support each other:** each one makes the other stronger. A good job abroad pays for a house back home, and the house project keeps the family close.","**Pull against each other:** saving everything for a return home can mean a person spends little time learning the local language."]},
       "So a strong tie to home tells you little on its own. You need to know how it fits with the rest of a person’s life."
     ]},
     {h:"Superdiversity", body:[

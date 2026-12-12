@@ -1018,7 +1018,7 @@ ICA.addUnit({
   /* ===================== LESSON 7 · Alignment and proximity ===================== */
   {id:"d1u3-l7", title:"Alignment and proximity", minutes:75,
    hook:{q:"Two flyers have exactly the same words, sizes and colors. One looks tidy and professional, the other messy. What is most likely to be different?", options:["Where things line up and how they are grouped","The paper they are printed on","The number of words"], answer:0,
-     reveal:"**Alignment and grouping.** When edges line up and related things sit close together, a design looks planned, even when it is very simple. When edges wander and gaps are random, it looks messy, even with the best photos and fonts. These two principles, **alignment** and **proximity**, are the quickest way to improve almost any beginner’s design."},
+     reveal:"**Alignment and grouping.** When edges line up and related things are close together, a design looks planned, even when it is very simple. When edges wander and gaps are random, it looks messy, even with the best photos and fonts. These two principles, **alignment** and **proximity**, are the quickest way to improve almost any beginner’s design."},
    goals:[
      "Line up elements on shared edges, centers and grid lines",
      "Choose one main alignment, and know when optical alignment is needed",
@@ -1077,7 +1077,7 @@ ICA.addUnit({
     ]},
     {h:"Headings and their text", body:[
       "One spacing rule fixes many documents: **a heading belongs to the text below it**, so it should be closer to that text than to the text above.",
-      {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="6" y="8" width="156" height="158" stroke-width="2"/><path class="d-softf" d="M20 22 H146 V27 H20 Z M20 33 H140 V38 H20 Z M20 44 H120 V49 H20 Z"/><rect class="d-inkf" x="20" y="80" width="70" height="10"/><path class="d-softf" d="M20 122 H146 V127 H20 Z M20 133 H140 V138 H20 Z M20 144 H110 V149 H20 Z"/><rect class="d-panel" x="178" y="8" width="156" height="158" stroke-width="2"/><path class="d-softf" d="M192 22 H318 V27 H192 Z M192 33 H312 V38 H192 Z M192 44 H292 V49 H192 Z"/><rect class="d-inkf" x="192" y="94" width="70" height="10"/><path class="d-softf" d="M192 114 H318 V119 H192 Z M192 125 H312 V130 H192 Z M192 136 H282 V141 H192 Z"/><text x="84" y="188" text-anchor="middle" font-weight="bold">A: heading floats</text><text x="256" y="188" text-anchor="middle" font-weight="bold">B: heading joins</text></svg>', alt:"Two text sketches. In A, a dark heading sits exactly halfway between the paragraph above and the paragraph below, so it is unclear which it belongs to. In B, the heading has a large gap above and a small gap below, so it clearly belongs to the paragraph under it.", cap:"In B, the heading is clearly the start of the next section."},
+      {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="6" y="8" width="156" height="158" stroke-width="2"/><path class="d-softf" d="M20 22 H146 V27 H20 Z M20 33 H140 V38 H20 Z M20 44 H120 V49 H20 Z"/><rect class="d-inkf" x="20" y="80" width="70" height="10"/><path class="d-softf" d="M20 122 H146 V127 H20 Z M20 133 H140 V138 H20 Z M20 144 H110 V149 H20 Z"/><rect class="d-panel" x="178" y="8" width="156" height="158" stroke-width="2"/><path class="d-softf" d="M192 22 H318 V27 H192 Z M192 33 H312 V38 H192 Z M192 44 H292 V49 H192 Z"/><rect class="d-inkf" x="192" y="94" width="70" height="10"/><path class="d-softf" d="M192 114 H318 V119 H192 Z M192 125 H312 V130 H192 Z M192 136 H282 V141 H192 Z"/><text x="84" y="188" text-anchor="middle" font-weight="bold">A: heading floats</text><text x="256" y="188" text-anchor="middle" font-weight="bold">B: heading joins</text></svg>', alt:"Two text sketches. In A, a dark heading is exactly halfway between the paragraph above and the paragraph below, so it is unclear which it belongs to. In B, the heading has a large gap above and a small gap below, so it clearly belongs to the paragraph under it.", cap:"In B, the heading is clearly the start of the next section."},
       "Many word processors and websites put equal space above and below headings by default. Changing that one setting makes a long document much easier to scan."
     ]},
     {h:"Regroup a menu", body:[
@@ -1147,7 +1147,7 @@ ICA.addUnit({
       {t:"Make the button square instead of round", why:"The triangle would still look off-center."},
       {t:"Replace the triangle with the word “Play”", why:"The symbol is fine; it just needs nudging."}
     ]},
-    {id:"d1u3-l7-x5", after:6, type:"mcq", q:"On a paper form, the label “Phone” sits exactly halfway between the phone box and the email box. What is the problem?", options:[
+    {id:"d1u3-l7-x5", after:6, type:"mcq", q:"On a paper form, the label “Phone” is exactly halfway between the phone box and the email box. What is the problem?", options:[
       {t:"People can’t tell which box the label belongs to", ok:true, why:"Proximity: a label must be clearly closer to its own box."},
       {t:"The label should be in capital letters so that it stands out more clearly from the boxes", why:"Capitals don’t solve the grouping problem."},
       {t:"The boxes should be larger", why:"Box size doesn’t fix which label belongs where."},
@@ -1801,7 +1801,7 @@ ICA.addUnit({
    learn:[
     {h:"The unit as a toolbox", body:[
       {lead:"You now have a word, and a question, for each part of a design."},
-      {table:[["Tool","Ask yourself"],["Point, line, shape","Does each line and shape have a job?"],["Space, figure–ground","Is there room to breathe? Is the figure clear?"],["Value, texture","Does it pass the gray test? Is texture away from small text?"],["Balance","Does the page tip? Is the kind of balance right for the job?"],["Contrast, emphasis","Is there one clear focal point?"],["Hierarchy","Is the order 1, 2, 3 obvious when I squint?"],["Alignment, proximity","Do edges line up? Do related things sit together?"],["Repetition, rhythm, unity","Does everything look like one family?"],["Scale","Is one thing much bigger? Is the smallest text readable?"],["Gestalt principles","Do the groups people see match the groups I mean?"]]},
+      {table:[["Tool","Ask yourself"],["Point, line, shape","Does each line and shape have a job?"],["Space, figure–ground","Is there room to breathe? Is the figure clear?"],["Value, texture","Does it pass the gray test? Is texture away from small text?"],["Balance","Does the page tip? Is the kind of balance right for the job?"],["Contrast, emphasis","Is there one clear focal point?"],["Hierarchy","Is the order 1, 2, 3 obvious when I squint?"],["Alignment, proximity","Do edges line up? Are related things grouped together?"],["Repetition, rhythm, unity","Does everything look like one family?"],["Scale","Is one thing much bigger? Is the smallest text readable?"],["Gestalt principles","Do the groups people see match the groups I mean?"]]},
       "You don’t need to use every tool in every design. But you can use this table as a checklist when something feels wrong and you don’t know why."
     ]},
     {h:"One message, many compositions", body:[
@@ -1879,7 +1879,7 @@ ICA.addUnit({
       ["Everything touches the edges and feels cramped","Space","Margins and gaps let the design breathe."],
       ["Nothing stands out; every line is the same","Contrast and emphasis","Make one thing clearly different."],
       ["Every block starts at a different place on the left","Alignment","Line edges up on shared lines."],
-      ["The date is at the top and the time at the bottom","Proximity","Facts that belong together sit together."],
+      ["The date is at the top and the time at the bottom","Proximity","Facts that belong together should appear together."],
       ["The slides in a deck don’t look related","Repetition","Repeat type, colors and layout."]
     ]},
     {id:"d1u3-l11-x2", after:1, type:"mcq", q:"Why make three different compositions before choosing one?", options:[
@@ -2085,7 +2085,7 @@ ICA.addUnit({
      {t:"The event name should be removed", why:"The event name should be raised, not removed."},
      {t:"The poster needs more text so the event name is explained", why:"More text makes the order less clear."}
    ]},
-   {id:"d1u3-cp07", lesson:"d1u3-l7", level:2, q:"In a report, each heading sits exactly halfway between two paragraphs. What is the simplest improvement?", options:[
+   {id:"d1u3-cp07", lesson:"d1u3-l7", level:2, q:"In a report, each heading is exactly halfway between two paragraphs. What is the simplest improvement?", options:[
      {t:"Put more space above each heading than below it", ok:true, why:"The heading then joins the text it introduces."},
      {t:"Center all the headings", why:"Centering doesn’t fix which paragraph the heading belongs to."},
      {t:"Make the headings red", why:"Color doesn’t fix spacing."},
@@ -2666,7 +2666,7 @@ ICA.addUnit({
      {t:"Use a different typeface for each block", why:"That adds more chaos."},
      {t:"Make the photo smaller", why:"Size isn’t the main problem."}
    ]},
-   {id:"d1u3-q41", lesson:"d1u3-l7", level:2, q:"A round logo and a square logo of the same measured height sit side by side, and the round one looks smaller. Why?", options:[
+   {id:"d1u3-q41", lesson:"d1u3-l7", level:2, q:"A round logo and a square logo of the same measured height are side by side, and the round one looks smaller. Why?", options:[
      {t:"Round shapes look smaller than squares of the same height", ok:true, why:"This is a classic optical effect."},
      {t:"The measurements must be wrong", why:"The numbers can be equal and the look still differ."},
      {t:"Circles always print smaller", why:"Printing doesn’t shrink circles."},

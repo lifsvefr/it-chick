@@ -886,7 +886,7 @@ Color.mount = function(root){
         '<div class="dl-wheelwrap"><div class="dl-wheel" id="c-wheel"><canvas id="c-wc" aria-hidden="true"></canvas><svg id="c-wl" class="dl-wlines" viewBox="0 0 100 100" aria-hidden="true"></svg><div id="c-handles"></div></div></div>' +
         '<div class="dl-sls"><label class="dl-sl"><span>Brightness</span><input type="range" id="c-v" min="12" max="100" step="1"><output id="c-vo"></output></label>' +
         '<label class="dl-sl" id="c-spw"><span>Spread</span><input type="range" id="c-sp" min="10" max="60" step="1"><output id="c-spo"></output></label></div>' +
-        '<p class="small muted">Drag the big dot to choose your main color; the others follow. This wheel mixes screen light (RGB), so red sits opposite cyan. A painter’s wheel (red, yellow, blue) puts red opposite green.</p>' +
+        '<p class="small muted">Drag the big dot to choose your main color; the others follow. This wheel mixes screen light (RGB), so red is opposite cyan. A painter’s wheel (red, yellow, blue) puts red opposite green.</p>' +
       '</section>' +
       '<section class="dl-panel dl-cs" data-cs="photo" id="c-s-photo" aria-labelledby="c-pp"><h2 id="c-pp">Palette from a photo</h2>' +
         '<p class="small muted">Choose a photo and the lab finds its main colors. The photo stays on your device and is not saved: the lab keeps only the colors.</p>' +
@@ -1324,7 +1324,7 @@ var PAIRS = [["bodoni", "opensans"], ["jost", "baskervville"], ["zillaslab", "in
   ["bodoni", "inter"], ["zillaslab", "opensans"], ["jost", "ebgaramond"], ["bebas", "atkinson"], ["baskervville", "opensans"], ["pacifico", "inter"]];
 var RATIOS = [[1.2, "Minor third"], [1.25, "Major third"], [1.333, "Perfect fourth"], [1.5, "Perfect fifth"], [1.618, "Golden ratio"]];
 var PARTS = [
-  ["baseline", "Baseline", "The invisible line the letters sit on. Parts of letters like p and y hang below it."],
+  ["baseline", "Baseline", "The invisible line the letters stand on. Parts of letters like p and y hang below it."],
   ["xheight", "x-height", "The height of lowercase letters without ascenders, like x, o and a. A larger x-height makes text look bigger and easier to read at small sizes."],
   ["cap", "Cap height", "The height of capital letters, like H."],
   ["asc", "Ascender", "The part of a lowercase letter that rises above the x-height, as in b, d, h and k."],
@@ -2396,7 +2396,7 @@ Layout.inspector = function(soft){
     if (b.kind === "shape") h += '<div class="dl-kids" id="l-kids"' + (kids.length ? '' : ' hidden') + '>' + kidsHTML(kids) + '</div>';
     var mates = groupOf(b);
     if (mates.length > 1) h += '<div class="dl-kids dl-grp" id="l-grp"><span class="small muted">Part of a group of ' + mates.length + ' blocks, added from a saved version. Dragging any of them moves the whole group.</span><label class="dl-sl"><span>Group size</span><input type="range" id="l-gsize" min="20" max="300" step="5" value="100"><output>100%</output></label><button type="button" class="btn small" id="l-ungroup">Ungroup</button></div>';
-    if (hold) h += '<div class="dl-kids"><span class="small muted">This text sits on a shape.</span><button type="button" class="btn small" data-selblock="' + hold.id + '">Select the shape behind (' + esc(layerName(hold).replace(/^Shape: /, "")) + ')</button></div>';
+    if (hold) h += '<div class="dl-kids"><span class="small muted">This text is on a shape.</span><button type="button" class="btn small" data-selblock="' + hold.id + '">Select the shape behind (' + esc(layerName(hold).replace(/^Shape: /, "")) + ')</button></div>';
     if (b.kind === "text"){
       h += '<label class="dl-fl"><span class="small">Words</span><textarea id="l-text" rows="3">' + esc(b.text) + '</textarea></label>' +
         '<label class="dl-fl"><span class="small">Typeface</span><select id="l-font">' + (lst().pair ? '<optgroup label="Your pair">' + [lst().pair.head, lst().pair.body].filter(function(v, i, a){ return FONT[v] && a.indexOf(v) === i; }).map(function(id){ return '<option value="' + id + '">' + esc(FONT[id].name) + '</option>'; }).join("") + '</optgroup>' : '') + '<optgroup label="All typefaces">' + fontOpts(b.font, FONTS) + '</optgroup></select></label>' +

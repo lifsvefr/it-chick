@@ -144,7 +144,7 @@ ICA.addUnit({
       {t:"A blank, `n/a` and `-` all meaning “no phone number”", b:0, why:"Once you’ve confirmed they all mean “not given”, recording them one way (for example, an empty cell) is a clear rule."},
       {t:"Two rows for “Ana Silva” with different email addresses", b:1, why:"They could be one person with two emails or two different people. Check more fields before merging."}]},
     {id:"t3u3-l1-x4", after:4, type:"mcq", q:"A farm survey has a village column with the value `49` in one row. What is the best next step?", options:[
-      {t:"Look for evidence in other columns before changing it", ok:true, why:"Right. Check columns such as GPS position or interview date. This is what the Data Carpentry lesson does: the row sits among interviews from one village, so the correction is justified and can be recorded."},
+      {t:"Look for evidence in other columns before changing it", ok:true, why:"Right. Check columns such as GPS position or interview date. This is what the Data Carpentry lesson does: the row is among interviews from one village, so the correction is justified and can be recorded."},
       {t:"Change it to the most common village name in the column", why:"That is a guess. The most common value is not evidence about this row."},
       {t:"Delete the row", why:"The rest of the row may be perfectly good data. Deleting it loses information and can bias results."},
       {t:"Leave it and say nothing", why:"Leaving it unexplained means anyone counting by village gets a fake village called 49. If you can’t fix it, at least flag it and note it in the log."}]},

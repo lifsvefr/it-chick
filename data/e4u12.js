@@ -76,7 +76,7 @@ ICA.addUnit({
     ]},
     {h:"Regional security complexes", body:[
       "Most threats travel more easily over short distances than long ones. From this simple point Barry Buzan and Ole Wæver built {{regional-security-complex-theory|regional security complex theory}} in *Regions and Powers* (2003).",
-      "A [[regional-security-complex|regional security complex]] is a group of states whose security concerns are so linked that they cannot be analyzed apart from each other. Examples are South Asia around India and Pakistan, the Gulf, and East Asia. In East Asia, Buzan and Wæver argued, Northeast and Southeast Asia were merging into one complex. Each complex has patterns of **amity and enmity**, and great powers can **penetrate** it from outside. Between complexes sit **insulator** states, such as Afghanistan, which in their account separates South Asia from the Middle East and Central Asia.",
+      "A [[regional-security-complex|regional security complex]] is a group of states whose security concerns are so linked that they cannot be analyzed apart from each other. Examples are South Asia around India and Pakistan, the Gulf, and East Asia. In East Asia, Buzan and Wæver argued, Northeast and Southeast Asia were merging into one complex. Each complex has patterns of **amity and enmity**, and great powers can **penetrate** it from outside. Between complexes are **insulator** states, such as Afghanistan, which in their account separates South Asia from the Middle East and Central Asia.",
       "The theory is useful because it stops two errors. One is treating every regional crisis as a sideshow of great-power rivalry. The other is treating a region as if outsiders did not matter. Critics say its regional borders can be arbitrary and that it underplays transnational threats such as pandemics and climate change."
     ]},
     {h:"Worked example: one river, four lenses", body:[
@@ -832,7 +832,7 @@ ICA.addUnit({
      {t:"None of them, because peacekeepers have no power without large armies", why:"Howard’s point is that lightly armed missions do have power, mainly through persuasion and inducement."}]},
    {id:"e4u12-cp08", lesson:"e4u12-l3", level:2, q:"Years after a peace deal, a district has an elected council on paper. Land disputes are settled by elders’ councils, and a former commander controls the market. Which concept best describes this?", options:[
      {t:"A transitional administration", why:"In a transitional administration the UN itself governs the territory. Nothing here says the UN is in charge."},
-     {t:"A successful liberal peace", why:"The liberal peace model would expect elected institutions and the rule of law to work as designed, not to sit beside other powers."},
+     {t:"A successful liberal peace", why:"The liberal peace model would expect elected institutions and the rule of law to work as designed, not to exist alongside other powers."},
      {t:"Everyday peace", why:"Mac Ginty’s *Everyday Peace* studies small personal acts of avoiding violence, not the mix of institutions in a district."},
      {t:"Hybrid peace", ok:true, why:"Right. Mac Ginty’s hybrid peace is the mix of international models with local practices, institutions and power that actually emerges."}]},
    {id:"e4u12-cp09", lesson:"e4u12-l4", level:1, q:"Two rival states agree to cap their missile numbers and allow each other’s inspectors in. Both keep their weapons. How should this agreement be described?", options:[

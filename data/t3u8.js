@@ -592,7 +592,7 @@ ICA.addUnit({
             {code:"\n   under 30    30 to 44 45 and over \n          4           6           2 \n   id age        band\n3   3  45 45 and over\n12 12  30    30 to 44", lang:"txt", label:"Output"},
             {
               fig:"<svg viewBox=\"0 0 340 236\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">cut(): fence posts at 30 and 45</text><rect class=\"d-lup\" x=\"30\" y=\"66\" width=\"80\" height=\"44\" stroke-width=\"1.5\"/><rect class=\"d-gold\" x=\"110\" y=\"66\" width=\"120\" height=\"44\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"230\" y=\"66\" width=\"80\" height=\"44\" stroke-width=\"1.5\"/><text x=\"70\" y=\"56\" text-anchor=\"middle\">under 30</text><text x=\"170\" y=\"56\" text-anchor=\"middle\">30 to 44</text><text x=\"270\" y=\"56\" text-anchor=\"middle\">45 and over</text><path class=\"d-ink\" d=\"M22 88 L318 88\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M110 58 L110 118\" stroke-width=\"3\"/><path class=\"d-ink\" d=\"M230 58 L230 118\" stroke-width=\"3\"/><circle class=\"d-inkf\" cx=\"46\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"62\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"86\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"102\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"110\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"118\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"134\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"158\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"174\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"198\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"230\" cy=\"88\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"286\" cy=\"88\" r=\"4.5\"/><text class=\"s\" x=\"30\" y=\"134\" text-anchor=\"middle\">−Inf</text><text x=\"110\" y=\"134\" text-anchor=\"middle\">30</text><text x=\"230\" y=\"134\" text-anchor=\"middle\">45</text><text class=\"s\" x=\"310\" y=\"134\" text-anchor=\"middle\">Inf</text><text class=\"s\" x=\"70\" y=\"156\" text-anchor=\"middle\">4 people</text><text class=\"s\" x=\"170\" y=\"156\" text-anchor=\"middle\">6 people</text><text class=\"s\" x=\"270\" y=\"156\" text-anchor=\"middle\">2 people</text><text class=\"s\" x=\"170\" y=\"190\" text-anchor=\"middle\">breaks = c(-Inf, 30, 45, Inf): the posts.</text><text class=\"s\" x=\"170\" y=\"210\" text-anchor=\"middle\">right = FALSE: a value on a post (30, 45)</text><text class=\"s\" x=\"170\" y=\"228\" text-anchor=\"middle\">goes into the band on its right.</text></svg>",
-              alt:"A number line of ages with fence posts at 30 and 45, and the 12 ages as dots. The left band, under 30, holds 4 people. The middle band, 30 to 44, holds 6. The right band, 45 and over, holds 2. The ages 30 and 45 sit exactly on the posts. With right = FALSE, each goes into the band on its right.",
+              alt:"A number line of ages with fence posts at 30 and 45, and the 12 ages as dots. The left band, under 30, holds 4 people. The middle band, 30 to 44, holds 6. The right band, 45 and over, holds 2. The ages 30 and 45 fall exactly on the posts. With right = FALSE, each goes into the band on its right.",
               cap:"`breaks` sets the fence posts; `right = FALSE` sends a value on a post to the band on its right."
             },
             {
@@ -625,7 +625,7 @@ ICA.addUnit({
             },
             "Whichever tool you use, check three things. Do the counts of the labels add up to the number of rows (here 12)? Did the values on a boundary get the label you meant? Did a missing value get a label by accident? With `ifelse()`, a missing value gives `NA`. With `case_when()`, `.default` would label it, so if your data have gaps, add a first line such as `is.na(age) ~ NA`.",
             {
-              key:"`mutate()` and `$` add columns, one calculation for every row. `if_else()` and `ifelse()` give one of two labels. `case_when()` checks its lines in order and uses the first TRUE one. `cut()` makes number bands from fence posts; check the values that sit on a post."
+              key:"`mutate()` and `$` add columns, one calculation for every row. `if_else()` and `ifelse()` give one of two labels. `case_when()` checks its lines in order and uses the first TRUE one. `cut()` makes number bands from fence posts; check the values that fall on a post."
             }
           ]
         }
@@ -4953,7 +4953,7 @@ ICA.addUnit({
       level:2,
       q:"`cut(c(10, 20, 30), breaks = c(-Inf, 20, Inf), labels = c(\"low\", \"high\"), right = FALSE)`. Which label does the value 20 get?",
       options:[
-        {t:"high", ok:true, why:"20 sits exactly on the post. With `right = FALSE`, a value on a post goes into the band on its right: “high”."},
+        {t:"high", ok:true, why:"20 is exactly on the post. With `right = FALSE`, a value on a post goes into the band on its right: “high”."},
         {t:"low", why:"That is what happens without `right = FALSE`: by default a value on a post goes into the band on its left."},
         {t:"NA, because 20 is on the boundary", why:"Every value between −Inf and Inf gets a band. The question is only which one."},
         {t:"Both labels", why:"Each value gets exactly one band."}

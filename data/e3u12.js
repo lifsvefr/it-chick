@@ -112,7 +112,7 @@ ICA.addUnit({
         {
           h:"Answers to Your turn 1",
           body:[
-            "**Answers to Your turn 1.** 1 店は…ある (The shop is still in the same place.) Which shop? The one where my mother worked when she was young. 2 [田中]{たなか}さんは…出た (Tanaka-san ran a marathon.) Which Tanaka-san? The one who runs in the park early every morning. 3 私は…教えてあげた (I told my friend about this app.) Which friend? The one who has just started Japanese. In sentences 1 and 2, everything before the topic is a description of it. In sentence 3 the description sits before 友だち, not before the topic 私, so look for the noun each description ends on."
+            "**Answers to Your turn 1.** 1 店は…ある (The shop is still in the same place.) Which shop? The one where my mother worked when she was young. 2 [田中]{たなか}さんは…出た (Tanaka-san ran a marathon.) Which Tanaka-san? The one who runs in the park early every morning. 3 私は…教えてあげた (I told my friend about this app.) Which friend? The one who has just started Japanese. In sentences 1 and 2, everything before the topic is a description of it. In sentence 3 the description comes before 友だち, not before the topic 私, so look for the noun each description ends on."
           ]
         },
         {

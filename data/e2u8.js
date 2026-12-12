@@ -1589,7 +1589,7 @@ ICA.addUnit({
       "IR sorts underlying causes by [[levels-of-analysis|level]]: the **individual** (leaders’ beliefs and mistakes), the **state** (how a country is governed, nationalism, economic interests) and the **international system** (no world government, shifting power, alliances). Kenneth Waltz organized his 1959 book *Man, the State, and War* around these three “images”.",
       "The 1914 crisis that began the First World War is the classic case: an assassination in Sarajevo sparked a war fueled by two alliance blocs, rigid war plans, nationalism and leaders’ misjudgments.",
       {key:"Good explanations combine levels; “the one cause of the war” is almost always too simple."},
-      "A useful habit: for each explanation, ask what would have had to be different for the war not to happen, and at which level that difference sits."
+      "A useful habit: for each explanation, ask what would have had to be different for the war not to happen, and at which level that difference is found."
      ],
      builder:[
       {table:[
@@ -1607,7 +1607,7 @@ ICA.addUnit({
       "**Bargaining extensions.** Commitment problems explain preventive wars, wars over rapidly shifting power and the difficulty of ending civil wars; Barbara Walter showed that third-party guarantees help rebels accept disarmament. Information problems explain why wars often end once fighting reveals true strength.",
       "**1914 historiography.** Fritz Fischer (1961) placed primary responsibility on German war aims; later scholars stressed the “cult of the offensive” (Van Evera, Snyder, 1984) and alliance dynamics; Christopher Clark’s *The Sleepwalkers* (2012) distributed responsibility across capitals. The levels of analysis help map these arguments but don’t adjudicate them.",
       "**Cautions.** Explanations from single dramatic cases generalize poorly; quantitative studies trade depth for breadth. “Ancient hatreds” accounts are generally rejected by researchers in favor of political mechanisms: exclusion, fear, elite mobilization and opportunity.",
-      {tip:"When reading a claim about why a war began, ask what would have to change for it not to happen, and at which level that change sits."},
+      {tip:"When reading a claim about why a war began, ask what would have to change for it not to happen, and at which level that change would happen."},
       "**Peace as well as war.** The same levels explain why wars don’t happen: deterrence and the balance of power (system), democratic institutions and trade interests (state), cautious leaders (individual). Explanations of the absence of great-power war since 1945 draw on all three, which is why they remain contested."
      ]
     },

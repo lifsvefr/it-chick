@@ -30,7 +30,7 @@ ICA.addUnit({
     {h:"Topics, problems and questions", body:[
       {lead:"A topic is a place on a map. A research question is an address you can actually walk to."},
       "Most projects start with a **topic**: an area you care about, such as “mobile money”, “nurse burnout” or “river pollution”. A topic is a good start, but you can’t answer it. There is no point at which “river pollution” is finished.",
-      "Between the topic and the question sits a **problem**: something that is puzzling, worrying or unknown. “Small towns along this river have no data on whether their wells are safe” is a problem. It tells you why the work is worth doing.",
+      "Between the topic and the question comes a **problem**: something that is puzzling, worrying or unknown. “Small towns along this river have no data on whether their wells are safe” is a problem. It tells you why the work is worth doing.",
       "A [[research-question|research question]] is the one thing your study will find out, written so that evidence could answer it. Around it, proposals usually add:",
       {list:[
         "**An aim**: the overall purpose in one sentence (“to find out whether wells near farms are more often contaminated”).",

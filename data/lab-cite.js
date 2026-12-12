@@ -98,7 +98,7 @@ window.CLAB = [
         {a:["Raman, P. (2021). *Salt and stone: A short history of coastal trade*. Harbour Light Press."], expect:"Edition"},
         {a:["Raman, P. (2021). *Salt and stone: A short history of coastal trade* (2nd ed.). London: Harbour Light Press."], expect:"city"},
         {a:["Raman, P. (2021). *Salt and stone: A short history of coastal trade (2nd ed.)*. Harbour Light Press."], expect:"edition isn’t in italics"}],
- hints:["Pattern: Author. (Year). *Title in sentence case* (2nd ed.). Publisher.", "The edition sits between the title and the period: *…trade* (2nd ed.)."],
+ hints:["Pattern: Author. (Year). *Title in sentence case* (2nd ed.). Publisher.", "The edition goes between the title and the period: *…trade* (2nd ed.)."],
  explain:"Editions matter because page numbers and content change between them. APA 7 dropped the publisher’s city that older editions of the style required, so you may still see it in older papers."},
 
 {id:"cl-apa-chapter", group:"apa", title:"Chapter in an edited book", lesson:"t4u4-l2", style:"APA 7",
@@ -237,7 +237,7 @@ window.CLAB = [
         {a:["Okafor, Ngozi, and Tomás Herrera. \"Community Gardens and Neighborhood Trust: Evidence from Three Cities.\" *Urban Green Space Review*, 12(3), 2023, pp. 45–67, https://doi.org/10.5555/ugsr.2023.0345."], expect:"vol. 12"},
         {a:["Okafor, Ngozi, and Tomás Herrera. \"Community Gardens and Neighborhood Trust: Evidence from Three Cities.\" *Urban Green Space Review*, vol. 12, no. 3, 2023, 45–67, https://doi.org/10.5555/ugsr.2023.0345."], expect:"pp."}],
  hints:["Pattern: Surname, First name, and First name Surname. “Title of Article.” *Journal*, vol. x, no. x, Year, pp. x–y, https://doi.org/….", "MLA uses title case for the article title, inside quotation marks, with the period inside the closing mark."],
- explain:"MLA is built around **containers**: the article sits inside a journal, which has a volume and issue. Each piece of information is followed by a comma until the end of the container, then a period."},
+ explain:"MLA is built around **containers**: the article is part of a journal, which has a volume and issue. Each piece of information is followed by a comma until the end of the container, then a period."},
 
 {id:"cl-mla-book", group:"mla", title:"Book (later edition)", lesson:"t4u4-l3", style:"MLA 9",
  task:"Write the MLA works-cited entry for this book (second edition).",

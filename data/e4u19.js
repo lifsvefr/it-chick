@@ -977,7 +977,7 @@ ICA.addUnit({
      "**2026.** At its Ninth Party Congress the North called the South the “most hostile enemy”. Its constitution, revised in March 2026, drops unification wording and describes the DPRK as bordering “the ROK” to the south. Seoul announced a five-year basic plan in March 2026 and a white paper in May 2026 that rules out “unification by absorption”."
     ],
     pro:[
-     "**Domestic debate in the South.** Critics argue that “two-state” language breaks with the special relationship and sits uneasily with Article 3 of the Constitution, which defines the territory as “the Korean peninsula and its adjacent islands”; supporters say it reflects reality and lowers risk.",
+     "**Domestic debate in the South.** Critics argue that “two-state” language breaks with the special relationship and is hard to square with Article 3 of the Constitution, which defines the territory as “the Korean peninsula and its adjacent islands”; supporters say it reflects reality and lowers risk.",
      "**Theory.** Ontological security and identity (what “one nation” means), commitment problems, and the role of great powers all feature in explanations.",
      {warn:"Positions change quickly; check the latest statements from the Ministry of Unification and from KCNA (as quoted by international agencies)."}
     ]

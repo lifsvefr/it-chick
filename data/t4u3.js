@@ -567,7 +567,7 @@ ICA.addUnit({
     {h:"Ratios: odds ratios and their cousins", body:[
       "When the outcome is yes or no, papers often use **logistic regression**, and tables show [[odds-ratio|odds ratios]] (OR), sometimes headed “exp(B)”. Others show risk ratios (RR) or, for time until an event, hazard ratios (HR). All are ratios, so **1 means no difference**, and an interval that includes 1 is compatible with no difference.",
       {ex:"Odds of walking 30+ minutes:\n  owners      180 ÷ 120 = 1.50\n  non-owners  242 ÷ 308 = 0.786\nOdds ratio  1.50 ÷ 0.786 = 1.91\n\nRisk ratio  60.0% ÷ 44.0% = 1.36\n\nAdjusted OR from a logistic model\n(invented): 1.6 (95% CI 1.2 to 2.2)", label:"Worked example: the cross-tab as ratios", mono:true},
-      "An odds ratio of 1.91 doesn’t mean owners were 1.9 times as likely to walk 30 minutes: the risk ratio says 1.36 times. When an outcome is common, as here, the odds ratio sits further from 1 than the risk ratio. Data Literacy Unit 1, Lesson 2 explains why ({{absolute-relative-risk}}).",
+      "An odds ratio of 1.91 doesn’t mean owners were 1.9 times as likely to walk 30 minutes: the risk ratio says 1.36 times. When an outcome is common, as here, the odds ratio is further from 1 than the risk ratio. Data Literacy Unit 1, Lesson 2 explains why ({{absolute-relative-risk}}).",
       {tip:"If a logistic table shows raw coefficients rather than odds ratios, they are on the log-odds scale, where 0 (not 1) means no difference. Check the column heading."}
     ]},
     {h:"What not to over-read", body:[
@@ -858,7 +858,7 @@ ICA.addUnit({
       "Knowing the pattern is like knowing the layout of a supermarket: you can go straight to the aisle you need. The aim is usually in the last paragraph of the Introduction; the main finding is restated at the start of the Discussion; the limitations come near the end of the Discussion.",
       "Not every paper looks like this. Humanities articles in history, literature or philosophy are usually argued essays: they state a thesis early and defend it section by section, often with no Methods heading at all. Reviews summarize many studies. Commentaries give opinions.",
       {key:"The abstract tells you what the authors claim; the Methods and Results tell you whether to believe it."},
-      "Around the main text sit other useful parts: the abstract (a short summary at the top), the references (the works the authors used), and short statements about who funded the work and whether the authors have competing interests. Once you know where each part lives, you can judge a paper’s relevance in a minute and start judging its trustworthiness in an hour."
+      "Around the main text are other useful parts: the abstract (a short summary at the top), the references (the works the authors used), and short statements about who funded the work and whether the authors have competing interests. Once you know where each part lives, you can judge a paper’s relevance in a minute and start judging its trustworthiness in an hour."
      ],
      builder:[
       {h:"Front, middle and back"},
@@ -1114,7 +1114,7 @@ ICA.addUnit({
      builder:[
       {table:[["Part","How to read it"],["Coefficient","Difference in the outcome per one-unit difference in the variable (or for being in a category), others held constant"],["(SE)","Sample-to-sample variation; approximate 95% CI = coefficient ± 1.96 × SE in large samples"],["Stars","p-value thresholds from the note; not size or importance"],["Ref. category","The comparison group for a categorical variable"],["Constant","Prediction when every variable is zero or at its reference; often not meaningful"],["N","Cases used; may fall when data are missing"],["R²","Share of variation accounted for in these data; adjusted R² penalizes extra variables"]]},
       "**Unadjusted and [[adjusted-estimate|adjusted]] columns.** When a coefficient changes after controls are added, part of the raw difference went with those controls, as with confounders. Adjustment covers only what was measured.",
-      "**Ratios.** Logistic regression usually reports [[odds-ratio|odds ratios]]; survival models report hazard ratios. For ratios, 1 means no difference, and an interval including 1 is compatible with none. Raw logistic coefficients are log odds, where 0 means no difference. For common outcomes, an odds ratio sits further from 1 than the risk ratio, so don’t read it as “times as likely” ({{absolute-relative-risk}}).",
+      "**Ratios.** Logistic regression usually reports [[odds-ratio|odds ratios]]; survival models report hazard ratios. For ratios, 1 means no difference, and an interval including 1 is compatible with none. Raw logistic coefficients are log odds, where 0 means no difference. For common outcomes, an odds ratio is further from 1 than the risk ratio, so don’t read it as “times as likely” ({{absolute-relative-risk}}).",
       "**Interactions.** A row such as “dog × woman” tests whether a difference depends on another variable. When an interaction is present, the main rows describe the difference at the reference level of the other variable."
      ],
      pro:[
@@ -1414,7 +1414,7 @@ ICA.addUnit({
      {t:"0.05", why:"0.05 is a common significance threshold for p-values, not a value of an odds ratio."},
      {t:"100", why:"Odds ratios aren’t percentages; 100 would mean the odds are a hundred times higher."}]},
    {id:"t4u3-q51", lesson:"t4u3-l6", level:3, q:"In an invented study, 50% of one group and 25% of another had a common outcome. A news story reports the odds ratio of 3.0 as “three times as likely”. What is the fairest correction?", options:[
-     {t:"They were twice as likely: the risk ratio is 2.0", ok:true, why:"Risk ratio = 50% ÷ 25% = 2.0. Odds: 1.0 against 0.33, so OR = 3.0. For common outcomes the odds ratio sits further from 1, so “times as likely” fits the risk ratio."},
+     {t:"They were twice as likely: the risk ratio is 2.0", ok:true, why:"Risk ratio = 50% ÷ 25% = 2.0. Odds: 1.0 against 0.33, so OR = 3.0. For common outcomes the odds ratio is further from 1, so “times as likely” fits the risk ratio."},
      {t:"Nothing: an odds ratio always means “times as likely”", why:"Only roughly, and only when the outcome is rare. Here the outcome is common and the two ratios differ."},
      {t:"They were 25% more likely, the gap in percentage points", why:"The gap is 25 percentage points, not “25% more likely”, which would be a relative change."},
      {t:"They were three times less likely, since odds ratios run backwards", why:"An odds ratio above 1 means higher odds in the first group, not lower."}]},

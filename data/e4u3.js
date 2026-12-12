@@ -570,7 +570,7 @@ ICA.addUnit({
       {v:110, tol:0.5, why:"That is B’s figure as a percentage of A’s (132 ÷ 120 × 100). The question asked how much higher, which is 10%."}
     ]},
     {id:"e4u3-l4-x7", type:"mcq", q:"In a nested analysis, Dmitri’s regression of 2,000 country-years fits well. He now wants to check that the proposed mechanism really operates inside countries. Which case should he study?", options:[
-      {t:"A case that sits close to the regression line, where the model predicts well.", ok:true, why:"Right. Lieberman recommends on-the-line cases for model-testing: if the mechanism isn’t visible even where the model fits, that is a warning sign."},
+      {t:"A case close to the regression line, where the model predicts well.", ok:true, why:"Right. Lieberman recommends on-the-line cases for model-testing: if the mechanism isn’t visible even where the model fits, that is a warning sign."},
       {t:"The case furthest from the line.", why:"Off-the-line cases help build or repair a model that fits poorly. For testing a well-fitting model’s mechanism, choose on-the-line cases."},
       {t:"Any case chosen because it is in the news this year.", why:"Convenience isn’t a reason. In nested analysis the large-N results guide the choice."},
       {t:"No case: a good regression makes case studies unnecessary.", why:"A regression can’t show the mechanism inside a case, which is exactly what the case study adds."}
