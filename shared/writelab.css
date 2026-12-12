@@ -344,3 +344,23 @@ body:has(.wlwrap) .topbar .in{max-width:1240px}
 .wl-lnl .t{min-width:0;overflow-wrap:anywhere;font-family:var(--wl-font)}
 .wl-lnl b{flex:0 0 auto;font-variant-numeric:tabular-nums;color:var(--soft)}
 .wl-lnl .over b{color:var(--bad)}
+/* the count line: words, and lines for a poem */
+.wl-counts{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-width:0}
+.wl-lcount{font-weight:700;color:var(--ink);white-space:nowrap}
+.wl-lcount.in{color:var(--ok)}
+.wl-lcount.in::after{content:" \2713"}
+/* ☆ Save a version: the name form */
+.wl-vform{display:grid;gap:6px;padding:10px 14px 12px 54px;border-bottom:1px solid var(--line);background:var(--panel)}
+.wl-acts + .wl-vform{padding:10px 12px 12px;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+.wl-vform label{font-weight:700;font-size:.9em;color:var(--ink)}
+.wl-vfr{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.wl-vfr input{flex:1 1 180px;min-width:0;min-height:44px;font:inherit;color:var(--ink);background:var(--wl-sheet);border:1.5px solid var(--line);border-radius:8px;padding:6px 10px}
+.wl-vfr input:focus{border-color:var(--lupine)}
+.wl-vfr .btn{min-height:44px}
+.wl-vren{width:44px;height:44px;flex:0 0 auto;border:0;background:transparent;color:var(--soft);font-size:18px;border-radius:8px;cursor:pointer}
+.wl-vren:hover{background:var(--panel2);color:var(--ink)}
+.wl-vname input{color:var(--ink);font:inherit;font-weight:700}
+/* Check on a short draft */
+.wl-short{border-left:3px solid var(--wl-rule);padding:4px 0 4px 10px;color:var(--ink)}
+@media (min-width:980px){ .wl-sheet > .wl-vform{padding-left:66px} }
+@media (max-width:420px){ .wl-sheet > .wl-vform{padding-left:14px} }

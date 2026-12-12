@@ -357,10 +357,22 @@ function parseHash(){
   return {task:{id:o.task, prompt:clean(o.p, 1200), rubric:o.r ? o.r.split("\n").map(function(x){ return clean(x, 160); }).filter(Boolean).slice(0, 10) : null, title:clean(o.t, 120), text:clean(o.x, 3000), textLabel:clean(o.xl, 40),
     compare:cmp !== o.task ? cmp : "", where:place(o.ul), ltitle:clean(o.lt, 120).replace(/\s+/g, " "), cwhere:place(o.cw), words:words, sec:sec, start:start}, tool:tool || (start && startText(start).tool) || "draft", start:start, doc:"", words:words, sec:sec};
 }
+/* a poem: a starting text with "poem" in its id, or a task whose title names a poem. Its line target comes from the brief
+   ("6 to 14 lines", "write 5 lines"). Lines: the non-empty lines, not headings (a stanza break is an empty line, so it doesn't count) */
+var POEMRE = /\b(?:poems?|poetry|haiku|sonnets?|ghazals?|pantuns?|free verse)\b/i;
+function poemInfo(task, start){
+  if (!/poem/.test(start || "") && !(task && POEMRE.test(task.title || ""))) return null;
+  var src = task ? [task.prompt, task.text].concat(task.rubric || []).join("\n").replace(/\*\*/g, "") : "";
+  var m = /\b(\d{1,2})\s*(?:to|–|-)\s*(\d{1,2})\s+lines\b/i.exec(src), one = m ? null : /\b(?:write|of|has)\s+(\d{1,2})\s+lines\b/i.exec(src);
+  return m ? {min:Math.min(+m[1], +m[2]), max:Math.max(+m[1], +m[2])} : one ? {min:+one[1], max:+one[1]} : {min:0, max:0};
+}
+function poemLines(t){ return String(t || "").split("\n").filter(function(l){ return l.trim() && !/^\s*#{1,6}\s/.test(l); }).length; }
+function linesText(n, P){ return "Lines: " + n + (P && P.max ? " of " + (P.min === P.max ? P.max : P.min + "–" + P.max) : ""); }
+WL.poemInfo = poemInfo; WL.poemLines = poemLines;
 function docKey(H){ return H.task ? H.task.id : "free" + (H.start ? "|s:" + H.start : H.doc === "fw" ? "|fw" : ""); }
 function docTitle(){ if (TASK) return TASK.title || "Writing task"; if (START) return startText(START).name; return DOCF === "fw" ? "Freewriting" : "My draft"; }
 
-var TASK = null, TOOL = "draft", START = "", DOCF = "", KEY = "", DOC = null, A = null, app = null, bar = null, ED = null, GEN = 0;
+var POEM = null, TASK = null, TOOL = "draft", START = "", DOCF = "", KEY = "", DOC = null, A = null, app = null, bar = null, ED = null, GEN = 0;
 var VIEW = {show:{long:1, passive:1, noun:1, filler:1, plain:1, repeat:1}, flash:null, read:null, note:null};
 
 /* =====================================================================
@@ -374,7 +386,7 @@ function render(){
   var key = docKey(H);
   var tool = H.tool || (L.lastTool && TOOLS[L.lastTool] && L.lastTool !== "free" ? L.lastTool : "draft");
   if (key === KEY && ED && $("wl-sheet")){ setTool(tool, true); return Promise.resolve(); }
-  TOOL = tool; KEY = key;
+  TOOL = tool; KEY = key; POEM = poemInfo(TASK, START);
   if (TASK) remember(L);
   return mount();
 }
@@ -439,13 +451,13 @@ function mount(){
     '<div class="wl-grid">' +
       '<div class="wl-main">' + (TASK && TASK.compare ? '<div class="wl-bab" id="wl-bab"><button type="button" class="btn wl-babtn" id="wl-babtn" aria-controls="wl-panel"><span aria-hidden="true">⇄</span> Before and after</button><span class="small muted" id="wl-babm">Your draft from ' + esc(TASK.cwhere || cmpWhere(TASK.compare)) + ' beside this one</span></div>' : '') + (TASK ? taskPanel() : '') +
         '<section class="wl-sheet" id="wl-sheet" aria-label="Your text">' +
-          '<div class="wl-sbar"><span class="wl-count" id="wl-count">0 words</span><span class="wl-mode" id="wl-mode"></span><span class="wl-saves"><span class="wl-status" id="wl-status" title="Your text saves automatically on this device as you type"></span><button type="button" class="wl-vbtn" id="wl-vbtn" title="Keep a named copy you can compare later (Ctrl+S)">☆ Save a version</button></span></div>' +
+          '<div class="wl-sbar" id="wl-sbar"><span class="wl-counts"><span class="wl-count" id="wl-count">0 words</span>' + (POEM ? '<span class="wl-count wl-lcount" id="wl-lcount">' + esc(linesText(0, POEM)) + '</span>' : '') + '</span><span class="wl-mode" id="wl-mode"></span><span class="wl-saves"><span class="wl-status" id="wl-status" title="Your text saves automatically on this device as you type"></span><button type="button" class="wl-vbtn" id="wl-vbtn" title="Keep a named copy you can compare later (Ctrl+S)">☆ Save a version</button></span></div>' +
           '<div class="wl-meter" id="wl-meter" hidden><i id="wl-meteri"></i><b id="wl-meterb" hidden></b></div>' +
           '<div class="wl-cue" id="wl-cue" hidden></div>' +
           '<div class="wl-fill" id="wl-fill" hidden></div>' +
           '<div class="wl-scroll" id="wl-scroll"><div class="wl-page" id="wl-page"><div class="wl-gut" id="wl-gut"></div>' +
             '<div class="wl-text" id="wl-text"><div class="wl-backd" id="wl-back" aria-hidden="true"></div>' +
-            '<textarea id="wl-ed" class="wl-ed" spellcheck="true" autocapitalize="sentences" aria-label="Your text" aria-describedby="wl-count"></textarea></div></div></div>' +
+            '<textarea id="wl-ed" class="wl-ed" spellcheck="true" autocapitalize="sentences" aria-label="Your text" aria-describedby="wl-count' + (POEM ? ' wl-lcount' : '') + '"></textarea></div></div></div>' +
           '<div class="wl-note" id="wl-note" hidden></div>' +
         '</section>' +
       '</div>' +
@@ -497,7 +509,7 @@ function taskPanel(){
 function bindShell(){
   qa(".wl-tab").forEach(function(a){ a.onclick = function(e){ e.preventDefault(); setTool(a.getAttribute("data-tool")); }; });
   var bb = $("wl-babtn"); if (bb) bb.onclick = function(){ showBA(); };
-  $("wl-vbtn").onclick = function(){ saveVersion(); };
+  $("wl-vbtn").onclick = function(){ askVersion(this); };
   var lk = $("wl-lesson"); if (lk) lk.onclick = function(e){ var b = backInfo(); if (b && b.same && history.length <= ENTRY_LEN){ e.preventDefault(); saveNow(); history.back(); } else saveNow(); };
   try { var tb = bar.querySelector(".labback"); if (tb && lk) tb.parentNode.removeChild(tb); } catch(x){}
   var tg = $("wl-togo"); if (tg) tg.onclick = function(){ var sh = $("wl-sheet"); sh.scrollIntoView({behavior:reduced() ? "auto" : "smooth", block:"start"}); try { ED.focus({preventScroll:true}); } catch(x){} };
@@ -565,7 +577,7 @@ function onInput(){
   saveSoon();
 }
 function onKey(e){
-  if ((e.ctrlKey || e.metaKey) && (e.key === "s" || e.key === "S")){ e.preventDefault(); saveVersion(); return; }
+  if ((e.ctrlKey || e.metaKey) && (e.key === "s" || e.key === "S")){ e.preventDefault(); askVersion(ED); return; }
   if (e.key === "Escape" && !$("wl-note").hidden){ hideNote(); return; }
   if (FW.on && (e.key === "Backspace" || e.key === "Delete")) fwBack();
 }
@@ -583,6 +595,7 @@ function counts(){
   var t = plural(A.words, "word"), W = TASK && TASK.words;
   if (W) t += A.words < W[0] ? " · " + (W[0] - A.words) + " to go" : A.words > W[1] ? " · " + (A.words - W[1]) + " over" : " · in range";
   c.textContent = t;
+  var lc = $("wl-lcount"); if (lc && POEM){ var n = poemLines(A.text); lc.textContent = linesText(n, POEM); lc.className = "wl-count wl-lcount" + (POEM.max && n >= POEM.min && n <= POEM.max ? " in" : ""); }
   meter();
 }
 function meter(){
@@ -602,8 +615,8 @@ function fmtClock(ms){ var s = Math.ceil(ms / 1000); return Math.floor(s / 60) +
 /* ---------- the sheet: the marks behind the text, the margin, the note under the text ---------- */
 function markRanges(){
   var R = [];
-  if (TOOL === "check" && A) A.issues.forEach(function(x, i){ if (VIEW.show[x.kind]) R.push({s:x.s, e:x.e, c:"m-" + x.kind, i:i}); });
-  if (TOOL === "check" && A) A.issues.forEach(function(x){ if (x.kind === "repeat" && VIEW.show.repeat) R.push({s:x.prev.s, e:x.prev.e, c:"m-rep0"}); });
+  if (TOOL === "check" && A && checkReady(A)) A.issues.forEach(function(x, i){ if (VIEW.show[x.kind]) R.push({s:x.s, e:x.e, c:"m-" + x.kind, i:i}); });
+  if (TOOL === "check" && A && checkReady(A)) A.issues.forEach(function(x){ if (x.kind === "repeat" && VIEW.show.repeat) R.push({s:x.prev.s, e:x.prev.e, c:"m-rep0"}); });
   if (VIEW.read) R.push({s:VIEW.read.s, e:VIEW.read.e, c:"m-read", id:"wl-read"});
   if (VIEW.flash) R.push({s:VIEW.flash.s, e:VIEW.flash.e, c:"m-flash", id:"wl-flash"});
   return R;
@@ -690,7 +703,7 @@ function hideNote(){ var n = $("wl-note"); if (n){ n.hidden = true; n.innerHTML 
 function bindWhy(root){ qa(".wl-why", root).forEach(function(b){ b.onclick = function(){ var t = b.parentNode.nextElementSibling, open = t.hidden; t.hidden = !open; b.setAttribute("aria-expanded", String(open)); }; }); }
 function onCaret(){
   READ.caret = ED.selectionStart;
-  if (TOOL !== "check" || !A) return;
+  if (TOOL !== "check" || !A || !checkReady(A)) return;
   var p = ED.selectionStart, hits = []; A.issues.forEach(function(x, i){ if (VIEW.show[x.kind] && p >= x.s && p <= x.e && x.kind !== "long") hits.push(i); });
   if (!hits.length) A.issues.forEach(function(x, i){ if (VIEW.show[x.kind] && x.kind === "long" && p >= x.s && p <= x.e) hits.push(i); });
   if (hits.length){ if (!VIEW.note || VIEW.note.join() !== hits.join()) showNote(hits); } else if (VIEW.note) hideNote();
@@ -764,10 +777,21 @@ PANEL.draft = {
 };
 
 /* ---------- Check ---------- */
+/* Check runs on any draft with one full sentence or five words. A short draft gets the checks that work on a few words
+   (long sentences, passive, heavy nouns, filler, plain language, repeats); the reading level and the sentence mix wait for more text */
+var CHECK_MIN = 5, GRADE_MIN = 30, MIX_MIN = 3;
+function checkReady(a){ return !!a && (a.words >= CHECK_MIN || /[A-Za-z0-9\u00C0-\u024F]["'\u2019\u201d)]*[.!?]/.test(a.text)); }
+function checkShort(a){
+  if (!a || !a.words || !checkReady(a)) return "";
+  var off = []; if (a.words < GRADE_MIN) off.push("the reading level needs " + GRADE_MIN + " words"); if (a.nsent < MIX_MIN) off.push("the sentence mix needs " + MIX_MIN + " sentences");
+  return off.length ? "Some checks need a longer draft, so they\u2019re off for now: " + off.join(", and ") + "." : "";
+}
+WL.checkReady = checkReady; WL.checkShort = checkShort;
 PANEL.check = {
   mount:function(p){
     var L = lst();
     p.innerHTML = '<h2 class="wl-ph">Check</h2><p class="small muted wl-pd">Simple rules mark places to look again. They are guesses, not a grammar check: you decide what to change. Tap a mark in the margin, or put the cursor in a marked word, to see why.</p>' +
+      '<p class="small wl-short" id="wl-short" hidden></p>' +
       '<div class="wl-kinds" role="group" aria-label="Show these marks" id="wl-kinds"></div>' +
       '<section class="wl-chart" aria-labelledby="wl-chh"><div class="wl-chhead"><h3 id="wl-chh">Sentence lengths</h3><div class="wl-step" role="group" aria-label="What counts as long"><span class="small">Long at</span><button type="button" class="btn small" id="wl-lm" aria-label="Fewer words">−</button><b id="wl-lv" aria-live="polite">' + (L.long || 25) + '</b><button type="button" class="btn small" id="wl-lp" aria-label="More words">+</button><span class="small">words</span></div></div>' +
         '<div class="wl-bars" id="wl-bars" role="toolbar" aria-label="One bar per sentence. Use the arrow keys, and Enter to jump to a sentence."></div><p class="small wl-var" id="wl-var"></p></section>' +
@@ -779,7 +803,8 @@ PANEL.check = {
   },
   update:function(){
     if (!$("wl-kinds") || !A) return;
-    $("wl-kinds").innerHTML = KINDS.map(function(k){ return '<button type="button" class="wl-kind k-' + k[0] + '" data-kind="' + k[0] + '" aria-pressed="' + (VIEW.show[k[0]] ? "true" : "false") + '"><i aria-hidden="true"></i>' + esc(k[2]) + ' <b>' + A.count[k[0]] + '</b></button>'; }).join("");
+    var sh = $("wl-short"), why = checkShort(A), ready = checkReady(A); sh.hidden = !why; sh.textContent = why;
+    $("wl-kinds").innerHTML = KINDS.map(function(k){ return '<button type="button" class="wl-kind k-' + k[0] + '" data-kind="' + k[0] + '" aria-pressed="' + (VIEW.show[k[0]] ? "true" : "false") + '"><i aria-hidden="true"></i>' + esc(k[2]) + ' <b>' + (ready ? A.count[k[0]] : 0) + '</b></button>'; }).join("");
     qa("[data-kind]").forEach(function(b){ b.onclick = function(){ var k = b.getAttribute("data-kind"); VIEW.show[k] = !VIEW.show[k]; b.setAttribute("aria-pressed", String(!!VIEW.show[k])); paint(); PANEL.check.finds(); }; });
     this.chart(); this.grade(); this.finds();
   },
@@ -793,7 +818,7 @@ PANEL.check = {
       b.onkeydown = function(e){ var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? bars.length - 1 : -1; if (j < 0 || j >= bars.length) return; e.preventDefault(); b.tabIndex = -1; bars[j].tabIndex = 0; bars[j].focus(); };
     });
     var v = $("wl-var"), avg = Math.round(A.avg), longN = A.count.long;
-    var note = S.length < 3 ? "Average: " + avg + " words." : A.sd < 3.5 ? "Most sentences are about the same length (" + A.min + "–" + A.max + " words). A short sentence now and then gives the reader a rest and makes a point land." : "Your sentences run from " + A.min + " to " + A.max + " words (average " + avg + ")." + (avg <= 20 ? " That mix keeps the reading lively." : "");
+    var note = S.length < MIX_MIN ? "Average: " + avg + " words." : A.sd < 3.5 ? "Most sentences are about the same length (" + A.min + "–" + A.max + " words). A short sentence now and then gives the reader a rest and makes a point land." : "Your sentences run from " + A.min + " to " + A.max + " words (average " + avg + ")." + (avg <= 20 ? " That mix keeps the reading lively." : "");
     if (avg > 20) note += " The average is above 20 words: try splitting the longest ones.";
     v.textContent = note + (longN ? " " + plural(longN, "sentence is", "sentences are") + " " + L + " words or more." : "");
   },
@@ -809,6 +834,7 @@ PANEL.check = {
       if (!list.length || !VIEW.show[k[0]]) return "";
       return '<section class="wl-fg k-' + k[0] + '"><h3><i aria-hidden="true"></i>' + esc(k[1]) + ' <span class="n">' + list.length + '</span> <button type="button" class="wl-why" aria-expanded="false">Why?</button></h3><p class="small wl-whyt" hidden>' + WHY[k[0]] + '</p><ul>' +
         list.slice(0, 30).map(function(p){ var l = issueLine(p[0]); return '<li><button type="button" class="wl-find" data-i="' + p[1] + '"><q>' + esc(l.q) + '</q><span>' + esc(l.fix) + '</span></button></li>'; }).join("") + (list.length > 30 ? '<li class="small muted">…and ' + (list.length - 30) + ' more.</li>' : '') + '</ul></section>'; }).join("");
+    if (A.words && !checkReady(A)) html = '<p class="small muted">Write one full sentence, or five words or more, and the checks start.</p>';
     box.innerHTML = html || (A.words ? '<p class="wl-clean">Nothing marked. Read it aloud once more, and trust your ear.</p>' : '<p class="small muted">Write or paste some text, and the marks appear as you type.</p>');
     bindWhy(box);
     qa(".wl-find", box).forEach(function(b){ b.onclick = function(){ var i = +b.getAttribute("data-i"), x = A.issues[i]; jumpTo(x.s, x.e); showNote([i]); }; });
@@ -1025,7 +1051,32 @@ function loadBefore(){
 }
 WL.loadBefore = loadBefore;
 var VERS = [], CMP = {a:"", b:"now", view:"inline", auto:true, key:""};
-function vname(v){ return (v.name && String(v.name).trim()) || "Version " + (v.n || ""); }
+/* a version's name: the learner's own, or "Version 3 · Dec 12" (older versions saved without a name or number get one from their place in the list) */
+function vday(ts){ try { return new Date(ts).toLocaleDateString("en-US", {month:"short", day:"numeric"}); } catch(e){ return ""; } }
+function vdefault(n, ts){ var d = vday(ts); return "Version " + n + (d ? " · " + d : ""); }
+function vname(v){ var nm = v.name && String(v.name).trim(); if (nm) return nm; var i = VERS.indexOf(v); return vdefault(v.n || (i > -1 ? i + 1 : VERS.length + 1), v.ts); }
+function vnext(vs){ return vs.reduce(function(m, x){ return Math.max(m, x.n || 0); }, vs.length) + 1; }
+function vclean(nm){ return String(nm || "").replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 40); }
+/* ☆ Save a version: a small form under the button, with the name ready to keep or change. Enter saves; Escape closes it. */
+function askVersion(opener){
+  if (!ED) return;
+  var old = $("wl-vform"); if (old){ old.parentNode.removeChild(old); }
+  var host = opener && opener.id === "wl-vsave" ? opener.parentNode : $("wl-sbar"), back = opener && opener.id !== "wl-ed" ? opener : ED;
+  if (!host) return saveVersion();
+  versions(KEY).then(function(vs){
+    var f = document.createElement("form"); f.className = "wl-vform"; f.id = "wl-vform"; f.setAttribute("aria-label", "Save a version");
+    f.innerHTML = '<label for="wl-vfn">Name this version</label><div class="wl-vfr"><input type="text" id="wl-vfn" maxlength="40" autocomplete="off" value="' + esc(vdefault(vnext(vs), Date.now())) + '"><button type="submit" class="btn small primary">Save</button><button type="button" class="btn small" id="wl-vfx">Cancel</button></div>';
+    host.parentNode.insertBefore(f, host.nextSibling);
+    var inp = $("wl-vfn");
+    function close(){ if (f.parentNode) f.parentNode.removeChild(f); try { back.focus({preventScroll:true}); } catch(e){} }
+    f.onsubmit = function(e){ e.preventDefault(); var nm = vclean(inp.value); close(); saveVersion(null, nm); };
+    $("wl-vfx").onclick = function(){ close(); say("Not saved."); };
+    f.addEventListener("keydown", function(e){ if (e.key === "Escape"){ e.preventDefault(); e.stopPropagation(); close(); say("Not saved."); } });
+    try { inp.focus({preventScroll:true}); inp.select(); } catch(e){}
+    try { f.scrollIntoView({block:"nearest"}); } catch(e){}
+  });
+}
+WL.askVersion = askVersion;
 function saveVersion(e, name){
   if (!ED) return Promise.resolve();
   var v = {key:KEY, task:TASK ? TASK.id : "free", title:docTitle(), ts:Date.now(), text:ED.value, words:countWords(ED.value), best:false};
@@ -1033,8 +1084,8 @@ function saveVersion(e, name){
   saveNow();
   return versions(KEY).then(function(vs){
     var last = vs[vs.length - 1]; if (last && v.ts < last.ts + 1000) v.ts = last.ts + 1000;
-    v.n = vs.reduce(function(m, x){ return Math.max(m, x.n || 0); }, vs.length) + 1;
-    v.name = name || "Version " + v.n;
+    v.n = vnext(vs);
+    v.name = vclean(name) || vdefault(v.n, v.ts);
     return putVersion(v);
   }).then(function(id){
     if (id == null){ toast("This version couldn’t be saved. The device’s storage may be full: download a .txt to keep a copy."); return; }
@@ -1051,7 +1102,7 @@ PANEL.compare = {
       '<section class="wl-ba" id="wl-ba" hidden tabindex="-1" aria-labelledby="wl-bah"></section>' +
       '<section id="wl-vlist" aria-label="Saved versions"><p class="small muted">Loading…</p></section>' +
       '<section class="wl-cmp" id="wl-cmp" hidden></section>';
-    $("wl-vsave").onclick = function(){ saveVersion(); }; $("wl-bring2").onclick = bringPicker; $("wl-copy2").onclick = copyAll; $("wl-dl2").onclick = download;
+    $("wl-vsave").onclick = function(){ askVersion(this); }; $("wl-bring2").onclick = bringPicker; $("wl-copy2").onclick = copyAll; $("wl-dl2").onclick = download;
     if (CMP.key !== KEY){ CMP.key = KEY; CMP.a = ""; CMP.b = "now"; CMP.auto = true; }
     if (TASK && TASK.compare && !CMP.a){ CMP.a = "before"; CMP.auto = false; }
     this.update();
@@ -1081,17 +1132,22 @@ PANEL.compare = {
     if (!vs.length){ box.innerHTML = '<p class="small muted">No saved versions yet. Tap ☆ Save a version (or press Ctrl+S) when you reach a good point.</p>'; return; }
     box.innerHTML = '<h3>Saved versions <span class="n">' + vs.length + '</span></h3><ul class="wl-vers">' + vs.map(function(v){
       return '<li data-v="' + v.id + '"><div class="wl-vrow"><button type="button" class="wl-star" aria-pressed="' + (v.best ? "true" : "false") + '" aria-label="' + (v.best ? "Your best version" : "Mark as your best version") + '" title="Best version">' + (v.best ? "★" : "☆") + '</button>' +
-        '<label class="wl-vname"><span class="sr-only">Name</span><input type="text" value="' + esc(vname(v)) + '" maxlength="40"></label></div>' +
+        '<label class="wl-vname"><span class="sr-only">Name of this version (type to rename)</span><input type="text" value="' + esc(vname(v)) + '" maxlength="40" autocomplete="off"></label><button type="button" class="wl-vren" data-act="ren" aria-label="Rename ' + esc(vname(v)) + '" title="Rename">✎</button></div>' +
         '<div class="wl-vmeta small muted">' + esc(when(v.ts)) + ' · ' + plural(v.words || countWords(v.text), "word") + '</div>' +
-        '<div class="wl-vbtns"><button type="button" class="btn small" data-act="cmp">Compare with now</button><button type="button" class="btn small" data-act="open">Open</button><button type="button" class="btn small ghost" data-act="del">Delete</button></div></li>'; }).join("") + '</ul>';
+        '<div class="wl-vbtns"><button type="button" class="btn small" data-act="cmp">Compare with now</button><button type="button" class="btn small" data-act="open">Open</button><button type="button" class="btn small ghost" data-act="del" aria-label="Delete ' + esc(vname(v)) + '">Delete</button></div></li>'; }).join("") + '</ul>';
     qa("li[data-v]", box).forEach(function(li){
       var id = +li.getAttribute("data-v"), v = VERS.filter(function(x){ return x.id === id; })[0];
       li.querySelector(".wl-star").onclick = function(){ var on = !v.best; Promise.all(VERS.filter(function(x){ return x.best && x.id !== id; }).map(function(x){ x.best = false; return putVersion(x); })).then(function(){ v.best = on; return putVersion(v); }).then(function(){ PANEL.compare.list(); say(on ? vname(v) + " is your best version." : "Best mark removed."); }); };
-      var inp = li.querySelector(".wl-vname input"); inp.onchange = function(){ var nm = inp.value.replace(/\s+/g, " ").trim().slice(0, 40); v.name = nm || "Version " + v.n; putVersion(v).then(function(){ PANEL.compare.cmp(); }); };
+      var inp = li.querySelector(".wl-vname input"), was = inp.value;
+      inp.onchange = function(){ var nm = vclean(inp.value); v.name = nm || vdefault(v.n || VERS.indexOf(v) + 1, v.ts); inp.value = v.name; was = v.name;
+        li.querySelector('[data-act="ren"]').setAttribute("aria-label", "Rename " + v.name); li.querySelector('[data-act="del"]').setAttribute("aria-label", "Delete " + v.name);
+        putVersion(v).then(function(){ PANEL.compare.cmp(); say("Renamed: " + v.name + "."); }); };
+      inp.onkeydown = function(e){ if (e.key === "Enter"){ e.preventDefault(); inp.blur(); } else if (e.key === "Escape"){ e.preventDefault(); inp.value = was; inp.blur(); } };
+      li.querySelector('[data-act="ren"]').onclick = function(){ try { inp.focus(); inp.select(); } catch(e){} };
       li.querySelector('[data-act="cmp"]').onclick = function(){ CMP.a = String(id); CMP.b = "now"; CMP.auto = false; PANEL.compare.cmp(true); };
       li.querySelector('[data-act="open"]').onclick = function(){ openVersion(v); };
       var del = li.querySelector('[data-act="del"]');
-      del.onclick = function(){ if (del.getAttribute("data-sure")){ delVersion(id).then(function(){ PANEL.compare.update(); say("Deleted."); }); return; } del.setAttribute("data-sure", "1"); del.textContent = "Delete? Tap again"; setTimeout(function(){ if (del.isConnected){ del.removeAttribute("data-sure"); del.textContent = "Delete"; } }, 4000); };
+      del.onclick = function(){ if (del.getAttribute("data-sure")){ var nm = vname(v); delVersion(id).then(function(){ PANEL.compare.update(); say("Deleted " + nm + "."); setTimeout(function(){ var h = $("wl-vsave"); if (h) try { h.focus({preventScroll:true}); } catch(e){} }, 150); }); return; } del.setAttribute("data-sure", "1"); del.textContent = "Delete? Tap again"; setTimeout(function(){ if (del.isConnected){ del.removeAttribute("data-sure"); del.textContent = "Delete"; } }, 4000); };
     });
   },
   cmp:function(scroll){
