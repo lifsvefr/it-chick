@@ -232,14 +232,14 @@ var CORE = (function(){
     return k % L;
   }
   /* the later farm rules (field index at: field at + 1): each starts there and stays on (TUNE.late has the numbers) */
-  var LATE = [{at: 14, id: "quick", name: "THE CATS ARE QUICKER"}, {at: 17, id: "naps", name: "SHORTER NAPS"}, {at: 20, id: "shy", name: "HENS ARE SHY"},
-    {at: 23, id: "yarn", name: "LESS YARN"}, {at: 26, id: "hunt", name: "THE CATS HUNT LONGER"}];
+  var LATE = [{at: 14, id: "quick", name: "EVEN FASTER CATS"}, {at: 17, id: "naps", name: "SHORTER NAPS"}, {at: 20, id: "shy", name: "HENS ARE SHY"},
+    {at: 23, id: "yarn", name: "LESS YARN"}, {at: 26, id: "hunt", name: "CATS CHASE LONGER"}];
   function lateOn(n, id){ for (var i = 0; i < LATE.length; i++) if (LATE[i].id === id) return n >= LATE[i].at; return false; }
   function lateStart(n){ for (var i = 0; i < LATE.length; i++) if (LATE[i].at === n) return LATE[i]; return null; }
   function playCats(n){ return n < 2 ? 1 : n < 6 ? 2 : 3; }
   function playBuild(n, seed){
     var L = playLayout(n, seed), M = make(L, L.rows, n);
-    if (lateOn(n, "yarn")) for (var i = M.seed.length - 1; i >= 0; i--) if (M.seed[i] === 2){ M.seed[i] = 1; break; }   /* LESS YARN: the last one is plain grain */
+    if (lateOn(n, "yarn") && M.seed.filter(function(v){ return v === 2; }).length > 2) for (var i = M.seed.length - 1; i >= 0; i--) if (M.seed[i] === 2){ M.seed[i] = 1; break; }   /* LESS YARN: the last one is plain grain, never below 2 yarn balls */
     M.glitches = Math.min(playCats(n), M.ports.length);
     return reach(M);
   }
@@ -1478,14 +1478,14 @@ function lateSay(id){
   return {quick: "The cats are quicker: +" + Math.round(100 * (quickBy(G.field) - 1)) + "% now, and a little more every 3 fields.",
     naps: "Shorter naps: a yarn ball makes the cats nap for " + napSecs().toFixed(1) + " seconds.",
     shy: "Hens are shy: they come out less often.",
-    yarn: "Less yarn: one yarn ball fewer on each field.",
-    hunt: "The cats hunt longer: " + huntSecs() + " seconds of chasing, then " + (c[0] - huntSecs()) + " of wandering."}[id];
+    yarn: "Less yarn: one fewer yarn ball on each field.",
+    hunt: "Cats chase longer: " + huntSecs() + " seconds of chasing, then " + (c[0] - huntSecs()) + " seconds of wandering."}[id];
 }
 function lateHTML(){
   if (!G || !G.play) return "";
   var on = CORE.LATE.filter(function(e){ return CORE.lateOn(G.field, e.id); });
   if (!on.length) return "";
-  return '<p class="rg-keys cc-late-h"><b>Farm rules now</b> (one more every 3 fields)</p><ul class="rg-keys cc-rules cc-late">' +
+  return '<p class="rg-keys cc-late-h"><b>Active farm rules</b> (a new one every 3 fields)</p><ul class="rg-keys cc-rules cc-late">' +
     on.map(function(e){ return '<li><span aria-hidden="true">' + LATE_ICON[e.id] + '</span> ' + lateSay(e.id) + '</li>'; }).join("") + '</ul>';
 }
 function menuHTML(){
