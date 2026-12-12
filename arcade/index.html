@@ -31,6 +31,9 @@
 <script src="../shared/chipmusic.js?v=2"></script>
 <script src="../shared/arcadefx.js?v=10"></script>
 <script src="../shared/chickpix.js?v=1"></script>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="prizes.css?v=1">
+<script src="../shared/prizes.js?v=1"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just play, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -145,7 +148,8 @@
 .lc .sub{font-size:.84em}
 .lc .ft{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .stag{font-family:var(--pixel);font-size:10px;line-height:1.3;padding:2px 6px;color:#3b2419;background:var(--st,#ffd65c)}
-.st-rev{--st:#f6968c}.st-des{--st:#c0a8cc}.st-cod{--st:#a9d18e}.st-his{--st:#ffd65c}
+.st-rev{--st:#f6968c}.st-des{--st:#c0a8cc}.st-cod{--st:#a9d18e}.st-his{--st:#ffd65c}.st-eng{--st:#86b9e0}
+.lc .art canvas{display:block;width:100%;height:100%;image-rendering:pixelated;background:#2b1a12}
 /* Lesson games and Japanese: compact pixel buttons, three to a row on phones */
 .lb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;text-align:center;padding:8px 4px;border-radius:8px;background:var(--lbc,#ffd65c);color:#3b2419;box-shadow:0 3px 0 var(--hEdge);min-height:44px}
 .lb .nm{font-size:11px;letter-spacing:.02em}
@@ -521,7 +525,7 @@ function card(mode, name, key, sub, c, o){
 }
 function learnCard(mode, name, key, sub, acc, tag, o){
   var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '');
-  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+art(o.art || mode)+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
+  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+(o.pic ? '<canvas width="120" height="36" data-pic="'+o.pic+'" aria-hidden="true"></canvas>' : art(o.art || mode))+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
     '<span class="ft"><span class="stag '+tag[0]+'">'+tag[1]+'</span>'+plate(key, o)+'</span></a>';
 }
 function bigCard(name, kind, sub, href, key, pic){
@@ -547,16 +551,46 @@ function drawFence(CP, c){
   for (var p = 4; p < c.width; p += 12){ CP.px(p, 1, 4, 15, K); CP.px(p + 1, 2, 2, 13, F); CP.px(p + 1, 2, 1, 12, L); CP.px(p + 1, 0, 2, 1, K); }
 }
 function picCoop(CP, x){
-  var map = ["TPGFGPBG", "PPPPPPPP", "GFBPGGPF"], T = 20, SP = CP.sprites();
-  function at(c, r){ return r < 0 || r > 2 || c < 0 || c > 7 ? true : map[r][c] === "P"; }
+  /* Coop Corners as it looks now (Dec 2026): a corner coop (hen house on the fence, straw porch, gate onto the column),
+     the row path with plump outlined grains, the chick pecking her way right, Mochi (orange tabby) coming the other way,
+     a yarn ball under the coop and Soba (grey) walking up a side path. Tiles of 20 px, as the game's art. */
+  var map = ["GGFGTGBG", "GCPPPPPP", "GPGBFGPG"], T = 20, SP = CP.sprites(), K = CP.C.K, Z = 2.5;
+  function open(c, r){ return r < 0 || r > 2 || c < 0 || c > 7 ? false : map[r][c] !== "G" && map[r][c] !== "F" && map[r][c] !== "B" && map[r][c] !== "T"; }
   map.forEach(function(row, r){ for (var c = 0; c < 8; c++){ var X = c * T, Y = r * T, k = row[c];
-    if (k === "P") CP.pathTile(X, Y, r * 8 + c, [at(c, r - 1), at(c + 1, r), at(c, r + 1), at(c - 1, r)]);
+    if (k === "P" || k === "C") CP.pathTile(X, Y, r * 8 + c, [open(c, r - 1), open(c + 1, r) || c === 7, open(c, r + 1), open(c - 1, r)]);
     else if (k === "F") CP.flowers(X, Y, r * 8 + c); else CP.grass(X, Y, r * 8 + c);
     if (k === "B") CP.bush(X, Y); if (k === "T") CP.tree(X, Y); } });
-  [[1, 0], [0, 1], [4, 1], [5, 1], [3, 2], [6, 2]].forEach(function(g){ CP.grain(g[0] * T, g[1] * T, 0); });
-  CP.blob(5 * T + 10, 10, 4, 4, "#f6968c", CP.C.K); CP.px(5 * T + 8, 8, 2, 1, "#fffcf0"); CP.px(5 * T + 9, 11, 3, 1, "#d9644a");   /* a yarn ball */
-  x.drawImage(SP.chick, 2 * T, T);
-  PIC_CAT.forEach(function(row, j){ for (var i = 0; i < row.length; i++){ var k = PIC_GREY[row[i]]; if (k) CP.px(6 * T + i + 1, T + j, 1, 1, k); } });
+  /* the corner coop on tile (1, 1), drawn in the game's field px (8 a tile) at 2.5 art px each (coop.js coopCorner) */
+  var tx = T, ty = T;
+  function r(a, b, w, h, col){ var x0 = Math.round(tx + a * Z), y0 = Math.round(ty + b * Z); CP.px(x0, y0, Math.round(tx + (a + w) * Z) - x0, Math.round(ty + (b + h) * Z) - y0, col); }
+  var roof = "#7a3f2c", roof2 = "#94523a", wall = "#f8edd8", wall2 = "#ead8b8", door2 = "#6e4630", straw = "#e9bf55", straw2 = "#c9952f", fleck = "#fff0a8", ramp2 = "#c08a5c", rail = "#8c5c3e", hy = -9, hh = 16;
+  r(-5, hy, 3, 1, K); r(-6, hy + 1, 5, 1, roof2); r(-7, hy + 2, 7, 1, roof); r(-8, hy + 3, 9, 1, roof2); r(-8, hy + 4, 9, 1, K);
+  r(-8, hy + 5, 9, hh - 6, wall); r(-8, hy + 5, 1, hh - 5, K); r(0, hy + 5, 1, hh - 5, K); r(-8, hy + hh - 1, 9, 1, K); r(-7, hy + hh - 4, 7, 1, wall2);
+  r(-6, hy + 6, 2, 2, K); r(-6, hy + 6, 1, 1, "#ffd65c");
+  r(-2, 1, 3, 6, door2); r(-2, 0, 3, 1, K); r(-3, 1, 1, 6, K);
+  r(1, 1, 7, 6, straw); r(2, 2, 1, 1, straw2); r(5, 3, 2, 1, straw2); r(3, 5, 1, 1, fleck); r(6, 5, 1, 1, fleck);
+  r(1, 0, 7, 2, rail); r(1, 0, 7, 1, K); r(1, 7, 7, 1, straw2); r(1, 6, 1, 3, K); r(7, 6, 1, 3, K); r(0, 8, 1, 4, rail); r(-1, 8, 1, 4, K); r(2, 8, 5, 1, ramp2);
+  r(8, 1, 1, 6, straw); r(8, 5, 1, 1, ramp2); r(8, 6, 1, 1, rail); r(7, 0, 2, 1, K);
+  /* grains: the game's 6 x 6 seed at 2 px a pixel, with its shadow */
+  var GR = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GC = {K: "#4a2a12", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
+  function grain(c, rw){ var X = c * T + 4, Y = rw * T + 3; CP.px(X + 2, Y + 13, 8, 2, "rgba(59,36,25,.28)");
+    GR.forEach(function(line, j){ for (var i = 0; i < 6; i++){ var k = line[i]; if (k !== ".") CP.px(X + i * 2, Y + j * 2, 2, 2, GC[k]); } }); }
+  [[3, 1], [4, 1], [6, 1], [7, 1]].forEach(function(g){ grain(g[0], g[1]); });
+  /* a yarn ball on the column under the coop (coop.js YARN at 2 px) */
+  var YA = ["....KKKK....", "..KKPPPPKK..", ".KPPpPPPPPK.", ".KPpPPPpPHK.", "KPPpPPpPPPPK", "KPPPpPpPPPPK", "KPPPPpPPpPPK", "KPPPpPPpPPPK", ".KPpPPpPPPK.", ".KPPPPPPPPK.", "..KKPPPPKK..", "....KKKK...."], YC = {K: K, P: "#f6968c", p: "#d9644a", H: "#fffcf0"};
+  YA.forEach(function(line, j){ for (var i = 0; i < 12; i++){ var k = line[i]; if (k !== ".") CP.px(T - 1 + i * 3 / 2 | 0, 2 * T + 1 + (j * 3 / 2 | 0), 2, 2, YC[k]); } });
+  /* the chick pecking her way right */
+  CP.shadow(2 * T + 10, 2 * T - 1, 6, 1); x.drawImage(SP.chick, 2 * T, T - 2);
+  /* Mochi, the orange tabby, side view walking left (coop.js CAT_TOP + CAT_LEGS stepA, mirrored) */
+  var CT = ["...KK........KK....KK...", "..KAwK......KPAK..KAPK..", ".KAKK......KAAAAKKAAAAK.", "KAK.......KAAaAAaaAAaAAK", "KAK.......KAAAAAAAAAAAAK",
+    "KAK.......KAAEEAAAAEEAAK", ".KAK......KAAEHAAAAEHAAK", "..KAKKKKKKKwAAAwPPwAAAwK", ".KAAaAAaAAKAwwwwwwwwwAK.", "KAAAaAAaAAAKAwwwwwwwAK..",
+    "KAAaAAaAAAAAAwwwwwwwK...", "KAAAAAAAAAAAAwwwwwwwK...", "KAAAAAAAAAAAAAwwwwwAK...", ".KAAAAAAAAAAAAAAAAAK....", ".KAAAAAAKKKKKKAAAAAK....",
+    "..KAaKAAK...KAAKaAK.....", "..KwwKwwK...KwwKwwK.....", "..KKKKKKK...KKKKKKK....."], MO = {A: "#f2a660", a: "#d47a38", w: "#fff6e0", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: K};
+  CP.shadow(5 * T + 12, 2 * T - 1, 9, 1);
+  CT.forEach(function(line, j){ for (var i = 0; i < 24; i++){ var col = MO[line[i]]; if (col) CP.px(5 * T + 23 - i, T + 1 + j, 1, 1, col); } });
+  /* Soba, the grey cat, walking up the side path (front view, coop.js CAT_FRONT) */
+  CP.shadow(6 * T + 10, 3 * T - 1, 7, 1);
+  PIC_CAT.forEach(function(row, j){ for (var i = 0; i < row.length; i++){ var k = PIC_GREY[row[i]]; if (k) CP.px(6 * T + i + 1, 2 * T + j, 1, 1, k); } });
 }
 /* Dye Shed: the barn wall, a rack of skeins, falling yarn balls, the chick holding its basket on the straw */
 function picColor(CP, x){
@@ -576,15 +610,39 @@ function picColor(CP, x){
   CP.px(63, 23, 34, 8, "#b0773f"); for (var w = 65; w < 96; w += 3) CP.px(w, 25, 1, 5, "#8a5636"); CP.px(64, 27, 32, 1, "#8a5636");
   CP.px(63, 23, 34, 1, K); CP.px(63, 30, 34, 1, K); CP.px(63, 23, 1, 8, K); CP.px(96, 23, 1, 8, K);
 }
+/* Stress Tap: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
+   The canvas is as wide as its screen (36 art px high), so the crates stay centred and nothing stretches. 3 x 5 letters. */
+var PIC_FONT = {p:["###","#.#","###","#..","#.."], h:["#..","#..","###","#.#","#.#"], o:["...","###","#.#","#.#","###"], t:[".#.","###",".#.",".#.",".##"],
+  g:["###","#.#","###","..#","###"], r:["...","###","#..","#..","#.."], a:["...","##.","..#","#.#",".##"], e:["...","###","###","#..","###"],
+  T:["###",".#.",".#.",".#.",".#."], O:["###","#.#","#.#","#.#","###"], G:["###","#..","#.#","#.#","###"]};
+function picStress(CP, x, c){
+  var r = c.getBoundingClientRect(), H = 36, W = r.width && r.height ? Math.max(100, Math.round(H * r.width / r.height)) : 120;
+  if (c.width !== W) c.width = W; c.height = H; CP.use(x);
+  var K = CP.C.K, night = "#2b1a12", dot = "#3f2a1f", wood = "#8c5c3e", woodDk = "#6e4630", cream = "#fffcf0", gold = "#ffd65c", gold2 = "#ecaa3e", SP = CP.sprites();
+  CP.px(0, 0, W, H, night); for (var y = 2; y < 22; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, dot);
+  /* the fence behind, grass and soil under the crates */
+  CP.px(0, 12, W, 2, woodDk); CP.px(0, 19, W, 2, woodDk); for (var p = 3; p < W; p += 16){ CP.px(p, 9, 3, 15, woodDk); CP.px(p + 1, 10, 1, 1, wood); }
+  CP.px(0, 32, W, 2, "#5e9e58"); CP.px(0, 34, W, 1, "#3f7a46"); CP.px(0, 35, W, 1, "#3a2418"); for (var gx = 1; gx < W; gx += 5) CP.px(gx, 31, 1, 1, "#86c072");
+  var syl = ["pho", "TOG", "ra", "pher"], cw = 19, gap = 2, x0 = Math.round((W - (4 * cw + 3 * gap)) / 2), by = 22;
+  function word(s, X, Y, col, sh){ for (var i = 0; i < s.length; i++){ var f = PIC_FONT[s[i]]; for (var j = 0; j < 5; j++) for (var k = 0; k < 3; k++) if (f[j][k] === "#"){ if (sh) CP.px(X + i * 4 + k, Y + j + 1, 1, 1, sh); CP.px(X + i * 4 + k, Y + j, 1, 1, col); } } }
+  syl.forEach(function(s, i){ var X = x0 + i * (cw + gap), on = i === 1, Y = by - (on ? 2 : 0), h = 10 + (on ? 2 : 0);
+    CP.px(X, Y, cw, h, on ? gold2 : K); CP.px(X + 1, Y + 1, cw - 2, h - 2, on ? gold : wood); CP.px(X + 2, Y + h - 3, cw - 4, 1, on ? gold2 : woodDk);
+    word(s, X + Math.round((cw - (s.length * 4 - 1)) / 2), Y + 2, on ? K : cream, on ? null : woodDk); });
+  /* the hop from PHO (dotted arc), sparkles on the strong crate, the chick landing on TOG */
+  var cx0 = x0 + cw / 2, cx1 = x0 + cw + gap + cw / 2;
+  for (var t = .15; t < .8; t += .16){ var ax = Math.round(cx0 + (cx1 - cx0) * t), ay = Math.round(by - 4 - 14 * Math.sin(Math.PI * t)); CP.px(ax, ay, 1, 1, gold); }
+  [[-12, 4], [11, 2], [13, 9]].forEach(function(s){ var sx = Math.round(cx1 + s[0]), sy = s[1]; CP.px(sx, sy, 1, 1, gold); CP.px(sx - 1, sy + 1, 3, 1, gold); CP.px(sx, sy + 2, 1, 1, gold); });
+  x.drawImage(SP.wings || SP.chick, Math.round(cx1 - 10), by - 2 - 20);
+}
 function drawPics(){
   var CP = window.ChickPix; if (!CP) return;
   try {
     var f = document.getElementById("fence"); if (f) drawFence(CP, f);
-    ICA.$$("canvas[data-pic]").forEach(function(c){ var x = c.getContext && c.getContext("2d"); if (!x) return; CP.use(x); (c.getAttribute("data-pic") === "coop" ? picCoop : picColor)(CP, x); });
+    ICA.$$("canvas[data-pic]").forEach(function(c){ var x = c.getContext && c.getContext("2d"); if (!x) return; CP.use(x); ({coop: picCoop, color: picColor, stress: picStress}[c.getAttribute("data-pic")] || picColor)(CP, x, c); });
   } catch(e){}
 }
 var fenceW = 0;
-window.addEventListener("resize", function(){ var f = document.getElementById("fence"); if (f && window.ChickPix && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(window.ChickPix, f); } catch(e){} } });
+window.addEventListener("resize", function(){ var f = document.getElementById("fence"); if (f && window.ChickPix && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(window.ChickPix, f); ICA.$$('canvas[data-pic="stress"]').forEach(function(c){ var x = c.getContext("2d"); window.ChickPix.use(x); picStress(window.ChickPix, x, c); }); } catch(e){} } });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
@@ -614,6 +672,9 @@ function home(){
     '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>MUGI’S ARCADE</h1><p class="open">OPEN ALL DAY · FREE PLAY</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
     '<button class="today" data-today><img class="tp" src="../shared/mascot/pixel/mugi-px-hello.webp" alt="" width="64" height="64"><span class="tb"><span class="th"><span class="tn">MUGI</span><span class="tl">TODAY’S CHALLENGE</span></span>'+
       '<span class="td">'+esc(T.desc)+'</span><span class="tf"><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></span></span></button>'+
+    /* Arcade prizes: the Prize Counter strip (shared/prizes.js fills in the chick, the tickets and the stickers) */
+    '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">PRIZE COUNTER</span>'+
+      '<span class="pz-ht"><b data-pz-tickets>0</b><small>TICKETS</small><span data-pz-stickers aria-hidden="true"></span></span></span><span class="pz-go" aria-hidden="true">PRIZES ▶</span></a>'+
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
     '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed", "CATCH", "A color shows in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
@@ -622,6 +683,7 @@ function home(){
       learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html", retro:"color"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline"})+
+      learnCard("stress","Stress Tap","stress","REcord or reCORD? Tap the strong syllable as the chick lands on it.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+
       learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade"})+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
@@ -765,12 +827,26 @@ var MODES = {
   bug:      {def:"normal", list:[["normal","Normal","No clock. Shoot the line with the bug.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Bugs keep coming. How far can you go?","ENDLESS"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
   timeline: {def:"normal", list:[["normal","Normal","No clock. Drop each event into its place in time.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Rows keep coming. How far can you go?","ENDLESS"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
+  /* Stress Tap (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
+  stress:   {def:"normal", list:[["normal","Normal","No timing, no hearts. Tap the strong crate.","NORMAL"],["timeattack","Time Attack","Tap on the beat. Beat the clock!","TIME ATTACK"],["endless","Endless","On the beat, faster every word. How far can you go?","ENDLESS"]], board:{normal:"stress.normal", timeattack:"stress.timeattack", endless:"stress.endless"}},
   /* Coop Corners (arcade/coop.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.coop for the score plate */
   coop:     {def:"normal", list:[["normal","Normal","No clock. Read, then run to the right corner.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Questions keep coming. How far can you go?","ENDLESS"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
-(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({"blitz.relaxed":99999, "survival.std":99999, "sprint.relaxed":99999, "sprint.endless":99999, "match.relaxed":99999, "match.timed":99999,
-  "pairs.relaxed":99999, "pop.relaxed":99999, "rain.relaxed":99999, "rain.timed":99999, "type.timed":99999});
+/* OWNER RULE (12 Dec 2026): the most a player can reach, plus 1; Endless boards (no end) keep 99,999. Timed rounds count
+   answers given at once, with only the game's own wait between them. */
+(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({
+  "blitz.relaxed":1901,     /* 10 × (100 + 20 a streak step) = 1,900 */
+  "survival.std":4901,      /* 20 × (100 + 20 a streak step, max +200) = 4,900 */
+  "sprint.relaxed":471,     /* 20 × (15 + 2 a streak step, max +10) = 470 */
+  "sprint.endless":99999,   /* no end */
+  "match.relaxed":271,      /* 15 × (10 + 2 a streak step, max +10) = 270 */
+  "match.timed":513,        /* 20 × (10 + streak + whole seconds left on the bar, 9 down to 6) = 512 */
+  "pairs.relaxed":601,      /* 6 pairs × 100, no slips = 600 */
+  "pop.relaxed":394,        /* 15 × (15 + 2 a streak step, max +16) = 393 */
+  "rain.relaxed":1086,      /* 25 × (20 + 3 a streak step, max +30) = 1,085 */
+  "rain.timed":11686,       /* 90 s, 0.38 s between catches = 237 caught: 11,685 */
+  "type.timed":5451});      /* Hear it: 90 s, 0.65 s between words = 139 words × (20 + 2 a streak step, max +20): 5,450 */
 function modeOf(g){ var M = MODES[g]; if (!M) return null; var a = ICA.load().arcade, m = a.modes && a.modes[g]; return M.list.some(function(x){ return x[0] === m; }) ? m : M.def; }
 function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){ return x[0] === m; })[0]; }
 function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.modes[g] = m; ICA.save(); }
@@ -1250,8 +1326,11 @@ HOW.build = ["Read the English, then tap the Japanese tiles in order to build th
 HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>▶ Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
 HOW.boss = ["Every unit has a boss. Right answers knock its health down; combos hit harder.", "A wrong answer lets the boss hit back: you have <b>three hearts</b>.", "Beat a unit’s boss to put its badge on your shelf."];
 HOW.mix = ["15 questions mixed from a whole track, so you switch between topics the way a real test does.", "No clock. Read why after each answer.", "Mixing topics is harder than one at a time, and it makes what you learn stick."];
-AFX.MUGI.rain = 9999; AFX.MUGI.pop = 2500; AFX.MUGI.build = 1045; AFX.MUGI.listen = 1010;   /* Mugi sits just out of reach: build max 8×100 + 240-second bonus, listen max 10×100 */ AFX.MUGI.boss = 3000; AFX.MUGI.mix = 15;
-var fmt0 = AFX.fmt; AFX.fmt = function(key, n){ return key === "mix" ? n + "/15" : fmt0(key, n); };
+/* Mugi: the most a round can score, plus 1. rain = Kana Rain Endless (no end). pop = Particle Pop Time Attack: 60 s, 0.52 s
+   between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100.
+   boss: 6 hits deal 105 (× 10) + 3 hearts × 300 + 500 = 2,450. mix: 15 questions × 1. */
+AFX.MUGI.rain = 99999; AFX.MUGI.pop = 3525; AFX.MUGI.build = 1034; AFX.MUGI.listen = 1001; AFX.MUGI.boss = 2451; AFX.MUGI.mix = 16;
+var fmt0 = AFX.fmt; AFX.fmt = function(key, n){ return key === "mix" ? (n > 15 ? AFX.num(n) : n + "/15") : fmt0(key, n); };
 ART.rain = '<g class="idle"><text x="26" y="18" font-size="15" class="A" lang="ja">あ</text></g><text x="54" y="34" font-size="17" class="A" lang="ja">カ</text><g class="mv"><text x="80" y="22" font-size="14" class="A" lang="ja">さ</text></g><path d="M10 62 H110" class="S" style="stroke:var(--soft)"/><path d="M38 44 v6 M70 48 v6 M96 40 v6" class="S" style="stroke-width:2;stroke-dasharray:2 3"/>';
 ART.pop = '<circle cx="34" cy="38" r="17" class="O"/><text x="34" y="39" text-anchor="middle" dominant-baseline="central" font-size="17" class="A" lang="ja">は</text><g class="mv"><circle cx="70" cy="30" r="15" class="A"/><text x="70" y="31" text-anchor="middle" dominant-baseline="central" font-size="15" class="P" lang="ja">が</text></g><circle cx="98" cy="46" r="11" class="O"/><text x="98" y="47" text-anchor="middle" dominant-baseline="central" font-size="11" class="A" lang="ja">を</text><path d="M84 12 l3 -6 M90 16 l6 -3" class="S idle"/>';
 ART.build = '<rect x="6" y="40" width="36" height="18" rx="4" class="A"/><rect x="46" y="40" width="18" height="18" rx="4" class="A"/><g class="mv"><rect x="66" y="12" width="46" height="18" rx="4" class="O"/><text x="89" y="21" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="A" lang="ja">がくせい</text></g><rect x="68" y="40" width="46" height="18" rx="4" class="O" style="stroke-dasharray:4 3"/><text x="24" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">わたし</text><text x="55" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">は</text>';
@@ -1544,7 +1623,7 @@ function mix(gm, tid){
    See a word (or hear it), type its reading. Romaji turns into kana as you type, the way a Japanese IME does;
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
 G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
-LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 690;   /* the most a 20-word round can score, answering every word instantly */
+LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 691;   /* the most a 20-word round can score (690, every word instantly), plus 1 */
 HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three hearts</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
 ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
 function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }
@@ -1765,7 +1844,7 @@ function beat(gm){
    (Android Chrome and iPads need it free); a recording takes the mic, then lets it go at once. Without speech
    recognition: record yourself, compare with the recording (Kinako, the Japanese lesson voice), and tick it yourself. Recordings never leave the device. */
 G2.echo = {name:"Echo Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen", modes:[["show","Words shown"],["hide","Ears only"]], mdef:"show"};
-LNAME.echo = "Echo Booth"; ACC.echo = "a2"; AFX.MUGI.echo = 810;   /* 8 lines × 100 is the most a round can score */
+LNAME.echo = "Echo Booth"; ACC.echo = "a2"; AFX.MUGI.echo = 801;   /* 8 lines × 100 is the most a round can score, plus 1 */
 HOW.echo = ["Listen to a line, then say it back. Copying a voice straight after hearing it (shadowing) trains your ear and your mouth together.",
   "Tap <b>🎤 Say it</b> and speak: Mugi says what she heard and how close it was. Or tap <b>⏺ Record</b> to hear yourself next to the recording.",
   "<b>Ears only</b> hides the words until you've tried. Your recordings stay on your device; the speech check uses your browser's own speech service.",

@@ -93,7 +93,7 @@ var CORE = (function(){
     {id:"nmae", s:2, l:"py", goal:"Say Hi to Ana.", code:['name = "Ana"', 'print("Hi", nmae)'], bug:1, fix:'print("Hi", name)', lock:[0],
       want:["Hi Ana"], got:[], err:"NameError", eline:2, clue:"Python can't find a name that's spelled differently.", why:"\"nmae\" is a typo. The name is name.", tip:"Compare the names on both lines.", k:"names"},
     {id:"colon", s:2, l:"css", goal:"Make the text 20px.", code:['p {', '  font-size 20px;', '}'], bug:1, fix:'  font-size: 20px;',
-      ws:"20px text", gs:"normal-size text", hw:"20px", hg:"normal-size", clue:"CSS lines look like this: color: blue;", why:"A colon : must sit between font-size and 20px.", tip:"Compare with the clue.", k:"css"},
+      ws:"20px text", gs:"normal-size text", hw:"20px", hg:"normal-size", clue:"CSS lines look like this: color: blue;", why:"A colon (:) must go between font-size and 20px.", tip:"Compare with the clue.", k:"css"},
     {id:"bslash", s:2, l:"html", goal:"Make only Sale bold.", code:['<p>Big news!</p>', '<b>Sale<b>', '<p>Ends Friday</p>'], bug:1, fix:'<b>Sale</b>',
       ws:"only Sale is bold", gs:"all after Sale is bold", hw:"only", hg:"all after", clue:"A closing tag has a slash: </p>.", why:"The closing tag needs a slash: </b>. Without it, bold never stops.", tip:"How does a tag close?", k:"html"},
     {id:"colour", s:2, l:"css", goal:"Make the heading red.", code:['h1 {', '  colour: red;', '}'], bug:1, fix:'  color: red;',

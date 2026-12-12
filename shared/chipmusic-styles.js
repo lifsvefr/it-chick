@@ -26,16 +26,30 @@
      (the open hat "O" follows "h" unless given, a crash "c" also comes from sg.crash). mixOf(base, {…}) below builds one. */
 (function(root){
 "use strict";
-var S = {}, AC = null, OUT = null, BUS = null, ECHO = null, NB = null, PW = {}, timer = null, step = 0, next = 0, cur = null;
+var S = {}, AC = null, OUT = null, BUS = null, LP = null, ECHO = null, NB = null, PW = {}, timer = null, step = 0, next = 0, cur = null;
 function mf(n){ return 440*Math.pow(2, (n - 69)/12); }
 /* ---------- the instruments: copied unchanged from shared/chipmusic.js, so the sound is the same ---------- */
-function setup(ctx, out){
-  if (AC === ctx && OUT === out) return;
-  AC = ctx; OUT = out;
-  BUS = AC.createGain(); BUS.connect(OUT);
+/* Since 12 Dec 2026 each start gets its own output chain (BUS -> a low-pass -> OUT, with the echo), so a stop can fade
+   the old chain out while the next tune fades in on a new one (S.swap: a short crossfade; S.stop: a quick fade). A song
+   may set lp (Hz) to play muffled, as a calm in-play version does. */
+function chain(fadeIn){
+  BUS = AC.createGain(); LP = AC.createBiquadFilter(); LP.type = "lowpass"; LP.frequency.value = AC.sampleRate/2; LP.Q.value = .5;
+  BUS.connect(LP); LP.connect(OUT);
+  if (fadeIn){ var t = AC.currentTime; BUS.gain.setValueAtTime(.0001, t); BUS.gain.exponentialRampToValueAtTime(1, t + fadeIn); }
   ECHO = AC.createDelay(1); var fb = AC.createGain(), wet = AC.createGain(), lp = AC.createBiquadFilter();
   fb.gain.value = .3; wet.gain.value = .26; lp.type = "lowpass"; lp.frequency.value = 3200;
   ECHO.connect(lp); lp.connect(fb); fb.connect(ECHO); lp.connect(wet); wet.connect(BUS);
+}
+/* fade the current chain out over d s and let it go (notes already scheduled ring out inside it) */
+function release(d){
+  if (!BUS || !AC) return; var b = BUS, l = LP, t = AC.currentTime;
+  try { b.gain.cancelScheduledValues(t); b.gain.setValueAtTime(Math.max(.0001, b.gain.value), t); b.gain.exponentialRampToValueAtTime(.0001, t + d); } catch(e){}
+  setTimeout(function(){ try { l.disconnect(); } catch(e){} }, (d + .4) * 1000);
+  BUS = null;
+}
+function setup(ctx, out){
+  if (AC === ctx && OUT === out) return;
+  AC = ctx; OUT = out; BUS = null;
   NB = AC.createBuffer(1, AC.sampleRate, AC.sampleRate);
   var d = NB.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random()*2 - 1;
   [.125, .25].forEach(function(duty){
@@ -370,6 +384,12 @@ function mixOf(base, o){
 /* Coop Corners: Pocket Quest at 125% (175 bpm): bass and light drums only */
 X["mix-quest"] = mixOf("st-quest", {name: "Pocket Quest · mix", feel: "owner's mix: bass and light drums, quiet hats, 125% tempo", tempoMul: 1.25,
   tracks: [0, .74, 0], drums: {k: .95, r: 1, h: .48}});   /* arp, bass, lead */
+/* Coop Corners in play (owner, 12 Dec 2026: two tunes, as Dye Shed): the same tune, calmer, while the chick is moving.
+   Pocket Quest at 109% (152 bpm, 87% of the mix above), no melody, a softer bass and kick, a quiet rim and hats, all
+   muffled by a 1300 Hz low-pass, so the pecks and bonks stay on top. mix-quest plays between fields. */
+X["mix-quest-calm"] = mixOf("st-quest", {name: "Pocket Quest · calm", feel: "in-play: soft bass and light drums, muffled, 87% of the mix's tempo", tempoMul: 1.25 * .87,
+  tracks: [0, .56, 0], drums: {k: .55, r: .5, h: .26}});
+X["mix-quest-calm"].lp = 1300;
 /* Which Came First?: Lo-fi Run at 120% (154 bpm): the 7th-chord keys over the bass and a full kit */
 X["mix-lofirun"] = mixOf("st-lofirun", {name: "Lo-fi Run · mix", feel: "owner's mix: keys and bass, no lead, quiet hats, 120% tempo", tempoMul: 1.2,
   tracks: [1, 0, 0, 1, 0], drums: {k: 1, s: 1, h: .51}});   /* keys, keys sparkle, pulse bass, bass, lead */
@@ -428,15 +448,21 @@ var SONGS = X;
 S.add = function(id, sg){ SONGS[id] = sg; };
 S.ids = function(){ return Object.keys(SONGS); };
 S.has = function(id){ return !!SONGS[id]; };
+S.get = function(id){ return SONGS[id] || null; };   /* read only: the Prize Counter's player builds its tempo / less-melody copies from it */
 S.info = function(id){ var s = SONGS[id]; return s ? {name: s.name, feel: s.feel, seconds: 60/bpmOf(s)/s.grid*s.bar*s.bars, bpm: bpmOf(s)} : null; };
-S.start = function(ctx, out, id){
-  S.stop(); if (!SONGS[id]) return false; setup(ctx, out);
+S.start = function(ctx, out, id, fadeIn){
+  S.stop(fadeIn ? fadeIn : null); if (!SONGS[id]) return false; setup(ctx, out); chain(fadeIn);
   var sg = SONGS[id], b = build(sg), idx = [], j = 0;
+  if (sg.lp) LP.frequency.value = sg.lp;
   for (var s = 0; s < b.L; s++){ while (j < b.ev.length && b.ev[j].p < s) j++; idx.push(j); }
   ECHO.delayTime.value = Math.min(.95, 60/bpmOf(sg)*(sg.echo || .75));
-  cur = {sg: sg, ev: b.ev, L: b.L, idx: idx}; step = 0; next = AC.currentTime + .06; timer = setInterval(sched, 25); return true;
+  cur = {sg: sg, id: id, ev: b.ev, L: b.L, idx: idx}; step = 0; next = AC.currentTime + .06; timer = setInterval(sched, 25); return true;
 };
-S.stop = function(){ if (timer){ clearInterval(timer); timer = null; } cur = null; };
+/* stop with a quick fade (fade s, .12 by default), never a click */
+S.stop = function(fade){ if (timer){ clearInterval(timer); timer = null; } cur = null; release(fade == null ? .12 : fade); };
+/* a short crossfade to another tune on the same output (fade s each way, .4 by default); false if nothing is playing */
+S.swap = function(id, fade){ if (!timer || !AC || !SONGS[id]) return false; if (cur && cur.id === id) return true; return S.start(AC, OUT, id, fade == null ? .4 : fade); };
+S.current = function(){ return cur ? cur.id : null; };
 S.playing = function(){ return !!timer; };
 root.ChipStyles = S;
 
@@ -447,6 +473,8 @@ if (CM && !CM._styles){
   CM.start = function(ctx, out, id){ if (SONGS[id]){ stop0(); return S.start(ctx, out, id); } S.stop(); return start0(ctx, out, id); };
   CM.stop = function(){ S.stop(); stop0(); };
   CM.playing = function(){ return S.playing() || (playing0 ? playing0() : false); };
+  /* a crossfade between two "st-…" / mix ids while one plays (Coop Corners' two tunes); false: start it the usual way */
+  CM.swap = function(id, fade){ return S.playing() && !!SONGS[id] && S.swap(id, fade); };
   CM.has = function(id){ return !!SONGS[id] || (has0 ? has0(id) : false); };
   CM._styles = true;
 }

@@ -84,8 +84,11 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 .cc-pad .hub{grid-area:2/2;place-self:center;width:14px;height:14px;border-radius:50%;background:rgba(246,234,210,.1)}
 .cc-pad .lbl{font-family:var(--px);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,234,210,.45);margin-top:3px}
 /* the course picker */
-.cc-sel{min-height:44px;font:inherit;font-weight:700;border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:10px;padding:8px 10px;max-width:100%}
+.cc-sel{min-height:44px;font:inherit;font-weight:700;border:1.5px solid var(--rg-line);background:var(--rg-scr2);color:var(--rg-ink);border-radius:10px;padding:8px 10px;width:100%;max-width:100%;min-width:0;box-sizing:border-box;text-overflow:ellipsis}
 .rg-panel h2 label{cursor:pointer}
+/* Quiz run with no finished lesson yet: a friendly note and a way to Just play */
+.cc-none{border:1.5px dashed var(--rg-line);border-radius:10px;padding:10px 12px;display:grid;gap:6px;line-height:1.4}
+.cc-none p{margin:0}
 /* the results: every question with its answer */
 .cc-qs ol{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .cc-qs li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:6px;font-size:.9em;line-height:1.35}
@@ -104,11 +107,11 @@ html.rg-playing .cc-pad{display:grid;grid-template-rows:minmax(0,1fr) auto;justi
 </style>
 <script src="../shared/engine.js?v=210"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
-<script src="../shared/chipmusic-styles.js?v=1"></script>
+<script src="../shared/chipmusic-styles.js?v=4"></script>
 <script src="../shared/arcadefx.js?v=10"></script>
 <script src="../shared/chickpix.js?v=1"></script>
 <script src="retro.js?v=4"></script>
-<script src="coop.js?v=10"></script>
+<script src="coop.js?v=11"></script>
 </head>
 <body>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Prize Counter · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Mugi's Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers and hats for the IT Chick.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=204">
+<link rel="stylesheet" href="prizes.css?v=1">
+<script src="../shared/engine.js?v=204"></script>
+<script src="../shared/chipmusic.js?v=3"></script>
+<script src="../shared/chipmusic-styles.js?v=3"></script>
+<script src="../shared/arcadefx.js?v=10"></script>
+<script src="../shared/chickpix.js?v=1"></script>
+<script src="../shared/prizes.js?v=1"></script>
+</head>
+<body>
+<main class="wrap pz" id="app">
+  <a class="btn small pz-back" href="./">‹ Back to the Arcade</a>
+  <div class="pz-sign"><div class="pz-lamps" aria-hidden="true"><i></i><i></i></div><h1>PRIZE COUNTER</h1><p>TRADE TICKETS FOR PRIZES</p></div>
+  <section class="pz-me" aria-label="Your chick and your tickets">
+    <canvas class="pz-big" id="me" width="110" height="130" role="img" aria-label="Your IT Chick"></canvas>
+    <div class="pz-info">
+      <span class="pz-lbl">YOUR TICKETS</span>
+      <div class="pz-count"><span id="tkicon"></span><b id="tk">0</b></div>
+      <span class="pz-lbl">STICKERS</span>
+      <div class="pz-wearing" id="wearing"></div>
+    </div>
+  </section>
+  <div class="pz-tabs" role="tablist" aria-label="Prizes">
+    <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">MUSIC</button>
+    <button role="tab" id="t-sticker" aria-controls="p-sticker" aria-selected="false" tabindex="-1">STICKERS</button>
+    <button role="tab" id="t-hat" aria-controls="p-hat" aria-selected="false" tabindex="-1">HATS</button>
+  </div>
+  <section class="pz-panel" id="p-music" role="tabpanel" aria-labelledby="t-music">
+    <div class="pz-player"><div class="pz-scr">
+      <div class="pz-now"><span>NOW PLAYING</span><span class="pz-eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="pz-title" id="ptitle">Arcade Drive</div>
+      <div class="pz-sub" id="psub"></div>
+      <div class="pz-ctl">
+        <button type="button" id="prev" aria-label="Last track"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 1h2v8H1zM9 1v8L4 5z" fill="currentColor"/></svg></button>
+        <button type="button" id="play" class="pz-play" aria-label="Play"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path id="playico" d="M2 1v8l7-4z" fill="currentColor"/></svg></button>
+        <button type="button" id="next" aria-label="Next track"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path d="M7 1h2v8H7zM1 1v8l5-4z" fill="currentColor"/></svg></button>
+      </div>
+      <div class="pz-opts">
+        <div class="pz-tempo"><label for="tempo">TEMPO <span id="tempov">100%</span></label><input type="range" id="tempo" min="70" max="140" step="5" value="100"></div>
+        <button type="button" class="pz-less" id="less" aria-pressed="false">LESS MELODY</button>
+      </div>
+      <div class="pz-msg" id="pmsg" role="status"></div>
+    </div></div>
+    <div id="music"></div>
+  </section>
+  <section class="pz-panel" id="p-sticker" role="tabpanel" aria-labelledby="t-sticker" hidden>
+    <p class="pz-note">Wear up to 3 stickers. They show on the Arcade home.</p>
+    <div class="pz-tiles" id="stickers"></div>
+  </section>
+  <section class="pz-panel" id="p-hat" role="tabpanel" aria-labelledby="t-hat" hidden>
+    <p class="pz-note">Your chick wears one hat at a time. It shows here and on the Arcade home.</p>
+    <div class="pz-tiles" id="hats"></div>
+  </section>
+  <details class="pz-how" id="how">
+    <summary>How to win tickets</summary>
+    <ul>
+      <li>Play any arcade game for a score. Every run wins at least 1 ticket.</li>
+      <li>A higher score wins more: up to 7 tickets a run.</li>
+      <li>Beat your own best: +2.</li>
+      <li>Your first game each day: +5 daily bonus.</li>
+      <li>After 60 tickets in one day, each run wins 1. Come back tomorrow!</li>
+    </ul>
+    <div id="logbox"></div>
+  </details>
+</main>
+<noscript><p style="padding:16px">The Prize Counter needs JavaScript to run.</p></noscript>
+<script>
+/* Prize Counter (arcade/prizes.html): spend tickets from the arcade (shared/prizes.js) on music, stickers and hats. */
+(function(){
+"use strict";
+ICA.base = "../";
+ICA.topbar("Prize Counter");
+try { ICA.applySettings && ICA.applySettings(); } catch(e){}
+var PZ = window.ICAPrizes, AFX = window.ArcadeFX, CM = window.ChipMusic, CS = window.ChipStyles, $ = function(id){ return document.getElementById(id); };
+/* the player is something you choose to start, so it plays even when the game music is switched off; it keeps the music volume
+   from Settings, or a middle volume when that is at 0 */
+if (AFX){ AFX.soundOn = function(){ return true; }; AFX.musicOn = function(){ return true; };
+  AFX.musicVol = function(){ var v = 1; try { v = ICA.vol ? ICA.vol("music") : 1; } catch(e){} return v > 0 ? v : .6; }; }
+var esc = PZ.esc, TK = PZ.TICKET_SVG;
+var GROUPS = [["game", "GAME TUNES", "The music from each arcade game."], ["mix", "MUGI'S MIXES", "Mugi's own mixes of the game tunes."], ["room", "MUSIC ROOM", "Extra loops from Mugi's music room."]];
+var player = {id: "drive", on: false, tempo: 1, less: false};
+try { var sv = JSON.parse(localStorage.getItem("itchick-prizes-player") || "null"); if (sv){ if (PZ.item(sv.id)) player.id = sv.id; player.tempo = Math.min(1.4, Math.max(.7, +sv.tempo || 1)); player.less = !!sv.less; } } catch(e){}
+function keep(){ try { localStorage.setItem("itchick-prizes-player", JSON.stringify({id: player.id, tempo: player.tempo, less: player.less})); } catch(e){} }
+if (!PZ.owns(player.id)) player.id = "drive";
+
+/* ---------- loading a game's own tune (its script brings it) ---------- */
+var loaded = {};
+function load(src){ return loaded[src] || (loaded[src] = new Promise(function(ok){ var s = document.createElement("script"); s.src = src; s.onload = function(){ ok(true); }; s.onerror = function(){ ok(false); }; document.head.appendChild(s); })); }
+function ready(it){
+  if (has(it.id) || !it.src) return Promise.resolve(has(it.id));
+  return load("retro.js?v=4").then(function(){ return load(it.src); }).then(function(){ return has(it.id); });
+}
+function has(id){ return !!((CS && CS.has && CS.has(id)) || (CM && CM.has && CM.has(id))); }
+
+/* ---------- the player ---------- */
+function owned(){ return PZ.MUSIC.filter(function(m){ return PZ.owns(m.id); }); }
+function isLead(tr, all){ if (all.some(function(t){ return t.vib; })) return !!tr.vib; return tr === all[all.length - 1]; }
+function startId(id){
+  if (!AFX) return false;
+  AFX.unlock(); AFX.musicStop();
+  if (CS && CS.has && CS.has(id) && CS.get){
+    var sg = CS.get(id), v = {}, k; for (k in sg) v[k] = sg[k];
+    v.tempoMul = (sg.tempoMul || 1) * player.tempo;
+    v.tracks = sg.tracks.map(function(tr){ var c = {}, j; for (j in tr) c[j] = tr[j]; if (player.less && isLead(tr, sg.tracks)) c.gain = (tr.gain == null ? 1 : tr.gain) * .15; return c; });
+    CS.add("pz-st", v); if (CM.subdue) CM.subdue(null); AFX.musicStart("pz-st");
+  } else if (CM && CM.has(id)){
+    CM.add("pz-cm", {from: id, tempoMul: player.tempo});
+    if (CM.subdue) CM.subdue(player.less ? {gain: {lead: .12, harm: .35}} : null);
+    AFX.musicStart("pz-cm");
+  } else return false;
+  return AFX.musicPlaying();
+}
+function stop(){ if (AFX) AFX.musicStop(); player.on = false; paintPlayer(); }
+function play(id){
+  var it = PZ.item(id || player.id); if (!it || !PZ.owns(it.id)) return;
+  player.id = it.id; keep(); msg(it.src && !has(it.id) ? "Loading the tune…" : "");
+  ready(it).then(function(ok){
+    if (!ok){ player.on = false; msg("This tune didn’t load. Check your connection and try again."); paintAll(); return; }
+    msg(""); player.on = startId(it.id);
+    if (!player.on) msg("Sound is off on this device. Turn the volume up and try again.");
+    paintAll();
+  });
+  player.on = true; paintAll();
+}
+function step(d){ var list = owned(), i = list.map(function(m){ return m.id; }).indexOf(player.id); var n = list[(i + d + list.length) % list.length]; if (!n) return;
+  if (player.on) play(n.id); else { player.id = n.id; keep(); paintAll(); } }
+function msg(t){ $("pmsg").textContent = t; }
+function paintPlayer(){
+  var it = PZ.item(player.id), info = CS && CS.info && CS.has(player.id) ? CS.info(player.id) : null;
+  $("ptitle").textContent = it.name;
+  $("psub").textContent = (it.group === "room" ? "Music room" : it.group === "mix" ? "Mugi’s mix · " + it.from : "From " + it.from) + (info ? " · " + Math.round(info.bpm * player.tempo) + " BPM" : "");
+  $("play").setAttribute("aria-label", player.on ? "Pause" : "Play");
+  $("playico").setAttribute("d", player.on ? "M2 1h2v8H2zM6 1h2v8H6z" : "M2 1v8l7-4z");
+  $("eq").classList.toggle("on", player.on);
+  $("tempo").value = Math.round(player.tempo * 100); $("tempov").textContent = Math.round(player.tempo * 100) + "%";
+  $("less").setAttribute("aria-pressed", String(player.less));
+}
+
+/* ---------- lists ---------- */
+var sure = null, sureT = 0;
+function act(it){
+  if (!PZ.owns(it.id)){
+    var can = PZ.tickets() >= it.price, s = sure === it.id;
+    return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+it.price+' tickets'+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'BUY? ' : '')+TK+it.price+'</button>';
+  }
+  if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'PAUSE' : 'PLAY')+'</button>'; }
+  var w = PZ.wearing(), on = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
+  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'">'+(on ? 'TAKE OFF' : 'WEAR')+'</button>';
+}
+function paintMusic(){
+  $("music").innerHTML = GROUPS.map(function(g){
+    return '<section class="pz-grp" aria-labelledby="g-'+g[0]+'"><h2 id="g-'+g[0]+'">'+g[1]+'</h2>'+PZ.MUSIC.filter(function(m){ return m.group === g[0]; }).map(function(m){
+      var own = PZ.owns(m.id), cur = player.id === m.id, info = CS && CS.info && CS.has(m.id) ? CS.info(m.id) : null;
+      var sub = m.group === "room" ? (info && info.feel ? info.feel.split(":")[0] : "Music room loop") : m.group === "mix" ? "Mugi’s mix · " + m.from : "Plays in " + m.from;
+      return '<div class="pz-row'+(cur ? ' cur' : '')+(own ? '' : ' locked')+'"><span class="ic" aria-hidden="true">'+(cur && player.on ? '♪' : own ? '·' : '?')+'</span><span class="nm"><b>'+esc(m.name)+'</b><span>'+esc(sub)+'</span></span>'+act(m)+'</div>';
+    }).join("")+'</section>';
+  }).join("");
+}
+function paintTiles(box, list){
+  box.innerHTML = list.map(function(it){ var w = PZ.wearing(), worn = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
+    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+act(it)+'</div>'; }).join("");
+  Array.prototype.forEach.call(box.querySelectorAll("canvas[data-item]"), function(c){
+    var it = PZ.item(c.getAttribute("data-item"));
+    if (it.kind === "hat") PZ.drawChick(c, {hat: it.id}); else PZ.drawItem(c, it.id); });
+}
+function paintMe(){
+  var st = PZ.load(); $("tk").textContent = String(st.tickets);
+  PZ.drawChick($("me"));
+  var w = PZ.wearing();
+  $("wearing").innerHTML = w.stickers.length ? "" : '<span class="none">None yet</span>';
+  w.stickers.forEach(function(id){ var c = document.createElement("canvas"); c.width = 28; c.height = 28; c.title = PZ.item(id).name; PZ.drawItem(c, id); $("wearing").appendChild(c); });
+  $("me").setAttribute("aria-label", "Your IT Chick" + (w.hat ? ", wearing the " + PZ.item(w.hat).name.toLowerCase() : "") + (w.stickers.length ? ", with " + w.stickers.length + " sticker" + (w.stickers.length > 1 ? "s" : "") : ""));
+  var log = st.log.slice(0, 5);
+  $("logbox").innerHTML = log.length ? '<ul class="pz-log" aria-label="Your last tickets">'+log.map(function(l){ return '<li><span>'+esc(gameName(l.k))+(l.b ? ' · daily bonus' : '')+'</span><b>+'+l.n+'</b></li>'; }).join("")+'</ul>' : '';
+}
+var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Track Mix", sprint: "Word Sprint", match: "Kanji Match",
+  pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
+  bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners"};
+function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
+function paintAll(){ paintMe(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS); }
+$("tkicon").innerHTML = TK;
+
+/* ---------- taps ---------- */
+document.getElementById("app").addEventListener("click", function(e){
+  var b;
+  if ((b = e.target.closest("[data-buy]"))){
+    var id = b.getAttribute("data-buy"), it = PZ.item(id);
+    if (b.getAttribute("aria-disabled") === "true"){ AFX && AFX.sfx("no"); msgFor(it, "You need " + (it.price - PZ.tickets()) + " more tickets."); return; }
+    if (sure !== id){ sure = id; clearTimeout(sureT); sureT = setTimeout(function(){ sure = null; paintAll(); }, 3500); AFX && AFX.sfx("tap"); paintAll(); focusBack(id, "buy"); return; }
+    sure = null; clearTimeout(sureT);
+    if (PZ.buy(id)){ AFX && AFX.sfx("best"); if (it.kind === "music"){ setTimeout(function(){ play(id); focusBack(id, "play"); }, 700); } }   /* a new tune plays after the prize jingle */
+    paintAll(); focusBack(id, it.kind === "music" ? "play" : "wear"); return;
+  }
+  if ((b = e.target.closest("[data-play]"))){ var pid = b.getAttribute("data-play"); if (player.on && player.id === pid) stop(); else play(pid); focusBack(pid, "play"); return; }
+  if ((b = e.target.closest("[data-wear]"))){ var wid = b.getAttribute("data-wear"), w = PZ.wearing();
+    if (w.hat === wid || w.stickers.indexOf(wid) > -1) PZ.unwear(wid); else PZ.wear(wid);
+    AFX && AFX.sfx("flip"); paintAll(); focusBack(wid, "wear"); return; }
+});
+function focusBack(id, kind){ var el = document.querySelector('[data-'+kind+'="'+id+'"]') || document.querySelector('[data-buy="'+id+'"]'); if (el) el.focus({preventScroll: true}); }
+function msgFor(it, t){ if (it.kind === "music") msg(t); else { var el = document.querySelector('#p-'+it.kind+' .pz-note'); if (el){ var o = el.getAttribute("data-o") || el.textContent; el.setAttribute("data-o", o); el.textContent = t; setTimeout(function(){ el.textContent = o; }, 2500); } } }
+$("play").onclick = function(){ if (player.on) stop(); else play(player.id); };
+$("prev").onclick = function(){ step(-1); };
+$("next").onclick = function(){ step(1); };
+$("tempo").oninput = function(){ player.tempo = Math.min(1.4, Math.max(.7, (+this.value || 100) / 100)); $("tempov").textContent = Math.round(player.tempo * 100) + "%"; };
+$("tempo").onchange = function(){ keep(); if (player.on) play(player.id); else paintPlayer(); };
+$("less").onclick = function(){ player.less = !player.less; keep(); if (player.on) play(player.id); else paintPlayer(); };
+/* tabs: arrow keys move between them */
+var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+function pick(t, focus){ tabs.forEach(function(x){ var on = x === t; x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1; $(x.getAttribute("aria-controls")).hidden = !on; }); if (focus) t.focus();
+  try { sessionStorage.setItem("itchick-prizes-tab", t.id); } catch(e){} }
+tabs.forEach(function(t, i){ t.onclick = function(){ pick(t); }; t.onkeydown = function(e){ var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (d){ e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } }; });
+try { var tsv = sessionStorage.getItem("itchick-prizes-tab"), tt = tsv && $(tsv); if (tt) pick(tt); } catch(e){}
+if (/#(stickers?|hats?|music)$/.test(location.hash)){ var h = location.hash.replace(/s?$/, "").slice(1); if ($("t-" + h)) pick($("t-" + h)); }
+document.addEventListener("visibilitychange", function(){ if (document.hidden && player.on){ player.on = false; paintAll(); } });
+PZ.on(function(){ paintMe(); });
+paintAll();
+})();
+</script>
+</body>
+</html>

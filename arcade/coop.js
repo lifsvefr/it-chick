@@ -19,8 +19,8 @@
    catch them). The barn cats chase: Mochi (orange tabby) chases, Soba (grey) heads to where you are going, Nori (tuxedo)
    wanders. The field is painted with shared/chickpix.js (grass, bushes, trees, cream paths) at the screen's own pixel
    density; the cat grids come from dev/arcade/coop-art/cats3.js and art.js.
-   Questions: the learner's own courses (ICA.load().tracks; the core four if none are chosen) or one course picked on the
-   title screen. The questions come from data/coop/<track>.js (tools/build_coop_bank.js): only 4-option, one-answer items
+   Questions: one course picked on the title screen, and only from the lessons the learner has finished in it (Dec 2026;
+   courseOf, pools; with no finished lesson the panel offers Just play). The questions come from data/coop/<track>.js (tools/build_coop_bank.js): only 4-option, one-answer items
    with short options (40 characters at most) and a question that fits; no figures, no "all of the above", no Japanese
    outside the Japanese courses, and nothing that needs its lesson ("this unit", "in the Design Lab"...: CTX below).
    Options are shuffled; the right corner is random for each question, but no corner more than 3 times in any 10 and never
@@ -438,10 +438,21 @@ function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
 /* ---------- courses: which tracks, and their question files ----------
    tools/build_coop_bank.js writes data/coop/<track>.js with only the playable items of a course (about 50-150 KB, the
    Japanese course 450 KB), so a phone never downloads the whole lesson files (megabytes) just to play. */
-var CORE4 = ["t1", "t2", "t3", "t4"];
-function myTracks(){ var t = (store().tracks || []).filter(function(id){ return !ICA.hiddenTracks || !ICA.hiddenTracks[id]; }); return t.length ? t : CORE4; }
-function courseOf(){ var c = cfg().course; return c && c !== "mine" && ICA.tracks[c] ? c : "mine"; }
-function courseTracks(c){ c = c || courseOf(); return c === "mine" ? myTracks().filter(function(t){ return !Object.keys(ICA.tracks).length || ICA.tracks[t]; }) : [c]; }
+/* Quiz run (owner, 12 Dec 2026): the player picks ONE course, and the questions come only from the lessons she has
+   FINISHED in it (the site's progress: ICA.load().lessons[id].done, as ICA.lessonDone; the Arcade home reads the same
+   store). Only courses with a finished lesson are offered; the last one picked is remembered (arcade.coop.course). With
+   no finished lesson anywhere, the panel says so and offers Just play. A game needs MIN_QS questions at least. */
+var MIN_QS = 3;
+function doneLessons(){ var ls = store().lessons || {}, out = {}; for (var id in ls) if (ls[id] && ls[id].done) out[id] = 1; return out; }
+function trackOrder(a, b){ var o = ICA.trackOrder ? ICA.trackOrder() : null; return (o ? o.indexOf(a) - o.indexOf(b) : 0) || ((ICA.tracks[a] || {}).n || 0) - ((ICA.tracks[b] || {}).n || 0) || (a < b ? -1 : a > b ? 1 : 0); }
+/* the courses with at least one finished lesson: {track: number of finished lessons} */
+function doneTracks(){ var by = {}, known = Object.keys(ICA.tracks).length;
+  Object.keys(doneLessons()).forEach(function(id){ var t = CORE.trackOf(id.split("-")[0]); if (t && (!known || ICA.tracks[t]) && !(ICA.hiddenTracks && ICA.hiddenTracks[t])) by[t] = (by[t] || 0) + 1; });
+  return by; }
+function courseIds(){ return Object.keys(doneTracks()).sort(trackOrder); }
+function courseOf(){ var ids = courseIds(), c = cfg().course; return ids.indexOf(c) > -1 ? c : ids[0] || null; }
+function courseTracks(){ var c = courseOf(); return c ? [c] : []; }
+function courseName(id){ return ((ICA.tracks[id] || {}).name) || id; }
 root.COOP_ADD = function(d){ if (!d || !d.track) return; DATA.items[d.track] = d.items || []; for (var k in (d.lessons || {})) DATA.lessons[k] = d.lessons[k]; };
 function loadScripts(files, done, each){
   var n = 0; if (!files.length){ done(); return; }
@@ -458,7 +469,7 @@ function ensure(tracks, done){
 function ready(tracks){ return !DATA.busy && tracks.every(function(t){ return DATA.asked[t]; }); }
 /* playable questions per track (the files are already filtered; eligible() runs again in case of an older cached file) */
 function pools(tracks){
-  var by = {}; tracks.forEach(function(t){ by[t] = (DATA.items[t] || []).filter(function(q){ return CORE.eligible(q); }); });
+  var done = doneLessons(), by = {}; tracks.forEach(function(t){ by[t] = (DATA.items[t] || []).filter(function(q){ return done[q.lesson] && CORE.eligible(q); }); });
   return by;
 }
 
@@ -642,8 +653,24 @@ function sfx(kind, arg){
 var PECK_KEY = "itchick-coop-peck", peckOn = R.local.get(PECK_KEY) !== "0", clk = 0;
 function setPeck(on){ peckOn = !!on; R.local.set(PECK_KEY, on ? "1" : "0"); }
 function peckTick(){ if (!peckOn || !G) return; if (G.peckAt > -1 && clk - G.peckAt < TUNE.peckGap) return; G.peckAt = clk; G.pecks = (G.pecks || 0) + 1; sfx("peck"); }
-function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on ? DUCK : 1); }
-function music(){ duck(true); AFX.musicStart(song()); }
+function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on === true ? DUCK : on === false || on == null ? 1 : on); }
+/* two tunes (owner, 12 Dec 2026, as Dye Shed): the livelier one (song(), the owner's mix) for GET READY, the reading and
+   answer cards, FIELD CLEAR and the results; a calm in-play version (calmSong(): slower, no melody, soft bass and light
+   drums, muffled) while the chick is out in the field. tune() crossfades between them (.4 s, ChipMusic.swap); pause and
+   game over fade the music out; the music sits a little lower in play (TUNE_DUCK) so the effects stay on top. */
+var TUNE_DUCK = {calm: .5, lively: .45, res: .7}, tuneOn = null;
+function calmSong(){ var CM = root.ChipMusic; return CM && CM.has && CM.has("mix-quest-calm") ? "mix-quest-calm" : song(); }
+function phase(){ if (state === "res") return "lively"; if (state !== "play" || !G || paused || G.sub === "end") return null; return G.sub === "chase" ? "calm" : "lively"; }
+function tune(kind){
+  if (kind === undefined) kind = phase();
+  if (!kind){ AFX.musicStop(); duck(false); tuneOn = null; return; }
+  var CM = root.ChipMusic, id = kind === "calm" ? calmSong() : song();
+  duck(kind === "calm" ? TUNE_DUCK.calm : state === "res" ? TUNE_DUCK.res : TUNE_DUCK.lively);
+  tuneOn = kind;
+  if (AFX.musicPlaying() && CM && CM.swap && CM.swap(id, .4)){ AFX.song = id; return; }
+  AFX.musicStop(); AFX.musicStart(id);
+}
+function music(){ tune(); }
 
 /* ---------- pools ---------- */
 var PARTS = [], POPS = [];
@@ -694,7 +721,7 @@ function startField(n){
 function fieldClear(){
   var b = TUNE.pts.field * (G.field + 1); G.score += b; G.fields++;
   var nx = G.field + 1, L = layoutOf(nx), e = CORE.lateStart(nx), faster = quickBy(nx) > quickBy(G.field) || (nx > 4 && nx <= TUNE.late.hold), cats = CORE.playCats(nx), more = cats > CORE.playCats(G.field), hen = nx === TUNE.hen.from;
-  popup(W / 2, MY + 60, "FIELD +" + b, P.gold); sfx("clear"); burst(px(G.chick.x), py(G.chick.y), 22);
+  popup(W / 2, MY + 60, "FIELD +" + b, P.gold); sfx("clear"); tune("lively"); burst(px(G.chick.x), py(G.chick.y), 22);
   G.sub = "stage"; G.t = 0; G.pendingStage = nx; G.banner = {a: "FIELD CLEAR!", b: "FIELD " + (nx + 1) + " · " + (more ? cats + " CATS NOW" : hen ? "HENS ARE OUT" : nx === 4 ? "BIGGER FARM" : e ? "NEW RULE!" : faster ? "FASTER CATS" : "NEW FARM")};
   say("Field clear! Plus " + b + ". Field " + (nx + 1) + ": " + L.name.toLowerCase() + ". " + (more ? cats + " cats now." : hen ? "Hens come out now and then, and the cats chase them." : nx === 4 ? "A bigger farm." : e ? "A new farm rule." : faster ? "The cats are a little faster." : "A new farm."));
 }
@@ -776,7 +803,7 @@ function lockIn(k){
     var rt = c.opts[c.right];
     say("Not quite. The answer is " + CORE.LETTERS[c.right] + ": " + CORE.plain(rt.t) + ". " + CORE.plain(whyOf(rt)) + (G.mode !== "normal" ? " You lose a heart." : ""));
   }
-  G.sub = "judge"; G.t = 0; showJudge(entry);
+  G.sub = "judge"; G.t = 0; showJudge(entry); tune("lively");
 }
 function next(){
   if (!G || G.sub !== "judge" || G.t < .5) return;
@@ -789,7 +816,7 @@ function over(label){
   if (G.sub === "end") return;
   if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = TUNE.pts.timeLeft * Math.ceil(G.clock); G.score += tb; G.timeBonus = tb; }
   hideCard(); setStrip(false); setSigns(null);
-  G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); duck(false); R.session.off(); sfx(label === "ALL CLEAR!" ? "clear" : "over");
+  G.end = label; G.sub = "end"; G.t = 0; tune(null); R.session.off(); sfx(label === "ALL CLEAR!" ? "clear" : "over");
   say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All clear!");
 }
 
@@ -1089,7 +1116,7 @@ function particles(dt){
 /* ---------- drawing ----------
    g draws on the visible canvas at the screen's own pixel density (HS device px per game px, set in hiFit), so the
    Chick Code art keeps its fine pixels while the game's layout stays 160 x 240. */
-var HS = 1;
+var HS = 1, DRAW = {seeds: true, actors: true};   /* DRAW: the test hook _draw() can leave the seeds or the actors out */
 function draw(now){
   g.setTransform(HS, 0, 0, HS, 0, 0); g.imageSmoothingEnabled = false;
   if (state === "title"){ drawTitle(now); return; }
@@ -1102,7 +1129,7 @@ function draw(now){
     g.fillStyle = root.ChickPix ? root.ChickPix.C.g1 : "#a9d18e"; g.fillRect(0, MY, W, FH);
     g.save(); g.translate(G.M.ox, G.M.oy); g.scale(G.M.Z, G.M.Z);
     g.drawImage(G.art, 0, MY, W, T * G.M.H);
-    seeds(now); nests(now); henDraw(now); glitches(now); chick(now);
+    if (DRAW.seeds) seeds(now); nests(now); if (DRAW.actors){ henDraw(now); glitches(now); chick(now); }
   }
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   if (G.M) g.restore();
@@ -1129,12 +1156,19 @@ function sx(x){ return G.M ? G.M.ox + G.M.Z * x : x; }   /* field px to screen p
 function sy(y){ return G.M ? G.M.oy + G.M.Z * y : y; }
 function px(x){ return Math.round(MX + x * T + 4); }
 function py(y){ return Math.round(MY + y * T + 4); }
-/* seeds: grain dots; the yarn ball bobs */
+/* seeds (owner, 12 Dec 2026: easier to spot): a plump grain, 6 x 6 field px in the middle of its tile (x and y 1-6),
+   golden with a dark outline and a light shine, on a soft shadow. The middle of every path tile (px 1-6 of 0-7) is kept
+   clear of the coops, ramps, gates and highlights, so nothing ever covers a seed (tools/check_coop.py checks the pixels). */
+var GRAIN = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GRAIN_C = {K: "#4a2a12", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
+function grain(cx, cy){
+  g.fillStyle = "rgba(59,36,25,.28)"; g.fillRect(cx + 2, cy + 7, 4, 1);
+  for (var r = 0; r < 6; r++) for (var c = 0; c < 6; c++){ var k = GRAIN[r][c]; if (k === ".") continue; g.fillStyle = GRAIN_C[k]; g.fillRect(cx + 1 + c, cy + 1 + r, 1, 1); }
+}
 function seeds(now){
   var M = G.M, bob = RM ? 0 : Math.floor(now / 350) % 2;
   for (var y = 0; y < M.H; y++) for (var x = 0; x < M.W; x++){ var s = G.seeds[y * M.W + x]; if (!s) continue;
     var cx = MX + x * T, cy = MY + y * T;
-    if (s === 1){ g.fillStyle = "rgba(59,36,25,.25)"; g.fillRect(cx + 3, cy + 5, 2, .6); g.fillStyle = "#d9a640"; g.fillRect(cx + 3, cy + 3, 2, 2); g.fillStyle = "#ffd65c"; g.fillRect(cx + 3, cy + 3, 1, 1); }
+    if (s === 1) grain(cx, cy);
     else { g.fillStyle = "rgba(59,36,25,.22)"; g.fillRect(cx + 1.5, cy + 7, 5, 1); g.drawImage(SP.yarn, cx - .5, cy - 1 - bob * .5, 9, 9); }
   }
   /* a yarn ball growing back: for its last TUNE.sprout seconds a small ball swells on its tile, blinking softly */
@@ -1167,8 +1201,11 @@ function nests(now){
   var M = G.M, judged = G.sub === "judge" && G.cur;
   M.nests.forEach(function(n){
     var k = n.k, right = judged && k === G.cur.right, picked = judged && k === G.pick, b = coopBox(n);
-    if (right){ g.fillStyle = "rgba(255,214,92,.5)"; g.fillRect(b.x - 2, b.y - 1, 19, 19); }
-    else if (picked){ g.fillStyle = "rgba(246,150,140,.45)"; g.fillRect(b.x - 2, b.y - 1, 19, 19); }
+    /* the glow round the coop stops at the edge pixel of an open neighbor tile, so it never covers a seed */
+    var tx = MX + n.x * T, ty = MY + n.y * T, hx = CORE.open(M, n.x - 1, n.y) ? tx - 1 : b.x - 2, hy = CORE.open(M, n.x, n.y - 1) ? ty - 1 : b.y - 1;
+    var hw = (CORE.open(M, n.x + 1, n.y) ? tx + T + 1 : b.x + 17) - hx, hh = (CORE.open(M, n.x, n.y + 1) ? ty + T + 1 : b.y + 18) - hy;
+    if (right){ g.fillStyle = "rgba(255,214,92,.5)"; g.fillRect(hx, hy, hw, hh); }
+    else if (picked){ g.fillStyle = "rgba(246,150,140,.45)"; g.fillRect(hx, hy, hw, hh); }
     coopAt(b.x, b.y, CORE.LETTERS[k], right ? "#ffd65c" : picked ? "#c9b9ad" : "#fffcf0");
     if (right && !RM && Math.floor(now / 250) % 2) burstDots(b.x + 7, b.y + 9);
   });
@@ -1203,16 +1240,16 @@ function coopCorner(b, hidden, shut){
   r(1, gy, 7, 1, CW.straw2);
   r(1, fv > 0 ? 6 : -1, 1, 3, CC.K); r(7, fv > 0 ? 6 : -1, 1, 3, CC.K);
   if (!shut){ r(0, fv > 0 ? 8 : -4, 1, 4, CW.rail); r(-1, fv > 0 ? 8 : -4, 1, 4, CC.K); }
-  r(2, gy + out, 5, 1, CW.ramp2); r(3, gy + 2 * out, 3, 1, CW.ramp);
+  r(2, gy + out, 5, 1, CW.ramp2);   /* one row of ramp on the door tile's edge, clear of its seed */
   /* the ramp onto the row path */
-  r(8, 1, 1, 6, CW.straw); r(8, 4, 2, 1, CW.ramp2); r(8, 5, 3, 1, CW.ramp2); r(8, 6, 3, 1, CW.ramp); r(7, fv > 0 ? 0 : 6, 2, 1, CC.K);
+  r(8, 1, 1, 6, CW.straw); r(8, 5, 1, 1, CW.ramp2); r(8, 6, 1, 1, CW.ramp); r(7, fv > 0 ? 0 : 6, 2, 1, CC.K);   /* the ramp stays on the door tile's edge (px 0), clear of its seed */
   if (shut) gateBars(r, fv);
 }
 /* a coop cooling down (G.shut): a wooden gate across the column opening and a bar across the row opening */
 function gateBars(r, fv){
   var gy = fv > 0 ? 6 : 0;
   r(1, gy - 1, 7, 4, CC.K); r(1, gy, 7, 2, CW.rail); r(1, gy, 7, 1, CW.ramp2); r(2, gy - 1, 1, 4, CC.K); r(6, gy - 1, 1, 4, CC.K);
-  r(7, 0, 3, 8, CC.K); r(8, 1, 1, 6, CW.rail); r(8, 1, 1, 1, CW.ramp2); r(8, 4, 1, 1, CW.ramp2);
+  r(7, 0, 2, 8, CC.K); r(8, 1, 1, 6, CW.rail); r(8, 1, 1, 1, CW.ramp2); r(8, 4, 1, 1, CW.ramp2);
 }
 function playCoops(now){
   G.M.nests.forEach(function(n){ var b = cornerBox(n);
@@ -1223,7 +1260,7 @@ function playCoops(now){
 /* the chick in the porch, looking out at the row, with a gold timer bar on the house that runs down to the hop out */
 function hiding(b, now){
   var spr = b.fh < 0 ? SP.f0 : SP.c1, bob = RM ? 0 : Math.floor(now / 400) % 2 * .5;
-  g.drawImage(spr, b.tx - 1, b.ty - 1 - bob, 10, 10);
+  g.drawImage(spr, b.tx - 1, b.fv > 0 ? b.ty - 2 - bob : b.ty + bob, 10, 10);   /* the 2 px over the tile go on the fence side, off the door tile's seed */
   var w = 9 * Math.max(0, G.hide.t) / TUNE.hideSecs, hx = b.fh > 0 ? b.tx - 8 : b.tx + T - 1, by = b.fv > 0 ? b.ty + 8.5 : b.ty - 6;
   g.fillStyle = P.ink; g.fillRect(hx, by, 9, 2); g.fillStyle = P.gold; g.fillRect(b.fh > 0 ? hx : hx + 9 - w, by, w, 2);
 }
@@ -1335,7 +1372,7 @@ function nearNest(){
 function bottomBar(){
   g.fillStyle = P.night2; g.fillRect(0, BAR, W, H - BAR); g.fillStyle = P.ink; g.fillRect(0, BAR, W, 1);
   if (G.toast && G.toastT > 0 && G.sub === "chase"){ txt(G.toast, W / 2, BAR + 4, P.gold, {align: "center"}); return; }
-  g.fillStyle = "#d9a640"; g.fillRect(4, BAR + 6, 2, 2); txt("x" + G.pecked, 8, BAR + 4, P.cream);
+  grain(0, BAR + 2); txt("x" + G.pecked, 9, BAR + 4, P.cream);
   if (G.power > 0 && G.sub === "chase"){ var w = Math.round(50 * Math.min(1, G.power / napSecs())); txt("NAP", 52, BAR + 4, P.pink); g.fillStyle = P.dot; g.fillRect(78, BAR + 6, 50, 3); g.fillStyle = P.pink; g.fillRect(78, BAR + 6, w, 3); }
   else if (G.play) txt(G.sub === "chase" ? (Math.floor(G.chaseT / 4) % 2 ? "HIDE IN A COOP!" : "PECK EVERY SEED!") : "JUST PLAY", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
   else if (G.sub === "read") txt(G.mode === "normal" ? "TAKE YOUR TIME" : "READ FAST!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
@@ -1369,7 +1406,7 @@ function drawTitle(now){
   [[TBX + 2, TBY + 2], [TBX + TBW - 17, TBY + 2], [TBX + 2, TBY + TBH - 18], [TBX + TBW - 17, TBY + TBH - 18]].forEach(function(p, k){ coopAt(p[0], p[1], play ? null : CORE.LETTERS[k], "#fffcf0"); });
   /* grain along the path, the chick pecking her way right, Mochi behind; a yarn ball and a napping Soba at the bottom */
   var cyc = RM ? .45 : (t % 6) / 6, chx = TBX + 14 + cyc * 96, pyy = TBY + 40;
-  for (var sx = TBX + 14; sx < TBX + TBW - 6; sx += 8) if (sx > chx + 4){ g.fillStyle = "#d9a640"; g.fillRect(sx, pyy - 1, 2, 2); g.fillStyle = "#ffd65c"; g.fillRect(sx, pyy - 1, 1, 1); }
+  for (var sx = TBX + 14; sx < TBX + TBW - 6; sx += 8) if (sx > chx + 4) grain(sx - 3, pyy - 4);
   if (SP.chick) g.drawImage(RM || Math.floor(now / 250) % 2 ? SP.chick : SP.step, Math.round(chx) - 8, pyy - 15, 16, 16);
   var gx = Math.round(chx) - 30, cf = RM ? 0 : Math.floor(now / 130) % 4;
   if (gx - 9 >= TBX && SP.cat) g.drawImage(SP.cat[0].right[cf], gx - 9, pyy - 15, 18, 15);
@@ -1380,7 +1417,7 @@ function drawTitle(now){
   if (SP.mugi) g.drawImage(SP.mugi, 6, 194, 20, 32);
   var b = AFX.top(store(), boardOf()); if (b != null) txt("BEST " + AFX.num(b), W / 2 + 6, 200, P.pink, {align: "center"});
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, touchy() ? "TAP TO START" : "PRESS ENTER", W / 2 + 6, 214, P.gold, {align: "center", shadow: P.ink});
-  var cn = play ? "JUST PLAY" : courseOf() === "mine" ? "QUIZ RUN · YOUR COURSES" : "QUIZ RUN · " + ((ICA.tracks[courseOf()] || {}).name || ""); cn = String(cn).toUpperCase(); while (cn.length > 4 && R.measure(cn, 1) > 124) cn = cn.slice(0, -2) + ".";
+  var cn = play ? "JUST PLAY" : courseOf() ? "QUIZ RUN · " + courseName(courseOf()) : "FINISH A LESSON FIRST"; cn = String(cn).toUpperCase(); while (cn.length > 4 && R.measure(cn, 1) > 124) cn = cn.slice(0, -2) + ".";
   txt(cn, W / 2 + 6, 227, P.stone3, {align: "center"});
 }
 
@@ -1415,11 +1452,11 @@ function setSigns(c){
 }
 /* a "why" without its "Right." or "Correct." opener (it reads oddly under NOT QUITE, and RIGHT! already says it) */
 function whyOf(o){ return String((o && o.why) || "").replace(/^\s*(Right|Correct|Yes|Exactly|That's right|That’s right)\s*[.!:,;–—-]\s*/i, ""); }
-function courseName(q){ var t = ICA.tracks[CORE.trackOf(q.unit)]; return t ? t.name : ""; }
+function qCourse(q){ var t = ICA.tracks[CORE.trackOf(q.unit)]; return t ? t.name : ""; }
 function showRead(){
   var c = G.cur, card = ov.querySelector("#card");
   setStrip(false); setSigns(c);
-  var hdr = (G.plan ? "QUESTION " + (G.k + 1) + " OF " + nQ() : "QUESTION " + (G.k + 1)) + " · " + esc(courseName(c.q).toUpperCase());
+  var hdr = (G.plan ? "QUESTION " + (G.k + 1) + " OF " + nQ() : "QUESTION " + (G.k + 1)) + " · " + esc(qCourse(c.q).toUpperCase());
   card.className = "cc-card read"; card.hidden = false; midCard(card, 3, T * 17 - 6);
   card.innerHTML = '<p class="ch">' + hdr + '</p><div class="cq"><div class="qi">' + md(c.q.q) + '</div></div>' +
     '<p class="cs">' + (G.mode === "normal" ? 'The answers are on the signs. The field waits: tap GO! when you’re ready.' : 'The answers are on the signs. The field starts when the bar runs out.') + '</p>' +
@@ -1454,8 +1491,8 @@ function setPaused(b){
   if (pz){ pz.setAttribute("aria-pressed", String(b)); pz.setAttribute("aria-label", b ? "Resume" : "Pause"); pz.innerHTML = b ? PLAY_SVG : PAUSE_SVG; }
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
   ov.classList.toggle("off", b);
-  if (b){ sfx("pause"); AFX.musicStop(); duck(false); R.session.off(); padUp(); say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { R.session.on(); if (G.sub === "chase") music(); say("Playing."); cv.focus({preventScroll: true}); }
+  if (b){ sfx("pause"); tune(null); R.session.off(); padUp(); say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
+  else { R.session.on(); music(); say("Playing."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
   var play = kindOf() === "play";
@@ -1499,15 +1536,16 @@ function start(){
   var play = kindOf() === "play";
   if (!play){
     var tr = courseTracks();
+    if (!tr.length){ var tp = document.getElementById("toplay"); if (tp) tp.focus(); say("Quiz run asks about lessons you have finished. Finish a lesson first, or choose Just play."); return; }
     if (!ready(tr)){ DATA.pending = true; ensure(tr); syncStart(); return; }
-    var pl = pools(tr), n = Object.keys(pl).reduce(function(s, t){ return s + pl[t].length; }, 0);
-    if (n < 10){ var h = document.getElementById("crh"); if (h) h.textContent = "Not enough short questions in this course yet. Try “Your courses”."; return; }
+    if (qCount() < MIN_QS){ syncHint(); say(courseHint()); return; }
+    cfg().course = tr[0]; ICA.save();
   }
   sfx("start"); state = "play"; paused = false; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
   panelPlay(); newGame(play ? "play" : modeOf()); R.play(true); ov.hidden = false; ov.classList.remove("off"); music(); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
 }
-function toTitle(){ state = "title"; paused = false; G = null; AFX.musicStop(); duck(false); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+function toTitle(){ state = "title"; paused = false; G = null; tune(null); R.play(false); var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   ov.hidden = true; hideCard(); setStrip(false); setSigns(null);
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false; panelTitle(); screen.fit(); sizeCrt(); }
 function sndBtns(){
@@ -1516,22 +1554,28 @@ function sndBtns(){
     '<button class="iconbtn' + (mu ? "" : " off") + '" id="mus" aria-pressed="' + mu + '" aria-label="Music" title="Music ' + (mu ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>';
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
-function courseHint(c){
-  if (c === "mine"){ var t = myTracks(), names = t.map(function(id){ return ICA.tracks[id] ? ICA.tracks[id].name : ""; }).filter(Boolean);
-    return ((store().tracks || []).length ? "Your courses: " : "No courses chosen yet, so the core four: ") + names.join(", ") + ". They take turns."; }
-  var T2 = ICA.tracks[c]; return T2 ? T2.name + ": every question from this course." : "";
+/* the hint under the course picker: how many questions the finished lessons give (once the course file is in) */
+function qCount(){ var tr = courseTracks(); if (!tr.length || !ready(tr)) return -1; var pl = pools(tr); return pl[tr[0]].length; }
+function courseHint(){
+  var c = courseOf(); if (!c) return "";
+  var n = doneTracks()[c] || 0, q = qCount(), ls = n + (n === 1 ? " lesson" : " lessons");
+  if (q < 0) return courseName(c) + ": questions from the " + ls + " you have finished.";
+  if (q < MIN_QS) return "Only " + q + (q === 1 ? " question" : " questions") + " from your " + ls + " in " + courseName(c) + " so far. Finish another lesson there, or pick another course.";
+  return courseName(c) + ": " + q + " questions from the " + ls + " you have finished.";
 }
+function syncHint(){ var h = document.getElementById("crh"); if (h) h.textContent = courseHint(); }
 function syncStart(){
   var b = document.getElementById("start"); if (!b) return;
   var ok = kindOf() === "play" || ready(courseTracks());
+  if (kindOf() === "quiz") syncHint();
   b.textContent = ok ? "START ▶" : "LOADING " + (DATA.of > 1 ? DATA.got + "/" + DATA.of + " " : "") + "…"; b.setAttribute("aria-busy", String(!ok));
   if (ok && DATA.pending && state === "title"){ DATA.pending = false; start(); }
 }
-var KINDS = [["quiz", "Quiz run", "Questions from your lessons: read, then run to the coop with the right answer."], ["play", "Just play", "No questions. Peck every seed to clear the field. Run into a coop to hide from the cats. 3 eggs."]];
+var KINDS = [["quiz", "Quiz run", "Questions from the lessons you have finished: read, then run to the coop with the right answer."], ["play", "Just play", "No questions. Peck every seed to clear the field. Run into a coop to hide from the cats. 3 eggs."]];
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], cr = courseOf(), kd = kindOf(), best = AFX.top(store(), boardOf());
   document.getElementById("pz").hidden = true;
-  var ids = Object.keys(ICA.tracks).sort(function(a, b){ return (ICA.trackOrder ? ICA.trackOrder().indexOf(a) - ICA.trackOrder().indexOf(b) : 0) || ICA.tracks[a].n - ICA.tracks[b].n; });
+  var ids = courseIds(), dn = doneTracks();
   var kinds = '<div><h2 id="kd-l">Play</h2></div><div class="segs" role="group" aria-labelledby="kd-l">' + KINDS.map(function(x){ return '<button type="button" data-ckind="' + x[0] + '" aria-pressed="' + (x[0] === kd) + '">' + x[1] + '</button>'; }).join("") + '</div>';
   if (kd === "play"){
     document.getElementById("panel").innerHTML = kinds + '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[1][2]) + '</p>' +
@@ -1541,16 +1585,23 @@ function panelTitle(){
       '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
     syncStart(); return;
   }
+  if (!cr){   /* no finished lesson in any course yet */
+    document.getElementById("panel").innerHTML = kinds +
+      '<div class="cc-none" role="status"><p><b>Quiz run asks about lessons you have finished.</b> You haven’t finished a lesson yet. Finish one in any course, and its questions will show up here.</p>' +
+      '<p>Until then, you can peck seeds and dodge the barn cats in Just play!</p></div>' +
+      '<div class="rg-go"><button class="btn primary" id="toplay">Just play ▶</button></div>' +
+      '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>';
+    return;
+  }
   document.getElementById("panel").innerHTML = kinds +
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
-    '<div><h2 id="cr-l">Questions from</h2></div><select id="crs" class="cc-sel" aria-labelledby="cr-l" aria-describedby="crh">' +
-      '<option value="mine"' + (cr === "mine" ? " selected" : "") + '>Your courses</option>' +
-      ids.map(function(id){ return '<option value="' + id + '"' + (cr === id ? " selected" : "") + '>' + esc(ICA.tracks[id].name) + '</option>'; }).join("") + '</select>' +
-    '<p class="rg-hint" id="crh" aria-live="polite">' + esc(courseHint(cr)) + '</p>' +
+    '<div><h2 id="cr-l">Course</h2></div><select id="crs" class="cc-sel" aria-labelledby="cr-l" aria-describedby="crh">' +
+      ids.map(function(id){ return '<option value="' + id + '"' + (cr === id ? " selected" : "") + '>' + esc(courseName(id)) + ' (' + dn[id] + ' done)</option>'; }).join("") + '</select>' +
+    '<p class="rg-hint" id="crh" aria-live="polite">' + esc(courseHint()) + '</p>' +
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-    '<p class="intro">Answer a question from your lessons. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
+    '<p class="intro">Answer questions from the lessons you have finished in one course. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
   syncStart();
 }
@@ -1567,7 +1618,7 @@ function lessonLink(q){
 }
 function results(){
   if (G.play) return playResults();
-  state = "res"; paused = false; AFX.musicStop(); duck(false); R.session.off(); R.play(false); ov.hidden = true;
+  state = "res"; paused = false; tune("lively"); R.session.off(); R.play(false); ov.hidden = true;
   var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
   var entry = G.score > 0 ? AFX.add(st, key, G.score) : null;
@@ -1611,7 +1662,7 @@ function results(){
 }
 /* Just play results: score, fields, seeds, cats caught, the board */
 function playResults(){
-  state = "res"; paused = false; AFX.musicStop(); duck(false); R.session.off(); R.play(false); ov.hidden = true;
+  state = "res"; paused = false; tune("lively"); R.session.off(); R.play(false); ov.hidden = true;
   var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   var st = store(), key = PLAY_BOARD, prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
   var entry = G.score > 0 ? AFX.add(st, key, G.score) : null; ICA.save();
@@ -1752,21 +1803,22 @@ function mount(){
     if ((t = e.target.closest("[data-ckind]"))){ setKind(t.getAttribute("data-ckind")); sfx("tick"); panelTitle(); var kb = app.querySelector('[data-ckind="' + kindOf() + '"]'); if (kb) kb.focus(); if (kindOf() === "quiz") ensure(courseTracks()); return; }
     if ((t = e.target.closest("[data-cmode]"))){ setMode(t.getAttribute("data-cmode")); sfx("tick"); panelTitle(); var nb = app.querySelector('[data-cmode="' + modeOf() + '"]'); if (nb) nb.focus(); return; }
     if (e.target.closest("#start")){ start(); return; }
+    if (e.target.closest("#toplay")){ setKind("play"); sfx("tick"); panelTitle(); var pb = app.querySelector('[data-ckind="play"]'); if (pb) pb.focus(); return; }
     if (e.target.closest("#again")){ start(); return; }
     if (e.target.closest("#go")){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); return; }
     if (e.target.closest("#nx")){ next(); return; }
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
     if (e.target.closest("#pz")){ setPaused(!paused); return; }
     if (e.target.closest("#resume")){ setPaused(false); return; }
-    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); sfx("tick"); if (AFX.soundOn() && state === "play" && !paused && G && G.sub === "chase") music(); return; }
-    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && state === "play" && !paused) music(); return; }
+    if (e.target.closest("#snd")){ R.setSound(!AFX.soundOn()); syncSnd(); sfx("tick"); if (AFX.soundOn() && (state === "play" || state === "res") && !paused) music(); return; }
+    if (e.target.closest("#mus")){ R.setMusic(!AFX.musicOn()); syncSnd(); if (AFX.musicOn() && (state === "play" || state === "res") && !paused) music(); return; }
     if ((t = e.target.closest("[data-brk]"))){ R.session.reset(); var bc = t.closest(".brk"); bc.parentNode.removeChild(bc); return; }
     if ((t = e.target.closest("#back, #back2"))){ if (state === "play" && G && G.sub !== "end"){ e.preventDefault(); confirmQuit(function(){ location.href = "index.html"; }); } }
   });
   app.addEventListener("change", function(e){
     if (e.target.id === "optcrt"){ cfg().crt = e.target.checked; ICA.save(); sizeCrt(); }
     if (e.target.id === "optpeck"){ setPeck(e.target.checked); if (peckOn) sfx("peck"); }
-    if (e.target.id === "crs"){ cfg().course = e.target.value; ICA.save(); var h = document.getElementById("crh"); if (h) h.textContent = courseHint(courseOf()); ensure(courseTracks()); syncStart(); }
+    if (e.target.id === "crs"){ cfg().course = e.target.value; ICA.save(); syncHint(); ensure(courseTracks()); syncStart(); }
   });
   /* the course list needs the track names; then the chosen courses' lessons load in the background */
   loadScripts(["data/tracks.js"], function(){ panelTitle(); ensure(courseTracks()); });
@@ -1784,7 +1836,10 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("coop", {bpm: 150, 
 root.CoopCorners = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_coop.py) */
   _g: function(){ return G; }, _state: function(){ return state; }, _start: start, _go: function(){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); }, _next: function(){ if (G) G.t = Math.max(G.t, .6); next(); },
-  _peck: setPeck, _steer: steer, _field: function(n){ if (G && G.play) startField(n); }, _chickSpeed: function(){ return G ? chickSpeed() : 0; }, _late: function(){ return G ? {nap: napSecs(), hen: henWait(), hunt: huntSecs(), quick: quickBy(G.field), seed: G.lseed} : null; }, _auto: autoNest, _scare: function(){ if (G) scare(); }, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,
+  _peck: setPeck, _steer: steer, _maze: function(s){ if (G && !G.play){ setMaze(s); resetActors(true); } },
+  /* draws one frame now (o.seeds, o.actors: false leaves them out) and says where the field is: device px = HS * (ox + Z * field px) */
+  _draw: function(o){ o = o || {}; DRAW = {seeds: o.seeds !== false, actors: o.actors !== false}; try { draw(o.now || 0); } finally { DRAW = {seeds: true, actors: true}; }
+    return G && G.M ? {HS: HS, ox: G.M.ox, oy: G.M.oy, Z: G.M.Z, MX: MX, MY: MY, T: T, w: cv.width, h: cv.height} : null; }, _field: function(n){ if (G && G.play) startField(n); }, _chickSpeed: function(){ return G ? chickSpeed() : 0; }, _late: function(){ return G ? {nap: napSecs(), hen: henWait(), hunt: huntSecs(), quick: quickBy(G.field), seed: G.lseed} : null; }, _auto: autoNest, _scare: function(){ if (G) scare(); }, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,
   _new: function(mode, course){ if (mode === "play") setKind("play"); else { setKind("quiz"); setMode(mode); } if (course) cfg().course = course; start(); },
   /* runs the game without drawing, as fast as it goes, with bot(G, dt) called every step */
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};

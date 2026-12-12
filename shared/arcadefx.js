@@ -136,33 +136,63 @@ AFX.roll = function(el, to, fmt){
 };
 
 /* ---------- high-score boards (Mugi made every game, so her score tops each board).
-   OWNER RULE: Mugi's score must be out of reach in every game and mode (99,999; lowest time for timed-low boards). Never tune it down. ---------- */
-AFX.MUGI = {practice:10, blitz:99999, survival:99999, today:9999, sprint:9999, match:9999, pairs:3};
+   OWNER RULE (12 Dec 2026): Mugi's score is the HIGHEST SCORE A PLAYER CAN ACTUALLY REACH, PLUS 1, so it is always just
+   out of reach (on the timed-low board "pairs", the fastest time a perfect player can reach: 1 s, never lower). Boards with no upper bound (Endless,
+   Coop Corners Just play) keep 99,999. How each maximum was worked out: the comment by each value, and the table the
+   owner has (mugi-scores.md). If a game's scoring or round length changes, work its maximum out again. ---------- */
+AFX.MUGI = {
+  practice: 11,        /* 10 questions × 1 */
+  blitz: 34901,        /* Time Attack: 60 s, 0.5 s between answers = 120 right; 100 + 20 a streak step (max +200): 34,900 */
+  survival: 2850101,   /* Endless ends when the pool runs out: every unit picked, 9,504 questions × up to 300 = 2,850,100 */
+  today: 2601,         /* Today's Challenge: 10 × (100 + 25 a streak step, max +200, + 50 quick) = 2,600 */
+  sprint: 3546,        /* Word Sprint Time Attack: 60 s, 0.42 s between answers = 143 right; 15 + 2 a streak step (max +10): 3,545 */
+  match: 99999,        /* Kanji Match Endless: no end */
+  pairs: 1             /* Pair Up Time Attack (lower is better): the game has no wait between taps and counts whole seconds
+                          (at least 1 s), so 1 s is the fastest time a perfect player can reach; Mugi has it (a time can't go lower) */
+};
 /* retro games (arcade/retro.js): one board per mode */
 /* board keys keep their first names: "relaxed" is shown as Normal, "timed" as Time Attack (Dec 2026) */
-AFX.MUGI["color.relaxed"] = 99999; AFX.MUGI["color.timed"] = 99999; AFX.MUGI["color.endless"] = 99999;
-/* Bug Hunt (arcade/bug.html): Normal, Time Attack, Endless */
-AFX.MUGI["bug.normal"] = 99999; AFX.MUGI["bug.timeattack"] = 99999; AFX.MUGI["bug.endless"] = 99999;
-/* Which Came First? (arcade/timeline.html): Normal, Time Attack, Endless */
-AFX.MUGI["timeline.normal"] = 99999; AFX.MUGI["timeline.timeattack"] = 99999; AFX.MUGI["timeline.endless"] = 99999;
-/* Coop Corners (arcade/coop.html): Normal, Time Attack, Endless */
-AFX.MUGI["coop.normal"] = 99999; AFX.MUGI["coop.timeattack"] = 99999; AFX.MUGI["coop.endless"] = 99999;
-/* Coop Corners, Just play (one mode, its own board) */
+/* Color Match / Dye Shed: 5 rounds, 24 targets (5, 5, 4, 5, 5): 3,550 for catches (combo resets each round) + 5 × 400 perfect = 5,550.
+   Time Attack adds 5 a second left: a round takes at least 3.46-3.81 s on the clock (the seed up to the lowest row, then
+   the yarn down to the basket), 18.2 s in all, so at most 182 s are left: + 910 */
+AFX.MUGI["color.relaxed"] = 5551; AFX.MUGI["color.timed"] = 6461; AFX.MUGI["color.endless"] = 99999;
+/* Bug Hunt (arcade/bug.html): 12 waves, each shot at once (simulated per puzzle, best puzzle set per stage) */
+AFX.MUGI["bug.normal"] = 11227; AFX.MUGI["bug.timeattack"] = 12682; AFX.MUGI["bug.endless"] = 99999;
+/* Which Came First? (arcade/timeline.html): 24 blocks at 200 + streak, 6 rows at 200 + 300 × combo = 15,375; Time Attack + 10 × 258 s */
+AFX.MUGI["timeline.normal"] = 15376; AFX.MUGI["timeline.timeattack"] = 17956; AFX.MUGI["timeline.endless"] = 99999;
+/* Coop Corners (arcade/coop.html): Normal has no clock, so every question can clear a full field (seeds, 4 yarn balls,
+   every cat caught after each, + 500): 68,170 + 9,000 for the answers. Time Attack: an upper bound for 150 s of running */
+AFX.MUGI["coop.normal"] = 77171; AFX.MUGI["coop.timeattack"] = 69671; AFX.MUGI["coop.endless"] = 99999;
+/* Coop Corners, Just play (one mode, its own board): it never ends */
 AFX.MUGI["coopplay.normal"] = 99999;
-/* Color Match, Just play (same color only): its own boards, one per mode */
-AFX.MUGI["colorplay.relaxed"] = 99999; AFX.MUGI["colorplay.timed"] = 99999; AFX.MUGI["colorplay.endless"] = 99999;
+/* Color Match, Just play (same color only): its own boards, one per mode (same counts as above) */
+AFX.MUGI["colorplay.relaxed"] = 5551; AFX.MUGI["colorplay.timed"] = 6461; AFX.MUGI["colorplay.endless"] = 99999;
+/* Stress Tap (arcade/stress.html): 18 words. Normal: 18 × 100 + 25 a streak step (max +150) = 3,975. Time Attack: all perfect
+   (300 each) = 7,575, + 10 a second left: each word uses at least (4 + stressed syllable) beats × 0.6 s - 0.09 s, and the
+   fastest possible words (stress sum 7) leave at most 45 s: + 450 */
+AFX.MUGI["stress.normal"] = 3976; AFX.MUGI["stress.timeattack"] = 8026; AFX.MUGI["stress.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
-AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? n + "/10" : AFX.num(n); };
+/* Practice shows "7/10"; Mugi's 11 (one more than a round holds) shows as a plain number */
+AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? (n > 10 ? AFX.num(n) : n + "/10") : AFX.num(n); };
 AFX.board = function(st, key){ var a = st.arcade; a.boards = a.boards || {}; return a.boards[key] = a.boards[key] || []; };
 AFX.name = function(st){ return (st.arcade.name || "PLAYER 1").slice(0, 12); };
 /* adds a score; returns the entry if it made the top 5, else null */
 AFX.add = function(st, key, score){
   var b = AFX.board(st, key), low = AFX.LOWER[key], e = {n: AFX.name(st), s: score, t: Date.now()};
+  var pb = !b.length || (low ? score < b[0].s : score > b[0].s);   /* Arcade prizes: a new personal best earns a little more */
   b.push(e); b.sort(function(x, y){ return low ? x.s - y.s || x.t - y.t : y.s - x.s || x.t - y.t; });
   st.arcade.boards[key] = b.slice(0, 5);
+  try { if (root.ICAPrizes) root.ICAPrizes.earn(key, score, {best: pb}); } catch(err){}   /* tickets for the run (shared/prizes.js) */
   return st.arcade.boards[key].indexOf(e) > -1 ? e : null;
 };
+/* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
+(function(){ try {
+  var me = document.currentScript && document.currentScript.src; if (!me) return;
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=1");
+  var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+} catch(err){} })();
 AFX.top = function(st, key){ var b = AFX.board(st, key); return b.length ? b[0].s : null; };
 /* letter grade from accuracy (lesson games) */
 AFX.grade = function(right, seen, min){ if (!seen) return "D"; var a = right/seen; return a === 1 && seen >= (min || 1) ? "S" : a >= .9 ? "A" : a >= .75 ? "B" : a >= .5 ? "C" : "D"; };

@@ -1,0 +1,123 @@
+/* IT CHICK Academy · Arcade prizes: the Prize Counter page (arcade/prizes.html) and the strip on the Arcade home.
+   Fonts: Silkscreen for labels, VT323 for the ticket digits and track names, the site's body font for sentences. */
+:root{--pzpx:"Silkscreen","JetBrains Mono",ui-monospace,monospace;--pzvt:"VT323","JetBrains Mono",ui-monospace,monospace;
+  --pzCream:#fffcf0;--pzInk:#3b2419;--pzEdge:#3b2419;--pzSoft:#6e4630;--pzInset:#f0e2c4;--pzName:#7a3f2c;--pzRow:#f7efdf;--pzOn:#1f5a5c;--pzOnInk:#fffcf0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--pzCream:#1f1612;--pzInk:#f1e6d6;--pzEdge:#6b4a38;--pzSoft:#cdb89c;--pzInset:#2a1e18;--pzName:#f09a70;--pzRow:#261b16;--pzOn:#7cc4c2;--pzOnInk:#14201f}}
+:root[data-theme="dark"]{--pzCream:#1f1612;--pzInk:#f1e6d6;--pzEdge:#6b4a38;--pzSoft:#cdb89c;--pzInset:#2a1e18;--pzName:#f09a70;--pzRow:#261b16;--pzOn:#7cc4c2;--pzOnInk:#14201f}
+
+/* ---------- the strip on the Arcade home ---------- */
+.pz-hub{display:flex;align-items:center;gap:10px;min-height:64px;padding:8px 10px;text-decoration:none;color:var(--pzInk);background:var(--pzCream);border:3px solid var(--pzEdge);border-radius:10px;box-shadow:inset 0 0 0 3px var(--pzInset),0 3px 0 var(--pzEdge);-webkit-tap-highlight-color:transparent}
+.pz-hub .pz-chick{width:44px;height:52px;flex:none;image-rendering:pixelated;background:var(--pzInset);border:2px solid var(--pzEdge);border-radius:4px}
+.pz-hub .pz-hb{flex:1;min-width:0;display:grid;gap:2px}
+.pz-hub .pz-hl{font-family:var(--pzpx);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--pzName)}
+.pz-hub .pz-ht{display:flex;align-items:center;gap:6px;font-family:var(--pzvt);font-size:26px;line-height:1}
+.pz-hub .pz-ht small{font-family:var(--pzpx);font-size:10px;color:var(--pzSoft);letter-spacing:.04em}
+.pz-hub [data-pz-stickers]{display:flex;gap:2px}
+.pz-hub [data-pz-stickers] canvas{width:22px;height:22px;image-rendering:pixelated;background:#f6ead2;border-radius:3px}
+.pz-hub .pz-go{flex:none;font-family:var(--pzpx);font-weight:700;font-size:13px;line-height:1;background:#ffd65c;color:#3b2419;border:3px solid #3b2419;padding:10px 10px;box-shadow:3px 3px 0 #3b2419;white-space:nowrap}
+.pz-hub:hover .pz-go,.pz-hub:focus-visible .pz-go{background:#ffe48a}
+.pz-hub:active .pz-go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
+.pz-hub:focus-visible{outline:3px solid #f28434;outline-offset:2px}
+.pz-tk{width:24px;height:16px;flex:none;image-rendering:pixelated}
+
+/* ---------- the Prize Counter page ---------- */
+.pz{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.pz .pz-back{justify-self:start;min-height:44px}
+.pz-sign{position:relative;background:#7a3f2c;border:3px solid #3b2419;border-radius:6px;padding:10px 12px 12px;box-shadow:0 4px 0 #3b2419;text-align:center;overflow:hidden}
+.pz-sign::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 14px,rgba(59,36,25,.22) 14px 16px);pointer-events:none}
+.pz-sign>*{position:relative}
+.pz-sign h1{margin:0;font-family:var(--pzpx);font-weight:700;font-size:clamp(24px,7.4vw,34px);line-height:1.1;color:#ffd65c;text-shadow:3px 3px 0 #3b2419}
+.pz-sign p{margin:4px 0 0;font-family:var(--pzpx);font-size:11px;letter-spacing:2px;color:#f6d9b8}
+.pz-lamps{display:flex;justify-content:space-between;padding:0 2px 4px}
+.pz-lamps i{width:8px;height:8px;background:#ffd65c;border:2px solid #3b2419;animation:pzlamp 1.2s steps(1) infinite}
+.pz-lamps i + i{animation-delay:.6s}
+@keyframes pzlamp{50%{background:#ecaa3e}}
+
+/* the chick and the ticket counter */
+.pz-me{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:var(--pzCream);color:var(--pzInk);border:3px solid var(--pzEdge);border-radius:10px;padding:10px 12px;box-shadow:inset 0 0 0 3px var(--pzInset),0 3px 0 var(--pzEdge)}
+.pz-tile canvas.hat{background:linear-gradient(#cfe7f7 0 70%,#a9d18e 70%)}
+.pz-me .pz-big{width:88px;height:104px;image-rendering:pixelated;background:linear-gradient(#cfe7f7 0 70%,#a9d18e 70%);border:2px solid var(--pzEdge);border-radius:4px}
+.pz-me .pz-info{display:grid;gap:6px;min-width:0}
+.pz-me .pz-lbl{font-family:var(--pzpx);font-size:11px;letter-spacing:.06em;color:var(--pzSoft)}
+.pz-count{display:flex;align-items:center;gap:8px;background:#120d0b;color:#ffd65c;border:2px solid #3b2419;border-radius:4px;padding:2px 10px;justify-self:start;box-shadow:inset 0 0 0 2px #2b1a12}
+.pz-count b{font-family:var(--pzvt);font-weight:400;font-size:40px;line-height:1;letter-spacing:.06em;text-shadow:0 0 8px rgba(255,214,92,.45)}
+.pz-wearing{display:flex;flex-wrap:wrap;gap:4px;min-height:28px;align-items:center}
+.pz-wearing canvas{width:28px;height:28px;image-rendering:pixelated;background:#f6ead2;border-radius:4px}
+.pz-wearing .none{font-size:.85em;color:var(--pzSoft)}
+
+/* tabs */
+.pz-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pz-tabs button{min-height:44px;font-family:var(--pzpx);font-weight:700;font-size:13px;letter-spacing:.04em;background:var(--pzCream);color:var(--pzInk);border:3px solid var(--pzEdge);border-radius:6px;box-shadow:0 3px 0 var(--pzEdge);cursor:pointer}
+.pz-tabs button[aria-selected="true"]{background:#ffd65c;color:#3b2419;border-color:#3b2419;box-shadow:0 3px 0 #3b2419}
+.pz-tabs button:focus-visible,.pz button:focus-visible{outline:3px solid #f28434;outline-offset:2px}
+.pz-panel{display:grid;gap:12px}
+.pz-panel[hidden]{display:none}
+.pz-note{margin:0;font-size:.92em;color:var(--soft)}
+
+/* the music player: a small dark screen in a wooden frame */
+.pz-player{background:#a87650;border-radius:12px;padding:6px;box-shadow:0 4px 0 #7f5536}
+:root[data-theme="dark"] .pz-player{background:#5a3a2a;box-shadow:0 4px 0 #3e271c}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pz-player{background:#5a3a2a;box-shadow:0 4px 0 #3e271c}}
+.pz-scr{background:#120d0b;color:#f1e6d6;border:3px solid #0d0806;border-radius:6px;padding:10px 12px 12px;display:grid;gap:8px;
+  background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px)}
+.pz-now{font-family:var(--pzpx);font-size:11px;letter-spacing:.08em;color:#7cc4c2;display:flex;justify-content:space-between;gap:8px}
+.pz-title{font-family:var(--pzvt);font-size:32px;line-height:1;color:#ffd65c;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 0 8px rgba(255,214,92,.35)}
+.pz-sub{font-size:.86em;color:#cdb89c;min-height:1.4em}
+.pz-eq{display:flex;align-items:flex-end;gap:3px;height:18px}
+.pz-eq i{width:6px;height:4px;background:#a3c79a}
+.pz-eq.on i{animation:pzeq .9s steps(4) infinite}
+.pz-eq.on i:nth-child(2){animation-delay:-.3s}.pz-eq.on i:nth-child(3){animation-delay:-.6s}.pz-eq.on i:nth-child(4){animation-delay:-.15s}.pz-eq.on i:nth-child(5){animation-delay:-.45s}
+@keyframes pzeq{0%{height:4px}33%{height:16px}66%{height:9px}100%{height:13px}}
+.pz-ctl{display:flex;justify-content:center;align-items:center;gap:12px}
+.pz-ctl button{min-width:52px;min-height:48px;font-family:var(--pzpx);font-weight:700;font-size:16px;background:#2b1a12;color:#f1e6d6;border:3px solid #6b4a38;border-radius:6px;cursor:pointer}
+.pz-ctl button.pz-play{min-width:72px;background:#ffd65c;color:#3b2419;border-color:#3b2419;box-shadow:3px 3px 0 #000}
+.pz-ctl button:active{transform:translate(1px,1px)}
+.pz-ctl svg{width:20px;height:20px;display:block;margin:auto}
+.pz-opts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.pz-tempo{display:grid;gap:2px}
+.pz-tempo label{font-family:var(--pzpx);font-size:11px;letter-spacing:.06em;color:#cdb89c}
+.pz-tempo input{width:100%;min-height:32px;accent-color:#ffd65c}
+.pz-less{min-height:44px;padding:0 10px;font-family:var(--pzpx);font-size:11px;font-weight:700;letter-spacing:.04em;background:transparent;color:#cdb89c;border:2px solid #6b4a38;border-radius:6px;cursor:pointer}
+.pz-less[aria-pressed="true"]{background:#7cc4c2;color:#14201f;border-color:#7cc4c2}
+.pz-msg{font-size:.86em;color:#f09a70;min-height:0}
+.pz-msg:empty{display:none}
+
+/* track lists and prize tiles */
+.pz-grp{display:grid;gap:6px}
+.pz-grp h2{margin:4px 0 2px;font-family:var(--pzpx);font-weight:700;font-size:15px;color:var(--pzName)}
+.pz-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 8px 6px 10px;background:var(--pzRow);border:2px solid var(--line);border-radius:8px}
+.pz-row.cur{border-color:#ffd65c;box-shadow:inset 0 0 0 1px #ffd65c}
+.pz-row .ic{width:22px;height:22px;display:grid;place-items:center;font-family:var(--pzpx);font-size:14px;color:var(--pzSoft)}
+.pz-row.cur .ic{color:#ecaa3e}
+.pz-row .nm{display:grid;min-width:0}
+.pz-row .nm b{font-family:var(--pzvt);font-weight:400;font-size:23px;line-height:1.05;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pz-row .nm span{font-size:.82em;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pz-row.locked .nm b{color:var(--soft)}
+.pz-act{min-width:76px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:0 10px;font-family:var(--pzpx);font-weight:700;font-size:12px;letter-spacing:.02em;
+  background:var(--pzCream);color:var(--pzInk);border:3px solid var(--pzEdge);border-radius:6px;box-shadow:0 3px 0 var(--pzEdge);cursor:pointer;white-space:nowrap}
+.pz-act.buy{background:#ffd65c;color:#3b2419;border-color:#3b2419;box-shadow:0 3px 0 #3b2419}
+.pz-act.sure{background:#f28434;color:#2b1a12;border-color:#3b2419}
+.pz-act.on{background:var(--pzOn);color:var(--pzOnInk);border-color:var(--pzOn)}
+.pz-act[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+.pz-act:active:not([aria-disabled="true"]){transform:translateY(2px);box-shadow:0 1px 0 var(--pzEdge)}
+.pz-act .pz-tk{width:18px;height:12px}
+.pz-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.pz-tile{display:grid;justify-items:center;gap:6px;padding:10px 6px 8px;background:var(--pzRow);border:2px solid var(--line);border-radius:8px;text-align:center}
+.pz-tile.worn{border-color:#7cc4c2;box-shadow:inset 0 0 0 1px #7cc4c2}
+.pz-tile canvas{width:64px;height:64px;image-rendering:pixelated;background:#f6ead2;border-radius:8px;box-shadow:inset 0 0 0 2px #e2cfae}
+.pz-tile.locked canvas{filter:grayscale(1);opacity:.6}
+.pz-tile b{font-family:var(--pzvt);font-weight:400;font-size:21px;line-height:1}
+.pz-tile .pz-act{width:100%;min-width:0}
+
+/* how to earn, and the last tickets */
+.pz-how{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:4px 12px}
+.pz-how summary{min-height:44px;display:flex;align-items:center;font-family:var(--pzpx);font-weight:700;font-size:13px;cursor:pointer;color:var(--pzName)}
+.pz-how ul{margin:0 0 10px;padding-left:1.2em}
+.pz-how li{margin:3px 0}
+.pz-log{display:grid;gap:4px;margin:0 0 10px;padding:0;list-style:none}
+.pz-log li{display:flex;justify-content:space-between;gap:8px;font-size:.9em;border-bottom:1px dashed var(--line);padding:2px 0}
+.pz-log li b{font-family:var(--pzvt);font-weight:400;font-size:20px;color:var(--pzName)}
+.pz-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media (min-width:700px){.pz-tile canvas.hat{background:linear-gradient(#cfe7f7 0 70%,#a9d18e 70%)}
+.pz-me .pz-big{width:110px;height:130px}.pz-tiles{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}}
+@media (prefers-reduced-motion:reduce){.pz-lamps i,.pz-eq.on i{animation:none}}
