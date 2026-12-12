@@ -8,7 +8,7 @@
    quiz mazes (3 cats that speed up slowly, capped well below the chick). Fields 1-4 have a slower pace (TUNE.playPace).
    The coops are safe spots ON the corners, open to both the row and the column: walk in either way and the cats walk
    home; an arrow hops the chick out along the row (left/right) or the column (up/down), or she hops out after 5 s, and
-   the same coop takes her again after 2 s (hideIn, hopOut). From field 7 a hen pops out of a coop now and then and the
+   the same coop takes her again after 2 s (hideIn, hopOut). From field 2 a hen pops out of a coop now and then and the
    nearest cat chases her for a while (she always gets home: hens()); run into her for an egg (henEgg). An eaten yarn ball grows back after 30 s.
    Steering forgives: a turn is buffered until it can be taken and still taken up to .4 tile late (lateTurn).
    Seeds (grain) are pecked on the way for points; a yarn ball now and then makes the cats nap (still, and the chick can
@@ -303,7 +303,8 @@ var TUNE = {
   endlessUp: .05, endlessMax: 5.4,                           /* Endless: cats gain this much each question, up to a limit */
   playCycle: [13, 6],                                        /* Just play: a 13 s cycle, the cats hunt for the first 6 */
   playBase: 1.25, playUp: .035, playMax: 1.62,               /* Just play, field 5 on: cats x1.25, +.035 a field, up to x1.62 (the chick stays ~1.5x faster) */
-  hen: {from: 6, first: [12, 16], every: [20, 25], out: 4, speed: 4.4, home: 5.6, joy: .9, egg: 500},   /* Just play, field 7 on: a hen every 20-25 s, out 4 s (chased), then home;
+  hen: {from: 1, first: [12, 16], every: [20, 25], early: 2, everyEarly: [24, 30], out: 4, speed: 4.4, home: 5.6, joy: .9, egg: 500},   /* Just play, field 2 on: one hen at a time,
+                                                             every 24-30 s on fields 2-3 (field < early), then every 20-25 s; out 4 s (chased), then home;
                                                              run into her: an egg (+1 life up to maxLives, else +egg points), a happy .9 s, then home */
   regrow: 30, sprout: 2,                                     /* Just play: an eaten yarn ball grows back after 30 s (sprouts for the last 2) */
   peckGap: .12,                                              /* at most one peck tick every .12 s */
@@ -404,7 +405,7 @@ var CAT_PAL = [
   {A: "#f2a660", a: "#d47a38", w: "#fff6e0", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Mochi, orange tabby */
   {A: "#a8a4b4", a: "#8a8598", w: "#f4f0f8", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Soba, grey */
   {A: "#4a3c3c", a: "#3a2e2e", w: "#fff6e0", E: "#f0c040", H: "#fff6c0", P: "#f6968c", K: "#1e1414"}];  /* Nori, tuxedo, gold eyes */
-/* the hen (Just play, field 7 on; redrawn 12 Dec 2026, dev/arcade/coop-art/hen.js): a plump round white hen in the ChickPix
+/* the hen (Just play, field 2 on; redrawn 12 Dec 2026, dev/arcade/coop-art/hen.js): a plump round white hen in the ChickPix
    style, 20 x 20 (shown at half size, like the chick). K outline, W white, c cream shade, d wing line, R comb and wattle,
    y beak, O feet, E eye, H shine, P blush. FRONT moving down (and standing), BACK moving up, SIDE facing right (mirrored
    for left) with a STEP frame, HAPPY (wings up) when she gives the chick an egg. */
@@ -799,7 +800,7 @@ function hopOut(d){
   if (c.want > -1) chickPick(c);
   say("Out you hop!");
 }
-/* Just play, field 7 on (TUNE.hen): every 20-25 s a hen pops out of a coop the chick is not in, wanders for a few
+/* Just play, field 2 on (TUNE.hen): every 20-25 s (24-30 s on fields 2-3) a hen pops out of a coop the chick is not in, wanders for a few
    seconds while the nearest awake cat chases her (not the chick), then runs home. The cats never catch a hen: she is
    faster than them, steps away from her chaser, and has no "caught" at all. */
 function canHen(x, y){ var M = G.M; if (!CORE.open(M, x, y)) return false; return M.tile[y * M.W + x] !== 2 || (G.hen && G.hen.home && nestAt(x, y) === G.hen.k); }
@@ -826,7 +827,7 @@ function henOut(){
 function hens(dt){
   if (!G.play || G.field < TUNE.hen.from) return;
   var e = G.hen;
-  if (!e){ G.henT -= dt; if (G.henT <= 0){ G.henT = TUNE.hen.every[0] + G.rng() * (TUNE.hen.every[1] - TUNE.hen.every[0]); henOut(); } return; }
+  if (!e){ G.henT -= dt; if (G.henT <= 0){ var ev = G.field < TUNE.hen.early ? TUNE.hen.everyEarly : TUNE.hen.every; G.henT = ev[0] + G.rng() * (ev[1] - ev[0]); henOut(); } return; }
   e.anim += dt; e.t -= dt;
   if (e.joy > 0){ e.joy -= dt; if (e.joy > 0) return; }   /* the happy pose: she stands still, then runs home */
   if (!e.gave && !G.hide && G.sub === "chase" && Math.abs(e.x - G.chick.x) + Math.abs(e.y - G.chick.y) <= .62){ henEgg(e); return; }
@@ -1354,7 +1355,7 @@ function howHTML(){
     'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (press a turn early and the chick takes it at the next gap; a little late works too). ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
 }
 function rulesHTML(){
-  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Barn cats chase you: one at first, then two, then three (Mochi, Soba and Nori). A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot on its corner, open to both paths: run in to hide, and the cats give up and walk home. Press an arrow to hop out (left or right onto the row, up or down onto the column), or wait ' + TUNE.hideSecs + ' seconds. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points! It grows back after a while. From field 7, a <b>hen</b> pops out now and then, and a cat chases her instead of you. Run into her and she gives you an egg (up to 5)!</p>';
+  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Barn cats chase you: one at first, then two, then three (Mochi, Soba and Nori). A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot on its corner, open to both paths: run in to hide, and the cats give up and walk home. Press an arrow to hop out (left or right onto the row, up or down onto the column), or wait ' + TUNE.hideSecs + ' seconds. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points! It grows back after a while. From field 2, a <b>hen</b> pops out now and then, and a cat chases her instead of you. Run into her and she gives you an egg (up to 5)!</p>';
   return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> ▲ top left, <b>B</b> ● top right, <b>C</b> ■ bottom left, <b>D</b> ◆ bottom right. Walk into the coop with your answer to lock it in. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
     (modeOf() === "normal" ? 'In Normal a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs a heart; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs a heart.') + '</p>';
 }
