@@ -495,7 +495,7 @@ function hit(ok, el, streak, pts){
 
 /* ---------- game cards (inline art) ---------- */
 var ART = {
-  color:'<g shape-rendering="crispEdges" style="stroke:#3b2419;stroke-width:1.5"><rect x="13" y="7" width="20" height="9" style="fill:#e0583a"/><rect x="36" y="7" width="20" height="9" style="fill:#f28434"/><rect x="64" y="7" width="20" height="9" style="fill:#5a8fd6"/><rect x="87" y="7" width="20" height="9" style="fill:#ffd65c"/><rect x="13" y="19" width="20" height="9" style="fill:#8d8079"/><rect x="36" y="19" width="20" height="9" style="fill:#3c8d93"/><rect x="64" y="19" width="20" height="9" style="fill:#a05a9c"/><rect x="87" y="19" width="20" height="9" style="fill:#7fb069"/><rect x="44" y="58" width="32" height="6" style="fill:#8c5c3e"/></g><g class="mv idle"><rect x="70" y="38" width="7" height="7" rx="2" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M66 47 l-6 6 M62 45 l-6 3" style="fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round"/></g>',
+  color:'<rect x="8" y="4" width="104" height="2" style="fill:#6b3f25"/><rect x="8" y="16" width="104" height="2" style="fill:#6b3f25"/><g shape-rendering="crispEdges" style="stroke:#3b2419;stroke-width:1.5"><rect x="13" y="7" width="20" height="9" style="fill:#e0583a"/><rect x="36" y="7" width="20" height="9" style="fill:#f28434"/><rect x="64" y="7" width="20" height="9" style="fill:#5a8fd6"/><rect x="87" y="7" width="20" height="9" style="fill:#ffd65c"/><rect x="13" y="19" width="20" height="9" style="fill:#8d8079"/><rect x="36" y="19" width="20" height="9" style="fill:#3c8d93"/><rect x="64" y="19" width="20" height="9" style="fill:#a05a9c"/><rect x="87" y="19" width="20" height="9" style="fill:#7fb069"/><rect x="44" y="58" width="32" height="7" style="fill:#b0773f"/></g><g class="mv idle"><circle cx="73.5" cy="41.5" r="4.5" style="fill:#f28434;stroke:#3b2419;stroke-width:1.5"/><path d="M66 47 l-6 6 M62 45 l-6 3" style="fill:none;stroke:var(--soft);stroke-width:1.5;stroke-linecap:round"/></g>',
   timeline:'<g shape-rendering="crispEdges"><path d="M8 58 H112" class="S" style="stroke:var(--soft);stroke-dasharray:3 3"/><rect x="14" y="40" width="16" height="16" class="A"/><rect x="38" y="40" width="16" height="16" class="A" style="opacity:.55"/><rect x="74" y="40" width="16" height="16" class="A"/><rect x="98" y="40" width="16" height="16" class="A" style="opacity:.55"/><rect x="63" y="38" width="2" height="20" class="G"/></g><g class="mv"><rect x="56" y="8" width="16" height="16" class="R"/><path d="M64 28 V34" class="S" style="stroke:var(--gold);stroke-width:2;stroke-dasharray:2 2"/></g><text x="80" y="20" font-size="12" class="P idle">?</text>',
   bug:'<g shape-rendering="crispEdges"><rect x="14" y="7" width="40" height="5" class="A"/><rect x="58" y="7" width="22" height="5" class="A" style="opacity:.55"/><rect x="14" y="17" width="26" height="5" class="A" style="opacity:.55"/><rect x="44" y="17" width="48" height="5" class="R"/><rect x="14" y="27" width="52" height="5" class="A"/><rect x="70" y="27" width="16" height="5" class="A" style="opacity:.55"/></g><g class="idle" shape-rendering="crispEdges"><path d="M95 13h3v2h2v-2h3v3h2v3h-2v2h3v3h-3v-2h-2v2h-3v-2h-2v2h-3v-3h3v-2h-2v-3h2z" class="R"/><rect x="97" y="17" width="2" height="2" class="P"/><rect x="101" y="17" width="2" height="2" class="P"/></g><path d="M60 38 V54" class="S" style="stroke:var(--gold);stroke-width:2;stroke-dasharray:3 3"/><g class="mv" shape-rendering="crispEdges"><path d="M57 54h6v3h3v3h4v6h-20v-6h4v-3h3z" class="K"/><rect x="59" y="58" width="2" height="2" class="G"/></g>',
   coop:'<g shape-rendering="crispEdges"><path d="M10 6 H110 V64 H10 Z" style="fill:none;stroke:var(--soft);stroke-width:2"/><path d="M34 6 V26 M86 6 V26 M34 44 V64 M86 44 V64 M10 35 H24 M96 35 H110" style="fill:none;stroke:var(--soft);stroke-width:2"/><rect x="14" y="10" width="14" height="10" class="A"/><rect x="92" y="10" width="14" height="10" class="O"/><rect x="14" y="50" width="14" height="10" class="O"/><rect x="92" y="50" width="14" height="10" class="O"/><text x="21" y="18" font-size="9" text-anchor="middle" class="P">A</text><text x="99" y="18" font-size="9" text-anchor="middle" class="K">B</text><text x="21" y="58" font-size="9" text-anchor="middle" class="K">C</text><text x="99" y="58" font-size="9" text-anchor="middle" class="K">D</text><rect x="44" y="34" width="2" height="2" class="G"/><rect x="52" y="34" width="2" height="2" class="G"/><rect x="74" y="34" width="2" height="2" class="G"/></g><g class="mv"><circle cx="62" cy="35" r="6" style="fill:#ffd65c;stroke:#3b2419;stroke-width:1.5"/><path d="M67 34 l4 1.5 -4 1.5 z" style="fill:#f28434"/><circle cx="63.5" cy="33" r="1.1" style="fill:#3b2419"/></g><g class="idle" shape-rendering="crispEdges"><path d="M86 30h8v2h2v8h-2v-2h-2v2h-2v-2h-2v2h-2z" class="R"/><rect x="88" y="33" width="2" height="2" class="P"/><rect x="92" y="33" width="2" height="2" class="P"/></g>',
@@ -558,17 +558,23 @@ function picCoop(CP, x){
   x.drawImage(SP.chick, 2 * T, T);
   PIC_CAT.forEach(function(row, j){ for (var i = 0; i < row.length; i++){ var k = PIC_GREY[row[i]]; if (k) CP.px(6 * T + i + 1, T + j, 1, 1, k); } });
 }
+/* Dye Shed: the barn wall, a rack of skeins, falling yarn balls, the chick holding its basket on the straw */
 function picColor(CP, x){
-  var K = CP.C.K;
-  CP.px(0, 0, 160, 60, "#2e1d15");
-  for (var y = 1; y < 60; y += 3) CP.px(0, y, 160, 1, "rgba(255,255,255,.04)");
-  for (var s = 0; s < 14; s++) CP.px(Math.floor(CP.hash(s, 3) * 160), Math.floor(CP.hash(7, s) * 46), 1, 1, "rgba(241,230,214,.45)");
-  CP.px(4, 4, 16, 16, K); CP.px(5, 5, 14, 14, "#fffcf0"); CP.px(7, 7, 10, 10, "#5a8fd6");
-  function cap(cx, cy, c){ CP.px(cx + 1, cy, 10, 1, K); CP.px(cx, cy + 1, 12, 5, K); CP.px(cx + 1, cy + 6, 10, 1, K); CP.px(cx + 1, cy + 1, 10, 5, c); CP.px(cx + 2, cy + 2, 4, 1, "rgba(255,252,240,.7)"); }
-  cap(36, 8, "#e0583a"); cap(62, 18, "#5a8fd6"); cap(92, 6, "#7fb069"); cap(118, 22, "#5a8fd6"); cap(140, 10, "#ffd65c"); cap(76, 34, "#5a8fd6"); cap(28, 30, "#a05a9c");
-  CP.px(78, 28, 1, 4, "rgba(241,230,214,.5)"); CP.px(81, 27, 1, 5, "rgba(241,230,214,.5)");
-  CP.px(62, 50, 40, 6, K); CP.px(63, 51, 38, 4, "#8c5c3e"); CP.px(63, 51, 38, 1, "#a8744f");
-  CP.px(0, 57, 160, 3, "#3d5c3e");
+  var K = CP.C.K, PL = ["#8a5636", "#7d4c2f", "#93603d", "#835232"], SP = CP.sprites();
+  for (var X = 0, i = 0; X < 160; X += 15, i++){ CP.px(X, 0, 15, 50, PL[i % 4]); CP.px(X, 0, 1, 50, "#5a341f"); CP.px(X + 4, 6 + (i * 17) % 30, 2, 2, "#5a341f"); }
+  CP.px(0, 50, 160, 10, "#e7c76a"); CP.px(0, 50, 160, 1, K); for (var s = 0; s < 14; s++) CP.px((s * 53) % 160, 52 + (s * 7) % 7, 4, 1, s % 2 ? "#c9a446" : "#f3dc8e");
+  CP.px(0, 4, 160, 1, "#a8744a"); CP.px(0, 5, 160, 1, "#6b3f25");
+  var SK = [".KKKKKKKKKKKKK.", "KAADAADAADAADAK", ".KADAADAADAADK.", "..KAADAADAADK..", "..KDAADAADAAK..", ".KAADAADAADAAK.", "KADAADAADAADAAK", ".KKKKKKKKKKKKK."],
+    YN = ["...KKKK...", "..KAAAAK..", ".KADAAAAK.", "KAADAADAAK", "KADAADAAAK", "KAAADADAAK", "KAADAAADAK", ".KADAAAAK.", "..KAADAK..", "...KKKK..."];
+  function g(rows, X, Y, a, d){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var ch = r[i]; if (ch !== ".") CP.px(X + i, Y + j, 1, 1, ch === "K" ? K : ch === "A" ? a : d); } }); }
+  var C = [["#f28434", "#c85e1c"], ["#ffd65c", "#d9a92e"], ["#86b9e0", "#4f86b8"], ["#a9d18e", "#6d9e52"], ["#f6968c", "#d0645a"], ["#c0a8cc", "#8f73a0"]];
+  [0, 1, 2, 0, 3, 4, 5, 1].forEach(function(k, i){ g(SK, 3 + i * 20, 6, C[k][0], C[k][1]); });
+  g(YN, 30, 22, C[0][0], C[0][1]); CP.px(33, 24, 1, 1, "#fffcf0"); g(YN, 118, 26, C[2][0], C[2][1]); CP.px(121, 28, 1, 1, "#fffcf0");
+  CP.px(102, 20, 4, 4, K); CP.px(103, 21, 2, 2, "#e9b949");
+  g(YN, 72, 20, C[0][0], C[0][1]); CP.px(75, 22, 1, 1, "#fffcf0");
+  CP.shadow(80, 52, 10, 2); x.drawImage(SP.chick, 70, 31);
+  CP.px(63, 23, 34, 8, "#b0773f"); for (var w = 65; w < 96; w += 3) CP.px(w, 25, 1, 5, "#8a5636"); CP.px(64, 27, 32, 1, "#8a5636");
+  CP.px(63, 23, 34, 1, K); CP.px(63, 30, 34, 1, K); CP.px(63, 23, 1, 8, K); CP.px(96, 23, 1, 8, K);
 }
 function drawPics(){
   var CP = window.ChickPix; if (!CP) return;
@@ -610,10 +616,10 @@ function home(){
       '<span class="td">'+esc(T.desc)+'</span><span class="tf"><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></span></span></button>'+
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
     '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
-      bigCard("Color Match", "CATCH", "A color shows in the square. Catch the capsules of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
+      bigCard("Dye Shed", "CATCH", "A color shows in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">YOUR LESSONS</span></div>'+
     '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop"})+
-      learnCard("color","Color Rules","color","Break the colors that fit the design rule.","a3",["st-des","DESIGN"],{href:"color.html", retro:"color"})+
+      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html", retro:"color"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline"})+
       learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade"})+'</div></section>'+
