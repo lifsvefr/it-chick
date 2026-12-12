@@ -29,16 +29,23 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=v214"></script>
+<script src="../shared/arcadefx.js?v=10"></script>
+<script src="../shared/chickpix.js?v=1"></script>
 <style>
-/* ---------- landing: two 2×2 grids of game cards ---------- */
+/* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just play, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
 .ahead h1{margin:0;font-size:1.6em}
-.sh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:2px 0 8px}
+.sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:10px 0 10px}
 .sh h2{margin:0;font-size:1.08em}
-.arc{display:grid;gap:14px}
-.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.sh .gtog{margin-left:auto;min-height:40px;gap:4px}
+.arc .sh h2{font-family:var(--pixel);font-weight:700;font-size:18px;letter-spacing:0;color:var(--hInk)}
+.arc{display:grid;gap:16px}
+.sh .tagc{margin-right:auto}
+.sh h2 + #topics{margin-left:auto}
+.tagc{font-family:var(--pixel);font-size:11px;line-height:1.3;padding:2px 8px;border-radius:999px;border:2px solid}
+.tagc.tg-g{background:#a9d18e;border-color:#3f7a46;color:#1f4a26}
+.tagc.tg-b{background:#cfe7f7;border-color:#5b93c6;color:#1d4a72}
+.sh .gtog{margin-left:auto;min-height:44px;gap:4px}
+#topics{min-height:44px}
 .sh .gtog svg{width:16px;height:16px;transition:transform .15s}
 .sh .gtog[aria-expanded="true"] svg{transform:rotate(180deg)}
 .grp .sh h2 + .small{margin-right:auto}
@@ -69,38 +76,85 @@
   --bulb:#f2cf6b;--signBg:#1a1310;--signInk:#f2cf6b;--signGlow:0 0 10px rgba(242,207,107,.6);
   --cdBg:rgba(13,9,7,.78);--popBg:rgba(13,9,7,.8);--hiRow:rgba(242,207,107,.09);
   --c-bg:#120d0b;--c-panel:#1f1612;--c-panel2:#2a1e18;--c-ink:#f1e6d6;--c-soft:#cdb89c;--c-line:#4a372c;--c-rose:#f09a70;--c-lup:#7cc4c2;--c-gold:#f2cf6b;--c-sage:#a3c79a;--c-roseT:#3d2419;--c-lupT:#1b3332;--c-goldT:#3a2f17;--c-sageT:#23301f;--c-ok:#a9d494;--c-okT:#25331f;--c-bad:#e3939f;--c-badT:#3e2328;--c-scheme:dark}
-.sign{position:relative;background:var(--signBg);border:4px solid var(--cab);border-radius:16px;padding:8px 14px;display:grid;gap:6px;justify-items:center;text-align:center;overflow:hidden}
-.sign::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--scan) 0 1px,transparent 1px 3px);pointer-events:none}
-.sign h1{margin:4px 0;font-family:var(--pixel);font-weight:700;font-size:clamp(20px,6.4vw,30px);letter-spacing:.06em;color:var(--signInk);text-shadow:var(--signGlow);animation:neon 2.6s infinite}
-.bulbs{justify-self:stretch;height:10px;background:radial-gradient(circle,var(--bulb) 2.5px,transparent 3.5px) 0 50%/16px 10px repeat-x;animation:chase .5s steps(1) infinite;filter:drop-shadow(0 0 3px var(--bulb))}
-.bulbs.alt{animation-delay:.25s}
-@keyframes chase{50%{background-position:8px 50%}}
-@keyframes neon{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.5}}
-.ctlrow{display:flex;justify-content:flex-end;gap:8px;margin-bottom:-6px}
-.today{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;text-align:left;width:100%;border:2px dashed var(--gold);background:var(--panel);color:var(--ink);border-radius:14px;padding:12px 14px;font:inherit;cursor:pointer;box-shadow:0 3px 0 var(--line)}
-.today .tl{font-family:var(--pixel);font-weight:700;font-size:15px;letter-spacing:.05em;color:var(--gold)}
-.today .td{font-size:.88em;color:var(--soft);grid-column:1}
-.today .tm{font-family:var(--pixel);font-size:11.5px;color:var(--soft);grid-column:1;letter-spacing:.03em}
-.today .tm b{color:var(--rose);font-weight:700}
-.today .go{grid-row:1 / span 3;grid-column:2;font-family:var(--pixel);font-weight:700;font-size:14px;background:var(--gold);color:var(--bg);padding:10px 12px;box-shadow:0 4px 0 color-mix(in srgb,var(--gold) 55%,#000)}
-.today:hover .go,.today:focus-visible .go{filter:brightness(1.12)}
-.today:active{transform:translateY(2px)}
-.gc{--glow:var(--mR);-webkit-user-select:none;user-select:none;position:relative;display:grid;grid-template-rows:auto auto 1fr auto;text-align:left;padding:0 0 6px;overflow:hidden;border-radius:14px 14px 10px 10px;border:0;background:var(--cab);color:var(--cabInk);font:inherit;cursor:pointer;text-decoration:none;box-shadow:0 5px 0 var(--cabDk);transition:transform .08s,box-shadow .08s;min-width:0;-webkit-tap-highlight-color:transparent}
-.gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 7px 0 var(--cabDk)}
-.gc:active{transform:translateY(3px);box-shadow:0 2px 0 var(--cabDk)}
-.gc:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
-.gc .mq{margin:6px 6px 0;padding:5px 4px;text-align:center;font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.04em;color:var(--mInk);background:var(--glow);box-shadow:0 0 12px color-mix(in srgb,var(--glow) 55%,transparent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative;display:block;margin:5px 6px 0;height:72px;background:var(--scr2);overflow:hidden;border:0}
-.gc .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,var(--scan) 0 1px,transparent 1px 3px);pointer-events:none}
-/* caption: one short line; the score plate under it is the same height on every card, so the grid stays even */
-.gc .sub{font-size:.8em;color:var(--cabSoft);padding:6px 8px 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.gc .hi{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin:6px 6px 0;padding:0 6px;height:20px;background:var(--cabDk);border-radius:3px;font-family:var(--pixel);font-size:11px;line-height:1;letter-spacing:.05em;color:var(--cabInk);white-space:nowrap;overflow:hidden;font-variant-numeric:tabular-nums}
-.gc .hi i{font-style:normal;color:var(--cabSoft)}
+/* hub tokens: the Chick Code palette (cream, paper, brown ink, yellow, green, pink), with a dark version */
+:root{--hCream:#fffcf0;--hInk:#3b2419;--hEdge:#3b2419;--hSoft:#6e4630;--hInset:#f0e2c4;--hName:#7a3f2c;--hScr:#f4ecdc}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--hCream:#1f1612;--hInk:#f1e6d6;--hEdge:#6b4a38;--hSoft:#cdb89c;--hInset:#2a1e18;--hName:#f09a70;--hScr:#17100c}}
+:root[data-theme="dark"]{--hCream:#1f1612;--hInk:#f1e6d6;--hEdge:#6b4a38;--hSoft:#cdb89c;--hInset:#2a1e18;--hName:#f09a70;--hScr:#17100c}
+/* the marquee: a wooden farm sign with two little lamps, a pixel fence on grass under it (drawn with ChickPix) */
+.sign{position:relative;background:#7a3f2c;border:3px solid #3b2419;border-radius:6px;padding:12px 12px 0;box-shadow:0 4px 0 #3b2419;overflow:hidden;text-align:center;margin-top:2px}
+.sign::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 14px,rgba(59,36,25,.22) 14px 16px);pointer-events:none}
+.sign>*{position:relative}
+.lamps{display:flex;justify-content:space-between;padding:0 4px}
+.lamps i{width:8px;height:8px;background:#ffd65c;border:2px solid #3b2419;animation:lamp 1.2s steps(1) infinite}
+.lamps i + i{animation-delay:.6s}
+@keyframes lamp{50%{background:#ecaa3e}}
+.sign h1{margin:2px 0;font-family:var(--pixel);font-weight:700;font-size:clamp(24px,7.4vw,36px);line-height:1.1;letter-spacing:.02em;color:#ffd65c;text-shadow:3px 3px 0 #3b2419}
+.sign .open{margin:0 0 10px;font-family:var(--pixel);font-size:11px;letter-spacing:2px;color:#f6d9b8}
+.sign .fence{display:block;width:calc(100% + 24px);margin:0 -12px;height:40px;border-top:3px solid #3b2419;background:#a9d18e;image-rendering:pixelated}
+.ctlrow{display:flex;justify-content:flex-end;gap:8px;margin-bottom:-8px}
+/* Today's Challenge: a game-style text box from Mugi */
+.today{margin:0;display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;padding:12px;box-shadow:inset 0 0 0 3px var(--hInset),0 3px 0 var(--hEdge);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.today .tp{width:64px;height:64px;flex:none;object-fit:contain;image-rendering:pixelated;background:var(--hInset);border:2px solid var(--hEdge);border-radius:4px}
+.today .tb{flex:1;min-width:0;display:grid;gap:6px}
+.today .th{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.today .tn{font-family:var(--pixel);font-weight:700;font-size:12px;color:var(--hName)}
+.today .tl{font-family:var(--pixel);font-size:11px;letter-spacing:.04em;color:var(--hSoft)}
+.today .td{font-weight:700;font-size:.95em;line-height:1.4}
+.today .tf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.today .tm{font-family:var(--pixel);font-size:11px;line-height:1.4;color:var(--hSoft);letter-spacing:.02em}
+.today .tm b{color:var(--hName);font-weight:700}
+.today .go{margin-left:auto;font-family:var(--pixel);font-weight:700;font-size:16px;line-height:1;background:#ffd65c;color:#3b2419;border:3px solid #3b2419;padding:11px 14px;box-shadow:3px 3px 0 #3b2419;white-space:nowrap}
+.today:hover .go,.today:focus-visible .go{background:#ffe48a}
+.today:active .go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
+.today:focus-visible{outline:3px solid #f28434;outline-offset:2px}
+/* every hub card or button is a .gc: jbig (Just play), lc (Play and learn), lb (Lesson games and Japanese) */
+.games{display:grid;gap:12px}
+.jgrid{grid-template-columns:minmax(0,1fr);gap:14px}
+.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (min-width:600px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.kgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.gc{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:relative;min-width:0;padding:0;margin:0;font:inherit;text-align:left;text-decoration:none;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;cursor:pointer;box-shadow:0 4px 0 var(--hEdge);transition:transform .08s,box-shadow .08s}
+.gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--hEdge)}
+.gc:active{transform:translateY(3px);box-shadow:0 1px 0 var(--hEdge)}
+.gc:focus-visible{outline:3px solid #f28434;outline-offset:2px}
+.gc .nm{font-family:var(--pixel);font-weight:700;line-height:1.2;overflow-wrap:anywhere}
+.gc .sub{line-height:1.35}
+/* score plates: dark plates with the player's best (HI, BEST, NEW!) and, on Just play, Mugi's score */
+.gc .hi{display:inline-flex;align-items:center;gap:4px;justify-self:start;align-self:end;background:#3b2419;color:#ffd65c;font-family:var(--pixel);font-size:10px;line-height:1;letter-spacing:.03em;padding:4px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gc .hi i{font-style:normal;color:#f6d9b8}
 .gc .hi b{font-weight:700}
-.gc .hi .nw{font-weight:700;color:var(--mInk);background:var(--glow);padding:2px 5px 1px;margin-right:-3px;border-radius:2px}
-.gc .hi .fp{color:var(--cabSoft)}
-.gc .pl{display:none}
-.a1{--glow:var(--mR);--ink2:var(--gR)}.a2{--glow:var(--mT);--ink2:var(--gT)}.a3{--glow:var(--mY);--ink2:var(--gY)}.a4{--glow:var(--mG);--ink2:var(--gG)}
+.gc .hi .nw{font-weight:700;color:#3b2419;background:#ffd65c;padding:2px 4px;margin:-2px -4px}
+.gc .hi .fp{color:#f6d9b8}
+/* Just play: big cards with a pixel picture */
+.jbig{display:flex;flex-direction:column;overflow:hidden}
+.jbig .art{display:block;border-bottom:3px solid var(--hEdge);background:#a9d18e}
+.jbig canvas{display:block;width:100%;height:auto;aspect-ratio:8/3;image-rendering:pixelated}
+.jbig .bd{padding:10px 12px 12px;display:grid;gap:6px}
+.jbig .tt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.jbig .nm{font-size:17px}
+.jbig .kd{font-family:var(--pixel);font-size:11px;color:var(--hName)}
+.jbig .sub{font-size:.9em}
+.jbig .hi{font-size:11px;padding:0;gap:6px;background:none}
+.jbig .hi>span{background:#3b2419;padding:4px 8px}
+.jbig .hi .mg{color:#f6968c}
+.jbig .hi .mg i,.jbig .hi .yu i{color:inherit}
+/* Play and learn: two to a row, a small screen, title, one line, subject tag and score plate */
+.lc{display:grid;grid-template-rows:auto auto 1fr auto;gap:6px;padding:8px 8px 10px;box-shadow:0 3px 0 var(--hEdge)}
+.lc .art{display:block;height:54px;border:2px solid var(--hEdge);border-radius:4px;overflow:hidden;background:var(--hScr)}
+.lc .nm{font-size:13px}
+.lc .sub{font-size:.84em}
+.lc .ft{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.stag{font-family:var(--pixel);font-size:10px;line-height:1.3;padding:2px 6px;color:#3b2419;background:var(--st,#ffd65c)}
+.st-rev{--st:#f6968c}.st-des{--st:#c0a8cc}.st-cod{--st:#a9d18e}.st-his{--st:#ffd65c}
+/* Lesson games and Japanese: compact pixel buttons, three to a row on phones */
+.lb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;text-align:center;padding:8px 4px;border-radius:8px;background:var(--lbc,#ffd65c);color:#3b2419;box-shadow:0 3px 0 var(--hEdge);min-height:44px}
+.lb .nm{font-size:11px;letter-spacing:.02em}
+.lb .sub{font-size:.74em;line-height:1.25;color:#3b2419}
+.lb .hi{justify-self:center;font-size:9px;padding:3px 5px}
+.c1{--lbc:#8fd0cc}.c2{--lbc:#b9e19c}.c3{--lbc:#f2a58a}.c4{--lbc:#ffd65c}.c5{--lbc:#f6968c}.c6{--lbc:#cfe7f7}
+/* the small game screens keep the arcade's display colours */
+.gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative}
+.a1{--ink2:var(--gR)}.a2{--ink2:var(--gT)}.a3{--ink2:var(--gY)}.a4{--ink2:var(--gG)}
 .gc svg .A{fill:var(--acc)} .gc svg .P{fill:var(--panel)} .gc svg .K{fill:var(--ink)} .gc svg .G{fill:var(--gold)} .gc svg .R{fill:var(--rose)}
 .gc svg .S{fill:none;stroke:var(--acc);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .gc svg .O{fill:var(--panel);stroke:var(--acc);stroke-width:2.5}
@@ -168,7 +222,7 @@
 .mline p{margin:0;font-size:.92em}
 .res .row{justify-content:center}
 .iconbtn.off{opacity:.55;text-decoration:line-through}
-@media (prefers-reduced-motion:reduce){.sign h1,.bulbs,.crt,.newhi,.grade,.timer.low,.fx-cd b{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.lamps i,.crt,.newhi,.grade,.timer.low,.fx-cd b{animation:none!important}}
 .gc svg{display:block;width:100%;height:100%}
 .gc svg text{font-family:var(--body);font-weight:700}
 .gc svg .mv,.gc svg .idle{transform-box:fill-box;transform-origin:center;transition:transform .25s}
@@ -310,7 +364,6 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .bosspick.won{border-color:var(--gold);background:var(--goldTint)}
 .badgewin{display:flex;gap:10px;align-items:center;max-width:380px;text-align:left}
 .badgewin svg{width:70px;height:62px;flex:none}
-.shelf{margin-top:10px;display:grid;gap:6px;background:var(--panel);border:1.5px dashed var(--gold);border-radius:12px;padding:8px 12px}
 .shelfrow{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .minib svg{width:30px;height:26px;display:block}
 .kstage{gap:4px}
@@ -356,40 +409,9 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .brk img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;flex:none}
 .brk p{margin:0;flex:1;min-width:180px;font-size:.92em}
 .brk .btn{min-height:44px;margin-left:auto}
-/* Coding (two cards) and Expression (one card) share one row of the same grid as the other games (Dec 2026) */
-.duo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end}
-.duo>section{grid-column:span 2;min-width:0}
-.duo .sh{flex-wrap:wrap;row-gap:0}
-.duo .sh .small{font-size:.78em}
-.duo .games{grid-template-columns:repeat(2,minmax(0,1fr))}
-/* Expression and History (Dec 2026, Which Came First?): one card each, side by side next to Coding */
-.duo>.exp,.duo>.his,.duo>.rev{grid-column:span 1}
-.duo .exp .games,.duo .his .games,.duo .rev .games{grid-template-columns:minmax(0,1fr)}
-/* Review (Dec 2026, Coop Corners): a fifth column on wide screens */
-@media (min-width:600px){.duo{grid-template-columns:repeat(5,minmax(0,1fr))}
-  .duo .exp .sh .small,.duo .his .sh .small,.duo .rev .sh .small{display:none}
-  .duo .gc .mq{white-space:normal;line-height:1.25;min-height:calc(2.5em + 8px);display:grid;place-items:center;text-wrap:balance}}
-@media (min-width:600px){.games{grid-template-columns:repeat(4,minmax(0,1fr))}}
-/* phones (Dec 2026): small cabinets, three to a row, so the whole hub fits in one or two screens */
-@media (max-width:599px){
-  .arc{gap:12px}
-  #topics,.sh .gtog{min-height:44px}
-  .games{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  .gc{border-radius:12px 12px 9px 9px;padding-bottom:5px}
-  .gc .mq{white-space:normal;font-size:10px;line-height:1.25;min-height:calc(2.5em + 8px);display:grid;place-items:center;padding:4px 3px;margin:5px 5px 0;text-wrap:balance}
-  .gc .art{height:46px;margin:4px 5px 0}
-  .gc .sub{font-size:.72em;padding:4px 6px 0}
-  .gc .hi{margin:4px 5px 0;padding:0 5px;height:18px;font-size:10px;gap:4px}
-  .duo .exp .sh .small{display:none}
-  .duo{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  .duo>.exp{grid-column:span 1}
-  .duo .his .sh .small,.duo .rev .sh .small{display:none}
-  .duo .exp .games{grid-template-columns:minmax(0,1fr)}
-  .duo .sh{margin-bottom:4px;line-height:1.2}
-  .duo .sh h2{font-size:1em}
-  .duo .sh .small{font-size:.7em}
-}
-@media (max-width:380px){.gc .sub{font-size:.68em;padding-inline:5px}}
+/* the bosses beaten strip at the bottom of the hub */
+.shelf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--hCream);color:var(--hInk);border:3px dashed #8c5c3e;border-radius:10px;padding:10px 12px}
+.shelf>.small{font-weight:700}
 </style>
 </head>
 <body>
@@ -488,13 +510,75 @@ var ART = {
   lab:'<path d="M50 8 h20 M54 8 v18 L36 58 Q34 62 40 62 H80 Q86 62 84 58 L66 26 V8" class="O"/><path d="M44 46 H76 L83 58 Q84 61 80 61 H40 Q36 61 37 58 Z" class="A"/><text x="60" y="53.5" text-anchor="middle" dominant-baseline="central" font-size="12" class="P" lang="ja">漢</text><circle cx="58" cy="36" r="3" class="A idle"/><circle cx="66" cy="30" r="2" class="A idle"/><path d="M94 40 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" class="G"/>'
 };
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
-/* a cabinet: marquee, art, a one-line caption, and the score plate (the player's best for the chosen mode, NEW! if never
-   played, or a short label for games without a score). href makes it a link to a game on its own page. */
-function card(mode, name, key, sub, acc, o){
-  o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '') : ' data-mode="'+mode+'"';
-  return '<'+tag+' class="gc '+acc+'"'+at+'><span class="mq">'+esc(name.toUpperCase())+'</span><span class="art">'+art(o.art || mode)+'</span>'+
-    '<span class="sub">'+sub+'</span>'+(key ? hiRow(key) : '<span class="hi"><span class="fp">'+(o.row || "FREE PLAY")+'</span></span>')+'</'+tag+'>';
+/* hub cards (Dec 2026 restyle). card(): a compact pixel button (Lesson games, Japanese). learnCard(): Play and learn, with
+   a small game screen, a subject tag and the player's best. bigCard(): Just play, with a pixel picture and YOU / MUGI
+   plates. The score plate is the player's best for the chosen mode, NEW! if never played, or a short label for games
+   without a score. href makes a card a link to a game on its own page. */
+function plate(key, o){ return key ? hiRow(key) : '<span class="hi"><span class="fp">'+((o && o.row) || "FREE PLAY")+'</span></span>'; }
+function card(mode, name, key, sub, c, o){
+  o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"' : ' type="button" data-mode="'+mode+'"';
+  return '<'+tag+' class="gc lb '+c+'"'+at+'><span class="nm">'+esc(name.toUpperCase())+'</span><span class="sub">'+sub+'</span>'+plate(key, o)+'</'+tag+'>';
 }
+function learnCard(mode, name, key, sub, acc, tag, o){
+  var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '');
+  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+art(o.art || mode)+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
+    '<span class="ft"><span class="stag '+tag[0]+'">'+tag[1]+'</span>'+plate(key, o)+'</span></a>';
+}
+function bigCard(name, kind, sub, href, key, pic){
+  var t = AFX.top(ICA.load(), key), mg = AFX.MUGI[key] || 99999;
+  return '<a class="gc jbig" href="'+href+'"><span class="art"><canvas width="160" height="60" data-pic="'+pic+'" aria-hidden="true"></canvas></span>'+
+    '<span class="bd"><span class="tt"><span class="nm">'+esc(name)+'</span><span class="kd">'+kind+'</span></span><span class="sub">'+sub+'</span>'+
+    '<span class="hi"><span class="yu">'+(t == null ? '<span class="sr-only">Not played yet</span><i aria-hidden="true">YOU · NEW!</i>' : '<span class="sr-only">Your high score: </span><i aria-hidden="true">YOU</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
+    '<span class="mg"><span class="sr-only">Mugi’s score: </span><i aria-hidden="true">MUGI</i> <b>'+AFX.num(mg)+'</b></span></span></span></a>';
+}
+/* the hub's pixel pictures, drawn with ChickPix (shared/chickpix.js): the fence under the sign and the two Just play
+   screens. Without ChickPix the cards keep a plain green screen. The cat is Soba from Coop Corners (coop.js CAT_FRONT). */
+var PIC_CAT = ["..KK..........KK....", "..KAK........KAK....", "..KAPK......KPAK....", ".KAAAAKKKKKKAAAAK...", ".KAAaAAAaaAAAaAAK...", ".KAAAAAAAAAAAAAAK...",
+  ".KAAHEAAAAAAHEAAK...", ".KAAEEAAAAAAEEAAK...", ".KAAAAAwwwwAAAAAK...", ".KaAAAwwPPwwAAAaK...", "..KaAAwwwwwwAAaK....", "...KKaaawwaaaKK.....",
+  "....KAAwwwwAAK..KK..", "...KAAAwwwwAAAK.KAK.", "...KAaAwwwwAaAKKAK..", "...KAAAwwwwAAAKAK...", "...KAaAwwwwAaAKK....", "...KaAAwwwwAAaK.....",
+  "...KwwKKKKKKwwK.....", "...KKKK....KKKK....."];
+var PIC_GREY = {A:"#a8a4b4", a:"#8a8598", w:"#f4f0f8", E:"#2b1a12", H:"#fffcf0", P:"#f6968c", K:"#3b2419"};
+function drawFence(CP, c){
+  var w = c.clientWidth || 320, s = w < 520 ? 2 : 3, x = c.getContext && c.getContext("2d"); if (!x) return;
+  c.width = Math.ceil(w / s); c.height = 20; c.style.height = (20 * s) + "px"; CP.use(x);
+  for (var X = 0; X < c.width; X += 20){ if ((X / 20) % 3 === 1) CP.flowers(X, 0, X); else CP.grass(X, 0, X); }
+  var K = CP.C.K, F = CP.C.F, L = "#a8744f";
+  [4, 10].forEach(function(y){ CP.px(0, y - 1, c.width, 1, K); CP.px(0, y, c.width, 2, F); CP.px(0, y, c.width, 1, L); CP.px(0, y + 2, c.width, 1, K); });
+  for (var p = 4; p < c.width; p += 12){ CP.px(p, 1, 4, 15, K); CP.px(p + 1, 2, 2, 13, F); CP.px(p + 1, 2, 1, 12, L); CP.px(p + 1, 0, 2, 1, K); }
+}
+function picCoop(CP, x){
+  var map = ["TPGFGPBG", "PPPPPPPP", "GFBPGGPF"], T = 20, SP = CP.sprites();
+  function at(c, r){ return r < 0 || r > 2 || c < 0 || c > 7 ? true : map[r][c] === "P"; }
+  map.forEach(function(row, r){ for (var c = 0; c < 8; c++){ var X = c * T, Y = r * T, k = row[c];
+    if (k === "P") CP.pathTile(X, Y, r * 8 + c, [at(c, r - 1), at(c + 1, r), at(c, r + 1), at(c - 1, r)]);
+    else if (k === "F") CP.flowers(X, Y, r * 8 + c); else CP.grass(X, Y, r * 8 + c);
+    if (k === "B") CP.bush(X, Y); if (k === "T") CP.tree(X, Y); } });
+  [[1, 0], [0, 1], [4, 1], [5, 1], [3, 2], [6, 2]].forEach(function(g){ CP.grain(g[0] * T, g[1] * T, 0); });
+  CP.blob(5 * T + 10, 10, 4, 4, "#f6968c", CP.C.K); CP.px(5 * T + 8, 8, 2, 1, "#fffcf0"); CP.px(5 * T + 9, 11, 3, 1, "#d9644a");   /* a yarn ball */
+  x.drawImage(SP.chick, 2 * T, T);
+  PIC_CAT.forEach(function(row, j){ for (var i = 0; i < row.length; i++){ var k = PIC_GREY[row[i]]; if (k) CP.px(6 * T + i + 1, T + j, 1, 1, k); } });
+}
+function picColor(CP, x){
+  var K = CP.C.K;
+  CP.px(0, 0, 160, 60, "#2e1d15");
+  for (var y = 1; y < 60; y += 3) CP.px(0, y, 160, 1, "rgba(255,255,255,.04)");
+  for (var s = 0; s < 14; s++) CP.px(Math.floor(CP.hash(s, 3) * 160), Math.floor(CP.hash(7, s) * 46), 1, 1, "rgba(241,230,214,.45)");
+  CP.px(4, 4, 16, 16, K); CP.px(5, 5, 14, 14, "#fffcf0"); CP.px(7, 7, 10, 10, "#5a8fd6");
+  function cap(cx, cy, c){ CP.px(cx + 1, cy, 10, 1, K); CP.px(cx, cy + 1, 12, 5, K); CP.px(cx + 1, cy + 6, 10, 1, K); CP.px(cx + 1, cy + 1, 10, 5, c); CP.px(cx + 2, cy + 2, 4, 1, "rgba(255,252,240,.7)"); }
+  cap(36, 8, "#e0583a"); cap(62, 18, "#5a8fd6"); cap(92, 6, "#7fb069"); cap(118, 22, "#5a8fd6"); cap(140, 10, "#ffd65c"); cap(76, 34, "#5a8fd6"); cap(28, 30, "#a05a9c");
+  CP.px(78, 28, 1, 4, "rgba(241,230,214,.5)"); CP.px(81, 27, 1, 5, "rgba(241,230,214,.5)");
+  CP.px(62, 50, 40, 6, K); CP.px(63, 51, 38, 4, "#8c5c3e"); CP.px(63, 51, 38, 1, "#a8744f");
+  CP.px(0, 57, 160, 3, "#3d5c3e");
+}
+function drawPics(){
+  var CP = window.ChickPix; if (!CP) return;
+  try {
+    var f = document.getElementById("fence"); if (f) drawFence(CP, f);
+    ICA.$$("canvas[data-pic]").forEach(function(c){ var x = c.getContext && c.getContext("2d"); if (!x) return; CP.use(x); (c.getAttribute("data-pic") === "coop" ? picCoop : picColor)(CP, x); });
+  } catch(e){}
+}
+var fenceW = 0;
+window.addEventListener("resize", function(){ var f = document.getElementById("fence"); if (f && window.ChickPix && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(window.ChickPix, f); } catch(e){} } });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
@@ -518,47 +602,46 @@ function shelf(){ var bg = ICA.load().arcade.badges || {}, ids = Object.keys(bg)
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade");
   if (!picked) picked = savedPick();
-  var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo();
+  var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo(), jo = grpOpen("jp");
   app.innerHTML = '<div class="arc">'+
     '<div class="ctlrow">'+sndBtn()+'</div>'+brkCard()+
-    '<div class="sign"><div class="bulbs"></div><h1>MUGI’S ARCADE</h1><div class="bulbs alt"></div></div>'+
-    '<button class="today" data-today><span class="tl">TODAY’S CHALLENGE</span><span class="td">'+esc(T.desc)+'</span><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></button>'+
-    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="small muted">No questions</span></div>'+
-    '<div class="games">'+card("coopplay","Coop Corners",null,"Peck every seed","a2",{href:"coop.html#play", art:"coop", row:"NO QUIZ"})+
-      card("colorplay","Color Match",null,"Same color only","a3",{href:"color.html#play", art:"color", row:"NO QUIZ"})+'</div></section>'+
-    '<section aria-labelledby="h-les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
-    '<div class="games">'+
-      card("practice","Practice","practice","10 Qs, no clock","a2")+
-      card("cards","Flashcards",null,"Spaced review","a4",{row: due ? due+" DUE" : "FREE PLAY"})+
-      card("blitz","Blitz","blitz","Quick-fire Qs","a1")+
-      card("survival","Survival","survival","Three hearts","a3")+
-      card("boss","Boss Battle","boss","Beat every boss","a1")+
-      card("mix","Track Mix","mix","A whole track","a4")+
-    '</div>'+shelf()+'</section>'+
-    '<div class="duo"><section aria-labelledby="h-code" class="cod"><div class="sh"><h2 id="h-code">Coding</h2><span class="small muted">Code it, debug it</span></div>'+
-    '<div class="games">'+card("chick","Chick Code",null,"Code the Chick","a2",{href:"../labs/chick.html?from=arcade"})+
-      card("bug","Bug Hunt","bug","Shoot the bug","a1",{href:"bug.html", retro:"bug"})+'</div></section>'+
-    '<section aria-labelledby="h-exp" class="exp"><div class="sh"><h2 id="h-exp">Expression</h2><span class="small muted">Design</span></div>'+
-    '<div class="games">'+card("color","Color Match","color","Color rules","a3",{href:"color.html", retro:"color"})+'</div></section>'+
-    '<section aria-labelledby="h-his" class="his"><div class="sh"><h2 id="h-his">History</h2><span class="small muted">Timelines</span></div>'+
-    '<div class="games">'+card("timeline","Which Came First?","timeline","Order in time","a2",{href:"timeline.html", retro:"timeline"})+'</div></section>'+
-    '<section aria-labelledby="h-rev" class="rev"><div class="sh"><h2 id="h-rev">Review</h2><span class="small muted">All your courses</span></div>'+
-    '<div class="games">'+card("coop","Coop Corners","coop","Corner quiz","a4",{href:"coop.html#quiz", retro:"coop"})+'</div></section></div>'+
-    '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+grpOpen("jp")+'" aria-controls="jpg"><span>'+(grpOpen("jp") ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
-    '<div class="games" id="jpg"'+(grpOpen("jp") ? '' : ' hidden')+'>'+
-      card("rain","Kana Rain","rain","Catch the kana","a2")+
-      card("type","Kana Keys","type","Type readings","a1")+
-      card("sprint","Word Sprint","sprint","Word → meaning","a1")+
-      card("match","Kanji Match","match","Kanji → reading","a2")+
-      card("pairs","Pair Up","pairs","Kanji pairs","a3")+
-      card("pop","Particle Pop","pop","は・が・を…","a1")+
-      card("build","Sentence Builder","build","Tiles into order","a4")+
-      card("listen","Listening Booth","listen","Hear it, pick it","a3")+
-      card("echo","Echo Booth","echo","Say it back","a2")+
-      card("beat","Beat Challenge",null,"Talk on the beat","a3")+
-      card("lab","Kanji Lab",null,"Your misses","a4",{href:"../labs/kanji.html?from=arcade", row:"DAILY ▶"})+
+    '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>MUGI’S ARCADE</h1><p class="open">OPEN ALL DAY · FREE PLAY</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
+    '<button class="today" data-today><img class="tp" src="../shared/mascot/pixel/mugi-px-hello.webp" alt="" width="64" height="64"><span class="tb"><span class="th"><span class="tn">MUGI</span><span class="tl">TODAY’S CHALLENGE</span></span>'+
+      '<span class="td">'+esc(T.desc)+'</span><span class="tf"><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></span></span></button>'+
+    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just play</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
+    '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
+      bigCard("Color Match", "CATCH", "A color shows in the square. Catch the capsules of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
+    '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">YOUR LESSONS</span></div>'+
+    '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop"})+
+      learnCard("color","Color Rules","color","Break the colors that fit the design rule.","a3",["st-des","DESIGN"],{href:"color.html", retro:"color"})+
+      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug"})+
+      learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline"})+
+      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade"})+'</div></section>'+
+    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
+    '<div class="games kgrid">'+
+      card("practice","Practice","practice","10 Qs, no clock","c1")+
+      card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" DUE" : "FREE PLAY"})+
+      card("blitz","Blitz","blitz","Quick-fire Qs","c3")+
+      card("survival","Survival","survival","Three hearts","c4")+
+      card("boss","Boss Battle","boss","Beat every boss","c5")+
+      card("mix","Track Mix","mix","A whole track","c6")+
     '</div></section>'+
+    '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+(jo ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
+    '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+
+      card("rain","Kana Rain","rain","Catch the kana","c1")+
+      card("type","Kana Keys","type","Type readings","c3")+
+      card("sprint","Word Sprint","sprint","Word → meaning","c5")+
+      card("match","Kanji Match","match","Kanji → reading","c2")+
+      card("pairs","Pair Up","pairs","Kanji pairs","c4")+
+      card("pop","Particle Pop","pop","は・が・を…","c6")+
+      card("build","Sentence Builder","build","Tiles into order","c1")+
+      card("listen","Listening Booth","listen","Hear it, pick it","c3")+
+      card("echo","Echo Booth","echo","Say it back","c5")+
+      card("beat","Beat Challenge",null,"Talk on the beat","c2")+
+      card("lab","Kanji Lab",null,"Your misses","c4",{href:"../labs/kanji.html?from=arcade", row:"DAILY ▶"})+
+    '</div></section>'+shelf()+
   '</div>';
+  drawPics(); var fc = document.getElementById("fence"); fenceW = fc ? fc.clientWidth : 0;
 }
 
 /* ---------- dialogs (native <dialog>: modal, focus kept inside, Esc closes) ---------- */

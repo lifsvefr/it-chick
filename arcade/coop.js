@@ -9,9 +9,9 @@
    The coops are safe spots ON the corners, open to both the row and the column: walk in either way and the cats walk
    home; an arrow hops the chick out along the row (left/right) or the column (up/down), or she hops out after 5 s, and
    the same coop takes her again after 2 s (hideIn, hopOut). From field 7 a hen pops out of a coop now and then and the
-   nearest cat chases her for a while (she always gets home: hens()). An eaten yarn ball grows back after 30 s.
+   nearest cat chases her for a while (she always gets home: hens()); run into her for an egg (henEgg). An eaten yarn ball grows back after 30 s.
    Steering forgives: a turn is buffered until it can be taken and still taken up to .4 tile late (lateTurn).
-   Seeds (grain) are pecked on the way for points; a yarn ball now and then makes the cats nap (slow, and the chick can
+   Seeds (grain) are pecked on the way for points; a yarn ball now and then makes the cats nap (still, and the chick can
    catch them). The barn cats chase: Mochi (orange tabby) chases, Soba (grey) heads to where you are going, Nori (tuxedo)
    wanders. The field is painted with shared/chickpix.js (grass, bushes, trees, cream paths) at the screen's own pixel
    density; the cat grids come from dev/arcade/coop-art/cats3.js and art.js.
@@ -303,13 +303,14 @@ var TUNE = {
   endlessUp: .05, endlessMax: 5.4,                           /* Endless: cats gain this much each question, up to a limit */
   playCycle: [13, 6],                                        /* Just play: a 13 s cycle, the cats hunt for the first 6 */
   playBase: 1.25, playUp: .035, playMax: 1.62,               /* Just play, field 5 on: cats x1.25, +.035 a field, up to x1.62 (the chick stays ~1.5x faster) */
-  hen: {from: 6, first: [12, 16], every: [20, 25], out: 4, speed: 4.4, home: 5.6},   /* Just play, field 7 on: a hen every 20-25 s, out 4 s (chased), then home */
+  hen: {from: 6, first: [12, 16], every: [20, 25], out: 4, speed: 4.4, home: 5.6, joy: .9, egg: 500},   /* Just play, field 7 on: a hen every 20-25 s, out 4 s (chased), then home;
+                                                             run into her: an egg (+1 life up to maxLives, else +egg points), a happy .9 s, then home */
   regrow: 30, sprout: 2,                                     /* Just play: an eaten yarn ball grows back after 30 s (sprouts for the last 2) */
   peckGap: .12,                                              /* at most one peck tick every .12 s */
   boot: {normal: .6, timeattack: .3, endless: .4, play: .9}, bootStep: .3,   /* the cats wait this long after GO before they move (+ a little more for each) */
   keepAway: 7,                                               /* a Glitch closer than this (tiles) to the middle at a new question goes back to its port */
-  power: {normal: 7, timeattack: 5.5, endless: 6, play: 6},  /* seconds the cats nap after a yarn ball */
-  scaredSpeed: .45, respawn: 3,
+  power: {normal: 7, timeattack: 5.5, endless: 6, play: 6},  /* seconds the cats nap after a yarn ball (they stop where they are) */
+  respawn: 3,
   lateTurn: .4,                                              /* a turn asked for up to .4 tile after an opening still takes it */
   hideSecs: 5, coolSecs: 2, hopInv: 1.2,                     /* Just play: safe in a coop up to 5 s (any arrow hops out); 2 s before the same coop takes her again */
   lives: 3, maxLives: 5, clock: 150, bonkSecs: 5,          /* Time Attack: a Glitch costs 5 seconds, not a heart */
@@ -403,28 +404,40 @@ var CAT_PAL = [
   {A: "#f2a660", a: "#d47a38", w: "#fff6e0", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Mochi, orange tabby */
   {A: "#a8a4b4", a: "#8a8598", w: "#f4f0f8", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Soba, grey */
   {A: "#4a3c3c", a: "#3a2e2e", w: "#fff6e0", E: "#f0c040", H: "#fff6c0", P: "#f6968c", K: "#1e1414"}];  /* Nori, tuxedo, gold eyes */
-/* a hen (Just play, field 7 on), in the ChickPix style: full body, side view facing right (mirrored to go left), white
-   with a red comb and wattle, a gold beak, orange legs; 20 x 18 */
-var HEN = [
-  "............RR.R....",
-  "...........RRRRR....",
-  "..........KKKKKKK...",
-  ".........KWWWWWWWK..",
-  ".........KWWWWKWWK..",
-  ".........KWWWWWWWKyy",
-  "..KK.....KWWWWWWWKy.",
-  ".KWWK.....KRWWWWK...",
-  ".KWWWK...KWRWWWWK...",
-  ".KWcWWKKKWWWWWWWK...",
-  "..KWcWWWWWWWWWWWK...",
-  "..KWWccWWWWWcWWWK...",
-  "...KWWWccWWcWWWK....",
-  "...KWWWWWcccWWWK....",
-  "....KWWWWWWWWWK.....",
-  ".....KKKKKKKKK......",
-  "......KOK..KOK......",
-  ".....KOOK.KOOK......"];
-var HEN_STEP = HEN.slice(0, 16).concat(["......KOK.KOK.......", "......KOOKOOK......."]);
+/* the hen (Just play, field 7 on; redrawn 12 Dec 2026, dev/arcade/coop-art/hen.js): a plump round white hen in the ChickPix
+   style, 20 x 20 (shown at half size, like the chick). K outline, W white, c cream shade, d wing line, R comb and wattle,
+   y beak, O feet, E eye, H shine, P blush. FRONT moving down (and standing), BACK moving up, SIDE facing right (mirrored
+   for left) with a STEP frame, HAPPY (wings up) when she gives the chick an egg. */
+var HEN_FRONT = [
+  "....................", "........K..K........", ".......KRKKRK.......", ".......KRRRRK.......",
+  ".....KKKKKKKKKK.....", "....KWWWWWWWWWWK....", "...KWWHEWWWWHEWWK...", "..KWWWEEWyyWEEWWWK..",
+  "..KWWPWWWyyWWWPWWK..", ".KWWWWWWWRRWWWWWWWK.", ".KWWWWWWWRRWWWWWWWK.", "KWdWWWWWWWWWWWWWWdWK",
+  "KWdWWWWWWWWWWWWWWdWK", "KWWdWWWWWWWWWWWWdWWK", "KcWWddWWWWWWWWddWWcK", ".KcWWWWWWWWWWWWWWcK.",
+  ".KccWWWWWWWWWWWWccK.", "..KKccccccccccccKK..", "....KKKKKKKKKKKK....", "......KOK..KOK......"];
+var HEN_BACK = [
+  "....................", "........K..K........", ".......KRKKRK.......", ".......KRRRRK.......",
+  ".....KKKKKKKKKK.....", "....KWWWWWWWWWWK....", "...KWWWWWWWWWWWWK...", "..KWWWWWWWWWWWWWWK..",
+  "..KWWWWWWWWWWWWWWK..", ".KWWWWWWdWWdWWWWWWK.", ".KWWWWWWdWWdWWWWWWK.", "KWdWWWWWWddWWWWWWdWK",
+  "KWdWWWWWWWWWWWWWWdWK", "KWWdWWWWWWWWWWWWdWWK", "KcWWddWWWWWWWWddWWcK", ".KcWWWWWWWWWWWWWWcK.",
+  ".KccWWWWWWWWWWWWccK.", "..KKccccccccccccKK..", "....KKKKKKKKKKKK....", "......KOK..KOK......"];
+var HEN_SIDE = [
+  "....................", "..........K.K.K.....", ".........KRKRKRK....", ".........KRRRRRK....",
+  "........KKKKKKKKK...", "......KKWWWWWWWWWK..", "..KK.KWWWWWWWWHEWK..", ".KWWKWWWWWWWWWEEWKK.",
+  ".KWWWWWWWWWWWWPWWyyK", "KWWWWWWWWWWWWWWWKyK.", "KWWWWWWWWWWWWWWRK...", "KWWWWddddWWWWWWRK...",
+  "KWWWdWWWWdWWWWWWK...", "KcWWWdWWWdWWWWWcK...", ".KcWWWddWWWWWWccK...", ".KccWWWWWWWWWcccK...",
+  "..KccWWWWWWccccK....", "...KKccccccccKK.....", ".....KKKKKKKKK......", "......KOK.KOK......."];
+var HEN_STEP = [
+  "....................", "..........K.K.K.....", ".........KRKRKRK....", ".........KRRRRRK....",
+  "........KKKKKKKKK...", "......KKWWWWWWWWWK..", "..KK.KWWWWWWWWHEWK..", ".KWWKWWWWWWWWWEEWKK.",
+  ".KWWWWWWWWWWWWPWWyyK", "KWWWWWWWWWWWWWWWKyK.", "KWWWWWWWWWWWWWWRK...", "KWWWWddddWWWWWWRK...",
+  "KWWWdWWWWdWWWWWWK...", "KcWWWdWWWdWWWWWcK...", ".KcWWWddWWWWWWccK...", ".KccWWWWWWWWWcccK...",
+  "..KccWWWWWWccccK....", "...KKccccccccKK.....", ".....KKKKKKKKK......", ".....KOK...KOK......"];
+var HEN_HAPPY = [
+  "....................", "........K..K........", ".......KRKKRK.......", ".......KRRRRK.......",
+  ".....KKKKKKKKKK.....", "....KWWWWWWWWWWK....", "K..KWWKWWWWWWKWWK..K", "KWKWWKWKWyyWKWKWWKWK",
+  "KWWWWPWWWyyWWWPWWWWK", "KWWdWWWWWRRWWWWWdWWK", ".KWdWWWWWRRWWWWWdWK.", ".KWWWWWWWWWWWWWWWWK.",
+  ".KWWWWWWWWWWWWWWWWK.", ".KWWWWWWWWWWWWWWWWK.", ".KcWWWWWWWWWWWWWWcK.", ".KcWWWWWWWWWWWWWWcK.",
+  "..KccWWWWWWWWWWccK..", "...KKccccccccccKK...", ".....KKKKKKKKKK.....", "......KOK..KOK......"];
 /* the yarn ball (art.js YARN), 12 x 12 */
 var YARN = ["....KKKK....", "..KKPPPPKK..", ".KPPpPPPPPK.", ".KPpPPPpPHK.", "KPPpPPpPPPPK", "KPPPpPpPPPPK", "KPPPPpPPpPPK", "KPPPpPPpPPPK", ".KPpPPpPPPK.", ".KPPPPPPPPK.", "..KKPPPPKK..", "....KKKK...."];
 function grid(rows, pal, w, h, y0, mirror){
@@ -443,8 +456,9 @@ function sprites(){
   });
   var C = (CP && CP.C) || {K: "#3b2419", W: "#fffcf0"};
   SP.yarn = grid(YARN, {K: C.K, P: "#f6968c", p: "#d9644a", H: C.W}, 12, 12);
-  var hp = {K: C.K, W: "#fffcf0", c: "#e2cfae", R: "#e0483e", y: "#ecaa3e", O: "#f28434"};
-  SP.hen = [grid(HEN, hp, 20, 18), grid(HEN_STEP, hp, 20, 18)]; SP.henL = SP.hen.map(flip);
+  var hp = {K: C.K, W: "#fffcf0", c: "#efe0c2", d: "#d9c29c", R: "#e0483e", y: "#f7b23e", O: "#f28434", E: C.K, H: "#fffcf0", P: "#f6968c"};
+  var hs = [grid(HEN_SIDE, hp, 20, 20), grid(HEN_STEP, hp, 20, 20)];
+  SP.hen = {right: hs, left: hs.map(flip), front: grid(HEN_FRONT, hp, 20, 20), back: grid(HEN_BACK, hp, 20, 20), happy: grid(HEN_HAPPY, hp, 20, 20)};
 }
 function flip(c){ var o = document.createElement("canvas"); o.width = c.width; o.height = c.height; var q = o.getContext("2d"); q.translate(c.width, 0); q.scale(-1, 1); q.drawImage(c, 0, 0); return o; }
 /* the field, painted once per maze with Chick Code's tiles at 20 art px a tile (shown 8 screen px a tile): fences become
@@ -525,9 +539,12 @@ var CSFX = {
   over: function(s){ [67, 66, 65].forEach(function(n, i){ vo(s, midi(n), i * .2, .17, "pulse", .26); vo(s, midi(n - 12), i * .2, .17, "triangle", .3); });
     vo(s, midi(64), .6, .55, "pulse", .22, midi(60), .5); vo(s, midi(48), .6, .6, "triangle", .45, midi(40), .55); },
   start: function(s){ vo(s, midi(84), 0, .08, "pulse", .2); vo(s, midi(91), .08, .16, "pulse", .2); },
+  /* a hen's egg: a soft two-note "buk-buk" cluck, then a small bright "bawk" lift */
+  cluck: function(s){ var f = 330 * jit(10); vo(s, f, 0, .06, "triangle", .3, f * .8, .05); vo(s, f * 1.05, .09, .06, "triangle", .3, f * .82, .05);
+    vo(s, f * 1.5, .19, .16, "triangle", .28, f * 1.1, .14); nz(s, 0, .04, .05, "lowpass", 1200, 500); },
   pause: function(s){ vo(s, midi(79), 0, .05, "pulse", .16); vo(s, midi(72), .06, .08, "pulse", .16); }
 };
-var OLD = {peck: null, power: "clear", scare: "pop", bonk: "wrong", hurt: "lose", right: "pop", wrong: "wrong", go: "start", tick: "tick", step: "tick", field: "pop", clear: "clear", over: "lose", start: "start", pause: "pause"};
+var OLD = {peck: null, power: "clear", scare: "pop", bonk: "wrong", hurt: "lose", right: "pop", wrong: "wrong", go: "start", tick: "tick", step: "tick", field: "pop", clear: "clear", over: "lose", start: "start", pause: "pause", cluck: "pop"};
 function sfx(kind, arg){
   if (!AFX.fxOut){ if (OLD[kind]) R.sfx(OLD[kind], arg); return; }
   var s = bus(); if (!s) return; try { CSFX[kind](s, arg); } catch(e){}
@@ -556,7 +573,7 @@ function newGame(mode){
   G = {mode: mode, play: play, field: 0, rng: rng, tracks: tracks, pools: pl, total: total, plan: play || mode === "endless" ? null : CORE.plan(rng, pl, TUNE.n, cfg().recent || []), corners: [], used: {},
     k: -1, stage: 0, M: null, art: null, seeds: null, seedsLeft: 0, cur: null, pick: -1, sub: "ready", t: 0, chaseT: 0, readT: 0, readMax: 0,
     chick: {x: 0, y: 0, dir: -1, want: -1, face: 1, anim: 0, inv: 0, peck: 0, dizzy: 0}, gl: [], auto: -1, power: 0, chain: 0,
-    hide: null, shut: [0, 0, 0, 0], hides: 0, hen: null, henT: 0, henSeen: false, hensOut: 0, hensHome: 0, hensCaught: 0, regrow: [], regrown: 0, peckAt: -1, score: 0, streak: 0, best: 0, right: 0, answered: 0, wrongs: 0, pecked: 0, scared: 0, bonks: 0, fields: 0,
+    hide: null, shut: [0, 0, 0, 0], hides: 0, hen: null, henT: 0, henSeen: false, henEggs: 0, hensOut: 0, hensHome: 0, hensCaught: 0, regrow: [], regrown: 0, peckAt: -1, score: 0, streak: 0, best: 0, right: 0, answered: 0, wrongs: 0, pecked: 0, scared: 0, bonks: 0, fields: 0,
     lives: TUNE.lives, clock: TUNE.clock, log: [], toast: "", toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0, banner: null, hint: 0};
   G.corners = play ? [] : CORE.balance(rng, mode === "endless" ? 4 : TUNE.n);
   say("Get ready!");
@@ -801,7 +818,7 @@ function henOut(){
   var k = ks[Math.floor(G.rng() * ks.length)], N = M.nests[k], o = N.doors[Math.floor(G.rng() * N.doors.length)];
   var cat = -1, cd = Infinity;
   G.gl.forEach(function(q, i){ if (q.dead || q.scared || q.boot > 0) return; var d = Math.abs(q.x - N.x) + Math.abs(q.y - N.y); if (d < cd){ cd = d; cat = i; } });
-  G.hen = {k: k, x: N.x, y: N.y, dir: o.d, face: o.d === 3 ? -1 : 1, t: TUNE.hen.out, home: false, cat: cat, anim: 0};
+  G.hen = {k: k, x: N.x, y: N.y, dir: o.d, face: o.d === 3 ? -1 : 1, t: TUNE.hen.out, home: false, cat: cat, anim: 0, gave: false, joy: 0};
   if (cat > -1) G.gl[cat].hen = TUNE.hen.out;
   G.hensOut++;
   if (!G.henSeen){ G.henSeen = true; toast("A HEN! THE CATS LOOK AWAY", 2.5); say("A hen is out! The nearest cat chases her for a while."); }
@@ -811,12 +828,24 @@ function hens(dt){
   var e = G.hen;
   if (!e){ G.henT -= dt; if (G.henT <= 0){ G.henT = TUNE.hen.every[0] + G.rng() * (TUNE.hen.every[1] - TUNE.hen.every[0]); henOut(); } return; }
   e.anim += dt; e.t -= dt;
+  if (e.joy > 0){ e.joy -= dt; if (e.joy > 0) return; }   /* the happy pose: she stands still, then runs home */
+  if (!e.gave && !G.hide && G.sub === "chase" && Math.abs(e.x - G.chick.x) + Math.abs(e.y - G.chick.y) <= .62){ henEgg(e); return; }
   if (!e.home && e.t <= 0){ e.home = true; if (e.cat > -1) G.gl[e.cat].hen = 0; if (atCenter(e)) e.dir = -1; }
   if (e.cat > -1 && G.gl[e.cat].dead) e.cat = -1;
   var spd = e.home ? TUNE.hen.home : TUNE.hen.speed;
   if (e.dir < 0 && atCenter(e)) henPick(e);
   advance(e, spd * dt, canHen, henPick, function(h){ if (h.home && nestAt(Math.round(h.x), Math.round(h.y)) === h.k){ G.hen = null; G.hensHome++; return true; } return false; });
   if (G.hen && G.hen.dir === 1) G.hen.face = 1; else if (G.hen && G.hen.dir === 3) G.hen.face = -1;
+}
+/* the chick runs into a hen: she gives an egg (a life, up to TUNE.maxLives; when full, TUNE.hen.egg points), clucks,
+   throws her wings up for TUNE.hen.joy s, lets her cat go, and runs home to her coop */
+function henEgg(e){
+  e.gave = true; e.joy = TUNE.hen.joy; e.home = true; e.t = 0; G.henEggs++;
+  if (e.cat > -1){ G.gl[e.cat].hen = 0; e.cat = -1; }
+  var fx = MX + e.x * T + 4, fy = MY + e.y * T + 4, hx = sx(fx), hy = sy(fy - 8);
+  sfx("cluck"); burst(fx, fy - 2, 10, [P.cream, P.gold]);
+  if (G.lives < TUNE.maxLives){ G.lives++; popup(hx, hy, "+1 EGG", P.cream); toast("EGG! +1 LIFE", 2); say("The hen gave you an egg! Plus one life. " + G.lives + " eggs now."); }
+  else { G.score += TUNE.hen.egg; popup(hx, hy, "+" + TUNE.hen.egg, P.gold); toast("EGG! +" + TUNE.hen.egg, 2); say("The hen gave you an egg! Your eggs are full, so plus " + TUNE.hen.egg + "."); }
 }
 /* yarn grows back (Just play): 30 s after it was eaten, on its own tile only, as a bonus (not needed to clear) */
 function regrow(dt){
@@ -825,7 +854,7 @@ function regrow(dt){
 }
 function scare(){
   sfx("power"); G.power = TUNE.power[G.mode]; G.chain = 0;
-  G.gl.forEach(function(q){ if (q.dead) return; q.scared = 1; if (q.dir > -1 && !q.boot) q.dir = (q.dir + 2) % 4; });
+  G.gl.forEach(function(q){ if (q.dead) return; q.scared = 1; });   /* every cat naps on the spot (moveGlitches) */
   toast("YARN! THE CATS NAP", 2.2); say("Yarn! The cats nap for a few seconds. Catch them!");
 }
 function glitchTarget(q){
@@ -880,10 +909,11 @@ function moveGlitches(dt){
     if (q.dead > 0){ q.dead -= dt; if (q.dead <= 0){ var p = G.M.ports[q.role]; q.x = p.x; q.y = p.y; q.dir = -1; q.dead = 0; q.boot = 1; q.scared = 0; } continue; }
     if (q.boot > 0){ q.boot -= dt; continue; }
     if (q.daze > 0){ q.daze -= dt; continue; }
+    if (q.scared) continue;   /* napping (a yarn ball): it stays right where it is until G.power runs out */
     if (q.home){ var hp = G.M.ports[q.role];   /* home: wait there while the chick hides, then back to work */
       if (atCenter(q) && Math.round(q.x) === hp.x && Math.round(q.y) === hp.y){ q.dir = -1; if (!G.hide) q.home = false; continue; } }
     if (q.dir < 0 && atCenter(q)) glitchPick(q);
-    advance(q, q.speed * (q.scared ? TUNE.scaredSpeed : 1) * dt, canGlitch, glitchPick, null);
+    advance(q, q.speed * dt, canGlitch, glitchPick, null);
   }
 }
 function collide(){
@@ -1092,7 +1122,7 @@ function hiding(b, now){
 }
 function burstDots(cx, cy){ g.fillStyle = P.gold; g.fillRect(cx - 10, cy - 10, 1, 1); g.fillRect(cx + 9, cy - 10, 1, 1); g.fillRect(cx - 10, cy + 8, 1, 1); g.fillRect(cx + 9, cy + 8, 1, 1); }
 /* the cats: full body, FRONT moving down, BACK moving up, SIDE facing the way they go (idle, step, idle, step); a yarn
-   ball sends them into the NAP loaf (they still drift along, slowly) */
+   ball sends them into the NAP loaf (they stop where they are and nap until it wears off) */
 var CS = 11 / 24;   /* cat art px to screen px: 24 art px = 11 screen px */
 function catSprite(q, now){
   var S = SP.cat[q.role], f = RM ? 0 : Math.floor(q.frame) % 4, d = q.dir;
@@ -1118,12 +1148,16 @@ function glitches(now){
     else if (q.hen > 0 && G.hen && !G.hen.home) txt("!", cx + 3, y - 7, P.gold, {shadow: P.ink});   /* after the hen */
   });
 }
-/* the hen: a little white hen, legs stepping as she goes; she pops out of the porch and runs back in */
+/* the hen: front going down (or standing), back going up, side stepping left or right; wings up while she gives an egg */
 function henDraw(now){
   var e = G.hen; if (!e) return;
-  var f = RM ? 0 : Math.floor(e.anim * 8) % 2, spr = (e.face < 0 ? SP.henL : SP.hen)[f], x = px(e.x) - 5, y = py(e.y) - 6;
-  g.fillStyle = "rgba(59,36,25,.22)"; g.fillRect(x + 2, y + 9, 6, 1);
-  g.drawImage(spr, x, y, 10, 9);
+  var f = RM ? 0 : Math.floor(e.anim * 8) % 2, S = SP.hen, spr, bob = 0;
+  if (e.joy > 0){ spr = S.happy; bob = RM ? 0 : Math.floor(e.joy * 10) % 2; }
+  else if (e.dir === 1 || e.dir === 3) spr = (e.face < 0 ? S.left : S.right)[f];
+  else { spr = e.dir === 0 ? S.back : S.front; bob = e.dir > -1 ? f : 0; }
+  var x = px(e.x) - 5, y = py(e.y) - 6 - bob * .5;
+  g.fillStyle = "rgba(59,36,25,.22)"; g.fillRect(x + 2, py(e.y) + 4, 6, 1);
+  g.drawImage(spr, x, y, 10, 10);
 }
 function chick(now){
   if (G.hide) return;   /* drawn in the coop door (hiding()) */
@@ -1144,7 +1178,7 @@ function eggIcon(x, y, on){ for (var r = 0; r < EGG.length; r++) for (var c = 0;
 function hud(){
   g.fillStyle = P.night2; g.fillRect(0, 0, W, HUD);
   txt(pad6(G.score), 3, 1, P.gold);
-  if (G.play){ txt("FIELD " + (G.field + 1), W / 2 + 4, 1, P.cream, {align: "center"}); for (var e = 0; e < TUNE.lives; e++) eggIcon(W - 9 - (TUNE.lives - 1 - e) * 8, 1, e < G.lives); return; }
+  if (G.play){ txt("FIELD " + (G.field + 1), W / 2 + 4, 1, P.cream, {align: "center"}); var ne = Math.max(TUNE.lives, G.lives); for (var e = 0; e < ne; e++) eggIcon(W - 9 - (ne - 1 - e) * 8, 1, e < G.lives); return; }
   if (G.mode === "timeattack"){ var s = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 4, 1, s <= 10 ? P.orange : P.cream, {align: "center"}); }
   else if (G.k >= 0) txt(G.plan ? "Q" + Math.min(G.k + 1, nQ()) + "/" + nQ() : "Q" + (G.k + 1), W / 2 + 4, 1, P.cream, {align: "center"});
   if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 3 - (max - i) * 7, 1, i < G.lives ? P.pink : P.dot); }
@@ -1320,7 +1354,7 @@ function howHTML(){
     'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (press a turn early and the chick takes it at the next gap; a little late works too). ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
 }
 function rulesHTML(){
-  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Barn cats chase you: one at first, then two, then three (Mochi, Soba and Nori). A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot on its corner, open to both paths: run in to hide, and the cats give up and walk home. Press an arrow to hop out (left or right onto the row, up or down onto the column), or wait ' + TUNE.hideSecs + ' seconds. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points! It grows back after a while. From field 7, a <b>hen</b> pops out now and then, and a cat chases her instead of you.</p>';
+  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Barn cats chase you: one at first, then two, then three (Mochi, Soba and Nori). A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot on its corner, open to both paths: run in to hide, and the cats give up and walk home. Press an arrow to hop out (left or right onto the row, up or down onto the column), or wait ' + TUNE.hideSecs + ' seconds. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points! It grows back after a while. From field 7, a <b>hen</b> pops out now and then, and a cat chases her instead of you. Run into her and she gives you an egg (up to 5)!</p>';
   return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> ▲ top left, <b>B</b> ● top right, <b>C</b> ■ bottom left, <b>D</b> ◆ bottom right. Walk into the coop with your answer to lock it in. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
     (modeOf() === "normal" ? 'In Normal a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs a heart; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs a heart.') + '</p>';
 }
