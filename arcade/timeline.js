@@ -580,7 +580,7 @@ function panelTitle(){
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Events fall one at a time, with a hint but <b>no date</b>. The row at the bottom runs from <b>older</b> to <b>newer</b>. Drop each event into the gap where it belongs: before or after the ones already there? Fill a row to clear it. The events come from the site’s courses, from cuneiform to the web.</p>' +
-    '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+    '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;

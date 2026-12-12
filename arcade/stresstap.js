@@ -588,7 +588,7 @@ function panelTitle(){
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Every English word has <b>one strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops the crates. <b>Tap the strong one</b>: a <b>RE</b>cord or to re<b>CORD</b>? Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
-    '<div class="rg-opts">' + voiceOpt("optvoice") + '<label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+    '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;

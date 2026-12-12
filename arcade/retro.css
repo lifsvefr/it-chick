@@ -46,6 +46,7 @@
 .rg-opts{display:flex;flex-wrap:wrap;gap:4px 18px}
 .rg-opts label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:.92em;cursor:pointer}
 .rg-opts input{width:20px;height:20px;accent-color:var(--rg-on);margin:0}
+.rg-opts .rg-sub{display:block;font-size:.88em;color:var(--rg-soft);line-height:1.3}
 .rg-hint{font-size:.85em;color:var(--rg-soft)}
 .rg-best{font-family:var(--px);font-size:11.5px;letter-spacing:.04em;color:var(--rg-soft);display:flex;gap:6px 14px;flex-wrap:wrap}
 .rg-best b{color:var(--rg-gP);font-weight:400}

@@ -291,6 +291,8 @@ R.session = {
 /* ---------- small helpers ---------- */
 R.store = function(fn){ try { return fn(); } catch(e){ return null; } };
 R.local = {get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set: function(k, v){ try { localStorage.setItem(k, v); } catch(e){} }};
+/* the CRT switch in every retro game's options: its label and a short hint under it (owner, Dec 2026: "Scanlines" was unclear) */
+R.crtOpt = function(on){ return '<label><input type="checkbox" id="optcrt"' + (on ? " checked" : "") + '><span>Retro screen lines<span class="rg-sub">Thin lines like an old TV screen.</span></span></label>'; };
 R.clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
 /* a seeded random number generator, so a round can be rebuilt (tests) */
 R.rng = function(seed){ var s = (seed >>> 0) || 1; return function(){ s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; };

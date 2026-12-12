@@ -411,7 +411,8 @@ var MODES = [["normal", "Normal", "No clock. The field waits until you tap GO. S
   ["endless", "Endless", "Questions keep coming and the cats speed up. 3 hearts: a wrong coop or a cat costs one; a streak of 5 gives one back."]];
 var BOARD = {normal: "coop.normal", timeattack: "coop.timeattack", endless: "coop.endless"};
 var PLAY_BOARD = "coopplay.normal";   /* Just for fun has one mode and its own board */
-var GNAMES = ["Mochi", "Soba", "Nori"], GCOL = [["#f2a660", "#d47a38", "#fff6e0"], ["#a8a4b4", "#8a8598", "#f4f0f8"], ["#4a3c3c", "#2e2424", "#f0c040"]];
+/* GNAMES are code names only; players hear and read each cat by what it does (GSAY), never by name (owner, Dec 2026) */
+var GNAMES = ["Mochi", "Soba", "Nori"], GSAY = ["The chasing cat", "The cat that cuts you off", "The wandering cat"], GCOL = [["#f2a660", "#d47a38", "#fff6e0"], ["#a8a4b4", "#8a8598", "#f4f0f8"], ["#4a3c3c", "#2e2424", "#f0c040"]];
 var NCOL = ["#f28434", "#7cc4c2", "#a3c79a", "#f6968c"];
 var RM = R.reduced();
 
@@ -590,14 +591,15 @@ function mazeArt(M){
 var DUCK = .35, SND = null;
 function bus(){
   var o = AFX.fxOut && AFX.fxOut(); if (!o) return null;
-  if (!SND || SND.out !== o.out){
-    var c = o.ctx, inG = c.createGain(), lp = c.createBiquadFilter(), n = 32, re = new Float32Array(n), im = new Float32Array(n), nb = c.createBuffer(1, c.sampleRate * .3, c.sampleRate), d = nb.getChannelData(0);
-    lp.type = "lowpass"; lp.frequency.value = 6500; lp.Q.value = .4; inG.gain.value = 1.5; inG.connect(lp); lp.connect(o.out);
-    for (var k = 1; k < n; k++) re[k] = 2 / (k * Math.PI) * Math.sin(k * Math.PI * .25) * Math.exp(-k / 14);
-    for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
-    SND = {ctx: c, out: o.out, in: inG, pw: c.createPeriodicWave(re, im), nb: nb};
-  }
+  if (!SND || SND.out !== o.out) SND = mkBus(o.ctx, o.out);
   return SND;
+}
+function mkBus(c, out){
+  var inG = c.createGain(), lp = c.createBiquadFilter(), n = 32, re = new Float32Array(n), im = new Float32Array(n), nb = c.createBuffer(1, c.sampleRate * .3, c.sampleRate), d = nb.getChannelData(0);
+  lp.type = "lowpass"; lp.frequency.value = 6500; lp.Q.value = .4; inG.gain.value = 1.5; inG.connect(lp); lp.connect(out);
+  for (var k = 1; k < n; k++) re[k] = 2 / (k * Math.PI) * Math.sin(k * Math.PI * .25) * Math.exp(-k / 14);
+  for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  return {ctx: c, out: out, in: inG, pw: c.createPeriodicWave(re, im), nb: nb};
 }
 function midi(n){ return 440 * Math.pow(2, (n - 69) / 12); }
 function jit(cents){ return Math.pow(2, (Math.random() - .5) * 2 * (cents == null ? 18 : cents) / 1200); }
@@ -615,9 +617,14 @@ function nz(s, t0, d, vol, type, f1, f2){
   n.connect(f); f.connect(gn); gn.connect(s.in); n.start(t, Math.random() * .15); n.stop(t + d + .02);
 }
 var CSFX = {
-  /* a peck (owner's family, Dec 2026: the old chirp squeaked on long paths): a soft, low "tick" like a grain dropping,
-     short and quiet, a little different each time; peckTick() plays at most one every TUNE.peckGap */
-  peck: function(s){ var f = 170 * jit(90); vo(s, f, 0, .032, "triangle", .085, f * .7, .03); nz(s, 0, .022, .035, "lowpass", 1100 * jit(60), 450); },
+  /* a peck: a soft, short "pip" (about 1.1-1.45 kHz, 32 ms, a 6 ms fade-in, a small drop in pitch), a little different
+     each time; peckTick() plays at most one every TUNE.peckGap. Owner, Dec 2026: the earlier low tick (170 Hz, very quiet)
+     could not be heard at all on phone speakers, which play almost nothing under 300-400 Hz. Keep it in the speakers'
+     range: about as loud as the other small effects, below the yarn and cat sounds. */
+  peck: function(s){ var c = s.ctx, t = c.currentTime + .005, d = .032, f = 1260 * jit(140), o = c.createOscillator(), gn = c.createGain();
+    o.type = "triangle"; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * .82, t + d);
+    gn.gain.setValueAtTime(0, t); gn.gain.linearRampToValueAtTime(.15, t + .006); gn.gain.exponentialRampToValueAtTime(.0001, t + d);
+    o.connect(gn); gn.connect(s.in); o.start(t); o.stop(t + d + .02); },
   power: function(s){ [72, 76, 79, 84, 88].forEach(function(n, i){ vo(s, midi(n), i * .05, .08, "pulse", .22); }); vo(s, midi(91), .25, .3, "triangle", .3); nz(s, .25, .18, .12, "highpass", 6000); },
   /* a napping cat caught: a soft chip "mrrp" (a quick rise, a little trill, a fall), a step higher for each in a row */
   scare: function(s, k){ var b = 560 * Math.pow(2, Math.min(k || 0, 3) * 2 / 12) * jit(12);
@@ -657,7 +664,7 @@ function duck(on){ if (AFX.duckMusic) AFX.duckMusic(on === true ? DUCK : on === 
 /* two tunes (owner, 12 Dec 2026, as Dye Shed): the livelier one (song(), the owner's mix) for GET READY, the reading and
    answer cards, FIELD CLEAR and the results; a calm in-play version (calmSong(): slower, no melody, soft bass and light
    drums, muffled) while the chick is out in the field. tune() crossfades between them (.4 s, ChipMusic.swap); pause and
-   game over fade the music out; the music sits a little lower in play (TUNE_DUCK) so the effects stay on top. */
+   game over fade the music out; the music plays a little lower in play (TUNE_DUCK) so the effects stay on top. */
 var TUNE_DUCK = {calm: .5, lively: .45, res: .7}, tuneOn = null;
 function calmSong(){ var CM = root.ChipMusic; return CM && CM.has && CM.has("mix-quest-calm") ? "mix-quest-calm" : song(); }
 function phase(){ if (state === "res") return "lively"; if (state !== "play" || !G || paused || G.sub === "end") return null; return G.sub === "chase" ? "calm" : "lively"; }
@@ -1047,7 +1054,7 @@ function collide(){
   for (var i = 0; i < G.gl.length; i++){ var q = G.gl[i]; if (q.dead > 0 || q.boot > 0 || q.home) continue;
     if (Math.abs(q.x - c.x) + Math.abs(q.y - c.y) > .62) continue;
     if (q.scared){ G.chain++; var pts = TUNE.pts.scare * Math.pow(2, Math.min(3, G.chain - 1)); G.score += pts; G.scared++; q.dead = TUNE.respawn; q.scared = 0;
-      var px = MX + q.x * T + 4, py = MY + q.y * T + 4; popup(sx(px), sy(py - 6), "+" + pts, P.teal); burst(px, py, 14, GCOL[q.role]); sfx("scare", G.chain - 1); say(GNAMES[q.role] + " caught napping! Back to the barn. Plus " + pts + "."); continue; }
+      var px = MX + q.x * T + 4, py = MY + q.y * T + 4; popup(sx(px), sy(py - 6), "+" + pts, P.teal); burst(px, py, 14, GCOL[q.role]); sfx("scare", G.chain - 1); say(GSAY[q.role] + " was caught napping! Back to the barn. Plus " + pts + "."); continue; }
     return bonk(q);
   }
 }
@@ -1056,14 +1063,14 @@ function bonk(q){
   burst(MX + c.x * T + 4, MY + c.y * T + 4, 10, [P.cream, P.gold]); if (!RM) G.shake = .3;
   if (G.mode === "normal"){
     sfx("bonk"); q.daze = 1.6; q.dir = q.dir > -1 ? (q.dir + 2) % 4 : -1;
-    toast("BONK! BACK TO THE MIDDLE.", 2); say("Bonk! " + GNAMES[q.role] + " the cat bumped you back to the middle.");
+    toast("BONK! BACK TO THE MIDDLE.", 2); say("Bonk! " + GSAY[q.role] + " bumped you back to the middle.");
     G.knock = .7;
   } else if (G.mode === "timeattack"){
     sfx("hurt"); G.clock = Math.max(0, G.clock - TUNE.bonkSecs); popup(W / 2 + 4, 14, "-" + TUNE.bonkSecs + " S", P.orange);
-    toast("BONK! -" + TUNE.bonkSecs + " SECONDS", 2); say("Bonk! " + GNAMES[q.role] + " cost you " + TUNE.bonkSecs + " seconds.");
+    toast("BONK! -" + TUNE.bonkSecs + " SECONDS", 2); say("Bonk! " + GSAY[q.role] + " cost you " + TUNE.bonkSecs + " seconds.");
     G.knock = .7;
   } else {
-    sfx("hurt"); G.lives--; toast(G.play ? "OUCH! -1 EGG" : "OUCH! -1 ♥", 2); say("Ouch! " + GNAMES[q.role] + " the cat got you. You lose " + (G.play ? "an egg." : "a heart.") + (G.lives <= 0 ? "" : " " + G.lives + " left."));
+    sfx("hurt"); G.lives--; toast(G.play ? "OUCH! -1 EGG" : "OUCH! -1 ♥", 2); say("Ouch! " + GSAY[q.role] + " got you. You lose " + (G.play ? "an egg." : "a heart.") + (G.lives <= 0 ? "" : " " + G.lives + " left."));
     if (G.lives <= 0){ G.sub = "chase"; G.endAfter = true; G.knock = .9; return; }
     G.knock = .7;
   }
@@ -1516,7 +1523,7 @@ function howHTML(){
 }
 function rulesHTML(){
   if (kindOf() === "play") return '<ul class="rg-keys cc-rules">' +
-    '<li><b>Goal:</b> Peck every seed to clear the field. Watch out for the barn cats (Mochi, Soba, and Nori). Getting caught costs an egg, and you start with ' + TUNE.lives + '.</li>' +
+    '<li><b>Goal:</b> Peck every seed to clear the field. Watch out for the barn cats: one chases you, one tries to cut you off, and one wanders around. Getting caught costs an egg, and you start with ' + TUNE.lives + '.</li>' +
     '<li><b>Safe coops:</b> Duck into any corner coop to hide. The cats will give up and walk home. Press any arrow to hop back onto the path, or wait ' + TUNE.hideSecs + ' seconds.</li>' +
     '<li><b>Yarn balls:</b> Grab a yarn ball to make the cats nap for a few seconds. Run into them for bonus points! Yarn balls grow back after a while.</li>' +
     '<li><b>Bonus hens:</b> From Field ' + (TUNE.hen.from + 1) + ', a hen pops out now and then to distract a cat. Bump into her to get an extra egg (up to ' + TUNE.maxLives + ')!</li></ul>';
@@ -1598,8 +1605,8 @@ function panelTitle(){
     document.getElementById("panel").innerHTML = kinds + '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[1][2]) + '</p>' +
       '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(PLAY_BOARD)) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
       '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-      '<p class="intro">Peck every seed while dodging the barn cats: <b>Mochi</b> chases you, <b>Soba</b> tries to cut you off, and <b>Nori</b> wanders around. A <b>yarn ball</b> makes them nap, so you can catch them! Run into a coop from either path and the cats give up and walk home. You hop out after a few seconds (or press an arrow). The first fields are small, with one cat.</p>' +
-      '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+      '<p class="intro">Peck every seed while dodging the barn cats: one <b>chases</b> you, one tries to <b>cut you off</b>, and one <b>wanders</b> around. A <b>yarn ball</b> makes them nap, so you can catch them! Run into a coop from either path and the cats give up and walk home. You hop out after a few seconds (or press an arrow). The first fields are small, with one cat.</p>' +
+      '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
     syncStart(); return;
   }
   if (!cr){   /* no finished lesson in any course yet */
@@ -1607,7 +1614,7 @@ function panelTitle(){
       '<div class="cc-none" role="status"><p><b>Quiz run asks about lessons you have finished.</b> You haven’t finished a lesson yet. Finish one in any course, and its questions will show up here.</p>' +
       '<p>Until then, you can peck seeds and dodge the barn cats in Just for fun!</p></div>' +
       '<div class="rg-go"><button class="btn primary" id="toplay">Just for fun ▶</button></div>' +
-      '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>';
+      '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>';
     return;
   }
   document.getElementById("panel").innerHTML = kinds +
@@ -1619,7 +1626,7 @@ function panelTitle(){
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
     '<p class="intro">Answer questions from the lessons you have finished in one course. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
-    '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+    '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   syncStart();
 }
 function panelPlay(){
@@ -1854,7 +1861,16 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("coop", {bpm: 150, 
 root.CoopCorners = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_coop.py) */
   _g: function(){ return G; }, _state: function(){ return state; }, _start: start, _go: function(){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); }, _next: function(){ if (G) G.t = Math.max(G.t, .6); next(); },
-  _peck: setPeck, _steer: steer, _maze: function(s){ if (G && !G.play){ setMaze(s); resetActors(true); } },
+  _peck: setPeck, _peckOn: function(){ return peckOn; },
+  /* renders one effect offline and gives its peak and RMS (dBFS) at the effects bus, plain and through a phone-speaker
+     high-pass (2nd order at 400 Hz) */
+  _sfxLevel: function(kind, arg){ var Off = root.OfflineAudioContext || root.webkitOfflineAudioContext; if (!Off) return Promise.resolve(null);
+    function run(hp){ var c = new Off(1, 44100, 44100), dst = c.destination; if (hp){ var h = c.createBiquadFilter(); h.type = "highpass"; h.frequency.value = 400; h.connect(dst); dst = h; }
+      CSFX[kind](mkBus(c, dst), arg); return c.startRendering().then(function(b){ var x = b.getChannelData(0), pk = 0, ss = 0, n = 0;
+        for (var i = 0; i < x.length; i++){ var a = Math.abs(x[i]); if (a > pk) pk = a; if (a > 1e-4){ ss += x[i] * x[i]; n++; } }
+        var db = function(v){ return v > 0 ? +(20 * Math.log10(v)).toFixed(1) : -120; }; return {peak: db(pk), rms: db(n ? Math.sqrt(ss / n) : 0)}; }); }
+    return Promise.all([run(false), run(true)]).then(function(r){ return {kind: kind, raw: r[0], phone: r[1]}; }); },
+  _steer: steer, _maze: function(s){ if (G && !G.play){ setMaze(s); resetActors(true); } },
   /* draws one frame now (o.seeds, o.actors: false leaves them out) and says where the field is: device px = HS * (ox + Z * field px) */
   _draw: function(o){ o = o || {}; DRAW = {seeds: o.seeds !== false, actors: o.actors !== false}; try { draw(o.now || 0); } finally { DRAW = {seeds: true, actors: true}; }
     return G && G.M ? {HS: HS, ox: G.M.ox, oy: G.M.oy, Z: G.M.Z, MX: MX, MY: MY, T: T, w: cv.width, h: cv.height, grains: GRAINS} : null; }, _field: function(n){ if (G && G.play) startField(n); }, _chickSpeed: function(){ return G ? chickSpeed() : 0; }, _late: function(){ return G ? {nap: napSecs(), hen: henWait(), hunt: huntSecs(), quick: quickBy(G.field), seed: G.lseed} : null; }, _auto: autoNest, _scare: function(){ if (G) scare(); }, _kind: function(k){ setKind(k); if (state === "title") panelTitle(); }, _pools: pools, _tracks: courseTracks, _ready: function(){ return ready(courseTracks()); }, _refit: refit,

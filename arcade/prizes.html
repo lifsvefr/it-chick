@@ -102,7 +102,7 @@ var loaded = {};
 function load(src){ return loaded[src] || (loaded[src] = new Promise(function(ok){ var s = document.createElement("script"); s.src = src; s.onload = function(){ ok(true); }; s.onerror = function(){ ok(false); }; document.head.appendChild(s); })); }
 function ready(it){
   if (has(it.id) || !it.src) return Promise.resolve(has(it.id));
-  return load("retro.js?v=4").then(function(){ return load(it.src); }).then(function(){ return has(it.id); });
+  return load("retro.js?v=5").then(function(){ return load(it.src); }).then(function(){ return has(it.id); });
 }
 function has(id){ return !!((CS && CS.has && CS.has(id)) || (CM && CM.has && CM.has(id))); }
 

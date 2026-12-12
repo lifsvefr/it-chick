@@ -669,7 +669,7 @@ function panelTitle(){
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong and <b>shoot its bug</b> before the program reaches the bottom. No coding needed: just compare carefully!</p>' +
-    '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
+    '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;

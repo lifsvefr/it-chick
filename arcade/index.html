@@ -555,9 +555,10 @@ function worn(x, spr, X, Y){ var PZ = window.ICAPrizes; if (PZ && PZ.drawWorn) P
 function picCoop(CP, x){
   /* Coop Corners as it looks now (Dec 2026): a corner coop (hen house on the fence, straw porch, gate onto the column),
      the row path with plump outlined grains, the chick pecking her way right, Mochi (orange tabby) coming the other way,
-     a yarn ball under the coop and Soba (grey) walking up a side path. Tiles of 20 px, as the game's art. */
-  var map = ["GGFGTGBG", "GCPPPPPP", "GPGBFGPG"], T = 20, SP = CP.sprites(), K = CP.C.K, Z = 2.5;
-  function open(c, r){ return r < 0 || r > 2 || c < 0 || c > 7 ? false : map[r][c] !== "G" && map[r][c] !== "F" && map[r][c] !== "B" && map[r][c] !== "T"; }
+     a yarn ball on a side path of its own (nothing over it) and Soba (grey) walking up another side path. Tiles of 20 px,
+     as the game's art; the bottom-row paths run on off the picture. */
+  var map = ["GGFGTGBG", "GCPPPPPP", "GPBPFGPG"], T = 20, SP = CP.sprites(), K = CP.C.K, Z = 2.5;
+  function open(c, r){ if (r > 2) r = 2; return r < 0 || c < 0 || c > 7 ? false : map[r][c] !== "G" && map[r][c] !== "F" && map[r][c] !== "B" && map[r][c] !== "T"; }
   map.forEach(function(row, r){ for (var c = 0; c < 8; c++){ var X = c * T, Y = r * T, k = row[c];
     if (k === "P" || k === "C") CP.pathTile(X, Y, r * 8 + c, [open(c, r - 1), open(c + 1, r) || c === 7, open(c, r + 1), open(c - 1, r)]);
     else if (k === "F") CP.flowers(X, Y, r * 8 + c); else CP.grass(X, Y, r * 8 + c);
@@ -578,8 +579,8 @@ function picCoop(CP, x){
   function grain(c, rw){ var X = c * T + 7, Y = rw * T + 7; CP.px(X + 1, Y + 6, 4, 1, "rgba(59,36,25,.24)");
     GR.forEach(function(line, j){ for (var i = 0; i < 6; i++){ var k = line[i]; if (k !== ".") CP.px(X + i, Y + j, 1, 1, GC[k]); } }); }
   [[3, 1], [4, 1], [6, 1], [7, 1]].forEach(function(g){ grain(g[0], g[1]); });
-  /* a yarn ball on the column under the coop (the game's wound yarn ball, ChickPix.yarn, at 1.5 px a pixel) */
-  CP.px(T + 3, 2 * T + 17, 12, 1, "rgba(59,36,25,.22)"); x.drawImage(CP.yarn("#f6968c", 12), T + 1, 2 * T + 1, 18, 18);
+  /* a yarn ball in the middle of the side path at column 3 (the game's wound yarn ball, ChickPix.yarn, 1 px a pixel like the grains) */
+  CP.px(3 * T + 5, 2 * T + 16, 10, 1, "rgba(59,36,25,.22)"); x.drawImage(CP.yarn("#f6968c", 12), 3 * T + 4, 2 * T + 4);
   /* the chick pecking her way right */
   CP.shadow(2 * T + 10, 2 * T - 1, 6, 1); worn(x, SP.chick, 2 * T, T - 2);
   /* Mochi, the orange tabby, side view walking left (coop.js CAT_TOP + CAT_LEGS stepA, mirrored) */
@@ -606,12 +607,13 @@ function picColor(CP, x){
   [0, 1, 2, 0, 3, 4, 5, 1].forEach(function(k, i){ g(SK, 3 + i * 20, 6, C[k][0], C[k][1]); });
   YN(30, 22, C[0][0]); YN(118, 26, C[2][0]);
   CP.px(102, 20, 4, 4, K); CP.px(103, 21, 2, 2, "#e9b949");
-  YN(73, 20, C[0][0]);
   /* the chick under its basket; with a Prize Counter hat it stands a little lower so the hat shows */
   var PZ = window.ICAPrizes, hat = PZ && PZ.hat && PZ.hat(), dn = hat ? Math.max(0, hat.rows.length - 5) : 0;
   CP.shadow(80, 52 + dn, 10, 2); worn(x, SP.chick, 70, 31 + dn);
   CP.px(63, 23, 34, 8, "#b0773f"); for (var w = 65; w < 96; w += 3) CP.px(w, 25, 1, 5, "#8a5636"); CP.px(64, 27, 32, 1, "#8a5636");
   CP.px(63, 23, 34, 1, K); CP.px(63, 30, 34, 1, K); CP.px(63, 23, 1, 8, K); CP.px(96, 23, 1, 8, K);
+  /* a yarn ball dropping into the basket, whole and clear of it (1 px a pixel) */
+  YN(75, 13, C[0][0]);
 }
 /* Stress Tap: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
    The canvas is as wide as its screen (36 art px high), so the crates stay centred and nothing stretches. 3 x 5 letters. */
