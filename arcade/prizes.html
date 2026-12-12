@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b2419">
 <title>Prize Counter · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Mugi's Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers and hats for the IT Chick.">
+<meta name="description" content="Mugi’s Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers and hats for the IT Chick.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
@@ -62,7 +62,7 @@
     <div class="pz-tiles" id="stickers"></div>
   </section>
   <section class="pz-panel" id="p-hat" role="tabpanel" aria-labelledby="t-hat" hidden>
-    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take it off whenever you like. It shows here, on the Arcade home and in Coop Corners, the Dye Shed and Stress Tap.</p>
+    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take it off whenever you like. It shows here, on the Arcade home and in Coop Corners, Dye Shed and Beat Hop.</p>
     <div class="pz-tiles" id="hats"></div>
   </section>
   <details class="pz-how" id="how">
@@ -91,7 +91,7 @@ var PZ = window.ICAPrizes, AFX = window.ArcadeFX, CM = window.ChipMusic, CS = wi
 if (AFX){ AFX.soundOn = function(){ return true; }; AFX.musicOn = function(){ return true; };
   AFX.musicVol = function(){ var v = 1; try { v = ICA.vol ? ICA.vol("music") : 1; } catch(e){} return v > 0 ? v : .6; }; }
 var esc = PZ.esc, TK = PZ.TICKET_SVG;
-var GROUPS = [["game", "GAME TUNES", "The music from each arcade game."], ["mix", "MUGI'S MIXES", "Mugi's own mixes of the game tunes."], ["room", "MUSIC ROOM", "Extra loops from Mugi's music room."]];
+var GROUPS = [["game", "GAME TUNES", "The music from each arcade game."], ["mix", "MUGI’S MIXES", "Mugi’s own mixes of the game tunes."], ["room", "MUSIC ROOM", "Extra loops from Mugi’s music room."]];
 var player = {id: "drive", on: false, tempo: 1, less: false};
 try { var sv = JSON.parse(localStorage.getItem("itchick-prizes-player") || "null"); if (sv){ if (PZ.item(sv.id)) player.id = sv.id; player.tempo = Math.min(1.4, Math.max(.7, +sv.tempo || 1)); player.less = !!sv.less; } } catch(e){}
 function keep(){ try { localStorage.setItem("itchick-prizes-player", JSON.stringify({id: player.id, tempo: player.tempo, less: player.less})); } catch(e){} }
@@ -189,7 +189,7 @@ function paintMe(){
 }
 var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Track Mix", sprint: "Word Sprint", match: "Kanji Match",
   pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
-  bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners"};
+  bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Beat Hop"};
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
 function paintAll(){ paintMe(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS); }
 $("tkicon").innerHTML = TK;

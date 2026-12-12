@@ -1,4 +1,4 @@
-/* IT CHICK Academy · Arcade · Stress Tap (arcade/stress.html) — the words and the stress patterns they teach (Dec 2026).
+/* IT CHICK Academy · Arcade · Beat Hop (arcade/stress.html) — the words and the stress patterns they teach (Dec 2026).
    A word: id, w (the word), syl (its syllables as shown on the blocks, in order; joined they spell the word),
    st (the stressed syllable, counted from 0), cmu (the US pronunciation in CMU Pronouncing Dictionary style: ARPAbet
    phonemes, every vowel with a stress digit, 1 = primary, 2 = secondary, 0 = none), pos (n noun, v verb, adj adjective),
@@ -33,7 +33,7 @@ var PATTERNS = [
   {id:"ical", stage:2, name:"-ical", tag:"-ICAL",
    rule:"-ical: stress the beat before -i-cal: poLITical.",
    learn:"Words ending in -ical keep the stress of their -ic cousin: the syllable before -i-cal (poLITical, hisTORical, PRACtical)."},
-  {id:"cian", stage:2, name:"-cian and -tial", tag:"-CIAN -CIAL",
+  {id:"cian", stage:2, name:"-cian, -cial and -tial", tag:"-CIAN -CIAL",
    rule:"-cian, -cial, -tial: stress the beat just before: muSIcian.",
    learn:"Endings -cian, -cial and -tial pull the stress onto the syllable just before them: muSIcian, poliTIcian, ofFIcial, esSENtial."},
   {id:"end",  stage:2, name:"Strong endings", tag:"STRONG ENDINGS",
@@ -60,7 +60,7 @@ var WORDS = [
   W("present-n", "present", ["pres","ent"], 0, "P R EH1 Z AH0 N T", "n", "nv", "a gift for a birthday", {say:"a present", pair:"present", audio:"audio/stress/present-n.mp3"}),
   W("present-v", "present", ["pres","ent"], 1, "P R IY0 Z EH1 N T", "v", "nv", "to show your work to a group", {say:"to present", pair:"present", audio:"audio/stress/present-v.mp3"}),
   W("object-n", "object", ["ob","ject"], 0, "AA1 B JH EH0 K T", "n", "nv", "a thing you can see or touch", {say:"an object", pair:"object", audio:"audio/stress/object-n.mp3"}),
-  W("object-v", "object", ["ob","ject"], 1, "AH0 B JH EH1 K T", "v", "nv", "to say you don't agree", {say:"to object", pair:"object", audio:"audio/stress/object-v.mp3"}),
+  W("object-v", "object", ["ob","ject"], 1, "AH0 B JH EH1 K T", "v", "nv", "to say you don’t agree", {say:"to object", pair:"object", audio:"audio/stress/object-v.mp3"}),
   W("project-n", "project", ["pro","ject"], 0, "P R AA1 JH EH2 K T", "n", "nv", "a piece of planned work", {say:"a project", pair:"project", audio:"audio/stress/project-n.mp3"}),
   W("project-v", "project", ["pro","ject"], 1, "P R AH0 JH EH1 K T", "v", "nv", "to show a picture on a wall", {say:"to project", pair:"project", audio:"audio/stress/project-v.mp3"}),
   W("contract-n", "contract", ["con","tract"], 0, "K AA1 N T R AE2 K T", "n", "nv", "a written work agreement", {say:"a contract", pair:"contract", audio:"audio/stress/contract-n.mp3"}),
@@ -126,7 +126,7 @@ var WORDS = [
   W("touchscreen", "touchscreen", ["touch","screen"], 0, "T AH1 CH S K R IY2 N", "n", "cmp", "a screen that works with a finger", {audio:"audio/stress/touchscreen.mp3"}),
   W("airport", "airport", ["air","port"], 0, "EH1 R P AO2 R T", "n", "cmp", "planes take off and land there", {audio:"audio/stress/airport.mp3"}),
   W("birthday", "birthday", ["birth","day"], 0, "B ER1 TH D EY2", "n", "cmp", "the day you were born, every year", {audio:"audio/stress/birthday.mp3"}),
-  W("newspaper", "newspaper", ["news","pa","per"], 0, "N UW1 Z P EY2 P ER0", "n", "cmp", "the day's news, printed", {audio:"audio/stress/newspaper.mp3"}),
+  W("newspaper", "newspaper", ["news","pa","per"], 0, "N UW1 Z P EY2 P ER0", "n", "cmp", "the day’s news, printed", {audio:"audio/stress/newspaper.mp3"}),
   W("database", "database", ["da","ta","base"], 0, "D EY1 T AH0 B EY2 S", "n", "cmp", "organized data on a computer", {audio:"audio/stress/database.mp3"}),
   W("sunflower", "sunflower", ["sun","flow","er"], 0, "S AH1 N F L AW2 ER0", "n", "cmp", "a tall yellow flower", {audio:"audio/stress/sunflower.mp3"}),
   /* ---------- -tion and -sion: the syllable just before ---------- */
@@ -229,7 +229,7 @@ var WORDS = [
   W("ecology", "ecology", ["e","col","o","gy"], 1, "IH0 K AA1 L AH0 JH IY0", "n", "ogy", "how plants and animals live together", {sx:"logy", audio:"audio/stress/ecology.mp3"}),
   W("photography", "photography", ["pho","tog","ra","phy"], 1, "F AH0 T AA1 G R AH0 F IY0", "n", "ogy", "the art of taking photos", {sx:"graphy", audio:"audio/stress/photography.mp3"}),
   W("photographer", "photographer", ["pho","tog","ra","pher"], 1, "F AH0 T AA1 G R AH0 F ER0", "n", "ogy", "a person who takes photos", {sx:"grapher", audio:"audio/stress/photographer.mp3"}),
-  W("biography", "biography", ["bi","og","ra","phy"], 1, "B AY0 AA1 G R AH0 F IY0", "n", "ogy", "the story of a person's life", {sx:"graphy", audio:"audio/stress/biography.mp3"}),
+  W("biography", "biography", ["bi","og","ra","phy"], 1, "B AY0 AA1 G R AH0 F IY0", "n", "ogy", "the story of a person’s life", {sx:"graphy", audio:"audio/stress/biography.mp3"}),
   W("apology", "apology", ["a","pol","o","gy"], 1, "AH0 P AA1 L AH0 JH IY0", "n", "ogy", "saying sorry", {sx:"logy", audio:"audio/stress/apology.mp3"}),
   W("sociology", "sociology", ["so","ci","ol","o","gy"], 2, "S OW2 S IY0 AA1 L AH0 JH IY0", "n", "ogy", "the study of society", {sx:"logy", audio:"audio/stress/sociology.mp3"}),
   W("geology", "geology", ["ge","ol","o","gy"], 1, "JH IY0 AA1 L AH0 JH IY0", "n", "ogy", "the study of rocks", {sx:"logy", audio:"audio/stress/geology.mp3"}),

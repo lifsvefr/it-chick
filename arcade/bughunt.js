@@ -13,8 +13,8 @@
      Stage 1 spot the difference (a typo, a wrong number, a missing quote or bracket), Stage 2 logic (a wrong operator or
      name, off by one), Stage 3 tricky (indentation, = and ==, loops that stop one early, return).
    Modes (arcade.modes.bug): Normal (default: no clock; pecking a line that works leaves the chick dizzy and the beetles jump closer; hints),
-   Time Attack (150 seconds; a line that works costs a life when pecked), Endless (waves keep coming, faster; pecking a line that works costs a life;
-   every 4 clears give a life back). Boards: arcade.boards["bug.<mode>"]. Tuning: TUNE below. */
+   Time Attack (150 seconds; a line that works costs an egg when pecked), Endless (waves keep coming, faster; pecking a line that works costs an egg;
+   every 4 clears give an egg back). Boards: arcade.boards["bug.<mode>"]. Tuning: TUNE below. */
 (function(root){
 "use strict";
 
@@ -231,7 +231,7 @@ var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
 var TUNE = {
   descend:   {normal: 44, timeattack: 30, endless: 32},   /* seconds for a program to march from the top to the line */
   endlessFaster: 1.1, endlessMin: 15,                     /* Endless: each wave is this much quicker, down to this */
-  lives: 3, maxLives: 5, endlessBonus: 4,                 /* Endless: a life back every 4 clears */
+  lives: 3, maxLives: 5, endlessBonus: 4,                 /* eggs (the lives); Endless: an egg back every 4 clears */
   freeze: 1.5,                                            /* Normal: the chick waits (dizzy) after pecking a line that works */
   wrongDrop: {normal: .3, timeattack: .1, endless: .1},  /* after a line that works is pecked, the beetles jump this share of the way down */
   clock: 150,                                             /* Time Attack: seconds for the 12 waves */
@@ -244,8 +244,8 @@ var TUNE = {
    on the path (CHY), the hint line on the path (BAR). The beds take X0..X0+XW; the strip on the right holds the props. */
 var W = 160, H = 240, CARD = 11, FY0 = 55, PITCH = 21, DL = 200, CY = 206, BAR = 219, X0 = 4, XW = 136, CELL = 6, CHY = 198;
 var MODES = [["normal", "Normal", "No clock. Peck a line that works and the chick gets dizzy while the beetles jump closer. Hints light up if you wait."],
-  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 lives: pecking a line that works, or letting a bug through, costs one. Time left is bonus."],
-  ["endless", "Endless", "Waves keep coming, faster each time. 3 lives; every 4 clears give one back."]];
+  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 eggs: pecking a line that works, or letting a bug through, costs one. Time left is bonus."],
+  ["endless", "Endless", "Waves keep coming, faster each time. 3 eggs; every 4 clears give one back."]];
 var BOARD = {normal: "bug.normal", timeattack: "bug.timeattack", endless: "bug.endless"};
 var LANG = {py: "PYTHON", html: "HTML", css: "CSS"};
 var RM = R.reduced();
@@ -350,45 +350,148 @@ function hiPass(){
 function fontsReady(){ ADVc = null; HCV = {}; HCn = 0; fontGen++; if (G) G.lay = null; }
 
 /* ---------- sprites ---------- */
-/* the beetles (the owner's mockup sprite, 12 x 10, two leg frames): green while crawling, gold when the chick is under
-   one, red when it turns out to be the bug (after it got through) */
-var BEETLE_A = ["....K..K....", ".....KK.....", "...KKKKKK...", "..KRRKRRRK..", ".KRWRKRRRRK.", ".KRRRKRDRRK.", ".KRDRKRRRRK.", "..KRRKRRDK..", "...KKKKKK...", "..K.K..K.K.."];
-var BEETLE_B = BEETLE_A.slice(0, 9).concat([".K..K..K..K."]);
-var BCOL = {green: "#7fb069", gold: "#ffd65c", red: "#e05a4a"};
-var CARROT = [".G.G.", "GLGLG", ".KOK.", ".KOK.", "..K.."], CABBAGE = [".KKK.", "KGLGK", "KLGLK", ".KKK."];
+/* BUG-ART:BEGIN the bugs (second redraw, Dec 2026, after the owner's art direction): four kinds, 17 x 13, top-down with the head
+   up, ChickPix ink outline, distinct by shape as well as color (for color-blind players): a round red LADYBUG with seven
+   black spots, a white shine and white cheek dots on its black head (the bug, once it is found; frames idle, crawl 1,
+   crawl 2, shell peek), a narrow oval GOLDEN BEETLE with shading bands (the one the chick is under; idle, crawl 1, crawl 2,
+   glisten), a gray-blue ROLY-POLY with eight bands and many little legs (a decoy; idle, crawl 1, crawl 2, rolled up) and a
+   square-shouldered orange-brown LEAF BEETLE with dark blotches (a decoy; idle, crawl 1, crawl 2). Made with
+   dev/arcade/garden-art/bugs2.js, which writes this block; the Arcade home's Bug Hunt picture (arcade/index.html, picBug)
+   copies the idle frames, and tools/check_bughunt.py keeps the copies the same. */
+var BUG = {
+  lady: [["......K...K......", ".......KKK.......", "......KhhhK......", ".....KWhhhWK.....", "...K.KKKKKKK.K...", "....KHHDKDRrK....", "...KHHRRKRRRrK...", "...KHDRRKRRDrK...", ".KKKRRRRKRRRrKKK.", "...KRRRDKDRRrK...", "...KrDRRKRRDrK...", "...KKrrRKRrrKK...", "..K..KKKKKKK..K.."],
+    [".....KK...K......", ".......KKK.......", "......KhhhK......", "...K.KWhhhWK.....", "....KKKKKKKK.....", "....KHHDKDRrK....", "...KHHRRKRRRrKK..", "...KHDRRKRRDrK.K.", "..KKRRRRKRRRrKK..", ".K.KRRRDKDRRrK...", "...KrDRRKRRDrK...", "..KKKrrRKRrrK....", ".....KKKKKKKKK..."],
+    ["......K...KK.....", ".......KKK.......", "......KhhhK......", ".....KWhhhWK.K...", ".....KKKKKKKK....", "....KHHDKDRrK....", "..KKHHRRKRRRrK...", ".K.KHDRRKRRDrK...", "..KKRRRRKRRRrKK..", "...KRRRDKDRRrK.K.", "...KrDRRKRRDrK...", "....KrrRKRrrKKK..", "...KKKKKKKKK....."],
+    [".....K.....K.....", "......KKKKK......", "......KhhhK......", ".....KWhhhWK.....", "....KKKKKKKKK....", "...KHHDKwKDRrK...", "..KHHRRKwKRRRrK..", ".KHDRRKwvwKRRDrK.", ".KRRRRKwvwKRRRrK.", "KRRRDKwwvwwKDRRrK", "KrRRRKwwvwwKRRRrK", ".KrrKKwwvwwKKrrK.", "..KK..KwvwK..KK.."]],
+  gold: [["......K...K......", ".......KKK.......", "......KhhhK......", "...K..KKKKK..K...", "....KKHLKSsKK....", "....KHLSKSSsK....", "....KHbbKbbsK....", "..KKKLSSKSSsKKK..", "....KSbbKbbsK....", "....KSSSKSSsK....", "....KSbbKbbsK....", "....KKsSKssKK....", "...K..KKKKK..K..."],
+    [".....KK...K......", ".......KKK.......", "...K..KhhhK......", "....K.KKKKK......", "....KKHLKSsK.....", "....KHLSKSSsKKK..", "....KHbbKbbsK.K..", "...KKLSSKSSsKK...", "..K.KSbbKbbsK....", "....KSSSKSSsK....", "....KSbbKbbsK....", "...KKKsSKssK.....", "......KKKKKKK...."],
+    ["......K...KK.....", ".......KKK.......", "......KhhhK..K...", "......KKKKK.K....", ".....KHLKSsKK....", "..KKKHLSKSSsK....", "..K.KHbbKbbsK....", "...KKLSSKSSsKK...", "....KSbbKbbsK.K..", "....KSSSKSSsK....", "....KSbbKbbsK....", ".....KsSKssKKK...", "....KKKKKKK......"],
+    ["......K...K......", ".......KKK.......", "......KhhhK......", "..GK..KKKKK..K...", ".GXGKKHLKSsKK....", "..G.KHLSKSSsK....", "....KHbbKbbsK....", "..KKKLSSKSSsKKK..", "....KSbbKbbsK.G..", "....KSSSKSSsKGXG.", "....KSbbKbbsK.G..", "....KKsSKssKK....", "...K..KKKKK..K..."]],
+  roly: [["....K.......K....", ".....KKKKKKK.....", ".....KhhhhhK.....", "....KdhhhhhdK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KKdddddKK....", "......KKKKK......"],
+    [".....K...........", ".....KKKKKKKK....", ".....KhhhhhK.....", "....KdhhhhhdK....", "..KKKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKKK..", "....KLdddddsK....", "..KKKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKKK..", "...KKKdddddKK....", "......KKKKK......"],
+    ["...........K.....", "....KKKKKKKK.....", ".....KhhhhhK.....", "....KdhhhhhdK....", "...KKLSSSSSsKKK..", "....KLdddddsK....", "..KKKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKKK..", "....KLdddddsK....", "..KKKLSSSSSsKK...", "....KKdddddKKK...", "......KKKKK......"],
+    [".................", ".................", "......KKKKK......", ".....KHLSSsK.....", "....KLdddddsK....", "....KLSSSSSsK....", "....KdddddddK....", "....KSSSSSSsK....", "....KdddddddK....", "....KsSSSSssK....", ".....KdddddK.....", "......KKKKK......", "................."]],
+  leaf: [[".....K.....K.....", "......KKKKK......", "......KhhhK......", ".....KKpppKK.....", "..K..KppppqK..K..", "...KKKKKKKKKKK...", "...KHLSSKSTTsK...", "...KLTTSKSSTsK...", ".KKKSTSSKSSSsKKK.", "...KSSSSKTTSsK...", "...KSSTSKSTSsK...", "...KKsSSKSSsKK...", "..K..KKKKKKK..K.."],
+    ["......K.....K....", "......KKKKKK.....", "......KhhhK......", "..K..KKpppKK.....", "...K.KppppqK.....", "...KKKKKKKKKK....", "...KHLSSKSTTsKKK.", "...KLTTSKSSTsK.K.", "..KKSTSSKSSSsKK..", ".K.KSSSSKTTSsK...", "...KSSTSKSTSsK...", "..KKKsSSKSSsK....", ".....KKKKKKKKK..."],
+    ["....K.....K......", ".....KKKKKK......", "......KhhhK......", ".....KKpppKK..K..", ".....KppppqK.K...", "....KKKKKKKKKK...", ".KKKHLSSKSTTsK...", ".K.KLTTSKSSTsK...", "..KKSTSSKSSSsKK..", "...KSSSSKTTSsK.K.", "...KSSTSKSTSsK...", "....KsSSKSSsKKK..", "...KKKKKKKKK....."]]};
+var BUGPAL = {
+  lady: {K: "#3b2419", W: "#fffcf0", h: "#2b1a12", R: "#e05a4a", r: "#b8403a", H: "#ffe0d6", D: "#2b1a12", w: "#f3e9d8", v: "#cdbfa8"},
+  gold: {K: "#3b2419", W: "#fffcf0", h: "#6e4630", S: "#ffd65c", s: "#ecaa3e", b: "#d39a2a", L: "#ffe89a", H: "#fffcf0", X: "#fffcf0", G: "#ffd65c"},
+  roly: {K: "#3b2419", h: "#5f6f84", S: "#93a3b8", s: "#76869c", d: "#6a7a90", L: "#c3cfdc", H: "#e8eef4"},
+  leaf: {K: "#3b2419", h: "#5a3424", p: "#a8603a", q: "#86492c", S: "#df9150", s: "#b8703a", L: "#f2b878", H: "#fbe2c0", T: "#7a4a2a"}};
+/* BUG-ART:END */
+/* where a bug is drawn for a line whose badge is at bx: feet on the bed's front plank (by + 20), its middle on bx */
+var BDX = -8, BDY = 8;
+/* the crops in the beds (ChickPix outline): carrots (feathery tops, orange shoulders), radishes (pink-red), round cabbages,
+   seedlings and tiny flowers; b is the bed row their bottom sits on */
+var CROP = {
+  carrot:  {b: 16, rows: ["L.G.L", ".GLG.", "..G..", ".KOK.", "..o.."]},
+  radish:  {b: 16, rows: ["G.L.G", ".GLG.", ".KRK.", "KRRrK", ".KrK."]},
+  cabbage: {b: 16, rows: [".KKK.", "KLGLK", "KGWGK", "KLGLK", ".KKK."]},
+  seed:    {b: 16, rows: ["L.L", ".G."]},
+  bloom:   {b: 16, rows: [".P.", "PYP", ".G."]}};
+var CROPPAL = {K: INK, G: "#4f8a3c", L: "#8cc46b", O: "#f28434", o: "#d06a28", R: "#e0607a", r: "#b8405a", W: "#fff1e6", P: "#f6968c", Y: "#ffd65c"};
 var BFLY = [["PP.PP", "PPKPP", "PPKPP", ".P.P."], [".P.P.", ".PKP.", ".PKP.", "..K.."]];
 var EGG = ["..X..", ".XXX.", "XXXXX", "XXXXX", "XXXXX", ".XXX."];
-var CAN = ["......KK..", "..KKKKBK..", ".KGGGGK...", "KGGGGGGKK.", "KGGGGGGK.K", "KGHGGGGK..", "KGGGGGGK..", ".KKKKKK..."];
-var BUCKET = [".KKKKK.", "KWWWWWK", "KMMMMMK", ".KMMMK.", ".KMMMK.", "..KKK.."];
-var FENCE_POST = ["KK", "KF", "KF", "KF", "KF", "KF", "KK"];
+/* the galvanized watering can by the fence (spout to the left, handle over the top) */
+var CAN = ["........KKKK...", ".......K....K..", "K.....KKKKKKKK.", "KK...KLLMMMMMdK", ".KK..KLMMMMMMdK", "..KKKKLMMMMMMdK", "...KKMLMMMMMMdK", "....KMLMMMMMMdK", ".....KLMMMMMMdK", ".....KdddddddDK", "......KKKKKKKK."];
+/* stepping stones: gray, outlined, a light top */
+var STONE = ["..KKKKK..", ".KLLLMMK.", "KLLMMMMdK", "KMMMMMMdK", ".KddddddK", "..KKKKKK."], STONE2 = [".KKKKK.", "KLLMMMK", "KLMMMdK", "KMMMMdK", ".KKKKK."];
+/* the BUG HUNT letters for the garden's sign post, 3 x 5 */
+var PF = {B: ["##.", "#.#", "##.", "#.#", "##."], U: ["#.#", "#.#", "#.#", "#.#", "###"], G: ["###", "#..", "#.#", "#.#", "###"],
+  H: ["#.#", "#.#", "###", "#.#", "#.#"], N: ["#..#", "##.#", "#.##", "#..#", "#..#"], T: ["###", ".#.", ".#.", ".#.", ".#."]};
 function grid(q, x0, y0, rows, pal){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var c = pal[r[i]]; if (!c) continue; q.fillStyle = c; q.fillRect(x0 + i, y0 + j, 1, 1); } }); }
 function sprites(){
-  ["green", "gold", "red"].forEach(function(k){ var pal = {K: INK, R: BCOL[k], W: PAPER, D: INK}; SP["a_" + k] = R.sprite(BEETLE_A, pal); SP["b_" + k] = R.sprite(BEETLE_B, pal); });
+  for (var k in BUG){ SP[k] = BUG[k].map(function(f){ return R.sprite(f, BUGPAL[k]); }); }
+  /* the rolled-up roly-poly turned four ways, so it looks like it rolls */
+  SP.ball = [0, 1, 2, 3].map(function(r){ var c = document.createElement("canvas"); c.width = c.height = 13; var q = c.getContext("2d");
+    q.translate(6.5, 6.5); q.rotate(r * Math.PI / 2); q.drawImage(SP.roly[3], -8.5, -6.5); return c; });
   SP.egg = R.sprite(EGG, {X: "#fff6e0"}); SP.egg0 = R.sprite(EGG, {X: "#6e4630"});
   SP.bf = ["#f6968c", "#c0a8cc", "#ffd65c"].map(function(c){ return [R.sprite(BFLY[0], {P: c, K: INK}), R.sprite(BFLY[1], {P: c, K: INK})]; });
   var cp = R.sprites(); SP.mugi = cp.mugi; SP.chick = cp.chick; SP.step = cp.step; SP.happy = cp.happy || cp.chick; SP.wings = cp.wings || cp.chick; SP.bonk = cp.bonk || cp.chick;
-  SP.floor = garden();
+  SP.floor = garden(); SP.beds = [0, 1, 2].map(bedCv);
 }
-/* the garden behind the beds (the owner's mockup scene): grass and flowers, the picket fence under the card, a tree, bushes,
-   a watering can and a bucket on the right, the cream path at the bottom where the chick walks */
+/* the garden behind the beds (the owner's art direction, Dec 2026): grass with flowers, a picket fence under the card with
+   climbing vines and pink flowers, a tree on the top left, a galvanized watering can by the fence, bushes and a curving
+   path of gray stepping stones down the right, a little wooden BUG HUNT sign post, and the cream path at the bottom where
+   the chick walks. The beds cover the left part as they march down. */
 function garden(){
-  var c = document.createElement("canvas"); c.width = W; c.height = H; var q = c.getContext("2d"), CP = root.ChickPix;
-  q.fillStyle = "#a9d18e"; q.fillRect(0, 0, W, H);
+  var c = document.createElement("canvas"); c.width = W; c.height = H; var q = c.getContext("2d"), CP = root.ChickPix, x, y, i;
+  function px(a, b, w, h, col){ q.fillStyle = col; q.fillRect(a, b, w, h); }
+  function hash(a, b){ var h = (a * 374761393 + b * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177 | 0; return ((h ^ (h >>> 16)) >>> 0) / 4294967296; }
+  px(0, 0, W, H, "#a9d18e");
   if (CP){ CP.use(q);
-    for (var y = 0; y < H; y += 20) for (var x = 0; x < W; x += 20){ if ((x + y) / 20 % 4 === 1) CP.flowers(x, y, x * 3 + y); else CP.grass(x, y, x + y * 7); }
-    CP.tree(X0 + XW, 60); CP.bush(X0 + XW + 1, 100); CP.bush(X0 + XW, 150);
-    for (var px = 0; px < W; px += 20){ CP.pathTile(px, DL, px, [false, true, true, true]); CP.pathTile(px, DL + 20, px + 3, [true, true, true, true]); }
+    for (y = 40; y < H; y += 20) for (x = 0; x < W; x += 20) CP.grass(x, y, x + y * 7);
+    for (x = 0; x < W; x += 20){ CP.pathTile(x, DL, x, [false, true, true, true]); CP.pathTile(x, DL + 20, x + 3, [true, true, true, true]); }
   }
-  grid(q, X0 + XW + 6, 128, CAN, {K: INK, G: "#5b93c6", H: "#cfe7f7", B: "#86b9e0"});
-  grid(q, X0 + XW + 8, 182, BUCKET, {K: INK, W: "#86b9e0", M: "#9aa0aa"});
-  /* the picket fence along the top of the garden */
-  var fy = CARD + 40; for (var fx = 2; fx < W; fx += 10) grid(q, fx, fy, FENCE_POST, {K: INK, F: "#c98a4f"});
-  q.fillStyle = INK; q.fillRect(0, fy + 2, W, 1); q.fillRect(0, fy + 5, W, 1); q.fillStyle = "#b0773f"; q.fillRect(0, fy + 3, W, 2);
-  for (var fx2 = 2; fx2 < W; fx2 += 10){ q.fillStyle = INK; q.fillRect(fx2, fy + 1, 2, 6); q.fillStyle = "#c98a4f"; q.fillRect(fx2 + 1, fy + 1, 1, 5); }
+  /* flowers in the grass: little five-pixel blooms on a stem, in four colors, and a few clover leaves */
+  var FC = ["#f6968c", "#fffcf0", "#ffd65c", "#c0a8cc"];
+  for (i = 0; i < 70; i++){ x = 2 + Math.floor(hash(i, 7) * 154); y = 64 + Math.floor(hash(i, 13) * 132);
+    if (x > 138 && y < 200) continue;
+    var fc = FC[i % 4]; px(x, y + 2, 1, 2, "#4f8a3c"); px(x - 1, y, 3, 1, fc); px(x, y - 1, 1, 3, fc); px(x, y, 1, 1, i % 4 === 2 ? "#ec8a3a" : "#ffd65c"); if (i % 3 === 0) px(x + 1, y + 3, 1, 1, "#7fb26c"); }
+  /* the tree on the top left (in front of the fence) */
+  if (CP){ CP.shadow(13, 84, 11, 3);
+    px(10, 70, 6, 14, INK); px(11, 70, 4, 14, "#8c5c3e"); px(11, 72, 1, 10, "#a8744f"); px(14, 70, 1, 14, "#6e4630"); px(8, 83, 2, 1, INK); px(16, 83, 2, 1, INK);
+    CP.blob(13, 63, 13, 10, "#3f7a46", INK); CP.blob(12, 61, 11, 8, "#5e9e58"); CP.blob(8, 58, 6, 4, "#86c072"); CP.blob(18, 63, 4, 3, "#86c072");
+    px(5, 56, 3, 1, "#b9e19c"); px(15, 60, 2, 1, "#b9e19c"); px(9, 66, 2, 1, "#3f7a46"); px(20, 66, 2, 1, "#3f7a46"); px(3, 63, 1, 1, "#86c072");
+    [[6, 62], [17, 57], [21, 64], [11, 67]].forEach(function(p){ px(p[0], p[1], 2, 2, "#f6968c"); px(p[0], p[1], 1, 1, "#fffcf0"); }); }
+  /* the picket fence: rails behind, pointed pickets, a vine with leaves and pink flowers along the top rail */
+  var fy = CARD + 39;
+  px(0, fy + 4, W, 3, INK); px(0, fy + 5, W, 1, "#b0773f"); px(0, fy + 9, W, 3, INK); px(0, fy + 10, W, 1, "#b0773f");
+  for (x = 1; x < W; x += 7){
+    px(x + 1, fy, 3, 1, INK); px(x, fy + 1, 5, 12, INK); px(x + 1, fy + 1, 3, 11, "#d9a066"); px(x + 2, fy, 1, 1, INK);
+    px(x + 1, fy + 2, 1, 9, "#ebc48f"); px(x + 3, fy + 2, 1, 10, "#b98450"); px(x + 2, fy + 1, 1, 1, "#ebc48f"); }
+  px(0, fy + 13, W, 1, "rgba(59,36,25,.25)");
+  for (x = 0; x < W; x++){ y = fy + 6 + Math.round(2.2 * Math.sin(x / 5.5)); px(x, y, 1, 1, "#3f7a46");
+    if (x % 5 === 2) px(x, y - 1, 2, 1, x % 10 === 2 ? "#86c072" : "#5e9e58");
+    if (x % 5 === 4) px(x - 1, y + 1, 2, 1, "#5e9e58");
+    if (x % 13 === 6){ px(x - 1, y - 2, 3, 1, "#f6968c"); px(x, y - 3, 1, 3, "#f6968c"); px(x, y - 2, 1, 1, "#ffd65c"); }
+    if (x % 23 === 11){ px(x, y - 4, 1, 3, "#3f7a46"); px(x + 1, y - 5, 1, 1, "#5e9e58"); } }
+  /* the watering can by the fence on the right */
+  grid(q, 143, fy + 12, CAN, {K: INK, L: "#dfe4e8", M: "#a9b2bb", d: "#7f8a95", D: "#66707a"});
+  px(149, fy + 23, 13, 1, "rgba(59,36,25,.25)");
+  /* stepping stones curving down the right to the path, with bushes beside them */
+  if (CP){ CP.bush(143, 106); CP.bush(141, 148); }
+  [[146, 77, 1], [149, 84, 0], [145, 92, 0], [142, 100, 1], [141, 128, 0], [144, 136, 1], [148, 143, 0], [151, 168, 1], [148, 175, 0], [143, 182, 1], [146, 190, 0]].forEach(function(s){
+    grid(q, s[0], s[1], s[2] ? STONE2 : STONE, {K: INK, L: "#d3d5cf", M: "#aaada6", d: "#878a84"}); });
+  /* the little wooden sign post that says BUG HUNT */
+  var sx = 2, sy = 176;
+  px(sx + 9, sy + 14, 3, 10, INK); px(sx + 10, sy + 14, 1, 9, "#8c5c3e"); px(sx + 7, sy + 23, 7, 1, "rgba(59,36,25,.3)");
+  px(sx + 1, sy, 19, 15, INK); px(sx, sy + 1, 21, 13, INK); px(sx + 1, sy + 1, 19, 13, "#d9a066"); px(sx + 1, sy + 1, 19, 1, "#ebc48f"); px(sx + 1, sy + 13, 19, 1, "#b98450");
+  px(sx + 1, sy + 7, 19, 1, "#c48d55");
+  function word(s, X, Y){ for (var n = 0; n < s.length; n++){ PF[s[n]].forEach(function(r, j){ for (var m = 0; m < r.length; m++) if (r[m] === "#") px(X + m, Y + j, 1, 1, INK); }); X += PF[s[n]][0].length + 1; } }
+  word("BUG", sx + 5, sy + 1); word("HUNT", sx + 2, sy + 8);
   /* pebbles on the path */
-  q.fillStyle = "#cbb48a"; for (var i = 0; i < 10; i++) q.fillRect(6 + i * 16, DL + 10 + (i % 3) * 3, 2, 1);
+  for (i = 0; i < 10; i++) px(6 + i * 16, DL + 10 + (i % 3) * 3, 2, 1, "#cbb48a");
   return c;
 }
+/* a raised bed, cached (three crop patterns): a wooden frame with darker ends and wood grain on its front plank, dark soil
+   with varied crops. Rows are relative to the line's row y: the sign covers rows 0-11 on the left, the frame runs from
+   row 3 to row 20, and tall crops poke up above the back plank. */
+function bedCv(v){
+  var c = document.createElement("canvas"); c.width = XW; c.height = 23; var q = c.getContext("2d"), x;
+  function px(a, b, w, h, col){ q.fillStyle = col; q.fillRect(a, b, w, h); }
+  px(1, 3, XW - 2, 19, INK); px(0, 4, XW, 17, INK);
+  px(2, 4, XW - 4, 1, PLANK_HI); px(2, 5, XW - 4, 12, SOIL); px(2, 5, XW - 4, 1, SOIL2);
+  /* soil: furrows and crumbs */
+  for (x = 3; x < XW - 3; x++){ if ((x * 7 + v * 3) % 11 < 2) px(x, 8, 1, 1, SOIL2); if ((x * 5 + v) % 13 < 2) px(x, 12, 1, 1, SOIL2); if ((x * 3 + v * 5) % 17 === 0) px(x, 10, 1, 1, "#946038"); if ((x * 11 + v) % 19 === 0) px(x, 15, 1, 1, "#946038"); }
+  /* the front plank: a lit top edge, wood grain, a shaded bottom, two seams with nails */
+  px(1, 17, XW - 2, 1, INK); px(1, 18, XW - 2, 1, PLANK_HI); px(1, 19, XW - 2, 1, PLANK); px(1, 20, XW - 2, 1, PLANK_DK);
+  for (x = 5; x < XW - 5; x += 6){ var l = 2 + (x * 3 + v) % 3; px(x + (v % 2), 19, l, 1, "#c99560"); }
+  [45, 91].forEach(function(s){ px(s, 17, 1, 4, INK); px(s - 2, 19, 1, 1, "#8c5c3e"); px(s + 2, 19, 1, 1, "#8c5c3e"); });
+  /* the corner posts, darker */
+  [[1, 4], [XW - 5, XW - 2]].forEach(function(p){ px(p[0], 3, 4, 18, "#b98450"); px(p[0], 3, 4, 1, PLANK_HI); px(p[0] + 1, 4, 1, 16, PLANK); px(p[1], 3, 1, 18, INK); });
+  px(4, 3, 1, 18, INK); px(XW - 5, 3, 1, 18, INK); px(0, 3, 1, 18, INK); px(XW - 1, 3, 1, 18, INK); px(1, 2, 4, 1, INK); px(XW - 5, 2, 4, 1, INK); px(1, 21, XW - 2, 1, INK);
+  px(2, 22, XW - 4, 1, "rgba(59,36,25,.22)");
+  /* the crops: baby carrots, radishes, cabbages, seedlings and tiny flowers, in a row along the front */
+  var pat = [["carrot", "cabbage", "radish", "seed", "carrot", "bloom", "radish", "cabbage", "carrot", "seed"], ["radish", "carrot", "seed", "cabbage", "carrot", "radish", "bloom", "carrot", "cabbage", "seed"], ["cabbage", "seed", "carrot", "radish", "bloom", "carrot", "cabbage", "radish", "seed", "carrot"]][v];
+  for (var n = 0, X = 10 + v * 3; X < XW - 9; X += 9, n++){
+    var cr = CROP[pat[n % pat.length]], wd = cr.rows[0].length; grid(q, X - (wd >> 1), cr.b - cr.rows.length + 1, cr.rows, CROPPAL);
+    /* a second, back row of leaves (seen right of the sign) */
+    if (n % 2 === 0) grid(q, X + 3, 6, ["G.L", ".G."], CROPPAL); }
+  return c;
+}
+function bed(by, i){ g.drawImage(SP.beds[((i % 3) + 3) % 3], X0, by); }
 
 /* ---------- pools ---------- */
 var PARTS = [], POPS = [];
@@ -600,7 +703,7 @@ function draw(now){
   g.restore();
   /* the top layer */
   g = TG; g.save(); g.translate(SX, SY);
-  aimLine(); away(now); if (state === "demo") demoOverlay(now); chick(now);
+  aimLine(); away(now); flyOff(); if (state === "demo") demoOverlay(now); chick(now);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue;
     if (q.box){ var bw = measure(q.t) + 5, bx = Math.round(R.clamp(q.x - bw / 2, 1, W - bw - 1)), by = Math.round(q.y);
@@ -665,13 +768,6 @@ function layout(){
   var z = fitSize(n, XW - 20, 11), w = Math.min(XW, Math.max(64, Math.ceil(n * adv(z)) + 20));
   return (G.lay = {z: z, w: w});
 }
-/* a bed of soil with carrots and cabbages, 9 px, under its sign */
-function bed(by, i){
-  var y = by + 12; g.fillStyle = INK; g.fillRect(X0, y, XW, 9); g.fillStyle = SOIL; g.fillRect(X0 + 1, y, XW - 2, 8);
-  g.fillStyle = SOIL2; g.fillRect(X0 + 2, y + 3, XW - 4, 1); g.fillRect(X0 + 2, y + 6, XW - 4, 1);
-  for (var x = X0 + 4 + (i * 5) % 9, n = 0; x < X0 + XW - 8; x += 12, n++){
-    if ((n + i) % 3 === 0) grid(g, x, y + 3, CABBAGE, {K: INK, G: "#4f8a3c", L: "#8cc46b"}); else grid(g, x, y + 1, CARROT, {K: INK, G: "#4f8a3c", L: "#8cc46b", O: P.orange}); }
-}
 /* a wooden sign: st 0 plain, 1 the chick is under its beetle, 2 fixed, 3 works (faded), 4 the bug */
 function sign(x, y, w, st){
   var h = 12, edge = st === 1 ? P.gold : st === 2 ? "#5e9e58" : st === 4 ? "#e0583a" : INK;
@@ -683,8 +779,20 @@ function sign(x, y, w, st){
   g.fillStyle = st === 3 ? "#d9c7a8" : PLANK_DK; g.fillRect(x + inset, y + h - inset - 1, w - 2 * inset, 1);
   g.fillStyle = st === 3 ? "#c4b294" : "#8c5c3e"; g.fillRect(x + inset + 1, y + 5, 1, 1); g.fillRect(x + w - inset - 2, y + 5, 1, 1);
 }
+/* the decoys: a leaf beetle or a roly-poly, by line (looks only) */
+function kindOf(i){ return (i + Math.max(0, G.n)) % 2 ? "roly" : "leaf"; }
+/* the crawl: crawl 1, idle, crawl 2, idle (frames 1, 0, 2, 0) */
+function crawl(t){ return RM || !t ? 0 : [1, 0, 2, 0][Math.floor(t * 7) % 4]; }
+/* gold corner brackets around the aimed bug, outlined in ink */
+function brackets(bx, by){
+  var x0 = bx - 10, x1 = bx + 9, y0 = by + BDY - 1, y1 = by + BDY + 13;
+  [[x0, y0, 1, 1], [x1, y0, -1, 1], [x0, y1, 1, -1], [x1, y1, -1, -1]].forEach(function(c){
+    var x = c[0], y = c[1], dx = c[2], dy = c[3];
+    g.fillStyle = INK; g.fillRect(Math.min(x, x + dx * 4) - 1, y - 1, 6, 3); g.fillRect(x - 1, Math.min(y, y + dy * 4) - 1, 3, 6);
+    g.fillStyle = P.gold; g.fillRect(Math.min(x, x + dx * 3), y, 4, 1); g.fillRect(x, Math.min(y, y + dy * 3), 1, 4); });
+}
 function formation(now){
-  var N = G.lines.length, fr = RM ? 0 : Math.floor(G.t * 4) % 2, aim = G.sub === "live" ? aimed() : -1, lay = layout(); G.aim = aim;
+  var N = G.lines.length, fr = crawl(G.sub === "live" || G.sub === "breach" ? G.t : 0), aim = G.sub === "live" ? aimed() : -1, lay = layout(); G.aim = aim;
   for (var i = 0; i < N; i++){
     var L = G.lines[i], by = rowY(i), bx = badgeX(i), t = L.fixed ? G.p.fix : L.t;
     bed(by, i);
@@ -695,10 +803,12 @@ function formation(now){
     /* fixed or works: a check mark on the sign's right end (the toast says which); the beetle is gone */
     if (L.fixed || L.fine){ var ck = X0 + lay.w - 11; g.fillStyle = L.fixed ? "#3f7a46" : "#b9a58a"; g.fillRect(ck, by + 2, 9, 8);
       txt("✓", ck + 5, by + 2, PAPER, {align: "center"}); }
-    else { var col = L.bug ? "red" : i === aim ? "gold" : "green";
-      g.drawImage(SP[(fr ? "b_" : "a_") + col], bx - 6, by + 11);
-      txt(String(i + 1), bx + 9, by + 12, L.bug ? P.pink : i === aim ? P.gold : P.cream, {shadow: P.ink});
-      if (L.bug) txt("BUG", bx - 9, by + 12, P.pink, {align: "right", shadow: P.ink}); }
+    else { var kd = L.bug ? "lady" : i === aim ? "gold" : kindOf(i), f = fr;
+      /* the one the chick is under: the golden beetle, glistening now and then, in gold corner brackets (a shape, not only a color) */
+      if (kd === "gold"){ if (!f && !RM && Math.floor(G.t * 2.5) % 2) f = 3; brackets(bx, by); }
+      g.drawImage(SP[kd][f], bx + BDX, by + BDY);
+      txt(String(i + 1), bx + (kd === "gold" ? 12 : 10), by + 12, L.bug ? P.pink : i === aim ? P.gold : P.cream, {shadow: P.ink});
+      if (L.bug) txt("BUG", bx - 10, by + 12, P.pink, {align: "right", shadow: P.ink}); }
   }
 }
 /* a few butterflies over the grass, slow and small */
@@ -708,10 +818,24 @@ function butterflies(now){
     var x = b[0] + Math.round(Math.sin(t * b[2] + n * 2) * (n === 1 ? 50 : 6)), y = b[1] + Math.round(Math.sin(t * b[2] * 1.7 + n) * 6);
     g.drawImage(SP.bf[n][RM ? 0 : Math.floor(t * 5 + n) % 2], x, y); });
 }
+/* a bug on a line that works leaves (away from the MISS bubble on the right): a roly-poly rolls up into a ball and rolls
+   down off the bed into the grass, bouncing; a leaf beetle hops off to the upper left */
 function away(now){
-  for (var i = 0; i < G.away.length; i++){ var a = G.away[i], f = a.t / .9;
-    g.globalAlpha = Math.max(0, 1 - f * f); g.drawImage(SP[(Math.floor(a.t * 10) % 2 ? "b_" : "a_") + "green"], Math.round(a.x - 6 + 70 * f), Math.round(rowY(a.i) + 11 - 22 * Math.sin(Math.PI * Math.min(1, f * 1.6)) - 6 * f)); }
+  for (var i = 0; i < G.away.length; i++){ var a = G.away[i], f = a.t / .9, y0 = rowY(a.i) + BDY;
+    g.globalAlpha = f < .7 ? 1 : Math.max(0, (1 - f) / .3);
+    if (kindOf(a.i) === "roly"){
+      if (a.t < .1) g.drawImage(SP.roly[3], Math.round(a.x + BDX), y0);
+      else { var r = (a.t - .1) / .8, bx = a.x - 6 - 14 * r, by = y0 + 1 + 46 * r - Math.round(9 * Math.abs(Math.sin(r * 7.5)) * (1 - r));
+        g.drawImage(SP.ball[RM ? 0 : 3 - Math.floor(a.t * 14) % 4], Math.round(bx), Math.round(by)); }
+    }
+    else g.drawImage(SP.leaf[Math.floor(a.t * 12) % 2 + 1], Math.round(a.x + BDX - 60 * f), Math.round(y0 - 26 * Math.sin(Math.PI * Math.min(1, f * 1.4)) - 8 * f)); }
   g.globalAlpha = 1;
+}
+/* the bug that was pecked: a ladybug peeks out of its shell and flies away, wings fluttering */
+function flyOff(){
+  var k = G.pk; if (!k || !k.ok || k.t < .12 || k.t > 1.5) return;
+  var f = (k.t - .12) / 1.38, x = k.x + BDX + 46 * f, y = rowY(k.i) + BDY - 6 - 60 * f * f - 10 * f;
+  g.globalAlpha = Math.max(0, Math.min(1, 1.6 - 1.6 * f)); g.drawImage(SP.lady[RM || Math.floor(k.t * 14) % 2 ? 3 : 0], Math.round(x), Math.round(y)); g.globalAlpha = 1;
 }
 function aimLine(){
   if (!G.lines.length || (G.sub !== "live" && state !== "demo") || G.vis.mode !== "ground") return;
@@ -772,18 +896,19 @@ function drawTitle(now){
   /* a bed with crawling beetles; one of them, red, is the bug */
   var off = RM ? 0 : Math.round(Math.sin(t * 1.2) * 6), by = 76;
   bed(by - 12, 1);
-  for (var i = 0; i < 4; i++) g.drawImage(SP[(fr ? "b_" : "a_") + (i === 2 ? "red" : "green")], 12 + i * 32 + off, by - 1);
+  var tf = crawl(t), kinds = ["leaf", "roly", "lady", "leaf"];
+  for (var i = 0; i < 4; i++) g.drawImage(SP[kinds[i]][tf], 10 + i * 32 + off, by - 4);
   /* the broken line on its sign, over its own bed, with the chick pecking its beetle */
   var code = 'print("Helo")', sy = 104, z = 11, sw = Math.max(64, Math.ceil(code.length * adv(z)) + 8);
   bed(sy, 0); sign(X0 + 6, sy, sw, 0); hq(code, X0 + 10, sy + 6, z, CODE, {code: true, cols: codeCols(code, CODE)});
   var peck = !RM && Math.floor(t * 3) % 3 === 0;
-  g.drawImage(SP[(fr ? "b_" : "a_") + "red"], X0 + 6 + sw + 8, sy + 11);
+  g.drawImage(SP.lady[peck ? 3 : tf], X0 + 6 + sw + 6, sy + BDY);
   worn(peck ? SP.happy : SP.chick, X0 + 6 + sw + 16, sy - 6 + (peck ? 2 : 0));
   if (peck){ g.fillStyle = INK; g.fillRect(X0 + sw + 27, sy - 14, 25, 10); g.fillStyle = PAPER; g.fillRect(X0 + sw + 28, sy - 13, 23, 8); txt("PECK!", X0 + sw + 30, sy - 13, INK); }
   note(14, 138, W - 28, 24);
   txt("One line is broken.", W / 2, 141, INK, {align: "center"});
   txt("Hop there and peck it!", W / 2, 151, BROWN, {align: "center"});
-  if (SP.mugi) g.drawImage(SP.mugi, 8, 196);
+  if (SP.mugi) g.drawImage(SP.mugi, 26, 196);
   var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("BEST " + AFX.num(b), W / 2, 210, RED, {align: "center"});
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, INK, {align: "center"});
 }

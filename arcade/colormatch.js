@@ -60,13 +60,13 @@ var CORE = (function(){
   var GEN = {
     warm: function(rng, d, nT, nD){
       var T = fill(rng, nT, [0, 30, 60]), D = fill(rng, nD, [180, 210, 240, 270]);
-      return {kind:"warm", group:"warm", title:"Warm colors", text:"Break the warm colors.", intro:"Warm colors are reds, oranges and yellows.", icon:"sun",
+      return {kind:"warm", group:"warm", title:"Warm colors", text:"Catch the warm colors.", intro:"Warm colors are reds, oranges and yellows.", icon:"sun",
         targets: T.map(function(h){ return brick(hueHex(rng, h), h, true); }),
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, cap(nm(h)) + " is cool. Warm means reds, oranges and yellows."); })};
     },
     cool: function(rng, d, nT, nD){
       var T = fill(rng, nT, [180, 210, 240, 270]), D = fill(rng, nD, [0, 30, 60]);
-      return {kind:"cool", group:"warm", title:"Cool colors", text:"Break the cool colors.", intro:"Cool colors are blues, blue-greens and violets.", icon:"snow",
+      return {kind:"cool", group:"warm", title:"Cool colors", text:"Catch the cool colors.", intro:"Cool colors are blues, blue-greens and violets.", icon:"snow",
         targets: T.map(function(h){ return brick(hueHex(rng, h), h, true); }),
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, cap(nm(h)) + " is warm. Cool means blues, blue-greens and violets."); })};
     },
@@ -74,7 +74,7 @@ var CORE = (function(){
       var b = pick(rng, [0, 30, 60, 90, 120, 180, 210, 240, 270, 300]), c = wrap(b + 180), near = d >= .5 ? 30 : 60;
       var pool = ALL.filter(function(h){ return h !== c && h !== b && hd(h, c) >= near; });
       var D = [b].concat(fill(rng, nD - 1, shuffle(rng, pool)));
-      return {kind:"comp", group:"comp", title:"Complementary", text:"Break the complementary color of " + nm(b) + ".", intro:"Complementary colors are opposite on the light wheel, the one your apps use.",
+      return {kind:"comp", group:"comp", title:"Complementary", text:"Catch the complementary color of " + nm(b) + ".", intro:"Complementary colors are opposite on the light wheel, the one your apps use.",
         sw:{hex: hsl(b, 88, 52), mark: mk(b), name: nm(b)},
         targets: fill(rng, nT, [c]).map(function(h){ return brick(hsl(h, between(rng, 78, 94), between(rng, 44, 58)), h, true); }),
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its opposite is " + nm(c) + "." : cap(nm(h)) + " isn’t opposite. On the light wheel, " + nm(b) + "’s opposite is " + nm(c) + "."); })};
@@ -82,7 +82,7 @@ var CORE = (function(){
     anal: function(rng, d, nT, nD){
       var b = pick(rng, [0, 30, 60, 90, 210, 240, 270, 300, 330]), far = d >= .5 ? 90 : 120, T3 = [wrap(b - 30), b, wrap(b + 30)];
       var pool = ALL.filter(function(h){ return hd(h, b) >= far; });
-      return {kind:"anal", group:"anal", title:"Analogous", text:"Break the analogous colors around " + nm(b) + ".", intro:"Analogous colors are neighbors on the wheel: " + nm(T3[0]) + ", " + nm(b) + " and " + nm(T3[2]) + ".",
+      return {kind:"anal", group:"anal", title:"Analogous", text:"Catch the analogous colors around " + nm(b) + ".", intro:"Analogous colors are neighbors on the wheel: " + nm(T3[0]) + ", " + nm(b) + " and " + nm(T3[2]) + ".",
         sw:{hex: hsl(b, 88, 52), mark: mk(b), name: nm(b)},
         targets: fill(rng, nT, T3).map(function(h){ return brick(hueHex(rng, h), h, true); }),
         decoys: fill(rng, nD, shuffle(rng, pool)).map(function(h){ return brick(hueHex(rng, h), h, false, cap(nm(h)) + " is too far from " + nm(b) + ". Analogous colors are neighbors."); })};
@@ -91,7 +91,7 @@ var CORE = (function(){
       var b = pick(rng, [0, 60, 120, 180, 240, 300, 90, 210]), t1 = wrap(b + 120), t2 = wrap(b + 240), near = d >= .5 ? 30 : 60;
       var pool = ALL.filter(function(h){ return h !== b && hd(h, t1) >= near && hd(h, t2) >= near; });
       var D = [b].concat(fill(rng, nD - 1, shuffle(rng, pool)));
-      return {kind:"triad", group:"triad", title:"Triadic", text:"Break the two triadic partners of " + nm(b) + ".", intro:"Triadic colors are evenly spaced: a third of the wheel (120°) apart.",
+      return {kind:"triad", group:"triad", title:"Triadic", text:"Catch the two triadic partners of " + nm(b) + ".", intro:"Triadic colors are evenly spaced: a third of the wheel (120°) apart.",
         sw:{hex: hsl(b, 88, 52), mark: mk(b), name: nm(b)},
         targets: fill(rng, nT, [t1, t2]).map(function(h){ return brick(hueHex(rng, h), h, true); }),
         decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its partners are " + nm(t1) + " and " + nm(t2) + "." : "Not triadic. " + cap(nm(b)) + "’s partners are " + nm(t1) + " and " + nm(t2) + "."); })};
@@ -120,7 +120,7 @@ var CORE = (function(){
     GEN[k] = function(rng, d, nT, nD){
       var h = pick(rng, [0, 30, 60, 120, 180, 210, 240, 270, 300]), others = ["tint", "shade", "tone", "pure"].filter(function(x){ return x !== k && !(k === "tint" && x === "tone" && d < .3); });
       var D = fill(rng, nD, others), other = pick(rng, ALL.filter(function(x){ return hd(x, h) >= 90; }));
-      return {kind:k, group:"tint", title:TST[k].t, text:"Break the " + TST[k].w + " of " + nm(h) + ".", intro:TST[k].def, sw:{hex: hsl(h, 88, 50), mark: mk(h), name: nm(h)},
+      return {kind:k, group:"tint", title:TST[k].t, text:"Catch the " + TST[k].w + " of " + nm(h) + ".", intro:TST[k].def, sw:{hex: hsl(h, 88, 50), mark: mk(h), name: nm(h)},
         targets: fill(rng, nT, [h]).map(function(){ return brick(TST[k].make(rng, h), h, true); }),
         decoys: D.map(function(x, i){
           /* harder rounds: one decoy is the right kind of color, but of another hue */
@@ -138,7 +138,7 @@ var CORE = (function(){
       if (r >= hiMin && T.length < nT) T.push({hex: hex, mark: "", hue: null, target: true, ratio: r, why: ""});
       else if (r <= loMax && r >= 1.6 && D.length < nD) D.push({hex: hex, mark: "", hue: null, target: false, ratio: r, why: "Only " + r2(r) + " : 1 here. AA needs 4.5 : 1."});
     }
-    return {kind:"contrast", group:"contrast", title:"Contrast (AA)", text:"Break colors that pass AA (4.5 : 1) on " + bg[0] + ".", intro:"AA asks for at least 4.5 : 1 between normal text and its background.",
+    return {kind:"contrast", group:"contrast", title:"Contrast (AA)", text:"Catch colors that pass AA (4.5 : 1) on " + bg[0] + ".", intro:"AA asks for at least 4.5 : 1 between normal text and its background.",
       sw:{hex: bg[1], mark: "", name: bg[0]}, bg: bg[1], hiMin: hiMin, loMax: loMax, targets: T, decoys: D};
   };
 
@@ -244,7 +244,7 @@ function inkOn(hex){ return CORE.contrast(hex, "#000000") >= CORE.contrast(hex, 
 
 /* ---------- sprites: the Dye Shed (Dec 2026, the owner's farm look) ----------
    A barn wall of planks over a straw floor; skeins of yarn hang from rack beams (the bricks), yarn balls fall (the
-   capsules), a grain seed bounces (the ball), and the IT Chick holds a woven basket over its head (the paddle). */
+   capsules), a grain seed bounces (the ball), and the IT Chick holds a woven basket over her head (the paddle). */
 var SEED = ["..KK..", ".KYYK.", "KYWYYK", "KYYYyK", ".KyyK.", "..KK.."];
 var SUN = ["....K..K..K...", "...KYK.K.KYK..", "....K.KYK.K...", "......KYK.....", "..KK.KOOOK.KK.", ".KYYKOYYYOKYYK", "..KK.OYYYO.KK.", "....KOYYYOK...", "......KOK.....", "....K.KYK.K...", "...KYK.K.KYK..", "....K.....K...", ".............."];
 var SNOW = ["......B.......", "....B.B.B.....", ".....BBB......", ".B....B....B..", "..B...B...B...", "...B..B..B....", "BBBBBBBBBBBBB.", "...B..B..B....", "..B...B...B...", ".B....B....B..", ".....BBB......", "....B.B.B.....", "......B.......", ".............."];
@@ -710,7 +710,7 @@ function setPaused(b){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume">▶ Resume</button>' +
-    '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the chick and its basket follow it from above. Tap down there to launch, or wait for the countdown. Taps higher up do nothing.' :
+    '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the chick and her basket follow it from above. Tap down there to launch, or wait for the countdown. Taps higher up do nothing.' :
       'Move the mouse or press <kbd>←</kbd> <kbd>→</kbd> (<kbd>A</kbd> <kbd>D</kbd>) to steer. Click or <kbd>Space</kbd> to launch, or wait for the countdown.') + ' <kbd>P</kbd> pauses.</p>' +
     '<p class="rg-keys">' + (G && G.play ? 'Catch the yarn that is the same color as the dye pot at the top; let the others fall.' : 'Catch the yarn that fits the rule at the top; let the others fall.') + '</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn</label></div>' + keyHTML() +
@@ -740,7 +740,7 @@ function sndBtns(){
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
 function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
-var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Break the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that is the same color as the dye pot."]];
+var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Catch the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that is the same color as the dye pot."]];
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow(), kd = kindOf(), play = kd === "play";
   document.getElementById("pz").hidden = true;
@@ -752,7 +752,7 @@ function panelTitle(){
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
     (play ? '<p class="intro">Each round shows one color in the dye pot at the top. Bounce the seed into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn of the <b>same color</b> in the chick’s basket and <b>let the others fall</b>.</p>' :
-    '<p class="intro">Each round has a rule, like <b>“Break the warm colors.”</b> Bounce the seed into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
+    '<p class="intro">Each round has a rule, like <b>“Catch the warm colors.”</b> Bounce the seed into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn (a letter for each color family)</label>' +
     R.crtOpt(crtOn()) + '</div>' + keyHTML() +
     '<p class="rg-keys">On a phone the game fills the screen: slide your thumb in the <b>lower part</b> to steer (the chick stays above your thumb) and tap there to launch; taps higher up do nothing. Mouse: move to steer, click to launch. Keys: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, <kbd>Space</kbd> to launch, <kbd>P</kbd> to pause. The seed also launches on its own after a countdown.</p>';

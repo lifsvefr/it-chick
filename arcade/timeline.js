@@ -1,7 +1,7 @@
 /* IT CHICK Academy · Which Came First? (Arcade, retro games). A timeline game: signposts along a farm path.
    A row of events is a row of wooden signposts beside a winding path, from older (bottom left) to newer (top right).
    One new event comes at a time: the card at the top shows its label, icon and a one-line hint (its date stays
-   hidden), and the IT Chick carries its signpost along the path. Move the chick (and the dashed "plant here" spot) to
+   hidden), and the IT Chick carries her signpost along the path. Move the chick (and the dashed "plant here" spot) to
    the place where it belongs, between which two signs?, and plant it. Right: it stays with a chime. Wrong: it cracks,
    shows its real date ("1377: before Gutenberg Bible") and moves to the right place; in Time Attack and Endless that
    also costs a heart. A full row clears, and a perfect row (no slips) scores a combo. The time to plant runs down in
@@ -119,7 +119,7 @@ var TUNE = {
    X0 / XW: the gaps as one line, for the thumb strip and the keys (laneX / laneAt); the path draws them as spots. */
 var W = 160, H = 240, HUD = 11, CY = 12, CH = 41, FTOP = 54, STRIP = 218, FY0 = 74, LAND = 124, X0 = 5, XW = 150;
 var MODES = [["normal", "Normal", "No clock, no hearts. A sign in the wrong place shows the real date, then moves to the right spot."],
-  ["timeattack", "Time Attack", "210 seconds for 6 rows, less time for each sign, +2 s for each right one. 3 hearts: a wrong drop costs one. Time left is bonus."],
+  ["timeattack", "Time Attack", "210 seconds for 6 rows, less time for each sign, +2 s for each right one. 3 hearts: a sign in the wrong place costs one. Time left is bonus."],
   ["endless", "Endless", "Rows keep coming, faster each time. 3 hearts; a perfect row gives one back."]];
 var BOARD = {normal: "timeline.normal", timeattack: "timeline.timeattack", endless: "timeline.endless"};
 var RM = R.reduced();
@@ -351,9 +351,9 @@ function nextBlock(){
 function placedText(){ return G.placed.map(function(e, i){ return (i + 1) + ". " + e.t + ", " + e.yl; }).join("; "); }
 function gapText(j){
   var a = G.placed[j - 1], b = G.placed[j];
-  return "Gap " + (j + 1) + " of " + lanes() + ": " + (a && b ? "after " + a.t + " (" + a.yl + "), before " + b.t + " (" + b.yl + ")" : a ? "after " + a.t + " (" + a.yl + "), the newest" : "before " + b.t + " (" + b.yl + "), the oldest") + ".";
+  return "Spot " + (j + 1) + " of " + lanes() + ": " + (a && b ? "after " + a.t + " (" + a.yl + "), before " + b.t + " (" + b.yl + ")" : a ? "after " + a.t + " (" + a.yl + "), the newest" : "before " + b.t + " (" + b.yl + "), the oldest") + ".";
 }
-function announce(){ var e = G.cur; say("New block: " + e.t + ". Hint: " + e.h + ". The row so far: " + placedText() + ". " + gapText(G.lane) + " Use left and right, or a number, then Space to drop."); }
+function announce(){ var e = G.cur; say("New sign: " + e.t + ". Hint: " + e.h + ". The row so far: " + placedText() + ". " + gapText(G.lane) + " Use left and right, or a number, then Space to plant."); }
 var gapSay = 0;
 function setLane(j, quiet){ if (!G || !G.cur) return; var n = lanes(); j = R.clamp(j, 0, n - 1); if (j !== G.lane){ G.lane = j; G.moved = true; if (!quiet){ R.sfx("tick"); clearTimeout(gapSay); gapSay = setTimeout(function(){ if (G && G.cur && G.sub === "live") say(gapText(G.lane)); }, 250); } } G.ax = laneX(j); }
 function toast(t, secs){ G.toast = t; G.toastT = secs || 2.4; say(t); }
@@ -406,7 +406,7 @@ function over(label){
   if (G.sub === "end") return;
   if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = 10 * Math.ceil(G.clock); G.score += tb; G.timeBonus = tb; }
   G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); R.session.off(); R.sfx(label === "ALL CLEAR!" ? "clear" : "lose");
-  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All clear!");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All clear!");
 }
 
 /* ---------- one fixed step (1/120 s) ---------- */
@@ -473,7 +473,7 @@ function startDemo(then){
   G.rows = [{deck: "des", events: G.row.events, marks: {"g-jikji": "anchor"}}];
   G.cur = CORE.BY["g-gute"]; G.sub = "live"; G.fy = FY0 + 22; G.speed = 0; G.lane = 0; G.ax = laneX(0); G.t = 0;
   demo = {t: 0, dropped: false}; setDrop(true); screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the card: an event and a hint. Its date is hidden. 2: the chick carries its sign along the path, from older to newer; move it to the place where it belongs in time. 3: plant it. Press Space to skip.");
+  say("How to play. 1: read the card: an event and a hint. Its date is hidden. 2: the chick carries her sign along the path, from older to newer; move it to the place where it belongs in time. 3: plant it. Press Space to skip.");
 }
 function demoStep(dt){
   var d = demo; d.t += dt; G.t += dt; particles(dt); place(dt); if (G.toastT > 0) G.toastT -= dt;
@@ -635,7 +635,7 @@ function strip(now){
   if (G.sub === "live" && G.cur){
     if (G.k === 0 && G.mode === "normal" && G.drops === 1 && G.t < 5 && !G.moved){
       ht(R.coarse() ? "TAP A SPOT ON THE PATH" : "ARROWS OR MOUSE", mx, y + 8, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw});
-      ht(R.coarse() ? "THEN PRESS DROP" : "SPACE OR CLICK: PLANT", mx, y + 15, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw}); return; }
+      ht(R.coarse() ? "THEN PRESS PLANT" : "SPACE OR CLICK: PLANT", mx, y + 15, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw}); return; }
     var a = G.placed[G.lane - 1], b = G.placed[G.lane];
     ht(a ? CORE.shortYear(a) : "OLDEST", mx - 9, y + 11, {f: a ? "vt" : "silk", sz: a ? 9.4 : 3.6, col: a ? P.gold : P.stone3, al: "right", mw: 21});
     ht("?", mx, y + 11, {f: "vt", sz: 10, col: P.cream, al: "center"});
@@ -720,7 +720,7 @@ function setPaused(b){
   else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Playing."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? 'Tap a spot on the path, press <b>◀ OLDER</b> or <b>NEWER ▶</b>, or slide your thumb in the <b>strip under the screen</b> to move the chick. Then press <b>DROP</b> to plant the sign. Taps on the card do nothing, so you can’t drop by accident.' :
+  return '<p class="rg-keys">' + (R.coarse() ? 'Tap a spot on the path, press <b>◀ OLDER</b> or <b>NEWER ▶</b>, or slide your thumb in the <b>strip under the screen</b> to move the chick. Then press <b>PLANT</b> to plant the sign. Taps on the card do nothing, so you can’t plant by accident.' :
     'Press <kbd>←</kbd> <kbd>→</kbd>, the <b>OLDER</b> / <b>NEWER</b> buttons or <kbd>1</kbd>–<kbd>7</kbd>, or point at the path with the mouse, to move the chick. Press <kbd>Space</kbd>, <kbd>↓</kbd> or click to plant the sign. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
@@ -742,7 +742,7 @@ function tapAt(i){
   if (i.mouse){ if (mouseAt && mouseAt.y >= FTOP && mouseAt.y < STRIP) setLane(nearLane(mouseAt.x, mouseAt.y), true); drop(); return; }
   if (i.key){ drop(); return; }
   if (i.zone && downAt){ var sp = screen.toScreen(downAt.x, downAt.y); if (sp.y >= FTOP && sp.y < STRIP){ aimAt(nearLane(sp.x, sp.y)); return; } if (sp.y >= STRIP) return; }
-  if (!i.zone && performance.now() - nudgeAt > 4000){ nudgeAt = performance.now(); toast("Tap a spot on the path, or use OLDER and NEWER, then press DROP.", 2); }
+  if (!i.zone && performance.now() - nudgeAt > 4000){ nudgeAt = performance.now(); toast("Tap a spot on the path, or use OLDER and NEWER, then press PLANT.", 2); }
 }
 function start(){
   R.unlock();
@@ -791,7 +791,7 @@ function results(){
   var grade = AFX.grade(G.right, judged, 6);
   AFX.sfx(isBest ? "best" : G.wrongs === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? (G.end === "ALL CLEAR!" ? "Every block in the right place. You’re a time traveler!" : "Every block you dropped was right!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+  var line = grade === "S" ? (G.end === "ALL CLEAR!" ? "Every sign in the right place. You’re a time traveler!" : "Every sign you planted was right!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
     first ? "First score saved! Play again to beat it." : isBest ? "New best! History is starting to line up for you." :
     grade === "A" ? "Sharp sense of time! Just a slip or two." : grade === "B" ? "Nice ordering. The dates above fix the tricky ones." : "Good practice. Read the hint, then think: older or newer?";
   /* notes: decks you slipped on first, then the others in the order played; three at most */
@@ -843,7 +843,7 @@ function mount(){
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
     '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Which Came First? game screen. Each new event is read out with the signs on the path so far. Press left and right or a number to pick a spot, Space to plant the sign, P to pause." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="tl-ctl" id="ctl" hidden><button type="button" class="tl-dir" id="older" tabindex="-1" aria-label="Older: move the chick back along the path">◀ OLDER</button><button type="button" class="tl-dir" id="newer" tabindex="-1" aria-label="Newer: move the chick on along the path">NEWER ▶</button></div>' +
-    '<button type="button" class="tl-drop" id="drop" aria-label="Drop" hidden>DROP</button><div class="rg-menu" id="menu" hidden></div></div></div>' +
+    '<button type="button" class="tl-drop" id="drop" aria-label="Plant" hidden>PLANT</button><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
   cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); dropBtn = document.getElementById("drop"); ctl = document.getElementById("ctl");

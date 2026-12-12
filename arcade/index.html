@@ -686,27 +686,64 @@ function picRules(CP, x, W, x0){
 /* the arcade's night screen (Bug Hunt, Which Came First?, Stress Tap as they look now): dark brown with a dotted sky */
 function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#2b1a12"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f"); }
 /* Bug Hunt as it plays now (the garden look, Dec 2026): three code lines on wooden signs over beds of carrots and cabbages,
-   a picket fence and the cream path, the broken line lit gold, a red beetle on its bed and the chick (with her hat) pecking it */
+   a picket fence and the cream path, the broken line lit gold, the red ladybug (the bug) on the path with the chick (with
+   her hat) pecking it, and on a wide card a green leaf beetle too. The beetles are Bug Hunt's own sprites (frame 1 of
+   BEETLE, BPAL and BEETLE_FACE in arcade/bughunt.js; tools/check_bughunt.py keeps the two copies the same). */
+var BUG_BEETLE = {
+  green: [".KK..KKKKK..KK.", ".K.KKFFFFFKK.K.", "...KFWEFWEFK...", "...KPEEFEEPK...", "...KKFFmFFKK...", "..KHHKKKKKSsK..", "KKHHTSSKSSTSsKK", ".KLSTSSKSSTSsK.", "KKLSTSSKSSTSsKK", "..KKsTSKSTsKK..", ".K..KKKKKKK..K."],
+  red:   [".KK..KKKKK..KK.", ".K.KKFFFFFKK.K.", "...KFWEFWEFK...", "...KPEEFEEPK...", "...KKFFmFFKK...", "..KHHKKKKKSsK..", "KKHHSSSKSSSSsKK", ".KLSTTSKSTTSsK.", "KKLSTTSKSTTSsKK", "..KKsSSKSSsKK..", ".K..KKKKKKK..K."]};
+var BUG_BPAL = {
+  green: {S: "#7fb069", s: "#5e9150", L: "#a6d38a", H: "#e8f7d4", T: "#b5dc92", F: "#d8efbc"},
+  red:   {S: "#e05a4a", s: "#b8403a", L: "#f08a76", H: "#ffe0d6", T: "#3b2419", F: "#fff1d6"}};
+var BUG_FACE = {K: "#3b2419", W: "#fffcf0", E: "#3b2419", P: "#f6968c", m: "#b8574a"};
+function bugBeetle(CP, k, X, Y){ var pal = {}, c; for (c in BUG_FACE) pal[c] = BUG_FACE[c]; for (c in BUG_BPAL[k]) pal[c] = BUG_BPAL[k][c]; pgrid(CP, BUG_BEETLE[k], X, Y, pal); }
 function picBug(CP, x, W, x0){
-  var K = CP.C.K, plank = "#dcaa70", hi = "#ebc48f", dk = "#b98450", soil = "#7a4a2a", gold = "#ffd65c";
+  /* Bug Hunt as it plays now (second garden redraw, Dec 2026): three code lines on wooden signs over raised beds (plank
+     frames, dark soil, carrots, radishes and cabbages), a picket fence with a climbing vine and pink flowers, the cream
+     path, the broken line lit gold, the chick (with her hat) pecking the red ladybug (the bug), and on a wide card the tree,
+     a leaf beetle and a roly-poly, bushes, gray stepping stones and the watering can. The bugs are the idle frames of
+     Bug Hunt's own sprites (BUG and BUGPAL in arcade/bughunt.js; tools/check_bughunt.py keeps the copies the same). */
+  var BUGS = {
+    lady: ["......K...K......", ".......KKK.......", "......KhhhK......", ".....KWhhhWK.....", "...K.KKKKKKK.K...", "....KHHDKDRrK....", "...KHHRRKRRRrK...", "...KHDRRKRRDrK...", ".KKKRRRRKRRRrKKK.", "...KRRRDKDRRrK...", "...KrDRRKRRDrK...", "...KKrrRKRrrKK...", "..K..KKKKKKK..K.."],
+    leaf: [".....K.....K.....", "......KKKKK......", "......KhhhK......", ".....KKpppKK.....", "..K..KppppqK..K..", "...KKKKKKKKKKK...", "...KHLSSKSTTsK...", "...KLTTSKSSTsK...", ".KKKSTSSKSSSsKKK.", "...KSSSSKTTSsK...", "...KSSTSKSTSsK...", "...KKsSSKSSsKK...", "..K..KKKKKKK..K.."],
+    roly: ["....K.......K....", ".....KKKKKKK.....", ".....KhhhhhK.....", "....KdhhhhhdK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KLdddddsK....", "...KKLSSSSSsKK...", "....KKdddddKK....", "......KKKKK......"]};
+  var BPAL = {
+    lady: {K: "#3b2419", W: "#fffcf0", h: "#2b1a12", R: "#e05a4a", r: "#b8403a", H: "#ffe0d6", D: "#2b1a12", w: "#f3e9d8", v: "#cdbfa8"},
+    leaf: {K: "#3b2419", h: "#5a3424", p: "#a8603a", q: "#86492c", S: "#df9150", s: "#b8703a", L: "#f2b878", H: "#fbe2c0", T: "#7a4a2a"},
+    roly: {K: "#3b2419", h: "#5f6f84", S: "#93a3b8", s: "#76869c", d: "#6a7a90", L: "#c3cfdc", H: "#e8eef4"}};
+  var K = CP.C.K, plank = "#dcaa70", hi = "#ebc48f", dk = "#b98450", soil = "#7a4a2a", soil2 = "#6b3f22", gold = "#ffd65c", wide = x0 >= 22, i, X;
   lgrass(CP, W);
-  /* the picket fence along the top and the path along the bottom */
-  CP.px(0, 1, W, 1, K); CP.px(0, 2, W, 1, "#b0773f"); for (var f = 1; f < W; f += 6){ CP.px(f, 0, 2, 4, K); CP.px(f + 1, 0, 1, 3, "#c98a4f"); }
+  /* flowers in the grass */
+  for (i = 0; i < W; i += 7){ var fy = 6 + (i * 13) % 24, fc = ["#f6968c", "#fffcf0", "#ffd65c", "#c0a8cc"][(i / 7) % 4]; CP.px(i + 2, fy, 1, 1, fc); CP.px(i + 2, fy + 1, 1, 1, "#4f8a3c"); }
+  /* the path along the bottom */
   CP.px(0, 32, W, 4, "#f0e2c4"); CP.px(0, 32, W, 1, "#dcc59c"); for (var s = 3; s < W; s += 9) CP.px(s, 34, 2, 1, "#cbb48a");
-  /* trees and bushes beside the garden on a wide card */
-  if (x0 >= 22){ CP.tree(x0 - 22, 5); CP.bush(x0 + 66, 12); }
-  /* each line a sign (the broken one, line 2, lit gold) over its bed; the code is drawn by bugCode as a finer image laid over it */
+  /* the picket fence along the top, a vine with pink flowers on its rail */
+  CP.px(0, 1, W, 1, K); CP.px(0, 2, W, 1, "#b0773f"); CP.px(0, 3, W, 1, K);
+  for (X = 1; X < W; X += 4){ CP.px(X, 0, 3, 5, K); CP.px(X + 1, 0, 1, 4, "#d9a066"); }
+  for (X = 0; X < W; X++){ var vy = 2 + Math.round(Math.sin(X / 2.5)); CP.px(X, vy, 1, 1, X % 3 ? "#3f7a46" : "#86c072"); if (X % 9 === 4){ CP.px(X, vy - 1, 1, 1, "#f6968c"); CP.px(X - 1, vy, 1, 1, "#f6968c"); CP.px(X + 1, vy, 1, 1, "#f6968c"); CP.px(X, vy, 1, 1, gold); } }
+  /* on a wide card: the tree on the left, bushes, gray stepping stones and the watering can on the right */
+  if (wide){ CP.tree(x0 - 24, -1);
+    CP.bush(x0 + 73, -1);
+    pgrid(CP, ["...KKK.", "K.KMMMK", ".KKLMMK", "..KMMMK", "..KKKK."], x0 + 65, 7, {K: K, M: "#a9b2bb", L: "#dfe4e8"});
+    [[x0 + 68, 15], [x0 + 74, 19], [x0 + 82, 25], [x0 + 88, 29]].forEach(function(p){ if (p[0] + 6 > W) return; CP.px(p[0] + 1, p[1], 4, 1, K); CP.px(p[0], p[1] + 1, 6, 2, K); CP.px(p[0] + 1, p[1] + 3, 4, 1, K); CP.px(p[0] + 1, p[1] + 1, 4, 2, "#aaada6"); CP.px(p[0] + 1, p[1] + 1, 2, 1, "#d3d5cf"); }); }
+  /* each line a sign (the broken one, line 2, lit gold) over its raised bed; the code is drawn by bugCode as a finer image laid over it */
   var bw = 44, bx = x0;
-  [0, 1, 2].forEach(function(i){ var y = 3 + i * 10, on = i === 1;
-    CP.px(bx, y + 8, bw + 18, 2, soil); for (var c = bx + 2 + i * 3; c < bx + bw + 16; c += 5){ CP.px(c, y + 7, 1, 1, "#4f8a3c"); CP.px(c + 1, y + 8, 1, 1, i % 2 ? "#8cc46b" : "#f28434"); }
+  [0, 1, 2].forEach(function(i){ var y = 3 + i * 10, on = i === 1, r = bx + bw + 18;
+    /* the bed: an outlined plank frame, soil, crops in a row; the sign hides its left part */
+    CP.px(bx, y + 1, r - bx, 9, K); CP.px(bx + 1, y + 2, r - bx - 2, 1, hi); CP.px(bx + 1, y + 3, r - bx - 2, 5, soil); CP.px(bx + 1, y + 3, r - bx - 2, 1, soil2);
+    CP.px(bx + 1, y + 9, r - bx - 2, 1, plank); CP.px(r - 3, y + 2, 2, 8, dk);
+    for (var c = bx + 2 + i * 2, n = 0; c < r - 4; c += 4, n++){ var kind = (n + i) % 3;
+      if (kind === 0){ CP.px(c, y + 6, 1, 1, "#4f8a3c"); CP.px(c - 1, y + 5, 1, 1, "#8cc46b"); CP.px(c + 1, y + 5, 1, 1, "#8cc46b"); CP.px(c, y + 7, 1, 1, "#f28434"); CP.px(c, y + 8, 1, 1, "#f28434"); }
+      else if (kind === 1){ CP.px(c - 1, y + 6, 3, 2, "#5e9e58"); CP.px(c, y + 6, 1, 1, "#9fd07f"); CP.px(c, y + 8, 1, 1, "#4f8a3c"); }
+      else { CP.px(c, y + 5, 1, 2, "#4f8a3c"); CP.px(c, y + 7, 1, 1, "#e0607a"); CP.px(c, y + 8, 1, 1, "#e0607a"); } }
     CP.px(bx, y, bw, 8, on ? gold : K); CP.px(bx + 1, y + 1, bw - 2, 6, plank); CP.px(bx + 1, y + 1, bw - 2, 1, hi); CP.px(bx + 1, y + 6, bw - 2, 1, dk); });
-  /* the beetle on line 2's bed, and a green one on line 3 */
-  if (x0 >= 8) pgrid(CP, [".KKKK.", "KGGKGK", "KGKGGK", ".KKKK.", "K.KK.K"], x0 - 7, 26, {K: K, G: "#7fb069"});
+  /* a leaf beetle and a roly-poly crawling along the path on a wide card */
+  if (wide){ pgrid(CP, BUGS.leaf, x0 - 20, 23, BPAL.leaf); if (W >= x0 + 82) pgrid(CP, BUGS.roly, x0 + 63, 23, BPAL.roly); }
   /* butterflies */
   pgrid(CP, ["P.P", ".K.", "P.P"], bx + 50, 4, {P: "#f6968c", K: K}); pgrid(CP, ["P.P", ".K.", "P.P"], Math.max(1, bx - 6), 24, {P: "#c0a8cc", K: K});
-  /* the chick hopping onto the bed to peck the beetle */
+  /* the chick hopping onto the bed to peck the ladybug */
   worn(x, CP.sprites().happy || CP.sprites().chick, bx + 43, 5);
-  pgrid(CP, ["..K..K..", "...KK...", ".KKKKKK.", "KRRKRRRK", "KRWKRDRK", "KRRKRRRK", ".KKKKKK.", "K.K..K.K"], bx + 54, 25, {K: K, R: "#e05a4a", W: "#fffcf0", D: K});
+  pgrid(CP, BUGS.lady, bx + 45, 23, BPAL.lady);
 }
 /* Which Came First? as it plays now (Dec 2026 signpost look): a farm field under a strip of sky with a cloud and the
    fence, the cream path stepping up from bottom left (older) to top right (newer), two wooden signposts with their years
@@ -740,7 +777,7 @@ function picTime(CP, x, W, x0){
   sign(x0 + 37, 4, "?", 12);
   CP.shadow(x0 + 28, 33, 7, 1); worn(x, CP.sprites().chick, x0 + 18, 13);
 }
-/* Stress Tap: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
+/* Beat Hop: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
    Night, with the fence behind; crates fit their syllables, the letters in the pictures' small pixel font (PF). */
 function picStress(CP, x, W){
   var K = CP.C.K, wood = "#8c5c3e", woodDk = "#6e4630", cream = "#fffcf0", gold = "#ffd65c", gold2 = "#ecaa3e", H = LH;
@@ -864,7 +901,7 @@ function home(){
       learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html#rules", retro:"color", pic:"rules"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug", pic:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
-      learnCard("stress","Stress Tap","stress","REcord or reCORD? Tap the strong syllable as the chick lands on it.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+
+      learnCard("stress","Beat Hop","stress","REcord or reCORD? Find the strong syllable and tap its crate.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+
       learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
@@ -924,7 +961,7 @@ function topicsDlg(then){
   function cnt(tid){ return groups[tid].filter(function(u){ return picked.indexOf(u.id) > -1; }).length; }
   /* units the learner has started (any lesson opened or done): one tap ticks them all, for spaced review */
   var lessonsSt = st.lessons || {}, studied = us.filter(function(u){ return (u.lessons || []).some(function(l){ var s = lessonsSt[l.id]; return s && (s.learn || s.done); }); }).map(function(u){ return u.id; });
-  var body = '<p class="small muted">Lesson games ask questions from the units you tick.</p>'+(studied.length ? '<p><button type="button" class="btn small" data-studied>Tick the '+studied.length+' unit'+(studied.length === 1 ? '' : 's')+' I’ve studied</button></p>' : '')+
+  var body = '<p class="small muted">Lesson games ask questions from the units you check.</p>'+(studied.length ? '<p><button type="button" class="btn small" data-studied>Select the '+studied.length+' unit'+(studied.length === 1 ? '' : 's')+' I’ve studied</button></p>' : '')+
     order.map(function(tid, gi){
       var t = ICA.tracks[tid] || {name:tid, icon:""}, list = groups[tid], open = false;
       return '<div class="tg"><div class="tgh"><button type="button" class="tog" data-tog="'+tid+'" aria-expanded="'+open+'" aria-controls="up-'+tid+'"><svg class="chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ic" aria-hidden="true">'+(t.icon||"")+'</span><span class="tn">'+esc(t.name)+'</span></button>'+
@@ -947,7 +984,7 @@ function topicsDlg(then){
     order.forEach(function(tid){ var c = cnt(tid), n = groups[tid].length, g = d.querySelector('[data-grp="'+tid+'"]');
       d.querySelector('[data-cnt="'+tid+'"]').textContent = c+"/"+n; g.checked = c === n; g.indeterminate = c > 0 && c < n; });
     rememberPick(); var n = pool().length;
-    d.querySelector("#tsum").textContent = n ? n+" question"+(n === 1 ? "" : "s") : "Tick at least one unit";
+    d.querySelector("#tsum").textContent = n ? n+" question"+(n === 1 ? "" : "s") : "Select at least one unit";
     if (then) d.querySelector("#tstart").disabled = !n;
   }
   d.addEventListener("click", function(e){ if (!e.target.closest("[data-studied]")) return; picked = studied.slice(); ICA.$$("[data-unit]", d).forEach(function(cb){ cb.checked = picked.indexOf(cb.getAttribute("data-unit")) > -1; }); sync(); });
@@ -1008,7 +1045,7 @@ var MODES = {
   bug:      {def:"normal", list:[["normal","Normal","No clock. Shoot the line with the bug.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Bugs keep coming. How far can you go?","ENDLESS"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
   timeline: {def:"normal", list:[["normal","Normal","No clock. Drop each event into its place in time.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Rows keep coming. How far can you go?","ENDLESS"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
-  /* Stress Tap (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
+  /* Beat Hop (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
   stress:   {def:"normal", list:[["normal","Normal","No timing, no hearts. Tap the strong crate.","NORMAL"],["timeattack","Time Attack","Tap on the beat. Beat the clock!","TIME ATTACK"],["endless","Endless","On the beat, faster every word. How far can you go?","ENDLESS"]], board:{normal:"stress.normal", timeattack:"stress.timeattack", endless:"stress.endless"}},
   /* Coop Corners (arcade/coop.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.coop for the score plate */
   coop:     {def:"normal", list:[["normal","Normal","No clock. Read, then run to the right corner.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Questions keep coming. How far can you go?","ENDLESS"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
@@ -2023,12 +2060,12 @@ function beat(gm){
 /* ---------- Echo Booth: hear a line, say it back (Pass 28, from the owner's Hero's Proof Speaking Quest) ----------
    Speech check: the browser's speech recognition (ja-JP) where it exists. The mic is never held open while it listens
    (Android Chrome and iPads need it free); a recording takes the mic, then lets it go at once. Without speech
-   recognition: record yourself, compare with the recording (Kinako, the Japanese lesson voice), and tick it yourself. Recordings never leave the device. */
+   recognition: record yourself, compare with the recording (Kinako, the Japanese lesson voice), and mark it yourself. Recordings never leave the device. */
 G2.echo = {name:"Echo Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen", modes:[["show","Words shown"],["hide","Ears only"]], mdef:"show"};
 LNAME.echo = "Echo Booth"; ACC.echo = "a2"; AFX.MUGI.echo = 801;   /* 8 lines × 100 is the most a round can score, plus 1 */
 HOW.echo = ["Listen to a line, then say it back. Copying a voice straight after hearing it (shadowing) trains your ear and your mouth together.",
   "Tap <b>🎤 Say it</b> and speak: Mugi says what she heard and how close it was. Or tap <b>⏺ Record</b> to hear yourself next to the recording.",
-  "<b>Ears only</b> hides the words until you've tried. Your recordings stay on your device; the speech check uses your browser's own speech service.",
+  "<b>Ears only</b> hides the words until you’ve tried. Your recordings stay on your device; the speech check uses your browser’s own speech service.",
   "8 lines a round. First-try matches score most."];
 ART.echo = '<g class="mv"><rect x="40" y="10" width="20" height="32" rx="10" class="A"/><path d="M32 32 a18 18 0 0 0 36 0 M50 50 v10 M40 60 h20" class="S" style="stroke-width:3"/></g><path d="M76 24 q6 8 0 16 M84 18 q12 14 0 28" class="S idle"/><path d="M24 24 q-6 8 0 16 M16 18 q-12 14 0 28" class="S idle"/>';
 var ECHO_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
@@ -2081,7 +2118,7 @@ function echoGame(gm){
     tries = 0; done = false; if (mine) URL.revokeObjectURL(mine); mine = null;
     document.getElementById("pos").textContent = i + 1;
     document.getElementById("eq").textContent = ECHO_SR ? "Listen, then say it back" : "Listen, say it back, then compare";
-    show(false); out(ECHO_SR ? '' : (canRec ? '<p class="small muted">Tap ⏺ Record, say the line, then compare your voice with the recording.</p>' : '<p class="small muted">Say the line out loud after the recording, then tick how it went.</p>' + selfBtns()));
+    show(false); out(ECHO_SR ? '' : (canRec ? '<p class="small muted">Tap ⏺ Record, say the line, then compare your voice with the recording.</p>' : '<p class="small muted">Say the line out loud after the recording, then mark how it went.</p>' + selfBtns()));
     if (!ECHO_SR && !canRec) bindSelf();
     nav(); setTimeout(play, 250);
   }
@@ -2114,7 +2151,7 @@ function echoGame(gm){
     if (best >= .8) return win(tries === 1 ? 100 : 70, '<p><b>Mugi heard it!</b> 🎉</p>' + h + cmpRow());
     react(best >= .55 ? "think" : "oops");
     var kanaOnly = !/[一-龯]/.test(x[0]);   /* the recognizer writes kanji, so a kana-only line can score low on perfect speech */
-    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what it hears in kanji, so lines in kana can look further off than they are. If it matched the recording, tick it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
+    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what she hears in kanji, so lines in kana can look further off than they are. If it matched the recording, mark it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
   }
   function fail(err){
     srFails++; tries++;
@@ -2123,7 +2160,7 @@ function echoGame(gm){
       : err === "audio-capture" || err === "aborted" ? "The microphone was busy. Wait a moment and try again."
       : err === "language-not-supported" ? "This browser can’t check Japanese speech. Use ⏺ Record to compare by ear instead."
       : "Mugi didn’t catch anything. Get closer to the mic and try again.";
-    out('<p>'+msg+'</p>' + (srFails >= 2 && canRec ? '<p class="small muted">You can also record yourself and tick it yourself.</p>' : '')); nav();
+    out('<p>'+msg+'</p>' + (srFails >= 2 && canRec ? '<p class="small muted">You can also record yourself and mark it yourself.</p>' : '')); nav();
   }
   /* recording: take the mic, record, let it go */
   function record(){

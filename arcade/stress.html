@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b2419">
-<title>Stress Tap · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Stress Tap: a retro rhythm game for English word stress. A word comes up as crates, one per syllable; tap the strong one as the chick lands on it. US English.">
+<title>Beat Hop · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Beat Hop: a retro rhythm game for English word stress. A word comes up as crates, one per syllable; find the strong one and tap its crate. US English.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../shared/style.css?v=204">
 <link rel="stylesheet" href="retro.css?v=4">
 <style>
-/* Stress Tap's own bits on top of the retro shell (retro.css): the syllable pads under the screen and the word list on the results */
+/* Beat Hop’s own bits on top of the retro shell (retro.css): the syllable pads under the screen and the word list on the results */
 .st-pads{display:none}
 /* phones held upright: one big wooden pad per syllable in the thumb strip under the screen */
 html.rg-playing .st-pads{display:flex;position:relative;flex:1 1 0;align-self:stretch;min-height:0;max-height:200px;gap:6px;box-sizing:border-box;
@@ -32,6 +32,8 @@ html.rg-playing .st-pads{display:flex;position:relative;flex:1 1 0;align-self:st
 .st-pads button.st{background:#ffd65c;color:#3b2419;border-color:#ecaa3e;box-shadow:inset 0 -6px 0 #ecaa3e,0 4px 0 #1a0f0a}
 .st-pads button.no{border-color:#e0583a;color:#f6968c}
 .st-pads button:focus-visible{outline:3px solid #fffcf0;outline-offset:2px}
+/* narrow phones (320-360 px): a little less room between pads so 5-syllable words keep a readable size (stresstap.js fitPads shrinks the font if they still don’t fit) */
+@media (max-width:360px){html.rg-playing .st-pads{gap:4px;padding-left:max(6px,env(safe-area-inset-left));padding-right:max(6px,env(safe-area-inset-right))}.st-pads button{padding:0 1px;letter-spacing:0}}
 .st-words ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .st-words li{display:grid;grid-template-columns:minmax(0,1fr) auto auto 36px;gap:8px;align-items:center;min-height:36px;border-bottom:1px dashed var(--rg-line)}
 .st-words li:last-child{border-bottom:0}
@@ -52,16 +54,16 @@ html.rg-playing .st-pads{display:flex;position:relative;flex:1 1 0;align-self:st
 <script src="../shared/chickpix.js?v=2"></script>
 <script src="../shared/prizes.js?v=2"></script>
 <script src="retro.js?v=5"></script>
-<script src="../data/arcade-stress.js?v=1"></script>
-<script src="stresstap.js?v=3"></script>
+<script src="../data/arcade-stress.js?v=2"></script>
+<script src="stresstap.js?v=4"></script>
 </head>
 <body>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
-<noscript><p style="padding:16px">Stress Tap needs JavaScript to run.</p></noscript>
+<noscript><p style="padding:16px">Beat Hop needs JavaScript to run.</p></noscript>
 <script>
-/* Stress Tap: a rhythm game for English word stress (arcade/stresstap.js on the retro shell, arcade/retro.js). */
+/* Beat Hop: a rhythm game for English word stress (arcade/stresstap.js on the retro shell, arcade/retro.js). */
 ICA.base = "../";
-ICA.topbar("Stress Tap");
+ICA.topbar("Beat Hop");
 ICA.applySettings && ICA.applySettings();
 StressTap.mount();
 </script>

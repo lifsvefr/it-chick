@@ -824,7 +824,7 @@ function over(label){
   if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = TUNE.pts.timeLeft * Math.ceil(G.clock); G.score += tb; G.timeBonus = tb; }
   hideCard(); setStrip(false); setSigns(null);
   G.end = label; G.sub = "end"; G.t = 0; tune(null); R.session.off(); sfx(label === "ALL CLEAR!" ? "clear" : "over");
-  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All clear!");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All clear!");
 }
 
 /* ---------- movement: grid steps, like Pac-Man. A turn asked for early stays buffered until it can be taken (it is
@@ -1519,7 +1519,7 @@ function setPaused(b){
 function howHTML(){
   var play = kindOf() === "play";
   return '<p class="rg-keys">' + (R.coarse() ? '<b>Swipe</b> on the field, or hold the <b>pad</b> under it, to steer the chick. Taps on the field do nothing' + (play ? '.' : ', so you can’t pick by accident. Tap <b>GO!</b> when you’ve read the question.') :
-    'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (Press a direction early to turn at the next corner. A little late works too!) ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
+    'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (Press a direction early to turn at the next corner. A little late works too!) ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on her own. ') + '<kbd>P</kbd> pauses.') + '</p>';
 }
 function rulesHTML(){
   if (kindOf() === "play") return '<ul class="rg-keys cc-rules">' +

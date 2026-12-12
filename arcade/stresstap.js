@@ -1,4 +1,4 @@
-/* IT CHICK Academy · Stress Tap (Arcade, retro games). A rhythm game for English word stress (US English).
+/* IT CHICK Academy · Beat Hop (Arcade, retro games). A rhythm game for English word stress (US English).
    A word comes up as a row of crates, one crate per syllable (pho · tog · ra · pher), with no mark on the strong one.
    The card says what the word means and whether it's a noun, a verb or an adjective. The beat counts in (1 2 3 4), then
    the IT Chick hops from crate to crate, one syllable per beat. Tap the crate of the STRESSED syllable as the chick
@@ -10,7 +10,7 @@
      Stage 1 two beats (noun / verb pairs, two-syllable words, compound nouns), Stage 2 endings (-tion, -ic, -ical,
      -cian, strong endings like -eer), Stage 3 long words (-ity, -ian, -ogy and -graphy, word families).
    Modes (arcade.modes.stress): Normal (default: no timing, no hearts; the chick hops the beats again and again until
-   you tap a crate), Time Attack (on the beat; 90 seconds of beat time for 18 words, 3 hearts; time left is bonus),
+   you tap a crate), Time Attack (on the beat; 90 seconds on the clock for 18 words, 3 hearts; time left is bonus),
    Endless (on the beat, faster every word; 3 hearts; 5 on-beat answers in a row give one back).
    Boards: arcade.boards["stress.<mode>"]. Tuning: TUNE below. Test: tools/check_stress.py. */
 (function(root){
@@ -112,7 +112,7 @@ var TUNE = {
 };
 var W = 160, H = 240, HUD = 11, CY = 13, CH = 44, WY = 66, DOTY = 92, BY = 152, BH = 26, X0 = 4, XW = 152, GAP = 3, JY = 192, BAR = 219;
 var MODES = [["normal", "Normal", "No timing, no hearts. The chick hops the beats until you tap the strong crate."],
-  ["timeattack", "Time Attack", "Tap on the beat: 18 words, 90 seconds of beat time, 3 hearts. A wrong crate costs a heart. Time left is bonus."],
+  ["timeattack", "Time Attack", "Tap on the beat: 18 words, 90 seconds on the clock, 3 hearts. A wrong crate costs a heart. Time left is bonus."],
   ["endless", "Endless", "On the beat, faster every word. 3 hearts; 5 on-beat answers in a row give one back."]];
 var BOARD = {normal: "stress.normal", timeattack: "stress.timeattack", endless: "stress.endless"};
 var RM = R.reduced();
@@ -256,7 +256,7 @@ function judge(b, kind, d){
     burst(cx, BY, kind === "perfect" ? 18 : 10); popup(cx, BY - 34, "+" + pts, P.gold);
     G.mood = kind === "perfect" || kind === "right" ? "wings" : "happy"; G.moodT = .8;
     var tag = kind === "perfect" ? "Perfect!" : kind === "good" ? "Good!" : kind === "ok" ? "Right crate, " + (d < 0 ? "early." : "late.") : "Right!";
-    say(tag + " " + CORE.marked(w, " ") + ".");
+    say(tag + " " + w.w + ".");
   } else {
     G.misses++; G.streak = 0; G.run = 0; R.sfx("wrong"); if (!RM) G.shake = .25; G.mood = "bonk"; G.moodT = 1.2;
     var rule = CORE.PAT[w.pat].rule;
@@ -278,7 +278,7 @@ function over(label){
   if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = 10 * Math.ceil(G.clock); G.score += tb; G.timeBonus = tb; }
   G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); AFX.duckMusic(1); R.session.off(); R.sfx(label === "ALL CLEAR!" ? "clear" : "lose");
   setPads(true);
-  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All clear!");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All clear!");
 }
 
 /* ---------- one fixed step (1/120 s) ---------- */
@@ -317,7 +317,7 @@ function startDemo(then){
   afterDemo = then; state = "demo"; paused = false; R.play(true); R.unlock(); warmVoice();
   newGame("demo", [{w: CORE.BY["record-v"], stage: 1}]); G.k = 0; G.stage = 1; G.next = CORE.BY["record-v"]; startWord();
   demo = {t: 0, tapped: false}; screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the word and its meaning. Noun or verb? 2: the beat counts in, then the chick hops one syllable a beat. 3: tap the strong syllable as the chick lands on it. Press Space to skip.");
+  say("How to play. 1: read the word and its meaning. Noun or verb? 2: the beat counts in, then the chick hops one syllable a beat. 3: tap the strong syllable as the chick lands on it. Tap first, then hear the word. Press Space to skip.");
 }
 function demoStep(dt){
   var d = demo; d.t += dt; common(dt);
@@ -377,7 +377,7 @@ function card(){
   }
   g.fillStyle = P.ink; g.fillRect(3, y, W - 6, CH); g.fillStyle = P.paper; g.fillRect(4, y + 1, W - 8, CH - 2);
   var w = G.cur || G.next;
-  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("STRESS TAP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong beat!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
+  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("BEAT HOP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong beat!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
   var pos = CORE.POS[w.pos].toUpperCase(), pw = meas(pos) + 6;
   g.fillStyle = w.pos === "v" ? P.teal : w.pos === "adj" ? P.pink : P.gold; g.fillRect(6, y + 4, pw, 11);
   txt(pos, 9, y + 6, P.ink);
@@ -489,8 +489,8 @@ function demoOverlay(){
 function drawTitle(now){
   g.drawImage(SP.floor, 0, 0);
   var t = title.t;
-  R.text(g, "STRESS", W / 2, 14, P.cream, {align: "center", scale: 3, shadow: P.ink});
-  R.text(g, "TAP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
+  R.text(g, "BEAT", W / 2, 14, P.cream, {align: "center", scale: 3, shadow: P.ink});
+  R.text(g, "HOP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
   txt("Find the strong beat!", W / 2, 70, P.stone3, {align: "center"});
   var syl = ["pho", "tog", "ra", "pher"], n = 4, cw = crateW(n), spb = .5, L = 8, b = RM ? 1 : (t / spb) % L - 2;
   for (var i = 0; i < n; i++){ var x = Math.round(crateX(i, n)), cwi = Math.round(crateX(i, n) + cw) - x, on = i === 1 && b >= .9 && b < 2.4, y = BY - (on ? 3 : 0);
@@ -514,6 +514,15 @@ function setPads(clear){
   var w = G.cur, n = w.syl.length, fs = n <= 2 ? 26 : n === 3 ? 22 : n === 4 ? 18 : 15;
   padsEl.style.setProperty("--fs", fs + "px");
   padsEl.innerHTML = w.syl.map(function(s, i){ return '<button type="button" data-pad="' + i + '" aria-label="Syllable ' + (i + 1) + ' of ' + n + ': ' + esc(s) + '">' + esc(s) + '</button>'; }).join("");
+  fitPads(fs);
+}
+/* narrow phones (320-360 px) with 5 syllables (or-gan-i-za-tion): shrink the pad font until every syllable fits, in capitals (the answer shows the strong one in capitals) */
+function fitPads(fs){
+  var bs = [].slice.call(padsEl.children); if (!bs.length || !padsEl.offsetWidth) return;
+  var was = bs.map(function(b){ return b.textContent; });
+  bs.forEach(function(b){ b.textContent = b.textContent.toUpperCase(); });
+  while (fs > 10 && bs.some(function(b){ return b.scrollWidth > b.clientWidth + .5; })){ fs--; padsEl.style.setProperty("--fs", fs + "px"); }
+  bs.forEach(function(b, i){ b.textContent = was[i]; });
 }
 function markPads(){
   if (!padsEl || !G || !G.cur || !G.judge) return;
@@ -549,7 +558,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
-    '<p class="rg-keys">Every word has <b>one strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (<b>RE</b>cord), verbs second (re<b>CORD</b>). Endings help: infor<b>MA</b>tion, fan<b>TAS</b>tic, a<b>BIL</b>ity.</p>' +
+    '<p class="rg-keys">Every word has <b>one strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (<b>RE</b>cord), verbs second (re<b>CORD</b>). Tap first, then hear the word. Endings help: infor<b>MA</b>tion, fan<b>TAS</b>tic, a<b>BIL</b>ity.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice2") + '</div>' +
     '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
 }
@@ -587,7 +596,7 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Every English word has <b>one strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops the crates. <b>Tap the strong one</b>: a <b>RE</b>cord or to re<b>CORD</b>? Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
+    '<p class="intro">Every English word has <b>one strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops the crates. <b>Tap the strong one</b>: a <b>RE</b>cord or to re<b>CORD</b>? Tap first, then hear the word. Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -607,7 +616,7 @@ function results(){
   var judged = G.log.length, acc = judged ? Math.round(100 * G.right / judged) : 0, grade = AFX.grade(G.right, judged, 10);
   AFX.sfx(isBest ? "best" : G.misses === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? (G.mode === "normal" ? "Every strong beat found. Your ears are sharp!" : "Every strong beat, right on time. You've got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+  var line = grade === "S" ? (G.mode === "normal" ? "Every strong beat found. Your ears are sharp!" : "Every strong beat, right on time. You’ve got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
     first ? "First score saved! Play again to beat it." : isBest ? "New best! The beat is getting into your ears." :
     grade === "A" ? "So close to perfect! Check the one or two words below." : grade === "B" ? "Nice work. The patterns below fix the tricky ones." : "Good practice. Look for the clues: noun or verb? Which ending?";
   /* notes: patterns you slipped on first, then the others in the order played; three at most */
@@ -621,14 +630,14 @@ function results(){
       '<span class="st-pos">' + esc(CORE.POS[w.pos]) + '</span><span class="' + (ok ? "ok" : "no") + '">' + KIND[x.kind] + '</span>' +
       (canSpeak() ? '<button type="button" class="st-say" data-say="' + esc(w.id) + '" aria-label="Hear ' + esc(w.w) + ' (' + esc(CORE.POS[w.pos]) + ')">▶</button>' : '') + '</li>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
-  var board = '<div class="rg-board" aria-label="Top five"><h3>STRESS TAP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
+  var board = '<div class="rg-board" aria-label="Top five"><h3>BEAT HOP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
     brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
   var label = G.mode === "endless" ? "ENDLESS · " + judged + " WORDS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
   var beatLine = G.mode === "normal" ? "" : '<br>' + G.perfect + ' perfect · ' + G.good + ' good · ' + G.ok + ' off beat';
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
-  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">STRESS TAP · ' + esc(label) + '</h2>' +
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">BEAT HOP · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
@@ -645,7 +654,7 @@ function confirmQuit(then){
   if (state !== "play" || !G || G.sub === "end"){ then(); return; }
   setPaused(true);
   var d = document.createElement("dialog"); d.className = "rg-dlg"; d.setAttribute("aria-labelledby", "qdt");
-  d.innerHTML = '<h2 id="qdt">Quit Stress Tap?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
+  d.innerHTML = '<h2 id="qdt">Quit Beat Hop?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
   document.body.appendChild(d);
   d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
   d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } else { cv.focus({preventScroll: true}); } });
@@ -655,9 +664,9 @@ function typing(t){ return t && (t.tagName === "INPUT" || t.tagName === "TEXTARE
 
 function mount(){
   app = document.getElementById("app");
-  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">STRESS TAP</span>' +
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">BEAT HOP</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Stress Tap game screen. Each word is read out with its syllables. Press the number of the strong syllable; in Time Attack and Endless press it, or Space, as the chick lands on it. P pauses." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Beat Hop game screen. Each word is read out with its syllables. Press the number of the strong syllable; in Time Attack and Endless press it, or Space, as the chick lands on it. P pauses." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="st-pads" id="pads" role="group" aria-label="Syllables"></div><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
