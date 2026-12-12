@@ -155,7 +155,7 @@ var sure = null, sureT = 0;
 function act(it){
   if (!PZ.owns(it.id)){
     var can = PZ.tickets() >= it.price, s = sure === it.id;
-    return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+it.price+' tickets'+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'BUY? ' : '')+TK+it.price+'</button>';
+    return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+PZ.tk(it.price)+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'BUY? ' : '')+TK+it.price+'</button>';
   }
   if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'PAUSE' : 'PLAY')+'</button>'; }
   var w = PZ.wearing(), on = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
@@ -199,7 +199,7 @@ document.getElementById("app").addEventListener("click", function(e){
   var b;
   if ((b = e.target.closest("[data-buy]"))){
     var id = b.getAttribute("data-buy"), it = PZ.item(id);
-    if (b.getAttribute("aria-disabled") === "true"){ AFX && AFX.sfx("no"); msgFor(it, "You need " + (it.price - PZ.tickets()) + " more tickets."); return; }
+    if (b.getAttribute("aria-disabled") === "true"){ AFX && AFX.sfx("no"); msgFor(it, "You need " + PZ.tk(it.price - PZ.tickets()).replace(" ", " more ") + "."); return; }
     if (sure !== id){ sure = id; clearTimeout(sureT); sureT = setTimeout(function(){ sure = null; paintAll(); }, 3500); AFX && AFX.sfx("tap"); paintAll(); focusBack(id, "buy"); return; }
     sure = null; clearTimeout(sureT);
     if (PZ.buy(id)){ AFX && AFX.sfx("best"); if (it.kind === "music"){ setTimeout(function(){ play(id); focusBack(id, "play"); }, 700); } }   /* a new tune plays after the prize jingle */

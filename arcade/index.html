@@ -143,13 +143,17 @@
 .jbig .hi .mg i,.jbig .hi .yu i{color:inherit}
 /* Play and learn: two to a row, a small screen, title, one line, subject tag and score plate */
 .lc{display:grid;grid-template-rows:auto auto 1fr auto;gap:6px;padding:8px 8px 10px;box-shadow:0 3px 0 var(--hEdge)}
-.lc .art{display:block;height:54px;border:2px solid var(--hEdge);border-radius:4px;overflow:hidden;background:var(--hScr)}
+.lc .art{display:block;height:76px;border:2px solid var(--hEdge);border-radius:4px;overflow:hidden;background:#a9d18e}
 .lc .nm{font-size:13px}
 .lc .sub{font-size:.84em}
 .lc .ft{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .stag{font-family:var(--pixel);font-size:10px;line-height:1.3;padding:2px 6px;color:#3b2419;background:var(--st,#ffd65c)}
 .st-rev{--st:#f6968c}.st-des{--st:#c0a8cc}.st-cod{--st:#a9d18e}.st-his{--st:#ffd65c}.st-eng{--st:#86b9e0}
-.lc .art canvas{display:block;width:100%;height:100%;image-rendering:pixelated;background:#2b1a12}
+/* the Play and learn pictures: ChickPix scenes at 2 screen px a pixel (drawLearn sets the size), like the Just for fun ones */
+.lc .art canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+/* Bug Hunt picture: its three code lines are drawn in a little 5 x 7 pixel font at 1 screen px a pixel, an image laid
+   over the picture (the picture itself is 2 screen px a pixel, too coarse for 13 letters in a line) */
+.lc .art .bcode{position:absolute;top:0;left:0;pointer-events:none;background:no-repeat 0 0;image-rendering:pixelated}
 /* Lesson games and Japanese: compact pixel buttons, three to a row on phones */
 .lb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;text-align:center;padding:8px 4px;border-radius:8px;background:var(--lbc,#ffd65c);color:#3b2419;box-shadow:0 3px 0 var(--hEdge);min-height:44px}
 .lb .nm{font-size:11px;letter-spacing:.02em}
@@ -525,7 +529,7 @@ function card(mode, name, key, sub, c, o){
 }
 function learnCard(mode, name, key, sub, acc, tag, o){
   var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '');
-  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+(o.pic ? '<canvas width="120" height="36" data-pic="'+o.pic+'" aria-hidden="true"></canvas>' : art(o.art || mode))+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
+  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+(o.pic ? '<canvas width="74" height="36" data-pic="'+o.pic+'" data-learn aria-hidden="true"></canvas>' : art(o.art || mode))+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
     '<span class="ft"><span class="stag '+tag[0]+'">'+tag[1]+'</span>'+plate(key, o)+'</span></a>';
 }
 function bigCard(name, kind, sub, href, key, pic){
@@ -615,39 +619,193 @@ function picColor(CP, x){
   /* a yarn ball dropping into the basket, whole and clear of it (1 px a pixel) */
   YN(75, 13, C[0][0]);
 }
+/* Play and learn pictures (Dec 2026): one set with the Just for fun screens, each a little ChickPix scene of its game in
+   the same palette and outline, drawn at 2 screen px a pixel (LS). The canvas is LH art px high and as wide as its card
+   (about 66 px on a 360 px phone, more on wider screens); the scene sits in a 64 px core in the middle (x0) and its
+   background runs on to the edges, so nothing stretches and no sprite is cut off. The chick wears the Prize Counter hat
+   (worn()); every chick stands low enough (y >= 2) for the tallest hat. */
+var LS = 2, LH = 36;
+/* the pictures' small pixel letters: 3 px wide, 6 rows (lowercase: x-height rows 1-4, h rises to row 0, p drops to row 5) */
+var PF = {p:["...","###","#.#","###","#..","#.."], h:["#..","#..","###","#.#","#.#","..."], o:["...","###","#.#","#.#","###","..."],
+  r:["...",".##","#..","#..","#..","..."], a:["...",".##","#.#","#.#",".##","..."], e:["...",".#.","###","#..",".##","..."],
+  T:["###",".#.",".#.",".#.",".#.","..."], O:["###","#.#","#.#","#.#","###","..."], G:["###","#..","#.#","#.#","###","..."],
+  "1":[".#.","##.",".#.",".#.","###","..."], "3":["###","..#",".##","..#","###","..."], "7":["###","..#",".#.",".#.",".#.","..."], "?":["##.","..#",".#.","...",".#.","..."]};
+/* the coop signs' capitals, as the game's (retro.js, 5 x 7) */
+var PF5 = {A:[".###.","#...#","#...#","#####","#...#","#...#","#...#"], B:["####.","#...#","#...#","####.","#...#","#...#","####."]};
+function pglyphs(CP, f, X, Y, col){ f.forEach(function(r, j){ for (var k = 0; k < r.length; k++) if (r[k] === "#") CP.px(X + k, Y + j, 1, 1, col); }); }
+function pword(CP, s, X, Y, col, sh){ for (var i = 0; i < s.length; i++){ var f = PF[s[i]]; if (!f) continue; if (sh) pglyphs(CP, f, X + i * 4, Y + 1, sh); pglyphs(CP, f, X + i * 4, Y, col); } }
+function pwid(s){ return s.length * 4 - 1; }
+function pgrid(CP, rows, X, Y, pal){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var col = pal[r[i]]; if (col) CP.px(X + i, Y + j, 1, 1, col); } }); }
+/* the chick standing with its feet on row Y + 19, its shadow under it */
+function lchick(CP, x, X, Y, spr){ CP.shadow(X + 10, Y + 19, 7, 1); worn(x, spr || CP.sprites().chick, X, Y); }
+function lgrass(CP, W){ for (var X = 0, n = 0; X < W; X += 20, n++){ CP.grass(X, -4, n); CP.grass(X, 16, n + 9); } }
+/* a little hen coop with a lettered sign board, 15 x 16 (coop.js coopAt) */
+function lcoop(CP, X, Y, letter, plate){
+  var K = CP.C.K; function r(a, b, w, h, c){ CP.px(X + a, Y + b, w, h, c); }
+  r(1, 16, 14, 1, "rgba(59,36,25,.25)");
+  for (var i = 0; i < 6; i++){ var w = 5 + 2 * i, a = (15 - w) / 2; r(a, i, w, 1, i === 0 ? K : i % 2 ? CP.C.roof : CP.C.roof2); r(a, i, 1, 1, K); r(a + w - 1, i, 1, 1, K); }
+  r(0, 6, 15, 1, K); r(1, 7, 13, 9, CP.C.wall); r(1, 7, 1, 9, K); r(13, 7, 1, 9, K); r(1, 15, 13, 1, K); r(2, 12, 11, 1, CP.C.wall2);
+  r(5, 13, 5, 2, CP.C.door2); r(6, 12, 3, 1, K); r(5, 13, 1, 2, K); r(9, 13, 1, 2, K); r(6, 14, 3, 1, CP.C.M);
+  r(3, 0, 9, 11, K); r(4, 1, 7, 9, plate); pglyphs(CP, PF5[letter], X + 5, Y + 2, K);
+}
+/* Coop Corners, quiz run: the farm path with the lettered coops (A, the right one, on gold), seeds, the chick, Soba the cat */
+function picQuiz(CP, x, W, x0){
+  lgrass(CP, W);
+  for (var X = 0, n = 0; X < W; X += 20, n++) CP.pathTile(X, 16, n, [false, true, false, true]);
+  lcoop(CP, x0 + 1, 0, "A", "#ffd65c"); lcoop(CP, x0 + 48, 0, "B", CP.C.W);
+  var GR = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GC = {K: "#6b4423", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
+  [x0 + 5, x0 + 38].concat(W > 84 ? [x0 - 9, x0 + 72] : []).forEach(function(X){ CP.px(X + 1, 30, 4, 1, "rgba(59,36,25,.24)"); pgrid(CP, GR, X, 24, GC); });
+  lchick(CP, x, x0 + 17, 15);
+  CP.shadow(x0 + 54, 35, 7, 1); pgrid(CP, PIC_CAT, x0 + 45, 16, PIC_GREY);
+}
+/* Dye Shed, Color rules: the barn wall, a rack of twisted skeins, a yarn ball dropping into the basket the chick holds up,
+   the dye pot on the straw and a color-wheel chip (the rules are about color) on the wall */
+function picRules(CP, x, W, x0){
+  var K = CP.C.K, PL = ["#8a5636", "#7d4c2f", "#93603d", "#835232"], cx = x0 + 32;
+  for (var X = (x0 % 15) - 15, i = 0; X < W; X += 15, i++){ CP.px(X, 0, 15, 31, PL[(i + 4) % 4]); CP.px(X, 0, 1, 31, "#5a341f"); CP.px(X + 5, 6 + (i * 11) % 18, 2, 1, "#5a341f"); }
+  CP.px(0, 31, W, 5, "#e7c76a"); CP.px(0, 31, W, 1, K); for (var s = 0; s < 12; s++) CP.px((s * 29) % W, 33 + s % 2, 3, 1, s % 2 ? "#c9a446" : "#f3dc8e");
+  CP.px(0, 2, W, 1, "#a8744a"); CP.px(0, 3, W, 1, "#6b3f25");
+  var SK = [".KKKKKKK.", "KADADADAK", ".KADADAK.", ".KDADADK.", "KADADADAK", ".KKKKKKK."],
+    C = [["#f28434", "#c85e1c"], ["#86b9e0", "#4f86b8"], ["#a9d18e", "#6d9e52"], ["#f6968c", "#d0645a"], ["#c0a8cc", "#8f73a0"], ["#ffd65c", "#d9a92e"]];
+  for (var k = 0, X = cx - 22; X >= 1; X -= 11, k++) pgrid(CP, SK, X, 4, {K: K, A: C[k % 6][0], D: C[k % 6][1]});
+  for (k = 3, X = cx + 13; X + 10 <= W; X += 11, k++) pgrid(CP, SK, X, 4, {K: K, A: C[k % 6][0], D: C[k % 6][1]});
+  /* the color-wheel chip and the dye pot */
+  var WH = ["..KKK..", ".KOYgK.", "KOOYggK", "KPPKbbK", "KPvvbbK", ".KvvbK.", "..KKK.."];
+  pgrid(CP, WH, x0 + 52, 14, {K: K, O: "#f28434", Y: "#ffd65c", g: "#a9d18e", b: "#86b9e0", v: "#c0a8cc", P: "#f6968c"});
+  CP.shadow(x0 + 10, 31, 6, 1);
+  pgrid(CP, ["..KKKKKKK..", ".KOOOOOOOK.", "KKKKKKKKKKK", ".KssssssssK.", ".KsSsssssK.", ".KsSsssssK.", "..KssssssK..", "...KKKKKK..."], x0 + 4, 24,
+    {K: K, O: "#86b9e0", s: "#6f635d", S: "#a99d95"});
+  CP.px(x0 + 7, 21, 1, 2, "#fffcf0"); CP.px(x0 + 10, 20, 1, 2, "#fffcf0"); CP.px(x0 + 13, 21, 1, 2, "#fffcf0");
+  /* the chick under its basket; a tall hat pushes the basket (and the ball) up so the hat shows */
+  var PZ = window.ICAPrizes, hat = PZ && PZ.hat && PZ.hat(), up = hat ? Math.max(0, hat.rows.length - 4) : 0, by = 10 - up;
+  lchick(CP, x, cx - 10, 15);
+  x.drawImage(CP.yarn("#86b9e0", 10, false, K), cx - 5, Math.max(0, by - 9));
+  CP.px(cx - 11, by, 22, 5, "#b0773f"); for (var w = cx - 9; w < cx + 10; w += 3) CP.px(w, by + 1, 1, 3, "#8a5636"); CP.px(cx - 10, by + 2, 20, 1, "#8a5636");
+  CP.px(cx - 11, by, 22, 1, K); CP.px(cx - 11, by + 4, 22, 1, K); CP.px(cx - 11, by, 1, 5, K); CP.px(cx + 10, by, 1, 5, K);
+}
+/* the arcade's night screen (Bug Hunt, Which Came First?, Stress Tap as they look now): dark brown with a dotted sky */
+function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#2b1a12"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f"); }
+/* Bug Hunt as it plays now: three lines of code in boxes, a pixel bug sitting on the line that breaks (lit rose), the dashed
+   floor, and the chick taking aim at it with a dotted gold line */
+function picBug(CP, x, W, x0){
+  var K = CP.C.K, gold = "#ffd65c", rose = "#e0583a", box = "#6e4630";
+  lnight(CP, W, 30);
+  for (var X = 0; X < W; X += 4) CP.px(X, 33, 2, 1, "#6e4630");
+  /* each line a box (the broken one lit rose); the code in it, print("..."), is drawn by bugCode as a finer image laid over it */
+  var bw = 44, bx = x0;
+  [0, 1, 2].forEach(function(i){ var y = 3 + i * 10, bad = i === 1;
+    CP.px(bx, y, bw, 8, bad ? rose : box); CP.px(bx + 1, y + 1, bw - 2, 6, "#22140e"); });
+  /* the bug, a little green invader on the broken line */
+  pgrid(CP, ["K.....K", ".KGGGK.", "KGKGKGK", "KGGGGGK", ".KGKGK.", "K.K.K.K"], bx + 34, 9, {K: "#22140e", G: "#86c072"});
+  CP.px(bx + 34, 9, 1, 1, "#86c072"); CP.px(bx + 40, 9, 1, 1, "#86c072");
+  /* the aim: dotted gold from the chick's beak to the bug */
+  CP.px(bx + 42, 10, 1, 1, gold); CP.px(bx + 44, 12, 1, 1, gold);
+  CP.shadow(x0 + 56, 33, 7, 1); worn(x, CP.sprites().chick, x0 + 46, 14);
+}
+/* Which Came First? as it plays now: the block still to place (a printing press: the screw's bar, the frame, the platen over a gold sheet; lit gold, with its "?") over the dashed
+   timeline, its dotted drop line, the placed block (a book) with its year, OLDER / NEWER arrows, the chick on the line */
+function picTime(CP, x, W, x0){
+  var K = CP.C.K, cream = "#f6ead2", gold = "#ffd65c", gold2 = "#ecaa3e", night2 = "#22140e";
+  lnight(CP, W, 26);
+  for (var X = 0; X < W; X += 4) CP.px(X, 27, 2, 1, "#a99d95");
+  function block(X, Y, edge, icon, pal){ CP.px(X, Y, 15, 15, edge); CP.px(X + 1, Y + 1, 13, 13, night2); pgrid(CP, icon, X + 3, Y + 3, pal); }
+  var PRESS = ["KKKKKKKKK", "....K....", "..KKKKK..", "..K.K.K..", "..KKKKK..", "..K...K..", ".KYYYYYK.", "KKKKKKKKK", ".K.....K."],
+    BOOK = [".WWW.WWW.", "WcccWcccW", "WcWWWWWcW", "WcccWcccW", "WcWWWWWcW", "WcccWcccW", "WTTTWTTTW", ".WWW.WWW."];
+  /* the placed book, sitting on the line, its year under it */
+  var bx = x0 + 22; block(bx, 12, "#a99d95", BOOK, {W: cream, c: night2, T: "#7cc4c2"}); pword(CP, "1377", bx + 1, 29, cream);
+  /* the block still to place, gold, with its drop line and "?" */
+  block(x0 + 1, 1, gold, PRESS, {K: cream, Y: gold}); pword(CP, "?", x0 + 17, 2, gold);
+  for (var y = 17; y < 27; y += 2) CP.px(x0 + 8, y, 1, 1, gold2);
+  /* the cursor between them: a gold I on the line */
+  CP.px(x0 + 17, 16, 3, 1, gold); CP.px(x0 + 18, 17, 1, 9, gold); CP.px(x0 + 17, 26, 3, 1, gold);
+  /* OLDER and NEWER arrows at the ends of the line */
+  [[1, 1], [W - 4, -1]].forEach(function(a){ for (var i = 0; i < 3; i++) CP.px(a[1] > 0 ? a[0] + i : a[0] + 2 - i, 31 - i, 1, 1 + 2 * i, "#a99d95"); });
+  CP.shadow(x0 + 52, 27, 7, 1); worn(x, CP.sprites().chick, x0 + 42, 8);
+}
 /* Stress Tap: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
-   The canvas is as wide as its screen (36 art px high), so the crates stay centred and nothing stretches. 3 x 5 letters. */
-var PIC_FONT = {p:["###","#.#","###","#..","#.."], h:["#..","#..","###","#.#","#.#"], o:["...","###","#.#","#.#","###"], t:[".#.","###",".#.",".#.",".##"],
-  g:["###","#.#","###","..#","###"], r:["...","###","#..","#..","#.."], a:["...","##.","..#","#.#",".##"], e:["...","###","###","#..","###"],
-  T:["###",".#.",".#.",".#.",".#."], O:["###","#.#","#.#","#.#","###"], G:["###","#..","#.#","#.#","###"]};
-function picStress(CP, x, c){
-  var r = c.getBoundingClientRect(), H = 36, W = r.width && r.height ? Math.max(100, Math.round(H * r.width / r.height)) : 120;
-  if (c.width !== W) c.width = W; c.height = H; CP.use(x);
-  var K = CP.C.K, night = "#2b1a12", dot = "#3f2a1f", wood = "#8c5c3e", woodDk = "#6e4630", cream = "#fffcf0", gold = "#ffd65c", gold2 = "#ecaa3e", SP = CP.sprites();
-  CP.px(0, 0, W, H, night); for (var y = 2; y < 22; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, dot);
+   Night, with the fence behind; crates fit their syllables, the letters in the pictures' small pixel font (PF). */
+function picStress(CP, x, W){
+  var K = CP.C.K, wood = "#8c5c3e", woodDk = "#6e4630", cream = "#fffcf0", gold = "#ffd65c", gold2 = "#ecaa3e", H = LH;
+  lnight(CP, W, 22);
   /* the fence behind, grass and soil under the crates */
-  CP.px(0, 12, W, 2, woodDk); CP.px(0, 19, W, 2, woodDk); for (var p = 3; p < W; p += 16){ CP.px(p, 9, 3, 15, woodDk); CP.px(p + 1, 10, 1, 1, wood); }
-  CP.px(0, 32, W, 2, "#5e9e58"); CP.px(0, 34, W, 1, "#3f7a46"); CP.px(0, 35, W, 1, "#3a2418"); for (var gx = 1; gx < W; gx += 5) CP.px(gx, 31, 1, 1, "#86c072");
-  var syl = ["pho", "TOG", "ra", "pher"], cw = 19, gap = 2, x0 = Math.round((W - (4 * cw + 3 * gap)) / 2), by = 22;
-  function word(s, X, Y, col, sh){ for (var i = 0; i < s.length; i++){ var f = PIC_FONT[s[i]]; for (var j = 0; j < 5; j++) for (var k = 0; k < 3; k++) if (f[j][k] === "#"){ if (sh) CP.px(X + i * 4 + k, Y + j + 1, 1, 1, sh); CP.px(X + i * 4 + k, Y + j, 1, 1, col); } } }
-  syl.forEach(function(s, i){ var X = x0 + i * (cw + gap), on = i === 1, Y = by - (on ? 2 : 0), h = 10 + (on ? 2 : 0);
+  CP.px(0, 12, W, 2, woodDk); CP.px(0, 19, W, 2, woodDk); for (var p = 3; p < W; p += 16){ CP.px(p, 9, 3, 16, woodDk); CP.px(p + 1, 10, 1, 1, wood); }
+  CP.px(0, 33, W, 2, "#5e9e58"); CP.px(0, 35, W, 1, "#3f7a46"); for (var gx = 1; gx < W; gx += 5) CP.px(gx, 32, 1, 1, "#86c072");
+  var syl = ["pho", "TOG", "ra", "pher"], ws = syl.map(function(s, i){ return pwid(s) + (i === 1 ? 6 : 4); }), gap = W >= 70 ? 2 : 1,
+    tot = ws.reduce(function(a, b){ return a + b; }, 0) + 3 * gap, X = Math.floor((W - tot) / 2), by = 24, mid = [];
+  syl.forEach(function(s, i){ var cw = ws[i], on = i === 1, Y = by - (on ? 2 : 0), h = 10 + (on ? 2 : 0);
     CP.px(X, Y, cw, h, on ? gold2 : K); CP.px(X + 1, Y + 1, cw - 2, h - 2, on ? gold : wood); CP.px(X + 2, Y + h - 3, cw - 4, 1, on ? gold2 : woodDk);
-    word(s, X + Math.round((cw - (s.length * 4 - 1)) / 2), Y + 2, on ? K : cream, on ? null : woodDk); });
-  /* the hop from PHO (dotted arc), sparkles on the strong crate, the chick landing on TOG */
-  var cx0 = x0 + cw / 2, cx1 = x0 + cw + gap + cw / 2;
-  for (var t = .15; t < .8; t += .16){ var ax = Math.round(cx0 + (cx1 - cx0) * t), ay = Math.round(by - 4 - 14 * Math.sin(Math.PI * t)); CP.px(ax, ay, 1, 1, gold); }
-  [[-12, 4], [11, 2], [13, 9]].forEach(function(s){ var sx = Math.round(cx1 + s[0]), sy = s[1]; CP.px(sx, sy, 1, 1, gold); CP.px(sx - 1, sy + 1, 3, 1, gold); CP.px(sx, sy + 2, 1, 1, gold); });
-  x.drawImage(SP.wings || SP.chick, Math.round(cx1 - 10), by - 2 - 20);   /* no hat here: the picture has no room above her */
+    pword(CP, s, X + Math.round((cw - pwid(s)) / 2), Y + (on ? 2 : 1), on ? K : cream, on ? null : woodDk);
+    mid.push(X + Math.round(cw / 2)); X += cw + gap; });
+  /* the hop from PHO (dotted arc), sparkles on the strong crate, the chick landing on TOG (low enough for a hat) */
+  for (var t = .15; t < .7; t += .16){ var ax = Math.round(mid[0] + (mid[1] - mid[0]) * t), ay = Math.round(by - 4 - 12 * Math.sin(Math.PI * t)); CP.px(ax, ay, 1, 1, gold); }
+  [[-12, 6], [11, 4], [13, 11]].forEach(function(s){ var sx = mid[1] + s[0], sy = s[1]; CP.px(sx, sy, 1, 1, gold); CP.px(sx - 1, sy + 1, 3, 1, gold); CP.px(sx, sy + 2, 1, 1, gold); });
+  worn(x, CP.sprites().wings, mid[1] - 10, by - 2 - 20);
+}
+/* Chick Code: the green town, a cream path with the chick on it, a tree and a bush, the goal star at the end */
+function picCode(CP, x, W, x0){
+  lgrass(CP, W);
+  for (var X = x0 + 20, n = 0; X < W; X += 20, n++) CP.pathTile(X, 16, n, [false, true, false, n > 0]);
+  CP.tree(x0, 0); CP.bush(x0, 17);
+  CP.goal(x0 + 44, 16, 0);
+  lchick(CP, x, x0 + 22, 14);
+}
+var LPIC = {quiz: picQuiz, rules: picRules, bug: picBug, timeline: picTime, stress: picStress, chick: picCode};
+function drawLearn(CP, c){
+  var bw = (c.parentNode && c.parentNode.clientWidth) || 147, W = Math.max(64, Math.ceil(bw / LS)), x = c.getContext && c.getContext("2d"), f = LPIC[c.getAttribute("data-pic")];
+  if (!x || !f) return;
+  c.width = W; c.height = LH; c.style.width = (W * LS) + "px"; c.style.height = (LH * LS) + "px"; c.style.marginLeft = Math.floor((bw - W * LS) / 2) + "px";
+  CP.use(x); f(CP, x, W, Math.floor((W - 64) / 2));
+  if (c.getAttribute("data-pic") === "bug") bugCode(c, Math.floor((bw - W * LS) / 2) + Math.floor((W - 64) / 2) * LS);
+}
+/* Bug Hunt's code lines over the picture's boxes (box x0, 44 art px wide, rows y 3/13/23, inside 6 art px = 12 screen px
+   high): a hand-made pixel font, 1 screen px a pixel (drawn at the device's whole pixel ratio so it stays sharp), 9 rows:
+   capitals rows 0-6, lowercase rows 2-6, p g y drop to row 8 */
+var BUG_LINES = ["Hi", "Mgui", "Bye"], BF = {
+  p: [".....", ".....", "####.", "#...#", "#...#", "#...#", "####.", "#....", "#...."],
+  r: [".....", ".....", "#.##.", "##..#", "#....", "#....", "#....", ".....", "....."],
+  i: [".#.", "...", "##.", ".#.", ".#.", ".#.", "###", "...", "..."],
+  n: [".....", ".....", "####.", "#...#", "#...#", "#...#", "#...#", ".....", "....."],
+  t: [".#..", ".#..", "####", ".#..", ".#..", ".#..", "..##", "....", "...."],
+  "(": ["..#", ".#.", "#..", "#..", "#..", "#..", "#..", ".#.", "..#"],
+  ")": ["#..", ".#.", "..#", "..#", "..#", "..#", "..#", ".#.", "#.."],
+  '"': ["#.#", "#.#", "...", "...", "...", "...", "...", "...", "..."],
+  H: ["#...#", "#...#", "#...#", "#####", "#...#", "#...#", "#...#", ".....", "....."],
+  M: ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#", ".....", "....."],
+  B: ["####.", "#...#", "#...#", "####.", "#...#", "#...#", "####.", ".....", "....."],
+  g: [".....", ".....", ".####", "#...#", "#...#", "#...#", ".####", "....#", "####."],
+  u: [".....", ".....", "#...#", "#...#", "#...#", "#..##", ".##.#", ".....", "....."],
+  y: [".....", ".....", "#...#", "#...#", "#...#", "#...#", ".####", "....#", "####."],
+  e: [".....", ".....", ".###.", "#...#", "#####", "#....", ".###.", ".....", "....."]};
+function bugCode(c, left){
+  var art = c.parentNode, o = art.querySelector(".bcode"), k = Math.max(1, Math.round(window.devicePixelRatio || 1)), Wd = 80, Hd = LH * LS;
+  if (!o){ o = document.createElement("span"); o.className = "bcode"; o.setAttribute("aria-hidden", "true"); art.appendChild(o); }
+  o.style.width = Wd + "px"; o.style.height = Hd + "px"; o.style.left = (left + 2 * LS) + "px";
+  if (o._k === k) return; o._k = k;
+  var cv = document.createElement("canvas"); cv.width = Wd * k; cv.height = Hd * k;
+  var x = cv.getContext && cv.getContext("2d"); if (!x) return;
+  BUG_LINES.forEach(function(t, n){
+    var s = 'print("' + t + '")', X = 0, Y = (4 + n * 10) * LS + 1, q = 0;
+    for (var i = 0; i < s.length; i++){ var f = BF[s[i]], ch = s[i];
+      if (ch === '"') q++;
+      x.fillStyle = q === 1 || (ch === '"' && q === 2) ? "#ffd65c" : "#f6ead2";
+      f.forEach(function(r, j){ for (var m = 0; m < r.length; m++) if (r[m] === "#") x.fillRect((X + m) * k, (Y + j) * k, k, k); });
+      X += f[0].length + 1; } });
+  o.style.backgroundImage = "url(" + cv.toDataURL() + ")"; o.style.backgroundSize = Wd + "px " + Hd + "px";
 }
 function drawPics(){
   var CP = window.ChickPix; if (!CP) return;
   try {
     var f = document.getElementById("fence"); if (f) drawFence(CP, f);
-    ICA.$$("canvas[data-pic]").forEach(function(c){ var x = c.getContext && c.getContext("2d"); if (!x) return; CP.use(x); ({coop: picCoop, color: picColor, stress: picStress}[c.getAttribute("data-pic")] || picColor)(CP, x, c); });
+    ICA.$$("canvas[data-pic]").forEach(function(c){ var x = c.getContext && c.getContext("2d"); if (!x) return;
+      if (c.hasAttribute("data-learn")) return drawLearn(CP, c);
+      CP.use(x); ({coop: picCoop, color: picColor}[c.getAttribute("data-pic")] || picColor)(CP, x, c); });
   } catch(e){}
 }
-var fenceW = 0;
-window.addEventListener("resize", function(){ var f = document.getElementById("fence"); if (f && window.ChickPix && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(window.ChickPix, f); ICA.$$('canvas[data-pic="stress"]').forEach(function(c){ var x = c.getContext("2d"); window.ChickPix.use(x); picStress(window.ChickPix, x, c); }); } catch(e){} } });
+var fenceW = 0, learnW = 0;
+window.addEventListener("resize", function(){ var CP = window.ChickPix; if (!CP) return;
+  var f = document.getElementById("fence"); if (f && Math.abs(f.clientWidth - fenceW) > 8){ fenceW = f.clientWidth; try { drawFence(CP, f); } catch(e){} }
+  var l = document.querySelector("canvas[data-learn]"), w = l && l.parentNode.clientWidth;
+  if (w && w !== learnW){ learnW = w; try { ICA.$$("canvas[data-learn]").forEach(function(c){ drawLearn(CP, c); }); } catch(e){} } });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
 function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
@@ -684,12 +842,12 @@ function home(){
     '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed", "CATCH", "A color shows in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">YOUR LESSONS</span></div>'+
-    '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop"})+
-      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html#rules", retro:"color"})+
-      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug"})+
-      learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline"})+
+    '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+
+      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html#rules", retro:"color", pic:"rules"})+
+      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug", pic:"bug"})+
+      learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
       learnCard("stress","Stress Tap","stress","REcord or reCORD? Tap the strong syllable as the chick lands on it.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+
-      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade"})+'</div></section>'+
+      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
       card("practice","Practice","practice","10 Qs, no clock","c1")+

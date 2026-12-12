@@ -147,6 +147,8 @@ P.earn = function(key, score, o){
   toast(r); return r;
 };
 P.tickets = function(){ return P.load().tickets; };
+/* "1 ticket", "0 tickets", "7 tickets" (P.tk(n, true) for the capitals of the toast and strip) */
+P.tk = function(n, caps){ var w = n === 1 ? "ticket" : "tickets"; return n + " " + (caps ? w.toUpperCase() : w); };
 
 /* ---------- spending and wearing ---------- */
 P.owns = function(id){ return !!P.load().own[id]; };
@@ -228,7 +230,7 @@ function toast(r){
     if (!el){ el = document.createElement("div"); el.id = "pz-toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite");
       el.style.cssText = "position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);z-index:9999;pointer-events:none;display:flex;align-items:center;gap:8px;padding:7px 12px;background:#2b1a12;color:#ffd65c;border:3px solid #ffd65c;box-shadow:0 3px 0 #3b2419;font:700 13px/1.2 Silkscreen,'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap;transition:opacity .3s";
       document.body.appendChild(el); }
-    el.innerHTML = P.TICKET_SVG.replace('class="pz-tk"', 'width="24" height="16"') + '<span>+' + r.n + ' TICKETS</span>' + (r.daily ? '<span style="color:#7cc4c2">DAILY +' + r.daily + '</span>' : '') + (r.best ? '<span style="color:#a3c79a">BEST +' + r.best + '</span>' : '');
+    el.innerHTML = P.TICKET_SVG.replace('class="pz-tk"', 'width="24" height="16"') + '<span>+' + P.tk(r.n, true) + '</span>' + (r.daily ? '<span style="color:#7cc4c2">DAILY +' + r.daily + '</span>' : '') + (r.best ? '<span style="color:#a3c79a">BEST +' + r.best + '</span>' : '');
     el.style.opacity = "1"; clearTimeout(toast.t); toast.t = setTimeout(function(){ el.style.opacity = "0"; }, 2600);
   } catch(e){}
 }
@@ -244,7 +246,8 @@ P.paintHub = function(){
     var box = a.querySelector("[data-pz-stickers]");
     if (box){ var key = st.wear.stickers.join(","); if (box.getAttribute("data-k") !== key){ box.setAttribute("data-k", key); box.innerHTML = "";
       st.wear.stickers.forEach(function(id){ var c = document.createElement("canvas"); c.width = 22; c.height = 22; c.title = BY[id].name; P.drawItem(c, id); box.appendChild(c); }); } }
-    a.setAttribute("aria-label", "Prize counter: " + st.tickets + " tickets");
+    var lb = a.querySelector(".pz-ht small"); if (lb) lb.textContent = st.tickets === 1 ? "TICKET" : "TICKETS";
+    a.setAttribute("aria-label", "Prize counter: " + P.tk(st.tickets));
   });
 };
 if (root.document){
