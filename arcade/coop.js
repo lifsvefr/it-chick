@@ -334,6 +334,8 @@ var app, cv, scr, screen, g, live, ov, pad, loop, SP = {};
 var G = null, paused = false, state = "title", title = {t: 0};
 var DATA = {items: {}, lessons: {}, asked: {}, busy: 0, got: 0, of: 0};
 
+/* a touch screen: the title says TAP TO START there, PRESS ENTER elsewhere */
+function touchy(){ return R.coarse() || (navigator.maxTouchPoints > 0 && !!(root.matchMedia && root.matchMedia("(hover: none)").matches)); }
 function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.coop = a.coop || {}; return a.coop; }
 function modeOf(){ var m = (store().arcade.modes || {}).coop; return BOARD[m] ? m : "normal"; }
@@ -779,7 +781,7 @@ function hideIn(k){
   G.hide = {k: k, t: TUNE.hideSecs, held: c.dir}; G.hides++;
   c.dir = -1; c.want = -1;
   G.gl.forEach(function(q){ if (q.dead > 0) return; q.home = true; if (q.dir > -1 && !q.boot) q.dir = (q.dir + 2) % 4; });
-  sfx("right", 2); toast("SAFE! ANY ARROW HOPS OUT", 2.5);
+  sfx("right", 2); toast("SAFE! MOVE TO HOP OUT", 2.5);
   say("Safe in the coop! The cats walk home. Press any arrow to hop out, or wait " + TUNE.hideSecs + " seconds.");
 }
 function horiz(d){ return d === 1 || d === 3; }
@@ -822,7 +824,7 @@ function henOut(){
   G.hen = {k: k, x: N.x, y: N.y, dir: o.d, face: o.d === 3 ? -1 : 1, t: TUNE.hen.out, home: false, cat: cat, anim: 0, gave: false, joy: 0};
   if (cat > -1) G.gl[cat].hen = TUNE.hen.out;
   G.hensOut++;
-  if (!G.henSeen){ G.henSeen = true; toast("A HEN! THE CATS LOOK AWAY", 2.5); say("A hen is out! The nearest cat chases her for a while."); }
+  if (!G.henSeen){ G.henSeen = true; toast("A HEN! CATCH HER FOR AN EGG!", 2.5); say("A hen is out! The nearest cat chases her for a while."); }
 }
 function hens(dt){
   if (!G.play || G.field < TUNE.hen.from) return;
@@ -856,7 +858,7 @@ function regrow(dt){
 function scare(){
   sfx("power"); G.power = TUNE.power[G.mode]; G.chain = 0;
   G.gl.forEach(function(q){ if (q.dead) return; q.scared = 1; });   /* every cat naps on the spot (moveGlitches) */
-  toast("YARN! THE CATS NAP", 2.2); say("Yarn! The cats nap for a few seconds. Catch them!");
+  toast("YARN! CATS ARE NAPPING!", 2.2); say("Yarn! The cats nap for a few seconds. Catch them!");
 }
 function glitchTarget(q){
   var c = G.chick, cx = Math.round(c.x), cy = Math.round(c.y);
@@ -1081,7 +1083,7 @@ function nests(now){
 var CW = {straw: "#e9bf55", straw2: "#c9952f", fleck: "#fff0a8", ramp: "#8c5c3e", ramp2: "#c08a5c", rail: "#8c5c3e"};
 function cornerBox(n){ var hd = n.doors.filter(function(o){ return horiz(o.d); })[0], vd = n.doors.filter(function(o){ return !horiz(o.d); })[0];
   return {tx: MX + n.x * T, ty: MY + n.y * T, fh: hd ? (hd.d === 1 ? 1 : -1) : (n.x < G.M.W / 2 ? 1 : -1), fv: vd ? (vd.d === 2 ? 1 : -1) : (n.y < G.M.H / 2 ? 1 : -1)}; }
-function coopCorner(b, hidden){
+function coopCorner(b, hidden, shut){
   var tx = b.tx, ty = b.ty, fh = b.fh, fv = b.fv;
   /* r: a rect in tile-local px (x 0..7 across the tile, toward the row path as x grows) */
   function r(x, y, w, h, c){ g.fillStyle = c; g.fillRect(fh > 0 ? tx + x : tx + T - x - w, ty + y, w, h); }
@@ -1102,15 +1104,21 @@ function coopCorner(b, hidden){
   var gy = fv > 0 ? 7 : 0, out = fv > 0 ? 1 : -1;
   r(1, gy, 7, 1, CW.straw2);
   r(1, fv > 0 ? 6 : -1, 1, 3, CC.K); r(7, fv > 0 ? 6 : -1, 1, 3, CC.K);
-  r(0, fv > 0 ? 8 : -4, 1, 4, CW.rail); r(-1, fv > 0 ? 8 : -4, 1, 4, CC.K);
+  if (!shut){ r(0, fv > 0 ? 8 : -4, 1, 4, CW.rail); r(-1, fv > 0 ? 8 : -4, 1, 4, CC.K); }
   r(2, gy + out, 5, 1, CW.ramp2); r(3, gy + 2 * out, 3, 1, CW.ramp);
   /* the ramp onto the row path */
   r(8, 1, 1, 6, CW.straw); r(8, 4, 2, 1, CW.ramp2); r(8, 5, 3, 1, CW.ramp2); r(8, 6, 3, 1, CW.ramp); r(7, fv > 0 ? 0 : 6, 2, 1, CC.K);
-  if (!hidden) return;
+  if (shut) gateBars(r, fv);
+}
+/* a coop cooling down (G.shut): a wooden gate across the column opening and a bar across the row opening */
+function gateBars(r, fv){
+  var gy = fv > 0 ? 6 : 0;
+  r(1, gy - 1, 7, 4, CC.K); r(1, gy, 7, 2, CW.rail); r(1, gy, 7, 1, CW.ramp2); r(2, gy - 1, 1, 4, CC.K); r(6, gy - 1, 1, 4, CC.K);
+  r(7, 0, 3, 8, CC.K); r(8, 1, 1, 6, CW.rail); r(8, 1, 1, 1, CW.ramp2); r(8, 4, 1, 1, CW.ramp2);
 }
 function playCoops(now){
   G.M.nests.forEach(function(n){ var b = cornerBox(n);
-    coopCorner(b, G.hide && G.hide.k === n.k);
+    coopCorner(b, G.hide && G.hide.k === n.k, G.shut[n.k] > 0);
     if (G.hide && G.hide.k === n.k) hiding(b, now);
   });
 }
@@ -1179,7 +1187,8 @@ function eggIcon(x, y, on){ for (var r = 0; r < EGG.length; r++) for (var c = 0;
 function hud(){
   g.fillStyle = P.night2; g.fillRect(0, 0, W, HUD);
   txt(pad6(G.score), 3, 1, P.gold);
-  if (G.play){ txt("FIELD " + (G.field + 1), W / 2 + 4, 1, P.cream, {align: "center"}); var ne = Math.max(TUNE.lives, G.lives); for (var e = 0; e < ne; e++) eggIcon(W - 9 - (ne - 1 - e) * 8, 1, e < G.lives); return; }
+  if (G.play){ if (G.top === undefined){ var tb = AFX.top(store(), boardOf()); G.top = tb == null ? 0 : tb; }
+    txt("BEST " + AFX.num(Math.max(G.top, G.score)), W / 2 + 4, 1, P.cream, {align: "center"}); var ne = Math.max(TUNE.lives, G.lives); for (var e = 0; e < ne; e++) eggIcon(W - 9 - (ne - 1 - e) * 8, 1, e < G.lives); return; }
   if (G.mode === "timeattack"){ var s = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 4, 1, s <= 10 ? P.orange : P.cream, {align: "center"}); }
   else if (G.k >= 0) txt(G.plan ? "Q" + Math.min(G.k + 1, nQ()) + "/" + nQ() : "Q" + (G.k + 1), W / 2 + 4, 1, P.cream, {align: "center"});
   if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 3 - (max - i) * 7, 1, i < G.lives ? P.pink : P.dot); }
@@ -1271,7 +1280,7 @@ function drawTitle(now){
   txt(play ? "dodge the barn cats!" : "run to the right coop!", W / 2, 180, P.cream, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 6, 194, 20, 32);
   var b = AFX.top(store(), boardOf()); if (b != null) txt("BEST " + AFX.num(b), W / 2 + 6, 200, P.pink, {align: "center"});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2 + 6, 214, P.gold, {align: "center", shadow: P.ink});
+  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, touchy() ? "TAP TO START" : "PRESS ENTER", W / 2 + 6, 214, P.gold, {align: "center", shadow: P.ink});
   var cn = play ? "JUST PLAY" : courseOf() === "mine" ? "QUIZ RUN · YOUR COURSES" : "QUIZ RUN · " + ((ICA.tracks[courseOf()] || {}).name || ""); cn = String(cn).toUpperCase(); while (cn.length > 4 && R.measure(cn, 1) > 124) cn = cn.slice(0, -2) + ".";
   txt(cn, W / 2 + 6, 227, P.stone3, {align: "center"});
 }
@@ -1352,12 +1361,16 @@ function setPaused(b){
 function howHTML(){
   var play = kindOf() === "play";
   return '<p class="rg-keys">' + (R.coarse() ? '<b>Swipe</b> on the field, or hold the <b>pad</b> under it, to steer the chick. Taps on the field do nothing' + (play ? '.' : ', so you can’t pick by accident. Tap <b>GO!</b> when you’ve read the question.') :
-    'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (press a turn early and the chick takes it at the next gap; a little late works too). ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
+    'Steer with <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (Press a direction early to turn at the next corner. A little late works too!) ' + (play ? '' : '<kbd>Space</kbd> = GO! and NEXT. <kbd>1</kbd>–<kbd>4</kbd> walk the chick to coop A–D on its own. ') + '<kbd>P</kbd> pauses.') + '</p>';
 }
 function rulesHTML(){
-  if (kindOf() === "play") return '<p class="rg-keys">No questions: peck every seed to clear the field. Barn cats chase you: one at first, then two, then three (Mochi, Soba and Nori). A cat costs an egg, and you have 3. Each <b>coop</b> is a safe spot on its corner, open to both paths: run in to hide, and the cats give up and walk home. Press an arrow to hop out (left or right onto the row, up or down onto the column), or wait ' + TUNE.hideSecs + ' seconds. A <b>yarn ball</b> makes the cats nap for a few seconds: catch them for bonus points! It grows back after a while. From field 2, a <b>hen</b> pops out now and then, and a cat chases her instead of you. Run into her and she gives you an egg (up to 5)!</p>';
+  if (kindOf() === "play") return '<ul class="rg-keys cc-rules">' +
+    '<li><b>Goal:</b> Peck every seed to clear the field. Watch out for the barn cats (Mochi, Soba, and Nori). Getting caught costs an egg, and you start with ' + TUNE.lives + '.</li>' +
+    '<li><b>Safe coops:</b> Duck into any corner coop to hide. The cats will give up and walk home. Press any arrow to hop back onto the path, or wait ' + TUNE.hideSecs + ' seconds.</li>' +
+    '<li><b>Yarn balls:</b> Grab a yarn ball to make the cats nap for a few seconds. Run into them for bonus points! Yarn balls grow back after a while.</li>' +
+    '<li><b>Bonus hens:</b> From Field ' + (TUNE.hen.from + 1) + ', a hen pops out now and then to distract a cat. Bump into her to get an extra egg (up to ' + TUNE.maxLives + ')!</li></ul>';
   return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> ▲ top left, <b>B</b> ● top right, <b>C</b> ■ bottom left, <b>D</b> ◆ bottom right. Walk into the coop with your answer to lock it in. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
-    (modeOf() === "normal" ? 'In Normal a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs a heart; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs a heart.') + '</p>';
+    (modeOf() === "normal" ? 'In Normal, a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs a heart; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs a heart.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
@@ -1408,7 +1421,7 @@ function panelTitle(){
     document.getElementById("panel").innerHTML = kinds + '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[1][2]) + '</p>' +
       '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(PLAY_BOARD)) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
       '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-      '<p class="intro">Peck every seed in the field while the barn cats chase the IT Chick: <b>Mochi</b> chases, <b>Soba</b> cuts you off, <b>Nori</b> wanders. A <b>yarn ball</b> makes them nap, so you can catch them! Run into a coop from either path and the cats give up and walk home. You hop out after a few seconds (or press an arrow). The first fields are small, with one cat.</p>' +
+      '<p class="intro">Peck every seed while dodging the barn cats: <b>Mochi</b> chases you, <b>Soba</b> tries to cut you off, and <b>Nori</b> wanders around. A <b>yarn ball</b> makes them nap, so you can catch them! Run into a coop from either path and the cats give up and walk home. You hop out after a few seconds (or press an arrow). The first fields are small, with one cat.</p>' +
       '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
     syncStart(); return;
   }
@@ -1421,7 +1434,7 @@ function panelTitle(){
     '<p class="rg-hint" id="crh" aria-live="polite">' + esc(courseHint(cr)) + '</p>' +
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-    '<p class="intro">A question from your lessons, and the field <b>freezes</b> while you read it. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
+    '<p class="intro">Answer a question from your lessons. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optcrt"' + (crtOn() ? " checked" : "") + '> Scanlines</label></div>' + howHTML();
   syncStart();
 }
@@ -1534,7 +1547,9 @@ function blocked(){ return document.querySelector("dialog[open]") || document.ge
 function onKey(e){
   if (e.altKey || e.ctrlKey || e.metaKey || typing(e.target) || blocked()) return;
   var k = e.key;
-  if (state === "title"){ return; }
+  if (state === "title"){
+    if (k === "Enter" || k === " " || k === "Spacebar"){ var fe = document.activeElement; if (fe && fe !== cv && fe.closest && fe.closest("button, a, input, select, textarea, summary, label, [role=button]")) return; start(); e.preventDefault(); }
+    return; }
   if (state !== "play") return;
   if ((k === "p" || k === "P" || k === "Escape") && G && G.sub !== "end"){ setPaused(!paused); e.preventDefault(); return; }
   if (paused) return;
@@ -1593,7 +1608,7 @@ function mount(){
     '<div class="cc-ov" id="ov" hidden><div class="cc-q" id="qs" aria-hidden="true" hidden></div>' +
       [0, 1, 2, 3].map(function(k){ return '<div class="cc-sign s' + k + '" aria-hidden="true" hidden><span class="t"></span></div>'; }).join("") +
       '<div class="cc-card" id="card" role="group" aria-label="Question" hidden></div></div>' +
-    '<div class="cc-pad" aria-hidden="true"><div class="dp">' + ["up", "right", "down", "left"].map(function(n, d){ return '<span class="ar ' + n + '" data-d="' + d + '"></span>'; }).join("") + '<span class="hub"></span></div><span class="lbl">Hold to steer · or swipe the field</span></div>' +
+    '<div class="cc-pad" aria-hidden="true"><div class="dp">' + ["up", "right", "down", "left"].map(function(n, d){ return '<span class="ar ' + n + '" data-d="' + d + '"></span>'; }).join("") + '<span class="hub"></span></div><span class="lbl">Hold to steer · or swipe the maze</span></div>' +
     '<div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
