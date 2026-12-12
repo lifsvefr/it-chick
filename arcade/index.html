@@ -685,42 +685,60 @@ function picRules(CP, x, W, x0){
 }
 /* the arcade's night screen (Bug Hunt, Which Came First?, Stress Tap as they look now): dark brown with a dotted sky */
 function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#2b1a12"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f"); }
-/* Bug Hunt as it plays now: three lines of code in boxes, a pixel bug sitting on the line that breaks (lit rose), the dashed
-   floor, and the chick taking aim at it with a dotted gold line */
+/* Bug Hunt as it plays now (the garden look, Dec 2026): three code lines on wooden signs over beds of carrots and cabbages,
+   a picket fence and the cream path, the broken line lit gold, a red beetle on its bed and the chick (with her hat) pecking it */
 function picBug(CP, x, W, x0){
-  var K = CP.C.K, gold = "#ffd65c", rose = "#e0583a", box = "#6e4630";
-  lnight(CP, W, 30);
-  for (var X = 0; X < W; X += 4) CP.px(X, 33, 2, 1, "#6e4630");
-  /* each line a box (the broken one lit rose); the code in it, print("..."), is drawn by bugCode as a finer image laid over it */
+  var K = CP.C.K, plank = "#dcaa70", hi = "#ebc48f", dk = "#b98450", soil = "#7a4a2a", gold = "#ffd65c";
+  lgrass(CP, W);
+  /* the picket fence along the top and the path along the bottom */
+  CP.px(0, 1, W, 1, K); CP.px(0, 2, W, 1, "#b0773f"); for (var f = 1; f < W; f += 6){ CP.px(f, 0, 2, 4, K); CP.px(f + 1, 0, 1, 3, "#c98a4f"); }
+  CP.px(0, 32, W, 4, "#f0e2c4"); CP.px(0, 32, W, 1, "#dcc59c"); for (var s = 3; s < W; s += 9) CP.px(s, 34, 2, 1, "#cbb48a");
+  /* trees and bushes beside the garden on a wide card */
+  if (x0 >= 22){ CP.tree(x0 - 22, 5); CP.bush(x0 + 66, 12); }
+  /* each line a sign (the broken one, line 2, lit gold) over its bed; the code is drawn by bugCode as a finer image laid over it */
   var bw = 44, bx = x0;
-  [0, 1, 2].forEach(function(i){ var y = 3 + i * 10, bad = i === 1;
-    CP.px(bx, y, bw, 8, bad ? rose : box); CP.px(bx + 1, y + 1, bw - 2, 6, "#22140e"); });
-  /* the bug, a little green invader on the broken line */
-  pgrid(CP, ["K.....K", ".KGGGK.", "KGKGKGK", "KGGGGGK", ".KGKGK.", "K.K.K.K"], bx + 34, 9, {K: "#22140e", G: "#86c072"});
-  CP.px(bx + 34, 9, 1, 1, "#86c072"); CP.px(bx + 40, 9, 1, 1, "#86c072");
-  /* the aim: dotted gold from the chick's beak to the bug */
-  CP.px(bx + 42, 10, 1, 1, gold); CP.px(bx + 44, 12, 1, 1, gold);
-  CP.shadow(x0 + 56, 33, 7, 1); worn(x, CP.sprites().chick, x0 + 46, 14);
+  [0, 1, 2].forEach(function(i){ var y = 3 + i * 10, on = i === 1;
+    CP.px(bx, y + 8, bw + 18, 2, soil); for (var c = bx + 2 + i * 3; c < bx + bw + 16; c += 5){ CP.px(c, y + 7, 1, 1, "#4f8a3c"); CP.px(c + 1, y + 8, 1, 1, i % 2 ? "#8cc46b" : "#f28434"); }
+    CP.px(bx, y, bw, 8, on ? gold : K); CP.px(bx + 1, y + 1, bw - 2, 6, plank); CP.px(bx + 1, y + 1, bw - 2, 1, hi); CP.px(bx + 1, y + 6, bw - 2, 1, dk); });
+  /* the beetle on line 2's bed, and a green one on line 3 */
+  if (x0 >= 8) pgrid(CP, [".KKKK.", "KGGKGK", "KGKGGK", ".KKKK.", "K.KK.K"], x0 - 7, 26, {K: K, G: "#7fb069"});
+  /* butterflies */
+  pgrid(CP, ["P.P", ".K.", "P.P"], bx + 50, 4, {P: "#f6968c", K: K}); pgrid(CP, ["P.P", ".K.", "P.P"], Math.max(1, bx - 6), 24, {P: "#c0a8cc", K: K});
+  /* the chick hopping onto the bed to peck the beetle */
+  worn(x, CP.sprites().happy || CP.sprites().chick, bx + 43, 5);
+  pgrid(CP, ["..K..K..", "...KK...", ".KKKKKK.", "KRRKRRRK", "KRWKRDRK", "KRRKRRRK", ".KKKKKK.", "K.K..K.K"], bx + 54, 25, {K: K, R: "#e05a4a", W: "#fffcf0", D: K});
 }
-/* Which Came First? as it plays now: the block still to place (a printing press: the screw's bar, the frame, the platen over a gold sheet; lit gold, with its "?") over the dashed
-   timeline, its dotted drop line, the placed block (a book) with its year, OLDER / NEWER arrows, the chick on the line */
+/* Which Came First? as it plays now (Dec 2026 signpost look): a farm field under a strip of sky with a cloud and the
+   fence, the cream path stepping up from bottom left (older) to top right (newer), two wooden signposts with their years
+   (868 below, 1969 above) in small pixel digits, the chick between them carrying the new sign ("?") on its post, and a
+   little pond drawn like Chick Code's (round, outlined, with a shine) */
 function picTime(CP, x, W, x0){
-  var K = CP.C.K, cream = "#f6ead2", gold = "#ffd65c", gold2 = "#ecaa3e", night2 = "#22140e";
-  lnight(CP, W, 26);
-  for (var X = 0; X < W; X += 4) CP.px(X, 27, 2, 1, "#a99d95");
-  function block(X, Y, edge, icon, pal){ CP.px(X, Y, 15, 15, edge); CP.px(X + 1, Y + 1, 13, 13, night2); pgrid(CP, icon, X + 3, Y + 3, pal); }
-  var PRESS = ["KKKKKKKKK", "....K....", "..KKKKK..", "..K.K.K..", "..KKKKK..", "..K...K..", ".KYYYYYK.", "KKKKKKKKK", ".K.....K."],
-    BOOK = [".WWW.WWW.", "WcccWcccW", "WcWWWWWcW", "WcccWcccW", "WcWWWWWcW", "WcccWcccW", "WTTTWTTTW", ".WWW.WWW."];
-  /* the placed book, sitting on the line, its year under it */
-  var bx = x0 + 22; block(bx, 12, "#a99d95", BOOK, {W: cream, c: night2, T: "#7cc4c2"}); pword(CP, "1377", bx + 1, 29, cream);
-  /* the block still to place, gold, with its drop line and "?" */
-  block(x0 + 1, 1, gold, PRESS, {K: cream, Y: gold}); pword(CP, "?", x0 + 17, 2, gold);
-  for (var y = 17; y < 27; y += 2) CP.px(x0 + 8, y, 1, 1, gold2);
-  /* the cursor between them: a gold I on the line */
-  CP.px(x0 + 17, 16, 3, 1, gold); CP.px(x0 + 18, 17, 1, 9, gold); CP.px(x0 + 17, 26, 3, 1, gold);
-  /* OLDER and NEWER arrows at the ends of the line */
-  [[1, 1], [W - 4, -1]].forEach(function(a){ for (var i = 0; i < 3; i++) CP.px(a[1] > 0 ? a[0] + i : a[0] + 2 - i, 31 - i, 1, 1 + 2 * i, "#a99d95"); });
-  CP.shadow(x0 + 52, 27, 7, 1); worn(x, CP.sprites().chick, x0 + 42, 8);
+  var C = CP.C, K = C.K, wood = "#c98a4f", woodHi = "#dfa86c", woodSh = "#a8703c", post = "#8a5636";
+  var DG = {"0":["###","#.#","#.#","#.#","###"], "1":[".#.","##.",".#.",".#.","###"], "6":["###","#..","###","#.#","###"], "8":["###","#.#","###","#.#","###"],
+    "9":["###","#.#","###","..#","###"], "?":["##.","..#",".#.","...",".#."]};
+  for (var X = 0, n = 0; X < W; X += 20, n++){ if (n % 3 === 1) CP.flowers(X, 0, n); else CP.grass(X, 0, n); CP.grass(X, 20, n + 9); }
+  CP.px(0, 0, W, 5, "#bfe3f2"); for (X = 0; X < W; X++){ var hy = 3 + Math.round(1.2 * Math.sin(X / 6)); CP.px(X, hy, 1, 9 - hy, "#9ccf7d"); }
+  CP.px(x0 + 6, 1, 6, 1, C.W); CP.px(x0 + 5, 2, 9, 1, C.W); CP.px(x0 + 27, 1, 1, 1, K); CP.px(x0 + 28, 2, 1, 1, K); CP.px(x0 + 29, 1, 1, 1, K);
+  CP.px(0, 6, W, 1, K); CP.px(0, 7, W, 1, "#b0773f"); for (X = (x0 % 8) + 1; X < W; X += 8){ CP.px(X, 5, 2, 5, K); CP.px(X, 6, 1, 3, wood); }
+  /* the path: a band from the left edge, a step up, a band off the right edge */
+  function band(bx, by, bw, bh){ CP.px(bx, by, bw, bh, C.p1); for (var i = bx + 2; i < bx + bw - 1; i += 5) CP.px(i, by + 2 + (i % 3), 2, 1, C.pl); }
+  band(0, 27, x0 + 52, 8); band(x0 + 44, 15, 8, 20); band(x0 + 44, 15, W - x0 - 44, 8);
+  CP.px(0, 26, x0 + 44, 1, C.pd); CP.px(0, 35, x0 + 52, 1, C.pd); CP.px(x0 + 52, 23, W - x0 - 52, 1, C.pd); CP.px(x0 + 52, 23, 1, 13, C.pd);
+  CP.px(x0 + 44, 14, W - x0 - 44, 1, C.pd); CP.px(x0 + 43, 14, 1, 13, C.pd);
+  /* the pond, round and outlined like ChickPix.puddle(), with its shine */
+  CP.blob(x0 + 58, 29, 5, 4, C.wm, K); CP.blob(x0 + 58, 30, 3, 2, C.wd); CP.px(x0 + 55, 28, 3, 1, C.wl); CP.px(x0 + 59, 32, 2, 1, C.wl);
+  /* a signpost: board with soft corners, light top, shaded bottom, its year in pixel digits, post into the path's edge */
+  function sign(bx, by, s, py){ var bw = s.length * 4 + 3, cx = bx + (bw >> 1);
+    CP.px(cx - 1, by + 8, 3, py - by - 8, K); CP.px(cx, by + 8, 1, py - by - 8, post);
+    CP.px(bx + 1, by, bw - 2, 9, K); CP.px(bx, by + 1, bw, 7, K); CP.px(bx + 1, by + 1, bw - 2, 7, wood); CP.px(bx + 2, by + 1, bw - 4, 1, woodHi); CP.px(bx + 1, by + 7, bw - 2, 1, woodSh);
+    for (var i = 0; i < s.length; i++) DG[s[i]].forEach(function(r, j){ for (var m = 0; m < 3; m++) if (r[m] === "#") CP.px(bx + 2 + i * 4 + m, by + 2 + j, 1, 1, s === "?" ? "#8a3a22" : K); });
+    return cx; }
+  sign(x0 + 1, 15, "868", 28);
+  sign(x0 + 47, 2, "1969", 16);
+  /* the chick on the path, the new sign held up on its post beside it */
+  CP.px(x0 + 41, 12, 3, 16, K); CP.px(x0 + 42, 12, 1, 15, post);
+  sign(x0 + 37, 4, "?", 12);
+  CP.shadow(x0 + 28, 33, 7, 1); worn(x, CP.sprites().chick, x0 + 18, 13);
 }
 /* Stress Tap: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
    Night, with the fence behind; crates fit their syllables, the letters in the pictures' small pixel font (PF). */
@@ -787,7 +805,7 @@ function bugCode(c, left){
     var s = 'print("' + t + '")', X = 0, Y = (4 + n * 10) * LS + 1, q = 0;
     for (var i = 0; i < s.length; i++){ var f = BF[s[i]], ch = s[i];
       if (ch === '"') q++;
-      x.fillStyle = q === 1 || (ch === '"' && q === 2) ? "#ffd65c" : "#f6ead2";
+      x.fillStyle = q === 1 || (ch === '"' && q === 2) ? "#8e3512" : "#2a1810";
       f.forEach(function(r, j){ for (var m = 0; m < r.length; m++) if (r[m] === "#") x.fillRect((X + m) * k, (Y + j) * k, k, k); });
       X += f[0].length + 1; } });
   o.style.backgroundImage = "url(" + cv.toDataURL() + ")"; o.style.backgroundSize = Wd + "px " + Hd + "px";

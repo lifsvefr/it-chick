@@ -1,9 +1,15 @@
-/* IT CHICK Academy · Which Came First? (Arcade, retro games). A Tetris-style timeline game.
-   A row of events runs across the bottom, oldest on the left. One event block falls at a time: a short label and a
-   pixel icon, with a one-line hint (its date stays hidden). Steer it over the gap where it belongs, between which two
-   events?, and drop it. Right: it locks in with a chime. Wrong: it cracks, shows its real date ("1377: before
-   Gutenberg Bible") and slides into the right place; in Time Attack and Endless that also costs a heart. A full row
-   clears like a Tetris line, and a perfect row (no slips) scores a combo.
+/* IT CHICK Academy · Which Came First? (Arcade, retro games). A timeline game: signposts along a farm path.
+   A row of events is a row of wooden signposts beside a winding path, from older (bottom left) to newer (top right).
+   One new event comes at a time: the card at the top shows its label, icon and a one-line hint (its date stays
+   hidden), and the IT Chick carries its signpost along the path. Move the chick (and the dashed "plant here" spot) to
+   the place where it belongs, between which two signs?, and plant it. Right: it stays with a chime. Wrong: it cracks,
+   shows its real date ("1377: before Gutenberg Bible") and moves to the right place; in Time Attack and Endless that
+   also costs a heart. A full row clears, and a perfect row (no slips) scores a combo. The time to plant runs down in
+   the bar under the card (the old falling block's clock: same speeds, same speed bonus).
+   Look (owner-approved mockup, Dec 2026, dev/arcade/signpost-art): sky, hills, fence, grass and flowers, a ChickPix
+   pond, the cream path (ChickPix.pathTile); OLDER / NEWER buttons on their own strip under the field. The pixel art
+   is drawn on the 160 x 240 screen; the words on the signs, the card and Mugi's note are drawn sharp on top of it in
+   Silkscreen and VT323 (the text layer, flushText).
    The events live in data/arcade-timeline.js, in six decks tied to courses: Big picture (writing to the web, every
    continent), Design history (Visual Design, Unit 2), How English grew (How English Works), Computing (Digital
    Foundations, Making with Code), World institutions (Social Science Primers, International Studies) and Data and
@@ -26,8 +32,8 @@ var CORE = (function(){
   DECKS.forEach(function(d){ DK[d.id] = d; });
   var DECK_IDS = DECKS.map(function(d){ return d.id; });
   var STAGES = [null,
-    {n: 4, name: "ROWS OF FOUR", text: "Drop each event into its place in time. Dates show once it lands."},
-    {n: 5, name: "ROWS OF FIVE", text: "More gaps now. Use the dates already in the row to decide."},
+    {n: 4, name: "ROWS OF FOUR", text: "Plant each sign in its place on the path. Its date shows once it is in."},
+    {n: 5, name: "ROWS OF FIVE", text: "More spots now. Use the dates on the signs to decide."},
     {n: 6, name: "ROWS OF SIX", text: "The last stage. Before or after? Read the hint, then commit!"}];
   var ROWS_PER_STAGE = 2;
   function shuffle(rng, a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -51,7 +57,7 @@ var CORE = (function(){
   function makeRow(rng, deck, n, stage, avoid){
     var evs = pickRow(rng, deck, n, avoid || []) || pickRow(rng, deck, n, avoid || [], EV.filter(function(e){ return e.d === "big"; }));
     var sorted = evs.slice().sort(function(a, b){ return a.y - b.y; });
-    /* the anchor sits in the middle of the time span more often than at an end, so early drops have two real sides */
+    /* the anchor is in the middle of the time span more often than at an end, so early drops have two real sides */
     var ai = n > 2 ? 1 + Math.floor(rng() * (n - 2)) : 0, anchor = sorted[ai];
     return {deck: deck, n: n, stage: stage, anchor: anchor, queue: shuffle(rng, evs.filter(function(e){ return e !== anchor; })), ids: evs.map(function(e){ return e.id; })};
   }
@@ -108,14 +114,18 @@ var TUNE = {
   okSecs: .9, wrongSecs: 2.4, clearSecs: 2.2, stageSecs: 2.8, readySecs: 1.6, introSecs: 1.1, endSecs: 1.8,
   pts: {right: 100, speed: 100, streak: 25, row: 200, perfect: 300}
 };
-var W = 160, H = 240, HUD = 11, CY = 12, CH = 48, FY0 = 74, ROWY = 148, TS = 18, BAR = 219, X0 = 5, XW = 150, LAND = ROWY - 24;
-var MODES = [["normal", "Normal", "No clock, no hearts. A wrong drop shows the real date, then slides into place."],
-  ["timeattack", "Time Attack", "210 seconds for 6 rows, faster blocks, +2 s for each right drop. 3 hearts: a wrong drop costs one. Time left is bonus."],
+/* the screen: HUD (0-10), the card (CY, CH tall), the field (FTOP to STRIP), the OLDER / NEWER strip (STRIP to H).
+   FY0 and LAND are the old falling block's start and end: the plant clock still runs from FY0 to LAND (same speeds).
+   X0 / XW: the gaps as one line, for the thumb strip and the keys (laneX / laneAt); the path draws them as spots. */
+var W = 160, H = 240, HUD = 11, CY = 12, CH = 41, FTOP = 54, STRIP = 218, FY0 = 74, LAND = 124, X0 = 5, XW = 150;
+var MODES = [["normal", "Normal", "No clock, no hearts. A sign in the wrong place shows the real date, then moves to the right spot."],
+  ["timeattack", "Time Attack", "210 seconds for 6 rows, less time for each sign, +2 s for each right one. 3 hearts: a wrong drop costs one. Time left is bonus."],
   ["endless", "Endless", "Rows keep coming, faster each time. 3 hearts; a perfect row gives one back."]];
 var BOARD = {normal: "timeline.normal", timeattack: "timeline.timeattack", endless: "timeline.endless"};
 var RM = R.reduced();
 
-var app, cv, scr, screen, g, inp, loop, live, thumb, dropBtn, SP = {};
+var app, cv, scr, screen, g, inp, loop, live, thumb, dropBtn, ctl, SP = {};
+var out = null, lo2 = null, g1 = null, g2 = null, mouseAt = null, shk = {x: 0, y: 0};
 var G = null, paused = false, state = "title", demo = null, title = {t: 0}, afterDemo = null;
 
 function store(){ return ICA.load(); }
@@ -135,6 +145,44 @@ function txt(s, x, y, col, o){ return R.text(g, plain(s), x, y, col, o); }
 function meas(s){ return R.measure(plain(s), 1); }
 function wrap(s, w){ return R.wrap(plain(s), w, 1); }
 function fit(s, w){ s = plain(s); if (R.measure(s, 1) <= w) return s; while (s.length > 1 && R.measure(s + "...", 1) > w) s = s.slice(0, -1); return s.replace(/[\s,:]+$/, "") + "..."; }
+
+/* ---------- the text layer: sharp Silkscreen and VT323 over the pixel screen ----------
+   The pixel art is drawn on the small screen (g); words on the signs, the card, Mugi's note and the strip are queued with
+   ht() while it's drawn, then drawn at full resolution on the visible canvas after Retro.Screen copies the pixels up
+   (flushText). Sizes and positions are in screen pixels; y is the middle of the capitals. Widths are measured once a
+   string (at 100 px) and cleared when the web fonts arrive; a word too wide for its board is drawn smaller to fit. */
+var FONT = {silk: '"Silkscreen","JetBrains Mono",ui-monospace,monospace', vt: '"VT323","JetBrains Mono",ui-monospace,monospace'};
+var HT = [], HT2 = [], MQ = null, MW = {}, CAPH = {};
+function mq(){ if (!MQ) MQ = document.createElement("canvas").getContext("2d"); return MQ; }
+function fstr(f, wt, sz){ return (wt || 400) + " " + sz + "px " + FONT[f]; }
+/* width of s at 1 px (the font's own spacing) */
+function twid(s, f, wt){ var k = f + (wt || 400) + "\u0001" + s; if (MW[k] == null){ var q = mq(); q.font = fstr(f, wt, 100); MW[k] = q.measureText(s).width / 100; } return MW[k]; }
+/* the height of the capitals at 1 px, so text can be centered on them whatever font arrived */
+function capH(f, wt){ var k = f + (wt || 400); if (CAPH[k] == null){ var q = mq(), m; q.font = fstr(f, wt, 100); m = q.measureText("H0");
+  CAPH[k] = m.actualBoundingBoxAscent ? m.actualBoundingBoxAscent / 100 : .7; } return CAPH[k]; }
+function fontsArrived(){ MW = {}; CAPH = {}; WT = {}; }
+/* words into lines of at most w screen px */
+var WT = {};
+function wrapT(s, f, wt, sz, w){ var k = s + "\u0001" + f + wt + sz + "\u0001" + w; if (WT[k]) return WT[k];
+  var words = String(s).split(/\s+/), lines = [], cur = "";
+  words.forEach(function(x){ var t = cur ? cur + " " + x : x; if (cur && twid(t, f, wt) * sz > w){ lines.push(cur); cur = x; } else cur = t; });
+  if (cur) lines.push(cur); return (WT[k] = lines); }
+/* the biggest size (from sz down to min) at which text fits w wide, in at most max lines, lines lh = capitals x k apart, in h high */
+function fitBlock(s, f, wt, sz, min, w, h, max, k){
+  for (;; sz -= .2){ var lines = wrapT(s, f, wt, sz, w), lh = capH(f, wt) * sz * k;
+    if (sz <= min || (lines.length <= max && lines.length * lh <= h + lh * .25)) return {lines: lines.slice(0, max), sz: sz, lh: lh}; } }
+/* queue a string: o = {f: "silk" | "vt", wt, sz, col, al: "left" | "center" | "right", mw (max width), top (the second queue, over the overlays)} */
+function ht(s, x, y, o){ if (s == null || s === "") return; (o.top ? HT2 : HT).push({s: String(s), x: x, y: y, o: o}); }
+function flushText(q, list, k, ox, oy){
+  if (!list.length) return;
+  q.save(); q.setTransform(k, 0, 0, k, ox * k, oy * k); q.textBaseline = "alphabetic";
+  for (var i = 0; i < list.length; i++){ var t = list[i], o = t.o, sz = o.sz, w = twid(t.s, o.f, o.wt) * sz;
+    if (o.mw && w > o.mw){ sz *= o.mw / w; }
+    q.font = fstr(o.f, o.wt, sz); q.fillStyle = o.col || P.ink; q.textAlign = o.al || "left";
+    if (o.sh){ q.fillStyle = o.sh; q.fillText(t.s, t.x + sz * .08, t.y + capH(o.f, o.wt) * sz / 2 + sz * .08); q.fillStyle = o.col || P.ink; }
+    q.fillText(t.s, t.x, t.y + capH(o.f, o.wt) * sz / 2); }
+  q.restore(); list.length = 0;
+}
 
 /* ---------- icons: 12 x 12, # cream, + gold, * teal, - pink, o orange, s stone ---------- */
 var ICONS = {
@@ -182,13 +230,71 @@ var ICONS = {
 function sprites(){
   var pal = {"#": P.cream, "+": P.gold, "*": P.teal, "-": P.pink, "o": P.orange, "s": P.stone3};
   for (var k in ICONS) SP["i_" + k] = R.sprite(ICONS[k], pal);
-  var cp = R.sprites(); SP.mugi = cp.mugi; SP.chick = cp.chick; SP.step = cp.step;
-  var c = document.createElement("canvas"); c.width = W; c.height = H; var q = c.getContext("2d");
-  q.fillStyle = P.night; q.fillRect(0, 0, W, H); q.fillStyle = P.dot;
-  for (var y = 3; y < H; y += 9) for (var x = 3 + ((y / 9) % 2) * 5; x < W; x += 10) q.fillRect(x, y, 1, 1);
-  SP.floor = c;
+  var cp = R.sprites(); SP.mugi = cp.mugi; SP.chick = cp.chick; SP.step = cp.step; SP.happy = cp.happy || cp.chick; SP.wings = cp.wings || SP.happy; SP.bonk = cp.bonk || cp.chick;
+  SP.scene = buildScene();
 }
 function icon(e){ return SP["i_" + (e && e.ic)] || SP.i_book; }
+
+/* ---------- the farm path (owner-approved mockup, Dec 2026; dev/arcade/signpost-art) ----------
+   Three rows of path, 20 px tiles (ChickPix.pathTile): the bottom row runs right from the left edge (older), up the
+   right side, left along the middle row, up the left side, and right along the top row off the right edge (newer).
+   Signs stand on the grass above their row, posts in the path's edge; the chick walks on the path under them.
+   TY: each row's top edge. SPAN: where a sign's middle may go in each row, so no board covers a bend of the path, and
+   the corner over the right bend stays clear for the pond. DIST: how many signs go in each row (bottom, middle, top). */
+var TY = [196, 148, 100], SPAN = [[26, 114], [46, 114], [26, 134]];
+var DIST = [[0, 0, 0], [0, 1, 0], [1, 0, 1], [1, 1, 1], [1, 2, 1], [2, 1, 2], [2, 2, 2], [3, 2, 2]];
+var SKY = "#bfe3f2", HILL1 = "#b4dc98", HILL2 = "#9ccf7d", WOOD = "#c98a4f", WOODHI = "#dfa86c", WOODSH = "#a8703c", GRAIN = "#b87b44", POST = "#8a5636", INK = "#2a1810";
+/* the places for k things along the path, oldest first: {x (middle), y (the row's top edge), r (row)} */
+var SLOTS = {};
+function slots(k){ if (SLOTS[k]) return SLOTS[k];
+  var d = DIST[Math.min(k, DIST.length - 1)], out = [];
+  for (var r = 0; r < 3; r++){ var c = d[r], s = SPAN[r];
+    for (var i = 0; i < c; i++){ var f = c === 1 ? .5 : i / (c - 1); out.push({x: r === 1 ? s[1] - f * (s[1] - s[0]) : s[0] + f * (s[1] - s[0]), y: TY[r], r: r}); } }
+  while (out.length < k) out.push(out[out.length - 1]);
+  return (SLOTS[k] = out); }
+function mk(w, h){ var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
+function grid(q, rows, X, Y, pal){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var col = pal[r[i]]; if (col){ q.fillStyle = col; q.fillRect(X + i, Y + j, 1, 1); } } }); }
+/* the still part of the field, drawn once: sky, hills, trees, fence, grass and flowers, the path */
+function buildScene(){
+  var CP = root.ChickPix, c = mk(W, H), q = c.getContext("2d");
+  q.fillStyle = P.night; q.fillRect(0, 0, W, H);
+  if (!CP){ q.fillStyle = "#a9d18e"; q.fillRect(0, FTOP, W, STRIP - FTOP); return c; }
+  var C = CP.C, K = C.K; CP.use(q);
+  for (var y = 60, r = 0; y < STRIP; y += 20, r++) for (var x = 0, i = 0; x < W; x += 20, i++){ if (CP.hash(i + 5, r * 3 + 1) < .22) CP.flowers(x, y, i * 7 + r); else CP.grass(x, y, i * 3 + r * 11); }
+  q.fillStyle = SKY; q.fillRect(0, FTOP, W, 14);
+  for (x = 0; x < W; x++){ var h1 = 59 + Math.round(3 * Math.sin(x / 13 + 1)), h2 = 64 + Math.round(2.5 * Math.sin(x / 8)); q.fillStyle = HILL1; q.fillRect(x, h1, 1, 72 - h1); q.fillStyle = HILL2; q.fillRect(x, h2, 1, 72 - h2); }
+  q.fillStyle = C.g1; q.fillRect(0, 71, W, 2);
+  CP.tree(-3, 53); CP.tree(143, 54);
+  /* the fence along the back of the field */
+  q.fillStyle = K; q.fillRect(0, 66, W, 1); q.fillRect(0, 70, W, 1); q.fillStyle = "#b0773f"; q.fillRect(0, 67, W, 1); q.fillRect(0, 71, W, 1);
+  for (x = 4; x < W; x += 12){ q.fillStyle = K; q.fillRect(x, 64, 3, 10); q.fillStyle = WOOD; q.fillRect(x + 1, 65, 1, 8); }
+  CP.bush(48, 61); CP.bush(104, 62);
+  /* the path: the two bends first, then the rows over them */
+  [[140, 168], [140, 176], [0, 120], [0, 128]].forEach(function(t){ CP.pathTile(t[0], t[1], t[0] + t[1], [true, false, true, false]); });
+  for (i = 0; i < 8; i++){ x = i * 20;
+    CP.pathTile(x, TY[0], i, [i === 7, i < 7, false, true]);
+    CP.pathTile(x, TY[1], i + 9, [i === 0, i < 7, i === 7, i > 0]);
+    CP.pathTile(x, TY[2], i + 19, [false, true, i === 0, i > 0]); }
+  /* faint arrows on the path: the way to newer */
+  [[48, 0, 1], [96, 0, 1], [92, 1, -1], [44, 1, -1], [48, 2, 1], [96, 2, 1]].forEach(function(a){ var ax = a[0], ay = TY[a[1]] + 8;
+    q.fillStyle = C.pe; for (var j = 0; j < 3; j++){ q.fillRect(ax + a[2] * j, ay + j, 1, 1); q.fillRect(ax + a[2] * j, ay + 4 - j, 1, 1); } });
+  return c;
+}
+/* the moving part of the field: the pond (ChickPix.pond, like Chick Code's), drifting clouds, two birds, butterflies */
+var CLOUD = ["..WWWW....", ".WWWWWWW..", "WWWWWWWWWW"], BFLY = [["P.P", ".K.", "P.P"], [".P.", ".K.", ".P."]];
+function sceneLive(now){
+  var CP = root.ChickPix, t = RM ? 0 : now / 1000;
+  g.drawImage(SP.scene, 0, 0);
+  if (CP){ CP.use(g, ["p"]); g.save(); g.translate(140, 124); CP.pond(RM ? 0 : now); g.restore(); }
+  g.save(); g.beginPath(); g.rect(0, FTOP, W, 12); g.clip();
+  [[6, 56, 2.2], [70, 58, 1.6], [124, 55, 2.6]].forEach(function(cl){ var x = Math.round(((cl[0] + t * cl[2]) % (W + 24)) - 12); grid(g, CLOUD, x, cl[1], {W: P.cream}); });
+  [[100, 58], [110, 56]].forEach(function(b, i){ var x = Math.round(((b[0] - t * 3) % (W + 10) + W + 10) % (W + 10) - 5), up = RM || Math.floor(t * 3 + i) % 2;
+    g.fillStyle = P.ink; g.fillRect(x, b[1] + (up ? 0 : 1), 1, 1); g.fillRect(x + 1, b[1] + 1, 1, 1); g.fillRect(x + 2, b[1] + (up ? 0 : 1), 1, 1); });
+  g.restore();
+  [[64, 84, "#f6968c"], [126, 134, "#ffd65c"], [36, 180, "#c0a8cc"]].forEach(function(b, i){
+    var x = Math.round(b[0] + 16 * Math.sin(t * .5 + i * 2.1)), y = Math.round(b[1] + 4 * Math.sin(t * 1.3 + i));
+    grid(g, BFLY[RM ? 0 : Math.floor(t * 6 + i) % 2], x, y, {P: b[2], K: P.ink}); });
+}
 
 /* ---------- pools ---------- */
 var PARTS = [], POPS = [];
@@ -197,6 +303,10 @@ for (var j0 = 0; j0 < 8; j0++) POPS.push({life: 0, x: 0, y: 0, t: "", c: "#fff"}
 function burst(x, y, n){ if (RM) return; var cols = [P.gold, P.teal, P.sage, P.cream, P.orange];
   for (var k = 0, m = 0; k < PARTS.length && m < n; k++){ var p = PARTS[k]; if (p.life > 0) continue; m++;
     var a = Math.random() * Math.PI * 2, v = 20 + Math.random() * 45; p.life = .5 + Math.random() * .35; p.x = x + (Math.random() - .5) * 20; p.y = y; p.vx = Math.cos(a) * v; p.vy = Math.sin(a) * v - 25; p.c = cols[k % 5]; } }
+/* the little puff of dust when a sign is planted */
+function dust(x, y){ if (RM) return; var cols = ["#e9d6ae", "#dcc59c", "#c4a77c", P.cream];
+  for (var k = 0, m = 0; k < PARTS.length && m < 10; k++){ var p = PARTS[k]; if (p.life > 0) continue; m++;
+    var s = m % 2 ? 1 : -1; p.life = .3 + Math.random() * .25; p.x = x + s * (2 + Math.random() * 3); p.y = y - Math.random() * 2; p.vx = s * (14 + Math.random() * 22); p.vy = -10 - Math.random() * 16; p.c = cols[k % 4]; } }
 function popup(x, y, t, col){ for (var k = 0; k < POPS.length; k++){ var p = POPS[k]; if (p.life > 0) continue; p.life = 1; p.x = x; p.y = y; p.t = t; p.c = col || P.gold; return; } }
 
 /* ---------- a game ---------- */
@@ -205,8 +315,8 @@ function newGame(mode, plan){
   G = {mode: mode, deck: deck, rng: rng, plan: plan || (mode === "endless" ? null : CORE.standard(rng, deck, cfg().recent || [])), recent: (cfg().recent || []).slice(0, 60), bag: [],
     k: -1, row: null, stage: 0, placed: [], cur: null, fy: FY0, speed: 0, lane: 0, ax: W / 2, keyT: 0, keyD: 0, t: 0, sub: "ready",
     lives: TUNE.lives, clock: TUNE.clock, score: 0, streak: 0, combo: 0, right: 0, drops: 0, wrongs: 0, perfect: 0, rowsDone: 0,
-    log: [], rows: [], judge: null, toast: null, toastT: 0, shake: 0, end: "", tx: [], endAfter: false, timeBonus: 0};
-  say("Get ready!");
+    log: [], rows: [], judge: null, toast: null, toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0};
+  POS = {}; say("Get ready!");
 }
 function rowLabel(){ return G.mode === "endless" ? "ROW " + (G.k + 1) : "ROW " + G.stage + "-" + (G.k % CORE.ROWS_PER_STAGE + 1); }
 function nextRow(){
@@ -217,7 +327,7 @@ function nextRow(){
   r.ids.forEach(function(id){ G.recent.unshift(id); }); G.recent = G.recent.slice(0, 60);
   var newStage = r.stage !== G.stage && (G.mode !== "endless" || G.k < 6);
   G.stage = r.stage; G.row = {deck: r.deck, n: r.n, queue: r.queue.slice(), wrong: 0, events: [r.anchor].concat(r.queue)};
-  G.placed = [r.anchor]; G.tx = []; G.cur = null; G.judge = null;
+  G.placed = [r.anchor]; G.cur = null; G.judge = null; POS = {chick: POS.chick};
   G.rows.push({deck: r.deck, events: G.row.events, marks: {}});
   G.rows[G.rows.length - 1].marks[r.anchor.id] = "anchor";
   G.sub = newStage ? "stage" : "intro"; G.t = 0;
@@ -252,6 +362,8 @@ function drop(){
   if (!G || G.sub !== "live" || !G.cur) return;
   var e = G.cur, c = CORE.slot(G.placed, e), j = G.lane, ok = j === c, frac = Math.max(0, 1 - (G.fy - FY0) / (LAND - FY0));
   G.judge = {e: e, j: j, c: c, ok: ok, x: laneX(j), from: G.fy};
+  /* the sign goes in where the chick stands: a thud and a puff of dust */
+  var at = POS.chick || slots(lanes())[j]; POS[e.id] = {x: at.x, y: at.y}; dust(at.x, at.y + 4);
   G.log.push({id: e.id, ok: ok, row: G.rows.length - 1, late: j > c});
   G.rows[G.rows.length - 1].marks[e.id] = ok ? "ok" : (j > c ? "late" : "early");
   if (ok){
@@ -259,7 +371,7 @@ function drop(){
     var pts = TUNE.pts.right + Math.round(TUNE.pts.speed * frac) + TUNE.pts.streak * Math.min(6, G.streak - 1);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
     if (G.mode === "timeattack") G.clock += TUNE.rightSecs;
-    G.score += pts; R.sfx("pop", Math.min(10, G.streak - 1)); chime(); popup(laneX(j), ROWY - 12, "+" + pts, P.gold); burst(laneX(j), ROWY, 14);
+    G.score += pts; R.sfx("pop", Math.min(10, G.streak - 1)); chime(); popup(at.x, at.y - 34, "+" + pts, P.gold); burst(at.x, at.y - 14, 14);
     say("Right! " + e.t + ": " + e.yl + ".");
   } else {
     G.wrongs++; G.streak = 0; G.row.wrong++; R.sfx("wrong"); if (!RM) G.shake = .25;
@@ -286,7 +398,7 @@ function rowClear(){
   G.score += bonus; G.clearBonus = bonus; G.clearPerfect = perfect;
   var lastOfStage = G.plan && (G.k % CORE.ROWS_PER_STAGE === CORE.ROWS_PER_STAGE - 1);
   G.clearText = G.plan && G.k === G.plan.length - 1 ? "ALL CLEAR!" : lastOfStage ? "STAGE CLEAR!" : "ROW CLEAR!";
-  R.sfx("clear"); burst(W / 2, ROWY, 30);
+  R.sfx("clear"); burst(W / 2, TY[1], 30);
   say(G.clearText.replace("!", "") + (perfect ? ". Perfect row, combo " + G.combo : "") + ". Plus " + bonus + ". In order: " + placedText() + ".");
   G.sub = "rowclear"; G.t = 0;
 }
@@ -303,7 +415,7 @@ function step(dt){
   if (state === "demo"){ demoStep(dt); return; }
   if (state !== "play" || paused || !G) return;
   G.t += dt; if (G.shake > 0) G.shake -= dt; if (G.toastT > 0) G.toastT -= dt;
-  particles(dt); steer(dt); slide(dt);
+  particles(dt); steer(dt); place(dt);
   var sub = G.sub;
   if (sub === "ready"){ if (G.t > TUNE.readySecs) nextRow(); return; }
   if (sub === "stage"){ if (G.t > TUNE.stageSecs){ G.sub = "intro"; G.t = 0; say(rowLabel() + ": " + CORE.DK[G.row.deck].name + ". It starts with " + G.placed[0].t + ", " + G.placed[0].yl + "."); } return; }
@@ -326,18 +438,33 @@ function steer(dt){
   var d = inp.take();
   if (inp.left || inp.right) return;   /* the arrow keys step one gap each press (see keyGap) */
   if (d){ G.ax = R.clamp(G.ax + d, X0, X0 + XW - 1); var l = laneAt(G.ax); if (l !== G.lane){ var keep = G.ax; setLane(l); G.ax = keep; } }
-  else if (inp.aimX != null){ var m = laneAt(inp.aimX); if (m !== G.lane) setLane(m, true); }
+  else if (mouseAt && mouseAt.y >= FTOP && mouseAt.y < STRIP){ var m = nearLane(mouseAt.x, mouseAt.y); if (m !== G.lane) setLane(m, true); }
 }
-/* tiles glide to their places (at once with reduced motion) */
-function slide(dt){
-  var n = G.placed.length, L = n + 1, k = RM ? 1 : Math.min(1, dt * 14);
-  for (var i = 0; i < n; i++){ var tx = X0 + (i + 1) * XW / L; if (G.sub === "rowclear" || !G.cur && !G.judge) tx = X0 + (i + .5) * XW / n; if (G.tx[i] == null) G.tx[i] = tx; G.tx[i] += (tx - G.tx[i]) * k; }
-  G.tx.length = n;
-  if (G.judge){ var J = G.judge, tgt = !J.ok && G.t > 1.2 ? laneX(J.c) : laneX(J.j); J.x += (tgt - J.x) * (RM ? 1 : Math.min(1, dt * 8)); }
+/* the signs and the chick move to their places along the path (at once with reduced motion).
+   items(): what stands on the path, oldest first: the signs, with the chick carrying the new one in the gap it's at,
+   or the sign just planted (it moves to the right place after a slip). POS: where each one is drawn now. */
+var POS = {};
+function items(){
+  var L = G.placed.map(function(e){ return {k: e.id, e: e, t: "sign"}; });
+  if (G.judge){ var J = G.judge; L.splice(!J.ok && G.t > 1.2 ? J.c : J.j, 0, {k: J.e.id, e: J.e, t: "judge"}); }
+  else if (G.cur && (G.sub === "live" || state === "demo")) L.splice(Math.min(G.lane, G.placed.length), 0, {k: "chick", e: G.cur, t: "carry"});
+  return L;
 }
+function place(dt){
+  var L = items(), S = slots(L.length), k = RM ? 1 : Math.min(1, dt * 9), chickTo = null;
+  L.forEach(function(it, i){ var s = S[i], p = POS[it.k]; if (!p) p = POS[it.k] = {x: s.x, y: s.y};
+    p.x += (s.x - p.x) * k; p.y += (s.y - p.y) * k; if (it.t !== "sign") chickTo = p; });
+  var C = POS.chick || (POS.chick = {x: 12, y: TY[0]});
+  /* after planting, the chick steps aside, to the right of the sign's post */
+  if (chickTo && chickTo !== C){ C.x += (chickTo.x + 12 - C.x) * k; C.y += (chickTo.y - C.y) * k; }
+}
+/* the gap whose spot is nearest a point on the screen (a tap, the mouse) */
+function nearLane(x, y){ var n = lanes(), S = slots(n), best = 0, bd = 1e9;
+  for (var j = 0; j < n; j++){ var dx = S[j].x - x, dy = (S[j].y - 4 - y) * 1.3, d = dx * dx + dy * dy; if (d < bd){ bd = d; best = j; } }
+  return best; }
 function aimAt(j){ if (!G || G.sub !== "live") return; setLane(j); }
 
-/* ---------- the how-to demo (13 s): Mugi plays one block ---------- */
+/* ---------- the how-to demo (13 s): Mugi plays one sign ---------- */
 var DEMO_T = 13;
 function startDemo(then){
   afterDemo = then; state = "demo"; paused = false; R.play(true); R.unlock();
@@ -346,10 +473,10 @@ function startDemo(then){
   G.rows = [{deck: "des", events: G.row.events, marks: {"g-jikji": "anchor"}}];
   G.cur = CORE.BY["g-gute"]; G.sub = "live"; G.fy = FY0 + 22; G.speed = 0; G.lane = 0; G.ax = laneX(0); G.t = 0;
   demo = {t: 0, dropped: false}; setDrop(true); screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the falling block: an event and a hint. Its date is hidden. 2: steer it over the gap where it belongs in time; older is left, newer is right. 3: drop it. Press Space to skip.");
+  say("How to play. 1: read the card: an event and a hint. Its date is hidden. 2: the chick carries its sign along the path, from older to newer; move it to the place where it belongs in time. 3: plant it. Press Space to skip.");
 }
 function demoStep(dt){
-  var d = demo; d.t += dt; G.t += dt; particles(dt); slide(dt); if (G.toastT > 0) G.toastT -= dt;
+  var d = demo; d.t += dt; G.t += dt; particles(dt); place(dt); if (G.toastT > 0) G.toastT -= dt;
   if (d.t > 5 && d.t < 6 && G.lane !== 1){ G.lane = 1; G.ax = laneX(1); R.sfx("tick"); }
   if (d.t > 7.4 && !d.dropped){ d.dropped = true; G.drops = 1; drop(); }
   if (G.sub === "judge" && G.t > TUNE.okSecs + .4){ G.placed.splice(G.judge.c, 0, G.judge.e); G.cur = null; G.judge = null; G.sub = "done"; }
@@ -358,35 +485,48 @@ function demoStep(dt){
 function endDemo(){ if (state !== "demo") return; cfg().seen = true; ICA.save(); demo = null; var t = afterDemo; afterDemo = null; if (t) t(); else toTitle(); }
 function demoCaption(){
   var t = demo.t;
-  return t < 5 ? ["1. READ THE BLOCK", "An event and a hint. Its date is a secret!"] :
-    t < 7.4 ? ["2. PICK A GAP", "Older on the left, newer on the right. After Jikji (1377)?"] :
-    t < 10.2 ? ["3. DROP IT!", "Right: it locks in and shows its date."] :
-    ["YOUR TURN!", "Wrong drops show the real date. Fill a row to clear it!"];
+  return t < 5 ? ["1. READ THE CARD", "An event and a hint. Its date is a secret!"] :
+    t < 7.4 ? ["2. PICK A SPOT", "The path runs from older to newer. After Jikji (1377)?"] :
+    t < 10.2 ? ["3. PLANT IT!", "Right: the sign stays and shows its date."] :
+    ["YOUR TURN!", "A wrong spot shows the real date. Fill a row to clear it!"];
 }
 
-/* ---------- drawing ---------- */
+/* ---------- drawing ----------
+   Three layers: the pixel screen (g1: field, signs, chick, HUD, card, strip), the sharp words over it (HT), then a
+   clear pixel layer for what goes over everything (g2: sparks, banners, the how-to note, pause) and its words (HT2). */
 function draw(now){
-  if (state === "title"){ drawTitle(now); return; }
+  g = g1;
+  if (state === "title"){ drawTitle(now); g2.clearRect(0, 0, W, H); return; }
   if (!G) return;
   var sx = 0, sy = 0, i;
   if (G.shake > 0 && !RM){ sx = Math.random() < .5 ? -1 : 1; sy = Math.random() < .5 ? -1 : 0; }
+  shk.x = sx; shk.y = sy;
   g.save(); g.translate(sx, sy);
-  g.drawImage(SP.floor, 0, 0);
-  hud(); card();
-  rowArea();
-  if (G.sub === "live" || state === "demo" && G.cur && !G.judge) falling();
-  if (G.judge) judged();
+  g.fillStyle = P.night; g.fillRect(-2, -2, W + 4, H + 4);
+  sceneLive(now);
+  signs(now);
+  g.restore();
+  hud(); card(); strip(now);
+  /* the top layer */
+  g = g2; g.clearRect(0, 0, W, H);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
-  bottomBar();
+  if (G.judge){ var J = G.judge, jp = POS[J.e.id]; if (jp) txt(J.ok ? "✓" : "✗", Math.round(jp.x), Math.round(jp.y) - 34, J.ok ? "#3d8a44" : P.red, {align: "center", shadow: P.cream}); }
   if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "210 SECONDS" : G.mode === "endless" ? "ENDLESS" : "6 ROWS", 120);
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "intro") introCard();
-  else if (G.sub === "rowclear") big(G.clearText, P.gold, (G.clearPerfect ? "PERFECT! x" + G.combo + "  " : "") + "+" + G.clearBonus, 110);
+  else if (G.sub === "rowclear") big(G.clearText, P.gold, (G.clearPerfect ? "PERFECT! x" + G.combo + "  " : "") + "+" + G.clearBonus, 116);
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 120);
   if (state === "demo") demoOverlay();
-  if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); }
-  g.restore();
+  if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); HT2.length = 0; }
+  g = g1;
+}
+/* after Retro.Screen has copied the pixels up: the words, the top layer, its words */
+function present(){
+  screen.present(); var k = screen.k;
+  flushText(out, HT, k, shk.x, shk.y);
+  out.imageSmoothingEnabled = false; out.drawImage(lo2, 0, 0, W * k, H * k);
+  flushText(out, HT2, k, 0, 0);
 }
 function pad6(n){ var s = String(n); while (s.length < 6) s = "0" + s; return s; }
 function hud(){
@@ -397,129 +537,179 @@ function hud(){
   if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 4 - (max - i) * 7, 2, i < G.lives ? P.pink : P.dot); }
   else if (G.streak > 1) txt("x" + G.streak, W - 4, 2, P.teal, {align: "right"});
 }
-/* the card: the falling event (label, icon, hint), or Mugi's note after a slip */
+/* a wooden board with soft corners, a light top edge, grain and a shaded bottom */
+function plank(x, y, w, h, fill){
+  g.fillStyle = P.ink; g.fillRect(x + 1, y, w - 2, h); g.fillRect(x, y + 1, w, h - 2);
+  g.fillStyle = fill || WOOD; g.fillRect(x + 1, y + 1, w - 2, h - 2);
+  g.fillStyle = WOODHI; g.fillRect(x + 2, y + 1, w - 4, 1);
+  g.fillStyle = WOODSH; g.fillRect(x + 1, y + h - 3, w - 2, 2);
+  g.fillStyle = GRAIN; for (var k = 0; k < Math.floor(w / 14); k++){ var gx = x + 4 + ((k * 23 + y * 7) % Math.max(1, w - 12)), gy = y + 4 + (k * 5) % Math.max(1, h - 8); g.fillRect(gx, gy, 5, 1); }
+}
+/* the card: the new event's sign (icon, label, hint) with the time to plant it, or Mugi's note after a slip */
 function card(){
   var y = CY, e = G.judge ? G.judge.e : G.cur;
-  if (G.toast && G.toastT > 0){
-    g.fillStyle = P.ink; g.fillRect(3, y, W - 6, CH); g.fillStyle = P.night2; g.fillRect(4, y + 1, W - 8, CH - 2);
-    if (SP.mugi) g.drawImage(SP.mugi, 0, 0, 20, 16, 6, y + 5, 20, 16);
-    var lines = wrap(G.toast, 122).slice(0, 4), y0 = y + (lines.length >= 4 ? 5 : lines.length === 3 ? 9 : 14);
-    lines.forEach(function(l, k){ txt(l, 30, y0 + k * 10, k === 0 ? P.gold : P.cream); });
-    return;
-  }
-  g.fillStyle = P.ink; g.fillRect(3, y, W - 6, CH); g.fillStyle = P.paper; g.fillRect(4, y + 1, W - 8, CH - 2);
-  if (!e){ var D = G.row ? CORE.DK[G.row.deck] : null; if (D){ txt(D.tag, W / 2, y + 12, P.wood, {align: "center"}); txt(fit(D.course, 146), W / 2, y + 24, P.stone2, {align: "center"}); } return; }
-  g.fillStyle = P.ink; g.fillRect(6, y + 4, 18, 18); g.drawImage(icon(e), 9, y + 7);
-  var lab = wrap(e.t, 126).slice(0, 2);
-  lab.forEach(function(l, k){ txt(l, 28, y + (lab.length > 1 ? 4 : 9) + k * 10, P.ink); });
-  g.fillStyle = P.paper2; g.fillRect(4, y + 25, W - 8, 1);
-  var hn = wrap(e.h, 148).slice(0, 2);
-  hn.forEach(function(l, k){ txt(l, 6, y + 28 + k * 10, P.stone2); });
+  if (G.toast && G.toastT > 0){ note(G.toast, 3, y, W - 6, CH); return; }
+  plank(3, y, W - 6, CH);
+  g.fillStyle = "#6e4630"; [[6, y + 3], [W - 8, y + 3], [6, y + CH - 6], [W - 8, y + CH - 6]].forEach(function(n){ g.fillRect(n[0], n[1], 2, 2); });
+  if (!e){ var D = G.row ? CORE.DK[G.row.deck] : null;
+    if (D){ ht(D.tag, W / 2, y + 15, {f: "silk", wt: 700, sz: 6, col: INK, al: "center", mw: W - 20}); ht(D.course, W / 2, y + 28, {f: "vt", sz: 9, col: "#5a3020", al: "center", mw: W - 20}); }
+    return; }
+  g.fillStyle = P.ink; g.fillRect(7, y + 3, 20, 20); g.fillStyle = P.night2; g.fillRect(8, y + 4, 18, 18); g.drawImage(icon(e), 11, y + 7);
+  /* the label beside the icon (1 or 2 lines), the hint under both (1 or 2 lines), each as big as fits */
+  var T = fitBlock(e.t, "silk", 700, 5.6, 3.4, 122, 17, 2, 1.9), ly = y + 13 - (T.lines.length - 1) * T.lh / 2;
+  T.lines.forEach(function(l, k){ ht(l, 31, ly + k * T.lh, {f: "silk", wt: 700, sz: T.sz, col: INK, mw: 122}); });
+  var Hn = fitBlock(e.h, "vt", 400, 9, 5.6, 146, 12, 2, 1.5), hy = y + 29.5 - (Hn.lines.length - 1) * Hn.lh / 2;
+  Hn.lines.forEach(function(l, k){ ht(l, 8, hy + k * Hn.lh, {f: "vt", sz: Hn.sz, col: "#4a2a1a", mw: 146}); });
+  /* the time to plant: the old falling block's clock, as a bar along the bottom of the card */
+  if (G.sub === "live" && state !== "demo"){ var f = Math.max(0, 1 - (G.fy - FY0) / (LAND - FY0)), bw = Math.round((W - 12) * f);
+    g.fillStyle = "#6e4630"; g.fillRect(6, y + CH - 3, W - 12, 1); g.fillStyle = f < .3 ? P.orange : P.gold; g.fillRect(6, y + CH - 3, bw, 1); }
 }
-function tile(e, x, y, mode){
-  /* mode: "anchor", "ok", "fix" (slotted after a slip), "fall", "crack" */
-  var edge = mode === "fall" ? P.gold : mode === "crack" ? P.pink : mode === "fix" ? P.pink : mode === "anchor" ? P.stone3 : P.teal;
-  x = Math.round(x - TS / 2); y = Math.round(y);
-  g.fillStyle = edge; g.fillRect(x - 1, y - 1, TS + 2, TS + 2); g.fillStyle = P.night2; g.fillRect(x, y, TS, TS);
-  g.drawImage(icon(e), x + 3, y + 3);
-  if (mode === "fix"){ g.fillStyle = P.pink; g.fillRect(x + TS - 4, y, 4, 1); g.fillRect(x + TS - 1, y, 1, 4); }   /* a corner notch: slotted in after a slip */
-  if (mode === "crack"){ g.fillStyle = P.ink; [[2, 0], [3, 1], [4, 2], [5, 3], [5, 4], [6, 5], [7, 6], [8, 7], [8, 8], [9, 9], [10, 10], [11, 11], [11, 12], [12, 13], [13, 14], [14, 15], [15, 16], [15, 17]].forEach(function(p){ g.fillRect(x + p[0], y + p[1], 2, 1); }); }
+/* Mugi's note: cream paper with a folded corner, Mugi on the left, the words in VT323 (first line in red-brown) */
+function note(text, x, y, w, h, top, head){
+  var gg = g; g.fillStyle = P.ink; g.fillRect(x + 1, y, w - 2, h); g.fillRect(x, y + 1, w, h - 2);
+  g.fillStyle = P.cream; g.fillRect(x + 1, y + 1, w - 2, h - 2);
+  g.fillStyle = P.paper2; for (var i = 0; i < 6; i++) g.fillRect(x + w - 7 + i, y + 1, 1, i + 1);
+  g.fillStyle = P.ink; for (i = 0; i < 6; i++) g.fillRect(x + w - 7 + i, y + 1 + i, 1, 1);
+  g.fillStyle = "rgba(59,36,25,.08)"; for (var ly = y + 9; ly < y + h - 2; ly += 7) g.fillRect(x + 28, ly, w - 34, 1);
+  if (SP.mugi) g.drawImage(SP.mugi, 0, 0, 20, Math.min(32, h - 6), x + 4, y + 3, 20, Math.min(32, h - 6));
+  var tw = w - 36, hh = head ? 8 : 0, B = fitBlock(text, "vt", 400, 9.4, 5, tw, h - 7 - hh, 6, 1.55), y0 = y + hh + (h - hh) / 2 - (B.lines.length - 1) * B.lh / 2;
+  if (head) ht(head, x + 28, y + 7, {f: "silk", wt: 700, sz: 5, col: "#8a3a22", mw: tw, top: top});
+  B.lines.forEach(function(l, k){ ht(l, x + 28, y0 + k * B.lh, {f: "vt", sz: B.sz, col: k === 0 && !head ? "#8a3a22" : INK, mw: tw, top: top}); });
+  g = gg;
 }
-/* the row: tiles sit on the gap lines, so each gap is right under the falling block; dates under the tiles, staggered */
-function rowArea(){
-  var n = G.placed.length, live = G.sub === "live" || state === "demo" && G.cur && !G.judge;
-  g.fillStyle = P.stone2; for (var x = 2; x < W - 2; x += 4) g.fillRect(x, ROWY + TS + 2, 2, 1);
-  txt("◀ OLDER", 4, CY + CH + 3, P.stone3); txt("NEWER ▶", W - 4, CY + CH + 3, P.stone3, {align: "right"});
-  if (live){
-    /* every gap gets a faint slot, the chosen one a gold bar: a tap anywhere near a slot picks it */
-    g.fillStyle = P.stone2; for (var j = 0; j < n + 1; j++){ var sx = Math.round(laneX(j)); for (var yy = ROWY + 1; yy < ROWY + TS; yy += 3) g.fillRect(sx, yy, 1, 1); }
-    var gx = Math.round(laneX(G.lane)); g.fillStyle = P.gold; g.fillRect(gx - 1, ROWY - 3, 3, TS + 5); g.fillRect(gx - 3, ROWY - 4, 7, 1); g.fillRect(gx - 3, ROWY + TS + 1, 7, 1); }
-  /* under each tile: its short name and date, in two staggered rows so neighbours never collide */
-  for (var i = 0; i < n; i++){ var e = G.placed[i], mk = G.rows.length ? G.rows[G.rows.length - 1].marks[e.id] : "ok";
-    var tx = G.tx[i] != null ? G.tx[i] : X0 + (i + 1) * XW / (n + 1), ly = ROWY + TS + 4 + (i % 2) * 20;
-    tile(e, tx, ROWY, mk === "anchor" ? "anchor" : mk === "ok" ? "ok" : "fix");
-    txt(e.s || "", tx, ly, P.cream, {align: "center"});
-    txt(CORE.shortYear(e), tx, ly + 9, mk === "anchor" ? P.stone3 : P.gold, {align: "center"}); }
+/* ---------- signs ---------- */
+var TSZ = 4.6, YSZ = 9.6;
+function signW(e){ return Math.max(30, Math.min(48, Math.ceil(Math.max(twid(e.s, "silk", 700) * TSZ, twid(CORE.shortYear(e), "vt") * YSZ)) + 7)); }
+/* a signpost: its post in the path's edge (ty = the row's top edge), the board above. mode: anchor (given), ok, fix
+   (moved after a slip), crack (just planted in the wrong place), carry (in the chick's wings: "?" for the year) */
+function sign(e, x, ty, mode, lift){
+  var w = signW(e), cx = Math.round(x), bx = Math.round(x - w / 2), by = Math.round(ty - 24 - (lift || 0)), h = 18;
+  if (mode !== "carry"){ g.fillStyle = "rgba(59,36,25,.25)"; g.fillRect(cx - 5, ty + 3, 11, 2);
+    g.fillStyle = P.ink; g.fillRect(cx - 2, by + h - 1, 5, ty + 5 - (by + h - 1)); g.fillStyle = POST; g.fillRect(cx - 1, by + h - 1, 3, ty + 4 - (by + h - 1)); g.fillStyle = "#a8744f"; g.fillRect(cx - 1, by + h, 1, ty + 3 - (by + h)); }
+  plank(bx, by, w, h, mode === "crack" ? "#d4987a" : WOOD);
+  g.fillStyle = "#6e4630"; g.fillRect(bx + 2, by + 3, 1, 1); g.fillRect(bx + w - 3, by + 3, 1, 1);
+  if (mode === "anchor"){ g.fillStyle = P.ink; g.fillRect(cx - 2, by - 1, 5, 3); g.fillStyle = P.gold; g.fillRect(cx - 1, by, 3, 1); }   /* the given sign: a gold tack */
+  if (mode === "fix" || mode === "crack"){ g.fillStyle = P.red; g.fillRect(bx + w - 6, by + 1, 5, 1); g.fillRect(bx + w - 2, by + 1, 1, 5); }   /* a corner notch: moved after a slip */
+  if (mode === "crack"){ g.fillStyle = P.ink; [[3, 1], [4, 2], [5, 3], [5, 4], [6, 5], [7, 6], [8, 7], [8, 8], [9, 9], [10, 10], [10, 11], [11, 12], [12, 13], [13, 14]].forEach(function(p){ g.fillRect(bx + p[0] + 4, by + p[1] + 1, 1, 1); }); }
+  var yc = mode === "anchor" ? "#3b2419" : mode === "ok" ? "#1f5a2a" : mode === "carry" ? "#8a3a22" : "#9a2f1a";
+  ht(e.s || "", x, by + 5.2, {f: "silk", wt: 700, sz: TSZ, col: INK, al: "center", mw: w - 5});
+  ht(mode === "carry" ? "?" : CORE.shortYear(e), x, by + 11.8, {f: "vt", sz: YSZ, col: yc, al: "center", mw: w - 5});
+  return w;
 }
-function falling(){
-  var e = G.cur, x = laneX(G.lane), y = Math.round(G.fy);
-  g.fillStyle = "rgba(255,214,92,.4)"; for (var yy = y + TS + 4; yy < ROWY - 14; yy += 4) g.fillRect(Math.round(x), yy, 1, 2);
-  tile(e, x, y, "fall");
-  txt("?", Math.round(x) + 12, y + 6, P.gold, {shadow: P.ink});
+/* the dashed "plant here" spot: the outline of a sign and its post, where the carried one would go */
+function ghost(x, ty, w){
+  var bx = Math.round(x - w / 2), by = ty - 24, h = 18, cx = Math.round(x);
+  g.fillStyle = "rgba(255,252,240,.38)"; g.fillRect(bx, by, w, h);
+  g.fillStyle = "rgba(59,36,25,.75)";
+  for (var i = 0; i < w; i += 4){ g.fillRect(bx + i, by, 2, 1); g.fillRect(bx + i, by + h - 1, 2, 1); }
+  for (i = 0; i < h; i += 4){ g.fillRect(bx, by + i, 1, 2); g.fillRect(bx + w - 1, by + i, 1, 2); }
+  for (i = by + h + 1; i < ty + 5; i += 3){ g.fillRect(cx - 3, i, 1, 2); g.fillRect(cx + 3, i, 1, 2); }
+  g.fillStyle = "rgba(59,36,25,.3)"; g.fillRect(cx - 5, ty + 3, 11, 2);
 }
-function judged(){
-  var J = G.judge, crack = !J.ok && G.t <= 1.2;
-  tile(J.e, J.x, ROWY, J.ok ? "ok" : crack ? "crack" : "fix");
-  txt(J.ok ? "✓" : "✗", J.x, ROWY - 11, J.ok ? P.teal : P.pink, {align: "center", shadow: P.ink});
-  var yl = J.e.yl; txt(fit(yl, 80), J.x, ROWY - 22, P.cream, {align: J.x < 40 ? "left" : J.x > W - 40 ? "right" : "center", shadow: P.ink});
+/* the IT Chick (with her Prize Counter hat) standing on the path in front of x; feet on the path's lower edge */
+function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y, 20); else g.drawImage(spr, x, y); }
+function chickAt(x, ty, spr){ g.fillStyle = "rgba(59,36,25,.25)"; g.fillRect(Math.round(x) - 7, ty + 18, 15, 2); worn(spr, Math.round(x) - 10, ty); }
+/* everything on the path, back rows first: signs, the spot and the carried sign, the chick */
+function signs(now){
+  var L = items(), C = POS.chick, carry = null, judge = null, rows = [[], [], []];
+  L.forEach(function(it){ var p = POS[it.k]; if (!p) return; var r = p.y < 124 ? 2 : p.y < 172 ? 1 : 0; rows[r].push(it); if (it.t === "carry") carry = it; if (it.t === "judge") judge = it; });
+  [2, 1, 0].forEach(function(r){ rows[r].forEach(function(it){ var p = POS[it.k], mk = G.rows.length ? G.rows[G.rows.length - 1].marks[it.e.id] : "ok";
+    if (it.t === "carry"){ ghost(p.x, Math.round(p.y), signW(it.e)); return; }
+    if (it.t === "judge"){ var J = G.judge; sign(it.e, p.x, Math.round(p.y), J.ok ? "ok" : G.t <= 1.2 ? "crack" : "fix", Math.max(0, 5 - G.t * 45)); return; }
+    sign(it.e, p.x, Math.round(p.y), mk === "anchor" ? "anchor" : mk === "ok" ? "ok" : "fix"); }); });
+  if (!C) return;
+  var moving = carry && Math.abs(slots(L.length)[L.indexOf(carry)].x - C.x) + Math.abs(slots(L.length)[L.indexOf(carry)].y - C.y) > 1.5;
+  var step = !RM && Math.floor(now / 140) % 2, ty = Math.round(C.y);
+  if (carry){ var bob = moving ? (step ? 1 : 0) : (!RM && Math.floor(now / 500) % 2 ? 1 : 0), cx = Math.round(C.x);
+    g.fillStyle = P.ink; g.fillRect(cx - 2, ty - 12 - bob, 5, 18); g.fillStyle = POST; g.fillRect(cx - 1, ty - 12 - bob, 3, 17);
+    chickAt(C.x, ty, moving && step ? SP.step : SP.chick);
+    sign(carry.e, C.x, ty, "carry", 5 + bob); return; }
+  if (judge){ var J = G.judge, spr = J.ok ? (G.t < .6 ? SP.wings : SP.happy) : SP.bonk; chickAt(C.x, Math.round(C.y), spr); return; }
+  if (G.sub !== "end") chickAt(C.x, ty, SP.chick);
 }
-function bottomBar(){
-  g.fillStyle = P.night2; g.fillRect(0, BAR, W, H - BAR); g.fillStyle = P.ink; g.fillRect(0, BAR, W, 1);
+/* the strip under the field: the OLDER / NEWER buttons (HTML, over it) and, between them, the years around the spot */
+function strip(now){
+  var y = STRIP; g.fillStyle = P.night; g.fillRect(0, y, W, H - y); g.fillStyle = P.ink; g.fillRect(0, y, W, 1); g.fillStyle = "#4a2e20"; g.fillRect(0, y + 1, W, 1);
+  var mx = W / 2, mw = 62;
   if (state === "demo") return;
-  var t1 = "", t2 = "", c1 = P.stone3, c2 = P.stone3;
   if (G.sub === "live" && G.cur){
-    if (G.k === 0 && G.mode === "normal" && G.drops === 1 && G.t < 5 && !G.moved){ t1 = R.coarse() ? "Slide below or tap a gap," : "Aim: arrows, mouse or 1-" + lanes(); t2 = R.coarse() ? "then press DROP." : "Drop: Space or click."; c1 = c2 = P.gold; }
-    else { var a = G.placed[G.lane - 1], b = G.placed[G.lane];
-      var ya = a ? CORE.shortYear(a) : "", yb = b ? CORE.shortYear(b) : "";
-      t1 = a ? fit("AFTER " + a.t, W - 12 - meas(ya)) : "OLDEST OF ALL?"; t2 = b ? fit("BEFORE " + b.t, W - 12 - meas(yb)) : "NEWEST OF ALL?";
-      if (a) txt(ya, W - 4, BAR + 3, P.gold, {align: "right"}); if (b) txt(yb, W - 4, BAR + 12, P.gold, {align: "right"}); c1 = c2 = P.cream; }
-    txt(t1, 4, BAR + 3, c1); txt(t2, 4, BAR + 12, c2); return;
-  }
-  if (G.row){ t1 = "STAGE " + G.stage + " · " + CORE.STAGES[G.stage].name; t2 = CORE.DK[G.row.deck].name.toUpperCase(); }
-  txt(t1, W / 2, BAR + 3, P.stone3, {align: "center"}); txt(t2, W / 2, BAR + 12, P.stone3, {align: "center"});
+    if (G.k === 0 && G.mode === "normal" && G.drops === 1 && G.t < 5 && !G.moved){
+      ht(R.coarse() ? "TAP A SPOT ON THE PATH" : "ARROWS OR MOUSE", mx, y + 8, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw});
+      ht(R.coarse() ? "THEN PRESS DROP" : "SPACE OR CLICK: PLANT", mx, y + 15, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw}); return; }
+    var a = G.placed[G.lane - 1], b = G.placed[G.lane];
+    ht(a ? CORE.shortYear(a) : "OLDEST", mx - 9, y + 11, {f: a ? "vt" : "silk", sz: a ? 9.4 : 3.6, col: a ? P.gold : P.stone3, al: "right", mw: 21});
+    ht("?", mx, y + 11, {f: "vt", sz: 10, col: P.cream, al: "center"});
+    ht(b ? CORE.shortYear(b) : "NEWEST", mx + 9, y + 11, {f: b ? "vt" : "silk", sz: b ? 9.4 : 3.6, col: b ? P.gold : P.stone3, al: "left", mw: 21});
+    g.fillStyle = P.stone2; g.fillRect(mx - 6, y + 11, 2, 1); g.fillRect(mx + 5, y + 11, 2, 1);
+    return; }
+  if (G.row){ ht("STAGE " + G.stage + " · " + CORE.DK[G.row.deck].tag, mx, y + 8, {f: "silk", sz: 3.6, col: P.stone3, al: "center", mw: mw});
+    ht(CORE.STAGES[G.stage].name, mx, y + 15, {f: "silk", sz: 3.6, col: P.stone3, al: "center", mw: mw}); }
 }
 function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, y - 4, W, sub ? 34 : 22); var sc = R.measure(t, 2) > W - 10 ? 1 : 2; R.text(g, t, W / 2, y, col, {align: "center", scale: sc, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 18, P.cream, {align: "center", shadow: P.ink}); }
 /* a new row: its deck, and the event it starts with (named, with its date) */
 function introCard(){
-  var a = G.placed[0], y = 84; g.fillStyle = "rgba(34,20,14,.92)"; g.fillRect(0, y - 4, W, 50);
+  var a = G.placed[0], y = 98; g.fillStyle = "rgba(34,20,14,.92)"; g.fillRect(0, y - 4, W, 50);
   R.text(g, rowLabel(), W / 2, y, P.cream, {align: "center", scale: 2, shadow: P.ink});
   txt(CORE.DK[G.row.deck].tag + " · STARTS WITH", W / 2, y + 18, P.stone3, {align: "center"});
   txt(fit(a.t + ", " + a.yl, W - 8), W / 2, y + 30, P.gold, {align: "center", shadow: P.ink});
 }
 function panelBox(x, y, w, h){ g.fillStyle = P.ink; g.fillRect(x + 2, y + 2, w, h); g.fillRect(x - 1, y - 1, w + 2, h + 2); g.fillStyle = P.paper; g.fillRect(x, y, w, h); }
 function stageCard(){
-  var S = CORE.STAGES[G.stage], lines = wrap(S.text, 120), h = 46 + lines.length * 9, y = 78;
+  var S = CORE.STAGES[G.stage], lines = wrap(S.text, 120), h = 46 + lines.length * 9, y = 90;
   panelBox(14, y, W - 28, h);
   R.text(g, "STAGE " + G.stage, W / 2, y + 5, P.wood, {align: "center", scale: 2});
   g.fillStyle = P.ink; g.fillRect(14, y + 22, W - 28, 11); txt(S.name, W / 2, y + 24, P.gold, {align: "center"});
   lines.forEach(function(l, k){ txt(l, W / 2, y + 37 + k * 9, P.ink, {align: "center"}); });
 }
+/* the how-to: Mugi's cream note in the middle of the field (the middle row is empty in the demo) */
 function demoOverlay(){
-  var c = demoCaption(), lines = wrap(c[1], 112), h = 18 + lines.length * 9, y = H - 3 - h;
-  panelBox(6, y, W - 12, h);
-  if (SP.mugi) g.drawImage(SP.mugi, 9, y + 3);
-  txt(c[0], 33, y + 3, P.wood); lines.forEach(function(l, k){ txt(l, 33, y + 13 + k * 9, P.ink); });
-  var t = demo.t;
+  var c = demoCaption(), x = 6, w = W - 12, h = 42, y = 124, t = demo.t;
+  note(c[1], x, y, w, h, true, c[0]);
   if (t < 5) txt("▲", 140, CY + CH + 1, P.gold, {shadow: P.ink});
-  txt(R.coarse() ? "TAP TO SKIP" : "SPACE TO SKIP", W - 6, y - 10, P.stone3, {align: "right", shadow: P.ink});
-  var w = Math.round((W - 8) * Math.min(1, t / DEMO_T)); g.fillStyle = P.stone2; g.fillRect(4, H - 3, W - 8, 1); g.fillStyle = P.gold; g.fillRect(4, H - 3, w, 1);
+  txt(R.coarse() ? "TAP TO SKIP" : "SPACE TO SKIP", W - 6, y + h + 3, P.cream, {align: "right", shadow: P.ink});
+  var bw = Math.round((w - 8) * Math.min(1, t / DEMO_T)); g.fillStyle = P.paper2; g.fillRect(x + 4, y + h - 3, w - 8, 1); g.fillStyle = P.gold2; g.fillRect(x + 4, y + h - 3, bw, 1);
 }
-/* the title: the logo, a little timeline and a block falling into its gap */
+/* the title: the logo on a big sign over the field, and the chick planting Gutenberg's Bible between Jikji and Morse */
+var TT = {pos: {}};
 function drawTitle(now){
-  g.drawImage(SP.floor, 0, 0);
-  var t = title.t;
-  R.text(g, "WHICH", W / 2, 12, P.cream, {align: "center", scale: 2, shadow: P.ink});
-  R.text(g, "CAME", W / 2, 32, P.cream, {align: "center", scale: 2, shadow: P.ink});
-  R.text(g, "FIRST?", W / 2, 52, P.gold, {align: "center", scale: 3, shadow: P.ink});
-  var row = ["b-cune", "b-sutra", "b-morse", "b-wiki"].map(function(id){ return CORE.BY[id]; }), y = 130;
-  var cyc = RM ? 1 : (t % 4) / 4, fy = 84 + Math.min(1, cyc / .7) * (y - 84);
-  g.fillStyle = P.stone2; for (var x = 4; x < W - 4; x += 4) g.fillRect(x, y + TS + 2, 2, 1);
-  var landed = cyc >= .7, xs = landed ? [24, 60, 100, 136] : [24, 52, 108, 136];
-  var order = landed ? [row[0], CORE.BY["g-gute"], row[2], row[3]] : [row[0], null, row[2], row[3]];
-  order.forEach(function(e, i){ if (!e) return; tile(e, xs[i], y, i === 1 ? "ok" : "anchor"); txt(CORE.shortYear(e), xs[i], y + TS + 4 + (i % 2) * 9, P.gold, {align: "center"}); });
-  if (!landed){ tile(CORE.BY["g-gute"], 80, Math.round(fy), "fall"); txt("?", 92, Math.round(fy) + 6, P.gold, {shadow: P.ink}); g.fillStyle = P.gold; g.fillRect(79, y - 3, 3, TS + 5); }
-  txt("Drop each event into", W / 2, 168, P.cream, {align: "center"});
-  txt("its place in time!", W / 2, 178, P.cream, {align: "center"});
-  if (SP.mugi) g.drawImage(SP.mugi, 8, 196);
-  if (SP.chick) g.drawImage(RM || Math.floor(now / 400) % 2 ? SP.chick : (SP.step || SP.chick), W - 30, 200);
-  var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("BEST " + AFX.num(b), W / 2, 200, P.pink, {align: "center"});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, P.gold, {align: "center", shadow: P.ink});
+  var t = title.t, i;
+  g.fillStyle = P.night; g.fillRect(0, 0, W, H);
+  sceneLive(now);
+  /* the logo board on two posts */
+  [16, W - 19].forEach(function(px){ g.fillStyle = P.ink; g.fillRect(px - 1, 50, 5, 18); g.fillStyle = POST; g.fillRect(px, 50, 3, 17); });
+  plank(4, 6, W - 8, 46, "#a8703c");
+  g.fillStyle = "#6e4630"; [[8, 9], [W - 10, 9], [8, 47], [W - 10, 47]].forEach(function(n){ g.fillRect(n[0], n[1], 2, 2); });
+  R.text(g, "WHICH CAME", W / 2, 11, P.cream, {align: "center", scale: 2, shadow: P.ink});
+  R.text(g, "FIRST?", W / 2, 27, P.gold, {align: "center", scale: 3, shadow: P.ink});
+  /* the little story: the chick walks the Bible past Jikji, plants it before Morse; then again */
+  var row = ["b-cune", "g-jikji", "b-morse"].map(function(id){ return CORE.BY[id]; }), gute = CORE.BY["g-gute"];
+  var cyc = RM ? 4 : t % 7, lane = cyc < 1.6 ? 0 : cyc < 3 ? 1 : 2, planted = cyc >= 3.6, L = row.slice();
+  if (planted) L.splice(2, 0, gute); else L.splice(lane, 0, null);
+  var S = slots(4), k = RM ? 1 : .14, P2 = TT.pos;
+  L.forEach(function(e, j){ var key = e ? e.id : "chick", p = P2[key] || (P2[key] = {x: S[j].x, y: S[j].y}); p.x += (S[j].x - p.x) * k; p.y += (S[j].y - p.y) * k; });
+  if (planted && !P2._pl){ P2[gute.id] = {x: P2.chick.x, y: P2.chick.y}; P2._pl = 1; dust(P2.chick.x, P2.chick.y + 4); }
+  if (!planted && P2._pl){ P2._pl = 0; delete P2[gute.id]; }
+  [2, 1, 0].forEach(function(r){ L.forEach(function(e){ var p = P2[e ? e.id : "chick"]; if (!p || (p.y < 124 ? 2 : p.y < 172 ? 1 : 0) !== r) return;
+    if (!e){ ghost(p.x, Math.round(p.y), signW(gute)); return; }
+    sign(e, p.x, Math.round(p.y), e === gute ? "ok" : "anchor", e === gute ? Math.max(0, 5 - (cyc - 3.6) * 45) : 0); }); });
+  var C = P2.chick, ty = Math.round(C.y);
+  if (!planted){ var step = !RM && Math.floor(now / 140) % 2, cx = Math.round(C.x);
+    g.fillStyle = P.ink; g.fillRect(cx - 2, ty - 12 - step, 5, 18); g.fillStyle = POST; g.fillRect(cx - 1, ty - 12 - step, 3, 17);
+    chickAt(C.x, ty, step ? SP.step : SP.chick); sign(gute, C.x, ty, "carry", 5 + step); }
+  else chickAt(C.x + 12, ty, cyc < 4.4 ? SP.wings : SP.happy);
+  for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; p.life -= 1 / 60; p.x += p.vx / 60; p.y += p.vy / 60; p.vy += 110 / 60; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  /* the strip: the best score, the line, TAP TO START */
+  g.fillStyle = P.night; g.fillRect(0, STRIP, W, H - STRIP); g.fillStyle = P.ink; g.fillRect(0, STRIP, W, 1);
+  var b = AFX.top(store(), BOARD[modeOf()]);
+  ht("Plant each event in its place in time!", W / 2, STRIP + 7, {f: "vt", sz: 8.4, col: P.cream, al: "center", mw: W - 8});
+  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", b != null ? 4 : W / 2, STRIP + 13, P.gold, {align: b != null ? "left" : "center", shadow: P.ink});
+  if (b != null) txt("BEST " + AFX.num(b), W - 4, STRIP + 13, P.pink, {align: "right"});
 }
 
 /* ---------- page ---------- */
 var PAUSE_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="3" width="4" height="14" rx="1" fill="currentColor"/><rect x="12" y="3" width="4" height="14" rx="1" fill="currentColor"/></svg>';
 var PLAY_SVG = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 3 L17 10 L5 17 Z" fill="currentColor"/></svg>';
-function setDrop(on){ if (dropBtn) dropBtn.hidden = !on; }
+function setDrop(on){ if (dropBtn) dropBtn.hidden = !on; if (ctl) ctl.hidden = !on; }
 function setPaused(b){
   if (state !== "play" || !G || G.sub === "end") b = false;
   if (paused === b) return; paused = b; var pz = document.getElementById("pz"), mn = document.getElementById("menu");
@@ -530,13 +720,13 @@ function setPaused(b){
   else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Playing."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb in the <b>strip under the screen</b>, or tap a gap in the row, to steer the block. Then press <b>DROP</b>. Taps on the card do nothing, so you can’t drop by accident.' :
-    'Press <kbd>←</kbd> <kbd>→</kbd> or move the mouse to pick a gap, or press <kbd>1</kbd>–<kbd>7</kbd>. Press <kbd>Space</kbd>, <kbd>↓</kbd> or click to drop. <kbd>P</kbd> pauses.') + '</p>';
+  return '<p class="rg-keys">' + (R.coarse() ? 'Tap a spot on the path, press <b>◀ OLDER</b> or <b>NEWER ▶</b>, or slide your thumb in the <b>strip under the screen</b> to move the chick. Then press <b>DROP</b> to plant the sign. Taps on the card do nothing, so you can’t drop by accident.' :
+    'Press <kbd>←</kbd> <kbd>→</kbd>, the <b>OLDER</b> / <b>NEWER</b> buttons or <kbd>1</kbd>–<kbd>7</kbd>, or point at the path with the mouse, to move the chick. Press <kbd>Space</kbd>, <kbd>↓</kbd> or click to plant the sign. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
-    '<p class="rg-keys">The row runs from <b>older</b> (left) to <b>newer</b> (right). Read the falling event and its hint, then drop it into the gap where it belongs. The two events around your gap show at the bottom.</p>' +
+    '<p class="rg-keys">The path runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Read the event and its hint on the card, then plant its sign where it belongs. The years around your spot show between OLDER and NEWER.</p>' +
     '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap in the row area aims at that gap (DROP drops); taps on the card do nothing. A mouse click drops. */
@@ -549,10 +739,10 @@ function tapAt(i){
   if ((G.sub === "stage" || G.sub === "ready") && G.t > .6){ G.t = 99; return; }
   if ((G.sub === "rowclear" || G.sub === "judge" && !G.judge.ok) && G.t > 1.3){ G.t = 99; return; }
   if (G.sub !== "live") return;
-  if (i.mouse){ if (inp.aimX != null) setLane(laneAt(inp.aimX), true); drop(); return; }
+  if (i.mouse){ if (mouseAt && mouseAt.y >= FTOP && mouseAt.y < STRIP) setLane(nearLane(mouseAt.x, mouseAt.y), true); drop(); return; }
   if (i.key){ drop(); return; }
-  if (i.zone && downAt){ var sp = screen.toScreen(downAt.x, downAt.y); if (sp.y >= ROWY - 30){ aimAt(laneAt(sp.x)); return; } }
-  if (!i.zone && performance.now() - nudgeAt > 4000){ nudgeAt = performance.now(); toast("Tap a gap in the row, or slide below, then press DROP.", 2); }
+  if (i.zone && downAt){ var sp = screen.toScreen(downAt.x, downAt.y); if (sp.y >= FTOP && sp.y < STRIP){ aimAt(nearLane(sp.x, sp.y)); return; } if (sp.y >= STRIP) return; }
+  if (!i.zone && performance.now() - nudgeAt > 4000){ nudgeAt = performance.now(); toast("Tap a spot on the path, or use OLDER and NEWER, then press DROP.", 2); }
 }
 function start(){
   R.unlock();
@@ -579,7 +769,7 @@ function panelTitle(){
     '<p class="rg-hint" id="dkh" aria-live="polite">' + esc(deckHint(dk)) + '</p>' +
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Events fall one at a time, with a hint but <b>no date</b>. The row at the bottom runs from <b>older</b> to <b>newer</b>. Drop each event into the gap where it belongs: before or after the ones already there? Fill a row to clear it. The events come from the site’s courses, from cuneiform to the web.</p>' +
+    '<p class="intro">Events come one at a time, with a hint but <b>no date</b>. The IT Chick carries each one as a signpost along a farm path that runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Plant it where it belongs: before or after the signs already there? Fill a row to clear it. The events come from the site’s courses, from cuneiform to the web.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -651,34 +841,45 @@ function mount(){
   app = document.getElementById("app");
   app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">WHICH CAME FIRST?</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Which Came First? game screen. Each block is read out with the row so far. Press left and right or a number to pick a gap, Space to drop, P to pause." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Which Came First? game screen. Each new event is read out with the signs on the path so far. Press left and right or a number to pick a spot, Space to plant the sign, P to pause." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="tl-ctl" id="ctl" hidden><button type="button" class="tl-dir" id="older" tabindex="-1" aria-label="Older: move the chick back along the path">◀ OLDER</button><button type="button" class="tl-dir" id="newer" tabindex="-1" aria-label="Newer: move the chick on along the path">NEWER ▶</button></div>' +
     '<button type="button" class="tl-drop" id="drop" aria-label="Drop" hidden>DROP</button><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
-  cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); dropBtn = document.getElementById("drop");
+  cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); dropBtn = document.getElementById("drop"); ctl = document.getElementById("ctl");
   var cab = document.getElementById("cab");
   thumb = R.Pad(scr, cv, "Slide here to steer");
-  screen = R.Screen(cv, W, H, {box: scr, thumb: 150, overlays: [scr.querySelector(".crt")], onFit: function(){ thumb.fit(); },
+  screen = R.Screen(cv, W, H, {box: scr, thumb: 150, overlays: [scr.querySelector(".crt"), ctl], onFit: function(S){ thumb.fit(); ctl.style.setProperty("--k", S.scale + "px"); },
     maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
-  g = screen.ctx; sprites();
-  /* the control zone: the row and everything under it. The card and the falling block above never take a touch. */
-  inp = R.Input(scr, screen, {zone: .55, sens: 1.2, onTap: tapAt, onKey: function(k){
+  g = g1 = screen.ctx; out = cv.getContext("2d"); lo2 = mk(W, H); g2 = lo2.getContext("2d"); g2.imageSmoothingEnabled = false; sprites();
+  /* the web fonts for the words on the signs: measure again once they're here */
+  if (document.fonts && document.fonts.load){ Promise.all(["700 10px Silkscreen", "10px Silkscreen", "10px VT323"].map(function(f){ return document.fonts.load(f).catch(function(){}); })).then(fontsArrived);
+    if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", fontsArrived); }
+  /* the control zone: the field and everything under it. The card at the top never takes a touch. */
+  inp = R.Input(scr, screen, {zone: FTOP / H, sens: 1.2, onTap: tapAt, onKey: function(k){
     if (k === " " || k === "Spacebar" || k === "ArrowDown" || k === "s" || k === "S" || (k === "Enter" && document.activeElement === cv)){ if (document.activeElement && document.activeElement.tagName === "BUTTON" && document.activeElement !== cv && document.activeElement !== dropBtn) return false; tapAt({key: true, tap: true}); return true; }
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     if (/^[1-7]$/.test(k) && state === "play" && !paused && G && G.sub === "live"){ aimAt(+k - 1); return true; }
     return false; }});
   scr.addEventListener("pointerdown", function(e){ downAt = {x: e.clientX, y: e.clientY}; });
+  /* the mouse over the path points the chick at the nearest spot */
+  scr.addEventListener("pointermove", function(e){ if (e.pointerType === "mouse") mouseAt = screen.toScreen(e.clientX, e.clientY); });
+  scr.addEventListener("pointerleave", function(e){ if (e.pointerType === "mouse") mouseAt = null; });
+  /* OLDER / NEWER: one spot along the path a press (pointerdown, so a thumb tap moves at once) */
+  [["older", -1], ["newer", 1]].forEach(function(b){ var el = document.getElementById(b[0]);
+    el.addEventListener("pointerdown", function(e){ e.preventDefault(); e.stopPropagation(); R.unlock(); mouseAt = null; if (state === "demo"){ endDemo(); return; } if (state === "play" && !paused && G && G.sub === "live") setLane(G.lane + b[1]); });
+    el.addEventListener("click", function(e){ if (e.detail === 0 && state === "play" && !paused && G && G.sub === "live") setLane(G.lane + b[1]); }); });
   /* arrows step one gap per press (the key's own repeat moves on while it's held); Retro.Input keeps left / right for itself */
   document.addEventListener("keydown", function(e){
     var k = e.key, dir = k === "ArrowLeft" || k === "a" || k === "A" ? -1 : k === "ArrowRight" || k === "d" || k === "D" ? 1 : 0;
     if (!dir || e.altKey || e.ctrlKey || e.metaKey || state !== "play" || paused || !G || G.sub !== "live") return;
     var t = e.target; if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable) || document.querySelector("dialog[open]") || document.getElementById("sheetbg")) return;
-    setLane(G.lane + dir);
+    mouseAt = null; setLane(G.lane + dir);
   });
   /* DROP: pointerdown, so a thumb tap drops at once */
   dropBtn.addEventListener("pointerdown", function(e){ e.preventDefault(); R.unlock(); if (state === "demo"){ endDemo(); return; } if (state === "play" && !paused && G){ if (G.sub === "live") drop(); else tapAt({key: true, tap: true}); } });
   dropBtn.addEventListener("click", function(e){ if (e.detail === 0 && state === "play" && !paused) drop(); });
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); if ((state === "play" || state === "demo") && G) thumb.set(G.cur ? (laneX(G.lane) / W) : .5); }); loop.start();
+  loop = R.Loop(step, function(t){ draw(t); present(); if ((state === "play" || state === "demo") && G) thumb.set(G.cur ? (laneX(G.lane) / W) : .5); }); loop.start();
   panelTitle(); sizeCrt();
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });
@@ -713,7 +914,9 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("epoch", {bpm: 136,
 root.WhichFirst = {mount: mount, CORE: CORE, TUNE: TUNE, ICONS: ICONS,
   /* for tests (tools/check_timeline.py) */
   _g: function(){ return G; }, _state: function(){ return state; }, _tap: function(){ tapAt({key: true, tap: true}); }, _drop: drop, _aim: aimAt,
-  _demo: function(){ return demo; }, _start: start, _skipDemo: endDemo, _lanes: function(){ return G ? lanes() : 0; }, _wrap: wrap, _meas: meas,
+  _demo: function(){ return demo; }, _start: start,
+  /* the middle of gap j's spot on the path, in page px (for a test tap) */
+  _spot: function(j){ var S = slots(lanes())[j], r = cv.getBoundingClientRect(); return [r.left + S.x * r.width / W, r.top + (S.y - 4) * r.height / H]; }, _skipDemo: endDemo, _lanes: function(){ return G ? lanes() : 0; }, _wrap: wrap, _meas: meas,
   _new: function(mode, deck){ cfg().seen = true; setMode(mode); if (deck) cfg().deck = deck; start(); },
   /* runs the game without drawing, as fast as it goes, with bot(G, dt) called every step */
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && (state === "play" || state === "demo"); k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};
