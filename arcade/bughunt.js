@@ -1,9 +1,10 @@
 /* IT CHICK Academy · Bug Hunt (Arcade, retro games). A debugging game in a vegetable garden (the owner's "garden" look, Dec 2026).
    Each wave is a tiny program (2–4 lines) with ONE broken line. The card at the top says the GOAL in plain words, what
-   the program should show (WANT) and what it really shows (GOT). Each line is a wooden sign over its own garden bed, and
-   the beds creep down toward the path like invaders; each bed carries a numbered beetle. The IT Chick walks along the path
-   (tap a line, slide, or press 1–4) to just under the beetle of the broken line, then PECK: she hops up and pecks it.
-   Pecking a line that works costs you; if the beds reach the path, the bug got through.
+   the program should show (WANT) and what it really shows (GOT). Each line is a wooden sign over its own garden bed; the
+   beds stay put, and on each one a numbered bug crawls from left to right, eating the crops it passes, toward a little
+   flag at the end of its bed. The IT Chick walks along the path (tap a line, slide, or press 1–4) to just under the bug of
+   the broken line, then PECK: she hops up and pecks it. Pecking a line that works costs you; if the real bug reaches the
+   flag, it gets away into the garden and you lose an egg.
    The Python is the Python of Making with Code, Unit 8 (data/t2u8.js): print, variables, numbers, text, f-strings, lists,
    if/elif, for and range(), while, functions with return, dictionaries, and the errors those lessons name
    (SyntaxError, NameError, IndentationError, TypeError, KeyError). The HTML and CSS lines come from Units 2 and 3.
@@ -12,7 +13,7 @@
    A standard game is 3 stages of 4 waves (about 2–3 minutes):
      Stage 1 spot the difference (a typo, a wrong number, a missing quote or bracket), Stage 2 logic (a wrong operator or
      name, off by one), Stage 3 tricky (indentation, = and ==, loops that stop one early, return).
-   Modes (arcade.modes.bug): Normal (default: no clock; pecking a line that works leaves the chick dizzy and the beetles jump closer; hints),
+   Modes (arcade.modes.bug): Normal (default: no clock; pecking a line that works leaves the chick dizzy and the bugs jump ahead; hints),
    Time Attack (150 seconds; a line that works costs an egg when pecked), Endless (waves keep coming, faster; pecking a line that works costs an egg;
    every 4 clears give an egg back). Boards: arcade.boards["bug.<mode>"]. Tuning: TUNE below. */
 (function(root){
@@ -229,22 +230,23 @@ if (!root || !root.document) return;
    ===================================================================== */
 var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
 var TUNE = {
-  descend:   {normal: 44, timeattack: 30, endless: 32},   /* seconds for a program to march from the top to the line */
+  crawl:     {normal: 44, timeattack: 30, endless: 32},   /* seconds for the bugs to crawl from the start of their beds to the flag */
   endlessFaster: 1.1, endlessMin: 15,                     /* Endless: each wave is this much quicker, down to this */
   lives: 3, maxLives: 5, endlessBonus: 4,                 /* eggs (the lives); Endless: an egg back every 4 clears */
   freeze: 1.5,                                            /* Normal: the chick waits (dizzy) after pecking a line that works */
-  wrongDrop: {normal: .3, timeattack: .1, endless: .1},  /* after a line that works is pecked, the beetles jump this share of the way down */
+  wrongDrop: {normal: .3, timeattack: .1, endless: .1},  /* after a line that works is pecked, the bugs jump this share of the way ahead */
   clock: 150,                                             /* Time Attack: seconds for the 12 waves */
   hintAt: 5, tipAt: 11,                                   /* Normal: the difference lights up, then a tip */
   bullet: 280, keySpeed: 100, keyMax: 180, keyAccel: 420, magnet: 5,   /* bullet: how fast the chick's hop rises (px/s) */
   clearSecs: 3.4, breachSecs: 4, stageSecs: 3, introSecs: 1.1,
   pts: {clear: 200, speed: 300, streak: 50, clean: 250, wrong: 100}   /* a first-peck clear is worth far more than a lucky one */
 };
-/* the screen, 160 x 240: the bar (0-10), the card (12-49), the garden beds marching down to the path's edge (DL), the chick
-   on the path (CHY), the hint line on the path (BAR). The beds take X0..X0+XW; the strip on the right holds the props. */
-var W = 160, H = 240, CARD = 11, FY0 = 55, PITCH = 21, DL = 200, CY = 206, BAR = 219, X0 = 4, XW = 136, CELL = 6, CHY = 198;
-var MODES = [["normal", "Normal", "No clock. Peck a line that works and the chick gets dizzy while the beetles jump closer. Hints light up if you wait."],
-  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 eggs: pecking a line that works, or letting a bug through, costs one. Time left is bonus."],
+/* the screen, 160 x 240: the bar (0-10), the card (12-49), the garden beds (they never move; PITCH apart, so a strip of
+   grass about 8 px high shows between two beds; a little closer when 4 lines and a long clue need the room), the path's edge (DL), the chick on the path (CHY), the hint line on the path (BAR).
+   The beds take X0..X0+XW; the strip on the right holds the props (the watering can, the tree, the stepping stones). */
+var W = 160, H = 240, CARD = 11, FY0 = 55, PITCH = 33, DL = 200, CY = 206, BAR = 219, X0 = 4, XW = 136, CELL = 6, CHY = 198;
+var MODES = [["normal", "Normal", "No clock. Peck a line that works and the chick gets dizzy while the bugs jump ahead. Hints light up if you wait."],
+  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 eggs: pecking a line that works, or letting a bug get away, costs one. Time left is bonus."],
   ["endless", "Endless", "Waves keep coming, faster each time. 3 eggs; every 4 clears give one back."]];
 var BOARD = {normal: "bug.normal", timeattack: "bug.timeattack", endless: "bug.endless"};
 var LANG = {py: "PYTHON", html: "HTML", css: "CSS"};
@@ -380,16 +382,17 @@ var BUGPAL = {
   roly: {K: "#3b2419", h: "#5f6f84", S: "#93a3b8", s: "#76869c", d: "#6a7a90", L: "#c3cfdc", H: "#e8eef4"},
   leaf: {K: "#3b2419", h: "#5a3424", p: "#a8603a", q: "#86492c", S: "#df9150", s: "#b8703a", L: "#f2b878", H: "#fbe2c0", T: "#7a4a2a"}};
 /* BUG-ART:END */
-/* where a bug is drawn for a line whose badge is at bx: feet on the bed's front plank (by + 20), its middle on bx */
-var BDX = -8, BDY = 8;
+/* where a bug is drawn for a line whose badge is at bx: feet on the bed's front plank (by + 23), its middle on bx; a bed is
+   BEDH rows tall (its shadow is one more) */
+var BDX = -8, BDY = 11, BEDH = 25, POST = [2, 176];
 /* the crops in the beds (ChickPix outline): carrots (feathery tops, orange shoulders), radishes (pink-red), round cabbages,
    seedlings and tiny flowers; b is the bed row their bottom sits on */
 var CROP = {
-  carrot:  {b: 16, rows: ["L.G.L", ".GLG.", "..G..", ".KOK.", "..o.."]},
-  radish:  {b: 16, rows: ["G.L.G", ".GLG.", ".KRK.", "KRRrK", ".KrK."]},
-  cabbage: {b: 16, rows: [".KKK.", "KLGLK", "KGWGK", "KLGLK", ".KKK."]},
-  seed:    {b: 16, rows: ["L.L", ".G."]},
-  bloom:   {b: 16, rows: [".P.", "PYP", ".G."]}};
+  carrot:  {b: 19, rows: ["L.G.L", ".GLG.", "..G..", ".KOK.", "..o.."]},
+  radish:  {b: 19, rows: ["G.L.G", ".GLG.", ".KRK.", "KRRrK", ".KrK."]},
+  cabbage: {b: 19, rows: [".KKK.", "KLGLK", "KGWGK", "KLGLK", ".KKK."]},
+  seed:    {b: 19, rows: ["L.L", ".G."]},
+  bloom:   {b: 19, rows: [".P.", "PYP", ".G."]}};
 var CROPPAL = {K: INK, G: "#4f8a3c", L: "#8cc46b", O: "#f28434", o: "#d06a28", R: "#e0607a", r: "#b8405a", W: "#fff1e6", P: "#f6968c", Y: "#ffd65c"};
 var BFLY = [["PP.PP", "PPKPP", "PPKPP", ".P.P."], [".P.P.", ".PKP.", ".PKP.", "..K.."]];
 var EGG = ["..X..", ".XXX.", "XXXXX", "XXXXX", "XXXXX", ".XXX."];
@@ -412,9 +415,10 @@ function sprites(){
   SP.floor = garden(); SP.beds = [0, 1, 2].map(bedCv);
 }
 /* the garden behind the beds (the owner's art direction, Dec 2026): grass with flowers, a picket fence under the card with
-   climbing vines and pink flowers, a tree on the top left, a galvanized watering can by the fence, bushes and a curving
+   climbing vines and pink flowers, a galvanized watering can by the fence, a small tree standing on the grass in the right
+   strip (below the card and the clue note, clear of the fence and the beds, so nothing hides it), bushes and a curving
    path of gray stepping stones down the right, a little wooden BUG HUNT sign post, and the cream path at the bottom where
-   the chick walks. The beds cover the left part as they march down. */
+   the chick walks. The beds cover the left part. */
 function garden(){
   var c = document.createElement("canvas"); c.width = W; c.height = H; var q = c.getContext("2d"), CP = root.ChickPix, x, y, i;
   function px(a, b, w, h, col){ q.fillStyle = col; q.fillRect(a, b, w, h); }
@@ -429,12 +433,6 @@ function garden(){
   for (i = 0; i < 70; i++){ x = 2 + Math.floor(hash(i, 7) * 154); y = 64 + Math.floor(hash(i, 13) * 132);
     if (x > 138 && y < 200) continue;
     var fc = FC[i % 4]; px(x, y + 2, 1, 2, "#4f8a3c"); px(x - 1, y, 3, 1, fc); px(x, y - 1, 1, 3, fc); px(x, y, 1, 1, i % 4 === 2 ? "#ec8a3a" : "#ffd65c"); if (i % 3 === 0) px(x + 1, y + 3, 1, 1, "#7fb26c"); }
-  /* the tree on the top left (in front of the fence) */
-  if (CP){ CP.shadow(13, 84, 11, 3);
-    px(10, 70, 6, 14, INK); px(11, 70, 4, 14, "#8c5c3e"); px(11, 72, 1, 10, "#a8744f"); px(14, 70, 1, 14, "#6e4630"); px(8, 83, 2, 1, INK); px(16, 83, 2, 1, INK);
-    CP.blob(13, 63, 13, 10, "#3f7a46", INK); CP.blob(12, 61, 11, 8, "#5e9e58"); CP.blob(8, 58, 6, 4, "#86c072"); CP.blob(18, 63, 4, 3, "#86c072");
-    px(5, 56, 3, 1, "#b9e19c"); px(15, 60, 2, 1, "#b9e19c"); px(9, 66, 2, 1, "#3f7a46"); px(20, 66, 2, 1, "#3f7a46"); px(3, 63, 1, 1, "#86c072");
-    [[6, 62], [17, 57], [21, 64], [11, 67]].forEach(function(p){ px(p[0], p[1], 2, 2, "#f6968c"); px(p[0], p[1], 1, 1, "#fffcf0"); }); }
   /* the picket fence: rails behind, pointed pickets, a vine with leaves and pink flowers along the top rail */
   var fy = CARD + 39;
   px(0, fy + 4, W, 3, INK); px(0, fy + 5, W, 1, "#b0773f"); px(0, fy + 9, W, 3, INK); px(0, fy + 10, W, 1, "#b0773f");
@@ -447,51 +445,67 @@ function garden(){
     if (x % 5 === 4) px(x - 1, y + 1, 2, 1, "#5e9e58");
     if (x % 13 === 6){ px(x - 1, y - 2, 3, 1, "#f6968c"); px(x, y - 3, 1, 3, "#f6968c"); px(x, y - 2, 1, 1, "#ffd65c"); }
     if (x % 23 === 11){ px(x, y - 4, 1, 3, "#3f7a46"); px(x + 1, y - 5, 1, 1, "#5e9e58"); } }
-  /* the watering can by the fence on the right */
-  grid(q, 143, fy + 12, CAN, {K: INK, L: "#dfe4e8", M: "#a9b2bb", d: "#7f8a95", D: "#66707a"});
-  px(149, fy + 23, 13, 1, "rgba(59,36,25,.25)");
-  /* stepping stones curving down the right to the path, with bushes beside them */
+  /* the watering can by the fence on the right (high enough that a two-line clue note hides all of it, not a sliver) */
+  grid(q, 143, fy + 10, CAN, {K: INK, L: "#dfe4e8", M: "#a9b2bb", d: "#7f8a95", D: "#66707a"});
+  px(149, fy + 21, 13, 1, "rgba(59,36,25,.25)");
+  /* the tree in the right strip: its trunk on the grass at y 100, its crown (x 141-159, y 75-93) clear of the fence (which
+     ends at y 63), the clue note (y 72 at most) and the beds (x 140 at most) */
+  if (CP){ CP.shadow(150, 101, 7, 2);
+    px(147, 88, 6, 13, INK); px(148, 88, 4, 13, "#8c5c3e"); px(148, 90, 1, 9, "#a8744f"); px(151, 88, 1, 13, "#6e4630"); px(145, 100, 2, 1, INK); px(153, 100, 2, 1, INK);
+    CP.blob(150, 84, 9, 8, "#3f7a46", INK); CP.blob(149, 83, 7, 6, "#5e9e58"); CP.blob(147, 80, 4, 3, "#86c072"); CP.blob(154, 85, 2, 2, "#86c072");
+    px(145, 78, 2, 1, "#b9e19c"); px(152, 81, 2, 1, "#b9e19c");
+    [[144, 84], [153, 79], [150, 88]].forEach(function(p){ px(p[0], p[1], 2, 2, "#f6968c"); px(p[0], p[1], 1, 1, "#fffcf0"); }); }
+  /* stepping stones curving down the right to the path (where an escaping bug runs off), with bushes beside them */
   if (CP){ CP.bush(143, 106); CP.bush(141, 148); }
-  [[146, 77, 1], [149, 84, 0], [145, 92, 0], [142, 100, 1], [141, 128, 0], [144, 136, 1], [148, 143, 0], [151, 168, 1], [148, 175, 0], [143, 182, 1], [146, 190, 0]].forEach(function(s){
+  [[141, 128, 0], [144, 136, 1], [148, 143, 0], [151, 168, 1], [148, 175, 0], [143, 182, 1], [146, 190, 0]].forEach(function(s){
     grid(q, s[0], s[1], s[2] ? STONE2 : STONE, {K: INK, L: "#d3d5cf", M: "#aaada6", d: "#878a84"}); });
-  /* the little wooden sign post that says BUG HUNT */
-  var sx = 2, sy = 176;
+  /* the little wooden sign post that says BUG HUNT, on its own canvas (SP.post, drawn at POST): a game draws it only when
+     no bed stands in front of it */
+  var pc = document.createElement("canvas"), q0 = q; pc.width = 22; pc.height = 25; q = pc.getContext("2d"); var sx = 0, sy = 0;
   px(sx + 9, sy + 14, 3, 10, INK); px(sx + 10, sy + 14, 1, 9, "#8c5c3e"); px(sx + 7, sy + 23, 7, 1, "rgba(59,36,25,.3)");
   px(sx + 1, sy, 19, 15, INK); px(sx, sy + 1, 21, 13, INK); px(sx + 1, sy + 1, 19, 13, "#d9a066"); px(sx + 1, sy + 1, 19, 1, "#ebc48f"); px(sx + 1, sy + 13, 19, 1, "#b98450");
   px(sx + 1, sy + 7, 19, 1, "#c48d55");
   function word(s, X, Y){ for (var n = 0; n < s.length; n++){ PF[s[n]].forEach(function(r, j){ for (var m = 0; m < r.length; m++) if (r[m] === "#") px(X + m, Y + j, 1, 1, INK); }); X += PF[s[n]][0].length + 1; } }
-  word("BUG", sx + 5, sy + 1); word("HUNT", sx + 2, sy + 8);
+  word("BUG", sx + 5, sy + 1); word("HUNT", sx + 2, sy + 8); q = q0; SP.post = pc;
   /* pebbles on the path */
   for (i = 0; i < 10; i++) px(6 + i * 16, DL + 10 + (i % 3) * 3, 2, 1, "#cbb48a");
   return c;
 }
-/* a raised bed, cached (three crop patterns): a wooden frame with darker ends and wood grain on its front plank, dark soil
-   with varied crops. Rows are relative to the line's row y: the sign covers rows 0-11 on the left, the frame runs from
-   row 3 to row 20, and tall crops poke up above the back plank. */
+/* a raised bed, cached (three soil patterns): a wooden frame with darker ends and wood grain on its front plank, dark soil
+   with a back row of leaves. Rows are relative to the line's row y: the sign covers rows 0-11 on the left, the frame runs
+   from row 3 to row 24 (the bed is BEDH tall), and the bugs crawl on rows 11-23, under the sign. The front row of crops (the ones the bugs eat) is drawn each frame by crops(). */
 function bedCv(v){
-  var c = document.createElement("canvas"); c.width = XW; c.height = 23; var q = c.getContext("2d"), x;
+  var c = document.createElement("canvas"); c.width = XW; c.height = BEDH + 1; var q = c.getContext("2d"), x;
   function px(a, b, w, h, col){ q.fillStyle = col; q.fillRect(a, b, w, h); }
-  px(1, 3, XW - 2, 19, INK); px(0, 4, XW, 17, INK);
-  px(2, 4, XW - 4, 1, PLANK_HI); px(2, 5, XW - 4, 12, SOIL); px(2, 5, XW - 4, 1, SOIL2);
+  px(1, 3, XW - 2, 22, INK); px(0, 4, XW, 20, INK);
+  px(2, 4, XW - 4, 1, PLANK_HI); px(2, 5, XW - 4, 15, SOIL); px(2, 5, XW - 4, 1, SOIL2);
   /* soil: furrows and crumbs */
-  for (x = 3; x < XW - 3; x++){ if ((x * 7 + v * 3) % 11 < 2) px(x, 8, 1, 1, SOIL2); if ((x * 5 + v) % 13 < 2) px(x, 12, 1, 1, SOIL2); if ((x * 3 + v * 5) % 17 === 0) px(x, 10, 1, 1, "#946038"); if ((x * 11 + v) % 19 === 0) px(x, 15, 1, 1, "#946038"); }
+  for (x = 3; x < XW - 3; x++){ if ((x * 7 + v * 3) % 11 < 2) px(x, 8, 1, 1, SOIL2); if ((x * 5 + v) % 13 < 2) px(x, 12, 1, 1, SOIL2); if ((x * 3 + v * 5) % 17 === 0) px(x, 10, 1, 1, "#946038"); if ((x * 11 + v) % 19 === 0) px(x, 15, 1, 1, "#946038"); if ((x * 13 + v * 7) % 23 === 0) px(x, 18, 1, 1, "#946038"); }
   /* the front plank: a lit top edge, wood grain, a shaded bottom, two seams with nails */
-  px(1, 17, XW - 2, 1, INK); px(1, 18, XW - 2, 1, PLANK_HI); px(1, 19, XW - 2, 1, PLANK); px(1, 20, XW - 2, 1, PLANK_DK);
-  for (x = 5; x < XW - 5; x += 6){ var l = 2 + (x * 3 + v) % 3; px(x + (v % 2), 19, l, 1, "#c99560"); }
-  [45, 91].forEach(function(s){ px(s, 17, 1, 4, INK); px(s - 2, 19, 1, 1, "#8c5c3e"); px(s + 2, 19, 1, 1, "#8c5c3e"); });
+  px(1, 20, XW - 2, 1, INK); px(1, 21, XW - 2, 1, PLANK_HI); px(1, 22, XW - 2, 1, PLANK); px(1, 23, XW - 2, 1, PLANK_DK);
+  for (x = 5; x < XW - 5; x += 6){ var l = 2 + (x * 3 + v) % 3; px(x + (v % 2), 22, l, 1, "#c99560"); }
+  [45, 91].forEach(function(s){ px(s, 20, 1, 4, INK); px(s - 2, 22, 1, 1, "#8c5c3e"); px(s + 2, 22, 1, 1, "#8c5c3e"); });
   /* the corner posts, darker */
-  [[1, 4], [XW - 5, XW - 2]].forEach(function(p){ px(p[0], 3, 4, 18, "#b98450"); px(p[0], 3, 4, 1, PLANK_HI); px(p[0] + 1, 4, 1, 16, PLANK); px(p[1], 3, 1, 18, INK); });
-  px(4, 3, 1, 18, INK); px(XW - 5, 3, 1, 18, INK); px(0, 3, 1, 18, INK); px(XW - 1, 3, 1, 18, INK); px(1, 2, 4, 1, INK); px(XW - 5, 2, 4, 1, INK); px(1, 21, XW - 2, 1, INK);
-  px(2, 22, XW - 4, 1, "rgba(59,36,25,.22)");
-  /* the crops: baby carrots, radishes, cabbages, seedlings and tiny flowers, in a row along the front */
-  var pat = [["carrot", "cabbage", "radish", "seed", "carrot", "bloom", "radish", "cabbage", "carrot", "seed"], ["radish", "carrot", "seed", "cabbage", "carrot", "radish", "bloom", "carrot", "cabbage", "seed"], ["cabbage", "seed", "carrot", "radish", "bloom", "carrot", "cabbage", "radish", "seed", "carrot"]][v];
-  for (var n = 0, X = 10 + v * 3; X < XW - 9; X += 9, n++){
-    var cr = CROP[pat[n % pat.length]], wd = cr.rows[0].length; grid(q, X - (wd >> 1), cr.b - cr.rows.length + 1, cr.rows, CROPPAL);
-    /* a second, back row of leaves (seen right of the sign) */
-    if (n % 2 === 0) grid(q, X + 3, 6, ["G.L", ".G."], CROPPAL); }
+  [[1, 4], [XW - 5, XW - 2]].forEach(function(p){ px(p[0], 3, 4, 21, "#b98450"); px(p[0], 3, 4, 1, PLANK_HI); px(p[0] + 1, 4, 1, 19, PLANK); px(p[1], 3, 1, 21, INK); });
+  px(4, 3, 1, 21, INK); px(XW - 5, 3, 1, 21, INK); px(0, 3, 1, 21, INK); px(XW - 1, 3, 1, 21, INK); px(1, 2, 4, 1, INK); px(XW - 5, 2, 4, 1, INK); px(1, 24, XW - 2, 1, INK);
+  px(2, 25, XW - 4, 1, "rgba(59,36,25,.22)");
+  /* a back row of leaves (seen right of the sign) */
+  for (var n = 0, X = 10 + v * 3; X < XW - 9; X += 18, n++) grid(q, X + 3, 6, ["G.L", ".G."], CROPPAL);
   return c;
 }
 function bed(by, i){ g.drawImage(SP.beds[((i % 3) + 3) % 3], X0, by); }
+/* the front row of crops on bed v at row by, every 9 px from x0 to x1 (their middles): baby carrots, radishes, cabbages,
+   seedlings and tiny flowers. A crop whose middle is at or left of eat has been nibbled: a dark bite hole and a chewed stalk
+   are left, so the trail behind a bug shows how far it has come. */
+var CPAT = ["carrot", "cabbage", "radish", "seed", "carrot", "bloom", "radish", "cabbage", "seed"];
+function crops(x0, x1, by, v, eat){
+  /* the chewed trail: pale crumbs along the soil from the start to the bug */
+  g.fillStyle = "#c08a55"; for (var T = x0 - 4; T < Math.min(eat, x1 + 6); T += 3) g.fillRect(T, by + 19, 2, 1);
+  for (var n = 0, X = x0; X <= x1; X += 9, n++){
+    if (X <= eat){ g.fillStyle = "#4a2a16"; g.fillRect(X - 2, by + 17, 5, 2);
+      g.fillStyle = "#e0c98e"; g.fillRect(X, by + 14, 1, 3); g.fillStyle = "#8cc46b"; g.fillRect(X - 2, by + 16, 1, 1); g.fillRect(X + 2, by + 15, 1, 1); continue; }
+    var cr = CROP[CPAT[(n + v * 3) % CPAT.length]], wd = cr.rows[0].length; grid(g, X - (wd >> 1), by + cr.b - cr.rows.length + 1, cr.rows, CROPPAL); }
+}
 
 /* ---------- pools ---------- */
 var PARTS = [], POPS = [];
@@ -515,7 +529,7 @@ function popup(x, y, t, col, box){ for (var k = 0; k < POPS.length; k++){ var p 
 function newGame(mode, plan){
   var seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0, rng = R.rng(seed);
   G = {mode: mode, rng: rng, plan: plan || (mode === "endless" ? null : CORE.standard(rng, cfg().recent || [])), recent: [], n: -1, stage: 0, p: null, lines: [],
-    fy: FY0, fy0: FY0, fyEnd: FY0, travel: 1, speed: 0, t: 0, sub: "stage", cx: W / 2, keyT: 0, frozen: 0, bullet: {on: false, x: 0, y: 0},
+    fy: FY0, fy0: FY0, prog: 0, speed: 0, esc: null, t: 0, sub: "stage", cx: W / 2, keyT: 0, frozen: 0, bullet: {on: false, x: 0, y: 0},
     lives: TUNE.lives, clock: TUNE.clock, score: 0, streak: 0, wrongW: 0, shots: 0, hits: 0, wrongs: 0, breaches: 0, clears: 0, log: [],
     toast: null, toastT: 0, hint: false, tip: false, beat: 0, beatN: 0, shake: 0, end: "", aim: -1, flash: -1, flashT: 0,
     /* looks only (never read by the rules): the chick's hop and peck, beetles hopping away, the bed layout */
@@ -531,11 +545,13 @@ function nextWave(){
   var st = CORE.stageOf(G.mode, G.n, p), newStage = st !== G.stage && (G.mode !== "endless" || G.n < 12 || G.n === 12);
   G.stage = st; G.p = p; G.wrongW = 0; G.hint = false; G.tip = false; G.toast = null; G.toastT = 0; G.bullet.on = false; G.frozen = 0; G.aim = -1; G.flash = -1;
   G.lines = p.code.map(function(t){ return {t: t, fine: false, fixed: false, bug: false}; });
-  var N = p.code.length; G.fy0 = FY0 + clueH(p); G.fyEnd = DL - N * PITCH + 1; G.travel = G.fyEnd - G.fy0;
-  var secs = G.mode === "endless" ? Math.max(TUNE.endlessMin, TUNE.descend.endless - TUNE.endlessFaster * G.n) : TUNE.descend[G.mode];
-  G.speed = G.travel / secs; G.fy = G.fy0 - 46; G.beat = 0;
-  /* the chick starts under no beetle: halfway between two columns (or at the edge for one), and the pull waits for the player */
-  var zw = (XW - 8) / N; G.cx = Math.round(X0 + 4 + zw * Math.max(1, Math.floor(N / 2))); if (N % 2 === 0) G.cx = Math.round(X0 + 4 + zw * (N / 2)); G.moved = false;
+  /* the beds never move: they sit under the card (and its clue), a few px lower when there's room */
+  var N = p.code.length; G.fy0 = FY0 + clueH(p); G.pitch = N > 1 ? Math.min(PITCH, Math.floor((BEDS_MAX - BEDH - G.fy0) / (N - 1))) : PITCH;
+  G.fy = G.fy0 + Math.max(0, Math.min(6, BEDS_MAX - (G.fy0 + (N - 1) * G.pitch + BEDH)));
+  var secs = G.mode === "endless" ? Math.max(TUNE.endlessMin, TUNE.crawl.endless - TUNE.endlessFaster * G.n) : TUNE.crawl[G.mode];
+  G.prog = 0; G.speed = 1 / secs; G.esc = null; G.beat = 0; G.ln = lanes(N);
+  /* the chick starts in the middle of the path, under no bug (the last bug starts at x 62 at most), and the pull waits for the player */
+  G.cx = Math.round(W / 2); G.moved = false;
   G.sub = newStage ? "stage" : "intro"; G.t = 0;
   G.lay = null; G.pk = null; G.away = []; G.bub = null; G.vis.mode = "ground"; G.vis.y = CHY; G.vis.x = G.vis.lx = G.cx;
   if (newStage) say("Stage " + st + ": " + CORE.STAGES[st].name.toLowerCase() + ". " + CORE.STAGES[st].text);
@@ -547,9 +563,13 @@ function announce(){
   say(waveLabel() + ". Goal: " + p.goal + " Want: " + CORE.wantShow(p).replace(/\n/g, ", ") + ". Got: " + CORE.gotShow(p).replace(/\n/g, ", ") + ". " +
     p.code.map(function(l, i){ return "Line " + (i + 1) + ": " + l.trim(); }).join(". ") + ". Press a line number to peck that line.");
 }
-function badgeX(i){ var N = G.lines.length, zw = (XW - 8) / N; return Math.round(X0 + 4 + zw * (i + .5) + sway()); }
-function sway(){ return RM ? 0 : Math.round(Math.sin(G.t * 1.6) * 3); }
-function rowY(i){ return Math.round(G.fy) + i * PITCH; }
+/* the crawl lanes: every bug crawls the same distance d (so the real bug is as far from its flag as the others, whatever its
+   line), line i's bug starting s px right of line i-1's, so no two bugs are ever within reach of the same peck */
+var BEDS_MAX = 197, LANE_A = X0 + 10, LANE_END = X0 + XW - 18;
+function lanes(N){ var s = N <= 2 ? 24 : 16; return {a: LANE_A, s: s, d: LANE_END - LANE_A - (N - 1) * s}; }
+function bugX(i, pr){ var L = G.ln || lanes(G.lines.length); return Math.round(L.a + L.s * i + L.d * Math.min(1, Math.max(0, pr))); }
+function badgeX(i){ return bugX(i, G.prog); }
+function rowY(i){ return Math.round(G.fy) + i * (G.pitch || PITCH); }
 function aimed(){ var best = -1, bd = 99; for (var i = 0; i < G.lines.length; i++){ if (G.lines[i].fine) continue; var d = Math.abs(badgeX(i) - G.cx); if (d < bd){ bd = d; best = i; } } return bd <= 7 ? best : -1; }
 function toast(t, secs){ G.toast = t; G.toastT = secs || 2.6; say(t); }
 
@@ -563,7 +583,7 @@ function hitLine(i){
   G.pk = {i: i, x: badgeX(i), y: rowY(i), t: 0, ok: i === p.bug, fresh: true};
   if (i === p.bug){
     G.hits++; G.clears++; G.streak++; L.fixed = true;
-    var frac = Math.max(0, 1 - (G.fy - G.fy0) / G.travel), pts = TUNE.pts.clear + Math.round(TUNE.pts.speed * frac) + TUNE.pts.streak * Math.min(5, G.streak - 1) + (G.wrongW ? 0 : TUNE.pts.clean);
+    var frac = Math.max(0, 1 - G.prog), pts = TUNE.pts.clear + Math.round(TUNE.pts.speed * frac) + TUNE.pts.streak * Math.min(5, G.streak - 1) + (G.wrongW ? 0 : TUNE.pts.clean);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.n));
     G.score += pts; R.sfx("clear"); burst(badgeX(i), rowY(i) + 15, 30); bubble(i, "PECK!", "+" + pts);
     if (G.mode === "endless" && G.clears % TUNE.endlessBonus === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(W - 24, 16, "+1 EGG", P.cream); }
@@ -571,18 +591,19 @@ function hitLine(i){
     toast("Line " + (i + 1) + " was the bug! " + p.why, TUNE.clearSecs);
   } else {
     G.wrongs++; G.wrongW++; G.streak = 0; L.fine = true; G.flash = i; G.flashT = 1.2; G.score = Math.max(0, G.score - TUNE.pts.wrong);
-    G.fy = Math.min(G.fyEnd, G.fy + G.travel * TUNE.wrongDrop[G.mode]);
+    G.prog = Math.min(1, G.prog + TUNE.wrongDrop[G.mode]);
     G.away.push({i: i, x: badgeX(i), t: 0});
     R.sfx("wrong"); bubble(i, "MISS", "-" + TUNE.pts.wrong);
-    if (G.mode === "normal"){ G.frozen = TUNE.freeze; toast("Line " + (i + 1) + " works! The chick is dizzy for a moment, and the beetles jump closer.", 2.4); }
+    if (G.mode === "normal"){ G.frozen = TUNE.freeze; toast("Line " + (i + 1) + " works! The chick is dizzy for a moment, and the bugs jump ahead.", 2.4); }
     else { G.lives--; if (!RM) G.shake = .25; toast("Line " + (i + 1) + " works! You lose an egg.", 2.2); if (G.lives <= 0){ log(false); G.sub = "breach"; G.t = 0; G.lines[G.p.bug].bug = true; G.endAfter = true; } }
   }
 }
 function log(ok){ var p = G.p; G.log.push({id: p.id, goal: p.goal, l: p.l, k: p.k, ok: ok, wrong: G.wrongW, stage: G.stage, why: p.why, bad: p.code[p.bug], fix: p.fix, line: p.bug + 1}); }
+/* the real bug reached the flag at the end of its bed: it runs off into the garden, and an egg is lost */
 function breach(){
   G.breaches++; G.lives--; G.streak = 0; G.lines[G.p.bug].bug = true; log(false); R.sfx("lose"); if (!RM) G.shake = .35;
-  G.sub = "breach"; G.t = 0; G.bullet.on = false;
-  toast("It got through! The bug was line " + (G.p.bug + 1) + ". " + G.p.why, TUNE.breachSecs);
+  G.sub = "breach"; G.t = 0; G.bullet.on = false; G.esc = {i: G.p.bug, x: badgeX(G.p.bug)};
+  toast("It got away! The bug was line " + (G.p.bug + 1) + ". " + G.p.why, TUNE.breachSecs);
   if (G.lives <= 0) G.endAfter = true;
 }
 function over(label){
@@ -601,7 +622,7 @@ function step(dt){
   particles(dt); steer(dt); looks(dt);
   var sub = G.sub;
   if (sub === "stage"){ if (G.t > TUNE.stageSecs){ G.sub = "intro"; G.t = 0; announce(); } return; }
-  if (sub === "intro"){ G.fy = Math.min(G.fy0, G.fy0 - 46 + 46 * Math.min(1, G.t / TUNE.introSecs)); if (G.t > TUNE.introSecs){ G.fy = G.fy0; G.sub = "live"; G.t = 0; } return; }
+  if (sub === "intro"){ if (G.t > TUNE.introSecs){ G.sub = "live"; G.t = 0; } return; }
   if (sub === "clear"){ if (G.t > TUNE.clearSecs) nextWave(); return; }
   if (sub === "breach"){ if (G.t > TUNE.breachSecs){ if (G.endAfter) over("GAME OVER"); else nextWave(); } return; }
   if (sub === "end"){ if (G.t > 1.8) results(); return; }
@@ -609,15 +630,15 @@ function step(dt){
   if (G.mode === "timeattack"){ var before = Math.ceil(G.clock); G.clock -= dt; if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) R.sfx("tick"); if (G.clock <= 0){ G.clock = 0; return over("TIME UP!"); } }
   if (G.mode === "normal"){ if (!G.hint && G.t > TUNE.hintAt){ G.hint = true; R.sfx("tick"); } if (!G.tip && G.t > TUNE.tipAt && G.p.tip){ G.tip = true; } }
   if (G.frozen > 0) G.frozen -= dt;
-  G.fy += G.speed * dt;
-  /* the march: a low beat that speeds up in the last stretch */
-  var prog = (G.fy - G.fy0) / G.travel; G.beat -= dt;
+  G.prog = Math.min(1, G.prog + G.speed * dt);
+  /* the crawl: a low beat that speeds up in the last stretch */
+  var prog = G.prog; G.beat -= dt;
   if (prog > .5 && G.beat <= 0){ G.beat = .95 - .6 * prog; AFX.tone(R.mf([45, 43, 41, 40][G.beatN++ % 4]), 0, .09, "square", .09); }
   if (G.bullet.on){ var b = G.bullet; b.y -= TUNE.bullet * dt;
     for (k = 0; k < G.lines.length; k++){ if (G.lines[k].fine) continue; var by = rowY(k), bx = badgeX(k);
-      if (b.y <= by + 8 && b.y >= by - 2 && Math.abs(b.x - bx) <= 7){ b.on = false; hitLine(k); break; } }
+      if (b.y <= by + 12 && b.y >= by + 2 && Math.abs(b.x - bx) <= 7){ b.on = false; hitLine(k); break; } }
     if (b.y < CARD + 40) b.on = false; }
-  if (G.sub === "live" && G.fy >= G.fyEnd) breach();
+  if (G.sub === "live" && G.prog >= 1) breach();
 }
 function particles(dt){
   for (var k = 0; k < PARTS.length; k++){ var p = PARTS[k]; if (p.life <= 0) continue; p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 110 * dt; }
@@ -658,17 +679,18 @@ function peckLine(i){ if (!G || G.sub !== "live" || G.frozen > 0 || G.bullet.on 
 var DEMO_T = 15;
 function startDemo(then){
   afterDemo = then; state = "demo"; paused = false; R.play(true); R.unlock();
-  var m = "normal"; G = null; newGame(m, [CORE.DEMO]); G.sub = "live"; G.fy = G.fy0 + 4; G.hint = false; G.speed = 0;
-  G.cx = 18; G.vis.x = G.vis.lx = 18; demo = {t: 0, fired: false}; setFire(true); screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the goal. WANT is what the program should show; GOT is what it shows. 2: find the line that makes GOT wrong. 3: tap that line, or press its number, and the chick pecks its beetle. Press Space to skip.");
+  var m = "normal"; G = null; newGame(m, [CORE.DEMO]); G.sub = "live"; G.hint = false; G.speed = 0;
+  G.cx = 22; G.vis.x = G.vis.lx = 22; demo = {t: 0, fired: false}; setFire(true); screen.fit(); cv.focus({preventScroll: true});
+  say("How to play. 1: read the goal. WANT is what the program should show; GOT is what it shows. 2: find the line that makes GOT wrong. 3: tap that line, or press its number, and the chick pecks its bug. Peck the bug before it eats its way to the end of the bed! Press Space to skip.");
 }
 function demoStep(dt){
   var d = demo; d.t += dt; G.t += dt; particles(dt); looks(dt);
   if (G.toastT > 0) G.toastT -= dt;
   if (d.t > 3) G.hint = true;
+  if (!d.fired) G.prog = Math.min(.3, d.t * .03);   /* the bugs crawl a little, eating as they go */
   if (d.t > 5.5 && d.t < 9.6){ var tx = badgeX(1); G.cx += R.clamp(tx - G.cx, -40 * dt, 40 * dt); }
   if (d.t > 9.6 && !d.fired){ d.fired = true; G.bullet.on = true; G.bullet.x = Math.round(G.cx); G.bullet.y = CY - 2; R.sfx("launch"); }
-  if (G.bullet.on){ G.bullet.y -= TUNE.bullet * dt; var by = rowY(1); if (G.bullet.y <= by + 8){ G.bullet.on = false; G.lines[1].fixed = true; R.sfx("clear");
+  if (G.bullet.on){ G.bullet.y -= TUNE.bullet * dt; var by = rowY(1); if (G.bullet.y <= by + 12){ G.bullet.on = false; G.lines[1].fixed = true; R.sfx("clear");
     G.pk = {i: 1, x: badgeX(1), y: by, t: 0, ok: true, fresh: true}; burst(badgeX(1), by + 15, 30); bubble(1, "PECK!", "");
     G.toast = "Line 2 was the bug! " + CORE.DEMO.why; G.toastT = 99; } }
   if (d.t > DEMO_T) endDemo();
@@ -679,7 +701,7 @@ function demoCaption(){
   return t < 5.5 ? ["1. READ THE CARD", "WANT: what it should show. GOT: what it shows. ▪ = new line."] :
     t < 9.6 ? ["2. FIND THE LINE", "Mgui in GOT comes from line 2. Tap that line."] :
     t < 12.6 ? ["3. PECK!", "The chick hops there and pecks the beetle. Bug fixed!"] :
-    ["YOUR TURN!", "Pecking a line that works costs you, so read first!"];
+    ["YOUR TURN!", "Peck the bug before it eats its way to the end of the bed!"];
 }
 
 /* ---------- drawing ---------- */
@@ -693,17 +715,17 @@ function draw(now){
   SX = 0; SY = 0; if (G.shake > 0 && !RM){ SX = Math.random() < .5 ? -1 : 1; SY = Math.random() < .5 ? -1 : 0; }
   g.save(); g.translate(SX, SY);
   g.drawImage(SP.floor, 0, 0);
+  if (G.sub === "stage" || !G.lines.length || rowY(G.lines.length - 1) + BEDH <= POST[1]) g.drawImage(SP.post, POST[0], POST[1]);
   if (G.sub !== "stage") butterflies(now);
   hud(); card(now);
-  /* the edge of the path: a row of pebbles, rose when the beds are close, readable by its pattern too */
-  var danger = G.sub === "live" && (G.fy - G.fy0) / G.travel > .7;
-  g.fillStyle = danger ? "#e0583a" : "#c4a77c"; for (i = 2; i < W - 2; i += 6) g.fillRect(i, DL + 1, 3, 2);
+  /* the edge of the path: a row of pebbles */
+  g.fillStyle = "#c4a77c"; for (i = 2; i < W - 2; i += 6) g.fillRect(i, DL + 1, 3, 2);
   if (G.sub !== "stage") formation(now);
   bottomBar();
   g.restore();
   /* the top layer */
   g = TG; g.save(); g.translate(SX, SY);
-  aimLine(); away(now); flyOff(); if (state === "demo") demoOverlay(now); chick(now);
+  aimLine(); away(now); flyOff(); escape(); if (state === "demo") demoOverlay(now); chick(now);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue;
     if (q.box){ var bw = measure(q.t) + 5, bx = Math.round(R.clamp(q.x - bw / 2, 1, W - bw - 1)), by = Math.round(q.y);
@@ -713,9 +735,9 @@ function draw(now){
     g.fillStyle = B.bad ? RED : INK; g.fillRect(B.x - 1, Y - 1, B.w + 2, 12); g.fillStyle = PAPER; g.fillRect(B.x, Y, B.w, 10);
     txt(B.t, B.x + 3, Y + 1, B.bad ? RED : INK); }
   if (G.sub === "stage") stageCard();
-  else if (G.sub === "intro") big(waveLabel(), P.cream, LANG[G.p.l], 170);
-  else if (G.sub === "clear") big(G.wrongW ? "BUG FIXED!" : "BUG SQUASHED!", P.gold, "", DL - 20);
-  else if (G.sub === "breach") big(G.endAfter && G.lives <= 0 ? "OUT OF EGGS" : "IT GOT THROUGH", P.pink, "", DL + 4);
+  else if (G.sub === "intro") big(waveLabel(), P.cream, LANG[G.p.l], DL + 2);
+  else if (G.sub === "clear") big(G.wrongW ? "BUG FIXED!" : "BUG SQUASHED!", P.gold, "", DL + 4);
+  else if (G.sub === "breach") big(G.endAfter && G.lives <= 0 ? "OUT OF EGGS" : "IT GOT AWAY!", P.pink, "", DL + 4);
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 150);
   if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(-2, -2, W + 4, H + 4); }
   g.restore();
@@ -791,25 +813,41 @@ function brackets(bx, by){
     g.fillStyle = INK; g.fillRect(Math.min(x, x + dx * 4) - 1, y - 1, 6, 3); g.fillRect(x - 1, Math.min(y, y + dy * 4) - 1, 3, 6);
     g.fillStyle = P.gold; g.fillRect(Math.min(x, x + dx * 3), y, 4, 1); g.fillRect(x, Math.min(y, y + dy * 3), 1, 4); });
 }
+/* the flag at the end of a bed (where a bug gets away): a little stake with a pennant, under the sign's row; it waves red
+   and gold in the last stretch (and the low beat speeds up) */
+function flag(x, by, hot){
+  g.fillStyle = INK; g.fillRect(x - 1, by + 13, 3, 10); g.fillStyle = "#8c5c3e"; g.fillRect(x, by + 14, 1, 8);
+  var c = hot && !RM && Math.floor(G.t * 4) % 2 ? P.gold : "#e0583a";
+  grid(g, x + 2, by + 13, ["KKKK.", "KcccK", "KccK.", "KK..."], {K: INK, c: c});
+}
 function formation(now){
   var N = G.lines.length, fr = crawl(G.sub === "live" || G.sub === "breach" ? G.t : 0), aim = G.sub === "live" ? aimed() : -1, lay = layout(); G.aim = aim;
+  var hot = G.sub === "live" && G.prog > .7;
   for (var i = 0; i < N; i++){
-    var L = G.lines[i], by = rowY(i), bx = badgeX(i), t = L.fixed ? G.p.fix : L.t;
+    var L = G.lines[i], by = rowY(i), bx = badgeX(i), t = L.fixed ? G.p.fix : L.t, x0 = bugX(i, 0), x1 = bugX(i, 1);
     bed(by, i);
+    /* the crops along this bug's way, nibbled up to where it is now; the flag where the way ends */
+    crops(x0 + 6, x1 + 4, by, i % 3, bx); flag(x1 + 12, by, hot);
     var st = L.fixed ? 2 : L.bug ? 4 : i === aim ? 1 : L.fine ? 3 : 0;
     sign(X0, by, lay.w, st);
     hq(t, X0 + 4, by + 6, lay.z, L.fine ? "#8d7a66" : CODE, {code: true, cols: L.fine ? null : codeCols(t, L.fixed ? "#2f5d2a" : CODE)});
-    /* the beetle that carries the line, with its number */
-    /* fixed or works: a check mark on the sign's right end (the toast says which); the beetle is gone */
+    /* fixed or works: a check mark on the sign's right end (the toast says which); the bug is gone */
     if (L.fixed || L.fine){ var ck = X0 + lay.w - 11; g.fillStyle = L.fixed ? "#3f7a46" : "#b9a58a"; g.fillRect(ck, by + 2, 9, 8);
       txt("✓", ck + 5, by + 2, PAPER, {align: "center"}); }
+    else if (G.esc && G.esc.i === i){ txt("BUG", x1 - 10, by + 14, P.pink, {align: "right", shadow: P.ink}); }   /* it ran off: escape() draws it */
     else { var kd = L.bug ? "lady" : i === aim ? "gold" : kindOf(i), f = fr;
       /* the one the chick is under: the golden beetle, glistening now and then, in gold corner brackets (a shape, not only a color) */
       if (kd === "gold"){ if (!f && !RM && Math.floor(G.t * 2.5) % 2) f = 3; brackets(bx, by); }
       g.drawImage(SP[kd][f], bx + BDX, by + BDY);
-      txt(String(i + 1), bx + (kd === "gold" ? 12 : 10), by + 12, L.bug ? P.pink : i === aim ? P.gold : P.cream, {shadow: P.ink});
-      if (L.bug) txt("BUG", bx - 10, by + 12, P.pink, {align: "right", shadow: P.ink}); }
+      /* its number on the trail behind it (the flag is in front) */
+      txt(L.bug ? "BUG" : String(i + 1), bx - (kd === "gold" ? 11 : 9), by + 14, L.bug ? P.pink : i === aim ? P.gold : P.cream, {align: "right", shadow: P.ink}); }
   }
+}
+/* the bug that got away: the ladybug scurries past the flag, off the bed and away over the stepping stones, fading out */
+function escape(){
+  var e = G.esc; if (!e || G.sub !== "breach") return;
+  var f = Math.min(1, G.t / 1.6), x = e.x + BDX + 70 * f, y = rowY(e.i) + BDY + 30 * f * f;
+  g.globalAlpha = f < .6 ? 1 : Math.max(0, (1 - f) / .4); g.drawImage(SP.lady[crawl(G.t + .01) || 1], Math.round(x), Math.round(y)); g.globalAlpha = 1;
 }
 /* a few butterflies over the grass, slow and small */
 function butterflies(now){
@@ -840,7 +878,7 @@ function flyOff(){
 function aimLine(){
   if (!G.lines.length || (G.sub !== "live" && state !== "demo") || G.vis.mode !== "ground") return;
   var a = state === "demo" ? (Math.abs(badgeX(1) - G.cx) <= 7 ? 1 : -1) : G.aim; if (a < 0) return;
-  var top = rowY(a) + 21, x = Math.round(G.cx);
+  var top = rowY(a) + BEDH - 1, x = Math.round(G.cx);
   for (var y = CHY - 3; y > top; y -= 4){ g.fillStyle = INK; g.fillRect(x, y, 1, 2); g.fillStyle = P.gold; g.fillRect(x + 1, y, 1, 2); }
 }
 /* the chick with the Prize Counter hat (shared/prizes.js ICAPrizes.drawWorn) */
@@ -857,7 +895,7 @@ function bottomBar(){
   if (state === "demo"){ return; }
   var lines, tipOn = G.sub === "live" && G.tip;
   if (tipOn) lines = wrap("TIP: " + G.p.tip, 150).slice(0, 2);
-  else if (G.sub === "live" && G.n === 0 && G.mode === "normal" && G.t < 8) lines = [R.coarse() ? "TAP A LINE TO HOP THERE" : "CLICK A LINE OR PRESS 1-" + G.lines.length];
+  else if (G.sub === "live" && G.n === 0 && G.mode === "normal" && G.t < 10) lines = [R.coarse() ? "TAP A LINE TO HOP THERE" : "CLICK A LINE OR PRESS 1-" + G.lines.length, "PECK IT BEFORE THE FLAG!"];
   else lines = ["STAGE " + G.stage + " - " + CORE.STAGES[G.stage].name];
   var y0 = lines.length > 1 ? BAR + 2 : BAR + 7;
   lines.forEach(function(l, k){ txt(l, W / 2, y0 + k * 10, tipOn ? BROWN : INK, {align: "center"}); });
@@ -872,7 +910,7 @@ function stageCard(){
   lines.forEach(function(l, k){ txt(l, W / 2, y + 37 + k * 9, P.ink, {align: "center"}); });
 }
 function demoOverlay(now){
-  var c = demoCaption(), lines = wrap(c[1], 112), y = 142, h = 18 + lines.length * 9;
+  var c = demoCaption(), lines = wrap(c[1], 112), h = 18 + lines.length * 9, y = Math.max(142, rowY(G.lines.length - 1) + BEDH + 2);
   panelBox(6, y, W - 12, h);
   if (SP.mugi) g.drawImage(SP.mugi, 9, y + 3);
   txt(c[0], 33, y + 3, BROWN); lines.forEach(function(l, k){ txt(l, 33, y + 13 + k * 9, P.ink); });
@@ -885,7 +923,7 @@ function demoOverlay(now){
 }
 /* the title: the logo on a cream note, a bed with beetles, a sign with a broken line, the chick and Mugi on the path */
 function drawTitle(now){
-  g.drawImage(SP.floor, 0, 0);
+  g.drawImage(SP.floor, 0, 0); g.drawImage(SP.post, POST[0], POST[1]);
   var t = title.t, fr = RM ? 0 : Math.floor(t * 4) % 2;
   SX = 0; SY = 0;
   g.fillStyle = INK; g.fillRect(0, 0, W, CARD);
@@ -895,12 +933,12 @@ function drawTitle(now){
   titleBirds(t);
   /* a bed with crawling beetles; one of them, red, is the bug */
   var off = RM ? 0 : Math.round(Math.sin(t * 1.2) * 6), by = 76;
-  bed(by - 12, 1);
+  bed(by - 12, 1); crops(16, 130, by - 12, 1, -99);
   var tf = crawl(t), kinds = ["leaf", "roly", "lady", "leaf"];
-  for (var i = 0; i < 4; i++) g.drawImage(SP[kinds[i]][tf], 10 + i * 32 + off, by - 4);
+  for (var i = 0; i < 4; i++) g.drawImage(SP[kinds[i]][tf], 10 + i * 32 + off, by - 12 + BDY);
   /* the broken line on its sign, over its own bed, with the chick pecking its beetle */
   var code = 'print("Helo")', sy = 104, z = 11, sw = Math.max(64, Math.ceil(code.length * adv(z)) + 8);
-  bed(sy, 0); sign(X0 + 6, sy, sw, 0); hq(code, X0 + 10, sy + 6, z, CODE, {code: true, cols: codeCols(code, CODE)});
+  bed(sy, 0); crops(16, 130, sy, 0, X0 + sw + 20); sign(X0 + 6, sy, sw, 0); hq(code, X0 + 10, sy + 6, z, CODE, {code: true, cols: codeCols(code, CODE)});
   var peck = !RM && Math.floor(t * 3) % 3 === 0;
   g.drawImage(SP.lady[peck ? 3 : tf], X0 + 6 + sw + 6, sy + BDY);
   worn(peck ? SP.happy : SP.chick, X0 + 6 + sw + 16, sy - 6 + (peck ? 2 : 0));
@@ -937,7 +975,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
-    '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the beetle on the one line that makes GOT wrong.</p>' +
+    '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the bug on the one line that makes GOT wrong, before it eats its way to the end of the bed.</p>' +
     '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap or click on a line (its sign, bed or beetle) sends the chick under it and
@@ -952,7 +990,7 @@ function tapAt(i){
   if ((G.sub === "clear" || G.sub === "breach") && G.t > 1.2){ G.t = 99; return; }
   if (i.key){ fire(); return; }
   if (G.sub === "live" && downAt){ var sp = screen.toScreen(downAt.x, downAt.y), hitL = -1;
-    for (var k = 0; k < G.lines.length; k++){ var ry = rowY(k); if (sp.y >= ry - 3 && sp.y <= ry + 20) hitL = k; }
+    for (var k = 0; k < G.lines.length; k++){ var ry = rowY(k); if (sp.y >= ry - 3 && sp.y <= ry + BEDH) hitL = k; }
     if (hitL > -1 && !G.lines[hitL].fine){ peckLine(hitL); return; } }
   if (i.mouse){ fire(); return; }
   if (G.sub === "live" && performance.now() - nudgeAt > 4000){ nudgeAt = performance.now(); toast("Tap a line to hop there and peck its beetle.", 2); }
@@ -979,7 +1017,7 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its beetle</b> before the beds reach the path. No coding needed: just compare carefully!</p>' +
+    '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its bug</b>. The bugs crawl along their beds, eating the crops: peck the bug before it eats its way to the end of the bed! No coding needed: just compare carefully!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -1009,7 +1047,7 @@ function results(){
   order.forEach(function(k){ var L = CORE.LEARN[k]; if (idx[L.l] == null){ idx[L.l] = byL.length; byL.push({l: L.l, lt: L.lt, t: [L.t]}); } else byL[idx[L.l]].t.push(L.t); });
   var notes = byL.slice(0, 3).map(function(L){ return '<li>' + esc(L.t.join(" ")) + ' <a href="../quests/index.html#' + L.l + '">' + esc(L.lt) + '</a></li>'; }).join("");
   var rows = G.log.map(function(x){
-    var res = x.ok ? '<span class="ok">' + (x.wrong ? "✓ " + (x.wrong + 1) + " pecks" : "✓ 1st peck") + '</span>' : '<span class="no">✗ got through</span>';
+    var res = x.ok ? '<span class="ok">' + (x.wrong ? "✓ " + (x.wrong + 1) + " pecks" : "✓ 1st peck") + '</span>' : '<span class="no">✗ got away</span>';
     return '<div class="rg-rule"><span class="sw bh-lang" aria-label="' + LANG[x.l] + '">' + (x.l === "py" ? "PY" : x.l.toUpperCase()) + '</span><span>' + esc(x.goal) +
       '<span class="bh-fix"><span><b aria-hidden="true">✗</b> <s>' + codeHTML(x.bad) + '</s></span><span><b aria-hidden="true">✓</b> ' + codeHTML(x.fix) +
       (x.bad.trim() === x.fix.trim() ? ' <em>' + (x.fix.length > x.bad.length ? "→ indent this line" : "← move this line left") + '</em>' : '') + '</span></span></span>' + res + '</div>'; }).join("");
@@ -1104,7 +1142,7 @@ if (root.ChipMusic && root.ChipMusic.add) root.ChipMusic.add("swarm", {bpm: 150,
 root.BugHunt = {mount: mount, CORE: CORE, TUNE: TUNE,
   /* for tests (tools/check_bughunt.py) */
   _g: function(){ return G; }, _state: function(){ return state; }, _tap: function(){ tapAt({key: true, tap: true}); }, _fire: fire, _aim: aimAt,
-  _badge: function(i){ return badgeX(i); }, _row: function(i){ return rowY(i); }, _wrap: wrap, _demo: function(){ return demo; }, _start: start, _skipDemo: endDemo,
+  _badge: function(i){ return badgeX(i); }, _row: function(i){ return rowY(i); }, _bedH: BEDH, _escape: function(){ return G && G.esc; }, _wrap: wrap, _demo: function(){ return demo; }, _start: start, _skipDemo: endDemo,
   _new: function(mode){ cfg().seen = true; setMode(mode); start(); },
   /* runs the game without drawing, as fast as it goes, with bot(G, dt) called every step */
   _run: function(secs, bot){ var n = Math.round(secs * 120); for (var k = 0; k < n && (state === "play" || state === "demo"); k++){ if (bot) bot(G, 1 / 120); step(1 / 120); } return state; }};
