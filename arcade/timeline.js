@@ -3,8 +3,8 @@
    One new event comes at a time: the card at the top shows its label, icon and a one-line hint (its date stays
    hidden), and the IT Chick carries her signpost along the path. Move the chick (and the dashed "plant here" spot) to
    the place where it belongs, between which two signs?, and plant it. Right: it stays with a chime. Wrong: it cracks,
-   shows its real date ("1377: before Gutenberg Bible") and moves to the right place; in Time Attack and Endless that
-   also costs a heart. A full row clears, and a perfect row (no slips) scores a combo. The time to plant runs down in
+   shows its real date ("1377: before Gutenberg Bible") and moves to the correct place; in Time Attack and Endless that
+   also costs an egg. A full row clears, and a perfect row (no slips) scores a combo. The time to plant runs down in
    the bar under the card (the old falling block's clock: same speeds, same speed bonus).
    Look (owner-approved mockup, Dec 2026, dev/arcade/signpost-art): sky, hills, fence, grass and flowers, a ChickPix
    pond, the cream path (ChickPix.pathTile); OLDER / NEWER buttons on their own strip under the field. The pixel art
@@ -16,8 +16,8 @@
    charts (Data Literacy). A row takes its events from one deck, all at least 10 years apart (100 before 500 CE).
    A standard game is 3 stages of 2 rows (about 2–3 minutes): rows of 4, then 5, then 6. Mixed (the default deck
    choice) plays one row from each deck, Big picture first.
-   Modes (arcade.modes.timeline): Normal (no clock, no hearts; a wrong drop shows the date and slots in), Time Attack
-   (150 seconds, 3 hearts, faster blocks), Endless (rows keep coming, faster; 3 hearts; a perfect row gives one back).
+   Modes (arcade.modes.timeline): Normal (no game clock, no eggs to lose; a wrong drop shows the date and slots in), Time Attack
+   (210 seconds, 3 eggs, faster blocks), Endless (rows keep coming, faster; 3 eggs; a perfect row gives one back).
    Boards: arcade.boards["timeline.<mode>"]. Tuning: TUNE below. Test: tools/check_timeline.py. */
 (function(root){
 "use strict";
@@ -32,9 +32,9 @@ var CORE = (function(){
   DECKS.forEach(function(d){ DK[d.id] = d; });
   var DECK_IDS = DECKS.map(function(d){ return d.id; });
   var STAGES = [null,
-    {n: 4, name: "ROWS OF FOUR", text: "Plant each sign in its place on the path. Its date shows once it is in."},
+    {n: 4, name: "ROWS OF FOUR", text: "Plant each sign in its place on the path. Its date shows once it is planted."},
     {n: 5, name: "ROWS OF FIVE", text: "More spots now. Use the dates on the signs to decide."},
-    {n: 6, name: "ROWS OF SIX", text: "The last stage. Before or after? Read the hint, then commit!"}];
+    {n: 6, name: "ROWS OF SIX", text: "The last stage. Before or after? Read the hint, then decide!"}];
   var ROWS_PER_STAGE = 2;
   function shuffle(rng, a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(rng() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function fits(e, chosen){ for (var i = 0; i < chosen.length; i++) if (!DATA.apart(e, chosen[i])) return false; return true; }
@@ -84,12 +84,12 @@ var CORE = (function(){
   }
   /* where an event belongs in a sorted row: the number of events before it */
   function slot(placed, e){ var i = 0; while (i < placed.length && placed[i].y < e.y) i++; return i; }
-  /* a short date for under a tile: an exact year, a short range, or c. + the middle */
+  /* a short date for under a tile: an exact year, a short range, or c. + the middle (the full date, yl, says "about") */
   /* (BCE is shortened to BC here to fit between the tiles; the full date, yl, shows when a block lands and on the results) */
   function yr(v){ v = Math.round(v); return v < 0 ? (-v) + "BC" : String(v); }
   function shortYear(e){
     if (e.lo === e.hi) return yr(e.lo);
-    if (/^c\. \d{3,4}$/.test(e.yl)) return e.yl.replace(" ", "");
+    if (/^about \d{3,4}$/.test(e.yl)) return "c." + e.yl.slice(6);
     if (e.lo >= 1000 && e.hi - e.lo <= 9 && Math.floor(e.lo / 100) === Math.floor(e.hi / 100)) return e.lo + "-" + String(e.hi).slice(2);
     var mid = (e.lo + e.hi) / 2, r = yr(Math.abs(mid) >= 1000 ? Math.round(mid / 50) * 50 : Math.round(mid / 10) * 10);
     return mid < 0 ? r : "c." + r;
@@ -109,7 +109,7 @@ var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
 var TUNE = {
   fall:      {normal: 16, timeattack: 11, endless: 13},  /* seconds for a block to fall from the card to the row */
   endlessFaster: .3, endlessMin: 8,                      /* Endless: each row is this much quicker, never under 8 s (time to read label and hint) */
-  lives: 3, maxLives: 5,                                 /* Time Attack and Endless; Endless: a perfect row gives one back */
+  lives: 3, maxLives: 5,                                 /* eggs (the lives), Time Attack and Endless; Endless: a perfect row gives one back */
   clock: 210, rightSecs: 2,                              /* Time Attack: seconds for the 6 rows (the clock stops while a block is judged); a right drop adds 2 s */
   okSecs: .9, wrongSecs: 2.4, clearSecs: 2.2, stageSecs: 2.8, readySecs: 1.6, introSecs: 1.1, endSecs: 1.8,
   pts: {right: 100, speed: 100, streak: 25, row: 200, perfect: 300}
@@ -118,9 +118,9 @@ var TUNE = {
    FY0 and LAND are the old falling block's start and end: the plant clock still runs from FY0 to LAND (same speeds).
    X0 / XW: the gaps as one line, for the thumb strip and the keys (laneX / laneAt); the path draws them as spots. */
 var W = 160, H = 240, HUD = 11, CY = 12, CH = 41, FTOP = 54, STRIP = 218, FY0 = 74, LAND = 124, X0 = 5, XW = 150;
-var MODES = [["normal", "Normal", "No clock, no hearts. A sign in the wrong place shows the real date, then moves to the right spot."],
-  ["timeattack", "Time Attack", "210 seconds for 6 rows, less time for each sign, +2 s for each right one. 3 hearts: a sign in the wrong place costs one. Time left is bonus."],
-  ["endless", "Endless", "Rows keep coming, faster each time. 3 hearts; a perfect row gives one back."]];
+var MODES = [["normal", "Normal", "No game clock, and no eggs to lose. A sign in the wrong place shows its real date, then moves to the correct spot."],
+  ["timeattack", "Time Attack", "You have 210 seconds for 6 rows, and less time to plant each sign than in Normal. Each correct sign adds 2 seconds. You have 3 eggs: a sign in the wrong place costs one. Any time left gives bonus points."],
+  ["endless", "Endless", "Rows keep coming, faster each time. You have 3 eggs, and a perfect row wins one back."]];
 var BOARD = {normal: "timeline.normal", timeattack: "timeline.timeattack", endless: "timeline.endless"};
 var RM = R.reduced();
 
@@ -231,6 +231,8 @@ function sprites(){
   var pal = {"#": P.cream, "+": P.gold, "*": P.teal, "-": P.pink, "o": P.orange, "s": P.stone3};
   for (var k in ICONS) SP["i_" + k] = R.sprite(ICONS[k], pal);
   var cp = R.sprites(); SP.mugi = cp.mugi; SP.chick = cp.chick; SP.step = cp.step; SP.happy = cp.happy || cp.chick; SP.wings = cp.wings || SP.happy; SP.bonk = cp.bonk || cp.chick;
+  /* the lives are eggs (Bug Hunt's egg) */
+  var EGG = ["..X..", ".XXX.", "XXXXX", "XXXXX", "XXXXX", ".XXX."]; SP.egg = R.sprite(EGG, {X: "#fff6e0"}); SP.egg0 = R.sprite(EGG, {X: "#6e4630"});
   SP.scene = buildScene();
 }
 function icon(e){ return SP["i_" + (e && e.ic)] || SP.i_book; }
@@ -318,7 +320,10 @@ function newGame(mode, plan){
     log: [], rows: [], judge: null, toast: null, toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0};
   POS = {}; say("Get ready!");
 }
-function rowLabel(){ return G.mode === "endless" ? "ROW " + (G.k + 1) : "ROW " + G.stage + "-" + (G.k % CORE.ROWS_PER_STAGE + 1); }
+function rowLabel(){ return G.mode === "endless" ? "ROW " + (G.k + 1) : "ROW " + (G.k % CORE.ROWS_PER_STAGE + 1) + " OF " + CORE.ROWS_PER_STAGE; }
+function rowSay(){ return G.mode === "endless" ? "Row " + (G.k + 1) : "Stage " + G.stage + ", row " + (G.k % CORE.ROWS_PER_STAGE + 1) + " of " + CORE.ROWS_PER_STAGE; }
+/* a date for a screen reader: "1324–25" is read "1324 to 1325" */
+function sy(yl){ return String(yl).replace(/(\d\d)(\d\d)–(\d\d)\b/g, "$1$2 to $1$3").replace(/–/g, " to "); }
 function nextRow(){
   G.k++;
   if (G.plan && G.k >= G.plan.length) return over("ALL CLEAR!");
@@ -333,7 +338,7 @@ function nextRow(){
   G.sub = newStage ? "stage" : "intro"; G.t = 0;
   var D = CORE.DK[r.deck];
   if (newStage) say("Stage " + G.stage + ": " + CORE.STAGES[G.stage].name.toLowerCase() + ". " + CORE.STAGES[G.stage].text);
-  else say(rowLabel() + ": " + D.name + ". It starts with " + r.anchor.t + ", " + r.anchor.yl + ".");
+  else say(rowSay() + ": " + D.name + ". It starts with " + r.anchor.t + ", " + sy(r.anchor.yl) + ".");
 }
 function fallSecs(){ return G.mode === "endless" ? Math.max(TUNE.endlessMin, TUNE.fall.endless - TUNE.endlessFaster * G.k) : TUNE.fall[G.mode]; }
 function lanes(){ return G.placed.length + 1; }
@@ -348,15 +353,15 @@ function nextBlock(){
   G.lane = l; G.ax = laneX(l); G.moved = false;
   announce();
 }
-function placedText(){ return G.placed.map(function(e, i){ return (i + 1) + ". " + e.t + ", " + e.yl; }).join("; "); }
+function placedText(){ return G.placed.map(function(e, i){ return (i + 1) + ". " + e.t + ", " + sy(e.yl); }).join("; "); }
 function gapText(j){
   var a = G.placed[j - 1], b = G.placed[j];
-  return "Spot " + (j + 1) + " of " + lanes() + ": " + (a && b ? "after " + a.t + " (" + a.yl + "), before " + b.t + " (" + b.yl + ")" : a ? "after " + a.t + " (" + a.yl + "), the newest" : "before " + b.t + " (" + b.yl + "), the oldest") + ".";
+  return "Spot " + (j + 1) + " of " + lanes() + ": " + (a && b ? "after " + a.t + " (" + sy(a.yl) + "), before " + b.t + " (" + sy(b.yl) + ")" : a ? "after " + a.t + " (" + sy(a.yl) + "), the newest" : "before " + b.t + " (" + sy(b.yl) + "), the oldest") + ".";
 }
-function announce(){ var e = G.cur; say("New sign: " + e.t + ". Hint: " + e.h + ". The row so far: " + placedText() + ". " + gapText(G.lane) + " Use left and right, or a number, then Space to plant."); }
+function announce(){ var e = G.cur; say("New sign: " + e.t + ". Hint: " + e.h + ". The row so far: " + placedText() + ". " + gapText(G.lane) + " Use the left and right arrow keys, or a number key, to pick a spot, then press Space to plant."); }
 var gapSay = 0;
 function setLane(j, quiet){ if (!G || !G.cur) return; var n = lanes(); j = R.clamp(j, 0, n - 1); if (j !== G.lane){ G.lane = j; G.moved = true; if (!quiet){ R.sfx("tick"); clearTimeout(gapSay); gapSay = setTimeout(function(){ if (G && G.cur && G.sub === "live") say(gapText(G.lane)); }, 250); } } G.ax = laneX(j); }
-function toast(t, secs){ G.toast = t; G.toastT = secs || 2.4; say(t); }
+function toast(t, secs, spoken){ G.toast = t; G.toastT = secs || 2.4; say(spoken || t); }
 
 function drop(){
   if (!G || G.sub !== "live" || !G.cur) return;
@@ -372,11 +377,12 @@ function drop(){
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
     if (G.mode === "timeattack") G.clock += TUNE.rightSecs;
     G.score += pts; R.sfx("pop", Math.min(10, G.streak - 1)); chime(); popup(at.x, at.y - 34, "+" + pts, P.gold); burst(at.x, at.y - 14, 14);
-    say("Right! " + e.t + ": " + e.yl + ".");
+    say("Correct! " + e.t + ": " + sy(e.yl) + ".");
   } else {
     G.wrongs++; G.streak = 0; G.row.wrong++; R.sfx("wrong"); if (!RM) G.shake = .25;
     var other = j > c ? G.placed[c] : G.placed[c - 1];
-    toast(e.t + ", " + e.yl + ": " + (j > c ? "before " : "after ") + (other ? other.t + " (" + other.yl + ")" : "that") + ". " + (G.mode === "normal" ? "It slides into place." : "You lose a heart."), TUNE.wrongSecs);
+    var what = e.t + " (" + e.yl + ") comes " + (j > c ? "before " : "after ") + (other ? other.t + " (" + other.yl + ")" : "that") + ". " + (G.mode === "normal" ? "It moves to the correct place." : "You lose an egg.");
+    toast(what, TUNE.wrongSecs, sy(what));
     if (G.mode !== "normal"){ G.lives--; if (G.lives <= 0) G.endAfter = true; }
   }
   G.sub = "judge"; G.t = 0;
@@ -392,14 +398,14 @@ function lockIn(){
 function rowClear(){
   var perfect = G.row.wrong === 0; G.rowsDone++;
   var bonus = TUNE.pts.row;
-  if (perfect){ G.perfect++; G.combo++; bonus += TUNE.pts.perfect * G.combo; if (G.mode === "endless" && G.lives < TUNE.maxLives){ G.lives++; popup(W - 20, 16, "+1 ♥", P.pink); } }
+  if (perfect){ G.perfect++; G.combo++; bonus += TUNE.pts.perfect * G.combo; if (G.mode === "endless" && G.lives < TUNE.maxLives){ G.lives++; popup(W - 20, 16, "+1 EGG", P.cream); } }
   else G.combo = 0;
   if (G.mode === "endless") bonus = Math.round(bonus * (1 + .05 * G.k));
   G.score += bonus; G.clearBonus = bonus; G.clearPerfect = perfect;
   var lastOfStage = G.plan && (G.k % CORE.ROWS_PER_STAGE === CORE.ROWS_PER_STAGE - 1);
   G.clearText = G.plan && G.k === G.plan.length - 1 ? "ALL CLEAR!" : lastOfStage ? "STAGE CLEAR!" : "ROW CLEAR!";
   R.sfx("clear"); burst(W / 2, TY[1], 30);
-  say(G.clearText.replace("!", "") + (perfect ? ". Perfect row, combo " + G.combo : "") + ". Plus " + bonus + ". In order: " + placedText() + ".");
+  say(G.clearText.replace("!", "") + (perfect ? ". Perfect row! Streak: " + G.combo + " perfect " + (G.combo > 1 ? "rows" : "row") + " in a row" : "") + ". " + bonus + " points. In order: " + placedText() + ".");
   G.sub = "rowclear"; G.t = 0;
 }
 function over(label){
@@ -418,7 +424,7 @@ function step(dt){
   particles(dt); steer(dt); place(dt);
   var sub = G.sub;
   if (sub === "ready"){ if (G.t > TUNE.readySecs) nextRow(); return; }
-  if (sub === "stage"){ if (G.t > TUNE.stageSecs){ G.sub = "intro"; G.t = 0; say(rowLabel() + ": " + CORE.DK[G.row.deck].name + ". It starts with " + G.placed[0].t + ", " + G.placed[0].yl + "."); } return; }
+  if (sub === "stage"){ if (G.t > TUNE.stageSecs){ G.sub = "intro"; G.t = 0; say(rowSay() + ": " + CORE.DK[G.row.deck].name + ". It starts with " + G.placed[0].t + ", " + sy(G.placed[0].yl) + "."); } return; }
   if (sub === "intro"){ if (G.t > TUNE.introSecs) nextBlock(); return; }
   if (sub === "judge"){ if (G.t > (G.judge.ok ? TUNE.okSecs : TUNE.wrongSecs)) lockIn(); return; }
   if (sub === "rowclear"){ if (G.t > TUNE.clearSecs) nextRow(); return; }
@@ -487,7 +493,7 @@ function demoCaption(){
   var t = demo.t;
   return t < 5 ? ["1. READ THE CARD", "An event and a hint. Its date is a secret!"] :
     t < 7.4 ? ["2. PICK A SPOT", "The path runs from older to newer. After Jikji (1377)?"] :
-    t < 10.2 ? ["3. PLANT IT!", "Right: the sign stays and shows its date."] :
+    t < 10.2 ? ["3. PLANT IT!", "If you’re correct, the sign stays and shows its date."] :
     ["YOUR TURN!", "A wrong spot shows the real date. Fill a row to clear it!"];
 }
 
@@ -515,7 +521,7 @@ function draw(now){
   if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "210 SECONDS" : G.mode === "endless" ? "ENDLESS" : "6 ROWS", 120);
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "intro") introCard();
-  else if (G.sub === "rowclear") big(G.clearText, P.gold, (G.clearPerfect ? "PERFECT! x" + G.combo + "  " : "") + "+" + G.clearBonus, 116);
+  else if (G.sub === "rowclear") big(G.clearText, P.gold, (G.clearPerfect ? "PERFECT ×" + G.combo + "  " : "") + "+" + G.clearBonus, 116);
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 120);
   if (state === "demo") demoOverlay();
   if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(0, 0, W, H); HT2.length = 0; }
@@ -534,8 +540,9 @@ function hud(){
   txt(pad6(G.score), 4, 2, P.gold);
   if (G.mode === "timeattack"){ var s = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 6, 2, s <= 10 ? P.orange : P.cream, {align: "center"}); }
   else if (state !== "demo" && G.row) txt(rowLabel(), W / 2 + 6, 2, P.cream, {align: "center"});
-  if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 4 - (max - i) * 7, 2, i < G.lives ? P.pink : P.dot); }
-  else if (G.streak > 1) txt("x" + G.streak, W - 4, 2, P.teal, {align: "right"});
+  /* lives are eggs (as in Bug Hunt) */
+  if (G.mode !== "normal"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) g.drawImage(i < G.lives ? SP.egg : SP.egg0, W - 3 - (max - i) * 7, 3); }
+  else if (G.streak > 1) txt("×" + G.streak, W - 4, 2, P.teal, {align: "right"});
 }
 /* a wooden board with soft corners, a light top edge, grain and a shaded bottom */
 function plank(x, y, w, h, fill){
@@ -634,8 +641,8 @@ function strip(now){
   if (state === "demo") return;
   if (G.sub === "live" && G.cur){
     if (G.k === 0 && G.mode === "normal" && G.drops === 1 && G.t < 5 && !G.moved){
-      ht(R.coarse() ? "TAP A SPOT ON THE PATH" : "ARROWS OR MOUSE", mx, y + 8, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw});
-      ht(R.coarse() ? "THEN PRESS PLANT" : "SPACE OR CLICK: PLANT", mx, y + 15, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw}); return; }
+      ht(R.coarse() ? "TAP A SPOT ON THE PATH" : "USE ARROWS OR MOUSE", mx, y + 8, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw});
+      ht(R.coarse() ? "THEN PRESS PLANT" : "SPACE OR CLICK TO PLANT", mx, y + 15, {f: "silk", sz: 3.6, col: P.gold, al: "center", mw: mw}); return; }
     var a = G.placed[G.lane - 1], b = G.placed[G.lane];
     ht(a ? CORE.shortYear(a) : "OLDEST", mx - 9, y + 11, {f: a ? "vt" : "silk", sz: a ? 9.4 : 3.6, col: a ? P.gold : P.stone3, al: "right", mw: 21});
     ht("?", mx, y + 11, {f: "vt", sz: 10, col: P.cream, al: "center"});
@@ -650,7 +657,7 @@ function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, 
 function introCard(){
   var a = G.placed[0], y = 98; g.fillStyle = "rgba(34,20,14,.92)"; g.fillRect(0, y - 4, W, 50);
   R.text(g, rowLabel(), W / 2, y, P.cream, {align: "center", scale: 2, shadow: P.ink});
-  txt(CORE.DK[G.row.deck].tag + " · STARTS WITH", W / 2, y + 18, P.stone3, {align: "center"});
+  txt(CORE.DK[G.row.deck].tag + ": STARTS WITH", W / 2, y + 18, P.stone3, {align: "center"});
   txt(fit(a.t + ", " + a.yl, W - 8), W / 2, y + 30, P.gold, {align: "center", shadow: P.ink});
 }
 function panelBox(x, y, w, h){ g.fillStyle = P.ink; g.fillRect(x + 2, y + 2, w, h); g.fillRect(x - 1, y - 1, w + 2, h + 2); g.fillStyle = P.paper; g.fillRect(x, y, w, h); }
@@ -702,8 +709,12 @@ function drawTitle(now){
   g.fillStyle = P.night; g.fillRect(0, STRIP, W, H - STRIP); g.fillStyle = P.ink; g.fillRect(0, STRIP, W, 1);
   var b = AFX.top(store(), BOARD[modeOf()]);
   ht("Plant each event in its place in time!", W / 2, STRIP + 7, {f: "vt", sz: 8.4, col: P.cream, al: "center", mw: W - 8});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", b != null ? 4 : W / 2, STRIP + 13, P.gold, {align: b != null ? "left" : "center", shadow: P.ink});
-  if (b != null) txt("BEST " + AFX.num(b), W - 4, STRIP + 13, P.pink, {align: "right"});
+  /* TAP TO START and YOUR BEST share the line when both fit; when they don't, YOUR BEST shows while TAP TO START blinks off
+     (with reduced motion TAP TO START stays, and YOUR BEST is in the panel under the screen) */
+  var bl = b != null ? "YOUR BEST " + AFX.num(b) : "", side = b != null && R.measure("TAP TO START", 1) + R.measure(plain(bl), 1) + 6 <= W - 8, on = RM || Math.floor(now / 600) % 2 === 0;
+  if (on) R.text(g, "TAP TO START", side ? 4 : W / 2, STRIP + 13, P.gold, {align: side ? "left" : "center", shadow: P.ink});
+  if (b != null && side) txt(bl, W - 4, STRIP + 13, P.pink, {align: "right"});
+  else if (b != null && !on) txt(bl, W / 2, STRIP + 13, P.pink, {align: "center"});
 }
 
 /* ---------- page ---------- */
@@ -717,17 +728,17 @@ function setPaused(b){
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
   setDrop(!b);
   if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Playing."); cv.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Game resumed."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? 'Tap a spot on the path, press <b>◀ OLDER</b> or <b>NEWER ▶</b>, or slide your thumb in the <b>strip under the screen</b> to move the chick. Then press <b>PLANT</b> to plant the sign. Taps on the card do nothing, so you can’t plant by accident.' :
-    'Press <kbd>←</kbd> <kbd>→</kbd>, the <b>OLDER</b> / <b>NEWER</b> buttons or <kbd>1</kbd>–<kbd>7</kbd>, or point at the path with the mouse, to move the chick. Press <kbd>Space</kbd>, <kbd>↓</kbd> or click to plant the sign. <kbd>P</kbd> pauses.') + '</p>';
+  return '<p class="rg-keys">' + (R.coarse() ? 'Tap a spot on the path, press <b>OLDER</b> or <b>NEWER</b>, or slide your thumb in the <b>strip under the screen</b> to move the chick. Then press <b>PLANT</b> to plant the sign. Taps on the card do nothing, so you can’t plant by accident.' :
+    'Press the <kbd><span aria-hidden="true">←</span><span class="sr-only">left arrow</span></kbd> <kbd><span aria-hidden="true">→</span><span class="sr-only">right arrow</span></kbd> keys, the <b>OLDER</b> and <b>NEWER</b> buttons or <kbd>1</kbd>–<kbd>7</kbd>, or point at the path with the mouse, to move the chick. Press <kbd>Space</kbd>, <kbd><span aria-hidden="true">↓</span><span class="sr-only">down arrow</span></kbd> or click to plant the sign. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
-    '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
+    '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">The path runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Read the event and its hint on the card, then plant its sign where it belongs. The years around your spot show between OLDER and NEWER.</p>' +
-    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap in the row area aims at that gap (DROP drops); taps on the card do nothing. A mouse click drops. */
 var nudgeAt = 0, downAt = null;
@@ -758,7 +769,7 @@ function sndBtns(){
     '<button class="iconbtn' + (mu ? "" : " off") + '" id="mus" aria-pressed="' + mu + '" aria-label="Music" title="Music ' + (mu ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>';
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
-function deckHint(d){ if (d === "mixed") return "One row from each deck, Big picture first."; var D = CORE.DK[d]; return D.course + ". " + CORE.EV.filter(function(e){ return e.d === d; }).length + " events."; }
+function deckHint(d){ if (d === "mixed") return "One row from each deck, Big picture first."; var D = CORE.DK[d]; return (d === "big" ? "From across the site" : "From the course" + (/ and /.test(D.course) ? "s " : " ") + D.course) + " · " + CORE.EV.filter(function(e){ return e.d === d; }).length + " events."; }
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]), dk = deckOf();
   document.getElementById("pz").hidden = true;
@@ -767,9 +778,9 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div><h2 id="dk-l">Deck</h2></div><div class="segs" role="group" aria-labelledby="dk-l">' + [["mixed", "Mixed"]].concat(CORE.DECKS.map(function(D){ return [D.id, D.name]; })).map(function(x){ return '<button type="button" data-tdeck="' + x[0] + '" aria-pressed="' + (x[0] === dk) + '">' + esc(x[1]) + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="dkh" aria-live="polite">' + esc(deckHint(dk)) + '</p>' +
-    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
-    '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Events come one at a time, with a hint but <b>no date</b>. The IT Chick carries each one as a signpost along a farm path that runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Plant it where it belongs: before or after the signs already there? Fill a row to clear it. The events come from the site’s courses, from cuneiform to the web.</p>' +
+    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
+    '<p class="intro">Events come one at a time, with a hint but <b>no date</b>. The IT Chick carries each one as a signpost along a farm path that runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Plant it where it belongs: before or after the signs already there? Fill a row to clear it. The events come from the site’s courses, from the first writing to the web.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -791,9 +802,9 @@ function results(){
   var grade = AFX.grade(G.right, judged, 6);
   AFX.sfx(isBest ? "best" : G.wrongs === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? (G.end === "ALL CLEAR!" ? "Every sign in the right place. You’re a time traveler!" : "Every sign you planted was right!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+  var line = grade === "S" ? (G.end === "ALL CLEAR!" ? "Every sign in the correct place. You’re a time traveler!" : "Every sign you planted was correct!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
     first ? "First score saved! Play again to beat it." : isBest ? "New best! History is starting to line up for you." :
-    grade === "A" ? "Sharp sense of time! Just a slip or two." : grade === "B" ? "Nice ordering. The dates above fix the tricky ones." : "Good practice. Read the hint, then think: older or newer?";
+    grade === "A" ? "Sharp sense of time! Just a slip or two." : grade === "B" ? "Nice work! The dates above explain the tricky ones." : "Good practice. Read the hint, then think: older or newer?";
   /* notes: decks you slipped on first, then the others in the order played; three at most */
   var order = [], seen = {};
   G.log.filter(function(x){ return !x.ok; }).concat(G.log).forEach(function(x){ var d = CORE.BY[x.id].d; if (!seen[d]){ seen[d] = 1; order.push({d: d, id: x.ok ? null : x.id}); } });
@@ -804,8 +815,8 @@ function results(){
   var rows = G.rows.map(function(r, k){
     var evs = r.events.filter(function(e){ return r.marks[e.id]; }).slice().sort(function(a, b){ return a.y - b.y; });
     return '<div class="tl-row"><h4>ROW ' + (k + 1) + ' · ' + esc(CORE.DK[r.deck].tag) + '</h4><ol>' + evs.map(function(e){ var m = r.marks[e.id];
-      var res = m === "anchor" ? '<span class="tl-an">given</span>' : m === "ok" ? '<span class="ok">✓ right</span>' : '<span class="no">✗ ' + (m === "late" ? "too late" : "too early") + '</span>';
-      return '<li><b class="tl-y">' + esc(e.yl) + '</b><span class="tl-t">' + esc(e.t) + ' <a class="tl-src" href="' + esc(e.src) + '" target="_blank" rel="noopener" aria-label="Source for ' + esc(e.t) + ' (opens a new tab)">source</a></span>' + res + '</li>'; }).join("") + '</ol></div>'; }).join("");
+      var res = m === "anchor" ? '<span class="tl-an">start sign</span>' : m === "ok" ? '<span class="ok"><span aria-hidden="true">✓ </span>correct</span>' : '<span class="no"><span aria-hidden="true">✗ </span>placed ' + (m === "late" ? "too late" : "too early") + '</span>';
+      return '<li><b class="tl-y"><span aria-hidden="true">' + esc(e.yl) + '</span><span class="sr-only">' + esc(sy(e.yl)) + '</span></b><span class="tl-t">' + esc(e.t) + ' <a class="tl-src" href="' + esc(e.src) + '" target="_blank" rel="noopener" aria-label="Source for ' + esc(e.t) + ' (opens a new tab)">source</a></span>' + res + '</li>'; }).join("") + '</ol></div>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>WHICH CAME FIRST? · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
@@ -816,13 +827,13 @@ function results(){
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">WHICH CAME FIRST? · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
-    '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
-    G.right + ' of ' + judged + ' placed right · accuracy ' + acc + '%<br>' + G.rowsDone + ' rows cleared · ' + G.perfect + ' perfect' + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
+    '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
+    G.right + ' of ' + judged + ' placed correctly · accuracy ' + acc + '%<br>' + G.rowsDone + ' rows cleared · ' + G.perfect + ' perfect' + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules tl-rows"><h3>YOUR ROWS, IN TIME ORDER</h3>' + rows + '</div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' + board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
-  say("Results. " + G.end + " Score " + G.score + ". You placed " + G.right + " of " + judged + " right. Accuracy " + acc + " percent.");
+  say("Results. " + G.end + " Score " + G.score + ". You placed " + G.right + " of " + judged + " correctly. Accuracy " + acc + " percent.");
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});
   window.scrollTo(0, 0);
 }
@@ -841,8 +852,8 @@ function mount(){
   app = document.getElementById("app");
   app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">WHICH CAME FIRST?</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Which Came First? game screen. Each new event is read out with the signs on the path so far. Press left and right or a number to pick a spot, Space to plant the sign, P to pause." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
-    '<div class="tl-ctl" id="ctl" hidden><button type="button" class="tl-dir" id="older" tabindex="-1" aria-label="Older: move the chick back along the path">◀ OLDER</button><button type="button" class="tl-dir" id="newer" tabindex="-1" aria-label="Newer: move the chick on along the path">NEWER ▶</button></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Which Came First? game screen. Each new event is read out with the signs on the path so far. Use the left and right arrow keys, or a number key, to pick a spot. Press Space to plant the sign, and P to pause." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="tl-ctl" id="ctl" hidden><button type="button" class="tl-dir" id="older" tabindex="-1" aria-label="Older: move the chick back along the path"><span aria-hidden="true">◀ </span>OLDER</button><button type="button" class="tl-dir" id="newer" tabindex="-1" aria-label="Newer: move the chick forward along the path">NEWER<span aria-hidden="true"> ▶</span></button></div>' +
     '<button type="button" class="tl-drop" id="drop" aria-label="Plant" hidden>PLANT</button><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';

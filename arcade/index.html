@@ -40,11 +40,11 @@
 .ahead h1{margin:0;font-size:1.6em}
 .sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:10px 0 10px}
 .sh h2{margin:0;font-size:1.08em}
-.arc .sh h2{font-family:var(--pixel);font-weight:700;font-size:18px;letter-spacing:0;color:var(--hInk)}
+.arc .sh h2{font-family:var(--pixel);font-weight:700;font-size:1.06em;letter-spacing:0;color:var(--hInk)}
 .arc{display:grid;gap:16px}
 .sh .tagc{margin-right:auto}
 .sh h2 + #topics{margin-left:auto}
-.tagc{font-family:var(--pixel);font-size:11px;line-height:1.3;padding:2px 8px;border-radius:999px;border:2px solid}
+.tagc{font-family:var(--pixel);font-size:.8em;text-transform:uppercase;line-height:1.3;padding:2px 8px;border-radius:999px;border:2px solid}
 .tagc.tg-g{background:#a9d18e;border-color:#3f7a46;color:#1f4a26}
 .tagc.tg-b{background:#cfe7f7;border-color:#5b93c6;color:#1d4a72}
 .sh .gtog{margin-left:auto;min-height:44px;gap:4px}
@@ -91,41 +91,50 @@
 .lamps i{width:8px;height:8px;background:#ffd65c;border:2px solid #3b2419;animation:lamp 1.2s steps(1) infinite}
 .lamps i + i{animation-delay:.6s}
 @keyframes lamp{50%{background:#ecaa3e}}
-.sign h1{margin:2px 0;font-family:var(--pixel);font-weight:700;font-size:clamp(24px,7.4vw,36px);line-height:1.1;letter-spacing:.02em;color:#ffd65c;text-shadow:3px 3px 0 #3b2419}
-.sign .open{margin:0 0 10px;font-family:var(--pixel);font-size:11px;letter-spacing:2px;color:#f6d9b8}
+.sign h1{margin:2px 0;text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:clamp(24px,7.4vw,36px);line-height:1.1;letter-spacing:.02em;color:#ffd65c;text-shadow:3px 3px 0 #3b2419}
+.sign .open{margin:0 0 10px;font-family:var(--pixel);font-size:.8em;text-transform:uppercase;letter-spacing:2px;color:#f6d9b8}
 .sign .fence{display:block;width:calc(100% + 24px);margin:0 -12px;height:40px;border-top:3px solid #3b2419;background:#a9d18e;image-rendering:pixelated}
-.ctlrow{display:flex;justify-content:flex-end;gap:8px;margin-bottom:-8px}
+/* sound, music and readings switches: in the top bar on the Arcade home, next to Settings */
+.topbar .barctl{display:flex;gap:6px;flex:none}
+.topbar .barctl:empty{display:none}
+.topbar .barctl .iconbtn{min-width:44px;height:44px;padding:0 8px}
+@media (max-width:420px){.topbar .in{gap:6px;padding-left:12px;padding-right:12px}.topbar .barctl{gap:4px}.topbar .barctl .iconbtn{min-width:44px;padding:0 4px}}
+.sndb svg{width:20px;height:20px;display:block}
 /* Today's Challenge: a game-style text box from Mugi */
-.today{margin:0;display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;padding:12px;box-shadow:inset 0 0 0 3px var(--hInset),0 3px 0 var(--hEdge);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.today{margin:0;box-sizing:border-box;display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;padding:12px;box-shadow:inset 0 0 0 3px var(--hInset),0 3px 0 var(--hEdge);cursor:pointer;-webkit-tap-highlight-color:transparent}
 .today .tp{width:64px;height:64px;flex:none;object-fit:contain;image-rendering:pixelated;background:var(--hInset);border:2px solid var(--hEdge);border-radius:4px}
 .today .tb{flex:1;min-width:0;display:grid;gap:6px}
 .today .th{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
-.today .tn{font-family:var(--pixel);font-weight:700;font-size:12px;color:var(--hName)}
-.today .tl{font-family:var(--pixel);font-size:11px;letter-spacing:.04em;color:var(--hSoft)}
+.today .tn{font-family:var(--pixel);font-weight:700;font-size:.8em;color:var(--hName);text-transform:uppercase}
+.today h2.tl{margin:0;font-family:var(--pixel);font-weight:400;font-size:.8em;line-height:1.3;letter-spacing:.04em;color:var(--hSoft);text-transform:uppercase}
 .today .td{font-weight:700;font-size:.95em;line-height:1.4}
 .today .tf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
-.today .tm{font-family:var(--pixel);font-size:11px;line-height:1.4;color:var(--hSoft);letter-spacing:.02em}
-.today .tm b{color:var(--hName);font-weight:700}
-.today .go{margin-left:auto;font-family:var(--pixel);font-weight:700;font-size:16px;line-height:1;background:#ffd65c;color:#3b2419;border:3px solid #3b2419;padding:11px 14px;box-shadow:3px 3px 0 #3b2419;white-space:nowrap}
+.today .tm{font-family:var(--pixel);font-size:.8em;line-height:1.4;color:var(--hSoft);letter-spacing:.02em;text-transform:uppercase}
+.today .tm b{font-family:var(--body);font-size:1.1em;color:var(--hName);font-weight:700;font-variant-numeric:tabular-nums}
+.today .go{margin-left:auto;cursor:pointer;min-height:44px;text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:.95em;line-height:1;background:#ffd65c;color:#3b2419;border:3px solid #3b2419;padding:11px 14px;box-shadow:3px 3px 0 #3b2419;white-space:nowrap}
 .today:hover .go,.today:focus-visible .go{background:#ffe48a}
 .today:active .go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
-.today:focus-visible{outline:3px solid #f28434;outline-offset:2px}
+.today .go:focus-visible{outline:3px solid #f28434;outline-offset:2px}
 /* every hub card or button is a .gc: jbig (Just for fun), lc (Play and learn), lb (Lesson games and Japanese) */
 .games{display:grid;gap:12px}
 .jgrid{grid-template-columns:minmax(0,1fr);gap:14px}
 .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .kgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+/* phones: an odd last card in the two-column grid spans both columns */
+@media (max-width:599px){.lgrid > :last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:600px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.kgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .gc{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:relative;min-width:0;padding:0;margin:0;font:inherit;text-align:left;text-decoration:none;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;cursor:pointer;box-shadow:0 4px 0 var(--hEdge);transition:transform .08s,box-shadow .08s}
 .gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--hEdge)}
 .gc:active{transform:translateY(3px);box-shadow:0 1px 0 var(--hEdge)}
 .gc:focus-visible{outline:3px solid #f28434;outline-offset:2px}
 .gc .nm{font-family:var(--pixel);font-weight:700;line-height:1.2;overflow-wrap:anywhere}
+.lb .nm{text-transform:uppercase}
 .gc .sub{line-height:1.35}
-/* score plates: dark plates with the player's best (HI, BEST, NEW!) and, on Just for fun, Mugi's score */
-.gc .hi{display:inline-flex;align-items:center;gap:4px;justify-self:start;align-self:end;background:#3b2419;color:#ffd65c;font-family:var(--pixel);font-size:10px;line-height:1;letter-spacing:.03em;padding:4px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* score plates: dark plates with the player's best (Best, New!) and, on Just for fun, Mugi's best. Labels are in the pixel font,
+   shown in capitals by CSS; the numbers are in the body font, where 5/S, 0/O and 8/B can't be mixed up */
+.gc .hi{display:inline-flex;align-items:center;gap:4px;justify-self:start;align-self:end;background:#3b2419;color:#ffd65c;font-family:var(--pixel);font-size:.8em;text-transform:uppercase;line-height:1;letter-spacing:.03em;padding:4px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .gc .hi i{font-style:normal;color:#f6d9b8}
-.gc .hi b{font-weight:700}
+.gc .hi b{font-family:var(--body);font-weight:700;font-size:1.08em}
 .gc .hi .nw{font-weight:700;color:#3b2419;background:#ffd65c;padding:2px 4px;margin:-2px -4px}
 .gc .hi .fp{color:#f6d9b8}
 /* Just for fun: big cards with a pixel picture */
@@ -135,19 +144,19 @@
 .jbig .bd{padding:10px 12px 12px;display:grid;gap:6px}
 .jbig .tt{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .jbig .nm{font-size:17px}
-.jbig .kd{font-family:var(--pixel);font-size:11px;color:var(--hName)}
+.jbig .kd{font-family:var(--pixel);font-size:.8em;color:var(--hName);text-transform:uppercase}
 .jbig .sub{font-size:.9em}
-.jbig .hi{font-size:11px;padding:0;gap:6px;background:none}
+.jbig .hi{font-size:.8em;padding:0;gap:6px;background:none;flex-wrap:wrap}
 .jbig .hi>span{background:#3b2419;padding:4px 8px}
 .jbig .hi .mg{color:#f6968c}
 .jbig .hi .mg i,.jbig .hi .yu i{color:inherit}
 /* Play and learn: two to a row, a small screen, title, one line, subject tag and score plate */
 .lc{display:grid;grid-template-rows:auto auto 1fr auto;gap:6px;padding:8px 8px 10px;box-shadow:0 3px 0 var(--hEdge)}
 .lc .art{display:block;height:76px;border:2px solid var(--hEdge);border-radius:4px;overflow:hidden;background:#a9d18e}
-.lc .nm{font-size:13px}
+.lc .nm{font-size:.82em}
 .lc .sub{font-size:.84em}
 .lc .ft{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.stag{font-family:var(--pixel);font-size:10px;line-height:1.3;padding:2px 6px;color:#3b2419;background:var(--st,#ffd65c)}
+.stag{font-family:var(--pixel);font-size:.76em;text-transform:uppercase;line-height:1.3;padding:2px 6px;color:#3b2419;background:var(--st,#ffd65c)}
 .st-rev{--st:#f6968c}.st-des{--st:#c0a8cc}.st-cod{--st:#a9d18e}.st-his{--st:#ffd65c}.st-eng{--st:#86b9e0}
 /* the Play and learn pictures: ChickPix scenes at 2 screen px a pixel (drawLearn sets the size), like the Just for fun ones */
 .lc .art canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
@@ -156,9 +165,9 @@
 .lc .art .bcode{position:absolute;top:0;left:0;pointer-events:none;background:no-repeat 0 0;image-rendering:pixelated}
 /* Lesson games and Japanese: compact pixel buttons, three to a row on phones */
 .lb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;text-align:center;padding:8px 4px;border-radius:8px;background:var(--lbc,#ffd65c);color:#3b2419;box-shadow:0 3px 0 var(--hEdge);min-height:44px}
-.lb .nm{font-size:11px;letter-spacing:.02em}
+.lb .nm{font-size:.8em;letter-spacing:.02em}
 .lb .sub{font-size:.74em;line-height:1.25;color:#3b2419}
-.lb .hi{justify-self:center;font-size:9px;padding:3px 5px}
+.lb .hi{justify-self:center;font-size:.76em;padding:3px 5px}
 .c1{--lbc:#8fd0cc}.c2{--lbc:#b9e19c}.c3{--lbc:#f2a58a}.c4{--lbc:#ffd65c}.c5{--lbc:#f6968c}.c6{--lbc:#cfe7f7}
 /* the small game screens keep the arcade's display colours */
 .gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative}
@@ -174,12 +183,12 @@
 .crt>*{position:relative;z-index:1}
 .crt a{color:var(--lupine)}
 @keyframes stars{to{background-position:0 46px,20px 103px}}
-.crt .hud{background:var(--scr2);border:2px solid var(--line);border-radius:0;font-family:var(--pixel);font-weight:400;letter-spacing:.04em;font-size:.82em}
+.crt .hud{background:var(--scr2);border:2px solid var(--line);border-radius:0;font-family:var(--pixel);font-weight:400;letter-spacing:.04em;font-size:.82em;text-transform:uppercase}
 .crt .hud #sc{font-size:1.45em;color:var(--gY);text-shadow:var(--glowY)}
 .crt .timer{font-size:1.6em}.crt .timer.low{color:var(--gR);animation:blink .5s steps(1) infinite}
-.hiline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-family:var(--pixel);font-size:11.5px;letter-spacing:.04em;color:var(--soft)}
-.hiline b{color:var(--gP);font-weight:400}
-.crt .combo{font-family:var(--pixel);font-weight:700;color:var(--gT);text-shadow:var(--glowT)}
+.hiline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-family:var(--pixel);font-size:.8em;letter-spacing:.04em;color:var(--soft);text-transform:uppercase}
+.hiline b{font-family:var(--body);color:var(--gP);font-weight:700}
+.crt .combo{text-transform:uppercase;font-family:var(--pixel);font-weight:700;color:var(--gT);text-shadow:var(--glowT)}
 .crt .ready{color:var(--soft)}
 .crt .stage,.crt .card{background:var(--panel);border:2px solid var(--line);border-radius:4px}
 .crt .choice,.crt .opt,.crt .pc{border-radius:4px}
@@ -195,9 +204,9 @@
 @keyframes fx-jelly{30%{transform:scale(1.12,.88)}50%{transform:scale(.93,1.08)}70%{transform:scale(1.04,.97)}100%{transform:scale(1)}}
 .fx-pix{position:absolute;width:8px;height:8px;z-index:6;pointer-events:none;animation:fx-burst .8s cubic-bezier(.2,.6,.4,1) forwards}
 @keyframes fx-burst{60%{opacity:1}to{transform:translate(var(--dx),calc(var(--dy) + 40px));opacity:0}}
-.fx-pop{position:absolute;z-index:7;transform:translateX(-50%);font-family:var(--pixel);font-weight:700;font-size:17px;color:var(--gY);text-shadow:2px 2px 0 color-mix(in srgb,var(--gR) 60%,transparent);background:var(--popBg);padding:2px 6px;pointer-events:none;animation:fx-rise 1s ease-out forwards;white-space:nowrap}
+.fx-pop{text-transform:uppercase;position:absolute;z-index:7;transform:translateX(-50%);font-family:var(--pixel);font-weight:700;font-size:17px;color:var(--gY);text-shadow:2px 2px 0 color-mix(in srgb,var(--gR) 60%,transparent);background:var(--popBg);padding:2px 6px;pointer-events:none;animation:fx-rise 1s ease-out forwards;white-space:nowrap}
 @keyframes fx-rise{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,-48px)}}
-.fx-slam{position:absolute;left:50%;top:40%;z-index:8;font-family:var(--pixel);font-weight:700;font-size:clamp(26px,8vw,38px);white-space:nowrap;color:var(--gY);text-shadow:3px 3px 0 var(--gR),var(--glowY);pointer-events:none;animation:fx-slam .9s ease-out forwards}
+.fx-slam{text-transform:uppercase;position:absolute;left:50%;top:40%;z-index:8;font-family:var(--pixel);font-weight:700;font-size:clamp(26px,8vw,38px);white-space:nowrap;color:var(--gY);text-shadow:3px 3px 0 var(--gR),var(--glowY);pointer-events:none;animation:fx-slam .9s ease-out forwards}
 @keyframes fx-slam{0%{transform:translate(-50%,-50%) scale(3) rotate(-12deg);opacity:0}25%{transform:translate(-50%,-50%) scale(.9) rotate(4deg);opacity:1}40%{transform:translate(-50%,-50%) scale(1.06) rotate(-2deg)}80%{opacity:1}100%{transform:translate(-50%,-80%) scale(1);opacity:0}}
 .fx-cd{position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:var(--cdBg)}
 .fx-cd b{font-family:var(--pixel);font-weight:700;font-size:72px;color:var(--gT);text-shadow:4px 4px 0 color-mix(in srgb,var(--gT) 35%,transparent);animation:fx-cd .45s ease-out}
@@ -205,22 +214,22 @@
 .fx-roll{color:var(--ink)!important}
 /* results */
 .res{justify-items:center;text-align:center;min-height:0}
-.res .rt{font-family:var(--pixel);font-size:13px;letter-spacing:.08em;color:var(--soft)}
-.endl{font-family:var(--pixel);font-weight:700;font-size:26px;letter-spacing:.06em;color:var(--gT);text-shadow:var(--glowT)}
+.res .rt{font-family:var(--pixel);font-size:.82em;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+.endl{text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:26px;letter-spacing:.06em;color:var(--gT);text-shadow:var(--glowT)}
 .endl.out{color:var(--gR);text-shadow:var(--glowP)}
-.newhi{font-family:var(--pixel);font-weight:700;font-size:20px;color:var(--gY);text-shadow:var(--glowY);animation:blink .8s steps(1) infinite}
+.newhi{text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:20px;color:var(--gY);text-shadow:var(--glowY);animation:blink .8s steps(1) infinite}
 .newhi.clean{color:var(--gG);text-shadow:var(--glowG,0 0 8px currentColor);animation:none}
 .grow{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap}
 .grade{width:78px;height:78px;border:3px solid var(--gT);display:grid;place-items:center;font-family:var(--pixel);font-weight:700;font-size:46px;color:var(--gT);text-shadow:var(--glowT);animation:fx-jelly .8s .2s}
-.final{text-align:left;font-family:var(--pixel);font-size:12px;color:var(--soft);display:grid;gap:2px;letter-spacing:.03em}
-.final b{font-size:26px;color:var(--gY);font-weight:700}
-.nm label{display:block;font-family:var(--pixel);font-size:12px;color:var(--soft);letter-spacing:.08em;margin-bottom:6px}
+.final{text-align:left;font-family:var(--pixel);font-size:.8em;text-transform:uppercase;color:var(--soft);display:grid;gap:2px;letter-spacing:.03em}
+.final b{font-size:2em;color:var(--gY);font-weight:700}
+.nm label{display:block;font-family:var(--pixel);font-size:.8em;text-transform:uppercase;color:var(--soft);letter-spacing:.08em;margin-bottom:6px}
 .nm input{width:min(240px,70vw);height:46px;border:2px solid var(--gY);background:var(--scr);color:var(--gY);font-family:var(--pixel);font-weight:700;font-size:20px;text-align:center;text-transform:uppercase;letter-spacing:.05em}
 .nm input:focus{outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--gY) 35%,transparent)}
 .board{width:min(100%,380px);background:var(--scr2);border:2px solid var(--line);padding:10px 12px;display:grid;gap:4px;text-align:left}
-.board h3{margin:0 0 4px;font-family:var(--pixel);font-size:12px;font-weight:400;letter-spacing:.1em;color:var(--gR);text-align:center}
-.brow{display:grid;grid-template-columns:20px 26px minmax(0,1fr) auto;gap:8px;align-items:center;font-family:var(--pixel);font-size:13px;color:var(--ink);font-variant-numeric:tabular-nums;min-height:26px}
-.brow .s{text-align:right}
+.board h3{margin:0 0 4px;font-family:var(--pixel);font-size:.8em;text-transform:uppercase;font-weight:400;letter-spacing:.1em;color:var(--gR);text-align:center}
+.brow{display:grid;grid-template-columns:20px 26px minmax(0,1fr) auto;gap:8px;align-items:center;font-family:var(--pixel);font-size:.82em;color:var(--ink);font-variant-numeric:tabular-nums;min-height:26px}
+.brow .s{text-align:right;font-family:var(--body);font-weight:700}
 .brow img{width:26px;height:26px;object-fit:contain}
 .brow.mugi{color:var(--gP)}.brow.mugi .s{text-shadow:var(--glowP)}
 .brow.you{color:var(--gY);background:var(--hiRow);font-weight:700}
@@ -229,7 +238,8 @@
 .mline img{width:56px;height:56px;object-fit:contain;flex:none}
 .mline p{margin:0;font-size:.92em}
 .res .row{justify-content:center}
-.iconbtn.off{opacity:.55;text-decoration:line-through}
+.iconbtn.off{opacity:.55}
+.furib.off{text-decoration:line-through}
 @media (prefers-reduced-motion:reduce){.lamps i,.crt,.newhi,.grade,.timer.low,.fx-cd b{animation:none!important}}
 .gc svg{display:block;width:100%;height:100%}
 .gc svg text{font-family:var(--body);font-weight:700}
@@ -311,6 +321,11 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .choice.ok{border-color:var(--ok);background:var(--okTint)}
 .choice.no{border-color:var(--bad);background:var(--badTint)}
 .choice:disabled{cursor:default}
+/* right and wrong are shown by a mark too, not by color alone (the marks are for the eye; results are announced in words) */
+.crt .opt.right .mk::after,.choice.ok::after{content:"✓";content:"✓" / ""}
+.crt .opt.wrong .mk::after,.choice.no::after{content:"✗";content:"✗" / ""}
+.choice.ok::after,.choice.no::after{margin-left:auto;font-size:1.2em;font-weight:800}
+.choice.ok::after{color:var(--ok)}.choice.no::after{color:var(--bad)}
 .setup{gap:0}
 .setup .sg{display:grid;gap:10px;padding:16px 0}
 .setup .sg:first-child{padding-top:0}
@@ -360,7 +375,7 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .booth{font-size:1.1em;min-height:52px;padding:10px 22px}
 .choices.one{grid-template-columns:1fr}
 .arena{display:grid;justify-items:center;gap:6px;background:var(--scr2);border:2px solid var(--line);padding:10px}
-.bname{font-family:var(--pixel);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--gR);text-align:center}
+.bname{text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:.82em;letter-spacing:.06em;color:var(--gR);text-align:center}
 .bossbox{width:150px;height:130px;animation:bob 2.4s ease-in-out infinite}
 .bsvg{width:100%;height:100%;display:block}
 .hpbar{width:min(260px,90%);height:14px;background:var(--scr);border:2px solid var(--ink);overflow:hidden}
@@ -431,7 +446,7 @@ var BOX_DAYS = [0, 1, 3, 7, 14, 30, 60, 120], DAY = 86400000;   /* 60 and 120 ad
 var picked = null, timerId = null, cur = {s:"home"}, paused = false, openD = null;
 var LESSON = ["practice","cards","blitz","survival"];
 
-function setTitle(t){ document.title = t + " · Arcade"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t + " · Arcade"; bar.querySelector(".title").textContent = t; barCtl(false); }
 function unitsWithQs(){ return ICA.units.filter(function(u){ return ICA.bank.some(function(q){ return q.unit === u.id; }); }); }
 function pool(){ return ICA.bank.filter(function(q){ return picked.indexOf(q.unit) > -1; }); }
 function cards(){ return ICA.load().cards; }
@@ -479,17 +494,19 @@ function setMusic(on){ if (on) volUp("music"); ICA.load().arcade.music = on; ICA
 AFX.soundOn = soundOn; AFX.musicOn = musicOn;
 AFX.fxVol = function(){ return ICA.vol ? ICA.vol("fx") : 1; }; AFX.musicVol = function(){ return ICA.vol ? ICA.vol("music") : 1; };
 function beep(kind, arg){ AFX.sfx(kind, arg); }
+/* music on: a note; music off: the same note with a clear slash through it (a line-through hardly shows on an emoji) */
+function musIcon(on){ return '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M8 15.5V4.5l8-2v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="5.6" cy="15.5" r="2.6" fill="currentColor"/><circle cx="13.6" cy="12.5" r="2.6" fill="currentColor"/>'+(on ? '' : '<path d="M2.5 2.5l15 15" stroke="var(--bg)" stroke-width="4.5" stroke-linecap="round"/><path d="M2.5 2.5l15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>')+'</svg>'; }
 function sndBtn(){ var on = soundOn(), mu = musicOn();
   return '<button class="iconbtn sndb" data-snd aria-pressed="'+on+'" aria-label="Sound effects" title="Sound '+(on ? "on" : "off")+'"><span aria-hidden="true">'+(on ? "🔊" : "🔇")+'</span></button>'+
-    '<button class="iconbtn sndb'+(mu ? "" : " off")+'" data-mus aria-pressed="'+mu+'" aria-label="Music" title="Music '+(mu ? "on" : "off")+'"><span aria-hidden="true">♪</span></button>'+
+    '<button class="iconbtn sndb" data-mus aria-pressed="'+mu+'" aria-label="Music" title="Music '+(mu ? "on" : "off")+'"><span aria-hidden="true">'+musIcon(mu)+'</span></button>'+
     '<button class="iconbtn sndb furib'+(furiOn() ? "" : " off")+'" data-furi aria-pressed="'+furiOn()+'" aria-label="Readings (furigana and the reading under a word)" title="'+furiTitle()+'"><span aria-hidden="true">ふ</span></button>'; }
 /* furigana: on by default; off hides the readings above kanji so the kanji have to be read. Tap a word in a question to peek. */
 function furiOn(){ return ICA.load().arcade.furi !== false; }
-function furiTitle(){ return furiOn() ? "Readings shown" : "Readings hidden: tap the word to peek"; }
+function furiTitle(){ return furiOn() ? "Readings on" : "Readings off. Tap a word to see its reading."; }
 function applyFuri(){ document.body.classList.toggle("nofuri", !furiOn()); }
 function syncSnd(){ var on = soundOn(), mu = musicOn();
   ICA.$$("[data-snd]").forEach(function(b){ b.setAttribute("aria-pressed", on); b.title = "Sound "+(on ? "on" : "off"); b.firstChild.textContent = on ? "🔊" : "🔇"; });
-  ICA.$$("[data-mus]").forEach(function(b){ b.setAttribute("aria-pressed", mu); b.title = "Music "+(mu ? "on" : "off"); b.classList.toggle("off", !mu); });
+  ICA.$$("[data-mus]").forEach(function(b){ b.setAttribute("aria-pressed", mu); b.title = "Music "+(mu ? "on" : "off"); b.firstChild.innerHTML = musIcon(mu); });
   ICA.$$("[data-furi]").forEach(function(b){ b.setAttribute("aria-pressed", furiOn()); b.title = furiTitle(); b.classList.toggle("off", !furiOn()); }); applyFuri(); }
 /* a right or wrong answer: sound, effects and score pop. streak = the streak after a right answer, or the streak just lost */
 function hit(ok, el, streak, pts){
@@ -497,7 +514,7 @@ function hit(ok, el, streak, pts){
   if (ok){
     beep("ok", Math.max(0, streak - 1)); AFX.jelly(el); AFX.burst(scr, el, streak >= 5 ? 34 : 16);
     if (pts != null) AFX.pop(scr, el, typeof pts === "number" ? "+"+AFX.num(pts) : pts);
-    if (streak && streak % 5 === 0){ setTimeout(function(){ beep("combo"); }, 120); AFX.flash(scr); AFX.slam(scr, "COMBO ×"+streak+"!"); }
+    if (streak && streak % 5 === 0){ setTimeout(function(){ beep("combo"); }, 120); AFX.flash(scr); AFX.slam(scr, streak+" in a row!"); }
   } else { beep(streak >= 3 ? "boom" : "no"); AFX.shake(scr); }
 }
 
@@ -522,22 +539,24 @@ function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid
    a small game screen, a subject tag and the player's best. bigCard(): Just for fun, with a pixel picture and YOU / MUGI
    plates. The score plate is the player's best for the chosen mode, NEW! if never played, or a short label for games
    without a score. href makes a card a link to a game on its own page. */
-function plate(key, o){ return key ? hiRow(key) : '<span class="hi"><span class="fp">'+((o && o.row) || "FREE PLAY")+'</span></span>'; }
+/* A card's link or button is named by its title alone (aria-labelledby); the line under it, the tag and the scores are its
+   description (aria-describedby), so a list of links stays short. Text is typed in sentence case; CSS shows capitals. */
+function plate(key, o, id){ return key ? hiRow(key, id) : '<span class="hi"'+(id ? ' id="'+id+'"' : '')+'><span class="fp">'+((o && o.row) || "No score")+'</span></span>'; }
 function card(mode, name, key, sub, c, o){
-  o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"' : ' type="button" data-mode="'+mode+'"';
-  return '<'+tag+' class="gc lb '+c+'"'+at+'><span class="nm">'+esc(name.toUpperCase())+'</span><span class="sub">'+sub+'</span>'+plate(key, o)+'</'+tag+'>';
+  o = o || {}; var tag = o.href ? 'a' : 'button', at = o.href ? ' href="'+o.href+'"' : ' type="button" data-mode="'+mode+'"', id = "lb-"+mode;
+  return '<'+tag+' class="gc lb '+c+'"'+at+' aria-labelledby="'+id+'-n" aria-describedby="'+id+'-s '+id+'-p"><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="sub" id="'+id+'-s">'+sub+'</span>'+plate(key, o, id+'-p')+'</'+tag+'>';
 }
 function learnCard(mode, name, key, sub, acc, tag, o){
-  var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : '');
-  return '<a class="gc lc '+acc+'"'+at+'><span class="art">'+(o.pic ? '<canvas width="74" height="36" data-pic="'+o.pic+'" data-learn aria-hidden="true"></canvas>' : art(o.art || mode))+'</span><span class="nm">'+esc(name)+'</span><span class="sub">'+sub+'</span>'+
-    '<span class="ft"><span class="stag '+tag[0]+'">'+tag[1]+'</span>'+plate(key, o)+'</span></a>';
+  var at = ' href="'+o.href+'"'+(o.retro ? ' data-retro="'+o.retro+'"' : ''), id = "lc-"+mode;
+  return '<a class="gc lc '+acc+'"'+at+' aria-labelledby="'+id+'-n" aria-describedby="'+id+'-s '+id+'-t '+id+'-p"><span class="art">'+(o.pic ? '<canvas width="74" height="36" data-pic="'+o.pic+'" data-learn aria-hidden="true"></canvas>' : art(o.art || mode))+'</span><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="sub" id="'+id+'-s">'+sub+'</span>'+
+    '<span class="ft"><span class="stag '+tag[0]+'" id="'+id+'-t">'+tag[1]+'</span>'+plate(key, o, id+'-p')+'</span></a>';
 }
 function bigCard(name, kind, sub, href, key, pic){
-  var t = AFX.top(ICA.load(), key), mg = AFX.MUGI[key] || 99999;
-  return '<a class="gc jbig" href="'+href+'"><span class="art"><canvas width="160" height="60" data-pic="'+pic+'" aria-hidden="true"></canvas></span>'+
-    '<span class="bd"><span class="tt"><span class="nm">'+esc(name)+'</span><span class="kd">'+kind+'</span></span><span class="sub">'+sub+'</span>'+
-    '<span class="hi"><span class="yu">'+(t == null ? '<span class="sr-only">Not played yet</span><i aria-hidden="true">YOU · NEW!</i>' : '<span class="sr-only">Your high score: </span><i aria-hidden="true">YOU</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
-    '<span class="mg"><span class="sr-only">Mugi’s score: </span><i aria-hidden="true">MUGI</i> <b>'+AFX.num(mg)+'</b></span></span></span></a>';
+  var t = AFX.top(ICA.load(), key), mg = AFX.MUGI[key] || 99999, id = "jb-"+pic;
+  return '<a class="gc jbig" href="'+href+'" aria-labelledby="'+id+'-n" aria-describedby="'+id+'-k '+id+'-s '+id+'-p"><span class="art"><canvas width="160" height="60" data-pic="'+pic+'" aria-hidden="true"></canvas></span>'+
+    '<span class="bd"><span class="tt"><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="kd" id="'+id+'-k">'+kind+'</span></span><span class="sub" id="'+id+'-s">'+sub+'</span>'+
+    '<span class="hi" id="'+id+'-p"><span class="yu">'+(t == null ? '<span class="sr-only">You have not played yet. </span><i aria-hidden="true">You · not played</i>' : '<span class="sr-only">Your best: </span><i aria-hidden="true">Your best</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
+    '<span class="mg"><span class="sr-only">Mugi’s best: </span><i aria-hidden="true">Mugi’s best</i> <b>'+AFX.num(mg)+'</b></span></span></span></a>';
 }
 /* the hub's pixel pictures, drawn with ChickPix (shared/chickpix.js): the fence under the sign and the two Just for fun
    screens. Without ChickPix the cards keep a plain green screen. The cat is Soba from Coop Corners (coop.js CAT_FRONT). */
@@ -683,7 +702,7 @@ function picRules(CP, x, W, x0){
   CP.px(cx - 11, by, 22, 5, "#b0773f"); for (var w = cx - 9; w < cx + 10; w += 3) CP.px(w, by + 1, 1, 3, "#8a5636"); CP.px(cx - 10, by + 2, 20, 1, "#8a5636");
   CP.px(cx - 11, by, 22, 1, K); CP.px(cx - 11, by + 4, 22, 1, K); CP.px(cx - 11, by, 1, 5, K); CP.px(cx + 10, by, 1, 5, K);
 }
-/* the arcade's night screen (Bug Hunt, Which Came First?, Stress Tap as they look now): dark brown with a dotted sky */
+/* the arcade's night screen (Bug Hunt, Which Came First?, Beat Hop as they look now): dark brown with a dotted sky */
 function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#2b1a12"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f"); }
 /* Bug Hunt as it plays now (the garden look, Dec 2026): three code lines on wooden signs over beds of carrots and cabbages,
    a picket fence and the cream path, the broken line lit gold, the red ladybug (the bug) on the path with the chick (with
@@ -876,12 +895,12 @@ window.addEventListener("resize", function(){ var CP = window.ChickPix; if (!CP)
   if (w && w !== learnW){ learnW = w; try { ICA.$$("canvas[data-learn]").forEach(function(c){ drawLearn(CP, c); }); } catch(e){} } });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
-function topicsLabel(){ var n = picked.length; return n ? n+" unit"+(n === 1 ? "" : "s") : "none yet"; }
+function topicsLabel(){ var n = picked.length; return n ? String(n) : "none yet"; }
 /* the player's own best on a board */
-function hiRow(g){ var key = boardKey(g), t = AFX.top(ICA.load(), key);
-  if (t == null) return '<span class="hi"><span class="sr-only">Not played yet</span><span class="nw" aria-hidden="true">NEW!</span></span>';
-  if (AFX.LOWER[key]) return '<span class="hi"><span class="sr-only">Your best time: </span><i aria-hidden="true">BEST</i><b>'+Math.floor(t/60)+':'+(t%60 < 10 ? "0" : "")+(t%60)+'</b></span>';
-  return '<span class="hi"><span class="sr-only">Your high score: </span><i aria-hidden="true">HI</i><b>'+AFX.fmt(key, t)+'</b></span>'; }
+function hiRow(g, id){ var key = boardKey(g), t = AFX.top(ICA.load(), key), ia = id ? ' id="'+id+'"' : '';
+  if (t == null) return '<span class="hi"'+ia+'><span class="sr-only">Not played yet</span><span class="nw" aria-hidden="true">New!</span></span>';
+  if (AFX.LOWER[key]) return '<span class="hi"'+ia+'><span class="sr-only">Your best time: </span><i aria-hidden="true">Your best</i><b>'+Math.floor(t/60)+':'+(t%60 < 10 ? "0" : "")+(t%60)+'</b></span>';
+  return '<span class="hi"'+ia+'><span class="sr-only">Your best: </span><i aria-hidden="true">Your best</i><b>'+AFX.fmtHTML(key, t)+'</b></span>'; }
 /* old "best" numbers become the first board entries (Blitz and Survival now score points, so they start fresh) */
 function migrateBoards(){
   var st = ICA.load(), a = st.arcade, j = jp(), ch = false;
@@ -893,51 +912,52 @@ function migrateBoards(){
 /* the badge shelf: one little boss per unit beaten in Boss Battle */
 function shelf(){ var bg = ICA.load().arcade.badges || {}, ids = Object.keys(bg).filter(function(id){ return ICA.unitById[id]; }); if (!ids.length) return '';
   ids.sort(function(a, b){ return bg[b].t - bg[a].t; });
-  return '<div class="shelf" aria-label="Boss badges"><span class="small">🏅 Bosses beaten: <b>'+ids.length+'</b></span><div class="shelfrow">'+ids.slice(0, 12).map(function(id){ var u = ICA.unitById[id]; return '<span class="minib" title="'+esc(bossOf(u).name)+'">'+bossSVG(u, "hit")+'</span>'; }).join("")+(ids.length > 12 ? '<span class="small">+'+(ids.length - 12)+'</span>' : '')+'</div></div>'; }
+  return '<div class="shelf" role="group" aria-label="Boss badges"><span class="small"><span aria-hidden="true">🏅 </span>Bosses beaten: <b>'+ids.length+'</b></span><div class="shelfrow">'+ids.slice(0, 12).map(function(id){ var u = ICA.unitById[id]; return '<span class="minib" title="'+esc(bossOf(u).name)+'">'+bossSVG(u, "hit")+'</span>'; }).join("")+(ids.length > 12 ? '<span class="small">and '+(ids.length - 12)+' more</span>' : '')+'</div></div>'; }
 function home(){
-  stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade");
+  stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
   if (!picked) picked = savedPick();
   var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo(), jo = grpOpen("jp");
   app.innerHTML = '<div class="arc">'+
-    '<div class="ctlrow">'+sndBtn()+'</div>'+brkCard()+
-    '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>MUGI’S ARCADE</h1><p class="open">OPEN ALL DAY · FREE PLAY</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
-    '<button class="today" data-today><img class="tp" src="../shared/mascot/pixel/mugi-px-hello.webp" alt="" width="64" height="64"><span class="tb"><span class="th"><span class="tn">MUGI</span><span class="tl">TODAY’S CHALLENGE</span></span>'+
-      '<span class="td">'+esc(T.desc)+'</span><span class="tf"><span class="tm">'+T.meta+'</span><span class="go" aria-hidden="true">PLAY ▶</span></span></span></button>'+
+    brkCard()+
+    '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>Mugi’s Arcade</h1><p class="open">Open all day · Free play</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
+    /* Today's Challenge: a heading (screen readers jump from heading to heading) and a real Play button; a tap anywhere on the box plays too */
+    '<div class="today" data-today><img class="tp" src="../shared/mascot/pixel/mugi-px-hello.webp" alt="" width="64" height="64"><span class="tb"><span class="th"><span class="tn" aria-hidden="true">Mugi</span><h2 class="tl" id="h-today">Today’s challenge</h2></span>'+
+      '<span class="td" id="today-d">'+esc(T.desc)+'</span><span class="tf"><span class="tm" id="today-m">'+T.meta+'</span><button type="button" class="go" aria-describedby="today-d today-m">Play<span class="sr-only"> Today’s challenge</span><span aria-hidden="true"> ▶</span></button></span></span></div>'+
     /* Arcade prizes: the Prize Counter strip (shared/prizes.js fills in the chick, the tickets and the stickers) */
-    '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">PRIZE COUNTER</span>'+
-      '<span class="pz-ht"><b data-pz-tickets>0</b><small>TICKETS</small><span data-pz-stickers aria-hidden="true"></span></span></span><span class="pz-go" aria-hidden="true">PRIZES ▶</span></a>'+
-    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">NO QUESTIONS</span></div>'+
-    '<div class="games jgrid">'+bigCard("Coop Corners", "MAZE", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to send them napping.", "coop.html#play", "coopplay.normal", "coop")+
-      bigCard("Dye Shed", "CATCH", "A color shows in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
-    '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">YOUR LESSONS</span></div>'+
-    '<div class="games lgrid">'+learnCard("coop","Coop Corners","coop","Run to the corner with the right answer.","a4",["st-rev","REVIEW"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+
-      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","DESIGN"],{href:"color.html#rules", retro:"color", pic:"rules"})+
-      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","CODING"],{href:"bug.html", retro:"bug", pic:"bug"})+
-      learnCard("timeline","Which Came First?","timeline","Put moments in history in order.","a2",["st-his","HISTORY"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
-      learnCard("stress","Beat Hop","stress","REcord or reCORD? Find the strong syllable and tap its crate.","a3",["st-eng","ENGLISH"],{href:"stress.html", retro:"stress", pic:"stress"})+
-      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","CODING"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
-    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
+    '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">Prize counter</span>'+
+      '<span class="pz-ht"><b data-pz-tickets>0</b><small>tickets</small><span data-pz-stickers aria-hidden="true"></span></span><span class="pz-hint" data-pz-hint hidden>Play any game to win tickets.</span></span><span class="pz-go" aria-hidden="true">Prizes ▶</span></a>'+
+    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+
+    '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
+      bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
+    '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">Your lessons</span></div>'+
+    '<div class="games lgrid">'+learnCard("coop","Coop Corners: Quiz run","coop","Run to the coop with the right answer.","a4",["st-rev","Review"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+
+      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
+      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","Coding"],{href:"bug.html", retro:"bug", pic:"bug"})+
+      learnCard("timeline","Which Came First?","timeline","Put events from history in order.","a2",["st-his","History"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
+      learnCard("stress","Beat Hop","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb? Which syllable is strong?</span> Find the strong syllable and tap its crate.',"a3",["st-eng","English"],{href:"stress.html", retro:"stress", pic:"stress"})+
+      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","Coding"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
+    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
-      card("practice","Practice","practice","10 Qs, no clock","c1")+
-      card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" DUE" : "FREE PLAY"})+
-      card("blitz","Blitz","blitz","Quick-fire Qs","c3")+
-      card("survival","Survival","survival","Three hearts","c4")+
+      card("practice","Practice","practice","10 questions, no time limit","c1")+
+      card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
+      card("blitz","Blitz","blitz","Quick questions, quick points","c3")+
+      card("survival","Survival","survival","3 wrong answers and you’re out","c4")+
       card("boss","Boss Battle","boss","Beat every boss","c5")+
-      card("mix","Track Mix","mix","A whole track","c6")+
+      card("mix","Course Mix","mix","Questions from a whole course","c6")+
     '</div></section>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+(jo ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana","c1")+
       card("type","Kana Keys","type","Type readings","c3")+
-      card("sprint","Word Sprint","sprint","Word → meaning","c5")+
-      card("match","Kanji Match","match","Kanji → reading","c2")+
+      card("sprint","Word Sprint","sprint","Word to meaning","c5")+
+      card("match","Kanji Match","match","Kanji to reading","c2")+
       card("pairs","Pair Up","pairs","Kanji pairs","c4")+
-      card("pop","Particle Pop","pop","は・が・を…","c6")+
-      card("build","Sentence Builder","build","Tiles into order","c1")+
+      card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6")+
+      card("build","Sentence Builder","build","Put the tiles in order","c1")+
       card("listen","Listening Booth","listen","Hear it, pick it","c3")+
       card("echo","Echo Booth","echo","Say it back","c5")+
       card("beat","Beat Challenge",null,"Talk on the beat","c2")+
-      card("lab","Kanji Lab",null,"Your misses","c4",{href:"../labs/kanji.html?from=arcade", row:"DAILY ▶"})+
+      card("lab","Kanji Lab",null,"Kanji you missed","c4",{href:"../labs/kanji.html?from=arcade", row:'Daily<span aria-hidden="true"> ▶</span>'})+
     '</div></section>'+shelf()+
   '</div>';
   drawPics(); var fc = document.getElementById("fence"); fenceW = fc ? fc.clientWidth : 0;
@@ -963,7 +983,7 @@ function dlg(head, body, foot, o){
   return d;
 }
 function closeDlg(r){ if (openD){ var d = openD.el; d.close(r); } }
-function backBtn(label){ return '<button class="btn small bk" data-r="back">‹ '+(label || "Back")+'</button>'; }
+function backBtn(label){ return '<button class="btn small bk" data-r="back"><span aria-hidden="true">‹ </span>'+(label || "Back")+'</button>'; }
 function setPaused(b){ paused = b; if (cur.alive && cur.s === "play"){ if (b) playOff(); else playOn(); } if (cur.alive){ if (b && cur.pause) cur.pause(); if (!b && cur.resume) cur.resume(); } }
 
 /* topics: grouped by track, collapsible, All / None per group, remembered */
@@ -971,6 +991,8 @@ function topicsDlg(then){
   var us = unitsWithQs(), groups = {}, order = [], st = ICA.load();
   us.forEach(function(u){ if (!groups[u.track]){ groups[u.track] = []; order.push(u.track); } groups[u.track].push(u); });
   var anyOn = picked.length > 0;
+  /* "3/12" fits the header; a screen reader hears "3 of 12 chosen" */
+  function cntHTML(c, n){ return '<span aria-hidden="true">'+c+'/'+n+'</span><span class="sr-only">'+c+' of '+n+' chosen</span>'; }
   function cnt(tid){ return groups[tid].filter(function(u){ return picked.indexOf(u.id) > -1; }).length; }
   /* units the learner has started (any lesson opened or done): one tap ticks them all, for spaced review */
   var lessonsSt = st.lessons || {}, studied = us.filter(function(u){ return (u.lessons || []).some(function(l){ var s = lessonsSt[l.id]; return s && (s.learn || s.done); }); }).map(function(u){ return u.id; });
@@ -978,11 +1000,11 @@ function topicsDlg(then){
     order.map(function(tid, gi){
       var t = ICA.tracks[tid] || {name:tid, icon:""}, list = groups[tid], open = false;
       return '<div class="tg"><div class="tgh"><button type="button" class="tog" data-tog="'+tid+'" aria-expanded="'+open+'" aria-controls="up-'+tid+'"><svg class="chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ic" aria-hidden="true">'+(t.icon||"")+'</span><span class="tn">'+esc(t.name)+'</span></button>'+
-        '<span class="n" data-cnt="'+tid+'">'+cnt(tid)+'/'+list.length+'</span><label class="gall" title="All or none"><input type="checkbox" data-grp="'+tid+'" aria-label="All '+esc(t.name)+' units"></label></div>'+
+        '<span class="n" data-cnt="'+tid+'">'+cntHTML(cnt(tid), list.length)+'</span><label class="gall" title="All or none"><input type="checkbox" data-grp="'+tid+'" aria-label="All '+esc(t.name)+' units"></label></div>'+
         '<div class="unitpick" id="up-'+tid+'"'+(open ? '' : ' hidden')+'>'+list.map(function(u){ return '<label><input type="checkbox" data-unit="'+u.id+'" data-tr="'+tid+'"'+(picked.indexOf(u.id) > -1 ? " checked" : "")+'>'+esc(u.title)+'</label>'; }).join("")+'</div></div>';
     }).join("");
   var go = then ? '<button class="btn primary" data-r="start" id="tstart">Start '+esc(LNAME[then])+'</button>' : '<button class="btn primary" data-r="done" id="tstart">Done</button>';
-  var d = dlg(backBtn()+'<h2 id="dlgt">Choose topics</h2>', body, '<span class="small muted" id="tsum"></span>'+go, {onClose:function(r){
+  var d = dlg(backBtn()+'<h2 id="dlgt">Choose units</h2>', body, '<span class="small muted" id="tsum"></span>'+go, {onClose:function(r){
     var t = document.getElementById("tcount"); if (t) t.textContent = topicsLabel();
     if (r === "start" && then && pool().length) setTimeout(function(){ launch(then); }, 0);
   }, click:function(e){
@@ -995,7 +1017,7 @@ function topicsDlg(then){
   }
   function sync(){
     order.forEach(function(tid){ var c = cnt(tid), n = groups[tid].length, g = d.querySelector('[data-grp="'+tid+'"]');
-      d.querySelector('[data-cnt="'+tid+'"]').textContent = c+"/"+n; g.checked = c === n; g.indeterminate = c > 0 && c < n; });
+      d.querySelector('[data-cnt="'+tid+'"]').innerHTML = cntHTML(c, n); g.checked = c === n; g.indeterminate = c > 0 && c < n; });
     rememberPick(); var n = pool().length;
     d.querySelector("#tsum").textContent = n ? n+" question"+(n === 1 ? "" : "s") : "Select at least one unit";
     if (then) d.querySelector("#tstart").disabled = !n;
@@ -1010,14 +1032,14 @@ function topicsDlg(then){
 var LNAME = {today:"Today’s Challenge", practice:"Practice", cards:"Flashcards", blitz:"Blitz", survival:"Survival", sprint:"Word Sprint", match:"Kanji Match", pairs:"Pair Up"};
 var ACC = {today:"a3", practice:"a2", cards:"a4", blitz:"a1", survival:"a3", sprint:"a1", match:"a2", pairs:"a3"};
 var HOW = {
-  today:["10 questions picked for you from your recent lessons and the questions you missed lately.","Answer quickly for a speed bonus. Right answers in a row build a combo.","The same set all day, so you can replay it to beat your score. A new set comes tomorrow."],
-  practice:["10 questions from your topics. No clock.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a combo."],
-  cards:["Think of the answer, then tap <b>Show answer</b>.","Say how well you knew it: tricky cards come back tomorrow, easy ones days later.","Ratings save as you go, so you can stop any time."],
-  blitz:["<b>Normal:</b> 10 quick questions, no clock. <b>Time Attack:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus more for every answer in a row.","Explanations wait until the end."],
-  survival:["You have <b>three hearts</b>. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until the hearts run out.","Each right answer scores 100, plus more for every answer in a row.","Read the explanation, then tap <b>Next</b>."],
-  sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no clock. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until three misses.","Right answers in a row build a streak bonus; answering within 2 seconds adds a quick bonus.","Misses go to the Kanji Lab for review."],
-  match:["Pick the right match. <b>Normal:</b> 15 questions, no clock.","<b>Time Attack:</b> 20 questions against a gold bar. <b>Endless:</b> the gold bar until you run out of hearts.","With the bar, seconds left are banked as bonus points, and a streak scores more but speeds the bar up.","With the bar you have <b>three hearts</b>: a miss or a timeout costs one."],
-  pairs:["Six kanji and six readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Normal:</b> no clock; fewer slips score more. <b>Time Attack:</b> clear the board fast with few slips for three stars."]
+  today:["10 questions picked for you from your recent lessons, plus questions you got wrong recently.","Answer quickly for a speed bonus. Right answers in a row build a streak.","The same set all day, so you can play it again to beat your score. There’s a new set every day."],
+  practice:["10 questions from the units you chose. No time limit.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a streak."],
+  cards:["Think of the answer, then tap <b>Show answer</b>.","Choose how well you knew it: tricky cards come back tomorrow, easy ones days later.","Your choices are saved as you go, so you can stop any time."],
+  blitz:["<b>Normal:</b> 10 quick questions, no time limit. <b>Time Attack:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus a bonus for each right answer in a row.","Explanations wait until the end."],
+  survival:["You have <b>3 eggs</b>. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until your eggs run out.","Each right answer scores 100, plus a bonus for each right answer in a row.","Read the explanation, then tap <b>Next</b>."],
+  sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no time limit. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until you miss 3.","Right answers in a row build a streak bonus; answering within 2 seconds adds a speed bonus.","Misses go to the Kanji Lab for review."],
+  match:["Pick the right match. <b>Normal:</b> 15 questions, no time limit.","<b>Time Attack:</b> 20 questions against a gold timer bar. <b>Endless:</b> the gold timer bar until you run out of eggs.","With the timer bar, any seconds left are added to your score. A streak scores more, but it also makes the bar faster.","With the timer bar you have <b>3 eggs</b>: a miss or running out of time costs one."],
+  pairs:["6 kanji and 6 readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Normal:</b> no time limit; fewer mistakes score more. <b>Time Attack:</b> clear the board quickly with few mistakes to get 3 stars."]
 };
 function howSeen(g){ var a = ICA.load().arcade; return !!(a.howSeen && a.howSeen[g]); }
 function howDlg(g, atStart, go){
@@ -1035,7 +1057,7 @@ function howDlg(g, atStart, go){
   var cb = d.querySelector("#hownot");
 }
 function confirmQuit(){
-  dlg('<h2 id="dlgt">Quit '+esc(LNAME[cur.g])+'?</h2>', '<p>Your score for this round won’t be saved.</p>', '<button class="btn" data-r="stay" autofocus>Keep playing</button><button class="btn primary" data-r="quit">Quit</button>', {onClose:function(r){ if (r === "quit"){ stopGame(); goBack(); } }});
+  dlg('<h2 id="dlgt">Quit '+esc(LNAME[cur.g])+'?</h2>', '<p>Your score for this game won’t be saved.</p>', '<button class="btn" data-r="stay" autofocus>Keep playing</button><button class="btn primary" data-r="quit">Quit</button>', {onClose:function(r){ if (r === "quit"){ stopGame(); goBack(); } }});
 }
 
 /* ---------- rounds (Dec 2026): every game ends after a standard round (about 10–25 items, 1–3 minutes).
@@ -1044,24 +1066,24 @@ function confirmQuit(){
    The choice is remembered per game (arcade.modes). Boards: the mode that plays like the old game keeps the old
    board key, so saved bests carry over; the other modes get their own boards ("sprint.relaxed" …). ---------- */
 var MODES = {
-  blitz:    {def:"relaxed", list:[["relaxed","Normal","10 quick questions. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 S"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
-  survival: {def:"std", list:[["std","Normal","20 questions. Three hearts.","NORMAL"],["endless","Endless","Three hearts. No end. How far can you go?","ENDLESS"]], board:{std:"survival.std", endless:"survival"}},
-  sprint:   {def:"relaxed", list:[["relaxed","Normal","20 words. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 S"],["endless","Endless","No clock. Three misses and it’s over.","ENDLESS"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
-  match:    {def:"relaxed", list:[["relaxed","Normal","15 questions. No clock.","NORMAL"],["timed","Time Attack","20 questions against the gold bar. Three hearts.","TIME ATTACK"],["endless","Endless","Race the gold bar. Three misses and it’s over.","ENDLESS"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
-  pairs:    {def:"relaxed", list:[["relaxed","Normal","No clock. Fewer slips, more points.","NORMAL"],["timed","Time Attack","Clear the board as fast as you can!","TIME ATTACK"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
-  pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences. No clock.","NORMAL"],["timed","Time Attack","60 seconds. Pop as many as you can!","60 S"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
-  rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","NORMAL"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 S"],["endless","Endless","Three hearts. A kana that lands costs one.","ENDLESS"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
+  blitz:    {def:"relaxed", list:[["relaxed","Normal","10 quick questions. No time limit.","Normal"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 sec"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
+  survival: {def:"std", list:[["std","Normal","20 questions. 3 eggs: 3 wrong answers and you’re out.","Normal"],["endless","Endless","3 eggs. No end. How far can you go?","Endless"]], board:{std:"survival.std", endless:"survival"}},
+  sprint:   {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit.","Normal"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 sec"],["endless","Endless","No time limit. 3 misses and it’s over.","Endless"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
+  match:    {def:"relaxed", list:[["relaxed","Normal","15 questions. No time limit.","Normal"],["timed","Time Attack","20 questions against a gold timer bar. 3 eggs.","Time Attack"],["endless","Endless","Race the gold timer bar. 3 misses and it’s over.","Endless"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
+  pairs:    {def:"relaxed", list:[["relaxed","Normal","No time limit. Fewer mistakes, more points.","Normal"],["timed","Time Attack","Clear the board as fast as you can!","Time Attack"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
+  pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences. No time limit.","Normal"],["timed","Time Attack","60 seconds. Pop as many as you can!","60 sec"]], board:{relaxed:"pop.relaxed", timed:"pop"}},
+  rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","Normal"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 sec"],["endless","Endless","3 eggs. A kana that lands costs one.","Endless"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
   /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
-  color:    {def:"relaxed", list:[["relaxed","Normal","No clock. 3 balls a round. A wrong catch shows you why.","NORMAL"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","TIME ATTACK"],["endless","Endless","Rounds keep coming until your hearts run out.","ENDLESS"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
-  type:     {def:"relaxed", list:[["relaxed","Normal","20 words. No clock. Three hearts.","NORMAL"],["timed","Time Attack","90 seconds. Type as many as you can!","90 S"]], board:{relaxed:"type", timed:"type.timed"}},
+  color:    {def:"relaxed", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
+  type:     {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit. 3 eggs.","Normal"],["timed","Time Attack","90 seconds. Type as many as you can!","90 sec"]], board:{relaxed:"type", timed:"type.timed"}},
   /* Bug Hunt (arcade/bug.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.bug for the score plate */
-  bug:      {def:"normal", list:[["normal","Normal","No clock. Shoot the line with the bug.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Bugs keep coming. How far can you go?","ENDLESS"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
+  bug:      {def:"normal", list:[["normal","Normal","No time limit. Shoot the line with the bug.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Bugs keep coming. How far can you go?","Endless"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
-  timeline: {def:"normal", list:[["normal","Normal","No clock. Drop each event into its place in time.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Rows keep coming. How far can you go?","ENDLESS"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
+  timeline: {def:"normal", list:[["normal","Normal","No time limit. Drop each event into its place in time.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Rows keep coming. How far can you go?","Endless"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
   /* Beat Hop (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
-  stress:   {def:"normal", list:[["normal","Normal","No timing, no hearts. Tap the strong crate.","NORMAL"],["timeattack","Time Attack","Tap on the beat. Beat the clock!","TIME ATTACK"],["endless","Endless","On the beat, faster every word. How far can you go?","ENDLESS"]], board:{normal:"stress.normal", timeattack:"stress.timeattack", endless:"stress.endless"}},
+  stress:   {def:"normal", list:[["normal","Normal","No timing, no eggs. Tap the strong crate.","Normal"],["timeattack","Time Attack","Tap on the beat. Beat the clock!","Time Attack"],["endless","Endless","Tap on the beat. The words get faster each time.","Endless"]], board:{normal:"stress.normal", timeattack:"stress.timeattack", endless:"stress.endless"}},
   /* Coop Corners (arcade/coop.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.coop for the score plate */
-  coop:     {def:"normal", list:[["normal","Normal","No clock. Read, then run to the right corner.","NORMAL"],["timeattack","Time Attack","Beat the clock!","TIME ATTACK"],["endless","Endless","Questions keep coming. How far can you go?","ENDLESS"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
+  coop:     {def:"normal", list:[["normal","Normal","No time limit. Read, then run to the right coop.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Questions keep coming. How far can you go?","Endless"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
 };
 /* Mugi's score on the new boards: just above the most a round can score (endless boards: a long, long run) */
 /* OWNER RULE (12 Dec 2026): the most a player can reach, plus 1; Endless boards (no end) keep 99,999. Timed rounds count
@@ -1083,9 +1105,9 @@ function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){
 function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.modes[g] = m; ICA.save(); }
 function boardKey(g){ var M = MODES[g]; return M ? M.board[modeOf(g)] : g; }
 function modeTag(g){ return MODES[g] ? " · " + modeRow(g)[1] : ""; }
-/* the "Round" chips on a game's start screen */
+/* the "Mode" chips on a game's start screen */
 function roundUI(g){ if (!MODES[g]) return ''; var m = modeOf(g);
-  return '<div class="sg"><b id="rd-l">Round</b><div class="segs" role="group" aria-labelledby="rd-l">'+MODES[g].list.map(function(x){ return '<button type="button" data-round="'+x[0]+'" aria-pressed="'+(x[0] === m)+'">'+esc(x[1])+'</button>'; }).join("")+'</div>'+
+  return '<div class="sg"><b id="rd-l">Mode</b><div class="segs" role="group" aria-labelledby="rd-l">'+MODES[g].list.map(function(x){ return '<button type="button" data-round="'+x[0]+'" aria-pressed="'+(x[0] === m)+'">'+esc(x[1])+'</button>'; }).join("")+'</div>'+
     '<p class="small muted rhint" id="rdh" aria-live="polite">'+esc(modeRow(g)[2])+'</p></div>'; }
 function bindRound(g){ ICA.$$("[data-round]").forEach(function(t){ t.onclick = function(){ setMode(g, t.getAttribute("data-round")); beep("tap");
   ICA.$$("[data-round]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); var h = document.getElementById("rdh"); if (h) h.textContent = modeRow(g)[2]; }; }); }
@@ -1096,7 +1118,7 @@ function setupL(g){
   if (!picked) picked = savedPick();
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g], false)+brkCard()+
     '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
-    '<div class="card stack setup">'+roundUI(g)+'<div class="sg"><b>Questions from</b><div><button class="btn small" id="topics" aria-haspopup="dialog">Topics: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div></div>'+
+    '<div class="card stack setup">'+roundUI(g)+'<div class="sg"><b>Questions from</b><div><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div></div>'+
     '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
   bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
 }
@@ -1112,7 +1134,15 @@ function brkCard(){ var s = sessGet(); if (s.t < 10*60000 || Date.now() - s.last
   return '<div class="brk" role="status"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><p><b>Nice run!</b> That’s about '+Math.round(s.t/60000)+' minutes of play. Time for a break? Stretch, grab some water, rest your eyes.</p><button type="button" class="btn small" data-brk>Keep playing</button></div>'; }
 
 /* ---------- entering a game ---------- */
-function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back>‹ '+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
+/* the sound switches sit in the top bar on the Arcade home only; every other screen has them in its game bar */
+function barCtl(on){ var b = bar && bar.querySelector(".barctl"); if (b) b.innerHTML = on ? sndBtn() : ""; }
+/* "Q 3 of 10": the short label is for the eye, the full word for screen readers */
+function posHTML(short, full, n){ return '<span><span aria-hidden="true">'+short+' </span><span class="sr-only">'+full+' </span><span id="pos">1</span>'+(n != null ? ' of '+n : '')+'</span>'; }
+/* eggs = lives (owner, Dec 2026): eggs for the eye, "3 eggs left" for screen readers */
+function eggsHTML(n){ return '<span aria-hidden="true">'+(n > 0 ? new Array(n+1).join("🥚") : "🍳")+'</span><span class="sr-only">'+n+' egg'+(n === 1 ? "" : "s")+' left</span>'; }
+function setEggs(n){ var hp = document.getElementById("hp"); if (hp) hp.innerHTML = eggsHTML(n); }
+function timerHTML(t){ return '<span><span class="sr-only">Seconds left: </span><span class="timer" id="tm">'+t+'</span></span>'; }
+function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back><span aria-hidden="true">‹ </span>'+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
 function launch(g, again){
   if (LESSON.indexOf(g) > -1 && !pool().length){ topicsDlg(g); return; }
   stopGame(); window.scrollTo(0, 0);
@@ -1123,8 +1153,8 @@ function launch(g, again){
   setTitle(LNAME[g] + modeTag(g));
   var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
-    (key ? '<div class="hiline"><span>HI SCORE <b>MUGI '+AFX.fmt(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>YOUR BEST '+AFX.fmt(key, t)+'</span>' : '')+'</div>' : '')+
-    '<div id="gm"><p class="ready">GET READY!</p></div></div></div>';
+    (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
+    '<div id="gm"><p class="ready">Get ready!</p></div></div></div>';
   var run = function(){ if (!cur.alive) return; var gm = document.getElementById("gm"); playOn();
     if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
     else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
@@ -1138,7 +1168,7 @@ function launch(g, again){
   if (howSeen(g)) go(); else howDlg(g, true, go);
 }
 function finish(g){ playOff(); cur.alive = false; cur.s = "done"; replace({s:"done", g:g}); cur.hs = history.state; keyFn = null; AFX.musicStop(); window.scrollTo(0, 0); }
-function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · results", null); }
+function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · Results", null); }
 /* the results screen for every scored game: grade, score, NEW HIGH SCORE!, name entry, top 5 with Mugi on top */
 function results(o){
   var st = ICA.load(), g = o.key, key = o.board || boardKey(g), low = AFX.LOWER[key], prev = AFX.top(st, key);
@@ -1147,22 +1177,24 @@ function results(o){
   var clean = !isBest && o.perfect;   // every answer right, but not a new best: its own chime, not the "too bad" one
   beep(isBest ? "best" : clean ? "clear" : "end");
   var G = o.grade, mood = (isBest && prev != null) || clean || G === "S" || G === "A" ? "yay" : G === "B" ? "hello" : "think";
-  var say = isBest && prev != null ? "New record! That’s your best yet." : clean ? (low ? "All correct! Not your fastest time, but a clean run." : "All correct! No new high score, but a clean run.") : G === "S" ? "Perfect round!" : G === "A" ? "Great playing!" : G === "B" ? "Solid run. Go for an A!" : "Not bad! Check your misses below, then go again.";
-  /* the arcade banner: GAME OVER when the hearts ran out, TIME UP! when the clock did, STAGE CLEAR when the round was played through */
-  var endL = o.end || (MODES[g] && modeOf(g) === "timed" && !low ? "TIME UP!" : MODES[g] && modeOf(g) === "endless" ? "GAME OVER" : "STAGE CLEAR");
+  var say = isBest && prev != null ? "New best! Well done." : clean ? (low ? "All correct! Not your fastest time, but a clean run." : "All correct! No new high score, but a clean run.") : G === "S" ? "Perfect round!" : G === "A" ? "Great playing!" : G === "B" ? "Solid run. Go for an A!" : "Not bad! Check your misses below, then go again.";
+  /* the arcade banner: Game over when the eggs ran out, Time up! when the clock did, Stage clear! when the round was played through
+     (typed in sentence case, shown in capitals by CSS) */
+  var endL = o.end || (MODES[g] && modeOf(g) === "timed" && !low ? "Time up!" : MODES[g] && modeOf(g) === "endless" ? "Game over" : "Stage clear!");
   var rows = AFX.board(st, key).slice(0, 4);
-  var board = o.noBoard ? '' : '<div class="board" aria-label="Top five"><h3>'+esc(LNAME[g].toUpperCase())+(MODES[g] ? ' · '+modeRow(g)[3] : '')+' · TOP 5</h3>'+
-    '<div class="brow mugi"><span>1</span><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">'+AFX.fmt(key, AFX.MUGI[key])+'</span></div>'+
-    rows.map(function(e, i){ return '<div class="brow'+(e === entry ? ' you' : '')+'"><span>'+(i+2)+'</span><span></span><span class="n"'+(e === entry ? ' id="youname"' : '')+'>'+esc(e.n)+'</span><span class="s">'+AFX.fmt(key, e.s)+'</span></div>'; }).join("")+
-    (rows.length < 4 ? new Array(4 - rows.length + 1).join("x").split("").map(function(_, i){ return '<div class="brow"><span>'+(rows.length+i+2)+'</span><span></span><span class="n">– – –</span><span class="s"></span></div>'; }).join("") : '')+'</div>';
+  var board = o.noBoard ? '' : '<div class="board" role="group" aria-labelledby="board-h"><h3 id="board-h">'+esc(LNAME[g])+(MODES[g] ? ' · '+modeRow(g)[3] : '')+' · Top 5</h3>'+
+    '<div class="brow mugi"><span>1</span><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">Mugi</span><span class="s">'+AFX.fmtHTML(key, AFX.MUGI[key])+'</span></div>'+
+    rows.map(function(e, i){ return '<div class="brow'+(e === entry ? ' you' : '')+'"><span>'+(i+2)+'</span><span></span><span class="n"'+(e === entry ? ' id="youname"' : '')+'>'+esc(e.n)+'</span><span class="s">'+AFX.fmtHTML(key, e.s)+'</span></div>'; }).join("")+
+    (rows.length < 4 ? new Array(4 - rows.length + 1).join("x").split("").map(function(_, i){ return '<div class="brow"><span>'+(rows.length+i+2)+'</span><span></span><span class="n"><span aria-hidden="true">– – –</span><span class="sr-only">empty</span></span><span class="s"></span></div>'; }).join("") : '')+'</div>';
   app.innerHTML = '<div class="stack">'+resultsBar(g)+'<div class="crt res" id="scr">'+
-    '<div class="rt">'+esc(o.title.toUpperCase())+'</div>'+
-    '<div class="endl'+(endL === "GAME OVER" || endL === "TIME UP!" ? " out" : "")+'">'+esc(endL)+'</div>'+
-    (isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : clean ? '<div class="newhi clean">ALL CORRECT!</div>' : '')+
-    '<div class="grow"><div class="grade" aria-label="Grade '+G+'">'+G+'</div><div class="final">SCORE<b>'+AFX.fmt(key, o.score)+'</b>'+esc(o.sub)+'</div></div>'+
-    (entry ? '<div class="nm"><label for="pname">YOUR NAME ON THE BOARD</label><input id="pname" maxlength="12" value="'+esc(entry.n)+'" autocomplete="off" spellcheck="false"></div>' : '')+
+    '<div class="rt">'+esc(o.title)+'</div>'+
+    '<div class="endl'+(endL === "Game over" || endL === "Time up!" ? " out" : "")+'">'+esc(endL)+'</div>'+
+    (isBest ? '<div class="newhi">New high score!</div>' : clean ? '<div class="newhi clean">All correct!</div>' : '')+
+    /* the grade: visually hidden words, not aria-label on a plain div (many screen readers ignore that) */
+    '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>'+G+(G === "S" ? '<span class="sr-only">, the top grade</span>' : '')+'</div><div class="final">Score<b>'+AFX.fmtHTML(key, o.score)+'</b>'+esc(o.sub)+'</div></div>'+
+    (entry ? '<div class="nm"><label for="pname">Your name on the board</label><input id="pname" maxlength="12" value="'+esc(entry.n)+'" autocomplete="off" spellcheck="false"></div>' : '')+
     board+
-    '<div class="mline"><img src="../shared/mascot/pixel/mugi-px-'+mood+'.webp" alt="Mugi"><p><b>Mugi:</b> '+esc(say)+'</p></div>'+
+    '<div class="mline"><img src="../shared/mascot/pixel/mugi-px-'+mood+'.webp" alt=""><p><b>Mugi:</b> '+esc(say)+'</p></div>'+
     (o.note || '')+
     '<div class="row"><button class="btn primary" data-again="'+g+'">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div>'+
     (o.review || '')+'</div>';
@@ -1182,26 +1214,26 @@ function ask(box, q, quick, cb){
 /* misses in the lesson games are kept (with the date) for Today's Challenge; a later right answer clears them */
 function logMiss(q, ok){ var a = ICA.load().arcade; a.miss = a.miss || {}; if (ok){ if (a.miss[q.id]){ delete a.miss[q.id]; ICA.save(); } } else { a.miss[q.id] = Date.now(); ICA.save(); } }
 function review(missed){
-  if (!missed.length) return '<p>No misses! 🎉</p>';
+  if (!missed.length) return '<p>No misses! <span aria-hidden="true">🎉</span></p>';
   return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
 }
 function endScreen(key, score, sub, missed, right, seen){
   stopTimer(); finish(key);
   results({key:key, title:LNAME[key] + modeTag(key), end:cur.end, score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
 }
-function hudL(left){ return '<div class="hud">'+left+'<span class="combo" id="cb" aria-label="Streak"></span><span>SCORE <span id="sc">0</span></span></div>'; }
+function hudL(left){ return '<div class="hud">'+left+'<span class="combo" id="cb"></span><span>Score <span id="sc">0</span></span></div>'; }
 var points = function(streak){ return 100 + 20*Math.min(streak - 1, 10); };
 
 /* ---------- practice ---------- */
 function practice(gm){
   var qs = ICA.shuffle(pool()).slice(0, 10), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL('<span>Q <span id="pos">1</span>/'+qs.length+'</span>')+'<div id="qb"></div><div id="nav"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudL(posHTML("Q", "Question", qs.length))+'<div id="qb"></div><div id="nav"></div></div>';
   function next(){
     document.getElementById("pos").textContent = i+1; document.getElementById("nav").innerHTML = "";
     ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(i < qs.length-1 ? "Next →" : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
+      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(i < qs.length-1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
       b.onclick = function(){ i++; if (i < qs.length) next(); else endScreen("practice", score, score+" of "+qs.length+" right", missed, score, qs.length); }; });
   }
   next();
@@ -1210,8 +1242,8 @@ function practice(gm){
 /* ---------- blitz ---------- */
 function blitz(gm){
   var timed = modeOf("blitz") === "timed", N = 10, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
-  gm.innerHTML = '<div class="stack">'+hudL(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : '<span>Q <span id="pos">1</span>/'+N+'</span>')+'<div id="qb"></div><p class="small muted">Answers flash green or red, then the next question appears. Full explanations come at the end.</p></div>';
-  function over(){ endScreen("blitz", score, timed ? right+" right of "+seen+" in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
+  gm.innerHTML = '<div class="stack">'+hudL(timed ? timerHTML(60) : posHTML("Q", "Question", N))+'<div id="qb"></div><p class="small muted">Each answer shows ✓ or ✗ for a moment, then the next question appears. Full explanations come at the end.</p></div>';
+  function over(){ endScreen("blitz", score, timed ? right+" of "+seen+" right in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
   if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
     if (left <= 0) over(); }, 1000);
   else timerId = 1;   // marks the round running
@@ -1229,19 +1261,18 @@ function blitz(gm){
 /* ---------- survival ---------- */
 function survival(gm){
   var endless = modeOf("survival") === "endless", N = 20, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp" aria-label="Hearts left">❤️❤️❤️</span>'+(endless ? '' : '<span>Q <span id="pos">1</span>/'+N+'</span>'))+'<div id="qb"></div><div id="nav"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+(endless ? '' : posHTML("Q", "Question", N)))+'<div id="qb"></div><div id="nav"></div></div>';
   function next(){
     document.getElementById("nav").innerHTML = "";
-    if (i >= qs.length){ endScreen("survival", score, "You answered every question in the pool! "+right+" right.", missed, right, i); return; }
+    if (i >= qs.length){ endScreen("survival", score, "You answered every question in this set! "+right+" right.", missed, right, i); return; }
     if (!endless) document.getElementById("pos").textContent = i+1;
     ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; lives--; missed.push(qs[i]); }
       AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
-      document.getElementById("hp").textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔";
-      document.getElementById("hp").setAttribute("aria-label", lives+" hearts left");
+      setEggs(lives);
       var last = lives <= 0 || (!endless && i + 1 >= N);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(last ? "See my score" : "Next →")+'</button></div>';
-      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last){ cur.end = lives > 0 ? "STAGE CLEAR" : "GAME OVER"; endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" heart"+(lives === 1 ? "" : "s")+" left" : right+" right before the hearts ran out", missed, right, i+1); } else { i++; next(); } };
+      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(last ? "See my score" : 'Next<span aria-hidden="true"> →</span>')+'</button></div>';
+      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last){ cur.end = lives > 0 ? "Stage clear!" : "Game over"; endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" egg"+(lives === 1 ? "" : "s")+" left" : right+" right before the eggs ran out", missed, right, i+1); } else { i++; next(); } };
     });
   }
   next();
@@ -1282,8 +1313,8 @@ function todaySet(){
 function todayInfo(){
   var a = ICA.load().arcade, t = todaySet(), dl = a.daily || {}, td = ICA.today();
   var streak = dl.last === td || dl.last === td - DAY ? dl.streak || 0 : 0, tb = dl.tb && dl.tb.d === td ? dl.tb.s : null;
-  return {desc: t.starter ? "10 starter questions. As you finish lessons, the challenge is built from your own work." : "10 questions from your recent lessons and the ones you missed lately. A new set every day.",
-    meta: (streak ? 'DAY STREAK <b>'+streak+'</b> · ' : '')+(tb != null ? 'TODAY <b>'+AFX.num(tb)+'</b> · ' : '')+'HI SCORE MUGI '+AFX.num(AFX.MUGI.today)};
+  return {desc: t.starter ? "10 questions to get you started. As you finish lessons, the challenge will use questions from them." : "10 questions from your recent lessons, plus questions you got wrong recently. There’s a new set every day.",
+    meta: (streak ? '<b>'+streak+'</b>-day streak · ' : '')+(tb != null ? 'Today’s score <b>'+AFX.num(tb)+'</b> · ' : '')+'Mugi’s best <b>'+AFX.num(AFX.MUGI.today)+'</b>'};
 }
 function startToday(){ var ids = todaySet().ids; if (ids.some(function(x){ return x.indexOf("j:") === 0; })) withData(function(){ launch("today"); }); else launch("today"); }
 function todayGame(gm){
@@ -1291,7 +1322,7 @@ function todayGame(gm){
   if (jpReady){ JG.pool("kanji", "missed", jp()).concat(JG.pool("vocab", "missed", jp())).forEach(function(it){ jpItems[it.key] = it; }); }
   T.ids.forEach(function(x){ if (x.indexOf("b:") === 0){ var q = ICA.bankById[x.slice(2)]; if (q) items.push({q:q}); } else { var it = jpItems[x.slice(2)]; if (it) items.push({it:it}); } });
   var n = items.length, i = 0, score = 0, right = 0, streak = 0, best = 0, missed = [], jmissed = [], t0 = 0;
-  gm.innerHTML = '<div class="stack">'+hudL('<span>Q <span id="pos">1</span>/'+n+'</span>')+'<div id="qb"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudL(posHTML("Q", "Question", n))+'<div id="qb"></div></div>';
   function next(){
     if (!cur.alive) return; if (i >= n) return done();
     document.getElementById("pos").textContent = i+1; var x = items[i], qb = document.getElementById("qb"); t0 = Date.now();
@@ -1304,7 +1335,7 @@ function todayGame(gm){
     }
   }
   function after(ok, el, x){
-    if (ok){ right++; streak++; best = Math.max(best, streak); var quick = Date.now() - t0 < 5000, p = 100 + 25*Math.min(streak - 1, 8) + (quick ? 50 : 0); score += p; hit(true, el, streak, "+"+AFX.num(p)+(quick ? " QUICK!" : "")); }
+    if (ok){ right++; streak++; best = Math.max(best, streak); var quick = Date.now() - t0 < 5000, p = 100 + 25*Math.min(streak - 1, 8) + (quick ? 50 : 0); score += p; hit(true, el, streak, "+"+AFX.num(p)+(quick ? " speed bonus" : "")); }
     else { hit(false, el, streak); streak = 0; if (x.q) missed.push(x.q); }
     AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
     setTimeout(function(){ if (!cur.alive) return; i++; next(); }, ok ? 650 : 1600);
@@ -1314,7 +1345,7 @@ function todayGame(gm){
     if (dl.last !== td){ dl.streak = dl.last === td - DAY ? (dl.streak || 0) + 1 : 1; dl.last = td; }
     if (!dl.tb || dl.tb.d !== td || score > dl.tb.s) dl.tb = {d:td, s:score};
     ICA.save(); finish("today");
-    results({key:"today", title:"Today’s Challenge · day "+dl.streak, score:score, sub:right+" of "+n+" right · best combo ×"+best, grade:AFX.grade(right, n, 10), perfect: right === n && n > 0,
+    results({key:"today", title:"Today’s Challenge · day "+dl.streak, score:score, sub:right+" of "+n+" right · longest streak "+best, grade:AFX.grade(right, n, 10), perfect: right === n && n > 0,
       review:review(missed)+(jmissed.length ? jpMissList(jmissed, "Japanese to look at again")+'<p class="small" id="labnote">These are due now in the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>.</p>' : '')});
   }
   next();
@@ -1324,8 +1355,8 @@ function todayGame(gm){
 function flashcards(gm){
   /* a session is 10 cards (due ones first); "Play again" brings the next 10 */
   var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = ICA.shuffle(newList()).slice(0, 10 - due.length), queue = due.concat(fresh), done = 0, again = [];
-  if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>All clear!</h2><p>No cards are due and there are no new cards in the units you chose. Come back tomorrow, or play Practice now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change topics</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
-  gm.innerHTML = '<div class="stack"><div class="hud"><span>Card <span id="pos">1</span> / <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div><div class="card flash stack" id="fc"></div></div>';
+  if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>Nothing to review!</h2><p>No cards are due and there are no new cards in the units you chose. Come back tomorrow, or play Practice now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change units</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
+  gm.innerHTML = '<div class="stack"><div class="hud"><span>Card <span id="pos">1</span> of <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div><div class="card flash stack" id="fc"></div></div>';
   function show(){
     var q = queue[done]; document.getElementById("pos").textContent = Math.min(done+1, queue.length); document.getElementById("tot").textContent = queue.length;
     var right = q.options.filter(function(o){ return o.ok; });
@@ -1334,11 +1365,11 @@ function flashcards(gm){
     document.getElementById("rev").focus();
     document.getElementById("rev").onclick = function(){
       beep("flip");
-      fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small>Back tomorrow</small></button><button class="btn" data-r="1">Good<small>'+when(q,1)+'</small></button><button class="btn" data-r="2">Easy<small>'+when(q,2)+'</small></button></div>';
+      fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small> (back tomorrow)</small></button><button class="btn" data-r="1">Good<small> ('+when(q,1)+')</small></button><button class="btn" data-r="2">Easy<small> ('+when(q,2)+')</small></button></div>';
       ICA.$$("[data-r]", fc).forEach(function(b){ b.onclick = function(){ rate(q, +b.getAttribute("data-r")); }; });
     };
   }
-  function when(q, r){ var c = cards()[q.id] || {box:0}, nb = Math.min(BOX_DAYS.length-1, (c.box||0) + r), d = BOX_DAYS[nb]; return d <= 1 ? "Back tomorrow" : "Back in "+d+" days"; }
+  function when(q, r){ var c = cards()[q.id] || {box:0}, nb = Math.min(BOX_DAYS.length-1, (c.box||0) + r), d = BOX_DAYS[nb]; return d <= 1 ? "back tomorrow" : "back in "+d+" days"; }
   function rate(q, r){
     var st = ICA.load(), c = st.cards[q.id] || {box:0};
     cur.answered++; beep(r === 0 ? "tap" : "ok");
@@ -1353,7 +1384,7 @@ function flashcards(gm){
       finish("cards"); beep("combo");
       var learned = Object.keys(st.cards).filter(function(k){ return st.cards[k].box >= 3; }).length;
       var still = dueList().length;
-      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session clear!</div><div class="big">'+done+'</div><p>cards reviewed. Tricky ones come back soon, easy ones later.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
+      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done!</div><div class="big">'+done+'</div><p>cards reviewed. Tricky ones come back soon, easy ones later.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
       var pa = app.querySelector("[data-again]"); if (pa) pa.focus();
     }
   }
@@ -1384,8 +1415,8 @@ function setup(g){
     '<div class="card stack setup"><div class="sg"><b id="lvl-l">Level</b><div class="segs" role="group" aria-labelledby="lvl-l">'+JG.LEVELS.map(function(l){
       var dis = l === "missed" && nMiss < 4;
       return '<button data-lv="'+l+'" aria-pressed="'+(j.level === l ? "true" : "false")+'"'+(dis ? " disabled" : "")+'>'+esc(LV[l])+(l === "missed" ? " ("+nMiss+")" : "")+'</button>'; }).join("")+'</div>'+
-    (nMiss < 4 ? '<p class="small muted" style="margin:0">“My missed ones” opens once you have missed 4 or more.</p>' : '')+'</div>'+
-    roundUI(g)+(g === "match" ? '<div class="sg"><b id="dir-l">Direction</b><div class="segs" role="group" aria-labelledby="dir-l">'+[["kr","Kanji → reading"],["rk","Reading → kanji"],["mix","Mixed"]].map(function(d){ return '<button data-dir="'+d[0]+'" aria-pressed="'+((j.dir||"kr") === d[0] ? "true" : "false")+'">'+d[1]+'</button>'; }).join("")+'</div></div>' : '')+
+    (nMiss < 4 ? '<p class="small muted" style="margin:0">“My missed ones” unlocks once you have missed 4 or more.</p>' : '')+'</div>'+
+    roundUI(g)+(g === "match" ? '<div class="sg"><b id="dir-l">Direction</b><div class="segs" role="group" aria-labelledby="dir-l">'+[["kr","Kanji to reading"],["rk","Reading to kanji"],["mix","Mixed"]].map(function(d){ return '<button data-dir="'+d[0]+'" aria-pressed="'+((j.dir||"kr") === d[0] ? "true" : "false")+'">'+d[1]+'</button>'; }).join("")+'</div></div>' : '')+
     '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
   app.querySelector(".segs").onclick = function(e){ var t = e.target.closest("[data-lv]"); if (!t || t.disabled) return; j.level = t.getAttribute("data-lv"); ICA.save(); ICA.$$("[data-lv]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); };
   ICA.$$("[data-dir]").forEach(function(t){ t.onclick = function(){ j.dir = t.getAttribute("data-dir"); ICA.save(); ICA.$$("[data-dir]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
@@ -1418,7 +1449,7 @@ function jpMissList(missed, title){
 }
 function unmiss(key, btn){
   if (!snaps[key]) return; JG.unmiss(ICA.load(), key, snaps[key]); delete snaps[key]; ICA.save();
-  btn.disabled = true; btn.textContent = "Removed ✓"; btn.closest(".mrow").classList.add("gone");
+  btn.disabled = true; btn.textContent = "Removed"; btn.closest(".mrow").classList.add("gone");
   var n = document.getElementById("labnote"); if (n && !Object.keys(snaps).length) n.hidden = true;
 }
 function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
@@ -1428,16 +1459,16 @@ function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
       (missed.length ? '<p class="small" id="labnote">'+missed.length+' card'+(missed.length === 1 ? "" : "s")+' sent to the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>: '+(missed.length === 1 ? "it’s" : "they’re")+' due now, so '+(missed.length === 1 ? "it comes" : "they come")+' up in your next Lab session.</p>' : ''),
     review: jpMissList(missed, "Worth another look")});
 }
-function hudJP(left){ return '<div class="hud">'+left+'<span class="combo" id="cb" aria-label="Streak"></span><span>Score <span id="sc">0</span></span></div>'; }
-function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.textContent = n >= 2 ? "COMBO ×"+n : ""; if (n >= 2) juice(c, "hot"); }
+function hudJP(left){ return '<div class="hud">'+left+'<span class="combo" id="cb"></span><span>Score <span id="sc">0</span></span></div>'; }
+function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.textContent = n >= 2 ? "Streak: "+n+" in a row" : ""; if (n >= 2) juice(c, "hot"); }
 
 /* ---------- Word Sprint ---------- */
 function sprint(gm, pool, level){
   var mode = modeOf("sprint"), timed = mode === "timed", endless = mode === "endless", N = 20,
       deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, right = 0, seen = 0, lives = 3, missed = [], left = 60, t0;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : endless ? '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>' : '<span>Word <span id="pos">1</span>/'+N+'</span>')+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(60) : endless ? '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>' : posHTML("Word", "Word", N))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
   function over(){ var acc = seen ? right/seen : 0;
-    jpEnd("sprint", score, "pts", (timed ? right+" right of "+seen : endless ? right+" right before three misses" : right+" of "+N+" right")+" · longest streak "+bestStreak, missed, level,
+    jpEnd("sprint", score, "pts", (timed ? right+" of "+seen+" right" : endless ? right+" right before 3 misses" : right+" of "+N+" right")+" · longest streak "+bestStreak, missed, level,
       timed ? (right >= 20 && acc >= .9 ? 3 : right >= 10 && acc >= .7 ? 2 : right ? 1 : 0) : endless ? (right >= 40 ? 3 : right >= 20 ? 2 : right ? 1 : 0) : (acc >= .9 ? 3 : acc >= .7 ? 2 : right ? 1 : 0)); }
   if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
     if (left <= 0) over(); }, 1000);
@@ -1452,9 +1483,9 @@ function sprint(gm, pool, level){
     bindChoices(ch, q, function(ok, k){
       if (!timerId) return; seen++;
       var el = ICA.$$(".choice", ch)[k];
-      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var quick = Date.now() - t0 < 2000, pts = 10 + Math.min(streak-1, 5)*2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "+"+pts+(quick ? " QUICK!" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
+      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var quick = Date.now() - t0 < 2000, pts = 10 + Math.min(streak-1, 5)*2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "+"+pts+(quick ? " speed bonus" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
       else { hit(false, el, streak); streak = 0; recordMiss(missed, it);
-        if (endless){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
+        if (endless){ lives--; setEggs(lives); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       setTimeout(function(){ if (!timerId || !cur.alive) return; if ((endless && lives <= 0) || (!timed && !endless && seen >= N)) over(); else next(); }, ok ? 420 : 1000);
     });
@@ -1468,7 +1499,7 @@ function match(gm, pool, level){
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   /* Relaxed: 15 questions, no bar, no hearts. Beat the clock: 20 questions with the bar and hearts. Endless: the bar until the hearts run out. */
   var mode = modeOf("match"), bar = mode !== "relaxed", cap = mode === "relaxed" ? 15 : mode === "timed" ? 20 : 0;
-  gm.innerHTML = '<div class="stack">'+hudJP((bar ? '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>' : '')+(cap ? '<span>Q <span id="pos">1</span>/'+cap+'</span>' : ''))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudJP((bar ? '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>' : '')+(cap ? posHTML("Q", "Question", cap) : ''))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
   timerId = 1; // marks the game running
   function stopBar(){ if (tId){ clearTimeout(tId); tId = null; } remain = null; }
   cur.stop = stopBar;
@@ -1482,7 +1513,7 @@ function match(gm, pool, level){
   }
   cur.pause = function(){ if (!tId) return; clearTimeout(tId); tId = null; var ms = Math.max(0, deadline - Date.now()); arm(ms); };
   cur.resume = function(){ if (remain != null) arm(remain); };
-  function end(){ stopBar(); timerId = null; cur.end = lives <= 0 ? "GAME OVER" : "STAGE CLEAR"; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
+  function end(){ stopBar(); timerId = null; cur.end = lives <= 0 ? "Game over" : "Stage clear!"; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
     mode === "relaxed" ? (right >= 14 ? 3 : right >= 10 ? 2 : right ? 1 : 0) : mode === "timed" ? (right >= 19 ? 3 : right >= 13 ? 2 : right ? 1 : 0) : (right >= 25 ? 3 : right >= 12 ? 2 : right ? 1 : 0)); }
   function next(){
     var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
@@ -1498,8 +1529,8 @@ function match(gm, pool, level){
       var left = !bar ? 0 : remain != null ? remain : Math.max(0, deadline - Date.now());
       stopBar(); if (!timerId) return;
       var el = k >= 0 ? ICA.$$(".choice", ch)[k] : null;
-      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var bank = Math.floor(left/1000), pts = 10 + Math.min(streak-1, 5)*2 + bank; score += pts; hit(true, el, streak, "+"+pts+(bank ? " · "+bank+"s BANKED" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
-      else { hit(false, el, streak); streak = 0; recordMiss(missed, it); if (bar){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
+      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var bank = Math.floor(left/1000), pts = 10 + Math.min(streak-1, 5)*2 + bank; score += pts; hit(true, el, streak, "+"+pts+(bank ? " · "+bank+" s left" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
+      else { hit(false, el, streak); streak = 0; recordMiss(missed, it); if (bar){ lives--; setEggs(lives); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       setTimeout(function(){ if (!timerId) return; if (lives <= 0 || (cap && i >= cap)) end(); else next(); }, ok ? 480 : 1300);
     });
@@ -1511,11 +1542,11 @@ function match(gm, pool, level){
 /* ---------- Pair Up ---------- */
 function pairs(gm, pool, level){
   var run = 0, board = JG.board(pool, 6), cards = [], sel = null, found = 0, slips = 0, missed = [], start = Date.now(), pausedAt = 0;
-  if (board.length < 4){ ICA.toast("Not enough distinct kanji here yet."); stopGame(); goBack(); return; }
+  if (board.length < 4){ ICA.toast("Not enough different kanji here yet."); stopGame(); goBack(); return; }
   board.forEach(function(p, n){ cards.push({n:n, k:true, t:p.it.c}); cards.push({n:n, k:false, t:p.r}); });
   cards = ICA.shuffle(cards);
   var timed = modeOf("pairs") === "timed";   /* Relaxed: no stopwatch; 100 points a pair, 25 off for each slip */
-  gm.innerHTML = '<div class="stack"><div class="hud">'+(timed ? '<span class="timer" id="tm" aria-label="Seconds">0 s</span>' : '')+'<span>Pairs <span id="pf">0</span> / '+board.length+'</span><span>Slips <span id="sl">0</span></span></div>'+
+  gm.innerHTML = '<div class="stack"><div class="hud">'+(timed ? '<span><span class="sr-only">Seconds: </span><span class="timer" id="tm">0 s</span></span>' : '')+'<span>Pairs <span id="pf">0</span> of '+board.length+'</span><span>Mistakes <span id="sl">0</span></span></div>'+
     '<p class="small muted">Tap a kanji, then its reading.</p><div class="pairs" id="pb">'+cards.map(function(c, i){ return '<button type="button" class="pc '+(c.k ? "kc" : "rc")+'" data-c="'+i+'" lang="ja" aria-label="'+(c.k ? "Kanji " : "Reading ")+esc(c.t)+'">'+esc(c.t)+'</button>'; }).join("")+'</div></div>';
   cur.pause = function(){ pausedAt = Date.now(); };
   cur.resume = function(){ if (pausedAt){ start += Date.now() - pausedAt; pausedAt = 0; } };
@@ -1528,7 +1559,7 @@ function pairs(gm, pool, level){
     if (!sel || sel.c.k === c.k){ if (sel) sel.b.classList.remove("sel"); if (sel && sel.b === b){ sel = null; return; } sel = {b:b, c:c}; b.classList.add("sel"); beep("tap"); return; }
     var a = sel; sel = null; a.b.classList.remove("sel"); cur.answered++;
     if (a.c.n === c.n){ run++; hit(true, b, run, null); [a.b, b].forEach(function(x){ x.classList.add("done"); x.disabled = true; }); found++; document.getElementById("pf").textContent = found;
-      if (found === board.length){ var secs = Math.max(1, Math.round((Date.now()-start)/1000)), sl = board.length+" pairs · "+slips+" slip"+(slips === 1 ? "" : "s"); stopTimer(); cur.alive = false;
+      if (found === board.length){ var secs = Math.max(1, Math.round((Date.now()-start)/1000)), sl = board.length+" pairs · "+slips+" mistake"+(slips === 1 ? "" : "s"); stopTimer(); cur.alive = false;
         setTimeout(function(){ if (timed) jpEnd("pairs", secs, "s", sl, missed, level, slips <= 1 && secs <= 40 ? 3 : slips <= 3 && secs <= 80 ? 2 : 1, true);
           else jpEnd("pairs", Math.max(0, board.length*100 - slips*25), "pts", sl, missed, level, slips <= 1 ? 3 : slips <= 3 ? 2 : 1); }, 300); }
       var nx = pb.querySelector(".pc:not(.done)"); if (nx && document.activeElement && document.activeElement.disabled) nx.focus();
@@ -1549,14 +1580,14 @@ var G2 = {
   build:  {name:"Sentence Builder", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"drills"},
   listen: {name:"Listening Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen"}
 };
-LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth"; LNAME.boss = "Boss Battle"; LNAME.mix = "Track Mix";
+LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth"; LNAME.boss = "Boss Battle"; LNAME.mix = "Course Mix";
 ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3"; ACC.boss = "a1"; ACC.mix = "a4";
-HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25 kana, and they wait at the bottom. <b>Time Attack:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>three hearts</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a combo."];
-HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no clock. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and combos score more.", "The explanations for anything you missed wait at the end."];
+HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25 kana, and they wait at the bottom. <b>Time Attack:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>3 eggs</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a streak."];
+HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no time limit. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and streaks score more.", "The explanations for anything you missed wait at the end."];
 HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
-HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>▶ Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
-HOW.boss = ["Every unit has a boss. Right answers knock its health down; combos hit harder.", "A wrong answer lets the boss hit back: you have <b>three hearts</b>.", "Beat a unit’s boss to put its badge on your shelf."];
-HOW.mix = ["15 questions mixed from a whole track, so you switch between topics the way a real test does.", "No clock. Read why after each answer.", "Mixing topics is harder than one at a time, and it makes what you learn stick."];
+HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
+HOW.boss = ["Every unit has a boss. Right answers knock its health down; streaks hit harder.", "A wrong answer lets the boss hit back: you have <b>3 eggs</b>.", "Beat a unit’s boss to put its badge on your shelf."];
+HOW.mix = ["15 questions mixed from a whole course, so you switch between topics the way a real test does.", "No time limit. Read why after each answer.", "Mixing topics is harder than one at a time, and it makes what you learn stick."];
 /* Mugi: the most a round can score, plus 1. rain = Kana Rain Endless (no end). pop = Particle Pop Time Attack: 60 s, 0.52 s
    between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100.
    boss: 6 hits deal 105 (× 10) + 3 hearts × 300 + 500 = 2,450. mix: 15 questions × 1. */
@@ -1609,7 +1640,7 @@ function end2(g, score, sub, right, seen, review){
   stopTimer(); finish(g);
   results({key:g, end:cur.end, title:LNAME[g] + (G2[g] ? " · " + G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0][1] : "") + modeTag(g), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
 }
-function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses! 🎉</p>'; }
+function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses! <span aria-hidden="true">🎉</span></p>'; }
 
 /* ---------- Kana Rain ---------- */
 function kanaPool(set){ var out = []; KL.decks.forEach(function(dk){ if (dk.kind === "kana" && set.indexOf(dk.set) > -1) dk.items.forEach(function(it){ out.push(it); }); }); return out; }
@@ -1618,7 +1649,7 @@ function rain(gm){
      The fall speeds up a little with each catch, to a top speed (it no longer speeds up forever). */
   var mode = modeOf("rain"), relaxed = mode === "relaxed", timed = mode === "timed", N = 25, left = 90, MINF = relaxed ? 4000 : timed ? 3000 : 2800;
   var pool = kanaPool(lv2("rain")), score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], fall = 6500, raf = null, t0 = 0, held = 0, it = null, q = null, done = false, over = false;
-  gm.innerHTML = '<div class="stack">'+hudJP(relaxed ? '<span>Kana <span id="pos">1</span>/'+N+'</span>' : timed ? '<span class="timer" id="tm" aria-label="Seconds left">90</span>' : '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>')+'<div class="rainf" id="rf" data-nosay><span class="drop" id="dp" lang="ja"><span class="dk" id="dk"></span></span><div class="ground"></div></div><div id="ch"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudJP(relaxed ? posHTML("Kana", "Kana", N) : timed ? timerHTML(90) : '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+'<div class="rainf" id="rf" data-nosay><span class="drop" id="dp" lang="ja"><span class="dk" id="dk"></span></span><div class="ground"></div></div><div id="ch"></div></div>';
   timerId = 1;
   cur.stop = function(){ if (raf) cancelAnimationFrame(raf); raf = null; };
   cur.pause = function(){ held = performance.now(); };
@@ -1647,7 +1678,7 @@ function rain(gm){
       if (over) return;
       done = true; seen++; var el = k >= 0 ? ICA.$$(".choice", document.getElementById("ch"))[k] : document.getElementById("dp");
       if (ok){ right++; streak++; var p = 10 + Math.min(streak - 1, 10) * 3 + Math.max(0, Math.round((1 - (performance.now() - t0) / fall) * 10)); score += p; hit(true, el, streak, "+" + p); fall = Math.max(MINF, fall * 0.98); juice(document.getElementById("dk"), "splash"); }
-      else { hit(false, el, streak); streak = 0; if (missed.indexOf(it) < 0) missed.push(it); if (!relaxed && !timed){ lives--; var hp = document.getElementById("hp"); hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); } }
+      else { hit(false, el, streak); streak = 0; if (missed.indexOf(it) < 0) missed.push(it); if (!relaxed && !timed){ lives--; setEggs(lives); } }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       var dq = document.getElementById("dp"); if (dq){ dq.style.transition = "opacity " + (ok ? ".3s" : ".5s") + " " + (ok ? ".08s" : ".5s"); dq.style.opacity = "0"; }
       setTimeout(function(){ if (!cur.alive || over) return; if (lives <= 0 || (relaxed && seen >= N)) end(); else { t0 = performance.now(); next(); } }, ok ? 380 : 1100);
@@ -1662,8 +1693,8 @@ function blankHTML(ja, fill){ return md(ja).replace("（　）", '<span class="b
 function pop(gm){
   var timed = modeOf("pop") === "timed", N = 15;
   var lv = lv2("pop"), deck = ICA.shuffle((window.JPD.particles || []).filter(function(p){ return p.lv === lv; })), i = 0, score = 0, streak = 0, right = 0, seen = 0, missed = [], left = 60, t1;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">60</span>' : '<span>No. <span id="pos">1</span>/'+N+'</span>')+'<div class="stage" id="stg" data-nosay></div><div id="ch"></div></div>';
-  function over(){ end2("pop", score, right + " right of " + seen + (timed ? " in 60 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(p){ return '<div class="card"><span lang="ja">'+blankHTML(p.ja, p.ok)+'</span><span class="small muted">'+esc(p.en)+'</span><span class="small">'+md(p.why)+'</span></div>'; }))); }
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(60) : posHTML("No.", "Sentence", N))+'<div class="stage" id="stg" data-nosay></div><div id="ch"></div></div>';
+  function over(){ end2("pop", score, right + " of " + seen + " right" + (timed ? " in 60 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(p){ return '<div class="card"><span lang="ja">'+blankHTML(p.ja, p.ok)+'</span><span class="small muted">'+esc(p.en)+'</span><span class="small">'+md(p.why)+'</span></div>'; }))); }
   if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
     if (left <= 0) over(); }, 1000);
   else timerId = 1;   // marks the round running
@@ -1677,7 +1708,7 @@ function pop(gm){
     bindChoices(ch, q, function(ok, k){
       if (!timerId) return; seen++; var el = ICA.$$(".choice", ch)[k];
       stg.querySelector(".psent").innerHTML = blankHTML(p.ja, p.ok);
-      if (ok){ right++; streak++; var quick = Date.now() - t1 < 2500, pts = 10 + Math.min(streak - 1, 8) * 2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "POP! +" + pts); if (el) el.classList.add("popped"); }
+      if (ok){ right++; streak++; var quick = Date.now() - t1 < 2500, pts = 10 + Math.min(streak - 1, 8) * 2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "Pop! +" + pts); if (el) el.classList.add("popped"); }
       else { hit(false, el, streak); streak = 0; if (missed.indexOf(p) < 0) missed.push(p); }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       setTimeout(function(){ if (!timerId || !cur.alive) return; if (!timed && seen >= N) over(); else next(); }, ok ? 520 : 1500);
@@ -1689,7 +1720,7 @@ function pop(gm){
 /* ---------- Sentence Builder ---------- */
 function build(gm){
   var lv = lv2("build"), deck = ICA.shuffle((window.JPD.builder || []).filter(function(b){ return b.lv === lv; })).slice(0, 8), i = 0, score = 0, first = 0, missed = [], start = Date.now(), pausedAt = 0;
-  gm.innerHTML = '<div class="stack">'+hudJP('<span>No. <span id="pos">1</span>/'+deck.length+'</span>')+'<div class="stage" id="stg"></div><div class="bline" id="bl" aria-label="Your sentence"></div><div class="btiles" id="bt"></div><div id="nav"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudJP(posHTML("No.", "Sentence", deck.length))+'<div class="stage" id="stg"></div><div class="bline" id="bl" role="group" aria-label="Your sentence"></div><div class="btiles" id="bt"></div><div id="nav"></div></div>';
   timerId = 1; cur.pause = function(){ pausedAt = Date.now(); }; cur.resume = function(){ if (pausedAt){ start += Date.now() - pausedAt; pausedAt = 0; } };
   var b, placed, tries;
   function valid(order){ return b.orders.some(function(o){ return o.join() === order.join(); }); }
@@ -1712,7 +1743,7 @@ function build(gm){
       setTimeout(function(){ bl.classList.remove("good"); i++; next(); }, 900); return; }
     tries++; hit(false, bl, 0); juice(bl, "jg-shake");
     if (tries >= 2){ if (missed.indexOf(b) < 0) missed.push(b); placed = b.orders[0].slice(); var h = placed.map(function(k){ return '<span class="btile on show" lang="ja">'+md(b.tiles[k])+'</span>'; }).join("");
-      setTimeout(function(){ bl.innerHTML = h; ICA.$$("#bt .btile").forEach(function(t){ t.hidden = true; }); document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small">'+(b.why ? md(b.why) : "")+'</span><button class="btn primary" id="nx">Next →</button></div>'; var nb = document.getElementById("nx"); nb.focus(); nb.onclick = function(){ i++; next(); }; }, 500); }
+      setTimeout(function(){ bl.innerHTML = h; ICA.$$("#bt .btile").forEach(function(t){ t.hidden = true; }); document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small">'+(b.why ? md(b.why) : "")+'</span><button class="btn primary" id="nx">Next<span aria-hidden="true"> →</span></button></div>'; var nb = document.getElementById("nx"); nb.focus(); nb.onclick = function(){ i++; next(); }; }, 500); }
     else setTimeout(function(){ placed = []; draw(); ICA.toast("Not quite! One more try."); }, 600);
   }
   gm.addEventListener("click", function(e){ if (!cur.alive || cur.g !== "build") return; var t = e.target.closest("[data-t]"), u = e.target.closest("[data-back-t]");
@@ -1724,15 +1755,15 @@ function build(gm){
 /* ---------- Listening Booth ---------- */
 function listen(gm){
   var lv = lv2("listen"), all = (window.JPL || []).filter(function(x){ return x[2] === lv; }), rounds = ICA.shuffle(all.slice()).slice(0, 10), i = 0, score = 0, right = 0, streak = 0, plays = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudJP('<span>No. <span id="pos">1</span>/'+rounds.length+'</span>')+'<div class="stage" id="stg"><div class="qtext">What did you hear?</div><button type="button" class="btn primary booth" id="pl">▶ Play</button></div><div id="ch"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudJP(posHTML("No.", "Line", rounds.length))+'<div class="stage" id="stg"><div class="qtext">What did you hear?</div><button type="button" class="btn primary booth" id="pl"><span aria-hidden="true">▶ </span>Play</button></div><div id="ch"></div></div>';
   timerId = 1;
-  function play(){ var b = document.getElementById("pl"); if (!b) return; plays++; if (ICA.say("ja", rounds[i][0], b) === false) ICA.toast("That clip isn’t available offline."); b.textContent = "▶ Play again"; }
+  function play(){ var b = document.getElementById("pl"); if (!b) return; plays++; if (ICA.say("ja", rounds[i][0], b) === false) ICA.toast("That clip isn’t available offline."); b.innerHTML = '<span aria-hidden="true">▶ </span>Play again'; }
   document.getElementById("pl").onclick = play;
   function next(){
-    if (i >= rounds.length){ timerId = null; end2("listen", score, right + " of " + rounds.length + " heard right", right, rounds.length, revList("Listen again", missed.map(function(m){ return '<div class="card mrow"><span lang="ja">'+esc(m[0])+'</span><button class="btn small" data-relisten="'+esc(m[0])+'">▶</button></div>'; }))); return; }
+    if (i >= rounds.length){ timerId = null; end2("listen", score, right + " of " + rounds.length + " heard right", right, rounds.length, revList("Listen again", missed.map(function(m){ return '<div class="card mrow"><span lang="ja">'+esc(m[0])+'</span><button class="btn small" data-relisten="'+esc(m[0])+'" aria-label="Listen again"><span aria-hidden="true">▶</span></button></div>'; }))); return; }
     var x = rounds[i], near = lookalikes(x, all);
     var q = {opts: ICA.shuffle([x].concat(near.slice(0, 3))).map(function(y){ return {t:y[0], ok:y === x}; }), ja:true};
-    document.getElementById("pos").textContent = i + 1; plays = 0; document.getElementById("pl").textContent = "▶ Play";
+    document.getElementById("pos").textContent = i + 1; plays = 0; document.getElementById("pl").innerHTML = '<span aria-hidden="true">▶ </span>Play';
     var ch = document.getElementById("ch"); ch.innerHTML = choiceHTML(q).replace('class="choices"', 'class="choices one"');
     setTimeout(play, 350);
     bindChoices(ch, q, function(ok, k){
@@ -1790,28 +1821,28 @@ function bossPick(){
   app.innerHTML = '<div class="stack">'+gbar("Boss Battle", false)+'<p class="small muted">Pick a unit to fight its boss. '+Object.keys(bg).length+' of '+us.length+' bosses beaten.</p>'+
     tids.map(function(tid, ti){ var t = ICA.tracks[tid] || {}, tu = us.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }),
         won = tu.filter(function(u){ return bg[u.id]; }).length, open = mine.indexOf(tid) > -1 || tu.some(function(u){ return studied(u) || bg[u.id]; }) || (!anyOpen && ti === 0);
-      return '<details class="bgroup"'+(open ? ' open' : '')+'><summary><span>'+(t.icon || "")+' '+esc(t.name || tid)+'</span><span class="small muted">'+won+' of '+tu.length+' beaten</span></summary><div class="bosses">'+
+      return '<details class="bgroup"'+(open ? ' open' : '')+'><summary><span><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name || tid)+'</span><span class="small muted">'+won+' of '+tu.length+' beaten</span></summary><div class="bosses">'+
         tu.map(function(u){ var w = bg[u.id];
-          return '<button type="button" class="bosspick'+(w ? " won" : "")+'" data-boss="'+u.id+'">'+bossSVG(u, w ? "hit" : "")+'<span><b>'+esc(bossOf(u).name)+'</b><span class="small">Unit '+u.n+' · '+esc(u.title)+'</span>'+(w ? '<span class="small">🏅 Beaten</span>' : studied(u) ? '<span class="small">📖 Studied</span>' : '')+'</span></button>'; }).join("")+'</div></details>'; }).join("")+'</div>';
+          return '<button type="button" class="bosspick'+(w ? " won" : "")+'" data-boss="'+u.id+'">'+bossSVG(u, w ? "hit" : "")+'<span><b>'+esc(bossOf(u).name)+'</b><span class="small">Unit '+u.n+' · '+esc(u.title)+'</span>'+(w ? '<span class="small"><span aria-hidden="true">🏅 </span>Beaten</span>' : studied(u) ? '<span class="small"><span aria-hidden="true">📖 </span>Studied</span>' : '')+'</span></button>'; }).join("")+'</div></details>'; }).join("")+'</div>';
 }
 function boss(gm, uid){
   var u = ICA.unitById[uid], qs = ICA.shuffle(ICA.bank.filter(function(q){ return q.unit === uid; })), i = 0, hp = 100, lives = 3, streak = 0, dealt = 0, right = 0, seen = 0, missed = [], name = bossOf(u).name;
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span>')+
-    '<div class="arena"><div class="bname">'+esc(name.toUpperCase())+'</div><div class="bossbox" id="bb">'+bossSVG(u)+'</div><div class="hpbar"><i id="hb" style="width:100%"></i></div></div><div id="qb"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+
+    '<div class="arena"><div class="bname">'+esc(name)+'</div><div class="bossbox" id="bb">'+bossSVG(u)+'</div><div class="hpbar"><i id="hb" style="width:100%"></i></div></div><div id="qb"></div></div>';
   function next(){
     if (i >= qs.length) qs = qs.concat(ICA.shuffle(qs.slice()));
     ask(document.getElementById("qb"), qs[i], true, function(ok, el){
       seen++; var bb = document.getElementById("bb");
-      if (ok){ right++; streak++; var dmg = 10 + Math.min(streak - 1, 5) * 3; hp = Math.max(0, hp - dmg); dealt += dmg; hit(true, el, streak, "-" + dmg + " HP"); bb.innerHTML = bossSVG(u, "hit"); juice(bb, "fx-jelly"); setTimeout(function(){ if (hp > 0 && document.getElementById("bb")) document.getElementById("bb").innerHTML = bossSVG(u); }, 450);
+      if (ok){ right++; streak++; var dmg = 10 + Math.min(streak - 1, 5) * 3; hp = Math.max(0, hp - dmg); dealt += dmg; hit(true, el, streak, "−" + dmg + " HP"); bb.innerHTML = bossSVG(u, "hit"); juice(bb, "fx-jelly"); setTimeout(function(){ if (hp > 0 && document.getElementById("bb")) document.getElementById("bb").innerHTML = bossSVG(u); }, 450);
         document.getElementById("hb").style.width = hp + "%"; }
-      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); bb.innerHTML = bossSVG(u, "win"); var h = document.getElementById("hp"); h.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; h.setAttribute("aria-label", lives+" hearts left"); }
+      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); bb.innerHTML = bossSVG(u, "win"); setEggs(lives); }
       AFX.roll(document.getElementById("sc"), dealt * 10, AFX.num); showCombo(streak);
       setTimeout(function(){ if (!cur.alive) return;
         if (hp <= 0 || lives <= 0){ var won = hp <= 0, score = dealt * 10 + (won ? lives * 300 + 500 : 0);
           if (won){ var bg = badges(), first = !bg[uid]; bg[uid] = {t:Date.now(), hearts:Math.max(bg[uid] ? bg[uid].hearts : 0, lives)}; ICA.save(); }
           stopTimer(); finish("boss");
-          results({key:"boss", title:name, end:won ? "BOSS DOWN!" : "GAME OVER", score:score, sub:(won ? "Boss beaten with " + lives + " heart" + (lives === 1 ? "" : "s") + " left" : "The boss got away · " + (100 - hp) + "% damage"), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
-            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b>🏅 Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss is back at full health. Rematch? The questions you missed are below.</p>', review:review(missed)});
+          results({key:"boss", title:name, end:won ? "Boss down!" : "Game over", score:score, sub:(won ? "Boss beaten with " + lives + " egg" + (lives === 1 ? "" : "s") + " left" : "The boss got away. You did " + (100 - hp) + "% damage."), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
+            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b><span aria-hidden="true">🏅 </span>Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss is back at full health. Rematch? The questions you missed are below.</p>', review:review(missed)});
           return; }
         i++; next(); }, ok ? 650 : 1200);
     });
@@ -1821,11 +1852,11 @@ function boss(gm, uid){
 
 /* ---------- Track Mix: 15 questions across a whole track ---------- */
 function mixPick(){
-  stopGame(); setTitle("Track Mix"); cur = {s:"setup", g:"mix", hs:history.state};
+  stopGame(); setTitle("Course Mix"); cur = {s:"setup", g:"mix", hs:history.state};
   var st = ICA.load(), lessonsSt = st.lessons || {}, ids = Object.keys(ICA.tracks).sort(function(a, b){ return ((st.tracks || []).indexOf(b) > -1) - ((st.tracks || []).indexOf(a) > -1) || (ICA.trackOrder ? ICA.trackOrder().indexOf(a) : ICA.tracks[a].n) - (ICA.trackOrder ? ICA.trackOrder().indexOf(b) : ICA.tracks[b].n); });
   var a = st.arcade; if (a.mixStudied == null) a.mixStudied = true;
-  app.innerHTML = '<div class="stack">'+gbar("Track Mix", false)+'<div class="card stack setup"><div class="sg"><b>Track</b><div class="stack">'+ids.filter(function(id){ return unitsWithQs().some(function(u){ return u.track === id; }); }).map(function(id){ var t = ICA.tracks[id];
-      return '<button type="button" class="btn" data-mixt="'+id+'" style="justify-content:flex-start">'+(t.icon || "")+' '+esc(t.name)+'</button>'; }).join("")+'</div></div>'+
+  app.innerHTML = '<div class="stack">'+gbar("Course Mix", false)+'<div class="card stack setup"><div class="sg"><b>Course</b><div class="stack">'+ids.filter(function(id){ return unitsWithQs().some(function(u){ return u.track === id; }); }).map(function(id){ var t = ICA.tracks[id];
+      return '<button type="button" class="btn" data-mixt="'+id+'" style="justify-content:flex-start"><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name)+'</button>'; }).join("")+'</div></div>'+
     '<div class="sg"><label class="chk"><input type="checkbox" id="mixst"'+(a.mixStudied ? " checked" : "")+'> Only units I’ve studied (when there are at least two)</label></div></div></div>';
   document.getElementById("mixst").onchange = function(e){ a.mixStudied = e.target.checked; ICA.save(); };
 }
@@ -1838,14 +1869,14 @@ function mixPool(tid){
 }
 function mix(gm, tid){
   var qs = mixPool(tid), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL('<span>Q <span id="pos">1</span>/'+qs.length+'</span>')+'<div id="qb"></div><div id="nav"></div></div>';
+  gm.innerHTML = '<div class="stack">'+hudL(posHTML("Q", "Question", qs.length))+'<div id="qb"></div><div id="nav"></div></div>';
   function next(){
     document.getElementById("pos").textContent = i + 1; document.getElementById("nav").innerHTML = "";
     var u = ICA.unitById[qs[i].unit]; ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small muted">From Unit '+u.n+': '+esc(u.title)+'</span><button class="btn primary" id="nx">'+(i < qs.length - 1 ? "Next →" : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
-      b.onclick = function(){ i++; if (i < qs.length) next(); else { finish("mix"); results({key:"mix", title:"Track Mix · " + ICA.tracks[tid].name, score:score, sub:score + " of " + qs.length + " right", grade:AFX.grade(score, qs.length, 15), review:review(missed), perfect:!missed.length}); } }; });
+      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small muted">From Unit '+u.n+': '+esc(u.title)+'</span><button class="btn primary" id="nx">'+(i < qs.length - 1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
+      b.onclick = function(){ i++; if (i < qs.length) next(); else { finish("mix"); results({key:"mix", title:"Course Mix · " + ICA.tracks[tid].name, score:score, sub:score + " of " + qs.length + " right", grade:AFX.grade(score, qs.length, 15), review:review(missed), perfect:!missed.length}); } }; });
   }
   next();
 }
@@ -1855,7 +1886,7 @@ function mix(gm, tid){
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
 G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
 LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 691;   /* the most a 20-word round can score (690, every word instantly), plus 1 */
-HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three hearts</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
+HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three eggs</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
 ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
 function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }
 
@@ -1910,14 +1941,14 @@ function typeGame(gm){
   var timed = modeOf("type") === "timed", T = 90, tl = T;
   var lv = lv2("type"), mode = md2("type"), deck = ICA.shuffle(window.KLAB.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8; })).slice(0, timed ? 400 : 20),
       i = 0, score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], w = null, el = 0, hintAt = 6, tries = 0, done = false, lock = false;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? '<span class="timer" id="tm" aria-label="Seconds left">'+T+'</span><span>Word <span id="pos">1</span></span>' : '<span class="hearts" id="hp" aria-label="3 hearts left">❤️❤️❤️</span><span>Word <span id="pos">1</span>/'+deck.length+'</span>')+
+  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(T)+posHTML("Word", "Word") : '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+posHTML("Word", "Word", deck.length))+
     '<div class="stage kstage" id="stg" data-nosay><div class="qtext" id="kq"></div><div class="kword" id="kw" lang="ja"></div><div class="qsub small" id="km"></div>'+
       '<div class="khint" id="kh" lang="ja" aria-live="polite"></div>'+(timed ? '<div class="kbar" aria-hidden="true"><i id="kb"></i></div>' : '')+'</div>'+
     '<div class="kin"><input id="ki" type="text" lang="ja" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type the reading" placeholder="type in romaji or kana"></div>'+
-    '<div class="row kbtns"><button class="btn" id="kgive">Show me</button><button class="btn primary" id="kchk">Check ⏎</button></div>'+
+    '<div class="row kbtns"><button class="btn" id="kgive">Show me</button><button class="btn primary" id="kchk">Check<span aria-hidden="true"> ⏎</span></button></div>'+
     '<p class="small muted ktip">ka → か · shi → し · nn → ん · - → ー · double a consonant for っ (kitte → きって)</p></div>';
   var inp = document.getElementById("ki"), kb = document.getElementById("kb");
-  function hearts(){ var hp = document.getElementById("hp"); if (!hp) return; hp.textContent = lives > 0 ? new Array(lives+1).join("❤️") : "💔"; hp.setAttribute("aria-label", lives+" hearts left"); }
+  function hearts(){ setEggs(lives); }
   function clipKey(x){ var k = x.w + "|" + x.r, ix = ICA.audioIndex(); return ix.ja && ix.ja[k] ? k : x.w; }   /* 月|がつ, not the つき clip */
   function play(){ var b = document.getElementById("kpl"); if (ICA.say("ja", clipKey(w), b) === false) ICA.toast("That clip isn’t available offline."); }
   function next(){
@@ -1927,7 +1958,7 @@ function typeGame(gm){
     document.getElementById("pos").textContent = i + 1;
     document.getElementById("kq").textContent = mode === "hear" ? "Type what you hear" : "Type how it’s read";
     var kw = document.getElementById("kw");
-    if (mode === "hear"){ kw.innerHTML = '<button class="btn booth" id="kpl">▶ Play again</button>'; document.getElementById("kpl").onclick = function(){ play(); inp.focus(); }; play(); }
+    if (mode === "hear"){ kw.innerHTML = '<button class="btn booth" id="kpl"><span aria-hidden="true">▶ </span>Play again</button>'; document.getElementById("kpl").onclick = function(){ play(); inp.focus(); }; play(); }
     else kw.textContent = w.w;
     document.getElementById("km").textContent = w.m[0].split(";")[0];
     var kh = document.getElementById("kh"); kh.textContent = ""; kh.className = "khint";
@@ -1953,7 +1984,7 @@ function typeGame(gm){
   }
   function miss(timeout){
     if (done) return;
-    if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite! The reading is up there now. Try again."); inp.focus(); return; }
+    if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite! The reading is shown above now. Try again."); inp.focus(); return; }
     done = true; lock = true; seen++; streak = 0; if (!timed){ lives--; hearts(); } cur.answered++;
     if (missed.indexOf(w) < 0) missed.push(w);
     hit(false, inp, 0); showCombo(0); inp.className = "bad"; inp.value = w.r; inp.disabled = true;
@@ -1984,8 +2015,8 @@ function typeGame(gm){
   document.getElementById("kchk").onclick = function(){ check(true); inp.focus(); };
   document.getElementById("kgive").onclick = function(){ if (lock) return; tries = 1; miss(false); };
   function over(){
-    if (ended) return; ended = true; stopTimer(); if (!timed) cur.end = lives <= 0 ? "GAME OVER" : "STAGE CLEAR";
-    end2("type", score, right + " of " + seen + " typed right" + (timed ? " in " + T + " seconds" : lives <= 0 ? " · out of hearts" : ""), right, seen,
+    if (ended) return; ended = true; stopTimer(); if (!timed) cur.end = lives <= 0 ? "Game over" : "Stage clear!";
+    end2("type", score, right + " of " + seen + " typed right" + (timed ? " in " + T + " seconds" : lives <= 0 ? " · out of eggs" : ""), right, seen,
       revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(clipKey(m))+'" aria-label="Listen">🔊</button></div>'; })));
   }
   cur.stop = function(){ done = true; };
@@ -2027,7 +2058,7 @@ var beatAudio = null;
 function beat(gm){
   var set = BSETS[lv2("beat")][1], recall = md2("beat") === "recall", speed = sp2("beat"), R = BEAT.setFadeIn.length, rounds = [], raf = null, shown = -2, lit = -1, ended = false;
   for (var r = 0; r < R; r++){ var row = [], prev = -1; for (var b = 0; b < BEAT.per; b++){ var k, g = 0; do { k = Math.floor(Math.random() * set.length); } while (k === prev && ++g < 8); prev = k; row.push(set[k]); } rounds.push(row); }
-  gm.innerHTML = '<div class="stack beatg" data-nosay><div class="hud"><span>Round <b id="brn">1</b>/'+R+'</span><span>'+speed+'×</span></div>'+
+  gm.innerHTML = '<div class="stack beatg" data-nosay><div class="hud"><span>Round <b id="brn">1</b> of '+R+'</span><span>'+speed+'×</span></div>'+
     '<div class="bgrid" id="bg"></div>'+
     '<div class="bvn" id="bvn"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><div class="bsay"><b>Mugi</b><p id="bvt">Eight pictures a round. When a card lights up, that’s your cue: say it out loud!</p><p lang="ja" class="small" id="bvj">カードが光ったら、声に出して言ってみよう！</p><p class="small muted bcue" id="bcue">♪ Counting you in… ♪</p><div class="row" id="bbt" hidden><button class="btn primary" data-again="beat">▶ Play again</button><button class="btn" data-back>Change set</button><button class="btn" data-home>Done</button></div></div></div></div>';
   var a = beatAudio || (beatAudio = new Audio("beat_challenge.mp3"));
@@ -2055,7 +2086,7 @@ function beat(gm){
   }
   function outro(){
     ended = true; vn.querySelector("img").src = "../shared/mascot/pixel/mugi-px-yay.webp";
-    document.getElementById("bvt").textContent = "That’s a wrap! Did your mouth keep up with the beat?";
+    document.getElementById("bvt").textContent = "All done! Did your mouth keep up with the beat?";
     document.getElementById("bvj").textContent = "おつかれさま！ビートについていけた？";
     document.getElementById("bcue").hidden = true; document.getElementById("bbt").hidden = false;
     vn.classList.remove("hide"); bg.classList.remove("on"); playOff();
@@ -2106,7 +2137,7 @@ function echoGame(gm){
       rec = null, stream = null, mine = null, sr = null, srFails = 0, canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
   gm.innerHTML = '<div class="stack">'+hudJP('<span>Line <span id="pos">1</span>/'+lines.length+'</span>')+
     '<div class="stage estage" id="stg" data-nosay><div class="qtext" id="eq"></div><div class="eline" id="el" lang="ja"></div><div class="een small" id="een"></div>'+
-      '<div class="row ebtns"><button class="btn" id="elisten">▶ Listen</button>'+(ECHO_SR ? '<button class="btn primary" id="esay">🎤 Say it</button>' : '')+(canRec ? '<button class="btn" id="erec">⏺ Record</button>' : '')+'</div>'+
+      '<div class="row ebtns"><button class="btn" id="elisten"><span aria-hidden="true">▶ </span>Listen</button>'+(ECHO_SR ? '<button class="btn primary" id="esay">🎤 Say it</button>' : '')+(canRec ? '<button class="btn" id="erec">⏺ Record</button>' : '')+'</div>'+
       '<div class="eout" id="eo" aria-live="polite"></div></div><div class="row enav" id="en"></div></div>';
   timerId = 1;
   function line(){ return lines[i]; }
@@ -2115,7 +2146,7 @@ function echoGame(gm){
   function play(){ var b = document.getElementById("elisten"); if (ICA.say("ja", line()[0], b) === false) ICA.toast("That clip isn’t available offline."); }
   function nav(){
     var n = document.getElementById("en");
-    n.innerHTML = (done ? '' : '<button class="btn" id="eskip">Skip</button>') + '<button class="btn primary" id="enext"'+(done || tries >= 2 ? '' : ' hidden')+'>'+(i < lines.length - 1 ? 'Next line →' : 'Finish')+'</button>';
+    n.innerHTML = (done ? '' : '<button class="btn" id="eskip">Skip</button>') + '<button class="btn primary" id="enext"'+(done || tries >= 2 ? '' : ' hidden')+'>'+(i < lines.length - 1 ? 'Next line<span aria-hidden="true"> →</span>' : 'Finish')+'</button>';
     var s = document.getElementById("eskip"); if (s) s.onclick = function(){ if (!done){ miss(); } next(); };
     document.getElementById("enext").onclick = function(){ if (!done) miss(); next(); };
   }
@@ -2161,10 +2192,10 @@ function echoGame(gm){
     alts.forEach(function(a){ var s = Math.max(echoSim(a, x[0]), echoSim(a, echoReading(x[3], x[0]))); if (s > best){ best = s; heard = a; } });
     var pct = Math.round(best * 100), h = '<p class="small">Mugi heard: <span lang="ja" class="eheard">'+esc(heard)+'</span> · '+pct+'% match</p>';
     tries++;
-    if (best >= .8) return win(tries === 1 ? 100 : 70, '<p><b>Mugi heard it!</b> 🎉</p>' + h + cmpRow());
+    if (best >= .8) return win(tries === 1 ? 100 : 70, '<p><b>Mugi heard it!</b> <span aria-hidden="true">🎉</span></p>' + h + cmpRow());
     react(best >= .55 ? "think" : "oops");
     var kanaOnly = !/[一-龯]/.test(x[0]);   /* the recognizer writes kanji, so a kana-only line can score low on perfect speech */
-    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what she hears in kanji, so lines in kana can look further off than they are. If it matched the recording, mark it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
+    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what she hears in kanji, so lines in kana can look less close than they really are. If it matched the recording, mark it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
   }
   function fail(err){
     srFails++; tries++;
@@ -2199,7 +2230,7 @@ function echoGame(gm){
   }
   /* compare row: the recording and you */
   function cmpRow(){
-    if (mine) return '<div class="row ebtns ecmp"><button class="btn" data-eorig>▶ Original</button><button class="btn" data-eyou>▶ You</button></div>';
+    if (mine) return '<div class="row ebtns ecmp"><button class="btn" data-eorig><span aria-hidden="true">▶ </span>Original</button><button class="btn" data-eyou><span aria-hidden="true">▶ </span>You</button></div>';
     return canRec && !ECHO_SHARE ? '<p class="small muted">To hear yourself, tap ⏺ Record and say it again: on this device the mic can’t record and check at the same time.</p>' : '';
   }
   function bindCmp(){
@@ -2242,11 +2273,16 @@ var SONG = {today:"quiz", practice:"quiz", mix:"quiz", blitz:"drive", survival:"
   build:"think", rain:"rain", pop:"pop", listen:"pulse", type:"keys"};
 var lastArg = {};
 /* ---------- one click handler for the page ---------- */
+/* the sound, music and readings switches change in place (syncSnd), so focus stays on the button that was pressed */
+function switches(e){
+  if (e.target.closest("[data-snd]")){ setSound(!soundOn()); syncSnd(); beep("tap"); if (beatAudio) beatAudio.muted = !soundOn(); return true; }
+  if (e.target.closest("[data-mus]")){ setMusic(!musicOn()); syncSnd(); beep("tap"); return true; }
+  if (e.target.closest("[data-furi]")){ ICA.load().arcade.furi = !furiOn(); ICA.save(); syncSnd(); beep("tap"); ICA.toast && ICA.toast(furiOn() ? "Readings on" : "Readings off. Tap a word to see its reading."); return true; }
+  return false;
+}
 app.addEventListener("click", function(e){
   var t;
-  if (e.target.closest("[data-snd]")){ setSound(!soundOn()); syncSnd(); beep("tap"); if (beatAudio) beatAudio.muted = !soundOn(); return; }
-  if (e.target.closest("[data-mus]")){ setMusic(!musicOn()); syncSnd(); beep("tap"); return; }
-  if (e.target.closest("[data-furi]")){ ICA.load().arcade.furi = !furiOn(); ICA.save(); syncSnd(); beep("tap"); ICA.toast && ICA.toast(furiOn() ? "Furigana on" : "Readings off: read the kanji yourself. Tap the word to peek."); return; }
+  if (switches(e)) return;
   if (!furiOn() && (t = e.target.closest("ruby")) && !t.closest("button,label,.choice,.opt,.pc")){ t.classList.toggle("peek"); return; }
   if (!furiOn() && (t = e.target.closest(".stage")) && t.querySelector(".qsub") && !e.target.closest("button")){ t.querySelector(".qsub").classList.toggle("peek"); return; }
   if ((t = e.target.closest("[data-grp]"))){ var gk = t.getAttribute("data-grp"), on = t.getAttribute("aria-expanded") !== "true", gb = document.getElementById(t.getAttribute("aria-controls"));
@@ -2273,6 +2309,7 @@ app.addEventListener("click", function(e){
   if ((t = e.target.closest("[data-relisten]"))){ ICA.say("ja", t.getAttribute("data-relisten"), t); return; }
 });
 bar = ICA.topbar("Arcade");
+(function(){ var c = document.createElement("span"); c.className = "barctl"; var sb = bar.querySelector(".setb"); sb.parentNode.insertBefore(c, sb); c.addEventListener("click", switches); })();
 try { history.replaceState({s:"home", d:0}, ""); } catch(e){}
 /* a sheet (Settings, a glossary term) pauses the game clock like a dialog does */
 var sheetPaused = false;

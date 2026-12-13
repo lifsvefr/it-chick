@@ -175,6 +175,13 @@ AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 /* Practice shows "7/10"; Mugi's 11 (one more than a round holds) shows as a plain number */
 AFX.fmt = function(key, n){ return key === "pairs" ? n + " s" : key === "practice" ? (n > 10 ? AFX.num(n) : n + "/10") : AFX.num(n); };
+/* the same score as HTML for a page: "7/10" on screen, "7 of 10" for screen readers; "12 s" is read as "12 seconds"
+   (uses AFX.fmt as the page has it, so a page's own formats, like "n/15", get the same treatment) */
+AFX.fmtHTML = function(key, n){
+  var t = String(AFX.fmt(key, n)), m = /^(\d+)\/(\d+)$/.exec(t), s = /^(\d+) s$/.exec(t);
+  var sr = m ? m[1] + " of " + m[2] : s ? s[1] + (s[1] === "1" ? " second" : " seconds") : null;
+  return sr ? '<span aria-hidden="true">' + t + '</span><span class="sr-only">' + sr + '</span>' : t;
+};
 AFX.board = function(st, key){ var a = st.arcade; a.boards = a.boards || {}; return a.boards[key] = a.boards[key] || []; };
 AFX.name = function(st){ return (st.arcade.name || "PLAYER 1").slice(0, 12); };
 /* adds a score; returns the entry if it made the top 5, else null */

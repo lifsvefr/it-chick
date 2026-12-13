@@ -2,7 +2,7 @@
    Each deck goes with a course on the site, so a game reviews what the lessons teach; "Big picture" spans the world.
    An event: id, d (deck), t (short label, shown on the 160 px screen), h (a one-line hint that never gives the date),
    lo / hi (the earliest and latest year the date could be; negative = BCE; equal when the year is exact),
-   yl (the date as shown once the block is placed: honest, approximate where the source is), ic (pixel icon),
+   yl (the date as shown once the block is placed: honest, "about 1455" where the source is approximate), ic (pixel icon),
    reg (region: af Africa, am Americas, as Asia, eu Europe, me Middle East / West Asia, oc Oceania, gl worldwide),
    l (the lesson that teaches it, optional), src (where the date was checked, Dec 2026).
    s is a short name (about 8 letters) shown under the tile once it's placed.
@@ -10,28 +10,28 @@
    if their date ranges are at least 25 years apart (50 when the earlier one is before 1800, 200 before 1000 CE), so a
    row mixes eras and the order can be reasoned out from the hints instead of being a matter of a few years.
    Dates were checked against museum, library, university and official pages (one fetch per page). Where a page gave
-   only a range ("c. 1830–32", "9th century", "by the 1300s"), lo / hi keep that range and yl says it the same way. */
+   only a range ("about 1830–32", "9th century", "by the 1300s"), lo / hi keep that range and yl says it the same way. */
 (function(root){
 "use strict";
 var DECKS = [
   {id:"big",  name:"Big picture",     tag:"BIG PICTURE", course:"Across the site", l:"d1u2-l1", lt:"Visual Design: Writing, printing and the poster",
-   learn:"Writing, paper, printing and the web were invented again and again, in many places: clay in Mesopotamia, bone in China, paper at the Han court, books in Fez and Timbuktu, cords in the Andes."},
-  {id:"des",  name:"Design history",  tag:"DESIGN", course:"Visual Design · Unit 2", l:"d1u2-l3", lt:"Visual Design: Bauhaus and modernism",
-   learn:"Design history isn’t one line from Europe: movable type came from China and Korea first, and Bombay, Mexico City and Ahmedabad shaped print and design too."},
-  {id:"eng",  name:"How English grew", tag:"ENGLISH", course:"How English Works", l:"e5u11-l1", lt:"How English Works: Why English spelling is irregular",
-   learn:"English kept layers from each period: Old English, Norse and French words, then printing, dictionaries and today’s many Englishes. Spelling froze before the sounds stopped changing."},
-  {id:"comp", name:"Computing",       tag:"COMPUTING", course:"Digital Foundations, Code", l:"t1u1-l1", lt:"How computers work: What a computer is",
+   learn:"Ways to write and share ideas were invented again and again, in many places: clay in Mesopotamia, bone in China, paper at the Han court, books in Fez and Timbuktu, cords in the Andes."},
+  {id:"des",  name:"Design history",  tag:"DESIGN", course:"Visual Design", l:"d1u2-l3", lt:"Visual Design: Bauhaus and modernism",
+   learn:"Design history isn’t one line from Europe: movable type came from China and Korea first, and Bombay (now Mumbai), Mexico City and Ahmedabad shaped print and design too."},
+  {id:"eng",  name:"History of English", tag:"ENGLISH", course:"How English Works", l:"e5u11-l1", lt:"How English Works: Why English spelling is irregular",
+   learn:"English kept layers from each period: Old English, Norse and French words, then printing, dictionaries and the many kinds of English spoken today. Spelling became fixed while pronunciation kept changing."},
+  {id:"comp", name:"Computing",       tag:"COMPUTING", course:"Digital Foundations and Making with Code", l:"t1u1-l1", lt:"How computers work: What a computer is",
    learn:"Computing grew in small steps: punched cards, a program on paper, the transistor, networks, then the web’s open standards (HTML, CSS, JavaScript) that you write today."},
-  {id:"world",name:"World institutions", tag:"WORLD", course:"Social Science, Intl Studies", l:"e2u7-l1", lt:"International Relations: The United Nations",
-   learn:"International cooperation is older than the UN: the telegraph and postal unions of the 1860s–70s came first, and regional groups in Africa, Asia and the Americas built their own rules."},
+  {id:"world",name:"World institutions", tag:"WORLD", course:"Social Science Primers and International Studies", l:"e2u7-l1", lt:"International Relations: The United Nations",
+   learn:"International cooperation is older than the UN: the telegraph and postal unions of the 1860s and 1870s came first, and regional groups in Africa, Asia and the Americas built their own rules."},
   {id:"data", name:"Data and charts", tag:"DATA", course:"Data Literacy", l:"t3u4-l1", lt:"Charts that tell the truth: What the eye reads best",
    learn:"People counted long before computers: khipu cords, mortality tables, census machines. Statistical charts took off in the late 1700s, and tests like the t-test came from real work problems."}
 ];
 var E = [
   /* ---------- Big picture: writing to the web, every continent ---------- */
   {id:"b-cune", s:"Sumer", d:"big", t:"Cuneiform writing", h:"Mesopotamia: marks pressed into clay", lo:-3200, hi:-3000, yl:"3200–3000 BCE", ic:"tab", reg:"me", l:"d1u2-l1", src:"https://www.metmuseum.org/essays/the-origins-of-writing"},
-  {id:"b-hamm", s:"Babylon", d:"big", t:"Code of Hammurabi", h:"Babylon: laws carved on a stone pillar", lo:-1792, hi:-1750, yl:"c. 1750 BCE", ic:"law", reg:"me", src:"https://www.louvre.fr/en/the-code-of-hammurabi"},
-  {id:"b-orac", s:"Bones", d:"big", t:"Oracle-bone writing", h:"China: questions carved on bones", lo:-1250, hi:-1150, yl:"c. 1200 BCE", ic:"tab", reg:"as", src:"https://www.cabinet.ox.ac.uk/node/7176"},
+  {id:"b-hamm", s:"Babylon", d:"big", t:"Code of Hammurabi", h:"Babylon: laws carved on a stone pillar", lo:-1792, hi:-1750, yl:"about 1750 BCE", ic:"law", reg:"me", src:"https://www.louvre.fr/en/the-code-of-hammurabi"},
+  {id:"b-orac", s:"Bones", d:"big", t:"Oracle-bone writing", h:"China: questions carved on bones", lo:-1250, hi:-1150, yl:"about 1200 BCE", ic:"tab", reg:"as", src:"https://www.cabinet.ox.ac.uk/node/7176"},
   {id:"b-greek", s:"Greek", d:"big", t:"Greek alphabet", h:"Greece: letters borrowed from Phoenicia", lo:-800, hi:-700, yl:"700s BCE", ic:"type", reg:"eu", src:"https://www.penn.museum/sites/expedition/the-alphabet/"},
   {id:"b-roset", s:"Rosetta", d:"big", t:"Rosetta Stone carved", h:"Egypt: one decree in three scripts", lo:-196, hi:-196, yl:"196 BCE", ic:"tab", reg:"af", src:"https://artsandculture.google.com/asset/the-rosetta-stone/DgH6pMM1guUUPA"},
   {id:"b-paper", s:"Paper", d:"big", t:"Cai Lun's papermaking", h:"China: an improved method shown to the emperor", lo:105, hi:105, yl:"105 CE", ic:"paper", reg:"as", l:"d1u2-l1", src:"https://www.cabinet.ox.ac.uk/node/7013"},
@@ -39,7 +39,7 @@ var E = [
   {id:"b-qara", s:"Fez", d:"big", t:"Al-Qarawiyyin, Fez", h:"Morocco: a mosque that became a university", lo:859, hi:859, yl:"859", ic:"uni", reg:"af", src:"https://www.ebsco.com/research-starters/history/university-al-quaraouiyine"},
   {id:"b-sutra", s:"Sutra", d:"big", t:"Diamond Sutra printed", h:"China: oldest dated printed book", lo:868, hi:868, yl:"868", ic:"book", reg:"as", l:"d1u2-l1", src:"https://www.cabinet.ox.ac.uk/node/6962"},
   {id:"b-sina", s:"Canon", d:"big", t:"Ibn Sina's Canon", h:"Persia: a medical textbook for centuries", lo:1000, hi:1037, yl:"early 1000s", ic:"book", reg:"me", src:"https://www.loc.gov/item/2021667335"},
-  {id:"b-aote", s:"Canoes", d:"big", t:"Polynesians reach NZ", h:"Aotearoa: canoes from East Polynesia", lo:1250, hi:1300, yl:"c. 1250–1300", ic:"ship", reg:"oc", src:"https://teara.govt.nz/en/when-was-new-zealand-first-settled"},
+  {id:"b-aote", s:"Canoes", d:"big", t:"Polynesians reach NZ", h:"Aotearoa: canoes from East Polynesia", lo:1250, hi:1300, yl:"about 1250–1300", ic:"ship", reg:"oc", src:"https://teara.govt.nz/en/when-was-new-zealand-first-settled"},
   {id:"b-musa", s:"Musa", d:"big", t:"Mansa Musa's hajj", h:"Mali: a king travels to Mecca via Cairo", lo:1324, hi:1325, yl:"1324–25", ic:"coin", reg:"af", src:"https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"},
   {id:"b-timb", s:"Timbuktu", d:"big", t:"Timbuktu's books", h:"Mali: scholars write and copy books", lo:1300, hi:1399, yl:"by the 1300s", ic:"book", reg:"af", src:"https://loc.gov/exhibits/mali/mali-overview.html"},
   {id:"b-zheng", s:"Zheng He", d:"big", t:"Zheng He sets sail", h:"China: first voyage of a treasure fleet", lo:1405, hi:1405, yl:"1405", ic:"ship", reg:"as", src:"https://www.asianstudies.org/wp-content/uploads/admiral-zheng-hes-voyages-to-the-west-oceans.pdf"},
@@ -61,13 +61,13 @@ var E = [
   /* ---------- Design history (Visual Design, Unit 2) ---------- */
   {id:"g-bish", s:"Bi Sheng", d:"des", t:"Bi Sheng's clay type", h:"China: movable type of baked clay", lo:1039, hi:1048, yl:"1040s", ic:"type", reg:"as", l:"d1u2-l1", src:"https://www.citeco.fr/10000-years-history-economics/antiquity-to-middle-ages/first-use-of-movable-type-made-in-terra-cotta"},
   {id:"g-jikji", s:"Jikji", d:"des", t:"Jikji printed", h:"Korea: oldest surviving metal-type book", lo:1377, hi:1377, yl:"1377", ic:"book", reg:"as", l:"d1u2-l1", src:"https://www.bnf.fr/en/jikji-treasure-world-printing"},
-  {id:"g-gute", s:"Mainz", d:"des", t:"Gutenberg Bible", h:"Mainz: Europe's first big printed book", lo:1454, hi:1456, yl:"c. 1455", ic:"press", reg:"eu", l:"d1u2-l1", src:"https://www.loc.gov/item/52002339"},
+  {id:"g-gute", s:"Mainz", d:"des", t:"Gutenberg Bible", h:"Mainz: Europe's first big printed book", lo:1454, hi:1456, yl:"about 1455", ic:"press", reg:"eu", l:"d1u2-l1", src:"https://www.loc.gov/item/52002339"},
   {id:"g-litho", s:"Litho", d:"des", t:"Lithography invented", h:"Munich, long after Gutenberg: print from stone", lo:1796, hi:1796, yl:"1796", ic:"press", reg:"eu", l:"d1u2-l1", src:"https://dpma.de/english/our_office/publications/milestones/greatinventors/senefelder/index.html"},
-  {id:"g-wave", s:"Wave", d:"des", t:"Hokusai's Great Wave", h:"Edo Japan: a woodblock print of a huge wave", lo:1830, hi:1832, yl:"c. 1830–32", ic:"paint", reg:"as", l:"d1u2-l2", src:"https://www.metmuseum.org/art/collection/search/45434"},
+  {id:"g-wave", s:"Wave", d:"des", t:"Hokusai's Great Wave", h:"Edo Japan: a woodblock print of a huge wave", lo:1830, hi:1832, yl:"about 1830–32", ic:"paint", reg:"as", l:"d1u2-l2", src:"https://www.metmuseum.org/art/collection/search/45434"},
   {id:"g-morris", s:"Morris", d:"des", t:"Morris's firm opens", h:"Victorian London: hand-made glass and cloth", lo:1861, hi:1861, yl:"1861", ic:"paint", reg:"eu", l:"d1u2-l2", src:"https://morrissociety.org/william-morris/life"},
   {id:"g-kelm", s:"K.Press", d:"des", t:"Kelmscott Press", h:"late Victorian: Morris prints books by hand", lo:1891, hi:1891, yl:"1891", ic:"press", reg:"eu", l:"d1u2-l2", src:"https://morrissociety.org/william-morris/life"},
   {id:"g-chauc", s:"Chaucer", d:"des", t:"Kelmscott Chaucer", h:"Morris and Burne-Jones's grandest book", lo:1896, hi:1896, yl:"1896", ic:"book", reg:"eu", l:"d1u2-l2", src:"https://morrissociety.org/william-morris/life"},
-  {id:"g-ravi", s:"Varma", d:"des", t:"Ravi Varma Press", h:"Bombay: color prints for ordinary homes", lo:1894, hi:1894, yl:"1894", ic:"press", reg:"as", l:"d1u2-l1", src:"https://theprint.in/pageturner/excerpt/raja-ravi-varma-press-revolutionised-printing-modern-india/2860165"},
+  {id:"g-ravi", s:"Varma", d:"des", t:"Ravi Varma Press", h:"Bombay (now Mumbai): color prints for ordinary homes", lo:1894, hi:1894, yl:"1894", ic:"press", reg:"as", l:"d1u2-l1", src:"https://theprint.in/pageturner/excerpt/raja-ravi-varma-press-revolutionised-printing-modern-india/2860165"},
   {id:"g-bauh", s:"Bauhaus", d:"des", t:"Bauhaus founded", h:"Weimar: Gropius's school of art and design", lo:1919, hi:1919, yl:"1919", ic:"uni", reg:"eu", l:"d1u2-l3", src:"https://www.metmuseum.org/toah/hd/bauh/hd_bauh.htm"},
   {id:"g-deco", s:"Art Deco", d:"des", t:"Art Deco's Paris show", h:"the exhibition that named a style", lo:1925, hi:1925, yl:"1925", ic:"paint", reg:"eu", l:"d1u2-l3", src:"https://www.metmuseum.org/toah/hd/frdc/hd_frdc.htm"},
   {id:"g-futura", s:"Futura", d:"des", t:"Futura typeface", h:"Bauhaus era: a sans serif of circles and lines", lo:1927, hi:1927, yl:"1927", ic:"type", reg:"eu", l:"d1u2-l3", src:"https://eyeondesign.aiga.org/happy-90th-birthday-to-futura-the-modernist-typeface-that-is-literally-everywhere/"},
@@ -84,12 +84,12 @@ var E = [
   {id:"g-wcag", s:"WCAG", d:"des", t:"WCAG 2.2", h:"testable rules for accessible design", lo:2023, hi:2023, yl:"2023", ic:"eye", reg:"gl", l:"d1u2-l9", src:"https://www.w3.org/WAI/news/2023-10-05/wcag22rec"},
 
   {id:"g-mutef", s:"Istanbul", d:"des", t:"Müteferrika's press", h:"Istanbul: Ottoman books in Arabic type", lo:1729, hi:1729, yl:"1729", ic:"press", reg:"me", l:"d1u2-l1", src:"https://blogs.loc.gov/law/2023/08/ibrahim-muteferrika-first-muslim-printer-of-the-ottoman-empire/"},
-  {id:"g-drum", s:"Drum", d:"des", t:"Drum magazine", h:"Johannesburg: photos and stories of city life", lo:1950, hi:1951, yl:"c. 1951", ic:"news", reg:"af", l:"d1u2-l6", src:"https://www.sahistory.org.za/article/drum-magazine"},
+  {id:"g-drum", s:"Drum", d:"des", t:"Drum magazine", h:"Johannesburg: photos and stories of city life", lo:1950, hi:1951, yl:"about 1951", ic:"news", reg:"af", l:"d1u2-l6", src:"https://www.sahistory.org.za/article/drum-magazine"},
 
   /* ---------- How English grew (How English Works) ---------- */
-  {id:"e-angl", s:"Saxons", d:"eng", t:"Anglo-Saxons arrive", h:"Britain: Germanic tribes bring Old English", lo:440, hi:460, yl:"c. 450", ic:"ship", reg:"eu", l:"e5u11-l1", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
+  {id:"e-angl", s:"Saxons", d:"eng", t:"Anglo-Saxons arrive", h:"Britain: Germanic tribes bring Old English", lo:440, hi:460, yl:"about 450", ic:"ship", reg:"eu", l:"e5u11-l1", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
   {id:"e-norse", s:"Norse", d:"eng", t:"Old Norse words", h:"Scandinavian settlers' words enter English", lo:800, hi:1099, yl:"800s–1000s", ic:"ship", reg:"eu", l:"e5u5-l5", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
-  {id:"e-beow", s:"Beowulf", d:"eng", t:"Beowulf manuscript", h:"the only copy of the Old English poem", lo:975, hi:1025, yl:"c. 1000", ic:"scroll", reg:"eu", l:"e5u11-l1", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
+  {id:"e-beow", s:"Beowulf", d:"eng", t:"Beowulf manuscript", h:"the only copy of the Old English poem", lo:975, hi:1025, yl:"about 1000", ic:"scroll", reg:"eu", l:"e5u11-l1", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
   {id:"e-norm", s:"Normans", d:"eng", t:"Norman Conquest", h:"French becomes the language of the court", lo:1066, hi:1066, yl:"1066", ic:"crown", reg:"eu", l:"e5u11-l1", src:"https://users.pfw.edu/flemingd/_HEL2022/HELChronology_files.pdf"},
   {id:"e-chau", s:"Chaucer", d:"eng", t:"Canterbury Tales begun", h:"Chaucer writes in Middle English", lo:1387, hi:1392, yl:"1387–92", ic:"scroll", reg:"eu", l:"e5u11-l1", src:"https://chaucer.fas.harvard.edu/pages/brief-chronology-chaucers-life-and-times-0"},
   {id:"e-caxt", s:"Caxton", d:"eng", t:"Caxton's press", h:"brings Gutenberg's new craft to England", lo:1476, hi:1476, yl:"1476", ic:"press", reg:"eu", l:"e5u11-l1", src:"https://www.westminster-abbey.org/abbey-commemorations/commemorations/william-caxton"},
@@ -179,7 +179,7 @@ var E = [
   {id:"w-paris", s:"Paris", d:"world", t:"Paris Agreement", h:"after the first climate pact: all set plans", lo:2015, hi:2015, yl:"2015", ic:"leaf", reg:"gl", l:"e4u16-l2", src:"https://unfccc.int/resource/bigpicture/index.html"},
   {id:"w-sdg", s:"SDGs", d:"world", t:"SDGs adopted", h:"after the MDGs: 17 goals for 2030", lo:2015, hi:2015, yl:"2015", ic:"globe", reg:"gl", l:"e4u17-l1", src:"https://sdgs.un.org/goals"},
 
-  {id:"w-kadesh", s:"Kadesh", d:"world", t:"Egyptian-Hittite treaty", h:"Ramses II and Hattusili: oldest known peace treaty", lo:-1270, hi:-1255, yl:"c. 1260 BCE", ic:"seal", reg:"me", l:"e2u7-l3", src:"https://www.un.org/ungifts/node/615"},
+  {id:"w-kadesh", s:"Kadesh", d:"world", t:"Egyptian-Hittite treaty", h:"Ramses II and Hattusili: oldest known peace treaty", lo:-1270, hi:-1255, yl:"about 1260 BCE", ic:"seal", reg:"me", l:"e2u7-l3", src:"https://www.un.org/ungifts/node/615"},
   {id:"w-arab", s:"Arab Lg", d:"world", t:"Arab League founded", h:"Cairo, as World War II ends: Arab states unite", lo:1945, hi:1945, yl:"1945", ic:"globe", reg:"me", l:"e2u7-l7", src:"https://avalon.law.yale.edu/20th_century/arableag.asp"},
   {id:"w-opec", s:"OPEC", d:"world", t:"OPEC founded", h:"Baghdad: oil-exporting states organize", lo:1960, hi:1960, yl:"1960", ic:"coin", reg:"me", l:"e4u15-l1", src:"https://www.opec.org/sgcorner-detail/157719-12-september-2025.html"},
   {id:"w-adb", s:"ADB", d:"world", t:"Asian Development Bank", h:"Manila: a bank for Asia's development", lo:1966, hi:1966, yl:"1966", ic:"coin", reg:"as", l:"e2u7-l10", src:"https://www.adb.org/about/history"},

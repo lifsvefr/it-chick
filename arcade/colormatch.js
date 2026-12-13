@@ -74,10 +74,10 @@ var CORE = (function(){
       var b = pick(rng, [0, 30, 60, 90, 120, 180, 210, 240, 270, 300]), c = wrap(b + 180), near = d >= .5 ? 30 : 60;
       var pool = ALL.filter(function(h){ return h !== c && h !== b && hd(h, c) >= near; });
       var D = [b].concat(fill(rng, nD - 1, shuffle(rng, pool)));
-      return {kind:"comp", group:"comp", title:"Complementary", text:"Catch the complementary color of " + nm(b) + ".", intro:"Complementary colors are opposite on the light wheel, the one your apps use.",
+      return {kind:"comp", group:"comp", title:"Complementary", text:"Catch the complementary color of " + nm(b) + ".", intro:"Complementary colors are opposite on the color wheel for screens (light).",
         sw:{hex: hsl(b, 88, 52), mark: mk(b), name: nm(b)},
         targets: fill(rng, nT, [c]).map(function(h){ return brick(hsl(h, between(rng, 78, 94), between(rng, 44, 58)), h, true); }),
-        decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its opposite is " + nm(c) + "." : cap(nm(h)) + " isn’t opposite. On the light wheel, " + nm(b) + "’s opposite is " + nm(c) + "."); })};
+        decoys: D.map(function(h){ return brick(hueHex(rng, h), h, false, h === b ? "That’s " + nm(b) + " itself. Its opposite is " + nm(c) + "." : cap(nm(h)) + " isn’t the opposite. On the color wheel for screens, " + nm(b) + "’s opposite is " + nm(c) + "."); })};
     },
     anal: function(rng, d, nT, nD){
       var b = pick(rng, [0, 30, 60, 90, 210, 240, 270, 300, 330]), far = d >= .5 ? 90 : 120, T3 = [wrap(b - 30), b, wrap(b + 30)];
@@ -109,9 +109,9 @@ var CORE = (function(){
   };
   /* tints, shades and tones of one hue (Lesson 2): white makes a tint, black a shade, gray a tone */
   var TST = {
-    tint: {t:"Tints", w:"tints (lighter)", def:"A tint is a hue mixed with white: lighter and softer.", make: function(rng, h){ return hsl(h, between(rng, 70, 92), between(rng, 74, 87)); }},
-    shade:{t:"Shades", w:"shades (darker)", def:"A shade is a hue mixed with black: darker and heavier.", make: function(rng, h){ return hsl(h, between(rng, 70, 92), between(rng, 16, 28)); }},
-    tone: {t:"Tones", w:"tones (grayer)", def:"A tone is a hue mixed with gray: duller and calmer.", make: function(rng, h){ return hsl(h, between(rng, 14, 28), between(rng, 42, 58)); }},
+    tint: {t:"Tints", w:"lighter versions (tints)", def:"A tint is a hue mixed with white: lighter and softer.", make: function(rng, h){ return hsl(h, between(rng, 70, 92), between(rng, 74, 87)); }},
+    shade:{t:"Shades", w:"darker versions (shades)", def:"A shade is a hue mixed with black: darker and heavier.", make: function(rng, h){ return hsl(h, between(rng, 70, 92), between(rng, 16, 28)); }},
+    tone: {t:"Tones", w:"grayer versions (tones)", def:"A tone is a hue mixed with gray: duller and calmer.", make: function(rng, h){ return hsl(h, between(rng, 14, 28), between(rng, 42, 58)); }},
     pure: {make: function(rng, h){ return hsl(h, between(rng, 82, 94), between(rng, 47, 54)); }}
   };
   var WHY = {tint: function(n){ return "That’s a tint: " + n + " + white, so lighter."; }, shade: function(n){ return "That’s a shade: " + n + " + black, so darker."; },
@@ -128,17 +128,18 @@ var CORE = (function(){
           return brick(TST[x].make(rng, h), h, false, WHY[x](nm(h))); })};
     };
   });
-  /* contrast (Lesson 7): text needs at least 4.5 : 1 against its background for AA. Bricks are kept clear of the line
-     (easy rounds: 7 : 1 and up against 2.7 : 1 and down), and move closer to 4.5 as rounds get harder. */
+  /* contrast (Lesson 7): text needs at least 4.5:1 against its background for AA. Bricks are kept clear of the line
+     (easy rounds: 7:1 and up against 2.7:1 and down), and move closer to 4.5 as rounds get harder. Ratios are written
+     "4.5:1" on screen; say() and ratioHTML() give the screen reader "4.5 to 1". */
   var BGS = [["cream", "#fffcf0"], ["white", "#ffffff"], ["pale blue", "#e6f0f7"], ["brown", "#5a3420"], ["navy", "#1b2440"], ["black", "#000000"]];
   GEN.contrast = function(rng, d, nT, nD){
     var bg = pick(rng, BGS), hiMin = 4.5 + Math.max(.15, 2.5 * (1 - d)), loMax = 4.5 - Math.max(.3, 1.8 * (1 - d)), T = [], D = [], tries = 0;
     while ((T.length < nT || D.length < nD) && tries++ < 5000){
       var hex = hsl(rng() * 360, between(rng, 25, 95), between(rng, 4, 96)), r = contrast(hex, bg[1]);
       if (r >= hiMin && T.length < nT) T.push({hex: hex, mark: "", hue: null, target: true, ratio: r, why: ""});
-      else if (r <= loMax && r >= 1.6 && D.length < nD) D.push({hex: hex, mark: "", hue: null, target: false, ratio: r, why: "Only " + r2(r) + " : 1 here. AA needs 4.5 : 1."});
+      else if (r <= loMax && r >= 1.6 && D.length < nD) D.push({hex: hex, mark: "", hue: null, target: false, ratio: r, why: "Only " + r2(r) + ":1 here. AA needs 4.5:1."});
     }
-    return {kind:"contrast", group:"contrast", title:"Contrast (AA)", text:"Catch colors that pass AA (4.5 : 1) on " + bg[0] + ".", intro:"AA asks for at least 4.5 : 1 between normal text and its background.",
+    return {kind:"contrast", group:"contrast", title:"Contrast (AA)", text:"Catch colors with enough contrast (at least 4.5:1) on " + bg[0] + ".", intro:"AA asks for at least 4.5:1 between normal text and its background.",
       sw:{hex: bg[1], mark: "", name: bg[0]}, bg: bg[1], hiMin: hiMin, loMax: loMax, targets: T, decoys: D};
   };
 
@@ -174,10 +175,10 @@ var CORE = (function(){
   var LEARN = {
     warm: {t:"Warm colors are reds, oranges and yellows; cool colors are blues, blue-greens and violets. Many people link warm with lively and cool with calm, but that’s an association, not a fixed effect.", l:"d1u4-l4", lt:"Lesson 4: Color and mood"},
     tint: {t:"A tint is a hue mixed with white (lighter), a shade is mixed with black (darker), and a tone is mixed with gray (duller).", l:"d1u4-l2", lt:"Lesson 2: Hue, value and saturation"},
-    comp: {t:"Complementary colors are opposite on the wheel. On the light wheel that screens use, the pairs are red and cyan, green and magenta, and blue and yellow.", l:"d1u4-l3", lt:"Lesson 3: The color wheel and harmonies"},
+    comp: {t:"Complementary colors are opposite on the wheel. On the color wheel for screens (light), the pairs are red and cyan, green and magenta, and blue and yellow.", l:"d1u4-l3", lt:"Lesson 3: The color wheel and harmonies"},
     anal: {t:"Analogous colors are neighbors on the wheel, like a sunset or a forest: calm and unified. Add a dark or light color for contrast.", l:"d1u4-l3", lt:"Lesson 3: The color wheel and harmonies"},
     triad:{t:"Triadic colors are evenly spaced, 120° apart. They’re lively but busy, so let one color lead.", l:"d1u4-l3", lt:"Lesson 3: The color wheel and harmonies"},
-    contrast:{t:"WCAG AA asks for a contrast ratio of at least 4.5 : 1 between normal text and its background (3 : 1 for large text). Ratios run from 1 : 1 to 21 : 1, black on white.", l:"d1u4-l7", lt:"Lesson 7: Contrast and WCAG"},
+    contrast:{t:"WCAG AA asks for a contrast ratio of at least 4.5:1 between normal text and its background (3:1 for large text). Ratios run from 1:1 to 21:1 (black on white).", l:"d1u4-l7", lt:"Lesson 7: Contrast and WCAG"},
     cvd: {t:"The letters on the yarn are a cue that doesn’t depend on color. Labels, patterns and icons give people with color vision deficiency the same information.", l:"d1u4-l8", lt:"Lesson 8: Designing for color vision deficiency"}
   };
   return {hex2rgb: hex2rgb, rgb2hex: rgb2hex, hsl: hsl, mix: mix, contrast: contrast, r2: r2, hd: hd, HUES: HUES, GEN: GEN, KINDS: KINDS, STANDARD: STANDARD,
@@ -213,15 +214,15 @@ var TUNE = {
    basket; the ball (a seed) is still lost at H, the same place as before */
 var W = 160, H = 240, VH = 256, FY = 247, TOP = 42, PY = 222, BS = 6, BW = 17, BH = 8, BX0 = 5, BY0 = 66, CW = 15, CH = 11;
 /* stored ids stay "relaxed" / "timed" (saved choices and boards); the player sees Normal / Time Attack (Dec 2026) */
-var MODES = [["relaxed", "Normal", "No clock. Wider basket, slower seed, and 3 eggs a round. A wrong catch won’t cost an egg."],
-  ["timed", "Time Attack", "200 seconds for 5 rounds. 5 eggs. A wrong catch costs an egg, and losing the seed costs 3 seconds."],
-  ["endless", "Endless", "Rounds keep coming, faster and harder. 5 eggs: a wrong catch or a lost seed costs one. Clear a round to win one back."]];
-/* Color rules, Normal: a wrong catch costs no egg either, but the game stops for a moment to say why it breaks the rule */
-var RULES_NORMAL = "No clock. Wider basket, slower seed, and 3 eggs a round. A wrong catch won’t cost an egg, and Mugi shows you why it breaks the rule.";
+var MODES = [["relaxed", "Normal", "No time limit. Wider basket and slower seed. You have 3 seeds each round; you lose one when a seed falls. A wrong catch doesn’t cost a seed."],
+  ["timed", "Time Attack", "You have 200 seconds for 5 rounds. You have 5 eggs. A wrong catch costs an egg, and losing the seed costs 3 seconds. Any time left gives bonus points."],
+  ["endless", "Endless", "Rounds keep coming, faster and harder. You have 5 eggs: a wrong catch or a lost seed costs one. Clear a round to win an egg back."]];
+/* Color rules, Normal (3 seeds a round, owner Dec 2026: "seeds", so they never clash with the eggs that are lives): a wrong catch costs no seed either, but the game stops for a moment to say why it breaks the rule */
+var RULES_NORMAL = "No time limit. Wider basket and slower seed. You have 3 seeds each round; you lose one when a seed falls. A wrong catch doesn’t cost a seed, and Mugi shows you why it breaks the rule.";
 function modeName(m){ return MODES.filter(function(x){ return x[0] === m; })[0][1]; }
 var BOARD = {relaxed: "color.relaxed", timed: "color.timed", endless: "color.endless"};
 var PLAY_BOARD = {relaxed: "colorplay.relaxed", timed: "colorplay.timed", endless: "colorplay.endless"};   /* Just for fun: its own boards */
-var KEY = [["R", "red"], ["O", "orange"], ["Y", "yellow"], ["L", "lime"], ["G", "green"], ["C", "cyan"], ["S", "sky blue"], ["B", "blue"], ["V", "violet"], ["M", "magenta"], ["P", "pink"]];
+var KEY = [["R", "red", 0], ["O", "orange", 30], ["Y", "yellow", 60], ["L", "lime", 90], ["G", "green", 120], ["C", "cyan", 180], ["S", "sky blue", 210], ["B", "blue", 240], ["V", "violet", 270], ["M", "magenta", 300], ["P", "pink", 330]];
 var RM = R.reduced();
 /* a touch device (the same check as Coop Corners): the title says TAP TO START there, PRESS ENTER elsewhere */
 function touchy(){ return R.coarse() || (navigator.maxTouchPoints > 0 && !!(root.matchMedia && root.matchMedia("(hover: none)").matches)); }
@@ -239,7 +240,13 @@ function boardOf(m, play){ return (play ? PLAY_BOARD : BOARD)[m]; }
 function shapesOn(){ return !!cfg().shapes; }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
-function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
+/* the screen reader hears ratios as "4.5 to 1" (not "4.5 colon 1") and the minus sign as a word */
+function sayText(t){ return String(t).replace(/(\d+(?:\.\d+)?) ?: ?(\d+)/g, "$1 to $2").replace(/−(\d)/g, "minus $1"); }
+function say(t){ if (!live) return; t = sayText(t); live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
+/* page text with ratios: "4.5:1" on screen, "4.5 to 1" for the screen reader */
+function ratioHTML(s){ return esc(s).replace(/(\d+(?:\.\d+)?):(\d+)/g, '<span aria-hidden="true">$1:$2</span><span class="sr-only">$1 to $2</span>'); }
+/* canvas text: the pixel font has no minus sign (−), so it is drawn as its hyphen, which looks the same there */
+function px1(s){ return String(s).replace(/−/g, "-"); }
 function inkOn(hex){ return CORE.contrast(hex, "#000000") >= CORE.contrast(hex, "#ffffff") ? "#000000" : "#ffffff"; }
 
 /* ---------- sprites: the Dye Shed (Dec 2026, the owner's farm look) ----------
@@ -407,7 +414,7 @@ function launch(){
   var a = (G.rng() - .5) * .7; G.vx = Math.sin(a) * G.speed; G.vy = -Math.cos(a) * G.speed; G.sub = "play"; G.t = 0; sfx("launch");
 }
 /* Mugi's note shows in the rule card at the top (never over the field) and in the panel under the screen */
-function toast(t, secs){ G.toast = t; G.toastT = secs || 3.2; say(t); note(t); }
+function toast(t, secs, sr){ G.toast = t; G.toastT = secs || 3.2; say(sr || t); note(t); }
 function note(t){ var n = document.getElementById("note"); if (n) n.textContent = t || ""; }
 
 /* ---------- the rules of play ---------- */
@@ -426,9 +433,9 @@ function caught(c){
     sfx("right", G.combo - 1); burst(c.x + CW / 2, PY, c.hex, 8); toPile(c); G.joy = .5;
     popup(c.x + CW / 2, PY - 12, c.ratio ? (Math.floor(c.ratio * 10) / 10).toFixed(1) + ":1" : "+" + pts, P.gold);
   } else {
-    toPile(c); G.sad = .6; G.joy = 0; G.wrong++; G.rw++; G.combo = 0; G.score = Math.max(0, G.score - TUNE.wrongPts); sfx("wrong"); popup(c.x + CW / 2, PY - 12, "-" + TUNE.wrongPts, P.pink);
+    toPile(c); G.sad = .6; G.joy = 0; G.wrong++; G.rw++; G.combo = 0; G.score = Math.max(0, G.score - TUNE.wrongPts); sfx("wrong"); popup(c.x + CW / 2, PY - 12, "−" + TUNE.wrongPts, P.pink);
     if (G.mode === "relaxed"){ toast("Not that one. " + c.why); G.hold = TUNE.notePause; }
-    else { G.hearts--; if (!RM) G.shake = .25; toast("−1 egg. " + c.why); if (G.hearts <= 0) return over("GAME OVER"); }
+    else { G.hearts--; if (!RM) G.shake = .25; toast("−1 egg. " + c.why, 0, "You lose an egg. " + c.why); if (G.hearts <= 0) return over("GAME OVER"); }
   }
   checkEnd();
 }
@@ -437,7 +444,7 @@ function toPile(c){ if (G.pile.length >= 3) G.pile.shift(); G.pile.push({spr: c.
 /* a right capsule that falls past is a soft miss: no heart, but the streak ends */
 function fell(c){
   c.on = false;
-  if (c.target){ G.missed++; G.rm++; G.combo = 0; sfx("missed"); popup(c.x + CW / 2, PY - 6, "MISSED", P.stone3); }
+  if (c.target){ G.missed++; G.rm++; G.combo = 0; sfx("missed"); popup(c.x + CW / 2, PY - 6, "MISSED ONE", P.stone3); }
   checkEnd();
 }
 function checkEnd(){ if (G.sub !== "end" && G.left <= 0 && !capsLive(true) && G.sub !== "clear" && G.sub !== "skip") clearRound(); }
@@ -447,20 +454,21 @@ function clearRound(){
   if (G.mode !== "relaxed") G.hearts = Math.min(TUNE.maxHearts, G.hearts + 1);
   logRound(true); sfx("clear"); G.sub = "clear"; G.t = 0; G.vx = G.vy = 0;
   popup(W / 2, 150, (perfect ? "PERFECT +" : "CLEAR +") + bonus, P.gold);
-  say("Round clear. You caught " + G.rc + " of " + G.rule.targets.length + (G.rw ? ", and " + G.rw + " wrong." : ".") + " Score " + G.score + ".");
+  say("Round clear. You caught " + G.rc + " of " + G.rule.targets.length + " right yarn balls" + (G.rw ? " and " + G.rw + (G.rw === 1 ? " wrong one." : " wrong ones.") : ".") + " Score " + G.score + ".");
 }
 function nextRound(){ G.n++; if (G.mode !== "endless" && G.n >= 5) return over("STAGE CLEAR!"); if (G.mode === "timed" && G.clock <= 0) return over("TIME UP!"); startRound(); }
 function lost(){
   sfx("lost");
-  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast(G.play ? "Out of eggs! Next color!" : "Out of eggs! Next rule!", 2.4); return; } }
-  else if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); toast("Lost the seed: −" + TUNE.penalty + " seconds.", 1.6); }
-  else { G.hearts = Math.max(0, G.hearts - 1); if (!RM) G.shake = .25; if (G.hearts <= 0) return over("GAME OVER"); }
+  if (G.mode === "relaxed"){ G.balls--; if (G.balls <= 0){ logRound(false); G.sub = "skip"; G.t = 0; toast(G.play ? "Out of seeds! Next color!" : "Out of seeds! Next rule!", 2.4); return; } }
+  else if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); toast("Lost the seed: −" + TUNE.penalty + " seconds.", 1.6, "You lost the seed. That costs " + TUNE.penalty + " seconds."); }
+  else { G.hearts = Math.max(0, G.hearts - 1); if (!RM) G.shake = .25; if (G.hearts <= 0) return over("GAME OVER"); say("Seed lost. You lose an egg."); }
+  if (G.mode === "relaxed") say("Seed lost. " + G.balls + (G.balls === 1 ? " seed" : " seeds") + " left this round.");
   G.sub = "miss"; G.t = 0;
 }
 function over(label){
   if (G.sub === "end") return;
   if (G.log.length < G.n + 1 && G.rule && G.sub !== "skip" && G.sub !== "clear") logRound(false);
-  if (G.mode === "timed" && label === "STAGE CLEAR!" && G.clock > 0){ var tb = 5 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 160, "TIME +" + tb, P.teal); }
+  if (G.mode === "timed" && label === "STAGE CLEAR!" && G.clock > 0){ var tb = 5 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 160, "TIME BONUS +" + tb, P.teal); }
   G.end = label; G.sub = "end"; G.t = 0; G.vx = G.vy = 0; AFX.musicStop(); duck(false); R.session.off(); sfx(label === "STAGE CLEAR!" ? "win" : "over");
   say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "Stage clear! All five rounds done.");
 }
@@ -550,9 +558,9 @@ function drawTitle(now){
   for (var i = 0; i < 8; i++){ var hx = CORE.hsl(hs[(i + Math.floor(RM ? 0 : now / 900)) % 12], 86, 56); if (!TSK[hx]) TSK[hx] = skeinSprite(hx, false); g.drawImage(TSK[hx], BX0 + i * (BW + 2), 70); }
   var jp = kindOf() === "play";
   g.fillStyle = "rgba(43,26,18,.82)"; g.fillRect(4, 88, W - 8, 24);
-  R.text(g, "Hit the yarn, then catch", W / 2, 90, P.cream, {align: "center"});
-  R.text(g, jp ? "the same color as the dye pot!" : "the colors that fit the rule!", W / 2, 100, P.cream, {align: "center"});
-  var b = bestNow(); if (b != null) R.text(g, "BEST " + AFX.num(b), W / 2, 116, P.pink, {align: "center", shadow: P.ink});
+  R.text(g, jp ? "Hit the yarn, then catch yarn" : "Hit the yarn, then catch", W / 2, 90, P.cream, {align: "center"});   /* each line fits the 152 px box */
+  R.text(g, jp ? "that matches the dye pot!" : "the colors that fit the rule!", W / 2, 100, P.cream, {align: "center"});
+  var b = bestNow(); if (b != null) R.text(g, "YOUR BEST " + AFX.num(b), W / 2, 116, P.pink, {align: "center", shadow: P.ink});
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, touchy() ? "TAP TO START" : "PRESS ENTER", W / 2, 128 - (b != null ? 0 : 10), P.gold, {align: "center", shadow: P.ink});
   /* Mugi on the straw, the demo seed and the chick with its basket */
   if (SP.mugi){ ChickPix.shadow(18, FY + 2, 9, 2); g.drawImage(SP.mugi, 8, FY - SP.mugi.height + 1); }
@@ -595,6 +603,8 @@ function capsule(c){
 /* an egg for each life (as in Coop Corners) */
 function eggIcon(x, y, on){ for (var r = 0; r < EGG.length; r++) for (var c = 0; c < 6; c++) if (EGG[r][c] === "#"){ g.fillStyle = !on ? P.dot : (c === 4 && r > 2) || r === 6 ? "#e2cfae" : c === 1 && r < 3 ? "#ffffff" : "#fff6e0"; g.fillRect(x + c, y + r, 1, 1); } }
 function eggs(n, max){ for (var i = 0; i < max; i++) eggIcon(W - 10 - (max - 1 - i) * 8, 2, i < n); }
+/* Normal: the seeds left this round (the ball is a seed), a used one dimmed */
+function seedsHud(n, max){ for (var i = 0; i < max; i++){ g.globalAlpha = i < n ? 1 : .3; g.drawImage(SP.ball, W - 10 - (max - 1 - i) * 8, 3); } g.globalAlpha = 1; }
 /* a dye pot (18 x 17) filled with the color */
 function potCanvas(hex, mark){
   var c = document.createElement("canvas"); c.width = 18; c.height = 17; var q = c.getContext("2d"), dk = "#2a2a30";
@@ -621,11 +631,11 @@ function bannerCanvas(){
 }
 /* Mugi's note takes the target card's place for a moment: the field stays clear */
 function noteCard(t){
-  var lines = R.wrap(t, 122);
+  var lines = R.wrap(px1(t), 122);
   g.fillStyle = P.ink; g.fillRect(4, 11, W - 8, 31); g.fillStyle = P.night; g.fillRect(5, 12, W - 10, 28);
   if (SP.mugi) g.drawImage(SP.mugi, 0, 0, 20, 15, 7, 14, 20, 15);
   var y0 = lines.length >= 3 ? 13 : lines.length === 2 ? 17 : 22;
-  lines.slice(0, 3).forEach(function(l, k){ R.text(g, l, 30, y0 + k * 9, P.cream); });
+  lines.slice(0, 3).forEach(function(l, k){ R.text(g, px1(l), 30, y0 + k * 9, P.cream); });
 }
 function draw(now){
   if (state === "title"){ drawTitle(now); return; }
@@ -641,7 +651,7 @@ function draw(now){
   R.text(g, pad(G.score), 5, 2, P.gold);
   if (G.mode === "timed"){ var s = Math.max(0, Math.ceil(G.clock)); R.text(g, Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 2, 2, s <= 10 ? P.red : P.cream, {align: "center"}); }
   else R.text(g, G.mode === "endless" ? "R" + (G.n + 1) : "R" + (G.n + 1) + "/5", W / 2 + 2, 2, P.cream, {align: "center"});
-  if (G.mode === "relaxed") eggs(G.balls, TUNE.balls); else eggs(G.hearts, Math.max(TUNE.hearts, G.hearts));
+  if (G.mode === "relaxed") seedsHud(G.balls, TUNE.balls); else eggs(G.hearts, Math.max(TUNE.hearts, G.hearts));
   /* the target card (or Mugi's note) and the right yarn still to come */
   if (G.toast && G.toastT > 0) noteCard(G.toast);
   else { if (!G.banner) G.banner = bannerCanvas(); g.drawImage(G.banner, 0, 0);
@@ -659,14 +669,14 @@ function draw(now){
   chickBasket(Math.round(G.padX), G.padW, pose, G.pile);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   if (G.sub !== "skip" && G.sub !== "miss" && G.sub !== "end" && G.sub !== "clear") g.drawImage(SP.ball, Math.round(G.bx), Math.round(G.by));
-  for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; R.text(g, q.t, q.x, Math.round(q.y), q.c, {align: "center", shadow: P.ink}); }
+  for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; R.text(g, px1(q.t), q.x, Math.round(q.y), q.c, {align: "center", shadow: P.ink}); }
   /* overlays */
   if (G.sub === "intro") (G.short ? roundBanner() : introCard(now));
   else if (G.sub === "serve"){
-    if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, R.coarse() ? "TAP BELOW TO LAUNCH" : "CLICK OR SPACE", W / 2, 150, P.gold, {align: "center", shadow: P.ink});
+    if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, R.coarse() ? "TAP BELOW TO LAUNCH" : "CLICK OR PRESS SPACE", W / 2, 150, P.gold, {align: "center", shadow: P.ink});
     var cd = Math.ceil(serveIn() - G.t); if (cd <= 3 && cd > 0) R.text(g, String(cd), W / 2, 164, P.cream, {align: "center", scale: 2, shadow: P.ink}); }
   else if (G.sub === "clear") big(G.rc === r.targets.length && !G.rw ? "PERFECT!" : "ROUND CLEAR!", P.gold, "Caught " + G.rc + " of " + r.targets.length);
-  else if (G.sub === "miss") big("MISS", P.pink);
+  else if (G.sub === "miss") big("SEED LOST", P.pink);
   else if (G.sub === "end") big(G.end, G.end === "GAME OVER" || G.end === "TIME UP!" ? P.pink : P.gold);
   if (paused) pauseCard();
   g.restore();
@@ -685,7 +695,7 @@ function introCard(now){
   else { R.text(g, "Catch the right yarn.", W / 2, yy, P.woodDk, {align: "center"});
     R.text(g, "Let the wrong ones fall.", W / 2, yy + 9, P.woodDk, {align: "center"}); }
   var cd = Math.max(1, Math.ceil(serveIn() - G.t));
-  if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, (R.coarse() ? "TAP BELOW TO GO" : "CLICK OR SPACE TO GO") + " (" + cd + ")", W / 2, y + h - 9, P.red, {align: "center"});
+  if (RM || Math.floor(now / 500) % 2 === 0) R.text(g, (R.coarse() ? "TAP BELOW TO GO" : "CLICK OR PRESS SPACE") + " (" + cd + ")", W / 2, y + h - 9, P.red, {align: "center"});
 }
 /* Just for fun, rounds 2 on: the color is all that changes, so a short banner (2 s), then the usual serve and countdown */
 function roundBanner(){
@@ -704,17 +714,17 @@ function setPaused(b){
   if (pz){ pz.setAttribute("aria-pressed", String(b)); pz.setAttribute("aria-label", b ? "Resume" : "Pause"); pz.innerHTML = b ? PLAY_SVG : PAUSE_SVG; }
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
   if (b){ R.sfx("pause"); AFX.musicStop(); duck(false); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { inp.take(); R.session.on(); music(); say("Playing."); if (state === "play") cv.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); music(); say("Game resumed."); if (state === "play") cv.focus({preventScroll: true}); }
 }
 /* the pause menu: everything that used to sit around the screen */
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
-    '<button class="btn primary" id="resume">▶ Resume</button>' +
-    '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the chick and her basket follow it from above. Tap down there to launch, or wait for the countdown. Taps higher up do nothing.' :
-      'Move the mouse or press <kbd>←</kbd> <kbd>→</kbd> (<kbd>A</kbd> <kbd>D</kbd>) to steer. Click or <kbd>Space</kbd> to launch, or wait for the countdown.') + ' <kbd>P</kbd> pauses.</p>' +
-    '<p class="rg-keys">' + (G && G.play ? 'Catch the yarn that is the same color as the dye pot at the top; let the others fall.' : 'Catch the yarn that fits the rule at the top; let the others fall.') + '</p>' +
+    '<button class="btn primary" id="resume"><span aria-hidden="true">▶</span> Resume</button>' +
+    '<p class="rg-keys">' + (R.coarse() ? 'Slide your thumb anywhere in the <b>lower part</b> of the screen to steer; the chick and her basket follow it from above. Tap there to launch, or wait for the countdown. Taps higher up do nothing.' :
+      'Move the mouse, or use the arrow keys or <kbd>A</kbd> <kbd>D</kbd>, to steer. Click or press <kbd>Space</kbd> to launch, or wait for the countdown.') + ' Press <kbd>P</kbd> to pause.</p>' +
+    '<p class="rg-keys">' + (G && G.play ? 'Catch the yarn that matches the dye pot at the top; let the others fall.' : 'Catch the yarn that fits the rule at the top; let the others fall.') + '</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn</label></div>' + keyHTML() +
-    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
 /* taps: on the title screen anywhere starts; in a game only the control zone (or Space) launches, never pauses or quits */
 function tapAt(i){
@@ -739,23 +749,26 @@ function sndBtns(){
     '<button class="iconbtn' + (mu ? "" : " off") + '" id="mus" aria-pressed="' + mu + '" aria-label="Music" title="Music ' + (mu ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>';
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
-function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
-var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Catch the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that is the same color as the dye pot."]];
+/* the letter key, with a small swatch of each color next to its letter (S, B and C look alike in small type) */
+function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><i aria-hidden="true" style="display:inline-block;width:.75em;height:.75em;margin-right:.25em;vertical-align:-.05em;border:1px solid currentColor;background:' + CORE.hsl(k[2], 88, 52) + '"></i><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
+var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Catch the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that matches the dye pot."]];
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow(), kd = kindOf(), play = kd === "play";
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
-    '<div><h2 id="kd-l">Play</h2></div><div class="segs" role="group" aria-labelledby="kd-l">' + KINDS.map(function(x){ return '<button type="button" data-ckind="' + x[0] + '" aria-pressed="' + (x[0] === kd) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+    '<div><h2 id="kd-l">Game type</h2></div><div class="segs" role="group" aria-labelledby="kd-l">' + KINDS.map(function(x){ return '<button type="button" data-ckind="' + x[0] + '" aria-pressed="' + (x[0] === kd) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[play ? 1 : 0][2]) + '</p>' +
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(m === "relaxed" && !play ? RULES_NORMAL : row[2]) + '</p>' +
-    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
-    '<div class="rg-go"><button class="btn primary" id="start">START ▶</button></div>' +
-    (play ? '<p class="intro">Each round shows one color in the dye pot at the top. Bounce the seed into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn of the <b>same color</b> in the chick’s basket and <b>let the others fall</b>.</p>' :
-    '<p class="intro">Each round has a rule, like <b>“Catch the warm colors.”</b> Bounce the seed into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
+    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
+    (play ? '<p class="intro">Each round shows one color in the dye pot at the top. Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn of the <b>same color</b> in the chick’s basket and <b>let the others fall</b>.</p>' :
+    '<p class="intro">Each round has a rule, like <b>“Catch the warm colors.”</b> Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn (a letter for each color family)</label>' +
     R.crtOpt(crtOn()) + '</div>' + keyHTML() +
-    '<p class="rg-keys">On a phone the game fills the screen: slide your thumb in the <b>lower part</b> to steer (the chick stays above your thumb) and tap there to launch; taps higher up do nothing. Mouse: move to steer, click to launch. Keys: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>, <kbd>Space</kbd> to launch, <kbd>P</kbd> to pause. The seed also launches on its own after a countdown.</p>';
+    '<p class="rg-keys"><b>Phone:</b> Slide your thumb in the <b>lower part</b> of the screen to steer (the chick stays above your thumb). Tap there to launch. Taps higher up do nothing.</p>' +
+    '<p class="rg-keys"><b>Mouse:</b> Move to steer, and click to launch.</p>' +
+    '<p class="rg-keys"><b>Keys:</b> Use the arrow keys or <kbd>A</kbd> <kbd>D</kbd> to steer, <kbd>Space</kbd> to launch and <kbd>P</kbd> to pause. The seed also launches by itself after a countdown.</p>';
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -776,18 +789,18 @@ function results(){
   var grade = AFX.grade(G.caught, G.targets + G.wrong, 10), cleared = G.log.filter(function(x){ return x.cleared; }).length;
   if (isBest) sfx("best");   /* the game-over or stage-clear jingle has just played */
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = first ? "First score on the board! Now beat it." : isBest ? "New record! That’s your best yet." : grade === "S" ? "Every yarn ball right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? (G.play ? "Solid run! Watch the dye pot at the top." : "Solid run! The notes above can push you higher.") : (G.play ? "Not bad! Go again and beat it." : "Not bad! Check the notes above, then go again.");
+  var line = first ? "First score saved! Play again to beat it." : isBest ? "New best! Your eye for color keeps getting better." : grade === "S" ? "Every yarn ball right. You know your colors!" : grade === "A" ? "Great eye for color!" : grade === "B" ? (G.play ? "Solid run! Watch the dye pot at the top." : "Solid run! The notes above can help you score higher.") : (G.play ? "Not bad! Go again and beat it." : "Not bad! Check the notes above, then go again.");
   /* notes: topics with slips first, then the rest in the order played; one note per lesson, at most four */
   var order = [], seenG = {};
   G.log.filter(function(x){ return x.wrong || x.missed || !x.cleared; }).concat(G.log).forEach(function(x){ if (!seenG[x.group]){ seenG[x.group] = 1; order.push(x.group); } });
   if (shapesOn()) order.push("cvd");
   var byLesson = [], idx = {};
   order.forEach(function(k){ var L = CORE.LEARN[k]; if (!L) return; if (idx[L.l] == null){ idx[L.l] = byLesson.length; byLesson.push({l: L.l, lt: L.lt, t: [L.t]}); } else byLesson[idx[L.l]].t.push(L.t); });
-  var notes = byLesson.slice(0, 4).map(function(L){ return '<li>' + esc(L.t.join(" ")) + ' <a href="../quests/index.html#' + L.l + '">' + esc(L.lt) + '</a></li>'; }).join("");
+  var notes = byLesson.slice(0, 4).map(function(L){ return '<li>' + ratioHTML(L.t.join(" ")) + ' <a href="../quests/index.html#' + L.l + '">' + esc(L.lt) + '</a></li>'; }).join("");
   var rules = G.log.map(function(x){
     var sw = x.icon ? '<span class="sw" style="background:' + (x.icon === "sun" ? "#ffd65c" : "#8fc1ea") + '" aria-hidden="true"></span>' : '<span class="sw" style="background:' + x.sw + ';color:' + inkOn(x.sw || "#fff") + '" aria-hidden="true">' + (shapesOn() ? esc(x.mark) : "") + '</span>';
-    var res = '<span class="' + (x.cleared ? "ok" : "no") + '">' + (x.caught === x.targets && !x.wrong ? "✓ " : "") + 'caught ' + x.caught + '/' + x.targets + (x.wrong ? ' · ' + x.wrong + ' wrong' : '') + '</span>';
-    return '<div class="rg-rule">' + sw + '<span>' + esc(x.text) + '</span>' + res + '</div>'; }).join("");
+    var res = '<span class="' + (x.cleared ? "ok" : "no") + '">' + (x.caught === x.targets && !x.wrong ? '<span aria-hidden="true">✓ </span>' : "") + 'caught ' + x.caught + ' of ' + x.targets + (x.wrong ? ' · ' + x.wrong + ' wrong' : '') + '</span>';
+    return '<div class="rg-rule">' + sw + '<span>' + ratioHTML(x.text) + '</span>' + res + '</div>'; }).join("");
   var rows = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>DYE SHED · ' + (G.play ? 'JUST FOR FUN · ' : '') + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key] || 99999) + '</span></div>' +
@@ -797,13 +810,13 @@ function results(){
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">DYE SHED · ' + esc(label) + '</h2><div class="endl' + (G.end === "STAGE CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
-    '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>caught ' + G.caught + ' of ' + G.targets + ' · ' + G.wrong + ' wrong</div></div>' +
+    '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>caught ' + G.caught + ' of ' + G.targets + ' right ones · ' + G.wrong + (G.wrong === 1 ? ' wrong catch' : ' wrong catches') + '</div></div>' +
     '<div class="rg-rules"><h3>' + (G.play ? 'YOUR ROUNDS' : 'YOUR RULES') + '</h3>' + rules + '</div>' +
     (G.play ? '' : '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>') +
     board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
-  say("Results. Score " + G.score + ". You caught " + G.caught + " of " + G.targets + " right yarn balls and " + G.wrong + " wrong ones.");
+  say("Results. " + (G.end === "GAME OVER" ? "Game over." : G.end === "TIME UP!" ? "Time’s up." : "Stage clear!") + " Score " + G.score + ". You caught " + G.caught + " of " + G.targets + " right yarn balls and " + G.wrong + (G.wrong === 1 ? " wrong one." : " wrong ones."));
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});
   window.scrollTo(0, 0);
 }
@@ -821,9 +834,9 @@ function confirmQuit(then){
 
 function mount(){
   app = document.getElementById("app");
-  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">DYE SHED</span>' +
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back"><span aria-hidden="true">‹ </span>Arcade</a><span class="gt">DYE SHED</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Dye Shed game screen. The target for each round is read out. Bounce the seed into the yarn, catch the yarn balls that fit and let the others fall. Arrow keys move, Space launches." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div><div class="rg-menu" id="menu" hidden></div></div></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Dye Shed game screen. The target for each round is read out. Bounce the seed into the yarn, catch the yarn balls that fit and let the others fall. Use the arrow keys to move and Space to launch." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
   cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live");

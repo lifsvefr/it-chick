@@ -332,20 +332,25 @@ ICA.toast = function(msg){
   var t = ICA.$(".toast"); if (!t){ t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status"); document.body.appendChild(t); }
   t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function(){ t.hidden = true; }, 2200);
 };
-var lastFocus = null;
+var lastFocus = null, sheetN = 0;
+/* a bottom sheet: a native <dialog> opened with showModal(), so the page behind it is inert, focus stays inside and
+   Escape closes it. The dialog is named by the sheet's first heading (aria-labelledby). */
 ICA.sheet = function(html, onOpen){
   ICA.closeSheet();
   if (ICA.onSheet) ICA.onSheet(true);     // e.g. the Arcade pauses a game clock
   lastFocus = document.activeElement;
-  var bg = document.createElement("div"); bg.className = "sheetbg"; bg.id = "sheetbg";
-  bg.innerHTML = '<div class="sheet" role="dialog" aria-modal="true"><button class="iconbtn x" data-close aria-label="Close">✕</button>'+html+'</div>';
+  var bg = document.createElement("dialog"); bg.className = "sheetbg"; bg.id = "sheetbg";
+  bg.innerHTML = '<div class="sheet"><button class="iconbtn x" data-close aria-label="Close">✕</button>'+html+'</div>';
   document.body.appendChild(bg);
+  var h = bg.querySelector("h2, h1, h3"); if (h){ if (!h.id) h.id = "sheet-h" + (++sheetN); bg.setAttribute("aria-labelledby", h.id); }
   bg.addEventListener("click", function(e){ if (e.target === bg || e.target.closest("[data-close]")) ICA.closeSheet(); });
+  bg.addEventListener("cancel", function(e){ e.preventDefault(); ICA.closeSheet(); });   // Escape
+  if (bg.showModal){ try { bg.showModal(); } catch(x){ bg.setAttribute("open", ""); } } else { bg.setAttribute("open", ""); bg.setAttribute("role", "dialog"); bg.setAttribute("aria-modal", "true"); }
   var f = bg.querySelector("button,input,textarea,select,a"); if (f) f.focus();
   if (onOpen) onOpen(bg.querySelector(".sheet"));
   return bg.querySelector(".sheet");
 };
-ICA.closeSheet = function(){ var b = document.getElementById("sheetbg"); if (b){ b.parentNode.removeChild(b); setTimeout(function(){ if (ICA.autoSay) ICA.autoSay(); }, 200); if (lastFocus && lastFocus.focus) lastFocus.focus(); if (ICA.onSheet) ICA.onSheet(false); } };
+ICA.closeSheet = function(){ var b = document.getElementById("sheetbg"); if (b){ try { if (b.open && b.close) b.close(); } catch(x){} b.parentNode.removeChild(b); setTimeout(function(){ if (ICA.autoSay) ICA.autoSay(); }, 200); if (lastFocus && lastFocus.focus) lastFocus.focus(); if (ICA.onSheet) ICA.onSheet(false); } };
 ICA.closePop = function(){ var p = ICA.$(".pop"); if (p) p.parentNode.removeChild(p); };
 ICA.showTerm = function(id){
   ICA.closePop();
@@ -490,18 +495,18 @@ ICA.settingsSheet = function(o){
   var V = s.vol || {}; if (snd === "off" && V.fx == null) V.fx = 0;
   function vol(k, label, sub, hint){ var v = V[k] == null ? 100 : +V[k]; return '<div class="volrow'+(sub ? ' sub' : '')+'"><label for="vol-'+k+'">'+label+(hint ? ' <span class="small muted">'+hint+'</span>' : '')+'</label><input type="range" id="vol-'+k+'" data-vol="'+k+'" min="0" max="100" step="5" value="'+v+'"><output for="vol-'+k+'"><span class="ov">'+(v ? v + "%" : "Off")+'</span>'+(sub ? '<span class="oe" data-eff="'+k+'"></span>' : '')+'</output></div>'; }
   function seg(name, label, opts, cur){ return '<div class="spread"><span id="lb-'+name+'">'+label+'</span><div class="seg3" role="group" aria-labelledby="lb-'+name+'">'+opts.map(function(o){ return '<button data-set="'+name+'" data-val="'+o[0]+'" aria-pressed="'+(o[0]===cur)+'">'+o[1]+'</button>'; }).join("")+'</div></div>'; }
-  ICA.sheet('<div class="eyebrow">Settings</div><h2>Settings</h2>'+
+  ICA.sheet('<h2 id="settings-h">Settings</h2>'+
     '<div class="stack setlist">'+seg("theme","Display mode",[["system","Auto"],["light","Light"],["dark","Dark"]],s.theme)+seg("size","Text size",[["small","Smaller"],["normal","Normal"],["large","Larger"]],s.size)+'</div>'+
     '<h3>Sound</h3><div class="stack setlist">'+vol("voice","All voices")+vol("mugi","Mugi","sub")+vol("cast","Everyone else","sub","Story and lessons")+vol("music","Music",null,"Theme tune and Arcade")+vol("fx","Sound effects",null,"Arcade and chimes")+seg("deskMusic","Music on the desk",[["off","Off"],["soft","Soft"],["chip","8-bit"]],s.deskMusic || "off")+
     seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples by themselves",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks by herself",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>'+
     '<h3>Kamome House</h3><div class="stack setlist">'+seg("storyChain","Keep playing the conversation",[["off","Off"],["on","On"]],s.storyChain || "off")+seg("furi","Furigana in the story",[["on","On"],["off","Off"]],s.furi || "on")+'</div>'+
     '<h3>Use offline</h3><div id="offbox"></div>'+'<h3>Sync with Google Drive</h3><div id="syncbox"></div>'+
-    '<h3>Backup</h3><p class="small muted">Without sync, progress is saved in this browser only. A backup lets you move it to another device or keep it safe.</p><div class="row"><button class="btn small" id="dl">Download backup</button><button class="btn small" id="cp">Copy backup</button></div>'+
+    '<h3>Backup</h3><p class="small muted">Without sync, progress is saved in this browser only. If you clear your browser data or use another device, it won’t be there. A backup lets you move it to another device or keep it safe.</p><div class="row"><button class="btn small" id="dl">Download backup</button><button class="btn small" id="cp">Copy backup</button></div>'+
     '<details'+(o.openRestore ? ' open' : '')+'><summary class="small"><b>Restore from a backup</b></summary><div class="stack" style="margin-top:8px"><label class="lb" for="restfile">Choose a backup file</label><input type="file" id="restfile" accept=".json,application/json"><label class="lb" for="resttext">…or paste backup text</label><textarea id="resttext" placeholder="{ &quot;v&quot;: 1, … }"></textarea><button class="btn small" id="restore">Restore</button><div id="restmsg"></div></div></details>'+
     '<h3>Start over</h3><p class="small muted">Erase everything on this device: lessons, quiz scores, flashcards, notes, every lab’s progress (including Kanji Lab reviews), tracks and settings. This can’t be undone, so download a backup first if you might want it back.</p><div class="row"><button class="btn small" id="erase">Erase all progress…</button></div><div id="eraseconfirm"></div>'+
     '<div class="row">'+(o.progress ? '<button class="btn small ghost" id="goprogress">See my progress</button>' : '')+(o.setup ? '<button class="btn small ghost" id="gosetup">Run setup again</button>' : '<a class="btn small ghost" href="'+ICA.base+'index.html#setup">Run setup again</a>')+'</div>'+
     '<p class="small muted">Version: Pass 24 · four tracks, four electives, six labs · 99 units · Japanese Foundations N5–N3 · Drive sync · Mugi · audio.</p>', function(sh){
-    sh.setAttribute("aria-label", "Settings"); sh.id = "settingspanel";
+    sh.id = "settingspanel";
     sh.addEventListener("input", function(e){
       var r = e.target.closest("[data-vol]"); if (!r) return; var k = r.getAttribute("data-vol"), v = +r.value;
       st.settings.vol = st.settings.vol || {}; st.settings.vol[k] = v; r.nextElementSibling.querySelector(".ov").textContent = v ? v + "%" : "Off";

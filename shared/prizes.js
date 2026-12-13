@@ -147,7 +147,7 @@ P.earn = function(key, score, o){
   toast(r); return r;
 };
 P.tickets = function(){ return P.load().tickets; };
-/* "1 ticket", "0 tickets", "7 tickets" (P.tk(n, true) for the capitals of the toast and strip) */
+/* "1 ticket", "0 tickets", "7 tickets" (P.tk(n, true) types capitals; the toast and strip now type sentence case and let CSS show capitals) */
 P.tk = function(n, caps){ var w = n === 1 ? "ticket" : "tickets"; return n + " " + (caps ? w.toUpperCase() : w); };
 
 /* ---------- spending and wearing ---------- */
@@ -230,7 +230,15 @@ function toast(r){
     if (!el){ el = document.createElement("div"); el.id = "pz-toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite");
       el.style.cssText = "position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);z-index:9999;pointer-events:none;display:flex;align-items:center;gap:8px;padding:7px 12px;background:#2b1a12;color:#ffd65c;border:3px solid #ffd65c;box-shadow:0 3px 0 #3b2419;font:700 13px/1.2 Silkscreen,'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap;transition:opacity .3s";
       document.body.appendChild(el); }
-    el.innerHTML = P.TICKET_SVG.replace('class="pz-tk"', 'width="24" height="16"') + '<span>+' + P.tk(r.n, true) + '</span>' + (r.daily ? '<span style="color:#7cc4c2">DAILY +' + r.daily + '</span>' : '') + (r.best ? '<span style="color:#a3c79a">BEST +' + r.best + '</span>' : '');
+    /* on screen: "+12 TICKETS (DAILY +5 · BEST +2)", typed in sentence case and shown in capitals by CSS; a screen reader
+       hears the sentence in the hidden span instead */
+    var extra = [], said = [], score = r.n - r.daily - r.best;
+    if (r.daily) extra.push('<span style="color:#7cc4c2">daily +' + r.daily + '</span>');
+    if (r.best) extra.push('<span style="color:#a3c79a">best +' + r.best + '</span>');
+    if (r.daily || r.best){ said.push(score + " for your score"); if (r.daily) said.push("a daily bonus of " + r.daily); if (r.best) said.push(r.best + " for a new best"); }
+    var sr = "You won " + P.tk(r.n) + (said.length ? ": " + (said.length > 1 ? said.slice(0, -1).join(", ") + " and " + said[said.length - 1] : said[0]) : "") + ".";
+    el.innerHTML = '<span aria-hidden="true" style="display:flex;align-items:center;gap:8px;text-transform:uppercase">' + P.TICKET_SVG.replace('class="pz-tk"', 'width="24" height="16"') + '<span>+' + P.tk(r.n) + '</span>' + (extra.length ? '<span>(' + extra.join(' · ') + ')</span>' : '') + '</span>' +
+      '<span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">' + esc(sr) + '</span>';
     el.style.opacity = "1"; clearTimeout(toast.t); toast.t = setTimeout(function(){ el.style.opacity = "0"; }, 2600);
   } catch(e){}
 }
@@ -246,8 +254,11 @@ P.paintHub = function(){
     var box = a.querySelector("[data-pz-stickers]");
     if (box){ var key = st.wear.stickers.join(","); if (box.getAttribute("data-k") !== key){ box.setAttribute("data-k", key); box.innerHTML = "";
       st.wear.stickers.forEach(function(id){ var c = document.createElement("canvas"); c.width = 22; c.height = 22; c.title = BY[id].name; P.drawItem(c, id); box.appendChild(c); }); } }
-    var lb = a.querySelector(".pz-ht small"); if (lb) lb.textContent = st.tickets === 1 ? "TICKET" : "TICKETS";
-    a.setAttribute("aria-label", "Prize counter: " + P.tk(st.tickets));
+    var lb = a.querySelector(".pz-ht small"); if (lb) lb.textContent = st.tickets === 1 ? "ticket" : "tickets";
+    /* a new player with no tickets yet learns how to get some */
+    var hint = a.querySelector("[data-pz-hint]"); if (hint) hint.hidden = st.tickets > 0;
+    var ns = st.wear.stickers.length;
+    a.setAttribute("aria-label", "Prize counter: " + P.tk(st.tickets) + (ns ? ", wearing " + ns + " sticker" + (ns === 1 ? "" : "s") : "") + (st.tickets ? "" : ". Play any game to win tickets."));
   });
 };
 if (root.document){

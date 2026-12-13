@@ -3,8 +3,8 @@
    the program should show (WANT) and what it really shows (GOT). Each line is a wooden sign over its own garden bed; the
    beds stay put, and on each one a numbered bug crawls from left to right, eating the crops it passes, toward a little
    flag at the end of its bed. The IT Chick walks along the path (tap a line, slide, or press 1–4) to just under the bug of
-   the broken line, then PECK: she hops up and pecks it. Pecking a line that works costs you; if the real bug reaches the
-   flag, it gets away into the garden and you lose an egg.
+   the broken line, then PECK: she hops up and pecks it. Pecking a line that works costs points (and an egg in Time Attack and Endless); if the real bug reaches the
+   flag, it escapes into the garden and you lose an egg.
    The Python is the Python of Making with Code, Unit 8 (data/t2u8.js): print, variables, numbers, text, f-strings, lists,
    if/elif, for and range(), while, functions with return, dictionaries, and the errors those lessons name
    (SyntaxError, NameError, IndentationError, TypeError, KeyError). The HTML and CSS lines come from Units 2 and 3.
@@ -41,7 +41,7 @@ var CORE = (function(){
     {id:"quote", s:1, l:"py", goal:"Say Hi two times.", code:['print("Hi)', 'print("Hi")'], bug:0, fix:'print("Hi")',
       want:["Hi", "Hi"], got:[], err:"SyntaxError", eline:1, clue:"Text needs a \" at both ends.", why:"The quotes don't match: \"Hi needs a closing \" too.", tip:"Both lines should look the same.", k:"quotes"},
     {id:"paren", s:1, l:"py", goal:"Print Cats, then Dogs.", code:['print("Cats"', 'print("Dogs")'], bug:0, fix:'print("Cats")',
-      want:["Cats", "Dogs"], got:[], err:"SyntaxError", eline:1, clue:"Every ( needs a ) to close it.", why:"The ( is never closed. Every ( needs a ) at the end.", tip:"Count the brackets on each line.", k:"quotes"},
+      want:["Cats", "Dogs"], got:[], err:"SyntaxError", eline:1, clue:"Every opening bracket ( needs a closing bracket ).", why:"The opening bracket ( is never closed. Add a ) at the end.", tip:"Count the brackets on each line.", k:"quotes"},
     {id:"twenty", s:1, l:"py", goal:"Show 10, then 20.", code:['print(100)', 'print(20)'], bug:0, fix:'print(10)',
       want:["10", "20"], got:["100", "20"], why:"100 has one 0 too many. The goal is 10.", tip:"Look at the first number.", k:"exact"},
     {id:"green", s:1, l:"py", goal:"Name three colors.", code:['print("red")', 'print("gren")', 'print("blue")'], bug:1, fix:'print("green")',
@@ -53,7 +53,7 @@ var CORE = (function(){
     {id:"bye", s:1, l:"py", goal:"Say Hi, then Bye.", code:['print("Hi")', 'print(Bye")'], bug:1, fix:'print("Bye")',
       want:["Hi", "Bye"], got:[], err:"SyntaxError", eline:2, clue:"Text needs a \" at both ends.", why:"Bye\" needs a quote at the start too: \"Bye\".", tip:"Both lines should look the same.", k:"quotes"},
     {id:"extra", s:1, l:"py", goal:"Ask, then say Yes.", code:['print("Ready?")', 'print("Yes"))'], bug:1, fix:'print("Yes")',
-      want:["Ready?", "Yes"], got:[], err:"SyntaxError", eline:2, clue:"Each ( needs exactly one ).", why:"There's one ) too many at the end.", tip:"Count the brackets on each line.", k:"quotes"},
+      want:["Ready?", "Yes"], got:[], err:"SyntaxError", eline:2, clue:"Each opening bracket ( needs exactly one closing bracket ).", why:"There’s one closing bracket ) too many at the end.", tip:"Count the brackets on each line.", k:"quotes"},
     {id:"prnt", s:1, l:"py", goal:"Say Hi, then Yay.", code:['print("Hi")', 'prnt("Yay")'], bug:1, fix:'print("Yay")',
       want:["Hi", "Yay"], got:["Hi"], err:"NameError", eline:2, clue:"Python's command for showing text is print.", why:"Python has no command called prnt. It's print.", tip:"Hi worked. What's different on the next line?", k:"names"},
     {id:"blu", s:1, l:"css", goal:"Make the heading blue.", code:['h1 {', '  color: blu;', '}'], bug:1, fix:'  color: blue;',
@@ -149,7 +149,7 @@ var CORE = (function(){
   var STAGES = [null,
     {name:"SPOT THE DIFFERENCE", text:"Compare WANT and GOT. One word, number or mark is off."},
     {name:"LOGIC BUGS", text:"Every line looks right, but one does the wrong thing. Read the clue!"},
-    {name:"TRICKY BUGS", text:"Spaces, colons and loops. The clue and the error's line number help."}];
+    {name:"TRICKY BUGS", text:"This stage has bugs in spaces, colons and loops. The clue and the line number in the error message will help."}];
 
   /* what the card shows */
   function wantShow(p){ return p.ws || p.want.join("\n"); }
@@ -203,11 +203,11 @@ var CORE = (function(){
 
   /* "what you learned": one note per topic, with the Making with Code lesson that teaches it */
   var LEARN = {
-    exact: {t:"A program does exactly what it says, letter for letter and number for number. When the output is wrong, compare it with what you want, then find the line that makes it.", l:"t2u8-l1", lt:"Python basics: Meet Python"},
-    quotes:{t:"Text needs a quote at both ends, and every ( needs its ). One missing mark is a SyntaxError, and then nothing runs at all.", l:"t2u8-l10", lt:"Python basics: Errors and tracebacks"},
+    exact: {t:"A program does exactly what it says, letter for letter and number for number. When the output is wrong, compare it with what you want, then find the line that causes the difference.", l:"t2u8-l1", lt:"Python basics: Meet Python"},
+    quotes:{t:"Text needs a quote at both ends, and every opening bracket ( needs a closing bracket ). One missing mark is a SyntaxError, and then nothing runs at all.", l:"t2u8-l10", lt:"Python basics: Errors and tracebacks"},
     names: {t:"A name must match exactly: nmae isn’t name, and prnt isn’t print. When Python can’t find a name, it says NameError.", l:"t2u8-l6", lt:"Python basics: Variables and input"},
     math:  {t:"+ adds, - takes away, * multiplies and / divides (and / always gives a decimal, like 5.0).", l:"t2u8-l2", lt:"Python basics: Numbers and types"},
-    text:  {t:"Text has its own tools: .upper() for capitals, f\"Hi {name}\" to put a value inside text, and str() to join a number to text.", l:"t2u8-l7", lt:"Python basics: Working with text"},
+    text:  {t:"Text has its own tools: .upper() for capitals, f\"Hi {name}\" to put a value inside text, and str() to turn a number into text, so you can join it to other text.", l:"t2u8-l7", lt:"Python basics: Working with text"},
     lists: {t:"Lists count from 0, so days[0] is the first item, and len() tells you how many items there are.", l:"t2u8-l4", lt:"Python basics: Lists and for loops"},
     loops: {t:"Inside a loop, total = total + n adds up; total = n throws the old total away.", l:"t2u8-l4", lt:"Python basics: Lists and for loops"},
     ifs:   {t:"Compare with <, >, <=, >= and ==. One = stores a value; == asks whether two values are equal.", l:"t2u8-l3", lt:"Python basics: Decisions: if, elif and else"},
@@ -215,9 +215,9 @@ var CORE = (function(){
     range: {t:"range(1, 4) gives 1, 2, 3: it stops before the end number. A loop that runs one time too few is an off-by-one error.", l:"t2u8-l9", lt:"Python basics: Repeating: range() and while"},
     func:  {t:"A function runs only when you call it with (), and it gives back a value only with return.", l:"t2u8-l5", lt:"Python basics: Functions and modules"},
     dict:  {t:"Dictionary keys must match exactly, capital letters too, or Python stops with a KeyError.", l:"t2u8-l8", lt:"Python basics: Dictionaries"},
-    html:  {t:"HTML tags come in pairs: <b> opens and </b> closes, and a comment ends with -->. Browsers don’t show HTML errors, so check your page.", l:"t2u2-l1", lt:"HTML: Elements, tags and attributes"},
+    html:  {t:"Most HTML tags come in pairs: <b> opens and </b> closes, and a comment ends with -->. Browsers don’t show HTML errors, so check your page.", l:"t2u2-l1", lt:"HTML: Elements, tags and attributes"},
     img:   {t:"A file name must match exactly: cat.jgp isn’t cat.jpg, so the browser shows a broken image.", l:"t2u2-l8", lt:"HTML: Images"},
-    css:   {t:"A CSS declaration is a real property, a colon, a real value and a semicolon: color: blue;. A typo isn’t an error message; the browser just skips the line.", l:"t2u3-l7", lt:"CSS: Stylesheets, comments and typos"}
+    css:   {t:"A CSS declaration is a real property, a colon, a real value and a semicolon: color: blue;. A typo doesn’t give an error message; the browser just skips the line.", l:"t2u3-l7", lt:"CSS: Stylesheets, comments and typos"}
   };
   return {P: P, DEMO: DEMO, STAGES: STAGES, LEARN: LEARN, wantShow: wantShow, gotShow: gotShow, fixed: fixed, diff: diff, hints: hints, pos: pos,
     standard: standard, endlessPick: endlessPick, stageOf: stageOf, shuffle: shuffle, MAXLEN: 24, MAXSHOW: 20};
@@ -245,9 +245,9 @@ var TUNE = {
    grass about 8 px high shows between two beds; a little closer when 4 lines and a long clue need the room), the path's edge (DL), the chick on the path (CHY), the hint line on the path (BAR).
    The beds take X0..X0+XW; the strip on the right holds the props (the watering can, the tree, the stepping stones). */
 var W = 160, H = 240, CARD = 11, FY0 = 55, PITCH = 33, DL = 200, CY = 206, BAR = 219, X0 = 4, XW = 136, CELL = 6, CHY = 198;
-var MODES = [["normal", "Normal", "No clock. Peck a line that works and the chick gets dizzy while the bugs jump ahead. Hints light up if you wait."],
-  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 eggs: pecking a line that works, or letting a bug get away, costs one. Time left is bonus."],
-  ["endless", "Endless", "Waves keep coming, faster each time. 3 eggs; every 4 clears give one back."]];
+var MODES = [["normal", "Normal", "No game clock. Peck a line that works and the chick gets dizzy while the bugs jump ahead. Hints light up if you wait."],
+  ["timeattack", "Time Attack", "150 seconds for 12 waves. 3 eggs: pecking a line that works, or letting a bug escape, costs one. Any time left gives bonus points."],
+  ["endless", "Endless", "Waves keep coming, faster each time. You have 3 eggs. Each time you clear 4 waves, you win an egg back."]];
 var BOARD = {normal: "bug.normal", timeattack: "bug.timeattack", endless: "bug.endless"};
 var LANG = {py: "PYTHON", html: "HTML", css: "CSS"};
 var RM = R.reduced();
@@ -557,11 +557,31 @@ function nextWave(){
   if (newStage) say("Stage " + st + ": " + CORE.STAGES[st].name.toLowerCase() + ". " + CORE.STAGES[st].text);
   else announce();
 }
-function waveLabel(){ return G.mode === "endless" ? "WAVE " + (G.n + 1) : "WAVE " + G.stage + "-" + (G.n % 4 + 1); }
+function waveLabel(){ return G.mode === "endless" ? "WAVE " + (G.n + 1) : "WAVE " + (G.n % 4 + 1) + " OF 4"; }
+function waveSay(){ return G.mode === "endless" ? "Wave " + (G.n + 1) : "Stage " + G.stage + ", wave " + (G.n % 4 + 1) + " of 4"; }
+/* a line of code for a screen reader: most screen readers skip punctuation, and many bugs are a missing quote, colon or
+   bracket, so every mark is said as a word ("print, open bracket, quote, Hi, quote, close bracket") */
+var SAYMARK = {"(": "open bracket", ")": "close bracket", "[": "open square bracket", "]": "close square bracket", "{": "open curly bracket", "}": "close curly bracket",
+  "\"": "quote", "'": "single quote", ":": "colon", ";": "semicolon", ",": "comma", ".": "dot", "=": "equals", "<": "less than", ">": "greater than",
+  "+": "plus", "*": "star", "/": "slash", "!": "exclamation mark", "?": "question mark", "#": "hash", "_": "underscore", "%": "percent", "°": "degrees"};
+function speakCode(l){
+  var n = lead(l), s = l.slice(n), out = [], word = "";
+  function flush(){ if (word){ out.push(word); word = ""; } }
+  for (var i = 0; i < s.length; i++){ var ch = s[i];
+    if (/[A-Za-z0-9]/.test(ch)){ word += ch; continue; }
+    if (ch === " "){ if (word && /\d$/.test(word) && /[A-Za-z]/.test(s[i + 1] || "")){ flush(); out.push("space"); } else if (word && /[A-Za-z0-9]/.test(s[i + 1] || "")) word += " "; else flush(); continue; }
+    flush();
+    if (ch === "-") out.push(s[i - 1] === " " && s[i + 1] === " " ? "minus" : "dash");
+    else out.push(SAYMARK[ch] || ch);
+  }
+  flush();
+  return (n ? n + " spaces, " : "") + out.join(", ");
+}
 function announce(){
   var p = G.p;
-  say(waveLabel() + ". Goal: " + p.goal + " Want: " + CORE.wantShow(p).replace(/\n/g, ", ") + ". Got: " + CORE.gotShow(p).replace(/\n/g, ", ") + ". " +
-    p.code.map(function(l, i){ return "Line " + (i + 1) + ": " + l.trim(); }).join(". ") + ". Press a line number to peck that line.");
+  say(waveSay() + ". Goal: " + p.goal + " Want: " + CORE.wantShow(p).replace(/\n/g, ", ") + ". Got: " + CORE.gotShow(p).replace(/\n/g, ", ") + ". " +
+    (p.clue ? "Clue: " + p.clue + " " : "") +
+    p.code.map(function(l, i){ return "Line " + (i + 1) + ": " + speakCode(l) + "."; }).join(" ") + " Press a line number to peck that line.");
 }
 /* the crawl lanes: every bug crawls the same distance d (so the real bug is as far from its flag as the others, whatever its
    line), line i's bug starting s px right of line i-1's, so no two bugs are ever within reach of the same peck */
@@ -594,23 +614,23 @@ function hitLine(i){
     G.prog = Math.min(1, G.prog + TUNE.wrongDrop[G.mode]);
     G.away.push({i: i, x: badgeX(i), t: 0});
     R.sfx("wrong"); bubble(i, "MISS", "-" + TUNE.pts.wrong);
-    if (G.mode === "normal"){ G.frozen = TUNE.freeze; toast("Line " + (i + 1) + " works! The chick is dizzy for a moment, and the bugs jump ahead.", 2.4); }
-    else { G.lives--; if (!RM) G.shake = .25; toast("Line " + (i + 1) + " works! You lose an egg.", 2.2); if (G.lives <= 0){ log(false); G.sub = "breach"; G.t = 0; G.lines[G.p.bug].bug = true; G.endAfter = true; } }
+    if (G.mode === "normal"){ G.frozen = TUNE.freeze; toast("Line " + (i + 1) + " has no bug. The chick is dizzy for a moment, and the bugs jump ahead.", 2.4); }
+    else { G.lives--; if (!RM) G.shake = .25; toast("Line " + (i + 1) + " has no bug. You lose an egg.", 2.2); if (G.lives <= 0){ log(false); G.sub = "breach"; G.t = 0; G.lines[G.p.bug].bug = true; G.endAfter = true; } }
   }
 }
 function log(ok){ var p = G.p; G.log.push({id: p.id, goal: p.goal, l: p.l, k: p.k, ok: ok, wrong: G.wrongW, stage: G.stage, why: p.why, bad: p.code[p.bug], fix: p.fix, line: p.bug + 1}); }
-/* the real bug reached the flag at the end of its bed: it runs off into the garden, and an egg is lost */
+/* the real bug reached the flag at the end of its bed: it escapes into the garden, and an egg is lost */
 function breach(){
   G.breaches++; G.lives--; G.streak = 0; G.lines[G.p.bug].bug = true; log(false); R.sfx("lose"); if (!RM) G.shake = .35;
   G.sub = "breach"; G.t = 0; G.bullet.on = false; G.esc = {i: G.p.bug, x: badgeX(G.p.bug)};
-  toast("It got away! The bug was line " + (G.p.bug + 1) + ". " + G.p.why, TUNE.breachSecs);
+  toast("The bug escaped! It was on line " + (G.p.bug + 1) + ". " + G.p.why, TUNE.breachSecs);
   if (G.lives <= 0) G.endAfter = true;
 }
 function over(label){
   if (G.sub === "end") return;
-  if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = 10 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 128, "TIME +" + tb, P.teal); G.timeBonus = tb; }
+  if (G.mode === "timeattack" && label === "ALL CLEAR!" && G.clock > 0){ var tb = 10 * Math.ceil(G.clock); G.score += tb; popup(W / 2, 128, "TIME BONUS +" + tb, P.teal); G.timeBonus = tb; }
   G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); R.session.off(); R.sfx(label === "ALL CLEAR!" ? "clear" : "lose");
-  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time's up." : "All waves clear!");
+  say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All waves clear!");
 }
 
 /* ---------- one fixed step (1/120 s) ---------- */
@@ -698,7 +718,7 @@ function demoStep(dt){
 function endDemo(){ if (state !== "demo") return; cfg().seen = true; ICA.save(); demo = null; var t = afterDemo; afterDemo = null; if (t) t(); else toTitle(); }
 function demoCaption(){
   var t = demo.t;
-  return t < 5.5 ? ["1. READ THE CARD", "WANT: what it should show. GOT: what it shows. ▪ = new line."] :
+  return t < 5.5 ? ["1. READ THE CARD", "WANT: what it should show. GOT: what it shows. The ▪ mark shows a new line."] :
     t < 9.6 ? ["2. FIND THE LINE", "Mgui in GOT comes from line 2. Tap that line."] :
     t < 12.6 ? ["3. PECK!", "The chick hops there and pecks the beetle. Bug fixed!"] :
     ["YOUR TURN!", "Peck the bug before it eats its way to the end of the bed!"];
@@ -737,7 +757,7 @@ function draw(now){
   if (G.sub === "stage") stageCard();
   else if (G.sub === "intro") big(waveLabel(), P.cream, LANG[G.p.l], DL + 2);
   else if (G.sub === "clear") big(G.wrongW ? "BUG FIXED!" : "BUG SQUASHED!", P.gold, "", DL + 4);
-  else if (G.sub === "breach") big(G.endAfter && G.lives <= 0 ? "OUT OF EGGS" : "IT GOT AWAY!", P.pink, "", DL + 4);
+  else if (G.sub === "breach") big(G.endAfter && G.lives <= 0 ? "OUT OF EGGS" : "BUG ESCAPED!", P.pink, "", DL + 4);
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 150);
   if (paused){ g.fillStyle = "rgba(34,20,14,.85)"; g.fillRect(-2, -2, W + 4, H + 4); }
   g.restore();
@@ -895,8 +915,8 @@ function bottomBar(){
   if (state === "demo"){ return; }
   var lines, tipOn = G.sub === "live" && G.tip;
   if (tipOn) lines = wrap("TIP: " + G.p.tip, 150).slice(0, 2);
-  else if (G.sub === "live" && G.n === 0 && G.mode === "normal" && G.t < 10) lines = [R.coarse() ? "TAP A LINE TO HOP THERE" : "CLICK A LINE OR PRESS 1-" + G.lines.length, "PECK IT BEFORE THE FLAG!"];
-  else lines = ["STAGE " + G.stage + " - " + CORE.STAGES[G.stage].name];
+  else if (G.sub === "live" && G.n === 0 && G.mode === "normal" && G.t < 10) lines = [R.coarse() ? "Tap a line to hop there." : "Click a line, or press 1–" + G.lines.length + ".", "Peck the bug before it escapes!"];
+  else lines = ["STAGE " + G.stage + ": " + CORE.STAGES[G.stage].name];
   var y0 = lines.length > 1 ? BAR + 2 : BAR + 7;
   lines.forEach(function(l, k){ txt(l, W / 2, y0 + k * 10, tipOn ? BROWN : INK, {align: "center"}); });
 }
@@ -947,7 +967,7 @@ function drawTitle(now){
   txt("One line is broken.", W / 2, 141, INK, {align: "center"});
   txt("Hop there and peck it!", W / 2, 151, BROWN, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 26, 196);
-  var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("BEST " + AFX.num(b), W / 2, 210, RED, {align: "center"});
+  var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("YOUR BEST " + AFX.num(b), W / 2 + 14, 210, RED, {align: "center"});   /* right of Mugi (x 26-46) */
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, INK, {align: "center"});
 }
 /* two butterflies on the title */
@@ -966,17 +986,17 @@ function setPaused(b){
   if (mn){ mn.innerHTML = b ? menuHTML() : ""; mn.hidden = !b; }
   setFire(!b);
   if (b){ R.sfx("pause"); AFX.musicStop(); R.session.off(); inp.left = inp.right = false; say("Paused."); var rb = document.getElementById("resume"); if (rb) rb.focus({preventScroll: true}); }
-  else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Playing."); cv.focus({preventScroll: true}); }
+  else { inp.take(); R.session.on(); AFX.musicStart(song()); say("Game resumed."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? '<b>Tap a line</b>: the chick hops there and pecks its beetle. Read first, because pecking a line that works costs you.' :
-    'Click a line, or press <kbd>1</kbd>–<kbd>4</kbd>: the chick hops there and pecks its beetle. You can also walk with the mouse or <kbd>←</kbd> <kbd>→</kbd> and press <kbd>Space</kbd> to peck.') + ' <kbd>P</kbd> pauses.</p>';
+  return '<p class="rg-keys">' + (R.coarse() ? '<b>Tap a line</b>: the chick hops there and pecks its beetle. Read first, because pecking a line that works costs points (and an egg in Time Attack and Endless).' :
+    'Click a line, or press <kbd>1</kbd>–<kbd>4</kbd>: the chick hops there and pecks its beetle. You can also walk with the mouse or the <kbd><span aria-hidden="true">←</span><span class="sr-only">left arrow</span></kbd> <kbd><span aria-hidden="true">→</span><span class="sr-only">right arrow</span></kbd> keys and press <kbd>Space</kbd> to peck.') + ' <kbd>P</kbd> pauses.</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
-    '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
+    '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the bug on the one line that makes GOT wrong, before it eats its way to the end of the bed.</p>' +
-    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap or click on a line (its sign, bed or beetle) sends the chick under it and
    she pecks at once. Space (or a click off the lines, with a mouse) pecks where she stands. */
@@ -1015,8 +1035,8 @@ function panelTitle(){
   document.getElementById("panel").innerHTML =
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-bmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
-    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
-    '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
+    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its bug</b>. The bugs crawl along their beds, eating the crops: peck the bug before it eats its way to the end of the bed! No coding needed: just compare carefully!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
@@ -1038,7 +1058,7 @@ function results(){
   var grade = AFX.grade(G.clears, waves + G.wrongs, 6);
   AFX.sfx(isBest ? "best" : G.wrongs === 0 && G.breaches === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = first ? "First score saved! Play again to beat it." : isBest ? "New best! You’ve got a real eye for bugs." : grade === "S" ? "Every bug on the first peck. That’s how real debugging feels!" :
+  var line = first ? "First score saved! Play again to beat it." : isBest ? "New best! You’ve got a real eye for bugs." : grade === "S" ? "Every bug on the first peck. You debug like a pro!" :
     grade === "A" ? "Sharp eyes! You read the output like a pro." : grade === "B" ? "Nice hunting. The notes above explain the tricky ones." : "Good practice. Compare WANT and GOT slowly, then try again.";
   /* notes: topics you slipped on first, then the rest in the order played; one note per lesson, three at most */
   var order = [], seen = {};
@@ -1047,10 +1067,10 @@ function results(){
   order.forEach(function(k){ var L = CORE.LEARN[k]; if (idx[L.l] == null){ idx[L.l] = byL.length; byL.push({l: L.l, lt: L.lt, t: [L.t]}); } else byL[idx[L.l]].t.push(L.t); });
   var notes = byL.slice(0, 3).map(function(L){ return '<li>' + esc(L.t.join(" ")) + ' <a href="../quests/index.html#' + L.l + '">' + esc(L.lt) + '</a></li>'; }).join("");
   var rows = G.log.map(function(x){
-    var res = x.ok ? '<span class="ok">' + (x.wrong ? "✓ " + (x.wrong + 1) + " pecks" : "✓ 1st peck") + '</span>' : '<span class="no">✗ got away</span>';
+    var res = x.ok ? '<span class="ok"><span aria-hidden="true">✓ </span>' + (x.wrong ? (x.wrong + 1) + " pecks" : "1st peck") + '</span>' : '<span class="no"><span aria-hidden="true">✗ </span>escaped</span>';
     return '<div class="rg-rule"><span class="sw bh-lang" aria-label="' + LANG[x.l] + '">' + (x.l === "py" ? "PY" : x.l.toUpperCase()) + '</span><span>' + esc(x.goal) +
-      '<span class="bh-fix"><span><b aria-hidden="true">✗</b> <s>' + codeHTML(x.bad) + '</s></span><span><b aria-hidden="true">✓</b> ' + codeHTML(x.fix) +
-      (x.bad.trim() === x.fix.trim() ? ' <em>' + (x.fix.length > x.bad.length ? "→ indent this line" : "← move this line left") + '</em>' : '') + '</span></span></span>' + res + '</div>'; }).join("");
+      '<span class="bh-fix"><span><b aria-hidden="true">✗</b> <span class="sr-only">Broken line: </span><s>' + codeHTML(x.bad) + '</s></span><span><b aria-hidden="true">✓</b> <span class="sr-only">Fixed line: </span>' + codeHTML(x.fix) +
+      (x.bad.trim() === x.fix.trim() ? ' <em>' + (x.fix.length > x.bad.length ? '<span aria-hidden="true">→ </span>move this line right (indent)' : '<span aria-hidden="true">← </span>move this line left') + '</em>' : '') + '</span></span></span>' + res + '</div>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>BUG HUNT · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
@@ -1060,18 +1080,18 @@ function results(){
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">BUG HUNT · ' + esc(label) + '</h2>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
-    '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
+    '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.clears + ' of ' + waves + ' bugs fixed · accuracy ' + acc + '%' + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules"><h3>YOUR WAVES</h3>' + rows + '</div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' + board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. Score " + G.score + ". You fixed " + G.clears + " of " + waves + " bugs. Accuracy " + acc + " percent.");
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});
   window.scrollTo(0, 0);
 }
 /* code on the results: leading spaces shown as dots, as in the game, so an indentation fix is visible */
-function codeHTML(l){ var n = 0; while (l[n] === " ") n++; return (n ? '<i class="bh-ind" aria-label="' + n + ' spaces">' + new Array(n + 1).join("·") + '</i>' : '') + esc(l.slice(n)); }
+function codeHTML(l){ var n = 0; while (l[n] === " ") n++; return (n ? '<i class="bh-ind" aria-hidden="true">' + new Array(n + 1).join("·") + '</i><span class="sr-only">' + n + ' spaces, </span>' : '') + esc(l.slice(n)); }
 function confirmQuit(then){
   if (state !== "play" || !G || G.sub === "end"){ then(); return; }
   setPaused(true);

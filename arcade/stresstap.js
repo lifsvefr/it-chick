@@ -9,9 +9,9 @@
    A standard game is 3 stages of 6 words (about 2 minutes):
      Stage 1 two beats (noun / verb pairs, two-syllable words, compound nouns), Stage 2 endings (-tion, -ic, -ical,
      -cian, strong endings like -eer), Stage 3 long words (-ity, -ian, -ogy and -graphy, word families).
-   Modes (arcade.modes.stress): Normal (default: no timing, no hearts; the chick hops the beats again and again until
-   you tap a crate), Time Attack (on the beat; 90 seconds on the clock for 18 words, 3 hearts; time left is bonus),
-   Endless (on the beat, faster every word; 3 hearts; 5 on-beat answers in a row give one back).
+   Modes (arcade.modes.stress): Normal (default: no timing, no eggs to lose; the chick hops the beats again and again until
+   you tap a crate), Time Attack (on the beat; 90 seconds on the clock for 18 words, 3 eggs; time left is bonus),
+   Endless (on the beat, faster every word; 3 eggs; 5 on-beat answers in a row give one back).
    Boards: arcade.boards["stress.<mode>"]. Tuning: TUNE below. Test: tools/check_stress.py. */
 (function(root){
 "use strict";
@@ -25,9 +25,9 @@ var CORE = (function(){
   WORDS.forEach(function(w){ BY[w.id] = w; });
   PATS.forEach(function(p){ PAT[p.id] = p; });
   var STAGES = [null,
-    {name: "TWO BEATS", pats: ["nv", "two", "cmp"], text: "Nouns are strong on the 1st beat, verbs on the 2nd. Compound nouns: the 1st word."},
-    {name: "ENDINGS", pats: ["tion", "ic", "ical", "cian", "end"], text: "Endings point to the stress: inforMAtion, fanTAStic. Some take it: engiNEER."},
-    {name: "LONG WORDS", pats: ["ity", "ian", "ogy", "fam"], text: "-ity, -ogy, -graphy: count back 3 beats from the end. In families the stress can jump."}];
+    {name: "TWO SYLLABLES", pats: ["nv", "two", "cmp"], text: "Most two-syllable nouns stress the 1st syllable, and most verbs stress the 2nd. Compound nouns stress the 1st word."},
+    {name: "ENDINGS", pats: ["tion", "ic", "ical", "cian", "end"], text: "Endings point to the stress: inforMAtion, fanTAStic. Some endings take the stress themselves: engiNEER."},
+    {name: "LONG WORDS", pats: ["ity", "ian", "ogy", "fam"], text: "-ity, -ogy, -graphy: the stress is on the 3rd syllable from the end: phoTOGraphy. In word families, the stress can jump."}];
   var PER_STAGE = 6;
   /* the rule: how many syllables from the end the stress falls for each ending */
   var FROM_END = {tion: 2, sion: 2, ic: 2, cian: 2, cial: 2, tial: 2, ical: 3, ity: 3, ian: 3, logy: 3, graphy: 3, grapher: 3, cracy: 3, meter: 3, ee: 1, eer: 1, ese: 1, ique: 1, oo: 1, oon: 1};
@@ -104,16 +104,16 @@ var TUNE = {
   endlessFaster: .012, endlessMin: .42,                        /* Endless: each word a little faster, never under .42 s a beat */
   countIn: 4, normalCount: 2, normalGap: 3,                    /* beats before the first syllable; Normal loops the hop with a short rest */
   perfect: .09, good: .18,                                     /* seconds either side of the beat */
-  lives: 3, maxLives: 5, heal: 5,                              /* Time Attack and Endless; Endless: 5 on-beat answers in a row give a heart back */
+  lives: 3, maxLives: 5, heal: 5,                              /* eggs (the lives), Time Attack and Endless; Endless: 5 on-beat answers in a row give an egg back */
   clock: 90,                                                   /* Time Attack: seconds of beat time for the 18 words (the clock stops between words) */
   lateGrace: .3,                                               /* no tap this long after the last beat's window = a miss */
   okSecs: 1.15, wrongSecs: 2.9, stageSecs: 3.6, readySecs: 1.6, endSecs: 1.8,
   pts: {right: 100, perfect: 300, good: 200, ok: 80, streak: 25}
 };
 var W = 160, H = 240, HUD = 11, CY = 13, CH = 44, WY = 66, DOTY = 92, BY = 152, BH = 26, X0 = 4, XW = 152, GAP = 3, JY = 192, BAR = 219;
-var MODES = [["normal", "Normal", "No timing, no hearts. The chick hops the beats until you tap the strong crate."],
-  ["timeattack", "Time Attack", "Tap on the beat: 18 words, 90 seconds on the clock, 3 hearts. A wrong crate costs a heart. Time left is bonus."],
-  ["endless", "Endless", "On the beat, faster every word. 3 hearts; 5 on-beat answers in a row give one back."]];
+var MODES = [["normal", "Normal", "No timing, and no eggs to lose. The chick hops from crate to crate until you tap the strong one."],
+  ["timeattack", "Time Attack", "Tap on the beat: 18 words, 90 seconds on the clock. You have 3 eggs, and a wrong crate costs one. Any time left gives bonus points."],
+  ["endless", "Endless", "Tap on the beat. The words get faster each time. You have 3 eggs; 5 on-beat answers in a row win an egg back."]];
 var BOARD = {normal: "stress.normal", timeattack: "stress.timeattack", endless: "stress.endless"};
 var RM = R.reduced();
 
@@ -128,6 +128,20 @@ function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function mugiTop(key){ return (AFX.MUGI && AFX.MUGI[key]) || 99999; }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
+/* stress for a screen reader: many screen readers ignore capitals, so "reCORD" is said in words */
+var STRESSY = /([A-Za-z]*?)([A-Z]{2,})([a-z]*)/g;
+function isStressy(m, a, c){ return /[a-z]/.test(a + c) && !/[A-Z]/.test(a); }
+function srText(t){ return String(t).replace(STRESSY, function(m, a, b, c){ return isStressy(m, a, c) ? m.toLowerCase() + " (stress on " + b.toLowerCase() + ")" : m; }); }
+function srHTML(t){ var out = "", last = 0; String(t).replace(STRESSY, function(m, a, b, c, at){ if (!isStressy(m, a, c)) return m;
+    out += esc(t.slice(last, at)) + '<span aria-hidden="true">' + esc(m) + '</span><span class="sr-only">' + esc(m.toLowerCase() + " (stress on " + b.toLowerCase() + ")") + '</span>'; last = at + m.length; return m; });
+  return out + esc(String(t).slice(last)); }
+/* "re-CORD: the stress is on cord" */
+/* a stressed word in HTML: the strong part bold and in capitals for the eye, the stress in words for a screen reader.
+   srB("re", "cord", 1) = re<b>CORD</b>; srB("infor", "ma", "tion", 1): the part at index st is strong */
+function srB(){ var parts = [].slice.call(arguments, 0, -1), st = arguments[arguments.length - 1];
+  return '<span aria-hidden="true">' + parts.map(function(p, i){ return i === st ? "<b>" + esc(p.toUpperCase()) + "</b>" : esc(p); }).join("") + '</span><span class="sr-only">' +
+    esc(parts.join("") + " (stress on " + parts[st] + ")") + '</span>'; }
+function stressSay(w){ return CORE.marked(w, "-") + ": the stress is on " + w.syl[w.st].toLowerCase(); }
 function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
 function meas(s, sc){ return R.measure(s, sc || 1); }
 function wrap(s, w){ return R.wrap(s, w, 1); }
@@ -163,6 +177,8 @@ function warmVoice(){ if (!SPEECH || !voiceOn()) return; try { var u = new root.
 /* ---------- sprites and the farm ---------- */
 function sprites(){
   var cp = R.sprites(); SP.chick = cp.chick; SP.step = cp.step; SP.happy = cp.happy; SP.wings = cp.wings; SP.bonk = cp.bonk; SP.mugi = cp.mugi;
+  /* the lives are eggs (Bug Hunt's egg) */
+  var EGG = ["..X..", ".XXX.", "XXXXX", "XXXXX", "XXXXX", ".XXX."]; SP.egg = R.sprite(EGG, {X: "#fff6e0"}); SP.egg0 = R.sprite(EGG, {X: "#6e4630"});
   var c = document.createElement("canvas"); c.width = W; c.height = H; var q = c.getContext("2d");
   q.fillStyle = P.night; q.fillRect(0, 0, W, H); q.fillStyle = P.dot;
   for (var y = 3; y < H; y += 9) for (var x = 3 + ((y / 9) % 2) * 5; x < W; x += 10) q.fillRect(x, y, 1, 1);
@@ -193,7 +209,8 @@ function newGame(mode, plan){
     log: [], toast: null, toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0, mood: null, moodT: 0};
   say("Get ready!");
 }
-function wordLabel(){ return G.plan ? "WORD " + (G.k + 1) + "/" + G.plan.length : "WORD " + (G.k + 1); }
+function wordLabel(){ return G.plan ? "WORD " + (G.k + 1) + " OF " + G.plan.length : "WORD " + (G.k + 1); }
+function wordSay(){ return G.plan ? "Word " + (G.k + 1) + " of " + G.plan.length : "Word " + (G.k + 1); }
 function nextWord(){
   G.k++;
   if (G.plan && G.k >= G.plan.length) return over("ALL CLEAR!");
@@ -202,7 +219,7 @@ function nextWord(){
   G.recent.unshift(e.w.id); G.recent = G.recent.slice(0, 40);
   var newStage = e.stage !== G.stage && (G.mode !== "endless" || G.k < 22);
   G.stage = e.stage; G.next = e.w;
-  if (newStage){ G.sub = "stage"; G.t = 0; var S = CORE.STAGES[G.stage]; say("Stage " + G.stage + ": " + S.name.toLowerCase() + ". " + S.text); return; }
+  if (newStage){ G.sub = "stage"; G.t = 0; var S = CORE.STAGES[G.stage]; say("Stage " + G.stage + ": " + S.name.toLowerCase() + ". " + srText(S.text)); return; }
   startWord();
 }
 function spbNow(){ return G.mode === "endless" ? Math.max(TUNE.endlessMin, TUNE.spb.endless - TUNE.endlessFaster * G.k) : TUNE.spb[G.mode] || .6; }
@@ -211,7 +228,7 @@ function startWord(){
   var was = G.spb; G.spb = spbNow();
   if (G.mode === "endless" && G.k > 0 && G.k % 5 === 0 && G.spb < was) popup(W / 2, JY - 4, "SPEED UP!", P.orange);
   setPads(); litPad = -2;
-  say(wordLabel() + ". " + w.w + ", " + CORE.POS[w.pos] + ": " + w.g + ". " + w.syl.length + " syllables: " + w.syl.join(", ") + ". " +
+  say(wordSay() + ". " + w.w + ", " + CORE.POS[w.pos] + ": " + w.g + ". " + w.syl.length + " syllables: " + w.syl.join(", ") + ". " +
     (rhythm() ? "Tap when the chick lands on the strong one, or press its number." : "Press the number of the strong syllable."));
 }
 function countIn(){ return G.mode === "normal" ? TUNE.normalCount : TUNE.countIn; }
@@ -225,7 +242,7 @@ function beatTime(i){ return (countIn() + i) * G.spb; }
 function crateX(i, n){ var cw = (XW - GAP * (n - 1)) / n; return X0 + i * (cw + GAP); }
 function crateW(n){ return (XW - GAP * (n - 1)) / n; }
 function crateAt(x){ var n = G.cur.syl.length; for (var i = 0; i < n; i++){ var a = crateX(i, n); if (x < a + crateW(n) + GAP / 2) return i; } return n - 1; }
-function toast(t, secs){ G.toast = t; G.toastT = secs || 2.6; say(t); }
+function toast(t, secs, spoken){ G.toast = t; G.toastT = secs || 2.6; say(spoken || t); }
 
 /* a tap: b = a crate (0..n-1), or -1 = "the crate the chick is on" (Space, or a tap that isn't on a crate) */
 function tap(b){
@@ -250,17 +267,17 @@ function judge(b, kind, d){
     var base = kind === "right" ? TUNE.pts.right : TUNE.pts[kind], pts = base + TUNE.pts.streak * Math.min(6, G.streak - 1);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .04 * G.k));
     G.score += pts; if (kind !== "right") G[kind]++;
-    if (kind === "perfect" || kind === "good"){ G.run++; if (G.mode === "endless" && G.run >= TUNE.heal){ G.run = 0; if (G.lives < TUNE.maxLives){ G.lives++; popup(W - 18, 16, "+1 ♥", P.pink); } } }
+    if (kind === "perfect" || kind === "good"){ G.run++; if (G.mode === "endless" && G.run >= TUNE.heal){ G.run = 0; if (G.lives < TUNE.maxLives){ G.lives++; popup(W - 18, 16, "+1 EGG", P.cream); } } }
     else G.run = 0;
     R.sfx("pop", Math.min(10, G.streak - 1)); if (kind === "perfect" || kind === "right") chime();
     burst(cx, BY, kind === "perfect" ? 18 : 10); popup(cx, BY - 34, "+" + pts, P.gold);
     G.mood = kind === "perfect" || kind === "right" ? "wings" : "happy"; G.moodT = .8;
-    var tag = kind === "perfect" ? "Perfect!" : kind === "good" ? "Good!" : kind === "ok" ? "Right crate, " + (d < 0 ? "early." : "late.") : "Right!";
-    say(tag + " " + w.w + ".");
+    var tag = kind === "perfect" ? "Perfect!" : kind === "good" ? "Good!" : kind === "ok" ? "Right crate, but too " + (d < 0 ? "early." : "late.") : "Right!";
+    say(tag + " " + stressSay(w) + ".");
   } else {
     G.misses++; G.streak = 0; G.run = 0; R.sfx("wrong"); if (!RM) G.shake = .25; G.mood = "bonk"; G.moodT = 1.2;
     var rule = CORE.PAT[w.pat].rule;
-    toast(CORE.marked(w, "") + " (" + CORE.POS[w.pos] + "). " + rule, TUNE.wrongSecs);
+    toast(CORE.marked(w, "") + " (" + CORE.POS[w.pos] + "). " + rule, TUNE.wrongSecs, "Not this one. " + stressSay(w) + ", the " + CORE.POS[w.pos] + ". " + srText(rule));
     if (G.mode === "timeattack" || G.mode === "endless"){ G.lives--; if (G.lives <= 0) G.endAfter = true; }
   }
   speak(w); markPads();
@@ -332,7 +349,7 @@ function demoCaption(){
   var t = demo.t;
   return t < 3.2 ? ["1. READ THE WORD", "Noun or verb? The card tells you. Here: a VERB."] :
     t < 6.6 ? ["2. FEEL THE BEAT", "1 2 3 4, then the chick hops one syllable a beat."] :
-    t < 10 ? ["3. TAP THE STRONG ONE!", "Verbs like this are strong on beat 2: to reCORD."] :
+    t < 10 ? ["3. TAP THE STRONG ONE!", "Verbs like this are strong on syllable 2: to reCORD."] :
     ["YOUR TURN!", "Normal mode has no timing: just tap the strong crate."];
 }
 
@@ -349,7 +366,7 @@ function draw(now){
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   judgeLine(); bottomBar();
-  if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS · ON THE BEAT" : G.mode === "endless" ? "ENDLESS · ON THE BEAT" : "18 WORDS · NO TIMING", 96);
+  if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS, ON THE BEAT" : G.mode === "endless" ? "ENDLESS, ON THE BEAT" : "18 WORDS, NO TIMING", 96);
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 100);
   if (state === "demo") demoOverlay();
@@ -362,8 +379,9 @@ function hud(){
   txt(pad6(G.score), 4, 2, P.gold);
   if (G.mode === "timeattack"){ var s = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(s / 60) + ":" + (s % 60 < 10 ? "0" : "") + s % 60, W / 2 + 6, 2, s <= 10 ? P.orange : P.cream, {align: "center"}); }
   else if (state !== "demo" && G.k >= 0) txt(wordLabel(), W / 2 + 6, 2, P.cream, {align: "center"});
-  if (G.mode === "timeattack" || G.mode === "endless"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) txt("♥", W - 4 - (max - i) * 7, 2, i < G.lives ? P.pink : P.dot); }
-  else if (G.streak > 1) txt("x" + G.streak, W - 4, 2, P.teal, {align: "right"});
+  /* lives are eggs (as in Bug Hunt) */
+  if (G.mode === "timeattack" || G.mode === "endless"){ var max = Math.max(TUNE.lives, G.lives); for (var i = 0; i < max; i++) g.drawImage(i < G.lives ? SP.egg : SP.egg0, W - 3 - (max - i) * 7, 3); }
+  else if (G.streak > 1) txt("×" + G.streak, W - 4, 2, P.teal, {align: "right"});
 }
 /* the card: noun / verb / adjective and the meaning, or Mugi's tip after a slip */
 function card(){
@@ -377,11 +395,11 @@ function card(){
   }
   g.fillStyle = P.ink; g.fillRect(3, y, W - 6, CH); g.fillStyle = P.paper; g.fillRect(4, y + 1, W - 8, CH - 2);
   var w = G.cur || G.next;
-  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("BEAT HOP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong beat!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
+  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("BEAT HOP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong syllable!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
   var pos = CORE.POS[w.pos].toUpperCase(), pw = meas(pos) + 6;
   g.fillStyle = w.pos === "v" ? P.teal : w.pos === "adj" ? P.pink : P.gold; g.fillRect(6, y + 4, pw, 11);
   txt(pos, 9, y + 6, P.ink);
-  txt(w.syl.length + " BEATS", W - 8, y + 6, P.stone2, {align: "right"});
+  txt(w.syl.length + " SYLLABLES", W - 8, y + 6, P.stone2, {align: "right"});
   var gl = wrap(w.g, 148).slice(0, 2);
   gl.forEach(function(l, k){ txt(l, 6, y + 20 + k * 10, P.ink); });
 }
@@ -447,13 +465,13 @@ function judgeLine(){
     var J = G.judge, t = {perfect: "PERFECT!", good: "GOOD!", ok: "OK", right: "RIGHT!", miss: J.b < 0 ? "NO TAP" : "MISS"}[J.kind];
     var col = {perfect: P.gold, good: P.teal, ok: P.cream, right: P.gold, miss: P.pink}[J.kind];
     R.text(g, t, W / 2, JY + 2, col, {align: "center", scale: 2, shadow: P.ink});
-    if (J.kind === "ok") txt("RIGHT CRATE, " + (J.d < 0 ? "EARLY" : "LATE"), W / 2, JY + 20, P.stone3, {align: "center"});
+    if (J.kind === "ok") txt("RIGHT CRATE, TOO " + (J.d < 0 ? "EARLY" : "LATE"), W / 2, JY + 20, P.stone3, {align: "center"});
     return;
   }
   if (G.sub === "word" && !(state === "demo")){
     var blink = RM || Math.floor(G.t * 2) % 2 === 0;
     if (G.mode === "normal" && blink) txt("TAP THE STRONG CRATE", W / 2, JY + 6, P.gold, {align: "center"});
-    if (rhythm() && G.bt / G.spb < countIn()) txt("GET THE BEAT...", W / 2, JY + 6, P.stone3, {align: "center"});
+    if (rhythm() && G.bt / G.spb < countIn()) txt("GET THE BEAT…", W / 2, JY + 6, P.stone3, {align: "center"});
   }
 }
 function bottomBar(){
@@ -462,9 +480,9 @@ function bottomBar(){
   var t1 = "", t2 = "";
   if (G.sub === "word"){
     if (rhythm()){ t1 = "Tap as the chick lands"; t2 = "on the STRONG syllable."; }
-    else { t1 = "Which syllable is strong?"; t2 = R.coarse() ? "Tap its crate." : "Click it or press 1-" + G.cur.syl.length + "."; }
+    else { t1 = "Which syllable is strong?"; t2 = R.coarse() ? "Tap its crate." : "Click it or press 1–" + G.cur.syl.length + "."; }
   } else if (G.sub === "result" && G.cur){ t1 = CORE.PAT[G.cur.pat].name.toUpperCase(); t2 = G.k + 1 < (G.plan ? G.plan.length : 1e9) ? "Tap for the next word" : ""; if (G.judge.ok && G.t < .3) t2 = ""; }
-  else if (G.stage){ t1 = "STAGE " + G.stage + " · " + CORE.STAGES[G.stage].name; }
+  else if (G.stage){ t1 = "STAGE " + G.stage + ": " + CORE.STAGES[G.stage].name; }
   txt(t1, W / 2, BAR + 3, P.stone3, {align: "center"}); txt(t2, W / 2, BAR + 12, P.stone3, {align: "center"});
 }
 function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, y - 4, W, sub ? 34 : 22); var sc = meas(t, 2) > W - 10 ? 1 : 2; R.text(g, t, W / 2, y, col, {align: "center", scale: sc, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 18, P.cream, {align: "center", shadow: P.ink}); }
@@ -491,7 +509,7 @@ function drawTitle(now){
   var t = title.t;
   R.text(g, "BEAT", W / 2, 14, P.cream, {align: "center", scale: 3, shadow: P.ink});
   R.text(g, "HOP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
-  txt("Find the strong beat!", W / 2, 70, P.stone3, {align: "center"});
+  txt("Find the strong syllable!", W / 2, 70, P.stone3, {align: "center"});
   var syl = ["pho", "tog", "ra", "pher"], n = 4, cw = crateW(n), spb = .5, L = 8, b = RM ? 1 : (t / spb) % L - 2;
   for (var i = 0; i < n; i++){ var x = Math.round(crateX(i, n)), cwi = Math.round(crateX(i, n) + cw) - x, on = i === 1 && b >= .9 && b < 2.4, y = BY - (on ? 3 : 0);
     g.fillStyle = on ? P.gold2 : P.ink; g.fillRect(x, y, cwi, BH + (on ? 3 : 0)); g.fillStyle = on ? P.gold : P.wood; g.fillRect(x + 1, y + 1, cwi - 2, BH - 2 + (on ? 3 : 0));
@@ -503,7 +521,7 @@ function drawTitle(now){
   if (b >= .9 && b < 2) R.text(g, "phoTOGrapher", W / 2, 96, P.gold, {align: "center", scale: meas("phoTOGrapher", 2) <= W - 6 ? 2 : 1, shadow: P.ink});
   else R.text(g, "photographer", W / 2, 96, P.cream, {align: "center", scale: 2, shadow: P.ink});
   if (SP.mugi) g.drawImage(SP.mugi, 8, 190);
-  var best = AFX.top(store(), BOARD[modeOf()]); if (best != null) txt("BEST " + AFX.num(best), W / 2, 196, P.pink, {align: "center"});
+  var best = AFX.top(store(), BOARD[modeOf()]); if (best != null) txt("YOUR BEST " + AFX.num(best), W / 2, 196, P.pink, {align: "center"});
   if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, P.gold, {align: "center", shadow: P.ink});
 }
 
@@ -547,20 +565,20 @@ function setPaused(b){
   else {
     /* a word in the middle of its beat starts its count-in again, so nobody loses a beat to the pause */
     if (G && G.sub === "word" && rhythm()){ G.bt = 0; G.beat = -1; }
-    R.session.on(); AFX.musicStart(song()); AFX.duckMusic(DUCK); say("Playing."); cv.focus({preventScroll: true});
+    R.session.on(); AFX.musicStart(song()); AFX.duckMusic(DUCK); say("Game resumed."); cv.focus({preventScroll: true});
   }
 }
-function voiceOpt(id){ return canSpeak() ? '<label><input type="checkbox" id="' + id + '"' + (voiceOn() ? " checked" : "") + '> Say each word (US voice)</label>' : '<span class="rg-hint">This browser has no voice for the words.</span>'; }
+function voiceOpt(id){ return canSpeak() ? '<label><input type="checkbox" id="' + id + '"' + (voiceOn() ? " checked" : "") + '> Say each word (US voice)</label>' : '<span class="rg-hint">This browser can’t read the words aloud.</span>'; }
 function howHTML(){
   return '<p class="rg-keys">' + (R.coarse() ? 'Tap a crate on the screen, or one of the <b>big pads under it</b>. In Time Attack and Endless, tap as the chick lands on the strong syllable.' :
-    'Click a crate or press its number <kbd>1</kbd>–<kbd>5</kbd>. On the beat, <kbd>Space</kbd> taps the crate the chick is on. <kbd>←</kbd> <kbd>→</kbd> pick a crate in Normal. <kbd>P</kbd> pauses.') + '</p>';
+    'Click a crate or press its number <kbd>1</kbd>–<kbd>5</kbd>. In Time Attack and Endless, <kbd>Space</kbd> taps the crate the chick is on. In Normal, the <kbd><span aria-hidden="true">←</span><span class="sr-only">left arrow</span></kbd> <kbd><span aria-hidden="true">→</span><span class="sr-only">right arrow</span></kbd> keys pick a crate. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
-    '<button class="btn primary" id="resume">▶ Resume</button>' + howHTML() +
-    '<p class="rg-keys">Every word has <b>one strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (<b>RE</b>cord), verbs second (re<b>CORD</b>). Tap first, then hear the word. Endings help: infor<b>MA</b>tion, fan<b>TAS</b>tic, a<b>BIL</b>ity.</p>' +
+    '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
+    '<p class="rg-keys">Every word with two or more syllables has <b>one main strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (' + srB('re', 'cord', 0) + '), verbs second (' + srB('re', 'cord', 1) + '). Tap first, then hear the word. Endings help: ' + srB('infor', 'ma', 'tion', 1) + ', ' + srB('fan', 'tas', 'tic', 1) + ', ' + srB('a', 'bil', 'ity', 1) + '.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice2") + '</div>' +
-    '<div class="mrow"><button class="btn" id="quit">Quit to title</button><a class="btn" href="index.html" id="back2">‹ Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
 /* a press on the stage: pointerdown, so a tap on the beat counts the moment the finger lands */
 function pressAt(cx, cy, mouse){
@@ -594,9 +612,9 @@ function panelTitle(){
   document.getElementById("panel").innerHTML =
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-smode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
-    '<div class="rg-best" id="best"><span>HI SCORE <b>MUGI ' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
-    '<div class="rg-go"><button class="btn primary" id="start">START ▶</button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Every English word has <b>one strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops the crates. <b>Tap the strong one</b>: a <b>RE</b>cord or to re<b>CORD</b>? Tap first, then hear the word. Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
+    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
+    '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -616,19 +634,19 @@ function results(){
   var judged = G.log.length, acc = judged ? Math.round(100 * G.right / judged) : 0, grade = AFX.grade(G.right, judged, 10);
   AFX.sfx(isBest ? "best" : G.misses === 0 ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? (G.mode === "normal" ? "Every strong beat found. Your ears are sharp!" : "Every strong beat, right on time. You’ve got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
-    first ? "First score saved! Play again to beat it." : isBest ? "New best! The beat is getting into your ears." :
-    grade === "A" ? "So close to perfect! Check the one or two words below." : grade === "B" ? "Nice work. The patterns below fix the tricky ones." : "Good practice. Look for the clues: noun or verb? Which ending?";
+  var line = grade === "S" ? (G.mode === "normal" ? "Every strong syllable found. Great work!" : "Every strong syllable, right on the beat. You’ve got rhythm!") + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
+    first ? "First score saved! Play again to beat it." : isBest ? "New best! You’re finding the rhythm!" :
+    grade === "A" ? "So close to perfect! Check the one or two words above." : grade === "B" ? "Nice work. The patterns above explain the tricky ones." : "Good practice. Look for the clues: noun or verb? Which ending?";
   /* notes: patterns you slipped on first, then the others in the order played; three at most */
   var order = [], seen = {};
   G.log.filter(function(x){ return x.kind === "miss"; }).concat(G.log).forEach(function(x){ var p = CORE.BY[x.id].pat; if (!seen[p]){ seen[p] = 1; order.push(p); } });
-  var notes = order.slice(0, 3).map(function(p){ return '<li>' + esc(CORE.PAT[p].learn) + '</li>'; }).join("") +
+  var notes = order.slice(0, 3).map(function(p){ return '<li>' + srHTML(CORE.PAT[p].learn) + '</li>'; }).join("") +
     '<li>More in the lesson <a href="../quests/index.html#' + CORE.LESSON + '">' + esc(CORE.LESSON_T) + '</a>.</li>';
-  var KIND = {perfect: "✓ perfect", good: "✓ good", ok: "✓ off beat", right: "✓ right", miss: "✗ miss"};
+  var OK = '<span aria-hidden="true">✓ </span>', NO = '<span aria-hidden="true">✗ </span>', KIND = {perfect: OK + "perfect", good: OK + "good", ok: OK + "off beat", right: OK + "right", miss: NO + "miss"};
   var words = G.log.map(function(x){ var w = CORE.BY[x.id], ok = x.kind !== "miss";
-    return '<li><b class="st-w">' + w.syl.map(function(s, i){ return i === w.st ? '<em>' + esc(s.toUpperCase()) + '</em>' : esc(s.toLowerCase()); }).join("·") + '</b>' +
+    return '<li><b class="st-w"><span aria-hidden="true">' + w.syl.map(function(s, i){ return i === w.st ? '<em>' + esc(s.toUpperCase()) + '</em>' : esc(s.toLowerCase()); }).join("·") + '</span><span class="sr-only">' + esc(w.w + ", stress on " + w.syl[w.st].toLowerCase() + ",") + '</span></b>' +
       '<span class="st-pos">' + esc(CORE.POS[w.pos]) + '</span><span class="' + (ok ? "ok" : "no") + '">' + KIND[x.kind] + '</span>' +
-      (canSpeak() ? '<button type="button" class="st-say" data-say="' + esc(w.id) + '" aria-label="Hear ' + esc(w.w) + ' (' + esc(CORE.POS[w.pos]) + ')">▶</button>' : '') + '</li>'; }).join("");
+      (canSpeak() ? '<button type="button" class="st-say" data-say="' + esc(w.id) + '" aria-label="Hear ' + esc(w.w) + ', the ' + esc(CORE.POS[w.pos]) + '"><span aria-hidden="true">▶</span></button>' : '') + '</li>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>BEAT HOP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
     '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
@@ -640,11 +658,11 @@ function results(){
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">BEAT HOP · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
-    '<div class="grow"><div class="grade" aria-label="Grade ' + grade + '">' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
-    G.right + ' of ' + judged + ' right · accuracy ' + acc + '%<br>best streak ' + G.bestStreak + beatLine + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
+    '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
+    G.right + ' of ' + judged + ' right · accuracy ' + acc + '%' + (G.bestStreak > 1 ? '<br>best streak: ' + G.bestStreak + ' in a row' : '') + beatLine + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules st-words"><h3>YOUR WORDS · STRONG SYLLABLE IN CAPITALS</h3><ol>' + words + '</ol></div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' + board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt="Mugi"><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + G.end + " Score " + G.score + ". " + G.right + " of " + judged + " right. Accuracy " + acc + " percent.");
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});

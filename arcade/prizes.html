@@ -24,34 +24,34 @@
 <body>
 <main class="wrap pz" id="app">
   <a class="btn small pz-back" href="./">‹ Back to the Arcade</a>
-  <div class="pz-sign"><div class="pz-lamps" aria-hidden="true"><i></i><i></i></div><h1>PRIZE COUNTER</h1><p>TRADE TICKETS FOR PRIZES</p></div>
+  <div class="pz-sign"><div class="pz-lamps" aria-hidden="true"><i></i><i></i></div><h1>Prize counter</h1><p>Trade tickets for prizes</p></div>
   <section class="pz-me" aria-label="Your chick and your tickets">
     <canvas class="pz-big" id="me" width="110" height="130" role="img" aria-label="Your IT Chick"></canvas>
     <div class="pz-info">
-      <span class="pz-lbl">YOUR TICKETS</span>
-      <div class="pz-count"><span id="tkicon"></span><b id="tk">0</b></div>
-      <span class="pz-lbl">STICKERS</span>
+      <span class="pz-lbl" id="tk-l">Your tickets</span>
+      <div class="pz-count" role="group" aria-labelledby="tk-l"><span id="tkicon"></span><b id="tk">0</b></div>
+      <span class="pz-lbl">Wearing</span>
       <div class="pz-wearing" id="wearing"></div>
     </div>
   </section>
   <div class="pz-tabs" role="tablist" aria-label="Prizes">
-    <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">MUSIC</button>
-    <button role="tab" id="t-sticker" aria-controls="p-sticker" aria-selected="false" tabindex="-1">STICKERS</button>
-    <button role="tab" id="t-hat" aria-controls="p-hat" aria-selected="false" tabindex="-1">HATS</button>
+    <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">Music</button>
+    <button role="tab" id="t-sticker" aria-controls="p-sticker" aria-selected="false" tabindex="-1">Stickers</button>
+    <button role="tab" id="t-hat" aria-controls="p-hat" aria-selected="false" tabindex="-1">Hats</button>
   </div>
   <section class="pz-panel" id="p-music" role="tabpanel" aria-labelledby="t-music">
     <div class="pz-player"><div class="pz-scr">
-      <div class="pz-now"><span>NOW PLAYING</span><span class="pz-eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="pz-now"><span>Now playing</span><span class="pz-eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
       <div class="pz-title" id="ptitle">Arcade Drive</div>
       <div class="pz-sub" id="psub"></div>
       <div class="pz-ctl">
-        <button type="button" id="prev" aria-label="Last track"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 1h2v8H1zM9 1v8L4 5z" fill="currentColor"/></svg></button>
+        <button type="button" id="prev" aria-label="Previous track"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path d="M1 1h2v8H1zM9 1v8L4 5z" fill="currentColor"/></svg></button>
         <button type="button" id="play" class="pz-play" aria-label="Play"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path id="playico" d="M2 1v8l7-4z" fill="currentColor"/></svg></button>
         <button type="button" id="next" aria-label="Next track"><svg viewBox="0 0 10 10" shape-rendering="crispEdges" aria-hidden="true"><path d="M7 1h2v8H7zM1 1v8l5-4z" fill="currentColor"/></svg></button>
       </div>
       <div class="pz-opts">
-        <div class="pz-tempo"><label for="tempo">TEMPO <span id="tempov">100%</span></label><input type="range" id="tempo" min="70" max="140" step="5" value="100"></div>
-        <button type="button" class="pz-less" id="less" aria-pressed="false">LESS MELODY</button>
+        <div class="pz-tempo"><label for="tempo">Tempo <span id="tempov">100%</span></label><input type="range" id="tempo" min="70" max="140" step="5" value="100"></div>
+        <button type="button" class="pz-less" id="less" aria-pressed="false">Quiet melody</button>
       </div>
       <div class="pz-msg" id="pmsg" role="status"></div>
     </div></div>
@@ -62,16 +62,16 @@
     <div class="pz-tiles" id="stickers"></div>
   </section>
   <section class="pz-panel" id="p-hat" role="tabpanel" aria-labelledby="t-hat" hidden>
-    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take it off whenever you like. It shows here, on the Arcade home and in Coop Corners, Dye Shed and Beat Hop.</p>
+    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take your hat off whenever you like. Your hat shows here, on the Arcade home and in Coop Corners, Dye Shed and Beat Hop.</p>
     <div class="pz-tiles" id="hats"></div>
   </section>
   <details class="pz-how" id="how">
     <summary>How to win tickets</summary>
     <ul>
-      <li>Play any arcade game for a score. Every run wins at least 1 ticket.</li>
+      <li>Play any arcade game that keeps a score. Every run wins at least 1 ticket.</li>
       <li>A higher score wins more: up to 7 tickets a run.</li>
       <li>Beat your own best: +2.</li>
-      <li>Your first game each day: +5 daily bonus.</li>
+      <li>Your first game each day: +5 (daily bonus).</li>
       <li>After 60 tickets in one day, each run wins 1. Come back tomorrow!</li>
     </ul>
     <div id="logbox"></div>
@@ -91,7 +91,7 @@ var PZ = window.ICAPrizes, AFX = window.ArcadeFX, CM = window.ChipMusic, CS = wi
 if (AFX){ AFX.soundOn = function(){ return true; }; AFX.musicOn = function(){ return true; };
   AFX.musicVol = function(){ var v = 1; try { v = ICA.vol ? ICA.vol("music") : 1; } catch(e){} return v > 0 ? v : .6; }; }
 var esc = PZ.esc, TK = PZ.TICKET_SVG;
-var GROUPS = [["game", "GAME TUNES", "The music from each arcade game."], ["mix", "MUGI’S MIXES", "Mugi’s own mixes of the game tunes."], ["room", "MUSIC ROOM", "Extra loops from Mugi’s music room."]];
+var GROUPS = [["game", "Game tunes", "The music from each arcade game."], ["mix", "Mugi’s mixes", "Mugi’s own mixes of the game tunes."], ["room", "Music room", "Extra loops from Mugi’s music room."]];
 var player = {id: "drive", on: false, tempo: 1, less: false};
 try { var sv = JSON.parse(localStorage.getItem("itchick-prizes-player") || "null"); if (sv){ if (PZ.item(sv.id)) player.id = sv.id; player.tempo = Math.min(1.4, Math.max(.7, +sv.tempo || 1)); player.less = !!sv.less; } } catch(e){}
 function keep(){ try { localStorage.setItem("itchick-prizes-player", JSON.stringify({id: player.id, tempo: player.tempo, less: player.less})); } catch(e){} }
@@ -131,7 +131,7 @@ function play(id){
   ready(it).then(function(ok){
     if (!ok){ player.on = false; msg("This tune didn’t load. Check your connection and try again."); paintAll(); return; }
     msg(""); player.on = startId(it.id);
-    if (!player.on) msg("Sound is off on this device. Turn the volume up and try again.");
+    if (!player.on) msg("The tune didn’t start. This browser may be blocking sound: tap Play again, and check that your device isn’t muted.");
     paintAll();
   });
   player.on = true; paintAll();
@@ -155,11 +155,11 @@ var sure = null, sureT = 0;
 function act(it){
   if (!PZ.owns(it.id)){
     var can = PZ.tickets() >= it.price, s = sure === it.id;
-    return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+PZ.tk(it.price)+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'BUY? ' : '')+TK+it.price+'</button>';
+    return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+PZ.tk(it.price)+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'Buy? ' : '')+TK+it.price+'</button>';
   }
-  if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'PAUSE' : 'PLAY')+'</button>'; }
+  if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'Pause' : 'Play')+'</button>'; }
   var w = PZ.wearing(), on = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'" aria-label="'+(on ? 'Take off ' : 'Wear ')+esc(it.name)+'">'+(on ? 'TAKE OFF' : 'WEAR')+'</button>';
+  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'" aria-label="'+(on ? 'Take off ' : 'Wear ')+esc(it.name)+'">'+(on ? 'Take off' : 'Wear')+'</button>';
 }
 function paintMusic(){
   $("music").innerHTML = GROUPS.map(function(g){
@@ -172,7 +172,7 @@ function paintMusic(){
 }
 function paintTiles(box, list){
   box.innerHTML = list.map(function(it){ var w = PZ.wearing(), worn = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+(PZ.owns(it.id) ? '<span class="pz-own">OWNED</span>' : '')+act(it)+'</div>'; }).join("");
+    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+(PZ.owns(it.id) ? '<span class="pz-own">Owned</span>' : '')+act(it)+'</div>'; }).join("");
   Array.prototype.forEach.call(box.querySelectorAll("canvas[data-item]"), function(c){
     var it = PZ.item(c.getAttribute("data-item"));
     if (it.kind === "hat") PZ.drawChick(c, {hat: it.id}); else PZ.drawItem(c, it.id); });
@@ -181,11 +181,11 @@ function paintMe(){
   var st = PZ.load(); $("tk").textContent = String(st.tickets);
   PZ.drawChick($("me"));
   var w = PZ.wearing();
-  $("wearing").innerHTML = w.stickers.length ? "" : '<span class="none">None yet</span>';
+  $("wearing").innerHTML = w.stickers.length ? "" : '<span class="none">None</span>';
   w.stickers.forEach(function(id){ var c = document.createElement("canvas"); c.width = 28; c.height = 28; c.title = PZ.item(id).name; PZ.drawItem(c, id); $("wearing").appendChild(c); });
   $("me").setAttribute("aria-label", "Your IT Chick" + (w.hat ? ", wearing the " + PZ.item(w.hat).name.toLowerCase() : "") + (w.stickers.length ? ", with " + w.stickers.length + " sticker" + (w.stickers.length > 1 ? "s" : "") : ""));
   var log = st.log.slice(0, 5);
-  $("logbox").innerHTML = log.length ? '<ul class="pz-log" aria-label="Your last tickets">'+log.map(function(l){ return '<li><span>'+esc(gameName(l.k))+(l.b ? ' · daily bonus' : '')+'</span><b>+'+l.n+'</b></li>'; }).join("")+'</ul>' : '';
+  $("logbox").innerHTML = log.length ? '<ul class="pz-log" aria-label="Your last tickets">'+log.map(function(l){ return '<li><span>'+esc(gameName(l.k))+'</span><span><b>+'+l.n+'</b>'+(l.b ? ' <small>(includes +'+PZ.RULES.dailyBonus+' daily bonus)</small>' : '')+'</span></li>'; }).join("")+'</ul>' : '';
 }
 var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Track Mix", sprint: "Word Sprint", match: "Kanji Match",
   pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
@@ -209,7 +209,7 @@ document.getElementById("app").addEventListener("click", function(e){
   if ((b = e.target.closest("[data-wear]"))){ var wid = b.getAttribute("data-wear"), w = PZ.wearing();
     var wit = PZ.item(wid), full = wit.kind === "sticker" && w.stickers.length >= 3 && w.stickers.indexOf(wid) < 0, off = full ? PZ.item(w.stickers[0]).name : "";
     if (w.hat === wid || w.stickers.indexOf(wid) > -1) PZ.unwear(wid); else PZ.wear(wid);
-    if (full) msgFor(wit, "You can wear 3 stickers at a time, so the " + off.toLowerCase() + " came off. It’s still yours.");
+    if (full) msgFor(wit, "You can wear 3 stickers at a time, so the " + off.toLowerCase() + " sticker came off. It’s still yours.");
     AFX && AFX.sfx("flip"); paintAll(); focusBack(wid, "wear"); return; }
 });
 function focusBack(id, kind){ var el = document.querySelector('[data-'+kind+'="'+id+'"]') || document.querySelector('[data-buy="'+id+'"]'); if (el) el.focus({preventScroll: true}); }
