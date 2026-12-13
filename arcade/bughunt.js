@@ -467,6 +467,11 @@ function garden(){
   px(sx + 1, sy + 7, 19, 1, "#c48d55");
   function word(s, X, Y){ for (var n = 0; n < s.length; n++){ PF[s[n]].forEach(function(r, j){ for (var m = 0; m < r.length; m++) if (r[m] === "#") px(X + m, Y + j, 1, 1, INK); }); X += PF[s[n]][0].length + 1; } }
   word("BUG", sx + 5, sy + 1); word("HUNT", sx + 2, sy + 8); q = q0; SP.post = pc;
+  /* the extra garden under the path on tall phones: a strip of grass with flowers, clover and a few bushes and stones */
+  for (i = 0; i < Math.floor((H - 240) * 0.7); i++){ x = 3 + Math.floor(hash(i, 31) * 152); y = 246 + Math.floor(hash(i, 37) * Math.max(1, H - 252));
+    var fd = FC[i % 4]; px(x, y + 2, 1, 2, "#4f8a3c"); px(x - 1, y, 3, 1, fd); px(x, y - 1, 1, 3, fd); px(x, y, 1, 1, i % 4 === 2 ? "#ec8a3a" : "#ffd65c"); }
+  if (CP && H >= 262){ CP.bush(14, H - 22); CP.bush(118, H - 18); }
+  if (H >= 270){ grid(q, 70, H - 12, STONE, {K: INK, L: "#d3d5cf", M: "#aaada6", d: "#878a84"}); grid(q, 84, H - 17, STONE2, {K: INK, L: "#d3d5cf", M: "#aaada6", d: "#878a84"}); }
   /* pebbles on the path */
   for (i = 0; i < 10; i++) px(6 + i * 16, DL + 10 + (i % 3) * 3, 2, 1, "#cbb48a");
   return c;
@@ -1116,13 +1121,18 @@ function mount(){
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
   cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); fireBtn = document.getElementById("fire");
   var cab = document.getElementById("cab");
+  /* a tall phone used to show an empty dark band under the 160 x 240 garden: the canvas now grows taller (up to 320) to
+     fill the screen, and the extra rows are more garden below the path (owner, 14 Dec 2026). Everything else keeps its
+     place, measured from the top. */
+  (function(){ var r = cab.getBoundingClientRect(), aw = r.width || window.innerWidth, ah = window.innerHeight - (r.top + window.scrollY) - 12;
+    if (aw > 0 && ah > 0) H = Math.max(240, Math.min(320, Math.floor(W * ah / aw))); })();
   thumb = {fit: function(){}, set: function(){}};   /* no thumb strip: a tap on a line hops there and pecks */
   screen = R.Screen(cv, W, H, {box: scr, thumb: 0, overlays: [scr.querySelector(".crt")], onFit: function(){ thumb.fit(); },
-    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});
+    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 12); }});
   g = BASE = screen.ctx; TOP = document.createElement("canvas"); TOP.width = W; TOP.height = H; TG = TOP.getContext("2d"); TG.imageSmoothingEnabled = false; sprites();
   if (document.fonts && document.fonts.load) document.fonts.load('20px "VT323"').then(fontsReady, function(){});
   /* the control zone: the path and the strip under the screen (a slide walks the chick); a tap on a line sends her under it */
-  inp = R.Input(scr, screen, {zone: .83, sens: 1.1, onTap: tapAt, onKey: function(k){
+  inp = R.Input(scr, screen, {zone: 199 / H, sens: 1.1, onTap: tapAt, onKey: function(k){
     if (k === " " || k === "Spacebar" || (k === "Enter" && document.activeElement === cv)){ if (document.activeElement && document.activeElement.tagName === "BUTTON" && document.activeElement !== cv && document.activeElement !== fireBtn) return false; tapAt({key: true, tap: true}); return true; }
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     if (/^[1-4]$/.test(k) && state === "play" && !paused && G && G.sub === "live"){ peckLine(+k - 1); return true; }
