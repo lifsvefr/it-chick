@@ -605,7 +605,7 @@ function hitLine(i){
     G.hits++; G.clears++; G.streak++; L.fixed = true;
     var frac = Math.max(0, 1 - G.prog), pts = TUNE.pts.clear + Math.round(TUNE.pts.speed * frac) + TUNE.pts.streak * Math.min(5, G.streak - 1) + (G.wrongW ? 0 : TUNE.pts.clean);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.n));
-    G.score += pts; R.sfx("clear"); burst(badgeX(i), rowY(i) + 15, 30); bubble(i, "PECK!", "+" + pts);
+    G.score += pts; R.sfx("clear"); burst(badgeX(i), rowY(i) + 15, 30); bubble(i, "PECK!", "+" + pts); spark(TG, badgeX(i), rowY(i) + 8, 9);
     if (G.mode === "endless" && G.clears % TUNE.endlessBonus === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(W - 24, 16, "+1 EGG", P.cream); }
     log(true); G.sub = "clear"; G.t = 0; G.bullet.on = false;
     toast("Line " + (i + 1) + " was the bug! " + p.why, TUNE.clearSecs);
@@ -745,7 +745,7 @@ function draw(now){
   g.restore();
   /* the top layer */
   g = TG; g.save(); g.translate(SX, SY);
-  aimLine(); away(now); flyOff(); escape(); if (state === "demo") demoOverlay(now); chick(now);
+  aimLine(); away(now); flyOff(); escape(); if (state === "demo") demoOverlay(now); chick(now); sparks();
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue;
     if (q.box){ var bw = measure(q.t) + 5, bx = Math.round(R.clamp(q.x - bw / 2, 1, W - bw - 1)), by = Math.round(q.y);
@@ -903,6 +903,9 @@ function aimLine(){
 }
 /* the chick with the Prize Counter hat (shared/prizes.js ICAPrizes.drawWorn) */
 function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y); else g.drawImage(spr, x, y); }
+/* peck sparkles from the Prize Counter (shared/prizes.js): a burst where the chick pecks, drawn on the top layer */
+function spark(q, x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ.sparkle(q, x, y, {n: n}); } catch(e){} }
+function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 function chick(now){
   var v = G.vis, x = Math.round(v.x) - 10, y = Math.round(v.y), spr = SP.chick;
   if (v.mode === "ground"){ if (v.walk > 0 && !RM){ var ph = Math.floor(v.walk * 8) % 2; y -= ph ? 2 : 0; spr = ph ? SP.step : SP.chick; } if (G.frozen > 0) spr = SP.bonk; }

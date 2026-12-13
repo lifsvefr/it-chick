@@ -430,7 +430,7 @@ function caught(c){
   c.on = false;
   if (c.target){
     G.caught++; G.rc++; G.combo++; var pts = 100 + 25 * Math.min(8, G.combo - 1); G.score += pts;
-    sfx("right", G.combo - 1); burst(c.x + CW / 2, PY, c.hex, 8); toPile(c); G.joy = .5;
+    sfx("right", G.combo - 1); burst(c.x + CW / 2, PY, c.hex, 8); toPile(c); G.joy = .5; spark(c.x + CW / 2, PY - 4, 8);
     popup(c.x + CW / 2, PY - 12, c.ratio ? (Math.floor(c.ratio * 10) / 10).toFixed(1) + ":1" : "+" + pts, P.gold);
   } else {
     toPile(c); G.sad = .6; G.joy = 0; G.wrong++; G.rw++; G.combo = 0; G.score = Math.max(0, G.score - TUNE.wrongPts); sfx("wrong"); popup(c.x + CW / 2, PY - 12, "−" + TUNE.wrongPts, P.pink);
@@ -584,13 +584,24 @@ function basket(x, y, w){
 }
 /* the chick wearing its Prize Counter hat (shared/prizes.js) stands lower in the straw, so the hat shows under the basket,
    and reaches up with longer wings: down = how much lower */
+/* peck sparkles from the Prize Counter (shared/prizes.js): a burst at the basket on a right catch */
+function spark(x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ.sparkle(g, x, y, {n: n}); } catch(e){} }
+function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 function chickBasket(x, w, spr, pile){
   var PZ = root.ICAPrizes, hat = PZ && PZ.hat && PZ.hat(), dr = hat && PZ.dress ? PZ.dress(spr) : null, down = dr ? Math.max(0, hat.rows.length - 3) : 0;
-  var cx = Math.round(x + w / 2 - 10), cy = FY - 19 + down, wy = cy - down;
+  var body = PZ && PZ.chickColor ? PZ.chickColor().Y : P.gold;   /* the wings in the chick's color (Prize Counter) */
+  if (!dr && PZ && PZ.tint) spr = PZ.tint(spr);
+  var cx = Math.round(x + w / 2 - 10), cy = FY - 19 + down;
   ChickPix.shadow(cx + 10, FY + 2 + down, 10, 2);
   if (dr) g.drawImage(dr, cx, cy - PZ.dress.PAD); else g.drawImage(spr, cx, cy);
-  /* little wings up at the basket's sides */
-  g.fillStyle = P.gold; g.fillRect(cx - 1, wy + 3, 2, 4 + down); g.fillRect(cx + 19, wy + 3, 2, 4 + down); g.fillStyle = P.ink; g.fillRect(cx - 2, wy + 3, 1, 4 + down); g.fillRect(cx + 21, wy + 3, 1, 4 + down); g.fillRect(cx - 1, wy + 2, 2, 1); g.fillRect(cx + 19, wy + 2, 2, 1);
+  /* little wings up at the basket's sides: short stubs at the chick's own shoulders, in its color. A chick standing lower
+     (with a hat) grips two short woven handles that hang from the basket's underside down to its wing tips. */
+  var hy = PY + 8, hl = cy + 2 - hy;
+  if (hl > 0) [cx - 1, cx + 19].forEach(function(hx){
+    g.fillStyle = P.ink; g.fillRect(hx - 1, hy, 4, hl);
+    for (var k = 0; k < hl; k++){ g.fillStyle = k % 2 ? "#8a5636" : "#b0773f"; g.fillRect(hx, hy + k, 2, 1); }
+  });
+  g.fillStyle = body; g.fillRect(cx - 1, cy + 3, 2, 4); g.fillRect(cx + 19, cy + 3, 2, 4); g.fillStyle = P.ink; g.fillRect(cx - 2, cy + 3, 1, 4); g.fillRect(cx + 21, cy + 3, 1, 4); g.fillRect(cx - 1, cy + 2, 2, 1); g.fillRect(cx + 19, cy + 2, 2, 1);
   if (pile) for (var i = 0; i < pile.length; i++) g.drawImage(pile[i].spr, Math.round(x + pile[i].dx - 5), PY - 6 - (i === 1 && pile.length > 2 ? 3 : 0));
   basket(x, PY, w);
 }
@@ -668,6 +679,7 @@ function draw(now){
   var pose = G.sad > 0 ? SP.bonk : G.joy > 0 ? SP.happy : G.walk > 0 && !RM && Math.floor(now / 140) % 2 ? SP.step : SP.chick;
   chickBasket(Math.round(G.padX), G.padW, pose, G.pile);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  sparks();
   if (G.sub !== "skip" && G.sub !== "miss" && G.sub !== "end" && G.sub !== "clear") g.drawImage(SP.ball, Math.round(G.bx), Math.round(G.by));
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; R.text(g, px1(q.t), q.x, Math.round(q.y), q.c, {align: "center", shadow: P.ink}); }
   /* overlays */

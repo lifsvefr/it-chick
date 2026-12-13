@@ -1,0 +1,47 @@
+/* IT CHICK Academy · the game device on the study desk (index.html, the link to the Arcade) and its previews at the
+   Prize Counter (arcade/prizes.html). Prize Counter choices (shared/prizes.js ICAPrizes.paintDevice) set data-dstyle
+   (classic, cabinet, flip, cart) and four colors: --dv body, --ds body shade, --dk inner dark, --dp the d-pad.
+   Without them (prizes.js missing) it is the lilac classic handheld. Every style fills the same box (1.65 : 1).
+   Markup: <span class="console"><span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span> */
+.console{--dv:#9a85cf;--ds:#7e69b6;--dk:#3d3456;--dp:#2b2440;position:relative;width:100%;max-width:220px;aspect-ratio:1.65/1;background:var(--dv);border-radius:18px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28);display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;padding:0 6%;transform:rotate(3deg);transition:transform .15s;box-sizing:border-box}
+.dpad{width:28px;height:28px;justify-self:center;background:linear-gradient(var(--dp),var(--dp)) center/9px 100% no-repeat,linear-gradient(var(--dp),var(--dp)) center/100% 9px no-repeat}
+.cscreen{background:#cfe0b7;border:4px solid var(--dk);border-radius:6px;aspect-ratio:1.3/1;display:grid;place-items:center;font-family:var(--mono);font-size:10px;color:#2f3d27;font-weight:600;text-align:center;line-height:1.15}
+.abtn{display:grid;grid-template-columns:1fr 1fr;gap:4px;justify-self:center}.abtn i{width:12px;height:12px;border-radius:50%;background:#e8946c}.abtn i+i{background:#f0d27a;transform:translateY(-7px)}
+/* the wood color: a grain over the body color */
+.console[data-dcolor="wood"],.console[data-dcolor="wood"]::before,.console[data-dcolor="wood"]::after{background-image:repeating-linear-gradient(100deg,rgba(255,255,255,.07) 0 3px,transparent 3px 9px,rgba(60,30,10,.12) 9px 11px,transparent 11px 17px)}
+/* midnight: a soft light rim, so the dark body still reads on the dark desk */
+.console[data-dcolor="midnight"]{box-shadow:inset 0 -5px 0 rgba(0,0,0,.25),inset 0 2px 0 rgba(255,255,255,.14),0 5px 0 rgba(0,0,0,.35)}
+
+/* ---------- a mini arcade cabinet: marquee, screen, a control deck with a joystick and two buttons ---------- */
+.console[data-dstyle="cabinet"]{background:none;box-shadow:none;border-radius:0;padding:0;display:block}
+.console[data-dstyle="cabinet"]::before{content:"";position:absolute;left:24%;right:24%;top:0;bottom:0;border-radius:10px 10px 4px 4px;background-color:var(--dv);
+  border-top:13px solid var(--dk);box-sizing:border-box;box-shadow:inset 5px 0 0 var(--ds),inset -5px 0 0 var(--ds),inset 0 -5px 0 rgba(0,0,0,.2),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="cabinet"]::after{content:"";position:absolute;left:19%;right:19%;top:68%;height:19%;border-radius:4px;background-color:var(--ds);box-shadow:inset 0 3px 0 rgba(255,255,255,.18),0 3px 0 rgba(0,0,0,.25)}
+.console[data-dstyle="cabinet"] .cscreen{position:absolute;z-index:1;left:31%;width:38%;top:17%;aspect-ratio:auto;height:46%;box-sizing:border-box;border-width:3px;font-size:9px}
+.console[data-dstyle="cabinet"] .dpad{position:absolute;z-index:1;left:28%;top:67%;width:12px;height:18px;background:radial-gradient(circle at 50% 30%,#e8946c 0 4.5px,transparent 5px),linear-gradient(var(--dp),var(--dp)) 50% 100%/3px 12px no-repeat}
+.console[data-dstyle="cabinet"] .abtn{position:absolute;z-index:1;right:28%;top:72%;gap:3px}
+.console[data-dstyle="cabinet"] .abtn i{width:9px;height:9px;box-shadow:0 1px 0 rgba(0,0,0,.3)}.console[data-dstyle="cabinet"] .abtn i+i{transform:none}
+
+/* ---------- a flip handheld, open: the screen half on the left, the hinge, the buttons half on the right ---------- */
+.console[data-dstyle="flip"]{background:none;box-shadow:none;border-radius:0;padding:0 4%;grid-template-columns:50% 25% 25%}
+.console[data-dstyle="flip"]::before,.console[data-dstyle="flip"]::after{content:"";position:absolute;top:8%;bottom:8%;background-color:var(--dv);box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="flip"]::before{left:0;right:51%;border-radius:14px 5px 5px 14px;box-shadow:inset -7px 0 0 var(--ds),inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="flip"]::after{left:51%;right:0;border-radius:5px 14px 14px 5px;box-shadow:inset 7px 0 0 var(--ds),inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="flip"]>*{position:relative;z-index:1}
+.console[data-dstyle="flip"] .cscreen{grid-column:1;grid-row:1;margin:0 14% 0 6%}
+.console[data-dstyle="flip"] .dpad{grid-column:2;grid-row:1;width:22px;height:22px;background-size:7px 100%,100% 7px;margin-left:12px}
+.console[data-dstyle="flip"] .abtn{grid-column:3;grid-row:1;gap:3px;margin-right:4px}
+.console[data-dstyle="flip"] .abtn i{width:10px;height:10px}
+
+/* ---------- a retro console with a cartridge in the top: the cartridge label is the screen ---------- */
+.console[data-dstyle="cart"]{background:none;box-shadow:none;border-radius:0;padding:0;display:block}
+.console[data-dstyle="cart"]::before{content:"";position:absolute;z-index:1;left:2%;right:2%;top:36%;bottom:4%;border-radius:8px;background-color:var(--dv);
+  box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),inset 0 4px 0 rgba(255,255,255,.16),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="cart"]::after{content:"";position:absolute;z-index:0;left:27%;right:27%;top:2%;height:44%;border-radius:4px 4px 0 0;background:#6f6a78;
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.2),inset 0 -3px 0 rgba(0,0,0,.25),0 2px 0 rgba(0,0,0,.25)}
+.console[data-dstyle="cart"] .cscreen{position:absolute;z-index:2;left:32%;width:36%;top:6%;height:29%;aspect-ratio:auto;box-sizing:border-box;border-width:2px;border-radius:3px;font-size:9px}
+.console[data-dstyle="cart"] .dpad{position:absolute;z-index:2;left:9%;top:58%;width:18%;height:11%;border-radius:3px;background:linear-gradient(90deg,var(--dp) 0 45%,#e8946c 45% 55%,var(--dp) 55%);box-shadow:0 0 0 2px var(--ds)}
+.console[data-dstyle="cart"] .abtn{position:absolute;z-index:2;right:9%;top:55%;gap:5px}
+.console[data-dstyle="cart"] .abtn i{width:11px;height:11px;border-radius:2px;box-shadow:0 2px 0 var(--dp)}.console[data-dstyle="cart"] .abtn i+i{transform:none}
+.console[data-dstyle="cart"] .abtn::after{content:"";grid-column:1/-1;height:2px;margin-top:6px;background:var(--ds)}
+@media (prefers-reduced-motion:reduce){.console{transition:none}}

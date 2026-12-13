@@ -127,3 +127,17 @@
 @media (min-width:700px){.pz-tile canvas.hat{background:linear-gradient(#cfe7f7 0 70%,#a9d18e 70%)}
 .pz-me .pz-big{width:110px;height:130px}.pz-tiles{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}}
 @media (prefers-reduced-motion:reduce){.pz-lamps i,.pz-eq.on i{animation:none}}
+
+/* Dec 2026: chick colors, peck sparkles and the desk device */
+.pz-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pz-h{margin:0;font-family:var(--pzpx);font-weight:700;font-size:1em;text-transform:uppercase;color:var(--pzName)}
+.pz-panel .pz-grp h2{font-size:.85em}
+/* the device: the real desk's styles (shared/device.css) drawn at 176 px and shown smaller */
+.pz-desk{display:grid;place-items:center;padding:18px 10px 22px;border-radius:12px;background:#8a5a3c;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 19px,rgba(255,255,255,.03) 19px 21px,transparent 21px 47px);box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
+.pz-desk .console{width:176px;--mono:"JetBrains Mono",ui-monospace,monospace}
+.pz-dev{display:block;width:96px;height:64px;position:relative;overflow:visible;border-radius:8px;background:#8a5a3c;box-shadow:inset 0 0 0 2px rgba(0,0,0,.18)}
+.pz-dev .console{position:absolute;left:8px;top:8px;width:176px;transform:scale(.4545) rotate(3deg);transform-origin:0 0;--mono:"JetBrains Mono",ui-monospace,monospace}
+/* a color, sparkle or device you have not bought keeps its colors: the colors are what you are choosing */
+.pz-tile.locked canvas.keep,.pz-tile.locked .pz-dev{filter:none;opacity:1}
+/* six tabs in two rows of three: the longest label (Sparkles) still fits at 320 px */
+.pz-tabs button{padding:0 4px;font-size:clamp(11px,3.3vw,.82em);letter-spacing:.02em;overflow-wrap:anywhere}

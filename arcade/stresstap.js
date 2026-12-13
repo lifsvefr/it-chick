@@ -270,7 +270,7 @@ function judge(b, kind, d){
     if (kind === "perfect" || kind === "good"){ G.run++; if (G.mode === "endless" && G.run >= TUNE.heal){ G.run = 0; if (G.lives < TUNE.maxLives){ G.lives++; popup(W - 18, 16, "+1 EGG", P.cream); } } }
     else G.run = 0;
     R.sfx("pop", Math.min(10, G.streak - 1)); if (kind === "perfect" || kind === "right") chime();
-    burst(cx, BY, kind === "perfect" ? 18 : 10); popup(cx, BY - 34, "+" + pts, P.gold);
+    burst(cx, BY, kind === "perfect" ? 18 : 10); popup(cx, BY - 34, "+" + pts, P.gold); spark(cx, BY - 12, kind === "perfect" ? 10 : 7);
     G.mood = kind === "perfect" || kind === "right" ? "wings" : "happy"; G.moodT = .8;
     var tag = kind === "perfect" ? "Perfect!" : kind === "good" ? "Good!" : kind === "ok" ? "Right crate, but too " + (d < 0 ? "early." : "late.") : "Right!";
     say(tag + " " + stressSay(w) + ".");
@@ -364,6 +364,7 @@ function draw(now){
   if (G.cur && (G.sub === "word" || G.sub === "result")){ crates(); chick(); wordLine(); dots(); }
   card(); hud();
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  sparks();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   judgeLine(); bottomBar();
   if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS, ON THE BEAT" : G.mode === "endless" ? "ENDLESS, ON THE BEAT" : "18 WORDS, NO TIMING", 96);
@@ -445,6 +446,9 @@ function crates(){
 }
 /* a chick sprite with the hat from the Prize Counter if one is worn (shared/prizes.js ICAPrizes.drawWorn) */
 function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y); else g.drawImage(spr, x, y); }
+/* peck sparkles from the Prize Counter (shared/prizes.js): a burst over the chick on a right answer */
+function spark(x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ.sparkle(g, x, y, {n: n}); } catch(e){} }
+function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 /* the chick: bobs on the count-in, then hops one crate a beat and lands on each syllable */
 function chick(){
   var w = G.cur, n = w.syl.length, cw = crateW(n), bp = G.judge ? (G.judge.b >= 0 ? G.judge.b : n - 1) : beatPos(), x, y = BY - 20, hop = 0;

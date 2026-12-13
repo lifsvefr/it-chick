@@ -376,7 +376,7 @@ function drop(){
     var pts = TUNE.pts.right + Math.round(TUNE.pts.speed * frac) + TUNE.pts.streak * Math.min(6, G.streak - 1);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
     if (G.mode === "timeattack") G.clock += TUNE.rightSecs;
-    G.score += pts; R.sfx("pop", Math.min(10, G.streak - 1)); chime(); popup(at.x, at.y - 34, "+" + pts, P.gold); burst(at.x, at.y - 14, 14);
+    G.score += pts; R.sfx("pop", Math.min(10, G.streak - 1)); chime(); popup(at.x, at.y - 34, "+" + pts, P.gold); burst(at.x, at.y - 14, 14); spark(at.x, at.y - 14, 9);
     say("Correct! " + e.t + ": " + sy(e.yl) + ".");
   } else {
     G.wrongs++; G.streak = 0; G.row.wrong++; R.sfx("wrong"); if (!RM) G.shake = .25;
@@ -516,6 +516,7 @@ function draw(now){
   /* the top layer */
   g = g2; g.clearRect(0, 0, W, H);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
+  sparks();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   if (G.judge){ var J = G.judge, jp = POS[J.e.id]; if (jp) txt(J.ok ? "✓" : "✗", Math.round(jp.x), Math.round(jp.y) - 34, J.ok ? "#3d8a44" : P.red, {align: "center", shadow: P.cream}); }
   if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "210 SECONDS" : G.mode === "endless" ? "ENDLESS" : "6 ROWS", 120);
@@ -615,6 +616,9 @@ function ghost(x, ty, w){
 }
 /* the IT Chick (with her Prize Counter hat) standing on the path in front of x; feet on the path's lower edge */
 function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y, 20); else g.drawImage(spr, x, y); }
+/* peck sparkles from the Prize Counter (shared/prizes.js): a burst on a right answer, on the top layer (g2) */
+function spark(x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle && g2) try { PZ.sparkle(g2, x, y, {n: n}); } catch(e){} }
+function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g2); } catch(e){} }
 function chickAt(x, ty, spr){ g.fillStyle = "rgba(59,36,25,.25)"; g.fillRect(Math.round(x) - 7, ty + 18, 15, 2); worn(spr, Math.round(x) - 10, ty); }
 /* everything on the path, back rows first: signs, the spot and the carried sign, the chick */
 function signs(now){

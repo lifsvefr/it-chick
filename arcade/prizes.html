@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b2419">
 <title>Prize Counter · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Mugi’s Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers and hats for the IT Chick.">
+<meta name="description" content="Mugi’s Arcade Prize Counter: spend the tickets you win in the arcade on game music, stickers, hats, chick colors, peck sparkles and a new look for your desk game device.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
@@ -13,13 +13,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=204">
-<link rel="stylesheet" href="prizes.css?v=2">
+<link rel="stylesheet" href="../shared/device.css?v=1">
+<link rel="stylesheet" href="prizes.css?v=3">
 <script src="../shared/engine.js?v=204"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=3"></script>
 <script src="../shared/arcadefx.js?v=11"></script>
 <script src="../shared/chickpix.js?v=2"></script>
-<script src="../shared/prizes.js?v=3"></script>
+<script src="../shared/prizes.js?v=4"></script>
 </head>
 <body>
 <main class="wrap pz" id="app">
@@ -38,6 +39,9 @@
     <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">Music</button>
     <button role="tab" id="t-sticker" aria-controls="p-sticker" aria-selected="false" tabindex="-1">Stickers</button>
     <button role="tab" id="t-hat" aria-controls="p-hat" aria-selected="false" tabindex="-1">Hats</button>
+    <button role="tab" id="t-color" aria-controls="p-color" aria-selected="false" tabindex="-1">Colors</button>
+    <button role="tab" id="t-fx" aria-controls="p-fx" aria-selected="false" tabindex="-1">Sparkles</button>
+    <button role="tab" id="t-device" aria-controls="p-device" aria-selected="false" tabindex="-1">Desk</button>
   </div>
   <section class="pz-panel" id="p-music" role="tabpanel" aria-labelledby="t-music">
     <div class="pz-player"><div class="pz-scr">
@@ -65,6 +69,24 @@
     <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take your hat off whenever you like. Your hat shows here, on the Arcade home and in Coop Corners, Dye Shed and Beat Hop.</p>
     <div class="pz-tiles" id="hats"></div>
   </section>
+  <section class="pz-panel" id="p-color" role="tabpanel" aria-labelledby="t-color" hidden>
+    <h2 class="pz-h">Chick colors</h2>
+    <p class="pz-note">Colors you buy are yours to keep. Your chick wears one color at a time, and your hat still fits on top. Your color shows here, on the Arcade home and in every arcade game with the chick.</p>
+    <div class="pz-tiles" id="colors"></div>
+  </section>
+  <section class="pz-panel" id="p-fx" role="tabpanel" aria-labelledby="t-fx" hidden>
+    <h2 class="pz-h">Peck sparkles</h2>
+    <p class="pz-note">A tiny burst when your chick pecks a seed or a bug or gets an answer right: in Coop Corners, Bug Hunt, Dye Shed, Beat Hop and Which Came First? Use one kind at a time, or none.</p>
+    <div class="pz-tiles" id="fxs"></div>
+  </section>
+  <section class="pz-panel" id="p-device" role="tabpanel" aria-labelledby="t-device" hidden>
+    <h2 class="pz-h">Desk device</h2>
+    <p class="pz-note">Change the game device on your study desk (the home page). It still opens the Arcade. Every color works with every style.</p>
+    <div class="pz-desk" aria-hidden="true"><span class="console" id="devnow"><span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span></div>
+    <p class="pz-sr" id="devsay" role="status"></p>
+    <section class="pz-grp" aria-labelledby="g-dcolor"><h2 id="g-dcolor">Color</h2><div class="pz-tiles" id="dcolors"></div></section>
+    <section class="pz-grp" aria-labelledby="g-dstyle"><h2 id="g-dstyle">Style</h2><div class="pz-tiles" id="dstyles"></div></section>
+  </section>
   <details class="pz-how" id="how">
     <summary>How to win tickets</summary>
     <ul>
@@ -79,7 +101,8 @@
 </main>
 <noscript><p style="padding:16px">The Prize Counter needs JavaScript to run.</p></noscript>
 <script>
-/* Prize Counter (arcade/prizes.html): spend tickets from the arcade (shared/prizes.js) on music, stickers and hats. */
+/* Prize Counter (arcade/prizes.html): spend tickets from the arcade (shared/prizes.js) on music, stickers, hats, chick
+   colors, peck sparkles and the desk device on the home page. */
 (function(){
 "use strict";
 ICA.base = "../";
@@ -159,8 +182,13 @@ function act(it){
     return '<button type="button" class="pz-act buy'+(s ? ' sure' : '')+'" data-buy="'+it.id+'"'+(can ? '' : ' aria-disabled="true"')+' aria-label="'+(s ? 'Tap again to buy ' : 'Buy ')+esc(it.name)+' for '+PZ.tk(it.price)+(can ? '' : ', you need '+(it.price - PZ.tickets())+' more')+'">'+(s ? 'Buy? ' : '')+TK+it.price+'</button>';
   }
   if (it.kind === "music"){ var cur = player.id === it.id && player.on; return '<button type="button" class="pz-act'+(cur ? ' on' : '')+'" data-play="'+it.id+'">'+(cur ? 'Pause' : 'Play')+'</button>'; }
-  var w = PZ.wearing(), on = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'" aria-label="'+(on ? 'Take off ' : 'Wear ')+esc(it.name)+'">'+(on ? 'Take off' : 'Wear')+'</button>';
+  var on = PZ.isOn(it.id), t, l;
+  /* one at a time with a free default (colors, the desk device): the one on says so; tap another to switch */
+  if (it.kind === "color"){ t = on ? "Wearing" : "Wear"; l = (on ? "Wearing " : "Wear ") + it.name; }
+  else if (it.kind === "device"){ t = on ? "In use" : "Use"; l = (on ? "In use: " : "Use ") + it.name + (it.slot === "dcolor" ? " color" : ""); }
+  else if (it.kind === "fx"){ t = on ? "Turn off" : "Use"; l = (on ? "Turn off " : "Use ") + it.name.toLowerCase() + " sparkles"; }
+  else { t = on ? "Take off" : "Wear"; l = (on ? "Take off " : "Wear ") + it.name; }
+  return '<button type="button" class="pz-act'+(on ? ' on' : '')+'" data-wear="'+it.id+'" aria-pressed="'+on+'" aria-label="'+esc(l)+'">'+t+'</button>';
 }
 function paintMusic(){
   $("music").innerHTML = GROUPS.map(function(g){
@@ -171,20 +199,42 @@ function paintMusic(){
     }).join("")+'</section>';
   }).join("");
 }
+var DEVMARK = '<span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span>';
 function paintTiles(box, list){
-  box.innerHTML = list.map(function(it){ var w = PZ.wearing(), worn = it.kind === "hat" ? w.hat === it.id : w.stickers.indexOf(it.id) > -1;
-    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+'"><canvas width="64" height="64"'+(it.kind === "hat" ? ' class="hat"' : '')+' data-item="'+it.id+'" aria-hidden="true"></canvas><b>'+esc(it.name)+'</b>'+(PZ.owns(it.id) ? '<span class="pz-own">Owned</span>' : '')+act(it)+'</div>'; }).join("");
-  Array.prototype.forEach.call(box.querySelectorAll("canvas[data-item]"), function(c){
-    var it = PZ.item(c.getAttribute("data-item"));
-    if (it.kind === "hat") PZ.drawChick(c, {hat: it.id}); else PZ.drawItem(c, it.id); });
+  box.innerHTML = list.map(function(it){ var worn = PZ.isOn(it.id), pic;
+    if (it.kind === "device") pic = '<span class="pz-dev" aria-hidden="true"><span class="console" data-item="'+it.id+'">'+DEVMARK+'</span></span>';
+    else pic = '<canvas width="64" height="64"'+(it.kind === "sticker" ? '' : it.kind === "hat" ? ' class="hat"' : ' class="hat keep"')+' data-item="'+it.id+'" aria-hidden="true"></canvas>';
+    var own = PZ.owns(it.id) ? '<span class="pz-own">'+(it.price ? 'Owned' : 'Free')+'</span>' : '';
+    return '<div class="pz-tile'+(PZ.owns(it.id) ? '' : ' locked')+(worn ? ' worn' : '')+(it.kind === "device" ? ' dev' : '')+'">'+pic+'<b>'+esc(it.name)+'</b>'+own+act(it)+'</div>'; }).join("");
+  Array.prototype.forEach.call(box.querySelectorAll("[data-item]"), function(c){
+    var it = PZ.item(c.getAttribute("data-item")), w = PZ.wearing();
+    if (it.kind === "hat") PZ.drawChick(c, {hat: it.id});
+    else if (it.kind === "color") PZ.drawChick(c, {hat: null, color: it.id});
+    else if (it.kind === "fx") drawFx(c, it.id, .22);
+    else if (it.kind === "device") PZ.paintDevice(c, it.slot === "dcolor" ? it.id : w.dcolor, it.slot === "dstyle" ? it.id : w.dstyle);
+    else PZ.drawItem(c, it.id); });
 }
+/* a sparkle tile: the chick and one burst, t seconds in */
+function drawFx(c, id, t){ var o = PZ.drawChick(c, {hat: null}); if (o) PZ.drawSparkleAt(c.getContext("2d"), o.x + 10 * o.s, o.y + 9 * o.s, id, t, o.s); }
+/* the sparkle tiles loop while their tab is open (one still frame with reduced motion); the big chick shows a burst after Use */
+var meFx = 0;
+function fxLoop(){
+  var open = !$("p-fx").hidden, t = performance.now() / 1000;
+  if (open && !PZ.RM) Array.prototype.forEach.call(document.querySelectorAll('#fxs canvas[data-item]'), function(c, i){ drawFx(c, c.getAttribute("data-item"), (t + i * .17) % 1.1); });
+  if (meFx){ var u = t - meFx, f = PZ.wearing().fx; if (u > .6 || !f){ meFx = 0; PZ.drawChick($("me")); } else { var o = PZ.drawChick($("me")); if (o) PZ.drawSparkleAt($("me").getContext("2d"), o.x + 10 * o.s, o.y + 9 * o.s, f, PZ.RM ? .22 : u, o.s); } }
+  if ((open && !PZ.RM) || meFx) requestAnimationFrame(fxLoop); else fxRun = false;
+}
+var fxRun = false;
+function fxGo(){ if (!fxRun){ fxRun = true; requestAnimationFrame(fxLoop); } }
 function paintMe(){
   var st = PZ.load(); $("tk").textContent = String(st.tickets);
   PZ.drawChick($("me"));
   var w = PZ.wearing();
   $("wearing").innerHTML = w.stickers.length ? "" : '<span class="none">None</span>';
   w.stickers.forEach(function(id){ var c = document.createElement("canvas"); c.width = 28; c.height = 28; c.title = PZ.item(id).name; PZ.drawItem(c, id); $("wearing").appendChild(c); });
-  $("me").setAttribute("aria-label", "Your IT Chick" + (w.hat ? ", wearing the " + PZ.item(w.hat).name.toLowerCase() : "") + (w.stickers.length ? ", with " + w.stickers.length + " sticker" + (w.stickers.length > 1 ? "s" : "") : ""));
+  $("me").setAttribute("aria-label", "Your IT Chick: " + PZ.item(w.color).name.toLowerCase() + (w.hat ? ", wearing the " + PZ.item(w.hat).name.toLowerCase() : "") + (w.stickers.length ? ", with " + w.stickers.length + " sticker" + (w.stickers.length > 1 ? "s" : "") : "") + (w.fx ? ", " + PZ.item(w.fx).name.toLowerCase() + " sparkles" : ""));
+  PZ.paintDevice($("devnow"));
+  var dc = PZ.item(w.dcolor), ds = PZ.item(w.dstyle); $("devsay").textContent = "Your desk device: " + ds.name.toLowerCase() + ", " + dc.name.toLowerCase() + ".";
   var log = st.log.slice(0, 5);
   $("logbox").innerHTML = log.length ? '<ul class="pz-log" aria-label="Your last tickets">'+log.map(function(l){ return '<li><span>'+esc(gameName(l.k))+'</span><span><b>+'+l.n+'</b>'+(l.b ? ' <small>(includes +'+PZ.RULES.dailyBonus+' daily bonus)</small>' : '')+'</span></li>'; }).join("")+'</ul>' : '';
 }
@@ -192,7 +242,9 @@ var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", su
   pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
   bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Beat Hop"};
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
-function paintAll(){ paintMe(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS); }
+function slot(n){ return PZ.DEVICE.filter(function(d){ return d.slot === n; }); }
+function paintAll(){ paintMe(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);
+  paintTiles($("colors"), PZ.COLORS); paintTiles($("fxs"), PZ.FX); paintTiles($("dcolors"), slot("dcolor")); paintTiles($("dstyles"), slot("dstyle")); fxGo(); }
 $("tkicon").innerHTML = TK;
 
 /* ---------- taps ---------- */
@@ -203,13 +255,14 @@ document.getElementById("app").addEventListener("click", function(e){
     if (b.getAttribute("aria-disabled") === "true"){ AFX && AFX.sfx("no"); msgFor(it, "You need " + PZ.tk(it.price - PZ.tickets()).replace(" ", " more ") + "."); return; }
     if (sure !== id){ sure = id; clearTimeout(sureT); sureT = setTimeout(function(){ sure = null; paintAll(); }, 3500); AFX && AFX.sfx("tap"); paintAll(); focusBack(id, "buy"); return; }
     sure = null; clearTimeout(sureT);
-    if (PZ.buy(id)){ AFX && AFX.sfx("best"); if (it.kind === "music"){ setTimeout(function(){ play(id); focusBack(id, "play"); }, 700); } }   /* a new tune plays after the prize jingle */
+    if (PZ.buy(id)){ AFX && AFX.sfx("best"); if (it.kind === "music"){ setTimeout(function(){ play(id); focusBack(id, "play"); }, 700); } if (it.kind === "fx" && PZ.isOn(id)) meFx = performance.now() / 1000; }   /* a new tune plays after the prize jingle */
     paintAll(); focusBack(id, it.kind === "music" ? "play" : "wear"); return;
   }
   if ((b = e.target.closest("[data-play]"))){ var pid = b.getAttribute("data-play"); if (player.on && player.id === pid) stop(); else play(pid); focusBack(pid, "play"); return; }
   if ((b = e.target.closest("[data-wear]"))){ var wid = b.getAttribute("data-wear"), w = PZ.wearing();
     var wit = PZ.item(wid), full = wit.kind === "sticker" && w.stickers.length >= 3 && w.stickers.indexOf(wid) < 0, off = full ? PZ.item(w.stickers[0]).name : "";
-    if (w.hat === wid || w.stickers.indexOf(wid) > -1) PZ.unwear(wid); else PZ.wear(wid);
+    if (PZ.isOn(wid)){ if (wit.kind !== "color" && wit.kind !== "device") PZ.unwear(wid); }   /* a color or device part stays on until another is picked */
+    else { PZ.wear(wid); if (wit.kind === "fx") meFx = performance.now() / 1000; }
     if (full) msgFor(wit, "You can wear 3 stickers at a time, so the " + off.toLowerCase() + " sticker came off. It’s still yours.");
     AFX && AFX.sfx("flip"); paintAll(); focusBack(wid, "wear"); return; }
 });
@@ -223,11 +276,11 @@ $("tempo").onchange = function(){ keep(); if (player.on) play(player.id); else p
 $("less").onclick = function(){ player.less = !player.less; keep(); if (player.on) play(player.id); else paintPlayer(); };
 /* tabs: arrow keys move between them */
 var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-function pick(t, focus){ tabs.forEach(function(x){ var on = x === t; x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1; $(x.getAttribute("aria-controls")).hidden = !on; }); if (focus) t.focus();
+function pick(t, focus){ tabs.forEach(function(x){ var on = x === t; x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1; $(x.getAttribute("aria-controls")).hidden = !on; }); if (focus) t.focus(); fxGo();
   try { sessionStorage.setItem("itchick-prizes-tab", t.id); } catch(e){} }
 tabs.forEach(function(t, i){ t.onclick = function(){ pick(t); }; t.onkeydown = function(e){ var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (d){ e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } }; });
 try { var tsv = sessionStorage.getItem("itchick-prizes-tab"), tt = tsv && $(tsv); if (tt) pick(tt); } catch(e){}
-if (/#(stickers?|hats?|music)$/.test(location.hash)){ var h = location.hash.replace(/s?$/, "").slice(1); if ($("t-" + h)) pick($("t-" + h)); }
+if (/#(stickers?|hats?|music|colors?|sparkles|desk)$/.test(location.hash)){ var h = location.hash.replace(/s?$/, "").slice(1); h = {sparkle: "fx", desk: "device"}[h] || h; if ($("t-" + h)) pick($("t-" + h)); }
 document.addEventListener("visibilitychange", function(){ if (document.hidden && player.on){ player.on = false; paintAll(); } });
 PZ.on(function(){ paintMe(); });
 paintAll();

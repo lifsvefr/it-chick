@@ -803,7 +803,7 @@ function lockIn(k){
     G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
     var pts = TUNE.pts.right + Math.max(0, Math.round(TUNE.pts.speed - TUNE.pts.speedLoss * Math.max(0, secs - 1.5))) + TUNE.pts.streak * Math.min(5, G.streak - 1);
     if (G.mode === "endless") pts = Math.round(pts * (1 + .05 * G.k));
-    G.score += pts; entry.pts = pts; sfx("right", Math.min(7, G.streak - 1)); burst(nx, ny, 22); popup(sx(nx), sy(ny - 8), "+" + pts, P.gold);
+    G.score += pts; entry.pts = pts; sfx("right", Math.min(7, G.streak - 1)); burst(nx, ny, 22); spark(nx, ny - 2, 10); popup(sx(nx), sy(ny - 8), "+" + pts, P.gold);
     var heart = G.mode === "endless" && G.streak % 5 === 0 && G.lives < TUNE.maxLives;
     if (heart){ G.lives++; popup(W - 18, 12, "+1 EGG", P.cream); }
     say("Right! " + CORE.plain(c.opts[k].t) + ". " + CORE.plain(whyOf(c.opts[k])) + " " + pts + " points." + (G.streak > 1 ? " Streak: " + G.streak + " in a row." : "") + (heart ? " You win an egg. You have " + G.lives + " eggs now." : ""));
@@ -898,6 +898,7 @@ function chickCenter(c){
     G.score += pw ? TUNE.pts.power : TUNE.pts.seed;
     if (pw && G.play && M.seed[i] === 2) G.regrow.push({i: i, t: TUNE.regrow});
     if (pw){ scare(); } else peckTick();
+    spark(MX + x * T + 4, MY + y * T + 2, pw ? 6 : 3);
     if (G.seedsLeft <= 0 && G.play){ fieldClear(); return true; }
     if (G.seedsLeft <= 0){ G.score += TUNE.pts.field; G.fields++; popup(sx(MX + x * T + 4), sy(MY + y * T - 4), "FIELD +" + TUNE.pts.field, P.sage); sfx("field"); }
   }
@@ -1139,7 +1140,7 @@ function draw(now){
     g.fillStyle = root.ChickPix ? root.ChickPix.C.g1 : "#a9d18e"; g.fillRect(0, MY, W, FH);
     g.save(); g.translate(G.M.ox, G.M.oy); g.scale(G.M.Z, G.M.Z);
     g.drawImage(G.art, 0, MY, W, T * G.M.H);
-    if (DRAW.seeds) seeds(now); nests(now); if (DRAW.actors){ henDraw(now); glitches(now); chick(now); }
+    if (DRAW.seeds) seeds(now); nests(now); if (DRAW.actors){ henDraw(now); glitches(now); chick(now); } sparks();
   }
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
   if (G.M) g.restore();
@@ -1328,6 +1329,9 @@ function henDraw(now){
 }
 /* a chick sprite s px across, with the hat from the Prize Counter if one is worn (shared/prizes.js ICAPrizes.drawWorn) */
 function worn(spr, x, y, s){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y, s); else g.drawImage(spr, x, y, s, s); }
+/* peck sparkles from the Prize Counter (shared/prizes.js), in field px: the chick is drawn at half size, so a sparkle pixel is .5 */
+function spark(x, y, n){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkle) try { PZ.sparkle(g, x, y, {n: n, s: .5}); } catch(e){} }
+function sparks(){ var PZ = root.ICAPrizes; if (PZ && PZ.sparkles) try { PZ.sparkles(g); } catch(e){} }
 function chick(now){
   if (G.hide) return;   /* drawn in the coop door (hiding()) */
   var c = G.chick, x = px(c.x) - 5, y = py(c.y) - 6, f = c.face < 0, spr;
