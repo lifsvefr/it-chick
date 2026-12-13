@@ -167,7 +167,10 @@
 .lb{display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;text-align:center;padding:8px 4px;border-radius:8px;background:var(--lbc,#ffd65c);color:#3b2419;box-shadow:0 3px 0 var(--hEdge);min-height:44px}
 .lb .nm{font-size:.8em;letter-spacing:.02em}
 .lb .sub{font-size:.74em;line-height:1.25;color:#3b2419}
-.lb .hi{justify-self:center;font-size:.76em;padding:3px 5px}
+.lb{grid-template-columns:minmax(0,1fr)}
+.lb .hi{justify-self:center;font-size:.76em;padding:3px 5px;flex-direction:column;gap:2px;white-space:normal;text-align:center;max-width:100%}
+.lb .hi i,.lb .hi b{white-space:nowrap}
+@media (max-width:599px){.lb .nm{font-size:.72em;letter-spacing:0;overflow-wrap:normal;word-break:normal}.lb .hi{font-size:.7em}}
 .c1{--lbc:#8fd0cc}.c2{--lbc:#b9e19c}.c3{--lbc:#f2a58a}.c4{--lbc:#ffd65c}.c5{--lbc:#f6968c}.c6{--lbc:#cfe7f7}
 /* the small game screens keep the arcade's display colours */
 .gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative}
