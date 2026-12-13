@@ -5,7 +5,10 @@
      get the whole paragraph highlighted instead), and the page scrolls along.
    - Starts from the first paragraph on screen. While it plays, tap any paragraph to jump there.
    - Pause is done as stop-and-remember (pause() is unreliable on Android); resume restarts the current sentence.
-   - At the end of a page it goes on to the next page by itself.
+   - At the end of a page it goes on to the next page by itself, but only if the device really spoke on this page.
+   - If the device's voice fails (no sound, an error, or "done" before it could have spoken), it tries the sentence
+     once more, then stops with a message. Before 13 Dec 2026 a failing voice skipped every sentence at once and
+     raced to the end of the book in silence.
    Usage: ICAListen.attach(articleEl, {button: el, next: function(){ return the next-page link or null }}). */
 (function(){
   "use strict";
@@ -13,6 +16,7 @@
   if (!SS || !U){ window.ICAListen = {attach: function(){}, supported: false, stop: function(){}}; return; }
   var HL = !!(window.CSS && CSS.highlights && window.Highlight);
   var art = null, opts = {}, list = [], at = 0, playing = false, bar = null, token = 0, voices = [];
+  var spoke = false, fails = 0, note = "";   /* spoke: the voice really started on this page; fails: failures in a row */
   var RATES = [0.8, 1, 1.2, 1.5];
   function st(){ try { return ICA.load().settings; } catch(e){ return {}; } }
   function save(){ try { ICA.save(true); } catch(e){} }
@@ -76,9 +80,20 @@
     if (at >= list.length){ finish(); return; }
     var s = list[at], u = new U(s.text), lang = langOf(s.text), v = voiceFor(lang);
     u.lang = v ? v.lang : lang; if (v) u.voice = v; u.rate = rate();
-    u.onend = function(){ if (my !== token || !playing) return; at++; speak(); };
-    u.onerror = function(e){ if (my !== token || !playing) return; if (e && (e.error === "interrupted" || e.error === "canceled")) return; at++; speak(); };
-    show(); SS.speak(u);
+    var t0 = Date.now(), started = false;
+    u.onstart = function(){ if (my !== token) return; started = true; spoke = true; fails = 0; if (note){ note = ""; ui(); } };
+    u.onend = function(){ if (my !== token || !playing) return;
+      if (!started && Date.now() - t0 < 300) return failed(my);     /* "done" with no sound: the voice didn't work */
+      fails = 0; at++; speak(); };
+    u.onerror = function(e){ if (my !== token || !playing) return; if (e && (e.error === "interrupted" || e.error === "canceled")) return; failed(my); };
+    show(); try { SS.resume(); } catch(e){} SS.speak(u);
+  }
+  function failed(my){
+    fails++;
+    if (fails === 1){ setTimeout(function(){ if (my === token && playing){ SS.cancel(); setTimeout(function(){ if (my === token && playing) speak(); }, 60); } }, 250); return; }   /* try once more */
+    if (fails === 2 && spoke){ at++; speak(); return; }                                                     /* one bad sentence: skip it */
+    playing = false; token++; SS.cancel(); fails = 0;
+    note = "Your device didn’t read this aloud. Check that sound is on, or pick another voice, then tap Play."; ui();
   }
   function show(){
     var s = list[at]; if (!s) return;
@@ -89,12 +104,12 @@
     if (r.top < 70 || r.bottom > innerHeight - bh - 16) window.scrollBy({top: r.top - innerHeight * 0.3, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
   function clearShow(){ if (HL) CSS.highlights.delete("ra-now"); if (art) art.querySelectorAll(".ra-on").forEach(function(e){ e.classList.remove("ra-on"); }); }
-  function play(){ if (!list.length) build(); if (!list.length) return; playing = true; SS.cancel(); speak(); ui(); }
+  function play(){ if (!list.length) build(); if (!list.length) return; playing = true; fails = 0; note = ""; SS.cancel(); speak(); ui(); }
   function pause(){ playing = false; token++; SS.cancel(); ui(); }
   function stop(){ playing = false; token++; SS.cancel(); clearShow(); if (bar){ bar.remove(); bar = null; } document.documentElement.classList.remove("ra-open"); }
   function finish(){
     var nx = opts.next && opts.next();
-    if (nx){ try { sessionStorage.setItem("itchick-listen-go", "1"); } catch(e){} playing = false; nx.click(); return; }
+    if (nx && spoke){ try { sessionStorage.setItem("itchick-listen-go", "1"); } catch(e){} playing = false; nx.click(); return; }
     stop();
   }
   function firstOnScreen(){
@@ -113,7 +128,7 @@
     if (!bar){
       bar = document.createElement("div"); bar.className = "ra-bar noprint"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Listen controls");
       bar.innerHTML = '<button type="button" data-ra="back" aria-label="Previous sentence">⏮</button><button type="button" data-ra="toggle" class="ra-main"></button><button type="button" data-ra="fwd" aria-label="Next sentence">⏭</button>' +
-        '<button type="button" data-ra="rate" aria-label="Reading speed"></button><label class="ra-v"><span class="sr">Voice</span><select aria-label="Voice"></select></label><button type="button" data-ra="stop" aria-label="Stop listening">✕</button>';
+        '<button type="button" data-ra="rate" aria-label="Reading speed"></button><label class="ra-v"><span class="sr">Voice</span><select aria-label="Voice"></select></label><button type="button" data-ra="stop" aria-label="Stop listening">✕</button><p class="ra-note" role="status" hidden></p>';
       document.body.appendChild(bar); document.documentElement.classList.add("ra-open"); fillVoices();
       bar.addEventListener("click", function(e){
         var b = e.target.closest("[data-ra]"); if (!b) return; var k = b.getAttribute("data-ra");
@@ -127,6 +142,7 @@
     }
     var t = bar.querySelector(".ra-main"); t.textContent = playing ? "⏸ Pause" : "▶ Play"; t.setAttribute("aria-label", playing ? "Pause" : "Play");
     bar.querySelector('[data-ra="rate"]').textContent = rate() + "×";
+    var nt = bar.querySelector(".ra-note"); nt.textContent = note; nt.hidden = !note;
     if (opts.button) opts.button.setAttribute("aria-pressed", String(!!bar));
   }
 
@@ -144,7 +160,7 @@
     stop: stop,
     /* call after each page is drawn */
     attach: function(el, o){
-      art = el; opts = o || {}; list = []; at = 0;
+      art = el; opts = o || {}; list = []; at = 0; spoke = false; fails = 0;
       if (opts.button) opts.button.onclick = function(){ if (bar){ stop(); return; } build(); at = firstOnScreen(); play(); };
       var go = false; try { go = sessionStorage.getItem("itchick-listen-go") === "1"; sessionStorage.removeItem("itchick-listen-go"); } catch(e){}
       if (go){ build(); at = 0; playing = true; setTimeout(function(){ SS.cancel(); speak(); ui(); }, 300); }
