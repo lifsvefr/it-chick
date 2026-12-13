@@ -98,15 +98,23 @@ P.HATS = [
   {id: "h-pirate", name: "Pirate hat", price: 60, rows: ["...KKKKKKKK...", ".KKNNNNNNNNKK.", "KNNNNNWWNNNNNK", "KNNNNWKKWNNNNK", "KYNNNNWWNNNNYK", ".KYYYYYYYYYYK.", "..KKKKKKKKKK.."]}
 ];
 /* chick colors (Dec 2026): one at a time; "Yellow chick" is the normal chick, free and always owned. A color is a palette
-   swap of the chick's body: Y body, y body shade, F the brown marks round the eyes (lighter on dark bodies, so the eyes read) */
-P.CHICK_BODY = {Y: "#ffd65c", y: "#ecaa3e", F: "#8c5c3e"};
+   swap of the chick's body only: Y body, y body shade. The round glasses (F, the brown frames round the eyes) stay the
+   normal brown in every color (owner, 14 Dec 2026), so no color swaps F. The black chick's body is a cool charcoal a
+   little lighter than the outline, so the warm brown frames and the outline both read on it. */
+P.CHICK_BODY = {Y: "#ffd65c", y: "#ecaa3e"};
+P.FRAMES = "#8c5c3e";
 P.COLORS = [
   {id: "c-yellow", name: "Yellow chick", price: 0, swap: null},
-  {id: "c-gray", name: "Gray chick", price: 50, swap: {Y: "#d4d0c8", y: "#a9a49c", F: "#6c665f"}},
-  {id: "c-brown", name: "Brown chick", price: 55, swap: {Y: "#c98f5c", y: "#a36a3c", F: "#5e3a22"}},
-  {id: "c-white", name: "White chick", price: 60, swap: {Y: "#f7f2e6", y: "#d8cdb8", F: "#a8977c"}},
-  {id: "c-mint", name: "Mint chick", price: 70, swap: {Y: "#a9e4c6", y: "#74c4a0", F: "#3d7f62"}},
-  {id: "c-black", name: "Black chick", price: 80, swap: {Y: "#55535e", y: "#403e48", F: "#a19eae"}}
+  {id: "c-gray", name: "Gray chick", price: 50, swap: {Y: "#d4d0c8", y: "#a9a49c"}},
+  {id: "c-brown", name: "Brown chick", price: 55, swap: {Y: "#c98f5c", y: "#a36a3c"}},
+  {id: "c-white", name: "White chick", price: 60, swap: {Y: "#f7f2e6", y: "#d8cdb8"}},
+  {id: "c-mint", name: "Mint chick", price: 70, swap: {Y: "#a9e4c6", y: "#74c4a0"}},
+  /* the pastel set (Dec 2026): the same price as Mint, so Mint is not the only soft color */
+  {id: "c-pink", name: "Pink chick", price: 70, swap: {Y: "#f9bfd6", y: "#e695b8"}},
+  {id: "c-sky", name: "Sky blue chick", price: 70, swap: {Y: "#b0dcf7", y: "#7fb8e2"}},
+  {id: "c-lavender", name: "Lavender chick", price: 70, swap: {Y: "#d3c2f2", y: "#ab95dc"}},
+  {id: "c-peach", name: "Peach chick", price: 70, swap: {Y: "#ffcfa8", y: "#f2a676"}},
+  {id: "c-black", name: "Black chick", price: 80, swap: {Y: "#45435a", y: "#323045"}}
 ];
 /* peck sparkles (Dec 2026): one at a time, none at first. A short burst of pixel shapes when the chick pecks, eats or
    gets an answer right (P.sparkle / P.sparkles below). shapes: rows in PAL letters (k = a dark outline added round them) */
@@ -148,9 +156,22 @@ P.item = function(id){ return BY[id] || null; };
    bought both gets the mix's 25 tickets back */
 var MERGED = {"mix-amber": "swarm", "mix-lofirun": "epoch", "prism-mix": "prism"};
 
+/* play tokens (Dec 2026, owner-approved): only the arcade's Just for fun games cost a token, 1 a run. 3 free tokens a day
+   (never more than 3), and earned ones that never expire: +1 for a lesson finished for the first time, +3 for a unit, a
+   starter gift of 10 once, and a trade of 50 tickets for 3 tokens (one run wins at most about 9 tickets + the 5 daily
+   bonus, so a run never pays for its own token). Lessons, lesson games and the learning modes stay free. */
+var TOK = {free: 3, lesson: 1, unit: 3, gift: 10, tradeTickets: 50, tradeTokens: 3};
+P.TOK = TOK;
+/* the runs that cost a token: game id -> name (the board family of each Just for fun mode) */
+P.FUN = {coopplay: "Coop Corners: Just for fun", colorplay: "Dye Shed: Just for fun"};
+
 /* ---------- store ---------- */
 function blankWear(){ return {hat: null, stickers: [], color: DEF.color, fx: null, dcolor: DEF.dcolor, dstyle: DEF.dstyle}; }
-function blank(){ return {v: 1, tickets: 0, earned: 0, spent: 0, day: "", dayEarned: 0, bonusDay: "", own: {drive: 1, "c-yellow": 1, "d-lilac": 1, "ds-classic": 1}, wear: blankWear(), log: [], last: null}; }
+/* play tokens (Dec 2026): tok = earned tokens (never expire), free = free tokens left on freeDay (back to 3 each local day),
+   gift = the starter gift was given (1), paidL / paidU = lesson and unit ids that already paid a token, chalDay = the day
+   Today's Challenge used its free start, tlog = the last token changes */
+function blank(){ return {v: 1, tickets: 0, earned: 0, spent: 0, day: "", dayEarned: 0, bonusDay: "", own: {drive: 1, "c-yellow": 1, "d-lilac": 1, "ds-classic": 1}, wear: blankWear(), log: [], last: null,
+  tok: 0, free: 0, freeDay: "", gift: 0, paidL: {}, paidU: {}, chalDay: "", tlog: []}; }
 function int(n){ n = Math.floor(+n); return isFinite(n) && n > 0 ? n : 0; }
 function fill(s){
   var b = blank(); if (!s || typeof s !== "object") return b;
@@ -170,6 +191,11 @@ function fill(s){
   if (!okFor(s.wear.dcolor, "device", "dcolor")) s.wear.dcolor = DEF.dcolor;
   if (!okFor(s.wear.dstyle, "device", "dstyle")) s.wear.dstyle = DEF.dstyle;
   if (!Array.isArray(s.log)) s.log = [];
+  /* Dec 2026: play tokens (saves from before have none: no earned tokens, the 3 free ones arrive today, the gift not given yet) */
+  s.tok = int(s.tok); s.free = Math.min(TOK.free, int(s.free)); s.gift = s.gift ? 1 : 0;
+  if (typeof s.freeDay !== "string") s.freeDay = ""; if (typeof s.chalDay !== "string") s.chalDay = "";
+  ["paidL", "paidU"].forEach(function(k){ if (!s[k] || typeof s[k] !== "object" || Array.isArray(s[k])) s[k] = {}; });
+  if (!Array.isArray(s.tlog)) s.tlog = [];
   return s;
 }
 P.load = function(){
@@ -222,6 +248,56 @@ P.tickets = function(){ return P.load().tickets; };
 /* "1 ticket", "0 tickets", "7 tickets" (P.tk(n, true) types capitals; the toast and strip now type sentence case and let CSS show capitals) */
 P.tk = function(n, caps){ var w = n === 1 ? "ticket" : "tickets"; return n + " " + (caps ? w.toUpperCase() : w); };
 
+/* ---------- play tokens (Dec 2026) ----------
+   P.tokens()                 {free, earned, total} (free ones back to 3 on a new local day)
+   P.useToken(gameId)         charge 1 token for a run that is starting (free ones first); false when there are none
+   P.canPlay(gameId)          a run of gameId can start now (it costs nothing, or a token is there)
+   P.addTokens(n, why)        earned tokens (+ a toast)
+   P.buyTokens()              trade 50 tickets for 3 tokens; false when the tickets are short
+   P.lessonDone(lid, uid)     a lesson finished for the first time (+1), and its unit too when uid is given (+3); each id pays once
+   P.giveStarter(from)        the starter gift (10 tokens), once ever, with a friendly note
+   P.startChallenge()         Today's Challenge: "free" (the day's free start), "token", or false (no free start, no token) */
+P.tok = function(n){ return n + " " + (n === 1 ? "token" : "tokens"); };
+function refill(st){ var d = today(); if (st.freeDay !== d){ st.freeDay = d; st.free = TOK.free; } return st; }
+function tlog(st, n, why){ st.tlog.unshift({n: n, w: String(why || ""), t: Date.now()}); st.tlog = st.tlog.slice(0, 12); }
+P.tokens = function(){ var st = refill(P.load()); return {free: st.free, earned: st.tok, total: st.free + st.tok}; };
+P.costs = function(gameId){ return Object.prototype.hasOwnProperty.call(P.FUN, String(gameId)); };
+P.canPlay = function(gameId){ return !P.costs(gameId) || P.tokens().total > 0; };
+P.useToken = function(gameId){
+  var st = refill(P.load());
+  if (st.free > 0) st.free--; else if (st.tok > 0) st.tok--; else return false;
+  tlog(st, -1, gameId); P.save();
+  var t = P.tokens(); say("1 token used. You have " + P.tok(t.total) + " left.");
+  return true;
+};
+P.addTokens = function(n, why, o){
+  n = int(n); if (!n) return 0; var st = P.load(); st.tok += n; tlog(st, n, why); P.save();
+  if (!(o && o.quiet)) tokToast(n, o && o.label); return n;
+};
+P.canTrade = function(){ return P.load().tickets >= TOK.tradeTickets; };
+P.buyTokens = function(){
+  var st = P.load(); if (st.tickets < TOK.tradeTickets) return false;
+  st.tickets -= TOK.tradeTickets; st.spent += TOK.tradeTickets; st.tok += TOK.tradeTokens; tlog(st, TOK.tradeTokens, "trade"); P.save();
+  say("You traded " + TOK.tradeTickets + " tickets for " + P.tok(TOK.tradeTokens) + ". You have " + P.tok(P.tokens().total) + " now.");
+  return true;
+};
+P.lessonDone = function(lessonId, unitId){
+  var st = P.load(), n = 0, parts = [], unit = false; lessonId = String(lessonId || "");
+  if (lessonId && !st.paidL[lessonId]){ st.paidL[lessonId] = 1; n += TOK.lesson; parts.push("lesson +" + TOK.lesson); }
+  if (unitId && !st.paidU[unitId]){ st.paidU[unitId] = 1; n += TOK.unit; parts.push("unit +" + TOK.unit); unit = true; }
+  if (!n){ P.save(); return 0; }
+  return P.addTokens(n, unit ? "unit" : "lesson", {label: parts.length > 1 ? parts.join(" · ") : ""});
+};
+P.giveStarter = function(from){
+  var st = P.load(); if (st.gift) return false;
+  st.gift = 1; st.giftFrom = String(from || ""); st.tok += TOK.gift; tlog(st, TOK.gift, "gift"); P.save(); giftNote(); return true;
+};
+P.challengeFree = function(){ return P.load().chalDay !== today(); };
+P.startChallenge = function(){
+  var st = P.load(); if (st.chalDay !== today()){ st.chalDay = today(); P.save(); return "free"; }
+  return P.useToken("today") ? "token" : false;
+};
+
 /* ---------- spending and wearing ---------- */
 P.owns = function(id){ return !!P.load().own[id]; };
 P.canBuy = function(id){ var it = BY[id]; return !!it && !P.owns(id) && P.load().tickets >= it.price; };
@@ -267,12 +343,14 @@ P.hat = function(){ var id = P.load().wear.hat, it = id && BY[id]; return it ? {
 
 /* the chick color (Dec 2026): P.tint(spr) gives the chick sprite (any 20 x 20 ChickPix chick canvas, or a mirrored copy)
    in the worn color: every pixel of the body colors (P.CHICK_BODY) is swapped. The plain sprite when the chick is yellow.
-   Cached per sprite and color. P.chickColor() gives the worn body colors {Y, y, F} (for a game's own extra chick pixels). */
+   Cached per sprite and color. P.chickColor() gives the worn body colors {Y, y} and the frames F (always the normal
+   brown) for a game's own extra chick pixels. */
 var tinted = typeof WeakMap === "function" ? new WeakMap() : null;
 function hexRGB(h){ var n = parseInt(String(h).slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; }
 P.chickColor = function(colorId){
   var id = colorId !== undefined ? colorId : P.load().wear.color, it = id && BY[id];
-  return it && it.kind === "color" && it.swap ? it.swap : P.CHICK_BODY;
+  var sw = it && it.kind === "color" && it.swap ? it.swap : P.CHICK_BODY;
+  return {Y: sw.Y, y: sw.y, F: P.FRAMES};
 };
 P.tint = function(spr, colorId){
   var id = colorId !== undefined ? colorId : P.load().wear.color, it = id && BY[id];
@@ -412,13 +490,17 @@ P.drawItem = function(cv, id){
 /* ---------- the ticket toast in the games (a small pill at the top; no sound) ---------- */
 function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
 P.TICKET_SVG = '<svg class="pz-tk" viewBox="0 0 12 8" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><path d="M0 0h12v3h-1v2h1v3H0V5h1V3H0z" fill="#ffd65c"/><path d="M0 0h12v1H0zM0 7h12v1H0zM0 0h1v3H0zM11 0h1v3h-1zM0 5h1v3H0zM11 5h1v3h-1zM4 2h1v1H4zM4 5h1v1H4z" fill="#3b2419"/></svg>';
+function pill(){
+  var el = document.getElementById("pz-toast");
+  if (!el){ el = document.createElement("div"); el.id = "pz-toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite");
+    el.style.cssText = "position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);z-index:9999;pointer-events:none;display:flex;align-items:center;gap:8px;padding:7px 12px;background:#2b1a12;color:#ffd65c;border:3px solid #ffd65c;box-shadow:0 3px 0 #3b2419;font:700 13px/1.2 Silkscreen,'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap;transition:opacity .3s";
+    document.body.appendChild(el); }
+  return el;
+}
 function toast(r){
   if (!r || !root.document || !document.body || P.quiet) return;
   try {
-    var el = document.getElementById("pz-toast");
-    if (!el){ el = document.createElement("div"); el.id = "pz-toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite");
-      el.style.cssText = "position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);z-index:9999;pointer-events:none;display:flex;align-items:center;gap:8px;padding:7px 12px;background:#2b1a12;color:#ffd65c;border:3px solid #ffd65c;box-shadow:0 3px 0 #3b2419;font:700 13px/1.2 Silkscreen,'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap;transition:opacity .3s";
-      document.body.appendChild(el); }
+    var el = pill();
     /* on screen: "+12 TICKETS (DAILY +5 · BEST +2)", typed in sentence case and shown in capitals by CSS; a screen reader
        hears the sentence in the hidden span instead */
     var extra = [], said = [], score = r.n - r.daily - r.best;
@@ -431,6 +513,108 @@ function toast(r){
     el.style.opacity = "1"; clearTimeout(toast.t); toast.t = setTimeout(function(){ el.style.opacity = "0"; }, 2600);
   } catch(e){}
 }
+
+/* ---------- tokens on screen (Dec 2026): the token icon, the token toast, the starter gift note, the title line, the
+   out-of-tokens screen and the hub line. One small stylesheet for all of them is added to the page the first time. ---------- */
+var COIN = ["...KKKK...", ".KKYYYYKK.", ".KYWWYYyK.", "KYWYMMMYyK", "KYYMYYYMyK", "KYYMYYYMyK", "KYYYMMMyyK", ".KYYYYyyK.", ".KKyyyyKK.", "...KKKK..."];
+P.TOKEN_SVG = (function(){
+  var by = {}; COIN.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var c = r[i]; if (c === ".") continue; (by[c] = by[c] || []).push("M" + i + " " + j + "h1v1h-1z"); } });
+  return '<svg class="tk-coin" viewBox="0 0 10 10" aria-hidden="true" focusable="false" shape-rendering="crispEdges">' + Object.keys(by).map(function(c){ return '<path d="' + by[c].join("") + '" fill="' + PAL[c] + '"/>'; }).join("") + '</svg>';
+})();
+var TKCSS = '.tk-coin{width:1.15em;height:1.15em;flex:none;vertical-align:-.2em;image-rendering:pixelated}' +
+  '.tk-line{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:0;padding:7px 10px;background:#2b1a12;color:#ffd65c;border:2px solid #ffd65c;border-radius:6px;box-shadow:0 3px 0 rgba(0,0,0,.3);font:700 12.5px/1.3 Silkscreen,"JetBrains Mono",monospace;letter-spacing:.05em;text-transform:uppercase;text-align:center}' +
+  '.tk-line .tk-coin{width:20px;height:20px}.tk-line .tk-sub{flex-basis:100%;font:400 13px/1.3 "Atkinson Hyperlegible",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#f6ead2}' +
+  '.tk-line.zero{border-color:#f6968c;color:#f6c8c0}' +
+  '.tk-out{display:grid;gap:12px;justify-items:center;text-align:center;padding:18px 16px 20px;background:#2b1a12;color:#f6ead2;border:3px solid #ffd65c;border-radius:10px;box-shadow:0 0 0 3px #3b2419,0 8px 0 rgba(0,0,0,.35);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;max-width:520px;margin:8px auto;box-sizing:border-box}' +
+  '.tk-out .tk-big{width:56px;height:56px}' +
+  '.tk-out h2{margin:0;font:700 22px/1.15 Silkscreen,"JetBrains Mono",monospace;letter-spacing:.06em;color:#ffd65c;text-transform:uppercase}' +
+  '.tk-out .tk-lead{margin:0;font:400 22px/1.15 VT323,"JetBrains Mono",monospace;color:#fffcf0}' +
+  '.tk-out ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;text-align:left;width:100%}' +
+  '.tk-out li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start;padding:8px 10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,214,92,.35);border-radius:6px;line-height:1.35;font-size:15px}' +
+  '.tk-out li>span:first-child{font:700 14px/1.35 Silkscreen,monospace;color:#ffd65c;text-align:center}' +
+  '.tk-out li b{color:#ffd65c}' +
+  '.tk-out .tk-btns{display:grid;gap:8px;width:100%}' +
+  '.tk-out .tk-btns h3{margin:6px 0 0;font:700 12px/1.3 Silkscreen,monospace;letter-spacing:.08em;color:#a3c79a;text-transform:uppercase}' +
+  '.tk-out .btn{min-height:44px;justify-content:center;width:100%;box-sizing:border-box}' +
+  '.tk-out .tk-buy{background:#ffd65c;color:#2b1a12;border:2px solid #ffd65c;font-weight:700}' +
+  '.tk-out .tk-buy .pz-tk{width:24px;height:16px;vertical-align:-3px}' +
+  '#tk-gift{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10000;pointer-events:none;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;padding:12px 16px;background:#2b1a12;color:#fffcf0;border:3px solid #ffd65c;border-radius:10px;box-shadow:0 0 0 3px #3b2419,0 6px 0 rgba(0,0,0,.35);font:400 15px/1.35 "Atkinson Hyperlegible",system-ui,sans-serif;transition:opacity .4s}' +
+  '#tk-gift .tk-coin{width:40px;height:40px}#tk-gift b{display:block;font:700 14px/1.3 Silkscreen,monospace;letter-spacing:.05em;color:#ffd65c;text-transform:uppercase}' +
+  '.tk-hub{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:8px 12px;background:#2b1a12;color:#f6ead2;border:2px solid #ffd65c;border-radius:8px;box-shadow:0 3px 0 rgba(0,0,0,.25);font:400 14px/1.35 "Atkinson Hyperlegible",system-ui,sans-serif}' +
+  '.tk-hub .tk-coin{width:30px;height:30px}.tk-hub .tk-n{font:700 15px/1.2 Silkscreen,monospace;letter-spacing:.04em;color:#ffd65c;text-transform:uppercase;white-space:nowrap}.tk-hub .tk-n b{font-size:20px}' +
+  '.tk-hub .tk-x{min-width:0}' +
+  '.tk-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}' +
+  '@media (prefers-reduced-motion:reduce){#tk-gift{transition:none}}';
+function css(){
+  if (!root.document || document.getElementById("tk-css")) return;
+  try { var st = document.createElement("style"); st.id = "tk-css"; st.textContent = TKCSS; (document.head || document.documentElement).appendChild(st); } catch(e){}
+}
+P.css = css;
+/* a polite message for screen readers when tokens change (the toast speaks for itself) */
+function say(t){
+  if (!root.document || !document.body || P.quiet) return;
+  try { var el = document.getElementById("tk-live");
+    if (!el){ el = document.createElement("p"); el.id = "tk-live"; el.className = "tk-sr"; el.setAttribute("aria-live", "polite"); el.setAttribute("role", "status");
+      el.style.cssText = "position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap"; document.body.appendChild(el); }
+    el.textContent = ""; setTimeout(function(){ el.textContent = t; }, 60); } catch(e){}
+}
+P.say = say;
+/* "+1 token", "+3 tokens": the ticket toast's pill with the token icon */
+function tokToast(n, label){
+  if (!root.document || !document.body || P.quiet) return;
+  try {
+    var el = pill();
+    el.innerHTML = '<span aria-hidden="true" style="display:flex;align-items:center;gap:8px;text-transform:uppercase">' + P.TOKEN_SVG.replace('class="tk-coin"', 'width="20" height="20"') + '<span>+' + P.tok(n) + '</span>' + (label ? '<span style="color:#7cc4c2">(' + esc(label) + ')</span>' : '') + '</span>' +
+      '<span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">You earned ' + P.tok(n) + ' for the arcade. You have ' + P.tok(P.tokens().total) + ' now.</span>';
+    el.style.opacity = "1"; clearTimeout(toast.t); toast.t = setTimeout(function(){ el.style.opacity = "0"; }, 3200);
+  } catch(e){}
+}
+/* the starter gift: a small card at the bottom for a few seconds (taps go through it; screen readers hear it once) */
+function giftNote(){
+  if (!root.document || !document.body || P.quiet) return;
+  try { css();
+    var el = document.getElementById("tk-gift"); if (!el){ el = document.createElement("div"); el.id = "tk-gift"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite"); document.body.appendChild(el); }
+    el.innerHTML = P.TOKEN_SVG + '<span><b>A gift from Mugi: ' + P.tok(TOK.gift) + '!</b>Use tokens to play the Just for fun games in the Arcade. You also get ' + TOK.free + ' free tokens every day.</span>';
+    el.style.opacity = "1"; clearTimeout(giftNote.t); giftNote.t = setTimeout(function(){ el.style.opacity = "0"; setTimeout(function(){ if (el.parentNode && el.style.opacity === "0") el.parentNode.removeChild(el); }, 500); }, 7000);
+  } catch(e){}
+}
+P.giftNote = giftNote;
+/* the line on a Just for fun title screen: "1 TOKEN TO PLAY · YOU HAVE 4" */
+P.tokenLine = function(){
+  css(); var t = P.tokens();
+  return '<p class="tk-line' + (t.total ? '' : ' zero') + '" data-tk-line aria-live="polite">' + lineInner(t) + '</p>';
+};
+function lineInner(t){
+  return P.TOKEN_SVG + '<span aria-hidden="true">1 token to play · you have ' + t.total + '</span>' +
+    '<span class="tk-sub" aria-hidden="true">' + (t.free ? t.free + ' free today' + (t.earned ? ' + ' + t.earned + ' earned' : '') : t.earned ? t.earned + ' earned' : 'Out of tokens. ' + TOK.free + ' free ones come back tomorrow.') + '</span>' +
+    '<span class="tk-sr">One token to play. You have ' + P.tok(t.total) + (t.free ? ', ' + t.free + ' of them free today' : '') + '.</span>';
+}
+/* the out-of-tokens screen, in the retro style. o.game: the game's name (o.lead: a whole first line instead); o.learn: [{id or href, label}] (the free
+   learning modes, as buttons with an id or links); o.base: the path to the site root ("../" from the Arcade) */
+P.outHTML = function(o){
+  o = o || {}; css(); var base = o.base || "../", st = P.load(), can = st.tickets >= TOK.tradeTickets;
+  var learn = (o.learn || []).map(function(x){ return x.href ? '<a class="btn" href="' + esc(x.href) + '">' + esc(x.label) + '</a>' : '<button type="button" class="btn" id="' + esc(x.id) + '">' + esc(x.label) + '</button>'; }).join("");
+  return '<section class="tk-out" aria-labelledby="tk-out-h" data-tk-out>' + P.TOKEN_SVG.replace('class="tk-coin"', 'class="tk-coin tk-big"') +
+    '<h2 id="tk-out-h" tabindex="-1">Out of tokens</h2>' +
+    '<p class="tk-lead">' + esc(o.lead || (o.game || "Just for fun") + " costs 1 token a run.") + '</p>' +
+    '<ul>' +
+      '<li><span aria-hidden="true">' + TOK.free + '</span><span><b>' + TOK.free + ' free tokens</b> come back tomorrow.</span></li>' +
+      '<li><span aria-hidden="true">+' + TOK.lesson + '</span><span><b>Finish a lesson to earn a token.</b> Finish a whole unit for ' + TOK.unit + ' more.</span></li>' +
+      '<li><span aria-hidden="true">' + TOK.tradeTickets + '</span><span><b>Trade ' + TOK.tradeTickets + ' tickets for ' + TOK.tradeTokens + ' tokens.</b> You have ' + P.tk(st.tickets) + '.' + (can ? '' : ' Win tickets in any game, the learning ones too.') + '</span></li>' +
+    '</ul>' +
+    '<div class="tk-btns">' + (can ? '<button type="button" class="btn tk-buy" data-tk-buy>Trade ' + TOK.tradeTickets + ' tickets for ' + TOK.tradeTokens + ' tokens</button>' : '') +
+      '<h3>Always free</h3>' + learn + '<a class="btn" href="' + esc(base) + 'quests/index.html">Go to your lessons</a>' +
+      '<a class="btn" href="' + esc(base) + 'arcade/index.html">Back to the Arcade</a></div></section>';
+};
+/* every token count on the page: [data-tk-n] gets the number, [data-tk-line] the title line */
+P.paintTokens = function(){
+  if (!root.document) return; var t = P.tokens();
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tk-n]"), function(el){ el.textContent = String(t.total); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tk-w]"), function(el){ el.textContent = t.total === 1 ? "token" : "tokens"; });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tk-line]"), function(el){ el.classList.toggle("zero", !t.total); el.innerHTML = lineInner(t); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tk-free]"), function(el){ el.textContent = String(t.free); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tk-earned]"), function(el){ el.textContent = String(t.earned); });
+};
 
 /* ---------- the strip on the Arcade home: <a class="pz-hub" href="prizes.html"> ... </a> is filled here ---------- */
 P.paintHub = function(){
@@ -451,11 +635,13 @@ P.paintHub = function(){
   });
 };
 if (root.document){
-  var hubPaint = function(){ try { P.paintHub(); } catch(e){} };
+  var hubPaint = function(){ try { P.paintHub(); } catch(e){} try { P.paintTokens(); } catch(e){} };
   var watch = function(){
+    /* the starter gift on the first Arcade visit, for anyone who skipped the intro (or had it before tokens came) */
+    try { if (/\/arcade\//.test(root.location.pathname) && !P.load().gift) setTimeout(function(){ try { P.giveStarter("arcade"); } catch(e){} }, 400); } catch(e){}
     hubPaint(); P.on(hubPaint);
     try { new MutationObserver(function(ms){ for (var i = 0; i < ms.length; i++){ for (var j = 0; j < ms[i].addedNodes.length; j++){ var n = ms[i].addedNodes[j];
-      if (n.nodeType === 1 && (n.classList.contains("pz-hub") || (n.querySelector && n.querySelector(".pz-hub")))){ hubPaint(); return; } } } }).observe(document.body, {childList: true, subtree: true}); } catch(e){}
+      if (n.nodeType === 1 && (n.classList.contains("pz-hub") || (n.querySelector && n.querySelector(".pz-hub, [data-tk-n]")))){ hubPaint(); return; } } } }).observe(document.body, {childList: true, subtree: true}); } catch(e){}
     root.addEventListener("pageshow", function(){ mem = null; hubPaint(); });
     root.addEventListener("storage", function(e){ if (e.key === KEY){ mem = null; hubPaint(); } });
   };

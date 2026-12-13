@@ -108,7 +108,7 @@
 .pz-tile{display:grid;justify-items:center;gap:6px;padding:10px 6px 8px;background:var(--pzRow);border:2px solid var(--line);border-radius:8px;text-align:center}
 .pz-tile.worn{border-color:#7cc4c2;box-shadow:inset 0 0 0 1px #7cc4c2}
 .pz-tile canvas{width:64px;height:64px;image-rendering:pixelated;background:#f6ead2;border-radius:8px;box-shadow:inset 0 0 0 2px #e2cfae}
-.pz-tile.locked canvas{filter:grayscale(1);opacity:.6}
+/* items you don't own yet show in full color so you can see what you're buying (owner, 14 Dec 2026) */
 .pz-tile b{font-family:var(--pzvt);font-weight:400;font-size:21px;line-height:1}
 .pz-tile .pz-act{width:100%;min-width:0}
 .pz-own{font-family:var(--pzpx);font-weight:700;font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:var(--pzSoft);line-height:1}
@@ -141,3 +141,16 @@
 .pz-tile.locked canvas.keep,.pz-tile.locked .pz-dev{filter:none;opacity:1}
 /* six tabs in two rows of three: the longest label (Sparkles) still fits at 320 px */
 .pz-tabs button{padding:0 4px;font-size:clamp(11px,3.3vw,.82em);letter-spacing:.02em;overflow-wrap:anywhere}
+
+/* Dec 2026: play tokens (the trade lives here too; the token icon and the other token styles come from shared/prizes.js) */
+.pz-tok{display:grid;gap:10px;background:var(--pzCream);color:var(--pzInk);border:3px solid var(--pzEdge);border-radius:10px;padding:10px 12px 12px;box-shadow:inset 0 0 0 3px var(--pzInset),0 3px 0 var(--pzEdge)}
+.pz-tokrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pz-tokrow #tokicon .tk-coin{width:40px;height:40px;display:block}
+.pz-tokn{margin:0}
+.pz-tokx{display:grid;gap:2px;min-width:0}
+.pz-toks{font-size:.9em;color:var(--pzSoft)}
+.pz-tok .pz-note{color:var(--pzSoft)}
+.pz-trade{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 8px 8px 12px;background:var(--pzRow);border:2px dashed var(--pzEdge);border-radius:8px}
+.pz-tradet{font-size:.95em}
+.pz-tradet b{font-family:var(--pzpx);font-size:.9em;text-transform:uppercase;letter-spacing:.03em;color:var(--pzName)}
+.pz-trade .pz-act{min-width:96px}

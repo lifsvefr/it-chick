@@ -205,6 +205,16 @@ ICA.syncLabel = function(){ var m = smeta(); return m.last ? "Last synced " + ne
 ICA.lessonState = function(id){ var st = ICA.load(); if (!st.lessons[id]) st.lessons[id] = {learn:0, tries:{}, apply:{}, check:null, done:0}; return st.lessons[id]; };
 ICA.lessonDone = function(id){ var st = ICA.load().lessons[id]; return !!(st && st.done); };
 ICA.unitProgress = function(uid){ var ls = ICA.unitLessons(uid), d = 0; ls.forEach(function(l){ if (ICA.lessonDone(l.id)) d++; }); return {done:d, total:ls.length}; };
+/* the completion hook (Dec 2026): the lesson page calls this the moment a lesson is finished for the first time (its done
+   time was just set). It pays the arcade's play tokens (shared/prizes.js ICAPrizes.lessonDone: +1 for the lesson, +3 when
+   this lesson finished its whole unit; each id pays once, and lessons finished before tokens existed never pay). */
+ICA.lessonCompleted = function(id){
+  try {
+    var P = window.ICAPrizes, l = ICA.lessons && ICA.lessons[id]; if (!P || !P.lessonDone || !l) return 0;
+    var p = ICA.unitProgress(l.unit);
+    return P.lessonDone(id, p.total && p.done >= p.total ? l.unit : null);
+  } catch(e){ return 0; }
+};
 
 /* ---------- theme & text size (call as early as possible) ---------- */
 ICA.applySettings = function(){

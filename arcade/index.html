@@ -33,7 +33,7 @@
 <script src="../shared/chickpix.js?v=2"></script>
 <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=4"></script>
+<script src="../shared/prizes.js?v=5"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -916,20 +916,35 @@ function migrateBoards(){
 function shelf(){ var bg = ICA.load().arcade.badges || {}, ids = Object.keys(bg).filter(function(id){ return ICA.unitById[id]; }); if (!ids.length) return '';
   ids.sort(function(a, b){ return bg[b].t - bg[a].t; });
   return '<div class="shelf" role="group" aria-label="Boss badges"><span class="small"><span aria-hidden="true">🏅 </span>Bosses beaten: <b>'+ids.length+'</b></span><div class="shelfrow">'+ids.slice(0, 12).map(function(id){ var u = ICA.unitById[id]; return '<span class="minib" title="'+esc(bossOf(u).name)+'">'+bossSVG(u, "hit")+'</span>'; }).join("")+(ids.length > 12 ? '<span class="small">and '+(ids.length - 12)+' more</span>' : '')+'</div></div>'; }
+/* play tokens (Dec 2026, shared/prizes.js): the Just for fun games cost 1 token a run; the line under the Just for fun heading
+   shows the count. Without prizes.js nothing costs a token and the line is left out. */
+function tokHub(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.tokens) return ''; PZ.css(); var t = PZ.tokens();
+  return '<p class="tk-hub" id="tk-hub">'+PZ.TOKEN_SVG+'<span class="tk-n" aria-live="polite"><b data-tk-n>'+t.total+'</b> <span data-tk-w>'+(t.total === 1 ? 'token' : 'tokens')+'</span></span>'+
+    '<span class="tk-x">1 token a run. '+PZ.TOK.free+' free every day, +1 for each lesson you finish. Learning games are free.</span></p>'; }
+/* Today's Challenge: the first run each day is free, then 1 token a run. The out-of-tokens screen sends learners to the free games. */
+function todayCost(){ var PZ = window.ICAPrizes; if (!PZ || !PZ.challengeFree) return ''; return PZ.challengeFree() ? 'Free today' : '1 token a run'; }
+function outOfTokens(g){
+  var PZ = window.ICAPrizes; stopGame(); window.scrollTo(0, 0);
+  if (history.state && history.state.s === "play") replace({s:"out", g:g});
+  cur = {s:"out", g:g, hs:history.state || {s:"home"}}; setTitle("Out of tokens");
+  app.innerHTML = '<div class="stack">'+gbar(LNAME[g], null)+PZ.outHTML({lead: "Today’s challenge is free once a day. After that, each run costs 1 token.", base: "../",
+    learn: [{id: "tk-practice", label: "Play Practice (free)"}, {id: "tk-cards", label: "Review flashcards (free)"}]})+'</div>';
+  var h = document.getElementById("tk-out-h"); if (h) h.focus();
+}
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
   if (!picked) picked = savedPick();
   var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo(), jo = grpOpen("jp");
   app.innerHTML = '<div class="arc">'+
     brkCard()+
-    '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>Mugi’s Arcade</h1><p class="open">Open all day · Free play</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
+    '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>Mugi’s Arcade</h1><p class="open">Open all day · Learn for free</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
     /* Today's Challenge: a heading (screen readers jump from heading to heading) and a real Play button; a tap anywhere on the box plays too */
     '<div class="today" data-today><img class="tp" src="../shared/mascot/pixel/mugi-px-hello.webp" alt="" width="64" height="64"><span class="tb"><span class="th"><span class="tn" aria-hidden="true">Mugi</span><h2 class="tl" id="h-today">Today’s challenge</h2></span>'+
       '<span class="td" id="today-d">'+esc(T.desc)+'</span><span class="tf"><span class="tm" id="today-m">'+T.meta+'</span><button type="button" class="go" aria-describedby="today-d today-m">Play<span class="sr-only"> Today’s challenge</span><span aria-hidden="true"> ▶</span></button></span></span></div>'+
     /* Arcade prizes: the Prize Counter strip (shared/prizes.js fills in the chick, the tickets and the stickers) */
     '<a class="pz-hub" href="prizes.html" aria-label="Prize counter"><canvas class="pz-chick" width="44" height="52" aria-hidden="true"></canvas><span class="pz-hb"><span class="pz-hl">Prize counter</span>'+
       '<span class="pz-ht"><b data-pz-tickets>0</b><small>tickets</small><span data-pz-stickers aria-hidden="true"></span></span><span class="pz-hint" data-pz-hint hidden>Play any game to win tickets.</span></span><span class="pz-go" aria-hidden="true">Prizes ▶</span></a>'+
-    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+
+    '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+tokHub()+
     '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("color"), "color")+'</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">Your lessons</span></div>'+
@@ -1148,6 +1163,8 @@ function timerHTML(t){ return '<span><span class="sr-only">Seconds left: </span>
 function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back><span aria-hidden="true">‹ </span>'+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
 function launch(g, again){
   if (LESSON.indexOf(g) > -1 && !pool().length){ topicsDlg(g); return; }
+  var PZ = window.ICAPrizes;
+  if (g === "today" && PZ && PZ.challengeFree && !PZ.challengeFree() && !PZ.tokens().total){ if (history.state && history.state.m){ pendingPop = function(){ launch(g, again); }; history.back(); return; } push({s:"out", g:g}); outOfTokens(g); return; }
   stopGame(); window.scrollTo(0, 0);
   if (history.state && history.state.m){ pendingPop = function(){ launch(g, again); }; history.back(); return; }
   var hs = {s:"play", g:g}; if (again) replace(hs); else push(hs);
@@ -1158,7 +1175,10 @@ function launch(g, again){
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
     (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
     '<div id="gm"><p class="ready">Get ready!</p></div></div></div>';
-  var run = function(){ if (!cur.alive) return; var gm = document.getElementById("gm"); playOn();
+  var run = function(){ if (!cur.alive) return;
+    /* the run starts now: Today's Challenge uses its free start for the day, or a token (shared/prizes.js) */
+    if (g === "today" && PZ && PZ.startChallenge && !PZ.startChallenge()){ outOfTokens(g); return; }
+    var gm = document.getElementById("gm"); playOn();
     if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
     else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
     else if (g === "boss") boss(gm, lastArg.boss);
@@ -1317,7 +1337,7 @@ function todayInfo(){
   var a = ICA.load().arcade, t = todaySet(), dl = a.daily || {}, td = ICA.today();
   var streak = dl.last === td || dl.last === td - DAY ? dl.streak || 0 : 0, tb = dl.tb && dl.tb.d === td ? dl.tb.s : null;
   return {desc: t.starter ? "10 questions to get you started. As you finish lessons, the challenge will use questions from them." : "10 questions from your recent lessons, plus questions you got wrong recently. There’s a new set every day.",
-    meta: (streak ? '<b>'+streak+'</b>-day streak · ' : '')+(tb != null ? 'Today’s score <b>'+AFX.num(tb)+'</b> · ' : '')+'Mugi’s best <b>'+AFX.num(AFX.MUGI.today)+'</b>'};
+    meta: (streak ? '<b>'+streak+'</b>-day streak · ' : '')+(tb != null ? 'Today’s score <b>'+AFX.num(tb)+'</b> · ' : '')+'Mugi’s best <b>'+AFX.num(AFX.MUGI.today)+'</b>'+(todayCost() ? ' · <span class="tcost">'+todayCost()+'</span>' : '')};
 }
 function startToday(){ var ids = todaySet().ids; if (ids.some(function(x){ return x.indexOf("j:") === 0; })) withData(function(){ launch("today"); }); else launch("today"); }
 function todayGame(gm){
@@ -2292,6 +2312,9 @@ app.addEventListener("click", function(e){
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
     t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = on ? "Hide" : "Show 11 games"; if (gb) gb.hidden = !on; beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
+  if (e.target.closest("#tk-practice")){ launch("practice"); return; }
+  if (e.target.closest("#tk-cards")){ launch("cards"); return; }
+  if (e.target.closest("[data-tk-buy]")){ var PZb = window.ICAPrizes; if (PZb && PZb.buyTokens()){ beep("best"); launch("today", true); } return; }
   if ((t = e.target.closest("[data-brk]"))){ var bs = sessGet(); bs.t = 0; sessPut(bs); var bc = t.closest(".brk"), nx = bc.parentNode.querySelector("[data-again], #start, .today"); bc.parentNode.removeChild(bc); if (nx) nx.focus(); return; }
   if ((t = e.target.closest("[data-unmiss]"))){ unmiss(t.getAttribute("data-unmiss"), t); return; }
   if (e.target.closest("[data-unmissall]")){ ICA.$$("[data-unmiss]").forEach(function(b){ if (!b.disabled) unmiss(b.getAttribute("data-unmiss"), b); }); e.target.closest("[data-unmissall]").disabled = true; return; }

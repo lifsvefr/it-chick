@@ -75,7 +75,7 @@ ICA.intro = function(done){
   function fit(){ scale = Math.max(1, Math.floor(Math.min(host.clientWidth - 24, 560) / W)); if (host.clientHeight < 600) scale = Math.min(scale, Math.max(1, Math.floor((host.clientHeight - 300) / H))); cv.style.width = W * scale + "px"; cv.style.height = H * scale + "px"; }
   fit(); window.addEventListener("resize", fit);
 
-  var L = 0, lvl, start, pos, steps = [], rep = 1, running = false, bonks = 0, mode = "talk", pose = "chick", hopT = 0, t0 = performance.now(), ended = false, showHint = false, outro = null, revealed = false;
+  var L = 0, lvl, start, pos, steps = [], rep = 1, running = false, bonks = 0, mode = "talk", pose = "chick", hopT = 0, t0 = performance.now(), ended = false, cleared = false, showHint = false, outro = null, revealed = false;
   function cell(x, y){ var r = lvl.map[y]; return r ? r[x] : undefined; }
   function isPath(x, y){ if (y < 0 || y >= lvl.map.length) return false; x = Math.max(0, Math.min(lvl.map[0].length - 1, x)); return PATHS.indexOf(cell(x, y)) > -1; }   // a road at the edge carries on off the map
   function free(x, y){ var k = cell(x, y); return k === "." || k === "S" || k === "G"; }
@@ -205,12 +205,15 @@ ICA.intro = function(done){
            {t:"Cheep.", who:"chick", pose:"happy"},
            {t:"It knows every path in this town. It doesn’t get lost. ...It was testing you, wasn’t it?", who:"mugi", mood:"oops"},
            {t:"Wait. Are you the new student starting today?", who:"mugi", mood:"think", choice:"Yes, that’s me!"},
-           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy. Come in, come in!", who:"mugi", mood:"yay", pose:"wings"}], close);
+           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy. Come in, come in!", who:"mugi", mood:"yay", pose:"wings"}], function(){ cleared = true; close(); });
     });
   }
   function close(){
     if (ended) return; ended = true; window.removeEventListener("resize", fit); if (window.ICATheme) ICATheme.stop();
-    function finish(){ if (host.parentNode) host.parentNode.removeChild(host); document.documentElement.style.overflow = ""; if (done) done(); }
+    /* played to the end (not skipped): the arcade's starter gift of play tokens (shared/prizes.js), with its little note.
+       A skipped intro gets the gift on the first Arcade visit instead. */
+    function finish(){ if (host.parentNode) host.parentNode.removeChild(host); document.documentElement.style.overflow = ""; if (done) done();
+      if (cleared) try { if (window.ICAPrizes && ICAPrizes.giveStarter) ICAPrizes.giveStarter("intro"); } catch(e){} }
     if (RM) return finish();
     // squares grow across the screen from the top left (a classic 8-bit transition), a white flash, then the welcome fades in
     var wc = document.createElement("canvas"), dpr = Math.min(2, window.devicePixelRatio || 1), Wd = innerWidth, Hd = innerHeight, CELL = 28;

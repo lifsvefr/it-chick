@@ -749,8 +749,22 @@ function tapAt(i){
 /* lifting the thumb after steering also launches a waiting ball (not the round's rule card, which needs a real tap) */
 function releaseAt(i){ if (state === "play" && !paused && G && G.sub === "serve" && i.zone && G.t > .35) launch(); }
 function tap(){ tapAt({tap: true, zone: true, key: true}); }
+/* play tokens (Dec 2026, shared/prizes.js): a Just for fun run costs 1 token, charged here as the run starts (and again on
+   Play again); Color rules is free. With no token left, the out-of-tokens screen. Without prizes.js nothing is charged. */
+function PZ(){ var Z = root.ICAPrizes; return Z && Z.useToken ? Z : null; }
+function tokLine(){ var Z = PZ(); return Z ? Z.tokenLine() : ""; }
+function charge(){ var Z = PZ(); if (!Z || Z.useToken("colorplay")) return true; outOfTokens(); return false; }
+function outOfTokens(){
+  var Z = PZ(); state = "title"; paused = false; G = null; AFX.musicStop(); duck(false); R.play(false); R.session.off();
+  var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  document.getElementById("cab").hidden = true; document.getElementById("panel").hidden = true; document.getElementById("pz").hidden = true;
+  document.getElementById("res").innerHTML = Z.outHTML({game: "Dye Shed: Just for fun", base: "../", learn: [{id: "tk-learn", label: "Play Color rules (free)"}]});
+  R.sfx("tick"); window.scrollTo(0, 0); var h = document.getElementById("tk-out-h"); if (h) h.focus({preventScroll: true});
+}
 function start(){
-  R.unlock(); R.sfx("start"); state = "play"; paused = false; inp.active = true; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  R.unlock();
+  if (kindOf() === "play" && !charge()) return;
+  R.sfx("start"); state = "play"; paused = false; inp.active = true; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
   panelPlay(); newGame(); R.play(true); music(); R.session.on(); cv.focus({preventScroll: true}); screen.fit(); sizeCrt(); window.scrollTo(0, 0);
 }
@@ -773,7 +787,7 @@ function panelTitle(){
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(m === "relaxed" && !play ? RULES_NORMAL : row[2]) + '</p>' +
     '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
-    '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
+    (play ? tokLine() : '') + '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
     (play ? '<p class="intro">Each round shows one color in the dye pot at the top. Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn of the <b>same color</b> in the chick’s basket and <b>let the others fall</b>.</p>' :
     '<p class="intro">Each round has a rule, like <b>“Catch the warm colors.”</b> Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn (a letter for each color family)</label>' +
@@ -881,6 +895,8 @@ function mount(){
       ICA.$$("[data-cmode]").forEach(function(x){ x.setAttribute("aria-pressed", String(x === t)); }); panelTitle(); var nb = app.querySelector('[data-cmode="' + modeOf() + '"]'); if (nb) nb.focus(); return; }
     if (e.target.closest("#start")){ start(); return; }
     if (e.target.closest("#again")){ start(); return; }
+    if (e.target.closest("#tk-learn")){ setKind("rules"); R.sfx("tick"); toTitle(); var sb = document.getElementById("start"); if (sb) sb.focus({preventScroll: true}); return; }
+    if (e.target.closest("[data-tk-buy]")){ var Z = PZ(); if (Z && Z.buyTokens()){ R.sfx("start"); toTitle(); var sb2 = document.getElementById("start"); if (sb2) sb2.focus({preventScroll: true}); } return; }
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }
     if (e.target.closest("#pz")){ setPaused(!paused); return; }
     if (e.target.closest("#resume")){ setPaused(false); return; }

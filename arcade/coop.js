@@ -1566,9 +1566,22 @@ function menuHTML(){
     '<div class="rg-opts"><label><input type="checkbox" id="optpeck"' + (peckOn ? " checked" : "") + '> Pecking sound</label></div>' +
     '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
+/* play tokens (Dec 2026, shared/prizes.js): a Just for fun run costs 1 token, charged here as the run starts (and again on
+   Play again); Quiz run is free. With no token left, the out-of-tokens screen. Without prizes.js nothing is charged. */
+function PZ(){ var Z = root.ICAPrizes; return Z && Z.useToken ? Z : null; }
+function tokLine(){ var Z = PZ(); return Z ? Z.tokenLine() : ""; }
+function charge(){ var Z = PZ(); if (!Z || Z.useToken("coopplay")) return true; outOfTokens(); return false; }
+function outOfTokens(){
+  var Z = PZ(); state = "title"; paused = false; G = null; tune(null); R.play(false); R.session.off(); ov.hidden = true;
+  var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
+  document.getElementById("cab").hidden = true; document.getElementById("panel").hidden = true; document.getElementById("pz").hidden = true;
+  document.getElementById("res").innerHTML = Z.outHTML({game: "Coop Corners: Just for fun", base: "../", learn: [{id: "tk-learn", label: "Play Quiz run (free)"}]});
+  sfx("tick"); window.scrollTo(0, 0); var h = document.getElementById("tk-out-h"); if (h) h.focus({preventScroll: true});
+}
 function start(){
   R.unlock();
   var play = kindOf() === "play";
+  if (play && !charge()) return;
   if (!play){
     var tr = courseTracks();
     if (!tr.length){ var tp = document.getElementById("toplay"); if (tp) tp.focus(); say("Quiz run uses questions from lessons you have finished. Finish a lesson first, or choose Just for fun."); return; }
@@ -1615,7 +1628,7 @@ function panelTitle(){
   var kinds = '<div><h2 id="kd-l">Game type</h2></div><div class="segs" role="group" aria-labelledby="kd-l">' + KINDS.map(function(x){ return '<button type="button" data-ckind="' + x[0] + '" aria-pressed="' + (x[0] === kd) + '">' + x[1] + '</button>'; }).join("") + '</div>';
   if (kd === "play"){
     document.getElementById("panel").innerHTML = kinds + '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[1][2]) + '</p>' +
-      '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(PLAY_BOARD)) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+      '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(PLAY_BOARD)) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' + tokLine() +
       '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
       '<p class="intro">Peck every seed while dodging the barn cats: one <b>chases</b> you, one tries to <b>block your way</b>, and one <b>wanders</b> around. A <b>yarn ball</b> makes them nap, so you can catch them! Run into any coop and the cats give up and walk home. You hop out after ' + TUNE.hideSecs + ' seconds, or ' + (R.coarse() ? 'when you swipe or use the pad' : 'press an arrow key') + '. The first fields are small, with one cat.</p>' +
       '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
@@ -1847,6 +1860,8 @@ function mount(){
     if (e.target.closest("#start")){ start(); return; }
     if (e.target.closest("#toplay")){ setKind("play"); sfx("tick"); panelTitle(); var pb = app.querySelector('[data-ckind="play"]'); if (pb) pb.focus(); return; }
     if (e.target.closest("#again")){ start(); return; }
+    if (e.target.closest("#tk-learn")){ setKind("quiz"); sfx("tick"); toTitle(); var sb = document.getElementById("start"); if (sb) sb.focus({preventScroll: true}); return; }
+    if (e.target.closest("[data-tk-buy]")){ var Z = PZ(); if (Z && Z.buyTokens()){ sfx("start"); toTitle(); var sb2 = document.getElementById("start"); if (sb2) sb2.focus({preventScroll: true}); } return; }
     if (e.target.closest("#go")){ if (G) G.t = Math.max(G.t, TUNE.guard); go(); return; }
     if (e.target.closest("#nx")){ next(); return; }
     if (e.target.closest("#quit")){ confirmQuit(toTitle); return; }

@@ -13,14 +13,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=204">
-<link rel="stylesheet" href="../shared/device.css?v=1">
-<link rel="stylesheet" href="prizes.css?v=3">
+<link rel="stylesheet" href="../shared/device.css?v=2">
+<link rel="stylesheet" href="prizes.css?v=4">
 <script src="../shared/engine.js?v=204"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=3"></script>
 <script src="../shared/arcadefx.js?v=11"></script>
 <script src="../shared/chickpix.js?v=2"></script>
-<script src="../shared/prizes.js?v=4"></script>
+<script src="../shared/prizes.js?v=5"></script>
 </head>
 <body>
 <main class="wrap pz" id="app">
@@ -34,6 +34,18 @@
       <span class="pz-lbl">Wearing</span>
       <div class="pz-wearing" id="wearing"></div>
     </div>
+  </section>
+  <!-- play tokens (Dec 2026, shared/prizes.js): the count, how tokens work, and the ticket trade -->
+  <section class="pz-tok" id="tokens" aria-labelledby="tok-h">
+    <h2 class="pz-h" id="tok-h">Play tokens</h2>
+    <div class="pz-tokrow">
+      <span id="tokicon" aria-hidden="true"></span>
+      <div class="pz-count pz-tokn" role="group" aria-labelledby="tok-l"><b data-tk-n aria-live="polite">0</b></div>
+      <div class="pz-tokx"><span class="pz-lbl" id="tok-l">Your tokens</span><span class="pz-toks"><span data-tk-free>0</span> free today · <span data-tk-earned>0</span> earned</span></div>
+    </div>
+    <p class="pz-note">A run of a Just for fun game costs 1 token. You get 3 free tokens every day (they don’t add up), and earned tokens never run out: +1 for each lesson you finish and +3 for each unit. Learning games are always free.</p>
+    <div class="pz-trade"><span class="pz-tradet"><b>Trade 50 tickets</b> for 3 tokens</span><button type="button" class="pz-act buy" id="trade"></button></div>
+    <p class="pz-sr" id="tradesay" role="status"></p>
   </section>
   <div class="pz-tabs" role="tablist" aria-label="Prizes">
     <button role="tab" id="t-music" aria-controls="p-music" aria-selected="true">Music</button>
@@ -95,6 +107,7 @@
       <li>Beat your own best: +2.</li>
       <li>Your first game each day: +5 (daily bonus).</li>
       <li>After 60 tickets in one day, each run wins 1. Come back tomorrow!</li>
+      <li>Tickets buy prizes. Tokens (above) are what the Just for fun games cost to play.</li>
     </ul>
     <div id="logbox"></div>
   </details>
@@ -243,9 +256,28 @@ var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", su
   bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Beat Hop"};
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
 function slot(n){ return PZ.DEVICE.filter(function(d){ return d.slot === n; }); }
-function paintAll(){ paintMe(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);
+function paintAll(){ paintMe(); paintTokens(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);
   paintTiles($("colors"), PZ.COLORS); paintTiles($("fxs"), PZ.FX); paintTiles($("dcolors"), slot("dcolor")); paintTiles($("dstyles"), slot("dstyle")); fxGo(); }
 $("tkicon").innerHTML = TK;
+$("tokicon").innerHTML = PZ.TOKEN_SVG;
+/* ---------- play tokens: the trade (a second tap to confirm, like a buy) ---------- */
+var tradeSure = false, tradeT = 0;
+function paintTokens(){
+  var can = PZ.canTrade(), b = $("trade"), T = PZ.TOK;
+  b.className = "pz-act buy" + (tradeSure ? " sure" : "");
+  b.innerHTML = (tradeSure ? "Trade? " : "") + TK + T.tradeTickets;
+  if (can) b.removeAttribute("aria-disabled"); else b.setAttribute("aria-disabled", "true");
+  b.setAttribute("aria-label", (tradeSure ? "Tap again to trade " : "Trade ") + T.tradeTickets + " tickets for " + T.tradeTokens + " tokens" + (can ? "" : ", you need " + (T.tradeTickets - PZ.tickets()) + " more tickets"));
+  PZ.paintTokens();
+}
+$("trade").onclick = function(){
+  var T = PZ.TOK;
+  if (!PZ.canTrade()){ AFX && AFX.sfx("no"); $("tradesay").textContent = ""; setTimeout(function(){ $("tradesay").textContent = "You need " + (T.tradeTickets - PZ.tickets()) + " more tickets to trade."; }, 50); return; }
+  if (!tradeSure){ tradeSure = true; clearTimeout(tradeT); tradeT = setTimeout(function(){ tradeSure = false; paintTokens(); }, 3500); AFX && AFX.sfx("tap"); paintTokens(); return; }
+  tradeSure = false; clearTimeout(tradeT);
+  if (PZ.buyTokens()){ AFX && AFX.sfx("best"); }
+  paintAll();
+};
 
 /* ---------- taps ---------- */
 document.getElementById("app").addEventListener("click", function(e){
@@ -280,9 +312,10 @@ function pick(t, focus){ tabs.forEach(function(x){ var on = x === t; x.setAttrib
   try { sessionStorage.setItem("itchick-prizes-tab", t.id); } catch(e){} }
 tabs.forEach(function(t, i){ t.onclick = function(){ pick(t); }; t.onkeydown = function(e){ var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (d){ e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } }; });
 try { var tsv = sessionStorage.getItem("itchick-prizes-tab"), tt = tsv && $(tsv); if (tt) pick(tt); } catch(e){}
+if (location.hash === "#tokens"){ setTimeout(function(){ var tk = $("tokens"); if (tk) tk.scrollIntoView(); }, 0); }
 if (/#(stickers?|hats?|music|colors?|sparkles|desk)$/.test(location.hash)){ var h = location.hash.replace(/s?$/, "").slice(1); h = {sparkle: "fx", desk: "device"}[h] || h; if ($("t-" + h)) pick($("t-" + h)); }
 document.addEventListener("visibilitychange", function(){ if (document.hidden && player.on){ player.on = false; paintAll(); } });
-PZ.on(function(){ paintMe(); });
+PZ.on(function(){ paintMe(); paintTokens(); });
 paintAll();
 })();
 </script>

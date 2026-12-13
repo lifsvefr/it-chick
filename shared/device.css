@@ -2,46 +2,113 @@
    Prize Counter (arcade/prizes.html). Prize Counter choices (shared/prizes.js ICAPrizes.paintDevice) set data-dstyle
    (classic, cabinet, flip, cart) and four colors: --dv body, --ds body shade, --dk inner dark, --dp the d-pad.
    Without them (prizes.js missing) it is the lilac classic handheld. Every style fills the same box (1.65 : 1).
-   Markup: <span class="console"><span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span> */
-.console{--dv:#9a85cf;--ds:#7e69b6;--dk:#3d3456;--dp:#2b2440;position:relative;width:100%;max-width:220px;aspect-ratio:1.65/1;background:var(--dv);border-radius:18px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28);display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;padding:0 6%;transform:rotate(3deg);transition:transform .15s;box-sizing:border-box}
-.dpad{width:28px;height:28px;justify-self:center;background:linear-gradient(var(--dp),var(--dp)) center/9px 100% no-repeat,linear-gradient(var(--dp),var(--dp)) center/100% 9px no-repeat}
-.cscreen{background:#cfe0b7;border:4px solid var(--dk);border-radius:6px;aspect-ratio:1.3/1;display:grid;place-items:center;font-family:var(--mono);font-size:10px;color:#2f3d27;font-weight:600;text-align:center;line-height:1.15}
-.abtn{display:grid;grid-template-columns:1fr 1fr;gap:4px;justify-self:center}.abtn i{width:12px;height:12px;border-radius:50%;background:#e8946c}.abtn i+i{background:#f0d27a;transform:translateY(-7px)}
-/* the wood color: a grain over the body color */
-.console[data-dcolor="wood"],.console[data-dcolor="wood"]::before,.console[data-dcolor="wood"]::after{background-image:repeating-linear-gradient(100deg,rgba(255,255,255,.07) 0 3px,transparent 3px 9px,rgba(60,30,10,.12) 9px 11px,transparent 11px 17px)}
-/* midnight: a soft light rim, so the dark body still reads on the dark desk */
-.console[data-dcolor="midnight"]{box-shadow:inset 0 -5px 0 rgba(0,0,0,.25),inset 0 2px 0 rgba(255,255,255,.14),0 5px 0 rgba(0,0,0,.35)}
+   Markup: <span class="console"><span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span>
+   Dec 2026 redesign (owner: "should look better"): the soft, flat look of the desk's other things (the sticky note, the
+   drawer icons): rounded shapes, a light top edge and a darker bottom, a screen bezel with a little glare, small details
+   (power light, speaker dots, shaded A/B buttons, a lit marquee and a joystick, a cartridge with a label) and one soft
+   shadow on the desk. Only the pseudo-elements of the same markup are used, so the link and its name stay as they were. */
+.console{--dv:#9a85cf;--ds:#7e69b6;--dk:#3d3456;--dp:#2b2440;--dvl:var(--dv);--grain:linear-gradient(transparent,transparent);--rim:rgba(255,255,255,0);
+  --scr:#cfe0b7;--scr2:#b4cc98;--led:#ff7a5c;--btnA:#e8946c;--btnA2:#c86c47;--btnB:#f0d27a;--btnB2:#cfa94a;
+  --drop:0 11px 12px -7px rgba(0,0,0,.55),0 3px 4px -1px rgba(0,0,0,.18);
+  position:relative;width:100%;max-width:220px;aspect-ratio:1.65/1;box-sizing:border-box;display:grid;grid-template-columns:1fr 1.5fr 1fr;align-items:center;padding:0 6%;
+  border-radius:22px 22px 26px 26px;background:var(--grain),linear-gradient(180deg,var(--dvl) 0,var(--dv) 26%,var(--dv) 72%,var(--ds) 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.34),inset 0 -5px 0 rgba(0,0,0,.15),inset 0 0 0 1.5px rgba(0,0,0,.1),inset 0 0 0 2.5px var(--rim),0 3px 0 var(--ds),var(--drop);
+  transform:rotate(3deg);transition:transform .15s}
+@supports (color:color-mix(in srgb,red,blue)){.console{--dvl:color-mix(in srgb,var(--dv) 74%,#fff)}}
+/* the soft shine along the top */
+.console::after{content:"";position:absolute;left:9%;right:9%;top:5%;height:9%;border-radius:99px;background:linear-gradient(rgba(255,255,255,.26),rgba(255,255,255,0));pointer-events:none}
+/* start and select: two small pills under the screen (the second is the first's shadow copy) */
+.console::before{content:"";position:absolute;left:calc(50% - 15px);bottom:10%;width:11px;height:4px;border-radius:3px;background:var(--dp);opacity:.75;box-shadow:19px 0 0 var(--dp);transform:rotate(-8deg)}
 
-/* ---------- a mini arcade cabinet: marquee, screen, a control deck with a joystick and two buttons ---------- */
+/* the screen: a dark bezel, a soft green glass with a little glare, and the power light on the bezel's left */
+.cscreen{position:relative;background:radial-gradient(130% 100% at 45% 35%,var(--scr) 0 55%,var(--scr2) 100%);border:4px solid var(--dk);border-radius:8px;aspect-ratio:1.3/1;display:grid;place-items:center;
+  font-family:var(--mono);font-size:10px;color:#2f3d27;font-weight:600;text-align:center;line-height:1.15;box-shadow:inset 0 2px 4px rgba(0,0,0,.28),0 1.5px 0 rgba(255,255,255,.28);box-sizing:border-box}
+.cscreen::before{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(128deg,rgba(255,255,255,.55) 0,rgba(255,255,255,.2) 20%,rgba(255,255,255,0) 21%);pointer-events:none}
+.cscreen::after{content:"";position:absolute;left:-12px;top:5px;width:5px;height:5px;border-radius:50%;background:var(--led);box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 5px var(--led)}
+
+/* the d-pad: two rounded arms with a light top edge and a dimple in the middle */
+.dpad{position:relative;width:30px;height:30px;justify-self:center;filter:drop-shadow(0 2px 0 rgba(0,0,0,.22))}
+.dpad::before,.dpad::after{content:"";position:absolute;background:var(--dp);border-radius:3px;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.16)}
+.dpad::before{left:10px;width:10px;top:0;bottom:0}
+.dpad::after{top:10px;height:10px;left:0;right:0;background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.35) 0 2.5px,rgba(255,255,255,.08) 3px,transparent 3.5px),var(--dp)}
+
+/* A and B: round, shaded, a light spot top left; the speaker dots under them */
+.abtn{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:5px;justify-self:center}
+.abtn i{width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.7) 0 1.5px,rgba(255,255,255,0) 3.5px),linear-gradient(160deg,var(--btnA) 45%,var(--btnA2));box-shadow:0 2px 0 rgba(0,0,0,.3),inset 0 -1.5px 0 rgba(0,0,0,.12)}
+.abtn i+i{background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.75) 0 1.5px,rgba(255,255,255,0) 3.5px),linear-gradient(160deg,var(--btnB) 45%,var(--btnB2));transform:translateY(-7px)}
+.abtn::after{content:"";position:absolute;left:2px;top:calc(100% + 9px);width:24px;height:12px;background:radial-gradient(circle,rgba(0,0,0,.3) 0 1px,transparent 1.5px) 0 0/5px 4px;transform:rotate(-18deg);opacity:.9}
+
+/* the wood color: a grain over the body color */
+.console[data-dcolor="wood"]{--grain:repeating-linear-gradient(100deg,rgba(255,255,255,.07) 0 3px,transparent 3px 9px,rgba(60,30,10,.12) 9px 11px,transparent 11px 17px)}
+/* midnight: a soft light rim, so the dark body still reads on the dark desk */
+.console[data-dcolor="midnight"]{--rim:rgba(255,255,255,.14)}
+
+/* ---------- a mini arcade cabinet: a lit marquee, the screen, a control deck with a joystick and two buttons, a coin door ---------- */
 .console[data-dstyle="cabinet"]{background:none;box-shadow:none;border-radius:0;padding:0;display:block}
-.console[data-dstyle="cabinet"]::before{content:"";position:absolute;left:24%;right:24%;top:0;bottom:0;border-radius:10px 10px 4px 4px;background-color:var(--dv);
-  border-top:13px solid var(--dk);box-sizing:border-box;box-shadow:inset 5px 0 0 var(--ds),inset -5px 0 0 var(--ds),inset 0 -5px 0 rgba(0,0,0,.2),0 5px 0 rgba(0,0,0,.28)}
-.console[data-dstyle="cabinet"]::after{content:"";position:absolute;left:19%;right:19%;top:68%;height:19%;border-radius:4px;background-color:var(--ds);box-shadow:inset 0 3px 0 rgba(255,255,255,.18),0 3px 0 rgba(0,0,0,.25)}
-.console[data-dstyle="cabinet"] .cscreen{position:absolute;z-index:1;left:31%;width:38%;top:17%;aspect-ratio:auto;height:46%;box-sizing:border-box;border-width:3px;font-size:9px}
-.console[data-dstyle="cabinet"] .dpad{position:absolute;z-index:1;left:28%;top:67%;width:12px;height:18px;background:radial-gradient(circle at 50% 30%,#e8946c 0 4.5px,transparent 5px),linear-gradient(var(--dp),var(--dp)) 50% 100%/3px 12px no-repeat}
-.console[data-dstyle="cabinet"] .abtn{position:absolute;z-index:1;right:28%;top:72%;gap:3px}
-.console[data-dstyle="cabinet"] .abtn i{width:9px;height:9px;box-shadow:0 1px 0 rgba(0,0,0,.3)}.console[data-dstyle="cabinet"] .abtn i+i{transform:none}
+/* the cabinet: darker side panels, the front in the body color */
+.console[data-dstyle="cabinet"]::after{left:25%;right:25%;top:6%;bottom:0;height:auto;z-index:0;border-radius:10px 10px 7px 7px;
+  background:var(--grain),linear-gradient(90deg,var(--ds) 0 10%,var(--dvl) 10% 14%,var(--dv) 14% 86%,var(--ds) 86%);
+  box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.12),inset 0 0 0 2.5px var(--rim),inset 0 -5px 0 rgba(0,0,0,.18),var(--drop)}
+/* the marquee: a lit sign over the screen */
+.console[data-dstyle="cabinet"]::before{content:"ARCADE";left:22%;right:22%;top:0;bottom:auto;width:auto;height:17%;z-index:1;opacity:1;transform:none;border-radius:6px 6px 3px 3px;
+  background:linear-gradient(180deg,#fff7d6 0,#ffe08a 55%,#f3c14e 100%);box-shadow:inset 0 0 0 2px var(--dk),inset 0 3px 0 rgba(255,255,255,.6),0 0 9px rgba(255,214,92,.5);
+  display:grid;place-items:center;font:700 7px/1 Silkscreen,"JetBrains Mono",monospace;letter-spacing:.14em;color:#7a3f2c}
+.console[data-dstyle="cabinet"] .cscreen{position:absolute;z-index:1;left:31%;width:38%;top:22%;aspect-ratio:auto;height:41%;border-width:3px;border-radius:6px;font-size:9px}
+.console[data-dstyle="cabinet"] .cscreen::after{content:none}
+/* the control deck (the A/B box) with its two buttons on the right */
+.console[data-dstyle="cabinet"] .abtn{position:absolute;z-index:1;left:20%;right:20%;top:66%;height:17%;display:flex;justify-content:flex-end;align-items:center;gap:3px;padding-right:10%;box-sizing:border-box;border-radius:5px;
+  background:var(--grain),linear-gradient(180deg,var(--dvl),var(--dv) 60%,var(--ds));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.3),inset 0 0 0 1.5px rgba(0,0,0,.1),0 3px 0 var(--ds),0 4px 4px rgba(0,0,0,.22)}
+.console[data-dstyle="cabinet"] .abtn i{width:9px;height:9px;box-shadow:0 1.5px 0 rgba(0,0,0,.35)}.console[data-dstyle="cabinet"] .abtn i+i{transform:none}
+/* the coin door under the deck: two slots with a warm light */
+.console[data-dstyle="cabinet"] .abtn::after{left:calc(50% - 9px);top:calc(100% + 5px);width:18px;height:10px;transform:none;opacity:1;border-radius:2px;
+  background:linear-gradient(#ffb36b,#ffb36b) 4px 3px/2px 4px no-repeat,linear-gradient(#ffb36b,#ffb36b) 12px 3px/2px 4px no-repeat,var(--dk);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+/* the joystick: a red ball on a stick, in its round base */
+.console[data-dstyle="cabinet"] .dpad{position:absolute;z-index:2;left:30%;top:62%;width:14px;height:20px;filter:drop-shadow(0 1.5px 0 rgba(0,0,0,.3))}
+.console[data-dstyle="cabinet"] .dpad::before{left:3px;top:0;width:8px;height:8px;bottom:auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd0b8 0 1px,#f07a52 2.5px,#c4532f 100%);box-shadow:none}
+.console[data-dstyle="cabinet"] .dpad::after{left:5.5px;right:auto;top:7px;width:3px;height:9px;border-radius:1px;background:var(--dp);box-shadow:none}
+.console[data-dstyle="cabinet"] .dpad{background:radial-gradient(ellipse at 50% 50%,var(--dp) 0 60%,transparent 64%) 50% 100%/14px 6px no-repeat}
 
 /* ---------- a flip handheld, open: the screen half on the left, the hinge, the buttons half on the right ---------- */
-.console[data-dstyle="flip"]{background:none;box-shadow:none;border-radius:0;padding:0 4%;grid-template-columns:50% 25% 25%}
-.console[data-dstyle="flip"]::before,.console[data-dstyle="flip"]::after{content:"";position:absolute;top:8%;bottom:8%;background-color:var(--dv);box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
-.console[data-dstyle="flip"]::before{left:0;right:51%;border-radius:14px 5px 5px 14px;box-shadow:inset -7px 0 0 var(--ds),inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
-.console[data-dstyle="flip"]::after{left:51%;right:0;border-radius:5px 14px 14px 5px;box-shadow:inset 7px 0 0 var(--ds),inset 0 -4px 0 rgba(0,0,0,.18),0 5px 0 rgba(0,0,0,.28)}
+.console[data-dstyle="flip"]{border-radius:0;padding:0 4%;grid-template-columns:50% 25% 25%;
+  background:linear-gradient(90deg,var(--dk),var(--ds) 30%,var(--dvl) 50%,var(--ds) 70%,var(--dk)) 50% 50%/5% 44% no-repeat;box-shadow:none}
+.console[data-dstyle="flip"]::before,.console[data-dstyle="flip"]::after{content:"";position:absolute;top:8%;bottom:8%;height:auto;width:auto;opacity:1;transform:none;z-index:0;
+  background:var(--grain),linear-gradient(180deg,var(--dvl) 0,var(--dv) 28%,var(--dv) 72%,var(--ds) 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.32),inset 0 -4px 0 rgba(0,0,0,.15),inset 0 0 0 1.5px rgba(0,0,0,.1),inset 0 0 0 2.5px var(--rim),0 3px 0 var(--ds),var(--drop)}
+.console[data-dstyle="flip"]::before{left:0;right:52.5%;border-radius:16px 6px 6px 16px}
+.console[data-dstyle="flip"]::after{left:52.5%;right:0;border-radius:6px 16px 16px 6px}
 .console[data-dstyle="flip"]>*{position:relative;z-index:1}
-.console[data-dstyle="flip"] .cscreen{grid-column:1;grid-row:1;margin:0 14% 0 6%}
-.console[data-dstyle="flip"] .dpad{grid-column:2;grid-row:1;width:22px;height:22px;background-size:7px 100%,100% 7px;margin-left:12px}
+.console[data-dstyle="flip"] .cscreen{grid-column:1;grid-row:1;margin:0 15% 0 8%}
+.console[data-dstyle="flip"] .cscreen::after{left:auto;right:-9px;top:auto;bottom:2px;width:4px;height:4px}
+.console[data-dstyle="flip"] .dpad{grid-column:2;grid-row:1;width:24px;height:24px;margin-left:12px}
+.console[data-dstyle="flip"] .dpad::before{left:8px;width:8px}
+.console[data-dstyle="flip"] .dpad::after{top:8px;height:8px;background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.35) 0 2px,transparent 2.5px),var(--dp)}
 .console[data-dstyle="flip"] .abtn{grid-column:3;grid-row:1;gap:3px;margin-right:4px}
-.console[data-dstyle="flip"] .abtn i{width:10px;height:10px}
+.console[data-dstyle="flip"] .abtn i{width:11px;height:11px}
+.console[data-dstyle="flip"] .abtn::after{left:-1px;top:calc(100% + 8px);width:20px;height:9px;transform:none}
 
-/* ---------- a retro console with a cartridge in the top: the cartridge label is the screen ---------- */
+/* ---------- a retro console with a cartridge in the top: the cartridge's label is the screen ---------- */
 .console[data-dstyle="cart"]{background:none;box-shadow:none;border-radius:0;padding:0;display:block}
-.console[data-dstyle="cart"]::before{content:"";position:absolute;z-index:1;left:2%;right:2%;top:36%;bottom:4%;border-radius:8px;background-color:var(--dv);
-  box-shadow:inset 0 -5px 0 rgba(0,0,0,.18),inset 0 4px 0 rgba(255,255,255,.16),0 5px 0 rgba(0,0,0,.28)}
-.console[data-dstyle="cart"]::after{content:"";position:absolute;z-index:0;left:27%;right:27%;top:2%;height:44%;border-radius:4px 4px 0 0;background:#6f6a78;
-  box-shadow:inset 0 3px 0 rgba(255,255,255,.2),inset 0 -3px 0 rgba(0,0,0,.25),0 2px 0 rgba(0,0,0,.25)}
-.console[data-dstyle="cart"] .cscreen{position:absolute;z-index:2;left:32%;width:36%;top:6%;height:29%;aspect-ratio:auto;box-sizing:border-box;border-width:2px;border-radius:3px;font-size:9px}
-.console[data-dstyle="cart"] .dpad{position:absolute;z-index:2;left:9%;top:58%;width:18%;height:11%;border-radius:3px;background:linear-gradient(90deg,var(--dp) 0 45%,#e8946c 45% 55%,var(--dp) 55%);box-shadow:0 0 0 2px var(--ds)}
-.console[data-dstyle="cart"] .abtn{position:absolute;z-index:2;right:9%;top:55%;gap:5px}
-.console[data-dstyle="cart"] .abtn i{width:11px;height:11px;border-radius:2px;box-shadow:0 2px 0 var(--dp)}.console[data-dstyle="cart"] .abtn i+i{transform:none}
-.console[data-dstyle="cart"] .abtn::after{content:"";grid-column:1/-1;height:2px;margin-top:6px;background:var(--ds)}
+/* the console: a light top, a darker front with a groove, the slot the cartridge sits in */
+.console[data-dstyle="cart"]::before{left:2%;right:2%;top:36%;bottom:4%;width:auto;height:auto;opacity:1;transform:none;z-index:1;border-radius:10px 10px 12px 12px;
+  background:linear-gradient(var(--dk),var(--dk)) 50% 0/48% 9% no-repeat,linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.2)) 50% 80%/84% 1.5px no-repeat,linear-gradient(rgba(0,0,0,.18),rgba(0,0,0,.18)) 50% 81.5%/84% 1.5px no-repeat,
+    var(--grain),linear-gradient(180deg,var(--dvl) 0,var(--dv) 30%,var(--dv) 62%,var(--ds) 63%,var(--ds) 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.34),inset 0 -4px 0 rgba(0,0,0,.16),inset 0 0 0 1.5px rgba(0,0,0,.1),inset 0 0 0 2.5px var(--rim),0 3px 0 var(--ds),var(--drop)}
+/* the cartridge: gray plastic with grip ridges at the top */
+.console[data-dstyle="cart"]::after{left:28%;right:28%;top:1%;height:41%;z-index:0;border-radius:6px 6px 0 0;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.18) 0 1.5px,transparent 1.5px 4px) 50% 6%/70% 16% no-repeat,linear-gradient(180deg,#9a95a3,#77727f);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.3),inset 0 0 0 1.5px rgba(0,0,0,.18),0 2px 0 rgba(0,0,0,.2)}
+/* the label: a paper sticker with a color band (no glass, no glare) */
+.console[data-dstyle="cart"] .cscreen{position:absolute;z-index:2;left:32.5%;width:35%;top:12%;height:24%;aspect-ratio:auto;border:0;border-radius:3px;font-size:8.5px;padding-top:4px;
+  background:linear-gradient(var(--dv),var(--dv)) 0 0/100% 5px no-repeat,linear-gradient(180deg,#fffaf0,#efe4cc);color:#3b2419;box-shadow:0 0 0 1.5px rgba(0,0,0,.25),inset 0 -1.5px 0 rgba(0,0,0,.08)}
+.console[data-dstyle="cart"] .cscreen::before{content:none}
+.console[data-dstyle="cart"] .cscreen::after{content:none}
+/* the power switch (the d-pad's place) with its light, on the console's top */
+.console[data-dstyle="cart"] .dpad{position:absolute;z-index:2;left:9%;top:50%;width:20%;height:10%;border-radius:4px;filter:none;
+  background:linear-gradient(90deg,var(--dp) 0 100%);box-shadow:inset 0 1.5px 2px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.25)}
+.console[data-dstyle="cart"] .dpad::before{left:8%;top:-20%;bottom:-20%;width:34%;border-radius:3px;background:linear-gradient(180deg,#fff7e8,#d8cdbb);box-shadow:0 1.5px 0 rgba(0,0,0,.3)}
+.console[data-dstyle="cart"] .dpad::after{left:auto;right:-9px;top:calc(50% - 2.5px);width:5px;height:5px;border-radius:50%;background:var(--led);box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 5px var(--led)}
+/* power and reset: two rounded square keys, and a vent beside them */
+.console[data-dstyle="cart"] .abtn{position:absolute;z-index:2;right:9%;top:48%;gap:5px}
+.console[data-dstyle="cart"] .abtn i{width:12px;height:11px;border-radius:3px;box-shadow:0 2.5px 0 rgba(0,0,0,.35),inset 0 -1.5px 0 rgba(0,0,0,.15)}.console[data-dstyle="cart"] .abtn i+i{transform:none}
+.console[data-dstyle="cart"] .abtn::after{left:auto;right:0;top:calc(100% + 9px);width:100%;height:7px;transform:none;opacity:1;background:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 2px,transparent 2px 4px)}
 @media (prefers-reduced-motion:reduce){.console{transition:none}}

@@ -26,6 +26,7 @@
 <script src="../shared/catalog.js?v=v212"></script>
 <script src="../shared/engine.js?v=v212"></script>
 <script src="../shared/theme.js?v=2"></script>
+<script src="../shared/prizes.js?v=5"></script>
 <script src="props.js?v=145"></script>
 <script src="../data/story.js?v=v212"></script>
 <script src="../data/story-audio.js?v=v212"></script>
@@ -425,7 +426,7 @@ function partDone(l, k){
 }
 function maybeComplete(l){
   var s = ICA.lessonState(l.id);
-  if (!s.done && partDone(l,"learn") && partDone(l,"try") && partDone(l,"check")){ s.done = Date.now(); ICA.save(); ICA.toast("Lesson complete ✓"); if (window.ICATheme) ICATheme.flourish(); return true; }
+  if (!s.done && partDone(l,"learn") && partDone(l,"try") && partDone(l,"check")){ s.done = Date.now(); ICA.save(); ICA.toast("Lesson complete ✓"); if (ICA.lessonCompleted) ICA.lessonCompleted(l.id); if (window.ICATheme) ICATheme.flourish(); return true; }
   return false;
 }
 function lesson(id, part){
