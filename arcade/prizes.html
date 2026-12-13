@@ -19,7 +19,7 @@
 <script src="../shared/chipmusic-styles.js?v=3"></script>
 <script src="../shared/arcadefx.js?v=11"></script>
 <script src="../shared/chickpix.js?v=2"></script>
-<script src="../shared/prizes.js?v=2"></script>
+<script src="../shared/prizes.js?v=3"></script>
 </head>
 <body>
 <main class="wrap pz" id="app">
@@ -91,7 +91,7 @@ var PZ = window.ICAPrizes, AFX = window.ArcadeFX, CM = window.ChipMusic, CS = wi
 if (AFX){ AFX.soundOn = function(){ return true; }; AFX.musicOn = function(){ return true; };
   AFX.musicVol = function(){ var v = 1; try { v = ICA.vol ? ICA.vol("music") : 1; } catch(e){} return v > 0 ? v : .6; }; }
 var esc = PZ.esc, TK = PZ.TICKET_SVG;
-var GROUPS = [["game", "Game tunes", "The music from each arcade game."], ["mix", "Mugi’s mixes", "Mugi’s own mixes of the game tunes."], ["room", "Music room", "Extra loops from Mugi’s music room."]];
+var GROUPS = [["game", "Game tunes", "The music from each arcade game."], ["room", "Music room", "Extra loops from Mugi’s music room."]];
 var player = {id: "drive", on: false, tempo: 1, less: false};
 try { var sv = JSON.parse(localStorage.getItem("itchick-prizes-player") || "null"); if (sv){ if (PZ.item(sv.id)) player.id = sv.id; player.tempo = Math.min(1.4, Math.max(.7, +sv.tempo || 1)); player.less = !!sv.less; } } catch(e){}
 function keep(){ try { localStorage.setItem("itchick-prizes-player", JSON.stringify({id: player.id, tempo: player.tempo, less: player.less})); } catch(e){} }
@@ -101,9 +101,10 @@ if (!PZ.owns(player.id)) player.id = "drive";
 var loaded = {};
 function load(src){ return loaded[src] || (loaded[src] = new Promise(function(ok){ var s = document.createElement("script"); s.src = src; s.onload = function(){ ok(true); }; s.onerror = function(){ ok(false); }; document.head.appendChild(s); })); }
 function ready(it){
-  if (has(it.id) || !it.src) return Promise.resolve(has(it.id));
-  return load("retro.js?v=5").then(function(){ return load(it.src); }).then(function(){ return has(it.id); });
+  var t = tune(it); if (has(t) || !it.src) return Promise.resolve(has(t));
+  return load("retro.js?v=5").then(function(){ return load(it.src); }).then(function(){ return has(t); });
 }
+function tune(it){ return it.song || it.id; }
 function has(id){ return !!((CS && CS.has && CS.has(id)) || (CM && CM.has && CM.has(id))); }
 
 /* ---------- the player ---------- */
@@ -127,10 +128,10 @@ function startId(id){
 function stop(){ if (AFX) AFX.musicStop(); player.on = false; paintPlayer(); }
 function play(id){
   var it = PZ.item(id || player.id); if (!it || !PZ.owns(it.id)) return;
-  player.id = it.id; keep(); msg(it.src && !has(it.id) ? "Loading the tune…" : "");
+  player.id = it.id; keep(); msg(it.src && !has(tune(it)) ? "Loading the tune…" : "");
   ready(it).then(function(ok){
     if (!ok){ player.on = false; msg("This tune didn’t load. Check your connection and try again."); paintAll(); return; }
-    msg(""); player.on = startId(it.id);
+    msg(""); player.on = startId(tune(it));
     if (!player.on) msg("The tune didn’t start. This browser may be blocking sound: tap Play again, and check that your device isn’t muted.");
     paintAll();
   });
@@ -140,9 +141,9 @@ function step(d){ var list = owned(), i = list.map(function(m){ return m.id; }).
   if (player.on) play(n.id); else { player.id = n.id; keep(); paintAll(); } }
 function msg(t){ $("pmsg").textContent = t; }
 function paintPlayer(){
-  var it = PZ.item(player.id), info = CS && CS.info && CS.has(player.id) ? CS.info(player.id) : null;
+  var it = PZ.item(player.id), t = tune(it), info = CS && CS.info && CS.has(t) ? CS.info(t) : null;
   $("ptitle").textContent = it.name;
-  $("psub").textContent = (it.group === "room" ? "Music room" : it.group === "mix" ? "Mugi’s mix · " + it.from : "From " + it.from) + (info ? " · " + Math.round(info.bpm * player.tempo) + " BPM" : "");
+  $("psub").textContent = (it.group === "room" ? "Music room" : "From " + it.from) + (info ? " · " + Math.round(info.bpm * player.tempo) + " BPM" : "");
   $("play").setAttribute("aria-label", player.on ? "Pause" : "Play");
   $("playico").setAttribute("d", player.on ? "M2 1h2v8H2zM6 1h2v8H6z" : "M2 1v8l7-4z");
   $("eq").classList.toggle("on", player.on);
@@ -164,8 +165,8 @@ function act(it){
 function paintMusic(){
   $("music").innerHTML = GROUPS.map(function(g){
     return '<section class="pz-grp" aria-labelledby="g-'+g[0]+'"><h2 id="g-'+g[0]+'">'+g[1]+'</h2>'+PZ.MUSIC.filter(function(m){ return m.group === g[0]; }).map(function(m){
-      var own = PZ.owns(m.id), cur = player.id === m.id, info = CS && CS.info && CS.has(m.id) ? CS.info(m.id) : null;
-      var sub = m.group === "room" ? (info && info.feel ? info.feel.split(":")[0] : "Music room loop") : m.group === "mix" ? "Mugi’s mix · " + m.from : "Plays in " + m.from;
+      var own = PZ.owns(m.id), cur = player.id === m.id, t = tune(m), info = CS && CS.info && CS.has(t) ? CS.info(t) : null;
+      var sub = m.group === "room" ? (info && info.feel ? info.feel.split(":")[0] : "Music room loop") : m.where || "Plays in " + m.from;
       return '<div class="pz-row'+(cur ? ' cur' : '')+(own ? '' : ' locked')+'"><span class="ic" aria-hidden="true">'+(cur && player.on ? '♪' : own ? '·' : '?')+'</span><span class="nm"><b>'+esc(m.name)+'</b><span>'+esc(sub)+'</span></span>'+act(m)+'</div>';
     }).join("")+'</section>';
   }).join("");

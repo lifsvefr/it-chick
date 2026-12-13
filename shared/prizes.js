@@ -30,14 +30,13 @@ P.MUSIC = [
   {id: "pop", name: "Particle Pop", from: "Particle Pop", group: "game", price: 12},
   {id: "keys", name: "Kana Keys", from: "Kana Keys", group: "game", price: 12},
   {id: "pulse", name: "Listening Booth", from: "Listening Booth", group: "game", price: 10},
-  {id: "prism", name: "Dye Shed", from: "Dye Shed", group: "game", price: 15, src: "colormatch.js"},
-  {id: "swarm", name: "Bug Hunt", from: "Bug Hunt", group: "game", price: 15, src: "bughunt.js"},
-  {id: "epoch", name: "Which Came First?", from: "Which Came First?", group: "game", price: 15, src: "timeline.js"},
-  {id: "coop", name: "Coop Corners", from: "Coop Corners", group: "game", price: 15, src: "coop.js"},
-  {id: "mix-quest", name: "Pocket Quest mix", from: "Coop Corners", group: "mix", price: 25},
-  {id: "mix-lofirun", name: "Lo-fi Run mix", from: "Which Came First?", group: "mix", price: 25},
-  {id: "mix-amber", name: "Amber Road mix", from: "Bug Hunt", group: "mix", price: 25},
-  {id: "prism-mix", name: "Dye Shed mix", from: "Dye Shed", group: "mix", price: 25, src: "colormatch.js"},
+  /* the four new games: "song" is the tune the game really plays (13 Dec 2026). Their old tunes only played if the
+     newer music failed to load, so they left the list; the item ids stay so nothing anyone bought is lost. */
+  {id: "prism", song: "prism-mix", name: "Dye Shed", from: "Dye Shed", group: "game", price: 15, src: "colormatch.js"},
+  {id: "swarm", song: "mix-amber", name: "Bug Hunt", from: "Bug Hunt", group: "game", price: 15},
+  {id: "epoch", song: "mix-lofirun", name: "Which Came First?", from: "Which Came First?", group: "game", price: 15},
+  {id: "coop", song: "mix-quest-calm", name: "Coop Corners", from: "Coop Corners", where: "Plays in Coop Corners while you play", group: "game", price: 15},
+  {id: "mix-quest", name: "Coop Corners: between fields", from: "Coop Corners", where: "Plays in Coop Corners between fields", group: "game", price: 15},
   {id: "st-quest", name: "Pocket Quest", group: "room", price: 18},
   {id: "st-lofirun", name: "Lo-fi Run", group: "room", price: 18},
   {id: "st-amberroad", name: "Amber Road", group: "room", price: 18},
@@ -83,6 +82,9 @@ P.MUSIC.forEach(function(x){ x.kind = "music"; BY[x.id] = x; });
 P.STICKERS.forEach(function(x){ x.kind = "sticker"; BY[x.id] = x; });
 P.HATS.forEach(function(x){ x.kind = "hat"; BY[x.id] = x; });
 P.item = function(id){ return BY[id] || null; };
+/* the old "Mugi's mixes" that became the game tunes above: owning one now means owning the game tune; anyone who
+   bought both gets the mix's 25 tickets back */
+var MERGED = {"mix-amber": "swarm", "mix-lofirun": "epoch", "prism-mix": "prism"};
 
 /* ---------- store ---------- */
 function blank(){ return {v: 1, tickets: 0, earned: 0, spent: 0, day: "", dayEarned: 0, bonusDay: "", own: {drive: 1}, wear: {hat: null, stickers: []}, log: [], last: null}; }
@@ -93,6 +95,7 @@ function fill(s){
   s.tickets = int(s.tickets); s.earned = int(s.earned); s.spent = int(s.spent); s.dayEarned = int(s.dayEarned);
   if (typeof s.own !== "object" || Array.isArray(s.own)) s.own = {drive: 1};
   s.own.drive = 1;
+  for (var old in MERGED) if (s.own[old]){ if (s.own[MERGED[old]]) s.tickets += 25; else s.own[MERGED[old]] = 1; delete s.own[old]; }
   if (!s.wear || typeof s.wear !== "object") s.wear = {hat: null, stickers: []};
   if (!Array.isArray(s.wear.stickers)) s.wear.stickers = [];
   s.wear.stickers = s.wear.stickers.filter(function(id, i, a){ return BY[id] && BY[id].kind === "sticker" && s.own[id] && a.indexOf(id) === i; }).slice(0, 3);
