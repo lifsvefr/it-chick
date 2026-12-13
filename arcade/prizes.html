@@ -187,7 +187,7 @@ function paintMe(){
   var log = st.log.slice(0, 5);
   $("logbox").innerHTML = log.length ? '<ul class="pz-log" aria-label="Your last tickets">'+log.map(function(l){ return '<li><span>'+esc(gameName(l.k))+'</span><span><b>+'+l.n+'</b>'+(l.b ? ' <small>(includes +'+PZ.RULES.dailyBonus+' daily bonus)</small>' : '')+'</span></li>'; }).join("")+'</ul>' : '';
 }
-var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Track Mix", sprint: "Word Sprint", match: "Kanji Match",
+var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Course Mix", sprint: "Word Sprint", match: "Kanji Match",
   pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
   bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Beat Hop"};
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
