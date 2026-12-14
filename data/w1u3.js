@@ -869,7 +869,7 @@ ICA.addUnit({
    ]},
    {id:"w1u3-cp07", lesson:"w1u3-l3", level:2, q:"A shop must tell customers that a sale has ended early. Which message has the best tone?", options:[
      {t:"“The sale is over. Deal with it. Check back some other time.”", why:"It is rude, and it gives no reason or real next step."},
-     {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"Clear news, one apology, a reason and a next step."},
+     {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"It gives clear news, one apology, a reason and a next step."},
      {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"It is stiff, and it hides the reason."},
      {t:"“So, so sorry!!! We feel terrible!!! The sale ended early!!!”", why:"It has too many apologies, and no reason or next step."}
    ]},
@@ -880,7 +880,7 @@ ICA.addUnit({
      {t:"insisted", why:"Suggests that others disagreed."}
    ]},
    {id:"w1u3-cp09", lesson:"w1u3-l4", level:2, q:"Which review sentence **shows** that the service was slow?", options:[
-     {t:"“The service was extremely slow, and we were very unhappy.”", why:"Labels, made stronger, but still telling."},
+     {t:"“The service was extremely slow, and we were very unhappy.”", why:"It uses labels, made stronger, but it still tells."},
      {t:"“The service was not fast.”", why:"It is still a label."},
      {t:"“We waited 35 minutes for two coffees.”", ok:true, why:"A number lets readers judge for themselves."},
      {t:"“Service: bad.”", why:"It is a label with no evidence."}
@@ -1114,7 +1114,7 @@ ICA.addUnit({
      {t:"A fashionable word that says little", ok:true, why:"Examples are *synergy* and *game-changer*."}
    ]},
    {id:"w1u3-q12", lesson:"w1u3-l2", level:2, q:"A newsletter says: “Dev went above and beyond for the fundraiser.” What is the best revision?", options:[
-     {t:"“Dev went the extra mile for the fundraiser.”", why:"One cliché swapped for another."},
+     {t:"“Dev went the extra mile for the fundraiser.”", why:"It swaps one cliché for another."},
      {t:"“Dev was amazing at the fundraiser.”", why:"It gives a label without evidence."},
      {t:"“Dev baked 120 cupcakes and ran the ticket table all day.”", ok:true, why:"Facts replace the cliché."},
      {t:"“Dev truly and genuinely went above and beyond for everyone at the fundraiser.”", why:"Intensifiers don’t fix a cliché."}
@@ -1133,7 +1133,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"w1u3-q15", lesson:"w1u3-l3", level:1, q:"What is **tone** in writing?", options:[
-     {t:"The attitude the words show to the reader and topic", ok:true, why:"For example friendly, cold, patient or annoyed."},
+     {t:"The attitude the words show to the reader and topic", ok:true, why:"A tone can be friendly, cold, patient or annoyed, for example."},
      {t:"The number of words in each sentence of the text", why:"That is sentence length."},
      {t:"The typeface, size and color of the text on the page", why:"That is typography."},
      {t:"The grammar rules that a text follows or breaks", why:"Correct grammar can still have a cold tone."}
@@ -1145,10 +1145,10 @@ ICA.addUnit({
      {t:"Any register, because colleagues don’t notice", why:"Readers react to register."}
    ]},
    {id:"w1u3-q17", lesson:"w1u3-l3", level:2, q:"Which pair of words has the same denotation but different connotations?", options:[
-     {t:"*brave* and *afraid*", why:"Opposite meanings, not just different feelings."},
+     {t:"*brave* and *afraid*", why:"They have opposite meanings, so the difference is more than a feeling."},
      {t:"*confident* and *arrogant*", ok:true, why:"Both describe strong belief in yourself; one sounds good, one bad."},
      {t:"*borrow* and *lend*", why:"Different actions: one person takes, the other gives."},
-     {t:"*early* and *late*", why:"Different meanings about time."}
+     {t:"*early* and *late*", why:"They have different meanings about time."}
    ]},
    {id:"w1u3-q18", lesson:"w1u3-l3", level:2, q:"In a news report, “The minister **claimed** the roads were safe” suggests what?", options:[
      {t:"Nothing: *claimed* is the same as *said*", why:"*Claimed* adds doubt."},
@@ -1158,7 +1158,7 @@ ICA.addUnit({
    ]},
    {id:"w1u3-q19", lesson:"w1u3-l3", level:3, q:"Sofia’s landlord hasn’t fixed a leak for three weeks. Which email is most likely to get a repair?", options:[
      {t:"“Your so-called maintenance is useless. Fix it now!”", why:"Insults make the reader defensive."},
-     {t:"“The leak under the kitchen sink, reported on May 2, is still there. Could someone repair it by Friday?”", ok:true, why:"Exact facts and a clear request: firm and polite."},
+     {t:"“The leak under the kitchen sink, reported on May 2, is still there. Could someone repair it by Friday?”", ok:true, why:"It gives exact facts and a clear request, so it is firm and polite."},
      {t:"“So sorry to bother you again, I know you are very busy, but maybe if it’s possible, could someone look at it?”", why:"It has too many apologies, no facts and no date."},
      {t:"“It is hereby requested that attention be given to the matter of the leak.”", why:"It is stiff, and it gives no date."}
    ]},
@@ -1194,7 +1194,7 @@ ICA.addUnit({
      {t:"Dead metaphor", why:"This image is still alive: readers picture it."}
    ]},
    {id:"w1u3-q25", lesson:"w1u3-l4", level:2, q:"Which is a **dead metaphor** that writers can use freely?", options:[
-     {t:"“Her smile was a sunrise.”", why:"A living metaphor: readers see the picture."},
+     {t:"“Her smile was a sunrise.”", why:"It is a living metaphor: readers see the picture."},
      {t:"“the leg of the table”", ok:true, why:"Nobody pictures a real leg. It is a normal phrase now."},
      {t:"“as busy as a bee”", why:"It is a clichéd simile, not a dead metaphor."},
      {t:"“The engine coughed.”", why:"It is personification, and it is still alive."}
@@ -1213,7 +1213,7 @@ ICA.addUnit({
    ]},
    {id:"w1u3-q28", lesson:"w1u3-l4", level:2, q:"“We’ll cross that bridge when it rains.” What is the problem?", options:[
      {t:"It is a simile", why:"There is no *like* or *as*."},
-     {t:"It mixes two images that don’t fit together", ok:true, why:"A bridge to cross and rain to wait for: a mixed metaphor."},
+     {t:"It mixes two images that don’t fit together", ok:true, why:"It joins a bridge to cross and rain to wait for, so it is a mixed metaphor."},
      {t:"It is too literal", why:"It is figurative."},
      {t:"It is a dead metaphor, so readers won’t notice it", why:"Readers notice both images, and they clash."}
    ]},

@@ -111,28 +111,28 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u10-l1-x1", after:1, type:"mcq", q:"According to Perloff’s definition, which of these is NOT persuasion?", options:[
-      {t:"A friend gives you three reasons to watch a film", why:"Reasons, through words, with a free choice: persuasion."},
+      {t:"A friend gives you three reasons to watch a film", why:"It gives reasons in words and leaves you a free choice, so it is persuasion."},
       {t:"A landlord threatens to raise your rent unless you vote his way", ok:true, why:"A threat removes free choice. That is coercion, not persuasion."},
       {t:"A poster shows a photo of a clean beach and asks you to pick up litter", why:"Pictures are symbols too, and you can ignore the poster."},
-      {t:"A doctor explains the evidence for a vaccine, then lets you decide for yourself", why:"Evidence and a free decision: persuasion."}]},
+      {t:"A doctor explains the evidence for a vaccine, then lets you decide for yourself", why:"It gives evidence and leaves the decision to you, so it is persuasion."}]},
     {id:"a1u10-l1-x2", after:2, type:"sort", q:"Is each one mainly persuasion, manipulation or coercion?", buckets:["Persuasion","Manipulation","Coercion"], items:[
-      {t:"“Here’s the data from the trial. What do you think?”", b:0, why:"Reasons the listener can judge, and a real question."},
-      {t:"“Only three left!” (There are fifty.)", b:1, why:"A false claim that rushes the choice."},
-      {t:"“Sign, or you lose your job.”", b:2, why:"A threat: the choice is not free."},
-      {t:"“A good daughter would lend me the money.”", b:1, why:"Guilt used as pressure, instead of a reason."},
-      {t:"“I think the earlier train is better: it’s cheaper and less crowded.”", b:0, why:"An opinion with true reasons."},
-      {t:"“Give me your phone, or you’re not leaving this room.”", b:2, why:"Force, or the threat of it."}]},
+      {t:"“Here’s the data from the trial. What do you think?”", b:0, why:"It gives reasons the listener can judge, and it asks a real question."},
+      {t:"“Only three left!” (There are fifty.)", b:1, why:"It is a false claim that rushes the choice."},
+      {t:"“Sign, or you lose your job.”", b:2, why:"It is a threat, so the choice is not free."},
+      {t:"“A good daughter would lend me the money.”", b:1, why:"It uses guilt as pressure instead of giving a reason."},
+      {t:"“I think the earlier train is better: it’s cheaper and less crowded.”", b:0, why:"It is an opinion with true reasons."},
+      {t:"“Give me your phone, or you’re not leaving this room.”", b:2, why:"It uses force, or the threat of force."}]},
     {id:"a1u10-l1-x3", after:3, type:"mcq", q:"A road-safety video shows a real crash and says that seat belts save lives. Is the emotion in it manipulation?", options:[
       {t:"Yes: any strong emotion in a message is a form of manipulation", why:"Emotion alone is not the test. Honest persuasion uses feelings too."},
       {t:"Not necessarily: the feeling fits the facts", ok:true, why:"Viewers can still judge the message. The *Stanford Encyclopedia* gives graphic smoking warnings as an example that is not obviously manipulative."},
       {t:"No: anything shown on video is persuasion", why:"Videos can manipulate too, for example with false facts."},
       {t:"Yes, because it is about safety", why:"The topic doesn’t decide it. Truth, pressure and fit do."}]},
     {id:"a1u10-l1-x4", after:6, type:"spot", q:"Tap the parts of this car seller’s pitch that cross the line into manipulation.", ask:"crosses the line", parts:[
-      {t:"“It’s a 2018 model with 60,000 miles.", flag:false, why:"A checkable fact."},
-      " ",{t:"Here are the service records.", flag:false, why:"Evidence you can read."},
-      " ",{t:"Three other buyers are coming this afternoon,", flag:true, why:"Invented competition, used to rush you (there is nobody else)."},
-      " ",{t:"and you look like someone who can make a quick decision.", flag:true, why:"Flattery that pushes you to skip thinking."},
-      " ",{t:"You’re welcome to take it to a mechanic first.”", flag:false, why:"An invitation to check: a sign of honest selling."}]},
+      {t:"“It’s a 2018 model with 60,000 miles.", flag:false, why:"This is a fact you can check."},
+      " ",{t:"Here are the service records.", flag:false, why:"This is evidence you can read."},
+      " ",{t:"Three other buyers are coming this afternoon,", flag:true, why:"The seller invents competition to rush you. Nobody else is coming."},
+      " ",{t:"and you look like someone who can make a quick decision.", flag:true, why:"This is flattery that pushes you to skip thinking."},
+      " ",{t:"You’re welcome to take it to a mechanic first.”", flag:false, why:"The seller invites you to check the car, which is a sign of honest selling."}]},
     {id:"a1u10-l1-x5", after:7, type:"match", q:"Match each question from the lesson with what it protects against.", pairs:[
       ["Is it true, and is it the whole picture?","Lies, and facts left out","Honesty comes first."],
       ["Would it still work if they knew what I’m doing?","Hidden methods","Tricks fail when people see them."],
@@ -144,10 +144,10 @@ ICA.addUnit({
       {t:"A real deadline", why:"No deadline is mentioned."},
       {t:"Honest persuasion, because it gives a good reason", why:"Asking her not to talk to her family is a warning sign, not a reason."}]},
     {id:"a1u10-l1-x7", after:10, type:"mcq", q:"Which rewrite of “Sign up now, or you’ll regret it forever!” is honest persuasion?", options:[
-      {t:"“Sign up now, or you’ll really regret it!”", why:"Still a threat of regret, with no reason."},
-      {t:"“Most smart people in your situation have already signed up, so you should too.”", why:"A vague claim that suggests you are not smart if you wait."},
-      {t:"“The course starts on June 3. Early sign-up saves $20 until May 20.”", ok:true, why:"True dates and a real saving. The choice stays free."},
-      {t:"“I can’t believe you’re still thinking about it.”", why:"Shame instead of a reason."}]},
+      {t:"“Sign up now, or you’ll really regret it!”", why:"It is still a threat of regret, with no reason."},
+      {t:"“Most smart people in your situation have already signed up, so you should too.”", why:"It is a vague claim that suggests you are not smart if you wait."},
+      {t:"“The course starts on June 3. Early sign-up saves $20 until May 20.”", ok:true, why:"It gives true dates and a real saving, and the choice stays free."},
+      {t:"“I can’t believe you’re still thinking about it.”", why:"It uses shame instead of a reason."}]},
     {id:"a1u10-l1-x8", after:12, type:"mcq", q:"A charity shows a real photo of a flooded village and says that $20 buys clean water for one family for a month. You can give or not. Is this manipulation?", options:[
       {t:"Yes, because the photo makes people sad", why:"A sad feeling that fits true facts is not manipulation by itself."},
       {t:"Yes, because it asks for money", why:"Asking for money is not manipulation."},
@@ -267,7 +267,7 @@ ICA.addUnit({
       ["Ethos","The speaker’s character, as shown in the speech","It answers “Can I trust this person?”"],
       ["Pathos","The listeners’ feelings","It answers “How do I feel about this?”"],
       ["Logos","The argument itself","It answers “Does this make sense?”"],
-      ["Rhetoric","The ability to see what could persuade in each case","Aristotle’s definition of the skill."]]},
+      ["Rhetoric","The ability to see what could persuade in each case","This is Aristotle’s definition of the skill."]]},
     {id:"a1u10-l2-x2", after:1, type:"sort", q:"Which part of credibility does each line mainly show?", buckets:["Competence","Character","Goodwill"], items:[
       {t:"“I’ve repaired these machines for ten years.”", b:0, why:"Experience shows knowledge."},
       {t:"“According to the city’s 2025 traffic count…”", b:0, why:"A named source adds competence."},
@@ -278,8 +278,8 @@ ICA.addUnit({
     {id:"a1u10-l2-x3", after:2, type:"mcq", q:"Priya, a pharmacist, asks her town to fund a medicine take-back box. Which first sentence builds ethos best?", options:[
       {t:"“Trust me on this one, I really know what I’m talking about.”", why:"It asks for trust without giving a reason for it."},
       {t:"“I’m not sure I’m the right person to talk about this, so sorry in advance.”", why:"It weakens her own competence."},
-      {t:"“At my pharmacy, people ask me every week where old pills should go.”", ok:true, why:"Real, relevant experience: she sees the need herself."},
-      {t:"“Everyone agrees this is a great idea.”", why:"A claim about others, with no evidence, and probably not true."}]},
+      {t:"“At my pharmacy, people ask me every week where old pills should go.”", ok:true, why:"It shows real, relevant experience: she sees the need herself."},
+      {t:"“Everyone agrees this is a great idea.”", why:"It is a claim about others, with no evidence, and it is probably not true."}]},
     {id:"a1u10-l2-x4", after:5, type:"mcq", q:"Which emotions do the authors of *Exploring Public Speaking* say can work but can also backfire?", options:[
       {t:"Pride and contentment", why:"The authors call positive emotions like these usually more productive."},
       {t:"Anger and guilt", ok:true, why:"They say these can be effective but can backfire."},
@@ -287,7 +287,7 @@ ICA.addUnit({
       {t:"All emotions equally, so it is safest to leave feelings out of a persuasive talk completely", why:"They don’t advise leaving feelings out; they advise choosing them carefully."}]},
     {id:"a1u10-l2-x5", after:6, type:"mcq", q:"What did Tannenbaum and colleagues’ 2015 review find about fear appeals?", options:[
       {t:"They usually backfire, so speakers should never use them", why:"The review found no evidence that they backfire on average."},
-      {t:"They work, with small effects, better when the message gives a way out", ok:true, why:"This is the main finding, with the role of a clear way out."},
+      {t:"They work, with small effects, better when the message gives a way out", ok:true, why:"This is the main finding: the effects were small, and fear appeals worked better when the message gave a clear way out."},
       {t:"They work only for very frightening messages, such as photos of serious injuries", why:"The review compared many kinds of messages; it did not find that only extreme ones work."},
       {t:"They change attitudes but never behavior", why:"The review found effects on behavior too."}]},
     {id:"a1u10-l2-x6", after:6, type:"order", q:"Put the four things a fear appeal must prove in the order *Exploring Public Speaking* gives them.", items:[
@@ -301,10 +301,10 @@ ICA.addUnit({
       {t:"That the speaker drives a bus on that route and knows it well", why:"The speaker’s job is not part of the argument."},
       {t:"That ten minutes is too long", why:"The argument assumes ten minutes is good, not too long."}]},
     {id:"a1u10-l2-x8", after:10, type:"spot", q:"Tap the sentence in this request that is mainly an appeal to feeling (pathos).", ask:"mainly pathos", parts:[
-      {t:"“I’ve coached the junior team for five years.", flag:false, why:"Experience: ethos."},
-      " ",{t:"Last Saturday, eight-year-old Lina waited alone in the dark parking lot for forty minutes.", flag:true, why:"A true detail that makes listeners feel the problem."},
-      " ",{t:"Training ends at 7 p.m., after sunset from October to March.", flag:false, why:"A fact: logos."},
-      " ",{t:"Two lights would cost $600.”", flag:false, why:"A cost: logos."}]}
+      {t:"“I’ve coached the junior team for five years.", flag:false, why:"This is experience, so it is ethos."},
+      " ",{t:"Last Saturday, eight-year-old Lina waited alone in the dark parking lot for forty minutes.", flag:true, why:"This is a true detail that makes listeners feel the problem."},
+      " ",{t:"Training ends at 7 p.m., after sunset from October to March.", flag:false, why:"This is a fact, so it is logos."},
+      " ",{t:"Two lights would cost $600.”", flag:false, why:"This is a cost, so it is logos."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -416,8 +416,8 @@ ICA.addUnit({
       {t:"Agrees, but hasn’t done anything about it yet", why:"That is about +2."}]},
     {id:"a1u10-l3-x2", after:1, type:"match", q:"Match each audience with the goal that fits it.", pairs:[
       ["Neighbors who have never heard of the plan","Create","They have no view yet."],
-      ["Members who like the idea but have done nothing","Reinforce","Turn agreement into action."],
-      ["Colleagues who are mildly against it","Change","Move them a step toward your side."]]},
+      ["Members who like the idea but have done nothing","Reinforce","The goal is to turn agreement into action."],
+      ["Colleagues who are mildly against it","Change","The goal is to move them a step toward your side."]]},
     {id:"a1u10-l3-x3", after:2, type:"mcq", q:"Who is the target audience of a persuasive talk, as *Exploring Public Speaking* uses the term?", options:[
       {t:"Everyone in the room, equally, whether they agree, disagree or have never heard of it", why:"The authors single out one group as the real focus."},
       {t:"Listeners who already agree", why:"They don’t need persuading, though they may need an action."},
@@ -429,21 +429,21 @@ ICA.addUnit({
       {t:"It moves them to “no opinion”", why:"The theory predicts rejection, not neutrality."},
       {t:"It works if it is repeated three times", why:"Repetition is not what the theory is about."}]},
     {id:"a1u10-l3-x5", after:6, type:"mcq", q:"Tomás will speak to a seniors’ club about a new online booking system for the community pool. How should he find out where they stand?", options:[
-      {t:"Assume they will be against anything online", why:"A stereotype. Many older people use online systems."},
+      {t:"Assume they will be against anything online", why:"That is a stereotype. Many older people use online systems."},
       {t:"Ask the club organizer and talk to a few members first", ok:true, why:"Asking gives real positions and the reasons behind them."},
       {t:"Skip it: good facts work on every audience", why:"Where listeners start changes what the talk needs."},
       {t:"Ask everyone at the start to vote for or against the system before he explains it", why:"A show of hands can help, but a forced vote before any information mostly measures confusion."}]},
     {id:"a1u10-l3-x6", after:7, type:"sort", q:"Which audience does each opening suit best?", buckets:["Mostly for","Mostly unsure","Mostly against"], items:[
       {t:"“Thanks for all your support. Here’s the next step.”", b:0, why:"Supporters need action, not more arguments."},
       {t:"“Here’s what this means for your water bill.”", b:1, why:"Unsure listeners need a reason to care."},
-      {t:"“We all want safe streets. Many of you worry this plan goes too far.”", b:2, why:"Common ground, then their concern."},
-      {t:"“You signed up last month; now we need two hours of your time.”", b:0, why:"An action for people already committed."},
+      {t:"“We all want safe streets. Many of you worry this plan goes too far.”", b:2, why:"It starts with common ground, then names their concern."},
+      {t:"“You signed up last month; now we need two hours of your time.”", b:0, why:"It asks for an action from people who are already committed."},
       {t:"“Most people haven’t heard about this yet, so let me start with why it matters.”", b:1, why:"It creates a reason to listen."},
       {t:"“I know some of you voted against this last year, and I understand why.”", b:2, why:"It names their position fairly."}]},
     {id:"a1u10-l3-x7", after:10, type:"mcq", q:"Which proposition is most likely to stay inside a doubtful audience’s range of acceptance?", options:[
-      {t:"“All junk food should be banned.”", why:"Extreme and vague: what is “junk food”?"},
-      {t:"“Our office vending machine should add three healthy snacks for a six-month trial.”", ok:true, why:"Specific, limited and positive."},
-      {t:"“People who eat junk food don’t care about their health.”", why:"An insult, not a proposition people can accept."},
+      {t:"“All junk food should be banned.”", why:"It is extreme and vague. What counts as “junk food”?"},
+      {t:"“Our office vending machine should add three healthy snacks for a six-month trial.”", ok:true, why:"It is specific, limited and positive."},
+      {t:"“People who eat junk food don’t care about their health.”", why:"It is an insult, not a proposition people can accept."},
       {t:"“Healthy eating is good for everyone, at work and at home.”", why:"Almost everyone agrees, so it asks for nothing."}]},
     {id:"a1u10-l3-x8", after:12, type:"order", q:"Put these planning steps for a talk to doubtful listeners in a sensible order.", items:[
       {t:"Find out where they stand, and why", why:"Everything else depends on this."},
@@ -556,15 +556,15 @@ ICA.addUnit({
     {id:"a1u10-l4-x1", after:0, type:"mcq", q:"“The city should add a crossing at Oak Street, because children walk there to school. Last year, the city counted 300 children crossing there each morning.” Which part is the evidence?", options:[
       {t:"“The city should add a crossing at Oak Street”", why:"This is the claim."},
       {t:"“because children walk there to school”", why:"This is the reason."},
-      {t:"“the city counted 300 children there each morning”", ok:true, why:"A count that shows the reason is true."},
+      {t:"“the city counted 300 children there each morning”", ok:true, why:"It is a count that shows the reason is true."},
       {t:"There is no evidence in it, only a claim and a reason", why:"The count is evidence."}]},
     {id:"a1u10-l4-x2", after:1, type:"sort", q:"Is each one a claim of fact, value or policy?", buckets:["Fact","Value","Policy"], items:[
       {t:"“Most of our customers come on weekends.”", b:0, why:"It can be shown true or false with evidence."},
       {t:"“Online classes are better than classroom classes for adults.”", b:1, why:"“Better” is a judging word."},
       {t:"“The club should raise its fee by $5.”", b:2, why:"“Should” asks for an action."},
-      {t:"“The new road reduced traffic on Elm Street.”", b:0, why:"A disputed statement that evidence can settle."},
+      {t:"“The new road reduced traffic on Elm Street.”", b:0, why:"It is a disputed statement that evidence can settle."},
       {t:"“It is unfair to charge students full price.”", b:1, why:"“Unfair” is a judgment."},
-      {t:"“Our office should switch to recycled paper.”", b:2, why:"A change in practice."}]},
+      {t:"“Our office should switch to recycled paper.”", b:2, why:"“Should” asks the office to change what it does."}]},
     {id:"a1u10-l4-x3", after:1, type:"mcq", q:"Fatima will argue that “the old cinema is the town’s most valuable building”. What do the authors of *Exploring Public Speaking* advise her to do first?", options:[
       {t:"Say what “most valuable” means: history, use, beauty or money", ok:true, why:"A value claim needs its judging word defined before the arguments."},
       {t:"Give the most emotional story she has about the cinema and the families who have loved it", why:"A story may help later, but the definition comes first."},
@@ -573,7 +573,7 @@ ICA.addUnit({
     {id:"a1u10-l4-x4", after:2, type:"mcq", q:"Which reason passes the because test for “Our team should move the weekly meeting to Tuesday”?", options:[
       {t:"“…because a Tuesday meeting is what we need.”", why:"It repeats the claim."},
       {t:"“…because on Mondays half of us are still on weekend emails.”", ok:true, why:"It gives a real reason the team can check."},
-      {t:"“…because I prefer Tuesdays, personally, and I always have.”", why:"A reason for the speaker, not the team."},
+      {t:"“…because I prefer Tuesdays, personally, and I always have.”", why:"It is a reason for the speaker, not for the team."},
       {t:"“…because Tuesday is a better day.”", why:"It restates the claim with a judging word."}]},
     {id:"a1u10-l4-x5", after:6, type:"mcq", q:"Dmitri found the same number in two places: a blog with no author and the national statistics office. He is speaking to doubtful listeners. What should he do?", options:[
       {t:"Quote the blog, because it is easier to read", why:"Ease of reading doesn’t make a source credible to doubters."},
@@ -582,22 +582,22 @@ ICA.addUnit({
       {t:"Leave the number out, because numbers bore people", why:"A credible number can be strong evidence."}]},
     {id:"a1u10-l4-x6", after:7, type:"mcq", q:"In Petty, Cacioppo and Goldman’s study, what persuaded students when the exam rule would start in ten years?", options:[
       {t:"Mainly the strength of the arguments in the message", why:"That was true when the rule affected them next year."},
-      {t:"Mainly whether the source seemed expert", ok:true, why:"With low personal relevance, a cue (expertise) mattered more."},
+      {t:"Mainly whether the source seemed expert", ok:true, why:"When the rule didn’t affect them personally, a cue (the expert source) mattered more."},
       {t:"Nothing: no one changed their view", why:"The expert source did shift attitudes in this group."},
       {t:"Mainly the length of the message they heard", why:"Length was not what the study varied."}]},
     {id:"a1u10-l4-x7", after:8, type:"sort", q:"Is each one something a careful listener weighs (central route), or a quick cue (peripheral route)?", buckets:["Central: an argument","Peripheral: a cue"], items:[
-      {t:"A local survey with its sample size", b:0, why:"Evidence that can be judged."},
+      {t:"A local survey with its sample size", b:0, why:"This is evidence that can be judged."},
       {t:"A famous person in the ad", b:1, why:"Fame says nothing about the product."},
-      {t:"A cost comparison over five years", b:0, why:"An argument you can check."},
+      {t:"A cost comparison over five years", b:0, why:"This is an argument you can check."},
       {t:"The speaker’s confident voice", b:1, why:"Confidence is not evidence."},
-      {t:"“Nine out of ten people agree” with no source", b:1, why:"A popularity cue that can’t be checked."},
-      {t:"Results of a trial, including what didn’t work", b:0, why:"Evidence that a careful listener can weigh."}]},
+      {t:"“Nine out of ten people agree” with no source", b:1, why:"This is a popularity cue that can’t be checked."},
+      {t:"Results of a trial, including what didn’t work", b:0, why:"This is evidence that a careful listener can weigh."}]},
     {id:"a1u10-l4-x8", after:12, type:"spot", q:"Tap the parts of this pitch that give no real evidence.", ask:"no real evidence", parts:[
-      {t:"“Our café should stay open until 9 p.m.", flag:false, why:"The claim."},
-      " ",{t:"Studies show that people love evening cafés.", flag:true, why:"Which studies? No source, and “love” is vague."},
-      " ",{t:"Last month we counted about 25 people a night knocking on the door after 6.", flag:false, why:"A specific local count."},
+      {t:"“Our café should stay open until 9 p.m.", flag:false, why:"This is the claim. The evidence should come after it."},
+      " ",{t:"Studies show that people love evening cafés.", flag:true, why:"Which studies? It gives no source, and “love” is vague."},
+      " ",{t:"Last month we counted about 25 people a night knocking on the door after 6.", flag:false, why:"This is a specific local count."},
       " ",{t:"Everybody says it’s a great idea.", flag:true, why:"“Everybody” is a popularity cue with no evidence."},
-      " ",{t:"The extra hours would cost about $400 a week in staff pay.”", flag:false, why:"A specific cost, which listeners can weigh."}]}
+      " ",{t:"The extra hours would cost about $400 a week in staff pay.”", flag:false, why:"This is a specific cost, which listeners can weigh."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -701,15 +701,15 @@ ICA.addUnit({
    try:[
     {id:"a1u10-l5-x1", after:0, type:"mcq", q:"Which kind of talk do the authors of *Exploring Public Speaking* recommend Monroe’s motivated sequence for?", options:[
       {t:"A talk that explains how a machine works", why:"That is informing (Unit 9)."},
-      {t:"A talk that asks listeners to do something", ok:true, why:"A speech to actuate, or a “do” talk."},
+      {t:"A talk that asks listeners to do something", ok:true, why:"This is a speech to actuate, or a “do” talk."},
       {t:"A thank-you speech at a retirement party", why:"That talk connects; it doesn’t ask for action."},
       {t:"A talk that only asks listeners to agree a fact is true", why:"A claim of fact usually uses a topical pattern instead."}]},
     {id:"a1u10-l5-x2", after:1, type:"order", q:"Put the five steps of Monroe’s motivated sequence in order.", items:[
-      {t:"Attention", why:"First, a reason to listen."},
-      {t:"Need", why:"Then the problem, with evidence."},
-      {t:"Satisfaction", why:"Then the solution."},
-      {t:"Visualization", why:"Then a picture of the future."},
-      {t:"Action", why:"Finally, what to do now."}]},
+      {t:"Attention", why:"First, the speaker gives a reason to listen."},
+      {t:"Need", why:"Next comes the problem, with evidence."},
+      {t:"Satisfaction", why:"Then the speaker gives the solution."},
+      {t:"Visualization", why:"Then listeners see a picture of the future."},
+      {t:"Action", why:"Finally, listeners hear what to do now."}]},
     {id:"a1u10-l5-x3", after:1, type:"match", q:"Match each step with the listener question it answers.", pairs:[
       ["Attention","“Why should I listen?”","It earns a hearing."],
       ["Need","“Is there really a problem?”","It shows the problem with evidence."],
@@ -720,23 +720,23 @@ ICA.addUnit({
       {t:"“We should buy a new bus.”", why:"A new bus would still wait behind the trucks."},
       {t:"“Deliveries on Station Road should be moved to after 10 a.m., when the bus has passed.”", ok:true, why:"It deals with the cause he showed."},
       {t:"“People should just be more patient in the morning, and leave home ten or fifteen minutes earlier.”", why:"It ignores the cause and moves the problem to the riders."},
-      {t:"“The driver should drive faster.”", why:"Unsafe, and it doesn’t deal with the trucks."}]},
+      {t:"“The driver should drive faster.”", why:"It is unsafe, and it doesn’t deal with the trucks."}]},
     {id:"a1u10-l5-x5", after:3, type:"mcq", q:"Which line is a negative visualization?", options:[
-      {t:"“Imagine the school garden full of vegetables and flowers by July.”", why:"A positive picture."},
+      {t:"“Imagine the school garden full of vegetables and flowers by July.”", why:"This is a positive picture."},
       {t:"“If we do nothing, the playground will stay closed for another year.”", ok:true, why:"It pictures the future without the solution."},
-      {t:"“The repair costs $2,000, and the council has the money.”", why:"Facts for the satisfaction step."},
-      {t:"“Sign up at the desk by Friday.”", why:"An action step."}]},
+      {t:"“The repair costs $2,000, and the council has the money.”", why:"These are facts for the satisfaction step."},
+      {t:"“Sign up at the desk by Friday.”", why:"This is an action step."}]},
     {id:"a1u10-l5-x6", after:4, type:"mcq", q:"Which action step would *Exploring Public Speaking* consider strongest?", options:[
       {t:"“So please take action on this important issue.”", why:"It is too general: what action?"},
-      {t:"“Think about whether you might want to help someday.”", why:"No step and no time."},
-      {t:"“Text YES to 5050 before Sunday to join the cleanup.”", ok:true, why:"Concrete and easy, with a deadline."},
-      {t:"“There are many ways you could get involved, if you have some time and energy this year.”", why:"Vague, and it puts all the work on the listener."}]},
+      {t:"“Think about whether you might want to help someday.”", why:"It gives no step and no time."},
+      {t:"“Text YES to 5050 before Sunday to join the cleanup.”", ok:true, why:"It is concrete and easy, with a deadline."},
+      {t:"“There are many ways you could get involved, if you have some time and energy this year.”", why:"It is vague, and it puts all the work on the listener."}]},
     {id:"a1u10-l5-x7", after:7, type:"spot", q:"Tap the sentence that is the visualization step in this short talk.", ask:"the visualization step", parts:[
-      {t:"“Ever tried to find a seat in the library at exam time?", flag:false, why:"Attention."},
-      " ",{t:"Last May, students waited up to an hour for a desk.", flag:false, why:"Need, with evidence."},
-      " ",{t:"Opening the empty classrooms on the second floor would add 80 desks.", flag:false, why:"Satisfaction."},
-      " ",{t:"Picture exam week with a free desk for everyone who needs one.", flag:true, why:"A picture of the future with the solution: positive visualization."},
-      " ",{t:"Sign the student council’s request online by Friday.”", flag:false, why:"Action."}]},
+      {t:"“Ever tried to find a seat in the library at exam time?", flag:false, why:"This is the attention step."},
+      " ",{t:"Last May, students waited up to an hour for a desk.", flag:false, why:"This is the need step, with evidence."},
+      " ",{t:"Opening the empty classrooms on the second floor would add 80 desks.", flag:false, why:"This is the satisfaction step."},
+      " ",{t:"Picture exam week with a free desk for everyone who needs one.", flag:true, why:"It pictures the future with the solution, so it is positive visualization."},
+      " ",{t:"Sign the student council’s request online by Friday.”", flag:false, why:"This is the action step."}]},
     {id:"a1u10-l5-x8", after:8, type:"mcq", q:"Everyone in the meeting already agrees the office printer is a problem. What does *Exploring Public Speaking* suggest instead of a long need step?", options:[
       {t:"A longer attention step", why:"Attention is not the issue; they already care."},
       {t:"Comparative advantages: why your solution is better than the others", ok:true, why:"When the problem is accepted, compare solutions."},
@@ -789,7 +789,7 @@ ICA.addUnit({
       "For how to say the number so that listeners can hold it, see Unit 9, lesson 5: round it, give a comparison, and say what it means."
     ]},
     {h:"Worked example: Bongani’s request", body:[
-      "Bongani asks his company to give volunteers two paid hours a month to read with children at the local primary school.",
+      "Bongani asks his company to give volunteers two paid hours a month to read with children at the local elementary school.",
       {ex:"“Reading levels in our district are low. The district’s 2024 report shows 38% of third graders reading below grade level, compared with 31% across the state. Research shows reading with an adult helps. Our company has 400 employees. If 10% volunteered, that would be 40 volunteers.”", label:"Before: numbers only"},
       {ex:"“Last spring I read with a boy called Sam every Tuesday. In September he couldn’t finish a page without stopping. By June he read me a whole chapter, and he was so proud he asked to read it again. Sam isn’t unusual: in our district, about four in ten third graders read below their grade level. If forty of us gave two hours a month, every child on the school’s waiting list would have a reading partner. I’m asking for two paid hours a month, so that people can say yes.”", label:"After: one person, one number, one meaning"},
       "In the second version, Sam makes listeners care, the number shows he is typical, and “every child on the waiting list” connects the request to them. Bongani changed the boy’s name and asked his parents first."
@@ -842,47 +842,47 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u10-l6-x1", after:0, type:"sort", q:"Is each piece of support narrative evidence or statistical evidence?", buckets:["Narrative","Statistical"], items:[
-      {t:"“My neighbor waited three hours in the emergency room.”", b:0, why:"One person’s experience."},
-      {t:"“The average wait last year was 95 minutes.”", b:1, why:"A number about many cases."},
-      {t:"“One in four patients waited more than two hours.”", b:1, why:"A proportion of many patients."},
-      {t:"“Last winter, a nurse I know worked three double shifts in a week.”", b:0, why:"One case, told as a story."},
-      {t:"“The hospital has 40 fewer nurses than five years ago.”", b:1, why:"A count over time."},
-      {t:"“A boy fell asleep in the waiting room in his school uniform.”", b:0, why:"A concrete scene about one person."}]},
+      {t:"“My neighbor waited three hours in the emergency room.”", b:0, why:"It is one person’s experience."},
+      {t:"“The average wait last year was 95 minutes.”", b:1, why:"It is a number about many cases."},
+      {t:"“One in four patients waited more than two hours.”", b:1, why:"It gives a share of many patients."},
+      {t:"“Last winter, a nurse I know worked three double shifts in a week.”", b:0, why:"It is one case, told as a story."},
+      {t:"“The hospital has 40 fewer nurses than five years ago.”", b:1, why:"It is a count that compares two points in time."},
+      {t:"“A boy fell asleep in the waiting room in his school uniform.”", b:0, why:"It is a concrete scene about one person."}]},
     {id:"a1u10-l6-x2", after:1, type:"mcq", q:"In Small, Loewenstein and Slovic’s study, what happened when Rokia’s story came together with the statistics?", options:[
       {t:"Gifts were the highest of all", why:"The story alone got the most."},
-      {t:"Gifts were lower than for the story alone", ok:true, why:"$1.43, compared with $2.38 for the story alone."},
+      {t:"Gifts were lower than for the story alone", ok:true, why:"Gifts averaged $1.43, compared with $2.38 for the story alone."},
       {t:"Gifts were exactly the same as for the story alone", why:"They were clearly lower."},
-      {t:"Nobody gave anything at all, because the numbers made the problem feel too big to solve", why:"People still gave, on average $1.43."}]},
+      {t:"Nobody gave anything at all, because the numbers made the problem feel too big to solve", why:"People still gave: $1.43 on average."}]},
     {id:"a1u10-l6-x3", after:2, type:"mcq", q:"According to Zebregs and colleagues’ meta-analysis, which kind of evidence had more effect on what people intended to do?", options:[
       {t:"Narrative evidence", ok:true, why:"Stories had more effect on intentions; numbers had more effect on beliefs and attitudes."},
       {t:"Statistical evidence", why:"Numbers had more effect on beliefs and attitudes, not intentions."},
-      {t:"Neither had any effect on what people intended to do afterward", why:"Both had effects; they differed in where."},
+      {t:"Neither had any effect on what people intended to do afterward", why:"Both had effects; they differed in what they changed."},
       {t:"Only evidence from experts", why:"The study compared stories with numbers, not types of source."}]},
     {id:"a1u10-l6-x4", after:3, type:"order", q:"Put the parts of this short appeal in the order the lesson suggests.", items:[
-      {t:"“Last week, Kofi carried his bike up four floors because the bike room was full.”", why:"One person, with a concrete detail."},
-      {t:"“He’s one of about 60 residents on the waiting list for a bike space.”", why:"A number that shows he is typical."},
-      {t:"“That’s one person on almost every floor of our building.”", why:"What it means for these listeners."},
-      {t:"“So I’m asking the board to turn the old storage room into bike parking.”", why:"Then the request."}]},
+      {t:"“Last week, Kofi carried his bike up four floors because the bike room was full.”", why:"It starts with one person and a concrete detail."},
+      {t:"“He’s one of about 60 residents on the waiting list for a bike space.”", why:"Next, a number shows that he is typical."},
+      {t:"“That’s one person on almost every floor of our building.”", why:"Then it says what the number means for these listeners."},
+      {t:"“So I’m asking the board to turn the old storage room into bike parking.”", why:"The request comes last."}]},
     {id:"a1u10-l6-x5", after:4, type:"mcq", q:"Why does Bongani’s second version work better than his first?", options:[
       {t:"It has more statistics than the first version", why:"It has fewer."},
-      {t:"A true story makes people care, and one number shows it is typical", ok:true, why:"Story plus number, then what it means for the listeners."},
+      {t:"A true story makes people care, and one number shows it is typical", ok:true, why:"It tells a story, adds a number, and then says what it means for the listeners."},
       {t:"It is longer", why:"Length is not what makes it work."},
       {t:"It leaves out the request, so that nobody feels any pressure to say yes", why:"It ends with a clear request."}]},
     {id:"a1u10-l6-x6", after:7, type:"mcq", q:"Leila wants to tell her team how a colleague’s illness showed the need for better sick-leave rules. What should she do first?", options:[
       {t:"Tell it in full, with the colleague’s name, so it feels real", why:"That shares private health information without consent."},
-      {t:"Ask the colleague for permission, and change identifying details", ok:true, why:"Privacy first; a story can stay powerful without a name."},
+      {t:"Ask the colleague for permission, and change identifying details", ok:true, why:"Privacy comes first, and a story can stay powerful without a name."},
       {t:"Make up a different person with the same story", why:"Presenting an invented person as real is trickery."},
       {t:"Exaggerate the illness so that the need for better rules feels more urgent", why:"Exaggeration is trickery."}]},
     {id:"a1u10-l6-x7", after:8, type:"mcq", q:"Accidents at a crossing went from 2 last year to 3 this year. Which sentence is honest?", options:[
       {t:"“Accidents went up by 50%!”", why:"True, but without the small starting point it sounds like many more accidents."},
-      {t:"“Accidents at the crossing are exploding.”", why:"A dramatic word for one extra accident."},
-      {t:"“There were three accidents this year, one more than last year.”", ok:true, why:"The real numbers. The speaker can still say why even one matters."},
+      {t:"“Accidents at the crossing are exploding.”", why:"It uses a dramatic word for one extra accident."},
+      {t:"“There were three accidents this year, one more than last year.”", ok:true, why:"It gives the real numbers. The speaker can still say why even one matters."},
       {t:"“Up to three people a year could be hurt, possibly more, if nobody does anything about it soon.”", why:"“Up to” and “possibly more” are vague and push toward fear."}]},
     {id:"a1u10-l6-x8", after:10, type:"spot", q:"Tap the parts of this appeal that use stories or numbers dishonestly. (One fact you need: the speaker made up Ella. No child broke an arm on the slide.)", ask:"dishonest support", parts:[
-      {t:"“Studies show that 9 out of 10 people love our new playground design.", flag:true, why:"Which studies? An unsourced number."},
-      " ",{t:"Our own survey of 120 parents in May found 70 in favor.", flag:false, why:"A real, sourced number, even though it is less impressive."},
+      {t:"“Studies show that 9 out of 10 people love our new playground design.", flag:true, why:"Which studies? The number has no source."},
+      " ",{t:"Our own survey of 120 parents in May found 70 in favor.", flag:false, why:"This is a real number with a source, even though it is less impressive."},
       " ",{t:"Little Ella, a girl from our street, broke her arm on the old slide last week,", flag:true, why:"The speaker made Ella up but tells her story as if it really happened."},
-      " ",{t:"and the city’s report lists four injuries there in two years.”", flag:false, why:"A sourced count."}]}
+      " ",{t:"and the city’s report lists four injuries there in two years.”", flag:false, why:"This count has a source."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -1003,21 +1003,21 @@ ICA.addUnit({
       {t:"Lists of three always contain more facts and numbers than other kinds of sentences", why:"They contain the same facts in a clearer shape."},
       {t:"It makes the speech shorter", why:"Length is not the reason."}]},
     {id:"a1u10-l7-x3", after:4, type:"match", q:"Match each line with its device.", pairs:[
-      ["“Fast, fair and free.”","List of three","Three items in the same shape."],
-      ["“It’s not the price. It’s the value.”","Contrast","Two opposites side by side."],
-      ["“We listened. We learned. We changed.”","Anaphora","“We” repeated at the start."],
-      ["“Who wants to wait an hour for a bus?”","Rhetorical question","Asked for effect, not an answer."],
-      ["“This project is a seed, not a tree.”","Metaphor","An image that carries the idea."]]},
+      ["“Fast, fair and free.”","List of three","It has three items in the same shape."],
+      ["“It’s not the price. It’s the value.”","Contrast","It puts two opposites side by side."],
+      ["“We listened. We learned. We changed.”","Anaphora","“We” is repeated at the start."],
+      ["“Who wants to wait an hour for a bus?”","Rhetorical question","It is asked for effect, not for an answer."],
+      ["“This project is a seed, not a tree.”","Metaphor","It uses an image to carry the idea."]]},
     {id:"a1u10-l7-x4", after:4, type:"mcq", q:"What should a speaker do right after a rhetorical question?", options:[
       {t:"Ask someone in the front row to answer it", why:"A rhetorical question doesn’t ask for a spoken answer."},
       {t:"Move quickly to the next point", why:"Listeners need a moment to answer it in their heads."},
       {t:"Pause briefly, then give the point", ok:true, why:"The pause lets listeners think of their own answer."},
       {t:"Repeat the question two more times, a little louder each time", why:"Repeating it adds nothing; the pause does the work."}]},
     {id:"a1u10-l7-x5", after:7, type:"spot", q:"Tap the line in this closing that is a contrast.", ask:"a contrast", parts:[
-      {t:"“So, three things:", flag:false, why:"A signpost."},
-      " ",{t:"a shorter wait, a lower cost, and a happier team.", flag:false, why:"A list of three."},
-      " ",{t:"We don’t need a bigger office; we need a smarter schedule.", flag:true, why:"Not this, but this: a contrast."},
-      " ",{t:"Let’s try it from Monday.”", flag:false, why:"The request."}]},
+      {t:"“So, three things:", flag:false, why:"This is a signpost."},
+      " ",{t:"a shorter wait, a lower cost, and a happier team.", flag:false, why:"This is a list of three."},
+      " ",{t:"We don’t need a bigger office; we need a smarter schedule.", flag:true, why:"It has the shape “not this, but this”, so it is a contrast."},
+      " ",{t:"Let’s try it from Monday.”", flag:false, why:"This is the request."}]},
     {id:"a1u10-l7-x6", after:8, type:"mcq", q:"“Either we close the old pool, or the town goes bankrupt.” What is wrong with this contrast?", options:[
       {t:"It is too short", why:"Short contrasts can be strong."},
       {t:"It leaves out every other option, so it is a false choice", ok:true, why:"There are other options: repair, new funding, shorter hours."},
@@ -1085,11 +1085,11 @@ ICA.addUnit({
     ]},
     {h:"Your turn 1: predict the “yeah, buts”", body:[
       {h:"Your turn 1"},
-      "Your sports club wants to raise its yearly fee from $60 to $75 to repair the changing rooms. In your notes, write **three objections** that different members might have. Then choose the **one** you would answer in a short talk, and say why.",
+      "Your sports club wants to raise its yearly fee from $60 to $75 to repair the locker rooms. In your notes, write **three objections** that different members might have. Then choose the **one** you would answer in a short talk, and say why.",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. A student or retired member: “I can’t afford another $15.”\n2. A long-time member: “The changing rooms are fine. Why fix what isn’t broken?”\n3. A member who comes once a month: “I hardly use the changing rooms, so why should I pay for them?”\nAnswer in the talk: objection 1. It is probably the most common and the most serious, because it could make people leave. Answer it with a fact (for example, a reduced fee for students and retired members) and admit the increase is real.", label:"Model answer to Your turn 1"},
+      {ex:"1. A student or retired member: “I can’t afford another $15.”\n2. A long-time member: “The locker rooms are fine. Why fix what isn’t broken?”\n3. A member who comes once a month: “I hardly use the locker rooms, so why should I pay for them?”\nAnswer in the talk: objection 1. It is probably the most common and the most serious, because it could make people leave. Answer it with a fact (for example, a reduced fee for students and retired members) and admit the increase is real.", label:"Model answer to Your turn 1"},
       "Your three objections may differ. Good answers come from different kinds of listeners, and the chosen one is the one most likely to stop people from agreeing."
     ]},
     {h:"Which objections, and where", body:[
@@ -1133,8 +1133,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u10-l8-x1", after:0, type:"mcq", q:"What do the authors of *Exploring Public Speaking* mean by listeners’ reservations?", options:[
-      {t:"Seats they have booked in advance", why:"Not in this sense."},
-      {t:"The reasons against your idea that they think while you speak", ok:true, why:"The silent “yeah, buts” in their heads."},
+      {t:"Seats they have booked in advance", why:"That is another meaning of the word."},
+      {t:"The reasons against your idea that they think while you speak", ok:true, why:"These are the silent “yeah, buts” in their heads."},
       {t:"Questions they write down to ask after the talk", why:"Reservations are often never said aloud."},
       {t:"The parts of the talk they agree with most strongly, which they will repeat to their friends", why:"Reservations are doubts, not agreements."}]},
     {id:"a1u10-l8-x2", after:1, type:"mcq", q:"In O’Keefe’s review, how did two-sided messages that only mentioned the other side, without answering it, compare with one-sided messages?", options:[
@@ -1168,11 +1168,11 @@ ICA.addUnit({
       {t:"It is too long", why:"Length is not the problem."},
       {t:"It uses too much evidence about cyclists and parking", why:"It uses no evidence at all."}]},
     {id:"a1u10-l8-x8", after:9, type:"spot", q:"Tap the parts of this answer to an objection that follow the four steps well.", ask:"good steps", parts:[
-      {t:"“Some of you worry the new cleaning schedule isn’t fair to part-time staff.", flag:true, why:"Names the concern fairly."},
-      " ",{t:"That’s a reasonable worry: part-timers are here fewer hours.", flag:true, why:"Grants what is true."},
-      " ",{t:"Honestly, though, people always complain about change.", flag:false, why:"A dismissive line that doesn’t answer anything."},
-      " ",{t:"So the plan gives each person jobs in proportion to their hours, and the list is public.", flag:true, why:"An answer with specifics."},
-      " ",{t:"So nobody does more than their fair share.”", flag:true, why:"Links back to the claim."}]}
+      {t:"“Some of you worry the new cleaning schedule isn’t fair to part-time staff.", flag:true, why:"It names the concern fairly."},
+      " ",{t:"That’s a reasonable worry: part-timers are here fewer hours.", flag:true, why:"It grants what is true."},
+      " ",{t:"Honestly, though, people always complain about change.", flag:false, why:"This is a dismissive line that doesn’t answer anything."},
+      " ",{t:"So the plan gives each person jobs in proportion to their hours, and the list is public.", flag:true, why:"It answers with specifics."},
+      " ",{t:"So nobody does more than their fair share.”", flag:true, why:"It links back to the claim."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -1235,7 +1235,7 @@ ICA.addUnit({
     ]},
     {h:"Ask for the right size", body:[
       "Lesson 3 showed that people move one step at a time. The same is true for action.",
-      {table:[["Listeners are…","A fitting ask"],["Unsure or doubtful","A small first step: read the leaflet, come to an information evening, try it once"],["Supportive but inactive","A real action with a date: sign, attend, give"],["Already active","A bigger role: lead, organize, bring a friend"]]},
+      {table:[["Listeners are…","A fitting ask"],["Unsure or doubtful","A small first step: read the leaflet, come to an information session, try it once"],["Supportive but inactive","A real action with a date: sign, attend, give"],["Already active","A bigger role: lead, organize, bring a friend"]]},
       "An honest small step is fine. A small step that is really a trap for a hidden, bigger request is not. Lesson 11 shows how that trick works, so that you can notice it.",
       {tip:"Offer a second, smaller option for people who can’t do the main one: “If you can’t come, share the date with one friend.” More people take part, and nobody feels shut out."}
     ]},
@@ -1278,43 +1278,43 @@ ICA.addUnit({
       {t:"The talk was not persuasive enough to change their opinion", why:"They already agreed; the gap is in acting."},
       {t:"Cleanups never work", why:"The issue is how the action was asked for."}]},
     {id:"a1u10-l9-x2", after:1, type:"sort", q:"Is each call to action vague or specific?", buckets:["Vague","Specific"], items:[
-      {t:"“Get involved!”", b:0, why:"Involved how, where, when?"},
-      {t:"“Come to Room 4 at 6 p.m. on Monday.”", b:1, why:"Place, time and day."},
-      {t:"“Think about your health.”", b:0, why:"No action at all."},
-      {t:"“Book your free eye test at the front desk before Friday.”", b:1, why:"What, where and by when."},
-      {t:"“Help make our town better.”", b:0, why:"No specific step."},
-      {t:"“Reply ‘yes’ to my email by noon tomorrow.”", b:1, why:"One clear step and a deadline."}]},
+      {t:"“Get involved!”", b:0, why:"Involved how? Where? When? It doesn’t say."},
+      {t:"“Come to Room 4 at 6 p.m. on Monday.”", b:1, why:"It gives the place, the time and the day."},
+      {t:"“Think about your health.”", b:0, why:"It asks for no action at all."},
+      {t:"“Book your free eye test at the front desk before Friday.”", b:1, why:"It says what, where and by when."},
+      {t:"“Help make our town better.”", b:0, why:"It gives no specific step."},
+      {t:"“Reply ‘yes’ to my email by noon tomorrow.”", b:1, why:"It gives one clear step and a deadline."}]},
     {id:"a1u10-l9-x3", after:2, type:"mcq", q:"Isabel wants colleagues to sign a letter to management. Which plan has the least friction?", options:[
       {t:"Tell them the letter will be online somewhere next week", why:"They must find it, remember it and log in."},
       {t:"Pass the printed letter and a pen around the room during the meeting", ok:true, why:"The action happens in the room, in seconds."},
-      {t:"Ask them to write their own letters at home", why:"A big task that most people will put off."},
-      {t:"Ask them to email her first, and she will send them the letter to sign some time later", why:"Two extra steps and a wait."}]},
+      {t:"Ask them to write their own letters at home", why:"It is a big task that most people will put off."},
+      {t:"Ask them to email her first, and she will send them the letter to sign some time later", why:"It adds two extra steps and a wait."}]},
     {id:"a1u10-l9-x4", after:3, type:"mcq", q:"In Milkman and colleagues’ flu study, which letter worked best?", options:[
       {t:"A reminder only", why:"This was the comparison group: 33.1%."},
-      {t:"A reminder that asked for a planned date", why:"A smaller increase, too small to be sure of."},
-      {t:"A reminder that asked for a date and a time", ok:true, why:"About 4.2 percentage points higher than reminder only."},
+      {t:"A reminder that asked for a planned date", why:"It gave a smaller increase, too small to be sure of."},
+      {t:"A reminder that asked for a date and a time", ok:true, why:"Its rate was about 4.2 percentage points higher than with the reminder only."},
       {t:"A reminder that warned of serious illness, with frightening photos of hospital patients", why:"This was not one of the letters in the study."}]},
     {id:"a1u10-l9-x5", after:3, type:"mcq", q:"Which sentence is an implementation intention?", options:[
-      {t:"“I really should exercise more.”", why:"A goal, with no when, where or how."},
-      {t:"“When I get off the bus on Monday, I’ll walk to the pool and swim for 20 minutes.”", ok:true, why:"If (when) situation X, then I will do Y."},
-      {t:"“Exercise is good for you.”", why:"A belief, not a plan."},
-      {t:"“Maybe one day, when life is less busy and the weather is better, I’ll join a gym.”", why:"No specific situation or action."}]},
+      {t:"“I really should exercise more.”", why:"It is a goal, with no when, where or how."},
+      {t:"“When I get off the bus on Monday, I’ll walk to the pool and swim for 20 minutes.”", ok:true, why:"It has the form “When situation X happens, I will do Y.”"},
+      {t:"“Exercise is good for you.”", why:"It is a belief, not a plan."},
+      {t:"“Maybe one day, when life is less busy and the weather is better, I’ll join a gym.”", why:"It names no specific situation or action."}]},
     {id:"a1u10-l9-x6", after:7, type:"mcq", q:"Ravi speaks to parents who are unsure about a new after-school coding club. What is the best-sized ask?", options:[
-      {t:"“Sign your child up for the full year today.”", why:"A big step for people who are unsure."},
-      {t:"“Come to a free trial session on Thursday with your child.”", ok:true, why:"A small, real first step that fits where they stand."},
+      {t:"“Sign your child up for the full year today.”", why:"It is a big step for people who are unsure."},
+      {t:"“Come to a free trial session on Thursday with your child.”", ok:true, why:"It is a small, real first step that fits where they stand."},
       {t:"“Join the committee that runs the club.”", why:"That suits people who are already active."},
-      {t:"“Pay the deposit now so your child gets a place, before all the places are gone for good.”", why:"A big commitment, and possibly false urgency."}]},
+      {t:"“Pay the deposit now so your child gets a place, before all the places are gone for good.”", why:"It asks for a big commitment, and it may be false urgency."}]},
     {id:"a1u10-l9-x7", after:8, type:"mcq", q:"At the end of a fundraising talk, which ask respects the listeners’ freedom best?", options:[
-      {t:"“Raise your hand if you’re going to give $50 tonight.”", why:"Public pressure: people may give from embarrassment."},
-      {t:"“The link is on the screen and on the cards. Give if you can, and thank you either way.”", ok:true, why:"Private, easy, and no cost for saying no."},
-      {t:"“Everyone else at this table has already given.”", why:"Pressure, and possibly not true."},
+      {t:"“Raise your hand if you’re going to give $50 tonight.”", why:"This is public pressure: people may give from embarrassment."},
+      {t:"“The link is on the screen and on the cards. Give if you can, and thank you either way.”", ok:true, why:"It is private and easy, and saying no costs nothing."},
+      {t:"“Everyone else at this table has already given.”", why:"It is pressure, and it may not be true."},
       {t:"“I’ll be standing at the door at the end, so I can see who gives and thank each of you personally.”", why:"Watching people creates pressure."}]},
     {id:"a1u10-l9-x8", after:10, type:"order", q:"Put the parts of this call to action in a sensible order.", items:[
       {t:"“Here’s my one ask: try the Tuesday walking group once this month.”", why:"The ask comes first and clearly."},
-      {t:"“We meet at 6 p.m. at the park gate, and walk for 40 minutes.”", why:"Where and when."},
-      {t:"“No sign-up needed, just comfortable shoes.”", why:"How easy it is."},
-      {t:"“Before you leave, choose which Tuesday, and put it in your phone.”", why:"A planning prompt."},
-      {t:"“And if walking isn’t for you, thanks for listening.”", why:"An easy way to say no, at the end."}]}
+      {t:"“We meet at 6 p.m. at the park gate, and walk for 40 minutes.”", why:"Next, it says where and when."},
+      {t:"“No sign-up needed, just comfortable shoes.”", why:"Then it shows how easy it is."},
+      {t:"“Before you leave, choose which Tuesday, and put it in your phone.”", why:"Then a planning prompt asks listeners to choose a day."},
+      {t:"“And if walking isn’t for you, thanks for listening.”", why:"An easy way to say no comes at the end."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -1408,7 +1408,7 @@ ICA.addUnit({
       "The model starts warmly, names two principles in plain words, gives a question for each, and suggests a practical step: wait one night and find the refund policy. It leaves the decision with the friend."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Thinking “I’m too smart to be persuaded by cues”","Everyone uses shortcuts, especially when tired or rushed"],["Treating every cue as a trick","Ask if it is true and relevant"],["Deciding while rushed, after a gift","“I don’t decide on the same day.”"],["Liking the seller = liking the offer","Separate the person from the offer"],["Using an invented cue in your own talk","Real numbers, real experts, real deadlines"]]}
+      {table:[["Mistake","Better"],["Thinking “I’m too smart to be persuaded by cues”","Everyone uses shortcuts, especially when tired or rushed"],["Treating every cue as a trick","Ask if it is true and relevant"],["Deciding while rushed, after a gift","“I don’t decide on the same day.”"],["Thinking that liking the seller means liking the offer","Separate the person from the offer"],["Using an invented cue in your own talk","Real numbers, real experts, real deadlines"]]}
     ]},
     {h:"Key words", body:[
       {terms:["reciprocity-principle","commitment-consistency","social-proof","authority-principle","liking-principle","scarcity-principle","unity-principle"]}
@@ -1421,22 +1421,22 @@ ICA.addUnit({
       {t:"Because they are always based on strong evidence", why:"The cue can be faked, so the evidence may be missing."},
       {t:"Because the law requires sellers to use them", why:"No law requires them."}]},
     {id:"a1u10-l10-x2", after:2, type:"match", q:"Match each line with the principle it uses.", pairs:[
-      ["“Here’s a free tote bag. Now, have you heard about our magazine?”","Reciprocity","A gift first, then a request."],
-      ["“9 out of 10 of your neighbors recycle.”","Social proof","What similar people do."],
-      ["“Recommended by the national association of pediatricians.”","Authority","A credible expert body."],
+      ["“Here’s a free tote bag. Now, have you heard about our magazine?”","Reciprocity","A gift comes first, then a request."],
+      ["“9 out of 10 of your neighbors recycle.”","Social proof","It tells you what similar people do."],
+      ["“Recommended by the national association of pediatricians.”","Authority","It names a credible group of experts."],
       ["“Last day of the sale!”","Scarcity","Time is running out."],
-      ["“You signed our petition last month. Would you volunteer for an hour?”","Commitment and consistency","A request that fits an earlier action."],
-      ["“As fellow nurses, we stand together.”","Unity","A shared identity."]]},
+      ["“You signed our petition last month. Would you volunteer for an hour?”","Commitment and consistency","The request fits an earlier action."],
+      ["“As fellow nurses, we stand together.”","Unity","It appeals to a shared identity."]]},
     {id:"a1u10-l10-x3", after:3, type:"mcq", q:"In the hotel towel study, which card led to the most towel reuse?", options:[
-      {t:"The standard card about helping the environment", why:"About 37%, the lowest of the three."},
-      {t:"The card about most guests at the hotel", why:"Better than the standard card, but not the best."},
+      {t:"The standard card about helping the environment", why:"About 37% reused their towels with this card, the lowest of the three."},
+      {t:"The card about most guests at the hotel", why:"It did better than the standard card, but not the best."},
       {t:"The card about guests who had stayed in the same room", ok:true, why:"About half reused their towels: social proof from people in the same situation."},
       {t:"All the cards had the same effect, because guests did not read them", why:"The cards made a measurable difference."}]},
     {id:"a1u10-l10-x4", after:7, type:"mcq", q:"An ad shows a smiling actor in a white coat saying, “Doctors recommend Brightsmile.” Which question best tests the authority cue?", options:[
       {t:"“Is the actor attractive?”", why:"That is about liking, and it doesn’t test the claim."},
       {t:"“Which doctors, how many, and based on what evidence?”", ok:true, why:"It checks whether a real expert claim is behind the costume."},
       {t:"“Is the ad long enough?”", why:"Length doesn’t test authority."},
-      {t:"“Do I like the color of the toothpaste box and the music in the ad?”", why:"Irrelevant to the authority claim."}]},
+      {t:"“Do I like the color of the toothpaste box and the music in the ad?”", why:"That has nothing to do with the authority claim."}]},
     {id:"a1u10-l10-x5", after:7, type:"mcq", q:"A seller says, “Only three left at this price!” What is the most useful question to ask yourself?", options:[
       {t:"“Would I want it if there were plenty left?”", ok:true, why:"It separates the product’s value from the pressure of scarcity."},
       {t:"“How fast can I pay?”", why:"That is exactly the reaction the cue is designed to cause."},
@@ -1448,16 +1448,16 @@ ICA.addUnit({
       {t:"When he has a whole week to decide and can ask friends for advice", why:"Time and advice help careful thinking."},
       {t:"When the topic matters a lot to him", why:"High motivation tends to lead to the central route."}]},
     {id:"a1u10-l10-x7", after:9, type:"mcq", q:"Which line uses social proof honestly in Comfort’s talk to her team?", options:[
-      {t:"“Everyone in the industry uses this software.”", why:"Vague, and probably not true."},
-      {t:"“Both teams on our floor switched in spring; both say reports take half the time.”", ok:true, why:"True, specific, and from people in a similar situation."},
-      {t:"“Thousands of happy users can’t be wrong.”", why:"An unchecked number and a slogan."},
-      {t:"“You’ll look very old-fashioned to the rest of the company if you don’t switch to it soon.”", why:"Pressure, not social proof."}]},
+      {t:"“Everyone in the industry uses this software.”", why:"It is vague, and probably not true."},
+      {t:"“Both teams on our floor switched in spring; both say reports take half the time.”", ok:true, why:"It is true and specific, and it comes from people in a similar situation."},
+      {t:"“Thousands of happy users can’t be wrong.”", why:"It is an unchecked number and a slogan."},
+      {t:"“You’ll look very old-fashioned to the rest of the company if you don’t switch to it soon.”", why:"It is pressure, not social proof."}]},
     {id:"a1u10-l10-x8", after:13, type:"spot", q:"Tap the parts of this phone call that use a shortcut instead of giving you facts.", ask:"a shortcut, not a fact", parts:[
-      {t:"“Hi! I’m calling because you’re one of our most valued customers.", flag:true, why:"Flattery (liking)."},
-      " ",{t:"Your current plan costs $45 a month.", flag:false, why:"A fact you can check."},
-      " ",{t:"Thousands of customers have already upgraded.", flag:true, why:"Social proof with no source."},
-      " ",{t:"The new plan costs $55 and adds 20 GB of data.", flag:false, why:"Facts you can compare."},
-      " ",{t:"But this offer ends when we hang up.”", flag:true, why:"Scarcity used to rush you."}]}
+      {t:"“Hi! I’m calling because you’re one of our most valued customers.", flag:true, why:"This is flattery, which uses liking."},
+      " ",{t:"Your current plan costs $45 a month.", flag:false, why:"This is a fact you can check."},
+      " ",{t:"Thousands of customers have already upgraded.", flag:true, why:"This is social proof with no source."},
+      " ",{t:"The new plan costs $55 and adds 20 GB of data.", flag:false, why:"These are facts you can compare."},
+      " ",{t:"But this offer ends when we hang up.”", flag:true, why:"This uses scarcity to rush you."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
@@ -1571,26 +1571,26 @@ ICA.addUnit({
    try:[
     {id:"a1u10-l11-x1", after:1, type:"mcq", q:"Why does the foot-in-the-door technique work, according to the lesson?", options:[
       {t:"People forget the first request", why:"The first request is remembered; that is why it works."},
-      {t:"After a small yes, people see themselves as supporters and want to stay consistent", ok:true, why:"Commitment and consistency (lesson 10)."},
+      {t:"After a small yes, people see themselves as supporters and want to stay consistent", ok:true, why:"This is commitment and consistency (lesson 10)."},
       {t:"The second request is always cheaper", why:"The second request is bigger."},
       {t:"People feel sorry for the person asking, especially if it is the same person both times", why:"In Freedman and Fraser’s study, a different person made the second request."}]},
     {id:"a1u10-l11-x2", after:2, type:"mcq", q:"In Tversky and Kahneman’s wheel-of-fortune experiment, what did the number on the wheel change?", options:[
       {t:"Nothing, because people knew it was random", why:"It changed their estimates, even though it was random."},
-      {t:"Their estimates: higher numbers led to higher guesses", ok:true, why:"About 25% after a 10, about 45% after a 65."},
+      {t:"Their estimates: higher numbers led to higher guesses", ok:true, why:"People guessed about 25% after a 10, and about 45% after a 65."},
       {t:"Only the estimates of people who were bad at math", why:"The study didn’t find this."},
       {t:"How long people took to answer the question", why:"The finding was about the size of the estimates."}]},
     {id:"a1u10-l11-x3", after:2, type:"mcq", q:"Svetlana books a hotel room advertised at $79 a night. At checkout, a $25 “resort fee” and a $10 “service charge” appear. Which tactic is this?", options:[
       {t:"Foot in the door", why:"There was no small request followed by a bigger one."},
-      {t:"Low-balling", ok:true, why:"A low price to get her to decide, then fees once she has."},
+      {t:"Low-balling", ok:true, why:"A low price gets her to decide, and the fees appear once she has."},
       {t:"Social proof", why:"Nothing here is about what other people do."},
       {t:"Loaded language, because the word “resort” makes the fee sound more attractive than it is", why:"The tactic is the timing of the fees, not the word."}]},
     {id:"a1u10-l11-x4", after:3, type:"sort", q:"Is each description loaded or neutral?", buckets:["Loaded","Neutral"], items:[
       {t:"“A job-killing regulation”", b:0, why:"“Job-killing” is a strong judgment without evidence."},
       {t:"“A rule that limits night deliveries”", b:1, why:"It says what the rule does."},
       {t:"“A gift to greedy developers”", b:0, why:"“Gift” and “greedy” carry judgment."},
-      {t:"“A plan to build 200 apartments”", b:1, why:"A factual description."},
+      {t:"“A plan to build 200 apartments”", b:1, why:"It is a factual description."},
       {t:"“Common-sense reform that every decent person supports”", b:0, why:"It implies that anyone who disagrees isn’t decent."},
-      {t:"“A change to the school start time, from 8:00 to 8:45”", b:1, why:"Specific and neutral."}]},
+      {t:"“A change to the school start time, from 8:00 to 8:45”", b:1, why:"It is specific and neutral."}]},
     {id:"a1u10-l11-x9", after:4, type:"mcq", q:"Tomás tries to leave a shopping app’s mailing list. The page shows a large green “Keep my benefits” button. Below it, in small gray text: “No thanks, I don’t care about deals.” What is this?", options:[
       {t:"A dark pattern", ok:true, why:"The design hides the way out and adds guilt to it."},
       {t:"Anchoring, because the big green button is the first thing he sees on the page", why:"Anchoring is about a first number pulling your judgment."},
@@ -1609,11 +1609,11 @@ ICA.addUnit({
     {id:"a1u10-l11-x7", after:9, type:"order", q:"Put the steps of the pressure routine in order.", items:[
       {t:"Notice the pressure", why:"You can’t respond to what you don’t see."},
       {t:"Buy time with a set phrase", why:"Time moves you back to careful thinking."},
-      {t:"Check the facts", why:"Total cost, contract, an independent source."},
-      {t:"Talk to someone you trust", why:"Away from the seller."},
+      {t:"Check the facts", why:"Check the total cost, the contract and an independent source."},
+      {t:"Talk to someone you trust", why:"Do this away from the seller."},
       {t:"Decide by your own rule", why:"The last step is yours."}]},
     {id:"a1u10-l11-x8", after:13, type:"mcq", q:"Mr. Haddad gets a call: “This is your bank’s fraud team. Your account is at risk. Tell me your card number now so we can protect it.” What should he do?", options:[
-      {t:"Give the number quickly, because the account is at risk", why:"Urgency plus a request for details are warning signs."},
+      {t:"Give the number quickly, because the account is at risk", why:"Urgency and a request for details are both warning signs."},
       {t:"Ask the caller to prove who they are by telling him his address", why:"A scammer may already have his address; it proves nothing."},
       {t:"Hang up and call the number on the back of his card", ok:true, why:"He contacts the bank through a number he already knows."},
       {t:"Give only half of the card number to be safe, and the rest later if they can prove who they are", why:"Any part of the number helps a scammer."}]}
@@ -1679,17 +1679,17 @@ ICA.addUnit({
     {h:"Your turn 2: record the talk", body:[
       {h:"Your turn 2"},
       "Record the talk once, from your card. The garden facts are above the Record button. Speak to imagined listeners: after a question, pause as if they answer.",
-      {lab:"speak", task:"a1u10-l12-s1", t:"Your turn 2: a 5-minute persuasive talk", prompt:"Give your persuasive talk, about 5 minutes, from your planning card: your own topic or the Fifth Street garden. Use Monroe’s five steps, support the need with evidence, answer the main objection in four steps, and end with a specific, easy call to action.", seconds:300, textLabel:"Your card", text:"**Option: the Fifth Street garden (invented town)**\n\n- The lot on Fifth Street belongs to the town and has been empty for 6 years. The town spends about $3,000 a year to mow it and clear trash.\n\n- The proposal: a community garden with 40 plots, for a two-year trial.\n\n- Setup cost: $8,000 for soil, a fence and a water tap. Each gardener pays $30 a year, which covers the water.\n\n- The Riverside community garden, across town, has run for 12 years. It has 45 people on its waiting list.\n\n- The primary school next to the lot has asked for 2 plots for its classes.\n\n- A story you may use (with permission): Mrs. Alvarez, 82, gardened all her life and has been on the Riverside waiting list for 3 years.\n\n- The main worry: rats and mess. The plan: sealed compost bins only, and rules that every gardener signs. Riverside has no complaints on record with the town.\n\n- The council votes on the 21st. A letter of support is at the library desk until the 18th.\n\n- You have had a plot at Riverside for 4 years.\n\n**Your planning card (key words)**\n\nListeners and goal · Proposition · Attention · Need (evidence, one person, one number) · Satisfaction · Objection in four steps · Visualization · Action + planning prompt", rubric:["I used Monroe’s five steps in order","My need step had evidence: at least one fact and one person","My satisfaction step explained the plan and why it works","I answered the main objection: named it fairly, granted, answered, linked back","My call to action was specific and easy","The talk took about 5 minutes (4½ to 5½)"]},
+      {lab:"speak", task:"a1u10-l12-s1", t:"Your turn 2: a 5-minute persuasive talk", prompt:"Give your persuasive talk, about 5 minutes, from your planning card: your own topic or the Fifth Street garden. Use Monroe’s five steps, support the need with evidence, answer the main objection in four steps, and end with a specific, easy call to action.", seconds:300, textLabel:"Your card", text:"**Option: the Fifth Street garden (invented town)**\n\n- The lot on Fifth Street belongs to the town and has been empty for 6 years. The town spends about $3,000 a year to mow it and clear trash.\n\n- The proposal: a community garden with 40 plots, for a two-year trial.\n\n- Setup cost: $8,000 for soil, a fence and a water tap. Each gardener pays $30 a year, which covers the water.\n\n- The Riverside community garden, across town, has run for 12 years. It has 45 people on its waiting list.\n\n- The elementary school next to the lot has asked for 2 plots for its classes.\n\n- A story you may use (with permission): Mrs. Alvarez, 82, gardened all her life and has been on the Riverside waiting list for 3 years.\n\n- The main worry: rats and mess. The plan: sealed compost bins only, and rules that every gardener signs. Riverside has no complaints on record with the town.\n\n- The council votes on the 21st. A letter of support is at the library desk until the 18th.\n\n- You have had a plot at Riverside for 4 years.\n\n**Your planning card (key words)**\n\nListeners and goal · Proposition · Attention · Need (evidence, one person, one number) · Satisfaction · Objection in four steps · Visualization · Action + planning prompt", rubric:["I used Monroe’s five steps in order","My need step had evidence: at least one fact and one person","My satisfaction step explained the plan and why it works","I answered the main objection: named it fairly, granted, answered, linked back","My call to action was specific and easy","The talk took about 5 minutes (4½ to 5½)"]},
       "Play it back once. Use the rubric. A model talk on the garden is at the start of the next part."
     ]},
     {h:"Model talk: attention", body:[
       {ex:"“Good evening. My name is on a small piece of land across town: plot 17 at the Riverside community garden. I’ve grown tomatoes there for four years. And every spring, I meet people at the gate who ask me the same question: ‘How do I get a plot?’ The honest answer is: you wait. There are forty-five people on the Riverside waiting list.\n\nTonight I’m asking you to support one proposal: turn the empty lot on Fifth Street into a community garden, for a two-year trial.”", label:"Model talk, part 1"}
     ]},
     {h:"Model talk: the need", body:[
-      {ex:"“Let me start with the lot itself. It belongs to the town, and it has been empty for six years. That isn’t free. The town spends about three thousand dollars a year to mow it and clear the trash. So right now, we pay to keep an empty lot empty. I walked past it on my way here tonight. There’s a broken chair in the corner, a lot of plastic bags in the fence, and a sign that says “No Dumping”, which nobody reads.\n\nAnd here is who is waiting. Mrs. Alvarez is eighty-two. She has gardened her whole life, and she has been on the Riverside waiting list for three years. She said I could tell you that. She is one of forty-five people. That’s forty-five neighbors who want to grow food and can’t, while a lot downtown grows weeds. And it isn’t only adults who would gain, as you’ll hear in a moment.”", label:"Model talk, part 2"}
+      {ex:"“Let me start with the lot itself. It belongs to the town, and it has been empty for six years. That isn’t free. The town spends about three thousand dollars a year to mow it and clear the trash. So right now, we pay to keep an empty lot empty. I walked past it on my way here tonight. There’s a broken chair in the corner, a lot of plastic bags in the fence, and a sign that says ‘No Dumping’, which nobody reads.\n\nAnd here is who is waiting. Mrs. Alvarez is eighty-two. She has gardened her whole life, and she has been on the Riverside waiting list for three years. She said I could tell you that. She is one of forty-five people. That’s forty-five neighbors who want to grow food and can’t, while a lot downtown grows weeds. And it isn’t only adults who would gain, as you’ll hear in a moment.”", label:"Model talk, part 2"}
     ]},
     {h:"Model talk: the plan and the objection", body:[
-      {ex:"“So here’s the plan. Forty plots on the Fifth Street lot. Setting it up would cost about eight thousand dollars: soil, a fence and a water tap. After that, each gardener pays thirty dollars a year, and that covers the water. The primary school next door has already asked for two plots for its classes. So children could learn where food comes from, right next to their classroom. And because it’s a two-year trial, the council can look at the results and decide again. If it doesn’t work, the town can take the fence down and go back to mowing. If it does work, the town stops paying to mow an empty lot.\n\nNow, I know what some of you are thinking: rats and mess. That’s a fair worry. A garden with food in it can attract pests, and nobody wants that next to their home. So the plan allows sealed compost bins only, no open piles, and every gardener signs a set of rules before they get a plot. And there’s a test case. Riverside has run for twelve years, and the town has no complaints about it on record. So the risk is real, but it can be managed, and it has been, across town, for twelve years.”", label:"Model talk, part 3"}
+      {ex:"“So here’s the plan. Forty plots on the Fifth Street lot. Setting it up would cost about eight thousand dollars: soil, a fence and a water tap. After that, each gardener pays thirty dollars a year, and that covers the water. The elementary school next door has already asked for two plots for its classes. So children could learn where food comes from, right next to their classroom. And because it’s a two-year trial, the council can look at the results and decide again. If it doesn’t work, the town can take the fence down and go back to mowing. If it does work, the town stops paying to mow an empty lot.\n\nNow, I know what some of you are thinking: rats and mess. That’s a fair worry. A garden with food in it can attract pests, and nobody wants that next to their home. So the plan allows sealed compost bins only, no open piles, and every gardener signs a set of rules before they get a plot. And there’s a test case. Riverside has run for twelve years, and the town has no complaints about it on record. So the risk is real, but it can be managed, and it has been, across town, for twelve years.”", label:"Model talk, part 3"}
     ]},
     {h:"Model talk: the picture and the request", body:[
       {ex:"“Picture a Saturday morning next spring on Fifth Street. Children from the school planting beans. Mrs. Alvarez in a sun hat, finally with her own plot. Neighbors who never met, talking over a fence about tomatoes, and swapping the extra zucchini that every gardener always has. Instead of trash in the fence, there’s food. Not an empty lot. A shared garden.\n\nThe council votes on the twenty-first. So I’m asking you for one of two things. If you can, come to the meeting on the twenty-first and say one sentence about why you support the trial. If you can’t come, sign the letter of support at the library desk. It’s there until the eighteenth. Take out your phone now, and put a reminder for this week: ‘Sign the garden letter.’\n\nIf you’re not convinced yet, that’s fine. I’d rather you came to see it than took my word for it. Come and visit Riverside on any Saturday morning. Ask for plot 17, and I’ll show you around and give you a tomato. Thank you.”", label:"Model talk, part 4 (about 5 minutes in all)"},
@@ -1724,11 +1724,11 @@ ICA.addUnit({
       ["A planning prompt","Action","It turns agreement into a plan to act."]]},
     {id:"a1u10-l12-x2", after:1, type:"mcq", q:"Which topic suits a 5-minute persuasive talk best?", options:[
       {t:"“The world should solve climate change.”", why:"It is too big and too vague for five minutes."},
-      {t:"“Our office should switch its lights to motion sensors this year.”", ok:true, why:"Specific, local and reasonable, with a clear action."},
-      {t:"“Everyone should change their religion.”", why:"Far outside most listeners’ range of acceptance, and too personal for a short talk."},
-      {t:"“Things should be better in general, at work and at home, starting next year.”", why:"No specific claim or action."}]},
+      {t:"“Our office should switch its lights to motion sensors this year.”", ok:true, why:"It is specific, local and reasonable, with a clear action."},
+      {t:"“Everyone should change their religion.”", why:"It is far outside most listeners’ range of acceptance, and too personal for a short talk."},
+      {t:"“Things should be better in general, at work and at home, starting next year.”", why:"It has no specific claim or action."}]},
     {id:"a1u10-l12-x3", after:2, type:"mcq", q:"What should the planning card say about the listeners?", options:[
-      {t:"Their ages and jobs only", why:"Useful sometimes, but the card needs their position and reasons."},
+      {t:"Their ages and jobs only", why:"That can be useful, but the card needs their position and reasons."},
       {t:"Where they stand on the scale, and why", ok:true, why:"Position and reasons decide the goal and the objection to answer."},
       {t:"Nothing: the card is only for the speaker’s points", why:"Every choice depends on the listeners."},
       {t:"Their names, so the speaker can mention each person by name during the talk", why:"Names are not needed, and the card shouldn’t hold private details."}]},
@@ -1738,11 +1738,11 @@ ICA.addUnit({
       {t:"Because it sounds more exciting", why:"A trial is less exciting, but easier to agree to."},
       {t:"Because the speaker plans to move away from the town in two years", why:"Nothing on the card says this."}]},
     {id:"a1u10-l12-x5", after:6, type:"order", q:"Put these lines from a planning card in Monroe’s order.", items:[
-      {t:"“I’ve had a plot at Riverside for four years.”", why:"Attention: ethos and a reason to listen."},
-      {t:"“The lot has been empty for six years and costs $3,000 a year to maintain.”", why:"Need, with evidence."},
-      {t:"“Forty plots, $8,000 to set up, water paid by plot fees.”", why:"Satisfaction: the plan."},
-      {t:"“Picture children from the school planting beans.”", why:"Visualization."},
-      {t:"“Sign the letter at the library desk by the 18th.”", why:"Action."}]},
+      {t:"“I’ve had a plot at Riverside for four years.”", why:"This is the attention step: ethos and a reason to listen."},
+      {t:"“The lot has been empty for six years and costs $3,000 a year to maintain.”", why:"This is the need step, with evidence."},
+      {t:"“Forty plots, $8,000 to set up, water paid by plot fees.”", why:"This is the satisfaction step: the plan."},
+      {t:"“Picture children from the school planting beans.”", why:"This is the visualization step."},
+      {t:"“Sign the letter at the library desk by the 18th.”", why:"This is the action step."}]},
     {id:"a1u10-l12-x6", after:12, type:"mcq", q:"Reviewing his take, Yusuf hears himself say, “Everyone in town wants this garden.” His card says 45 people are on a waiting list. What should he change?", options:[
       {t:"Nothing, because it makes the talk stronger", why:"It is not true, and a doubtful listener will notice."},
       {t:"Say “45 people are on the waiting list at Riverside” instead", ok:true, why:"The real number is honest, and it is still strong."},

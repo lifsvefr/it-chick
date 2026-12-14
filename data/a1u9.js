@@ -89,7 +89,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2.**",
-      {ol:["P: it answers “What is a hold?” in one sentence.","S: the first step.","S: what the library does next.","S: how the student knows the book is ready.","E: one real case the student can picture.","C: the student has to use the information to answer."]},
+      {ol:["P: it answers “What is a hold?” in one sentence.","S: this is the first step.","S: this is what the library does next.","S: this says how the student knows the book is ready.","E: this is one real case the student can picture.","C: the student has to use the information to answer."]},
       "Mr. Haddad’s check does not ask “Do you understand?” It asks the student to use what they heard. Lesson 9 explains why that works better."
     ]},
     {h:"Your turn 3: the rice cooker", body:[
@@ -124,7 +124,7 @@ ICA.addUnit({
       {t:"They refused to rate a second time", why:"The studies report new ratings after each step."}]},
     {id:"a1u9-l1-x3", after:2, type:"mcq", q:"For which of these did Rozenblit and Keil find no drop in ratings after people explained?", options:[
       {t:"How a flush toilet works", why:"This device was one of the clearest cases of the illusion."},
-      {t:"How a cylinder lock works, the kind on many front doors", why:"This device showed the illusion, especially after the test question about opening it without a key."},
+      {t:"How a cylinder lock works", why:"This device showed the illusion, especially after the test question about opening it without a key."},
       {t:"The plot of a film they had seen", ok:true, why:"Ratings for stories, like film plots, did not fall after explaining."},
       {t:"How a zipper works", why:"This device showed the illusion."}]},
     {id:"a1u9-l1-x4", after:3, type:"mcq", q:"Amaya will explain the office’s new phone system to her team tomorrow. She uses it every day and feels sure she knows it. What is the best test of her understanding?", options:[
@@ -140,20 +140,20 @@ ICA.addUnit({
     {id:"a1u9-l1-x6", after:6, type:"mcq", q:"A visitor asks Tariq, “How do I get to the hospital from here?” Which first sentence is point-first?", options:[
       {t:"“Well, it depends a bit on the traffic, and on which bus comes first at this time of day.”", why:"This delays the answer."},
       {t:"“Take the number 7 bus from across the street; it stops at the hospital door.”", ok:true, why:"It answers the question in one sentence. Details can follow."},
-      {t:"“The hospital was built in the 1980s, so it’s a bit out of town.”", why:"History the visitor didn’t ask for."},
+      {t:"“The hospital was built in the 1980s, so it’s a bit out of town.”", why:"This is history the visitor didn’t ask for."},
       {t:"“Have you been in this city long?”", why:"It might help later, but it doesn’t answer the question."}]},
     {id:"a1u9-l1-x7", after:8, type:"spot", q:"Tap the parts that make this explanation of a staff discount harder to follow.", ask:"makes it harder to follow", parts:[
-      {t:"“So, back in 2019 the company tried a points card,", flag:true, why:"History the listener didn’t ask for. Start with the point."},
-      " ",{t:"but that didn’t work out.", flag:true, why:"More history, still before the answer."},
+      {t:"“So, back in 2019 the company tried a points card,", flag:true, why:"This is history the listener didn’t ask for. Start with the point."},
+      " ",{t:"but that didn’t work out.", flag:true, why:"This is more history, still before the answer."},
       " ",{t:"Now you get 15% off in all our stores.", flag:false, why:"This is the point. It should come first."},
-      " ",{t:"You show your staff card at the checkout,", flag:false, why:"A clear step."},
+      " ",{t:"You show your staff card at the checkout,", flag:false, why:"It is a clear step."},
       " ",{t:"and basically it somehow goes on your account.", flag:true, why:"“Basically … somehow” covers a step the speaker can’t explain."},
       " ",{t:"It’s easy.”", flag:true, why:"“It’s easy” gives no information and can make a listener with a question feel slow."}]},
     {id:"a1u9-l1-x8", after:13, type:"mcq", q:"Renata explains a new parking rule to her neighbors and ends with “OK?” Everyone nods. Two days later, several park in the wrong place. What should she change next time?", options:[
       {t:"Speak more slowly and say “OK?” twice", why:"A nod after “OK?” doesn’t show understanding, however slowly it is said."},
       {t:"End with a check that asks them to use the rule", ok:true, why:"A question like “So where would you park on a Sunday?” shows who understood."},
       {t:"Give the history of the rule first", why:"History before the point makes it harder to follow."},
-      {t:"Print the rule on a notice for the lobby and skip the spoken explanation", why:"A printout can help, but it doesn’t check understanding either."}]}
+      {t:"Print the rule on a notice instead", why:"A printout can help, but it doesn’t check understanding either."}]}
    ],
    apply:{intro:"Use the four parts the next time you explain something in real life: at work, at home or to a friend. You can do this at any time this week and come back to the lesson later.",
     tasks:[
@@ -208,7 +208,7 @@ ICA.addUnit({
       "[[jargon|Jargon]] means words that a group uses among themselves and outsiders don’t share. Inside the group it is useful: it is short and exact. Outside the group it blocks understanding. For each term, you have three choices:",
       {list:["**Swap it** for an everyday word, if the listener won’t need the term again. For example, say “when it will arrive” instead of “ETA”.","**Define it once,** in plain words, if the listener will need it later, for example to read a form or talk to a doctor. Then use the same word every time.","**Skip it,** if it adds nothing for this listener."]},
       "Two more habits help:",
-      {list:["**Say an abbreviation in full the first time:** “the HR team, human resources, ...”.","**Don’t switch words.** If you say “deductible”, keep saying “deductible”. Changing to “excess” or “your share” halfway makes the listener wonder if it is a new thing."]},
+      {list:["**Say an abbreviation in full the first time:** “the HR team, human resources, ...”.","**Don’t switch words.** If you say “deductible”, keep saying “deductible”. Changing to “the amount you pay first” or “your share” halfway makes the listener wonder if it is a new thing."]},
       {key:"Assume the listener is intelligent. Don’t assume they know your words."}
     ]},
     {h:"Your turn 1: find the jargon", body:[
@@ -248,7 +248,7 @@ ICA.addUnit({
       "In 1, “SOP” (standard operating procedure) was swapped for “guide”. In 3, “homeowners’ association” was defined, because the neighbor will meet the term again."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Assuming the listener knows your words","Ask a specific level-check question"],["“Obviously”, “as you know”, “just”","Say the step, without the judging word"],["Giving the term first, then the idea","Give the idea first, then its name"],["Switching between two words for one thing","Choose one word and keep it"],["Talking down: very slow, very simple","Normal pace; slow down only for new terms and numbers"]]}
+      {table:[["Mistake","Better"],["Assuming the listener knows your words","Ask a specific level-check question"],["“Obviously”, “as you know”, “just”","Say the step, without the judging word"],["Giving the term first, then the idea","Give the idea first, then its name"],["Switching between two words for one thing","Choose one word and keep it"],["Talking down: very slow, very simple","Keep a normal pace; slow down only for new terms and numbers"]]}
     ]},
     {h:"Key words", body:[
       {terms:["curse-of-knowledge","level-check","jargon"]}
@@ -259,18 +259,18 @@ ICA.addUnit({
       {t:"They chose very easy songs", why:"The songs were well known; the listeners still named only 3 of 120."},
       {t:"They heard the tune in their heads while they tapped", ok:true, why:"Their own knowledge filled in the melody, so the taps sounded clear to them."},
       {t:"They tapped faster than the listeners could follow", why:"Speed is not the explanation the study offers."},
-      {t:"They had been told that most people do well, from earlier groups who tried the same task", why:"Nothing like this is reported; the tappers made their own guess."}]},
+      {t:"They had been told that most people do well", why:"Nothing like this is reported; the tappers made their own guess."}]},
     {id:"a1u9-l2-x2", after:1, type:"spot", q:"A manager explains a new form to his team. Tap the signs of the curse of knowledge.", ask:"a sign of the curse of knowledge", parts:[
       {t:"“As you know, the PO process changed,", flag:true, why:"“As you know” assumes knowledge, and “PO” is an abbreviation he doesn’t explain."},
-      " ",{t:"so now you fill in this form", flag:false, why:"A clear step."},
-      " ",{t:"before you order anything over $200.", flag:false, why:"A clear rule with a number."},
+      " ",{t:"so now you fill in this form", flag:false, why:"It is a clear step."},
+      " ",{t:"before you order anything over $200.", flag:false, why:"It is a clear rule with a number."},
       " ",{t:"Obviously, you just route it through Ops.", flag:true, why:"“Obviously” and “just” judge, and “route it through Ops” skips steps and uses team jargon."},
-      " ",{t:"Your manager signs it within two days.”", flag:false, why:"A clear step with a time."}]},
+      " ",{t:"Your manager signs it within two days.”", flag:false, why:"It is a clear step with a time."}]},
     {id:"a1u9-l2-x3", after:2, type:"mcq", q:"Before explaining how to send money with a phone app, which level-check question is most useful?", options:[
       {t:"“Are you good with technology, generally speaking, or not so much?”", why:"It is too vague: most people answer “a bit”, which tells you little."},
-      {t:"“Have you ever paid someone with an app on your phone?”", ok:true, why:"Specific: the answer tells you where to start."},
+      {t:"“Have you ever paid someone with an app on your phone?”", ok:true, why:"It is specific: the answer tells you where to start."},
       {t:"“You know how this works, right?”", why:"This invites a polite “yes” and makes “no” hard to say."},
-      {t:"“Do you understand banking?”", why:"Vague, and it may sound like a test."}]},
+      {t:"“Do you understand banking?”", why:"It is vague, and it may sound like a test."}]},
     {id:"a1u9-l2-x4", after:2, type:"mcq", q:"Aliyu will train a mixed group of new staff, and some may not want to admit what they don’t know. How should he ask what they know?", options:[
       {t:"Ask each person, one by one, in front of the group, to say what they know", why:"Being put on the spot in front of others makes “no” harder to say."},
       {t:"Skip the question and start at the expert level, so that nobody is offended", why:"Then beginners get lost, which is the problem the question should prevent."},
@@ -279,12 +279,12 @@ ICA.addUnit({
     {id:"a1u9-l2-x5", after:3, type:"mcq", q:"Which explanation of a “phishing email” starts from what the listener knows?", options:[
       {t:"“Phishing is a social-engineering attack that uses spoofed messages to harvest credentials.”", why:"It starts from expert terms and adds more of them."},
       {t:"“You know those letters that look like they’re from your bank but ask for your password? Emails like that are called phishing.”", ok:true, why:"It starts with a familiar experience and gives the term after the idea."},
-      {t:"“Phishing comes from the word ‘fishing’, with a ph.”", why:"An interesting fact, but it doesn’t explain what phishing is."},
+      {t:"“Phishing comes from the word ‘fishing’, with a ph.”", why:"It is an interesting fact, but it doesn’t explain what phishing is."},
       {t:"“Phishing is when, basically, people try to get your stuff.”", why:"It is too vague: “basically” and “your stuff” leave the idea unclear."}]},
     {id:"a1u9-l2-x6", after:4, type:"match", q:"Match each piece of jargon to a plain version you could say instead.", pairs:[
       ["ETA","When it will arrive","An everyday phrase is enough if the listener won’t need the abbreviation."],
-      ["Out of office","Away from work, not answering messages","Plain words for a common work phrase."],
-      ["Onboarding","The first weeks of training for new staff","A plain description of the process."],
+      ["Out of office","Away from work, not answering messages","These are plain words for a common work phrase."],
+      ["Onboarding","The first weeks of training for new staff","It is a plain description of the process."],
       ["Deadline extension","More time to finish","Two everyday words carry the same meaning."]]},
     {id:"a1u9-l2-x7", after:4, type:"mcq", q:"A pharmacist explains “generic medicine” to a customer, who will see the word on future prescriptions. What should she do with the term?", options:[
       {t:"Avoid it completely and say “the cheaper one”", why:"The customer will see the term again, so hiding it doesn’t help."},
@@ -293,7 +293,7 @@ ICA.addUnit({
       {t:"Switch between “generic”, “copy” and “unbranded” so it is clear", why:"Switching words makes listeners wonder whether these are different things."}]},
     {id:"a1u9-l2-x8", after:7, type:"mcq", q:"Lena explains a train schedule to a visitor who speaks English as a second language. Which approach fits this lesson?", options:[
       {t:"Speak very slowly and use only very short, simple words, like with a child", why:"That is talking down. The visitor needs clarity, not childish words."},
-      {t:"Normal pace and tone, slower for the times and platform numbers", ok:true, why:"Slow down for the new and exact details, not for everything."},
+      {t:"Keep a normal pace and tone, slower for the times and platform numbers", ok:true, why:"Slow down for the new and exact details, not for everything."},
       {t:"Speak louder", why:"Volume doesn’t help understanding and can sound rude."},
       {t:"Use as many travel terms as possible, so the visitor learns them", why:"Only keep the terms the visitor will need, and explain them."}]}
    ],
@@ -389,7 +389,7 @@ ICA.addUnit({
       "Each non-example shares something with the idea, which is what makes it useful: it marks the exact edge."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["An abstract sentence with no example","One specific case the listener can picture"],["An example from your world only","An example from the listener’s world"],["“It’s like X” and nothing more","Say which parts match"],["No limit, so listeners carry over the wrong parts","Say where the analogy breaks"],["An analogy from a sport or place the listener doesn’t know","Everyday, widely shared experiences"]]}
+      {table:[["Mistake","Better"],["An abstract sentence with no example","Give one specific case the listener can picture"],["An example from your world only","Choose an example from the listener’s world"],["“It’s like X” and nothing more","Say which parts match"],["No limit, so listeners carry over the wrong parts","Say where the analogy breaks"],["An analogy from a sport or place the listener doesn’t know","Use everyday, widely shared experiences"]]}
     ]},
     {h:"Key words", body:[
       {terms:["non-example","analogy","analogy-mapping","analogy-limit"]}
@@ -397,16 +397,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u9-l3-x1", after:0, type:"mcq", q:"Which sentence gives the most concrete example of “The new bus app saves time”?", options:[
-      {t:"“It makes your daily journey across the city much more efficient.”", why:"Still abstract: “more efficient” is hard to picture."},
-      {t:"“It shows the bus is 4 minutes away, so you can wait inside.”", ok:true, why:"A specific case with a number that listeners can picture."},
+      {t:"“It makes your daily journey across the city much more efficient.”", why:"It is still abstract: “more efficient” is hard to picture."},
+      {t:"“It shows the bus is 4 minutes away, so you can wait inside.”", ok:true, why:"It is a specific case with a number that listeners can picture."},
       {t:"“It uses real-time data from the bus company.”", why:"This explains how it works, not what it saves you."},
-      {t:"“Lots of people say it’s great.”", why:"An opinion, not an example."}]},
+      {t:"“Lots of people say it’s great.”", why:"It is an opinion, not an example."}]},
     {id:"a1u9-l3-x2", after:1, type:"sort", q:"Sort these into examples and non-examples of a renewable energy source.", buckets:["Example","Non-example"], items:[
       {t:"Sunlight", b:0, why:"Nature refills it every day."},
-      {t:"Wind", b:0, why:"Refilled by the weather."},
+      {t:"Wind", b:0, why:"The weather refills it."},
       {t:"Coal", b:1, why:"It formed over millions of years and is used up when burned."},
       {t:"The flow of a river", b:0, why:"The water cycle refills it."},
-      {t:"Natural gas", b:1, why:"A near miss: it is natural, but it is not refilled in a human lifetime."},
+      {t:"Natural gas", b:1, why:"It is a near miss: it is natural, but it is not refilled in a human lifetime."},
       {t:"Oil", b:1, why:"Like coal and gas, it formed over millions of years."}]},
     {id:"a1u9-l3-x3", after:2, type:"mcq", q:"According to Gentner’s structure-mapping theory, what makes an analogy useful?", options:[
       {t:"The two things look alike", why:"Looks don’t matter much; a heart doesn’t look like a garden pump."},
@@ -424,14 +424,14 @@ ICA.addUnit({
       ["The valves","The heart valves","Both stop liquid flowing backward."],
       ["The water","The blood","Both are the liquid that is moved."]]},
     {id:"a1u9-l3-x6", after:4, type:"mcq", q:"“Memory is like a desk, and storage is like a filing cabinet.” Which sentence names the analogy’s most important limit for a computer user?", options:[
-      {t:"“A real desk is made of wood, and a computer is made of metal and plastic.”", why:"True, but it doesn’t matter for understanding how memory works."},
+      {t:"“A real desk is made of wood, and a computer is made of metal and plastic.”", why:"It is true, but it doesn’t matter for understanding how memory works."},
       {t:"“When the computer is switched off, the desk is cleared, so unsaved work is lost.”", ok:true, why:"This limit explains a real problem: why you lose unsaved work."},
       {t:"“Some people have very messy desks.”", why:"This has nothing to do with how computers work."},
       {t:"“Filing cabinets are often locked.”", why:"That is not a useful difference here."}]},
     {id:"a1u9-l3-x7", after:7, type:"mcq", q:"Valentina explains a team handover process to new colleagues from many countries. Which analogy is safest?", options:[
-      {t:"“It’s like a quarterback handing off to the running back.”", why:"Clear only to people who follow American football."},
+      {t:"“It’s like a quarterback handing off to the running back.”", why:"It is clear only to people who follow American football."},
       {t:"“It’s like a relay race: you pass the baton, and the next runner carries on.”", ok:true, why:"Relay races are widely known, and the mapping (passing something on) is clear."},
-      {t:"“It’s like a rugby scrum, when the ball comes out at the back and the scrum-half picks it up.”", why:"Clear only to people who know rugby."},
+      {t:"“It’s like a rugby scrum, when the ball comes out at the back and the scrum-half picks it up.”", why:"It is clear only to people who know rugby."},
       {t:"“It’s like the first snow of winter.”", why:"Snow isn’t familiar everywhere, and the mapping to a handover isn’t clear."}]},
     {id:"a1u9-l3-x8", after:4, type:"order", q:"Put the parts of a well-told analogy in order.", items:[
       {t:"Name the familiar thing", why:"The listener needs the familiar side first."},
@@ -476,7 +476,7 @@ ICA.addUnit({
     ]},
     {h:"One step at a time", body:[
       "For “how to do it” explanations, these habits make each step easy to follow:",
-      {list:["**Number the steps aloud:** “Step two.” “Next.” “The last step.”","**One action per step.** “Unplug the router and wait thirty seconds” is two actions. Split it.","**Start with the verb:** “Unplug the power cable”, not “The power cable should be unplugged.”","**Give the reason when a step seems strange.** “Wait thirty seconds. That gives the router time to clear its memory.” People skip steps they don’t understand.","**Give the warning before the step**, not after it: a [[warning-first|warning first]]. “Before you unplug it, save any work that is online.” A warning after the step comes too late.","**Add a checkpoint:** a [[checkpoint-cue|checkpoint cue]] tells listeners what they should see if the step worked. “The lights will go off.”"]},
+      {list:["**Number the steps aloud:** “Step two.” “Next.” “The last step.”","**Use one action per step.** “Unplug the router and wait thirty seconds” is two actions. Split it.","**Start with the verb:** “Unplug the power cable”, not “The power cable should be unplugged.”","**Give the reason when a step seems strange.** “Wait thirty seconds. That gives the router time to clear its memory.” People skip steps they don’t understand.","**Give the warning before the step**, not after it: a [[warning-first|warning first]]. “Before you unplug it, save any work that is online.” A warning after the step comes too late.","**Add a checkpoint:** a [[checkpoint-cue|checkpoint cue]] tells listeners what they should see if the step worked. “The lights will go off.”"]},
       {ex:"“Step one: before you start, save anything you’re working on online. Step two: unplug the router’s power cable. All the lights will go off. Step three: wait thirty seconds. That gives the router time to reset. Step four: plug it back in. The lights will blink for about two minutes. When they stop blinking and stay on, you’re done. Connect your phone to check.”", label:"Worked example: the router, step by step"},
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-rose" x="10" y="8" width="320" height="44" rx="10" stroke-width="2"/><text x="170" y="35" text-anchor="middle">⚠ Warning (before)</text><rect class="d-soft" x="10" y="64" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="88" text-anchor="middle">Step: one action</text><text class="s" x="170" y="108" text-anchor="middle">verb first, number aloud, reason if needed</text><rect class="d-sage" x="10" y="132" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">✓ Checkpoint (after)</text><text class="s" x="170" y="176" text-anchor="middle">“You should now see…”</text></svg>', alt:"Three stacked boxes: a warning before the step; the step itself, one action, verb first, numbered aloud, with a reason if needed; a checkpoint after it, you should now see.", cap:"Each step can have a warning before it and a checkpoint after it."}
     ]},
@@ -494,13 +494,13 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** The problems: no overview; several actions in one step; the warning comes after the steps it belongs to; no checkpoint, so people don’t know if the payment worked.",
+      "**Answer to Your turn 1.** The problems: there is no overview, one step has several actions, the warning comes after the steps it belongs to, and there is no checkpoint, so people don’t know if the payment worked.",
       {ex:"“Using the washing machines takes five steps.\nStep one: empty all your pockets. Coins and keys can break the machine.\nStep two: put your clothes in and close the door until it clicks.\nStep three: turn the dial to the program you want.\nStep four: pay with the laundry app. The screen on the machine will show a green check mark.\nStep five: press Start. You’ll hear the water.\nWhen it beeps, it’s finished, and the door unlocks after about a minute.”", label:"Model rewrite"},
       "The warning about pockets is now step one, so it comes before it can be too late."
     ]},
     {h:"How it works: stages and causes", body:[
       "For a “how it works” explanation, listeners don’t need exact actions. They need the **stages** and what makes each one lead to the next. Words like **so**, **then**, **because** and **once** carry that link.",
-      {ex:"“A parcel you order online goes through four stages. First, at the warehouse, a worker or a machine picks your item and packs it. Once it has a label, it goes to a large sorting center, where machines read the label and sort parcels by area. Then trucks take them to a local depot near you. There, the parcels are loaded into vans by street, so a driver can deliver them in order.”", label:"Worked example: how a parcel reaches you"},
+      {ex:"“A package you order online goes through four stages. First, at the warehouse, a worker or a machine picks your item and packs it. Once it has a label, it goes to a large sorting center, where machines read the label and sort packages by area. Then trucks take them to a local depot near you. There, the packages are loaded into vans by street, so a driver can deliver them in order.”", label:"Worked example: how a package reaches you"},
       "Notice the overview (“four stages”) and the links: “once it has a label”, “then”, “so a driver can…”. Without the links, it is a list of places. With them, it is a process the listener can understand.",
       {warn:"Real processes differ by company, city and country. If you describe a general version, say so: “In many cities, …” or “Usually, …”."}
     ]},
@@ -524,7 +524,7 @@ ICA.addUnit({
       "“In many cities” tells listeners that this is the general version. Some towns use wells or other systems."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Starting with step one, no overview","Say the result and how many steps first"],["Two or three actions in one step","One action per step"],["Warnings at the end","The warning before the step it belongs to"],["No way to know a step worked","A checkpoint: “You should now see…”"],["Directions with street names only","A landmark for each turn"]]}
+      {table:[["Mistake","Better"],["Starting with step one, no overview","Say the result and how many steps first"],["Two or three actions in one step","Use one action per step"],["Warnings at the end","Give the warning before the step it belongs to"],["No way to know a step worked","Add a checkpoint: “You should now see…”"],["Directions with street names only","Give a landmark for each turn"]]}
     ]},
     {h:"Key words", body:[
       {terms:["process-explanation","warning-first","checkpoint-cue"]}
@@ -534,26 +534,26 @@ ICA.addUnit({
     {id:"a1u9-l4-x1", after:0, type:"sort", q:"Is each explanation mainly “how to do it” or “how it works”?", buckets:["How to do it","How it works"], items:[
       {t:"How to replace a bicycle chain", b:0, why:"Listeners should be able to do it afterward."},
       {t:"How an election result is counted", b:1, why:"Listeners understand it but won’t count votes themselves."},
-      {t:"How to book a table on a restaurant app", b:0, why:"An action listeners will take."},
+      {t:"How to book a table on a restaurant app", b:0, why:"It is an action listeners will take."},
       {t:"How a vaccine is tested before it is approved", b:1, why:"The goal is understanding the stages."},
-      {t:"How to make a cup of pour-over coffee", b:0, why:"Step-by-step actions to perform."},
-      {t:"How a city decides where to build a bus stop", b:1, why:"A process to understand, not to perform."}]},
+      {t:"How to make a cup of pour-over coffee", b:0, why:"These are step-by-step actions to perform."},
+      {t:"How a city decides where to build a bus stop", b:1, why:"It is a process to understand, not to perform."}]},
     {id:"a1u9-l4-x2", after:1, type:"mcq", q:"Which opening gives the best overview for explaining how to apply for a parking permit?", options:[
       {t:"“OK, so first you go to the city website and then you find the form for it.”", why:"It starts with step one, with no result, number of steps or time."},
       {t:"“There are three stages: the form, the proof of address and the payment. It takes about fifteen minutes.”", ok:true, why:"Listeners know how many stages there are and how long it takes."},
-      {t:"“Parking permits were introduced in our area in 2015.”", why:"History, not an overview of the process."},
-      {t:"“It’s easy. Most people manage it the first time they try.”", why:"Gives no information about the steps and can make a listener who struggles feel slow."}]},
+      {t:"“Parking permits were introduced in our area in 2015.”", why:"It gives history, not an overview of the process."},
+      {t:"“It’s easy. Most people manage it the first time they try.”", why:"It gives no information about the steps, and it can make a listener who struggles feel slow."}]},
     {id:"a1u9-l4-x3", after:2, type:"mcq", q:"When should a speaker say “Make sure the oven is off before you clean the glass”?", options:[
       {t:"At the end, as a reminder", why:"By then, someone may already have touched hot glass."},
       {t:"Before the cleaning step", ok:true, why:"A warning helps only if it comes before the step it belongs to."},
       {t:"After the cleaning step, so it is fresh in their minds", why:"After the step is too late."},
       {t:"Only if someone asks about safety later on in the explanation", why:"Safety warnings shouldn’t depend on a question."}]},
     {id:"a1u9-l4-x4", after:2, type:"spot", q:"Tap the parts of these instructions that break a habit from this lesson.", ask:"breaks a habit from this lesson", parts:[
-      {t:"“Step one: open the app.", flag:false, why:"One action, verb first, numbered."},
+      {t:"“Step one: open the app.", flag:false, why:"It is one action, verb first, numbered."},
       " ",{t:"Step two: the account settings page should then be opened and your new address typed in and saved.", flag:true, why:"Three actions in one step, and the verbs are hidden in a passive sentence."},
-      " ",{t:"Step three: tap Confirm.", flag:false, why:"One action, verb first."},
-      " ",{t:"Oh, and make sure your old address is copied somewhere first.", flag:true, why:"A warning after the steps it belongs to: by now the old address is gone."},
-      " ",{t:"You’ll see a green message that says “Saved”.”", flag:false, why:"A checkpoint: listeners know the step worked."}]},
+      " ",{t:"Step three: tap Confirm.", flag:false, why:"It is one action, verb first."},
+      " ",{t:"Oh, and make sure your old address is copied somewhere first.", flag:true, why:"The warning comes after the steps it belongs to: by now the old address is gone."},
+      " ",{t:"You’ll see a green message that says “Saved”.”", flag:false, why:"It is a checkpoint: listeners know the step worked."}]},
     {id:"a1u9-l4-x5", after:3, type:"mcq", q:"What did Tom and Denis find about route directions?", options:[
       {t:"Street names guided walkers better than landmarks did", why:"The opposite: landmarks guided walkers better."},
       {t:"Landmarks guided walkers better than street names did", ok:true, why:"Landmarks are easier to see and remember than small street signs."},
@@ -562,20 +562,20 @@ ICA.addUnit({
     {id:"a1u9-l4-x6", after:2, type:"order", q:"Put this explanation of how to restart a frozen laptop in the best order.", items:[
       {t:"“This takes three steps and about two minutes.”", why:"The overview comes first."},
       {t:"“Before you start, know that any unsaved work will be lost.”", why:"The warning comes before the step that causes the loss."},
-      {t:"“Step one: hold down the power button for ten seconds.”", why:"The first action."},
-      {t:"“The screen will go black.”", why:"A checkpoint after step one."},
-      {t:"“Step two: wait a few seconds, then press the power button once.”", why:"The next action."},
-      {t:"“Step three: when the login screen appears, sign in as usual.”", why:"The last step, with its own checkpoint (the login screen)."}]},
+      {t:"“Step one: hold down the power button for ten seconds.”", why:"Then comes the first action."},
+      {t:"“The screen will go black.”", why:"Then comes a checkpoint after step one."},
+      {t:"“Step two: wait a few seconds, then press the power button once.”", why:"Then comes the next action."},
+      {t:"“Step three: when the login screen appears, sign in as usual.”", why:"This is the last step, with its own checkpoint (the login screen)."}]},
     {id:"a1u9-l4-x7", after:2, type:"mcq", q:"Which sentence is a checkpoint cue?", options:[
-      {t:"“Next, pour in the milk.”", why:"An action, not a check."},
-      {t:"“Be careful, the pan is hot.”", why:"A warning, not a check."},
+      {t:"“Next, pour in the milk.”", why:"It is an action, not a check."},
+      {t:"“Be careful, the pan is hot.”", why:"It is a warning, not a check."},
       {t:"“When it’s ready, the sauce will coat the back of a spoon.”", ok:true, why:"It tells the listener what they should see if the step worked."},
-      {t:"“This recipe comes from my grandmother, who cooked it every Sunday for the whole family.”", why:"Background, not a check."}]},
+      {t:"“This recipe comes from my grandmother.”", why:"It is background, not a check."}]},
     {id:"a1u9-l4-x8", after:6, type:"mcq", q:"Which version explains how a library book reaches the shelf as a process, not just a list?", options:[
-      {t:"“Ordering. Delivery. Labeling. Shelving.”", why:"A list of stages with no links between them."},
+      {t:"“Ordering. Delivery. Labeling. Shelving.”", why:"It is a list of stages with no links between them."},
       {t:"“The library orders the book. Once it arrives, staff add a label with its number, so it can be found. Then it goes on the shelf.”", ok:true, why:"“Once”, “so” and “then” link the stages and show why each one leads to the next."},
       {t:"“Books are ordered, delivered, labeled and shelved, and all four of these stages are important for every library.”", why:"It names the stages but doesn’t link them: nothing shows why one leads to the next."},
-      {t:"“Our library has over two hundred thousand books on its shelves.”", why:"A fact about size, not a process."}]}
+      {t:"“Our library has over two hundred thousand books on its shelves.”", why:"It is a fact about size, not a process."}]}
    ],
    apply:{intro:"Give one set of directions or instructions this week with the habits from this lesson. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -605,7 +605,7 @@ ICA.addUnit({
     ]},
     {h:"Fewer, rounder numbers", body:[
       "Use as few numbers as you can, and help each one land:",
-      {list:["**One number per sentence.** Two numbers in one sentence make listeners choose which to remember. The exception is a change or a comparison, where two numbers belong together (see “Changes: from what, to what” below).","**Round when the exact figure doesn’t change the meaning.** 2,847 becomes “almost three thousand”. 72.78 percent becomes “almost three in four”. This is [[spoken-rounding|spoken rounding]].","**Keep the exact figure when it matters:** a medicine dose, a price someone must pay, a deadline, a phone number.","**Say the unit and the time.** “Twelve” means nothing. “Twelve dollars per person, per month” does.","**Say a key number twice, in two forms:** “seventy-three percent: almost three out of four”."]},
+      {list:["**Use one number per sentence.** Two numbers in one sentence make listeners choose which to remember. The exception is a change or a comparison, where two numbers belong together (see “Changes: from what, to what” below).","**Round when the exact figure doesn’t change the meaning.** 2,847 becomes “almost three thousand”. 72.78 percent becomes “almost three in four”. This is [[spoken-rounding|spoken rounding]].","**Keep the exact figure when it matters:** a medicine dose, a price someone must pay, a deadline, a phone number.","**Say the unit and the time.** “Twelve” means nothing. “Twelve dollars per person, per month” does.","**Say a key number twice, in two forms:** “seventy-three percent: almost three out of four”."]},
       "Round honestly. Use “about”, “almost” or “just over”, so listeners know it is rounded. Don’t round in a way that changes the story: if a vote was 48 percent to 52, “about half” hides the result."
     ]},
     {h:"Make it mean something", body:[
@@ -669,7 +669,7 @@ ICA.addUnit({
       "The model uses two rounded numbers (“around forty” and “just over twenty”), compared in one sentence. It doesn’t read all five bars."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Many exact numbers in one sentence","One number per sentence, rounded"],["A number with no unit or time","“…dollars per person, per month”"],["Rounding a dose, a price owed or a deadline","Keep exact figures when exactness matters"],["“Up 50 percent” with no starting point","From what, to what, and the change"],["Reading every number on a chart","What it shows, the pattern, the takeaway"]]}
+      {table:[["Mistake","Better"],["Many exact numbers in one sentence","Use one number per sentence, rounded"],["A number with no unit or time","Give the unit and time: “…dollars per person, per month”"],["Rounding a dose, a price owed or a deadline","Keep exact figures when exactness matters"],["“Up 50 percent” with no starting point","Say from what, to what, and the change"],["Reading every number on a chart","Say what it shows, the pattern and the takeaway"]]}
     ]},
     {h:"Key words", body:[
       {terms:["spoken-rounding","number-anchor","data-takeaway"]}
@@ -697,19 +697,19 @@ ICA.addUnit({
       {t:"“About the size of twenty soccer fields.”", why:"Twenty fields would be about 14 hectares."},
       {t:"“About the size of a soccer field.”", why:"One field is only 0.7 hectares."}]},
     {id:"a1u9-l5-x5", after:3, type:"mcq", q:"A study found that a side effect went from 1 in 10,000 people to 2 in 10,000. What is the clearest honest way to say it?", options:[
-      {t:"“The risk doubled.”", why:"True, but without the starting point it sounds much bigger than it is."},
+      {t:"“The risk doubled.”", why:"It is true, but without the starting point it sounds much bigger than it is."},
       {t:"“The risk went from one in ten thousand people to two in ten thousand.”", ok:true, why:"It gives the start and the end, so listeners can judge the size of the change."},
-      {t:"“The risk increased by 100 percent, according to the new study published this year.”", why:"Also true, but even more alarming, and it still has no starting point."},
+      {t:"“The risk increased by 100 percent, according to the new study published this year.”", why:"It is also true, but even more alarming, and it still has no starting point."},
       {t:"“The risk didn’t change.”", why:"It did change; it’s just small in absolute terms."}]},
     {id:"a1u9-l5-x6", after:4, type:"spot", q:"Tap the parts of this spoken update that make the numbers hard to use.", ask:"makes the numbers hard to use", parts:[
-      {t:"“Sales were 4,218 units, at an average of $36.40, with 612 returns,", flag:true, why:"Three exact numbers in one sentence. Listeners won’t hold them all."},
-      " ",{t:"and costs went up 30 percent.", flag:true, why:"A change with no starting point: from what, to what?"},
-      " ",{t:"That’s about one in seven items coming back.", flag:false, why:"A good comparison listeners can picture."},
-      " ",{t:"So we need to look at why people return them.”", flag:false, why:"A takeaway: it tells listeners what the number means."}]},
+      {t:"“Sales were 4,218 units, at an average of $36.40, with 612 returns,", flag:true, why:"It puts three exact numbers in one sentence. Listeners won’t hold them all."},
+      " ",{t:"and costs went up 30 percent.", flag:true, why:"It gives a change with no starting point: from what, to what?"},
+      " ",{t:"That’s about one in seven items coming back.", flag:false, why:"It is a good comparison listeners can picture."},
+      " ",{t:"So we need to look at why people return them.”", flag:false, why:"It is a takeaway: it tells listeners what the number means."}]},
     {id:"a1u9-l5-x7", after:5, type:"order", q:"Put these sentences from a spoken update in the best order.", items:[
       {t:"“More people are cycling to work.”", why:"The point comes first."},
-      {t:"“This spring, about 600 people a day crossed the bridge by bike.”", why:"One number, rounded, with unit and time."},
-      {t:"“That’s up from about 400 last spring: half as many again.”", why:"The change: from what, to what, and in a form listeners can feel."},
+      {t:"“This spring, about 600 people a day crossed the bridge by bike.”", why:"It gives one number, rounded, with its unit and time."},
+      {t:"“That’s up from about 400 last spring: half as many again.”", why:"Then comes the change: from what, to what, in a form listeners can feel."},
       {t:"“So the city plans to widen the bike lane on the bridge.”", why:"The takeaway ends the update."}]},
     {id:"a1u9-l5-x8", after:10, type:"mcq", q:"Arjun shows a chart of monthly electricity use. What should he say first?", options:[
       {t:"Every number on the chart, from January to December", why:"Listeners can see the numbers; reading them all buries the pattern."},
@@ -751,7 +751,7 @@ ICA.addUnit({
     ]},
     {h:"Explaining to beginners", body:[
       "Beginners need a solid base before details. A useful rule: **the normal case first, the exceptions later**.",
-      {list:["**Give the why** before the details: “Sorting matters because mixed bins can’t be recycled.”","**One idea at a time,** with a pause between ideas.","**Define each new term** the first time (lesson 2).","**Give an example for each main idea** (lesson 3).","**Check often,** after each part (lesson 9).","**Leave out** history, rare exceptions and alternatives for now. They can come later."]},
+      {list:["**Give the why** before the details: “Sorting matters because mixed bins can’t be recycled.”","**Give one idea at a time,** with a pause between ideas.","**Define each new term** the first time (lesson 2).","**Give an example for each main idea** (lesson 3).","**Check often,** after each part (lesson 9).","**Leave out** history, rare exceptions and alternatives for now. They can come later."]},
       "Leaving things out feels uncomfortable to experts. But a beginner who knows the normal case well can learn the exceptions next week. A beginner who hears ten exceptions on day one often remembers none of them."
     ]},
     {h:"Explaining to experts", body:[
@@ -774,7 +774,7 @@ ICA.addUnit({
     ]},
     {h:"Mixed groups: a layered explanation", body:[
       "Most real groups are mixed: a team with new and experienced members, a family, a neighborhood meeting. Aiming at the middle often loses both ends. A [[layered-explanation|layered explanation]] works better for a [[mixed-audience|mixed audience]]:",
-      {ol:["**The headline,** in plain words, for everyone. One or two sentences.","**The core,** at the level the newest people need, with an example. Keep it short, so experts don’t lose patience.","**The deep layer,** offered, not forced: “For anyone who wants the details, I’ll stay after the meeting”, or a handout, or a link."]},
+      {ol:["**The headline,** in plain words, for everyone. Use one or two sentences.","**The core,** at the level the newest people need, with an example. Keep it short, so experts don’t lose patience.","**The deep layer,** offered, not forced: “For anyone who wants the details, I’ll stay after the meeting”, or a handout, or a link."]},
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-sage" x="10" y="8" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1 Headline</text><text class="s" x="170" y="52" text-anchor="middle">for everyone, plain words</text><rect class="d-soft" x="30" y="76" width="280" height="56" rx="10" stroke-width="2"/><text x="170" y="100" text-anchor="middle">2 Core</text><text class="s" x="170" y="120" text-anchor="middle">at the newest person’s level, short</text><rect class="d-gold" x="50" y="144" width="240" height="56" rx="10" stroke-width="2"/><text x="170" y="168" text-anchor="middle">3 Deep layer</text><text class="s" x="170" y="188" text-anchor="middle">offered: after, handout, link</text></svg>', alt:"Three stacked boxes, each narrower than the one above: 1 headline, for everyone, in plain words; 2 core, at the newest person’s level, short; 3 deep layer, offered after the talk, in a handout or a link.", cap:"Everyone hears the headline. Fewer people need each deeper layer."},
       "Two more habits help in mixed groups:",
       {list:["**Give experts a reason to stay.** “If you already know this part, here’s a quick reminder before the new part.” This respects them without singling anyone out.","**Use the experts.** “Kemal has done this for years. Kemal, what do new people usually get wrong?” Experts feel valued, and beginners hear from someone with experience."]},
@@ -805,7 +805,7 @@ ICA.addUnit({
       "The experienced people get the change in one sentence. The new people get the steps and an example. Nobody is named as a beginner."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["One version for every listener","Adjust: more support for beginners, less for experts"],["All the exceptions on day one","The normal case first; exceptions later"],["Defining terms experts know","Use their terms and lead with what is new"],["Aiming at the middle of a mixed group","Headline, short core, deep layer offered"],["“Just”, “simply”, “obviously”","Say the step without the judging word"]]}
+      {table:[["Mistake","Better"],["One version for every listener","Adjust: more support for beginners, less for experts"],["All the exceptions on day one","Give the normal case first and the exceptions later"],["Defining terms experts know","Use their terms and lead with what is new"],["Aiming at the middle of a mixed group","Give a headline and a short core, and offer the deep layer"],["“Just”, “simply”, “obviously”","Say the step without the judging word"]]}
     ]},
     {h:"Key words", body:[
       {terms:["expertise-reversal-effect","layered-explanation","mixed-audience"]}
@@ -827,12 +827,12 @@ ICA.addUnit({
       {t:"Lead with what changed", b:1, why:"Experts know the rest; the change is the news."},
       {t:"Give an example for each main idea", b:0, why:"Examples give beginners something to picture."},
       {t:"Give the evidence for the change", b:1, why:"Experts often want to judge the change themselves."},
-      {t:"Leave out the rare exceptions for now", b:0, why:"The normal case first; exceptions can come later."},
+      {t:"Leave out the rare exceptions for now", b:0, why:"Give the normal case first; exceptions can come later."},
       {t:"Invite challenge: “What problems do you see?”", b:1, why:"Experts can spot problems you missed."}]},
     {id:"a1u9-l6-x4", after:3, type:"mcq", q:"Gustavo tells experienced accountants about a new tax form. Which opening fits them best?", options:[
       {t:"“A tax form is a document that you send to the tax office every year.”", why:"Defining what they know well wastes their time and can sound disrespectful."},
       {t:"“Line 14 is new this year: it replaces the old home-office allowance.”", ok:true, why:"It leads with what changed, in their terms."},
-      {t:"“Taxes have a long history going back to ancient Egypt.”", why:"History they don’t need."},
+      {t:"“Taxes have a long history going back to ancient Egypt.”", why:"This is history they don’t need."},
       {t:"“This might be a bit complicated for some of you, so I’ll go slowly today.”", why:"This talks down to experts."}]},
     {id:"a1u9-l6-x5", after:7, type:"order", q:"Put the layers of an explanation for a mixed group in order.", items:[
       {t:"A headline for everyone, in plain words", why:"Everyone needs the main point first."},
@@ -840,16 +840,16 @@ ICA.addUnit({
       {t:"An offer of more detail: after the meeting, a handout or a link", why:"The deep layer is offered, not forced on everyone."}]},
     {id:"a1u9-l6-x6", after:7, type:"mcq", q:"Halima explains a new safety rule to a team of six experienced workers and two new ones. What should she do?", options:[
       {t:"Say “This part is for the two new people” and look at them", why:"This singles them out and can embarrass them."},
-      {t:"Use the expert version only, and give the two new people a full written guide to read on their own later that week", why:"The new people need the core during the meeting too."},
+      {t:"Use the expert version, and give the new people a guide to read later", why:"The new people need the core during the meeting too."},
       {t:"Say “If you know this part, here’s a quick reminder”, give a short core, and offer more detail after", ok:true, why:"It respects the experienced workers and gives the new ones what they need, without naming anyone."},
       {t:"Give the full beginner version, slowly, to be safe", why:"The experienced workers may stop listening before the new part."}]},
     {id:"a1u9-l6-x7", after:8, type:"spot", q:"A trainer explains a spreadsheet tool. Tap the words that may talk down to listeners.", ask:"may talk down", parts:[
-      {t:"“To make a chart,", flag:false, why:"A neutral start."},
+      {t:"“To make a chart,", flag:false, why:"It is a neutral start."},
       " ",{t:"you just", flag:true, why:"“Just” suggests it is trivial; if it doesn’t work, people blame themselves."},
-      " ",{t:"select the data and click Insert.", flag:false, why:"Clear actions."},
+      " ",{t:"select the data and click Insert.", flag:false, why:"These are clear actions."},
       " ",{t:"Obviously,", flag:true, why:"If it isn’t obvious to someone, they feel left out."},
-      " ",{t:"the chart appears next to the table.", flag:false, why:"A checkpoint."},
-      " ",{t:"It’s easy.”", flag:true, why:"Gives no information and can make a struggling learner feel slow."}]},
+      " ",{t:"the chart appears next to the table.", flag:false, why:"It is a checkpoint."},
+      " ",{t:"It’s easy.”", flag:true, why:"It gives no information, and it can make a struggling learner feel slow."}]},
     {id:"a1u9-l6-x8", after:4, type:"mcq", q:"In the worked example of the recycling rules, which detail is in the expert version but not in the beginner version?", options:[
       {t:"What goes in the blue bin", why:"Only the beginner version says this. The building manager already knows it."},
       {t:"That pickup used to be on Tuesdays", ok:true, why:"The manager knows the old day, so “from Tuesday to Thursday” tells her what changed. A new resident needs only the new day."},
@@ -934,7 +934,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1. Draw: a box at the bottom, labeled “Station”. Say: “We start at the station, here, at the north exit.”\n2. Draw: a line going left, with a small square labeled “Post office” on the right of it. Say: “Turn left and walk past the red post office, on your right.”\n3. Draw: a circle labeled “Fountain”, and a line turning right. Say: “At the fountain, turn right.”\n4. Draw: three boxes on the left, and a star on the third. Say: “The community center is the third building on your left. If you reach the park, you’ve gone too far.”", label:"Model sketch plan"},
+      {ex:"1. Draw: a box at the bottom, labeled “Station”. Say: “We start at the station, here, at the Market Street exit.”\n2. Draw: a line going left, with a small square labeled “Post office” on the right of it. Say: “Turn left and walk past the red post office, on your right.”\n3. Draw: a circle labeled “Fountain”, and a line turning right. Say: “At the fountain, turn right.”\n4. Draw: three boxes on the left, and a star on the third. Say: “The community center is the third building on your left. If you reach the park, you’ve gone too far.”", label:"Model sketch plan"},
       "Each part of the drawing appears as you say it, so the sketch signals where to look. Keep it simple: lines, boxes and short labels."
     ]},
     {h:"Common mistakes", body:[
@@ -982,10 +982,10 @@ ICA.addUnit({
       {t:"Read every number on the chart, from left to right, so nobody misses anything", why:"It is too much detail; describe the key point instead."},
       {t:"Stop sharing and send the chart by email after the call", why:"People need to understand it during the call."}]},
     {id:"a1u9-l7-x8", after:1, type:"spot", q:"Tap the parts of this speaker’s plan that go against the principles in this lesson.", ask:"goes against a principle", parts:[
-      {t:"Slide 1: a map of the new bus route, with the new stops circled.", flag:false, why:"A relevant graphic with signals: fine."},
-      " ",{t:"Slide 2: a cartoon of a bus driver, “just for fun”.", flag:true, why:"An extra with no link to the point: cut it."},
-      " ",{t:"Slide 3: the full text of the schedule changes, which I will read aloud.", flag:true, why:"Redundancy: the slide repeats what she says."},
-      " ",{t:"While slide 1 is up, I’ll point to each new stop as I name it.", flag:false, why:"Signaling, and talking while the picture is shown."}]}
+      {t:"Slide 1: a map of the new bus route, with the new stops circled.", flag:false, why:"It is a relevant graphic with signals, so it is fine."},
+      " ",{t:"Slide 2: a cartoon of a bus driver, “just for fun”.", flag:true, why:"It is an extra with no link to the point, so cut it."},
+      " ",{t:"Slide 3: the full text of the schedule changes, which I will read aloud.", flag:true, why:"This is redundancy: the slide repeats what she says."},
+      " ",{t:"While slide 1 is up, I’ll point to each new stop as I name it.", flag:false, why:"This is signaling, and talking while the picture is shown."}]}
    ],
    apply:{intro:"Use one visual in a real explanation this week, even a quick sketch on paper. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1047,7 +1047,7 @@ ICA.addUnit({
     ]},
     {h:"On the phone or on video", body:[
       "Sometimes you guide someone who has the task in front of them while you can’t see it: a family member on the phone, a colleague on a video call.",
-      {list:["**Ask them to say what they see:** “What’s on the screen now?” Their answer is your checkpoint.","**One step, then wait:** “Tell me when you’ve done that.” Don’t give the next step until they are ready.","**Use their landmarks,** not yours: “Do you see a gray button with three dots?”","**On video, show your hands or screen from their angle,** close up, and move slowly."]},
+      {list:["**Ask them to say what they see:** “What’s on the screen now?” Their answer is your checkpoint.","**Give one step, then wait:** “Tell me when you’ve done that.” Don’t give the next step until they are ready.","**Use their landmarks,** not yours: “Do you see a gray button with three dots?”","**On video, show your hands or screen from their angle,** close up, and move slowly."]},
       {tip:"If they get lost, go back to the last checkpoint that worked: “OK, let’s go back to where you saw the green check mark.”"}
     ]},
     {h:"Your turn 2: guide a friend on the phone", body:[
@@ -1070,7 +1070,7 @@ ICA.addUnit({
       "Your plan for another skill will look different. Check that each stage gives the learner a little more to do."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Starting without showing the result","“Here’s what we’re making”"],["Hands doing one thing, words about another","Narrate what your hands are doing now"],["The hard step at full speed","Slow down and do it twice"],["Only “I do”, then everyone leaves","I do, we do, you do"],["“Not quite” as feedback","One specific change at a time"]]}
+      {table:[["Mistake","Better"],["Starting without showing the result","Show the result first: “Here’s what we’re making”"],["Hands doing one thing, words about another","Narrate what your hands are doing now"],["The hard step at full speed","Slow down and do it twice"],["Only “I do”, then everyone leaves","Use I do, we do, you do"],["“Not quite” as feedback","Suggest one specific change at a time"]]}
     ]},
     {h:"Key words", body:[
       {terms:["demonstration-speech","think-aloud","gradual-release"]}
@@ -1081,44 +1081,44 @@ ICA.addUnit({
       {t:"The history of the company’s logo", why:"There is nothing for the hands to show."},
       {t:"How to tie a tie", ok:true, why:"A hands-on skill is much easier to learn by watching and trying."},
       {t:"Why the city changed its parking rules last spring", why:"This is an explanation of reasons, not a hands-on skill."},
-      {t:"The opening hours of the library", why:"Information, not a skill to perform."}]},
+      {t:"The opening hours of the library", why:"It is information, not a skill to perform."}]},
     {id:"a1u9-l8-x2", after:1, type:"mcq", q:"Zainab faces a group and shows a knot with her right hand. Several people use their left hand. What is the best fix?", options:[
-      {t:"Tell them they are doing it wrong and start the whole knot again from the beginning", why:"They are copying correctly; the mirror is the problem."},
+      {t:"Tell them they are doing it wrong and start again", why:"They are copying correctly; the mirror is the problem."},
       {t:"Turn to face the same way as the group, or say “your right hand”", ok:true, why:"Facing each other swaps left and right, so turn around or name their side."},
       {t:"Use both hands, so it doesn’t matter", why:"That makes the movement harder to copy."},
       {t:"Speak more slowly", why:"Speed is not the problem here."}]},
     {id:"a1u9-l8-x3", after:2, type:"sort", q:"Sort these lines from a demonstration by what they do.", buckets:["What I’m doing","Why","What to notice"], items:[
-      {t:"“I’m rolling the dough into a ball.”", b:0, why:"Describes the action of the hands."},
-      {t:"“I let it rest, so it’s easier to roll out.”", b:1, why:"Gives the reason for the step."},
-      {t:"“See how it springs back when I press it? Then it’s ready.”", b:2, why:"A visible checkpoint."},
-      {t:"“Now I cut it into four pieces.”", b:0, why:"Describes the action."},
-      {t:"“I flour the table first, or the dough will stick.”", b:1, why:"A reason, said before the problem can happen."},
-      {t:"“Listen: when it sizzles, the pan is hot enough.”", b:2, why:"A checkpoint by sound."}]},
+      {t:"“I’m rolling the dough into a ball.”", b:0, why:"It describes the action of the hands."},
+      {t:"“I let it rest, so it’s easier to roll out.”", b:1, why:"It gives the reason for the step."},
+      {t:"“See how it springs back when I press it? Then it’s ready.”", b:2, why:"It is a visible checkpoint."},
+      {t:"“Now I cut it into four pieces.”", b:0, why:"It describes the action."},
+      {t:"“I flour the table first, or the dough will stick.”", b:1, why:"It gives a reason, said before the problem can happen."},
+      {t:"“Listen: when it sizzles, the pan is hot enough.”", b:2, why:"It is a checkpoint by sound."}]},
     {id:"a1u9-l8-x4", after:3, type:"order", q:"Put the stages of the gradual release of responsibility in order.", items:[
-      {t:"The teacher shows the whole process and narrates it", why:"I do."},
-      {t:"The learners do each step with the teacher’s help", why:"We do."},
-      {t:"The learners do it on their own while the teacher watches", why:"You do."},
+      {t:"The teacher shows the whole process and narrates it", why:"This is the “I do” stage."},
+      {t:"The learners do each step with the teacher’s help", why:"This is the “we do” stage."},
+      {t:"The learners do it on their own while the teacher watches", why:"This is the “you do” stage."},
       {t:"The teacher gives one specific piece of feedback", why:"Feedback comes after the learner tries alone."}]},
     {id:"a1u9-l8-x5", after:2, type:"mcq", q:"During a demonstration, Ibrahim reaches the hardest step. What should he do?", options:[
       {t:"Go faster, so the group doesn’t get bored", why:"Speed makes the hard step even harder to follow."},
       {t:"Tell a short story to relax everyone", why:"People can’t follow a story and watch hands at the same time."},
       {t:"Slow down, and do it twice", ok:true, why:"Showing the hard step again, slower, gives people a second chance to see it."},
-      {t:"Skip it and come back to it at the end, after the easier steps are finished", why:"Skipping breaks the order, and the learners can’t continue without it."}]},
+      {t:"Skip it and come back to it at the end", why:"Skipping breaks the order, and the learners can’t continue without it."}]},
     {id:"a1u9-l8-x6", after:3, type:"mcq", q:"In the “you do” stage, a learner’s seam is a little uneven. Which feedback helps most?", options:[
       {t:"“Not quite.”", why:"It doesn’t say what to change."},
-      {t:"“The stitches are even at the start. Keep them the same size to the end.”", ok:true, why:"Specific, one change, and it says what went well."},
+      {t:"“The stitches are even at the start. Keep them the same size to the end.”", ok:true, why:"It is specific, it gives one change, and it says what went well."},
       {t:"“Let me just do it for you.”", why:"Taking over ends the learner’s practice."},
-      {t:"“Everything is wrong; watch me again from the very beginning, more carefully this time.”", why:"It is too broad, and it can discourage the learner."}]},
+      {t:"“Everything is wrong; watch me again from the beginning.”", why:"It is too broad, and it can discourage the learner."}]},
     {id:"a1u9-l8-x7", after:7, type:"mcq", q:"Ama helps her father change a setting on his phone, by phone call. Which line is the best checkpoint?", options:[
-      {t:"“It’s easy, you’ll see.”", why:"Gives no information about where he is."},
+      {t:"“It’s easy, you’ll see.”", why:"It gives no information about where he is."},
       {t:"“What do you see on the screen now?”", ok:true, why:"His answer tells her whether the last step worked."},
       {t:"“Press all the buttons until it works.”", why:"This could change other settings by accident."},
-      {t:"“On my phone, it’s the blue icon at the top, next to the clock and the battery.”", why:"Her phone may look different; she needs his landmarks."}]},
+      {t:"“On my phone, it’s the blue icon at the top.”", why:"Her phone may look different; she needs his landmarks."}]},
     {id:"a1u9-l8-x8", after:2, type:"mcq", q:"Why does a think-aloud help learners?", options:[
       {t:"It fills silence, so the demonstration never feels slow", why:"Silence during a demonstration is fine; that is not the purpose."},
       {t:"It shows the small decisions an expert makes without noticing", ok:true, why:"Saying your reasons makes hidden decisions visible."},
       {t:"It makes the demonstration shorter", why:"It usually adds a little time."},
-      {t:"It replaces the need for the learner to try the skill on their own afterward", why:"Learners still need to try; that is the “you do” stage."}]}
+      {t:"It means the learner doesn’t need to try it alone", why:"Learners still need to try; that is the “you do” stage."}]}
    ],
    apply:{intro:"Teach one small, hands-on thing to someone this week. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1194,7 +1194,7 @@ ICA.addUnit({
       "Imagine the parent’s answers in short pauses. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"“There are a couple of changes to afternoon pickup. From Monday, pickup moves to the side gate on Elm Street, not the main gate. And it’s at three fifteen, not three. You show your yellow card to the teacher at the gate. Just so I know I’ve explained it well: where will you wait on Monday, and at what time? (pause) Great. Now, if you’re late: children who aren’t picked up by three thirty wait in the library until four. If you’ll be later than four, call the office on five five five, oh one two eight. I’ve given you quite a lot there, and I want to be sure it was clear. Could you tell me what you’d do if you were running late?”", label:"Model answer (about 60 seconds)"},
+      {ex:"“There are a couple of changes to afternoon pickup. From Monday, pickup moves to the side gate on Elm Street, not the main gate. And it’s at three fifteen, not three. You show your yellow card to the teacher at the gate. Just so I know I’ve explained it well: where will you wait on Monday, and at what time? (pause) Great. Now, if you’re late: children who aren’t picked up by three thirty wait in the library until four. If you’ll be later than four, call the office at five five five, oh one two eight. I’ve given you quite a lot there, and I want to be sure it was clear. Could you tell me what you’d do if you were running late?”", label:"Model answer (about 60 seconds)"},
       "Both checks ask the parent to use the information. The phone number is said in groups, as in Unit 4, lesson 10."
     ]},
     {h:"Your turn 3: plan the checks", body:[
@@ -1207,7 +1207,7 @@ ICA.addUnit({
       "The safety check is a demonstration by the volunteers: the strongest kind of teach-back."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“Do you understand?” “OK?”","A question that asks them to use it"],["“Any questions?” at the very end","“What questions do you have?”, after each chunk"],["Teach-back that sounds like a test","“I want to make sure I explained it clearly…”"],["Repeating the same words louder","A different way: example, picture, demonstration"],["Only the confident people answer","Everyone answers at once, or in pairs"]]}
+      {table:[["Mistake","Better"],["“Do you understand?” “OK?”","Ask a question that makes them use it"],["“Any questions?” at the very end","“What questions do you have?”, after each chunk"],["Teach-back that sounds like a test","“I want to make sure I explained it clearly…”"],["Repeating the same words louder","Try a different way: an example, a picture or a demonstration"],["Only the confident people answer","Have everyone answer at once, or in pairs"]]}
     ]},
     {h:"Key words", body:[
       {terms:["open-invitation","teach-back","chunk-and-check"]}
@@ -1221,12 +1221,12 @@ ICA.addUnit({
       {t:"It works well if asked at the end of the visit", why:"The guide advises asking during the visit, and not waiting until the end."}]},
     {id:"a1u9-l9-x2", after:0, type:"mcq", q:"Which invitation makes questions most welcome?", options:[
       {t:"“Any questions? No? Great.”", why:"It expects “no” and moves on before anyone can think."},
-      {t:"“What questions do you have?”", ok:true, why:"Open wording that expects questions and signals that you have time."},
-      {t:"“I’m sure that was all clear, but let me know if you have any questions later.”", why:"It suggests that a question would mean something was wrong."},
+      {t:"“What questions do you have?”", ok:true, why:"The open wording expects questions and signals that you have time."},
+      {t:"“I’m sure that was clear, but ask me later.”", why:"It suggests that a question would mean something was wrong."},
       {t:"“Does that make sense?”", why:"People tend to say “yes” either way."}]},
     {id:"a1u9-l9-x3", after:1, type:"mcq", q:"Which teach-back request puts the responsibility on the explainer?", options:[
       {t:"“Let’s see whether you were listening to me just now. Tell me all the steps.”", why:"It sounds like a test of the listener."},
-      {t:"“You understood, right?”", why:"A yes/no question, not a teach-back."},
+      {t:"“You understood, right?”", why:"It is a yes-or-no question, not a teach-back."},
       {t:"“I want to be sure I explained it clearly. How will you do it at home?”", ok:true, why:"It makes the check about the explanation, then asks them to say it in their words."},
       {t:"“Repeat exactly what I said, word for word.”", why:"Teach-back asks for their own words, which shows real understanding."}]},
     {id:"a1u9-l9-x4", after:7, type:"mcq", q:"In a teach-back, Darnell’s new colleague gets the second step wrong. What should Darnell do next?", options:[
@@ -1239,26 +1239,26 @@ ICA.addUnit({
       {t:"Ask one check question about it", why:"Check before you move on."},
       {t:"Explain the second main point", why:"Move on only when the first is understood."},
       {t:"Ask one check question about it", why:"Check again."},
-      {t:"Explain the third main point", why:"The last chunk."},
-      {t:"Ask for a teach-back of the whole", why:"A final check of how it fits together."}]},
+      {t:"Explain the third main point", why:"This is the last chunk."},
+      {t:"Ask for a teach-back of the whole", why:"It is a final check of how it fits together."}]},
     {id:"a1u9-l9-x6", after:3, type:"sort", q:"Is each one a weak check or a strong check?", buckets:["Weak check","Strong check"], items:[
-      {t:"“Is that clear?”", b:0, why:"Can be answered with “yes” without any understanding."},
+      {t:"“Is that clear?”", b:0, why:"It can be answered with “yes” without any understanding."},
       {t:"“Which form would you use for a refund?”", b:1, why:"The listener has to choose, using the information."},
-      {t:"“OK?”", b:0, why:"Invites a nod."},
+      {t:"“OK?”", b:0, why:"It invites a nod."},
       {t:"“What would you do if your card doesn’t work at the gate?”", b:1, why:"The listener applies the information to a situation."},
-      {t:"“You get it, don’t you?”", b:0, why:"Pushes toward “yes”."},
-      {t:"“Show me how you’d log in.”", b:1, why:"A demonstration by the listener."}]},
+      {t:"“You get it, don’t you?”", b:0, why:"It pushes toward “yes”."},
+      {t:"“Show me how you’d log in.”", b:1, why:"It asks for a demonstration by the listener."}]},
     {id:"a1u9-l9-x7", after:6, type:"mcq", q:"Keiko trains a team where junior staff rarely ask questions in front of managers. Which approach is most likely to surface their questions?", options:[
       {t:"Ask “Any questions?” louder and wait", why:"The problem is not hearing; it is the risk of asking in public."},
       {t:"Ask the managers to leave the room for every training session from now on", why:"That may not be possible, and it doesn’t give people other ways to ask."},
       {t:"Use pair talk, written or anonymous questions, and a private “find me after”", ok:true, why:"Several ways to ask, including private ones, help people who won’t ask in public."},
       {t:"Assume that no questions means everyone understood", why:"Silence often hides questions."}]},
     {id:"a1u9-l9-x8", after:7, type:"spot", q:"A teacher checks understanding of a homework rule. Tap the parts that go against this lesson.", ask:"goes against this lesson", parts:[
-      {t:"“So, when is the essay due?”", flag:false, why:"A strong check: the student must use the information."},
+      {t:"“So, when is the essay due?”", flag:false, why:"This is a strong check: the student must use the information."},
       " ",{t:"(Student: “Thursday?”)", flag:false, why:"The student’s answer shows a gap. That’s useful."},
-      " ",{t:"“No! I said Tuesday. Weren’t you listening?”", flag:true, why:"Blames the student. Take the responsibility and re-explain."},
-      " ",{t:"“Tuesday. TUES-DAY.”", flag:true, why:"Same word, only louder. Try a different way, such as writing it on the board."},
-      " ",{t:"“What questions do you have about the length?”", flag:false, why:"An open invitation about a specific part."}]}
+      " ",{t:"“No! I said Tuesday. Weren’t you listening?”", flag:true, why:"It blames the student. Take the responsibility and re-explain."},
+      " ",{t:"“Tuesday. TUES-DAY.”", flag:true, why:"It repeats the same word, only louder. Try a different way, such as writing it on the board."},
+      " ",{t:"“What questions do you have about the length?”", flag:false, why:"It is an open invitation about a specific part."}]}
    ],
    apply:{intro:"Use a strong check and a teach-back the next time you explain something that someone must act on. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1342,18 +1342,18 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"What if: “What if the station is full?” → The app shows the nearest station with space.\nHow much: “How much does a one-hour ride cost?” → 45 minutes are included in the pass; an hour costs two dollars extra.\nWhy: “Why can’t I just leave the bike outside my building?” → The card doesn’t say. I’d say: “I don’t know the reason; I think the bike has to be in a dock for the ride to end. I’ll check the app’s help page.”\nWhat about me: “Can my teenage son use it?” → The card doesn’t say. “I don’t know the age limit. Let’s look at the app together.”\nThe hard one: “What if the bike breaks while I’m riding?” → The card doesn’t say. “I don’t know; I’d expect a number to call in the app. I’ll find out.”", label:"Model questions and answers"},
+      {ex:"What if: “What if the station is full?” Answer: the app shows the nearest station with space.\nHow much: “How much does a one-hour ride cost?” Answer: 45 minutes are included in the pass, so an hour costs two dollars extra.\nWhy: “Why can’t I just leave the bike outside my building?” Answer: the card doesn’t say. I’d say: “I don’t know the reason; I think the bike has to be in a dock for the ride to end. I’ll check the app’s help page.”\nWhat about me: “Can my teenage son use it?” Answer: the card doesn’t say. “I don’t know the age limit. Let’s look at the app together.”\nThe hard one: “What if the bike breaks while I’m riding?” Answer: the card doesn’t say. “I don’t know; I’d expect a number to call in the app. I’ll find out.”", label:"Model questions and answers"},
       "Three of the five are not on the card. That is normal. Predicting them shows you what to find out before you explain."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Answering before the question ends","Listen to the whole question"],["Answering a question half the room didn’t hear","Restate it first"],["A long answer with background","Point first, one reason, stop"],["A confident guess","“I don’t know. I’ll find out by…”"],["Repeating the loaded words","Restate neutrally, answer with facts"],["Ending on the last question","A short closing summary"]]}
+      {table:[["Mistake","Better"],["Answering before the question ends","Listen to the whole question"],["Answering a question half the room didn’t hear","Restate it first"],["A long answer with background","Give the point first and one reason, then stop"],["A confident guess","“I don’t know. I’ll find out by…”"],["Repeating the loaded words","Restate it neutrally and answer with facts"],["Ending on the last question","End with a short closing summary"]]}
     ]},
     {h:"Key words", body:[
       {terms:["question-restating","parking-lot","loaded-question","qa-close"]}
     ]}
    ],
    try:[
-    {id:"a1u9-l10-x1", after:1, type:"match", q:"Chiara predicts questions about a new holiday policy. Match each question to its kind.", pairs:[
+    {id:"a1u9-l10-x1", after:1, type:"match", q:"Chiara predicts questions about a new vacation policy. Match each question to its kind.", pairs:[
       ["“What if I’ve already booked a trip for next month?”","What if…?","It asks about a special situation."],
       ["“How many days do we get now?”","How much, how long?","It asks for an amount."],
       ["“Why are we changing the policy at all?”","Why?","It asks for the reason."],
@@ -1364,19 +1364,19 @@ ICA.addUnit({
       {t:"Answer, point first, then stop", why:"A short answer respects everyone’s time."},
       {t:"Check with the person who asked", why:"Make sure you answered what they meant."}]},
     {id:"a1u9-l10-x3", after:2, type:"mcq", q:"Which is NOT a reason to restate a question before answering it?", options:[
-      {t:"People at the back may not have heard it", why:"A real reason: restating lets everyone hear."},
-      {t:"It checks that you understood the question", why:"A real reason: the asker can correct you."},
+      {t:"People at the back may not have heard it", why:"That is a real reason: restating lets everyone hear."},
+      {t:"It checks that you understood the question", why:"That is a real reason: the asker can correct you."},
       {t:"It shows the asker that their question was unclear", ok:true, why:"Restating is not a criticism; it helps everyone."},
-      {t:"It gives you a few seconds to think before you answer the question", why:"A real reason: a short pause to plan."}]},
+      {t:"It gives you a few seconds to think before you answer the question", why:"That is a real reason: a short pause to plan."}]},
     {id:"a1u9-l10-x4", after:3, type:"mcq", q:"Someone asks Nnamdi for a figure he doesn’t have. What is the best reply?", options:[
       {t:"“About thirty percent, I think. Something like that.”", why:"A guess presented as an answer can mislead and cost trust later."},
-      {t:"“I don’t have that figure. I’ll check and send it to you by Friday.”", ok:true, why:"Honest, with a clear follow-up."},
+      {t:"“I don’t have that figure. I’ll check and send it to you by Friday.”", ok:true, why:"It is honest, with a clear follow-up."},
       {t:"“That’s not really relevant to what I’m talking about today.”", why:"It brushes the question off without helping."},
-      {t:"“Let’s move on to the next question.”", why:"Silence on the question, without honesty or a follow-up."}]},
+      {t:"“Let’s move on to the next question.”", why:"It leaves the question unanswered, with no honesty or follow-up."}]},
     {id:"a1u9-l10-x5", after:6, type:"match", q:"Match each hard moment to a good response.", pairs:[
       ["A question with three parts","“You asked three things. First, …”","Answer the parts one at a time."],
       ["A very detailed question that only one person needs","“Can we talk right after?”","The parking lot keeps the session on track."],
-      ["A comment, not a question","“Thanks. So you’ve found the old system faster.”","Thank, sum up, move on."],
+      ["A comment, not a question","“Thanks. So you’ve found the old system faster.”","Thank the person, sum up and move on."],
       ["The same person asks a fourth time","“Let’s hear from someone who hasn’t asked yet.”","Share the time fairly."]]},
     {id:"a1u9-l10-x6", after:6, type:"mcq", q:"At a neighborhood meeting, someone asks: “Why is the city ruining our street with this useless bike lane?” What is the best first response?", options:[
       {t:"“It isn’t useless at all, and I think you’re wrong about that.”", why:"Arguing raises the heat and accepts the fight."},
@@ -1386,13 +1386,13 @@ ICA.addUnit({
     {id:"a1u9-l10-x7", after:7, type:"mcq", q:"How should Ritu end the question time after her talk?", options:[
       {t:"With the answer to the last question", why:"The last question may be off topic or negative; that is what people would remember."},
       {t:"With a short summary of her main point", ok:true, why:"A closing summary brings people back to what matters."},
-      {t:"By asking “Any more questions? No? OK, bye.”", why:"A weak invitation and a weak ending."},
-      {t:"By apologizing for not knowing every answer to every question asked", why:"Unnecessary; an honest “I don’t know” during the questions was enough."}]},
+      {t:"By asking “Any more questions? No? OK, bye.”", why:"It is a weak invitation and a weak ending."},
+      {t:"By apologizing for not knowing every answer", why:"It is unnecessary; an honest “I don’t know” during the questions was enough."}]},
     {id:"a1u9-l10-x8", after:2, type:"spot", q:"A speaker answers “How long does the training take?” Tap the parts that should be cut.", ask:"should be cut", parts:[
-      {t:"“Great question, and actually it’s one I get a lot, which is interesting,", flag:true, why:"Filler before the answer."},
-      " ",{t:"because when we first designed this training in 2018, we had a lot of debates.", flag:true, why:"History the asker didn’t ask for."},
-      " ",{t:"It takes two half-days.", flag:false, why:"The point: this should come first."},
-      " ",{t:"Most people do them in the same week.”", flag:false, why:"One useful detail, then stop."}]}
+      {t:"“Great question, and actually it’s one I get a lot, which is interesting,", flag:true, why:"It is filler before the answer."},
+      " ",{t:"because when we first designed this training in 2018, we had a lot of debates.", flag:true, why:"This is history the asker didn’t ask for."},
+      " ",{t:"It takes two half-days.", flag:false, why:"This is the point: it should come first."},
+      " ",{t:"Most people do them in the same week.”", flag:false, why:"It adds one useful detail, then stops."}]}
    ],
    apply:{intro:"Prepare for the questions the next time you explain something important. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1434,7 +1434,7 @@ ICA.addUnit({
     ]},
     {h:"A model planning card", body:[
       "Here is a card for the tool library topic. You can use it, change it, or make your own.",
-      {ex:"Listener: new neighbors; most have never heard of a tool library. Level check: “Has anyone ever borrowed a tool from a neighbor?”\nPoint: you can borrow tools like library books, for $20 a year. Why: no need to buy a drill you use twice.\nMain point 1, what it is: 450 tools; analogy: a library for tools. Limit: you get a short safety check for power tools, unlike a book.\nMain point 2, how to use it: join, reserve, pick up, return clean within a week.\nMain point 3, the numbers: 620 members; about 60 loans a week.\nCheck: “So, if you need a ladder next Saturday, what would you do?”\nClosing: $20 a year, one week, return clean. Visit on Saturday.\nLikely questions: breaking a tool; longer loans; children; local shops; opening times.", label:"Model planning card: the Riverside Tool Library"}
+      {ex:"Listener: new neighbors; most have never heard of a tool library. Level check: “Has anyone ever borrowed a tool from a neighbor?”\nPoint: you can borrow tools like library books, for $20 a year. Why: no need to buy a drill you use twice.\nMain point 1, what it is: 450 tools; analogy: a library for tools. Limit: you get a short safety check for power tools, unlike a book.\nMain point 2, how to use it: join, reserve, pick up, return clean within a week.\nMain point 3, the numbers: 620 members; about 60 loans a week.\nCheck: “So, if you need a ladder next Saturday, what would you do?”\nClosing: $20 a year, one week, return clean. Visit on Saturday.\nLikely questions: breaking a tool; longer loans; children; local stores; opening times.", label:"Model planning card: the Riverside Tool Library"}
     ]},
     {h:"Your turn 1: your planning card", body:[
       {h:"Your turn 1"},
@@ -1443,7 +1443,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Check your card against this list.**",
-      {list:["The point fits in one sentence and comes first.","There are two or three main points, not more.","At least one example, and if you use an analogy, its limit.","Any number is rounded (unless it must be exact), with its unit and a comparison.","At least one check question that can’t be answered with yes or no.","A closing that repeats the point.","Five likely questions with short answers, including one you might not be able to answer."]},
+      {list:["The point fits in one sentence and comes first.","There are two or three main points, not more.","There is at least one example, and if you use an analogy, its limit.","Any number is rounded (unless it must be exact), with its unit and a comparison.","There is at least one check question that can’t be answered with yes or no.","There is a closing that repeats the point.","There are five likely questions with short answers, including one you might not be able to answer."]},
       "If a line is missing, add it now. If the trial run was much longer than four minutes, cut a main point, not the examples."
     ]},
     {h:"Your turn 2: record the talk", body:[
@@ -1453,8 +1453,8 @@ ICA.addUnit({
       "Play it back once. Use the rubric. A model talk on the tool library is at the start of the next part."
     ]},
     {h:"Model talk: the opening", body:[
-      {ex:"“Has anyone here ever borrowed a tool from a neighbor? (pause) Then you already know the idea behind tonight’s topic. In the basement of this community center, there’s a library for tools. You can borrow a drill or a ladder the way you borrow a book, for twenty dollars a year. So you don’t need to buy a drill you’ll use twice.\n\nI’ll cover three things: what the library has, how to borrow, and how it’s going so far.”", label:"Model talk, part 1: the opening"},
-      "The level check, the point and why it matters, then a map of the three main points. All of it comes before the first main point."
+      {ex:"“Has anyone here ever borrowed a tool from a neighbor? (pause) Then you already know the idea behind tonight’s topic. In the basement of this community center, there’s a library for tools. You can borrow a drill or a ladder the way you borrow a book, for twenty dollars a year. So you don’t need to buy a drill you’ll use twice.\n\nI’ll cover three things: what the library has, how to borrow, and how it’s going so far.”", label:"Model talk: the opening"},
+      "The opening has the level check, the point and why it matters, then a map of the three main points. All of it comes before the first main point."
     ]},
     {h:"Model talk: what the library has", body:[
       {ex:"“First, what it has. There are about four hundred and fifty tools: drills, ladders, garden tools, even a sewing machine and a carpet cleaner. Think of it as a public library, but the shelves hold tools instead of books. There’s one difference. With a power tool, a staff member gives you a five-minute safety check before you take it home. Nobody does that with a novel! It’s short, and it means you go home knowing how to use the tool safely.\n\nHere’s an example. Last spring, Amara, who lives on Hill Street, wanted to put up two shelves. A new drill would have cost her about eighty dollars, for one afternoon of work. Instead, she borrowed one on a Saturday, got the safety check, put up the shelves on Sunday, and brought the drill back on Wednesday evening. Her twenty dollars for the year had already paid for itself.”", label:"Model talk, part 1: the first main point"}
@@ -1472,7 +1472,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“You asked two things: when it’s open and whether you need to book. It’s open Saturdays from ten to two and Wednesdays from five to eight. You don’t have to book. But if you need a popular tool, like the carpet cleaner, reserve it online, so it’s there when you arrive. Otherwise, just come in and see what’s on the shelf.\n\nCan you borrow the ladder for a month? The normal loan is one week. I don’t know whether you can extend it. I’ll ask the staff on Saturday and post the answer in the building group this week.\n\nIf your child breaks something, do you have to pay? Tell the staff first, when you bring it back. Normal wear is free: tools wear out, and the library expects that. If it was damaged by misuse, for example used for a job it isn’t made for, there may be a charge.\n\nAnd the last question is how the library affects local shops. I don’t have figures on that. What I do know is that the library buys its tools and spare parts from two hardware stores here in town.\n\nThanks for the questions. So: borrow up to three tools for a week, for twenty dollars a year, right downstairs.”", label:"Model answers (about 2 minutes)"}
+      {ex:"“You asked two things: when it’s open and whether you need to book. It’s open Saturdays from ten to two and Wednesdays from five to eight. You don’t have to book. But if you need a popular tool, like the carpet cleaner, reserve it online, so it’s there when you arrive. Otherwise, just come in and see what’s on the shelf.\n\nCan you borrow the ladder for a month? The normal loan is one week. I don’t know whether you can extend it. I’ll ask the staff on Saturday and post the answer in the building group this week.\n\nIf your child breaks something, do you have to pay? Tell the staff first, when you bring it back. Normal wear is free: tools wear out, and the library expects that. If it was damaged by misuse, for example used for a job it isn’t made for, there may be a charge.\n\nAnd the last question is how the library affects local stores. I don’t have figures on that. What I do know is that the library buys its tools and spare parts from two hardware stores here in town.\n\nThanks for the questions. So: borrow up to three tools for a week, for twenty dollars a year, right downstairs.”", label:"Model answers (about 2 minutes)"}
     ]},
     {h:"The same task, again", body:[
       {lead:"Now repeat the starting task from lesson 1."},
@@ -1503,8 +1503,8 @@ ICA.addUnit({
     {id:"a1u9-l11-x2", after:2, type:"mcq", q:"Sofía’s planning card for a 4-minute talk has six main points. What should she do?", options:[
       {t:"Speak faster to fit them all in", why:"Faster speech is harder to follow, and listeners will remember less."},
       {t:"Cut to two or three main points, each with an example", ok:true, why:"Four minutes fits two or three points explained well."},
-      {t:"Keep all six and remove all the examples instead, since examples take the most time", why:"Examples are what make points understandable; cut points, not examples."},
-      {t:"Ask for more time", why:"Sometimes possible, but planning to fit the time is the skill."}]},
+      {t:"Keep all six and cut the examples instead", why:"Examples are what make points understandable; cut points, not examples."},
+      {t:"Ask for more time", why:"That is sometimes possible, but planning to fit the time is the skill."}]},
     {id:"a1u9-l11-x3", after:2, type:"mcq", q:"Why is a planning card in key words better than a full script for this talk?", options:[
       {t:"Key words let you speak to people and adjust, instead of reading", ok:true, why:"Notes keep you looking at listeners and free to respond to them."},
       {t:"Scripts are not allowed in informative talks", why:"They are allowed; they just tend to sound read and are hard to adjust."},
@@ -1512,19 +1512,19 @@ ICA.addUnit({
       {t:"Key words make the talk shorter", why:"Length depends on what you plan to say, not on how you write it."}]},
     {id:"a1u9-l11-x4", after:3, type:"mcq", q:"In the model planning card, the analogy is “a library for tools”. What is its limit?", options:[
       {t:"You get a safety check for power tools, which you don’t get with a book", ok:true, why:"This is the difference the card names, and it matters to borrowers."},
-      {t:"Tools are heavier than books", why:"True, but not useful for understanding how to borrow."},
-      {t:"Libraries are older than tool libraries, by several hundred years at least", why:"History, not a limit that matters to the listener."},
+      {t:"Tools are heavier than books", why:"That is true, but not useful for understanding how to borrow."},
+      {t:"Libraries are much older than tool libraries", why:"That is history, not a limit that matters to the listener."},
       {t:"Both lend things", why:"That is what matches, not where it breaks."}]},
     {id:"a1u9-l11-x5", after:10, type:"mcq", q:"In the model talk, why does the speaker say “about six hundred members” instead of “620 members”?", options:[
       {t:"Because the exact figure is private, and members’ details shouldn’t be shared in public", why:"A total number of members is not private, and nothing on the card is secret."},
-      {t:"Because a rounded number is easier to hold, and 620 wouldn’t change the meaning", ok:true, why:"Spoken rounding: the exact number isn’t needed here."},
+      {t:"Because a rounded number is easier to hold, and 620 wouldn’t change the meaning", ok:true, why:"This is spoken rounding: the exact number isn’t needed here."},
       {t:"Because 620 is harder to pronounce clearly than a round number like six hundred", why:"It isn’t; the reason is memory, not pronunciation."},
       {t:"Because it sounds bigger", why:"It is actually smaller; the reason is to make it easy to hold."}]},
     {id:"a1u9-l11-x6", after:12, type:"mcq", q:"Someone asks “Isn’t this going to put the hardware store out of business?” Which answer fits lesson 10?", options:[
-      {t:"“No, that’s a silly worry. People will always need to buy their own tools, so the store will be fine.”", why:"Dismissive, and it argues instead of informing."},
-      {t:"“The question is how the library affects local shops. I don’t have figures, but it buys from two local stores.”", ok:true, why:"A neutral restatement, an honest “don’t know”, and a relevant fact."},
-      {t:"“Yes, probably, but shops have always had to change when new ideas come along.”", why:"A guess presented as fact, and an opinion."},
-      {t:"“Let’s keep this positive tonight. Next question, please.”", why:"Ignores the question."}]},
+      {t:"“No, that’s a silly worry. People will always need to buy their own tools, so the store will be fine.”", why:"It is dismissive, and it argues instead of informing."},
+      {t:"“The question is how the library affects local stores. I don’t have figures, but it buys from two local stores.”", ok:true, why:"It gives a neutral restatement, an honest “don’t know” and a relevant fact."},
+      {t:"“Yes, probably, but stores have always had to change when new ideas come along.”", why:"It is a guess presented as fact, and an opinion."},
+      {t:"“Let’s keep this positive tonight. Next question, please.”", why:"It ignores the question."}]},
     {id:"a1u9-l11-x7", after:14, type:"mcq", q:"After comparing your two CityCycle takes, what is the most useful next step?", options:[
       {t:"Delete the first take, since the second is better", why:"The first take shows how far you’ve come; keep it."},
       {t:"Choose one specific thing to keep practicing", ok:true, why:"One clear change at a time is how practice works."},
@@ -1550,12 +1550,12 @@ ICA.addUnit({
      {t:"Read the printer’s manual from cover to cover the evening before", why:"Reading can feel like understanding without showing the gaps."},
      {t:"Ask the colleague to read the manual", why:"That avoids the explanation instead of improving it."}]},
    {id:"a1u9-cp02", lesson:"a1u9-l2", level:2, q:"Which line is a sign of the curse of knowledge?", options:[
-     {t:"“Have you used a shared calendar before?”", why:"A level check: the opposite of the curse."},
+     {t:"“Have you used a shared calendar before?”", why:"It is a level check: the opposite of the curse."},
      {t:"“Obviously, you just sync it with the CRM.”", ok:true, why:"“Obviously”, “just” and an unexplained abbreviation assume knowledge."},
-     {t:"“A deductible is the amount you pay first, before the plan pays.”", why:"A plain definition, given after the idea."},
+     {t:"“A deductible is the amount you pay first, before the plan pays.”", why:"It is a plain definition, given after the idea."},
      {t:"“Most people haven’t used this yet. Have you?”", why:"This makes an honest “no” easy."}]},
    {id:"a1u9-cp03", lesson:"a1u9-l3", level:2, q:"“Your immune system is like an army.” What should a speaker add to make this analogy most useful?", options:[
-     {t:"A second analogy and a third one, so listeners can choose the one they like", why:"More analogies don’t replace saying what matches."},
+     {t:"A second analogy and a third one", why:"More analogies don’t replace saying what matches."},
      {t:"Which parts match, and where the comparison breaks", ok:true, why:"The mapping and the limit stop listeners carrying over the wrong parts."},
      {t:"A long story about a famous battle", why:"A side story pulls attention away from the idea."},
      {t:"Nothing: analogies explain themselves", why:"Gick and Holyoak found that people often miss the connection."}]},
@@ -1566,9 +1566,9 @@ ICA.addUnit({
      {t:"After the cleaning step, as a reminder for next time they clean it", why:"After the step is too late."}]},
    {id:"a1u9-cp05", lesson:"a1u9-l5", level:2, q:"Which spoken version of “Our club raised $4,870 from 312 members” is best for an update?", options:[
      {t:"“We raised four thousand eight hundred and seventy dollars from three hundred and twelve members.”", why:"Two exact numbers in one sentence are hard to hold."},
-     {t:"“We raised almost five thousand dollars: about fifteen dollars per member.”", ok:true, why:"Rounded, with a per-person anchor that makes it meaningful."},
+     {t:"“We raised almost five thousand dollars: about fifteen dollars per member.”", ok:true, why:"It is rounded, with a per-person anchor that makes it meaningful."},
      {t:"“We raised a lot of money.”", why:"No number at all: listeners can’t judge “a lot”."},
-     {t:"“We raised 4,870 dollars, which is up 18.3 percent.”", why:"An exact figure and a percentage with no starting point."}]},
+     {t:"“We raised 4,870 dollars, which is up 18.3 percent.”", why:"It gives an exact figure and a percentage with no starting point."}]},
    {id:"a1u9-cp06", lesson:"a1u9-l5", level:3, q:"A news report says a risk “went up by 50 percent”. What should a careful speaker add?", options:[
      {t:"Nothing; a percentage already gives the size of the change", why:"Without the starting point, listeners can’t judge the size."},
      {t:"The starting point and the new level, such as 2 to 3 in 1,000", ok:true, why:"The absolute numbers show how big the change really is."},
@@ -1582,7 +1582,7 @@ ICA.addUnit({
    {id:"a1u9-cp08", lesson:"a1u9-l7", level:2, q:"Which slide works best with a spoken explanation of three new rules?", options:[
      {t:"The three rules in full sentences, which the speaker reads aloud", why:"Redundant text competes with the speaker’s words."},
      {t:"Three short labels, while the speaker explains each one", ok:true, why:"Labels signal the structure; the explanation is spoken."},
-     {t:"A funny photo to keep people awake during the explanation", why:"An extra with no link to the point."},
+     {t:"A funny photo to keep people awake during the explanation", why:"It is an extra with no link to the point."},
      {t:"No slide, and the rules sent by email a month later", why:"A month later is too late to support the explanation."}]},
    {id:"a1u9-cp09", lesson:"a1u9-l8", level:2, q:"In a demonstration, what comes after “I do”?", options:[
      {t:"“You do”: the learners do it alone", why:"First they practice with your help."},
@@ -1592,8 +1592,8 @@ ICA.addUnit({
    {id:"a1u9-cp10", lesson:"a1u9-l9", level:2, q:"Which check best shows whether a new employee understood the sign-in steps?", options:[
      {t:"“Does that make sense?”", why:"People tend to say “yes” either way."},
      {t:"“Any questions?”", why:"Most people answer “no”, even when they have questions."},
-     {t:"“I want to be sure I explained it well. Can you show me how you’d sign in?”", ok:true, why:"A teach-back, with the responsibility on the explainer."},
-     {t:"“You’re fine with that, right? Great, let’s move on.”", why:"Pushes toward “yes” and moves on."}]},
+     {t:"“I want to be sure I explained it well. Can you show me how you’d sign in?”", ok:true, why:"It is a teach-back, with the responsibility on the explainer."},
+     {t:"“You’re fine with that, right? Great, let’s move on.”", why:"It pushes toward “yes” and moves on."}]},
    {id:"a1u9-cp11", lesson:"a1u9-l10", level:2, q:"Why should a speaker restate a question before answering it?", options:[
      {t:"So everyone hears it, and the speaker can check what was meant", ok:true, why:"It helps the room and the speaker, and gives a moment to think."},
      {t:"To show the person that their question was badly worded", why:"Restating is not a criticism."},
@@ -1602,7 +1602,7 @@ ICA.addUnit({
    {id:"a1u9-cp12", lesson:"a1u9-l11", level:3, q:"Ana’s 4-minute talk has seven main points and no examples. What is the best revision?", options:[
      {t:"Keep all seven and speak faster", why:"Speed makes all seven harder to follow."},
      {t:"Cut to two or three points and add an example to each", ok:true, why:"Fewer points, each explained with an example, fit four minutes."},
-     {t:"Add more numbers instead of examples, since numbers sound more serious and expert", why:"Numbers don’t replace examples, and more numbers are harder to hold."},
+     {t:"Add more numbers instead of examples", why:"Numbers don’t replace examples, and more numbers are harder to hold."},
      {t:"Turn it into a script and read it", why:"Reading doesn’t fix too many points."}]}
   ],
   codex:[
@@ -1652,10 +1652,10 @@ ICA.addUnit({
 
    {id:"explaining-processes", title:"Explaining a process", aka:["step by step","directions","how to","how it works","warning first","checkpoint"], tags:["speaking","explaining"], summary:"How to explain steps so that people can follow them: an overview, one action per step, warnings before, checkpoints after.",
     levels:{
-     starter:["A process is a series of steps in order. Some explanations teach people **how to do it** (renew a card, change a tire). Others explain **how it works** (how a parcel reaches you).",
+     starter:["A process is a series of steps in order. Some explanations teach people **how to do it** (renew a card, change a tire). Others explain **how it works** (how a package reaches you).",
       "Start with an overview: the result, how many steps, and how long. Then give one step at a time.",
       {key:"Warnings go before the step. Checkpoints go after it: “You should now see a green light.”"}],
-     builder:["For “how to do it”: number the steps aloud; one action per step; start with the verb; give the reason when a step seems strange; put each warning before its step; add checkpoints so listeners know a step worked.",
+     builder:["For “how to do it”: number the steps aloud; use one action per step; start with the verb; give the reason when a step seems strange; put each warning before its step; add checkpoints so listeners know a step worked.",
       "For “how it works”: describe three to five stages and link them with **once**, **then**, **because** and **so**, so listeners see what makes each stage lead to the next. Say when you describe a general version: “In many cities, …”.",
       "Group many steps into a few stages; listeners hold three stages more easily than twelve steps."],
      pro:["In route directions, Ariane Tom and Michel Denis (2003) found that directions referring to landmarks guided walkers better than directions referring to street names. Give a landmark for each turn, and a checkpoint for going too far.",
@@ -1687,7 +1687,7 @@ ICA.addUnit({
       {key:"Adjust the level of the explanation, not your respect for the listener."}],
      builder:["Slava Kalyuga, Paul Ayres, Paul Chandler and John Sweller (2003) reviewed studies showing that teaching methods that help beginners, such as worked examples and extra explanations, can lose their value or even hurt as learners gain experience. They called this the **expertise reversal effect**.",
       "Their explanation: experienced learners already hold the knowledge, so hearing it again in full is extra work that takes attention from the new part.",
-      "For beginners: the normal case first, exceptions later. For experts: lead with the change, use their terms, give the evidence, invite challenge."],
+      "For beginners, give the normal case first and the exceptions later. For experts, lead with the change, use their terms, give the evidence, and invite challenge."],
      pro:["A **layered explanation** has three layers: headline, core and an offered deep layer (after the talk, a handout, a link).",
       "Respect experts without singling out beginners: “If you already know this part, here’s a quick reminder.” Invite experts to contribute. Never say “for the beginners in the room”.",
       "Watch small judging words: “just”, “simply”, “obviously”, “it’s easy”. With experts, avoid the opposite mistake of jargon used to impress."]},
@@ -1746,7 +1746,7 @@ ICA.addUnit({
      builder:["Five common kinds of question: what if; how much or how long; why; what about me; and the hard one you hope nobody asks.",
       "*Exploring Public Speaking* advises honesty: there will be questions you can’t answer, so say something like “I didn’t find that answer in my research.” Say what you do know, and follow up when you promised.",
       "Restating a question lets everyone hear it, checks that you understood, and gives you a moment to think."],
-     pro:["Several questions in one: answer them one at a time. Off topic or too detailed: the **parking lot** (“Can we talk right after?”). A comment: thank, sum up, move on.",
+     pro:["With several questions in one, answer them one at a time. For a question that is off topic or too detailed, use the **parking lot** (“Can we talk right after?”). With a comment, thank the person, sum it up and move on.",
       "A **loaded question** hides a claim (“Why are you wasting money on…?”). Stay calm, restate it without the loaded words, answer the fair part with facts, and don’t argue.",
       "If nobody asks, wait, then seed a question. End question time with a short closing summary, not with the last question."]},
     related:["checking-understanding","de-escalation"],
@@ -1802,22 +1802,22 @@ ICA.addUnit({
      {t:"Because people lie about what they know when a researcher asks them", why:"The studies point to a real illusion, not lying."},
      {t:"Because schools teach how everyday devices work", why:"Most people never learn this formally."}]},
    {id:"a1u9-q03", lesson:"a1u9-l1", level:2, q:"Which word in an explanation most often hides a gap in the speaker’s understanding?", options:[
-     {t:"“First”", why:"A signpost, not a gap."},
+     {t:"“First”", why:"It is a signpost, not a gap."},
      {t:"“Somehow”", ok:true, why:"“Somehow” often covers a step the speaker can’t explain."},
      {t:"“For example”", why:"This introduces an example."},
      {t:"“Because”", why:"This gives a reason, which is the opposite of a gap."}]},
    {id:"a1u9-q04", lesson:"a1u9-l1", level:2, q:"A colleague asks Mónica, “How do I book a day off?” Which reply is point-first?", options:[
-     {t:"“So, we used to have a paper system, but last year it changed…”", why:"History before the answer."},
+     {t:"“So, we used to have a paper system, but last year it changed…”", why:"It gives history before the answer."},
      {t:"“You book it in the staff app, under Leave, at least a week ahead.”", ok:true, why:"It answers the question in the first sentence."},
-     {t:"“That’s a good question, and lots of people get confused by it, honestly.”", why:"Filler before the answer."},
+     {t:"“That’s a good question, and lots of people get confused by it, honestly.”", why:"It is filler before the answer."},
      {t:"“It depends.”", why:"It delays the answer and gives no information."}]},
    {id:"a1u9-q05", lesson:"a1u9-l1", level:3, q:"Which explanation has all four parts: the point, steps or parts, an example and a check?", options:[
-     {t:"“Recycling is important. Please do it. Thanks.”", why:"No steps, no example, no check."},
+     {t:"“Recycling is important. Please do it. Thanks.”", why:"It has no steps, no example and no check."},
      {t:"“The blue bin is for paper. You flatten boxes first. A cereal box, for example. So where would a pizza box go?”", ok:true, why:"Point, step, example and a check that asks the listener to use it."},
-     {t:"“There are many rules about recycling in this city, and they changed several times over the years.”", why:"Background, with no point, steps, example or check."},
+     {t:"“There are many rules about recycling in this city, and they changed several times over the years.”", why:"It is background, with no point, steps, example or check."},
      {t:"“Paper goes in the blue bin. OK?”", why:"A point, but “OK?” is not a real check, and there is no example."}]},
    {id:"a1u9-q06", lesson:"a1u9-l1", level:1, q:"What does “WIIFM” stand for?", options:[
-     {t:"“What’s in it for me?”", ok:true, why:"The question listeners ask about any talk."},
+     {t:"“What’s in it for me?”", ok:true, why:"It is the question listeners ask about any talk."},
      {t:"“Why is information fast to memorize?”", why:"That is not the meaning."},
      {t:"“What if I forget my message?”", why:"That is not the meaning."},
      {t:"“Words in, facts, meaning”", why:"That is not the meaning."}]},
@@ -1828,13 +1828,13 @@ ICA.addUnit({
      {t:"Forgetting what you learned at school as you get older and stop using it", why:"That is forgetting, not the curse of knowledge."},
      {t:"Refusing to share knowledge", why:"The curse is not about refusing."}]},
    {id:"a1u9-q08", lesson:"a1u9-l2", level:2, q:"In Newton’s tapping study, what did the tappers predict, and what happened?", options:[
-     {t:"They predicted about half; listeners named 3 of 120 songs", ok:true, why:"A huge gap between expectation and result."},
+     {t:"They predicted about half; listeners named 3 of 120 songs", ok:true, why:"There was a huge gap between expectation and result."},
      {t:"They predicted very few; listeners named most songs", why:"The opposite happened."},
      {t:"They predicted about half; listeners named about half", why:"Listeners named only 3 of 120."},
      {t:"They made no prediction, and listeners named about a quarter of the songs", why:"The tappers predicted about half."}]},
    {id:"a1u9-q09", lesson:"a1u9-l2", level:2, q:"Gabriel will explain a new phone plan to his grandfather. Which level-check question is most useful?", options:[
-     {t:"“Do you know about phones?”", why:"Too vague to be useful."},
-     {t:"“Have you ever used mobile data outside your home Wi-Fi?”", ok:true, why:"Specific, and the answer shows where to start."},
+     {t:"“Do you know about phones?”", why:"It is too vague to be useful."},
+     {t:"“Have you ever used mobile data outside your home Wi-Fi?”", ok:true, why:"It is specific, and the answer shows where to start."},
      {t:"“You know what data is, right?”", why:"It pushes toward “yes”."},
      {t:"“Are you good with technology, or are you one of those people who isn’t?”", why:"Vague, and it may embarrass him."}]},
    {id:"a1u9-q10", lesson:"a1u9-l2", level:2, q:"When should you define a term instead of swapping it for an everyday word?", options:[
@@ -1859,15 +1859,15 @@ ICA.addUnit({
      {t:"An example with no numbers", why:"That is not the meaning."},
      {t:"A short story that has no clear point, told only to keep listeners interested", why:"That is not the meaning."}]},
    {id:"a1u9-q14", lesson:"a1u9-l3", level:2, q:"In Gentner’s structure-mapping theory, which analogy works best for explaining electric current to beginners?", options:[
-     {t:"Electricity is like lightning, because both are bright", why:"A surface feature, not a shared relationship."},
+     {t:"Electricity is like lightning, because both are bright", why:"It is a surface feature, not a shared relationship."},
      {t:"Current in a wire is like water flowing in a pipe: more push, more flow", ok:true, why:"It maps a relationship (push and flow), not looks."},
      {t:"Electricity is like a cat, because both can give you a shock when you touch them", why:"A loose surface link that doesn’t explain how current behaves."},
-     {t:"Electricity is like magic", why:"Explains nothing."}]},
+     {t:"Electricity is like magic", why:"It explains nothing."}]},
    {id:"a1u9-q15", lesson:"a1u9-l3", level:2, q:"Which sentence names the limit of the analogy “A vaccine is like a training exercise for the immune system”?", options:[
      {t:"“Both prepare you for something real.”", why:"That is what matches, not where it breaks."},
      {t:"“Unlike most training, you don’t notice it happening, and protection can fade over time.”", ok:true, why:"It says where the comparison stops working."},
      {t:"“Training is usually done in a gym.”", why:"That is not a useful difference here."},
-     {t:"“Vaccines were invented a long time ago, well before most modern sports training.”", why:"History, not a limit of the analogy."}]},
+     {t:"“Vaccines were invented a long time ago, well before most modern sports training.”", why:"That is history, not a limit of the analogy."}]},
    {id:"a1u9-q16", lesson:"a1u9-l3", level:2, q:"Mohammed gives a talk to an international group and says a project was “a home run”. What is the problem?", options:[
      {t:"It is too formal", why:"Formality is not the issue."},
      {t:"Listeners who don’t follow baseball may not know what it means", ok:true, why:"Analogies work only when listeners know the familiar side."},
@@ -1875,13 +1875,13 @@ ICA.addUnit({
      {t:"It is an example, not an analogy", why:"Either way, the listener needs to know the reference."}]},
    {id:"a1u9-q17", lesson:"a1u9-l3", level:2, q:"*Exploring Public Speaking* gives advice about the number of examples. What is it?", options:[
      {t:"Use at least five examples for every point you make", why:"The textbook says the opposite."},
-     {t:"One good example is better than several weak ones", ok:true, why:"Quality over quantity."},
+     {t:"One good example is better than several weak ones", ok:true, why:"Quality matters more than quantity."},
      {t:"Avoid examples in informative speeches", why:"Examples are a main type of support."},
      {t:"Use only examples from your own life", why:"Choose examples the audience knows."}]},
    {id:"a1u9-q18", lesson:"a1u9-l3", level:3, q:"A speaker explains “a fixed expense” and gives rent, a gym membership and a phone contract as examples. What would make the explanation clearer?", options:[
      {t:"Three more examples of fixed expenses", why:"More of the same doesn’t show the edge."},
      {t:"A near-miss non-example, such as groceries", ok:true, why:"A non-example shows exactly where the idea stops."},
-     {t:"A short history of how household budgets have changed", why:"Not needed for the idea."},
+     {t:"A short history of how household budgets have changed", why:"It is not needed for the idea."},
      {t:"A chart of the average price of rent in the city", why:"It doesn’t clarify the idea itself."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u9-q19", lesson:"a1u9-l4", level:1, q:"What is the main goal of a “how it works” explanation?", options:[
@@ -1890,30 +1890,30 @@ ICA.addUnit({
      {t:"That listeners agree with the process and support it in public", why:"That would be persuasion."},
      {t:"That listeners remember every detail", why:"Understanding matters more than every detail."}]},
    {id:"a1u9-q20", lesson:"a1u9-l4", level:2, q:"Which sentence is a checkpoint cue?", options:[
-     {t:"“Now turn the handle to the right.”", why:"An action, not a check."},
-     {t:"“Be careful, the water is hot.”", why:"A warning, not a check."},
+     {t:"“Now turn the handle to the right.”", why:"It is an action, not a check."},
+     {t:"“Be careful, the water is hot.”", why:"It is a warning, not a check."},
      {t:"“You should now see a green light.”", ok:true, why:"It tells listeners how to know the step worked."},
-     {t:"“This machine was made in 2015, in a factory that also makes washing machines.”", why:"Background, not a check."}]},
+     {t:"“This machine was made in 2015.”", why:"It is background, not a check."}]},
    {id:"a1u9-q21", lesson:"a1u9-l4", level:2, q:"Which overview is most helpful before explaining how to apply for a library card?", options:[
-     {t:"“First, go to the desk.”", why:"No overview: it starts with step one."},
-     {t:"“It takes three steps and about ten minutes, and you’ll leave with your card.”", ok:true, why:"Steps, time and result."},
-     {t:"“Libraries have a long history in this town, going back well over a hundred years.”", why:"History, not an overview."},
-     {t:"“It’s very easy.”", why:"Gives no information."}]},
+     {t:"“First, go to the desk.”", why:"It has no overview: it starts with step one."},
+     {t:"“It takes three steps and about ten minutes, and you’ll leave with your card.”", ok:true, why:"It gives the steps, the time and the result."},
+     {t:"“Libraries have a long history in this town, going back well over a hundred years.”", why:"It gives history, not an overview."},
+     {t:"“It’s very easy.”", why:"It gives no information."}]},
    {id:"a1u9-q22", lesson:"a1u9-l4", level:2, q:"“Fill in the form and sign it and take a photo and upload it.” What is wrong with this step?", options:[
      {t:"Nothing; it is a clear, complete step", why:"There is a problem: count the actions."},
      {t:"It has four actions in one step", ok:true, why:"One action per step is easier to follow."},
      {t:"It uses verbs", why:"Starting with verbs is good."},
      {t:"It is too short", why:"Length is not the problem; the number of actions is."}]},
    {id:"a1u9-q23", lesson:"a1u9-l4", level:2, q:"Which directions follow Tom and Denis’s finding?", options:[
-     {t:"“Take Pine Street, then Rowan Lane, then Ash Road.”", why:"Street names only."},
+     {t:"“Take Pine Street, then Rowan Lane, then Ash Road.”", why:"It uses street names only."},
      {t:"“Turn right at the gas station, and it’s just past the big school.”", ok:true, why:"Landmarks are easier to see than street signs."},
      {t:"“Walk 350 meters north, then 120 meters east, then 80 meters north again.”", why:"Distances and directions are hard to follow on foot."},
-     {t:"“You can’t miss it.”", why:"Gives no information."}]},
+     {t:"“You can’t miss it.”", why:"It gives no information."}]},
    {id:"a1u9-q24", lesson:"a1u9-l4", level:3, q:"In a “how it works” explanation of how a letter is delivered, which words do the most to show the process?", options:[
      {t:"Adjectives like “fast” and “modern”", why:"These describe, but don’t link stages."},
      {t:"Linking words like “once”, “then” and “so”", ok:true, why:"They show what makes each stage lead to the next."},
      {t:"Numbers like “2019”", why:"A date doesn’t link stages."},
-     {t:"Questions like “Isn’t that amazing?” that keep listeners interested", why:"These don’t explain the process."}]},
+     {t:"Questions like “Isn’t that amazing?”", why:"These don’t explain the process."}]},
    /* ---- Lesson 5 ---- */
    {id:"a1u9-q25", lesson:"a1u9-l5", level:1, q:"What is a number anchor?", options:[
      {t:"A comparison to something the listener knows, which gives a number meaning", ok:true, why:"For example, “about the size of five soccer fields”."},
@@ -1924,12 +1924,12 @@ ICA.addUnit({
      {t:"The number of people at a festival", why:"“About twelve thousand” is fine."},
      {t:"The amount a tenant must pay by Friday", ok:true, why:"An amount someone must pay must be exact."},
      {t:"The age of a building", why:"“About three hundred years” is fine."},
-     {t:"The number of trees in a park, mentioned during a guided walk for visitors", why:"A rounded figure is enough."}]},
+     {t:"The number of trees in a park", why:"A rounded figure is enough."}]},
    {id:"a1u9-q27", lesson:"a1u9-l5", level:2, q:"Which version gives the number its unit and time?", options:[
      {t:"“It costs thirty.”", why:"Thirty what, and for how long?"},
      {t:"“It costs thirty dollars a month.”", ok:true, why:"Unit and time make the number meaningful."},
-     {t:"“It costs about thirty, roughly, more or less, depending on a few things.”", why:"Still no unit or time."},
-     {t:"“The cost is reasonable.”", why:"No number at all."}]},
+     {t:"“It costs about thirty, roughly, more or less, depending on a few things.”", why:"It still has no unit or time."},
+     {t:"“The cost is reasonable.”", why:"It gives no number at all."}]},
    {id:"a1u9-q28", lesson:"a1u9-l5", level:2, q:"What is a data takeaway?", options:[
      {t:"A handout with all the figures", why:"That is not the meaning."},
      {t:"A sentence that says what a number means for the listener", ok:true, why:"For example, “So, come in the middle of the week.”"},
@@ -1939,35 +1939,35 @@ ICA.addUnit({
      {t:"“About five dollars per person.”", why:"3,000,000 ÷ 60,000 is 50, not 5."},
      {t:"“About fifty dollars per person.”", ok:true, why:"3,000,000 ÷ 60,000 = 50."},
      {t:"“About five hundred dollars per person.”", why:"That is ten times too high."},
-     {t:"“About half a dollar for every person who lives in the town.”", why:"That is a hundred times too low."}]},
+     {t:"“About fifty cents per person.”", why:"That is a hundred times too low."}]},
    {id:"a1u9-q30", lesson:"a1u9-l5", level:2, q:"When you describe a chart out loud, what should you say first?", options:[
      {t:"Every value on the chart", why:"That buries the pattern."},
      {t:"What the chart shows and how to read it", ok:true, why:"Listeners need to know what they are looking at first."},
      {t:"The takeaway only", why:"Without context, the takeaway is hard to trust or follow."},
-     {t:"Which software you used to make it, and how long it took to make", why:"Not what listeners need."}]},
+     {t:"Which software you used to make it", why:"That is not what listeners need."}]},
    /* ---- Lesson 6 ---- */
    {id:"a1u9-q31", lesson:"a1u9-l6", level:1, q:"Who described the expertise reversal effect in a 2003 review?", options:[
-     {t:"Slava Kalyuga, John Sweller and colleagues", ok:true, why:"In the journal *Educational Psychologist*."},
+     {t:"Slava Kalyuga, John Sweller and colleagues", ok:true, why:"They described it in the journal *Educational Psychologist*."},
      {t:"Leonid Rozenblit and Frank Keil, at Yale University", why:"They described the illusion of explanatory depth."},
      {t:"Mary Gick and Keith Holyoak", why:"They studied analogies in problem solving."},
      {t:"Ariane Tom and Michel Denis", why:"They studied route directions."}]},
    {id:"a1u9-q32", lesson:"a1u9-l6", level:2, q:"Which approach suits beginners best?", options:[
      {t:"All the exceptions first, so they are prepared for everything", why:"Exceptions on day one bury the normal case."},
-     {t:"The normal case first, with an example, and exceptions later", ok:true, why:"A solid base first, then the details."},
+     {t:"The normal case first, with an example, and exceptions later", ok:true, why:"Beginners need a solid base first, then the details."},
      {t:"The expert version, but spoken more slowly", why:"Speed doesn’t replace definitions and examples."},
      {t:"Only the history of the topic", why:"History doesn’t teach the process."}]},
    {id:"a1u9-q33", lesson:"a1u9-l6", level:2, q:"Pedro explains a software update to experienced programmers. Which opening fits?", options:[
-     {t:"“Software is a set of instructions for a computer.”", why:"Defines what they know well."},
+     {t:"“Software is a set of instructions for a computer.”", why:"It defines what they know well."},
      {t:"“Three changes in this version. The biggest is the new login flow.”", ok:true, why:"It leads with what is new."},
      {t:"“This might be hard for some of you, so stop me if you get lost.”", why:"It talks down to experts."},
-     {t:"“Computers were invented in the twentieth century, and they have changed a great deal since then.”", why:"History they don’t need."}]},
+     {t:"“Computers were invented in the twentieth century, and they have changed a great deal since then.”", why:"This is history they don’t need."}]},
    {id:"a1u9-q34", lesson:"a1u9-l6", level:2, q:"In a layered explanation, where does the deep detail go?", options:[
      {t:"First, so experts stay interested", why:"That loses beginners at the start."},
      {t:"It is offered: after the talk, in a handout or a link", ok:true, why:"Those who want it can get it, without slowing everyone."},
      {t:"In the middle, at full length", why:"That loses beginners."},
      {t:"Nowhere; deep detail is never needed in a spoken explanation", why:"Experts often need it."}]},
    {id:"a1u9-q35", lesson:"a1u9-l6", level:2, q:"Which phrase respects experts in a mixed group without singling out beginners?", options:[
-     {t:"“For the beginners in the room…”", why:"Singles people out."},
+     {t:"“For the beginners in the room…”", why:"It singles people out."},
      {t:"“If you already know this part, here’s a quick reminder.”", ok:true, why:"It acknowledges experts and names nobody."},
      {t:"“This is the dumbed-down version.”", why:"Suggests listeners are not smart."},
      {t:"“Obviously, all of you already know this, so I won’t spend too long on it.”", why:"Leaves out anyone who doesn’t."}]},
@@ -1984,7 +1984,7 @@ ICA.addUnit({
      {t:"Using only pictures", why:"That is not the meaning."}]},
    {id:"a1u9-q38", lesson:"a1u9-l7", level:2, q:"Which use of a visual follows this lesson’s sequence?", options:[
      {t:"Show it, read every label aloud, leave it up for the rest of the talk", why:"Reading labels and leaving it up compete with the speaker."},
-     {t:"Say what it is, show it, pause, point to one part, explain, move on", ok:true, why:"Introduce, show, point, explain, remove."},
+     {t:"Say what it is, show it, pause, point to one part, explain, move on", ok:true, why:"The order is introduce, show, point, explain, remove."},
      {t:"Show it before the talk begins and never mention it", why:"A visual nobody explains is a puzzle."},
      {t:"Describe it first, then show it at the very end of the talk", why:"Words and picture should come at the same time."}]},
    {id:"a1u9-q39", lesson:"a1u9-l7", level:2, q:"Why should a speaker describe the key point of a chart in words, even when everyone can see it?", options:[
@@ -2014,10 +2014,10 @@ ICA.addUnit({
      {t:"Teach-back, the method from the health-care toolkit", why:"That is a way to check understanding."},
      {t:"The expertise reversal effect", why:"That is a different idea."}]},
    {id:"a1u9-q44", lesson:"a1u9-l8", level:2, q:"Which line from a demonstration gives a reason?", options:[
-     {t:"“Now I fold the corner.”", why:"An action, with no reason."},
+     {t:"“Now I fold the corner.”", why:"It is an action, with no reason."},
      {t:"“I fold the corner first, so the edges line up.”", ok:true, why:"“So the edges line up” is the why."},
-     {t:"“See how the corner is sharp now?”", why:"A notice cue."},
-     {t:"“Next, the other corner, and then we can move on to the last part.”", why:"An action, with no reason."}]},
+     {t:"“See how the corner is sharp now?”", why:"It is a notice cue."},
+     {t:"“Next, the other corner, and then we can move on to the last part.”", why:"It is an action, with no reason."}]},
    {id:"a1u9-q45", lesson:"a1u9-l8", level:2, q:"Why should a demonstrator show the result first?", options:[
      {t:"People follow the steps better when they know where they lead", ok:true, why:"The result is the overview for a demonstration."},
      {t:"It saves time", why:"That is not the main reason."},
@@ -2032,10 +2032,10 @@ ICA.addUnit({
      {t:"Assume it worked and continue", why:"Without a checkpoint, you may lose them."},
      {t:"Ask them what they see now", ok:true, why:"Their answer is your checkpoint."},
      {t:"Give all the steps at once and hang up", why:"They may get lost after the first step."},
-     {t:"Describe what you see on your own phone, in as much detail as you can", why:"Their screen may look different."}]},
+     {t:"Describe what you see on your own phone", why:"Their screen may look different."}]},
    {id:"a1u9-q48", lesson:"a1u9-l8", level:3, q:"During the “you do” stage, which feedback is best?", options:[
-     {t:"“Good job!” and nothing more", why:"Friendly, but it says nothing about what to keep or change."},
-     {t:"“Your knot is tight. Next time, leave a longer end before you pull.”", ok:true, why:"Specific, one change, and what went well."},
+     {t:"“Good job!” and nothing more", why:"It is friendly, but it says nothing about what to keep or change."},
+     {t:"“Your knot is tight. Next time, leave a longer end before you pull.”", ok:true, why:"It is specific, it gives one change, and it says what went well."},
      {t:"“Let me do it.”", why:"Taking over ends their practice."},
      {t:"A list of everything that could be improved, so that they know it all at once", why:"That is too many changes at once."}]},
    /* ---- Lesson 9 ---- */
@@ -2046,9 +2046,9 @@ ICA.addUnit({
      {t:"A written quiz at the end of a talk, with scores", why:"That is not the meaning."}]},
    {id:"a1u9-q50", lesson:"a1u9-l9", level:2, q:"Which wording does the AHRQ guide recommend for inviting questions?", options:[
      {t:"“Do you have any questions?”", why:"Most people answer “no”."},
-     {t:"“What questions do you have?”", ok:true, why:"Open wording that expects questions."},
+     {t:"“What questions do you have?”", ok:true, why:"The open wording expects questions."},
      {t:"“No questions, right?”", why:"It expects “no”."},
-     {t:"“Is everything clear to everyone, or should I go over it again?”", why:"People tend to say yes either way."}]},
+     {t:"“Is everything clear?”", why:"People tend to say yes either way."}]},
    {id:"a1u9-q51", lesson:"a1u9-l9", level:2, q:"In teach-back, who takes the responsibility if the listener can’t explain it?", options:[
      {t:"The listener, for not paying attention", why:"Teach-back puts the responsibility on the explainer."},
      {t:"The explainer, whose explanation needs another try", ok:true, why:"“I want to make sure I explained it clearly.”"},
@@ -2060,33 +2060,33 @@ ICA.addUnit({
      {t:"Cut the explanation short", why:"That is not the meaning."},
      {t:"Check your notes before every sentence, so you don’t forget anything", why:"That is not the meaning."}]},
    {id:"a1u9-q53", lesson:"a1u9-l9", level:2, q:"A teach-back shows that Pilar misunderstood step 2. What should the explainer do?", options:[
-     {t:"Repeat the whole explanation in the same words", why:"Same words, same result."},
+     {t:"Repeat the whole explanation in the same words", why:"The same words will give the same result."},
      {t:"Explain step 2 in a different way, then check again", ok:true, why:"Re-explain the missed part differently, then ask again."},
      {t:"Tell her to read the manual", why:"That avoids fixing the explanation."},
      {t:"Accept that she understood most of it and move on to the next topic", why:"Step 2 may matter."}]},
    {id:"a1u9-q54", lesson:"a1u9-l9", level:3, q:"In a large group, how can a speaker see whether everyone understood, not just one confident person?", options:[
      {t:"Ask one person and assume the others agree", why:"One answer doesn’t show the group’s understanding."},
      {t:"Ask everyone to answer at once, with fingers or in the chat", ok:true, why:"Everyone answers, so the speaker sees the whole group."},
-     {t:"Ask “Is everyone OK with that?” and look around the room for nods", why:"Nods after a yes/no question show very little."},
+     {t:"Ask “Is everyone OK with that?” and look around the room for nods", why:"Nods after a yes-or-no question show very little."},
      {t:"Watch the faces in the room and slow down if people look confused", why:"Faces give hints, but a check question is more reliable."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u9-q55", lesson:"a1u9-l10", level:1, q:"What is a loaded question?", options:[
      {t:"A question with a hidden claim inside it", ok:true, why:"For example, “Why are you wasting money on…?”"},
      {t:"A very long question", why:"Length is not the point."},
      {t:"A question with several parts", why:"That is a multi-part question."},
-     {t:"A question asked at the very end of a talk, when time has almost run out", why:"That is not the meaning."}]},
+     {t:"A question asked at the very end of a talk", why:"That is not the meaning."}]},
    {id:"a1u9-q56", lesson:"a1u9-l10", level:2, q:"What is the best way to end question time?", options:[
      {t:"With the answer to the last question", why:"The last question may be off topic or negative."},
      {t:"With a short closing summary of the main point", ok:true, why:"It brings everyone back to what matters."},
-     {t:"With “OK, that’s it.”", why:"A weak ending."},
-     {t:"With an apology for running out of time before everyone could ask a question", why:"Not needed, and a weak last word."}]},
+     {t:"With “OK, that’s it.”", why:"It is a weak ending."},
+     {t:"With an apology for running out of time", why:"It is not needed, and it is a weak last word."}]},
    {id:"a1u9-q57", lesson:"a1u9-l10", level:2, q:"Someone asks a detailed question that only they need. What is a good response?", options:[
      {t:"Answer it fully, for ten minutes", why:"The rest of the group loses time."},
      {t:"“Good question. It needs more time; can we talk right after?”", ok:true, why:"The parking lot keeps the session on track and still helps the person."},
      {t:"Ignore it and wait for a more useful question from someone else", why:"Ignoring the person is unkind."},
-     {t:"“That’s not relevant to anyone else here, so let’s move on.”", why:"Dismissive of the person."}]},
+     {t:"“That’s not relevant to anyone else here, so let’s move on.”", why:"It dismisses the person."}]},
    {id:"a1u9-q58", lesson:"a1u9-l10", level:2, q:"Which type of question is “Does this apply to people who work from home?”", options:[
-     {t:"What if…?", why:"Close, but it asks whether the change affects the asker’s group."},
+     {t:"What if…?", why:"That is close, but it asks whether the change affects the asker’s group."},
      {t:"What about me?", ok:true, why:"It asks if the change affects the asker."},
      {t:"Why?", why:"It doesn’t ask for a reason."},
      {t:"How much, how long?", why:"It doesn’t ask for an amount."}]},
@@ -2094,18 +2094,18 @@ ICA.addUnit({
      {t:"Thank everyone and end, since silence shows the talk was clear", why:"Silence doesn’t mean everyone understood."},
      {t:"Wait, then seed one: “People often ask…”", ok:true, why:"Wait time and a seeded question show that questions are welcome."},
      {t:"Pick someone and ask them to think of a question", why:"Putting someone on the spot can embarrass them."},
-     {t:"Repeat the whole talk again, more slowly, in case people missed something", why:"Not needed, and it tires everyone."}]},
+     {t:"Repeat the whole talk again, more slowly, in case people missed something", why:"It is not needed, and it tires everyone."}]},
    {id:"a1u9-q60", lesson:"a1u9-l10", level:3, q:"Which is the best reply to “Why does the library let kids make so much noise?”", options:[
-     {t:"“Kids aren’t that noisy. I think you’re exaggerating a bit, and most people here don’t mind.”", why:"Argues with the person."},
-     {t:"“So the question is how the library handles noise. There’s a quiet room upstairs.”", ok:true, why:"A neutral restatement, then facts."},
-     {t:"“Why do kids make so much noise? Well, they’re kids.”", why:"Repeats the loaded framing."},
-     {t:"“That’s really a question for the library board, not for me, so I’ll leave it there.”", why:"Leaves the fair part unanswered."}]},
+     {t:"“Kids aren’t that noisy. I think you’re exaggerating a bit, and most people here don’t mind.”", why:"It argues with the person."},
+     {t:"“So the question is how the library handles noise. There’s a quiet room upstairs.”", ok:true, why:"It gives a neutral restatement, then facts."},
+     {t:"“Why do kids make so much noise? Well, they’re kids.”", why:"It repeats the loaded framing."},
+     {t:"“That’s really a question for the library board, not for me, so I’ll leave it there.”", why:"It leaves the fair part unanswered."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u9-q61", lesson:"a1u9-l11", level:1, q:"About how many words is a 4-minute talk at a normal speaking pace?", options:[
      {t:"About 150", why:"That is about one minute."},
      {t:"About 500 to 600", ok:true, why:"Roughly 130 to 150 words a minute, for four minutes."},
      {t:"About 2,000", why:"That is far too many for four minutes."},
-     {t:"About 50, or one short paragraph", why:"That is far too few for four minutes."}]},
+     {t:"About 50", why:"That is far too few for four minutes."}]},
    {id:"a1u9-q62", lesson:"a1u9-l11", level:2, q:"Which item does NOT belong on a planning card for a short informative talk?", options:[
      {t:"The point in one sentence", why:"It belongs on the card."},
      {t:"A check question", why:"It belongs on the card."},
@@ -2115,12 +2115,12 @@ ICA.addUnit({
      {t:"The examples", why:"Examples make points understandable; cut points, not examples."},
      {t:"One main point", ok:true, why:"Two points explained well beat three rushed ones."},
      {t:"The check question", why:"The check is short and useful."},
-     {t:"The closing, since the talk has already said everything that matters", why:"The closing brings listeners back to the point."}]},
+     {t:"The closing", why:"The closing brings listeners back to the point."}]},
    {id:"a1u9-q64", lesson:"a1u9-l11", level:2, q:"In the model tool library talk, which part is the analogy’s limit?", options:[
      {t:"“A library for tools.”", why:"That is the analogy."},
      {t:"“With a power tool, a staff member gives you a safety check.”", ok:true, why:"It names where the comparison with a book library breaks."},
-     {t:"“About six hundred members.”", why:"A number, not a limit."},
-     {t:"“Bring it back clean within a week, or you will have to pay a late fee.”", why:"A step, not a limit."}]},
+     {t:"“About six hundred members.”", why:"It is a number, not a limit."},
+     {t:"“Bring it back clean within a week, or you will have to pay a late fee.”", why:"It is a step, not a limit."}]},
    {id:"a1u9-q65", lesson:"a1u9-l11", level:2, q:"Why does the final recording in this unit use the same task as the starting one?", options:[
      {t:"So you can compare the two takes and hear what changed", ok:true, why:"The same task makes the comparison fair."},
      {t:"Because there was no time to write a new task", why:"The repeat is deliberate."},
@@ -2128,7 +2128,7 @@ ICA.addUnit({
      {t:"Because the first take was wrong", why:"The first take is a baseline, not a mistake."}]},
    {id:"a1u9-q66", lesson:"a1u9-l11", level:3, q:"After the talk, someone asks a question you can’t answer from your card. What fits this unit best?", options:[
      {t:"Give your best guess in a confident voice", why:"A wrong guess costs trust."},
-     {t:"Say you don’t know, say what you do know, and offer to find out", ok:true, why:"Honest, useful and followed up."},
+     {t:"Say you don’t know, say what you do know, and offer to find out", ok:true, why:"It is honest and useful, and it is followed up."},
      {t:"Say the question is off topic", why:"It may not be, and it brushes the person off."},
      {t:"Ask someone else in the audience to answer it for you, whether they know or not", why:"Only ask someone who actually knows."}]}
   ],

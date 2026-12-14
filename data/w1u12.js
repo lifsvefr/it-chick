@@ -772,7 +772,7 @@ ICA.addUnit({
     {id:"w1u12-cp03", lesson:"w1u12-l2", level:2, q:"Which sentence is a scene?", options:[
       {t:"At the gate, my father pressed a folded bill into my hand and didn’t look at me.", ok:true, why:"It shows one moment, with a place, an action and a detail."},
       {t:"My father was always generous.", why:"It tells: it is a label with no moment."},
-      {t:"For years, he gave me a little money every time I left home after a visit.", why:"Summary: a habit over years."},
+      {t:"For years, he gave me a little money every time I left home after a visit.", why:"It is summary: a habit over years."},
       {t:"Fathers in every culture show their love for their children in many different ways.", why:"It is a general statement, not a moment."}]},
     {id:"w1u12-cp04", lesson:"w1u12-l2", level:3, q:"Elif can’t remember the color of her grandmother’s dress at a wedding. What should she do?", options:[
       {t:"Choose a color that sounds beautiful and fits the happy mood of the wedding", why:"That invents a detail and presents it as memory."},
@@ -800,7 +800,7 @@ ICA.addUnit({
       {t:"Copy the style of a famous English essayist until a style of his own grows", why:"He can learn from other writers, but copying hides his own voice."},
       {t:"Write personal essays only in Zulu", why:"He can if he wants to, but simple English is no reason to stop."}]},
     {id:"w1u12-cp09", lesson:"w1u12-l5", level:2, q:"Which choice keeps the nonfiction promise?", options:[
-      {t:"Inventing a brother to make the story richer", why:"An invented person presented as real."},
+      {t:"Inventing a brother to make the story richer", why:"It presents an invented person as real."},
       {t:"Making up a quote that sounds like something a friend might say", why:"Invented words presented as real."},
       {t:"Combining two people into one without telling readers", why:"Changes should be noted."},
       {t:"Writing “I remember it as winter, but my cousin says spring.”", ok:true, why:"It signals honestly that memories differ."}]},
@@ -808,11 +808,11 @@ ICA.addUnit({
       {t:"He left without saying goodbye.", why:"This is an action the writer saw."},
       {t:"He left early just to embarrass me.", ok:true, why:"It claims to know why he left. “I thought he wanted to embarrass me” would be honest."},
       {t:"I thought he was angry with me.", why:"This is clearly the writer’s own view at the time."},
-      {t:"He didn’t answer my call that night.", why:"A fact the writer knows, with no guess about why."}]},
+      {t:"He didn’t answer my call that night.", why:"It is a fact the writer knows, with no guess about why."}]},
     {id:"w1u12-cp11", lesson:"w1u12-l5", level:3, q:"Before publishing, which detail should a writer usually leave out or change?", options:[
       {t:"The color of the kitchen walls in the apartment where it happened", why:"Harmless. It may be a good detail."},
       {t:"What the weather was like that day", why:"Harmless and often useful."},
-      {t:"A friend’s medical diagnosis and the name of her workplace", ok:true, why:"Private health details plus information that identifies her. Leave them out, change them, or ask her first."},
+      {t:"A friend’s medical diagnosis and the name of her workplace", ok:true, why:"It gives private health details and information that identifies her. Leave them out, change them, or ask her first."},
       {t:"What the writer ate for dinner", why:"The writer’s own harmless detail."}]},
     {id:"w1u12-cp12", lesson:"w1u12-l5", level:2, q:"In general terms, what is defamation?", options:[
       {t:"Publishing a false statement of fact that damages a real person’s reputation", ok:true, why:"The details differ by country, but this is the core idea."},
@@ -920,14 +920,14 @@ ICA.addUnit({
       {t:"One story told in time order, with reflection at the end", why:"That is a narrative essay."},
       {t:"Seven numbered memories about one kitchen drawer", why:"That is a list essay."},
       {t:"A letter to a favorite teacher who died before the writer could thank her", why:"That is a letter essay."},
-      {t:"Driving lessons at 50, mixed with memories of her mother’s first car", ok:true, why:"Two threads that take turns."}]},
+      {t:"Driving lessons at 50, mixed with memories of her mother’s first car", ok:true, why:"It has two threads that take turns."}]},
     {id:"w1u12-q07", lesson:"w1u12-l1", level:2, q:"Lena says, “Nothing interesting has ever happened to me, so I can’t write a personal essay.” Which advice from this lesson fits?", options:[
       {t:"Small, ordinary moments, such as a meal or a mistake, can open large questions", ok:true, why:"A personal essay doesn’t need drama. It needs a moment and a question."},
       {t:"Write about a famous person’s life instead", why:"That is biography, not a personal essay."},
       {t:"Wait until something dramatic happens", why:"Ordinary moments often make the best essays."},
       {t:"Invent an exciting event", why:"A personal essay must be true."}]},
     {id:"w1u12-q08", lesson:"w1u12-l2", level:1, q:"Which sentence is a scene, not a summary?", options:[
-      {t:"I worked at the hotel for three summers.", why:"Three summers in one sentence: summary."},
+      {t:"I worked at the hotel for three summers.", why:"It puts three summers in one sentence, so it is summary."},
       {t:"Every morning, we started at six.", why:"It describes a habit, so it is summary."},
       {t:"At six, the chef dropped a box of onions on my table.", ok:true, why:"It shows one moment, with a time, a place and an action."},
       {t:"Those years in the kitchen taught me a lot about cooking and about people.", why:"It is summary and reflection, not a scene."}]},
@@ -970,7 +970,7 @@ ICA.addUnit({
       {t:"And so I learned that family always comes first.", ok:true, why:"A general lesson that tells readers what to think."},
       {t:"I still keep his keys on my desk, though the locks have changed.", why:"It is an image with a quiet meaning, not a lesson."},
       {t:"I don’t know if I was brave or only stubborn.", why:"It is honest, open thinking."},
-      {t:"We haven’t spoken since, and I still check for his messages.", why:"Specific and true to this story."}]},
+      {t:"We haven’t spoken since, and I still check for his messages.", why:"It is specific and true to this story."}]},
     {id:"w1u12-q17", lesson:"w1u12-l3", level:2, q:"Which line is reflection about what the writer thinks now?", options:[
       {t:"The bus was late, and it started to rain.", why:"This is part of the scene."},
       {t:"She handed me her umbrella, said nothing at all, and walked away into the rain.", why:"This is an action in the scene."},
@@ -1013,7 +1013,7 @@ ICA.addUnit({
       {t:"He should use a thesaurus to make the English sound more literary and educated", why:"That usually hides his voice."}]},
     {id:"w1u12-q25", lesson:"w1u12-l4", level:3, q:"Hye-jin’s essay opens: “My heart skipped a beat as I embarked upon this unforgettable adventure.” Reading aloud, she marks it [not me]. What should she do?", options:[
       {t:"Rewrite it in plain words, with where she was and what she did", ok:true, why:"Plain words and a real detail bring back her voice."},
-      {t:"Add more adjectives to make it stronger", why:"More decoration, less voice."},
+      {t:"Add more adjectives to make it stronger", why:"It adds decoration and loses voice."},
       {t:"Keep it, because first lines must sound literary", why:"There is no such rule. First lines need to sound like the writer."},
       {t:"Delete every sentence in the essay that uses “I,” so it sounds more professional", why:"A personal essay needs “I.”"}]},
     {id:"w1u12-q26", lesson:"w1u12-l4", level:1, q:"How is tone different from voice?", options:[
@@ -1043,7 +1043,7 @@ ICA.addUnit({
       {t:"A person whose name has been changed", why:"A changed name is different from combining people."}]},
     {id:"w1u12-q31", lesson:"w1u12-l5", level:2, q:"Which line shows a person fairly?", options:[
       {t:"My boss was a monster.", why:"It is a harsh label."},
-      {t:"She obviously wanted me to fail, so she could give my project to someone else.", why:"A guess about her mind, presented as fact."},
+      {t:"She obviously wanted me to fail, so she could give my project to someone else.", why:"It is a guess about her mind, presented as fact."},
       {t:"She returned my report with a note: “Good ideas. Fix the commas.”", ok:true, why:"Actions and her own words. Readers can judge."},
       {t:"Everyone hated her.", why:"It is a vague claim about “everyone.”"}]},
     {id:"w1u12-q32", lesson:"w1u12-l5", level:3, q:"Joon-ho wants to post an essay on his blog about his sister’s divorce, with her name and her ex-husband’s workplace. What is the best first step?", options:[
@@ -1054,7 +1054,7 @@ ICA.addUnit({
     {id:"w1u12-q33", lesson:"w1u12-l5", level:2, q:"Why can two honest people remember the same event differently?", options:[
       {t:"One of them must be lying", why:"Both can be sincere."},
       {t:"Memory works like a video recording, but some people press pause more often", why:"If it did, memories would match."},
-      {t:"People rebuild memories each time they recall them", ok:true, why:"Memory researchers have shown this since the 1930s."},
+      {t:"People rebuild memories each time they recall them", ok:true, why:"Memory research since the 1930s has found that people rebuild what they remember."},
       {t:"Only children forget details", why:"Adults rebuild memories too."}]},
     {id:"w1u12-q34", lesson:"w1u12-l5", level:2, q:"A writer has changed names and told two trips as one. Which note to readers is enough?", options:[
       {t:"“Some names have been changed, and two trips are told here as one.”", ok:true, why:"It is short, and it names both changes."},

@@ -163,7 +163,7 @@ ICA.addUnit({
       {t:"The morning was as quiet as outer space.", why:"Outer space is far from a bakery, and the comparison breaks the mood."},
       {t:"The sky turned the gold of a good crust.", ok:true, why:"It comes from the bakery’s own world, so it keeps the reader inside the poem."},
       {t:"The streetlights were shining like the stars in the night sky.", why:"It is a tired comparison, and it is not from the poem’s world."},
-      {t:"The morning was as busy as a beehive.", why:"A cliché that readers have seen many times."}]},
+      {t:"The morning was as busy as a beehive.", why:"It is a cliché that readers have seen many times."}]},
     {id:"w1u14-l1-x8", after:9, type:"mcq", q:"Hana’s poem ends: “The empty swing still moves a little. / This shows that childhood is over.” (The slash shows where the line breaks.) What would improve the ending most?", options:[
       {t:"Add a third line that explains the feeling in more detail", why:"More explanation takes even more of the reader’s work away."},
       {t:"Change “a little” to “very much”", why:"That changes the image but keeps the explaining line."},
@@ -778,7 +778,7 @@ ICA.addUnit({
   ],
   cpBank:[
     {id:"w1u14-cp01", lesson:"w1u14-l1", level:2, q:"Which line is a poetic image?", options:[
-      {t:"I felt peaceful and calm all afternoon.", why:"Two feeling words, and nothing to see or hear."},
+      {t:"I felt peaceful and calm all afternoon.", why:"It has two feeling words, and nothing to see or hear."},
       {t:"Peace is the most important thing in life.", why:"It is an abstract statement with no image."},
       {t:"A cat asleep in one square of sun.", ok:true, why:"One thing in one place that a reader can see. The peace is in the picture."},
       {t:"Afternoons can be very relaxing sometimes.", why:"It is general and abstract; there is nothing to picture."}]},
@@ -803,7 +803,7 @@ ICA.addUnit({
       {t:"A sentence that runs on into the next line", ok:true, why:"The reader’s eye jumps to the next line to finish the thought."},
       {t:"A group of lines with a blank line after it", why:"That is a stanza."}]},
     {id:"w1u14-cp06", lesson:"w1u14-l3", level:3, q:"Which line break gives the strongest small surprise?", options:[
-      {t:"He opened the door. / The room was empty.", why:"Two complete sentences; calm, with no surprise."},
+      {t:"He opened the door. / The room was empty.", why:"These are two complete sentences. They are calm, with no surprise."},
       {t:"I have forgiven / no one.", ok:true, why:"The first line sounds generous; the second line reverses it."},
       {t:"The train arrived at / six o’clock on Monday.", why:"It ends on a weak word, *at*, with no effect."},
       {t:"We walked along the river, / talking.", why:"It is a gentle pause, not a surprise."}]},
@@ -941,10 +941,10 @@ ICA.addUnit({
       {t:"Hope is a beautiful thing that never dies.", why:"It is still abstract."},
       {t:"I felt so hopeful that morning.", why:"It names the feeling."},
       {t:"Tomato seeds in an egg carton on the windowsill.", ok:true, why:"Planted seeds show hope without the word."},
-      {t:"Hope and faith are important in difficult times.", why:"Two abstract words, no image."}]},
+      {t:"Hope and faith are important in difficult times.", why:"It has two abstract words and no image."}]},
     {id:"w1u14-q03", lesson:"w1u14-l1", level:2, q:"Which comparison is freshest for a poem about a fish market?", options:[
-      {t:"The ice on the trays was as cold as the North Pole.", why:"A tired comparison from far outside the poem’s world."},
-      {t:"The morning was busy as a beehive.", why:"A cliché that readers have seen many times."},
+      {t:"The ice on the trays was as cold as the North Pole.", why:"It is a tired comparison from far outside the poem’s world."},
+      {t:"The morning was busy as a beehive.", why:"It is a cliché that readers have seen many times."},
       {t:"The sea was blue like the sky.", why:"It is tired and expected."},
       {t:"Scales on the floor shone like spilled coins.", ok:true, why:"It is fresh, exact and from the market’s own world of selling."}]},
     {id:"w1u14-q04", lesson:"w1u14-l1", level:1, q:"What did the Imagist poets of the early 1910s argue for?", options:[
@@ -953,9 +953,9 @@ ICA.addUnit({
       {t:"Explaining every image so readers can’t misunderstand", why:"They let images speak."},
       {t:"Using rare and old-fashioned words", why:"They wanted plain, exact words."}]},
     {id:"w1u14-q05", lesson:"w1u14-l1", level:3, q:"Oluwaseun’s poem about his first winter abroad says: “It was so cold and I felt so alone.” Which revision best follows this lesson?", options:[
-      {t:"“It was so very cold and I felt so very alone.”", why:"More intensifiers, still no image."},
+      {t:"“It was so very cold and I felt so very alone.”", why:"It adds intensifiers but still has no image."},
       {t:"“Winter is a cold and lonely season for everyone far from home.”", why:"It is more general, not more concrete."},
-      {t:"“Loneliness and coldness filled my heart.”", why:"Two abstract words and a cliché."},
+      {t:"“Loneliness and coldness filled my heart.”", why:"It has two abstract words and a cliché."},
       {t:"“I read the one letter in my mailbox with gloves on.”", ok:true, why:"Cold and loneliness both appear in one concrete moment."}]},
     {id:"w1u14-q06", lesson:"w1u14-l1", level:2, q:"Why do many poets cut a final line that explains the image?", options:[
       {t:"Because it takes away the reader’s part of the work", ok:true, why:"Readers feel more when they make the link themselves."},
@@ -965,7 +965,7 @@ ICA.addUnit({
     {id:"w1u14-q07", lesson:"w1u14-l1", level:1, q:"Which statement is a myth about poems?", options:[
       {t:"Poems are often short, so readers read them slowly", why:"That is true."},
       {t:"Poems can be written in a second language", why:"That is true; many poets do."},
-      {t:"Poems must rhyme", ok:true, why:"A myth. Many great poems don’t rhyme, and much of the poetry published in English today doesn’t use regular rhyme."},
+      {t:"Poems must rhyme", ok:true, why:"That is a myth. Many great poems don’t rhyme, and much of the poetry published in English today doesn’t use regular rhyme."},
       {t:"Poets choose line breaks on purpose", why:"That is true."}]},
     /* ---- Lesson 2 ---- */
     {id:"w1u14-q08", lesson:"w1u14-l2", level:1, q:"What is assonance?", options:[
@@ -981,7 +981,7 @@ ICA.addUnit({
     {id:"w1u14-q10", lesson:"w1u14-l2", level:2, q:"Which pair is a **slant rhyme**?", options:[
       {t:"home / room", ok:true, why:"The *m* sounds match but the vowels differ: close, not exact."},
       {t:"cake / lake", why:"This is a full rhyme: the vowel and the *k* sound match."},
-      {t:"blue / true", why:"A full rhyme: both end in the same *oo* sound."},
+      {t:"blue / true", why:"This is a full rhyme: both end in the same *oo* sound."},
       {t:"sing / ring", why:"This is a full rhyme: the vowel and the *ng* sound match."}]},
     {id:"w1u14-q11", lesson:"w1u14-l2", level:2, q:"How many stressed syllables does this line have in natural speech? “The river ran beneath the bridge.”", options:[
       {t:"Two", why:"Say it aloud: RIV, RAN, NEATH and BRIDGE all carry a beat."},
@@ -1020,7 +1020,7 @@ ICA.addUnit({
       {t:"Prose with many line breaks", why:"Line breaks alone don’t make free verse."},
       {t:"Poetry that must not use any repetition or rhyme at all", why:"Free verse often uses repetition, as Whitman does."}]},
     {id:"w1u14-q18", lesson:"w1u14-l3", level:2, q:"Which line ending wastes the break?", options:[
-      {t:"The door was open. / Nobody was home.", why:"A strong end-stopped break."},
+      {t:"The door was open. / Nobody was home.", why:"It is a strong end-stopped break."},
       {t:"I waited for the / bus in the rain.", ok:true, why:"It ends on *the*, a weak word, for no reason."},
       {t:"I never told you / anything.", why:"This is a strong break with a turn."},
       {t:"The snow fell all night, / quietly.", why:"*Quietly* gets its own line, on purpose."}]},
@@ -1051,14 +1051,14 @@ ICA.addUnit({
       {t:"Italian, then English", why:"That is the sonnet."},
       {t:"Arabic, then Persian and Urdu", ok:true, why:"It began in Arabic and grew in Persian, Urdu and many other languages."}]},
     {id:"w1u14-q24", lesson:"w1u14-l4", level:2, q:"In a ghazal with the radif *at night*, which second line follows the pattern of a later couplet, after a first couplet rhyming on *rain* and *train*?", options:[
-      {t:"“and every window holds a small light.”", why:"No radif at the end."},
+      {t:"“and every window holds a small light.”", why:"There is no radif at the end."},
       {t:"“the city counts its coins again at night.”", ok:true, why:"The *-ain* rhyme (*again*) followed by the radif *at night*."},
       {t:"“at night, the city counts its coins.”", why:"The radif must come at the end of the line."},
       {t:"“the city counts its coins all night long.”", why:"It has neither the rhyme nor the exact radif."}]},
     {id:"w1u14-q25", lesson:"w1u14-l4", level:2, q:"What is the rhyme scheme of an English (Shakespearean) sonnet?", options:[
       {t:"abba abba cde cde", why:"That is one pattern of the Italian sonnet."},
       {t:"aa bb cc dd ee ff gg", why:"Seven couplets is not the sonnet pattern."},
-      {t:"abab cdcd efef gg", ok:true, why:"Three quatrains and a final couplet."},
+      {t:"abab cdcd efef gg", ok:true, why:"It has three quatrains and a final couplet."},
       {t:"No set pattern at all", why:"The English sonnet has a set pattern, though modern sonnets often drop it."}]},
     {id:"w1u14-q26", lesson:"w1u14-l4", level:1, q:"What is the volta in a sonnet?", options:[
       {t:"The turn, where the poem changes", ok:true, why:"In an Italian sonnet it falls between the octave and the sestet."},

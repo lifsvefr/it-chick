@@ -560,7 +560,7 @@ ICA.addUnit({
       {t:"Estimates of worker deaths vary widely depending on what is counted.", flag:false, why:"An accurate description of a real measurement dispute."}
     ]},
     {id:"e4u8-l4-x5", type:"match", q:"Match each event to the “first” it is known for.", pairs:[
-      ["Tokyo 1964","First Olympic Games held in Asia","It showcased Japan’s postwar recovery."],
+      ["Tokyo 1964","First Olympic Games held in Asia","It displayed Japan’s postwar recovery."],
       ["South Africa 2010","First FIFA World Cup held in Africa","A milestone for the continent."],
       ["Rio de Janeiro 2016","First Olympic Games held in South America","Brazil also hosted the 2014 World Cup."],
       ["Beijing 2022","First city to have hosted both Summer and Winter Games","Beijing hosted the Summer Games in 2008."],
@@ -634,7 +634,7 @@ ICA.addUnit({
         ["Goldsmith, Horiuchi & Matush, *APSR* (2021)","Do leaders’ visits change foreign opinion?","A small rise in approval lasting up to about three weeks, larger with media coverage"]
       ]},
       "Read these carefully. The first shows that public opinion abroad can constrain governments, a key step in Nye’s argument. But it says little about what *creates* favorable opinion. The second faces [[selection-bias|selection bias]], which the author addresses but cannot remove. The third measures short-term attitudes, not policy.",
-      "Large surveys also show the limits of spending. China has invested heavily in cultural diplomacy. Yet international surveys such as the Pew Research Center’s have found mostly unfavourable views of China in many high-income countries. Surveys in Africa, such as Afrobarometer’s, have found more positive views of China’s influence. Audience and policy matter as much as budget. Scholars disagree about how much these patterns reflect public diplomacy, economic ties or reactions to foreign policy, which is itself an attribution problem."
+      "Large surveys also show the limits of spending. China has invested heavily in cultural diplomacy. Yet international surveys such as the Pew Research Center’s have found mostly unfavorable views of China in many high-income countries. Surveys in Africa, such as Afrobarometer’s, have found more positive views of China’s influence. Audience and policy matter as much as budget. Scholars disagree about how much these patterns reflect public diplomacy, economic ties or reactions to foreign policy, which is itself an attribution problem."
     ]},
     {h:"Comparing cases", body:[
       "Comparison is the standard way to learn about soft power (see {{comparative-method}}). Here are six cases from four regions. Treat the cells as starting hypotheses to check, not settled facts.",
@@ -737,7 +737,7 @@ ICA.addUnit({
       {v:125, tol:0.5, why:"That divides 300 by 240. The part (240) goes on top."},
       {v:60, tol:0.5, why:"That subtracts 240 from 300 and treats the difference as a percentage."}
     ], hint2:"Divide the part by the whole, then multiply by 100."},
-    {id:"e4u8-l5-x8", type:"explain", q:"The lesson’s three studies each answer only part of the question “does public diplomacy work?”. Using the theory of change, explain which link each study tests and what it leaves open.", size:"3–5 sentences", hint:"Place each study somewhere on the chain from activities to outputs, outcomes and impact.", model:"A theory of change runs from activities to outputs, then outcomes (views shift) and impact (cooperation or policy change). Goldsmith and Horiuchi (2012) test the last link. Foreign opinion of US policy had a large effect on troop commitments to Iraq in 2003. But they say little about what creates favorable opinion. Atkinson (2010) tests whether exchanges change people. He finds that they spread liberal values under conditions. But he faces selection bias, which the study addresses but can’t remove. Goldsmith, Horiuchi and Matush (2021) found that leaders’ visits raised approval for about three weeks. That is a short-term outcome, not policy. Each tests one link, not the whole chain.", points:["Describes the chain from outputs to outcomes and impact", "Places Goldsmith and Horiuchi (2012) at the link from opinion to policy, and notes its limit", "Places Atkinson at outcomes and names selection bias", "Places the 2021 study of leaders’ visits at short-term attitudes, not policy", "Concludes that each study tests one link, not the whole chain"]}
+    {id:"e4u8-l5-x8", type:"explain", q:"The lesson’s three studies each answer only part of the question “does public diplomacy work?”. Using the theory of change, explain which link each study tests and what it leaves open.", size:"3–5 sentences", hint:"Place each study somewhere on the chain from activities to outputs, outcomes and impact.", model:"A theory of change runs from activities to outputs, then outcomes (views shift) and impact (cooperation or policy change). Goldsmith and Horiuchi (2012) test the last link. Foreign opinion of US policy had a large effect on troop commitments to Iraq in 2003. But they say little about what creates favorable opinion. Atkinson (2010) tests whether exchanges change people. She finds that they spread liberal values under conditions. But she faces selection bias, which the study addresses but can’t remove. Goldsmith, Horiuchi and Matush (2021) found that leaders’ visits raised approval for about three weeks. That is a short-term outcome, not policy. Each tests one link, not the whole chain.", points:["Describes the chain from outputs to outcomes and impact", "Places Goldsmith and Horiuchi (2012) at the link from opinion to policy, and notes its limit", "Places Atkinson at outcomes and names selection bias", "Places the 2021 study of leaders’ visits at short-term attitudes, not policy", "Concludes that each study tests one link, not the whole chain"]}
    ],
    apply:{
     intro:"Bring the unit together: evaluate, compare and write. Use free public sources.",
@@ -842,7 +842,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Soft power** is the ability to get what you want because others are attracted to you, rather than because you threaten or pay them. Joseph Nye introduced the term in 1990 (see {{joseph-nye}}).",
-      "Think of a school. One student gets her way by threats, another by handing out sweets, and a third because classmates admire her and want to follow. The third has soft power.",
+      "Think of a school. One student gets her way by threats, another by handing out candy, and a third because classmates admire her and want to follow. The third has soft power.",
       "For countries, Nye named three sources: **culture** that others like, **political values** that a country lives up to, and **foreign policies** that others see as legitimate.",
       {key:"Soft power is about shaping what others want, so that you need fewer threats and payments."},
       "It has limits: attraction depends on the audience, governments cannot control most of it, and having attractive films or universities does not guarantee any particular result."
@@ -887,7 +887,7 @@ ICA.addUnit({
       "**Conceptual position.** Sharp power is less a new kind of power than a reclassification of old practices for the age of global media and platforms. It overlaps with research on [[influence-operation|influence operations]], [[information-disorder|information disorder]] and “united front” work, studied in the media unit of this track.",
       "**Measurement.** Evidence is usually case-based: investigative journalism, leaked documents, court cases and platform takedown reports. Generalizing from these to “a country’s sharp power” is risky; be clear about which incidents you rely on.",
       "**Normative stakes.** The term was coined by a democracy-promotion organization funded largely by the US Congress. That does not make it wrong, but it is part of the context a careful writer notes, as one would for terms coined by any government-linked body.",
-      "**Seminar test.** Can the same activity be soft power to one audience and sharp power to another? For example, sponsored content that is labeled in one country and unlabelled in another. Method and transparency, not the funder alone, decide the classification."
+      "**Seminar test.** Can the same activity be soft power to one audience and sharp power to another? For example, sponsored content that is labeled in one country and unlabeled in another. Method and transparency, not the funder alone, decide the classification."
      ]
     },
     related:["soft-power-theory","international-broadcasting","confucius-institutes","joseph-nye"],
@@ -980,7 +980,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Cultural diplomacy** is a government’s effort to make its culture known abroad: art exhibitions, music tours, film festivals, food events and language classes. **Exchange** moves people: students, scholars, artists and young professionals.",
-      "Many countries run **cultural institutes** abroad: the Alliance Française (France, 1883), the British Council, the Goethe-Institut (Germany, 1951), the Japan Foundation (1972), the Instituto Cervantes (Spain, 1991), Korean Cultural Centres and China’s Confucius Institutes (from 2004).",
+      "Many countries run **cultural institutes** abroad: the Alliance Française (France, 1883), the British Council, the Goethe-Institut (Germany, 1951), the Japan Foundation (1972), the Instituto Cervantes (Spain, 1991), Korean Cultural Centers and China’s Confucius Institutes (from 2004).",
       {key:"Cultural diplomacy and exchange work slowly: years or decades, not news cycles."}
      ],
      builder:[
@@ -1449,7 +1449,7 @@ ICA.addUnit({
      {t:"They had no effect at all", why:"They found a small effect that lasted up to about three weeks."},
      {t:"They raised approval of the visitor by about 20 points", why:"The effect was much smaller."},
      {t:"They always reduced approval", why:"Approval rose on average."}]},
-   {id:"e4u8-q40", lesson:"e4u8-l5", level:3, q:"Kenji notes that surveys find mostly unfavourable views of China in many high-income countries but more positive views of China’s influence in parts of Africa. What is the most careful conclusion?", options:[
+   {id:"e4u8-q40", lesson:"e4u8-l5", level:3, q:"Kenji notes that surveys find mostly unfavorable views of China in many high-income countries but more positive views of China’s influence in parts of Africa. What is the most careful conclusion?", options:[
      {t:"Audience matters, and several causes need separating", ok:true, why:"Right. Economic ties, foreign policy and public diplomacy may all play a part. This is the attribution problem applied to real survey patterns."},
      {t:"China’s public diplomacy works in Africa and fails elsewhere", why:"That jumps to one cause; other factors may explain the pattern."},
      {t:"The surveys must be wrong", why:"Different patterns across regions are plausible and well documented."},

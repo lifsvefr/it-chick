@@ -38,7 +38,7 @@ ICA.addUnit({
       ]},
       "This first unit gives you the basic map: what happens when people communicate, and why the same words can work in one place and fail in another. Later units build on it, one skill at a time."
     ]},
-    {h:"The Speaking Lab in two minutes", body:[
+    {h:"How the Speaking Lab works", body:[
       "The **Speaking Lab** is a recorder with a timer and a checklist. Each spoken task in a lesson has a link to it. Here is how it works:",
       {ol:[
         "Tap the Speaking Lab link in the lesson. The lab opens with the task, how long to speak, a timer and a **self-check** list, also called a [[speaking-rubric|rubric]].",
@@ -170,7 +170,7 @@ ICA.addUnit({
       {t:"Measuring how confident a speaker sounds", why:"The model has no part for confidence. It names sender, channel, noise and receiver."}]},
     {id:"a1u1-l1-x6", after:10, type:"order", q:"Put this short announcement in the order the lesson recommends.", items:[
       {t:"“Excuse me, everyone.”", why:"First get attention, so people are listening when the main point comes."},
-      {t:"“The bus now leaves at eight, not nine.”", why:"Then the main point, early and in one sentence."},
+      {t:"“The bus now leaves at eight, not nine.”", why:"Then comes the main point, early and in one sentence."},
       {t:"“That’s eight o’clock.”", why:"Then repeat the detail that matters most."},
       {t:"“Any questions?”", why:"End by inviting feedback, so you know the message arrived."}]},
     {id:"a1u1-l1-x7", after:10, type:"spot", q:"Tap the parts of this message that make it harder to receive. Tap only those.", ask:"makes it harder to receive", parts:["Hi, ",{t:"so, um, about the thing,",flag:true,why:"A vague opening delays the main point and gives the listener nothing to hold on to."}," the ",{t:"delivery",flag:false,why:"This is a clear, everyday word."}," is coming ",{t:"Thursday or maybe Friday,",flag:true,why:"Two possible days leave the listener unsure. Give one day, or say when you will confirm."}," ",{t:"please be home",flag:false,why:"This is a clear request."},", ",{t:"per the SLA",flag:true,why:"An unexplained abbreviation is semantic noise for most listeners."},". ",{t:"Can you text me back?",flag:false,why:"Asking for a reply is good: it invites feedback."}]},
@@ -299,7 +299,7 @@ ICA.addUnit({
       {t:"It shows who is speaking and who is listening", why:"In this model both people speak and listen at the same time, so there is no fixed speaker."},
       {t:"It measures how loud the noise is", why:"Noise surrounds the whole picture. The overlap is about shared experience."},
       {t:"It shows that people with the same background never misunderstand each other", why:"A large overlap helps, but vague words and assumptions still cause trouble."}]},
-    {id:"a1u1-l2-x3", after:2, type:"spot", q:"Ana writes to a volunteer: “Thanks for helping. Please come a bit early on Saturday, bring the usual stuff, and park in the lot behind the hall.” Tap the parts that could easily be understood in different ways.", ask:"could be understood in different ways", parts:[{t:"Thanks for helping.",flag:false,why:"A clear thank-you."}," Please come ",{t:"a bit early",flag:true,why:"How early? Five minutes to one person, an hour to another. Give a time."}," ",{t:"on Saturday",flag:false,why:"A clear day."},", bring ",{t:"the usual stuff",flag:true,why:"This depends on a shared memory the volunteer may not have. Name the items."},", and ",{t:"park in the lot behind the hall",flag:false,why:"A specific place."},"."]},
+    {id:"a1u1-l2-x3", after:2, type:"spot", q:"Ana writes to a volunteer: “Thanks for helping. Please come a bit early on Saturday, bring the usual stuff, and park in the lot behind the hall.” Tap the parts that could easily be understood in different ways.", ask:"could be understood in different ways", parts:[{t:"Thanks for helping.",flag:false,why:"This is a clear thank-you."}," Please come ",{t:"a bit early",flag:true,why:"How early? It could mean five minutes to one person and an hour to another. Give a time."}," ",{t:"on Saturday",flag:false,why:"This names one clear day."},", bring ",{t:"the usual stuff",flag:true,why:"This depends on a shared memory the volunteer may not have. Name the items."},", and ",{t:"park in the lot behind the hall",flag:false,why:"This names a specific place."},"."]},
     {id:"a1u1-l2-x4", after:3, type:"mcq", q:"Hana thinks her new coworkers see her as “the one who asks too many questions”, so she stops asking. Which idea from the lesson explains this?", options:[
       {t:"Metaperception: her idea of how others see her", ok:true, why:"Her belief about how others see her changes what she says, whether or not the belief is true."},
       {t:"Semantic noise: words that mean different things to people", why:"Semantic noise is about words that mean different things to different people. Nothing here is about word meaning."},
@@ -445,7 +445,7 @@ ICA.addUnit({
       {t:"“To talk about the after-school club.”", why:"This is a topic, not a purpose. It doesn’t say what parents should know or do."},
       {t:"“To show the parents how much work I put into the club.”", why:"This purpose is about the speaker, not the listeners."},
       {t:"“After I speak, parents will understand everything about the school’s budget, clubs, staff and rules.”", why:"This is far too much for one short talk. A purpose should be reachable."}]},
-    {id:"a1u1-l3-x4", after:2, type:"spot", q:"Tap the weak purpose statements. Tap only those.", ask:"is a weak purpose statement", parts:[{t:"“To talk about saving energy.”",flag:true,why:"A topic only. It doesn’t say what listeners will know, feel or do."}," ",{t:"“After I speak, my roommates will agree to turn off the heater when they go out.”",flag:false,why:"Specific, about the listeners and reachable."}," ",{t:"“To prove I’m the expert on the team.”",flag:true,why:"This is about the speaker’s image, not the listeners."}," ",{t:"“After I speak, new volunteers will know where to find the first-aid kit.”",flag:false,why:"Clear, small and checkable."}]},
+    {id:"a1u1-l3-x4", after:2, type:"spot", q:"Tap the weak purpose statements. Tap only those.", ask:"is a weak purpose statement", parts:[{t:"“To talk about saving energy.”",flag:true,why:"This is only a topic. It doesn’t say what listeners will know, feel or do."}," ",{t:"“After I speak, my roommates will agree to turn off the heater when they go out.”",flag:false,why:"It is specific, about the listeners and reachable."}," ",{t:"“To prove I’m the expert on the team.”",flag:true,why:"This is about the speaker’s image, not the listeners."}," ",{t:"“After I speak, new volunteers will know where to find the first-aid kit.”",flag:false,why:"It is clear, small and checkable."}]},
     {id:"a1u1-l3-x5", after:4, type:"mcq", q:"Sofia’s welcome speech for a new colleague both informs and connects. What does the lesson suggest?", options:[
       {t:"Choose one main purpose and let the other support it", ok:true, why:"Mixed purposes are normal, but one should lead: the thing listeners should remember if they remember only one."},
       {t:"Cut the informing part completely", why:"The facts may help. They just need to support the main purpose."},
@@ -513,12 +513,12 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1** (a model; yours may differ):",
       {list:[
-        "**Who:** about 40 residents, mixed ages, several language backgrounds, neighbors who know each other.",
-        "**What they know:** the old system well; probably nothing yet about the new one.",
-        "**How they feel:** some are annoyed or doubtful because of the last change.",
-        "**Situation:** a weekday evening after work, so people are tired; five minutes."
+        "**Who:** They are about 40 residents of mixed ages and several language backgrounds. They are neighbors who know each other.",
+        "**What they know:** They know the old system well, but probably nothing yet about the new one.",
+        "**How they feel:** Some are annoyed or doubtful because of the last change.",
+        "**Situation:** It is a weekday evening after work, so people are tired. Sione has five minutes."
       ]},
-      "Two changes: (1) Start by recognizing the last change was hard, and say what is easier this time. (2) Use plain words, show the actual bins or a picture, and repeat the three most important rules. He could also offer a printed sheet in the main languages of the building."
+      "Two changes: (1) Start by recognizing that the last change was hard, and say what is easier this time. (2) Use plain words, show the actual bins or a picture, and repeat the three most important rules. He could also offer a printed sheet in the main languages of the building."
     ]},
     {h:"Adjusting while you speak", body:[
       "Audience analysis doesn’t stop when you start talking. Watch and listen for signals:",
@@ -542,10 +542,10 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2** (models):",
       {ol:[
-        "**Knowledge mismatch:** the words are jargon for most parents. Fix: “We check often how each child is doing, and adjust the teaching for each one.”",
-        "**Situation mismatch:** too long for the time and the moment. Fix: give the one thing they need now and offer the history later.",
-        "**Knowledge mismatch the other way:** too basic for an expert, which can feel insulting. Fix: ask what she needs, then talk at her level.",
-        "**Feeling mismatch:** the tone ignores how the group feels. Fix: recognize the loss first, then give practical information."
+        "**Knowledge mismatch.** The words are jargon for most parents. The teacher could say: “We often check how each child is doing, and we adjust the teaching for each one.”",
+        "**Situation mismatch.** The talk is too long for the time and the moment. Ana could give the one thing people need now and offer the history later.",
+        "**Knowledge mismatch the other way.** The explanation is too basic for an expert, which can feel insulting. The clerk could ask what she needs, then talk at her level.",
+        "**Feeling mismatch.** The tone ignores how the group feels. The speaker could recognize the loss first, then give practical information."
       ]}
     ]},
     {h:"Your turn 3: one idea, two audiences", body:[
@@ -577,11 +577,11 @@ ICA.addUnit({
       ["It’s a two-minute slot before a fire drill","What is the situation?","Time and setting often decide your length."],
       ["About 200 first-year students, many from other countries","Who are they?","Size, role and background describe who is there."]]},
     {id:"a1u1-l4-x3", after:2, type:"sort", q:"Sort each speaker’s thought: a useful adjustment, or a risky stereotype?", buckets:["Useful adjustment","Risky stereotype"], items:[
-      {t:"“Some listeners are new to English, so I’ll avoid idioms and check understanding.”", b:0, why:"A small, checkable change that helps everyone."},
+      {t:"“Some listeners are new to English, so I’ll avoid idioms and check understanding.”", b:0, why:"It is a small, checkable change that helps everyone."},
       {t:"“Teenagers won’t care about anything serious.”", b:1, why:"It decides what a whole group feels. Many teenagers care a lot."},
-      {t:"“This is a medical audience, so I can probably use some technical terms. I’ll check.”", b:0, why:"A reasonable guess that stays open to being wrong."},
-      {t:"“Women in the room won’t be interested in the budget.”", b:1, why:"A claim about a whole group’s interests. It is false and insulting."},
-      {t:"“It’s late in the day, so I’ll keep it short and lively.”", b:0, why:"An adjustment to the situation, not to a group label."}]},
+      {t:"“This is a medical audience, so I can probably use some technical terms. I’ll check.”", b:0, why:"It is a reasonable guess that stays open to being wrong."},
+      {t:"“Women in the room won’t be interested in the budget.”", b:1, why:"It makes a claim about a whole group’s interests, and the claim is false and insulting."},
+      {t:"“It’s late in the day, so I’ll keep it short and lively.”", b:0, why:"It adjusts to the situation, not to a group label."}]},
     {id:"a1u1-l4-x4", after:2, type:"mcq", q:"What does “Prepare for the group. Respond to the people.” mean?", options:[
       {t:"Prepare with group facts, then adjust to the real listeners", ok:true, why:"Group facts help you prepare, but the people in front of you may be different, so you keep watching and adjusting."},
       {t:"Treat every listener exactly as people in their group usually behave", why:"That turns a group fact into a stereotype about each person."},
@@ -592,10 +592,10 @@ ICA.addUnit({
       {t:"Speak faster so you can finish the talk on time", why:"Speeding up makes it harder for listeners who are already lost."},
       {t:"Repeat the same sentence more loudly", why:"Volume fixes physical noise, not a confusing explanation."},
       {t:"Decide they aren’t interested and stop", why:"Puzzled looks usually mean confusion, not lack of interest. Check before deciding."}]},
-    {id:"a1u1-l4-x6", after:6, type:"spot", q:"A speaker opens a talk for new parents at a daycare. Tap the parts that don’t fit this audience.", ask:"is a poor fit for this audience", parts:[{t:"“Welcome, and thank you for coming after work.",flag:false,why:"A warm opening that recognizes their situation."}," ",{t:"Our EYFS-aligned KPIs drive our pedagogical outcomes.",flag:true,why:"Jargon and abbreviations most new parents won’t share."}," ",{t:"Tonight I’ll explain three things: drop-off, meals and what to do if your child is sick.",flag:false,why:"Clear, useful and organized for this audience."}," ",{t:"As you all surely know, the 1990s policy reforms changed everything.”",flag:true,why:"It assumes knowledge they probably don’t have, and it isn’t what they came for."}]},
+    {id:"a1u1-l4-x6", after:6, type:"spot", q:"A speaker opens a talk for new parents at a daycare. Tap the parts that don’t fit this audience.", ask:"is a poor fit for this audience", parts:[{t:"“Welcome, and thank you for coming after work.",flag:false,why:"This is a warm opening that recognizes their situation."}," ",{t:"Our EYFS-aligned KPIs drive our pedagogical outcomes.",flag:true,why:"It uses jargon and abbreviations that most new parents won’t know."}," ",{t:"Tonight I’ll explain three things: drop-off, meals and what to do if your child is sick.",flag:false,why:"This is clear, useful and organized for this audience."}," ",{t:"As you all surely know, the 1990s policy reforms changed everything.”",flag:true,why:"It assumes knowledge they probably don’t have, and it isn’t what they came for."}]},
     {id:"a1u1-l4-x7", after:7, type:"mcq", q:"An IT technician asks a store clerk about a phone plan. The clerk starts: “Data is the internet part of your phone.” What kind of mismatch is this?", options:[
       {t:"The explanation is too basic for what the listener already knows", ok:true, why:"Starting far below the listener’s level wastes time and can feel insulting."},
-      {t:"The explanation is too technical for a customer to follow", why:"It’s the opposite: very basic, for an expert."},
+      {t:"The explanation is too technical for a customer to follow", why:"It’s the opposite: the explanation is very basic, and the listener is an expert."},
       {t:"The tone ignores the listener’s feelings", why:"Nothing suggests she is upset. The issue is her level of knowledge."},
       {t:"The setting is too noisy", why:"Nothing in the scene suggests noise. The problem is the content level."}]}
    ],
@@ -659,15 +659,15 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1** (models; other choices can work with a good reason):",
       {ol:[
-        "A short text or chat message: simple, routine, not urgent.",
-        "In person, or a video call if you are far apart: bad news and strong feelings need tone, care and room to respond.",
-        "A call to agree, then a written summary: you need to discuss it, and you need a record.",
-        "A voice or text message: she can listen when she wakes up.",
-        "A meeting (in person or video) with time for questions, then a written copy of the new patterns."
+        "A short text or chat message. The news is simple, routine and not urgent.",
+        "In person, or a video call if you are far apart. Bad news and strong feelings need tone, care and room to respond.",
+        "A call to agree, then a written summary. You need to discuss it, and you need a record.",
+        "A voice or text message. She can listen when she wakes up.",
+        "A meeting (in person or on video) with time for questions. Then send everyone a written copy of the new patterns."
       ]}
     ]},
     {h:"Speaking well on each channel", body:[
-      {table:[["Channel","Habits that help"],["Phone","Say who you are and why you’re calling in the first sentence. Pause more, because the listener can’t see you. Repeat numbers."],["Video call","Look at the camera when you make a key point. Put the light in front of you. Say who you are talking to by name, because eye contact doesn’t show who you mean."],["Voice message","Keep it under a minute. Who, why, detail, action, repeat. Say numbers slowly."],["Stage or front of a room","Slow down and speak to the back row. Use pauses. Signal the structure: “First… Second…”"]]},
+      {table:[["Channel","Habits that help"],["Phone","Say who you are and why you’re calling in the first sentence. Pause more, because the listener can’t see you. Repeat numbers."],["Video call","Look at the camera when you make a key point. Put the light in front of you. Say who you are talking to by name, because eye contact doesn’t show who you mean."],["Voice message","Keep it under a minute. Use the pattern who, why, detail, action, repeat. Say numbers slowly."],["Stage or front of a room","Slow down and speak to the back row. Use pauses. Signal the structure: “First… Second…”"]]},
       "Video calls are covered in more depth in Unit 3 (microphones and headsets) and Unit 5 (camera, framing and light) of this track."
     ]},
     {h:"A voice message that works", body:[
@@ -695,7 +695,7 @@ ICA.addUnit({
       "It takes about 30 seconds. Listen to your take. Could the listener act on it after hearing it once, in a noisy place? If not, what would you move to the beginning?"
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Giving bad news by text because it feels easier","Use the richest channel you can, then follow up in writing if needed."],["Long voice messages that start with “So, um…”","Who, why, detail, action, repeat: under a minute."],["Using only a call for something people must remember","Add a short written summary after the call."],["Talking to the screen on video, not the camera, at key moments","Look at the camera when you make your main point."]]}
+      {table:[["Mistake","Better"],["Giving bad news by text because it feels easier","Use the richest channel you can, then follow up in writing if needed."],["Long voice messages that start with “So, um…”","Use who, why, detail, action, repeat, and keep it under a minute."],["Using only a call for something people must remember","Add a short written summary after the call."],["Talking to the screen on video, not the camera, at key moments","Look at the camera when you make your main point."]]}
     ]},
     {h:"Key words", body:[
       {terms:["comm-channel","media-richness"]}
@@ -709,43 +709,43 @@ ICA.addUnit({
       {t:"A recorded video for a team in other time zones", b:1, why:"People watch it when they can."},
       {t:"A talk to a group in a room", b:0, why:"The speaker and the audience are there at the same moment."}]},
     {id:"a1u1-l5-x2", after:1, type:"order", q:"Order these channels from richest (most cues, fastest feedback) to leanest.", items:[
-      {t:"Face to face", why:"Voice, face, body and instant feedback: the richest."},
-      {t:"Video call", why:"Voice and face, but fewer body cues and some delay."},
-      {t:"Phone call", why:"Voice and fast feedback, but no face."},
-      {t:"Voice message", why:"Voice only, and no feedback until later."},
-      {t:"Text message", why:"Words only, no voice, and slow feedback: the leanest of these."}]},
+      {t:"Face to face", why:"It carries voice, face and body, and feedback is instant, so it is the richest."},
+      {t:"Video call", why:"It carries voice and face, but fewer body cues, and there can be some delay."},
+      {t:"Phone call", why:"It carries the voice and gives fast feedback, but the listener can’t see your face."},
+      {t:"Voice message", why:"It carries the voice only, and there is no feedback until later."},
+      {t:"Text message", why:"It carries words only, with no voice and slow feedback, so it is the leanest of these."}]},
     {id:"a1u1-l5-x3", after:1, type:"mcq", q:"According to media richness theory, which message most needs a rich channel?", options:[
       {t:"Telling a team member that his role is being cut", ok:true, why:"Bad news with strong feelings needs tone, care and room for questions."},
       {t:"Sharing the video link for next Monday’s team meeting", why:"A simple routine message works well on a lean channel."},
-      {t:"Confirming that a parcel arrived", why:"Simple and clear. A short text is enough."},
-      {t:"Sending the agenda before a meeting", why:"Routine information that people may want to keep. Written is fine."}]},
+      {t:"Confirming that a package arrived", why:"This is simple and clear, so a short text is enough."},
+      {t:"Sending the agenda before a meeting", why:"This is routine information that people may want to keep, so writing is fine."}]},
     {id:"a1u1-l5-x4", after:4, type:"match", q:"Match each situation to a good channel choice.", pairs:[
-      ["A tricky disagreement with a colleague","Talk in person or on video","Complex and emotional: you need tone and quick replies."],
-      ["The new opening hours of a shop","A short written notice","Simple, and people may want to check it later."],
+      ["A tricky disagreement with a colleague","Talk in person or on video","It is complex and emotional, so you need tone and quick replies."],
+      ["The new opening hours of a store","A short written notice","It is simple, and people may want to check it later."],
       ["Agreeing on a price with a supplier","A call, then a written summary","You need discussion and a record."],
-      ["A reminder for a friend who is asleep in another time zone","A voice or text message","Asynchronous: she can listen when she wakes up."]]},
+      ["A reminder for a friend who is asleep in another time zone","A voice or text message","An asynchronous message lets her listen when she wakes up."]]},
     {id:"a1u1-l5-x5", after:6, type:"mcq", q:"On a video call with six people, why should you say someone’s name before asking them a question?", options:[
       {t:"Eye contact on video doesn’t show who you are looking at", ok:true, why:"Everyone sees you looking at the camera or the screen, so only a name makes it clear who should answer."},
       {t:"It sounds more formal and polite on a video call", why:"It isn’t about formality. It’s about making clear who should speak."},
-      {t:"Video calls don’t transmit voices well", why:"Voices come through. The issue is that gaze can’t pick one person."},
+      {t:"Video calls don’t transmit voices well", why:"Voices come through. The issue is that your eyes can’t show which person you mean."},
       {t:"It stops background noise", why:"A name doesn’t affect noise. It makes the turn clear."}]},
     {id:"a1u1-l5-x6", after:7, type:"order", q:"Put the parts of a clear voice message in order.", items:[
       {t:"Who: “Hi, it’s Rafael.”", why:"The listener needs to know who is calling first."},
-      {t:"Why: “I’m calling about Saturday’s picnic.”", why:"Then the reason, so they know what to listen for."},
+      {t:"Why: “I’m calling about Saturday’s picnic.”", why:"Then comes the reason, so they know what to listen for."},
       {t:"Detail: “We’re moving it to Sunday at eleven.”", why:"The exact information comes next."},
-      {t:"Action: “Can you text me by Friday?”", why:"Then one clear request."},
+      {t:"Action: “Can you text me by Friday?”", why:"Then comes one clear request."},
       {t:"Repeat: “Again: Sunday at eleven.”", why:"Finish by repeating the key detail, because voice messages can’t be interrupted for questions."}]},
-    {id:"a1u1-l5-x7", after:7, type:"spot", q:"Tap the problems in this voice message.", ask:"is a problem", parts:[{t:"“Hi, it’s Dana from the clinic.",flag:false,why:"Clear: who is calling comes first."}," ",{t:"So, um, there’s a thing we need to sort out, about, well, you’ll see.",flag:true,why:"A vague opening: the listener still doesn’t know why she called."}," ",{t:"Your test results are ready.",flag:false,why:"The main point, stated clearly."}," ",{t:"Call us back sometime.",flag:true,why:"No number and no time frame. The listener doesn’t know when or where to call."}," ",{t:"Thanks, bye.”",flag:false,why:"A normal, polite ending."}]},
+    {id:"a1u1-l5-x7", after:7, type:"spot", q:"Tap the problems in this voice message.", ask:"is a problem", parts:[{t:"“Hi, it’s Dana from the clinic.",flag:false,why:"This is clear: who is calling comes first."}," ",{t:"So, um, there’s a thing we need to sort out, about, well, you’ll see.",flag:true,why:"This is a vague opening. The listener still doesn’t know why she called."}," ",{t:"Your test results are ready.",flag:false,why:"This is the main point, stated clearly."}," ",{t:"Call us back sometime.",flag:true,why:"There is no number and no time frame, so the listener doesn’t know when or where to call."}," ",{t:"Thanks, bye.”",flag:false,why:"This is a normal, polite ending."}]},
     {id:"a1u1-l5-x8", after:6, type:"mcq", q:"You are speaking to 80 people in a hall. Which habit from the lesson helps most?", options:[
       {t:"Slow down, pause and signal the structure (“First… Second…”)", ok:true, why:"Big rooms need a slower pace and clear signposts, because listeners can’t stop you to ask."},
-      {t:"Speak at your normal conversation speed so you sound natural and relaxed", why:"In a large room, sound carries less clearly and listeners can’t interrupt, so slower helps."},
+      {t:"Speak at your normal conversation speed so you sound natural and relaxed", why:"In a large room, sound carries less clearly and listeners can’t interrupt, so a slower pace helps."},
       {t:"Look down at your notes to avoid distractions", why:"Looking up helps the room hear and follow you."},
       {t:"Skip the structure and let the talk flow", why:"Listeners in a big room rely on signposts to follow."}]}
    ],
    apply:{intro:"Choose a channel on purpose for one real message this week. You can come back later to finish your notes.", tasks:[
      {t:"Choose, then use, the right channel", how:[
        "Pick a real message you need to send: a change of plan, a request, some news.",
-       "Ask the five questions: urgent? complex? emotional? needs a record? where and when is the listener?",
+       "Ask the five questions. Is it urgent? Is it complex? Is it emotional? Does it need a record? Where and when is the listener?",
        "Choose the channel (or two channels) and send the message.",
        "If you leave a voice message, use who, why, detail, action, repeat."],
       write:"The message (no names)… · My channel and why… · How it went… · What I’d do differently…"},
@@ -771,7 +771,7 @@ ICA.addUnit({
       {lead:"You probably speak differently to your best friend, your doctor and a room of strangers. That is not being fake. It is being skillful."},
       "[[speech-register|Register]] is the level and style of language you choose for a situation: more formal, more casual or somewhere in between. Linguists use the word for the way language changes with its use. A text to a friend, a job interview and a speech at a funeral each have their own register.",
       "In the early 1960s, in a short book called *The Five Clocks*, the linguist Martin Joos described five styles of English. From most to least formal, they are:",
-      {list:["**Frozen:** fixed words, such as a wedding vow or a pledge","**Formal:** a speech or an official meeting","**Consultative:** everyday talk with someone you don’t know well, such as a store clerk","**Casual:** friends","**Intimate:** family and partners"]},
+      {list:["**Frozen:** fixed words that don’t change, such as a wedding vow or a pledge","**Formal:** the style of a speech or an official meeting","**Consultative:** everyday talk with someone you don’t know well, such as a store clerk","**Casual:** talk between friends","**Intimate:** talk within a family or between partners"]},
       "Many teachers still use these labels. You don’t need to learn them. The main idea is that register is a **scale**, not two boxes."
     ]},
     {h:"What changes along the scale", body:[
@@ -783,11 +783,11 @@ ICA.addUnit({
       "Four things usually decide where on the scale you should be:",
       {list:[
         "**Relationship:** how well you know the person, and whether one of you has more power (a manager, a client, a teacher).",
-        "**Setting:** a kitchen, an office, a courtroom, a wedding.",
+        "**Setting:** where you are, such as a kitchen, an office, a courtroom or a wedding.",
         "**Topic:** a serious topic (a death, a complaint, a diagnosis) pushes toward more care, even with friends.",
         "**Channel:** a group chat is usually more casual than a recorded video for customers."
       ]},
-      "Register also differs between workplaces and cultures. In many tech start-ups everyone uses first names, including the boss. In many hospitals, law firms and some countries’ offices, titles are expected. When you are new, listen first, notice how people address each other and copy the level of the people around you. If unsure, start a little more formal. It is easier to relax than to recover from being too casual.",
+      "Register also differs between workplaces and cultures. In many tech start-ups everyone uses first names, including the boss. In many hospitals, law firms and some countries’ offices, titles are expected. When you are new, listen first, notice how people address each other and copy the level of the people around you. If you are unsure, start a little more formal. It is easier to relax than to recover from being too casual.",
       {h:"Your turn 1"},
       "Order these five requests in your notes from most casual (1) to most formal (5).",
       {list:[
@@ -819,7 +819,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2** (models; yours will be different):",
       {ol:[
-        "“Hello, I’m sorry your order is late. It should arrive by Thursday. I’ll send you the tracking number today.” (polite, clear, and it fixes the vague “whenever”)",
+        "“Hello, I’m sorry your order is late. It should arrive by Thursday. I’ll send you the tracking number today.” (This is polite and clear, and it fixes the vague “whenever”.)",
         "“Hey, I can’t make lunch on Sunday, sorry! Can we do next week?”",
         "“Hi, I’m Elena. Where would you like me to put my things?”"
       ]}
@@ -841,7 +841,7 @@ ICA.addUnit({
       "Each version takes about 20 seconds. The manager version also offers a plan for the work. The task didn’t ask for that, but it often helps a request succeed. Listen to your two versions. Can you hear the difference without the words? A slower pace and fuller forms usually signal more formality."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Thinking formal English is always “better” English","Choose the register that fits. Too formal can sound cold or sarcastic."],["Using the same register everywhere","Listen to how people around you talk, and match their level."],["Treating code-switching as confusion","It is a skill. Switch when it helps people understand you."],["Too casual with someone new who has more power","Start a little formal; relax when they do."]]}
+      {table:[["Mistake","Better"],["Thinking formal English is always “better” English","Choose the register that fits. Too formal can sound cold or sarcastic."],["Using the same register everywhere","Listen to how people around you talk, and match their level."],["Treating code-switching as confusion","It is a skill. Switch when it helps people understand you."],["Being too casual with someone new who has more power","Start a little formal, and relax when they do."]]}
     ]},
     {h:"Key words", body:[
       {terms:["speech-register","code-switching","intelligibility"]}
@@ -870,9 +870,9 @@ ICA.addUnit({
       {t:"Use first names with everyone from day one, because it seems friendly and modern", why:"In some workplaces this sounds disrespectful, especially with senior people."},
       {t:"Use full titles with everyone forever", why:"In many workplaces this sounds distant. Match the people around you."},
       {t:"Avoid using names at all", why:"Names help conversation. Find out what is usual instead."}]},
-    {id:"a1u1-l6-x5", after:4, type:"spot", q:"Elena is writing to a hotel about a booking problem. Tap the parts that are in the wrong register.", ask:"is in the wrong register", parts:[{t:"“Dear Reservations Team,",flag:false,why:"A suitable formal greeting."}," ",{t:"my booking is totally messed up lol.",flag:true,why:"Too casual for a complaint to a business: “lol” and “totally messed up” weaken it."}," ",{t:"I booked a double room for May 12–14, but my confirmation shows a single room.",flag:false,why:"Clear and specific, in a fitting register."}," ",{t:"Fix it ASAP, k?",flag:true,why:"A direct command with a casual tag sounds rude to a stranger."}," ",{t:"Thank you for your help.”",flag:false,why:"A polite ending that fits."}]},
+    {id:"a1u1-l6-x5", after:4, type:"spot", q:"Elena is writing to a hotel about a booking problem. Tap the parts that are in the wrong register.", ask:"is in the wrong register", parts:[{t:"“Dear Reservations Team,",flag:false,why:"This is a suitable formal greeting."}," ",{t:"my booking is totally messed up lol.",flag:true,why:"This is too casual for a complaint to a business: “lol” and “totally messed up” weaken it."}," ",{t:"I booked a double room for May 12–14, but my confirmation shows a single room.",flag:false,why:"This is clear and specific, in a fitting register."}," ",{t:"Fix it ASAP, k?",flag:true,why:"A direct command with a casual tag sounds rude to a stranger."}," ",{t:"Thank you for your help.”",flag:false,why:"This is a polite ending that fits."}]},
     {id:"a1u1-l6-x6", after:4, type:"mcq", q:"Mariam texts her best friend: “I would be most interested to learn the outcome of your interview.” What is the likely effect?", options:[
-      {t:"It may sound cold, distant or even like a joke", ok:true, why:"Too formal for a close friend can sound strange or sarcastic."},
+      {t:"It may sound cold, distant or even like a joke", ok:true, why:"Language this formal can sound strange or sarcastic to a close friend."},
       {t:"It shows good English, so it is the best choice for any message", why:"Good English fits its situation. This is too formal for a best friend."},
       {t:"It is the normal register for friends", why:"Friends usually use casual language with each other."},
       {t:"It will make the friend feel closer", why:"Formal language usually creates distance, not closeness."}]},
@@ -921,7 +921,7 @@ ICA.addUnit({
         "**Body:** face, eyes, gestures, posture, distance and touch."
       ]},
       "[[nonverbal-communication|Nonverbal communication]] usually means everything except the words, so it includes voice. In this lesson we treat voice separately, because the Speaking Lab records sound only, and because you can practice it on any phone.",
-      {ex:"Sofia’s colleague asks, “How was the meeting with the new client?” She answers, “Fine.”\n\nSaid quickly, with a rising tone and a smile: it went well.\nSaid slowly, flat and low, after a pause, looking away: it didn’t.\nSaid with a laugh and an eye roll: something funny or strange happened.", label:"Worked example: one word, three messages"},
+      {ex:"Sofia’s colleague asks, “How was the meeting with the new client?” She answers, “Fine.”\n\nSaid quickly, with a rising tone and a smile, it means the meeting went well.\nSaid slowly, flat and low, after a pause and while looking away, it means the meeting didn’t go well.\nSaid with a laugh and an eye roll, it means something funny or strange happened.", label:"Worked example: one word, three messages"},
       "The words are identical. The voice and body change the meaning completely."
     ]},
     {h:"The 7–38–55 myth", body:[
@@ -967,9 +967,9 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2** (models):",
       {ol:[
-        "The visitor will probably feel unwelcome. Fix: look up, smile and pause the typing for a moment while greeting them.",
-        "Staff will probably believe the door is not open. Fix: put the phone away and set a clear time: “Come by any afternoon. I mean it.”",
-        "Listeners won’t notice it is important. Fix: pause before the point, slow down, and stress the key words."
+        "The visitor will probably feel unwelcome. To fix it, she can look up, smile and stop typing for a moment while she greets them.",
+        "Staff will probably believe the door is not open. To fix it, he can put the phone away and give a clear time: “Come by any afternoon. I mean it.”",
+        "Listeners won’t notice it is important. To fix it, the speaker can pause before the point, slow down and stress the key words."
       ]}
     ]},
     {h:"Your turn 3: make your voice match", body:[
@@ -1020,10 +1020,10 @@ ICA.addUnit({
       {t:"Use more formal words to sound serious", why:"Formality doesn’t fix a flat voice. It may sound colder."},
       {t:"Avoid giving praise today and wait until you feel more energetic tomorrow", why:"The praise is useful now. Name the gap instead."}]},
     {id:"a1u1-l7-x6", after:5, type:"mcq", q:"Someone avoids eye contact while answering your question. What does the lesson suggest you conclude?", options:[
-      {t:"Nothing certain: it could mean many things, so ask if needed", ok:true, why:"Single signals are clues, not proof. Avoiding eye contact can be shyness, respect, thinking or culture."},
+      {t:"Nothing certain: it could mean many things, so ask if needed", ok:true, why:"Single signals are clues, not proof. Avoiding eye contact can come from shyness, respect, thinking or culture."},
       {t:"They are probably lying, since people who lie avoid eye contact", why:"Research on spotting lies from body signals finds people do only a little better than chance."},
       {t:"They are bored", why:"Boredom is one possibility among many."},
-      {t:"They disagree with you", why:"Possible, but you can’t tell from one signal."}]},
+      {t:"They disagree with you", why:"It is possible, but you can’t tell from one signal."}]},
     {id:"a1u1-l7-x7", after:5, type:"spot", q:"Tap the mixed messages: words and voice or body that clash.", ask:"is a mixed message", parts:[{t:"“Welcome!” said with a wide smile and open arms.",flag:false,why:"Words and body agree."}," ",{t:"“I’m all ears,” said while typing an email.",flag:true,why:"The words promise attention; the action shows it is elsewhere."}," ",{t:"“Take your time,” said with a loud sigh.",flag:true,why:"The sigh suggests impatience, the opposite of the words."}," ",{t:"“I’m so sorry,” said softly, with a pause.",flag:false,why:"The soft voice and pause support the words."}]},
     {id:"a1u1-l7-x8", after:8, type:"mcq", q:"In Part 1 of Your turn 3, what changes the meaning of “That’s a great idea” most clearly?", options:[
       {t:"Pitch, speed and pauses", ok:true, why:"Changing the melody and timing of the voice changes the meaning, even with identical words."},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Listen for the three layers in real talk this week. You can come back later to finish your notes. Describe people by role, not by name.", tasks:[
      {t:"Catch one mixed message", how:[
-       "Over a day or two, notice one moment when someone’s words and voice or body didn’t match: on TV, at work, at home, or your own.",
+       "Over a day or two, notice one moment when someone’s words and voice or body didn’t match: on TV, at work, at home, or in your own speech.",
        "Write the words, what the voice or body did, and what you believed."],
       write:"Words… · Voice or body… · What I believed… · What I might ask…"},
      {t:"Align once on purpose", how:[
@@ -1113,7 +1113,7 @@ ICA.addUnit({
       "English is now used as a shared language by people with many first languages, and speakers often adjust to each other to make talk easier ({{we-accommodation-theory}}). Some simple habits:",
       {list:[
         "**Slow down a little and pause between ideas.** Don’t speak louder: volume doesn’t help understanding.",
-        "**One idea per sentence.** Put the main point first.",
+        "**Use one idea per sentence.** Put the main point first.",
         "**Say numbers and names twice**, or write them in the chat.",
         "**Avoid sarcasm and jokes that depend on word play.** They are easy to misread.",
         "**Paraphrase and check**: “So we agree the deadline is the 20th, correct?”",
@@ -1128,9 +1128,9 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answer to Your turn 2** (a model):",
       {list:[
-        "**Motivation:** Tomasz sees relationship talk as a waste of time, so he doesn’t want to take part. Change: treat the first ten minutes as part of the work. Trust is built there.",
-        "**Knowledge:** he doesn’t know the local norms for feedback and meetings. Change: watch how respected colleagues disagree, or ask a friendly colleague how feedback is usually given.",
-        "**Skill:** he says “three mistakes” bluntly in public. Change: start with what works, ask questions, and give detailed criticism in private if that is the norm here."
+        "**Motivation:** Tomasz sees relationship talk as a waste of time, so he doesn’t want to take part. He could treat the first ten minutes as part of the work, because trust is built there.",
+        "**Knowledge:** He doesn’t know the local norms for feedback and meetings. He could watch how respected colleagues disagree, or ask a friendly colleague how feedback is usually given.",
+        "**Skill:** He says “three mistakes” bluntly in public. He could start with what works, ask questions, and give detailed criticism in private if that is the norm here."
       ]},
       "His plan may even be correct. The problem was appropriateness, not effectiveness."
     ]},
@@ -1167,9 +1167,9 @@ ICA.addUnit({
       {t:"It was disproved and has no use", why:"It can still prompt useful questions; it just shouldn’t be used to label people."},
       {t:"It applies to every person from a given country", why:"People differ inside every culture. Patterns are tendencies, not rules."}]},
     {id:"a1u1-l8-x4", after:3, type:"sort", q:"Sort these statements: a careful generalization, or a stereotype?", buckets:["Careful generalization","Stereotype"], items:[
-      {t:"“In many workplaces there, people tend to give feedback in private.”", b:0, why:"A tendency, with “many” and “tend to”."},
+      {t:"“In many workplaces there, people tend to give feedback in private.”", b:0, why:"It describes a tendency, with “many” and “tend to”."},
       {t:"“They never say what they really mean.”", b:1, why:"“Never” turns a pattern into a rule about every person."},
-      {t:"“Some teams I’ve worked with prefer to discuss problems one to one. I’ll ask what this team prefers.”", b:0, why:"A pattern used as a question to check."},
+      {t:"“Some teams I’ve worked with prefer to discuss problems one to one. I’ll ask what this team prefers.”", b:0, why:"It uses a pattern as a question to check."},
       {t:"“People from that country are rude.”", b:1, why:"It judges a whole group with a negative label."},
       {t:"“My habit of filling silences is cultural too.”", b:0, why:"It recognizes that your own norms are cultural, not neutral."}]},
     {id:"a1u1-l8-x5", after:4, type:"mcq", q:"In the worked example, why did Ethan get more concerns in the second meeting?", options:[
@@ -1177,7 +1177,7 @@ ICA.addUnit({
       {t:"He learned a theory about each person’s country", why:"He didn’t need country theories. He changed the meeting so more people could take part."},
       {t:"He spoke louder", why:"Volume wasn’t the issue. Silence didn’t mean agreement."},
       {t:"He asked “Any concerns?” more times", why:"Repeating the same open question still favors people who like to speak up in groups."}]},
-    {id:"a1u1-l8-x6", after:6, type:"spot", q:"A manager is briefing an international team. Tap the parts that are likely to confuse listeners who learned a different variety of English.", ask:"is likely to confuse", parts:[{t:"“The launch date is March 3.",flag:false,why:"A clear fact."}," ",{t:"We’re in the home stretch, so let’s knock it out of the park.",flag:true,why:"Two sports idioms that many listeners won’t share."}," ",{t:"Please send your final files by Friday at noon, Toronto time.",flag:false,why:"Clear, with the time zone given."}," ",{t:"If anything’s unclear, just holler.”",flag:true,why:"Regional slang for “contact me”. Plain words are safer."}]},
+    {id:"a1u1-l8-x6", after:6, type:"spot", q:"A manager is briefing an international team. Tap the parts that are likely to confuse listeners who learned a different variety of English.", ask:"is likely to confuse", parts:[{t:"“The launch date is March 3.",flag:false,why:"This is a clear fact."}," ",{t:"We’re in the home stretch, so let’s knock it out of the park.",flag:true,why:"These are two sports idioms that many listeners won’t know."}," ",{t:"Please send your final files by Friday at noon, Toronto time.",flag:false,why:"This is clear, and it gives the time zone."}," ",{t:"If anything’s unclear, just holler.”",flag:true,why:"This is regional slang for “contact me”. Plain words are safer."}]},
     {id:"a1u1-l8-x7", after:7, type:"mcq", q:"A listener on a call says, “Sorry, I didn’t catch that.” What is the best response?", options:[
       {t:"Say it again more slowly, in different, simpler words", ok:true, why:"Rephrasing and a slower pace help. The same words again may fail the same way."},
       {t:"Repeat exactly the same sentence, but louder and with more emphasis", why:"Volume doesn’t fix unfamiliar words or a fast pace."},
@@ -1247,12 +1247,12 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.** There are six problems:",
       {ol:[
-        "“Readers love it… some really nice emails”: **honesty** (cherry-picking 3 positive emails and hiding 15 complaints).",
-        "“Opening rates are basically fine”: **honesty** (a vague phrase hides a fall from 40% to 25%).",
-        "“The design team’s fault”: **responsibility** (blaming others for his own late text).",
-        "“As usual; you know how slow they are”: **respect** (a put-down of absent colleagues).",
-        "“I came up with the idea”: **responsibility** (taking credit for Farah’s idea).",
-        "“Should double our readers”: **honesty** (false certainty: a hope presented as a fact)."
+        "“Readers love it… some really nice emails” is an **honesty** problem. It cherry-picks 3 positive emails and hides 15 complaints.",
+        "“Opening rates are basically fine” is an **honesty** problem. The vague phrase hides a fall from 40% to 25%.",
+        "“The design team’s fault” is a **responsibility** problem. Marco blames others for his own late text.",
+        "“As usual; you know how slow they are” is a **respect** problem. It puts down colleagues who aren’t there.",
+        "“I came up with the idea” is a **responsibility** problem. Marco takes credit for Farah’s idea.",
+        "“Should double our readers” is an **honesty** problem. It shows false certainty: a hope presented as a fact."
       ]}
     ]},
     {h:"Responsibility: credit, consequences and privacy", body:[
@@ -1290,7 +1290,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3** (a model; yours will be different):",
       {ex:"“I need to give you an update on the spring fair. The venue booking is two weeks late, and we don’t have a hall yet. That’s on me: the city changed its booking form in January, I didn’t check it, and our first request was rejected. I only found out last Friday. Zainab from the parents’ group has already found two other venues, both free on the same date and both a little cheaper. I’ll visit them on Wednesday and confirm one by Thursday. I’ll send everyone the details by Thursday evening.”", label:"Model honest update"},
-      "It takes about 45 seconds. It is honest (two weeks late, the real reason), respectful (no blame), responsible (owns the mistake, credits Zainab, gives a plan with a time) and still short."
+      "It takes about 45 seconds. It is honest: it says the booking is two weeks late and gives the real reason. It is respectful, because it blames no one. It is responsible, because the speaker owns the mistake, credits Zainab and gives a plan with a time. And it is still short."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["“Every sentence was true, so I was honest.”","Check the whole picture the listener takes away."],["Hiding bad news until it can’t be hidden","Tell it early, with a plan."],["Presenting others’ ideas or numbers as your own","Credit them out loud: who, what, when."],["Making a source sound more certain than it is","Keep the source’s own level of certainty: “can”, “may”, “about”."]]}
@@ -1320,11 +1320,11 @@ ICA.addUnit({
       {t:"“You’re always so careless.”", why:"This attacks the person’s character."},
       {t:"“Only someone lazy would suggest this.”", why:"This is a personal put-down."},
       {t:"“Typical. You never think things through before you speak.”", why:"“Never” and “typical” attack the person, not the plan."}]},
-    {id:"a1u1-l9-x5", after:4, type:"spot", q:"Leon presents a new filing system to his team. His colleague Ines designed it; Leon only tested it. Tap the parts of his talk that break the ethics of responsibility.", ask:"breaks responsibility", parts:[{t:"“Thanks for coming.",flag:false,why:"A polite opening."}," ",{t:"I invented this new filing system myself",flag:true,why:"Ines designed the system, so this takes credit for her work."}," ",{t:"and it saves about two hours a week, according to our test in May.",flag:false,why:"A number with its source, which is responsible."}," ",{t:"Oh, and Ravi from accounts told me privately about his divorce, so go easy on him.”",flag:true,why:"It shares a colleague’s private information without permission."}]},
+    {id:"a1u1-l9-x5", after:4, type:"spot", q:"Leon presents a new filing system to his team. His colleague Ines designed it; Leon only tested it. Tap the parts of his talk that break the ethics of responsibility.", ask:"breaks responsibility", parts:[{t:"“Thanks for coming.",flag:false,why:"This is a polite opening."}," ",{t:"I invented this new filing system myself",flag:true,why:"Ines designed the system, so this takes credit for her work."}," ",{t:"and it saves about two hours a week, according to our test in May.",flag:false,why:"This gives a number with its source, which is responsible."}," ",{t:"Oh, and Ravi from accounts told me privately about his divorce, so go easy on him.”",flag:true,why:"It shares a colleague’s private information without permission."}]},
     {id:"a1u1-l9-x6", after:4, type:"mcq", q:"Which is the best oral citation?", options:[
       {t:"“According to a 2025 report by the city’s transport department, bus use rose by about 8%.”", ok:true, why:"It names who, what kind of source and when, so listeners can judge and check it."},
       {t:"“Studies show bus use went up.”", why:"Which studies? Vague sources can’t be checked."},
-      {t:"“I read somewhere that bus use rose a lot.”", why:"No source and a vague number."},
+      {t:"“I read somewhere that bus use rose a lot.”", why:"It gives no source and only a vague number."},
       {t:"“Everyone knows bus use is rising.”", why:"This presents a claim as common knowledge without any source."}]},
     {id:"a1u1-l9-x7", after:6, type:"mcq", q:"A health website says regular exercise “can lower the risk” of an illness. A speaker says, “Exercise prevents this illness.” What is the ethical problem?", options:[
       {t:"The speaker makes the source sound more certain than it is", ok:true, why:"“Can lower the risk” and “prevents” are not the same claim. Honest speakers keep the source’s level of certainty."},
@@ -1340,7 +1340,7 @@ ICA.addUnit({
    apply:{intro:"Use the three questions before one real conversation this week. You can come back later to finish your notes. Don’t write other people’s names or private details.", tasks:[
      {t:"Check one message for honesty, respect and responsibility", how:[
        "Choose something you will say soon: an update, a recommendation, a story about other people, a review.",
-       "Before you say it, ask the three questions: accurate picture? dignity for everyone? credit and ownership?",
+       "Before you say it, ask the three questions. Will my listener get an accurate picture? Am I treating everyone with dignity? Am I crediting others and owning my part?",
        "Change one thing because of your answers: add a missing fact, credit a source, remove a put-down or a private detail."],
       write:"What I planned to say… · What I changed and why… · How it went…"},
      {t:"Reflect", how:[
@@ -1411,7 +1411,7 @@ ICA.addUnit({
         "**Purpose:** “I want to sing with other people again… a short solo.”",
         "**Closing:** “Thank you for the warm welcome. I’m looking forward to learning from you all.”"
       ]},
-      "**Strength:** a clear structure, and a friendly, memorable detail that fits the audience. **One change:** she could pause and slow down just before her purpose (“I joined because…”), so the most important sentence stands out."
+      "**Strength:** It has a clear structure and a friendly, memorable detail that fits the audience. **One change:** She could pause and slow down just before her purpose (“I joined because…”), so the most important sentence stands out."
     ]},
     {h:"Your turn 3: your after recording", body:[
       "Now record the same task as in lesson 1: a self-introduction of **about two minutes**. This time, plan for one minute first. Write a purpose statement (“After I speak, the group will know… and…”), think about who is listening and choose your register. Don’t write a full script: a few words on a card is enough.",
@@ -1439,7 +1439,7 @@ ICA.addUnit({
       "Next, Unit 2 turns to the other half of every conversation: listening."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Listening for every mistake at once","Three listens, each with one focus."],["Trying to remove every filler","Cut the ones in key facts. Keep a few natural ones. Use pauses."],["Comparing yourself with famous speakers","Compare take two with take one."],["Choosing five goals","Choose one, so you can hear whether it changed."]]}
+      {table:[["Mistake","Better"],["Listening for every mistake at once","Listen three times, each time with one focus."],["Trying to remove every filler","Cut the ones in key facts. Keep a few natural ones. Use pauses."],["Comparing yourself with famous speakers","Compare take two with take one."],["Choosing five goals","Choose one, so you can hear whether it changed."]]}
     ]},
     {h:"Key words", body:[
       {terms:["speaking-baseline","speaking-rubric"]}
@@ -1460,22 +1460,22 @@ ICA.addUnit({
       {t:"They are always a sign that the speaker is nervous", why:"Fluent, calm speakers use them too. They signal a delay."},
       {t:"They should be removed completely", why:"The lesson’s goal is fewer fillers in the right places, not zero."},
       {t:"They only appear in non-native speech", why:"All speakers use fillers."}]},
-    {id:"a1u1-l10-x4", after:3, type:"spot", q:"Tap the fillers that do the most damage: the ones inside key facts. Leave the harmless ones.", ask:"does the most damage", parts:[{t:"“So,",flag:false,why:"Starting a new part with “so” is normal and harmless."}," the meeting is on ",{t:"like, Thursday",flag:true,why:"A filler inside the key fact (the day) makes it easy to miss or doubt."}," at ",{t:"um, room, kind of, 14",flag:true,why:"Fillers inside the room number blur the most important detail."},". ",{t:"Well,",flag:false,why:"A light, natural opener before the next sentence."}," bring your laptop.”"]},
+    {id:"a1u1-l10-x4", after:3, type:"spot", q:"Tap the fillers that do the most damage: the ones inside key facts. Leave the harmless ones.", ask:"does the most damage", parts:[{t:"“So,",flag:false,why:"Starting a new part with “so” is normal and harmless."}," the meeting is on ",{t:"like, Thursday",flag:true,why:"A filler inside the key fact (the day) makes it easy to miss or doubt."}," at ",{t:"um, room, kind of, 14",flag:true,why:"Fillers inside the room number blur the most important detail."},". ",{t:"Well,",flag:false,why:"This is a light, natural opener before the next sentence."}," bring your laptop.”"]},
     {id:"a1u1-l10-x5", after:4, type:"match", q:"Match each checklist question to the lesson it comes from.", pairs:[
-      ["What should listeners know, feel or do?","Purpose","Lesson 3: inform, persuade, connect, entertain."],
-      ["Is it pitched for these listeners?","Audience","Lesson 4: who they are, what they know, how they feel."],
-      ["Is the level of formality right?","Register","Lesson 6: the casual-to-formal scale."],
-      ["Does my voice match my words?","Voice and words","Lesson 7: avoiding mixed messages."],
-      ["Is it honest, respectful and responsible?","Ethics","Lesson 9."]]},
+      ["What should listeners know, feel or do?","Purpose","Lesson 3 covers four purposes: inform, persuade, connect and entertain."],
+      ["Is it pitched for these listeners?","Audience","Lesson 4 asks who they are, what they know and how they feel."],
+      ["Is the level of formality right?","Register","Lesson 6 covers the scale from casual to formal."],
+      ["Does my voice match my words?","Voice and words","Lesson 7 shows how to avoid mixed messages."],
+      ["Is it honest, respectful and responsible?","Ethics","Lesson 9 covers honesty, respect and responsibility."]]},
     {id:"a1u1-l10-x6", after:6, type:"mcq", q:"In Zainab’s introduction, which line gives listeners a detail to remember?", options:[
-      {t:"“If you ever have a cough before a concert, I’m your person.”", ok:true, why:"A specific, friendly detail that fits a choir audience and sticks."},
+      {t:"“If you ever have a cough before a concert, I’m your person.”", ok:true, why:"It is a specific, friendly detail that fits a choir audience and is easy to remember."},
       {t:"“Hello, everyone.”", why:"This is the opening, not a memorable detail."},
       {t:"“Thank you for the warm welcome.”", why:"This is part of the closing."},
       {t:"“I’m looking forward to learning from you all.”", why:"This is a polite closing line."}]},
     {id:"a1u1-l10-x7", after:11, type:"sort", q:"Sort these goals: specific enough to hear on a recording, or too vague?", buckets:["Specific","Too vague"], items:[
       {t:"“Say my main point in the first two sentences.”", b:0, why:"You can check this by listening."},
       {t:"“Be more confident.”", b:1, why:"It is too broad. What would you hear?"},
-      {t:"“Pause instead of saying ‘um’ before numbers.”", b:0, why:"Clear and easy to hear."},
+      {t:"“Pause instead of saying ‘um’ before numbers.”", b:0, why:"It is clear and easy to hear."},
       {t:"“Speak better.”", b:1, why:"That is not specific enough to act on."},
       {t:"“End with a clear closing line, not ‘so… yeah’.”", b:0, why:"You can hear whether it happened."}]},
     {id:"a1u1-l10-x8", after:8, type:"mcq", q:"Your after-take is only a little better than your starting take. What does the lesson say?", options:[
@@ -1522,7 +1522,7 @@ ICA.addUnit({
      {t:"Nothing went wrong: both are short", why:"The team lead probably had one length in mind."}]},
    {id:"a1u1-cp04", lesson:"a1u1-l3", level:2, q:"Which is the best specific purpose for a two-minute talk at a neighborhood meeting about a new bike lane?", options:[
      {t:"“After I speak, my neighbors will know where the new lane runs and when work starts.”", ok:true, why:"It names what these listeners will know, and it is reachable in two minutes."},
-     {t:"“To talk about bikes.”", why:"A topic, not a purpose."},
+     {t:"“To talk about bikes.”", why:"This is a topic, not a purpose."},
      {t:"“To show that I know a lot about city planning.”", why:"This is about the speaker, not the listeners."},
      {t:"“After I speak, my neighbors will understand all of transport policy.”", why:"It is far too big for two minutes."}]},
    {id:"a1u1-cp05", lesson:"a1u1-l4", level:3, q:"Nadia must explain a new safety rule to experienced factory workers who are annoyed about frequent rule changes. What should she do first?", options:[
@@ -1531,15 +1531,15 @@ ICA.addUnit({
      {t:"Avoid mentioning that it is a new rule", why:"Hiding the change is misleading."},
      {t:"Speak quickly to get it over with", why:"Rushing ignores how the audience feels."}]},
    {id:"a1u1-cp06", lesson:"a1u1-l5", level:2, q:"Which message is best suited to a lean channel like a text?", options:[
-     {t:"“The meeting is in Room 5 today, not Room 3.”", ok:true, why:"Simple, routine and clear: a lean channel is enough."},
+     {t:"“The meeting is in Room 5 today, not Room 3.”", ok:true, why:"It is simple, routine and clear, so a lean channel is enough."},
      {t:"Telling a friend you can’t attend her wedding", why:"Emotional news needs a richer channel."},
-     {t:"Resolving a disagreement with a colleague", why:"Complex and emotional: richer is better."},
+     {t:"Resolving a disagreement with a colleague", why:"It is complex and emotional, so a richer channel is better."},
      {t:"Explaining a complicated change to everyone’s work hours", why:"Complex news needs questions and discussion."}]},
    {id:"a1u1-cp07", lesson:"a1u1-l6", level:2, q:"Which reply to a customer’s complaint uses a fitting register?", options:[
-     {t:"“I’m sorry about the delay. Your order will arrive on Thursday, and I’ve refunded the delivery fee.”", ok:true, why:"Polite, clear and professional without being stiff."},
+     {t:"“I’m sorry about the delay. Your order will arrive on Thursday, and I’ve refunded the delivery fee.”", ok:true, why:"It is polite, clear and professional without being stiff."},
      {t:"“Yeah, sorry, stuff happens, it’ll turn up.”", why:"It is too casual and vague for a customer."},
-     {t:"“We hereby acknowledge receipt of your grievance and shall endeavor to remedy it.”", why:"So formal it sounds cold and distant."},
-     {t:"“Not our fault, talk to the courier.”", why:"Rude, and it avoids responsibility."}]},
+     {t:"“We hereby acknowledge receipt of your grievance and shall endeavor to remedy it.”", why:"It is so formal that it sounds cold and distant."},
+     {t:"“Not our fault, talk to the courier.”", why:"It is rude, and it avoids responsibility."}]},
    {id:"a1u1-cp08", lesson:"a1u1-l7", level:2, q:"A presenter says, “I’m thrilled to share these results,” in a flat, slow voice while looking at the floor. What will many listeners believe?", options:[
      {t:"That he isn’t thrilled: people often trust the voice", ok:true, why:"This is a mixed message; the voice and body usually win."},
      {t:"That he is thrilled, because the words say so clearly", why:"In a clash, many listeners trust voice and body more."},
@@ -1572,7 +1572,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "When you speak to someone, a lot happens at once. Communication scholars name the parts so it is easier to see where a message breaks.",
-      {list:["**Sender:** the person with something to say.","**Message:** the words and how they are said.","**Channel:** how it travels: in person, phone, video, voice message.","**Receiver:** the person who takes it in and makes sense of it.","**Context:** the place, time, relationship and what happened before.","**Noise:** anything that gets in the way.","**Feedback:** the receiver’s response."]},
+      {list:["**Sender:** the person with something to say.","**Message:** the words and how they are said.","**Channel:** how it travels, for example in person, by phone, on video or in a voice message.","**Receiver:** the person who takes it in and makes sense of it.","**Context:** the place, time, relationship and what happened before.","**Noise:** anything that gets in the way.","**Feedback:** the receiver’s response."]},
       "Noise isn’t only sound. Tiredness, worry and unknown words are noise too.",
       {key:"A message is only clear when it is clear to the listener. Plan for noise and check with feedback."}
      ],
@@ -1583,7 +1583,7 @@ ICA.addUnit({
       {table:[["Kind of noise","Example"],["Physical","Traffic, a weak signal"],["Physiological","Hunger, a headache, a hearing problem"],["Psychological","Worry, a fixed opinion"],["Semantic","Jargon, an unknown abbreviation"]]}
      ],
      pro:[
-      "Each model is a simplification, useful for a different question. Shannon’s model was about engineering, and it measured information without reference to meaning. Its value for speakers is practical: the main point early, key details repeated and a feedback check all make a message harder to break.",
+      "Each model is a simplification, useful for a different question. Shannon’s model was about engineering, and it measured information without reference to meaning. Its value for speakers is practical. Putting the main point early, repeating key details and checking with feedback all make a message harder to break.",
       "The transactional view explains why a perfectly worded message can still fail. Listeners build meaning from the words plus their experience, and **metaperception** (what each person thinks the other thinks of them) shapes what they dare to ask. Vague words such as “soon” or “a few” are common failure points. A specific “tell me back” check works better than “Any questions?”, which many listeners answer with silence.",
       "Communication textbooks also stress that models leave things out: power, culture and history shape every exchange. Use a model to diagnose a problem, then look at the people involved."
      ]
@@ -1599,17 +1599,17 @@ ICA.addUnit({
       "Before an important conversation or talk, answer two questions: **Why am I speaking?** and **Who is listening?**",
       "Most speech has one of four general purposes: to **inform**, to **persuade**, to **connect** (build the relationship) or to **entertain**. A specific purpose says exactly what you want: “After I speak, my neighbors will know which three items go in the green bin.”",
       "Then think about your listeners: who they are, what they already know, how they feel about the topic and the situation. Keep the facts the same for every audience; change the words, examples, order and length.",
-      {key:"Purpose: what they will know, feel or do. Audience: who they are, so you can get there."}
+      {key:"Your purpose is what listeners will know, feel or do. Knowing your audience shows you how to get there."}
      ],
      builder:[
       "A strong specific purpose is about the **listeners**, has **one main outcome** and is **reachable** in the time you have. “To show what I know” is about the speaker. “To talk about recycling” is a topic.",
       "Purposes often mix: a welcome speech informs and connects. Choose the one that leads. A hidden purpose, such as a request disguised as an “update”, damages trust.",
       {table:[["Audience question","What it changes"],["Who are they?","Examples, level of formality"],["What do they know?","Words, how much background"],["How do they feel?","Order, tone, what you say first"],["What is the situation?","Length, channel, pace"]]},
-      "Audience analysis continues while you speak: puzzled faces call for an example, nods mean you can move on."
+      "Audience analysis continues while you speak: puzzled faces call for an example, and nods mean you can move on."
      ],
      pro:[
       "Public speaking textbooks traditionally list three general purposes: to inform, persuade and entertain. Ceremonial speaking (toasts, tributes) is often treated as a separate kind. Adding **connect** makes room for the large share of everyday talk whose main work is relational.",
-      "Group information (age, job, language background) can help preparation, but it is a probability, not a description of a person. Use it to make small, checkable adjustments (avoid idioms; show each step) and stay ready to be wrong. Claims about what a whole group can do or feel are stereotypes: often false and sometimes insulting.",
+      "Group information (age, job, language background) can help preparation, but it is a probability, not a description of a person. Use it to make small, checkable adjustments, such as avoiding idioms or showing each step, and stay ready to be wrong. Claims about what a whole group can do or feel are stereotypes, which are often false and sometimes insulting.",
       "A good practical test of a purpose statement: after the talk, could you find out whether you reached it? If not, make it more specific."
      ]
     },
@@ -1624,11 +1624,11 @@ ICA.addUnit({
       "The **channel** is how a message travels. Rich channels, such as talking face to face, carry voice, face and quick replies. Lean channels, such as a text, carry only words, and replies come later.",
       "The harder or more emotional the message, the richer the channel should be. Bad news is kinder in person or by phone than by text.",
       "**Register** is how formal you are. “Hang on a sec” and “Could you wait a moment, please?” are both good English for different situations. Being too formal can be a mistake too.",
-      {key:"Rich channels for hard messages. A register that fits the person and the place."}
+      {key:"Use a rich channel for a hard message, and choose a register that fits the person and the place."}
      ],
      builder:[
       "Richard Daft and Robert Lengel’s **media richness** theory (1980s) proposed that complex or unclear situations need richer channels and routine messages work on lean ones. Later studies found that habit, colleagues’ choices and familiarity also shape what people use, but the basic idea is a useful check.",
-      {table:[["Channel","Habits that help"],["Phone","Name and reason first; pause more; repeat numbers"],["Video","Look at the camera for key points; use names to give turns"],["Voice message","Who, why, detail, action, repeat; under a minute"],["Stage","Slower, more pauses, clear signposts"]]},
+      {table:[["Channel","Habits that help"],["Phone","Say your name and reason first. Pause more. Repeat numbers."],["Video","Look at the camera for key points. Use names to give turns."],["Voice message","Use who, why, detail, action, repeat. Keep it under a minute."],["Stage","Speak more slowly, pause more and use clear signposts."]]},
       "Register changes with the **relationship**, **setting**, **topic** and **channel**. In a new place, listen first and start slightly formal."
      ],
      pro:[
@@ -1653,7 +1653,7 @@ ICA.addUnit({
      builder:[
       "Albert Mehrabian later combined his results into a formula for **liking**. On his own website he writes that unless a person is talking about their feelings or attitudes, the equations “are not applicable”. The textbook *Communication in Practice* also warns against using the numbers beyond their original purpose.",
       {table:[["Function","Example"],["Repeating","“Two, please,” holding up two fingers"],["Complementing","A soft voice for an apology"],["Accenting","Stressing the key word"],["Substituting","A wave instead of “bye”"],["Regulating","A raised hand to take a turn"],["Contradicting","“I’m not angry!” shouted"]]},
-      "Gestures mean different things in different places. When unsure, use words too."
+      "Gestures mean different things in different places. When you are unsure, use words too."
      ],
      pro:[
       "Signals are clues, not proof. In a 2006 review of 206 research reports, Charles Bond and Bella DePaulo found that people judged truths and lies correctly about 54% of the time, where guessing gives 50%. Avoiding eye contact, crossed arms or a frown can each have many causes, from culture to a cold room.",
@@ -1677,7 +1677,7 @@ ICA.addUnit({
      builder:[
       "Brian Spitzberg describes competence as interacting well with others, which includes being effective and appropriate. In 1984 Spitzberg and William Cupach described three parts: **motivation**, **knowledge** and **skill**. A failure in any one can derail a conversation.",
       "In 1976 the anthropologist Edward T. Hall described more **high-context** styles (meaning carried by the situation and relationship) and more **low-context** styles (meaning carried by explicit words). The idea is widely taught. Peter Cardon’s 2008 review of 224 articles found little solid evidence for the model, including for ranking whole countries this way.",
-      "Practical habits: say numbers twice, avoid sarcasm and word-play jokes, paraphrase agreements, and offer more than one way to raise concerns."
+      "Some practical habits help: say numbers twice, avoid sarcasm and jokes that depend on word play, paraphrase agreements, and offer more than one way to raise concerns."
      ],
      pro:[
       "Even one language can hide different meanings. In US meetings, to “table” a topic usually means to postpone it; in British meetings it usually means to bring it forward for discussion.",
@@ -1721,22 +1721,22 @@ ICA.addUnit({
    {id:"comm-noise", term:"Noise", def:"Anything that stops a message from arriving as the sender meant it: sounds, tiredness, worry or words the listener doesn’t share.", codex:"communication-models"},
    {id:"comm-context", term:"Context", def:"The setting of a message: the place, the time, the relationship between the people and what happened before.", codex:"communication-models"},
    {id:"comm-feedback", term:"Feedback", def:"The receiver’s response, in words, sounds or body signals, which shows the sender what arrived.", codex:"communication-models"},
-   {id:"linear-model", term:"Linear model", def:"A picture of communication as one-way: a sender sends a message through a channel, with noise, to a receiver. Based on Shannon and Weaver’s work from 1948–1949.", codex:"communication-models"},
-   {id:"transactional-model", term:"Transactional model", def:"A picture of communication in which both people send and receive at the same time and shape each other’s meaning. Linked with Dean Barnlund (1970).", codex:"communication-models"},
+   {id:"linear-model", term:"Linear model", def:"A picture of communication as one-way: a sender sends a message through a channel, with noise, to a receiver. It is based on Shannon and Weaver’s work from 1948–1949.", codex:"communication-models"},
+   {id:"transactional-model", term:"Transactional model", def:"A picture of communication in which both people send and receive at the same time and shape each other’s meaning. It is linked with Dean Barnlund (1970).", codex:"communication-models"},
    {id:"shared-meaning", term:"Shared meaning", def:"When the people in a conversation take away the same understanding. Vague words and unspoken assumptions often break it; checking helps build it.", codex:"communication-models"},
    {id:"comm-perception", term:"Perception", def:"How a person notices and makes sense of what they see and hear. Two people at the same event can perceive it differently.", codex:"communication-models"},
    {id:"metaperception", term:"Metaperception", def:"Your idea of how another person sees you. It can shape what you say and what you dare to ask, whether or not it is accurate.", codex:"communication-models"},
    {id:"general-purpose", term:"General purpose", def:"The broad aim of a message or talk: to inform, to persuade, to connect or to entertain.", codex:"purpose-and-audience"},
    {id:"specific-purpose", term:"Specific purpose", def:"Exactly what you want this audience to know, feel or do after you speak, for example: “After I speak, my neighbors will know which items go in the green bin.”", codex:"purpose-and-audience"},
    {id:"audience-analysis", term:"Audience analysis", def:"Thinking about your listeners (who they are, what they know, how they feel, the situation) before and while you speak, so the message fits them.", codex:"purpose-and-audience"},
-   {id:"media-richness", term:"Media richness", def:"How many cues a channel carries (voice, face, gesture) and how fast feedback comes. Face to face is rich; a text is lean. From Daft and Lengel’s theory of the 1980s.", codex:"channels-and-register"},
+   {id:"media-richness", term:"Media richness", def:"How many cues a channel carries (voice, face, gesture) and how fast feedback comes. Face to face is rich, and a text is lean. The idea comes from Daft and Lengel’s theory of the 1980s.", codex:"channels-and-register"},
    {id:"speech-register", term:"Register", def:"The level and style of language chosen for a situation, from casual to formal. It changes with the relationship, setting, topic and channel.", codex:"channels-and-register"},
    {id:"nonverbal-communication", term:"Nonverbal communication", def:"Everything in a message except the words: voice, face, eyes, gestures, posture, distance, touch and timing.", codex:"verbal-and-nonverbal"},
    {id:"paralanguage", term:"Paralanguage", def:"How words sound, apart from the words themselves: pitch, speed, volume, pauses, sighs and laughter.", codex:"verbal-and-nonverbal"},
    {id:"mixed-message", term:"Mixed message", def:"A message in which the words say one thing and the voice or body says another. Listeners often trust the voice and body.", codex:"verbal-and-nonverbal"},
    {id:"communication-competence", term:"Communication competence", def:"Communicating in a way that is both effective (you reach your goal) and appropriate (it fits the relationship and setting).", codex:"communication-competence-cultures"},
-   {id:"high-context-communication", term:"High-context communication", def:"A style in which much of the meaning is carried by the situation, the relationship and what is left unsaid. From Edward T. Hall (1976); a tendency, not a rule for a whole country.", codex:"communication-competence-cultures"},
-   {id:"low-context-communication", term:"Low-context communication", def:"A style in which more of the meaning is carried by the explicit words. From Edward T. Hall (1976); a tendency, not a rule for a whole country.", codex:"communication-competence-cultures"},
+   {id:"high-context-communication", term:"High-context communication", def:"A style in which much of the meaning is carried by the situation, the relationship and what is left unsaid. The idea comes from Edward T. Hall (1976). It describes a tendency, not a rule for a whole country.", codex:"communication-competence-cultures"},
+   {id:"low-context-communication", term:"Low-context communication", def:"A style in which more of the meaning is carried by the explicit words. The idea comes from Edward T. Hall (1976). It describes a tendency, not a rule for a whole country.", codex:"communication-competence-cultures"},
    {id:"communication-ethics", term:"Communication ethics", def:"What is right and wrong in how we speak to and about others: honesty, respect and responsibility for what we say.", codex:"ethical-communication"},
    {id:"speaking-baseline", term:"Starting recording", def:"A short recording of how you speak before a unit begins. You record the same task at the end and compare the two takes."},
    {id:"speaking-rubric", term:"Rubric", def:"A short checklist of points to listen for in a recording. Check off only what you can really hear."}
@@ -1754,7 +1754,7 @@ ICA.addUnit({
      {t:"Physiological", why:"Physiological noise is in the body, such as tiredness or a headache."},
      {t:"Psychological", why:"Psychological noise is in the mind, such as worry or a strong opinion."}]},
    {id:"a1u1-q03", lesson:"a1u1-l1", level:2, q:"Yusuf gives directions on a windy street corner. Which change best reduces the effect of noise?", options:[
-     {t:"Say the street name early, repeat it, and ask the listener to say it back", ok:true, why:"Main point early, key detail repeated and a feedback check: three habits that make a message harder to break."},
+     {t:"Say the street name early, repeat it, and ask the listener to say it back", ok:true, why:"Putting the main point early, repeating the key detail and checking with feedback are three habits that make a message harder to break."},
      {t:"Speak faster so the wind doesn’t interrupt", why:"Faster speech is harder to catch in noise."},
      {t:"Add more detail about the history of the street", why:"Extra detail gives noise more to hide the key point in."},
      {t:"Say the street name once, at the very end, so it is the last thing they hear", why:"In noise, the key detail should come early and be repeated."}]},
@@ -1795,7 +1795,7 @@ ICA.addUnit({
      {t:"Repeating the whole session again from the beginning", why:"Repetition without a check still doesn’t show what people understood."},
      {t:"“I explained it very clearly, right?”", why:"This invites agreement, not information."}]},
    {id:"a1u1-q11", lesson:"a1u1-l2", level:2, q:"Which rewrite of “Can you finish it soon?” best supports shared meaning?", options:[
-     {t:"“Can you finish it by 3 p.m. Thursday? Let me know if that works.”", ok:true, why:"An exact time plus an invitation to respond."},
+     {t:"“Can you finish it by 3 p.m. Thursday? Let me know if that works.”", ok:true, why:"It gives an exact time and invites a reply."},
      {t:"“Can you finish it really soon?”", why:"“Really soon” is still vague."},
      {t:"“Can you finish it ASAP?”", why:"ASAP means different things to different people."},
      {t:"“Can you finish it whenever is best?”", why:"This is even less exact."}]},
@@ -1847,10 +1847,10 @@ ICA.addUnit({
      {t:"What do they already know?", why:"That is about knowledge."},
      {t:"What is the situation?", why:"That is about time, place and channel."}]},
    {id:"a1u1-q21", lesson:"a1u1-l4", level:2, q:"Which thought uses group information in a helpful way?", options:[
-     {t:"“Many of these listeners are new to the city, so I’ll name the places clearly and check.”", ok:true, why:"A small, checkable adjustment that stays open to being wrong."},
+     {t:"“Many of these listeners are new to the city, so I’ll name the places clearly and check.”", ok:true, why:"It is a small, checkable adjustment that stays open to being wrong."},
      {t:"“They’re all retired, so they won’t understand apps.”", why:"This decides what a whole group can do."},
      {t:"“They’re students, so they won’t take it seriously.”", why:"This is a stereotype about a whole group."},
-     {t:"“They’re from the countryside, so they’ll be slow.”", why:"An insulting stereotype."}]},
+     {t:"“They’re from the countryside, so they’ll be slow.”", why:"This is an insulting stereotype."}]},
    {id:"a1u1-q22", lesson:"a1u1-l4", level:3, q:"Pedro is explaining a budget to a group of accountants. He notices several people nodding and finishing his sentences. What should he do?", options:[
      {t:"Move on faster: they already know this part", ok:true, why:"Nods and finishing sentences are signs the content is familiar."},
      {t:"Slow down and repeat it, so that nobody is left behind", why:"That would bore listeners who already understand."},
@@ -1862,25 +1862,25 @@ ICA.addUnit({
      {t:"Telling people what they want to hear", why:"Audience analysis helps you tell the truth in a way they can take in."},
      {t:"Collecting personal details about each listener before you speak", why:"You don’t need personal details. General questions are enough."}]},
    {id:"a1u1-q24", lesson:"a1u1-l4", level:3, q:"A speaker tells a group whose factory is closing, “This is a wonderful chance for a fresh start!” Which mismatch is this?", options:[
-     {t:"A feeling mismatch: the tone ignores how the audience feels", ok:true, why:"Recognize the loss first, then give practical information."},
+     {t:"A feeling mismatch: the tone ignores how the audience feels", ok:true, why:"The cheerful tone ignores the loss. Recognize the loss first, then give practical information."},
      {t:"A knowledge mismatch: the words are too technical for the group", why:"The words are simple. The tone is the problem."},
      {t:"A channel mismatch", why:"Nothing suggests the channel is wrong."},
      {t:"No mismatch: positive messages always help", why:"Cheerful words that ignore people’s feelings usually feel careless."}]},
    /* ---- Lesson 5 ---- */
    {id:"a1u1-q25", lesson:"a1u1-l5", level:1, q:"In media richness theory, what makes a channel “rich”?", options:[
-     {t:"It carries many cues and allows fast feedback", ok:true, why:"Face to face is the richest: voice, face, body and instant replies."},
+     {t:"It carries many cues and allows fast feedback", ok:true, why:"Face to face is the richest, because it carries voice, face and body, with instant replies."},
      {t:"It is expensive", why:"Cost isn’t part of richness."},
      {t:"It reaches many people at once, across many places", why:"Reach isn’t richness. A broadcast can be lean."},
      {t:"It leaves a written record", why:"Records are useful, but richness is about cues and feedback."}]},
    {id:"a1u1-q26", lesson:"a1u1-l5", level:2, q:"Which message is best sent as a call followed by a short written summary?", options:[
-     {t:"Agreeing new contract terms with a client", ok:true, why:"It needs discussion (call) and a record (written summary)."},
-     {t:"Saying thanks for a birthday card", why:"A simple message; one channel is enough."},
+     {t:"Agreeing on new contract terms with a client", ok:true, why:"It needs discussion, which the call gives, and a record, which the written summary gives."},
+     {t:"Saying thanks for a birthday card", why:"This is a simple message, so one channel is enough."},
      {t:"Telling a friend you’re running five minutes late for lunch", why:"A quick text is fine."},
-     {t:"Sharing a meeting link", why:"Routine information; written is enough."}]},
+     {t:"Sharing a meeting link", why:"This is routine information, so a written message is enough."}]},
    {id:"a1u1-q27", lesson:"a1u1-l5", level:2, q:"Which voice message follows “who, why, detail, action, repeat”?", options:[
-     {t:"“Hi Tom, it’s Lena from the garage. Your car is ready. You can collect it until 6 today. Please call 555-0142 if you can’t. Again, it’s ready until 6.”", ok:true, why:"Who and why first, an exact detail, one action, and the key detail repeated."},
-     {t:"“Hi, um, it’s about the car, so, call us back sometime, thanks.”", why:"No name, no detail, and a vague action."},
-     {t:"“Your car is ready. Bye.”", why:"No name, and no action or repeat."},
+     {t:"“Hi Tom, it’s Lena from the garage. Your car is ready. You can collect it until 6 today. Please call 555-0142 if you can’t. Again, it’s ready until 6.”", ok:true, why:"It gives who and why first, then an exact detail and one action, and it repeats the key detail."},
+     {t:"“Hi, um, it’s about the car, so, call us back sometime, thanks.”", why:"It gives no name and no detail, and the action is vague."},
+     {t:"“Your car is ready. Bye.”", why:"It gives no name, no action and no repeat."},
      {t:"“Hello. This is a message. Please call back.”", why:"It says nothing about who, why or what."}]},
    {id:"a1u1-q28", lesson:"a1u1-l5", level:1, q:"What is an asynchronous channel?", options:[
      {t:"One where the listener hears it later", ok:true, why:"Asynchronous means not at the same time."},
@@ -1905,9 +1905,9 @@ ICA.addUnit({
      {t:"The volume of your voice", why:"Volume can change with register, but register is much more."}]},
    {id:"a1u1-q32", lesson:"a1u1-l6", level:2, q:"Which request is the most formal?", options:[
      {t:"“We would be grateful if you could confirm your attendance.”", ok:true, why:"Set phrases and full forms make it the most formal."},
-     {t:"“Can you let me know if you’re coming?”", why:"A friendly, everyday request."},
-     {t:"“You coming or what?”", why:"Very casual."},
-     {t:"“Let me know, yeah?”", why:"Casual, with a tag."}]},
+     {t:"“Can you let me know if you’re coming?”", why:"This is a friendly, everyday request."},
+     {t:"“You coming or what?”", why:"This is very casual."},
+     {t:"“Let me know, yeah?”", why:"This is casual, with a tag at the end."}]},
    {id:"a1u1-q33", lesson:"a1u1-l6", level:3, q:"Joon, a new employee, emails the company director: “Hey! Quick q, can u approve my leave? Thx.” What is the best advice?", options:[
      {t:"Be more formal with someone new and senior", ok:true, why:"Start a little formal with new, senior people; match their level later."},
      {t:"It’s fine: all emails are casual now", why:"Norms differ by workplace and relationship. With a director it may sound disrespectful."},
@@ -1971,10 +1971,10 @@ ICA.addUnit({
      {t:"Knowledge", why:"He knows the norms."},
      {t:"None: interrupting is always fine", why:"It isn’t appropriate here, by his own workplace’s norms."}]},
    {id:"a1u1-q45", lesson:"a1u1-l8", level:2, q:"Which sentence is plain international English?", options:[
-     {t:"“Let’s meet again on Tuesday to decide.”", ok:true, why:"Plain words that mean the same to everyone."},
-     {t:"“Let’s circle back Tuesday and land the plane.”", why:"Two idioms many listeners won’t share."},
-     {t:"“Let’s touch base Tuesday, ballpark.”", why:"Idioms and slang."},
-     {t:"“Let’s regroup Tuesday and knock it out.”", why:"Idioms that can confuse."}]},
+     {t:"“Let’s meet again on Tuesday to decide.”", ok:true, why:"It uses plain words that mean the same to everyone."},
+     {t:"“Let’s circle back Tuesday and land the plane.”", why:"It uses two idioms that many listeners won’t know."},
+     {t:"“Let’s touch base Tuesday, ballpark.”", why:"It uses idioms and slang."},
+     {t:"“Let’s regroup Tuesday and knock it out.”", why:"It uses idioms that can confuse listeners."}]},
    {id:"a1u1-q46", lesson:"a1u1-l8", level:3, q:"In a video meeting, Grace asks “Any objections?” and hears silence. Later she learns two people disagreed. What would most likely help next time?", options:[
      {t:"Ask each person by name, and offer a way to reply later", ok:true, why:"Different people prefer different ways to raise concerns. Silence may not mean agreement."},
      {t:"Ask the same question again, louder and more slowly", why:"Volume doesn’t change how comfortable people feel disagreeing in a group."},
@@ -2003,9 +2003,9 @@ ICA.addUnit({
      {t:"Nothing: the statement is technically true, so it is fine", why:"Ethical speech is judged by the whole picture."}]},
    {id:"a1u1-q51", lesson:"a1u1-l9", level:2, q:"Which sentence criticizes behavior, not character?", options:[
      {t:"“The report arrived two days after the deadline.”", ok:true, why:"It describes what happened, not what kind of person someone is."},
-     {t:"“You’re so unreliable.”", why:"A label about character."},
-     {t:"“Typical of you.”", why:"A personal put-down."},
-     {t:"“Only a lazy person misses deadlines.”", why:"An attack on character."}]},
+     {t:"“You’re so unreliable.”", why:"This puts a label on the person’s character."},
+     {t:"“Typical of you.”", why:"This is a personal put-down."},
+     {t:"“Only a lazy person misses deadlines.”", why:"This attacks the person’s character."}]},
    {id:"a1u1-q52", lesson:"a1u1-l9", level:3, q:"At a team lunch, Rosa tells a funny story that includes a colleague’s private health problem. The colleague isn’t there. Which part of ethics is she ignoring?", options:[
      {t:"Responsibility: other people’s privacy", ok:true, why:"Sharing someone’s health details without permission breaks their privacy."},
      {t:"Honesty, because the story might not be completely true", why:"The story may be true. Privacy is the issue."},
@@ -2018,7 +2018,7 @@ ICA.addUnit({
      {t:"Never criticizing anyone’s ideas", why:"Criticizing ideas is fine. The Credo asks you to respect the person."}]},
    {id:"a1u1-q54", lesson:"a1u1-l9", level:2, q:"Your project is behind schedule. Which first sentence of an update is most ethical?", options:[
      {t:"“We’re two weeks behind, mainly because I underestimated the testing.”", ok:true, why:"It is honest and takes responsibility."},
-     {t:"“Everyone has been working incredibly hard!”", why:"True, perhaps, but it avoids the main fact."},
+     {t:"“Everyone has been working incredibly hard!”", why:"It may be true, but it avoids the main fact."},
      {t:"“The other team slowed us down, as usual.”", why:"It blames others and puts them down."},
      {t:"“Things are basically on track.”", why:"This is misleading."}]},
    /* ---- Lesson 10 ---- */
@@ -2035,7 +2035,7 @@ ICA.addUnit({
    {id:"a1u1-q57", lesson:"a1u1-l10", level:2, q:"Which is a specific goal you can hear on a recording?", options:[
      {t:"“Pause instead of saying ‘um’ before numbers.”", ok:true, why:"You can check it by listening."},
      {t:"“Be a better speaker.”", why:"It is too vague to check."},
-     {t:"“Feel less nervous.”", why:"A feeling, not something you can hear."},
+     {t:"“Feel less nervous.”", why:"This is a feeling, not something you can hear."},
      {t:"“Impress everyone.”", why:"That is not specific or checkable."}]},
    {id:"a1u1-q58", lesson:"a1u1-l10", level:3, q:"Hiro compares his two takes. The second has fewer fillers but his main point still comes at the very end. What should his one change for take three be?", options:[
      {t:"Say the main point in the first two sentences", ok:true, why:"The biggest remaining problem is where the main point arrives."},

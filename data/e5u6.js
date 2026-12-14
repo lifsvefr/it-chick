@@ -58,7 +58,7 @@ ICA.addUnit({
       "The head is not always the first word or the last word. In *the man in the hat*, the head *man* is in the middle. In *in the old house*, the head *in* is the first word. Look at the job each word does, not at its position."
     ]},
     {h:"Phrases inside phrases", body:[
-      "Phrases are nested, like boxes inside boxes. A preposition phrase always has a noun phrase inside it. *In the old house* = the preposition *in* + the noun phrase *the old house*. That noun phrase can contain more phrases: *in the old house on the hill*.",
+      "Phrases are nested, like boxes inside boxes. A preposition phrase always has a noun phrase inside it. *In the old house* is the preposition *in* followed by the noun phrase *the old house*. That noun phrase can contain more phrases: *in the old house on the hill*.",
       "Square brackets show this layering. Each pair of brackets is one phrase:",
       {ex:"[The tall man [in [the old hat]]] [is waiting [for [the bus]]].", label:"Worked example", mono:true},
       "Nesting explains **structural ambiguity**: one string of words with two structures and two meanings. Take *I saw the man with the telescope.*",
@@ -590,7 +590,7 @@ ICA.addUnit({
     ]},
     {h:"Verbs choose their complement", body:[
       "Learners often ask why we say *enjoy swimming* but *want to swim*. There is no logical reason. Each verb has its own pattern for what can follow it, which linguists call the verb’s **complement pattern**. You have to learn the pattern with the verb.",
-      {table:[["Verb","Takes","Not"],["*want, decide, hope, plan*","*to*-infinitive: *She wants to swim.*","*She wants swimming.*"],["*enjoy, finish, avoid, mind*","*-ing*: *She enjoys swimming.*","*She enjoys to swim.*"],["*can, must, will*","base form: *She can swim.*","*She can to swim.*"],["*like, love, start, begin*","either, with little change","—"],["*stop, remember, try*","either, with a **change in meaning**: *stop to smoke* (pause in order to smoke) vs *stop smoking* (quit)","—"]]},
+      {table:[["Verb","Takes","Not"],["*want, decide, hope, plan*","*to*-infinitive: *She wants to swim.*","*She wants swimming.*"],["*enjoy, finish, avoid, mind*","*-ing*: *She enjoys swimming.*","*She enjoys to swim.*"],["*can, must, will*","base form: *She can swim.*","*She can to swim.*"],["*like, love, start, begin*","either, with little change","—"],["*stop, remember, try*","either, with a **change in meaning**: *stop to smoke* (pause in order to smoke) but *stop smoking* (quit)","—"]]},
       "The best advice is to learn verbs with their patterns, as chunks (Unit 5). A learner dictionary shows the pattern for each verb, for example *enjoy + -ing*."
     ]},
     {h:"Habits and misconceptions", body:[

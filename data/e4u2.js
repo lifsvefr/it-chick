@@ -1498,7 +1498,7 @@ ICA.addUnit({
         "**Three kinds of power**: military, economic and power over opinion (propaganda and persuasion).",
         "**Pure realism is sterile**: it offers no reason to act and no goal, so sound political thought must combine utopia and reality."
       ]},
-      "Other works include *Conditions of the Peace* (1942), *Nationalism and After* (1945) and a fourteen-volume history of Soviet Russia. In IR courses he is read as a founder of classical realism and as a critic of the interwar settlement.",
+      "Other works include *Conditions of Peace* (1942), *Nationalism and After* (1945) and a fourteen-volume history of Soviet Russia. In IR courses he is read as a founder of classical realism and as a critic of the interwar settlement.",
       "Students use Carr to analyze how powerful states describe international orders: who calls the current rules “neutral”, and who benefits from that description."
      ],
      pro:[
@@ -1523,8 +1523,8 @@ ICA.addUnit({
      ],
      builder:[
       "*The Tragedy of Great Power Politics* (2001) starts from five assumptions: great powers are the main actors in an anarchic system; all have some offensive capability; none can be certain of others’ intentions; survival is their primary goal; and they are rational. From these he derives power maximization.",
-      "Key concepts: **regional hegemony** (global hegemony is blocked by the “stopping power of water”); **buck-passing** (getting another state to do the balancing); and **offshore balancing** (a distant great power stepping in only when local states cannot contain a rising power).",
-      "Other works: *Conventional Deterrence* (1983); “The False Promise of International Institutions” (1994/95), which argued institutions mostly reflect great-power interests; *The Israel Lobby and U.S. Foreign Policy* (with Stephen Walt, 2007); *Why Leaders Lie* (2011); *The Great Delusion* (2018); and *How States Think* (with Sebastian Rosato, 2023).",
+      "His key concepts are **regional hegemony** (global hegemony is blocked by the “stopping power of water”); **buck-passing** (getting another state to do the balancing); and **offshore balancing** (a distant great power stepping in only when local states cannot contain a rising power).",
+      "His other works include *Conventional Deterrence* (1983); “The False Promise of International Institutions” (1994/95), which argued institutions mostly reflect great-power interests; *The Israel Lobby and U.S. Foreign Policy* (with Stephen Walt, 2007); *Why Leaders Lie* (2011); *The Great Delusion* (2018); and *How States Think* (with Sebastian Rosato, 2023).",
       "The 2014 edition of *Tragedy* added a chapter, “Can China Rise Peacefully?”, which expects intense security competition between China and the United States."
      ],
      pro:[
@@ -1583,7 +1583,7 @@ ICA.addUnit({
       "Students use his ideas to explain why states create and keep institutions, from trade bodies to regional swap networks."
      ],
      pro:[
-      "Critics: realists such as Mearsheimer argue that institutions reflect power and have little independent effect; Keohane and Lisa Martin replied in 1995. Constructivists argue that his rationalism takes interests as given, and feminist scholars engaged him directly: his 1989 article invited feminists to offer testable research programs, and J. Ann Tickner’s 1997 reply argued that the two sides were asking different questions.",
+      "Critics have pressed him from several sides. Realists such as Mearsheimer argue that institutions reflect power and have little independent effect; Keohane and Lisa Martin replied in 1995. Constructivists argue that his rationalism takes interests as given, and feminist scholars engaged him directly: his 1989 article invited feminists to offer testable research programs, and J. Ann Tickner’s 1997 reply argued that the two sides were asking different questions.",
       "His later work turned to legitimacy and climate governance; with David Victor (2011) he described climate governance as a “regime complex” of loosely linked institutions rather than one regime.",
       "Keohane is a good example of a scholar whose work bridges theory and method: the same author who set out institutionalism helped write one of the field’s most debated methods books, which Unit 3 of this track touches on."
      ]
@@ -1596,8 +1596,8 @@ ICA.addUnit({
     summary:"The liberal theory that international institutions and regimes help rational, self-interested states cooperate under anarchy. They do so by providing information, lowering transaction costs and lengthening the shadow of the future.",
     levels:{
      starter:[
-      "Think of a shared kitchen in a student house. Without rules, dishes pile up and everyone blames everyone else. A rota on the fridge, a group chat and a small fund for cleaning supplies change things: people can see who has done their share, and cheating gets noticed.",
-      "Neoliberal institutionalism says international **institutions** work like that rota. Even without a world government, rules and organizations help states cooperate, because they make behavior visible and make deals cheaper to reach and keep.",
+      "Think of a shared kitchen in a student house. Without rules, dishes pile up and everyone blames everyone else. A chore chart on the fridge, a group chat and a small fund for cleaning supplies change things: people can see who has done their share, and cheating gets noticed.",
+      "Neoliberal institutionalism says international **institutions** work like that chore chart. Even without a world government, rules and organizations help states cooperate, because they make behavior visible and make deals cheaper to reach and keep.",
       {key:"Institutions do not force states to cooperate; they make cooperation easier for states that already have reasons to want it."},
       "The word “neoliberal” here has nothing to do with “neoliberal” economic policy; it simply marks a newer version of liberal IR theory."
      ],
@@ -1615,7 +1615,7 @@ ICA.addUnit({
     },
     related:["robert-keohane","liberalism-ir","bretton-woods-institutions","regional-organizations"],
     read:[{book:"eirt", where:"Chapter 2 “Liberalism”"}],
-    sources:[{t:"Masahiro Kawai, “From the Chiang Mai Initiative to an Asian Monetary Fund” (Asian Development Bank Institute, 2010)", url:"https://aric.adb.org/grs/papers/Kawai%205.pdf"},{t:"Princeton SPIA: Robert O. Keohane (faculty page)", url:"https://spia.princeton.edu/faculty/rkeohane"},{t:"Britannica: Pakistan, continuing challenges (Kargil, 1999; coup of 12 October 1999)", url:"https://www.britannica.com/place/Pakistan/Continuing-challenges-conflict-a-stalled-economy-and-nuclear-tests"}], checked:"2026-11"},
+    sources:[{t:"Masahiro Kawai, “From the Chiang Mai Initiative to an Asian Monetary Fund” (Asian Development Bank Institute, 2010)", url:"https://aric.adb.org/grs/papers/Kawai%205.pdf"},{t:"Princeton SPIA: Robert O. Keohane (faculty page)", url:"https://spia.princeton.edu/faculty/rkeohane"}], checked:"2026-11"},
 
    {id:"alexander-wendt", title:"Alexander Wendt", tags:["international relations","thinker","constructivism"],
     summary:"Constructivist scholar (born 1958) best known for “Anarchy is What States Make of It” (1992) and *Social Theory of International Politics* (1999).",
@@ -1651,14 +1651,14 @@ ICA.addUnit({
       "Norms do not only travel from powerful countries to others: local actors reshape them to fit their own beliefs."
      ],
      builder:[
-      "**The life cycle** (Finnemore and Sikkink, *International Organization*, 1998): emergence, driven by norm entrepreneurs’ persuasion; a tipping point, which they suggested rarely comes before about a third of states adopt the norm; a cascade, driven by socialization (legitimacy, conformity, esteem); and internalization, through professions, law and habit. Examples: women’s suffrage, the Red Cross, the 1997 landmines ban.",
+      "**The life cycle** (Finnemore and Sikkink, *International Organization*, 1998): emergence, driven by norm entrepreneurs’ persuasion; a tipping point, which they suggested rarely comes before about a third of states adopt the norm; a cascade, driven by socialization (legitimacy, conformity, esteem); and internalization, through professions, law and habit. Their examples include women’s suffrage and the Red Cross; the 1997 landmine ban is often analyzed the same way.",
       "**The boomerang pattern** (Keck and Sikkink, *Activists Beyond Borders*, 1998): blocked at home, activists work with foreign NGOs, states and IGOs, which pressure their government from outside.",
       "**The spiral model** of human rights change (Risse, Ropp and Sikkink, 1999): repression, denial, tactical concessions, prescriptive status, rule-consistent behavior.",
       "**Localization** (Acharya, *International Organization*, 2004): local actors reshape outside norms to fit local beliefs, as ASEAN did with ideas of common security."
      ],
      pro:[
       "Critiques and newer work: early norm research tended to study norms its authors approved of, giving it a progressive bias; later work studies norm contestation, regression and “bad” norms. Scholars also ask whether norms cause behavior or are invoked after the fact, which raises measurement problems (speeches versus practice).",
-      "Antje Wiener and others stress that norms are always interpreted and contested in use. Postcolonial scholars point out that many “international” norms, such as self-determination or racial equality, were pushed by actors in the Global South against resistance from powerful states, which reverses the usual picture of norms spreading outwards from the West.",
+      "Antje Wiener and others stress that norms are always interpreted and contested in use. Postcolonial scholars point out that many “international” norms, such as self-determination or racial equality, were pushed by actors in the Global South against resistance from powerful states, which reverses the usual picture of norms spreading outward from the West.",
       "For a dissertation, norm dynamics offers clear stages to operationalize (adoption counts, treaty ratifications, official language), but a researcher must also show the mechanism, not just the timing."
      ]
     },

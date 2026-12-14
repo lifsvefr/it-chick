@@ -157,7 +157,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e4u11-l2", title:"The UN human rights machinery and regional systems", minutes:60,
-   hook:{q:"In 2025, budget shortfalls hit the UN human rights system. What happened to the Human Rights Committee, the body that monitors the International Covenant on Civil and Political Rights?", options:["It was abolished","It merged with the Human Rights Council","It canceled a scheduled session for the first time in its history","It moved from Geneva to New York"], answer:2, reveal:"**It canceled its autumn session for the first time.** According to the High Commissioner, the UN’s liquidity crisis meant that treaty body meeting time was cut by about 30% in 2025. He also reported that reviews of dozens of states were postponed. The machinery you meet in this lesson is real, but it runs on money, time and states’ cooperation, and all three are contested."},
+   hook:{q:"In 2025, budget shortfalls hit the UN human rights system. What happened to the Human Rights Committee, the body that monitors the International Covenant on Civil and Political Rights?", options:["It was abolished","It merged with the Human Rights Council","It canceled a scheduled session for the first time in its history","It moved from Geneva to New York"], answer:2, reveal:"**It canceled its fall session for the first time.** According to the High Commissioner, the UN’s liquidity crisis meant that treaty body meeting time was cut by about 30% in 2025. He also reported that reviews of dozens of states were postponed. The machinery you meet in this lesson is real, but it runs on money, time and states’ cooperation, and all three are contested."},
    goals:[
      "Distinguish Charter-based from treaty-based UN human rights bodies and say what each produces",
      "Explain how these bodies work in practice, including their politics: treaty bodies, the Human Rights Council, the Universal Periodic Review, special procedures, commissions of inquiry and OHCHR",
@@ -185,7 +185,7 @@ ICA.addUnit({
     {h:"The Council, the UPR and the experts", body:[
       "The [[human-rights-council|Human Rights Council]] replaced the discredited Commission on Human Rights in 2006 (General Assembly resolution 60/251). Its **47 seats** are shared among regional groups: 13 for Africa, 13 for Asia-Pacific, 8 for Latin America and the Caribbean, 7 for Western Europe and others, 6 for Eastern Europe. Members are elected by secret ballot by a majority of the General Assembly for three years. The Assembly can suspend a member by a two-thirds vote. It did so twice: Libya in 2011 and Russia in April 2022.",
       "The Council is a **political** body, and its votes show it. In October 2022 it rejected, by 19 votes to 17 with 11 abstentions, a proposal to debate an OHCHR report on Xinjiang. The report had found “serious human rights violations”. China rejected the report’s findings, and the vote split along lines that cut across regions. Supporters of the Council say it is the only place where every state’s record can be raised. Critics, from different directions, say it is either too soft on powerful states or used selectively against some.",
-      "The [[universal-periodic-review|Universal Periodic Review]] (since 2008) reviews **every** UN member, roughly every four to five years. Other states make recommendations, which the state under review either “supports” or “notes”. Its strength is universality; its weakness is that friendly states can fill the speaking list with gentle praise. Non-cooperation is rare. In 2025 the United States, which had stepped back from the Council, did not take part in its scheduled review. As of early November 2026 the review had been rescheduled for 10 November 2026, without the US saying it would take part.",
+      "The [[universal-periodic-review|Universal Periodic Review]] (since 2008) reviews **every** UN member, roughly every four to five years. Other states make recommendations, which the state under review either “supports” or “notes”. Its strength is universality; its weakness is that friendly states can fill the speaking list with gentle praise. Non-cooperation is rare. In 2025 the United States, which had stepped back from the Council, did not take part in its scheduled review. The review was rescheduled for 10 November 2026, and the United States did not take part again. It is the only UN member to have missed its review twice. The Council put off deciding how to respond until early 2027.",
       {ex:"**Task:** fictional Norland received 240 recommendations at its UPR. It “supported” 170 and “noted” 70. A news headline says: “Norland accepts 71% of human rights demands.” Analyze the outcome.\n1. First I check the arithmetic: 170 ÷ 240 = **71%**. The figure is right, but it says nothing about **which** recommendations were supported.\n2. Next I sort the recommendations by theme, because the UPR report lists them one by one. Suppose most supported ones ask Norland to “continue efforts” on education and health, while the 70 noted ones include all 25 on abolishing the death penalty, all 12 on ratifying the torture convention’s optional protocol and 18 on press freedom.\n3. Then I weigh them by **precision**. “Continue efforts to promote women’s rights” is easy to support; “repeal Article 14 of the Media Law by 2028” is specific and checkable. Scholars often code recommendations by how much action they ask for.\n4. Then I look at **who** made the recommendations. If the noted ones came mostly from one regional group, that shows where the disagreement lies.\n5. Finally I compare with Norland’s previous review: were recommendations supported last time actually implemented?\n**Result:** “Norland supported 71% of recommendations, but mostly general ones; it noted every specific recommendation on the death penalty, torture prevention and media law. The outcome shows engagement with the process, but not acceptance of change in the most contested areas.”\n**Common mistake:** treating “supported” as “implemented”. Support is a promise made at the review; only the next review shows whether it was kept.", label:"Worked example: reading a UPR outcome (invented figures)"},
       "[[special-procedures|Special procedures]] are independent experts, usually a [[special-rapporteur|special rapporteur]] or a working group, with a theme (torture, freedom of expression, the right to food) or a country. They are unpaid, visit countries only by invitation, send letters about individual cases and report publicly. There were about 60 mandates in the early 2020s, most of them thematic. The Council can also create [[commission-of-inquiry|commissions of inquiry]]. Examples are the one on North Korea, whose 2014 report found crimes against humanity (the government rejected it), and the fact-finding mission on Myanmar (report 2018).",
       "The [[ohchr|Office of the High Commissioner for Human Rights (OHCHR)]], created after the Vienna conference of 1993, is the secretariat for all of this and runs field offices. Volker Türk of Austria has been High Commissioner since October 2022. According to news reports, the General Assembly approved a second term in July 2026. Some states opposed it, the reports said, including the United States, Israel and Russia."
@@ -291,7 +291,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e4u11-l3", title:"Do human rights treaties work?", minutes:60,
-   hook:{q:"In a famous 2002 study, Oona Hathaway compared countries’ human rights practices with whether they had ratified human rights treaties. What did she find?", options:["Ratification was not generally associated with better practices, and in some cases with worse ones","Ratifying states almost always improved","Treaties worked only in rich countries","There was no data to test the question"], answer:0, reveal:"**Ratification was not generally associated with better practices, and sometimes with worse.** Hathaway argued that joining a treaty can be a way to gain approval at low cost. Her article launched a debate that has run for over twenty years, with Beth Simmons, Kathryn Sikkink and others finding effects under particular conditions. This lesson follows that debate and the models of how change happens."},
+   hook:{q:"In a famous 2002 study, Oona Hathaway compared countries’ human rights practices with whether they had ratified human rights treaties. What did she find?", options:["Ratifying states did not generally do better, and some did worse","Ratifying states almost always improved their practices","Treaties improved practices only in rich countries","There was not enough data to test the question"], answer:0, reveal:"**Ratification was not generally associated with better practices, and sometimes with worse.** Hathaway argued that joining a treaty can be a way to gain approval at low cost. Her article launched a debate that has run for over twenty years, with Beth Simmons, Kathryn Sikkink and others finding effects under particular conditions. This lesson follows that debate and the models of how change happens."},
    goals:[
      "Explain the commitment–compliance gap and why it is hard to measure",
      "Summarize Hathaway (2002) and Simmons (2009), and the mechanisms each proposes",
@@ -405,7 +405,7 @@ ICA.addUnit({
     tasks:[
      {t:"Trace a spiral", how:[
        "Choose a country whose human rights record changed noticeably at some point in the past. Examples are the Philippines in the 1980s, Chile, South Africa or Indonesia.",
-       "Using reputable encyclopaedia entries, UN pages or NGO histories, list events that fit each spiral phase.",
+       "Using reputable encyclopedia entries, UN pages or NGO histories, list events that fit each spiral phase.",
        "Note where the case does not fit, and which scope condition might explain that."
      ], write:"Country and period… Events for each phase… Where it fits badly… Scope condition…"},
      {t:"Look at the data yourself", how:[
@@ -453,9 +453,9 @@ ICA.addUnit({
       "The [[vienna-declaration|Vienna Declaration and Programme of Action]] (June 1993), adopted by 171 states, set the formula still quoted today: “All human rights are universal, indivisible and interdependent and interrelated”. Particularities “must be borne in mind”, it said, but states have a duty “regardless of their political, economic and cultural systems” to protect all human rights. Vienna also called for a High Commissioner (Lesson 2) and declared that women’s rights are human rights."
     ]},
     {h:"Islamic, feminist and postcolonial perspectives", body:[
-      "**Islamic perspectives** are many. The Organisation of Islamic Cooperation’s [[cairo-declaration|Cairo Declaration on Human Rights in Islam]] (1990) made rights subject to Islamic law (Sharia). Critics said this narrowed freedoms of religion and expression and women’s equality. Supporters saw it as grounding rights in their own tradition. The OIC revised it in 2020 as the OIC Declaration on Human Rights. Scholars such as An-Na’im argue for reform from within Islamic thought. Others, such as Mashood Baderin (2003), find broad compatibility between international human rights and Islamic law. Others again see deep tensions. The Arab Charter (Lesson 2) is a separate, regional text.",
+      "**Islamic perspectives** are many. The [[cairo-declaration|Cairo Declaration on Human Rights in Islam]] (1990), adopted by the Organisation of the Islamic Conference (since 2011 the Organisation of Islamic Cooperation, OIC), made rights subject to Islamic law (Sharia). Critics said this narrowed freedoms of religion and expression and women’s equality. Supporters saw it as grounding rights in their own tradition. The OIC revised it in 2020 as the OIC Declaration on Human Rights. Scholars such as An-Na’im argue for reform from within Islamic thought. Others, such as Mashood Baderin (2003), find broad compatibility between international human rights and Islamic law. Others again see deep tensions. The Arab Charter (Lesson 2) is a separate, regional text.",
       "**Feminist critiques** start from the [[public-private-divide|public/private divide]]. In their account, early human rights law focused on what states do in public (prisons, courts, elections). It ignored, they argue, violence in homes and families, where many women suffer abuse. Charlotte Bunch’s “Women’s Rights as Human Rights” (1990) and Hilary Charlesworth, Christine Chinkin and Shelley Wright’s “Feminist Approaches to International Law” (1991) pushed that shift. CEDAW (1979) and the Vienna Declaration reflected it. Intersectional scholars add that “women” are not one group ({{intersectionality-ir}}).",
-      "**Postcolonial critiques**: Makau Mutua’s “Savages, Victims, and Saviors” (2001) argued that much human rights writing tells a story with three characters. In his reading, they are a [[savages-victims-saviours|savage]] state (usually in the Global South), a victim, and a Western saviour. Ratna Kapur (2018) and others warn that human rights can carry a “civilizing mission”. These critics mostly want a more plural, less hierarchical human rights practice, not its abolition. Compare [[twail|Third World Approaches to International Law (TWAIL)]], covered in the international law unit (see {{twail}})."
+      "**Postcolonial critiques**: Makau Mutua’s “Savages, Victims, and Saviors” (2001) argued that much human rights writing tells a story with three characters. In his reading, they are a [[savages-victims-saviours|savage]] state (usually in the Global South), a victim, and a Western savior. Ratna Kapur (2018) and others warn that human rights can carry a “civilizing mission”. These critics mostly want a more plural, less hierarchical human rights practice, not its abolition. Compare [[twail|Third World Approaches to International Law (TWAIL)]], covered in the international law unit (see {{twail}})."
     ]},
     {h:"Economic, social and cultural rights", body:[
       "During the Cold War the West stressed civil and political rights, while the Soviet bloc and many Global South states stressed economic and social ones. The ICESCR asks each state to take steps “to the maximum of its available resources” toward [[progressive-realisation|progressive realization]]. This covers rights to work, social security, food, housing, health and education. Critics read this as a reason to treat them as goals, not rights.",
@@ -486,7 +486,7 @@ ICA.addUnit({
     ]},
     {id:"e4u11-l4-x3", type:"match", q:"Match each critique or perspective to its author.", pairs:[
       ["Rights must be justified from within each culture’s own traditions","Abdullahi Ahmed An-Na’im","Cross-cultural legitimacy (1992)."],
-      ["Human rights writing often casts savages, victims and saviours","Makau Mutua","*Harvard International Law Journal* (2001)."],
+      ["Human rights writing often casts savages, victims and saviors","Makau Mutua","*Harvard International Law Journal* (2001)."],
       ["Violence against women in the home is a human rights issue","Charlotte Bunch","“Women’s Rights as Human Rights” (1990)."],
       ["Asian traditions also contain arguments for freedom and tolerance","Amartya Sen","“Human Rights and Asian Values” (1997)."],
       ["Universal concept, variable interpretation and implementation","Jack Donnelly","Relative universality."]
@@ -552,7 +552,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e4u11-l5", title:"Hard cases, and writing about human rights", minutes:65,
-   hook:{q:"In 2020 the UN Human Rights Committee published its views on a complaint by Ioane Teitiota, a man from Kiribati whom New Zealand had returned home after he sought protection from the effects of climate change. What did it decide?", options:["New Zealand had violated his right to life and must bring him back","Climate change can never be relevant to human rights","The case was outside the Committee’s powers","New Zealand had not violated his rights on the facts, but climate change could in future make return unlawful"], answer:3, reveal:"**No violation on the facts, but an important door left open.** The Committee found that New Zealand’s courts had properly assessed the risk. Yet it said that without strong national and international action, the effects of climate change could expose people to violations of their right to life. In its view, such violations would forbid sending them back. Hard cases like this, where rights, facts and state interests pull in different directions, are the subject of this lesson."},
+   hook:{q:"In 2020 the UN Human Rights Committee published its views on a complaint by Ioane Teitiota, a man from Kiribati whom New Zealand had returned home after he sought protection from the effects of climate change. What did it decide?", options:["New Zealand had violated his right to life and must bring him back","Climate change can never be relevant to human rights","The case was outside the Committee’s powers","No violation on the facts, but climate harm could one day bar such returns"], answer:3, reveal:"**No violation on the facts, but an important door left open.** The Committee found that New Zealand’s courts had properly assessed the risk. Yet it said that without strong national and international action, the effects of climate change could expose people to violations of their right to life. In its view, such violations would forbid sending them back. Hard cases like this, where rights, facts and state interests pull in different directions, are the subject of this lesson."},
    goals:[
      "Explain what makes a human rights case “hard” and how to describe one neutrally",
      "Explain non-refoulement under human rights law as well as refugee law, with Asia-Pacific cases",
@@ -626,10 +626,10 @@ ICA.addUnit({
       {t:"Only if the Security Council orders it", why:"Treaty obligations apply without any Security Council decision."}
     ]},
     {id:"e4u11-l5-x3", type:"mcq", q:"In *Big Brother Watch v. UK* (2021), what did the European Court’s Grand Chamber decide about bulk interception?", options:[
-      {t:"It is not unlawful as such, but must have end-to-end safeguards, which the UK regime then lacked in some respects", ok:true, why:"Right. The Court accepted bulk interception in principle but found safeguards insufficient."},
-      {t:"It is always unlawful under the Convention", why:"The Court did not find bulk interception unlawful in itself."},
-      {t:"States may intercept without any safeguards for security reasons", why:"The Court required strong safeguards."},
-      {t:"The Court refused to hear the case", why:"It decided the case."}
+      {t:"It is not unlawful as such but needs end-to-end safeguards", ok:true, why:"Right. The Court accepted bulk interception in principle but found that the UK regime then lacked some of the safeguards it needed."},
+      {t:"It is always unlawful under the Convention, whatever the safeguards", why:"The Court did not find bulk interception unlawful in itself."},
+      {t:"States may intercept in bulk without safeguards for security reasons", why:"The Court required strong safeguards."},
+      {t:"The Court refused to hear the case because it concerned security", why:"It decided the case."}
     ]},
     {id:"e4u11-l5-x4", type:"match", q:"Match each truth commission or concept to its feature.", pairs:[
       ["South Africa’s TRC","Amnesty for politically motivated crimes in exchange for full disclosure","Conditional amnesty."],
@@ -657,10 +657,10 @@ ICA.addUnit({
       {t:"Check dates and wording (“as of…”, neutral verbs, defined labels)", why:"A final check catches advocacy slips and outdated facts."}
     ]},
     {id:"e4u11-l5-x7", type:"mcq", q:"Which research question is best suited to a neutral, analytical seminar paper?", options:[
-      {t:"Why did some Asian states accept, and others note, UPR recommendations on the death penalty between 2008 and 2022?", ok:true, why:"Right. It asks for an explanation, has a clear scope and can be answered with evidence."},
-      {t:"Why must the world stop the death penalty now?", why:"This presumes the answer and calls for a campaign, not analysis."},
-      {t:"Is the death penalty evil?", why:"A purely moral question without a scope or method; fine for philosophy, weak for an IR seminar paper."},
-      {t:"What is the death penalty?", why:"Too descriptive: there is no puzzle to explain."}
+      {t:"Why did some Asian states support, and others note, UPR death penalty recommendations (2008–2022)?", ok:true, why:"Right. It asks for an explanation, has a clear scope and can be answered with evidence."},
+      {t:"Why must the world act now to stop the death penalty in every country?", why:"This presumes the answer and calls for a campaign, not analysis."},
+      {t:"Is the death penalty evil, and should every state abolish it at once?", why:"A purely moral question without a scope or method; fine for philosophy, weak for an IR seminar paper."},
+      {t:"What is the death penalty, and which countries still use it today?", why:"Too descriptive: there is no puzzle to explain."}
     ]},
     {id:"e4u11-l5-x8", type:"explain", q:"Governments say bulk collection of communications data is needed against terrorism. Privacy advocates say it is disproportionate by design. Explain how the limitation test (legality, legitimate aim, necessity and proportionality) structures this disagreement. Explain also why the disagreement turns mostly on the last step.", size:"3–5 sentences", hint:"Governments almost always cite a legitimate aim.", model:"The test asks three questions in order. Is the measure provided by a clear, public law? Does it pursue a legitimate aim, such as national security or public order? And is it necessary and proportionate: is there a less restrictive option, and how much does it cost everyone else? Governments can usually point to a law and a legitimate aim, so the real disagreement is over the third. Advocates and several UN experts argue that collecting everyone’s data is disproportionate by design. Governments reply that oversight makes it lawful, and the European Court in *Big Brother Watch* (2021) held that bulk interception needs end-to-end safeguards but isn’t unlawful as such.", points:["Names the three parts of the test in order", "Explains that governments usually meet the legality and aim steps", "Explains what necessity and proportionality ask", "Attributes both positions on bulk collection", "Uses *Big Brother Watch* or another case from the lesson"]}
    ],
@@ -737,27 +737,27 @@ ICA.addUnit({
      {t:"The constant score shows selection bias in which kinds of states ratify treaties", why:"Selection bias is about which states join treaties. Fariss’s point is about how the scores themselves are produced."}]},
    {id:"e4u11-cp08", lesson:"e4u11-l3", level:3, q:"A dictatorship ratifies several human rights treaties within a year and praises its own record at its UPR, yet its practices don’t change. Which pair of readings best explains the gap?", options:[
      {t:"Moravcsik’s lock-in and Simmons’s mobilization", why:"Lock-in describes new democracies binding their successors, and mobilization needs citizens able to use the treaty. Neither fits a closed dictatorship."},
-     {t:"A realist would call the machinery cheap talk; Hathaway’s “expressive function” says ratifying sends a low-cost signal that can replace real change", ok:true, why:"Right. This combines Lesson 2 (IR lenses on the machinery) with Lesson 3 (Hathaway’s explanation of the commitment–compliance gap)."},
+     {t:"Realist “cheap talk” and Hathaway’s expressive function of treaties", ok:true, why:"Right. A realist calls the machinery cheap talk, and Hathaway’s expressive function says ratifying sends a low-cost signal that can replace real change. This combines Lesson 2 (IR lenses on the machinery) with Lesson 3 (Hathaway’s explanation of the commitment–compliance gap)."},
      {t:"The state has reached rule-consistent behavior, the final phase of the spiral model", why:"Rule-consistent behavior means practice follows the rules. Here practice hasn’t changed."},
      {t:"Liberal institutionalism: reviews produce public facts, so practice must already have improved", why:"Producing information doesn’t mean practice has improved. The scenario says it hasn’t."}]},
    {id:"e4u11-cp09", lesson:"e4u11-l4", level:1, q:"Amina, a legal scholar, argues for ending child marriage using arguments from within her own religious and legal tradition, and invites dialogue with other traditions. Whose approach is this closest to?", options:[
      {t:"Radical relativism", why:"Radical relativism treats culture as the only source of moral validity, so it gives no basis for arguing for change across traditions."},
-     {t:"Makau Mutua’s “savages, victims and saviours” critique", why:"Mutua criticizes how human rights stories cast their characters. Amina is building support for a right from inside her tradition."},
+     {t:"Makau Mutua’s “savages, victims and saviors” critique", why:"Mutua criticizes how human rights stories cast their characters. Amina is building support for a right from inside her tradition."},
      {t:"Vasak’s three generations of rights", why:"Vasak’s scheme classifies kinds of rights. It isn’t a method for justifying rights within a culture."},
      {t:"An-Na’im’s cross-cultural legitimacy", ok:true, why:"Right. An-Na’im argued that rights last when people can justify them from within their own traditions, through internal and cross-cultural dialogue."}]},
    {id:"e4u11-cp10", lesson:"e4u11-l4", level:2, q:"Marco believes his state has violated his right to food. Can he take a complaint to a UN body?", options:[
      {t:"No: economic and social rights are only goals, so no complaint procedure exists", why:"An optional protocol to the ICESCR (2008, in force 2013) allows individual complaints. General Comment No. 3 sets minimum core obligations."},
      {t:"Yes, to the Security Council, which can enforce the right", why:"The Security Council doesn’t hear individual human rights complaints."},
-     {t:"Yes, if his state has ratified the ICESCR’s Optional Protocol; the committee’s views are not enforceable, though many argue states must consider them in good faith", ok:true, why:"Right. This combines Lesson 4 (the 2008 Optional Protocol on economic and social rights) with Lesson 2 (complaints need an optional protocol, and “views” can’t be enforced)."},
+     {t:"Yes, if his state has ratified the ICESCR’s Optional Protocol", ok:true, why:"Right. The committee’s views are not enforceable, though many argue states must consider them in good faith. This combines Lesson 4 (the 2008 Optional Protocol on economic and social rights) with Lesson 2 (complaints need an optional protocol, and “views” can’t be enforced)."},
      {t:"Yes, any individual from any state may complain, without using national courts first", why:"Complaints are possible only against states that accepted the procedure. Domestic remedies must normally be used up first."}]},
    {id:"e4u11-cp11", lesson:"e4u11-l5", level:3, q:"A minister argues: “The three-part test allows torture if a law permits it, the aim is national security and it is proportionate to an imminent attack.” What is the best reply?", options:[
      {t:"The ban on torture is absolute, so no balancing test applies to it", ok:true, why:"Right. Some rights, such as the ban on torture, are absolute and allow no balancing at all, whatever the law or aim. The three-part test is for restrictable rights such as privacy or expression."},
      {t:"He is right, as long as the law allowing it is published in advance", why:"Being provided by law is one part of the test for restrictable rights. It can’t make torture lawful."},
      {t:"He is right, but only for detainees who are not citizens of the state", why:"The ban on torture protects every person. Human rights law even forbids sending anyone to face torture abroad."},
      {t:"He is right if a truth commission later grants the officials an amnesty", why:"An amnesty decision years later can’t make an act lawful at the time, and torture is never permitted."}]},
-   {id:"e4u11-cp12", lesson:"e4u11-l5", level:3, q:"A draft paragraph reads: “A barbaric regime brutalised helpless villagers until heroic Western NGOs came to save them.” Which feedback best uses the unit?", options:[
+   {id:"e4u11-cp12", lesson:"e4u11-l5", level:3, q:"A draft paragraph reads: “A barbaric regime brutalized helpless villagers until heroic Western NGOs came to save them.” Which feedback best uses the unit?", options:[
      {t:"It is fine, because NGO accounts are neutral", why:"The unit says to treat every source as having a position, including NGOs, governments and UN bodies."},
-     {t:"It tells Mutua’s savage–victim–saviour story; use neutral verbs, attribute claims, and add the government’s reply and local actors", ok:true, why:"Right. This combines Lesson 4 (Mutua’s critique) with Lesson 5 (description, attribution and clearly marked evaluation)."},
+     {t:"It tells Mutua’s savage–victim–savior story; describe and attribute instead", ok:true, why:"Right. Use neutral verbs, attribute claims, and add the government’s reply and local actors. This combines Lesson 4 (Mutua’s critique) with Lesson 5 (description, attribution and clearly marked evaluation)."},
      {t:"Remove only the word “heroic”; the rest is plain description", why:"“Barbaric”, “brutalized” and “helpless” are also evaluative and unattributed, and the whole story shape is the problem."},
      {t:"Replace it with the government’s account, because official sources are neutral", why:"Swapping one side’s story for the other’s isn’t neutral. Attribute both and describe the evidence."}]},
   ],
@@ -773,7 +773,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Long histories.** Natural rights theory (Locke), the English Bill of Rights (1689), the American and French declarations (1776, 1789), the Haitian Revolution and anti-slavery campaigns. Lynn Hunt’s *Inventing Human Rights* (2007) adds a cultural argument about empathy. Critics call much of this anachronism: older texts speak of duties and justice, and the revolutionary rights were for citizens.",
-      "**The 1970s breakthrough.** Moyn’s *The Last Utopia* (2010) argues that human rights became a movement holding governments to account anywhere only after anti-colonial and socialist utopias lost appeal. Markers: the Helsinki Final Act (1975), Amnesty International’s Nobel Prize (1977), Carter’s foreign policy.",
+      "**The 1970s breakthrough.** Moyn’s *The Last Utopia* (2010) argues that human rights became a movement holding governments to account anywhere only after anti-colonial and socialist utopias lost appeal. His markers are the Helsinki Final Act (1975), Amnesty International’s Nobel Prize (1977) and Carter’s foreign policy.",
       "**The 1940s and the Global South.** Sikkink’s *Evidence for Hope* (2017), Glendon’s “forgotten crucible” (2003) and Waltz (2001) stress Latin American and small-state roles in 1945–48. Burke (2010) and Jensen (2016) show decolonizing states driving law in the 1960s, such as the convention against racial discrimination (1965).",
       "**Empire.** Mazower’s *No Enchanted Palace* (2009) shows that some UN founders hoped to preserve empire."
      ],
@@ -798,10 +798,10 @@ ICA.addUnit({
       {key:"The drafters agreed on the rights without agreeing on why people have them."}
      ],
      builder:[
-      "**Process.** The Commission first met in January 1947; a drafting committee of eight states prepared texts; the Commission approved a draft in June 1948; the General Assembly’s Third Committee, chaired by Malik, debated it article by article in autumn 1948.",
+      "**Process.** The Commission first met in January 1947; a drafting committee of eight states prepared texts; the Commission approved a draft in June 1948; the General Assembly’s Third Committee, chaired by Malik, debated it article by article in fall 1948.",
       "**Contributions.** Chang drew on Confucian thought (the word “conscience” in Article 1 is often linked to *ren*) and resisted grounding the text in any single religion. Hernán Santa Cruz of Chile pressed for economic and social rights. Women delegates, including Minerva Bernardino, Begum Shaista Ikramullah, Lakshmi Menon and Hansa Mehta, pressed for equality language.",
-      "**Abstentions.** Six communist states, the Soviet Union and its allies plus Yugoslavia (on sovereignty and economic rights), Saudi Arabia (mainly on changing religion and on marriage) and South Africa (on equality).",
-      "**Studies.** Morsink (1999) on drafting intent, article by article; Glendon, *A World Made New* (2001); Waltz (2001) on small states."
+      "**Abstentions.** Six communist states (the Soviet Union, its allies and Yugoslavia) abstained over sovereignty and economic rights. Saudi Arabia objected mainly to the articles on changing religion and on marriage, and South Africa to the equality provisions.",
+      "**Studies.** Morsink (1999) traces the drafters’ intent article by article. Glendon’s *A World Made New* (2001) tells the story around Roosevelt, and Waltz (2001) shows the role of small states."
      ],
      pro:[
       "**Philosophy.** The UNESCO inquiry of 1947 showed agreement on rights without shared foundations (Maritain’s “on condition that no one asks us why”). Scholars debate whether this is a strength (overlapping practical agreement) or a weakness (no answer to relativist challenges).",
@@ -824,11 +824,11 @@ ICA.addUnit({
       {key:"The UN human rights system works by making information public and asking states to answer for it."}
      ],
      builder:[
-      "**Treaty bodies** (ten, for nine core treaties): review state reports and issue concluding observations; write general comments; decide individual complaints against states that accepted the procedure; some run inquiries.",
-      "**Human Rights Council** (2006): 47 states elected by regional group for three years; the General Assembly can suspend members (Libya 2011, Russia 2022). Creates special procedures and commissions of inquiry.",
-      "**Universal Periodic Review** (since 2008): every UN member is reviewed by its peers about every four to five years; the reviewed state supports or notes recommendations. In 2025 the United States did not take part in its scheduled review; the Council rescheduled it, most recently for 10 November 2026.",
-      "**Special procedures**: unpaid independent experts with thematic or country mandates; visits only by invitation.",
-      "**OHCHR** (1993): the secretariat, led by the High Commissioner (Volker Türk since 2022, reappointed in 2026)."
+      "**Treaty bodies** (ten, for nine core treaties) review state reports and issue concluding observations. They write general comments and decide individual complaints against states that accepted the procedure. Some also run inquiries.",
+      "**Human Rights Council** (2006). Its 47 member states are elected by regional group for three years, and the General Assembly can suspend members (it did so with Libya in 2011 and Russia in 2022). The Council creates special procedures and commissions of inquiry.",
+      "**Universal Periodic Review** (since 2008): every UN member is reviewed by its peers about every four to five years; the reviewed state supports or notes recommendations. In 2025 the United States did not take part in its scheduled review; the Council rescheduled it for 10 November 2026, and the United States did not take part again.",
+      "**Special procedures** are unpaid independent experts with thematic or country mandates. They visit countries only by invitation.",
+      "**OHCHR** (1993) is the secretariat, led by the High Commissioner (Volker Türk since 2022, reappointed in 2026)."
      ],
      pro:[
       "**Politics.** Votes on country situations, such as the 2022 rejection (19–17–11) of a debate on OHCHR’s Xinjiang assessment, show coalitions cutting across regions. Critics variously see selectivity against some states or leniency toward powerful ones.",
@@ -880,8 +880,8 @@ ICA.addUnit({
       {key:"Today most scholars think treaties work through domestic politics, under particular conditions, rather than on their own."}
      ],
      builder:[
-      "**Hathaway (2002, *Yale Law Journal*)**: ratification not generally associated with better practices, sometimes with worse; the **expressive function** lets states gain approval cheaply. Goodman and Jinks (2003) criticized the data and the model.",
-      "**Simmons (2009)**: three mechanisms (agenda setting, litigation, mobilization); largest effects in transitional or partially democratic states; evidence on CEDAW, the torture convention and others.",
+      "**Hathaway (2002, *Yale Law Journal*)** found that ratification was not generally associated with better practices, and sometimes with worse ones. In her account, the **expressive function** of treaties lets states gain approval cheaply. Goodman and Jinks (2003) criticized the data and the model.",
+      "**Simmons (2009)** proposed three mechanisms: agenda setting, litigation and mobilization. She found the largest effects in transitional or partially democratic states, with evidence on CEDAW, the torture convention and others.",
       "**Selection and confounding.** Vreeland (2008) showed why correlations mislead: multi-party dictatorships both torture more and are more likely to join the torture convention.",
       "**Data.** The Political Terror Scale, CIRI and V-Dem rely on reports; Fariss (2014) argued that a rising standard of accountability hides improvement.",
       "**Shaming.** Hafner-Burton (2008) found mixed effects of naming and shaming."
@@ -902,7 +902,7 @@ ICA.addUnit({
      starter:[
       "The **spiral model** describes how a government that abuses rights can be pushed, step by step, toward respecting them. Pressure comes from **above** (foreign governments, UN bodies, international NGOs) and from **below** (domestic groups).",
       "The five steps are: repression, denial, tactical concessions, accepting the rules (prescriptive status) and finally behaving according to them.",
-      {key:"Small concessions made to reduce pressure can open space for domestic groups, which is how the spiral moves upwards."}
+      {key:"Small concessions made to reduce pressure can open space for domestic groups, which is how the spiral moves upward."}
      ],
      builder:[
       "**Origins.** Risse, Ropp and Sikkink, *The Power of Human Rights: International Norms and Domestic Change* (1999), built on Keck and Sikkink’s boomerang pattern (1998). Cases included Kenya, Uganda, South Africa, Tunisia, Morocco, Indonesia, the Philippines, Chile, Guatemala, Poland and Czechoslovakia.",
@@ -928,11 +928,11 @@ ICA.addUnit({
       {key:"The debate was never simply “Asia versus the West”: voices on every side came from every region."}
      ],
      builder:[
-      "**Donnelly (1984)**: radical, strong and weak relativism. **An-Na’im (1992)**: cross-cultural legitimacy through internal and cross-cultural dialogue.",
+      "**Donnelly (1984)** distinguished radical, strong and weak relativism. **An-Na’im (1992)** argued for cross-cultural legitimacy through dialogue inside and between cultures.",
       "**1993.** The Bangkok Declaration of Asian governments (April) accepted universality but stressed “national and regional particularities”, sovereignty and development; Asia-Pacific NGOs’ own Bangkok declaration stressed that rights are rooted in many cultures. The Vienna Declaration (June) said all rights are “universal, indivisible and interdependent and interrelated”.",
-      "**Asian values** (Lee Kuan Yew, Mahathir; replies by Kim Dae-jung and Amartya Sen 1997).",
-      "**Islamic perspectives**: the Cairo Declaration (1990), revised as the OIC Declaration on Human Rights (2020); reformist (An-Na’im), compatibility (Baderin) and tension readings.",
-      "**Feminist** (Bunch 1990; Charlesworth, Chinkin and Wright 1991) and **postcolonial** critiques (Mutua 2001; Kapur 2018)."
+      "**Asian values.** Lee Kuan Yew and Mahathir Mohamad argued that community and order suited Asian societies; Kim Dae-jung and Amartya Sen (1997) replied that Asian traditions also support freedom.",
+      "**Islamic perspectives.** The Cairo Declaration (1990) was revised as the OIC Declaration on Human Rights (2020). Scholars read the relationship in different ways: reform from within (An-Na’im), broad compatibility (Baderin) or deep tension.",
+      "**Feminist and postcolonial critiques.** Feminist scholars (Bunch 1990; Charlesworth, Chinkin and Wright 1991) challenged the public/private divide. Postcolonial critics (Mutua 2001; Kapur 2018) questioned the savior story and the “civilizing mission”."
      ],
      pro:[
       "**Power and culture.** Many scholars note that culture is often invoked by governments, not by the people affected, and ask who speaks for a culture. Others note that universalist criticism is often directed selectively at weaker states.",
@@ -953,9 +953,9 @@ ICA.addUnit({
       {key:"Progressive does not mean optional: every state must show it is taking steps and protecting a minimum core."}
      ],
      builder:[
-      "**Obligations.** ICESCR Article 2(1): take steps “to the maximum of its available resources” toward progressive realization. The treaty committee’s General Comment No. 3 (1990) set **minimum core obligations** and stressed immediate duties.",
+      "**Obligations.** Article 2(1) of the ICESCR asks each state to take steps “to the maximum of its available resources” toward progressive realization. The treaty committee’s General Comment No. 3 (1990) set **minimum core obligations** and stressed immediate duties.",
       "**Justiciability.** Courts have enforced these rights: South Africa’s *Grootboom* (2000) on housing; India’s right-to-food orders from 2001; the African Commission’s *SERAC* (2001). The Optional Protocol (2008, in force 2013) allows individual complaints.",
-      "**Collective rights.** The Declaration on the Right to Development (1986; 146–1–8) and the General Assembly’s 2022 recognition of a right to a clean, healthy and sustainable environment (161–0–8)."
+      "**Collective rights.** Examples are the Declaration on the Right to Development (1986, adopted 146–1–8) and the General Assembly’s 2022 recognition of a right to a clean, healthy and sustainable environment (161–0–8)."
      ],
      pro:[
       "**Debates.** Some philosophers and governments see these rights as policy goals rather than rights; Shue’s *Basic Rights* (1980) argued that subsistence is as basic as security. Cold War politics shaped the split into two covenants.",
@@ -982,7 +982,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Treaty talks.** A Council working group (since 2014, launched by Ecuador and South Africa) has negotiated a binding instrument; by November 2026 there had been several revised drafts and twelve sessions (the latest in October 2026), but no agreed text.",
-      "**Positions.** Supporters of binding rules argue voluntary approaches leave gaps and uneven competition; many business groups and some governments argue for flexibility, costs and legal certainty; some Global South governments warn that due diligence can become a trade barrier. NGOs described the 2026 EU changes as a weakening; business groups as simplification.",
+      "**Positions.** Supporters of binding rules argue voluntary approaches leave gaps and uneven competition; many business groups and some governments argue for flexibility, costs and legal certainty; some Global South governments warn that due diligence can become a trade barrier. NGOs described the 2026 EU changes as a weakening, while business groups described them as simplification.",
       {tip:"Analyze a company policy by checking for named risks, a due diligence process, a grievance mechanism and evidence of remedy."}
      ]
     },
@@ -1001,11 +1001,11 @@ ICA.addUnit({
      ],
      builder:[
       "**Milestones.** Snowden’s disclosures (2013); General Assembly resolution on the right to privacy in the digital age (December 2013); a special rapporteur on privacy (2015).",
-      "**Cases.** *Big Brother Watch v. UK* (Grand Chamber, 2021): bulk interception allowed with end-to-end safeguards, which the UK regime then lacked; *Puttaswamy* (India, 2017): privacy a fundamental right; *Schrems II* (CJEU, 2020): EU–US data transfers.",
+      "**Cases.** In *Big Brother Watch v. UK* (Grand Chamber, 2021) the European Court allowed bulk interception with end-to-end safeguards, which the UK regime then lacked. In *Puttaswamy* (2017) India’s Supreme Court held that privacy is a fundamental right. In *Schrems II* (2020) the EU Court of Justice struck down an EU–US data transfer arrangement.",
       "**Spyware.** The Pegasus Project (2021) reported targeting of journalists and activists; the maker said it sells only to vetted governments."
      ],
      pro:[
-      "**Positions.** Security agencies and many governments: bulk powers are necessary and oversight makes them lawful. Privacy groups and several UN experts: bulk collection is disproportionate by design. Some states, notably China and Russia, frame the internet as a domain of state sovereignty; Western governments and many NGOs reject that framing for rights purposes.",
+      "**Positions.** Security agencies and many governments argue that bulk powers are necessary and that oversight makes them lawful. Privacy groups and several UN experts argue that bulk collection is disproportionate by design. Some states, notably China and Russia, frame the internet as a domain of state sovereignty; Western governments and many NGOs reject that framing for rights purposes.",
       "**Critiques of the case law.** Some commentators, such as the International Commission of Jurists, argued that *Big Brother Watch* legitimized mass surveillance; others saw its safeguards as a realistic standard.",
       {tip:"Use the three-part test (law, legitimate aim, necessity and proportionality) to structure any surveillance case, and attribute each side’s evidence."}
      ]
@@ -1023,9 +1023,9 @@ ICA.addUnit({
       {key:"The central debate is whether truth can substitute for justice, or should come with it."}
      ],
      builder:[
-      "**South Africa** (TRC, Act of 1995, chaired by Desmond Tutu): committees on human rights violations, amnesty and reparation; conditional amnesty for full disclosure of politically motivated crimes; main report to Mandela in October 1998.",
-      "**Timor-Leste** (CAVR, 2001–2005): mandate April 1974–October 1999; report *Chega!* (2005) estimated at least 102,800 conflict-related deaths; a Community Reconciliation Process for lesser offenses; later a joint Indonesia–Timor-Leste Commission of Truth and Friendship (report 2008).",
-      "**Others.** Argentina (1984), Sierra Leone, South Korea (2005–2010), the Solomon Islands (report 2012), Canada (2015)."
+      "**South Africa.** The TRC was created by an Act of 1995 and chaired by Desmond Tutu. It had committees on human rights violations, amnesty and reparation, and it offered conditional amnesty for full disclosure of politically motivated crimes. Its main report went to Mandela in October 1998.",
+      "**Timor-Leste.** The CAVR (2001–2005) covered April 1974 to October 1999. Its report *Chega!* (2005) estimated at least 102,800 conflict-related deaths. It ran a Community Reconciliation Process for lesser offenses. A joint Indonesia–Timor-Leste Commission of Truth and Friendship followed (report 2008).",
+      "**Others.** Commissions also worked in Argentina (report 1984), Sierra Leone, South Korea (2005–2010), the Solomon Islands (report 2012) and Canada (report 2015)."
      ],
      pro:[
       "**Debates.** Mamdani (2002) argued that the TRC individualized apartheid; victims’ families challenged amnesty in court (1996). In Timor-Leste, leaders prioritized relations with Indonesia; victims’ groups pressed for prosecutions and reparations.",
@@ -1072,7 +1072,7 @@ ICA.addUnit({
       "Her honors include the Grawemeyer Award for *Activists Beyond Borders* and election to the British Academy (2020)."
      ],
      pro:[
-      "**Debates.** With Moyn over the origins of human rights; with Hopgood and Posner over whether the system is in decline; with quantitative skeptics over data (Clark and Sikkink 2013 on information effects).",
+      "**Debates.** She has debated Moyn over the origins of human rights, Hopgood and Posner over whether the system is in decline, and quantitative skeptics over data (Clark and Sikkink 2013 on information effects).",
       "**Critiques.** Critics argue that her early cases were chosen because change happened, and that the networks she studied were Western-led; she has replied by stressing Global South agency and by studying failures as well as successes."
      ]
     },
@@ -1094,7 +1094,7 @@ ICA.addUnit({
       "**Other work.** *Who Adjusts?* (1994) on interwar economic policy; research on international borders and the diffusion of policies."
      ],
      pro:[
-      "**Method.** The book combined large-N statistics with case studies, a model of mixed methods in IR (see {{regression-causal-inference}}).",
+      "**Method.** The book combined statistics on many countries with case studies, a model of mixed methods in IR (see {{regression-causal-inference}}).",
       "**Critiques.** Some argue that effects are small and hard to separate from democratization; others that her focus on ratification misses non-treaty pathways such as aid and trade conditions."
      ]
     },
@@ -1142,8 +1142,8 @@ ICA.addUnit({
    {id:"cross-cultural-legitimacy", term:"Cross-cultural legitimacy", def:"An-Na’im’s idea that rights last only when people can justify them from within their own traditions, through internal and cross-cultural dialogue.", codex:"universalism-relativism-debate"},
    {id:"bangkok-declaration", term:"Bangkok Declaration (1993)", def:"The declaration of Asian governments before the Vienna conference, accepting universality but stressing national and regional particularities, sovereignty and development.", codex:"universalism-relativism-debate"},
    {id:"vienna-declaration", term:"Vienna Declaration and Programme of Action", def:"The 1993 World Conference text stating that all human rights are “universal, indivisible and interdependent and interrelated”.", codex:"universalism-relativism-debate"},
-   {id:"cairo-declaration", term:"Cairo Declaration on Human Rights in Islam", def:"A 1990 declaration of the Organisation of Islamic Cooperation framing rights within Islamic law; revised in 2020 as the OIC Declaration on Human Rights.", codex:"universalism-relativism-debate"},
-   {id:"savages-victims-saviours", term:"Savages–victims–saviours", def:"Makau Mutua’s phrase (2001) for a story human rights writing often tells: a savage state, a victim and a Western saviour.", codex:"universalism-relativism-debate"},
+   {id:"cairo-declaration", term:"Cairo Declaration on Human Rights in Islam", def:"A 1990 declaration of the Organisation of the Islamic Conference (now the Organisation of Islamic Cooperation, OIC) framing rights within Islamic law; revised in 2020 as the OIC Declaration on Human Rights.", codex:"universalism-relativism-debate"},
+   {id:"savages-victims-saviours", term:"Savages–victims–saviors", def:"Makau Mutua’s phrase (2001) for a story human rights writing often tells: a savage state, a victim and a Western savior.", codex:"universalism-relativism-debate"},
    {id:"progressive-realisation", term:"Progressive realization", def:"The ICESCR duty to take steps, to the maximum of available resources, toward full realization of economic, social and cultural rights over time.", codex:"economic-social-cultural-rights"},
    {id:"minimum-core-obligations", term:"Minimum core obligations", def:"Essential levels of rights such as food, basic health care, shelter and education that every state must ensure at once, according to the ICESCR committee.", codex:"economic-social-cultural-rights"},
    {id:"justiciability", term:"Justiciability", def:"Whether a right can be enforced by courts; long debated for economic and social rights.", codex:"economic-social-cultural-rights"},
@@ -1186,7 +1186,7 @@ ICA.addUnit({
      {t:"Old documents are too difficult for modern readers to understand", why:"The point is about concepts, not difficulty."},
      {t:"Long histories focus too much on the 1970s", why:"Long histories reach much further back; the 1970s focus is Moyn’s."},
      {t:"Long histories ignore Europe", why:"Most long histories are, if anything, centered on Europe."}]},
-   {id:"e4u11-q06", lesson:"e4u11-l1", level:3, q:"Oluwaseun argues: “Since most of Africa was colonised in 1948, the UDHR cannot claim universal legitimacy.” Which reply best reflects the scholarship?", options:[
+   {id:"e4u11-q06", lesson:"e4u11-l1", level:3, q:"Oluwaseun argues: “Since most of Africa was colonized in 1948, the UDHR cannot claim universal legitimacy.” Which reply best reflects the scholarship?", options:[
      {t:"The absence is real, but new states soon reshaped rights law", ok:true, why:"Right. Burke, Jensen and others show that newly independent states soon adopted and reshaped human rights law, for example with ICERD in 1965. A balanced answer accepts the fact and adds the later evidence."},
      {t:"The claim is false because African states drafted the UDHR", why:"Most of Africa was indeed absent in 1948."},
      {t:"Legitimacy depends only on the vote count in 1948", why:"Legitimacy is a broader question that includes later acceptance and use."},
@@ -1223,7 +1223,7 @@ ICA.addUnit({
      {t:"Only the Security Council can ask questions about prisons", why:"Special procedures and treaty bodies regularly address detention."},
      {t:"Nothing can be done without a treaty body’s judgment", why:"Treaty bodies do not issue judgments, and other tools exist."}]},
    {id:"e4u11-q13", lesson:"e4u11-l2", level:1, q:"What are the Paris Principles?", options:[
-     {t:"UN standards (1993) for the independence and mandate of national human rights institutions", ok:true, why:"Correct: they guide the accreditation of NHRIs."},
+     {t:"UN standards (1993) for national human rights institutions", ok:true, why:"Correct. They set standards for the independence, mandate and funding of NHRIs and guide their accreditation."},
      {t:"The rules of the European Court of Human Rights", why:"The Court follows the European Convention and its rules of court."},
      {t:"The principles of the Paris climate agreement", why:"A different instrument altogether."},
      {t:"The 1948 rules for drafting the UDHR", why:"The UDHR was adopted in Paris, but the Paris Principles date from 1993."}]},
@@ -1284,7 +1284,7 @@ ICA.addUnit({
      {t:"Repression", why:"The government is already engaging with outside pressure."},
      {t:"Rule-consistent behavior", why:"Practice has not yet changed overall."}]},
    {id:"e4u11-q25", lesson:"e4u11-l3", level:2, q:"What did Christopher Fariss (2014) argue about human rights data?", options:[
-     {t:"Monitors have become stricter over time, so constant scores can hide improvement", ok:true, why:"Right: the changing standard of accountability."},
+     {t:"Stricter monitors can make constant scores hide improvement", ok:true, why:"Right. This is the changing standard of accountability: monitors look harder and judge more strictly over time."},
      {t:"Human rights data are fabricated", why:"He argued for correcting a bias, not that data are fabricated."},
      {t:"Human rights have worsened everywhere since 1980", why:"His corrected estimates suggest improvement."},
      {t:"Only government statistics should be used", why:"The datasets rely mainly on NGO and State Department reports."}]},
@@ -1335,8 +1335,8 @@ ICA.addUnit({
      {t:"The directive now applies to all companies of any size", why:"The amendments raised the thresholds."},
      {t:"Nothing changed", why:"Significant amendments were adopted."}]},
    {id:"e4u11-q35", lesson:"e4u11-l4", level:2, q:"Makau Mutua’s “savages, victims and saviors” critique argues that human rights discourse often…", options:[
-     {t:"casts Western actors as saviours", ok:true, why:"Right. It casts Global South states as savages and their people as victims. Mutua wants a less hierarchical practice."},
-     {t:"ignores the role of NGOs entirely", why:"His critique includes Western NGOs among the “saviours”."},
+     {t:"casts Western actors as saviors", ok:true, why:"Right. It casts Global South states as savages and their people as victims. Mutua wants a less hierarchical practice."},
+     {t:"ignores the role of NGOs entirely", why:"His critique includes Western NGOs among the “saviors”."},
      {t:"is too focused on economic rights", why:"Not his argument."},
      {t:"should be abolished", why:"Mutua argues for reconstruction, not abolition."}]},
    {id:"e4u11-q36", lesson:"e4u11-l4", level:3, q:"A government argues that a binding business and human rights treaty would harm investment, while a coalition of NGOs argues that voluntary principles leave victims without remedy. As of November 2026, what was the status of the treaty talks?", options:[
@@ -1361,7 +1361,7 @@ ICA.addUnit({
      {t:"Climate change is irrelevant to human rights", why:"The Committee said it could be relevant."},
      {t:"The case was inadmissible", why:"The Committee examined the merits."}]},
    {id:"e4u11-q40", lesson:"e4u11-l5", level:1, q:"What was distinctive about South Africa’s Truth and Reconciliation Commission?", options:[
-     {t:"Conditional amnesty for politically motivated crimes in exchange for full disclosure", ok:true, why:"Correct: amnesty for truth, decided by its Amnesty Committee."},
+     {t:"Amnesty in exchange for full disclosure", ok:true, why:"Correct. It offered conditional amnesty for politically motivated crimes in exchange for the whole truth, decided by its Amnesty Committee."},
      {t:"It prosecuted all perpetrators in an international court", why:"It was not a court and offered amnesty."},
      {t:"It was run by the United Nations", why:"It was a national body created by South African law."},
      {t:"It refused to hear victims", why:"Victims’ hearings were central to its work."}]},

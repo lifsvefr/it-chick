@@ -293,7 +293,7 @@ ICA.addUnit({
        "Register for free at english-corpora.org and open COCA.",
        "Search for a pair such as *find out* and *discover*, or *put off* and *postpone*. Look at the frequency of each and at the text types (spoken, fiction, news, academic).",
        "Read at least ten example lines for each. Write what you found in general terms: which one is more usual in speech, and which one appears more in academic writing."
-     ], write:"Pair… what I noticed… spoken vs academic… my conclusion and one limit…"},
+     ], write:"Pair… what I noticed… spoken or academic… my conclusion and one limit…"},
      {t:"Write a short message with five verbs", how:[
        "Write a message to a friend or a coworker, about 60 words, about a plan that changed. Use five multi-word verbs, for example *call off*, *put off*, *look into*, *come up with* and *get back to*.",
        "Check each pronoun object. Check each preposition after *look forward to* or *get used to*.",

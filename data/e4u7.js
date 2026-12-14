@@ -54,10 +54,10 @@ ICA.addUnit({
       {list:[
         "**Asia.** Duncan McCargo’s chapter on Asian media used the phrase **“partisan polyvalence”**. In his account, media in countries such as Thailand play many shifting political roles at once, so a single “degree of parallelism” misleads.",
         "**China.** Party-state media coexist with intense commercial competition. Scholars debate whether market reforms since the 1990s loosened party control or made it more sophisticated.",
-        "**Japan.** A strong public broadcaster (NHK), very large national dailies, and [[kisha-club|kisha clubs]], press clubs attached to ministries and parties. Critics say the clubs encourage closeness to officials and exclude freelancers and foreign reporters. Defenders say they secure access and accuracy.",
+        "**Japan.** Japan has a strong public broadcaster (NHK) and very large national dailies. It also has [[kisha-club|kisha clubs]], press clubs attached to ministries and parties. Critics say the clubs encourage closeness to officials and exclude freelancers and foreign reporters. Defenders say they secure access and accuracy.",
         "**Latin America, Africa, the Middle East.** Parts of Latin America have concentrated family or political ownership of broadcasters. Some public broadcasters were rebuilt, such as South Africa’s SABC after apartheid. There are also state-funded international channels such as Qatar’s Al Jazeera ({{international-broadcasting|international broadcasting}} is covered in this track’s unit on soft power and public diplomacy). Andrew Chadwick’s *The Hybrid Media System* (2013) adds that old and new media now mix everywhere."
       ]},
-      {ex:"Brazil: a large commercial market led for decades by one dominant TV network. Many regional broadcasters have been owned by politicians or their families. Brazilian scholars call this pattern “electronic coronelismo”. High ownership-based parallelism, a weak public broadcaster, an active state in licensing.\nSouth Korea: mass-circulation national dailies that scholars often describe as split between conservative and progressive camps. The public broadcasters’ leadership appointments have been contested after changes of government. High parallelism, strong professional identity, a state with influence through appointments.\nNeither fits one model cleanly, which is the point: the dimensions travel better than the three boxes.", label:"Worked example: placing two systems"},
+      {ex:"Brazil has a large commercial market, led for decades by one dominant TV network. Many regional broadcasters have been owned by politicians or their families. Brazilian scholars call this pattern “electronic coronelismo”. The result is high parallelism through ownership, a weak public broadcaster and an active state in licensing.\nSouth Korea has mass-circulation national dailies that scholars often describe as split between conservative and progressive camps. The public broadcasters’ leadership appointments have been contested after changes of government. The result is high parallelism, a strong professional identity and a state with influence through appointments.\nNeither fits one model cleanly, which is the point: the dimensions travel better than the three boxes.", label:"Worked example: placing two systems"},
       {tip:"A useful distinction: [[public-service-media|public service media]] are publicly funded but meant to be editorially independent of government. [[state-media|State media]] are directly controlled by a government or ruling party. Funding alone doesn’t settle which one you are looking at; governance, appointments and editorial track record do. Observers often disagree about particular broadcasters."},
       {ex:"**Task:** Place one media system on Hallin and Mancini’s four dimensions instead of forcing it into a box: Japan.\n1. First I take the media market, because it is the first dimension. Japan has very large national daily newspapers with a mass readership. This is closer to the early mass press of the Democratic Corporatist model than to an elite press.\n2. Next I take political parallelism, because this is where Japan is most debated: the big dailies are commercial and are often described as leaning conservative or liberal. But none is a party paper. Parallelism looks moderate.\n3. Then I take journalistic professionalism, because the kisha clubs complicate it: reporters share strong professional norms and long company careers. Critics say club access breeds closeness to officials and shuts out freelancers and foreign reporters. Defenders say it secures access and accuracy.\n4. Then I take the role of the state, because it includes public broadcasting: NHK is a strong public broadcaster funded mainly by viewers’ fees. How far governments influence it through its governance is a recurring debate.\n5. Finally I write a profile and say what it shows about the framework.\n**Result:** “Japan combines a mass commercial press (close to the Democratic Corporatist pattern), moderate political parallelism, professionalism shaped by kisha clubs, and a strong public broadcaster whose independence is debated. It fits no single model, which supports scoring the four dimensions rather than using the three labels outside the 18 original cases.”\n**Common mistake:** picking the nearest model and stopping (“Japan is Liberal”). Score each dimension with evidence, and note where scholars disagree.", label:"Worked example: scoring one system on the four dimensions"}
     ]},
@@ -128,15 +128,15 @@ ICA.addUnit({
     ]},
     {id:"e4u7-l1-x7", type:"spot", q:"Tap the claims in this news paragraph that overreach what a press freedom index can show.", ask:"overreaches", parts:[
       "“The new Index puts our country at 64th, ",
-      {t:"seven places lower than last year", flag:false, why:"A factual report of the rank change, fine if checked against the index."},
+      {t:"seven places lower than last year", flag:false, why:"It is a factual report of the rank change, which is fine if checked against the index."},
       ". ",
       {t:"This proves that journalists here are less free than in the 63 countries above us.", flag:true, why:"Neighboring ranks can differ by tiny score gaps within the margin of judgment. A rank doesn’t prove a precise ordering."},
       " ",
-      {t:"The index combines a tally of abuses with questionnaires answered by specialists.", flag:false, why:"An accurate description of RSF’s method."},
+      {t:"The index combines a tally of abuses with questionnaires answered by specialists.", flag:false, why:"This is an accurate description of RSF’s method."},
       " ",
       {t:"Since the economic indicator fell most, the government must have ordered the cuts.", flag:true, why:"The economic indicator covers market pressures, ownership and advertising too. The index can’t show who caused a fall."},
       " ",
-      {t:"Readers can check each of the five indicator scores on RSF’s site.", flag:false, why:"Good practice: the indicator scores show what the single number hides."},
+      {t:"Readers can check each of the five indicator scores on RSF’s site.", flag:false, why:"This is good practice: the indicator scores show what the single number hides."},
       "”"
     ]},
     {id:"e4u7-l1-x8", type:"explain", q:"Two countries are ranked 31st and 34th in RSF’s World Press Freedom Index. A journalist writes that the first “has much freer media”. Explain why this is a weak reading of the index, and what you would check instead.", size:"3–4 sentences", hint:"Treat the index as a method with choices behind it, not as a fact about a country.", model:"An index turns a complex situation into one number, and that involves choices. RSF averages five equally weighted indicators. So one overall score can hide a weak area, such as a low economic score inside a “satisfactory” total. Rankings also exaggerate tiny score differences between neighboring places. Expert questionnaires depend on who answers them. Some scholars argue that such indices assume a liberal, market-based ideal of independence. So I would compare the two countries’ indicator scores and bands, not their ranks. I would also check another measure, such as V-Dem’s media indicators, which have long time series and published methods.", points:["Explains that an index is built from methodological choices", "Notes that one overall score can hide a weak indicator", "Notes that ranks exaggerate small score differences", "Suggests checking indicator scores or another index such as V-Dem"]}
@@ -213,7 +213,7 @@ ICA.addUnit({
       "Critics make four main points. The model leaves little room for journalists’ agency and for the dissenting reporting that does appear. It is hard to falsify, since critical stories can be read as the exception that proves the rule. It was built on US media before the internet. And Hallin’s *The “Uncensored War”* (1986) showed that Vietnam coverage turned critical when *elites* split. That fits indexing better than a fixed set of filters. Supporters reply that the model explains patterns, not every story, and that its filters apply to many systems, including state-controlled ones."
     ]},
     {h:"Using the tools together", body:[
-      {ex:"Story: a famine in a region that rarely makes the news.\nNews values: it is covered once deaths pass a threshold and a famous aid worker visits.\nAgenda setting: within days, polls show more people naming it a top world problem.\nFraming: early stories are episodic (one starving child); a later series is thematic (drought, conflict, food prices).\nCNN effect: aid budgets rise, but officials had already planned more aid (follows rather than leads?).\nPropaganda model: does coverage blame an unfriendly government more than a friendly one?", label:"Worked example: one story, five tools"},
+      {ex:"Story: a famine in a region that rarely makes the news.\nNews values: it is covered once deaths pass a threshold and a famous aid worker visits.\nAgenda setting: within days, polls show more people naming it a top world problem.\nFraming: early stories are episodic (one starving child); a later series is thematic (drought, conflict, food prices).\nCNN effect: aid budgets rise, but officials had already planned more aid, so coverage may have followed policy rather than led it.\nPropaganda model: ask whether coverage blames an unfriendly government more than a friendly one.", label:"Worked example: one story, five tools"},
       {key:"Agenda setting asks what we think about, and framing asks how we think about it. News values ask why it reached the news at all. The CNN effect and the propaganda model ask how news and power influence each other."}
     ]}
    ],
@@ -258,13 +258,13 @@ ICA.addUnit({
       {t:"Only when journalists are embedded with troops", why:"Embedding is a different issue. The model is about policy certainty and framing."}
     ]},
     {id:"e4u7-l2-x7", type:"spot", q:"A student summarizes the propaganda model. Tap the statements that misrepresent it or its critics.", ask:"misrepresents", parts:[
-      {t:"Herman and Chomsky (1988) proposed five filters, including ownership, advertising and sourcing.", flag:false, why:"Accurate."},
+      {t:"Herman and Chomsky (1988) proposed five filters, including ownership, advertising and sourcing.", flag:false, why:"This is accurate."},
       " ",
       {t:"The model claims that governments directly censor every story.", flag:true, why:"The model explains consensus without direct censorship: filters work through markets and routines."},
       " ",
-      {t:"“Flak” means organized pressure that punishes unwelcome reporting.", flag:false, why:"Accurate."},
+      {t:"“Flak” means organized pressure that punishes unwelcome reporting.", flag:false, why:"This is accurate."},
       " ",
-      {t:"Critics say it is hard to falsify and underplays journalists’ agency.", flag:false, why:"Accurate: these are two of the main critiques."},
+      {t:"Critics say it is hard to falsify and underplays journalists’ agency.", flag:false, why:"This is accurate: these are two of the main critiques."},
       " ",
       {t:"Hallin’s Vietnam study proved the model correct, because coverage never turned critical.", flag:true, why:"Hallin found that coverage did turn critical when elites split, which fits indexing better than the propaganda model."}
     ]},
@@ -379,22 +379,22 @@ ICA.addUnit({
     ]},
     {id:"e4u7-l3-x6", type:"order", q:"Put these events in date order, earliest first.", items:[
       {t:"Section 230 becomes US law", why:"It was part of the Communications Decency Act of 1996."},
-      {t:"Protests spread from Tunisia to Egypt", why:"December 2010 to January 2011."},
-      {t:"Germany’s NetzDG law is passed", why:"2017."},
-      {t:"Protests in Hong Kong against the extradition bill", why:"2019."},
-      {t:"The Digital Services Act enters into force", why:"16 November 2022."},
-      {t:"The European Commission fines X €120 million under the DSA", why:"December 2025, the first non-compliance decision."}
+      {t:"Protests spread from Tunisia to Egypt", why:"Protests spread from December 2010 to January 2011."},
+      {t:"Germany’s NetzDG law is passed", why:"The law was passed in 2017."},
+      {t:"Protests in Hong Kong against the extradition bill", why:"The protests took place in 2019."},
+      {t:"The Digital Services Act enters into force", why:"It entered into force on 16 November 2022."},
+      {t:"The European Commission fines X €120 million under the DSA", why:"This was the first non-compliance decision, in December 2025."}
     ]},
     {id:"e4u7-l3-x7", type:"spot", q:"Tap the claims in this op-ed paragraph that go beyond the evidence in this lesson.", ask:"goes beyond the evidence", parts:[
-      {t:"Platforms now carry much of the world’s news.", flag:false, why:"Supported: in 2026 social and video networks led online news access across 48 markets."},
+      {t:"Platforms now carry much of the world’s news.", flag:false, why:"This is supported: in 2026 social and video networks led online news access across 48 markets."},
       " ",
       {t:"Their algorithms have trapped every user in a bubble, which is why our politics is so divided.", flag:true, why:"Reviews and the 2023 experiments found filter bubbles weaker than claimed and no measurable polarization effect from feed changes in one large test."},
       " ",
-      {t:"Governments sometimes respond to protests by shutting down the internet.", flag:false, why:"Supported by Access Now’s counts."},
+      {t:"Governments sometimes respond to protests by shutting down the internet.", flag:false, why:"This is supported by Access Now’s counts."},
       " ",
-      {t:"Without Twitter, the protests in Egypt in 2011 would never have happened.", flag:true, why:"A counterfactual the evidence can’t support. Scholars stress political and economic causes and many channels, including television and face-to-face networks."},
+      {t:"Without Twitter, the protests in Egypt in 2011 would never have happened.", flag:true, why:"This is a counterfactual that the evidence can’t support. Scholars stress political and economic causes and many channels, including television and face-to-face networks."},
       " ",
-      {t:"How to regulate platforms is debated, with different models in the EU, US and China.", flag:false, why:"An accurate summary of the debate."}
+      {t:"How to regulate platforms is debated, with different models in the EU, US and China.", flag:false, why:"This is an accurate summary of the debate."}
     ]},
     {id:"e4u7-l3-x8", type:"explain", q:"Do platforms widen the public sphere or break it apart? Explain Habermas’s idea of the public sphere, and how Nancy Fraser, Yochai Benkler and later work on platforms each change the picture.", size:"3–5 sentences", hint:"Who was left out of the coffee house, and who decides what gets seen online?", model:"Habermas described the public sphere as the space between private life and the state, where citizens discuss common affairs and form opinion that governments must answer to. Fraser showed that the ideal excluded women, workers and minorities, who formed their own counterpublics, so there were always many publics. Benkler argued that the internet creates a networked public sphere: many people can publish, link and correct, so gatekeeping moves from a few editors to the network. Later work replied that gatekeeping moved to platforms, through ranking algorithms and content moderation, and Habermas warned in 2022 that platforms fragment the public. So the answer is a question for evidence.", points:["Defines the public sphere as Habermas described it", "Gives Fraser’s point about exclusion and counterpublics", "Explains Benkler’s networked public sphere", "Notes that gatekeeping moved to platforms (algorithms, moderation) or Habermas’s 2022 warning", "Treats the answer as a question for evidence"]}
    ],
@@ -489,16 +489,16 @@ ICA.addUnit({
     ]},
     {id:"e4u7-l4-x4", type:"mcq", q:"A journalist discovers a tiny fake-account network that nobody has noticed, and plans a front-page story. What does the “strategic silence” idea suggest she weigh?", options:[
       {t:"Whether coverage would give it the breakout it lacked", ok:true, why:"Right. Coverage can move an operation from category 1 or 2 to category 4. Reporting may still be justified, but the risk should be weighed and the story framed carefully."},
-      {t:"Whether the network broke the platform’s terms of service", why:"Relevant to the platform, but strategic silence is about amplification by the media."},
-      {t:"Whether the fake accounts use AI-generated profile photos", why:"An interesting detail, but not the point of strategic silence."},
+      {t:"Whether the network broke the platform’s terms of service", why:"This matters to the platform, but strategic silence is about amplification by the media."},
+      {t:"Whether the fake accounts use AI-generated profile photos", why:"This is an interesting detail, but it is not the point of strategic silence."},
       {t:"Whether her editor agrees politically with the network’s message", why:"Political agreement shouldn’t decide coverage; amplification risk should be weighed."}
     ]},
     {id:"e4u7-l4-x5", type:"match", q:"Match each response to what it does.", pairs:[
       ["Fact-checking","Tests a specific claim after it spreads and publishes a verdict with sources","It works after the fact, with modest effects on belief."],
       ["Prebunking","Warns people about a manipulation technique before they meet it","Like a vaccine, it builds resistance in advance."],
       ["Crowdsourced notes","Lets users add context that appears when raters from different viewpoints agree","Meta adopted this model in the US in 2025, following X."],
-      ["Content Credentials","Attaches a signed record of how a file was made and edited","A voluntary standard; missing credentials don’t prove a fake."],
-      ["Strategic silence","Avoids amplifying small operations or hoaxes","An editorial choice to deny attention."]
+      ["Content Credentials","Attaches a signed record of how a file was made and edited","It is a voluntary standard, and missing credentials don’t prove a fake."],
+      ["Strategic silence","Avoids amplifying small operations or hoaxes","It is an editorial choice to deny attention."]
     ]},
     {id:"e4u7-l4-x6", type:"mcq", q:"A minister caught on a genuine leaked recording says: “It’s obviously an AI fake.” Which concept describes the advantage he is trying to use?", options:[
       {t:"The liar’s dividend", ok:true, why:"Right. Chesney and Citron argued that widespread fakes let people dismiss genuine evidence as fake."},
@@ -507,15 +507,15 @@ ICA.addUnit({
       {t:"Prebunking", why:"Prebunking warns people about techniques in advance; it isn’t a denial strategy."}
     ]},
     {id:"e4u7-l4-x7", type:"spot", q:"Tap the claims in this policy memo that the evidence in this lesson doesn’t support.", ask:"unsupported", parts:[
-      {t:"Documented influence operations have involved both democracies and authoritarian states.", flag:false, why:"Supported: cases include Russia, China-linked networks and the US military in the Philippines."},
+      {t:"Documented influence operations have involved both democracies and authoritarian states.", flag:false, why:"This is supported: cases include Russia, China-linked networks and the US military in the Philippines."},
       " ",
       {t:"AI deepfakes swung most of the elections held in 2024.", flag:true, why:"Meta reported AI content was under 1% of fact-checked election misinformation on its apps, and researchers found little evidence of changed results."},
       " ",
       {t:"Corrections usually backfire and strengthen false beliefs.", flag:true, why:"Wood and Porter (2019) and later studies found backfire effects are rare; corrections modestly reduce false beliefs."},
       " ",
-      {t:"The EU’s AI Act requires deepfakes to be disclosed from 2 August 2026.", flag:false, why:"Supported: Article 50’s transparency duties applied from that date."},
+      {t:"The EU’s AI Act requires deepfakes to be disclosed from 2 August 2026.", flag:false, why:"This is supported: Article 50’s transparency duties applied from that date."},
       " ",
-      {t:"Prebunking videos have been tested in a large field experiment on YouTube.", flag:false, why:"Supported: Roozenbeek and colleagues, *Science Advances*, 2022."}
+      {t:"Prebunking videos have been tested in a large field experiment on YouTube.", flag:false, why:"This is supported by Roozenbeek and colleagues, *Science Advances*, 2022."}
     ]},
     {id:"e4u7-l4-x8", type:"explain", q:"Compare fact-checking and prebunking as responses to disinformation: how does each work, and what does the evidence in the lesson say about it? Then say what the debate over Meta’s switch to Community Notes is about.", size:"3–5 sentences", hint:"One works after people meet a false claim, the other before.", model:"Fact-checking works after the fact: professionals, many following the IFCN’s code, check a claim and publish a correction. Research suggests corrections reduce false beliefs modestly, and that the feared backfire effect is rare (Wood and Porter, 2019). Prebunking works earlier, like a vaccine: short warnings or games show common manipulation techniques before people meet them. Roozenbeek, van der Linden and colleagues (2022) found that videos of about 90 seconds improved recognition of techniques such as scapegoating, even when run as YouTube ads. Meta’s 2025 switch to crowdsourced Community Notes is debated: supporters say crowds are faster, critics that notes come too late and too rarely.", points:["Explains fact-checking as correcting a claim after it spreads", "Gives the evidence: corrections help modestly and backfire is rare", "Explains prebunking as warning people about techniques in advance", "Gives the evidence from the prebunking videos, including the field test", "Gives both sides of the Community Notes debate"]}
    ],
@@ -565,14 +565,13 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 404"><defs><marker id="ar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="64" y="8" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="31" text-anchor="middle">1 Question and theory</text><path class="d-ink" d="M197 44 L197 56" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-gold" x="64" y="58" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="81" text-anchor="middle">2 Corpus: outlets, dates, terms</text><path class="d-ink" d="M197 94 L197 106" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-sage" x="64" y="108" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="131" text-anchor="middle">3 Draft codebook</text><path class="d-ink" d="M197 144 L197 156" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-sage" x="64" y="158" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="181" text-anchor="middle">4 Pilot: two coders, a sample</text><path class="d-ink" d="M197 194 L197 206" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-rose" x="64" y="208" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="231" text-anchor="middle">5 Check reliability</text><path class="d-ink" d="M64 226 L50 226 L50 126 L62 126" stroke-width="2" marker-end="url(#ar5)"/><text class="s" x="6" y="180">revise</text><path class="d-ink" d="M197 244 L197 256" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-sage" x="64" y="258" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="281" text-anchor="middle">6 Code the full corpus</text><path class="d-ink" d="M197 294 L197 306" stroke-width="2" marker-end="url(#ar5)"/><rect class="d-gold" x="64" y="308" width="266" height="36" rx="8" stroke-width="2"/><text x="197" y="331" text-anchor="middle">7 Count, compare, interpret</text><text class="s" x="170" y="370" text-anchor="middle">Report the corpus, codebook, reliability</text><text class="s" x="170" y="388" text-anchor="middle">and limits, so others can repeat it</text></svg>', alt:"A vertical flow of seven steps. 1: question and theory. 2: corpus of outlets, dates and terms. 3: draft codebook. 4: pilot with two coders on a sample. 5: check reliability, with an arrow labeled revise looping back to the codebook. 6: code the full corpus. 7: count, compare and interpret. A note says to report the corpus, codebook, reliability and limits so others can repeat it.", cap:"A framing analysis workflow. The loop between reliability and the codebook is where most of the real work happens."},
       "Comparative studies across languages add a step. Code texts in their original languages where you can, with coders who read each language well. Test the codebook’s translations so that “conflict” or “responsibility” means the same thing in each. Note where a frame has no close equivalent.",
       "Language models can now pre-code large corpora. Treat their output like a new coder. Test it against a human-coded sample, report agreement, and check errors by language, since accuracy is often lower outside English.",
-      {ex:"**Task:** Pilot the conflict frame on ten invented articles with two coders, and check whether the codebook works.\n1. First I write the coding question exactly as the codebook will use it, because coders must apply the same rule: “Does the story reflect disagreement between parties or countries? Yes/No.” I add a borderline rule: one quoted criticism counts as Yes.\n2. Next two coders code the same ten articles independently, because reliability needs independence. Coder A says Yes to articles 1, 2, 3, 5, 6 and 8; Coder B says Yes to 1, 2, 3, 5, 7 and 8.\n3. Then I count simple agreement: they agree on articles 1, 2, 3, 4, 5, 8, 9 and 10 and disagree on 6 and 7, so agreement is 8 ÷ 10 = 80 percent.\n4. Then I correct for chance, because both coders say Yes 60 percent of the time and would often agree just by guessing. Krippendorff’s alpha for these codes is about 0.60, well below the 0.80 Krippendorff recommends (0.667 at the very least, and only for tentative conclusions).\n5. Then I read the disagreements, because they show where the codebook is unclear: article 6 quotes one critic of a minister; article 7 reports a split vote without quotes. I add a rule (a reported vote without quoted disagreement counts as No) and code a fresh sample.\n**Result:** a pilot note: “Conflict frame, pilot of 10 articles: 80 percent agreement, alpha ≈ 0.60; disagreements on single quotes and votes; rule added; second pilot planned.”\n**Common mistake:** reporting percentage agreement alone as proof of reliability, or settling disagreements by discussion and then reporting the agreed codes as if they were independent.", label:"Worked example: piloting one frame with two coders"}
+      {ex:"**Task:** Pilot the conflict frame on ten invented articles with two coders, and check whether the codebook works.\n1. First I write the coding question exactly as the codebook will use it, because coders must apply the same rule: “Does the story reflect disagreement between parties or countries? Answer yes or no.” I add a borderline rule: one quoted criticism counts as Yes.\n2. Next two coders code the same ten articles independently, because reliability needs independence. Coder A says Yes to articles 1, 2, 3, 5, 6 and 8; Coder B says Yes to 1, 2, 3, 5, 7 and 8.\n3. Then I count simple agreement: they agree on articles 1, 2, 3, 4, 5, 8, 9 and 10 and disagree on 6 and 7, so agreement is 8 ÷ 10 = 80 percent.\n4. Then I correct for chance, because both coders say Yes 60 percent of the time and would often agree just by guessing. Krippendorff’s alpha for these codes is about 0.60, well below the 0.80 Krippendorff recommends (0.667 at the very least, and only for tentative conclusions).\n5. Then I read the disagreements, because they show where the codebook is unclear: article 6 quotes one critic of a minister; article 7 reports a split vote without quotes. I add a rule (a reported vote without quoted disagreement counts as No) and code a fresh sample.\n**Result:** a pilot note: “Conflict frame, pilot of 10 articles: 80 percent agreement, alpha ≈ 0.60; disagreements on single quotes and votes; rule added; second pilot planned.”\n**Common mistake:** reporting percentage agreement alone as proof of reliability, or settling disagreements by discussion and then reporting the agreed codes as if they were independent.", label:"Worked example: piloting one frame with two coders"}
     ]},
     {h:"Where to find the news: archives", body:[
       {list:[
         "**Library databases** such as Factiva, Nexis Uni and ProQuest hold full text from thousands of outlets. They need a subscription, usually through a university library.",
         "**National libraries’ digitized newspapers** are often free. Examples include Chronicling America (US Library of Congress), Trove (National Library of Australia), Europeana’s newspaper collections, and Japan’s National Diet Library Digital Collections, among others.",
-        "**The Internet Archive** keeps the Wayback Machine (saved web pages) and a TV News Archive with searchable captions of broadcasts.",
-        "**National libraries’ digitized newspapers** are often free. Examples include Chronicling America (US Library of Congress), Trove (National Library of Australia), Europeana’s newspaper collections and Japan’s National Diet Library Digital Collections."
+        "**The Internet Archive** keeps the Wayback Machine (saved web pages) and a TV News Archive with searchable captions of broadcasts."
       ]},
       "Every archive has gaps: paywalls, deleted posts, broken links, outlets that were never digitized. The methods unit called this [[archival-silence|archival silence]] (see {{archival-research}}). State in your methods section what your sources could not see."
     ]},
@@ -618,7 +617,7 @@ ICA.addUnit({
     {id:"e4u7-l5-x2", type:"sort", q:"Deductive or inductive framing analysis?", buckets:["Deductive","Inductive"], items:[
       {t:"Coding every article for Semetko and Valkenburg’s five generic frames", b:0, why:"The frames are defined in advance."},
       {t:"Reading 50 articles first and grouping recurring storylines into frames", b:1, why:"The frames emerge from the texts."},
-      {t:"Testing whether Entman’s four functions appear in each story", b:0, why:"A predefined scheme applied to texts."},
+      {t:"Testing whether Entman’s four functions appear in each story", b:0, why:"A scheme defined in advance is applied to the texts."},
       {t:"Building categories from interviews with local journalists before coding", b:1, why:"Categories emerge from the field, not from an existing list."},
       {t:"Using a published codebook from an earlier study to compare results", b:0, why:"Reusing an existing scheme is deductive and helps comparison."}
     ]},
@@ -628,11 +627,11 @@ ICA.addUnit({
       {v:117.6, tol:1, why:"That divides 80 by 68. Put the agreements on top: 68 ÷ 80."}
     ], hint2:"Agreements divided by total articles, times 100."},
     {id:"e4u7-l5-x4", type:"match", q:"Match each source to its best use.", pairs:[
-      ["GDELT","Tracking machine-coded events and tone in world news over time","Free, open, updated every 15 minutes, back to 1979."],
+      ["GDELT","Tracking machine-coded events and tone in world news over time","It is free and open, is updated every 15 minutes and goes back to 1979."],
       ["Media Cloud","Comparing attention to a topic across country collections of online news","It gives attention-over-time charts and story URL lists."],
-      ["Trove or Chronicling America","Reading historical newspapers from one country, free","National libraries’ digitized collections."],
-      ["Reuters Institute Digital News Report","Comparing how people in many countries get and trust news","A yearly survey, 48 markets in 2026."],
-      ["TV News Archive","Searching captions of broadcast news","Part of the Internet Archive."]
+      ["Trove or Chronicling America","Reading historical newspapers from one country, free","These are national libraries’ digitized collections."],
+      ["Reuters Institute Digital News Report","Comparing how people in many countries get and trust news","It is a yearly survey; it covered 48 markets in 2026."],
+      ["TV News Archive","Searching captions of broadcast news","It is part of the Internet Archive."]
     ]},
     {id:"e4u7-l5-x5", type:"mcq", q:"GDELT shows almost no events in a remote province for a decade. What is the most careful interpretation?", options:[
       {t:"The data may reflect low media coverage rather than an absence of events, so check other sources", ok:true, why:"Right. Event data built from news inherit news values: places the media ignore look quiet."},
@@ -643,7 +642,7 @@ ICA.addUnit({
     {id:"e4u7-l5-x6", type:"order", q:"Order the steps of a framing analysis.", items:[
       {t:"Set the research question and theory", why:"Everything else follows from the question."},
       {t:"Define the corpus: outlets, dates, search terms, unit", why:"You need a defined set of texts before coding."},
-      {t:"Draft the codebook", why:"Categories, definitions, examples and rules."},
+      {t:"Draft the codebook", why:"The codebook sets out categories, definitions, examples and rules."},
       {t:"Pilot with two coders and check reliability", why:"Testing shows where the codebook is unclear."},
       {t:"Revise the codebook, then code the full corpus", why:"Only a tested codebook should be applied to everything."},
       {t:"Count, compare and interpret, reporting limits", why:"Interpretation comes last, with transparency about methods."}
@@ -935,8 +934,8 @@ ICA.addUnit({
       "Link this entry with the sociology primer on {{social-movements}}."
      ],
      builder:[
-      "**Key arguments.** Gladwell (2010): weak online ties can’t sustain high-risk activism. Morozov (2011): the internet also empowers authoritarian surveillance. Tufekci (*Twitter and Tear Gas*, 2017): fast growth without organizational capacity creates fragility. Bennett and Segerberg (2012, 2013): [[connective-action|connective action]] built on personal sharing rather than formal membership.",
-      "**Cases (told neutrally).** Tunisia and Egypt (2010–11); Hong Kong (2019), coordinated through LIHKG and Telegram, described by supporters as a defense of freedoms and by the authorities as violent unrest with foreign backing; Nigeria’s #EndSARS (2020) and the Twitter suspension (June 2021 to January 2022); Nepal (September 2025), where a block on unregistered platforms preceded deadly protests and the prime minister’s resignation."
+      "**Key arguments.** Gladwell (2010) argued that weak online ties can’t sustain high-risk activism. Morozov (2011) argued that the internet also empowers authoritarian surveillance. Tufekci (*Twitter and Tear Gas*, 2017) argued that fast growth without organizational capacity creates fragility. Bennett and Segerberg (2012, 2013) described [[connective-action|connective action]], built on personal sharing rather than formal membership.",
+      "**Cases (told neutrally).** Cases include Tunisia and Egypt (2010–11); Hong Kong (2019), coordinated through LIHKG and Telegram, described by supporters as a defense of freedoms and by the authorities as violent unrest with foreign backing; Nigeria’s #EndSARS (2020) and the Twitter suspension (June 2021 to January 2022); Nepal (September 2025), where a block on unregistered platforms preceded deadly protests and the prime minister’s resignation."
      ],
      pro:[
       "**[[internet-shutdown|Shutdowns]].** Access Now counted at least 313 shutdowns in 52 countries in 2025 (report of 31 March 2026), up from 304 in 2024, with Myanmar highest. Governments cite security, public order or exam cheating; rights groups and UN experts argue shutdowns are disproportionate. Counts depend on detection methods and reporting.",
@@ -960,7 +959,7 @@ ICA.addUnit({
      builder:[
       "**United States.** Section 230 of the Communications Decency Act (1996) says platforms are generally not treated as the publisher of users’ content and may moderate in good faith.",
       "**European Union.** The [[digital-services-act|Digital Services Act]] (Regulation (EU) 2022/2065) entered into force on 16 November 2022. A [[very-large-online-platform|very large online platform]] (45 million or more monthly EU users) must assess systemic risks, accept audits, publish transparency reports and give vetted researchers data. Fines can reach 6% of global annual turnover. The first non-compliance decision (December 2025) fined X €120 million; X appealed.",
-      "**Others.** Germany’s NetzDG (2017), the UK’s Online Safety Act (2023), India’s IT Rules (2021), Australia’s social media minimum age of 16 (from 10 December 2025), and voluntary bodies such as Meta’s Oversight Board."
+      "**Others.** Other models include Germany’s NetzDG (2017), the UK’s Online Safety Act (2023), India’s IT Rules (2021), Australia’s social media minimum age of 16 (from 10 December 2025), and voluntary bodies such as Meta’s Oversight Board."
      ],
      pro:[
       "**Arguments.** Supporters of strong regulation stress accountability, transparency and harms such as child abuse material and incitement. Critics, including some platforms and US politicians, say rules such as the DSA chill speech and export European norms; others criticize China’s model as censorship, while its government presents it as order and sovereignty.",
@@ -981,9 +980,9 @@ ICA.addUnit({
       "Big operations are not always effective ones. Many reach mostly their own fake accounts."
      ],
      builder:[
-      "**Framework.** Three phases (creation, production, distribution) and three elements (agent, message, interpreter).",
-      "**Vocabulary.** [[coordinated-inauthentic-behaviour|Coordinated inauthentic behavior]] (Meta’s policy term); [[computational-propaganda|computational propaganda]] (Oxford Internet Institute); [[troll-farm|troll farms]].",
-      "**Cases.** The Internet Research Agency and the 2016 US election (US Senate Intelligence Committee, 2019); China-linked Spamouflage (Meta, August 2023: 7,704 Facebook accounts, more than 50 other platforms, very low authentic reach); a US military campaign against China’s Sinovac vaccine in the Philippines, 2020–21 (Reuters, 2024); commercial “architects of networked disinformation” in the Philippines (Ong and Cabañes, 2018); Facebook and hate speech in Myanmar (UN Fact-Finding Mission, 2018); Romania’s annulled presidential first round (6 December 2024).",
+      "**Framework.** It has three phases (creation, production, distribution) and three elements (agent, message, interpreter).",
+      "**Vocabulary.** Key terms are [[coordinated-inauthentic-behaviour|coordinated inauthentic behavior]] (Meta’s policy term), [[computational-propaganda|computational propaganda]] (Oxford Internet Institute) and [[troll-farm|troll farms]].",
+      "**Cases.** Documented cases include the Internet Research Agency and the 2016 US election (US Senate Intelligence Committee, 2019); China-linked Spamouflage (Meta, August 2023: 7,704 Facebook accounts, more than 50 other platforms, very low authentic reach); a US military campaign against China’s Sinovac vaccine in the Philippines, 2020–21 (Reuters, 2024); commercial “architects of networked disinformation” in the Philippines (Ong and Cabañes, 2018); Facebook and hate speech in Myanmar (UN Fact-Finding Mission, 2018); Romania’s annulled presidential first round (6 December 2024).",
       "**Scale.** The Oxford Internet Institute’s 2020 inventory found organized manipulation in 81 countries, with private firms in 48."
      ],
      pro:[
@@ -1055,7 +1054,7 @@ ICA.addUnit({
       "The methods unit’s {{discourse-analysis}} entry covers content analysis basics."
      ],
      builder:[
-      "**Framing analysis.** Deductive (predefined frames, such as Semetko and Valkenburg’s five [[generic-frames|generic frames]], 2000) or inductive (frames built from the texts). Pilot with two coders, report chance-corrected reliability, revise.",
+      "**Framing analysis.** It can be deductive (frames defined in advance, such as Semetko and Valkenburg’s five [[generic-frames|generic frames]], 2000) or inductive (frames built from the texts). Pilot it with two coders, report chance-corrected reliability, and revise the codebook.",
       {table:[["Source","Notes"],["GDELT","Free, open; print, broadcast and web news in 100+ languages; updated every 15 minutes; archives from 1 January 1979; machine-coded [[event-data|events]] and tone; downloads, an analysis service and Google BigQuery"],["Media Cloud","Open-source, open data platform for online news; search, collections, attention-over-time; URL lists downloadable, not full text; weekly API quota; about 20 languages"],["Library databases","Factiva, Nexis Uni, ProQuest: full text, subscription"],["Free archives","Chronicling America, Trove, Europeana, Japan’s NDL Digital Collections, the Internet Archive"]]}
      ],
      pro:[
@@ -1080,7 +1079,7 @@ ICA.addUnit({
      builder:[
       "**[[contextual-integrity|Contextual integrity]]** (Helen Nissenbaum): information flows carry the norms of the context they were shared in. Moving a post from a small group to a published paper can break those norms.",
       {list:["**Harm**: activists and minorities in repressive settings face real risk ([[do-no-harm]]).","**Consent**: expected for private groups and ordinary users; less so for public figures acting publicly.","**Anonymization**: paraphrase, aggregate or create composite examples.","**Rules**: platform terms, data protection laws, and ethics committee review."]},
-      "**Cautionary cases.** The 2014 Facebook emotional contagion experiment (689,003 users) and the 2018 Cambridge Analytica revelations (data on up to 87 million users)."
+      "**Cautionary cases.** Two cases are often cited: the 2014 Facebook emotional contagion experiment (689,003 users) and the 2018 Cambridge Analytica revelations (data on up to 87 million users)."
      ],
      pro:[
       "**Researcher safety.** AoIR 3.0 treats the researcher’s own safety as an ethical issue: studies of extremism, harassment or influence operations can bring abuse or legal threats ([[duty-of-care]]). Plan secure storage, a low public profile during fieldwork, and institutional support.",
@@ -1166,7 +1165,7 @@ ICA.addUnit({
      {t:"Outlets serving the powerful instead of the public", ok:true, why:"Correct. Outlets serve governments or business allies through ownership, advertising, licenses or other pressure. Capture can occur even where formal press freedom exists."},
      {t:"Journalists recording video of events", why:"That is a literal reading; the term is about control of media."},
      {t:"A platform’s algorithm choosing what appears in feeds", why:"That is recommendation or ranking, not capture."},
-     {t:"The arrest of journalists", why:"Arrests are a safety issue measured by indices; capture works mostly through economic and political leverage."}]},
+     {t:"The arrest of journalists", why:"Arrests are a safety issue measured by indices; capture works mostly through economic and political pressure."}]},
    {id:"e4u7-q06", lesson:"e4u7-l1", level:3, q:"Country Q climbs ten places in a press freedom index, but its overall score barely changes. What is the most careful reading?", options:[
      {t:"Other countries’ scores fell, so the rank rose without much real change in Q; check the scores and indicators", ok:true, why:"Correct. Ranks are relative: they can move because of others. Scores and indicator breakdowns tell you more."},
      {t:"Press freedom in Q has improved dramatically", why:"A rank rise with a stable score doesn’t show a dramatic change in Q itself."},
@@ -1268,7 +1267,7 @@ ICA.addUnit({
      {t:"“Supporters saw a fight for freedoms; officials saw foreign-backed unrest.”", ok:true, why:"Correct. It attributes each interpretation; a full paragraph would add the facts, such as protests against an extradition bill drawing very large numbers."},
      {t:"“Brave Hongkongers rose up against tyranny and fought for the freedom of their city.”", why:"This adopts one side’s framing as the author’s own."},
      {t:"“Foreign-backed rioters attacked the city.”", why:"This adopts the authorities’ framing as fact."},
-     {t:"“Twitter caused the protests.”", why:"Inaccurate and technologically determinist. LIHKG and Telegram were more central, and causes were political."}]},
+     {t:"“Twitter caused the protests.”", why:"This is inaccurate and technologically determinist. LIHKG and Telegram were more central, and causes were political."}]},
    {id:"e4u7-q26", lesson:"e4u7-l3", level:3, q:"After false rumors on a messaging app are linked to violence, the company limits how many chats a message can be forwarded to. Which concept best describes this kind of response?", options:[
      {t:"Platform governance through product design (friction), not content removal", ok:true, why:"Correct. WhatsApp’s forwarding limits (India 2018, worldwide 2019) slow spread without judging each message."},
      {t:"Indexing", why:"Indexing is about news following elite debate."},

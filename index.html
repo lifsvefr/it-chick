@@ -267,7 +267,7 @@ function today(st, due){
   var all = ICA.unitLessons(u.id), at = all.indexOf(l), from = Math.max(0, Math.min(at - 2, all.length - 6)), shown = all.slice(from, from + 6);
   var list = shown.map(function(x){ var d = (st.lessons[x.id] || {}).done; return '<li class="'+(d ? 'd' : x === l ? 'cur' : '')+'"><a href="quests/index.html#'+x.id+'"><i aria-hidden="true">'+(d ? '✓' : '')+'</i><span>'+esc(x.title)+'</span></a></li>'; }).join("");
   var left = all.length - from - shown.length;
-  sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span><span class="mt">Time needed: ~'+l.minutes+' min</span>'+
+  sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
     '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a></div>'+
     '<div class="pg"><h3>This unit</h3><ul class="chk">'+list+(left > 0 ? '<li class="more">+ '+left+' more</li>' : '')+'</ul><a class="all" href="quests/index.html">All courses →</a></div>';
   var ot = $("#othertrack"); if (ot) ot.onclick = welcome;
@@ -333,7 +333,7 @@ function setup(){
       next = '<span class="rt">'+(goals.length ? '<button class="ghost" data-s="gskip">Skip</button><button class="btn primary" data-s="next">Continue →</button>' : '<button class="btn primary" data-s="gskip">Skip →</button>')+'</span>';
     } else if (step === 3){
       var row = function(id){ var t = ICA.tracks[id], s = trackStats(id), on = picks.indexOf(id) > -1;
-        return '<button class="str" data-t="'+id+'" aria-pressed="'+on+'" style="--c:'+(TCOL[id] || "var(--plum, #7a2d3a)")+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><b>'+esc(t.name)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><span class="d">'+esc(t.blurb)+' <span class="m">'+s.units+' units · about '+s.hours+' h</span>'+(t.tip ? '<span class="m tip">'+esc(t.tip)+'</span>' : '')+'</span></button>'; };
+        return '<button class="str" data-t="'+id+'" aria-pressed="'+on+'" style="--c:'+(TCOL[id] || "var(--plum, #7a2d3a)")+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><b>'+esc(t.name)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><span class="d">'+esc(t.blurb)+' <span class="m">'+s.units+' units</span>'+(t.tip ? '<span class="m tip">'+esc(t.tip)+'</span>' : '')+'</span></button>'; };
       var ids = trackIds().filter(hasUnits);
       body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>'+(goals.length ? 'I’ve selected the courses for '+(goals.length > 1 ? 'your goals' : 'your goal')+'. This is everything I teach here, so add or remove whatever you like. You can change it again later.' : 'This is everything I teach here. Choose whatever catches your eye. Nothing is set in stone, so you can always add more later.')+'</p></div>'+
         ICA.trackGroups(ids).map(function(g){ return '<div class="sgrp" role="heading" aria-level="2">'+esc(g.label)+'</div>'+g.tracks.map(row).join(""); }).join("");
@@ -349,7 +349,7 @@ function setup(){
     } else {
       var l = firstLesson(startOf(first)), u = ICA.unitById[l.unit];
       body = '<div class="sdone"><img src="shared/mascot/yay.webp" alt="Mugi cheering"><div class="ssay up"><p><b>You’re all set!</b> Your desk is ready, and I’ve left your first lesson open for you. Shall we begin?</p></div>'+
-        '<div class="sfirst"><span class="small muted">'+esc(ICA.tracks[first].name)+' · Unit '+u.n+'</span><b>'+esc(l.title)+'</b><span class="small muted">About '+l.minutes+' min, in short cards</span></div>'+
+        '<div class="sfirst"><span class="small muted">'+esc(ICA.tracks[first].name)+' · Unit '+u.n+'</span><b>'+esc(l.title)+'</b><span class="small muted">In short cards</span></div>'+
         '<p class="small muted">Change your courses or run this again from ⚙︎ Settings.</p></div>';
       next = '<button class="btn primary" data-s="done">Go to my desk →</button>';
     }

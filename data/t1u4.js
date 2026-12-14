@@ -574,7 +574,7 @@ ICA.addUnit({
     ]},
     {h:"Wi-Fi in plain terms, and the three bands", body:[
       "[[wifi|Wi-Fi]] sends network data by radio over a short distance, between your devices and an access point. Each Wi-Fi network has a name, called its [[ssid|SSID]], and usually a password. Wi-Fi only covers the link to your router. What happens after that depends on the router’s connection to your ISP.",
-      "Wi-Fi has improved over the years. The Wi-Fi Alliance, the industry group behind it, numbers the generations: Wi-Fi 4, 5, 6, 6E and 7. The first Wi-Fi 8 routers went on sale in late 2026, but few devices use it yet. Newer generations are faster and cope better with many devices, but a connection only works at the level that **both** the router and the device support.",
+      "Wi-Fi has improved over the years. The Wi-Fi Alliance, the industry group behind it, numbers the generations: Wi-Fi 4, 5, 6, 6E and 7. The first Wi-Fi 8 routers went on sale in 2026, but few devices use it yet. Newer generations are faster and cope better with many devices, but a connection only works at the level that **both** the router and the device support.",
       "Wi-Fi uses radio **bands**, measured in gigahertz (GHz). The number says how fast the radio wave goes up and down, in billions of times per second. Most routers offer two or three bands:",
       {table:[
         ["Band","Strengths","Trade-offs"],
@@ -1682,7 +1682,7 @@ ICA.addUnit({
         ["5 GHz","Faster, less interference","Shorter range"],
         ["6 GHz","Most room, least congestion","Needs Wi-Fi 6E, 7 or 8 devices; similar range to 5 GHz; not available everywhere"]
       ]},
-      "Apple and Google recommend one network name across all bands, so devices choose automatically. Wi-Fi generations are numbered by the Wi-Fi Alliance: Wi-Fi 4, 5, 6, 6E and 7, and the first Wi-Fi 8 routers went on sale in late 2026. A connection works at the highest level both ends support.",
+      "Apple and Google recommend one network name across all bands, so devices choose automatically. Wi-Fi generations are numbered by the Wi-Fi Alliance: Wi-Fi 4, 5, 6, 6E and 7, and the first Wi-Fi 8 routers went on sale in 2026. A connection works at the highest level both ends support.",
       "Hotspot good practice: set a strong password; turn it off when done; keep the phone charged; mark the connection as metered or low-data on the laptop so updates and backups don’t eat the allowance; check whether your plan limits hotspot use. Android’s help notes that a Wi-Fi hotspot can share with up to 10 devices and that some carriers limit or charge for tethering.",
       "Bluetooth uses the 2.4 GHz band. Its range depends heavily on the devices; the Bluetooth Special Interest Group says it can be anywhere from under a meter to over a kilometer. For headphones and keyboards, expect roughly a room.",
       "When Wi-Fi is weak, some phones switch to mobile data on their own (iPhone calls this Wi-Fi Assist; many Android phones have a similar option), which can use your allowance without warning."

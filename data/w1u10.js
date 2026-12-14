@@ -111,8 +111,8 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {list:["**(1) and (7): none.** A greeting and a sign-off.","**(2): claim.** What Kofi wants the team to do.","**(3) and (4): evidence.** Facts that show the current way takes time.","**(5): none.** It may be true, but it supports nothing in the message. Cut it.","**(6): reasons.** Two reader benefits: time saved, and one up-to-date version."]},
-      "**What is missing: the ask.** Daniela doesn’t know what Kofi wants her to do, or when. For example: “Could we try it for the next four Fridays, starting this week? I can set up the document today.” Notice that the offer to set it up makes yes easier."
+      {list:["**(1) and (7): none.** They are a greeting and a sign-off.","**(2): claim.** It says what Kofi wants the team to do.","**(3) and (4): evidence.** They are facts that show the current way takes time.","**(5): none.** It may be true, but it supports nothing in the message. Cut it.","**(6): reasons.** It gives two reader benefits: time saved, and one up-to-date version for everyone."]},
+      "**What is missing: the ask.** Daniela doesn’t know what Kofi wants her to do, or when. For example: “Could we try it for the next four Fridays, starting this week? I can set up the document today.” Notice that the offer to set it up makes it easier to say yes."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Hiding the ask at the end of a long message","Put the ask in the first lines; repeat it at the end if the message is long"],["Giving only your own reasons","Add the reasons that matter to the reader"],["Reasons with no evidence (“Everyone agrees”)","Give a fact, a number or an example the reader can check"],["“Please consider this”","Say what, who and by when"],["A stack of hedges and apologies","Polite and clear: “Could you…?” and “Thank you”"],["Claims stronger than your evidence","Match your words to what you know: “should,” “about,” “in my experience”"]]}
@@ -127,10 +127,10 @@ ICA.addUnit({
       {t:"In writing, the request has to come at the very end", why:"In short practical messages the ask usually comes first, where a busy reader sees it."}]},
     {id:"w1u10-l1-x2", after:2, type:"sort", q:"Sort each line from Zara’s review of a hiking app.", buckets:["Claim","Reason","Evidence"], items:[
       {t:"This app is a good choice for beginners.", b:0, why:"This is the judgment the review wants readers to accept: a claim of value."},
-      {t:"Its maps work without a phone signal.", b:1, why:"A reason why the app suits beginners, who may get lost."},
-      {t:"On a three-hour walk with no signal, the map showed my position the whole time.", b:2, why:"Something that happened, which shows the reason is true."},
-      {t:"It marks every route by difficulty.", b:1, why:"A second reason: beginners can choose an easy route."},
-      {t:"Of the 40 routes near my town, 15 are marked “easy,” with the distance and the climb.", b:2, why:"Numbers a reader can check in the app."}]},
+      {t:"Its maps work without a phone signal.", b:1, why:"This is a reason why the app suits beginners, who may get lost."},
+      {t:"On a three-hour walk with no signal, the map showed my position the whole time.", b:2, why:"This is something that happened, and it shows the reason is true."},
+      {t:"It marks every route by difficulty.", b:1, why:"This is a second reason: beginners can choose an easy route."},
+      {t:"Of the 40 routes near my town, 15 are marked “easy,” with the distance and the climb.", b:2, why:"These are numbers a reader can check in the app."}]},
     {id:"w1u10-l1-x3", after:3, type:"mcq", q:"Why did Mehmet cut “A lot of buildings have bike racks now”?", options:[
       {t:"It made the letter too formal", why:"The sentence is informal, if anything. The problem is what it says."},
       {t:"Other buildings aren’t a reason for this one, and it can’t be checked", ok:true, why:"It is vague, and it gives the committee nothing about safety or cost here. His two real reasons do that."},
@@ -138,27 +138,27 @@ ICA.addUnit({
       {t:"Letters to a committee should never mention other places", why:"A specific, checkable example from another building could help. A vague “a lot of buildings” doesn’t."}]},
     {id:"w1u10-l1-x4", after:4, type:"mcq", q:"Leila asks her manager if she can work from 10 a.m. to 7 p.m. instead of 9 to 6. Many of the team’s customers call after work. Which reason is a **reader benefit**?", options:[
       {t:"“I’m not a morning person.”", why:"This is true for Leila, but it gives the manager nothing."},
-      {t:"“My bus is often late at 8:30.”", why:"A personal reason. It may be worth one line, but it doesn’t help the manager."},
+      {t:"“My bus is often late at 8:30.”", why:"This is a personal reason. It may be worth one line, but it doesn’t help the manager."},
       {t:"“Other companies let people choose their hours, so this one should too.”", why:"Other companies are not this manager’s concern, and the claim is vague."},
       {t:"“Then the phones would be covered until 7 p.m.”", ok:true, why:"Customers who call after work would reach someone. Longer phone cover helps the team and its customers, which the manager is responsible for."}]},
     {id:"w1u10-l1-x5", after:7, type:"match", q:"Match each vague ask with a specific one.", pairs:[
       ["Please consider this.","Could the committee vote on it at the March meeting?","It says who decides and when."],
       ["Let me know what you think.","Could you reply by Thursday so I can book the room?","This is a deadline, with the reason for it."],
-      ["Any support would be great.","Could you give $10 at the club desk or online?","An amount and an easy way to give."],
+      ["Any support would be great.","Could you give $10 at the club desk or online?","It gives an amount and an easy way to give."],
       ["I hope you will think of me for this role.","I am free to talk any weekday after 2 p.m.","This is an easy next step for the reader."]]},
     {id:"w1u10-l1-x6", after:8, type:"spot", q:"Ines writes to her team leader. Tap the parts that only add doubt or apology.", ask:"only adds doubt or apology", parts:[
       "Hi Ana, ",
-      {t:"I was just wondering if maybe", flag:true, why:"Four words of doubt before the request even starts. “Could we…” is enough."},
+      {t:"I was just wondering if maybe", flag:true, why:"These words add doubt before the request even starts. “Could we…” is enough."},
       " ",
       {t:"we could move the team lunch to Friday.", flag:false, why:"This is the request itself."},
       " ",
-      {t:"Four of the seven people are away on Thursday.", flag:false, why:"A reason with evidence. Keep it."},
+      {t:"Four of the seven people are away on Thursday.", flag:false, why:"This is a reason with evidence. Keep it."},
       " ",
-      {t:"Sorry, I know this is probably a silly question.", flag:true, why:"An apology that makes a fair request sound unimportant. Cut it."},
+      {t:"Sorry, I know this is probably a silly question.", flag:true, why:"This apology makes a fair request sound unimportant. Cut it."},
       " ",
-      {t:"Could you confirm by Wednesday?", flag:false, why:"A specific, polite ask."}]},
+      {t:"Could you confirm by Wednesday?", flag:false, why:"This is a specific, polite ask."}]},
     {id:"w1u10-l1-x7", after:8, type:"mcq", q:"Jun tried a new way of planning his week for two weeks. He finished his reports a day early both weeks. Which sentence matches his words to his evidence?", options:[
-      {t:"“This method will make everyone on the team twice as fast.”", why:"Far stronger than two weeks of one person’s results can show."},
+      {t:"“This method will make everyone on the team twice as fast.”", why:"It is far stronger than two weeks of one person’s results can show."},
       {t:"“It might maybe help a little, possibly, I’m not sure.”", why:"It has too many hedges. He has real evidence, so he can say what happened."},
       {t:"“In my two-week trial, I finished my reports a day early each week.”", ok:true, why:"It says exactly what he found, and how much evidence there is."},
       {t:"“Everyone knows that planning methods like this are better than the old way.”", why:"“Everyone knows” is no evidence, and it ignores his real result."}]},
@@ -196,14 +196,14 @@ ICA.addUnit({
     ]},
     {h:"Choose your criteria", body:[
       "**[[review-criteria|Criteria]]** are the standards you judge by. (One standard is a *criterion*.) Choose three or four that matter to the people who will read your review.",
-      {table:[["What you review","Criteria readers often care about"],["A café or restaurant","food, price, service, noise, access"],["An app","does the job, easy to learn, cost and ads, privacy"],["A product","quality, how long it lasts, size, value for money"],["A course or class","what you could do at the end, clear teaching, workload, price"],["A book or film","what kind of story it is, who will enjoy it, how easy it is to follow"]]},
+      {table:[["What you review","Criteria readers often care about"],["A café or restaurant","food, price, service, noise, access"],["An app","whether it does the job, how easy it is to learn, cost and ads, privacy"],["A product","quality, how long it lasts, size, value for money"],["A course or class","what you could do at the end, clear teaching, workload, price"],["A book or film","what kind of story it is, who will enjoy it, how easy it is to follow"]]},
       "A criterion only helps when you say how the thing did on it. “Good service” names a criterion. “Our food came in ten minutes, and the server asked once if we needed anything” shows the result.",
       {tip:"Think of one reader: a parent with a stroller, a student on a budget, someone who works from cafés. What would they ask you? Those questions are your criteria."}
     ]},
     {h:"Before and after: a bike shop review", body:[
       "Wanjiru took her bike to a small repair shop. Here are two reviews she could write:",
       {ex:"Great shop!!! Really nice people and good prices. Highly recommend. 5 stars.", label:"Before"},
-      {ex:"★★★★☆ Fast, fair repairs; small shop, so call ahead.\n\nI brought in a city bike with a broken gear cable on a Monday. The mechanic showed me the problem and gave me a price ($28, parts included) before starting. It was ready the next afternoon, and the gears have worked well for two months.\n\nThe shop is small and was crowded on Saturday, when I went back for a pump. If you need a repair before the weekend, call first.\n\nGood for everyday riders who want a clear price. I can’t say how they handle racing bikes.", label:"After"},
+      {ex:"★★★★☆ Fast, fair repairs; small shop, so call ahead.\n\nI brought in a city bike with a broken gear cable on a Monday. The mechanic showed me the problem and gave me a price ($28, parts included) before starting. It was ready the next afternoon, and the gears have worked well for two months.\n\nThe shop is small and was crowded on Saturday, when I went back for a pump. If you need a repair before the weekend, call first.\n\nIt is good for everyday riders who want a clear price. I can’t say how they handle racing bikes.", label:"After"},
       "The first review shows a feeling. The second shows what happened: the problem, the price, the time and the result two months later. It also says who the shop suits, gives one drawback, and says what Wanjiru didn’t test."
     ]},
     {h:"A shape for reviews", body:[
@@ -214,7 +214,7 @@ ICA.addUnit({
     {h:"Balance: drawbacks and who it suits", body:[
       "A **[[balanced-review|balanced review]]** gives the good and the bad, in proportion to how much each matters. It doesn’t have to be half good and half bad. A great product with one small drawback gets a mostly positive review, with the drawback named.",
       {list:["**Name at least one real drawback.** Almost everything has one. It shows readers that you looked carefully.","**Say who it suits, and who it doesn’t.** “Too loud for working, great for a group dinner” helps two kinds of reader at once.","**Separate the thing from bad luck.** If the delivery was late, that may be the delivery company, not the product. Say so.","**Say what you didn’t test.** “We didn’t try the vegetarian menu.” Readers then know where your review stops.","**For books and films, don’t give away the ending.** Say what kind of story it is and who will enjoy it."]},
-      {ex:"Before: The headphones are terrible. One star.\nAfter: Comfortable for long calls, and the battery lasts all day. But the sound is thin for music, so two stars if music matters most to you.", label:"A one-sided review made balanced"}
+      {ex:"Before: The headphones are terrible. One star.\nAfter: They are comfortable for long calls, and the battery lasts all day. But the sound is thin for music. If music matters most to you, I’d give them two stars.", label:"A one-sided review made balanced"}
     ]},
     {h:"Write a review", body:[
       {h:"Your turn 1"},
@@ -226,21 +226,21 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"★★★★☆ A simple flashcard app for short daily practice\n\nI have used this free flashcard app for ten minutes a day for three months, to learn Portuguese words.\n\nEasy to start: I made my first deck of 50 cards in about 15 minutes.\nGood practice: cards I get wrong come back more often, so ten minutes feels useful.\nFair cost: the free version shows one short ad after each session. Paying $3 a month removes it.\n\nDrawback: you can’t record your own voice, so it doesn’t help much with speaking. I haven’t tried the shared decks.\n\nGood for anyone building vocabulary in short daily sessions. Look elsewhere if you mainly want speaking practice.", label:"A model review"},
-      {list:["**The verdict** is in the first line, with the main reason.","**How it was used** (ten minutes a day, three months) tells readers how much the review is based on.","**Three criteria, each with a detail:** 15 minutes, cards that come back, $3 a month.","**One drawback and one thing not tested.**","**Who it suits, and who it doesn’t.** Both kinds of reader leave with an answer.","Your review may be about something very different. Check it against the rubric."]}
+      {ex:"★★★★☆ A simple flashcard app for short daily practice\n\nI have used this free flashcard app for ten minutes a day for three months, to learn Portuguese words.\n\nEasy to start: I made my first deck of 50 cards in about 15 minutes.\nGood practice: cards I get wrong come back more often, so ten minutes feels useful.\nFair cost: the free version shows one short ad after each session. Paying $3 a month removes it.\n\nDrawback: you can’t record your own voice, so it doesn’t help much with speaking. I haven’t tried the shared decks.\n\nIt is good for anyone building vocabulary in short daily sessions. Look elsewhere if you mainly want speaking practice.", label:"A model review"},
+      {list:["**The verdict** is in the first line, with the main reason.","**How it was used** (ten minutes a day, three months) tells readers how much the review is based on.","**Three criteria, each with a detail:** 15 minutes, cards that come back, $3 a month.","**It names one drawback and one thing not tested.**","**Who it suits, and who it doesn’t.** Both kinds of reader leave with an answer.","Your review may be about something very different. Check it against the rubric."]}
     ]},
     {h:"Honest reviews: say what connects you", body:[
       "Readers trust reviews because they think the writer has nothing to gain. If you do have something to gain, say so, clearly and near the top.",
       "A **[[material-connection|material connection]]** is a link between you and the seller that readers might not expect. You got the product free, you were paid, you get a discount or a commission, you work there, or the owner is your friend or relative. The term is used by the US Federal Trade Commission (FTC), whose Endorsement Guides ask reviewers to disclose such connections clearly.",
       {ex:"Disclosure: The publisher sent me a free copy of this book. I wasn’t paid, and these are my own views.\n\nMy cousin owns this shop. I paid full price, but you should know.", label:"Two clear disclosures"},
-      "A **[[fake-review|fake review]]** pretends to be an honest customer’s opinion when it isn’t. The writer never used the thing, or hides who they are or why they wrote it. Owners who review their own business, paid five-star reviews, bad reviews of a competitor, and reviews written by AI tools for people who never bought anything are all fake reviews.",
+      "A **[[fake-review|fake review]]** pretends to be an honest customer’s opinion when it isn’t. The writer never used the thing, or hides who they are or why they wrote it. Reviews by owners of their own business, paid five-star reviews, bad reviews of a competitor, and reviews written by AI tools for people who never bought anything are all fake reviews.",
       "In 2024 the FTC adopted a rule against fake reviews in the United States. Many other countries have consumer laws on the same problem, and review sites have their own rules. Some sites don’t allow reviews from owners, staff or family at all, even with a disclosure.",
       {warn:"Never review something you didn’t use, and never accept money or gifts for a positive review. It misleads readers, and it can break the law and the site’s rules."},
       "Paid posts that look like ordinary reviews are a kind of [[sponsored-content|sponsored content]]. The Digital Foundations track shows how to spot them as a reader."
     ]},
     {h:"Critical reviews, fairly", body:[
       "A negative review can help other readers, and the business too, if it is fair. Five habits keep it fair:",
-      {list:["**Describe what happened, not what you guess about people.** “The order was 40 minutes late” is a fact. “They clearly don’t care” is a guess about their feelings.","**Criticize the service, not a person.** Don’t name or describe a staff member who made a mistake.","**Keep a calm tone.** No insults, no capital letters, no [[loaded-word|loaded words]] such as “scam” or “disgusting” unless you can show they fit.","**Say if it might be one bad day.** “This was our first visit, and it was a busy Friday.”","**Update your review if they fix it.** Readers want to know how a business handles problems."]},
+      {list:["**Describe what happened, not what you guess about people.** “The order was 40 minutes late” is a fact. “They clearly don’t care” is a guess about their feelings.","**Criticize the service, not a person.** Don’t name or describe a staff member who made a mistake.","**Keep a calm tone.** Don’t use insults, text in all capital letters, or [[loaded-word|loaded words]] such as “scam” or “disgusting” unless you can show they fit.","**Say if it might be one bad day.** “This was our first visit, and it was a busy Friday.”","**Update your review if they fix it.** Readers want to know how a business handles problems."]},
       "Facts also protect you. In many countries, a false statement of fact that harms a business can lead to legal trouble. Write what you can show, and make your opinions clearly opinions: “In my view, it isn’t worth $40.”"
     ]},
     {h:"Rewrite an angry review", body:[
@@ -253,7 +253,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"★★☆☆☆ Cheap and close to the station, but check your room\n\nWe arrived at 11 p.m. and waited 25 minutes at the front desk. Our first room wasn’t clean: there was hair in the shower, and the lamp was broken. When we reported it the next morning, staff moved us to a clean room within an hour, which we appreciated.\n\nAt $95 a night, it may suit travelers who want to be near the station on a budget. If you arrive late, expect a wait, and check the room before you unpack.", label:"A model review"},
-      {list:["**The verdict** is still negative, and still useful: two stars, with the main reasons.","**Every complaint is a fact:** 25 minutes, hair, a broken lamp.","**The receptionist is gone.** The wait is a fact; his looks and feelings were guesses, and they could identify him.","**The fix is included.** It is fair to the hotel, and it tells readers how problems are handled.","**Advice for readers** turns anger into help."]}
+      {list:["**The verdict** is still negative, and still useful: two stars, with the main reasons.","**Every complaint is a fact:** 25 minutes, hair, a broken lamp.","**The receptionist is gone.** The wait is a fact. His feelings were only a guess, and the description of his looks could identify him.","**The fix is included.** It is fair to the hotel, and it tells readers how problems are handled.","**Advice for readers** turns anger into help."]}
     ]},
     {h:"Read reviews like an editor", body:[
       {h:"Your turn 3"},
@@ -284,33 +284,33 @@ ICA.addUnit({
     {id:"w1u10-l2-x3", after:2, type:"mcq", q:"Which sentence shows a criterion with a detail?", options:[
       {t:"“The service was good, and the staff were very nice to us.”", why:"This names the criterion (service), but there is no detail."},
       {t:"“Everything about the service was excellent from start to finish.”", why:"It states a stronger feeling, but it still gives no detail."},
-      {t:"“I would definitely recommend the service here to anyone.”", why:"A recommendation, but readers can’t see what the service was like."},
+      {t:"“I would definitely recommend the service here to anyone.”", why:"It is a recommendation, but readers can’t see what the service was like."},
       {t:"“Our food came in ten minutes, and the server checked on us once.”", ok:true, why:"Readers see what the service was like: fast, and attentive without bothering them."}]},
     {id:"w1u10-l2-x4", after:4, type:"sort", q:"Does each line help a reader decide?", buckets:["Helps a reader decide","Doesn’t help"], items:[
       {t:"Not for people who need step-free access: there are six steps at the door.", b:0, why:"It tells one kind of reader exactly why to look elsewhere."},
       {t:"We didn’t try the children’s menu.", b:0, why:"It shows where the review stops, so parents know to look further."},
       {t:"Amazing!!!!!", b:1, why:"It states a feeling with no reason or detail."},
       {t:"The box arrived late, but that was the delivery company, not the shop.", b:0, why:"It separates bad luck from the thing being reviewed."},
-      {t:"Everything was perfect in every way.", b:1, why:"No details, and no drawback. Readers can’t check it or use it."},
-      {t:"Comfortable for long calls, but thin sound for music.", b:0, why:"A balanced judgment that helps two kinds of reader."}]},
+      {t:"Everything was perfect in every way.", b:1, why:"It gives no details and no drawback. Readers can’t check it or use it."},
+      {t:"Comfortable for long calls, but thin sound for music.", b:0, why:"It is a balanced judgment that helps two kinds of reader."}]},
     {id:"w1u10-l2-x5", after:7, type:"mcq", q:"In which case should a reviewer add a disclosure?", options:[
       {t:"She paid full price and used the blender for a month", why:"There is no connection to the seller, so there is nothing to disclose."},
       {t:"She read other people’s reviews before buying", why:"Reading reviews isn’t a connection to the seller."},
       {t:"The company sent her the blender free, and asked her to review it", ok:true, why:"A free product is a material connection. Readers should know about it."},
       {t:"She used the blender every day for a month, so she knows it very well", why:"That is useful to say, but it isn’t a connection to the seller."}]},
     {id:"w1u10-l2-x6", after:7, type:"mcq", q:"Which of these is a **fake review**?", options:[
-      {t:"A customer who had a slow meal writes a calm, detailed two-star review", why:"An honest opinion from a real customer, even if it is negative."},
+      {t:"A customer who had a slow meal writes a calm, detailed two-star review", why:"It is an honest opinion from a real customer, even if it is negative."},
       {t:"A customer updates her review after the shop fixed a problem", why:"Updating a review is fair and helpful."},
       {t:"A friend of the owner posts five stars for a restaurant she has never visited", ok:true, why:"She didn’t use it, and she hides her link to the owner."},
       {t:"A reviewer says at the top that she got a free sample", why:"That is an honest disclosure, not a fake."}]},
     {id:"w1u10-l2-x7", after:8, type:"spot", q:"Tap the parts of this critical review that are unfair.", ask:"unfair", parts:[
-      {t:"The pasta arrived cold, and we waited 35 minutes for the bill.", flag:false, why:"Facts a reader can use. Critical, but fair."},
+      {t:"The pasta arrived cold, and we waited 35 minutes for the bill.", flag:false, why:"It gives facts a reader can use. It is critical, but fair."},
       " ",
       {t:"The waiter, a tall guy with a tattoo, obviously hates customers.", flag:true, why:"It describes a person who could be identified, and guesses his feelings."},
       " ",
       {t:"It was a busy Friday night, so it may have been a bad evening.", flag:false, why:"This is fair: it says this may not be the usual."},
       " ",
-      {t:"This place is a total scam run by crooks.", flag:true, why:"Loaded words and a serious claim the writer can’t show. Slow service isn’t a crime."}]},
+      {t:"This place is a total scam run by crooks.", flag:true, why:"It uses loaded words and makes a serious claim the writer can’t show. Slow service isn’t a crime."}]},
     {id:"w1u10-l2-x8", after:10, type:"mcq", q:"Why does the model hotel review mention that staff moved the guests to a clean room within an hour?", options:[
       {t:"To make the review longer", why:"Length isn’t the goal. Every sentence should help readers decide."},
       {t:"Because a negative review should always end on a happy note for the business", why:"There is no such rule. The fix is included because it is true and useful."},
@@ -374,8 +374,8 @@ ICA.addUnit({
       "A model is at the start of the next part. It argues one side; a letter for the other side can be just as good."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Your article on Monday reported that the council may close the Eastside library on Saturdays to save $18,000 a year. The council should vote no next Tuesday: Saturday is when the branch is needed most.\n\nSaturday is the branch’s busiest day. The library’s annual report counts about 220 visitors on a Saturday, compared with 120 on an average weekday. On Saturday mornings, the branch also runs free homework help for children.\n\nThe savings are small: $18,000 is about 1.5% of the $1.2 million library budget. For east-side families, the cost is large. The nearest other branch is 6 km (about 4 miles) away, and the bus runs once an hour on Saturdays.\n\nThe council says the money could buy more e-books, and e-book borrowing has doubled in five years. That is a real need. But an e-book can’t replace a quiet room and a tutor for a child doing homework. The council could find the $18,000 elsewhere in the budget.\n\nI urge the council to keep Saturday hours, and readers to contact their council member before Tuesday.", label:"A model letter (about 170 words)"},
-      {list:["**Hook and claim** in the first two sentences.","**Two reasons with sources:** use (the annual report) and cost (a number with its size).","**The other side is stated at its strongest** (“a real need”) and then answered.","**The tone is firm, never rude.** No one is called foolish.","**The ending** asks two groups to do something specific, by a date."]},
+      {ex:"Your article on Monday reported that the council may close the Eastside library on Saturdays to save $18,000 a year. The council should vote no next Tuesday: Saturday is when the branch is needed most.\n\nSaturday is the branch’s busiest day. The library’s annual report counts about 220 visitors on a Saturday, compared with 120 on an average weekday. On Saturday mornings, the branch also runs free homework help for children.\n\nThe savings are small: $18,000 is about 1.5% of the $1.2 million library budget. For east-side families, the cost is large. The nearest other branch is 6 km (about 4 miles) away, and the bus runs once an hour on Saturdays.\n\nThe council says the money could buy more e-books, and e-book borrowing has doubled in five years. That is a real need. But an e-book can’t replace a quiet room and a tutor for a child doing homework. The council could find the $18,000 elsewhere in the budget.\n\nI urge the council to keep Saturday hours, and readers to contact their council member before Tuesday.", label:"A model letter (about 180 words)"},
+      {list:["**The hook and the claim** are in the first two sentences.","**Two reasons with sources:** use (the annual report) and cost (a number with its size).","**The other side is stated at its strongest** (“a real need”) and then answered.","**The tone is firm, never rude.** No one is called foolish.","**The ending** asks two groups to do something specific, by a date."]},
       "A letter for the plan could argue that e-book borrowing has doubled, that the savings are certain, and that families could use the main branch. It would need to answer the point about homework help and the hourly bus."
     ]},
     {h:"The other side, fairly", body:[
@@ -419,30 +419,30 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u10-l3-x1", after:0, type:"match", q:"Match each kind of opinion writing with its description.", pairs:[
-      ["Letter to the editor","A short reply from a reader, often to a recent article","Usually 150 to 300 words, and timely."],
-      ["Op-ed","A longer guest opinion article","Often 600 to 900 words, by someone who knows the issue."],
+      ["Letter to the editor","A short reply from a reader, often to a recent article","It is usually 150 to 300 words long, and timely."],
+      ["Op-ed","A longer guest opinion article","It is often 600 to 900 words long, by someone who knows the issue."],
       ["Editorial","The publication’s own opinion, by its staff","It is written by the publication itself, not by a reader or a guest."],
       ["News article","A report of events, without the writer’s opinion","It reports; the other three argue."]]},
     {id:"w1u10-l3-x2", after:1, type:"mcq", q:"Which opening states one claim early?", options:[
       {t:"“Cities everywhere face many hard questions today about transportation, housing and the environment.”", why:"It is a broad warm-up, with no claim yet."},
       {t:"“Last week’s article on bike lanes raised many interesting points that are worth thinking about carefully.”", why:"It names the article but says nothing about what the writer thinks."},
       {t:"“Your report on the Elm Street bike lane missed one fact: crashes fell. The city should keep the lane.”", ok:true, why:"It names what it answers, gives a fact and states the claim."},
-      {t:"“I am writing this letter to share a few of my thoughts about the bike lane with your readers.”", why:"Throat-clearing: it says a letter is coming, not what it says."}]},
+      {t:"“I am writing this letter to share a few of my thoughts about the bike lane with your readers.”", why:"It only warms up: it says a letter is coming, not what the letter says."}]},
     {id:"w1u10-l3-x3", after:2, type:"mcq", q:"Which of these is a **news hook** for a letter about school lunches?", options:[
       {t:"Next month, the school board votes on a new lunch budget", ok:true, why:"A decision coming up makes the letter timely."},
       {t:"Healthy food has always mattered to children", why:"It is true, but it gives no reason to publish the letter this week."},
       {t:"The writer has strong feelings about lunches", why:"Feelings aren’t news. The hook is an event readers know about."},
       {t:"School lunches have existed in many countries for a long time", why:"It gives background, not a reason to publish now."}]},
     {id:"w1u10-l3-x4", after:4, type:"sort", q:"Can readers check each piece of evidence?", buckets:["Readers can check it","Readers can’t check it"], items:[
-      {t:"According to the library’s annual report, about 220 people visit on Saturdays.", b:0, why:"A named source with a number."},
+      {t:"According to the library’s annual report, about 220 people visit on Saturdays.", b:0, why:"It gives a named source with a number."},
       {t:"Studies show that libraries are important.", b:1, why:"Which studies? Important how? There is nothing to check."},
       {t:"$18,000 is about 1.5% of the town’s $1.2 million library budget.", b:0, why:"Readers can check the budget and the arithmetic."},
       {t:"Everybody I know agrees with me.", b:1, why:"Readers can’t check it, and the people you know may not be typical."},
-      {t:"The city’s 2025 tree survey lists these trees as healthy.", b:0, why:"A named, dated source."}]},
+      {t:"The city’s 2025 tree survey lists these trees as healthy.", b:0, why:"It gives a named, dated source."}]},
     {id:"w1u10-l3-x5", after:7, type:"mcq", q:"Someone opposes a plan for a four-day school week. Which sentence states the other side as a **steelman**?", options:[
-      {t:"“Supporters just want a long weekend.”", why:"A guess about motives that makes their view look weak: a straw man."},
+      {t:"“Supporters just want a long weekend.”", why:"It guesses at motives and makes their view look weak, so it is a straw man."},
       {t:"“Some people like the idea for some reason.”", why:"It is vague. It doesn’t give their actual argument."},
-      {t:"“Supporters think that any change is always good, whatever it costs.”", why:"An extreme version that few supporters hold."},
+      {t:"“Supporters think that any change is always good, whatever it costs.”", why:"It is an extreme version that few supporters hold."},
       {t:"“Supporters say it helps small districts keep teachers.”", ok:true, why:"It gives the real argument in its strongest form, so the answer that follows means something."}]},
     {id:"w1u10-l3-x6", after:7, type:"mcq", q:"In the review of many studies described in this lesson, some messages **raised** the other side but **didn’t answer it**. How did they compare with one-sided messages?", options:[
       {t:"They were less persuasive", ok:true, why:"Raising a point and leaving it unanswered helped the other side. So if you raise it, answer it."},
@@ -452,13 +452,13 @@ ICA.addUnit({
     {id:"w1u10-l3-x7", after:8, type:"spot", q:"Tap the parts of this paragraph that are unfair to people who disagree.", ask:"unfair", parts:[
       {t:"The plan would close the pool on weekdays from October to March.", flag:false, why:"It is a plain description of the plan."},
       " ",
-      {t:"The councilors who support it clearly don’t care about children.", flag:true, why:"A guess about motives that no one can show."},
+      {t:"The councilors who support it clearly don’t care about children.", flag:true, why:"It guesses at motives that no one can show."},
       " ",
-      {t:"About 300 children use the pool for lessons in those months, according to the pool’s booking records.", flag:false, why:"A fact with its source."},
+      {t:"About 300 children use the pool for lessons in those months, according to the pool’s booking records.", flag:false, why:"It gives a fact with its source."},
       " ",
-      {t:"This disastrous plan will ruin our town.", flag:true, why:"Loaded words that predict far more than the facts show."},
+      {t:"This disastrous plan will ruin our town.", flag:true, why:"These loaded words predict far more than the facts show."},
       " ",
-      {t:"The council should keep weekday hours and look for savings in heating instead.", flag:false, why:"A firm claim with a suggested solution."}]},
+      {t:"The council should keep weekday hours and look for savings in heating instead.", flag:false, why:"It is a firm claim with a suggested solution."}]},
     {id:"w1u10-l3-x8", after:10, type:"order", q:"Put the parts of an op-ed in the order shown in this lesson.", items:[
       {t:"The news hook and the claim", why:"Readers learn why now and what you think."},
       {t:"The strongest reason, with evidence", why:"Your best support comes first."},
@@ -499,8 +499,8 @@ ICA.addUnit({
       "Notice the last box. A school prize may make you proud, and it is true. But if it matches nothing in the posting, it takes space from evidence that does. Your résumé can still list it."
     ]},
     {h:"A common shape", body:[
-      "Most cover letters fit on one page, often in three to five short paragraphs. A common shape:",
-      {table:[["Part","What it says"],["Opening","The job, where you saw it, and one sentence on why you fit"],["Body (one or two paragraphs)","Two or three experiences matched to the job’s needs, with proof"],["Why this place","One or two true, specific sentences about the organization"],["Closing","Your résumé is attached, when you can talk, and thanks"]]},
+      "Most cover letters fit on one page, often in three to five short paragraphs. Here is a common shape:",
+      {table:[["Part","What it says"],["Opening","The job, where you saw it, and one sentence on why you fit"],["Body (one or two paragraphs)","Two or three experiences matched to the job’s needs, with proof"],["Why this place","One or two true, specific sentences about the organization"],["Closing","Your résumé is attached, when you can talk, and thanks to the reader"]]},
       "Write to a named person if the posting gives a name: “Dear Ms. Mensah.” If it doesn’t, “Dear Hiring Manager” or “Dear Hiring Team” is fine. Use the format the posting asks for: an email with the letter in the body, an attached file, or a form.",
       "Customs differ between countries and fields. In some, a cover letter is formal and short; in others, it is warmer and a little longer. If you can, look at an example from the same country and field, or ask someone who works there."
     ]},
@@ -520,7 +520,7 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**(a) plan and meet deadlines → 4.** Finishing a six-month course while working full time shows planning. Experience 1 also shows deadlines, but it is the only match for (c), so it goes there.","**(b) train volunteers → 3.** He has trained four new staff.","**(c) clear social media posts → 1.** A year of posts, three a week.","**Leave out 2 and 5.** Both are true, but neither matches what this job needs."]},
+      {list:["**Need (a), planning and deadlines: experience 4.** Finishing a six-month course while working full time shows planning. Experience 1 also shows deadlines, but it is the only match for (c), so it goes there.","**Need (b), training volunteers: experience 3.** He has trained four new staff.","**Need (c), clear social media posts: experience 1.** He posted three times a week for a year.","**Leave out 2 and 5.** Both are true, but neither matches what this job needs."]},
       {ex:"At the café, I trained four new staff members to use the coffee machine and the cash register.\nFor a year, I ran the café’s social media account and posted three times a week.", label:"Two possible sentences"},
       "Your sentence may be different. Check that it has a detail the reader can picture: a number, a time or a result."
     ]},
@@ -560,10 +560,10 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Dear Mr. Lee,\n\nI am applying for the Library Assistant position. For two years I have worked at a bookshop, where I help customers find books and run a children’s story hour every Saturday.\n\n…\n\nI have attached my résumé, and I would be glad to talk about the position. Thank you for your time.", label:"A model rewrite"},
-      {list:["**A named person** instead of “To whom it may concern.”","**No “My name is”**: the signature gives his name.","**The job title** replaces “a job at your organization.”","**Proof replaces “passionate” and “perfect”:** two years at a bookshop and a weekly story hour.","**The rent is gone.** It is true, and it matters to Diego, but it gives the employer no reason to hire him.","**No apology.** If the letter is too long, cut it; don’t apologize for it."]}
+      {list:["**A named person** replaces “To whom it may concern.”","**“My name is” is gone.** The signature gives his name.","**The job title** replaces “a job at your organization.”","**Proof replaces “passionate” and “perfect”:** two years at a bookshop and a weekly story hour.","**The rent is gone.** It is true, and it matters to Diego, but it gives the employer no reason to hire him.","**The apology is gone.** If the letter is too long, cut it; don’t apologize for it."]}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["One letter for every job","Match your evidence to this posting’s needs"],["Repeating the whole résumé","Choose two or three experiences and show why they matter"],["Empty claims: “hard-working,” “passionate”","Proof points: numbers, results, examples"],["Writing about what you need","Write about what you can do for them"],["Stretching titles, numbers or dates","Keep every fact exact"],["Ending with “Hope to hear from you”","Résumé attached, when you are free, thanks"]]}
+      {table:[["Mistake","Better"],["One letter for every job","Match your evidence to this posting’s needs"],["Repeating the whole résumé","Choose two or three experiences and show why they matter"],["Empty claims: “hard-working,” “passionate”","Proof points: numbers, results, examples"],["Writing about what you need","Write about what you can do for them"],["Stretching titles, numbers or dates","Keep every fact exact"],["Ending with “Hope to hear from you”","Say that your résumé is attached and when you are free, and thank the reader"]]}
     ]},
     {h:"Key words", body:[{terms:["cover-letter","tailored-application","proof-point","star-method"]}]}
    ],
@@ -582,19 +582,19 @@ ICA.addUnit({
       {t:"The job, where you saw it, and why you fit", why:"The opening tells the reader what this is and gives the main claim."},
       {t:"Experiences matched to the job’s needs, with proof", why:"The body gives the evidence."},
       {t:"One or two true sentences about why this organization", why:"This shows the letter was written for them."},
-      {t:"Résumé attached, when you are free, and thanks", why:"The closing gives an easy next step."}]},
+      {t:"A note that your résumé is attached, when you are free, and thanks", why:"The closing gives an easy next step."}]},
     {id:"w1u10-l4-x4", after:3, type:"mcq", q:"A posting for a warehouse team leader asks for someone who can “keep a team safe and on schedule.” Which sentence is tailored to it?", options:[
-      {t:"“I am a natural leader with strong people skills and a real eye for detail.”", why:"Empty claims that could go in any letter."},
-      {t:"“I have always wanted to work for a large and growing company like yours.”", why:"About the writer’s wishes, not the job’s needs."},
+      {t:"“I am a natural leader with strong people skills and a real eye for detail.”", why:"These are empty claims that could go in any letter."},
+      {t:"“I have always wanted to work for a large and growing company like yours.”", why:"It is about the writer’s wishes, not the job’s needs."},
       {t:"“I am hard-working, reliable, careful about safety and very good with schedules.”", why:"It mentions safety and schedules, but it gives no proof."},
       {t:"“I led a night shift of eight for two years: no injuries, every truck on time.”", ok:true, why:"It answers both needs, safety and schedule, with evidence."}]},
     {id:"w1u10-l4-x5", after:6, type:"sort", q:"Is each sentence an empty claim, or proof?", buckets:["Empty claim","Proof"], items:[
-      {t:"I am an excellent communicator.", b:0, why:"A claim with nothing the reader can picture or check."},
-      {t:"I explain bills to about 20 customers a day, in Spanish and English.", b:1, why:"A number, a task and two languages."},
+      {t:"I am an excellent communicator.", b:0, why:"It is a claim with nothing the reader can picture or check."},
+      {t:"I explain bills to about 20 customers a day, in Spanish and English.", b:1, why:"It gives a number, a task and two languages."},
       {t:"I am passionate about helping people.", b:0, why:"It states a feeling, not evidence."},
       {t:"I learned our new booking system in a week and trained my team on it.", b:1, why:"It gives a time and a result."},
-      {t:"I would be perfect for this role.", b:0, why:"The conclusion the reader should reach, stated without support."},
-      {t:"I started my building’s compost program, which now has 18 households.", b:1, why:"Something the writer did, with a result."}]},
+      {t:"I would be perfect for this role.", b:0, why:"It states the conclusion the reader should reach, without support."},
+      {t:"I started my building’s compost program, which now has 18 households.", b:1, why:"It says what the writer did, with a result."}]},
     {id:"w1u10-l4-x6", after:7, type:"mcq", q:"Mei wrote the budget section of a team report. The team leader wrote the rest. Which sentence is honest?", options:[
       {t:"“I wrote the budget section of our team’s annual report.”", ok:true, why:"It is exact, and it is still a good proof point."},
       {t:"“I wrote our team’s annual report.”", why:"It takes credit for work others did. An interviewer may ask about the other sections."},
@@ -608,7 +608,7 @@ ICA.addUnit({
     {id:"w1u10-l4-x8", after:11, type:"spot", q:"Tap the weak parts of this cover letter closing.", ask:"weak", parts:[
       {t:"I have attached my résumé.", flag:false, why:"This is useful: the reader knows where to find it."},
       " ",
-      {t:"I really need this job because my contract ends soon.", flag:true, why:"About the writer’s needs. It gives the employer no reason to hire."},
+      {t:"I really need this job because my contract ends soon.", flag:true, why:"It is about the writer’s needs. It gives the employer no reason to hire."},
       " ",
       {t:"I am free to talk any weekday after 3 p.m.", flag:false, why:"This is an easy next step for the reader."},
       " ",
@@ -669,7 +669,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Subject: Help 30 more children join Reading Buddies by September\n\nDear friends,\n\nSamir, 8, used to hide his school books. “Now he reads to his little sister every night,” says his mother, Nadia.\n\nRight now, 64 children read with our volunteers after school, and 30 more are on the waiting list. To give them a place, we need new books and more trained volunteers.\n\nOur goal is $3,000, and we have raised $1,140 so far. $15 buys one new book that a child can keep. $50 trains one new volunteer.\n\nWe want to train the new volunteers before the school year starts on September 2. You can give at [link] or in cash at the library desk.\n\nThank you for reading, and for any help you can give.\n\nHillside Reading Buddies", label:"A model appeal"},
-      {list:["**Samir’s story comes first,** in a few lines, with his mother’s own words.","**The numbers are true and specific:** 64, 30, $1,140 of $3,000.","**Two impact lines** link an amount to a result.","**The date has a real reason:** the school year starts.","**No pressure:** no countdown, no guilt, no “last chance.”","**The ending** thanks readers, with no pressure. Thanks costs nothing and builds trust for the next appeal."]}
+      {list:["**Samir’s story comes first,** in a few lines, with his mother’s own words.","**The numbers are true and specific:** 64, 30, $1,140 of $3,000.","**Two impact lines** link an amount to a result.","**The date has a real reason:** the school year starts.","**No pressure:** no countdown, no guilt, no “last chance.”","**The ending** thanks readers. Thanks costs nothing and builds trust for the next appeal."]}
     ]},
     {h:"Honest persuasion: five checks", body:[
       {lead:"Every kind of persuasion in this unit can be done honestly, or not."},
@@ -684,7 +684,7 @@ ICA.addUnit({
       {tip:"A simple test: would you be comfortable if the reader saw exactly how and why you wrote each line? If one line would embarrass you, change it."}
     ]},
     {h:"Your final message", body:[
-      "Now rewrite Riley’s message again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting version beside the new one. Try not to look at it until then.",
+      "Now rewrite Riley’s message again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting version beside the new one. Try not to look at your starting version until then.",
       {h:"Your turn 2"},
       {lab:"write", tool:"check", task:"w1u10-l1-s0-after", start:"persuade-weak", words:[40,150], textLabel:"Your brief", t:"Final task: a request for a standing desk",
        prompt:"Rewrite Riley’s message to Sam again. Put the ask first, give a reason that matters to Sam with evidence, cut the hedges and apologies, end with a specific next step, and check it for honesty. Then compare it with your starting message.",
@@ -709,7 +709,7 @@ ICA.addUnit({
       "Whatever you found, you can now build a persuasive message, adapt it for a review, a letter, a job or a cause, and check it for honesty. Unit 11 turns to writing for screens, where the same point-first habits help readers who scan."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Only statistics, or only a sad story","One story to make it real, a few numbers to show size and impact"],["Using someone’s story without asking","Consent first; their words, with their permission"],["Pity words: “helpless,” “poor souls”","Show what people do, want and say"],["“Your gift can change everything”","A real amount and a real result"],["A deadline with no real reason","The real reason for the date, or no deadline"],["Sending without a final check","Run the five honesty checks"]]}
+      {table:[["Mistake","Better"],["Only statistics, or only a sad story","One story to make it real, a few numbers to show size and impact"],["Using someone’s story without asking","Ask for consent first, and use their words with their permission"],["Pity words: “helpless,” “poor souls”","Show what people do, want and say"],["“Your gift can change everything”","A real amount and a real result"],["A deadline with no real reason","The real reason for the date, or no deadline"],["Sending without a final check","Run the five honesty checks"]]}
     ]},
     {h:"Key words", body:[{terms:["fundraising-appeal","identifiable-victim-effect","honest-persuasion","manipulation","false-urgency","dark-pattern"]}]}
    ],
@@ -717,7 +717,7 @@ ICA.addUnit({
     {id:"w1u10-l5-x1", after:0, type:"order", q:"Put the parts of an appeal in the order shown in this lesson.", items:[
       {t:"One person or one situation", why:"Readers picture the need first."},
       {t:"The need, with numbers", why:"Then they see how big it is."},
-      {t:"What a specific gift does", why:"An amount linked to a result."},
+      {t:"What a specific gift does", why:"It links an amount to a result."},
       {t:"The ask: how, and by when", why:"This is a clear next step, with a real reason for the date."},
       {t:"Thanks, and how donors will hear back", why:"It closes the appeal and builds trust for the next one."}]},
     {id:"w1u10-l5-x2", after:1, type:"mcq", q:"In the review of health messages described in this lesson, what did **statistics** affect more than stories did?", options:[
@@ -726,30 +726,30 @@ ICA.addUnit({
       {t:"How long people remembered the message", why:"The lesson doesn’t report a finding on memory."},
       {t:"Nothing: stories were stronger on every measure", why:"Statistics were stronger on beliefs and attitudes."}]},
     {id:"w1u10-l5-x3", after:2, type:"mcq", q:"A food bank wants to tell the story of Teresa, who uses it. She agreed and gave a quote. Which sentence treats her with respect?", options:[
-      {t:"“Poor Teresa is a helpless mother who can’t even feed her own family.”", why:"Pity words that reduce her to her problem."},
+      {t:"“Poor Teresa is a helpless mother who can’t even feed her own family.”", why:"It uses pity words that reduce her to her problem."},
       {t:"“Teresa works two part-time jobs. ‘The food bank helps my kids eat well,’ she says.”", ok:true, why:"It shows what she does and wants, in her own words."},
       {t:"“Teresa’s suffering is a tragedy that should make you feel ashamed.”", why:"It uses her story to make readers feel guilty."},
       {t:"“Teresa, a single mother of three from 14 Oak Street, cried when she told us her story.”", why:"Her address is private, and her tears are used for effect."}]},
     {id:"w1u10-l5-x4", after:3, type:"spot", q:"Tap the numbers in this appeal that could mislead readers.", ask:"could mislead", parts:[
-      {t:"We have raised $1,140 of our $3,000 goal.", flag:false, why:"The goal and the progress, plainly."},
+      {t:"We have raised $1,140 of our $3,000 goal.", flag:false, why:"It gives the goal and the progress plainly."},
       " ",
-      {t:"100% of every gift goes straight to the children,", flag:true, why:"Rarely true: most groups spend some money on training, rent or other costs. Say where the money goes instead."},
+      {t:"100% of every gift goes straight to the children,", flag:true, why:"This is rarely true: most groups spend some money on training, rent or other costs. Say where the money goes instead."},
       " ",
-      {t:"and $15 buys one book a child can keep.", flag:false, why:"A real cost linked to a real result."},
+      {t:"and $15 buys one book a child can keep.", flag:false, why:"It links a real cost to a real result."},
       " ",
-      {t:"Every gift this week will be doubled!", flag:true, why:"Only honest if a donor has promised to double gifts. Nothing says one has."},
+      {t:"Every gift this week will be doubled!", flag:true, why:"This is honest only if a donor has promised to double gifts, and nothing says one has."},
       " ",
-      {t:"30 children are on our waiting list.", flag:false, why:"A true number that shows the need."}]},
+      {t:"30 children are on our waiting list.", flag:false, why:"It is a true number that shows the need."}]},
     {id:"w1u10-l5-x5", after:6, type:"match", q:"Match each honesty check with the question it asks.", pairs:[
-      ["True","Have I checked every fact and number?","No invented or unchecked claims."],
+      ["True","Have I checked every fact and number?","It allows no invented or unchecked claims."],
       ["Complete enough","Did I leave out a key fact because it hurts my case?","There is no cherry-picking."],
-      ["Fair to others","Would people who disagree recognize their view?","The other side as a steelman."],
+      ["Fair to others","Would people who disagree recognize their view?","It states the other side as a steelman."],
       ["Open","Have I said what I gain, and who I am?","Disclose connections and sponsors."],
-      ["Free","Can the reader say no easily, with no false deadline?","No pressure tactics."]]},
+      ["Free","Can the reader say no easily, with no false deadline?","It rules out pressure tactics."]]},
     {id:"w1u10-l5-x6", after:7, type:"sort", q:"Is each line honest, or a pressure tactic?", buckets:["Honest","Pressure tactic"], items:[
-      {t:"Please give by June 30, when our grant year ends.", b:0, why:"A real deadline with its real reason."},
-      {t:"Only 2 hours left! (The timer restarts each time you open the page.)", b:1, why:"False urgency: the deadline isn’t real."},
-      {t:"If you don’t give today, it’s your fault if a child goes hungry.", b:1, why:"Guilt and shame instead of reasons."},
+      {t:"Please give by June 30, when our grant year ends.", b:0, why:"It gives a real deadline with its real reason."},
+      {t:"Only 2 hours left! (The timer restarts each time you open the page.)", b:1, why:"This is false urgency: the deadline isn’t real."},
+      {t:"If you don’t give today, it’s your fault if a child goes hungry.", b:1, why:"It uses guilt and shame instead of reasons."},
       {t:"You can stop these emails at any time with one click.", b:0, why:"It makes saying no easy."},
       {t:"A donation form with “Give monthly” already checked", b:1, why:"A pre-checked box turns a one-time gift into a repeating one without a real choice."},
       {t:"A local business has promised to match gifts up to $500 until May 1.", b:0, why:"This is honest, if it is true: a real promise with a real limit."}]},
@@ -792,7 +792,7 @@ ICA.addUnit({
       {t:"The staff were friendly and fast.", why:"That is a judgment on something they did test."},
       {t:"We didn’t try the vegetarian menu.", ok:true, why:"It tells readers where the review stops."},
       {t:"Five stars, highly recommended!", why:"It is a verdict with no detail."},
-      {t:"It was a little noisy on Friday night.", why:"A drawback they experienced."}]},
+      {t:"It was a little noisy on Friday night.", why:"It is a drawback they experienced."}]},
     {id:"w1u10-cp04", lesson:"w1u10-l2", level:3, q:"A company sends Bilal a free blender and asks for a review. What should he do?", options:[
       {t:"Write only good things, as a thank-you", why:"That turns a review into an ad readers can’t recognize."},
       {t:"Leave out the free blender, because he would have bought one anyway", why:"Readers should still know about the connection."},
@@ -832,7 +832,7 @@ ICA.addUnit({
       {t:"Your gift can change the world for children everywhere.", why:"It is vague, and no reader can check it."},
       {t:"$20 pays for one week of after-school snacks for a child.", ok:true, why:"An amount linked to a result, if that is the real cost."},
       {t:"Every penny you give goes straight to the children, always.", why:"Rarely true, and it hides real costs."},
-      {t:"Thousands of lives are at stake tonight.", why:"Fear bigger than any facts given."}]},
+      {t:"Thousands of lives are at stake tonight.", why:"It raises fear bigger than any facts given."}]},
     {id:"w1u10-cp12", lesson:"w1u10-l5", level:3, q:"A crowdfunding page says “Only 1 day left!” every day for three weeks. Which honesty checks does it fail?", options:[
       {t:"Only “Open”", why:"The sender is clear. The problem is the deadline."},
       {t:"Only “Fair to others”", why:"No one’s view is misrepresented."},
@@ -844,8 +844,8 @@ ICA.addUnit({
      summary:"How to build a written message that asks a reader to believe or do something: a claim, reasons that matter to the reader, evidence and a specific ask.",
      levels:{
       starter:["Persuasive writing asks a reader to believe or do something, and leaves them free to say no. Requests, reviews, letters to newspapers, cover letters and appeals are all persuasive writing.","Most persuasive messages have four parts. The **claim** says what you want. The **reasons** say why the reader should agree. The **evidence** shows each reason is true. The **ask** says what, who and by when.","Give reasons that matter to the reader, not only to you. “The hallway stays clear” persuades a building committee more than “I’m tired of carrying my bike.”",{key:"Claim, reasons the reader cares about, evidence they can check, and a specific ask."}],
-      builder:["Writing is different from a talk. The reader can reread and check your evidence, forward the message, and can’t ask you what you meant. So the claim must be clear without your tone of voice, and the ask must be written plainly, usually in the first lines.","A **reader benefit** is what the reader, or the people they serve, gain by saying yes: time, money, safety, fewer complaints, a goal met. Personal reasons can still go in, stated plainly in one line.","A **specific ask** names the action, the person and the time, and makes the action easy from the page: the link, the date, the room or the amount.","Match your words to your evidence. Too many hedges (“I was just wondering if maybe…”) make a request sound unimportant. Claims stronger than your evidence (“This will definitely…”) invite doubt. “Could you…?”, “should” and “in my two-week trial” are polite, clear and honest."],
-      pro:["The parts follow the Toulmin-style model taught for speech and argument: a claim, grounds (evidence) and the link between them. In short workplace messages, the order usually changes: the ask comes first, as in the inverted pyramid, and reasons follow.","Directness differs between cultures and workplaces. A softer opening, a greeting or a line of context may be expected. Keep the courtesy, but keep the ask easy to find.","Every persuasive text can be checked for honesty: true, complete enough, fair to others, open about interests, and free of pressure. A message that passes these checks may lose a decision now and then, but it keeps the reader’s trust for the next one."]},
+      builder:["Writing is different from a talk. The reader can reread and check your evidence and forward the message, but can’t ask you what you meant. So the claim must be clear without your tone of voice, and the ask must be written plainly, usually in the first lines.","A **reader benefit** is what the reader, or the people they serve, gain by saying yes: time, money, safety, fewer complaints, a goal met. Personal reasons can still go in, stated plainly in one line.","A **specific ask** names the action, the person and the time, and makes the action easy from the page: the link, the date, the room or the amount.","Match your words to your evidence. Too many hedges (“I was just wondering if maybe…”) make a request sound unimportant. Claims stronger than your evidence (“This will definitely…”) invite doubt. “Could you…?”, “should” and “in my two-week trial” are polite, clear and honest."],
+      pro:["The parts follow the Toulmin model of argument, named after the philosopher Stephen Toulmin and often taught for speech and argument: a claim, grounds (the evidence) and a warrant (the link between them). In short workplace messages, the order usually changes: the ask comes first, as in the inverted pyramid, and reasons follow.","Directness differs between cultures and workplaces. A softer opening, a greeting or a line of context may be expected. Keep the courtesy, but keep the ask easy to find.","Every persuasive text can be checked for honesty: true, complete enough, fair to others, open about interests, and free of pressure. A message that passes these checks may lose a decision now and then, but it keeps the reader’s trust for the next one."]},
      related:["persuasive-arguments","rhetorical-appeals","calls-to-action","persuasion-ethics","writing-reviews","fundraising-appeals"],
      read:[{book:"wfs", where:"Chapter 10, Section 10.9 “Persuasion”"},{book:"twe2", where:"Section 2.2 “Writing To Persuade”"}],
      sources:[{t:"Excelsior Online Writing Lab: Argument & Critical Thinking (CC BY-NC 4.0)", url:"https://owl.excelsior.edu/argument-and-critical-thinking/"},{t:"Technical Writing Essentials, expanded 2nd edition (BCcampus, CC BY 4.0)", url:"https://pressbooks.bccampus.ca/technicalwriting2ed/"}],
@@ -855,7 +855,7 @@ ICA.addUnit({
      levels:{
       starter:["A review is a small argument. The claim is a judgment: this is good, or not, for some readers. Your readers are deciding, and they borrow your experience.","Start with a one-line verdict. Then say how you used the thing, judge it on three or four **criteria** that matter to readers (price, quality, service, ease), with a detail for each, name a drawback, and say who it suits.",{key:"Details, not feelings: what happened, how much, how long."}],
       builder:["Good criteria depend on the reader: Wi-Fi and noise for people who work in cafés, data privacy for a budgeting app, reading age for a children’s book. Judge every option by the same criteria.","A **balanced review** gives the good and the bad in proportion. It separates the thing from bad luck (a late delivery), says what wasn’t tested, and doesn’t give away the ending of a story.","A fair negative review reports facts, keeps a calm tone, criticizes the service rather than a person, admits it may have been one bad day, and is updated if the business fixes the problem. Clearly label opinions as opinions."],
-      pro:["A **material connection** (a free product, payment, a discount, a commission, a job or a family link) should be disclosed clearly, near the top. The term is used in the US Federal Trade Commission’s Endorsement Guides. Some review sites don’t accept reviews from owners, staff or family even with a disclosure.","A **fake review** pretends to be an honest customer’s opinion when it isn’t: by someone who never used the thing, paid for a positive rating, or hiding a link to the seller or a competitor. In 2024 the FTC adopted a rule against fake reviews in the United States, and many other countries have consumer laws on the same problem.","As a reader, look for details of real use and at least one drawback. Very short, very similar or bunched reviews are warning signs, but none of them proves a review is fake on its own."]},
+      pro:["A **material connection** (a free product, payment, a discount, a commission, a job or a family link) should be disclosed clearly, near the top. The term is used in the US Federal Trade Commission’s Endorsement Guides. Some review sites don’t accept reviews from owners, staff or family even with a disclosure.","A **fake review** pretends to be an honest customer’s opinion when it isn’t: for example, one written by someone who never used the thing, one paid for to get a positive rating, or one that hides a link to the seller or a competitor. In 2024 the FTC adopted a rule against fake reviews in the United States, and many other countries have consumer laws on the same problem.","As a reader, look for details of real use and at least one drawback. Very short, very similar or bunched reviews are warning signs, but none of them proves a review is fake on its own."]},
      related:["persuasive-writing","news-opinion-sponsored","tone-register-connotation-writing"],
      read:[{book:"wwm", where:"Part “Writing to Evaluate”"}],
      sources:[{t:"Write What Matters (Idaho, CC BY-NC-SA 4.0)", url:"https://idaho.pressbooks.pub/write/"},{t:"FTC: Final rule banning fake reviews and testimonials (August 14, 2024)", url:"https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"}],
@@ -864,7 +864,7 @@ ICA.addUnit({
      summary:"How to write a short letter to the editor or a longer op-ed: one claim, a news hook, checkable evidence and a fair answer to the other side.",
      levels:{
       starter:["A **letter to the editor** is a short reply from a reader, often answering a recent article. An **op-ed** is a longer guest opinion article. An editorial is the publication’s own opinion.","Make one claim, and state it in the first two or three sentences. Open with a **news hook**: the recent article, vote or event that makes your letter timely.",{key:"One claim, a reason to publish it now, and evidence readers can check."}],
-      builder:["Letters are often about 150 to 300 words and op-eds about 600 to 900, but each publication sets its own rules. Many ask for your name, town and contact details, and some ask about AI use.","A common op-ed shape: hook and claim; the strongest reason with evidence; another reason; the other side stated fairly; your answer; what readers can do.","Name sources in the sentence (print has no links), give numbers a size readers can feel (“about 1.5% of the budget”), use a personal story as one piece of evidence, not the only one, and avoid cherry-picking."],
+      builder:["Letters are often about 150 to 300 words and op-eds about 600 to 900, but each publication sets its own rules. Many ask for your name, town and contact details, and some ask about AI use.","A common op-ed shape is: the hook and the claim; the strongest reason, with evidence; another reason; the other side, stated fairly; your answer; and what readers can do.","Name sources in the sentence (print has no links), give numbers a size readers can feel (“about 1.5% of the budget”), use a personal story as one piece of evidence, not the only one, and avoid cherry-picking."],
       pro:["State the other side as a **steelman**, not a straw man, and answer it with a concession and a rebuttal. In Daniel O’Keefe’s 1999 review, on topics other than advertising, messages that raised and answered the other side were more persuasive than one-sided ones; messages that raised it without answering were less persuasive.","Keep the tone firm and fair: criticize the plan, not people; don’t guess motives; avoid loaded words. Editors usually write the headline, so a fair letter can still appear under a sharp one.","The same skills work for comments to a council, posts on community sites and messages to elected representatives."]},
      related:["persuasive-writing","answering-objections","building-an-argument","fallacies-in-speech","news-opinion-sponsored"],
      read:[{book:"wwm", where:"Part “Writing to Persuade”"},{book:"commprac", where:"Chapter 7 “Logic & Reasoning”, Section 7.4 “Rebuttal: How to Respond to Opposing Arguments”"}],
@@ -874,7 +874,7 @@ ICA.addUnit({
      summary:"How to write a cover letter that matches your evidence to what the job needs, with proof instead of empty claims.",
      levels:{
       starter:["A cover letter goes with a job application and argues one claim: I can do this job well. The résumé lists what you have done; the letter connects your best experience to this job.","Read the posting first. Mark its three or four main needs, and match one piece of your experience to each. Leave out what matches nothing.",{key:"Match evidence to needs; prove it with details."}],
-      builder:["A common shape fits on one page: the job, where you saw it and why you fit; one or two paragraphs of matched experience; one or two true sentences about why this organization; your résumé attached, when you are free to talk, and thanks.","Replace empty claims (hard-working, passionate, team player) with **proof points**: a number, a time or a result. The STAR method (Situation, Task, Action, Result) shrinks to two or three sentences.","Write to a named person if the posting gives one; otherwise “Dear Hiring Manager” is fine. Follow the format the posting asks for."],
+      builder:["A common shape fits on one page: the job, where you saw it and why you fit; one or two paragraphs of matched experience; one or two true sentences about why this organization; and a closing that mentions your résumé, says when you are free to talk and thanks the reader.","Replace empty claims (hard-working, passionate, team player) with **proof points**: a number, a time or a result. The STAR method (Situation, Task, Action, Result) shrinks to two or three sentences.","Write to a named person if the posting gives one; otherwise “Dear Hiring Manager” is fine. Follow the format the posting asks for."],
       pro:["Customs differ by country and field: the name (covering letter, application letter, motivation letter), the length, the level of formality, and which personal details are expected or even allowed. Some employers use online forms instead of letters.","Keep titles, dates and numbers exact; employers check references and ask about details. Gaps need at most one plain sentence. Don’t include ID numbers or other details the posting doesn’t ask for.","AI writing assistants can help with structure and checking, but they produce generic phrases and may add skills that aren’t yours. Rewrite in your own words, check every fact, follow the employer’s rules on AI, and don’t paste private documents into tools whose data use you don’t know."]},
      related:["star-interview-answers","hard-interview-questions","persuasive-writing","short-pitch"],
      read:[{book:"wwm", where:"Part “Writing for Employment”"},{book:"bcs", where:"Chapter 9, section “Résumé”"}],
@@ -883,9 +883,9 @@ ICA.addUnit({
     {id:"fundraising-appeals", title:"Appeals for a cause, and honest persuasion", aka:["fundraising letter","donation appeal","crowdfunding page","charity email","telling stories with dignity","honesty checks for persuasion"], tags:["writing","persuasion","ethics"],
      summary:"How to write an appeal for a cause with one respectful story, true numbers and a clear ask, and five checks that keep any persuasion honest.",
      levels:{
-      starter:["An appeal asks readers to give money, time or support. A common order: one person or situation; the need, with numbers; what a specific gift does; the ask, with a real reason for any date; thanks.","Tell people’s stories only with their consent, in their own words where you can, and without pity words such as “helpless.”",{key:"One true story, honest numbers, a clear ask, and no pressure."}],
+      starter:["An appeal asks readers to give money, time or support. A common order is: one person or situation; the need, with numbers; what a specific gift does; the ask, with a real reason for any date; and thanks.","Tell people’s stories only with their consent, in their own words where you can, and without pity words such as “helpless.”",{key:"One true story, honest numbers, a clear ask, and no pressure."}],
       builder:["Deborah Small, George Loewenstein and Paul Slovic found that people gave more after reading about one girl, Rokia, than after reading statistics, and adding the statistics to her story didn’t help. Simon Zebregs and colleagues (2015) found that statistics affected beliefs and attitudes more, and stories affected intentions more. Many appeals use one story and a few numbers.","Impact lines must be real costs (“$15 buys one book a child can keep”). Give the goal and the progress, say honestly where money goes, and claim a matching gift only if a donor has promised one, up to a stated amount."],
-      pro:["Five honesty checks work for any persuasive text: **true** (facts checked), **complete enough** (no cherry-picking), **fair to others** (a steelman, no insults), **open** (disclose interests, sponsors and AI use where required), and **free** (easy to say no, no pressure tactics).","Pressure tactics in writing include false urgency, fake scarcity, guilt and shame, pre-checked boxes and fear bigger than the facts. Designs that trick people are called dark patterns. They may raise money once, but readers who notice stop trusting the sender.","Protect privacy: no addresses or identifying details without consent, extra care with children, and a note when a name has been changed."]},
+      pro:["Five honesty checks work for any persuasive text: **true** (facts checked), **complete enough** (no cherry-picking), **fair to others** (a steelman, no insults), **open** (disclose interests, sponsors and AI use where required), and **free** (easy to say no, no pressure tactics).","Pressure tactics in writing include false urgency, fake scarcity, guilt and shame, pre-checked boxes and fear bigger than the facts. Designs that trick people are called dark patterns. They may raise money once, but readers who notice stop trusting the sender.","Protect privacy. Don’t give addresses or identifying details without consent, take extra care with children, and add a note when a name has been changed."]},
      related:["stories-and-numbers","persuasion-ethics","pressure-tactics","persuasive-writing","writing-reviews"],
      read:[{book:"commprac", where:"Chapter 3 “Ethics”, Section 3.4 “Your Responsibility to Be Skeptical”"},{book:"eps", where:"Chapter 13 “Persuasive Speaking”, Section 13.2 “A Definition of Persuasion”"}],
      sources:[{t:"Excelsior Online Writing Lab: Argument & Critical Thinking (CC BY-NC 4.0)", url:"https://owl.excelsior.edu/argument-and-critical-thinking/"}],
@@ -909,7 +909,7 @@ ICA.addUnit({
   bank:[
     {id:"w1u10-q01", lesson:"w1u10-l1", level:1, q:"Which three parts does a specific ask include?", options:[
       {t:"A greeting, an apology and a thank-you", why:"Polite parts, but none of them says what to do."},
-      {t:"The problem, its history and your feelings", why:"Background, not an ask."},
+      {t:"The problem, its history and your feelings", why:"It gives background, not an ask."},
       {t:"What you want, from whom, and by when", ok:true, why:"With those three, the reader knows exactly what to do."},
       {t:"Three reasons and three pieces of evidence", why:"Reasons support the ask; they aren’t the ask."}]},
     {id:"w1u10-q02", lesson:"w1u10-l1", level:2, q:"Ivan’s reason is: “The café’s Wi-Fi is too slow for video calls.” Which sentence is evidence for it?", options:[
@@ -939,7 +939,7 @@ ICA.addUnit({
       {t:"“Could we try it as a team for a month?”", why:"It is a request, not a claim."}]},
     {id:"w1u10-q07", lesson:"w1u10-l1", level:2, q:"Which reason is a reader benefit for a landlord asked to fix a leaking pipe?", options:[
       {t:"“The sound of dripping is annoying.”", why:"It is true for the tenant, but it gives the landlord little."},
-      {t:"“I deserve a nice home.”", why:"A feeling about rights, not a reason that matters to the landlord."},
+      {t:"“I deserve a nice home.”", why:"It states a feeling about rights, not a reason that matters to the landlord."},
       {t:"“My friend’s landlord fixes things like this within a day.”", why:"Another landlord isn’t a reason for this one."},
       {t:"“Water is staining the ceiling below, and leaks get worse.”", ok:true, why:"The landlord pays for damage, so a repair now matters to them, and the stain is evidence."}]},
     {id:"w1u10-q08", lesson:"w1u10-l2", level:1, q:"What are review criteria?", options:[
@@ -949,9 +949,9 @@ ICA.addUnit({
       {t:"Your feelings about the product", why:"Feelings aren’t standards readers can use."}]},
     {id:"w1u10-q09", lesson:"w1u10-l2", level:2, q:"Which first line works best as the verdict of a review?", options:[
       {t:"“I went to this restaurant last week with my family, on a Saturday evening.”", why:"It gives background, not a judgment."},
-      {t:"“We had the pasta, the salad and two desserts.”", why:"Details of what they ate, but no judgment."},
+      {t:"“We had the pasta, the salad and two desserts.”", why:"It gives details of what they ate, but no judgment."},
       {t:"“There is a lot to say about this place.”", why:"It is throat-clearing, with no verdict yet."},
-      {t:"“Great value for family dinners, but too loud for a quiet date.”", ok:true, why:"A judgment, the main reason and who it suits, in one line."}]},
+      {t:"“Great value for family dinners, but too loud for a quiet date.”", ok:true, why:"It gives a judgment, the main reason and who it suits, in one line."}]},
     {id:"w1u10-q10", lesson:"w1u10-l2", level:2, q:"A package arrived late because of the delivery company, but the lamp inside works perfectly. What should a fair review say?", options:[
       {t:"Say the delivery was late, and judge the lamp itself", ok:true, why:"It separates bad luck from the thing being reviewed."},
       {t:"One star, because the whole experience was bad", why:"That punishes the lamp for the delivery company’s delay."},
@@ -965,8 +965,8 @@ ICA.addUnit({
     {id:"w1u10-q12", lesson:"w1u10-l2", level:2, q:"Which sentence criticizes fairly?", options:[
       {t:"“The cashier was clearly lazy and stupid.”", why:"An insult and a guess about a person who could be identified."},
       {t:"“We waited 20 minutes to pay, with only one register open.”", ok:true, why:"Facts about the service that readers can use."},
-      {t:"“This shop is a total scam.”", why:"A serious claim with no evidence."},
-      {t:"“They obviously hate their customers.”", why:"A guess about feelings."}]},
+      {t:"“This shop is a total scam.”", why:"It makes a serious claim with no evidence."},
+      {t:"“They obviously hate their customers.”", why:"It is a guess about feelings."}]},
     {id:"w1u10-q13", lesson:"w1u10-l2", level:1, q:"What is a fake review?", options:[
       {t:"Any negative review", why:"Honest negative reviews are real reviews."},
       {t:"A review with spelling mistakes or a few grammar errors in it", why:"Spelling and grammar don’t make a review fake."},
@@ -984,24 +984,24 @@ ICA.addUnit({
       {t:"An editorial is always about politics and elections", why:"Editorials cover many topics."}]},
     {id:"w1u10-q16", lesson:"w1u10-l3", level:2, q:"Which sentence names its source in the text, as print requires?", options:[
       {t:"“Studies show that bike lanes reduce crashes in cities of every size, and experts agree.”", why:"Which studies, and which experts? Readers can’t check it."},
-      {t:"“According to the city’s 2025 traffic report, crashes on Elm Street fell from 14 to 6.”", ok:true, why:"A named, dated source and specific numbers."},
-      {t:"“It is well known that crashes fell.”", why:"“Well known” to whom? No source and no numbers."},
+      {t:"“According to the city’s 2025 traffic report, crashes on Elm Street fell from 14 to 6.”", ok:true, why:"It gives a named, dated source and specific numbers."},
+      {t:"“It is well known that crashes fell.”", why:"“Well known” to whom? It gives no source and no numbers."},
       {t:"“Crashes fell (see link).”", why:"Print has no links, and the source isn’t named."}]},
     {id:"w1u10-q17", lesson:"w1u10-l3", level:2, q:"Kemal wants to write about a new tax on plastic bags. Which is the strongest news hook?", options:[
       {t:"“The city council votes on the bag tax next Monday.”", ok:true, why:"A decision coming up makes the letter timely."},
-      {t:"“Plastic has been part of our lives for a very long time now.”", why:"Background, not news."},
+      {t:"“Plastic has been part of our lives for a very long time now.”", why:"It gives background, not news."},
       {t:"“Many people have opinions about plastic.”", why:"It is vague, and it is not timely."},
       {t:"“I have always disliked plastic bags.”", why:"It states a feeling, not a reason to publish now."}]},
     {id:"w1u10-q18", lesson:"w1u10-l3", level:3, q:"Rosa’s letter argues for a car-free day downtown. Her draft ignores the shop owners who fear losing customers. What should she add?", options:[
-      {t:"A line saying the shop owners only care about their own money", why:"A guess about motives: a straw man."},
+      {t:"A line saying the shop owners only care about their own money", why:"It guesses at motives, so it is a straw man."},
       {t:"Nothing: mentioning the other side helps them", why:"Leaving it out makes the letter one-sided, and raising it without answering would be worse."},
       {t:"Three more reasons for her side", why:"More reasons don’t answer the strongest objection."},
       {t:"The shop owners’ concern, stated fairly and answered", ok:true, why:"A steelman with an answer is more persuasive than ignoring the other side."}]},
     {id:"w1u10-q19", lesson:"w1u10-l3", level:2, q:"Which sentence uses loaded language?", options:[
       {t:"“The plan would close the pool on weekdays.”", why:"It is a plain description."},
-      {t:"“About 300 children use the pool in those months.”", why:"A number in plain words, with no loaded words."},
+      {t:"“About 300 children use the pool in those months.”", why:"It gives a number in plain words, with no loaded words."},
       {t:"“This reckless plan will wreck our children’s future.”", ok:true, why:"“Reckless” and “wreck” make readers react before they think."},
-      {t:"“The council should keep weekday hours.”", why:"A firm claim in neutral words."}]},
+      {t:"“The council should keep weekday hours.”", why:"It makes a firm claim in neutral words."}]},
     {id:"w1u10-q20", lesson:"w1u10-l3", level:2, q:"What does a concession do in an opinion piece?", options:[
       {t:"It asks readers to act", why:"That is the ending."},
       {t:"It admits what is true in the other side before you answer it", ok:true, why:"For example: “Parking is a real problem for the shops. But…”"},
@@ -1011,7 +1011,7 @@ ICA.addUnit({
       {t:"Editors have little space, and one clear point is easy to follow", ok:true, why:"Many publications set word limits and choose short, timely letters."},
       {t:"Editors print every short letter they get, in the order it arrives", why:"Editors choose; many good short letters are not printed."},
       {t:"Short letters don’t need to answer anything the paper published", why:"Letters often answer a recent article; that helps, whatever the length."},
-      {t:"Readers of the letters page only read the first sentence of each letter", why:"An exaggeration. Many readers scan, but they do read short letters."}]},
+      {t:"Readers of the letters page only read the first sentence of each letter", why:"It is an exaggeration. Many readers scan, but they do read short letters."}]},
     {id:"w1u10-q22", lesson:"w1u10-l4", level:1, q:"What should you do first when you write a cover letter?", options:[
       {t:"Choose a template and fill in the company name", why:"A template letter won’t match this job."},
       {t:"List all your adjectives", why:"Adjectives without proof don’t persuade."},
@@ -1020,7 +1020,7 @@ ICA.addUnit({
     {id:"w1u10-q23", lesson:"w1u10-l4", level:2, q:"Which opening sentence is strongest?", options:[
       {t:"“I am applying for your Junior Designer job; I have designed posters for a nonprofit for two years.”", ok:true, why:"The job, the source and the main reason she fits."},
       {t:"“My name is Ines and I am writing this letter.”", why:"The reader already knows; this says nothing."},
-      {t:"“To whom it may concern, I want a job.”", why:"No job title, no fit."},
+      {t:"“To whom it may concern, I want a job.”", why:"It gives no job title and no reason why the writer fits."},
       {t:"“I have always dreamed of working in design, ever since I was a small child drawing posters for school.”", why:"A story about the writer’s dreams, not about the job."}]},
     {id:"w1u10-q24", lesson:"w1u10-l4", level:2, q:"Which phrase in a cover letter is an empty claim?", options:[
       {t:"“I trained six new staff members last year.”", why:"This is proof: it gives a number and an action."},
@@ -1033,10 +1033,10 @@ ICA.addUnit({
       {t:"Nothing about budgets, because his experience is too small to mention at all", why:"Small but real experience is worth stating accurately."},
       {t:"“I have extensive budget experience.”", why:"It is vague and exaggerated."}]},
     {id:"w1u10-q26", lesson:"w1u10-l4", level:2, q:"Which closing paragraph is best?", options:[
-      {t:"“I really need this job because my rent is going up. Please hire me.”", why:"About the writer’s needs."},
+      {t:"“I really need this job because my rent is going up. Please hire me.”", why:"It is about the writer’s needs."},
       {t:"“Sorry this letter is so long.”", why:"It is an apology instead of a next step."},
-      {t:"“Hope to hear from you.”", why:"No next step and no thanks."},
-      {t:"“My résumé is attached. I am free any weekday morning. Thank you.”", ok:true, why:"The résumé, an easy next step and thanks."}]},
+      {t:"“Hope to hear from you.”", why:"It gives no next step and no thanks."},
+      {t:"“My résumé is attached. I am free any weekday morning. Thank you.”", ok:true, why:"It mentions the résumé, gives an easy next step and says thank you."}]},
     {id:"w1u10-q27", lesson:"w1u10-l4", level:1, q:"What is a tailored application?", options:[
       {t:"An application written for one posting and its needs", ok:true, why:"It shows the employer you read their posting."},
       {t:"An application with a clean and nicely designed layout", why:"Layout helps, but tailoring is about content."},
@@ -1053,7 +1053,7 @@ ICA.addUnit({
       {t:"Rokia’s story with the statistics", why:"Adding the statistics reduced giving compared with the story alone."},
       {t:"All three raised the same", why:"They raised different amounts."}]},
     {id:"w1u10-q30", lesson:"w1u10-l5", level:2, q:"Which sentence tells a person’s story with respect?", options:[
-      {t:"“Helpless old Mr. Ruiz has no one in the world.”", why:"Pity words that reduce him to his problem."},
+      {t:"“Helpless old Mr. Ruiz has no one in the world.”", why:"It uses pity words that reduce him to his problem."},
       {t:"“Mr. Ruiz, 79, is alone at 12 Park Lane, and he is lonely and sad most of the time.”", why:"His address is private, and the sentence speaks for him."},
       {t:"“Think of poor Mr. Ruiz and feel ashamed.”", why:"It uses his story to create guilt."},
       {t:"“Mr. Ruiz, 79, grows tomatoes. ‘Your visits are the best part of my week,’ he says.”", ok:true, why:"It shows what he does, in his own words, shared with consent."}]},
@@ -1068,8 +1068,8 @@ ICA.addUnit({
       {t:"Remove it until a donor promises a match, then give the limit", ok:true, why:"A matching gift claim must be true, with its real limit."},
       {t:"Add a countdown timer, so that more people give before the end", why:"That adds pressure, and does nothing about the false claim."}]},
     {id:"w1u10-q33", lesson:"w1u10-l5", level:2, q:"Which is an example of false urgency?", options:[
-      {t:"“Please give by June 30, when our grant year ends and the accounts close.”", why:"A real deadline with its real reason."},
-      {t:"“Offer ends tonight!” on a page that has said so all month", ok:true, why:"An invented deadline that pushes readers to act fast."},
+      {t:"“Please give by June 30, when our grant year ends and the accounts close.”", why:"It gives a real deadline with its real reason."},
+      {t:"“Offer ends tonight!” on a page that has said so all month", ok:true, why:"It is an invented deadline that pushes readers to act fast."},
       {t:"“Thank you for considering a gift.”", why:"It puts no pressure on the reader at all."},
       {t:"“$15 buys one book.”", why:"It is an impact line, not a deadline."}]},
     {id:"w1u10-q34", lesson:"w1u10-l5", level:2, q:"Why should an appeal give the goal and the progress (“$1,140 of $3,000”)?", options:[
@@ -1078,7 +1078,7 @@ ICA.addUnit({
       {t:"Because laws require it everywhere", why:"Not a general law; it is about honesty and clarity."},
       {t:"It is clearer and more honest than “Nearly there!”", ok:true, why:"Readers see exactly how far there is to go."}]},
     {id:"w1u10-q35", lesson:"w1u10-l5", level:1, q:"What is honest persuasion?", options:[
-      {t:"Persuasion with true information and a real choice", ok:true, why:"Facts checked, interests disclosed, the other side treated fairly and no pressure."},
+      {t:"Persuasion with true information and a real choice", ok:true, why:"It means facts are checked, interests are disclosed, the other side is treated fairly and there is no pressure."},
       {t:"Persuasion that uses only facts, with no feelings or stories", why:"Feelings and stories can be honest when they fit the facts."},
       {t:"Persuasion that always wins", why:"Honest persuasion can lose; it keeps trust."},
       {t:"Persuasion that states facts but never makes a claim of its own", why:"Persuasion makes a claim; honesty is about how."}]}

@@ -79,11 +79,11 @@ ICA.addUnit({
     {h:"Your turn 1: from list to story", body:[
       {h:"Your turn 1"},
       "Below is a list of facts about a sports club. In your notes, turn it into a short story of four or five sentences. Use one person, one time and one thing that happened. End with the point.",
-      {ex:"Facts: the club’s youth team trains on Saturday mornings. The changing room has no lights that work. Parents have complained. Last month a child slipped on the wet floor in the dark. She wasn’t badly hurt. Point: the club should fix the lights before winter.", label:"The facts"},
+      {ex:"Facts: the club’s youth team trains on Saturday mornings. The locker room has no lights that work. Parents have complained. Last month a child slipped on the wet floor in the dark. She wasn’t badly hurt. Point: the club should fix the lights before winter.", label:"The facts"},
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"“Two Saturdays ago, Leila, who is nine, came out of training soaked and went into the changing room. It was so dark that she couldn’t see the wet patch by the showers. She slipped and hit her elbow on the bench. She was fine after a few minutes, but she cried all the way home. Let’s fix the lights before winter, when it’s darker still.”", label:"Model answer to Your turn 1"},
+      {ex:"“Two Saturdays ago, Leila, who is nine, came out of training soaked and went into the locker room. It was so dark that she couldn’t see the wet patch by the showers. She slipped and hit her elbow on the bench. She was fine after a few minutes, but she cried all the way home. Let’s fix the lights before winter, when it’s darker still.”", label:"Model answer to Your turn 1"},
       "Check yours: one person, one time, a clear moment when something happened, and the point at the end. Notice that the model doesn’t use every fact. Stories choose."
     ]},
     {h:"Your turn 2: find the point", body:[
@@ -116,11 +116,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l1-x1", after:1, type:"sort", q:"Is each one a story (in this unit’s sense) or not yet a story?", buckets:["A story","Not yet a story"], items:[
-      {t:"“Many students find the library hard to use.”", b:1, why:"A general claim: no one person, no time, nothing happens."},
-      {t:"“On Monday, Kofi spent an hour looking for one book, then found it on the returns cart.”", b:0, why:"One person, one time, a problem and an ending."},
-      {t:"“Prices have gone up 8% this year.”", b:1, why:"A fact, not a story."},
-      {t:"“When my sister landed in Lima, her bag went to Quito instead. She wore the same shirt for three days.”", b:0, why:"A person, a place, a problem and what happened next."},
-      {t:"“Customers often prefer to pay by phone.”", b:1, why:"A general example with no one person or moment."}]},
+      {t:"“Many students find the library hard to use.”", b:1, why:"It is a general claim: there is no one person, no time, and nothing happens."},
+      {t:"“On Monday, Kofi spent an hour looking for one book, then found it on the returns cart.”", b:0, why:"It has one person, one time, a problem and an ending."},
+      {t:"“Prices have gone up 8% this year.”", b:1, why:"It is a fact, not a story."},
+      {t:"“When my sister landed in Lima, her bag went to Quito instead. She wore the same shirt for three days.”", b:0, why:"It has a person, a place, a problem and what happened next."},
+      {t:"“Customers often prefer to pay by phone.”", b:1, why:"It is a general example with no one person or moment."}]},
     {id:"a1u12-l1-x2", after:2, type:"mcq", q:"In Green and Brock’s studies, what went with being strongly “transported” into a story?", options:[
       {t:"Readers remembered more numbers from it", why:"The studies measured beliefs and views of characters, not memory for numbers."},
       {t:"Readers held beliefs that matched the story more strongly", ok:true, why:"More transportation went with more story-consistent beliefs and kinder views of the main characters."},
@@ -137,16 +137,16 @@ ICA.addUnit({
       {t:"Change it to “20 times”, since that is safer", why:"Any exact number without a source has the same problem."},
       {t:"Say that stories don’t help memory at all, so the whole slide is wrong and should be deleted", why:"It is too far the other way. Stories can help; the exact number is the problem."}]},
     {id:"a1u12-l1-x5", after:5, type:"spot", q:"A speaker is arguing for a new crossing near a school. Tap the lines that use a story dishonestly or too strongly.", ask:"dishonest or too strong", parts:[
-      {t:"“Last week I watched a boy wait four minutes to cross here.”", flag:false, why:"A true, specific observation. Fine."},
+      {t:"“Last week I watched a boy wait four minutes to cross here.”", flag:false, why:"This is a true, specific observation, so it is fine."},
       " ",{t:"“This proves that every child in town is in danger every day.”", flag:true, why:"One case can’t prove a general rule."},
-      " ",{t:"“Imagine a parent with a stroller at rush hour.”", flag:false, why:"Clearly marked as imagined. Fine."},
-      " ",{t:"“The city counted 31 near misses here last year.”", flag:false, why:"The bigger picture, with a source. Fine."},
-      " ",{t:"“My neighbor’s daughter was hit here last month.” (The speaker made this up.)", flag:true, why:"An invented story presented as real."}]},
+      " ",{t:"“Imagine a parent with a stroller at rush hour.”", flag:false, why:"It is clearly marked as imagined, so it is fine."},
+      " ",{t:"“The city counted 31 near misses here last year.”", flag:false, why:"It gives the bigger picture, with a source, so it is fine."},
+      " ",{t:"“My neighbor’s daughter was hit here last month.” (The speaker made this up.)", flag:true, why:"This is an invented story presented as real."}]},
     {id:"a1u12-l1-x6", after:6, type:"mcq", q:"Which sentence is the clearest point for a story about a delivery driver who got lost because the street sign was missing?", options:[
-      {t:"“Things happen.”", why:"Too vague to be a point."},
-      {t:"“We should replace the sign on Oak Street this month.”", ok:true, why:"One clear idea the story can show, and a request."},
-      {t:"“Drivers, signs, maps, phones, the city and the weather all matter in different ways.”", why:"A list of topics, not one point."},
-      {t:"“The driver was called Jun, and it was his first week on the job.”", why:"A detail from the story, not its point."}]},
+      {t:"“Things happen.”", why:"It is too vague to be a point."},
+      {t:"“We should replace the sign on Oak Street this month.”", ok:true, why:"It is one clear idea the story can show, with a request."},
+      {t:"“Drivers, signs, maps, phones, the city and the weather all matter in different ways.”", why:"It is a list of topics, not one point."},
+      {t:"“The driver was called Jun, and it was his first week on the job.”", why:"It is a detail from the story, not its point."}]},
     {id:"a1u12-l1-x7", after:7, type:"mcq", q:"Why is Ana’s second version stronger than her first?", options:[
       {t:"It uses more exact numbers, such as how long the man stood at the machine", why:"The numbers help a little, but the person, the moment and the ending do the work."},
       {t:"It shows one person, one moment and an ending, then makes the request", ok:true, why:"Listeners can picture the man at machine two, and the point follows from it."},
@@ -154,7 +154,7 @@ ICA.addUnit({
       {t:"It avoids saying what she wants, so that the manager can decide freely and alone", why:"She says what she wants: a sign this week."}]},
     {id:"a1u12-l1-x8", after:13, type:"order", q:"Put the steps for preparing a short story with a point in a sensible order.", items:[
       {t:"Decide the one-sentence point", why:"The point tells you which story to choose."},
-      {t:"Choose one moment that shows it", why:"One person, one time, one thing that happened."},
+      {t:"Choose one moment that shows it", why:"Choose one person, one time and one thing that happened."},
       {t:"Cut the facts the story doesn’t need", why:"Stories choose; not every fact belongs."},
       {t:"Say the point before or after the story", why:"Listeners should know why you told it."}]}
    ],
@@ -260,46 +260,46 @@ ICA.addUnit({
    try:[
     {id:"a1u12-l2-x1", after:0, type:"match", q:"Match each part of a story with the listener’s question it answers.", pairs:[
       ["Orientation","Who, when, where?","It sets the scene."],
-      ["Complicating action","And then what happened?","The events that build to the turning point."],
-      ["Evaluation","So what? Why does it matter?","Feelings, thoughts and reactions that show why it matters."],
+      ["Complicating action","And then what happened?","These are the events that build to the turning point."],
+      ["Evaluation","So what? Why does it matter?","It uses feelings, thoughts and reactions to show why the story matters."],
       ["Coda","How does it connect to now?","It brings the story back to the present."]]},
     {id:"a1u12-l2-x2", after:2, type:"mcq", q:"In a story about a power cut during a job interview on video, which is most likely the most reportable event?", options:[
-      {t:"The candidate made a cup of coffee just before the call started", why:"Ordinary background."},
-      {t:"The screen went black in the middle of an answer", ok:true, why:"The most unusual moment, with the biggest effect on the speaker."},
-      {t:"The interview was on a Tuesday", why:"Orientation, and only if it matters."},
-      {t:"The candidate had prepared for a week and had practiced every answer twice with a friend", why:"Background that may help, but it isn’t the turning point."}]},
+      {t:"The candidate made a cup of coffee just before the call started", why:"This is ordinary background."},
+      {t:"The screen went black in the middle of an answer", ok:true, why:"This is the most unusual moment, with the biggest effect on the speaker."},
+      {t:"The interview was on a Tuesday", why:"This is orientation, and only useful if it matters to the story."},
+      {t:"The candidate had prepared for a week and had practiced every answer twice with a friend", why:"This is background that may help, but it isn’t the turning point."}]},
     {id:"a1u12-l2-x3", after:3, type:"sort", q:"Is each line evaluation, or only an event?", buckets:["Evaluation","Event only"], items:[
-      {t:"“I was so embarrassed I couldn’t speak.”", b:0, why:"A feeling: it shows why the moment mattered."},
-      {t:"“I opened the door.”", b:1, why:"An event, with no sign of why it matters."},
-      {t:"“If I’d left five minutes later, I’d have missed her.”", b:0, why:"What could have happened: a strong kind of evaluation."},
+      {t:"“I was so embarrassed I couldn’t speak.”", b:0, why:"It is a feeling: it shows why the moment mattered."},
+      {t:"“I opened the door.”", b:1, why:"It is an event, with no sign of why it matters."},
+      {t:"“If I’d left five minutes later, I’d have missed her.”", b:0, why:"It says what could have happened, which is a strong kind of evaluation."},
       {t:"“My boss just stared at me.”", b:0, why:"Someone else’s reaction shows how big the moment was."},
-      {t:"“Then we drove to the station.”", b:1, why:"An event in the chain."}]},
+      {t:"“Then we drove to the station.”", b:1, why:"It is one event in the chain."}]},
     {id:"a1u12-l2-x4", after:4, type:"mcq", q:"In Kwame’s story, what does “I remember thinking: my first meeting, and I’m in the Netherlands” add?", options:[
       {t:"The orientation: it tells listeners where and when the story happens", why:"The orientation was the trip and the meeting time."},
       {t:"Evaluation: it shows what was at stake and makes the moment real", ok:true, why:"It answers “so what?”"},
       {t:"The resolution", why:"The resolution is the phone call and the new time."},
       {t:"Nothing important; it could be cut without changing how the story feels to the people listening", why:"Without it, the turning point would feel flat."}]},
     {id:"a1u12-l2-x5", after:7, type:"spot", q:"Tap the orientation details that this story doesn’t need. The story is about a dog that saved a picnic from a storm.", ask:"not needed", parts:[
-      {t:"“Last August,", flag:false, why:"When: useful and short."},
-      " ",{t:"we took our dog Biscuit to the lake.", flag:false, why:"Who and where, and the dog matters later."},
-      " ",{t:"My cousin, who works in a bank in another city, had sent me a new phone that week.", flag:true, why:"Nothing to do with the dog or the storm."},
-      " ",{t:"It was hot and very still.", flag:false, why:"The calm before the storm: it sets up the turning point."},
+      {t:"“Last August,", flag:false, why:"It says when, and it is useful and short."},
+      " ",{t:"we took our dog Biscuit to the lake.", flag:false, why:"It says who and where, and the dog matters later."},
+      " ",{t:"My cousin, who works in a bank in another city, had sent me a new phone that week.", flag:true, why:"It has nothing to do with the dog or the storm."},
+      " ",{t:"It was hot and very still.", flag:false, why:"It describes the calm before the storm, so it sets up the turning point."},
       " ",{t:"I think it was a Saturday, or maybe Sunday.", flag:true, why:"The day of the week doesn’t matter here, and the doubt slows the start."}]},
     {id:"a1u12-l2-x6", after:8, type:"match", q:"Match each line of the Pixar pattern with the closest of Labov’s parts.", pairs:[
       ["Every day, ___","Orientation","It shows what was normal."],
-      ["One day ___","Complicating action","The turning point begins."],
-      ["Until finally ___","Resolution","What finally happened."]]},
+      ["One day ___","Complicating action","This is where the turning point begins."],
+      ["Until finally ___","Resolution","It says what finally happened."]]},
     {id:"a1u12-l2-x7", after:10, type:"mcq", q:"Which is the best first line (abstract) for a story about missing a flight and meeting a future business partner in the airport café?", options:[
       {t:"“So, it was 2019, and I was living in a small apartment near the river with two roommates.”", why:"That is orientation, and too much of it."},
       {t:"“Missing a flight was the best thing that ever happened to my business.”", ok:true, why:"It says what the story is about and makes listeners curious, without giving away how."},
       {t:"“And then I met Laila, and we started the company.”", why:"That gives away the ending."},
       {t:"“Flights.”", why:"It is too short to tell listeners anything."}]},
     {id:"a1u12-l2-x8", after:10, type:"order", q:"Put the parts of this short story in a natural order.", items:[
-      {t:"“Want to hear how I nearly ruined my first dinner party?”", why:"Abstract: what it is about."},
-      {t:"“I’d invited my new neighbors for dinner on a Friday.”", why:"Orientation: who, when."},
-      {t:"“Ten minutes before they arrived, I tasted the soup. It was pure salt.”", why:"Complicating action: the turning point."},
-      {t:"“I nearly cried.”", why:"Evaluation: how it felt."},
-      {t:"“We ordered noodles, and they still talk about my ‘famous soup’.”", why:"Resolution, with a touch of coda."}]}
+      {t:"“Want to hear how I nearly ruined my first dinner party?”", why:"This is the abstract: it says what the story is about."},
+      {t:"“I’d invited my new neighbors for dinner on a Friday.”", why:"This is the orientation: who and when."},
+      {t:"“Ten minutes before they arrived, I tasted the soup. It was pure salt.”", why:"This is the complicating action, with the turning point."},
+      {t:"“I nearly cried.”", why:"This is the evaluation: how it felt."},
+      {t:"“We ordered noodles, and they still talk about my ‘famous soup’.”", why:"This is the resolution, with a little of a coda."}]}
    ],
    apply:{intro:"Listen for the six parts in real stories this week: a friend’s story, a podcast, a colleague at lunch. Then tell one of your own. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -402,15 +402,15 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l3-x1", after:0, type:"sort", q:"Is each line a claim or a detail that shows it?", buckets:["A claim","A detail"], items:[
-      {t:"“She was very brave.”", b:0, why:"An adjective: listeners have to take your word for it."},
+      {t:"“She was very brave.”", b:0, why:"It is an adjective, so listeners have to take your word for it."},
       {t:"“She walked into the smoke and came out with the cat under her coat.”", b:1, why:"A camera could record it."},
-      {t:"“The trip was exhausting.”", b:0, why:"A claim about how it felt."},
-      {t:"“We slept four hours in three days, mostly on the bus.”", b:1, why:"Specific numbers and a place."},
-      {t:"“He’s a great cook.”", b:0, why:"A claim."}]},
+      {t:"“The trip was exhausting.”", b:0, why:"It is a claim about how it felt."},
+      {t:"“We slept four hours in three days, mostly on the bus.”", b:1, why:"It gives specific numbers and a place."},
+      {t:"“He’s a great cook.”", b:0, why:"It is a claim, with nothing that shows it."}]},
     {id:"a1u12-l3-x2", after:1, type:"mcq", q:"Which detail is most likely to help a story about a nervous first day at a new job?", options:[
-      {t:"“The office was on the fourth floor of a building that was built in 1974 and renovated in 2011.”", why:"Specific, but it doesn’t show nerves, and it is too long."},
-      {t:"“I checked my badge in the elevator mirror three times.”", ok:true, why:"Specific, visual and it shows the feeling."},
-      {t:"“I was very nervous.”", why:"A claim, not a detail."},
+      {t:"“The office was on the fourth floor of a building that was built in 1974 and renovated in 2011.”", why:"It is specific, but it doesn’t show nerves, and it is too long."},
+      {t:"“I checked my badge in the elevator mirror three times.”", ok:true, why:"It is specific and visual, and it shows the feeling."},
+      {t:"“I was very nervous.”", why:"It is a claim, not a detail."},
       {t:"“It was a weekday.”", why:"That is not specific enough to help."}]},
     {id:"a1u12-l3-x3", after:2, type:"mcq", q:"In Jack’s story, why does the detail of the two beds matter?", options:[
       {t:"It shows how poor Tom was, and why he couldn’t stop drinking alone in that room", why:"Money and Tom’s drinking aren’t what the detail is for."},
@@ -418,26 +418,26 @@ ICA.addUnit({
       {t:"It makes the story longer and more detailed, which listeners always enjoy and expect", why:"Length alone doesn’t help."},
       {t:"It is the main point of the story", why:"The point is that help can reach people you don’t expect."}]},
     {id:"a1u12-l3-x4", after:5, type:"match", q:"Match each reported line with its best direct-speech version.", pairs:[
-      ["The guide warned us that the bridge was closed.","The guide held up a hand: “Stop. The bridge is closed.”","Short, with a small action."],
+      ["The guide warned us that the bridge was closed.","The guide held up a hand: “Stop. The bridge is closed.”","It is short, with a small action."],
       ["My son asked if he could keep the puppy.","My son looked up: “Can we keep him? Please?”","His own words carry the feeling."],
-      ["The teacher said that I had passed.","The teacher smiled: “You passed.”","Two words are enough."]]},
+      ["The teacher said that I had passed.","The teacher smiled: “You passed.”","Two words are enough here."]]},
     {id:"a1u12-l3-x5", after:5, type:"mcq", q:"You are telling a story in a job interview. Which line of dialogue is best?", options:[
-      {t:"“And she goes, ‘No way!’ and I’m like, ‘Way!’”", why:"Fine with friends, but too casual for an interview."},
-      {t:"“The client said, ‘This is exactly what we needed.’”", ok:true, why:"Short, clear and uses “said”."},
+      {t:"“And she goes, ‘No way!’ and I’m like, ‘Way!’”", why:"It is fine with friends, but too casual for an interview."},
+      {t:"“The client said, ‘This is exactly what we needed.’”", ok:true, why:"It is short and clear, and it uses “said”."},
       {t:"A full conversation of ten lines between you and the client, with all their questions and every one of your answers", why:"It is too long; listeners lose track."},
       {t:"Avoid dialogue, because interviewers want only facts and numbers", why:"A short line can help, if it is clear."}]},
     {id:"a1u12-l3-x6", after:8, type:"sort", q:"In a story, should each part usually go fast (summary) or slow (scene)?", buckets:["Fast (summary)","Slow (scene)"], items:[
-      {t:"“For two years I worked in the warehouse.”", b:0, why:"Background: a summary covers a long time quickly."},
-      {t:"The moment you see the fire alarm light flashing", b:1, why:"The turning point: slow down."},
-      {t:"How you got to the airport", b:0, why:"Background, unless the trip is the story."},
-      {t:"What the doctor said when she opened the results", b:1, why:"A key moment, with dialogue."}]},
+      {t:"“For two years I worked in the warehouse.”", b:0, why:"This is background: a summary covers a long time quickly."},
+      {t:"The moment you see the fire alarm light flashing", b:1, why:"This is the turning point, so slow down."},
+      {t:"How you got to the airport", b:0, why:"This is background, unless the trip is the story."},
+      {t:"What the doctor said when she opened the results", b:1, why:"This is a key moment, with dialogue."}]},
     {id:"a1u12-l3-x7", after:9, type:"spot", q:"Tap the parts of this turning point that slow the moment down well.", ask:"slows it down well", parts:[
-      {t:"“I opened the envelope.", flag:true, why:"A short sentence for a key action."},
-      " ",{t:"[pause]", flag:true, why:"A pause just before the result."},
+      {t:"“I opened the envelope.", flag:true, why:"This is a short sentence for a key action."},
+      " ",{t:"[pause]", flag:true, why:"This is a pause just before the result."},
       " ",{t:"And anyway, the post office near us is closing soon, which is a shame.", flag:false, why:"An aside at the key moment breaks the tension."},
-      " ",{t:"It said: ‘Accepted.’”", flag:true, why:"The exact words, short and clear."}]},
+      " ",{t:"It said: ‘Accepted.’”", flag:true, why:"These are the exact words, short and clear."}]},
     {id:"a1u12-l3-x8", after:10, type:"mcq", q:"What does Version 2 of Hana’s interview story do that Version 1 doesn’t?", options:[
-      {t:"It gives more background about her career and why the job mattered so much to her", why:"No: the background stays short."},
+      {t:"It gives more background about her career and why the job mattered so much to her", why:"No, the background stays short."},
       {t:"It slows the turning point: short sentences, a detail, a pause, dialogue", ok:true, why:"That is how a scene works out loud."},
       {t:"It moves the turning point to the start, so listeners know the ending first", why:"The order is the same; the turning point is told more slowly."},
       {t:"It uses only adjectives", why:"It uses details: the black screen, the fan."}]}
@@ -530,11 +530,11 @@ ICA.addUnit({
     {h:"Your turn 3: open with a light line", body:[
       {h:"Your turn 3"},
       "Read the card. Open the talk with one kind, light line, pause, and then move to the point.",
-      {lab:"speak", task:"a1u12-l4-s1", t:"Your turn 3: a light opening", prompt:"Give the opening of the talk on the card in about 30 seconds. Start with one kind, light line about a shared situation, pause briefly, then move on and say the main point of the talk clearly, without explaining the joke.", seconds:30, textLabel:"Your card", text:"**The situation:** you are opening a short talk to your neighbors about the new recycling schedule. From next month, paper is collected on Tuesdays and plastic on Fridays, instead of everything on Monday.\n\n**Your opening (about 30 seconds):** one kind, light line about something everyone has lived through (for example, overflowing bins), a short pause, then the main point.", rubric:["I opened with one light line about a shared situation","The line didn’t make fun of any person or group","I paused briefly after the light line","I moved on to the main point without explaining the joke","I said the main point clearly (paper on Tuesdays, plastic on Fridays)","The opening took about 30 seconds (20 to 40)"], model:"Raise your hand if you’ve ever jumped on a recycling bin to close the lid. Me too."},
+      {lab:"speak", task:"a1u12-l4-s1", t:"Your turn 3: a light opening", prompt:"Give the opening of the talk on the card in about 30 seconds. Start with one kind, light line about a shared situation, pause briefly, then move on and say the main point of the talk clearly, without explaining the joke.", seconds:30, textLabel:"Your card", text:"**The situation:** you are opening a short talk to your neighbors about the new recycling schedule. From next month, paper is collected on Tuesdays and plastic on Fridays, instead of everything on Monday.\n\n**Your opening (about 30 seconds):** one kind, light line about something everyone has lived through (for example, overflowing recycling bins), a short pause, then the main point.", rubric:["I opened with one light line about a shared situation","The line didn’t make fun of any person or group","I paused briefly after the light line","I moved on to the main point without explaining the joke","I said the main point clearly (paper on Tuesdays, plastic on Fridays)","The opening took about 30 seconds (20 to 40)"], model:"Raise your hand if you’ve ever jumped on a recycling bin to close the lid. Me too."},
       "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“Raise your hand if you’ve ever had to jump on a recycling bin to close the lid. [pause] Me too. Good news: from next month, that should stop. Paper will be collected on Tuesdays, and plastic on Fridays, instead of everything on Monday. So the bins fill up more slowly. Let me show you the new calendar.”", label:"Model answer (about 30 seconds)"},
+      {ex:"“Raise your hand if you’ve ever had to jump on a recycling bin to close the lid. [pause] Me too. Good news: from next month, that should stop. Paper will be collected on Tuesdays, and plastic on Fridays, instead of everything on Monday. So the recycling bins fill up more slowly. Let me show you the new calendar.”", label:"Model answer (about 30 seconds)"},
       "Your line will be different. Check the rubric. If nobody smiles when you use a line like this in real life, that is fine: go on to the point, as the model does."
     ]},
     {h:"Common mistakes", body:[
@@ -546,11 +546,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l4-x1", after:0, type:"sort", q:"Is each one something humor can do for a talk, or a risk of using it?", buckets:["What it can do","A risk"], items:[
-      {t:"Win attention in the first minute", b:0, why:"One of the main uses textbooks list."},
+      {t:"Win attention in the first minute", b:0, why:"This is one of the main uses that textbooks list."},
       {t:"Make a serious topic seem small", b:1, why:"Too much humor can trivialize a topic."},
       {t:"Ease tension in a hard meeting", b:0, why:"A light line can relax a room."},
       {t:"Confuse people listening in a second language", b:1, why:"Wordplay and idioms often don’t translate."},
-      {t:"Help a point stick, when it is connected to the point", b:0, why:"Only when it is connected."}]},
+      {t:"Help a point stick, when it is connected to the point", b:0, why:"It helps only when it is connected to the point."}]},
     {id:"a1u12-l4-x2", after:1, type:"mcq", q:"Using the benign violation idea, why might a joke about a colleague’s mistake make the room laugh but hurt the colleague?", options:[
       {t:"Because the colleague has no sense of humor", why:"That blames the person, not the joke."},
       {t:"For the colleague, the “harmless” part is missing", ok:true, why:"A violation is funny only if it also feels harmless to the listener."},
@@ -558,15 +558,15 @@ ICA.addUnit({
       {t:"Because jokes are only funny when the speaker tells them slowly and with a serious face", why:"Delivery matters, but it doesn’t explain the hurt."}]},
     {id:"a1u12-l4-x3", after:2, type:"match", q:"Match each line with its humor style (Martin and colleagues, 2003).", pairs:[
       ["“We’ve all fought with this printer. Let’s call a truce.”","Affiliative","It brings the group together."],
-      ["“Nice tie. Did you lose a bet?”","Aggressive","A put-down at someone’s expense."],
-      ["“I’m useless at everything, as usual, so don’t expect much.”","Self-defeating","Heavy self-put-down to win approval."],
-      ["“Well, the flight was canceled, so I got to see the airport very thoroughly.”","Self-enhancing","Finding the funny side of a bad situation."]]},
+      ["“Nice tie. Did you lose a bet?”","Aggressive","It is a put-down at someone’s expense."],
+      ["“I’m useless at everything, as usual, so don’t expect much.”","Self-defeating","It is a heavy self-put-down to win approval."],
+      ["“Well, the flight was canceled, so I got to see the airport very thoroughly.”","Self-enhancing","It finds the funny side of a bad situation."]]},
     {id:"a1u12-l4-x4", after:3, type:"spot", q:"Tap the lines a kind speaker would leave out.", ask:"leave out", parts:[
-      {t:"“Who else got stuck in that traffic this morning?”", flag:false, why:"A shared situation. Fine."},
-      " ",{t:"“Typical engineers, they can’t talk to people.”", flag:true, why:"A stereotype about a job."},
-      " ",{t:"“My slides are simpler than my cooking, and that’s saying something.”", flag:false, why:"Light self-deprecation. Fine."},
+      {t:"“Who else got stuck in that traffic this morning?”", flag:false, why:"This is a shared situation, so it is fine."},
+      " ",{t:"“Typical engineers, they can’t talk to people.”", flag:true, why:"This is a stereotype about a job."},
+      " ",{t:"“My slides are simpler than my cooking, and that’s saying something.”", flag:false, why:"This is light self-deprecation, so it is fine."},
       " ",{t:"“Ask Wen, she knows all about losing things, right, Wen?”", flag:true, why:"It puts a real person on the spot."},
-      " ",{t:"“Some of you look like you need coffee. So do I.”", flag:false, why:"Shared, and the speaker includes herself."}]},
+      " ",{t:"“Some of you look like you need coffee. So do I.”", flag:false, why:"It is about something shared, and the speaker includes herself."}]},
     {id:"a1u12-l4-x5", after:4, type:"mcq", q:"You will speak to an international group, many in their second or third language. Which humor is most likely to work?", options:[
       {t:"A pun on two English words that sound alike", why:"Wordplay rarely survives translation."},
       {t:"A reference to a TV show from your country", why:"Many listeners won’t know it."},
@@ -578,7 +578,7 @@ ICA.addUnit({
       {t:"It has no humor at all, so nobody in the room can possibly be offended", why:"It does: the faded receipt."},
       {t:"It makes the accounting team look silly, which the audience will enjoy", why:"That was the problem with her first version."}]},
     {id:"a1u12-l4-x7", after:8, type:"order", q:"Put these steps for delivering a light line in order.", items:[
-      {t:"Say the line without announcing it", why:"No “Here’s a funny one”."},
+      {t:"Say the line without announcing it", why:"Don’t say “Here’s a funny one”."},
       {t:"Put the surprise in the last few words", why:"The twist comes at the end."},
       {t:"Pause for a second", why:"Give people time to smile."},
       {t:"Move on to your point, whatever happened", why:"If it fell flat, don’t explain it."}]},
@@ -703,32 +703,32 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l5-x1", after:0, type:"sort", q:"Is each situation impromptu or planned speaking?", buckets:["Impromptu","Planned"], items:[
-      {t:"A manager asks for your view in a meeting without warning", b:0, why:"No time to prepare."},
-      {t:"A 10-minute talk you outlined last week", b:1, why:"Planned and practiced, from notes."},
-      {t:"Someone asks you to say a few words at a party", b:0, why:"Little or no warning."},
+      {t:"A manager asks for your view in a meeting without warning", b:0, why:"There is no time to prepare."},
+      {t:"A 10-minute talk you outlined last week", b:1, why:"It is planned and practiced, from notes."},
+      {t:"Someone asks you to say a few words at a party", b:0, why:"There is little or no warning."},
       {t:"A job interview question you didn’t expect", b:0, why:"You answer on the spot."},
-      {t:"A wedding speech you rehearsed for a month", b:1, why:"Planned."}]},
+      {t:"A wedding speech you rehearsed for a month", b:1, why:"It is planned and rehearsed."}]},
     {id:"a1u12-l5-x2", after:2, type:"mcq", q:"Which start to an unexpected question is best?", options:[
       {t:"“Um, well, so, yeah, that’s a really, really interesting question, thank you, um…”", why:"Several fillers and holding phrases in a row sound like stalling."},
-      {t:"“Hmm. What do I think of the new schedule? Short answer: I like it.”", ok:true, why:"A pause, a rephrase and then the point."},
+      {t:"“Hmm. What do I think of the new schedule? Short answer: I like it.”", ok:true, why:"It has a pause, a rephrase and then the point."},
       {t:"Silence for twenty seconds", why:"A short pause helps; twenty seconds is too long."},
       {t:"“I’m not ready.”", why:"Most impromptu questions don’t need readiness, only a shape."}]},
     {id:"a1u12-l5-x3", after:3, type:"order", q:"Put a PREP answer in order.", items:[
-      {t:"“I’d choose the train.”", why:"Point."},
-      {t:"“It’s faster, because there’s no traffic.”", why:"Reason."},
-      {t:"“Last month it took me forty minutes, against ninety by car.”", why:"Example."},
-      {t:"“So the train it is.”", why:"Point again."}]},
+      {t:"“I’d choose the train.”", why:"This is the point."},
+      {t:"“It’s faster, because there’s no traffic.”", why:"This is the reason."},
+      {t:"“Last month it took me forty minutes, against ninety by car.”", why:"This is the example."},
+      {t:"“So the train it is.”", why:"This repeats the point."}]},
     {id:"a1u12-l5-x4", after:4, type:"order", q:"Put this past–present–future answer to “How is the garden project going?” in order.", items:[
-      {t:"“In March, it was an empty lot full of weeds.”", why:"Past."},
-      {t:"“Now we have twelve raised beds and a water tank.”", why:"Present."},
-      {t:"“Next spring, we want to add a bench and a shed.”", why:"Future."}]},
+      {t:"“In March, it was an empty lot full of weeds.”", why:"This is the past."},
+      {t:"“Now we have twelve raised beds and a water tank.”", why:"This is the present."},
+      {t:"“Next spring, we want to add a bench and a shed.”", why:"This is the future."}]},
     {id:"a1u12-l5-x5", after:5, type:"match", q:"Match each sentence of this update with its part of what–so what–now what.", pairs:[
-      ["“The heating in the hall broke last night.”","What?","The facts."],
-      ["“It means tonight’s class would be too cold.”","So what?","Why it matters."],
-      ["“Let’s move the class to the café upstairs.”","Now what?","The next step."]]},
+      ["“The heating in the hall broke last night.”","What?","It gives the facts."],
+      ["“It means tonight’s class would be too cold.”","So what?","It says why it matters."],
+      ["“Let’s move the class to the café upstairs.”","Now what?","It gives the next step."]]},
     {id:"a1u12-l5-x6", after:6, type:"mcq", q:"Which framework fits best: “The delivery van broke down. Can you tell us what’s going on?”", options:[
       {t:"Past, present, future, because the van has a long history", why:"It is news and a next step, not change over time."},
-      {t:"What, so what, now what", ok:true, why:"An update: the facts, why it matters, what we do."},
+      {t:"What, so what, now what", ok:true, why:"It is an update: the facts, why they matter, and what we do."},
       {t:"No framework: just list every detail", why:"A shape helps listeners."},
       {t:"PREP, because every question needs a point", why:"PREP could work, but this is a report, so WSN fits better."}]},
     {id:"a1u12-l5-x7", after:7, type:"mcq", q:"In Kaveh’s three answers, what changes from one to the next?", options:[
@@ -740,7 +740,7 @@ ICA.addUnit({
       {t:"Stop and say, “Sorry, let me start again with a different structure”", why:"Switching draws attention and loses listeners."},
       {t:"Finish the PREP answer, and end with the point", ok:true, why:"A clear shape matters more than the perfect one."},
       {t:"Switch to the new shape for the rest of the answer", why:"Changing shape halfway makes the answer hard to follow."},
-      {t:"Stop talking", why:"Finish clearly instead."}]}
+      {t:"Stop talking", why:"It is better to finish clearly."}]}
    ],
    apply:{intro:"Use one framework this week when someone asks you a question you didn’t expect. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -854,17 +854,17 @@ ICA.addUnit({
     {id:"a1u12-l6-x2", after:1, type:"order", q:"Put the four steps of a toast in order.", items:[
       {t:"Say who you are to the person", why:"One line, so people know why you are speaking."},
       {t:"Tell one story or detail about them", why:"It shows who they are."},
-      {t:"Give your wish for them", why:"What you hope for them."},
+      {t:"Give your wish for them", why:"Say what you hope for them."},
       {t:"Invite everyone to raise a glass", why:"The toast ends with everyone sharing the wish."}]},
     {id:"a1u12-l6-x3", after:2, type:"mcq", q:"Which part of Nadia’s toast gives the one specific detail?", options:[
       {t:"“I’ve sat next to Teresa for six years.”", why:"That says who Nadia is to Teresa."},
-      {t:"The sticky note on her screen", ok:true, why:"An exact object and exact words."},
+      {t:"The sticky note on her screen", ok:true, why:"It gives an exact object and exact words."},
       {t:"“Your new team is very lucky.”", why:"That is part of the wish."},
       {t:"“Please join me in raising a glass.”", why:"That is the invitation."}]},
     {id:"a1u12-l6-x4", after:3, type:"match", q:"Match each toast with its meaning or custom.", pairs:[
-      ["Kanpai / Gānbēi","Literally “dry the cup”","The same literal meaning in Japanese and Chinese."],
-      ["L’chaim","“To life”","Used in Hebrew-speaking and many Jewish communities."],
-      ["¡Salud!","“Health!”","Used across Spanish-speaking countries."],
+      ["Kanpai / Gānbēi","Literally “dry the cup”","Both have the same literal meaning, in Japanese and Chinese."],
+      ["L’chaim","“To life”","It is used in Hebrew-speaking and many Jewish communities."],
+      ["¡Salud!","“Health!”","It is used across Spanish-speaking countries."],
       ["Tamada","The toastmaster at a Georgian supra","He or she proposes each toast and its theme."]]},
     {id:"a1u12-l6-x5", after:4, type:"mcq", q:"At a work dinner abroad, you aren’t sure how toasts are done. What is the best approach?", options:[
       {t:"Make the first toast yourself, so you don’t look shy", why:"In many places the host or a senior person goes first."},
@@ -873,12 +873,12 @@ ICA.addUnit({
       {t:"Do exactly what people do at home, because guests should keep their own customs at someone else’s table", why:"Following the host’s custom is more polite."}]},
     {id:"a1u12-l6-x6", after:9, type:"mcq", q:"Which thank-you line is strongest?", options:[
       {t:"“Thanks to Ali, Bea, Carl, Dina, Eun, Femi, Gus, Hiro, Ines, Jo, Kemal and everyone else.”", why:"A long list of names tells listeners nothing."},
-      {t:"“Thank you, Femi, for driving the van through the storm so the food arrived on time.”", ok:true, why:"A specific person and a specific action."},
+      {t:"“Thank you, Femi, for driving the van through the storm so the food arrived on time.”", ok:true, why:"It names a specific person and a specific action."},
       {t:"“Thanks, guys.”", why:"It is too general for a formal thank-you."},
-      {t:"“I couldn’t have done it without, well, lots of people.”", why:"Vague: nobody is thanked for anything specific."}]},
+      {t:"“I couldn’t have done it without, well, lots of people.”", why:"It is vague: nobody is thanked for anything specific."}]},
     {id:"a1u12-l6-x7", after:10, type:"sort", q:"In a eulogy, which would most people include, and which would they leave out?", buckets:["Include","Leave out"], items:[
       {t:"A short story that shows how the person helped others", b:0, why:"Stories bring the person to life."},
-      {t:"A list of ten adjectives", b:1, why:"All claim, no evidence."},
+      {t:"A list of ten adjectives", b:1, why:"It is all claim and no evidence."},
       {t:"A gentle lighter memory, if it fits the family and custom", b:0, why:"*Exploring Public Speaking* suggests one lighter point."},
       {t:"An old argument you had with the person", b:1, why:"That is not the place for it."},
       {t:"A line that speaks for the group: “Many of us remember…”", b:0, why:"A tribute speaks for everyone there."}]},
@@ -1001,14 +1001,14 @@ ICA.addUnit({
       {t:"Fear of speaking is a medical condition that affects everyone who has to give a talk", why:"The survey said nothing like this."}]},
     {id:"a1u12-l7-x2", after:1, type:"mcq", q:"In Ruscio and colleagues’ 2008 US survey, about how many adults said they had had a strong fear of public speaking or performing at some point?", options:[
       {t:"About 1 in 100", why:"It is far too low."},
-      {t:"About 1 in 5", ok:true, why:"21%, the most common of the 14 social fears in the survey."},
+      {t:"About 1 in 5", ok:true, why:"About 21% did. It was the most common of the 14 social fears in the survey."},
       {t:"About 9 in 10", why:"It is far too high."},
       {t:"Nobody: the fear is a myth", why:"The fear is common."}]},
     {id:"a1u12-l7-x3", after:2, type:"match", q:"Match each part of the stress response with what it does.", pairs:[
       ["Amygdala","Sounds the alarm","It starts the response when something matters."],
-      ["Adrenaline","Acts within moments on heart, breath and muscles","The fast path."],
-      ["Cortisol","Arrives over minutes and can stay high for hours","The slower path."],
-      ["Parasympathetic nervous system","Calms the body afterward","The calming branch."]]},
+      ["Adrenaline","Acts within moments on heart, breath and muscles","It is part of the fast path."],
+      ["Cortisol","Arrives over minutes and can stay high for hours","It is part of the slower path."],
+      ["Parasympathetic nervous system","Calms the body afterward","It is the calming branch."]]},
     {id:"a1u12-l7-x4", after:3, type:"mcq", q:"Why does your mouth often go dry before a talk?", options:[
       {t:"Because you are thirsty from talking too much to people in the hours before the talk", why:"It happens even if you haven’t spoken."},
       {t:"Because the stress response puts digestion on hold, so you make less saliva", ok:true, why:"Saliva is part of digestion, which the body slows down."},
@@ -1016,22 +1016,22 @@ ICA.addUnit({
       {t:"Because of the air in the room", why:"That is not the main reason."}]},
     {id:"a1u12-l7-x5", after:3, type:"sort", q:"Is each feeling a usual part of the stress response, or not something the lesson links to it?", buckets:["Usual stress response","Not linked in the lesson"], items:[
       {t:"A pounding heart", b:0, why:"Adrenaline speeds up the heart."},
-      {t:"Shaky hands", b:0, why:"Tense muscles ready for action."},
+      {t:"Shaky hands", b:0, why:"Muscles are tense and ready for action."},
       {t:"Butterflies in the stomach", b:0, why:"Blood moves away from digestion."},
       {t:"Forgetting how to speak English permanently", b:1, why:"Stress can make words harder to find for a moment, but it doesn’t remove a language."},
-      {t:"Fast breathing", b:0, why:"Taking in more oxygen."}]},
+      {t:"Fast breathing", b:0, why:"The body is taking in more oxygen."}]},
     {id:"a1u12-l7-x6", after:5, type:"mcq", q:"What does *Exploring Public Speaking* mean by “You never look as nervous as you feel”?", options:[
       {t:"Nervous people learn to hide their feelings well over time", why:"It isn’t about skill at hiding."},
       {t:"Most of what you feel inside can’t be seen by the audience", ok:true, why:"Heart rate and stomach feelings are invisible from outside."},
       {t:"Audiences don’t care about speakers", why:"That is not the point."},
       {t:"You should tell the audience how nervous you are, so that they understand", why:"The opposite: you don’t need to announce it."}]},
     {id:"a1u12-l7-x7", after:6, type:"match", q:"Match each symptom with Priya’s plan.", pairs:[
-      ["Dry mouth","Water within reach","A sip before she starts."],
+      ["Dry mouth","Water within reach","She takes a sip before she starts."],
       ["Shaky hands","Notes on a table or stand","She doesn’t need to hold them."],
       ["Too much energy","A short walk twenty minutes before","It uses some of the energy."]]},
     {id:"a1u12-l7-x8", after:13, type:"mcq", q:"A friend says fear of speaking makes her turn down every job that involves meetings. What is the best advice from this lesson?", options:[
       {t:"Tell her it’s just nerves and she should push through", why:"When fear stops someone doing what they need to, it is more than everyday nerves."},
-      {t:"Suggest she talk to a doctor or a licensed mental health professional", ok:true, why:"The lesson’s advice when fear limits work or life. Psychological treatments have good evidence."},
+      {t:"Suggest she talk to a doctor or a licensed mental health professional", ok:true, why:"This is the lesson’s advice when fear limits work or life. Psychological treatments have good evidence."},
       {t:"Tell her she has a disorder", why:"We can’t diagnose anyone; a professional can assess it."},
       {t:"Suggest she avoids meetings, since avoiding them will make the fear smaller over time", why:"Avoidance usually keeps fear going."}]}
    ],
@@ -1164,24 +1164,24 @@ ICA.addUnit({
       {t:"Only one kind of therapy works, and the others make fear worse over time", why:"Different kinds of method worked about equally well."},
       {t:"Online programs don’t work", why:"Technology-based treatment worked about as well as face to face."}]},
     {id:"a1u12-l8-x2", after:2, type:"order", q:"Put this fear ladder in order, from easiest to hardest for most people.", items:[
-      {t:"Record yourself and listen alone", why:"No audience at all."},
-      {t:"Ask a question in a small meeting", why:"A few words, with people."},
-      {t:"Give a one-minute update to your team", why:"A short talk to people you know."},
-      {t:"Present for ten minutes to strangers", why:"Longer, with an unfamiliar audience."}]},
+      {t:"Record yourself and listen alone", why:"There is no audience at all."},
+      {t:"Ask a question in a small meeting", why:"You say a few words, with people listening."},
+      {t:"Give a one-minute update to your team", why:"It is a short talk to people you know."},
+      {t:"Present for ten minutes to strangers", why:"It is longer, with an unfamiliar audience."}]},
     {id:"a1u12-l8-x3", after:3, type:"mcq", q:"What does systematic desensitization add to a fear ladder?", options:[
       {t:"Medicine before each step", why:"It is a psychological method, not a medicine."},
       {t:"Deep relaxation while imagining each step, from easiest up", ok:true, why:"Wolpe joined relaxation to a ladder of imagined steps."},
       {t:"Starting with the hardest step, so that the rest feel easier", why:"It starts with the easiest."},
-      {t:"Avoiding all speaking situations until the fear is completely gone", why:"The opposite of exposure."}]},
+      {t:"Avoiding all speaking situations until the fear is completely gone", why:"That is the opposite of exposure."}]},
     {id:"a1u12-l8-x4", after:4, type:"mcq", q:"In Brooks’s 2014 speech study, what did people in the better-rated group say before speaking?", options:[
       {t:"“I am calm.”", why:"That group was rated lower."},
       {t:"“I am excited.”", ok:true, why:"They were rated as more persuasive, competent and relaxed."},
       {t:"Nothing at all", why:"Both groups said a sentence."},
-      {t:"“I am nervous, and that’s OK, because everybody is nervous before they speak.”", why:"Not one of the sentences tested."}]},
+      {t:"“I am nervous, and that’s OK, because everybody is nervous before they speak.”", why:"That was not one of the sentences tested."}]},
     {id:"a1u12-l8-x5", after:5, type:"sort", q:"Is each thought reappraisal (useful) or a push to calm down or give up?", buckets:["Reappraisal","Calm down or give up"], items:[
-      {t:"“My body is getting ready.”", b:0, why:"The same feeling, a useful meaning."},
+      {t:"“My body is getting ready.”", b:0, why:"It keeps the same feeling but gives it a useful meaning."},
       {t:"“Calm down, calm down, calm down.”", b:1, why:"Brooks found this harder than reframing."},
-      {t:"“I’m excited to share this.”", b:0, why:"Calling the arousal excitement."},
+      {t:"“I’m excited to share this.”", b:0, why:"It calls the arousal excitement."},
       {t:"“I can’t do this. I’ll cancel.”", b:1, why:"Avoidance keeps the fear going."}]},
     {id:"a1u12-l8-x6", after:6, type:"mcq", q:"In Savitsky and Gilovich’s study, what helped speakers most?", options:[
       {t:"Being told that feeling nervous is normal", why:"That group didn’t do as well as the informed group."},
@@ -1189,19 +1189,19 @@ ICA.addUnit({
       {t:"Practicing the speech for a week before giving it in front of the observers", why:"The speakers had very little time to prepare."},
       {t:"Holding a power pose", why:"That is not part of the study."}]},
     {id:"a1u12-l8-x7", after:7, type:"order", q:"Put the steps of cyclic sighing in order.", items:[
-      {t:"Breathe in through your nose", why:"The first breath in."},
-      {t:"Take a second, short breath in", why:"A top-up on the first breath."},
-      {t:"Breathe out slowly through your mouth", why:"The long breath out."},
-      {t:"Repeat for a minute or two", why:"A few cycles, not just one."}]},
+      {t:"Breathe in through your nose", why:"This is the first breath in."},
+      {t:"Take a second, short breath in", why:"This tops up the first breath."},
+      {t:"Breathe out slowly through your mouth", why:"This is the long breath out."},
+      {t:"Repeat for a minute or two", why:"Do a few cycles, not just one."}]},
     {id:"a1u12-l8-x8", after:8, type:"match", q:"Match each thought with the thinking habit it shows.", pairs:[
       ["“I lost my place once, so I always will.”","Overgeneralizing","One event becomes “always”."],
-      ["“If it isn’t perfect, I’ve failed.”","All or nothing","No middle ground."],
-      ["“It will go badly whatever I do.”","Fortune telling","Predicting the worst."]]},
+      ["“If it isn’t perfect, I’ve failed.”","All or nothing","It leaves no middle ground."],
+      ["“It will go badly whatever I do.”","Fortune telling","It predicts the worst."]]},
     {id:"a1u12-l8-x9", after:9, type:"mcq", q:"What does this lesson say about power posing?", options:[
       {t:"It reliably changes hormones, so it is the best method", why:"A larger study didn’t find the hormone effect."},
       {t:"Good posture is fine, but don’t rely on a pose instead of practice", ok:true, why:"Methods such as practice, breathing and reappraisal have better evidence."},
       {t:"Standing tall can look arrogant to an audience, so it is better avoided", why:"Steady posture is good."},
-      {t:"It works only in large rooms, in front of big audiences, not in small meetings", why:"No evidence of that."}]}
+      {t:"It works only in large rooms, in front of big audiences, not in small meetings", why:"There is no evidence of that."}]}
    ],
    apply:{intro:"Take the first step on your fear ladder this week, and use one other method from this lesson before you speak. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1319,35 +1319,35 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l9-x1", after:0, type:"sort", q:"Is each one real rehearsal, as this lesson means it, or not?", buckets:["Real rehearsal","Not really rehearsal"], items:[
-      {t:"Saying the talk out loud, standing, with a timer", b:0, why:"Out loud, real posture, timed."},
+      {t:"Saying the talk out loud, standing, with a timer", b:0, why:"It is out loud, in real posture, and timed."},
       {t:"Reading the script silently five times", b:1, why:"Silent reading hides spoken problems."},
-      {t:"Giving the talk to two friends on a video call", b:0, why:"Practice in front of an audience."},
+      {t:"Giving the talk to two friends on a video call", b:0, why:"It is practice in front of an audience."},
       {t:"Thinking about the talk while falling asleep", b:1, why:"That is not practice out loud, and not from notes."},
-      {t:"Practicing the move between two points four times", b:0, why:"Practicing a hard part."}]},
+      {t:"Practicing the move between two points four times", b:0, why:"It is practice on a hard part."}]},
     {id:"a1u12-l9-x2", after:1, type:"mcq", q:"In Smith and Frymier’s 2006 study, which students got the best scores?", options:[
       {t:"Those who practiced alone in front of a mirror", why:"Practicing with an audience did better."},
       {t:"Those who practiced in front of four or more people", ok:true, why:"An audience helped, and a larger one helped more."},
-      {t:"Those who didn’t practice at all, so they sounded natural", why:"Not supported by the study."},
+      {t:"Those who didn’t practice at all, so they sounded natural", why:"The study doesn’t support this."},
       {t:"Those who practiced in front of one person, because a single listener is less stressful than a group", why:"Groups of four or more did better than one to three."}]},
     {id:"a1u12-l9-x3", after:2, type:"mcq", q:"Which practice uses retrieval practice?", options:[
       {t:"Reading the outline again and again", why:"That is rereading."},
       {t:"Putting the outline down, saying the talk from memory, then checking what you missed", ok:true, why:"Trying to recall builds memory better than rereading."},
-      {t:"Highlighting the script in three colors", why:"Still reading, not recalling."},
-      {t:"Listening to a recording of someone else giving a similar talk on the very same subject", why:"Useful for ideas, but not recall."}]},
+      {t:"Highlighting the script in three colors", why:"It is still reading, not recalling."},
+      {t:"Listening to a recording of someone else giving a similar talk on the very same subject", why:"It is useful for ideas, but it isn’t recall."}]},
     {id:"a1u12-l9-x4", after:3, type:"mcq", q:"You have three hours to rehearse a talk next week. Which plan uses spaced practice?", options:[
-      {t:"Three hours the night before", why:"All at once."},
+      {t:"Three hours the night before", why:"It is all at once."},
       {t:"An hour on each of three days", ok:true, why:"The same time, spread out, helps long-term memory more."},
-      {t:"Two hours the morning of the talk, then one hour the night before it", why:"Still crowded together at the end."},
-      {t:"No rehearsal, to stay fresh", why:"Not supported."}]},
+      {t:"Two hours the morning of the talk, then one hour the night before it", why:"It is still crowded together at the end."},
+      {t:"No rehearsal, to stay fresh", why:"The research doesn’t support this."}]},
     {id:"a1u12-l9-x5", after:4, type:"mcq", q:"Which parts of a talk does this lesson suggest you learn by heart?", options:[
       {t:"Every word", why:"One lost word can stop a memorized talk."},
       {t:"The first two and last two sentences", ok:true, why:"A strong start and a clear ending, with flexible words in between."},
       {t:"Only the numbers", why:"Numbers need practice, but the advice is about the opening and closing."},
       {t:"Nothing", why:"Learning the opening and closing helps with nerves."}]},
     {id:"a1u12-l9-x6", after:6, type:"spot", q:"Ines is planning a dress rehearsal for a video presentation. Tap the choices that make it like the real thing.", ask:"like the real thing", parts:[
-      {t:"She uses the same laptop and headset.", flag:true, why:"Same equipment as on the day."},
-      " ",{t:"She lies on the sofa and reads from her phone.", flag:false, why:"Not like the real conditions."},
-      " ",{t:"She shares her screen with a friend on a call.", flag:true, why:"Practices the real setup, with an audience."},
+      {t:"She uses the same laptop and headset.", flag:true, why:"She uses the same equipment as on the day."},
+      " ",{t:"She lies on the sofa and reads from her phone.", flag:false, why:"This is not like the real conditions."},
+      " ",{t:"She shares her screen with a friend on a call.", flag:true, why:"She practices the real setup, with an audience."},
       " ",{t:"She sets a timer.", flag:true, why:"Time is part of the real thing."},
       " ",{t:"She skips the slides to save time.", flag:false, why:"The slides are part of the real talk."}]},
     {id:"a1u12-l9-x7", after:8, type:"mcq", q:"Why does this lesson suggest planning a problem into one practice run?", options:[
@@ -1357,8 +1357,8 @@ ICA.addUnit({
       {t:"To find out early whether you should cancel the talk", why:"That is not the purpose."}]},
     {id:"a1u12-l9-x8", after:9, type:"match", q:"Match each part of Lucía’s new plan with the idea it uses.", pairs:[
       ["Says it from five keywords","Retrieval practice","She recalls the talk instead of rereading it."],
-      ["Spreads practice over three days","Spaced practice","Short sessions on different days."],
-      ["Full run for two roommates","Rehearsing to an audience","Practice with people listening."],
+      ["Spreads practice over three days","Spaced practice","She does short sessions on different days."],
+      ["Full run for two roommates","Rehearsing to an audience","She practices with people listening."],
       ["Practices the move between points four times","Practicing the hard parts","She works on the part most likely to go wrong."]]}
    ],
    apply:{intro:"Use this lesson for your next real talk, presentation or important call. You can do this at any time and come back to the lesson later.",
@@ -1445,7 +1445,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**Models for Your turn 2.** Yours should sound like you.",
-      {ol:["“Let me just check my notes.” / “So, where are we? We’ve covered the cost.”","“The slides have decided to take a break. That’s fine; I’ll describe the chart.”","“the thing you open over your head when it rains”"]}
+      {ol:["“Let me just check my notes.” Or: “So, where are we? We’ve covered the cost.”","“The slides have decided to take a break. That’s fine; I’ll describe the chart.”","“the thing you open over your head when it rains”"]}
     ]},
     {h:"Your turn 3: a planned blank", body:[
       {h:"Your turn 3"},
@@ -1483,26 +1483,26 @@ ICA.addUnit({
     {id:"a1u12-l10-x4", after:4, type:"match", q:"Match each phrase with its recovery move.", pairs:[
       ["“So, as I was saying…”","Repeat","It brings you back to where you were."],
       ["“Let me sum up where we are.”","Backtrack summary","It reviews what you’ve covered."],
-      ["“I’ll come back to that. Let’s look at…”","Skip ahead","Move on and return later."],
-      ["“I’ve lost my thread. One second.”","Be honest, briefly","One calm sentence, no long apology."]]},
+      ["“I’ll come back to that. Let’s look at…”","Skip ahead","You move on and return later."],
+      ["“I’ve lost my thread. One second.”","Be honest, briefly","It is one calm sentence, with no long apology."]]},
     {id:"a1u12-l10-x5", after:5, type:"mcq", q:"You can’t remember the word “ladder” in the middle of a talk. What is the best move?", options:[
       {t:"Stop and wait quietly, however long it takes, until the word comes back", why:"That can take a long time."},
       {t:"Say “the thing you climb to reach high shelves” and keep going", ok:true, why:"Describing the word keeps the talk moving."},
       {t:"Apologize for your English", why:"No apology needed; describing a word is a normal skill."},
       {t:"Skip the whole point that needed the word, even though it was your most important one", why:"Describing the word is easier."}]},
     {id:"a1u12-l10-x6", after:6, type:"spot", q:"Tap the recovery moves in this short transcript.", ask:"recovery move", parts:[
-      {t:"[pause, breathes]", flag:true, why:"Pause and breathe."},
-      " ",{t:"“So, the bake sale raised $620.”", flag:true, why:"Repeating the last sentence."},
-      " ",{t:"“Let me sum up where we are.”", flag:true, why:"A backtrack summary."},
-      " ",{t:"“We need six people for the trip.”", flag:false, why:"Normal content, after the recovery."}]},
+      {t:"[pause, breathes]", flag:true, why:"This is the first move: pause and breathe."},
+      " ",{t:"“So, the bake sale raised $620.”", flag:true, why:"She repeats her last sentence."},
+      " ",{t:"“Let me sum up where we are.”", flag:true, why:"This is a backtrack summary."},
+      " ",{t:"“We need six people for the trip.”", flag:false, why:"This is normal content, after the recovery."}]},
     {id:"a1u12-l10-x7", after:9, type:"mcq", q:"Why can learning a talk word for word make blanks worse?", options:[
       {t:"Because memorized talks are always too long", why:"Length isn’t the problem."},
       {t:"Because if one word goes, the whole chain can break", ok:true, why:"A route with keywords is easier to get back to."},
-      {t:"Because audiences can always tell, and they stop listening", why:"Not the main reason in this lesson."},
+      {t:"Because audiences can always tell, and they stop listening", why:"That is not the main reason in this lesson."},
       {t:"It doesn’t; memorizing every word is the safest method for every speaker and every kind of talk", why:"Unit 8 and this lesson both warn against it."}]},
     {id:"a1u12-l10-x8", after:10, type:"mcq", q:"Your slides stop working in the middle of a talk. What is the best first sentence?", options:[
       {t:"“Oh no, this always happens to me. I’m so sorry, everyone.”", why:"A long apology makes the problem bigger."},
-      {t:"“Let’s carry on without them.”", ok:true, why:"Calm, short, and you keep going from your notes."},
+      {t:"“Let’s carry on without them.”", ok:true, why:"It is calm and short, and you keep going from your notes."},
       {t:"“Can someone fix this? I can’t go on without slides.”", why:"You can go on; that’s what notes are for."},
       {t:"Say nothing and wait", why:"A long silence while you wait for help loses the room."}]}
    ],
@@ -1600,23 +1600,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l11-x1", after:0, type:"match", q:"Match each moment with the tool from this unit that fits it best.", pairs:[
-      ["Just before you speak","“I’m excited,” and a slow breath","Lesson 8."],
-      ["A question asks for your opinion","PREP","Lesson 5, and Unit 8."],
-      ["Your mind goes blank","A backtrack summary","Lesson 10."],
-      ["A colleague retires","One story and a wish","Lesson 6."]]},
+      ["Just before you speak","“I’m excited,” and a slow breath","Lesson 8 covers this."],
+      ["A question asks for your opinion","PREP","Lesson 5 and Unit 8 cover PREP."],
+      ["Your mind goes blank","A backtrack summary","Lesson 10 covers this."],
+      ["A colleague retires","One story and a wish","Lesson 6 covers tributes."]]},
     {id:"a1u12-l11-x2", after:1, type:"mcq", q:"How long do Toastmasters ask Table Topics speakers to talk?", options:[
       {t:"About 10 seconds", why:"It is too short for a Table Topics answer."},
       {t:"One to two minutes", ok:true, why:"Toastmasters says one to two minutes."},
       {t:"Five to seven minutes", why:"That is closer to a prepared speech."},
       {t:"As long as they like, with no time limit at all", why:"There is a time range."}]},
     {id:"a1u12-l11-x3", after:7, type:"match", q:"Match each topic with the shape that fits it best.", pairs:[
-      ["“Should schools teach cooking?”","PREP","An opinion."],
-      ["“How has travel to work changed?”","Past, present, future","Change over time."],
-      ["“The coffee machine broke. Update everyone.”","What, so what, now what","News and a next step."],
+      ["“Should schools teach cooking?”","PREP","It asks for an opinion."],
+      ["“How has travel to work changed?”","Past, present, future","It asks about change over time."],
+      ["“The coffee machine broke. Update everyone.”","What, so what, now what","It needs news and a next step."],
       ["“A time you learned from a mistake”","A short story with a point","It asks for an experience."]]},
     {id:"a1u12-l11-x4", after:3, type:"mcq", q:"You read a topic and feel your heart start to race. What is the best next step, using this unit?", options:[
       {t:"Skip the topic until you feel calm", why:"Avoiding keeps the fear going."},
-      {t:"Take a slow breath, say “I’m excited,” and choose a framework", ok:true, why:"Breathing, reappraisal and a shape: three tools from the unit."},
+      {t:"Take a slow breath, say “I’m excited,” and choose a framework", ok:true, why:"It uses three tools from the unit: breathing, reappraisal and a shape."},
       {t:"Tell yourself to calm down, and keep telling yourself until it works", why:"Brooks found this less helpful than reappraisal."},
       {t:"Start talking straight away, before you have time to lose your nerve", why:"A short pause to choose a shape helps more."}]},
     {id:"a1u12-l11-x5", after:7, type:"mcq", q:"In the model for topic 5, which line is the “so what”?", options:[

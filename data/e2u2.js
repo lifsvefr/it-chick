@@ -158,7 +158,7 @@ ICA.addUnit({
     ]},
     {id:"e2u2-l1-x4", after:5, type:"spot", q:"A blog post summarizes language research. Tap each claim that goes beyond what the evidence shows.", ask:"overstates the evidence", parts:[
       "In a 2007 experiment, ",
-      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"This matches the study’s actual finding: a small speed advantage when the two blues fall on different sides of the line between goluboy (light blue) and siniy (dark blue)."},
+      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"This matches the study’s actual finding. Russian has two words: goluboy (light blue) and siniy (dark blue). Speakers were a little faster when the two blues fell on different sides of that line."},
       " ",
       {t:"English speakers did not show this advantage.", flag:false, why:"Also accurate. The comparison group is what makes the result meaningful."},
       " ",
@@ -377,7 +377,7 @@ ICA.addUnit({
         "**“Relativism means every practice is equally good.”** It is a method for understanding first. Evaluation can follow, based on evidence.",
         "**“Only foreigners are ethnocentric.”** Everyone learns to see their own culture as normal. Noticing it in yourself is the first step.",
         "**“Admiring other cultures is always open-minded.”** Assuming another culture is better, without looking closely, is xenocentrism: another way of ranking instead of understanding.",
-        "**“Culture shock follows a fixed schedule.”** The phases are a common pattern, not a timetable."
+        "**“Culture shock follows a fixed schedule.”** The phases are a common pattern, not a fixed schedule."
       ]}
     ]}
    ],
@@ -420,7 +420,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Many cultures in one society ===================== */
   {id:"e2u2-l2", title:"Many cultures in one society", minutes:80,
-   hook:{q:"Hip-hop is now made and danced to in almost every country. Where did it begin, at neighborhood parties in the 1970s?", options:["The Bronx, New York","London","Lagos","Seoul"], answer:0, reveal:"**The Bronx, in New York City.** Hip-hop started as the culture of young people in one part of one city, with its own music, dance, art and words. Today it has local scenes all over the world. This lesson shows the many cultures inside one society: elite and popular culture, subcultures, and groups that reject the mainstream."},
+   hook:{q:"Hip-hop is now made and danced to in almost every country. It began at neighborhood parties in the 1970s. Where?", options:["The Bronx, New York","London","Lagos","Seoul"], answer:0, reveal:"**The Bronx, in New York City.** Hip-hop started as the culture of young people in one part of one city, with its own music, dance, art and words. Today it has local scenes all over the world. This lesson shows the many cultures inside one society: elite and popular culture, subcultures, and groups that reject the mainstream."},
    goals:[
      "Tell high culture from popular culture, and explain why the line between them moves",
      "Tell a subculture from a counterculture with one test question",
@@ -818,7 +818,7 @@ ICA.addUnit({
         "**Habits become institutions.** Patterns become established ways of doing things, with names and rules: a school, a marriage, a market. (*Institutionalization*.)",
         "**Later generations take them for granted.** Children are born into these institutions and experience them as natural facts, like the weather."
       ]},
-      {ex:"Before railways spread in the 1800s, most towns set their clocks by the sun, so noon came a few minutes earlier in a town to the east. Railways needed shared timetables, so railway companies and then governments agreed on standard time zones. Today time zones feel like a natural fact. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Worked example: time zones"},
+      {ex:"Before railways spread in the 1800s, most towns set their clocks by the sun, so noon came a few minutes earlier in a town to the east. Railways needed shared schedules, so railway companies and then governments agreed on standard time zones. Today time zones feel like a natural fact. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Worked example: time zones"},
       {h:"Your turn 1"},
       "Pick a grading scale you know, such as A–F, 1–10 or percentages. In your notes, write one sentence for each of Berger and Luckmann’s three steps, showing how the scale could have become “natural”. A model answer is on the next card."
     ]},
@@ -1145,7 +1145,7 @@ ICA.addUnit({
     {h:"School, work, religion, government and media", body:[
       "Other agents join as people grow:",
       {list:[
-        "**School** teaches reading, math and history. It also teaches lessons that are never written on the timetable: be on time, wait your turn, obey people in authority, accept being ranked by grades. Sociologists call these unwritten lessons the **[[hidden-curriculum|hidden curriculum]]**.",
+        "**School** teaches reading, math and history. It also teaches lessons that are never written on the schedule: be on time, wait your turn, obey people in authority, accept being ranked by grades. Sociologists call these unwritten lessons the **[[hidden-curriculum|hidden curriculum]]**.",
         "**The workplace** teaches how people in a job really dress, talk and behave, which may differ from the official rules.",
         "**Religion** teaches values, rituals and ideas about life’s big questions, for those who take part.",
         "**Government** sets the ages for many rights and duties: when you may vote, drive, leave school or retire. These ages mark the stages of life.",
@@ -1201,7 +1201,7 @@ ICA.addUnit({
       "**Answer to Your turn 3 (a model).** “When my uncle moved abroad for work, he had to learn a new language, new rules at work and how to use the buses. His new colleagues and a language class taught him most of it. Before he left, he watched videos about daily life there, which was anticipatory socialization. After he arrived, he had to give up some old habits, such as long lunch breaks, which was resocialization. So it was both.”",
       {list:[
         "**“Socialization is something done to children.”** Adults are socialized too, at every new job, move or life stage.",
-        "**“School only teaches the subjects on the timetable.”** The hidden curriculum teaches norms such as punctuality and obedience.",
+        "**“School only teaches the subjects on the schedule.”** The hidden curriculum teaches norms such as punctuality and obedience.",
         "**“A total institution must be forced on people.”** Some people choose to enter one, such as a monastery. It is total because one authority controls daily life.",
         "**“All agents teach the same message.”** Agents often disagree, and people work out their own path between them."
       ]}
@@ -2428,7 +2428,7 @@ ICA.addUnit({
         "**Cynicism?** Some readers find the dramaturgical image too calculating; defenders note Goffman stressed sincere performances too.",
         "**Power and structure.** Critics argue he described interaction brilliantly but said little about class, the economy or the state.",
         "**Method.** His evidence mixed fieldwork, novels, etiquette books and anecdotes, making his claims hard to test systematically.",
-        "**Gender.** *Gender Advertisements* (1979) is valued but debated for how far adverts reveal real gender relations."
+        "**Gender.** *Gender Advertisements* (1979) is valued but debated for how far ads reveal real gender relations."
       ]},
       "Legacy: one of the most cited sociologists, Goffman influenced conversation analysis, studies of self-presentation on social media, and research on total institutions and stigma.",
       "His concepts, such as front stage, stigma and total institution, have passed into everyday language and other fields, from nursing education to user-interface design, which is unusual for a sociologist and a measure of how much he made visible."

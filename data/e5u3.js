@@ -130,7 +130,7 @@ ICA.addUnit({
        "Choose two pairs. Write a short sentence for each form, and read the sentences aloud."
      ], write:"Pair 1: noun /…/ verb /…/. Pair 2… My four sentences…"},
      {t:"Record yourself", how:[
-       "Use any voice recorder on your phone or computer.",
+       "Use any voice recorder.",
        "Say the pairs *record, present, permit*, as noun and verb, in the sentences from this lesson.",
        "Listen back. Can you hear the stress move? Compare it with the model audio in the lesson, and with the dictionary audio.",
        "Write one thing that sounded right and one thing you want to improve."
@@ -401,10 +401,10 @@ ICA.addUnit({
     {h:"Words are not islands", body:[
       {lead:"In a dictionary, each word stands alone. In speech, words are joined into long streams."},
       "When you say a sentence, you do not pause between words. Your mouth moves from one sound to the next, and the sounds at the edge of each word change. This is called [[connected-speech|connected speech]]. It happens in many languages, including Japanese, and it follows patterns. This lesson covers four of them: linking, elision, assimilation and flapping.",
-      "Connected speech is not careless speech. A news reader, a teacher and a friend in a café all use it. What changes is how far they go. In slow, careful speech, they use less. In fast, relaxed speech, more.",
+      "Connected speech is not careless speech. A news reader, a teacher and a friend in a café all use it. What changes is how far they go. In slow, careful speech, they use less. In fast, relaxed speech, they use more.",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
-      "Japanese has connected speech too. A famous example: the moraic nasal *n* (ん) changes with the next sound. In *shinbun* (“newspaper”) it is said like an *m*, because the lips are about to close for *b*. This is the same idea as English *ten pounds* (below). So these changes are not strange. They are your mouth making the next sound easier.",
+      "Japanese has connected speech too. A famous example is the moraic nasal *n* (ん), which changes with the next sound. In *shinbun* (“newspaper”) it is said like an *m*, because the lips are about to close for *b*. This is the same idea as English *ten pounds* (below). So these changes are not strange. They are your mouth making the next sound easier.",
       "What is different is **where** the sounds join. Katakana writes every consonant with a vowel (*pikku*, *appu*), so each word looks like a separate block. English joins a consonant at the end of one word to the vowel at the start of the next."
     ]},
     {h:"Linking", body:[
@@ -442,7 +442,7 @@ ICA.addUnit({
     ]},
     {h:"Gonna, wanna and whaddaya", body:[
       "Informal spellings such as *gonna* try to show how fast speech sounds. They are not new: you can find them in songs, scripts and chat. Each one joins two or three words into one. The spellings are informal, and the IPA below is only approximate, because these forms vary a lot between speakers.",
-      {table:[["Written (informal)","Full form","Sounds roughly like","Note"],["gonna","going to","/ˈgʌnə/ (the vowel varies)","Only for future *going to* + verb"],["wanna","want to","GA /ˈwɑnə/ · SSBE /ˈwɒnə/","*Want to* + verb, or at the end: *Do you wanna?*"],["gotta","got to","GA [ˈgɑɾə]","Means “must”"],["whaddaya","what do you","GA [ˈwʌɾəjə]","A question word + auxiliary + pronoun"],["dunno","don’t know","GA /dəˈnoʊ/ · SSBE /dəˈnəʊ/","Very informal"]]},
+      {table:[["Written (informal)","Full form","Sounds roughly like","Note"],["gonna","going to","/ˈgʌnə/ (the vowel varies)","Only for future *going to* before a verb"],["wanna","want to","GA /ˈwɑnə/ · SSBE /ˈwɒnə/","*Want to* before a verb, or at the end: *Do you wanna?*"],["gotta","got to","GA [ˈgɑɾə]","Means “must”"],["whaddaya","what do you","GA [ˈwʌɾəjə]","A question word, an auxiliary and a pronoun"],["dunno","don’t know","GA /dəˈnoʊ/ · SSBE /dəˈnəʊ/","Very informal"]]},
       {ex:"I’m going to go.     /aɪm ˈgoʊɪŋ tə ˈgoʊ/  →  I’m gonna go.     /aɪm ˈgʌnə ˈgoʊ/\nDo you want to?     /də jə ˈwɑnt tu/  →  Do you wanna?     /də jə ˈwɑnə/\nWhat do you want?     /ˈwʌt də jə ˈwɑnt/  →  Whaddaya want?     [ˈwʌɾəjə ˈwɑnt]", label:"From careful to relaxed (IPA for GA, approximate)", mono:true, listen:"e5u3-l4-a7"},
       "There is one grammar rule to know. *Gonna* can replace *going to* only when *going to* is a future marker followed by a verb: *I’m gonna call you*. You cannot use it for the verb of movement: *I’m going to the market* has no *gonna* form, because there *to* is a preposition and *going* is the main verb.",
       "As for writing: use these spellings in dialogue, song lyrics or a message to a friend. In an essay, a report or an email to a stranger, use the full form. That is a choice of register (Unit 1), not a rule of correctness. When you speak, saying *gonna* is natural English. Saying *going to* is also natural, especially when you want to be careful.",
@@ -726,7 +726,7 @@ ICA.addUnit({
      pro:[
       "Phonologists describe English as having a metrical system. Syllables are grouped into feet, and stress marks the head of a foot. Primary stress (ˈ) and secondary stress (ˌ) show two levels. In *photographic*, /ˌfoʊtəˈgræfɪk/, the secondary stress falls on the first syllable and the primary on the third.",
       "In the classic account of English stress, the weight of a syllable matters. Syllables with a long vowel or a diphthong, or with a consonant group after the vowel, tend to attract stress. The part of speech matters too: in nouns, stress usually skips the final syllable, while verbs often stress a final heavy syllable (*deˈcide*, *reˈlax*). Many exceptions come from the history of borrowing, so rules differ for words from Germanic, Romance and Greek sources.",
-      "Noun–verb stress pairs, such as *ˈconduct* and *conˈduct*, show a pattern that is partly productive, but not for every word. Some pairs (*ˈanswer*) do not follow it. The pairs *ˈrecord/reˈcord* also differ in vowel quality, because the unstressed syllable reduces.",
+      "Noun–verb stress pairs, such as *ˈconduct* and *conˈduct*, show a pattern that is partly productive, but not for every word. Some pairs (*ˈanswer*) do not follow it. The pair *ˈrecord* and *reˈcord* also differ in vowel quality, because the unstressed syllable reduces.",
       "Stress shift happens in phrases too. A word with late stress may move its stress earlier before a stressed syllable: *ˌthirˈteen* but *ˌthirteen ˈmen* for many speakers. This is called the rhythm rule, and it shows that stress is organized above the word level.",
       "GA and SSBE differ in some words: *advertisement* SSBE /ədˈvɜːtɪsmənt/ and GA /ˌædvɚˈtaɪzmənt/, *ballet* SSBE /ˈbæleɪ/ and GA /bæˈleɪ/. Dictionaries show these as separate UK and US transcriptions."
      ]},
@@ -775,7 +775,7 @@ ICA.addUnit({
       "In Japanese, particles keep their mora length, so a Japanese listener expects a clear slot for each small word. The weak form seems to be missing when it is only short."
      ],
      pro:[
-      "Weak forms are a type of vowel reduction that goes with lack of accent. They are lexically listed: the grammar words in English have a set of weak and strong allomorphs, and the choice depends on position in the phrase and on focus. In an unstressed position before a vowel, *to* may be [tʊ] or [tə], and *the* is [ðə] before a consonant but [ði] before a vowel in many speakers.",
+      "Weak forms are a type of vowel reduction that goes with lack of accent. They are lexically listed: the grammar words in English have a set of weak and strong allomorphs, and the choice depends on position in the phrase and on focus. In an unstressed position before a vowel, *to* may be [tʊ] or [tə], and *the* is [ðə] before a consonant but [ði] before a vowel for many speakers.",
       "Some weak forms lose consonants too: *and* [ən], [n̩], *have* [əv], *he* [i], *her* [ɚ] or [ər]. Pronouns that begin with /h/ often drop it except at the start of a phrase: *I told her* [aɪ ˈtoʊld ɚ].",
       "Function words in the strong form are also found at phrase end because of the stranded position, and in contrast. Auxiliary verbs with negative contraction (*can’t, don’t*) are not reduced to schwa because they carry the negative information.",
       "Many teachers see missed weak forms as a common cause of listening problems. Listening with a transcript and dictation are common ways to practice."
@@ -794,7 +794,7 @@ ICA.addUnit({
       {key:"Learn to hear these patterns. Use them in relaxed speech if you want to, and use full forms in careful writing."}
      ],
      builder:[
-      {table:[["Process","Example","What happens"],["Linking","pick it up","Consonant joins the next vowel"],["Linking /r/ (SSBE)","far away","/r/ appears before a vowel"],["Elision","last night","/t/ drops between consonants"],["Assimilation","good boy → /gʊb bɔɪ/","/d/ becomes /b/ before /b/"],["Yod coalescence","did you → /ˈdɪdʒu/","/d/ + /j/ become /dʒ/"],["Flapping (GA)","water → [ˈwɔɾɚ]","/t/ after a vowel and before a weak vowel becomes a tap"]]},
+      {table:[["Process","Example","What happens"],["Linking","pick it up","Consonant joins the next vowel"],["Linking /r/ (SSBE)","far away","/r/ appears before a vowel"],["Elision","last night","/t/ drops between consonants"],["Assimilation","good boy → /gʊb bɔɪ/","/d/ becomes /b/ before /b/"],["Yod coalescence","did you → /ˈdɪdʒu/","/d/ and /j/ join as /dʒ/"],["Flapping (GA)","water → [ˈwɔɾɚ]","/t/ after a vowel and before a weak vowel becomes a tap"]]},
       "Flapping explains why *latter* and *ladder* can sound the same in GA. It does not happen at the start of a stressed syllable (*attack*).",
       "*Gonna* replaces *going to* only when it marks the future before a verb. *I’m going to the market* cannot become *I’m gonna the market*, because *to* is a preposition there.",
       "In listening, these patterns hide the word boundaries. The best training is a transcript and repeated listening."
@@ -802,7 +802,7 @@ ICA.addUnit({
      pro:[
       "Linking and elision belong to what phonologists call postlexical processes, which apply across word boundaries and depend on speech rate and style. The degree of assimilation can be partial: in *ten pounds*, the tongue tip gesture may be reduced and the lips close, so that the result is not categorically /m/. Studies of gestures (articulatory phonology) describe this as overlap and reduction of gestures.",
       "Intrusive /r/ in non-rhotic accents, as in *the idea of it*, is usually explained as an analogy with linking /r/. It occurs in many British accents and has been strongly commented on by prescriptive writers. A descriptive account treats it as a regular phonological process.",
-      "Flapping in North American English applies to /t/ and /d/ in the environment V́ _ V (after a stressed vowel, or a stressed vowel + /r/ as in *party*, and before an unstressed vowel). Compare *atom* [ˈæɾəm] with *atomic* [əˈtɑmɪk]: the /t/ is flapped only when the next vowel is unstressed. In some Canadian and American accents, the vowel before the /t/ in *writer* is different from the vowel before /d/ in *rider*, which keeps the pair distinct.",
+      "Flapping in North American English applies to /t/ and /d/ in the environment V́ _ V (after a stressed vowel, or a stressed vowel followed by /r/ as in *party*, and before an unstressed vowel). Compare *atom* [ˈæɾəm] with *atomic* [əˈtɑmɪk]: the /t/ is flapped only when the next vowel is unstressed. In some Canadian and American accents, the vowel before the /t/ in *writer* is different from the vowel before /d/ in *rider*, which keeps the pair distinct.",
       "Reduced forms such as *gonna*, *wanna* and *hafta* are lexicalized in many speakers. The *wanna* contraction is blocked in some syntactic environments, for example in *Which team do you want to win?* (here *wanna* is not possible, because *which team* is the subject of *win*). This is a well-known case in syntactic theory."
      ]},
     related:["weak-forms-english","intonation-english"], read:[{book:"eling", where:"The phonology chapter, sections “Phonological rules” and “Types of phonological rules”"}],
@@ -819,10 +819,10 @@ ICA.addUnit({
       {key:"Put the nucleus on the new information. Fall when you are finished and rise when you are asking or continuing."}
      ],
      builder:[
-      {table:[["Sentence type","Usual tune","Example"],["Statement","Fall","I’m LEAVing ↘."],["Yes/no question","Rise","Are you COMing ↗?"],["Wh-question","Fall","Where are you GOing ↘?"],["List","Rise, rise, fall","TEA ↗, COFfee ↗ or JUICE ↘"],["Tag question","Rise = asking, fall = expecting agreement","It’s cold, isn’t it ↘?"]]},
+      {table:[["Sentence type","Usual tune","Example"],["Statement","Fall","I’m LEAVing ↘."],["Yes/no question","Rise","Are you COMing ↗?"],["Wh-question","Fall","Where are you GOing ↘?"],["List","Rise, rise, fall","TEA ↗, COFfee ↗ or JUICE ↘"],["Tag question","A rise asks; a fall expects agreement","It’s cold, isn’t it ↘?"]]},
       "A third tune, the fall-rise, can show doubt or reservation (*It’s OK ↘↗*). Tunes depend on context, and the same tune can have different effects.",
       "Some speakers use rising tunes on statements (“uptalk”). This is a feature of some varieties of English and not a mistake.",
-      "For speakers of syllable-timed or mora-timed languages: added vowels make words longer (Japanese *sutoraiku* has five morae, English *strike* one syllable), and even timing gives each beat equal time. English needs shorter weak syllables so the pitch movement can fall on the stressed one."
+      "For speakers of syllable-timed or mora-timed languages, two habits matter. Added vowels make words longer (Japanese *sutoraiku* has five morae, but English *strike* has one syllable), and even timing gives each beat equal time. English needs shorter weak syllables so the pitch movement can fall on the stressed one."
      ],
      pro:[
       "The British tradition (Halliday, Crystal, O’Connor and Arnold) describes intonation with tone units, a nucleus and tones such as fall, rise and fall-rise. The American tradition, which includes Pierrehumbert’s autosegmental-metrical model and the ToBI labeling system, describes tunes as sequences of high (H) and low (L) tones attached to accented syllables and phrase edges. The two systems cover similar facts in different ways.",

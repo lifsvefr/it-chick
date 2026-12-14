@@ -82,8 +82,8 @@ ICA.addUnit({
     {h:"Your starting recording", body:[
       {lead:"This unit is about one question: can people catch what you say, the first time?"},
       "Before you learn anything new, record how you read aloud today. You will read the same news brief again in lesson 11 and compare the two takes. Read it once without practicing, and don’t judge it yet.",
-      {ex:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books. In sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", label:"The news brief (about 115 words)"},
-      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]}
+      {ex:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books. In sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city at 555-0142. That’s all for tonight. Thank you for listening.", label:"The news brief (about 115 words)"},
+      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city at 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]}
     ]},
     {h:"After the recording", body:[
       "Play your take once and check off only the points you can really hear. Then leave it. You will come back to it at the end of this lesson, with new questions to ask.",
@@ -134,7 +134,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** 1 A: the listener always understands. 2 C: the listener can’t tell two numbers apart, and a price may be wrong. 3 A: different, but easy to follow. 4 C: the listener loses words, whatever the accent. 5 C: the missing ending changes the time from past to present. 6 A: a rolled “r” is a feature of many accents, and “r” is still heard as “r”.",
+      "**Answer to Your turn 1.** 1 A: the listener always understands. 2 C: the listener can’t tell two numbers apart, and a price may be wrong. 3 A: her vowels are different, but she is easy to follow. 4 C: the listener loses words, whatever the accent. 5 C: the missing ending changes the time from past to present. 6 A: a rolled “r” is a feature of many accents, and “r” is still heard as “r”.",
       "Notice the test you used: **does the listener lose words or meaning?** If not, it is accent. If yes, it is a clarity problem, and practice helps."
     ]},
     {h:"Say it in your own words", body:[
@@ -150,7 +150,7 @@ ICA.addUnit({
     {h:"Your turn 3: listen like a listener", body:[
       {h:"Your turn 3"},
       "Open your starting recording with the link below and play it under “Your takes”. Don’t record a new take. This time, imagine you are a listener who has never seen the text.",
-      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]},
+      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city at 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]},
       "In your notes:",
       {ol:[
         "Write down every word or number you think a listener might miss or get wrong.",
@@ -160,7 +160,7 @@ ICA.addUnit({
       "Nobody else sees these notes. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1 “six months” sounded like “six mons”: ending missing. 2 “thirty computers”: fine. 3 “Ngozi Adeyemi”: too fast, I said it like one word. 4 “fifteen thousand”: the “-teen” was weak, it could be “fifty”. 5 “555-0142”: no groups, it ran together. 6 “Thank you for listening”: my voice dropped at the end. Practice first: numbers (4 and 5).", label:"Model notes on Your turn 3"},
+      {ex:"1 “Six months” sounded like “six mons”, so the ending was missing. 2 “Thirty computers” was fine. 3 I said “Ngozi Adeyemi” too fast, like one word. 4 In “fifteen thousand”, the “-teen” was weak, so it could be “fifty”. 5 “555-0142” had no groups, so it ran together. 6 In “Thank you for listening”, my voice dropped at the end. I will practice numbers first (4 and 5).", label:"Model notes on Your turn 3"},
       "Your notes will look different. Keep them: each item points to a lesson in this unit. Endings are lesson 3, numbers and names are lesson 10, and voices that fade are lesson 8."
     ]},
     {h:"Common mistakes and myths", body:[
@@ -173,10 +173,10 @@ ICA.addUnit({
     {h:"How this unit marks speech", body:[
       {lead:"From lesson 2 on, the lessons show how to say a line with four marks. They mean the same thing everywhere: in the lessons, the practice and the Speaking Lab."},
       {list:[
-        "**CAPITALS** = a stressed syllable, and nothing else. Hyphens split the word into syllables: com-PU-ter, thir-TEEN, THIR-ty, DESK.",
-        "**/** = a break between two thought groups: When you arrive / go to the front desk.",
-        "**↗ ↘** = the voice rises or falls at the end of a group. The arrow comes right after the word, before any comma or period: Is this seat free ↗? Thank you ↘.",
-        "**Bold** inside a marked line = don’t lose this. Bold letters are an ending to keep: six month**s**, thank**ed**. A bold number, name or code means: say every part fully and a little slower: **five five five**."
+        "**CAPITALS** mark a stressed syllable, and nothing else. Hyphens split the word into syllables: com-PU-ter, thir-TEEN, THIR-ty, DESK.",
+        "**/** marks a break between two thought groups: When you arrive / go to the front desk.",
+        "**↗ ↘** show that the voice rises or falls at the end of a group. The arrow comes right after the word, before any comma or period: Is this seat free ↗? Thank you ↘.",
+        "**Bold** inside a marked line means “don’t lose this”. Bold letters are an ending to keep: six month**s**, thank**ed**. A bold number, name or code means that you say every part fully and a little slower: **five five five**."
       ]},
       "In lessons 4 and 5, which are about words, every stressed syllable is in capitals. In a marked script for reading aloud (lesson 6 on), each thought group has exactly one focus: one syllable in capitals, or one bold number, name or code. The other words keep their normal stress; they just aren’t marked. Letters you say by name, like K-A-R-I-M-I or room 4C, are simply letters.",
       "You don’t need to learn the marks now. Each one comes back with its lesson, and you can return to this card at any time."
@@ -261,10 +261,10 @@ ICA.addUnit({
       "If slow is clear, should you speak very slowly all the time? Probably not.",
       "Munro and Derwing (2001) changed the speed of recordings of second-language speakers with software, so the speakers and their words stayed the same. Listeners gave the best ratings to speech that was a little **faster** than the speakers’ own rate. Very slow and very fast versions were both rated lower.",
       "Very slow speech can be hard to follow, because the listener has to hold the start of the sentence in memory for too long. A better plan is to **slow down for the words that matter**: names, numbers, new terms and the main point. Speak at a comfortable, natural pace in between.",
-      {key:"Clear speech = slow down where it matters, open the mouth, finish the words. Not louder, not slower everywhere."}
+      {key:"Clear speech means slowing down where it matters, opening your mouth and finishing your words. It does not mean speaking louder, or slower everywhere."}
     ]},
     {h:"Seven reasons listeners lose words", body:[
-      {table:[["What the speaker does","What the listener hears"],["Mumbles: little jaw and lip movement","Blurred sounds; similar words run together"],["Drops endings: “ask” for “asked”","Wrong grammar: now instead of past, one instead of many"],["Puts stress on the wrong syllable","A different word, or no word at all"],["Talks in one long stream, with no pauses","No idea where one idea ends and the next begins"],["Lets the voice fade at the end","The last words, often the most important, are lost"],["Rushes names and numbers","A wrong time, price or phone number"],["Swaps two sounds that separate many words","“Light” heard as “right”, “sit” as “seat”"]]},
+      {table:[["What the speaker does","What the listener hears"],["Mumbles, with little jaw and lip movement","Blurred sounds, so similar words run together"],["Drops endings, for example “ask” for “asked”","Wrong grammar: now instead of past, one instead of many"],["Puts stress on the wrong syllable","A different word, or no word at all"],["Talks in one long stream, with no pauses","No idea where one idea ends and the next begins"],["Lets the voice fade at the end","The last words, often the most important, are lost"],["Rushes names and numbers","A wrong time, price or phone number"],["Swaps two sounds that separate many words","“Light” heard as “right”, “sit” as “seat”"]]},
       "Each one has a lesson in this unit: mumbling and vowels in lesson 4, endings in lesson 3, stress in lessons 5 and 6, fading in lesson 8, and names and numbers in lesson 10."
     ]},
     {h:"Some sound swaps matter more", body:[
@@ -288,16 +288,16 @@ ICA.addUnit({
     {h:"Your turn 1: find what went wrong", body:[
       {h:"Your turn 1"},
       "A clinic receptionist left this message. The patient wrote down a different version. For each difference, write which of the seven reasons from the table most likely caused it.",
-      {ex:"Said: “Hello, this is Grace from the Northside Clinic. Your appointment has moved to Wednesday the fifteenth at ten forty. Please bring your insurance cards. If you can’t come, call us on 555-0187.”\n\nWritten down: “Appointment Wednesday the fiftieth? at ten. Bring insurance card. Call 555… (missed the rest).”", label:"The clinic message"},
+      {ex:"Said: “Hello, this is Grace from the Northside Clinic. Your appointment has moved to Wednesday the fifteenth at ten forty. Please bring your insurance cards. If you can’t come, call us at 555-0187.”\n\nWritten down: “Appointment Wednesday the fiftieth? at ten. Bring insurance card. Call 555… (missed the rest).”", label:"The clinic message"},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1.**",
       {list:[
-        "“Fifteenth” was heard as “fiftieth”. The stress on “-TEENTH” was weak, or the number was rushed. Stress and numbers (lessons 5 and 10).",
-        "“Ten forty” was heard as “ten”. The voice faded on the second number, or it was rushed. Fading and numbers.",
-        "“Cards” was heard as “card”. The final “-s” was dropped. Endings (lesson 3).",
-        "Only “555” of “555-0187” was heard. The number was rushed in one stream, with no groups. Numbers and chunks (lessons 6 and 10)."
+        "“Fifteenth” was heard as “fiftieth”. The stress on “-TEENTH” was weak, or the number was rushed. The reasons are stress and numbers (lessons 5 and 10).",
+        "“Ten forty” was heard as “ten”. The voice faded on the second number, or it was rushed. The reasons are fading and numbers.",
+        "“Cards” was heard as “card”. The final “-s” was dropped. The reason is a missing ending (lesson 3).",
+        "Only “555” of “555-0187” was heard. The number was rushed in one stream, with no groups. The reasons are numbers and chunks (lessons 6 and 10)."
       ]},
       "A transcript like this is a useful tool. When a message goes wrong, compare what was said with what was heard, and the cause is usually easy to see."
     ]},
@@ -324,7 +324,7 @@ ICA.addUnit({
       "A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1 Video calls with a team in four countries; ordering at a busy food court. 2 Calls: the sound cuts out, and English is everyone’s second language. Food court: very noisy. 3 My biggest risks: rushing numbers (my recording lost “fifteen thousand”) and fading at the end of sentences.", label:"Model answer to Your turn 3"},
+      {ex:"1 I have video calls with a team in four countries, and I order food at a busy food court. 2 On the calls, the sound cuts out, and English is everyone’s second language. The food court is very noisy. 3 My biggest risks are rushing numbers (my recording lost “fifteen thousand”) and fading at the end of sentences.", label:"Model answer to Your turn 3"},
       "Keep your two biggest risks in mind as you work through the unit. They tell you which lessons to spend the most time on."
     ]},
     {h:"Common mistakes", body:[
@@ -355,7 +355,7 @@ ICA.addUnit({
       {t:"“th” and “d”, as in then and den", why:"Few common words depend on this difference."},
       {t:"Two slightly different versions of the “o” in “hello”", why:"Small vowel color differences in one word rarely change the word."},
       {t:"A tapped “r” and a rolled “r”", why:"Both are heard as “r”, so no word changes."}]},
-    {id:"a1u4-l2-x5", after:5, type:"spot", q:"Tap the words in this voice message that a listener is most likely to lose or get wrong if the speaker rushes.", ask:"most at risk", parts:["Hi, it’s ",{t:"Mei",flag:true,why:"A name the listener may not know needs time."},". The ",{t:"meeting",flag:false,why:"A common word that context makes easy."}," is now on ",{t:"the fourteenth",flag:true,why:"Teen and -ty numbers are easy to confuse when rushed."},", in ",{t:"room",flag:false,why:"Common word; the number after it matters more."}," ",{t:"B12",flag:true,why:"A letter and a number: easy to mishear."},". ",{t:"Thanks",flag:false,why:"Easy to guess from context."},"!"]},
+    {id:"a1u4-l2-x5", after:5, type:"spot", q:"Tap the words in this voice message that a listener is most likely to lose or get wrong if the speaker rushes.", ask:"most at risk", parts:["Hi, it’s ",{t:"Mei",flag:true,why:"A name the listener may not know needs time."},". The ",{t:"meeting",flag:false,why:"It is a common word that context makes easy."}," is now on ",{t:"the fourteenth",flag:true,why:"Teen and -ty numbers are easy to confuse when rushed."},", in ",{t:"room",flag:false,why:"It is a common word, and the number after it matters more."}," ",{t:"B12",flag:true,why:"A letter and a number together are easy to mishear."},". ",{t:"Thanks",flag:false,why:"It is easy to guess from context."},"!"]},
     {id:"a1u4-l2-x6", after:7, type:"mcq", q:"In the clinic message, “cards” was written down as “card”. Which reason from the table fits best?", options:[
       {t:"The voice faded at the end of the sentence", why:"Fading loses whole words. Here the word was heard, but its ending was lost."},
       {t:"The final “-s” was dropped", ok:true, why:"The listener heard the word without its plural ending."},
@@ -452,12 +452,12 @@ ICA.addUnit({
     {h:"Your turn 3: endings in your starting take", body:[
       {h:"Your turn 3"},
       "Open your starting recording from lesson 1 with the link below and play it under “Your takes”. Don’t record a new take. Listen for these words only, and write **kept**, **dropped** or **vowel added** next to each:",
-      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]},
+      {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city at 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]},
       {ex:"months · repairs · thanked · volunteers · moved · books · goals · degrees", label:"Endings to check"},
       "Then choose the two words that were hardest and add them to your back-chaining practice. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"months: dropped (I said “mons”) · repairs: kept · thanked: dropped (“thank the volunteers”) · volunteers: kept · moved: kept · books: kept · goals: vowel added (“goal-zu”) · degrees: kept. Practice: thanked, goals.", label:"Model notes on Your turn 3"},
+      {ex:"months: dropped (I said “mons”) · repairs: kept · thanked: dropped (“thank the volunteers”) · volunteers: kept · moved: kept · books: kept · goals: vowel added (“goal-zu”) · degrees: kept. I will practice “thanked” and “goals”.", label:"Model notes on Your turn 3"},
       "“Thanked the” is a hard spot for many speakers, because the t of “thanked” and the th of “the” meet. Try “thank-t-the”, slowly, then faster. In lesson 11 you will read the news brief again and check these words."
     ]},
     {h:"Common mistakes", body:[
@@ -507,8 +507,8 @@ ICA.addUnit({
       {t:"Adding a short vowel after the g, as in “bag-u”", why:"That adds a syllable and makes the word harder to recognize."},
       {t:"Saying the word faster", why:"A faster word shortens the vowel and makes it sound more like “back”."}]},
     {id:"a1u4-l3-x8", after:11, type:"sort", q:"Keep the ending, or is dropping it usually fine?", buckets:["Keep it: it carries the meaning","Dropping is usually fine"], items:[
-      {t:"The “-s” in “six months”", b:0, why:"A grammar ending: keep it even though “six” already shows the number."},
-      {t:"The “-ed” in “Yesterday I asked”", b:0, why:"A grammar ending: keep it even when “yesterday” already shows the past. Many sentences have no time word."},
+      {t:"The “-s” in “six months”", b:0, why:"It is a grammar ending, so keep it even though “six” already shows the number."},
+      {t:"The “-ed” in “Yesterday I asked”", b:0, why:"It is a grammar ending, so keep it even when “yesterday” already shows the past. Many sentences have no time word."},
       {t:"The “t” in “last night”", b:1, why:"“Las night” is a normal fast-speech form; the meaning is clear."},
       {t:"The “t” in “I can’t come”", b:0, why:"Without it, “can’t” can sound like “can”."},
       {t:"The “t” in “most people”", b:1, why:"First-language speakers often drop it; the meaning stays clear."}]}
@@ -559,8 +559,8 @@ ICA.addUnit({
       "Here is a sentence from a phone call to a dentist. The stressed syllables are in capitals (the marks are on the last card of lesson 1). The vowels in those syllables are full; the rest are light.",
       {ex:"I’d LIKE to CAN-cel my ap-POINT-ment on TUES-day.", label:"A sentence with its stressed syllables marked", mono:true},
       {list:[
-        "**LIKE, CAN, POINT, TUES:** full vowels, jaw open, a little longer.",
-        "**to, -cel, my, ap-, -ment, on, -day:** quick and light."
+        "**LIKE, CAN, POINT, TUES** have full vowels. Open the jaw and make them a little longer.",
+        "**to, -cel, my, ap-, -ment, on, -day** are quick and light."
       ]},
       "Said this way, the sentence is easy to follow even at a normal, fast pace. If every vowel is equally weak, the listener has nothing to hold on to. If every vowel is equally strong, the rhythm becomes robotic and the important words don’t stand out."
     ]},
@@ -577,7 +577,7 @@ ICA.addUnit({
     {h:"Your turn 2: a vowel length drill", body:[
       "Now practice the long and short pairs out loud.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l4-s1", t:"Your turn 2: long and short vowels", prompt:"Say each pair twice, short word first, holding the long vowel and letting your jaw and lips move. Then say the two sentences twice, at a natural speed. It takes about 30 to 40 seconds.", seconds:40, text:"**Short, then long (hold the long one):**\n\nsit, seat · live, leave · fill, feel · full, fool\n\n**Then the sentences (CAPITALS = stressed syllable):**\n\nPlease SIT in this SEAT.\n\nDo you LIVE here, or are you LEAV-ing?", rubric:["The long vowel in each pair was clearly longer than the short one","The short vowels were quick and relaxed","My jaw and lips moved more than in my normal speech","“sit” and “seat” sounded like two different words","The sentences sounded natural, not stretched"], model:"Please SIT in this SEAT. Do you LIVE here, or are you LEAV-ing?"},
+      {lab:"speak", task:"a1u4-l4-s1", t:"Your turn 2: long and short vowels", prompt:"Say each pair twice, short word first, holding the long vowel and letting your jaw and lips move. Then say the two sentences twice, at a natural speed.", seconds:40, text:"**Short, then long (hold the long one):**\n\nsit, seat · live, leave · fill, feel · full, fool\n\n**Then the sentences (CAPITALS mark the stressed syllable):**\n\nPlease SIT in this SEAT.\n\nDo you LIVE here, or are you LEAV-ing?", rubric:["The long vowel in each pair was clearly longer than the short one","The short vowels were quick and relaxed","My jaw and lips moved more than in my normal speech","“sit” and “seat” sounded like two different words","The sentences sounded natural, not stretched"], model:"Please SIT in this SEAT. Do you LIVE here, or are you LEAV-ing?"},
       "Play it back. A model description and a self-test are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -586,10 +586,10 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: your own sentence", body:[
       {h:"Your turn 3"},
-      "Write down one sentence you often say in English: at work, in a shop, on the phone. Mark the stressed syllables in capitals, like the dentist example. Then say it twice: once with the stressed vowels full and open, once quickly with everything light. Note which version felt clearer. A model is in the next part."
+      "Write down one sentence you often say in English: at work, in a store, on the phone. Mark the stressed syllables in capitals, like the dentist example. Then say it twice: once with the stressed vowels full and open, once quickly with everything light. Note which version felt clearer. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Sentence: “Could you SEND me the re-PORT by FRI-day?”\nFull stressed vowels: the listener hears SEND, PORT, FRI, and can work out the rest.\nAll light: “couldyasendmethereportbyfriday”, which sounded rushed and mumbled.", label:"Model answer to Your turn 3"},
+      {ex:"Sentence: “Could you SEND me the re-PORT by FRI-day?”\nWith full stressed vowels, the listener hears SEND, PORT and FRI, and can work out the rest.\nWith everything light, it came out as “couldyasendmethereportbyfriday”, which sounded rushed and mumbled.", label:"Model answer to Your turn 3"},
       "Most sentences have three to five stressed syllables. If you marked every word, try again: small words like the, to, my, and, of and by are usually light."
     ]},
     {h:"Common mistakes", body:[
@@ -607,28 +607,28 @@ ICA.addUnit({
       {t:"Both are equally full", why:"English usually makes the unstressed vowel weak."},
       {t:"Neither: it is a short word", why:"Two-syllable words have one stressed syllable with a full vowel."}]},
     {id:"a1u4-l4-x2", after:0, type:"match", q:"Match each word to its stress pattern.", pairs:[
-      ["photograph","PHO-to-graph","Stress on the first syllable."],
+      ["photograph","PHO-to-graph","The stress is on the first syllable."],
       ["photographer","pho-TOG-ra-pher","The stress moves to the second syllable."],
       ["about","a-BOUT","The first syllable is a weak schwa."],
-      ["computer","com-PU-ter","Stress on the middle syllable."]]},
+      ["computer","com-PU-ter","The stress is on the middle syllable."]]},
     {id:"a1u4-l4-x3", after:1, type:"mcq", q:"Kwame’s colleagues often say he mumbles. Which change is most likely to help?", options:[
       {t:"Speaking more loudly", why:"Loudness makes mumbling louder, not clearer."},
       {t:"Letting his jaw drop more on stressed vowels", ok:true, why:"Most mumbling is on vowels; opening the jaw on stressed syllables makes them distinct."},
       {t:"Saying every word slowly and separately", why:"That changes the rhythm without fixing the blurred vowels."},
       {t:"Using longer words", why:"Word choice doesn’t fix how vowels are formed."}]},
     {id:"a1u4-l4-x4", after:2, type:"sort", q:"Short vowel or long vowel?", buckets:["Short","Long"], items:[
-      {t:"sit", b:0, why:"Quick and relaxed."},
-      {t:"seat", b:1, why:"Held longer."},
-      {t:"leave", b:1, why:"The long partner of “live”."},
-      {t:"full", b:0, why:"The short partner of “fool”."},
-      {t:"pool", b:1, why:"The long partner of “pull”."},
-      {t:"fill", b:0, why:"The short partner of “feel”."}]},
+      {t:"sit", b:0, why:"Its vowel is quick and relaxed."},
+      {t:"seat", b:1, why:"Its vowel is held longer."},
+      {t:"leave", b:1, why:"It is the long partner of “live”."},
+      {t:"full", b:0, why:"It is the short partner of “fool”."},
+      {t:"pool", b:1, why:"It is the long partner of “pull”."},
+      {t:"fill", b:0, why:"It is the short partner of “feel”."}]},
     {id:"a1u4-l4-x5", after:2, type:"mcq", q:"A hotel guest asks “Do you leave here?” but means “Do you live here?” What caused the confusion?", options:[
       {t:"The final consonant was dropped", why:"The v is there in both. The difference is the vowel."},
       {t:"The wrong syllable was stressed", why:"Both words have one syllable."},
       {t:"The guest’s voice faded at the end", why:"The words were heard; one was the wrong word."},
       {t:"A short vowel was said long", ok:true, why:"“Live” has a short vowel; holding it long makes it sound like “leave”."}]},
-    {id:"a1u4-l4-x6", after:3, type:"spot", q:"Tap the syllables that should have full vowels in this sentence.", ask:"full vowels", parts:["I’d ",{t:"like",flag:true,why:"A stressed content word."}," ",{t:"to",flag:false,why:"A small word, usually light."}," ",{t:"can",flag:true,why:"The stressed syllable of CAN-cel."},"cel ",{t:"my",flag:false,why:"Usually light."}," ap",{t:"point",flag:true,why:"The stressed syllable of ap-POINT-ment."},"ment ",{t:"on",flag:false,why:"Usually light."}," ",{t:"Tues",flag:true,why:"The stressed syllable of TUES-day."},"day."]},
+    {id:"a1u4-l4-x6", after:3, type:"spot", q:"Tap the syllables that should have full vowels in this sentence.", ask:"full vowels", parts:["I’d ",{t:"like",flag:true,why:"It is a content word, and it is stressed."}," ",{t:"to",flag:false,why:"It is a small word, so it is usually light."}," ",{t:"can",flag:true,why:"It is the stressed syllable of CAN-cel."},"cel ",{t:"my",flag:false,why:"It is a small word, so it is usually light."}," ap",{t:"point",flag:true,why:"It is the stressed syllable of ap-POINT-ment."},"ment ",{t:"on",flag:false,why:"It is a small word, so it is usually light."}," ",{t:"Tues",flag:true,why:"It is the stressed syllable of TUES-day."},"day."]},
     {id:"a1u4-l4-x7", after:9, type:"mcq", q:"Which description fits clear vowels in English?", options:[
       {t:"All vowels said fully and equally", why:"That sounds robotic and hides the important words."},
       {t:"Full, open stressed vowels and light unstressed ones", ok:true, why:"This is the pattern listeners expect, and it helps them find words."},
@@ -662,7 +662,7 @@ ICA.addUnit({
       "[[hew-word-stress|Word stress]] means that one syllable in a word is stronger than the others: com-PU-ter, PROB-lem. In English, the stressed syllable is longer, often a little louder, often on a different pitch, and it has a full vowel (lesson 4).",
       "Field (2005) played two-syllable words to listeners with the stress in the normal place and with the stress moved. Moving the stress made words harder to understand, for listeners with English as a first language and as a second language. Moving it to the right (toward the end of the word) did more harm. When the vowels stayed full, the effect was smaller.",
       {h:"Researchers don’t all agree"},
-      "Jennifer Jenkins studied conversations between speakers who all used English as an additional language. She did **not** put word stress on her list of the most important features, because in her data it caused fewer problems than some sounds. Field’s study and later ones found it matters. A practical answer: when you are not sure who will listen, the dictionary stress is the safest choice."
+      "Jennifer Jenkins studied conversations between speakers who all used English as an additional language. She did **not** put word stress on her list of the most important features, because in her data it caused fewer problems than some sounds. Field’s study and later ones found it matters. In practice, when you are not sure who will listen, the dictionary stress is the safest choice."
     ]},
     {h:"Finding the stress", body:[
       "The fastest way is a dictionary. Most dictionaries mark stress with a small high mark ˈ before the stressed syllable, and many online dictionaries have a sound button. The How English Works track explains how to read these entries in {{reading-pronunciation-entries|Reading dictionary pronunciation entries}}.",
@@ -709,7 +709,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: stress pairs out loud", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l5-s1", t:"Your turn 2: stress pairs", prompt:"Say the two sentences twice each, making the verb and the noun sound different. Then count the number pairs slowly, stressing and holding -TEEN and keeping -ty short. It takes about 30 to 40 seconds.", seconds:40, text:"**CAPITALS = stressed syllable**\n\nI want to re-CORD a new REC-ord.\n\nShe’ll pre-SENT the PRES-ent to-MOR-row.\n\nthir-TEEN, THIR-ty · four-TEEN, FOR-ty · fif-TEEN, FIF-ty · six-TEEN, SIX-ty", rubric:["The verb and the noun in each sentence sounded different","The stressed syllables were longer than the others","In the teen numbers, -TEEN was stressed and held","In the -ty numbers, the first syllable was stressed and the end was short"], model:"I want to re-CORD a new REC-ord. Thir-TEEN, THIR-ty; four-TEEN, FOR-ty."},
+      {lab:"speak", task:"a1u4-l5-s1", t:"Your turn 2: stress pairs", prompt:"Say the two sentences twice each, making the verb and the noun sound different. Then count the number pairs slowly, stressing and holding -TEEN and keeping -ty short.", seconds:40, text:"**CAPITALS mark the stressed syllable.**\n\nI want to re-CORD a new REC-ord.\n\nShe’ll pre-SENT the PRES-ent to-MOR-row.\n\nthir-TEEN, THIR-ty · four-TEEN, FOR-ty · fif-TEEN, FIF-ty · six-TEEN, SIX-ty", rubric:["The verb and the noun in each sentence sounded different","The stressed syllables were longer than the others","In the teen numbers, -TEEN was stressed and held","In the -ty numbers, the first syllable was stressed and the end was short"], model:"I want to re-CORD a new REC-ord. Thir-TEEN, THIR-ty; four-TEEN, FOR-ty."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -721,11 +721,11 @@ ICA.addUnit({
       "Write down five longer words you use often in English: from your job, your studies, your hobby or your city. Look up the stress of each one in a dictionary and write it in capitals. Mark any word where the dictionary stress is different from how you usually say it. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"IN-ven-to-ry (I said in-VEN-to-ry: different!)\nde-LIV-er-y\nCUS-tom-er\nre-CEIPT\nPHAR-ma-cy", label:"Model answer to Your turn 3 (a store clerk’s list)"},
+      {ex:"IN-ven-to-ry (I said in-VEN-to-ry, so this one is different!)\nde-LIV-er-y\nCUS-tom-er\nre-CEIPT\nPHAR-ma-cy", label:"Model answer to Your turn 3 (a store clerk’s list)"},
       "Words you marked as different are the best ones to practice. Hum the pattern, tap it, then use the word in a real sentence this week."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Stressing a familiar-looking word the way your first language does","Check the dictionary for English stress"],["Making stress only louder","Make it longer and the vowel full"],["Stressing every syllable equally","One main stress per word; the rest light"],["Treating teen and -ty numbers as the same","Stress and hold -TEEN; keep -ty short"]]}
+      {table:[["Mistake","Better"],["Stressing a familiar-looking word the way your first language does","Check the dictionary for English stress"],["Making stress only louder","Make it longer and the vowel full"],["Stressing every syllable equally","Use one main stress per word, and keep the rest light"],["Treating teen and -ty numbers as the same","Stress and hold -TEEN; keep -ty short"]]}
     ]},
     {h:"Key words", body:[
       {terms:["hew-word-stress","primary-stress","stress-mark","stress-pair","teen-ty-pair"]}
@@ -736,17 +736,17 @@ ICA.addUnit({
       {t:"It only confused listeners who spoke English as a second language", why:"It made words harder for first-language and second-language listeners."},
       {t:"It had no effect when the rest of the word was correct", why:"Moved stress lowered intelligibility even with the same sounds."},
       {t:"It confused only very young listeners", why:"The study did not find an effect limited to young listeners."},
-      {t:"Moving it toward the end of the word did more harm", ok:true, why:"Rightward shifts hurt more than leftward ones, for both groups of listeners."}]},
+      {t:"Moving it toward the end of the word did more harm", ok:true, why:"Moving the stress toward the end hurt more than moving it toward the start, for both groups of listeners."}]},
     {id:"a1u4-l5-x2", after:1, type:"mcq", q:"A dictionary shows “develop /dɪˈveləp/”. Where is the stress?", options:[
       {t:"On the first syllable: DE-ve-lop", why:"The mark ˈ comes before the stressed syllable, and here it is before “vel”."},
       {t:"On the second syllable: de-VEL-op", ok:true, why:"The stress mark is right before “vel”."},
       {t:"On the last syllable: de-ve-LOP", why:"There is no mark before “lop”."},
       {t:"The word has no stress", why:"Every English word of two or more syllables has a main stress."}]},
     {id:"a1u4-l5-x3", after:3, type:"match", q:"Match each sentence to the correct stress on the bold word.", pairs:[
-      ["They **record** every call.","re-CORD","A verb: stress on the second syllable."],
-      ["She broke the world **record**.","REC-ord","A noun: stress on the first syllable."],
-      ["I got a **present** from Joon-ho.","PRES-ent","A noun."],
-      ["We **present** the plan on Monday.","pre-SENT","A verb."]]},
+      ["They **record** every call.","re-CORD","It is a verb here, so the stress is on the second syllable."],
+      ["She broke the world **record**.","REC-ord","It is a noun here, so the stress is on the first syllable."],
+      ["I got a **present** from Joon-ho.","PRES-ent","It is a noun here, so the stress comes first."],
+      ["We **present** the plan on Monday.","pre-SENT","It is a verb here, so the stress comes second."]]},
     {id:"a1u4-l5-x4", after:3, type:"mcq", q:"Amara needs to say “The bus leaves at 3:15.” How should she say “fifteen” so it is not heard as “fifty”?", options:[
       {t:"Stress FIF and keep the end short", why:"That is how you say “fifty”."},
       {t:"Stress -TEEN and hold the final n", ok:true, why:"Clear stress on -TEEN and a held “n” separate it from “fifty”."},
@@ -759,10 +759,10 @@ ICA.addUnit({
       {t:"Making the stressed syllable longer", b:0, why:"Length is a strong signal for listeners."},
       {t:"Guessing stress from your first language", b:1, why:"Familiar-looking words often have different stress in English."}]},
     {id:"a1u4-l5-x6", after:6, type:"mcq", q:"Which word has the hum pattern DA-da-da (stress on the first of three syllables)?", options:[
-      {t:"important", why:"im-POR-tant: stress in the middle (da-DA-da)."},
-      {t:"family", ok:true, why:"FAM-i-ly: stress on the first syllable."},
-      {t:"tomorrow", why:"to-MOR-row: stress in the middle."},
-      {t:"develop", why:"de-VEL-op: stress in the middle."}]},
+      {t:"important", why:"Im-POR-tant has the stress in the middle (da-DA-da)."},
+      {t:"family", ok:true, why:"FAM-i-ly has the stress on the first syllable."},
+      {t:"tomorrow", why:"To-MOR-row has the stress in the middle."},
+      {t:"develop", why:"De-VEL-op has the stress in the middle."}]},
     {id:"a1u4-l5-x7", after:2, type:"mcq", q:"Rafael says “en-er-GY” in English because it sounds like Spanish “energía”. What is the best way to fix it?", options:[
       {t:"Check the dictionary, then hum and tap the English pattern", ok:true, why:"The dictionary gives EN-er-gy; humming and tapping train the new pattern."},
       {t:"Avoid the word and use “power” instead", why:"Avoiding the word doesn’t build the skill, and “power” has a different meaning."},
@@ -832,7 +832,7 @@ ICA.addUnit({
       {tip:"When you correct or update information (a new time, a new room, a different price), put the focus on the part that changed."}
     ]},
     {h:"Marking a script", body:[
-      "Before you read something aloud, [[script-marking|mark the script]] with the marks from lesson 1. Put a slash / at each break. Write the stressed syllable of each focus word in capitals, one per group. It takes two minutes and changes how the reading sounds. (Lesson 8 adds the arrows, and lesson 11 adds bold.)",
+      "Before you read something aloud, [[script-marking|mark the script]] with the marks from lesson 1. Put a slash / at each break. Write the stressed syllable of each focus word in capitals, one per group. It is quick to do, and it changes how the reading sounds. (Lesson 8 adds the arrows, and lesson 11 adds bold.)",
       {ex:"Good MORN-ing, everyone. / The fire DRILL / is at eleven THIR-ty today. / When the alarm SOUNDS, / leave by the nearest EX-it / and meet in the PARK-ing lot. / Please don’t use the EL-e-va-tors.", label:"Worked example: a marked announcement"},
       "Notice that “eleven THIR-ty” keeps the number together, and every group has exactly one syllable in capitals. Some groups are short. That is fine: short groups are easy to follow."
     ]},
@@ -849,7 +849,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: read the announcement", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l6-s1", t:"Your turn 2: the train announcement", prompt:"Read the train announcement aloud twice, as if over a station speaker. Follow the marks above the Record button (or your own). Make one word per group strong and keep small words light. Don’t break inside “platform nine” or “platform five”.", seconds:60, text:"**The model marking from the lesson** (or follow your own):\n\nAt-TEN-tion, please. / The train to LAKE-side / is now leaving from platform NINE, / not platform FIVE. / Passengers for Lakeside should go to platform nine NOW. / We are SOR-ry for the change.\n\n**Marks:** CAPITALS = stressed syllable · / = break · ↗ ↘ = rise, fall · **bold** = keep this ending, or say this detail fully", rubric:["I paused or reset my pitch at each break","Each group had one clearly stronger word","“NINE” and “FIVE” stood out as a contrast","Small words like the, to and for were light","No break split “platform nine” or “platform five”"], model:"The train to LAKE-side / is now leaving from platform NINE, / not platform FIVE."},
+      {lab:"speak", task:"a1u4-l6-s1", t:"Your turn 2: the train announcement", prompt:"Read the train announcement aloud twice, as if over a station speaker. Follow the marks above the Record button (or your own). Make one word per group strong and keep small words light. Don’t break inside “platform nine” or “platform five”.", seconds:60, text:"**The model marking from the lesson** (or follow your own):\n\nAt-TEN-tion, please. / The train to LAKE-side / is now leaving from platform NINE, / not platform FIVE. / Passengers for Lakeside should go to platform nine NOW. / We are SOR-ry for the change.\n\n**Marks:** CAPITALS show a stressed syllable, / shows a break, ↗ and ↘ show a rise and a fall, and **bold** means “keep this ending, or say this detail fully”.", rubric:["I paused or reset my pitch at each break","Each group had one clearly stronger word","“NINE” and “FIVE” stood out as a contrast","Small words like the, to and for were light","No break split “platform nine” or “platform five”"], model:"The train to LAKE-side / is now leaving from platform NINE, / not platform FIVE."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -872,7 +872,7 @@ ICA.addUnit({
       "Say each answer out loud. Notice how the same sentence (1 and 2) changes its message when the focus moves."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["No breaks: one long stream","Break at the edges of meaning: clauses, long subjects, lists, numbers"],["Breaks in the middle of a number","Keep each number inside one group; give names a pause before and after"],["Stressing every word","One focus word per group"],["Focus always on the last word, even in a correction","Put the focus on what is new or different"]]}
+      {table:[["Mistake","Better"],["No breaks, so it is one long stream","Break at the edges of meaning: clauses, long subjects, lists, numbers"],["Breaks in the middle of a number","Keep each number inside one group; give names a pause before and after"],["Stressing every word","One focus word per group"],["Focus always on the last word, even in a correction","Put the focus on what is new or different"]]}
     ]},
     {h:"Key words", body:[
       {terms:["thought-group","nucleus","content-word","function-word","contrastive-stress","script-marking"]},
@@ -886,13 +886,13 @@ ICA.addUnit({
       {t:"The new parking rules start / on the first of / June.", why:"This splits the date in two."},
       {t:"The / new / parking / rules / start / on / the / first / of / June.", why:"A break after every word removes the groups altogether."}]},
     {id:"a1u4-l6-x2", after:1, type:"sort", q:"Is each break a good place, or does it split something that belongs together?", buckets:["Good break","Splits a unit"], items:[
-      {t:"Before you leave / please lock the door", b:0, why:"A break between two parts of the sentence."},
+      {t:"Before you leave / please lock the door", b:0, why:"The break comes between two parts of the sentence."},
       {t:"The meeting starts at nine / thirty", b:1, why:"It splits a time; “nine thirty” belongs in one group."},
-      {t:"The meeting with the new suppliers / is on Thursday", b:0, why:"A break after a long subject."},
+      {t:"The meeting with the new suppliers / is on Thursday", b:0, why:"The break comes after a long subject."},
       {t:"Please give it to the / manager", b:1, why:"It splits “the” from its noun."},
       {t:"We need milk, / eggs, / and bread", b:0, why:"Breaks between list items help."},
       {t:"Can you send / it to me?", b:1, why:"It splits a verb from its short object."}]},
-    {id:"a1u4-l6-x3", after:2, type:"spot", q:"In this thought group, tap the word that is most likely the focus word when everything is new.", ask:"the focus word", parts:[{t:"Please",flag:false,why:"A polite word, usually light."}," ",{t:"bring",flag:false,why:"A content word, but not the last one."}," ",{t:"your",flag:false,why:"A function word, usually light."}," ",{t:"passport",flag:true,why:"The last content word in the group carries the focus by default."}]},
+    {id:"a1u4-l6-x3", after:2, type:"spot", q:"In this thought group, tap the word that is most likely the focus word when everything is new.", ask:"the focus word", parts:[{t:"Please",flag:false,why:"It is a polite word, so it is usually light."}," ",{t:"bring",flag:false,why:"It is a content word, but not the last one."}," ",{t:"your",flag:false,why:"It is a function word, so it is usually light."}," ",{t:"passport",flag:true,why:"The last content word in the group carries the focus by default."}]},
     {id:"a1u4-l6-x4", after:3, type:"mcq", q:"Someone asks: “Is the party at Leila’s house on Friday?” It’s at Leila’s house, but on Saturday. Where does the focus go in the answer “It’s at Leila’s house on Saturday”?", options:[
       {t:"On “Leila’s”", why:"Leila’s house is not new; it was in the question."},
       {t:"On “Saturday”", ok:true, why:"Saturday is the only new information, so it carries the focus."},
@@ -960,7 +960,7 @@ ICA.addUnit({
         "**New terms:** a word the listener may not know yet.",
         "**Hard conditions:** a noisy room, a weak phone line, a big hall, or listeners who are still getting used to your accent or to English."
       ]},
-      {key:"Relax where the listener can predict. Keep where the listener must catch it the first time."}
+      {key:"Relax the words that the listener can predict. Keep words full and separate where the listener must catch them the first time."}
     ]},
     {h:"Can and can’t", body:[
       "“Can” and “can’t” are one of the most common causes of misunderstanding in English, for first-language speakers too. The final t of “can’t” is often not released, so listeners use other signals:",
@@ -987,16 +987,16 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1.** Keep careful:",
       {list:[
-        "**“can’t”**: a negative; if lost, people go to the wrong room.",
-        "**“room 4C, on the fourth floor”**: a code and a number.",
-        "**“two thirty”**: a time.",
-        "**“Trellix”**: a new name nobody knows yet."
+        "**“can’t”** is a negative. If it is lost, people go to the wrong room.",
+        "**“room 4C, on the fourth floor”** is a code and a number.",
+        "**“two thirty”** is a time.",
+        "**“Trellix”** is a new name that nobody knows yet."
       ]},
-      "“Hey everyone, hope you had a good weekend”, “Quick update”, “See you there” can be relaxed: listeners expect them and can predict the words."
+      "“Hey everyone, hope you had a good weekend”, “Quick update” and “See you there” can be relaxed: listeners expect them and can predict the words."
     ]},
     {h:"Your turn 2: relaxed and careful", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l7-s1", t:"Your turn 2: relaxed and careful", prompt:"Say the team leader’s message aloud once. Relax the greeting and the closing. Switch to careful speech for “can’t”, “room 4C, on the fourth floor”, “two thirty” and “Trellix”.", seconds:45, text:"**The message, marked** (bold = careful speech):\n\nHey everyone, hope you had a good weekend.\n\nQuick up-DATE: / we CAN’T use the big meeting room this week. / We’re moving to **room 4C**, / on the FOURTH floor. / The client call is still at **two thirty**. / Oh, and the new tool is called / **Trellix**.\n\nSee you there!\n\n**Marks:** CAPITALS = stressed syllable · / = break · ↗ ↘ = rise, fall · **bold** = keep this ending, or say this detail fully", rubric:["The greeting and closing sounded relaxed and natural","“can’t” had a full vowel and stress","“4C” and “fourth floor” were separate and slower","“two thirty” was clear and not rushed","“Trellix” was slow enough for a new name"], model:"Quick up-DATE: / we CAN’T use the big meeting room this week. / We’re moving to room 4C, / on the FOURTH floor."},
+      {lab:"speak", task:"a1u4-l7-s1", t:"Your turn 2: relaxed and careful", prompt:"Say the team leader’s message aloud once. Relax the greeting and the closing. Switch to careful speech for “can’t”, “room 4C, on the fourth floor”, “two thirty” and “Trellix”.", seconds:45, text:"**The message, marked** (bold means careful speech):\n\nHey everyone, hope you had a good weekend.\n\nQuick up-DATE: / we CAN’T use the big meeting room this week. / We’re moving to **room 4C**, / on the FOURTH floor. / The client call is still at **two thirty**. / Oh, and the new tool is called / **Trellix**.\n\nSee you there!\n\n**Marks:** CAPITALS show a stressed syllable, / shows a break, ↗ and ↘ show a rise and a fall, and **bold** means “keep this ending, or say this detail fully”.", rubric:["The greeting and closing sounded relaxed and natural","“can’t” had a full vowel and stress","“4C” and “fourth floor” were separate and slower","“two thirty” was clear and not rushed","“Trellix” was slow enough for a new name"], model:"Quick up-DATE: / we CAN’T use the big meeting room this week. / We’re moving to room 4C, / on the FOURTH floor."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1018,7 +1018,7 @@ ICA.addUnit({
       "Each answer gives the listener a second chance: a repeat in other words, the digits, or the positive instruction first. In 3, saying what to do (“use the south exit”) is safer than only saying what not to do."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Saying every small word full and separate","Light function words, full content words"],["Relaxing key information too","Careful speech for names, numbers, negatives and new terms"],["Trusting the final t of “can’t”","Stress it with a full vowel, or confirm in other words"],["Using “gonna” and “wanna” in every situation","Match reduced forms to the situation and the listeners"]]}
+      {table:[["Mistake","Better"],["Saying every small word full and separate","Keep function words light and content words full"],["Relaxing key information too","Use careful speech for names, numbers, negatives and new terms"],["Trusting the final t of “can’t”","Stress it with a full vowel, or confirm in other words"],["Using “gonna” and “wanna” in every situation","Match reduced forms to the situation and the listeners"]]}
     ]},
     {h:"Key words", body:[
       {terms:["connected-speech","linking","hew-weak-form","elision","careful-speech","reduced-form"]}
@@ -1036,12 +1036,12 @@ ICA.addUnit({
       ["“nex week”","Elision","A sound disappears."],
       ["“tem boys” for “ten boys”","Assimilation","A sound changes to fit the next one."]]},
     {id:"a1u4-l7-x3", after:2, type:"sort", q:"Careful speech, or relaxed is fine?", buckets:["Careful","Relaxed is fine"], items:[
-      {t:"“How’s it going?” to a colleague", b:1, why:"A predictable greeting."},
+      {t:"“How’s it going?” to a colleague", b:1, why:"It is a predictable greeting."},
       {t:"Your new phone number on a call", b:0, why:"Numbers are key information."},
-      {t:"“Don’t press the red button”", b:0, why:"A negative; if lost, the meaning flips."},
+      {t:"“Don’t press the red button”", b:0, why:"It is a negative. If it is lost, the meaning flips."},
       {t:"“See you later!”", b:1, why:"Listeners expect and predict it."},
       {t:"A product name the customer hasn’t heard", b:0, why:"A new term can’t be predicted."},
-      {t:"“Thanks for coming”", b:1, why:"A common phrase."}]},
+      {t:"“Thanks for coming”", b:1, why:"It is a common phrase that listeners can predict."}]},
     {id:"a1u4-l7-x4", after:3, type:"mcq", q:"In US English, what helps a listener hear “I can’t go” and not “I can go”?", options:[
       {t:"A clear released t at the end of “can’t”", why:"The final t is often not released, so listeners can’t rely on it."},
       {t:"A higher pitch on “go”", why:"In “I can GO”, “go” is already stressed. The difference is in “can’t”."},
@@ -1052,14 +1052,14 @@ ICA.addUnit({
       {t:"Use full forms like “going to” for key points", ok:true, why:"Not every listener knows the reduced forms, and full forms are easier to catch in a formal setting."},
       {t:"Avoid all linking between words", why:"Some linking is natural and helps rhythm; the issue is key points, not all linking."},
       {t:"Speak with a different accent", why:"Clarity doesn’t require changing your accent."}]},
-    {id:"a1u4-l7-x6", after:7, type:"spot", q:"Tap the parts of this message that need careful speech.", ask:"careful speech", parts:[{t:"Hi there",flag:false,why:"A predictable greeting."},", ",{t:"just a reminder",flag:false,why:"Predictable framing."},": the dentist ",{t:"can’t",flag:true,why:"A negative that flips the meaning if lost."}," see you on Monday. ",{t:"The new time",flag:false,why:"Framing words; the time itself matters more."}," is ",{t:"Thursday at four fifteen",flag:true,why:"A day and time."},". ",{t:"Have a nice day",flag:false,why:"A predictable closing."},"!"]},
+    {id:"a1u4-l7-x6", after:7, type:"spot", q:"Tap the parts of this message that need careful speech.", ask:"careful speech", parts:[{t:"Hi there",flag:false,why:"It is a predictable greeting."},", ",{t:"just a reminder",flag:false,why:"These are predictable opening words."},": the dentist ",{t:"can’t",flag:true,why:"It is a negative, and the meaning flips if it is lost."}," see you on Monday. ",{t:"The new time",flag:false,why:"These words only introduce the time. The time itself matters more."}," is ",{t:"Thursday at four fifteen",flag:true,why:"It is a day and a time, so it is key information."},". ",{t:"Have a nice day",flag:false,why:"It is a predictable closing."},"!"]},
     {id:"a1u4-l7-x7", after:11, type:"mcq", q:"A pharmacist says, “Don’t take it with milk.” What is the safest way to make sure the message gets through on a noisy phone line?", options:[
       {t:"Say it once, quickly, so the line has less time to cut out", why:"Speed makes the negative easier to lose."},
       {t:"Add a positive instruction: “Take it with water, not milk.”", ok:true, why:"The positive instruction gives a second chance, so the meaning survives even if “don’t” is lost."},
       {t:"Shout “DON’T”, and say the rest quietly", why:"The key word “milk” is then hard to hear."},
       {t:"Use the reduced form “dontcha” to save time", why:"A reduced negative is easier to lose."}]}
    ],
-   apply:{intro:"Notice keep-and-relax in one real conversation this week. You can do this at any time and come back to the lesson later.",
+   apply:{intro:"In one real conversation this week, notice which words you keep careful and which you relax. You can do this at any time and come back to the lesson later.",
     tasks:[
      {t:"Two styles in one conversation", how:[
        "Choose a real call or conversation where you need to give a detail: a booking, a delivery, a meeting change.",
@@ -1122,9 +1122,9 @@ ICA.addUnit({
       {ex:"Good morning, everyone ↘. You’ll each get a vest ↗, a radio ↗, and a map ↘. If a runner looks unwell ↗, call the medical team on channel two ↘. Any questions ↗? … Do you want the north gate ↗ or the south gate ↘? OK, north gate ↘. Thank you ↘.", label:"A briefing with clear endings"},
       {list:[
         "The list ends with a fall on “map”, so nobody waits for a fourth item.",
-        "“If a runner looks unwell ↗” rises: more is coming.",
-        "“Any questions ↗?” rises: an open invitation.",
-        "“north gate ↗ or the south gate ↘?” rises on the first option and falls on the last: choose one."
+        "“If a runner looks unwell ↗” rises, because more is coming.",
+        "“Any questions ↗?” rises, because it is an open invitation.",
+        "“north gate ↗ or the south gate ↘?” rises on the first option and falls on the last, which means “choose one”."
       ]}
     ]},
     {h:"Your turn 1: mark the arrows", body:[
@@ -1154,7 +1154,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: say the patterns", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l8-s1", t:"Your turn 2: questions, lists and endings", prompt:"Say the six lines aloud, following the arrows shown above the Record button, with falls that keep their volume. Then say the tea or coffee question twice: once as “choose one” (down at the end) and once as “any drink?” (up at the end). It takes about 30 to 40 seconds.", seconds:40, text:"1. Where’s the nearest pharmacy ↘?\n\n2. Is this seat free ↗?\n\n3. We need eggs ↗, flour ↗, and milk ↘.\n\n4. Do you want the window seat ↗ or the aisle seat ↘?\n\n5. The museum is closed on Mondays ↘.\n\n6. When you finish the form ↗, give it to the nurse ↘.\n\n**Twice:** Would you like tea ↗ or coffee ↘? · Would you like tea or coffee ↗?\n\n**Marks:** ↗ = rise · ↘ = fall (keep the volume up)", rubric:["Statements ended with a clear fall, without fading in volume","The list rose on eggs and flour and fell on milk","The window-or-aisle question fell on the last option","Line 6 rose in the middle and fell at the end","My two versions of the tea or coffee question sounded different"], model:"Do you want the window seat ↗ or the aisle seat ↘?"},
+      {lab:"speak", task:"a1u4-l8-s1", t:"Your turn 2: questions, lists and endings", prompt:"Say the six lines aloud, following the arrows shown above the Record button, with falls that keep their volume. Then say the tea or coffee question twice: once as “choose one” (down at the end) and once as “any drink?” (up at the end).", seconds:40, text:"1. Where’s the nearest pharmacy ↘?\n\n2. Is this seat free ↗?\n\n3. We need eggs ↗, flour ↗, and milk ↘.\n\n4. Do you want the window seat ↗ or the aisle seat ↘?\n\n5. The museum is closed on Mondays ↘.\n\n6. When you finish the form ↗, give it to the nurse ↘.\n\n**Twice:** Would you like tea ↗ or coffee ↘? · Would you like tea or coffee ↗?\n\n**Marks:** ↗ means a rise, and ↘ means a fall (keep the volume up).", rubric:["Statements ended with a clear fall, without fading in volume","The list rose on eggs and flour and fell on milk","The window-or-aisle question fell on the last option","Line 6 rose in the middle and fell at the end","My two versions of the tea or coffee question sounded different"], model:"Do you want the window seat ↗ or the aisle seat ↘?"},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1185,23 +1185,23 @@ ICA.addUnit({
       {t:"A list is coming", why:"Items in a list usually rise until the last one."},
       {t:"The speaker is angry", why:"A fall is a normal ending, not a sign of anger."}]},
     {id:"a1u4-l8-x2", after:1, type:"mcq", q:"What is the difference between a fall and trailing off?", options:[
-      {t:"There is no difference", why:"One is about pitch, the other about volume."},
+      {t:"There is no difference", why:"One is about pitch, and the other is about volume."},
       {t:"A fall is quieter than trailing off", why:"A fall is about pitch; the volume should stay up."},
       {t:"A fall lowers pitch; trailing off lowers volume", ok:true, why:"Keep the volume up and let the pitch fall, so the last words are heard."},
       {t:"Trailing off is only used at the end of questions, never statements", why:"Trailing off can happen at the end of any sentence."}]},
     {id:"a1u4-l8-x3", after:3, type:"order", q:"Put the pitch movements of this closed list in order: “Bring a hat, sunscreen, and water.”", items:[
-      {t:"hat ↗", why:"The first item rises: more is coming."},
+      {t:"hat ↗", why:"The first item rises, because more is coming."},
       {t:"sunscreen ↗", why:"The second item rises too."},
-      {t:"water ↘", why:"The last item falls: the list is over."}]},
+      {t:"water ↘", why:"The last item falls, because the list is over."}]},
     {id:"a1u4-l8-x4", after:4, type:"mcq", q:"A receptionist asks, “Would you like a morning or an afternoon appointment?” and the guest answers “Yes.” What most likely happened?", options:[
       {t:"The receptionist’s pitch rose on “afternoon”", ok:true, why:"A rise at the end makes it sound like an open yes/no question, so “yes” seems like a fair answer."},
       {t:"The receptionist spoke too slowly", why:"Speed doesn’t change the type of question."},
-      {t:"The guest misheard “morning” because of noise in the waiting room", why:"The answer “yes” suggests a question type problem, not a mishearing."},
+      {t:"The guest misheard “morning” because of noise in the waiting room", why:"The answer “yes” suggests that the guest heard a different kind of question, not that a word was misheard."},
       {t:"The receptionist stressed “Would”", why:"Stress on “would” doesn’t make it a yes/no question; the pitch at the end does."}]},
     {id:"a1u4-l8-x5", after:2, type:"sort", q:"Which ending is most likely: a rise or a fall?", buckets:["Usually rises ↗","Usually falls ↘"], items:[
       {t:"“Is this the bus to the airport?”", b:0, why:"A yes/no question usually rises."},
       {t:"“What time does the bus leave?”", b:1, why:"A wh-question usually falls."},
-      {t:"“The bus leaves at noon.”", b:1, why:"A finished statement."},
+      {t:"“The bus leaves at noon.”", b:1, why:"It is a finished statement, so it usually falls."},
       {t:"“When you get off the bus…” (more to come)", b:0, why:"A rise shows the sentence isn’t finished."},
       {t:"“Please have your ticket ready.”", b:1, why:"An instruction usually falls."}]},
     {id:"a1u4-l8-x6", after:5, type:"mcq", q:"In Lucía’s briefing, why does “If a runner looks unwell” rise?", options:[
@@ -1218,7 +1218,7 @@ ICA.addUnit({
    apply:{intro:"Listen to and use endings in real life this week. You can do this at any time and come back to the lesson later.",
     tasks:[
      {t:"Endings in the wild", how:[
-       "Listen to one news reader, podcast host or colleague for two minutes. Notice where their pitch falls.",
+       "Listen to one news reader, podcast host or colleague for a while. Notice where their pitch falls.",
        "In one real situation, give a list (a shopping list, steps, items for a meeting) with a clear fall on the last item.",
        "Ask one choice question with a fall on the last option, and notice whether the answer is a choice."],
       write:"Who I listened to… where they fell… my list… my choice question and the answer…"}],
@@ -1240,7 +1240,7 @@ ICA.addUnit({
       {lead:"Clear articulation is partly a movement skill, like typing or playing an instrument."},
       "Your lips, tongue and jaw learn patterns through repetition. A drill takes one pattern (a cluster, a vowel pair, a stress pattern) and repeats it with full attention, so it becomes easier in real speech.",
       "Research on learning has found that spreading practice out usually works better than putting the same amount into one long session. A review of 63 studies (Donovan and Radosevich, 1999) found this for many kinds of skills, with a smaller effect for more complex tasks. There is less research on pronunciation drills in particular, but the advice is simple: **a few minutes on most days**, not one long session a week.",
-      {key:"Short, regular, correct. A few minutes of careful practice most days beats a long, fast, careless session."}
+      {key:"Keep practice short, regular and correct. A few minutes of careful practice most days beats a long, fast, careless session."}
     ]},
     {h:"A one-minute warm-up", body:[
       "Before drills, or before an important call or talk, wake up the articulators (Unit 3, lesson 1 named them: lips, tongue, jaw and the roof of the mouth). Do each step gently, for about ten seconds.",
@@ -1273,17 +1273,17 @@ ICA.addUnit({
       "[[shadow-practice|Shadowing]] helps too: play a model, then repeat it a moment later, copying its rhythm and stress. In the Speaking Lab, the drills below have short model lines. Where a model recording is available, play it before you record. Copy the rhythm and the clarity, not the accent."
     ]},
     {h:"Drill A: endings and clusters", body:[
-      "For lesson 3: final consonants and clusters. Back-chain any word that is hard (asks: s, ks, sks, asks).",
+      "This drill goes with lesson 3, on final consonants and clusters. Back-chain any word that is hard (asks: s, ks, sks, asks).",
       {ex:"Next month, Kurt asked for six desks.\nShe fixed the texts and helped the guests.\nThe cats’ tracks crossed the fields.", label:"Drill A lines"},
       {lab:"speak", task:"a1u4-l9-d1", t:"Drill A: endings and clusters", prompt:"Say each line on the speed ladder: three times slowly, then three times at normal speed. Keep every -ed and -s ending, with no extra vowel.", seconds:90, text:"Next month, Kurt asked for six desks.\n\nShe fixed the texts and helped the guests.\n\nThe cats’ tracks crossed the fields.", rubric:["I heard the -ed endings in asked, fixed and helped","I heard the -s endings in desks, texts, guests, tracks and fields","I didn’t add a vowel after any ending","At normal speed, the endings were still there"], model:"Next month, Kurt asked for six desks."}
     ]},
     {h:"Drill B: long and short vowels", body:[
-      "For lesson 4: vowel length. Hold the long vowels; keep the short ones quick.",
+      "This drill goes with lesson 4, on vowel length. Hold the long vowels; keep the short ones quick.",
       {ex:"Will Lee leave, or will Liv live here?\nFill the pool, then feel the full bucket.\nPlease sit in the seat by the window.", label:"Drill B lines"},
       {lab:"speak", task:"a1u4-l9-d2", t:"Drill B: long and short vowels", prompt:"Say each line on the speed ladder: three times slowly, then three times at normal speed. Hold the long vowels and keep the short ones quick, with your jaw and lips moving freely.", seconds:90, text:"Will Lee leave, or will Liv live here?\n\nFill the pool, then feel the full bucket.\n\nPlease sit in the seat by the window.", rubric:["Lee, leave, feel, pool and seat were clearly long","Liv, live, fill, full and sit were short and quick","My jaw and lips moved more than in normal speech","At normal speed, the lines still sounded like sentences"], model:"Will Lee leave, or will Liv live here?"}
     ]},
     {h:"Drill C: l and r, b and v", body:[
-      "For lesson 2: sound pairs with a high functional load. Skip this drill if these sounds are easy for you.",
+      "This drill goes with lesson 2, on sound pairs with a high functional load. Skip this drill if these sounds are easy for you.",
       {list:[
         "**l:** the tongue tip touches the ridge behind the top teeth.",
         "**r** (in American English and many other accents): the tongue tip does **not** touch; it curls back a little or bunches up, and the lips round slightly. If your r is a tap or a trill and listeners never mix up your l and r, you can keep it. This drill is for l and r that sound alike.",
@@ -1293,9 +1293,9 @@ ICA.addUnit({
       {lab:"speak", task:"a1u4-l9-d3", t:"Drill C: l and r, b and v", prompt:"Say each line on the speed ladder: three times slowly, then three times at normal speed. Touch for l, don’t touch for r, put your top teeth on your lip for v, and step down if the sounds start to merge.", seconds:90, text:"Red leather, yellow leather.\n\nLarry rarely reads the long list.\n\nVery busy vets visit Bev.", rubric:["My tongue touched for l and didn’t touch for r","“red” and “led” would sound different","My top teeth touched my lip for v in very, vets and visit","I stepped down a speed when a sound went wrong"], model:"Red leather, yellow leather. Very busy vets visit Bev."}
     ]},
     {h:"Drill D: stress and the jaw", body:[
-      "For lessons 4 and 5: stress patterns and an open jaw.",
+      "This drill goes with lessons 4 and 5, on stress patterns and an open jaw.",
       {ex:"PHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic.\ne-CON-o-my, e-co-NOM-ic, e-co-NOM-i-cal.\nUnique New York, unique New York, you know you need unique New York.", label:"Drill D lines (the last is a traditional tongue twister)"},
-      {lab:"speak", task:"a1u4-l9-d4", t:"Drill D: stress and the jaw", prompt:"Say each line on the speed ladder: three times slowly, then three times at normal speed. Tap the stressed syllable in the first two lines, and let your jaw and lips move freely in the last one.", seconds:90, text:"**CAPITALS = stressed syllable**\n\nPHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic.\n\ne-CON-o-my, e-co-NOM-ic, e-co-NOM-i-cal.\n\nUnique New York, unique New York, you know you need unique New York.", rubric:["The stress moved in the photograph words","The stress moved in economy, economic and economical","The stressed vowels were full and long","In “Unique New York”, my jaw and lips moved freely"], model:"PHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic."}
+      {lab:"speak", task:"a1u4-l9-d4", t:"Drill D: stress and the jaw", prompt:"Say each line on the speed ladder: three times slowly, then three times at normal speed. Tap the stressed syllable in the first two lines, and let your jaw and lips move freely in the last one.", seconds:90, text:"**CAPITALS mark the stressed syllable.**\n\nPHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic.\n\ne-CON-o-my, e-co-NOM-ic, e-co-NOM-i-cal.\n\nUnique New York, unique New York, you know you need unique New York.", rubric:["The stress moved in the photograph words","The stress moved in economy, economic and economical","The stressed vowels were full and long","In “Unique New York”, my jaw and lips moved freely"], model:"PHO-to-graph, pho-TOG-ra-pher, pho-to-GRAPH-ic."}
     ]},
     {h:"Your turn 1: plan your routine", body:[
       {h:"Your turn 1"},
@@ -1304,16 +1304,16 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"My risks: endings and teen/-ty numbers.\n1 Warm-up: lip trill, ta-da-na, ya-ya, pa-ta-ka.\n2 Drill A (endings) and my own number line: “Gate fourteen, not forty.”\n3 Twister: “Unique New York” (Drill D), for the jaw.\n4 Real sentence: “I finished the reports last month.”\nWhen: on the bus, Monday to Friday.", label:"Model answer to Your turn 1"},
+      {ex:"My risks are endings, and teen and -ty numbers.\n1 Warm-up: lip trill, ta-da-na, ya-ya, pa-ta-ka.\n2 Drill A (endings) and my own number line: “Gate fourteen, not forty.”\n3 Twister: “Unique New York” (Drill D), for the jaw.\n4 Real sentence: “I finished the reports last month.”\nI will do it on the bus, Monday to Friday.", label:"Model answer to Your turn 1"},
       "A routine works best when it is short, specific and tied to a time you already have, like a commute or making coffee."
     ]},
     {h:"Your turn 2: one line, three speeds", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l9-s1", textLabel:"Your card", t:"Your turn 2: the speed ladder", prompt:"Choose one line from your routine (or use the one below). Say it on the speed ladder: three times slowly, three times at normal speed, three times a little faster. If a sound goes wrong, step down and repeat.", seconds:90, text:"**If you have no line of your own:**\n\nShe fixed the texts and helped the guests.\n\n**The ladder:** 3 × slowly → 3 × normal → 3 × a little faster. Step down if a sound goes wrong.", rubric:["I said the line slowly and correctly first","Each step was a little faster than the one before","I stepped down when a sound went wrong","At normal speed, the target sound stayed correct"], model:"She fixed the texts and helped the guests."},
+      {lab:"speak", task:"a1u4-l9-s1", textLabel:"Your card", t:"Your turn 2: the speed ladder", prompt:"Choose one line from your routine (or use the one below). Say it on the speed ladder: three times slowly, three times at normal speed, three times a little faster. If a sound goes wrong, step down and repeat.", seconds:90, text:"**If you have no line of your own:**\n\nShe fixed the texts and helped the guests.\n\n**The ladder:** say it three times slowly, three times at normal speed, then three times a little faster. Step down if a sound goes wrong.", rubric:["I said the line slowly and correctly first","Each step was a little faster than the one before","I stepped down when a sound went wrong","At normal speed, the target sound stayed correct"], model:"She fixed the texts and helped the guests."},
       "Play it back and listen for the exact word where things went wrong. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Slow: all clean. Normal: “texts” became “tex” on the third try, so I stepped down, did it slowly twice, then normal again: clean. Quick: “helped the” became “help the”. That’s my weak spot: -ed before “the”.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"At slow speed, everything was clean. At normal speed, “texts” became “tex” on the third try, so I stepped down, said it slowly twice, and then it was clean at normal speed again. At quick speed, “helped the” became “help the”. That’s my weak spot: the -ed before “the”.", label:"Model: one learner’s notes on Your turn 2"},
       "Finding one specific weak spot is the goal. Don’t worry about the quick level. If you could keep the target sound at normal speed, the drill worked."
     ]},
     {h:"Your turn 3: an error log", body:[
@@ -1325,7 +1325,7 @@ ICA.addUnit({
       "After a week or two, read your log. Entries that keep coming back are your next drills. Entries that stopped appearing show progress."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Racing through tongue twisters","Slow and correct first; speed only while correct"],["One long session a week","Five minutes most days"],["Drilling sounds that are already easy","Choose drills that match your own risks"],["Copying a model’s accent","Copy the rhythm and clarity; keep your accent"]]}
+      {table:[["Mistake","Better"],["Racing through tongue twisters","Start slow and correct, and add speed only while it stays correct"],["One long session a week","A short routine on most days"],["Drilling sounds that are already easy","Choose drills that match your own risks"],["Copying a model’s accent","Copy the rhythm and clarity; keep your accent"]]}
     ]},
     {h:"Key words", body:[
       {terms:["speed-ladder","tongue-twister","shadow-practice","back-chaining","articulator"]}
@@ -1340,7 +1340,7 @@ ICA.addUnit({
     {id:"a1u4-l9-x2", after:2, type:"order", q:"Put the speed ladder in order.", items:[
       {t:"Say the line slowly, with every sound correct", why:"Accuracy comes first."},
       {t:"Say it at normal speaking speed", why:"Then bring it to a real-life pace."},
-      {t:"Say it a little faster than normal", why:"A stretch that makes normal speed feel easier."},
+      {t:"Say it a little faster than normal", why:"This stretch makes normal speed feel easier."},
       {t:"If a sound goes wrong, step down a level", why:"Go back to the speed where it is correct."}]},
     {id:"a1u4-l9-x3", after:3, type:"mcq", q:"Chidi stumbles every time on “yellow” in “Red leather, yellow leather”. What should he do?", options:[
       {t:"Step down to a slower speed until “yellow” is clean", ok:true, why:"The stumble shows the sound to slow down. Step down, then build back up."},
@@ -1382,7 +1382,7 @@ ICA.addUnit({
   /* ===================== LESSON 10 · Names, numbers, dates and spelling ===================== */
   {id:"a1u4-l10", title:"Names, numbers, dates and spelling", minutes:60,
    hook:{q:"A colleague in the United States writes a meeting date as 04/05. How will many colleagues in the UK, India or Australia read it?", options:["April 5","May 4","April 2005","May 2004"], answer:1,
-     reveal:"**May 4.** In the US, the month usually comes first (04/05 = April 5). In many other countries, the day comes first (04/05 = 4 May). The same problem happens in speech when people say dates as numbers. The safe habit is simple: say the month’s name. This lesson is about the details where messages most often break: names, numbers, dates, spellings and addresses."},
+     reveal:"**May 4.** In the US, the month usually comes first (04/05 means April 5). In many other countries, the day comes first (04/05 means 4 May). The same problem happens in speech when people say dates as numbers. The safe habit is simple: say the month’s name. This lesson is about the details where messages most often break: names, numbers, dates, spellings and addresses."},
    goals:[
      "Say names so that listeners can catch and remember them",
      "Group and confirm numbers, prices, dates and times",
@@ -1418,9 +1418,9 @@ ICA.addUnit({
     {h:"Dates and times", body:[
       {list:[
         "**Say the month’s name**, never “four five”. “May fourth” (common in the US) and “the fourth of May” (common elsewhere) are both clear.",
-        "**Keep the ordinal ending:** sixteen**th**, thirtie**th** (bold = the ending to keep). The “-th” is a final consonant (lesson 3), and it shows a date. The stress stays where it is in the number: six-TEENTH, THIR-ti-eth.",
-        "**Say a.m. or p.m.,** or use the 24-hour clock clearly: “sixteen hundred” or “four p.m.”.",
-        "**Name the time zone** on calls between cities: “three p.m. Nairobi time, which is eight a.m. in Toronto.”"
+        "**Keep the ordinal ending:** sixteen**th**, thirtie**th** (bold shows the ending to keep). The “-th” is a final consonant (lesson 3), and it shows a date. The stress stays where it is in the number: six-TEENTH, THIR-ti-eth.",
+        "**Say a.m. or p.m.,** or use the 24-hour clock clearly: “four p.m.” or “sixteen hundred”.",
+        "**Name the time zone** on calls between cities: “three p.m. Nairobi time, which is nine p.m. in Tokyo.”"
       ]},
       "Weekdays that sound alike, like Tuesday and Thursday, are worth a check too. Some people add the date: “Tuesday, the ninth.”"
     ]},
@@ -1439,7 +1439,7 @@ ICA.addUnit({
     {h:"Check-backs: let the listener repeat it", body:[
       "Unit 2 introduced the [[check-back]]: the listener repeats the key details, and the speaker confirms. When you give details, invite one. When you receive them, offer one.",
       {ex:"Giving: “Could you read that back to me, just to be sure?”\nReceiving: “Let me check: that’s five five five, oh one nine eight?”\nCorrecting: “Almost: oh one EIGHT nine.”", label:"Check-back phrases"},
-      "Notice the correction: the focus goes on the part that changed (lesson 6). A check-back takes five seconds and saves a missed appointment or a wrong delivery."
+      "Notice the correction: the focus goes on the part that changed (lesson 6). A check-back is quick, and it can save a missed appointment or a wrong delivery."
     ]},
     {h:"Worked example: a booking call", body:[
       "Arash books a room for a community event. Here is the end of the call.",
@@ -1481,7 +1481,7 @@ ICA.addUnit({
       "If you don’t remember every word yet, “as in” words are fine: “K as in kite, O as in orange”. The goal is a word for each letter that can’t be confused."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Saying a date as numbers: “four five”","Say the month: “April fifth”"],["A phone number in one long stream","Groups with short breaks"],["“Fifteen” with no check","“Fifteen: one five”"],["Spelling with letter names only on a phone","Use a spelling alphabet or “as in”"],["Hanging up without a check-back","Ask the listener to read it back"]]}
+      {table:[["Mistake","Better"],["Saying a date as numbers: “four five”","Say the month: “April fifth”"],["A phone number in one long stream","Say it in groups, with short breaks"],["“Fifteen” with no check","“Fifteen: one five”"],["Spelling with letter names only on a phone","Use a spelling alphabet or “as in”"],["Hanging up without a check-back","Ask the listener to read it back"]]}
     ]},
     {h:"Key words", body:[
       {terms:["digit-grouping","spelling-alphabet","check-back","teen-ty-pair"]}
@@ -1489,14 +1489,14 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u4-l10-x1", after:1, type:"mcq", q:"Jiwoo introduces herself to a new team in Canada. Her family name is Kim. Which introduction is clearest?", options:[
-      {t:"“I’m Kim Jiwoo.” (fast, as one word)", why:"Fast and joined, and the listeners may not know which part is the family name."},
-      {t:"“I’m Jiwoo. Jiwoo Kim. Kim is my family name.”", ok:true, why:"Repeated, with a break, and the family name is named."},
+      {t:"“I’m Kim Jiwoo.” (fast, as one word)", why:"It is fast and joined, and the listeners may not know which part is the family name."},
+      {t:"“I’m Jiwoo. Jiwoo Kim. Kim is my family name.”", ok:true, why:"She repeats her name with a break, and she says which part is the family name."},
       {t:"“Just call me J. It’s easier for everyone than my real name.”", why:"A nickname is her choice, but it doesn’t help people learn her name."},
       {t:"“My name is K-I-M-J-I-W-O-O.”", why:"Spelling without a break or a word for each part is hard to follow."}]},
     {id:"a1u4-l10-x2", after:2, type:"mcq", q:"How should you say the phone number 555-0142 on a call?", options:[
       {t:"“Five hundred fifty-five, one hundred forty-two”", why:"Phone numbers are said digit by digit."},
       {t:"“Five five five oh one four two” with no breaks", why:"Without groups, the listener can lose their place."},
-      {t:"“Five five five / oh one four two”", ok:true, why:"Digits in the usual groups, with a short break."},
+      {t:"“Five five five / oh one four two”", ok:true, why:"The digits come in the usual groups, with a short break."},
       {t:"“Five, five, five, oh, one, four, two”, each one with a long pause", why:"Long pauses after every digit remove the groups that help memory."}]},
     {id:"a1u4-l10-x3", after:3, type:"mcq", q:"Which is the safest way to say the date of a deadline to an international team?", options:[
       {t:"“Six seven”", why:"6/7 means June 7 in the US and 6 July in many other countries."},
@@ -1514,17 +1514,17 @@ ICA.addUnit({
       {t:"“underscore”", ok:true, why:"“_” is called an underscore."},
       {t:"“slash”", why:"A slash is “/”."}]},
     {id:"a1u4-l10-x6", after:6, type:"sort", q:"Which phrases help confirm a detail?", buckets:["Helps confirm","Doesn’t confirm"], items:[
-      {t:"“Could you read that back to me?”", b:0, why:"An invitation to check back."},
-      {t:"“Let me check: that’s Tuesday the ninth?”", b:0, why:"A check-back from the listener."},
-      {t:"“OK, bye!” right after the number", b:1, why:"No chance to catch a mistake."},
-      {t:"“Almost: oh one EIGHT nine.”", b:0, why:"A correction with the focus on the change."},
+      {t:"“Could you read that back to me?”", b:0, why:"It invites the listener to read the detail back."},
+      {t:"“Let me check: that’s Tuesday the ninth?”", b:0, why:"It is a check-back from the listener."},
+      {t:"“OK, bye!” right after the number", b:1, why:"It gives no chance to catch a mistake."},
+      {t:"“Almost: oh one EIGHT nine.”", b:0, why:"It is a correction, with the focus on the part that changed."},
       {t:"“You got that, right?”", b:1, why:"A quick “yes” doesn’t show what the listener heard."}]},
-    {id:"a1u4-l10-x7", after:3, type:"mcq", q:"Mariam says a shop opens at “fifteen hundred”, and a customer asks “Fifteen or fifty?” What is the clearest reply?", options:[
+    {id:"a1u4-l10-x7", after:3, type:"mcq", q:"Mariam says a store opens at “fifteen hundred”, and a customer asks “Fifteen or fifty?” What is the clearest reply?", options:[
       {t:"“Fifteen hundred, which is three p.m.”", ok:true, why:"Giving the same time in another form is a strong check."},
       {t:"“Fifty hundred”", why:"That isn’t a time."},
-      {t:"“Like I said, fifteen hundred”, but louder", why:"Louder doesn’t fix the teen/-ty problem."},
-      {t:"“In the afternoon”", why:"True, but too vague to answer the question."}]},
-    {id:"a1u4-l10-x8", after:14, type:"spot", q:"A speaker leaves this message. Tap the details most likely to go wrong as they are said.", ask:"at risk", parts:["Hi, it’s ",{t:"Dev",flag:false,why:"A short, common name, said first and in a pause."},". The parts arrive ",{t:"on the fourth",flag:true,why:"No month is given."},". The total is ",{t:"fifty",flag:true,why:"A -ty number with no digit check; it could be heard as fifteen."}," dollars. ",{t:"Thanks",flag:false,why:"Predictable."},". Call me back on ",{t:"5550133",flag:true,why:"Said as one stream, with no groups."},"."]}
+      {t:"“Like I said, fifteen hundred”, but louder", why:"Saying it louder doesn’t stop the listener from confusing a teen number with a -ty number."},
+      {t:"“In the afternoon”", why:"It is true, but too vague to answer the question."}]},
+    {id:"a1u4-l10-x8", after:14, type:"spot", q:"A speaker leaves this message. Tap the details most likely to go wrong as they are said.", ask:"at risk", parts:["Hi, it’s ",{t:"Dev",flag:false,why:"It is a short, common name, said first and followed by a pause."},". The parts arrive ",{t:"on the fourth",flag:true,why:"No month is given."},". The total is ",{t:"fifty",flag:true,why:"It is a -ty number with no digit check, so it could be heard as fifteen."}," dollars. ",{t:"Thanks",flag:false,why:"It is predictable."},". Call me back at",{t:"5550133",flag:true,why:"It is said as one stream, with no groups."},"."]}
    ],
    apply:{intro:"Use these tools in one real exchange of details this week. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1562,55 +1562,55 @@ ICA.addUnit({
       "Lesson 6 marked breaks and focus words, and lesson 8 added arrows. For a clarity read, add **bold** for what must not be lost. These are the marks from the last card of lesson 1. Here is a short, different news item, fully marked.",
       {ex:"From MON-day, / bus route **twelve** / will stop at the new HOS-pi-tal ↘. / Buses will run every **fifteen** minutes, / from **six a.m.** / to **midnight** ↘. / The city thank**ed** the DRI-vers / who test**ed** the ROUTE ↘. / For DE-tails, / visit **citybus dot org** ↘.", label:"Worked example: a marked news item"},
       {list:[
-        "**/, CAPITALS and arrows:** breaks, the stressed syllable of each focus word, and rises and falls (lessons 6 and 8).",
-        "**Bold letters:** an ending to keep: thank**ed**, test**ed** (lesson 3).",
-        "**A bold number, name or address:** say every part fully and a little slower (lesson 10). It is the focus of its group, so it needs no capitals. In a news read you don’t add the digits or spell the address; the bold only reminds you to take your time."
+        "**/, CAPITALS and arrows** show breaks, the stressed syllable of each focus word, and rises and falls (lessons 6 and 8).",
+        "**Bold letters** show an ending to keep: thank**ed**, test**ed** (lesson 3).",
+        "**A bold number, name or address** means that you say every part fully and a little slower (lesson 10). It is the focus of its group, so it needs no capitals. In a news read you don’t add the digits or spell the address; the bold only reminds you to take your time."
       ]},
       "Also check any long word you are not sure about in a dictionary (lesson 5), and decide where your voice will fall (lesson 8): at the end of each news item and at “Thank you for listening”."
     ]},
     {h:"Your turn 1: mark the news brief", body:[
       {h:"Your turn 1"},
       "Copy the news brief into your notes: paste it into a notes app, or write it out. Mark it in the same way: breaks, focus words, arrows, endings to keep, and details to slow down. Use your lesson 1 notes to find your risk spots.",
-      {ex:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books. In sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", label:"The news brief"},
+      {ex:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books. In sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city at 555-0142. That’s all for tonight. Thank you for listening.", label:"The news brief"},
       "A model marking is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Good EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / on **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.", label:"A model marking"},
-      "Your marks may differ a little. Check three things. No break splits a number. Every group has exactly one focus: one syllable in capitals, or one bold detail. Each risk spot from your lesson 1 notes has a mark. A bold number like **fifteen thousand** means: say both words fully, so “-teen” is clear. The main beat of a group is marked, and the other words keep their normal stress."
+      {ex:"Good EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / at **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.", label:"A model marking"},
+      "Your marks may differ a little. Check three things. No break splits a number. Every group has exactly one focus: one syllable in capitals, or one bold detail. Each risk spot from your lesson 1 notes has a mark. A bold number like **fifteen thousand** means that you say both words fully, so “-teen” is clear. The main beat of a group is marked, and the other words keep their normal stress."
     ]},
     {h:"Rehearse the hard spots", body:[
       "Before the full recording, warm up for one minute (lesson 9). Then take the two lines that were hardest in your starting take and put them on the speed ladder.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l11-s1", t:"Your turn 2: rehearse the hard spots", prompt:"Choose the two hardest lines of the news brief. Say each one on the speed ladder: three times slowly, three times at normal speed. Then read the whole brief once, following the marks shown above the Record button or your own marked copy.", seconds:150, text:"**The model marking from the lesson** (or use your own marked copy):\n\nGood EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / on **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.\n\n**Marks:** CAPITALS = stressed syllable · / = break · ↗ ↘ = rise, fall · **bold** = keep this ending, or say this detail fully", rubric:["I chose lines from my own risk notes","Each line was clean at slow speed before I went faster","The endings and numbers stayed clear at normal speed","In the full read, I followed my breaks and focus words","Each news item ended with a clear fall"], model:"And finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon."},
+      {lab:"speak", task:"a1u4-l11-s1", t:"Your turn 2: rehearse the hard spots", prompt:"Choose the two hardest lines of the news brief. Say each one on the speed ladder: three times slowly, three times at normal speed. Then read the whole brief once, following the marks shown above the Record button or your own marked copy.", seconds:150, text:"**The model marking from the lesson** (or use your own marked copy):\n\nGood EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / at **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.\n\n**Marks:** CAPITALS show a stressed syllable, / shows a break, ↗ and ↘ show a rise and a fall, and **bold** means “keep this ending, or say this detail fully”.", rubric:["I chose lines from my own risk notes","Each line was clean at slow speed before I went faster","The endings and numbers stayed clear at normal speed","In the full read, I followed my breaks and focus words","Each news item ended with a clear fall"], model:"And finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon."},
       "Play back only the full read. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Hard lines: “thanked the volunteers who moved more than fifteen thousand books” and the phone number. Slow: clean. Normal: “thanked the” lost its t once, so I stepped down. Full read: the name was slow enough this time, and the phone number had two clear groups. I rushed “three goals to two”, so I’ll slow it down in the final take.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"My hard lines were “thanked the volunteers who moved more than fifteen thousand books” and the phone number. At slow speed, they were clean. At normal speed, “thanked the” lost its t once, so I stepped down. In the full read, the name was slow enough this time, and the phone number had two clear groups. I rushed “three goals to two”, so I’ll slow it down in the final take.", label:"Model: one learner’s notes on Your turn 2"},
       "One more rehearsal is fine if you want it. Don’t do more than two or three. The final take should sound fresh, not tired."
     ]},
     {h:"The same task, again", body:[
       {lead:"Now repeat the task from the start of the unit."},
       "Use the same instructions as in lesson 1: read the news brief aloud as if you were reading the local news on the radio. This time, use your marked copy and everything from the unit.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u4-l1-s0-after", t:"Final recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. This is the same task as your starting recording in lesson 1. Follow the marks shown above the Record button, or your own marked copy.", seconds:90, text:"**The model marking from the lesson** (or use your own marked copy):\n\nGood EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / on **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.\n\n**Marks:** CAPITALS = stressed syllable · / = break · ↗ ↘ = rise, fall · **bold** = keep this ending, or say this detail fully", compare:"a1u4-l1-s0", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"], model:"That’s all for to-NIGHT ↘. Thank you for LIS-ten-ing ↘."},
+      {lab:"speak", task:"a1u4-l1-s0-after", t:"Final recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. This is the same task as your starting recording in lesson 1. Follow the marks shown above the Record button, or your own marked copy.", seconds:90, text:"**The model marking from the lesson** (or use your own marked copy):\n\nGood EVE-ning ↘.\nHere is the local NEWS / for THURS-day, / **March sixteenth** ↘.\nThe city library on ELM Street / will reopen next MON-day / after six month**s** of re-PAIRS ↘.\nThe new building has a quiet STUD-y room ↗, / a children’s COR-ner ↗, / and **thirty** computer**s** ↘.\nLI-brar-y director / **Ngozi** / **Adeyemi** / thank**ed** the vol-un-TEERS / who mov**ed** more than **fifteen thousand** book**s** ↘.\nIn SPORTS, / the Riverside HAWKS / won their last game of the SEA-son, / **three goals to two** ↘.\nAnd finally, the WEATH-er: / light RAIN in the morning / and SUN-shine by the afternoon, / with a high of **nineteen** degree**s** ↘.\nTo report a broken STREET light, / call the CI-ty / at **five five five** / **oh one four two** ↘.\nThat’s all for to-NIGHT ↘.\nThank you for LIS-ten-ing ↘.\n\n**Marks:** CAPITALS show a stressed syllable, / shows a break, ↗ and ↘ show a rise and a fall, and **bold** means “keep this ending, or say this detail fully”.", compare:"a1u4-l1-s0", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"], model:"That’s all for to-NIGHT ↘. Thank you for LIS-ten-ing ↘."},
       "Then play your **starting** take from lesson 1 and this **final** take, one after the other (the Speaking Lab can show them side by side). In your notes, compare them using the six rubric lines, the time each take took, and your lesson 1 notes. Write two things that improved and one thing to keep practicing. A model comparison is in the next part."
     ]},
     {h:"Compare the two takes", body:[
-      {ex:"Time: start 41 seconds, final 52 seconds. The extra time went on the name, the numbers and the breaks.\nEndings: at the start, “months” and “thanked” were lost. Now both are there.\nNumbers: “fifteen thousand” could have been fifty at the start; now -TEEN is clear. The phone number has groups.\nName: still a little fast, but you can catch it.\nEndings of sentences: “Thank you for listening” no longer fades.\nKeep practicing: “three goals to two” and long names.", label:"Model comparison (one learner’s notes)"},
+      {ex:"Time: the starting take took 41 seconds, and the final take took 52 seconds. The extra time went on the name, the numbers and the breaks.\nEndings: at the start, “months” and “thanked” were lost. Now both are there.\nNumbers: “fifteen thousand” could have been fifty at the start; now -TEEN is clear. The phone number has groups.\nName: it is still a little fast, but you can catch it.\nEndings of sentences: “Thank you for listening” no longer fades.\nI will keep practicing “three goals to two” and long names.", label:"Model comparison (one learner’s notes)"},
       "Every comparison is different. Some people hear big changes; others hear small, specific ones. Small, specific changes are real progress, and they are the kind that last. Your accent should sound the same in both takes. That is how it should be: you are clearer, and still yourself.",
       {tip:"Keep both recordings. Coming back to them in a few months is a good way to see how far you have come."}
     ]},
     {h:"Keep it going", body:[
       "Clarity stays strong with short, regular practice. Keep your five-minute routine from lesson 9, and update it every few weeks from your error log.",
       {list:[
-        "Before any important call or talk: one minute of warm-up, then mark the details (names, numbers, dates).",
-        "Once a week: read a short news item aloud, record it, and listen for one thing only.",
-        "When someone asks you to repeat a word: add it to your error log."
+        "Before any important call or talk, do the warm-up, then mark the details (names, numbers, dates).",
+        "Once a week, read a short news item aloud, record it, and listen for one thing only.",
+        "When someone asks you to repeat a word, add it to your error log."
       ]},
       "The next unit, Body, face and space, adds what listeners see. For presenting with slides, see the Digital Foundations unit “Presentations people remember” (Unit 10). For seminars and lectures, see Academic Language, Unit 4 “Listening and speaking for study”."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Rehearsing silently","Rehearse aloud; the mouth needs the practice"],["Rehearsing ten times before the final take","Two or three rehearsals, then record while it is fresh"],["Judging only by feeling","Compare the two recordings, point by point"],["Trying to remove your accent","Aim to be clear in your own accent"]]}
+      {table:[["Mistake","Better"],["Rehearsing silently","Rehearse aloud; the mouth needs the practice"],["Rehearsing ten times before the final take","Do two or three rehearsals, then record while it is fresh"],["Judging only by feeling","Compare the two recordings, point by point"],["Trying to remove your accent","Aim to be clear in your own accent"]]}
     ]},
     {h:"Key words from the unit", body:[
       {terms:["intelligibility","clear-speech","grammatical-ending","thought-group","careful-speech","spelling-alphabet"]}
@@ -1618,24 +1618,24 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u4-l11-x1", after:1, type:"match", q:"Match each mark to what it reminds you to do.", pairs:[
-      ["/","Break between thought groups","Lesson 6: chunk the speech."],
-      ["CAPITALS","The stressed syllable of the focus word","Lesson 6: one focus per group."],
-      ["Bold letters, as in “thank**ed**”","Keep the ending","Lesson 3: endings carry grammar."],
-      ["↘ after “listening”","Let the pitch fall, keeping the volume up","Lesson 8: a fall shows you have finished."]]},
+      ["/","Break between thought groups","Lesson 6 showed how to break speech into chunks."],
+      ["CAPITALS","The stressed syllable of the focus word","Lesson 6 showed that each group has one focus."],
+      ["Bold letters, as in “thank**ed**”","Keep the ending","Lesson 3 showed that endings carry grammar."],
+      ["↘ after “listening”","Let the pitch fall, keeping the volume up","Lesson 8 showed that a fall tells listeners you have finished."]]},
     {id:"a1u4-l11-x2", after:1, type:"mcq", q:"In a news script, where should a break **not** go?", options:[
       {t:"After a long subject: “The city library on Elm Street /”", why:"A break after a long subject helps the listener."},
       {t:"Inside a number: “fifteen / thousand”", ok:true, why:"A break inside a number makes the listener think the number has ended."},
       {t:"Between two news items", why:"That is one of the best places for a break."},
       {t:"At the end of a sentence", why:"Sentence ends are natural breaks."}]},
     {id:"a1u4-l11-x3", after:3, type:"mcq", q:"Which line from the news brief is a closed list that should end with a fall?", options:[
-      {t:"“a quiet study room, a children’s corner and thirty computers”", ok:true, why:"Three items, so it rises on the first two and falls on “computers”."},
-      {t:"“Good evening.”", why:"A greeting, not a list."},
-      {t:"“In sports, the Riverside Hawks won their last game of the season, three goals to two.”", why:"A sentence with a score, not a list."},
-      {t:"“Thank you for listening.”", why:"A closing, not a list."}]},
+      {t:"“a quiet study room, a children’s corner and thirty computers”", ok:true, why:"It has three items, so it rises on the first two and falls on “computers”."},
+      {t:"“Good evening.”", why:"It is a greeting, not a list."},
+      {t:"“In sports, the Riverside Hawks won their last game of the season, three goals to two.”", why:"It is a sentence with a score, not a list."},
+      {t:"“Thank you for listening.”", why:"It is a closing, not a list."}]},
     {id:"a1u4-l11-x4", after:5, type:"mcq", q:"How many full rehearsals should you do before the final take?", options:[
       {t:"None: the first take is always the most natural", why:"Without rehearsal, the hard spots stay hard."},
       {t:"Ten or more, to be perfect", why:"Too many make the take sound tired."},
-      {t:"Two or three, then record while it is fresh", ok:true, why:"Enough to fix the hard spots, not so many that the reading goes flat."},
+      {t:"Two or three, then record while it is fresh", ok:true, why:"That is enough to fix the hard spots, not so many that the reading goes flat."},
       {t:"Exactly one, read silently", why:"Silent reading doesn’t train the mouth."}]},
     {id:"a1u4-l11-x5", after:7, type:"mcq", q:"Leila’s final take is 10 seconds longer than her starting take. What does that most likely mean?", options:[
       {t:"She got worse: shorter is always better", why:"Extra time on names, numbers and breaks usually makes speech clearer."},
@@ -1652,7 +1652,7 @@ ICA.addUnit({
       {t:"Stop practicing; the skills are now fixed", why:"Skills stay strong with regular use."},
       {t:"Practice only the night before big talks", why:"Last-minute practice is less useful than short, regular practice."},
       {t:"Only tongue twisters, as fast as he can", why:"Speed without accuracy trains errors, and twisters don’t cover names and numbers."},
-      {t:"A short routine, updated from his error log", ok:true, why:"Short, regular practice aimed at his own errors."}]}
+      {t:"A short routine, updated from his error log", ok:true, why:"This is short, regular practice aimed at his own errors."}]}
    ],
    apply:{intro:"Use the full preparation once in real life. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1675,7 +1675,7 @@ ICA.addUnit({
      builder:["Researchers separate three things. **Accentedness** is how different speech sounds from the listener’s own English. **Comprehensibility** is how easy it feels to understand. **Intelligibility** is how much the listener really understands, usually tested by asking listeners to write down what they heard.",
       "Munro and Derwing (1995) recorded Mandarin speakers of English and asked English listeners to rate and write down the recordings. Many recordings judged strongly accented were still understood almost word for word. Their later work and other studies found the same: the three measures are related but partly separate.",
       "When people are asked to speak **clearly**, they slow down a little, hold sounds longer, open their vowels more and finish consonants. Picheny, Durlach and Braida (1985) found that this kind of clear speech raised the number of words listeners with hearing loss understood by about 17 percentage points on average.",
-      {list:["Clear is not loud: a microphone “amplifies, it does not clarify”.","Clear is not slow everywhere: slow down for key words.","Clear is not theatrical: careful, not exaggerated."]}],
+      {list:["Clear speech is not loud: a microphone “amplifies, it does not clarify”.","Clear speech is not slow everywhere. Slow down for key words.","Clear speech is not theatrical. It is careful, not exaggerated."]}],
      pro:["Two findings help set priorities. First, speaking rate: Munro and Derwing (2001) changed the speed of second-language recordings with software and found listeners preferred a rate somewhat **faster** than the speakers’ own; very slow and very fast versions were rated lower. Slowing down everything is not the best plan.",
       "Second, **functional load**: some sound contrasts separate many common words (l and r, short and long vowels), others few (th and d). In a small exploratory study, Munro and Derwing (2006) found high functional load errors lowered comprehensibility ratings more than low functional load errors.",
       "Jennifer Jenkins’ research on English between speakers of different first languages proposed a “Lingua Franca Core”: features most needed for mutual intelligibility, such as most consonants, initial clusters, the contrast between long and short vowels and nuclear stress. Features such as the th sounds, weak forms and word stress were outside the core. Other studies (for example Field 2005) found word stress does affect intelligibility, so the core is a debated guide, not a rule.",
@@ -1691,9 +1691,9 @@ ICA.addUnit({
       {key:"Keep the endings that carry meaning, especially -ed and -s."}],
      builder:["The **-ed** ending has three sounds: **t** after voiceless sounds (asked, helped), **d** after voiced sounds (moved, called), and **id**, an extra syllable, only after t or d (wanted, needed). The **-s** ending works the same way: s (books), z (days), iz after s, z, sh, ch and j sounds (buses, pages).",
       "To practice a cluster, use **back-chaining**: start with the last sound and add one sound at a time toward the start: s, ks, sks, asks. The ending gets the most practice.",
-      "When the next word starts with a vowel, link the final consonant to it: “asked_a question” → “ask-ta question”. This keeps the ending and avoids an added vowel."],
+      "When the next word starts with a vowel, link the final consonant to it: “asked_a question” sounds like “ask-ta question”. This keeps the ending and avoids an added vowel."],
      pro:["Not every final consonant needs to be said in full. In fast speech, speakers of many accents drop a t or d between two consonants (“nex(t) week”, “las(t) night”); this elision rarely causes misunderstanding because context makes the word clear. Keep the ending when it is the only sign of the meaning.",
-      "English vowels are longer before voiced consonants (bag vs back, need vs neat). This length difference is a strong signal, so a speaker whose final consonants are partly devoiced can still be understood if the vowel length is right.",
+      "English vowels are longer before voiced consonants (bag and back, need and neat). This length difference is a strong signal, so a speaker whose final consonants are partly devoiced can still be understood if the vowel length is right.",
       "Speakers whose first language allows few final consonants, or few clusters, may add a vowel or drop consonants. Jenkins’ Lingua Franca Core says clusters at the start of a word should be kept whole. In the middle or at the end of a word, a consonant may be left out the way first-language speakers do it (“nex(t) week”), and an added vowel is acceptable: it usually hurts understanding less than a dropped consonant. In practice, start with the endings that carry grammar."]},
     related:["english-consonants","connected-speech-processes","clear-speech-intelligibility"],
     sources:[{t:"Jenkins, Global English and the teaching of pronunciation, TeachingEnglish (British Council)", url:"https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/global-english-and-teaching-pronunciation"}], checked:"2026-12"},
@@ -1706,8 +1706,8 @@ ICA.addUnit({
      builder:["Make stress heard with **length**, a **full vowel** and a small **pitch step**. Loudness alone is not enough.",
       "Find stress in a dictionary: the mark ˈ comes before the stressed syllable. Patterns help but have exceptions: many two-syllable nouns stress the first syllable (TA-ble), many two-syllable verbs the second (de-CIDE), and words ending in -tion, -sion, -ic or -ity stress the syllable just before.",
       "Watch out for **stress pairs** (a REC-ord, to re-CORD) and the **teen and -ty numbers** (thir-TEEN, THIR-ty). Long and short vowel pairs (sit and seat, live and leave, full and fool) also change words.",
-      "To practice, tap on the stressed syllable or hum the pattern (ba-NA-na = da-DA-da)."],
-     pro:["Field (2005) played two-syllable words with normal and moved stress to first-language and second-language listeners. Moved stress lowered intelligibility for both; moving it to the right did more harm; keeping full vowel quality made the effect smaller. Other researchers, including Cutler, have also reported rightward shifts as more damaging.",
+      "To practice, tap on the stressed syllable or hum the pattern (ba-NA-na becomes da-DA-da)."],
+     pro:["Field (2005) played two-syllable words with normal and moved stress to first-language and second-language listeners. Moved stress lowered intelligibility for both groups. Moving it to the right did more harm, and keeping full vowel quality made the effect smaller. Other researchers, including Cutler, have also found that moving the stress to the right does more damage.",
       "Jenkins did not include word stress in her Lingua Franca Core, based on conversations between second-language users. Later work, including a 2021 analysis by Ghosh and Levis, suggests the effect of misplaced stress depends on its direction and on whether vowel quality changes. For a mixed audience, dictionary stress remains the safest choice.",
       "Loanwords are a frequent source of misplaced stress, because each language adapts borrowed words to its own patterns (English EN-er-gy, German e-ner-GIE)."]},
     related:["word-stress-english","english-vowels","schwa-sound","clear-speech-intelligibility"],
@@ -1733,8 +1733,8 @@ ICA.addUnit({
     levels:{
      starter:["In fluent English, words join, small words get short and some sounds disappear. This is normal in every accent, and it is not unclear by itself.",
       "Some moments need **careful speech**: names, numbers, dates, negatives like “can’t”, and new words. In those moments, keep the words more separate and a little slower.",
-      {key:"Relax where the listener can predict. Keep where the listener must catch it the first time."}],
-     builder:["A good default: light, joined function words (the, to, of, can) and full content words.",
+      {key:"Relax the words that the listener can predict. Keep words full and separate where the listener must catch them the first time."}],
+     builder:["A good default is to keep function words (the, to, of, can) light and joined, and content words full.",
       "“Can” and “can’t” are a common trap. In US English, “can” is usually weak (“kn go”) and “can’t” usually has a full vowel and stress (“KAN’T go”), because the final t is often not released. When it matters, confirm: “I can’t come. I won’t be there.”",
       "Reduced forms like gonna, wanna and gotta are fine in relaxed conversation. In formal talks, or with mixed groups where not everyone knows the reduced forms, full forms are often easier to catch."],
      pro:["Speech where every word is full and separate can be harder to follow, because it removes the stress contrast that marks content words. The skill is to control the amount of reduction, not to avoid it.",
@@ -1746,7 +1746,7 @@ ICA.addUnit({
    {id:"intonation-for-clarity", title:"Intonation for questions, lists and endings", aka:["falling tone","rising tone","list intonation","choice questions"], tags:["speaking","intonation"], summary:"Using falls and rises to show finished points, question types, lists and choices.",
     levels:{
      starter:["Intonation is the rise and fall of the voice. It tells listeners whether you have finished, what kind of question you are asking, and where a list ends.",
-      {list:["A **fall** ↘ usually means finished: “The meeting starts at nine ↘.”","A **rise** ↗ often means open or not finished: “Are you coming ↗?”"]},
+      {list:["A **fall** ↘ usually means that you have finished: “The meeting starts at nine ↘.”","A **rise** ↗ often means that something is open or not finished: “Are you coming ↗?”"]},
       {key:"Let finished points fall, without letting the volume fade."}],
      builder:["**Lists:** rise on each item and fall on the last: “passport ↗, ticket ↗, and a pen ↘”. A rise on the last item sounds open (“and so on”).",
       "**Choice questions:** “tea ↗ or coffee ↘?” asks the listener to choose. “tea or coffee ↗?” sounds like “any drink?”.",
@@ -1762,11 +1762,11 @@ ICA.addUnit({
     levels:{
      starter:["Clear articulation is partly a movement skill. Short, careful drills train the lips, tongue and jaw.",
       "Start every drill slowly and correctly. Go faster only while it stays correct. Five minutes on most days works better than one long session.",
-      {key:"Short, regular, correct."}],
-     builder:["A **warm-up**: lip trill, “oo-ee”, “la-la”, “ta-da-na”, “ka-ga”, a gentle “ya-ya” for the jaw, and “pa-ta-ka”. Nothing should hurt.",
-      "The **speed ladder**: three times slowly, three times at normal speed, three times a little faster. If a sound goes wrong, step down a level.",
+      {key:"Keep practice short, regular and correct."}],
+     builder:["A **warm-up** uses a lip trill, “oo-ee”, “la-la”, “ta-da-na”, “ka-ga”, a gentle “ya-ya” for the jaw, and “pa-ta-ka”. Nothing should hurt.",
+      "On the **speed ladder**, you say a line three times slowly, three times at normal speed and three times a little faster. If a sound goes wrong, step down a level.",
       "**Tongue twisters** are targets, not races: choose one that matches your own risk (endings, l and r, vowel length, stress).",
-      "**Shadowing**: play a model and repeat it a moment later, copying its rhythm and stress, not its accent.",
+      "In **shadowing**, you play a model and repeat it a moment later, copying its rhythm and stress, not its accent.",
       "An **error log** lists the word, what went wrong and the fix. Entries that keep returning are your next drills."],
      pro:["The advice to spread practice out comes from a large body of research on learning (the spacing effect), mostly on memory and some on motor skills. Evidence specific to pronunciation drills is smaller, so treat drills as one useful tool alongside real communication.",
       "Drills are most useful when they target features that affect intelligibility (endings, high functional load contrasts, stress) and when practice moves from controlled lines to real sentences the speaker actually needs.",
@@ -1785,7 +1785,7 @@ ICA.addUnit({
       "**Spelling:** letters like B, D, P, T and V, or M and N, sound alike on a phone. Use a spelling alphabet (Bravo, Delta, Papa…) or “B as in boy”.",
       "**Email:** name each symbol: at, dot, underscore, hyphen, slash."],
      pro:["The international radiotelephony spelling alphabet was adopted by the International Civil Aviation Organization (ICAO) in 1951, with a final version in 1956. Its words were chosen to be pronounceable and recognizable in English, French and Spanish. ICAO spells Alfa and Juliett this way on purpose. ICAO also sets a pronunciation for each digit; the best known are “tree” (3), “fife” (5) and “niner” (9), used in aviation radio.",
-      "The core principle is redundancy: give the listener a second channel for the same information (digits after a number, a word for each letter, a weekday and a date). A check-back closes the loop, and a correction should put the focus on the part that changed."]},
+      "The core principle is redundancy: give the listener a second channel for the same information (digits after a number, a word for each letter, a weekday and a date). A check-back confirms the detail, and a correction should put the focus on the part that changed."]},
     related:["clear-speech-intelligibility","paraphrase-summary-spoken","thought-groups-focus"],
     sources:[{t:"ICAO Uniting Aviation: You’ve heard Alfa, Bravo, Charlie… but do you know where it came from? (2021)", url:"https://unitingaviation.com/news/general-interest/youve-heard-alfa-bravo-charlie-but-do-you-know-where-it-came-from/"}], checked:"2026-12"}
   ],
@@ -1805,7 +1805,7 @@ ICA.addUnit({
    {id:"teen-ty-pair", term:"Teen and -ty numbers", def:"Number pairs like thirteen and thirty that are easy to confuse. Stress and hold -TEEN, and add the digits when it matters.", codex:"vowels-and-word-stress"},
    {id:"script-marking", term:"Script marking", def:"Marking a text before you read it aloud: slashes for breaks, capitals for the stressed syllable of each focus word, arrows for rises and falls, and bold for endings and details to keep.", codex:"thought-groups-focus"},
    {id:"careful-speech", term:"Careful speech", def:"Speech with less linking and reduction, used for key information such as names, numbers, negatives and new terms.", codex:"keep-or-relax-connected"},
-   {id:"reduced-form", term:"Reduced form", def:"A short, relaxed form of a group of words, such as gonna (going to) or wanna (want to). Common in relaxed speech.", codex:"keep-or-relax-connected"},
+   {id:"reduced-form", term:"Reduced form", def:"A short, relaxed form of a group of words, such as gonna (going to) or wanna (want to). Reduced forms are common in relaxed speech.", codex:"keep-or-relax-connected"},
    {id:"falling-tone", term:"Fall (intonation)", def:"A drop in pitch at the end of a phrase. It often shows that a point is finished.", codex:"intonation-for-clarity"},
    {id:"rising-tone", term:"Rise (intonation)", def:"A rise in pitch at the end of a phrase. It often shows a question, an open list or that more is coming.", codex:"intonation-for-clarity"},
    {id:"list-intonation", term:"List intonation", def:"Rising on each item of a list and falling on the last one, so listeners know where the list ends.", codex:"intonation-for-clarity"},
@@ -2010,10 +2010,10 @@ ICA.addUnit({
      {t:"“cannot” as one word", why:"That is a full form."},
      {t:"Spelling “want” aloud", why:"That is spelling, not reduction."}]},
    {id:"a1u4-q38", lesson:"a1u4-l7", level:2, q:"Which part of this sentence needs careful speech? “Hey, the dentist can’t see you on Monday.”", options:[
-     {t:"“Hey”", why:"A predictable greeting."},
+     {t:"“Hey”", why:"It is a predictable greeting."},
      {t:"“the dentist”", why:"Known information; the negative matters more."},
      {t:"“can’t”", ok:true, why:"If the negative is lost, the meaning flips."},
-     {t:"“you”", why:"A function word, usually light."}]},
+     {t:"“you”", why:"It is a function word, so it is usually light."}]},
    {id:"a1u4-q39", lesson:"a1u4-l7", level:3, q:"On a weak phone line, Emre says “I can’t make the eight o’clock meeting.” His manager replies “Great, see you at eight!” What is the best next step?", options:[
      {t:"Say the same sentence again, faster", why:"Speed makes the negative easier to lose."},
      {t:"Confirm in other words: “I won’t be there at eight.”", ok:true, why:"A second, clearer form of the negative fixes the misunderstanding."},

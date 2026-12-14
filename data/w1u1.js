@@ -742,7 +742,7 @@ ICA.addUnit({
       {t:"Writers copy their earlier texts", why:"That isn’t what recursive means."},
       {t:"The stages always happen once each, in one fixed order", why:"That is the opposite of recursive."}]},
     {id:"w1u1-q21", lesson:"w1u1-l3", level:2, q:"Which job most needs the full process, with breaks between drafts?", options:[
-      {t:"A thank-you text to a friend", why:"A quick, low-stakes message."},
+      {t:"A thank-you text to a friend", why:"It is a quick, low-stakes message."},
       {t:"A reply of “See you at 6” in a chat", why:"This needs a few seconds of thought."},
       {t:"An application for a job you want", ok:true, why:"High stakes and a stranger as the reader: use every stage."},
       {t:"A shopping list", why:"Only you will read it."}]},
@@ -835,7 +835,7 @@ ICA.addUnit({
       {t:"Add more adjectives to the kitchen parts", why:"Adjectives won’t fix the jumping order."}]},
     {id:"w1u1-q39", lesson:"w1u1-l5", level:1, q:"Which reflection sentence is most useful for next time?", options:[
       {t:"“My writing is much better now than it was at the start of the unit.”", why:"It is true, perhaps, but it doesn’t say what to repeat."},
-      {t:"“I will name my reader before I draft, because it changed my ending.”", ok:true, why:"A specific action and its reason."},
+      {t:"“I will name my reader before I draft, because it changed my ending.”", ok:true, why:"It names a specific action and its reason."},
       {t:"“Writing is hard.”", why:"It states a feeling, not a plan."},
       {t:"“I did the task.”", why:"It doesn’t say what you learned."}]},
     {id:"w1u1-q40", lesson:"w1u1-l5", level:2, q:"Your description is 320 words and the brief says 150 to 250. What is the best way to shorten it?", options:[
@@ -854,7 +854,7 @@ ICA.addUnit({
       {t:"This email is about the order I placed with your shop last week.", why:"It names a topic, not what the reader should do."},
       {t:"After reading this, the shop will replace my broken lamp.", ok:true, why:"It names what the reader will do."},
       {t:"I am writing because I have a problem with something I bought.", why:"It doesn’t say what should happen."},
-      {t:"My order number is 4471, and it arrived on Monday.", why:"Useful facts, but not a purpose."}]},
+      {t:"My order number is 4471, and it arrived on Monday.", why:"These are useful facts, but they are not a purpose."}]},
     {id:"w1u1-cp03", lesson:"w1u1-l1", level:3, q:"A sign at a busy bus stop says: “Please be advised that due to ongoing road maintenance activities, this stop has been temporarily relocated.” What fits the context better?", options:[
       {t:"The same sentence, printed in much bigger letters", why:"Bigger letters don’t say where the stop is now."},
       {t:"A longer explanation of why the road work is needed", why:"Readers need the new place, not more background."},
@@ -868,7 +868,7 @@ ICA.addUnit({
     {id:"w1u1-cp05", lesson:"w1u1-l2", level:2, q:"Which reply is warmest without being long? (The friend asked, “Can you help me move a sofa on Saturday?”)", options:[
       {t:"“I suppose so, if nobody else can do it.”", why:"It sounds unwilling."},
       {t:"“Yes.”", why:"It is clear, but it may sound cold and gives no next step."},
-      {t:"“Sure! What time do you need me?”", ok:true, why:"A warm yes and a practical question."},
+      {t:"“Sure! What time do you need me?”", ok:true, why:"It gives a warm yes and a practical question."},
       {t:"“OK, I have received your message about Saturday.”", why:"It sounds like an office reply, and it doesn’t say yes."}]},
     {id:"w1u1-cp06", lesson:"w1u1-l2", level:2, q:"Which text must stand alone the most?", options:[
       {t:"A chat with your sister while you are both at home", why:"You share the situation; you can leave things out."},

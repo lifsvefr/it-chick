@@ -113,15 +113,15 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u11-l1-x1", after:1, type:"sort", q:"Is each line part of an argument (in this unit’s sense) or a quarrel?", buckets:["Argument","Quarrel"], items:[
-      {t:"“We should book the bigger room, because twelve people have signed up.”", b:0, why:"A claim with a reason about the question."},
-      {t:"“Only an idiot would book that room.”", b:1, why:"A label for the person, with no reason."},
+      {t:"“We should book the bigger room, because twelve people have signed up.”", b:0, why:"It is a claim with a reason about the question."},
+      {t:"“Only an idiot would book that room.”", b:1, why:"It is a label for the person, with no reason."},
       {t:"“What makes you think the small room is enough?”", b:0, why:"Asking for a reason keeps the talk on the question."},
-      {t:"“You never think before you book things.”", b:1, why:"“Never” and a judgment of the person."},
-      {t:"“The bigger room costs $40 more. Is the budget OK with that?”", b:0, why:"A fact and a question about the decision."},
-      {t:"“Ha, so you admit you got it wrong last time!”", b:1, why:"Scorekeeping, and an old case."}]},
+      {t:"“You never think before you book things.”", b:1, why:"It uses “never” and judges the person."},
+      {t:"“The bigger room costs $40 more. Is the budget OK with that?”", b:0, why:"It gives a fact and asks a question about the decision."},
+      {t:"“Ha, so you admit you got it wrong last time!”", b:1, why:"It keeps score and brings up an old case."}]},
     {id:"a1u11-l1-x2", after:2, type:"match", q:"Match each situation with the kind of dialogue it starts, in Walton and Krabbe’s terms.", pairs:[
       ["Two friends disagree about whether a film is worth seeing","Persuasion dialogue","There is a difference of opinion, and each side gives reasons."],
-      ["A family has to choose where to go on vacation","Deliberation","A practical problem: what should we do?"],
+      ["A family has to choose where to go on vacation","Deliberation","It starts with a practical problem: what should we do?"],
       ["Two drivers shout insults after a minor accident","Eristic dialogue (quarrel)","The goal is to hit out, not to settle anything."],
       ["A buyer and a seller agree on a price for a used bike","Negotiation","They make a deal, rather than prove who is right."]]},
     {id:"a1u11-l1-x3", after:3, type:"mcq", q:"In Moshman and Geil’s study, why did the authors think the groups did so much better than individuals?", options:[
@@ -135,13 +135,13 @@ ICA.addUnit({
       {t:"It shows that arguing makes people unhappy", why:"The study measured answers, not feelings."},
       {t:"It shows that reasoning alone never works", why:"Some individuals got it right."}]},
     {id:"a1u11-l1-x5", after:4, type:"spot", q:"Tap the signs that this discussion is turning into a quarrel.", ask:"is a sign of a quarrel", parts:[
-      {t:"“I think the bus is cheaper than a taxi.”", flag:false, why:"A claim about the question. Fine."},
-      " ",{t:"“You never think about money.”", flag:true, why:"“Never” and a judgment of the person."},
-      " ",{t:"“How much is the taxi, roughly?”", flag:false, why:"A question that keeps the talk on the facts."},
-      " ",{t:"“And last summer you made us miss the train.”", flag:true, why:"An old case that changes the topic."},
-      " ",{t:"“Ha! You admit it!”", flag:true, why:"Scorekeeping."}]},
+      {t:"“I think the bus is cheaper than a taxi.”", flag:false, why:"This is a claim about the question, so it is fine."},
+      " ",{t:"“You never think about money.”", flag:true, why:"It uses “never” and judges the person."},
+      " ",{t:"“How much is the taxi, roughly?”", flag:false, why:"This question keeps the talk on the facts."},
+      " ",{t:"“And last summer you made us miss the train.”", flag:true, why:"It brings up an old case and changes the topic."},
+      " ",{t:"“Ha! You admit it!”", flag:true, why:"This is scorekeeping."}]},
     {id:"a1u11-l1-x6", after:7, type:"mcq", q:"Your colleague says, “That’s typical of you. You just want to make more work for everyone.” What is the best first sentence of your answer?", options:[
-      {t:"“Well, it’s typical of you to complain.”", why:"A label for a label turns it into a quarrel."},
+      {t:"“Well, it’s typical of you to complain.”", why:"Answering a label with a label turns it into a quarrel."},
       {t:"“Let’s leave that aside. The question is whether we need the extra check.”", ok:true, why:"It sets the label aside and names the question."},
       {t:"“Fine, do whatever you want.”", why:"This ends the talk without settling anything."},
       {t:"“I don’t want more work for anyone, I promise.”", why:"Defending yourself keeps the focus on you, not the question."}]},
@@ -170,7 +170,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · The hidden link: Toulmin's warrant ===================== */
   {id:"a1u11-l2", title:"The hidden link: claim, reason and warrant", minutes:65,
    hook:{q:"“Kenji will be late today. The trains are on strike.” Most listeners accept this at once. What did they assume without hearing it?", options:["That Kenji is often late","That Kenji usually travels by train","That train strikes are against the law","Nothing: every part of the argument was said"], answer:1,
-     reveal:"**That Kenji usually travels by train.** If he cycles to work, the strike doesn’t matter. That unspoken link between the reason and the claim is what the philosopher Stephen Toulmin called the **warrant**. This lesson shows how to find it, say it when it matters, and use it to understand why people disagree."},
+     reveal:"**That Kenji usually travels by train.** If he cycles to work, the strike doesn’t matter. Behind this is a general link between the reason and the claim: people who travel by train are delayed by a train strike. The philosopher Stephen Toulmin called this kind of unspoken link the **warrant**. This lesson shows how to find it, say it when it matters, and use it to understand why people disagree."},
    goals:[
      "Name the six parts of Toulmin’s model",
      "Find the warrant that links a reason to a claim",
@@ -242,7 +242,7 @@ ICA.addUnit({
     {h:"Your turn 3: say it with the link", body:[
       {h:"Your turn 3"},
       "Now say an argument out loud, with the warrant spoken, not hidden.",
-      {lab:"speak", task:"a1u11-l2-s1", t:"Your turn 3: an argument with its warrant", prompt:"In about 60 seconds, argue for one side of the book club question on the card. Give your claim with a qualifier, your grounds from the card, the warrant said out loud, and one “unless”. End by inviting the group to check your warrant.", seconds:60, textLabel:"Your card", text:"**The question:** should the book club meet every six weeks instead of every month?\n\n**Facts:** 14 members. Last year, on average 9 came to each meeting. In a quick poll, 8 said they don’t finish the book in four weeks. Meetings with fewer than 6 people often end early. Some members joined mainly for the regular evening out.\n\n**Your task (about 60 seconds):** claim with a qualifier · grounds · the warrant, out loud (“That matters because…”) · one “unless” · invite the group to check your warrant (“I’m assuming that… Is that fair?”).", rubric:["I gave a claim with a qualifier","I used at least one fact from the card as grounds","I said the warrant out loud","I gave one “unless”","I invited the group to check my warrant","The argument took about 60 seconds"], model:"I think we should probably keep meeting every month. Nine of us come on average, which is a healthy group."},
+      {lab:"speak", task:"a1u11-l2-s1", t:"Your turn 3: an argument with its warrant", prompt:"In about 60 seconds, argue for one side of the book club question on the card. Give your claim with a qualifier, your grounds from the card, the warrant said out loud, and one “unless”. End by inviting the group to check your warrant.", seconds:60, textLabel:"Your card", text:"**The question:** should the book club meet every six weeks instead of every month?\n\n**Facts:** 14 members. Last year, on average 9 came to each meeting. In a quick poll, 8 said they don’t finish the book in four weeks. Meetings with fewer than 6 people often end early. Some members joined mainly for the regular evening out.\n\n**Your task (about 60 seconds):** give your claim with a qualifier, then your grounds. Say the warrant out loud (“That matters because…”), and give one “unless”. Then invite the group to check your warrant (“I’m assuming that… Is that fair?”).", rubric:["I gave a claim with a qualifier","I used at least one fact from the card as grounds","I said the warrant out loud","I gave one “unless”","I invited the group to check my warrant","The argument took about 60 seconds"], model:"I think we should probably keep meeting every month. Nine of us come on average, which is a healthy group."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -259,10 +259,10 @@ ICA.addUnit({
    try:[
     {id:"a1u11-l2-x1", after:1, type:"match", q:"Match each part of Toulmin’s model with what it does.", pairs:[
       ["Claim","What you want people to accept","It is the conclusion of the argument."],
-      ["Grounds","The facts you start from","Also called data: the evidence you point to."],
+      ["Grounds","The facts you start from","Grounds are also called data: the evidence you point to."],
       ["Warrant","The general rule linking the facts to the claim","It lets you move from grounds to claim."],
-      ["Qualifier","How sure you are","Words such as “probably” or “in most cases”."],
-      ["Rebuttal (Toulmin’s sense)","When the claim would not hold","The “unless” part."]]},
+      ["Qualifier","How sure you are","It uses words such as “probably” or “in most cases”."],
+      ["Rebuttal (Toulmin’s sense)","When the claim would not hold","It is the “unless” part."]]},
     {id:"a1u11-l2-x2", after:2, type:"mcq", q:"“Let’s take the umbrella. The sky is getting dark.” What is the warrant?", options:[
       {t:"We should take the umbrella", why:"That is the claim."},
       {t:"The sky is getting dark", why:"That is the grounds."},
@@ -280,20 +280,20 @@ ICA.addUnit({
       {t:"“Can we just stop talking about it?”", why:"It ends the talk without settling anything."}]},
     {id:"a1u11-l2-x5", after:6, type:"sort", q:"Is each sentence a qualifier or a warrant?", buckets:["Qualifier","Warrant"], items:[
       {t:"“…in most cases…”", b:0, why:"It limits how strongly the claim is made."},
-      {t:"“…people learn better when they practice a little every day…”", b:1, why:"A general idea that could link grounds to a claim."},
+      {t:"“…people learn better when they practice a little every day…”", b:1, why:"It is a general idea that could link grounds to a claim."},
       {t:"“…for a small team like ours…”", b:0, why:"It limits where the claim holds."},
-      {t:"“…a cheaper option is better if the quality is the same…”", b:1, why:"A general rule linking facts to a choice."},
+      {t:"“…a cheaper option is better if the quality is the same…”", b:1, why:"It is a general rule that links facts to a choice."},
       {t:"“…probably…”", b:0, why:"It says how sure the speaker is."}]},
     {id:"a1u11-l2-x6", after:6, type:"mcq", q:"Which claim is hardest to disprove?", options:[
       {t:"“Everyone hates the new app.”", why:"One person who likes it disproves this."},
       {t:"“Most people in our office find the new app slower.”", ok:true, why:"The qualifier “most” and the limit “in our office” make it a claim one counterexample can’t knock down."},
-      {t:"“The new app is a total disaster for everyone.”", why:"Very strong, and easy to disprove."},
+      {t:"“The new app is a total disaster for everyone.”", why:"It is very strong, and easy to disprove."},
       {t:"“Nobody can use the new app.”", why:"One person using it disproves this."}]},
     {id:"a1u11-l2-x7", after:7, type:"order", q:"Put Joon-ho’s spoken argument in the order he said it.", items:[
       {t:"Claim with a qualifier: probably open at eight", why:"He starts with what he wants, and how sure he is."},
-      {t:"Grounds: $35 in sales, $60 in staff costs", why:"Then the facts."},
-      {t:"Warrant and backing: the same rule as weekday evenings", why:"Then the link, and why it is accepted."},
-      {t:"Unless: regulars who might stop coming", why:"Then what would change his mind."},
+      {t:"Grounds: $35 in sales, $60 in staff costs", why:"Then he gives the facts."},
+      {t:"Warrant and backing: the same rule as weekday evenings", why:"Then he gives the link, and why it is accepted."},
+      {t:"Unless: regulars who might stop coming", why:"Then he says what would change his mind."},
       {t:"A next step: ask the customers", why:"He ends with a way to check."}]},
     {id:"a1u11-l2-x8", after:8, type:"mcq", q:"When is it most useful to say the warrant out loud?", options:[
       {t:"In every sentence, so that nothing in the argument is ever hidden from anyone", why:"That makes speech slow and strange."},
@@ -391,7 +391,7 @@ ICA.addUnit({
     ]},
     {h:"Your own fallacies", body:[
       "Everyone uses fallacies, especially when tired, rushed or upset. Listen to your own speech for these warning words:",
-      {list:["**“So you’re saying…”** Are you about to make their view more extreme? Try: “Do you mean…?”","**“Either… or…”** Are there really only two options?","**“Always”, “never”, “everyone”** Would a qualifier be more honest?","**“What about…?”** Are you answering the point, or changing the subject?"]},
+      {list:["**“So you’re saying…”** Are you about to make their view more extreme? Try: “Do you mean…?”","**“Either… or…”** Are there really only two options?","**“Always”, “never”, “everyone”.** Would a qualifier be more honest?","**“What about…?”** Are you answering the point, or changing the subject?"]},
       "Unit 10 (“Persuasion and rhetoric”) shows [[false-urgency|false urgency]], [[loaded-language|loaded language]] and other pressure tactics that persuaders use on purpose. Most fallacies in daily life are not on purpose. That is one more reason to answer them kindly."
     ]},
     {h:"Common mistakes", body:[
@@ -412,7 +412,7 @@ ICA.addUnit({
       ["“We’ve always printed the reports.”","Appeal to tradition","Habit is offered as the only reason."]]},
     {id:"a1u11-l3-x2", after:2, type:"match", q:"Match each line with the fallacy it shows.", pairs:[
       ["“Either we hire two people, or the project fails.”","False dilemma","It hides options in between."],
-      ["“If we let one person work from home, soon nobody will come in.”","Slippery slope","A chain of steps with no evidence for each."],
+      ["“If we let one person work from home, soon nobody will come in.”","Slippery slope","It claims a chain of steps with no evidence for each one."],
       ["“I wore my lucky shirt and we won.”","False cause (post hoc)","After is not the same as because."],
       ["“My neighbor’s electric car broke down, so electric cars are unreliable.”","Hasty generalization","One case is taken as the rule."]]},
     {id:"a1u11-l3-x3", after:3, type:"mcq", q:"Which line is a reasonable argument, not a fallacy?", options:[
@@ -428,26 +428,26 @@ ICA.addUnit({
     {id:"a1u11-l3-x5", after:6, type:"mcq", q:"A colleague says, “Either we work this weekend, or we miss the deadline.” What is the best reply?", options:[
       {t:"“That’s a false dilemma.”", why:"A label can make the colleague defensive."},
       {t:"“Are those the only two options? Could we ask for two more days?”", ok:true, why:"A question that offers other options keeps the talk going."},
-      {t:"“You always panic about deadlines.”", why:"An attack on the person."},
+      {t:"“You always panic about deadlines.”", why:"This is an attack on the person."},
       {t:"“Fine, I’ll come in on Saturday and Sunday and get it done, whatever it takes.”", why:"It accepts the either-or without checking it."}]},
     {id:"a1u11-l3-x6", after:6, type:"sort", q:"Is each reply a calm question or correction, or a label or attack?", buckets:["Calm question or correction","Label or attack"], items:[
       {t:"“Could something else explain it?”", b:0, why:"It invites other causes without blaming anyone."},
-      {t:"“That’s textbook post hoc.”", b:1, why:"A label scores a point and invites defense."},
-      {t:"“That’s not quite what I said. Can I put it another way?”", b:0, why:"A calm correction of a straw man."},
-      {t:"“Typical. You twist everything.”", b:1, why:"An attack on the person."},
-      {t:"“How many cases is that based on?”", b:0, why:"A question about the evidence."}]},
+      {t:"“That’s textbook post hoc.”", b:1, why:"A label scores a point and makes the other person defend themselves."},
+      {t:"“That’s not quite what I said. Can I put it another way?”", b:0, why:"It is a calm correction of a straw man."},
+      {t:"“Typical. You twist everything.”", b:1, why:"It is an attack on the person."},
+      {t:"“How many cases is that based on?”", b:0, why:"It is a question about the evidence."}]},
     {id:"a1u11-l3-x7", after:8, type:"mcq", q:"In the residents’ meeting, how does Ikaika answer “If we put in speed bumps, next it’ll be cameras”?", options:[
       {t:"He calls it a slippery slope", why:"He never names a fallacy."},
-      {t:"He asks what makes the next step likely, and adds a fact", ok:true, why:"A question plus a fact about how cameras would be decided."},
+      {t:"He asks what makes the next step likely, and adds a fact", ok:true, why:"He asks a question and adds a fact about how cameras would be decided."},
       {t:"He agrees and drops the speed bumps", why:"He keeps the question open."},
       {t:"He tells Marcus he is being silly", why:"That would be an attack on the person."}]},
     {id:"a1u11-l3-x8", after:13, type:"spot", q:"Tap the phrases that are warning signs of a fallacy in your own speech.", ask:"is a warning sign", parts:[
       {t:"“So you’re saying…”", flag:true, why:"You may be about to make their view more extreme. Try “Do you mean…?”"},
-      " ",{t:"“Do you mean…?”", flag:false, why:"A fair check of what they said."},
+      " ",{t:"“Do you mean…?”", flag:false, why:"This is a fair check of what they said."},
       " ",{t:"“Either… or…”", flag:true, why:"Check whether there are really only two options."},
-      " ",{t:"“In most cases…”", flag:false, why:"A qualifier: often more honest."},
-      " ",{t:"“Everyone knows…”", flag:true, why:"A bandwagon warning sign."},
-      " ",{t:"“What makes you think so?”", flag:false, why:"A question that asks for reasons."}]}
+      " ",{t:"“In most cases…”", flag:false, why:"This is a qualifier, which is often more honest."},
+      " ",{t:"“Everyone knows…”", flag:true, why:"This is a warning sign of the bandwagon fallacy."},
+      " ",{t:"“What makes you think so?”", flag:false, why:"This question asks for reasons."}]}
    ],
    apply:{intro:"Listen for fallacies this week, in conversations, meetings, ads or interviews, and answer one with a question. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -551,16 +551,16 @@ ICA.addUnit({
       ["Consistency","Do other experts agree?","One expert against many is a warning sign."],
       ["Backup evidence","Is the opinion based on evidence?","Expertise should rest on something checkable."],
       ["Trustworthiness","Is the person reliable on this?","For example, do they gain something if we believe them?"]]},
-    {id:"a1u11-l4-x2", after:1, type:"mcq", q:"A famous footballer says a brand of insurance is the best value. Which critical question matters most?", options:[
-      {t:"Is he good at football?", why:"His skill at football is not in question."},
-      {t:"Is he an expert on insurance, and does he gain if we believe him?", ok:true, why:"Field and trustworthiness: he may be paid to say it, and he is not an insurance expert."},
+    {id:"a1u11-l4-x2", after:1, type:"mcq", q:"A famous soccer player says a brand of insurance is the best value. Which critical question matters most?", options:[
+      {t:"Is he good at soccer?", why:"His skill at soccer is not in question."},
+      {t:"Is he an expert on insurance, and does he gain if we believe him?", ok:true, why:"It checks field and trustworthiness: he may be paid to say it, and he is not an insurance expert."},
       {t:"Is he famous in other countries too?", why:"Fame is not expertise."},
       {t:"Did he say it on television?", why:"Where it was said matters less than who said it and why."}]},
     {id:"a1u11-l4-x3", after:2, type:"match", q:"Match each argument with the question that fits its pattern.", pairs:[
       ["“Three of my friends lost weight on this diet.”","How many cases? Are they typical?","Arguments from examples need enough typical cases."],
       ["“Since the new road opened, the shops have lost customers.”","Could something else explain it?","Arguments from cause need other causes ruled out."],
       ["“If we open late, we’ll attract more students.”","How likely is that? What else might happen?","Arguments from results need likely results."],
-      ["“The bike scheme worked in a city twice our size.”","How are the two places different?","Comparisons need relevant similarities."]]},
+      ["“The bike-share program worked in a city twice our size.”","How are the two places different?","Comparisons need relevant similarities."]]},
     {id:"a1u11-l4-x4", after:2, type:"mcq", q:"Someone answers “What would change your mind?” with “Nothing could.” What does that tell you?", options:[
       {t:"They have the strongest possible argument", why:"An answer of “nothing” says nothing about the strength of the argument."},
       {t:"The discussion is no longer about evidence", ok:true, why:"If no evidence could matter, more evidence won’t help. It may be time to discuss values, or to stop."},
@@ -573,14 +573,14 @@ ICA.addUnit({
       {t:"It uses an expert badly", why:"No expert is mentioned."}]},
     {id:"a1u11-l4-x6", after:7, type:"sort", q:"Does each question sound curious or hostile?", buckets:["Curious","Hostile"], items:[
       {t:"“That’s interesting. Where did you read it?”", b:0, why:"It asks for the source with interest."},
-      {t:"“Says who?”", b:1, why:"Short and challenging; it sounds like an attack."},
+      {t:"“Says who?”", b:1, why:"It is short and challenging, so it sounds like an attack."},
       {t:"“How sure are you, roughly?”", b:0, why:"It invites an honest answer about certainty."},
       {t:"“Why are you even pushing this?”", b:1, why:"It questions the motive, not the claim."},
       {t:"“What would help us check it?”", b:0, why:"It offers a shared next step."}]},
     {id:"a1u11-l4-x7", after:8, type:"mcq", q:"In the standing desk example, which question did Hamid ask that works for nearly any argument?", options:[
       {t:"“What’s the expert’s background?”", why:"That one fits arguments from experts."},
-      {t:"“What would make you think it isn’t worth it?”", ok:true, why:"A version of “What would change your mind?”, which fits nearly every pattern."},
-      {t:"“Did he say what it’s based on?”", why:"A good question, but it is about backup evidence for this expert."},
+      {t:"“What would make you think it isn’t worth it?”", ok:true, why:"It is a version of “What would change your mind?”, which fits nearly every pattern."},
+      {t:"“Did he say what it’s based on?”", why:"It is a good question, but it is about backup evidence for this expert."},
       {t:"“Can I ask about the video that you watched before the meeting?”", why:"It opens the topic; it doesn’t test the argument by itself."}]},
     {id:"a1u11-l4-x8", after:8, type:"mcq", q:"Your colleague can’t answer one of your critical questions. What is the fairest conclusion?", options:[
       {t:"The argument is now weaker, and it may be worth finding out more", ok:true, why:"An unanswered question weakens an argument; it doesn’t prove it wrong."},
@@ -673,7 +673,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: disagree out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l5-s1", t:"Your turn 3: polite and firm", prompt:"Disagree with the proposal on the card in about 45 seconds. Show you heard the other view, signal the disagreement clearly with a middle-strength phrase, give one reason with a fact from the card, and invite a reply. Then the organizer pushes back with no new reason: answer in one or two sentences, staying polite and firm.", seconds:45, textLabel:"Your card", text:"**The proposal:** the organizer of your neighborhood festival wants to stop selling food from local families’ stalls and hire one catering company instead, because “it’s simpler”.\n\n**Facts:** last year, 12 family stalls sold food. They raised about $2,000 for the festival fund. The caterer would charge $1,500. Some visitors say the family stalls are the best part.\n\n**Then the organizer says:** “Look, I’ve decided. It’s simpler.”\n\n**Your task (about 45 seconds):** heard · clear signal · one reason with a fact · invite a reply. Then answer the push-back, politely and firmly.", rubric:["I showed I heard the reason for the proposal","I signaled my disagreement clearly, not too softly and not too hard","I gave one reason with a fact from the card","I invited a reply","When pushed, I stayed polite and kept my view, without apologizing for it","The whole answer took about 45 seconds"], model:"I understand wanting it simpler; the festival is a lot of work. I see this one differently, though."},
+      {lab:"speak", task:"a1u11-l5-s1", t:"Your turn 3: polite and firm", prompt:"Disagree with the proposal on the card in about 45 seconds. Show you heard the other view, signal the disagreement clearly with a middle-strength phrase, give one reason with a fact from the card, and invite a reply. Then the organizer pushes back with no new reason: answer in one or two sentences, staying polite and firm.", seconds:45, textLabel:"Your card", text:"**The proposal:** the organizer of your neighborhood festival wants to stop selling food from local families’ stalls and hire one catering company instead, because “it’s simpler”.\n\n**Facts:** last year, 12 family stalls sold food. They raised about $2,000 for the festival fund. The caterer would charge $1,500. Some visitors say the family stalls are the best part.\n\n**Then the organizer says:** “Look, I’ve decided. It’s simpler.”\n\n**Your task (about 45 seconds):** show that you heard the other view, signal your disagreement clearly, give one reason with a fact, and invite a reply. Then answer the push-back, politely and firmly.", rubric:["I showed I heard the reason for the proposal","I signaled my disagreement clearly, not too softly and not too hard","I gave one reason with a fact from the card","I invited a reply","When pushed, I stayed polite and kept my view, without apologizing for it","The whole answer took about 45 seconds"], model:"I understand wanting it simpler; the festival is a lot of work. I see this one differently, though."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -690,9 +690,9 @@ ICA.addUnit({
    try:[
     {id:"a1u11-l5-x1", after:0, type:"sort", q:"Is each reply too soft, too hard, or polite and firm?", buckets:["Too soft","Polite and firm","Too hard"], items:[
       {t:"“Sure, whatever you think.”", b:0, why:"If you have a view, it disappears."},
-      {t:"“I see why you like it. I see it differently, because it doubles the cost.”", b:1, why:"Respect and a clear view, with a reason."},
+      {t:"“I see why you like it. I see it differently, because it doubles the cost.”", b:1, why:"It shows respect and a clear view, with a reason."},
       {t:"“That’s the worst idea I’ve heard all year.”", b:2, why:"The respect disappears."},
-      {t:"“I’m not sure that works for the night shift. Could we check with them?”", b:1, why:"A clear concern, softly said, with a next step."},
+      {t:"“I’m not sure that works for the night shift. Could we check with them?”", b:1, why:"It states a clear concern softly, with a next step."},
       {t:"“Sorry, sorry, it’s probably just me being silly.”", b:0, why:"The apology hides the view."}]},
     {id:"a1u11-l5-x2", after:1, type:"order", q:"Put the four parts of a good disagreement in order.", items:[
       {t:"Show you heard the other view", why:"People listen better once they feel heard."},
@@ -701,9 +701,9 @@ ICA.addUnit({
       {t:"Invite a reply", why:"It keeps the talk two-sided."}]},
     {id:"a1u11-l5-x3", after:2, type:"mcq", q:"Which phrase is in the middle of the scale: clear, but not very strong?", options:[
       {t:"“I strongly disagree.”", why:"This is at the strong end."},
-      {t:"“I see it differently.”", ok:true, why:"Clear that you disagree, without sounding harsh."},
-      {t:"“I wonder if, perhaps, maybe, we could possibly think about it.”", why:"So much softening that the disagreement may disappear."},
-      {t:"“That’s wrong.”", why:"Strong and blunt, with no softening."}]},
+      {t:"“I see it differently.”", ok:true, why:"It is clear that you disagree, without sounding harsh."},
+      {t:"“I wonder if, perhaps, maybe, we could possibly think about it.”", why:"It has so much softening that the disagreement may disappear."},
+      {t:"“That’s wrong.”", why:"It is strong and blunt, with no softening."}]},
     {id:"a1u11-l5-x4", after:5, type:"mcq", q:"According to Erin Meyer, what is true about how directly groups disagree?", options:[
       {t:"Every country has one fixed style that all its people follow", why:"Meyer describes tendencies, and she stresses that positions are relative."},
       {t:"Positions are relative: a group can seem direct to one visitor and indirect to another", ok:true, why:"It depends on what each visitor is used to."},
@@ -721,15 +721,15 @@ ICA.addUnit({
       {t:"Argue against it later, privately, with each person one at a time", why:"It may help in some groups, but it doesn’t test the idea together."}]},
     {id:"a1u11-l5-x7", after:7, type:"mcq", q:"A colleague repeats, more loudly, “We just need to do it my way,” with no new reason. What is a polite and firm reply?", options:[
       {t:"“OK, sorry, you’re right.”", why:"No new reason was given, so there is no reason to give up your view."},
-      {t:"“I hear you. I still think it’s too risky. Have I missed something?”", ok:true, why:"Acknowledges, repeats the view calmly, and stays open to a real new reason."},
+      {t:"“I hear you. I still think it’s too risky. Have I missed something?”", ok:true, why:"It acknowledges the other view, repeats yours calmly, and stays open to a real new reason."},
       {t:"“Shouting doesn’t make you right.”", why:"True, perhaps, but it turns the talk to the person."},
       {t:"Say nothing now, then quietly do it your own way later", why:"That avoids the disagreement instead of handling it."}]},
     {id:"a1u11-l5-x8", after:8, type:"spot", q:"Tap the parts of Nomvula’s polite and firm version that do these jobs: acknowledge, give a fact, offer another option.", ask:"does one of those jobs", parts:[
       {t:"“I can see why an earlier launch is attractive.", flag:true, why:"She acknowledges his reason."},
       " ",{t:"I’m worried about the testing, though.", flag:false, why:"This signals her concern clearly. It isn’t one of the three jobs asked for here."},
-      " ",{t:"We have three weeks of tests left, and moving the date would leave one.", flag:true, why:"A fact that supports her concern."},
-      " ",{t:"If we launch with untested features, support calls could go up.", flag:false, why:"A likely result; useful, but not one of the three jobs."},
-      " ",{t:"Could we launch the tested parts early and the rest on the original date?”", flag:true, why:"Another option."}]}
+      " ",{t:"We have three weeks of tests left, and moving the date would leave one.", flag:true, why:"This is a fact that supports her concern."},
+      " ",{t:"If we launch with untested features, support calls could go up.", flag:false, why:"This is a likely result. It is useful, but it isn’t one of the three jobs."},
+      " ",{t:"Could we launch the tested parts early and the rest on the original date?”", flag:true, why:"She offers another option."}]}
    ],
    apply:{intro:"Disagree once this week, politely and firmly, about something small: a plan, a time, a choice. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -811,7 +811,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: come in", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l6-s1", t:"Your turn 3: join the discussion", prompt:"Join the discussion on the card in about 30 seconds. Signal that you want to come in, link to the last point, make one point with one reason, and hand the turn back.", seconds:30, textLabel:"Your card", text:"**The discussion:** a language school is deciding whether evening classes should move online for the winter.\n\n**Akua:** “Online would save people the trip in the cold and dark.”\n\n**Stefan:** “But speaking practice is much harder on a screen.”\n\n**Noor:** “We could ask the students what they prefer.”\n\n(pause)\n\n**Your task (about 30 seconds):** signal · link to Noor’s point (or another) · one point, one reason · hand back.", rubric:["I signaled before coming in","I linked my point to what someone had just said","I made one point with one reason","I handed the turn back","I kept it to about 30 seconds"], model:"Can I add something? Building on Noor’s idea, we could ask the students and also offer a mix."},
+      {lab:"speak", task:"a1u11-l6-s1", t:"Your turn 3: join the discussion", prompt:"Join the discussion on the card in about 30 seconds. Signal that you want to come in, link to the last point, make one point with one reason, and hand the turn back.", seconds:30, textLabel:"Your card", text:"**The discussion:** a language school is deciding whether evening classes should move online for the winter.\n\n**Akua:** “Online would save people the trip in the cold and dark.”\n\n**Stefan:** “But speaking practice is much harder on a screen.”\n\n**Noor:** “We could ask the students what they prefer.”\n\n(pause)\n\n**Your task (about 30 seconds):** signal that you want to come in, and link to Noor’s point (or another one). Make one point with one reason, then hand the turn back.", rubric:["I signaled before coming in","I linked my point to what someone had just said","I made one point with one reason","I handed the turn back","I kept it to about 30 seconds"], model:"Can I add something? Building on Noor’s idea, we could ask the students and also offer a mix."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -836,18 +836,18 @@ ICA.addUnit({
       ["“When you say ‘soon’, do you mean this month?”","Ask","It clarifies a point."],
       ["“That fits with Mei’s point about parking.”","Connect","It links two points."],
       ["“So far we have three options.”","Summarize","It pulls the talk together."],
-      ["“I see that differently, because the bus stops at six.”","Disagree","A different view, with a reason."]]},
+      ["“I see that differently, because the bus stops at six.”","Disagree","It gives a different view, with a reason."]]},
     {id:"a1u11-l6-x3", after:2, type:"order", q:"Put the steps for coming into a discussion in order.", items:[
       {t:"Listen for a pause", why:"A transition point is the natural place to come in."},
-      {t:"Signal that you want to speak", why:"“Can I add something?”"},
-      {t:"Link to the last point", why:"So others can follow."},
-      {t:"Make one point with one reason", why:"The heart of the contribution."},
-      {t:"Hand the turn back", why:"Keeps the discussion open."}]},
+      {t:"Signal that you want to speak", why:"For example: “Can I add something?”"},
+      {t:"Link to the last point", why:"This lets others follow your point."},
+      {t:"Make one point with one reason", why:"This is the heart of the contribution."},
+      {t:"Hand the turn back", why:"It keeps the discussion open."}]},
     {id:"a1u11-l6-x4", after:2, type:"mcq", q:"Which opening links best to the discussion?", options:[
       {t:"“So, totally different topic, but…”", why:"It may be needed sometimes, but it doesn’t link."},
       {t:"“On Kemal’s point about the cost, …”", ok:true, why:"It names the last point, so listeners can follow."},
       {t:"“Anyway, I’ve been thinking about lots of different things this week, and…”", why:"It doesn’t connect to anything said."},
-      {t:"“Um.”", why:"A sound, not a link to anything said."}]},
+      {t:"“Um.”", why:"It is a sound, not a link to anything said."}]},
     {id:"a1u11-l6-x5", after:6, type:"mcq", q:"Dmitri has already spoken four times. Aisha hasn’t spoken. What should Dmitri do?", options:[
       {t:"Keep going: he has the most ideas", why:"Ideas that are never said can’t be weighed."},
       {t:"Wait, or invite her: “Aisha, what do you think?”", ok:true, why:"Making room helps the group hear more views."},
@@ -856,14 +856,14 @@ ICA.addUnit({
     {id:"a1u11-l6-x6", after:6, type:"sort", q:"Does each tip help someone who tends to stay quiet, or someone who tends to speak a lot?", buckets:["Stays quiet","Speaks a lot"], items:[
       {t:"Prepare one point before you arrive", b:0, why:"It makes coming in easier."},
       {t:"Count your turns", b:1, why:"It shows when you have spoken much more than others."},
-      {t:"Start with a question", b:0, why:"A low-risk way in."},
+      {t:"Start with a question", b:0, why:"It is a low-risk way in."},
       {t:"Let a pause be a pause", b:1, why:"Others may be thinking."},
-      {t:"Speak early", b:0, why:"Before the discussion speeds up."}]},
+      {t:"Speak early", b:0, why:"It is easier before the discussion speeds up."}]},
     {id:"a1u11-l6-x7", after:7, type:"spot", q:"Tap the parts of Wei Ling’s contribution that link, ask and hand back.", ask:"links, asks or hands back", parts:[
       {t:"“Can I add something?", flag:false, why:"This is the signal, not a link, a question about content or a hand-back."},
       " ",{t:"On the distance question:", flag:true, why:"This links to what Ryan just said."},
-      " ",{t:"the farm sends its own bus.", flag:false, why:"Her point: a fact, not a link."},
-      " ",{t:"Has anyone checked the museum’s prices?", flag:true, why:"A question that tests the comparison."},
+      " ",{t:"the farm sends its own bus.", flag:false, why:"This is her point, a fact. It isn’t a link."},
+      " ",{t:"Has anyone checked the museum’s prices?", flag:true, why:"This question tests the comparison."},
       " ",{t:"What do others think?”", flag:true, why:"She hands the turn back."}]},
     {id:"a1u11-l6-x8", after:8, type:"mcq", q:"On a video call, you and a colleague start speaking at the same moment. What is a good thing to say?", options:[
       {t:"Keep talking, louder", why:"Both of you will be hard to hear."},
@@ -897,7 +897,7 @@ ICA.addUnit({
       {lead:"Leading a discussion is not the same as having the answer."},
       "A [[facilitator|discussion leader, or facilitator]], looks after the process: the question, the time, who speaks, and the ending. The group looks after the content. If the leader talks most of the time, it is a talk, not a discussion.",
       {table:[["The leader’s job","Not the leader’s job"],["A clear question and a time limit","Giving their own view first"],["Making sure every voice is heard","Answering every point"],["Testing ideas with questions","Deciding alone and announcing it"],["A clear ending: decision or next step","Letting it stop when time runs out"]]},
-      "You may lead a book club, a class, a team meeting or a community group. Chairing formal meetings comes later, in Unit 13, Speaking at work and online. This lesson covers any discussion where people need to think together."
+      "You may lead a book club, a class, a team meeting or a community group. Chairing formal meetings comes later, in Unit 13 (“Speaking at work and online”). This lesson covers any discussion where people need to think together."
     ]},
     {h:"An opening question that works", body:[
       "The opening question shapes everything after it. A good one is open, specific and real: people can’t answer it with yes or no, it is about something concrete, and the leader doesn’t already know the answer.",
@@ -954,7 +954,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: open and close", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l7-s1", t:"Your turn 3: open and close a discussion", prompt:"Lead the discussion on the card in two parts, about 60 seconds in all. First, open it: purpose, time and outcome, one ground rule, the opening question, and how the first round will go. Then skip to the end and close it: a fair summary that includes the disagreement, the outcome, and who does what by when.", seconds:60, textLabel:"Your card", text:"**The group:** a community choir of 25 people.\n\n**The question:** how to choose songs for the spring concert.\n\n**Time:** 20 minutes. **Outcome wanted:** a way of choosing songs that everyone can accept.\n\n**For the closing, here is what was said:** most people want a vote on a shortlist. Two members worry that a vote will always pick the same popular style. The group agreed to try a shortlist from three different members, then a vote. Grace will collect the shortlist by next Tuesday.\n\n**Your task (about 60 seconds):** open (purpose, time, outcome, one rule, question, round) · then close (summary with the disagreement, outcome, who and when).", rubric:["I said the purpose, the time, the outcome wanted and one ground rule","I asked an open, specific question","I explained how the first round would work","My closing summary included the disagreement fairly","I said who does what by when","Both parts together took about 60 seconds (50 to 75)"], model:"Thanks for coming, everyone. We have twenty minutes to agree on how we’ll choose songs for the spring concert."},
+      {lab:"speak", task:"a1u11-l7-s1", t:"Your turn 3: open and close a discussion", prompt:"Lead the discussion on the card in two parts, about 60 seconds in all. First, open it: purpose, time and outcome, one ground rule, the opening question, and how the first round will go. Then skip to the end and close it: a fair summary that includes the disagreement, the outcome, and who does what by when.", seconds:60, textLabel:"Your card", text:"**The group:** a community choir of 25 people.\n\n**The question:** how to choose songs for the spring concert.\n\n**Time:** 20 minutes. **Outcome wanted:** a way of choosing songs that everyone can accept.\n\n**For the closing, here is what was said:** most people want a vote on a shortlist. Two members worry that a vote will always pick the same popular style. The group agreed to try a shortlist from three different members, then a vote. Grace will collect the shortlist by next Tuesday.\n\n**Your task (about 60 seconds):** first, open the discussion: give the purpose, the time, the outcome you want, one rule, the question and how the round will work. Then close it: sum up, including the disagreement, and say the outcome and who does what by when.", rubric:["I said the purpose, the time, the outcome wanted and one ground rule","I asked an open, specific question","I explained how the first round would work","My closing summary included the disagreement fairly","I said who does what by when","Both parts together took about 60 seconds (50 to 75)"], model:"Thanks for coming, everyone. We have twenty minutes to agree on how we’ll choose songs for the spring concert."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -974,12 +974,12 @@ ICA.addUnit({
       {t:"Answering every point people make", b:1, why:"The group discusses; the leader looks after the process."},
       {t:"Setting a time limit", b:0, why:"Time is part of the process."},
       {t:"Giving their own view first", b:1, why:"It can steer the group before others have spoken."},
-      {t:"Ending with a clear outcome", b:0, why:"A decision, options or a next step."}]},
+      {t:"Ending with a clear outcome", b:0, why:"The outcome can be a decision, options or a next step."}]},
     {id:"a1u11-l7-x2", after:1, type:"mcq", q:"Which opening question is most likely to start a real discussion?", options:[
       {t:"“Any thoughts on the new schedule?”", why:"It is too vague: it’s easy to say nothing."},
-      {t:"“What would a better schedule need to do for you?”", ok:true, why:"Open, specific and real: everyone has an answer, and the leader doesn’t know it yet."},
-      {t:"“Isn’t the new schedule better than the old one we had last year?”", why:"A leading question: it tells people which answer you want."},
-      {t:"“Do you like the schedule?”", why:"Yes or no, and it invites a short answer."}]},
+      {t:"“What would a better schedule need to do for you?”", ok:true, why:"It is open, specific and real: everyone has an answer, and the leader doesn’t know it yet."},
+      {t:"“Isn’t the new schedule better than the old one we had last year?”", why:"It is a leading question: it tells people which answer you want."},
+      {t:"“Do you like the schedule?”", why:"It is a yes-or-no question, and it invites a short answer."}]},
     {id:"a1u11-l7-x3", after:2, type:"mcq", q:"Why start with a round, one short answer from each person?", options:[
       {t:"It gets every voice in early", ok:true, why:"Early balance makes later contributions easier for everyone."},
       {t:"It saves time, so the meeting can finish early", why:"It takes a few minutes; the point is balance, not speed."},
@@ -993,7 +993,7 @@ ICA.addUnit({
       {t:"Close: decide, who does what, by when", why:"End with a clear outcome."}]},
     {id:"a1u11-l7-x5", after:6, type:"mcq", q:"Bruno has spoken five times in ten minutes. Two people haven’t spoken. What is the best thing for the leader to say?", options:[
       {t:"“Bruno, you talk too much.”", why:"It embarrasses him and may start a quarrel."},
-      {t:"“Thanks, Bruno. Let me hold that and hear from a few others first.”", ok:true, why:"Kind, clear and it makes room."},
+      {t:"“Thanks, Bruno. Let me hold that and hear from a few others first.”", ok:true, why:"It is kind and clear, and it makes room."},
       {t:"Nothing: the people who haven’t spoken can always choose to speak up", why:"Some people need an invitation, especially in a fast discussion."},
       {t:"“Let’s end the meeting.”", why:"That doesn’t solve the balance problem."}]},
     {id:"a1u11-l7-x6", after:6, type:"mcq", q:"Everyone seems to agree with a plan, but nobody looks excited. Which question best checks for hidden doubts?", options:[
@@ -1007,11 +1007,11 @@ ICA.addUnit({
       {t:"Tell the person firmly that rent is off topic and not important enough for this group", why:"It may be important; it’s just not for now."},
       {t:"Ignore it and hope they stop", why:"The person may feel unheard and raise it again."}]},
     {id:"a1u11-l7-x8", after:8, type:"spot", q:"Tap the parts of this closing that do the four closing jobs: summarize, outcome, next step, thanks.", ask:"does a closing job", parts:[
-      {t:"“So, most of us prefer Saturdays, and two people prefer Sundays.", flag:true, why:"A fair summary, including the disagreement."},
+      {t:"“So, most of us prefer Saturdays, and two people prefer Sundays.", flag:true, why:"This is a fair summary, including the disagreement."},
       " ",{t:"I’m a Saturday person myself.", flag:false, why:"The leader’s own view isn’t one of the closing jobs."},
-      " ",{t:"We’ll try Saturdays for two months.", flag:true, why:"The outcome."},
-      " ",{t:"Lucía will book the hall by Friday.", flag:true, why:"Who does what by when."},
-      " ",{t:"Thanks, everyone.”", flag:true, why:"Thanks."}]}
+      " ",{t:"We’ll try Saturdays for two months.", flag:true, why:"This is the outcome."},
+      " ",{t:"Lucía will book the hall by Friday.", flag:true, why:"This says who does what by when."},
+      " ",{t:"Thanks, everyone.”", flag:true, why:"This thanks the group."}]}
    ],
    apply:{intro:"Lead one short discussion this week, or one part of one: a family decision, a group chat, a team meeting, a club. You can do this at any time and come back to the lesson later.",
     tasks:[
@@ -1096,12 +1096,12 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: first speaker", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l8-s1", t:"Your turn 3: an opening speech", prompt:"Give a first-speaker opening for the side on the card, in about 60 seconds. Greet the chair and the house, define the key words fairly, state your side’s line in one sentence, and give two arguments with a reason and a fact each. End with a one-sentence summary.", seconds:60, textLabel:"Your card", text:"**Motion:** This house would replace the school’s end-of-year exams with a final project.\n\n**Your side:** choose proposition or opposition.\n\n**Facts both sides can use (invented):** at this school, 30% of students say exam stress affects their sleep. Projects take about 20 hours of teacher marking per class; exams take about 8. Universities and employers know how to compare exam grades. A project lets students show research and teamwork.\n\n**Your task (about 60 seconds):** greet · define fairly · your line in one sentence · two arguments, each with a reason and a fact · one-sentence summary.", rubric:["I greeted the chair and the house","I defined the key words fairly","I stated my side’s line in one sentence","I gave two arguments, each with a reason and a fact from the card","I ended with a one-sentence summary","The speech took about 60 seconds"], model:"Madam Chair, members of the house. By “final project”, we mean a piece of work over several weeks, marked by teachers."},
+      {lab:"speak", task:"a1u11-l8-s1", t:"Your turn 3: an opening speech", prompt:"Give a first-speaker opening for the side on the card, in about 60 seconds. Greet the chair and the house, define the key words fairly, state your side’s line in one sentence, and give two arguments with a reason and a fact each. End with a one-sentence summary.", seconds:60, textLabel:"Your card", text:"**Motion:** This house would replace the school’s end-of-year exams with a final project.\n\n**Your side:** choose proposition or opposition.\n\n**Facts both sides can use (invented):** at this school, 30% of students say exam stress affects their sleep. Projects take about 20 hours of teacher grading per class; exams take about 8. Universities and employers know how to compare exam grades. A project lets students show research and teamwork.\n\n**Your task (about 60 seconds):** greet the chair and the house, and define the key words fairly. Give your line in one sentence, then two arguments, each with a reason and a fact. End with a one-sentence summary.", rubric:["I greeted the chair and the house","I defined the key words fairly","I stated my side’s line in one sentence","I gave two arguments, each with a reason and a fact from the card","I ended with a one-sentence summary","The speech took about 60 seconds"], model:"Madam Chair, members of the house. By “final project”, we mean a piece of work over several weeks, marked by teachers."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“Madam Chair, members of the house. By ‘final project’, we mean a piece of research or practical work over several weeks, marked by teachers, instead of the written exams in June. Our line: school should test what students can do, not only how they perform on one day.\nFirst, health. Thirty percent of our students say exam stress affects their sleep. A project spreads the work over weeks, so the pressure is spread too.\nSecond, skills. A project lets students show research and teamwork, which an exam can’t measure.\nSo: less stress, and a fuller picture of what students can do. For these reasons, we support the motion.”", label:"Model answer (proposition, about 60 seconds)"},
-      "If you chose the opposition, your arguments might be about fairness and comparison (universities know how to read exam grades) and teacher time (20 hours of marking instead of 8). Check your take against the rubric."
+      {ex:"“Madam Chair, members of the house. By ‘final project’, we mean a piece of research or practical work over several weeks, graded by teachers, instead of the written exams in June. Our line: school should test what students can do, not only how they perform on one day.\nFirst, health. Thirty percent of our students say exam stress affects their sleep. A project spreads the work over weeks, so the pressure is spread too.\nSecond, skills. A project lets students show research and teamwork, which an exam can’t measure.\nSo: less stress, and a fuller picture of what students can do. For these reasons, we support the motion.”", label:"Model answer (proposition, about 60 seconds)"},
+      "If you chose the opposition, your arguments might be about fairness and comparison (universities know how to read exam grades) and teacher time (20 hours of grading instead of 8). Check your take against the rubric."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Defining the motion so the other side can’t argue","Define it the way a reasonable person would expect"],["Making a speech as a point of information","One short question, under 15 seconds"],["Adding new arguments in the last speech","Sum up the main clashes"],["Judging by which side you already agreed with","Judge the arguments made in the room"],["Going over time","Watch the timekeeper; finish your sentence and stop"]]}
@@ -1131,9 +1131,9 @@ ICA.addUnit({
       {t:"Argue against Opening Government", why:"They are on the same side and must stay consistent with it."},
       {t:"Stay silent unless asked a question", why:"Both closing speakers give full speeches."}]},
     {id:"a1u11-l8-x4", after:4, type:"match", q:"Match each format with its description.", pairs:[
-      ["British Parliamentary","Four teams of two, seven-minute speeches","Two teams on each side."],
-      ["Lincoln–Douglas","One against one, often about values","A value and a criterion are common."],
-      ["Karl Popper","Two teams of three, with cross-examinations","Six speeches of 5 or 6 minutes."]]},
+      ["British Parliamentary","Four teams of two, seven-minute speeches","There are two teams on each side."],
+      ["Lincoln–Douglas","One against one, often about values","Debaters often use a value and a criterion."],
+      ["Karl Popper","Two teams of three, with cross-examinations","There are six speeches of 5 or 6 minutes."]]},
     {id:"a1u11-l8-x5", after:3, type:"mcq", q:"In the NSDA’s Lincoln–Douglas format, which speech is the longest?", options:[
       {t:"The affirmative constructive", why:"It is 6 minutes."},
       {t:"The negative constructive", ok:true, why:"It is 7 minutes, and it has to both build the negative case and answer the affirmative."},
@@ -1150,7 +1150,7 @@ ICA.addUnit({
       {t:"Sum up the main clashes without new arguments", why:"The last speaker weighs what was said."}]},
     {id:"a1u11-l8-x8", after:9, type:"mcq", q:"You are speaking, and an opponent stands: “Point of information?” You are in the middle of an important argument. What do you say?", options:[
       {t:"“Sit down, please, you’re interrupting me.”", why:"It is too sharp; offering a point is allowed."},
-      {t:"“Not at the moment, thank you.”", ok:true, why:"A polite decline. You can take one later."},
+      {t:"“Not at the moment, thank you.”", ok:true, why:"This is a polite decline. You can take one later."},
       {t:"Ignore them completely", why:"A short, polite decline is expected."},
       {t:"Stop your argument and answer at length, then forget where you were before", why:"If you accept, answer briefly and go back to your speech."}]}
    ],
@@ -1234,11 +1234,11 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: rebut out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l9-s1", t:"Your turn 3: a fair rebuttal", prompt:"Rebut the argument on the card in about 60 seconds. First restate it fairly and ask if that’s fair. Say one thing you agree with. Then use the four steps (they say, but, because, therefore), and finish with one “even if” sentence that weighs your point against theirs.", seconds:60, textLabel:"Your card", text:"**The motion:** our community pool should open at 6 a.m. instead of 8 a.m.\n\n**The other side said:** “Opening at six would cost an extra $9,000 a year for staff. Only about fifteen people have asked for it. That money could repair the changing rooms, which everyone uses.”\n\n**Facts you can use:** several local workers start their shifts at 8 and can’t swim after work because the pool is crowded with classes. A trial at another pool had about 40 early swimmers a day after two months. The changing rooms repair is already in next year’s budget.\n\n**Your task (about 60 seconds):** restate fairly · “Is that fair?” · one point of agreement · they say, but, because, therefore · one “even if”.", rubric:["I restated their argument fairly and checked it","I said one thing I agree with","I used the four steps: they say, but, because, therefore","I aimed at their evidence or their warrant with a fact from the card","I weighed my point with one “even if” sentence","The rebuttal took about 60 seconds"], model:"As I understand it, the other side says six o’clock would cost nine thousand dollars a year for only fifteen people. Is that fair?"},
+      {lab:"speak", task:"a1u11-l9-s1", t:"Your turn 3: a fair rebuttal", prompt:"Rebut the argument on the card in about 60 seconds. First restate it fairly and ask if that’s fair. Say one thing you agree with. Then use the four steps (they say, but, because, therefore), and finish with one “even if” sentence that weighs your point against theirs.", seconds:60, textLabel:"Your card", text:"**The motion:** our community pool should open at 6 a.m. instead of 8 a.m.\n\n**The other side said:** “Opening at six would cost an extra $9,000 a year for staff. Only about fifteen people have asked for it. That money could repair the locker rooms, which everyone uses.”\n\n**Facts you can use:** several local workers start their shifts at 8 and can’t swim after work because the pool is crowded with classes. A trial at another pool had about 40 early swimmers a day after two months. The locker room repair is already in next year’s budget.\n\n**Your task (about 60 seconds):** restate their argument fairly and ask, “Is that fair?” Say one thing you agree with. Then answer with they say, but, because, therefore, and add one “even if”.", rubric:["I restated their argument fairly and checked it","I said one thing I agree with","I used the four steps: they say, but, because, therefore","I aimed at their evidence or their warrant with a fact from the card","I weighed my point with one “even if” sentence","The rebuttal took about 60 seconds"], model:"As I understand it, the other side says six o’clock would cost nine thousand dollars a year for only fifteen people. Is that fair?"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“As I understand it, the other side says an early opening would cost nine thousand dollars a year for only about fifteen people, money that could fix the changing rooms. Is that fair? … I agree nine thousand is real money. But fifteen people asked before anyone offered it. When another pool tried it, about forty swimmers came every day after two months. That’s because early opening is the only time many shift workers can swim; after work, the pool is full of classes. And the changing rooms are already in next year’s budget. So even if the cost is real, it buys a pool that more of the town can actually use.”", label:"Model answer (about 60 seconds)"},
+      {ex:"“As I understand it, the other side says an early opening would cost nine thousand dollars a year for only about fifteen people, money that could fix the locker rooms. Is that fair? … I agree nine thousand is real money. But fifteen people asked before anyone offered it. When another pool tried it, about forty swimmers came every day after two months. That’s because early opening is the only time many shift workers can swim; after work, the pool is full of classes. And the locker rooms are already in next year’s budget. So even if the cost is real, it buys a pool that more of the town can actually use.”", label:"Model answer (about 60 seconds)"},
       "Your words will be different. Check especially the first ten seconds: would the other side say your summary was fair?"
     ]},
     {h:"Common mistakes", body:[
@@ -1252,18 +1252,18 @@ ICA.addUnit({
     {id:"a1u11-l9-x1", after:1, type:"order", q:"Put Rapoport’s rules, as Dennett described them, in order.", items:[
       {t:"Restate their position so well they would thank you", why:"Start by showing you understand it at its best."},
       {t:"List points of agreement", why:"Then show where you agree."},
-      {t:"Mention what you learned from them", why:"Then give credit."},
+      {t:"Mention what you learned from them", why:"Then give them credit."},
       {t:"Only then, rebut or criticize", why:"Criticism comes last."}]},
     {id:"a1u11-l9-x2", after:1, type:"mcq", q:"What is a steelman?", options:[
       {t:"A very strong attack on the other side", why:"It is about how you restate their view, not how hard you attack."},
-      {t:"The strongest, fairest version of the other side’s view", ok:true, why:"The opposite of a straw man."},
+      {t:"The strongest, fairest version of the other side’s view", ok:true, why:"A steelman is the opposite of a straw man."},
       {t:"A speaker who never changes their mind, however good the other side’s arguments are", why:"That is stubbornness, not a steelman."},
-      {t:"The judge in a debate", why:"Not related."}]},
+      {t:"The judge in a debate", why:"A steelman has nothing to do with judging."}]},
     {id:"a1u11-l9-x3", after:2, type:"match", q:"Match each step of the four-step pattern with an example.", pairs:[
-      ["They say…","“They say the new bus route saves time.”","Their point, fairly."],
-      ["But…","“But it skips the hospital stop.”","Your answer, in one sentence."],
-      ["Because…","“Because the new route uses the highway.”","Your reason or evidence."],
-      ["Therefore…","“So patients and staff would need two buses.”","Why it matters for the decision."]]},
+      ["They say…","“They say the new bus route saves time.”","It states their point fairly."],
+      ["But…","“But it skips the hospital stop.”","It gives your answer in one sentence."],
+      ["Because…","“Because the new route uses the highway.”","It gives your reason or evidence."],
+      ["Therefore…","“So patients and staff would need two buses.”","It says why your answer matters for the decision."]]},
     {id:"a1u11-l9-x4", after:3, type:"match", q:"Match each rebuttal with where it aims.", pairs:[
       ["“That survey is from 2015. Things have changed.”","The evidence","It questions how current the figure is."],
       ["“That assumes the cheapest option is always best.”","The warrant","It names and questions the hidden link."],
@@ -1272,10 +1272,10 @@ ICA.addUnit({
     {id:"a1u11-l9-x5", after:4, type:"mcq", q:"Which sentence weighs, rather than denies?", options:[
       {t:"“That’s simply not true.”", why:"This denies, with no reason."},
       {t:"“Even if it costs more at first, the savings come back every week.”", ok:true, why:"It accepts part of their point and compares the size of the two effects."},
-      {t:"“You don’t understand the issue.”", why:"An attack on the person."},
+      {t:"“You don’t understand the issue.”", why:"This is an attack on the person."},
       {t:"“Let me talk about my own argument instead.”", why:"It changes the subject instead of comparing."}]},
     {id:"a1u11-l9-x6", after:4, type:"sort", q:"Is each one a useful weighing question?", buckets:["Useful for weighing","Not useful for weighing"], items:[
-      {t:"How many people does each effect reach?", b:0, why:"Size matters."},
+      {t:"How many people does each effect reach?", b:0, why:"The size of an effect matters."},
       {t:"How likely is each effect?", b:0, why:"An unlikely harm weighs less."},
       {t:"Which speaker is more popular?", b:1, why:"Popularity says nothing about the effects."},
       {t:"Can the harm be undone?", b:0, why:"Lasting harms weigh more."},
@@ -1382,7 +1382,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: change your mind out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u11-l10-s1", t:"Your turn 3: an honest update", prompt:"You argued for the plan on the card. Now you have heard new information. In about 45 seconds, say how your view has changed (fully or partly), give the reason, say what you still think, credit the person who raised it, and suggest what to do next.", seconds:45, textLabel:"Your card", text:"**What you argued last week:** your apartment building should replace the old washing machines with cheaper new ones, model A, to save $1,200.\n\n**New information from your neighbor Tobiah:** model A uses about twice as much water. Over five years, the extra water would cost about $1,500. Model B costs $1,200 more but uses less water.\n\n**What you still think:** the old machines must go soon; two have broken this year.\n\n**Your task (about 45 seconds):** how your view changed · the reason · what you still think · credit to Tobiah · a next step.", rubric:["I said clearly how my view had changed, fully or partly","I gave the reason: the water cost","I said what I still think","I gave credit to the person who raised it","I suggested a next step","The update took about 45 seconds"], model:"Tobiah’s numbers have changed my mind about which machines to buy. I hadn’t looked at the water."},
+      {lab:"speak", task:"a1u11-l10-s1", t:"Your turn 3: an honest update", prompt:"You argued for the plan on the card. Now you have heard new information. In about 45 seconds, say how your view has changed (fully or partly), give the reason, say what you still think, credit the person who raised it, and suggest what to do next.", seconds:45, textLabel:"Your card", text:"**What you argued last week:** your apartment building should replace the old washing machines with cheaper new ones, model A, to save $1,200.\n\n**New information from your neighbor Tobiah:** model A uses about twice as much water. Over five years, the extra water would cost about $1,500. Model B costs $1,200 more but uses less water.\n\n**What you still think:** the old machines must go soon; two have broken this year.\n\n**Your task (about 45 seconds):** say how your view changed and why, and what you still think. Give credit to Tobiah, and suggest a next step.", rubric:["I said clearly how my view had changed, fully or partly","I gave the reason: the water cost","I said what I still think","I gave credit to the person who raised it","I suggested a next step","The update took about 45 seconds"], model:"Tobiah’s numbers have changed my mind about which machines to buy. I hadn’t looked at the water."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1404,7 +1404,7 @@ ICA.addUnit({
       {t:"Treating any change of mind as losing", b:1, why:"It turns arguments into contests."}]},
     {id:"a1u11-l10-x2", after:1, type:"mcq", q:"In Leary and colleagues’ studies, what did people higher in intellectual humility do better?", options:[
       {t:"Win more arguments", why:"The studies were about judging arguments, not winning them."},
-      {t:"Tell strong arguments from weak ones", ok:true, why:"For example, arguments about the benefits of flossing."},
+      {t:"Tell strong arguments from weak ones", ok:true, why:"They did this even with arguments about the benefits of flossing."},
       {t:"Remember more facts about politics", why:"That was not what was measured."},
       {t:"Speak more confidently in public", why:"Intellectual humility is not about speaking confidence."}]},
     {id:"a1u11-l10-x3", after:1, type:"mcq", q:"What did Leary and colleagues find about intellectual humility in different groups?", options:[
@@ -1428,9 +1428,9 @@ ICA.addUnit({
       {t:"“Trust your first impression”", why:"That was not one of the instructions."},
       {t:"“Ask an expert before you decide anything about the evidence”", why:"That was not one of the instructions."}]},
     {id:"a1u11-l10-x7", after:8, type:"match", q:"Match each situation with a fitting thing to say.", pairs:[
-      ["You now fully agree","“You’ve changed my mind. The numbers are clearer than I thought.”","A full update, with the reason."],
-      ["You agree with part","“I still think we need a rule, but I’m less sure it should be this strict.”","A partial update, specific about which part."],
-      ["You need to check","“Good point. Let me check it and come back to you.”","An honest delay, not a refusal."]]},
+      ["You now fully agree","“You’ve changed my mind. The numbers are clearer than I thought.”","It is a full update, with the reason."],
+      ["You agree with part","“I still think we need a rule, but I’m less sure it should be this strict.”","It is a partial update that says which part changed."],
+      ["You need to check","“Good point. Let me check it and come back to you.”","It is an honest delay, not a refusal."]]},
     {id:"a1u11-l10-x8", after:9, type:"sort", q:"Is each one a good reason to change your mind, or not a reason?", buckets:["Good reason","Not a reason"], items:[
       {t:"New, reliable figures that contradict your view", b:0, why:"Evidence is exactly what should move your dial."},
       {t:"The same claim repeated more loudly", b:1, why:"Repetition makes things feel true without making them true."},
@@ -1484,7 +1484,7 @@ ICA.addUnit({
     {h:"Your turn 2: the opening speech", body:[
       {h:"Your turn 2"},
       "Record your opening speech from your card.",
-      {lab:"speak", task:"a1u11-l11-s1", t:"Your turn 2: opening speech", prompt:"Give the opening speech for your side of the motion, in about 90 seconds. Greet the chair and audience, define the motion fairly, state your line, give two arguments with facts from the card and their warrants, use a qualifier or an “unless”, and end with a one-sentence summary.", seconds:90, textLabel:"Your card", text:"**Motion:** This town would make its main shopping street car-free on Saturdays.\n\n**The facts (invented):**\n\n- Residents’ survey (400): 52% for, 38% against, 10% unsure.\n\n- Shop owners (30): 6 for, 15 against, 9 unsure.\n\n- Summer trial: about 18% more people walking; cafés’ sales up; two shops selling heavy goods reported lower sales.\n\n- Deliveries allowed before 10 a.m.\n\n- 4 disabled parking spaces move about 150 meters to a side street.\n\n- One bus route goes around the street: about 4 minutes longer.\n\n- Parking garage 300 meters away, 200 spaces, usually about half empty on Saturdays.\n\n**Your opening (about 90 seconds):** greet · define fairly · your line · argument 1 + fact + warrant · argument 2 + fact + warrant · a qualifier or an “unless” · one-sentence summary.", rubric:["I defined the motion fairly","I stated my side’s line in one sentence","I gave two arguments, each with a fact from the card","I said the warrant for at least one argument","I used a qualifier or an “unless”","I finished with a one-sentence summary in about 90 seconds (75 to 105)"], model:"Chair, friends. By car-free on Saturdays, we mean from ten in the morning to six in the evening, with deliveries before ten."},
+      {lab:"speak", task:"a1u11-l11-s1", t:"Your turn 2: opening speech", prompt:"Give the opening speech for your side of the motion, in about 90 seconds. Greet the chair and audience, define the motion fairly, state your line, give two arguments with facts from the card and their warrants, use a qualifier or an “unless”, and end with a one-sentence summary.", seconds:90, textLabel:"Your card", text:"**Motion:** This town would make its main shopping street car-free on Saturdays.\n\n**The facts (invented):**\n\n- Residents’ survey (400): 52% for, 38% against, 10% unsure.\n\n- Shop owners (30): 6 for, 15 against, 9 unsure.\n\n- Summer trial: about 18% more people walking; cafés’ sales up; two shops selling heavy goods reported lower sales.\n\n- Deliveries allowed before 10 a.m.\n\n- 4 disabled parking spaces move about 150 meters to a side street.\n\n- One bus route goes around the street: about 4 minutes longer.\n\n- Parking garage 300 meters away, 200 spaces, usually about half empty on Saturdays.\n\n**Your opening (about 90 seconds):** greet the chair and audience, define the motion fairly and give your line. Then give two arguments, each with a fact and its warrant. Use a qualifier or an “unless”, and end with a one-sentence summary.", rubric:["I defined the motion fairly","I stated my side’s line in one sentence","I gave two arguments, each with a fact from the card","I said the warrant for at least one argument","I used a qualifier or an “unless”","I finished with a one-sentence summary in about 90 seconds (75 to 105)"], model:"Chair, friends. By car-free on Saturdays, we mean from ten in the morning to six in the evening, with deliveries before ten."},
       "Play it back once and use the rubric. A model opening for the side for the motion is at the start of the next part."
     ]},
     {h:"Model opening (for)", body:[
@@ -1494,7 +1494,7 @@ ICA.addUnit({
     {h:"Your turn 3: rebuttal and closing", body:[
       {h:"Your turn 3"},
       "Now answer the other side. Read the opening on the card that argues **against your side**. Then record a rebuttal and a closing.",
-      {lab:"speak", task:"a1u11-l11-s2", t:"Your turn 3: rebuttal and closing", prompt:"Answer the other side’s opening on the card, in about 90 seconds: about 60 seconds of rebuttal and about 30 seconds of closing. Restate their strongest argument fairly, concede what is true, answer it with the four steps, weigh with “even if”, and answer any fallacy with a question, not a label. Then close: the main clash and why your side wins it, with no new arguments.", seconds:90, textLabel:"The other side’s opening", text:"**If you argued FOR, answer this (against):**\n\n“Half of the shop owners on this street are against this plan, and they know their customers. The two shops selling heavy goods lost sales in the trial: you can’t carry a bookcase 300 meters. Disabled drivers would park 150 meters away. And honestly, either we keep the street open to cars, or we watch it turn into a street of cafés and nothing else.”\n\n**If you argued AGAINST, answer this (for):**\n\n“The trial brought about 18% more people onto the street, and cafés sold more. The parking garage is half empty on Saturdays, so nobody loses parking. And every successful town center has done this, so we should too.”\n\n**Your rebuttal and closing (about 90 seconds):** restate fairly · concede · four steps · “even if” · a question for any fallacy · close on the main clash.", rubric:["I restated their strongest argument fairly","I conceded something true","I used the four steps (they say, but, because, therefore)","I weighed with an “even if” sentence","I answered a fallacy with a question, not a label","My closing named the main clash and added no new arguments"], model:"Their strongest point is the heavy-goods shops. They lost sales in the trial, and that’s real."},
+      {lab:"speak", task:"a1u11-l11-s2", t:"Your turn 3: rebuttal and closing", prompt:"Answer the other side’s opening on the card, in about 90 seconds: about 60 seconds of rebuttal and about 30 seconds of closing. Restate their strongest argument fairly, concede what is true, answer it with the four steps, weigh with “even if”, and answer any fallacy with a question, not a label. Then close: the main clash and why your side wins it, with no new arguments.", seconds:90, textLabel:"The other side’s opening", text:"**If you argued FOR, answer this (against):**\n\n“Half of the shop owners on this street are against this plan, and they know their customers. The two shops selling heavy goods lost sales in the trial: you can’t carry a bookcase 300 meters. Disabled drivers would park 150 meters away. And honestly, either we keep the street open to cars, or we watch it turn into a street of cafés and nothing else.”\n\n**If you argued AGAINST, answer this (for):**\n\n“The trial brought about 18% more people onto the street, and cafés sold more. The parking garage is half empty on Saturdays, so nobody loses parking. And every successful town center has done this, so we should too.”\n\n**Your rebuttal and closing (about 90 seconds):** restate their strongest argument fairly, concede what is true, and answer with the four steps and an “even if”. Answer any fallacy with a question. Then close on the main clash.", rubric:["I restated their strongest argument fairly","I conceded something true","I used the four steps (they say, but, because, therefore)","I weighed with an “even if” sentence","I answered a fallacy with a question, not a label","My closing named the main clash and added no new arguments"], model:"Their strongest point is the heavy-goods shops. They lost sales in the trial, and that’s real."},
       "A model rebuttal and closing (for the motion) is at the start of the next part."
     ]},
     {h:"Model rebuttal and closing (for)", body:[
@@ -1515,7 +1515,7 @@ ICA.addUnit({
     {h:"Keeping the skill", body:[
       "You argue, discuss and decide things with other people every week. Some habits to keep:",
       {list:["**Ask “Why do you think so?”** before you answer.","**Say your warrant** when people agree on the facts but still disagree.","**Answer fallacies with questions,** not labels.","**Restate the other side** until they say “Yes, that’s it.”","**Move your dial,** and say so out loud when you do."]},
-      "A fast discussion often asks you to speak without much preparation. You will practice that next, in Unit 12, Stories, impromptu speaking and nerves."
+      "A fast discussion often asks you to speak without much preparation. You will practice that next, in Unit 12 (“Stories, impromptu speaking and nerves”)."
     ]},
     {h:"Key words from the unit", body:[
       {terms:["warrant","qualifier","steelman","four-step-refutation","weighing","intellectual-humility"]}
@@ -1523,19 +1523,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u11-l11-x1", after:0, type:"match", q:"Match each part of a debate speech with the lesson tool that fits it best.", pairs:[
-      ["Defining the motion","A fair definition a reasonable person would accept","Lesson 8."],
-      ["Answering the other side","Restate fairly, then four steps","Lesson 9."],
-      ["Making your claim harder to attack","A qualifier and an “unless”","Lesson 2."],
-      ["Hearing “Either… or…”","Ask: “Are those the only two options?”","Lesson 3."]]},
+      ["Defining the motion","A fair definition a reasonable person would accept","Lesson 8 covers fair definitions."],
+      ["Answering the other side","Restate fairly, then four steps","Lesson 9 covers fair restatement and the four steps."],
+      ["Making your claim harder to attack","A qualifier and an “unless”","Lesson 2 covers qualifiers and the “unless”."],
+      ["Hearing “Either… or…”","Ask: “Are those the only two options?”","Lesson 3 covers answering a fallacy with a question."]]},
     {id:"a1u11-l11-x2", after:1, type:"mcq", q:"Using the fact card, which is a warrant for the side for the motion?", options:[
       {t:"“About 18% more people walked on the street during the four Saturdays of the trial.”", why:"That is grounds: a fact."},
       {t:"“More people passing usually means more people coming into shops.”", ok:true, why:"It links the fact (more walkers) to the claim (good for the street)."},
       {t:"“The town should make the street car-free.”", why:"That is the claim."},
       {t:"“Probably”", why:"That is a qualifier."}]},
     {id:"a1u11-l11-x3", after:1, type:"mcq", q:"Which is the fairest statement of the strongest argument against the motion?", options:[
-      {t:"“They just hate cyclists.”", why:"A straw man and an attack."},
-      {t:"“Some shops that sell heavy goods lost sales, and customers may not carry heavy items 300 meters.”", ok:true, why:"A fact from the card and a clear reason, stated fairly."},
-      {t:"“They want everyone to drive everywhere, all the time, even for short trips around the corner.”", why:"An extreme version of their view."},
+      {t:"“They just hate cyclists.”", why:"It is a straw man and an attack."},
+      {t:"“Some shops that sell heavy goods lost sales, and customers may not carry heavy items 300 meters.”", ok:true, why:"It uses a fact from the card and a clear reason, stated fairly."},
+      {t:"“They want everyone to drive everywhere, all the time, even for short trips around the corner.”", why:"It is an extreme version of their view."},
       {t:"“A few people disagree.”", why:"It is too weak: 15 of 30 shop owners are against."}]},
     {id:"a1u11-l11-x4", after:3, type:"mcq", q:"You argue for the motion. Which sentence is a good qualifier?", options:[
       {t:"“Every shop will gain.”", why:"It is too strong; the trial shows some shops lost sales."},
@@ -1543,10 +1543,10 @@ ICA.addUnit({
       {t:"“Cars are terrible.”", why:"That is not a qualifier, and not about this street."},
       {t:"“Obviously this is right.”", why:"The opposite of a qualifier; and 38% of residents are against."}]},
     {id:"a1u11-l11-x5", after:5, type:"mcq", q:"The other side says, “Every successful town center has done this, so we should too.” What is the best reply?", options:[
-      {t:"“That’s a bandwagon fallacy.”", why:"A label; a question works better."},
-      {t:"“Is it right for our street, with our shops?”", ok:true, why:"A question that points at the gap without a label."},
-      {t:"“No, they haven’t.”", why:"A flat denial, with no evidence."},
-      {t:"“You always exaggerate everything you say in these debates.”", why:"An attack on the person."}]},
+      {t:"“That’s a bandwagon fallacy.”", why:"It is a label, and a question works better."},
+      {t:"“Is it right for our street, with our shops?”", ok:true, why:"This question points at the gap without a label."},
+      {t:"“No, they haven’t.”", why:"It is a flat denial, with no evidence."},
+      {t:"“You always exaggerate everything you say in these debates.”", why:"It is an attack on the person."}]},
     {id:"a1u11-l11-x6", after:7, type:"sort", q:"Does each belong in a closing speech?", buckets:["Belongs in a closing","Doesn’t belong in a closing"], items:[
       {t:"The main clash, in one sentence", b:0, why:"A closing sums up what the debate was about."},
       {t:"Why your side wins that clash", b:0, why:"This is the closing’s main job."},
@@ -1655,7 +1655,7 @@ ICA.addUnit({
 
    {id:"toulmin-warrant", title:"The Toulmin model and the warrant", aka:["Toulmin model","warrant","grounds","backing","qualifier","enthymeme"], tags:["speaking","argument","reasoning"], summary:"Stephen Toulmin’s six parts of an argument, and why the hidden warrant is often where people really disagree.",
     levels:{
-     starter:["Every argument has a claim and a reason. Between them there is usually a hidden link: the **warrant**. “Kenji will be late. The trains are on strike.” The warrant is “Kenji travels by train.”",
+     starter:["Every argument has a claim and a reason. Between them there is usually a hidden link: the **warrant**. “Kenji will be late. The trains are on strike.” Listeners assume that Kenji travels by train, and that a train strike delays people who travel by train. That general link is the warrant.",
       "Warrants are usually unsaid. That keeps speech short, but it also means people don’t notice them, or question them.",
       {key:"When people agree on the facts but still disagree, look for the warrant. Say yours out loud: “I’m assuming that… Is that fair?”"}],
      builder:["The British philosopher Stephen Toulmin described six parts of an argument in *The Uses of Argument* (1958): the **claim**; the **grounds** or data (the facts you start from); the **warrant** (the general rule linking grounds to claim); **backing** (support for the warrant); the **qualifier** (how sure you are); and the **rebuttal** (the conditions in which the claim would not hold).",
@@ -1786,7 +1786,7 @@ ICA.addUnit({
    {id:"collaborative-reasoning", term:"Collaborative reasoning", def:"People giving and testing reasons together to find a better answer than each would find alone.", codex:"arguments-and-quarrels"},
    {id:"toulmin-model", term:"Toulmin model", def:"Stephen Toulmin’s six parts of an argument: claim, grounds, warrant, backing, qualifier and rebuttal.", codex:"toulmin-warrant"},
    {id:"grounds", term:"Grounds (data)", def:"In Toulmin’s model, the facts or evidence an argument starts from.", codex:"toulmin-warrant"},
-   {id:"warrant", term:"Warrant", def:"The general idea that links the grounds to the claim. It is usually unsaid: “Kenji travels by train.”", codex:"toulmin-warrant"},
+   {id:"warrant", term:"Warrant", def:"The general idea that links the grounds to the claim. It is usually unsaid, as in “People who travel by train are delayed by a train strike.”", codex:"toulmin-warrant"},
    {id:"backing", term:"Backing", def:"Support for the warrant, for listeners who may not accept it.", codex:"toulmin-warrant"},
    {id:"qualifier", term:"Qualifier", def:"A word or phrase that says how sure you are or where a claim holds: “probably”, “in most cases”, “for small teams”.", codex:"toulmin-warrant"},
    {id:"enthymeme", term:"Enthymeme", def:"An argument with an unstated part that the listener fills in, often the warrant.", codex:"toulmin-warrant"},

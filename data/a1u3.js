@@ -32,7 +32,7 @@ ICA.addUnit({
       "Voice scientists and speech-language pathologists often describe four parts:",
       {list:[
         "**Power: the lungs.** Air from the lungs is the energy for every sound you make.",
-        "**Source: the [[vocal-folds|vocal folds]].** Two small folds of tissue inside the [[larynx]], the voice box in your throat. Air makes them vibrate, and that vibration is the raw sound. This is called [[phonation]].",
+        "**Source: the [[vocal-folds|vocal folds]].** These are two small folds of tissue inside the [[larynx]], the voice box in your throat. Air makes them vibrate, and that vibration is the raw sound. This is called [[phonation]].",
         "**Filter: the [[vocal-tract|vocal tract]].** The throat, mouth and nose. These spaces make some parts of the raw sound stronger and others weaker. This is [[voice-resonance|resonance]], and it gives your voice its own color.",
         "**[[articulator|Articulators]]: the tongue, lips, teeth, jaw and the roof of the mouth.** They move to shape the sound into vowels and consonants."
       ]},
@@ -48,7 +48,7 @@ ICA.addUnit({
       "Your voice is not fixed. The size of your vocal folds is fixed, but how you breathe, how much tension you carry, and how you use pitch, pace and pauses are skills. Those skills are what this unit trains."
     ]},
     {h:"Feel the system working", body:[
-      "Try these three small experiments. They take a minute, and they show each part of the system.",
+      "Try these three small experiments. They are quick, and they show each part of the system.",
       {ol:[
         "**Source on and off.** Put your fingers lightly on the front of your throat. Say a long “zzzz”, then a long “ssss”. You feel a buzz on “zzzz” and none on “ssss”. The vocal folds vibrate for [[voiced]] sounds and stay apart for [[voiceless]] ones (the How English Works unit “The sounds of English” covers this in detail).",
         "**The filter changes color.** Hum “mmmm” with your lips closed. The sound comes out through your nose. Now open your lips to “mmmm-aaah”. The source is the same; the filter changed.",
@@ -82,7 +82,7 @@ ICA.addUnit({
       "In your notes, write two or three sentences about your starting take using this lesson’s words: **power** (breath), **source** (pitch and buzz), **filter** (color) and **articulators** (clear words). Note one thing that worked and one thing you want to change. Nobody else sees this. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Power: I ran short of breath in “We need people to build fences, share tools and teach beginners.” Source: my pitch stayed about the same the whole time. Filter: my voice sounded clear, not nasal. Articulators: “forty-two” was clear, but “twelve new beds” ran together. Worked: clear words. Change: more breath before long sentences, and more up and down in pitch.", label:"Model answer to Your turn 3"},
+      {ex:"Power: I ran short of breath in “We need people to build fences, share tools and teach beginners.” Source: my pitch stayed about the same the whole time. Filter: my voice sounded clear, not nasal. Articulators: “forty-two” was clear, but “twelve new beds” ran together. What worked: my words were clear. What to change: take more breath before long sentences, and use more up and down in pitch.", label:"Model answer to Your turn 3"},
       "Your notes will look different. Any honest description that uses the four parts is a good answer. Keep these notes for lesson 12."
     ]},
     {h:"Common mistakes and myths", body:[
@@ -136,7 +136,7 @@ ICA.addUnit({
    apply:{intro:"Listen to voices around you this week with your new words. You can do this task at any time and come back to the lesson later.",
     tasks:[
      {t:"A voice-listening walk", how:[
-       "Choose three voices you hear this week: a news reader, a colleague or classmate, a shop worker, a podcast host, a family member.",
+       "Choose three voices you hear this week: a news reader, a colleague or classmate, a store clerk, a podcast host, a family member.",
        "For each one, note something about the power (breath), the source (pitch), the filter (color) or the articulators (clear words).",
        "Note one thing you would like to borrow from one of them."],
       write:"Voice 1… what I noticed… Voice 2… what I noticed… Voice 3… what I noticed… One thing I’d like to borrow…"}],
@@ -233,15 +233,15 @@ ICA.addUnit({
       {t:"Tighten the throat to hold the air in", why:"A tight throat is what breath support tries to avoid."}]},
     {id:"a1u3-l2-x4", after:3, type:"spot", q:"Tap the breath marks that are in a **bad** place: they cut a phrase in half.", ask:"breaks a phrase", parts:[
       "Our new office opens on Monday. ",
-      {t:"/", flag:false, why:"After a full sentence: a natural place to breathe."},
+      {t:"/", flag:false, why:"This comes after a full sentence, so it is a natural place to breathe."},
       " Please bring your ",
       {t:"/", flag:true, why:"This splits “your ID card”. Breathe before “Please” or after “card” instead."},
       " ID card, ",
-      {t:"/", flag:false, why:"After a phrase, before a new instruction: a fine place."},
+      {t:"/", flag:false, why:"This comes after a phrase and before a new instruction, so it is a fine place."},
       " because the doors need it. The parking lot is behind the ",
       {t:"/", flag:true, why:"This cuts “the building” in half. The listener has to wait for the noun."},
       " building, ",
-      {t:"/", flag:false, why:"Between two phrases. A short breath here is natural."},
+      {t:"/", flag:false, why:"This comes between two phrases. A short breath here is natural."},
       " next to the bakery."]},
     {id:"a1u3-l2-x5", after:2, type:"sort", q:"Which habits help speech breathing, and which cause trouble?", buckets:["Helps","Causes trouble"], items:[
       {t:"Breathing at periods and between phrases", b:0, why:"Breathing where the meaning breaks sounds natural and keeps you supplied with air."},
@@ -268,7 +268,7 @@ ICA.addUnit({
        "Write it out, or just its main sentences, and mark / at the natural breaks.",
        "Before you start, drop your shoulders and take one easy, low breath. Breathe at your marks.",
        "Afterwards, answer the checklist."],
-      write:"What I read or said… Did I breathe at the breaks? (yes / mostly / no)… Did I run out of air anywhere? Where?… Did my shoulders stay down?… What I’ll change next time…"}],
+      write:"What I read or said… Did I breathe at the breaks? (yes, mostly or no)… Did I run out of air anywhere? Where?… Did my shoulders stay down?… What I’ll change next time…"}],
     proof:"A marked study room notice, a recording read with planned breaths, and notes from one real moment."},
    read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.6 “Expert Advice on the Voice from an Acting Instructor”", note:"Includes a whole-body breathing warm-up used in an acting class."}]
   },
@@ -295,11 +295,11 @@ ICA.addUnit({
     {h:"A balanced stance", body:[
       "There is no single perfect posture. Bodies differ, and some people speak sitting down, in a wheelchair or leaning on a stick. The aim is the same for everyone: **balanced, not stiff, not collapsed**. Voice teachers call this a [[neutral-stance|neutral stance]].",
       {list:[
-        "**Standing:** feet about hip-width apart, weight in the middle of the feet, knees soft (not locked).",
-        "**Sitting:** both feet on the floor if you can, sitting on your sit bones near the front of the chair, back long but not arched.",
-        "**Head:** balanced on top of the spine. Not pushed forward toward the screen, and not tipped up.",
-        "**Shoulders:** wide and down, not pulled back like a soldier.",
-        "**Jaw and face:** loose. Teeth slightly apart when your mouth is closed."
+        "**Standing:** Keep your feet about hip-width apart, your weight in the middle of the feet and your knees soft (not locked).",
+        "**Sitting:** Put both feet on the floor if you can. Sit on your sit bones near the front of the chair, with your back long but not arched.",
+        "**Head:** Let it balance on top of the spine. Don’t push it forward toward the screen or tip it up.",
+        "**Shoulders:** Let them be wide and down, not pulled back like a soldier’s.",
+        "**Jaw and face:** Keep them loose, with your teeth slightly apart when your mouth is closed."
       ]},
       {ex:"Before: Javier sits on a low sofa, laptop on his knees, chin pushed toward the screen, shoulders up. His voice on the call sounds tight and quiet. After: he moves to a table, raises the laptop on a pile of books, sits near the front of the chair and lets his shoulders drop. With the same effort, his voice sounds fuller and steadier.", label:"Worked example: the laptop slump"}
     ]},
@@ -320,11 +320,11 @@ ICA.addUnit({
     {h:"A two-minute warm-up", body:[
       "Many voice teachers start with a short warm-up that releases the body first, then wakes up the voice. Here is a gentle one. Do it standing or sitting.",
       {ol:[
-        "**Balance (20 seconds).** Feet flat, knees soft. Rock slightly forward and back, then stop in the middle.",
-        "**Shoulders (20 seconds).** Lift them on a breath in; let them drop on a long sigh out. Three times.",
-        "**Neck (20 seconds).** Small, slow nods “yes”, then small shakes “no”.",
+        "**Balance (20 seconds).** Keep your feet flat and your knees soft. Rock slightly forward and back, then stop in the middle.",
+        "**Shoulders (20 seconds).** Lift them on a breath in, and let them drop on a long sigh out. Do this three times.",
+        "**Neck (20 seconds).** Make small, slow nods “yes”, then small shakes “no”.",
         "**Jaw (20 seconds).** Let the jaw hang. Massage the cheeks with your fingertips.",
-        "**Breath (20 seconds).** Hand on the belly; three slow, low breaths.",
+        "**Breath (20 seconds).** Put a hand on your belly and take three slow, low breaths.",
         "**Voice (20 seconds).** Hum gently on an easy note, then open to “mmm-ah”. Hum a short slide up and down."
       ]},
 {warn:"Keep every movement small and slow. Stop if anything hurts, and skip any movement that doesn’t suit your body. These are simple releases, not treatment. If you have neck, jaw or back problems, ask a doctor or physical therapist which movements are safe for you."},
@@ -333,7 +333,7 @@ ICA.addUnit({
     {h:"Hear the difference", body:[
       {h:"Your turn 2"},
       "This task has **two separate recordings** of about 10 seconds each. Record take 1 now, as you are, and stop. Then do the two-minute warm-up without recording it. Then record take 2. The lab page shows the three lines and the warm-up steps, so you don’t need to come back here between takes.",
-      {lab:"speak", task:"a1u3-l3-s1", textLabel:"Your card", t:"Your turn 2: before and after the warm-up", prompt:"Two separate takes, about 10 seconds each. Take 1: read the three lines as you are, then stop. Do the two-minute warm-up (not recorded). Take 2: start the timer again and read the same lines.", seconds:15, text:"Take 1, then take 2:\n\n“Good morning, and welcome. Today we’ll look at three changes to the schedule. If anything isn’t clear, please ask.”\n\nThe two-minute warm-up, between the takes (don’t record it):\n\n1. Balance: feet flat, knees soft; rock slightly forward and back, then stop in the middle.\n2. Shoulders: lift them on a breath in, drop them on a long sigh out. Three times.\n3. Neck: small, slow nods “yes”, then small shakes “no”.\n4. Jaw: let it hang; massage the cheeks with your fingertips.\n5. Breath: hand on the belly; three slow, low breaths.\n6. Voice: hum gently, open to “mmm-ah”, then hum a short slide up and down.\n\nStop if anything hurts.", rubric:["I read the same three lines in both takes","Before take 2, I did the whole warm-up","In take 2, my shoulders and jaw felt looser","Take 2 sounded fuller or steadier than take 1","My pitch didn’t climb as I went on in take 2"]},
+      {lab:"speak", task:"a1u3-l3-s1", textLabel:"Your card", t:"Your turn 2: before and after the warm-up", prompt:"Two separate takes, about 10 seconds each. Take 1: read the three lines as you are, then stop. Do the two-minute warm-up (not recorded). Take 2: start the timer again and read the same lines.", seconds:15, text:"Take 1, then take 2:\n\n“Good morning, and welcome. Today we’ll look at three changes to the schedule. If anything isn’t clear, please ask.”\n\nThe two-minute warm-up, between the takes (don’t record it):\n\n1. Balance: keep your feet flat and your knees soft. Rock slightly forward and back, then stop in the middle.\n2. Shoulders: lift them on a breath in, and drop them on a long sigh out. Do this three times.\n3. Neck: make small, slow nods “yes”, then small shakes “no”.\n4. Jaw: let it hang, and massage the cheeks with your fingertips.\n5. Breath: put a hand on your belly and take three slow, low breaths.\n6. Voice: hum gently, open to “mmm-ah”, then hum a short slide up and down.\n\nStop if anything hurts.", rubric:["I read the same three lines in both takes","Before take 2, I did the whole warm-up","In take 2, my shoulders and jaw felt looser","Take 2 sounded fuller or steadier than take 1","My pitch didn’t climb as I went on in take 2"]},
       "Under “Your takes” on the lab page, play take 1 and take 2 one after the other. A model description is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -393,8 +393,8 @@ ICA.addUnit({
     {id:"a1u3-l3-x7", after:5, type:"order", q:"Put the two-minute warm-up in the order the lesson gives: body first, voice last.", items:[
       {t:"Balance: rock forward and back, stop in the middle", why:"First, find a balanced stance."},
       {t:"Shoulders: lift on a breath in, drop on a sigh", why:"Next, release the shoulders."},
-      {t:"Neck: small nods and shakes", why:"Then the neck."},
-      {t:"Jaw: let it hang, massage the cheeks", why:"Then the jaw."},
+      {t:"Neck: small nods and shakes", why:"Then release the neck."},
+      {t:"Jaw: let it hang, massage the cheeks", why:"Then release the jaw."},
       {t:"Breath: three slow, low breaths", why:"With the body released, breathe low."},
       {t:"Voice: hum, then “mmm-ah”, then a slide", why:"Last, wake up the voice gently."}]}
    ],
@@ -404,7 +404,7 @@ ICA.addUnit({
        "Choose a real moment: a call, a meeting, a class, a presentation or a hard conversation.",
        "Do your one-minute routine just before it, somewhere private.",
        "Afterwards, answer the checklist below."],
-      write:"The moment… Which steps I did… How my voice felt (tight / normal / easier)… Where I noticed tension during the moment… One step I’ll keep or change…"}],
+      write:"The moment… Which steps I did… How my voice felt (tight, normal or easier)… Where I noticed tension during the moment… One step I’ll keep or change…"}],
     proof:"A list of tension signs with releases, a before-and-after recording, and a personal warm-up card tried before one real moment."},
    read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.5 “What to Do When Delivering Your Speech” (“Feet” and “The Lectern and Posture”)", note:"Practical advice on stance and posture at a lectern."}]
   },
@@ -457,7 +457,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** 1 Soft: one listener, close, quiet room. 2 Strong: outdoors, a group, no microphone. 3 Soft: the headset microphone is close to your mouth and does the work. 4 Middle, like the classroom of 20–30 in the chart: a group of twenty-five, but a carpeted room absorbs noise and the distance is moderate. 5 Strong: a group plus restaurant noise; this is also a good time to ask for a microphone, or to wait until the room is quieter.",
+      "**Answer to Your turn 1.** 1 Soft: there is one listener, close by, in a quiet room. 2 Strong: you are outdoors, with a group and no microphone. 3 Soft: the headset microphone is close to your mouth and does the work. 4 Middle, like the classroom of 20–30 in the chart. It is a group of twenty-five, but a carpeted room absorbs noise and the distance is moderate. 5 Strong: there is a group and restaurant noise. This is also a good time to ask for a microphone, or to wait until the room is quieter.",
       "Situation 4 could be “middle to strong” depending on the room’s size and shape. If you are unsure, start a little stronger and ask the back row."
     ]},
     {h:"Three distances, one sentence", body:[
@@ -467,19 +467,19 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Take 1: easy, conversational. Take 2: more breath and a more open mouth; the “t” in “gate” and the “k” in “o’clock” were sharper. Take 3: much stronger and a little higher, but the throat felt open. I slowed down slightly, which helped the words carry.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"Take 1 was easy and conversational. In take 2, I used more breath and a more open mouth, so the “t” in “gate” and the “k” in “o’clock” were sharper. Take 3 was much stronger and a little higher, but the throat felt open. I slowed down slightly, which helped the words carry.", label:"Model: one learner’s notes on Your turn 2"},
       "Notice the pattern in the model notes: as the distance grew, the speaker added breath, opened the mouth, made consonants sharper and slowed a little. Louder voices also tend to rise a little in pitch. That is normal, as long as it doesn’t feel tight."
     ]},
     {h:"Don’t let the ends fade", body:[
       {lead:"Many speakers start a sentence strong and finish it in a whisper."},
-      "This is [[trailing-off|trailing off]]. It happens when the breath runs low, when a speaker drops their pitch and energy at every period, or when they are unsure. The problem: in English, the end of a sentence often carries the new, important information (“…at **four o’clock**”, “…costs **twelve dollars**”).",
+      "This is [[trailing-off|trailing off]]. It happens when the breath runs low, when a speaker drops their pitch and energy at every period, or when they are unsure. The problem is that in English, the end of a sentence often carries the new, important information (“…at **four o’clock**”, “…costs **twelve dollars**”).",
       {h:"Your turn 3"},
       "In this transcript of a phone message, the words in brackets were hard to hear. In your notes, explain what kind of information was lost and suggest two fixes.",
-      {ex:"Hi, it’s Priya from the dental office. Your appointment has moved to (next Tuesday). Please arrive (ten minutes early) and bring (your insurance card). If you can’t come, call us on (five-five-five, two-one-eight-four).", label:"Your turn 3: a message that fades"},
+      {ex:"Hi, it’s Priya from the dental office. Your appointment has moved to (next Tuesday). Please arrive (ten minutes early) and bring (your insurance card). If you can’t come, call us at (five-five-five, two-one-eight-four).", label:"Your turn 3: a message that fades"},
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Every lost part is the key information: the new day, the time, what to bring and the phone number. The listener now knows something changed, but not what. Fixes: take a breath before the last part of each sentence, so there is air for it; keep the energy up to the last word, as if it were the start of a new sentence; and slow down for numbers. Repeating the phone number at the end also helps.", label:"Model answer to Your turn 3"},
+      {ex:"Every lost part is the key information: the new day, the time, what to bring and the phone number. The listener now knows something changed, but not what. Three fixes help: take a breath before the last part of each sentence, so there is air for it; keep the energy up to the last word, as if it were the start of a new sentence; and slow down for numbers. Repeating the phone number at the end also helps.", label:"Model answer to Your turn 3"},
       "A good habit: imagine an arrow that carries each sentence all the way to the listener. The period is where the arrow lands, not where it falls."
     ]},
     {h:"Common mistakes", body:[
@@ -497,12 +497,12 @@ ICA.addUnit({
       {t:"Projection means using a microphone", why:"You can project without a microphone. A microphone amplifies, but it doesn’t clarify."},
       {t:"Volume is what you use in small rooms, and projection is what singers use on stage", why:"Both apply to all speakers. Projection matters most in larger spaces."}]},
     {id:"a1u3-l4-x2", after:1, type:"sort", q:"For each situation, what level of energy fits best?", buckets:["Soft","Middle","Strong"], items:[
-      {t:"Talking to one person across a café table", b:0, why:"One listener, close by."},
+      {t:"Talking to one person across a café table", b:0, why:"There is one listener, close by."},
       {t:"Speaking into a headset on a video call", b:0, why:"The microphone is close to your mouth and does the work."},
-      {t:"A team meeting of eight in a small room", b:1, why:"A group, but a short distance."},
-      {t:"Teaching a class of twenty-five without a microphone", b:1, why:"A medium room and group; some extra energy, not shouting."},
+      {t:"A team meeting of eight in a small room", b:1, why:"It is a group, but the distance is short."},
+      {t:"Teaching a class of twenty-five without a microphone", b:1, why:"It is a medium room and group, so use some extra energy, but don’t shout."},
       {t:"Giving instructions to a group outdoors", b:2, why:"Open air carries the sound away; you need strong energy."},
-      {t:"A toast in a noisy restaurant without a microphone", b:2, why:"Noise and a group: strong energy, or wait for quiet."}]},
+      {t:"A toast in a noisy restaurant without a microphone", b:2, why:"With noise and a group, use strong energy, or wait for quiet."}]},
     {id:"a1u3-l4-x3", after:2, type:"mcq", q:"Dmitri is told to project more in a large meeting room. Which plan is best?", options:[
       {t:"Tighten the neck muscles and push the sound out from the throat with more force", why:"Pushing from the throat makes the voice tight and can strain it."},
       {t:"Take fuller breaths, open the mouth more and sharpen the consonants", ok:true, why:"These are the parts of projection: breath, an open mouth and clear consonants."},
@@ -525,7 +525,7 @@ ICA.addUnit({
       ". Please bring your items to ",
       {t:"checkouts one to four", flag:true, why:"Which checkouts are open is new, important information."},
       ". ",
-      {t:"Thank you for shopping with us.", flag:false, why:"A polite closing. Useful, but no listener needs a fact from it."}]},
+      {t:"Thank you for shopping with us.", flag:false, why:"This is a polite closing. It is useful, but no listener needs a fact from it."}]},
     {id:"a1u3-l4-x7", after:9, type:"mcq", q:"Leila’s throat hurts after speaking in a large, noisy room without a microphone. What does the lesson advise?", options:[
       {t:"Keep practicing in the same room every day until it stops hurting", why:"Pain is a signal to stop and rest, not to push on."},
       {t:"Rest the voice and ask for a microphone next time", ok:true, why:"The NIDCD advises using a microphone when appropriate and not straining over noise."},
@@ -539,7 +539,7 @@ ICA.addUnit({
        "At the start, ask: “Can everyone hear me?” or ask one person to give you a sign if you get too quiet.",
        "Keep energy to the last word of each sentence.",
        "Afterwards, answer the checklist."],
-      write:"The place and group… What I asked, and what they said… Did I fade at the ends of sentences? (never / sometimes / often)… Did my throat feel comfortable?… One change for next time…"}],
+      write:"The place and group… What I asked, and what they said… Did I fade at the ends of sentences? (never, sometimes or often)… Did my throat feel comfortable?… One change for next time…"}],
     proof:"Volume choices for five situations, a three-distance recording, a diagnosis of a fading message, and notes from one real check with listeners."},
    read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.3 “Preparing For Your Delivery” (“Speaking in a Small or Large Physical Space” and “Speaking Outdoors”) and Section 11.5 (“Volume”)", note:"How room size, outdoor space and audience size change the volume you need."}]
   },
@@ -618,7 +618,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1 Most sentences fell, but “we need help” went up, so it sounded like a question. 2 My highest note was on “tomatoes”, which isn’t the main point. The request (“two hours on a Saturday”) was flat. 3 The middle was quite flat, and “Thank you” at the end was creaky. Next time: a clear fall on “we need help”, and more movement on the request.", label:"Model answer to Your turn 3"},
+      {ex:"1 Most sentences fell, but “we need help” went up, so it sounded like a question. 2 My highest note was on “tomatoes”, which isn’t the main point. The request (“two hours on a Saturday”) was flat. 3 The middle was quite flat, and “Thank you” at the end was creaky. Next time, I want a clear fall on “we need help” and more movement on the request.", label:"Model answer to Your turn 3"},
       "Good notes are specific: they name a word or a sentence instead of saying “my voice was flat”. Specific notes give you something to practice."
     ]},
     {h:"Common mistakes", body:[
@@ -673,7 +673,7 @@ ICA.addUnit({
        "In one real meeting, class or conversation, choose one moment to state a clear point.",
        "Say it with a clear fall at the end, then stop talking for a moment.",
        "Notice how people respond. Afterwards, answer the checklist."],
-      write:"The moment… What I said… Did my voice fall at the end? (yes / not sure / no)… How did people respond?… One thing I noticed about pitch in someone else’s voice…"}],
+      write:"The moment… What I said… Did my voice fall at the end? (yes, not sure or no)… How did people respond?… One thing I noticed about pitch in someone else’s voice…"}],
     proof:"Marked pitch patterns, a recording of one line with three meanings, and notes on your own range from the starting recording."},
    read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.5 “Vocal Delivery”", note:"Includes a simple pitch exercise: choose words to lift before you read a paragraph aloud."}]
   },
@@ -735,17 +735,17 @@ ICA.addUnit({
       "Under “Your takes”, the lab lists each take with its length (and the wpm, if your browser can turn speech into text). Under “Before and after”, your starting take from lesson 1 plays next to this one. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Take 1: 35 seconds (about 178 wpm). Clear in my own ears, but “forty-two families” and “twelve new beds” went past too fast. Take 2: 50 seconds (about 125 wpm). The story about the tomatoes moved quickly, and the request was slow and clear. It felt slow while I was reading, but on playback it sounded calm and natural.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"Take 1 took 35 seconds (about 178 wpm). It was clear in my own ears, but “forty-two families” and “twelve new beds” went past too fast. Take 2 took 50 seconds (about 125 wpm). The story about the tomatoes moved quickly, and the request was slow and clear. It felt slow while I was reading, but on playback it sounded calm and natural.", label:"Model: one learner’s notes on Your turn 2"},
       "Most people find that their “slow” take sounds normal on playback. What feels slow to the speaker often sounds just right to the listener."
     ]},
     {h:"Plan the slow parts", body:[
       {h:"Your turn 3"},
       "Copy this short announcement into your notes. Underline the parts where you will slow down, and write one reason for each.",
-      {ex:"Good morning. This is a reminder that the building’s water will be off on Thursday, March the 14th, from 9 a.m. to 1 p.m., while plumbers replace the main pipe. Please fill a bottle the night before. If you have questions, call Ms. Okafor on extension 4417.", label:"Your turn 3: the water notice"},
+      {ex:"Good morning. This is a reminder that the building’s water will be off on Thursday, March the 14th, from 9 a.m. to 1 p.m., while plumbers replace the main pipe. Please fill a bottle the night before. If you have questions, call Ms. Okafor at extension 4417.", label:"Your turn 3: the water notice"},
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Slow down for: “water will be off” (the main point); “Thursday, March the 14th” (a date); “from 9 a.m. to 1 p.m.” (times); “fill a bottle the night before” (the action people must take); “Ms. Okafor” (a name); “extension 4417” (a number; say it as “four-four-one-seven”, and consider repeating it). The opening and “while plumbers replace the main pipe” can move at a normal pace.", label:"Model answer to Your turn 3"},
+      {ex:"Slow down for “water will be off”, because it is the main point. Slow down for the date (“Thursday, March the 14th”), the times (“from 9 a.m. to 1 p.m.”) and the action people must take (“fill a bottle the night before”). Slow down for the name “Ms. Okafor” and the number “extension 4417”. Say the number as “four-four-one-seven”, and think about repeating it. The opening and “while plumbers replace the main pipe” can move at a normal pace.", label:"Model answer to Your turn 3"},
       "Notice that almost all the slow parts are facts the listener must remember or act on."
     ]},
     {h:"Common mistakes", body:[
@@ -765,7 +765,7 @@ ICA.addUnit({
     {id:"a1u3-l6-x3", after:4, type:"number", q:"Using Rose’s estimate (words ÷ 150), how many minutes will a 750-word speech take?", answer:5, tol:0.05, unit:"minutes", why:"750 ÷ 150 = 5 minutes. Test it with a timer, because pauses add time.", wrongs:[{v:0.2, tol:0.01, why:"That is 150 ÷ 750. Divide the words by 150, not the other way round."}]},
     {id:"a1u3-l6-x4", after:4, type:"number", q:"You have 2 minutes for a toast, and you speak at about 140 wpm. About how many words should your script have?", answer:280, tol:5, unit:"words", why:"minutes × wpm = 2 × 140 = 280 words.", wrongs:[{v:70, tol:2, why:"That is 140 ÷ 2. Multiply the minutes by the words per minute."}]},
     {id:"a1u3-l6-x5", after:5, type:"sort", q:"In a talk, where should you slow down, and where can you move at a normal pace?", buckets:["Slow down","Normal pace is fine"], items:[
-      {t:"“The deadline is Friday, June the 6th.”", b:0, why:"A date listeners must remember."},
+      {t:"“The deadline is Friday, June the 6th.”", b:0, why:"This is a date listeners must remember."},
       {t:"A short, familiar story about a delayed train", b:1, why:"Stories people can follow easily can move along."},
       {t:"The phone number people should call", b:0, why:"Numbers need time, and it helps to repeat them."},
       {t:"The name of a new software tool", b:0, why:"New names need time to be heard and remembered."},
@@ -808,10 +808,10 @@ ICA.addUnit({
       {lead:"In speech, silence is part of the message."},
       "A [[speech-pause|pause]] is a short silence while speaking. It is not a failure. Pauses do several jobs at once:",
       {list:[
-        "**For the listener:** time to understand one idea before the next one arrives.",
+        "**For the listener:** they give time to understand one idea before the next one arrives.",
         "**For the meaning:** they show where one idea ends and the next begins, like punctuation in writing.",
         "**For emphasis:** a pause before or after a key point makes people notice it.",
-        "**For you:** time to breathe (lesson 2) and to think of the next words."
+        "**For you:** they give you time to breathe (lesson 2) and to think of the next words."
       ]},
       "*Exploring Public Speaking* calls it a common misconception that pausing during a speech is bad. We pause all the time in normal conversation. The authors also warn about the opposite problem: pausing after every sentence, or for more than a few seconds, can make listeners uncomfortable."
     ]},
@@ -881,17 +881,17 @@ ICA.addUnit({
       ["A silent pause while finding a word","Gives the speaker time to think","It does the same job as “um”, without the sound."],
       ["A pause after a breath mark","Lets the speaker take in air","Breath and pauses go together (lesson 2)."]]},
     {id:"a1u3-l7-x3", after:4, type:"spot", q:"Tap each **filler** in this transcript.", ask:"filler", parts:[
-      {t:"Um,", flag:true, why:"A classic filler before the answer starts."},
+      {t:"Um,", flag:true, why:"This is a classic filler before the answer starts."},
       " the ",
-      {t:"report", flag:false, why:"A content word, part of the message."},
+      {t:"report", flag:false, why:"This is a content word, part of the message."},
       " is ",
       {t:"like,", flag:true, why:"Here “like” fills a gap; it doesn’t compare anything."},
       " nearly done, and ",
       {t:"you know,", flag:true, why:"“You know” is used here as a filler."},
       " we’ll send it ",
-      {t:"on Friday", flag:false, why:"Key information, not a filler."},
+      {t:"on Friday", flag:false, why:"This is key information, not a filler."},
       ". It ",
-      {t:"looks like", flag:false, why:"Here “like” is part of “looks like”, a real comparison. Not a filler."},
+      {t:"looks like", flag:false, why:"Here “like” is part of “looks like”, a real comparison, so it is not a filler."},
       " a good result."]},
     {id:"a1u3-l7-x4", after:4, type:"mcq", q:"What did Clark and Fox Tree (2002) argue about “uh” and “um”?", options:[
       {t:"They are meaningless noises that tell the listener nothing and should always be removed", why:"They argued the opposite: these sounds tell the listener something."},
@@ -990,7 +990,7 @@ ICA.addUnit({
       "The sentence about waiting times has two stresses (“five” and “two”) because it contrasts two numbers; that is fine. “North” and “south” are also a contrast. If you stress “north” in the second sentence, then “flat” or “south” in the third answers it. Your choices may differ; check that each stressed word is new, a contrast, or a number people must remember."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Stressing almost every word","One main stress per phrase"],["Always stressing the last word, whatever it is","Stress what is new or contrasts"],["Using only loudness","Use pitch, length and a pause too"],["Stressing small words like “the” and “to” by habit","Keep known and grammar words light, unless they carry a contrast"],["Reading a script without marks","Underline one key word per sentence before practicing"]]}
+      {table:[["Mistake","Better"],["Stressing almost every word","Use one main stress per phrase"],["Always stressing the last word, whatever it is","Stress what is new or contrasts"],["Using only loudness","Use pitch, length and a pause too"],["Stressing small words like “the” and “to” by habit","Keep known and grammar words light, unless they carry a contrast"],["Reading a script without marks","Underline one key word per sentence before practicing"]]}
     ]},
     {h:"Key words", body:[
       {terms:["vocal-emphasis","contrastive-stress"]}
@@ -1011,7 +1011,7 @@ ICA.addUnit({
       {t:"It’s", why:"“It’s” is known to both people."},
       {t:"fifth", ok:true, why:"“Fifth” is the new information that corrects “third”."},
       {t:"floor", why:"Both people already said “floor”; it isn’t new."},
-      {t:"on", why:"A small grammar word that carries no contrast here."}]},
+      {t:"on", why:"It is a small grammar word that carries no contrast here."}]},
     {id:"a1u3-l8-x4", after:4, type:"spot", q:"Tap the words a speaker should stress in this line (new information or contrast). Leave the rest light.", ask:"stress", parts:[
       "The train leaves at ",
       {t:"seven", flag:true, why:"The time is the key new fact."},
@@ -1020,9 +1020,9 @@ ICA.addUnit({
       " ",
       {t:"eight", flag:true, why:"The contrast with “seven” needs stress."},
       ", so ",
-      {t:"please", flag:false, why:"A polite word; it doesn’t carry the key information."},
+      {t:"please", flag:false, why:"It is a polite word, and it doesn’t carry the key information."},
       " be at the station by ",
-      {t:"six-thirty", flag:true, why:"The action time people must remember."},
+      {t:"six-thirty", flag:true, why:"This is the time people must remember and act on."},
       "."]},
     {id:"a1u3-l8-x5", after:4, type:"mcq", q:"Priya stresses nearly every word in her presentation. What is the effect on listeners?", options:[
       {t:"They remember more, because everything sounds important", why:"When everything is stressed, nothing stands out, so key points get lost."},
@@ -1079,7 +1079,7 @@ ICA.addUnit({
     ]},
     {h:"Delivery cues", body:[
       "Speakers often write small notes on their scripts or note cards to remind them how to say something. These are [[delivery-cue|delivery cues]]. *Exploring Public Speaking* recommends them, for example to remind yourself to slow down.",
-      {table:[["Cue","Meaning"],["SLOW / FAST","Change pace"],["| or ||","Short or long pause"],["Underline","Stress this word"],["↗ ↘","Rise or fall"],["UP / DOWN","More or less volume"],["SMILE","Warmth"],["LOOK UP","Look at the audience"]]},
+      {table:[["Cue","Meaning"],["SLOW or FAST","Change pace"],["| or ||","Short or long pause"],["Underline","Stress this word"],["↗ ↘","Rise or fall"],["UP or DOWN","More or less volume"],["SMILE","Warmth"],["LOOK UP","Look at the audience"]]},
       "Use only a few cues per page. Too many marks become hard to read while you speak."
     ]},
     {h:"Read the cues", body:[
@@ -1089,13 +1089,13 @@ ICA.addUnit({
       "The answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** SMILE: a warm, friendly start. SLOW on “this park was a parking lot”: the surprising fact needs time. FAST on “Cars, trash, broken glass”: a quick list of details that build a picture. DOWN on “Most of us walked the long way around”: a quieter, shared memory. UP on “Tonight…”: energy for the good news. The pauses separate the list items, and the fall on “café” shows the list is complete.",
+      "**Answer to Your turn 1.** SMILE gives a warm, friendly start. SLOW on “this park was a parking lot” gives the surprising fact time. FAST on “Cars, trash, broken glass” moves quickly through a list of details that build a picture. DOWN on “Most of us walked the long way around” makes it a quieter, shared memory. UP on “Tonight…” brings energy for the good news. The pauses separate the list items, and the fall on “café” shows the list is complete.",
       "Notice the contrast: the past is slow and low, the present is bright and strong. The change in the voice tells the story of change."
     ]},
     {h:"Too little, too much", body:[
       "Variety can go wrong in two directions:",
       {list:[
-        "**Too little:** a [[monotone]], one speed, one volume. Common when reading aloud, when nervous, or when bored by your own material.",
+        "**Too little:** a [[monotone]], with one speed and one volume. It is common when you read aloud, when you are nervous, or when you are bored by your own material.",
         "**Too much:** constant big changes, a “sing-song” voice, or a dramatic “announcer” voice. Listeners notice the voice instead of the message. *Exploring Public Speaking* says this happens sometimes with nerves."
       ]},
       {ex:"Rafael sounds flat when he reads. His colleague suggests: “Don’t read it to us. Tell it to me.” Rafael looks at one colleague and explains the report as if to a friend. His voice starts moving by itself. Speaking to one person is often the fastest cure for a monotone.", label:"Worked example: tell it to one person"},
@@ -1203,11 +1203,11 @@ ICA.addUnit({
       "*Exploring Public Speaking* says clip-on microphones need very little adaptation: they move with you. With a handheld or stand microphone, ask the technician how close to be, and practice for a minute while someone listens from the back. This short test is a [[mic-check|mic check]]."
     ]},
     {h:"Pops, booms and squeals", body:[
-      "Three common microphone problems, and why they happen:",
+      "Here are three common microphone problems, and why they happen:",
       {list:[
-        "**Pops** (a [[plosive-pop|plosive pop]]): sounds like *p* and *b* send a small burst of air. If it hits the microphone directly, it makes a loud thump. Fix: point the microphone at your mouth from slightly below or to the side, so the air passes it.",
-        "**Boom:** many directional microphones make low sounds stronger as you get very close. This is the [[proximity-effect|proximity effect]]. The microphone maker Neumann explains that omnidirectional microphones don’t have it. Fix: move back a little.",
-        "**Squeal:** a high screech happens when the sound from a loudspeaker goes back into the microphone and round again. Fix: don’t walk in front of the loudspeakers, and don’t point a microphone at them."
+        "**Pops** (a [[plosive-pop|plosive pop]]): sounds like *p* and *b* send a small burst of air. If it hits the microphone directly, it makes a loud thump. To fix it, point the microphone at your mouth from slightly below or to the side, so the air passes it.",
+        "**Boom:** many directional microphones make low sounds stronger as you get very close. This is the [[proximity-effect|proximity effect]]. The microphone maker Neumann explains that omnidirectional microphones don’t have it. To fix it, move back a little.",
+        "**Squeal:** a high screech happens when the sound from a loudspeaker goes back into the microphone and around again. To fix it, don’t walk in front of the loudspeakers, and don’t point a microphone at them."
       ]},
       {ex:"Before: Babajide holds the microphone touching his lips. Every “p” in “people” and “project” thumps, and his voice booms. After: he holds it a little below his chin, pointing up at his mouth. The pops stop, and his voice sounds like his normal voice, just louder.", label:"Worked example: too close"}
     ]},
@@ -1241,11 +1241,11 @@ ICA.addUnit({
     {h:"Two setups, one sentence", body:[
       {h:"Your turn 2"},
       "Record the same two sentences as **two separate takes** of about 10 seconds each, one per setup: record take 1, stop, change the setup, then record take 2. If you can, use a headset or earbuds for one take; if not, hold the phone at two distances. Under “Your takes” you can play them one after the other.",
-      {lab:"speak", task:"a1u3-l10-s1", t:"Your turn 2: two setups", prompt:"Two separate takes, about 10 seconds each. Say: “Hi everyone, I’m sorry I’m a few minutes late. Let’s start with the budget, then the schedule.” Take 1: device on the table about an arm’s length away. Take 2: a headset or earbuds microphone, or the phone about a hand’s width from your mouth, slightly to the side.", seconds:15, model:"Hi everyone, I’m sorry I’m a few minutes late. Let’s start with the budget, then the schedule.", rubric:["I used the same sentences and the same energy in both takes","Take 2 had less room echo than take 1","Take 2 had no pops on “budget” and “schedule”","I didn’t shout in take 1 to make up for the distance","I can say which setup I will use for my next call"]},
+      {lab:"speak", task:"a1u3-l10-s1", t:"Your turn 2: two setups", prompt:"Two separate takes, about 10 seconds each. Say: “Hi everyone, I’m sorry I’m a few minutes late. Let’s start with the budget, then the schedule.” Take 1: put the device on the table, about an arm’s length away. Take 2: use a headset or earbuds microphone, or hold the phone about a hand’s width from your mouth, slightly to the side.", seconds:15, model:"Hi everyone, I’m sorry I’m a few minutes late. Let’s start with the budget, then the schedule.", rubric:["I used the same sentences and the same energy in both takes","Take 2 had less room echo than take 1","Take 2 had no pops on “budget” and “schedule”","I didn’t shout in take 1 to make up for the distance","I can say which setup I will use for my next call"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Take 1 (laptop on the table, kitchen): my voice sounded thin and far away, and I could hear the fridge and an echo. Take 2 (earbuds microphone): closer, warmer, no echo, and the fridge almost disappeared. With the phone right in front of my mouth, “budget” popped, so slightly to the side works better.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"Take 1 (laptop on the table, kitchen): my voice sounded thin and far away, and I could hear the fridge and an echo. Take 2 (earbuds microphone) sounded closer and warmer, with no echo, and the fridge almost disappeared. With the phone right in front of my mouth, “budget” popped, so slightly to the side works better.", label:"Model: one learner’s notes on Your turn 2"},
       "For most people, the closer microphone wins clearly. If you hear no difference, your room may already be quiet and soft, which is good news."
     ]},
     {h:"Plan your setup", body:[
@@ -1254,11 +1254,11 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1 Earbuds in, laptop on the charger. 2 Bedroom, door closed, fan off. 3 Ten-second test recording: no echo? no hum? 4 Water nearby. 5 Unmute, breathe, start slowly.", label:"Model answer to Your turn 3: Lena’s checklist"},
+      {ex:"1 Put my earbuds in and the laptop on the charger. 2 Use the bedroom, with the door closed and the fan off. 3 Make a ten-second test recording and listen for echo or hum. 4 Keep water nearby. 5 Unmute, breathe and start slowly.", label:"Model answer to Your turn 3: Lena’s checklist"},
       "A useful checklist is short and specific to your setup. Keep it next to your screen."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Tapping or blowing into the microphone to test it","Say a real sentence at your real volume and ask a listener"],["Shouting into a microphone","Normal volume, full energy"],["Letting a handheld microphone drift down","Keep it at a steady distance as you move"],["Using laptop speakers and microphone on a call","Use headphones, ideally with a close microphone"],["Speaking straight into a microphone at the lips","Slightly below or to the side, to avoid pops"]]}
+      {table:[["Mistake","Better"],["Tapping or blowing into the microphone to test it","Say a real sentence at your real volume and ask a listener"],["Shouting into a microphone","Use a normal volume with full energy"],["Letting a handheld microphone drift down","Keep it at a steady distance as you move"],["Using laptop speakers and microphone on a call","Use headphones, ideally with a close microphone"],["Speaking straight into a microphone at the lips","Hold it slightly below or to the side, to avoid pops"]]}
     ]},
     {h:"Key words", body:[
       {terms:["mic-check","lavalier-mic","headset-mic","plosive-pop","proximity-effect"]}
@@ -1352,7 +1352,7 @@ ICA.addUnit({
       "The answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** Helps: seven hours of sleep; not smoking. Strains: four classes without a microphone (ask for one, or plan quiet activities between talking parts); talking in a noisy hallway (move to a quieter spot or keep it short); no water at lunch (add water through the day); loud cheering (clap or use a noisemaker instead); whispering in the evening (rest quietly, or speak softly in a normal voice, as NIDCD lists whispering as an extreme to avoid).",
+      "**Answer to Your turn 1.** Two habits help: seven hours of sleep and not smoking. Five habits strain her voice. She teaches four classes without a microphone, so she could ask for one, or plan quiet activities between the talking parts. She talks in a noisy hallway, so she could move to a quieter spot or keep it short. She drinks no water at lunch, so she could add water through the day. She cheers loudly, so she could clap or use a noisemaker instead. She whispers in the evening, so she could rest quietly or speak softly in a normal voice, because the NIDCD lists whispering as an extreme to avoid.",
       "Daniela doesn’t need to change everything. Two or three changes on her heaviest days would already reduce her vocal load."
     ]},
     {h:"Warning signs: when to see a doctor", body:[
@@ -1367,7 +1367,7 @@ ICA.addUnit({
         "losing your voice completely for more than a few days"
       ]},
       "The NIDCD also lists questions that can point to a voice problem, such as: Has your voice become hoarse or raspy? Do you find yourself repeatedly clearing your throat?",
-      {key:"Hoarse for more than three weeks, or any of the signs above: see a doctor. Don’t wait for it to go away by itself."}
+      {key:"If you are hoarse for more than three weeks, or you have any of the signs above, see a doctor. Don’t wait for it to go away by itself."}
     ]},
     {h:"Who can help", body:[
       {list:[
@@ -1385,11 +1385,11 @@ ICA.addUnit({
         "**Speak:** count from one to ten in a relaxed speaking voice."
       ]},
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u3-l11-s1", textLabel:"Steps", t:"Your turn 2: a gentle warm-up", prompt:"In one recording of about 30 seconds: hum for about five seconds, do two lip trills (or hums) sliding from low to high and back, then count from one to ten in your easy speaking voice. Keep it quiet and comfortable.", seconds:30, text:"1. Hum on an easy, middle note for about five seconds.\n2. Two lip trills (“brrrr”), or two hums, sliding from a low note to a high note and back, like a quiet siren. Don’t push at the top.\n3. Count from one to ten in your easy speaking voice.\n\nKeep it quiet and comfortable. Stop if anything hurts.", rubric:["I did each step: hum, slides, counting","Nothing felt tight or painful","The slides were smooth, without pushing at the top","My counting voice sounded easy and steady","The whole warm-up was quiet, not loud"]},
+      {lab:"speak", task:"a1u3-l11-s1", textLabel:"Steps", t:"Your turn 2: a gentle warm-up", prompt:"In one recording of about 30 seconds: hum for about five seconds, do two lip trills (or hums) sliding from low to high and back, then count from one to ten in your easy speaking voice. Keep it quiet and comfortable.", seconds:30, text:"1. Hum on an easy, middle note for about five seconds.\n2. Do two lip trills (“brrrr”), or two hums, sliding from a low note to a high note and back, like a quiet siren. Don’t push at the top.\n3. Count from one to ten in your easy speaking voice.\n\nKeep it quiet and comfortable. Stop if anything hurts.", rubric:["I did each step: hum, slides, counting","Nothing felt tight or painful","The slides were smooth, without pushing at the top","My counting voice sounded easy and steady","The whole warm-up was quiet, not loud"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Hum: “mmmmm” on an easy, middle note. Slides: “brrrrr” from low to high and back down, twice, like a quiet siren. Counting: “one, two, three…” at a normal, relaxed volume.", label:"Model for Your turn 2"},
+      {ex:"Hum “mmmmm” on an easy, middle note. Then slide on “brrrrr” from low to high and back down, twice, like a quiet siren. Then count “one, two, three…” at a normal, relaxed volume.", label:"Model for Your turn 2"},
       "If lip trills are hard, hum the slides instead. These exercises are a warm-up, not treatment. If your voice hurts or is hoarse, rest it, and see a doctor if the warning signs apply."
     ]},
     {h:"Plan a heavy day", body:[
@@ -1398,7 +1398,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"My heaviest day: Thursday, six hours of phone calls.\nBefore: two-minute warm-up; full water bottle on the desk.\nDuring: headset, not the laptop speaker; ten quiet minutes every two hours; no talking over the office radio.\nAfter: no singing in the car; a quiet evening.\nWatch for: hoarseness lasting more than three weeks, pain when speaking or swallowing, or losing my voice for more than a few days. If any of these happen, see a doctor.", label:"Model answer to Your turn 3: Aiko’s plan"},
+      {ex:"My heaviest day is Thursday, with six hours of phone calls.\nBefore: I do a two-minute warm-up and put a full water bottle on the desk.\nDuring: I use a headset, not the laptop speaker. I take ten quiet minutes every two hours, and I don’t talk over the office radio.\nAfter: I don’t sing in the car, and I have a quiet evening.\nWatch for: hoarseness lasting more than three weeks, pain when speaking or swallowing, or losing my voice for more than a few days. If any of these happen, see a doctor.", label:"Model answer to Your turn 3: Aiko’s plan"},
       "Your plan should fit your real life. One or two changes you will actually make are better than ten you won’t."
     ]},
     {h:"Common mistakes and myths", body:[
@@ -1427,16 +1427,16 @@ ICA.addUnit({
       {t:"Whisper until it stops", why:"Whispering is one of the extremes to avoid, and it doesn’t replace seeing a doctor."},
       {t:"Do more warm-ups", why:"Warm-ups are not treatment. After three weeks of hoarseness, see a doctor."}]},
     {id:"a1u3-l11-x4", after:4, type:"sort", q:"Which of these mean “see a doctor sooner”, according to the NIDCD, and which are everyday tiredness that rest usually fixes?", buckets:["See a doctor","Usually rest"], items:[
-      {t:"Coughing up blood", b:0, why:"A warning sign on the NIDCD list."},
+      {t:"Coughing up blood", b:0, why:"It is a warning sign on the NIDCD list."},
       {t:"A slightly tired voice after a long meeting", b:1, why:"Rest and water usually help. Watch it if it lasts."},
-      {t:"A lump in the neck", b:0, why:"A warning sign on the NIDCD list."},
-      {t:"Pain when swallowing", b:0, why:"A warning sign on the NIDCD list."},
-      {t:"Complete loss of voice for more than a few days", b:0, why:"A warning sign on the NIDCD list."},
-      {t:"Feeling quieter than usual after cheering at a game, gone the next day", b:1, why:"Short-term tiredness that goes away quickly."}]},
+      {t:"A lump in the neck", b:0, why:"It is a warning sign on the NIDCD list."},
+      {t:"Pain when swallowing", b:0, why:"It is a warning sign on the NIDCD list."},
+      {t:"Complete loss of voice for more than a few days", b:0, why:"It is a warning sign on the NIDCD list."},
+      {t:"Feeling quieter than usual after cheering at a game, gone the next day", b:1, why:"This is short-term tiredness that goes away quickly."}]},
     {id:"a1u3-l11-x5", after:5, type:"match", q:"Match each professional to what they do.", pairs:[
       ["Otolaryngologist (ENT)","A doctor who examines the throat, often with an endoscope","They diagnose problems with the ear, nose and throat, including the vocal folds."],
       ["Speech-language pathologist","Gives voice therapy: exercises and changes in voice use","They help people use their voice in healthier ways."],
-      ["Voice teacher","Trains breath, range and expression for speaking or singing","Useful for skills, but not a medical professional."]]},
+      ["Voice teacher","Trains breath, range and expression for speaking or singing","A voice teacher is useful for skills, but is not a medical professional."]]},
     {id:"a1u3-l11-x6", after:6, type:"mcq", q:"During a lip-trill warm-up, Grace feels a sharp pain in her throat. What should she do?", options:[
       {t:"Push through it, because warm-ups always hurt a little at first and then get easier", why:"Warm-ups should be easy and comfortable. Pain is a signal to stop."},
       {t:"Stop, rest her voice, and see a doctor if pain when speaking continues", ok:true, why:"Pain when speaking is on the NIDCD’s list of reasons to see a doctor."},
@@ -1455,7 +1455,7 @@ ICA.addUnit({
        "Do the warm-up, keep water nearby, take vocal naps.",
        "In the evening, notice how your voice feels.",
        "Answer the checklist."],
-      write:"The day… What I did before… during… after… How my voice felt in the evening (normal / tired / hoarse)… Any warning signs? (If yes: see a doctor.)… One habit I’ll keep…"}],
+      write:"The day… What I did before… during… after… How my voice felt in the evening (normal, tired or hoarse)… Any warning signs? (If yes, see a doctor.)… One habit I’ll keep…"}],
     proof:"A list of Daniela’s helpful and straining habits, a recorded warm-up, and a heavy-day plan with the warning signs."},
    read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.6 “Expert Advice on the Voice from an Acting Instructor”", note:"An acting teacher’s full-body warm-up, and why breath support protects the voice."}]
   },
@@ -1472,7 +1472,7 @@ ICA.addUnit({
    learn:[
     {h:"Your voice toolkit", body:[
       {lead:"Eleven lessons, one question each."},
-      {table:[["Lesson","Ask yourself"],["1 How the voice works","Which part needs attention: power, source, filter or articulators?"],["2 Breathing","Do I breathe at the breaks, before I run out?"],["3 Posture and tension","Am I balanced, with a loose jaw and low shoulders?"],["4 Volume","Can the back row hear the last word of each sentence?"],["5 Pitch","Do finished points fall? Does my voice move?"],["6 Pace","Do I slow down for numbers, names and the main point?"],["7 Pauses","Do I pause between ideas, and before key points?"],["8 Emphasis","Is there one key word per phrase?"],["9 Variety","Does my voice follow the meaning?"],["10 Microphones","Is my distance steady? Did I test with a real sentence?"],["11 Voice care","Water, rest, no straining, and the warning signs"]]},
+      {table:[["Lesson","Ask yourself"],["1 How the voice works","Which part needs attention: power, source, filter or articulators?"],["2 Breathing","Do I breathe at the breaks, before I run out?"],["3 Posture and tension","Am I balanced, with a loose jaw and low shoulders?"],["4 Volume","Can the back row hear the last word of each sentence?"],["5 Pitch","Do finished points fall? Does my voice move?"],["6 Pace","Do I slow down for numbers, names and the main point?"],["7 Pauses","Do I pause between ideas, and before key points?"],["8 Emphasis","Is there one key word per phrase?"],["9 Variety","Does my voice follow the meaning?"],["10 Microphones","Is my distance steady? Did I test with a real sentence?"],["11 Voice care","Am I drinking water, resting, not straining, and watching for the warning signs?"]]},
       "In this lesson you use all of them on one passage you already know: the garden notice from lesson 1."
     ]},
     {h:"Mark the passage", body:[
@@ -1487,7 +1487,7 @@ ICA.addUnit({
     ]},
     {h:"Three settings, one passage", body:[
       "Now imagine three settings for the same notice:",
-      {table:[["Dial","A: Hall, 30 people, no microphone","B: Video call, 8 neighbors, headset","C: Voice message to the garden group"],["Volume","Strong; reach the back row","Normal; the headset does the work","Normal; phone a hand’s width away, to the side"],["Pace","Slower; long pauses","Normal; pause before answers","A little slower; people may listen while walking"],["Pitch and variety","Bigger movements for a room","Smaller, conversational","Warm; clear falls at the ends"],["Extra","Check the back row can hear","Unmute; test first","Quiet room; say the day and time twice"]]}
+      {table:[["Dial","A: Hall, 30 people, no microphone","B: Video call, 8 neighbors, headset","C: Voice message to the garden group"],["Volume","Strong; reach the back row","Normal; the headset does the work","Normal; phone a hand’s width away, to the side"],["Pace","Slower; long pauses","Normal; pause before answers","A little slower; people may listen while walking"],["Pitch and variety","Bigger movements for a room","Smaller, conversational","Warm; clear falls at the ends"],["Extra","Check that the back row can hear","Unmute; test first","Quiet room; say the day and time twice"]]}
     ]},
     {h:"What changes, and why", body:[
       "The words are the same; the delivery changes. In A, you project and use longer pauses because a room needs time. In B, you talk as if to a few people across a table. In C, there is no face to help, so clear stress on the key facts and a calm pace matter even more.",
@@ -1500,7 +1500,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"A (hall): 52 seconds. Strong voice, long pause before “Patience”, and the request very slow. B (video call): 44 seconds. Softer and quicker, more like chatting; I smiled on the tomato story. C (voice message): 47 seconds. Calm, clear falls; I added “Again: two hours, any Saturday, the sheet by the door” at the end.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"A (hall) took 52 seconds. My voice was strong, I paused for a long time before “Patience”, and the request was very slow. B (video call) took 44 seconds. It was softer and quicker, more like chatting, and I smiled on the tomato story. C (voice message) took 47 seconds. It was calm, with clear falls, and I added “Again: two hours, any Saturday, the sheet by the door” at the end.", label:"Model: one learner’s notes on Your turn 2"},
       "Your three versions should sound different, but all three should sound like you. If they sound the same, exaggerate the differences first, then bring them back to a natural size."
     ]},
     {h:"The same task, again", body:[
@@ -1511,7 +1511,7 @@ ICA.addUnit({
       "After you record, look under “Before and after” on the same page: it shows your **starting** take from lesson 1 next to this **final** take. Press “Play both, starting first”. (Takes stay on the device where you recorded them, so use the same phone or computer as in lesson 1.) In your notes, compare them point by point using the six rubric lines, the time each take took, and your notes from lesson 1. Write down two things that improved and one thing to keep practicing. A model comparison is in the next part."
     ]},
     {h:"Compare the two takes", body:[
-      {ex:"Time: start 38 seconds, final 49 seconds. I didn’t notice how fast I was at first.\nBreath: at the start I ran out in “We need people to build fences…”. Now I breathe before it.\nPitch: the start was flat in the middle; now the story part moves and the request falls clearly.\nNumbers: “twelve new beds” was lost at the start; now it is slow and stressed.\nStill to practice: my volume drops on “Thank you” at the end.\nTwo habits to keep: breath marks before I read anything aloud; slowing down for numbers.", label:"Model comparison (one learner’s notes)"},
+      {ex:"Time: the starting take was 38 seconds, and the final take was 49 seconds. I didn’t notice how fast I was at first.\nBreath: at the start I ran out in “We need people to build fences…”. Now I breathe before it.\nPitch: the start was flat in the middle; now the story part moves and the request falls clearly.\nNumbers: “twelve new beds” was lost at the start; now it is slow and stressed.\nStill to practice: my volume drops on “Thank you” at the end.\nTwo habits to keep: marking breaths before I read anything aloud, and slowing down for numbers.", label:"Model comparison (one learner’s notes)"},
       "Every comparison will be different. Some people hear big changes; others hear small, specific ones. Small, specific changes are real progress, and they are the kind that stay.",
       {tip:"Keep both recordings. In later units of this track you will record longer talks. Coming back to these two takes in a few months is a good way to see how far you have come."}
     ]},
@@ -1526,7 +1526,7 @@ ICA.addUnit({
       "The next unit, Clear speech, focuses on articulation and diction: how to make every sound and word easy to catch, in your own accent. Nerves and rehearsal come in Unit 12."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Using one delivery for every setting","Adapt volume, pace and variety to the room and the channel"],["Changing the words instead of the delivery","Keep the words; change how you say them"],["Judging progress only by feeling","Compare the two recordings, point by point"],["Practicing everything at once","Choose one or two habits and practice them often"],["Forgetting voice care on busy days","Water, rest, a microphone, and no straining"]]}
+      {table:[["Mistake","Better"],["Using one delivery for every setting","Adapt volume, pace and variety to the room and the channel"],["Changing the words instead of the delivery","Keep the words; change how you say them"],["Judging progress only by feeling","Compare the two recordings, point by point"],["Practicing everything at once","Choose one or two habits and practice them often"],["Forgetting voice care on busy days","Drink water, rest, use a microphone, and don’t strain"]]}
     ]},
     {h:"Key words from the unit", body:[
       {terms:["breath-group","voice-projection","speaking-rate","emphatic-pause","vocal-variety","delivery-cue"]}
@@ -1543,7 +1543,7 @@ ICA.addUnit({
       {t:"Smaller, conversational pitch movements", b:1, why:"A few people close to a headset microphone don’t need the big movements a hall needs."},
       {t:"Repeating the day and time at the end", b:2, why:"Listeners may be half-listening on a phone, with no face to help."},
       {t:"Long pauses so the room can follow", b:0, why:"A room needs more time between ideas."},
-      {t:"Checking you are unmuted before you start", b:1, why:"A video-call habit."},
+      {t:"Checking you are unmuted before you start", b:1, why:"This is a habit for video calls."},
       {t:"Phone a hand’s width away, slightly to the side", b:2, why:"This avoids pops and keeps the distance steady."}]},
     {id:"a1u3-l12-x3", after:2, type:"mcq", q:"In the marked garden notice, why is there a long pause before “Patience, and a lot of water”?", options:[
       {t:"To take a breath in the middle of a phrase", why:"The pause is between ideas, not inside a phrase, and its main job is emphasis."},
@@ -1637,7 +1637,7 @@ ICA.addUnit({
      {t:"A close headset or earbuds mic at a steady distance, in a soft room", ok:true, why:"A close, steady microphone avoids distance and echo; soft rooms absorb echo."},
      {t:"Turn the laptop speakers up", why:"Louder speakers can add echo for others."}]},
    {id:"a1u3-cp11", lesson:"a1u3-l11", level:2, q:"Pedro, a fitness instructor, shouts over music in three classes a day and whispers at home to rest. His voice is hoarse most evenings but recovers by morning. What fits the unit best?", options:[
-     {t:"Headset mic, quieter music, no whispering; a doctor if hoarse for over three weeks", ok:true, why:"This reduces vocal load, follows NIDCD tips, and keeps the warning sign in view."},
+     {t:"Use a headset mic and quieter music, stop whispering, and see a doctor if hoarse for over three weeks", ok:true, why:"This reduces vocal load, follows NIDCD tips, and keeps the warning sign in view."},
      {t:"Drink tea with honey before each class to coat his vocal folds and protect them", why:"Drinks don’t touch the vocal folds."},
      {t:"Keep whispering at home; it rests the voice", why:"The NIDCD lists whispering as an extreme to avoid."},
      {t:"Shout from the throat with more force", why:"That adds strain."}]},
@@ -1652,7 +1652,7 @@ ICA.addUnit({
     levels:{
      starter:["Your voice works a little like a wind instrument. **Air** from the lungs is the power. Two small folds of tissue in the throat, the **vocal folds**, vibrate as the air passes and make a buzz. The throat, mouth and nose shape that buzz and give it color. The tongue, lips and jaw turn it into words.",
       "The vocal folds are inside the **larynx**, the voice box. They vibrate more than a hundred times a second when you talk. Faster vibration gives a higher voice; slower vibration gives a lower one.",
-      {key:"Power, source, filter, articulators. A problem in any one of them changes the voice people hear."}],
+      {key:"The voice has four parts: power, source, filter and articulators. A problem in any one of them changes the voice people hear."}],
      builder:["Voice scientists describe four parts:",
       {list:["**Power:** the lungs and the breathing muscles push air up.","**Source:** the vocal folds in the larynx vibrate. This is phonation.","**Filter:** the vocal tract (throat, mouth and nose) resonates, making some frequencies stronger. This gives each voice its color.","**Articulators:** tongue, lips, teeth, jaw and palate shape vowels and consonants."]},
       "**Pitch** depends on how fast the folds vibrate. The US NIDCD explains that tensing the folds raises the voice and relaxing them lowers it. A University of Minnesota voice clinic gives conversational averages of about 115 Hz for men and about 200 Hz for women, with wide differences between people.",
@@ -1668,14 +1668,14 @@ ICA.addUnit({
    {id:"breath-and-posture", title:"Breathing and posture for speech", aka:["speech breathing","breath support","diaphragm","power posing"], tags:["voice","speaking"], summary:"Quick breaths in, long controlled breaths out; a balanced body with little tension; and why “power posing” isn’t the reason posture matters.",
     levels:{
      starter:["When you speak, you take a **short breath in** at a natural break, then talk on a **long breath out**. If you wait until you have no air left, the ends of your sentences get weak or rough.",
-      "Posture matters because it changes how easily you breathe and how much tension reaches your throat. Aim for balanced: feet steady, knees soft, shoulders down, head level, jaw loose.",
+      "Posture matters because it changes how easily you breathe and how much tension reaches your throat. Aim for balance: keep your feet steady, your knees soft, your shoulders down, your head level and your jaw loose.",
       {key:"Breathe at the breaks, before you need to. Stand or sit balanced, not stiff and not collapsed."}],
      builder:["**Speech breathing** differs from quiet breathing: the breath in is quick and the breath out is long and controlled. Each stretch of talk on one breath is a **breath group**, and it usually ends at a break in the meaning.",
       "The **diaphragm** tightens and moves down to pull air in, then relaxes and rises as you breathe out. While you speak, belly and rib muscles help control the air going out. Voice teachers call this **breath support**. “Speak from your diaphragm” is coaching shorthand for low, easy breaths and a steady flow of air.",
       "Common tension spots are the jaw, tongue, neck and shoulders. Small, slow releases (shoulder lifts and drops, small nods, a loose jaw) and a gentle hum are typical warm-up steps. Stop if anything hurts.",
-      "Planning helps: mark / for breaths and // for longer ones in a script, at periods and between phrases, never inside a phrase."],
-     pro:["Speech breathing works with the elastic recoil of the lungs and chest wall: at higher lung volumes, recoil pushes air out, and muscles act to control it; at lower volumes, expiratory muscles add force. Long, loud utterances need more muscle activity. This is one reason speakers who push to the last of their air sound strained at the ends of sentences.",
-      "On posture, the 2010 “power posing” study by Carney, Cuddy and Yap claimed hormone changes after two minutes of expansive poses. A 2015 replication by Ranehill and colleagues, with about 200 participants, found no effect on hormones or risk-taking. In 2016 Carney stated that she does not believe power pose effects are real. The case for good posture in speaking rests on breath and reduced laryngeal tension, not on hormones.",
+      "Planning helps. In a script, mark // where you will breathe and / where you may take a quick extra breath. Put the marks at periods and between phrases, never inside a phrase."],
+     pro:["Speech breathing works with the natural spring of the lungs and chest wall, which researchers call elastic recoil. When the lungs are full, this spring pushes air out, and muscles act to control it. When the lungs are nearly empty, the muscles that push air out add force. Long, loud utterances need more muscle activity. This is one reason speakers who push to the last of their air sound strained at the ends of sentences.",
+      "On posture, the 2010 “power posing” study by Carney, Cuddy and Yap claimed hormone changes after two minutes of expansive poses. A 2015 replication by Ranehill and colleagues, with about 200 participants, found no effect on hormones or risk-taking. In 2016 Carney stated that she does not believe power pose effects are real. The case for good posture in speaking rests on breath and less tension around the larynx, not on hormones.",
       "The US NIDCD advises against cradling a phone between ear and shoulder, a common source of neck tension in daily life."]},
     related:["voice-production","volume-and-projection","vocal-health"],
     read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.6 “Expert Advice on the Voice from an Acting Instructor”"}],
@@ -1700,7 +1700,7 @@ ICA.addUnit({
      starter:["**Pitch** is how high or low your voice is. Your **habitual pitch** is your usual level, and your **range** is how far up and down you move.",
       "Listeners rarely mind a high or a low voice. What tires them is a voice that stays on one note: a **monotone**. A clear **fall** at the end of a finished point sounds certain; a **rise** sounds like a question or “more is coming”.",
       {key:"Movement matters more than height. Use your own comfortable pitch, with a wide range."}],
-     builder:["Common English intonation patterns: finished statements fall; yes/no questions often rise; *wh-* questions usually fall; lists rise on each item and fall on the last; an unfinished part stays up. These are tendencies, and speakers use them for shades of meaning.",
+     builder:["English has some common intonation patterns. Finished statements fall, yes/no questions often rise, *wh-* questions usually fall, lists rise on each item and fall on the last, and an unfinished part stays up. These are tendencies, and speakers use them for shades of meaning.",
       "**Uptalk** is a rise at the end of statements, common in several varieties of English, often to check that listeners are following. Some listeners hear it as unsure. **Vocal fry** is a low, creaky sound, often at the ends of phrases.",
       "*Exploring Public Speaking* notes that monotone delivery usually comes from reading too much; too much variation (“singing” a speech) is less common and sometimes linked to nerves.",
       "Forcing your voice much lower or higher than is comfortable for long periods can tire it. If you want to change your pitch, a speech-language pathologist is the right person to ask."],
@@ -1712,7 +1712,7 @@ ICA.addUnit({
     sources:[{t:"Anderson, Klofstad, Mayew and Venkatachalam (2014), Vocal fry may undermine the success of young women in the labor market, PLOS ONE (PMC)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC4037169"},{t:"University of Minnesota Lions Voice Clinic: Physiology", url:"https://med.umn.edu/ent/patient-care/lions-voice-clinic/about-the-voice/how-it-works/physiology"}], checked:"2026-12"},
    {id:"speaking-rate", title:"Speaking rate (pace)", aka:["words per minute","wpm","pace","speaking speed"], tags:["voice","speaking"], summary:"How to measure words per minute, what research and textbooks say about typical rates, and where to slow down.",
     levels:{
-     starter:["Your **pace** is how fast you speak. Measure it in **words per minute (wpm)**: count the words and divide by the minutes. With seconds: words × 60 ÷ seconds.",
+     starter:["Your **pace** is how fast you speak. Measure it in **words per minute (wpm)**: count the words and divide by the minutes. If you have the time in seconds, use words × 60 ÷ seconds.",
       "There is no single correct pace. Conversations are usually faster than talks. In a talk, slow down for numbers, names, new ideas and your main point.",
       {key:"Cut words, not pace. If a script is too long, shorten it instead of speeding up."}],
      builder:["Sources measure different kinds of speech:",
@@ -1729,7 +1729,7 @@ ICA.addUnit({
      starter:["A **pause** is a short silence while you speak. Pauses help listeners understand, show where ideas end, make key points stand out, and give you time to breathe and think.",
       "**Fillers** are sounds or words like “um”, “uh”, “like” and “you know” that fill a gap. Everyone uses them. They become a problem only when there are so many that listeners notice them.",
       {key:"Aim for fewer fillers, not zero. A silent pause does the same job and sounds calmer."}],
-     builder:["Three useful kinds of pause: **between ideas** (at periods, between sections), **for emphasis** (just before or after a key point) and **for thinking** (silent, instead of “um”).",
+     builder:["There are three useful kinds of pause: **between ideas** (at periods, between sections), **for emphasis** (just before or after a key point) and **for thinking** (silent, instead of “um”).",
       "*Exploring Public Speaking* calls the fear of pausing a common misconception, but warns that pausing after every sentence, or for more than a few seconds, can make listeners uncomfortable. It calls fillers “vocalized pauses” and suggests two steps: identify your own filler, then practice catching yourself when you say it. A silent pause can take its place.",
       "Fillers exist in every language: many English speakers say “um” and “uh”, many Japanese speakers “eto” and “ano”, many Spanish speakers “este” or “eh”."],
      pro:["Herbert Clark and Jean Fox Tree (2002) argued that “uh” and “um” are not random noise: speakers use them to announce that they are starting a delay, “uh” for a minor delay and “um” for a major one. In conversation, this can help a speaker hold the turn.",
@@ -1742,7 +1742,7 @@ ICA.addUnit({
     levels:{
      starter:["**Emphasis** means making one word stand out. In English, the word you stress can change the meaning: “**I** didn’t say it” and “I didn’t say **it**” mean different things.",
       "**Vocal variety** is changing your pitch, pace, volume and pauses during a talk so that your voice follows what the words are doing.",
-      {key:"One main stress per phrase. Let changes in the voice match the meaning, not chance."}],
+      {key:"Use one main stress per phrase. Let changes in the voice match the meaning, not chance."}],
      builder:["Four tools make a word stand out: **pitch** (a jump up or down), **length** (a stretched vowel), **loudness** and a **pause** before or after. Pitch and length often matter more than loudness, and saying the other words lightly makes the key word stand out without force.",
       "Stress usually goes on **new** information or a **contrast** with what was said before. Stressing nearly every word hides the real key words.",
       "**Delivery cues** are small notes on a script: SLOW, | or ||, an underline, ↗ ↘, UP or DOWN, SMILE. A few per page are enough. *Communication in Practice* suggests choosing a few words per sentence to “hammer” before reading aloud."],
@@ -1756,11 +1756,11 @@ ICA.addUnit({
     levels:{
      starter:["A microphone makes your voice louder, not clearer. Keep speaking clearly, at a normal level with energy, and keep the distance between your mouth and the microphone steady.",
       "Test a microphone by saying a real sentence at your real volume and asking someone at the back whether it is clear. On calls, a headset or earbuds with a microphone usually sound much better than a laptop’s built-in microphone.",
-      {key:"Steady distance, normal volume, and a test with a real sentence."}],
-     builder:[{list:["**Handheld:** below the chin, pointing at the mouth; keep it there as you turn and gesture.","**Stand or lectern:** set it to mouth height; don’t turn away from it.","**Clip-on (lavalier):** firm clothing, mid-chest, away from scarves and jewelry. *Exploring Public Speaking* calls it the easiest to use.","**Headset:** at the side of the mouth, not in front."]},
+      {key:"Keep a steady distance and a normal volume, and test with a real sentence."}],
+     builder:[{list:["**Handheld:** hold it below the chin, pointing at the mouth, and keep it there as you turn and gesture.","**Stand or lectern:** set it to mouth height, and don’t turn away from it.","**Clip-on (lavalier):** clip it to firm clothing in the middle of the chest, away from scarves and jewelry. *Exploring Public Speaking* calls it the easiest to use.","**Headset:** place it at the side of the mouth, not in front."]},
       "**Pops** come from bursts of air on p and b; angle the microphone slightly below or to the side. **Booms** come from the proximity effect. **Squeals** are feedback, when loudspeaker sound goes back into the microphone.",
-      "On calls: use headphones so others’ voices don’t echo back; choose a room with soft furnishings; leave a little extra time before you answer, because of delay; check mute."],
-     pro:["The **proximity effect** is an increase in low frequencies as a directional microphone gets close to the source. Neumann notes it is strongest in figure-8 microphones, still clear in cardioids, and absent in omnidirectional ones. Speakers can use it for a warmer sound, but too close produces boom and pops.",
+      "On calls, use headphones so others’ voices don’t echo back, choose a room with soft furnishings, leave a little extra time before you answer because of the delay, and check mute."],
+     pro:["The **proximity effect** is an increase in low frequencies as a directional microphone gets close to the source. Neumann notes that it is strongest in figure-8 microphones (which pick up sound from the front and back), still clear in cardioid microphones (which pick up mainly from the front), and absent in omnidirectional ones (which pick up from all sides). Speakers can use it for a warmer sound, but being too close produces boom and pops.",
       "Room acoustics matter as much as the microphone. Hard, parallel surfaces produce echo; soft, irregular furnishings absorb and scatter it. A short test recording reveals echo, hum and fan noise that the speaker doesn’t notice live.",
       "The US NIDCD suggests using a microphone when appropriate, for example in classrooms, to reduce strain. For people with a heavy vocal load, amplification is a health measure as well as a convenience."]},
     related:["volume-and-projection","vocal-health","listening-on-calls"],
@@ -1794,7 +1794,7 @@ ICA.addUnit({
    {id:"diaphragm", term:"Diaphragm", def:"A large, dome-shaped muscle under the lungs. It tightens and moves down to pull air in, and relaxes as you breathe out.", codex:"breath-and-posture"},
    {id:"vocal-tension", term:"Vocal tension", def:"Extra muscle tension in and around the throat, jaw, neck or shoulders that makes the voice sound tight, thin or tired.", codex:"breath-and-posture"},
    {id:"power-posing", term:"Power posing", def:"Standing in a wide, “powerful” pose. A 2010 study claimed it changed hormones; a larger 2015 study found no hormone effect.", codex:"breath-and-posture"},
-   {id:"neutral-stance", term:"Neutral stance", def:"A balanced way of standing or sitting to speak: weight centered, knees soft, shoulders down, head level, jaw loose.", codex:"breath-and-posture"},
+   {id:"neutral-stance", term:"Neutral stance", def:"A balanced way of standing or sitting to speak, with the weight centered, the knees soft, the shoulders down, the head level and the jaw loose.", codex:"breath-and-posture"},
    {id:"vocal-volume", term:"Volume (voice)", def:"How loud or soft the voice is.", codex:"volume-and-projection"},
    {id:"voice-projection", term:"Projection", def:"Making the voice carry clearly to every listener, using breath, an open mouth and clear consonants, without shouting.", codex:"volume-and-projection"},
    {id:"lombard-effect", term:"Lombard effect", def:"The automatic rise in loudness when people speak in noise, often with higher pitch and more careful pronunciation.", codex:"volume-and-projection"},
@@ -1803,7 +1803,7 @@ ICA.addUnit({
    {id:"habitual-pitch", term:"Habitual pitch", def:"The level a person usually speaks around.", codex:"vocal-pitch-range"},
    {id:"pitch-range", term:"Pitch range", def:"The distance between the lowest and highest notes a person uses while speaking.", codex:"vocal-pitch-range"},
    {id:"monotone", term:"Monotone", def:"Speech with very little pitch movement, which makes it hard for listeners to hear what is important.", codex:"vocal-pitch-range"},
-   {id:"uptalk", term:"Uptalk", def:"A rise in pitch at the end of statements, as if asking a question. Common in several varieties of English.", codex:"vocal-pitch-range"},
+   {id:"uptalk", term:"Uptalk", def:"A rise in pitch at the end of statements, as if asking a question. It is common in several varieties of English.", codex:"vocal-pitch-range"},
    {id:"vocal-fry", term:"Vocal fry", def:"A low, creaky sound in the voice, often at the ends of phrases when the voice drops very low.", codex:"vocal-pitch-range"},
    {id:"speaking-rate", term:"Speaking rate", def:"How fast someone speaks, usually measured in words per minute.", codex:"speaking-rate"},
    {id:"words-per-minute", term:"Words per minute (wpm)", def:"A measure of speaking rate: the number of words divided by the number of minutes, or words × 60 ÷ seconds.", codex:"speaking-rate"},
@@ -1818,12 +1818,12 @@ ICA.addUnit({
    {id:"plosive-pop", term:"Plosive pop", def:"A thump on a recording when the burst of air from sounds like p and b hits the microphone.", codex:"microphone-technique"},
    {id:"lavalier-mic", term:"Lavalier (clip-on) microphone", def:"A small microphone clipped to clothing on the chest. It moves with the speaker.", codex:"microphone-technique"},
    {id:"headset-mic", term:"Headset microphone", def:"A microphone on a band or earpiece, placed near the side of the mouth.", codex:"microphone-technique"},
-   {id:"mic-check", term:"Mic check", def:"A short test of a microphone before speaking: a real sentence at your real volume, checked by a listener.", codex:"microphone-technique"},
+   {id:"mic-check", term:"Mic check", def:"A short test of a microphone before speaking. You say a real sentence at your real volume, and a listener checks it.", codex:"microphone-technique"},
    {id:"vocal-hygiene", term:"Vocal hygiene", def:"Everyday habits that help keep the voice healthy, such as drinking water, resting the voice and not straining over noise.", codex:"vocal-health"},
    {id:"hoarseness", term:"Hoarseness", def:"A rough, breathy, strained or weak voice. Hoarseness lasting more than three weeks is a reason to see a doctor.", codex:"vocal-health"},
    {id:"vocal-load", term:"Vocal load", def:"How much and how hard a person uses their voice: hours of talking, loudness and background noise.", codex:"vocal-health"},
    {id:"otolaryngologist", term:"Otolaryngologist (ENT)", def:"A doctor who specializes in the ear, nose and throat, including the vocal folds.", codex:"vocal-health"},
-   {id:"speech-language-pathologist", term:"Speech-language pathologist (SLP)", def:"A health professional who assesses and treats speech, language and voice problems, including through voice therapy. In some countries called a speech therapist.", codex:"vocal-health"},
+   {id:"speech-language-pathologist", term:"Speech-language pathologist (SLP)", def:"A health professional who assesses and treats speech, language and voice problems, including through voice therapy. In some countries, an SLP is called a speech therapist.", codex:"vocal-health"},
    {id:"vocal-nap", term:"Vocal nap", def:"A short period of quiet during a day of heavy talking, to rest the voice.", codex:"vocal-health"}
   ],
   bank:[
@@ -1923,8 +1923,8 @@ ICA.addUnit({
    /* ---- Lesson 4 ---- */
    {id:"a1u3-q19", lesson:"a1u3-l4", level:1, q:"What is projection?", options:[
      {t:"Speaking as loudly as possible", why:"Projection is about carrying clearly, not maximum loudness."},
-     {t:"Making the voice carry clearly to every listener", ok:true, why:"That is projection."},
-     {t:"Using slides on a projector so the back of the room can see", why:"Different meaning; here it is about the voice."},
+     {t:"Making the voice carry clearly to every listener", ok:true, why:"Projection carries the words clearly to everyone, including the back row."},
+     {t:"Using slides on a projector so the back of the room can see", why:"That is a different meaning. Here the word is about the voice."},
      {t:"Speaking with a lower pitch", why:"Pitch is a different feature."}]},
    {id:"a1u3-q20", lesson:"a1u3-l4", level:2, q:"Nadia gives instructions to twenty hikers outdoors with no microphone. Which plan fits best?", options:[
      {t:"Her normal café voice, so that she doesn’t seem bossy or unfriendly to the group of hikers", why:"Outdoors, sound spreads away; a café voice won’t reach everyone."},
@@ -1956,12 +1956,12 @@ ICA.addUnit({
      {t:"A voice that is very low and deep", why:"A low voice can still move a lot. Monotone is about movement."},
      {t:"Speech that stays on nearly the same note", ok:true, why:"Staying near one note makes key points hard to hear."},
      {t:"A voice that is too loud for the room", why:"That is volume, not pitch movement."},
-     {t:"Speaking in only one language", why:"Different meaning; here it is about pitch."}]},
+     {t:"Speaking in only one language", why:"That is a different meaning. Here the word is about pitch."}]},
    {id:"a1u3-q26", lesson:"a1u3-l5", level:2, q:"Lina reads a list: “We need flour, eggs, sugar…” and her voice stays up on “sugar”. What will listeners probably think?", options:[
      {t:"The list is complete", why:"A fall on the last item signals the end. Staying up suggests more is coming."},
      {t:"More items are coming", ok:true, why:"A rise or level pitch on the last item signals the list isn’t finished."},
      {t:"She is angry", why:"Pitch staying up doesn’t usually signal anger."},
-     {t:"She is asking a question about sugar", why:"Possible, but in a list the usual reading is that more is coming."}]},
+     {t:"She is asking a question about sugar", why:"That is possible, but in a list the usual reading is that more is coming."}]},
    {id:"a1u3-q27", lesson:"a1u3-l5", level:1, q:"What is your habitual pitch?", options:[
      {t:"The highest note you can reach", why:"That is the top of your range."},
      {t:"The level you usually speak around", ok:true, why:"It is your usual speaking level; your range spreads around it."},
@@ -2078,19 +2078,19 @@ ICA.addUnit({
    /* ---- Lesson 9 ---- */
    {id:"a1u3-q49", lesson:"a1u3-l9", level:1, q:"What is prosody?", options:[
      {t:"The study of rhythm and rhyme in poetry, and nothing to do with speech", why:"In speech, it means the music of the voice."},
-     {t:"The pitch, loudness, pace, pauses and stress of speech together", ok:true, why:"Vocal variety uses prosody."},
+     {t:"The pitch, loudness, pace, pauses and stress of speech together", ok:true, why:"Together these make up prosody, and vocal variety uses all of them."},
      {t:"Correct grammar", why:"Grammar is about word forms and order."},
-     {t:"A type of microphone", why:"Not related to equipment."}]},
+     {t:"A type of microphone", why:"Prosody has nothing to do with equipment."}]},
    {id:"a1u3-q50", lesson:"a1u3-l9", level:2, q:"Sara’s story has a sad moment. Which delivery fits it best?", options:[
      {t:"Faster and louder, to keep the energy up", why:"That suits excitement, not sadness."},
      {t:"Slower and softer, then a short pause", ok:true, why:"The voice follows the meaning: a sad moment gets time and weight."},
      {t:"Exactly the same as the rest of the story", why:"That flattens the moment."},
      {t:"A high, bright voice to cheer people up", why:"That doesn’t match the meaning."}]},
    {id:"a1u3-q51", lesson:"a1u3-l9", level:1, q:"What are delivery cues?", options:[
-     {t:"Notes on a script about how to say something", ok:true, why:"Examples: SLOW, a pause mark, an underline."},
+     {t:"Notes on a script about how to say something", ok:true, why:"Examples are SLOW, a pause mark and an underline."},
      {t:"Signals from the audience that you should stop", why:"Those are audience reactions, not cues you write."},
      {t:"The slides you show during the talk", why:"Slides are visual aids."},
-     {t:"Questions the audience asks at the end of a talk", why:"Different idea."}]},
+     {t:"Questions the audience asks at the end of a talk", why:"That is a different idea."}]},
    {id:"a1u3-q52", lesson:"a1u3-l9", level:2, q:"Which is an example of too much variety?", options:[
      {t:"Slowing down for a key number", why:"That variety follows the meaning."},
      {t:"A “sing-song” voice that rises and falls on every phrase", ok:true, why:"Constant big movement distracts listeners from the message."},
@@ -2118,7 +2118,7 @@ ICA.addUnit({
      {t:"Rosa’s pitch is too high", why:"Pitch doesn’t cause echo."},
      {t:"Rosa is sitting too close to her microphone, which makes everyone’s voice repeat", why:"Being close reduces room sound; it doesn’t cause this echo."}]},
    {id:"a1u3-q57", lesson:"a1u3-l10", level:1, q:"What causes a plosive pop?", options:[
-     {t:"Air from sounds like p and b hitting the mic", ok:true, why:"Angle the microphone slightly below or to the side."},
+     {t:"Air from sounds like p and b hitting the mic", ok:true, why:"That burst of air makes the thump. Angle the microphone slightly below or to the side."},
      {t:"Speaking too quietly into the microphone", why:"Pops come from air bursts, not quiet speech."},
      {t:"A loudspeaker feeding back into the microphone", why:"That is feedback, a squeal."},
      {t:"A weak internet connection during a call", why:"That causes dropouts, not pops."}]},
@@ -2142,14 +2142,14 @@ ICA.addUnit({
      {t:"How heavy your larynx and vocal folds are", why:"It is about voice use, not weight."},
      {t:"How much and how hard you use your own voice", ok:true, why:"Hours of talking, loudness and noise all add to vocal load."},
      {t:"The total number of words in one speech", why:"Word count is part of it, but load is about total voice use."},
-     {t:"The weight of the microphone you hold", why:"Not related."}]},
+     {t:"The weight of the microphone you hold", why:"Vocal load has nothing to do with equipment."}]},
    {id:"a1u3-q62", lesson:"a1u3-l11", level:2, q:"Eun-ji’s voice has been hoarse for ten days after a cold, and it is slowly getting better. She has no other symptoms. According to the NIDCD guidance in this lesson, what applies?", options:[
      {t:"See a doctor immediately, because any hoarseness after a cold is an emergency that needs tests", why:"The NIDCD gives specific warning signs; ten days after a cold, slowly improving, isn’t one of them."},
      {t:"Rest, drink water, and see a doctor if it lasts over three weeks or warning signs appear", ok:true, why:"That matches the NIDCD guidance."},
      {t:"Whisper until it is better", why:"Whispering is an extreme the NIDCD advises avoiding."},
      {t:"Shout to “clear” the voice", why:"Shouting strains the voice."}]},
    {id:"a1u3-q63", lesson:"a1u3-l11", level:1, q:"What is a vocal nap?", options:[
-     {t:"Sleeping with your mouth closed", why:"Different idea."},
+     {t:"Sleeping with your mouth closed", why:"That is a different idea."},
      {t:"A short period of quiet rest during a long day of heavy talking", ok:true, why:"It gives the voice a rest."},
      {t:"A warm-up exercise", why:"A warm-up uses the voice; a vocal nap rests it."},
      {t:"Speaking very softly all day instead of at a normal volume", why:"A nap means silence, not soft talk."}]},
@@ -2160,7 +2160,7 @@ ICA.addUnit({
      {t:"An audiologist (a hearing specialist)", why:"Audiologists work mainly with hearing."}]},
    {id:"a1u3-q65", lesson:"a1u3-l11", level:3, q:"A call center worker has a rough voice most evenings. She clears her throat often, drinks only coffee at work, and uses laptop speakers in a noisy office. Which plan best fits the lesson?", options:[
      {t:"Whisper during every break, and drink hot tea with honey to coat the vocal folds", why:"Whispering is an extreme to avoid, and drinks don’t touch the folds."},
-     {t:"A headset, water, vocal naps, and a doctor if the hoarseness lasts over three weeks", ok:true, why:"This reduces vocal load, follows NIDCD tips, and keeps the warning signs in view."},
+     {t:"Use a headset, drink water, take vocal naps, and see a doctor if hoarseness lasts over three weeks", ok:true, why:"This reduces vocal load, follows NIDCD tips, and keeps the warning signs in view."},
      {t:"Speak louder so customers hear her over the noise", why:"Straining over noise adds to the problem."},
      {t:"Clear her throat more often to keep it clean", why:"Repeated throat clearing is listed as a possible sign of a voice problem."}]},
    {id:"a1u3-q66", lesson:"a1u3-l11", level:1, q:"Your home is very dry in winter, and your voice often feels scratchy. Which step fits the advice in this lesson?", options:[
@@ -2180,11 +2180,11 @@ ICA.addUnit({
      {t:"Because voice messages often cut off the first few seconds of what you say", why:"That isn’t the reason given."},
      {t:"To practice emphasis", why:"It is for the listener, not practice."}]},
    {id:"a1u3-q69", lesson:"a1u3-l12", level:2, q:"Which mark would you add to a script to show a long pause?", options:[
-     {t:"/", why:"In this unit, / marks a short breath."},
+     {t:"/", why:"In this unit, / marks a place for a quick extra breath, not a long pause."},
      {t:"||", ok:true, why:"Two bars mark a longer pause."},
      {t:"↗", why:"That marks a rise in pitch."},
      {t:"SMILE", why:"That marks warmth."}]},
-   {id:"a1u3-q70", lesson:"a1u3-l12", level:3, q:"Comparing her two recordings, Rania finds: start 36 seconds, final 50 seconds; numbers now clear; volume still drops on the last words. What should she practice next?", options:[
+   {id:"a1u3-q70", lesson:"a1u3-l12", level:3, q:"Rania compares her two recordings. Her starting take was 36 seconds and her final take was 50 seconds. The numbers are now clear, but her volume still drops on the last words. What should she practice next?", options:[
      {t:"Speaking faster again", why:"The slower take made the numbers clear; going back would undo that."},
      {t:"Keeping energy to the last word, with a breath before the end of long sentences", ok:true, why:"Trailing off is her remaining issue; breath and energy at the end address it."},
      {t:"Changing her accent", why:"Accent isn’t the issue."},

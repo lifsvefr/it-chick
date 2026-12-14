@@ -904,7 +904,7 @@ ICA.addUnit({
       {t:"Be careful", why:"It is not a check you can do."},
       {t:"Write better", why:"It is not a check you can do."},
       {t:"“the” before groups (“the committee”)", ok:true, why:"It is exact, so you can search for it in seconds."}]},
-    {id:"w1u6-q21", lesson:"w1u6-l3", level:3, q:"Tomás goes through his checklist. Line 6 says “its/it’s.” What should he do?", options:[
+    {id:"w1u6-q21", lesson:"w1u6-l3", level:3, q:"Tomás goes through his checklist. Line 6 says “its” and “it’s.” What should he do?", options:[
       {t:"Search the email for “its” and “it’s,” and check each one", ok:true, why:"A search finds every case in seconds."},
       {t:"Skip it if the spell-checker is on", why:"Both forms are real words, so the checker may miss them."},
       {t:"Delete every “its” in the email", why:"Some may be correct."},

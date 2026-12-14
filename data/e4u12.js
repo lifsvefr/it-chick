@@ -18,7 +18,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e4u12-l1", title:"Rethinking security: traditional, critical and human", minutes:60,
-   hook:{q:"In December 2021 the UN Security Council voted on a draft resolution that would have treated climate change as a risk to international peace and security. What happened?", options:["It was adopted unanimously","It was vetoed by Russia, with India also voting against","It was withdrawn before any vote","It was adopted, but only with China’s support"], answer:1, reveal:"**Russia vetoed it, India voted against and China abstained**, while 12 members voted in favor. Supporters argued that climate change multiplies threats such as hunger and displacement. Opponents argued that the Council was the wrong body and that framing climate as security could justify outside interference. That is a live argument about what “security” covers and who decides, which is what this lesson is about."},
+   hook:{q:"In December 2021 the UN Security Council voted on a draft resolution that would have treated climate change as a risk to international peace and security. What happened?", options:["It was adopted unanimously by all 15 members","It was vetoed by Russia, with India also voting against","It was withdrawn before any vote","It was adopted, but only with China’s support"], answer:1, reveal:"**Russia vetoed it, India voted against and China abstained**, while 12 members voted in favor. Supporters argued that climate change multiplies threats such as hunger and displacement. Opponents argued that the Council was the wrong body and that framing climate as security could justify outside interference. That is a live argument about what “security” covers and who decides, which is what this lesson is about."},
    goals:[
      "Use Baldwin’s questions to pin down what any security claim means",
      "Explain why traditional security studies kept a narrow, military focus, and what its defenders argue",
@@ -115,7 +115,7 @@ ICA.addUnit({
       {t:"A principle that states and the world have a responsibility to protect people from mass atrocities", b:0, why:"The ICISS report (2001) grew from the freedom-from-fear agenda."}
     ]},
     {id:"e4u12-l1-x5", type:"mcq", q:"What was Roland Paris’s main criticism of human security in 2001?", options:[
-      {t:"It is so broad that it gives no guide to priorities or testable research", ok:true, why:"Yes. “Paradigm shift or hot air?” argued that its expansiveness was both its political strength and its analytical weakness."},
+      {t:"It is too broad to guide priorities or research", ok:true, why:"Yes. It gives no guide to priorities or to testable research. “Paradigm shift or hot air?” argued that its expansiveness was both its political strength and its analytical weakness."},
       {t:"It is a Japanese idea that does not travel", why:"Paris did not argue this; and the idea had several champions, including Canada and the UNDP."},
       {t:"It ignores violence against civilians", why:"The narrow version focuses on exactly that; Paris’s complaint was breadth, not omission."},
       {t:"It requires military intervention", why:"The UN’s 2012 understanding says human security does not entail the threat or use of force; Paris’s point was conceptual."}
@@ -187,7 +187,7 @@ ICA.addUnit({
     {h:"Greed, grievance and feasibility", body:[
       "Paul Collier and Anke Hoeffler’s “Greed and Grievance in Civil War” (*Oxford Economic Papers*, 2004) became the most cited and most criticized paper in the field. Using civil wars from 1960 to 1999, they found that measures of **opportunity** predicted onset better than measures of **grievance** such as inequality or political repression.",
       "Their key measure was a country’s dependence on **primary commodity exports** (oil, minerals, crops) as a share of GDP. They read it as a sign of “lootable” money for rebels. They also used low school enrollment of young men and slow economic growth, read as cheap recruits.",
-      "The problem is that each proxy can mean several things. James Fearon (2005) showed that commodity dependence also signals a **weak state**: one that lives off resource rents instead of taxing and governing its people. That was his and David Laitin’s explanation (2003). Michael Ross (2004) reviewed the evidence. He found that oil was linked to the outbreak of war, and lootable resources such as gemstones and drugs to its length. Most other commodities, he found, showed no clear link. The wider [[resource-curse|resource curse]] literature asks why resource wealth so often goes with weak institutions.",
+      "The problem is that each proxy can mean several things. James Fearon (2005) showed that commodity dependence also signals a **weak state**: one that depends on resource rents instead of taxing and governing its people. That was his and David Laitin’s explanation (2003). Michael Ross (2004) reviewed the evidence. He found that oil was linked to the outbreak of war, and lootable resources such as gemstones and drugs to its length. Most other commodities, he found, showed no clear link. The wider [[resource-curse|resource curse]] literature asks why resource wealth so often goes with weak institutions.",
       "In 2009 Collier, Hoeffler and Dominic Rohner moved to a [[feasibility-hypothesis|feasibility hypothesis]]. It says that where rebellion is financially and militarily feasible, it will happen, whatever its motive. Critics replied that “feasibility” is hard to falsify (to prove wrong). They also said the original [[greed-and-grievance|greed versus grievance]] framing had cast rebels as criminals and ignored politics.",
       {key:"The variables were never the whole argument. The fight was over what a number stands for: rebels’ greed, a weak state, or both."}
     ]},
@@ -230,7 +230,7 @@ ICA.addUnit({
         ["Exclusion and grievance","Ethnic Power Relations (EPR)","Ethnic group-year"]
       ]},
       {warn:"Datasets define violence differently. ACLED also records protests and riots, and needs a free account; UCDP counts only deaths in organized armed violence. Two “counts of conflict” can differ for good reasons, so cite the dataset, its version and its definitions."},
-      {ex:"**Task:** design the data side of a study asking: “Did political exclusion of ethnic groups raise the risk of civil war onset in South and Southeast Asia after 1990?”\n1. First I name the **stage**, because each stage has its own data. The question is about **onset**, not duration or termination.\n2. Next I choose the **outcome variable**. Onset of a conflict between a government and a rebel group, using the UCDP/PRIO Armed Conflict Dataset, which records conflicts reaching 25 [[battle-related-deaths|battle-related deaths]] in a year.\n3. Then the **explanatory variable**. Political exclusion of ethnic groups from central power, from Ethnic Power Relations (EPR). Its unit is the **ethnic group-year**, so I must link conflicts to groups. EPR’s companion data on ethnic armed conflict are built for this.\n4. Then the **unit of observation**: group-years for every politically relevant group in the region, so that excluded and included groups can be compared.\n5. Then **controls** suggested by rival theories: group size, terrain, national income, past conflict. These help rule out the feasibility explanation.\n6. Finally I write down the limits: EPR is coded by experts, so “exclusion” reflects their judgments; the region has a small number of onsets, so estimates will be uncertain.\n**Result:** a one-paragraph data plan: “Outcome: conflict onset (UCDP/PRIO, version and year cited). Predictor: exclusion status (EPR). Unit: ethnic group-year, 1990 onwards, South and Southeast Asia. Controls: group size, terrain, GDP per capita, previous conflict.”\n**Common mistake:** using ACLED event counts for an onset question. ACLED records protests and riots as well as fighting, and counts events, not the start of wars.", label:"Worked example: matching data to a question step by step"},
+      {ex:"**Task:** design the data side of a study asking: “Did political exclusion of ethnic groups raise the risk of civil war onset in South and Southeast Asia after 1990?”\n1. First I name the **stage**, because each stage has its own data. The question is about **onset**, not duration or termination.\n2. Next I choose the **outcome variable**: the onset of a conflict between a government and a rebel group. I take it from the UCDP/PRIO Armed Conflict Dataset, which records conflicts reaching 25 [[battle-related-deaths|battle-related deaths]] in a year.\n3. Then I choose the **explanatory variable**: political exclusion of ethnic groups from central power, taken from Ethnic Power Relations (EPR). Its unit is the **ethnic group-year**, so I must link conflicts to groups. EPR’s companion data on ethnic armed conflict are built for this.\n4. Then the **unit of observation**: group-years for every politically relevant group in the region, so that excluded and included groups can be compared.\n5. Then **controls** suggested by rival theories: group size, terrain, national income, past conflict. These help rule out the feasibility explanation.\n6. Finally I write down the limits: EPR is coded by experts, so “exclusion” reflects their judgments; the region has a small number of onsets, so estimates will be uncertain.\n**Result:** a one-paragraph data plan: “Outcome: conflict onset (UCDP/PRIO, version and year cited). Predictor: exclusion status (EPR). Unit: ethnic group-year, 1990 onwards, South and Southeast Asia. Controls: group size, terrain, GDP per capita, previous conflict.”\n**Common mistake:** using ACLED event counts for an onset question. ACLED records protests and riots as well as fighting, and counts events, not the start of wars.", label:"Worked example: matching data to a question step by step"},
       {terms:["commitment-problem","spoiler","conflict-trap","conflict-recurrence"]}
     ]}
     ,{h:"Common misconceptions", body:[
@@ -251,7 +251,7 @@ ICA.addUnit({
       {t:"Which kinds of mediation help the parties reach a signed agreement?", b:2, why:"Getting from fighting to a settlement is termination research."}
     ]},
     {id:"e4u12-l2-x2", type:"mcq", q:"Collier and Hoeffler read high primary commodity exports as a sign of rebels’ opportunity to loot. What was Fearon’s alternative reading?", options:[
-      {t:"Commodity dependence signals a weak, rent-based state", ok:true, why:"Right: a state that lives off resource rents rather than governing and taxing its people. The same number can stand for rebel opportunity or for state weakness, which is the core of the measurement debate."},
+      {t:"Commodity dependence signals a weak, rent-based state", ok:true, why:"Right: a state that depends on resource rents rather than governing and taxing its people. The same number can stand for rebel opportunity or for state weakness, which is the core of the measurement debate."},
       {t:"Commodity exports have nothing to do with civil war", why:"Fearon found that oil in particular mattered; he disputed the mechanism, not every link."},
       {t:"Commodity exports measure ethnic grievance", why:"Neither side read them that way; grievance was measured with other indicators."},
       {t:"Commodity exports mean rebels are motivated by ideology", why:"The debate was between greed and state weakness, not ideology."}
@@ -388,7 +388,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u12-l3-x1", type:"sort", q:"Which generation of peace operation does each mission description fit best?", buckets:["Traditional","Multidimensional","Robust / protection","Transitional administration"], items:[
+    {id:"e4u12-l3-x1", type:"sort", q:"Which generation of peace operation does each mission description fit best?", buckets:["Traditional","Multidimensional","Robust and protection","Transitional administration"], items:[
       {t:"Unarmed observers report violations along a ceasefire line agreed by two states.", b:0, why:"Observing a ceasefire with the parties’ consent is traditional peacekeeping."},
       {t:"A mission helps run elections, train police and resettle refugees after a peace deal.", b:1, why:"Civilian tasks added to the military ones: multidimensional."},
       {t:"A mission is authorized to use force to stop armed groups attacking camps for displaced people.", b:2, why:"Force to protect civilians and the mandate: robust peacekeeping."},
@@ -399,7 +399,7 @@ ICA.addUnit({
       {t:"Peacekeepers tend to be sent to harder cases", ok:true, why:"Right: so the comparison mixes the effect of peacekeeping with the difficulty of the case. This is Fortna’s selection problem; once she accounted for it, peacekeeping was associated with longer-lasting peace."},
       {t:"Peacekeepers always arrive after the war has already ended", why:"Timing varies; the problem is non-random selection, not timing."},
       {t:"Data on war recurrence don’t exist", why:"They do (for example from UCDP). The issue is how to compare fairly."},
-      {t:"Peacekeeping can only be studied qualitatively", why:"Large-N studies exist; they just have to deal with selection."}
+      {t:"Peacekeeping can only be studied qualitatively", why:"Statistical studies of many cases exist; they just have to deal with selection."}
     ]},
     {id:"e4u12-l3-x3", type:"number", q:"In an **invented** dataset of 40 ceasefires, 24 had peacekeepers and 16 did not. Peace lasted five years in 15 of the cases with peacekeepers and 6 of the cases without. By how many **percentage points** was the five-year survival rate higher with peacekeepers?", answer:25, tol:0.5, unit:"percentage points", why:"With peacekeepers: 15 ÷ 24 = 62.5%. Without: 6 ÷ 16 = 37.5%. Difference: 62.5 − 37.5 = 25 percentage points. (Before reading this as an effect, ask how the cases were selected.)", wrongs:[
       {v:9, tol:0, why:"That subtracts the raw counts (15 − 6). Different group sizes mean you must compare rates."},
@@ -414,10 +414,10 @@ ICA.addUnit({
       ["Virginia Page Fortna","Peace lasts longer with peacekeepers, once selection into harder cases is accounted for","*Does Peacekeeping Work?* (2008)."]
     ]},
     {id:"e4u12-l3-x5", type:"mcq", q:"Which statement best represents Paris’s reply to critics of the liberal peace (2010)?", options:[
-      {t:"Critics often attack a caricature and offer no clear alternative; the task is to do liberal peacebuilding better", ok:true, why:"Yes. “Saving Liberal Peacebuilding” defended reform, not abandonment."},
+      {t:"Critics attack a caricature; liberal peacebuilding should be done better", ok:true, why:"Yes. He argued that critics often attack a caricature and offer no clear alternative. “Saving Liberal Peacebuilding” defended reform, not abandonment."},
       {t:"The liberal peace has failed and should be replaced by local customary rule", why:"That is closer to some critics’ position, which Paris rejected."},
-      {t:"Elections should always be held as soon as fighting stops", why:"His 2004 book argued the opposite: institutions before rapid liberalization."},
-      {t:"Peacebuilding should be left to great powers alone", why:"Nothing in his argument says this."}
+      {t:"Elections should always be held as soon as the fighting stops", why:"His 2004 book argued the opposite: institutions before rapid liberalization."},
+      {t:"Peacebuilding should be left to the great powers acting alone", why:"Nothing in his argument says this."}
     ]},
     {id:"e4u12-l3-x6", type:"spot", q:"A briefing on Women, Peace and Security. Tap each claim that **is inaccurate**.", ask:"is inaccurate", parts:[
       {t:"Resolution 1325 was adopted in October 2000.", flag:false, why:"Correct: 31 October 2000."},
@@ -505,7 +505,7 @@ ICA.addUnit({
         ["Who","More than 70 states parties by 2026, many from Latin America, Africa, Southeast Asia and the Pacific","All nine nuclear-armed states and most of their allies, including NATO members, Japan, South Korea and Australia"],
         ["Claim","It fulfills Article VI of the NPT and stigmatizes the weapons","It ignores the security environment, lacks verification and may weaken the NPT"]
       ]},
-      "Japan’s government says it shares the goal of a world without nuclear weapons. But it says joining is not realistic while it relies on US [[extended-deterrence|extended deterrence]]. It has not attended TPNW meetings as an observer, which survivors’ groups have criticized. As of November 2026, the TPNW’s first review conference is scheduled for 30 November to 4 December 2026 in New York.",
+      "Japan’s government says it shares the goal of a world without nuclear weapons. But it says joining is not realistic while it relies on US [[extended-deterrence|extended deterrence]]. It has not attended TPNW meetings as an observer, which survivors’ groups have criticized. The TPNW’s first review conference met in New York from 30 November to 4 December 2026. It adopted a political declaration and set up a voluntary fund to help people harmed by nuclear testing.",
       {ex:"**Task:** write a seminar paragraph on whether the [[tpnw|TPNW]] strengthens or weakens the NPT, without taking a side until the end.\n1. First I state the **question precisely**, because “is the TPNW good?” is too vague. The question is its effect on the NPT regime.\n2. Next I set out the **supporters’ argument and evidence**. They argue that it gives legal form to the NPT’s Article VI disarmament promise, and that stigma has worked before: the mine and cluster munition bans changed behavior even among some non-parties. Evidence: entry into force in 2021 and more than 70 states parties by 2026.\n3. Then the **opponents’ argument and evidence**. All nine nuclear-armed states and most of their allies reject it. They argue that it ignores security threats, lacks verification and could create a rival forum that divides NPT members. Japan’s government says joining is not realistic while it relies on US extended deterrence.\n4. Then I look for **common ground and testable claims**. Both sides say they support the NPT. One test: have NPT review conferences become harder since 2017? They failed in 2022 and 2026, but the stated disputes were about Ukraine and Iran, not the TPNW.\n5. Finally I add my judgment, separately.\n**Result:** “Supporters argue that the TPNW fulfills Article VI; opponents, including all nuclear-armed states, argue that it undermines the NPT. The recent review conferences failed over other disputes, so evidence that the ban treaty has damaged the NPT is so far weak, though its effect on nuclear-armed states’ behavior is also unproven.”\n**Common mistake:** counting states as evidence. That 122 states adopted the treaty shows support, not effects.", label:"Worked example: a balanced paragraph on the ban treaty"}
     ]},
     {h:"Deterrence debates", body:[
@@ -533,8 +533,8 @@ ICA.addUnit({
     ]},
     {h:"Autonomous weapons, as of November 2026", body:[
       "[[lethal-autonomous-weapons|Lethal autonomous weapons systems]] (LAWS) are weapons that, once activated, select and engage targets without further human intervention. Talks have been held under the CCW since 2014, and a Group of Governmental Experts (GGE) since 2017, which agreed eleven guiding principles in 2019. In 2023 the UN Secretary-General and the International Committee of the Red Cross jointly called for a legally binding instrument by 2026.",
-      "On 5 September 2026 the GGE adopted by consensus a report on elements of a possible instrument, “without prejudging its nature”. It uses a **two-tier approach**: prohibit some systems and regulate the rest. It speaks of “context-appropriate human judgment and control”, wording chosen instead of the campaigners’ phrase [[meaningful-human-control|meaningful human control]]. The report goes to the CCW’s Seventh Review Conference in Geneva, 16–20 November 2026.",
-      "Positions differ. The ICRC, the Stop Killer Robots campaign and many states want a binding treaty. Some major military powers have argued that existing [[international-humanitarian-law|international humanitarian law]] is sufficient or have preferred non-binding measures. The Review Conference (16–20 November 2026) was still meeting when this was written; check its final report for what was decided."
+      "On 5 September 2026 the GGE adopted by consensus a report on elements of a possible instrument, “without prejudging its nature”. It uses a **two-tier approach**: prohibit some systems and regulate the rest. It speaks of “context-appropriate human judgment and control”, wording chosen instead of the campaigners’ phrase [[meaningful-human-control|meaningful human control]]. The report went to the CCW’s Seventh Review Conference in Geneva in November 2026.",
+      "Positions differ. The ICRC, the Stop Killer Robots campaign and many states want a binding treaty. Some major military powers have argued that existing [[international-humanitarian-law|international humanitarian law]] is sufficient or have preferred non-binding measures. The Review Conference did not agree to negotiate a binding treaty, because the United States and Russia opposed it. Instead it gave the GGE a two-year mandate (2027–2028) to develop an instrument, and left open whether that instrument will be binding."
     ]},
     {h:"Terrorism and counter-terrorism, in brief", body:[
       "The primer explained why [[terrorism]] lacks an agreed definition (see {{terrorism-ir}}). [[counter-terrorism|Counter-terrorism]] at the UN has three layers. The first is Security Council sanctions on named groups and individuals (the regime begun by resolution 1267 in 1999). The second is binding duties on all states after 9/11 (resolution 1373, 2001). The third is the General Assembly’s Global Counter-Terrorism Strategy (2006), whose four pillars include respect for human rights. From 2015 the UN added [[preventing-violent-extremism|preventing violent extremism]], which addresses conditions that drive recruitment.",
@@ -573,7 +573,7 @@ ICA.addUnit({
       ["Nuclear revolution","Mutual vulnerability makes great-power victory meaningless","Jervis (1989)."],
       ["Assurance","Convincing allies that a protector’s promise is credible","The other half of extended deterrence."]
     ]},
-    {id:"e4u12-l4-x4", type:"mcq", q:"Which statement about the TPNW is accurate as of November 2026?", options:[
+    {id:"e4u12-l4-x4", type:"mcq", q:"Which statement about the TPNW is accurate as of December 2026?", options:[
       {t:"It has been in force since 2021, but no nuclear-armed state has joined it", ok:true, why:"Right. It entered into force on 22 January 2021; all nine nuclear-armed states and most of their allies remain outside."},
       {t:"It replaced the NPT in 2021", why:"The NPT remains in force; TPNW supporters say the two are complementary, opponents say the ban may weaken the NPT."},
       {t:"Japan joined it in 2024 after Nihon Hidankyo won the Nobel Prize", why:"Japan has not joined; its government cites reliance on US extended deterrence."},
@@ -584,7 +584,7 @@ ICA.addUnit({
       " ",
       {t:"The report is a binding treaty that bans all autonomous weapons.", flag:true, why:"Inaccurate. It sets out elements of a possible instrument “without prejudging its nature”, with a two-tier approach of prohibitions and regulations."},
       " ",
-      {t:"It goes to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"Correct: 16–20 November 2026."},
+      {t:"It went to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"Correct: 16–20 November 2026."},
       " ",
       {t:"The report adopts the phrase “meaningful human control”.", flag:true, why:"Inaccurate. It uses “context-appropriate human judgment and control” instead."},
       " ",
@@ -646,7 +646,8 @@ ICA.addUnit({
     {h:"An architecture with many layers", body:[
       {lead:"Europe’s security order has a few big buildings: NATO, the EU, the OSCE. Asia’s looks more like a crowded neighborhood of houses, bridges and footpaths."},
       "Scholars and diplomats call the whole arrangement the regional **security architecture**. The metaphor is debated: some say an architecture needs a plan, while Asia’s grew piece by piece. Even the region’s name is political. “Asia-Pacific” and “Indo-Pacific” (see [[free-and-open-indo-pacific]]) draw different maps and are favored by different governments.",
-      {fig:'<svg viewBox="0 0 340 300"><rect class="d-rose" x="10" y="10" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="34">Bilateral alliances</text><text class="s" x="20" y="54">US hub and spokes (1951–53); China–DPRK (1961);</text><text class="s" x="20" y="68">Russia–DPRK (2024)</text><rect class="d-gold" x="10" y="82" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="106">Minilaterals</text><text class="s" x="20" y="126">Quad; AUKUS; US–Japan–South Korea;</text><text class="s" x="20" y="140">US–Japan–Philippines</text><rect class="d-sage" x="10" y="154" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="178">ASEAN-centered forums</text><text class="s" x="20" y="198">ARF (1994); East Asia Summit (2005);</text><text class="s" x="20" y="212">ADMM-Plus (2010)</text><rect class="d-lup" x="10" y="226" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="250">Track 1.5 and 2 dialogues</text><text class="s" x="20" y="270">Shangri-La Dialogue (2002); think-tank</text><text class="s" x="20" y="284">networks</text></svg>', alt:"Four stacked layers. Bilateral alliances: the US hub and spokes from 1951 to 1953, China and North Korea from 1961, Russia and North Korea from 2024. Minilaterals: the Quad, AUKUS, US–Japan–South Korea, US–Japan–Philippines. ASEAN-centered forums: the ARF from 1994, the East Asia Summit from 2005, ADMM-Plus from 2010. Track 1.5 and Track 2 dialogues: the Shangri-La Dialogue from 2002 and think-tank networks.", cap:"The layers overlap: many states belong to several at once."}
+      {fig:'<svg viewBox="0 0 340 300"><rect class="d-rose" x="10" y="10" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="34">Bilateral alliances</text><text class="s" x="20" y="54">US hub and spokes (1951–53); China–DPRK (1961);</text><text class="s" x="20" y="68">Russia–DPRK (2024)</text><rect class="d-gold" x="10" y="82" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="106">Minilaterals</text><text class="s" x="20" y="126">Quad; AUKUS; US–Japan–South Korea;</text><text class="s" x="20" y="140">US–Japan–Philippines</text><rect class="d-sage" x="10" y="154" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="178">ASEAN-centered forums</text><text class="s" x="20" y="198">ARF (1994); East Asia Summit (2005);</text><text class="s" x="20" y="212">ADMM-Plus (2010)</text><rect class="d-lup" x="10" y="226" width="320" height="62" rx="8" stroke-width="2"/><text x="20" y="250">Track 1.5 and 2 dialogues</text><text class="s" x="20" y="270">Shangri-La Dialogue (2002); think-tank</text><text class="s" x="20" y="284">networks</text></svg>', alt:"Four stacked layers. Bilateral alliances: the US hub and spokes from 1951 to 1953, China and North Korea from 1961, Russia and North Korea from 2024. Minilaterals: the Quad, AUKUS, US–Japan–South Korea, US–Japan–Philippines. ASEAN-centered forums: the ARF from 1994, the East Asia Summit from 2005, ADMM-Plus from 2010. Track 1.5 and Track 2 dialogues: the Shangri-La Dialogue from 2002 and think-tank networks.", cap:"The layers overlap: many states belong to several at once."},
+      "The bottom layer needs a word of explanation. Official talks between governments are called “Track 1”. “Track 2” dialogues bring together scholars, think tanks and former officials, and “Track 1.5” meetings mix serving officials, speaking informally, with these experts."
     ]},
     {h:"Hub and spoke: alliances", body:[
       "After 1945 the United States built separate treaties with Asian partners: the [[hub-and-spoke|hub-and-spoke]] system. The partners were the Philippines (August 1951), Australia and New Zealand (ANZUS, September 1951), Japan (September 1951, revised 1960; see {{us-japan-alliance}}) and South Korea (1953). Thailand was linked through the Manila Pact (1954). This was part of the [[san-francisco-system|San Francisco system]] Unit 1 described.",
@@ -688,7 +689,7 @@ ICA.addUnit({
       {table:[
         ["Actor","Stated position"],
         ["PRC","Taiwan is part of China (the [[one-china-principle|one-China principle]]). It seeks peaceful reunification but has not renounced force (Anti-Secession Law, 2005)"],
-        ["Taiwan (ROC)","President Lai Ching-te (since May 2024) says the ROC is sovereign and not subordinate to the PRC. He says Taiwan’s future must be decided by its people. The parties differ, for example over the “1992 Consensus”"],
+        ["Taiwan (ROC)","President Lai Ching-te (since May 2024) says the ROC is sovereign and not subordinate to the PRC. He says Taiwan’s future must be decided by its people. Taiwan’s main political parties differ, for example over the “1992 Consensus”"],
         ["United States","A [[one-china-policy|one China policy]]. It recognizes the PRC and “acknowledges” its position. It keeps unofficial ties with Taiwan under the Taiwan Relations Act (1979). It opposes unilateral changes to the status quo"],
         ["Japan","In the 1972 Joint Communiqué, “fully understands and respects” the PRC’s position; keeps non-governmental working relations with Taiwan"]
       ]},
@@ -705,7 +706,7 @@ ICA.addUnit({
     ,{h:"Reading the architecture through theory", body:[
       "The same facts support different readings, and a seminar answer should weigh them. A [[realism|realist]] sees balancing: US allies drawing closer as China’s power grows, and smaller states hedging. A [[liberalism-ir|liberal]] sees institutions such as the ARF and ADMM-Plus reducing uncertainty and building habits of cooperation. A [[constructivism|constructivist]] sees norms of consultation (the ASEAN way) and identities shaping who counts as a partner or a threat.",
       {ex:"**Task:** explain the Japan–Philippines Reciprocal Access Agreement (signed 8 July 2024, in force since 11 September 2025), which eases the movement of each country’s forces for joint training, using three IR theories.\n1. First I state the facts neutrally, because every lens must explain the same thing. Two US allies, neither allied with each other, created a legal framework for their forces to train on each other’s territory.\n2. Next the **realist** reading: balancing. Both governments face pressure in nearby seas from China’s growing maritime power, so they pool capabilities. Evidence a realist would cite: the timing, as gray-zone incidents rose, and the emphasis on maritime exercises.\n3. Then the **liberal** reading: institutions reduce uncertainty. A standing legal framework makes cooperation routine, cheaper and more predictable, and links the two states into a wider “latticework” of US partners.\n4. Then the **constructivist** reading: identity. Both governments describe themselves as defenders of a “rules-based” maritime order, and the agreement expresses a shared identity as much as a calculation.\n5. Finally I ask what evidence would **separate** the readings. If cooperation grows only when tensions rise, realism gains; if it continues and widens to disaster relief whatever the tension, liberal and constructivist readings gain.\n**Result:** “The agreement fits a realist story of balancing against China’s maritime power, but its legal, routine form also fits liberal accounts of institution-building. After it was signed on 8 July 2024, China’s foreign ministry said the Asia-Pacific needs no military blocs; on 10 July the Philippine defense secretary replied that the pact was ‘none of China’s business’.”\n**Common mistake:** listing three theories as a menu. A good answer says which reading the evidence supports best and what would change your mind.", label:"Worked example: three lenses on one agreement"},
-      "Critical approaches ask whose security the architecture serves. Pacific Island leaders, for example, have called climate change the single greatest threat to their peoples (the Boe Declaration of 2018, which Unit 2 analyzed). That priority is largely absent from the alliance agenda.",
+      "Critical approaches ask whose security the architecture serves. Pacific Island leaders, for example, have called climate change the single greatest threat to their peoples (the Boe Declaration of 2018, which Lesson 1 analyzed). That priority is largely absent from the alliance agenda.",
       {key:"Describe the facts with dates and attributions first; then argue which lens explains them best, and what evidence would change your mind."}
     ]}
    ],
@@ -737,7 +738,7 @@ ICA.addUnit({
       " ",
       {t:"North Korea’s government says its nuclear weapons deter US hostility.", flag:false, why:"An attributed position: fine."},
       " ",
-      {t:"Talks are obviously pointless, so sanctions are the only answer.", flag:true, why:"Opinion presented as fact. A neutral writer attributes positions, e.g. “some governments argue…, while China has argued that sanctions alone cannot solve the issue”."},
+      {t:"Talks are obviously pointless, so sanctions are the only answer.", flag:true, why:"Opinion presented as fact. A neutral writer attributes positions, for example “some governments argue…, while China has argued that sanctions alone cannot solve the issue”."},
       " ",
       {t:"North Korea conducted six nuclear tests between 2006 and 2017.", flag:false, why:"Accurate."}
     ]},
@@ -926,12 +927,12 @@ ICA.addUnit({
      builder:[
       "**Collier and Hoeffler (2004).** “Greed and Grievance in Civil War” found that opportunity measures (primary commodity exports, low male schooling, slow growth) predicted onset better than grievance measures such as inequality.",
       "**Fearon and Laitin (2003).** “Ethnicity, Insurgency, and Civil War” found that poverty (a sign of weak state capacity), large population, rough terrain and political instability predicted insurgency; ethnic diversity did not.",
-      "**Resources.** Ross (2004) found oil linked to onset and lootable resources (gems, drugs) to duration. Fearon (2005) argued that commodity dependence signals a weak, rent-living state, not only rebel loot.",
+      "**Resources.** Ross (2004) found oil linked to onset and lootable resources (gems, drugs) to duration. Fearon (2005) argued that commodity dependence signals a weak state that depends on resource rents, not only rebel loot.",
       "**Feasibility (2009).** Collier, Hoeffler and Rohner argued that where rebellion is feasible, it occurs, whatever the motive.",
       "**Grievance returns.** Ethnic Power Relations data showed that political exclusion of groups predicts conflict (Cederman, Gleditsch and Buhaug, 2013; see {{ethnic-conflict}})."
      ],
      pro:[
-      "**Measurement.** The debate is largely about proxies. GDP per person can stand for state capacity, recruits’ opportunity cost or development in general. Strong designs use within-country variation, event data or natural experiments to separate mechanisms.",
+      "**Measurement.** The debate is largely about proxies. GDP per person can stand for state capacity, for what recruits give up by joining a rebellion, or for development in general. Strong designs use within-country variation, event data or natural experiments to separate mechanisms.",
       "**Politics of framing.** Critics such as David Keen argued that “greed” cast rebels as criminals and served governments; others noted that state actors also profit from war economies.",
       "**Climate and conflict.** A further debate asks whether climate shocks raise conflict risk. Studies differ by method and region; most researchers see climate as interacting with political factors, not as a direct cause.",
       "**Using the literature.** Specify the stage (onset, not duration), the dataset and the threshold (UCDP’s 25 or 1,000 battle-related deaths), and say which mechanism your variable is meant to capture.",
@@ -952,7 +953,7 @@ ICA.addUnit({
       {key:"The debate asks: did war change, or did our way of seeing it change?"}
      ],
      builder:[
-      "**Kaldor’s four dimensions.** Goals (identity politics), methods (displacement and terror against civilians), actors (networks of state and non-state groups) and finance (a globalized war economy). Her main case was Bosnia and Herzegovina.",
+      "**Kaldor’s four dimensions.** She compared wars by their goals (identity politics), methods (displacement and terror against civilians), actors (networks of state and non-state groups) and finance (a globalized war economy). Her main case was Bosnia and Herzegovina.",
       "**Kalyvas’s critique.** “‘New’ and ‘Old’ Civil Wars: A Valid Distinction?” (*World Politics*, 2001) argued that looting, atrocities and identity appeals were common in earlier civil wars, and that Cold War labels had hidden them behind ideology.",
       "**Kalyvas’s theory.** *The Logic of Violence in Civil War* (2006) argued that violence is often **selective**, used to control territory and deter defection, based on local information.",
       "**Policy.** Kaldor linked new wars to a **human security** response: protecting civilians and building legitimate authority rather than defeating an enemy army."
@@ -1005,10 +1006,10 @@ ICA.addUnit({
       {key:"The evidence is strongest for keeping a peace; it is weaker for building a state."}
      ],
      builder:[
-      "**Principles.** Consent, impartiality, and non-use of force except in self-defense and defense of the mandate (UN peacekeeping website).",
+      "**Principles.** The UN peacekeeping website lists three: consent, impartiality, and non-use of force except in self-defense and defense of the mandate.",
       "**Evidence.** Fortna (2008) showed that the UN goes to harder cases and that peace lasts longer with peacekeepers once this is accounted for. Doyle and Sambanis (2000, 2006) linked multidimensional missions to peacebuilding success. Hultman, Kathman and Shannon (2013, 2014) linked larger troop numbers to fewer civilian and battle deaths. Walter, Howard and Fortna (2021) reviewed the literature.",
       "**How missions work.** Howard (2019) identifies persuasion, inducement and limited coercion.",
-      "**Reform reports.** Brahimi (2000); the High-Level Independent Panel on Peace Operations (2015), chaired by José Ramos-Horta, stressing the primacy of politics."
+      "**Reform reports.** The Brahimi Report (2000) came first. The High-Level Independent Panel on Peace Operations (2015), chaired by José Ramos-Horta, stressed the primacy of politics."
      ],
      pro:[
       "**As of 2026.** Host-state consent has weakened in several places (MINUSMA in Mali closed at the end of 2023). In August 2025 resolution 2790 extended UNIFIL in Lebanon for a final time to 31 December 2026, with withdrawal within a year. In October 2025 the UN announced it would repatriate about a quarter of troops and police across 11 operations because of unpaid contributions.",
@@ -1041,7 +1042,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Asian perspectives.** Some scholars discuss Chinese approaches to post-conflict reconstruction, which put development and state capacity before political liberalization; others question whether this amounts to an alternative model.",
-      "**Local ownership.** Widely endorsed in policy, but critics warn it can romanticize local elites or shift costs away from donors.",
+      "**Local ownership.** The idea is widely endorsed in policy, but critics warn it can romanticize local elites or shift costs away from donors.",
       "**Evidence and normativity.** Quantitative studies measure durability (years without war); critics ask about justice, inclusion and who defines peace. A strong paper says which outcome it evaluates.",
       {tip:"Map any peacebuilding case on two axes: speed of liberalization, and degree of local ownership."}
      ]
@@ -1063,7 +1064,7 @@ ICA.addUnit({
       "**Resolutions.** 1325 (2000), 1820 (2008: sexual violence as a tactic of war), 1888 and 1889 (2009), 1960 (2010), 2106 and 2122 (2013), 2242 (2015), 2467 and 2493 (2019).",
       "**Implementation.** More than 100 countries have national action plans. In 2023, according to the UN Secretary-General, women were fewer than one in ten negotiators in peace processes.",
       "**Evidence.** Krause, Krause and Bränfors (2018) found that agreements signed by women delegates were associated with more durable peace and better implementation, especially where signatories had ties to women’s civil society.",
-      "**Cases.** Liberia’s women’s peace movement (2003); the Philippines’ 2014 Comprehensive Agreement on the Bangsamoro, signed for the government by chief negotiator Miriam Coronel-Ferrer."
+      "**Cases.** Examples include Liberia’s women’s peace movement (2003) and the Philippines’ 2014 Comprehensive Agreement on the Bangsamoro, signed for the government by chief negotiator Miriam Coronel-Ferrer."
      ],
      pro:[
       "**Critiques.** Feminist scholars such as Laura Shepherd argue that WPS can cast women as victims or as naturally peaceful (essentialism), that states can use it to make militaries look progressive, and that action plans often lack funding and accountability.",
@@ -1086,13 +1087,13 @@ ICA.addUnit({
       {key:"The NPT survives because almost every state still prefers it to a world without it, even when they disagree about how it is kept."}
      ],
      builder:[
-      "**Pillars.** Non-proliferation (Articles I–III, with IAEA safeguards), disarmament (Article VI) and peaceful uses (Article IV). Article X allows withdrawal on three months’ notice; Article VIII provides for review conferences.",
+      "**Pillars.** The three pillars are non-proliferation (Articles I–III, with IAEA safeguards), disarmament (Article VI) and peaceful uses (Article IV). Article X allows withdrawal on three months’ notice; Article VIII provides for review conferences.",
       "**Outside the treaty.** India, Israel and Pakistan never joined; North Korea announced its withdrawal in 2003.",
-      "**Record.** 1995: indefinite extension and a Middle East resolution. 2000: 13 practical steps. 2005: no document. 2010: a 64-point action plan. 2015: no document (Middle East zone). 2022: no document (Russia objected to Zaporizhzhia language). 2026: no document.",
-      "**2026.** Held in New York, 28 April to 22 May 2026, presided over by Do Hung Viet of Vietnam. According to the Arms Control Association, the main obstacle was a dispute between the United States and Iran over the draft’s language on Iran, while Russia objected to references to the Zaporizhzhia plant; the next conference is planned for 2031, with a preparatory meeting in 2028."
+      "**Record.** In 1995 the parties extended the treaty indefinitely and adopted a Middle East resolution. The 2000 conference agreed 13 practical steps, and the 2010 conference a 64-point action plan. The 2005, 2015, 2022 and 2026 conferences ended without a final document; in 2015 the dispute was over the Middle East zone, and in 2022 Russia objected to language on Zaporizhzhia.",
+      "**2026.** The conference was held in New York, 28 April to 22 May 2026, presided over by Do Hung Viet of Vietnam. According to the Arms Control Association, the main obstacle was a dispute between the United States and Iran over the draft’s language on Iran, while Russia objected to references to the Zaporizhzhia plant; the next conference is planned for 2031, with a preparatory meeting in 2028."
      ],
      pro:[
-      "**Safeguards.** Comprehensive safeguards agreements, and the stricter Additional Protocol (1997) developed after Iraq’s secret program was discovered in 1991.",
+      "**Safeguards.** Non-nuclear-weapon states have comprehensive safeguards agreements with the IAEA. Many have also accepted the stricter Additional Protocol (1997), developed after Iraq’s secret program was discovered in 1991.",
       "**Disarmament gap.** Non-nuclear states argue that Article VI is unfulfilled; nuclear-weapon states point to large reductions since the Cold War and to the security environment. The expiry of New START in February 2026 sharpened the dispute.",
       "**Regime theory.** The NPT is a textbook international regime: principles, norms, rules and procedures around which expectations converge. Scholars debate whether it works through hegemonic enforcement, institutional benefits or a non-proliferation norm.",
       {tip:"Quote articles by number and check the official text (IAEA document INFCIRC/140)."}
@@ -1114,8 +1115,8 @@ ICA.addUnit({
      ],
      builder:[
       "**Origins.** The humanitarian initiative’s conferences in Oslo (2013), Nayarit (2014) and Vienna (2014) shifted debate from strategy to the consequences of use.",
-      "**Meetings.** States parties met in Vienna (2022) and New York (2023 and 2025). The first review conference is scheduled for 30 November to 4 December 2026 in New York (UNODA).",
-      "**Supporters.** Many states in Latin America, Africa, Southeast Asia and the Pacific, often with direct experience of testing or nuclear-weapon-free zones. They argue it implements Article VI of the NPT.",
+      "**Meetings.** States parties met in Vienna (2022) and New York (2023 and 2025). The first review conference met in New York from 30 November to 4 December 2026 (UNODA).",
+      "**Supporters.** They include many states in Latin America, Africa, Southeast Asia and the Pacific, often with direct experience of testing or nuclear-weapon-free zones. They argue it implements Article VI of the NPT.",
       "**Opponents.** Nuclear-armed states and allies such as NATO members, Japan, South Korea and Australia argue it ignores security realities, lacks strong verification and may divide the NPT community."
      ],
      pro:[
@@ -1138,11 +1139,11 @@ ICA.addUnit({
       {key:"No one can rerun history without nuclear weapons, so every claim about what deterrence achieved is an argument about a counterfactual."}
      ],
      builder:[
-      "**Nuclear revolution.** Jervis (1989): mutual vulnerability makes great-power victory meaningless.",
-      "**Extended deterrence and assurance.** The “nuclear umbrella” over allies; allies must also be assured, which ties to fears of abandonment and entrapment (Snyder, 1984).",
-      "**Stability–instability paradox.** Glenn Snyder (1965): stable mutual deterrence can make limited conflict more likely; often applied to India and Pakistan.",
-      "**Nuclear taboo.** Tannenwald (1999; 2007): non-use rests partly on a normative prohibition, strengthened over time.",
-      "**Luck.** Pelopidas (2017): crises such as Cuba in 1962 were survived partly by luck, which observers underrate."
+      "**Nuclear revolution.** Jervis (1989) argued that mutual vulnerability makes great-power victory meaningless.",
+      "**Extended deterrence and assurance.** A nuclear power holds a “nuclear umbrella” over its allies. The allies must also be assured that the promise holds, which ties to their fears of abandonment and entrapment (Snyder, 1984).",
+      "**Stability–instability paradox.** Glenn Snyder (1965) argued that stable mutual deterrence can make limited conflict more likely. The idea is often applied to India and Pakistan.",
+      "**Nuclear taboo.** Tannenwald (1999; 2007) argued that non-use rests partly on a norm against use, which has grown stronger over time.",
+      "**Luck.** Pelopidas (2017) argued that crises such as Cuba in 1962 were survived partly by luck, which observers underrate."
      ],
      pro:[
       "**Proliferation optimism and pessimism.** The Waltz–Sagan debate (1995) frames whether spread is stabilizing (rational deterrence) or dangerous (organizational failure).",
@@ -1166,10 +1167,10 @@ ICA.addUnit({
       {key:"Conventional arms treaties are built on the same tension as nuclear ones: humanitarian harm versus perceived security needs."}
      ],
      builder:[
-      "**CCW (1980).** A framework convention with protocols on specific weapons (for example, blinding lasers, 1995); the forum for the autonomous weapons talks.",
-      "**Mine Ban Convention.** Promoted by Canada and a coalition of NGOs (the International Campaign to Ban Landmines, Nobel Peace Prize 1997). Estonia, Latvia and Lithuania withdrew with effect from December 2025, and Finland and Poland in early 2026, citing the threat from Russia (Arms Control Association). About 160 states remain parties. Ukraine announced in 2025 that it would “suspend the operation” of the treaty; states parties replied that the treaty allows no suspension.",
+      "**CCW (1980).** It is a framework convention with protocols on specific weapons (for example, blinding lasers, 1995), and it is the forum for the autonomous weapons talks.",
+      "**Mine Ban Convention.** It was promoted by Canada and a coalition of NGOs (the International Campaign to Ban Landmines, Nobel Peace Prize 1997). Estonia, Latvia and Lithuania withdrew with effect from December 2025, and Finland and Poland in early 2026, citing the threat from Russia (Arms Control Association). About 160 states remain parties. Ukraine announced in 2025 that it would “suspend the operation” of the treaty; states parties replied that the treaty allows no suspension.",
       "**Cluster munitions.** The 2008 convention entered into force in 2010; Lithuania withdrew in 2025.",
-      "**ATT.** Adopted in 2013, in force from 24 December 2014. It prohibits transfers that would breach embargoes or be used for genocide, crimes against humanity or certain war crimes, and requires risk assessments. The US signed but announced in 2019 that it would not ratify; China joined in 2020."
+      "**ATT.** It was adopted in 2013 and has been in force since 24 December 2014. It prohibits transfers that would breach embargoes or be used for genocide, crimes against humanity or certain war crimes, and requires risk assessments. The US signed but announced in 2019 that it would not ratify; China joined in 2020."
      ],
      pro:[
       "**Small arms.** The UN Programme of Action (2001) is politically, not legally, binding; small arms cause a large share of deaths in conflicts and crime.",
@@ -1189,12 +1190,12 @@ ICA.addUnit({
      starter:[
       "A **lethal autonomous weapon system** (LAWS) is a weapon that, once switched on, can select and attack targets without a human deciding each time.",
       "States have discussed how to govern them under the Convention on Certain Conventional Weapons (CCW) since 2014. Campaigners and the International Committee of the Red Cross want a treaty; some major military powers prefer to rely on existing law.",
-      "In September 2026 a group of government experts agreed a report setting out elements of a possible instrument. The CCW’s Review Conference meets in Geneva on 16–20 November 2026.",
+      "In September 2026 a group of government experts agreed a report setting out elements of a possible instrument. In November 2026 the CCW’s Review Conference in Geneva did not agree to negotiate a binding treaty; it gave the experts two more years (2027–2028) to develop an instrument whose legal status is still open.",
       {key:"The core question is how much human judgment and control the law should require over the use of force."}
      ],
      builder:[
-      "**Timeline.** Informal expert meetings 2014–16; a Group of Governmental Experts (GGE) from 2017; eleven guiding principles in 2019; a joint appeal by the UN Secretary-General and the ICRC in 2023 for a legally binding instrument by 2026; UN General Assembly resolutions from 2023.",
-      "**The 2026 report.** Adopted by consensus on 5 September 2026. It sets out elements of an instrument “without prejudging its nature”, using a two-tier approach of prohibitions and regulations, and speaks of “context-appropriate human judgment and control” rather than “meaningful human control”, according to an analysis on Opinio Juris.",
+      "**Timeline.** Informal expert meetings were held in 2014–16, and a Group of Governmental Experts (GGE) has met since 2017. It agreed eleven guiding principles in 2019. In 2023 the UN Secretary-General and the ICRC jointly called for a legally binding instrument by 2026, and the UN General Assembly began adopting resolutions on the subject.",
+      "**The 2026 report.** The GGE adopted it by consensus on 5 September 2026. It sets out elements of an instrument “without prejudging its nature”, using a two-tier approach of prohibitions and regulations, and speaks of “context-appropriate human judgment and control” rather than “meaningful human control”, according to an analysis on Opinio Juris.",
       "**Positions.** The ICRC, Stop Killer Robots and many states seek a binding treaty; others argue existing international humanitarian law suffices or favor non-binding measures."
      ],
      pro:[
@@ -1218,10 +1219,10 @@ ICA.addUnit({
       {key:"Asia’s architecture is many overlapping arrangements, and most states belong to several."}
      ],
      builder:[
-      "**Why no NATO?** Hemmer and Katzenstein (2002): identity; Cha (2009–10, 2016): control of allies.",
-      "**Forums.** ARF: 27 participants, confidence-building and preventive diplomacy. EAS: ASEAN plus eight. ADMM-Plus: defense ministers of the same group. Shangri-La Dialogue (IISS, since 2002): Track 1.5.",
-      "**Debate.** Jones and Smith (2007): “process, not progress”. Johnston (2008): socialization in forums changed Chinese officials’ views. Acharya: the ASEAN way helped keep peace among members.",
-      "**Minilaterals.** The Quad (revived 2017; leaders from 2021) and AUKUS (2021). Members describe them as supporting a rules-based region; China’s government calls them Cold War-style blocs."
+      "**Why no NATO?** Hemmer and Katzenstein (2002) point to identity; Cha (2009–10, 2016) points to Washington’s wish to control its allies.",
+      "**Forums.** The ARF has 27 participants and aims at confidence-building and preventive diplomacy. The EAS brings together ASEAN and eight partners, and ADMM-Plus the defense ministers of the same group. The Shangri-La Dialogue (run by the IISS since 2002) is a Track 1.5 meeting, where officials and experts talk informally.",
+      "**Debate.** Jones and Smith (2007) saw “process, not progress”. Johnston (2008) found that socialization in forums changed Chinese officials’ views. Acharya argued that the ASEAN way helped keep peace among members.",
+      "**Minilaterals.** These include the Quad (revived in 2017, with leaders’ summits from 2021) and AUKUS (2021). Members describe them as supporting a rules-based region; China’s government calls them Cold War-style blocs."
      ],
      pro:[
       "**Latticework.** US allies increasingly cooperate with each other (US–Japan–South Korea, US–Japan–Philippines; Japan’s reciprocal access agreements with Australia and the Philippines).",
@@ -1245,14 +1246,14 @@ ICA.addUnit({
       {key:"Describe each government’s position in its own terms, with the date."}
      ],
      builder:[
-      "**Armistice.** Signed on 27 July 1953 by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers; South Korea did not sign.",
-      "**Talks.** Six-Party Talks (2003–2009: the two Koreas, China, Japan, Russia and the United States). Singapore summit (June 2018) and Hanoi summit (February 2019).",
-      "**Sanctions.** Security Council sanctions since resolution 1718 (2006); in 2024 a Russian veto ended the panel of experts’ mandate.",
-      "**Positions.** North Korea: nuclear weapons deter US hostility and are not negotiable. South Korea (President Lee Jae-myung, since June 2025): reduce military tensions and restore dialogue; in October 2026 he urged the North to resume talks while pledging a stronger military. United States and Japan: complete denuclearization; Japan also stresses abductions. China: dialogue, stability, no war or chaos."
+      "**Armistice.** It was signed on 27 July 1953 by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers; South Korea did not sign.",
+      "**Talks.** The Six-Party Talks (2003–2009) brought together the two Koreas, China, Japan, Russia and the United States. US and North Korean leaders met at summits in Singapore (June 2018) and Hanoi (February 2019).",
+      "**Sanctions.** Security Council sanctions have applied since resolution 1718 (2006). In 2024 a Russian veto ended the panel of experts’ mandate.",
+      "**Positions.** North Korea says its nuclear weapons deter US hostility and are not negotiable. South Korea’s President Lee Jae-myung (since June 2025) seeks to reduce military tensions and restore dialogue; in October 2026 he urged the North to resume talks while pledging a stronger military. The United States and Japan state that their goal is complete denuclearization, and Japan also stresses the abductions. China calls for dialogue and stability and opposes war or chaos on the peninsula."
      ],
      pro:[
       "**Russia–North Korea.** A treaty with a mutual assistance clause was signed in June 2024; governments and analysts debate its effects on sanctions and regional security.",
-      "**Theory.** Realists stress regime survival and deterrence; liberals ask why institutions and sanctions failed; constructivists examine identity and ontological security; critical scholars examine the humanitarian effects of sanctions.",
+      "**Theory.** Realists stress regime survival and deterrence; liberals ask why institutions and sanctions failed; constructivists examine identity and ontological security (a state’s need for a stable sense of who it is); critical scholars examine the humanitarian effects of sanctions.",
       "**Sources.** Use official statements (KCNA for North Korea, foreign ministry websites for others), UN documents and specialist trackers; read each as a position.",
       {warn:"Events move quickly; check the latest statements before writing."}
      ]
@@ -1271,15 +1272,15 @@ ICA.addUnit({
       {key:"Attribute every claim to the government that makes it."}
      ],
      builder:[
-      "**Resolution 2758 (1971).** Recognized the PRC’s representatives as China’s only legitimate representatives at the UN. The PRC says it settled Taiwan’s status; Taiwan’s government and some others say it did not address it.",
-      "**PRC.** The one-China principle; peaceful reunification is the stated aim, without renouncing force (Anti-Secession Law, 2005).",
-      "**Taiwan.** President Lai Ching-te (since May 2024) says the ROC and PRC are not subordinate to each other. Parties differ: the KMT accepts the “1992 Consensus”, the DPP does not.",
-      "**United States.** A one China policy based on the three communiqués and the Taiwan Relations Act (1979); opposes unilateral changes to the status quo.",
-      "**Japan.** The 1972 Joint Communiqué: Japan “fully understands and respects” the PRC’s position."
+      "**Resolution 2758 (1971).** It recognized the PRC’s representatives as China’s only legitimate representatives at the UN. The PRC says it settled Taiwan’s status; Taiwan’s government and some others say it did not address it.",
+      "**PRC.** The PRC holds the one-China principle. Its stated aim is peaceful reunification, without renouncing force (Anti-Secession Law, 2005).",
+      "**Taiwan.** President Lai Ching-te (since May 2024) says the ROC and PRC are not subordinate to each other. Taiwan’s parties differ: the Kuomintang (KMT) accepts the “1992 Consensus”, while Lai’s Democratic Progressive Party (DPP) does not.",
+      "**United States.** The US has a one China policy based on the three joint communiqués and the Taiwan Relations Act (1979), and it opposes unilateral changes to the status quo.",
+      "**Japan.** In the 1972 Joint Communiqué, Japan “fully understands and respects” the PRC’s position."
      ],
      pro:[
       "**Recognition.** As of mid-2026, 12 states recognized the ROC (Reuters factbox, May 2026): Belize, Guatemala, Paraguay, Haiti, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, the Marshall Islands, Palau, Tuvalu, Eswatini and the Holy See.",
-      "**Analytical lenses.** Deterrence and the military balance; economic interdependence across the Strait; identity change in Taiwan (survey data on identity are often cited); international law and recognition.",
+      "**Analytical lenses.** Scholars study deterrence and the military balance, economic interdependence across the Strait, identity change in Taiwan (survey data on identity are often cited), and international law and recognition.",
       "**Policy vocabulary.** Distinguish the PRC’s “one-China **principle**” from the US and others’ “one China **policy**”: they are not the same.",
       {warn:"Do not predict; describe stated positions and verifiable events with dates."}
      ]
@@ -1298,7 +1299,7 @@ ICA.addUnit({
       {key:"Use each side’s names for features and attribute each claim."}
      ],
      builder:[
-      "**Claims.** PRC and Taiwan (dashed line); Vietnam (Paracels and Spratlys); the Philippines (parts of the Spratlys and Scarborough Shoal); Malaysia and Brunei (features and waters off Borneo). Indonesia claims no features but objects where the line overlaps its EEZ.",
+      "**Claims.** The PRC and Taiwan claim on the basis of the dashed line. Vietnam claims the Paracels and Spratlys, and the Philippines claims parts of the Spratlys and Scarborough Shoal. Malaysia and Brunei claim features and waters off Borneo. Indonesia claims no features but objects where the line overlaps its EEZ.",
       "**Law.** UNCLOS and the 2016 award are covered in Unit 10.",
       "**Diplomacy.** ASEAN and China signed the non-binding Declaration on the Conduct of Parties (2002) and have negotiated a code of conduct for years. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship; at the May 2026 summit leaders renewed calls for self-restraint (GMA News), and officials hoped to finalize the code at the Manila summit in November 2026, but on 15 November the talks ended without a conclusion: about 80% of a draft was tentatively agreed, whether the code would be binding was still disputed, and no new deadline was set (Al Jazeera).",
       "**Positions.** China’s government says it has sovereignty over the islands and adjacent waters and rejects the 2016 award; the Philippines’ government calls the award final and binding. The Philippines and Vietnam reject China’s claims and accuse China of coercion; China accuses them of provocation. The United States says it takes no position on sovereignty but supports freedom of navigation and the 2016 award."
@@ -1306,8 +1307,8 @@ ICA.addUnit({
      pro:[
       "**Gray zone.** Coast guard and maritime militia vessels, water cannon and blockades of resupply missions, for example at Second Thomas Shoal, stay below the threshold of armed conflict.",
       "**Theory.** Realists see a power transition at sea; liberals examine institutions and the code of conduct; constructivists study nationalism and maps; legal scholars debate compliance with the award.",
-      "**Sources.** Official statements, ASEAN chairman’s statements, and trackers such as CSIS’s Asia Maritime Transparency Initiative (read as one research center’s view).",
-      {warn:"As of early November 2026 the code of conduct had not been concluded; check the latest ASEAN statements."}
+      "**Sources.** Use official statements, ASEAN chairman’s statements, and trackers such as CSIS’s Asia Maritime Transparency Initiative (read as one research center’s view).",
+      {warn:"As of mid-November 2026 the code of conduct had not been concluded; check the latest ASEAN statements."}
      ]
     },
     related:["asia-pacific-security-architecture","international-law","japan-and-neighbours"],
@@ -1448,7 +1449,7 @@ ICA.addUnit({
    {id:"small-arms-light-weapons", term:"Small arms and light weapons (SALW)", def:"Weapons that one or a few people can carry and use, such as rifles and machine guns; governed mainly by a UN Programme of Action (2001).", codex:"conventional-arms-control"},
    {id:"lethal-autonomous-weapons", term:"Lethal autonomous weapons systems (LAWS)", def:"Weapons that, once activated, select and engage targets without further human intervention; under discussion in the CCW since 2014.", codex:"autonomous-weapons-governance"},
    {id:"meaningful-human-control", term:"Meaningful human control", def:"A standard proposed by campaigners for how much human control the use of autonomous weapons should require. The 2026 CCW expert report instead speaks of context-appropriate human judgment and control.", codex:"autonomous-weapons-governance"},
-   {id:"counter-terrorism", term:"Counter-terrorism", def:"Policies to prevent and respond to terrorism, from policing and sanctions to military force; at the UN, Security Council regimes and the General Assembly’s 2006 Global Strategy.", codex:"terrorism-ir"},
+   {id:"counter-terrorism", term:"Counter-terrorism", def:"Policies to prevent and respond to terrorism, from policing and sanctions to military force. At the UN it includes Security Council sanctions regimes and the General Assembly’s 2006 Global Strategy.", codex:"terrorism-ir"},
    {id:"preventing-violent-extremism", term:"Preventing violent extremism (PVE)", def:"An approach, promoted by the UN from 2015, that addresses the conditions that drive recruitment to violent groups rather than only security measures.", codex:"terrorism-ir"},
    {id:"hub-and-spoke", term:"Hub and spoke", def:"The US system of separate bilateral alliances in Asia (the hub in Washington, spokes to Japan, South Korea, the Philippines, Australia and Thailand).", codex:"asia-pacific-security-architecture"},
    {id:"asean-regional-forum", term:"ASEAN Regional Forum (ARF)", def:"A security dialogue convened by ASEAN since 1994, with 27 participants, aiming at confidence-building and preventive diplomacy.", codex:"asia-pacific-security-architecture"},
@@ -1517,7 +1518,7 @@ ICA.addUnit({
      {t:"Democracy scores", why:"Not central to the greed argument."},
      {t:"Number of international borders", why:"Not a key variable in their model."}]},
    {id:"e4u12-q11", lesson:"e4u12-l2", level:2, q:"A study finds that oil-rich countries have more civil wars. Which interpretation would Fearon stress?", options:[
-     {t:"Oil rents leave states weak and low in capacity", ok:true, why:"Yes. Fearon (2005) argued that commodity dependence signals state weakness, not only rebel opportunity: states live off rents rather than building capacity."},
+     {t:"Oil rents leave states weak and low in capacity", ok:true, why:"Yes. Fearon (2005) argued that commodity dependence signals state weakness, not only rebel opportunity: such states depend on rents rather than building capacity."},
      {t:"Oil makes people greedier and so more willing to rebel", why:"A psychological claim neither side made."},
      {t:"Oil proves grievances don’t matter", why:"The finding itself doesn’t settle the mechanism."},
      {t:"Oil causes ethnic hatred", why:"No such mechanism is proposed."}]},
@@ -1543,9 +1544,9 @@ ICA.addUnit({
      {t:"Cutting all foreign aid", why:"Not part of her argument."}]},
    {id:"e4u12-q16", lesson:"e4u12-l2", level:3, q:"A rebel commander says: “If we hand in our guns, who will stop them arresting us next year?” Which concept and remedy fit best?", options:[
      {t:"A commitment problem; remedies include outside guarantees and power-sharing", ok:true, why:"Exactly Walter’s mechanism and Hartzell and Hoddie’s remedy."},
-     {t:"A spoiler problem; remedy is to defeat the commander", why:"He isn’t sabotaging a deal; he fears it will be broken."},
-     {t:"The resource curse; remedy is to nationalize mines", why:"Unrelated to his stated fear."},
-     {t:"The stability–instability paradox; remedy is nuclear deterrence", why:"A nuclear concept, irrelevant here."}]},
+     {t:"A spoiler problem; the remedy is to defeat the commander", why:"He isn’t sabotaging a deal; he fears it will be broken."},
+     {t:"The resource curse; the remedy is to nationalize the mines", why:"Unrelated to his stated fear."},
+     {t:"The stability–instability paradox; the remedy is nuclear deterrence", why:"A nuclear concept, irrelevant here."}]},
    {id:"e4u12-q17", lesson:"e4u12-l2", level:2, q:"What did Monica Duffy Toft argue in *Securing the Peace* (2010)?", options:[
      {t:"Wars ended by victory recur less often than negotiated ones", ok:true, why:"Right, especially rebel victory: a challenge to the preference for settlements. She also stressed security sector reform."},
      {t:"Negotiated settlements always last longer than military victories", why:"That is the view she challenged."},
@@ -1639,7 +1640,7 @@ ICA.addUnit({
      {t:"To export arms only to democracies with good human rights records", why:"No such rule."},
      {t:"To register all civilian firearms", why:"Domestic ownership is outside its scope."}]},
    {id:"e4u12-q35", lesson:"e4u12-l4", level:3, q:"A blogger in November 2026 writes: “The UN has banned killer robots.” What is accurate?", options:[
-     {t:"No ban treaty exists; a CCW expert group adopted a report on a possible instrument in 2026", ok:true, why:"Yes. The report (September 2026) sets out a two-tier approach without prejudging its legal nature, and the Review Conference was due to consider it."},
+     {t:"No ban treaty exists; a CCW expert group adopted a report on a possible instrument in 2026", ok:true, why:"Yes. The report (September 2026) sets out a two-tier approach without prejudging its legal nature. In November 2026 the CCW Review Conference did not agree to negotiate a binding treaty; it gave the experts two more years to develop an instrument."},
      {t:"The General Assembly adopted a binding ban treaty in 2023, and it entered into force in 2026", why:"Assembly resolutions on LAWS are not binding bans."},
      {t:"The ICRC banned them", why:"The ICRC is not a law-making body; it called for a treaty."},
      {t:"Autonomous weapons have never been discussed internationally", why:"Talks under the CCW date from 2014."}]},
@@ -1690,7 +1691,7 @@ ICA.addUnit({
      {t:"Peacekeeping", why:"Not a peace operation."},
      {t:"A securitizing move", why:"That is a speech act; this is a physical action at sea."}]},
    {id:"e4u12-q45", lesson:"e4u12-l5", level:2, q:"As of mid-2026, what was the status of the ASEAN–China code of conduct for the South China Sea?", options:[
-     {t:"Still under negotiation", ok:true, why:"Right. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship, as reported around the May 2026 summit; it was still not concluded in early November 2026."},
+     {t:"Still under negotiation", ok:true, why:"Right. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship, as reported around the May 2026 summit. It was still not concluded after the ASEAN meetings in Manila in mid-November 2026."},
      {t:"Signed and in force since 2002", why:"2002 was the non-binding Declaration on the Conduct of Parties."},
      {t:"Abandoned in 2016", why:"Talks continued after 2016."},
      {t:"Replaced by the Quad", why:"The Quad is unrelated to the code."}]}

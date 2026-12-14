@@ -59,7 +59,7 @@ ICA.addUnit({
       "The most common problem is **drift**: a true, useful sentence that belongs somewhere else. Here is an email to a team:",
       {ex:"The office move is on Friday, May 9. Please pack your desk into the boxes by Thursday at 5 p.m. and write your name on each box. The movers will take everything to the third floor. By the way, the summer picnic survey is still open, so please fill it in. Your computer will be connected again on Monday morning.", label:"Before: one paragraph, two jobs"},
       "The picnic sentence is true, and the team needs it. But it breaks the story of the move, and a reader who skims may miss it. Give it its own short paragraph:",
-      {ex:"The office move is on Friday, May 9. Please pack your desk into the boxes by Thursday at 5 p.m. and write your name on each box. The movers will take everything to the third floor, and your computer will be connected again on Monday morning.\n\nOne more thing: the summer picnic survey closes on Wednesday. Please fill it in if you haven’t yet.", label:"After: two paragraphs, one job each"},
+      {ex:"The office move is on Friday, May 9. Please pack your desk into the boxes by Thursday at 5 p.m. and write your name on each box. The movers will take everything to the third floor, and your computer will be connected again on Monday morning.\n\nOne more thing: the summer picnic survey is still open. Please fill it in if you haven’t yet.", label:"After: two paragraphs, one job each"},
       {tip:"A quick test: say the paragraph’s job in three to six words. “The move: what to do and when.” If you need “and” to join two different topics, you probably have two paragraphs."}
     ]},
     {h:"Start with the point", body:[
@@ -73,7 +73,7 @@ ICA.addUnit({
     {h:"Spot the drift", body:[
       {h:"Your turn 1"},
       "Read this paragraph from a school newsletter. Write your answers in your notes or on paper.",
-      {ex:"The bus leaves the school at 8:15 a.m. and gets to Green Hill Farm at about 9:30. Children should wear old shoes, because the fields are muddy. Please pack a lunch and a water bottle, as the farm has no shop. School photos will be taken next Tuesday. We will be back at the school by 3 p.m.", label:"The paragraph"},
+      {ex:"The bus leaves the school at 8:15 a.m. and gets to Green Hill Farm at about 9:30. Children should wear old shoes, because the fields are muddy. Please pack a lunch and a water bottle, as there is nowhere to buy food at the farm. School photos will be taken next Tuesday. We will be back at the school by 3 p.m.", label:"The paragraph"},
       {ol:[
         "Which sentence drifts? Where should it go instead?",
         "The paragraph has no topic sentence. Write one that tells parents the point. (The trip is on Thursday.)",
@@ -94,7 +94,7 @@ ICA.addUnit({
         "A paragraph can be one sentence long, for emphasis or for a single step. Lesson 5 looks at length."
       ]},
       "One useful check works for any text: read **only the first sentence of each paragraph**. Together, those sentences should tell a reader what the whole text says. The Writing Lab’s **Outline** tool shows the first sentence of each paragraph, so you can do this check quickly. Unit 5 uses the same idea to plan whole texts.",
-      {key:"Practical writing: point first. Stories and essays: the point can wait, if you choose that on purpose."}
+      {key:"In practical writing, put the point first. In stories and essays, the point can wait, if you choose that on purpose."}
     ]},
     {h:"Write a one-job paragraph", body:[
       {h:"Your turn 2"},
@@ -106,7 +106,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Please move your bike out of the shared bike room before 8 a.m. on Saturday, June 14, because the room will be cleaned that day. Any bikes still inside will be moved to the courtyard, and you can put yours back after 4 p.m. After the cleaning, bikes with no name tag will go to a repair charity at the end of June. Free name tags are at the front desk.", label:"Model answer to Your turn 2 (about 70 words)"},
-      "**Why it works.** The first sentence gives the action, the deadline and the reason, so a resident who stops there knows what to do. The next sentences follow the day in time order: before 8, during the day, after 4, then the end of June. The gym hours are left out: they are true, but they belong in a different notice.",
+      "**Why it works.** The first sentence gives the action, the deadline and the reason, so a resident who stops there knows what to do. The next sentences follow time order: before 8, during the day, after 4, and then the end of June. The gym hours are left out: they are true, but they belong in a different notice.",
       "Your version may open differently, for example “The bike room will be cleaned on Saturday, June 14.” That works too, as long as the action follows at once."
     ]},
     {h:"From announcement to point", body:[
@@ -121,7 +121,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"1. “We have already spent 80% of this year’s budget, so please ask me before you buy anything new.”\n2. “Visitors often park in residents’ spaces, so I’d like us to ask the building manager for a sign.”\n3. “The new printer prints only after you tap your staff card on the reader.”", label:"Models for Your turn 3"},
-      "Each model replaces “about X” with what is true or needed about X. Notice that the models are not longer than the announcements by much. A topic sentence doesn’t need to be long; it needs to say something."
+      "Each model replaces “about X” with what is true or needed about X. Notice that the models are only a little longer than the announcements. A topic sentence doesn’t need to be long; it needs to say something."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Opening with an announcement: “This email is about…”","Open with the point: what is true, needed or decided"],["Adding a useful fact to the nearest paragraph","Give it its own paragraph, or move it to the paragraph whose job it fits"],["A topic sentence so wide nobody could disagree","Make a claim a reader could act on or argue with"],["Hiding the request in the last sentence","Put the request first, then the reasons"],["Treating “three to five sentences” as a rule","Let the job decide the length (lesson 5)"]]}
@@ -132,7 +132,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"w1u4-l1-x1", after:2, type:"mcq", q:"An email paragraph says: “The training day is on March 3 in Room 12. Please bring your laptop, your charger and a pen. Lunch is provided. Parking passes for next year are now available from the front desk. The day ends at 4 p.m.” Which sentence drifts?", options:[
+    {id:"w1u4-l1-x1", after:2, type:"mcq", q:"An email paragraph says: “The training day is on March 3 in Room 12. Please bring your laptop, your charger and a pen. Lunch is provided. Parking passes for next year are at the front desk. The day ends at 4 p.m.” Which sentence drifts?", options:[
       {t:"“Please bring your laptop, your charger and a pen.”", why:"This tells people what to bring to the training day, so it belongs."},
       {t:"“Lunch is provided.”", why:"Lunch on the training day is part of the same job."},
       {t:"“Parking passes for next year are at the front desk.”", ok:true, why:"Parking passes are a different topic. They need their own paragraph or message."},
@@ -151,19 +151,19 @@ ICA.addUnit({
       {t:"“Closing time stays at 7 p.m.”", b:1, why:"It is a detail that tells readers what doesn’t change."}
     ]},
     {id:"w1u4-l1-x4", after:3, type:"match", q:"Match each weak opening to its problem.", pairs:[
-      ["“This report is about staff training.”","An announcement: no point","It only names the subject."],
+      ["“This report is about staff training.”","An announcement with no point","It only names the subject."],
       ["“Training is very important for everyone.”","Too wide to be useful","Nobody would disagree, and it doesn’t say what follows."],
       ["“Twelve people did the course in May.”","Only one detail","It is a fact that could support a point, not the point itself."],
       ["“Staff who did the course made half as many billing errors.”","A clear point","It says something specific that the paragraph can support."]
     ]},
-    {id:"w1u4-l1-x5", after:2, type:"spot", q:"A message to a choir. Tap the sentences that **drift** away from the paragraph’s job.", ask:"drift", parts:[
+    {id:"w1u4-l1-x5", after:2, type:"spot", q:"This is a message to a choir. Tap the sentences that **drift** away from the paragraph’s job.", ask:"drift", parts:[
       {t:"The concert on Sunday starts at 4 p.m., so please arrive by 3:15 for a warm-up.", flag:false, why:"This states the main point: the time to arrive."},
       " ",
       {t:"Wear black clothes and bring your folder.", flag:false, why:"This is part of getting ready for the concert."},
       " ",
       {t:"My sister just started a pottery class, which she loves.", flag:true, why:"This is about something else entirely."},
       " ",
-      {t:"Doors open to the audience at 3:45.", flag:false, why:"A detail of the concert day: once the doors open, singers must already be warmed up."},
+      {t:"Doors open to the audience at 3:45.", flag:false, why:"It is a detail of the concert day: once the doors open, singers must already be warmed up."},
       " ",
       {t:"Next season’s dues can be paid online from June.", flag:true, why:"Dues are a separate topic. They need their own paragraph."}
     ]},
@@ -183,7 +183,7 @@ ICA.addUnit({
       {t:"A correct English paragraph always has three to five sentences", why:"This is a school rule of thumb. Good paragraphs can be one sentence or eight."},
       {t:"The topic sentence must be the first sentence in all writing", why:"Stories, essays and linking paragraphs often place the point later."},
       {t:"In practical writing, putting the point first is usually the best choice", ok:true, why:"Busy readers read first sentences, so a point-first paragraph serves them."},
-      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look thin on the page", why:"One topic per paragraph is the plain language advice (FPLG III.c.4)."}
+      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look thin on the page", why:"One topic per paragraph is the plain language advice (Federal Plain Language Guidelines, Section III.c.4)."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools; the Writing Lab keeps your writing on your device.", tasks:[
@@ -225,8 +225,8 @@ ICA.addUnit({
     ]},
     {h:"Chain, same start and the topic string", body:[
       {list:[
-        "**Chain:** “Rain falls on the roof. From the roof, the water runs into a gutter. The gutter carries it down to a barrel. From the barrel, you can water the garden.” Good for processes and causes.",
-        "**Same start:** “The library card is free. It lets you borrow 20 books at a time. It also opens the e-book app. It lasts three years.” Good for describing one thing."
+        "**Chain:** “Rain falls on the roof. From the roof, the water runs into a gutter. The gutter carries it down to a barrel. From the barrel, you can water the garden.” This pattern is good for processes and causes.",
+        "**Same start:** “The library card is free. It lets you borrow 20 books at a time. It also opens the e-book app. It lasts three years.” This pattern is good for describing one thing."
       ]},
       "Most real paragraphs mix the two. What they avoid is **jumping**: a new, unrelated starting point in every sentence.",
       "Look only at the **first few words** of each sentence in a paragraph. Write them in a column. That column is the paragraph’s **[[topic-string|topic string]]**: what each sentence is “about.”",
@@ -247,7 +247,7 @@ ICA.addUnit({
     {h:"Tools for putting old first", body:[
       "When a sentence starts with something new, you have several ways to fix it:",
       {list:[
-        "**Move a phrase to the front.** “Seven days is the usual loan time” becomes “Most loans last seven days.” Or: “When a tool comes back, …”",
+        "**Move a phrase to the front.** “Seven days is the usual loan time” becomes “Most loans last seven days.” Another example is “When a tool comes back, …”",
         "**Use a word that points back:** *it*, *they*, *this*, *these*, *there*, *then*. Lesson 4 shows how to keep these clear.",
         "**Use “this” plus a noun** to sum up the last sentence: “The bus fare went up by 50 cents. **This rise** hit students hardest.”",
         "**Sometimes, use the passive.** “The old bridge was repaired last year. **It was designed** in 1931 by engineers from three countries.” The passive lets the bridge, the known thing, stay at the front."
@@ -266,7 +266,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Repotting a plant gives its roots room to grow, and it takes about ten minutes. First, choose a pot that is a little wider than the old one. The new pot needs a hole in the bottom, so that extra water can drain away. Put a layer of fresh soil in it. Then ease the plant out of its old pot, holding it near the base of the stem. Its roots may be tightly wound; if they are, loosen them gently with your fingers. Set the plant in the new pot, fill the gaps with soil, and water it well.", label:"Model answer to Your turn 2"},
-      "**Why it works.** The paragraph is mostly a chain: *the old one* → *the new pot* → *it* (the pot) → *the plant* → *its roots* → *the plant*. Each step ends with its new action or detail: wider, a hole, fresh soil, the base of the stem. Two sentences start straight away with a verb (*Put*, *Set*), and two more start with a verb after *First* or *Then*. In instructions, the reader (*you*) is the known starting point, so that works too."
+      "**Why it works.** The paragraph is mostly a chain: each sentence picks up something from the one before, from *the old one* to *the new pot*, *it* (the pot), *the plant*, *its roots* and *the plant* again. Each step ends with its new action or detail: wider, a hole, fresh soil, the base of the stem. Two sentences start straight away with a verb (*Put*, *Set*), and two more start with a verb after *First* or *Then*. In instructions, the reader (*you*) is the known starting point, so that works too."
     ]},
     {h:"Hear the string", body:[
       {h:"Your turn 3"},
@@ -284,7 +284,7 @@ ICA.addUnit({
       "Numbers and results often sneak to the front of a sentence. Moving them to the end usually fixes the bump, and the number gets more attention there too."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Starting each sentence with a new fact","Start with something known; end with the new fact"],["“It… It… It… It…” in every sentence","Mix it, the name, and a few longer starts"],["Avoiding the passive every time","Use it when it keeps the known thing first"],["Putting the deadline or number at the start","Put the news at the end, where readers expect it"],["Long new details at the start of a sentence","Move heavy new details to the end"]]}
+      {table:[["Mistake","Better"],["Starting each sentence with a new fact","Start with something known; end with the new fact"],["“It… It… It… It…” in every sentence","Mix *it*, the name and a few longer starts"],["Avoiding the passive every time","Use it when it keeps the known thing first"],["Putting the deadline or number at the start","Put the news at the end, where readers expect it"],["Long new details at the start of a sentence","Move heavy new details to the end"]]}
     ]},
     {h:"Key words", body:[
       {terms:["given-new","topic-string"]},
@@ -396,7 +396,7 @@ ICA.addUnit({
       {ex:"Our team had a strong year. We met all our targets and opened two new offices. Customer complaints fell by a third, few staff left, and we finished under budget.", label:"After: the list does the work"}
     ]},
     {h:"The wrong one, or none", body:[
-      "**2. The wrong one.** “The new app is faster. **Therefore**, many staff still use the old one.” *Therefore* claims a result, but the second idea is a surprise, so the right sign is *but* or *however*. A wrong transition is worse than none, because it tells the reader something false. Another common slip is *on the other hand* for one more point. It introduces the other side of a question, as in “A fixed monthly fee is simple. On the other hand, it costs light users more.”",
+      "**2. The wrong one.** “The new app is faster. **Therefore**, many staff still use the old one.” *Therefore* claims a result, but the second idea is a surprise, so the right sign is *but* or *however*. A wrong transition is worse than none, because it tells the reader something false. Another common slip is using *on the other hand* to add one more point. It introduces the other side of a question, as in “A fixed monthly fee is simple. On the other hand, it costs light users more.”",
       "**3. Too few.** The running club text from lesson 1 had none at all, and the reader had to work out every link.",
       {key:"The delete test: remove the transition. If the link is still clear, leave it out. If the reader would be lost, keep it, and check it names the right relationship."}
     ]},
@@ -439,7 +439,7 @@ ICA.addUnit({
       "For each pair of paragraphs, write the **first sentence of the second paragraph** so that it links back. Write in your notes or on paper.",
       {ol:[
         "A report. Paragraph 1: a three-month trial of later bus times cut late arrivals at a factory by half. Paragraph 2: the trial cost $12,000 more than planned, and the managers must decide if it is worth it.",
-        "Setup instructions. Paragraph 1: plug in the router and wait for a green light. Paragraph 2: what to do if the light stays orange (restart it; check the cable; call support).",
+        "Setup instructions. Paragraph 1: plug in the router and wait for a green light. Paragraph 2: what to do if the light stays orange (restart it, check the cable, then call support).",
         "A story. Paragraph 1: Aiko leaves the house in heavy rain, late for an interview. Paragraph 2: she arrives at the office, and the person she is meeting is also wet."
       ]},
       "Models are at the start of the next part."
@@ -449,7 +449,7 @@ ICA.addUnit({
       "Each model looks back with a short phrase (*these results*, *if the light stays orange*, *twenty minutes later*) and then gives the new point. None of them needs *however* or *furthermore*."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A transition on every sentence","Use one only where the link isn’t clear without it"],["Therefore or as a result with no real cause","Name the relationship first, then choose"],["On the other hand for an extra point","Use also; keep on the other hand for the other side of a question"],["Furthermore and moreover in a friendly email","Use and, also, but, so"],["Fearing and or but at the start of a sentence","Use them for a short, clear turn"]]}
+      {table:[["Mistake","Better"],["A transition on every sentence","Use one only where the link isn’t clear without it"],["*Therefore* or *as a result* with no real cause","Name the relationship first, then choose"],["*On the other hand* for an extra point","Use *also*; keep *on the other hand* for the other side of a question"],["*Furthermore* and *moreover* in a friendly email","Use *and*, *also*, *but* or *so*"],["Fearing *and* or *but* at the start of a sentence","Use them for a short, clear turn"]]}
     ]},
     {h:"Key words", body:[
       {terms:["transition-signal"]},
@@ -464,40 +464,40 @@ ICA.addUnit({
       {t:"On the other hand,", why:"This introduces the other side of a question, not a result."}
     ]},
     {id:"w1u4-l3-x2", after:1, type:"sort", q:"Which relationship does each transition show?", buckets:["Contrast","Result","Example"], items:[
-      {t:"but", b:0, why:"But shows the opposite of what came before."},
-      {t:"however", b:0, why:"However is the formal partner of but."},
-      {t:"so", b:1, why:"So shows a result."},
+      {t:"but", b:0, why:"*But* shows the opposite of what came before."},
+      {t:"however", b:0, why:"*However* is the formal partner of *but*."},
+      {t:"so", b:1, why:"*So* shows a result."},
       {t:"as a result", b:1, why:"It names the relationship directly."},
-      {t:"for instance", b:2, why:"For instance gives an example."},
-      {t:"such as", b:2, why:"Such as introduces examples inside a sentence."}
+      {t:"for instance", b:2, why:"*For instance* gives an example."},
+      {t:"such as", b:2, why:"*Such as* introduces examples inside a sentence."}
     ]},
     {id:"w1u4-l3-x3", after:1, type:"match", q:"Match each relationship to an everyday transition.", pairs:[
-      ["Adding one more point of the same kind","also","Also adds in the same direction."],
-      ["Giving the next step in a process","then","Then marks the next step in time."],
-      ["Showing a surprise or an opposite","but","But marks a contrast."],
-      ["Showing why something happened","because","Because gives the cause."]
+      ["Adding one more point of the same kind","also","*Also* adds a point in the same direction."],
+      ["Giving the next step in a process","then","*Then* marks the next step in time."],
+      ["Showing a surprise or an opposite","but","*But* marks a contrast."],
+      ["Showing why something happened","because","*Because* gives the cause."]
     ]},
     {id:"w1u4-l3-x4", after:2, type:"mcq", q:"Tomás starts a sentence in an email with “But.” His colleague says that is bad English. What is most accurate?", options:[
-      {t:"The colleague is right: a sentence can never start with but", why:"This is a school rule, not a rule of English grammar."},
-      {t:"It is only allowed in speech, never in writing", why:"Writers have started sentences with but for centuries."},
-      {t:"It is fine only if a comma follows it, as in “But, it costs more.”", why:"But at the start doesn’t need a comma. However does."},
-      {t:"It is fine, and it is often clearer than however in an everyday email", ok:true, why:"Starting with but is accepted by modern usage guides, and it suits everyday writing."}
+      {t:"The colleague is right: a sentence can never start with *but*", why:"This is a school rule, not a rule of English grammar."},
+      {t:"It is only allowed in speech, never in writing", why:"Writers have started sentences with *but* for centuries."},
+      {t:"It is fine only if a comma follows it, as in “But, it costs more.”", why:"*But* at the start doesn’t need a comma. *However* does."},
+      {t:"It is fine, and it is often clearer than *however* in an everyday email", ok:true, why:"Starting with *but* is accepted by modern usage guides, and it suits everyday writing."}
     ]},
     {id:"w1u4-l3-x5", after:4, type:"mcq", q:"“The new app is faster. Therefore, many staff still use the old one.” What is wrong?", options:[
-      {t:"Therefore claims a result, but this is a surprise", ok:true, why:"The relationship is contrast, so but or however tells the truth."},
+      {t:"*Therefore* claims a result, but this is a surprise", ok:true, why:"The relationship is contrast, so *but* or *however* tells the truth."},
       {t:"The two sentences are too short and simple to need any transition at all", why:"Short texts need clear links too. The problem is which link."},
-      {t:"Therefore can’t start a sentence", why:"It can. Here it simply names the wrong relationship."},
-      {t:"Nothing is wrong", why:"Speed doesn’t cause people to keep the old app, so therefore is false."}
+      {t:"*Therefore* can’t start a sentence", why:"It can. Here it simply names the wrong relationship."},
+      {t:"Nothing is wrong", why:"Speed doesn’t cause people to keep the old app, so *therefore* is false."}
     ]},
     {id:"w1u4-l3-x6", after:4, type:"mcq", q:"You delete “Furthermore” from the start of a sentence, and the link between the two sentences is still clear. What should you do?", options:[
       {t:"Put it back, because every sentence should have a transition", why:"Transitions on every sentence stop meaning anything."},
-      {t:"Replace it with moreover so the text sounds formal", why:"That swaps one unneeded word for another."},
+      {t:"Replace it with *moreover* so the text sounds formal", why:"That swaps one unneeded word for another."},
       {t:"Leave it out", ok:true, why:"That is the delete test: if the link is clear without it, the text is better without it."},
       {t:"Move it to the end of the sentence", why:"Moving it doesn’t make it needed."}
     ]},
     {id:"w1u4-l3-x7", after:7, type:"mcq", q:"Paragraph 1 of a report describes the benefits of a new booking system. Paragraph 2 describes its two problems. Which first sentence for paragraph 2 links best?", options:[
-      {t:"“Furthermore, the system has some features.”", why:"Furthermore signals more of the same, but paragraph 2 turns to problems."},
-      {t:"“But the system has two problems.”", ok:true, why:"It looks back (the system), signals the turn with but, and names the new point."},
+      {t:"“Furthermore, the system has some features.”", why:"*Furthermore* signals more of the same, but paragraph 2 turns to problems."},
+      {t:"“But the system has two problems.”", ok:true, why:"It looks back (the system), signals the turn with *but*, and names the new point."},
       {t:"“Paragraph 2 is about problems.”", why:"This announces the topic but doesn’t link or make a point."},
       {t:"“For example, there are two problems.”", why:"The problems are not examples of the benefits."}
     ]},
@@ -509,13 +509,13 @@ ICA.addUnit({
       " swimming in the pond is not allowed. The pond is deep in places, ",
       {t:"so", flag:false, why:"The deep water is the reason, so “so” tells the truth."},
       " please keep children close. Picnics are welcome, ",
-      {t:"but", flag:false, why:"No barbecues is a limit on picnics, a real contrast."},
+      {t:"but", flag:false, why:"The ban on barbecues is a limit on picnics, so this is a real contrast."},
       " barbecues are not."
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
      {t:"Audit your transitions", how:["Take something you wrote recently: a long email, a report section or a post.","Circle every transition.","For each one, name the relationship it claims. Change the wrong ones, and try the delete test on the rest."]},
-     {t:"Swap to everyday words", how:["In one everyday message, replace however, therefore and furthermore with but, so and also.","Read both versions aloud. Which sounds more like you?"]},
+     {t:"Swap to everyday words", how:["In one everyday message, replace *however*, *therefore* and *furthermore* with *but*, *so* and *also*.","Read both versions aloud. Which sounds more like you?"]},
      {t:"Reflect", how:["How many transitions did you cut?","Did any of them claim a relationship that wasn’t true?"]}
    ], proof:"A fixed book club paragraph, ordered and linked cold brew steps in the Writing Lab, and three linking sentences."},
    read:[
@@ -530,7 +530,7 @@ ICA.addUnit({
    goals:[
      "Tell cohesion (links in the words) from coherence (sense in the reader’s mind)",
      "Use one term for one thing, and repeat key words on purpose",
-     "Make every it, they and this point clearly to one thing",
+     "Make every *it*, *they* and *this* point clearly to one thing",
      "Check that a whole text adds up for its reader"
    ],
    learn:[
@@ -539,7 +539,7 @@ ICA.addUnit({
       "**[[cohesion|Cohesion]]** is the links you can see in the words. Examples are a repeated key word, a pronoun such as *it*, a phrase such as *this change* and a transition such as *but*. **[[coherence|Coherence]]** is the sense the reader builds: one clear point, an order they can follow, and no missing steps.",
       "You need both, and one doesn’t guarantee the other. Read this:",
       {ex:"Bus routes in our town are changing in May. Change can be hard for older people. Many older people use the library. The library has opened a new café.", label:"Linked, but where is it going?"},
-      "Every sentence links to the one before it: *changing → change → older people → library*. It is a perfect chain, like those in lesson 2. But the paragraph makes no sense as a whole, because it has no point. The researcher Patricia Carrell made this point in 1982: readers make sense of a text from what they already know, not only from the links on the page.",
+      "Every sentence links to the one before it: *changing* leads to *change*, then to *older people*, then to *the library*. It is a perfect chain, like those in lesson 2. But the paragraph makes no sense as a whole, because it has no point. The researcher Patricia Carrell made this point in 1982: readers make sense of a text from what they already know, not only from the links on the page.",
       {key:"Cohesion is in the text. Coherence is in the reader’s head. Write for both."}
     ]},
     {h:"Keep key words the same", body:[
@@ -554,7 +554,7 @@ ICA.addUnit({
       "Words like *it*, *they*, *she*, *this* and *these* point back to something. Each must point to **one** thing the reader can find at once. Problems with this are called problems of **[[pronoun-reference|pronoun reference]]**.",
       {table:[["Unclear","Clear"],["“Mira told Jo that her train was late.” (Whose train?)","“Mira told Jo, ‘My train is late.’” or “Jo’s train was late, and Mira told her.”"],["“Take the laptop out of the bag and put it on the desk.” (The laptop or the bag?)","“Take the laptop out of the bag and put the laptop on the desk.”"],["“Fares rose by 20% and routes were cut. This upset many riders.” (Which part?)","“Fares rose by 20% and routes were cut. The route cuts upset many riders.”"]]},
       "When *this* points back to a whole idea, add a noun that sums it up: *this rise*, *this change*, *these problems*. Call it a **[[summary-noun|summary noun]]**. It tells the reader exactly what *this* means, and it keeps old information first, as lesson 2 showed.",
-      {key:"If an it, they or this could point to two things, repeat the noun."}
+      {key:"If an *it*, *they* or *this* could point to two things, repeat the noun."}
     ]},
     {h:"Find the loose threads", body:[
       {h:"Your turn 1"},
@@ -563,14 +563,14 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"(a) Names for one thing: booking, reservation, slot. Three words for one booking.\n(b) Unclear pointers: “this” (the booking? the rule?); “it” in the last sentence (the booking? the app?).\n\nRewrite: “From June 1, members must book the climbing wall online before they use it. Bookings open in the app 48 hours ahead, and each booking lasts one hour. If you can’t come, please cancel your booking so another member can use the wall. At the door, staff will ask to see your booking on your phone.”", label:"Model answer to Your turn 1"},
+      {ex:"(a) Names for one thing: booking, reservation, slot. The paragraph uses three words for one booking.\n(b) Unclear pointers: “this” (the booking? the rule?); “it” in the last sentence (the booking? the app?).\n\nRewrite: “From June 1, members must book the climbing wall online before they use it. Bookings open in the app 48 hours ahead, and each booking lasts one hour. If you can’t come, please cancel your booking so another member can use the wall. At the door, staff will ask to see your booking on your phone.”", label:"Model answer to Your turn 1"},
       "The rewrite uses *booking* every time, and it replaces the unclear *this* and *it* with the noun. The paragraph repeats *booking* four times, and it is easier to read, not harder."
     ]},
     {h:"Coherence: does it add up?", body:[
       "Cohesion is easy to check in the words. Coherence needs a reader’s eye. Ask four questions:",
       {ol:[
         "**Is there a point?** Each paragraph has one job, and the reader can find it (lesson 1).",
-        "**Can the reader follow the order?** Time order, most important first, or problem then solution. Unit 5 covers these patterns.",
+        "**Can the reader follow the order?** Use time order, most important first, or problem then solution. Unit 5 covers these patterns.",
         "**Is a step missing?** Writers know their subject, so they skip steps that seem obvious. Readers can’t fill the gap.",
         "**Does the reader know every term?** A word you use every day at work may be new to your reader. Explain it once, or use a plain word."
       ]},
@@ -582,11 +582,11 @@ ICA.addUnit({
       {lab:"write", tool:"check", task:"w1u4-l4-s1", words:[80,140], textLabel:"Your brief", t:"Your turn 2: one thread, start to finish",
        prompt:"Write one paragraph for a neighborhood website that explains how the community fridge works. Use one name for the fridge all the way through, make every pointer clear, and use “this” or “these” with a noun at least once. Then run Check and decide which repeated words to keep.",
        text:"**One thread, start to finish.**\n\nYour neighborhood has a new community fridge. Write **one paragraph** for the neighborhood website that explains how it works.\n\n**Facts:**\n- It is outside the community center on Park Street.\n- It is open 24 hours a day.\n- Anyone can leave food, and anyone can take food, with no questions asked.\n- You can leave fresh fruit and vegetables, bread, and sealed packaged food that is still in date.\n- Don’t leave raw meat, opened food or alcohol.\n- A volunteer checks it every morning and removes anything old.\n\n**Your task:** use **one name** for the fridge all the way through. Make every *it*, *they* and *this* point clearly to one thing. Use *this* or *these* with a noun at least once.\n\nThen run **Check**. It will mark *fridge* and *food* many times. That’s expected. For each repeated word, decide: is it your key term (keep it), or an accident (change it)?",
-       rubric:["I used one name for the fridge all the way through","Every it, they and this points clearly to one thing","I used this or these with a noun at least once","After Check, I kept key terms and changed only accidental repeats","A neighbor could explain the rules back after one reading"]},
+       rubric:["I used one name for the fridge all the way through","Every *it*, *they* and *this* points clearly to one thing","I used *this* or *these* with a noun at least once","After Check, I kept key terms and changed only accidental repeats","A neighbor could explain the rules back after one reading"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Our community fridge is outside the community center on Park Street, and it is open 24 hours a day. Anyone can leave food in the fridge, and anyone can take food from it, with no questions asked. You can leave fresh fruit and vegetables, bread, and sealed packaged food that is still in date. Please don’t leave raw meat, opened food or alcohol. These rules keep the food safe for everyone. Every morning, a volunteer checks the fridge and removes anything old.", label:"Model answer to Your turn 2 (82 words)"},
+      {ex:"Our community fridge is outside the community center on Park Street. The fridge is open 24 hours a day. Anyone can leave food in the fridge, and anyone can take food from it, with no questions asked. You can leave fresh fruit and vegetables, bread, and sealed packaged food that is still in date. Please don’t leave raw meat, opened food or alcohol. These rules keep the food safe for everyone. Every morning, a volunteer checks the fridge and removes anything old.", label:"Model answer to Your turn 2 (82 words)"},
       "**Why it works.** The paragraph says *the fridge* or *it* every time, never *the unit* or *the cooler*. Each *it* comes right after *the fridge*, so it can’t point anywhere else. *These rules* sums up the two sentences before it. When the lab’s Check marks *fridge* and *food* as repeated, the writer keeps both: they are the key terms."
     ]},
     {h:"Read like a stranger", body:[
@@ -604,7 +604,7 @@ ICA.addUnit({
       "Texts like these are written by people who know the product well. To them, *cartridge* and *filter* are obviously the same thing. To a new reader, they are not. That is why coherence is in the reader’s head."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Changing the name of one thing to avoid repetition","Use one term for one thing; repeat it"],["An it or they that could point to two things","Repeat the noun"],["This on its own for a whole idea","This plus a summary noun: this change, these rules"],["Links in every sentence, but no point","Check coherence: point, order, no missing steps"],["Trusting your own reading only","Ask a reader to tell back what the text says"]]}
+      {table:[["Mistake","Better"],["Changing the name of one thing to avoid repetition","Use one term for one thing; repeat it"],["An *it* or *they* that could point to two things","Repeat the noun"],["*This* on its own for a whole idea","Use *this* plus a summary noun: *this change*, *these rules*"],["Links in every sentence, but no point","Check coherence: point, order, no missing steps"],["Trusting your own reading only","Ask a reader to tell back what the text says"]]}
     ]},
     {h:"Key words", body:[
       {terms:["cohesion","coherence","elegant-variation","pronoun-reference","summary-noun"]}
@@ -626,7 +626,7 @@ ICA.addUnit({
     ]},
     {id:"w1u4-l4-x3", after:1, type:"mcq", q:"A lease says “the tenant” in clause 1, “the renter” in clause 2 and “the occupant” in clause 3. What is the best fix?", options:[
       {t:"Keep all three, because varied words read better", why:"In a lease, three words can suggest three different people."},
-      {t:"Use “the tenant” every time", ok:true, why:"One term for one person. Repeating the key term is a strong link, not a mistake."},
+      {t:"Use “the tenant” every time", ok:true, why:"Use one term for one person. Repeating the key term is a strong link, not a mistake."},
       {t:"Replace them all with “they”", why:"Pronouns alone can become unclear in a long document."},
       {t:"Use each word once in every clause", why:"That adds confusion instead of removing it."}
     ]},
@@ -654,14 +654,14 @@ ICA.addUnit({
       {t:"The sentence is in the passive", why:"It is in the active. The problem is missing information."},
       {t:"The pronouns are unclear", why:"There are no unclear pronouns. Two steps are missing."}
     ]},
-    {id:"w1u4-l4-x8", after:2, type:"spot", q:"Tap the pointers (it, them, this) that are **unclear**.", ask:"unclear", parts:[
+    {id:"w1u4-l4-x8", after:2, type:"spot", q:"Tap the pointers (*it*, *them*, *this*) that are **unclear**.", ask:"unclear", parts:[
       "Put the battery in the charger and plug ",
       {t:"it", flag:true, why:"Does *it* mean the battery or the charger? Repeat the noun: “plug the charger in.”"},
       " in. Charge the battery overnight before you use ",
       {t:"it", flag:false, why:"Only the battery is used, and it is the noun just before, so “it” is clear."},
       " for the first time. If the new batteries don’t fit your old chargers, take ",
       {t:"them", flag:true, why:"The batteries or the chargers? Say which."},
-      " back to the shop. Batteries last about two years. ",
+      " back to the store. Batteries last about two years. ",
       {t:"This", flag:true, why:"This what? Add a noun: “This lifespan” or “This two-year life.”"},
       " depends on how often you charge them."
     ]}
@@ -669,7 +669,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools.", tasks:[
      {t:"One term for one thing", how:["Choose a text you are writing that explains something: instructions, a policy, a long email.","List every name you used for its main thing.","Choose one, and use it all the way through."]},
      {t:"A tell-back test", how:["Ask a friend or coworker to read a short text you wrote (nothing private).","Ask them: “What does this say, and what would you do next?”","Fix any place where their answer differs from what you meant."]},
-     {t:"Reflect", how:["Did you find any it or this that could point to two things?","How did it feel to repeat a key term on purpose?"]}
+     {t:"Reflect", how:["Did you find any *it* or *this* that could point to two things?","How did it feel to repeat a key term on purpose?"]}
    ], proof:"A fixed climbing wall email, a community fridge paragraph in the Writing Lab, and notes on one public text."},
    read:[
      {book:"fplg", where:"Section III.a.3.iv “Use the same term consistently for a specific thought or object”"},
@@ -684,7 +684,7 @@ ICA.addUnit({
      "Explain why the same paragraph feels longer on a phone than on paper",
      "Use what plain language guides and reading research say about paragraph length",
      "Decide when to split a paragraph, when to join, and when to use a list",
-     "Paragraph messages, emails and dialogue in stories",
+     "Break messages, emails and dialogue in stories into paragraphs",
      "Do the unit’s starting task again, and compare"
    ],
    learn:[
@@ -702,7 +702,7 @@ ICA.addUnit({
       ]},
       "Research on screen reading points the same way. In a 1997 study, Jakob Nielsen found that 79% of his test users always **scanned** a new web page; only 16% read word by word. His advice included **one idea per paragraph**. Later eye-tracking work by his group (first in 2006, and reviewed by Kara Pernice in 2017) found that people often scan in an F shape. The group sees this as a sign of weak formatting, which short paragraphs and clear first sentences help to fix.",
       "**A myth: “People don’t read online at all.”** They do. They scan first, to decide what is worth their time, and then read closely the parts that matter to them. Short paragraphs with clear first sentences help them do both.",
-      {key:"On screens: short paragraphs, one idea each, point first. A maximum of five sentences is a good guide for the web."}
+      {key:"On screens, write short paragraphs with one idea each, and put the point first. A maximum of five sentences is a good guide for the web."}
     ]},
     {h:"Split, join, or make a list", body:[
       "Short is not the same as chopped. Use the job of the paragraph to decide:",
@@ -712,7 +712,7 @@ ICA.addUnit({
         "**Make a list** when you have three or more items of the same kind: things to bring, steps, options. Unit 5 covers lists and headings.",
         "**Use a [[one-sentence-paragraph|one-sentence paragraph]]** on purpose, for one key fact or a strong turn. Once or twice in a text is plenty."
       ]},
-      "A page made only of one-sentence paragraphs looks like a list, and the reader loses the links between ideas. You saw this in the running club text.",
+      "A page made only of one-sentence paragraphs looks like a list, and the reader loses the links between ideas. The running club text from lesson 1 had a similar problem: nine short sentences with no links between them.",
       {ex:"Short and linked: “The pool closes for repairs from August 4 to 18. During those two weeks, members can swim free at the Northside pool. Bring your card.”\nChopped:\n“The pool closes for repairs.\n\nIt will be from August 4 to 18.\n\nThere is another pool.\n\nIt is the Northside pool.”", label:"One short paragraph, or four tiny ones"},
       "On **paper**, paragraphs for continuous reading are often longer: in a report, a letter, an essay or a story. The column is wider, and the reader has already decided to read. Even there, one job per paragraph still holds."
     ]},
@@ -726,7 +726,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"The Maple Lane Community Garden is a volunteer-run garden on the corner of Maple Lane and Fourth Avenue, where an old parking lot used to be. We grow vegetables, herbs and flowers, and we welcome new members of every age and skill level.\n\nTo join, fill out a form and come to a welcome session. You can pick up the form at the garden shed on Saturday mornings, or ask us for it by email. Welcome sessions are on the first Saturday of every month at 10 a.m. and last about an hour.\n\nPlots cost a small yearly fee, which covers water and tools. A few plots are free for people who can’t pay, so please ask.\n\nMembers help with shared jobs, such as weeding the paths and turning the compost, for two hours each month. We also have workdays every second Sunday.\n\nOur free workshops on composting, saving seeds and growing food in small spaces are open to everyone, members or not.\n\nThe garden is open every day from March to November, from 7 a.m. until dusk. Dogs are welcome on a leash but must stay on the paths.", label:"Model answer to Your turn 1"},
-      "**Why it works.** Six paragraphs, six jobs. The model moves “how to join” up to second place, because that is what most new visitors want to know. The longest sentence of the original (more than 50 words) became two shorter ones. One paragraph is a single sentence, because the workshops are one simple fact."
+      "**Why it works.** The model has six paragraphs for six jobs. It moves “how to join” up to second place, because that is what most new visitors want to know. The longest sentence of the original (more than 50 words) became two shorter ones. One paragraph is a single sentence, because the workshops are one simple fact."
     ]},
     {h:"Messages, emails and stories", body:[
       "Each kind of writing has its own habits:",
@@ -741,7 +741,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"The bakery was still dark when Elif knocked. A light came on, and the door opened a few inches.\n\n“We’re not open until seven,” said the old man inside.\n\n“I know,” Elif said. “I’m not here for bread. I think this belongs to you.” She held out the brown wallet she had found on the bus.\n\nHe stared at it for a long moment. Then he opened the door wide. “Come in,” he said. “The first loaf is almost ready.”", label:"Model answer to Your turn 2"},
-      "Four paragraphs: the setting, the man’s words, Elif’s words with her action, and the man’s action with his words. Elif’s action (holding out the wallet) stays with her speech. The man’s long stare gets its own beat at the start of the last paragraph, which slows the moment down."
+      "There are four paragraphs: the setting, the man’s words, Elif’s words with her action, and the man’s action with his words. Elif’s action (holding out the wallet) stays with her speech. The man’s long stare gets its own beat at the start of the last paragraph, which slows the moment down."
     ]},
     {h:"Your final paragraph", body:[
       {h:"Your turn 3"},
@@ -789,7 +789,7 @@ ICA.addUnit({
     {id:"w1u4-l5-x3", after:1, type:"mcq", q:"In Jakob Nielsen’s 1997 study, what did most test users do with a new web page?", options:[
       {t:"They read it word by word from the top", why:"Only 16% did that."},
       {t:"They didn’t read it at all", why:"They scanned it, which is a kind of reading."},
-      {t:"They scanned it", ok:true, why:"79% always scanned a new page."},
+      {t:"They scanned it", ok:true, why:"In the study, 79% always scanned a new page."},
       {t:"They printed it to read later", why:"The study didn’t report that."}
     ]},
     {id:"w1u4-l5-x4", after:2, type:"sort", q:"In an email, should each sentence **start a new paragraph** or **stay with the one before**?", buckets:["New paragraph","Stay together"], items:[
@@ -946,18 +946,18 @@ ICA.addUnit({
       "A paragraph flows when each sentence **starts with something the reader already knows** and **ends with something new**. “The meeting is on Monday. It will be held in Room 4.” is smoother than “The meeting is on Monday. Room 4 is where it will be held.”",
       "Use **one word for one thing**. If you call a form “the application,” then “the request,” then “the submission,” readers may think there are three papers. Repeating a key word is not a mistake.",
       "Make every *it*, *they* and *this* point to **one** thing. If it could point to two, repeat the noun.",
-      {key:"Old first, new last. One term for one thing. Clear pointers."}
+      {key:"Put old information first and new information last. Use one term for one thing, and make every pointer clear."}
      ],
      builder:[
-      "Two patterns carry most paragraphs. In a **chain**, the new end of one sentence becomes the start of the next: roof → gutter → barrel → garden. In a **same start**, several sentences begin with the same known thing: the card… it… it…. Most paragraphs mix the two. What makes a paragraph bumpy is **jumping**: a new, unrelated start in every sentence.",
+      "Two patterns carry most paragraphs. In a **chain**, the new end of one sentence becomes the start of the next: *roof*, then *gutter*, then *barrel*, then *garden*. In a **same start**, several sentences begin with the same known thing: the card… it… it…. Most paragraphs mix the two. What makes a paragraph bumpy is **jumping**: a new, unrelated start in every sentence.",
       "To check, write the **topic string**: the first few words of each sentence, in a column. A smooth paragraph’s string reads like one family.",
-      "Tools for putting old information first: move a phrase to the front; use a pointer (it, this, then); use “this” plus a **summary noun** (this rise, these rules); and sometimes use the passive, which lets the known thing stay first (“The bridge was repaired last year. It was designed in 1931…”).",
+      "You can put old information first in several ways: move a phrase to the front; use a pointer (*it*, *this*, *then*); use “this” plus a **summary noun** (this rise, these rules); and sometimes use the passive, which lets the known thing stay first (“The bridge was repaired last year. It was designed in 1931…”).",
       "Put the most important new information at the **end** of the sentence: “Please send me your hours by Friday.”"
      ],
      pro:[
       "**Cohesion** is the set of visible links in a text (reference, repetition, transitions). **Coherence** is the sense the reader builds. M. A. K. Halliday and Ruqaiya Hasan’s *Cohesion in English* (1976) classified the links; Patricia Carrell’s “Cohesion Is Not Coherence” (1982) argued that readers also bring background knowledge and expectations. A text can link every sentence and still have no point.",
       "Changing words for one thing, sometimes called **elegant variation**, is a habit many writers learn at school. The Federal Plain Language Guidelines advise the opposite for practical writing: “Use the same term consistently for a specific thought or object” (Section III.a.3.iv). In contracts and instructions, a new word can suggest a new thing.",
-      "Writing tools that mark repeated words are guessing. They can’t tell a key term, which should repeat, from an accidental repeat. The best test of coherence is a real reader: ask them to tell back what the text says (a paraphrase test, FPLG Section V.a)."
+      "Writing tools that mark repeated words are guessing. They can’t tell a key term, which should repeat, from an accidental repeat. The best test of coherence is a real reader: ask them to tell back what the text says. The Federal Plain Language Guidelines call this a paraphrase test (Section V.a)."
      ]},
     related:["cohesion","paragraph-craft","transition-words-guide"],
     read:[{book:"fplg", where:"Section III.a.3.iv “Use the same term consistently for a specific thought or object”"},{book:"wfs", where:"Section 9.2 “Writing Body Paragraphs”"}],
@@ -973,7 +973,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Everyday or formal.** In emails, messages and most web pages, use the everyday words. Formal transitions suit reports, essays and legal texts.",
-      "**Three common problems.** Too many (a transition on every sentence, so none means anything); the wrong one (*therefore* where there is no cause; *on the other hand* for an extra point instead of the other side of a question); too few (the reader has to guess every link).",
+      "**Three common problems.** The first is too many: with a transition on every sentence, none of them means anything. The second is the wrong one, such as *therefore* where there is no cause, or *on the other hand* for an extra point instead of the other side of a question. The third is too few, so the reader has to guess every link.",
       "**The delete test.** Remove a transition. If the link is still clear, leave it out. If not, keep it and check it names the right relationship.",
       "**Between paragraphs**, a short phrase that looks back often works better than a transition word: “These results came at a price: …,” “If the light stays orange, ….”"
      ],
@@ -991,7 +991,7 @@ ICA.addUnit({
    {id:"paragraph-unity", term:"Paragraph unity", def:"When every sentence in a paragraph serves its one job. A true sentence about something else is “drift” and belongs in another paragraph.", codex:"paragraph-craft"},
    {id:"topic-string", term:"Topic string", def:"The first few words of each sentence in a paragraph, read as a column. In a smooth paragraph, they refer to the same or linked things.", codex:"information-flow"},
    {id:"summary-noun", term:"Summary noun", def:"A noun after “this” or “these” that sums up what came before, such as “this rise” or “these rules,” so the reader knows exactly what “this” means.", codex:"information-flow"},
-   {id:"pronoun-reference", term:"Pronoun reference", def:"Which word a pronoun such as it, they or this points back to. Clear reference means it can point to only one thing.", codex:"information-flow"},
+   {id:"pronoun-reference", term:"Pronoun reference", def:"Which word a pronoun such as *it*, *they* or *this* points back to. Clear reference means it can point to only one thing.", codex:"information-flow"},
    {id:"elegant-variation", term:"Elegant variation", def:"Using different words for the same thing to avoid repeating yourself. In practical writing, it can make readers think you mean different things.", codex:"information-flow"},
    {id:"wall-of-text", term:"Wall of text", def:"A long block of text with no breaks, which is hard to scan and tiring to read, especially on a phone.", codex:"paragraph-craft"},
    {id:"one-sentence-paragraph", term:"One-sentence paragraph", def:"A paragraph of a single sentence, used on purpose for one key fact or a strong turn. Too many make a text look like a list.", codex:"paragraph-craft"}
@@ -1044,7 +1044,7 @@ ICA.addUnit({
    {id:"w1u4-q08", lesson:"w1u4-l2", level:1, q:"In a smooth paragraph, where does new information usually go in a sentence?", options:[
      {t:"At the start", why:"The start usually links back with known information."},
      {t:"In the middle, in parentheses", why:"Parentheses hide information rather than stress it."},
-     {t:"Toward the end", ok:true, why:"Old first, new last. Readers expect news at the end."},
+     {t:"Toward the end", ok:true, why:"Put old information first and new information last. Readers expect news at the end."},
      {t:"It doesn’t matter", why:"The order affects how easily a reader follows."}
    ]},
    {id:"w1u4-q09", lesson:"w1u4-l2", level:1, q:"Which counts as old information for the reader?", options:[
@@ -1094,7 +1094,7 @@ ICA.addUnit({
      {t:"for example", why:"That introduces an example."},
      {t:"but", why:"That shows a contrast."},
      {t:"also", why:"That adds in the same direction."},
-     {t:"so", ok:true, why:"So introduces a result."}
+     {t:"so", ok:true, why:"*So* introduces a result."}
    ]},
    {id:"w1u4-q17", lesson:"w1u4-l3", level:2, q:"“The course is free. Furthermore, places are limited.” What is wrong?", options:[
      {t:"Furthermore adds a plus, but this is a limit", ok:true, why:"The relationship is contrast, so but or however tells the truth."},
@@ -1146,7 +1146,7 @@ ICA.addUnit({
      {t:"“It” is unclear, so write “carry the tray”", ok:true, why:"Repeating the noun removes the doubt."}
    ]},
    {id:"w1u4-q25", lesson:"w1u4-l4", level:2, q:"A policy uses “staff,” “employees,” “workers” and “team members” for the same group. What is the best advice?", options:[
-     {t:"Choose one term and use it every time", ok:true, why:"One term for one thing. In a policy, a new word can suggest a new group."},
+     {t:"Choose one term and use it every time", ok:true, why:"Use one term for one thing. In a policy, a new word can suggest a new group."},
      {t:"Keep all four so it doesn’t sound repetitive", why:"Readers may think the rules differ for each group."},
      {t:"Use “they” after the first mention", why:"In a long policy, “they” can point to the wrong group."},
      {t:"Use a different term in each section", why:"That makes the problem worse."}
@@ -1179,7 +1179,7 @@ ICA.addUnit({
    {id:"w1u4-q30", lesson:"w1u4-l5", level:2, q:"Which statement about reading online is best supported by Nielsen’s 1997 study?", options:[
      {t:"Most people don’t read web pages at all", why:"They scanned, which is a kind of reading."},
      {t:"Most people read every word of a new page", why:"Only 16% read word by word."},
-     {t:"Most people scan a new page first", ok:true, why:"79% of test users always scanned."},
+     {t:"Most people scan a new page first", ok:true, why:"In Nielsen’s study, 79% of test users always scanned."},
      {t:"People read faster on paper than on screens", why:"The study didn’t measure that."}
    ]},
    {id:"w1u4-q31", lesson:"w1u4-l5", level:2, q:"Yusuf’s web page has one paragraph of 12 sentences about a festival: dates, tickets, food, transport and rules. What is the best first step?", options:[
@@ -1208,7 +1208,7 @@ ICA.addUnit({
    ]},
    {id:"w1u4-q35", lesson:"w1u4-l5", level:3, q:"An email paragraph reads: “Please bring your ID, your parking ticket, a pen, your laptop and your charger.” Most staff read email on phones. What would help most?", options:[
      {t:"Put each item in its own one-sentence paragraph", why:"That chops the text and makes it longer to scroll."},
-     {t:"Add “also” before each item", why:"More words, no clearer."},
+     {t:"Add “also” before each item", why:"It adds words but makes nothing clearer."},
      {t:"Turn the items into a list", ok:true, why:"Five items of the same kind are easiest to check as a list."},
      {t:"Move the paragraph to the end of the email", why:"The list is what staff need to act on; moving it hides it."}
    ]}

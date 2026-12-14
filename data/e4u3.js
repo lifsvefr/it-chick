@@ -829,7 +829,7 @@ ICA.addUnit({
       "IR questions come in several kinds, and each needs different evidence:",
       {table:[
         ["Kind","Asks","Typical evidence"],
-        ["Why","What caused it?","Comparisons, process tracing, large-N data"],
+        ["Why","What caused it?","Comparisons, process tracing, data on many cases"],
         ["How","Through what process?","Within-case evidence, sequences"],
         ["How-possible","What made it thinkable?","Texts and discourses"],
         ["What","What happened, how often?","Careful description, counting"],
@@ -837,7 +837,7 @@ ICA.addUnit({
       ]},
       "Roxanne Lynn Doty (1993) proposed the how-possible question in a study of US counterinsurgency policy in the Philippines: instead of asking why the policy was chosen, she asked how official texts made it seem natural.",
       "To build a puzzle, write the expectation first (“Realists expect…”, “Most studies assume…”), then the fact that doesn’t fit. Check the literature to make sure the puzzle hasn’t already been solved, and check that you could reach the evidence.",
-      {"ex": "Topic: fisheries diplomacy in the Pacific.\nExpectation: small states usually bargain weakly with large, distant powers.\nsurprize (to check in the sources): a group of small island states won better terms from foreign fishing fleets than some larger coastal states did.\nPuzzle: why did these small states do so well?\nRival answers: collective bargaining as a bloc; control of a scarce resource; outside allies; skilled negotiators.", "label": "Worked example (invented framing)"},
+      {"ex": "Topic: fisheries diplomacy in the Pacific.\nExpectation: small states usually bargain weakly with large, distant powers.\nSurprise (to check in the sources): a group of small island states won better terms from foreign fishing fleets than some larger coastal states did.\nPuzzle: why did these small states do so well?\nRival answers: collective bargaining as a bloc; control of a scarce resource; outside allies; skilled negotiators.", "label": "Worked example (invented framing)"},
       "A quick checklist: the expectation is named; the surprising fact is verified; there are at least two rival answers; you know what evidence would tell them apart; and you can reach that evidence."
      ],
      pro:[
@@ -878,7 +878,7 @@ ICA.addUnit({
      ],
      pro:[
       "Hollis and Smith linked the two stories to the levels of analysis, producing a grid of explanatory and interpretive accounts at the system and unit levels, and argued that the two kinds of account rest on different assumptions and do not combine neatly into one. Later work has debated whether that is right.",
-      "Some argue that understanding can feed into explanation: actors’ reasons can be causes (a position associated with critical realism and with some rational-choice scholars). Others, following interpretive traditions from Weber’s *Verstehen* onwards, hold that meaning-making is not a cause like any other, because the researcher is interpreting interpretations.",
+      "Some argue that understanding can feed into explanation: actors’ reasons can be causes (a position associated with critical realism and with some rational-choice scholars). Others, following interpretive traditions from Weber’s *Verstehen* onward, hold that meaning-making is not a cause like any other, because the researcher is interpreting interpretations.",
       "In seminars, a frequent confusion is to criticize an interpretive study for “not testing a hypothesis”, or a statistical study for “ignoring meaning”. The fair question is whether each study does well what it set out to do, and whether its question was worth asking.",
       "Patrick Thaddeus Jackson’s *The Conduct of Inquiry in International Relations* (2011) offers a more detailed map of these positions ({{positivism-interpretivism}}).",
       "Max Weber tried to join the two: he defined sociology as a science that seeks to understand social action interpretively and thereby to explain its course and effects causally. Whether such “explanatory understanding” is possible is one of the questions Hollis and Smith left open."
@@ -1014,7 +1014,7 @@ ICA.addUnit({
         ["Extreme","cases with unusually high or low values","explore a factor"],
         ["Deviant","cases the model predicts badly","find missing factors"],
         ["Influential","cases that drive the large-N result","check whether they are coded correctly"],
-        ["Most-similar / most-different","pairs matched or contrasted on background factors","isolate causes"]
+        ["Most-similar and most-different","pairs matched or contrasted on background factors","isolate causes"]
       ]},
       "Eckstein’s (1975) **crucial cases** come in two forms: most-likely (failure is damaging) and least-likely (success is impressive).",
       "Write the justification into the proposal: name the universe of cases, the selection technique, and what the case lets you learn. State practical reasons (language, access, time) openly.",
@@ -1152,7 +1152,7 @@ ICA.addUnit({
      builder:[
       "Jennifer Milliken (1999) summarized discourse analysis in IR: discourses are systems of meaning; they are productive (they make some actions possible); and they are contested and changing. Roxanne Lynn Doty (1993) offered three tools: **predication** (qualities attached to subjects), **presupposition** (what is taken for granted) and **subject positioning** (how subjects are placed relative to each other). Lene Hansen (*Security as Practice*, 2006) stressed **intertextuality** and the construction of Self and Other.",
       "Content analysis, in Klaus Krippendorff’s definition, makes replicable and valid inferences from texts to their contexts. It needs a defined set of texts, a unit, a **codebook**, and a check of **intercoder reliability** (for example Krippendorff’s alpha, which corrects for chance agreement).",
-      "The UN General Debate Corpus (Jankin, Baturo and Dasandi, 2025) holds more than 10,000 speeches from 1946 onwards, for text-as-data work.",
+      "The UN General Debate Corpus (Jankin, Baturo and Dasandi, 2025) holds more than 10,000 speeches from 1946 onward, for text-as-data work.",
       "A small discourse analysis, step by step: choose a question and a defined body of texts (official speeches on one issue, 2010–2020, say); read for how subjects are described, what is assumed and how subjects are related; note links to other texts; look for change over time and for counter-discourses; present the analysis with plenty of quotation, so readers can judge your reading."
      ],
      pro:[
@@ -1180,7 +1180,7 @@ ICA.addUnit({
      builder:[
       {list:[
         "**Foreign Relations of the United States** (FRUS): published since 1861 by the State Department’s Office of the Historian, with a legal target of publication 30 years after the events; volumes are online.",
-        "**JACAR** (Japan Center for Asian Historical Records): opened on 30 November 2001 under the National Archives of Japan; digitized records from the National Archives, the Foreign Ministry’s Diplomatic Archives and the Defence Ministry’s National Institute for Defense Studies, from the early Meiji period to the end of the Second World War, with postwar records (currently up to 1972) added since 2017.",
+        "**JACAR** (Japan Center for Asian Historical Records): opened on 30 November 2001 under the National Archives of Japan; digitized records from the National Archives, the Foreign Ministry’s Diplomatic Archives and the Defense Ministry’s National Institute for Defense Studies, from the early Meiji period to the end of the Second World War, with postwar records (currently up to 1972) added since 2017.",
         "**National archives** in many countries open records after periods such as 20 or 30 years, with exemptions; **freedom of information** laws let researchers request specific records in some countries."
       ]},
       "Marc Trachtenberg’s *The Craft of International History* (2006) shows how to use documents to answer IR questions. **Multi-archival research**, comparing several governments’ records of the same events, guards against seeing events through one government’s eyes.",
@@ -1211,7 +1211,7 @@ ICA.addUnit({
      builder:[
       {list:[
         "**Sampling**: purposive and snowball, aiming to cover every side and level, not only the most willing (Tansey, 2007).",
-        "**Access**: introductions, a short clear request, flexibility on time and place, gatekeepers.",
+        "**Access**: it usually comes through introductions, a short clear request, flexibility on time and place, and help from gatekeepers.",
         "**Preparation**: know the public record first; elites notice and respect it.",
         "**Attribution**: on the record; not for attribution (a description such as “a senior official”); background only; or under the **Chatham House Rule**, which reads: “When a meeting, or part thereof, is held under the Chatham House Rule, participants are free to use the information received, but neither the identity nor the affiliation of the speaker(s), nor that of any other participant, may be revealed.”"
       ]},
@@ -1296,7 +1296,7 @@ ICA.addUnit({
       {"list": ["**UCDP** gives conflict-years, a dyadic version (a government against each armed group), and a georeferenced event dataset with dates and coordinates.", "**Correlates of War** includes a list of which entities count as states since 1816, wars and their participants, militarized interstate disputes (threats and uses of force short of war) and formal alliances.", "**SIPRI** gives military spending by country and year in local currency, in US dollars and as shares of GDP and of government spending."]}
      ],
      pro:[
-      "**CINC** (Composite Index of National Capability) averages each state’s share of the system total on the six NMC indicators. It measures material capability, not influence, and weights a tonne of steel the same way across two centuries; scholars debate whether it still captures power in a service and technology economy.",
+      "**CINC** (Composite Index of National Capability) averages each state’s share of the system total on the six NMC indicators. It measures material capability, not influence, and weights a metric ton of steel the same way across two centuries; scholars debate whether it still captures power in a service and technology economy.",
       "SIPRI’s **trend-indicator value** (TIV) measures the volume of military resources transferred, based on the known unit production costs of a core set of weapons; it is not the financial value of deals. SIPRI publishes separate estimates of the financial value of the arms trade.",
       "UCDP publishes best, low and high estimates of deaths and revises earlier years. Its Georeferenced Event Dataset allows sub-national analysis. COW’s data are hosted by a network of scholars; hosting arrangements changed in 2026, so check each dataset’s page for its current host and version.",
       "The IR primer explains how these counts show conflict trends ({{war-and-conflict}}); the data track explains how to judge any dataset ({{judging-datasets}}).",
@@ -1356,17 +1356,17 @@ ICA.addUnit({
      builder:[
       "Reading a coefficient: “On average, in these data, a one-unit difference in X is associated with a [coefficient]-unit difference in Y, holding the controls constant.” Then ask:",
       {list:[
-        "**Confounding / omitted-variable bias**: is there an unmeasured factor behind both?",
+        "**Confounding (omitted-variable bias)**: is there an unmeasured factor behind both?",
         "**Reverse causality**: could Y cause X? Keshk, Reuveny and Pollins (2010) argued that conflict reduces trade more than trade reduces conflict; Hegre, Oneal and Russett (2010) found that trade does promote peace.",
         "**Selection**: are the “treated” cases different to begin with, or did the way cases got into the data depend on the outcome?",
         "**Size and significance**: is the effect large enough to matter? ({{statistical-significance-basics}})"
       ]},
       "The simple-regression mechanics are in the data track ({{linear-regression}}).",
-      "Reading a regression table: rows are variables; the numbers are coefficients, usually with standard errors in brackets; stars mark significance levels; the bottom rows give the number of observations and measures of fit. Check the outcome and its units first, then the sign, size and uncertainty of the coefficient you care about, then which controls are included and why.",
+      "Reading a regression table: rows are variables; the numbers are coefficients, usually with standard errors in parentheses; stars mark significance levels; the bottom rows give the number of observations and measures of fit. Check the outcome and its units first, then the sign, size and uncertainty of the coefficient you care about, then which controls are included and why.",
       "For yes-or-no outcomes (a dispute or no dispute), IR studies often use logistic or probit models. Their coefficients are not percentage-point changes, so look for the predicted probabilities the authors report."
      ],
      pro:[
-      "Designs that get closer to causal effects: **natural experiments**; **difference-in-differences** (comparing changes in affected and unaffected groups, assuming parallel trends); **instrumental variables** (a factor that shifts X, is as good as random and has no other path to Y, assumptions that are often hard to defend in IR); **regression discontinuity**; and **matching**. Each trades assumptions for credibility; read the assumptions section first.",
+      "Several designs get closer to causal effects: **natural experiments**; **difference-in-differences** (comparing changes in affected and unaffected groups, assuming parallel trends); **instrumental variables** (a factor that shifts X, is as good as random and has no other path to Y, assumptions that are often hard to defend in IR); **regression discontinuity**; and **matching**. Each trades assumptions for credibility; read the assumptions section first.",
       "Country-year and dyad-year data are not independent observations: the same country appears every year, and neighboring countries influence each other. Studies adjust standard errors (for example by clustering) and sometimes model time and space explicitly.",
       "Evan Lieberman’s **nested analysis** (2005) links large-N and case work: after a robust large-N result, study on-the-line cases to test the mechanism; after a weak one, study off-the-line cases to build a better model.",
       "Gartzke (2007) argued that economic development and shared interests account for much of the democratic peace, an example of a confounding argument that reshaped a debate.",
@@ -1389,7 +1389,7 @@ ICA.addUnit({
       "Most programs give a template and a word limit, and your supervisor helps you shape the question and the design. Check your own regulations early."
      ],
      builder:[
-      "IR literature reviews are usually organised by **debates and schools** (realist, institutionalist and constructivist accounts of a puzzle), ending in a gap that is empirical, theoretical or methodological. Search core journals (*International Organization*, *International Studies Quarterly*, *European Journal of International Relations*, *Review of International Studies*), regional ones (*International Relations of the Asia-Pacific*, *The Pacific Review*, *Asian Survey*) and gray literature, checking think-tank funding.",
+      "IR literature reviews are usually organized by **debates and schools** (realist, institutionalist and constructivist accounts of a puzzle), ending in a gap that is empirical, theoretical or methodological. Search core journals (*International Organization*, *International Studies Quarterly*, *European Journal of International Relations*, *Review of International Studies*), regional ones (*International Relations of the Asia-Pacific*, *The Pacific Review*, *Asian Survey*) and gray literature, checking think-tank funding.",
       "The general skills are in Research Skills: {{literature-review}}, {{research-proposal}}, {{academic-writing}} and {{graduate-degrees}}.",
       "A proposal in IR usually covers: the puzzle and question; the literature and gap; the framework and what it leads you to expect; the method, cases, period and unit; the sources and how you will reach them (languages, permits, a plan B); ethics and risks; a timeline; and key references.",
       "A common timeline runs from proposal and approvals, through collecting evidence, to analysis, then writing and revision. Analysis chapters are often drafted first, while the material is fresh."
@@ -1427,8 +1427,8 @@ ICA.addUnit({
         "**Consent** that fits the setting: oral consent without names written down can be safer than a signed form where records could endanger people (see Elisabeth Jean Wood, 2006, on consent, anonymity and confidentiality in her fieldwork during El Salvador’s civil war).",
         "**Data security**: codes instead of names, keys stored separately, encrypted devices, awareness of where cloud data are held ({{anonymisation}}, {{research-data-protection}}).",
         "**Local rules**: some countries require research permits, specific visas or local ethics approval.",
-        "**Safety**: risk assessment, check-ins, travel advice; your institution’s duty of care.",
-        "**Assistants and interpreters**: fair pay, safety planning, credit."
+        "**Safety**: plan a risk assessment, regular check-ins and up-to-date travel advice, and know your institution’s duty of care.",
+        "**Assistants and interpreters**: they need fair pay, safety planning and credit for their work."
       ]},
       "The American Political Science Association approved *Principles and Guidance for Human Subjects Research* in April 2020.",
       "A simple risk assessment lists each risk, who it affects, how likely and how serious it is, what reduces it, and who is responsible. Include:",

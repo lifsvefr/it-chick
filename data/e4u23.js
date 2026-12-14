@@ -501,7 +501,7 @@ ICA.addUnit({
         "**Mid-1997**: speculative attacks on the baht. Thailand’s reserves ran low, and on 2 July it let the baht float. It fell sharply.",
         "**Contagion**: investors pulled money out of economies with similar weaknesses. These were Indonesia, Malaysia, the Philippines and Korea (see [[financial-contagion]] and [[sudden-stop]]). By early October the rupiah had lost about 30% of its value.",
         "**Rescues**: IMF-supported packages for Thailand (approved 20 August 1997; about 17.2 billion dollars in all) and Indonesia (5 November 1997). Korea’s followed on 4 December 1997: about 58 billion dollars in all, about 21 billion of it from the IMF.",
-        "**Balance sheets**: as currencies fell, dollar debts swelled in local currency; firms and banks failed. In 1998 Indonesia’s GDP fell by about 14% and Korea’s by about 7%, by the IMF’s figures.",
+        "**Balance sheets**: as currencies fell, dollar debts swelled in local currency; firms and banks failed. In 1998 Indonesia’s GDP fell by about 13–14% and Korea’s by about 5–7%. The IMF’s early estimates were at the higher end; later revised data are lower.",
         "**Adjustment**: imports collapsed and current accounts swung into surplus within a year. Afterwards, the region built large reserves and the Chiang Mai swap network (Unit 13)."
       ]},
       "The debate is still alive. The IMF later judged that its programs’ first fiscal targets had been “too tight”. In November 1997 sixteen Indonesian banks were closed with no clear guarantee for depositors. The IMF accepted that this uncertainty helped speed up bank runs. Joseph Stiglitz (*Globalization and Its Discontents*, 2002) argued that high interest rates and austerity deepened the slump. Steven Radelet and Jeffrey Sachs (1998) called it a financial panic that better crisis management could have stopped. Others stressed **moral hazard** (see [[moral-hazard]]): lenders and borrowers had expected to be rescued. Defenders of the IMF argued that high interest rates were needed to stop currencies falling further. Malaysia’s capital controls of September 1998 remain a test case for both sides (Unit 16).",
@@ -1138,8 +1138,8 @@ ICA.addUnit({
       {table:[
         ["Country","IMF-supported package","1998 output"],
         ["Thailand","Approved 20 August 1997; total about 17.2 billion dollars","Sharp fall"],
-        ["Indonesia","Stand-by arrangement signed 5 November 1997","About −14%"],
-        ["Korea","Approved 4 December 1997; total about 58 billion dollars","About −7%"]
+        ["Indonesia","Stand-by arrangement signed 5 November 1997","About −13% to −14%"],
+        ["Korea","Approved 4 December 1997; total about 58 billion dollars","About −5% to −7% (estimates differ)"]
       ]},
       "As currencies fell, dollar debts ballooned in local currency, firms and banks failed, and imports collapsed, so current accounts swung into surplus. The rupiah had lost about 30% of its value by early October 1997."
      ],

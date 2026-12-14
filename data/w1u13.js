@@ -234,7 +234,7 @@ ICA.addUnit({
       "Now plan a whole story in the lab, one line per step. You will not write the story yet. The outline tool shows each step as one paragraph, so you can move them around.",
       {lab:"write", tool:"outline", task:"w1u13-l2-s2", words:[80,200], textLabel:"Your brief", t:"Your turn 2: a five-step plot",
        prompt:"Write a five-step plot outline for a short story, with one short paragraph for each step: the want, a first try, things get worse, the turning point, the change. Join the steps with “but” and “so.”",
-       text:"**A five-step plot.**\n\nUse one of the characters from Your turn 1 (Selin, Mr. Lungu or Pita), or your own.\n\nWrite five short paragraphs, one for each step:\n\n1. **Want:** say who wants what, and what the stakes are.\n2. **First try:** say what the character does, **but** what goes wrong.\n3. **Worse:** say what they try next (**so**), **but** how it gets harder.\n4. **Turning point:** say what choice they make that can’t be undone, or what they learn.\n5. **Change:** say what is different at the end.\n\nOne to three sentences per step is enough.",
+       text:"**A five-step plot.**\n\nUse one of the characters from Your turn 1 (Selin, Mr. Lungu or Pita), or your own.\n\nWrite five short paragraphs, one for each step:\n\n1. **Want:** say who wants what, and what the stakes are.\n2. **First try:** say what the character does, and what goes wrong (**but**…).\n3. **Worse:** say what they try next (**so**…), and how it gets harder (**but**…).\n4. **Turning point:** say what choice they make that can’t be undone, or what they learn.\n5. **Change:** say what is different at the end.\n\nOne to three sentences per step is enough.",
        rubric:["The want and the stakes are clear in step 1","Each step is caused by the step before it (“but” or “so”), not joined by “and then”","There is an outside obstacle and an inside one","The turning point is a choice the character makes, or something they learn","The last step shows a change"]},
       "A model is at the start of the next part."
     ]},
@@ -754,13 +754,13 @@ ICA.addUnit({
   cpBank:[
     {id:"w1u13-cp01", lesson:"w1u13-l1", level:2, q:"Which want gives a story the clearest thing for a reader to follow?", options:[
       {t:"Ines wants her neighbor to teach her his card game.", ok:true, why:"This want is specific and visible: the reader can watch her get closer or further away. It can carry the deeper wish to belong."},
-      {t:"Ines wants to feel at home.", why:"A real wish, but too wide to see scene by scene."},
+      {t:"Ines wants to feel at home.", why:"It is a real wish, but it is too wide to see scene by scene."},
       {t:"Ines wants many different things from her new life abroad.", why:"Many wants give the reader nothing single to follow."},
       {t:"Ines wants to become a better and more patient person.", why:"It is too vague to show on the page."}]},
     {id:"w1u13-cp02", lesson:"w1u13-l1", level:3, q:"Dong-hyun’s draft says: “Mrs. Kim was a stingy woman.” Which revision shows this best?", options:[
       {t:"“Mrs. Kim was a very, very stingy woman, the stingiest on the street.”", why:"A stronger label is still a label."},
       {t:"“Everyone agreed that Mrs. Kim was stingy.”", why:"Other people’s opinion, stated, is still telling."},
-      {t:"“Mrs. Kim believed that saving every coin was the most important thing.”", why:"A belief, stated. It doesn’t show her doing anything."},
+      {t:"“Mrs. Kim believed that saving every coin was the most important thing.”", why:"It only states a belief. It doesn’t show her doing anything."},
       {t:"“Mrs. Kim used each tea bag for three days.”", ok:true, why:"An action the reader can see. They work out the quality themselves."}]},
     {id:"w1u13-cp03", lesson:"w1u13-l2", level:2, q:"Which outline is joined by causes, not by “and then”?", options:[
       {t:"Lina lost her job, and then it was spring, and then she visited her aunt by the sea, and then she came home.", why:"Events in a list. Nothing causes the next one."},
@@ -789,7 +789,7 @@ ICA.addUnit({
       {t:"“I’m staying” said Abebe.", why:"A comma is needed before the tag, inside the closing mark."}]},
     {id:"w1u13-cp08", lesson:"w1u13-l4", level:3, q:"A father and daughter argue about her moving abroad. Which line uses subtext best?", options:[
       {t:"“I’m upset because you’re moving far away from me.”", why:"The feeling is named directly. Nothing is left underneath."},
-      {t:"“As you know, you are moving abroad next month.”", why:"An “as you know” line."},
+      {t:"“As you know, you are moving abroad next month.”", why:"It is an “as you know” line."},
       {t:"“They have winter there, you know. Real winter. Take my coat.”", ok:true, why:"He talks about the weather and a coat. Underneath, he worries, and he lets her go."},
       {t:"“I have decided that I am not happy about your decision,” he said angrily.", why:"It is stiff, direct, and the adverb does the work the line should do."}]},
     {id:"w1u13-cp09", lesson:"w1u13-l4", level:1, q:"What is an action beat?", options:[
@@ -799,9 +799,9 @@ ICA.addUnit({
       {t:"A short fight scene in the middle of a story", why:"A beat can be any small action, not a fight."}]},
     {id:"w1u13-cp10", lesson:"w1u13-l5", level:2, q:"Which is the best place to start a 300-word story about a woman who misses a job interview?", options:[
       {t:"The night before, as she irons her shirt and sets two alarms", why:"It is too early for 300 words; one detail can suggest it later."},
-      {t:"Her childhood dream of working for this company one day", why:"Background. There is no room for it at the start."},
+      {t:"Her childhood dream of working for this company one day", why:"It is background, and there is no room for it at the start."},
       {t:"Outside the office door, three minutes late, about to knock", ok:true, why:"This is close to the turn. Her choice (knock or leave) is right there."},
-      {t:"The history of the company and the job she has applied for", why:"Not her story, and not the moment that matters."}]},
+      {t:"The history of the company and the job she has applied for", why:"It is not her story, and not the moment that matters."}]},
     {id:"w1u13-cp11", lesson:"w1u13-l5", level:3, q:"A story ends: “And then she woke up. It had all been a dream.” What is the main problem?", options:[
       {t:"The ending is too short to give the reader time to feel anything", why:"Short endings can be strong. Length is not the problem."},
       {t:"It cancels the story, and there were no clues", ok:true, why:"It erases everything the reader cared about, so it feels like a trick. A fair ending grows out of the story."},
@@ -900,8 +900,8 @@ ICA.addUnit({
     {id:"w1u13-q02", lesson:"w1u13-l1", level:2, q:"Which sentence shows a character instead of labeling her?", options:[
       {t:"Siti was a very brave girl.", why:"A label: it tells the reader what to think."},
       {t:"Everyone in Siti’s village, even the old fishermen, said she was the bravest girl they knew.", why:"It is still a label, reported by others."},
-      {t:"Siti held out her hand to the barking dog until it stopped and sniffed her fingers.", ok:true, why:"An action. The reader sees the courage."},
-      {t:"Siti thought that courage was important.", why:"A belief, stated, not shown."}]},
+      {t:"Siti held out her hand to the barking dog until it stopped and sniffed her fingers.", ok:true, why:"It is an action, so the reader sees the courage."},
+      {t:"Siti thought that courage was important.", why:"It states a belief instead of showing it."}]},
     {id:"w1u13-q03", lesson:"w1u13-l1", level:2, q:"Of the five ways to show a character, which usually shows the most?", options:[
       {t:"Appearance", why:"Appearance helps readers picture someone, but shows little about who they are."},
       {t:"What other people say about them", why:"It is useful, but less powerful than what the character does under pressure."},
@@ -914,13 +914,13 @@ ICA.addUnit({
       {t:"Give her more lines of advice", why:"More of the same role keeps her a type."}]},
     {id:"w1u13-q05", lesson:"w1u13-l1", level:1, q:"What is a round character?", options:[
       {t:"A character who appears in every scene", why:"Being round is about depth, not how often they appear."},
-      {t:"A character with more than one side, who can surprise the reader believably", ok:true, why:"E. M. Forster’s term for complex characters."},
+      {t:"A character with more than one side, who can surprise the reader believably", ok:true, why:"This is E. M. Forster’s term for complex characters."},
       {t:"A minor character with one job", why:"That is a flat character."},
       {t:"A character whose face, clothes and voice are described in close physical detail on the page", why:"Physical detail doesn’t make a character round."}]},
     {id:"w1u13-q06", lesson:"w1u13-l1", level:2, q:"Which detail gives a strict school principal a contradiction?", options:[
-      {t:"She makes every student stand up straight and silent whenever she walks into a classroom.", why:"More strictness, not a contradiction."},
+      {t:"She makes every student stand up straight and silent whenever she walks into a classroom.", why:"It adds more strictness, not a contradiction."},
       {t:"She wears a dark suit every day.", why:"Appearance that fits strictness."},
-      {t:"She cries every year at the graduation she calls a waste of time.", ok:true, why:"A softer side that pulls against the strictness."},
+      {t:"She cries every year at the graduation she calls a waste of time.", ok:true, why:"It adds a softer side that pulls against the strictness."},
       {t:"She checks the uniforms every morning.", why:"It shows more of the same quality."}]},
     {id:"w1u13-q07", lesson:"w1u13-l1", level:3, q:"Olu wants to use his real uncle, with a new name, as the comic villain of a story he will post online. What is the best advice?", options:[
       {t:"It is fine, because fiction can’t hurt anyone", why:"Fiction can hurt real people, especially if they are recognizable."},
@@ -935,7 +935,7 @@ ICA.addUnit({
     {id:"w1u13-q09", lesson:"w1u13-l2", level:2, q:"Kemal wants to apologize to his brother, but he believes apologizing makes a man look weak. What kind of obstacle is the belief?", options:[
       {t:"An outside obstacle, because it comes from his society", why:"The belief is in Kemal’s own mind."},
       {t:"Stakes", why:"Stakes are what he loses if he fails."},
-      {t:"An inside obstacle: inner conflict", ok:true, why:"A belief that holds him back from inside."},
+      {t:"An inside obstacle: inner conflict", ok:true, why:"It is a belief that holds him back from inside."},
       {t:"A turning point", why:"A turning point is a moment of choice, not a belief."}]},
     {id:"w1u13-q10", lesson:"w1u13-l2", level:2, q:"What does a time limit add to a story?", options:[
       {t:"It makes every delay count, so pressure rises", ok:true, why:"A clock turns each obstacle into a real threat."},
@@ -955,13 +955,13 @@ ICA.addUnit({
     {id:"w1u13-q13", lesson:"w1u13-l2", level:2, q:"What does the frame do in a frame story?", options:[
       {t:"It gives the inner stories a reason to be told", ok:true, why:"Shahrazad tells stories to stay alive, so every story matters."},
       {t:"It summarizes the moral of each story after it ends", why:"Some frames comment, but that is not their main job."},
-      {t:"It lists the characters", why:"Not its job."},
+      {t:"It lists the characters", why:"That is not the job of this part."},
       {t:"It replaces the inner stories", why:"The inner stories are the main content."}]},
     {id:"w1u13-q14", lesson:"w1u13-l2", level:2, q:"Which ending is a quiet turn rather than a victory?", options:[
-      {t:"The team wins the final in the last second, and the whole town comes out to celebrate.", why:"A victory that closes the question."},
+      {t:"The team wins the final in the last second, and the whole town comes out to celebrate.", why:"It is a victory that closes the question."},
       {t:"The detective catches the thief.", why:"It is a victory that closes the question."},
       {t:"The two old friends part at the station, each knowing they will not write.", ok:true, why:"Nothing is won; their understanding changes."},
-      {t:"The hero defeats the dragon.", why:"A victory that closes the question."}]},
+      {t:"The hero defeats the dragon.", why:"It is a victory that closes the question."}]},
     {id:"w1u13-q15", lesson:"w1u13-l3", level:1, q:"What does a close-third-person narrator know?", options:[
       {t:"The thoughts of every character", why:"That is an omniscient narrator."},
       {t:"Only facts, never thoughts", why:"Close third includes one character’s thoughts."},
@@ -975,7 +975,7 @@ ICA.addUnit({
     {id:"w1u13-q17", lesson:"w1u13-l3", level:2, q:"Where is the safest place to change point of view between two characters?", options:[
       {t:"In the middle of a sentence", why:"This confuses readers."},
       {t:"Halfway through a scene, whenever it is useful", why:"That is head-hopping in first or close third person."},
-      {t:"In the last line of the story", why:"A sudden new head at the end usually confuses."},
+      {t:"In the last line of the story", why:"A sudden new head at the end usually confuses readers."},
       {t:"At a clear break: a new section, chapter or blank line", ok:true, why:"Readers always know whose head they are in."}]},
     {id:"w1u13-q18", lesson:"w1u13-l3", level:3, q:"A first-person narrator says, “I’m not worried about the exam at all,” and then describes rewriting her notes four times at 2 a.m. What should the reader conclude?", options:[
       {t:"The writer made a mistake", why:"The gap is deliberate."},
@@ -1038,10 +1038,10 @@ ICA.addUnit({
       {t:"Put the title at the end", why:"That is not the meaning."},
       {t:"Start with the character’s childhood, so readers understand everything that happens later", why:"That is starting early."}]},
     {id:"w1u13-q30", lesson:"w1u13-l5", level:2, q:"Which last line gives an open ending?", options:[
-      {t:"“They married in June and lived happily for forty years.”", why:"A closed ending."},
+      {t:"“They married in June and lived happily for forty years.”", why:"It is a closed ending."},
       {t:"“It had all been a dream.”", why:"Cancels the story."},
       {t:"“She picked up the phone, and this time she let it ring.”", ok:true, why:"The turn has happened; the answer is left to the reader."},
-      {t:"“And that is why you should always tell the truth.”", why:"A stated moral that closes the story."}]},
+      {t:"“And that is why you should always tell the truth.”", why:"It is a stated moral that closes the story."}]},
     {id:"w1u13-q31", lesson:"w1u13-l5", level:2, q:"What makes a twist ending fair?", options:[
       {t:"It is as surprising as possible, with no clues", why:"No clues make it feel like a trick."},
       {t:"It comes in the first line", why:"Then it isn’t an ending."},

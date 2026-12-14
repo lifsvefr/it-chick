@@ -211,7 +211,7 @@ ICA.addUnit({
         ["October 2025","In her first policy speech, Prime Minister Takaichi Sanae pledges to reach 2% in fiscal 2025, two years early"],
         ["Late 2025","A supplementary budget adds about 1.1 trillion yen; the total, about 11 trillion yen, is what the government counts as the 2% level"],
         ["FY2026 budget","Defense-related expenditures, counting costs for SACO and US force realignment, exceed 9 trillion yen for the first time"],
-        ["2026","The government says it will revise the three documents ahead of schedule, within 2026; an expert panel was due to report in the autumn"]
+        ["2026","The government planned to revise the three documents ahead of schedule, within 2026. In mid-December drafts were ready, and cabinet approval was expected by the end of the year"]
       ]},
       {warn:"A revision announced is not a revision adopted. Before you write about “the new strategy”, check the Cabinet Secretariat and Ministry of Defense websites for what has actually been adopted. Then give the date of the version you quote."},
       "Two points of method. First, “2% of GDP” in Japan includes related items that some other countries count differently, so compare with care. Second, SIPRI and NATO use their own definitions; say whose figure you use.",

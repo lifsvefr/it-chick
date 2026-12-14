@@ -1197,7 +1197,7 @@ ICA.addUnit({
       {table:[
         ["Device","Tool","What it offers"],
         ["Android","**Digital Wellbeing** (often listed as **Digital Wellbeing & parental controls**)","Screen time, times opened and notifications per app; **App timers**; **Bedtime mode** (can turn the screen gray and silence the phone); **Focus mode** to pause chosen apps. Steps vary by phone maker."],
-        ["iPhone, iPad and Mac","**Screen Time** (iPhone: **Settings → Screen Time**; Mac: **System Settings → Screen Time**)","Weekly reports, limits for apps, scheduled time away from the screen, and apps that are always allowed. Names vary by version: many versions call the limits **App Limits** and the quiet time **Downtime**. iOS 27 added **Screen Time Schedules** and **Time Allowances** for children’s accounts."],
+        ["iPhone, iPad and Mac","**Screen Time** (iPhone: **Settings → Screen Time**; Mac: **System Settings → Screen Time**)","Weekly reports, limits for apps, scheduled time away from the screen, and apps that are always allowed. Names vary by version: many versions call the limits **App Limits** and the quiet time **Downtime**. iOS 27 added app schedules and **Time Allowances** for children’s accounts."],
         ["Windows 10 and 11","**Focus** or **Focus assist**, and **Do not disturb**; **Microsoft Family Safety** for families","Quiet times that silence notifications. Family Safety (at account.microsoft.com/family) sets screen-time limits for family members."],
         ["ChromeOS","**Focus** (select the time at the bottom right, then **Focus**); **Google Family Link** for children","A focus timer with Do Not Disturb. Family Link manages children’s accounts."]
       ]},
@@ -1963,7 +1963,7 @@ ICA.addUnit({
       {table:[
         ["Device","Where","Highlights"],
         ["Android","Settings → Digital Wellbeing (often “Digital Wellbeing & parental controls”)","Usage overview (screen time, times opened, notifications), App timers that reset at midnight, Bedtime mode (grayscale, silence), Focus mode with schedules and breaks"],
-        ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (many versions call them App Limits and Downtime; iOS 27 added Screen Time Schedules and Time Allowances for children’s accounts)"],
+        ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (many versions call them App Limits and Downtime; iOS 27 added app schedules and Time Allowances for children’s accounts)"],
         ["Mac","System Settings → Screen Time","App & Website Activity, limits, schedules"],
         ["Windows 11","Settings → System → Focus; Notifications","Focus timer that silences notifications; Family Safety at account.microsoft.com/family"],
         ["ChromeOS","Select the time → Focus","Timer plus Do Not Disturb; Family Link for child accounts"]

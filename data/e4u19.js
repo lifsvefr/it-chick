@@ -1063,7 +1063,7 @@ ICA.addUnit({
     builder:[
      "**Origins.** US Secretary of State James Baker called the United States a “third neighbor” in an August 1990 address; Mongolian elites adopted the idea. A Foreign Policy Concept adopted in June 1994 set out a “multi-pillared” policy.",
      "**Nuclear-weapon-free status.** Declared in 1992; the UN General Assembly “welcomes the declaration” in resolution 53/77 D (1998); put into national law in February 2000.",
-     "**Koreas.** Mongolia was the third state to recognize the DPRK and keeps relations with both Koreas.",
+     "**Koreas.** Mongolia was the second state, after the Soviet Union, to recognize the DPRK (October 1948) and keeps relations with both Koreas.",
      "**UN.** A member since 27 October 1961, it contributes to UN peacekeeping."
     ],
     pro:[

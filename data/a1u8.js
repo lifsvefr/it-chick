@@ -17,35 +17,35 @@ ICA.addUnit({
   checkpoint:["a1u8-q04","a1u8-q11","a1u8-q16","a1u8-q22","a1u8-q27","a1u8-q28","a1u8-q34","a1u8-q40","a1u8-q46","a1u8-q52","a1u8-q58","a1u8-q63"],
   cpBank:[
    {id:"a1u8-cp01", lesson:"a1u8-l1", level:2, q:"Which purpose sentence is ready to plan from?", options:[
-     {t:"“To talk about the garden.”", why:"No listeners and no result."},
-     {t:"“After my talk, everyone will understand gardens and the budget and the schedule.”", why:"Three topics joined by “and”."},
+     {t:"“To talk about the garden.”", why:"It has no listeners and no result."},
+     {t:"“After my talk, everyone will understand gardens and the budget and the schedule.”", why:"It has three topics joined by “and”."},
      {t:"“To inform the volunteers why they must come every week.”", why:"“Why they must” is persuasive, so the verb doesn’t match."},
-     {t:"“After my talk, the new volunteers will know how to water the seedlings without drowning them.”", ok:true, why:"One audience, one result, one topic."}]},
+     {t:"“After my talk, the new volunteers will know how to water the seedlings without drowning them.”", ok:true, why:"It has one audience, one result and one topic."}]},
    {id:"a1u8-cp02", lesson:"a1u8-l2", level:2, q:"You will explain a new booking system to clinic receptionists who are worried it will slow them down. What should your opening do?", options:[
      {t:"List every feature of the system", why:"Worried listeners need their concern answered first."},
      {t:"Answer the worry first: show how long one booking takes", ok:true, why:"Psychographic analysis points to the worry."},
      {t:"Tell a joke about computers", why:"It may seem to dismiss their concern."},
-     {t:"Say that the decision has already been made and cannot be changed by anyone in the room", why:"That raises resistance."}]},
+     {t:"Say that the decision is final", why:"That raises resistance."}]},
    {id:"a1u8-cp03", lesson:"a1u8-l3", level:2, q:"Sakura has 3 minutes to speak at a gardening club. Which topic fits the time best?", options:[
      {t:"Three ways to keep balcony tomatoes alive in a hot summer", ok:true, why:"Narrow, useful and the right size for two or three points."},
      {t:"The history of gardening", why:"It is far too broad."},
-     {t:"Everything about soil, water, light and pests, for every kind of plant", why:"Four big topics in 3 minutes."},
-     {t:"Gardening", why:"Only a broad topic."}]},
+     {t:"Everything about soil, water, light and pests, for every kind of plant", why:"That is four big topics in 3 minutes."},
+     {t:"Gardening", why:"It is only a broad topic."}]},
    {id:"a1u8-cp04", lesson:"a1u8-l4", level:2, q:"Which set of main points is separate, balanced and parallel?", options:[
-     {t:"“Walking.” “You should also try to sleep a bit more if you can.” “Stress.”", why:"Mixed forms, and two are only labels."},
+     {t:"“Walking.” “You should sleep more.” “Stress.”", why:"The forms are mixed, and two are only labels."},
      {t:"“Walk more.” “Walking is good.” “Go for walks.”", why:"All three say the same thing."},
-     {t:"“Walk more.” “Sleep more.” “Worry less.”", ok:true, why:"Three different points with the same form and similar weight."},
+     {t:"“Walk more.” “Sleep more.” “Worry less.”", ok:true, why:"It gives three different points with the same form and similar weight."},
      {t:"“Walk more.” “Sleep more.” “My shoes are blue.”", why:"The third point is tiny and off-topic."}]},
    {id:"a1u8-cp05", lesson:"a1u8-l5", level:2, q:"A manager asks in a meeting, “Should we keep working from home on Fridays?” Which answer follows PREP?", options:[
-     {t:"“There are lots of things to think about, and everyone is different, and it depends on the week…”", why:"No point first, and no example."},
-     {t:"“Last Friday I finished the whole report.”", why:"An example only."},
-     {t:"“Yes.”", why:"Only the point."},
-     {t:"“Yes. Fridays at home are our quietest working time. Last Friday I finished the whole report. So let’s keep them.”", ok:true, why:"Point, reason, example, point."}]},
+     {t:"“There are lots of things to think about, and everyone is different, and it depends on the week…”", why:"It doesn’t start with the point, and it has no example."},
+     {t:"“Last Friday I finished the whole report.”", why:"It is only an example."},
+     {t:"“Yes.”", why:"It gives only the point."},
+     {t:"“Yes. Fridays at home are our quietest working time. Last Friday I finished the whole report. So let’s keep them.”", ok:true, why:"It gives the point, a reason, an example and the point again."}]},
    {id:"a1u8-cp06", lesson:"a1u8-l6", level:2, q:"Which opening fits a talk to new employees about the staff gym?", options:[
-     {t:"“Hello, my name is Marco, and my talk is about the gym.”", why:"The default opening, with no reason to listen."},
+     {t:"“Hello, my name is Marco, and my talk is about the gym.”", why:"This is the default opening, with no reason to listen."},
      {t:"“There’s a free gym two floors below your desk, and most people here have never seen it.”", ok:true, why:"A surprising fact about their own workplace that leads straight in."},
      {t:"“Sorry, I didn’t have much time to prepare this, so it may be a bit short.”", why:"An apology lowers expectations."},
-     {t:"“The dictionary defines a gym as a place for physical exercise.”", why:"A definition everyone already knows."}]},
+     {t:"“The dictionary defines a gym as a place for physical exercise.”", why:"It is a definition everyone already knows."}]},
    {id:"a1u8-cp07", lesson:"a1u8-l7", level:2, q:"Which sentence is a transition between two main points?", options:[
      {t:"“I’ll cover how to sign up, what it costs, and when it starts.”", why:"That is a preview."},
      {t:"“The course costs forty dollars per person, including all the materials and a certificate.”", why:"That is content."},
@@ -53,24 +53,24 @@ ICA.addUnit({
      {t:"“Thank you.”", why:"That is an ending."}]},
    {id:"a1u8-cp08", lesson:"a1u8-l8", level:2, q:"Which closing for a talk about a book swap is complete?", options:[
      {t:"“So: bring a book, take a book, and meet your neighbors. See you at the library on Saturday at ten.”", ok:true, why:"A short summary of the three points and a call to action."},
-     {t:"“That’s it, I think.”", why:"No signal, summary or clincher."},
-     {t:"“In conclusion, books are good. Oh, and the library might close early on Saturday.”", why:"New information after the signal."},
-     {t:"“Sorry it was a bit long. Any questions?”", why:"An apology and no clincher."}]},
+     {t:"“That’s it, I think.”", why:"It has no signal, summary or clincher."},
+     {t:"“In conclusion, books are good. Oh, and the library might close early on Saturday.”", why:"It adds new information after the signal."},
+     {t:"“Sorry it was a bit long. Any questions?”", why:"It is an apology, and there is no clincher."}]},
    {id:"a1u8-cp09", lesson:"a1u8-l9", level:2, q:"Which is the best spoken version of “The aforementioned facility will be inaccessible to residents for the duration of the renovation works”?", options:[
-     {t:"“The aforementioned facility is closed during works.”", why:"Still a page word, and unclear."},
-     {t:"“Facility inaccessibility is expected for the renovation’s duration.”", why:"Heavy nouns."},
-     {t:"“Residents will find that the facility, which was mentioned above, cannot be accessed for some time.”", why:"Long, and it refers to a page."},
-     {t:"“The gym will be closed while the builders are working.”", ok:true, why:"Everyday words, a clear subject and one idea."}]},
+     {t:"“The aforementioned facility is closed during works.”", why:"It is still a page word, and it is unclear."},
+     {t:"“Facility inaccessibility is expected for the renovation’s duration.”", why:"It uses heavy nouns."},
+     {t:"“Residents will find that the facility, which was mentioned above, cannot be accessed for some time.”", why:"It is long, and it refers to a page."},
+     {t:"“The gym will be closed while the builders are working.”", ok:true, why:"It has everyday words, a clear subject and one idea."}]},
    {id:"a1u8-cp10", lesson:"a1u8-l10", level:2, q:"Which situation suits extemporaneous speaking best?", options:[
-     {t:"Reading a legal statement to the press", why:"Exact words matter: use a script."},
-     {t:"A 5-minute project update at next week’s team meeting", ok:true, why:"Time to plan and practice, with brief notes."},
+     {t:"Reading a legal statement to the press", why:"The exact words matter, so use a script."},
+     {t:"A 5-minute project update at next week’s team meeting", ok:true, why:"There is time to plan and practice, so use brief notes."},
      {t:"Answering a surprise question in a meeting", why:"That is impromptu."},
-     {t:"Reading the same fire safety rules to every group of visitors at the start of a tour", why:"Exact and repeated: use a script."}]},
+     {t:"Reading the fire safety rules to every tour group", why:"The words must be exact and repeated, so use a script."}]},
    {id:"a1u8-cp11", lesson:"a1u8-l11", level:3, q:"Your timed run-through takes 3 minutes 50 seconds. The opening alone takes a minute. What should you change first?", options:[
      {t:"Shorten the opening to about 20 to 30 seconds", ok:true, why:"That alone saves about 30 to 40 seconds and keeps the structure."},
      {t:"Speak faster everywhere", why:"Rushing makes the talk harder to follow."},
      {t:"Cut the closing", why:"The closing is what listeners remember."},
-     {t:"Add a preview to the opening, so the listeners know that the talk will be long", why:"A preview helps, but the opening is already too long."}]},
+     {t:"Add a preview, so listeners know the talk will be long", why:"A preview helps, but the opening is already too long."}]},
    {id:"a1u8-cp12", lesson:"a1u8-l11", level:2, q:"What is the most useful thing to compare in your starting and final recordings?", options:[
      {t:"Whether you sound like a newsreader", why:"Sounding like someone else isn’t the goal."},
      {t:"Only the total length", why:"Length alone says little."},
@@ -98,7 +98,7 @@ ICA.addUnit({
     {h:"Topic, purpose and central idea", body:[
       "A **topic** is what a talk is about: “recycling”, “the office move”, “my grandmother”. A topic doesn’t tell you what to say, so you can’t plan from it yet.",
       "In Unit 1 you met the four [[general-purpose|general purposes]]: to inform, to persuade, to connect and to entertain. The next step is narrower. The [[specific-purpose|specific purpose]] is one sentence for you, the planner. It names the listeners and what they should know, feel or do after the talk. A simple frame:",
-      {key:"After my talk, [these listeners] will [know / feel / do] [one thing]."},
+      {key:"After my talk, [these listeners] will [know, feel or do] [one thing]."},
       "The [[central-idea|central idea]] is different. It is the sentence you actually say to the audience, early in the talk. It gives your main message, and it often previews your points. *Exploring Public Speaking* notes that teachers also call it the main idea statement. The slides unit calls it the [[key-message|main message]] (see {{presentation-planning}}).",
       {table:[["Step","Example"],["Topic","The new green bins"],["General purpose","To inform"],["Specific purpose (for you)","After my talk, my neighbors will know which three kinds of waste go in the green bin."],["Central idea (to say)","“The green bin takes three things: food scraps, garden waste and used paper towels. Let me show you each one.”"]]}
     ]},
@@ -159,7 +159,7 @@ ICA.addUnit({
     {h:"Say it out loud", body:[
       "A purpose sentence on paper is a start. Saying it out loud shows you whether it is clear. If you stumble, the idea is probably not clear yet.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l1-s1", textLabel:"Your card", t:"Your turn 3: purpose and central idea", prompt:"For each of the three situations on the card, say your purpose: “My purpose: after I speak, … will …”. Then say the central idea as you would say it to those listeners, not “My talk is about…”. Keep one topic and one result each. About 60 seconds in total.", seconds:60, text:"**For each situation, say two sentences out loud.**\n\nFirst: “My purpose: after I speak, [listeners] will [know / feel / do] [one thing].”\n\nThen: the central idea, as you would say it to those listeners.\n\n**1.** You have 2 minutes at a neighborhood meeting to explain the new parking rules on your street. (Invent the rules.)\n\n**2.** You have 3 minutes at a friend’s farewell party. You want people to remember one good quality of your friend.\n\n**3.** You have 1 minute at a team meeting to ask for volunteers to help with the office move.", rubric:["Each purpose named the listeners","Each purpose named one thing they should know, feel or do","Each central idea was one sentence I could say to the listeners","No central idea started with “My talk is about…”","Each purpose had one topic, not two joined by “and”"], model:"My purpose: after I speak, my neighbors will know where they can park from next month."},
+      {lab:"speak", task:"a1u8-l1-s1", textLabel:"Your card", t:"Your turn 3: purpose and central idea", prompt:"For each of the three situations on the card, say your purpose: “My purpose: after I speak, … will …”. Then say the central idea as you would say it to those listeners, not “My talk is about…”. Keep one topic and one result each. That is about 60 seconds in total.", seconds:60, text:"**For each situation, say two sentences out loud.**\n\nFirst: “My purpose: after I speak, [listeners] will [know, feel or do] [one thing].”\n\nThen: the central idea, as you would say it to those listeners.\n\n**1.** You have 2 minutes at a neighborhood meeting to explain the new parking rules on your street. (Invent the rules.)\n\n**2.** You have 3 minutes at a friend’s farewell party. You want people to remember one good quality of your friend.\n\n**3.** You have 1 minute at a team meeting to ask for volunteers to help with the office move.", rubric:["Each purpose named the listeners","Each purpose named one thing they should know, feel or do","Each central idea was one sentence I could say to the listeners","No central idea started with “My talk is about…”","Each purpose had one topic, not two joined by “and”"], model:"My purpose: after I speak, my neighbors will know where they can park from next month."},
       "Play it back. Could a stranger repeat each central idea after hearing it once? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -179,28 +179,28 @@ ICA.addUnit({
       {t:"“You can save the price of a coffee every day with one habit: a shopping list.”", ok:true, why:"It states the message itself, in a sentence you can say to listeners."},
       {t:"“Saving money”", why:"That is a topic. It doesn’t say what you want listeners to remember."},
       {t:"“My talk today is going to be about some different ways of saving money at home.”", why:"It announces the topic but never gives the message."},
-      {t:"“Three apps for saving money”", why:"Still a topic: it names the subject, not the point."}]},
+      {t:"“Three apps for saving money”", why:"It is still a topic: it names the subject, not the point."}]},
     {id:"a1u8-l1-x2", after:1, type:"match", q:"Match each central idea to its general purpose.", pairs:[
       ["“The pool now opens at 6 a.m. on weekdays, and the lanes are marked by speed.”","To inform","It gives facts people need."],
       ["“Please vote for the later school start time at Thursday’s meeting.”","To persuade","It asks listeners to act."],
       ["“My father taught me to fish, and he taught me patience too.”","To connect","It shares a personal story to build a bond."],
       ["“My first attempt at baking bread could have been used as a doorstop.”","To entertain","It aims to amuse."]]},
     {id:"a1u8-l1-x3", after:3, type:"sort", q:"Is each purpose sentence ready to plan from, or does it need work?", buckets:["Ready to plan from","Needs work"], items:[
-      {t:"“After my talk, the new interns will know how to book a meeting room.”", b:0, why:"One audience, one result, one topic."},
-      {t:"“To talk about technology.”", b:1, why:"No audience, no result, and far too big."},
-      {t:"“After my talk, my classmates will try one breathing exercise before exams.”", b:0, why:"Clear listeners and a clear action."},
-      {t:"“After my talk, the club will understand the new rules and our history and the budget.”", b:1, why:"Three topics joined by “and”."},
+      {t:"“After my talk, the new interns will know how to book a meeting room.”", b:0, why:"It has one audience, one result and one topic."},
+      {t:"“To talk about technology.”", b:1, why:"It has no audience and no result, and it is far too big."},
+      {t:"“After my talk, my classmates will try one breathing exercise before exams.”", b:0, why:"It has clear listeners and a clear action."},
+      {t:"“After my talk, the club will understand the new rules and our history and the budget.”", b:1, why:"It has three topics joined by “and”."},
       {t:"“To inform my coworkers why they must stop using paper cups.”", b:1, why:"“Why they must” argues for a position, so this is persuasive, not informative."},
-      {t:"“After my toast, the guests will feel proud of the bride’s hard work.”", b:0, why:"A purpose to connect, with one feeling as the result."}]},
+      {t:"“After my toast, the guests will feel proud of the bride’s hard work.”", b:0, why:"It is a purpose to connect, with one feeling as the result."}]},
     {id:"a1u8-l1-x4", after:3, type:"spot", q:"Tap the part of each purpose sentence that breaks one of the five checks.", ask:"breaks a check", parts:[
       "1. “After my talk, ",
-      {t:"my colleagues", flag:false, why:"A clear audience."},
+      {t:"my colleagues", flag:false, why:"This is a clear audience."},
       " will know ",
-      {t:"how to use the new calendar", flag:false, why:"One clear result."},
+      {t:"how to use the new calendar", flag:false, why:"This is one clear result."},
       " ",
-      {t:"and agree to move lunch to 1 p.m.”", flag:true, why:"A second topic, joined by “and”. It also changes the purpose to persuading."},
+      {t:"and agree to move lunch to 1 p.m.”", flag:true, why:"It adds a second topic, joined by “and”. It also changes the purpose to persuading."},
       " 2. “After my talk, ",
-      {t:"the volunteers", flag:false, why:"A clear audience."},
+      {t:"the volunteers", flag:false, why:"This is a clear audience."},
       " will ",
       {t:"know some stuff", flag:true, why:"A vague result: you can’t check whether it happened."},
       " about the food drive.”"]},
@@ -210,7 +210,7 @@ ICA.addUnit({
       {t:"Keep it for yourself as a guide to what goes in and what stays out", ok:true, why:"It is a planning tool, like a note on the mirror."},
       {t:"Write it only after you finish the talk, as a summary of what you said", why:"It comes first, so it can guide your choices."}]},
     {id:"a1u8-l1-x6", after:6, type:"mcq", q:"Ana’s topic is “learning to swim as an adult”. Her purpose is to persuade. Which detail fits her talk best?", options:[
-      {t:"The history of swimming in the Olympic Games, from the first modern Games to today", why:"Interesting, but it doesn’t help anyone decide to start."},
+      {t:"The history of swimming in the Olympic Games, from the first modern Games to today", why:"It is interesting, but it doesn’t help anyone decide to start."},
       {t:"A list of the different strokes and their names", why:"That fits an informative talk better."},
       {t:"A long story about her favorite beach vacation as a child", why:"It might fit a talk to connect, but it doesn’t move listeners to act."},
       {t:"Free beginner classes for adults start at the city pool next month", ok:true, why:"It gives listeners an easy first step, which persuasion needs."}]},
@@ -226,7 +226,7 @@ ICA.addUnit({
       {t:"Because it is a joke, and jokes don’t belong in a work update at all", why:"It isn’t a joke, and humor can sometimes fit an update."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Write one purpose sentence before you speak", how:["Before your next meeting contribution, class presentation, toast or announcement, write: “After I speak, [listeners] will [know / feel / do] [one thing].”","Write the central idea under it: the sentence you will actually say."]},
+     {t:"Write one purpose sentence before you speak", how:["Before your next meeting contribution, class presentation, toast or announcement, write: “After I speak, [listeners] will [know, feel or do] [one thing].”","Write the central idea under it: the sentence you will actually say."]},
      {t:"Listen for central ideas", how:["In a talk, podcast, video or meeting, try to write the speaker’s central idea in one sentence.","Notice how long it took you to find it, and whether the speaker said it clearly."]},
      {t:"Reflect", how:["Could I say my purpose in one breath?","Did my purpose name the listeners and one result?","Did I leave out anything that didn’t serve it?"]}
    ], proof:"A starting recording, one purpose sentence and central idea for a real situation, and one central idea you heard from someone else."},
@@ -266,7 +266,7 @@ ICA.addUnit({
     {h:"An audience card", body:[
       {h:"Your turn 1"},
       "Read the situation. In your notes, answer the three kinds of questions for Lucas’s audience in a few words each. Then write **two changes** Lucas should make to his plan because of these listeners.",
-      {ex:"Lucas is a parent volunteer at a primary school. He has 4 minutes at Tuesday’s parents’ evening to explain the new afternoon pickup system: cars wait on a side street, and children walk out by class, every 5 minutes.\n\nWhat he knows: about 60 parents will come, at 7 p.m., after work. The meeting has four other items. About a third of the families speak a language other than English at home. Some parents are upset, because the old system changed without anyone asking them. Lucas’s first plan: explain the traffic study that led to the change.", label:"Your turn 1: Lucas’s parents’ evening"},
+      {ex:"Lucas is a parent volunteer at an elementary school. He has 4 minutes at Tuesday’s parents’ night to explain the new afternoon pickup system: cars wait on a side street, and children walk out by class, every 5 minutes.\n\nWhat he knows: about 60 parents will come, at 7 p.m., after work. The meeting has four other items. About a third of the families speak a language other than English at home. Some parents are upset, because the old system changed without anyone asking them. Lucas’s first plan: explain the traffic study that led to the change.", label:"Your turn 1: Lucas’s parents’ night"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -308,7 +308,7 @@ ICA.addUnit({
     {h:"Same message, two audiences", body:[
       "Now try the hook’s situation out loud. Keep the same message and change the words, the example and the pace for each audience.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l2-s1", textLabel:"Your card", t:"Your turn 3: one message, two audiences", prompt:"Explain how to use the library’s self-checkout machine twice, about 30 seconds each: first for a class of 10-year-olds, then for adults in an evening English class. For each, use an example that fits them, avoid jargon, and end with one thing to do. About 60 seconds in total.", seconds:60, text:"**The message:** you can borrow books yourself at the self-checkout machine, in three steps. (1) Scan your library card. (2) Put your books on the pad, one at a time. (3) Take your receipt: it shows the return date.\n\n**Version A, about 30 seconds:** a class of 10-year-olds on a school visit.\n\n**Version B, about 30 seconds:** adults in an evening English class (intermediate level), visiting the library for the first time.\n\nFor each version: use an example or comparison that fits the listeners, avoid jargon, and end with one thing they should do.", rubric:["Version A had an example or comparison that fits 10-year-olds","Version B had an example that fits adults new to this library","Neither version used library or tech jargon, like “patron record” or “RFID”","Each version ended with one thing to do","Each version was about 30 seconds"], model:"It’s like the checkout at the supermarket, but for books."},
+      {lab:"speak", task:"a1u8-l2-s1", textLabel:"Your card", t:"Your turn 3: one message, two audiences", prompt:"Explain how to use the library’s self-checkout machine twice, about 30 seconds each: first for a class of 10-year-olds, then for adults in an evening English class. For each, use an example that fits them, avoid jargon, and end with one thing to do. That is about 60 seconds in total.", seconds:60, text:"**The message:** you can borrow books yourself at the self-checkout machine, in three steps. (1) Scan your library card. (2) Put your books on the pad, one at a time. (3) Take your receipt: it shows the return date.\n\n**Version A, about 30 seconds:** a class of 10-year-olds on a school visit.\n\n**Version B, about 30 seconds:** adults in an evening English class (intermediate level), visiting the library for the first time.\n\nFor each version: use an example or comparison that fits the listeners, avoid jargon, and end with one thing they should do.", rubric:["Version A had an example or comparison that fits 10-year-olds","Version B had an example that fits adults new to this library","Neither version used library or tech jargon, like “patron record” or “RFID”","Each version ended with one thing to do","Each version was about 30 seconds"], model:"It’s like the checkout at the supermarket, but for books."},
       "Play it back. Would a 10-year-old and a new adult visitor each feel the talk was for them? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -326,20 +326,20 @@ ICA.addUnit({
    try:[
     {id:"a1u8-l2-x1", after:1, type:"sort", q:"Which kind of audience question is each one?", buckets:["Demographic: who they are","Psychographic: what they think","Situational: the setting"], items:[
       {t:"What age range are they?", b:0, why:"Age describes who the audience is."},
-      {t:"Which languages do they use at work?", b:0, why:"A fact about the people themselves."},
+      {t:"Which languages do they use at work?", b:0, why:"It is a fact about the people themselves."},
       {t:"Do they already agree with the new rule?", b:1, why:"Attitudes and beliefs are psychographic."},
       {t:"What do they already know about the topic?", b:1, why:"Knowledge of the topic is part of what they think."},
       {t:"Is the meeting right after lunch?", b:2, why:"Time of day is part of the setting."},
       {t:"Will it be in person or on a video call?", b:2, why:"The channel is part of the situation."}]},
     {id:"a1u8-l2-x2", after:1, type:"mcq", q:"Which question is most likely to change the first minute of your talk?", options:[
-      {t:"How many chairs does the room have, and are they in rows or around tables?", why:"Useful to know, but it rarely changes what you say first."},
+      {t:"How many chairs does the room have, and are they in rows or around tables?", why:"It is useful to know, but it rarely changes what you say first."},
       {t:"What color are the walls?", why:"It doesn’t affect your message."},
       {t:"How do the listeners feel about the topic right now?", ok:true, why:"A worried, bored or opposed audience needs a different opening from a keen one."},
       {t:"What is the exact average age of the listeners in years?", why:"An exact number adds little; their views matter more."}]},
     {id:"a1u8-l2-x3", after:2, type:"mcq", q:"The organizer tells Omar that most of his listeners are over 70. How should he use this fact?", options:[
       {t:"Ask the organizer which apps and devices the group already uses", ok:true, why:"The fact becomes a question he can check."},
       {t:"Leave out the app, because older people don’t use phones", why:"That is a stereotype. Many people over 70 use apps."},
-      {t:"Speak very slowly and loudly to everyone", why:"Another assumption. Pace and volume should fit the room, not an age group."},
+      {t:"Speak very slowly and loudly to everyone", why:"That is another assumption. Pace and volume should fit the room, not an age group."},
       {t:"Ignore it completely", why:"Facts about an audience can help, as long as they lead to questions."}]},
     {id:"a1u8-l2-x4", after:3, type:"mcq", q:"Why does Aisha start with “This one takes 30 seconds, and I timed it”?", options:[
       {t:"Because nurses like numbers more than other people do", why:"That is a guess about a group, not a reason from her notes."},
@@ -347,21 +347,21 @@ ICA.addUnit({
       {t:"Because her manager asked her to start every team talk with a number", why:"Nothing in her notes says this."},
       {t:"Because her listeners are worried that a new app will waste their time", ok:true, why:"She answers the main worry from her audience notes first."}]},
     {id:"a1u8-l2-x5", after:6, type:"mcq", q:"You are asked to speak at a club you have never visited. Which question to the organizer helps your planning most?", options:[
-      {t:"“Will there be coffee?”", why:"Nice to know, but it doesn’t help you plan the talk."},
+      {t:"“Will there be coffee?”", why:"It is nice to know, but it doesn’t help you plan the talk."},
       {t:"“What do members already know about this topic, and why did you invite me?”", ok:true, why:"It covers what they know and why they are there."},
-      {t:"“Can I have a longer slot?”", why:"Possible, but first find out about the listeners."},
-      {t:"“Is there a stage with lights, a lectern and a sound system I can use for my talk?”", why:"Useful for delivery, but it says nothing about the listeners."}]},
+      {t:"“Can I have a longer slot?”", why:"That is possible, but first find out about the listeners."},
+      {t:"“Is there a stage with lights, a lectern and a sound system I can use for my talk?”", why:"It is useful for delivery, but it says nothing about the listeners."}]},
     {id:"a1u8-l2-x6", after:7, type:"spot", q:"Karim will say this to a general audience at a town meeting. Tap the words most listeners may not know.", ask:"may be unfamiliar", parts:[
       "“The new ",
-      {t:"bus route", flag:false, why:"Everyday words."},
+      {t:"bus route", flag:false, why:"These are everyday words."},
       " will use the ",
-      {t:"BRT corridor", flag:true, why:"A planning short form. Say “the new fast bus lane”."},
+      {t:"BRT corridor", flag:true, why:"It is a planning short form. Say “the new fast bus lane”."},
       " and stop every ",
-      {t:"ten minutes", flag:false, why:"Clear to everyone."},
+      {t:"ten minutes", flag:false, why:"It is clear to everyone."},
       ". Tickets work on the ",
-      {t:"headway-based schedule", flag:true, why:"A transport term. Say “Buses come every ten minutes, so you don’t need to check a schedule”."},
+      {t:"headway-based schedule", flag:true, why:"It is a transport term. Say “Buses come every ten minutes, so you don’t need to check a schedule”."},
       " and you can pay ",
-      {t:"by card or phone", flag:false, why:"Everyday words."},
+      {t:"by card or phone", flag:false, why:"These are everyday words."},
       ".”"]},
     {id:"a1u8-l2-x7", after:7, type:"match", q:"Match each audience to the approach that fits best.", pairs:[
       ["Listeners who are against your idea","Show that you understand their concern, then give reasons","They need to feel heard first."],
@@ -409,7 +409,7 @@ ICA.addUnit({
         "**A [[mind-map|mind map]].** Write the broad topic in the center and draw branches for parts, examples and questions.",
         "**Questions.** Who? What? When? Where? Why? How? What went wrong? What changed? What do people often get wrong about it?"
       ]},
-      {ex:"Broad topic given: “our neighborhood”.\nList: the new bike lanes · the night market · the old cinema · the flood two years ago · the community fridge · why the bus is always late · the oldest shop · where to find free Wi-Fi.\nQuestion that helped: “What do newcomers always ask me?” Answer: where to find cheap, fresh food. That led to the community fridge and the night market.", label:"Worked example: Thandiwe’s five-minute list"},
+      {ex:"Broad topic given: “our neighborhood”.\nList: the new bike lanes · the night market · the old movie theater · the flood two years ago · the community fridge · why the bus is always late · the oldest store · where to find free Wi-Fi.\nQuestion that helped: “What do newcomers always ask me?” Answer: where to find cheap, fresh food. That led to the community fridge and the night market.", label:"Worked example: Thandiwe’s five-minute list"},
       "Thandiwe’s best idea came from a question about her listeners, not from the topic itself."
     ]},
     {h:"Narrowing: the topic ladder", body:[
@@ -477,31 +477,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u8-l3-x1", after:0, type:"mcq", q:"Kofi loves old trains. He must give a 3-minute talk at his daughter’s school career day. Which topic fits him, the listeners and the occasion best?", options:[
-      {t:"The engineering history of steam locomotives in Europe, from the first designs to the last", why:"It fits Kofi, but it is too big and doesn’t fit a career day."},
+      {t:"The engineering history of steam locomotives in Europe", why:"It fits Kofi, but it is too big and doesn’t fit a career day."},
       {t:"Why the government should spend more on railways", why:"A persuasive political topic doesn’t fit a career day."},
       {t:"What a train driver does in one day, from his own job", ok:true, why:"It uses what Kofi knows, interests children and fits a career day."},
       {t:"His favorite train magazines", why:"It is too narrow, and it doesn’t serve the occasion."}]},
     {id:"a1u8-l3-x2", after:1, type:"mcq", q:"What is the main rule while you make a five-minute list of ideas?", options:[
       {t:"Write only ideas you are sure about", why:"Judging too early stops ideas from coming."},
       {t:"Stop after three ideas", why:"More ideas give you more to choose from."},
-      {t:"Write full sentences for each idea so that you can use them later in the talk", why:"Short notes are faster; full sentences slow you down."},
+      {t:"Write a full sentence for each idea, to use later", why:"Short notes are faster; full sentences slow you down."},
       {t:"Write everything first and judge later", ok:true, why:"Odd ideas often lead to good ones, so collect before you choose."}]},
     {id:"a1u8-l3-x3", after:2, type:"order", q:"Put this topic ladder in order, from the broadest to the narrowest.", items:[
-      {t:"Health", why:"The broadest area."},
-      {t:"Sleep", why:"One part of health."},
-      {t:"Sleep for shift workers", why:"Sleep for one group."},
-      {t:"Sleeping after a night shift", why:"One situation for that group."},
-      {t:"Three ways to sleep better after a night shift", why:"Small enough for a short talk with three points."}]},
+      {t:"Health", why:"This is the broadest area."},
+      {t:"Sleep", why:"This is one part of health."},
+      {t:"Sleep for shift workers", why:"This is sleep for one group."},
+      {t:"Sleeping after a night shift", why:"This is one situation for that group."},
+      {t:"Three ways to sleep better after a night shift", why:"This is small enough for a short talk with three points."}]},
     {id:"a1u8-l3-x4", after:3, type:"number", q:"You speak at about 140 words per minute. How many words fit in a 2-minute talk?", answer:280, tol:0, unit:"words", why:"140 words per minute × 2 minutes = 280 words.", wrongs:[{v:140, tol:0, why:"That is one minute. Multiply by 2 for a 2-minute talk."},{v:70, tol:0, why:"That divides by 2. A longer talk has more words, so multiply."}]},
     {id:"a1u8-l3-x5", after:3, type:"mcq", q:"In a 3-minute talk with three main points, about how long does each point get, after the opening and closing?", options:[
       {t:"About 10 seconds", why:"It is far too short for a point and an example."},
       {t:"About 45 seconds", ok:true, why:"The opening and closing take about 45 seconds together, so the three points share about 135 seconds."},
       {t:"About 90 seconds", why:"Three points of 90 seconds would take 4 and a half minutes."},
-      {t:"It doesn’t matter, as long as the whole talk stops after 3 minutes", why:"Without a budget, the first point usually takes most of the time."}]},
+      {t:"It doesn’t matter, if the talk ends on time", why:"Without a budget, the first point usually takes most of the time."}]},
     {id:"a1u8-l3-x6", after:6, type:"sort", q:"Sabine will give a 3-minute toast at a colleague’s retirement party. Does each topic fit?", buckets:["Fits","Doesn’t fit"], items:[
-      {t:"One project where she helped everyone", b:0, why:"Personal, warm and short enough."},
-      {t:"What the team learned from her in twenty years", b:0, why:"Fits the occasion if told with two or three examples."},
-      {t:"The pension rules for retiring workers", b:1, why:"Technical, and wrong for a celebration."},
+      {t:"One project where she helped everyone", b:0, why:"It is personal, warm and short enough."},
+      {t:"What the team learned from her in twenty years", b:0, why:"It fits the occasion if she tells it with two or three examples."},
+      {t:"The pension rules for retiring workers", b:1, why:"It is technical, and wrong for a celebration."},
       {t:"Why the company’s new manager is a bad choice", b:1, why:"It divides the room and isn’t about her."},
       {t:"A funny moment that shows her patience", b:0, why:"Fits a toast, if it is kind."},
       {t:"The complete history of the department", b:1, why:"It is far too broad for 3 minutes."}]},
@@ -589,7 +589,7 @@ ICA.addUnit({
       "Notice that the central idea already previews the three points. Each point starts with a signpost (“First”, “Second”, “Third”), states the point in one sentence and gives one personal example."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Six or seven main points in a short talk","Two or three; put the rest inside them or leave them out"],["Points that are only labels: “Prices”","Full sentences that say the point"],["Two points that say the same thing","Separate points with different ideas"],["One big point and one tiny one","Points of about equal weight and time"],["A point with no support","One example, story, number or comparison each"]]}
+      {table:[["Mistake","Better"],["Six or seven main points in a short talk","Plan two or three; put the rest inside them or leave them out"],["Points that are only labels: “Prices”","Write full sentences that say the point"],["Two points that say the same thing","Make each point a different idea"],["One big point and one tiny one","Give the points about equal weight and time"],["A point with no support","Give each point one example, story, number or comparison"]]}
     ]},
     {h:"Key words", body:[
       {terms:["main-point","chunking","working-memory"]}
@@ -602,7 +602,7 @@ ICA.addUnit({
       {t:"Remember about seven, the famous “seven, plus or minus two”", why:"Later research, such as Cowan’s 2001 review, suggests the limit is lower, about four chunks."},
       {t:"Remember them all, because tips are easy", why:"Every review of working memory finds a limit."}]},
     {id:"a1u8-l4-x2", after:0, type:"mcq", q:"Ama has 3 minutes at a staff meeting. How many main points should she plan?", options:[
-      {t:"Five or six, so that she covers everything she knows about the subject", why:"That is too many for 3 minutes. Listeners will remember few of them."},
+      {t:"Five or six, to cover everything", why:"That is too many for 3 minutes. Listeners will remember few of them."},
       {t:"Ten, quickly", why:"Speed doesn’t help listeners remember more."},
       {t:"None: just talk", why:"Without points, listeners can’t follow the structure."},
       {t:"Two or three", ok:true, why:"A short talk has room for two or three points with support."}]},
@@ -612,27 +612,27 @@ ICA.addUnit({
       {t:"Label each group with a full sentence", why:"The label becomes the main point."},
       {t:"Decide the order of the groups", why:"Last, choose which point comes first."}]},
     {id:"a1u8-l4-x4", after:2, type:"sort", q:"Is each one a good main point, or a weak one?", buckets:["Good main point","Weak main point"], items:[
-      {t:"“A ten-minute walk after lunch helps you focus in the afternoon.”", b:0, why:"A full sentence with one clear idea."},
-      {t:"“Talk about walking.”", b:1, why:"A reminder to yourself, not the point."},
-      {t:"“Walking.”", b:1, why:"Only a label."},
-      {t:"“Walking with a coworker turns exercise into a chat.”", b:0, why:"A full sentence with a clear benefit."},
-      {t:"“Walking is good and also cycling and swimming are good too.”", b:1, why:"Several ideas in one."},
+      {t:"“A ten-minute walk after lunch helps you focus in the afternoon.”", b:0, why:"It is a full sentence with one clear idea."},
+      {t:"“Talk about walking.”", b:1, why:"It is a reminder to yourself, not the point."},
+      {t:"“Walking.”", b:1, why:"It is only a label."},
+      {t:"“Walking with a coworker turns exercise into a chat.”", b:0, why:"It is a full sentence with a clear benefit."},
+      {t:"“Walking is good and also cycling and swimming are good too.”", b:1, why:"It puts several ideas in one."},
       {t:"“A short walk is free and needs no special clothes.”", b:0, why:"One clear point that can be supported."}]},
     {id:"a1u8-l4-x5", after:2, type:"mcq", q:"Leo’s talk praises a retiring nurse. Which main point is much smaller than the others and should be replaced?", options:[
-      {t:"“She trained over a hundred new nurses.”", why:"A big contribution, similar in weight to the others."},
-      {t:"“She once fixed the staff room kettle.”", ok:true, why:"Kind, but tiny next to the other two points. It could be a short detail inside another point."},
-      {t:"“She started the night-shift support group that still meets every month.”", why:"A big contribution."},
+      {t:"“She trained over a hundred new nurses.”", why:"It is a big contribution, similar in weight to the others."},
+      {t:"“She once fixed the staff room kettle.”", ok:true, why:"It is kind, but tiny next to the other two points. It could be a short detail inside another point."},
+      {t:"“She started the night-shift support group.”", why:"It is a big contribution."},
       {t:"None: all three are equal", why:"One of them is much smaller."}]},
     {id:"a1u8-l4-x6", after:2, type:"mcq", q:"Which set of main points uses parallel wording?", options:[
       {t:"“Plan your meals.” “Shop with a list.” “Freeze your leftovers.”", ok:true, why:"Each starts with a verb and has the same shape, so it is easy to remember."},
-      {t:"“Plan your meals.” “Shopping lists are useful.” “I freeze leftovers.”", why:"Three different sentence forms."},
-      {t:"“Meals.” “Lists.” “Freezing leftover food so that it doesn’t get thrown away at the end of the week.”", why:"Labels mixed with a long sentence."},
-      {t:"“Planning meals is good.” “Lists.” “You should freeze leftovers.”", why:"Mixed forms."}]},
+      {t:"“Plan your meals.” “Shopping lists are useful.” “I freeze leftovers.”", why:"It uses three different sentence forms."},
+      {t:"“Meals.” “Lists.” “Freezing leftover food so that it doesn’t get thrown away at the end of the week.”", why:"It mixes labels with a long sentence."},
+      {t:"“Planning meals is good.” “Lists.” “You should freeze leftovers.”", why:"The forms are mixed."}]},
     {id:"a1u8-l4-x7", after:5, type:"match", q:"Match each piece of support to its kind.", pairs:[
-      ["“Last winter our pipes froze, and the repair took three days.”","A short story","A person, a moment and what happened."],
-      ["“The city’s report says 40 percent of the water is lost through leaks.”","A number from a named source","A fact listeners can check."],
-      ["“A leaking tap is like a coin dropping into a drain every minute.”","A comparison","It links the idea to something familiar."],
-      ["“As our plumber told me, ‘Most leaks start small.’”","A quotation","Someone else’s words."]]},
+      ["“Last winter our pipes froze, and the repair took three days.”","A short story","It has a person, a moment and what happened."],
+      ["“The city’s report says 40 percent of the water is lost through leaks.”","A number from a named source","It gives a fact listeners can check."],
+      ["“A leaking faucet is like a coin dropping into a drain every minute.”","A comparison","It links the idea to something familiar."],
+      ["“As our plumber told me, ‘Most leaks start small.’”","A quotation","It uses someone else’s words."]]},
     {id:"a1u8-l4-x8", after:5, type:"mcq", q:"In a 3-minute talk, what fits best in one main point?", options:[
       {t:"Every fact you found during your research on the topic, so that nothing is missed", why:"It is far too much for 45 seconds."},
       {t:"Only the point, with no support", why:"Without support, listeners have no reason to believe or remember it."},
@@ -700,7 +700,7 @@ ICA.addUnit({
     ]},
     {h:"PREP: a short answer with a shape", body:[
       "Many short contributions are not full talks: an answer in a meeting, a comment in a class, a question in an interview. For these, a four-step pattern called [[prep-pattern|PREP]] is common in business-speaking courses. The open textbook *Business Communication Skills for Managers* (Lumen Learning) teaches it as **Point, Reason, Example, Point**.",
-      {ol:["**Point:** your answer or opinion, first.","**Reason:** why.","**Example:** one example, story or fact.","**Point:** your point again, often with a next step."]},
+      {ol:["**Point:** your answer or opinion, first.","**Reason:** say why.","**Example:** one example, story or fact.","**Point:** your point again, often with a next step."]},
       {ex:"Question: “Should our team move the weekly meeting from Monday morning to Tuesday morning?”\nPoint: “I think we should move it to Tuesday.”\nReason: “On Monday mornings, most of us are still catching up on weekend emails, so we miss the latest news.”\nExample: “Last Monday, we spent ten minutes on a delivery problem that a customer had already solved by email on Sunday night.”\nPoint: “So Tuesday would give us a shorter, more useful meeting. Could we try it for a month?”", label:"Worked example: a PREP answer in about 40 seconds"},
       "PREP puts the point at both ends, so listeners hear it first and remember it last."
     ]},
@@ -723,7 +723,7 @@ ICA.addUnit({
     {h:"Answer with PREP", body:[
       "Now use PREP out loud. Choose a side, even if you could argue both. This is practice, not a vote.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l5-s1", textLabel:"Your card", t:"Your turn 3: a PREP answer", prompt:"Choose one question from the card and answer it with PREP in about 45 seconds: your point first, one reason, one example, then your point again.", seconds:45, text:"**Choose one question and answer it with PREP.**\n\n**A.** “Should our club meet online or in person this winter?”\n\n**B.** “Should students put their phones away during lunch breaks at school?”\n\n**C.** “Is it better to learn a language with an app or in a class?”\n\n**P**oint: your answer first.\n\n**R**eason: why.\n\n**E**xample: one example, story or fact.\n\n**P**oint: your answer again, with a next step if you can.\n\nAbout 45 seconds.", rubric:["My first sentence gave my point","I gave one clear reason","I gave one example, story or fact","My last sentence repeated my point","The answer was about 45 seconds"], model:"I think our club should meet in person this winter, at least twice a month."},
+      {lab:"speak", task:"a1u8-l5-s1", textLabel:"Your card", t:"Your turn 3: a PREP answer", prompt:"Choose one question from the card and answer it with PREP in about 45 seconds: your point first, one reason, one example, then your point again.", seconds:45, text:"**Choose one question and answer it with PREP.**\n\n**A.** “Should our club meet online or in person this winter?”\n\n**B.** “Should students put their phones away during lunch breaks at school?”\n\n**C.** “Is it better to learn a language with an app or in a class?”\n\n**P**oint: your answer first.\n\n**R**eason: say why.\n\n**E**xample: one example, story or fact.\n\n**P**oint: your answer again, with a next step if you can.\n\nSpeak for about 45 seconds.", rubric:["My first sentence gave my point","I gave one clear reason","I gave one example, story or fact","My last sentence repeated my point","The answer was about 45 seconds"], model:"I think our club should meet in person this winter, at least twice a month."},
       "Play it back. Could a listener say your point after hearing only your first sentence? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -731,7 +731,7 @@ ICA.addUnit({
       "The model gives the point in the first sentence and again at the end, with a next step that answers the other side fairly. If your take started with a long background, record it again and start with the point."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["No clear order: points in the order you thought of them","Choose a pattern that fits the purpose"],["A list of twenty steps","Group the steps into three or four stages"],["Solution first, problem later","Problem first, so the solution makes sense"],["A short answer that starts with long background","PREP: point first"],["Jumping between places in a spatial talk","Move in one direction"]]}
+      {table:[["Mistake","Better"],["No clear order: points in the order you thought of them","Choose a pattern that fits the purpose"],["A list of twenty steps","Group the steps into three or four stages"],["Solution first, problem later","Put the problem first, so the solution makes sense"],["A short answer that starts with long background","Use PREP and give your point first"],["Jumping between places in a spatial talk","Move in one direction"]]}
     ]},
     {h:"Key words", body:[
       {terms:["organizational-pattern","chronological-pattern","topical-pattern","compare-contrast-pattern","cause-effect-pattern","problem-solution-pattern","prep-pattern"]}
@@ -740,7 +740,7 @@ ICA.addUnit({
    try:[
     {id:"a1u8-l5-x1", after:0, type:"mcq", q:"How does a familiar pattern help listeners?", options:[
       {t:"It makes the talk shorter", why:"A pattern doesn’t change the length by itself."},
-      {t:"It means you don’t need a central idea, because the pattern itself shows the message", why:"The pattern orders the points; you still need a central idea."},
+      {t:"It means you don’t need a central idea", why:"The pattern orders the points; you still need a central idea."},
       {t:"It replaces examples", why:"Each point still needs support."},
       {t:"It lets them predict what comes next, so they can follow", ok:true, why:"Listeners know these shapes, so the structure is easier to hold in mind."}]},
     {id:"a1u8-l5-x2", after:1, type:"mcq", q:"Which talk needs the chronological pattern most?", options:[
@@ -749,7 +749,7 @@ ICA.addUnit({
       {t:"Choosing between two health insurance plans", why:"That suits comparison."},
       {t:"A tour of the new office building", why:"That suits the spatial pattern."}]},
     {id:"a1u8-l5-x3", after:2, type:"mcq", q:"Asha has three reasons for a later school start. One is much stronger than the others. Where does *Exploring Public Speaking* suggest putting it?", options:[
-      {t:"First, so listeners hear the strongest reason immediately and decide early", why:"Possible, but the textbook suggests building up to it."},
+      {t:"First, so listeners hear it right away", why:"That is possible, but the textbook suggests building up to it."},
       {t:"In the middle", why:"The middle is the easiest place to forget."},
       {t:"Last, so the talk builds to its strongest point", ok:true, why:"This is called climax order."},
       {t:"Leave it out", why:"Your strongest reason should stay."}]},
@@ -760,25 +760,25 @@ ICA.addUnit({
       {t:"PREP", why:"PREP fits a short answer, not a talk about effects."}]},
     {id:"a1u8-l5-x5", after:3, type:"order", q:"Put the main points of this problem–cause–solution talk in order.", items:[
       {t:"Our team misses about one deadline a month", why:"The problem comes first."},
-      {t:"Tasks are shared in long email threads, so some get lost", why:"Then the cause."},
-      {t:"A shared task board would show every task and its owner", why:"Then the solution."},
+      {t:"Tasks are shared in long email threads, so some get lost", why:"Then comes the cause."},
+      {t:"A shared task board would show every task and its owner", why:"Then comes the solution."},
       {t:"Let’s try one for the next project", why:"The talk ends with a request for action."}]},
     {id:"a1u8-l5-x6", after:6, type:"order", q:"Put this PREP answer in order.", items:[
-      {t:"“I’d choose the evening class over the app.”", why:"Point first."},
-      {t:"“A teacher can correct my speaking, and an app can’t do that as well.”", why:"Then the reason."},
-      {t:"“Last year my pronunciation got much clearer after just ten evening lessons.”", why:"Then an example."},
-      {t:"“So for speaking, I’ll sign up for the class again in spring.”", why:"The point again, with a next step."}]},
+      {t:"“I’d choose the evening class over the app.”", why:"The point comes first."},
+      {t:"“A teacher can correct my speaking, and an app can’t do that as well.”", why:"Then comes the reason."},
+      {t:"“Last year my pronunciation got much clearer after just ten evening lessons.”", why:"Then comes an example."},
+      {t:"“So for speaking, I’ll sign up for the class again in spring.”", why:"The point comes again, with a next step."}]},
     {id:"a1u8-l5-x7", after:7, type:"match", q:"Match each purpose with the pattern that fits it best.", pairs:[
       ["How to apply for a library card, step by step","Time order","Steps happen in sequence."],
-      ["Which of two laptops our office should buy","Comparison","Two options side by side."],
+      ["Which of two laptops our office should buy","Comparison","It puts two options side by side."],
       ["Why the river floods every spring","Cause and effect","It explains why."],
-      ["Three kinds of volunteer work at the shelter","Topics","Types of one subject."],
+      ["Three kinds of volunteer work at the shelter","Topics","They are types of one subject."],
       ["Getting the town to fix a dangerous crossing","Problem and solution","It asks for action."]]},
     {id:"a1u8-l5-x8", after:6, type:"spot", q:"Tap the sentence that is the Example in this PREP answer.", ask:"the Example", parts:[
-      {t:"“Yes, we should keep the Friday lunch.”", flag:false, why:"The Point."}," ",
-      {t:"“It’s the only time the whole team talks without an agenda.”", flag:false, why:"The Reason."}," ",
-      {t:"“Last month, the idea for our new booking form came from a chat over lunch.”", flag:true, why:"A real case that supports the reason."}," ",
-      {t:"“So let’s keep it, even in busy weeks.”", flag:false, why:"The Point again."}]}
+      {t:"“Yes, we should keep the Friday lunch.”", flag:false, why:"This is the Point."}," ",
+      {t:"“It’s the only time the whole team talks without an agenda.”", flag:false, why:"This is the Reason."}," ",
+      {t:"“Last month, the idea for our new booking form came from a chat over lunch.”", flag:true, why:"It is a real case that supports the reason."}," ",
+      {t:"“So let’s keep it, even in busy weeks.”", flag:false, why:"This is the Point again."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Use PREP in a meeting or class", how:["The next time someone asks your opinion, answer with your point first, one reason, one example and your point again.","Notice whether people respond to your point more quickly than usual."]},
@@ -807,14 +807,14 @@ ICA.addUnit({
     ]},
     {h:"Ways to get attention", body:[
       "Here are common attention-getters, all for one talk: inviting neighbors to a free first-aid course at the community center.",
-      {table:[["Kind","Example"],["A short story","“Last March, a man fell at our bus stop. Four of us stood there, and none of us knew what to do.”"],["A surprising fact you checked","“Our community center’s records show that only 3 of its 40 volunteers have first-aid training.”"],["A question","“Raise your hand if you’d know what to do if someone choked at dinner.”"],["A reference to the audience","“Everyone in this room looks after someone: a child, a parent, a customer.”"],["A quotation","“My grandmother used to say, ‘Help is what you can do, not what you wish you could do.’”"],["Humor","Only if it is kind, fits the topic and doesn’t depend on one culture’s jokes."]]},
+      {table:[["Kind","Example"],["A short story","“Last March, a man fell at our bus stop. Four of us stood there, and none of us knew what to do.”"],["A surprising fact you checked","“Our community center’s records show that only 3 of its 40 volunteers have first-aid training.”"],["A question","“Raise your hand if you’d know what to do if someone choked at dinner.”"],["A reference to the audience","“Everyone in this room looks after someone: a child, a parent, a customer.”"],["A quotation","“My grandmother used to say, ‘Help is what you can do, not what you wish you could do.’”"],["Humor","Use it only if it is kind, fits the topic and doesn’t depend on one culture’s jokes."]]},
       "A short story is often the strongest choice in a short talk. Keep it short, though: the textbook warns that a common mistake with stories is making them too long."
     ]},
     {h:"Choosing the right one", body:[
       "A good attention-getter passes four checks:",
       {list:["**Relevant:** it leads straight into your topic. A shocking line that has nothing to do with the talk confuses people.","**True:** a surprising fact must be correct, and you should say where it comes from. Famous quotations are often given to the wrong person, so check them too.","**Right for these listeners:** a TV show, a joke or a sports reference may mean nothing to some of them.","**Comfortable for you:** *Exploring Public Speaking* warns against a personal story so painful that you can’t speak calmly."]},
       {h:"Openings to avoid"},
-      {list:["“My name is… and my talk is about…” as the first words.","Apologies: “Sorry, my English isn’t very good” or “I didn’t have time to prepare”. They lower expectations before you begin.","A dictionary definition, which the textbook calls pedantic.","A long warm-up: “So, um, okay, let me just say first that…”"]}
+      {list:["“My name is… and my talk is about…” as the first words.","Apologies: “Sorry, my English isn’t very good” or “I didn’t have time to prepare”. They lower expectations before you begin.","A dictionary definition, which the textbook calls pedantic: too formal and fussy.","A long warm-up: “So, um, okay, let me just say first that…”"]}
     ]},
     {h:"Worked example: before and after", body:[
       "Dmitri helps at a repair café, where volunteers fix broken things for free. He has 3 minutes to welcome new volunteers.",
@@ -828,7 +828,7 @@ ICA.addUnit({
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"a) Problem: name and topic, no reason to listen. Better: “Every week, our office throws away about four full bags of paper that could be recycled. I counted them on Friday.”\nb) Problem: an apology that lowers expectations. Better: “Ten minutes a night. That’s all it took for my son to go from hating books to asking for the next one.”\nc) Problem: a dictionary definition. Better: “Last year, the people in this room gave about 2,000 hours to our town. Here’s what one of those hours looked like.”", label:"Models for Your turn 1"},
+      {ex:"a) Problem: it gives a name and a topic, but no reason to listen. Better: “Every week, our office throws away about four full bags of paper that could be recycled. I counted them on Friday.”\nb) Problem: an apology that lowers expectations. Better: “Ten minutes a night. That’s all it took for my son to go from hating books to asking for the next one.”\nc) Problem: a dictionary definition. Better: “Last year, the people in this room gave about 2,000 hours to our town. Here’s what one of those hours looked like.”", label:"Models for Your turn 1"},
       "Each new opening uses a fact, a story or a reference to the audience, and each one leads straight into the topic. Your facts may be different; in a real talk, check that any number you use is true."
     ]},
     {h:"After the attention-getter", body:[
@@ -854,7 +854,7 @@ ICA.addUnit({
     ]},
     {h:"Two openings, out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l6-s1", textLabel:"Your card", t:"Your turn 3: two openings", prompt:"Record two different openings for the talk on the card, about 25 seconds each. Pause for a breath before each one. Use a different kind of attention-getter each time, link it to the course, and preview the three main points on the card in one sentence. Don’t start with your name or “My talk is about…”. About 50 seconds in total.", seconds:50, text:"**The talk:** inviting your neighbors to a free first-aid course at the community center.\n\n**The three main points of the talk:**\n\n1. It’s free, with 12 places.\n\n2. It takes three Saturday mornings in April, from 9 to 12.\n\n3. You learn what to do for choking, burns, and while you wait for an ambulance.\n\n**One more fact you can use:** you leave with a certificate.\n\n**Opening A, about 25 seconds:** start with a short story or a question.\n\n**Opening B, about 25 seconds:** start with a fact from this card or a reference to the audience.\n\nIn each: a breath first, a link to the course, and one sentence that previews the three main points.", rubric:["I paused for a breath before each opening","Neither opening started with my name or “My talk is about…”","The two openings used two different kinds of attention-getter","Each opening linked its attention-getter to the course","Each opening previewed the three main points in one sentence","Each opening was about 25 seconds"], model:"Raise your hand if you’d know what to do if someone choked at dinner."},
+      {lab:"speak", task:"a1u8-l6-s1", textLabel:"Your card", t:"Your turn 3: two openings", prompt:"Record two different openings for the talk on the card, about 25 seconds each. Pause for a breath before each one. Use a different kind of attention-getter each time, link it to the course, and preview the three main points on the card in one sentence. Don’t start with your name or “My talk is about…”. That is about 50 seconds in total.", seconds:50, text:"**The talk:** inviting your neighbors to a free first-aid course at the community center.\n\n**The three main points of the talk:**\n\n1. It’s free, with 12 places.\n\n2. It takes three Saturday mornings in April, from 9 to 12.\n\n3. You learn what to do for choking, burns, and while you wait for an ambulance.\n\n**One more fact you can use:** you leave with a certificate.\n\n**Opening A, about 25 seconds:** start with a short story or a question.\n\n**Opening B, about 25 seconds:** start with a fact from this card or a reference to the audience.\n\nIn each one, take a breath first, link to the course, and use one sentence that previews the three main points.", rubric:["I paused for a breath before each opening","Neither opening started with my name or “My talk is about…”","The two openings used two different kinds of attention-getter","Each opening linked its attention-getter to the course","Each opening previewed the three main points in one sentence","Each opening was about 25 seconds"], model:"Raise your hand if you’d know what to do if someone choked at dinner."},
       "Play it back and check off the rubric. Then do the body check: stand up and give one opening again at a mirror, to a friend or to a second device. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -871,31 +871,31 @@ ICA.addUnit({
    try:[
     {id:"a1u8-l6-x1", after:0, type:"mcq", q:"Using the 10 to 15 percent guide, about how long should the opening of a 3-minute talk be?", options:[
       {t:"About 5 seconds", why:"It is too short for even an attention-getter and a preview."},
-      {t:"About one minute, so that listeners have plenty of time to get to know the speaker", why:"That is a third of the talk, leaving too little for the main points."},
+      {t:"About one minute, so listeners get to know you", why:"That is a third of the talk, leaving too little for the main points."},
       {t:"It doesn’t matter", why:"A long opening takes time from the body."},
       {t:"About 20 to 25 seconds", ok:true, why:"10 to 15 percent of 180 seconds is 18 to 27 seconds."}]},
     {id:"a1u8-l6-x2", after:1, type:"match", q:"Match each opening line with its kind of attention-getter.", pairs:[
-      ["“Two years ago, I failed my driving test in four minutes.”","A short story","A moment from the speaker’s life."],
+      ["“Two years ago, I failed my driving test in four minutes.”","A short story","It tells a moment from the speaker’s life."],
       ["“How many of you checked your phone before breakfast today?”","A question","It invites listeners to think or answer."],
-      ["“According to the town library, loans of e-books doubled last year.”","A fact with a source","A checked number, with where it comes from."],
+      ["“According to the town library, loans of e-books doubled last year.”","A fact with a source","It gives a checked number and says where it comes from."],
       ["“As parents, you all know the bedtime battle.”","A reference to the audience","It names what the listeners share."]]},
     {id:"a1u8-l6-x3", after:2, type:"mcq", q:"Lin is nervous about her English. Which first sentence is the best choice?", options:[
       {t:"“Sorry, my English isn’t very good, so please be patient with me today.”", why:"An apology lowers expectations before she starts."},
       {t:"“Our office filled forty bags of trash last week.”", ok:true, why:"A short, clear fact that leads into the topic, in simple English."},
-      {t:"“Hello. I’m Lin, and my talk is about our new recycling bins.”", why:"The default opening: it gives no reason to listen."},
-      {t:"“Before I start, I’d just like to say a few words about why I was asked to speak.”", why:"A warm-up that delays the content."}]},
+      {t:"“Hello. I’m Lin, and my talk is about our new recycling bins.”", why:"This is the default opening: it gives no reason to listen."},
+      {t:"“Before I start, I’d just like to say a few words about why I was asked to speak.”", why:"It is a warm-up that delays the content."}]},
     {id:"a1u8-l6-x4", after:2, type:"mcq", q:"Paulo wants to open with a surprising statistic he found on social media. What should he do first?", options:[
       {t:"Check it in a reliable source and say where it comes from", ok:true, why:"An attention-getter must be true, and naming the source helps listeners trust it."},
       {t:"Use it as it is: surprising numbers get attention", why:"A false number damages his credibility and misleads listeners."},
       {t:"Make the number bigger so the opening is stronger", why:"That is dishonest."},
       {t:"Say “I read somewhere that…”", why:"A vague source doesn’t let anyone check the claim."}]},
     {id:"a1u8-l6-x5", after:2, type:"sort", q:"Hamid will welcome new nurses on their first day. Is each opening a good choice or a weak one?", buckets:["Good choice","Weak choice"], items:[
-      {t:"“Twenty years ago, I stood where you are, and I was terrified.”", b:0, why:"A short story that builds rapport and fits the occasion."},
-      {t:"“My name is Hamid, and today I’m going to talk about the hospital.”", b:1, why:"The default opening, with no reason to listen."},
-      {t:"“Sorry, I only found out this morning that I had to speak.”", b:1, why:"An apology that lowers expectations."},
-      {t:"“By Friday, every one of you will have helped a patient.”", b:0, why:"A reference to the audience that looks forward."},
-      {t:"“The dictionary says a nurse is a person trained to care for the sick.”", b:1, why:"A definition they already know."},
-      {t:"“Who here has a nurse in the family?”", b:0, why:"A question that connects with the listeners."}]},
+      {t:"“Twenty years ago, I stood where you are, and I was terrified.”", b:0, why:"It is a short story that builds rapport and fits the occasion."},
+      {t:"“My name is Hamid, and today I’m going to talk about the hospital.”", b:1, why:"This is the default opening, with no reason to listen."},
+      {t:"“Sorry, I only found out this morning that I had to speak.”", b:1, why:"It is an apology that lowers expectations."},
+      {t:"“By Friday, every one of you will have helped a patient.”", b:0, why:"It is a reference to the audience that looks forward."},
+      {t:"“The dictionary says a nurse is a person trained to care for the sick.”", b:1, why:"It is a definition they already know."},
+      {t:"“Who here has a nurse in the family?”", b:0, why:"It is a question that connects with the listeners."}]},
     {id:"a1u8-l6-x6", after:6, type:"mcq", q:"Which sentence is a preview statement?", options:[
       {t:"“Last month I lost my wallet on the train.”", why:"That is an attention-getter, a short story."},
       {t:"“I’ve worked at the station for five years.”", why:"That shows credibility."},
@@ -909,7 +909,7 @@ ICA.addUnit({
     {id:"a1u8-l6-x8", after:9, type:"mcq", q:"According to *Exploring Public Speaking*, when should you start speaking?", options:[
       {t:"While you walk to the front, to save time", why:"The textbook advises against this."},
       {t:"After you reach your spot, pause and smile", ok:true, why:"A calm start gives listeners time to focus on you."},
-      {t:"Only after the audience has gone completely silent for at least ten seconds", why:"A short pause is enough."},
+      {t:"Only after ten seconds of complete silence", why:"A short pause is enough."},
       {t:"Before the host finishes introducing you", why:"That cuts off the introduction."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -971,13 +971,13 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Preview: “I’ll show you three steps: check your data, change your plan, and use Wi-Fi more.”\n2. Transition 1 → 2: “Once you know how much data you use, the next step is to find a plan that fits it.”\n3. Transition 2 → 3: “A cheaper plan is the big saving. The last step keeps it cheap: using Wi-Fi.”\n4. Internal summary: “So: check your data, change your plan, use Wi-Fi. Three steps, and a third off your bill.”", label:"Model answer to Your turn 2"},
+      {ex:"1. Preview: “I’ll show you three steps: check your data, change your plan, and use Wi-Fi more.”\n2. Transition from point 1 to point 2: “Once you know how much data you use, the next step is to find a plan that fits it.”\n3. Transition from point 2 to point 3: “A cheaper plan is the big saving. The last step keeps it cheap: using Wi-Fi.”\n4. Internal summary: “So: check your data, change your plan, use Wi-Fi. Three steps, and a third off your bill.”", label:"Model answer to Your turn 2"},
       "Each transition names the point just finished and the next one. The summary repeats the three points in the same order and with the same key words as the preview, so listeners recognize them. Lesson 8 uses the same rule for the closing."
     ]},
     {h:"Speak the skeleton", body:[
       "Now speak a talk’s structure out loud. Say only the connectives and one sentence for each point. It is a fast way to test whether the structure is clear.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l7-s1", textLabel:"Your card", t:"Your turn 3: the skeleton of a talk", prompt:"Use the outline on the card. Say a preview of all three points, then each point with a signpost or transition and one sentence of content. Use at least one transition that names both points. Pause before each new point. End with an internal summary. About 60 seconds.", seconds:60, text:"**Outline: “Three ways to sleep better after a night shift”**\n\n**Point 1:** Make the room dark and quiet. (Content idea: blackout curtains, earplugs.)\n\n**Point 2:** Keep the same sleep time every day. (Content idea: even on days off, if you can.)\n\n**Point 3:** Stop caffeine six hours before sleep. (Content idea: switch to water or decaf after midnight.)\n\n**Say:** a preview of all three points · a signpost or transition and one sentence for each point · at least one transition that names the last point and the next · a pause before each new point · an internal summary at the end.", rubric:["My preview named all three points","Each point started with a signpost or a transition","At least one transition named both the last point and the next","I paused before each new point","I ended with an internal summary of the three points","The take was about 60 seconds"], model:"Now that your room is dark, the second step is about time."},
+      {lab:"speak", task:"a1u8-l7-s1", textLabel:"Your card", t:"Your turn 3: the skeleton of a talk", prompt:"Use the outline on the card. Say a preview of all three points, then each point with a signpost or transition and one sentence of content. Use at least one transition that names both points. Pause before each new point. End with an internal summary. Speak for about 60 seconds.", seconds:60, text:"**Outline: “Three ways to sleep better after a night shift”**\n\n**Point 1:** Make the room dark and quiet. (Content idea: blackout curtains, earplugs.)\n\n**Point 2:** Keep the same sleep time every day. (Content idea: even on days off, if you can.)\n\n**Point 3:** Stop caffeine six hours before sleep. (Content idea: switch to water or decaf after midnight.)\n\n**Include:** a preview of all three points, a signpost or transition and one sentence for each point, at least one transition that names the last point and the next, a pause before each new point, and an internal summary at the end.", rubric:["My preview named all three points","Each point started with a signpost or a transition","At least one transition named both the last point and the next","I paused before each new point","I ended with an internal summary of the three points","The take was about 60 seconds"], model:"Now that your room is dark, the second step is about time."},
       "Play it back. If you only heard the connectives, could you draw the map of the talk? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -985,7 +985,7 @@ ICA.addUnit({
       "Each “…” marks a short pause before a new part. The summary uses the same key words as the preview (dark room, steady time, no late coffee), so listeners hear the pattern twice."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["No connectives: facts that sound like a list","Preview, signpost, transition, summary"],["One-word connectives in a talk","A full sentence that names where you are"],["Letting the slide change do the work","Say the transition in words"],["“So…” before every new idea","Vary the phrases"],["Fake questions: “You’re probably asking…”","State the next point directly"]]}
+      {table:[["Mistake","Better"],["No connectives: facts that sound like a list","Use a preview, signposts, transitions and a summary"],["One-word connectives in a talk","Use a full sentence that names where you are"],["Letting the slide change do the work","Say the transition in words"],["“So…” before every new idea","Vary the phrases"],["Fake questions: “You’re probably asking…”","State the next point directly"]]}
     ]},
     {h:"Key words", body:[
       {terms:["connective","internal-preview","internal-summary","transition-statement"]},
@@ -1005,27 +1005,27 @@ ICA.addUnit({
       {t:"They don’t: one word is always enough", why:"The textbook advises a sentence or two in speech."}]},
     {id:"a1u8-l7-x3", after:1, type:"mcq", q:"Sven’s slide changes from “Costs” to “Benefits”. What should he say?", options:[
       {t:"“So those are the costs. Now, what do we get for them?”", ok:true, why:"It closes one point and opens the next."},
-      {t:"Nothing, because the new slide shows the change clearly enough for everyone in the room", why:"A changing slide isn’t a transition. Listeners need the words."},
+      {t:"Nothing, because the slide shows the change", why:"A changing slide isn’t a transition. Listeners need the words."},
       {t:"“Next slide.”", why:"That names the slide, not the link between ideas."},
-      {t:"“Um, okay.”", why:"A filler, not a transition."}]},
+      {t:"“Um, okay.”", why:"It is a filler, not a transition."}]},
     {id:"a1u8-l7-x4", after:2, type:"spot", q:"Tap the connectives in this part of a talk.", ask:"a connective", parts:[
-      {t:"“I’ll cover two things: the cost and the time.", flag:true, why:"A preview of the two points."}," ",
-      {t:"The course costs forty dollars.", flag:false, why:"Content, not a connective."}," ",
-      {t:"That’s the cost; now for the time.", flag:true, why:"A transition from the first point to the second."}," ",
-      {t:"It takes two evenings a week.", flag:false, why:"Content."}," ",
-      {t:"So: forty dollars and two evenings.”", flag:true, why:"An internal summary."}]},
+      {t:"“I’ll cover two things: the cost and the time.", flag:true, why:"It is a preview of the two points."}," ",
+      {t:"The course costs forty dollars.", flag:false, why:"It is content, not a connective."}," ",
+      {t:"That’s the cost; now for the time.", flag:true, why:"It is a transition from the first point to the second."}," ",
+      {t:"It takes two evenings a week.", flag:false, why:"It is content, not a connective."}," ",
+      {t:"So: forty dollars and two evenings.”", flag:true, why:"It is an internal summary."}]},
     {id:"a1u8-l7-x5", after:5, type:"mcq", q:"What is wrong with “Now you’re probably wondering, what about the price? Well, I’m glad you asked!”?", options:[
       {t:"It is too short", why:"Length isn’t the problem."},
       {t:"Questions are never allowed in any part of a talk, even at the very start", why:"Real questions to the audience can work well."},
       {t:"It uses the word “price”", why:"The word is fine."},
       {t:"It puts a question in the audience’s mouth that they didn’t ask", ok:true, why:"*Exploring Public Speaking* says this kind of fake question is usually annoying."}]},
     {id:"a1u8-l7-x6", after:5, type:"sort", q:"Is each connective used well, or is there a problem?", buckets:["Used well","Problem"], items:[
-      {t:"“That’s why it matters. Now, how do we start?”", b:0, why:"A clear transition."},
+      {t:"“That’s why it matters. Now, how do we start?”", b:0, why:"This is a clear transition."},
       {t:"“So… so, the next thing, so, is…”", b:1, why:"There are too many “so”s."},
-      {t:"“Moving on: a study from 2019 found that 64 percent of people…”", b:1, why:"New evidence inside a connective; keep evidence for the points."},
-      {t:"“So far: cheaper and quicker. One more reason: it’s greener.”", b:0, why:"A summary and a signpost to the last point."},
-      {t:"“You’re probably asking yourself what comes next. Good question!”", b:1, why:"A fake question."},
-      {t:"“My last point is the simplest.”", b:0, why:"A clear signpost."}]},
+      {t:"“Moving on: a study from 2019 found that 64 percent of people…”", b:1, why:"It puts new evidence inside a connective. Keep evidence for the points."},
+      {t:"“So far: cheaper and quicker. One more reason: it’s greener.”", b:0, why:"It is a summary and a signpost to the last point."},
+      {t:"“You’re probably asking yourself what comes next. Good question!”", b:1, why:"It is a fake question."},
+      {t:"“My last point is the simplest.”", b:0, why:"This is a clear signpost."}]},
     {id:"a1u8-l7-x7", after:5, type:"mcq", q:"What can your voice do at a transition between main points?", options:[
       {t:"Speed up, to save time", why:"Rushing hides the change of part."},
       {t:"Pause briefly, then start the new point a little slower", ok:true, why:"The pause marks the end of one part; the slower start marks the new one."},
@@ -1034,8 +1034,8 @@ ICA.addUnit({
     {id:"a1u8-l7-x8", after:5, type:"order", q:"Put these connectives in the order they would come in a talk.", items:[
       {t:"“I’ll cover three things: where, when and how.”", why:"The preview comes in the opening."},
       {t:"“First, where.”", why:"A signpost starts the first point."},
-      {t:"“That’s where. Now, when?”", why:"A transition to the second point."},
-      {t:"“So: the north gate, on Saturdays.”", why:"An internal summary after two points."},
+      {t:"“That’s where. Now, when?”", why:"Then comes a transition to the second point."},
+      {t:"“So: the north gate, on Saturdays.”", why:"Then comes an internal summary after two points."},
       {t:"“My last point is how.”", why:"A signpost to the third point."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1084,7 +1084,7 @@ ICA.addUnit({
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"a) Problem: no signal, no summary, a weak last line. Better: “So, one Saturday morning, two hours, and our park is clean for the summer. Meet us at the north gate at nine, and bring gloves.”\nb) Problem: new information after the signal, which worries listeners. Better: put the price in the body. End: “In short, it’s free, it’s fast, and it’s open to everyone with a card. Try it this week.”\nc) Problem: an apology and a sudden stop. Better: plan the time so this doesn’t happen. End: “So, starting Monday: early shift at seven, late shift at three, and swaps through the app. Thanks, everyone.”", label:"Models for Your turn 1"},
+      {ex:"a) Problem: it has no signal, no summary and a weak last line. Better: “So, one Saturday morning, two hours, and our park is clean for the summer. Meet us at the north gate at nine, and bring gloves.”\nb) Problem: it adds new information after the signal, which worries listeners. Better: put the price in the body. End: “In short, it’s free, it’s fast, and it’s open to everyone with a card. Try it this week.”\nc) Problem: it ends with an apology and a sudden stop. Better: plan the time so this doesn’t happen. End: “So, starting Monday: early shift at seven, late shift at three, and swaps through the app. Thanks, everyone.”", label:"Models for Your turn 1"},
       "Each better ending signals once, restates the points, adds nothing new and gives a clear last line."
     ]},
     {h:"Worked example: back to the opening", body:[
@@ -1113,14 +1113,14 @@ ICA.addUnit({
       "Now record the closing for the first-aid talk you opened in lesson 6.",
       {h:"Your turn 3"},
       {lab:"speak", task:"a1u8-l8-s1", textLabel:"Your card", t:"Your turn 3: a closing", prompt:"Record a closing of about 30 seconds for the talk on the card. Signal the end once, restate the three main points with their key words, add nothing new, and end with a clincher that goes back to the opening question. Then pause and say “Thank you.”", seconds:30, text:"**The talk:** inviting your neighbors to a free first-aid course at the community center.\n\n**The opening was:** “Raise your hand if you’d know what to do if someone choked at dinner.”\n\n**The three main points were:**\n\n1. It’s free, with 12 places.\n\n2. It takes three Saturday mornings in April.\n\n3. You learn what to do for choking, burns, and while you wait for an ambulance.\n\n**Your closing, about 30 seconds:** signal the end once, restate the three points with their key words (free, three Saturday mornings, what you learn), add nothing new, and end with a clincher that goes back to the opening question. Then pause, and say “Thank you.”", rubric:["I signaled the end only once","I restated all three points with their key words","I didn’t add any new information","My clincher went back to the opening question","I paused before “Thank you”","The closing was about 30 seconds"], model:"So next time someone chokes at dinner, I hope you’re the one who knows what to do."},
-      "Play it back and check off the rubric. Then do the body check at a mirror, with a friend or with a second device: your last line, a pause, eyes up, and stay still. A model is at the start of the next part."
+      "Play it back and check off the rubric. Then do the body check at a mirror, with a friend or with a second device: say your last line, pause, look up, and stay still. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“So, to sum up: twelve free places, three Saturday mornings this April, and the skills to help with choking, burns, or the long minutes before an ambulance comes. At the start, I asked who would know what to do if someone choked at dinner. Next time it happens, at a dinner, in a shop or at the bus stop, I hope you’re the one who knows. … Thank you.”", label:"Model answer to Your turn 3 (about 30 seconds)"},
+      {ex:"“So, to sum up: twelve free places, three Saturday mornings this April, and the skills to help with choking, burns, or the long minutes before an ambulance comes. At the start, I asked who would know what to do if someone choked at dinner. Next time it happens, at a dinner, in a store or at the bus stop, I hope you’re the one who knows. … Thank you.”", label:"Model answer to Your turn 3 (about 30 seconds)"},
       "The model signals once (“So, to sum up”), restates the three points in one sentence with their key words (free, three Saturday mornings, choking, burns, ambulance), and goes back to the opening question. The “…” is the pause before “Thank you”."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Stopping with no signal: “…and that’s it.”","Signal once, restate, then a clincher"],["Several false endings","If you signal the end, finish"],["A new fact or problem in the closing","Put it in the body, or leave it out"],["A summary in different words from the preview","The same key words, so listeners recognize the points"],["Ending on the last question","Keep one final line for after the questions"],["Talking as you walk away","Last line, pause, “Thank you”, then move"]]}
+      {table:[["Mistake","Better"],["Stopping with no signal: “…and that’s it.”","Signal once, restate, then end with a clincher"],["Several false endings","If you signal the end, finish"],["A new fact or problem in the closing","Put it in the body, or leave it out"],["A summary in different words from the preview","Use the same key words, so listeners recognize the points"],["Ending on the last question","Keep one final line for after the questions"],["Talking as you walk away","Say your last line, pause, say “Thank you”, then move"]]}
     ]},
     {h:"Key words", body:[
       {terms:["end-signal","false-ending","clincher","serial-position-effect"]},
@@ -1153,10 +1153,10 @@ ICA.addUnit({
       ["“Remember the flat tire I told you about at the start? This time, I fixed it myself.”","Back to the opening","It returns to the story from the start."],
       ["“If we don’t look after this river, who will?”","A question","It leaves listeners thinking."]]},
     {id:"a1u8-l8-x6", after:3, type:"mcq", q:"Wen’s talk asks colleagues to join a charity run. Which clincher fits best?", options:[
-      {t:"“Thank you for listening to my talk about the charity run.”", why:"Polite, but it doesn’t ask for anything."},
+      {t:"“Thank you for listening to my talk about the charity run.”", why:"It is polite, but it doesn’t ask for anything."},
       {t:"“The sign-up link is in today’s email. Join our team by Friday.”", ok:true, why:"A specific call to action: what to do, how and by when."},
       {t:"“Running has a long and interesting history going back to the ancient world and beyond.”", why:"New material, and it doesn’t ask for action."},
-      {t:"“That’s all.”", why:"An abrupt ending with no clincher."}]},
+      {t:"“That’s all.”", why:"It is an abrupt ending with no clincher."}]},
     {id:"a1u8-l8-x7", after:7, type:"mcq", q:"Mona’s talk ends with questions. The last question is about parking. What should she do next?", options:[
       {t:"Leave right after answering it", why:"Then the talk ends on a small detail."},
       {t:"Start a new main point she forgot", why:"That adds new material at the end."},
@@ -1167,7 +1167,7 @@ ICA.addUnit({
       {t:"Talking while walking back to your seat", b:1, why:"*Exploring Public Speaking* advises against it."},
       {t:"Looking at the listeners as you say the last line", b:0, why:"It connects you with them at the end."},
       {t:"Shaking your head because you made a mistake", b:1, why:"It tells listeners you were unhappy with the talk."},
-      {t:"Saying “Thank you” and then stopping", b:0, why:"A clean end."},
+      {t:"Saying “Thank you” and then stopping", b:0, why:"It is a clean end."},
       {t:"Saying “Sorry, that was a mess”", b:1, why:"An apology spoils a good ending."}]}
    ],
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1242,7 +1242,7 @@ ICA.addUnit({
     ]},
     {h:"From page to voice, out loud", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u8-l9-s1", textLabel:"Your card", t:"Your turn 3: page to voice", prompt:"First read the written notice on the card aloud exactly as written, in about 30 seconds. Then say the same information for the ear in about 30 seconds, without reading word for word. Start with the most important fact. Use short sentences, “you” or “we” and everyday words, and say the times simply. About 60 seconds in total.", seconds:60, text:"**Part 1: read this aloud exactly as written.**\n\n“NOTICE: Pursuant to the annual maintenance schedule, the water supply to Buildings A to C will be suspended on Thursday, March 14, between 09:00 and 15:30. Residents are advised to store sufficient water for drinking and cooking prior to the aforementioned period. Any inquiries should be directed to the building management office.”\n\n**Part 2: now say it for the ear.** Don’t read. Start with the most important fact. Use short sentences, “you” or “we”, everyday words, and say the times simply.", rubric:["In Part 2, my first sentence gave the most important fact","In Part 2, my sentences were short, one idea each","In Part 2, I used “you” or “we”","In Part 2, I used everyday words, not “pursuant” or “aforementioned”","In Part 2, I said the times simply, like “nine to three-thirty”","Each part was about 30 seconds"], model:"On Thursday, March 14, there’ll be no water in Buildings A, B and C from nine to three-thirty."},
+      {lab:"speak", task:"a1u8-l9-s1", textLabel:"Your card", t:"Your turn 3: page to voice", prompt:"First read the written notice on the card aloud exactly as written, in about 30 seconds. Then say the same information for the ear in about 30 seconds, without reading word for word. Start with the most important fact. Use short sentences, “you” or “we” and everyday words, and say the times simply. That is about 60 seconds in total.", seconds:60, text:"**Part 1: read this aloud exactly as written.**\n\n“NOTICE: Pursuant to the annual maintenance schedule, the water supply to Buildings A to C will be suspended on Thursday, March 14, between 09:00 and 15:30. Residents are advised to store sufficient water for drinking and cooking prior to the aforementioned period. Any inquiries should be directed to the building management office.”\n\n**Part 2: now say it for the ear.** Don’t read. Start with the most important fact. Use short sentences, “you” or “we”, everyday words, and say the times simply.", rubric:["In Part 2, my first sentence gave the most important fact","In Part 2, my sentences were short, one idea each","In Part 2, I used “you” or “we”","In Part 2, I used everyday words, not “pursuant” or “aforementioned”","In Part 2, I said the times simply, like “nine to three-thirty”","Each part was about 30 seconds"], model:"On Thursday, March 14, there’ll be no water in Buildings A, B and C from nine to three-thirty."},
       "Play both parts. Which one would you rather hear on a busy morning? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1250,7 +1250,7 @@ ICA.addUnit({
       "The model’s first sentence is the fact listeners must know: no water, when, where. There is no lead-in such as “Here’s something to plan for” before it. It drops “pursuant” and “aforementioned”, turns “09:00” into “nine in the morning”, and gives a simple action: fill some bottles."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Long sentences with clauses in the middle","One idea per sentence"],["Many exact numbers","One or two, rounded honestly or made human"],["Page words: “above”, “i.e.”, “the aforementioned”","Say what you mean in everyday words"],["“It has been decided…”","Say who decided, or use “we”"],["Saying the main point only once","Plan to say it at the start, in the body and at the end"],["Never reading the draft aloud","Read it aloud; fix stumbles and long breaths"]]}
+      {table:[["Mistake","Better"],["Long sentences with clauses in the middle","Use one idea per sentence"],["Many exact numbers","Use one or two, rounded honestly or made human"],["Page words: “above”, “i.e.”, “the aforementioned”","Say what you mean in everyday words"],["“It has been decided…”","Say who decided, or use “we”"],["Saying the main point only once","Plan to say it at the start, in the body and at the end"],["Never reading the draft aloud","Read it aloud; fix stumbles and long breaths"]]}
     ]},
     {h:"Key words", body:[
       {terms:["oral-style","planned-redundancy"]}
@@ -1261,19 +1261,19 @@ ICA.addUnit({
       {t:"Shorter sentences and more contractions", ok:true, why:"Both are on the book’s list of oral features."},
       {t:"Longer sentences", why:"Spoken sentences tend to be shorter."},
       {t:"Fewer words about the speaker, like “I” and “me”", why:"Speech uses more of them."},
-      {t:"More long, formal words borrowed from Latin and Greek, such as “aforementioned”", why:"Speech tends to use shorter, everyday words."}]},
+      {t:"More long, formal words, such as “aforementioned”", why:"Speech tends to use shorter, everyday words."}]},
     {id:"a1u8-l9-x2", after:1, type:"mcq", q:"Which sentence is easiest to follow when heard once?", options:[
       {t:"“Because of the storm, which caused damage to several roads in the north of the county, the bus will be late.”", why:"The main fact comes after a long clause."},
       {t:"“Lateness of the bus is expected due to storm damage.”", why:"Heavy nouns (“lateness”, “damage”) and no clear subject doing an action."},
       {t:"“The bus, due to roads in the north that the storm damaged, will be late.”", why:"The verb comes very late."},
       {t:"“The bus will be late. The storm damaged some roads in the north.”", ok:true, why:"The main fact comes first, with one idea per sentence."}]},
     {id:"a1u8-l9-x3", after:1, type:"match", q:"Match each written phrase with a spoken version.", pairs:[
-      ["“Residents are advised to…”","“Please…”","Direct and personal."],
-      ["“Prior to the commencement of the session”","“Before we start”","Everyday words."],
-      ["“The implementation of the change”","“When we make the change”","A verb instead of a heavy noun."],
+      ["“Residents are advised to…”","“Please…”","It is direct and personal."],
+      ["“Prior to the commencement of the session”","“Before we start”","It uses everyday words."],
+      ["“The implementation of the change”","“When we make the change”","It uses a verb instead of a heavy noun."],
       ["“As indicated above”","“As I said a minute ago”","Listeners have no page to look up at."]]},
     {id:"a1u8-l9-x4", after:2, type:"mcq", q:"A report says 1,947 of 8,012 members voted. What is the best way to say this in a short talk?", options:[
-      {t:"“One thousand, nine hundred and forty-seven out of eight thousand and twelve members voted.”", why:"Exact, but hard to take in by ear."},
+      {t:"“One thousand, nine hundred and forty-seven out of eight thousand and twelve members voted.”", why:"It is exact, but hard to take in by ear."},
       {t:"“About one in four members voted.”", ok:true, why:"1,947 ÷ 8,012 is about 24 percent: honest, and easy to picture."},
       {t:"“Almost half of the members voted.”", why:"That isn’t honest: it is about a quarter."},
       {t:"“Lots of members voted.”", why:"It is too vague: listeners learn nothing."}]},
@@ -1281,18 +1281,18 @@ ICA.addUnit({
     {id:"a1u8-l9-x6", after:6, type:"mcq", q:"What is planned redundancy?", options:[
       {t:"Repeating and restating key parts on purpose, so listeners can follow and remember", ok:true, why:"Previews, connectives, summaries and a returning key phrase are all planned redundancy."},
       {t:"Saying the same sentence many times because you forgot your notes", why:"That is not planned."},
-      {t:"Leaving out the conclusion because the audience already heard the main points in the body", why:"The opposite: the conclusion restates the points."},
+      {t:"Leaving out the conclusion because the audience already heard the main points in the body", why:"It is the opposite: the conclusion restates the points."},
       {t:"Using extra slides", why:"Slides aren’t the point; spoken repetition is."}]},
     {id:"a1u8-l9-x7", after:8, type:"spot", q:"Tap the phrases that belong on a page, not in a talk.", ask:"page style", parts:[
       {t:"“As outlined in section 2,", flag:true, why:"Listeners have no sections. Say “As I said earlier”."}," ",
-      {t:"the café opens at eight.", flag:false, why:"Clear and spoken."}," ",
-      {t:"Said café", flag:true, why:"Legal-style writing. Say “The café”."}," ",
-      {t:"has new tables", flag:false, why:"Clear and spoken."}," ",
-      {t:"(cf. last year’s layout).", flag:true, why:"A written reference. Say “unlike last year”."}," ",
-      {t:"Come and try them!”", flag:false, why:"Direct and spoken."}]},
+      {t:"the café opens at eight.", flag:false, why:"It is clear and spoken."}," ",
+      {t:"Said café", flag:true, why:"It is legal-style writing. Say “The café”."}," ",
+      {t:"has new tables", flag:false, why:"It is clear and spoken."}," ",
+      {t:"(cf. last year’s layout).", flag:true, why:"It is a written reference. Say “unlike last year”."}," ",
+      {t:"Come and try them!”", flag:false, why:"It is direct and spoken."}]},
     {id:"a1u8-l9-x8", after:9, type:"mcq", q:"You read your draft aloud and run out of breath in the middle of a sentence. What does that usually tell you?", options:[
       {t:"You need to speak faster", why:"Speed makes it harder for listeners, not easier."},
-      {t:"You should take a deep breath before every single sentence in the whole talk", why:"Better breathing helps, but a sentence that needs two breaths is usually too long."},
+      {t:"You should take a deep breath before every sentence", why:"Better breathing helps, but a sentence that needs two breaths is usually too long."},
       {t:"The sentence holds more than one idea; split it", ok:true, why:"One idea per breath group is easier to say and to hear."},
       {t:"Nothing: written drafts always sound like that", why:"Reading aloud is how you find and fix these sentences."}]}
    ],
@@ -1317,7 +1317,7 @@ ICA.addUnit({
     {h:"Four ways to deliver a talk", body:[
       {lead:"Once a talk is planned, you need to decide how you will carry it to the front of the room."},
       "*Exploring Public Speaking* describes four methods:",
-      {table:[["Method","Strength","Risk"],["[[manuscript-delivery|Manuscript]]: reading a full script","Every word is exact","Eyes stay on the page; it often sounds flat"],["[[memorized-delivery|Memorized]]: a script learned by heart","No notes; free hands and eyes","Takes a lot of time; one lost line can stop you; it can sound recited"],["Impromptu: no preparation","Natural and quick","Easy to ramble or lose the point"],["[[extemporaneous-delivery|Extemporaneous]]: planned and practiced, spoken from brief notes","Sounds like conversation; easy to adjust; eyes on the listeners","Needs real practice, not just one look the night before"]]},
+      {table:[["Method","Strength","Risk"],["[[manuscript-delivery|Manuscript]]: reading a full script","Every word is exact","Your eyes stay on the page, and it often sounds flat"],["[[memorized-delivery|Memorized]]: a script learned by heart","There are no notes, so your hands and eyes are free","It takes a lot of time, one lost line can stop you, and it can sound recited"],["Impromptu: no preparation","It is natural and quick","It is easy to ramble or lose the point"],["[[extemporaneous-delivery|Extemporaneous]]: planned and practiced, spoken from brief notes","It sounds like conversation, it is easy to adjust, and your eyes stay on the listeners","It needs real practice, not just one look the night before"]]},
       "Impromptu speaking has its own tools, like PREP from lesson 5. Unit 12 practices it. This lesson is about the other three."
     ]},
     {h:"When a script is right", body:[
@@ -1359,7 +1359,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {list:["**a) Impromptu.** There is no time to prepare. A quick PREP answer works well.","**b) Manuscript.** Safety wording must be exact and the same every time.","**c) Extemporaneous.** You have time to plan and practice, and listeners will ask questions.","**d) Manuscript,** or a very full outline. Strong emotion can make you lose your words, and a written page is a safety net. It is fine to look down.","**e) Extemporaneous.** A short card with the guest’s name, two facts and the title of the talk. Check the name’s pronunciation first."]},
+      {list:["**a) Impromptu.** There is no time to prepare. A quick PREP answer works well.","**b) Manuscript.** Safety wording must be exact and the same every time.","**c) Extemporaneous.** You have time to plan and practice, and listeners will ask questions.","**d) Manuscript,** or a very full outline. Strong emotion can make you lose your words, and a written page is a safety net. It is fine to look down.","**e) Extemporaneous.** Use a short card with the guest’s name, two facts and the title of the talk. Check the name’s pronunciation first."]},
       "Situation (d) shows that the choice depends on the speaker as well as the event. Some people give tributes from brief notes. Choose what lets you speak calmly."
     ]},
     {h:"Rehearse with your notes", body:[
@@ -1378,7 +1378,7 @@ ICA.addUnit({
       "The first and last lines are exactly as written on the card. The middle uses the key words, but the sentences are new and conversational. Your middle sentences will be different, and that is the point."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Taking the full preparation outline to the front","A short card of key words"],["Reading a script with eyes down the whole time","Use notes, or rehearse the script until you can look up"],["Memorizing every word of a short talk","Memorize the first and last lines; practice the ideas"],["Practicing silently in your head","Out loud, standing, timed, with your real notes"],["Cards with long sentences in small letters","Key words in large letters, numbered cards"]]}
+      {table:[["Mistake","Better"],["Taking the full preparation outline to the front","Take a short card of key words"],["Reading a script with eyes down the whole time","Use notes, or rehearse the script until you can look up"],["Memorizing every word of a short talk","Memorize the first and last lines; practice the ideas"],["Practicing silently in your head","Practice out loud, standing and timed, with your real notes"],["Cards with long sentences in small letters","Write key words in large letters, and number the cards"]]}
     ]},
     {h:"Key words", body:[
       {terms:["extemporaneous-delivery","manuscript-delivery","memorized-delivery","preparation-outline","speaking-outline"]}
@@ -1387,23 +1387,23 @@ ICA.addUnit({
    try:[
     {id:"a1u8-l10-x1", after:0, type:"match", q:"Match each delivery method with its description.", pairs:[
       ["Manuscript","Reading a full written script","Every word is on the page."],
-      ["Memorized","Reciting a script learned by heart","No notes, but every word is fixed."],
-      ["Impromptu","Speaking with no preparation","No planning time at all."],
+      ["Memorized","Reciting a script learned by heart","There are no notes, but every word is fixed."],
+      ["Impromptu","Speaking with no preparation","There is no planning time at all."],
       ["Extemporaneous","Speaking from brief notes after planning and practice","Prepared, but the words are chosen as you speak."]]},
     {id:"a1u8-l10-x2", after:0, type:"mcq", q:"What is the biggest risk of memorizing a whole talk?", options:[
       {t:"You will speak too slowly", why:"Memorized talks are more often rushed."},
-      {t:"Your listeners will be able to tell straight away that you have practiced the talk", why:"Practice is good. The risk is losing your place."},
+      {t:"Your listeners will know that you practiced", why:"Practice is good. The risk is losing your place."},
       {t:"You will have too much eye contact", why:"Eye contact isn’t the problem."},
       {t:"If you lose one line, it is hard to find your way back", ok:true, why:"The textbook notes that going blank in a memorized talk is very hard to recover from."}]},
     {id:"a1u8-l10-x3", after:1, type:"mcq", q:"Which situation is best for a full script?", options:[
       {t:"A quick update at the weekly team meeting", why:"Notes are better; a script would sound stiff."},
       {t:"A statement to reporters about a product recall", ok:true, why:"The exact wording matters, legally and for safety."},
       {t:"Answering a customer’s question at the counter", why:"There is no time for a script."},
-      {t:"Chatting with new colleagues at lunch about your weekend and your favorite places in town", why:"That is conversation, not a talk."}]},
+      {t:"Chatting with new colleagues at lunch", why:"That is conversation, not a talk."}]},
     {id:"a1u8-l10-x4", after:2, type:"sort", q:"Where does each item belong?", buckets:["Preparation outline","Speaking card"], items:[
       {t:"Every main point written as a full sentence", b:0, why:"The full plan uses sentences."},
-      {t:"“PAUSE” in large letters", b:1, why:"A delivery cue for the moment you speak."},
-      {t:"The specific purpose: “After my talk, my neighbors will…”", b:0, why:"A planning tool, not something to say."},
+      {t:"“PAUSE” in large letters", b:1, why:"It is a delivery cue for the moment you speak."},
+      {t:"The specific purpose: “After my talk, my neighbors will…”", b:0, why:"It is a planning tool, not something to say."},
       {t:"Key words such as “Pine St: 40 tools”", b:1, why:"Short cues you can read at a glance."},
       {t:"Full transitions between all points", b:0, why:"Written out while planning; on the card, an arrow or a few words is enough."},
       {t:"Arrows (→) as reminders of the connectives", b:1, why:"On the card, an arrow is enough to remind you of a transition you planned in full."}]},
@@ -1416,7 +1416,7 @@ ICA.addUnit({
       {t:"Your first and last sentences", ok:true, why:"They help you start and finish strongly."},
       {t:"Every example you plan to give", why:"Key words are enough for examples you know."},
       {t:"Your transitions, word for word", why:"A few words or an arrow usually reminds you."},
-      {t:"Nothing at all: the whole card should be completely blank", why:"Then it isn’t a speaking card."}]},
+      {t:"Nothing: leave the card blank", why:"Then it isn’t a speaking card."}]},
     {id:"a1u8-l10-x7", after:9, type:"mcq", q:"Which practice is closest to the advice in *Exploring Public Speaking*?", options:[
       {t:"Reading the outline silently several times the night before", why:"Silent reading doesn’t practice speaking."},
       {t:"Writing the talk out by hand five times", why:"That practices writing, not speaking."},
@@ -1448,7 +1448,7 @@ ICA.addUnit({
    learn:[
     {h:"Your planning toolkit", body:[
       {lead:"Here is the unit as one checklist, in planning order."},
-      {table:[["Lesson","The habit"],["1 Purpose","One sentence: after my talk, these listeners will know, feel or do one thing"],["2 Audience","Who they are, what they think, the situation"],["3 Topic","Climb down the ladder; make a time budget"],["4 Main points","Two or three, full sentences, each with support"],["5 Patterns","An order that fits the purpose; PREP for short answers"],["6 Openings","Attention-getter, link, preview; no “My talk is about…”"],["7 Connectives","Preview, signposts, transitions, summary"],["8 Closings","Signal once, restate, clincher"],["9 The ear","Short sentences, few numbers, planned repetition"],["10 Notes","Plan in full, speak from key words, rehearse aloud"]]},
+      {table:[["Lesson","The habit"],["1 Purpose","Write one sentence: after my talk, these listeners will know, feel or do one thing"],["2 Audience","Ask who they are, what they think, and what the situation is"],["3 Topic","Climb down the ladder; make a time budget"],["4 Main points","Choose two or three, as full sentences, each with support"],["5 Patterns","Choose an order that fits the purpose; use PREP for short answers"],["6 Openings","Use an attention-getter, a link and a preview; don’t start with “My talk is about…”"],["7 Connectives","Use a preview, signposts, transitions and a summary"],["8 Closings","Signal the end once, restate the points, and end with a clincher"],["9 The ear","Use short sentences, few numbers and planned repetition"],["10 Notes","Plan in full, speak from key words, rehearse aloud"]]},
       "You don’t need to remember it all. The planning card in Your turn 1 asks for each step in turn."
     ]},
     {h:"Choose a topic", body:[
@@ -1510,7 +1510,7 @@ ICA.addUnit({
       "The next units build on this one. Unit 9 is about explaining and informing, Unit 10 about persuasion and Unit 11 about discussion and debate. Unit 12 covers stories, speaking without preparation, and nerves. For slides that support your talk, see the Digital Foundations unit “Presentations people remember” ({{presentation-planning}})."
     ]},
     {h:"Common mistakes in practice", body:[
-      {table:[["Mistake","Better"],["Recording before any run-through","One timed run aloud first"],["Speaking from the full planning card","A short speaking card of key words"],["Trying to fix everything in the next take","One change per take"],["Judging a take as “good” or “bad”","Check specific parts: first line, preview, connectives, last line, time"],["Comparing yourself with other speakers","Compare your final take with your own start"]]}
+      {table:[["Mistake","Better"],["Recording before any run-through","Do one timed run aloud first"],["Speaking from the full planning card","Speak from a short card of key words"],["Trying to fix everything in the next take","Make one change per take"],["Judging a take as “good” or “bad”","Check specific parts: first line, preview, connectives, last line, time"],["Comparing yourself with other speakers","Compare your final take with your own start"]]}
     ]},
     {h:"Key words", body:[
       {terms:["central-idea","preview-statement","connective","clincher"]},
@@ -1520,12 +1520,12 @@ ICA.addUnit({
    try:[
     {id:"a1u8-l11-x1", after:0, type:"match", q:"Match each problem with the habit that fixes it.", pairs:[
       ["“Today I’ll talk about volunteering.”","An attention-getter, then a link","Start with a reason to listen."],
-      ["Five main points in 3 minutes","Two or three points with support","Fewer points, better remembered."],
+      ["Five main points in 3 minutes","Two or three points with support","Fewer points are easier to remember."],
       ["Facts that sound like a list","Signposts and transitions","Show where each point starts."],
-      ["“So yeah, that’s it.”","Signal once, restate, clincher","A clear, strong ending."],
-      ["Reading every word with eyes down","A speaking card of key words","Eyes on the listeners."]]},
+      ["“So yeah, that’s it.”","Signal once, restate, then a clincher","It gives a clear, strong ending."],
+      ["Reading every word with eyes down","A speaking card of key words","Your eyes can stay on the listeners."]]},
     {id:"a1u8-l11-x2", after:3, type:"mcq", q:"Which pattern does Kwame’s planning card use?", options:[
-      {t:"Time order: what happened first, next and last at the food bank that morning", why:"The story is in the opening, but the points are reasons."},
+      {t:"Time order: first, next and last", why:"The story is in the opening, but the points are reasons."},
       {t:"Topics: three reasons, with the strongest last", ok:true, why:"Each point is a reason, and he saves the most important for the end."},
       {t:"Comparison", why:"He doesn’t compare two options."},
       {t:"PREP", why:"PREP fits a short answer; this is a 3-minute talk with three reasons."}]},
@@ -1533,23 +1533,23 @@ ICA.addUnit({
       {t:"Details inside the main points", ok:true, why:"Cut extra examples or background, and keep the structure."},
       {t:"The closing", why:"The closing is what listeners remember. Keep it."},
       {t:"The preview", why:"The preview takes a few seconds and helps listeners a lot."},
-      {t:"Nothing: just speak faster on the day, so that you finish on time", why:"Rushing makes the talk harder to follow."}]},
+      {t:"Nothing: just speak faster on the day", why:"Rushing makes the talk harder to follow."}]},
     {id:"a1u8-l11-x4", after:4, type:"mcq", q:"In her run-through, Yuki’s opening story takes 50 seconds of her 3 minutes. What is the best change?", options:[
       {t:"Keep it: stories are always good", why:"A good story is too long if it takes over a quarter of the talk."},
       {t:"Remove the closing to make room for the long story", why:"The closing matters as much as the opening."},
       {t:"Shorten the story to two or three sentences", ok:true, why:"An opening of about 20 to 30 seconds leaves time for the points."},
       {t:"Add a second story to balance it", why:"That makes the opening even longer."}]},
     {id:"a1u8-l11-x5", after:6, type:"spot", q:"In this part of Kwame’s talk, tap the connectives.", ask:"a connective", parts:[
-      {t:"“So starting is easy.", flag:true, why:"An internal summary of point 1."}," ",
-      {t:"But what do you get out of it?", flag:true, why:"A question that works as a transition."}," ",
-      {t:"That’s my second reason:", flag:true, why:"A signpost."}," ",
-      {t:"it’s good for you.", flag:false, why:"The point itself."}," ",
-      {t:"You meet people you would never meet at work.”", flag:false, why:"Support for the point."}]},
+      {t:"“So starting is easy.", flag:true, why:"It is an internal summary of point 1."}," ",
+      {t:"But what do you get out of it?", flag:true, why:"It is a question that works as a transition."}," ",
+      {t:"That’s my second reason:", flag:true, why:"It is a signpost."}," ",
+      {t:"it’s good for you.", flag:false, why:"This is the point itself."}," ",
+      {t:"You meet people you would never meet at work.”", flag:false, why:"It is support for the point."}]},
     {id:"a1u8-l11-x6", after:7, type:"mcq", q:"Which review note is most useful for your next take?", options:[
       {t:"“It was okay.”", why:"It is too general to act on."},
-      {t:"“I sounded nervous, I think, and maybe a bit too quiet in some places.”", why:"A feeling, without one clear change."},
+      {t:"“I sounded nervous, I think, and maybe a bit too quiet in some places.”", why:"It is a feeling, without one clear change."},
       {t:"“It was shorter than Kwame’s.”", why:"Comparing with someone else doesn’t tell you what to change."},
-      {t:"“No preview. Next: add ‘I’ll give you three reasons’ after the story.”", ok:true, why:"Specific, and it names one change."}]},
+      {t:"“No preview. Next: add ‘I’ll give you three reasons’ after the story.”", ok:true, why:"It is specific, and it names one change."}]},
     {id:"a1u8-l11-x7", after:10, type:"mcq", q:"When you compare your starting and final recordings, what is most useful to listen for?", options:[
       {t:"Whether you sound like someone from another country", why:"Sounding like anyone else was never the goal."},
       {t:"Specific planning habits: first line, one clear message, signposts, last line, time", ok:true, why:"These are the habits from this unit, and you can check each one."},
@@ -1571,7 +1571,7 @@ ICA.addUnit({
      starter:[
       "A topic is what a talk is about. It doesn’t tell you what to say. Before planning, write one sentence for yourself: “After my talk, these listeners will know, feel or do one thing.” That is the specific purpose.",
       "Then write the sentence you will actually say to the listeners: the central idea. It gives your main message in words they can repeat.",
-      {key:"Purpose for you, central idea for them: one sentence each."}
+      {key:"The purpose is for you, and the central idea is for them. Write one sentence for each."}
      ],
      builder:[
       "Public-speaking textbooks such as *Exploring Public Speaking* (Tucker, Barton and others) build a talk from three statements: the general purpose (to inform, persuade, connect or entertain), the specific purpose, and the central idea, also called the main idea statement.",
@@ -1613,7 +1613,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "A good topic fits three things: you (what you know and care about), the listeners (what they need) and the occasion (why everyone is there, and how long you have).",
-      "Most topics start too big. Go down a ladder, one step at a time: food → food waste → food waste at home → three habits that halved our family’s food waste. Stop when two or three points fit the time.",
+      "Most topics start too big. Go down a ladder, one step at a time: from food to food waste, then to food waste at home, then to three habits that halved our family’s food waste. Stop when two or three points fit the time.",
       {key:"Smaller topics make better talks."}
      ],
      builder:[
@@ -1634,7 +1634,7 @@ ICA.addUnit({
      starter:[
       "Listeners can’t reread, and they can keep only a few groups of ideas in mind at once. So a short talk needs two or three main points, not ten facts.",
       "Each main point is a full sentence that supports your central idea, with one example, story, number or comparison.",
-      {key:"Two or three points, each with support."}
+      {key:"Plan two or three points, each with support."}
      ],
      builder:[
       "*Exploring Public Speaking* treats organizing as three steps: grouping similar ideas, labeling each group, and ordering the groups. Ideas that fit no group may not belong in the talk.",
@@ -1676,7 +1676,7 @@ ICA.addUnit({
      starter:[
       "The first sentence should give listeners a reason to listen. Good first lines are a short story, a question, a surprising fact you have checked, or a sentence about the listeners themselves.",
       "Avoid starting with “My name is… and my talk is about…”, apologies, or a dictionary definition. After the first line, link it to your topic and say what is coming.",
-      {key:"Attention, link, preview: in about 20 seconds."}
+      {key:"Get attention, link it to the topic and preview your points, all in about 20 seconds."}
      ],
      builder:[
       "*Exploring Public Speaking* (Chapter 8) gives an introduction five jobs: get attention, show credibility, build rapport, give the topic and central idea, and preview the main points. It suggests about 10 to 15 percent of the talk for the introduction, and writing it after the body.",
@@ -1716,7 +1716,7 @@ ICA.addUnit({
      starter:[
       "A good closing does three things: it signals the end, it restates the main points, and it ends with a strong last line called a clincher.",
       "Signal the end only once. Don’t add anything new. Then say your last line, pause, and say “Thank you” or simply stop.",
-      {key:"Signal once, restate, clinch, stop."}
+      {key:"Signal the end once, restate your points, give your clincher, and stop."}
      ],
      builder:[
       "*Exploring Public Speaking* (Chapter 8) suggests about 10 percent of the talk for the conclusion. “In conclusion” is clear, but some listeners switch off when they hear it, so you can also go straight to a summary that sounds final. Repeated endings (“Finally… and one last thing…”) are a false ending.",
@@ -1766,7 +1766,7 @@ ICA.addUnit({
      ],
      pro:[
       "Chapter 6 of the same book separates the preparation outline (the full plan in sentences: purpose, introduction, central idea and preview, main points with support, connectives, conclusion) from the speaking outline (key words, large letters, cues such as PAUSE, a few numbered cards). The more you carry, the more you look down.",
-      "Practice advice from Chapter 11: out loud, standing, with your real notes, for time, with a listener, and recorded. Practice ideas, not sentences; small differences between runs are normal."
+      "Chapter 11 advises practicing out loud, standing, with your real notes, for time, with a listener, and with a recording. Practice ideas, not sentences; small differences between runs are normal."
      ]},
     related:["presenter-view","writing-for-the-ear","eye-contact","organizational-patterns"],
     read:[{book:"eps", where:"Chapter 11 “Delivery”, sections 11.2 and 11.4; Chapter 6, Section 6.4 “Outlining”"}],
@@ -1816,12 +1816,12 @@ ICA.addUnit({
    {id:"a1u8-q02", lesson:"a1u8-l1", level:2, q:"Chiara writes: “After my talk, the new members will know how to book the club’s tennis courts.” Which check does it pass best?", options:[
      {t:"It has one audience, one result and one topic", ok:true, why:"All three are clear, so she can plan from it."},
      {t:"It names the general purpose", why:"It does not use the word “inform”, though the aim is clear."},
-     {t:"It is short enough to fit on a slide, which is the most important thing about a purpose", why:"Slides aren’t the test."},
+     {t:"It is short enough to fit on a slide, so it is clear", why:"Slides aren’t the test."},
      {t:"It uses the word “and”", why:"It doesn’t, and that is a good thing."}]},
    {id:"a1u8-q03", lesson:"a1u8-l1", level:2, q:"Which purpose sentence has the wrong verb for its content?", options:[
-     {t:"“To persuade my team to try a stand-up meeting on Mondays.”", why:"Persuasive verb, persuasive content."},
-     {t:"“To inform my neighbors about the new trash collection days.”", why:"Informative verb, informative content."},
-     {t:"“To entertain the guests with the story of how the couple met.”", why:"A fitting verb for a toast."},
+     {t:"“To persuade my team to try a stand-up meeting on Mondays.”", why:"The verb is persuasive, and so is the content."},
+     {t:"“To inform my neighbors about the new trash collection days.”", why:"The verb is informative, and so is the content."},
+     {t:"“To entertain the guests with the story of how the couple met.”", why:"It uses a fitting verb for a toast."},
      {t:"“To inform my classmates why they should stop buying bottled water.”", ok:true, why:"“Why they should” is persuasive, so “to inform” doesn’t match."}]},
    {id:"a1u8-q04", lesson:"a1u8-l1", level:3, q:"Rui’s topic is the company’s new parental leave policy. He wants colleagues to apply for it on time. What should his central idea do?", options:[
      {t:"Name the topic only: “My talk is about parental leave.”", why:"A topic isn’t a message."},
@@ -1829,12 +1829,12 @@ ICA.addUnit({
      {t:"Explain the full history of the policy since it started, so nothing is left out", why:"That doesn’t serve the purpose of applying on time."},
      {t:"Stay vague, so nobody is offended", why:"Vague messages don’t lead to action."}]},
    {id:"a1u8-q05", lesson:"a1u8-l1", level:1, q:"The KISS rule says “Keep It Simple, Speaker”: one topic per purpose. Which purpose sentence breaks it?", options:[
-     {t:"“After my talk, my team will know how to use the new printer.”", why:"One audience, one result, one topic."},
+     {t:"“After my talk, my team will know how to use the new printer.”", why:"It has one audience, one result and one topic."},
      {t:"“After my talk, the club will know the rules, the budget and next year’s plans.”", ok:true, why:"Three topics joined by “and”: that is three talks."},
-     {t:"“After my toast, the guests will feel proud of Ana’s hard work.”", why:"One feeling about one person."},
-     {t:"“After my talk, my neighbors will try the new recycling bins this week.”", why:"One clear action."}]},
+     {t:"“After my toast, the guests will feel proud of Ana’s hard work.”", why:"It names one feeling about one person."},
+     {t:"“After my talk, my neighbors will try the new recycling bins this week.”", why:"It asks for one clear action."}]},
    {id:"a1u8-q06", lesson:"a1u8-l1", level:3, q:"Dong-hyun has 2 minutes at a team meeting. His notes include a request for help with a deadline, a story about his vacation and the new coffee machine. His purpose is to get two people to help with the deadline. What should he do?", options:[
-     {t:"Keep all three, because colleagues like variety and a vacation story will make him seem friendly", why:"Two of them don’t serve the purpose and take time from it."},
+     {t:"Keep all three, because colleagues like variety", why:"Two of them don’t serve the purpose and take time from it."},
      {t:"Start with the coffee machine to warm up", why:"A warm-up that has nothing to do with the request wastes his short time."},
      {t:"Keep the request and leave out the other two", ok:true, why:"Anything that doesn’t serve the purpose distracts from it."},
      {t:"Leave out the request because it might sound demanding", why:"The request is the purpose."}]},
@@ -1850,11 +1850,11 @@ ICA.addUnit({
      {t:"Tell a joke about safety rules", why:"A joke may seem to dismiss their view."}]},
    {id:"a1u8-q09", lesson:"a1u8-l2", level:2, q:"An organizer says, “Most of the audience are engineers.” What is the most useful next step?", options:[
      {t:"Fill the talk with technical terms to sound credible", why:"That treats the fact as an answer, and some listeners may not share your field."},
-     {t:"Avoid all numbers, because engineers find talks boring", why:"A stereotype, not a check."},
+     {t:"Avoid all numbers, because engineers find talks boring", why:"It is a stereotype, not a check."},
      {t:"Ask what kind of engineers, and what they already know about the topic", ok:true, why:"The fact becomes a question you can check."},
      {t:"Change the topic to engineering, since that is what the audience knows best", why:"The topic should come from the purpose."}]},
    {id:"a1u8-q10", lesson:"a1u8-l2", level:1, q:"What does WIIFM stand for?", options:[
-     {t:"What’s In It For Me?", ok:true, why:"The question every listener asks, even silently."},
+     {t:"What’s In It For Me?", ok:true, why:"It is the question every listener asks, even silently."},
      {t:"When Is It Finished, Mostly?", why:"That is not the phrase."},
      {t:"What Interests Increase Focus Most?", why:"That is not the phrase."},
      {t:"Words In, Ideas For Me", why:"That is not the phrase."}]},
@@ -1866,58 +1866,58 @@ ICA.addUnit({
    {id:"a1u8-q12", lesson:"a1u8-l2", level:2, q:"Which version of a sentence fits a general audience at a community meeting?", options:[
      {t:"“The new HVAC system will reduce kWh consumption by 20 percent.”", why:"Two short forms many people won’t know."},
      {t:"“The new heating and cooling will use a fifth less electricity.”", ok:true, why:"Everyday words and a number that is easy to picture."},
-     {t:"“The building’s energy optimization will be implemented in Q3.”", why:"Heavy nouns and a business short form."},
-     {t:"“HVAC upgrades go live in Q3, per the facilities roadmap.”", why:"Jargon and short forms."}]},
+     {t:"“The building’s energy optimization will be implemented in Q3.”", why:"It uses heavy nouns and a business short form."},
+     {t:"“HVAC upgrades go live in Q3, per the facilities roadmap.”", why:"It uses jargon and short forms."}]},
    {id:"a1u8-q13", lesson:"a1u8-l3", level:1, q:"According to *Exploring Public Speaking*, which three things should guide a topic choice?", options:[
      {t:"You, the audience and the context", ok:true, why:"A good topic fits all three."},
      {t:"The slides, the room and the microphone", why:"Those are delivery matters."},
-     {t:"Length, grammar and vocabulary of the talk", why:"Not the textbook’s three inputs."},
-     {t:"The news, social media and the weather", why:"Possible sources of ideas, not the three inputs."}]},
-   {id:"a1u8-q14", lesson:"a1u8-l3", level:2, q:"Moana has 3 minutes at a parents’ evening. Her topic is “education”. What is the best next step?", options:[
+     {t:"Length, grammar and vocabulary of the talk", why:"These are not the textbook’s three inputs."},
+     {t:"The news, social media and the weather", why:"These are possible sources of ideas, not the three inputs."}]},
+   {id:"a1u8-q14", lesson:"a1u8-l3", level:2, q:"Moana has 3 minutes at a parents’ night. Her topic is “education”. What is the best next step?", options:[
      {t:"Speak quickly so she can cover all of it", why:"Speed doesn’t make a huge topic fit."},
-     {t:"Choose a different, smaller word, like “schools”", why:"Still far too broad."},
+     {t:"Choose a different, smaller word, like “schools”", why:"It is still far too broad."},
      {t:"Climb down a ladder to a small part these parents need", ok:true, why:"For example: “three ways to help with homework in ten minutes a night”."},
      {t:"Keep “education” and add a second topic to make it more interesting", why:"That makes it even bigger."}]},
    {id:"a1u8-q15", lesson:"a1u8-l3", level:2, q:"You speak at about 130 words per minute. About how many words fit in a 3-minute talk?", options:[
      {t:"About 130", why:"That is one minute."},
-     {t:"About 1,300", why:"Ten times too many."},
+     {t:"About 1,300", why:"That is ten times too many."},
      {t:"About 260", why:"That is two minutes."},
      {t:"About 390", ok:true, why:"130 × 3 = 390."}]},
    {id:"a1u8-q16", lesson:"a1u8-l3", level:3, q:"Farid will speak for 3 minutes at a cousin’s engagement party. Which topic fits best?", options:[
      {t:"Why marriage laws should change", why:"A political argument doesn’t fit the occasion."},
-     {t:"How the couple helped each other through their first year in a new city", ok:true, why:"Personal, warm and the right size for a celebration."},
+     {t:"How the couple helped each other through their first year in a new city", ok:true, why:"It is personal, warm and the right size for a celebration."},
      {t:"The history of engagement rings, from ancient times to today, in many different countries", why:"It is far too broad, and not about the couple."},
      {t:"His own job search", why:"It isn’t about the couple."}]},
    {id:"a1u8-q17", lesson:"a1u8-l3", level:1, q:"What is the rule while making a five-minute list of ideas?", options:[
      {t:"Write only ideas you already like", why:"Judging early stops ideas from coming."},
      {t:"Stop at the first good idea", why:"More ideas give better choices."},
      {t:"Write everything first, and judge later", ok:true, why:"Collect first, then choose."},
-     {t:"Ask a friend to choose for you before you start writing anything down", why:"Your list comes first."}]},
+     {t:"Ask a friend to choose your topic for you first", why:"Your own list comes first."}]},
    {id:"a1u8-q18", lesson:"a1u8-l3", level:2, q:"Odile’s topic for a 3-minute talk to retirees is “how 5G radio frequencies are allocated”. What is the main problem?", options:[
      {t:"It is too specialized for these listeners", ok:true, why:"*Exploring Public Speaking* warns about topics that only experts would care about."},
      {t:"It is too broad", why:"It is narrow, but in the wrong way."},
      {t:"It is too personal", why:"It isn’t personal."},
-     {t:"Nothing: technical topics always work if you speak slowly and clearly enough", why:"Clear speech doesn’t fix a poor topic fit."}]},
+     {t:"Nothing: technical topics always work if you speak slowly", why:"Clear speech doesn’t fix a poor topic fit."}]},
    {id:"a1u8-q19", lesson:"a1u8-l4", level:1, q:"What are the three steps of organizing, according to *Exploring Public Speaking*?", options:[
      {t:"Writing, reading and memorizing", why:"Those are not the textbook’s steps."},
      {t:"Opening, body and closing", why:"Those are the parts of a talk, not the steps of organizing ideas."},
-     {t:"Researching the topic, practicing the talk and getting feedback from a listener", why:"Useful, but not the three organizing steps."},
+     {t:"Researching, practicing and getting feedback", why:"It is useful, but these are not the three organizing steps."},
      {t:"Grouping, labeling and ordering", ok:true, why:"Group similar ideas, label each group, and order the groups."}]},
    {id:"a1u8-q20", lesson:"a1u8-l4", level:2, q:"Which pair of main points overlaps?", options:[
-     {t:"“It saves money.” / “It saves time.”", why:"Two different benefits."},
-     {t:"“It saves money.” / “It’s cheaper.”", ok:true, why:"Both say the same thing."},
-     {t:"“It’s quick.” / “It’s fun.”", why:"Two different points."},
-     {t:"“Mornings are calmer.” / “Evenings are freer.”", why:"Two different times of day."}]},
+     {t:"“It saves money.” and “It saves time.”", why:"These are two different benefits."},
+     {t:"“It saves money.” and “It’s cheaper.”", ok:true, why:"Both say the same thing."},
+     {t:"“It’s quick.” and “It’s fun.”", why:"These are two different points."},
+     {t:"“Mornings are calmer.” and “Evenings are freer.”", why:"These are two different times of day."}]},
    {id:"a1u8-q21", lesson:"a1u8-l4", level:2, q:"Alejandro’s three points for a toast are: she taught the whole team, she led the hospital move, and she liked blue pens. What is wrong?", options:[
      {t:"The third point is much smaller than the other two", ok:true, why:"Main points should be about equal in weight. The pens could be a small detail inside another point."},
      {t:"There are too many points for a toast", why:"Three points is fine."},
-     {t:"Toasts shouldn’t have points at all; they should be completely unplanned and spontaneous", why:"A little planning makes a toast clearer."},
+     {t:"Toasts should be spontaneous, with no main points at all", why:"A little planning makes a toast clearer."},
      {t:"The points are too personal", why:"Personal points fit a toast."}]},
    {id:"a1u8-q22", lesson:"a1u8-l4", level:3, q:"Thomas writes his main points as “1. Costs. 2. Talk about timing. 3. Staff.” What should he change?", options:[
      {t:"Add more points", why:"The problem is the form, not the number."},
      {t:"Make them shorter", why:"They are already very short."},
      {t:"Write each as a full sentence that states the point", ok:true, why:"Labels and reminders don’t tell him exactly what he will say."},
-     {t:"Put them in alphabetical order, so that listeners can remember them more easily", why:"Order should come from the purpose."}]},
+     {t:"Put them in alphabetical order, so they are easy to remember", why:"Order should come from the purpose."}]},
    {id:"a1u8-q23", lesson:"a1u8-l4", level:1, q:"Which piece of support is a comparison?", options:[
      {t:"“Last year, our bus broke down twice in one week.”", why:"That is a short story."},
      {t:"“The council says 300 people use this bus every day.”", why:"That is a number with a source."},
@@ -1930,32 +1930,32 @@ ICA.addUnit({
      {t:"It showed that memory has no real limit if the listener is interested in the topic", why:"It described a limit."}]},
    {id:"a1u8-q25", lesson:"a1u8-l5", level:1, q:"Which pattern does a talk about “the four stages of getting a driver’s license” most likely use?", options:[
      {t:"Comparison", why:"Nothing is compared."},
-     {t:"Problem and solution", why:"It describes a process, not a problem."},
+     {t:"Problem–solution", why:"It describes a process, not a problem."},
      {t:"Chronological", ok:true, why:"Stages happen in time order."},
      {t:"Spatial", why:"It isn’t about places."}]},
    {id:"a1u8-q26", lesson:"a1u8-l5", level:2, q:"Svenja wants her building to install bike racks. Which order of main points fits best?", options:[
-     {t:"Problem: bikes block the entrance · solution: racks by the side door · vote yes on Monday", ok:true, why:"Problem, solution, action."},
-     {t:"Racks are cheap · bikes are popular · the entrance", why:"No clear problem or pattern."},
-     {t:"Please vote yes · racks · bikes", why:"Action before listeners know the problem."},
-     {t:"The history of the bicycle in our city · the many types of bikes people ride · racks", why:"Not focused on the purpose."}]},
+     {t:"Problem: bikes block the entrance · solution: racks by the side door · vote yes on Monday", ok:true, why:"It gives the problem, the solution and an action."},
+     {t:"Racks are cheap · bikes are popular · the entrance", why:"It has no clear problem or pattern."},
+     {t:"Please vote yes · racks · bikes", why:"It asks for action before listeners know the problem."},
+     {t:"The history of the bicycle in our city · the many types of bikes people ride · racks", why:"These points are not focused on the purpose."}]},
    {id:"a1u8-q27", lesson:"a1u8-l5", level:2, q:"Which reply to “Should we keep the Friday team lunch?” follows PREP?", options:[
-     {t:"“Well, there are many views, and it depends, but some people like it and some don’t, so…”", why:"No point first, and no example."},
-     {t:"“Last month the form idea came from lunch.”", why:"An example only, with no point or reason."},
-     {t:"“Yes.”", why:"Only a point."},
-     {t:"“Yes. It’s the only time we all talk. Last month the new form idea came from that lunch. So let’s keep it.”", ok:true, why:"Point, reason, example, point."}]},
+     {t:"“Well, there are many views, and it depends, but some people like it and some don’t, so…”", why:"It doesn’t start with the point, and it has no example."},
+     {t:"“Last month the form idea came from lunch.”", why:"It is only an example, with no point or reason."},
+     {t:"“Yes.”", why:"It gives only a point."},
+     {t:"“Yes. It’s the only time we all talk. Last month the new form idea came from that lunch. So let’s keep it.”", ok:true, why:"It gives the point, a reason, an example and the point again."}]},
    {id:"a1u8-q28", lesson:"a1u8-l5", level:3, q:"Mehmet’s purpose: “After my talk, the board will understand why the river floods every spring.” Which pattern fits best?", options:[
      {t:"Comparison", why:"Nothing is compared."},
      {t:"Cause and effect", ok:true, why:"“Why it floods” explains causes; it doesn’t argue for a position, so the talk informs."},
      {t:"Topical, with three kinds of river", why:"It doesn’t answer “why”."},
      {t:"PREP, because the board members are busy", why:"PREP fits a short answer, not an explanation of causes."}]},
    {id:"a1u8-q29", lesson:"a1u8-l5", level:1, q:"Priya’s team must choose between two places for the end-of-year party. Which set of main points uses the comparison pattern?", options:[
-     {t:"The café is closer, but small. · The boathouse is bigger, but needs a bus. · So, let’s book the boathouse.", ok:true, why:"Two options side by side, then a choice."},
+     {t:"The café is closer, but small. · The boathouse is bigger, but needs a bus. · So, let’s book the boathouse.", ok:true, why:"It puts two options side by side, then makes a choice."},
      {t:"First, book a place. · Next, send the invitations. · Last, order the food.", why:"That is time order: steps in sequence."},
      {t:"We still have no place. · The good places fill up early in December. · Let’s book one this week.", why:"That is problem and solution."},
      {t:"The food. · The music. · The games.", why:"That is topics: parts of one subject."}]},
-   {id:"a1u8-q30", lesson:"a1u8-l5", level:2, q:"Karin must explain twenty small steps for closing the shop at night. What does *Exploring Public Speaking* suggest?", options:[
+   {id:"a1u8-q30", lesson:"a1u8-l5", level:2, q:"Karin must explain twenty small steps for closing the store at night. What does *Exploring Public Speaking* suggest?", options:[
      {t:"List all twenty, quickly", why:"Listeners can’t hold twenty separate items."},
-     {t:"Choose the five easiest steps and leave out all the others, even the important ones", why:"Leaving out needed steps causes mistakes."},
+     {t:"Choose the five easiest steps and drop the rest", why:"Leaving out needed steps causes mistakes."},
      {t:"Group them into three or four stages", ok:true, why:"Chunking the steps gives listeners a framework."},
      {t:"Give only a handout and say nothing", why:"A talk still needs a spoken structure."}]},
    {id:"a1u8-q31", lesson:"a1u8-l6", level:1, q:"Which is NOT one of the five jobs of an introduction in *Exploring Public Speaking*?", options:[
@@ -1969,8 +1969,8 @@ ICA.addUnit({
      {t:"That nobody has used it before", why:"Originality isn’t the main test."},
      {t:"That it contains at least one difficult word, so that it sounds impressive", why:"Impressive words don’t help listeners."}]},
    {id:"a1u8-q33", lesson:"a1u8-l6", level:2, q:"Which opening is best for a talk to new students about the campus food bank?", options:[
-     {t:"“Hi, I’m Ayaan, and my talk is about the food bank.”", why:"The default opening, with no reason to listen."},
-     {t:"“The dictionary defines a food bank as a place that gives food, free of charge, to people who need it.”", why:"A definition they mostly know already."},
+     {t:"“Hi, I’m Ayaan, and my talk is about the food bank.”", why:"This is the default opening, with no reason to listen."},
+     {t:"“The dictionary defines a food bank as a place that gives food, free of charge, to people who need it.”", why:"It is a definition they mostly know already."},
      {t:"“If your money runs out before the month does, there’s a room upstairs you should know about.”", ok:true, why:"A reference to listeners’ lives that leads straight into the topic."},
      {t:"“Sorry, I’m not a good speaker, but I’ll try.”", why:"An apology lowers expectations."}]},
    {id:"a1u8-q34", lesson:"a1u8-l6", level:3, q:"Beatriz opens with a long story that takes 70 seconds of her 3-minute talk. What is the problem?", options:[
@@ -1981,7 +1981,7 @@ ICA.addUnit({
    {id:"a1u8-q35", lesson:"a1u8-l6", level:1, q:"What does a preview statement do?", options:[
      {t:"Thanks the audience", why:"That isn’t a preview."},
      {t:"Gives a surprising fact", why:"That is an attention-getter."},
-     {t:"Shows a slide of the speaker’s photo and job title before the talk begins", why:"That is not a preview."},
+     {t:"Shows a photo of the speaker and the speaker’s job title", why:"That is not a preview."},
      {t:"Names the main points before the body starts", ok:true, why:"It gives listeners the map of the talk."}]},
    {id:"a1u8-q36", lesson:"a1u8-l6", level:2, q:"A colleague says, “People have eight-second attention spans now, so open with something shocking.” What is the best reply?", options:[
      {t:"“Yes, I read that a study found goldfish now concentrate for longer than people do.”", why:"No study behind the eight-second figure has been found."},
@@ -1995,74 +1995,74 @@ ICA.addUnit({
      {t:"Attention-getter", why:"That opens a talk."}]},
    {id:"a1u8-q38", lesson:"a1u8-l7", level:2, q:"Which transition is most complete?", options:[
      {t:"“Next.”", why:"It is too short for a listener to follow the change."},
-     {t:"“So, um, yeah.”", why:"Fillers, not a transition."},
+     {t:"“So, um, yeah.”", why:"These are fillers, not a transition."},
      {t:"“Now that we know why the buses are late, let’s look at what we can do.”", ok:true, why:"It names the last point and the next one."},
      {t:"“Okay, moving on to the next slide now, which is the one about the second thing.”", why:"It names the slide, not the ideas."}]},
    {id:"a1u8-q39", lesson:"a1u8-l7", level:2, q:"Tariq’s talk has good points, but listeners say it felt like a list of facts. What is most likely missing?", options:[
      {t:"More facts", why:"More facts would make the list longer."},
-     {t:"A longer opening that tells more about the speaker’s background and experience", why:"The problem is in the body."},
+     {t:"A longer opening about the speaker", why:"The problem is in the body."},
      {t:"Slides with animations", why:"A changing slide isn’t a spoken connective."},
      {t:"Connectives between the points", ok:true, why:"Without previews, signposts and transitions, facts seem to appear from nowhere."}]},
    {id:"a1u8-q40", lesson:"a1u8-l7", level:3, q:"In a talk, Esi says, “Now, you’re probably wondering how we pay for it. Great question!” What would be better?", options:[
-     {t:"Ask the audience to raise their hands and guess the answer before she says anything else", why:"That could work as a real question, but it isn’t a simple fix for a fake one."},
-     {t:"“That’s the plan. Now, how do we pay for it?”", ok:true, why:"A direct transition, without putting words in the audience’s mouth."},
+     {t:"Ask the audience to guess the answer first", why:"That could work as a real question, but it isn’t a simple fix for a fake one."},
+     {t:"“That’s the plan. Now, how do we pay for it?”", ok:true, why:"It is a direct transition, and it doesn’t put words in the audience’s mouth."},
      {t:"“Great question!” with more energy", why:"The question is still fake."},
      {t:"Skip the cost entirely", why:"Listeners need to know the cost."}]},
    {id:"a1u8-q41", lesson:"a1u8-l7", level:1, q:"What does research on lectures, such as Titsworth (2001), suggest for a speaker?", options:[
      {t:"Spoken signals make no difference, as long as the content itself is good", why:"In the study, learning was greater with organizing cues and note-taking."},
      {t:"Only slides help listeners follow a talk", why:"The cues in the study were spoken."},
      {t:"Say the structure out loud: spoken cues help listeners learn", ok:true, why:"Spoken organizing cues helped students build a map of the lecture."},
-     {t:"Leave out structure, so listeners can relax", why:"Not what the study reported."}]},
+     {t:"Leave out structure, so listeners can relax", why:"That is not what the study reported."}]},
    {id:"a1u8-q42", lesson:"a1u8-l7", level:2, q:"Where should new evidence, like a statistic, go?", options:[
      {t:"Inside a main point, as support", ok:true, why:"Evidence supports a point."},
-     {t:"In a transition, so the move to the next point sounds stronger", why:"*Exploring Public Speaking* says connectives connect; they don’t add evidence."},
+     {t:"In a transition, to make it stronger", why:"*Exploring Public Speaking* says connectives connect; they don’t add evidence."},
      {t:"In the closing, as a surprise", why:"New material doesn’t belong in the closing."},
      {t:"In the preview", why:"The preview names points; it doesn’t prove them."}]},
    {id:"a1u8-q43", lesson:"a1u8-l8", level:1, q:"What are the three parts of a closing in *Exploring Public Speaking*?", options:[
      {t:"Thank, apologize, leave", why:"Apologizing weakens an ending."},
      {t:"New fact, joke, questions", why:"A new fact doesn’t belong in a closing."},
-     {t:"A long story, a short summary and a short list of everything that could have been included", why:"That is not the textbook’s structure."},
+     {t:"A long story, a summary and a list of what was left out", why:"That is not the textbook’s structure."},
      {t:"Signal the end, restate the main points, clincher", ok:true, why:"These are the three elements the textbook lists."}]},
    {id:"a1u8-q44", lesson:"a1u8-l8", level:2, q:"Which last line is a call to action?", options:[
-     {t:"“Thank you for listening.”", why:"Polite, but it asks for nothing."},
+     {t:"“Thank you for listening.”", why:"It is polite, but it asks for nothing."},
      {t:"“Bring one book to the swap table by Friday.”", ok:true, why:"Who does what, and by when."},
-     {t:"“That’s all I have.”", why:"A plain stop."},
-     {t:"“Books have shaped human history for thousands of years, in every culture on Earth.”", why:"A broad statement, not an action."}]},
+     {t:"“That’s all I have.”", why:"It is a plain stop, with no clincher."},
+     {t:"“Books have shaped human history for thousands of years.”", why:"It is a broad statement, not an action."}]},
    {id:"a1u8-q45", lesson:"a1u8-l8", level:2, q:"Lucía says “In conclusion” and then talks for two more minutes with new points. What is this called?", options:[
      {t:"A false ending", ok:true, why:"She signals the end but doesn’t finish."},
      {t:"A preview", why:"A preview comes at the start."},
      {t:"A clincher", why:"A clincher is the strong last line."},
-     {t:"Planned redundancy, which is good practice in any talk", why:"Planned redundancy is about restating points, not adding new ones after the end."}]},
+     {t:"Planned redundancy", why:"Planned redundancy is about restating points, not adding new ones after the end."}]},
    {id:"a1u8-q46", lesson:"a1u8-l8", level:3, q:"Felix’s talk opened with a story about a broken umbrella. Which clincher goes back to the opening?", options:[
-     {t:"“Repair cafés started in Europe and have spread to many countries since then, including ours.”", why:"New material, and not linked to the opening."},
+     {t:"“Repair cafés started in Europe and have spread to many countries since then, including ours.”", why:"It adds new material, and it isn’t linked to the opening."},
      {t:"“Any questions?”", why:"That is not a clincher."},
      {t:"“And that umbrella? It’s fixed, and it’s by the door of our new repair café.”", ok:true, why:"It returns to the opening story and closes the frame."},
-     {t:"“That’s it.”", why:"A plain stop."}]},
+     {t:"“That’s it.”", why:"It is a plain stop, with no clincher."}]},
    {id:"a1u8-q47", lesson:"a1u8-l8", level:1, q:"What is the serial position effect?", options:[
      {t:"Listeners remember the middle of a list best", why:"The middle is usually remembered least."},
-     {t:"Speakers always speak faster at the end of a talk", why:"Not what the effect describes."},
-     {t:"Talks with more than three points are always forgotten by every listener within a day", why:"Not what the effect describes."},
+     {t:"Speakers always speak faster at the end of a talk", why:"That is not what the effect describes."},
+     {t:"Talks with more than three points are always forgotten in a day", why:"That is not what the effect describes."},
      {t:"People remember the first and last items of a list best", ok:true, why:"Murdock (1962) measured it with word lists."}]},
    {id:"a1u8-q48", lesson:"a1u8-l8", level:2, q:"Ji-ho’s talk ends with ten minutes of questions. What should come after the last answer?", options:[
      {t:"Nothing", why:"The last thing heard would be a detail from a question."},
      {t:"A one-line restatement of her main message", ok:true, why:"The talk then ends on her message, not on a small detail."},
      {t:"A new main point she didn’t have time for", why:"New material at the end confuses listeners."},
-     {t:"An apology for not covering everything she wanted to cover in the time", why:"An apology weakens the ending."}]},
+     {t:"An apology for not covering everything she planned", why:"An apology weakens the ending."}]},
    {id:"a1u8-q49", lesson:"a1u8-l9", level:1, q:"Why does *Exploring Public Speaking* call a talk “linear in time”?", options:[
      {t:"Because it must last exactly one minute per point", why:"It isn’t about timing rules."},
      {t:"Because speakers must stand in a straight line", why:"That is not the meaning."},
      {t:"Because listeners can’t go back the way readers can", ok:true, why:"Each sentence is gone once the next one starts."},
      {t:"Because the slides must go in order", why:"That is not the meaning."}]},
    {id:"a1u8-q50", lesson:"a1u8-l9", level:2, q:"Which sentence is written for the ear?", options:[
-     {t:"“The work was late because of the supplier. Now we expect to finish in the spring.”", ok:true, why:"Short sentences, everyday words, the key fact at the end."},
-     {t:"“Notwithstanding the aforementioned delays, completion is anticipated in Q2.”", why:"Page words and a short form."},
-     {t:"“Completion, following delays caused by the supplier, which we discussed last time, is now expected in spring.”", why:"A long clause before the verb."},
-     {t:"“Q2 completion (see above).”", why:"A written note, not speech."}]},
+     {t:"“The work was late because of the supplier. Now we expect to finish in the spring.”", ok:true, why:"It has short sentences, everyday words and the key fact at the end."},
+     {t:"“Notwithstanding the aforementioned delays, completion is anticipated in Q2.”", why:"It uses page words and a short form."},
+     {t:"“Completion, following delays caused by the supplier, which we discussed last time, is now expected in spring.”", why:"A long clause comes before the verb."},
+     {t:"“Q2 completion (see above).”", why:"It is a written note, not speech."}]},
    {id:"a1u8-q51", lesson:"a1u8-l9", level:2, q:"A survey found that 38 percent of members want longer opening hours. Which spoken version is honest?", options:[
      {t:"“Almost half of you want longer hours.”", why:"38 percent is not almost half."},
      {t:"“Most of you want longer hours.”", why:"38 percent is not most."},
-     {t:"“Nearly everyone wants longer hours.”", why:"Far from the real figure."},
-     {t:"“More than a third of you want longer hours.”", ok:true, why:"Rounded, easy to picture, and true."}]},
+     {t:"“Nearly everyone wants longer hours.”", why:"That is far from the real figure."},
+     {t:"“More than a third of you want longer hours.”", ok:true, why:"It is rounded, easy to picture, and true."}]},
    {id:"a1u8-q52", lesson:"a1u8-l9", level:3, q:"Ravi’s script says, “As the chart on page 4 shows, the trend is clear.” He is speaking with no slides. What should he say instead?", options:[
      {t:"The same sentence, but louder", why:"There is no chart for listeners to see."},
      {t:"“Over the last three years, visits have gone up every year.”", ok:true, why:"He says the trend in words, so listeners don’t need the chart."},
@@ -2073,31 +2073,31 @@ ICA.addUnit({
      {t:"Saying “um” before every sentence", why:"That is a filler, not planned repetition."},
      {t:"Repeating a sentence several times because you lost your place in your notes", why:"That isn’t planned."},
      {t:"Using two slides with the same picture", why:"Planned redundancy is about what you say."}]},
-   {id:"a1u8-q54", lesson:"a1u8-l9", level:2, q:"Which change turns a heavy noun phrase into spoken style?", options:[
-     {t:"“The implementation of the change” → “The change implementation”", why:"Still a heavy noun phrase."},
-     {t:"“The implementation of the change” → “The implementing of the change”", why:"Still heavy."},
-     {t:"“The implementation of the change” → “When we make the change”", ok:true, why:"A verb with a clear subject is easier to hear."},
-     {t:"“The implementation of the change” → “The aforementioned implementation”", why:"More formal, not less."}]},
+   {id:"a1u8-q54", lesson:"a1u8-l9", level:2, q:"Which rewrite turns the heavy noun phrase “The implementation of the change” into spoken style?", options:[
+     {t:"“The change implementation”", why:"It is still a heavy noun phrase."},
+     {t:"“The implementing of the change”", why:"It is still heavy."},
+     {t:"“When we make the change”", ok:true, why:"A verb with a clear subject is easier to hear."},
+     {t:"“The aforementioned implementation”", why:"It is more formal, not less."}]},
    {id:"a1u8-q55", lesson:"a1u8-l10", level:1, q:"What is extemporaneous speaking?", options:[
      {t:"Reading a script aloud", why:"That is manuscript speaking."},
      {t:"Speaking with no preparation", why:"That is impromptu speaking."},
-     {t:"Reciting a talk that you have learned by heart, word for word, with no notes at all", why:"That is memorized speaking."},
+     {t:"Reciting a talk learned by heart, with no notes at all", why:"That is memorized speaking."},
      {t:"Giving a planned, practiced talk from brief notes", ok:true, why:"You know the talk well, but choose the exact words as you speak."}]},
    {id:"a1u8-q56", lesson:"a1u8-l10", level:2, q:"Akosua must read the same safety rules aloud before every factory tour. Which method fits best?", options:[
      {t:"Impromptu, so it sounds fresh each time", why:"Safety wording must be exact and complete."},
      {t:"Manuscript: a written script she reads", ok:true, why:"Exact wording matters, and it must be the same every time."},
      {t:"Extemporaneous, from key words", why:"Key words could leave out a rule."},
-     {t:"No talk at all; a sign on the wall that visitors can read on their way in is enough", why:"The rules must be said to every group."}]},
+     {t:"No talk at all, only a sign on the wall", why:"The rules must be said to every group."}]},
    {id:"a1u8-q57", lesson:"a1u8-l10", level:2, q:"Which line belongs on a speaking card rather than a preparation outline?", options:[
-     {t:"“Specific purpose: After my talk, at least five colleagues will book a volunteering morning.”", why:"A planning sentence, not something to say."},
+     {t:"“Specific purpose: After my talk, five colleagues will volunteer.”", why:"It is a planning sentence, not something to say."},
      {t:"A full paragraph explaining point 2", why:"It is too long to read while speaking."},
-     {t:"“2. HELPS: 8 people → 2,000 cans”", ok:true, why:"Key words you can read at a glance."},
+     {t:"“2. HELPS: 8 people → 2,000 cans”", ok:true, why:"These are key words you can read at a glance."},
      {t:"Every transition written out in full sentences", why:"On the card, an arrow or a few words is enough."}]},
    {id:"a1u8-q58", lesson:"a1u8-l10", level:3, q:"Daniel memorized his whole 5-minute talk. Halfway through, he forgets one sentence and stops. What would have helped most?", options:[
      {t:"Planning the ideas, practicing from a key-word card, and memorizing only the first and last lines", ok:true, why:"With key words, a forgotten sentence doesn’t stop the talk."},
      {t:"Memorizing it even more times", why:"More memorizing doesn’t remove the risk of one lost line."},
      {t:"Speaking faster so he wouldn’t forget", why:"Speed makes slips more likely."},
-     {t:"A full script in very small print, so that it fits on one page in his pocket", why:"Hard to read in the moment."}]},
+     {t:"A full script in very small print, so that it fits on one page in his pocket", why:"It is hard to read in the moment."}]},
    {id:"a1u8-q59", lesson:"a1u8-l10", level:1, q:"Which practice does *Exploring Public Speaking* recommend?", options:[
      {t:"Reading the outline silently the night before", why:"Silent reading doesn’t practice speaking."},
      {t:"Practicing only the opening", why:"The whole talk needs practice."},
@@ -2136,7 +2136,7 @@ ICA.addUnit({
    {id:"a1u8-q66", lesson:"a1u8-l11", level:2, q:"Which comparison note is most useful?", options:[
      {t:"“Start: no preview, ended with ‘So yeah’. Final: ‘Two reasons’ preview and a clear last line.”", ok:true, why:"Specific, countable habits you can repeat."},
      {t:"“The second take was better.”", why:"It is too general to act on."},
-     {t:"“I sounded more confident in the second take, I think, but I’m not sure why.”", why:"A feeling, with no habit to keep."},
+     {t:"“I sounded more confident in the second take, I think, but I’m not sure why.”", why:"It is a feeling, with no habit to keep."},
      {t:"“Both takes were about the same length, which I suppose is good.”", why:"Length alone says little."}]}
   ]
 });

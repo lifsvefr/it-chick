@@ -21,8 +21,8 @@ ICA.addUnit({
       "Before you learn anything new, record how you explain something today. You will record the same task in lesson 10 and compare the two takes. Don’t practice first.",
       {warn:"**The Speaking Lab records sound only.** It can’t see you, and on most phones, opening the camera stops the recording. So work in two steps. **1** Put the phone down on a table or shelf (or prop it up), tap ⏺ Record, step back and speak. **2** When the take is saved, repeat the first 20 seconds while you check your body: in a mirror, in front of a second phone or tablet, or with a friend watching."},
       "You can’t watch your own eyes in a mirror, because looking at the mirror moves them. For eyes, ask a friend, or film those 20 seconds (with a second device, or with your camera app once the Lab take is saved) and watch the video.",
-      "**Your task:** stand up. Imagine a visitor standing in front of you. Explain how to do one everyday task with your hands (fold a T-shirt, wrap a present, or set up a phone stand), or how to walk from your door to the nearest shop or bus stop. Speak for 60 to 90 seconds, with no notes.",
-      {lab:"speak", task:"a1u5-l1-s0", t:"Starting recording: explain a task or a route", prompt:"Stand up. Explain to an imagined visitor a task you do with your hands (fold a T-shirt) or the way to the nearest shop. 60 to 90 seconds, no notes. Put the phone down (or prop it up) so your hands are free. Record first, then repeat 20 seconds at a mirror, a second device or a friend to check your body (opening this phone’s camera can stop the take).", seconds:90, rubric:["I explained the task or route from start to finish","Someone hearing only the recording could follow the steps","I used words for size, direction and order, such as “about 30 centimeters”, “turn left”, “first”","I spoke for 60 to 90 seconds without notes","In my 20-second body check, my hands moved with my words at least some of the time","A friend or a video showed me looking up at the “visitor” more than at the floor (alone? skip this)"]}
+      "**Your task:** stand up. Imagine a visitor standing in front of you. Explain how to do one everyday task with your hands (fold a T-shirt, wrap a present, or set up a phone stand), or how to walk from your door to the nearest store or bus stop. Speak for 60 to 90 seconds, with no notes.",
+      {lab:"speak", task:"a1u5-l1-s0", t:"Starting recording: explain a task or a route", prompt:"Stand up. Explain to an imagined visitor a task you do with your hands (such as folding a T-shirt) or the way to the nearest store. Speak for 60 to 90 seconds, with no notes. Put the phone down or prop it up, and record first. Then repeat 20 seconds facing a mirror, a second device or a friend to check your body (opening this phone’s camera can stop the take).", seconds:90, rubric:["I explained the task or route from start to finish","Someone hearing only the recording could follow the steps","I used words for size, direction and order, such as “about 30 centimeters”, “turn left”, “first”","I spoke for 60 to 90 seconds without notes","In my 20-second body check, my hands moved with my words at least some of the time","A friend or a video showed me looking up at the “visitor” more than at the floor (skip this if you are alone)"]}
     ]},
     {h:"Checking what the Lab can’t hear", body:[
       "Play your take once and check off the points you can really hear. Then do your body check: repeat your first two or three sentences in front of the mirror, a second device or a friend. Watch for five things:",
@@ -30,7 +30,7 @@ ICA.addUnit({
         "**Eyes:** where did they go? The visitor, the floor, the ceiling? (A friend or a video can tell you; a mirror can’t.)",
         "**Face:** did it move with the words, or stay still?",
         "**Hands:** did they show size, shape or direction, or stay in your pockets?",
-        "**Posture and feet:** balanced, or rocking from foot to foot?",
+        "**Posture and feet:** were you balanced, or rocking from foot to foot?",
         "**Space:** how far from the “visitor” did you stand?"
       ]},
       "Write one short note for each point. Nobody else sees these notes. Most people are surprised the first time they watch themselves speak. That is normal, and it is why this unit asks you to look, not guess.",
@@ -148,11 +148,11 @@ ICA.addUnit({
       {t:"One cue with several possible meanings", ok:true, why:"A single cue is a clue. Context and asking tell you more."},
       {t:"They want to leave", why:"Nothing in the cue itself shows that."}]},
     {id:"a1u5-l1-x6", after:8, type:"spot", q:"Mei left this voice message for a visitor. Tap the phrases that only work if the listener can see her.", ask:"needs hands or eyes", parts:[
-      {t:"“Get off at Central Station”", flag:false, why:"A clear landmark that works without seeing her."}," ",
+      {t:"“Get off at Central Station”", flag:false, why:"It is a clear landmark that works without seeing her."}," ",
       {t:"“then go that way”", flag:true, why:"“That way” needs a pointing hand. Say “turn left” or “go toward the river”."}," ",
       {t:"“for about five minutes”", flag:false, why:"A distance in minutes works in words."}," ",
       {t:"“it’s a building about this tall”", flag:true, why:"“This tall” needs hands. Say “a four-story building”."}," ",
-      {t:"“with a red sign over the door”", flag:false, why:"A clear visual landmark described in words."}," ",
+      {t:"“with a red sign over the door”", flag:false, why:"It is a clear landmark, described in words."}," ",
       {t:"“and you’ll see me over there”", flag:true, why:"“Over there” needs a point. Say “waiting at the front desk”."}]},
     {id:"a1u5-l1-x7", after:8, type:"order", q:"Put the steps for turning a face-to-face explanation into a voice message in a sensible order.", items:[
       {t:"Think of what your hands or face would show", why:"First notice the information that will be lost."},
@@ -163,7 +163,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
      {t:"Notice the body in one conversation", how:[
-       "Choose one everyday conversation: at work, at home, in a shop.",
+       "Choose one everyday conversation: at work, at home, in a store.",
        "Afterward, note what the other person’s eyes, face and hands added to the words.",
        "Note one thing that only words could have said."],
       write:"Where… · What their body added… · What needed words…"},
@@ -245,7 +245,7 @@ ICA.addUnit({
     {h:"In a room: one thought, one person", body:[
       "With a group, the aim is that every part of the room feels included. Two habits cause problems: the **lighthouse** (eyes sweeping left to right without stopping) and the **one friendly face** (talking only to the person who nods most).",
       "Many speaking teachers suggest [[gaze-per-thought|one thought, one person]]: finish a sentence or a short idea while looking at one person. Then move to someone in another part of the room for the next thought. *Exploring Public Speaking* suggests holding each look for a few seconds (it says at least five) and reaching people throughout the room, including the back and the corners.",
-      "Five seconds is longer than the three seconds from the hook, and both are right, because the situations are different. In the hook, one face looked straight at one viewer, where a long look soon feels intense. In a talk, you hold a look long enough to finish a thought, and then that person gets a rest while you look at someone else. So: short looks in a one-to-one chat, and one complete thought per person in a room.",
+      "Five seconds is longer than the three seconds from the hook, and both are right, because the situations are different. In the hook, one face looked straight at one viewer, where a long look soon feels intense. In a talk, you hold a look long enough to finish a thought, and then that person gets a rest while you look at someone else. So use short looks in a one-to-one chat, and one complete thought per person in a room.",
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="a1u5m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-panel" x="8" y="8" width="324" height="190" rx="10" stroke-width="2"/><circle class="d-sage" cx="60" cy="50" r="13" stroke-width="2"/><circle class="d-soft" cx="170" cy="45" r="13" stroke-width="2"/><circle class="d-gold" cx="280" cy="50" r="13" stroke-width="2"/><circle class="d-soft" cx="95" cy="100" r="13" stroke-width="2"/><circle class="d-lup" cx="245" cy="100" r="13" stroke-width="2"/><circle class="d-soft" cx="170" cy="105" r="13" stroke-width="2"/><rect class="d-rose" x="150" y="165" width="40" height="24" rx="6" stroke-width="2"/><text x="170" y="182" text-anchor="middle">You</text><path class="d-ink" d="M162 163 L72 64" stroke-width="2" marker-end="url(#a1u5m2)"/><path class="d-ink" d="M178 163 L268 64" stroke-width="2" marker-end="url(#a1u5m2)" stroke-dasharray="5 4"/><path class="d-ink" d="M184 166 L235 113" stroke-width="2" marker-end="url(#a1u5m2)" stroke-dasharray="2 4"/><text x="60" y="28" text-anchor="middle" class="s">thought 1</text><text x="280" y="28" text-anchor="middle" class="s">thought 2</text><text x="262" y="132" text-anchor="middle" class="s">thought 3</text><text x="170" y="222" text-anchor="middle">Finish each thought with one person,</text><text x="170" y="240" text-anchor="middle">then move to another part of the room.</text></svg>', alt:"A room seen from above, with six listeners and the speaker at the front. Three arrows go from the speaker to three different listeners: thought 1 to a person at the back left, thought 2 to a person at the back right, thought 3 to a person in the middle right.", cap:"One thought, one person: the speaker reaches different parts of the room, one complete idea at a time."}
     ]},
     {h:"Look down, look up, speak", body:[
@@ -255,12 +255,12 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Put three objects around the room at eye height (a cup, a book, a plant) as three “listeners”. Hold this text on paper or a phone. Use look down, look up, speak, and give each sentence to a different object.",
       {ex:"Good morning, everyone. The library will reopen on Monday, the fourth of March. The new study room is on the second floor. You can book it at the front desk or online. Children’s story time is back on Saturdays at ten. We hope to see you there.", label:"Your turn 2: the library notice"},
-      {lab:"speak", task:"a1u5-l2-s1", t:"Your turn 2: look down, look up, speak", prompt:"Read the library notice to three objects around the room: look down to pick up a phrase silently, look up at one object, then say it. Give each sentence to a different object. About 45 seconds with the pauses. You can’t watch your own eyes, so ask a friend to watch, or film one more run-through with your camera app after this take is saved.", text:"Good morning, everyone.\n\nThe library will reopen on Monday, the fourth of March.\n\nThe new study room is on the second floor.\n\nYou can book it at the front desk or online.\n\nChildren’s story time is back on Saturdays at ten.\n\nWe hope to see you there.", seconds:45, rubric:["I didn’t speak while my eyes were on the page (a friend or my video can confirm it; alone, go by feel)","The recording has short pauses between phrases, not one long read","I finished each sentence looking at one object before moving","Each of the three objects got at least one sentence","The take sounds like talking to people, not reading aloud"], model:"The library will reopen on Monday, the fourth of March."},
+      {lab:"speak", task:"a1u5-l2-s1", t:"Your turn 2: look down, look up, speak", prompt:"Read the library notice to three objects around the room: look down to pick up a phrase silently, look up at one object, then say it. Give each sentence to a different object. With the pauses, it should take about 45 seconds. You can’t watch your own eyes, so ask a friend to watch, or film one more run-through with your camera app after this take is saved.", text:"Good morning, everyone.\n\nThe library will reopen on Monday, the fourth of March.\n\nThe new study room is on the second floor.\n\nYou can book it at the front desk or online.\n\nChildren’s story time is back on Saturdays at ten.\n\nWe hope to see you there.", seconds:45, rubric:["I didn’t speak while my eyes were on the page (a friend or my video can confirm it; if I was alone, I went by feel)","The recording has short pauses between phrases, not one long read","I finished each sentence looking at one object before moving","Each of the three objects got at least one sentence","The take sounds like talking to people, not reading aloud"], model:"The library will reopen on Monday, the fourth of March."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"(cup) Good morning, everyone. (pause)\n(book) The library will reopen on Monday, (pause) the fourth of March. (pause)\n(plant) The new study room is on the second floor. (pause)\n(cup) You can book it at the front desk or online. (pause)\n(book) Children’s story time is back on Saturdays at ten. (pause)\n(plant) We hope to see you there.", label:"Model answer to Your turn 2: where the looks and pauses go"},
-      "Each object in brackets is where the eyes go **before** the sentence starts; each pause is a quick look down for the next phrase.",
+      "Each object in parentheses is where the eyes go **before** the sentence starts; each pause is a quick look down for the next phrase.",
       "If you heard your voice change into a “reading voice” on some sentences, those were probably the ones you said while looking down. Record those two sentences again."
     ]},
     {h:"On a video call", body:[
@@ -277,7 +277,7 @@ ICA.addUnit({
       "You will give a two-minute update in an online meeting. Write a short plan: which sentences you will say to the lens, when you will look at faces, and where you will put your notes. Write three to five lines. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Notes: one sticky note with three key words, just under the camera.\nLens: “Good morning, everyone” and my first sentence.\nLens: the main number (“We finished 18 of 20 orders”).\nFaces: after the number, to see reactions.\nLens: my last line, “I’ll send the list by Friday.”\nFaces: when I ask “Any questions?”", label:"Model answer to Your turn 3: Funmilayo’s plan"},
+      {ex:"Notes: I’ll put one sticky note with three key words just under the camera.\nLens: I’ll say “Good morning, everyone” and my first sentence to the lens.\nLens: I’ll give the main number (“We finished 18 of 20 orders”) to the lens.\nFaces: after the number, I’ll look at faces to see reactions.\nLens: I’ll say my last line, “I’ll send the list by Friday,” to the lens.\nFaces: I’ll look at faces when I ask “Any questions?”", label:"Model answer to Your turn 3: Funmilayo’s plan"},
       "Notes placed near the camera keep your eyes close to the lens. Notes on the desk or on another screen make you look down or away."
     ]},
     {h:"Common mistakes", body:[
@@ -401,10 +401,10 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1** (examples).",
       {ol:[
-        "Serious and calm, with a softer face when you show you understand their disappointment. A smile would look as if you don’t care.",
-        "A real, open smile, eyes on the person. The face makes the words “welcome” believable.",
-        "Calm and attentive, with small nods. A smile may look as if you’re not taking the problem seriously; a frown may look like disagreement.",
-        "Relaxed and lively: smiles, raised eyebrows at the surprise. Your face tells people it’s okay to laugh."
+        "Use a serious, calm face, and soften it when you show you understand their disappointment. A smile would look as if you don’t care.",
+        "Use a real, open smile, with your eyes on the person. The face makes the words “welcome” believable.",
+        "Look calm and attentive, with small nods. A smile may look as if you’re not taking the problem seriously; a frown may look like disagreement.",
+        "Look relaxed and lively, with smiles and raised eyebrows at the surprise. Your face tells people it’s okay to laugh."
       ]},
       "Notice that the right face depends on the message, not on how you feel inside at that moment."
     ]},
@@ -416,11 +416,11 @@ ICA.addUnit({
     {h:"Say it with your face", body:[
       "Your face and your voice are connected. When your face moves, your voice usually changes too. In this task, you record the voice first, then say the lines again in a mirror to check the face.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u5-l3-s1", t:"Your turn 2: three lines, three faces", prompt:"Prop the phone up where you can read the lines. Say the three messages with a face that fits each one, and let your voice change with your face. Pause between them. About 40 seconds in all. Record first, then say the lines again at a mirror, a second device or a friend to check your face (opening this phone’s camera can stop the take).", text:"**1 Welcome:** Welcome to the team! We’re so glad you’re here.\n\n**2 Bad news:** I’m afraid Saturday’s event is canceled. I know many of you were looking forward to it.\n\n**3 Thank-you:** Thank you all for your help this week. It made a real difference.", seconds:40, rubric:["In my mirror check, my face changed clearly between the three messages","In my mirror check, I didn’t smile through the bad news","In my mirror check, my face was open and warm for the welcome","On the recording, the welcome sounds warmer than the bad news","On the recording, the thank-you sounds sincere, not rushed","Someone hearing only the sound could guess which message was bad news"], model:"I’m afraid Saturday’s event is cancelled. I know many of you were looking forward to it."},
+      {lab:"speak", task:"a1u5-l3-s1", t:"Your turn 2: three lines, three faces", prompt:"Prop the phone up where you can read the lines. Say the three messages with a face that fits each one, and let your voice change with your face. Pause between them. The whole take should be about 40 seconds. Record first, then say the lines again in front of a mirror, a second device or a friend to check your face (opening this phone’s camera can stop the take).", text:"**1 Welcome:** Welcome to the team! We’re so glad you’re here.\n\n**2 Bad news:** I’m afraid Saturday’s event is canceled. I know many of you were looking forward to it.\n\n**3 Thank-you:** Thank you all for your help this week. It made a real difference.", seconds:40, rubric:["In my mirror check, my face changed clearly between the three messages","In my mirror check, I didn’t smile through the bad news","In my mirror check, my face was open and warm for the welcome","On the recording, the welcome sounds warmer than the bad news","On the recording, the thank-you sounds sincere, not rushed","Someone hearing only the sound could guess which message was bad news"], model:"I’m afraid Saturday’s event is cancelled. I know many of you were looking forward to it."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1 Welcome: real smile, eyebrows slightly up, eyes on the person. Voice higher and brighter; stress on “so glad”.\n2 Bad news: no smile, face calm and a little soft, a short pause after “I’m afraid”. Voice lower and slower.\n3 Thank-you: a warm, smaller smile, eyes moving around the “room”. Voice steady, stress on “real difference”.", label:"Model answer to Your turn 2"},
+      {ex:"1 Welcome: a real smile, with the eyebrows slightly up and the eyes on the person. The voice is higher and brighter, with stress on “so glad”.\n2 Bad news: no smile. The face is calm and a little soft, with a short pause after “I’m afraid”. The voice is lower and slower.\n3 Thank-you: a warm, smaller smile, with the eyes moving around the “room”. The voice is steady, with stress on “real difference”.", label:"Model answer to Your turn 2"},
       "If two of your takes sound the same, record the bad-news line again with a pause after “I’m afraid”, and let your face drop a little before you start."
     ]},
     {h:"Your listening face", body:[
@@ -460,10 +460,10 @@ ICA.addUnit({
       {t:"Faces carry no information about feelings at all", why:"The review doesn’t say faces mean nothing. It says they aren’t a reliable readout without context."},
       {t:"Only adults in Western countries show emotions on their faces", why:"The review made no such claim."}]},
     {id:"a1u5-l3-x3", after:2, type:"sort", q:"Which are examples of display rules, and which are not?", buckets:["Display rule","Not a display rule"], items:[
-      {t:"A store clerk smiles at every customer because the job expects it", b:0, why:"A rule about which feeling to show at work."},
-      {t:"A winner holds back a big celebration next to the player who lost", b:0, why:"A rule about showing less joy out of respect."},
+      {t:"A store clerk smiles at every customer because the job expects it", b:0, why:"It is a rule about which feeling to show at work."},
+      {t:"A winner holds back a big celebration next to the player who lost", b:0, why:"It is a rule about showing less joy out of respect."},
       {t:"Someone squints because the sun is in their eyes", b:1, why:"That is a physical reaction, not a social rule."},
-      {t:"Guests hide a laugh during a funeral", b:0, why:"A rule about which feeling fits the setting."},
+      {t:"Guests hide a laugh during a funeral", b:0, why:"It is a rule about which feeling fits the setting."},
       {t:"A baby cries because it is hungry", b:1, why:"Babies haven’t learned display rules yet."}]},
     {id:"a1u5-l3-x4", after:2, type:"mcq", q:"On video calls, colleagues often ask Nour if she is upset, though she feels fine. What is the most likely explanation from this lesson?", options:[
       {t:"Her camera is broken", why:"The question is about her expression, not the picture."},
@@ -484,7 +484,7 @@ ICA.addUnit({
       {t:"“He nodded, so he agrees with the plan.”", flag:true, why:"A nod often means “I hear you”, not agreement."}," ",
       {t:"“She frowned; I’ll ask if that step was clear.”", flag:false, why:"This treats the frown as a clue and checks it."}," ",
       {t:"“He smiled, so he must be happy.”", flag:true, why:"Smiles also show politeness, nerves or embarrassment."}," ",
-      {t:"“They looked confused, so I gave another example.”", flag:false, why:"A sensible response to a possible signal of confusion."}," ",
+      {t:"“They looked confused, so I gave another example.”", flag:false, why:"It is a sensible response to a possible signal of confusion."}," ",
       {t:"“Her face was blank, so she’s bored.”", flag:true, why:"A blank face may be concentration or just her resting face."}]}
    ],
    apply:{intro:"Use your face on purpose in one real moment this week. You can come back to this lesson later.",
@@ -552,7 +552,7 @@ ICA.addUnit({
       {list:[
         "**Start from rest.** Let your hands hang loosely at your sides, or rest lightly together at waist height. Return there between gestures. Avoid pockets and arms locked behind your back.",
         "**Use the space between waist and shoulders.** This is a common coaching tip, not a law. In this area, gestures are easy to see.",
-        "**Make the size fit the room.** Small gestures for a table of four; bigger, slower ones for a hall.",
+        "**Make the size fit the room.** Use small gestures for a table of four, and bigger, slower ones for a hall.",
         "**Time them with the words.** Gestures usually start just before or on the word they go with. A gesture after the word looks staged.",
         "**Plan a few, not all.** Plan gestures for numbers, size, sequence and contrast. Let the rest come naturally."
       ]},
@@ -571,7 +571,7 @@ ICA.addUnit({
     {h:"Explain with your hands", body:[
       "Now use gestures in a real explanation. Put the phone down first so both hands are free, and record the sound in the Lab. Then repeat the first 20 seconds in front of a mirror, a second device’s camera or a friend to check your hands. The words must still carry the facts, because some listeners won’t see you.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u5-l4-s1", t:"Your turn 3: explain a hands-on task", prompt:"Stand up and explain a hands-on task you know well (plant a seedling). Gesture for size, order and movement, from rest and back to rest; don’t touch your face. Say sizes and steps in words too. About 60 s. Prop the phone up so your hands are free. Record first, then repeat 20 seconds at a mirror, a second device or a friend to check your hands (opening this phone’s camera can stop the take).", seconds:60, rubric:["In my mirror check, I used at least three gestures that showed size, shape, order or movement","My gestures came with the key words, not after them","My hands went back to rest between gestures","I didn’t keep touching my face, hair or clothes","On the recording alone, the steps are still clear in words","I finished in about 60 seconds"]},
+      {lab:"speak", task:"a1u5-l4-s1", t:"Your turn 3: explain a hands-on task", prompt:"Stand up and explain a hands-on task, such as planting a seedling. Gesture for size, order and movement, from rest and back to rest, and don’t touch your face. Say sizes and steps in words too. Speak for about 60 seconds. Prop up the phone and record first. Then repeat 20 seconds facing a mirror, a second device or a friend to check your hands (opening this phone’s camera can stop the take).", seconds:60, rubric:["In my mirror check, I used at least three gestures that showed size, shape, order or movement","My gestures came with the key words, not after them","My hands went back to rest between gestures","I didn’t keep touching my face, hair or clothes","On the recording alone, the steps are still clear in words","I finished in about 60 seconds"]},
       "Play it back and check that the words carry the steps. Then stand in front of the mirror (or a second device, or a friend) and give your first 20 seconds again, watching only your hands: did each gesture start from rest and go back to rest? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -619,11 +619,11 @@ ICA.addUnit({
       {t:"“and it was delivered on Tuesday.”", flag:false, why:"A day is clear in words; a gesture adds nothing."}," ",
       {t:"“Turn the handle to the left,”", flag:true, why:"Direction and movement are what illustrators show best."}," ",
       {t:"“then lift the lid straight up.”", flag:true, why:"A lifting movement shows the action clearly."}," ",
-      {t:"“The instructions are in Spanish and English.”", flag:false, why:"A fact that words carry well."}]},
+      {t:"“The instructions are in Spanish and English.”", flag:false, why:"It is a fact that words carry well."}]},
     {id:"a1u5-l4-x7", after:9, type:"mcq", q:"In Your turn 3, why must the words still carry the facts, even with good gestures?", options:[
       {t:"Gestures are not allowed in formal talks, such as speeches at work or at a wedding", why:"Gestures are welcome in formal talks."},
       {t:"Some listeners won’t see you, and gestures can be misread", ok:true, why:"On the phone or in a recording, only the words reach them. Words also make sizes exact."},
-      {t:"Gestures make speech less fluent", why:"The 1996 study found the opposite: blocking gestures made spatial speech less fluent."},
+      {t:"Gestures make speech less fluent", why:"The 1996 study found the opposite: blocking gestures made speech about space and movement less fluent."},
       {t:"The Speaking Lab scores gestures", why:"The Lab records sound only."}]}
    ],
    apply:{intro:"Use gestures on purpose once this week. You can come back to this lesson later.",
@@ -661,11 +661,11 @@ ICA.addUnit({
     {h:"Standing to speak: a home base", body:[
       "When you stand to speak, start from a [[home-base|home base]]: a balanced position you can return to.",
       {list:[
-        "Feet about hip-width apart, weight even on both feet.",
-        "Knees soft, not locked.",
-        "Shoulders relaxed and down; head level.",
-        "Hands loose at your sides or lightly together at waist height, ready to gesture.",
-        "Body facing the audience, not turned toward the screen."
+        "Stand with your feet about hip-width apart and your weight even on both feet.",
+        "Keep your knees soft, not locked.",
+        "Relax your shoulders down, and keep your head level.",
+        "Let your hands hang loose at your sides or rest lightly together at waist height, ready to gesture.",
+        "Face the audience, not the screen."
       ]},
       "*Exploring Public Speaking* names two common foot problems. One is too much movement: “dancing” from foot to foot, or twisting one foot around the other leg. The other is too little: feet locked together and knees locked, frozen in one spot. Both look unnatural.",
       {tip:"To find out if you sway, put a small piece of tape on the floor at each foot. Speak for a minute in front of a mirror, then look down. Did your feet move?"}
@@ -673,7 +673,7 @@ ICA.addUnit({
     {h:"Sitting to speak", body:[
       "Many people speak sitting down: in meetings, on calls, at a family table, or from a wheelchair. The same ideas apply.",
       {list:[
-        "Sit toward the front of the chair, back long, both feet on the floor if you can.",
+        "Sit toward the front of the chair, with your back long and both feet on the floor if you can.",
         "Turn your upper body toward the person speaking, or toward the group when you speak.",
         "Keep your hands visible on the table, not hidden under it. They are free to gesture.",
         "Lean forward a little when you make a key point or when you listen closely."
@@ -693,7 +693,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1** (examples).",
       {ol:[
-        "Yusuf is swaying. He can stand with his weight even on both feet, knees soft, and step only when he moves to a new thought.",
+        "Yusuf is swaying. He can stand with his weight even on both feet and his knees soft, and step only when he moves to a new thought.",
         "Hanna’s posture may look distant or uninterested, even if she isn’t. She can sit forward, turn toward her manager, and put her hands on the table.",
         "Arturo is hiding and tense. He can rest his hands lightly on the lectern, or step beside it for part of the talk so the audience can see more of him."
       ]}
@@ -715,7 +715,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Opening: center front, still, eyes on the room.\nPoint 1, cost: step right (away from the screen). Stand still for the main number.\nPoint 2, time: walk back to the center as I say “Second…”.\nPoint 3, safety: step left, toward the screen, to show the photo; then step back out of the projector light.\nClosing: return to center, one step toward the audience, stand still for the last sentence.", label:"Model answer to Your turn 2: Kiri’s movement plan"},
+      {ex:"Opening: I stand still at the center front, with my eyes on the room.\nPoint 1, cost: I step right, away from the screen, and stand still for the main number.\nPoint 2, time: I walk back to the center as I say “Second…”.\nPoint 3, safety: I step left, toward the screen, to show the photo. Then I step back out of the projector light.\nClosing: I return to the center, take one step toward the audience and stand still for the last sentence.", label:"Model answer to Your turn 2: Kiri’s movement plan"},
       "Notice that every move happens on a transition, and every key sentence is said standing still. The plan also keeps Kiri out of the projector light."
     ]},
     {h:"Copying posture, and the power pose question", body:[
@@ -730,11 +730,11 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"[Center, still] “Here’s a quick update on my week. [step right] First, what went well: we finished the new menu, and the first customers liked it. [step to center] Second, one problem: our printer broke on Tuesday, so the price lists are late. [step left] Next week, I’ll print them at the library on Monday. [step toward the audience, still] So: new menu done, price lists coming Monday.”", label:"Model answer to Your turn 3"},
+      {ex:"[Center, still] “Here’s a quick update on my week. [step right] First, what went well: we finished the new menu, and the first customers liked it. [step to center] Second, one problem: our printer broke on Tuesday, so the price lists are late. [step left] Next week, I’ll print them at the library on Monday. [step toward the audience, still] So the new menu is done, and the price lists are coming on Monday.”", label:"Model answer to Your turn 3"},
       "On the recording, you should hear a short pause at each step. If you hear words while you were moving, try again and let the step finish before you speak."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Swaying or shifting from foot to foot","Weight even on both feet; move only on transitions"],["Locked knees and feet glued together","Feet hip-width apart, knees soft"],["Pacing back and forth","Move with a purpose, then stand still"],["Hiding behind a lectern or laptop","Step beside it for part of the talk, or make sure your upper body is visible"],["Sitting far back, turned away, in a meeting","Sit forward and turn toward the speaker"],["Expecting a pose to change your hormones","Use a balanced stance and a slow breath out"]]}
+      {table:[["Mistake","Better"],["Swaying or shifting from foot to foot","Keep your weight even on both feet, and move only on transitions"],["Locked knees and feet glued together","Keep your feet hip-width apart and your knees soft"],["Pacing back and forth","Move with a purpose, then stand still"],["Hiding behind a lectern or laptop","Step beside it for part of the talk, or make sure your upper body is visible"],["Sitting far back, turned away, in a meeting","Sit forward and turn toward the speaker"],["Expecting a pose to change your hormones","Use a balanced stance and a slow breath out"]]}
     ]},
     {h:"Key words", body:[
       {terms:["home-base","purposeful-movement","postural-congruence","neutral-stance","power-posing"]},
@@ -748,10 +748,10 @@ ICA.addUnit({
       {t:"As a sign to end the talk at once", why:"One posture isn’t enough reason to stop."},
       {t:"As a sign they are confident", why:"Leaning back has many possible meanings."}]},
     {id:"a1u5-l5-x2", after:1, type:"sort", q:"Sort these into a balanced home base and habits to change.", buckets:["Home base","Habit to change"], items:[
-      {t:"Feet about hip-width apart", b:0, why:"A stable base."},
+      {t:"Feet about hip-width apart", b:0, why:"It gives you a stable base."},
       {t:"Knees locked straight", b:1, why:"Locked knees make you stiff. Keep them soft."},
       {t:"Weight even on both feet", b:0, why:"Even weight stops swaying."},
-      {t:"Twisting one foot around the other leg", b:1, why:"A nervous habit Exploring Public Speaking warns about."},
+      {t:"Twisting one foot around the other leg", b:1, why:"It is a nervous habit that Exploring Public Speaking warns about."},
       {t:"Hands loose and ready to gesture", b:0, why:"Free hands can help you and the listener."},
       {t:"Body turned toward the screen", b:1, why:"Face the audience; the screen is behind you."}]},
     {id:"a1u5-l5-x3", after:2, type:"mcq", q:"Zara speaks in team meetings from her wheelchair. Which advice from the lesson fits?", options:[
@@ -773,7 +773,7 @@ ICA.addUnit({
     {id:"a1u5-l5-x6", after:8, type:"mcq", q:"What did the 2022 meta-analysis by Körner and colleagues find about upright, open postures?", options:[
       {t:"They raise testosterone within two minutes, which makes people braver", why:"The hormone claims were not supported."},
       {t:"They have no effect on anything", why:"They were linked to small improvements in self-reported confidence."},
-      {t:"Small gains in reported confidence; no hormone changes", ok:true, why:"Small self-report effects, less reliable behavior effects, no support for hormones."},
+      {t:"Small gains in reported confidence; no hormone changes", ok:true, why:"It found small effects on how confident people said they felt, less reliable effects on behavior, and no support for hormone changes."},
       {t:"They work only for professional speakers", why:"The analysis made no such claim."}]},
     {id:"a1u5-l5-x7", after:8, type:"mcq", q:"Two colleagues who get along well both lean on the table with their chins on their hands. What is this called?", options:[
       {t:"Postural congruence", ok:true, why:"People who get along often copy each other’s posture without noticing."},
@@ -784,7 +784,7 @@ ICA.addUnit({
    apply:{intro:"Try purposeful posture and movement once this week. You can come back to this lesson later.",
     tasks:[
      {t:"Home base check", how:[
-       "Before your next time speaking (standing or sitting), take five seconds to find your home base: feet, knees, shoulders, hands.",
+       "Before your next time speaking (standing or sitting), take a moment to find your home base: feet, knees, shoulders, hands.",
        "During the talk, notice once whether you have drifted, and return."]},
      {t:"One move, one stillness", how:[
        "In a talk or a meeting this week, make one purposeful move or lean as you start a new point, and stay still for your most important sentence."]},
@@ -814,7 +814,7 @@ ICA.addUnit({
     ]},
     {h:"Hall’s four zones", body:[
       "In his 1966 book *The Hidden Dimension*, Hall described four [[distance-zones|distance zones]]. He based them on the people he observed: mostly middle-class adults from the northeastern United States. Other books round the limits a little differently, so treat these as rough:",
-      {table:[["Zone","Rough distance","Typical use"],["Intimate","Touching to about 45 cm (18 in)","Close family, partners, comforting"],["Personal","About 45 cm to 1.2 m (1.5 to 4 ft)","Friends, relaxed conversation"],["Social","About 1.2 to 3.7 m (4 to 12 ft)","Work talk, meeting new people, shops"],["Public","Beyond about 3.7 m (12 ft)","Speaking to a group, a stage"]]},
+      {table:[["Zone","Rough distance","Typical use"],["Intimate","Touching to about 45 cm (18 in)","Close family, partners, comforting"],["Personal","About 45 cm to 1.2 m (1.5 to 4 ft)","Friends, relaxed conversation"],["Social","About 1.2 to 3.7 m (4 to 12 ft)","Work talk, meeting new people, stores"],["Public","Beyond about 3.7 m (12 ft)","Speaking to a group, a stage"]]},
       "The zones are a useful way to think about distance, not rules. Hall himself called his figures “only a first approximation” and said they did not describe all Americans, let alone everyone else. A distance that feels “personal” to one person may feel “social” or “intimate” to another."
     ]},
     {h:"What a 42-country study found", body:[
@@ -886,7 +886,7 @@ ICA.addUnit({
       "Listen for the softening words in your take: “many”, “usually”, “some”, “most”. And check that you asked the newcomer a real question at the end."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Following someone who steps back","Let them set the distance"],["Turning a country average into a rule about a person","Remember that inside every country, people differ"],["Talking down to someone who is seated","Sit or step back to be at a similar level"],["Using rows for a discussion","A circle or U-shape so people see faces"],["“People from X always stand too close.”","“Some people prefer to stand closer. Let’s each say what’s comfortable.”"]]}
+      {table:[["Mistake","Better"],["Following someone who steps back","Let them set the distance"],["Turning a country average into a rule about a person","Remember that inside every country, people differ"],["Talking down to someone who is seated","Sit or step back to be at a similar level"],["Using rows for a discussion","Use a circle or U-shape so people can see faces"],["“People from X always stand too close.”","“Some people prefer to stand closer. Let’s each say what’s comfortable.”"]]}
     ]},
     {h:"Key words", body:[
       {terms:["proxemics","personal-space","distance-zones","expectancy-violation"]},
@@ -896,9 +896,9 @@ ICA.addUnit({
    try:[
     {id:"a1u5-l6-x1", after:1, type:"match", q:"Match each situation to the zone Hall described for it.", pairs:[
       ["Comforting a crying child","Intimate","Touching distance belongs to close relationships."],
-      ["Chatting with a friend over coffee","Personal","Friendly conversation at roughly arm’s length."],
-      ["Asking a store clerk about a price","Social","Everyday dealings with people you don’t know well."],
-      ["Giving a speech to 80 people","Public","Speaking to a group from a distance."]]},
+      ["Chatting with a friend over coffee","Personal","Friendly conversation happens at roughly arm’s length."],
+      ["Asking a store clerk about a price","Social","This zone is for everyday dealings with people you don’t know well."],
+      ["Giving a speech to 80 people","Public","This zone is for speaking to a group from a distance."]]},
     {id:"a1u5-l6-x2", after:2, type:"mcq", q:"Which statement about the 42-country study is accurate?", options:[
       {t:"It measured real conversations on the street", why:"Participants marked distances on a drawing; it didn’t observe real conversations."},
       {t:"It found that everyone in a country prefers the same distance from strangers and friends", why:"The study reported averages; people inside each country differ."},
@@ -911,21 +911,21 @@ ICA.addUnit({
       {t:"They have no personal space", why:"Everyone in the study reported a comfortable distance."}]},
     {id:"a1u5-l6-x4", after:3, type:"mcq", q:"According to expectancy violations theory, what decides whether someone standing unusually close feels good or bad?", options:[
       {t:"Only the exact distance in centimeters", why:"The theory says the same distance can feel good or bad."},
-      {t:"How the two people see each other", ok:true, why:"From a friend, closeness can feel warm; from a stranger or rival, threatening."},
+      {t:"How the two people see each other", ok:true, why:"From a friend, closeness can feel warm; from a stranger or rival, it can feel threatening."},
       {t:"Whether the room is large or small", why:"Room size can matter, but it isn’t what the theory focuses on."},
       {t:"The time of day", why:"Time of day is not part of the theory."}]},
     {id:"a1u5-l6-x5", after:5, type:"sort", q:"Which layout fits each purpose best?", buckets:["Rows facing the front","Circle or U-shape"], items:[
-      {t:"A lecture on tax rules for 60 people", b:0, why:"Mainly information for many listeners."},
+      {t:"A lecture on tax rules for 60 people", b:0, why:"It is mainly information for many listeners."},
       {t:"A book club discussion", b:1, why:"Everyone needs to see faces and talk."},
-      {t:"A short fire-safety announcement for a hall", b:0, why:"One speaker, little discussion."},
+      {t:"A short fire-safety announcement for a hall", b:0, why:"There is one speaker and little discussion."},
       {t:"A support group meeting", b:1, why:"Equal talk and eye contact matter."},
-      {t:"A team retrospective where everyone gives ideas", b:1, why:"Discussion works best when people face each other."}]},
+      {t:"A team review meeting where everyone gives ideas", b:1, why:"Discussion works best when people face each other."}]},
     {id:"a1u5-l6-x6", after:8, type:"spot", q:"Tap the sentences that describe a group as if everyone in it were the same.", ask:"stereotypes", parts:[
       {t:"“Many people here shake hands at work.”", flag:false, why:"“Many” describes a habit without saying everyone does it."}," ",
       {t:"“People from that country always stand too close.”", flag:true, why:"“Always” turns an average into a rule about every person."}," ",
       {t:"“Some people prefer more space, so just say if you do.”", flag:false, why:"This allows for differences and invites preferences."}," ",
       {t:"“They never look you in the eye.”", flag:true, why:"“They never” is a stereotype; people differ."}," ",
-      {t:"“What’s usual where you’re from?”", flag:false, why:"A real question that invites the other person’s view."}]},
+      {t:"“What’s usual where you’re from?”", flag:false, why:"It is a real question that invites the other person’s view."}]},
     {id:"a1u5-l6-x7", after:5, type:"mcq", q:"Ikaika needs to talk to a colleague who uses a wheelchair about a change in the schedule. What should he do with space?", options:[
       {t:"Stand close and lean over to be friendly", why:"Leaning over someone who is seated can feel like talking down to them."},
       {t:"Sit down or step back so they are at a similar eye level", ok:true, why:"Being at a similar level avoids talking down from above."},
@@ -976,7 +976,7 @@ ICA.addUnit({
       {ol:[
         "You meet a new colleague for the first time. You don’t know their habits.",
         "A friend you haven’t seen for years opens their arms for a hug, but you prefer not to hug.",
-        "You visit an older neighbor in hospital. You want to show you care."
+        "You visit an older neighbor in the hospital. You want to show you care."
       ]},
       "The answers are at the start of the next part."
     ]},
@@ -1017,7 +1017,7 @@ ICA.addUnit({
     {h:"Wait for the answer", body:[
       "In this task, you practice asking questions and waiting. The silences will be on your recording, so you can measure them.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u5-l7-s1", textLabel:"Your card", t:"Your turn 2: ask, then wait", prompt:"Imagine you are leading a short team or class meeting. Ask the three open questions below. After each one, look around the room and wait silently for five seconds before you continue. Don’t fill the silences or answer your own questions. Keep your voice calm and inviting, and close the meeting in one sentence. About 45 seconds in all.", text:"**1** What went well this week?\n\n*(wait 5 seconds)*\n\n**2** What got in the way?\n\n*(wait 5 seconds)*\n\n**3** What should we try next?\n\n*(wait 5 seconds)*\n\n**Close** in one sentence.", seconds:45, rubric:["I asked three open questions","After each question, there is a silence of about five seconds on the recording","I didn’t fill the silences with “um”, “so” or “anyone?”","I didn’t answer my own question","My voice stayed calm and inviting","I closed in one clear sentence"], model:"What got in the way this week?"},
+      {lab:"speak", task:"a1u5-l7-s1", textLabel:"Your card", t:"Your turn 2: ask, then wait", prompt:"Imagine you are leading a short team or class meeting. Ask the three open questions below. After each one, look around the room and wait silently for five seconds before you continue. Don’t fill the silences or answer your own questions. Keep your voice calm and inviting, and close the meeting in one sentence. The whole take should be about 45 seconds.", text:"**1** What went well this week?\n\n*(wait 5 seconds)*\n\n**2** What got in the way?\n\n*(wait 5 seconds)*\n\n**3** What should we try next?\n\n*(wait 5 seconds)*\n\n**Close** in one sentence.", seconds:45, rubric:["I asked three open questions","After each question, there is a silence of about five seconds on the recording","I didn’t fill the silences with “um”, “so” or “anyone?”","I didn’t answer my own question","My voice stayed calm and inviting","I closed in one clear sentence"], model:"What got in the way this week?"},
       "Play your recording and time each silence. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1051,7 +1051,7 @@ ICA.addUnit({
       {t:"Touch is never allowed at work anywhere", why:"Handshakes and other touch are normal in many workplaces."},
       {t:"The employee may not feel free to refuse", ok:true, why:"Power makes it harder to say no, so the person with more power should take more care."},
       {t:"New employees always dislike being touched by anyone at work", why:"People differ. The issue is that the employee can’t easily refuse."},
-      {t:"It will always be seen as a threat", why:"Not always; but the employee can’t easily refuse, which is the problem."}]},
+      {t:"It will always be seen as a threat", why:"Not always, but the employee can’t easily refuse, which is the problem."}]},
     {id:"a1u5-l7-x2", after:2, type:"mcq", q:"You hold out your hand to greet Yasmin. She smiles, places her hand on her heart and nods. What should you do?", options:[
       {t:"Keep holding out your hand until she shakes it", why:"She has shown how she greets. Follow her lead."},
       {t:"Lower your hand, smile, and nod or place your hand on your heart too", ok:true, why:"Following her lead makes the greeting warm for both of you."},
@@ -1080,7 +1080,7 @@ ICA.addUnit({
       {t:"If nobody speaks, rephrase or invite someone by name", why:"Only after waiting do you help the question along."}]},
     {id:"a1u5-l7-x7", after:9, type:"spot", q:"Tap the responses that treat a silence as agreement without checking.", ask:"treats silence as agreement", parts:[
       {t:"“No objections? Great, it’s decided.”", flag:true, why:"Silence can hide doubts. Ask an open question first."}," ",
-      {t:"“What concerns do you have about June?”", flag:false, why:"An open question that invites doubts."}," ",
+      {t:"“What concerns do you have about June?”", flag:false, why:"It is an open question that invites doubts."}," ",
       {t:"“Nobody said anything, so they’re all happy.”", flag:true, why:"People may be thinking, unsure, or uncomfortable saying no in a group."}," ",
       {t:"“Take a minute to think, then let’s hear from each of you.”", flag:false, why:"This gives time and invites everyone."}," ",
       {t:"“I’ll take the silence as a yes.”", flag:true, why:"Silence is not a yes. Check with a question."}]}
@@ -1142,7 +1142,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"The method in action", body:[
-      {ex:"Thandiwe leads a team meeting. Diego, who usually asks lots of questions, is quiet. He sits back, arms folded, and looks at his phone twice.\nBaseline: Diego is normally talkative. Cluster: quiet, sitting back, looking at his phone. Context: his team’s budget was cut yesterday. Change: yes, clearly. Check: after the meeting, Thandiwe says, “You were quieter than usual today. How are you doing with the budget news?”\nDiego says his child is sick at home and he is waiting for a call from school.", label:"Worked example: Thandiwe and Diego"},
+      {ex:"Thandiwe leads a team meeting. Diego, who usually asks lots of questions, is quiet. He sits back, arms folded, and looks at his phone twice.\nBaseline: Diego is normally talkative. Cluster: he is quiet, sits back and looks at his phone. Context: his team’s budget was cut yesterday. Change: yes, this is a clear change. Check: after the meeting, Thandiwe says, “You were quieter than usual today. How are you doing with the budget news?”\nDiego says his child is sick at home and he is waiting for a call from school.", label:"Worked example: Thandiwe and Diego"},
       "Thandiwe’s guess (the budget) was wrong. Her question was right, because it let Diego tell her the real reason."
     ]},
     {h:"Use the method", body:[
@@ -1152,16 +1152,16 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Baseline: friendly and chatty on days one and two.\nCluster: short answers, no smile, rubbing her forehead.\nContext: the phone has been ringing nonstop since lunch; she is new.\nChange: yes, a clear change since lunch.\nCheck: “It’s been really busy since lunch. How are you doing? Want me to take the phone for ten minutes?”", label:"Model answer to Your turn 1"},
+      {ex:"Baseline: she was friendly and chatty on days one and two.\nCluster: she gives short answers, doesn’t smile and rubs her forehead.\nContext: the phone has been ringing nonstop since lunch, and she is new.\nChange: yes, there is a clear change since lunch.\nCheck: “It’s been really busy since lunch. How are you doing? Want me to take the phone for ten minutes?”", label:"Model answer to Your turn 1"},
       "Notice that the question names what Hyun-woo can see (busy since lunch) and offers help. It doesn’t say “You seem annoyed”, which would be a guess about her feelings."
     ]},
     {h:"Signals worth noticing", body:[
       "Some signals are useful to speakers because they lead to a simple, low-risk action:",
       {list:[
-        "**Signs of confusion in a group:** people stop writing, look at each other, or the room goes very quiet after a key point. Action: give an example or ask “Which part should I explain again?”",
-        "**Signs that people want to speak:** someone leans in, takes a breath or raises a hand slightly. Action: pause and invite them.",
-        "**Signs of low energy:** many people shift in their seats or look at the clock. Action: take a short break, or move to a more active part.",
-        "**On calls:** you see fewer signals. Action: ask more often, and give people time to unmute."
+        "**Signs of confusion in a group:** people stop writing, look at each other, or the room goes very quiet after a key point. Then give an example or ask “Which part should I explain again?”",
+        "**Signs that people want to speak:** someone leans in, takes a breath or raises a hand slightly. Then pause and invite them.",
+        "**Signs of low energy:** many people shift in their seats or look at the clock. Then take a short break, or move to a more active part.",
+        "**On calls:** you see fewer signals, so ask more often, and give people time to unmute."
       ]},
       "Remember that bodies differ. Autistic people, people with a facial paralysis, people with chronic pain and people from different backgrounds may move, look and show feelings in different ways. A fair rule: **respond to signals with a kind question or a small change, never with a judgment about the person.**"
     ]},
@@ -1189,7 +1189,7 @@ ICA.addUnit({
     {h:"Check in out loud", body:[
       "Saying these questions in a calm, curious voice is harder than writing them. Practice the sound.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u5-l8-s1", textLabel:"Your card", t:"Your turn 3: three fair check-ins", prompt:"Say a short check-in for each of the three situations below. In a calm, curious voice, describe what you noticed, then ask an open question that is easy to answer or to decline. About 15 seconds each, 45 seconds in all.", text:"**1** A colleague who usually jokes has been silent all morning.\n\n**2** During your explanation, a friend frowns and stops writing.\n\n**3** In a video meeting, two people have their cameras off and haven’t spoken for twenty minutes.", seconds:45, rubric:["I described what I noticed, not what I guessed they felt","I asked an open question each time","I gave the other person an easy way to answer or to say no","My voice sounded calm and curious, not accusing","Each check-in took about 15 seconds or less"], model:"You’ve been quiet this morning. How’s your day going?"},
+      {lab:"speak", task:"a1u5-l8-s1", textLabel:"Your card", t:"Your turn 3: three fair check-ins", prompt:"Say a short check-in for each of the three situations below. In a calm, curious voice, describe what you noticed, then ask an open question that is easy to answer or to decline. Take about 15 seconds for each one, 45 seconds in all.", text:"**1** A colleague who usually jokes has been silent all morning.\n\n**2** During your explanation, a friend frowns and stops writing.\n\n**3** In a video meeting, two people have their cameras off and haven’t spoken for twenty minutes.", seconds:45, rubric:["I described what I noticed, not what I guessed they felt","I asked an open question each time","I gave the other person an easy way to answer or to say no","My voice sounded calm and curious, not accusing","Each check-in took about 15 seconds or less"], model:"You’ve been quiet this morning. How’s your day going?"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1206,14 +1206,14 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u5-l8-x1", after:0, type:"mcq", q:"An honest witness is nervous because she fears the police won’t believe her. An officer reads her nervousness as a sign of lying. What is this mistake called?", options:[
-      {t:"The Othello error", ok:true, why:"Ekman’s name for reading a truthful person’s fear as guilt."},
+      {t:"The Othello error", ok:true, why:"It is Ekman’s name for reading a truthful person’s fear as guilt."},
       {t:"A display rule", why:"Display rules are social rules for showing feelings."},
       {t:"Postural congruence", why:"That is copying someone’s posture."},
       {t:"A cue cluster", why:"A cue cluster is a group of signals together."}]},
     {id:"a1u5-l8-x2", after:1, type:"sort", q:"Supported by research, or not supported?", buckets:["Supported","Not supported"], items:[
       {t:"Most people worldwide believe liars avoid eye contact.", b:0, why:"About 72% said so in a 63-country survey."},
       {t:"Liars reliably avoid eye contact.", b:1, why:"Looking away has little connection with lying."},
-      {t:"People detect lies from behavior at about chance or a little better.", b:0, why:"The GAO’s review of 400+ studies and Unit 1’s review both found this."},
+      {t:"People detect lies from behavior at about chance or a little better.", b:0, why:"The GAO’s review of more than 400 studies and Unit 1’s review both found this."},
       {t:"Touching your nose is a reliable sign of lying.", b:1, why:"No single cue works like Pinocchio’s nose."},
       {t:"Many possible cues to lying show no link or only a weak one.", b:0, why:"DePaulo’s 2003 review of 158 cues found this."}]},
     {id:"a1u5-l8-x3", after:2, type:"mcq", q:"A trainer promises that after a two-hour microexpression course, you will “spot any liar”. What is the most accurate reply?", options:[
@@ -1234,14 +1234,14 @@ ICA.addUnit({
       {t:"Because she asked other people in the team about Diego first, before asking him", why:"She asked Diego directly and privately."}]},
     {id:"a1u5-l8-x6", after:7, type:"mcq", q:"After you explain a new rule, the room goes very quiet and several people stop writing and look at each other. What is the best response?", options:[
       {t:"Assume everyone agrees, since nobody asked a question, and move on", why:"Silence and shared looks can mean confusion or doubt."},
-      {t:"Ask which part to explain again", ok:true, why:"A low-risk response to possible confusion."},
+      {t:"Ask which part to explain again", ok:true, why:"It is a low-risk response to possible confusion."},
       {t:"Tell them they look confused", why:"Naming their state can embarrass people. Offer help instead."},
       {t:"Speak faster to finish on time", why:"That would make confusion worse."}]},
     {id:"a1u5-l8-x7", after:9, type:"spot", q:"Tap the sentences that state a guess about feelings as if it were a fact.", ask:"states a guess as fact", parts:[
       {t:"“You’re obviously annoyed with me.”", flag:true, why:"This names a feeling as a fact. Describe and ask instead."}," ",
       {t:"“You went quiet when I mentioned Friday. What do you think?”", flag:false, why:"It describes what was seen and asks."}," ",
-      {t:"“I can see you don’t believe me.”", flag:true, why:"A mind-reading claim. Ask what they think."}," ",
-      {t:"“Is this still a good time to talk?”", flag:false, why:"A fair question with an easy way out."}," ",
+      {t:"“I can see you don’t believe me.”", flag:true, why:"It claims to read their mind. Ask what they think instead."}," ",
+      {t:"“Is this still a good time to talk?”", flag:false, why:"It is a fair question with an easy way out."}," ",
       {t:"“You didn’t look at me, so you’re hiding something.”", flag:true, why:"Looking away is not evidence of hiding anything."}]},
     {id:"a1u5-l8-x8", after:7, type:"mcq", q:"Why does the lesson say to ask more often on video calls?", options:[
       {t:"Because people on calls are less honest", why:"There is no evidence of that."},
@@ -1350,13 +1350,13 @@ ICA.addUnit({
       "Write a checklist of five or six short lines you could use before an important call or recorded video, using this lesson. Make it fit your own room and device. Don’t include personal details. A model is in the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1 Laptop on two books: lens at eye level.\n2 Chair back: an arm’s length away.\n3 Eyes one-third down, a little space above my head.\n4 Lamp on, facing me; curtain half closed behind me after 3 p.m.\n5 Check background: whiteboard wiped, door closed.\n6 Sticky note with an arrow next to the lens. Hide self-view.", label:"Model answer to Your turn 2: Rania’s checklist"},
+      {ex:"1 Put the laptop on two books, so the lens is at eye level.\n2 Move the chair back to an arm’s length.\n3 Put my eyes one-third down, with a little space above my head.\n4 Turn on the lamp in front of me, and half close the curtain behind me after 3 p.m.\n5 Check the background: wipe the whiteboard and close the door.\n6 Put a sticky note with an arrow next to the lens, and hide self-view.", label:"Model answer to Your turn 2: Rania’s checklist"},
       "Keep your checklist where you will see it: on a sticky note on the laptop, or in your phone’s notes."
     ]},
     {h:"Speak to the lens", body:[
       "Now use your setup. The Speaking Lab records sound only, so check the picture first with your phone’s selfie camera or your video app’s preview. Close it (on one phone, an open camera can stop the Lab recording), then record the sound in the Lab while you look at the camera lens (or a sticky note at lens height).",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u5-l9-s1", t:"Your turn 3: a short introduction to the lens", prompt:"Check your framing and light in a camera preview, then close the camera (it can stop the Lab recording) and prop the phone up at eye height. Record a 45 to 60 second introduction for a new online group: your first name, your role or interest, one hope, and a friendly close. Speak as if to one person; look at the lens for your first and last sentences.", seconds:60, rubric:["Before recording, I checked my framing: eyes about one-third down, a little headroom","My face had light from the front or side, not from behind","I looked at the lens for my first and last sentences","My voice sounds like I’m talking to one person, not reading","I included my name, my role or interest, one hope, and a close","I finished in about 60 seconds"], model:"Hi everyone, I’m Ana. I work in a bakery, and I joined to get more confident speaking in meetings."},
+      {lab:"speak", task:"a1u5-l9-s1", t:"Your turn 3: a short introduction to the lens", prompt:"Check your framing and light in a camera preview, then close the camera (it can stop the Lab recording) and prop the phone up at eye height. Record a 45 to 60 second introduction for a new online group: your first name, your role or interest, one hope, and a friendly close. Speak as if to one person; look at the lens for your first and last sentences.", seconds:60, rubric:["Before recording, I checked my framing: my eyes were about one-third down, with a little headroom","My face had light from the front or side, not from behind","I looked at the lens for my first and last sentences","My voice sounds like I’m talking to one person, not reading","I included my name, my role or interest, one hope, and a close","I finished in about 60 seconds"], model:"Hi everyone, I’m Ana. I work in a bakery, and I joined to get more confident speaking in meetings."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1364,7 +1364,7 @@ ICA.addUnit({
       "Listen to your take. If the first sentence sounds rushed or quiet, that is common: the first words on camera often are. Take a breath, smile slightly, and start again."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Laptop low, filming up from below","Lens at eye level"],["A bright window behind you","Face the light"],["Face filling the whole window","Sit back to about an arm’s length"],["Hands below the frame when you gesture","Sit back so gestures appear at chest height"],["Private papers or photos in view","Check your picture before every call"],["Watching yourself the whole call","Check framing, then hide self-view"]]}
+      {table:[["Mistake","Better"],["Laptop low, filming up from below","Raise the lens to eye level"],["A bright window behind you","Face the light"],["Face filling the whole window","Sit back to about an arm’s length"],["Hands below the frame when you gesture","Sit back so gestures appear at chest height"],["Private papers or photos in view","Check your picture before every call"],["Watching yourself the whole call","Check framing, then hide self-view"]]}
     ]},
     {h:"Key words", body:[
       {terms:["camera-framing","headroom","key-light","backlighting","lens-gaze","video-call-fatigue"]},
@@ -1395,12 +1395,12 @@ ICA.addUnit({
       ["Your face fills the whole window","Move the chair back","You are too close."],
       ["Your gestures can’t be seen","Sit back so your hands appear at chest height","Your hands are below the frame."]]},
     {id:"a1u5-l9-x5", after:6, type:"spot", q:"Tap the things in this background description that could share private information.", ask:"could share private information", parts:[
-      {t:"A plain cream wall", flag:false, why:"Neutral and private."}," ",
+      {t:"A plain cream wall", flag:false, why:"It is neutral and shows nothing private."}," ",
       {t:"a calendar with appointments written on it", flag:true, why:"People could read your schedule or other people’s names."}," ",
-      {t:"a bookshelf", flag:false, why:"Usually fine. Check the titles if you prefer."}," ",
+      {t:"a bookshelf", flag:false, why:"It is usually fine. Check the titles if you prefer."}," ",
       {t:"a letter from the bank pinned to a board", flag:true, why:"Letters can show your address or account details."}," ",
       {t:"a family photo with children’s school uniforms", flag:true, why:"It may show who your children are and where they go to school."}," ",
-      {t:"a green plant", flag:false, why:"Harmless and pleasant."}]},
+      {t:"a green plant", flag:false, why:"It is harmless and pleasant."}]},
     {id:"a1u5-l9-x6", after:7, type:"mcq", q:"Why does the lesson suggest hiding self-view after you check your framing?", options:[
       {t:"Because the other people can’t see you when your self-view is hidden", why:"Hiding self-view only hides your own picture from you; others still see you."},
       {t:"Because seeing yourself all day may add to tiredness and self-focus", ok:true, why:"Bailenson (2021) compared self-view to a constant mirror."},
@@ -1430,7 +1430,7 @@ ICA.addUnit({
   /* ===================== LESSON 10 · Practice ===================== */
   {id:"a1u5-l10", title:"Practice: with and without gestures", minutes:65,
    hook:{q:"You will describe the layout of a room twice: once with your hands held still, once with your hands free. What do you predict?", options:["Free hands will make every kind of speech more fluent","Still hands will make me more fluent, because I’ll concentrate","It depends on the topic: describing space is where free hands help most","Hands make no difference at all"], answer:2,
-     reveal:"**It depends on the topic.** In the 1996 study from lesson 4, keeping the hands still made speech about space and movement less fluent, with more “um” and “uh” in the middle of phrases. Speech about other topics didn’t change. In this lesson you test it on yourself with a spatial topic, then record your after-take for the unit and compare it with your starting recording."},
+     reveal:"**It depends on the topic.** In the 1996 study from lesson 4, keeping the hands still made speech about space and movement less fluent, with more “um” and “uh” in the middle of phrases. Speech about other topics didn’t change. In this lesson you test it on yourself with a topic about space, then record your after-take for the unit and compare it with your starting recording."},
    goals:[
      "Test, on your own recording, how free hands affect your speech about space",
      "Plan a short talk with cues for eyes, face, gestures, movement and pauses",
@@ -1440,19 +1440,19 @@ ICA.addUnit({
    learn:[
     {h:"Your body toolkit", body:[
       {lead:"This unit covered six channels beyond words. Here they are as one checklist."},
-      {table:[["Channel","The habit to remember"],["Eyes","Short looks; one thought, one person; lens for key lines"],["Face","A face that fits the message; a little more on video"],["Gestures","Show size, shape, order and contrast; start from rest"],["Posture and movement","A balanced home base; move on transitions; still for key lines"],["Space","Let the other person set the distance; fit the room to the purpose"],["Touch and timing","Follow the greeting lead; wait after questions"]]},
-      "And for reading others: baseline, clusters, context, change, check. Treat signals as clues, and turn guesses into fair questions (lesson 8)."
+      {table:[["Channel","The habit to remember"],["Eyes","Use short looks, give one thought to one person, and look at the lens for key lines"],["Face","Choose a face that fits the message, with a little more expression on video"],["Gestures","Show size, shape, order and contrast, and start from rest"],["Posture and movement","Use a balanced home base, move on transitions, and stand still for key lines"],["Space","Let the other person set the distance, and fit the room to the purpose"],["Touch and timing","Follow the other person’s lead in greetings, and wait after questions"]]},
+      "For reading others, use the five steps: baseline, clusters, context, change and check. Treat signals as clues, and turn guesses into fair questions (lesson 8)."
     ]},
     {h:"An experiment on your own voice", body:[
-      "Choose a room you know well: your kitchen, a classroom, your office or a shop. You will describe it so that a listener could draw a plan. Do it twice, in two separate recordings.",
+      "Choose a room you know well: your kitchen, a classroom, your office or a store. You will describe it so that a listener could draw a plan. Do it twice, in two separate recordings.",
       {list:[
         "**Take A: hands still.** Hold a book with both hands, or sit on your hands.",
         "**Take B: hands free.** Put the book down and let your hands move."
       ]},
       "Use the same room both times, and try to give the same information. Stop at about 45 seconds. Put the phone down on a table or shelf (or prop it up) before take A, because your hands will be busy, and leave it there for take B.",
       {h:"Your turn 1"},
-      {lab:"speak", task:"a1u5-l10-s1", t:"Your turn 1, take A: hands still", prompt:"Put the phone down (or prop it up) and tap ⏺ Record. Then hold a book with both hands (or sit on your hands). Describe the layout of a room you know well so that a listener could draw a plan: where the door is, what is on each side, how big things are. About 45 seconds.", seconds:45, rubric:["I kept my hands still the whole time","I described where the door is","I described what is on at least three sides or areas","I gave at least one size or distance","I stopped at about 45 seconds"]},
-      {lab:"speak", task:"a1u5-l10-s2", t:"Your turn 1, take B: hands free", compare:"a1u5-l10-s1", prompt:"Leave the phone where it is and put the book down. Describe the same room again, hands free to move, with the same information as in take A. About 45 seconds. Record first, then repeat 20 seconds at a mirror, a second device or a friend to check your hands. Take A is on this page too, so you can play both.", seconds:45, rubric:["I described the same room as in take A","My hands moved freely (in my 20-second check)","I gave the same main information as in take A","I gave at least one size or distance","I stopped at about 45 seconds"]},
+      {lab:"speak", task:"a1u5-l10-s1", t:"Your turn 1, take A: hands still", prompt:"Put the phone down (or prop it up) and tap ⏺ Record. Then hold a book with both hands (or sit on your hands). Describe the layout of a room you know well so that a listener could draw a plan: where the door is, what is on each side, how big things are. Speak for about 45 seconds.", seconds:45, rubric:["I kept my hands still the whole time","I described where the door is","I described what is on at least three sides or areas","I gave at least one size or distance","I stopped at about 45 seconds"]},
+      {lab:"speak", task:"a1u5-l10-s2", t:"Your turn 1, take B: hands free", compare:"a1u5-l10-s1", prompt:"Leave the phone where it is and put the book down. Describe the same room again, hands free to move, with the same information as in take A. Speak for about 45 seconds. Record first, then repeat 20 seconds in front of a mirror, a second device or a friend to check your hands. Take A is on this page too, so you can play both.", seconds:45, rubric:["I described the same room as in take A","My hands moved freely (in my 20-second check)","I gave the same main information as in take A","I gave at least one size or distance","I stopped at about 45 seconds"]},
       "Take B’s page shows take A next to it, so you can play both there. The way to compare them is at the start of the next part."
     ]},
     {h:"Check Your turn 1: compare the two takes", body:[
@@ -1469,7 +1469,7 @@ ICA.addUnit({
     ]},
     {h:"Plan a talk with body cues", body:[
       "Speakers often mark their notes with small cues for delivery. Here is a short way to write them:",
-      {table:[["Cue","Meaning"],["👀 L / R / C","Look left / right / center (or “lens” on a call)"],["✋","A planned gesture (write what it shows)"],["→","Move to a new spot"],["‖","Pause"],["🙂","A warm face here"]]},
+      {table:[["Cue","Meaning"],["👀 L / R / C","Look left, right or center (or at the lens on a call)"],["✋","A planned gesture (write what it shows)"],["→","Move to a new spot"],["‖","Pause"],["🙂","A warm face here"]]},
       {h:"Your turn 2"},
       "Choose a topic you could talk about for 90 seconds: a change at your work, school or club; a place you recommend; or a simple skill. Write a card with three parts (opening, one main point, closing), with **four to six** body cues from the table.",
       "A model is at the start of the next part."
@@ -1481,7 +1481,7 @@ ICA.addUnit({
     {h:"Your after recording", body:[
       "Now repeat the task from lesson 1. Put the phone down again, record the sound, then do your 20-second body check (mirror, second device or friend). The Lab shows your starting take on the same page, but don’t play it until you have finished this one.",
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u5-l1-s0-after", t:"After recording: explain a task or a route", prompt:"Record this before playing your first take. Stand up. Explain to an imagined visitor a task you do with your hands (fold a T-shirt) or the way to the nearest shop. 60 to 90 seconds, no notes. Put the phone down (or prop it up) so your hands are free. Record first, then repeat 20 seconds at a mirror, a second device or a friend to check your body (opening this phone’s camera can stop the take).", seconds:90, rubric:["I explained the task or route from start to finish","Someone hearing only the recording could follow the steps","I used words for size, direction and order, such as “about 30 centimeters”, “turn left”, “first”","I spoke for 60 to 90 seconds without notes","In my 20-second body check, my hands moved with my words at least some of the time","A friend or a video showed me looking up at the “visitor” more than at the floor (alone? skip this)"]},
+      {lab:"speak", task:"a1u5-l1-s0-after", t:"After recording: explain a task or a route", prompt:"Record this before playing your first take. Stand up. Explain to an imagined visitor a task you do with your hands (such as folding a T-shirt) or the way to the nearest store. Speak for 60 to 90 seconds, with no notes. Prop up the phone and record first. Then repeat 20 seconds facing a mirror, a second device or a friend to check your body (opening this phone’s camera can stop the take).", seconds:90, rubric:["I explained the task or route from start to finish","Someone hearing only the recording could follow the steps","I used words for size, direction and order, such as “about 30 centimeters”, “turn left”, “first”","I spoke for 60 to 90 seconds without notes","In my 20-second body check, my hands moved with my words at least some of the time","A friend or a video showed me looking up at the “visitor” more than at the floor (skip this if you are alone)"]},
       "You can choose the same task as last time or a different one. Using the same task makes the comparison clearer."
     ]},
     {h:"Compare your two takes", body:[
@@ -1492,7 +1492,7 @@ ICA.addUnit({
         "What changed in your eyes, hands or feet (from your body checks)?",
         "Which one habit from this unit do you most want to keep working on?"
       ]},
-      {ex:"1 The after take: I said “about the size of a shoebox” instead of “this big”. 2 The after take had “first”, “then”, “turn left”. 3 My friend said I looked up much more, and in the mirror my hands came up to chest height; I still shift my weight a bit. 4 My goal: a home base. I’ll put tape on the floor and practice for a week.", label:"Model: Kwabena’s comparison"},
+      {ex:"1 The after take, because I said “about the size of a shoebox” instead of “this big”. 2 The after take had “first”, “then”, “turn left”. 3 My friend said I looked up much more, and in the mirror my hands came up to chest height; I still shift my weight a bit. 4 My goal is a home base. I’ll put tape on the floor and practice for a week.", label:"Model: Kwabena’s comparison"},
       "If your two takes sound similar, that is useful to know too. Body habits change slowly. Choose one, and practice it on purpose for a week."
     ]},
     {h:"Keep it going", body:[
@@ -1505,7 +1505,7 @@ ICA.addUnit({
       "Unit 6 moves on to conversation itself: opening, small talk, turn-taking and ending well. Everything in this unit, especially eyes, face and timing, will help there."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Holding your hands still to look calm","Let them move; they help you find words"],["Letting gestures replace the facts","Gesture, and say the size or direction in words"],["Planning a gesture for every sentence","Plan four to six cues for the key moments"],["Comparing takes only by feel","Count fillers, vague words and restarts"],["Trying to fix everything at once","One habit, practiced on purpose for a week"]]}
+      {table:[["Mistake","Better"],["Holding your hands still to look calm","Let them move; they help you find words"],["Letting gestures replace the facts","Gesture, and say the size or direction in words"],["Planning a gesture for every sentence","Plan four to six cues for the key moments"],["Comparing takes only by feel","Count fillers, vague words and restarts"],["Trying to fix everything at once","Practice one habit on purpose for a week"]]}
     ]},
     {h:"Key words from the unit", body:[
       {terms:["gaze-per-thought","illustrator-gesture","home-base","wait-time","cue-cluster","lens-gaze"]},
@@ -1516,7 +1516,7 @@ ICA.addUnit({
     {id:"a1u5-l10-x1", after:0, type:"match", q:"Match each channel to the habit from this unit.", pairs:[
       ["Eyes","One thought, one person","Finish an idea with one listener, then move on."],
       ["Gestures","Show size, shape, order and contrast","These are where gestures help listeners most."],
-      ["Posture and movement","Move on transitions, still for key lines","Movement shows structure; stillness lets key lines land."],
+      ["Posture and movement","Move on transitions, and stand still for key lines","Movement shows structure; stillness lets key lines land."],
       ["Space","Let the other person set the distance","Follow their lead rather than guessing."],
       ["Timing","Wait about five seconds after a question","Silence gives people time to think."]]},
     {id:"a1u5-l10-x2", after:2, type:"mcq", q:"What should you count to compare take A and take B fairly?", options:[
@@ -1539,7 +1539,7 @@ ICA.addUnit({
       {t:"✋ on every single sentence", flag:false, why:"Too many planned gestures turn a talk into choreography."}," ",
       {t:"→ step to a new spot at “Second…”", flag:true, why:"Moving on a transition shows structure."}," ",
       {t:"🙂 during the bad news", flag:false, why:"A smile doesn’t fit bad news."}," ",
-      {t:"👀 lens for the closing line on a call", flag:true, why:"The lens for key lines looks like eye contact."}]},
+      {t:"👀 lens for the closing line on a call", flag:true, why:"Looking at the lens for key lines looks like eye contact."}]},
     {id:"a1u5-l10-x6", after:6, type:"order", q:"Put the steps for comparing your before and after recordings in a good order.", items:[
       {t:"Record the after take without listening to the first one", why:"Listening first would change how you do the task."},
       {t:"Play the starting recording, then the after recording", why:"Hear them close together."},
@@ -1643,8 +1643,8 @@ ICA.addUnit({
    {id:"facial-expression", title:"Facial expression", aka:["faces","smiles","display rules","Duchenne smile","resting face"], tags:["nonverbal","emotion","speaking"], summary:"What the face does in talk, why a face isn’t a reliable readout of feelings, display rules, and choosing a face that fits the message.",
     levels:{
      starter:["Your face gives feedback, shows understanding or confusion, marks key words and shows politeness. It sometimes shows feelings, but not in one fixed way.","Choose a face that fits the message: warm for a welcome, calm and serious for bad news. On video or a stage, add a little expression, because a relaxed face can look bored.",{key:"A frown can mean anger, concentration, confusion or sun in the eyes. Use the situation, and ask."}],
-     builder:["**Display rules** (a term from Paul Ekman and Wallace Friesen) are social rules about which feelings to show, to whom and how strongly. Jobs, families, settings and cultures all have them.","The **Duchenne smile**, which crinkles the eyes, was long seen as the “real” smile. Krumhuber and Manstead (2009) found many people can make it on purpose.","The Many Smiles Collaboration (2022; 3,878 people, 19 countries) found that smiling on purpose made people a little happier. The effect was small."],
-     pro:["An influential view, linked with Paul Ekman, held that a few basic emotions each have a universal face; it rests on studies in which people in many cultures matched posed faces to emotion words above chance. James Russell (1994) argued that those methods overstated agreement. A 2019 review by Lisa Feldman Barrett and colleagues concluded that people don’t reliably make one typical face for each emotion, and that context, person and culture shape meaning; for example, people in the Trobriand Islands read the so-called fear face as a threat. Researchers still debate how universal some expressions are.","This matters for tools that claim to read feelings from faces, and for everyday judgments. Treat a face as a clue in context."]},
+     builder:["**Display rules** (a term from Paul Ekman and Wallace Friesen) are social rules about which feelings to show, to whom and how strongly. Jobs, families, settings and cultures all have them.","The **Duchenne smile**, which crinkles the eyes, was long seen as the “real” smile. Krumhuber and Manstead (2009) found many people can make it on purpose.","The Many Smiles Collaboration (2022), with 3,878 people in 19 countries, found that smiling on purpose made people a little happier. The effect was small."],
+     pro:["An influential view, linked with Paul Ekman, held that a few basic emotions each have a universal face. This view rests on studies in which people in many cultures matched posed faces to emotion words above chance. James Russell (1994) argued that those methods overstated agreement. A 2019 review by Lisa Feldman Barrett and colleagues concluded that people don’t reliably make one typical face for each emotion, and that context, person and culture shape meaning. For example, people in the Trobriand Islands read the so-called fear face as a threat. Researchers still debate how universal some expressions are.","This matters for tools that claim to read feelings from faces, and for everyday judgments. Treat a face as a clue in context."]},
     related:["eye-contact","reading-nonverbal-cues","verbal-and-nonverbal"],
     read:[{book:"commprac", where:"Chapter 12 “Nonverbal Communication”, Section 12.4 “Variables in Nonverbal Behavior Use”"}],
     sources:[{t:"Association for Psychological Science: Emotional expressions reconsidered (Barrett et al., 2019)", url:"https://www.psychologicalscience.org/publications/emotional-expressions-reconsidered-challenges-to-inferring-emotion-from-human-facial-movements.html"},{t:"Krumhuber & Manstead (2009), Can Duchenne smiles be feigned?", url:"https://read.qxmd.com/read/20001124/can-duchenne-smiles-be-feigned-new-evidence-on-felt-and-false-smiles"},{t:"BPS Research Digest: the Many Smiles Collaboration", url:"https://bps.org.uk/research-digest/adopting-smile-can-make-you-feel-happier-large-global-study-finds"}],
@@ -1653,14 +1653,14 @@ ICA.addUnit({
     levels:{
      starter:["Gestures help **you** find words, and help **listeners** understand. They work best for size, shape, direction, movement, order and contrast.","Start from rest (hands loose at your sides or lightly together), gesture with the key word, then return to rest. Say the facts in words too.",{key:"Let your hands help you speak; let your words carry the facts."}],
      builder:[{table:[["Kind","Example"],["Emblem","A wave, a thumbs-up"],["Illustrator","Hands apart for “this long”"],["Beat","A small movement on stressed words"],["Self-touch","Rubbing your neck when nervous"]]},"Emblems are learned, so they differ: counting on fingers, calling someone over, the ring “OK” sign. With an international group, rely on illustrators, point with an open hand, and say the words."],
-     pro:["Rauscher, Krauss and Chen (1996) found that stopping speakers from gesturing made their speech about space less fluent, with more mid-phrase filled pauses; other speech was unaffected. Iverson and Goldin-Meadow (1998) found that people blind from birth gesture when they speak.","Hostetter’s 2011 meta-analysis of 63 samples found a moderate benefit of gestures for listeners’ understanding, larger when gestures showed actions and when they added information not in the speech."]},
+     pro:["Rauscher, Krauss and Chen (1996) found that stopping speakers from gesturing made their speech about space less fluent, with more “um” and “uh” in the middle of phrases; other speech was unaffected. Iverson and Goldin-Meadow (1998) found that people blind from birth gesture when they speak.","Hostetter’s 2011 meta-analysis of 63 samples found a moderate benefit of gestures for listeners’ understanding, larger when gestures showed actions and when they added information not in the speech."]},
     related:["posture-and-movement","facial-expression"],
     read:[{book:"commprac", where:"Chapter 12 “Nonverbal Communication”, Section 12.5 “Eight Forms of Nonverbal Communication”"}],
     sources:[{t:"Rauscher, Krauss & Chen (1996), Gesture, speech, and lexical access (Psychological Science)", url:"https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1996.tb00364.x/"},{t:"Hostetter (2011), When do gestures communicate? A meta-analysis", url:"https://ifp.nyu.edu/?p=68983"}],
     checked:"2026-12"},
    {id:"posture-and-movement", title:"Posture and movement when speaking", aka:["stance","body posture","moving on stage","power pose"], tags:["nonverbal","speaking","presentations"], summary:"What posture suggests to listeners, a balanced home base, purposeful movement, copying posture, and what the evidence says about power posing.",
     levels:{
-     starter:["Stand with feet about hip-width apart, weight even, knees soft, shoulders relaxed, hands free. This is your **home base**. Sitting, face the people you talk to and keep your hands visible.","Avoid swaying, locked knees and pacing.",{key:"Move on transitions; stand still for key lines."}],
+     starter:["Stand with your feet about hip-width apart, your weight even, your knees soft, your shoulders relaxed and your hands free. This is your **home base**. When you sit, face the people you talk to and keep your hands visible.","Avoid swaying, locked knees and pacing.",{key:"Move on transitions; stand still for key lines."}],
      builder:["**Purposeful movement** shows the structure of a talk: step to a new spot as you start a new point, move closer for a story or questions, and stand out of the projector light.","Seated speakers, including wheelchair users, use the upper body: turning, leaning in, and stillness for key points.","People who get along often copy each other’s posture without noticing (**postural congruence**). Copying on purpose can look strange."],
      pro:["A 2010 study claimed that power poses changed hormones; larger studies did not confirm it (Ranehill and colleagues, 2015, about 200 people, found no hormone effect). A 2022 meta-analysis by Körner and colleagues (about 130 experiments, nearly 10,000 people) linked upright, open postures to small improvements in self-reported confidence, less reliable effects on behavior, and no support for hormone changes. Many studies lacked a neutral comparison group."]},
     related:["breath-and-posture","gestures-speaking"],
@@ -1679,8 +1679,8 @@ ICA.addUnit({
    {id:"touch-time-silence", title:"Touch, timing and silence", aka:["haptics","chronemics","wait time","turn gaps","handshakes"], tags:["nonverbal","culture","conversation"], summary:"Greetings and touch with consent, how time sends messages, the speed of turn-taking, and using silence on purpose.",
     levels:{
      starter:["Let the other person lead greetings. A smile, a nod and your name work almost everywhere. Some people don’t shake hands for religious, health or personal reasons.","After a question to a group, wait about five seconds.",{key:"Silence is not agreement. Ask an open question and wait again."}],
-     builder:["**Haptics** is the study of touch; **chronemics** the study of time. People with more power should take more care with touch, because others may not feel free to refuse.","Being on time, reply speed and length of turns all send messages, and expectations differ by setting.","Mary Budd Rowe found that teachers usually waited under a second after questions; when they waited about three seconds, students gave longer, more reasoned answers."],
-     pro:["Stivers and colleagues (2009) studied ten languages: the most common gap between turns was zero and the average about 0.2 seconds, with all languages close together (Japanese fastest at about 7 ms, Danish slowest at about 470 ms).","Kendrick and Torreira (2015) found that gaps of about 0.7 seconds or more came more often before “no”-type answers. Gaps also come from thinking, second-language speaking and call delays, so treat them as a reason to make “no” easy, not as proof."]},
+     builder:["**Haptics** is the study of touch; **chronemics** is the study of time. People with more power should take more care with touch, because others may not feel free to refuse.","Being on time, reply speed and length of turns all send messages, and expectations differ by setting.","Mary Budd Rowe found that teachers usually waited under a second after questions; when they waited about three seconds, students gave longer, more reasoned answers."],
+     pro:["Stivers and colleagues (2009) studied ten languages: the most common gap between turns was zero and the average about 0.2 seconds, with all languages close together (Japanese was the fastest, at about 7 thousandths of a second, and Danish the slowest, at just under half a second).","Kendrick and Torreira (2015) found that gaps of about 0.7 seconds or more came more often before “no”-type answers. Gaps also come from thinking, second-language speaking and call delays, so treat them as a reason to make “no” easy, not as proof."]},
     related:["personal-space-distance","reading-nonverbal-cues"],
     read:[{book:"commprac", where:"Chapter 15 “Intercultural Communication”, Section 15.6 “Differences in Time”"}],
     sources:[{t:"Stivers et al. (2009), Universals and cultural variation in turn-taking in conversation (PNAS)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/"},{t:"Kendrick & Torreira (2015), The timing and construction of preference", url:"https://forms.mpi.nl/node/50430"}],
@@ -1688,15 +1688,15 @@ ICA.addUnit({
    {id:"reading-nonverbal-cues", title:"Reading nonverbal cues carefully", aka:["body language reading","lie detection","microexpressions","Othello error"], tags:["nonverbal","evidence","myths"], summary:"Why “read anyone” advice fails, what research says about lies and microexpressions, and a five-step method that ends in a question.",
     levels:{
      starter:["One body signal is a clue, not proof. Crossed arms, a frown or looking away can each mean many things.","Use five steps: **baseline** (how they usually are), **clusters**, **context**, **change**, then **check** with a fair question.",{key:"Describe what you saw and ask. Don’t name someone’s feelings for them."}],
-     builder:["People detect lies from behavior at about chance or a little better. The US GAO (2013) reached this view from four meta-analyses of more than 400 studies.","Ekman’s **Othello error** is reading a truthful person’s fear of not being believed as guilt."],
-     pro:["Microexpressions are very brief facial expressions (under half a second). Some researchers see promise in them for detecting hidden intent, but Jordan and colleagues (2019) found that training with the best-known tool did not improve lie detection; the trained group did slightly worse than chance. The evidence for training is weak.","DePaulo and colleagues’ 2003 review of 158 cues found some small average differences (liars a little more tense, less detailed), but many cues showed no link or a weak one."]},
+     builder:["People detect lies from behavior at about chance or a little better. The US Government Accountability Office (GAO) reached this view in 2013 from four meta-analyses of more than 400 studies.","Ekman’s **Othello error** is reading a truthful person’s fear of not being believed as guilt."],
+     pro:["Microexpressions are very brief facial expressions (under half a second). Some researchers see promise in them for detecting hidden intent, but Jordan and colleagues (2019) found that training with the best-known tool did not improve lie detection; the trained group did slightly worse than chance. The evidence for training is weak.","DePaulo and colleagues’ 2003 review of 158 cues found some small average differences (liars were a little more tense and gave fewer details), but many cues showed no link or a weak one."]},
     related:["eye-contact","facial-expression","verbal-and-nonverbal"],
     read:[{book:"commprac", where:"Chapter 12 “Nonverbal Communication”, Section 12.9 “Nonverbal Communication in Specific Situations”"}],
     sources:[{t:"GAO-14-159: TSA should limit future funding for behavior detection activities", url:"https://www.gao.gov/products/GAO-14-159"},{t:"University of Huddersfield: study finds flaws in lie detection training tool (Jordan et al., 2019)", url:"https://www.hud.ac.uk/news/2019/september/mett-lie-detection-tool-flaws-street-huddersfield/"},{t:"DePaulo et al. (2003), Cues to deception (PubMed)", url:"https://pubmed.ncbi.nlm.nih.gov/12555795/"}],
     checked:"2026-12"},
    {id:"on-camera-presence", title:"Looking good on camera", aka:["webcam setup","video call framing","lighting for video","virtual backgrounds"], tags:["video","speaking","online"], summary:"Camera height and distance, framing, light, background and privacy, and where to look on calls and recorded videos.",
     levels:{
-     starter:["Lens at eye level, about an arm’s length away. Show head, shoulders and upper chest, with eyes about one-third down from the top.","Face the light; avoid a bright window behind you.",{key:"Check your picture, then hide self-view."}],
+     starter:["Put the lens at eye level, about an arm’s length away. Show your head, shoulders and upper chest, with your eyes about one-third down from the top.","Face the light; avoid a bright window behind you.",{key:"Check your picture, then hide self-view."}],
      builder:["**Backlighting** makes your face dark because the camera adjusts to the bright background. A lamp or window in front or to the side is your **key light**.","Check your background for private things: letters, calendars, whiteboards, family photos. Virtual backgrounds can cut off moving hands.","Look at the lens for key lines; look at faces while others speak. Put notes near the lens. Sound is covered separately (microphones and headsets)."],
      pro:["Jeremy Bailenson (2021) proposed four possible causes of video call tiredness, including close-up eye gaze and constant self-view, and suggested fixes such as hiding self-view after framing, using smaller windows, and audio-only meetings when video isn’t needed. He presented these as hypotheses."]},
     related:["microphone-technique","eye-contact","listening-on-calls"],
@@ -1707,20 +1707,20 @@ ICA.addUnit({
   terms:[
    {id:"kinesics", term:"Kinesics", def:"The study of body movement in communication: gestures, posture, facial expression and movement.", codex:"gestures-speaking"},
    {id:"nonverbal-cue", term:"Nonverbal cue", def:"A single body signal, such as a frown or folded arms. It is a clue that can mean several things, not a message with one fixed meaning.", codex:"reading-nonverbal-cues"},
-   {id:"mutual-gaze", term:"Mutual gaze", def:"Two people looking at each other’s eyes at the same moment: what most people call eye contact.", codex:"eye-contact"},
+   {id:"mutual-gaze", term:"Mutual gaze", def:"Two people looking at each other’s eyes at the same moment. This is what most people call eye contact.", codex:"eye-contact"},
    {id:"gaze-aversion", term:"Gaze aversion", def:"Looking away from the other person. It is a normal part of talk, for example while thinking, and is not a sign of lying.", codex:"eye-contact"},
    {id:"gaze-per-thought", term:"One thought, one person", def:"A speaking habit: finish one sentence or idea while looking at one listener, then move to someone in another part of the room.", codex:"eye-contact"},
    {id:"lens-gaze", term:"Lens gaze", def:"Looking into the camera lens on a call or video, so viewers feel you are looking at them.", codex:"on-camera-presence"},
    {id:"display-rules", term:"Display rules", def:"Social rules about which feelings to show, to whom and how strongly. Jobs, families, settings and cultures all have them.", codex:"facial-expression"},
    {id:"neutral-face", term:"Neutral face", def:"Your relaxed face when you aren’t showing anything in particular. Some neutral faces look serious or bored to others.", codex:"facial-expression"},
-   {id:"duchenne-smile", term:"Duchenne smile", def:"A smile that also crinkles the skin around the eyes. Long seen as the “real” smile, but many people can make it on purpose.", codex:"facial-expression"},
+   {id:"duchenne-smile", term:"Duchenne smile", def:"A smile that also crinkles the skin around the eyes. It was long seen as the “real” smile, but many people can make it on purpose.", codex:"facial-expression"},
    {id:"emblem-gesture", term:"Emblem", def:"A gesture with a word-like meaning that can replace words, such as a wave or a thumbs-up. Meanings differ between places.", codex:"gestures-speaking"},
    {id:"illustrator-gesture", term:"Illustrator", def:"A gesture that shows what you are saying: size, shape, direction, movement or pointing.", codex:"gestures-speaking"},
    {id:"beat-gesture", term:"Beat gesture", def:"A small up-and-down hand movement in time with stressed words.", codex:"gestures-speaking"},
    {id:"self-touch-gesture", term:"Self-touch gesture", def:"Touching your own face, hair, ring or clothes, often from nerves or for comfort. It carries no meaning for the listener.", codex:"gestures-speaking"},
    {id:"home-base", term:"Home base", def:"A balanced standing position a speaker starts from and returns to: feet hip-width apart, weight even, knees soft, hands free.", codex:"posture-and-movement"},
    {id:"purposeful-movement", term:"Purposeful movement", def:"Moving during a talk for a reason, such as stepping to a new spot for a new point, then standing still to speak.", codex:"posture-and-movement"},
-   {id:"postural-congruence", term:"Postural congruence", def:"People who get along copying each other’s posture without noticing. Also called mirroring.", codex:"posture-and-movement"},
+   {id:"postural-congruence", term:"Postural congruence", def:"People who get along copying each other’s posture without noticing. It is also called mirroring.", codex:"posture-and-movement"},
    {id:"proxemics", term:"Proxemics", def:"The study of how people use space and distance when they communicate. The term comes from Edward T. Hall.", codex:"personal-space-distance"},
    {id:"personal-space", term:"Personal space", def:"The invisible area around a person that feels uncomfortable when others, especially strangers, come into it.", codex:"personal-space-distance"},
    {id:"distance-zones", term:"Distance zones", def:"Hall’s four rough zones of conversation distance: intimate, personal, social and public. They are a guide, not rules.", codex:"personal-space-distance"},
@@ -1733,7 +1733,7 @@ ICA.addUnit({
    {id:"cue-cluster", term:"Cue cluster", def:"Several nonverbal signals that appear together. A cluster is more informative than one cue, but still needs checking.", codex:"reading-nonverbal-cues"},
    {id:"microexpression", term:"Microexpression", def:"A very brief facial expression, under half a second, that may show a hidden feeling. Evidence that training to spot them helps detect lies is weak.", codex:"reading-nonverbal-cues"},
    {id:"othello-error", term:"Othello error", def:"Paul Ekman’s name for mistaking a truthful person’s fear of not being believed for signs of lying.", codex:"reading-nonverbal-cues"},
-   {id:"camera-framing", term:"Framing (camera)", def:"What the camera shows and where you are in the picture. For calls: head, shoulders and upper chest, eyes about one-third down.", codex:"on-camera-presence"},
+   {id:"camera-framing", term:"Framing (camera)", def:"What the camera shows and where you are in the picture. For calls, show your head, shoulders and upper chest, with your eyes about one-third down.", codex:"on-camera-presence"},
    {id:"headroom", term:"Headroom", def:"The space between the top of your head and the top of the picture. A small gap looks best.", codex:"on-camera-presence"},
    {id:"key-light", term:"Key light", def:"The main light on your face, such as a window or lamp in front of you or a little to one side.", codex:"on-camera-presence"},
    {id:"backlighting", term:"Backlighting", def:"Bright light behind you, such as a window. The camera adjusts to it and your face goes dark.", codex:"on-camera-presence"}

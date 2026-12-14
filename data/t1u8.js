@@ -2199,7 +2199,7 @@ ICA.addUnit({
    ]},
    {id:"t1u8-q58", lesson:"t1u8-l5", level:1, q:"What is WCAG?", options:[
      {t:"The W3C’s accessibility guidelines, also used for documents", ok:true, why:"WCAG (Web Content Accessibility Guidelines) sets measures such as the 4.5:1 contrast ratio for normal text."},
-     {t:"A special file format made for accessible documents, like PDF/A", why:"WCAG is a set of guidelines, not a format."},
+     {t:"A special file format made for accessible documents, like PDF/UA", why:"WCAG is a set of guidelines, not a format. PDF/UA is a separate standard for accessible PDFs."},
      {t:"Word’s accessibility checker", why:"Word’s checker is a tool; WCAG is the standard behind much accessibility advice."},
      {t:"A kind of screen reader", why:"Screen readers are software such as NVDA or VoiceOver."}
    ]},
